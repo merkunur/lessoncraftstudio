@@ -3080,3 +3080,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Dutch release verified: 5,175 + 2,946 checks on the live pages pass.
 - New goals of a batch that is not online yet: `stage-p/publish/dropgoals.js <copy> <READY.md>…` takes them out of a release copy (else every registry misses their rows).
 - `sub-plans/apply-texts.js` drops every text that stands only in the merged file: nl (3 pages) and fr (16 points) now have their text files; `--check` passes for all languages.
+
+## 2026-12-23 (4) — PARALLEL ROUND 18 (NORWEGIAN: last year of barnehage and norsk 3. trinn)
+
+- Readers: 300 live in sv, fr, no, nl; corrected pages of 126 books renewed (sv 9, no 27, fr 40, nl 35, de 7, en 8), 4 more Dutch colouring books in the hub.
+- Norwegian live with this release: 30 language units (barnehage 15, 3. trinn 15), 82 substitute lessons, 30 unit checks, 6 checks of the year, three ladders with steps of 3. trinn, pages Rammeplan "kommunikasjon, språk og tekst" and LK20 norsk 1.–4. trinn (30 of 30 aims). Norwegian: 103 units / 680 lessons; open: world units, theme year, 5 maths aims, corrections.
+- Pages published: yqk (no 2. trinn world), yqo (nl peuters, 375); 377 Swedish pages with redrawn pictures renewed. Being made: yqh (nl groep 5 world, 1,800).
+- 84 live Dutch substitute lessons quoted the direction of the sheet TYPE, not the one printed on their sheet (another maze animal, another letter): `page-instructions.js` / `page-directions.js --loc=nl` now 0 wrong. fr: 47 left, their older sheets are renewed by fr-last.
+- Found: substitute lessons that hand out a lesson's EXIT sheet (`stage-p/publish/exitclash.js`): sv 119, no 37, fr 12, nl 29; true/false statements recognisable by "always/only/never". Both now in CHECKS-FAULTS.md; corrections in work.
+- 46 new goals have rows in all 15 registries.

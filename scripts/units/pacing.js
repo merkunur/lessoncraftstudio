@@ -146,6 +146,14 @@ const CALENDAR = {
   'fr1-lit-sons-c-g-e-oi-eu-z': [13, 17], 'fr1-lit-sons-in-au-en-ai-c-g-doux': [18, 22], 'fr1-lit-nom-determinant-accords': [18, 22], 'fr1-lit-sons-er-gn-ill-ail-ien': [23, 27],
   'fr1-lit-comprendre-des-histoires': [23, 27], 'fr1-lit-vocabulaire': [28, 31], 'fr1-lit-lire-des-phrases': [28, 32], 'fr1-lit-verbe-et-phrase': [32, 34],
   'fr1-lit-ecrire-ses-textes': [33, 36], 'fr1-lit-livres-poesie-parole': [35, 36],
+  // Norwegian, the last year in barnehage, kommunikasjon, språk og tekst (2026-12-22, batch no-units-k): 38 weeks from the middle of August. The
+  // holidays (their dates differ by county and year) fall after about week 7 (høst), 17 (jul), 24 (vinter) and 29 to 31 (påske, moves). The first weeks
+  // are for getting to know each other; the pencil goes its own slow way beside the rhymes, syllables and fairy tales of the autumn, not even one
+  // lesson a week. Many languages stand around 21 February; first sounds come after that, letters after the sounds, the children's own writing after
+  // the letters, and June looks back.
+  'nok-nor-lyttelek': [1, 3], 'nok-nor-rim': [4, 6], 'nok-nor-blyant': [5, 14], 'nok-nor-stavelser': [7, 8], 'nok-nor-eventyr': [9, 11], 'nok-nor-boker': [12, 15],
+  'nok-nor-ord': [16, 19], 'nok-nor-fortelle': [20, 22], 'nok-nor-sprak': [22, 24], 'nok-nor-lyder': [25, 27], 'nok-nor-tegn': [27, 30], 'nok-nor-skrive': [30, 32],
+  'nok-nor-fakta': [32, 34], 'nok-nor-skape': [35, 36], 'nok-nor-boka': [37, 38],
   // French grande section, français (2026-12-22, 88 lessons in 13 units, 215 sessions): sounds, rhymes and handwriting run for months
   // beside the stories and the talk, so the units overlap; between five and seven sessions in every week of the 36.
   'frk-lit-rentree-ecouter-parler': [1, 3], 'frk-lit-geste-graphisme': [1, 8], 'frk-lit-syllabes': [4, 8], 'frk-lit-mots-categories': [4, 11],
@@ -167,6 +175,14 @@ const CALENDAR = {
   // Norwegian 3. trinn, matematikk (2026-12-22): counted unit by unit the year ran 40 weeks, two more than a Norwegian school year has. Every
   // lesson stays; nine that take up again what 2. trinn or the lesson before taught have two days instead of three (planDays), and the short
   // units of division, word problems and the clock share their weeks.
+  // Norwegian 3. trinn, norsk (2026-12-23, batch no-units-3): 38 school weeks from the middle of August; the autumn holiday comes after about week 6,
+  // Christmas after 17, the winter holiday after about 24 and Easter after about 27. Two strands run side by side (language and spelling; reading, writing
+  // and talking), so weeks overlap; no stretch has more than about six lesson days a week. The mother tongue day (21 February) falls in the unit on
+  // languages, World Book Day (23 April) in the unit with the book review, and the old song stands in the weeks before 17 May.
+  'no3-nor-lese': [1, 5], 'no3-nor-handskrift': [1, 4], 'no3-nor-lesestrategier': [5, 9], 'no3-nor-substantiv': [6, 10],
+  'no3-nor-verb': [10, 14], 'no3-nor-skrive': [10, 14], 'no3-nor-tegn': [15, 17], 'no3-nor-eventyr-dikt': [15, 19],
+  'no3-nor-rettskriving': [18, 22], 'no3-nor-sprak-i-norge': [22, 24], 'no3-nor-ordkunnskap': [25, 28], 'no3-nor-fakta': [25, 29],
+  'no3-nor-muntlig': [29, 32], 'no3-nor-mottaker': [30, 35], 'no3-nor-uttrykk': [33, 38],
   'no3-tallene-til-1000': [1, 4], 'no3-addisjon-og-subtraksjon-til-1000': [5, 8], 'no3-avrunding-og-likevekt': [9, 12], 'no3-multiplikasjon': [13, 16],
   'no3-gangetabellen': [17, 20], 'no3-divisjon': [21, 23], 'no3-regnefortellinger-fire-regnearter': [23, 25], 'no3-klokka-og-tid': [25, 27],
   'no3-areal-og-omkrets': [28, 31], 'no3-maling-og-diagram': [32, 35], 'no3-vinkler-symmetri-koordinater': [36, 38],

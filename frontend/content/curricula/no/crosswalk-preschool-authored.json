@@ -879,7 +879,7 @@
    "rows": [
     {
      "id": "RP.9.1.7",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
    "why": "Finding the cover, the title and the author on a book explores what writing on a book is for."
@@ -1346,7 +1346,7 @@
    "rows": [
     {
      "id": "RP.9.1.7",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "RP.9.1.6",
@@ -1380,7 +1380,7 @@
     },
     {
      "id": "RP.3.6.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
    "why": "Listening and carrying out one, two or three steps shows understanding of spoken language."

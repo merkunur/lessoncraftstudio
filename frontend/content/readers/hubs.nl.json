@@ -5135,7 +5135,7 @@
      ],
      "pages": {
       "book": "leesboekjes-k629-kwaak",
-      "color": null,
+      "color": "leesboekjes-k630-kwaak",
       "talk": "leesboekjes-k631-kwaak"
      },
      "cover": {
@@ -6090,7 +6090,7 @@
      "newWords": [],
      "pages": {
       "book": "leesboekjes-k629-honderdenmuggen",
-      "color": null,
+      "color": "leesboekjes-k630-honderdenmuggen",
       "talk": "leesboekjes-k631-honderdenmuggen"
      },
      "cover": {
@@ -6186,7 +6186,7 @@
      ],
      "pages": {
       "book": "leesboekjes-k629-dertiggraden",
-      "color": null,
+      "color": "leesboekjes-k630-dertiggraden",
       "talk": "leesboekjes-k631-dertiggraden"
      },
      "cover": {
@@ -6223,7 +6223,7 @@
      "newWords": [],
      "pages": {
       "book": "leesboekjes-k629-wieatdemaanop",
-      "color": null,
+      "color": "leesboekjes-k630-wieatdemaanop",
       "talk": "leesboekjes-k631-wieatdemaanop"
      },
      "cover": {
@@ -6723,7 +6723,7 @@
       "boom",
       "horloge",
       "knie",
-      "hand",
+      "step",
       "broers"
      ],
      "newWords": [],
@@ -6732,10 +6732,7 @@
       "color": null,
       "talk": "leesboekjes-k631-omdebeurt"
      },
-     "cover": {
-      "theme": "christmas",
-      "noun": "present"
-     }
+     "cover": null
     },
     {
      "id": "negen-wanten",
@@ -7021,10 +7018,7 @@
       "color": null,
       "talk": "leesboekjes-k631-vieravondenlopen"
      },
-     "cover": {
-      "theme": "fruits",
-      "noun": "lemon"
-     }
+     "cover": null
     },
     {
      "id": "keti-koti",
@@ -7387,14 +7381,16 @@
      "pictureWords": [
       "hengel",
       "kraan",
-      "vrachtwagen",
+      "grijper",
       "fiets",
       "kalender",
       "slot",
       "scooter",
       "vis"
      ],
-     "newWords": [],
+     "newWords": [
+      "vrachtwagen"
+     ],
      "pages": {
       "book": "leesboekjes-k629-fietsenvissen",
       "color": null,
@@ -7504,7 +7500,8 @@
       "detective",
       "kat",
       "handschoen",
-      "muis",
+      "haren",
+      "botjes",
       "zaklamp",
       "uil",
       "broccoli"
@@ -7572,6 +7569,7 @@
      "pictureWords": [
       "zwemvest",
       "boot",
+      "deur",
       "trap",
       "touw",
       "bad",
@@ -7880,8 +7878,7 @@
       "slak",
       "smolt",
       "touw",
-      "bed",
-      "hand"
+      "hunebed"
      ],
      "newWords": [],
      "pages": {
@@ -7945,6 +7942,7 @@
      "id": "wie-liep-hier",
      "title": "Wie liep hier?",
      "pictureWords": [
+      "spoor",
       "zand",
       "hond",
       "wolf",
@@ -7962,10 +7960,7 @@
       "color": null,
       "talk": "leesboekjes-k631-wieliephier"
      },
-     "cover": {
-      "theme": "summer",
-      "noun": "sand"
-     }
+     "cover": null
     },
     {
      "id": "otter-onder-de-weg",
@@ -8109,6 +8104,7 @@
      "id": "vast-in-het-ijs",
      "title": "Vast in het ijs",
      "pictureWords": [
+      "schip",
       "ijs",
       "spijker",
       "ijsbeer",
@@ -8537,14 +8533,16 @@
      "title": "De blauwe scherf",
      "pictureWords": [
       "schep",
-      "tandenborstel",
+      "scherf",
+      "bloempje",
       "oog",
       "theepot",
       "pot",
       "boom"
      ],
      "newWords": [
-      "scherf"
+      "scherf",
+      "tandenborstel"
      ],
      "pages": {
       "book": "leesboekjes-k629-deblauwescherf",

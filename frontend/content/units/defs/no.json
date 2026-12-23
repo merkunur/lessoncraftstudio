@@ -1,6 +1,1801 @@
 {
  "units": [
   {
+   "id": "nok-nor-lyttelek",
+   "slug": "lyttelek-i-samlingsstunden-skolestart",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lyttelek i samlingsstunden",
+   "metaTitle": "Språkleker i barnehagen: Lyttelek | Opplegg",
+   "metaDescription": "Språkleker for førskolegruppa: {L} økter over {W} uker der barna lytter etter lyder, hilser, lager samtaleregler og klapper navnet sitt.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#hva-lager-lyd",
+     "types": [
+      "K-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sansene-vare-k903",
+      "sansene-vare-lett-k903-6",
+      "sansene-vare-vanskelig-k903-11",
+      "sansene-vare-k903-2",
+      "sansene-vare-k903-3"
+     ]
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#hei-jeg-heter",
+     "types": [
+      "K-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alt-om-meg-k922",
+      "alt-om-meg-lett-k922-6",
+      "alt-om-meg-vanskelig-k922-11",
+      "alt-om-meg-k922-2",
+      "alt-om-meg-k922-3"
+     ]
+    },
+    {
+     "point": "K:whole-body-listening",
+     "id": "K:whole-body-listening#slik-lytter-vi",
+     "types": [
+      "K-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sansene-vare-k924",
+      "sansene-vare-lett-k924-6",
+      "sansene-vare-vanskelig-k924-11",
+      "sansene-vare-k924-2",
+      "sansene-vare-k924-3"
+     ]
+    },
+    {
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#samtalereglene-vare",
+     "types": [
+      "K-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-k735",
+      "folelsene-mine-lett-k735-6",
+      "folelsene-mine-vanskelig-k735-11",
+      "folelsene-mine-k735-2",
+      "folelsene-mine-k735-3"
+     ]
+    },
+    {
+     "point": "K:voice-that-fits",
+     "id": "K:voice-that-fits#innestemme-og-utestemme",
+     "types": [
+      "K-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "motsetninger-k930",
+      "motsetninger-lett-k930-6",
+      "motsetninger-vanskelig-k930-11",
+      "motsetninger-k930-2",
+      "motsetninger-k930-3"
+     ]
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "id": "K:listen-and-follow-directions#hor-godt-etter-og-fargelegg",
+     "types": [
+      "K-933"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "les-og-fargelegg-k933",
+      "les-og-fargelegg-lett-k933-6",
+      "les-og-fargelegg-vanskelig-k933-11",
+      "les-og-fargelegg-k933-2",
+      "les-og-fargelegg-k933-3"
+     ]
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#navnet-mitt",
+     "types": [
+      "K-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alt-om-meg-k736",
+      "alt-om-meg-lett-k736-6",
+      "alt-om-meg-vanskelig-k736-11",
+      "alt-om-meg-k736-2",
+      "alt-om-meg-k736-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-rim",
+   "slug": "rim-regler-og-sanger-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Rim, regler og sanger",
+   "metaTitle": "Rim og regler i barnehagen | Opplegg",
+   "metaDescription": "Rim og regler for førskolegruppa: {L} økter over {W} uker der barna klapper takten, finner rimord med bilder, spiller rim-memory og hører en kjent regle på nynorsk.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#klapp-takten-og-finn-rimet",
+     "types": [
+      "K-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-k910",
+      "rimord-lett-k910-6",
+      "rimord-vanskelig-k910-11",
+      "rimord-k910-2",
+      "rimord-k910-3"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#bilder-som-rimer",
+     "types": [
+      "K-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-k232",
+      "spraaklig-bevissthet-k232-5",
+      "spraaklig-bevissthet-k232-3"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#rim-memory",
+     "types": [
+      "K-537"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "K-537": 1
+     },
+     "noHard": [
+      "K-537"
+     ],
+     "prefer": [
+      "rimord-lett-k537-6",
+      "rimord-lett-k537-8",
+      "rimord-lett-k537-9"
+     ]
+    },
+    {
+     "point": "K:same-or-different-words",
+     "id": "K:same-or-different-words#likt-eller-ulikt",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-k914",
+      "spraaklig-bevissthet-lett-k914-6",
+      "spraaklig-bevissthet-vanskelig-k914-11",
+      "spraaklig-bevissthet-k914-2",
+      "spraaklig-bevissthet-k914-3"
+     ]
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "id": "K:finish-the-rhyme#gjor-rimet-ferdig",
+     "types": [
+      "K-187"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-k187",
+      "rimord-lett-k187-6",
+      "rimord-vanskelig-k187-11",
+      "rimord-k187-2",
+      "rimord-k187-3"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#hvilket-ord-rimer-ikke",
+     "types": [
+      "K-538"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "K-538": 1
+     },
+     "noHard": [
+      "K-538"
+     ],
+     "prefer": [
+      "rimord-lett-k538-6",
+      "rimord-lett-k538-7",
+      "rimord-lett-k538-8"
+     ]
+    },
+    {
+     "point": "K:one-rhyme-two-ways",
+     "id": "K:one-rhyme-two-ways#ro-ro-pa-to-mater",
+     "types": [
+      "K-855"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-k855",
+      "rimord-lett-k855-6",
+      "rimord-vanskelig-k855-11",
+      "rimord-k855-2",
+      "rimord-k855-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-blyant",
+   "slug": "finmotorikk-streker-buer-og-lokker",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Blyanten på tur: streker, buer og løkker",
+   "metaTitle": "Finmotorikk i barnehagen: Blyanten på tur | Opplegg",
+   "metaDescription": "Finmotorikk for førskolegruppa: {L} økter over {W} uker med rette streker, sikksakk, bølger, sirkler og spiraler. Først med hele kroppen, så med blyant.",
+   "weeks": 10,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#fra-prikken-og-langs-pila",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "tegn-etter-linjene-k426",
+      "tegn-etter-linjene-k426-7",
+      "tegn-etter-linjene-k426-8",
+      "tegn-etter-linjene-lett-k426-2",
+      "tegn-etter-linjene-vanskelig-k426-12",
+      "skriveforberedende-ovelser-skogsdyr-k387-4",
+      "skriveforberedende-ovelser-dyrehagedyr-sh-k387-3",
+      "skriveforberedende-ovelser-lett-leker-sh-2-k387-2",
+      "skriveforberedende-ovelser-vanskelig-natur-sh-k387-4"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#rette-streker-ned-bort-og-pa",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriveforberedende-ovelser-dyr-sh-2-k385",
+      "skriveforberedende-ovelser-gard-sh-k385-3",
+      "skriveforberedende-ovelser-lett-hjem-sh-2-k385-4",
+      "skriveforberedende-ovelser-vanskelig-mobler-sh-k385-4",
+      "tegn-etter-linjene-k422",
+      "tegn-etter-linjene-k422-7",
+      "tegn-etter-linjene-k422-8",
+      "tegn-etter-linjene-lett-k422-2",
+      "tegn-etter-linjene-vanskelig-k422-12"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#sikksakk-over-fjellet",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriveforberedende-ovelser-dyr-k244",
+      "skriveforberedende-ovelser-klaer-sh-k244-4",
+      "skriveforberedende-ovelser-lett-verdensrommet-sh-k244-2",
+      "skriveforberedende-ovelser-vanskelig-strand-sh-2-k244-2",
+      "tegn-etter-linjene-k423",
+      "tegn-etter-linjene-k423-10",
+      "tegn-etter-linjene-k423-9",
+      "tegn-etter-linjene-lett-k423-6",
+      "tegn-etter-linjene-vanskelig-k423-13"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#bolger-pa-vannet",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriveforberedende-ovelser-frukter-k245",
+      "skriveforberedende-ovelser-verdensrommet-sh-k245-2",
+      "skriveforberedende-ovelser-lett-kjoretoy-k245",
+      "skriveforberedende-ovelser-vanskelig-dyrehagedyr-sh-k245-2",
+      "tegn-etter-linjene-k431-8",
+      "tegn-etter-linjene-k431",
+      "tegn-etter-linjene-k431-9",
+      "tegn-etter-linjene-lett-k431-3",
+      "tegn-etter-linjene-vanskelig-k431-15"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#rundt-og-rundt-sirkler-og-andre",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "tegn-etter-linjene-k421",
+      "tegn-etter-linjene-k421-7",
+      "tegn-etter-linjene-k421-8",
+      "tegn-etter-linjene-lett-k421-2",
+      "tegn-etter-linjene-vanskelig-k421-12",
+      "skriveforberedende-ovelser-dessert-s-h-k386-5",
+      "skriveforberedende-ovelser-reptiler-og-amfibier-k386-4",
+      "skriveforberedende-ovelser-lett-gronnsaker-k386-3",
+      "skriveforberedende-ovelser-vanskelig-havliv-sh-k386-2"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#lokker-og-spiraler",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriveforberedende-ovelser-kjoretoy-k246",
+      "skriveforberedende-ovelser-objekter-sh-k246-4",
+      "skriveforberedende-ovelser-lett-havliv-k246",
+      "skriveforberedende-ovelser-vanskelig-insekter-og-kryp-k246-5",
+      "tegn-etter-linjene-k424",
+      "tegn-etter-linjene-k424-7",
+      "tegn-etter-linjene-k424-8",
+      "tegn-etter-linjene-lett-k424-2",
+      "tegn-etter-linjene-vanskelig-k424-16"
+     ]
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#gjor-bildene-ferdige",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "tegn-etter-linjene-k428",
+      "tegn-etter-linjene-k428-8",
+      "tegn-etter-linjene-k428-9",
+      "tegn-etter-linjene-lett-k428-2",
+      "tegn-etter-linjene-vanskelig-k428-12",
+      "skriveforberedende-ovelser-leker-k247",
+      "skriveforberedende-ovelser-gronnsaker-k247-3",
+      "skriveforberedende-ovelser-lett-diverse-k247-3",
+      "skriveforberedende-ovelser-vanskelig-vinter-k247"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-stavelser",
+   "slug": "klappe-stavelser-og-dele-ord",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Klappe, hoppe og dele: ord og stavelser",
+   "metaTitle": "Klappe stavelser: Språkleker | Opplegg",
+   "metaDescription": "Språkleker for førskolegruppa: {L} økter over {W} uker der barna klapper stavelser, finner det lengste ordet og setter sammen snø og mann til snømann.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#klapp-stavelsene",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-k233",
+      "spraaklig-bevissthet-k233-3",
+      "spraaklig-bevissthet-k233-5",
+      "spraaklig-bevissthet-k234",
+      "spraaklig-bevissthet-k234-5",
+      "spraaklig-bevissthet-k234-4"
+     ]
+    },
+    {
+     "point": "K:long-and-short-words",
+     "id": "K:long-and-short-words#lange-ord-og-korte-ord",
+     "types": [
+      "K-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dele-ord-i-stavelser-k904",
+      "dele-ord-i-stavelser-lett-k904-6",
+      "dele-ord-i-stavelser-vanskelig-k904-11",
+      "dele-ord-i-stavelser-k904-2",
+      "dele-ord-i-stavelser-k904-3"
+     ]
+    },
+    {
+     "point": "K:two-words-make-one",
+     "id": "K:two-words-make-one#to-ord-blir-ett",
+     "types": [
+      "K-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sammensatte-ord-k915",
+      "sammensatte-ord-lett-k915-6",
+      "sammensatte-ord-vanskelig-k915-11",
+      "sammensatte-ord-k915-2",
+      "sammensatte-ord-k915-3"
+     ]
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "id": "K:syllable-blend-take-away-swap#stavelseslek",
+     "types": [
+      "K-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "dele-ord-i-stavelser-k912",
+      "dele-ord-i-stavelser-lett-k912-6",
+      "dele-ord-i-stavelser-vanskelig-k912-11",
+      "dele-ord-i-stavelser-k912-2",
+      "dele-ord-i-stavelser-k912-3"
+     ]
+    },
+    {
+     "point": "K:how-many-words",
+     "id": "K:how-many-words#hvor-mange-ord",
+     "types": [
+      "K-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-k911",
+      "spraaklig-bevissthet-lett-k911-6",
+      "spraaklig-bevissthet-vanskelig-k911-11",
+      "spraaklig-bevissthet-k911-2",
+      "spraaklig-bevissthet-k911-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-eventyr",
+   "slug": "eventyr-i-barnehagen-bukkene-bruse",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Eventyr for førskolegruppa",
+   "metaTitle": "Eventyr i barnehagen: Bukkene Bruse | Opplegg",
+   "metaDescription": "Eventyr for skolestartere: {L} økter over {W} uker med Bukkene Bruse, Pannekaka og Gullhår. Barna gjetter, gjenforteller, sammenligner og spiller dukketeater.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#eventyr-med-tre",
+     "types": [
+      "K-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k743",
+      "bildeserier-lett-k743-6",
+      "bildeserier-vanskelig-k743-11",
+      "bildeserier-k743-2",
+      "bildeserier-k743-3"
+     ]
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "id": "K:predict-and-find-clues#gjett-og-finn-spor",
+     "types": [
+      "K-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k940",
+      "bildeserier-lett-k940-6",
+      "bildeserier-vanskelig-k940-11",
+      "bildeserier-k940-2",
+      "bildeserier-k940-3"
+     ]
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "id": "K:retell-beginning-middle-end#fortell-eventyret-igjen",
+     "types": [
+      "K-941"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k941",
+      "bildeserier-lett-k941-6",
+      "bildeserier-vanskelig-k941-11",
+      "bildeserier-k941-2",
+      "bildeserier-k941-3"
+     ]
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "id": "K:characters-in-a-play#dukketeater",
+     "types": [
+      "K-944"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-k944",
+      "matching-lett-k944-6",
+      "matching-vanskelig-k944-11",
+      "matching-k944-2",
+      "matching-k944-3"
+     ]
+    },
+    {
+     "point": "K:compare-two-stories",
+     "id": "K:compare-two-stories#to-eventyr",
+     "types": [
+      "K-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k943",
+      "sortere-i-grupper-lett-k943-6",
+      "sortere-i-grupper-vanskelig-k943-11",
+      "sortere-i-grupper-k943-2",
+      "sortere-i-grupper-k943-3"
+     ]
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "id": "K:fairy-tale-fable-rhyme#eventyr-fabel-eller-regle",
+     "types": [
+      "K-939"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k939",
+      "sortere-i-grupper-lett-k939-6",
+      "sortere-i-grupper-vanskelig-k939-11",
+      "sortere-i-grupper-k939-2",
+      "sortere-i-grupper-k939-3"
+     ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#forst-sa-og-til-slutt",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k379",
+      "bildeserier-k379-2",
+      "bildeserier-k379-3",
+      "bildeserier-lett-k379-7",
+      "bildeserier-vanskelig-k379-12",
+      "bildeserier-k381",
+      "bildeserier-k381-2",
+      "bildeserier-k381-3",
+      "bildeserier-lett-k381-7",
+      "bildeserier-vanskelig-k381-12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-boker",
+   "slug": "hoytlesing-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Høytlesing og gode bøker",
+   "metaTitle": "Høytlesing i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Høytlesing for førskolegruppa: {L} økter over {W} uker om forsiden, personene, nye ord og problemet i boka, og om å velge ei bok på biblioteket.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "id": "K:book-parts#forsiden",
+     "types": [
+      "K-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-k741",
+      "leseforstaelse-lett-k741-6",
+      "leseforstaelse-vanskelig-k741-11",
+      "leseforstaelse-k741-2",
+      "leseforstaelse-k741-3"
+     ]
+    },
+    {
+     "point": "K:story-who-where",
+     "id": "K:story-who-where#hvem-hvor-hva",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-k742",
+      "leseforstaelse-lett-k742-6",
+      "leseforstaelse-vanskelig-k742-11",
+      "leseforstaelse-k742-2",
+      "leseforstaelse-k742-3"
+     ]
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "id": "K:new-word-in-a-story#et-nytt-ord-fra-boka",
+     "types": [
+      "K-926"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeordforraad-k926",
+      "bildeordforraad-lett-k926-6",
+      "bildeordforraad-vanskelig-k926-11",
+      "bildeordforraad-k926-2",
+      "bildeordforraad-k926-3"
+     ]
+    },
+    {
+     "point": "K:problem-and-solution",
+     "id": "K:problem-and-solution#problemet-i-boka",
+     "types": [
+      "K-942"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k942",
+      "bildeserier-lett-k942-6",
+      "bildeserier-vanskelig-k942-11",
+      "bildeserier-k942-2",
+      "bildeserier-k942-3"
+     ]
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "id": "K:story-reminds-me-of#boka-minner-meg-om",
+     "types": [
+      "K-832"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-k832",
+      "leseforstaelse-lett-k832-6",
+      "leseforstaelse-vanskelig-k832-11",
+      "leseforstaelse-k832-2",
+      "leseforstaelse-k832-3"
+     ]
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "id": "K:fact-book-or-story-book#fortelling-eller-faktabok",
+     "types": [
+      "K-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k744",
+      "sortere-i-grupper-lett-k744-6",
+      "sortere-i-grupper-vanskelig-k744-11",
+      "sortere-i-grupper-k744-2",
+      "sortere-i-grupper-k744-3"
+     ]
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "id": "K:opinion-favorite-why#yndlingsboka-mi",
+     "types": [
+      "K-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-k919",
+      "skriv-til-bildet-lett-k919-6",
+      "skriv-til-bildet-vanskelig-k919-11",
+      "skriv-til-bildet-k919-2",
+      "skriv-til-bildet-k919-3"
+     ]
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "id": "K:choose-a-book-and-read#velge-bok-pa-biblioteket",
+     "types": [
+      "K-951"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-k951",
+      "matching-lett-k951-6",
+      "matching-vanskelig-k951-11",
+      "matching-k951-2",
+      "matching-k951-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-ord",
+   "slug": "ord-og-begreper-skolestartere",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Ord og begreper",
+   "metaTitle": "Begreper i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Ordforråd for skolestartere: {L} økter over {W} uker der barna sorterer, finner motsetninger, leker ord som krone og pære, og viser bevegelser med kroppen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:category-sort",
+     "id": "K:category-sort#hva-horer-sammen",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-kjoretoy-k042",
+      "sortere-i-grupper-leker-k042",
+      "bildeordforraad-k235-5",
+      "bildeordforraad-k235"
+     ]
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "id": "K:category-odd-one-out#hvilken-horer-ikke-hjemme",
+     "types": [
+      "K-043"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "finn-forskjeller-leker-k043",
+      "finn-forskjeller-former-k043"
+     ]
+    },
+    {
+     "point": "K:opposites",
+     "id": "K:opposites#motsetninger",
+     "types": [
+      "K-351"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "motsetninger-k351",
+      "motsetninger-lett-k351-3",
+      "motsetninger-lett-k351-4",
+      "motsetninger-lett-k351-2",
+      "motsetninger-vanskelig-k351-5"
+     ]
+    },
+    {
+     "point": "K:place-words",
+     "id": "K:place-words#foran-bak-mellom",
+     "types": [
+      "K-199"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "plassering-ord-k199",
+      "plassering-ord-lett-k199-6",
+      "plassering-ord-vanskelig-k199-11",
+      "plassering-ord-k199-2",
+      "plassering-ord-k199-3"
+     ]
+    },
+    {
+     "point": "K:two-meanings",
+     "id": "K:two-meanings#ett-ord-to-bilder",
+     "types": [
+      "K-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeordforraad-k909",
+      "bildeordforraad-lett-k909-6",
+      "bildeordforraad-vanskelig-k909-11",
+      "bildeordforraad-k909-2",
+      "bildeordforraad-k909-3"
+     ]
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "id": "K:real-life-word-connections#stille-og-braket",
+     "types": [
+      "K-936"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "motsetninger-k936",
+      "motsetninger-lett-k936-6",
+      "motsetninger-vanskelig-k936-11",
+      "motsetninger-k936-2",
+      "motsetninger-k936-3"
+     ]
+    },
+    {
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#smyge-hoppe-vralte",
+     "types": [
+      "K-935"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "synonymer-k935",
+      "synonymer-lett-k935-6",
+      "synonymer-vanskelig-k935-11",
+      "synonymer-k935-2",
+      "synonymer-k935-3"
+     ]
+    },
+    {
+     "point": "K:say-it-right",
+     "id": "K:say-it-right#en-bil-mange-biler",
+     "types": [
+      "K-875"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "entall-og-flertall-k875",
+      "entall-og-flertall-lett-k875-6",
+      "entall-og-flertall-vanskelig-k875-11",
+      "entall-og-flertall-k875-2",
+      "entall-og-flertall-k875-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-fortelle",
+   "slug": "fortelle-og-forklare-i-forskolegruppa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Fortelle, forklare og spørre",
+   "metaTitle": "Muntlig språk i barnehagen: Fortelle | Opplegg",
+   "metaDescription": "Muntlig språk for skolestartere: {L} økter over {W} uker der barna forteller med fortellerhånda, lager gåter, forklarer steg for steg og ber om hjelp.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:tell-an-experience",
+     "id": "K:tell-an-experience#fortellerhanda",
+     "types": [
+      "K-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k737",
+      "bildeserier-lett-k737-6",
+      "bildeserier-vanskelig-k737-11",
+      "bildeserier-k737-2",
+      "bildeserier-k737-3"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#gater-hvem-er-jeg",
+     "types": [
+      "K-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "gjett-ordet-k928",
+      "gjett-ordet-lett-k928-6",
+      "gjett-ordet-vanskelig-k928-11",
+      "gjett-ordet-k928-2",
+      "gjett-ordet-k928-3"
+     ]
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "id": "K:make-the-sentence-longer#si-mer",
+     "types": [
+      "K-937"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sporreord-k937",
+      "sporreord-lett-k937-6",
+      "sporreord-vanskelig-k937-11",
+      "sporreord-k937-2",
+      "sporreord-k937-3"
+     ]
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "id": "K:follow-steps-in-order#tre-ting-etter-hverandre",
+     "types": [
+      "K-934"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "les-og-gjor-k934",
+      "les-og-gjor-lett-k934-6",
+      "les-og-gjor-vanskelig-k934-11",
+      "les-og-gjor-k934-2",
+      "les-og-gjor-k934-3"
+     ]
+    },
+    {
+     "point": "K:speak-clearly",
+     "id": "K:speak-clearly#jeg-er-glad-fordi",
+     "types": [
+      "K-931"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-k931",
+      "folelsene-mine-lett-k931-6",
+      "folelsene-mine-vanskelig-k931-11",
+      "folelsene-mine-k931-2",
+      "folelsene-mine-k931-3"
+     ]
+    },
+    {
+     "point": "K:ask-for-help",
+     "id": "K:ask-for-help#hvem-kan-hjelpe-meg",
+     "types": [
+      "K-932"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-k932",
+      "matching-lett-k932-6",
+      "matching-vanskelig-k932-11",
+      "matching-k932-2",
+      "matching-k932-3"
+     ]
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "id": "K:small-moment-draw-write#noe-jeg-har-opplevd",
+     "types": [
+      "K-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k920",
+      "bildeserier-lett-k920-6",
+      "bildeserier-vanskelig-k920-11",
+      "bildeserier-k920-2",
+      "bildeserier-k920-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-sprak",
+   "slug": "mange-sprak-og-dialekter-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Mange språk og mange måter å snakke på",
+   "metaTitle": "Språkmangfold i barnehagen | Opplegg",
+   "metaDescription": "Språkmangfold for førskolegruppa: {L} økter over {W} uker rundt morsmålsdagen 21. februar, med hjemmespråk, dialekter, gode spørsmål og ord som varmer.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#en-ting-mange-sprak",
+     "types": [
+      "K-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildekort-k906",
+      "bildekort-lett-k906-6",
+      "bildekort-vanskelig-k906-11",
+      "bildekort-k906-2",
+      "bildekort-k906-3"
+     ]
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#tospraklige-bildekort",
+     "types": [
+      "K-350"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-350": "Tospråklige bildekort: norsk og engelsk"
+     },
+     "prefer": [
+      "bildekort-dyrehagedyr-k350",
+      "bildekort-gronnsaker-k350-3-en",
+      "bildekort-lett-frukter-k350-5-en",
+      "bildekort-lett-kjoretoy-sh-k350-2-en",
+      "bildekort-vanskelig-klaer-k350-5-en"
+     ]
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "id": "K:ways-of-speaking#jeg-eg-eller-ae",
+     "types": [
+      "K-856"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k856",
+      "sortere-i-grupper-lett-k856-6",
+      "sortere-i-grupper-vanskelig-k856-11",
+      "sortere-i-grupper-k856-2",
+      "sortere-i-grupper-k856-3"
+     ]
+    },
+    {
+     "point": "K:words-affect-others",
+     "id": "K:words-affect-others#ord-som-varmer",
+     "types": [
+      "K-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-k081",
+      "folelsene-mine-lett-k081-6",
+      "folelsene-mine-vanskelig-k081-11",
+      "folelsene-mine-k081-2",
+      "folelsene-mine-k081-3"
+     ]
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "id": "K:keep-a-conversation-going#spor-videre",
+     "types": [
+      "K-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sporreord-k929",
+      "sporreord-lett-k929-6",
+      "sporreord-vanskelig-k929-11",
+      "sporreord-k929-2",
+      "sporreord-k929-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-lyder",
+   "slug": "lydene-i-ordet-skolestart",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lydene i ordet",
+   "metaTitle": "Første lyd og lydene i ord: Språkleker | Opplegg",
+   "metaDescription": "Språklig bevissthet for skolestartere: {L} økter over {W} uker der barna finner første lyd, snakker robotspråk og legger en kloss for hver lyd i ordet.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#samme-forste-lyd",
+     "types": [
+      "K-535"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "K-535": 1
+     },
+     "prefer": [
+      "foerstelyd-k535",
+      "foerstelyd-lett-k535-6",
+      "foerstelyd-lett-k535-7",
+      "foerstelyd-lett-k535-8",
+      "foerstelyd-lett-k535-9"
+     ]
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#sorter-bildene-etter-forste-lyd",
+     "types": [
+      "K-228"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "foerstelyd-k228",
+      "foerstelyd-k228-5",
+      "foerstelyd-k228-4"
+     ]
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "id": "K:onset-rime-blend#robotsprak",
+     "types": [
+      "K-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "spraaklig-bevissthet-k908",
+      "spraaklig-bevissthet-lett-k908-6",
+      "spraaklig-bevissthet-vanskelig-k908-11",
+      "spraaklig-bevissthet-k908-2",
+      "spraaklig-bevissthet-k908-3"
+     ]
+    },
+    {
+     "point": "K:push-the-sounds",
+     "id": "K:push-the-sounds#en-kloss-for-hver-lyd",
+     "types": [
+      "K-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "lydering-k916",
+      "lydering-lett-k916-6",
+      "lydering-vanskelig-k916-11",
+      "lydering-k916-2",
+      "lydering-k916-3"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#hvor-mange-lyder",
+     "types": [
+      "K-329"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "K-329": 1
+     },
+     "noHard": [
+      "K-329"
+     ],
+     "prefer": [
+      "lydering-lett-i-supermarkedet-k329-2",
+      "lydering-lett-gardsdyr-k329-3"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#forst-i-midten-eller-sist",
+     "types": [
+      "K-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-326": "Hvor hører du m: først, i midten eller sist?"
+     },
+     "prefer": [
+      "ukens-bokstav-k326-2-m",
+      "ukens-bokstav-k326-7-n",
+      "ukens-bokstav-lett-k326-17-m",
+      "ukens-bokstav-vanskelig-k326-28-m"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-tegn",
+   "slug": "bokstaver-og-skilt-rundt-oss-barnehage",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Bokstaver og tegn rundt oss",
+   "metaTitle": "Bokstaver i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Bokstaver for førskolegruppa: {L} økter over {W} uker der barna kjenner igjen skilt og symboler, leter etter bokstaver og peker på ordene i en setning.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#skilt-og-symboler",
+     "types": [
+      "K-905"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkjennskap-k905",
+      "bokstavkjennskap-lett-k905-6",
+      "bokstavkjennskap-vanskelig-k905-11",
+      "bokstavkjennskap-k905-2",
+      "bokstavkjennskap-k905-3"
+     ]
+    },
+    {
+     "point": "K:left-to-right",
+     "id": "K:left-to-right#hvor-begynner-vi",
+     "types": [
+      "K-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkjennskap-k917",
+      "bokstavkjennskap-lett-k917-6",
+      "bokstavkjennskap-vanskelig-k917-11",
+      "bokstavkjennskap-k917-2",
+      "bokstavkjennskap-k917-3"
+     ]
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#bokstavjakt",
+     "types": [
+      "K-327",
+      "K-229"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "K-327": "Finn m i ordene"
+     },
+     "core": {
+      "K-327": 1
+     },
+     "noHard": [
+      "K-327"
+     ],
+     "prefer": [
+      "ukens-bokstav-lett-k327-15-m",
+      "ukens-bokstav-lett-k327-14-s",
+      "ukens-bokstav-lett-k327-16-l",
+      "bokstavkjennskap-k229-2",
+      "bokstavkjennskap-k229-3"
+     ]
+    },
+    {
+     "point": "K:letter-case",
+     "id": "K:letter-case#store-og-sma-bokstaver",
+     "types": [
+      "K-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bokstavkjennskap-k222-2",
+      "bokstavkjennskap-k222-5"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#spor-bokstavene-for-den-som-vil",
+     "types": [
+      "K-238",
+      "K-258"
+     ],
+     "tool": null,
+     "activity": null,
+     "noHard": [
+      "K-258",
+      "K-238"
+     ],
+     "prefer": [
+      "bokstavskriving-k258",
+      "bokstavskriving-k238",
+      "bokstavskriving-k238-14-m",
+      "bokstavskriving-lett-k238-49-s"
+     ]
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#ett-ord-en-rute",
+     "types": [
+      "K-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-k738",
+      "setningsbygging-lett-k738-6",
+      "setningsbygging-vanskelig-k738-11",
+      "setningsbygging-k738-2",
+      "setningsbygging-k738-3"
+     ]
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#bildekort-med-ord",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "tool": null,
+     "activity": null,
+     "core": {
+      "K-347": 1
+     },
+     "noHard": [
+      "K-347"
+     ],
+     "prefer": [
+      "bildekort-dyr-sh-k324-109",
+      "bildekort-strand-sh-k324-118",
+      "bildekort-lett-dyr-sh-k324-11",
+      "bildekort-lett-strand-k347",
+      "bildekort-lett-verdensrommet-sh-k347-2",
+      "bildekort-lett-mobler-k347-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-skrive",
+   "slug": "lekeskriving-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Vi lekeskriver",
+   "metaTitle": "Lekeskriving i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Lekeskriving for førskolegruppa: {L} økter over {W} uker der barna skriver lapper og lister på sin måte, lager takkekort og løser en hemmelig beskjed.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:write-for-a-reason",
+     "id": "K:write-for-a-reason#jeg-skriver-pa-min-mate",
+     "types": [
+      "K-879"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriveforberedende-ovelser-k879",
+      "skriveforberedende-ovelser-lett-k879-6",
+      "skriveforberedende-ovelser-vanskelig-k879-11",
+      "skriveforberedende-ovelser-k879-2",
+      "skriveforberedende-ovelser-k879-3"
+     ]
+    },
+    {
+     "point": "K:label-first-sounds",
+     "id": "K:label-first-sounds#merkelapper",
+     "types": [
+      "K-883"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "foerstelyd-k883",
+      "foerstelyd-lett-k883-6",
+      "foerstelyd-vanskelig-k883-11",
+      "foerstelyd-k883-2",
+      "foerstelyd-k883-3"
+     ]
+    },
+    {
+     "point": "1:secret-code",
+     "id": "1:secret-code#hemmelig-beskjed",
+     "types": [
+      "K-857"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "hemmelig-kode-k857",
+      "hemmelig-kode-lett-k857-6",
+      "hemmelig-kode-vanskelig-k857-11",
+      "hemmelig-kode-k857-2",
+      "hemmelig-kode-k857-3"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#mine-forste-ord",
+     "types": [
+      "K-310",
+      "K-289"
+     ],
+     "tool": null,
+     "activity": null,
+     "noHard": [
+      "K-289",
+      "K-310"
+     ],
+     "prefer": [
+      "spor-ord-havliv-sh-k310-160",
+      "spor-ord-lett-kjoretoy-sh-k310-88",
+      "spor-ord-lett-klaer-sh-k310-16",
+      "spor-ord-frukter-k289",
+      "spor-ord-lett-strand-k289-19"
+     ]
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "id": "K:ways-to-send-a-message#hvordan-sender-vi-en-beskjed",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k739",
+      "sortere-i-grupper-lett-k739-6",
+      "sortere-i-grupper-vanskelig-k739-11",
+      "sortere-i-grupper-k739-2",
+      "sortere-i-grupper-k739-3"
+     ]
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#takkekort",
+     "types": [
+      "K-880"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-k880",
+      "skriv-til-bildet-lett-k880-6",
+      "skriv-til-bildet-vanskelig-k880-11",
+      "skriv-til-bildet-k880-2",
+      "skriv-til-bildet-k880-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-fakta",
+   "slug": "faktaboker-og-plakater-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Faktabøker, plakater og medier",
+   "metaTitle": "Faktabøker i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Faktatekster for førskolegruppa: {L} økter over {W} uker der barna lærer av en faktabok, følger en bildeoppskrift, tolker plakater og spør før de deler bilder.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:fact-text-key-details",
+     "id": "K:fact-text-key-details#hva-laerer-vi-av-faktaboka",
+     "types": [
+      "K-945"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "faktaark-om-dyr-k945",
+      "faktaark-om-dyr-lett-k945-6",
+      "faktaark-om-dyr-vanskelig-k945-11",
+      "faktaark-om-dyr-k945-2",
+      "faktaark-om-dyr-k945-3"
+     ]
+    },
+    {
+     "point": "K:pictures-and-text",
+     "id": "K:pictures-and-text#bilder-som-forklarer",
+     "types": [
+      "K-946"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "plantens-deler-k946",
+      "plantens-deler-lett-k946-6",
+      "plantens-deler-vanskelig-k946-11",
+      "plantens-deler-k946-2",
+      "plantens-deler-k946-3"
+     ]
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "id": "K:numbered-steps-how-to#en-bildeoppskrift",
+     "types": [
+      "K-947"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "les-og-gjor-k947",
+      "les-og-gjor-lett-k947-6",
+      "les-og-gjor-vanskelig-k947-11",
+      "les-og-gjor-k947-2",
+      "les-og-gjor-k947-3"
+     ]
+    },
+    {
+     "point": "K:posters-persuade",
+     "id": "K:posters-persuade#hva-vil-plakaten",
+     "types": [
+      "K-949"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-k949",
+      "matching-lett-k949-6",
+      "matching-vanskelig-k949-11",
+      "matching-k949-2",
+      "matching-k949-3"
+     ]
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "id": "K:books-screens-sounds#bok-film-eller-lydbok",
+     "types": [
+      "K-948"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-k948",
+      "sortere-i-grupper-lett-k948-6",
+      "sortere-i-grupper-vanskelig-k948-11",
+      "sortere-i-grupper-k948-2",
+      "sortere-i-grupper-k948-3"
+     ]
+    },
+    {
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#spor-forst",
+     "types": [
+      "K-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-k740",
+      "folelsene-mine-lett-k740-6",
+      "folelsene-mine-vanskelig-k740-11",
+      "folelsene-mine-k740-2",
+      "folelsene-mine-k740-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-skape",
+   "slug": "fortelle-med-bilde-lyd-og-lek",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Fortelle med bilde, lyd og lek",
+   "metaTitle": "Fortelle med bilde, lyd og lek: Barnehage | Opplegg",
+   "metaDescription": "Estetisk språkarbeid for skolestartere: {L} økter over {W} uker med bildesamtale, lydfortelling, bildebokkino, egen film og en lek barna lærer bort.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:picture-talk",
+     "id": "K:picture-talk#bildesamtale",
+     "types": [
+      "K-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sporreord-k083",
+      "sporreord-lett-k083-6",
+      "sporreord-vanskelig-k083-11",
+      "sporreord-k083-2",
+      "sporreord-k083-3"
+     ]
+    },
+    {
+     "point": "K:sound-story",
+     "id": "K:sound-story#lydfortelling",
+     "types": [
+      "K-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sansene-vare-k084",
+      "sansene-vare-lett-k084-6",
+      "sansene-vare-vanskelig-k084-11",
+      "sansene-vare-k084-2",
+      "sansene-vare-k084-3"
+     ]
+    },
+    {
+     "point": "K:pictures-and-words",
+     "id": "K:pictures-and-words#bildebokkino",
+     "types": [
+      "G1-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g1696",
+      "leseforstaelse-lett-g1696-6",
+      "leseforstaelse-vanskelig-g1696-11",
+      "leseforstaelse-g1696-2",
+      "leseforstaelse-g1696-3"
+     ]
+    },
+    {
+     "point": "K:film-storyboard",
+     "id": "K:film-storyboard#var-egen-film",
+     "types": [
+      "K-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-k085",
+      "bildeserier-lett-k085-6",
+      "bildeserier-vanskelig-k085-11",
+      "bildeserier-k085-2",
+      "bildeserier-k085-3"
+     ]
+    },
+    {
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#laer-bort-en-lek",
+     "types": [
+      "K-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "les-og-gjor-k086",
+      "les-og-gjor-lett-k086-6",
+      "les-og-gjor-vanskelig-k086-11",
+      "les-og-gjor-k086-2",
+      "les-og-gjor-k086-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-boka",
+   "slug": "boka-om-meg-siste-aret-i-barnehagen",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Boka om meg",
+   "metaTitle": "Boka om meg: Siste år i barnehagen | Opplegg",
+   "metaDescription": "Avslutning for skolestartere: {L} økter over {W} uker der barna lager boka om seg selv, viser hva de kan, forteller mens en voksen skriver, og feirer sammen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#alt-om-meg",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alt-om-meg-k323",
+      "alt-om-meg-k323-3",
+      "alt-om-meg-k342",
+      "alt-om-meg-k342-2"
+     ]
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#jeg-kan",
+     "types": [
+      "K-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "noHard": [
+      "K-345"
+     ],
+     "prefer": [
+      "alt-om-meg-k345",
+      "alt-om-meg-k345-3",
+      "alt-om-meg-k345-6"
+     ]
+    },
+    {
+     "point": "K:dictate-a-story",
+     "id": "K:dictate-a-story#jeg-forteller-du-skriver",
+     "types": [
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-k907",
+      "skriv-til-bildet-lett-k907-6",
+      "skriv-til-bildet-vanskelig-k907-11",
+      "skriv-til-bildet-k907-2",
+      "skriv-til-bildet-k907-3"
+     ]
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "id": "K:share-and-celebrate#vi-viser-fram-boka",
+     "types": [
+      "K-881"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-k881",
+      "skriv-til-bildet-lett-k881-6",
+      "skriv-til-bildet-vanskelig-k881-11",
+      "skriv-til-bildet-k881-2",
+      "skriv-til-bildet-k881-3"
+     ]
+    }
+   ]
+  },
+  {
    "id": "nok-storrelse-og-plassering",
    "slug": "storrelse-og-plassering-skolestart",
    "status": "live",
@@ -5453,6 +7248,1821 @@
    ]
   },
   {
+   "id": "no3-nor-lese",
+   "slug": "lese-fortellinger-og-velge-boker-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lese fortellinger og velge bøker",
+   "metaTitle": "Leseforståelse 3. trinn: Fortellinger og bøker | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene velger bok, finner den på hylla, leser med innlevelse, finner svar mellom linjene og fører leselogg.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3676",
+      "leseforstaelse-lett-g3676-6",
+      "leseforstaelse-vanskelig-g3676-11",
+      "leseforstaelse-g3676-2",
+      "leseforstaelse-g3676-3"
+     ]
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alfabetisk-rekkefolge-g3269",
+      "alfabetisk-rekkefolge-lett-g3269-6",
+      "alfabetisk-rekkefolge-vanskelig-g3269-11",
+      "alfabetisk-rekkefolge-g3269-2",
+      "alfabetisk-rekkefolge-g3269-3"
+     ]
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3737",
+      "leseforstaelse-lett-g3737-6",
+      "leseforstaelse-vanskelig-g3737-11",
+      "leseforstaelse-g3737-2",
+      "leseforstaelse-g3737-3"
+     ]
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3738",
+      "leseforstaelse-lett-g3738-6",
+      "leseforstaelse-vanskelig-g3738-11",
+      "leseforstaelse-g3738-2",
+      "leseforstaelse-g3738-3"
+     ]
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g3739",
+      "folelsene-mine-lett-g3739-6",
+      "folelsene-mine-vanskelig-g3739-11",
+      "folelsene-mine-g3739-2",
+      "folelsene-mine-g3739-3"
+     ]
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3740",
+      "leseforstaelse-lett-g3740-6",
+      "leseforstaelse-vanskelig-g3740-11",
+      "leseforstaelse-g3740-2",
+      "leseforstaelse-g3740-3"
+     ]
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3678",
+      "leseforstaelse-lett-g3678-6",
+      "leseforstaelse-vanskelig-g3678-11",
+      "leseforstaelse-g3678-2",
+      "leseforstaelse-g3678-3"
+     ]
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3741",
+      "leseforstaelse-lett-g3741-6",
+      "leseforstaelse-vanskelig-g3741-11",
+      "leseforstaelse-g3741-2",
+      "leseforstaelse-g3741-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-handskrift",
+   "slug": "sammenhengende-skrift-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sammenhengende skrift",
+   "metaTitle": "Sammenhengende skrift 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene binder bokstavene sammen, skriver ord og setninger, leser håndskrift og finner en håndskrift som virker.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#bokstaver-som-henger-sammen",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-377",
+     "prefer": [
+      "sammenhengende-skrift-g2377",
+      "sammenhengende-skrift-g2377-6",
+      "sammenhengende-skrift-lett-g2377-11",
+      "sammenhengende-skrift-vanskelig-g2377-21",
+      "sammenhengende-skrift-g2385",
+      "sammenhengende-skrift-lett-g2385-7",
+      "sammenhengende-skrift-vanskelig-g2385-10"
+     ]
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#store-bokstaver-og-hele-ord",
+     "types": [
+      "G2-384",
+      "G2-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-384",
+     "noHard": [
+      "G2-386"
+     ],
+     "prefer": [
+      "sammenhengende-skrift-g2384",
+      "sammenhengende-skrift-g2384-4",
+      "sammenhengende-skrift-lett-g2384-12",
+      "sammenhengende-skrift-vanskelig-g2384-21",
+      "sammenhengende-skrift-g2386",
+      "sammenhengende-skrift-lett-g2386-8"
+     ]
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "noHard": [
+      "G2-387"
+     ],
+     "prefer": [
+      "sammenhengende-skrift-g2387",
+      "sammenhengende-skrift-g2387-2",
+      "sammenhengende-skrift-lett-g2387-6"
+     ]
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sammenhengende-skrift-g3401",
+      "sammenhengende-skrift-g3401-2",
+      "sammenhengende-skrift-lett-g3401-7",
+      "sammenhengende-skrift-vanskelig-g3401-12"
+     ]
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3782",
+      "skriv-til-bildet-lett-g3782-6",
+      "skriv-til-bildet-vanskelig-g3782-11",
+      "skriv-til-bildet-g3782-2",
+      "skriv-til-bildet-g3782-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-lesestrategier",
+   "slug": "lesestrategier-3-trinn-lese-for-a-laere",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lesestrategier for å lære",
+   "metaTitle": "Lesestrategier 3. trinn: Lese for å lære | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med lesestrategier i faktatekster: førkunnskap, nøkkelord, tankekart, ukjente ord, årsak og virkning, fakta og mening.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3670",
+      "leseforstaelse-lett-g3670-6",
+      "leseforstaelse-vanskelig-g3670-11",
+      "leseforstaelse-g3670-2",
+      "leseforstaelse-g3670-3"
+     ]
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3671",
+      "leseforstaelse-lett-g3671-6",
+      "leseforstaelse-vanskelig-g3671-11",
+      "leseforstaelse-g3671-2",
+      "leseforstaelse-g3671-3"
+     ]
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3672",
+      "leseforstaelse-lett-g3672-6",
+      "leseforstaelse-vanskelig-g3672-11",
+      "leseforstaelse-g3672-2",
+      "leseforstaelse-g3672-3"
+     ]
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3003",
+      "leseforstaelse-lett-g3003-6",
+      "leseforstaelse-vanskelig-g3003-11",
+      "leseforstaelse-g3003-2",
+      "leseforstaelse-g3003-3"
+     ]
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3973",
+      "leseforstaelse-lett-g3973-6",
+      "leseforstaelse-vanskelig-g3973-11",
+      "leseforstaelse-g3973-2",
+      "leseforstaelse-g3973-3"
+     ]
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3501",
+      "leseforstaelse-lett-g3501-6",
+      "leseforstaelse-vanskelig-g3501-11",
+      "leseforstaelse-g3501-2",
+      "leseforstaelse-g3501-3"
+     ]
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#fakta-eller-mening",
+     "types": [
+      "G3-548"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3548",
+      "leseforstaelse-lett-g3548-6",
+      "leseforstaelse-vanskelig-g3548-11",
+      "leseforstaelse-g3548-2",
+      "leseforstaelse-g3548-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-substantiv",
+   "slug": "boying-av-substantiv-og-adjektiv-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Bøye substantiv og adjektiv",
+   "metaTitle": "Bøyning av substantiv og adjektiv 3. trinn | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med substantivets fire former, hender og bøker, rødt hus og røde biler, snill, snillere, snillest og jakt på ordklasser i en tekst.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#substantiv-verb-og-adjektiv-3-trinn",
+     "types": [
+      "G2-286",
+      "G2-287"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-286",
+     "prefer": [
+      "ordklasser-strand-g2286-6",
+      "ordklasser-frukter-g2286",
+      "ordklasser-lett-mobler-g2286-2",
+      "ordklasser-vanskelig-kroppsdeler-g2286-4",
+      "ordklasser-mobler-g2287-2",
+      "ordklasser-lett-ting-som-flyr-g2287-5",
+      "ordklasser-vanskelig-kjokkenredskaper-g2287-5"
+     ]
+    },
+    {
+     "point": "3:noun-four-forms",
+     "types": [
+      "G3-151"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "entall-og-flertall-g3151",
+      "entall-og-flertall-lett-g3151-6",
+      "entall-og-flertall-vanskelig-g3151-11",
+      "entall-og-flertall-g3151-2",
+      "entall-og-flertall-g3151-3"
+     ]
+    },
+    {
+     "point": "3:plural-nouns",
+     "id": "3:plural-nouns#fedre-gutter-og-puter",
+     "types": [
+      "G3-533",
+      "G3-532"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G3-533",
+     "prefer": [
+      "entall-og-flertall-g3533",
+      "entall-og-flertall-g3533-2",
+      "entall-og-flertall-lett-g3533-6",
+      "entall-og-flertall-vanskelig-g3533-11",
+      "entall-og-flertall-g3532",
+      "entall-og-flertall-lett-g3532-6",
+      "entall-og-flertall-vanskelig-g3532-11"
+     ]
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "verb-presens-og-preteritum-g3452",
+      "verb-presens-og-preteritum-lett-g3452-6",
+      "verb-presens-og-preteritum-vanskelig-g3452-11",
+      "verb-presens-og-preteritum-g3452-2",
+      "verb-presens-og-preteritum-g3452-3"
+     ]
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordklasser-g3657",
+      "ordklasser-lett-g3657-6",
+      "ordklasser-vanskelig-g3657-11",
+      "ordklasser-g3657-2",
+      "ordklasser-g3657-3"
+     ]
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "forstavelser-endelser-og-rotord-g3984",
+      "forstavelser-endelser-og-rotord-lett-g3984-6",
+      "forstavelser-endelser-og-rotord-vanskelig-g3984-11",
+      "forstavelser-endelser-og-rotord-g3984-2",
+      "forstavelser-endelser-og-rotord-g3984-3"
+     ]
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordklasser-g3743",
+      "ordklasser-lett-g3743-6",
+      "ordklasser-vanskelig-g3743-11",
+      "ordklasser-g3743-2",
+      "ordklasser-g3743-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-verb",
+   "slug": "verb-og-pronomen-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Verb, tid og pronomen",
+   "metaTitle": "Verb 3. trinn: Presens og preteritum | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med gikk og var, fire endelser i preteritum, verbtabellen, skal og vil, sin eller hans, og de eller dem.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#gikk-var-og-hadde",
+     "types": [
+      "G2-336",
+      "G2-335"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-336",
+     "prefer": [
+      "verb-presens-og-preteritum-g2336-2",
+      "verb-presens-og-preteritum-g2336-5",
+      "verb-presens-og-preteritum-lett-g2336-7",
+      "verb-presens-og-preteritum-vanskelig-g2336-12",
+      "verb-presens-og-preteritum-g2335-3",
+      "verb-presens-og-preteritum-lett-g2335-11",
+      "verb-presens-og-preteritum-vanskelig-g2335-16"
+     ]
+    },
+    {
+     "point": "3:past-tense-endings",
+     "types": [
+      "G3-152"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "verb-presens-og-preteritum-g3152",
+      "verb-presens-og-preteritum-lett-g3152-6",
+      "verb-presens-og-preteritum-vanskelig-g3152-11",
+      "verb-presens-og-preteritum-g3152-2",
+      "verb-presens-og-preteritum-g3152-3"
+     ]
+    },
+    {
+     "point": "3:verb-table",
+     "types": [
+      "G3-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "verb-presens-og-preteritum-g3163",
+      "verb-presens-og-preteritum-lett-g3163-6",
+      "verb-presens-og-preteritum-vanskelig-g3163-11",
+      "verb-presens-og-preteritum-g3163-2",
+      "verb-presens-og-preteritum-g3163-3"
+     ]
+    },
+    {
+     "point": "3:future-tense",
+     "types": [
+      "G3-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "verb-presens-og-preteritum-g3742",
+      "verb-presens-og-preteritum-lett-g3742-6",
+      "verb-presens-og-preteritum-vanskelig-g3742-11",
+      "verb-presens-og-preteritum-g3742-2",
+      "verb-presens-og-preteritum-g3742-3"
+     ]
+    },
+    {
+     "point": "3:sin-or-hans",
+     "types": [
+      "G3-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "personlige-pronomen-g3001",
+      "personlige-pronomen-lett-g3001-6",
+      "personlige-pronomen-vanskelig-g3001-11",
+      "personlige-pronomen-g3001-2",
+      "personlige-pronomen-g3001-3"
+     ]
+    },
+    {
+     "point": "3:de-or-dem",
+     "types": [
+      "G3-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "personlige-pronomen-g3002",
+      "personlige-pronomen-lett-g3002-6",
+      "personlige-pronomen-vanskelig-g3002-11",
+      "personlige-pronomen-g3002-2",
+      "personlige-pronomen-g3002-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-skrive",
+   "slug": "skrive-spennende-fortelling-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skrive en spennende fortelling",
+   "metaTitle": "Skrive fortelling 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker fra en god begynnelse og beskrivelse av stedet til ferdig fortelling i avsnitt, med plan, respons og en slutt som holder.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g3744",
+      "bildeserier-lett-g3744-6",
+      "bildeserier-vanskelig-g3744-11",
+      "bildeserier-g3744-2",
+      "bildeserier-g3744-3"
+     ]
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3745",
+      "skriv-til-bildet-lett-g3745-6",
+      "skriv-til-bildet-vanskelig-g3745-11",
+      "skriv-til-bildet-g3745-2",
+      "skriv-til-bildet-g3745-3"
+     ]
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3746",
+      "setningsbygging-lett-g3746-6",
+      "setningsbygging-vanskelig-g3746-11",
+      "setningsbygging-g3746-2",
+      "setningsbygging-g3746-3"
+     ]
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g3748",
+      "bildeserier-lett-g3748-6",
+      "bildeserier-vanskelig-g3748-11",
+      "bildeserier-g3748-2",
+      "bildeserier-g3748-3"
+     ]
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3004",
+      "setningsbygging-lett-g3004-6",
+      "setningsbygging-vanskelig-g3004-11",
+      "setningsbygging-g3004-2",
+      "setningsbygging-g3004-3"
+     ]
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3837",
+      "leseforstaelse-lett-g3837-6",
+      "leseforstaelse-vanskelig-g3837-11",
+      "leseforstaelse-g3837-2",
+      "leseforstaelse-g3837-3"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#legg-til-stryk-og-bytt",
+     "types": [
+      "G3-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3749",
+      "setningsbygging-lett-g3749-6",
+      "setningsbygging-vanskelig-g3749-11",
+      "setningsbygging-g3749-2",
+      "setningsbygging-g3749-3"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#to-stjerner-og-et-onske",
+     "types": [
+      "G3-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3750",
+      "skriv-til-bildet-lett-g3750-6",
+      "skriv-til-bildet-vanskelig-g3750-11",
+      "skriv-til-bildet-g3750-2",
+      "skriv-til-bildet-g3750-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-tegn",
+   "slug": "komma-og-skilletegn-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Komma og andre skilletegn",
+   "metaTitle": "Kommaregler 3. trinn: Tegnsetting | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med komma i oppramsing og foran men, replikker, punktum og spørsmålstegn i egne tekster, og stor eller liten forbokstav.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g3767",
+      "stor-bokstav-og-punktum-lett-g3767-6",
+      "stor-bokstav-og-punktum-vanskelig-g3767-11",
+      "stor-bokstav-og-punktum-g3767-2",
+      "stor-bokstav-og-punktum-g3767-3"
+     ]
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g3768",
+      "stor-bokstav-og-punktum-lett-g3768-6",
+      "stor-bokstav-og-punktum-vanskelig-g3768-11",
+      "stor-bokstav-og-punktum-g3768-2",
+      "stor-bokstav-og-punktum-g3768-3"
+     ]
+    },
+    {
+     "point": "3:comma-before-men",
+     "types": [
+      "G3-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g3156",
+      "stor-bokstav-og-punktum-lett-g3156-6",
+      "stor-bokstav-og-punktum-vanskelig-g3156-11",
+      "stor-bokstav-og-punktum-g3156-2",
+      "stor-bokstav-og-punktum-g3156-3"
+     ]
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g3747",
+      "stor-bokstav-og-punktum-lett-g3747-6",
+      "stor-bokstav-og-punktum-vanskelig-g3747-11",
+      "stor-bokstav-og-punktum-g3747-2",
+      "stor-bokstav-og-punktum-g3747-3"
+     ]
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "stor-bokstav-og-punktum-g3769",
+      "stor-bokstav-og-punktum-lett-g3769-6",
+      "stor-bokstav-og-punktum-vanskelig-g3769-11",
+      "stor-bokstav-og-punktum-g3769-2",
+      "stor-bokstav-og-punktum-g3769-3"
+     ]
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "ordklasser-g3971",
+      "ordklasser-lett-g3971-6",
+      "ordklasser-vanskelig-g3971-11",
+      "ordklasser-g3971-2",
+      "ordklasser-g3971-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-eventyr-dikt",
+   "slug": "eventyr-sagn-og-dikt-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Eventyr, sagn og dikt",
+   "metaTitle": "Eventyr og sagn 3. trinn: Norske folkeeventyr | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med folkeeventyr, sagn, norrøne myter, eventyr fra andre land, dikt og barnebokforfattere.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3751",
+      "leseforstaelse-lett-g3751-6",
+      "leseforstaelse-vanskelig-g3751-11",
+      "leseforstaelse-g3751-2",
+      "leseforstaelse-g3751-3"
+     ]
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3979",
+      "leseforstaelse-lett-g3979-6",
+      "leseforstaelse-vanskelig-g3979-11",
+      "leseforstaelse-g3979-2",
+      "leseforstaelse-g3979-3"
+     ]
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3752",
+      "leseforstaelse-lett-g3752-6",
+      "leseforstaelse-vanskelig-g3752-11",
+      "leseforstaelse-g3752-2",
+      "leseforstaelse-g3752-3"
+     ]
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeserier-g3753",
+      "bildeserier-lett-g3753-6",
+      "bildeserier-vanskelig-g3753-11",
+      "bildeserier-g3753-2",
+      "bildeserier-g3753-3"
+     ]
+    },
+    {
+     "point": "3:norse-myths",
+     "types": [
+      "G3-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3754",
+      "leseforstaelse-lett-g3754-6",
+      "leseforstaelse-vanskelig-g3754-11",
+      "leseforstaelse-g3754-2",
+      "leseforstaelse-g3754-3"
+     ]
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-g3755",
+      "rimord-lett-g3755-6",
+      "rimord-vanskelig-g3755-11",
+      "rimord-g3755-2",
+      "rimord-g3755-3"
+     ]
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3756",
+      "skriv-til-bildet-lett-g3756-6",
+      "skriv-til-bildet-vanskelig-g3756-11",
+      "skriv-til-bildet-g3756-2",
+      "skriv-til-bildet-g3756-3"
+     ]
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3757",
+      "leseforstaelse-lett-g3757-6",
+      "leseforstaelse-vanskelig-g3757-11",
+      "leseforstaelse-g3757-2",
+      "leseforstaelse-g3757-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-rettskriving",
+   "slug": "rettskriving-3-trinn-og-eller-aa",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Rettskriving: ord vi må tenke på",
+   "metaTitle": "Rettskriving 3. trinn: Og eller å? | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med dobbel konsonant, og eller å, da eller når, hjul og jul, e eller æ, sammensatte ord og oppslag i ordboka.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#dobbel-konsonant-3-trinn",
+     "types": [
+      "G2-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "titles": {
+      "G2-327": "Skriv ordet: dobbel konsonant"
+     },
+     "prefer": [
+      "rettskriving-g2327",
+      "rettskriving-g2327-2",
+      "rettskriving-lett-g2327-7",
+      "rettskriving-vanskelig-g2327-12"
+     ]
+    },
+    {
+     "point": "3:double-consonant-before-ending",
+     "types": [
+      "G3-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g3154",
+      "rettskriving-lett-g3154-6",
+      "rettskriving-vanskelig-g3154-11",
+      "rettskriving-g3154-2",
+      "rettskriving-g3154-3"
+     ]
+    },
+    {
+     "point": "3:och-or-att",
+     "types": [
+      "G3-759"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sett-inn-riktig-ord-g3759",
+      "sett-inn-riktig-ord-lett-g3759-6",
+      "sett-inn-riktig-ord-vanskelig-g3759-11",
+      "sett-inn-riktig-ord-g3759-2",
+      "sett-inn-riktig-ord-g3759-3"
+     ]
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g3771",
+      "rettskriving-lett-g3771-6",
+      "rettskriving-vanskelig-g3771-11",
+      "rettskriving-g3771-2",
+      "rettskriving-g3771-3"
+     ]
+    },
+    {
+     "point": "3:e-or-ae",
+     "types": [
+      "G3-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g3153",
+      "rettskriving-lett-g3153-6",
+      "rettskriving-vanskelig-g3153-11",
+      "rettskriving-g3153-2",
+      "rettskriving-g3153-3"
+     ]
+    },
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rettskriving-g3770",
+      "rettskriving-lett-g3770-6",
+      "rettskriving-vanskelig-g3770-11",
+      "rettskriving-g3770-2",
+      "rettskriving-g3770-3"
+     ]
+    },
+    {
+     "point": "3:da-or-naar",
+     "types": [
+      "G3-155"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sett-inn-riktig-ord-g3155",
+      "sett-inn-riktig-ord-lett-g3155-6",
+      "sett-inn-riktig-ord-vanskelig-g3155-11",
+      "sett-inn-riktig-ord-g3155-2",
+      "sett-inn-riktig-ord-g3155-3"
+     ]
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "types": [
+      "G3-441"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sammensatte-ord-g3441",
+      "sammensatte-ord-lett-g3441-6",
+      "sammensatte-ord-vanskelig-g3441-11",
+      "sammensatte-ord-g3441-2",
+      "sammensatte-ord-g3441-3"
+     ]
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "alfabetisk-rekkefolge-g3772",
+      "alfabetisk-rekkefolge-lett-g3772-6",
+      "alfabetisk-rekkefolge-vanskelig-g3772-11",
+      "alfabetisk-rekkefolge-g3772-2",
+      "alfabetisk-rekkefolge-g3772-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-sprak-i-norge",
+   "slug": "bokmal-nynorsk-og-dialekter-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Språk i Norge: bokmål, nynorsk, dialekter og naboer",
+   "metaTitle": "Bokmål og nynorsk 3. trinn: Språk i Norge | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med bokmål og nynorsk side om side, dialekter i Norge og i klassen, svensk og dansk, og ett ord på mange språk.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:bokmaal-nynorsk-words",
+     "types": [
+      "G3-159"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-g3159",
+      "matching-lett-g3159-6",
+      "matching-vanskelig-g3159-11",
+      "matching-g3159-2",
+      "matching-g3159-3"
+     ]
+    },
+    {
+     "point": "3:bokmaal-nynorsk-sentences",
+     "types": [
+      "G3-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3160",
+      "setningsbygging-lett-g3160-6",
+      "setningsbygging-vanskelig-g3160-11",
+      "setningsbygging-g3160-2",
+      "setningsbygging-g3160-3"
+     ]
+    },
+    {
+     "point": "3:read-nynorsk",
+     "types": [
+      "G3-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3161",
+      "leseforstaelse-lett-g3161-6",
+      "leseforstaelse-vanskelig-g3161-11",
+      "leseforstaelse-g3161-2",
+      "leseforstaelse-g3161-3"
+     ]
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "sortere-i-grupper-g3262",
+      "sortere-i-grupper-lett-g3262-6",
+      "sortere-i-grupper-vanskelig-g3262-11",
+      "sortere-i-grupper-g3262-2",
+      "sortere-i-grupper-g3262-3"
+     ]
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "bildeordforraad-g3986",
+      "bildeordforraad-lett-g3986-6",
+      "bildeordforraad-vanskelig-g3986-11",
+      "bildeordforraad-g3986-2",
+      "bildeordforraad-g3986-3"
+     ]
+    },
+    {
+     "point": "3:nordic-neighbours",
+     "types": [
+      "G3-162"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "matching-g3162",
+      "matching-lett-g3162-6",
+      "matching-vanskelig-g3162-11",
+      "matching-g3162-2",
+      "matching-g3162-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-ordkunnskap",
+   "slug": "ordkunnskap-og-uttrykk-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Ordene våre: røtter, forstavelser og uttrykk",
+   "metaTitle": "Rotord og forstavelser 3. trinn: Ordkunnskap | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker med rotord, forstavelsene u-, gjen- og mis-, ord for å gå og se, faste uttrykk, tungekrøller, gåter og bokstavrim.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-375",
+      "G2-359"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-359",
+     "prefer": [
+      "forstavelser-endelser-og-rotord-g2375-2",
+      "forstavelser-endelser-og-rotord-lett-g2375-4",
+      "forstavelser-endelser-og-rotord-vanskelig-g2375-5",
+      "forstavelser-endelser-og-rotord-g2359",
+      "forstavelser-endelser-og-rotord-g2359-2",
+      "forstavelser-endelser-og-rotord-lett-g2359-8",
+      "forstavelser-endelser-og-rotord-vanskelig-g2359-14"
+     ]
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G2-376",
+     "prefer": [
+      "motsetninger-g2320",
+      "motsetninger-lett-g2320-3",
+      "motsetninger-vanskelig-g2320-5",
+      "forstavelser-endelser-og-rotord-g2376",
+      "forstavelser-endelser-og-rotord-g2376-2",
+      "forstavelser-endelser-og-rotord-lett-g2376-4",
+      "forstavelser-endelser-og-rotord-vanskelig-g2376-5"
+     ]
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "forstavelser-endelser-og-rotord-g3399",
+      "forstavelser-endelser-og-rotord-g3399-2",
+      "forstavelser-endelser-og-rotord-lett-g3399-7",
+      "forstavelser-endelser-og-rotord-vanskelig-g3399-12"
+     ]
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "synonymer-g3397",
+      "synonymer-g3397-2",
+      "synonymer-lett-g3397-8",
+      "synonymer-vanskelig-g3397-12"
+     ]
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3970",
+      "leseforstaelse-lett-g3970-6",
+      "leseforstaelse-vanskelig-g3970-11",
+      "leseforstaelse-g3970-2",
+      "leseforstaelse-g3970-3"
+     ]
+    },
+    {
+     "point": "3:wordplay",
+     "types": [
+      "G3-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3157",
+      "leseforstaelse-lett-g3157-6",
+      "leseforstaelse-vanskelig-g3157-11",
+      "leseforstaelse-g3157-2",
+      "leseforstaelse-g3157-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-fakta",
+   "slug": "lese-og-skrive-faktatekst-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Lese og skrive faktatekster",
+   "metaTitle": "Faktatekst 3. trinn: Lese, søke og skrive | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene leser fakta, bruker register, søker på nettet, noterer stikkord, intervjuer og skriver med egne ord.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3760",
+      "leseforstaelse-lett-g3760-6",
+      "leseforstaelse-vanskelig-g3760-11",
+      "leseforstaelse-g3760-2",
+      "leseforstaelse-g3760-3"
+     ]
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3761",
+      "leseforstaelse-lett-g3761-6",
+      "leseforstaelse-vanskelig-g3761-11",
+      "leseforstaelse-g3761-2",
+      "leseforstaelse-g3761-3"
+     ]
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3762",
+      "leseforstaelse-lett-g3762-6",
+      "leseforstaelse-vanskelig-g3762-11",
+      "leseforstaelse-g3762-2",
+      "leseforstaelse-g3762-3"
+     ]
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3763",
+      "leseforstaelse-lett-g3763-6",
+      "leseforstaelse-vanskelig-g3763-11",
+      "leseforstaelse-g3763-2",
+      "leseforstaelse-g3763-3"
+     ]
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3764",
+      "leseforstaelse-lett-g3764-6",
+      "leseforstaelse-vanskelig-g3764-11",
+      "leseforstaelse-g3764-2",
+      "leseforstaelse-g3764-3"
+     ]
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3765",
+      "leseforstaelse-lett-g3765-6",
+      "leseforstaelse-vanskelig-g3765-11",
+      "leseforstaelse-g3765-2",
+      "leseforstaelse-g3765-3"
+     ]
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3683",
+      "setningsbygging-lett-g3683-6",
+      "setningsbygging-vanskelig-g3683-11",
+      "setningsbygging-g3683-2",
+      "setningsbygging-g3683-3"
+     ]
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3766",
+      "skriv-til-bildet-lett-g3766-6",
+      "skriv-til-bildet-vanskelig-g3766-11",
+      "skriv-til-bildet-g3766-2",
+      "skriv-til-bildet-g3766-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-muntlig",
+   "slug": "presentasjon-og-samtale-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Samtale, argumentere og presentere",
+   "metaTitle": "Muntlig presentasjon 3. trinn: Samtale | Opplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene begrunner meninger, spør oppklarende, gir veibeskrivelser og holder en presentasjon med stikkord og bilde.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "tool": null,
+     "activity": "pearl-opinion-page.back-it-up.ri-2-8",
+     "prefer": [
+      "setningsbygging-g3773",
+      "setningsbygging-lett-g3773-6",
+      "setningsbygging-vanskelig-g3773-11",
+      "setningsbygging-g3773-2",
+      "setningsbygging-g3773-3"
+     ]
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3005",
+      "setningsbygging-lett-g3005-6",
+      "setningsbygging-vanskelig-g3005-11",
+      "setningsbygging-g3005-2",
+      "setningsbygging-g3005-3"
+     ]
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3774",
+      "leseforstaelse-lett-g3774-6",
+      "leseforstaelse-vanskelig-g3774-11",
+      "leseforstaelse-g3774-2",
+      "leseforstaelse-g3774-3"
+     ]
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3976",
+      "leseforstaelse-lett-g3976-6",
+      "leseforstaelse-vanskelig-g3976-11",
+      "leseforstaelse-g3976-2",
+      "leseforstaelse-g3976-3"
+     ]
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "kart-og-himmelretninger-g3775",
+      "kart-og-himmelretninger-lett-g3775-6",
+      "kart-og-himmelretninger-vanskelig-g3775-11",
+      "kart-og-himmelretninger-g3775-2",
+      "kart-og-himmelretninger-g3775-3"
+     ]
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3776",
+      "skriv-til-bildet-lett-g3776-6",
+      "skriv-til-bildet-vanskelig-g3776-11",
+      "skriv-til-bildet-g3776-2",
+      "skriv-til-bildet-g3776-3"
+     ]
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3777",
+      "setningsbygging-lett-g3777-6",
+      "setningsbygging-vanskelig-g3777-11",
+      "setningsbygging-g3777-2",
+      "setningsbygging-g3777-3"
+     ]
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g3778",
+      "folelsene-mine-lett-g3778-6",
+      "folelsene-mine-vanskelig-g3778-11",
+      "folelsene-mine-g3778-2",
+      "folelsene-mine-g3778-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-mottaker",
+   "slug": "brev-bokanmeldelse-og-meldinger-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skrive til noen: brev, anmeldelse og meldinger",
+   "metaTitle": "Bokanmeldelse og brev 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene skriver brev, bokanmeldelse, argumenterende tekst og meldinger og tilpasser språket til den som skal lese.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3779",
+      "skriv-til-bildet-lett-g3779-6",
+      "skriv-til-bildet-vanskelig-g3779-11",
+      "skriv-til-bildet-g3779-2",
+      "skriv-til-bildet-g3779-3"
+     ]
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3704",
+      "skriv-til-bildet-lett-g3704-6",
+      "skriv-til-bildet-vanskelig-g3704-11",
+      "skriv-til-bildet-g3704-2",
+      "skriv-til-bildet-g3704-3"
+     ]
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3780",
+      "skriv-til-bildet-lett-g3780-6",
+      "skriv-til-bildet-vanskelig-g3780-11",
+      "skriv-til-bildet-g3780-2",
+      "skriv-til-bildet-g3780-3"
+     ]
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#jeg-mener-at-skriv-og-argumenter",
+     "types": [
+      "G3-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3694",
+      "setningsbygging-lett-g3694-6",
+      "setningsbygging-vanskelig-g3694-11",
+      "setningsbygging-g3694-2",
+      "setningsbygging-g3694-3"
+     ]
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "setningsbygging-g3781",
+      "setningsbygging-lett-g3781-6",
+      "setningsbygging-vanskelig-g3781-11",
+      "setningsbygging-g3781-2",
+      "setningsbygging-g3781-3"
+     ]
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "3:write-for-a-reader#tenk-pa-mottakeren-nar-du-skriver",
+     "types": [
+      "G3-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g3784",
+      "folelsene-mine-lett-g3784-6",
+      "folelsene-mine-vanskelig-g3784-11",
+      "folelsene-mine-g3784-2",
+      "folelsene-mine-g3784-3"
+     ]
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g3816",
+      "folelsene-mine-lett-g3816-6",
+      "folelsene-mine-vanskelig-g3816-11",
+      "folelsene-mine-g3816-2",
+      "folelsene-mine-g3816-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-nor-uttrykk",
+   "slug": "tegneserie-teater-og-sang-3-trinn",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Tegneserie, teater og sang",
+   "metaTitle": "Tegneserie og skuespill 3. trinn | Undervisningsopplegg",
+   "metaDescription": "Norsk 3. trinn: {L} økter over {W} uker der elevene forteller med tegneserie, plakat, frosne bilder, skuespill, sangtekst og høytlesing for andre.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758",
+      "G3-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "exitType": "G3-758",
+     "prefer": [
+      "leseforstaelse-g3758",
+      "leseforstaelse-g3758-2",
+      "leseforstaelse-lett-g3758-6",
+      "leseforstaelse-vanskelig-g3758-11",
+      "bildeserier-g3266",
+      "bildeserier-lett-g3266-6",
+      "bildeserier-vanskelig-g3266-11"
+     ]
+    },
+    {
+     "point": "3:song-lyrics",
+     "types": [
+      "G3-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "rimord-g3158",
+      "rimord-lett-g3158-6",
+      "rimord-vanskelig-g3158-11",
+      "rimord-g3158-2",
+      "rimord-g3158-3"
+     ]
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "skriv-til-bildet-g3783",
+      "skriv-til-bildet-lett-g3783-6",
+      "skriv-til-bildet-vanskelig-g3783-11",
+      "skriv-til-bildet-g3783-2",
+      "skriv-til-bildet-g3783-3"
+     ]
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "folelsene-mine-g3688",
+      "folelsene-mine-lett-g3688-6",
+      "folelsene-mine-vanskelig-g3688-11",
+      "folelsene-mine-g3688-2",
+      "folelsene-mine-g3688-3"
+     ]
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3689",
+      "leseforstaelse-lett-g3689-6",
+      "leseforstaelse-vanskelig-g3689-11",
+      "leseforstaelse-g3689-2",
+      "leseforstaelse-g3689-3"
+     ]
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "prefer": [
+      "leseforstaelse-g3687",
+      "leseforstaelse-lett-g3687-6",
+      "leseforstaelse-vanskelig-g3687-11",
+      "leseforstaelse-g3687-2",
+      "leseforstaelse-g3687-3"
+     ]
+    }
+   ]
+  },
+  {
    "id": "no3-tallene-til-1000",
    "slug": "tallene-til-1000-plassverdi-3-trinn",
    "status": "live",
@@ -6215,13 +9825,39 @@
  ],
  "plans": [
   {
+   "id": "plan-k-literacy",
+   "slug": "arsplan-sprak-siste-ar-i-barnehagen",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Språk siste år i barnehagen: årsplan for {weeks} uker",
+   "metaTitle": "Årsplan for språk siste år i barnehagen: {units} temaer",
+   "metaDescription": "Årsplan for førskolegruppa: {units} temaer over {weeks} uker med språkleker, rim, eventyr, høytlesing, samtaler og lekeskriving, etter rammeplanen.",
+   "units": [
+    "nok-nor-lyttelek",
+    "nok-nor-rim",
+    "nok-nor-blyant",
+    "nok-nor-stavelser",
+    "nok-nor-eventyr",
+    "nok-nor-boker",
+    "nok-nor-ord",
+    "nok-nor-fortelle",
+    "nok-nor-sprak",
+    "nok-nor-lyder",
+    "nok-nor-tegn",
+    "nok-nor-skrive",
+    "nok-nor-fakta",
+    "nok-nor-skape",
+    "nok-nor-boka"
+   ]
+  },
+  {
    "id": "plan-k-math",
    "slug": "arsplan-matematikk-skolestart",
    "grade": "K",
    "subject": "math",
-   "title": "Matematikk Skolestart: årsplan for {weeks} uker",
+   "title": "Matematikk siste år i barnehagen: årsplan for {weeks} uker",
    "metaTitle": "Matematikk Skolestart: årsplan med {units} emner",
-   "metaDescription": "{units} emner i matematikk for Skolestart i rekkefølge gjennom skoleåret, omtrent {weeks} uker, med øktene og arbeidsarkene i hvert emne.",
+   "metaDescription": "{units} emner i matematikk for siste år i barnehagen, i rekkefølge gjennom barnehageåret, omtrent {weeks} uker, med øktene og arbeidsarkene i hvert emne.",
    "units": [
     "nok-storrelse-og-plassering",
     "nok-tallene-til-10",
@@ -6325,6 +9961,32 @@
     "no2-figurer-romfigurer-symmetri",
     "no2-tellestreker-og-diagram",
     "no2-partall-oddetall-halvparten"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "arsplan-norsk-3-trinn",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Norsk 3. trinn: årsplan for {weeks} uker",
+   "metaTitle": "Norsk 3. trinn: årsplan med {units} emner",
+   "metaDescription": "Årsplan i norsk for 3. trinn: {units} emner over {weeks} uker med lesestrategier, fortelling, bøyning, rettskriving, faktatekst, presentasjon og nynorsk.",
+   "units": [
+    "no3-nor-lese",
+    "no3-nor-handskrift",
+    "no3-nor-lesestrategier",
+    "no3-nor-substantiv",
+    "no3-nor-verb",
+    "no3-nor-skrive",
+    "no3-nor-tegn",
+    "no3-nor-eventyr-dikt",
+    "no3-nor-rettskriving",
+    "no3-nor-sprak-i-norge",
+    "no3-nor-ordkunnskap",
+    "no3-nor-fakta",
+    "no3-nor-muntlig",
+    "no3-nor-mottaker",
+    "no3-nor-uttrykk"
    ]
   },
   {

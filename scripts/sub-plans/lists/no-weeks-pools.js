@@ -156,6 +156,31 @@ module.exports = {
     },
   },
   3: {
+    /* norsk (no-units-3, 2026-12-23). literacy of scripts/sub-plans/lists/no-weeks-pools.js, and LESSONS[3].literacy of
+     * no-lessons.js (no-units-3). from<n> = the week after the type's own lesson (calendar of no-units-3); the first weeks review 2. trinn.
+     * morning and closing are the spare sheets of the two moments without a sheet (lists/no-rings-3.js). Left out, with the reason: talks,
+     * plays and partner work with roles (G3-005, G3-683, G3-687 to G3-689, G3-773, G3-774, G3-776 to G3-778), what the class teacher reads
+     * aloud or dictates (G3-770, G3-976), invitations dated in autumn and winter (G3-779), the child's own book, plan or long text (G3-003, G3-670, G3-676, G3-678, G3-694, G3-737, G3-741,
+     * G3-748 to G3-750, G3-753, G3-756, G3-757, G3-764, G3-766, G3-780 to G3-782), what is looked up (G3-762, G3-772), what is talked over
+     * at home or in the class (G3-262, G3-986), and dictations of 2. trinn (G2-180, G2-709). */
+    literacy: {
+      morning: '2:word-classes G2-275 to16; 2:pronouns G2-353 to12; 2:verb-forms G2-334 to10; 2:verb-forms G2-317 to10; 2:pronouns G2-355 to14; 1:words-by-category G2-651 to8; 2:articles-definite-indefinite G2-717 to8; 1:shades-of-meaning G1-396 to12; 2:word-classes G2-285 to12; 2:articles-definite-indefinite G2-717 to8; '
+        + '2:word-classes G2-286 from7; 2:word-classes G2-287 from8; 3:find-a-book-in-the-library G3-269 from4; 3:noun-four-forms G3-151 from9; 2:verb-forms G2-336 from12; 2:verb-forms G2-335 from12; 3:adjective-suffixes-ig-lich G3-984 from11;'
+        + '3:future-tense G3-742 from14; 3:capital-or-small-letter G3-769 from18; 3:och-or-att G3-759 from20; 3:e-or-ae G3-153 from21; 3:bokmaal-nynorsk-words G3-159 from24; 2:root-words G2-359 from27; 3:root-words-in-context G3-399 from28; 3:word-fields G3-397 from28',
+      phonics: '2:spelling-rules G2-707 to6; 2:m-or-mm G2-708 to7; 2:sj-or-tj G2-723 to6; 2:short-o-for-aa G2-179 to9; 2:silent-t-and-g G2-177 to10;'
+        + '3:noun-four-forms G3-151 from9; 3:plural-nouns G3-532 from9 to14; 3:plural-nouns G3-533 from9; 3:endings-that-agree G3-452 from10 to15; 3:adjective-suffixes-ig-lich G3-984 from11; 3:past-tense-endings G3-152 from12 to20; 3:verb-table G3-163 from13;'
+        + '3:double-consonant-before-ending G3-154 from20; 3:words-that-sound-alike G3-771 from21; 3:e-or-ae G3-153 from21; 3:compound-nouns-and-linking-letters G3-441 from22; 3:bokmaal-nynorsk-words G3-159 from24; 3:root-words-in-context G3-399 from28; 3:word-fields G3-397 from28; 3:wordplay G3-157 from29',
+      reading: '2:read-and-answer G2-273 to6; 2:read-and-answer G2-271 to7; 2:hard-words-detective G2-712 to5; 2:describe-a-character G2-734 to8;'
+        + '3:story-evidence G3-738 from4; 3:characters-actions G3-739 from5; 3:central-message G3-740 from5; 3:mark-key-words G3-671 from7; 3:main-idea-key-details G3-672 from8; 3:context-clues G3-973 from9; 3:events-cause-effect G3-501 from10; 3:opinion-and-reasons G3-548 from10;'
+        + '3:story-endings G3-837 from14 to20; 3:folk-tale-features G3-751 from17 to20; 3:kinds-of-traditional-tales G3-979 from18; 3:tales-from-around-the-world G3-752 from18; 3:norse-myths G3-754 from19; 3:poem-rhyme-simile-repetition G3-755 from20; 3:read-nynorsk G3-161 from25; 3:nordic-neighbours G3-162 from26;'
+        + '3:answer-with-evidence G3-760 from27; 3:who-wrote-it-and-why G3-763 from28; 3:maps-diagrams-photos G3-765 from29; 3:literal-nonliteral G3-970 from29; 3:text-features-search-tools G3-761 from28; 3:give-and-follow-directions G3-775 from32; 3:kind-words-online G3-816 from36; 3:song-lyrics G3-158 from35; 3:comics-and-picture-books G3-758 from35',
+      writing: '2:sentence-boundaries G2-282 to10; 2:pronouns G2-355 to9; 2:pronouns G2-353 to9; 1:joining-words G1-594 to6; 2:expansion-test G2-892 to8; 2:sentence-boundaries G2-311 to6; 3:cursive-sentences G3-401 from5;'
+        + '3:comparing-adjectives-adverbs G3-657 from10; 3:parts-of-speech G3-743 from11 to17; 3:describe-the-setting G3-745 from12; 3:time-words-in-stories G3-746 from13; 3:story-opening G3-744 from12; 3:sin-or-hans G3-001 from14; 3:future-tense G3-742 from14; 3:paragraphs G3-004 from14; 3:de-or-dem G3-002 from15;'
+        + '3:end-marks-own-texts G3-767 from16; 3:commas-in-lists G3-768 from17; 3:comma-before-men G3-156 from17; 3:dialogue-and-description G3-747 from18; 3:capital-or-small-letter G3-769 from18; 3:joining-words G3-971 from21; 3:och-or-att G3-759 from20; 3:da-or-naar G3-155 from22; 3:bokmaal-nynorsk-sentences G3-160 from24;'
+        + '3:write-for-a-reader G3-704 from32 to35; 3:make-a-poster G3-783 from36',
+      closing: '2:describe-a-picture G2-278; 2:pictures-in-the-head G2-713 to14; 2:book-profile G2-716 to8; 2:two-meanings-in-sentences G2-724 to12; 2:write-an-invitation G2-672 to16; 2:friendly-letter G2-673 to16; 2:write-an-instruction G2-741 to16; 2:retell-with-starters G2-378; 1:find-the-differences G1-412 to12; 1:mazes G1-424; 1:mazes G1-425; 1:mazes G1-421 to14; 1:mazes G1-422; 1:find-the-differences G1-415; 1:find-the-differences G1-414;'
+        + '2:cursive-writing G2-386 from4; 2:read-cursive G2-387 from4; 2:cursive-writing G2-385 from4; 3:cursive-sentences G3-401 from5; 3:time-words-in-stories G3-746 from13; 3:describe-the-setting G3-745 from12; 3:story-opening G3-744 from12; 3:wordplay G3-157 from29; 3:comics-and-picture-books G3-758 from35; 1:find-the-differences G1-413 from26; 1:mazes G1-423 from26; 1:mazes G1-420 from38; 3:verb-table G3-163 from25; 2:pronouns G2-354 from30; 3:commas-in-lists G3-768 from35; 2:cursive-writing G2-384 from22; 2:cursive-writing G2-377 from26; 3:song-lyrics G3-158 from37; 3:revise-a-story G3-750 from27; 3:poem-rhyme-simile-repetition G3-755 from30',
+    },
     math: {
       morning: '3:times-tables G3-358 from20; 2:hundred-more-less G2-226 from4; 3:times-tables G3-364 from17 to21; 3:times-tables G3-365 from17 to24; 3:times-tables G3-366 from18 to24;'
         + '3:times-tables G3-367 from19 to27; 3:times-tables G3-368 from19 to27; 3:times-tables G3-402 from21 to32; 3:times-tables G3-403 from33; 3:times-tables G3-404 from21;'
@@ -204,6 +229,49 @@ module.exports = {
     },
   },
   K: {
+    // (no-units-k) språk: see drafts/sub-pool of the batch; every week names its own sheets
+    literacy: {
+      morning: 'K:how-to-draw K-396 from1 to1 pg:k396; K:hygiene-habits K-380 from2 to2; K:how-to-draw K-401 from3 to3 pg:k401; K:seasons K-322 from4 to4;'
+        + ' K:how-to-draw K-402 from5 to5 pg:k402; K:recycling K-366 from6 to6; K:how-to-draw K-403 from7 to7 pg:k403; K:recycling K-357 from8 to8;'
+        + ' K:community-helpers K-213 from9 to9; K:feelings K-331 from10 to10; K:seasons K-207 from11 to11; K:natural-made K-214 from12 to12; K:road-safety K-373 from13 to13;'
+        + ' K:five-senses K-355 from14 to14; K:transport-flying K-210 from15 to15; K:day-night K-208 from16 to16; K:living-nonliving K-201 from17 to17;'
+        + ' K:animal-babies K-205 from18 to18; K:weather-temperature K-211 from19 to19; K:transport-flying K-206 from20 to20; K:animal-groups-homes K-204 from21 to21;'
+        + ' K:hygiene-habits K-380 from22 to22; K:natural-made K-214 from23 to23; K:how-to-draw K-401 from24 to24 pg:k401; K:seasons K-322 from25 to25;'
+        + ' K:how-to-draw K-402 from26 to26 pg:k402; K:recycling K-366 from27 to27; K:how-to-draw K-403 from28 to28 pg:k403; K:recycling K-357 from29 to29;'
+        + ' K:weather-temperature K-211 from30 to30; K:community-helpers K-213 from31 to31; K:how-to-draw K-396 from32 to32 pg:k396; K:seasons K-207 from33 to33;'
+        + ' K:how-to-draw K-401 from34 to34 pg:k401; K:five-senses K-355 from35 to35; K:transport-flying K-210 from36 to36; K:day-night K-208 from37 to37;'
+        + ' K:living-nonliving K-201 from38 to38',
+      phonics: 'K:listening-to-noises K-903 from4 to4; K:rhyme K-232 from7 to7; K:rhyme-and-beat-in-poems K-910 from8 to8; K:count-syllables K-233 from9 to9;'
+        + ' K:long-and-short-words K-904 from10 to10; K:two-words-make-one K-915 from11 to11; K:same-or-different-words K-914 from12 to12; K:finish-the-rhyme K-187 from14 to14;'
+        + ' K:how-many-words K-911 from16 to16; K:syllable-blend-take-away-swap K-912 from18 to18; K:rhyme K-232 from20 to20; K:count-syllables K-233 from21 to21;'
+        + ' K:two-words-make-one K-915 from23 to23; K:rhyme-and-beat-in-poems K-910 from25 to25; K:same-or-different-words K-914 from27 to27; K:beginning-sounds K-535 from28 to28;'
+        + ' K:onset-rime-blend K-908 from29 to29; K:how-many-words K-911 from30 to30; K:beginning-sounds K-535 from31 to31; K:onset-rime-blend K-908 from33 to33;'
+        + ' K:finish-the-rhyme K-187 from35 to35; K:syllable-blend-take-away-swap K-912 from37 to37',
+      reading: 'K:feelings K-331 from1 to1; K:fruit-vegetable K-202 from2 to2; K:animal-groups-homes K-209 from3 to3; K:voice-that-fits K-930 from4 to4;'
+        + ' K:whole-body-listening K-924 from5 to5; K:talk-rules K-735 from6 to6; K:animal-groups-homes K-209 from7 to7; K:voice-that-fits K-930 from9 to9;'
+        + ' K:whole-body-listening K-924 from11 to11; K:predict-and-find-clues K-940 from12 to12; K:retell-beginning-middle-end K-941 from13 to13;'
+        + ' K:characters-in-a-play K-944 from14 to14; K:fairy-tale-fable-rhyme K-939 from15 to15; K:story-who-where K-742 from16 to16; K:new-word-in-a-story K-926 from17 to17;'
+        + ' K:problem-and-solution K-942 from18 to18; K:fact-book-or-story-book K-744 from19 to19; K:two-meanings K-909 from20 to20; K:place-words K-199 from21 to21;'
+        + ' K:say-it-right K-875 from22 to22; K:describe-and-say-more K-928 from23 to23; K:follow-steps-in-order K-934 from24 to24; K:act-out-verbs K-935 from25 to25;'
+        + ' K:ask-for-help K-932 from26 to26; K:real-life-word-connections K-936 from27 to27; K:new-word-in-a-story K-926 from28 to28; K:story-who-where K-742 from29 to29;'
+        + ' K:predict-and-find-clues K-940 from30 to30; K:print-around-us K-905 from31 to31; K:spoken-written-words K-738 from32 to32; K:ways-to-send-a-message K-739 from33 to33;'
+        + ' 1:secret-code K-857 from34 to34; K:fact-text-key-details K-945 from35 to35; K:books-screens-sounds K-948 from36 to36; K:teach-a-game K-086 from37 to37;'
+        + ' K:pictures-and-text K-946 from38 to38',
+      writing: 'K:listen-and-follow-directions K-933 from5 to5; K:pre-writing-strokes K-387 from6 to6; K:pre-writing-strokes K-422 from8 to8; K:pre-writing-strokes K-385 from10 to10;'
+        + ' K:pre-writing-strokes K-423 from13 to13; K:pre-writing-strokes K-245 from15 to15; K:pre-writing-strokes K-421 from17 to17; K:pre-writing-strokes K-431 from19 to19;'
+        + ' K:pre-writing-strokes K-246 from22 to22; K:pre-writing-strokes K-424 from24 to24; K:pre-writing-strokes K-386 from26 to26; K:pre-writing-strokes K-248 from32 to32;'
+        + ' K:pre-writing-strokes K-430 from34 to34; K:pre-writing-strokes K-432 from36 to36; K:listen-and-follow-directions K-933 from38 to38',
+      logic: 'K:mazes K-406 from1 to1 pg:k406-9$; K:spot-the-difference K-399 from2 to2 pg:k399-14$; K:mazes K-407 from3 to3',
+      closing: 'K:natural-made K-214 from1 to1; K:road-safety K-373 from2 to2; K:five-senses K-355 from3 to3; K:transport-flying K-210 from4 to4; K:day-night K-208 from5 to5;'
+        + ' K:living-nonliving K-201 from6 to6; K:animal-babies K-205 from7 to7; K:weather-temperature K-211 from8 to8; K:transport-flying K-206 from9 to9;'
+        + ' K:animal-groups-homes K-204 from10 to10; K:how-to-draw K-396 from11 to11 pg:k396; K:hygiene-habits K-380 from12 to12; K:how-to-draw K-401 from13 to13 pg:k401;'
+        + ' K:seasons K-322 from14 to14; K:how-to-draw K-402 from15 to15 pg:k402; K:recycling K-366 from16 to16; K:how-to-draw K-403 from17 to17 pg:k403;'
+        + ' K:recycling K-357 from18 to18; K:community-helpers K-213 from19 to19; K:feelings K-331 from20 to20; K:how-to-draw K-396 from21 to21 pg:k396;'
+        + ' K:seasons K-207 from22 to22; K:road-safety K-373 from23 to23; K:five-senses K-355 from24 to24; K:transport-flying K-210 from25 to25; K:day-night K-208 from26 to26;'
+        + ' K:living-nonliving K-201 from27 to27; K:pre-writing-strokes K-420 from28 to28; K:animal-babies K-205 from29 to29; K:pre-writing-strokes K-418 from30 to30;'
+        + ' K:transport-flying K-206 from31 to31; K:animal-groups-homes K-204 from32 to32; K:hygiene-habits K-380 from33 to33; K:natural-made K-214 from34 to34;'
+        + ' K:seasons K-322 from35 to35; K:how-to-draw K-402 from36 to36 pg:k402; K:recycling K-357 from37 to37; K:pre-writing-strokes K-425 from38 to38',
+    },
     math: {
       morning: 'K:same-different-visual K-039; K:same-different-visual K-044; K:subitize K-018 from5; K:subitize K-017 from5; K:count-how-many K-002 from5;'
         + 'K:numeral-formation K-251 from7; K:numeral-formation K-249 from7; K:numeral-formation K-250 from8; K:numeral-formation K-237 from8; K:compare-size-extremes K-032 from3;'

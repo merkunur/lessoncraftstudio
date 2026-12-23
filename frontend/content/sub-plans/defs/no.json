@@ -3401,7 +3401,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Hjelp kaninen med å finne kålhodet"
     }
    ]
   },
@@ -4229,7 +4230,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Finn ti feil: I parken"
     }
    ]
   },
@@ -5646,7 +5648,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Regn underveis fram til hveten"
     }
    ]
   },
@@ -6586,7 +6589,7 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "K-424",
-     "title": "I parken",
+     "title": "Regnskogen",
      "spare": true,
      "together": "Tegn i lufta: Barna tegner sakte et hus, ei bølge og en sol i lufta med fingeren. Si hva streken gjør: opp, ned, rundt. Etterpå gjør de det med lukkede øyne. Til slutt tegner ett barn noe, og klassen gjetter."
     }
@@ -6760,7 +6763,7 @@
      "minutes": 10,
      "point": "K:pre-writing-strokes",
      "type": "K-424",
-     "title": "Regnskogen",
+     "title": "Revet",
      "spare": true,
      "together": "Ut av vinduet: Still dere ved vinduet. Den som vil, sier én setning som begynner med «Jeg ser» eller «Jeg hører». Gjenta noen av setningene rolig. Strekk dere sammen mot taket, og gå stille tilbake til plassene."
     }
@@ -8654,7 +8657,8 @@
      "key": "phonics",
      "minutes": 15,
      "point": "2:hard-and-soft-vowels",
-     "type": "G2-719"
+     "type": "G2-719",
+     "title": "K, g og sk foran i og y: kino, gi og ski Sorter ordene, og skriv k, g eller sk. 1 Les ordene. Hvilken lyd har k, g og sk? kam kinn gate kyss skole skap 2 Skriv ordene på riktig plass. lyden i katt, gås, sko"
     },
     {
      "key": "writing",
@@ -8697,7 +8701,8 @@
      "key": "reading",
      "minutes": 15,
      "point": "2:read-and-answer",
-     "type": "G2-272"
+     "type": "G2-272",
+     "title": "Leseforståelse: Ulrik på akvariet"
     },
     {
      "key": "writing",
@@ -8833,7 +8838,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "2:hard-and-soft-vowels",
-     "type": "G2-719"
+     "type": "G2-719",
+     "title": "K, g og sk foran i og y: kino, gi og ski Sorter ordene, og skriv k, g eller sk. 1 Les ordene. Hvilken lyd har k, g og sk? skinne kirke kiste skole skuffe kake 2 Skriv ordene på riktig plass. lyden i katt, gås, sko"
     },
     {
      "key": "closing",
@@ -8877,7 +8883,8 @@
      "key": "reading",
      "minutes": 10,
      "point": "2:read-and-answer",
-     "type": "G2-272"
+     "type": "G2-272",
+     "title": "Leseforståelse: Tiril får en lillebror"
     },
     {
      "key": "closing",
@@ -8963,7 +8970,8 @@
      "key": "phonics",
      "minutes": 10,
      "point": "2:hard-and-soft-vowels",
-     "type": "G2-719"
+     "type": "G2-719",
+     "title": "K, g og sk foran i og y: kino, gi og ski Sorter ordene, og skriv k, g eller sk. 1 Les ordene. Hvilken lyd har k, g og sk? skap kirsebær skip skatt ku gul 2 Skriv ordene på riktig plass. lyden i katt, gås, sko"
     },
     {
      "key": "closing",
@@ -9013,6 +9021,7 @@
      "minutes": 10,
      "point": "1:alphabetical-order",
      "type": "G1-426",
+     "title": "Hopp over isflakene i alfabetisk rekkefølge",
      "spare": true,
      "together": "Beskriv og gjett: Et barn beskriver noe i rommet med tre ord: «Rund, hard og hvit.» Klassen gjetter. Den som har rett, velger det neste. Ingen mennesker er med i leken, bare ting. Avslutt etter fem runder."
     }
@@ -9099,6 +9108,7 @@
      "minutes": 10,
      "point": "1:alphabetical-order",
      "type": "G1-426",
+     "title": "Hopp over godterutene i alfabetisk rekkefølge",
      "spare": true,
      "together": "Leselyst i ro: Hver elev tar ei bok som ligger framme, og leser alene i fem minutter. Den som er ferdig med boka si, begynner forfra. To elever leser til slutt en setning de likte, og sier hvorfor."
     }
@@ -9703,6 +9713,3613 @@
      "type": "G1-342",
      "spare": true,
      "together": "Et brev til læreren: Klassen forteller, og du skriver på tavla eller på et ark: «Kjære …», tre setninger om timen, «Hilsen» og navnet på klassen. Les brevet sammen. Har alle setningene stor bokstav og punktum? Legg det på pulten."
+    }
+   ]
+  },
+  {
+   "id": "nos-early",
+   "slug": "vikartime-sprak-skolestart-starten-av-skolearet",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: starten av barnehageåret",
+   "metaTitle": "Vikaropplegg språk før skolestart: starten av året",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, tidlig i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "spare": true,
+     "together": "Ja eller nei: Tenk på en ting i rommet. Barna spør, og du svarer bare ja eller nei: «Er den stor? Er den myk? Kan vi spise med den?» Etter ti spørsmål gjetter dere. Så tenker et barn på en ting og hvisker den til deg."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:talk-rules",
+     "type": "K-735",
+     "pause": "Fang en sommerfugl i lufta, hold den forsiktig, og la den fly igjen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-387"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Høytlesing: Sett dere tett sammen, så alle ser bildene. Les ei bildebok langsomt. Stopp to ganger: «Hva tror dere skjer nå?» La boka være ferdig når den er ferdig. Er det tid igjen, viser tre barn bildet de likte best."
+    }
+   ]
+  },
+  {
+   "id": "nos-middle",
+   "slug": "vikartime-sprak-skolestart-midten-av-skolearet",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: midten av barnehageåret",
+   "metaTitle": "Vikaropplegg språk før skolestart: midten av året",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, midt i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "spare": true,
+     "together": "Hva hører sammen? Legg fire ting på gulvet: en skje, en kopp, en tallerken og en sko. «Hvilken får ikke være med, og hvorfor?» Bytt ut én ting, og spør igjen. Sier barna noe du ikke hadde tenkt på, og har en grunn, er det også riktig."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "pause": "Rist av dere snøen: fra håret, fra armene, fra støvlene. Så er vi inne i varmen igjen."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:two-meanings",
+     "type": "K-909"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "spare": true,
+     "together": "Kims lek med lyder: Barna lukker øynene. Lag tre lyder etter hverandre: klapp, bank på gulvet, plystre. «Hva kom først?» Gjør det en gang til med nye lyder. Så er det et barn som lager to lyder til de andre."
+    }
+   ]
+  },
+  {
+   "id": "nos-late",
+   "slug": "vikartime-sprak-skolestart-slutten-av-skolearet",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: slutten av barnehageåret",
+   "metaTitle": "Vikaropplegg språk før skolestart: slutten av året",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, mot slutten av barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "spare": true,
+     "together": "Den tomme esken: Hold hendene som om du har noe i dem. «Det er lite, det er varmt, og det piper.» Barna gjetter. Send den usynlige tingen forsiktig rundt i ringen. Så finner et barn på noe nytt å holde."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "pause": "Gå på stedet, først som en elefant og så som en mus. Så setter musa seg."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "spare": true,
+     "together": "Tegn det jeg sier: Alle har et blankt ark. Si tre ting, og vent etter hver: «Midt på arket er det et hus. Ved siden av huset står et tre. Over huset er det en fugl.» Hold opp noen av tegningene. Alle ble forskjellige, og alle er riktige."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-1",
+   "slug": "vikartime-sprak-skolestart-uke-1",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 1",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 1: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 1 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en katt steg for steg",
+     "spare": true,
+     "together": "Si hvem du er: Sett dere i ring på gulvet, og trill en myk ball til et barn. Si navnet ditt og én ting du liker: «Jeg heter Anna, og jeg liker suppe.» Barnet gjør det samme og triller ballen videre. Den som ikke vil si noe, triller bare ballen til neste."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:feelings",
+     "type": "K-331",
+     "pause": "Hopp ti ganger så lett som en ball. Legg hånda på magen, og pust rolig tre ganger."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "pin": "k406-9$",
+     "title": "Hjelp lekedinosauren fram til kaka"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Høytlesing: Sett dere tett sammen, så alle ser bildene. Les ei bildebok langsomt. Stopp to ganger: «Hva tror dere skjer nå?» La boka være ferdig når den er ferdig. Er det tid igjen, viser tre barn bildet de likte best."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-2",
+   "slug": "vikartime-sprak-skolestart-uke-2",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 2",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 2: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 2 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Hva er borte? Legg fem ting fra rommet på gulvet: en saks, en kloss, en blyant, en kopp og en pensel. Si navnene sammen. Legg et teppe over, og ta bort én ting i smug. Løft teppet: «Hva er borte?» Gjør det tre ganger, og la et barn få gjemme også."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "pause": "Gå på stedet, først som en elefant og så som en mus. Så setter musa seg."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "pin": "k399-14$"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Stille lek på gulvet: Barna velger mellom klosser, puslespill og bøker, og du setter deg ned hos dem. Si hva du ser: «Dere har bygd en bro.» Syng en kjent sang når det er to minutter igjen. Så rydder alle sammen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-3",
+   "slug": "vikartime-sprak-skolestart-uke-3",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 3",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 3: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 3 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en hund av enkle former",
+     "spare": true,
+     "together": "Gjør det jeg sier: Gi en beskjed i to deler, rolig og bare én gang: «Ta deg på nesa, og så på kneet.» «Klapp to ganger, og sett deg.» Spør etter hver beskjed: «Hva kom først?» La et barn gi den neste."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:animal-groups-homes",
+     "type": "K-209",
+     "pause": "Stå på ett bein og tell til fem sammen. Bytt bein. Den som vil, holder i bordet."
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Hjelp skilpadden med å svømme fram til frosken"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Regn på ryggen: Barna sitter i ring etter hverandre. Tegn vær med fingrene på ryggen til den foran: små dråper, tungt regn, vind og til slutt sol. Den som ikke vil bli tatt på, tegner været på sitt eget lår. Snu, så alle får prøve."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-4",
+   "slug": "vikartime-sprak-skolestart-uke-4",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 4",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 4: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 4 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Åpne ører: Alle lukker øynene og er stille i et halvt minutt. «Hva hørte du?» Si alt sammen: vannet i springen, en stol, noen i gangen. Lag så en lyd bak ryggen: åpne en glidelås, bank med en blyant, riv et ark. Hvem kjenner den igjen?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:voice-that-fits",
+     "type": "K-930",
+     "pause": "Rull med skuldrene, vift med fingrene, og lag en stor geip. Rist det hele av dere."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:listening-to-noises",
+     "type": "K-903"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Det fineste i dag: En ting går rundt i ringen, for eksempel en stein. Den som har den, sier noe som var fint i dag, eller sender den videre. Du begynner: «Jeg likte at dere viste meg hvor alt er.» Skriv ned to av tingene til de faste voksne."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-5",
+   "slug": "vikartime-sprak-skolestart-uke-5",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 5",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 5: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 5 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oppå kaninen, og tegn den så selv",
+     "spare": true,
+     "together": "Ei bok med en hemmelighet: Finn ei bildebok, og dekk til en del av forsiden med hånda. «Hva tror dere er under her?» La barna gjette, og ta bort hånda litt etter litt. Si at dere leser boka når arkene er ferdige, og legg den der alle ser den."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924",
+     "pause": "Klapp på lårene som regn: først litt, så mye, så litt igjen. Til slutt er det helt stille."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Boka med hemmeligheten: Nå leser dere boka fra samlingen. Hold den så alle ser bildene. Spør etterpå: «Hva trodde vi var på forsiden? Hvem husker hva det var?» La tre barn vise bildet de likte best."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-6",
+   "slug": "vikartime-sprak-skolestart-uke-6",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 6",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 6: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 6 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366",
+     "spare": true,
+     "together": "Jeg ser noe: Si: «Jeg ser noe rødt, og vi kan sitte på det.» Barna gjetter. Bruk to hint hver gang: hvordan det ser ut, og hva vi bruker det til. Den som vil, tar den neste. Hjelp til ved å hviske et forslag hvis barnet står fast."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-387"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:talk-rules",
+     "type": "K-735",
+     "pause": "Snu dere en gang rundt, ta på gulvet, ta mot taket, og sett dere."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Høytlesing med lyder: Les ei bildebok, og la barna lage lydene: vinden, ei dør som knirker, dyrene. Bli enige om et tegn for stille før dere begynner. Les den siste siden med så lav stemme at alle må lytte."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-7",
+   "slug": "vikartime-sprak-skolestart-uke-7",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 7",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 7: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 7 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "k403",
+     "title": "Tegn hesten ferdig",
+     "spare": true,
+     "together": "Rimstafett: Si to ord: «hus – mus». Rimer det? Da vifter alle med hendene. «Hus – ball»? Da holder alle hendene i fanget. Ta seks par. Finn så rim på «katt» sammen. Tulleord er også rim: «blatt, fratt, hjatt»."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "pause": "Padle en båt sammen: fire tak på den ene siden, fire på den andre. Så legger båten til land."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "Regla vi kan: Spør barna hvilken regle de kan best. Si den sammen, og klapp. Si den så til trampende føtter, og til slutt nesten uten lyd. Kan du en regle fra da du var liten? Lær dem den, én linje om gangen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-8",
+   "slug": "vikartime-sprak-skolestart-uke-8",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 8",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 8: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 8 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357",
+     "spare": true,
+     "together": "Syng en runde: Spør barna hvilken sang de kan best. Syng den vanlig. Syng den så hviskende, som et troll og med en stemme så liten som en maur. La barna velge den siste stemmen. Kan noen en sang på et annet språk, er den også med."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910",
+     "pause": "Knyt hendene som steiner, og åpne dem som blomster. Gjør det fem ganger, saktere for hver gang."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Bygg sammen: Barna bygger noe av klosser to og to. Når tida er ute, går hele gruppa rundt. Hvert par sier hva det er. Er noen ikke ferdige, spør dere de faste voksne om det kan få stå til i morgen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-9",
+   "slug": "vikartime-sprak-skolestart-uke-9",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 9",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 9: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 9 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Klapp ordet: Si «banan», og klapp: ba-nan. Barna klapper etter deg. Fortsett med ting dere ser: stol, vindu, blyant, gulvteppe. «Hvor mange klapp var det?» La barna finne ord selv. Er noen usikre, sier dere ordet én gang til, sakte."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "pause": "Fang en sommerfugl i lufta, hold den forsiktig, og la den fly igjen."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Kims lek med lyder: Barna lukker øynene. Lag tre lyder etter hverandre: klapp, bank på gulvet, plystre. «Hva kom først?» Gjør det en gang til med nye lyder. Så er det et barn som lager to lyder til de andre."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-10",
+   "slug": "vikartime-sprak-skolestart-uke-10",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 10",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 10: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 10 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Alle som …: Si: «Alle som har på seg noe blått, reiser seg.» De det gjelder, reiser seg og setter seg igjen. Fortsett: «Alle som liker brød, gnir seg på magen. Alle som har sett en måke, flakser med armene.» La et barn finne på den neste."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:long-and-short-words",
+     "type": "K-904",
+     "pause": "Gå på tå rundt bordet én gang, uten en lyd. Sett deg når du er framme."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-385"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "spare": true,
+     "together": "Snøen faller: Alle ligger på gulvet med lukkede øyne. Fortell langsomt: «Det snør. Det legger seg snø på hendene dine, på magen, på nesa.» Vent mellom hver setning. Så kommer sola, og alt smelter. Barna setter seg opp når de er klare."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-11",
+   "slug": "vikartime-sprak-skolestart-uke-11",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 11",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 11: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 11 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "Hvem banker på? Si en replikk fra et eventyr med stor stemme: «Hvem er det som tramper på brua mi?» Barna gjetter eventyret. Lek det sammen: halve gruppa er bukkene og tramper, den andre halvdelen er trollet. Bytt etterpå."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:whole-body-listening",
+     "type": "K-924"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915",
+     "pause": "Rist av dere snøen: fra håret, fra armene, fra støvlene. Så er vi inne i varmen igjen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en skilpadde steg for steg",
+     "spare": true,
+     "together": "Dukketeater uten øving: To kosedyr møtes: «Hei, hvem er du?» Spill det selv først. La så to og to barn ta over, noen minutter hver. Lager dyrene seg en krangel, spør du gruppa: «Hva kan de gjøre nå?» De to dyrene blir venner til slutt."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-12",
+   "slug": "vikartime-sprak-skolestart-uke-12",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 12",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 12: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 12 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Navn og bevegelse: Si navnet ditt, og gjør en bevegelse: «Jeg heter Anna», og så vinker du. Hele ringen sier navnet og vinker. Trill en myk ball til et barn. Nå er det barnets tur til å velge sin egen bevegelse."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "pause": "Reis dere, og strekk dere så lange som trær. Rist så hver arm og hvert bein. Sett dere stille ned igjen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:same-or-different-words",
+     "type": "K-914"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Takk til deg: Si takk til gruppa for noe du har sett: «Jeg så at dere ventet på hverandre.» Spør så: «Var det noen som hjalp deg i dag?» De som vil, forteller. Avslutt med å vinke til hverandre, en etter en."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-13",
+   "slug": "vikartime-sprak-skolestart-uke-13",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 13",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 13: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 13 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Hvem er på bildet? Slå opp på et bilde i ei bildebok. «Hvem ser vi? Hvor er de? Hva skjer?» Vent litt etter hvert spørsmål. La to eller tre barn svare på det samme. Alle svar som passer til bildet, er gode."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "pause": "Hopp ti ganger så lett som en ball. Legg hånda på magen, og pust rolig tre ganger."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-423",
+     "title": "Flaggermushulen"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en vaskebjørn av enkle former",
+     "spare": true,
+     "together": "Boka en gang til: La barna velge ei bok de har hørt før. Les den, og stopp før ord de kan. La dem si dem. Spør til slutt: «Var det noe vi oppdaget i dag som vi ikke så forrige gang?»"
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-14",
+   "slug": "vikartime-sprak-skolestart-uke-14",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 14",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 14: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 14 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Hva er i posen? Legg fem ting fra rommet i en pose. Et barn kjenner på én av dem uten å se og forteller: «Den er hard. Den har en spiss.» De andre gjetter. Så er det et annet barn som kjenner."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187",
+     "pause": "Gå på stedet, først som en elefant og så som en mus. Så setter musa seg."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:characters-in-a-play",
+     "type": "K-944"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Speil: Barna står to og to. Den ene beveger seg sakte, og den andre er speilet. Bytt etter et minutt. Så er du den som beveger seg, og hele gruppa er speil. Gjør bevegelsene mindre og mindre til alle står helt stille."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-15",
+   "slug": "vikartime-sprak-skolestart-uke-15",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 15",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 15: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 15 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Den tomme esken: Hold hendene som om du har noe i dem. «Det er lite, det er varmt, og det piper.» Barna gjetter. Send den usynlige tingen forsiktig rundt i ringen. Så finner et barn på noe nytt å holde."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:fairy-tale-fable-rhyme",
+     "type": "K-939",
+     "pause": "Stå på ett bein og tell til fem sammen. Bytt bein. Den som vil, holder i bordet."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oppå, og tegn selv: en tromme",
+     "spare": true,
+     "together": "Høytlesing: Sett dere tett sammen, så alle ser bildene. Les ei bildebok langsomt. Stopp to ganger: «Hva tror dere skjer nå?» La boka være ferdig når den er ferdig. Er det tid igjen, viser tre barn bildet de likte best."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-16",
+   "slug": "vikartime-sprak-skolestart-uke-16",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 16",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 16: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 16 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Vent på tegnet: Gi en beskjed, men barna gjør det først når du klapper i hendene: «Gå på tå til døra og tilbake igjen.» Noen få barn gjør det mens de andre ser på. Så får en ny gruppe en beskjed i to deler."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742",
+     "pause": "Rull med skuldrene, vift med fingrene, og lag en stor geip. Rist det hele av dere."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366",
+     "spare": true,
+     "together": "Hva likner det på? Vis en ting, for eksempel en ball. «Den er rund som …» Barna fullfører: «sola», «et hode». Ta tre ting til: noe mykt, noe langt, noe som glitrer. Alle svar med en grunn er gode. Avslutt med å legge tingene på plass."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-17",
+   "slug": "vikartime-sprak-skolestart-uke-17",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 17",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 17: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 17 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Hvor kom det fra? Barna sitter med lukkede øyne. Du går stille til et hjørne og sier «pip». Alle peker dit de tror du er, og åpner øynene. Etter et par ganger er det et barn som lister seg bort og sier «pip»."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "pause": "Klapp på lårene som regn: først litt, så mye, så litt igjen. Til slutt er det helt stille."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "k403",
+     "title": "Tegn ferdig tegningen av en dinosaur",
+     "spare": true,
+     "together": "Regla rundt: Velg ei kjent regle. Hele gruppa sier den mens dere går i ring. Bytt retning. Stopp før det siste ordet og se om barna sier det. Så setter dere dere og sier den en siste gang med hviskestemme."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-18",
+   "slug": "vikartime-sprak-skolestart-uke-18",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 18",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 18: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 18 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "Under, over, bak: Gi hvert barn en kloss. «Legg klossen på hodet. Hold den bak ryggen. Legg den under foten, mellom føttene, foran deg.» La et barn si det neste stedet. Til slutt legger alle klossen tilbake i kassa."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "pause": "Snu dere en gang rundt, ta på gulvet, ta mot taket, og sett dere."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357",
+     "spare": true,
+     "together": "Stille lek på gulvet: Barna velger mellom klosser, puslespill og bøker, og du setter deg ned hos dem. Si hva du ser: «Dere har bygd en bro.» Syng en kjent sang når det er to minutter igjen. Så rydder alle sammen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-19",
+   "slug": "vikartime-sprak-skolestart-uke-19",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 19",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 19: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 19 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Hvilken bok velger vi? Vis fram to bildebøker. Bla langsomt i begge, og la barna si hva de ser. Så stiller alle seg ved den boka de helst vil høre. Den som får flest barn, leser dere på slutten. Den andre settes fram til neste gang."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-book-or-story-book",
+     "type": "K-744",
+     "pause": "Padle en båt sammen: fire tak på den ene siden, fire på den andre. Så legger båten til land."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-431"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Boka vi valgte: Les boka dere valgte i samlingen. Hold den så alle ser bildene. Spør etterpå: «Ble det slik dere trodde?» La tre barn vise bildet de likte best. Den andre boka står klar til neste gang."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-20",
+   "slug": "vikartime-sprak-skolestart-uke-20",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 20",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 20: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 20 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Motsatt dag: Du sier et ord, og barna viser det motsatte. «Stor!» Alle gjør seg små. «Fort!» Alle går sakte. «Høyt!» Alle hvisker. «Glad!» Alle ser sure ut. La to barn gi et ord. Slutt med «våken», så legger alle seg ned og sover."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:two-meanings",
+     "type": "K-909",
+     "pause": "Knyt hendene som steiner, og åpne dem som blomster. Gjør det fem ganger, saktere for hver gang."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331",
+     "spare": true,
+     "together": "Ekko: Klapp en liten rytme. Barna klapper den tilbake som et ekko. Klapp sterkt og svakt, langsomt og fort. La tre barn være den som begynner. Til slutt klapper dere bare med to fingrer."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-21",
+   "slug": "vikartime-sprak-skolestart-uke-21",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 21",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 21: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 21 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "spare": true,
+     "together": "Ja eller nei: Tenk på en ting i rommet. Barna spør, og du svarer bare ja eller nei: «Er den stor? Er den myk? Kan vi spise med den?» Etter ti spørsmål gjetter dere. Så tenker et barn på en ting og hvisker den til deg."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:place-words",
+     "type": "K-199",
+     "pause": "Fang en sommerfugl i lufta, hold den forsiktig, og la den fly igjen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en pingvin steg for steg",
+     "spare": true,
+     "together": "Regn på ryggen: Barna sitter i ring etter hverandre. Tegn vær med fingrene på ryggen til den foran: små dråper, tungt regn, vind og til slutt sol. Den som ikke vil bli tatt på, tegner været på sitt eget lår. Snu, så alle får prøve."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-22",
+   "slug": "vikartime-sprak-skolestart-uke-22",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 22",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 22: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 22 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Rimenavn: Si: «Jeg kjenner en bamse som heter Stein. Han kan stå på ett …» Barna fullfører: «bein!» Fortsett: «Jeg så en gris som danset på is. Jeg så en mus som bodde i et …» Lag et par nye sammen. Bruk aldri navn på barn i gruppa."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:say-it-right",
+     "type": "K-875",
+     "pause": "Gå på tå rundt bordet én gang, uten en lyd. Sett deg når du er framme."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-246"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "Fortellingen som vokser: Begynn: «Det var en gang en liten nøkkel som ingen visste hvor passet.» Et barn legger til en setning, så neste. Hjelp med «Og så?» Stopp etter åtte setninger, og finn slutten sammen. Fortell hele historien en gang til."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-23",
+   "slug": "vikartime-sprak-skolestart-uke-23",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 23",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 23: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 23 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Fortell om i dag: Hold opp en finger for hver del: hvem, hvor, hva. Fortell selv først: «Jeg gikk til barnehagen, og på veien så jeg en gravemaskin.» Så forteller et par barn noe de har sett i dag. Vis med fingrene hva vi har fått vite."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "pause": "Rist av dere snøen: fra håret, fra armene, fra støvlene. Så er vi inne i varmen igjen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:two-words-make-one",
+     "type": "K-915"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373",
+     "spare": true,
+     "together": "Eventyret i kroppen: Fortell et kjent eventyr kort. Alle spiller alt på stedet: De tramper over brua, er små, er store, brøler og løper. Slutt med at trollet sovner. Da sovner alle, og det er helt stille i rommet."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-24",
+   "slug": "vikartime-sprak-skolestart-uke-24",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 24",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 24: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 24 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en koala av enkle former",
+     "spare": true,
+     "together": "Sangen uten ord: Nynn begynnelsen av en sang barna kan. «Hvilken er det?» Syng den sammen. Nynn en til. Så får et barn nynne til de andre, gjerne sammen med en venn. Til slutt velger dere den fineste og synger den stående."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:follow-steps-in-order",
+     "type": "K-934",
+     "pause": "Reis dere, og strekk dere så lange som trær. Rist så hver arm og hvert bein. Sett dere stille ned igjen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "I parken"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Det fineste i dag: En ting går rundt i ringen, for eksempel en stein. Den som har den, sier noe som var fint i dag, eller sender den videre. Du begynner: «Jeg likte at dere viste meg hvor alt er.» Skriv ned to av tingene til de faste voksne."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-25",
+   "slug": "vikartime-sprak-skolestart-uke-25",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 25",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 25: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 25 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Hei på mange språk: Si «hei» på så mange språk som mulig. Spør barna: «Kan noen si hei på et annet språk?» Alle prøver sammen. Vink, bukk, og hils på naboen på den måten dere likte best. Ingen må svare, men mange kan mer enn vi tror."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme-and-beat-in-poems",
+     "type": "K-910"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:act-out-verbs",
+     "type": "K-935",
+     "pause": "Hopp ti ganger så lett som en ball. Legg hånda på magen, og pust rolig tre ganger."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Takk og ha det: Lær hverandre å si takk på flere språk: «thank you», «merci», «tak». Hvilke kan barna? Alle sier dem sammen. Avslutt med at hvert barn velger ett av ordene og sier det til deg når det går ut av ringen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-26",
+   "slug": "vikartime-sprak-skolestart-uke-26",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 26",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 26: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 26 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oppå, og tegn selv: en pelikan",
+     "spare": true,
+     "together": "Hopp ordet: Alle står. Si «el-e-fant», og hopp ett hopp for hver del. Ta «is», «sykkel» og «appelsin». Be barna gjette før dere hopper: «Blir det mange eller få hopp?» Til slutt hopper dere så stille som mus."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:ask-for-help",
+     "type": "K-932",
+     "pause": "Gå på stedet, først som en elefant og så som en mus. Så setter musa seg."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Bøker for to: Hvert par får ei bildebok og setter seg der de vil. De blar, ser og forteller hverandre. Du går rundt og lytter. Etter fem minutter viser tre par den siden de likte best. Rydd bøkene tilbake sammen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-27",
+   "slug": "vikartime-sprak-skolestart-uke-27",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 27",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 27: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 27 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366",
+     "spare": true,
+     "together": "Alle som …: Denne gangen bruker dere hele kroppen. «Alle som liker vann, svømmer med armene. Alle som har akt, suser ned bakken. Alle som er litt trøtte, gjesper.» La tre barn finne på hver sin."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:same-or-different-words",
+     "type": "K-914"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:real-life-word-connections",
+     "type": "K-936",
+     "pause": "Stå på ett bein og tell til fem sammen. Bytt bein. Den som vil, holder i bordet."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Stopp når musikken stopper: Syng eller sett på en sang. Barna danser. Når det blir stille, står alle som statuer. Si hva slags statue: et troll, en frosk, en som sover. Ingen er ute. Den siste sangen danser dere sakte, og så setter alle seg."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-28",
+   "slug": "vikartime-sprak-skolestart-uke-28",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 28",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 28: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 28 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "k403",
+     "title": "Tegn ferdig tegningen av et neshorn",
+     "spare": true,
+     "together": "Lang lyd: Si «sssol» og «mmmåne» med lang første lyd. «Hva hørte dere først?» Barna sier lyden, ikke navnet på bokstaven. Finn ting i rommet som begynner med mmm eller sss. Den som hører noe annet enn deg, får si ordet sakte en gang til."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535",
+     "pause": "Rull med skuldrene, vift med fingrene, og lag en stor geip. Rist det hele av dere."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-420",
+     "spare": true,
+     "together": "Jeg tar med i kofferten: «Jeg skal på tur, og i kofferten har jeg en sokk.» Neste barn sier det samme og legger til én ting. Alle hjelper hverandre med å huske. Etter seks ting pakker dere opp igjen og viser hver ting med hendene."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-29",
+   "slug": "vikartime-sprak-skolestart-uke-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 29",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 29: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 29 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357",
+     "spare": true,
+     "together": "Eventyr med feil i: Fortell om de tre bukkene, men si noe galt: «Under brua satt det en liten kanin.» Barna roper «Nei!» og retter på deg. Gjør fem feil. Den siste får et barn hviske til deg."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:onset-rime-blend",
+     "type": "K-908",
+     "pause": "Klapp på lårene som regn: først litt, så mye, så litt igjen. Til slutt er det helt stille."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205",
+     "spare": true,
+     "together": "Høytlesing med lyder: Les ei bildebok, og la barna lage lydene: vinden, ei dør som knirker, dyrene. Bli enige om et tegn for stille før dere begynner. Les den siste siden med så lav stemme at alle må lytte."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-30",
+   "slug": "vikartime-sprak-skolestart-uke-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 30",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 30: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 30 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211",
+     "spare": true,
+     "together": "Si hvem du er: Sett dere i ring på gulvet, og trill en myk ball til et barn. Si navnet ditt og én ting du liker: «Jeg heter Anna, og jeg liker suppe.» Barnet gjør det samme og triller ballen videre. Den som ikke vil si noe, triller bare ballen til neste."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911",
+     "pause": "Snu dere en gang rundt, ta på gulvet, ta mot taket, og sett dere."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Morgen på gården",
+     "spare": true,
+     "together": "Gåter til de andre: Si: «Den har fire bein, men den kan ikke gå.» Barna gjetter: stol eller bord. Begge er riktige. Hjelp et par barn med å lage en gåte om noe i rommet. Hvisk først, så er det bare dere to som vet svaret."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-31",
+   "slug": "vikartime-sprak-skolestart-uke-31",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 31",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 31: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 31 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213",
+     "spare": true,
+     "together": "Skilt på tur: Gå på rad gjennom rommet eller ut i gangen, og se etter skilt, bokstaver og tegn. «Hva forteller det oss?» Stopp ved tre av dem. Er det et tegn dere savner? Tegn det på et ark sammen, og heng det opp hvis de faste voksne synes det er greit."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:print-around-us",
+     "type": "K-905",
+     "pause": "Padle en båt sammen: fire tak på den ene siden, fire på den andre. Så legger båten til land."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206",
+     "spare": true,
+     "together": "Beskjed til de faste voksne: Barna forteller, og du skriver på et ark: «I dag har vi …» Les hver setning høyt mens du skriver, og pek på ordene. Alle som vil, setter et merke eller en tegning nederst. Heng arket ved døra."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-32",
+   "slug": "vikartime-sprak-skolestart-uke-32",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 32",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 32: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 32 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-396",
+     "pin": "k396",
+     "title": "Tegn en and steg for steg",
+     "spare": true,
+     "together": "Bildet som ble borte: La alle se lenge på et bilde i ei bildebok. Lukk boka. «Hva husker vi?» Hvert barn sier én ting. Åpne boka igjen, og se etter: Var alt med? Er det noe ingen la merke til?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:spoken-written-words",
+     "type": "K-738",
+     "pause": "Knyt hendene som steiner, og åpne dem som blomster. Gjør det fem ganger, saktere for hver gang."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-248"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204",
+     "spare": true,
+     "together": "Regla vi kan: Spør barna hvilken regle de kan best. Si den sammen, og klapp. Si den så til trampende føtter, og til slutt nesten uten lyd. Kan du en regle fra da du var liten? Lær dem den, én linje om gangen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-33",
+   "slug": "vikartime-sprak-skolestart-uke-33",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 33",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 33: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 33 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207",
+     "spare": true,
+     "together": "Hva er borte? Legg fem ting fra rommet på gulvet: en saks, en kloss, en blyant, en kopp og en pensel. Si navnene sammen. Legg et teppe over, og ta bort én ting i smug. Løft teppet: «Hva er borte?» Gjør det tre ganger, og la et barn få gjemme også."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:ways-to-send-a-message",
+     "type": "K-739",
+     "pause": "Fang en sommerfugl i lufta, hold den forsiktig, og la den fly igjen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:onset-rime-blend",
+     "type": "K-908"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:hygiene-habits",
+     "type": "K-380",
+     "spare": true,
+     "together": "Bygg sammen: Barna bygger noe av klosser to og to. Når tida er ute, går hele gruppa rundt. Hvert par sier hva det er. Er noen ikke ferdige, spør dere de faste voksne om det kan få stå til i morgen."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-34",
+   "slug": "vikartime-sprak-skolestart-uke-34",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 34",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 34: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 34 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en fisk av enkle former",
+     "spare": true,
+     "together": "Sant eller tull: Si noe om et dyr: «En snegle har huset med seg.» Er det sant, legger alle hendene på hodet. «En hest legger egg.» Er det tull, rister alle på hodet. Ta seks til. La så et barn si noe sant eller noe tullete."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:secret-code",
+     "type": "K-857",
+     "pause": "Gå på tå rundt bordet én gang, uten en lyd. Sett deg når du er framme."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "Visste du at …? Vis en side i ei bok om dyr eller ting. Les bare et par setninger. «Hva lærte vi nå?» La barna fortelle det til hverandre to og to: «Visste du at …?» Avslutt med den tingen flest syntes var rar."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-35",
+   "slug": "vikartime-sprak-skolestart-uke-35",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 35",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 35: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 35 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Hva kan det være? Hold fram en vanlig ting, for eksempel en kopp. «Dette er ingen kopp. Det er en hatt!» Sett den på hodet. Send den rundt. Hvert barn viser hva den kan være, og de andre sier hva de ser."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fact-text-key-details",
+     "type": "K-945",
+     "pause": "Rist av dere regnet: fra håret, fra armene, fra støvlene. Så er vi inne igjen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:finish-the-rhyme",
+     "type": "K-187"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322",
+     "spare": true,
+     "together": "Tegn i lufta: Tegn en ting i lufta med fingeren, stort og sakte: et hus, ei sol, en fisk. Barna gjetter. Så tegner et barn. Avslutt med å tegne en liten ting i hånda til naboen, hvis naboen vil. Klarer dere å gjette den?"
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-36",
+   "slug": "vikartime-sprak-skolestart-uke-36",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 36",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 36: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 36 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "spare": true,
+     "together": "Gjør det jeg sier: Gi en beskjed i to deler, rolig og bare én gang: «Ta deg på nesa, og så på kneet.» «Klapp to ganger, og sett deg.» Spør etter hver beskjed: «Hva kom først?» La et barn gi den neste."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:books-screens-sounds",
+     "type": "K-948",
+     "pause": "Reis dere, og strekk dere så lange som trær. Rist så hver arm og hvert bein. Sett dere stille ned igjen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-432"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oppå, og tegn selv: en tyrannosaurus rex",
+     "spare": true,
+     "together": "Leken vi vil lære bort: Et barn forklarer en lek for deg, som om du aldri har hørt om den. Gjør nøyaktig det barnet sier. Ble det riktig? De andre hjelper til. Lek den til tida er ute, inne eller ute."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-37",
+   "slug": "vikartime-sprak-skolestart-uke-37",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 37",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 37: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 37 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Åpne ører: Alle lukker øynene og er stille i et halvt minutt. «Hva hørte du?» Si alt sammen: vannet i springen, en stol, noen i gangen. Lag så en lyd bak ryggen: åpne en glidelås, bank med en blyant, riv et ark. Hvem kjenner den igjen?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:teach-a-game",
+     "type": "K-086"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:syllable-blend-take-away-swap",
+     "type": "K-912",
+     "pause": "Hopp ti ganger så lett som en ball. Legg hånda på magen, og pust rolig tre ganger."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357",
+     "spare": true,
+     "together": "Kims lek med lyder: Barna lukker øynene. Lag tre lyder etter hverandre: klapp, bank på gulvet, plystre. «Hva kom først?» Gjør det en gang til med nye lyder. Så er det et barn som lager to lyder til de andre."
+    }
+   ]
+  },
+  {
+   "id": "nos-uke-38",
+   "slug": "vikartime-sprak-skolestart-uke-38",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikaropplegg i språk før skolestart: uke 38",
+   "metaTitle": "Vikaropplegg språk før skolestart, uke 38: språklek",
+   "metaDescription": "Vikaropplegg i språk for året før skolestart, uke 38 i barnehageåret: 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201",
+     "spare": true,
+     "together": "Hvor er bamsen? Barna lukker øynene, og du setter en bamse et sted i rommet. «Hvor er den?» Barna svarer uten å peke: «Den er på hylla, ved siden av boka.» Den som fant den, setter bamsen et nytt sted."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:listen-and-follow-directions",
+     "type": "K-933"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:pictures-and-text",
+     "type": "K-946",
+     "pause": "Gå på stedet, først som en elefant og så som en mus. Så setter musa seg."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-425",
+     "title": "Bakeriet",
+     "spare": true,
+     "together": "Sommerregnet: Alle ligger på gulvet med lukkede øyne. Fortell langsomt: «Det regner lett. Dråpene faller på hendene dine, på magen, på nesa.» Vent mellom hver setning. Så kommer sola, og alt tørker. Barna setter seg opp når de er klare."
+    }
+   ]
+  },
+  {
+   "id": "no3-early",
+   "slug": "vikartime-norsk-3-trinn-starten-av-skolearet",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: starten av skoleåret",
+   "metaTitle": "Vikartime norsk 3. trinn: starten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 3. trinn tidlig i skoleåret: 45 minutter, 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-285",
+     "spare": true,
+     "together": "Overskriften først: Skriv overskriften «Hvalen som gikk seg bort» på tavla. Er det en fortelling eller en faktatekst? Hva tror dere den handler om, og hvilke ord venter dere å møte? Samle seks ord. Bytt så til «Slik puster hvalen», og gjør det samme."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-273"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Billett ut: Hver elev får en lapp og skriver ett ord den lærte eller brukte i dag. Samle lappene, og les fem av dem høyt uten navn. Klassen lager en setning med to av ordene. Læreren får lappene."
+    }
+   ]
+  },
+  {
+   "id": "no3-middle",
+   "slug": "vikartime-norsk-3-trinn-midten-av-skolearet",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: midten av skoleåret",
+   "metaTitle": "Vikartime norsk 3. trinn: midten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 3. trinn midt i skoleåret: 45 minutter, 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "spare": true,
+     "together": "Fortellingen med lyd: Begynn: «Klirr! Noe falt i kjelleren.» Hvem er der, og hva skjer? Fem elever legger til én setning hver. Den siste må løse problemet. Fortell så historien om igjen med en annen begynnelse, for eksempel at noen sier noe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:sin-or-hans",
+     "type": "G3-001"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:describe-the-setting",
+     "type": "G3-745",
+     "spare": true,
+     "together": "Ett dikt til: Les et dikt eller et vers fra ei bok i klasserommet to ganger. Hvilken linje likte dere best? Hvilke bilder så dere for dere? Finner dere ikke noe dikt, bruker dere en sang alle kan."
+    }
+   ]
+  },
+  {
+   "id": "no3-late",
+   "slug": "vikartime-norsk-3-trinn-slutten-av-skolearet",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: slutten av skoleåret",
+   "metaTitle": "Vikartime norsk 3. trinn: slutten av skoleåret",
+   "metaDescription": "Vikartime i norsk for 3. trinn mot slutten av skoleåret: 45 minutter, 2 arbeidsark og 2 i reserve, bare kjent stoff, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "spare": true,
+     "together": "I morgen: Skriv «I morgen» på tavla. Hver elev tenker ut en setning som begynner slik og sier hva som skal skje på skolen. Fire leser sin. Klassen hører etter om verbet kommer rett etter «i morgen». Prøv så med «Neste sommer»."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:answer-with-evidence",
+     "type": "G3-760"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:cursive-sentences",
+     "type": "G3-401",
+     "spare": true,
+     "together": "Hilsen til læreren: Klassen dikterer, og en elev eller du skriver: hva dere gjorde, hva som gikk godt, og hva dere vil gjøre mer av. Sjekk sammen: hilsen først, hele setninger, navnet på klassen til slutt."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-1",
+   "slug": "vikartime-norsk-3-trinn-uke-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 1",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 1: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 1: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-285",
+     "spare": true,
+     "together": "To sanne og én usann: Skriv tre setninger om deg selv på tavla, to som er sanne, og én som ikke er det. Klassen stemmer over hvilken som er usann. Så lager to elever som vil, sine egne. Alle forteller med hele setninger."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-273",
+     "title": "Leseforståelse: Ruben brekker armen"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Høytlesing: Velg ei bok fra klasserommet, og les høyt i fem minutter. Elevene kan tegne mens de lytter. Stopp der det er spennende, og spør: «Hva ville du gjort?» Legg et merke i boka, så læreren kan lese videre."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-2",
+   "slug": "vikartime-norsk-3-trinn-uke-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 2",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 2: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 2: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "spare": true,
+     "together": "Alfabetrekka: Seks elever skriver fornavnet sitt på tavla. Klassen sier hvilken rekkefølge navnene skal stå i. Hva gjør vi når to begynner på samme bokstav? Spør til slutt hvem som ville stått først og sist om hele klassen var med."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-rules",
+     "type": "G2-707"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:hard-words-detective",
+     "type": "G2-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "spare": true,
+     "together": "Dagens setning: Hver elev skriver én setning om timen, så pent den kan. Fire leser sin. Velg en setning sammen, skriv den på tavla, og la den stå til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-3",
+   "slug": "vikartime-norsk-3-trinn-uke-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 3",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 3: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 3: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275",
+     "spare": true,
+     "together": "Ordkjede: Si «fiskebolle». Neste ord må begynne med slutten av det forrige: bolledeig, deigrull. Hvor lang blir kjeden? Stopper det opp, begynner dere på nytt med «skolegård». Ordet må gå an å forklare, men det behøver ikke å stå i ordboka."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-271",
+     "title": "Leseforståelse: Maja går på skøyter"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:write-an-invitation",
+     "type": "G2-672",
+     "spare": true,
+     "together": "Hva hørte du: Sitt helt stille i ett minutt. Skriv så ned alle lydene dere hørte. Hvem har en lyd ingen andre skrev? Prøv en gang til. Er lydene de samme?"
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-4",
+   "slug": "vikartime-norsk-3-trinn-uke-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 4",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 4: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 4: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-334",
+     "spare": true,
+     "together": "Rykter: Hvisk en setning til den første i hver rekke: «Den trøtte katta til naboen sov i trillebåra.» Den går videre fra øre til øre, og den siste sier hva som kom fram. Skriv begge setningene på tavla. Hvilket ord forsvant først?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-707"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "spare": true,
+     "together": "Billett ut: Hver elev får en lapp og skriver ett ord den lærte eller brukte i dag. Samle lappene, og les fem av dem høyt uten navn. Klassen lager en setning med to av ordene. Læreren får lappene."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-5",
+   "slug": "vikartime-norsk-3-trinn-uke-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 5",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 5: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 5: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275",
+     "spare": true,
+     "together": "Overskriften først: Skriv overskriften «Hvalen som gikk seg bort» på tavla. Er det en fortelling eller en faktatekst? Hva tror dere den handler om, og hvilke ord venter dere å møte? Samle seks ord. Bytt så til «Slik puster hvalen», og gjør det samme."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:cursive-sentences",
+     "type": "G3-401"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:hard-words-detective",
+     "type": "G2-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:write-an-invitation",
+     "type": "G2-672",
+     "spare": true,
+     "together": "Stille lesing: Hver elev leser i sin egen bok i fem minutter. Den som ikke har ei bok, velger en fra hylla. Til slutt sier tre elever navnet på boka si og én ting som nettopp skjedde."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-6",
+   "slug": "vikartime-norsk-3-trinn-uke-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 6",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 6: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 6: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-317",
+     "spare": true,
+     "together": "Nøkkelord på tid: Fortell i ett minutt om noe du kan godt, for eksempel hvordan man baker brød. Elevene noterer bare tre ord. Etterpå forteller to elever det samme ved å se på ordene sine. Valgte de de samme?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:friendly-letter",
+     "type": "G2-673",
+     "spare": true,
+     "together": "Tegn det jeg leser: Les en beskrivelse høyt to ganger: «Tårnet er høyt og skjevt. Øverst er det et rundt vindu. Fra vinduet henger et langt rep.» Elevene tegner. Sammenlign tegningene to og to. Hva sto i teksten, og hva fant dere på selv?"
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-7",
+   "slug": "vikartime-norsk-3-trinn-uke-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 7",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 7: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 7: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286",
+     "spare": true,
+     "together": "Spørrestigen: Velg en ting i rommet. Klassen stiller spørsmål som begynner på hva, hvor, når, hvem, hvordan og hvorfor, ett av hvert. Hvilke spørsmål gir de lengste svarene? Skriv det beste på tavla."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:central-message",
+     "type": "G3-740"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:cursive-sentences",
+     "type": "G3-401"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:write-an-instruction",
+     "type": "G2-741",
+     "title": "Skriv en oppskrift: slik gjør du Skriv oppskriften til bildene. 1 Se på bildene. Hva lager vi?",
+     "spare": true,
+     "together": "Billett ut: Hver elev får en lapp og skriver ett ord den lærte eller brukte i dag. Samle lappene, og les fem av dem høyt uten navn. Klassen lager en setning med to av ordene. Læreren får lappene."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-8",
+   "slug": "vikartime-norsk-3-trinn-uke-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 8",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 8: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 8: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-317",
+     "spare": true,
+     "together": "Sola skinner på alle som: Si «Sola skinner på alle som liker suppe.» De det gjelder, reiser seg og setter seg igjen. Fortsett med «alle som kan plystre» og «alle som har spist frukt i dag». Så finner elevene på neste setning. Hold dere til ting det er greit å fortelle."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:short-o-for-aa",
+     "type": "G2-179"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:friendly-letter",
+     "type": "G2-673",
+     "spare": true,
+     "together": "Tre ord om teksten: Velg teksten på et av arkene. Hver elev skriver de tre viktigste ordene. Hvilke ord går igjen hos mange? Skriv dem på tavla, og la en elev fortelle hele teksten med dem."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-9",
+   "slug": "vikartime-norsk-3-trinn-uke-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 9",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 9: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 9: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "spare": true,
+     "together": "Fakta eller mening: Si en setning. Kan den sjekkes, reiser elevene seg. Er det noe noen synes, blir de sittende. «Mjøsa er en innsjø.» «Mjøsa er flott.» «Onsdag kommer etter tirsdag.» Så lager elevene en setning hver til læringsvennen."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:silent-t-and-g",
+     "type": "G2-177"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:write-an-instruction",
+     "type": "G2-741",
+     "title": "Skriv en oppskrift: slik gjør du Skriv oppskriften til bildene. 1 Se på bildene. Hva lager vi?",
+     "spare": true,
+     "together": "Tegn det jeg leser: Les en beskrivelse høyt to ganger: «Tårnet er høyt og skjevt. Øverst er det et rundt vindu. Fra vinduet henger et langt rep.» Elevene tegner. Sammenlign tegningene to og to. Hva sto i teksten, og hva fant dere på selv?"
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-10",
+   "slug": "vikartime-norsk-3-trinn-uke-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 10",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 10: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 10: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286",
+     "spare": true,
+     "together": "Sammenligningen: Skriv en katt, en buss og et fjell på tavla. Klassen lager så mange setninger som mulig der to av dem sammenlignes: «Bussen er tyngre enn katta.» Hvilket ord må til når du sammenligner alle tre?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-532"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "spare": true,
+     "together": "Gåten på tavla: «Jo lenger jeg står og lyser, jo kortere blir jeg.» Et stearinlys. «Jeg er lett som ei fjær, men ingen klarer å holde meg lenge.» Pusten. Gi dem tid til å tenke. Så lager to og to en gåte om noe i rommet, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-11",
+   "slug": "vikartime-norsk-3-trinn-uke-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 11",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 11: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 11: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-four-forms",
+     "type": "G3-151",
+     "spare": true,
+     "together": "Verb på vei: Et barn går over gulvet på en måte det velger selv. Klassen sier hva det gjør, og så hva det gjorde: «Hun lister seg. Hun listet seg.» Fire barn får prøve. Finn ett verb til som ikke er brukt."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:central-message",
+     "type": "G3-740"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-386",
+     "spare": true,
+     "together": "Tre ord om teksten: Velg teksten på et av arkene. Hver elev skriver de tre viktigste ordene. Hvilke ord går igjen hos mange? Skriv dem på tavla, og la en elev fortelle hele teksten med dem."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-12",
+   "slug": "vikartime-norsk-3-trinn-uke-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 12",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 12: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 12: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-336",
+     "spare": true,
+     "together": "I morgen: Skriv «I morgen» på tavla. Hver elev tenker ut en setning som begynner slik og sier hva som skal skje på skolen. Fire leser sin. Klassen hører etter om verbet kommer rett etter «i morgen». Prøv så med «Neste sommer»."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:describe-the-setting",
+     "type": "G3-745"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "spare": true,
+     "together": "Ros med innhold: Tenk på noe en annen gjorde bra i timen, og si akkurat hva det var: «Du forklarte det en gang til.» Begynn selv. Tre eller fire er nok. Så rydder alle."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-13",
+   "slug": "vikartime-norsk-3-trinn-uke-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 13",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 13: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 13: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-287",
+     "spare": true,
+     "together": "Fortellingen med lyd: Begynn: «Klirr! Noe falt i kjelleren.» Hvem er der, og hva skjer? Fem elever legger til én setning hver. Den siste må løse problemet. Fortell så historien om igjen med en annen begynnelse, for eksempel at noen sier noe."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:past-tense-endings",
+     "type": "G3-152"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-386",
+     "spare": true,
+     "together": "Gåten på tavla: «Jo lenger jeg står og lyser, jo kortere blir jeg.» Et stearinlys. «Jeg er lett som ei fjær, men ingen klarer å holde meg lenge.» Pusten. Gi dem tid til å tenke. Så lager to og to en gåte om noe i rommet, og klassen gjetter."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-14",
+   "slug": "vikartime-norsk-3-trinn-uke-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 14",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 14: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 14: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-336",
+     "spare": true,
+     "together": "Ord i ordet: Skriv SOMMERFUGL på tavla. Hvilke ord kan vi lage av bokstavene? Sol, ur, gul og mer. To og to skriver i tre minutter, og hver bokstav brukes bare så mange ganger den står der. Hvert par leser det lengste ordet sitt."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:sin-or-hans",
+     "type": "G3-001"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-532"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:describe-the-setting",
+     "type": "G3-745",
+     "spare": true,
+     "together": "Hva skjer på neste side: Les den første siden i ei bok ingen kjenner. Elevene skriver én setning om hva de tror skjer videre. Les neste side, og sammenlign. Boka blir liggende framme."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-15",
+   "slug": "vikartime-norsk-3-trinn-uke-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 15",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 15: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 15: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-287",
+     "spare": true,
+     "together": "Si det med tegn: Skriv en setning uten tegn på tavla: «kommer du hjem nå». Hvor mange tegn passer til slutt? Klassen leser den som et spørsmål, og så som noe man roper. Prøv det samme med «det brenner i ovnen»."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-endings",
+     "type": "G3-837"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-385",
+     "spare": true,
+     "together": "Ros med innhold: Tenk på noe en annen gjorde bra i timen, og si akkurat hva det var: «Du forklarte det en gang til.» Begynn selv. Tre eller fire er nok. Så rydder alle."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-16",
+   "slug": "vikartime-norsk-3-trinn-uke-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 16",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 16: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 16: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-335",
+     "spare": true,
+     "together": "Handleturen: «Jeg gikk til butikken og kjøpte brød, saft og en spade.» Neste elev sier alt om igjen og legger til én ting. Klassen lager et lite hopp med fingeren der kommaet skal stå. Stopp på sju ting, og begynn på nytt."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:sin-or-hans",
+     "type": "G3-001"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:central-message",
+     "type": "G3-740"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "spare": true,
+     "together": "Replikken: Skriv «Jeg visste det» på tavla. Fire elever sier det etter tur: glad, sur, redd og stolt. Klassen gjetter hvilken det er. Hva gjorde stemmen? Lag en ny replikk sammen, og prøv igjen."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-17",
+   "slug": "vikartime-norsk-3-trinn-uke-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 17",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 17: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 17: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:find-a-book-in-the-library",
+     "type": "G3-269",
+     "spare": true,
+     "together": "Tre ønsker: Klassen har funnet ei lampe som oppfyller tre ønsker, men ønskene må være til nytte for flere enn en selv. To og to blir enige om ett. Samle fire forslag på tavla, og stem. Avslutt med å si hva som kunne gått galt i et eventyr."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:folk-tale-features",
+     "type": "G3-751"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:past-tense-endings",
+     "type": "G3-152"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-385",
+     "spare": true,
+     "together": "Hva skjer på neste side: Les den første siden i ei bok ingen kjenner. Elevene skriver én setning om hva de tror skjer videre. Les neste side, og sammenlign. Boka blir liggende framme."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-18",
+   "slug": "vikartime-norsk-3-trinn-uke-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 18",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 18: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 18: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "spare": true,
+     "together": "Handleturen: «Jeg gikk til butikken og kjøpte brød, saft og en spade.» Neste elev sier alt om igjen og legger til én ting. Klassen lager et lite hopp med fingeren der kommaet skal stå. Stopp på sju ting, og begynn på nytt."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:kinds-of-traditional-tales",
+     "type": "G3-979"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-533"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:read-cursive",
+     "type": "G2-387",
+     "spare": true,
+     "together": "Ett dikt til: Les et dikt eller et vers fra ei bok i klasserommet to ganger. Hvilken linje likte dere best? Hvilke bilder så dere for dere? Finner dere ikke noe dikt, bruker dere en sang alle kan."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-19",
+   "slug": "vikartime-norsk-3-trinn-uke-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 19",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 19: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 19: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-335",
+     "spare": true,
+     "together": "Som en …: Skriv «Månen er rund som en …» på tavla. Samle fem forslag, også de rare. Gjør det samme med «Vinden høres ut som …» og «Snøen føles som …». Klassen velger de to bildene som er lettest å se for seg."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:tales-from-around-the-world",
+     "type": "G3-752"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:comma-before-men",
+     "type": "G3-156"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746",
+     "spare": true,
+     "together": "Replikken: Skriv «Jeg visste det» på tavla. Fire elever sier det etter tur: glad, sur, redd og stolt. Klassen gjetter hvilken det er. Hva gjorde stemmen? Lag en ny replikk sammen, og prøv igjen."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-20",
+   "slug": "vikartime-norsk-3-trinn-uke-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 20",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 20: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 20: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:find-a-book-in-the-library",
+     "type": "G3-269",
+     "spare": true,
+     "together": "Skrivefeilen: Skriv «Hun liker og hoppe.» på tavla. Én liten ting er galt. Hvem finner den, og hvordan kan vi huske det neste gang? Lag en ny setning med samme feil sammen, og la en elev rette den."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:story-opening",
+     "type": "G3-744",
+     "spare": true,
+     "together": "Ett dikt til: Les et dikt eller et vers fra ei bok i klasserommet to ganger. Hvilken linje likte dere best? Hvilke bilder så dere for dere? Finner dere ikke noe dikt, bruker dere en sang alle kan."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-21",
+   "slug": "vikartime-norsk-3-trinn-uke-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 21",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 21: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 21: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769",
+     "spare": true,
+     "together": "Som en …: Skriv «Månen er rund som en …» på tavla. Samle fem forslag, også de rare. Gjør det samme med «Vinden høres ut som …» og «Snøen føles som …». Klassen velger de to bildene som er lettest å se for seg."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746",
+     "spare": true,
+     "together": "Fem på fem: Finn fem ting i rommet på fem stille minutter: noe med dobbel konsonant i navnet, noe med tre stavelser, noe som begynner med s, noe som er sammensatt, og noe som er vanskelig å skrive. Sammenlign listene."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-22",
+   "slug": "vikartime-norsk-3-trinn-uke-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 22",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 22: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 22: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:find-a-book-in-the-library",
+     "type": "G3-269",
+     "spare": true,
+     "together": "Hilsen fra Norge: Hvordan sier dere hei, takk og ha det hjemme hos dere? Samle alle måtene, også dialekter og andre språk, og skriv dem på tavla slik de høres ut. Klassen leser dem i kor. Den som heller vil lytte, gjør det."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:e-or-ae",
+     "type": "G3-153"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:kinds-of-traditional-tales",
+     "type": "G3-979"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:story-opening",
+     "type": "G3-744",
+     "spare": true,
+     "together": "Hva hørte du: Sitt helt stille i ett minutt. Skriv så ned alle lydene dere hørte. Hvem har en lyd ingen andre skrev? Prøv en gang til. Er lydene de samme?"
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-23",
+   "slug": "vikartime-norsk-3-trinn-uke-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 23",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 23: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 23: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "spare": true,
+     "together": "Skrivefeilen: Skriv «Hun liker og hoppe.» på tavla. Én liten ting er galt. Hvem finner den, og hvordan kan vi huske det neste gang? Lag en ny setning med samme feil sammen, og la en elev rette den."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:compound-nouns-and-linking-letters",
+     "type": "G3-441"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:tales-from-around-the-world",
+     "type": "G3-752"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746",
+     "spare": true,
+     "together": "Fem på fem: Finn fem ting i rommet på fem stille minutter: noe med dobbel konsonant i navnet, noe med tre stavelser, noe som begynner med s, noe som er sammensatt, og noe som er vanskelig å skrive. Sammenlign listene."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-24",
+   "slug": "vikartime-norsk-3-trinn-uke-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 24",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 24: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 24: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:e-or-ae",
+     "type": "G3-153",
+     "spare": true,
+     "together": "Hilsen fra Norge: Hvordan sier dere hei, takk og ha det hjemme hos dere? Samle alle måtene, også dialekter og andre språk, og skriv dem på tavla slik de høres ut. Klassen leser dem i kor. Den som heller vil lytte, gjør det."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:bokmaal-nynorsk-words",
+     "type": "G3-159"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:comma-before-men",
+     "type": "G3-156"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:story-opening",
+     "type": "G3-744",
+     "spare": true,
+     "together": "Nytt ord i dag: Hvilket ord i dag var nytt eller uvanlig? Skriv det på tavla. Tre elever lager en setning med det. Kan dere bruke det igjen før skolen er slutt? Læreren får ordet i morgen."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-25",
+   "slug": "vikartime-norsk-3-trinn-uke-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 25",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 25: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 25: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "spare": true,
+     "together": "Ordfamilien: Skriv «venn» på tavla. Hvilke ord er i slekt med det? Vennlig, uvenn, venninne, vennskap. Lag et tre med ordene som greiner. Gjør det samme med «skriv». Hvilken familie blir størst på to minutter?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:read-nynorsk",
+     "type": "G3-161"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-533"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Sammenhengende skrift: store bokstaver A, B, C og D",
+     "spare": true,
+     "together": "Dagens setning: Hver elev skriver én setning om timen, så pent den kan. Fire leser sin. Velg en setning sammen, skriv den på tavla, og la den stå til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-26",
+   "slug": "vikartime-norsk-3-trinn-uke-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 26",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 26: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 26: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:e-or-ae",
+     "type": "G3-153",
+     "spare": true,
+     "together": "Hvor mange måter: Fire elever går over gulvet etter tur: en lister seg, en tramper, en rusler og en haster. Klassen finner ordet. Hvilke ord finnes for å snakke? Samle seks på tavla, og si «god morgen» på den måten."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:nordic-neighbours",
+     "type": "G3-162"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:joining-words",
+     "type": "G3-971"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:verb-table",
+     "type": "G3-163",
+     "spare": true,
+     "together": "Nytt ord i dag: Hvilket ord i dag var nytt eller uvanlig? Skriv det på tavla. Tre elever lager en setning med det. Kan dere bruke det igjen før skolen er slutt? Læreren får ordet i morgen."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-27",
+   "slug": "vikartime-norsk-3-trinn-uke-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 27",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 27: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 27: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:bokmaal-nynorsk-words",
+     "type": "G3-159",
+     "spare": true,
+     "together": "Ordfamilien: Skriv «venn» på tavla. Hvilke ord er i slekt med det? Vennlig, uvenn, venninne, vennskap. Lag et tre med ordene som greiner. Gjør det samme med «skriv». Hvilken familie blir størst på to minutter?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:answer-with-evidence",
+     "type": "G3-760"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-384",
+     "title": "Sammenhengende skrift: store bokstaver E, F, G og H",
+     "spare": true,
+     "together": "Visste du at: To og to finner én ting de vet om et dyr, et land eller en maskin, og sier den slik: «Visste du at …?» Er noen i tvil, skriver dere spørsmålet på tavla. Da kan klassen finne det ut sammen med læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-28",
+   "slug": "vikartime-norsk-3-trinn-uke-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 28",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 28: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 28: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:adjective-suffixes-ig-lich",
+     "type": "G3-984",
+     "spare": true,
+     "together": "Hvem har skrevet det: Skriv på tavla: «Kjøp to, betal for én!», «Det var en gang en smed» og «Potetplanten er giftig.» Hvor kan setningene stå, og hva vil den som skrev dem? Elevene lager én setning til av hver sort."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:kinds-of-traditional-tales",
+     "type": "G3-979"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:verb-table",
+     "type": "G3-163",
+     "spare": true,
+     "together": "Høytlesing: Velg ei bok fra klasserommet, og les høyt i fem minutter. Elevene kan tegne mens de lytter. Stopp der det er spennende, og spør: «Hva ville du gjort?» Legg et merke i boka, så læreren kan lese videre."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-29",
+   "slug": "vikartime-norsk-3-trinn-uke-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 29",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 29: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 29: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:bokmaal-nynorsk-words",
+     "type": "G3-159",
+     "spare": true,
+     "together": "Hvor mange måter: Fire elever går over gulvet etter tur: en lister seg, en tramper, en rusler og en haster. Klassen finner ordet. Hvilke ord finnes for å snakke? Samle seks på tavla, og si «god morgen» på den måten."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:tales-from-around-the-world",
+     "type": "G3-752"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-377",
+     "title": "Sammenhengende skrift: små bokstaver n, m og r",
+     "spare": true,
+     "together": "Visste du at: To og to finner én ting de vet om et dyr, et land eller en maskin, og sier den slik: «Visste du at …?» Er noen i tvil, skriver dere spørsmålet på tavla. Da kan klassen finne det ut sammen med læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-30",
+   "slug": "vikartime-norsk-3-trinn-uke-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 30",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 30: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 30: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "spare": true,
+     "together": "For og mot: Skriv «Alle bør ha gymsko på hele dagen» på tavla. Den ene halvdelen av klassen finner grunner for, den andre grunner mot, uansett hva de selv mener. To fra hver side sier sin grunn. Så bytter dere side."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:wordplay",
+     "type": "G3-157"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:comma-before-men",
+     "type": "G3-156"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:verb-table",
+     "type": "G3-163",
+     "spare": true,
+     "together": "En ting jeg lærte, en ting jeg lurer på: Elevene tenker i ett minutt og forteller det til læringsvennen. To par sier hva vennen sa, ikke hva de selv mente. Skriv ett av spørsmålene til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-31",
+   "slug": "vikartime-norsk-3-trinn-uke-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 31",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 31: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 31: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "Hvem har skrevet det: Skriv på tavla: «Kjøp to, betal for én!», «Det var en gang en smed» og «Potetplanten er giftig.» Hvor kan setningene stå, og hva vil den som skrev dem? Elevene lager én setning til av hver sort."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-765"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cursive-writing",
+     "type": "G2-377",
+     "title": "Sammenhengende skrift: små bokstaver v, w og x",
+     "spare": true,
+     "together": "Stille lesing: Hver elev leser i sin egen bok i fem minutter. Den som ikke har ei bok, velger en fra hylla. Til slutt sier tre elever navnet på boka si og én ting som nettopp skjedde."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-32",
+   "slug": "vikartime-norsk-3-trinn-uke-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 32",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 32: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 32: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397",
+     "spare": true,
+     "together": "Samme sak, ny leser: Du har glemt lua di på bussen. Hva skriver du til en venn, og hva skriver du til busselskapet? Lag begge meldingene sammen på tavla. Hvilke ord måtte dere bytte ut?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:give-and-follow-directions",
+     "type": "G3-775"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:compound-nouns-and-linking-letters",
+     "type": "G3-441"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:wordplay",
+     "type": "G3-157",
+     "spare": true,
+     "together": "En ting jeg lærte, en ting jeg lurer på: Elevene tenker i ett minutt og forteller det til læringsvennen. To par sier hva vennen sa, ikke hva de selv mente. Skriv ett av spørsmålene til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-33",
+   "slug": "vikartime-norsk-3-trinn-uke-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 33",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 33: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 33: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399",
+     "spare": true,
+     "together": "For og mot: Skriv «Alle bør ha gymsko på hele dagen» på tavla. Den ene halvdelen av klassen finner grunner for, den andre grunner mot, uansett hva de selv mener. To fra hver side sier sin grunn. Så bytter dere side."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:write-for-a-reader",
+     "type": "G3-704"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:plural-nouns",
+     "type": "G3-533"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:pronouns",
+     "type": "G2-354",
+     "spare": true,
+     "together": "Visste du at: To og to finner én ting de vet om et dyr, et land eller en maskin, og sier den slik: «Visste du at …?» Er noen i tvil, skriver dere spørsmålet på tavla. Da kan klassen finne det ut sammen med læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-34",
+   "slug": "vikartime-norsk-3-trinn-uke-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 34",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 34: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 34: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742",
+     "spare": true,
+     "together": "Samme sak, ny leser: Du har glemt lua di på bussen. Hva skriver du til en venn, og hva skriver du til busselskapet? Lag begge meldingene sammen på tavla. Hvilke ord måtte dere bytte ut?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:give-and-follow-directions",
+     "type": "G3-775"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:double-consonant-before-ending",
+     "type": "G3-154"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:wordplay",
+     "type": "G3-157",
+     "spare": true,
+     "together": "Hilsen til læreren: Klassen dikterer, og en elev eller du skriver: hva dere gjorde, hva som gikk godt, og hva dere vil gjøre mer av. Sjekk sammen: hilsen først, hele setninger, navnet på klassen til slutt."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-35",
+   "slug": "vikartime-norsk-3-trinn-uke-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 35",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 35: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 35: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:och-or-att",
+     "type": "G3-759",
+     "spare": true,
+     "together": "Lyd uten ord: Tegneserier er fulle av ord som splæsj, pang og bzzz. Hvilket ord passer til en dør i vinden, en frosk i vannet og en støvsuger? Finn på nye ord, skriv dem med store bokstaver, og les dem med stemmen de fortjener."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:song-lyrics",
+     "type": "G3-158"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:pronouns",
+     "type": "G2-354",
+     "spare": true,
+     "together": "En ting jeg lærte, en ting jeg lurer på: Elevene tenker i ett minutt og forteller det til læringsvennen. To par sier hva vennen sa, ikke hva de selv mente. Skriv ett av spørsmålene til læreren."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-36",
+   "slug": "vikartime-norsk-3-trinn-uke-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 36",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 36: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 36: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742",
+     "spare": true,
+     "together": "Tre ønsker: Klassen har funnet ei lampe som oppfyller tre ønsker, men ønskene må være til nytte for flere enn en selv. To og to blir enige om ett. Samle fire forslag på tavla, og stem. Avslutt med å si hva som kunne gått galt i et eventyr."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:kind-words-online",
+     "type": "G3-816"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:compound-nouns-and-linking-letters",
+     "type": "G3-441"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:comics-and-picture-books",
+     "type": "G3-758",
+     "spare": true,
+     "together": "Sommerlista: Hver elev foreslår noe å lese når det er fri: ei bok, en tegneserie, en oppskrift eller en brosjyre fra et sted. Skriv ti forslag på tavla. Hvem har lyst til å prøve noe nytt?"
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-37",
+   "slug": "vikartime-norsk-3-trinn-uke-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 37",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 37: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 37: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:och-or-att",
+     "type": "G3-759",
+     "spare": true,
+     "together": "Lyd uten ord: Tegneserier er fulle av ord som splæsj, pang og bzzz. Hvilket ord passer til en dør i vinden, en frosk i vannet og en støvsuger? Finn på nye ord, skriv dem med store bokstaver, og les dem med stemmen de fortjener."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:song-lyrics",
+     "type": "G3-158"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:make-a-poster",
+     "type": "G3-783"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-768",
+     "spare": true,
+     "together": "Hilsen til læreren: Klassen dikterer, og en elev eller du skriver: hva dere gjorde, hva som gikk godt, og hva dere vil gjøre mer av. Sjekk sammen: hilsen først, hele setninger, navnet på klassen til slutt."
+    }
+   ]
+  },
+  {
+   "id": "no3-uke-38",
+   "slug": "vikartime-norsk-3-trinn-uke-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i norsk, 3. trinn: skoleuke 38",
+   "metaTitle": "Vikartime norsk 3. trinn, skoleuke 38: repetisjon",
+   "metaDescription": "Vikartime i norsk for 3. trinn, skoleuke 38: 45 minutter, 2 arbeidsark og 2 i reserve, bare det klassen har lært, med gjennomgang til vikaren.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742",
+     "spare": true,
+     "together": "Si det med tegn: Skriv en setning uten tegn på tavla: «kommer du hjem nå». Hvor mange tegn passer til slutt? Klassen leser den som et spørsmål, og så som noe man roper. Prøv det samme med «det brenner i ovnen»."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:read-nynorsk",
+     "type": "G3-161"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:revise-a-story",
+     "type": "G3-750",
+     "spare": true,
+     "together": "Sommerlista: Hver elev foreslår noe å lese når det er fri: ei bok, en tegneserie, en oppskrift eller en brosjyre fra et sted. Skriv ti forslag på tavla. Hvem har lyst til å prøve noe nytt?"
     }
    ]
   }

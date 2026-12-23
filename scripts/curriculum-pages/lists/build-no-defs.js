@@ -33,12 +33,14 @@ const PAGES = [
   },
   // (2026-12-22, no-units-1 and no-units-2) the emner of 1. and 2. trinn
   {
-    id: 'lk20-norsk', registry: 'no', framework: 'lk20-norsk', partsTitle: 'Norsk', subject: 'ela', grades: ['1-2'], gradeLabel: '1. og 2. trinn',
+    id: 'lk20-norsk', registry: 'no', framework: 'lk20-norsk', partsTitle: 'Norsk', subject: 'ela', grades: ['1-2', '3-4'], gradeLabel: '1.–3. trinn',
     slug: 'kompetansemal-norsk-1-2-trinn',
-    title: 'Kompetansemål i norsk etter 2. trinn, med økter til 1. og 2. trinn',
-    metaTitle: 'Kompetansemål norsk 1.–2. trinn (LK20), med økter',
-    metaDescription: 'Alle kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: lesing, skriving, rettskriving og muntlig.',
+    title: 'Kompetansemål i norsk etter 2. og 4. trinn, med økter til 1.–3. trinn',
+    metaTitle: 'Kompetansemål norsk etter 2. og 4. trinn (LK20), med økter',
+    metaDescription: 'Kompetansemålene i norsk etter 2. og 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: lesing, skriving, rettskriving, nynorsk og muntlig.',
   },
+  // (no-units-k) the language year of the barnehage
+  {"id":"rammeplan-kommunikasjon-sprak-tekst","registry":"no","framework":"rammeplan-barnehagen","areas":["RP.9.1"],"partsTitle":"Fagområdet","subject":"literacy","grades":["P"],"unitGrades":["K"],"gradeLabel":"barnehagens siste år","slug":"rammeplan-kommunikasjon-sprak-og-tekst","title":"Kommunikasjon, språk og tekst i rammeplanen, med øktene våre til de eldste barna i barnehagen","metaTitle":"Kommunikasjon, språk og tekst i rammeplanen: økter","metaDescription":"Fagområdet kommunikasjon, språk og tekst i Rammeplan for barnehagen, punkt for punkt, med øktene våre: rim, lyder, samtale, bøker og lekeskrift.","notGoals":{"RP.9.1.8":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.9":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.10":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.11":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»"}},
   {
     id: 'rammeplan-antall-rom-form', registry: 'no', framework: 'rammeplan-barnehagen', areas: ['RP.9.5'], partsTitle: 'Fagområdet', subject: 'math', grades: ['P'], gradeLabel: 'barnehagens siste år',
     slug: 'rammeplan-antall-rom-og-form',

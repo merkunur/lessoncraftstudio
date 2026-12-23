@@ -58,6 +58,8 @@ const readDirection = (type, title, text) => {
 };
 // (fr-units-world-k, 2026-12-22) read on the page by hand: the song of the page stands right after the direction
 const HAND = { fr: { 'lecture-de-consignes-k086-2': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'lecture-de-consignes-k086-4': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.' } }[loc] || {};
+// native pages with a direction in quite other words than the type's; each read on its printed page (2026-12-23)
+const SEEN = { nl: 'G1-167 G1-168 G1-173 G1-591 G1-624 G1-882 K-664'.split(' ') }[loc] || [];
 const out = {}, bad = [];
 for (const b of plan) {
   const f = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text', textName(loc, b.core) + '.txt');
@@ -80,7 +82,7 @@ for (const b of plan) {
   if (best && loc === 'fr' && bare(best) === bare(own)) continue;
   // the same number of sentences and most of the words of the type's own direction, or it is no direction
   const w = new Set(own.toLowerCase().split(/\P{L}+/u)), n = best ? best.toLowerCase().split(/\P{L}+/u).filter((x) => x && w.has(x)).length : 0;
-  if (!best || n < 4) bad.push(b.type + ' ' + b.core + ': ' + (best || text.slice(0, 120)));
+  if (!best || (n < 4 && !SEEN.includes(b.type))) bad.push(b.type + ' ' + b.core + ': ' + (best || text.slice(0, 120)));
   else out[b.core] = best;
 }
 all.$comment = 'The direction printed on a page where it is not its worksheet type\'s (written by scripts/sub-plans/page-instructions.js from the printed text of the pages; read by assemble.js).';

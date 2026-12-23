@@ -23,7 +23,7 @@ module.exports = {
       objective: 'Barna finner venstre og høyre side av en strek og hva som er inni og utenfor en stor figur, og setter ring rundt hvert bilde på stedet som nevnes.',
       note: {
         mistake: 'Venstre og høyre er vanskeligst: mange finner riktig side bare når de står vendt samme vei som deg. Arket ber om ring rundt HVERT bilde på venstre side eller inni figuren, men mange stopper etter det første. Bilder som ligger tett ved streken rundt figuren, blir ofte tatt med som om de var inni.',
-        words: 'Stå med ryggen til klassen, så din venstre side er deres venstre side, og si: «Sett fingeren på streken. Skyv den hit. Dette er VENSTRE side.» Et klistremerke på venstre hånd den første uka hjelper mange. For inni: «Inni er innenfor streken, som dyrene inne i et gjerde. Er bildet inne i gjerdet eller ute?»',
+        words: 'Stå med ryggen til gruppa, så din venstre side er deres venstre side, og si: «Sett fingeren på streken. Skyv den hit. Dette er VENSTRE side.» Et klistremerke på venstre hånd den første uka hjelper mange. For inni: «Inni er innenfor streken, som dyrene inne i et gjerde. Er bildet inne i gjerdet eller ute?»',
         watch: 'Et barn som blander venstre og høyre, men kan på, under og ved siden av, trenger flere runder med streken, ikke med esken. Spør etter noen av ringene: «Hvorfor er den inni?», og lytt etter om barnet viser til streken rundt figuren.',
       },
     },
@@ -41,8 +41,8 @@ module.exports = {
       objective: 'Barna setter ring rundt det lengste bildet i hver rad og rundt alle de store bildene i en blandet gruppe.',
       note: {
         mistake: 'For «lengst» velger mange det bildet som er størst eller rekker lengst ut på arket, ikke det som er lengst fra ende til ende. Når hvert stort bilde skal ha ring, stopper mange etter det første, fordi de er vant til at det bare er ett svar.',
-        words: 'Legg to blyanter eller to tau på pulten og spør: «Hvilken er lengst? Hvordan kan vi være sikre?» Vis at endene må starte på samme sted: «Vi legger dem side om side, med endene mot samme kant.» På det andre arket sier du: «Her er det flere store. Finn ALLE, og la de små være.»',
-        watch: 'Spør barnet hvordan det vet at noe er lengst, og lytt etter «den rekker lenger» eller «jeg la dem inntil hverandre». Ta en runde med lengder i klasserommet etterpå: Hvem har lengst blyant? Er hoppetauet lengre enn pulten? Da måler og snakker barna om lengde i en praktisk situasjon.',
+        words: 'Legg to blyanter eller to tau på bordet og spør: «Hvilken er lengst? Hvordan kan vi være sikre?» Vis at endene må starte på samme sted: «Vi legger dem side om side, med endene mot samme kant.» På det andre arket sier du: «Her er det flere store. Finn ALLE, og la de små være.»',
+        watch: 'Spør barnet hvordan det vet at noe er lengst, og lytt etter «den rekker lenger» eller «jeg la dem inntil hverandre». Ta en runde med lengder i rommet etterpå: Hvem har lengst blyant? Er hoppetauet lengre enn bordet? Da måler og snakker barna om lengde i en praktisk situasjon.',
       },
     },
     'K:order-by-size': {
@@ -50,7 +50,7 @@ module.exports = {
       objective: 'Barna ordner tre og fem bilder etter størrelse og nummererer dem fra 1 (minst) til 3 eller 5 (størst).',
       note: {
         mistake: 'Med tre bilder finner barna det minste og det største og gjetter på det i midten. Med fem får de endene riktig og blander midten, eller de nummererer fra venstre mot høyre uten å se på størrelsen.',
-        words: 'Si: «Finn den minste. Den får 1. Se på dem som er igjen. Hvilken er minst NÅ?» Bruk «mindre enn» og «større enn»: «Koppen er større enn skjeen og mindre enn kjelen.» Ordne gjerne ekte ting på pulten først, før dere tar arket.',
+        words: 'Si: «Finn den minste. Den får 1. Se på dem som er igjen. Hvilken er minst NÅ?» Bruk «mindre enn» og «større enn»: «Koppen er større enn skjeen og mindre enn kjelen.» Ordne gjerne ekte ting på bordet først, før dere tar arket.',
         watch: 'Se hvem som begynner på nytt med «den minste av dem som er igjen» hver gang. Det barnet har en metode og kan ta fem bilder; den som gjetter, blir på arket med tre.',
       },
     },
@@ -59,7 +59,7 @@ module.exports = {
       objective: 'Barna ordner fire bilder etter høyde og nummererer dem fra 1 (lavest) til 4 (høyest).',
       note: {
         mistake: 'Barna nummererer fra venstre mot høyre uten å se på høyden, eller de blander høy og stor og gir 4 til det bredeste bildet. Når to bilder er nesten like høye, gjetter de.',
-        words: 'Still fire barn på rad og ordne dem fra lavest til høyest sammen med klassen: «Hvem er lavest? Hun får 1. Hvem er lavest av dem som er igjen?» På arket sier du: «Se fra bunnen og opp.» Bruk «lavere enn» og «høyere enn».',
+        words: 'Still fire barn på rad og ordne dem fra lavest til høyest sammen med gruppa: «Hvem er lavest? Hun får 1. Hvem er lavest av dem som er igjen?» På arket sier du: «Se fra bunnen og opp.» Bruk «lavere enn» og «høyere enn».',
         watch: 'Se på de to bildene som er nesten like høye: der ser du hvem som sammenligner og hvem som gjetter. La barnet legge en blyant vannrett over toppen av de to bildene for å se hvilket som rekker høyest.',
       },
     },
@@ -77,7 +77,7 @@ module.exports = {
       objective: 'Barna ser på en blandet gruppe bilder, teller hver sort for seg og skriver hvor mange det er av hver.',
       note: {
         mistake: 'Barna teller alt på arket som én gruppe, eller de teller én sort og mister oversikten fordi bildene står hulter til bulter. Et bilde blir talt to ganger eller ikke i det hele tatt.',
-        words: 'Sorter ekte ting først, for eksempel en kurv med kongler, steiner og blader fra skolegården. Si: «Nå teller vi bare konglene. Er dette en kongle? Da får den et kryss.» Lær barna å krysse av eller sette en prikk på hvert bilde de har talt. Spør etterpå: «Hvilken sort er det flest av?»',
+        words: 'Sorter ekte ting først, for eksempel en kurv med kongler, steiner og blader dere har funnet ute. Si: «Nå teller vi bare konglene. Er dette en kongle? Da får den et kryss.» Lær barna å krysse av eller sette en prikk på hvert bilde de har talt. Spør etterpå: «Hvilken sort er det flest av?»',
         watch: 'Se hvem som merker det de har talt. Den som merker og likevel får feil tall, har et telleproblem: tell høyt sammen og ta på hvert merke. Den som ikke merker, har et oversiktsproblem: gi barnet en fargeblyant og be om et kryss på hvert bilde som er talt.',
       },
     },
@@ -116,7 +116,7 @@ module.exports = {
       note: {
         mistake: 'Barna teller riktig, men skriver et annet tall enn det siste de sa, eller de teller på nytt og får et nytt svar. I tierruta teller mange hver prikk fra 1, også når den øverste raden er full.',
         words: 'Si: «Hvor mange? Skriv det siste tallet du sa.» På tierruta sier du: «Den øverste raden er full. Det er fem. Seks, sju.» Spør: «Hvor mange ruter er tomme? Hvor mange er det da?»',
-        watch: 'Se hvem som sier «fem» med en gang ved en full rad. Et speilvendt 3 eller 7 i svaret er et skrivespørsmål, ikke en tellefeil; det tas i timene der vi skriver tallene.',
+        watch: 'Se hvem som sier «fem» med en gang ved en full rad. Et speilvendt 3 eller 7 i svaret er et skrivespørsmål, ikke en tellefeil; det tar dere når dere skriver tallene.',
       },
     },
     'K:count-out-n': {
@@ -152,7 +152,7 @@ module.exports = {
       note: {
         mistake: 'Barna tegner 8 som to sirkler oppå hverandre og 9 som en ball med en pinne satt på. 5 blir skrevet i feil rekkefølge, med hatten først. 6 og 9 blir byttet, og speilvendt 7 er vanlig.',
         words: 'Fortsett med reglene, for eksempel for 5: «Ned, rundt, og så hatten på.» For 8: «Start øverst, lag en s, og gå rett tilbake opp.» Spør før hvert nytt tall: «Hvor er den oransje prikken? Hvilken vei går pilen?»',
-        watch: 'På arket med 0 til 9 ser du om formene fra forrige time holder. Merk deg hvilke tall hvert barn skriver nedenfra, og øv på dem i lufta før neste ark.',
+        watch: 'På arket med 0 til 9 ser du om formene fra forrige økt holder. Merk deg hvilke tall hvert barn skriver nedenfra, og øv på dem i lufta før neste ark.',
       },
     },
     'K:numeral-formation#tallene-til-10-2': {
@@ -235,7 +235,7 @@ module.exports = {
       note: {
         mistake: 'Barna teller i smug før de gjetter, fordi de vil ha rett. Eller de sier et vilt tall («hundre») for åtte ting. Begge deler viser at et anslag ennå ikke er et tankesteg for dem.',
         words: 'Si: «Et godt gjett heter et ANSLAG i matematikken. Et anslag er ikke en telling. Se, tenk og si: nærmere 5 eller nærmere 20?» Etter tellingen: «Var anslaget ditt nær? Det trenger ikke være likt.» Ros gode anslag, ikke bare de som traff.',
-        watch: 'Se hvem som endrer ringen etter tellingen. Si til klassen at anslaget står som det står; tellingen er et annet svar. Legg merke til hvem som bruker en gruppe de kjenner («det ser ut som en full tierrute»).',
+        watch: 'Se hvem som endrer ringen etter tellingen. Si til gruppa at anslaget står som det står; tellingen er et annet svar. Legg merke til hvem som bruker en gruppe de kjenner («det ser ut som en full tierrute»).',
       },
     },
     'K:tally-marks': {
@@ -253,7 +253,7 @@ module.exports = {
       note: {
         mistake: 'Barna setter ring rundt navnet som ser lengst ut fordi bokstavene er store eller spredt, ikke det med flest bokstaver. Noen skriver to bokstaver i en rute eller hopper over ruter, og da blir tellingen feil.',
         words: 'Si: «Én bokstav i hver rute. Tell rutene du har skrevet i.» Spør: «Hvem har flest bokstaver? Hvor mange flere?» La to barn legge arkene under hverandre, rute mot rute, så de ser hvilke bokstaver som er uten makker.',
-        watch: 'Se hvem som teller rutene og hvem som ser på hvor langt navnet er. Har to navn like mange bokstaver, er det et godt øyeblikk for «like mange». Lag gjerne en oversikt på tavla etterpå over hvor mange bokstaver navnene i klassen har.',
+        watch: 'Se hvem som teller rutene og hvem som ser på hvor langt navnet er. Har to navn like mange bokstaver, er det et godt øyeblikk for «like mange». Lag gjerne en oversikt på et stort ark etterpå over hvor mange bokstaver navnene i gruppa har.',
       },
     },
 
@@ -281,8 +281,8 @@ module.exports = {
       objective: 'Barna ser på bilder av ting fra hverdagen og fargelegger figuren tingen har: sirkel eller rektangel.',
       note: {
         mistake: 'Barna tenker på hva tingen er, ikke hvilken form den har: en klokke er «klokke» og ikke sirkel. Ting som er nesten runde eller har avrundede hjørner, gjør dem usikre, og noen fargelegger begge figurene for å være sikre.',
-        words: 'Gå på figurjakt i klasserommet og skolegården før arket: «Hvilken figur har døra? Klokka? Tavla?» Si: «Følg kanten med fingeren. Er den rund hele veien rundt? Da er det en sirkel. Har den fire rette sider og fire hjørner? Da er det et rektangel.»',
-        watch: 'Lytt etter om barnet forklarer med kanten og hjørnene. La barna tegne tre ting de finner på skolen og si hvilken figur hver ting har, og snakk om hvordan de kan sortere tingene.',
+        words: 'Gå på figurjakt inne og ute før arket: «Hvilken figur har døra? Klokka? Vinduet?» Si: «Følg kanten med fingeren. Er den rund hele veien rundt? Da er det en sirkel. Har den fire rette sider og fire hjørner? Da er det et rektangel.»',
+        watch: 'Lytt etter om barnet forklarer med kanten og hjørnene. La barna tegne tre ting de finner i barnehagen og si hvilken figur hver ting har, og snakk om hvordan de kan sortere tingene.',
       },
     },
     'K:count-sides': {
@@ -300,7 +300,7 @@ module.exports = {
       note: {
         mistake: 'Barna legger en brikke slik den kom ut av arket og gir opp når den ikke passer. De tenker ikke på å snu den eller vende den. På tegnearket tegner de en strek der ingen brikker kan møtes.',
         words: 'Si: «Snu den. Vend den. Skyv den.» Si hva som skjedde: «To små trekanter ble et kvadrat.» Spør: «Hvilken brikke fyller dette hjørnet? Hvilken side på brikken er den lange?»',
-        watch: 'Se hvem som snur en brikke før de ber om hjelp. Saksen hører med i denne timen: et barn som klipper av et hjørne, får ikke brikkene til å passe, så klipp ut settene på forhånd til barn som ennå ikke klipper langs en strek.',
+        watch: 'Se hvem som snur en brikke før de ber om hjelp. Saksen hører med i denne økta: et barn som klipper av et hjørne, får ikke brikkene til å passe, så klipp ut settene på forhånd til barn som ennå ikke klipper langs en strek.',
       },
     },
     'K:shape-naming#geometriske-figurer': {
@@ -318,7 +318,7 @@ module.exports = {
       note: {
         mistake: 'Barna kaller en ball en sirkel og en eske et kvadrat: romfiguren får navnet på den flate siden sin. På papiret er alt tegnet flatt, så tegningen av en kube blir sortert som flat.',
         words: 'Si: «En flat figur ligger flatt som et ark; den har ingen tykkelse. En romfigur kan du holde i hånda; den tar plass.» Hold opp en ekte eske: «Dette er en romfigur. Siden er et rektangel.» Spør: «Kan du løfte den? Kan du fylle den?»',
-        watch: 'Lytt etter barn som kaller en ball en sirkel eller en kube et kvadrat. Ha ekte ting på pulten; tegninger av romfigurer er vanskelige å lese for barn som ikke har holdt i dem.',
+        watch: 'Lytt etter barn som kaller en ball en sirkel eller en kube et kvadrat. Ha ekte ting på bordet; tegninger av romfigurer er vanskelige å lese for barn som ikke har holdt i dem.',
       },
     },
     '2:solids-in-real-life': {
@@ -327,7 +327,7 @@ module.exports = {
       note: {
         mistake: 'Barna kobler etter størrelse eller farge, eller etter én ting: alt som er spisst, er en kjegle, så pyramide og kjegle blir blandet. En boks som ligger på siden, blir ikke sett som en sylinder. Noen kaller fortsatt ballen en sirkel og esken et kvadrat.',
         words: 'Gi hver romfigur en ting: «En boks er en sylinder. En ball er en kule. En kremmerhuslue er en kjegle.» Spør hva som skiller to av dem: «Kjeglen har en rund bunn og en buet side. Pyramiden har en bunn med rette sider og hjørner, og de andre sidene er trekanter.»',
-        watch: 'Gå på romfigurjakt i klasserommet og la barna si hvert navn høyt. Sjekk kjegle og pyramide, og kube og prisme; det er parene barna blander.',
+        watch: 'Gå på romfigurjakt i rommet og la barna si hvert navn høyt. Sjekk kjegle og pyramide, og kube og prisme; det er parene barna blander.',
       },
     },
     'K:mirror-image': {
@@ -346,7 +346,7 @@ module.exports = {
       objective: 'Barna leser et mønster høyt, finner enheten som gjentar seg og setter ring rundt det som kommer etter, i mønstre med to og tre deler.',
       note: {
         mistake: 'Barna ser bare på det siste bildet og velger et som er forskjellig fra det. Det fungerer i et mønster med to deler, men ikke med tre. Andre velger det første bildet i rekka hver gang.',
-        words: 'Les mønsteret høyt sammen og pek: «eple, pære, eple, pære, eple …» Stopp og la klassen si det neste. Spør: «Hvilken del kommer igjen og igjen?» Kall den «enheten som gjentar seg».',
+        words: 'Les mønsteret høyt sammen og pek: «eple, pære, eple, pære, eple …» Stopp og la barna si det neste. Spør: «Hvilken del kommer igjen og igjen?» Kall den «enheten som gjentar seg».',
         watch: 'Se hvem som kan si enheten («eple, pære»), ikke bare det neste bildet. Et barn som leser rekka riktig og setter ring rundt feil bilde, sluttet å lese før det så på valgene: la barnet lese rekka igjen, si det neste ordet høyt og først da lete etter det blant valgene.',
       },
     },
@@ -382,7 +382,7 @@ module.exports = {
       objective: 'Barna setter bildene i en gruppe sammen to og to og sier at tallet er et partall når alle har en makker, og et oddetall når én blir til overs.',
       note: {
         mistake: 'Barna setter ring rundt tre bilder sammen eller glemmer et bilde som står langt unna. Da ender de med én til overs som ikke skulle vært der, eller ingen til overs når det skulle vært én.',
-        words: 'Si: «To og to. Har alle en makker?» Gi det navn: «Ingen er til overs. Seks er et PARTALL.» «Én er til overs. Sju er et ODDETALL.» Still klassen opp to og to: «Går klassen opp i par i dag?»',
+        words: 'Si: «To og to. Har alle en makker?» Gi det navn: «Ingen er til overs. Seks er et PARTALL.» «Én er til overs. Sju er et ODDETALL.» Still gruppa opp to og to: «Går gruppa opp i par i dag?»',
         watch: 'Sjekk at hver ring har nøyaktig to bilder. Dette er en første smak på partall og oddetall, som kommer igjen i 1. trinn: målet nå er nøyaktig pardannelse, ikke å kunne utenat hvilke tall som er oddetall.',
       },
     },
@@ -391,7 +391,7 @@ module.exports = {
       objective: 'Barna sier de sju ukedagene i rekkefølge fra mandag og nummererer dem fra 1 til 7.',
       note: {
         mistake: 'Barna kan si ukedagene som en regle, men kan ikke starte i midten: spør du hva som kommer etter onsdag, begynner de på mandag. Tirsdag og torsdag blir blandet fordi begge begynner på t, og lørdag og søndag fordi de ligner og kommer sist.',
-        words: 'Spør hver morgen: «Hvilken dag er det i dag? Hvilken dag var det i går? Hvilken dag er det i morgen?» Pek på ordene mens klassen sier dem. For tirsdag og torsdag: «Se på bokstav nummer to: TI-rsdag og TO-rsdag.»',
+        words: 'Spør hver morgen: «Hvilken dag er det i dag? Hvilken dag var det i går? Hvilken dag er det i morgen?» Pek på ordene mens barna sier dem. For tirsdag og torsdag: «Se på bokstav nummer to: TI-rsdag og TO-rsdag.»',
         watch: 'Se hvem som må ta hele regla for hvert svar. Les dagene på arket høyt sammen før barna nummererer; de fleste kjenner dem igjen på forbokstaven, ikke ved å lese.',
       },
     },
@@ -403,7 +403,7 @@ module.exports = {
       note: {
         mistake: 'Barna skriver sifrene i den rekkefølgen de hører dem: i «tretten» hører de tre først og skriver 31, og sytten blir 71. Noen skriver 20 som 02.',
         words: 'Si: «Tretten: først 1, så 3. Ettallet står for tieren.» Pek nedover arket: «Alle tallene her begynner med 1, bortsett fra det siste. Hva begynner 20 med?» Fortsett å spørre: «Hvor er den oransje prikken?»',
-        watch: 'Se på rekkefølgen barnet skriver sifrene i: den som skriver 3 først og klemmer inn 1 foran, har tenkt tretten som tre og ti. Se etter snudde sifre når barna skriver tallene selv i senere timer.',
+        watch: 'Se på rekkefølgen barnet skriver sifrene i: den som skriver 3 først og klemmer inn 1 foran, har tenkt tretten som tre og ti. Se etter snudde sifre når barna skriver tallene selv senere.',
       },
     },
     'K:count-how-many#tallene-til-20': {
@@ -438,7 +438,7 @@ module.exports = {
       objective: 'Barna trekker strek fra prikk til prikk i riktig rekkefølge til bildet kommer fram, og bruker tallrekka helt til 20.',
       note: {
         mistake: 'Når tallene går over ti, leter barna etter 21 når de skal til 12, eller går til den nærmeste prikken. Noen hopper over et tall og merker det først når bildet blir rart.',
-        words: 'Si tallet du står på og det neste høyt: «Fjorten. Hva kommer etter? Femten. Finn femten FØR du tegner.» Ha en tallstripe til 20 på pulten, så barnet kan se rekkefølgen.',
+        words: 'Si tallet du står på og det neste høyt: «Fjorten. Hva kommer etter? Femten. Finn femten FØR du tegner.» Ha en tallstripe til 20 på bordet, så barnet kan se rekkefølgen.',
         watch: 'Når bildet blir skjevt, teller dere langs strekene sammen for å finne hvor rekkefølgen brøt. Den som klarer seg uten tallstripa etter ti, kan tallrekka til 20.',
       },
     },
@@ -541,7 +541,7 @@ module.exports = {
       objective: 'Barna legger to grupper sammen, teller alle og skriver hvor mange det er til sammen.',
       note: {
         mistake: 'Barna teller den første gruppen, begynner på 1 igjen for den andre og skriver det andre tallet. De teller to grupper, men slår dem ennå ikke sammen.',
-        words: 'Si: «Her er tre. Her er to. Skyv dem sammen. Hvor mange er det TIL SAMMEN?» Tell over mellomrommet uten å stoppe: «en, to, tre … fire, fem.» Si og skriv setningen på tavla: «Tre og to er fem. Tre pluss to er lik fem: 3 + 2 = 5.» Bruk «til sammen» og «i alt» om svaret.',
+        words: 'Si: «Her er tre. Her er to. Skyv dem sammen. Hvor mange er det TIL SAMMEN?» Tell over mellomrommet uten å stoppe: «en, to, tre … fire, fem.» Si og skriv setningen på et stort ark: «Tre og to er fem. Tre pluss to er lik fem: 3 + 2 = 5.» Bruk «til sammen» og «i alt» om svaret.',
         watch: 'Se hva som skjer ved mellomrommet mellom gruppene. Den som fortsetter å telle, har slått dem sammen. Den som sier det første tallet og teller videre fra det, bruker allerede en strategi fra 1. trinn; la barnet gjøre det.',
       },
     },
@@ -550,7 +550,7 @@ module.exports = {
       objective: 'Barna ser på en tierrute der noen prikker er strøket over, teller prikkene som er igjen og skriver hvor mange det er.',
       note: {
         mistake: 'Barna teller alle prikkene, overstrøket eller ikke, og skriver tallet de begynte med. Andre teller de overstrøkne og skriver hvor mange som ble tatt bort, ikke hvor mange som er igjen.',
-        words: 'Si: «Sju prikker. To er strøket over; de er borte. Tell dem som fortsatt er der.» Si setningen og skriv den på tavla: «Sju, ta bort to, er fem: 7 − 2 = 5.» Spør: «Hvilket tall forteller hvor mange som er igjen?»',
+        words: 'Si: «Sju prikker. To er strøket over; de er borte. Tell dem som fortsatt er der.» Si setningen og skriv den på et stort ark: «Sju, ta bort to, er fem: 7 − 2 = 5.» Spør: «Hvilket tall forteller hvor mange som er igjen?»',
         watch: 'Se hvilke prikker barnet tar på når det teller. Med ekte brikker på en tierrute av papir skyver barnet de som tas bort, ut av ruta, så bare de som er igjen ligger der.',
       },
     },
@@ -569,7 +569,7 @@ module.exports = {
       note: {
         mistake: 'Barna bruker lang tid på fine tegninger og mister tallene underveis, eller de tegner bare den ene gruppen. Noen tegner riktig, men skriver det siste tallet de hørte i stedet for svaret.',
         words: 'Si: «En regnetegning går fort: en ring eller en strek for hver ting.» Les fortellingen igjen mens barnet tegner: «Tegn tre. Nå kommer to til. Tegn dem.» Når noen går bort: «Tegn sju. To går. Stryk over to. Hvor mange er IGJEN?» Spør: «Hvor viser tegningen din svaret?»',
-        watch: 'Be barnet fortelle om tegningen sin. Den som kan peke på gruppene og si hva som skjedde, har forstått fortellingen. La barna til slutt finne på en egen regnefortelling fra lek eller friminutt til en makker.',
+        watch: 'Be barnet fortelle om tegningen sin. Den som kan peke på gruppene og si hva som skjedde, har forstått fortellingen. La barna til slutt finne på en egen regnefortelling fra leken til en venn.',
       },
     },
     'K:fact-fluency-colour-code': {
@@ -597,7 +597,7 @@ module.exports = {
       objective: 'Barna deler 6 og 7 i to deler, fargelegger delene i rødt og blått og skriver delen som mangler i tallvennene.',
       note: {
         mistake: 'Barna fargelegger annenhver rute eller begynner i begge ender, så de to delene ikke synes som to grupper. I tallvennene legger noen fortsatt sammen de to tallene de ser og skriver et tall større enn det hele.',
-        words: 'Si: «Først alle de røde, så alle de blå. Da ser vi de to delene.» Si: «Seks kan deles på mange måter: fem og én, fire og to, tre og tre.» Ha seks brikker i en kopp, rist og tøm dem på pulten: «Hvor mange landet på hver side?»',
+        words: 'Si: «Først alle de røde, så alle de blå. Da ser vi de to delene.» Si: «Seks kan deles på mange måter: fem og én, fire og to, tre og tre.» Ha seks brikker i en kopp, rist og tøm dem på bordet: «Hvor mange landet på hver side?»',
         watch: 'Se hvem som finner en ny måte ved å flytte én brikke: «fire og to, så tre og tre». Det barnet ser sammenhengen mellom delene og er klar for 8 og 9.',
       },
     },
@@ -625,7 +625,7 @@ module.exports = {
       note: {
         mistake: 'Barna skriver hvor mange de ser, ikke hvor mange som gjemmer seg, eller de legger sammen tallet i sirkelen og dem de ser. På fargeleggingsarket fargelegger noen hele ruta i én farge.',
         words: 'Lek det først med en ekte kopp: «Det er sju i alt. Jeg ser fire. Hvor mange er under koppen?» Si: «Fire og hvor mange er sju? Fem, seks, sju. Tre.» Løft koppen og sjekk sammen.',
-        watch: 'Se hvem som teller videre fra dem de ser, og hvem som må tegne alle og stryke over. Den som svarer med en tallvenn den kan, gjør akkurat det timen handler om.',
+        watch: 'Se hvem som teller videre fra dem de ser, og hvem som må tegne alle og stryke over. Den som svarer med en tallvenn den kan, gjør akkurat det økta handler om.',
       },
     },
     '1:make-10': {
@@ -633,7 +633,7 @@ module.exports = {
       objective: 'Barna finner hvor mange prikker som mangler for å lage 10, og hvor mange som gjemmer seg under koppen når det er 10 i alt.',
       note: {
         mistake: 'Barna kan 5 og 5 og 9 og 1, men teller fra 1 for de andre parene. Mange ser ikke at 3 og 7 og 7 og 3 er samme par.',
-        words: 'Spør: «Hva passer sammen med 6 for å bli 10?» I tierruta: «Seks er fulle. Hvor mange er tomme?» Kall de to tallene tiervenner og skriv dem på tavla etter hvert som dere finner dem.',
+        words: 'Spør: «Hva passer sammen med 6 for å bli 10?» I tierruta: «Seks er fulle. Hvor mange er tomme?» Kall de to tallene tiervenner og skriv dem på et stort ark etter hvert som dere finner dem.',
         watch: 'Se hvem som svarer ut fra de tomme rutene uten å telle de fulle igjen. De barna kan gå videre til koppen uten tierrute; de andre blir med tierruta.',
       },
     },

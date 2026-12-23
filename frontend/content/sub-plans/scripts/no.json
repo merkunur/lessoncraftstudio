@@ -260,7 +260,7 @@
    "stuck": "Eleven kan skrive over hvert hopp hvor langt det er, og under linja hvor det lander. Legg sammen hoppene til slutt: Er alt som skulle bort, tatt med?"
   },
   "1:ordinal-numbers": {
-   "say": "«Dyrene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
+   "say": "«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»",
    "first": "La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.",
    "stuck": "Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde»."
   },
@@ -730,6 +730,36 @@
      "first": "Skriv 2, en tom rute og 4 på tavla. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
      "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Tallrekka på tavla er god hjelp."
     }
+   },
+   "byPage": {
+    "hundrerute-k021-3": {
+     "first": "Tegn tre ruter på et stort ark og skriv 5 i den midterste. Tell sammen: «En, to, tre, fire, fem, seks.» Spør: «Hva sa vi rett før fem? Hva sa vi rett etter?» Skriv tallene, og gjør første rad sammen.",
+     "stuck": "Skriv tallrekka på et stort ark. Barnet legger en finger på tallet fra arket og ser på begge sider av fingeren. La barnet hviske tallene fra 1 hvis det hjelper."
+    },
+    "hundrerute-k021-4": {
+     "first": "Tegn tre ruter på et stort ark og skriv 5 i den midterste. Tell sammen: «En, to, tre, fire, fem, seks.» Spør: «Hva sa vi rett før fem? Hva sa vi rett etter?» Skriv tallene, og gjør første rad sammen.",
+     "stuck": "Skriv tallrekka på et stort ark. Barnet legger en finger på tallet fra arket og ser på begge sider av fingeren. La barnet hviske tallene fra 1 hvis det hjelper."
+    },
+    "hundrerute-k021-5": {
+     "first": "Tegn tre ruter på et stort ark og skriv 5 i den midterste. Tell sammen: «En, to, tre, fire, fem, seks.» Spør: «Hva sa vi rett før fem? Hva sa vi rett etter?» Skriv tallene, og gjør første rad sammen.",
+     "stuck": "Skriv tallrekka på et stort ark. Barnet legger en finger på tallet fra arket og ser på begge sider av fingeren. La barnet hviske tallene fra 1 hvis det hjelper."
+    },
+    "hundrerute-k022-3": {
+     "first": "Skriv 2, en tom rute og 4 på et stort ark. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
+     "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Ei tallrekke på et stort ark er god hjelp."
+    },
+    "hundrerute-k022-4": {
+     "first": "Skriv 2, en tom rute og 4 på et stort ark. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
+     "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Ei tallrekke på et stort ark er god hjelp."
+    },
+    "hundrerute-k022-5": {
+     "first": "Skriv 2, en tom rute og 4 på et stort ark. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
+     "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Ei tallrekke på et stort ark er god hjelp."
+    },
+    "hundrerute-k022-6": {
+     "first": "Skriv 2, en tom rute og 4 på et stort ark. Tell sammen: «En, to, tre, fire.» Spør: «Hvilket tall sa vi mellom to og fire?» Gjør så første rad på arket sammen.",
+     "stuck": "Barnet kan telle videre fra det første tallet, ett steg om gangen, og stoppe før det siste. Ei tallrekke på et stort ark er god hjelp."
+    }
    }
   },
   "K:combine-groups": {
@@ -757,6 +787,32 @@
      "first": "Legg to klosser i en haug og fem i en annen. «Hvor er det flest? Og hvor er det færrest?» La barna peke. Ta så den øverste oppgaven i fellesskap.",
      "stuck": "Barnet teller hver gruppe og sier tallene høyt: Hvilket tall kommer først når vi teller? Der er det færrest. Bryr barnet seg om hvor store bildene er, minner du om å telle."
     }
+   },
+   "byPage": {
+    "sammenligne-mengder-dyr-k008": {
+     "first": "Tegn to prikker til venstre på et stort ark og fire til høyre. Trekk strek fra én prikk til én prikk: «Her blir det prikker til overs. Da er det flest her.» Så gjør dere det samme på arket."
+    },
+    "sammenligne-mengder-frukter-k008": {
+     "first": "Tegn to prikker til venstre på et stort ark og fire til høyre. Trekk strek fra én prikk til én prikk: «Her blir det prikker til overs. Da er det flest her.» Så gjør dere det samme på arket."
+    },
+    "sammenligne-mengder-kjoretoy-k010": {
+     "first": "Tegn tre grupper med prikker på et stort ark: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Ta så den øverste i fellesskap."
+    },
+    "sammenligne-mengder-leker-k010": {
+     "first": "Tegn tre grupper med prikker på et stort ark: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Ta så den øverste i fellesskap."
+    },
+    "sammenligne-tall-k606-3": {
+     "first": "Skriv 3 og 5 på et stort ark. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen."
+    },
+    "sammenligne-tall-k606-4": {
+     "first": "Skriv 3 og 5 på et stort ark. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen."
+    },
+    "sammenligne-tall-k606-5": {
+     "first": "Skriv 3 og 5 på et stort ark. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen."
+    },
+    "sammenligne-tall-k606": {
+     "first": "Skriv 3 og 5 på et stort ark. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen."
+    }
    }
   },
   "K:compare-size-extremes": {
@@ -783,6 +839,17 @@
      "say": "«Noen bilder er store, og noen er små. Sett ring rundt alle de STORE. De små lar du være i fred.»",
      "first": "Legg fram en stor og en liten bok. Spør: «Hvilken er stor?» Pek så på to bilder på arket, og la barna si «stor» eller «liten». Finn det første store bildet sammen.",
      "stuck": "Barnet kan ta én rad om gangen og si «stor» eller «liten» høyt til hvert bilde. Ringen kommer når det sier «stor»."
+    }
+   },
+   "byPage": {
+    "sammenligne-storrelser-former-k032": {
+     "first": "Tegn tre sirkler på et stort ark: en liten, en stor og en midt imellom. Spør: «Hvilken er størst?» Sammenlign to og to, og sett ring rundt den største. Gjør første rad sammen."
+    },
+    "sammenligne-storrelser-leker-k032": {
+     "first": "Tegn tre sirkler på et stort ark: en liten, en stor og en midt imellom. Spør: «Hvilken er størst?» Sammenlign to og to, og sett ring rundt den største. Gjør første rad sammen."
+    },
+    "sammenligne-storrelser-k079": {
+     "first": "Tegn tre firkanter i ulik størrelse på et stort ark. Spør: «Hvilken er størst? Hvilken er minst?» Sett ring rundt den største. Se så på den øverste raden i fellesskap."
     }
    }
   },
@@ -816,6 +883,25 @@
      "first": "Tell den første gruppa høyt i fellesskap, rad for rad. Tegn en strek etter to hele rader: «Så langt er det ti.» Tell videre: elleve, tolv … Skriv tallet på tavla.",
      "stuck": "To hele rader er alltid ti. Dekk dem til med et papir, si «ti» og tell videre på bildene som er igjen."
     }
+   },
+   "byPage": {
+    "telle-bilder-dyr-k002": {
+     "stuck": "Be barnet sette en liten strek på hvert bilde det har telt. Kjenner det ikke igjen tallet, teller det seg fram på ei tallrekke."
+    },
+    "telle-bilder-frukter-k002": {
+     "stuck": "Be barnet sette en liten strek på hvert bilde det har telt. Kjenner det ikke igjen tallet, teller det seg fram på ei tallrekke."
+    },
+    "tierramme-kjoretoy-k004": {
+     "first": "Tegn en tierrute på et stort ark: to rader med fem ruter. Fyll den øverste raden med prikker og sett to i den neste. «Fem … seks, sju.» Gjør første oppgave sammen."
+    },
+    "telle-bilder-former-k006": {
+     "first": "Tell bildene i første rute sammen, og sett en liten strek på hvert bilde dere har telt. Spør: «Hvor mange er det?» Skriv tallet på et stort ark, og la alle skrive det selv i ruta.",
+     "stuck": "Barnet kan krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på ei tallrekke."
+    },
+    "telle-bilder-leker-k006": {
+     "first": "Tell bildene i første rute sammen, og sett en liten strek på hvert bilde dere har telt. Spør: «Hvor mange er det?» Skriv tallet på et stort ark, og la alle skrive det selv i ruta.",
+     "stuck": "Barnet kan krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på ei tallrekke."
+    }
    }
   },
   "K:count-on": {
@@ -833,6 +919,11 @@
      "first": "Tegn en tierrute på tavla og skriv 6 over. Tegn prikker mens dere teller høyt, først den øverste raden og så én til. Gjør første oppgave på arket sammen.",
      "stuck": "Barnet kan si tallet, tegne én prikk for hvert tall det teller, og stoppe. Tell prikkene en gang til sammen før dere går videre."
     }
+   },
+   "byPage": {
+    "tierramme-k005": {
+     "first": "Tegn en tierrute på et stort ark og skriv 6 over. Tegn prikker mens dere teller høyt, først den øverste raden og så én til. Gjør første oppgave på arket sammen."
+    }
    }
   },
   "K:count-sides": {
@@ -844,6 +935,20 @@
      "say": "«Tell sidene på hver figur. Hver kasse nederst har et tall. Trekk en strek fra figuren til kassa med riktig antall sider.»",
      "first": "Les tallene på kassene sammen. Tell sidene på den første figuren, og spør: «Hvilken kasse hører den til i?» Trekk streken.",
      "stuck": "La eleven skrive antall sider med blyant inni figuren først, og trekke streken etterpå. Figurer som er skjeve eller flate, teller på samme måte."
+    }
+   },
+   "byPage": {
+    "geometri-k075-3": {
+     "first": "Tegn en firkant på et stort ark, og sett en liten strek på hver side mens dere teller: «En, to, tre, fire.» Gjør så den første figuren på arket sammen."
+    },
+    "geometri-k075-4": {
+     "first": "Tegn en firkant på et stort ark, og sett en liten strek på hver side mens dere teller: «En, to, tre, fire.» Gjør så den første figuren på arket sammen."
+    },
+    "geometri-k075-5": {
+     "first": "Tegn en firkant på et stort ark, og sett en liten strek på hver side mens dere teller: «En, to, tre, fire.» Gjør så den første figuren på arket sammen."
+    },
+    "geometri-k075-6": {
+     "first": "Tegn en firkant på et stort ark, og sett en liten strek på hver side mens dere teller: «En, to, tre, fire.» Gjør så den første figuren på arket sammen."
     }
    }
   },
@@ -862,7 +967,12 @@
   "K:draw-shapes": {
    "say": "«Over hver rute står navnet på en figur. Tegn den: Trekk rette streker fra prikk til prikk til figuren er lukket. Er det en tykk strek der fra før, begynner du med den.»",
    "first": "Les navnet over hver rute høyt; barna leser ikke selv. Spør: «Hvor mange sider har den første figuren?» Tegn prikker på tavla. Vis hvordan du velger hjørnene først og trekker rette streker mellom dem.",
-   "stuck": "Barnet kan sette en liten ring rundt prikkene som skal være hjørner, og så trekke strekene med linjal. I et kvadrat er alle sidene like lange: Tell mellomrommene mellom prikkene."
+   "stuck": "Barnet kan sette en liten ring rundt prikkene som skal være hjørner, og så trekke strekene med linjal. I et kvadrat er alle sidene like lange: Tell mellomrommene mellom prikkene.",
+   "byPage": {
+    "geometriske-figurer-k372": {
+     "first": "Les navnet over hver rute høyt; barna leser ikke selv. Spør: «Hvor mange sider har den første figuren?» Tegn prikker på et stort ark. Vis hvordan du velger hjørnene først og trekker rette streker mellom dem."
+    }
+   }
   },
   "K:heavy-light": {
    "say": "«Tenk på hvordan det er på ordentlig. Hva er tungt å løfte, og hva er lett? Hør godt etter hva du skal finne på arket ditt, og sett ring rundt det i hver rute.»",
@@ -904,6 +1014,29 @@
      "first": "Finn starten øverst og målet nederst sammen. La alle følge veien med fingeren først. Spør: «Hvor stopper veien, så vi må snu?»",
      "stuck": "Barnet kan sette et lite kryss i hver blindvei. Eller la det begynne ved målet og finne veien opp."
     }
+   },
+   "byPage": {
+    "labyrintoppgaver-k411": {
+     "stuck": "Skriv tallene fra 1 til 20 på et stort ark. Barnet stryker dem det er ferdig med. Står det et annet tall på veien, er det feil vei."
+    },
+    "labyrintoppgaver-k411-5": {
+     "stuck": "Skriv tallene fra 1 til 20 på et stort ark. Barnet stryker dem det er ferdig med. Står det et annet tall på veien, er det feil vei."
+    },
+    "labyrintoppgaver-k411-6": {
+     "stuck": "Skriv tallene fra 1 til 20 på et stort ark. Barnet stryker dem det er ferdig med. Står det et annet tall på veien, er det feil vei."
+    }
+   },
+   "byPack": {
+    "nos-uke-1": {
+     "say": "«Hjelp lekedinosauren fram til kaka. Tegn en strek på veien, og hold deg mellom kantene.»",
+     "first": "Finn dinosauren og kaka. La alle gå veien med fingeren først. Kommer dere til en vei som slutter, går dere tilbake.",
+     "stuck": "Begynn ved kaka, og gå baklengs til dinosauren med fingeren. Så tar barnet blyanten."
+    },
+    "nos-uke-3": {
+     "say": "«Skilpadden skal svømme til frosken. Hvilken vei i vannet må den ta? Tegn streken i vannet.»",
+     "first": "Finn skilpadden og frosken. Alle svømmer med fingeren først. Når alle er framme, kommer blyantene.",
+     "stuck": "Sett et lite kryss der vannet stopper. Da er det færre veier å velge mellom."
+    }
    }
   },
   "K:mirror-image": {
@@ -914,7 +1047,15 @@
   "K:number-bonds-k": {
    "say": "«Øverst står hele tallet. Under står de to delene. Den ene delen mangler. Hvilket tall skal stå i den stiplede sirkelen?»",
    "first": "Hold opp fem fingre og gjem to av dem bak ryggen. «Fem er tre og …?» Tegn det på tavla: 5 øverst, 3 og 2 under. Så gjør dere det samme på arket.",
-   "stuck": "Be barnet ta så mange klosser som det øverste tallet sier, skyve bort den delen som står der, og telle dem som er igjen."
+   "stuck": "Be barnet ta så mange klosser som det øverste tallet sier, skyve bort den delen som står der, og telle dem som er igjen.",
+   "byPage": {
+    "tiervenner-k274-2": {
+     "first": "Hold opp fem fingre og gjem to av dem bak ryggen. «Fem er tre og …?» Tegn det på et stort ark: 5 øverst, 3 og 2 under. Så gjør dere det samme på arket."
+    },
+    "tiervenner-k274-3": {
+     "first": "Hold opp fem fingre og gjem to av dem bak ryggen. «Fem er tre og …?» Tegn det på et stort ark: 5 øverst, 3 og 2 under. Så gjør dere det samme på arket."
+    }
+   }
   },
   "K:odd-even-pairing": {
    "say": "«Her står tingene to og to. Har alle en makker? Da er tallet et partall. Er det én til overs? Da er det et oddetall. Sett ring rundt det riktige ordet.»",
@@ -968,6 +1109,14 @@
      "first": "La barna løfte armene og ta dem ned igjen: «Opp, ned, opp, ned. Hva kommer nå?» Si så første rad sammen, og stopp ved spørsmålstegnet.",
      "stuck": "Barnet kan si «opp» eller «ned» til hvert bilde med fingeren på. Tegn gjerne piler på tavla: opp, ned, opp, ned."
     }
+   },
+   "byPage": {
+    "monster-frukter-k052": {
+     "stuck": "Barnet kan si «opp» eller «ned» til hvert bilde med fingeren på. Tegn gjerne piler på et stort ark: opp, ned, opp, ned."
+    },
+    "monster-dyr-k052": {
+     "stuck": "Barnet kan si «opp» eller «ned» til hvert bilde med fingeren på. Tegn gjerne piler på et stort ark: opp, ned, opp, ned."
+    }
    }
   },
   "K:position-words": {
@@ -1017,6 +1166,17 @@
      "first": "Tegn tre trekanter og en sirkel på tavla. «Hvilken er ikke som de andre? Hva er det med den?» Se så på første rad, og la barna peke samtidig.",
      "stuck": "Følg kanten på den første figuren med fingeren: Er den rund, eller har den hjørner? Så ser barnet etter den som ikke er sånn."
     }
+   },
+   "byPage": {
+    "finn-forskjeller-kjoretoy-k062": {
+     "first": "Legg fram fem ting fra rommet der to er helt like. «Hvilke to er tvillinger?» Si så sammen hva dere ser i den øverste raden på arket."
+    },
+    "finn-forskjeller-leker-k062": {
+     "first": "Legg fram fem ting fra rommet der to er helt like. «Hvilke to er tvillinger?» Si så sammen hva dere ser i den øverste raden på arket."
+    },
+    "finn-forskjeller-k080": {
+     "first": "Tegn tre trekanter og en sirkel på et stort ark. «Hvilken er ikke som de andre? Hva er det med den?» Se så på første rad, og la barna peke samtidig."
+    }
    }
   },
   "K:shadow-closure": {
@@ -1063,6 +1223,13 @@
      "first": "Legg en finger på det første bildet til venstre og en på samme sted til høyre. «Er det likt?» Gå gjennom den øverste raden på denne måten sammen.",
      "stuck": "Barnet kan ta én rad om gangen og dekke til resten med et ark."
     }
+   },
+   "byPack": {
+    "nos-uke-2": {
+     "say": "«Tre ting er borte på det nederste bildet. Finn stedene der de var, og sett ring rundt dem.»",
+     "first": "Si sammen hva dere ser øverst. Let så nederst etter én ting om gangen: «Er den her også?» Sett den første ringen sammen, og kryss av i en rute.",
+     "stuck": "La barnet peke på en ting øverst og lete på samme sted nederst. Er stedet tomt, har det funnet det."
+    }
    }
   },
   "K:take-away": {
@@ -1084,6 +1251,20 @@
      "say": "«Til venstre står tallene, og til høyre står tellestrekene. Trekk en strek fra tallet til riktig antall. En bunt er fem.»",
      "first": "Tegn en bunt på fem og én strek til på tavla. «Fem … seks.» Les så det øverste tallet på arket, og let etter tellestrekene sammen.",
      "stuck": "Be barnet skrive tallet ved siden av hver gruppe med tellestreker først. Så er det lett å se hvilke som hører sammen."
+    }
+   },
+   "byPage": {
+    "tellestreker-frukter-k014": {
+     "first": "Lag tellestreker på et stort ark sammen helt til sju: fire streker, den femte på skrå over dem, og så to til. Gjør første oppgave på arket sammen."
+    },
+    "tellestreker-kjoretoy-k014": {
+     "first": "Lag tellestreker på et stort ark sammen helt til sju: fire streker, den femte på skrå over dem, og så to til. Gjør første oppgave på arket sammen."
+    },
+    "tellestreker-k015": {
+     "first": "Tegn en bunt på fem og to streker til på et stort ark. «Fem … seks, sju.» Gjør første oppgave på arket sammen."
+    },
+    "tellestreker-k025": {
+     "first": "Tegn en bunt på fem og én strek til på et stort ark. «Fem … seks.» Les så det øverste tallet på arket, og let etter tellestrekene sammen."
     }
    }
   },
@@ -1146,6 +1327,18 @@
      "first": "Si navnet på alle bildene sammen, begge kolonnene. Vis det første paret: Si de to ordene, og tegn streken. Spør ved hvert par hva som er likt i ordene.",
      "stuck": "Barnet holder fingeren på ett bilde og sier det ordet foran hvert av de andre. Øret kjenner igjen rimet når ordene kommer tett på hverandre."
     }
+   },
+   "byPack": {
+    "nos-uke-7": {
+     "say": "«Hvert bilde har et bilde på den andre siden som det rimer på. Tegn en strek mellom dem.»",
+     "first": "Si navnet på alle bildene sammen. Si så det første ordet til venstre og alle ordene til høyre etter tur. Hvor låter det likt på slutten? Tegn den første streken sammen.",
+     "stuck": "Si bare to ord å velge mellom. Overdriv slutten på ordet. Barnet kan holde fingeren på det ene bildet mens dere prøver det andre."
+    },
+    "nos-uke-20": {
+     "say": "«Hvert bilde har et bilde på den andre siden som det rimer på. Tegn en strek mellom dem.»",
+     "first": "Si navnet på alle bildene sammen. Si så det første ordet til venstre og alle ordene til høyre etter tur. Hvor låter det likt på slutten? Tegn den første streken sammen.",
+     "stuck": "Si bare to ord å velge mellom. Overdriv slutten på ordet. Barnet kan holde fingeren på det ene bildet mens dere prøver det andre."
+    }
    }
   },
   "K:count-syllables": {
@@ -1162,6 +1355,18 @@
      "say": "«Klapp ordet til bildet. Ett klapp hører til boks 1, to klapp til boks 2 og tre klapp til boks 3. Tegn en strek til riktig boks.»",
      "first": "Skriv 1, 2 og 3 på tavla. Klapp noen ord, og la klassen vise svaret med fingrene. Si navnet på bildene sammen, og tegn den første streken.",
      "stuck": "La barnet legge en blyant på pulten for hvert klapp og telle blyantene. Streken kommer til slutt."
+    }
+   },
+   "byPack": {
+    "nos-uke-9": {
+     "say": "«Si hva du ser, og klapp ordet. Hvor mange klapp ble det? Lag like mange prikker i ruta.»",
+     "first": "På arket står det «Skriv hvor mange». Her tegner barna prikker; den som vil, skriver tallet. Klapp det første ordet sammen, og tegn prikkene.",
+     "stuck": "Legg hånda under haken, og si ordet sakte: Haken går ned én gang for hver del. Eller hopp ordet på gulvet først."
+    },
+    "nos-uke-21": {
+     "say": "«Si hva du ser, og klapp ordet. Hvor mange klapp ble det? Lag like mange prikker i ruta.»",
+     "first": "På arket står det «Skriv hvor mange». Her tegner barna prikker; den som vil, skriver tallet. Klapp det første ordet sammen, og tegn prikkene.",
+     "stuck": "Legg hånda under haken, og si ordet sakte: Haken går ned én gang for hver del. Eller hopp ordet på gulvet først."
     }
    }
   },
@@ -1260,6 +1465,103 @@
      "say": "«Tittelen er et spørsmål. Tegn over hele bildet først. Så finner du på et svar og tegner det inn.»",
      "first": "Les spørsmålet i tittelen høyt. La tre barn foreslå noe morsomt. Pek på stedet i bildet der svaret skal tegnes, og la alle begynne med linjene.",
      "stuck": "Barnet forteller deg svaret sitt med ord før det tegner. En enkel form er nok: en sirkel kan bli både en ball og en ost."
+    }
+   },
+   "byPack": {
+    "nos-early": {
+     "say": "«Begynn på prikken ved det første bildet. Følg streken helt bort til det andre bildet.»",
+     "first": "La alle følge den første streken med fingeren i lufta: opp, ned, opp, ned. Så med fingeren på arket, og til slutt med blyanten.",
+     "stuck": "Følg streken med fingeren sammen først. Det gjør ikke noe om blyanten går utenfor. To rader er nok."
+    },
+    "nos-uke-6": {
+     "say": "«Begynn på prikken ved det første bildet. Følg streken helt bort til det andre bildet.»",
+     "first": "La alle følge den første streken med fingeren i lufta: opp, ned, opp, ned. Så med fingeren på arket, og til slutt med blyanten.",
+     "stuck": "Følg streken med fingeren sammen først. Det gjør ikke noe om blyanten går utenfor. To rader er nok."
+    },
+    "nos-uke-28": {
+     "say": "«Se på dyret i ramma. Tegn så over det samme dyret ved siden av, der streken er prikkete.»",
+     "first": "Se på det første dyret sammen: Hva heter det? Finn den svarte prikken, der kan blyanten begynne. Tegn det første dyret ferdig før dere ser på det neste.",
+     "stuck": "Ta bare én del om gangen: først hodet, så kroppen. Fargestift glir lettere enn blyant."
+    },
+    "nos-middle": {
+     "say": "«Tegn over alle de prikkete strekene, så blir bildet ferdig. Begynn med sola.»",
+     "first": "La barna fortelle hva de ser på bildet. Alle begynner med strålene på sola. Etterpå velger de selv hva som kommer.",
+     "stuck": "Velg én ting på bildet og gjør den ferdig. Resten kan vente til en annen dag."
+    },
+    "nos-uke-30": {
+     "say": "«Tegn over alle de prikkete strekene, så blir bildet ferdig. Begynn med sola.»",
+     "first": "La barna fortelle hva de ser på bildet. Alle begynner med strålene på sola. Etterpå velger de selv hva som kommer.",
+     "stuck": "Velg én ting på bildet og gjør den ferdig. Resten kan vente til en annen dag."
+    },
+    "nos-late": {
+     "say": "«Tegn over hele bildet. Når du er ferdig, fargelegger du det slik du vil.»",
+     "first": "Si sammen hva som er på bildet. Mye av det kan spises! Alle begynner med den største tingen. Hva ville dere smakt på?",
+     "stuck": "La barnet velge én ting på bildet og tegne over den. Fargelegg den med en gang, så ser det at noe er blitt ferdig."
+    },
+    "nos-uke-38": {
+     "say": "«Tegn over hele bildet. Når du er ferdig, fargelegger du det slik du vil.»",
+     "first": "Si sammen hva som er på bildet. Mye av det kan spises! Alle begynner med den største tingen. Hva ville dere smakt på?",
+     "stuck": "La barnet velge én ting på bildet og tegne over den. Fargelegg den med en gang, så ser det at noe er blitt ferdig."
+    },
+    "nos-uke-8": {
+     "say": "«Se på pilene. Først tegner du strekene som går ned. Så dem som går bortover. Til slutt dem som går på skrå.»",
+     "first": "Tegn de tre retningene i lufta med hele armen: ned, bort, på skrå. Finn den første pila sammen, og tegn alt under den før dere går videre.",
+     "stuck": "Dekk til de to andre delene av arket. Si ordet mens streken blir til: «Neeed.»"
+    },
+    "nos-uke-10": {
+     "say": "«Begynn på prikken, og følg pila. Noen streker går rett ned, og noen går på skrå.»",
+     "first": "Lag strekene med armene først: rett opp og ned, så på skrå. Finn prikken i den første raden sammen, og tegn streken.",
+     "stuck": "La barnet følge med fingeren før det bruker blyanten. Hold gjerne på arket for det. To rader er fint."
+    },
+    "nos-uke-13": {
+     "say": "«Tegn over hele flaggermushulen. Når du kommer til en spiss, stopper du litt og snur.»",
+     "first": "Tegn en stor sikksakk i lufta: opp, stopp, ned, stopp. Begynn med taket på hulen. Flaggermusene kommer etterpå.",
+     "stuck": "Si «opp» og «ned» mens barnet tegner. Legg fingeren din på den neste spissen, så vet det hvor det skal."
+    },
+    "nos-uke-15": {
+     "say": "«Bølgene går opp og ned uten å stoppe. Begynn på prikken, og følg pila.»",
+     "first": "Lag en stor bølge med armen, og lag lyden til. Finn prikken i den første raden, og tegn bølgen sammen.",
+     "stuck": "Følg bølgen med fingeren mens dere sier «opp og ned og opp». Er det vanskelig å holde på streken, kan barnet tegne i sin egen størrelse på et blankt ark."
+    },
+    "nos-uke-17": {
+     "say": "«Begynn på prikken, og tegn rundt ballen. Gå rundt mange ganger.»",
+     "first": "Tegn store sirkler i lufta med hele armen. Finn prikken på den første ballen. Alle går rundt tre ganger, saktere for hver gang.",
+     "stuck": "Si «rundt og rundt» i takt med hånda. Strekene må ikke ligge oppå hverandre."
+    },
+    "nos-uke-19": {
+     "say": "«Tegn over bølgene fra denne siden og bort dit. Så tegner du båten og stranda.»",
+     "first": "Vis hvor bølgen begynner, og hvor den slutter. Følg den med fingeren mens dere lager bølgelyder. Tegn den første bølgen sammen.",
+     "stuck": "Tegn én bølge og én ting på stranda. Det er et helt postkort det også."
+    },
+    "nos-uke-22": {
+     "say": "«Her går blyanten i løkker og rundt og rundt. Begynn på prikken, og følg pila.»",
+     "first": "Tegn en løkke i lufta: opp, rundt og videre. Følg den første raden med fingeren før blyanten kommer fram.",
+     "stuck": "Velg den raden barnet liker best, og la resten være. En løkke på et stort, blankt ark er lettere enn en liten."
+    },
+    "nos-uke-24": {
+     "say": "«Tegn over sneglehuset og de andre krøllene, rundt og rundt.»",
+     "first": "La barna finne alt som krøller seg på bildet. Alle begynner med sneglen: fra midten og ut, eller utenfra og inn.",
+     "stuck": "Følg krøllen med fingeren sammen. Er halen til ekornet for vrien, tegner barnet blomsten først."
+    },
+    "nos-uke-26": {
+     "say": "«Først er det sirkler, så firkanter, så trekanter og ruter. Begynn på prikken, og følg pila rundt hver form.»",
+     "first": "Finn noe rundt og noe firkantet i rommet. Tegn en sirkel i lufta sammen. Finn så prikken på den første sirkelen.",
+     "stuck": "Stopp i hvert hjørne: «Bort, stopp. Ned, stopp.» Barnet kan ta to former på hver rad og la resten være."
+    },
+    "nos-uke-32": {
+     "say": "«Hver rad har sin egen strek: rett, bølge, spiss eller bue. Begynn på prikken, og følg pila.»",
+     "first": "Se på alle radene, og finn et navn til hver strek. Gjør dem i lufta. Tegn den første raden sammen.",
+     "stuck": "La barnet velge to rader. Følg dem med fingeren først, og si hva streken gjør."
+    },
+    "nos-uke-34": {
+     "say": "«Tegn over alle formene, så blir det en rakett. Etterpå farger du alle sirklene.»",
+     "first": "Hvilke former kan dere? Si navnene sammen. Alle begynner på toppen av raketten. Tell ned fra fem når den er ferdig.",
+     "stuck": "Ta én form om gangen, og stopp i hjørnene. De små formene på himmelen kan være til slutt."
+    },
+    "nos-uke-36": {
+     "say": "«Det er tre fly, tre biler og tre båter. Tegn over den største først, så den mellomste, og til slutt den minste.»",
+     "first": "Vis stor, mellomstor og liten med hendene. Pek på det største flyet sammen. Alle tegner det før de går videre.",
+     "stuck": "De store er lettest. Tegner barnet den største på hver rad, er det fint nok for i dag."
     }
    }
   },
@@ -1786,6 +2088,11 @@
      "say": "«Etter en kort vokal kommer det enten to like konsonanter, som i hopp, eller to ulike, som i fest. Si ordet sakte, og hør hvilke det er.»",
      "first": "Skriv «hopp» og «fest» på tavla, og sett strek under de to siste bokstavene i hvert ord. Er de like eller ulike? Si så sammen hva bildene heter; det står på lærerarket. Plasser det første ordet i fellesskap.",
      "stuck": "Eleven sier ordet og stopper etter vokalen: Hva hører den der, én lyd eller to? Er det bare én, skriver den bokstaven to ganger."
+    },
+    "G2-707": {
+     "say": "«K eller kk? Si ordet høyt. Er vokalen lang, holder det med én k. Er den kort, skal det være to. Gjør oppgave 1 og 2, og se så tilbake i oppgave 3.»",
+     "first": "Skriv «syk» og «sekk» på tavla, og si dem sakte. Hvor kan vi dra ut vokalen? Les ordet som står øverst på arket, sammen. Si så navnet på bildene; de står på lærerarket.",
+     "stuck": "Eleven sier ordet med lang vokal og så med kort. Bare det ene er et ord vi kjenner. Så hører den hvor mange k-er det skal være."
     }
    }
   },
@@ -1803,6 +2110,16 @@
      "say": "«Les hele fortellingen før du ser på spørsmålene. Etterpå finner du svaret i teksten og setter ring rundt det som passer best.»",
      "first": "Les tittelen, og snakk kort om hva den kan handle om. Alle leser stille én gang. Så leser du fortellingen høyt, og dere tar det første spørsmålet sammen.",
      "stuck": "Eleven legger fingeren på setningen som gir svaret. Finner eleven den ikke, leser dere to og to setninger sammen og stopper etter hver."
+    },
+    "G2-273": {
+     "say": "«Les hele fortellingen først. Les så ett spørsmål om gangen, og gå tilbake til teksten før du setter ring rundt et svar.»",
+     "first": "Les tittelen sammen. Hva tror dere kommer til å hende? Alle leser stille én gang. Så leser du fortellingen høyt, og to elever forteller med egne ord hva som skjedde.",
+     "stuck": "Eleven tar først bort det svaret som ikke kan stemme. Så leser den setningen i teksten én gang til og velger mellom de to som er igjen."
+    },
+    "G2-271": {
+     "say": "«Les fortellingen fra begynnelse til slutt. Spørsmålene har tre svar, men bare ett av dem står i teksten. Finn det stedet før du setter ring.»",
+     "first": "Hvem i klassen har stått på skøyter, og hvem har ikke? Vil noen fortelle, gjør de det kort. Les tittelen, og la alle lese fortellingen stille. Ta det første spørsmålet sammen.",
+     "stuck": "Dekk til spørsmålene som ikke er gjort. Eleven setter fingeren på den setningen i teksten som svarer, og leser den høyt."
     }
    }
   },
@@ -1885,6 +2202,11 @@
      "say": "«Her har to setninger rent sammen. Les til du er ferdig med det første som blir fortalt. Der skal det være et punktum. Skriv begge setningene.»",
      "first": "Skriv «ola leser mia tegner» på tavla. Les det i ett drag: Hvor vil du puste? Sett en strek der, og skriv de to setningene riktig.",
      "stuck": "Spør: «Hvem gjør noe? Hva gjør hun?» Da er den første setningen ferdig. Så kommer den neste personen. Eleven tegner streken før den skriver."
+    },
+    "G2-282": {
+     "say": "«Noen har glemt de store bokstavene og tegnet til slutt. Skriv setningene riktig på linjene. Husk at navn også har stor bokstav.»",
+     "first": "Skriv «når kommer karin hjem» på tavla, og rett den sammen: stor N, stor K og spørsmålstegn. Les så den første setningen på arket høyt. Hva må rettes der?",
+     "stuck": "Les setningen for eleven med vanlig stemme. Forteller den noe, eller venter den på svar? Da vet eleven hvilket tegn den skal ha. Etterpå leter den etter navn."
     }
    }
   },
@@ -1991,6 +2313,11 @@
      "say": "«Her er det ingen starthjelp. Se på bildet, tenk ut en setning, si den stille, og skriv den. Ordbanken hjelper deg med rettskrivingen.»",
      "first": "Les ordbanken sammen. Samle tre muntlige setninger fra klassen, og la dem begynne på tre ulike måter. Minn om stor bokstav og punktum.",
      "stuck": "Er arket for tomt, gir du eleven en begynnelse: «På bildet …» eller «I midten …». Den skriver én setning, viser den til deg og finner den neste selv."
+    },
+    "G2-278": {
+     "say": "«Se godt på bildet. Hva ser du, og hva tror du skjer? Skriv om det. Ordbanken hjelper deg med rettskrivingen.»",
+     "first": "La klassen se på bildet i et halvt minutt uten å snakke. Så sier tre elever hver sin setning. Les ordene i ordbanken sammen før alle begynner å skrive.",
+     "stuck": "Eleven peker på én ting i bildet og sier en setning om den. Du gjentar den sakte mens eleven skriver. Så velger den en ny ting."
     }
    }
   },
@@ -2075,6 +2402,26 @@
      "say": "«Finn ordet i setningen som sier hva noen gjør. Sett strek under det. Skriv så formen vi bruker etter å: å løpe, å lese.»",
      "first": "Skriv «Ola leser en bok.» på tavla. Hva gjør han? Strek under «leser». «Han liker å …»: lese. Gjør den første setningen på arket på samme måte.",
      "stuck": "Eleven spiller setningen uten ord og sier hva den gjorde. Så fullfører den: «Jeg kan å …» eller «Jeg liker å …»."
+    },
+    "G2-334": {
+     "say": "«Til venstre står verbet slik det står i ordboka. Til høyre er det mange former. Finn den som forteller om i går, og tegn en strek.»",
+     "first": "Si «jeg leker» og «i går lekte jeg». Hva forandret seg? Pass på: Til høyre står også former for nå. Dem skal ingen ha strek til. Ta det første verbet sammen.",
+     "stuck": "Eleven sier «I går …» høyt med hver form. Den som begynner likt og passer etter «i går», får streken."
+    },
+    "G2-317": {
+     "say": "«Tabellen har én rute for nå og én for i går. Skriv formene som mangler. Bruk dem så i setningene nedenfor.»",
+     "first": "Skriv «nå» og «i går» på tavla, og ta verbet å male: Nå maler jeg. I går malte jeg. Fyll ut den første raden på arket sammen.",
+     "stuck": "Les setningen i oppgaven høyt med et «hm» i den tomme ruta. Hvilket ord sier når det skjer? Så finner eleven formen i tabellen øverst."
+    },
+    "G2-336": {
+     "say": "«Noen verb følger ingen regel. Vi sier ikke «gådde», vi sier «gikk». Skriv formen for nå og formen for i går, og bruk dem i setningene.»",
+     "first": "La klassen svare i kor: Nå går jeg, i går …? Nå drikker jeg, i går …? Slike ord må vi høre og huske. Les verbene i tabellen sammen før noen skriver.",
+     "stuck": "Eleven lager en setning om seg selv: «I går … jeg …» Øret kjenner som regel formen. Hvis ikke, sier du den, og eleven gjentar og skriver."
+    },
+    "G2-335": {
+     "say": "«Les hele setningen før du skriver. Hvert sted er det et ord som sier når det skjer. Det bestemmer hvilken form verbet får.»",
+     "first": "Skriv «Ola … i går. (hoste)» og «Ola … hver morgen. (hoste)» på tavla, og fyll ut sammen. Hvorfor blir det ikke samme ord? Finn tidsordet i den første setningen på arket.",
+     "stuck": "Eleven setter ring rundt tidsordet: i går, nå, i dag, hver … Så sier den setningen høyt og hører etter hvilken form som passer."
     }
    }
   },
@@ -2177,6 +2524,1444 @@
      "say": "«Se hvor spissen på blyanten slutter på linjalen. Er den på et tall, skriver du tallet. Er den midt mellom to tall, skriver du en halv også. Sett så ett kryss i diagrammet for hver blyant.»",
      "first": "Tegn en stor linjal på tavla og en strek som slutter midt mellom 6 og 7: «Mer enn 6, men ikke 7. Seks og en halv.» Mål blyant nummer 1 sammen, og sett det første krysset over riktig tall.",
      "stuck": "Eleven legger en papirkant loddrett ved spissen og ser hvor den treffer linjalen. Be den telle kryssene til slutt: Det skal være ett kryss for hver blyant."
+    }
+   }
+  },
+  "K:voice-that-fits": {
+   "say": "«Jeg forteller hva som skjer. Ville du hvisket, snakket eller ropt? Farg ringen under den stemmen.»",
+   "first": "Situasjonene står på siden til den voksne. Les den første, og la alle prøve med stemmen: hviske, snakke, rope. Hva passet? Så finner dere bildet av stemmen, og ringen farges.",
+   "stuck": "Spill det sammen: Du er den som sover, eller den som står langt borte. Barnet prøver én stemme om gangen. Har det en god grunn til et annet svar, er det også riktig.",
+   "byType": {
+    "K-930": {
+     "say": "«Jeg forteller hva som skjer. Ville du hvisket, snakket eller ropt? Farg ringen under den stemmen.»",
+     "first": "Situasjonene står på siden til den voksne. Les den første, og la alle prøve med stemmen: hviske, snakke, rope. Hva passet? Så finner dere bildet av stemmen, og ringen farges.",
+     "stuck": "Spill det sammen: Du er den som sover, eller den som står langt borte. Barnet prøver én stemme om gangen. Har det en god grunn til et annet svar, er det også riktig."
+    }
+   }
+  },
+  "K:whole-body-listening": {
+   "say": "«Jeg sier noe, og du gjør det med kroppen. Etterpå finner du bildet som viser det du gjorde, og setter ring rundt det.»",
+   "first": "Beskjedene står på siden til den voksne. Les den første én gang, og la alle gjøre den på gulvet. Sett dere, se på den første raden, og finn bildet sammen.",
+   "stuck": "Gjør bevegelsen en gang til, sakte, ved siden av barnet. Pek på ett bilde om gangen: «Er det dette vi gjør nå?»",
+   "byType": {
+    "K-924": {
+     "say": "«Jeg sier noe, og du gjør det med kroppen. Etterpå finner du bildet som viser det du gjorde, og setter ring rundt det.»",
+     "first": "Beskjedene står på siden til den voksne. Les den første én gang, og la alle gjøre den på gulvet. Sett dere, se på den første raden, og finn bildet sammen.",
+     "stuck": "Gjør bevegelsen en gang til, sakte, ved siden av barnet. Pek på ett bilde om gangen: «Er det dette vi gjør nå?»"
+    }
+   }
+  },
+  "K:talk-rules": {
+   "say": "«Jeg leser en regel for hvordan vi snakker sammen. Er den god? Farg ringen under tommelen opp. Er den ikke god? Farg ringen under tommelen ned.»",
+   "first": "Reglene står på siden til den voksne. Les den første, og la alle vise med sin egen tommel. Spør: «Hvorfor?» Så farger dere den første ringen.",
+   "stuck": "Spill regelen: Le litt av det barnet sier, eller vent pent på tur. «Hvordan kjennes det?» Da er det lettere å velge tommel.",
+   "byType": {
+    "K-735": {
+     "say": "«Jeg leser en regel for hvordan vi snakker sammen. Er den god? Farg ringen under tommelen opp. Er den ikke god? Farg ringen under tommelen ned.»",
+     "first": "Reglene står på siden til den voksne. Les den første, og la alle vise med sin egen tommel. Spør: «Hvorfor?» Så farger dere den første ringen.",
+     "stuck": "Spill regelen: Le litt av det barnet sier, eller vent pent på tur. «Hvordan kjennes det?» Da er det lettere å velge tommel."
+    }
+   }
+  },
+  "K:listen-and-follow-directions": {
+   "say": "«Jeg sier hvilken farge hvert plagg skal ha. Hør på hele beskjeden, og farg etterpå.»",
+   "first": "Beskjedene står på siden til den voksne. Pek først på plaggene, og si navnene sammen. Legg fram fargene dere trenger. Les den første beskjeden, og vent til alle er ferdige.",
+   "stuck": "Del beskjeden i to, og la barnet legge fram riktig fargestift før det begynner. Det er lov å spørre om å få høre den en gang til.",
+   "byType": {
+    "K-933": {
+     "say": "«Jeg sier hvilken farge hvert plagg skal ha. Hør på hele beskjeden, og farg etterpå.»",
+     "first": "Beskjedene står på siden til den voksne. Pek først på plaggene, og si navnene sammen. Legg fram fargene dere trenger. Les den første beskjeden, og vent til alle er ferdige.",
+     "stuck": "Del beskjeden i to, og la barnet legge fram riktig fargestift før det begynner. Det er lov å spørre om å få høre den en gang til."
+    }
+   }
+  },
+  "K:listening-to-noises": {
+   "say": "«Jeg lager en lyd. Hvilken ting på raden høres slik ut? Sett ring rundt den.»",
+   "first": "Lydene står på siden til den voksne. Be barna lukke øynene, og lag den første lyden med munnen eller hendene. Si navnet på bildene i raden, og finn tingen sammen.",
+   "stuck": "Lag lyden en gang til. Lag så lyden av en av de andre tingene. «Hvilken var det jeg laget først?»",
+   "byType": {
+    "K-903": {
+     "say": "«Jeg lager en lyd. Hvilken ting på raden høres slik ut? Sett ring rundt den.»",
+     "first": "Lydene står på siden til den voksne. Be barna lukke øynene, og lag den første lyden med munnen eller hendene. Si navnet på bildene i raden, og finn tingen sammen.",
+     "stuck": "Lag lyden en gang til. Lag så lyden av en av de andre tingene. «Hvilken var det jeg laget først?»"
+    }
+   }
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "say": "«Jeg sier en liten bit av ei regle. Klapp takten. Farg så en ring for hvert klapp.»",
+   "first": "Hele regla og bitene står på siden til den voksne. Si regla for barna først, bare for moro skyld. Si den første biten langsomt, klapp sammen, og farg ringene sammen.",
+   "stuck": "Ta barnets hender i dine hvis det vil, og klapp sammen. Legg en kloss på bordet for hvert klapp. Så farger barnet like mange ringer som det er klosser.",
+   "byType": {
+    "K-910": {
+     "say": "«Jeg sier en liten bit av ei regle. Klapp takten. Farg så en ring for hvert klapp.»",
+     "first": "Hele regla og bitene står på siden til den voksne. Si regla for barna først, bare for moro skyld. Si den første biten langsomt, klapp sammen, og farg ringene sammen.",
+     "stuck": "Ta barnets hender i dine hvis det vil, og klapp sammen. Legg en kloss på bordet for hvert klapp. Så farger barnet like mange ringer som det er klosser."
+    }
+   }
+  },
+  "K:finish-the-rhyme": {
+   "say": "«Jeg leser et vers og stopper før det siste ordet. Hvilket bilde rimer og passer? Sett ring rundt det.»",
+   "first": "Versene står på siden til den voksne. Si navnet på bildene i den første raden. Les verset med god takt, stopp, og la barna rope ordet. Er det flere forslag, les verset med hvert av dem.",
+   "stuck": "Les verset med ett bilde om gangen på slutten. Spør: «Rimer det? Passer det?» Bare ett gjør begge deler.",
+   "byType": {
+    "K-187": {
+     "say": "«Jeg leser et vers og stopper før det siste ordet. Hvilket bilde rimer og passer? Sett ring rundt det.»",
+     "first": "Versene står på siden til den voksne. Si navnet på bildene i den første raden. Les verset med god takt, stopp, og la barna rope ordet. Er det flere forslag, les verset med hvert av dem.",
+     "stuck": "Les verset med ett bilde om gangen på slutten. Spør: «Rimer det? Passer det?» Bare ett gjør begge deler."
+    }
+   }
+  },
+  "K:same-or-different-words": {
+   "say": "«Jeg sier to ord. Er de helt like? Farg ringen under likt. Er de ulike? Farg ringen under ulikt.»",
+   "first": "Ordene står på siden til den voksne. Vis tegnene øverst: to like former betyr likt, to forskjellige betyr ulikt. Si det første paret to ganger i samme tempo, og farg sammen.",
+   "stuck": "Si ordene med lang første lyd, og la barnet se på munnen din hvis det vil. Er det vanskelig, sier barnet ordene etter deg først.",
+   "byType": {
+    "K-914": {
+     "say": "«Jeg sier to ord. Er de helt like? Farg ringen under likt. Er de ulike? Farg ringen under ulikt.»",
+     "first": "Ordene står på siden til den voksne. Vis tegnene øverst: to like former betyr likt, to forskjellige betyr ulikt. Si det første paret to ganger i samme tempo, og farg sammen.",
+     "stuck": "Si ordene med lang første lyd, og la barnet se på munnen din hvis det vil. Er det vanskelig, sier barnet ordene etter deg først."
+    }
+   }
+  },
+  "K:long-and-short-words": {
+   "say": "«Si hva du ser, og klapp ordet. Farg ringen med like mange prikker som du klappet.»",
+   "first": "Ordene står på siden til den voksne. Prikkene øverst viser ett, to og tre klapp. Klapp det første ordet sammen, vis tallet med fingrene, og farg ringen.",
+   "stuck": "Klapp ordet for barnet, og la det legge en kloss for hvert klapp. Tror det at noe stort har et langt ord, sier dere «tog» og «marihøne» og hører etter.",
+   "byType": {
+    "K-904": {
+     "say": "«Si hva du ser, og klapp ordet. Farg ringen med like mange prikker som du klappet.»",
+     "first": "Ordene står på siden til den voksne. Prikkene øverst viser ett, to og tre klapp. Klapp det første ordet sammen, vis tallet med fingrene, og farg ringen.",
+     "stuck": "Klapp ordet for barnet, og la det legge en kloss for hvert klapp. Tror det at noe stort har et langt ord, sier dere «tog» og «marihøne» og hører etter."
+    }
+   }
+  },
+  "K:two-words-make-one": {
+   "say": "«Jeg sier to ord. Sett dem sammen til ett nytt ord. Hvilket bilde er det? Sett ring rundt det.»",
+   "first": "Ordene står på siden til den voksne. Hold opp to knyttede hender, si ett ord for hver hånd, og før hendene sammen: «Hva blir det?» Finn det første bildet sammen.",
+   "stuck": "Si de to ordene tettere og tettere. Spør så: «Hvilket av bildene heter det?»",
+   "byType": {
+    "K-915": {
+     "say": "«Jeg sier to ord. Sett dem sammen til ett nytt ord. Hvilket bilde er det? Sett ring rundt det.»",
+     "first": "Ordene står på siden til den voksne. Hold opp to knyttede hender, si ett ord for hver hånd, og før hendene sammen: «Hva blir det?» Finn det første bildet sammen.",
+     "stuck": "Si de to ordene tettere og tettere. Spør så: «Hvilket av bildene heter det?»"
+    }
+   }
+  },
+  "K:how-many-words": {
+   "say": "«Jeg sier en setning. Hvor mange ord hører du? Farg ringen med like mange prikker.»",
+   "first": "Setningene står på siden til den voksne. Si den første, og gå ett skritt for hvert ord. La barna gjøre det samme. Tell skrittene, og farg ringen sammen.",
+   "stuck": "Legg en kloss for hvert ord mens du sier setningen sakte. Klapper barnet delene i ordet, sier du: «Nå teller vi hele ord.»",
+   "byType": {
+    "K-911": {
+     "say": "«Jeg sier en setning. Hvor mange ord hører du? Farg ringen med like mange prikker.»",
+     "first": "Setningene står på siden til den voksne. Si den første, og gå ett skritt for hvert ord. La barna gjøre det samme. Tell skrittene, og farg ringen sammen.",
+     "stuck": "Legg en kloss for hvert ord mens du sier setningen sakte. Klapper barnet delene i ordet, sier du: «Nå teller vi hele ord.»"
+    }
+   }
+  },
+  "K:syllable-blend-take-away-swap": {
+   "say": "«Jeg sier et langt ord og tar bort en del. Hva er igjen? Sett ring rundt bildet.»",
+   "first": "Ordene står på siden til den voksne. Si det første ordet, og hold opp to hender, én for hver del. Gjem den ene hånda bak ryggen. Hva står igjen på den andre?",
+   "stuck": "Bruk to klosser i stedet for hender. Barnet sier begge delene, skyver bort den ene og sier den som er igjen.",
+   "byType": {
+    "K-912": {
+     "say": "«Jeg sier et langt ord og tar bort en del. Hva er igjen? Sett ring rundt bildet.»",
+     "first": "Ordene står på siden til den voksne. Si det første ordet, og hold opp to hender, én for hver del. Gjem den ene hånda bak ryggen. Hva står igjen på den andre?",
+     "stuck": "Bruk to klosser i stedet for hender. Barnet sier begge delene, skyver bort den ene og sier den som er igjen."
+    }
+   }
+  },
+  "K:beginning-sounds": {
+   "say": "«Si hva de to bildene heter. Begynner de med samme lyd? Sett ring rundt haken. Begynner de ikke likt? Sett ring rundt krysset.»",
+   "first": "Si navnet på alle bildene sammen. Ta det første paret, og dra ut den første lyden i begge ordene. Er den lik? Vis hvor haken og krysset er, og sett ringen sammen.",
+   "stuck": "Si bare den første lyden i det ene ordet, og så i det andre. Bruk lyden, ikke navnet på bokstaven: «mmm», ikke «em».",
+   "byType": {
+    "K-535": {
+     "say": "«Si hva de to bildene heter. Begynner de med samme lyd? Sett ring rundt haken. Begynner de ikke likt? Sett ring rundt krysset.»",
+     "first": "Si navnet på alle bildene sammen. Ta det første paret, og dra ut den første lyden i begge ordene. Er den lik? Vis hvor haken og krysset er, og sett ringen sammen.",
+     "stuck": "Si bare den første lyden i det ene ordet, og så i det andre. Bruk lyden, ikke navnet på bokstaven: «mmm», ikke «em»."
+    }
+   }
+  },
+  "K:onset-rime-blend": {
+   "say": "«Nå er jeg en robot, og jeg sier ordet i små lyder. Hvilket bilde mener jeg? Sett ring rundt det.»",
+   "first": "Robotordene står på siden til den voksne. Si navnet på bildene i den første raden. Si så ordet som en robot, med lydene tett etter hverandre. Alle sier hele ordet høyt.",
+   "stuck": "Si lydene tettere, nesten som et vanlig ord. Dekk til ett av bildene, så er det færre å velge mellom.",
+   "byType": {
+    "K-908": {
+     "say": "«Nå er jeg en robot, og jeg sier ordet i små lyder. Hvilket bilde mener jeg? Sett ring rundt det.»",
+     "first": "Robotordene står på siden til den voksne. Si navnet på bildene i den første raden. Si så ordet som en robot, med lydene tett etter hverandre. Alle sier hele ordet høyt.",
+     "stuck": "Si lydene tettere, nesten som et vanlig ord. Dekk til ett av bildene, så er det færre å velge mellom."
+    }
+   }
+  },
+  "K:predict-and-find-clues": {
+   "say": "«Jeg leser begynnelsen på noe. Så sier jeg tre ting som kan skje. Hvilken passer best? Sett ring rundt tallet.»",
+   "first": "Begynnelsene står på siden til den voksne. Les den første, og la barna gjette fritt. Vis så én, to og tre fingre når du leser de tre forslagene. Barna viser fingrene, og så setter alle ringen.",
+   "stuck": "Ta ett forslag om gangen: «Kan det skje? Hva i historien sier det?» Pek på tallet når barnet har valgt.",
+   "byType": {
+    "K-940": {
+     "say": "«Jeg leser begynnelsen på noe. Så sier jeg tre ting som kan skje. Hvilken passer best? Sett ring rundt tallet.»",
+     "first": "Begynnelsene står på siden til den voksne. Les den første, og la barna gjette fritt. Vis så én, to og tre fingre når du leser de tre forslagene. Barna viser fingrene, og så setter alle ringen.",
+     "stuck": "Ta ett forslag om gangen: «Kan det skje? Hva i historien sier det?» Pek på tallet når barnet har valgt."
+    }
+   }
+  },
+  "K:retell-beginning-middle-end": {
+   "say": "«Jeg forteller om pannekaka som trillet sin vei. Bildene ligger hulter til bulter. Skriv tallene etter hvert som det skjer.»",
+   "first": "Eventyret står på siden til den voksne. Fortell det før arkene kommer på bordet. Se på bildene etterpå, og finn begynnelsen sammen. Der skriver alle 1.",
+   "stuck": "Fortell en liten bit om gangen, og stopp: «Hvilket bilde er det?» Vil barnet ikke skrive tall, legger det en finger på bildene i rekkefølge.",
+   "byType": {
+    "K-941": {
+     "say": "«Jeg forteller om pannekaka som trillet sin vei. Bildene ligger hulter til bulter. Skriv tallene etter hvert som det skjer.»",
+     "first": "Eventyret står på siden til den voksne. Fortell det før arkene kommer på bordet. Se på bildene etterpå, og finn begynnelsen sammen. Der skriver alle 1.",
+     "stuck": "Fortell en liten bit om gangen, og stopp: «Hvilket bilde er det?» Vil barnet ikke skrive tall, legger det en finger på bildene i rekkefølge."
+    }
+   }
+  },
+  "K:characters-in-a-play": {
+   "say": "«Jeg sier noe fra eventyret om de tre bukkene. Hvem sier det? Farg ringen under figuren.»",
+   "first": "Replikkene står på siden til den voksne. Pek på figurene: den minste, den mellomste, den største og trollet. Si den første replikken, og la alle gjenta den med riktig stemme.",
+   "stuck": "Spør: «Er det en liten eller en stor som sier det?» Si replikken en gang til med to ulike stemmer. Hvilken passer?",
+   "byType": {
+    "K-944": {
+     "say": "«Jeg sier noe fra eventyret om de tre bukkene. Hvem sier det? Farg ringen under figuren.»",
+     "first": "Replikkene står på siden til den voksne. Pek på figurene: den minste, den mellomste, den største og trollet. Si den første replikken, og la alle gjenta den med riktig stemme.",
+     "stuck": "Spør: «Er det en liten eller en stor som sier det?» Si replikken en gang til med to ulike stemmer. Hvilken passer?"
+    }
+   }
+  },
+  "K:fairy-tale-fable-rhyme": {
+   "say": "«Jeg leser en liten bit. Er det et eventyr, ei regle eller en fabel? Farg ringen under det bildet.»",
+   "first": "Bitene står på siden til den voksne. Forklar kort: I et eventyr skjer det noe eventyrlig, ei regle har takt og rim, og i en fabel lærer vi noe av dyr. Ta den første biten sammen.",
+   "stuck": "Spør først: «Har den takt og rim?» Da er det ei regle. Hvis ikke: «Lærer vi noe til slutt?» Da er det en fabel.",
+   "byType": {
+    "K-939": {
+     "say": "«Jeg leser en liten bit. Er det et eventyr, ei regle eller en fabel? Farg ringen under det bildet.»",
+     "first": "Bitene står på siden til den voksne. Forklar kort: I et eventyr skjer det noe eventyrlig, ei regle har takt og rim, og i en fabel lærer vi noe av dyr. Ta den første biten sammen.",
+     "stuck": "Spør først: «Har den takt og rim?» Da er det ei regle. Hvis ikke: «Lærer vi noe til slutt?» Da er det en fabel."
+    }
+   }
+  },
+  "K:story-who-where": {
+   "say": "«Jeg leser en kort fortelling. Etterpå spør jeg hvem den handler om, hvor de er, og hva som skjer. Sett ring rundt bildet som svarer.»",
+   "first": "Fortellingen og spørsmålene står på siden til den voksne. Les fortellingen én gang før arket kommer fram. Les det første spørsmålet, og si navnet på de tre bildene. Nederst kan de som vil, tegne hva som skjer etterpå.",
+   "stuck": "Les bare den setningen svaret er i. Spør så en gang til. Barnet kan peke først og sette ringen etterpå.",
+   "byType": {
+    "K-742": {
+     "say": "«Jeg leser en kort fortelling. Etterpå spør jeg hvem den handler om, hvor de er, og hva som skjer. Sett ring rundt bildet som svarer.»",
+     "first": "Fortellingen og spørsmålene står på siden til den voksne. Les fortellingen én gang før arket kommer fram. Les det første spørsmålet, og si navnet på de tre bildene. Nederst kan de som vil, tegne hva som skjer etterpå.",
+     "stuck": "Les bare den setningen svaret er i. Spør så en gang til. Barnet kan peke først og sette ringen etterpå."
+    }
+   }
+  },
+  "K:new-word-in-a-story": {
+   "say": "«Jeg sier en setning med et nytt ord. Kan det stemme? Farg ringen under tommelen opp. Er det tull? Farg ringen under tommelen ned.»",
+   "first": "Setningene står på siden til den voksne. Se på bildene, og si ordene sammen. Fortell kort hva de betyr. Les den første setningen, og la alle vise med sin egen tommel.",
+   "stuck": "Vis med hendene hvordan tingen ser ut, eller fortell hva vi bruker den til. Les setningen en gang til: «Kan det skje på ordentlig?»",
+   "byType": {
+    "K-926": {
+     "say": "«Jeg sier en setning med et nytt ord. Kan det stemme? Farg ringen under tommelen opp. Er det tull? Farg ringen under tommelen ned.»",
+     "first": "Setningene står på siden til den voksne. Se på bildene, og si ordene sammen. Fortell kort hva de betyr. Les den første setningen, og la alle vise med sin egen tommel.",
+     "stuck": "Vis med hendene hvordan tingen ser ut, eller fortell hva vi bruker den til. Les setningen en gang til: «Kan det skje på ordentlig?»"
+    }
+   }
+  },
+  "K:problem-and-solution": {
+   "say": "«Se på bildet. Hva er galt? Jeg sier tre måter å ordne det på. Hvilken er best? Sett ring rundt tallet.»",
+   "first": "Teksten står på siden til den voksne. La barna fortelle hva de tror har skjedd på det første bildet. Les de tre forslagene med én, to og tre fingre, og velg sammen.",
+   "stuck": "Ta ett forslag om gangen: «Blir det bedre da?» Har barnet en egen løsning som er god, er den også riktig.",
+   "byType": {
+    "K-942": {
+     "say": "«Se på bildet. Hva er galt? Jeg sier tre måter å ordne det på. Hvilken er best? Sett ring rundt tallet.»",
+     "first": "Teksten står på siden til den voksne. La barna fortelle hva de tror har skjedd på det første bildet. Les de tre forslagene med én, to og tre fingre, og velg sammen.",
+     "stuck": "Ta ett forslag om gangen: «Blir det bedre da?» Har barnet en egen løsning som er god, er den også riktig."
+    }
+   }
+  },
+  "K:fact-book-or-story-book": {
+   "say": "«Jeg sier noe om et dyr eller en ting. Er det sant? Da farger du under faktaboka. Er det funnet på? Da farger du under fortellingen.»",
+   "first": "Setningene står på siden til den voksne. Finn fram ei fortelling og ei faktabok, hvis det er noen i rommet. Les den første setningen uten å røpe noe, og farg sammen.",
+   "stuck": "Spør: «Kan det skje på ordentlig? Har du sett det, eller sett det i ei bok om dyr?» Les setningen langsomt en gang til.",
+   "byType": {
+    "K-744": {
+     "say": "«Jeg sier noe om et dyr eller en ting. Er det sant? Da farger du under faktaboka. Er det funnet på? Da farger du under fortellingen.»",
+     "first": "Setningene står på siden til den voksne. Finn fram ei fortelling og ei faktabok, hvis det er noen i rommet. Les den første setningen uten å røpe noe, og farg sammen.",
+     "stuck": "Spør: «Kan det skje på ordentlig? Har du sett det, eller sett det i ei bok om dyr?» Les setningen langsomt en gang til."
+    }
+   }
+  },
+  "K:two-meanings": {
+   "say": "«To av bildene har samme navn. Hør på hele setningen. Hvilket av dem mener jeg? Sett ring rundt det.»",
+   "first": "Setningene står på siden til den voksne. Se på den første raden: To av bildene heter det samme. Hvilke er det? Les setningen, og finn riktig bilde sammen.",
+   "stuck": "Pek på det ene bildet og si: «Passer det jeg sa, til denne?» Pek så på det andre. Les setningen en gang til.",
+   "byType": {
+    "K-909": {
+     "say": "«To av bildene har samme navn. Hør på hele setningen. Hvilket av dem mener jeg? Sett ring rundt det.»",
+     "first": "Setningene står på siden til den voksne. Se på den første raden: To av bildene heter det samme. Hvilke er det? Les setningen, og finn riktig bilde sammen.",
+     "stuck": "Pek på det ene bildet og si: «Passer det jeg sa, til denne?» Pek så på det andre. Les setningen en gang til."
+    }
+   }
+  },
+  "K:place-words": {
+   "say": "«Katten er et nytt sted på hvert bilde. Jeg sier hvor den er. Sett ring rundt det bildet.»",
+   "first": "Setningene står på siden til den voksne. Lek det først: Sett en bamse foran, bak og ved siden av en stol, og si hvor den er. Les så den første setningen.",
+   "stuck": "La barnet bygge det med en bamse og en kloss, og hold arket ved siden av. Hvilket bilde likner?",
+   "byType": {
+    "K-199": {
+     "say": "«Katten er et nytt sted på hvert bilde. Jeg sier hvor den er. Sett ring rundt det bildet.»",
+     "first": "Setningene står på siden til den voksne. Lek det først: Sett en bamse foran, bak og ved siden av en stol, og si hvor den er. Les så den første setningen.",
+     "stuck": "La barnet bygge det med en bamse og en kloss, og hold arket ved siden av. Hvilket bilde likner?"
+    }
+   }
+  },
+  "K:describe-and-say-more": {
+   "say": "«Jeg leser en gåte. Hør på alle hintene. Hvilket bilde er det? Sett ring rundt det.»",
+   "first": "Gåtene står på siden til den voksne. Les den første helt til slutt før noen svarer. Si navnet på bildene, og gå gjennom hintene: «Har den det? Og det?»",
+   "stuck": "Les ett hint om gangen, og la barnet dekke til bildene som ikke passer. Det som er igjen, er svaret.",
+   "byType": {
+    "K-928": {
+     "say": "«Jeg leser en gåte. Hør på alle hintene. Hvilket bilde er det? Sett ring rundt det.»",
+     "first": "Gåtene står på siden til den voksne. Les den første helt til slutt før noen svarer. Si navnet på bildene, og gå gjennom hintene: «Har den det? Og det?»",
+     "stuck": "Les ett hint om gangen, og la barnet dekke til bildene som ikke passer. Det som er igjen, er svaret."
+    }
+   }
+  },
+  "K:say-it-right": {
+   "say": "«Jeg sier én ting. Hva sier vi når det er mange? Jeg sier tre ord. Sett ring rundt tallet til det som høres riktig ut.»",
+   "first": "Ordene står på siden til den voksne. Hold opp én finger og så alle ti: «Én stol, mange …?» La barna fortsette. Les så den første raden med én, to og tre fingre, og velg sammen.",
+   "stuck": "Si hele setningen med ett ord om gangen: «Se, så mange …» Barnet nikker når det høres kjent ut. Snakker barnet en dialekt med en annen form, er den også riktig.",
+   "byType": {
+    "K-875": {
+     "say": "«Jeg sier én ting. Hva sier vi når det er mange? Jeg sier tre ord. Sett ring rundt tallet til det som høres riktig ut.»",
+     "first": "Ordene står på siden til den voksne. Hold opp én finger og så alle ti: «Én stol, mange …?» La barna fortsette. Les så den første raden med én, to og tre fingre, og velg sammen.",
+     "stuck": "Si hele setningen med ett ord om gangen: «Se, så mange …» Barnet nikker når det høres kjent ut. Snakker barnet en dialekt med en annen form, er den også riktig."
+    }
+   }
+  },
+  "K:follow-steps-in-order": {
+   "say": "«Jeg sier tre ting du skal ta på. Vent til jeg er ferdig, og gjør det. Skriv så 1, 2 og 3 under bildene.»",
+   "first": "Beskjedene står på siden til den voksne. Si den første i rolig tempo uten å vise. Alle gjør den. Snakk om hva som kom først, og skriv tallene sammen.",
+   "stuck": "Bruk bare to ting, og la barnet si dem høyt til seg selv mens det gjør dem. Tallene kan du skrive der barnet peker.",
+   "byType": {
+    "K-934": {
+     "say": "«Jeg sier tre ting du skal ta på. Vent til jeg er ferdig, og gjør det. Skriv så 1, 2 og 3 under bildene.»",
+     "first": "Beskjedene står på siden til den voksne. Si den første i rolig tempo uten å vise. Alle gjør den. Snakk om hva som kom først, og skriv tallene sammen.",
+     "stuck": "Bruk bare to ting, og la barnet si dem høyt til seg selv mens det gjør dem. Tallene kan du skrive der barnet peker."
+    }
+   }
+  },
+  "K:act-out-verbs": {
+   "say": "«Jeg forteller hva som skjer, og sier tre måter å bevege seg på. Hvilken passer? Sett ring rundt tallet.»",
+   "first": "Teksten står på siden til den voksne. Rydd litt plass på gulvet. Les den første situasjonen, og prøv alle tre måtene. Hvilken var lurest? Sett ringen sammen.",
+   "stuck": "Gjør én måte om gangen sammen med barnet, og spør: «Hva ville skjedd da?»",
+   "byType": {
+    "K-935": {
+     "say": "«Jeg forteller hva som skjer, og sier tre måter å bevege seg på. Hvilken passer? Sett ring rundt tallet.»",
+     "first": "Teksten står på siden til den voksne. Rydd litt plass på gulvet. Les den første situasjonen, og prøv alle tre måtene. Hvilken var lurest? Sett ringen sammen.",
+     "stuck": "Gjør én måte om gangen sammen med barnet, og spør: «Hva ville skjedd da?»"
+    }
+   }
+  },
+  "K:ask-for-help": {
+   "say": "«Noen trenger hjelp. Jeg sier tre ting barnet kan si. Hva gjør at den voksne skjønner det? Sett ring rundt tallet.»",
+   "first": "Situasjonene står på siden til den voksne. Les den første. Du er den voksne, og et barn sier de tre setningene til deg. Når skjønner du hva du skal gjøre?",
+   "stuck": "Spill det en gang til: «Se, en fugl!» Så ser du på fuglen. Hjalp det? Prøv en annen setning. Forteller et barn om noe som har skjedd, lytter du og gir det videre til de faste voksne samme dag.",
+   "byType": {
+    "K-932": {
+     "say": "«Noen trenger hjelp. Jeg sier tre ting barnet kan si. Hva gjør at den voksne skjønner det? Sett ring rundt tallet.»",
+     "first": "Situasjonene står på siden til den voksne. Les den første. Du er den voksne, og et barn sier de tre setningene til deg. Når skjønner du hva du skal gjøre?",
+     "stuck": "Spill det en gang til: «Se, en fugl!» Så ser du på fuglen. Hjalp det? Prøv en annen setning. Forteller et barn om noe som har skjedd, lytter du og gir det videre til de faste voksne samme dag."
+    }
+   }
+  },
+  "K:real-life-word-connections": {
+   "say": "«Jeg sier to ord. Finn bildet som passer til begge. Sett ring rundt det.»",
+   "first": "Ordene står på siden til den voksne. Si først: «Noe som er rundt og mykt.» La barna foreslå. Les så de første ordene på siden, og se på hvert bilde: «Er den det? Og det?»",
+   "stuck": "Ta ett ord om gangen, og legg en finger på de bildene som passer. Hvilket av dem passer også til det andre ordet?",
+   "byType": {
+    "K-936": {
+     "say": "«Jeg sier to ord. Finn bildet som passer til begge. Sett ring rundt det.»",
+     "first": "Ordene står på siden til den voksne. Si først: «Noe som er rundt og mykt.» La barna foreslå. Les så de første ordene på siden, og se på hvert bilde: «Er den det? Og det?»",
+     "stuck": "Ta ett ord om gangen, og legg en finger på de bildene som passer. Hvilket av dem passer også til det andre ordet?"
+    }
+   }
+  },
+  "K:print-around-us": {
+   "say": "«Jeg forteller hva vi trenger. Hvilket skilt hjelper oss? Sett ring rundt det.»",
+   "first": "Situasjonene står på siden til den voksne. Gå og se på et skilt eller en merkelapp i rommet først: «Hva sier det oss?» Les den første situasjonen, og se på de tre skiltene.",
+   "stuck": "Spør: «Hva ser du på skiltet? Hvem er det, og hva gjør den?» Les situasjonen en gang til, og prøv ett skilt om gangen.",
+   "byType": {
+    "K-905": {
+     "say": "«Jeg forteller hva vi trenger. Hvilket skilt hjelper oss? Sett ring rundt det.»",
+     "first": "Situasjonene står på siden til den voksne. Gå og se på et skilt eller en merkelapp i rommet først: «Hva sier det oss?» Les den første situasjonen, og se på de tre skiltene.",
+     "stuck": "Spør: «Hva ser du på skiltet? Hvem er det, og hva gjør den?» Les situasjonen en gang til, og prøv ett skilt om gangen."
+    }
+   }
+  },
+  "K:spoken-written-words": {
+   "say": "«Jeg sier en setning. Si den etter meg, og farg en rute for hvert ord.»",
+   "first": "Setningene står på siden til den voksne. Si den første med små pauser. Alle sier den og banker i bordet for hvert ord. Farg så like mange ruter sammen.",
+   "stuck": "Legg en kloss for hvert ord, også for de små: «er», «på». Så farger barnet én rute for hver kloss.",
+   "byType": {
+    "K-738": {
+     "say": "«Jeg sier en setning. Si den etter meg, og farg en rute for hvert ord.»",
+     "first": "Setningene står på siden til den voksne. Si den første med små pauser. Alle sier den og banker i bordet for hvert ord. Farg så like mange ruter sammen.",
+     "stuck": "Legg en kloss for hvert ord, også for de små: «er», «på». Så farger barnet én rute for hver kloss."
+    }
+   }
+  },
+  "K:ways-to-send-a-message": {
+   "say": "«Noen vil sende en beskjed. Jeg leser tre. Hvilken forteller det den andre må vite? Sett ring rundt tallet.»",
+   "first": "Beskjedene står på siden til den voksne. Les først hva barnet eller den voksne vil si. Les så de tre beskjedene med én, to og tre fingre. Hvilken ville dere forstått?",
+   "stuck": "Du er den som får beskjeden. Les en av dem og spør: «Vet jeg nå hva jeg skal gjøre?» Prøv den neste.",
+   "byType": {
+    "K-739": {
+     "say": "«Noen vil sende en beskjed. Jeg leser tre. Hvilken forteller det den andre må vite? Sett ring rundt tallet.»",
+     "first": "Beskjedene står på siden til den voksne. Les først hva barnet eller den voksne vil si. Les så de tre beskjedene med én, to og tre fingre. Hvilken ville dere forstått?",
+     "stuck": "Du er den som får beskjeden. Les en av dem og spør: «Vet jeg nå hva jeg skal gjøre?» Prøv den neste."
+    }
+   }
+  },
+  "1:secret-code": {
+   "say": "«Her er en hemmelig kode. Hvert bilde er en bokstav. Finn bildet øverst, og tegn av bokstaven under det.»",
+   "first": "Pek på det første bildet i koden, og let etter det samme bildet øverst. Hvilken bokstav står det ved? Tegn den i ruta. Når et ord er ferdig, leser du det høyt, og barna tegner det i ruta ved siden av.",
+   "stuck": "Dekk til alt utenom ett bilde om gangen. Du kan også skrive bokstaven svakt med blyant, så barnet kan tegne oppå. Ingen trenger å kjenne bokstavene fra før.",
+   "byType": {
+    "K-857": {
+     "say": "«Her er en hemmelig kode. Hvert bilde er en bokstav. Finn bildet øverst, og tegn av bokstaven under det.»",
+     "first": "Pek på det første bildet i koden, og let etter det samme bildet øverst. Hvilken bokstav står det ved? Tegn den i ruta. Når et ord er ferdig, leser du det høyt, og barna tegner det i ruta ved siden av.",
+     "stuck": "Dekk til alt utenom ett bilde om gangen. Du kan også skrive bokstaven svakt med blyant, så barnet kan tegne oppå. Ingen trenger å kjenne bokstavene fra før."
+    }
+   }
+  },
+  "K:fact-text-key-details": {
+   "say": "«Jeg leser noe fra ei faktabok to ganger. Så sier jeg en setning. Stemmer den? Farg under tommelen opp. Stemmer den ikke? Farg under tommelen ned.»",
+   "first": "Teksten og setningene står på siden til den voksne. Spør først: «Hva vet dere om dette dyret?» Les teksten to ganger. Ta den første setningen sammen.",
+   "stuck": "Les bare den setningen i teksten som gir svaret, og spør en gang til. Fortell gjerne med hendene.",
+   "byType": {
+    "K-945": {
+     "say": "«Jeg leser noe fra ei faktabok to ganger. Så sier jeg en setning. Stemmer den? Farg under tommelen opp. Stemmer den ikke? Farg under tommelen ned.»",
+     "first": "Teksten og setningene står på siden til den voksne. Spør først: «Hva vet dere om dette dyret?» Les teksten to ganger. Ta den første setningen sammen.",
+     "stuck": "Les bare den setningen i teksten som gir svaret, og spør en gang til. Fortell gjerne med hendene."
+    }
+   }
+  },
+  "K:books-screens-sounds": {
+   "say": "«Er det ei bok, en film eller en lydbok jeg forteller om? Farg ringen under det bildet.»",
+   "first": "Setningene står på siden til den voksne. Se på de tre tegnene øverst: boka blar vi i, filmen ser vi på en skjerm, lydboka hører vi. Ta den første setningen sammen.",
+   "stuck": "Still to spørsmål: «Ser vi bilder? Beveger de seg?» To ganger ja er film. Bare lyd er lydbok.",
+   "byType": {
+    "K-948": {
+     "say": "«Er det ei bok, en film eller en lydbok jeg forteller om? Farg ringen under det bildet.»",
+     "first": "Setningene står på siden til den voksne. Se på de tre tegnene øverst: boka blar vi i, filmen ser vi på en skjerm, lydboka hører vi. Ta den første setningen sammen.",
+     "stuck": "Still to spørsmål: «Ser vi bilder? Beveger de seg?» To ganger ja er film. Bare lyd er lydbok."
+    }
+   }
+  },
+  "K:teach-a-game": {
+   "say": "«Se på bildet av leken. Jeg forklarer den på tre måter. Hvilken er riktig? Sett ring rundt tallet.»",
+   "first": "Forklaringene står på siden til den voksne. Si hva leken på det første bildet heter. Har noen lekt den? Les forklaringene med én, to og tre fingre, og velg sammen.",
+   "stuck": "Gjør det forklaringen sier, på liksom: «Vi sparker en ball.» Likner det på bildet?",
+   "byType": {
+    "K-086": {
+     "say": "«Se på bildet av leken. Jeg forklarer den på tre måter. Hvilken er riktig? Sett ring rundt tallet.»",
+     "first": "Forklaringene står på siden til den voksne. Si hva leken på det første bildet heter. Har noen lekt den? Les forklaringene med én, to og tre fingre, og velg sammen.",
+     "stuck": "Gjør det forklaringen sier, på liksom: «Vi sparker en ball.» Likner det på bildet?"
+    }
+   }
+  },
+  "K:pictures-and-text": {
+   "say": "«Fra hver del av bildet går det en strek til et tall. Jeg spør om en del. Følg streken, og sett ring rundt tallet.»",
+   "first": "Spørsmålene står på siden til den voksne. Se på det store bildet og si hva det er. Følg en strek med fingeren fra delen til tallet. Les så det første spørsmålet.",
+   "stuck": "La barnet peke på delen først. Hold fingeren der, og følg streken sammen helt fram til tallet.",
+   "byType": {
+    "K-946": {
+     "say": "«Fra hver del av bildet går det en strek til et tall. Jeg spør om en del. Følg streken, og sett ring rundt tallet.»",
+     "first": "Spørsmålene står på siden til den voksne. Se på det store bildet og si hva det er. Følg en strek med fingeren fra delen til tallet. Les så det første spørsmålet.",
+     "stuck": "La barnet peke på delen først. Hold fingeren der, og følg streken sammen helt fram til tallet."
+    }
+   }
+  },
+  "K:how-to-draw": {
+   "say": "«Vi tegner i fire steg. Se på det første bildet, og tegn det i den store ruta. Så ser vi hva som er nytt i det neste.»",
+   "first": "Se på alle fire bildene, og finn ut hva det blir til slutt. Tegn det første steget sammen, stort og lett med blyanten.",
+   "stuck": "Dekk til stegene som kommer etterpå. Spør: «Hva er nytt på dette bildet?» Tegningen skal ikke bli lik; den skal bli barnets egen.",
+   "byType": {
+    "K-396": {
+     "say": "«Vi tegner i fire steg. Se på det første bildet, og tegn det i den store ruta. Så ser vi hva som er nytt i det neste.»",
+     "first": "Se på alle fire bildene, og finn ut hva det blir til slutt. Tegn det første steget sammen, stort og lett med blyanten.",
+     "stuck": "Dekk til stegene som kommer etterpå. Spør: «Hva er nytt på dette bildet?» Tegningen skal ikke bli lik; den skal bli barnets egen."
+    },
+    "K-401": {
+     "say": "«Tegn over de prikkete formene i ruta. Så tegner du det som er nytt i hvert steg, til dyret er ferdig.»",
+     "first": "Finn formene i det første steget, og si hva de heter. Tegn over dem i ruta sammen. Se så på det neste steget: «Hva har kommet til?»",
+     "stuck": "Pek på én ny strek om gangen, og la barnet lage bare den. Det holder å komme halvveis."
+    },
+    "K-402": {
+     "say": "«Tegn over det grå bildet. Så prøver du å tegne det selv i den tomme ruta ved siden av.»",
+     "first": "Hva er det grå bildet? Følg det med fingeren først, og si hva dere kommer til. Så bruker alle blyant.",
+     "stuck": "Tegne over er nok. Vil barnet tegne selv, begynner det med den største formen."
+    },
+    "K-403": {
+     "say": "«Det ene dyret er helt, og det andre mangler noe. Finn det som mangler, og tegn det. Så kan du tegne ditt eget under.»",
+     "first": "Se på det hele dyret og så på det andre. Hva mangler? La barna rope det ut. Tegn den første delen sammen.",
+     "stuck": "Pek på én del av det hele dyret: «Har den andre det?» Tegn det som mangler, og la det siste bildet være hvis barnet vil slutte."
+    }
+   }
+  },
+  "K:fruit-vegetable": {
+   "say": "«Noe av dette er frukt, og noe er grønnsaker. Tegn en strek fra hver ting til den ruta den hører til i.»",
+   "first": "Tegn et eple ved ordet «Frukt» og en gulrot ved «Grønnsaker», og la barna gjøre det samme på sine ark. Si så navnet på alle tingene, og ta den første sammen.",
+   "stuck": "Spør: «Er den søt, og vokser den på et tre eller en busk?» Da er den som regel frukt. Er dere uenige, snakker dere om det.",
+   "byType": {
+    "K-202": {
+     "say": "«Noe av dette er frukt, og noe er grønnsaker. Tegn en strek fra hver ting til den ruta den hører til i.»",
+     "first": "Tegn et eple ved ordet «Frukt» og en gulrot ved «Grønnsaker», og la barna gjøre det samme på sine ark. Si så navnet på alle tingene, og ta den første sammen.",
+     "stuck": "Spør: «Er den søt, og vokser den på et tre eller en busk?» Da er den som regel frukt. Er dere uenige, snakker dere om det."
+    }
+   }
+  },
+  "K:natural-made": {
+   "say": "«Noe finnes ute i naturen, og noe har mennesker laget. Tegn en strek til riktig rute.»",
+   "first": "Tegn et blad ved «Naturlig» og en hammer ved «Menneskeskapt», og la barna gjøre det samme. Pek på en ting i rommet og et tre utenfor vinduet: «Har noen laget dette?» Ta den første sammen.",
+   "stuck": "Spør: «Kunne vi funnet den i skogen, selv om ingen hadde vært der før?» Svarer barnet ja, er den fra naturen.",
+   "byType": {
+    "K-214": {
+     "say": "«Noe finnes ute i naturen, og noe har mennesker laget. Tegn en strek til riktig rute.»",
+     "first": "Tegn et blad ved «Naturlig» og en hammer ved «Menneskeskapt», og la barna gjøre det samme. Pek på en ting i rommet og et tre utenfor vinduet: «Har noen laget dette?» Ta den første sammen.",
+     "stuck": "Spør: «Kunne vi funnet den i skogen, selv om ingen hadde vært der før?» Svarer barnet ja, er den fra naturen."
+    }
+   }
+  },
+  "K:feelings": {
+   "say": "«Se på bildet, og tenk på hvordan du hadde hatt det. Sett ring rundt ansiktet som passer for deg.»",
+   "first": "Gjør ansiktene sammen: glad, lei seg, redd, overrasket, trøtt. Se på det første bildet. La to eller tre barn si hva de ville følt. Alle svar er riktige.",
+   "stuck": "Si hva du selv ville følt, og hvorfor. Spør så: «Og du?» Blir et barn trist av et bilde, hopper dere over det og blir hos barnet.",
+   "byType": {
+    "K-331": {
+     "say": "«Se på bildet, og tenk på hvordan du hadde hatt det. Sett ring rundt ansiktet som passer for deg.»",
+     "first": "Gjør ansiktene sammen: glad, lei seg, redd, overrasket, trøtt. Se på det første bildet. La to eller tre barn si hva de ville følt. Alle svar er riktige.",
+     "stuck": "Si hva du selv ville følt, og hvorfor. Spør så: «Og du?» Blir et barn trist av et bilde, hopper dere over det og blir hos barnet."
+    }
+   }
+  },
+  "K:hygiene-habits": {
+   "say": "«Hvert barn øverst gjør noe. Hva trenger det? Tegn en strek ned til tingen.»",
+   "first": "Se på ett barn om gangen, og gjør det samme som det. Si så hva tingene nederst heter. Ta det første barnet sammen.",
+   "stuck": "Gjør bevegelsen en gang til, og spør: «Hva ville jeg hatt i hånda nå?»",
+   "byType": {
+    "K-380": {
+     "say": "«Hvert barn øverst gjør noe. Hva trenger det? Tegn en strek ned til tingen.»",
+     "first": "Se på ett barn om gangen, og gjør det samme som det. Si så hva tingene nederst heter. Ta det første barnet sammen.",
+     "stuck": "Gjør bevegelsen en gang til, og spør: «Hva ville jeg hatt i hånda nå?»"
+    }
+   }
+  },
+  "K:road-safety": {
+   "say": "«I hvert trafikklys er det én lampe som lyser. Du ser det på strålene. Farg den med riktig farge.»",
+   "first": "Hvilke farger har et trafikklys? Rødt er øverst, gult i midten og grønt nederst. På lysene for dem som går, er mannen som står, rød, og mannen som går, grønn. Finn lampa med stråler i det første lyset, og farg den sammen.",
+   "stuck": "Pek på lampa: «Er den øverst eller nederst?» Legg bare fram fargene dere trenger.",
+   "byType": {
+    "K-373": {
+     "say": "«I hvert trafikklys er det én lampe som lyser. Du ser det på strålene. Farg den med riktig farge.»",
+     "first": "Hvilke farger har et trafikklys? Rødt er øverst, gult i midten og grønt nederst. På lysene for dem som går, er mannen som står, rød, og mannen som går, grønn. Finn lampa med stråler i det første lyset, og farg den sammen.",
+     "stuck": "Pek på lampa: «Er den øverst eller nederst?» Legg bare fram fargene dere trenger."
+    }
+   }
+  },
+  "K:five-senses": {
+   "say": "«Hva bruker du når du ser, hører, lukter, smaker og kjenner? Tegn en strek fra hvert bilde til den delen av kroppen.»",
+   "first": "Ta på øret, nesa, munnen, øyet og hånda sammen. Se på det første bildet: «Hva gjør vi med det?» Tegn streken sammen. Noen bilder passer til flere sanser; da velger barnet én og forteller.",
+   "stuck": "Lat som om du bruker tingen: spill, lukt eller smak. «Hvilken del av kroppen brukte jeg nå?»",
+   "byType": {
+    "K-355": {
+     "say": "«Hva bruker du når du ser, hører, lukter, smaker og kjenner? Tegn en strek fra hvert bilde til den delen av kroppen.»",
+     "first": "Ta på øret, nesa, munnen, øyet og hånda sammen. Se på det første bildet: «Hva gjør vi med det?» Tegn streken sammen. Noen bilder passer til flere sanser; da velger barnet én og forteller.",
+     "stuck": "Lat som om du bruker tingen: spill, lukt eller smak. «Hvilken del av kroppen brukte jeg nå?»"
+    }
+   }
+  },
+  "K:seasons": {
+   "say": "«Når på året ser vi dette? Tegn en strek fra prikken på bildet til vinter, vår, sommer eller høst.»",
+   "first": "Se på tegnene i de fire rutene: snøfnugg er vinter, blomst er vår, sol er sommer, blad er høst. Si navnet på bildene, og ta det første sammen.",
+   "stuck": "Spør: «Hva har du på deg når du ser dette? Er det kaldt eller varmt?» Barnet kan ha en god grunn for et annet svar. Hør på den.",
+   "byType": {
+    "K-322": {
+     "say": "«Når på året ser vi dette? Tegn en strek fra prikken på bildet til vinter, vår, sommer eller høst.»",
+     "first": "Se på tegnene i de fire rutene: snøfnugg er vinter, blomst er vår, sol er sommer, blad er høst. Si navnet på bildene, og ta det første sammen.",
+     "stuck": "Spør: «Hva har du på deg når du ser dette? Er det kaldt eller varmt?» Barnet kan ha en god grunn for et annet svar. Hør på den."
+    },
+    "K-207": {
+     "say": "«Hva har vi på oss om sommeren, og hva har vi på oss om vinteren? Tegn en strek til riktig rute.»",
+     "first": "Tegn ei sol ved «Sommer» og et snøfnugg ved «Vinter», og la barna gjøre det samme. Si navnet på plaggene, og ta det første sammen.",
+     "stuck": "Spør: «Hadde du frosset i den når det snør?» Er barnet uenig, fordi støvler også er gode i regn, har det et poeng."
+    }
+   }
+  },
+  "K:animal-groups-homes": {
+   "say": "«Noen dyr bor på gården, og noen bor ute i naturen. Tegn en strek fra hvert dyr til riktig rute.»",
+   "first": "Tegn et hus ved «Husdyr» og et tre ved «Ville dyr», og la barna gjøre det samme. Si navnet på alle dyrene. Ta det første sammen.",
+   "stuck": "Spør: «Er det en bonde som passer på det, eller klarer det seg selv?»",
+   "byType": {
+    "K-209": {
+     "say": "«Noen dyr bor på gården, og noen bor ute i naturen. Tegn en strek fra hvert dyr til riktig rute.»",
+     "first": "Tegn et hus ved «Husdyr» og et tre ved «Ville dyr», og la barna gjøre det samme. Si navnet på alle dyrene. Ta det første sammen.",
+     "stuck": "Spør: «Er det en bonde som passer på det, eller klarer det seg selv?»"
+    },
+    "K-204": {
+     "say": "«Noen dyr kan vi ha hjemme, og noen lever ute i naturen. Tegn en strek til riktig rute.»",
+     "first": "Tegn et hus ved «Kjæledyr» og et tre ved «Ville dyr», og la barna gjøre det samme. Si navnet på dyrene, og ta det første sammen.",
+     "stuck": "Spør: «Kunne det sovet i ei kurv eller et bur hjemme hos noen?» Kjenner barnet noen som har et uvanlig dyr hjemme, er det en fin historie."
+    }
+   }
+  },
+  "K:transport-flying": {
+   "say": "«Kjører den på land, flyter den på vannet, eller er den oppe i lufta? Tegn en strek til riktig rute.»",
+   "first": "Tegn en vei ved «Land», en bølge ved «Vann» og en sky ved «Luft», og la barna gjøre det samme. Si navnet på alt, og ta det første sammen.",
+   "stuck": "La barnet kjøre, seile eller fly med hånda. Hva passer til bildet?",
+   "byType": {
+    "K-210": {
+     "say": "«Kjører den på land, flyter den på vannet, eller er den oppe i lufta? Tegn en strek til riktig rute.»",
+     "first": "Tegn en vei ved «Land», en bølge ved «Vann» og en sky ved «Luft», og la barna gjøre det samme. Si navnet på alt, og ta det første sammen.",
+     "stuck": "La barnet kjøre, seile eller fly med hånda. Hva passer til bildet?"
+    },
+    "K-206": {
+     "say": "«Kan den fly, eller kan den ikke fly? Tegn en strek til riktig rute.»",
+     "first": "Tegn to vinger ved «Kan fly» og to føtter ved «Kan ikke fly», og la barna gjøre det samme. Si navnet på bildene, og ta det første sammen.",
+     "stuck": "Spør: «Har den vinger?» Flaks med armene, eller hopp på stedet. Hva passer?"
+    }
+   }
+  },
+  "K:day-night": {
+   "say": "«Hører bildet til om dagen eller om natta? Tegn en strek til riktig rute.»",
+   "first": "Tegn ei sol ved «Dag» og en måne ved «Natt», og la barna gjøre det samme. Si navnet på bildene, og ta det første sammen.",
+   "stuck": "Spør: «Er det lyst eller mørkt ute når vi ser det?» Har barnet sett det til en annen tid, forteller det om det.",
+   "byType": {
+    "K-208": {
+     "say": "«Hører bildet til om dagen eller om natta? Tegn en strek til riktig rute.»",
+     "first": "Tegn ei sol ved «Dag» og en måne ved «Natt», og la barna gjøre det samme. Si navnet på bildene, og ta det første sammen.",
+     "stuck": "Spør: «Er det lyst eller mørkt ute når vi ser det?» Har barnet sett det til en annen tid, forteller det om det."
+    }
+   }
+  },
+  "K:living-nonliving": {
+   "say": "«Noe av dette lever: Det spiser eller drikker, og det vokser. Noe lever ikke. Tegn en strek til riktig rute.»",
+   "first": "Tegn et hjerte ved «Levende» og en kloss ved «Ikke-levende», og la barna gjøre det samme. Spør: «Lever du? Lever stolen?» Ta det første bildet sammen.",
+   "stuck": "Still to spørsmål: «Trenger det mat eller vann? Vokser det?» Er svaret ja, lever det. Planter lever også.",
+   "byType": {
+    "K-201": {
+     "say": "«Noe av dette lever: Det spiser eller drikker, og det vokser. Noe lever ikke. Tegn en strek til riktig rute.»",
+     "first": "Tegn et hjerte ved «Levende» og en kloss ved «Ikke-levende», og la barna gjøre det samme. Spør: «Lever du? Lever stolen?» Ta det første bildet sammen.",
+     "stuck": "Still to spørsmål: «Trenger det mat eller vann? Vokser det?» Er svaret ja, lever det. Planter lever også."
+    }
+   }
+  },
+  "K:weather-temperature": {
+   "say": "«Er det varmt eller kaldt? Tegn en strek til riktig rute.»",
+   "first": "Tegn ei sol ved «Varmt» og et snøfnugg ved «Kaldt», og la barna gjøre det samme. Si navnet på bildene, og ta det første sammen.",
+   "stuck": "Lat som om du tar på tingen: «Au!» eller «Brr!» Hva sier barnet?",
+   "byType": {
+    "K-211": {
+     "say": "«Er det varmt eller kaldt? Tegn en strek til riktig rute.»",
+     "first": "Tegn ei sol ved «Varmt» og et snøfnugg ved «Kaldt», og la barna gjøre det samme. Si navnet på bildene, og ta det første sammen.",
+     "stuck": "Lat som om du tar på tingen: «Au!» eller «Brr!» Hva sier barnet?"
+    }
+   }
+  },
+  "K:recycling": {
+   "say": "«Tingene er tomme eller brukt opp. Hvilken dunk skal de i? Sett ring rundt dunken på samme rad.»",
+   "first": "Tegn et lite merke ved hver dunk øverst: et ark, en flaske, en boks, et eple og en strek. Les navnet på dunkene, og ta den første tingen sammen.",
+   "stuck": "Si hva tingen er laget av, og bank på noe liknende i rommet. Sorterer dere annerledes i barnehagen, forteller barna hvordan dere gjør det.",
+   "byType": {
+    "K-366": {
+     "say": "«Tingene er tomme eller brukt opp. Hvilken dunk skal de i? Sett ring rundt dunken på samme rad.»",
+     "first": "Tegn et lite merke ved hver dunk øverst: et ark, en flaske, en boks, et eple og en strek. Les navnet på dunkene, og ta den første tingen sammen.",
+     "stuck": "Si hva tingen er laget av, og bank på noe liknende i rommet. Sorterer dere annerledes i barnehagen, forteller barna hvordan dere gjør det."
+    },
+    "K-357": {
+     "say": "«Alt dette er tomt eller brukt opp. I hvilken dunk skal det? Tegn en strek dit.»",
+     "first": "Tegn et lite merke ved hver dunk: et ark, en flaske, en boks, et eple og en strek. Les navnet på dunkene, og ta den første tingen sammen.",
+     "stuck": "Spør: «Er det noe vi kunne spist? Er det papir?» Ta bort én og én dunk som ikke passer. Sorterer dere annerledes i barnehagen, forteller barna hvordan."
+    }
+   }
+  },
+  "K:animal-babies": {
+   "say": "«De voksne dyrene står på den ene siden. Hvor er ungene deres? Tegn en strek fra hver voksen til ungen.»",
+   "first": "Si navnet på de voksne dyrene og lag lydene deres. Finn den første ungen sammen. Hva heter den?",
+   "stuck": "Spør: «Hvilken unge likner?» Er det et dyr som ser helt annerledes ut som liten, slik som sommerfuglen, forteller du det.",
+   "byType": {
+    "K-205": {
+     "say": "«De voksne dyrene står på den ene siden. Hvor er ungene deres? Tegn en strek fra hver voksen til ungen.»",
+     "first": "Si navnet på de voksne dyrene og lag lydene deres. Finn den første ungen sammen. Hva heter den?",
+     "stuck": "Spør: «Hvilken unge likner?» Er det et dyr som ser helt annerledes ut som liten, slik som sommerfuglen, forteller du det."
+    }
+   }
+  },
+  "K:community-helpers": {
+   "say": "«Hva trenger hver av dem på jobben sin? Tegn en strek til tingen.»",
+   "first": "Si hva de voksne på bildene jobber med. La barna vise jobben med kroppen. Finn tingen til den første sammen.",
+   "stuck": "Spill jobben: «Jeg snekrer. Hva har jeg i hånda?» Så finner barnet tingen.",
+   "byType": {
+    "K-213": {
+     "say": "«Hva trenger hver av dem på jobben sin? Tegn en strek til tingen.»",
+     "first": "Si hva de voksne på bildene jobber med. La barna vise jobben med kroppen. Finn tingen til den første sammen.",
+     "stuck": "Spill jobben: «Jeg snekrer. Hva har jeg i hånda?» Så finner barnet tingen."
+    }
+   }
+  },
+  "2:word-classes": {
+   "say": "«Ni ord skal i tre bokser. Substantivene har bilde. Les de andre ordene nøye: Er det noe vi gjør, eller sier ordet hvordan noe er?»",
+   "first": "Skriv «vei, bære, bratt» på tavla. Hva er substantivet, hva er verbet, og hva er adjektivet? Prøv dem ut: en vei, å bære, en bratt vei. Les så ordene på arket sammen.",
+   "stuck": "Eleven sier «å» foran ordet. Høres det riktig ut, er det et verb. Passer det bedre med «veldig» foran, er det et adjektiv.",
+   "byType": {
+    "G2-285": {
+     "say": "«Ni ord skal i tre bokser. Substantivene har bilde. Les de andre ordene nøye: Er det noe vi gjør, eller sier ordet hvordan noe er?»",
+     "first": "Skriv «vei, bære, bratt» på tavla. Hva er substantivet, hva er verbet, og hva er adjektivet? Prøv dem ut: en vei, å bære, en bratt vei. Les så ordene på arket sammen.",
+     "stuck": "Eleven sier «å» foran ordet. Høres det riktig ut, er det et verb. Passer det bedre med «veldig» foran, er det et adjektiv."
+    },
+    "G2-275": {
+     "say": "«Hvert ord hører til i en av tre bokser. Er det navnet på noe, er det noe vi gjør, eller sier det hvordan noe er? Skriv det der det passer.»",
+     "first": "Lag en setning sammen: «Den gamle hunden sover.» Hvilket ord er navnet på et dyr? Hva gjør den? Hvordan er den? Les så ordene på arket, og plasser det første.",
+     "stuck": "Ta bilene, dyrene og tingene først; de har bilde. Da er det bare to bokser å velge mellom for resten."
+    },
+    "G2-286": {
+     "say": "«Her er tolv ord uten bilder. Les hvert ord, og tenk: navn på noe, noe vi gjør, eller hvordan noe er? Skriv det i riktig boks.»",
+     "first": "Skriv «bord», «snakke» og «gammel» på tavla, og sorter dem sammen. La klassen si hvordan de fant det ut. Så leser alle ordene på arket stille én gang før de skriver.",
+     "stuck": "Eleven prøver ordet tre ganger: med en, ei eller et foran, med å foran og med «veldig» foran. Som regel låter bare én av prøvene riktig."
+    },
+    "G2-287": {
+     "say": "«Femten ord skal sorteres i tre bokser. Sett en liten prikk ved ordet når du har skrevet det, så glemmer du ingen.»",
+     "first": "Be om et substantiv, et verb og et adjektiv fra klasserommet, og skriv dem på tavla. Hvordan vet vi hva som er hva? Ta så det første ordet på arket sammen.",
+     "stuck": "La eleven gå gjennom arket én boks om gangen: Først alle verbene, ordene vi kan sette å foran. Så er det bare to slags ord igjen."
+    }
+   }
+  },
+  "2:pronouns": {
+   "say": "«Se på bildet og navnet. Hvem eier tingen? Er det én gutt, én jente eller flere? Sett ring rundt hans, hennes eller deres.»",
+   "first": "Hold opp en blyant fra en elev som sier ja til det: «Dette er blyanten hans.» Eller hennes? Hva sier vi når to eier noe sammen? Les alle navnene på arket høyt.",
+   "stuck": "Tell navnene i setningen. Er det to, er svaret gitt. Er det ett, og eleven ikke kjenner navnet, sier du om det er en gutt eller ei jente på arket.",
+   "byType": {
+    "G2-354": {
+     "say": "«Se på bildet og navnet. Hvem eier tingen? Er det én gutt, én jente eller flere? Sett ring rundt hans, hennes eller deres.»",
+     "first": "Hold opp en blyant fra en elev som sier ja til det: «Dette er blyanten hans.» Eller hennes? Hva sier vi når to eier noe sammen? Les alle navnene på arket høyt.",
+     "stuck": "Tell navnene i setningen. Er det to, er svaret gitt. Er det ett, og eleven ikke kjenner navnet, sier du om det er en gutt eller ei jente på arket."
+    }
+   }
+  },
+  "2:m-or-mm": {
+   "say": "«M er litt spesiell: Sist i et ord står den alltid alene, også når vokalen er kort. Er vokalen kort og det kommer en vokal etter, blir det to. Velg riktig ord, og rett feilene.»",
+   "first": "Skriv «rom» og «rommet» på tavla. Vi hører kort o begge steder, men hva står etter m-en? Les ordet øverst på arket sammen, og ta det første ordparet.",
+   "stuck": "Eleven dekker til alt fram til m-en og ser hva som står bak. Ingenting: én m. Kort vokal foran og en vokal bak: to m-er.",
+   "byType": {
+    "G2-708": {
+     "say": "«M er litt spesiell: Sist i et ord står den alltid alene, også når vokalen er kort. Er vokalen kort og det kommer en vokal etter, blir det to. Velg riktig ord, og rett feilene.»",
+     "first": "Skriv «rom» og «rommet» på tavla. Vi hører kort o begge steder, men hva står etter m-en? Les ordet øverst på arket sammen, og ta det første ordparet.",
+     "stuck": "Eleven dekker til alt fram til m-en og ser hva som står bak. Ingenting: én m. Kort vokal foran og en vokal bak: to m-er."
+    }
+   }
+  },
+  "2:short-o-for-aa": {
+   "say": "«Å-lyden kan skrives med å og med o. Er lyden kort, er det som regel o. Er den lang, er det ofte å. Si ordet til bildet, og skriv bokstaven.»",
+   "first": "Si «topp» og «gå» sakte. I hvilket ord er å-lyden kort? Skriv begge på tavla, og sett strek under o og å. Si så navnet på bildene sammen; de står på lærerarket.",
+   "stuck": "Eleven sier ordet og drar ut vokalen så lenge den kan. Går det fint, prøver den med å. Ordene i oppgave 2 må den bare huske: les, dekk til, skriv.",
+   "byType": {
+    "G2-179": {
+     "say": "«Å-lyden kan skrives med å og med o. Er lyden kort, er det som regel o. Er den lang, er det ofte å. Si ordet til bildet, og skriv bokstaven.»",
+     "first": "Si «topp» og «gå» sakte. I hvilket ord er å-lyden kort? Skriv begge på tavla, og sett strek under o og å. Si så navnet på bildene sammen; de står på lærerarket.",
+     "stuck": "Eleven sier ordet og drar ut vokalen så lenge den kan. Går det fint, prøver den med å. Ordene i oppgave 2 må den bare huske: les, dekk til, skriv."
+    }
+   }
+  },
+  "2:silent-t-and-g": {
+   "say": "«Noen bokstaver skriver vi selv om de fleste av oss ikke hører dem. Først skriver du ordene i bestemt form. Etterpå velger du ordet som mangler.»",
+   "first": "Skriv «et bord» på tavla. Når vi snakker om akkurat det bordet, sier vi «bordet». Hva står det til slutt som mange ikke uttaler? Si så hva bildene i oppgave 1 heter; det står på lærerarket.",
+   "stuck": "I oppgave 1 peker eleven på bildet og sier «der er …». Så skriver den ordet og husker på t. I oppgave 2 prøver den ett og ett av ordene i setningen.",
+   "byType": {
+    "G2-177": {
+     "say": "«Noen bokstaver skriver vi selv om de fleste av oss ikke hører dem. Først skriver du ordene i bestemt form. Etterpå velger du ordet som mangler.»",
+     "first": "Skriv «et bord» på tavla. Når vi snakker om akkurat det bordet, sier vi «bordet». Hva står det til slutt som mange ikke uttaler? Si så hva bildene i oppgave 1 heter; det står på lærerarket.",
+     "stuck": "I oppgave 1 peker eleven på bildet og sier «der er …». Så skriver den ordet og husker på t. I oppgave 2 prøver den ett og ett av ordene i setningen."
+    }
+   }
+  },
+  "2:hard-words-detective": {
+   "say": "«I teksten er det tre ord mange ikke kjenner. Ikke hopp over dem! Les setningen før og setningen etter. Der ligger forklaringen.»",
+   "first": "Les ordene øverst på arket sammen. Så leser alle stille og stopper ved ord de lurer på. Ta det første ordet i oppgave 2: Hvilken setning i teksten røper hva det betyr?",
+   "stuck": "Les setningen rundt ordet høyt for eleven. Hva ser den for seg? Så prøver den hvert av de tre svarene i stedet for ordet.",
+   "byType": {
+    "G2-712": {
+     "say": "«I teksten er det tre ord mange ikke kjenner. Ikke hopp over dem! Les setningen før og setningen etter. Der ligger forklaringen.»",
+     "first": "Les ordene øverst på arket sammen. Så leser alle stille og stopper ved ord de lurer på. Ta det første ordet i oppgave 2: Hvilken setning i teksten røper hva det betyr?",
+     "stuck": "Les setningen rundt ordet høyt for eleven. Hva ser den for seg? Så prøver den hvert av de tre svarene i stedet for ordet."
+    }
+   }
+  },
+  "2:two-meanings-in-sentences": {
+   "say": "«Ett ord skal passe i to setninger, men det betyr ikke det samme i dem. Prøv ordene i ramma. Ett ord blir til overs.»",
+   "first": "Si to setninger: «Vi tenner et lys på bordet.» «Jakka er lys, ikke mørk.» Hvilket ord er med i begge, og hva betyr det hver gang? Ta så den første ruta på arket: Les begge setningene, og si «hm» der ordet mangler.",
+   "stuck": "Eleven leser bare den letteste av de to setningene og finner ordet der. Så prøver den det samme ordet i den andre.",
+   "byType": {
+    "G2-724": {
+     "say": "«Ett ord skal passe i to setninger, men det betyr ikke det samme i dem. Prøv ordene i ramma. Ett ord blir til overs.»",
+     "first": "Si to setninger: «Vi tenner et lys på bordet.» «Jakka er lys, ikke mørk.» Hvilket ord er med i begge, og hva betyr det hver gang? Ta så den første ruta på arket: Les begge setningene, og si «hm» der ordet mangler.",
+     "stuck": "Eleven leser bare den letteste av de to setningene og finner ordet der. Så prøver den det samme ordet i den andre."
+    }
+   }
+  },
+  "2:write-an-invitation": {
+   "say": "«Les invitasjonen først. Den svarer på hva, hvem, når og hvor. Nå planlegger du din egen med stikkord. Så skriver du den.»",
+   "first": "Finn svarene i invitasjonen sammen: Hva skal skje? Hvor og når? Trenger noen en idé, er det et forslag i oppgave 2. Alle i en gruppe inviteres, så ingen blir utenfor.",
+   "stuck": "Spør én ting om gangen, og la eleven skrive stikkordet: hva, når, hvor. Så setter den stikkordene inn i setningen som er begynt på.",
+   "byType": {
+    "G2-672": {
+     "say": "«Les invitasjonen først. Den svarer på hva, hvem, når og hvor. Nå planlegger du din egen med stikkord. Så skriver du den.»",
+     "first": "Finn svarene i invitasjonen sammen: Hva skal skje? Hvor og når? Trenger noen en idé, er det et forslag i oppgave 2. Alle i en gruppe inviteres, så ingen blir utenfor.",
+     "stuck": "Spør én ting om gangen, og la eleven skrive stikkordet: hva, når, hvor. Så setter den stikkordene inn i setningen som er begynt på."
+    }
+   }
+  },
+  "2:friendly-letter": {
+   "say": "«Les brevet. Den som skrev, stiller et spørsmål. Skriv et svar, og husk hilsen først og navnet ditt til slutt. Etterpå skriver du adressen på konvolutten.»",
+   "first": "Les brevet høyt. Hva forteller det, og hva spør det om? Personene er funnet på. Vis på tavla hvordan et brev begynner: «Hei, …!» og hvor navnet står til slutt.",
+   "stuck": "Eleven svarer på spørsmålet muntlig først. Skriv de to første ordene for den hvis det trengs. På konvolutten: navn øverst, så gate, så postnummer og sted.",
+   "byType": {
+    "G2-673": {
+     "say": "«Les brevet. Den som skrev, stiller et spørsmål. Skriv et svar, og husk hilsen først og navnet ditt til slutt. Etterpå skriver du adressen på konvolutten.»",
+     "first": "Les brevet høyt. Hva forteller det, og hva spør det om? Personene er funnet på. Vis på tavla hvordan et brev begynner: «Hei, …!» og hvor navnet står til slutt.",
+     "stuck": "Eleven svarer på spørsmålet muntlig først. Skriv de to første ordene for den hvis det trengs. På konvolutten: navn øverst, så gate, så postnummer og sted."
+    }
+   }
+  },
+  "2:write-an-instruction": {
+   "say": "«Se på bildene. Hva lager vi? Skriv oppskriften så tydelig at en annen kan gjøre det. Begynn hvert steg med hva man skal gjøre.»",
+   "first": "Tenk at noen skal lære å tegne et hus: «Tegn en firkant. Sett et tak oppå.» Vi skriver «tegn» og «sett», ikke «du tegner» og «du setter». Se på bildene på arket, og si hva som skjer på det første.",
+   "stuck": "Eleven dekker til alle bildene unntatt ett og sier hva hendene gjør der. Ordene i ruta er til hjelp, men den må ikke bruke alle.",
+   "byType": {
+    "G2-741": {
+     "say": "«Se på bildene. Hva lager vi? Skriv oppskriften så tydelig at en annen kan gjøre det. Begynn hvert steg med hva man skal gjøre.»",
+     "first": "Tenk at noen skal lære å tegne et hus: «Tegn en firkant. Sett et tak oppå.» Vi skriver «tegn» og «sett», ikke «du tegner» og «du setter». Se på bildene på arket, og si hva som skjer på det første.",
+     "stuck": "Eleven dekker til alle bildene unntatt ett og sier hva hendene gjør der. Ordene i ruta er til hjelp, men den må ikke bruke alle."
+    }
+   }
+  },
+  "2:retell-with-starters": {
+   "say": "«Fire bilder forteller noe som skjer. Skriv én setning til hvert bilde. Det første ordet står der allerede.»",
+   "first": "La klassen fortelle bildeserien muntlig: Først … så … Les ordene i ordbanken. Minn om at det kommer et verb rett etter «så»: Så tar jeg …",
+   "stuck": "Eleven peker på ett bilde og sier hva som er annerledes enn på bildet før. Det er akkurat det den skal skrive.",
+   "byType": {
+    "G2-378": {
+     "say": "«Fire bilder forteller noe som skjer. Skriv én setning til hvert bilde. Det første ordet står der allerede.»",
+     "first": "La klassen fortelle bildeserien muntlig: Først … så … Les ordene i ordbanken. Minn om at det kommer et verb rett etter «så»: Så tar jeg …",
+     "stuck": "Eleven peker på ett bilde og sier hva som er annerledes enn på bildet før. Det er akkurat det den skal skrive."
+    }
+   }
+  },
+  "2:cursive-writing": {
+   "say": "«Nå skriver vi med bokstaver som holder hverandre i hånda. Skriv over det grå ordet uten å løfte blyanten. Prikker og streker kommer til slutt.»",
+   "first": "Vis på tavla hvordan du skriver «is» i ett drag: først ordet, så prikken. Kan du ikke sammenhengende skrift selv, følger du de grå ordene på arket med fingeren sammen med klassen.",
+   "stuck": "Eleven sporer ordet to ganger med fingeren før den tar blyanten. Går hånda i stå, stopper den mellom to bokstaver og fortsetter derfra.",
+   "byType": {
+    "G2-386": {
+     "say": "«Nå skriver vi med bokstaver som holder hverandre i hånda. Skriv over det grå ordet uten å løfte blyanten. Prikker og streker kommer til slutt.»",
+     "first": "Vis på tavla hvordan du skriver «is» i ett drag: først ordet, så prikken. Kan du ikke sammenhengende skrift selv, følger du de grå ordene på arket med fingeren sammen med klassen.",
+     "stuck": "Eleven sporer ordet to ganger med fingeren før den tar blyanten. Går hånda i stå, stopper den mellom to bokstaver og fortsetter derfra."
+    },
+    "G2-385": {
+     "say": "«Først skriver du to bokstaver som henger sammen, så et helt ord med de samme to. Kjenn hvor den lille buen mellom dem går.»",
+     "first": "La klassen skrive det første bokstavparet i lufta med store bevegelser. Hvor slutter den første bokstaven, og hvor begynner den neste? Så skriver alle over de grå.",
+     "stuck": "Eleven skriver bare bokstavparet, sakte, tre ganger. Et rolig par er bedre enn en hel linje i full fart."
+    },
+    "G2-384": {
+     "say": "«Navn begynner med stor bokstav, også når vi skriver sammenhengende. Skriv over den store bokstaven, og så hele navnet.»",
+     "first": "Tegn den første store bokstaven stort på tavla eller i lufta sammen. Hvor starter den? Noen store bokstaver henger ikke fast i den neste; det er helt greit.",
+     "stuck": "Eleven øver bare på den store bokstaven i én farge. Når den sitter, skriver den navnet ett sted uten å spore."
+    },
+    "G2-377": {
+     "say": "«Tre små bokstaver skal bindes sammen, igjen og igjen, i ett langt drag. Skriv over de grå, og fortsett selv til enden av linja.»",
+     "first": "Skriv den første bokstaven i lufta med hele armen først, så med bare fingeren. Skriv over den første raden sammen, og si «opp og ned» mens dere skriver.",
+     "stuck": "Sett en liten prikk der hver bokstav skal begynne. Da får eleven jevn avstand og kan se på formen."
+    }
+   }
+  },
+  "2:read-cursive": {
+   "say": "«Ordene er skrevet med sammenhengende skrift. Les dem, og finn bildet som passer. Tegn en strek fra prikk til prikk.»",
+   "first": "Skriv et kort ord med sammenhengende skrift på tavla, for eksempel «is», eller vis et ord på arket. Hvor slutter én bokstav og begynner neste? Les det første ordet på arket i kor.",
+   "stuck": "Eleven dekker til resten av ordet og leser én bokstav om gangen. Etter tre bokstaver ser den på bildene: Hvilket kan det være?",
+   "byType": {
+    "G2-387": {
+     "say": "«Ordene er skrevet med sammenhengende skrift. Les dem, og finn bildet som passer. Tegn en strek fra prikk til prikk.»",
+     "first": "Skriv et kort ord med sammenhengende skrift på tavla, for eksempel «is», eller vis et ord på arket. Hvor slutter én bokstav og begynner neste? Les det første ordet på arket i kor.",
+     "stuck": "Eleven dekker til resten av ordet og leser én bokstav om gangen. Etter tre bokstaver ser den på bildene: Hvilket kan det være?"
+    }
+   }
+  },
+  "3:cursive-sentences": {
+   "say": "«Den øverste setningen er skrevet med sammenhengende skrift. Skriv over den først. Så skriver du av de andre setningene med samme slags skrift.»",
+   "first": "Les setningene høyt sammen. Hvor skal det være mellomrom, stor bokstav og punktum? La alle skrive det første ordet i lufta før de tar blyanten.",
+   "stuck": "Eleven skriver ett ord om gangen og løfter blyanten mellom ordene. Glemmer den hvordan en bokstav ser ut, leter den etter den i den grå setningen.",
+   "byType": {
+    "G3-401": {
+     "say": "«Den øverste setningen er skrevet med sammenhengende skrift. Skriv over den først. Så skriver du av de andre setningene med samme slags skrift.»",
+     "first": "Les setningene høyt sammen. Hvor skal det være mellomrom, stor bokstav og punktum? La alle skrive det første ordet i lufta før de tar blyanten.",
+     "stuck": "Eleven skriver ett ord om gangen og løfter blyanten mellom ordene. Glemmer den hvordan en bokstav ser ut, leter den etter den i den grå setningen."
+    }
+   }
+  },
+  "3:main-idea-key-details": {
+   "say": "«Teksten har tre avsnitt. Hva handler hvert av dem mest om? Finn overskriften som passer. Én av overskriftene passer ikke noe sted.»",
+   "first": "Les tittelen, og la alle lese teksten stille. Les det første avsnittet høyt, og spør: «Kan noen si med tre ord hva dette handlet om?» Så ser dere på overskriftene.",
+   "stuck": "Eleven leser ett avsnitt og forteller det til deg uten å se. Det første den sier, er ofte det viktigste. Hvilken overskrift ligner på det?",
+   "byType": {
+    "G3-672": {
+     "say": "«Teksten har tre avsnitt. Hva handler hvert av dem mest om? Finn overskriften som passer. Én av overskriftene passer ikke noe sted.»",
+     "first": "Les tittelen, og la alle lese teksten stille. Les det første avsnittet høyt, og spør: «Kan noen si med tre ord hva dette handlet om?» Så ser dere på overskriftene.",
+     "stuck": "Eleven leser ett avsnitt og forteller det til deg uten å se. Det første den sier, er ofte det viktigste. Hvilken overskrift ligner på det?"
+    }
+   }
+  },
+  "3:sin-or-hans": {
+   "say": "«Les begge setningene. Først får du vite hvem som eier tingen. Er det den samme som gjør noe med den, skriver du sin, si, sitt eller sine. Ellers blir det hans eller hennes.»",
+   "first": "Skriv på tavla: «Ola leser boka si.» «Ola leser boka hennes.» Hvem eier boka i den første setningen, og hvem kan eie den i den andre? Ta setning a på arket sammen.",
+   "stuck": "To spørsmål hjelper: Hvem gjør noe? Hvem eier det? Eleven setter strek under begge navnene. Samme person, eller to ulike?",
+   "byType": {
+    "G3-001": {
+     "say": "«Les begge setningene. Først får du vite hvem som eier tingen. Er det den samme som gjør noe med den, skriver du sin, si, sitt eller sine. Ellers blir det hans eller hennes.»",
+     "first": "Skriv på tavla: «Ola leser boka si.» «Ola leser boka hennes.» Hvem eier boka i den første setningen, og hvem kan eie den i den andre? Ta setning a på arket sammen.",
+     "stuck": "To spørsmål hjelper: Hvem gjør noe? Hvem eier det? Eleven setter strek under begge navnene. Samme person, eller to ulike?"
+    }
+   }
+  },
+  "3:capital-or-small-letter": {
+   "say": "«Navn på personer og steder har stor bokstav. Dager, måneder og språk har liten på norsk. Sorter ordene, og skriv så setningene riktig.»",
+   "first": "Skriv «januar», «Oslo» og «polsk» på tavla. Hvilket er navnet på et sted? Mange kjenner engelsk, der er det annerledes. Sorter det første ordet på arket sammen.",
+   "stuck": "Spør: «Finnes det bare én som heter dette?» Et bestemt sted eller en bestemt person: stor bokstav. Er det en dag, en måned eller et språk, blir den liten.",
+   "byType": {
+    "G3-769": {
+     "say": "«Navn på personer og steder har stor bokstav. Dager, måneder og språk har liten på norsk. Sorter ordene, og skriv så setningene riktig.»",
+     "first": "Skriv «januar», «Oslo» og «polsk» på tavla. Hvilket er navnet på et sted? Mange kjenner engelsk, der er det annerledes. Sorter det første ordet på arket sammen.",
+     "stuck": "Spør: «Finnes det bare én som heter dette?» Et bestemt sted eller en bestemt person: stor bokstav. Er det en dag, en måned eller et språk, blir den liten."
+    }
+   }
+  },
+  "3:answer-with-evidence": {
+   "say": "«Dette er en faktatekst. Avsnittene har nummer. Når du har funnet svaret, skriver du også nummeret på avsnittet der det står.»",
+   "first": "Se på de små overskriftene sammen. Hva tror dere vi får vite? Alle leser stille. Så tar dere det første spørsmålet: Hvilken overskrift peker mot svaret?",
+   "stuck": "Eleven finner det viktigste ordet i spørsmålet og leter etter det, eller et ord som ligner, i teksten. Så leser den hele setningen rundt.",
+   "byType": {
+    "G3-760": {
+     "say": "«Dette er en faktatekst. Avsnittene har nummer. Når du har funnet svaret, skriver du også nummeret på avsnittet der det står.»",
+     "first": "Se på de små overskriftene sammen. Hva tror dere vi får vite? Alle leser stille. Så tar dere det første spørsmålet: Hvilken overskrift peker mot svaret?",
+     "stuck": "Eleven finner det viktigste ordet i spørsmålet og leter etter det, eller et ord som ligner, i teksten. Så leser den hele setningen rundt."
+    }
+   }
+  },
+  "3:joining-words": {
+   "say": "«Tre små ord binder setninger sammen. «Fordi» gir en grunn, «derfor» sier hva som ble følgen, og «men» viser at noe er annerledes enn vi trodde.»",
+   "first": "Skriv «Jeg er sulten» på tavla. Fortsett med hvert av de tre ordene, og la klassen finne på resten. Les så den første setningen på arket. Skriver dere «men», skal det være komma foran.",
+   "stuck": "Eleven prøver alle tre ordene høyt i setningen. Hjelper ikke det, spør du: «Er dette grunnen, eller er det det som skjedde etterpå?»",
+   "byType": {
+    "G3-971": {
+     "say": "«Tre små ord binder setninger sammen. «Fordi» gir en grunn, «derfor» sier hva som ble følgen, og «men» viser at noe er annerledes enn vi trodde.»",
+     "first": "Skriv «Jeg er sulten» på tavla. Fortsett med hvert av de tre ordene, og la klassen finne på resten. Les så den første setningen på arket. Skriver dere «men», skal det være komma foran.",
+     "stuck": "Eleven prøver alle tre ordene høyt i setningen. Hjelper ikke det, spør du: «Er dette grunnen, eller er det det som skjedde etterpå?»"
+    }
+   }
+  },
+  "3:story-evidence": {
+   "say": "«Noen svar står rett i teksten. Andre må du lese mellom linjene: Teksten sier det ikke, men den gir deg spor. Skriv svaret, og sett ring rundt hvor du fant det.»",
+   "first": "Si: «Per kom inn. Det dryppet fra håret hans.» Hvordan var været? Det sto ikke, men dere visste det. Alle leser så fortellingen stille, og dere tar spørsmål a sammen.",
+   "stuck": "Eleven leter først etter svaret med fingeren i teksten. Finnes det ikke der, spør du: «Hva gjør personen? Hvordan har man det når man gjør slik?»",
+   "byType": {
+    "G3-738": {
+     "say": "«Noen svar står rett i teksten. Andre må du lese mellom linjene: Teksten sier det ikke, men den gir deg spor. Skriv svaret, og sett ring rundt hvor du fant det.»",
+     "first": "Si: «Per kom inn. Det dryppet fra håret hans.» Hvordan var været? Det sto ikke, men dere visste det. Alle leser så fortellingen stille, og dere tar spørsmål a sammen.",
+     "stuck": "Eleven leter først etter svaret med fingeren i teksten. Finnes det ikke der, spør du: «Hva gjør personen? Hvordan har man det når man gjør slik?»"
+    }
+   }
+  },
+  "3:central-message": {
+   "say": "«En fabel er en kort fortelling med dyr, og den vil lære oss noe. Les den, finn ut hva den vil si, og skriv av en setning som viser det.»",
+   "first": "La alle lese fabelen stille. Så leser du den høyt. Hva gjorde dyrene, og hvordan gikk det? Vent med setningene i oppgave 2 til klassen har gjenfortalt det som skjedde.",
+   "stuck": "Spør: «Hvordan gikk det til slutt, og hvorfor gikk det slik?» Eleven leser de tre setningene og tar bort dem som bare handler om mat, steiner eller andre ting.",
+   "byType": {
+    "G3-740": {
+     "say": "«En fabel er en kort fortelling med dyr, og den vil lære oss noe. Les den, finn ut hva den vil si, og skriv av en setning som viser det.»",
+     "first": "La alle lese fabelen stille. Så leser du den høyt. Hva gjorde dyrene, og hvordan gikk det? Vent med setningene i oppgave 2 til klassen har gjenfortalt det som skjedde.",
+     "stuck": "Spør: «Hvordan gikk det til slutt, og hvorfor gikk det slik?» Eleven leser de tre setningene og tar bort dem som bare handler om mat, steiner eller andre ting."
+    }
+   }
+  },
+  "3:noun-four-forms": {
+   "say": "«Et substantiv har fire former: en bil, bilen, biler, bilene. På hver rad mangler to av dem. Skriv dem, og bruk to av ordene i setninger.»",
+   "first": "Ta ordet «gutt» sammen: en gutt, gutten, to gutter, alle guttene. Klassen sier formene i kor. Gjør så den første raden på arket.",
+   "stuck": "Eleven sier raden høyt med hjelpeord: «én …, den …, mange …, alle …». Både «boken» og «boka» er riktig; eleven skriver det den er vant til.",
+   "byType": {
+    "G3-151": {
+     "say": "«Et substantiv har fire former: en bil, bilen, biler, bilene. På hver rad mangler to av dem. Skriv dem, og bruk to av ordene i setninger.»",
+     "first": "Ta ordet «gutt» sammen: en gutt, gutten, to gutter, alle guttene. Klassen sier formene i kor. Gjør så den første raden på arket.",
+     "stuck": "Eleven sier raden høyt med hjelpeord: «én …, den …, mange …, alle …». Både «boken» og «boka» er riktig; eleven skriver det den er vant til."
+    }
+   }
+  },
+  "3:plural-nouns": {
+   "say": "«Når vi har flere av noe, får ordet ofte en ending: -er, -r eller -e. Noen ord får ingenting. Finn riktig kolonne til hvert ord.»",
+   "first": "Si «en dag – to dager», «ei jente – to jenter», «en lærer – to lærere», «et barn – to barn». Hva ble lagt til? Les ordene i oppgave 1, og plasser det første sammen.",
+   "stuck": "Eleven sier «ti …» foran ordet og lytter til slutten. Så ser den på ordet: Slutter det på -e fra før, er det nok med -r.",
+   "byType": {
+    "G3-532": {
+     "say": "«Når vi har flere av noe, får ordet ofte en ending: -er, -r eller -e. Noen ord får ingenting. Finn riktig kolonne til hvert ord.»",
+     "first": "Si «en dag – to dager», «ei jente – to jenter», «en lærer – to lærere», «et barn – to barn». Hva ble lagt til? Les ordene i oppgave 1, og plasser det første sammen.",
+     "stuck": "Eleven sier «ti …» foran ordet og lytter til slutten. Så ser den på ordet: Slutter det på -e fra før, er det nok med -r."
+    },
+    "G3-533": {
+     "say": "«Noen ord bytter vokal når det blir flere: én fot, to føtter. Skriv ordet i parentes slik at det passer i setningen.»",
+     "first": "Skriv «en fot – to føtter» på tavla. Hvilken bokstav ble byttet ut? Les den første setningen på arket høyt med ordet i parentes, og hør hvorfor det ikke passer.",
+     "stuck": "Eleven sier setningen høyt; øret kan ofte ordet. Kjenner den det ikke, sier du det, og eleven skriver begge formene ved siden av hverandre."
+    }
+   }
+  },
+  "3:endings-that-agree": {
+   "say": "«Adjektivet retter seg etter ordet det hører til: en gul ball, et gult hus, to gule lamper. Skriv formen som passer.»",
+   "first": "Pek på ting i rommet: et bord, en stol, flere bøker. Beskriv hver av dem med «brun»: Hva hører dere på slutten? Les eksemplene øverst på arket, og ta den første oppgaven sammen.",
+   "stuck": "Eleven ser på det lille ordet foran. Står det «et», kommer det som regel en t. Er det flere, eller står det «den» eller «det», slutter ordet på -e.",
+   "byType": {
+    "G3-452": {
+     "say": "«Adjektivet retter seg etter ordet det hører til: en gul ball, et gult hus, to gule lamper. Skriv formen som passer.»",
+     "first": "Pek på ting i rommet: et bord, en stol, flere bøker. Beskriv hver av dem med «brun»: Hva hører dere på slutten? Les eksemplene øverst på arket, og ta den første oppgaven sammen.",
+     "stuck": "Eleven ser på det lille ordet foran. Står det «et», kommer det som regel en t. Er det flere, eller står det «den» eller «det», slutter ordet på -e."
+    }
+   }
+  },
+  "3:past-tense-endings": {
+   "say": "«Mange verb får en ending når det skjedde i går: -et, -te, -de eller -dde. Skriv verbet slik det blir i går, og sorter ordene etter endingen.»",
+   "first": "Si «I går …» og la klassen fullføre med å hoppe, å lese, å bygge og å bo. Skriv formene på tavla, og sett strek under endingene. Så begynner alle på oppgave 1.",
+   "stuck": "Eleven sier «I går … jeg» høyt med hvert verb. Skriver den -a i stedet for -et, er det også riktig; ordet skal i samme kolonne.",
+   "byType": {
+    "G3-152": {
+     "say": "«Mange verb får en ending når det skjedde i går: -et, -te, -de eller -dde. Skriv verbet slik det blir i går, og sorter ordene etter endingen.»",
+     "first": "Si «I går …» og la klassen fullføre med å hoppe, å lese, å bygge og å bo. Skriv formene på tavla, og sett strek under endingene. Så begynner alle på oppgave 1.",
+     "stuck": "Eleven sier «I går … jeg» høyt med hvert verb. Skriver den -a i stedet for -et, er det også riktig; ordet skal i samme kolonne."
+    }
+   }
+  },
+  "3:adjective-suffixes-ig-lich": {
+   "say": "«Mange ord som forteller hvordan noe er, slutter på -ig eller -lig. Lag ett slikt ord av hver forklaring. Husk g-en, selv om vi ikke hører den.»",
+   "first": "Skriv «ei bok vi har nytte av» på tavla. Hva kan vi kalle ei slik bok? Ei nyttig bok. Sett strek under -ig. Les eksemplene øverst på arket, og gjør så oppgave a sammen.",
+   "stuck": "Eleven finner det viktigste ordet i forklaringen og prøver å sette -ig eller -lig bak. Noen ord endrer seg litt på veien; si det høyt og hør.",
+   "byType": {
+    "G3-984": {
+     "say": "«Mange ord som forteller hvordan noe er, slutter på -ig eller -lig. Lag ett slikt ord av hver forklaring. Husk g-en, selv om vi ikke hører den.»",
+     "first": "Skriv «ei bok vi har nytte av» på tavla. Hva kan vi kalle ei slik bok? Ei nyttig bok. Sett strek under -ig. Les eksemplene øverst på arket, og gjør så oppgave a sammen.",
+     "stuck": "Eleven finner det viktigste ordet i forklaringen og prøver å sette -ig eller -lig bak. Noen ord endrer seg litt på veien; si det høyt og hør."
+    }
+   }
+  },
+  "3:story-opening": {
+   "say": "«En fortelling kan begynne på mange måter: med stedet, en lyd, en replikk eller midt i noe spennende. Finn ut hvilken begynnelse som er hvilken. Så lager du en selv.»",
+   "first": "Si denne begynnelsen: «Hei, nå skal jeg fortelle om en fisketur.» Får dere lyst til å høre mer? Si så: «Plask! Der for stanga i vannet.» Hva var bedre? Les den første begynnelsen på arket sammen.",
+   "stuck": "Eleven velger den letteste måten først: Hva sier noen, eller hvilken lyd hører vi? Den skriver bare én setning og leser den for deg.",
+   "byType": {
+    "G3-744": {
+     "say": "«En fortelling kan begynne på mange måter: med stedet, en lyd, en replikk eller midt i noe spennende. Finn ut hvilken begynnelse som er hvilken. Så lager du en selv.»",
+     "first": "Si denne begynnelsen: «Hei, nå skal jeg fortelle om en fisketur.» Får dere lyst til å høre mer? Si så: «Plask! Der for stanga i vannet.» Hva var bedre? Les den første begynnelsen på arket sammen.",
+     "stuck": "Eleven velger den letteste måten først: Hva sier noen, eller hvilken lyd hører vi? Den skriver bare én setning og leser den for deg."
+    }
+   }
+  },
+  "3:time-words-in-stories": {
+   "say": "«Tidsord forteller når noe skjer. Sett inn ordet som passer, og bruk hvert ord én gang. I oppgave 2 bytter du ut ordet «så» med andre tidsord.»",
+   "first": "Fortell om morgenen din, og bruk «så» i hver setning. Hvordan hørtes det ut? La klassen si det på nytt med andre ord. Les tidsordene på arket sammen.",
+   "stuck": "Eleven tar først de setningene den er sikker på, og stryker ordene som er brukt. Så leser den resten høyt med ordene som er igjen.",
+   "byType": {
+    "G3-746": {
+     "say": "«Tidsord forteller når noe skjer. Sett inn ordet som passer, og bruk hvert ord én gang. I oppgave 2 bytter du ut ordet «så» med andre tidsord.»",
+     "first": "Fortell om morgenen din, og bruk «så» i hver setning. Hvordan hørtes det ut? La klassen si det på nytt med andre ord. Les tidsordene på arket sammen.",
+     "stuck": "Eleven tar først de setningene den er sikker på, og stryker ordene som er brukt. Så leser den resten høyt med ordene som er igjen."
+    }
+   }
+  },
+  "3:story-endings": {
+   "say": "«Fortellingen mangler slutten. Finn først ut hva problemet er. Se så på tre forslag: Hvilket av dem løser problemet?»",
+   "first": "Alle leser fortellingen stille. Spør: «Hva er det som har gått galt?» Skriv problemet på tavla med klassens ord. Les så de tre sluttene høyt, og la elevene velge selv.",
+   "stuck": "Eleven stiller to spørsmål til hver slutt: Handler den om de samme personene? Vet vi nå hvordan det gikk?",
+   "byType": {
+    "G3-837": {
+     "say": "«Fortellingen mangler slutten. Finn først ut hva problemet er. Se så på tre forslag: Hvilket av dem løser problemet?»",
+     "first": "Alle leser fortellingen stille. Spør: «Hva er det som har gått galt?» Skriv problemet på tavla med klassens ord. Les så de tre sluttene høyt, og la elevene velge selv.",
+     "stuck": "Eleven stiller to spørsmål til hver slutt: Handler den om de samme personene? Vet vi nå hvordan det gikk?"
+    }
+   }
+  },
+  "3:describe-the-setting": {
+   "say": "«Den som skriver godt, får oss til å se, høre, lukte og kjenne stedet. Sorter ordene etter sans, og gjør så en kjedelig setning levende.»",
+   "first": "La alle lukke øynene i et halvt minutt. Hva hører dere? Hva lukter dere? Slik kan et sted beskrives. Les ordene i oppgave 1 høyt, og plasser det første.",
+   "stuck": "Eleven spør: «Hvilken del av kroppen bruker jeg?» Øynene, ørene, nesa eller huden. I oppgave 2 legger den til bare én ting om gangen.",
+   "byType": {
+    "G3-745": {
+     "say": "«Den som skriver godt, får oss til å se, høre, lukte og kjenne stedet. Sorter ordene etter sans, og gjør så en kjedelig setning levende.»",
+     "first": "La alle lukke øynene i et halvt minutt. Hva hører dere? Hva lukter dere? Slik kan et sted beskrives. Les ordene i oppgave 1 høyt, og plasser det første.",
+     "stuck": "Eleven spør: «Hvilken del av kroppen bruker jeg?» Øynene, ørene, nesa eller huden. I oppgave 2 legger den til bare én ting om gangen."
+    }
+   }
+  },
+  "3:folk-tale-features": {
+   "say": "«Folkeeventyr ligner på hverandre. De har ofte trylleri, tall som går igjen, og en som klarer seg til slutt. Les eventyret, og finn dette.»",
+   "first": "Spør hvilke eventyr klassen kjenner, også fra andre land. Les eventyret høyt mens alle følger med på arket. Les så radene i skjemaet, og finn det første svaret sammen.",
+   "stuck": "Eleven leter etter én ting om gangen og setter strek under den i teksten. Gjenfortellingen begynner med hvem det handler om, og hva som skjer.",
+   "byType": {
+    "G3-751": {
+     "say": "«Folkeeventyr ligner på hverandre. De har ofte trylleri, tall som går igjen, og en som klarer seg til slutt. Les eventyret, og finn dette.»",
+     "first": "Spør hvilke eventyr klassen kjenner, også fra andre land. Les eventyret høyt mens alle følger med på arket. Les så radene i skjemaet, og finn det første svaret sammen.",
+     "stuck": "Eleven leter etter én ting om gangen og setter strek under den i teksten. Gjenfortellingen begynner med hvem det handler om, og hva som skjer."
+    }
+   }
+  },
+  "3:kinds-of-traditional-tales": {
+   "say": "«Eventyr, fabel eller sagn? I ramma øverst står det hvordan du kjenner dem. Les de korte tekstene, skriv hva de er, og si hvorfor.»",
+   "first": "Les ramma høyt sammen, og la klassen gi et eksempel på et eventyr. Hva kjente de det på? Les så tekst a, og finn et spor i den. Alle spor som passer, er gode svar.",
+   "stuck": "Eleven spør i denne rekkefølgen: Snakker dyr, og lærer vi noe? Sies det nøyaktig hvor det hendte? Er svaret nei begge ganger, er det nok et eventyr.",
+   "byType": {
+    "G3-979": {
+     "say": "«Eventyr, fabel eller sagn? I ramma øverst står det hvordan du kjenner dem. Les de korte tekstene, skriv hva de er, og si hvorfor.»",
+     "first": "Les ramma høyt sammen, og la klassen gi et eksempel på et eventyr. Hva kjente de det på? Les så tekst a, og finn et spor i den. Alle spor som passer, er gode svar.",
+     "stuck": "Eleven spør i denne rekkefølgen: Snakker dyr, og lærer vi noe? Sies det nøyaktig hvor det hendte? Er svaret nei begge ganger, er det nok et eventyr."
+    }
+   }
+  },
+  "3:tales-from-around-the-world": {
+   "say": "«Her er to eventyr fra to land. De er fortalt helt kort. Hva er likt, og hva finnes bare i det ene? Skriv det med egne ord.»",
+   "first": "Les begge eventyrene høyt. Hvem handler de om, og hva går galt? La klassen nevne én ting som er lik, før alle skriver. Kjenner noen et lignende eventyr hjemmefra, er det fint å høre.",
+   "stuck": "Eleven setter en liten stjerne ved det som ligner, i begge tekstene. Stjernene går i midten av skjemaet, resten på hver sin side.",
+   "byType": {
+    "G3-752": {
+     "say": "«Her er to eventyr fra to land. De er fortalt helt kort. Hva er likt, og hva finnes bare i det ene? Skriv det med egne ord.»",
+     "first": "Les begge eventyrene høyt. Hvem handler de om, og hva går galt? La klassen nevne én ting som er lik, før alle skriver. Kjenner noen et lignende eventyr hjemmefra, er det fint å høre.",
+     "stuck": "Eleven setter en liten stjerne ved det som ligner, i begge tekstene. Stjernene går i midten av skjemaet, resten på hver sin side."
+    }
+   }
+  },
+  "3:mark-key-words": {
+   "say": "«Vi leser for å finne svar på et spørsmål. Skriv to eller tre ord fra hvert avsnitt som du trenger for å huske det. Ikke hele setninger.»",
+   "first": "Les spørsmålet i oppgave 1 høyt. Det er det vi leter etter. Les det første avsnittet sammen, og la klassen foreslå nøkkelord. Flere ulike ord kan være gode.",
+   "stuck": "Dekk til avsnittet når eleven har lest det. Hvilke ord husker den best? De er som regel nøkkelord. Så ser den etter i teksten og skriver dem.",
+   "byType": {
+    "G3-671": {
+     "say": "«Vi leser for å finne svar på et spørsmål. Skriv to eller tre ord fra hvert avsnitt som du trenger for å huske det. Ikke hele setninger.»",
+     "first": "Les spørsmålet i oppgave 1 høyt. Det er det vi leter etter. Les det første avsnittet sammen, og la klassen foreslå nøkkelord. Flere ulike ord kan være gode.",
+     "stuck": "Dekk til avsnittet når eleven har lest det. Hvilke ord husker den best? De er som regel nøkkelord. Så ser den etter i teksten og skriver dem."
+    }
+   }
+  },
+  "3:comma-before-men": {
+   "say": "«Foran ordet «men» setter vi komma. Finn setningene som hører sammen, og bind dem med komma og men.»",
+   "first": "Skriv «Jeg er trøtt» på tavla. La klassen fortsette med «men …». Sett kommaet i en annen farge. Les så det første leddet på arket, og prøv de fem fortsettelsene.",
+   "stuck": "Eleven leser begynnelsen og venter litt på «men». Hva ville overraske? Den stryker fortsettelsene som er brukt, så det blir færre å velge mellom.",
+   "byType": {
+    "G3-156": {
+     "say": "«Foran ordet «men» setter vi komma. Finn setningene som hører sammen, og bind dem med komma og men.»",
+     "first": "Skriv «Jeg er trøtt» på tavla. La klassen fortsette med «men …». Sett kommaet i en annen farge. Les så det første leddet på arket, og prøv de fem fortsettelsene.",
+     "stuck": "Eleven leser begynnelsen og venter litt på «men». Hva ville overraske? Den stryker fortsettelsene som er brukt, så det blir færre å velge mellom."
+    }
+   }
+  },
+  "3:double-consonant-before-ending": {
+   "say": "«To like konsonanter blir til én når det kommer en annen konsonant rett etter. Vi sier å kalle, men kalte. Skriv ordet slik det skal være i setningen.»",
+   "first": "Skriv «gammel» og «gamle» på tavla. Hvor mange m-er er det i hvert ord? Hva står rett bak m-en? Les den første setningen på arket høyt, og hør hvordan ordet blir.",
+   "stuck": "Eleven skriver ordet og setter ring rundt de konsonantene som står ved siden av hverandre. Er det to like og så en ny, strykes en av de like.",
+   "byType": {
+    "G3-154": {
+     "say": "«To like konsonanter blir til én når det kommer en annen konsonant rett etter. Vi sier å kalle, men kalte. Skriv ordet slik det skal være i setningen.»",
+     "first": "Skriv «gammel» og «gamle» på tavla. Hvor mange m-er er det i hvert ord? Hva står rett bak m-en? Les den første setningen på arket høyt, og hør hvordan ordet blir.",
+     "stuck": "Eleven skriver ordet og setter ring rundt de konsonantene som står ved siden av hverandre. Er det to like og så en ny, strykes en av de like."
+    }
+   }
+  },
+  "3:words-that-sound-alike": {
+   "say": "«Noen ord høres like ut når mange av oss snakker, men de skrives forskjellig fordi de betyr ulike ting. Les setningen, og velg det ordet som gir mening.»",
+   "first": "Skriv «hver» og «vær» på tavla. Snakker dere forskjellig i klassen, kan noen høre forskjell. Hvilket av dem handler om hvordan det er ute? Ta så den første setningen på arket.",
+   "stuck": "Eleven sier hva ordet betyr i setningen. Så leter den etter et ord i samme familie: Hører den en bokstav der som er gjemt i det første?",
+   "byType": {
+    "G3-771": {
+     "say": "«Noen ord høres like ut når mange av oss snakker, men de skrives forskjellig fordi de betyr ulike ting. Les setningen, og velg det ordet som gir mening.»",
+     "first": "Skriv «hver» og «vær» på tavla. Snakker dere forskjellig i klassen, kan noen høre forskjell. Hvilket av dem handler om hvordan det er ute? Ta så den første setningen på arket.",
+     "stuck": "Eleven sier hva ordet betyr i setningen. Så leter den etter et ord i samme familie: Hører den en bokstav der som er gjemt i det første?"
+    }
+   }
+  },
+  "3:e-or-ae": {
+   "say": "«Vi hører æ, men skriver ofte e foran r. Noen få ord skal ha æ. Finn ordet som mangler i ramma, og sorter ordene etterpå.»",
+   "first": "Skriv «jern» og «særlig» på tavla. Lyden er den samme for mange av oss, men ikke bokstaven. Les ordene i ramma sammen. Det er ett ord mer enn dere trenger.",
+   "stuck": "Eleven prøver ordene fra ramma i setningen og stryker det som er brukt. Ved sorteringen ser den bare på vokalen foran r.",
+   "byType": {
+    "G3-153": {
+     "say": "«Vi hører æ, men skriver ofte e foran r. Noen få ord skal ha æ. Finn ordet som mangler i ramma, og sorter ordene etterpå.»",
+     "first": "Skriv «jern» og «særlig» på tavla. Lyden er den samme for mange av oss, men ikke bokstaven. Les ordene i ramma sammen. Det er ett ord mer enn dere trenger.",
+     "stuck": "Eleven prøver ordene fra ramma i setningen og stryker det som er brukt. Ved sorteringen ser den bare på vokalen foran r."
+    }
+   }
+  },
+  "3:compound-nouns-and-linking-letters": {
+   "say": "«To ord blir til ett nytt. Av og til trenger de en liten bokstav imellom, en e eller en s. Si det nye ordet høyt, og skriv det i ett.»",
+   "first": "Lag ord sammen: snø + mann, gutt + rom, middag + bord. Hva la vi til, og hvor? Les eksemplene øverst på arket. Ta så den første oppgaven i fellesskap.",
+   "stuck": "Eleven sier ordet i ett drag slik den ville sagt det hjemme. Hører den en ekstra lyd i midten, skriver den den. Til slutt sjekker den at ordet ikke har mellomrom.",
+   "byType": {
+    "G3-441": {
+     "say": "«To ord blir til ett nytt. Av og til trenger de en liten bokstav imellom, en e eller en s. Si det nye ordet høyt, og skriv det i ett.»",
+     "first": "Lag ord sammen: snø + mann, gutt + rom, middag + bord. Hva la vi til, og hvor? Les eksemplene øverst på arket. Ta så den første oppgaven i fellesskap.",
+     "stuck": "Eleven sier ordet i ett drag slik den ville sagt det hjemme. Hører den en ekstra lyd i midten, skriver den den. Til slutt sjekker den at ordet ikke har mellomrom."
+    }
+   }
+  },
+  "3:bokmaal-nynorsk-words": {
+   "say": "«Vi skriver norsk på to måter, bokmål og nynorsk. Sammenlign ordene to og to. Er de helt like, nesten like eller ganske ulike?»",
+   "first": "Skriv «uke – veke» på tavla. Hvor mange bokstaver er forandret? Les forklaringen av «nesten likt» øverst på arket. Kjenner noen til nynorsk fra familien eller fra TV?",
+   "stuck": "Eleven legger ordene over hverandre på et kladdeark og stryker bokstavene som er like. Er det bare én eller to igjen, er ordene nesten like.",
+   "byType": {
+    "G3-159": {
+     "say": "«Vi skriver norsk på to måter, bokmål og nynorsk. Sammenlign ordene to og to. Er de helt like, nesten like eller ganske ulike?»",
+     "first": "Skriv «uke – veke» på tavla. Hvor mange bokstaver er forandret? Les forklaringen av «nesten likt» øverst på arket. Kjenner noen til nynorsk fra familien eller fra TV?",
+     "stuck": "Eleven legger ordene over hverandre på et kladdeark og stryker bokstavene som er like. Er det bare én eller to igjen, er ordene nesten like."
+    }
+   }
+  },
+  "3:read-nynorsk": {
+   "say": "«Denne teksten er på nynorsk. Du forstår mer enn du tror! Les hele én gang uten å stoppe. Se så i ordlista, og svar på spørsmålene.»",
+   "first": "Les teksten høyt slik den står, eller la en elev som bruker nynorsk, gjøre det hvis den vil. Hva fikk dere med dere? Pek på ordlista under teksten. Svarene kan være på bokmål.",
+   "stuck": "Eleven leser én setning og sier den på sin egen måte. Er det ett ord som stopper den, ser den i ordlista eller spør deg. Spørreord på kv- er de samme som på hv-.",
+   "byType": {
+    "G3-161": {
+     "say": "«Denne teksten er på nynorsk. Du forstår mer enn du tror! Les hele én gang uten å stoppe. Se så i ordlista, og svar på spørsmålene.»",
+     "first": "Les teksten høyt slik den står, eller la en elev som bruker nynorsk, gjøre det hvis den vil. Hva fikk dere med dere? Pek på ordlista under teksten. Svarene kan være på bokmål.",
+     "stuck": "Eleven leser én setning og sier den på sin egen måte. Er det ett ord som stopper den, ser den i ordlista eller spør deg. Spørreord på kv- er de samme som på hv-."
+    }
+   }
+  },
+  "3:nordic-neighbours": {
+   "say": "«Norsk, svensk og dansk er i slekt. Finn ordet som mangler på hver rad. Pass på i oppgave 2: Noen ord ligner, men betyr noe helt annet!»",
+   "first": "Les den første raden sammen: Hvilket ord er likt i alle tre språkene, eller nesten likt? Les så den første setningen i oppgave 2. Gir den mening slik den står, hvis vi leser den på norsk?",
+   "stuck": "Er oppgave 2 vanskelig, spør du hva som ville vært rart eller morsomt der. Løsningen står på lærerarket; la eleven gjette først.",
+   "byType": {
+    "G3-162": {
+     "say": "«Norsk, svensk og dansk er i slekt. Finn ordet som mangler på hver rad. Pass på i oppgave 2: Noen ord ligner, men betyr noe helt annet!»",
+     "first": "Les den første raden sammen: Hvilket ord er likt i alle tre språkene, eller nesten likt? Les så den første setningen i oppgave 2. Gir den mening slik den står, hvis vi leser den på norsk?",
+     "stuck": "Er oppgave 2 vanskelig, spør du hva som ville vært rart eller morsomt der. Løsningen står på lærerarket; la eleven gjette først."
+    }
+   }
+  },
+  "3:root-words-in-context": {
+   "say": "«Ordene på hvert kort er i samme familie. Les setningen, og finn det medlemmet av familien som passer akkurat der.»",
+   "first": "Skriv «kjøre, kjøretur, sjåfør» på tavla. Hvilke to er i samme familie? Vi ser det på begynnelsen. Les ordene på det første kortet sammen, og prøv dem i setning 1.",
+   "stuck": "Eleven prøver hvert ord høyt i setningen. Ordet som er brukt, strykes. Den siste setningen får det ordet som er igjen, men den må gi mening.",
+   "byType": {
+    "G3-399": {
+     "say": "«Ordene på hvert kort er i samme familie. Les setningen, og finn det medlemmet av familien som passer akkurat der.»",
+     "first": "Skriv «kjøre, kjøretur, sjåfør» på tavla. Hvilke to er i samme familie? Vi ser det på begynnelsen. Les ordene på det første kortet sammen, og prøv dem i setning 1.",
+     "stuck": "Eleven prøver hvert ord høyt i setningen. Ordet som er brukt, strykes. Den siste setningen får det ordet som er igjen, men den må gi mening."
+    }
+   }
+  },
+  "3:word-fields": {
+   "say": "«Det finnes mange ord for å gå og mange ord for å se. Les de ti ordene, og skriv hvert av dem i det feltet der det hører hjemme.»",
+   "first": "La en elev som vil, vise to måter å gå på, og la klassen finne ord for dem. Les så de ti ordene høyt. Forklar dem ingen kjenner, med en liten bevegelse.",
+   "stuck": "Eleven spør: «Bruker jeg beina eller øynene?» Ord den ikke vet hva betyr, forklarer du med en setning.",
+   "byType": {
+    "G3-397": {
+     "say": "«Det finnes mange ord for å gå og mange ord for å se. Les de ti ordene, og skriv hvert av dem i det feltet der det hører hjemme.»",
+     "first": "La en elev som vil, vise to måter å gå på, og la klassen finne ord for dem. Les så de ti ordene høyt. Forklar dem ingen kjenner, med en liten bevegelse.",
+     "stuck": "Eleven spør: «Bruker jeg beina eller øynene?» Ord den ikke vet hva betyr, forklarer du med en setning."
+    }
+   }
+  },
+  "3:wordplay": {
+   "say": "«I dag leker vi med språket: en tungekrøll, noen gåter og en vits med dobbelt innhold. Gåtene har svar i ramma, men tenk selv først.»",
+   "first": "Les tungekrøllen sakte sammen, så litt fortere og til slutt så fort dere klarer. Hvilken lyd er det som lager trøbbel? Les den første gåta høyt, og la alle tenke stille før noen svarer.",
+   "stuck": "I gåtene er det ofte ett ord som har to betydninger. Eleven setter strek under det rare ordet og spør: «Hvilke ting kan ha dette uten å være levende?»",
+   "byType": {
+    "G3-157": {
+     "say": "«I dag leker vi med språket: en tungekrøll, noen gåter og en vits med dobbelt innhold. Gåtene har svar i ramma, men tenk selv først.»",
+     "first": "Les tungekrøllen sakte sammen, så litt fortere og til slutt så fort dere klarer. Hvilken lyd er det som lager trøbbel? Les den første gåta høyt, og la alle tenke stille før noen svarer.",
+     "stuck": "I gåtene er det ofte ett ord som har to betydninger. Eleven setter strek under det rare ordet og spør: «Hvilke ting kan ha dette uten å være levende?»"
+    }
+   }
+  },
+  "3:verb-table": {
+   "say": "«Hvert verb har fire former. To av dem mangler på hver rad. Si raden høyt, så hører du dem. Bruk formene i setningene etterpå.»",
+   "first": "Ta «å hoppe» i kor: å hoppe – hopper – hoppet – har hoppet. La klassen gjøre det samme med «å spise». Så fyller dere ut den første raden på arket sammen.",
+   "stuck": "Eleven bruker startord: «Jeg liker å …», «nå …», «i går …», «jeg har …». Etter «har» kommer den siste formen i tabellen.",
+   "byType": {
+    "G3-163": {
+     "say": "«Hvert verb har fire former. To av dem mangler på hver rad. Si raden høyt, så hører du dem. Bruk formene i setningene etterpå.»",
+     "first": "Ta «å hoppe» i kor: å hoppe – hopper – hoppet – har hoppet. La klassen gjøre det samme med «å spise». Så fyller dere ut den første raden på arket sammen.",
+     "stuck": "Eleven bruker startord: «Jeg liker å …», «nå …», «i går …», «jeg har …». Etter «har» kommer den siste formen i tabellen."
+    }
+   }
+  },
+  "3:maps-diagrams-photos": {
+   "say": "«Her hører teksten og diagrammet sammen. Noe får du vite i teksten, noe bare i diagrammet. Svar, og sett ring rundt hvor du fant det.»",
+   "first": "Se på diagrammet før dere leser. Hva viser tallene på siden, og hva står under søylene? Les så teksten høyt. Ta det første spørsmålet: Hvor ville dere lete?",
+   "stuck": "Spør: «Handler spørsmålet om hvor mange eller hva det er mest av?» Da er diagrammet et godt sted. Navn og grunner står i teksten.",
+   "byType": {
+    "G3-765": {
+     "say": "«Her hører teksten og diagrammet sammen. Noe får du vite i teksten, noe bare i diagrammet. Svar, og sett ring rundt hvor du fant det.»",
+     "first": "Se på diagrammet før dere leser. Hva viser tallene på siden, og hva står under søylene? Les så teksten høyt. Ta det første spørsmålet: Hvor ville dere lete?",
+     "stuck": "Spør: «Handler spørsmålet om hvor mange eller hva det er mest av?» Da er diagrammet et godt sted. Navn og grunner står i teksten."
+    }
+   }
+  },
+  "3:give-and-follow-directions": {
+   "say": "«Du går en tur på kartet. Start ved pila hver gang, og følg beskrivelsen steg for steg med fingeren. Hvor kommer du?»",
+   "first": "La klassen reise seg og snu seg til høyre og til venstre. Finn pila og det første krysset på kartet sammen: Det er rett innenfor pila. Følg så vei a sammen, ett steg om gangen.",
+   "stuck": "Eleven snur arket slik at den alltid går framover. Da er høyre på kartet det samme som høyre hånd. Les bare ett steg om gangen.",
+   "byType": {
+    "G3-775": {
+     "say": "«Du går en tur på kartet. Start ved pila hver gang, og følg beskrivelsen steg for steg med fingeren. Hvor kommer du?»",
+     "first": "La klassen reise seg og snu seg til høyre og til venstre. Finn pila og det første krysset på kartet sammen: Det er rett innenfor pila. Følg så vei a sammen, ett steg om gangen.",
+     "stuck": "Eleven snur arket slik at den alltid går framover. Da er høyre på kartet det samme som høyre hånd. Les bare ett steg om gangen."
+    }
+   }
+  },
+  "3:write-for-a-reader": {
+   "say": "«Vi skriver ikke likt til en venn og til en voksen vi ikke kjenner. Begge måtene er riktige på sin plass. Sorter setningene, og skriv så en melding til en voksen.»",
+   "first": "Spør: «Hvordan ville du bedt en venn om å få låne en ball? Og hvordan ville du spurt rektor?» Skriv de to setningene på tavla. Les så setningene i oppgave 1 høyt, og plasser den første.",
+   "stuck": "Eleven leser setningen med to stemmer: til en venn i friminuttet og til en ukjent voksen. Hvilken kjennes naturlig? I oppgave 2 begynner den med en hilsen og sier hvem som skriver.",
+   "byType": {
+    "G3-704": {
+     "say": "«Vi skriver ikke likt til en venn og til en voksen vi ikke kjenner. Begge måtene er riktige på sin plass. Sorter setningene, og skriv så en melding til en voksen.»",
+     "first": "Spør: «Hvordan ville du bedt en venn om å få låne en ball? Og hvordan ville du spurt rektor?» Skriv de to setningene på tavla. Les så setningene i oppgave 1 høyt, og plasser den første.",
+     "stuck": "Eleven leser setningen med to stemmer: til en venn i friminuttet og til en ukjent voksen. Hvilken kjennes naturlig? I oppgave 2 begynner den med en hilsen og sier hvem som skriver."
+    }
+   }
+  },
+  "3:find-a-book-in-the-library": {
+   "say": "«På biblioteket har hver bok sin plass. Romaner står etter etternavnet til forfatteren, faktabøker etter tall. Finn boka som står først, og så riktig hylle.»",
+   "first": "Se på hyllene øverst sammen: Hvor ville dere lete etter en roman av en som heter Dahl? Husk at æ, ø og å kommer sist i alfabetet. Ta den første raden i oppgave 2 i fellesskap.",
+   "stuck": "Begynner navnene likt, dekker eleven til den første bokstaven og sammenligner den neste. Med tall gjør den det samme, siffer for siffer.",
+   "byType": {
+    "G3-269": {
+     "say": "«På biblioteket har hver bok sin plass. Romaner står etter etternavnet til forfatteren, faktabøker etter tall. Finn boka som står først, og så riktig hylle.»",
+     "first": "Se på hyllene øverst sammen: Hvor ville dere lete etter en roman av en som heter Dahl? Husk at æ, ø og å kommer sist i alfabetet. Ta den første raden i oppgave 2 i fellesskap.",
+     "stuck": "Begynner navnene likt, dekker eleven til den første bokstaven og sammenligner den neste. Med tall gjør den det samme, siffer for siffer."
+    }
+   }
+  },
+  "3:future-tense": {
+   "say": "«Det som ikke har hendt ennå, sier vi med «skal» eller «kommer til å». Skriv setningene om, og finn ut om noe er en plan eller noe vi tror.»",
+   "first": "Si «Jeg spiser frokost.» Hvordan sier vi det om i morgen? «I morgen skal jeg spise frokost.» Hør hvor «skal» står når setningen begynner med tida. Ta setning a sammen.",
+   "stuck": "Eleven skriver tidsordet først og så «skal». Etterpå kommer den det handler om. I oppgave 2 spør den: «Har noen bestemt dette, eller gjetter vi?»",
+   "byType": {
+    "G3-742": {
+     "say": "«Det som ikke har hendt ennå, sier vi med «skal» eller «kommer til å». Skriv setningene om, og finn ut om noe er en plan eller noe vi tror.»",
+     "first": "Si «Jeg spiser frokost.» Hvordan sier vi det om i morgen? «I morgen skal jeg spise frokost.» Hør hvor «skal» står når setningen begynner med tida. Ta setning a sammen.",
+     "stuck": "Eleven skriver tidsordet først og så «skal». Etterpå kommer den det handler om. I oppgave 2 spør den: «Har noen bestemt dette, eller gjetter vi?»"
+    }
+   }
+  },
+  "3:och-or-att": {
+   "say": "«Og eller å? De høres nesten like ut. Kan du si «skal» foran ordet som kommer etter, og er det noe man gjør, skriver du å. Ellers binder ordet noe sammen, og da er det og.»",
+   "first": "Skriv «Jeg liker … tegne» og «saft … vann» på tavla. Prøv «skal tegne» og «skal vann». Hva høres riktig ut? Ta setning a på arket sammen.",
+   "stuck": "Eleven ser bare på ordet rett etter streken. Er det noe man kan gjøre? Pass på når to ting blir gjort etter hverandre i samme tid; da er det «og».",
+   "byType": {
+    "G3-759": {
+     "say": "«Og eller å? De høres nesten like ut. Kan du si «skal» foran ordet som kommer etter, og er det noe man gjør, skriver du å. Ellers binder ordet noe sammen, og da er det og.»",
+     "first": "Skriv «Jeg liker … tegne» og «saft … vann» på tavla. Prøv «skal tegne» og «skal vann». Hva høres riktig ut? Ta setning a på arket sammen.",
+     "stuck": "Eleven ser bare på ordet rett etter streken. Er det noe man kan gjøre? Pass på når to ting blir gjort etter hverandre i samme tid; da er det «og»."
+    }
+   }
+  },
+  "3:song-lyrics": {
+   "say": "«Dette er en gammel sang, og en sangtekst er også et dikt. Noen av ordene bruker vi ikke lenger. Finn ut hva de betyr.»",
+   "first": "Kan du melodien, synger dere sangen. Hvis ikke, leser du den høyt med tydelig takt, og klassen klapper. Hvilke ord har dere aldri hørt før? Se på forklaringene i oppgave 2.",
+   "stuck": "Eleven begynner med de forklaringene som er lettest å tenke seg, og ser på hva som er igjen. Det nye verset kan ligne mye på det gamle; det holder å bytte ut noen ord.",
+   "byType": {
+    "G3-158": {
+     "say": "«Dette er en gammel sang, og en sangtekst er også et dikt. Noen av ordene bruker vi ikke lenger. Finn ut hva de betyr.»",
+     "first": "Kan du melodien, synger dere sangen. Hvis ikke, leser du den høyt med tydelig takt, og klassen klapper. Hvilke ord har dere aldri hørt før? Se på forklaringene i oppgave 2.",
+     "stuck": "Eleven begynner med de forklaringene som er lettest å tenke seg, og ser på hva som er igjen. Det nye verset kan ligne mye på det gamle; det holder å bytte ut noen ord."
+    }
+   }
+  },
+  "3:kind-words-online": {
+   "say": "«Når vi skriver en melding, ser ikke den andre ansiktet vårt. Den samme meldingen kan virke blid eller sur. Skriv to ting den kan bety, og gjør den så tydeligere.»",
+   "first": "Si «Kommer du?» først vennlig og så irritert. Ordene er de samme, men hva var forskjellen? Les den første meldingen på arket sammen. Bruk bare eksemplene på arket, ikke noe som har hendt i klassen.",
+   "stuck": "Eleven leser meldingen høyt med blid stemme og så med sur stemme. Hva tenkte den som skrev, hver gang? Det er de to svarene.",
+   "byType": {
+    "G3-816": {
+     "say": "«Når vi skriver en melding, ser ikke den andre ansiktet vårt. Den samme meldingen kan virke blid eller sur. Skriv to ting den kan bety, og gjør den så tydeligere.»",
+     "first": "Si «Kommer du?» først vennlig og så irritert. Ordene er de samme, men hva var forskjellen? Les den første meldingen på arket sammen. Bruk bare eksemplene på arket, ikke noe som har hendt i klassen.",
+     "stuck": "Eleven leser meldingen høyt med blid stemme og så med sur stemme. Hva tenkte den som skrev, hver gang? Det er de to svarene."
+    }
+   }
+  },
+  "3:comics-and-picture-books": {
+   "say": "«I en tegneserie forteller ord og bilder sammen. Les tekstene og boblene, og tegn det som mangler i rutene. Til slutt lager du slutten.»",
+   "first": "Les stripa sammen fra venstre mot høyre. Hvem snakker, hvem tenker, og hva er bare en lyd? Alle tegner enkelt; strekmenn er helt greit.",
+   "stuck": "Eleven tar én rute om gangen: Hvem er med, og hva gjør de? Er det vanskelig å finne på en slutt, spør du: «Hva sier de når de ser hva det var?»",
+   "byType": {
+    "G3-758": {
+     "say": "«I en tegneserie forteller ord og bilder sammen. Les tekstene og boblene, og tegn det som mangler i rutene. Til slutt lager du slutten.»",
+     "first": "Les stripa sammen fra venstre mot høyre. Hvem snakker, hvem tenker, og hva er bare en lyd? Alle tegner enkelt; strekmenn er helt greit.",
+     "stuck": "Eleven tar én rute om gangen: Hvem er med, og hva gjør de? Er det vanskelig å finne på en slutt, spør du: «Hva sier de når de ser hva det var?»"
+    }
+   }
+  },
+  "3:commas-in-lists": {
+   "say": "«Når vi ramser opp flere ting, setter vi komma mellom dem, men ikke foran «og». Skriv setningene med komma på riktig plass.»",
+   "first": "Skriv «Jeg har blyant viskelær linjal og saks.» på tavla. Les den uten pauser. Hvor vil dere puste? Sett kommaene sammen. Så leser dere setning a på arket.",
+   "stuck": "Eleven setter strek under hver ting som ramses opp, og teller dem. Mellom tingene kommer det komma, men der det står «og», trengs det ikke.",
+   "byType": {
+    "G3-768": {
+     "say": "«Når vi ramser opp flere ting, setter vi komma mellom dem, men ikke foran «og». Skriv setningene med komma på riktig plass.»",
+     "first": "Skriv «Jeg har blyant viskelær linjal og saks.» på tavla. Les den uten pauser. Hvor vil dere puste? Sett kommaene sammen. Så leser dere setning a på arket.",
+     "stuck": "Eleven setter strek under hver ting som ramses opp, og teller dem. Mellom tingene kommer det komma, men der det står «og», trengs det ikke."
+    }
+   }
+  },
+  "3:make-a-poster": {
+   "say": "«En plakat har få ord og stort bilde. Les teksten, velg fire korte fakta, og skriv dem som stikkord. Så tegner du en skisse av plakaten.»",
+   "first": "Skriv «Dagene blir kortere om høsten.» på tavla. Hvordan blir det i stikkord? «Kortere dager om høsten.» Les teksten på arket høyt, og la alle velge sitt første faktum.",
+   "stuck": "Eleven velger setninger den syntes var spennende, og stryker alle ordene som ikke trengs. I skissen holder det med ruter: Her kommer bildet, her kommer overskriften.",
+   "byType": {
+    "G3-783": {
+     "say": "«En plakat har få ord og stort bilde. Les teksten, velg fire korte fakta, og skriv dem som stikkord. Så tegner du en skisse av plakaten.»",
+     "first": "Skriv «Dagene blir kortere om høsten.» på tavla. Hvordan blir det i stikkord? «Kortere dager om høsten.» Les teksten på arket høyt, og la alle velge sitt første faktum.",
+     "stuck": "Eleven velger setninger den syntes var spennende, og stryker alle ordene som ikke trengs. I skissen holder det med ruter: Her kommer bildet, her kommer overskriften."
+    }
+   }
+  },
+  "3:poem-rhyme-simile-repetition": {
+   "say": "«Her er to korte dikt. Det ene rimer, det andre gjør det ikke. Les dem høyt, finn rimene, og finn ut hva noe blir sammenlignet med.»",
+   "first": "Les diktene høyt to ganger. Klapp takten i det første. Hvilket så dere best for dere? Et språklig bilde kan være slik: «Vinden er en sint onkel.»",
+   "stuck": "Rimordene står på slutten av linjene; eleven leser bare dem. I oppgave 3 kan den begynne med noe den ser nå: «Lampa er …»",
+   "byType": {
+    "G3-755": {
+     "say": "«Her er to korte dikt. Det ene rimer, det andre gjør det ikke. Les dem høyt, finn rimene, og finn ut hva noe blir sammenlignet med.»",
+     "first": "Les diktene høyt to ganger. Klapp takten i det første. Hvilket så dere best for dere? Et språklig bilde kan være slik: «Vinden er en sint onkel.»",
+     "stuck": "Rimordene står på slutten av linjene; eleven leser bare dem. I oppgave 3 kan den begynne med noe den ser nå: «Lampa er …»"
+    }
+   }
+  },
+  "3:comparing-adjectives-adverbs": {
+   "say": "«Når vi sammenligner to, sier vi søtere. Er det flere, og en av dem slår alle de andre, sier vi søtest. Noen ord får heller mer og mest foran. Skriv formene som mangler.»",
+   "first": "Be tre elever som vil, holde opp hver sin blyant: lang, og så? La klassen si resten. Prøv det samme med «vanskelig»; der sier vi mer og mest. Ta den første raden på arket sammen.",
+   "stuck": "Eleven sier hele raden høyt og hører hva som mangler. I oppgave 2 er det to som sammenlignes, og da kommer ordet «enn» etterpå.",
+   "byType": {
+    "G3-657": {
+     "say": "«Når vi sammenligner to, sier vi søtere. Er det flere, og en av dem slår alle de andre, sier vi søtest. Noen ord får heller mer og mest foran. Skriv formene som mangler.»",
+     "first": "Be tre elever som vil, holde opp hver sin blyant: lang, og så? La klassen si resten. Prøv det samme med «vanskelig»; der sier vi mer og mest. Ta den første raden på arket sammen.",
+     "stuck": "Eleven sier hele raden høyt og hører hva som mangler. I oppgave 2 er det to som sammenlignes, og da kommer ordet «enn» etterpå."
+    }
+   }
+  },
+  "3:revise-a-story": {
+   "say": "«En annen elev har skrevet en kort tekst. Les den som en god hjelper: Hva er bra, og hva ville du visst mer om? Du gir to stjerner og ett ønske.»",
+   "first": "Forklar at navnet på arket er oppdiktet. En stjerne sier akkurat hva som var bra, ikke bare «fint». Les teksten høyt, og svar på det første ja-eller-nei-spørsmålet sammen.",
+   "stuck": "Eleven peker på stedet i teksten den likte best. Det blir den første stjernen. Ønsket kan begynne slik: «Jeg vil gjerne vite …»",
+   "byType": {
+    "G3-750": {
+     "say": "«En annen elev har skrevet en kort tekst. Les den som en god hjelper: Hva er bra, og hva ville du visst mer om? Du gir to stjerner og ett ønske.»",
+     "first": "Forklar at navnet på arket er oppdiktet. En stjerne sier akkurat hva som var bra, ikke bare «fint». Les teksten høyt, og svar på det første ja-eller-nei-spørsmålet sammen.",
+     "stuck": "Eleven peker på stedet i teksten den likte best. Det blir den første stjernen. Ønsket kan begynne slik: «Jeg vil gjerne vite …»"
     }
    }
   }

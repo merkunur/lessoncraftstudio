@@ -245,5 +245,20 @@
  "verSpare_pdfAny2": "En elev som blir tidlig ferdig, får arket til dem som blir tidlig ferdige, hvis det finnes et, og ellers et ekstraark. Eleven kan også lese eller tegne på baksiden. Er nesten hele klassen ferdig før tiden, samler du inn arkene og velger noe fra lista «Hvis dere får tid til overs».",
  "verSpare_pdfMorningDo": "Ta opprop ved hjelp av klasselista: Den som hører navnet sitt, vinker eller svarer. Tell så sammen hvor mange dere er.",
  "verSpare_pdfBefore4": "Les gjennom leken til oppstarten og den til avslutningen på forhånd. Du trenger ingenting til dem, eller bare noen få ting fra klasserommet.",
- "verSpare_pdfBell": "Samle inn arkene, og la elevene rydde plassen sin før dere avslutter sammen. Sidene om klassen forteller hva som skjer etterpå: friminutt, en ny time, matpause eller skoleslutt. Er dette den siste timen for dagen, og du ikke vet hvordan et barn kommer seg hjem, om det skal på SFO, eller hvem som kan hente det, spør du på kontoret; ikke gjett."
+ "verSpare_pdfBell": "Samle inn arkene, og la elevene rydde plassen sin før dere avslutter sammen. Sidene om klassen forteller hva som skjer etterpå: friminutt, en ny time, matpause eller skoleslutt. Er dette den siste timen for dagen, og du ikke vet hvordan et barn kommer seg hjem, om det skal på SFO, eller hvem som kan hente det, spør du på kontoret; ikke gjett.",
+ "verPauseTitle": "Rør på dere før neste ark",
+ "block_reading_K": "Fortelle og lytte",
+ "block_writing_K": "Tegne og skrive",
+ "verSpare_pdfIntro_K": "Alt i opplegget er kjent stoff; du skal ikke ta opp noe nytt. Det har fire korte deler: en lek i ringen, to stunder med hvert sitt ark og en rolig avslutning sammen. Ta gjerne en liten gruppe om gangen ved bordet mens de andre leker, og bytt etterpå. Barna leser ikke selv: Du leser hver oppgave høyt og viser den på arket. Dere trenger ikke å rekke alt. De to ekstraarkene er bare til hvis noen vil gjøre mer. Sidene om barnegruppa bakerst forteller hvordan vi pleier å gjøre det.",
+ "verSpare_pdfBefore2_K": "Legg arkene til de to stundene ved bordet i to bunker, med noen lettere ark under. Legg ekstraarkene for seg. Mangler det kopier, spør du styreren eller en kollega på avdelingen.",
+ "verSpare_pdfBefore4_K": "Les gjennom leken til oppstarten og avslutningen på forhånd. Trenger du noe til dem, står det der.",
+ "verSpare_pdfBefore5_K": "Se gjennom hvert ark, og gjør den første oppgaven selv, så du kan vise den til barna. Har arket en egen side til den voksne, står teksten du skal lese høyt, og fasiten der. Den siden deler du ikke ut.",
+ "verSpare_pdfAny2_K": "Et barn som er ferdig, kan gå og leke, se i ei bok eller få et ark til hvis det har lyst. Et barn som ikke vil gjøre arket, kan være med og peke og fortelle, eller leke videre.",
+ "verSpare_pdfMorningDo_K": "Tell barna, og sammenlign med navnelista. Tell på nytt hver gang dere bytter rom, går ut eller kommer inn.",
+ "verSpare_pdfBell_K": "Samle inn arkene og rydd sammen før dere avslutter i ringen. Sidene om barnegruppa forteller hva som skjer etterpå: måltid, utelek, hvilestund eller henting. Er du ikke sikker på hvem som kan hente et barn, spør du styreren eller en kollega på avdelingen; ikke gjett.",
+ "verSpareHandOut_K": "{title}: bare hvis noen vil gjøre mer, eller til en annen dag. Noen få kopier er nok. Arket trenger ikke å bli ferdig.",
+ "verSpareInside_K": "{n} arbeidsark: ett til hver av de to stundene ved bordet, og to ekstraark. Der det finnes, er det også et lettere ark og et ark til barn som vil ha mer å bryne seg på",
+ "pdfClassEmergency_K": "Nødssituasjoner: brannalarm og andre varsler; hvor rømningsplanen og navnelista henger; veien vår ut og møteplassen ute",
+ "pdfBefore4_K_math": "Ha det første arket klart, og start sammen på gulvet: Hils på barna, og vis dem hva dere skal gjøre. Legg fram et stort ark og en tykk tusj; det trenger du til flere av delene.",
+ "pdfBefore5_K_math": "Se gjennom hvert ark, og gjør den første oppgaven selv, så du kan vise den til barna. Hører det en egen side til den voksne til et ark, står fasiten eller teksten du skal lese høyt, der; den siden deler du ikke ut. Ellers står svarene i gjennomgangen der det er mulig."
 }

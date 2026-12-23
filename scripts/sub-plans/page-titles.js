@@ -36,6 +36,7 @@ for (const b of plan) {
   const s = strings[b.type];
   const own = s.printTitle || s.title;
   let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:|Prénom:|Prénom :|Naam:|Navn:/)[0].replace(/\s+/g, ' ').trim();
+  if (LOC === 'fr') printed = printed.replace(/(\p{L})- (?=\p{Ll})/gu, '$1-');   // (fr-last, 2026-12-23) a word broken at its hyphen: "Camping- car"
   // a page that prints its directions above the name line: the title is what comes before them (and no task number)
   const dir = (OWN[b.core] || s.instruction || '').replace(/\s+/g, ' ').trim();
   if (dir && printed.includes(dir)) printed = printed.split(dir)[0].trim();

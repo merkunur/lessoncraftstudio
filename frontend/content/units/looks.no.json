@@ -117,21 +117,21 @@
    "unit": {
     "slug": "storrelse-og-plassering-skolestart",
     "title": "Størrelse og plassering",
-    "src": "/teaching-looks/no/gk-unit.e8f69d73.webp",
+    "src": "/teaching-looks/no/gk-unit.645f7f90.webp",
     "width": 640,
     "height": 906
    },
    "pack": {
     "slug": "vikartime-matematikk-skolestart-starten-av-skolearet",
     "title": "Vikaropplegg i matematikk før skolestart: starten av barnehageåret",
-    "src": "/teaching-looks/no/gk-pack.c7259fd0.webp",
+    "src": "/teaching-looks/no/gk-pack.cd4f1c54.webp",
     "width": 640,
     "height": 906
    },
    "plan": {
     "slug": "arsplan-matematikk-skolestart",
-    "title": "Matematikk Skolestart: årsplan for 34 uker",
-    "src": "/teaching-looks/no/gk-plan.ac6cdef6.webp",
+    "title": "Matematikk siste år i barnehagen: årsplan for 34 uker",
+    "src": "/teaching-looks/no/gk-plan.e748f49c.webp",
     "width": 640,
     "height": 906
    },

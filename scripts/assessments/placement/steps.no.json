@@ -153,6 +153,14 @@
   [
    "no2-nor-leseforstaelse",
    "2:read-and-answer#les-og-svar-akebakken-og-bollene"
+  ],
+  [
+   "no3-nor-lese",
+   "3:characters-actions"
+  ],
+  [
+   "no3-nor-lesestrategier",
+   "3:events-cause-effect"
   ]
  ],
  "letters-sounds": [
@@ -231,6 +239,14 @@
   [
    "no2-nor-stumme",
    "2:ei-sound-eg-egn"
+  ],
+  [
+   "no3-nor-rettskriving",
+   "3:double-consonant-before-ending"
+  ],
+  [
+   "no3-nor-rettskriving",
+   "3:words-that-sound-alike"
   ]
  ],
  "sentence-writing": [
@@ -253,6 +269,14 @@
   [
    "no2-nor-skrive",
    "2:revise-edit-story"
+  ],
+  [
+   "no3-nor-tegn",
+   "3:commas-in-lists"
+  ],
+  [
+   "no3-nor-tegn",
+   "3:joining-words"
   ]
  ]
 }

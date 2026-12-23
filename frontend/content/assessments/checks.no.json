@@ -3,6 +3,2460 @@
  "locale": "no",
  "checks": [
   {
+   "unit": "nok-nor-lyttelek",
+   "slug": "lyttelek-i-samlingsstunden-skolestart",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva er det som lager lyd?",
+     "type": "K-903",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Innestemme og utestemme",
+     "type": "K-930",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "da44d3c38db76d83",
+       "7918ac00ec68bf11",
+       "18298bfe6b1588cd"
+      ],
+      [
+       "1e0bb9868d652f3b",
+       "27b5a346a511145b",
+       "1dd003e51056196e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·snakke",
+       "choose 1 ·rope",
+       "choose 1 ·hviske"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "1c42f0d89fcb3959",
+       "1bf392e675e242dc",
+       "38b0b714f4bd2f8a"
+      ],
+      [
+       "c09444f04a7f0571",
+       "198eb327af354e1d",
+       "fd115b5fe3d6f04a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·rope",
+       "choose 1 ·snakke",
+       "choose 1 ·hviske"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-922",
+    "level": 2,
+    "taskA": "bamse",
+    "taskB": "lek",
+    "points": [
+     {
+      "id": "hilse",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lytte",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: hilse og fortelle. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-rim",
+   "slug": "rim-regler-og-sanger-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Rimer det? Finn bildene som hører sammen",
+     "type": "K-232",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Likt eller ulikt? Hør godt etter",
+     "type": "K-914",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2e5439440e181096",
+       "96157fdc7b7fc496",
+       "bcba307b9d1a1796"
+      ],
+      [
+       "a3de92e788746330",
+       "07cbe6d273abce60"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·likt",
+       "choose 1 ·ulikt"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2aed581f142639d5",
+       "0dad8cd3dbe0deb6",
+       "a48ecff3dd22814d"
+      ],
+      [
+       "1f78b058ce5ccc68",
+       "4253a513a8223612"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·ulikt",
+       "choose 1 ·likt"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-910",
+    "level": 2,
+    "taskA": "ro",
+    "taskB": "elle",
+    "points": [
+     {
+      "id": "regle",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "takt",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rim",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: si en regle og klappe. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-blyant",
+   "slug": "finmotorikk-streker-buer-og-lokker",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Rette streker: ned, bort og på skrå",
+     "type": "K-422",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Rundt og rundt: sirkler og andre former",
+     "type": "K-421",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "25d0bb1d24caf901",
+       "b97052e9d5dbff89",
+       "d3e6f8c109ca9229"
+      ],
+      [
+       "93bcd6234e01ca19",
+       "c6fec38ab2ff40a0",
+       "fcfb274cdb63add6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6e193b9ee96f60bd",
+       "89c6804e1a71ed44",
+       "094ab13dcfe01a17"
+      ],
+      [
+       "6938aebb1de69dca",
+       "727a69b7aab93e38",
+       "f5814a6faf47f32d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-387",
+    "level": 2,
+    "taskA": "regn",
+    "taskB": "sjo",
+    "points": [
+     {
+      "id": "streker",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "styre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hold",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: tegne på et stort ark. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-stavelser",
+   "slug": "klappe-stavelser-og-dele-ord",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Klapp stavelsene",
+     "type": "K-234",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lange ord og korte ord",
+     "type": "K-904",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "To ord blir ett nytt ord",
+     "type": "K-915",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ffb41201e899131d",
+       "d114549188e8c1fb",
+       "5666bf97b8f89639"
+      ],
+      [
+       "d1d41de6b5c7c692",
+       "7933f187b0e01f38"
+      ],
+      [
+       "fd31deb3870fd00d",
+       "5efe03b4783e7372"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·to",
+       "choose 1 ·ett",
+       "choose 1 ·tre"
+      ],
+      [
+       "choose 1 ·kortest",
+       "choose 1 ·lengst"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a9d3bce4f2e12afe",
+       "0bc0e814125eeac7",
+       "032276f2aa1a10fa"
+      ],
+      [
+       "e220925e6fc54f0a",
+       "cf64d3d3552fe307"
+      ],
+      [
+       "e78038b574a4bc60",
+       "4045c1583c8cfb3f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·tre",
+       "choose 1 ·ett",
+       "choose 1 ·to"
+      ],
+      [
+       "choose 1 ·lengst",
+       "choose 1 ·kortest"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-912",
+    "level": 2,
+    "taskA": "sol",
+    "taskB": "bil",
+    "points": [
+     {
+      "id": "klappe",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "sammen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "bort",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: klappe og sette sammen ord. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-eventyr",
+   "slug": "eventyr-i-barnehagen-bukkene-bruse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hva skjer nå? Gjett og finn spor",
+     "type": "K-940",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Dukketeater: hvem sier hva?",
+     "type": "K-944",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fdee8042095cb69f",
+       "4ad1db2e246c6f21"
+      ],
+      [
+       "288a034aadc1ddcc",
+       "916245e9d387d225"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7775615bbe89873c",
+       "9a61c2c77f8422dc"
+      ],
+      [
+       "0a0059c900540d9a",
+       "32d816beee296f7c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-941",
+    "level": 2,
+    "taskA": "bukkene",
+    "taskB": "gullhar",
+    "points": [
+     {
+      "id": "handling",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lytter",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortelle et eventyr med figurer. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-boker",
+   "slug": "hoytlesing-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Et nytt ord fra boka",
+     "type": "K-926",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Hva er problemet, og hvordan løser de det?",
+     "type": "K-942",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "921baff8b14e6ae1",
+       "1f1283624f29c9ab",
+       "bcd0236fb1736cc6"
+      ],
+      [
+       "30cbc49c00939770",
+       "e850bc1835b466ad",
+       "ff8c1bb761bf82ed"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "efb7f0c87a514c21",
+       "6c6f505c40596818",
+       "cf50113f8d1b2f69"
+      ],
+      [
+       "a47ecba1031f4f8f",
+       "6fb906f990fc6961",
+       "941b51b75d215d5a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-919",
+    "level": 2,
+    "taskA": "kjent",
+    "taskB": "ny",
+    "points": [
+     {
+      "id": "bok",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "om",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "mene",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: vise fram ei bok. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-ord",
+   "slug": "ord-og-begreper-skolestartere",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva hører sammen? Vi sorterer",
+     "type": "K-235",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Foran, bak, mellom og ved siden av",
+     "type": "K-199",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ett ord, to bilder",
+     "type": "K-909",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Én bil, mange biler: slik sier vi det",
+     "type": "K-875",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4ce1c2fe998da86b",
+       "46bf1933fe041e5e",
+       "e00e7ca984013e57"
+      ],
+      [
+       "c9257419b5a168a5",
+       "36ac5af9ad01115f"
+      ],
+      [
+       "ac644adde2715449",
+       "dacfe24c365ff0ed"
+      ],
+      [
+       "36bcee001e82cbb0",
+       "b14a1090d0802f70"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·en",
+       "choose 1 ·mange"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1ec7adfef8e02f7b",
+       "c26d2f8015c7e088",
+       "217b4d4b3ec813af"
+      ],
+      [
+       "6f41409d2c26b554",
+       "9f12e2f1901013c6"
+      ],
+      [
+       "f7bf814bdf77f883",
+       "ccb1ae94c1e54a22"
+      ],
+      [
+       "6119b2fc294e45bc",
+       "a25e83d89c706c49"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·mange",
+       "choose 1 ·en"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "K-042",
+    "level": 2,
+    "taskA": "inne",
+    "taskB": "ute",
+    "points": [
+     {
+      "id": "grupper",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvorfor",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ord",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: sortere og fortelle hvorfor. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-fortelle",
+   "slug": "fortelle-og-forklare-i-forskolegruppa",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Gåter: hvem er jeg?",
+     "type": "K-928",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Hvem kan hjelpe meg? Si hva jeg trenger",
+     "type": "K-932",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3ff733aa181fae65",
+       "ea69b3bf22120f89",
+       "397ff1c673b7255b"
+      ],
+      [
+       "a92b0f8814e17dc1",
+       "d22851ec18b06873",
+       "4b461ad742e12486"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "83b3fde4d2ef5b8b",
+       "ed50de686e972f2b",
+       "15feb16c4023bec3"
+      ],
+      [
+       "d64ade1e81df0f91",
+       "50da7a9b51afbe72",
+       "72ea8b63d4b148a1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-737",
+    "level": 2,
+    "taskA": "barnehagen",
+    "taskB": "selv",
+    "points": [
+     {
+      "id": "innhold",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "rekke",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "utvide",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortelle om noe som har skjedd. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-sprak",
+   "slug": "mange-sprak-og-dialekter-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Én ting, mange språk",
+     "type": "K-906",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Jeg, eg eller æ? Vi snakker på mange måter",
+     "type": "K-856",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c874278c7595346b",
+       "69f628388142e2e7",
+       "e9e52d59132426e3"
+      ],
+      [
+       "e185794b90d19bc1",
+       "a54a9f0b20336910",
+       "7551a758dcfceb6e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·Jonas",
+       "choose 1 ·Nora",
+       "choose 1 ·Sara"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "1d3416a5fcb0e831",
+       "3584a81be243f46f",
+       "3fe2bcf8846467a1"
+      ],
+      [
+       "0fa3d11b0f1c533d",
+       "cba0c66b69984976",
+       "64c019e5e7d80ff3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·Sara",
+       "choose 1 ·Nora",
+       "choose 1 ·Jonas"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-929",
+    "level": 2,
+    "taskA": "lek",
+    "taskB": "dyr",
+    "points": [
+     {
+      "id": "fortelle",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sporre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vente",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: snakke sammen to og to. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-lyder",
+   "slug": "lydene-i-ordet-skolestart",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Begynner ordene med samme lyd?",
+     "type": "K-535",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Robotspråk: hvilket ord er det?",
+     "type": "K-908",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Først, i midten eller sist?",
+     "type": "K-326",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f6de1a373df69285",
+       "40a59c87f8548e05",
+       "e42c22557b18e572"
+      ],
+      [
+       "cc3a35dece12ee0a",
+       "dbf4539e00bc1568"
+      ],
+      [
+       "2eb2223c5119a044",
+       "1613c761f8d441b5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·først",
+       "choose 1 ·sist"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e5df9247b66cd82d",
+       "4530961ddad05aaa",
+       "b3a3e8477aa5d239"
+      ],
+      [
+       "7a6ece54b7146b7d",
+       "3a0083bf473e41af"
+      ],
+      [
+       "ac26e89defedc537",
+       "e407efc8418aa283"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·sist",
+       "choose 1 ·først"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "K-916",
+    "level": 2,
+    "taskA": "sol",
+    "taskB": "bat",
+    "points": [
+     {
+      "id": "sette",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dele",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "videre",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: leke robot med lyder. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-tegn",
+   "slug": "bokstaver-og-skilt-rundt-oss-barnehage",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skilt og symboler rundt oss",
+     "type": "K-905",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Bokstavjakt",
+     "type": "K-229",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "98f3034e3e06d3c7",
+       "93cf65465c68a454",
+       "f45d5325b6b14820"
+      ],
+      [
+       "5ed9964d7f8594c1",
+       "b0ad42af717be3da",
+       "e5835df7b71aa1ef"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "20579378276a930f",
+       "1a5b9431d365a796",
+       "a356bdabe0e46039"
+      ],
+      [
+       "8966ddeacc84a984",
+       "1bee1c9639bfad08",
+       "cc74cf77b81e3319"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-917",
+    "level": 2,
+    "taskA": "bok",
+    "taskB": "navn",
+    "points": [
+     {
+      "id": "retning",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "navn",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "bokstav",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: finne fram i skrift. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-skrive",
+   "slug": "lekeskriving-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Hemmelig beskjed: bilder blir bokstaver",
+     "type": "K-857",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Hvordan sender vi en beskjed?",
+     "type": "K-739",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "43a55305ed15900e",
+       "e96664e26ac6b317"
+      ],
+      [
+       "b46fb3ee690f85e7",
+       "69c7b7229aff2b4f",
+       "e8af6baa26931c25"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6c0c92895a9ea275",
+       "8169d482a93bd01c"
+      ],
+      [
+       "a2d41c0841a819e5",
+       "9bdb2d11d91e1bb1",
+       "10babd29d5d19c01"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-879",
+    "level": 2,
+    "taskA": "tur",
+    "taskB": "lapp",
+    "points": [
+     {
+      "id": "mening",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tegn",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "leken",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: lekeskrive. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-fakta",
+   "slug": "faktaboker-og-plakater-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva lærer vi av faktaboka?",
+     "type": "K-945",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Bok, film eller lydbok?",
+     "type": "K-948",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ebacb651ed55ad0c",
+       "ef3f46058c917213"
+      ],
+      [
+       "5841aa343f40f50a",
+       "41b20d2eb8a0bd21",
+       "c1495015d33f123d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·film",
+       "choose 1 ·bok",
+       "choose 1 ·lydbok"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "3c21a98a19c89d7d",
+       "4754122dbf4059fe"
+      ],
+      [
+       "92c55ef86b9eb6c9",
+       "f082f1f9c3e3bd5a",
+       "825c2e5049a92742"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·lydbok",
+       "choose 1 ·film",
+       "choose 1 ·bok"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-946",
+    "level": 2,
+    "taskA": "dyr",
+    "taskB": "ting",
+    "points": [
+     {
+      "id": "vite",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "bilde",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lure",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortelle fra ei faktabok. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-skape",
+   "slug": "fortelle-med-bilde-lyd-og-lek",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vi spiller en lydfortelling",
+     "type": "K-084",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Lær bort en lek",
+     "type": "K-086",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8c76050acb04ecf6",
+       "ae4ed9193e9d57c0"
+      ],
+      [
+       "145de4400dc235fd",
+       "2a2486d341245e10",
+       "ec2cafe8e6ce2811"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·forst",
+       "choose 1 ·slutt"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "62ac27c4b5bb2c8e",
+       "65bc6124c1e7d1c2"
+      ],
+      [
+       "eef1031c546f4d66",
+       "12f48966abd63ced",
+       "349792971a00a8f1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·slutt",
+       "choose 1 ·forst"
+      ],
+      [
+       "choose 1",
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-083",
+    "level": 2,
+    "taskA": "vinter",
+    "taskB": "sommer",
+    "points": [
+     {
+      "id": "se",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tenke",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "dele",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: snakke om et bilde. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
+   "unit": "nok-nor-boka",
+   "slug": "boka-om-meg-siste-aret-i-barnehagen",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 3,
+     "title": "Jeg forteller, du skriver",
+     "type": "K-907",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Vi viser fram boka vår",
+     "type": "K-881",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ed9d8545f6f203b2",
+       "87ebd26b94958719"
+      ],
+      [
+       "681ce82f9546de5f",
+       "8a6e088d8ea39e32"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·ja",
+       "choose 1 ·nei"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "37ae6f7a09db3743",
+       "b85d16159b05a6aa"
+      ],
+      [
+       "30cf32efeb60623b",
+       "0aa72d957adecdf9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·nei",
+       "choose 1 ·ja"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-907",
+    "level": 2,
+    "taskA": "sant",
+    "taskB": "dikt",
+    "points": [
+     {
+      "id": "fortelle",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "skrift",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stolt",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: fortelle mens en voksen skriver. Den voksne ser og lytter og noterer på sine egne sider ({n} ting å se etter)."
+    }
+   }
+  },
+  {
    "unit": "nok-storrelse-og-plassering",
    "slug": "storrelse-og-plassering-skolestart",
    "status": "live",
@@ -11173,6 +13627,3436 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "no3-nor-lese",
+   "slug": "lese-fortellinger-og-velge-boker-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Finn boka på biblioteket",
+     "type": "G3-269",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Svaret i teksten eller mellom linjene",
+     "type": "G3-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Hva føler hovedpersonen?",
+     "type": "G3-739",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Hva vil fortellingen si oss?",
+     "type": "G3-740",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "efd62b85eae7a243",
+       "70d7d523b76be690",
+       "2aab20bc5b0dc325"
+      ],
+      [
+       "969de503155ff880",
+       "d96da303b42333d9"
+      ],
+      [
+       "8a224e4eaffc830a",
+       "7f4b04c98ba7bcce"
+      ],
+      [
+       "ebe04a9fe63c7b94",
+       "078ec94fa1089a57"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·forst",
+       "·sist",
+       "·forst"
+      ],
+      [
+       "·mellom",
+       "·linja"
+      ],
+      [
+       "·tung",
+       "·lett"
+      ],
+      [
+       "·dyr",
+       "·barn"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5763590698057eb6",
+       "be09631c7055ff30",
+       "02c0a358844f970a"
+      ],
+      [
+       "392ede449cae2715",
+       "17d17332b373a59b"
+      ],
+      [
+       "fcef1425fe92fb5a",
+       "7f55be6ffcaf382b"
+      ],
+      [
+       "13f695d2d0ec7a2e",
+       "6e3d613eddba387b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·forst",
+       "·forst",
+       "·sist"
+      ],
+      [
+       "·linja",
+       "·mellom"
+      ],
+      [
+       "·tung",
+       "·lett"
+      ],
+      [
+       "·barn",
+       "·dyr"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-737",
+    "level": 2,
+    "taskA": "les:kasse",
+    "taskB": "les:hytte",
+    "points": [
+     {
+      "id": "flyt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tegn",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "innlevelse",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "no3-nor-handskrift",
+   "slug": "sammenhengende-skrift-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Store bokstaver og hele ord",
+     "type": "G2-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Les sammenhengende skrift",
+     "type": "G2-387",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Skriv av setninger",
+     "type": "G3-401",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "eee8e43ac616d8f0",
+       "bd3e9afada78dfe2"
+      ],
+      [
+       "5249fa834555ed20",
+       "82a65614b4fb588b"
+      ],
+      [
+       "1f1c1a32a76aaa8a",
+       "543a8b622ef24ce6"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·lang",
+       "·kort"
+      ],
+      [
+       "·kort",
+       "·lang"
+      ],
+      [
+       "·setning",
+       "·setning"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "58782c8044e88a0f",
+       "b8b72a731b6adbf8"
+      ],
+      [
+       "6afe3c5d19e4818c",
+       "b44c3d5a0b18202d"
+      ],
+      [
+       "e32a096d2978cbdd",
+       "fe391635e39aab26"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·kort",
+       "·lang"
+      ],
+      [
+       "·lang",
+       "·kort"
+      ],
+      [
+       "·setning",
+       "·setning"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-782",
+    "level": 2,
+    "taskA": "beskjed:bibliotek",
+    "taskB": "beskjed:plante",
+    "points": [
+     {
+      "id": "leselig",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "storrelse",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "mellomrom",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "no3-nor-lesestrategier",
+   "slug": "lesestrategier-3-trinn-lese-for-a-laere",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Mens jeg leser: finn nøkkelordene",
+     "type": "G3-671",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hva handler avsnittet om?",
+     "type": "G3-672",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ukjente ord: let etter ledetråder",
+     "type": "G3-973",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Hvorfor? Årsak og virkning i en faktatekst",
+     "type": "G3-501",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Fakta eller mening?",
+     "type": "G3-548",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "04d157ed4a3f57a4",
+       "bdd849a611d5eb92"
+      ],
+      [
+       "7c4e1e3812235f46",
+       "79741a6b5bc9c7a7"
+      ],
+      [
+       "b160047678d8d219",
+       "7417dea8e12b1fb6"
+      ],
+      [
+       "7bb32fa709a3d6fe",
+       "47a51a002775b345"
+      ],
+      [
+       "987677a00f47db9d",
+       "9df44e510e4a0038"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·dyr",
+       "·ting"
+      ],
+      [
+       "·ting",
+       "·dyr"
+      ],
+      [
+       "·gjore",
+       "·ting"
+      ],
+      [
+       "·virkning",
+       "·arsak"
+      ],
+      [
+       "·fakta",
+       "·mening"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e3dd510e33ea9be6",
+       "896f1d81f3eefb6a"
+      ],
+      [
+       "1989593525988b6c",
+       "3f460e6209e335fe"
+      ],
+      [
+       "12061d850d6af014",
+       "fedc097af2f59057"
+      ],
+      [
+       "622c186a4042e156",
+       "5b9abd002d681ffa"
+      ],
+      [
+       "d73a95eaa143aa78",
+       "58b286f123cf0ea4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·dyr"
+      ],
+      [
+       "·dyr",
+       "·ting"
+      ],
+      [
+       "·ting",
+       "·gjore"
+      ],
+      [
+       "·arsak",
+       "·virkning"
+      ],
+      [
+       "·mening",
+       "·fakta"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-substantiv",
+   "slug": "boying-av-substantiv-og-adjektiv-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Substantivets fire former: en bil, bilen, biler, bilene",
+     "type": "G3-151",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hender, brødre og bøker: substantiv i flertall",
+     "type": "G3-533",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Rød bil, rødt hus, røde biler",
+     "type": "G3-452",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Gradbøying: sammenlign med adjektiv",
+     "type": "G3-657",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Jakt på ordklasser i en tekst",
+     "type": "G3-743",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    1,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7ae88e9a5507e655",
+       "96422de923be37e8"
+      ],
+      [
+       "f0d52dc6c7d45617",
+       "8dffe055b78a25f3",
+       "ea2acecf5ba0f400"
+      ],
+      [
+       "0bd7829d00790db7",
+       "e0a0ec51ca2bba14"
+      ],
+      [
+       "b6214cb7e0910858",
+       "2a8e7a4ab630f9f9"
+      ],
+      [
+       "73dd6b786b46b4b9",
+       "16b52d606db2912d",
+       "f166bddcf6b85386",
+       "c7af100ed7e23791"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       3,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·en",
+       "·et"
+      ],
+      [
+       "·kropp",
+       "·kropp",
+       "·kropp"
+      ],
+      [
+       "·t",
+       "·e"
+      ],
+      [
+       "·mer",
+       "·er"
+      ],
+      [
+       "·k-verb",
+       "·k-substantiv",
+       "·k-pronomen",
+       "·k-adjektiv"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b108e9cfb7010fee",
+       "3277429f2c044dec"
+      ],
+      [
+       "22c594a96a67f888",
+       "649c206f036dd85d",
+       "b2a2eb46e9906330"
+      ],
+      [
+       "08628fb78a31bf52",
+       "3e2df4b9bed48a72"
+      ],
+      [
+       "27c6394c0f1f1e79",
+       "ea52aaf66dda019f"
+      ],
+      [
+       "62974a146459a574",
+       "6b9c4f0dfd1e964d",
+       "95af8b1e9a5eb0ae",
+       "8a6a692540ea3c3d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       3,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·et",
+       "·en"
+      ],
+      [
+       "·kropp",
+       "·kropp",
+       "·kropp"
+      ],
+      [
+       "·e",
+       "·t"
+      ],
+      [
+       "·er",
+       "·mer"
+      ],
+      [
+       "·k-substantiv",
+       "·k-verb",
+       "·k-pronomen",
+       "·k-adjektiv"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-verb",
+   "slug": "verb-og-pronomen-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum",
+     "type": "G3-152",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Verbtabellen: å lese, leser, leste, har lest",
+     "type": "G3-163",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Skal og vil: det som ikke har hendt ennå",
+     "type": "G3-742",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Sin, hans eller hennes?",
+     "type": "G3-001",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "De eller dem?",
+     "type": "G3-002",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "42ee227c434ec485",
+       "5ccf22270f8a4f3d"
+      ],
+      [
+       "8be40a822acaeebe",
+       "e1eaae92f076fc59"
+      ],
+      [
+       "8f9a7a0a081eb23b",
+       "7d6f1c6a6803927f"
+      ],
+      [
+       "83cda4f20ff94f03",
+       "0c6b6e6a0b7f43d4"
+      ],
+      [
+       "e07a4994e6af6d9c",
+       "940ee5db9d93808f",
+       "2ee7d170ffd27a54"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·en-lyd",
+       "·dde"
+      ],
+      [
+       "·svak",
+       "·sterk"
+      ],
+      [
+       "·annet",
+       "·skal"
+      ],
+      [
+       "·andres",
+       "·egen"
+      ],
+      [
+       "·dem 2",
+       "·de 2",
+       "·dem 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "bec8bb03d3ae51cf",
+       "d829b69e7d92ab76"
+      ],
+      [
+       "b5e0abe9b6779492",
+       "b55381ffcc1199b6"
+      ],
+      [
+       "9769019972f2489b",
+       "9d94d2ad4fa0120f"
+      ],
+      [
+       "6d94e8f3952698ad",
+       "5359fd20c6674b3c"
+      ],
+      [
+       "fc82fa3460163eb8",
+       "c6a6bbf9d543e735",
+       "0d50ff88ee805099"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·dde",
+       "·en-lyd"
+      ],
+      [
+       "·sterk",
+       "·svak"
+      ],
+      [
+       "·skal",
+       "·annet"
+      ],
+      [
+       "·egen",
+       "·andres"
+      ],
+      [
+       "·dem 2",
+       "·dem 1",
+       "·de 2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-skrive",
+   "slug": "skrive-spennende-fortelling-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "En begynnelse som vekker nysgjerrighet",
+     "type": "G3-744",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Først, plutselig, til slutt: tidsord i en fortelling",
+     "type": "G3-746",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Del teksten inn i avsnitt",
+     "type": "G3-004",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "En slutt som løser problemet",
+     "type": "G3-837",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "9d7e033aaf8991b2",
+       "49e4d2adf044e738",
+       "9c17ce22c567e4b3"
+      ],
+      [
+       "ec523c9b007fd782",
+       "f3d3685a31093d54"
+      ],
+      [
+       "25814b9cb7cfe319",
+       "c384bdbd0d2f3632"
+      ],
+      [
+       "905eb2f445a65200",
+       "21b9f85e4e4d1954"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-med-stedet",
+       "·k-med-en-lyd",
+       "·k-med-en-replikk"
+      ],
+      [
+       "·mens",
+       "·etter"
+      ],
+      [
+       "·k-setning-to",
+       "·k-setning-tre"
+      ],
+      [
+       "·ute",
+       "·inne"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "232ebdc098e4a99f",
+       "625bd14aeede3473",
+       "8d993afb95c79619"
+      ],
+      [
+       "594fc36298058c25",
+       "e69bd206eba1c0cf"
+      ],
+      [
+       "b1958f6696fd4f99",
+       "8ef5909a239a9c27"
+      ],
+      [
+       "59a9fd81b0e86c2e",
+       "932bf6e6a2297008"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-med-en-replikk",
+       "·k-med-en-lyd",
+       "·k-med-stedet"
+      ],
+      [
+       "·etter",
+       "·mens"
+      ],
+      [
+       "·k-setning-tre",
+       "·k-setning-to"
+      ],
+      [
+       "·inne",
+       "·ute"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-748",
+    "level": 2,
+    "taskA": "fortelling:dor",
+    "taskB": "fortelling:kart",
+    "points": [
+     {
+      "id": "oppbygging",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprak",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "avsnitt",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rettskriving",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "no3-nor-tegn",
+   "slug": "komma-og-skilletegn-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Punktum, spørsmålstegn og utropstegn i egne tekster",
+     "type": "G3-767",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Komma når vi ramser opp",
+     "type": "G3-768",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Replikker: når personene snakker",
+     "type": "G3-747",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Stor eller liten forbokstav?",
+     "type": "G3-769",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Fordi, men, derfor: bind setningene sammen",
+     "type": "G3-971",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fa6c6f12e58e81ba",
+       "2e8e49484949abf7"
+      ],
+      [
+       "67bc492f58d77019",
+       "06a636382d899d79"
+      ],
+      [
+       "00b473a8b87d7c88",
+       "3022d9d00351b87f"
+      ],
+      [
+       "3c853e3f63789df2",
+       "410c46464d8481c3"
+      ],
+      [
+       "8cc475230839d40c",
+       "81325315412ebad7",
+       "ccea1331c1e55c22"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·sporsmal",
+       "·to"
+      ],
+      [
+       "·annet",
+       "·mat"
+      ],
+      [
+       "·spurte",
+       "·sa"
+      ],
+      [
+       "·dag",
+       "·sprak"
+      ],
+      [
+       "·k-derfor",
+       "·k-men",
+       "·k-fordi"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f398e00d2717a062",
+       "b03a940d34dc2e1a"
+      ],
+      [
+       "2776ecc55fef300c",
+       "a3292ccd9787d34d"
+      ],
+      [
+       "7c0c1cb470f978f7",
+       "71ebb06e532394f0"
+      ],
+      [
+       "16972b5ff2c76a2e",
+       "8250311946d9c78b"
+      ],
+      [
+       "33d5aca820af5466",
+       "cae61875c2f5374d",
+       "6ea22cf300918d33"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·to",
+       "·sporsmal"
+      ],
+      [
+       "·mat",
+       "·annet"
+      ],
+      [
+       "·sa",
+       "·spurte"
+      ],
+      [
+       "·sprak",
+       "·dag"
+      ],
+      [
+       "·k-men",
+       "·k-derfor",
+       "·k-fordi"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-eventyr-dikt",
+   "slug": "eventyr-sagn-og-dikt-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kjennetegn på folkeeventyr",
+     "type": "G3-751",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eventyr, fabel eller sagn?",
+     "type": "G3-979",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Norrøne myter: Tor, Odin og Loke",
+     "type": "G3-754",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Dikt: rim, rytme og bilder",
+     "type": "G3-755",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4fece7cbf6304116",
+       "84eef1ae9f8461e9"
+      ],
+      [
+       "eb82dae3a98d4a15",
+       "5b989459664de2eb",
+       "47dbe4eb00ec43a0"
+      ],
+      [
+       "1508e9d559506e4c",
+       "62d50260cee4a059"
+      ],
+      [
+       "86234338498c14cc",
+       "0d60e43c8cf1ce41"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·tall",
+       "·magi"
+      ],
+      [
+       "·k-fabel",
+       "·k-sagn",
+       "·k-eventyr"
+      ],
+      [
+       "·hvem",
+       "·forklarer"
+      ],
+      [
+       "·bilde",
+       "·rim"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c4bb9e82d38bbba3",
+       "8d9e3c503a7e0b9e"
+      ],
+      [
+       "c2443946bb8212c7",
+       "53a6aac6fd69fc62",
+       "8986972e7efca583"
+      ],
+      [
+       "e0bb3b875cc3dccd",
+       "8d37d8bc1407e721"
+      ],
+      [
+       "ab9bd9db18186960",
+       "c184ef992019f01b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·magi",
+       "·tall"
+      ],
+      [
+       "·k-sagn",
+       "·k-eventyr",
+       "·k-fabel"
+      ],
+      [
+       "·forklarer",
+       "·hvem"
+      ],
+      [
+       "·rim",
+       "·bilde"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-rettskriving",
+   "slug": "rettskriving-3-trinn-og-eller-aa",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Kalle og kalte: når dobbel konsonant blir enkel",
+     "type": "G3-154",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Og eller å?",
+     "type": "G3-759",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hjul eller jul? Ord som høres like ut",
+     "type": "G3-771",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Vanlige ord: skriv dem riktig",
+     "type": "G3-770",
+     "tasks": 4
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Da eller når?",
+     "type": "G3-155",
+     "tasks": 3
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Melkeglass og gårdsplass: sammensatte ord med e og s",
+     "type": "G3-441",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    5,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9964b627c5aa3710",
+       "2a07ae6dbc78911f",
+       "bb670f098fb0ff7f"
+      ],
+      [
+       "3e35b0df81a00ec6",
+       "870ac82ace5af718",
+       "4e2b85c53b9e7192"
+      ],
+      [
+       "670e60c1093ce1c5",
+       "d1366a66c3505116"
+      ],
+      [
+       "e0d780d7eb4b99f1",
+       "820364151984fd23",
+       "7d2955a41c425353",
+       "eb045a07dff17050"
+      ],
+      [
+       "bf877e512d7ec5dd",
+       "7034d0db832f9e96",
+       "980194cac4a6752e"
+      ],
+      [
+       "40cd3a73ecb232d1",
+       "bade34ca2f171c59"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·mm",
+       "·mm",
+       "·mm"
+      ],
+      [
+       "·å 2",
+       "·og 2",
+       "·å 1"
+      ],
+      [
+       "·h-g",
+       "·hv"
+      ],
+      [
+       "·ord",
+       "·ord",
+       "·ord",
+       "·ord"
+      ],
+      [
+       "·da 2",
+       "·når 1",
+       "·når 2"
+      ],
+      [
+       "·e",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "4d800dff6a150b68",
+       "8813f32072633f1d",
+       "e5bfc0bcfd30df25"
+      ],
+      [
+       "50e1c02a02585858",
+       "7705165722c2e799",
+       "b21e6b3adb39caa5"
+      ],
+      [
+       "c40bfbb708f721fb",
+       "8b3d92a9ccb65ed7"
+      ],
+      [
+       "09f4e29aa51d6a61",
+       "238aade2ada5c5ac",
+       "2da6c6c22600db95",
+       "c9b3ee402680de5f"
+      ],
+      [
+       "82449257717b186e",
+       "fd5b24a59d3c5a9d",
+       "2eecdc6f678f4bdb"
+      ],
+      [
+       "73c46a3b12586d0f",
+       "310137ca8d025839"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null,
+       null
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·mm",
+       "·mm",
+       "·mm"
+      ],
+      [
+       "·å 2",
+       "·å 1",
+       "·og 2"
+      ],
+      [
+       "·hv",
+       "·h-g"
+      ],
+      [
+       "·ord",
+       "·ord",
+       "·ord",
+       "·ord"
+      ],
+      [
+       "·når 1",
+       "·da 2",
+       "·når 2"
+      ],
+      [
+       "·s",
+       "·e"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-sprak-i-norge",
+   "slug": "bokmal-nynorsk-og-dialekter-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Jeg og eg, hva og kva: bokmål og nynorsk",
+     "type": "G3-159",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Samme setning på bokmål og nynorsk",
+     "type": "G3-160",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Les ein tekst på nynorsk",
+     "type": "G3-161",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Norsk, svensk og dansk: forstår vi hverandre?",
+     "type": "G3-162",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6b353cfc1e7e2c5e",
+       "67547fdfe63d546f",
+       "f72d5a3307340399"
+      ],
+      [
+       "2d023a72e32d532a",
+       "d70f9881a5eae453"
+      ],
+      [
+       "5fd329dc4d949a1f",
+       "40ae89eefb4bae6c"
+      ],
+      [
+       "07f690c9ed154757",
+       "d362fc713ab59df0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·ting",
+       "·ting"
+      ],
+      [
+       "·fortel",
+       "·spor"
+      ],
+      [
+       "·hvorfor",
+       "·hva"
+      ],
+      [
+       "·dansk",
+       "·svensk"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eab801a9e53202a4",
+       "cea203192705f275",
+       "39f55fe77b276a5a"
+      ],
+      [
+       "f158672f5632a226",
+       "d2c748141bd6469d"
+      ],
+      [
+       "8b505874c106f18e",
+       "78ba85d58f48e443"
+      ],
+      [
+       "a1cd1ddb3f48676e",
+       "3249236fe4306483"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·ting",
+       "·ting",
+       "·ting"
+      ],
+      [
+       "·spor",
+       "·fortel"
+      ],
+      [
+       "·hva",
+       "·hvorfor"
+      ],
+      [
+       "·svensk",
+       "·dansk"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-ordkunnskap",
+   "slug": "ordkunnskap-og-uttrykk-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Finn rotordet",
+     "type": "G2-375",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Forstavelser endrer betydningen",
+     "type": "G2-320",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Riktig form av ordet",
+     "type": "G3-399",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ord for å gå og ord for å se",
+     "type": "G3-397",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Faste uttrykk: hva mener vi egentlig?",
+     "type": "G3-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0db5909e5ab57396",
+       "f4937f94578ba893"
+      ],
+      [
+       "33e7f09449be392e",
+       "8925a5bd307b666b"
+      ],
+      [
+       "95db282f2b54457d",
+       "0e2c511ce01d0693"
+      ],
+      [
+       "50330f1019be5ff1",
+       "b8412a5f55085217"
+      ],
+      [
+       "a9d10ec7bfb7c661",
+       "485cece494299a28"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·ting",
+       "·annet"
+      ],
+      [
+       "·gaa",
+       "·se"
+      ],
+      [
+       "·uttrykk",
+       "·uttrykk"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6fd07824f5d9a68d",
+       "7eca7f95c337381f"
+      ],
+      [
+       "b407dc74e98b8f30",
+       "2ad5f7dfefb0cb5b"
+      ],
+      [
+       "952b4963dcaae6cb",
+       "b4436359be7bdf68"
+      ],
+      [
+       "1117288fb61ed336",
+       "74afaf776388533d"
+      ],
+      [
+       "b467f86e92142ed8",
+       "c9b433faed74ab0c"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "·annet",
+       "·ting"
+      ],
+      [
+       "·se",
+       "·gaa"
+      ],
+      [
+       "·uttrykk",
+       "·uttrykk"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no3-nor-fakta",
+   "slug": "lese-og-skrive-faktatekst-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Les og forstå en faktatekst",
+     "type": "G3-760",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Innholdsfortegnelse og register i ei faktabok",
+     "type": "G3-761",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Søk på nettet med gode søkeord",
+     "type": "G3-762",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hvem har skrevet teksten, og hvorfor?",
+     "type": "G3-763",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "b13501a2e425a4f7",
+       "3787676740cefe80"
+      ],
+      [
+       "07f4e3a09d82b029",
+       "7f46add3bff6d520"
+      ],
+      [
+       "febe1b71a1a4c4ca",
+       "dda099d94455949b"
+      ],
+      [
+       "0d1039bdc28abfe8",
+       "24f6d24498123fec",
+       "020031d38a913c91"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·svar",
+       "·hvor"
+      ],
+      [
+       "·k-i-registeret-bak",
+       "·k-i-innholdsfortegnelsen-foran"
+      ],
+      [
+       "·dyr",
+       "·annet"
+      ],
+      [
+       "·k-å-være-morsom",
+       "·k-å-selge",
+       "·k-å-gi-fakta"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "aeeb1325c8d22290",
+       "ee309a9ba0660f8e"
+      ],
+      [
+       "0d6e035ea35da1b0",
+       "38b5d7046fbefc84"
+      ],
+      [
+       "648a35824eed93e6",
+       "97bb9ad1c53e532f"
+      ],
+      [
+       "a244a00733326c24",
+       "685ab78b16edf129",
+       "68723b182e222254"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·hvor",
+       "·svar"
+      ],
+      [
+       "·k-i-innholdsfortegnelsen-foran",
+       "·k-i-registeret-bak"
+      ],
+      [
+       "·annet",
+       "·dyr"
+      ],
+      [
+       "·k-å-selge",
+       "·k-å-være-morsom",
+       "·k-å-gi-fakta"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-766",
+    "level": 2,
+    "taskA": "fakta:hare",
+    "taskB": "fakta:sel",
+    "points": [
+     {
+      "id": "innhold",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "orden",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "faktasprak",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rettskriving",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "no3-nor-muntlig",
+   "slug": "presentasjon-og-samtale-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mening og begrunnelse",
+     "type": "G3-773",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Samtale i gruppe: spør, kommenter og bygg videre",
+     "type": "G3-005",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Lytt og hør det viktigste",
+     "type": "G3-976",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Veibeskrivelse: gi og følg",
+     "type": "G3-775",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9502ff09e8c03c26",
+       "dbb941763f9d4f70"
+      ],
+      [
+       "a3b2bcd8408294dd",
+       "565e88363b64fa09"
+      ],
+      [
+       "76dece13d1fea528",
+       "6dc95bc4e59f3d58"
+      ],
+      [
+       "bf63eb854c07946e",
+       "2a97260d4b71f3a1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·mot",
+       "·for"
+      ],
+      [
+       "·sporre",
+       "·ide"
+      ],
+      [
+       "·annet",
+       "·dyr"
+      ],
+      [
+       "·snu",
+       "·tydelig"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fdee243996bd7004",
+       "5c10690df874be22"
+      ],
+      [
+       "9043c27448beb674",
+       "c48b0535adf153a9"
+      ],
+      [
+       "62b377cbe17387b3",
+       "c357da26fe1a18e3"
+      ],
+      [
+       "a06e2ed877ed26c3",
+       "bdbe36c09b0aefe6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·for",
+       "·mot"
+      ],
+      [
+       "·ide",
+       "·sporre"
+      ],
+      [
+       "·dyr",
+       "·annet"
+      ],
+      [
+       "·tydelig",
+       "·snu"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-776",
+    "level": 2,
+    "taskA": "presentasjon:kan",
+    "taskB": "presentasjon:lart",
+    "points": [
+     {
+      "id": "innhold",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "oppbygging",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "no3-nor-mottaker",
+   "slug": "brev-bokanmeldelse-og-meldinger-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skriv et brev eller en invitasjon",
+     "type": "G3-779",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Til rektor eller til en venn? Samme sak, ulik mottaker",
+     "type": "G3-704",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Boktips: skriv en bokanmeldelse",
+     "type": "G3-780",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Meldinger uten ansikt: hvordan blir de forstått?",
+     "type": "G3-816",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "8c6081928b5d2f0d",
+       "6c5f2547a6304820"
+      ],
+      [
+       "c7154d7915433c69",
+       "c6084e1a0f3dbc48"
+      ],
+      [
+       "1cd7c35949f4541c",
+       "2d7eeb47824fc799",
+       "d2fa2ee58ebe8196"
+      ],
+      [
+       "46d9c32efb05f2e0",
+       "8091eb7d4b8b5274"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·tid",
+       "·annet"
+      ],
+      [
+       "·venn",
+       "·rektor"
+      ],
+      [
+       "·k-hvem-den-passer",
+       "·k-handlingen",
+       "·k-min-mening"
+      ],
+      [
+       "·sporre",
+       "·svare"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "3a3b38cc7f9d61a8",
+       "c7106afa8e9c9fd1"
+      ],
+      [
+       "359ac2f99631669e",
+       "0a82d4382fa2c587"
+      ],
+      [
+       "b2c1de0c4f9ac6fd",
+       "5ce3379c9048a94c",
+       "5c55aba2034fb074"
+      ],
+      [
+       "ae8d7750a10ad515",
+       "960b1e6890389284"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·annet",
+       "·tid"
+      ],
+      [
+       "·rektor",
+       "·venn"
+      ],
+      [
+       "·k-min-mening",
+       "·k-handlingen",
+       "·k-hvem-den-passer"
+      ],
+      [
+       "·svare",
+       "·sporre"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-694",
+    "level": 2,
+    "taskA": "mening:lekse",
+    "taskB": "mening:husdyr",
+    "points": [
+     {
+      "id": "mening",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "grunner",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "leser",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "rettskriving",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "no3-nor-uttrykk",
+   "slug": "tegneserie-teater-og-sang-3-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tegneserier: ord og bilde sammen",
+     "type": "G3-758",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kjerringa med staven: en sangtekst er også et dikt",
+     "type": "G3-158",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lag en plakat med ord og bilde",
+     "type": "G3-783",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Vi leser og spiller et lite skuespill",
+     "type": "G3-689",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "adeed0b9d2afc46a",
+       "d335ee0d33e43afc",
+       "3bfdf131d4db3878"
+      ],
+      [
+       "eb9eb34a448000e9",
+       "740480383ce99185"
+      ],
+      [
+       "83ea3968b12835eb",
+       "26cdc99178f7354d"
+      ],
+      [
+       "eb7303ab10b30075",
+       "a515305bb83938e9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-lydord",
+       "·k-snakkeboble",
+       "·k-tankeboble"
+      ],
+      [
+       "·gammelt",
+       "·rim"
+      ],
+      [
+       "·kort",
+       "·overskrift"
+      ],
+      [
+       "·hva",
+       "·hvordan"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "149cc2bd7b826b00",
+       "d263fb92cd38e7dd",
+       "e74cac76d8104a60"
+      ],
+      [
+       "8d6e5f2244c120e5",
+       "8241cd0629508e84"
+      ],
+      [
+       "a8393c7ad097960c",
+       "308dac4e8b3af51b"
+      ],
+      [
+       "ba9ed8e9d39991cd",
+       "287466d24a50b3d7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·k-snakkeboble",
+       "·k-lydord",
+       "·k-tankeboble"
+      ],
+      [
+       "·rim",
+       "·gammelt"
+      ],
+      [
+       "·overskrift",
+       "·kort"
+      ],
+      [
+       "·hvordan",
+       "·hva"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-687",
+    "level": 2,
+    "taskA": "hoyt:eget",
+    "taskB": "hoyt:dikt",
+    "points": [
+     {
+      "id": "valg",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "flyt",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "stemme",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
    }
   },
   {

@@ -7,8 +7,8 @@
    "title": "Lyttelek i samlingsstunden",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Språkleker i barnehagen: Lyttelek | Undervisningsopplegg",
-   "metaDescription": "Språkleker for skolestartere: {L} økter over {W} uker der barna lytter etter lyder, hilser, lager samtaleregler og finner bokstavene i navnet sitt.",
+   "metaTitle": "Språkleker i barnehagen: Lyttelek | Opplegg",
+   "metaDescription": "Språkleker for førskolegruppa: {L} økter over {W} uker der barna lytter etter lyder, hilser, lager samtaleregler og klapper navnet sitt.",
    "weeks": 3,
    "points": [
     {
@@ -17,7 +17,8 @@
       "K-903"
      ],
      "title": "Hva er det som lager lyd?",
-     "line": "RP.9.1.4 RP.9.1.8"
+     "line": "RP.9.1.4 RP.9.1.8",
+     "id": "hva-lager-lyd"
     },
     {
      "point": "K:greet-ask-and-tell",
@@ -25,7 +26,8 @@
       "K-922"
      ],
      "title": "Hei, jeg heter …: hilse, spørre og fortelle",
-     "line": "RP.9.1.2 RP.3.6.1"
+     "line": "RP.9.1.2 RP.3.6.1",
+     "id": "hei-jeg-heter"
     },
     {
      "point": "K:whole-body-listening",
@@ -33,7 +35,8 @@
       "K-924"
      ],
      "title": "Øyne, ører og kropp: slik lytter vi",
-     "line": "RP.9.1.8"
+     "line": "RP.9.1.8",
+     "id": "slik-lytter-vi"
     },
     {
      "point": "K:talk-rules",
@@ -41,7 +44,8 @@
       "K-735"
      ],
      "title": "Samtalereglene våre",
-     "line": "RP.3.6.1"
+     "line": "RP.3.6.1",
+     "id": "samtalereglene-vare"
     },
     {
      "point": "K:voice-that-fits",
@@ -49,7 +53,8 @@
       "K-930"
      ],
      "title": "Innestemme og utestemme",
-     "line": "RP.9.1.8"
+     "line": "RP.9.1.8",
+     "id": "innestemme-og-utestemme"
     },
     {
      "point": "K:listen-and-follow-directions",
@@ -57,15 +62,17 @@
       "K-933"
      ],
      "title": "Hør godt etter og fargelegg",
-     "line": "RP.3.6.1 RP.6.3.2"
+     "line": "RP.3.6.1 RP.6.3.2",
+     "id": "hor-godt-etter-og-fargelegg"
     },
     {
      "point": "K:write-my-name",
      "types": [
       "K-736"
      ],
-     "title": "Navnet mitt: bokstaver og prikker",
-     "line": "RP.9.1.7 RP.6.3.2"
+     "title": "Navnet mitt: bokstaver og klapp",
+     "line": "RP.9.1.7 RP.6.3.2",
+     "id": "navnet-mitt"
     }
    ]
   },
@@ -75,7 +82,7 @@
    "title": "Rim, regler og sanger",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Rim og regler i barnehagen | Undervisningsopplegg",
+   "metaTitle": "Rim og regler i barnehagen | Opplegg",
    "metaDescription": "Rim og regler for førskolegruppa: {L} økter over {W} uker der barna klapper takten, finner rimord med bilder, spiller rim-memory og hører en kjent regle på nynorsk.",
    "weeks": 3,
    "points": [
@@ -85,16 +92,17 @@
       "K-910"
      ],
      "title": "Regler: klapp takten og finn rimet",
-     "line": "RP.9.1.4 RP.9.1.6 RP.9.1.9"
+     "line": "RP.9.1.4 RP.9.1.6 RP.9.1.9",
+     "id": "klapp-takten-og-finn-rimet"
     },
     {
      "point": "K:rhyme",
      "types": [
-      "K-352",
       "K-232"
      ],
-     "title": "Rimer det?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "title": "Rimer det? Finn bildene som hører sammen",
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "bilder-som-rimer"
     },
     {
      "point": "K:rhyme",
@@ -111,13 +119,17 @@
       "K-914"
      ],
      "title": "Likt eller ulikt? Hør godt etter",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "likt-eller-ulikt"
     },
     {
      "point": "K:finish-the-rhyme",
-     "needs": "no-literacy-1",
      "title": "Gjør rimet ferdig",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "gjor-rimet-ferdig",
+     "types": [
+      "K-187"
+     ]
     },
     {
      "point": "K:rhyme",
@@ -130,9 +142,12 @@
     },
     {
      "point": "K:one-rhyme-two-ways",
-     "needs": "no-literacy-2",
      "title": "Ro, ro til fiskeskjær: samme regle på to måter",
-     "line": "RP.9.1.9 RP.9.1.6"
+     "line": "RP.9.1.9 RP.9.1.6",
+     "id": "ro-ro-pa-to-mater",
+     "types": [
+      "K-855"
+     ]
     }
    ]
   },
@@ -143,7 +158,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Finmotorikk i barnehagen: Blyanten på tur | Opplegg",
-   "metaDescription": "Finmotorikk for skolestartere: {L} økter over {W} uker med rette streker, sikksakk, bølger, sirkler og spiraler, så hånda er klar når bokstavene kommer.",
+   "metaDescription": "Finmotorikk for førskolegruppa: {L} økter over {W} uker med rette streker, sikksakk, bølger, sirkler og spiraler. Først med hele kroppen, så med blyant.",
    "weeks": 3,
    "points": [
     {
@@ -153,7 +168,8 @@
       "K-387"
      ],
      "title": "Hvor begynner jeg? Fra prikken og langs pila",
-     "line": "RP.9.1.7 RP.6.3.2"
+     "line": "RP.9.1.7 RP.6.3.2",
+     "id": "fra-prikken-og-langs-pila"
     },
     {
      "point": "K:pre-writing-strokes",
@@ -223,7 +239,7 @@
    "title": "Klappe, hoppe og dele: ord og stavelser",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Klappe stavelser: Språkleker | Undervisningsopplegg",
+   "metaTitle": "Klappe stavelser: Språkleker | Opplegg",
    "metaDescription": "Språkleker for førskolegruppa: {L} økter over {W} uker der barna klapper stavelser, finner det lengste ordet og setter sammen snø og mann til snømann.",
    "weeks": 2,
    "points": [
@@ -234,7 +250,8 @@
       "K-234"
      ],
      "title": "Klapp stavelsene",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "klapp-stavelsene"
     },
     {
      "point": "K:long-and-short-words",
@@ -242,7 +259,8 @@
       "K-904"
      ],
      "title": "Lange ord og korte ord",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "lange-ord-og-korte-ord"
     },
     {
      "point": "K:two-words-make-one",
@@ -250,7 +268,8 @@
       "K-915"
      ],
      "title": "To ord blir ett nytt ord",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "to-ord-blir-ett"
     },
     {
      "point": "K:syllable-blend-take-away-swap",
@@ -258,7 +277,8 @@
       "K-912"
      ],
      "title": "Stavelseslek: hva blir igjen?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "stavelseslek"
     },
     {
      "point": "K:how-many-words",
@@ -266,7 +286,8 @@
       "K-911"
      ],
      "title": "Hvor mange ord hører du?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "hvor-mange-ord"
     }
    ]
   },
@@ -286,7 +307,8 @@
       "K-743"
      ],
      "title": "Eventyr med tre: bukker og bjørner",
-     "line": "RP.9.1.5 RP.9.1.8"
+     "line": "RP.9.1.5 RP.9.1.8",
+     "id": "eventyr-med-tre"
     },
     {
      "point": "K:predict-and-find-clues",
@@ -294,7 +316,8 @@
       "K-940"
      ],
      "title": "Hva skjer nå? Gjett og finn spor",
-     "line": "RP.9.1.6 RP.9.1.8"
+     "line": "RP.9.1.6 RP.9.1.8",
+     "id": "gjett-og-finn-spor"
     },
     {
      "point": "K:retell-beginning-middle-end",
@@ -302,7 +325,8 @@
       "K-941"
      ],
      "title": "Fortell eventyret igjen",
-     "line": "RP.9.1.6 RP.9.1.8"
+     "line": "RP.9.1.6 RP.9.1.8",
+     "id": "fortell-eventyret-igjen"
     },
     {
      "point": "K:characters-in-a-play",
@@ -310,7 +334,8 @@
       "K-944"
      ],
      "title": "Dukketeater: hvem sier hva?",
-     "line": "RP.9.1.5 RP.9.1.11"
+     "line": "RP.9.1.5 RP.9.1.11",
+     "id": "dukketeater"
     },
     {
      "point": "K:compare-two-stories",
@@ -318,7 +343,8 @@
       "K-943"
      ],
      "title": "To eventyr: hva er likt, og hva er ulikt?",
-     "line": "RP.9.1.5 RP.9.1.6"
+     "line": "RP.9.1.5 RP.9.1.6",
+     "id": "to-eventyr"
     },
     {
      "point": "K:fairy-tale-fable-rhyme",
@@ -326,7 +352,8 @@
       "K-939"
      ],
      "title": "Eventyr, fabel eller regle?",
-     "line": "RP.9.1.5 RP.9.1.9"
+     "line": "RP.9.1.5 RP.9.1.9",
+     "id": "eventyr-fabel-eller-regle"
     },
     {
      "point": "K:story-sequencing",
@@ -347,7 +374,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Høytlesing i barnehagen: Skolestartere | Opplegg",
-   "metaDescription": "Høytlesing for førskolegruppa: {L} økter over {W} uker om forsiden, personene, nye ord og problemet i boka, og om å velge en bok på biblioteket.",
+   "metaDescription": "Høytlesing for førskolegruppa: {L} økter over {W} uker om forsiden, personene, nye ord og problemet i boka, og om å velge ei bok på biblioteket.",
    "weeks": 3,
    "points": [
     {
@@ -356,7 +383,8 @@
       "K-741"
      ],
      "title": "Forsiden: tittel, forfatter og illustratør",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "forsiden"
     },
     {
      "point": "K:story-who-where",
@@ -364,7 +392,8 @@
       "K-742"
      ],
      "title": "Hvem er med, hvor er de, og hva skjer?",
-     "line": "RP.9.1.6 RP.9.1.8"
+     "line": "RP.9.1.6 RP.9.1.8",
+     "id": "hvem-hvor-hva"
     },
     {
      "point": "K:new-word-in-a-story",
@@ -372,7 +401,8 @@
       "K-926"
      ],
      "title": "Et nytt ord fra boka",
-     "line": "RP.9.1.3 RP.9.1.6"
+     "line": "RP.9.1.3 RP.9.1.6",
+     "id": "et-nytt-ord-fra-boka"
     },
     {
      "point": "K:problem-and-solution",
@@ -380,7 +410,8 @@
       "K-942"
      ],
      "title": "Hva er problemet, og hvordan løser de det?",
-     "line": "RP.9.1.6 RP.9.1.8"
+     "line": "RP.9.1.6 RP.9.1.8",
+     "id": "problemet-i-boka"
     },
     {
      "point": "K:story-reminds-me-of",
@@ -388,7 +419,8 @@
       "K-832"
      ],
      "title": "Boka minner meg om …",
-     "line": "RP.9.1.1 RP.9.1.6"
+     "line": "RP.9.1.1 RP.9.1.6",
+     "id": "boka-minner-meg-om"
     },
     {
      "point": "K:fact-book-or-story-book",
@@ -396,7 +428,8 @@
       "K-744"
      ],
      "title": "Fortelling eller faktabok?",
-     "line": "RP.9.1.7 RP.9.1.11"
+     "line": "RP.9.1.7 RP.9.1.11",
+     "id": "fortelling-eller-faktabok"
     },
     {
      "point": "K:opinion-favorite-why",
@@ -404,15 +437,17 @@
       "K-919"
      ],
      "title": "Yndlingsboka mi, fordi …",
-     "line": "RP.9.1.1"
+     "line": "RP.9.1.1",
+     "id": "yndlingsboka-mi"
     },
     {
      "point": "K:choose-a-book-and-read",
      "types": [
       "K-951"
      ],
-     "title": "Jeg velger en bok på biblioteket",
-     "line": "RP.9.1.6 RP.9.1.7"
+     "title": "Jeg velger ei bok på biblioteket",
+     "line": "RP.9.1.6 RP.9.1.7",
+     "id": "velge-bok-pa-biblioteket"
     }
    ]
   },
@@ -422,7 +457,7 @@
    "title": "Ord og begreper",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Begreper i barnehagen: Skolestartere | Undervisningsopplegg",
+   "metaTitle": "Begreper i barnehagen: Skolestartere | Opplegg",
    "metaDescription": "Ordforråd for skolestartere: {L} økter over {W} uker der barna sorterer, finner motsetninger, leker ord som krone og pære, og viser bevegelser med kroppen.",
    "weeks": 3,
    "points": [
@@ -433,7 +468,8 @@
       "K-235"
      ],
      "title": "Hva hører sammen? Vi sorterer",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "hva-horer-sammen"
     },
     {
      "point": "K:category-odd-one-out",
@@ -441,7 +477,8 @@
       "K-043"
      ],
      "title": "Hvilken hører ikke hjemme?",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "hvilken-horer-ikke-hjemme"
     },
     {
      "point": "K:opposites",
@@ -449,15 +486,17 @@
       "K-351"
      ],
      "title": "Motsetninger",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "motsetninger"
     },
     {
      "point": "K:place-words",
      "types": [
-      "G1-672"
+      "K-199"
      ],
      "title": "Foran, bak, mellom og ved siden av",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "foran-bak-mellom"
     },
     {
      "point": "K:two-meanings",
@@ -465,7 +504,8 @@
       "K-909"
      ],
      "title": "Ett ord, to bilder",
-     "line": "RP.9.1.3 RP.9.1.10"
+     "line": "RP.9.1.3 RP.9.1.10",
+     "id": "ett-ord-to-bilder"
     },
     {
      "point": "K:real-life-word-connections",
@@ -473,7 +513,8 @@
       "K-936"
      ],
      "title": "Stille ting og bråkete ting",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "stille-og-braket"
     },
     {
      "point": "K:act-out-verbs",
@@ -481,7 +522,8 @@
       "K-935"
      ],
      "title": "Smyge, hoppe, vralte: vis det med kroppen",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "smyge-hoppe-vralte"
     },
     {
      "point": "K:say-it-right",
@@ -489,58 +531,8 @@
       "K-875"
      ],
      "title": "Én bil, mange biler: slik sier vi det",
-     "line": "RP.9.1.8"
-    }
-   ]
-  },
-  {
-   "id": "nok-nor-sprak",
-   "slug": "mange-sprak-og-dialekter-i-barnehagen",
-   "title": "Mange språk og mange måter å snakke på",
-   "grade": "K",
-   "subject": "literacy",
-   "metaTitle": "Språkmangfold i barnehagen | Undervisningsopplegg",
-   "metaDescription": "Språkmangfold for førskolegruppa: {L} økter over {W} uker rundt morsmålsdagen 21. februar, med hjemmespråk, dialekter, gode spørsmål og ord som varmer.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "K:bilingual-cards",
-     "types": [
-      "K-906"
-     ],
-     "title": "Én ting, mange språk",
-     "line": "RP.9.1.9 RP.9.1.3"
-    },
-    {
-     "point": "K:bilingual-cards",
-     "id": "tospraklige-bildekort",
-     "types": [
-      "K-350"
-     ],
-     "title": "Tospråklige bildekort",
-     "line": "RP.9.1.3 RP.9.1.9"
-    },
-    {
-     "point": "K:ways-of-speaking",
-     "needs": "no-literacy-3",
-     "title": "Jeg, eg eller æ? Vi snakker på mange måter",
-     "line": "RP.9.1.9"
-    },
-    {
-     "point": "K:words-affect-others",
-     "types": [
-      "K-081"
-     ],
-     "title": "Ord som varmer, og ord som sårer",
-     "line": "RP.9.1.2 RP.1.1.2"
-    },
-    {
-     "point": "K:keep-a-conversation-going",
-     "types": [
-      "K-929"
-     ],
-     "title": "Spør videre: hvilket spørsmål passer?",
-     "line": "RP.9.1.2 RP.3.6.1"
+     "line": "RP.9.1.8",
+     "id": "en-bil-mange-biler"
     }
    ]
   },
@@ -550,7 +542,7 @@
    "title": "Fortelle, forklare og spørre",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Muntlig språk i barnehagen: Fortelle | Undervisningsopplegg",
+   "metaTitle": "Muntlig språk i barnehagen: Fortelle | Opplegg",
    "metaDescription": "Muntlig språk for skolestartere: {L} økter over {W} uker der barna forteller med fortellerhånda, lager gåter, forklarer steg for steg og ber om hjelp.",
    "weeks": 3,
    "points": [
@@ -560,7 +552,8 @@
       "K-737"
      ],
      "title": "Fortellerhånda",
-     "line": "RP.9.1.1 RP.9.1.8"
+     "line": "RP.9.1.1 RP.9.1.8",
+     "id": "fortellerhanda"
     },
     {
      "point": "K:describe-and-say-more",
@@ -568,7 +561,8 @@
       "K-928"
      ],
      "title": "Gåter: hvem er jeg?",
-     "line": "RP.9.1.3"
+     "line": "RP.9.1.3",
+     "id": "gater-hvem-er-jeg"
     },
     {
      "point": "K:make-the-sentence-longer",
@@ -576,7 +570,8 @@
       "K-937"
      ],
      "title": "Si mer: gjør setningen lengre",
-     "line": "RP.9.1.8"
+     "line": "RP.9.1.8",
+     "id": "si-mer"
     },
     {
      "point": "K:follow-steps-in-order",
@@ -584,7 +579,8 @@
       "K-934"
      ],
      "title": "Lytt og gjør: tre ting etter hverandre",
-     "line": "RP.9.1.8 RP.6.3.2"
+     "line": "RP.9.1.8 RP.6.3.2",
+     "id": "tre-ting-etter-hverandre"
     },
     {
      "point": "K:speak-clearly",
@@ -592,7 +588,8 @@
       "K-931"
      ],
      "title": "Jeg er glad fordi …",
-     "line": "RP.9.1.1"
+     "line": "RP.9.1.1",
+     "id": "jeg-er-glad-fordi"
     },
     {
      "point": "K:ask-for-help",
@@ -600,7 +597,8 @@
       "K-932"
      ],
      "title": "Hvem kan hjelpe meg? Si hva jeg trenger",
-     "line": "RP.3.6.1 RP.9.1.2"
+     "line": "RP.3.6.1 RP.9.1.2",
+     "id": "hvem-kan-hjelpe-meg"
     },
     {
      "point": "K:small-moment-draw-write",
@@ -608,7 +606,65 @@
       "K-920"
      ],
      "title": "Noe jeg har opplevd: tegn og fortell",
-     "line": "RP.9.1.1 RP.9.1.7"
+     "line": "RP.9.1.1 RP.9.1.7",
+     "id": "noe-jeg-har-opplevd"
+    }
+   ]
+  },
+  {
+   "id": "nok-nor-sprak",
+   "slug": "mange-sprak-og-dialekter-i-barnehagen",
+   "title": "Mange språk og mange måter å snakke på",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Språkmangfold i barnehagen | Opplegg",
+   "metaDescription": "Språkmangfold for førskolegruppa: {L} økter over {W} uker rundt morsmålsdagen 21. februar, med hjemmespråk, dialekter, gode spørsmål og ord som varmer.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "title": "Én ting, mange språk",
+     "line": "RP.9.1.9 RP.9.1.3",
+     "id": "en-ting-mange-sprak"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "tospraklige-bildekort",
+     "types": [
+      "K-350"
+     ],
+     "title": "Bildekort på to språk",
+     "line": "RP.9.1.3 RP.9.1.9"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "title": "Jeg, eg eller æ? Vi snakker på mange måter",
+     "line": "RP.9.1.9",
+     "id": "jeg-eg-eller-ae",
+     "types": [
+      "K-856"
+     ]
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "title": "Ord som varmer, og ord som sårer",
+     "line": "RP.9.1.2 RP.1.1.2",
+     "id": "ord-som-varmer"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Spør videre: hvilket spørsmål passer?",
+     "line": "RP.9.1.2 RP.3.6.1",
+     "id": "spor-videre"
     }
    ]
   },
@@ -628,7 +684,8 @@
       "K-535"
      ],
      "title": "Begynner ordene med samme lyd?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "samme-forste-lyd"
     },
     {
      "point": "K:beginning-sounds",
@@ -645,7 +702,8 @@
       "K-908"
      ],
      "title": "Robotspråk: hvilket ord er det?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "robotsprak"
     },
     {
      "point": "K:push-the-sounds",
@@ -653,7 +711,8 @@
       "K-916"
      ],
      "title": "En kloss for hver lyd",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "en-kloss-for-hver-lyd"
     },
     {
      "point": "K:segment-phonemes",
@@ -661,7 +720,8 @@
       "K-329"
      ],
      "title": "Hvor mange lyder hører du?",
-     "line": "RP.9.1.4"
+     "line": "RP.9.1.4",
+     "id": "hvor-mange-lyder"
     },
     {
      "point": "K:sound-position",
@@ -669,7 +729,8 @@
       "K-326"
      ],
      "title": "Først, i midten eller sist?",
-     "line": "RP.9.1.4 RP.9.1.10"
+     "line": "RP.9.1.4 RP.9.1.10",
+     "id": "forst-i-midten-eller-sist"
     }
    ]
   },
@@ -679,8 +740,8 @@
    "title": "Bokstaver og tegn rundt oss",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Bokstaver i barnehagen: Skolestartere | Undervisningsopplegg",
-   "metaDescription": "Bokstaver for skolestartere: {L} økter over {W} uker der barna leser skilt og symboler, leter etter bokstaver, teller ord i setninger og sporer navnet på ting.",
+   "metaTitle": "Bokstaver i barnehagen: Skolestartere | Opplegg",
+   "metaDescription": "Bokstaver for førskolegruppa: {L} økter over {W} uker der barna kjenner igjen skilt og symboler, leter etter bokstaver og peker på ordene i en setning.",
    "weeks": 3,
    "points": [
     {
@@ -689,7 +750,8 @@
       "K-905"
      ],
      "title": "Skilt og symboler rundt oss",
-     "line": "RP.9.1.7 RP.9.1.10"
+     "line": "RP.9.1.7 RP.9.1.10",
+     "id": "skilt-og-symboler"
     },
     {
      "point": "K:left-to-right",
@@ -697,16 +759,18 @@
       "K-917"
      ],
      "title": "Hvor begynner vi å lese?",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "hvor-begynner-vi"
     },
     {
      "point": "K:letter-identification",
      "types": [
-      "K-229",
-      "K-327"
+      "K-327",
+      "K-229"
      ],
      "title": "Bokstavjakt",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "bokstavjakt"
     },
     {
      "point": "K:letter-case",
@@ -714,7 +778,8 @@
       "K-222"
      ],
      "title": "Store og små bokstaver",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "store-og-sma-bokstaver"
     },
     {
      "point": "K:letter-formation",
@@ -722,8 +787,9 @@
       "K-238",
       "K-258"
      ],
-     "title": "Spor de store bokstavene",
-     "line": "RP.9.1.7 RP.6.3.2"
+     "title": "Store bokstaver for den som vil",
+     "line": "RP.9.1.7 RP.6.3.2",
+     "id": "spor-bokstavene-for-den-som-vil"
     },
     {
      "point": "K:spoken-written-words",
@@ -731,7 +797,8 @@
       "K-738"
      ],
      "title": "Ett ord, én rute",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "ett-ord-en-rute"
     },
     {
      "point": "K:word-picture-match",
@@ -740,7 +807,8 @@
       "K-347"
      ],
      "title": "Bildekort med ord",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "bildekort-med-ord"
     }
    ]
   },
@@ -751,7 +819,7 @@
    "grade": "K",
    "subject": "literacy",
    "metaTitle": "Lekeskriving i barnehagen: Skolestartere | Opplegg",
-   "metaDescription": "Lekeskriving for skolestartere: {L} økter over {W} uker der barna skriver lapper og lister på sin måte, lager takkekort og leser et hemmelig budskap.",
+   "metaDescription": "Lekeskriving for førskolegruppa: {L} økter over {W} uker der barna skriver lapper og lister på sin måte, lager takkekort og løser en hemmelig beskjed.",
    "weeks": 2,
    "points": [
     {
@@ -760,7 +828,8 @@
       "K-879"
      ],
      "title": "Jeg skriver på min måte: en lapp og en liste",
-     "line": "RP.9.1.7"
+     "line": "RP.9.1.7",
+     "id": "jeg-skriver-pa-min-mate"
     },
     {
      "point": "K:label-first-sounds",
@@ -768,24 +837,27 @@
       "K-883"
      ],
      "title": "Merkelapper: skriv den første lyden",
-     "line": "RP.9.1.7 RP.9.1.4"
+     "line": "RP.9.1.7 RP.9.1.4",
+     "id": "merkelapper"
     },
     {
      "point": "1:secret-code",
      "types": [
-      "G1-539"
+      "K-857"
      ],
      "title": "Hemmelig beskjed: bilder blir bokstaver",
-     "line": "RP.9.1.7 RP.9.1.10"
+     "line": "RP.9.1.7 RP.9.1.10",
+     "id": "hemmelig-beskjed"
     },
     {
      "point": "K:word-sentence-tracing",
      "types": [
-      "K-289",
-      "K-310"
+      "K-310",
+      "K-289"
      ],
-     "title": "Mine første ord",
-     "line": "RP.9.1.7 RP.6.3.2"
+     "title": "Mine første ord, for den som vil",
+     "line": "RP.9.1.7 RP.6.3.2",
+     "id": "mine-forste-ord"
     },
     {
      "point": "K:ways-to-send-a-message",
@@ -793,7 +865,8 @@
       "K-739"
      ],
      "title": "Hvordan sender vi en beskjed?",
-     "line": "RP.9.1.8"
+     "line": "RP.9.1.8",
+     "id": "hvordan-sender-vi-en-beskjed"
     },
     {
      "point": "K:class-thank-you-note",
@@ -801,7 +874,8 @@
       "K-880"
      ],
      "title": "Takkekort til noen som har hjulpet oss",
-     "line": "RP.9.1.7 RP.9.1.1"
+     "line": "RP.9.1.7 RP.9.1.1",
+     "id": "takkekort"
     }
    ]
   },
@@ -821,7 +895,8 @@
       "K-945"
      ],
      "title": "Hva lærer vi av faktaboka?",
-     "line": "RP.9.1.6 RP.9.1.8"
+     "line": "RP.9.1.6 RP.9.1.8",
+     "id": "hva-laerer-vi-av-faktaboka"
     },
     {
      "point": "K:pictures-and-text",
@@ -829,7 +904,8 @@
       "K-946"
      ],
      "title": "Bilder som forklarer",
-     "line": "RP.9.1.8"
+     "line": "RP.9.1.8",
+     "id": "bilder-som-forklarer"
     },
     {
      "point": "K:numbered-steps-how-to",
@@ -837,7 +913,8 @@
       "K-947"
      ],
      "title": "Steg for steg: en bildeoppskrift",
-     "line": "RP.9.1.11"
+     "line": "RP.9.1.11",
+     "id": "en-bildeoppskrift"
     },
     {
      "point": "K:posters-persuade",
@@ -845,7 +922,8 @@
       "K-949"
      ],
      "title": "Hva vil plakaten at vi skal gjøre?",
-     "line": "RP.9.1.11"
+     "line": "RP.9.1.11",
+     "id": "hva-vil-plakaten"
     },
     {
      "point": "K:books-screens-sounds",
@@ -853,7 +931,8 @@
       "K-948"
      ],
      "title": "Bok, film eller lydbok?",
-     "line": "RP.9.1.11"
+     "line": "RP.9.1.11",
+     "id": "bok-film-eller-lydbok"
     },
     {
      "point": "K:what-to-share-online",
@@ -861,7 +940,8 @@
       "K-740"
      ],
      "title": "Hva kan vi vise fram? Spør først!",
-     "line": "RP.8.2.1"
+     "line": "RP.8.2.1",
+     "id": "spor-forst"
     }
    ]
   },
@@ -881,7 +961,8 @@
       "K-083"
      ],
      "title": "Bildesamtale: hva forteller bildet?",
-     "line": "RP.9.1.11 RP.9.1.1"
+     "line": "RP.9.1.11 RP.9.1.1",
+     "id": "bildesamtale"
     },
     {
      "point": "K:sound-story",
@@ -889,7 +970,8 @@
       "K-084"
      ],
      "title": "Vi spiller en lydfortelling",
-     "line": "RP.9.1.11 RP.9.1.6"
+     "line": "RP.9.1.11 RP.9.1.6",
+     "id": "lydfortelling"
     },
     {
      "point": "K:pictures-and-words",
@@ -897,7 +979,8 @@
       "G1-696"
      ],
      "title": "Bildebokkino: bilde, tekst og lyd",
-     "line": "RP.9.1.11 RP.9.1.8"
+     "line": "RP.9.1.11 RP.9.1.8",
+     "id": "bildebokkino"
     },
     {
      "point": "K:film-storyboard",
@@ -905,7 +988,8 @@
       "K-085"
      ],
      "title": "Vår egen film, bilde for bilde",
-     "line": "RP.9.1.11 RP.8.2.1"
+     "line": "RP.9.1.11 RP.8.2.1",
+     "id": "var-egen-film"
     },
     {
      "point": "K:teach-a-game",
@@ -913,7 +997,8 @@
       "K-086"
      ],
      "title": "Lær bort en lek",
-     "line": "RP.9.1.2 RP.9.1.8"
+     "line": "RP.9.1.2 RP.9.1.8",
+     "id": "laer-bort-en-lek"
     }
    ]
   },
@@ -923,7 +1008,7 @@
    "title": "Boka om meg",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Boka om meg: Siste år i barnehagen | Undervisningsopplegg",
+   "metaTitle": "Boka om meg: Siste år i barnehagen | Opplegg",
    "metaDescription": "Avslutning for skolestartere: {L} økter over {W} uker der barna lager boka om seg selv, viser hva de kan, forteller mens en voksen skriver, og feirer sammen.",
    "weeks": 2,
    "points": [
@@ -934,7 +1019,8 @@
       "K-342"
      ],
      "title": "Alt om meg",
-     "line": "RP.9.1.1 RP.1.1.1"
+     "line": "RP.9.1.1 RP.1.1.1",
+     "id": "alt-om-meg"
     },
     {
      "point": "K:all-about-me-personal",
@@ -951,7 +1037,8 @@
       "K-907"
      ],
      "title": "Jeg forteller, du skriver",
-     "line": "RP.9.1.1 RP.9.1.7"
+     "line": "RP.9.1.1 RP.9.1.7",
+     "id": "jeg-forteller-du-skriver"
     },
     {
      "point": "K:share-and-celebrate",
@@ -959,7 +1046,8 @@
       "K-881"
      ],
      "title": "Vi viser fram boka vår",
-     "line": "RP.9.1.1 RP.6.3.3"
+     "line": "RP.9.1.1 RP.6.3.3",
+     "id": "vi-viser-fram-boka"
     }
    ]
   }
@@ -973,8 +1061,8 @@
    "nok-nor-eventyr",
    "nok-nor-boker",
    "nok-nor-ord",
-   "nok-nor-sprak",
    "nok-nor-fortelle",
+   "nok-nor-sprak",
    "nok-nor-lyder",
    "nok-nor-tegn",
    "nok-nor-skrive",

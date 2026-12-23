@@ -92,14 +92,14 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | math 38, literacy 31, thinking 4 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 73 of 203 units, 480 of 1327 lessons; short (lessons, band subject): K literacy 0/96, 1-3 literacy 205/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 51 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 73 of 73 | ✅ |
-| Checks of the year | math 12, literacy 6 | ✅ |
+| Units (live, by subject) | literacy 61, math 38, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 103 of 203 units, 680 of 1327 lessons; short (lessons, band subject): K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 4/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 78 of 210 objectives taught or ruled out in 7 frameworks; no units: lk20-naturfag, lk20-samfunnsfag, lk20-mat-og-helse, lk20-krle | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 103 of 103 | ✅ |
+| Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | math 157, literacy 82 | ✅ |
-| Checklist / curriculum pages | 3 live; owed by the taught subjects: none | ✅ |
+| Sub plans (Vertretung etc.) | math 157, literacy 164 | ✅ |
+| Checklist / curriculum pages | 4 live; owed by the taught subjects: none | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

@@ -1,7 +1,7 @@
 {
  "hubCrumb": "Kompetansemål",
  "hubMetaTitle": "Kompetansemål i norsk og matematikk i LK20, med økter",
- "hubMetaDescription": "Kompetansemålene i norsk og matematikk i LK20 og fagområdet antall, rom og form i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
+ "hubMetaDescription": "Kompetansemålene i norsk og matematikk i LK20 og to fagområder i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
  "hubEyebrow": "LK20 og rammeplanen",
  "hubTitle": "Kompetansemål og rammeplan med øktene våre",
  "hubLead": "Hver side hører til én læreplan i LK20 eller ett fagområde i Rammeplan for barnehagen. Målene står samlet, med øktene og arbeidsarkene våre under, ordnet etter emne. Du ser hvor mange av målene vi har økter til, og hvor mange som mangler.",
@@ -55,6 +55,8 @@
  "allPages": "Alle oversikter",
  "unitsLink": "Alle emnene",
  "pilotBanner": "Forhåndsvisning av formatet. Ingen andre sider lenker hit, og søkemotorer blir bedt om å ikke ta med siden.",
- "lead_lk20-norsk": "Kompetansemålene i norsk etter 2. trinn, med øktene og arbeidsarkene våre til 1. og 2. trinn: bokstaver og lyder, lesing, skriving, rettskriving, samtale og høytlesing. Målene gjelder ved utgangen av 2. trinn, og arbeidet med dem går over to år.",
- "howText_lk20-norsk": "Målene er samlet etter 2. trinn. Under står øktene våre til 1. og 2. trinn, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Ordlyden i målene er ikke gjengitt her."
+ "lead_lk20-norsk": "Kompetansemålene i norsk etter 2. og 4. trinn, med øktene og arbeidsarkene våre til 1., 2. og 3. trinn: bokstaver og lyder, lesing, skriving, rettskriving, grammatikk, faktatekster, nynorsk og muntlig. Målene gjelder ved utgangen av 2. og 4. trinn, og arbeidet med dem går over to år.",
+ "howText_lk20-norsk": "Målene er samlet etter 2. og etter 4. trinn. Under står øktene våre til 1., 2. og 3. trinn, ordnet etter emne. Øktene til 3. trinn begynner på målene etter 4. trinn; elevene arbeider videre med dem på 4. trinn. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Ordlyden i målene er ikke gjengitt her.",
+ "lead_rammeplan-kommunikasjon-sprak-tekst": "Punktene i fagområdet «Kommunikasjon, språk og tekst» fra Rammeplan for barnehagen, med øktene og arkene våre til de eldste barna. Rammeplanen sier hva barnehagen skal bidra til. Den setter ikke mål for hva det enkelte barnet skal kunne.",
+ "howText_rammeplan-kommunikasjon-sprak-tekst": "Under fagområdet står øktene våre, ordnet etter emne. Tallet viser hvor mange av punktene i fagområdet vi har minst én økt til. Ordlyden i punktene er ikke gjengitt her. Øktene er bare en liten del av språkarbeidet i barnehagen: Samtalene ved matbordet, i garderoben og i leken gir barna minst like mye."
 }

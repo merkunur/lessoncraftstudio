@@ -22,10 +22,10 @@
    "metaDescription": "Kompetansemålene i matematikk etter 2. og 3. trinn i LK20: hvor mange av målene øktene våre dekker, og alle økter og arbeidsark ordnet etter emne.",
    "counts": {
     "objectives": 27,
-    "taught": 23,
+    "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 154,
+    "lessons": 155,
     "parts": 2,
     "partsTaught": 2
    },
@@ -40,9 +40,20 @@
        "state": "taught",
        "counts": {
         "objectives": 15,
-        "taught": 13
+        "taught": 14
        },
        "units": [
+        {
+         "unit": "lekeskriving-i-barnehagen",
+         "unitTitle": "Vi lekeskriver",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Hemmelig beskjed: bilder blir bokstaver"
+          }
+         ]
+        },
         {
          "unit": "geometriske-figurer-skolestart",
          "unitTitle": "Geometriske figurer rundt oss",
@@ -979,20 +990,20 @@
    "publisher": "Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet)",
    "year": "2026",
    "officialDocument": "https://www.udir.no/lk20/nor01-08",
-   "grade": "1-2",
-   "gradeLabel": "1. og 2. trinn",
+   "grade": "1-2,3-4",
+   "gradeLabel": "1.–3. trinn",
    "subject": "ela",
-   "title": "Kompetansemål i norsk etter 2. trinn, med økter til 1. og 2. trinn",
-   "metaTitle": "Kompetansemål norsk 1.–2. trinn (LK20), med økter",
-   "metaDescription": "Alle kompetansemålene i norsk etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: lesing, skriving, rettskriving og muntlig.",
+   "title": "Kompetansemål i norsk etter 2. og 4. trinn, med økter til 1.–3. trinn",
+   "metaTitle": "Kompetansemål norsk etter 2. og 4. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i norsk etter 2. og 4. trinn i LK20, med øktene og arbeidsarkene våre til 1.–3. trinn: lesing, skriving, rettskriving, nynorsk og muntlig.",
    "counts": {
-    "objectives": 14,
-    "taught": 14,
+    "objectives": 30,
+    "taught": 30,
     "near": 0,
     "open": 0,
-    "lessons": 153,
-    "parts": 1,
-    "partsTaught": 1
+    "lessons": 232,
+    "parts": 2,
+    "partsTaught": 2
    },
    "groups": [
     {
@@ -1590,10 +1601,6 @@
            "title": "Vi besøker biblioteket"
           },
           {
-           "n": 4,
-           "title": "Forfatter og illustratør: hvem har laget boka?"
-          },
-          {
            "n": 5,
            "title": "Leseloggen min: hva jeg leser"
           }
@@ -1820,6 +1827,40 @@
          ]
         },
         {
+         "unit": "sammenhengende-skrift-3-trinn",
+         "unitTitle": "Sammenhengende skrift",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bokstaver som henger sammen"
+          },
+          {
+           "n": 2,
+           "title": "Store bokstaver og hele ord"
+          },
+          {
+           "n": 3,
+           "title": "Les sammenhengende skrift"
+          }
+         ]
+        },
+        {
+         "unit": "ordkunnskap-og-uttrykk-3-trinn",
+         "unitTitle": "Ordene våre: røtter, forstavelser og uttrykk",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Finn rotordet"
+          },
+          {
+           "n": 2,
+           "title": "Forstavelser endrer betydningen"
+          }
+         ]
+        },
+        {
          "unit": "ledetrader-og-grunner-2-trinn",
          "unitTitle": "Ledetråder og grunner",
          "unitGrade": "2",
@@ -1827,6 +1868,856 @@
           {
            "n": 1,
            "title": "Finn ti feil og skriv hva som er annerledes"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kompetansemål etter 4. trinn",
+       "key": "part-nor-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 16,
+        "taught": 16
+       },
+       "units": [
+        {
+         "unit": "lese-fortellinger-og-velge-boker-3-trinn",
+         "unitTitle": "Lese fortellinger og velge bøker",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Velg bok: hva passer for deg?"
+          },
+          {
+           "n": 2,
+           "title": "Finn boka på biblioteket"
+          },
+          {
+           "n": 3,
+           "title": "Les høyt med flyt og innlevelse"
+          },
+          {
+           "n": 4,
+           "title": "Svaret i teksten eller mellom linjene"
+          },
+          {
+           "n": 5,
+           "title": "Hva føler hovedpersonen?"
+          },
+          {
+           "n": 6,
+           "title": "Hva vil fortellingen si oss?"
+          },
+          {
+           "n": 7,
+           "title": "Boksamtale: det jeg likte, og det jeg lurer på"
+          },
+          {
+           "n": 8,
+           "title": "Kapittelbok og leselogg"
+          }
+         ]
+        },
+        {
+         "unit": "sammenhengende-skrift-3-trinn",
+         "unitTitle": "Sammenhengende skrift",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "En håndskrift andre kan lese"
+          }
+         ]
+        },
+        {
+         "unit": "lesestrategier-3-trinn-lese-for-a-laere",
+         "unitTitle": "Lesestrategier for å lære",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Før jeg leser: Hva vet jeg fra før?"
+          },
+          {
+           "n": 2,
+           "title": "Mens jeg leser: finn nøkkelordene"
+          },
+          {
+           "n": 3,
+           "title": "Hva handler avsnittet om?"
+          },
+          {
+           "n": 4,
+           "title": "Tankekart: samle, sortere og huske"
+          },
+          {
+           "n": 5,
+           "title": "Ukjente ord: let etter ledetråder"
+          },
+          {
+           "n": 6,
+           "title": "Hvorfor? Årsak og virkning i en faktatekst"
+          },
+          {
+           "n": 7,
+           "title": "Fakta eller mening?"
+          }
+         ]
+        },
+        {
+         "unit": "boying-av-substantiv-og-adjektiv-3-trinn",
+         "unitTitle": "Bøye substantiv og adjektiv",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Substantivets fire former: en bil, bilen, biler, bilene"
+          },
+          {
+           "n": 3,
+           "title": "Hender, brødre og bøker: substantiv i flertall"
+          },
+          {
+           "n": 4,
+           "title": "Rød bil, rødt hus, røde biler"
+          },
+          {
+           "n": 5,
+           "title": "Gradbøying: sammenlign med adjektiv"
+          },
+          {
+           "n": 7,
+           "title": "Jakt på ordklasser i en tekst"
+          }
+         ]
+        },
+        {
+         "unit": "verb-og-pronomen-3-trinn",
+         "unitTitle": "Verb, tid og pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum"
+          },
+          {
+           "n": 3,
+           "title": "Verbtabellen: å lese, leser, leste, har lest"
+          },
+          {
+           "n": 4,
+           "title": "Skal og vil: det som ikke har hendt ennå"
+          }
+         ]
+        },
+        {
+         "unit": "skrive-spennende-fortelling-3-trinn",
+         "unitTitle": "Skrive en spennende fortelling",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En begynnelse som vekker nysgjerrighet"
+          },
+          {
+           "n": 2,
+           "title": "Beskriv stedet med sansene"
+          },
+          {
+           "n": 3,
+           "title": "Først, plutselig, til slutt: tidsord i en fortelling"
+          },
+          {
+           "n": 4,
+           "title": "Fra plan til fortelling"
+          },
+          {
+           "n": 6,
+           "title": "En slutt som løser problemet"
+          },
+          {
+           "n": 7,
+           "title": "Gjør teksten bedre: legg til, stryk og bytt"
+          },
+          {
+           "n": 8,
+           "title": "To stjerner og et ønske: gi respons på en tekst"
+          }
+         ]
+        },
+        {
+         "unit": "komma-og-skilletegn-3-trinn",
+         "unitTitle": "Komma og andre skilletegn",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Punktum, spørsmålstegn og utropstegn i egne tekster"
+          },
+          {
+           "n": 2,
+           "title": "Komma når vi ramser opp"
+          },
+          {
+           "n": 3,
+           "title": "Komma foran men"
+          },
+          {
+           "n": 4,
+           "title": "Replikker: når personene snakker"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-sagn-og-dikt-3-trinn",
+         "unitTitle": "Eventyr, sagn og dikt",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kjennetegn på folkeeventyr"
+          },
+          {
+           "n": 2,
+           "title": "Eventyr, fabel eller sagn?"
+          },
+          {
+           "n": 3,
+           "title": "Eventyr fra flere land"
+          },
+          {
+           "n": 4,
+           "title": "Skriv et eget eventyr"
+          },
+          {
+           "n": 5,
+           "title": "Norrøne myter: Tor, Odin og Loke"
+          },
+          {
+           "n": 6,
+           "title": "Dikt: rim, rytme og bilder"
+          },
+          {
+           "n": 7,
+           "title": "Skriv et eget dikt"
+          }
+         ]
+        },
+        {
+         "unit": "bokmal-nynorsk-og-dialekter-3-trinn",
+         "unitTitle": "Språk i Norge: bokmål, nynorsk, dialekter og naboer",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jeg og eg, hva og kva: bokmål og nynorsk"
+          },
+          {
+           "n": 2,
+           "title": "Samme setning på bokmål og nynorsk"
+          },
+          {
+           "n": 3,
+           "title": "Les ein tekst på nynorsk"
+          },
+          {
+           "n": 4,
+           "title": "Dialekter i Norge og hos oss"
+          },
+          {
+           "n": 5,
+           "title": "Ett ord på mange språk"
+          },
+          {
+           "n": 6,
+           "title": "Norsk, svensk og dansk: forstår vi hverandre?"
+          }
+         ]
+        },
+        {
+         "unit": "ordkunnskap-og-uttrykk-3-trinn",
+         "unitTitle": "Ordene våre: røtter, forstavelser og uttrykk",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tungekrøll, gåter og bokstavrim"
+          }
+         ]
+        },
+        {
+         "unit": "lese-og-skrive-faktatekst-3-trinn",
+         "unitTitle": "Lese og skrive faktatekster",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Les og forstå en faktatekst"
+          },
+          {
+           "n": 2,
+           "title": "Innholdsfortegnelse og register i ei faktabok"
+          },
+          {
+           "n": 4,
+           "title": "Hvem har skrevet teksten, og hvorfor?"
+          },
+          {
+           "n": 5,
+           "title": "Stikkord: noter det viktigste"
+          },
+          {
+           "n": 6,
+           "title": "Tabeller og diagrammer i faktatekster"
+          },
+          {
+           "n": 7,
+           "title": "Intervju: gode spørsmål"
+          },
+          {
+           "n": 8,
+           "title": "Skriv en faktatekst med egne ord"
+          }
+         ]
+        },
+        {
+         "unit": "presentasjon-og-samtale-3-trinn",
+         "unitTitle": "Samtale, argumentere og presentere",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mening og begrunnelse"
+          },
+          {
+           "n": 2,
+           "title": "Samtale i gruppe: spør, kommenter og bygg videre"
+          },
+          {
+           "n": 3,
+           "title": "Lytt aktivt og gjenfortell"
+          },
+          {
+           "n": 5,
+           "title": "Veibeskrivelse: gi og følg"
+          },
+          {
+           "n": 6,
+           "title": "Forbered en presentasjon med stikkord og bilde"
+          },
+          {
+           "n": 7,
+           "title": "Hold presentasjonen: stemme, blikk og kropp"
+          }
+         ]
+        },
+        {
+         "unit": "brev-bokanmeldelse-og-meldinger-3-trinn",
+         "unitTitle": "Skrive til noen: brev, anmeldelse og meldinger",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skriv et brev eller en invitasjon"
+          },
+          {
+           "n": 2,
+           "title": "Til rektor eller til en venn? Samme sak, ulik mottaker"
+          },
+          {
+           "n": 3,
+           "title": "Boktips: skriv en bokanmeldelse"
+          },
+          {
+           "n": 4,
+           "title": "Jeg mener at …: skriv og argumenter"
+          },
+          {
+           "n": 5,
+           "title": "Skriv og rediger på datamaskin"
+          },
+          {
+           "n": 6,
+           "title": "Tenk på mottakeren når du skriver på nettet"
+          },
+          {
+           "n": 7,
+           "title": "Meldinger uten ansikt: hvordan blir de forstått?"
+          }
+         ]
+        },
+        {
+         "unit": "tegneserie-teater-og-sang-3-trinn",
+         "unitTitle": "Tegneserie, teater og sang",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tegneserier: ord og bilde sammen"
+          },
+          {
+           "n": 2,
+           "title": "Kjerringa med staven: en sangtekst er også et dikt"
+          },
+          {
+           "n": 3,
+           "title": "Lag en plakat med ord og bilde"
+          },
+          {
+           "n": 4,
+           "title": "Frosne bilder: vis scenen med kroppen"
+          },
+          {
+           "n": 5,
+           "title": "Vi leser og spiller et lite skuespill"
+          },
+          {
+           "n": 6,
+           "title": "Les favorittstykket ditt høyt"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rammeplan-kommunikasjon-sprak-tekst",
+   "slug": "rammeplan-kommunikasjon-sprak-og-tekst",
+   "status": "live",
+   "mode": "parts",
+   "registry": "no",
+   "framework": "rammeplan-barnehagen",
+   "frameworkShort": "Rammeplan for barnehagen",
+   "frameworkTitle": "Rammeplan for barnehagen. Forskrift om rammeplan for barnehagens innhold og oppgaver",
+   "publisher": "Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet)",
+   "year": "2017",
+   "officialDocument": "https://www.udir.no/contentassets/7c4387bb50314f33b828789ed767329e/rammeplan-for-barnehagen---bokmal-pdf.pdf",
+   "grade": "P",
+   "gradeLabel": "barnehagens siste år",
+   "subject": "literacy",
+   "title": "Kommunikasjon, språk og tekst i rammeplanen, med øktene våre til de eldste barna i barnehagen",
+   "metaTitle": "Kommunikasjon, språk og tekst i rammeplanen: økter",
+   "metaDescription": "Fagområdet kommunikasjon, språk og tekst i Rammeplan for barnehagen, punkt for punkt, med øktene våre: rim, lyder, samtale, bøker og lekeskrift.",
+   "counts": {
+    "objectives": 7,
+    "taught": 7,
+    "near": 0,
+    "open": 0,
+    "lessons": 72,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Fagområdet",
+     "items": [
+      {
+       "code": "",
+       "title": "Kommunikasjon, språk og tekst",
+       "key": "part-rp-9-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "lyttelek-i-samlingsstunden-skolestart",
+         "unitTitle": "Lyttelek i samlingsstunden",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hei, jeg heter …: hilse, spørre og fortelle"
+          },
+          {
+           "n": 7,
+           "title": "Navnet mitt: bokstaver og klapp"
+          }
+         ]
+        },
+        {
+         "unit": "rim-regler-og-sanger-i-barnehagen",
+         "unitTitle": "Rim, regler og sanger",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Regler: klapp takten og finn rimet"
+          },
+          {
+           "n": 2,
+           "title": "Rimer det? Finn bildene som hører sammen"
+          },
+          {
+           "n": 3,
+           "title": "Rim-memory"
+          },
+          {
+           "n": 4,
+           "title": "Likt eller ulikt? Hør godt etter"
+          },
+          {
+           "n": 5,
+           "title": "Gjør rimet ferdig"
+          },
+          {
+           "n": 6,
+           "title": "Hvilket ord rimer ikke?"
+          },
+          {
+           "n": 7,
+           "title": "Ro, ro til fiskeskjær: samme regle på to måter"
+          }
+         ]
+        },
+        {
+         "unit": "finmotorikk-streker-buer-og-lokker",
+         "unitTitle": "Blyanten på tur: streker, buer og løkker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor begynner jeg? Fra prikken og langs pila"
+          },
+          {
+           "n": 2,
+           "title": "Rette streker: ned, bort og på skrå"
+          },
+          {
+           "n": 3,
+           "title": "Sikksakk over fjellet"
+          },
+          {
+           "n": 4,
+           "title": "Bølger på vannet"
+          },
+          {
+           "n": 5,
+           "title": "Rundt og rundt: sirkler og andre former"
+          },
+          {
+           "n": 6,
+           "title": "Løkker og spiraler"
+          },
+          {
+           "n": 7,
+           "title": "Gjør bildene ferdige"
+          }
+         ]
+        },
+        {
+         "unit": "klappe-stavelser-og-dele-ord",
+         "unitTitle": "Klappe, hoppe og dele: ord og stavelser",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Klapp stavelsene"
+          },
+          {
+           "n": 2,
+           "title": "Lange ord og korte ord"
+          },
+          {
+           "n": 3,
+           "title": "To ord blir ett nytt ord"
+          },
+          {
+           "n": 4,
+           "title": "Stavelseslek: hva blir igjen?"
+          },
+          {
+           "n": 5,
+           "title": "Hvor mange ord hører du?"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-i-barnehagen-bukkene-bruse",
+         "unitTitle": "Eventyr for førskolegruppa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hva skjer nå? Gjett og finn spor"
+          },
+          {
+           "n": 3,
+           "title": "Fortell eventyret igjen: Pannekaka"
+          },
+          {
+           "n": 4,
+           "title": "Dukketeater: hvem sier hva?"
+          },
+          {
+           "n": 5,
+           "title": "To eventyr: hva er likt, og hva er ulikt?"
+          },
+          {
+           "n": 6,
+           "title": "Eventyr, fabel eller regle?"
+          }
+         ]
+        },
+        {
+         "unit": "hoytlesing-i-barnehagen",
+         "unitTitle": "Høytlesing og gode bøker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hvem er med, hvor er de, og hva skjer?"
+          },
+          {
+           "n": 3,
+           "title": "Et nytt ord fra boka"
+          },
+          {
+           "n": 4,
+           "title": "Hva er problemet, og hvordan løser de det?"
+          },
+          {
+           "n": 5,
+           "title": "Boka minner meg om …"
+          },
+          {
+           "n": 7,
+           "title": "Yndlingsboka mi, fordi …"
+          }
+         ]
+        },
+        {
+         "unit": "ord-og-begreper-skolestartere",
+         "unitTitle": "Ord og begreper",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hva hører sammen? Vi sorterer"
+          },
+          {
+           "n": 2,
+           "title": "Hvilken hører ikke hjemme?"
+          },
+          {
+           "n": 3,
+           "title": "Motsetninger"
+          },
+          {
+           "n": 4,
+           "title": "Foran, bak, mellom og ved siden av"
+          },
+          {
+           "n": 5,
+           "title": "Ett ord, to bilder"
+          },
+          {
+           "n": 6,
+           "title": "Stille ting og bråkete ting"
+          },
+          {
+           "n": 7,
+           "title": "Smyge, hoppe, vralte: vis det med kroppen"
+          }
+         ]
+        },
+        {
+         "unit": "fortelle-og-forklare-i-forskolegruppa",
+         "unitTitle": "Fortelle, forklare og spørre",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Fortellerhånda"
+          },
+          {
+           "n": 2,
+           "title": "Gåter: hvem er jeg?"
+          },
+          {
+           "n": 5,
+           "title": "Jeg er glad fordi …"
+          },
+          {
+           "n": 7,
+           "title": "Noe jeg har opplevd: tegn og fortell"
+          }
+         ]
+        },
+        {
+         "unit": "mange-sprak-og-dialekter-i-barnehagen",
+         "unitTitle": "Mange språk og mange måter å snakke på",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Én ting, mange språk"
+          },
+          {
+           "n": 2,
+           "title": "Bildekort på to språk"
+          },
+          {
+           "n": 4,
+           "title": "Ord som varmer, og ord som sårer"
+          },
+          {
+           "n": 5,
+           "title": "Spør videre: hvilket spørsmål passer?"
+          }
+         ]
+        },
+        {
+         "unit": "lydene-i-ordet-skolestart",
+         "unitTitle": "Lydene i ordet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Begynner ordene med samme lyd?"
+          },
+          {
+           "n": 2,
+           "title": "Sorter bildene etter første lyd"
+          },
+          {
+           "n": 3,
+           "title": "Robotspråk: hvilket ord er det?"
+          },
+          {
+           "n": 4,
+           "title": "En kloss for hver lyd"
+          },
+          {
+           "n": 5,
+           "title": "Hvor mange lyder hører du?"
+          },
+          {
+           "n": 6,
+           "title": "Først, i midten eller sist?"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-og-skilt-rundt-oss-barnehage",
+         "unitTitle": "Bokstaver og tegn rundt oss",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skilt og symboler rundt oss"
+          },
+          {
+           "n": 2,
+           "title": "Hvor begynner vi å lese?"
+          },
+          {
+           "n": 3,
+           "title": "Bokstavjakt"
+          },
+          {
+           "n": 4,
+           "title": "Store og små bokstaver"
+          },
+          {
+           "n": 5,
+           "title": "Store bokstaver for den som vil"
+          },
+          {
+           "n": 6,
+           "title": "Ett ord, én rute"
+          },
+          {
+           "n": 7,
+           "title": "Bildekort med ord"
+          }
+         ]
+        },
+        {
+         "unit": "lekeskriving-i-barnehagen",
+         "unitTitle": "Vi lekeskriver",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jeg skriver på min måte: en lapp og en liste"
+          },
+          {
+           "n": 2,
+           "title": "Merkelapper: skriv den første lyden"
+          },
+          {
+           "n": 3,
+           "title": "Hemmelig beskjed: bilder blir bokstaver"
+          },
+          {
+           "n": 4,
+           "title": "Mine første ord, for den som vil"
+          },
+          {
+           "n": 6,
+           "title": "Takkekort til noen som har hjulpet oss"
+          }
+         ]
+        },
+        {
+         "unit": "faktaboker-og-plakater-i-barnehagen",
+         "unitTitle": "Faktabøker, plakater og medier",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hva lærer vi av faktaboka?"
+          }
+         ]
+        },
+        {
+         "unit": "fortelle-med-bilde-lyd-og-lek",
+         "unitTitle": "Fortelle med bilde, lyd og lek",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Bildesamtale: hva forteller bildet?"
+          },
+          {
+           "n": 3,
+           "title": "Bildebokkino: bilde, tekst og lyd"
+          },
+          {
+           "n": 5,
+           "title": "Lær bort en lek"
+          }
+         ]
+        },
+        {
+         "unit": "boka-om-meg-siste-aret-i-barnehagen",
+         "unitTitle": "Boka om meg",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Alt om meg"
+          },
+          {
+           "n": 2,
+           "title": "Jeg kan!"
+          },
+          {
+           "n": 3,
+           "title": "Jeg forteller, du skriver"
+          },
+          {
+           "n": 4,
+           "title": "Vi viser fram boka vår"
           }
          ]
         }
@@ -1859,7 +2750,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 79,
+    "lessons": 80,
     "parts": 1,
     "partsTaught": 1
    },
@@ -1877,6 +2768,17 @@
         "taught": 7
        },
        "units": [
+        {
+         "unit": "ord-og-begreper-skolestartere",
+         "unitTitle": "Ord og begreper",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Foran, bak, mellom og ved siden av"
+          }
+         ]
+        },
         {
          "unit": "storrelse-og-plassering-skolestart",
          "unitTitle": "Størrelse og plassering",

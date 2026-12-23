@@ -4088,7 +4088,7 @@
     },
     {
      "id": "RP.9.1.7",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -4229,13 +4229,17 @@
   "K:make-a-list": {
    "rows": [
     {
+     "id": "KM14152",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.7",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:spoken-written-words": {
    "rows": [
@@ -4315,13 +4319,17 @@
   "K:finish-the-rhyme": {
    "rows": [
     {
+     "id": "KM14145",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.4",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -4381,13 +4389,17 @@
   "K:make-the-sounds": {
    "rows": [
     {
+     "id": "KM14145",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.4",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:how-many-words": {
    "rows": [
@@ -4792,6 +4804,11 @@
   "K:decorate-a-word": {
    "rows": [
     {
+     "id": "KM14152",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.10",
      "rel": "teaches",
      "grade": "P"
@@ -4802,8 +4819,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -4892,6 +4908,11 @@
   "K:feel-with-a-character": {
    "rows": [
     {
+     "id": "KM14139",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.6",
      "rel": "teaches",
      "grade": "P"
@@ -4902,8 +4923,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:story-who-where": {
    "rows": [
@@ -5039,13 +5059,17 @@
   "K:real-or-made-up": {
    "rows": [
     {
+     "id": "KM14163",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
      "id": "RP.9.1.5",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:tale-characters": {
    "rows": [
@@ -5133,7 +5157,7 @@
     },
     {
      "id": "RP.9.1.7",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     },
     {
@@ -5183,7 +5207,7 @@
     },
     {
      "id": "RP.3.6.1",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P"
     }
    ],
@@ -5192,13 +5216,17 @@
   "K:listen-to-an-explanation": {
    "rows": [
     {
+     "id": "KM13239",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.3",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:talk-rules": {
    "rows": [
@@ -5228,6 +5256,11 @@
   "K:opinions-i-hear": {
    "rows": [
     {
+     "id": "KM14142",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.1",
      "rel": "teaches",
      "grade": "P"
@@ -5238,19 +5271,22 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:look-back-on-a-talk": {
    "rows": [
+    {
+     "id": "KM14142",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
     {
      "id": "RP.9.7.10",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:voice-that-fits": {
    "rows": [
@@ -5295,13 +5331,17 @@
   "K:why-we-talk": {
    "rows": [
     {
+     "id": "KM14149",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.2",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:greet-ask-and-tell": {
    "rows": [
@@ -5411,13 +5451,17 @@
   "K:stay-on-topic": {
    "rows": [
     {
+     "id": "KM14143",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.1",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:say-what-i-did": {
    "rows": [
@@ -5501,13 +5545,17 @@
   "K:use-new-words-in-talk": {
    "rows": [
     {
+     "id": "KM14148",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.3",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:speak-clearly": {
    "rows": [
@@ -5532,13 +5580,17 @@
   "K:watch-your-listeners": {
    "rows": [
     {
+     "id": "KM14149",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.2",
      "rel": "teaches",
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -6259,6 +6311,11 @@
   "K:my-own-message": {
    "rows": [
     {
+     "id": "KM14152",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
      "id": "RP.9.1.7",
      "rel": "teaches",
      "grade": "P"
@@ -6269,8 +6326,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "by": "authored"
   },
   "K:what-to-share-online": {
    "rows": [
@@ -6832,7 +6888,7 @@
     },
     {
      "id": "KM14148",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -7897,7 +7953,7 @@
     },
     {
      "id": "KM14148",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-2"
     }
    ],
@@ -8881,7 +8937,7 @@
    "rows": [
     {
      "id": "KM14143",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-2"
     },
     {
@@ -10240,11 +10296,33 @@
    "by": "authored"
   },
   "3:sin-or-hans": {
-   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14162",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:de-or-dem": {
-   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14156",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:homophones": {
@@ -10803,7 +10881,7 @@
     },
     {
      "id": "KM14166",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],

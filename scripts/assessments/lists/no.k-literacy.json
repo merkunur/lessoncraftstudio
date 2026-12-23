@@ -1,0 +1,303 @@
+{
+ "$comment": "Rulings for the observations of the last year in barnehage, language (batch no-units-k, 2026-12-22); laid over lists/no.json by build-checks.js.",
+ "drop": {
+  "nok-nor-lyttelek": {
+   "K:greet-ask-and-tell#hei-jeg-heter": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:whole-body-listening#slik-lytter-vi": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:talk-rules#samtalereglene-vare": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:listen-and-follow-directions#hor-godt-etter-og-fargelegg": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:write-my-name#navnet-mitt": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nor-rim": {
+   "K:rhyme-and-beat-in-poems#klapp-takten-og-finn-rimet": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:rhyme#rim-memory": "[no-units-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:finish-the-rhyme#gjor-rimet-ferdig": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:rhyme#hvilket-ord-rimer-ikke": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:one-rhyme-two-ways#ro-ro-pa-to-mater": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nor-blyant": {
+   "K:pre-writing-strokes#fra-prikken-og-langs-pila": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:pre-writing-strokes#sikksakk-over-fjellet": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#bolger-pa-vannet": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#lokker-og-spiraler": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#gjor-bildene-ferdige": "[no-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nor-stavelser": {
+   "K:syllable-blend-take-away-swap#stavelseslek": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:how-many-words#hvor-mange-ord": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "nok-nor-eventyr": {
+   "K:story-sequencing#eventyr-med-tre": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:retell-beginning-middle-end#fortell-eventyret-igjen": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:compare-two-stories#to-eventyr": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:fairy-tale-fable-rhyme#eventyr-fabel-eller-regle": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:story-sequencing#forst-sa-og-til-slutt": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "nok-nor-boker": {
+   "K:book-parts#forsiden": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:story-who-where#hvem-hvor-hva": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:story-reminds-me-of#boka-minner-meg-om": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:fact-book-or-story-book#fortelling-eller-faktabok": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:opinion-favorite-why#yndlingsboka-mi": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:choose-a-book-and-read#velge-bok-pa-biblioteket": "[no-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nor-ord": {
+   "K:category-odd-one-out#hvilken-horer-ikke-hjemme": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:opposites#motsetninger": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:real-life-word-connections#stille-og-braket": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:act-out-verbs#smyge-hoppe-vralte": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "nok-nor-fortelle": {
+   "K:tell-an-experience#fortellerhanda": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:make-the-sentence-longer#si-mer": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:follow-steps-in-order#tre-ting-etter-hverandre": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:speak-clearly#jeg-er-glad-fordi": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:small-moment-draw-write#noe-jeg-har-opplevd": "[no-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nor-sprak": {
+   "K:bilingual-cards#tospraklige-bildekort": "[no-units-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:words-affect-others#ord-som-varmer": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:keep-a-conversation-going#spor-videre": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nor-lyder": {
+   "K:beginning-sounds#sorter-bildene-etter-forste-lyd": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:push-the-sounds#en-kloss-for-hver-lyd": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:segment-phonemes#hvor-mange-lyder": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "nok-nor-tegn": {
+   "K:left-to-right#hvor-begynner-vi": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:letter-case#store-og-sma-bokstaver": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:letter-formation#spor-bokstavene-for-den-som-vil": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:spoken-written-words#ett-ord-en-rute": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:word-picture-match#bildekort-med-ord": "[no-units-k] A sheet with cards to cut out or to play with: it does not give two forms."
+  },
+  "nok-nor-skrive": {
+   "K:write-for-a-reason#jeg-skriver-pa-min-mate": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:label-first-sounds#merkelapper": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:word-sentence-tracing#mine-forste-ord": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:class-thank-you-note#takkekort": "[no-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nor-fakta": {
+   "K:pictures-and-text#bilder-som-forklarer": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:numbered-steps-how-to#en-bildeoppskrift": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:posters-persuade#hva-vil-plakaten": "[no-units-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:what-to-share-online#spor-forst": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch."
+  },
+  "nok-nor-skape": {
+   "K:picture-talk#bildesamtale": "[no-units-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the unit text says what to watch.",
+   "K:pictures-and-words#bildebokkino": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:film-storyboard#var-egen-film": "[no-units-k] Every answer of the child is right here: there is no key."
+  },
+  "nok-nor-boka": {
+   "K:all-about-me-personal#alt-om-meg": "[no-units-k] Every answer of the child is right here: there is no key.",
+   "K:all-about-me-personal#jeg-kan": "[no-units-k] Every answer of the child is right here: there is no key."
+  }
+ },
+ "instruction": {
+  "K-903": "Hør på lyden. Sett ring rundt bildet.",
+  "K-930": "Hør hva som skjer. Sett ring rundt stemmen som passer.",
+  "K-232": "Hør etter ordet som rimer. Sett ring rundt bildet.",
+  "K-914": "Hør på ordene. Er de like eller ulike? Sett ring.",
+  "K-422": "Se på strekene. Sett ring rundt den riktige.",
+  "K-421": "Se på strekene og formene. Sett ring rundt den riktige.",
+  "K-234": "Klapp ordet. Sett ring rundt like mange prikker.",
+  "K-904": "Klapp ordene. Sett ring rundt bildet.",
+  "K-915": "Sett sammen de to ordene. Sett ring rundt bildet.",
+  "K-940": "Hør på fortellingen. Sett ring rundt bildet.",
+  "K-944": "Hvem i eventyret sier det? Sett ring rundt bildet.",
+  "K-926": "Hør på det nye ordet. Sett ring rundt bildet.",
+  "K-942": "Hør hva som er problemet. Sett ring rundt bildet.",
+  "K-235": "Hør på ordene. Hva hører også med? Sett ring rundt bildet.",
+  "K-909": "Hør på hele setningen. Sett ring rundt bildet.",
+  "K-199": "Hør hvor katten er. Sett ring rundt bildet.",
+  "K-875": "Hør etter: én eller mange? Sett ring rundt bildet.",
+  "K-928": "Hør på alle hintene i gåta. Sett ring rundt bildet.",
+  "K-932": "Hør hva som har skjedd. Sett ring rundt bildet.",
+  "K-906": "Hør på ordet på andre språk. Sett ring rundt bildet.",
+  "K-856": "Hør etter det lille ordet. Sett ring rundt den som snakker.",
+  "K-535": "Hør på den første lyden. Sett ring rundt bildet.",
+  "K-908": "Hør på roboten. Sett ring rundt bildet.",
+  "K-326": "Hør hvor lyden er. Sett ring: først eller sist?",
+  "K-905": "Hør, og finn skiltet. Sett ring.",
+  "K-229": "Se på bokstaven i ruta. Finn den igjen, og sett ring.",
+  "K-857": "Se i nøkkelen. Sett ring rundt bokstaven.",
+  "K-739": "Hvordan kommer beskjeden fram? Sett ring rundt bildet.",
+  "K-945": "Hør på teksten. Sett ring rundt bildet.",
+  "K-948": "Bok, film eller lydbok? Sett ring.",
+  "K-084": "Hør på lydene i fortellingen. Sett ring rundt bildet.",
+  "K-086": "Hør på forklaringen. Sett ring rundt bildet.",
+  "K-907": "Hør nøye. Sett ring rundt tommelen som passer.",
+  "K-881": "Hør hva barnet forteller om siden sin. Sett ring rundt bildet."
+ },
+ "take": {
+  "K-903": 3,
+  "K-930": 3,
+  "K-232": 3,
+  "K-914": 3,
+  "K-422": 3,
+  "K-421": 3,
+  "K-234": 3,
+  "K-904": 3,
+  "K-915": 2,
+  "K-940": 3,
+  "K-944": 3,
+  "K-926": 3,
+  "K-942": 3,
+  "K-235": 3,
+  "K-909": 2,
+  "K-199": 2,
+  "K-875": 2,
+  "K-928": 3,
+  "K-932": 3,
+  "K-906": 3,
+  "K-856": 3,
+  "K-535": 3,
+  "K-908": 2,
+  "K-326": 2,
+  "K-905": 3,
+  "K-229": 3,
+  "K-857": 2,
+  "K-739": 3,
+  "K-945": 2,
+  "K-948": 3,
+  "K-084": 3,
+  "K-086": 3,
+  "K-907": 4,
+  "K-881": 3
+ },
+ "takeYear": {
+  "K-232": 2,
+  "K-940": 2,
+  "K-926": 2,
+  "K-235": 2,
+  "K-928": 2,
+  "K-739": 2
+ },
+ "dropType": {
+  "K-042": "The thirty things of the sorting page are for one child and a table; the card asks for one word that belongs (K-235).",
+  "K-233": "The child would write the number of claps; in barnehage it circles dots (K-234)."
+ },
+ "kindAttr": {
+  "K-930": "part",
+  "K-914": "part",
+  "K-234": "part",
+  "K-904": "part",
+  "K-875": "part",
+  "K-856": "part",
+  "K-326": "part",
+  "K-948": "part",
+  "K-084": "part",
+  "K-907": "part"
+ },
+ "mixKinds": [
+  "K-930",
+  "K-914",
+  "K-234",
+  "K-904",
+  "K-875",
+  "K-856",
+  "K-326",
+  "K-948",
+  "K-084",
+  "K-907"
+ ],
+ "shapesOk": [
+  "K-903",
+  "K-930",
+  "K-232",
+  "K-914",
+  "K-422",
+  "K-421",
+  "K-234",
+  "K-904",
+  "K-915",
+  "K-940",
+  "K-944",
+  "K-926",
+  "K-942",
+  "K-235",
+  "K-909",
+  "K-199",
+  "K-875",
+  "K-928",
+  "K-932",
+  "K-906",
+  "K-856",
+  "K-535",
+  "K-908",
+  "K-326",
+  "K-905",
+  "K-229",
+  "K-857",
+  "K-739",
+  "K-945",
+  "K-948",
+  "K-084",
+  "K-086",
+  "K-907",
+  "K-881"
+ ],
+ "otherKinds": "^(nok-nor-|year-k-literacy-)",
+ "kindOrder": {
+  "nok-nor-stavelser|K-234": {
+   "A": [
+    "choose 1 ·to",
+    "choose 1 ·ett",
+    "choose 1 ·tre"
+   ],
+   "B": [
+    "choose 1 ·tre",
+    "choose 1 ·ett",
+    "choose 1 ·to"
+   ]
+  },
+  "nok-nor-sprak|K-856": {
+   "A": [
+    "choose 1 ·Jonas",
+    "choose 1 ·Nora",
+    "choose 1 ·Sara"
+   ],
+   "B": [
+    "choose 1 ·Sara",
+    "choose 1 ·Nora",
+    "choose 1 ·Jonas"
+   ]
+  },
+  "nok-nor-fakta|K-948": {
+   "A": [
+    "choose 1 ·film",
+    "choose 1 ·bok",
+    "choose 1 ·lydbok"
+   ],
+   "B": [
+    "choose 1 ·lydbok",
+    "choose 1 ·film",
+    "choose 1 ·bok"
+   ]
+  },
+  "year-k-literacy-end|K-948": {
+   "A": [
+    "choose 1 ·bok",
+    "choose 1 ·lydbok",
+    "choose 1 ·film"
+   ],
+   "B": [
+    "choose 1 ·film",
+    "choose 1 ·lydbok",
+    "choose 1 ·bok"
+   ]
+  },
+  "year-k-literacy-middle|K-234": {
+   "A": [
+    "choose 1 ·ett",
+    "choose 1 ·tre",
+    "choose 1 ·to"
+   ],
+   "B": [
+    "choose 1 ·tre",
+    "choose 1 ·to",
+    "choose 1 ·ett"
+   ]
+  }
+ }
+}

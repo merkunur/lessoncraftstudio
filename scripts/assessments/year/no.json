@@ -423,6 +423,298 @@
    "firstWeeks": 12
   },
   {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartlegging-norsk-skolestart",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nok-nor-stavelser",
+     "lesson": "K:long-and-short-words#lange-ord-og-korte-ord",
+     "n": 2,
+     "title": "Lange ord og korte ord",
+     "type": "K-904",
+     "rank": null,
+     "placed": "Hearing which word is long: the child listens to the word and not to the thing.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-ord",
+     "lesson": "K:say-it-right#en-bil-mange-biler",
+     "n": 8,
+     "title": "Én bil, mange biler: slik sier vi det",
+     "type": "K-875",
+     "rank": null,
+     "placed": "One or many, heard in the word itself.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-fortelle",
+     "lesson": "K:describe-and-say-more#gater-hvem-er-jeg",
+     "n": 2,
+     "title": "Gåter: hvem er jeg?",
+     "type": "K-928",
+     "rank": null,
+     "placed": "Riddles come back at the end: the adult sees what is new since the beginning of the year.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-lyder",
+     "lesson": "K:onset-rime-blend#robotsprak",
+     "n": 3,
+     "title": "Robotspråk: hvilket ord er det?",
+     "type": "K-908",
+     "rank": null,
+     "placed": "The game with sounds that the group has played in spring; 1. trinn begins with it again.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-tegn",
+     "lesson": "K:print-around-us#skilt-og-symboler",
+     "n": 1,
+     "title": "Skilt og symboler rundt oss",
+     "type": "K-905",
+     "rank": null,
+     "placed": "Knowing what a sign tells you; no child has to know a number of letters.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-skrive",
+     "lesson": "K:ways-to-send-a-message#hvordan-sender-vi-en-beskjed",
+     "n": 5,
+     "title": "Hvordan sender vi en beskjed?",
+     "type": "K-739",
+     "rank": null,
+     "placed": "What we use writing for: the step before writing itself.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-fakta",
+     "lesson": "K:fact-text-key-details#hva-laerer-vi-av-faktaboka",
+     "n": 1,
+     "title": "Hva lærer vi av faktaboka?",
+     "type": "K-945",
+     "rank": null,
+     "placed": "Listening to a fact, and knowing where one can look, listen or read.",
+     "level": 3,
+     "alts": [
+      {
+       "lesson": "K:books-screens-sounds#bok-film-eller-lydbok",
+       "n": 5,
+       "title": "Bok, film eller lydbok?",
+       "type": "K-948"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "nok-nor-lyttelek",
+     "lesson": "K:listening-to-noises#hva-lager-lyd",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "nok-nor-blyant",
+     "lesson": "K:pre-writing-strokes#rette-streker-ned-bort-og-pa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:rhyme#bilder-som-rimer",
+     "reason": "Rhyme is looked at in the beginning and in the middle; in spring the sounds of a word are what is new."
+    },
+    {
+     "unit": "nok-nor-eventyr",
+     "lesson": "K:predict-and-find-clues#gjett-og-finn-spor",
+     "reason": "How a child looks at a book is seen in the reading corner, not on a sheet."
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lesson": "K:new-word-in-a-story#et-nytt-ord-fra-boka",
+     "reason": "How a child looks at a book is seen in the reading corner, not on a sheet."
+    },
+    {
+     "unit": "nok-nor-skape",
+     "lesson": "K:teach-a-game#laer-bort-en-lek",
+     "reason": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "nok-nor-boka",
+     "lesson": "K:share-and-celebrate#vi-viser-fram-boka",
+     "reason": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "nok-nor-sprak",
+     "lesson": "K:bilingual-cards#en-ting-mange-sprak",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartlegging-norsk-skolestart",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:rhyme#bilder-som-rimer",
+     "n": 2,
+     "title": "Rimer det? Finn bildene som hører sammen",
+     "type": "K-232",
+     "rank": null,
+     "placed": "Rhyme comes back: the adult sees what is new since the beginning of the year.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:same-or-different-words#likt-eller-ulikt",
+     "n": 4,
+     "title": "Likt eller ulikt? Hør godt etter",
+     "type": "K-914",
+     "rank": null,
+     "ruled": "The same or not the same: the child listens to the end of two words.",
+     "level": 2
+    },
+    {
+     "unit": "nok-nor-stavelser",
+     "lesson": "K:count-syllables#klapp-stavelsene",
+     "n": 1,
+     "title": "Klapp stavelsene",
+     "type": "K-234",
+     "rank": null,
+     "placed": "Clapping a word is the core of the unit.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-eventyr",
+     "lesson": "K:predict-and-find-clues#gjett-og-finn-spor",
+     "n": 2,
+     "title": "Hva skjer nå? Gjett og finn spor",
+     "type": "K-940",
+     "rank": null,
+     "placed": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lesson": "K:new-word-in-a-story#et-nytt-ord-fra-boka",
+     "n": 3,
+     "title": "Et nytt ord fra boka",
+     "type": "K-926",
+     "rank": null,
+     "placed": "A new word that is explained: heard when somebody reads aloud.",
+     "level": 3
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lesson": "K:problem-and-solution#problemet-i-boka",
+     "n": 4,
+     "title": "Hva er problemet, og hvordan løser de det?",
+     "type": "K-942",
+     "rank": null,
+     "ruled": "What goes wrong in a story: heard when somebody reads aloud.",
+     "level": 3
+    }
+   ],
+   "taughtBy": {
+    "half": 117.5,
+    "of": 235,
+    "units": [
+     {
+      "unit": "nok-nor-lyttelek",
+      "lastDay": 17
+     },
+     {
+      "unit": "nok-nor-rim",
+      "lastDay": 34
+     },
+     {
+      "unit": "nok-nor-blyant",
+      "lastDay": 51
+     },
+     {
+      "unit": "nok-nor-stavelser",
+      "lastDay": 64
+     },
+     {
+      "unit": "nok-nor-eventyr",
+      "lastDay": 81
+     },
+     {
+      "unit": "nok-nor-boker",
+      "lastDay": 100
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "nok-nor-lyttelek",
+     "lesson": "K:listening-to-noises#hva-lager-lyd",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "nok-nor-blyant",
+     "lesson": "K:pre-writing-strokes#rette-streker-ned-bort-og-pa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartlegging-norsk-skolestart",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "nok-nor-lyttelek",
+     "lesson": "K:listening-to-noises#hva-lager-lyd",
+     "n": 1,
+     "title": "Hva er det som lager lyd?",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:rhyme#bilder-som-rimer",
+     "n": 2,
+     "title": "Rimer det? Finn bildene som hører sammen",
+     "type": "K-232",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "nok-nor-ord",
+     "lesson": "K:category-sort#hva-horer-sammen",
+     "n": 1,
+     "title": "Hva hører sammen? Vi sorterer",
+     "type": "K-235",
+     "rank": null,
+     "ruled": "What belongs together: a child of five knows this from play at home.",
+     "level": 1
+    },
+    {
+     "unit": "nok-nor-fortelle",
+     "lesson": "K:describe-and-say-more#gater-hvem-er-jeg",
+     "n": 2,
+     "title": "Gåter: hvem er jeg?",
+     "type": "K-928",
+     "rank": null,
+     "ruled": "A riddle shows whether the child listens to the end; it comes back at the end of the year.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -3251,6 +3543,441 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     }
    ]
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartlegging-norsk-3-trinn",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "no3-nor-lesestrategier",
+     "lesson": "3:main-idea-key-details",
+     "n": 3,
+     "title": "Hva handler avsnittet om?",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "The main point of a paragraph is what 4. trinn builds on."
+    },
+    {
+     "unit": "no3-nor-substantiv",
+     "lesson": "3:parts-of-speech",
+     "n": 7,
+     "title": "Jakt på ordklasser i en tekst",
+     "type": "G3-743",
+     "rank": null,
+     "placed": "All word classes of the year in one part."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lesson": "3:past-tense-endings",
+     "n": 2,
+     "title": "Hoppet, leste, levde, bodde: fire endelser i preteritum",
+     "type": "G3-152",
+     "rank": null,
+     "placed": "The ending of the past: the verb spelling of the year."
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lesson": "3:dialogue-and-description",
+     "n": 4,
+     "title": "Replikker: når personene snakker",
+     "type": "G3-747",
+     "rank": null,
+     "placed": "The signs around what somebody says are new in 3. trinn."
+    },
+    {
+     "unit": "no3-nor-eventyr-dikt",
+     "lesson": "3:kinds-of-traditional-tales",
+     "n": 2,
+     "title": "Eventyr, fabel eller sagn?",
+     "type": "G3-979",
+     "rank": null,
+     "placed": "Tale, fable or legend: the texts of the unit side by side."
+    },
+    {
+     "unit": "no3-nor-rettskriving",
+     "lesson": "3:spell-common-words",
+     "n": 6,
+     "title": "Vanlige ord: skriv dem riktig",
+     "type": "G3-770",
+     "rank": null,
+     "placed": "The child writes the words itself."
+    },
+    {
+     "unit": "no3-nor-rettskriving",
+     "lesson": "3:compound-nouns-and-linking-letters",
+     "n": 8,
+     "title": "Melkeglass og gårdsplass: sammensatte ord med e og s",
+     "type": "G3-441",
+     "rank": null,
+     "ruled": "One word, and with which letter between: the mistake seen longest in Norwegian texts."
+    },
+    {
+     "unit": "no3-nor-sprak-i-norge",
+     "lesson": "3:read-nynorsk",
+     "n": 3,
+     "title": "Les ein tekst på nynorsk",
+     "type": "G3-161",
+     "rank": null,
+     "placed": "A whole short text in nynorsk, not single words."
+    },
+    {
+     "unit": "no3-nor-ordkunnskap",
+     "lesson": "3:literal-nonliteral",
+     "n": 5,
+     "title": "Faste uttrykk: hva mener vi egentlig?",
+     "type": "G3-970",
+     "rank": null,
+     "placed": "Meaning beyond the word itself."
+    },
+    {
+     "unit": "no3-nor-fakta",
+     "lesson": "3:answer-with-evidence",
+     "n": 1,
+     "title": "Les og forstå en faktatekst",
+     "type": "G3-760",
+     "rank": null,
+     "placed": "Finding the answer and the paragraph it stands in."
+    },
+    {
+     "unit": "no3-nor-mottaker",
+     "lesson": "3:book-review",
+     "n": 3,
+     "title": "Boktips: skriv en bokanmeldelse",
+     "type": "G3-780",
+     "rank": null,
+     "placed": "Content or opinion: what the child reads and writes itself."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no3-nor-lese",
+     "lesson": "3:find-a-book-in-the-library",
+     "reason": "Asked in January; the texts of fact ask the same of the reader at the end of the year."
+    },
+    {
+     "unit": "no3-nor-handskrift",
+     "lesson": "2:cursive-writing#store-bokstaver-og-hele-ord",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check."
+    },
+    {
+     "unit": "no3-nor-skrive",
+     "lesson": "3:story-opening",
+     "reason": "A whole text is scored in the unit with its form: the teacher lays the last text beside this check."
+    },
+    {
+     "unit": "no3-nor-muntlig",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no3-nor-uttrykk",
+     "lesson": "3:comics-and-picture-books",
+     "reason": "A check of 3. trinn stays at about ten short parts; this unit is asked in its own check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartlegging-norsk-3-trinn",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "no3-nor-lese",
+     "lesson": "3:story-evidence",
+     "n": 4,
+     "title": "Svaret i teksten eller mellom linjene",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "What the text says and what it lets us understand carries all reading of the year."
+    },
+    {
+     "unit": "no3-nor-lesestrategier",
+     "lesson": "3:context-clues",
+     "n": 5,
+     "title": "Ukjente ord: let etter ledetråder",
+     "type": "G3-973",
+     "rank": null,
+     "placed": "A child who can work out a word reads on alone."
+    },
+    {
+     "unit": "no3-nor-substantiv",
+     "lesson": "3:plural-nouns#fedre-gutter-og-puter",
+     "n": 3,
+     "title": "Hender, brødre og bøker: substantiv i flertall",
+     "type": "G3-533",
+     "rank": null,
+     "placed": "The irregular plurals show who needs more time with the forms."
+    },
+    {
+     "unit": "no3-nor-substantiv",
+     "lesson": "3:endings-that-agree",
+     "n": 4,
+     "title": "Rød bil, rødt hus, røde biler",
+     "type": "G3-452",
+     "rank": null,
+     "ruled": "The ending of the adjective is new in 3. trinn and used in every description."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lesson": "3:verb-table",
+     "n": 3,
+     "title": "Verbtabellen: å lese, leser, leste, har lest",
+     "type": "G3-163",
+     "rank": null,
+     "placed": "After har: the form that is mixed up with the past most often."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lesson": "3:sin-or-hans",
+     "n": 5,
+     "title": "Sin, hans eller hennes?",
+     "type": "G3-001",
+     "rank": null,
+     "ruled": "Whose is it? Decides whether a text is understood."
+    },
+    {
+     "unit": "no3-nor-skrive",
+     "lesson": "3:time-words-in-stories",
+     "n": 3,
+     "title": "Først, plutselig, til slutt: tidsord i en fortelling",
+     "type": "G3-746",
+     "rank": null,
+     "placed": "Words of time hold a story together, in reading and in writing."
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lesson": "3:end-marks-own-texts",
+     "n": 1,
+     "title": "Punktum, spørsmålstegn og utropstegn i egne tekster",
+     "type": "G3-767",
+     "rank": null,
+     "placed": "Where a sentence ends and which sign it takes: needed in every text."
+    }
+   ],
+   "taughtBy": {
+    "half": 127.5,
+    "of": 255,
+    "units": [
+     {
+      "unit": "no3-nor-lese",
+      "lastDay": 19
+     },
+     {
+      "unit": "no3-nor-handskrift",
+      "lastDay": 32
+     },
+     {
+      "unit": "no3-nor-lesestrategier",
+      "lastDay": 49
+     },
+     {
+      "unit": "no3-nor-substantiv",
+      "lastDay": 66
+     },
+     {
+      "unit": "no3-nor-verb",
+      "lastDay": 81
+     },
+     {
+      "unit": "no3-nor-skrive",
+      "lastDay": 100
+     },
+     {
+      "unit": "no3-nor-tegn",
+      "lastDay": 115
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no3-nor-handskrift",
+     "lesson": "2:cursive-writing#store-bokstaver-og-hele-ord",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartlegging-norsk-3-trinn",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lesson": "2:dictation-vowel-length",
+     "n": 8,
+     "title": "Diktat: lang og kort vokal",
+     "type": "G2-709",
+     "rank": null,
+     "placed": "The child writes the words itself: one consonant or two decides where spelling begins in August.",
+     "alts": [
+      {
+       "lesson": "2:short-or-long-vowel",
+       "n": 1,
+       "title": "Lang eller kort vokal? Lytt og merk",
+       "type": "G2-703"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lesson": "2:question-words",
+     "n": 6,
+     "title": "Spørreord: hvem, hva, hvor, når, hvorfor og hvordan",
+     "type": "G2-356",
+     "rank": null,
+     "placed": "A child who asks with the right word understands the question: reading strategies build on it."
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lesson": "2:hard-words-detective",
+     "n": 4,
+     "title": "Når et ord er vanskelig",
+     "type": "G2-712",
+     "rank": null,
+     "placed": "A hard word explained by the text around it: the first unit on reading strategies builds on it.",
+     "alts": [
+      {
+       "lesson": "2:questions-on-and-between-lines",
+       "n": 6,
+       "title": "Svaret på linja og mellom linjene",
+       "type": "G2-714"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lesson": "2:read-and-answer",
+     "n": 1,
+     "title": "Les og svar: Oliver lærer å sykle og Mia mater fuglene",
+     "type": "G2-254",
+     "rank": null,
+     "placed": "Shows who reads a short text alone after the summer.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#les-og-svar-akebakken-og-bollene",
+       "n": 2,
+       "title": "Les og svar: akebakken og bollene",
+       "type": "G2-270"
+      }
+     ]
+    },
+    {
+     "unit": "no2-nor-ordklasser",
+     "lesson": "2:plural-nouns",
+     "n": 4,
+     "title": "Én ball, tre baller: flere enn én",
+     "type": "G2-349",
+     "rank": null,
+     "ruled": "The forms of nouns go on in September."
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:spell-frequent-words",
+     "n": 7,
+     "title": "Huskeord: små ord jeg skriver ofte",
+     "type": "G2-921",
+     "rank": null,
+     "ruled": "The words the child writes every day."
+    },
+    {
+     "unit": "no2-nor-verb-pronomen",
+     "lesson": "2:pronouns#hans-hennes-eller-deres",
+     "n": 2,
+     "title": "Hans, hennes eller deres?",
+     "type": "G2-354",
+     "rank": null,
+     "ruled": "The unit on sin, hans and hennes builds on it."
+    },
+    {
+     "unit": "no2-nor-ordkunnskap",
+     "lesson": "2:synonyms",
+     "n": 2,
+     "title": "Synonymer: to ord som betyr nesten det samme",
+     "type": "G2-358",
+     "rank": null,
+     "ruled": "Words of the same meaning: needed for the first texts."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "no2-nor-ordklasser",
+     "lesson": "2:articles-definite-indefinite",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-skrive",
+     "lesson": "2:revise-edit-story",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:j-sound",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-verb-pronomen",
+     "lesson": "1:pronouns",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-dyr",
+     "lesson": "2:mystery-animal",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-dyr-framforing",
+     "lesson": "2:animal-poster",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-ordkunnskap",
+     "lesson": "1:alphabetical-order#samme-forste-bokstav",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-dikt-dialekt",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "no2-nor-brev",
+     "lesson": "2:steps-in-order",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "The first weeks of 2. trinn repeat 1. trinn."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "Tales come back in a unit of their own in December."
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-sound",
+     "reason": "The end check of 2. trinn asks this sound; the words of every day show the same in August."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -3770,6 +4497,439 @@
       "2:synonyms"
      ],
      "reason": "One word or two is the spelling of the unit."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "nok-nor-lyttelek",
+     "lesson": "K:listening-to-noises#hva-lager-lyd",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "nok-nor-blyant",
+     "lesson": "K:pre-writing-strokes#rette-streker-ned-bort-og-pa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:rhyme#bilder-som-rimer",
+     "reason": "Rhyme is looked at in the beginning and in the middle; in spring the sounds of a word are what is new."
+    },
+    {
+     "unit": "nok-nor-eventyr",
+     "lesson": "K:predict-and-find-clues#gjett-og-finn-spor",
+     "reason": "How a child looks at a book is seen in the reading corner, not on a sheet."
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lesson": "K:new-word-in-a-story#et-nytt-ord-fra-boka",
+     "reason": "How a child looks at a book is seen in the reading corner, not on a sheet."
+    },
+    {
+     "unit": "nok-nor-skape",
+     "lesson": "K:teach-a-game#laer-bort-en-lek",
+     "reason": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "nok-nor-boka",
+     "lesson": "K:share-and-celebrate#vi-viser-fram-boka",
+     "reason": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "nok-nor-sprak",
+     "lesson": "K:bilingual-cards#en-ting-mange-sprak",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nok-nor-stavelser",
+     "lessons": [
+      "K:long-and-short-words#lange-ord-og-korte-ord"
+     ],
+     "level": 3,
+     "reason": "Hearing which word is long: the child listens to the word and not to the thing."
+    },
+    {
+     "unit": "nok-nor-lyder",
+     "lessons": [
+      "K:onset-rime-blend#robotsprak"
+     ],
+     "level": 3,
+     "reason": "The game with sounds that the group has played in spring; 1. trinn begins with it again."
+    },
+    {
+     "unit": "nok-nor-ord",
+     "lessons": [
+      "K:say-it-right#en-bil-mange-biler"
+     ],
+     "level": 3,
+     "reason": "One or many, heard in the word itself."
+    },
+    {
+     "unit": "nok-nor-fortelle",
+     "lessons": [
+      "K:describe-and-say-more#gater-hvem-er-jeg"
+     ],
+     "level": 3,
+     "reason": "Riddles come back at the end: the adult sees what is new since the beginning of the year."
+    },
+    {
+     "unit": "nok-nor-tegn",
+     "lessons": [
+      "K:print-around-us#skilt-og-symboler"
+     ],
+     "level": 3,
+     "reason": "Knowing what a sign tells you; no child has to know a number of letters."
+    },
+    {
+     "unit": "nok-nor-skrive",
+     "lessons": [
+      "K:ways-to-send-a-message#hvordan-sender-vi-en-beskjed"
+     ],
+     "level": 3,
+     "reason": "What we use writing for: the step before writing itself."
+    },
+    {
+     "unit": "nok-nor-fakta",
+     "lessons": [
+      "K:fact-text-key-details#hva-laerer-vi-av-faktaboka",
+      "K:books-screens-sounds#bok-film-eller-lydbok"
+     ],
+     "level": 3,
+     "reason": "Listening to a fact, and knowing where one can look, listen or read."
+    }
+   ]
+  },
+  "year-k-literacy-beginning": {
+   "add": [
+    {
+     "unit": "nok-nor-ord",
+     "lesson": "K:category-sort#hva-horer-sammen",
+     "reason": "What belongs together: a child of five knows this from play at home.",
+     "level": 1
+    },
+    {
+     "unit": "nok-nor-fortelle",
+     "lesson": "K:describe-and-say-more#gater-hvem-er-jeg",
+     "reason": "A riddle shows whether the child listens to the end; it comes back at the end of the year.",
+     "level": 1
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "nok-nor-lyttelek",
+     "lesson": "K:listening-to-noises#hva-lager-lyd",
+     "reason": "Talking and listening to each other are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "nok-nor-blyant",
+     "lesson": "K:pre-writing-strokes#rette-streker-ned-bort-og-pa",
+     "reason": "The hand is seen while the child draws, not on a card."
+    }
+   ],
+   "place": [
+    {
+     "unit": "nok-nor-rim",
+     "lessons": [
+      "K:rhyme#bilder-som-rimer"
+     ],
+     "level": 3,
+     "reason": "Rhyme comes back: the adult sees what is new since the beginning of the year."
+    },
+    {
+     "unit": "nok-nor-stavelser",
+     "lessons": [
+      "K:count-syllables#klapp-stavelsene"
+     ],
+     "level": 3,
+     "reason": "Clapping a word is the core of the unit."
+    },
+    {
+     "unit": "nok-nor-eventyr",
+     "lessons": [
+      "K:predict-and-find-clues#gjett-og-finn-spor"
+     ],
+     "level": 3,
+     "reason": "An observation in the last year of barnehage has at most eight very short parts; this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lessons": [
+      "K:new-word-in-a-story#et-nytt-ord-fra-boka"
+     ],
+     "level": 3,
+     "reason": "A new word that is explained: heard when somebody reads aloud."
+    }
+   ],
+   "add": [
+    {
+     "unit": "nok-nor-rim",
+     "lesson": "K:same-or-different-words#likt-eller-ulikt",
+     "reason": "The same or not the same: the child listens to the end of two words.",
+     "level": 2
+    },
+    {
+     "unit": "nok-nor-boker",
+     "lesson": "K:problem-and-solution#problemet-i-boka",
+     "reason": "What goes wrong in a story: heard when somebody reads aloud.",
+     "level": 3
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "no2-nor-repetisjon",
+     "lesson": "1:digraphs",
+     "reason": "The first weeks of 2. trinn repeat 1. trinn."
+    },
+    {
+     "unit": "no2-nor-muntlig",
+     "lesson": "2:build-on-others-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no2-nor-eventyr-bibliotek",
+     "lesson": "2:two-versions-of-a-tale",
+     "reason": "Tales come back in a unit of their own in December."
+    },
+    {
+     "unit": "no2-nor-sj-kj",
+     "lesson": "2:sj-sound",
+     "reason": "The end check of 2. trinn asks this sound; the words of every day show the same in August."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-nor-vokallengde",
+     "lessons": [
+      "2:dictation-vowel-length",
+      "2:short-or-long-vowel"
+     ],
+     "reason": "The child writes the words itself: one consonant or two decides where spelling begins in August."
+    },
+    {
+     "unit": "no2-nor-setninger",
+     "lessons": [
+      "2:question-words"
+     ],
+     "reason": "A child who asks with the right word understands the question: reading strategies build on it."
+    },
+    {
+     "unit": "no2-nor-lesestrategier",
+     "lessons": [
+      "2:hard-words-detective",
+      "2:questions-on-and-between-lines"
+     ],
+     "reason": "A hard word explained by the text around it: the first unit on reading strategies builds on it."
+    },
+    {
+     "unit": "no2-nor-leseforstaelse",
+     "lessons": [
+      "2:read-and-answer",
+      "2:read-and-answer#les-og-svar-akebakken-og-bollene"
+     ],
+     "reason": "Shows who reads a short text alone after the summer."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-nor-ordklasser",
+     "lesson": "2:plural-nouns",
+     "reason": "The forms of nouns go on in September."
+    },
+    {
+     "unit": "no2-nor-stumme",
+     "lesson": "2:spell-frequent-words",
+     "reason": "The words the child writes every day."
+    },
+    {
+     "unit": "no2-nor-verb-pronomen",
+     "lesson": "2:pronouns#hans-hennes-eller-deres",
+     "reason": "The unit on sin, hans and hennes builds on it."
+    },
+    {
+     "unit": "no2-nor-ordkunnskap",
+     "lesson": "2:synonyms",
+     "reason": "Words of the same meaning: needed for the first texts."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "drop": [
+    {
+     "unit": "no3-nor-handskrift",
+     "lesson": "2:cursive-writing#store-bokstaver-og-hele-ord",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no3-nor-lese",
+     "lessons": [
+      "3:story-evidence"
+     ],
+     "reason": "What the text says and what it lets us understand carries all reading of the year."
+    },
+    {
+     "unit": "no3-nor-lesestrategier",
+     "lessons": [
+      "3:context-clues"
+     ],
+     "reason": "A child who can work out a word reads on alone."
+    },
+    {
+     "unit": "no3-nor-substantiv",
+     "lessons": [
+      "3:plural-nouns#fedre-gutter-og-puter"
+     ],
+     "reason": "The irregular plurals show who needs more time with the forms."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lessons": [
+      "3:verb-table"
+     ],
+     "reason": "After har: the form that is mixed up with the past most often."
+    },
+    {
+     "unit": "no3-nor-skrive",
+     "lessons": [
+      "3:time-words-in-stories"
+     ],
+     "reason": "Words of time hold a story together, in reading and in writing."
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lessons": [
+      "3:end-marks-own-texts"
+     ],
+     "reason": "Where a sentence ends and which sign it takes: needed in every text."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no3-nor-substantiv",
+     "lesson": "3:endings-that-agree",
+     "reason": "The ending of the adjective is new in 3. trinn and used in every description."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lesson": "3:sin-or-hans",
+     "reason": "Whose is it? Decides whether a text is understood."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "drop": [
+    {
+     "unit": "no3-nor-lese",
+     "lesson": "3:find-a-book-in-the-library",
+     "reason": "Asked in January; the texts of fact ask the same of the reader at the end of the year."
+    },
+    {
+     "unit": "no3-nor-handskrift",
+     "lesson": "2:cursive-writing#store-bokstaver-og-hele-ord",
+     "reason": "Handwriting is seen while the hand writes: the unit has its own check."
+    },
+    {
+     "unit": "no3-nor-skrive",
+     "lesson": "3:story-opening",
+     "reason": "A whole text is scored in the unit with its form: the teacher lays the last text beside this check."
+    },
+    {
+     "unit": "no3-nor-muntlig",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "reason": "Speaking is heard in the unit and scored with its form; it is not a part of a check on paper."
+    },
+    {
+     "unit": "no3-nor-uttrykk",
+     "lesson": "3:comics-and-picture-books",
+     "reason": "A check of 3. trinn stays at about ten short parts; this unit is asked in its own check."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no3-nor-lesestrategier",
+     "lessons": [
+      "3:main-idea-key-details"
+     ],
+     "reason": "The main point of a paragraph is what 4. trinn builds on."
+    },
+    {
+     "unit": "no3-nor-substantiv",
+     "lessons": [
+      "3:parts-of-speech"
+     ],
+     "reason": "All word classes of the year in one part."
+    },
+    {
+     "unit": "no3-nor-verb",
+     "lessons": [
+      "3:past-tense-endings"
+     ],
+     "reason": "The ending of the past: the verb spelling of the year."
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lessons": [
+      "3:dialogue-and-description"
+     ],
+     "reason": "The signs around what somebody says are new in 3. trinn."
+    },
+    {
+     "unit": "no3-nor-eventyr-dikt",
+     "lessons": [
+      "3:kinds-of-traditional-tales"
+     ],
+     "reason": "Tale, fable or legend: the texts of the unit side by side."
+    },
+    {
+     "unit": "no3-nor-rettskriving",
+     "lessons": [
+      "3:spell-common-words"
+     ],
+     "reason": "The child writes the words itself."
+    },
+    {
+     "unit": "no3-nor-sprak-i-norge",
+     "lessons": [
+      "3:read-nynorsk"
+     ],
+     "reason": "A whole short text in nynorsk, not single words."
+    },
+    {
+     "unit": "no3-nor-ordkunnskap",
+     "lessons": [
+      "3:literal-nonliteral"
+     ],
+     "reason": "Meaning beyond the word itself."
+    },
+    {
+     "unit": "no3-nor-fakta",
+     "lessons": [
+      "3:answer-with-evidence"
+     ],
+     "reason": "Finding the answer and the paragraph it stands in."
+    },
+    {
+     "unit": "no3-nor-mottaker",
+     "lessons": [
+      "3:book-review"
+     ],
+     "reason": "Content or opinion: what the child reads and writes itself."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no3-nor-rettskriving",
+     "lesson": "3:compound-nouns-and-linking-letters",
+     "reason": "One word, and with which letter between: the mistake seen longest in Norwegian texts."
     }
    ]
   }

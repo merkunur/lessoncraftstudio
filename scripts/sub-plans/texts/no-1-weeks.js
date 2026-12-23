@@ -210,7 +210,7 @@ module.exports = {
     '1:open-number-line': T('«Skriv det første tallet helt til høyre på linja. Vi trekker fra, så vi hopper mot venstre: først tierne og så enerne. Hvor lander du?»',
       'Tegn en tom tallinje på tavla, og regn ut 62 − 25 sammen: fra 62 til 52 og 42, så 2 tilbake til 40 og 3 til, ned til 37. Gjør så første oppgave.',
       'Eleven kan skrive over hvert hopp hvor langt det er, og under linja hvor det lander. Legg sammen hoppene til slutt: Er alt som skulle bort, tatt med?'),
-    '1:ordinal-numbers': T('«Dyrene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»',
+    '1:ordinal-numbers': T('«Bildene står på rekke. Begynn å telle ved flagget: første, andre, tredje. Noen plasser er skrevet. Skriv de andre.»',
       'La fem elever stå på rekke, og pek: «Første, andre, tredje …» Skriv 1., 2. og 3. på tavla, og vis punktumet etter tallet. Fyll ut den første tomme ruta sammen.',
       'Be eleven telle 1, 2, 3 fra flagget med fingeren på hvert bilde. Husk punktumet: 4. leser vi som «fjerde».'),
     '1:picture-graphs-sort-count': T('«Her er flere slags bilder blandet sammen. Tell ett slag om gangen, og skriv antallet i tabellen.»',

@@ -334,7 +334,8 @@
    "slug": "nivakartlegging-lese-ord",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -431,6 +432,22 @@
        "type": "G2-272"
       }
      ]
+    },
+    {
+     "unit": "no3-nor-lese",
+     "lesson": "3:characters-actions",
+     "n": 5,
+     "title": "Hva føler hovedpersonen?",
+     "type": "G3-739",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-nor-lesestrategier",
+     "lesson": "3:events-cause-effect",
+     "n": 6,
+     "title": "Hvorfor? Årsak og virkning i en faktatekst",
+     "type": "G3-501",
+     "grade": "3"
     }
    ],
    "looseOfYear": "(no-units-2 2026-12-22, measured) The checks of the year of 1. and 2. trinn ask the last free boxes of the sentence and story pages of 1. trinn, which this ladder already used. A placement check is given once, at the start of the year or when a child arrives, months from those checks; its two forms never share a box."
@@ -582,7 +599,8 @@
    "slug": "nivakartlegging-rettskriving",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -649,6 +667,22 @@
      "title": "Hei, jeg og regn: ei-lyden på flere måter",
      "type": "G2-178",
      "grade": "2"
+    },
+    {
+     "unit": "no3-nor-rettskriving",
+     "lesson": "3:double-consonant-before-ending",
+     "n": 2,
+     "title": "Kalle og kalte: når dobbel konsonant blir enkel",
+     "type": "G3-154",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-nor-rettskriving",
+     "lesson": "3:words-that-sound-alike",
+     "n": 4,
+     "title": "Hjul eller jul? Ord som høres like ut",
+     "type": "G3-771",
+     "grade": "3"
     }
    ]
   },
@@ -659,7 +693,8 @@
    "slug": "nivakartlegging-skrive-setninger",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -702,6 +737,22 @@
      "title": "Les for en venn og gjør teksten bedre",
      "type": "G2-737",
      "grade": "2"
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lesson": "3:commas-in-lists",
+     "n": 2,
+     "title": "Komma når vi ramser opp",
+     "type": "G3-768",
+     "grade": "3"
+    },
+    {
+     "unit": "no3-nor-tegn",
+     "lesson": "3:joining-words",
+     "n": 6,
+     "title": "Fordi, men, derfor: bind setningene sammen",
+     "type": "G3-971",
+     "grade": "3"
     }
    ],
    "writing": "placement-sentence-writing"

@@ -2,76 +2,268 @@
  "$comment": "Pages that the lessons of ONE school year and subject do not hand out (read by scripts/sub-plans/assemble.js and lists/build-sv-weeks.js; 2026-12-13). A page here has a defect found in review and queued for the content-fix session, while older lessons already hand it out: the global skip-pages.json would move their pages, so only the new lessons skip it and take the next copy. Remove an entry when its page is fixed only together with a rebuild of those lessons.",
  "fr": {
   "3 science": [
-   { "slug": "conjugaison-au-present-g2338-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "division-avec-reste-choses-qui-volent-g3377-48", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "division-avec-reste-g3382-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "fractions-cuisine-nb-g3320-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "fractions-g3317-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-ete-g2247-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3342-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-animaux-de-la-ferme-g3378-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-jouets-g3379-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "prefixes-et-suffixes-g3399-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" }
+   {
+    "slug": "conjugaison-au-present-g2338-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "division-avec-reste-choses-qui-volent-g3377-48",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "division-avec-reste-g3382-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "fractions-cuisine-nb-g3320-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "fractions-g3317-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-ete-g2247-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3341-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3342-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-de-la-ferme-g3378-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-jouets-g3379-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "prefixes-et-suffixes-g3399-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   }
   ],
   "3 social": [
-   { "slug": "conjugaison-au-present-g2338-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "division-avec-reste-choses-qui-volent-g3377-48", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "division-avec-reste-g3382-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "fractions-cuisine-nb-g3320-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "fractions-g3317-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-ete-g2247-2", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3342-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-animaux-de-la-ferme-g3378-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-jouets-g3379-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "prefixes-et-suffixes-g3399-3", "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy" }
+   {
+    "slug": "conjugaison-au-present-g2338-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "division-avec-reste-choses-qui-volent-g3377-48",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "division-avec-reste-g3382-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "fractions-cuisine-nb-g3320-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "fractions-g3317-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-ete-g2247-2",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3341-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3342-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-de-la-ferme-g3378-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-jouets-g3379-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "prefixes-et-suffixes-g3399-3",
+    "why": "a lesson of the CE2 uses this page on screen: the substitute lesson takes another copy"
+   }
   ],
   "2 science": [
-   { "slug": "conjugaison-au-present-g2317-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "conjugaison-au-present-g2337-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "conjugaison-au-present-g2338-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "jeu-des-differences-g2388-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "jeux-de-labyrinthe-g1422-6", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "les-contraires-g1337-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-animaux-du-zoo-g1349-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "majuscules-et-ponctuation-fruits-g2274-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "mesures-g3346-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "multiplication-en-reseaux-ete-g3314-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "nature-des-mots-creatures-de-la-foret-g2275-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "nature-des-mots-oiseaux-g2286-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "phrases-a-trous-g2350-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g1371-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g2353-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g2354-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "sons-complexes-g2372-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g2358-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g2374-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g3397-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" }
+   {
+    "slug": "conjugaison-au-present-g2317-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "conjugaison-au-present-g2337-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "conjugaison-au-present-g2338-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3341-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g2388-5",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1422-6",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "les-contraires-g1337-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-du-zoo-g1349-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "majuscules-et-ponctuation-fruits-g2274-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "mesures-g3346-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "multiplication-en-reseaux-ete-g3314-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-creatures-de-la-foret-g2275-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-oiseaux-g2286-5",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-a-trous-g2350-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1371-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g2353-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g2354-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sons-complexes-g2372-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g2358-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g2374-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g3397-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   }
   ],
   "2 social": [
-   { "slug": "conjugaison-au-present-g2317-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "conjugaison-au-present-g2337-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "conjugaison-au-present-g2338-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "geometrie-g3341-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "jeu-des-differences-g2388-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "jeux-de-labyrinthe-g1422-6", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "les-contraires-g1337-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "logigrammes-animaux-du-zoo-g1349-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "majuscules-et-ponctuation-fruits-g2274-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "mesures-g3346-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "multiplication-en-reseaux-ete-g3314-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "nature-des-mots-creatures-de-la-foret-g2275-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "nature-des-mots-oiseaux-g2286-5", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "phrases-a-trous-g2350-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g1371-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g2353-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "pronoms-personnels-sujets-g2354-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "sons-complexes-g2372-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g2358-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g2374-3", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" },
-   { "slug": "synonymes-g3397-2", "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy" }
+   {
+    "slug": "conjugaison-au-present-g2317-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "conjugaison-au-present-g2337-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "conjugaison-au-present-g2338-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "geometrie-g3341-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeu-des-differences-g2388-5",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jeux-de-labyrinthe-g1422-6",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "les-contraires-g1337-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "logigrammes-animaux-du-zoo-g1349-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "majuscules-et-ponctuation-fruits-g2274-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "mesures-g3346-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "multiplication-en-reseaux-ete-g3314-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-creatures-de-la-foret-g2275-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "nature-des-mots-oiseaux-g2286-5",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "phrases-a-trous-g2350-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g1371-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g2353-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "pronoms-personnels-sujets-g2354-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sons-complexes-g2372-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g2358-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g2374-3",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonymes-g3397-2",
+    "why": "a lesson of the CE1 uses this page on screen: the substitute lesson takes another copy"
+   }
   ],
   "1 science": [
    {
@@ -449,18 +641,54 @@
    {
     "slug": "labyrintoppgaver-g1420-7",
     "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   },
+   {
+    "slug": "regne-med-bilder-dyr-g1103",
+    "why": "arket deler en økt i den samme klassen ut (no1-addisjon-og-subtraksjon-til-10): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "plassverdi-g1564",
+    "why": "arket deler en økt i den samme klassen ut (no1-tallene-til-20): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "ordenstall-dyrehagedyr-g1315",
+    "why": "arket deler en økt i den samme klassen ut (no1-klokka-og-kalenderen): vikartimen tar en annen utgave"
    }
   ],
   "2 math": [
    {
     "slug": "labyrintoppgaver-g1420-7",
     "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   },
+   {
+    "slug": "labyrintoppgaver-g1420",
+    "why": "arket deler en økt i den samme klassen ut (no2-ledetrader-og-grunner): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "det-dobbelte-og-halvparten-g1449",
+    "why": "arket deler en økt i den samme klassen ut (no2-regnestrategier-til-20): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "hoderegning-g1558",
+    "why": "arket deler en økt i den samme klassen ut (no2-addisjon-og-subtraksjon-til-100): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "finn-fem-feil-g2388",
+    "why": "arket deler en økt i den samme klassen ut (no2-ledetrader-og-grunner): vikartimen tar en annen utgave"
+   },
+   {
+    "slug": "hoderegning-g1559",
+    "why": "arket deler en økt i den samme klassen ut (no2-addisjon-og-subtraksjon-til-100): vikartimen tar en annen utgave"
    }
   ],
   "3 math": [
    {
     "slug": "labyrintoppgaver-g1420-7",
     "why": "julenissen og sleden: en vikartime skal kunne brukes hele året"
+   },
+   {
+    "slug": "labyrintoppgaver-g2393",
+    "why": "arket deler en økt i den samme klassen ut (no3-tallene-til-1000): vikartimen tar en annen utgave"
    }
   ]
  },

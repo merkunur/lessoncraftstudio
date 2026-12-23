@@ -61,8 +61,8 @@ const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' 
 // and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
 const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f)[loc] || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
 let SCOPE = '';
-const { lessonsUpTo } = require('../assemble.js');
-const free = (used) => (y) => !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
+const { lessonsUpTo, lessonsOf } = require('../assemble.js');
+const free = (used) => (y) => !((FRESH.own || []).includes(loc + ' ' + SCOPE) && lessonsOf(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
 const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), ALL_LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
 const ACROSS = (FRESH.acrossYears || []).includes(loc) ? new Map() : null;

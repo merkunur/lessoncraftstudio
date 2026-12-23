@@ -2392,6 +2392,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-672": {
+   "family": "write-the-word"
+  },
   "G2-673": {
    "family": "write-the-word"
   },
@@ -2512,6 +2515,10 @@
    "kind": "lesson"
   },
   "G2-715": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G2-716": {
    "family": "reading-comprehension",
    "kind": "lesson"
   },
@@ -2909,6 +2916,47 @@
   "G3-148": {
    "family": "maps"
   },
+  "G3-151": {
+   "family": "singular-plural"
+  },
+  "G3-152": {
+   "family": "verb-forms"
+  },
+  "G3-153": {
+   "family": "spelling-rules"
+  },
+  "G3-154": {
+   "family": "spelling-rules"
+  },
+  "G3-155": {
+   "family": "cloze"
+  },
+  "G3-156": {
+   "family": "capitals-punctuation"
+  },
+  "G3-157": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-158": {
+   "family": "rhyming-words"
+  },
+  "G3-159": {
+   "family": "matching"
+  },
+  "G3-160": {
+   "family": "sentence-building"
+  },
+  "G3-161": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-162": {
+   "family": "matching"
+  },
+  "G3-163": {
+   "family": "verb-forms"
+  },
   "G3-173": {
    "family": "mental-math"
   },
@@ -3011,6 +3059,9 @@
   },
   "G3-262": {
    "family": "sorting-categories"
+  },
+  "G3-269": {
+   "family": "alphabetical-order"
   },
   "G3-301": {
    "family": "arrays-multiplication"
@@ -3338,6 +3389,9 @@
   },
   "G3-436": {
    "family": "spelling-rules"
+  },
+  "G3-441": {
+   "family": "compound-words"
   },
   "G3-442": {
    "family": "odd-one-out"
@@ -3739,6 +3793,9 @@
   "G3-702": {
    "family": "story-sequencing"
   },
+  "G3-704": {
+   "family": "picture-writing"
+  },
   "G3-707": {
    "family": "sentence-building"
   },
@@ -3866,6 +3923,10 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-752": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-754": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -3926,10 +3987,16 @@
   "G3-772": {
    "family": "alphabetical-order"
   },
+  "G3-775": {
+   "family": "maps"
+  },
   "G3-779": {
    "family": "picture-writing"
   },
   "G3-780": {
+   "family": "picture-writing"
+  },
+  "G3-783": {
    "family": "picture-writing"
   },
   "G3-784": {
@@ -3940,6 +4007,9 @@
   },
   "G3-803": {
    "family": "healthy-habits"
+  },
+  "G3-816": {
+   "family": "feelings"
   },
   "G3-829": {
    "family": "reading-comprehension",

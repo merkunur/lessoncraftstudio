@@ -2357,10 +2357,10 @@
     },
     {
      "id": "KM14148",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Matching question and answer is a simple strategy for 'leseforståelse'; hvem, hva and hvor are words whose meaning the child explores.",
+   "why": "Matching question and answer is a simple strategy for 'leseforståelse'; hvem, hva and hvor are used, their meaning is not explored.",
    "review": "author-all"
   },
   "1:story-sequencing": {
@@ -2482,10 +2482,10 @@
     },
     {
      "id": "KM14148",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Finding which question a part of a sentence answers is a strategy for 'leseforståelse' and explores the meaning of the question words.",
+   "why": "Finding which question a part of a sentence answers is a strategy for 'leseforståelse'; the question words are met, their meaning is not explored.",
    "review": "author-all"
   },
   "2:read-and-answer": {
@@ -6508,14 +6508,14 @@
    "rows": [
     {
      "id": "KM14143",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "KM14139",
      "rel": "prepares"
     }
    ],
-   "why": "Finds title, author and illustrator and writes a card with the main character, the place and what the book is about.",
+   "why": "Finds title, author and illustrator and fills in a card with the main character, the place and what the book is about; it is no text of its own yet.",
    "review": "crosswalk-3, read against the goal texts 2026-12-22"
   },
   "2:reading-journal": {
@@ -7743,11 +7743,11 @@
     },
     {
      "id": "KM14166",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Learns about two children’s authors and their books and says which book it would like to read and why.",
-   "review": "crosswalk-3, read against the goal texts 2026-12-22"
+   "why": "Learns about two children’s authors and their books and says which book it would like to read and why. The child does not choose a book in a library itself, so the point prepares.",
+   "review": "no-units-3, native review 2026-12-23"
   },
   "3:comics-and-picture-books": {
    "rows": [
@@ -12821,12 +12821,32 @@
    "review": "new-1, read against the goal texts 2026-12-22"
   },
   "3:sin-or-hans": {
-   "none": "a point of Swedish grammar: sin, sitt, sina beside hans, hennes, deras",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14162",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sin, si, sitt, sine beside hans and hennes is Norwegian grammar as well: the child finds who does something and who owns the thing. The aim names verbs, nouns and adjectives and the build of the sentence, not pronouns, so the point prepares; telling clearly whose thing it is prepares KM14162.",
+   "review": "no-units-3, read against the lesson of 3. trinn 2026-12-23"
   },
   "3:de-or-dem": {
-   "none": "a point of Swedish grammar and spelling: de and dem, which sound alike in speech",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "rows": [
+    {
+     "id": "KM14159",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14156",
+     "rel": "prepares"
+    }
+   ],
+   "why": "De and dem sound alike in much Norwegian speech too: the child tries vi or oss to see the job of the word in the sentence. That prepares talk about how a sentence is built, and correct writing of own texts.",
+   "review": "no-units-3, read against the lesson of 3. trinn 2026-12-23"
   },
   "3:paragraphs": {
    "rows": [
@@ -14764,76 +14784,6 @@
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "crosswalk-new-4, 2026-12-22"
   },
-  "K:make-a-list": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:finish-the-rhyme": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:make-the-sounds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:decorate-a-word": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:feel-with-a-character": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:real-or-made-up": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:listen-to-an-explanation": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:opinions-i-hear": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:look-back-on-a-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:why-we-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:stay-on-topic": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:use-new-words-in-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:watch-your-listeners": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
-  "K:my-own-message": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-22 for a new page of another language; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "crosswalk-new-5 2026-12-22"
-  },
   "1:joints-and-bones": {
    "rows": [
     {
@@ -15260,6 +15210,146 @@
    "why": "The child sees that what is far is drawn smaller and higher, says in front, in the middle, far away, and draws a landscape. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "K:listen-to-an-explanation": {
+   "rows": [
+    {
+     "id": "KM13239",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child hears the explanation of a task, circles the things needed and says or numbers what to do first and next. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:make-the-sounds": {
+   "rows": [
+    {
+     "id": "KM14145",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child copies a mouth in front of a mirror, says the sound clearly and finds it in a word; at the last level it tells two near sounds apart. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:use-new-words-in-talk": {
+   "rows": [
+    {
+     "id": "KM14148",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child talks about a big picture of the autumn wood and uses new words such as acorn and rustle in own sentences. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:make-a-list": {
+   "rows": [
+    {
+     "id": "KM14152",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child makes a list with drawings, marks and first letters to remember things and reads it out to someone. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:my-own-message": {
+   "rows": [
+    {
+     "id": "KM14152",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child makes a message with drawings, signs, arrows and letters and tells what each sign means. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:decorate-a-word": {
+   "rows": [
+    {
+     "id": "KM14152",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours and decorates the open letters of a word so that one sees what it means, and at last the own name. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:real-or-made-up": {
+   "rows": [
+    {
+     "id": "KM14163",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells what can really happen from what is made up, such as a flying house, and says what gives it away. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:feel-with-a-character": {
+   "rows": [
+    {
+     "id": "KM14139",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child follows a small duck through a story, says how it feels at each moment and why, and tells when it felt like that. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:stay-on-topic": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells about one thing with pictures to hold on to and notices what does not belong to it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:watch-your-listeners": {
+   "rows": [
+    {
+     "id": "KM14149",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads on the faces of listeners whether they follow and chooses what to do: speak louder, show it or explain. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:why-we-talk": {
+   "rows": [
+    {
+     "id": "KM14149",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says why someone speaks: to make laugh, to explain, to ask or to make up, and picks the sentence that ends a quarrel. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:opinions-i-hear": {
+   "rows": [
+    {
+     "id": "KM14142",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what it thinks of a story, asks other children, sees who thinks the same and gives a reason. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:look-back-on-a-talk": {
+   "rows": [
+    {
+     "id": "KM14142",
+     "rel": "prepares"
+    }
+   ],
+   "why": "After a circle talk the child says: I listened, I waited, I told something, and chooses what to try next time. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "K:finish-the-rhyme": {
+   "rows": [
+    {
+     "id": "KM14145",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child ends a two-line rhyme with a word that rhymes and makes up an own rhyme. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -15674,6 +15764,16 @@
    "why": "The child orders the steps to build a cardboard arm, names its parts and explains why two muscles are needed. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:ways-to-learn-well": {
+   "rows": [
+    {
+     "id": "KM14164",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:same-volume-new-shape": {
    "rows": [
     {
@@ -15726,6 +15826,20 @@
    "why": "The child reads growth curves and sorts animals that grow steadily or by moulting. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:one-need-many-objects": {
+   "rows": [
+    {
+     "id": "KM13821",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM13820",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:type-correct-save": {
    "rows": [
     {
@@ -15738,6 +15852,26 @@
     }
    ],
    "why": "The child finds the keys and what they do, corrects a text, types it, saves it and lays out a poster. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:paleolithic-hunter-gatherers": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:read-a-cave-painting": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:first-farmers": {
@@ -15760,12 +15894,34 @@
    "why": "The child draws clues from the things found with the ice man and separates proof from imagination.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
+  "3:mountains-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:rivers-of-france": {
+   "none": "no Norwegian competence goal registered here asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
   "3:five-biggest-cities-of-france": {
    "none": "no Norwegian competence goal registered here asks for the five biggest cities of France; where this curriculum names such things, it names those of its own country or region",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:overseas-france": {
    "none": "no Norwegian competence goal registered here asks for the French overseas territories; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:many-or-few-people-in-france": {
+   "none": "no Norwegian competence goal registered here asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:president-of-the-republic": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who elects the President of the French Republic and what the President does and compares with a king. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:the-three-words-together": {
@@ -15876,10 +16032,6 @@
    "none": "no Norwegian competence goal registered here asks for the portraits of kings, queens and Joan of Arc, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "review": "crosswalk-new-5, 2026-12-22"
   },
-  "2:liberty-equality-fraternity": {
-   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
   "3:work-landscapes": {
    "rows": [
     {
@@ -15888,6 +16040,38 @@
     }
    ],
    "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:how-the-king-ruled": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:hundred-years-war": {
+   "none": "no Norwegian competence goal registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:capetians-and-valois-frieze": {
+   "none": "no Norwegian competence goal registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "3:school-for-every-child": {
+   "rows": [
+    {
+     "id": "KM14670",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child.",
+   "review": "crosswalk-new-5, 2026-12-22"
+  },
+  "2:liberty-equality-fraternity": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-5, 2026-12-22"
   },
   "3:noun-four-forms": {
@@ -16289,100 +16473,6 @@
   "1:siddhartha-and-the-swan": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
    "review": "crosswalk-new-6, 2026-12-23"
-  },
-  "3:ways-to-learn-well": {
-   "rows": [
-    {
-     "id": "KM14164",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child compares two ways of learning, draws a conclusion from an experiment and plans a week of revision. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:one-need-many-objects": {
-   "rows": [
-    {
-     "id": "KM13821",
-     "rel": "prepares"
-    },
-    {
-     "id": "KM13820",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child compares objects that meet the same need, reads a table and chooses one with a list of demands. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:paleolithic-hunter-gatherers": {
-   "rows": [
-    {
-     "id": "KM14669",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child reads a camp scene and a text and tells how the nomadic hunter-gatherers of the Old Stone Age lived.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:read-a-cave-painting": {
-   "rows": [
-    {
-     "id": "KM14669",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child describes a cave painting, fills in its card and tells what is known from what is imagined.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:mountains-of-france": {
-   "none": "no Norwegian competence goal registered here asks for the mountain ranges of France; where this curriculum names such things, it names those of its own country or region",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:rivers-of-france": {
-   "none": "no Norwegian competence goal registered here asks for the great rivers of France; where this curriculum names such things, it names those of its own country or region",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:many-or-few-people-in-france": {
-   "none": "no Norwegian competence goal registered here asks for where many and where few people live in France; where this curriculum names such things, it names those of its own country or region",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:president-of-the-republic": {
-   "rows": [
-    {
-     "id": "KM14677",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child says who elects the President of the French Republic and what the President does and compares with a king. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:how-the-king-ruled": {
-   "rows": [
-    {
-     "id": "KM14677",
-     "rel": "prepares"
-    }
-   ],
-   "why": "The child matches tax, coin, justice and army to their use and completes the diagram of the kingdom. A goal marked as prepared comes later or asks for more than this page.",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:hundred-years-war": {
-   "none": "no Norwegian competence goal registered here asks for the Hundred Years War, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:capetians-and-valois-frieze": {
-   "none": "no Norwegian competence goal registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
-   "review": "crosswalk-new-5, 2026-12-22"
-  },
-  "3:school-for-every-child": {
-   "rows": [
-    {
-     "id": "KM14670",
-     "rel": "teaches"
-    }
-   ],
-   "why": "The child compares school in the past and today, places dates and gives reasons why school is a right for every child.",
-   "review": "crosswalk-new-5, 2026-12-22"
   },
   "2:common-illnesses": {
    "rows": [

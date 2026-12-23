@@ -21,6 +21,12 @@
     "1:phoneme-boxes",
     "1:letter-sound-intro"
    ]
+  },
+  "K": {
+   "literacy": [
+    "K:listening-to-noises#hva-lager-lyd",
+    "K:rhyme#bilder-som-rimer"
+   ]
   }
  }
 }

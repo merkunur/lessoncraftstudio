@@ -73,11 +73,12 @@ module.exports = {
     // PAGE_SWAP); on a page with no word bank and no printed first letter (plain lines or letter boxes) the native reviews' name risks too (lib/picture-name-risk.js — a jaguar
     // beside a leopard, a husky-like wolf: the word cannot decide, 2026-11-04). Swapped after the draw for the next clean
     // word, so a page without one is byte-identical; the teacher's picker offers only the clean pictures.
-    const risky = (e) => (!fresh && PAGE_SWAP.has(e.vocabKey)) || (!d.bank && !d.starter && nameRisky(loc, e.vocabKey));   // a printed first letter decides too; the letter boxes do not (Wolf/Hund, Geier/Adler, Jaguaari/Leopardi have the same length — native review 2026-11-04)
+    const nlJobs = loc === 'nl' && theme === 'occupations' && Number(difficulty) === 3 && !d.bank && !d.starter ? new Set(['cook', 'farmer', 'barber', 'pilot', 'doctor', 'baker', 'hairdresser', 'nurse', 'teacher']) : null;   // (2026-12-23, nl-defects) the jobs a Dutch child names with one word
+    const risky = (e) => (nlJobs ? !nlJobs.has(e.vocabKey) : false) || (!nlJobs && !fresh && PAGE_SWAP.has(e.vocabKey)) || (!nlJobs && !d.bank && !d.starter && nameRisky(loc, e.vocabKey));   // a printed first letter decides too; the letter boxes do not (Wolf/Hund, Geier/Adler, Jaguaari/Leopardi have the same length — native review 2026-11-04)
     // a NEW page whose theme has fewer clean pictures than cards, even two letters longer (2026-11-15: en birds — the macaw is
     // the parrot's double; fi occupations, three clean of seventeen), shows FEWER, LARGER cards, all of them clean: six (2 x 3,
     // the level-1 card size) or four (2 x 2). Only such a page takes this path — any other page draws as before.
-    if (fresh && !d.bank && !d.starter) {
+    if ((fresh || nlJobs) && !d.bank && !d.starter) {
       const clean = poolFor(d.maxLetters + 2).filter((e) => !risky(e));
       if (clean.length < d.cards && clean.length >= 4) {
         const n = clean.length >= 6 ? 6 : 4;

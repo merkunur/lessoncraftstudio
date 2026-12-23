@@ -110,9 +110,13 @@ function run(d) {
     if (!d[loc]) fail('P6', loc + ' has the first page but not the panel strings');
     for (const k of Object.keys(d.$my.en)) if (!ui[k]) fail('P6', loc + ' ' + k + ' is missing');
     for (const [k, v] of Object.entries(ui)) {
-      if (!(k in d.$my.en)) { fail('P6', loc + ' ' + k + ' is no string of the English file'); continue; }
-      if (slots(v) !== slots(d.$my.en[k])) fail('P6', loc + ' ' + k + ' has the placeholders "' + slots(v) + '", its English source "' + slots(d.$my.en[k]) + '"');
       if (PRICE.test(v)) fail('P6', loc + ' ' + k + ' holds a price');
+      // the heading of a grade page, written by the language itself; a string of one grade (<key>_P) may leave a placeholder out, never add one
+      if (/^teachHeading(_[PK1-9])?$/.test(k)) { if (slots(v) !== '{grade}') fail('P6', loc + ' ' + k + ' does not name the grade'); continue; }
+      const base = k.replace(/_[PK1-9]$/, '');
+      if (!(base in d.$my.en)) { fail('P6', loc + ' ' + k + ' is no string of the English file'); continue; }
+      if (base !== k) { for (const x of v.match(/\{\w+\}/g) || []) if (!d.$my.en[base].includes(x)) fail('P6', loc + ' ' + k + ' has the placeholder ' + x + ', which its English source has not'); continue; }
+      if (slots(v) !== slots(d.$my.en[k])) fail('P6', loc + ' ' + k + ' has the placeholders "' + slots(v) + '", its English source "' + slots(d.$my.en[k]) + '"');
     }
   }
   // P7

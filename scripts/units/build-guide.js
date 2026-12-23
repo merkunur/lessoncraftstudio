@@ -93,7 +93,7 @@ function html(unit) {
   const subject = ui['subject_' + unit.subject + '_' + unit.grade] || ui['subject_' + unit.subject] || unit.subject;
   // (the table at a glance lists a lesson's OWN standards; what it reviews or reaches ahead to is on the lesson's page)
   // (a framework without codes, such as the German Bildungsstandards, is named by the heading the objective stands under)
-  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? [s.framework, s.code].join(' ') : (s.title || s.framework))).filter(Boolean))];
+  const std = (l) => [...new Set(l.standards.filter((s) => s.rel === 'teaches' || (ui.guideColStandards && s.rel === 'extends')).map((s) => (s.code ? (/^kerndoel /.test(s.code) ? s.code : [s.framework, s.code].join(' ')) : (s.title || s.framework))).filter(Boolean))];
   // a PRESCHOOL THEME week (Stage D-4): its four daily blocks by strand, with each block's line of the observation checklist
   const theme = unit.subject === 'theme';
   const glance = theme
@@ -118,7 +118,7 @@ function html(unit) {
     if (l.maker) need.push('<li><b>' + esc(ui.slotMaker) + COLON + '</b> ' + esc(fill(ui.slotMakerText, { name: l.maker.name })) + '</li>');
     const pics = l.paper.map((p) => '<figure><img src="' + thumb(p.core) + '" alt=""><figcaption>' + esc(p.title) + '</figcaption></figure>').join('');
     const rel = { teaches: ui.standardTeaches, reviews: ui.standardReviews, ahead: ui.standardAhead, prepares: ui.standardPrepares, extends: ui.standardExtends };
-    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
+    const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc(/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) + (s.goal ? ': ' + esc(s.goal) : '') : '') + '</span>').join('');
     const days = (ui.weekdays || '').split('|');
     // (a preschool theme block's five day lines stand on the week-at-a-glance grid, weekGrids below, not on its sheet)
     const no = l.strand ? (ui['strand_' + l.strand] || '') : fill(ui.lessonWord, { n: l.n }) + (place(l) ? ' · ' + place(l) : l.days && ui.lessonDays ? ' · ' + (l.days === 1 && ui.lessonDay1 ? ui.lessonDay1 : fill(ui.lessonDays, { n: l.days })) : '');

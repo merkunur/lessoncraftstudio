@@ -5,6 +5,7 @@
  * says how many weeks its lessons take and that they do not fill a school year; it never claims more.
  * The printable plan is a Teacher-only file (a link to the gate, like a unit's teacher guide). */
 import '@/components/units/units.css';
+import { colon } from '@/lib/colon';
 import { baloo2, nunito } from '@/lib/fonts/direction-a';
 import { getTranslations } from 'next-intl/server';
 import { canonicalUrl, localePath } from '@/lib/seo/url';
@@ -97,7 +98,7 @@ export default async function UnitPlanPage({ locale, plan, ui: texts }: { locale
                   </ol>
                   {r.standards.length ? (
                     <p className="un-plan-standards">
-                      <span className="un-plan-standards-name">{[ui.planColStandards, plan.framework].filter(Boolean).join(', ')}:</span>{' '}
+                      <span className="un-plan-standards-name">{[ui.planColStandards, plan.framework].filter(Boolean).join(', ')}{colon(locale)}</span>{' '}
                       {r.standards.join(', ')}
                     </p>
                   ) : null}

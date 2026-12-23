@@ -1,0 +1,251 @@
+{
+ "$comment": "French, the last open lines (batch fr-last, 2026-12-23): lines that the lessons of the maternelle, the CP, the CE1 and the CE2 teach and that no other authored file named as taught. Merged last by scripts/curricula/build-fr.js; a line named here takes the place of `prepares` on the same point.",
+ "points": {
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "ML.M3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-moi 2: every morning the child finds its own label among the others, looks for first names that begin like its own, and the adult names the letters of its name."
+  },
+  "K:class-tools": {
+   "rows": [
+    {
+     "id": "ML.M4.37",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-rentree 3: who wants to write its first name takes its label as the model; the children look for the wall chart that holds the answer."
+  },
+  "K:spell-first-words": {
+   "rows": [
+    {
+     "id": "ML.M5.37",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-lit-premiers-ecrits 4: looks at a word, hides it, writes it from memory, checks it, and uses it the next day as the caption of a drawing."
+  },
+  "K:rhyme-and-beat-in-poems": {
+   "rows": [
+    {
+     "id": "ML.M3.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M4.16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-galette 2 and frk-lit-comptines-rimes 1: says short rhymes with close sounds (poule, boule, pain, bain; Sacha chasse six souris)."
+  },
+  "K:alphabet-order": {
+   "rows": [
+    {
+     "id": "ML.M5.36",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-lit-alphabet-trois-ecritures 7: sings along the frieze as far as the letter it needs for the word it writes, finds it and copies it."
+  },
+  "K:number-bonds-k": {
+   "rows": [
+    {
+     "id": "MM.M3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-secours 3: five firefighters as three and two, two and three, four and one; the bar turns and the child says that it is still five."
+  },
+  "P:tree-coming-down": {
+   "rows": [
+    {
+     "id": "MM.M4.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-noel 3: four decorations, three still on the branch: how many are in the closed box? Finds the hidden part and opens the box."
+  },
+  "2:listen-and-comment": {
+   "rows": [
+    {
+     "id": "F.CP.43",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr1-lit-livres-poesie-parole 3: listens to its own recorded minute, speaks about it first, hears two remarks and starts again; three pupils say the talk in other words."
+  },
+  "1:shades-of-meaning": {
+   "rows": [
+    {
+     "id": "F.CP.47",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr1-lit-vocabulaire 5: from words known since the maternelle to finer ones (tapoter, taper, cogner; siroter, boire, engloutir), acted out in a situation and put in order."
+  },
+  "1:words-by-category": {
+   "rows": [
+    {
+     "id": "F.CP.53",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr1-lit-vocabulaire 1: sorts and names again the words of the maternelle (fruits, clothes, dishes, vehicles), says the rule and finds four words for each group by heart."
+  },
+  "1:write-in-the-style-of": {
+   "rows": [
+    {
+     "id": "F.CP.54",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr1-lit-ecrire-ses-textes 5: reuses the learned formula (Dans… il y a…) and known words under one constraint, first aloud, then in writing."
+  },
+  "2:read-and-answer": {
+   "rows": [
+    {
+     "id": "F.CE1.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr2-lit-lire-et-comprendre-des-recits 2: reads alone short stories and then a text of about fourteen printed lines (Qui a pris le sucre ?) and answers with the finger on the text."
+  },
+  "2:fair-copy": {
+   "rows": [
+    {
+     "id": "F.CE1.23",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr2-lit-cursive-et-copie 4: a short text copied in cursive while a five-minute sand timer runs, week after week, each compares only with itself."
+  },
+  "2:spell-by-syllables": {
+   "rows": [
+    {
+     "id": "F.CE2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "fr3-lit-lire-vite-et-avec-expression 1: daily cards with every spelling learned since the CP, read at sight and in a word; the hesitant card comes back the next day."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "C1.5.1.M3.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-jouer 5: waits for the tricycle with a two-minute sand timer in front of the eyes, then changes over."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "C1.5.2.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-paques 2: goes near the nest, far from it, and says who it is near to or far from; changes places with the caller to see it from there."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-crepes 4: stirs sugar and flour into two glasses of water, looks, tastes, and makes the batter."
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "C1.6.2.M3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-hiver 4: melts a block of ice in several ways and puts the water back into the freezer: hard again the next day."
+  },
+  "K:wind-watch": {
+   "rows": [
+    {
+     "id": "C1.6.2.M4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-carnaval 4: makes wind with a piece of card, feels it on the skin, sees it in streamers, catches air in a paper bag."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "EV.M4.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frp-sens 5: five tables, five ways of finding out; at the end the child says what its body found pleasant or unpleasant and where it felt it."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "C1.3.2.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.2.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-lit-rentree-ecouter-parler 6: sings together after the hand of a conductor, from very soft to loud, then invents the voice of a mouse and of a bear."
+  },
+  "K:build-instruments": {
+   "rows": [
+    {
+     "id": "C1.3.2.M5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-sci-des-objets-pour-faire 5: the instruments of the class accompany a known song together: softly, loud, silence."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "C1.3.3.M5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.3.M5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-lit-contes-et-personnages 4: tries the voice of a character, makes a stick puppet and plays the tale with three others in front of the class of the moyens."
+  },
+  "K:near-and-far-in-a-picture": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-soc-la-terre-de-loin 5: composes a landscape under given constraints: three strips of torn paper one behind the other, the same tree in three sizes."
+  },
+  "K:story-who-where": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-lit-ecouter-des-histoires 3: draws the characters and the place as it imagined them, before the book is opened, and compares."
+  },
+  "K:grid-copy": {
+   "rows": [
+    {
+     "id": "C1.3.1.M5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "frk-observer-et-reflechir 6: draws a figure again from a model, square by square, and compares the two drawings."
+  }
+ }
+}

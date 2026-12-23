@@ -390,7 +390,7 @@ function faceGenerations(bankLoc, d, locale, rng, over) {
   if (byGen.some((a) => !a.length)) throw new Error(`${ID}: ${locale} F1 pool has an empty generation (${byGen.map((a) => a.length).join('/')}) — refuse`);
   const PERMS = [[0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];   // [0,1,2] = printed in answer order: never
   let rows = null;
-  for (let t = 0; t < TRIES && !rows; t++) {
+  for (let t = 0; t < (locale === 'no' ? 20 * TRIES : TRIES) && !rows; t++) {   // no: tante and onkel, two words fewer (2026-12-23)
     const cyc = byGen.map((a) => rng.shuffle(a));
     const cand = [];
     for (let r = 0; r < d.rows; r++) {

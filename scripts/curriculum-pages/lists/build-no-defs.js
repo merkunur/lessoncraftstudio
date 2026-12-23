@@ -41,6 +41,24 @@ const PAGES = [
   },
   // (no-units-k) the language year of the barnehage
   {"id":"rammeplan-kommunikasjon-sprak-tekst","registry":"no","framework":"rammeplan-barnehagen","areas":["RP.9.1"],"partsTitle":"Fagområdet","subject":"literacy","grades":["P"],"unitGrades":["K"],"gradeLabel":"barnehagens siste år","slug":"rammeplan-kommunikasjon-sprak-og-tekst","title":"Kommunikasjon, språk og tekst i rammeplanen, med øktene våre til de eldste barna i barnehagen","metaTitle":"Kommunikasjon, språk og tekst i rammeplanen: økter","metaDescription":"Fagområdet kommunikasjon, språk og tekst i Rammeplan for barnehagen, punkt for punkt, med øktene våre: rim, lyder, samtale, bøker og lekeskrift.","notGoals":{"RP.9.1.8":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.9":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.10":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»","RP.9.1.11":"a sentence of the introduction of the fagområde, no point under «skal barnehagen bidra til at barna»"}},
+  // (2026-12-23, no-units-world-1) the emner in naturfag of 1. trinn: eight of the ten aims after 2. trinn. Samfunnsfag, KRLE and mat og helse have no page yet: too few of
+  // their aims are taught on 1. trinn alone (10 of 13, 7 of 13, 4 of 9); they come with 2. trinn (samfunnsfag) and 3. trinn (KRLE, mat og helse: aims after 4. trinn)
+  // (2026-12-23, no-units-world-2) with the year of 2. trinn: naturfag 10 of 10 aims, samfunnsfag 12 of 13 (the aim on diversity waits for the Sami lessons). KRLE (10 of 13) and mat og
+  // helse (7 of 9) are aims after 4. trinn: their pages come with 3. trinn
+  {
+    id: 'lk20-naturfag', registry: 'no', framework: 'lk20-naturfag', partsTitle: 'Naturfag', subject: 'science', grades: ['1-2'], gradeLabel: '1. og 2. trinn',
+    slug: 'kompetansemal-naturfag-2-trinn',
+    title: 'Kompetansemål i naturfag etter 2. trinn, med økter til 1. og 2. trinn',
+    metaTitle: 'Kompetansemål naturfag 1.–2. trinn (LK20), med økter',
+    metaDescription: 'Alle kompetansemålene i naturfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: natur, vær, kroppen, stoffer og teknologi.',
+  },
+  {
+    id: 'lk20-samfunnsfag', registry: 'no', framework: 'lk20-samfunnsfag', partsTitle: 'Samfunnsfag', subject: 'social', grades: ['1-2'], gradeLabel: '1. og 2. trinn',
+    slug: 'kompetansemal-samfunnsfag-2-trinn',
+    title: 'Kompetansemål i samfunnsfag etter 2. trinn, med økter til 1. og 2. trinn',
+    metaTitle: 'Kompetansemål samfunnsfag 1.–2. trinn (LK20), med økter',
+    metaDescription: 'Kompetansemålene i samfunnsfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: regler, vennskap, kart, før i tida og miljø.',
+  },
   {
     id: 'rammeplan-antall-rom-form', registry: 'no', framework: 'rammeplan-barnehagen', areas: ['RP.9.5'], partsTitle: 'Fagområdet', subject: 'math', grades: ['P'], gradeLabel: 'barnehagens siste år',
     slug: 'rammeplan-antall-rom-og-form',

@@ -1527,6 +1527,497 @@
    "firstWeeks": 13
   },
   {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "kartlegging-naturfag-1-trinn",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:migrating-birds",
+     "n": 5,
+     "title": "Trekkfugler og fugler som blir her",
+     "type": "G1-952",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:five-senses",
+     "n": 3,
+     "title": "De fem sansene",
+     "type": "G1-357",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:clean-kitchen",
+     "n": 6,
+     "title": "Rent kjøkken: før vi lager mat",
+     "type": "G1-974",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-lys-lyd",
+     "lesson": "1:shadows-near-far",
+     "n": 2,
+     "title": "Slik blir en skygge til",
+     "type": "G2-689",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-vinter",
+     "lesson": "1:sun-earth-moon",
+     "n": 5,
+     "title": "Sola, jorda og månen",
+     "type": "G1-378",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-vinter",
+     "lesson": "1:weather-through-the-seasons",
+     "n": 8,
+     "title": "Været gjennom året",
+     "type": "G1-162",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lesson": "1:materials-recycling",
+     "n": 2,
+     "title": "Hva er det laget av? Vi kildesorterer",
+     "type": "G1-364",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lesson": "1:sink-float",
+     "n": 3,
+     "title": "Flyter eller synker? Gjett og test",
+     "type": "G1-399",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lesson": "1:plant-parts",
+     "n": 2,
+     "title": "Delene av en plante",
+     "type": "G1-376",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lesson": "1:animal-classes-coverings",
+     "n": 7,
+     "title": "Pels, fjær eller skjell?",
+     "type": "G1-201",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kartlegging-naturfag-1-trinn",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:tree-parts",
+     "n": 2,
+     "title": "Løvtre og bartre: rot, stamme og krone",
+     "type": "G1-754",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:mushrooms-look-never-taste",
+     "n": 4,
+     "title": "Sopp: Vi ser, men smaker ikke",
+     "type": "G1-769",
+     "rank": null,
+     "ruled": "A safety rule that must sit: asked again in January. (Light and sound end after the middle of the year and are asked in June.)"
+    },
+    {
+     "unit": "no1-nat-host",
+     "lesson": "K:seasons#dyrene-om-vinteren",
+     "n": 7,
+     "title": "Dyrene om vinteren: Hvem sover, og hvem er våken?",
+     "type": "G1-753",
+     "rank": null,
+     "ruled": "Asked while the animals sleep: January is the month to see who is awake."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:healthy-habits",
+     "n": 2,
+     "title": "Tannpuss og rene hender",
+     "type": "G1-404",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:healthy-lunchbox",
+     "n": 3,
+     "title": "Matpakka mi: grovt, pålegg og noe grønt",
+     "type": "G1-954",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:plate-model-lunch",
+     "n": 4,
+     "title": "Tallerkenen: Halvparten grønt",
+     "type": "G1-771",
+     "rank": null,
+     "ruled": "Food fills five weeks before January: two short parts on it."
+    }
+   ],
+   "taughtBy": {
+    "half": 54,
+    "of": 108,
+    "units": [
+     {
+      "unit": "no1-nat-host",
+      "lastDay": 16
+     },
+     {
+      "unit": "no1-nat-kroppen",
+      "lastDay": 29
+     },
+     {
+      "unit": "no1-nat-mat",
+      "lastDay": 45
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:tree-leaves-fruits",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:healthy-habits",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:animal-products",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kartlegging-naturfag-1-trinn",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "K:seasons#arstidene-skifter",
+     "n": 6,
+     "title": "Årstidene skifter",
+     "type": "K-338",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:body-parts",
+     "n": 1,
+     "title": "Kroppsdelene: Skriv ordet",
+     "type": "G1-356",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:food-groups",
+     "n": 1,
+     "title": "Vi sorterer maten i grupper",
+     "type": "G1-207",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "kartlegging-samfunnsfag-1-trinn",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:teasing-or-bullying",
+     "n": 5,
+     "title": "Lek, erting eller mobbing?",
+     "type": "G1-838",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:be-seen-in-the-dark",
+     "n": 5,
+     "title": "Refleks: Blir du sett i mørket?",
+     "type": "G1-758",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Høytidene på årshjulet",
+     "type": "G1-766",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-familien",
+     "lesson": "1:family-generations",
+     "n": 2,
+     "title": "Barn, foreldre og besteforeldre",
+     "type": "G1-385",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-familien",
+     "lesson": "1:school-play-long-ago",
+     "n": 7,
+     "title": "Skole og lek før og nå",
+     "type": "G1-658",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lesson": "1:say-no-go-tell",
+     "n": 4,
+     "title": "Si nei, gå, si fra",
+     "type": "G1-651",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lesson": "1:online-feels-wrong-get-help",
+     "n": 6,
+     "title": "Noe på nettet kjennes feil",
+     "type": "G1-896",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-krle-fortellinger",
+     "lesson": "1:lost-sheep",
+     "n": 2,
+     "title": "Sauen som ble borte",
+     "type": "G1-982",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:map-key",
+     "n": 1,
+     "title": "Kart og tegnforklaring",
+     "type": "G1-379",
+     "rank": null,
+     "placed": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:why-17-may",
+     "n": 6,
+     "title": "17. mai: Hva er det vi feirer?",
+     "type": "G1-976",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no1-krle-undre-seg",
+     "lesson": "1:good-citizen",
+     "reason": "Asked in January; right and wrong come back in the parts on bullying and on saying no."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kartlegging-samfunnsfag-1-trinn",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:rules-in-places",
+     "n": 2,
+     "title": "Regler på ulike steder",
+     "type": "G1-653",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:road-signs",
+     "n": 2,
+     "title": "Trafikkskilt på skoleveien",
+     "type": "G1-384",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:grown-ups-phone-number",
+     "n": 4,
+     "title": "Nødnumre: 110, 112 og 113",
+     "type": "G1-950",
+     "rank": null,
+     "ruled": "The emergency numbers are asked twice a year: they must sit."
+    },
+    {
+     "unit": "no1-krle-undre-seg",
+     "lesson": "1:good-citizen",
+     "n": 2,
+     "title": "Ærlig, hjelpsom og rettferdig",
+     "type": "G1-654",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:advent-lucia-christmas",
+     "n": 2,
+     "title": "Advent, lucia og jul",
+     "type": "G1-775",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:family-celebrations-traditions",
+     "n": 4,
+     "title": "To familier feirer: id og jul",
+     "type": "G2-910",
+     "rank": null,
+     "ruled": "Two families, two feasts: what is alike is asked while December is fresh."
+    }
+   ],
+   "taughtBy": {
+    "half": 52,
+    "of": 104,
+    "units": [
+     {
+      "unit": "no1-sam-klassen",
+      "lastDay": 13
+     },
+     {
+      "unit": "no1-sam-skoleveien",
+      "lastDay": 25
+     },
+     {
+      "unit": "no1-krle-undre-seg",
+      "lastDay": 36
+     },
+     {
+      "unit": "no1-krle-hoytider",
+      "lastDay": 47
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:rules-in-places",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:road-signs",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kartlegging-samfunnsfag-1-trinn",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "K:class-rules",
+     "n": 1,
+     "title": "Klassereglene våre",
+     "type": "K-712",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:make-friends-solve-conflicts",
+     "n": 3,
+     "title": "Å få venner og bli venner igjen",
+     "type": "G1-836",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:different-ways-to-learn",
+     "n": 4,
+     "title": "Vi lærer på ulike måter",
+     "type": "G1-837",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "K:road-safety#hvor-er-det-trygt-a-krysse",
+     "n": 1,
+     "title": "Hvor er det trygt å krysse?",
+     "type": "G1-767",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -2789,6 +3280,565 @@
      "unit": "no1-nor-hoytlesing",
      "lesson": "1:book-talk",
      "reason": "Listening is heard in the talk about the book; here the child reads a story itself."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "kartlegging-naturfag-2-trinn",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "1:conifers",
+     "n": 2,
+     "title": "Gran, furu og einer",
+     "type": "G1-951",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "3:grain-to-bread",
+     "n": 4,
+     "title": "Fra korn til brød",
+     "type": "G3-716",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:healthy-habits-why",
+     "n": 3,
+     "title": "Gode vaner: Hvorfor gjør vi det?",
+     "type": "G2-379",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-himmel-aar",
+     "lesson": "2:moon-phases",
+     "n": 3,
+     "title": "Månen forandrer seg",
+     "type": "G2-367",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-vann-luft",
+     "lesson": "3:changes-of-state",
+     "n": 1,
+     "title": "Is, vann og vanndamp",
+     "type": "G3-719",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-vann-luft",
+     "lesson": "2:filter-water",
+     "n": 5,
+     "title": "Vi renser vann",
+     "type": "G2-745",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-teknologi",
+     "lesson": "2:describe-materials",
+     "n": 1,
+     "title": "Vi beskriver materialer",
+     "type": "G2-584",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-teknologi",
+     "lesson": "2:simple-machines",
+     "n": 4,
+     "title": "Enkle maskiner: vektstang, hjul og skråplan",
+     "type": "G2-746",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-var",
+     "lesson": "2:plant-parts#plantedelene-og-jobben-deres",
+     "n": 1,
+     "title": "Plantedelene og jobben deres",
+     "type": "G2-364",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-var",
+     "lesson": "2:seeds-on-the-move",
+     "n": 8,
+     "title": "Frø på reise",
+     "type": "G2-600",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kartlegging-naturfag-2-trinn",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Skogens etasjer",
+     "type": "G3-712",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "2:food-chains",
+     "n": 6,
+     "title": "Hvem spiser hvem? Næringskjeder",
+     "type": "G2-698",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "2:plant-parts",
+     "n": 2,
+     "title": "Hvilke deler av planten spiser vi?",
+     "type": "G2-363",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "2:materials",
+     "n": 7,
+     "title": "Kildesortering: Finn den som ikke passer",
+     "type": "G2-348",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:germs-and-vaccines",
+     "n": 2,
+     "title": "Smitte og vaksiner",
+     "type": "G2-800",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:protect-five-senses",
+     "n": 4,
+     "title": "Ta vare på sansene",
+     "type": "G2-884",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 60,
+    "of": 120,
+    "units": [
+     {
+      "unit": "no2-nat-skogen",
+      "lastDay": 17
+     },
+     {
+      "unit": "no2-nat-kjokken",
+      "lastDay": 33
+     },
+     {
+      "unit": "no2-nat-kroppen",
+      "lastDay": 47
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "1:conifers",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "2:plant-parts",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:germs-and-vaccines",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kartlegging-naturfag-2-trinn",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:tree-leaves-fruits",
+     "n": 3,
+     "title": "Hvilket tre er det? Blader, frø og kongler",
+     "type": "G1-764",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:animal-products",
+     "n": 2,
+     "title": "Hva får vi fra dyrene?",
+     "type": "G1-751",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-lys-lyd",
+     "lesson": "1:vibrations-make-sound",
+     "n": 3,
+     "title": "Lydstasjoner: Kjenn at det dirrer",
+     "type": "G1-626",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lesson": "1:sort-by-property",
+     "n": 1,
+     "title": "Sorter etter egenskap: myk, hard, glatt, ru",
+     "type": "G1-898",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lesson": "1:life-cycles",
+     "n": 4,
+     "title": "Fra frø til plante",
+     "type": "G1-388",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "ruledOut": [
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:body-parts",
+     "reason": "Washing, sleep and teeth are asked again in the unit check on the body in week 15."
+    },
+    {
+     "unit": "no1-nat-vinter",
+     "lesson": "1:weather",
+     "reason": "August asks no winter; weather and the thermometer come back in week 18."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "kartlegging-samfunnsfag-2-trinn",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:class-agreement",
+     "n": 1,
+     "title": "Min mening, din mening: klasseavtalen",
+     "type": "G2-614",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lesson": "2:fire-useful-dangerous",
+     "n": 3,
+     "title": "Ild: nyttig og farlig",
+     "type": "G2-684",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-krle-bygg",
+     "lesson": "2:winter-traditions",
+     "n": 4,
+     "title": "Lys i mørket: vinterfester",
+     "type": "G2-620",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-venner",
+     "lesson": "2:online-safety-requests",
+     "n": 6,
+     "title": "Nettvett: Hva svarer jeg?",
+     "type": "G2-816",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-mange-folk",
+     "lesson": "2:continents",
+     "n": 1,
+     "title": "Verdensdelene",
+     "type": "G2-370",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-krle-hoytider",
+     "lesson": "2:local-church-long-ago",
+     "n": 1,
+     "title": "Kirka på stedet vårt",
+     "type": "G2-752",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-for",
+     "lesson": "2:past-present-future",
+     "n": 1,
+     "title": "Fortid, nåtid og framtid",
+     "type": "G2-911",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-for",
+     "lesson": "2:money-then-now",
+     "n": 8,
+     "title": "Penger før og nå: fra bytte til mobil",
+     "type": "G2-754",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-kart",
+     "lesson": "2:nordic-neighbours",
+     "n": 4,
+     "title": "Norge og Norden på kartet",
+     "type": "G2-028",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-penger-miljo",
+     "lesson": "2:reduce-reuse-recycle-replant",
+     "n": 5,
+     "title": "Bruke mindre, bruke om igjen, sortere",
+     "type": "G2-885",
+     "rank": null,
+     "placed": "What a class of 3. trinn builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "no2-krle-rett-galt",
+     "lesson": "2:golden-rule",
+     "reason": "Asked in January; the talk with a reason is watched in the unit."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kartlegging-samfunnsfag-2-trinn",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:majority-decides-vote",
+     "n": 2,
+     "title": "Flertallet bestemmer. Og de andre?",
+     "type": "G2-747",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:community-laws",
+     "n": 3,
+     "title": "Lover vi alle følger",
+     "type": "G2-615",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lesson": "2:road-signs",
+     "n": 1,
+     "title": "Skiltene i trafikken",
+     "type": "G2-360",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lesson": "2:emergency-call",
+     "n": 5,
+     "title": "110, 112 eller 113? Når du ringer",
+     "type": "G2-686",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-krle-bygg",
+     "lesson": "2:religions-symbols-places",
+     "n": 1,
+     "title": "Kristendom, jødedom og islam: bygg, bok og tegn",
+     "type": "G2-751",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-krle-rett-galt",
+     "lesson": "2:golden-rule",
+     "n": 1,
+     "title": "Den gylne regel",
+     "type": "G2-032",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 62,
+    "of": 124,
+    "units": [
+     {
+      "unit": "no2-sam-demokrati",
+      "lastDay": 13
+     },
+     {
+      "unit": "no2-sam-trygg",
+      "lastDay": 26
+     },
+     {
+      "unit": "no2-krle-bygg",
+      "lastDay": 37
+     },
+     {
+      "unit": "no2-krle-rett-galt",
+      "lastDay": 47
+     },
+     {
+      "unit": "no2-sam-venner",
+      "lastDay": 61
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:majority-decides-vote",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-sam-venner",
+     "lesson": "2:good-friends-fix-a-friendship",
+     "reason": "The lessons on friends and the net run around January; June asks its part on the net."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kartlegging-samfunnsfag-2-trinn",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:class-meeting",
+     "n": 6,
+     "title": "Klassemøte: forslag og avstemning",
+     "type": "G1-773",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-familien",
+     "lesson": "1:my-timeline",
+     "n": 1,
+     "title": "Tidslinja mi: fra baby til i dag",
+     "type": "G1-756",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:map-key#skattejakt-folg-veien-pa-kartet",
+     "n": 2,
+     "title": "Skattejakt: Følg veien på kartet",
+     "type": "G1-528",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:our-town-places",
+     "n": 4,
+     "title": "Steder der vi bor",
+     "type": "G1-959",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:symbols-of-norway",
+     "n": 7,
+     "title": "Flagget, kongen og riksvåpenet",
+     "type": "G1-977",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. trinn; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "ruledOut": [
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "K:road-safety#hvor-er-det-trygt-a-krysse",
+     "reason": "Asked in January and June of 1. trinn; the first unit check of the autumn on traffic follows in week 8."
+    },
+    {
+     "unit": "no1-krle-undre-seg",
+     "lesson": "1:good-citizen",
+     "reason": "Talks without a right answer are no part of a check on paper."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "Asked in January and June of 1. trinn; the feasts come back in week 12."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lesson": "1:meet-tell-share-feelings",
+     "reason": "What a child feels is no way to begin a school year; the lessons on friends follow in week 15."
+    },
+    {
+     "unit": "no1-krle-fortellinger",
+     "lesson": "1:lost-sheep",
+     "reason": "The stories are told again before they are asked."
     }
    ]
   },
@@ -4930,6 +5980,649 @@
      "unit": "no3-nor-rettskriving",
      "lesson": "3:compound-nouns-and-linking-letters",
      "reason": "One word, and with which letter between: the mistake seen longest in Norwegian texts."
+    }
+   ]
+  },
+  "year-1-science-middle": {
+   "drop": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:tree-leaves-fruits",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:healthy-habits",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:animal-products",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nat-host",
+     "lessons": [
+      "1:tree-parts"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lessons": [
+      "1:healthy-habits"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lessons": [
+      "1:healthy-lunchbox"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-nat-host",
+     "lesson": "K:seasons#dyrene-om-vinteren",
+     "reason": "Asked while the animals sleep: January is the month to see who is awake."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lesson": "1:plate-model-lunch",
+     "reason": "Food fills five weeks before January: two short parts on it."
+    },
+    {
+     "unit": "no1-nat-host",
+     "lesson": "1:mushrooms-look-never-taste",
+     "reason": "A safety rule that must sit: asked again in January. (Light and sound end after the middle of the year and are asked in June.)"
+    }
+   ]
+  },
+  "year-1-science-end": {
+   "place": [
+    {
+     "unit": "no1-nat-host",
+     "lessons": [
+      "1:migrating-birds"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-kroppen",
+     "lessons": [
+      "1:five-senses"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lessons": [
+      "1:clean-kitchen"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-lys-lyd",
+     "lessons": [
+      "1:shadows-near-far"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-vinter",
+     "lessons": [
+      "1:sun-earth-moon"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lessons": [
+      "1:materials-recycling"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lessons": [
+      "1:plant-parts"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-nat-vinter",
+     "lesson": "1:weather-through-the-seasons",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lesson": "1:sink-float",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lesson": "1:animal-classes-coverings",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    }
+   ]
+  },
+  "year-1-social-middle": {
+   "drop": [
+    {
+     "unit": "no1-sam-klassen",
+     "lesson": "1:rules-in-places",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:road-signs",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-sam-klassen",
+     "lessons": [
+      "1:rules-in-places"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lessons": [
+      "1:road-signs"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-krle-undre-seg",
+     "lessons": [
+      "1:good-citizen"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lessons": [
+      "1:advent-lucia-christmas"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "1:grown-ups-phone-number",
+     "reason": "The emergency numbers are asked twice a year: they must sit."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:family-celebrations-traditions",
+     "reason": "Two families, two feasts: what is alike is asked while December is fresh."
+    }
+   ]
+  },
+  "year-1-social-end": {
+   "place": [
+    {
+     "unit": "no1-sam-klassen",
+     "lessons": [
+      "1:teasing-or-bullying"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-skoleveien",
+     "lessons": [
+      "1:be-seen-in-the-dark"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lessons": [
+      "1:festivals-of-the-year"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-familien",
+     "lessons": [
+      "1:family-generations"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lessons": [
+      "1:say-no-go-tell"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-krle-fortellinger",
+     "lessons": [
+      "1:lost-sheep"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lessons": [
+      "1:map-key"
+     ],
+     "reason": "What a class of 2. trinn builds on."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "no1-krle-undre-seg",
+     "lesson": "1:good-citizen",
+     "reason": "Asked in January; right and wrong come back in the parts on bullying and on saying no."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-sam-familien",
+     "lesson": "1:school-play-long-ago",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lesson": "1:online-feels-wrong-get-help",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:why-17-may",
+     "reason": "A second part of a long unit: another lesson of the year that 2. trinn builds on."
+    }
+   ]
+  },
+  "year-2-science-beginning": {
+   "drop": [
+    {
+     "unit": "no1-nat-kroppen",
+     "lesson": "1:body-parts",
+     "reason": "Washing, sleep and teeth are asked again in the unit check on the body in week 15."
+    },
+    {
+     "unit": "no1-nat-vinter",
+     "lesson": "1:weather",
+     "reason": "August asks no winter; weather and the thermometer come back in week 18."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-nat-host",
+     "lessons": [
+      "1:tree-leaves-fruits"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-mat",
+     "lessons": [
+      "1:animal-products"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-lys-lyd",
+     "lessons": [
+      "1:vibrations-make-sound"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-ting-og-stoffer",
+     "lessons": [
+      "1:sort-by-property"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-nat-var-og-dyr",
+     "lessons": [
+      "1:life-cycles"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "drop": [
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "1:conifers",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "2:plant-parts",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:germs-and-vaccines",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-nat-skogen",
+     "lessons": [
+      "2:habitats-adaptations"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lessons": [
+      "2:plant-parts"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lessons": [
+      "2:germs-and-vaccines"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-nat-skogen",
+     "lesson": "2:food-chains",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lesson": "2:materials",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lesson": "2:protect-five-senses",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "place": [
+    {
+     "unit": "no2-nat-skogen",
+     "lessons": [
+      "1:conifers"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-kjokken",
+     "lessons": [
+      "3:grain-to-bread"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-kroppen",
+     "lessons": [
+      "2:healthy-habits-why"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-himmel-aar",
+     "lessons": [
+      "2:moon-phases"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-vann-luft",
+     "lessons": [
+      "3:changes-of-state"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-teknologi",
+     "lessons": [
+      "2:describe-materials"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-var",
+     "lessons": [
+      "2:plant-parts#plantedelene-og-jobben-deres"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-nat-vann-luft",
+     "lesson": "2:filter-water",
+     "reason": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-teknologi",
+     "lesson": "2:simple-machines",
+     "reason": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    },
+    {
+     "unit": "no2-nat-var",
+     "lesson": "2:seeds-on-the-move",
+     "reason": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
+    }
+   ]
+  },
+  "year-2-social-beginning": {
+   "drop": [
+    {
+     "unit": "no1-sam-skoleveien",
+     "lesson": "K:road-safety#hvor-er-det-trygt-a-krysse",
+     "reason": "Asked in January and June of 1. trinn; the first unit check of the autumn on traffic follows in week 8."
+    },
+    {
+     "unit": "no1-krle-undre-seg",
+     "lesson": "1:good-citizen",
+     "reason": "Talks without a right answer are no part of a check on paper."
+    },
+    {
+     "unit": "no1-krle-hoytider",
+     "lesson": "1:festivals-of-the-year",
+     "reason": "Asked in January and June of 1. trinn; the feasts come back in week 12."
+    },
+    {
+     "unit": "no1-sam-kropp-og-folelser",
+     "lesson": "1:meet-tell-share-feelings",
+     "reason": "What a child feels is no way to begin a school year; the lessons on friends follow in week 15."
+    },
+    {
+     "unit": "no1-krle-fortellinger",
+     "lesson": "1:lost-sheep",
+     "reason": "The stories are told again before they are asked."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no1-sam-klassen",
+     "lessons": [
+      "1:class-meeting"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-familien",
+     "lessons": [
+      "1:my-timeline"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lessons": [
+      "1:map-key#skattejakt-folg-veien-pa-kartet"
+     ],
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:our-town-places",
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    },
+    {
+     "unit": "no1-sam-stedet",
+     "lesson": "1:symbols-of-norway",
+     "reason": "Not asked in January or June of 1. trinn; new questions made for August."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "drop": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:majority-decides-vote",
+     "reason": "Topped up by the drafter; the parts of this unit are chosen by hand (place, add)."
+    },
+    {
+     "unit": "no2-sam-venner",
+     "lesson": "2:good-friends-fix-a-friendship",
+     "reason": "The lessons on friends and the net run around January; June asks its part on the net."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lessons": [
+      "2:majority-decides-vote"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lessons": [
+      "2:road-signs"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-krle-bygg",
+     "lessons": [
+      "2:religions-symbols-places"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-krle-rett-galt",
+     "lessons": [
+      "2:golden-rule"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lesson": "2:community-laws",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lesson": "2:emergency-call",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "drop": [
+    {
+     "unit": "no2-krle-rett-galt",
+     "lesson": "2:golden-rule",
+     "reason": "Asked in January; the talk with a reason is watched in the unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "no2-sam-demokrati",
+     "lessons": [
+      "2:class-agreement"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-trygg",
+     "lessons": [
+      "2:fire-useful-dangerous"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-krle-bygg",
+     "lessons": [
+      "2:winter-traditions"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-venner",
+     "lessons": [
+      "2:online-safety-requests"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-mange-folk",
+     "lessons": [
+      "2:continents"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-krle-hoytider",
+     "lessons": [
+      "2:local-church-long-ago"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-for",
+     "lessons": [
+      "2:past-present-future"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-kart",
+     "lessons": [
+      "2:nordic-neighbours"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    },
+    {
+     "unit": "no2-sam-penger-miljo",
+     "lessons": [
+      "2:reduce-reuse-recycle-replant"
+     ],
+     "reason": "What a class of 3. trinn builds on."
+    }
+   ],
+   "add": [
+    {
+     "unit": "no2-sam-for",
+     "lesson": "2:money-then-now",
+     "reason": "A second part of a long unit: another lesson of the year that 3. trinn builds on."
     }
    ]
   }

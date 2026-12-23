@@ -21,6 +21,7 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { splitShared } = require('./lib/reads');
+const { partLessons } = require('./lib/part-lesson.js');
 const REPO = path.join(__dirname, '..', '..');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const loc = arg('loc', 'en');
@@ -98,8 +99,8 @@ const inQ = (t) => (ui.tpWrTasks.includes('„{a}') ? String(t).replace(/„([^�
 // (F-5 review) an observation part may name its own heads (rubric ui: a reading-aloud part is "Lesen", not "Sprechen und Zuhören")
 const wui = (W, k) => (W && W.observe && ((W.ui || {})[OBS[k]] || ui[OBS[k]])) || ui[k];
 const pointRef = (i) => fill(ui.tpWrPointRef, { n: i + 1 });
-function writingRows(W, own) {   // own: the wording of the grade's subject (nl-units-k: ‘Kijkmoment A’, not ‘Toets A’)
-  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b></td><td>' + esc(fill((W.ui || {}).tpWrTasks || (own || ui).tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + (W.noFigures ? '' : W.max) + '</td></tr>'
+function writingRows(W, own, ref) {   // own: the wording of the grade's subject (nl-units-k: ‘Kijkmoment A’, not ‘Toets A’); ref: its lesson, when no other part asks that lesson
+  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b>' + (ref || '') + '</td><td>' + esc(fill((W.ui || {}).tpWrTasks || (own || ui).tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + (W.noFigures ? '' : W.max) + '</td></tr>'
     + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(kindOf(p)) + '</td><td class="n">' + (W.noFigures ? '' : p.max) + '</td></tr>').join('');
 }
 const uiAll = ui;
@@ -124,11 +125,14 @@ function html(c) {
   if (W && W.observe && String(c.grade) === 'K' && ui.tpObsLead_K) W.ui = Object.assign({ tpHow3Observe: ui.tpHow3Observe, tpObsLead: ui.tpObsLead, tpObsPart: ui.tpObsPart, obsScoreTitle: ui.obsScoreTitle }, ui.tpObsGridKey ? { tpObsGridKey: ui.tpObsGridKey } : {}, R.ui);   // (förskoleklass texts, `_K`)
   if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   if (W && W.observe && ui.obsNoFigures) W.noFigures = true;   // (fr-ladders) ui.obsNoFigures: what the adult sees of a child of five is a word, never 0, 1, 2
+  // (2026-12-23) the writing or speaking part is a lesson too: it never stands under "not in the check" (lib/part-lesson.js)
+  const mine = W ? partLessons(loc, u, R).filter((n) => c.notCovered.includes(n)) : [], out = c.notCovered.filter((n) => !mine.includes(n));
+  const mineRef = mine.map((n) => '<br><b>' + esc(fill(ui.lessonRef, { n })) + '</b> ' + esc(lessonOf(n).title)).join('');
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   // (nl-math-checks 2026-12-22) a part that asks of several lessons names each of them
   const alsoOf = (s) => (s.also || []).map((x) => '<br><b>' + esc(fill(ui.lessonRef, { n: x.lesson })) + '</b> ' + esc(x.title)).join('');
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + alsoOf(s) + '</td><td>' + esc(/\{[A-Za-z_]+\}/.test(s.typeTitle) ? ((lessonOf(s.lesson).paper || []).find((x) => x.type === s.type) || {}).title || s.lessonTitle : s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
-    + (W ? writingRows(W, loc === 'nl' || ui.obsNoFigures ? ui : null) : '') + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');   // (nl-units-k) tpNoTotal: a look at a child of five has no sum
+    + (W ? writingRows(W, loc === 'nl' || ui.obsNoFigures ? ui : null, mineRef) : '') + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');   // (nl-units-k) tpNoTotal: a look at a child of five has no sum
   // the class record: one pair of narrow columns (A, B) per part, then the totals
   const head = '<tr><th class="name" rowspan="2">' + esc(ui.tpColName) + '</th>' + c.sections.map((s) => '<th colspan="2">' + s.part + (ui.tpGridPlain ? '' : '<small> /' + s.cards + '</small>') + '</th>').join('') + (W ? W.points.map((p, i) => '<th colspan="2" class="w">' + esc(pointRef(i)) + (W.noFigures ? '' : '<small> /' + p.max + '</small>') + '</th>').join('') : '') + (ui.tpNoTotal ? '' : '<th colspan="2">' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>'
     + '<tr>' + c.sections.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') + (W ? W.points.map(() => '<th class="ab">A</th><th class="ab">B</th>').join('') : '') + (ui.tpNoTotal ? '' : '<th class="ab">A</th><th class="ab">B</th>') + '</tr>';
@@ -143,7 +147,7 @@ function html(c) {
     const easy = p && p.hard ? fill(ui.tpEasyHarder, { title: p.title }) : ui.tpEasyOn;
     return '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + alsoOf(s) + '</td><td>' + esc(still) + '</td><td>' + esc(easy) + '</td><td>' + esc(l.screen && l.screen.title ? l.screen.title : ui.tpNone) + '</td></tr>';
   }).join('');
-  const left = c.notCovered.length ? '<p class="left">' + esc(fill(ui['tpNotCovered_' + c.unit] || ui.tpNotCovered, { lessons: c.notCovered.map((n) => fill(ui.lessonRef, { n })).join(', ') })) + '</p>' : '';
+  const own = ui['tpNotCovered_' + c.unit], left = out.length || (own && c.notCovered.length) ? '<p class="left">' + esc(fill(own || ui.tpNotCovered, { lessons: out.map((n) => fill(ui.lessonRef, { n })).join(', ') })) + '</p>' : '';
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(fill(ui.tpTitle, { unit: c.title })) + '</title>'
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'

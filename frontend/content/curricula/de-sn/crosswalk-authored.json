@@ -16149,6 +16149,318 @@
    ],
    "why": "The child puts the story of Rama and Sita in order, says who is who, decorates a lamp and tells why Hindus light lamps. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-my-body-does": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:visit-the-doctor": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:baby-in-the-belly": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:crane-and-hinge": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-travels": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:when-the-earth-moves": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-made-me-feel": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:face-voice-body": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:stop-think-do": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:a-new-situation": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:everyone-does-it-differently": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:compliments": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:sinterklaas-feast": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:staying-friends": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:being-in-love": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:make-it-together": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:my-groups": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:by-accident-or-on-purpose": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:if-i-choose-this": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts rules by home, school and street, finds the ones that hold at home and at school and draws a rule of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:moving-house": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:free-time": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:our-country-on-the-map": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "SU.3.3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.1-2.3.1.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "The child matches the wings, legs, bill and feathers of the godwit to their use, puts its year in order, compares two farms in a table and explains where the bird breeds best. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "SU.4.3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells low from high water in the Wadden Sea, matches its animals, reads a tide table and plans a walk with it, with a reason for the time. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "SU.1-2.4.7",
+     "rel": "extends"
+    },
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of water from the rain to the tap in order, reckons litres, tells the water company from the water board and explains why paint in the ditch is bad. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:dutch-provinces": {
+   "none": "no goal of the Saxon plans registered here asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:dutch-capitals-and-waters": {
+   "none": "no goal of the Saxon plans registered here asks for the cities, rivers and lakes of the Netherlands; where it names such things, it names those of its own country",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:neighbours-and-europe": {
+   "none": "no goal of the Saxon plans registered here asks for the countries of Europe and their capitals",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "none": "no goal of the Saxon plans registered here asks for the Caribbean islands of the Kingdom of the Netherlands",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:polder-and-mill": {
+   "none": "no goal of the Saxon plans registered here asks for how a lake became land and how a polder is kept dry",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:flood-1953-delta-works": {
+   "none": "no goal of the Saxon plans registered here asks for the flood of 1953 and the works that protect the coast",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:war-and-liberation": {
+   "none": "no goal of the Saxon plans registered here asks for the Second World War in the Netherlands",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "SU.4.1.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "SU.4.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads about a girl in a factory in 1870, tells then from now, reckons her hours, puts the laws of 1874 and 1901 in order and writes to the minister. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:rotterdam-port": {
+   "none": "no goal of the Saxon plans registered here asks for the work and the place of a large sea port",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:hunebedden": {
+   "none": "no goal of the Saxon plans registered here asks for the Stone Age and its graves",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "no goal of the Saxon plans registered here asks for the Romans at the border on the Rhine",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:knights-and-castles": {
+   "none": "no goal of the Saxon plans registered here asks for life in a castle of the Middle Ages",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "SU.3.5.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SU.4.5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads traffic signs, says who goes first at a crossing and explains why. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:love-and-relationships": {
+   "none": "no goal of the Saxon plans registered here asks for the kinds of relationships between people",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "MA.1-2.2.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "MA.3.1.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads and plots points in the first quadrant, continues a pattern of points and follows, corrects and writes step instructions and the rules of a game on it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "MA.1-2.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
+   "review": "gaps-nl-no, 2026-12-23"
   }
  }
 }

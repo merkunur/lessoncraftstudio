@@ -1,0 +1,6 @@
+{
+ "$comment": "Rulings of the batch fr-last (2026-12-23). Laid over lists/fr.json by build-checks.js.",
+ "units": {
+  "frk-observer-et-reflechir": { "turnPos": ["K-039", "K-397", "K-068", "K-286"] }
+ }
+}

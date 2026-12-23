@@ -2,8 +2,8 @@
  "locale": "fr",
  "minBooks": 3,
  "index": {
-  "metaTitle": "Petits livres à imprimer pour la lecture au CP",
-  "metaDescription": "Petits livres pour apprendre à lire au CP : des livres déchiffrables, étape par étape, et des livres illustrés par niveau. À imprimer et à plier."
+  "metaTitle": "Petits livres à imprimer pour lire, du CP au CE2",
+  "metaDescription": "Petits livres de lecture à imprimer et à plier, du CP au CE2 : des livres déchiffrables, étape par étape, et des livres illustrés, du niveau A au niveau I."
  },
  "sets": [
   {
@@ -85,8 +85,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 2 : s, m, f et e",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 2 : s, m, f et e. Mots-outils : un, une. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 2 : s, m, f et e",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 2 : s, m, f et e. Mots-outils : un, une. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "la-rame",
@@ -248,8 +248,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 3 : ch, ou, v et j",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 3 : ch, ou, v et j. Mot-outil : les. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 3 : ch, ou, v et j",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 3 : ch, ou, v et j. Mot-outil : les. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "la-mouche",
@@ -434,8 +434,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 4 : n, p et t",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 4 : n, p et t. Mot-outil : des. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 4 : n, p et t",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 4 : n, p et t. Mot-outil : des. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "vive-la-soupe",
@@ -673,8 +673,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 5 : d et lettres muettes",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 5 : d et lettres muettes. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres CP, étape 5 : d et lettres muettes",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 5 : d et lettres muettes. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "ou-dort-le-chat",
@@ -934,8 +934,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 6 : b, on et an",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 6 : b, on et an. Mots-outils : y, ses. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 6 : b, on et an",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 6 : b, on et an. Mots-outils : y, ses. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "le-mouton-et-le-lion",
@@ -1227,8 +1227,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 7 : c, k, qu et g",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 7 : c, k, qu et g. Mots-outils : tes, avec. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 7 : c, k, qu et g",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 7 : c, k, qu et g. Mots-outils : tes, avec. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "le-sac-de-clara",
@@ -1552,8 +1552,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 8 : è, ê et e (mer)",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 8 : è, ê et e (mer). Mot-outil : deux. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 8 : è, ê et e (mer)",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 8 : è, ê et e (mer). Mot-outil : deux. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "l-escargot-et-la-salade",
@@ -1894,8 +1894,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 9 : oi, eu et œu",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 9 : oi, eu et œu. Mot-outil : chez. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 9 : oi, eu et œu",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 9 : oi, eu et œu. Mot-outil : chez. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "l-etoile-bleue",
@@ -2255,8 +2255,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 10 : z, s (rose) et y",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 10 : z, s (rose) et y. Mot-outil : aussi. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 10 : z, s (rose) et y",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 10 : z, s (rose) et y. Mot-outil : aussi. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "la-valise-de-zoe",
@@ -2648,8 +2648,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 11 : in, ain, ein et un",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 11 : in, ain, ein et un. Mot-outil : fait. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres CP, étape 11 : in, ain, ein et un",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 11 : in, ain, ein et un. Mot-outil : fait. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "le-lapin-de-robin",
@@ -3059,8 +3059,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 12 : au, eau et en",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 12 : au, eau et en. Mots-outils : ces, ce. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 12 : au, eau et en",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 12 : au, eau et en. Mots-outils : ces, ce. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "le-bateau-de-paul",
@@ -3492,8 +3492,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 13 : ai, ei et h",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 13 : ai, ei et h. Mots-outils : pied, cet, cette. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 13 : ai, ei et h",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 13 : ai, ei et h. Mots-outils : pied, cet, cette. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "une-maison-pour-l-hiver",
@@ -3937,8 +3937,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 14 : c (cinéma), ç et g (girafe)",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 14 : c (cinéma), ç et g (girafe). Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres CP, étape 14 : c (cinéma), ç et g (girafe)",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 14 : c (cinéma), ç et g (girafe). Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "le-geant-de-neige",
@@ -4398,8 +4398,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 15 : er, ez, gn, et (bonnet)",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 15 : er, ez, gn, et (bonnet). Mot-outil : femme. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres CP, étape 15 : er, ez, gn, et (bonnet)",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 15 : er, ez, gn, et (bonnet). Mot-outil : femme. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "le-gouter",
@@ -4882,8 +4882,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 16 : ill, ail, eil et -ent muet",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 16 : ill, ail, eil et -ent muet. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres CP, étape 16 : ill, ail, eil et -ent muet",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 16 : ill, ail, eil et -ent muet. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "la-grenouille-et-la-lune",
@@ -5384,8 +5384,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres déchiffrables CP, étape 17 : ien, oin et ph",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 17 : ien, oin et ph. Une feuille à plier par livre et une fiche pour parler du texte.",
+   "metaTitle": "Petits livres déchiffrables CP, étape 17 : ien, oin et ph",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP, étape 17 : ien, oin et ph. Une feuille à plier par livre et une fiche pour parler du texte.",
    "books": [
     {
      "id": "le-chien-de-fabien",
@@ -5937,8 +5937,8 @@
      ]
     }
    ],
-   "metaTitle": "Petits livres CP, étape 18 : y (voyage), x, w et tion",
-   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP et le CE1, étape 18 : y (voyage), x, w et tion. Une feuille à plier par livre, avec des questions.",
+   "metaTitle": "Petits livres CP, étape 18 : y (voyage), x, w et tion",
+   "metaDescription": "Petits livres déchiffrables à imprimer pour le CP et le CE1, étape 18 : y (voyage), x, w et tion. Une feuille à plier par livre, avec des questions.",
    "books": [
     {
      "id": "le-voyage-d-ilan",
@@ -6003,7 +6003,7 @@
     1
    ],
    "metaTitle": "Petits livres illustrés CP à imprimer, niveau A",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau A : une phrase courte par page, une structure qui se répète et une image claire. Lecture pour le CP.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau A : une phrase courte par page, une structure qui se répète et une image claire. Lecture pour le CP.",
    "books": [
     {
      "id": "mon-cartable",
@@ -6268,7 +6268,7 @@
     1
    ],
    "metaTitle": "Petits livres illustrés CP à imprimer, niveau B",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau B : des phrases courtes et une structure qui change, souvent à la dernière page. Lecture pour le CP.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau B : des phrases courtes et une structure qui change, souvent à la dernière page. Lecture pour le CP.",
    "books": [
     {
      "id": "qui-vole",
@@ -6378,7 +6378,6 @@
      "title": "Après la pluie",
      "pictureWords": [
       "pluie",
-      "pleut",
       "soleil",
       "arc-en-ciel"
      ],
@@ -6396,12 +6395,7 @@
     {
      "id": "triste-ou-content",
      "title": "Triste ou content ?",
-     "pictureWords": [
-      "triste",
-      "en colère",
-      "colère",
-      "content"
-     ],
+     "pictureWords": [],
      "newWords": [
       "jouet",
       "cassé"
@@ -6440,9 +6434,8 @@
      "id": "vive-le-sport",
      "title": "Vive le sport !",
      "pictureWords": [
-      "basket",
-      "foot",
-      "court"
+      "ballon",
+      "coureur"
      ],
      "newWords": [
       "goûter"
@@ -6532,7 +6525,7 @@
     1
    ],
    "metaTitle": "Petits livres illustrés CP à imprimer, niveau C",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau C : de petites histoires et de petits documentaires, une ou deux phrases par page. Lecture pour le CP.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau C : de petites histoires et de petits documentaires, une ou deux phrases par page. Lecture pour le CP.",
    "books": [
     {
      "id": "ils-travaillent-la-nuit",
@@ -6540,7 +6533,7 @@
      "pictureWords": [
       "boulanger",
       "pompier",
-      "médecin"
+      "docteur"
      ],
      "newWords": [
       "travaillent",
@@ -6562,7 +6555,7 @@
      "title": "À la piscine",
      "pictureWords": [
       "piscine",
-      "nage",
+      "nageur",
       "lunettes"
      ],
      "newWords": [],
@@ -6581,7 +6574,6 @@
      "title": "Dans l’espace",
      "pictureWords": [
       "Terre",
-      "planète",
       "Lune",
       "fusée"
      ],
@@ -6792,7 +6784,7 @@
     1
    ],
    "metaTitle": "Petits livres illustrés CP à imprimer, niveau D",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau D : des histoires et des documentaires, deux phrases par page et moins d'appui sur l'image. Lecture pour le CP.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau D : des histoires et des documentaires, deux phrases par page et moins d’appui sur l’image. Lecture pour le CP.",
    "books": [
     {
      "id": "la-rentree",
@@ -6817,7 +6809,6 @@
      "title": "Les feuilles d’automne",
      "pictureWords": [
       "feuille",
-      "feuilles",
       "râteau",
       "bottes"
      ],
@@ -7108,7 +7099,7 @@
      "id": "au-bain-biscuit",
      "title": "Au bain, Biscuit !",
      "pictureWords": [
-      "chien Biscuit",
+      "chien",
       "baignoire",
       "parapluie"
      ],
@@ -7209,9 +7200,7 @@
      "title": "Le pique-nique",
      "pictureWords": [
       "panier",
-      "pique-nique",
       "pluie",
-      "pleut",
       "tapis"
      ],
      "newWords": [],
@@ -7270,7 +7259,7 @@
     1
    ],
    "metaTitle": "Petits livres illustrés CP à imprimer, niveau E",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau E : des histoires et des documentaires, jusqu'à trois phrases et quinze mots par page. Lecture pour le CP.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau E : des histoires et des documentaires, jusqu’à trois phrases et quinze mots par page. Lecture pour le CP.",
    "books": [
     {
      "id": "la-semaine-du-gout",
@@ -7297,7 +7286,7 @@
      "id": "la-chandeleur",
      "title": "La chandeleur",
      "pictureWords": [
-      "œufs",
+      "œuf",
       "fouet",
       "poêle"
      ],
@@ -7356,7 +7345,7 @@
      "id": "au-verger",
      "title": "Au verger",
      "pictureWords": [
-      "pommes",
+      "pommier",
       "échelle",
       "cheval"
      ],
@@ -7440,7 +7429,6 @@
      "title": "Bilal et son casque",
      "pictureWords": [
       "casque",
-      "Bilal",
       "feu",
       "casquette"
      ],
@@ -7457,7 +7445,7 @@
      "title": "La kermesse",
      "pictureWords": [
       "ballon",
-      "gâteaux",
+      "gâteau",
       "éponge"
      ],
      "newWords": [
@@ -7478,7 +7466,6 @@
      "id": "le-train-de-nuit",
      "title": "Le train de nuit",
      "pictureWords": [
-      "lit",
       "train",
       "lune",
       "montagne"
@@ -7574,7 +7561,6 @@
      "title": "Le parapluie retourné",
      "pictureWords": [
       "pluie",
-      "pleut",
       "parapluie",
       "rouge-gorge"
      ],
@@ -7706,7 +7692,7 @@
      "pictureWords": [
       "rouleau",
       "miel",
-      "assiette"
+      "gâteaux"
      ],
      "newWords": [
       "Aïd"
@@ -7767,7 +7753,7 @@
     2
    ],
    "metaTitle": "Petits livres illustrés CP et CE1 à imprimer, niveau F",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau F : des histoires et des documentaires plus longs, jusqu'à trois phrases par page. Lecture pour le CP et le CE1.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau F : des histoires et des documentaires plus longs, jusqu’à trois phrases par page. Lecture pour le CP et le CE1.",
    "books": [
     {
      "id": "feu-d-artifice",
@@ -7810,7 +7796,7 @@
      "title": "Le clin d’œil du phare",
      "pictureWords": [
       "phare",
-      "l’escalier",
+      "escalier",
       "bateau"
      ],
      "newWords": [
@@ -7830,7 +7816,7 @@
      "id": "retour-d-afrique",
      "title": "Retour d’Afrique",
      "pictureWords": [
-      "l’hirondelle",
+      "hirondelle",
       "flaque",
       "moustique"
      ],
@@ -7853,7 +7839,7 @@
      "pictureWords": [
       "loup",
       "montagne",
-      "moutons"
+      "mouton"
      ],
      "newWords": [
       "passeport"
@@ -7893,9 +7879,10 @@
      "pictureWords": [
       "pinceau",
       "thermomètre",
-      "l’escalier"
+      "tour Eiffel"
      ],
      "newWords": [
+      "escalier",
       "Eiffel"
      ],
      "pages": {
@@ -7991,9 +7978,8 @@
      "title": "Le cerisier",
      "pictureWords": [
       "cerisier",
-      "cerises",
-      "l’automne",
-      "automne"
+      "cerise",
+      "arbre"
      ],
      "newWords": [],
      "pages": {
@@ -8065,7 +8051,7 @@
      "title": "Hibou ou chouette ?",
      "pictureWords": [
       "hibou",
-      "lune",
+      "chouette",
       "souris"
      ],
      "newWords": [
@@ -8103,7 +8089,7 @@
      "pictureWords": [
       "bouteille",
       "cuillère",
-      "l’éponge"
+      "éponge"
      ],
      "newWords": [
       "volcan",
@@ -8124,8 +8110,8 @@
      "title": "Un message secret",
      "pictureWords": [
       "citron",
-      "feuille",
-      "fer"
+      "papier",
+      "fer à repasser"
      ],
      "newWords": [],
      "pages": {
@@ -8142,9 +8128,9 @@
      "id": "l-orage-arrive",
      "title": "L’orage arrive",
      "pictureWords": [
-      "l’orage",
+      "orage",
       "piscine",
-      "maison"
+      "fenêtre"
      ],
      "newWords": [
       "abri"
@@ -8165,7 +8151,7 @@
      "pictureWords": [
       "canard",
       "vélo",
-      "corde"
+      "péniche"
      ],
      "newWords": [
       "péniche"
@@ -8200,7 +8186,6 @@
      "title": "Le château de sable",
      "pictureWords": [
       "seau",
-      "seaux",
       "château",
       "vague"
      ],
@@ -8220,7 +8205,7 @@
      "title": "Le cross",
      "pictureWords": [
       "basket",
-      "court",
+      "coureur",
       "chien"
      ],
      "newWords": [
@@ -8238,7 +8223,7 @@
      "title": "Pierre, feuille, ciseaux",
      "pictureWords": [
       "pierre",
-      "feuille",
+      "papier",
       "ciseaux"
      ],
      "newWords": [
@@ -8265,15 +8250,15 @@
     2
    ],
    "metaTitle": "Petits livres illustrés CE1 à imprimer, niveau G",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau G : des livres de sept pages, avec des dialogues et jusqu'à trois phrases par page. Lecture pour le CE1.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau G : des livres de sept pages, avec des dialogues et jusqu’à trois phrases par page. Lecture pour le CE1.",
    "books": [
     {
      "id": "comment-prendre-un-chateau",
      "title": "Comment prendre un château ?",
      "pictureWords": [
       "château",
-      "porte",
-      "l’échelle",
+      "porte de la ville",
+      "échelle",
       "bouclier",
       "pelle",
       "pain",
@@ -8293,7 +8278,7 @@
      "id": "qui-dort-sous-les-feuilles",
      "title": "Qui dort sous les feuilles ?",
      "pictureWords": [
-      "feuilles",
+      "tas de feuilles",
       "hérisson",
       "ver",
       "pomme",
@@ -8335,10 +8320,9 @@
       "montagne",
       "ours",
       "myrtilles",
-      "tanière",
       "camion",
       "mouton",
-      "photo"
+      "appareil photo"
      ],
      "newWords": [
       "Pyrénées",
@@ -8359,12 +8343,12 @@
      "title": "Trois drôles de passagers",
      "pictureWords": [
       "papier",
-      "ballon",
-      "roi",
+      "montgolfière",
+      "couronne",
       "mouton",
       "canard",
       "coq",
-      "l’herbe"
+      "herbe"
      ],
      "newWords": [
       "Versailles"
@@ -8384,10 +8368,9 @@
      "title": "Le métro la nuit",
      "pictureWords": [
       "métro",
-      "heures",
+      "horloge",
       "lampe",
       "souris",
-      "clés",
       "clé",
       "balai"
      ],
@@ -8408,9 +8391,9 @@
      "id": "que-font-les-abeilles-en-hiver",
      "title": "Que font les abeilles en hiver ?",
      "pictureWords": [
-      "neige",
+      "flocon",
       "oreille",
-      "abeilles",
+      "abeille",
       "thermomètre",
       "écharpe",
       "miel",
@@ -8430,8 +8413,8 @@
      "id": "elles-traversent",
      "title": "Elles traversent !",
      "pictureWords": [
-      "pleut",
-      "grenouilles",
+      "pluie",
+      "grenouille",
       "camion",
       "gilet",
       "seau",
@@ -8470,11 +8453,10 @@
      "id": "dix-pommes-ont-disparu",
      "title": "Dix pommes ont disparu",
      "pictureWords": [
-      "pommes",
+      "pomme",
       "carnet",
       "banane",
       "souris",
-      "peinture",
       "porte",
       "cœur"
      ],
@@ -8500,7 +8482,7 @@
       "baleine",
       "tigre",
       "lampe",
-      "l’éléphant",
+      "éléphant",
       "balai",
       "croissant"
      ],
@@ -8521,7 +8503,7 @@
      "id": "la-soupe-au-caillou",
      "title": "La soupe au caillou",
      "pictureWords": [
-      "caillou",
+      "cailloux",
       "marmite",
       "carotte",
       "poireau",
@@ -8545,7 +8527,7 @@
      "title": "Le mystère du jardin",
      "pictureWords": [
       "salade",
-      "l’escargot",
+      "escargot",
       "lapin",
       "rouge-gorge",
       "lampe",
@@ -8567,11 +8549,11 @@
      "id": "l-arracheur-de-dents",
      "title": "L’arracheur de dents",
      "pictureWords": [
-      "dents",
+      "dent",
       "bouche",
       "main",
       "théâtre",
-      "yeux",
+      "marionnette",
       "chaussette"
      ],
      "newWords": [
@@ -8595,11 +8577,11 @@
      "pictureWords": [
       "sapin",
       "chevreuil",
-      "l’écureuil",
+      "écureuil",
       "mésange",
       "renard",
       "souris",
-      "chatons"
+      "chatons de saule"
      ],
      "newWords": [],
      "pages": {
@@ -8636,13 +8618,12 @@
      "id": "le-bateau-couche",
      "title": "Le bateau couché",
      "pictureWords": [
-      "sable",
-      "moules",
+      "bateau",
+      "moule",
       "crabe",
       "montre",
       "vague",
-      "bottes",
-      "bateau"
+      "bottes"
      ],
      "newWords": [],
      "pages": {
@@ -8650,10 +8631,7 @@
       "color": null,
       "talk": "petits-livres-k631-lebateaucouche"
      },
-     "cover": {
-      "theme": "accessories",
-      "noun": "watch"
-     }
+     "cover": null
     },
     {
      "id": "allez-fusee",
@@ -8663,7 +8641,7 @@
       "mètre",
       "salade",
       "montre",
-      "eau",
+      "arrosoir",
       "papier"
      ],
      "newWords": [
@@ -8703,10 +8681,10 @@
      "id": "la-lettre-oubliee",
      "title": "La lettre oubliée",
      "pictureWords": [
-      "l’étagère",
+      "étagère",
       "lettre",
       "mamie",
-      "samedi",
+      "calendrier",
       "vélo",
       "chêne",
       "papi"
@@ -8756,8 +8734,7 @@
      "pictureWords": [
       "chaise",
       "soleil",
-      "l’hélicoptère",
-      "vélos",
+      "hélicoptère",
       "vélo",
       "lanterne",
       "main"
@@ -8782,8 +8759,8 @@
       "poule",
       "poussin",
       "bocal",
-      "terre",
-      "neige",
+      "graine",
+      "flocon",
       "épi",
       "pelle"
      ],
@@ -8804,8 +8781,8 @@
      "pictureWords": [
       "castor",
       "requin",
-      "l’escargot",
-      "l’éléphant",
+      "escargot",
+      "éléphant",
       "narval",
       "dents",
       "poule"
@@ -8825,14 +8802,12 @@
      "id": "plus-de-lumiere",
      "title": "Plus de lumière !",
      "pictureWords": [
-      "l’interrupteur",
       "interrupteur",
-      "l’escalier",
+      "escalier",
       "lampe",
       "frigo",
       "glace",
-      "guitare",
-      "lumière"
+      "guitare"
      ],
      "newWords": [],
      "pages": {
@@ -8852,7 +8827,7 @@
       "cerf-volant",
       "plume",
       "chapeau",
-      "nuages",
+      "nuage",
       "main",
       "mouette",
       "fille"
@@ -8920,10 +8895,10 @@
      "title": "Le jardin de sel",
      "pictureWords": [
       "fleur",
-      "mer",
+      "vague",
       "soleil",
-      "nuage",
-      "chapeau",
+      "pluie",
+      "paludier",
       "sel",
       "œuf"
      ],
@@ -8947,7 +8922,7 @@
       "vague",
       "mer",
       "phoque",
-      "yeux",
+      "œil",
       "lettre"
      ],
      "newWords": [
@@ -8974,18 +8949,19 @@
     2
    ],
    "metaTitle": "Petits livres illustrés CE1 à imprimer, niveau H",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau H : des livres de sept pages, avec des histoires plus longues et des documentaires. Lecture pour le CE1.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau H : des livres de sept pages, avec des histoires plus longues et des documentaires. Lecture pour le CE1.",
    "books": [
     {
      "id": "le-mont-saint-michel",
      "title": "Le mont Saint-Michel",
      "pictureWords": [
-      "rocher",
-      "mer",
+      "Mont-Saint-Michel",
+      "vague",
       "cheval",
-      "pieds",
-      "escaliers",
-      "cloche"
+      "pied",
+      "escalier",
+      "cloche",
+      "mer"
      ],
      "newWords": [
       "abbaye",
@@ -8996,10 +8972,7 @@
       "color": null,
       "talk": "petits-livres-k631-lemontsaintmichel"
      },
-     "cover": {
-      "theme": "camping",
-      "noun": "rock"
-     }
+     "cover": null
     },
     {
      "id": "qui-a-pris-le-sucre",
@@ -9028,11 +9001,8 @@
       "cahier",
       "chat",
       "souris",
-      "un s",
       "lait",
-      "un t",
       "poisson",
-      "deux s",
       "stylo",
       "chien"
      ],
@@ -9057,10 +9027,9 @@
       "grotte",
       "cheval",
       "bouche",
-      "vert",
       "cadenas",
-      "couleurs",
-      "docteurs"
+      "palette",
+      "docteur"
      ],
      "newWords": [
       "Lascaux",
@@ -9081,7 +9050,7 @@
       "squelette",
       "bébé",
       "main",
-      "pieds",
+      "pied",
       "jambe",
       "oreille",
       "radio"
@@ -9107,7 +9076,7 @@
       "castor",
       "arbre",
       "feuille",
-      "branches",
+      "hutte",
       "porte",
       "chien",
       "soleil"
@@ -9132,7 +9101,7 @@
      "title": "Le grand voyage du saumon",
      "pictureWords": [
       "poisson",
-      "vagues",
+      "vague",
       "carte",
       "pont",
       "rocher",
@@ -9159,7 +9128,7 @@
      "title": "Quand le chocolat piquait",
      "pictureWords": [
       "chocolat",
-      "cacao",
+      "cabosse de cacao",
       "porte-monnaie",
       "tasse",
       "piment",
@@ -9212,7 +9181,7 @@
      "pictureWords": [
       "livre",
       "carnet",
-      "bain",
+      "baignoire",
       "calendrier",
       "canapé",
       "main",
@@ -9239,7 +9208,7 @@
       "aigle",
       "porte",
       "poisson",
-      "nuages",
+      "nuage",
       "jumelles",
       "arbre",
       "lac"
@@ -9284,10 +9253,9 @@
      "id": "un-bol-de-travers",
      "title": "Un bol de travers",
      "pictureWords": [
-      "argile",
+      "potier",
       "chapeau",
       "pierre",
-      "triste",
       "soupe",
       "cuillère",
       "mamie"
@@ -9334,12 +9302,12 @@
      "id": "votez-pour-moi",
      "title": "Votez pour moi !",
      "pictureWords": [
-      "main",
-      "bonbons",
+      "élève",
+      "bonbon",
       "piscine",
       "carnet",
       "enveloppe",
-      "papiers",
+      "papier",
       "ballon"
      ],
      "newWords": [
@@ -9367,7 +9335,7 @@
       "crevette",
       "paquebot",
       "carte",
-      "vagues"
+      "vague"
      ],
      "newWords": [
       "baleine",
@@ -9385,12 +9353,12 @@
      "id": "meunier-tu-dors",
      "title": "Meunier, tu dors !",
      "pictureWords": [
-      "note",
+      "note de musique",
       "moulin",
       "blé",
       "lit",
       "feu",
-      "chante",
+      "chanteuse",
       "pain"
      ],
      "newWords": [
@@ -9433,7 +9401,7 @@
      "id": "un-pont-pour-l-eau",
      "title": "Un pont pour l’eau",
      "pictureWords": [
-      "fontaines",
+      "fontaine",
       "carte",
       "rivière",
       "pont",
@@ -9463,7 +9431,7 @@
       "vague",
       "phare",
       "voilier",
-      "croissants"
+      "croissant"
      ],
      "newWords": [
       "bénévoles",
@@ -9506,11 +9474,10 @@
      "title": "J’ai le droit !",
      "pictureWords": [
       "jeu",
-      "jouer",
+      "enfants",
       "Terre",
       "docteur",
-      "école",
-      "protéger",
+      "classe",
       "lit"
      ],
      "newWords": [
@@ -9530,7 +9497,7 @@
      "title": "Huit cents moutons",
      "pictureWords": [
       "cloche",
-      "moutons",
+      "mouton",
       "montagne",
       "chien",
       "agneau",
@@ -9579,7 +9546,7 @@
       "main",
       "canne à pêche",
       "clou",
-      "fer",
+      "fer à cheval",
       "mamie",
       "porte"
      ],
@@ -9593,10 +9560,7 @@
       "color": null,
       "talk": "petits-livres-k631-lacledanslagrille"
      },
-     "cover": {
-      "theme": "around the house",
-      "noun": "key"
-     }
+     "cover": null
     },
     {
      "id": "quel-age-as-tu-sur-mars",
@@ -9627,7 +9591,7 @@
      "pictureWords": [
       "vélo",
       "clé",
-      "bulles",
+      "chambre à air",
       "rose",
       "pansement",
       "casque"
@@ -9674,8 +9638,7 @@
       "paquet",
       "robot",
       "téléphone",
-      "oreille",
-      "surprise"
+      "oreille"
      ],
      "newWords": [
       "grenier",
@@ -9694,7 +9657,7 @@
      "title": "Le dessin qui s’envole",
      "pictureWords": [
       "peinture",
-      "chaussettes",
+      "chaussette",
       "moulin à vent",
       "poubelle",
       "ruban adhésif",
@@ -9718,7 +9681,6 @@
      "pictureWords": [
       "feu",
       "orage",
-      "triste",
       "lampe",
       "écharpe",
       "guitare",
@@ -9749,14 +9711,14 @@
     3
    ],
    "metaTitle": "Petits livres illustrés CE1 et CE2 à imprimer, niveau I",
-   "metaDescription": "Petits livres illustrés à imprimer, niveau I : des livres de sept pages, aux textes plus longs et au vocabulaire plus riche. Lecture pour le CE1 et le CE2.",
+   "metaDescription": "Petits livres illustrés à imprimer, niveau I : des livres de sept pages, aux textes plus longs et au vocabulaire plus riche. Lecture pour le CE1 et le CE2.",
    "books": [
     {
      "id": "vrai-ou-faux-chez-les-gaulois",
      "title": "Vrai ou faux chez les Gaulois ?",
      "pictureWords": [
-      "maisons",
-      "pierres",
+      "maison",
+      "menhir",
       "cochon",
       "marteau",
       "collier",
@@ -9780,10 +9742,9 @@
      "title": "Une journée d’autrefois",
      "pictureWords": [
       "classe",
-      "filles",
+      "fille",
       "violette",
       "main",
-      "saute",
       "maîtresse",
       "crayon"
      ],
@@ -9805,10 +9766,10 @@
       "montagne",
       "rocher",
       "coquillage",
-      "vagues",
+      "vague",
       "tapis",
       "règle",
-      "photo"
+      "appareil photo"
      ],
      "newWords": [
       "coquillage",
@@ -9856,8 +9817,7 @@
      "title": "Le cou du cygne",
      "pictureWords": [
       "soupe",
-      "doute",
-      "cygne",
+      "ballon en verre",
       "casserole",
       "fenêtre",
       "calendrier",
@@ -9873,18 +9833,15 @@
       "color": null,
       "talk": "petits-livres-k631-lecouducygne"
      },
-     "cover": {
-      "theme": "birds 2",
-      "noun": "swan"
-     }
+     "cover": null
     },
     {
      "id": "des-lettres-en-metal",
      "title": "Des lettres en métal",
      "pictureWords": [
-      "écrire",
+      "cahier",
       "tampon",
-      "cube",
+      "cubes",
       "livre",
       "raisin",
       "bibliothèque",
@@ -9913,9 +9870,9 @@
       "ours",
       "porte-monnaie",
       "fille",
-      "recoud",
+      "couturière",
       "pantalon",
-      "glaces"
+      "glace"
      ],
      "newWords": [
       "peluche"
@@ -9935,7 +9892,7 @@
      "title": "Le coq de l’horloge",
      "pictureWords": [
       "coq",
-      "fer",
+      "fer à cheval",
       "horloge",
       "cloche",
       "lit",
@@ -10038,10 +9995,10 @@
      "title": "L’île qui grandit",
      "pictureWords": [
       "île",
-      "feu",
+      "volcan",
       "thermomètre",
       "oreille",
-      "vagues",
+      "vague",
       "carte",
       "feuille"
      ],
@@ -10064,7 +10021,7 @@
      "id": "un-v-dans-le-ciel",
      "title": "Un V dans le ciel",
      "pictureWords": [
-      "nuages",
+      "oiseaux",
       "grue",
       "carte",
       "vélo",
@@ -10089,11 +10046,11 @@
      "pictureWords": [
       "cahier",
       "gants",
-      "livres",
+      "livre",
       "train",
-      "pierres",
+      "cailloux",
       "lune",
-      "médailles"
+      "médaille"
      ],
      "newWords": [
       "Curie",
@@ -10119,8 +10076,8 @@
       "baignoire",
       "goutte",
       "ballon",
-      "poisson",
-      "biscuits"
+      "poisson rouge",
+      "biscuit"
      ],
      "newWords": [
       "preuve",
@@ -10140,7 +10097,7 @@
       "main",
       "cœur",
       "horloge",
-      "cours",
+      "coureur",
       "stéthoscope",
       "baleine",
       "lit"
@@ -10194,8 +10151,8 @@
       "corde",
       "thermomètre",
       "lampe",
-      "bouton",
-      "vagues"
+      "interrupteur",
+      "vague"
      ],
      "newWords": [
       "nid",
@@ -10222,7 +10179,7 @@
       "bonnet",
       "visage",
       "école",
-      "miroir"
+      "statue"
      ],
      "newWords": [
       "Marianne",
@@ -10271,8 +10228,7 @@
       "tuyau",
       "œil",
       "chapeau",
-      "rit",
-      "appareil"
+      "caméra"
      ],
      "newWords": [
       "arroseur",
@@ -10299,7 +10255,7 @@
       "chèvre",
       "porte",
       "grand-mère",
-      "crêpes"
+      "crêpe"
      ],
      "newWords": [
       "procès"
@@ -10318,10 +10274,10 @@
      "id": "couvrez-le-feu",
      "title": "Couvrez le feu !",
      "pictureWords": [
-      "ville",
+      "porte de la ville",
       "cloche",
       "cheminée",
-      "bois",
+      "maisons",
       "nez",
       "seau",
       "couvercle"
@@ -10370,7 +10326,6 @@
       "vague",
       "glace",
       "dinosaure",
-      "beurk",
       "verre"
      ],
      "newWords": [
@@ -10395,7 +10350,6 @@
       "souris",
       "fenêtre",
       "balai",
-      "gêne",
       "fauteuil"
      ],
      "newWords": [
@@ -10417,7 +10371,7 @@
      "pictureWords": [
       "échecs",
       "main",
-      "roi",
+      "pièce d’échecs",
       "couronne",
       "horloge",
       "fourmi",
@@ -10441,12 +10395,12 @@
      "id": "la-lumiere-d-hier",
      "title": "La lumière d’hier",
      "pictureWords": [
-      "étoiles",
+      "ciel étoilé",
       "éclair",
       "Soleil",
       "étoile",
       "bébé",
-      "châteaux",
+      "château",
       "télescope"
      ],
      "newWords": [
@@ -10468,7 +10422,7 @@
       "carnet",
       "porte",
       "cuisinier",
-      "photo",
+      "appareil photo",
       "pique-nique"
      ],
      "newWords": [
@@ -10491,10 +10445,10 @@
      "pictureWords": [
       "sifflet",
       "table",
-      "tortues",
+      "tortue",
       "Terre",
       "carte",
-      "palmiers",
+      "palmier",
       "bureau"
      ],
      "newWords": [
@@ -10519,7 +10473,7 @@
       "carré",
       "canard",
       "faon",
-      "pieds",
+      "pied",
       "école"
      ],
      "newWords": [

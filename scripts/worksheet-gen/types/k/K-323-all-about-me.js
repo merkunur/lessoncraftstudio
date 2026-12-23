@@ -261,7 +261,9 @@ module.exports = {
       // (live fix round 6, C24: an option whose drawing a child of the language names otherwise — lib/picture-rules-r4.js
       // NAMED_PIC, e.g. it: the chess set — is noted here and leaves the row after the draw)
       const R4fav = require('../../lib/picture-rules-r4.js'), namedOpt = new Set();
-      for (const o of c.options || []) {
+      // (2026-12-23, nl-defects) a Dutch breakfast: bread, cheese, an egg, milk — no sausage, bagel, muffin or croissant
+      const nlOntbijt = loc === 'nl' && cat === 'breakfast' ? [['At the Supermarket', 'bread'], ['breakfast', 'cheese'], ['bakery', 'egg'], ['breakfast', 'milk'], ['breakfast', 'jam'], ['breakfast', 'honey']].map(([theme, noun]) => ({ theme, noun, picOpened: true })) : null;
+      for (const o of nlOntbijt || c.options || []) {
         if (o.color != null) {
           const w = COLOR_WORDS[loc] && COLOR_WORDS[loc][o.color];
           if (typeof w !== 'string' || !w.trim() || w.includes('{') || /\d/.test(w)) continue;

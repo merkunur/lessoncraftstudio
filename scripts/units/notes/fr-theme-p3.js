@@ -242,7 +242,7 @@ module.exports = { loc: 'fr', points: {
 "K:rhyme-and-beat-in-poems#mat-galette": {
   title: "Comptines de janvier : ça rime !",
   objective: "Les enfants disent une comptine, la jouent avec les doigts et cherchent des mots qui finissent pareil.",
-  routine: "« Une poule sur un mur, qui picote du pain dur… » Dites-la très lentement, puis à toute vitesse, puis sans la voix, avec les lèvres seulement. Mur, dur : tiens, la fin est la même ! Lancez alors un mot à la ronde : « souris ». Qui a un mot qui finit comme lui ? Tapis, radis, et même « ouistiti » : on garde tout ce qui sonne.",
+  routine: "« Une poule sur un mur, qui picote du pain dur… » Dites-la très lentement, puis à toute vitesse, puis sans la voix, avec les lèvres seulement. Mur, dur : tiens, la fin est la même ! Lancez un mot à la ronde : « souris ». Qui a un mot qui finit comme lui ? Tapis, radis, même « ouistiti » : on garde tout ce qui sonne. Le lendemain : « Poule, boule, pain, bain, la poule prend son bain ! » Ils posent la main sur la gorge : p ou b ? Pour b, ça vibre.",
   week: [
     "La comptine à deux doigts qui picotent dans la paume.",
     "La comptine en chuchotant, en chantant, en marchant autour du banc.",

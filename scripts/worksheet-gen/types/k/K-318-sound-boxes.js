@@ -73,14 +73,27 @@ const levelSetPool = (pool, theme, loc) => pool.filter((e) => !refusedPicture(th
  * in German a word of two or more syllables that ends in an unstressed -er (Tiger: to a first grader the «er» is one sound,
  * T-i-g-er). A theme that would then fall under its floor keeps its words (the page is never refused for this).
  */
-const twoWays = (e, loc) => UNAIDED_KEYS.has(e.vocabKey) ||
+const twoWays = (e, loc) => UNAIDED_KEYS.has(e.vocabKey) || (loc === 'nl' && NL.notNamed.has(e.vocabKey)) ||
   (loc === 'de' && e.rows.length >= 2 && e.chunks.length >= 2 && e.chunks[e.chunks.length - 2] === 'e' && e.chunks[e.chunks.length - 1] === 'r');
 /** (2026-12-22, the Swedish defect batch) the floor is a stock of words for a whole set; a Swedish page needs its own cards only */
-const floorOf = (d, loc) => (loc === 'sv' || loc === 'fr' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
-const oneWay = (pool, loc, d) => { const p = pool.filter((e) => !twoWays(e, loc)); return p.length >= Math.max(d.cards, d.poolFloor || 0) ? p : pool; };
+/** Dutch (nl-defects round 2, 2026-12-23). KIN: a theme with too few words borrows only from themes that belong to it, so the page stays about what its
+ *  title names. NOT_NAMED: pictures a Dutch child of groep 2-3 does not name. TWO_NAMES: pictures with a second everyday name of another length
+ *  (meeuw / zeemeeuw, boot / schip): never where the page shows no number of boxes (count, strip). SAME: two pictures with one Dutch name. */
+const NL = {
+  kin: { accessories: ['clothing', 'winter'], clothing: ['accessories', 'winter'], occupations: ['tools'], 'farm animals': ['pets', 'easter'], 'forest creatures': ['insects and bugs', 'pets'], 'insects and bugs': ['forest creatures'], pets: ['farm animals'],
+    'birds 2': ['birds', 'Things That Fly:swan,owl,toucan', 'farm animals:chicken,rooster,turkey,owl'], beach: ['summer', 'ocean life', 'camping:tent'], summer: ['beach', 'spring'], camping: ['forest creatures', 'tools'], 'body parts': [], furniture: ['around the house', 'classroom'], classroom: ['around the house'],
+    vehicles: ['toys:train,bicycle,boat,airplane,rocket'], 'things that fly': ['birds', 'insects and bugs', 'vehicles:airplane,rocket', 'birds 2:turkey,canary,toucan,heron,swallow'], christmas: ['winter'], easter: ['spring', 'farm animals'], 'kitchen tools': ['around the house'], 'at the supermarket': ['fruits', 'vegetables'],
+    flowers: ['spring:grass,worm,butterfly,bee,caterpillar,snail'], spring: ['easter'], 'ocean life': ['beach'], winter: ['clothing'], 'around the house': ['furniture', 'kitchen tools'], animals: ['farm animals', 'pets'] },
+  notNamed: new Set(['carnation', 'lily', 'lotus', 'orchid', 'lilac', 'jasmine', 'clover', 'quail', 'kingfisher', 'falcon', 'hawk', 'vulture', 'weasel', 'manatee', 'oyster', 'beetle', 'seaweed', 'whisk', 'colander', 'cardigan']),
+  twoNames: new Set(['seagull', 'ship', 'sailboat', 'van', 'jacket', 'spade', 'candy', 'cup', 'whistle', 'rock', 'log', 'folder', 'chick', 'bud', 'ribbon', 'sack', 'jug', 'jar', 'mug', 'ottoman', 'lights', 'map', 'bull', 'foal', 'snowsuit', 'rug', 'icicle']),
+  same: [['bench', 'sofa', 'couch'], ['ship', 'boat', 'ferry', 'sailboat'], ['cup', 'mug'], ['jacket', 'coat', 'cardigan'], ['chick', 'chicken'], ['cow', 'calf', 'bull'], ['sheep', 'lamb'], ['horse', 'foal'], ['mitten', 'glove', 'gloves'], ['cap', 'hat', 'beanie']],
+};
+const nlSame = (loc, a, b) => loc === 'nl' && NL.same.some((g) => g.includes(a) && g.includes(b));
+const floorOf = (d, loc) => (loc === 'sv' || loc === 'fr' || loc === 'nl' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor);
+const oneWay = (pool, loc, d) => { const p = pool.filter((e) => !twoWays(e, loc)); return loc === 'nl' || p.length >= Math.max(d.cards, d.poolFloor || 0) ? p : pool; };
 /** The sounds as the page shows them: de keeps the vocab capital in box 1. */
 const shownChunks = (e, cfg, loc) => (cfg.capitalBox1 ? [displayWord(e.word, loc).slice(0, [...e.chunks[0]].length), ...e.chunks.slice(1)] : e.chunks.slice());
-const cardMeta = (e, cfg, loc, extra) => ({ key: e.vocabKey, noun: e.noun, word: e.word, chunks: shownChunks(e, cfg, loc), rows: e.rows, ...(extra || {}) });
+const cardMeta = (e, cfg, loc, extra) => ({ key: e.vocabKey, noun: e.noun, word: e.word, chunks: shownChunks(e, cfg, loc), rows: e.rows, ...(e.fromTheme ? { theme: e.fromTheme } : {}), ...(extra || {}) });
 
 const CARD_INNER = 302;   // (675 − 14) / 2 − 12·2 padding − 2·2 border, page.css:119-137
 const ROW_INNER = 647;    // 675 − 12·2 padding − 2·2 border (the G1 row faces)
@@ -136,18 +149,33 @@ function mistaught(e, loc, face) {
   const devoiced = (set) => g.some((c, i) => set.includes(c) && (i === g.length - 1 || (!VOW.test(g[i + 1] || '') && !(ONSET[c] || []).includes(g[i + 1]))));
   if (loc === 'en') return g.includes('qu') || g.includes('x') || e.vocabKey === 'squirrel' ? 'hard' : false;   // (REVIEW-10F: x is a must too)
   if (loc === 'de') return face === 'count' && /^(st|sp)$/.test(g[0] || '') ? 'hard' : g.includes('qu') ? 'soft' : ['b', 'd', 'g'].includes(last) ? 'soft' : false;
+  if (loc === 'nl' && (face === 'count' || face === 'strip') && NL.twoNames.has(e.vocabKey)) return 'hard';
   if (loc === 'nl') return devoiced(['b', 'd']) || e.vocabKey === 'peacock' || e.vocabKey === 'swimsuit' ? 'hard' : false;   // swimsuit: drawn as a bikini (REVIEW-10F)
   if (loc === 'pt') return PT_LOAN.has(e.vocabKey) || /[wky]/.test(e.word) ? 'hard' : false;
   return false;
 }
-function swapMistaught(picks, pool, loc, face) {
+/** (nl-defects, 2026-12-23) a Dutch theme with no other word borrows one from its kindred themes (NL.kin): a live page kept « hond » or « krab » in
+ *  its boxes, where the child hears a t or a p. The borrowed word carries its own theme for its picture (`fromTheme`). */
+const kinOf = (theme) => (NL.kin[String(theme).toLowerCase()] || []).map((x) => { const [t, ns] = x.split(':'); return { t, ok: (n) => !ns || ns.split(',').includes(n) }; });
+const borrowed = (loc, fit) => (loc !== 'nl' || !fit ? [] : kinOf(fit.theme).flatMap(({ t, ok }) => levelSetPool(eligible({ ...fit, theme: t, loc }), t, loc).filter((e) => ok(e.vocabKey) && !twoWays(e, loc)).map((e) => ({ ...e, fromTheme: t }))));
+/** a Dutch theme with fewer good words than the page has cards is filled up the same way (a live page of clothes, of camping …) */
+const filled = (pool, loc, face, fit) => { if (loc !== 'nl' || !fit) return pool; pool = pool.filter((e) => !mistaught(e, loc, face)); if (pool.length >= fit.d.cards) return pool; const W = new Set(pool.map((e) => e.word)); return pool.concat(distinctByWord(borrowed(loc, fit).filter((e) => !W.has(e.word) && !mistaught(e, loc, face)), (e) => e.word).slice(0, fit.d.cards - pool.length + 2)); };
+/** a Dutch page looks for words of its OWN theme first: a word with one sound of two letters (oor, neus) on an easy page, a shorter word on a hard one */
+function nlWords(d0, face, poolOf) {
+  const w = face === 'blend' ? [{}] : [{}, { maxWide: Math.max(1, d0.maxWide) }], minG = [[d0.minG, d0.maxG], [Math.min(3, d0.minG), d0.maxG], [Math.min(3, d0.minG), Math.min(6, d0.maxG + 1)]].slice(0, face === 'blend' ? 2 : 3), syl = d0.tiers ? [{}, { minSyl: 2 }] : [{}];
+  const steps = minG.flatMap(([g, G]) => syl.flatMap((s) => w.map((x) => ({ ...d0, ...x, ...s, minG: g, maxG: G }))));
+  const n = steps.map((d) => poolOf(d).filter((e) => !mistaught(e, 'nl', face)).length), i = n.findIndex((c) => c >= d0.cards);
+  return steps[i >= 0 ? i : n.indexOf(Math.max(...n))];
+}
+function swapMistaught(picks, pool, loc, face, fit) {
   if (!picks.some((e) => mistaught(e, loc, face))) return picks;
   const used = new Set(picks.map((e) => e.word)), kind = (e) => e.chunks.length + '|' + (e.wideCount > 0);
   return picks.map((e) => {
     const m = mistaught(e, loc, face);
     if (!m) return e;
     const ok = (y) => !mistaught(y, loc, face) && !used.has(y.word);
-    const r = pool.find((y) => ok(y) && kind(y) === kind(e)) || pool.find(ok);
+    let r = pool.find((y) => ok(y) && kind(y) === kind(e)) || pool.find(ok);
+    if (!r) { const B = borrowed(loc, fit); r = B.find((y) => ok(y) && kind(y) === kind(e)) || B.find(ok); }
     if (!r) { if (m === 'soft') return e; throw new Error('K-318: no word left whose boxes teach what the child hears, to replace "' + e.word + '" (refused)'); }
     used.add(r.word);
     return r;
@@ -184,7 +212,7 @@ module.exports = {
   exerciseType: 'sound-boxes',
   interactive: SBS.interactiveFor('base'),
   levelSetWords: (m) => m.words || [],
-  mistaught,   // (2026-12-06) the gate measures the pool without the words whose boxes would mis-teach
+  mistaught, swapMistaught,   // (2026-12-06) the gate measures the pool without the words whose boxes would mis-teach
   twoWays, levelSetPool,   // (2026-12-07) the per-word rules of a fresh copy's pool, for the gate's own count
   themeAxis: { applicable: true, minNouns: 8, excludeBw: true },
   difficulty: {
@@ -237,14 +265,15 @@ module.exports = {
     let pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER });
     // (fr-defects, 2026-12-22) « taxi » left the bank (its x is two sounds in one box): the easy vehicles page then has three words
     // of one letter a sound, so one word with a sound of two letters (avion, train) joins them
+    if (loc === 'nl') { d = nlWords(d, 'base', (x) => oneWay(levelSetPool(eligible({ theme, loc, cfg, d: x, inner: CARD_INNER }), theme, loc), loc, x)); pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER }); }
     if (loc === 'fr' && !d.maxWide && pool0.length < d.cards) { d = { ...d, maxWide: 1 }; pool0 = eligible({ theme, loc, cfg, d, inner: CARD_INNER }); }
-    const pool = oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d);
+    const pool = filled(oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d), loc, 'base', { theme, cfg, d, inner: CARD_INNER });
     // the theme floor is the FACE pool after segmentation (design §1), enforced
     // at the shipping difficulty; d1/d3 keep the sample-or-throw guard only
     if (d.poolFloor && pool.length < floorOf(d, loc)) {
       throw new Error(`K-318: theme ${theme}/${loc} has ${pool.length} segmentable nouns < ${d.poolFloor} (refused)`);
     }
-    const SC = slotCards(ctx, swapMistaught(pickCards(rng, pool, d), pool, loc, 'base'), pool, theme), picks = SC.items;
+    const SC = slotCards(ctx, swapMistaught(pickCards(rng, pool, d), pool, loc, 'base', { theme, cfg, d, inner: CARD_INNER }), pool, theme), picks = SC.items;
     const dots = d.dots === 'every' || (d.dots === 'locale' && !!cfg.dots);
     const pic = dots && d.picWithDots ? d.picWithDots : d.pic;   // the dot row costs 12 + 8 px of the 191 px a d2 stage holds
     const cards = picks.map((e) => {
@@ -252,7 +281,7 @@ module.exports = {
       const dotRow = dots ? hakDots({ centers: row.centers, width: row.width }) : '';
       return `<div class="ws-card-stage" style="flex-direction:column;justify-content:center;gap:8px;padding:4px 0" ` +
         `data-lcs-word="${e.word}" data-lcs-vocab="${e.vocabKey}" data-lcs-chunks="${e.chunks.join('|')}" data-lcs-face="base"${SC.tapOf(e)}>` +
-        `<img class="ws-icon" src="${fileUri(theme, e.noun)}" alt="" data-lcs-pic="${e.vocabKey}" style="width:${pic}px;height:${pic}px">` +
+        `<img class="ws-icon" src="${fileUri(e.fromTheme || theme, e.noun)}" alt="" data-lcs-pic="${e.vocabKey}" style="width:${pic}px;height:${pic}px">` +
         dotRow + row.svg + `</div>`;
     });
     return {
@@ -280,8 +309,10 @@ module.exports = {
       throw new Error(`K-318/blend: box slot ${boxSlot} + ${d.choices} pictures do not fit the row`);
     }
     const fresh = !!ctx.fresh, keyFill = !!ctx.keyFill;
-    const pool0 = eligible({ theme, loc, cfg, d, inner });
-    const pool = oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d);
+    let pool0 = eligible({ theme, loc, cfg, d, inner });
+    if (loc === 'nl') { d = nlWords(d, face, (x) => oneWay(levelSetPool(eligible({ theme, loc, cfg, d: x, inner }), theme, loc), loc, x)); pool0 = eligible({ theme, loc, cfg, d, inner }); }
+    const fit = { theme, cfg, d, inner };
+    const pool = filled(oneWay(fresh ? levelSetPool(pool0, theme, loc) : pool0, loc, d), loc, face, fit);
     if (d.poolFloor && pool.length < floorOf(d, loc)) {
       throw new Error(`K-318/${face}: theme ${theme}/${loc} has ${pool.length} segmentable nouns < ${d.poolFloor} (refused)`);
     }
@@ -289,10 +320,10 @@ module.exports = {
     // "always 3" score twice chance); every other face draws as before
     // (re-check: the swap is applied to the DRAW itself — the slot code below compares the page with the draw, and a swap made
     //  after it read as a teacher's override and rebuilt the page from the unswapped draw: a blend card printed b-l-a-d under «wolk»)
-    const drawn = swapMistaught(fresh && face === 'count' ? require('../../lib/answer-slots.js').balancedPick(rng, pool, d.cards, (e) => e.chunks.length) : pickCards(rng, pool, d), pool, loc, face);
+    const drawn = swapMistaught(fresh && face === 'count' ? require('../../lib/answer-slots.js').balancedPick(rng, pool, d.cards, (e) => e.chunks.length) : pickCards(rng, pool, d), pool, loc, face, fit);
     const derives = fresh && face === 'blend' ? ['distractors'] : null;
     let SC = slotCards(ctx, drawn, pool, theme, derives), picks = SC.items;
-    const img = (noun, key, px) => `<img class="ws-icon" src="${fileUri(theme, noun)}" alt="" data-lcs-pic="${key}" style="width:${px}px;height:${px}px">`;
+    const img = (noun, key, px) => `<img class="ws-icon" src="${fileUri(((picks || []).find((e) => e.noun === noun && e.fromTheme) || {}).fromTheme || theme, noun)}" alt="" data-lcs-pic="${key}" style="width:${px}px;height:${px}px">`;
     const stampsOf = (e) => `data-lcs-word="${e.word}" data-lcs-vocab="${e.vocabKey}" data-lcs-chunks="${e.chunks.join('|')}" data-lcs-face="${face}"${SC.tapOf(e)}`;
     const kStage = (e, extra, body) => `<div class="ws-card-stage" style="flex-direction:column;justify-content:center;gap:8px;padding:4px 0" ${stampsOf(e)}${extra || ''}>` +
       img(e.noun, e.vocabKey, d.pic) + body + `</div>`;
@@ -357,14 +388,16 @@ module.exports = {
         const kindOf = (e) => e.chunks.length + '|' + (e.wideCount > 0), pageKinds = new Set(picks.map(kindOf));
         const off = outside(pool), offKind = outside(pool.filter((e) => pageKinds.has(kindOf(e))));
         const from = off.length >= need + 2 ? off : offKind;
-        const ok = (x, row, used) => !targetKeys.has(x.vocabKey) && !targetWords.has(lc(x.word)) && !used.has(x.vocabKey) && row.every((r) => !lookAlike(r.vocabKey, x.vocabKey));
+        const ok = (x, row, used) => !targetKeys.has(x.vocabKey) && !targetWords.has(lc(x.word)) && !used.has(x.vocabKey) && row.every((r) => !lookAlike(r.vocabKey, x.vocabKey) && !nlSame(loc, r.vocabKey, x.vocabKey));
         const order = makeRng(String(rng.seed) + '|deal').shuffle(from.slice().sort((a, b) => (a.vocabKey < b.vocabKey ? -1 : a.vocabKey > b.vocabKey ? 1 : 0)));
         const share = picks.map(() => []); order.forEach((x, j) => share[j % picks.length].push(x));
         const inFrom = new Set(from.map((x) => x.vocabKey));
         const reserve = makeRng(String(rng.seed) + '|reserve').shuffle(all.filter((x) => !inFrom.has(x.vocabKey)).sort((a, b) => (a.vocabKey < b.vocabKey ? -1 : a.vocabKey > b.vocabKey ? 1 : 0)));
         const used = new Set(), rows = picks.map((e) => [e]);
         for (const [i, row] of rows.entries()) for (const x of share[i]) { if (row.length >= d.choices) break; if (ok(x, row, used)) { used.add(x.vocabKey); row.push(x); } }
-        const every = [...order, ...reserve];
+        // (nl) a small theme takes its last wrong pictures from its kindred themes
+        const kinPics = loc !== 'nl' ? [] : distinctByWord(kinOf(theme).flatMap(({ t, ok: k }) => entriesFor(t, loc).filter((x) => k(x.vocabKey) && !refusedPicture(t, x.noun, loc)).map((x) => ({ ...x, word: displayWord(x.singular, loc), fromTheme: t }))), (x) => lc(x.word)).filter((x) => !all.some((y) => lc(y.word) === lc(x.word) || y.vocabKey === x.vocabKey));
+        const every = [...order, ...reserve, ...kinPics];
         for (const row of rows) for (const x of every) { if (row.length >= d.choices) break; if (ok(x, row, used)) { used.add(x.vocabKey); row.push(x); } }
         // a short row (a theme of look-alikes: pt fruits) takes a picture another row holds, that row taking an unused one
         for (const row of rows) {
@@ -374,7 +407,7 @@ module.exports = {
               if (other === row || moved) continue;
               for (let j = 1; j < other.length && !moved; j++) {
                 const x = other[j];
-                if (!row.every((r) => !lookAlike(r.vocabKey, x.vocabKey))) continue;
+                if (!row.every((r) => !lookAlike(r.vocabKey, x.vocabKey) && !nlSame(loc, r.vocabKey, x.vocabKey))) continue;
                 const rest = other.filter((_, k) => k !== j), y = every.find((c) => ok(c, rest, used));
                 if (y) { other[j] = y; used.add(y.vocabKey); row.push(x); moved = true; }
               }
@@ -414,8 +447,8 @@ module.exports = {
         const out = rowStage(e, ` data-lcs-target="${e.vocabKey}"`,
           `<div style="width:${boxSlot}px;flex:none;display:flex;align-items:center" data-lcs-boxslot="${boxSlot}">${row.svg}</div>` +
           `<div style="display:flex;align-items:center;gap:${CHOICE_GAP}px;margin-left:${2 * CHOICE_GAP - ROW_GAP}px" data-lcs-choices="${d.choices}">` +
-          choices.map((c) => `<img class="ws-icon" src="${fileUri(theme, c.noun)}" alt="" data-lcs-choice="${c.vocabKey}" style="width:${d.pic}px;height:${d.pic}px${keyFill && c === e ? ';outline:4px solid #F2784B;outline-offset:3px;border-radius:50%' : ''}"${keyFill && c === e ? ' data-lcs-keychoice' : ''}>`).join('') + `</div>`);
-        if (fresh) blendCards.push(cardMeta(e, cfg, loc, { choices: choices.map((c) => ({ key: c.vocabKey, noun: c.noun })), target: slots[i] }));
+          choices.map((c) => `<img class="ws-icon" src="${fileUri(c.fromTheme || theme, c.noun)}" alt="" data-lcs-choice="${c.vocabKey}" style="width:${d.pic}px;height:${d.pic}px${keyFill && c === e ? ';outline:4px solid #F2784B;outline-offset:3px;border-radius:50%' : ''}"${keyFill && c === e ? ' data-lcs-keychoice' : ''}>`).join('') + `</div>`);
+        if (fresh) blendCards.push(cardMeta(e, cfg, loc, { choices: choices.map((c) => ({ key: c.vocabKey, noun: c.noun, ...(c.fromTheme ? { theme: c.fromTheme } : {}) })), target: slots[i] }));
         return out;
       });
       meta.distractors = chosen.map((x) => x.word);

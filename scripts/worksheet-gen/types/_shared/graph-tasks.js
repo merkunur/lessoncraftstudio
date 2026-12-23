@@ -36,6 +36,8 @@ const slot = require('../../lib/slot.js');
 const B2 = require('../../lib/b2-common.js');
 const { checkGrid } = require('../../lib/check-page.js');
 
+// (2026-12-23) no: "frokostblanding" broke in the middle of the word in the survey table; other languages: add them with their pages
+const LONG_WORD = (w, l) => l === 'no' && String(w).split(/[ -]/).some((x) => x.length > 12);
 const FW = 640;   // the widest a graph may be: the 675-px body minus its frame
 /**
  * The class survey's choices per theme (G1-481, native + pedagogy review 2026-11-02): a child can only say which one they
@@ -418,7 +420,7 @@ function makeGraphType(cfg) {
         const hrefs = nouns.map(hrefOf);
         const few = nouns.length <= 3;   // three pictures: bigger rows and boxes (a page fills its body)
         const tallyRows = nouns.map((nn, i) => `<div style="display:flex;align-items:center;gap:16px;padding:${few ? 14 : 6}px 14px;${i ? 'border-top:2px solid #F0E4CB;' : ''}" data-lcs-survey-row="${i}">` +
-          ICON(hrefs[i], few ? 54 : 38) + `<span style="flex:0 0 ${few ? 150 : 140}px;font-family:'Nunito';font-weight:800;font-size:${few ? 24 : 21}px;line-height:1.1;color:${INK};overflow-wrap:anywhere" data-lcs-survey-word>${wordOf(nn)}</span>` +
+          ICON(hrefs[i], few ? 54 : 38) + `<span style="flex:0 0 ${few ? 150 : 140}px;font-family:'Nunito';font-weight:800;font-size:${LONG_WORD(wordOf(nn), L2) ? 16 : few ? 24 : 21}px;line-height:1.1;color:${INK};overflow-wrap:anywhere" data-lcs-survey-word>${wordOf(nn)}</span>` +
           `<span style="flex:1 1 auto;height:40px;border-bottom:2.5px dashed #C9BBA2"></span></div>`).join('');
         const table = `<div style="width:${FW - 40}px;box-sizing:border-box;background:#FFFFFF;border:2px solid #F0E4CB;border-radius:14px" data-lcs-survey-table>${tallyRows}</div>`;
         const cell = pictCell(d.maxN, nouns.length > 4 ? 46 : nouns.length > 3 ? 52 : 66);

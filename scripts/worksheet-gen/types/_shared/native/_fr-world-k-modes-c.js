@@ -581,7 +581,7 @@ const anniv = libre((env) => {
   return { rows: 3, html: top + lignes(env, L, { k: 3, avail: 430, picMax: 116, leadW: 78 }), say: asks.map((a, i) => K.signSay(sg[i], a === 'plus' ? 'Quel mois a le plus d’anniversaires ?' : a === 0 ? 'Quel mois n’a pas d’anniversaire ?' : a === 1 ? 'Quel mois a un seul anniversaire ?' : `Quel mois a ${['deux', 'trois', 'quatre'][a - 2]} anniversaires ?`)), key: R3.map((r) => `${MOIS[M[r]]} (${tot[r]})`), words: [M[0] + c.join()], noms: 'Les wagons : ' + M.map((m) => MOIS[m]).join(', ') + '.' };
 });
 p('K-091', 'mois', 'Les mois et les anniversaires de la classe',
-  ['Quel mois vient juste après ? Et juste avant ? Entoure.', "Le train de l'année : quel mois va dans le wagon vide ? Écris son numéro.", "Un gâteau, c'est un anniversaire. Compte les gâteaux et entoure le mois."],
+  ['Quel mois vient juste après ? Et juste avant ? Entoure.', "Le train de l'année : quel mois va dans chaque wagon vide ? Écris son numéro.", "Un gâteau, c'est un anniversaire. Compte les gâteaux et entoure le mois."],
   "L'enfant chante les douze mois dans l'ordre, complète le train de l'année et lit combien d'enfants de la classe fêtent leur anniversaire chaque mois.", "Ranger les mois et lire le train des anniversaires.",
   {
     but: "Dire les douze mois dans l'ordre et lire un tableau des anniversaires.",

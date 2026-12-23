@@ -13030,6 +13030,426 @@
   "2:diwali-rama-sita": {
    "none": "religion is a subject of its own and is not among the documents registered here",
    "review": "crosswalk-new-6, 2026-12-23"
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches heart, lungs, stomach, muscles, knee and elbow to what they do and finds what goes faster after running. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:visit-the-doctor": {
+   "none": "no goal of the Italian Indicazioni registered here asks for who helps when a child is ill",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests a winding crane it built itself, finds things with a hinge and draws its own crane. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-travels": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the ways goods, water, power and messages travel",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises high water at the dike, a whirlwind and the crack of an earthquake, says what helps and draws a strong dike. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:what-made-me-feel": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the link between an event and a feeling",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:face-voice-body": {
+   "none": "no goal of the Italian Indicazioni registered here asks for reading faces, gestures and voices",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:stop-think-do": {
+   "none": "no goal of the Italian Indicazioni registered here asks for stopping to think before acting",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what we do now when something changes, compares the day cards of yesterday and today and draws tomorrow. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:everyone-does-it-differently": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the different ways families and children do things",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:compliments": {
+   "none": "no goal of the Italian Indicazioni registered here asks for giving a compliment",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the arrival of the boat, the shoe, the evening of presents and the leaving in order, says what belongs to the feast and draws a present for a friend. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:staying-friends": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what friends do for each other",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:being-in-love": {
+   "none": "no goal of the Italian Indicazioni registered here asks for being in love",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:make-it-together": {
+   "none": "no goal of the Italian Indicazioni registered here asks for planning and making something with a group",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:my-groups": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the groups a child belongs to",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:by-accident-or-on-purpose": {
+   "none": "no goal of the Italian Indicazioni registered here asks for telling an accident from an intention and making good",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "TEC.5.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:rules-at-home-school-street": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the rules of different places",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts a move in order, says what comes along and how it feels, and draws the old and the new house. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says for what one goes to which place in the neighbourhood, asks four children what they like and draws an outing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the wings, legs, bill and feathers of the godwit to their use, puts its year in order, compares two farms in a table and explains where the bird breeds best. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "SCI.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells low from high water in the Wadden Sea, matches its animals, reads a tide table and plans a walk with it, with a reason for the time. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "SCI.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the way of water from the rain to the tap in order, reckons litres, tells the water company from the water board and explains why paint in the ditch is bad. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the twelve provinces of the Netherlands on the map, writes their names and says where one lies. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the provinces of the Netherlands to their capitals and finds the large cities, rivers and waters on the map. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the neighbours of the Netherlands and other countries of Europe with their capitals on the map and says where people pay with the euro. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds six islands on the map, tells the countries of the Kingdom from the special municipalities, looks up years in a table and says why the history of slavery must be known. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the parts of a polder, puts the way from lake to land in order, reckons with heights below sea level and explains why a polder must be pumped.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads about the flood of 1953, puts the events in order and explains when the storm barrier closes and why it is mostly open. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches words such as occupation, resistance, hiding and liberation, puts events of 1940 to 1945 in order, reads about Anne Frank and writes what freedom is. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads about a girl in a factory in 1870, tells then from now, reckons her hours, puts the laws of 1874 and 1901 in order and writes to the minister.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the jobs in the port of Rotterdam, puts the journey of a container in order, reads a graph and explains why the port lies there. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:hunebedden": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child names the parts of a megalith grave, puts its building in order, says what it was for and tells what we know from what we suppose.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:romans-along-the-rhine": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    },
+    {
+     "id": "STO.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads the map of the Roman border on the Rhine, tells Roman from Batavian life, matches words to their Latin origin, says why a river made a border and writes a letter as a soldier. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:knights-and-castles": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child names the parts of a castle, matches its people to their work, puts the way to knighthood in order and reads an invented day in a castle. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:cycling-priority-rules": {
+   "none": "no goal of the Italian Indicazioni registered here asks for signs and right of way for a child on a bicycle",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "3:love-and-relationships": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the kinds of relationships between people",
+   "review": "crosswalk-new-7, 2026-12-23"
+  },
+  "K:emergency-numbers": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the three emergency numbers and what to say when calling",
+   "review": "crosswalk-new-8, 2026-12-23"
+  },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child doubles and halves two-digit numbers in the head and uses it to multiply by 4, 8 and 5 and to divide by 4.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "MAT.5.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads and plots points in the first quadrant, continues a pattern of points and follows, corrects and writes step instructions and the rules of a game on it.",
+   "review": "gaps-nl-no, 2026-12-23"
+  },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "MAT.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
+   "review": "gaps-nl-no, 2026-12-23"
   }
  }
 }

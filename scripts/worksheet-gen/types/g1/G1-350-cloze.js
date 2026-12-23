@@ -1363,7 +1363,10 @@ module.exports = {
       const H = pool.filter((f) => hard.has(f.id)), E = pool.filter((f) => !hard.has(f.id));
       ppool = [...shareOf(H, hardMin, d.share, 0), ...shareOf(E, cfg.rows - hardMin, d.share)];
     } else ppool = shareOf(pool, cfg.rows, d.share);
-    const taken = this._deal(rng, ppool, cfg, loc, gl, hardMin ? (tk) => tk.filter((f) => hard.has(f.id)).length >= hardMin : null, 'plural', ctx);
+    const deal = (p) => this._deal(rng, p, cfg, loc, gl, hardMin ? (tk) => tk.filter((f) => hard.has(f.id)).length >= hardMin : null, 'plural', ctx);
+    let taken;
+    // (nl-defects, 2026-12-23) a Dutch copy whose share of the sentences no longer gives a page (new pictures) takes them from the whole list
+    try { taken = deal(ppool); } catch (e) { if (loc !== 'nl' || ppool === pool) throw e; taken = deal(pool); }
     const answers = taken.map((f) => answerFor(loc, f.noun, f.form));
     const bankOrder = cfg.bank ? C4.derange(answers.map((_, i) => i), rng) : null;
     const clones = taken.map((f) => (f.clones != null ? f.clones : rowRng(ctx, rng, 'clones|' + f.id).int(cfg.clones[0], cfg.clones[1])));

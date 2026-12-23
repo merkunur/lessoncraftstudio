@@ -29,6 +29,7 @@ module.exports = {
   // words of every script that are spelled like a library picture; only this form is let through, never the rest of the entry
   homographs: new Set(['jumelle', 'jumelles', 'vers', 'lit', 'prise', 'prises', 'debout', 'danse', 'course', 'chaud', 'froid']),
   examples: {
+    'K:digraphs-k': { 'gâteau': 'the picture the substitute draws for the sound', 'araignée': 'the picture the substitute draws for the sound', 'sapin': 'the picture the substitute draws for the sound' },
     // sciences, histoire-géographie-EMC of the CE2 (fr-units-world-3, 2026-12-22): said, drawn or shown by the substitute, not on the sheet
     '2:water-is-liquid': { 'verre': 'shown to the class', 'jus': 'shown to the class', 'bol': 'imagined by the child' },
     '3:changes-of-state': { 'glace à l\'eau': 'the matter water, no ice lolly' },
@@ -83,7 +84,7 @@ module.exports = {
     // français, CP (fr-units-1, 2026-12-22): words said or written on the board as examples of the point's rule
     '1:clues-and-smart-guesses': { parapluie: 'the example clue, said to the class' },
     '1:question-words': { pomme: 'the example sentence, said to the class' },
-    '1:syllables-split': { lapin: 'the example word with a missing syllable, on the board' },
+    '1:syllables-split': { 'tapis': 'the example word on the board', lapin: 'the example word with a missing syllable, on the board' },
     '1:unscramble-sentence': { chat: 'the example sentence on the board' },
     '1:word-classes': { chat: 'the example noun on the board' },
     '1:words-by-category': { poire: 'the example row on the board' },

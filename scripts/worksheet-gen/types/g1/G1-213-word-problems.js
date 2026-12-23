@@ -24,6 +24,7 @@ const { answerBox } = require('../../templates/components.js');
 const slot = require('../../lib/slot.js');
 const { checkGrid } = require('../../lib/check-page.js');
 const { FRAMES } = require('../../data/word-problems/frames.js');
+const { framesOf } = require('../../data/word-problems/animal-frames.js');
 const W = require('../../lib/word-problems-levelset.js');
 
 function fillFrame(tpl, slots) {
@@ -156,7 +157,7 @@ module.exports = {
       }
       if (bank.nounCase === 'lower') nounText = nounText.toLocaleLowerCase(loc);
       let frame, guard = 0;
-      do { frame = rng.pick(bank.frames[op]); guard++; } while (usedFrames.has(frame) && guard < 20);
+      do { frame = rng.pick(framesOf(bank, op, theme, loc)); guard++; } while (usedFrames.has(frame) && guard < 20);
       usedFrames.add(frame);
       const name = rng.pick(bank.names);
       const sentence = W.fillLegacy(frame, { name, n1, n2, noun: nounText }, loc, noun.vocabKey);

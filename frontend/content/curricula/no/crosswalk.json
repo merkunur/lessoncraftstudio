@@ -101,6 +101,12 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -276,6 +282,12 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -394,6 +406,18 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -456,6 +480,12 @@
      "id": "RP.6.3.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -471,6 +501,18 @@
      "id": "RP.9.5.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -567,6 +609,12 @@
      "id": "RP.9.5.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -637,6 +685,12 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -913,6 +967,12 @@
      "id": "RP.9.5.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1145,6 +1205,12 @@
      "id": "RP.9.5.6",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1449,6 +1515,24 @@
      "id": "RP.9.5.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1496,6 +1580,18 @@
      "id": "RP.1.6.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1523,6 +1619,24 @@
      "id": "RP.9.4.6",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1544,6 +1658,12 @@
      "id": "RP.9.3.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1560,6 +1680,12 @@
      "id": "RP.9.6.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1571,6 +1697,12 @@
      "id": "RP.9.5.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1587,6 +1719,12 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1619,6 +1757,12 @@
      "id": "RP.9.5.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1640,6 +1784,18 @@
      "id": "RP.9.3.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1682,6 +1838,12 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -1708,6 +1870,16 @@
   },
   "1:quick-looks": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "KM13229",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:quick-look-say-how": {
@@ -3095,6 +3267,18 @@
      "id": "KM13246",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -3281,7 +3465,13 @@
    "by": "authored"
   },
   "3:check-results": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "KM13244",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:magic-squares": {
@@ -3388,6 +3578,16 @@
     {
      "id": "KM13245",
      "rel": "extends",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "KM13254",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -3893,6 +4093,21 @@
    ],
    "by": "authored"
   },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "KM13251",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "KM13252",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:fraction-unit-build": {
    "rows": [
     {
@@ -4045,6 +4260,66 @@
      "id": "RP.9.2.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4075,6 +4350,24 @@
      "id": "RP.9.2.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4156,6 +4449,12 @@
      "id": "RP.9.1.10",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4292,6 +4591,18 @@
      "id": "RP.9.1.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4347,6 +4658,12 @@
      "id": "RP.9.1.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4467,6 +4784,18 @@
      "id": "RP.9.5.8",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4522,6 +4851,12 @@
      "id": "RP.6.3.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4842,6 +5177,24 @@
      "id": "RP.9.2.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4857,6 +5210,18 @@
      "id": "RP.9.1.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4881,6 +5246,18 @@
      "id": "RP.9.1.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -4991,6 +5368,12 @@
      "id": "RP.9.1.11",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5016,6 +5399,18 @@
      "id": "RP.9.1.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5209,6 +5604,12 @@
      "id": "RP.3.6.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5249,6 +5650,12 @@
      "id": "RP.9.7.10",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5304,6 +5711,18 @@
      "id": "RP.3.3.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5324,6 +5743,18 @@
      "id": "RP.9.1.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5359,6 +5790,12 @@
      "id": "RP.9.1.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5384,6 +5821,12 @@
      "id": "RP.6.3.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5399,6 +5842,36 @@
      "id": "RP.9.1.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5424,6 +5897,18 @@
      "id": "RP.1.6.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5444,6 +5929,12 @@
      "id": "RP.9.1.8",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5527,6 +6018,18 @@
      "id": "RP.9.1.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5775,6 +6278,12 @@
      "id": "RP.9.5.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5859,6 +6368,18 @@
      "id": "RP.9.1.9",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5884,6 +6405,12 @@
      "id": "RP.9.1.10",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -5939,6 +6466,30 @@
      "id": "RP.9.1.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6063,6 +6614,174 @@
      "id": "RP.9.1.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6098,6 +6817,18 @@
      "id": "RP.9.1.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6161,6 +6892,18 @@
      "id": "RP.3.3.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6195,6 +6938,18 @@
      "id": "RP.9.1.11",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6224,6 +6979,12 @@
      "id": "RP.9.1.1",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6304,6 +7065,12 @@
      "id": "RP.9.1.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6339,6 +7106,12 @@
      "id": "RP.8.2.1",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6368,6 +7141,12 @@
      "id": "RP.9.3.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6393,6 +7172,18 @@
      "id": "RP.9.1.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -6462,6 +7253,24 @@
      "id": "RP.9.1.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -10930,6 +11739,32 @@
      "id": "RP.9.2.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored"
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "KM13813",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.1.5.4",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -11041,6 +11876,50 @@
      "id": "RP.9.2.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "KM13831",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.2.8",
+     "rel": "prepares",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -11101,6 +11980,12 @@
      "id": "RP.9.2.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11119,6 +12004,21 @@
     },
     {
      "id": "RP.9.6.6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "KM13617",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "RP.9.2.7",
      "rel": "teaches",
      "grade": "P"
     }
@@ -11146,6 +12046,24 @@
      "id": "RP.9.4.8",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11191,6 +12109,24 @@
      "id": "RP.9.4.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11214,6 +12150,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:wind-watch": {
    "rows": [
@@ -11273,6 +12220,12 @@
      "id": "RP.9.4.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11370,9 +12323,37 @@
      "id": "RP.9.4.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.2.8",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:animal-food": {
    "rows": [
@@ -11395,6 +12376,12 @@
      "id": "RP.9.4.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -11436,6 +12423,12 @@
      "id": "RP.9.4.5",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11573,11 +12566,44 @@
      "id": "RP.9.4.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
   },
   "K:day-night": {
+   "rows": [
+    {
+     "id": "KM13812",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored"
+  },
+  "K:sun-day-night-seasons": {
    "rows": [
     {
      "id": "KM13812",
@@ -11638,6 +12664,18 @@
      "id": "RP.9.4.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -11766,6 +12804,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:body-needs": {
    "rows": [
@@ -12002,10 +13056,43 @@
      "id": "RP.9.4.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
    "noneSchool": "No aim in PART 2 is about young animals and their parents."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:what-things-are-for": {
    "rows": [
@@ -12102,6 +13189,26 @@
    ],
    "by": "authored"
   },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:follow-a-build-sheet": {
    "rows": [
     {
@@ -12143,6 +13250,18 @@
      "id": "RP.9.4.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12249,6 +13368,12 @@
      "id": "RP.1.5.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -12259,6 +13384,12 @@
      "id": "RP.9.4.4",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -12344,6 +13475,18 @@
      "id": "RP.9.2.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -12360,6 +13503,12 @@
      "id": "RP.9.4.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -12376,6 +13525,12 @@
      "id": "RP.9.4.7",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -12387,6 +13542,12 @@
      "id": "RP.9.7.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -12649,7 +13810,7 @@
    "rows": [
     {
      "id": "KM13811",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "1-2"
     },
     {
@@ -13987,6 +15148,51 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "KM13825",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13817",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13819",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13827",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "KM13825",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13817",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13819",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -14139,6 +15345,21 @@
     {
      "id": "KM13828",
      "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13828",
+     "rel": "prepares",
      "grade": "3-4"
     }
    ],
@@ -14940,6 +16161,18 @@
      "id": "RP.9.5.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -15046,6 +16279,21 @@
    ],
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "rows": [
     {
@@ -15086,6 +16334,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:homes-near-school": {
    "rows": [
@@ -15142,6 +16401,22 @@
    ],
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:family": {
    "rows": [
     {
@@ -15166,6 +16441,21 @@
     },
     {
      "id": "RP.9.4.7",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "KM14722",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.7.8",
      "rel": "prepares",
      "grade": "P"
     }
@@ -15327,6 +16617,27 @@
     }
    ],
    "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:songs-from-around-the-world": {
    "rows": [
@@ -15542,6 +16853,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:take-turns-share": {
    "rows": [
@@ -15829,6 +17156,18 @@
      "id": "RP.9.4.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16055,6 +17394,30 @@
      "id": "RP.9.7.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.3.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -16136,6 +17499,43 @@
     },
     {
      "id": "RP.9.7.2",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    }
+   ],
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "RP.9.7.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "KM14678",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "RP.9.7.9",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
      "rel": "prepares",
      "grade": "P"
     }
@@ -17509,6 +18909,11 @@
      "id": "KM14668",
      "rel": "prepares",
      "grade": "3-4"
+    },
+    {
+     "id": "KM14728",
+     "rel": "prepares",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -17842,6 +19247,61 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14718",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14718",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "KM14718",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "KM14670",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17913,6 +19373,31 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "KM13820",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14672",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "KM14679",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -18016,6 +19501,26 @@
   },
   "3:two-sources-one-event": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "KM14677",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14670",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "3:who-made-a-source": {
@@ -18153,6 +19658,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14670",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "rows": [
     {
@@ -18169,6 +19689,21 @@
      "id": "KM14593",
      "rel": "teaches",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "KM14729",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM13817",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -18378,6 +19913,16 @@
    ],
    "by": "authored"
   },
+  "3:hunebedden": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "rows": [
     {
@@ -18393,6 +19938,26 @@
     {
      "id": "KM14669",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -18924,6 +20489,12 @@
      "id": "RP.9.7.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -18983,6 +20554,12 @@
      "id": "RP.9.7.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -19009,6 +20586,18 @@
      "id": "RP.1.5.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -19028,6 +20617,22 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in the Rammeplan for barnehagen, whose rows are in a file of their own; no aim of the school subjects for grades 1-2 is near"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:bug-bites-and-head-lice": {
    "rows": [
@@ -19087,6 +20692,18 @@
      "id": "RP.9.2.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -19202,6 +20819,18 @@
      "id": "RP.1.5.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -19213,6 +20842,18 @@
      "id": "RP.9.7.3",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -19496,6 +21137,12 @@
      "id": "RP.1.6.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -20350,6 +21997,10 @@
    ],
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "none": "traffic belongs to physical education in the Norwegian plan, a subject this registry does not hold",
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20662,6 +22313,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "KM14727",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14594",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:support-and-acceptance": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20751,6 +22422,12 @@
      "id": "RP.9.1.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -20782,6 +22459,24 @@
      "id": "KM13519",
      "rel": "prepares",
      "grade": "1-2"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -20817,6 +22512,18 @@
      "id": "RP.9.3.4",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -20833,6 +22540,12 @@
      "id": "RP.9.5.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -20964,6 +22677,18 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -20975,6 +22700,18 @@
      "id": "RP.9.1.10",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -20996,6 +22733,36 @@
      "id": "RP.9.5.5",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -21007,6 +22774,18 @@
      "id": "RP.9.5.8",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -21029,6 +22808,18 @@
      "id": "RP.9.5.8",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -21075,6 +22866,18 @@
      "id": "RP.1.5.3",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored",
@@ -21213,6 +23016,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.1.5.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:put-materials-back": {
    "rows": [
     {
@@ -21270,6 +23089,12 @@
      "id": "RP.1.6.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches",
+     "grade": "P",
+     "theme": true
     }
    ],
    "by": "authored"
@@ -21303,6 +23128,63 @@
     }
    ],
    "by": "authored"
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "KM14727",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:plan-do-review": {
    "rows": [
@@ -21413,6 +23295,150 @@
     {
      "id": "RP.1.2.2",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "KM14721",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "KM14722",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "KM14727",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14592",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches",
      "grade": "P"
     }
    ],

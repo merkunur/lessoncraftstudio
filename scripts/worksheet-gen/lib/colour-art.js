@@ -222,6 +222,9 @@ const LOC_PICTURES = {
     'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
     // filed as crows: an alpine chough with a red beak, a blackbird
     'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
+    // the library honey is a comb and a dipper: nothing there is glass; the recycling pages ask for a jar
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] },   // (2026-12-23) a toad, no green frog
     'at the supermarket/salt': 'fr-images/sel',   // the salt cellar of the library carries the English word SALT
     'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau',
     'animals/jaguar': 'zoo animals/jaguar',   // the picture in animals has plain spots, a cheetah's; the redrawn one has rosettes
@@ -230,11 +233,56 @@ const LOC_PICTURES = {
     // only where the picture is asked for its mirror line: the library slice has more seeds on one side, the blueberry one leaf
     'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
   },
+  // (2026-12-23, sv-fr-defects-3) German: a cone with a point, a true cube, a jaguar with rosettes; the German flag; the black crow; a toad; a salt
+  // cellar without an English word; a jar of honey where the page asks what is glass; fruits that are symmetrical where the page says so
+  de: {
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    '4th of july/flag': { to: 'de-images/flagge', notTheme: '4th of july' }, 'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
+  // English (US): the same drawings; the American flag, the pancakes, the salt and the camel of the library are right there
+  en: {
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau', 'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] },
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
   // (2026-12-22, sv-defects-2) Swedish: a cone with a point, a true cube, a jaguar with rosettes; the Swedish flag; the hooded crow of Sweden; one
   // thin folded pancake; a camel with two humps (pages say « har två pucklar på ryggen »; one hump is a dromedar)
   sv: {
     'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',   // (2026-12-23, sv-fr-defects-3)
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['G1-364', 'G2-348'] },
     '4th of july/flag': { to: 'sv-images/flagga', notTheme: '4th of july' }, 'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
+    'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau', 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
+    'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
+  // (2026-12-23, nl-defects) Dutch: a cone with a point, a true cube, a jaguar with rosettes; the Dutch flag; the black crow; a toad that is no green
+  // frog; a comb that is no brush; one thin folded pancake; a kameel has two humps (one hump is a dromedaris: K-724 writes that word and keeps the library drawing); a salt cellar without an English word
+  nl: {
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    '4th of july/flag': { to: 'nl-images/vlag', notTheme: '4th of july' }, 'birds 2/crow': 'fr-images/corbeau', 'miscellaneous/crow': 'fr-images/corbeau',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'around the house/comb': 'nl-images/kam', 'at the supermarket/salt': 'fr-images/sel',
+    'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
+    // (round 2) taart = the whole round cake; a slice is a taartpunt: every page shows the whole one. The library korenbloem is red. « Een ei » = one egg.
+    'bakery/cake': '4th of July/cake', 'at the supermarket/cake': '4th of July/cake', 'desserts and sweets/cake': '4th of July/cake', 'food bw 2/cake': 'dessert bw/cake',
+    'bakery/pie': 'thanksgivinng/pie', 'at the supermarket/pie': 'thanksgivinng/pie', 'bakery/tart': 'desserts and sweets/tart',
+    'flowers/cornflower': 'nl-images/korenbloem', 'at the supermarket/egg': 'bakery/egg',
+    'winter/ice': { to: 'desserts and sweets/ice_cream', types: ['G1-344'] },   // (nl-defects) « Ik win een prijs en krijg een ijs »: the ice you eat
+    'animals/camel': 'fr-images/chameau', 'zoo animals/camel': { to: 'fr-images/chameau', notTypes: ['K-724'] }, 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
+    'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
+  // (2026-12-23, no-defects) Norwegian: a cone with a point, a true cube, a jaguar with rosettes; the Norwegian flag; the hooded crow of Norway; a toad that
+  // is no green frog; a comb that is no brush; one thin folded pancake; a kamel has two humps; a salt cellar without an English word
+  no: {
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    '4th of july/flag': { to: 'sachunterricht/norsk-flagg', notTheme: '4th of july' }, 'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'around the house/comb': 'nl-images/kam', 'at the supermarket/salt': 'fr-images/sel',
     'desserts and sweets/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES }, 'breakfast/pancake': { to: 'fr-images/crepe-repliee', notTypes: NO_WORD_TYPES },
     'animals/camel': 'fr-images/chameau', 'zoo animals/camel': 'fr-images/chameau', 'animals bw/camel': 'fr-images/chameau-trait', 'animals bw 3/camel': 'fr-images/chameau-trait',
     'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',

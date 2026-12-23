@@ -56,10 +56,10 @@ const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
 // pictures that do not belong to their theme in a language. sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the
 // pocket gopher lives in no Swedish wood. The other languages carry the same farm theme: they follow with their own batch (add the
 // locale here, then rebuild its pages). offTheme() is for the types that take a theme without entriesFor (K-236)
-const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr']])), 'forest creatures/gopher': ['sv', 'fr'], 'forest creatures/raccoon': ['sv', 'fr'], 'forest creatures/eagle': ['sv', 'fr'],// (the eagle is the American bald eagle)
+const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr', 'nl', 'no', 'en', 'de']])), 'forest creatures/gopher': ['sv', 'fr', 'nl', 'no', 'de'], 'forest creatures/raccoon': ['sv', 'fr', 'nl', 'no'], 'forest creatures/eagle': ['sv', 'fr', 'nl', 'no', 'de'],// (the eagle is the American bald eagle)
   // the drawing is another animal: a smooth green frog called «padda», an alpine chough with a red beak called «kråka» (art/WISHES.md)
   'forest creatures/toad': ['sv', 'fr'], 'birds 2/crow': ['sv'], 'miscellaneous/crow': ['sv'],   // (misc: a blackbird; fr shows its own black crow, lib/colour-art.js LOC_PICTURES)
-  'colors/orange': ['sv', 'fr'], 'colors/peach': ['sv', 'fr'] };   // (a drop of paint called «apelsin», «persika»)
+  'colors/orange': ['sv', 'fr', 'nl', 'no', 'de'], 'colors/peach': ['sv', 'fr', 'nl', 'no', 'de'] };   // (a drop of paint called «apelsin», «persika»)
 const offTheme = (theme, noun, loc) => (OFF_THEME[(String(theme) + '/' + String(noun)).toLowerCase()] || []).includes(loc);
 const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER, ...OFF_THEME };
 // 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat
@@ -89,7 +89,16 @@ function askOffHas(theme, noun, loc) {
   if (!_askSets[ck]) _askSets[ck] = new Set(Object.keys(R4.askPics(loc)).map((k) => k.toLowerCase()));
   return _askSets[ck].has((String(theme) + '/' + String(noun)).toLowerCase());
 }
+// (2026-12-23, nl-defects) words no child of groep 1-4 has for the picture: on a page that prints or asks the word the picture is left out (a drop of
+// paint called koraal, limoen, viooltje; a flower called vlambloem; SUV, dunschiller; sofa beside bank)
+const NL_NO_WORD = new Set(['colors/coral', 'colors/crimson', 'colors/lime', 'colors/scarlet', 'colors/turquoise', 'colors/violet', 'flowers/phlox', 'kitchen tools/peeler', 'vehicles bw/suv',
+  ...['furniture', 'around the house', 'furniture bw', 'home and nature bw', 'household bw'].map((t) => t + '/sofa')]);
+const NL_WORD_TYPES = new Set(['G1-242', 'G1-244', 'G1-249', 'G1-251', 'G1-252', 'G1-259', 'G1-263', 'G1-262', 'G1-283', 'G1-291', 'G1-292', 'G1-293', 'G1-300', 'G1-301', 'G1-409', 'G2-275', 'G2-278', 'G2-299', 'G2-300', 'G2-311', 'K-303', 'K-306', 'K-307', 'K-324', 'K-347', 'K-348']);
+// one name per picture: « taart » is the whole cake; « taartje » beside it asks two names for one thing
+const NL_TART_TYPES = new Set([...NL_WORD_TYPES, 'G1-264', 'G1-325', 'G1-326', 'G1-327', 'G1-328', 'G1-329', 'G1-331', 'G1-332', 'G1-334', 'K-284', 'K-290', 'K-291', 'G2-286']);
+const nlNoWord = (theme, noun) => { const c = CA().ctxNow(); if (!c) return false; const k = (String(theme) + '/' + String(noun)).toLowerCase(); if (NL_TART_TYPES.has(c.type) && (c.type === 'G1-329' ? /\/(cake|pie|sofa|peeler)$/ : /\/(tart|sofa|peeler)$/).test(k)) return true; if (!NL_WORD_TYPES.has(c.type)) return false; return NL_NO_WORD.has(k) || (c.type === 'G2-311' && /\/(microwave|chandelier)$/.test(k)); };
 function picExcluded(theme, noun, loc) {
+  if (loc === 'nl' && nlNoWord(theme, noun)) return true;
   // (live fix round 8, REVIEW-10 ruling 6) a page round 8 republishes draws only read drawings or its live page's (lib/converge.js)
   if (!require('./converge.js').allows(theme, noun)) return true;
   // (live fix round 10a) a listed page that drops a drawing (data/literacy/in-place-grid.json `drop`: a word fault its face kept)

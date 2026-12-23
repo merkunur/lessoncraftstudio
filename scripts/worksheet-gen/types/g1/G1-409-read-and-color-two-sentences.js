@@ -109,7 +109,7 @@ module.exports = {
         if (sb.bottom > cb.bottom + 1) fails.push(`card ${i + 1}: the pictures overflow the card`);
       });
       // every picture is black-and-white line art FROM THE IMAGE LIBRARY (a BW theme folder) - never drawn, never colour art
-      document.querySelectorAll('.ws-page img').forEach((im) => { const src = decodeURIComponent(im.getAttribute('src') || ''); if (!/\/themes[^/]*\/[^/]* bw( [^/]*)?\//i.test(src)) fails.push(`a picture that is not BW library art: ${src.slice(-60)}`); });
+      document.querySelectorAll('.ws-page img').forEach((im) => { const src = decodeURIComponent(im.getAttribute('src') || ''); if (!/\/themes[^/]*\/[^/]* bw( [^/]*)?\//i.test(src) && !/-images\/[^/]*-trait@/.test(src)) fails.push(`a picture that is not BW library art: ${src.slice(-60)}`); });
       if (document.querySelector('.ws-page [data-lcs-item] svg, .ws-page [data-lcs-field] svg')) fails.push('a drawn (svg) picture on the page');
       const legend = [...document.querySelectorAll('[data-lcs-legend]')].map((l) => l.dataset.lcsColor);
       if (legend.slice().sort().join('|') !== [...colors].sort().join('|')) fails.push('legend colours != page colours');

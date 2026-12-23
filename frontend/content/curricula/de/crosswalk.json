@@ -1407,6 +1407,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "none": "the goals name numbers and their relations, not counting in nature, music and tales",
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3363,6 +3367,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "M.1.2.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4075,6 +4089,16 @@
     {
      "id": "M.2.1.4",
      "rel": "extends",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "M.4.1.1",
+     "rel": "prepares",
      "grade": "1-4"
     }
    ],
@@ -10009,6 +10033,22 @@
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "GR.3.2.7.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "GR.3.2.5.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:light-helps-us-see": {
    "rows": [
     {
@@ -10075,6 +10115,17 @@
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
   },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:joints-where-i-bend": {
    "rows": [
     {
@@ -10133,6 +10184,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "GR.3.2.0.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:seasons": {
    "rows": [
@@ -10201,6 +10263,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:wind-watch": {
    "rows": [
@@ -10325,6 +10398,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:animal-food": {
    "rows": [
@@ -10461,6 +10545,17 @@
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -10577,6 +10672,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:body-needs": {
    "rows": [
@@ -10739,6 +10845,33 @@
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "GR.3.2.2.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10777,6 +10910,17 @@
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
    "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "GR.3.2.3.6",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:follow-a-build-sheet": {
    "rows": [
@@ -11709,6 +11853,14 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the life of the godwit in the wet meadow",
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the tides and the animals of the Wadden Sea",
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an identity card of a living thing",
    "by": "authored"
@@ -11773,6 +11925,10 @@
   },
   "3:water-cycle": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the way of drinking water from the ground to the tap",
    "by": "authored"
   },
   "3:weather-data": {
@@ -12240,6 +12396,10 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:our-country-on-the-map": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Netherlands on the map of Europe",
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "rows": [
     {
@@ -12253,6 +12413,10 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:free-time": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the places for free time in the neighbourhood",
    "by": "authored"
   },
   "K:homes-near-school": {
@@ -12279,6 +12443,17 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:family": {
    "rows": [
     {
@@ -12289,6 +12464,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:many-kinds-of-families": {
    "rows": [
@@ -12348,6 +12534,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:songs-from-around-the-world": {
    "none": "not yet read against this curriculum",
@@ -12456,6 +12653,22 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "GR.3.2.0.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:take-turns-share": {
    "rows": [
@@ -12793,6 +13006,28 @@
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
    "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:map-key": {
    "rows": [
@@ -13587,6 +13822,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cities, rivers and lakes of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the countries of Europe and their capitals",
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Caribbean islands of the Kingdom of the Netherlands",
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -13647,6 +13898,14 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for how a lake became land and how a polder is kept dry",
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the flood of 1953 and the works that protect the coast",
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -13715,6 +13974,10 @@
   },
   "3:two-sources-one-event": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:war-and-liberation": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Second World War in the Netherlands",
    "by": "authored"
   },
   "3:who-made-a-source": {
@@ -13793,8 +14056,16 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for child labour in the past and the laws that ended it",
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the work and the place of a large sea port",
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -13893,12 +14164,24 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Stone Age and its graves",
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Romans at the border on the Rhine",
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for life in a castle of the Middle Ages",
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -14255,6 +14538,17 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:bug-bites-and-head-lice": {
    "rows": [
@@ -15114,6 +15408,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for signs and right of way for a child on a bicycle",
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15328,6 +15626,10 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the kinds of relationships between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -15817,6 +16119,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:put-materials-back": {
    "rows": [
     {
@@ -15869,6 +16182,44 @@
    ],
    "by": "authored",
    "noneSchool": "feelings are not content of the Bildungsstandards for Deutsch or Mathematik"
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:plan-do-review": {
    "rows": [
@@ -15944,6 +16295,83 @@
    ],
    "by": "authored",
    "noneSchool": "the KMK has no Bildungsstandards for Sachunterricht"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "GR.3.2.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:what-is-right": {
    "rows": [

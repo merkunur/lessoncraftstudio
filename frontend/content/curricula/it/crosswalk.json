@@ -873,6 +873,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "MAT.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2437,6 +2447,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2974,6 +2994,16 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "MAT.5.12",
+     "rel": "teaches",
      "grade": "4-5"
     }
    ],
@@ -6734,6 +6764,16 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "SCI.3.9",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6761,6 +6801,16 @@
    "by": "authored"
   },
   "K:human-body": {
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-my-body-does": {
    "rows": [
     {
      "id": "SCI.3.10",
@@ -6809,6 +6859,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -6850,6 +6910,16 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:wind-watch": {
@@ -6912,6 +6982,16 @@
      "id": "SCI.5.12",
      "rel": "prepares",
      "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -6987,6 +7067,16 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -7039,6 +7129,10 @@
   },
   "K:electricity-detectives": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-travels": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the ways goods, water, power and messages travel",
    "by": "authored"
   },
   "K:body-needs": {
@@ -7116,6 +7210,26 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "SCI.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "SCI.5.10",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7151,6 +7265,16 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "SCI.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:follow-a-build-sheet": {
@@ -8393,6 +8517,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "SCI.5.7",
+     "rel": "prepares",
+     "grade": "4-5"
+    },
+    {
+     "id": "SCI.3.11",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -8526,6 +8680,21 @@
      "id": "SCI.5.7",
      "rel": "prepares",
      "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "SCI.5.7",
+     "rel": "prepares",
+     "grade": "4-5"
+    },
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -9068,12 +9237,32 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:homes-near-school": {
@@ -9094,6 +9283,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "MAT.3.13",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -9107,6 +9306,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the groups a child belongs to",
    "by": "authored"
   },
   "K:many-kinds-of-families": {
@@ -9123,6 +9326,16 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:songs-from-around-the-world": {
@@ -9224,6 +9437,10 @@
   },
   "K:class-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the rules of different places",
    "by": "authored"
   },
   "K:take-turns-share": {
@@ -9370,6 +9587,20 @@
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:emergency-numbers": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the three emergency numbers and what to say when calling",
    "by": "authored"
   },
   "1:map-key": {
@@ -10341,6 +10572,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "GEO.5.3",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "GEO.5.2",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10406,6 +10677,26 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "SCI.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -10539,6 +10830,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:who-made-a-source": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10626,8 +10927,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -10765,6 +11086,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "rows": [
     {
@@ -10777,6 +11108,31 @@
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "STO.5.3",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -11189,6 +11545,10 @@
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "none": "no goal of the Italian Indicazioni registered here asks for who helps when a child is ill",
    "by": "authored"
   },
   "K:bug-bites-and-head-lice": {
@@ -11823,6 +12183,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "none": "no goal of the Italian Indicazioni registered here asks for signs and right of way for a child on a bicycle",
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12042,6 +12406,10 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the kinds of relationships between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -12393,6 +12761,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "TEC.5.8",
+     "rel": "prepares",
+     "grade": "4-5"
+    }
+   ],
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12407,6 +12785,18 @@
   },
   "K:feelings": {
    "none": "Emotional education is not in the disciplines of this registry (infanzia: campo di esperienza 'Il sé e l'altro'; primaria: educazione civica).",
+   "by": "authored"
+  },
+  "K:stop-think-do": {
+   "none": "no goal of the Italian Indicazioni registered here asks for stopping to think before acting",
+   "by": "authored"
+  },
+  "K:being-in-love": {
+   "none": "no goal of the Italian Indicazioni registered here asks for being in love",
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "none": "no goal of the Italian Indicazioni registered here asks for telling an accident from an intention and making good",
    "by": "authored"
   },
   "K:plan-do-review": {
@@ -12427,6 +12817,40 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:compliments": {
+   "none": "no goal of the Italian Indicazioni registered here asks for giving a compliment",
+   "by": "authored"
+  },
+  "K:everyone-does-it-differently": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the different ways families and children do things",
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "none": "no goal of the Italian Indicazioni registered here asks for reading faces, gestures and voices",
+   "by": "authored"
+  },
+  "K:make-it-together": {
+   "none": "no goal of the Italian Indicazioni registered here asks for planning and making something with a group",
+   "by": "authored"
+  },
+  "K:staying-friends": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what friends do for each other",
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the link between an event and a feeling",
    "by": "authored"
   },
   "1:what-is-right": {

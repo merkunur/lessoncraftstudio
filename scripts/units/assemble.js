@@ -51,7 +51,7 @@ const { CALENDAR, startWeek, lessonDays, unitDays, unitWeeks, sessionsAWeek, THE
 /** the four daily blocks of a preschool theme week, in their order (Stage D-4, plan decision 5) */
 const THEME_STRANDS = ['literacy', 'math', 'science', 'motor'];
 /** the months of a US school year, in order: a theme plan runs through them (the plan page groups its weeks by month) */
-const SCHOOL_MONTHS = ['August', 'September', 'October', 'November', 'December', 'January', 'February', 'March', 'April', 'May', 'June'];
+const SCHOOL_MONTHS = ['August', 'September', 'October', 'November', 'December', 'January', 'February', 'March', 'April', 'May', 'June', 'July'];
 const MIN_LESSONS = 4;
 /** the picture themes of a holiday, as the pages' addresses name them in en, de, sv, fr, no and nl (fr/no/nl added 2026-12-07) */
 const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen)(?:-|$)/;
@@ -174,8 +174,10 @@ function assemble(loc, opt = {}) {
     const plan = BARNEHAGE_PLAN[loc + ':' + d.grade];
     if (plan) {
       // the fagområder (chapter 9) the lesson works with; else those it touches; else the other part of the plan it stands under
-      const all = (e.rows || []).filter((r) => nodeById.has(r.id) && nodeById.get(r.id).f === plan), area = all.filter((r) => /^RP\.9\./.test(r.id));
-      const own = [area.filter((r) => r.rel === 'teaches'), area, all].find((x) => x.length) || [];
+      // (no-themes-p) rows of the theme year (theme: true) are shown in the theme year only; its lessons name their own goals (`standards`), movement and art included
+      const young = String(d.grade) === 'P', all = (e.rows || []).filter((r) => nodeById.has(r.id) && (nodeById.get(r.id).f === plan || (young && String(nodeById.get(r.id).f).startsWith(plan + '-'))) && (young || !r.theme)), area = all.filter((r) => /^RP\.9\./.test(r.id));
+      const named = young && L.standards ? L.standards.map((id) => area.find((r) => r.id === id)).filter(Boolean) : [];
+      const own = [named, area.filter((r) => r.rel === 'teaches'), area, all].find((x) => x.length) || [];
       const seen = [...new Map(own.map((r) => { const s = shown(registry, nodeById.get(r.id)), title = s.titles[s.titles.length - 1] || null; return [title, { rel: /^RP\.9\./.test(r.id) ? 'teaches' : 'extends', framework: s.framework, code: s.code, title }]; })).values()];
       return seen.slice(0, 2);
     }

@@ -49,9 +49,6 @@ module.exports = {
         "sammenligne-mengder-kjoretoy-k010": {
           "first": "Tegn tre grupper med prikker på et stort ark: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Ta så den øverste i fellesskap."
         },
-        "sammenligne-mengder-leker-k010": {
-          "first": "Tegn tre grupper med prikker på et stort ark: tre, fem og tre. Tell hver gruppe sammen og skriv tallet over. «Hvilke to har like mange?» Ta så den øverste i fellesskap."
-        },
         "sammenligne-tall-k606-3": {
           "first": "Skriv 3 og 5 på et stort ark. Tegn tre prikker under 3 og fem prikker under 5. Spør: «Hvor er det flest?» Sett ring rundt 5, og gjør første rute sammen."
         },
@@ -69,9 +66,6 @@ module.exports = {
     "K:compare-size-extremes": {
       "byPage": {
         "sammenligne-storrelser-former-k032": {
-          "first": "Tegn tre sirkler på et stort ark: en liten, en stor og en midt imellom. Spør: «Hvilken er størst?» Sammenlign to og to, og sett ring rundt den største. Gjør første rad sammen."
-        },
-        "sammenligne-storrelser-leker-k032": {
           "first": "Tegn tre sirkler på et stort ark: en liten, en stor og en midt imellom. Spør: «Hvilken er størst?» Sammenlign to og to, og sett ring rundt den største. Gjør første rad sammen."
         },
         "sammenligne-storrelser-k079": {
@@ -94,10 +88,6 @@ module.exports = {
           "first": "Tell bildene i første rute sammen, og sett en liten strek på hvert bilde dere har telt. Spør: «Hvor mange er det?» Skriv tallet på et stort ark, og la alle skrive det selv i ruta.",
           "stuck": "Barnet kan krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på ei tallrekke."
         },
-        "telle-bilder-leker-k006": {
-          "first": "Tell bildene i første rute sammen, og sett en liten strek på hvert bilde dere har telt. Spør: «Hvor mange er det?» Skriv tallet på et stort ark, og la alle skrive det selv i ruta.",
-          "stuck": "Barnet kan krysse av hvert bilde det har telt. Husker det ikke hvordan tallet skrives, ser det på ei tallrekke."
-        }
       }
     },
     "K:count-out-n": {
@@ -200,9 +190,6 @@ module.exports = {
     "K:tally-marks": {
       "byPage": {
         "tellestreker-frukter-k014": {
-          "first": "Lag tellestreker på et stort ark sammen helt til sju: fire streker, den femte på skrå over dem, og så to til. Gjør første oppgave på arket sammen."
-        },
-        "tellestreker-kjoretoy-k014": {
           "first": "Lag tellestreker på et stort ark sammen helt til sju: fire streker, den femte på skrå over dem, og så to til. Gjør første oppgave på arket sammen."
         },
         "tellestreker-k015": {

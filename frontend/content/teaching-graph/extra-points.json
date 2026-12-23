@@ -30,8 +30,77 @@
   "1:cloze": [
    "K-389"
   ],
+  "K:nature-with-all-senses": [
+   "K-998"
+  ],
+  "K:sun-day-night-seasons": [
+   "K-097"
+  ],
+  "K:visit-the-doctor": [
+   "K-994"
+  ],
+  "K:from-egg-to-chick": [
+   "K-996"
+  ],
+  "K:crane-and-hinge": [
+   "K-026"
+  ],
+  "K:everyone-in-our-group": [
+   "K-157"
+  ],
+  "K:what-made-me-feel": [
+   "K-113"
+  ],
+  "K:face-voice-body": [
+   "K-874"
+  ],
+  "K:a-new-situation": [
+   "K-763"
+  ],
+  "K:everyone-does-it-differently": [
+   "K-103"
+  ],
+  "K:compliments": [
+   "K-081"
+  ],
+  "K:sinterklaas-feast": [
+   "K-989"
+  ],
+  "K:staying-friends": [
+   "K-074"
+  ],
+  "K:make-it-together": [
+   "K-082"
+  ],
+  "K:my-groups": [
+   "K-978"
+  ],
+  "K:rules-at-home-school-street": [
+   "K-746"
+  ],
+  "K:free-time": [
+   "K-982"
+  ],
+  "K:our-country-on-the-map": [
+   "K-156"
+  ],
   "K:build-by-steps": [
    "K-153"
+  ],
+  "K:feelings": [
+   "K-113"
+  ],
+  "K:family": [
+   "K-714"
+  ],
+  "K:days-of-week": [
+   "K-137"
+  ],
+  "2:read-and-answer": [
+   "K-631"
+  ],
+  "K:emergency-numbers": [
+   "K-970"
   ]
  },
  "points": [
@@ -12020,6 +12089,356 @@
    "strand": "Social Studies",
    "code": "READINESS:diwali-rama-sita",
    "skill": "Retell the story of Rama and Sita and know why Hindus light lamps at Diwali"
+  },
+  {
+   "tp": "3:meadow-birds",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:meadow-birds",
+   "skill": "Read about the black-tailed godwit, its year and its wet meadow, and explain how farmers can help it"
+  },
+  {
+   "tp": "3:wadden-sea-tides",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:wadden-sea-tides",
+   "skill": "Explain ebb and flood on the Wadden Sea, read a tide table and match animals to low and high water"
+  },
+  {
+   "tp": "3:drinking-water",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:drinking-water",
+   "skill": "Order how groundwater, river water and dune water become drinking water."
+  },
+  {
+   "tp": "3:hunebedden",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:hunebedden",
+   "skill": "Tell who built the hunebedden of Drenthe, how and why, and tell knowing from supposing."
+  },
+  {
+   "tp": "3:romans-along-the-rhine",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:romans-along-the-rhine",
+   "skill": "Tell how the Romans lived along the Rhine border and what they brought to the Netherlands."
+  },
+  {
+   "tp": "3:knights-and-castles",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:knights-and-castles",
+   "skill": "Label a medieval water castle and tell who lived and worked in it."
+  },
+  {
+   "tp": "3:dutch-provinces",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:dutch-provinces",
+   "skill": "Name the twelve provinces of the Netherlands and find them on a map."
+  },
+  {
+   "tp": "3:dutch-capitals-and-waters",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:dutch-capitals-and-waters",
+   "skill": "Know the capitals of the provinces, the large cities and the large waters of the Netherlands."
+  },
+  {
+   "tp": "3:neighbours-and-europe",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:neighbours-and-europe",
+   "skill": "Find the neighbours of the Netherlands and some countries and capitals of Europe."
+  },
+  {
+   "tp": "3:polder-and-mill",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:polder-and-mill",
+   "skill": "Order how a lake became land and tell who keeps a polder dry."
+  },
+  {
+   "tp": "3:flood-1953-delta-works",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:flood-1953-delta-works",
+   "skill": "Tell what happened in the flood of 1953 and how the Delta Works protect the south-west."
+  },
+  {
+   "tp": "3:cycling-priority-rules",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:cycling-priority-rules",
+   "skill": "Know the traffic signs and priority rules that a cyclist in the Netherlands needs."
+  },
+  {
+   "tp": "3:love-and-relationships",
+   "grade": "3",
+   "strand": "Health",
+   "code": "READINESS:love-and-relationships",
+   "skill": "Name kinds of friendship, love and living together and speak about them with respect."
+  },
+  {
+   "tp": "3:war-and-liberation",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:war-and-liberation",
+   "skill": "Tell in calm words what happened in the Netherlands from 1940 to 1945 and what freedom means."
+  },
+  {
+   "tp": "3:child-labour-law",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:child-labour-law",
+   "skill": "Tell that children worked in Dutch factories about 1870 and how laws and compulsory schooling changed that."
+  },
+  {
+   "tp": "3:rotterdam-port",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:rotterdam-port",
+   "skill": "Tell what comes in and goes out through the port of Rotterdam and who works there."
+  },
+  {
+   "tp": "3:kingdom-in-the-caribbean",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:kingdom-in-the-caribbean",
+   "skill": "Name the Caribbean islands of the Kingdom and tell truly how they are linked to the Netherlands."
+  },
+  {
+   "tp": "K:nature-with-all-senses",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:nature-with-all-senses",
+   "skill": "Notice nature outside with eyes, ears, hands and nose, and tell what was the finest find"
+  },
+  {
+   "tp": "K:from-the-farm-not-the-factory",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:from-the-farm-not-the-factory",
+   "skill": "Follow a food from the animal or plant to the plate and tell where it begins"
+  },
+  {
+   "tp": "K:sun-day-night-seasons",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:sun-day-night-seasons",
+   "skill": "Tell where the sun stands in the morning, at noon and in the evening, and that it is out of sight at night"
+  },
+  {
+   "tp": "K:what-my-body-does",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:what-my-body-does",
+   "skill": "Tell what the heart, lungs, stomach, muscles and joints do for the body"
+  },
+  {
+   "tp": "K:people-and-animal-bodies",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:people-and-animal-bodies",
+   "skill": "Compare parts of the own body with parts of animals that do the same job"
+  },
+  {
+   "tp": "K:visit-the-doctor",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:visit-the-doctor",
+   "skill": "Know who helps when something hurts and what happens at the family doctor and the dentist"
+  },
+  {
+   "tp": "K:from-egg-to-chick",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:from-egg-to-chick",
+   "skill": "Put the growth of a chick in the egg in order and tell which animals come out of an egg"
+  },
+  {
+   "tp": "K:baby-in-the-belly",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:baby-in-the-belly",
+   "skill": "Tell that people and many animals grow in the belly of the mother before they are born"
+  },
+  {
+   "tp": "K:crane-and-hinge",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:crane-and-hinge",
+   "skill": "Find out how a winding crane lifts and find hinges on things that open and close"
+  },
+  {
+   "tp": "K:what-travels",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:what-travels",
+   "skill": "Tell how people, parcels, water, electricity and messages reach a home"
+  },
+  {
+   "tp": "K:when-the-earth-moves",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:when-the-earth-moves",
+   "skill": "Recognise high water, a whirlwind and a trembling earth, and tell what helps"
+  },
+  {
+   "tp": "K:everyone-in-our-group",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:everyone-in-our-group",
+   "skill": "Ask other children their name and what they like, and find out what we share"
+  },
+  {
+   "tp": "K:what-made-me-feel",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:what-made-me-feel",
+   "skill": "Tell what happened and how it made one feel, and accept that somebody else may feel otherwise"
+  },
+  {
+   "tp": "K:face-voice-body",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:face-voice-body",
+   "skill": "Notice how a face, a voice and hands show what somebody means"
+  },
+  {
+   "tp": "K:stop-think-do",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:stop-think-do",
+   "skill": "Stop, think and then act, also when one has to wait"
+  },
+  {
+   "tp": "K:a-new-situation",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:a-new-situation",
+   "skill": "Know what helps when the day goes differently from what one expected"
+  },
+  {
+   "tp": "K:everyone-does-it-differently",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:everyone-does-it-differently",
+   "skill": "See that people do the same thing in different ways and that this is good"
+  },
+  {
+   "tp": "K:compliments",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:compliments",
+   "skill": "Tell somebody what he or she does well, and accept a compliment"
+  },
+  {
+   "tp": "K:sinterklaas-feast",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:sinterklaas-feast",
+   "skill": "Tell what happens around the feast of Sinterklaas and in which order"
+  },
+  {
+   "tp": "K:staying-friends",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:staying-friends",
+   "skill": "Tell what friends do for each other and with whom one has a bond"
+  },
+  {
+   "tp": "K:being-in-love",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:being-in-love",
+   "skill": "Know what being in love can feel like and that one asks before touching"
+  },
+  {
+   "tp": "K:make-it-together",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:make-it-together",
+   "skill": "Make something big with a group: plan, share the tasks and look back"
+  },
+  {
+   "tp": "K:my-groups",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:my-groups",
+   "skill": "Tell to which groups one belongs and who helps in them"
+  },
+  {
+   "tp": "K:by-accident-or-on-purpose",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:by-accident-or-on-purpose",
+   "skill": "See the difference between an accident and doing something on purpose, and make it good again"
+  },
+  {
+   "tp": "K:if-i-choose-this",
+   "grade": "K",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:if-i-choose-this",
+   "skill": "Think ahead: what happens if I do this, and what do I choose"
+  },
+  {
+   "tp": "K:rules-at-home-school-street",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:rules-at-home-school-street",
+   "skill": "Tell which rule belongs at home, at school or in the street, and which one holds everywhere"
+  },
+  {
+   "tp": "K:moving-house",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:moving-house",
+   "skill": "Put a house move in order, tell what comes along and how it can feel"
+  },
+  {
+   "tp": "K:free-time",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:free-time",
+   "skill": "Tell what people do in their free time and where in the neighbourhood"
+  },
+  {
+   "tp": "K:our-country-on-the-map",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:our-country-on-the-map",
+   "skill": "Recognise the own country on a map and know that there are many more countries"
+  },
+  {
+   "tp": "3:double-halve-two-digit",
+   "grade": "3",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "3.OA.B.5",
+   "skill": "Double and halve two-digit numbers in the head and use it to multiply by 4, 8 and 5 and to divide by 4"
+  },
+  {
+   "tp": "3:coordinate-points",
+   "grade": "3",
+   "strand": "Geometry",
+   "code": "5.G.A.1",
+   "skill": "Name and plot points in a coordinate system, first along and then up, explore patterns of points, and follow, correct and write the instructions and rules of a game on it"
+  },
+  {
+   "tp": "1:numbers-in-play-nature-music",
+   "grade": "1",
+   "strand": "Counting & Cardinality",
+   "code": "K.CC.B.5",
+   "skill": "Find and count numbers in play, nature, handicraft, music, rhythms and tales, and find the same number in different things"
+  },
+  {
+   "tp": "K:emergency-numbers",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:emergency-numbers",
+   "skill": "Know the Norwegian emergency numbers 110, 112 and 113 and what to say when calling for help"
   }
  ]
 }

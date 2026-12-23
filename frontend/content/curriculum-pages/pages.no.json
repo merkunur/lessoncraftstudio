@@ -25,7 +25,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 155,
+    "lessons": 157,
     "parts": 2,
     "partsTaught": 2
    },
@@ -769,6 +769,28 @@
            "title": "Litermål og skålvekt"
           }
          ]
+        },
+        {
+         "unit": "kirka-monstre-pesach-og-paske-krle-2-trinn",
+         "unitTitle": "Kirka, mønstre, pesach og påske",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mønstre i moskeen og stavkirken"
+          }
+         ]
+        },
+        {
+         "unit": "penger-forbruk-og-miljo-2-trinn",
+         "unitTitle": "Penger, forbruk og miljø",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ukepengene: Har jeg nok?"
+          }
+         ]
         }
        ]
       },
@@ -1001,7 +1023,7 @@
     "taught": 30,
     "near": 0,
     "open": 0,
-    "lessons": 232,
+    "lessons": 235,
     "parts": 2,
     "partsTaught": 2
    },
@@ -1861,6 +1883,17 @@
          ]
         },
         {
+         "unit": "klassen-var-1-trinn",
+         "unitTitle": "Klassen vår",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Klassemøte: forslag og avstemning"
+          }
+         ]
+        },
+        {
          "unit": "ledetrader-og-grunner-2-trinn",
          "unitTitle": "Ledetråder og grunner",
          "unitGrade": "2",
@@ -1868,6 +1901,28 @@
           {
            "n": 1,
            "title": "Finn ti feil og skriv hva som er annerledes"
+          }
+         ]
+        },
+        {
+         "unit": "den-gylne-regel-krle-2-trinn",
+         "unitTitle": "Den gylne regel",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mening med grunn: Vi hører på hverandre"
+          }
+         ]
+        },
+        {
+         "unit": "da-besteforeldrene-var-barn-2-trinn",
+         "unitTitle": "Da besteforeldrene var barn",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Slektsgåter: tante, onkel og søskenbarn"
           }
          ]
         }
@@ -2310,7 +2365,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 72,
+    "lessons": 74,
     "parts": 1,
     "partsTaught": 1
    },
@@ -2333,6 +2388,10 @@
          "unitTitle": "Lyttelek i samlingsstunden",
          "unitGrade": "K",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Hva er det som lager lyd?"
+          },
           {
            "n": 2,
            "title": "Hei, jeg heter …: hilse, spørre og fortelle"
@@ -2676,6 +2735,10 @@
           {
            "n": 1,
            "title": "Hva lærer vi av faktaboka?"
+          },
+          {
+           "n": 3,
+           "title": "Steg for steg: en bildeoppskrift"
           }
          ]
         },
@@ -2728,6 +2791,655 @@
    ]
   },
   {
+   "id": "lk20-naturfag",
+   "slug": "kompetansemal-naturfag-2-trinn",
+   "status": "pilot",
+   "mode": "parts",
+   "registry": "no",
+   "framework": "lk20-naturfag",
+   "frameworkShort": "LK20",
+   "frameworkTitle": "Læreplan i naturfag (NAT01-05)",
+   "publisher": "Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet)",
+   "year": "2026",
+   "officialDocument": "https://www.udir.no/lk20/nat01-05",
+   "grade": "1-2",
+   "gradeLabel": "1. og 2. trinn",
+   "subject": "science",
+   "title": "Kompetansemål i naturfag etter 2. trinn, med økter til 1. og 2. trinn",
+   "metaTitle": "Kompetansemål naturfag 1.–2. trinn (LK20), med økter",
+   "metaDescription": "Alle kompetansemålene i naturfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: natur, vær, kroppen, stoffer og teknologi.",
+   "counts": {
+    "objectives": 10,
+    "taught": 10,
+    "near": 0,
+    "open": 0,
+    "lessons": 48,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Naturfag",
+     "items": [
+      {
+       "code": "",
+       "title": "Kompetansemål etter 2. trinn",
+       "key": "part-nat-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 10
+       },
+       "units": [
+        {
+         "unit": "host-i-naturen-1-trinn",
+         "unitTitle": "Høst i naturen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jeg undrer meg, jeg prøver, jeg forteller"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sansene-1-trinn",
+         "unitTitle": "Kroppen og sansene",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Tannpuss og rene hender"
+          },
+          {
+           "n": 3,
+           "title": "De fem sansene"
+          },
+          {
+           "n": 4,
+           "title": "Sansestasjoner: lukte, smake, kjenne og lytte"
+          },
+          {
+           "n": 5,
+           "title": "Ute med sansene: Jeg hører, jeg ser, jeg kjenner"
+          },
+          {
+           "n": 6,
+           "title": "Min uke med gode vaner"
+          }
+         ]
+        },
+        {
+         "unit": "lys-og-lyd-1-trinn",
+         "unitTitle": "Lys og lyd",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Går lyset gjennom?"
+          }
+         ]
+        },
+        {
+         "unit": "vaer-vinter-og-himmel-1-trinn",
+         "unitTitle": "Vær, vinter og himmel",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Fuglene på fuglebrettet"
+          },
+          {
+           "n": 4,
+           "title": "Hvor smelter isbiten raskest?"
+          }
+         ]
+        },
+        {
+         "unit": "ting-stoffer-og-oppfinnelser-1-trinn",
+         "unitTitle": "Ting, stoffer og oppfinnelser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sorter etter egenskap: myk, hard, glatt, ru"
+          },
+          {
+           "n": 2,
+           "title": "Hva er det laget av? Vi kildesorterer"
+          },
+          {
+           "n": 3,
+           "title": "Flyter eller synker? Gjett og test"
+          },
+          {
+           "n": 4,
+           "title": "Tung eller lett: Synker alltid det tunge?"
+          },
+          {
+           "n": 5,
+           "title": "Vi bygger en flåte"
+          },
+          {
+           "n": 6,
+           "title": "Min oppfinnelse"
+          }
+         ]
+        },
+        {
+         "unit": "var-blomster-og-dyr-1-trinn",
+         "unitTitle": "Vår, blomster og dyr",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Hvor bor dyrene, og hva spiser de?"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-der-vi-bor-og-17-mai-1-trinn",
+         "unitTitle": "Stedet der vi bor og 17. mai",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Vi tar vare på stedet vårt"
+          }
+         ]
+        },
+        {
+         "unit": "skogen-2-trinn",
+         "unitTitle": "Skogen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Skogens etasjer"
+          },
+          {
+           "n": 3,
+           "title": "Feltarbeid: Artsjakt i skogen"
+          },
+          {
+           "n": 4,
+           "title": "Hvem bor her, og hva trenger dyret?"
+          },
+          {
+           "n": 5,
+           "title": "Hvordan er dyrene tilpasset?"
+          },
+          {
+           "n": 7,
+           "title": "Hvor mange arter finner vi ved skolen?"
+          }
+         ]
+        },
+        {
+         "unit": "fra-ravare-til-maltid-2-trinn",
+         "unitTitle": "Fra råvare til måltid",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Mindre søppel i matpausen"
+          },
+          {
+           "n": 7,
+           "title": "Kildesortering: Finn den som ikke passer"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sykdom-2-trinn",
+         "unitTitle": "Kroppen, helse og sykdom",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Forkjølet, omgangssyk eller vannkopper?"
+          },
+          {
+           "n": 2,
+           "title": "Smitte og vaksiner"
+          },
+          {
+           "n": 3,
+           "title": "Gode vaner: Hvorfor gjør vi det?"
+          }
+         ]
+        },
+        {
+         "unit": "himmelen-og-aaret-2-trinn",
+         "unitTitle": "Himmelen og året",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Primstaven: sommerside og vinterside"
+          },
+          {
+           "n": 5,
+           "title": "Vi leser av termometeret"
+          },
+          {
+           "n": 6,
+           "title": "Værtegn: Stemmer det?"
+          }
+         ]
+        },
+        {
+         "unit": "vann-is-og-luft-2-trinn",
+         "unitTitle": "Vann, is og luft",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Smelte og fryse tilbake"
+          },
+          {
+           "n": 3,
+           "title": "Hvor blir vannet av?"
+          },
+          {
+           "n": 4,
+           "title": "Hva løser seg i vann?"
+          },
+          {
+           "n": 5,
+           "title": "Vi renser vann"
+          },
+          {
+           "n": 7,
+           "title": "Luft er ikke ingenting"
+          }
+         ]
+        },
+        {
+         "unit": "teknologi-og-bygging-2-trinn",
+         "unitTitle": "Teknologi og bygging",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vi beskriver materialer"
+          },
+          {
+           "n": 2,
+           "title": "Hvilket stoff holder deg tørr?"
+          },
+          {
+           "n": 5,
+           "title": "Vi bygger en bil som ruller"
+          },
+          {
+           "n": 6,
+           "title": "Tårnet som blir stående"
+          },
+          {
+           "n": 7,
+           "title": "Ta fra hverandre og bygg nytt"
+          },
+          {
+           "n": 8,
+           "title": "Spare strøm og vann"
+          }
+         ]
+        },
+        {
+         "unit": "spirer-insekter-og-fjaera-2-trinn",
+         "unitTitle": "Spirer, insekter og fjæra",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Karseforsøket: Trenger planter lys og vann?"
+          },
+          {
+           "n": 6,
+           "title": "Småkryp i graset: håv og lupe"
+          },
+          {
+           "n": 9,
+           "title": "Leirbåten: Fasong hjelper"
+          },
+          {
+           "n": 10,
+           "title": "Livet i fjæra"
+          }
+         ]
+        },
+        {
+         "unit": "kart-over-norge-og-norden-2-trinn",
+         "unitTitle": "Kart over Norge og Norden",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Skolegården: Bruke den og ta vare på den"
+          }
+         ]
+        },
+        {
+         "unit": "penger-forbruk-og-miljo-2-trinn",
+         "unitTitle": "Penger, forbruk og miljø",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Byttedag og loppemarked i klassen"
+          },
+          {
+           "n": 5,
+           "title": "Bruke mindre, bruke om igjen, sortere"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lk20-samfunnsfag",
+   "slug": "kompetansemal-samfunnsfag-2-trinn",
+   "status": "pilot",
+   "mode": "parts",
+   "registry": "no",
+   "framework": "lk20-samfunnsfag",
+   "frameworkShort": "LK20",
+   "frameworkTitle": "Læreplan i samfunnsfag (SAF01-05)",
+   "publisher": "Utdanningsdirektoratet (fastsatt som forskrift av Kunnskapsdepartementet)",
+   "year": "2026",
+   "officialDocument": "https://www.udir.no/lk20/saf01-05",
+   "grade": "1-2",
+   "gradeLabel": "1. og 2. trinn",
+   "subject": "social",
+   "title": "Kompetansemål i samfunnsfag etter 2. trinn, med økter til 1. og 2. trinn",
+   "metaTitle": "Kompetansemål samfunnsfag 1.–2. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i samfunnsfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: regler, vennskap, kart, før i tida og miljø.",
+   "counts": {
+    "objectives": 13,
+    "taught": 12,
+    "near": 0,
+    "open": 0,
+    "lessons": 40,
+    "parts": 1,
+    "partsTaught": 1
+   },
+   "groups": [
+    {
+     "title": "Samfunnsfag",
+     "items": [
+      {
+       "code": "",
+       "title": "Kompetansemål etter 2. trinn",
+       "key": "part-saf-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 13,
+        "taught": 12
+       },
+       "units": [
+        {
+         "unit": "klassen-var-1-trinn",
+         "unitTitle": "Klassen vår",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Å få venner og bli venner igjen"
+          },
+          {
+           "n": 5,
+           "title": "Lek, erting eller mobbing?"
+          },
+          {
+           "n": 6,
+           "title": "Klassemøte: forslag og avstemning"
+          }
+         ]
+        },
+        {
+         "unit": "vi-undrer-oss-krle-1-trinn",
+         "unitTitle": "Vi undrer oss sammen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Samtalesirkelen: Hva er en venn?"
+          }
+         ]
+        },
+        {
+         "unit": "familien-min-for-og-na-1-trinn",
+         "unitTitle": "Familien min før og nå",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Familier gjør det på ulike måter"
+          },
+          {
+           "n": 5,
+           "title": "Spør en i familien: Hvilke språk snakker vi?"
+          },
+          {
+           "n": 6,
+           "title": "Vi intervjuer en voksen om barndommen"
+          },
+          {
+           "n": 7,
+           "title": "Skole og lek før og nå"
+          },
+          {
+           "n": 8,
+           "title": "Hva forteller et gammelt postkort?"
+          }
+         ]
+        },
+        {
+         "unit": "folelser-kropp-og-grenser-1-trinn",
+         "unitTitle": "Følelser, kropp og grenser",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvordan har jeg det i dag?"
+          },
+          {
+           "n": 2,
+           "title": "Store følelser i magen"
+          },
+          {
+           "n": 3,
+           "title": "Kroppen min er min: ord for hele kroppen"
+          },
+          {
+           "n": 4,
+           "title": "Si nei, gå, si fra"
+          },
+          {
+           "n": 6,
+           "title": "Noe på nettet kjennes feil"
+          }
+         ]
+        },
+        {
+         "unit": "stedet-der-vi-bor-og-17-mai-1-trinn",
+         "unitTitle": "Stedet der vi bor og 17. mai",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kart og tegnforklaring"
+          },
+          {
+           "n": 2,
+           "title": "Skattejakt: Følg veien på kartet"
+          },
+          {
+           "n": 3,
+           "title": "Oppdagelsestur i nærmiljøet"
+          },
+          {
+           "n": 8,
+           "title": "Vi tar vare på stedet vårt"
+          }
+         ]
+        },
+        {
+         "unit": "kroppen-og-sykdom-2-trinn",
+         "unitTitle": "Kroppen, helse og sykdom",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Hvordan har den andre det?"
+          }
+         ]
+        },
+        {
+         "unit": "vi-bestemmer-sammen-2-trinn",
+         "unitTitle": "Vi bestemmer sammen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Min mening, din mening: klasseavtalen"
+          },
+          {
+           "n": 2,
+           "title": "Flertallet bestemmer. Og de andre?"
+          },
+          {
+           "n": 4,
+           "title": "Når en rettighet blir brutt: Hvem sier jeg fra til?"
+          }
+         ]
+        },
+        {
+         "unit": "venner-og-nettvett-2-trinn",
+         "unitTitle": "Venner og nettvett",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "En god venn, og bli venner igjen"
+          },
+          {
+           "n": 2,
+           "title": "Jeg-budskap: Si hva du trenger"
+          },
+          {
+           "n": 4,
+           "title": "Sladre eller si fra?"
+          },
+          {
+           "n": 6,
+           "title": "Nettvett: Hva svarer jeg?"
+          }
+         ]
+        },
+        {
+         "unit": "mange-folk-og-hele-verden-2-trinn",
+         "unitTitle": "Mange folk og hele verden",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Verdensdelene"
+          },
+          {
+           "n": 3,
+           "title": "Bananen og T-skjorta på reise"
+          }
+         ]
+        },
+        {
+         "unit": "kirka-monstre-pesach-og-paske-krle-2-trinn",
+         "unitTitle": "Kirka, mønstre, pesach og påske",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirka på stedet vårt"
+          }
+         ]
+        },
+        {
+         "unit": "da-besteforeldrene-var-barn-2-trinn",
+         "unitTitle": "Da besteforeldrene var barn",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Spørsmål til et gammelt bilde"
+          },
+          {
+           "n": 5,
+           "title": "Hjemme på 1960-tallet"
+          },
+          {
+           "n": 6,
+           "title": "Teknologi før og nå"
+          },
+          {
+           "n": 9,
+           "title": "Stedet forandrer seg"
+          }
+         ]
+        },
+        {
+         "unit": "kart-over-norge-og-norden-2-trinn",
+         "unitTitle": "Kart over Norge og Norden",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelretningene"
+          },
+          {
+           "n": 2,
+           "title": "En rute på kartet"
+          },
+          {
+           "n": 4,
+           "title": "Norge og Norden på kartet"
+          },
+          {
+           "n": 5,
+           "title": "Naturlandskap og kulturlandskap"
+          },
+          {
+           "n": 6,
+           "title": "Skolegården: Bruke den og ta vare på den"
+          }
+         ]
+        },
+        {
+         "unit": "penger-forbruk-og-miljo-2-trinn",
+         "unitTitle": "Penger, forbruk og miljø",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Spor av mennesker i nærmiljøet"
+          },
+          {
+           "n": 7,
+           "title": "Ren luft: Hva gjør lufta skitten?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "rammeplan-antall-rom-form",
    "slug": "rammeplan-antall-rom-og-form",
    "status": "live",
@@ -2750,7 +3462,7 @@
     "taught": 7,
     "near": 0,
     "open": 0,
-    "lessons": 80,
+    "lessons": 93,
     "parts": 1,
     "partsTaught": 1
    },
@@ -2769,10 +3481,64 @@
        },
        "units": [
         {
+         "unit": "finmotorikk-streker-buer-og-lokker",
+         "unitTitle": "Blyanten på tur: streker, buer og løkker",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hvor begynner jeg? Fra prikken og langs pila"
+          },
+          {
+           "n": 2,
+           "title": "Rette streker: ned, bort og på skrå"
+          },
+          {
+           "n": 3,
+           "title": "Sikksakk over fjellet"
+          },
+          {
+           "n": 4,
+           "title": "Bølger på vannet"
+          },
+          {
+           "n": 5,
+           "title": "Rundt og rundt: sirkler og andre former"
+          },
+          {
+           "n": 6,
+           "title": "Løkker og spiraler"
+          },
+          {
+           "n": 7,
+           "title": "Gjør bildene ferdige"
+          }
+         ]
+        },
+        {
+         "unit": "eventyr-i-barnehagen-bukkene-bruse",
+         "unitTitle": "Eventyr for førskolegruppa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Eventyr med tre: den minste, den mellomste og den største"
+          },
+          {
+           "n": 7,
+           "title": "Først, så og til slutt"
+          }
+         ]
+        },
+        {
          "unit": "ord-og-begreper-skolestartere",
          "unitTitle": "Ord og begreper",
          "unitGrade": "K",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Hva hører sammen? Vi sorterer"
+          },
           {
            "n": 4,
            "title": "Foran, bak, mellom og ved siden av"
@@ -3197,10 +3963,29 @@
          ]
         },
         {
+         "unit": "divisjon-dele-likt-og-lage-grupper-3-trinn",
+         "unitTitle": "Divisjon: dele likt og lage grupper",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Del likt og lag grupper"
+          }
+         ]
+        },
+        {
          "unit": "se-noye-og-tenk-skolestart",
          "unitTitle": "Se nøye og tenk",
          "unitGrade": "K",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Likt og ulikt: finn den som er annerledes"
+          },
+          {
+           "n": 3,
+           "title": "Skygger og deler av bilder"
+          },
           {
            "n": 4,
            "title": "Labyrint: finn veien fram"

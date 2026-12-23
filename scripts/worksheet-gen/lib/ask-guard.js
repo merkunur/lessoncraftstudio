@@ -197,10 +197,10 @@ function guard(spec, ids, opts) {
       const off = (x) => { B2.askOff(loc, false); return x; };
       return r2 && typeof r2.then === 'function' ? r2.then(off, (e) => { B2.askOff(loc, false); throw e; }) : off(r2);
     };
-    // (2026-12-22, the Swedish defect batch) the redraw drops EVERY picture that has a look-alike in its theme; a Swedish page that
+    // (2026-12-22, the Swedish defect batch; Dutch too since 2026-12-23) the redraw drops EVERY picture that has a look-alike in its theme; a Swedish page that
     // then runs short of words is drawn once more with them, and done() still refuses it when two look-alikes meet on the page
     const tryWith = (cx, withExtra, asPrint) => {
-      try { return tryWith0(cx, withExtra, asPrint, clashOn); } catch (e) { if (loc !== 'sv' || !clashOn) throw e; return tryWith0(cx, withExtra, asPrint, false); }
+      try { return tryWith0(cx, withExtra, asPrint, clashOn); } catch (e) { if ((loc !== 'sv' && loc !== 'nl') || !clashOn) throw e; return tryWith0(cx, withExtra, asPrint, false); }
     };
     const tryOnce = (withExtra, asPrint) => tryWith(ctx, withExtra, asPrint);
     const done = (x) => {

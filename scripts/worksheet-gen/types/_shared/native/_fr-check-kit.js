@@ -44,9 +44,12 @@ function test(id, it) {
   if (it.pics) { if (new Set(it.pics.map((p) => cut(p)[0])).size !== it.pics.length || it.pics.length < 2 || it.pics.some((p) => !cut(p)[1])) throw new Error(at + 'two or more different pictures, each with its word'); }
   else if (!it.right || !it.wrong || !it.wrong.length || new Set([it.right, ...it.wrong]).size !== it.wrong.length + 1 || /^\d+$/.test(it.right)) throw new Error(at + 'a right and wrong options, all different');
 }
+/** a picture drawn in code: drawn('name', html) gives a name that may stand in `pics` (fr-last, 2026-12-23) */
+const DRAWN = new Map();
+const drawn = (name, html) => { DRAWN.set(name, () => html); return name; };
 function card(rng, it, say) {
   const opts = it.pics
-    ? rng.shuffle(it.pics.map((p, i) => ({ html: KIT.picImg(cut(p)[0], 48), choice: cut(p)[1], ok: i === 0 })))
+    ? rng.shuffle(it.pics.map((p, i) => ({ html: DRAWN.has(cut(p)[0]) ? DRAWN.get(cut(p)[0])() : KIT.picImg(cut(p)[0], 48), choice: cut(p)[1], ok: i === 0 })))
     : it.order ? it.order.map((t) => ({ text: t, ok: t === it.right })) : KIT.mix(rng, { text: it.right }, it.wrong.map((text) => ({ text })));
   const col = !it.pics && opts.some((o) => o.text.length > 18);
   return KIT.card(`<div style="display:flex;flex-direction:column;gap:8px">${it.s ? `<div class="fc-s">${KIT.esc(nb(it.s))}</div>` : ''}<div class="${say === 'f' ? 'ns-q' : 'fc-q'}"${say === 'f' ? ' style="align-items:center;gap:8px"' : ''}>${say === 'f' ? `<span class="ns-mark">${EAR}</span>` : say ? EAR : ''}<span>${KIT.esc(nb(it.q))}</span></div>${it.fig ? it.fig.html() : ''}<div class="dec-opts${it.pics ? ' fc-pics' : ''}${col ? ' col' : ''}">${opts.map(KIT.opt).join('')}</div></div>`, `data-fc-item="${hash(keyOf(it))}"`);
@@ -89,4 +92,4 @@ function hours(ids, edit = heures) {
     } };
   } }]));
 }
-module.exports = { batch, hours, milliers, tuile, serre, grid, mirror, svg };
+module.exports = { batch, hours, milliers, tuile, serre, grid, mirror, svg, drawn };

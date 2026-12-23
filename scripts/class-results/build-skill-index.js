@@ -52,6 +52,9 @@ function strandLabelFn() {
   return fn;
 }
 
+// French: no-break spaces and the typographic apostrophe in every text a teacher reads (2026-12-23)
+const frTexts = (v, key) => (typeof v === 'string' ? (['name', 'title', 'titles', 'unit'].includes(key) ? require('../daily/fr-spaces.js').frSpaces('fr', v) : v) : Array.isArray(v) ? v.map((x) => frTexts(x, key)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, frTexts(x, k)])) : v);
+
 function build() {
   const strandLabel = strandLabelFn();
   const points = read(CONTENT, 'teaching-graph', 'points.json').points;
@@ -96,6 +99,7 @@ function build() {
       registry: reg, locale: loc, name: d.name, groups, points: outPoints, types: outTypes, activities: outActs,
     };
   }
+  if (files.fr) files.fr = frTexts(files.fr);
   return files;
 }
 
@@ -114,4 +118,4 @@ if (require.main === module) {
   }
   if (CHECK) { console.log(bad ? bad + ' skill index file(s) are not the build of the current sources: run build-skill-index.js' : 'skill index: 15 files are the build of the current sources'); process.exit(bad ? 1 : 0); }
 }
-module.exports = { build };
+module.exports = { build, text };

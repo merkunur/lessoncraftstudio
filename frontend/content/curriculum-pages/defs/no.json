@@ -115,6 +115,38 @@
    }
   },
   {
+   "id": "lk20-naturfag",
+   "status": "pilot",
+   "registry": "no",
+   "framework": "lk20-naturfag",
+   "partsTitle": "Naturfag",
+   "subject": "science",
+   "grades": [
+    "1-2"
+   ],
+   "gradeLabel": "1. og 2. trinn",
+   "slug": "kompetansemal-naturfag-2-trinn",
+   "title": "Kompetansemål i naturfag etter 2. trinn, med økter til 1. og 2. trinn",
+   "metaTitle": "Kompetansemål naturfag 1.–2. trinn (LK20), med økter",
+   "metaDescription": "Alle kompetansemålene i naturfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: natur, vær, kroppen, stoffer og teknologi."
+  },
+  {
+   "id": "lk20-samfunnsfag",
+   "status": "pilot",
+   "registry": "no",
+   "framework": "lk20-samfunnsfag",
+   "partsTitle": "Samfunnsfag",
+   "subject": "social",
+   "grades": [
+    "1-2"
+   ],
+   "gradeLabel": "1. og 2. trinn",
+   "slug": "kompetansemal-samfunnsfag-2-trinn",
+   "title": "Kompetansemål i samfunnsfag etter 2. trinn, med økter til 1. og 2. trinn",
+   "metaTitle": "Kompetansemål samfunnsfag 1.–2. trinn (LK20), med økter",
+   "metaDescription": "Kompetansemålene i samfunnsfag etter 2. trinn i LK20, med øktene og arbeidsarkene våre til 1. og 2. trinn: regler, vennskap, kart, før i tida og miljø."
+  },
+  {
    "id": "rammeplan-antall-rom-form",
    "status": "live",
    "registry": "no",

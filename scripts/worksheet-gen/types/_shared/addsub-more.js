@@ -26,7 +26,7 @@
 const { answerBox } = require('../../templates/components.js');
 const { cardGrid } = require('../../templates/layouts/card-grid.js');
 const { labelSafeNouns } = require('../../image-cache/resolve.js');
-const { group, crossoutGroup } = require('./picture-equation.js');
+const { group, crossoutGroup, crossInkFor } = require('./picture-equation.js');
 const slot = require('../../lib/slot.js');
 
 const INK = '#3A3530', TEAL = '#146B5E', CORAL = '#F2784B', GRID = '#C8BFAE', CREAM = '#FBF3E4', GREY = '#8A8276';
@@ -205,7 +205,7 @@ function makeAddSubMoreType(cfg) {
           // fitted to 190 (2026-11-06 — fitted to 210, five pictures ran over the padding onto the box's border)
           const stage = p.op === '+'
             ? `<div style="display:flex;gap:14px;width:440px">${group(theme, noun, p.a, rng, { w: 190, h: 80, maxPx: 44 })}${group(theme, noun, p.b, rng, { w: 190, h: 80, maxPx: 44 })}</div>`
-            : `<div style="display:flex;width:440px">${crossoutGroup(theme, noun, p.a, p.b, rng, { w: 420, h: 80, maxPx: 44 })}</div>`;
+            : `<div style="display:flex;width:440px">${crossoutGroup(theme, noun, p.a, p.b, rng, { w: 420, h: 80, maxPx: 44, crossInk: crossInkFor(theme, args.locale) })}</div>`;
           const sign = d.signBox ? answerBox({ w: 50, h: 46, answer: p.op === '+' ? '+' : MINUS }) : SIGN(p.op, 34);
           const eq = `<div style="display:flex;align-items:center;gap:10px">${answerBox({ w: 64, h: 46, answer: p.a })}${sign}${answerBox({ w: 64, h: 46, answer: p.b })}${SIGN('=', 32)}${answerBox({ w: 64, h: 46, answer: p.r })}</div>`;
           return `<div class="ws-card-stage"${slot.attr(ctx, 'pic', i)} data-lcs-sentence="${p.a}${p.op}${p.b}" style="flex-direction:column;align-items:center;justify-content:center;gap:4px">${stage}${eq}</div>`;

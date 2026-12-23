@@ -99,6 +99,8 @@ const FACES = [
 ];
 // the EN grapheme whitelist (data/b3/sound-boxes.js header); other locales get theirs with their block
 const WHITELIST = {
+  // Dutch (2026-12-23): ONE list, the same as the tool Klankvakjes (mini tools/sound-boxes.js, LANG_GRAPHEMES.nl): sch is s + ch, nk is n + k
+  nl: new Set('aa ee oo uu oe ie ij ei ui eu ou au ch ng sj aai eeuw ll pp kk rr mm ss bb dd gg tt nn zz ff'.split(' ')),
   en: new Set('sh ch th ck ng qu wh ph tch dge ee oo ea ai ay oa ou ow oi oy ie ei ey igh aw au ar or er ir ur ll ss ff zz tt pp bb dd gg mm nn rr cc se ce'.split(' ')),
 };
 const BW_MARKERS = /\b(bw|sw|bn|nb|zw|sh|pb|mv|sv)$/i;
@@ -159,6 +161,7 @@ function checkBank(cfg, loc, ap) {
     if (remerge.has(key)) { if (!straddles) fails.push(`A: "${key}" listed in remergeAcrossSyllable but its rows match the split (dead flag)`); }
     else if (straddles) fails.push(`A: "${key}" merges across an approved seam (${a.split.join('-')}) without remergeAcrossSyllable`);
     for (const g of flat) if ([...g].length >= 2 && wl.size && !wl.has(g)) fails.push(`A: "${key}" multigraph "${g}" is not whitelisted`);
+    if (loc === 'nl' && flat.some((g, i) => g === 'n' && flat[i + 1] === 'g')) fails.push(`A: "${key}" ng is one sound in Dutch (engel, ring)`);
     if (exclude.has(key)) fails.push(`A: "${key}" is both excluded and banked`);
   }
   // an exclude is a reviewer's veto: it may name a word the safety pipeline quarantines today (it then stays out when the
@@ -182,6 +185,14 @@ function checkBank(cfg, loc, ap) {
   return fails;
 }
 
+/** letter pairs the Dutch sheets and the tool Klankvakjes do not share (double consonants, sj, aai and eeuw are extra on the sheets) */
+const SHEET_ONLY = new Set('sj aai eeuw ll pp kk rr mm ss bb dd gg tt nn zz ff'.split(' '));
+function toolPairs(extra) {
+  const src = fs.readFileSync(path.join(__dirname, '../../../mini tools/sound-boxes.js'), 'utf8');
+  const m = /\n    nl: \[([^\]]+)\]/.exec(src.slice(src.indexOf('GRAPHEME_INVENTORY')));
+  const tool = new Set(m[1].match(/[a-z]+/g).concat(extra || [])), sheet = new Set([...WHITELIST.nl].filter((g) => !SHEET_ONLY.has(g)));
+  return [...tool].filter((g) => !sheet.has(g)).concat([...sheet].filter((g) => !tool.has(g)));
+}
 /* ---------------- B. pools (own re-derivation) ---------------- */
 function derive(cfg, key) {
   if ((cfg.exclude || []).includes(key)) return null;
@@ -398,10 +409,12 @@ async function main() {
       for (const job of renders) {
         const p = pools[job.theme][job.difficulty];
         const d = type.difficulty[job.difficulty];
-        const pf = loc === 'sv' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor;   // (sv: its own cards only, 2026-12-22)
+        const pf = loc === 'sv' || loc === 'fr' || loc === 'nl' ? Math.min(d.poolFloor || 0, d.cards) : d.poolFloor;   // (sv: its own cards only, 2026-12-22)
         const expectRefusal = p.length < d.cards || (pf && p.length < pf) || (d.minWideCards && p.filter((e) => e.wide).length < d.minWideCards);
         let r;
         try { r = await renderCheck(page, type, null, job); } catch (e) { r = { thrown: e.message }; }
+        // (nl-defects, 2026-12-23) a small Dutch theme borrows from its kindred themes (checked in D, N1)
+        if (expectRefusal && loc === 'nl' && !r.thrown) { note(r.fails.length === 0, `${job.baseName}: ${r.fails.join(' | ')}`); console.log(`[C] ${job.baseName}: filled up from another theme`); continue; }
         if (expectRefusal) { note(!!r.thrown, `${job.baseName}: rendered although the pool is ${p.length} (should refuse)`); console.log(`[C] ${job.baseName}: REFUSED (${p.length} eligible)`); continue; }
         // (the redraw pool measured exactly: the gate's own pool with the shared pools switched to the redraw — lib/b2-common.js askOff)
         // (2026-12-06, REVIEW-10E/10F: a word whose boxes would teach a sound the child does not hear — en x/qu, nl devoiced b/d,
@@ -450,7 +463,7 @@ async function main() {
         }
         // a below-floor theme must REFUSE, never fill
         const dead = themes.find((t) => !cells[t].ok);
-        if (dead) {
+        if (dead && loc !== 'nl') {   // (nl borrows, N1)
           let thrown = null;
           try { await renderCheck(page, f.type, null, { theme: dead, difficulty: 2, locale: loc, baseName: `${f.id}-${dead}-d2-${loc}-refusal` }, { face: f.face, ap }); } catch (e) { thrown = e.message; }
           note(!!thrown && /refused|eligible|distractors/.test(thrown), `${f.id}/${dead}: rendered although the face pool is ${cells[dead].pool.length} (should refuse)`);
@@ -535,6 +548,20 @@ async function main() {
     htmlPoison('F19 Blend the answer always in column 1', (html) => html.replace(/(data-lcs-target="([^"]+)"[\s\S]*?data-lcs-choices="3">)([\s\S]*?)(<\/div><\/div>)/g, (m, open, t, imgs, close) => { const list = imgs.match(/<img [^>]*>/g); const hit = list.find((x) => x.includes(`data-lcs-choice="${t}"`)); const rest = list.filter((x) => x !== hit); return open + [hit, ...rest].join('') + close; }), /always picture 1|positional/, 'G1-314');
     htmlPoison('F20 Blend ragged picture columns', need(/data-lcs-boxslot="(\d+)"/, once(/width:(\d+)px;flex:none/, (m, w) => `width:${+w - 40}px;flex:none`)), /ragged/, 'G1-314');
     htmlPoison('F21 a face whose stamp says base (knob undeclared)', (html) => html.replace(/data-lcs-face="count"/g, 'data-lcs-face="base"'), /face stamp|root stamps|the spec is the/, 'K-329');
+    // (nl-defects, 2026-12-23) Dutch: N1 a page borrows only from kindred themes · N2 a word the child hears otherwise (hond, krab) or knows by
+    // two names (zeemeeuw / meeuw) stays off the counting pages · N3 sch and nk are two sounds, ng is one, as in the tool Klankvakjes ·
+    // N4 the two lists of letter pairs are one
+    {
+      const K = require('../types/k/K-318-sound-boxes.js'), nl = loadBank().nl, apNl = approvedMap('nl');
+      const w = (word, chunks, key) => ({ word, vocabKey: key || 'x-' + word, noun: 'x', chunks, rows: [chunks], wideCount: 0 });
+      const kat = w('kat', ['k', 'a', 't']), hond = w('hond', ['h', 'o', 'n', 'd']), krab = w('krab', ['k', 'r', 'a', 'b']);
+      const fit = { theme: 'farm animals', cfg: nl, d: type.difficulty[1], inner: 302 };
+      poisons.push({ name: 'N1 a Dutch page borrows from a strange theme', run: async () => { const o = K.swapMistaught([hond, kat, krab], [kat], 'nl', 'base', fit).filter((e) => e.fromTheme); let alone = ''; try { K.swapMistaught([hond], [], 'nl', 'base', { ...fit, theme: 'no kin at all' }); } catch (e) { alone = e.message; } return o.length === 2 && o.every((e) => ['pets', 'easter'].includes(e.fromTheme) && !K.mistaught(e, 'nl', 'base')) && /refused/.test(alone) ? null : 'silent'; } });
+      poisons.push({ name: 'N2 hond or zeemeeuw on a Dutch counting page', run: async () => (K.mistaught(hond, 'nl', 'count') === 'hard' && K.mistaught(w('zeemeeuw', ['z', 'ee', 'm', 'eeuw'], 'seagull'), 'nl', 'count') === 'hard' && !K.mistaught(w('zeemeeuw', ['z', 'ee', 'm', 'eeuw'], 'seagull'), 'nl', 'base') && !K.mistaught(kat, 'nl', 'count') ? null : 'silent') });
+      for (const [name, key, rows, want] of [['N3a sch in one Dutch box', 'ship', [['sch', 'i', 'p']], /"sch" is not whitelisted/], ['N3b nk in one Dutch box', 'bench', [['b', 'a', 'nk']], /"nk" is not whitelisted/], ['N3c ng in two Dutch boxes', 'ring', [['r', 'i', 'n', 'g']], /ng is one sound/]])
+        poisons.push({ name, run: async () => { if (checkBank(nl, 'nl', apNl).some((x) => want.test(x))) return 'the live bank carries it'; const c = clone(nl); c.bank[key] = rows; return checkBank(c, 'nl', apNl).some((x) => want.test(x)) ? null : 'silent'; } });
+      poisons.push({ name: 'N4 the tool Klankvakjes joins other letters than the sheets', run: async () => (toolPairs(null).length === 0 && toolPairs(['nk']).length && toolPairs(['sch']).length ? null : 'silent (' + toolPairs(null) + ')') });
+    }
     let killed = 0;
     for (const p of poisons) {
       let res; try { res = await p.run(); } catch (e) { res = 'threw ' + e.message; }

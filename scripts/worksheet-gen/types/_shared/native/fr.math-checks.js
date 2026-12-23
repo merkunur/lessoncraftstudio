@@ -2,7 +2,7 @@
  *  raisonnements » (CE1) et « Atelier de logique » (CE2). GS et CP : l'adulte lit tout à voix haute. Moteur : _fr-check-kit.js.
  *  Chaque énigme a été résolue à la main : les indices ne laissent qu'une réponse. */
 'use strict';
-const { batch, hours, milliers, tuile, serre, grid, mirror, svg } = require('./_fr-check-kit.js');
+const { batch, hours, milliers, tuile, serre, grid, mirror, svg, drawn } = require('./_fr-check-kit.js');
 
 /* ------------------------------------------------ images (chemin=mot dit par l'adulte) */
 const W = { 'farm animals/goat': 'la chèvre', 'farm animals/cow': 'la vache', 'fruits/strawberry': 'la fraise', 'fruits/cherry': 'la cerise', 'vehicles/van': 'la camionnette', 'vehicles/truck': 'le camion',
@@ -10,7 +10,10 @@ const W = { 'farm animals/goat': 'la chèvre', 'farm animals/cow': 'la vache', '
   'animals/dog': 'le chien', 'toys/ball': 'le ballon', 'flowers/tulip': 'la tulipe', 'fruits/pear': 'la poire', 'fruits/banana': 'la banane', 'vehicles/bus': 'le bus', 'toys/kite': 'le cerf-volant', 'animals/duck': 'le canard',
   'vehicles/train': 'le train', 'ocean life/fish': 'le poisson', 'toys/robot': 'le robot', 'animals/pig': 'le cochon', 'vehicles/boat': 'le bateau', 'flowers/sunflower': 'le tournesol', 'flowers/rose': 'la rose', 'toys/doll': 'la poupée',
   'animals/sheep': 'le mouton', 'fruits/orange': 'l\'orange', 'toys/teddy_bear': 'l\'ours en peluche', 'vehicles/bicycle': 'le vélo', 'fruits/lemon': 'le citron', 'animals/horse': 'le cheval', 'fruits/pineapple': 'l\'ananas',
-  'animals/elephant': 'l\'éléphant', 'toys/blocks': 'les cubes', 'vehicles/airplane': 'l\'avion', 'vehicles/helicopter': 'l\'hélicoptère' };
+  'animals/elephant': 'l\'éléphant', 'toys/blocks': 'les cubes', 'vehicles/airplane': 'l\'avion', 'vehicles/helicopter': 'l\'hélicoptère',
+  'music/drum': 'le tambour', 'music/guitar': 'la guitare', 'music/trumpet': 'la trompette', 'music/piano': 'le piano', 'winter/snowman': 'le bonhomme de neige', 'winter/mittens': 'les moufles', 'winter/sled': 'la luge', 'winter/coat': 'le manteau',
+  'classroom/book': 'le livre', 'classroom/scissors': 'les ciseaux', 'classroom/pencil': 'le crayon à papier', 'classroom/crayon': 'le crayon de cire', 'beach/bucket': 'le seau', 'beach/seashell': 'le coquillage', 'beach/sandcastle': 'le château de sable', 'beach/sunglasses': 'les lunettes de soleil',
+  'pets/hamster': 'le hamster', 'pets/parrot': 'le perroquet', 'pets/turtle': 'la tortue', 'pets/goldfish': 'le poisson rouge', 'vegetables/tomato': 'la tomate', 'vegetables/potato': 'la pomme de terre', 'vegetables/pumpkin': 'la citrouille', 'vegetables/broccoli': 'le brocoli' };
 const pic = (p) => { if (!W[p]) throw new Error('fr.math-checks: pas de mot pour ' + p); return p + '=' + W[p]; };
 const pics = (...l) => l.map(pic);
 const EK = require('../en-check-items-k.js'), E1 = require('../en-check-items-g1.js'), E2 = require('../en-check-items-g2.js');
@@ -20,6 +23,25 @@ const knownRow = (g) => g.every((r) => r === '-' || r.every((c) => c === null ||
 const diff = EK['K-039'].filter((it) => knownRow(it.grid)).map((it) => ({ q: 'Regarde la rangée. Quelle image est différente des autres ?', fig: grid(it.grid), pics: pics(...it.pics) }))
   .concat([['animals/cat', 'animals/dog', 2], ['fruits/banana', 'fruits/lemon', 0], ['vehicles/bus', 'vehicles/train', 3], ['toys/ball', 'toys/robot', 1]].map(([a, b, at]) => ({ q: 'Regarde la rangée. Quelle image est différente des autres ?', fig: grid([[0, 1, 2, 3].map((i) => (i === at ? b : a))]), pics: pics(b, a) })));
 const fresh = EK['K-397'].filter((it) => knownRow(it.grid)).map((it) => ({ q: 'Regarde la rangée du haut et celle du bas. Quelle image est nouvelle en bas ?', fig: grid(it.grid), pics: pics(...it.pics) }));
+
+// (fr-last, 2026-12-23) le tableau d'images : trois rangées, dans chacune toujours la même image, une case vide [rangée, colonne], une image étrangère au tableau
+const tab = [
+  [['music/drum', 'music/guitar', 'music/trumpet'], 2, 1, 'music/piano'], [['winter/snowman', 'winter/mittens', 'winter/sled'], 0, 0, 'winter/coat'],
+  [['classroom/book', 'classroom/scissors', 'classroom/pencil'], 1, 2, 'classroom/crayon'], [['beach/bucket', 'beach/seashell', 'beach/sandcastle'], 1, 1, 'beach/sunglasses'],
+  [['pets/hamster', 'pets/parrot', 'pets/turtle'], 2, 0, 'pets/goldfish'], [['vegetables/tomato', 'vegetables/potato', 'vegetables/pumpkin'], 0, 2, 'vegetables/broccoli'],
+].map(([rows, r, c, out], i) => ({ q: 'Dans chaque rangée, c\'est toujours la même image. Quelle image va dans la case vide ?', fig: grid(rows.map((p, y) => [0, 1, 2].map((x) => (y === r && x === c ? '?' : p))), 32), pics: pics(rows[r], rows[(r + 1 + (i % 2)) % 3], out) }));
+// le quadrillage : un modèle de neuf cases et trois quadrillages, un seul colorié aux mêmes places ('#' = case coloriée)
+// (une image à part entière, pour que l'évaluation reconnaisse chaque quadrillage)
+const nine = (k, px) => `<img alt="" style="width:${px}px;height:${px}px;display:block" src="data:image/svg+xml;base64,${Buffer.from(nineSvg(k, px)).toString('base64')}">`;
+const nineSvg = (k, px) => `<svg xmlns="http://www.w3.org/2000/svg" width="${px}" height="${px}" viewBox="0 0 66 66" aria-hidden="true">${[...k].map((ch, i) => `<rect x="${3 + (i % 3) * 20}" y="${3 + Math.floor(i / 3) * 20}" width="20" height="20" fill="${ch === '#' ? '#146B5E' : '#FFFFFF'}" stroke="#8C8272" stroke-width="1.5"/>`).join('')}</svg>`;
+const places = (k) => ['haut', 'milieu', 'bas'].map((n, y) => [n, [0, 1, 2].filter((x) => k[y * 3 + x] === '#').map((x) => ['à gauche', 'au centre', 'à droite'][x])]).filter((x) => x[1].length).map(([n, l]) => n + ' : ' + l.join(', ')).join(' ; ');
+const nineP = (k) => drawn('neuf-' + [...k].map((c) => (c === '#' ? 1 : 0)).join(''), nine(k, 58)) + '=' + places(k);
+const copie = [
+  ['##.' + '#..' + '...', '.##' + '..#' + '...', '##.' + '.#.' + '...'], ['.#.' + '###' + '...', '.#.' + '##.' + '...', '...' + '###' + '.#.'],
+  ['#..' + '##.' + '###', '..#' + '.##' + '###', '#..' + '##.' + '##.'], ['###' + '..#' + '..#', '###' + '#..' + '#..', '###' + '..#' + '...'],
+  ['#.#' + '...' + '#.#', '#.#' + '.#.' + '#.#', '#.#' + '...' + '#..'], ['...' + '##.' + '##.', '...' + '.##' + '.##', '##.' + '##.' + '...'],
+  ['#..' + '.#.' + '..#', '..#' + '.#.' + '#..', '#..' + '.#.' + '.#.'], ['.#.' + '.#.' + '###', '.#.' + '.#.' + '##.', '###' + '.#.' + '.#.'],
+].map(([k, ...no]) => ({ q: 'Regarde le modèle. Quel quadrillage est colorié exactement comme le modèle ?', fig: { key: 'modele-' + k, html: () => `<div style="line-height:0;align-self:flex-start">${nine(k, 78)}</div>` }, pics: [k, ...no].map(nineP) }));
 
 /* ------------------------------------------------ CP */
 const N = { one: 'une image', two: 'deux images', three: 'trois images' };
@@ -127,7 +149,7 @@ const ou = [
 void E1;
 
 module.exports = Object.assign(hours(['G3-325'], milliers), hours(['K-371'], tuile), hours(['K-643'], serre), hours(['G2-503', 'G2-252', 'G2-262'], (h) => h.replace(/>(\s*)([dcm])l(\s*)</g, '>$1$2L$3<').replace(/(\d[ \u00a0])([dcm])l\b/g, '$1$2L')), hours(['G1-148', 'G1-149', 'G1-233', 'G1-234', 'G1-235', 'G1-236', 'G2-249', 'G2-250']), batch({
-  'K-039': { say: 'f', items: diff }, 'K-397': { say: 'f', items: fresh },
+  'K-039': { say: 'f', items: diff }, 'K-397': { say: 'f', items: fresh }, 'K-068': { say: 'f', items: tab }, 'K-286': { say: 'f', items: copie },
   'G1-413': { say: true, items: count1 }, 'G1-415': { say: true, items: mir }, 'G1-423': { say: true, items: fils },
   'G2-388': { items: rows2.concat(more2) }, 'G1-422': { items: routes }, 'G2-319': { items: g2 },
   'G3-353': { items: g3v }, 'G2-344': { items: ou }, 'G3-378': { items: g3a }, 'G3-379': { items: g3b },

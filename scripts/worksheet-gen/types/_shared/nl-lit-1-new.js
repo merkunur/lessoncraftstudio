@@ -186,7 +186,7 @@ function eindletter(kind, { level, v }, rng) {
   const isD = kind === 'd', O = isD ? SP.eindd : SP.eindb, c = isD ? 'd' : 'b', k = isD ? 't' : 'p', a = flat(O, [c]), b = flat(O, [k]), D0 = flat(SP.eindd, ['d']), last = (x) => x.parts.map((q, i) => [q, i === x.parts.length - 1]); let h = '';
   if (level === 1) {
     if (isD) h += plaat(rng, X.deal(a.filter((x) => !x.c), 6, v, 'p1'), [], v, 'Lees het woord. Omcirkel het plaatje.'); else h += readPick(rng, X.unpat(rng, X.deal(a.filter((x) => !x.c), 2, v, 'p1', 1).concat(X.deal(a.filter((x) => x.c), 4, v, 'c1', 1)), (x) => !x.c), a, v, 'Lees de woorden. Omcirkel het woord dat past.', { h: 84 });
-    h += stukje(rng, X.deal(a, 6, v, 'm1', isD ? 6 : 1), 'Lees het woord. Kleur de laatste letter.', last); h += over(X.deal(a.map((x) => x.w), isD ? 4 : 4, v, 'o1', isD ? 4 : 1), 'Schrijf de woorden over.', 58);
+    h += stukje(rng, X.deal(a, 6, v, 'm1', isD ? 6 : 1), 'Lees het woord. Kleur de laatste letter.', (x) => last(x).flatMap((q) => (q[0] === 'sch' && !q[1] ? [['s', false], ['ch', false]] : [q]))); h += over(X.deal(a.map((x) => x.w), isD ? 4 : 4, v, 'o1', isD ? 4 : 1), 'Schrijf de woorden over.', 58);
   } else if (level === 2) {
     h += readPick(rng, isD ? X.deal(a.filter((x) => x.c), 6, v, 'r2', 1) : X.unpat(rng, X.deal(a.filter((x) => x.c), 4, v, 'r2', 1).concat(X.deal(D0.filter((x) => x.c), 2, v, 'r2d')), (x) => x.parts[x.parts.length - 1] === 'b'), a, v, 'Lees de zin. Welk woord past?', { h: 84 });
     h += sorteer(rng, [[c, X.deal(a.filter((x) => !isD || !x.c), 3, v, 's2', isD ? 3 : 2).map((x) => x.w)], [k, X.deal(b, 3, v, 's2t', 2).map((x) => x.w)]], `Lees. Zie je achteraan ${c} of ${k}? Schrijf het woord erbij.`);

@@ -13,9 +13,49 @@
    "points": [
     {
      "point": "1:i-wonder-i-find-out",
-     "needs": "no-science-3",
      "title": "Jeg undrer meg, jeg prøver, jeg forteller",
-     "line": "KM13806 KM13807"
+     "line": "KM13806 KM13807",
+     "types": [
+      "G1-971"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "title": "Løvtre og bartre",
+     "line": "KM13810",
+     "planDays": 2
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Hvilket tre er det? Blader, frø og kongler",
+     "line": "KM13810 KM13809",
+     "planDays": 2
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "title": "Sopp: Vi ser, men smaker ikke",
+     "line": "KM13810",
+     "planDays": 2
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "title": "Trekkfugler og fugler som blir her",
+     "line": "KM13811 KM13810",
+     "planDays": 2
     },
     {
      "point": "K:seasons",
@@ -25,31 +65,8 @@
       "K-339"
      ],
      "title": "Årstidene skifter",
-     "line": "KM13811"
-    },
-    {
-     "point": "1:tree-parts",
-     "types": [
-      "G1-754"
-     ],
-     "title": "Løvtre og bartre",
-     "line": "KM13810"
-    },
-    {
-     "point": "1:tree-leaves-fruits",
-     "types": [
-      "G1-764"
-     ],
-     "title": "Hvilket tre er det? Blader, frø og kongler",
-     "line": "KM13810 KM13809"
-    },
-    {
-     "point": "1:mushrooms-look-never-taste",
-     "types": [
-      "G1-769"
-     ],
-     "title": "Sopp: Vi ser, men smaker ikke",
-     "line": "KM13810"
+     "line": "KM13811",
+     "planDays": 1
     },
     {
      "point": "K:seasons",
@@ -58,15 +75,8 @@
       "G1-753"
      ],
      "title": "Dyrene om vinteren",
-     "line": "KM13810 KM13811"
-    },
-    {
-     "point": "1:migrating-birds",
-     "types": [
-      "G1-952"
-     ],
-     "title": "Trekkfugler og fugler som blir her",
-     "line": "KM13811 KM13810"
+     "line": "KM13811",
+     "planDays": 2
     }
    ]
   },
@@ -86,34 +96,8 @@
       "G1-356"
      ],
      "title": "Kroppsdelene: Skriv ordet",
-     "line": "KM14727 KM13813"
-    },
-    {
-     "point": "1:five-senses",
-     "types": [
-      "G1-357",
-      "G1-358"
-     ],
-     "title": "De fem sansene",
-     "line": "KM13813"
-    },
-    {
-     "point": "1:five-senses",
-     "id": "sansestasjoner-lukte-smake-kjenne-og-lytte",
-     "types": [
-      "G1-770"
-     ],
-     "title": "Sansestasjoner: lukte, smake, kjenne og lytte",
-     "line": "KM13813 KM13807"
-    },
-    {
-     "point": "1:five-senses",
-     "id": "ute-med-sansene-jeg-horer-jeg",
-     "types": [
-      "G1-361"
-     ],
-     "title": "Ute med sansene: Jeg hører, jeg ser, jeg kjenner",
-     "line": "KM13813"
+     "line": "KM14727",
+     "planDays": 1
     },
     {
      "point": "1:healthy-habits",
@@ -122,7 +106,38 @@
       "G1-404"
      ],
      "title": "Tannpuss og rene hender",
-     "line": "KM13814"
+     "line": "KM13814",
+     "planDays": 2
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "title": "De fem sansene",
+     "line": "KM13813",
+     "planDays": 2
+    },
+    {
+     "point": "1:five-senses",
+     "id": "sansestasjoner-lukte-smake-kjenne-og-lytte",
+     "types": [
+      "G1-770"
+     ],
+     "title": "Sansestasjoner: lukte, smake, kjenne og lytte",
+     "line": "KM13813",
+     "planDays": 2
+    },
+    {
+     "point": "1:five-senses",
+     "id": "ute-med-sansene-jeg-horer-jeg",
+     "types": [
+      "G1-361"
+     ],
+     "title": "Ute med sansene: Jeg hører, jeg ser, jeg kjenner",
+     "line": "KM13813",
+     "planDays": 2
     },
     {
      "point": "1:healthy-habits",
@@ -131,7 +146,8 @@
       "G1-405"
      ],
      "title": "Min uke med gode vaner",
-     "line": "KM13814 KM13623"
+     "line": "KM13814",
+     "planDays": 1
     }
    ]
   },
@@ -143,7 +159,7 @@
    "subject": "science",
    "metaTitle": "Mat og helse 1. trinn: Matpakka og måltidet | Opplegg",
    "metaDescription": "Mat og helse 1. trinn: {L} økter over {W} uker om matpakka, tallerkenen, smakene, allergi, rent kjøkken og hva som gjør skolemåltidet til en god stund.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "1:food-groups",
@@ -151,49 +167,8 @@
       "G1-207"
      ],
      "title": "Vi sorterer maten i grupper",
-     "line": "KM13623"
-    },
-    {
-     "point": "1:healthy-lunchbox",
-     "types": [
-      "G1-954"
-     ],
-     "title": "Matpakka mi",
-     "line": "KM13623 KM13620"
-    },
-    {
-     "point": "1:plate-model-lunch",
-     "types": [
-      "G1-771"
-     ],
-     "title": "Tallerkenen: Halvparten grønt",
-     "line": "KM13623"
-    },
-    {
-     "point": "1:taste-tests",
-     "needs": "no-science-4",
-     "title": "Søtt, salt, surt eller bittert? Smaksprøver",
-     "line": "KM13622"
-    },
-    {
-     "point": "1:school-meal",
-     "needs": "no-science-5",
-     "title": "Skolemåltidet vårt",
-     "line": "KM13620 KM13619"
-    },
-    {
-     "point": "1:common-food-allergies",
-     "types": [
-      "G1-834"
-     ],
-     "title": "Matallergi: Ta hensyn til hverandre",
-     "line": "KM13814 KM13620"
-    },
-    {
-     "point": "1:clean-kitchen",
-     "needs": "no-science-6",
-     "title": "Rent kjøkken: før vi lager mat",
-     "line": "KM13616"
+     "line": "KM13623",
+     "planDays": 1
     },
     {
      "point": "1:animal-products",
@@ -201,7 +176,122 @@
       "G1-751"
      ],
      "title": "Hva får vi fra dyrene?",
-     "line": "KM13617"
+     "line": "KM13617",
+     "planDays": 1
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "Matpakka mi",
+     "line": "KM13623 KM13620",
+     "planDays": 2
+    },
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "title": "Tallerkenen: Halvparten grønt",
+     "line": "KM13623",
+     "planDays": 1
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Matallergi: Ta hensyn til hverandre",
+     "line": "KM13814 KM13620",
+     "planDays": 2
+    },
+    {
+     "point": "1:clean-kitchen",
+     "title": "Rent kjøkken: før vi lager mat",
+     "line": "KM13616",
+     "types": [
+      "G1-974"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "1:taste-tests",
+     "title": "Søtt, salt, surt eller bittert? Smaksprøver",
+     "line": "KM13622",
+     "types": [
+      "G1-972"
+     ],
+     "kind": "made",
+     "planDays": 2
+    },
+    {
+     "point": "1:school-meal",
+     "title": "Skolemåltidet vårt",
+     "line": "KM13620",
+     "types": [
+      "G1-973"
+     ],
+     "kind": "made",
+     "planDays": 2
+    }
+   ]
+  },
+  {
+   "id": "no1-nat-lys-lyd",
+   "slug": "lys-og-lyd-1-trinn",
+   "title": "Lys og lyd",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Naturfag 1. trinn: Lys og lyd | Undervisningsopplegg",
+   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene prøver hva lys går gjennom, lager skygger, kjenner at lyd er vibrasjoner og bygger boksetelefon.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "Går lyset gjennom?",
+     "line": "KM13809",
+     "planDays": 2
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Slik blir en skygge til",
+     "line": "KM13806",
+     "planDays": 2
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Lydstasjoner: Kjenn at det dirrer",
+     "line": "KM13809 KM13807",
+     "planDays": 2
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "types": [
+      "G1-161"
+     ],
+     "title": "Lyd fra luft: blåse, plystre, pipe",
+     "line": "KM13806 KM13809",
+     "planDays": 1
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Boksetelefonen",
+     "line": "KM13806 KM13809",
+     "planDays": 2
     }
    ]
   },
@@ -222,31 +312,8 @@
       "G1-363"
      ],
      "title": "Værord og værmeldingen for uka",
-     "line": "KM13812"
-    },
-    {
-     "point": "1:weather-through-the-seasons",
-     "types": [
-      "G1-162"
-     ],
-     "title": "Været gjennom året",
-     "line": "KM13812 KM13811"
-    },
-    {
-     "point": "2:ice-melt-fastest",
-     "types": [
-      "G2-595"
-     ],
-     "title": "Hvor smelter isbiten raskest?",
-     "line": "KM13809 KM13806"
-    },
-    {
-     "point": "1:animal-tracks",
-     "types": [
-      "G1-772"
-     ],
-     "title": "Spor i snøen: Hvem har gått her?",
-     "line": "KM13810 KM13807"
+     "line": "KM13812",
+     "planDays": 2
     },
     {
      "point": "1:winter-birds",
@@ -254,7 +321,26 @@
       "G1-957"
      ],
      "title": "Fuglene på fuglebrettet",
-     "line": "KM13810 KM13811"
+     "line": "KM13810",
+     "planDays": 2
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Spor i snøen: Hvem har gått her?",
+     "line": "KM13810",
+     "planDays": 2
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Hvor smelter isbiten raskest?",
+     "line": "KM13807",
+     "planDays": 2
     },
     {
      "point": "1:sun-earth-moon",
@@ -262,7 +348,8 @@
       "G1-378"
      ],
      "title": "Sola, jorda og månen",
-     "line": "KM13812"
+     "line": "KM13812",
+     "planDays": 1
     },
     {
      "point": "1:day-night-sky",
@@ -270,7 +357,8 @@
       "G1-636"
      ],
      "title": "Himmelen om dagen og om natta",
-     "line": "KM13812"
+     "line": "KM13812",
+     "planDays": 2
     },
     {
      "point": "1:daylight-hours",
@@ -278,59 +366,17 @@
       "G1-637"
      ],
      "title": "Hvor lang er dagen?",
-     "line": "KM13812 KM13811"
-    }
-   ]
-  },
-  {
-   "id": "no1-nat-lys-lyd",
-   "slug": "lys-og-lyd-1-trinn",
-   "title": "Lys og lyd",
-   "grade": "1",
-   "subject": "science",
-   "metaTitle": "Naturfag 1. trinn: Lys og lyd | Undervisningsopplegg",
-   "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene prøver hva lys går gjennom, lager skygger, kjenner at lyd er vibrasjoner og bygger boksetelefon.",
-   "weeks": 3,
-   "points": [
-    {
-     "point": "1:light-through-materials",
-     "types": [
-      "G1-630"
-     ],
-     "title": "Går lyset gjennom?",
-     "line": "KM13809 KM13806"
+     "line": "KM13811 KM13812",
+     "planDays": 2
     },
     {
-     "point": "1:shadows-near-far",
+     "point": "1:weather-through-the-seasons",
      "types": [
-      "G2-689"
+      "G1-162"
      ],
-     "title": "Slik blir en skygge til",
-     "line": "KM13806 KM13812"
-    },
-    {
-     "point": "1:vibrations-make-sound",
-     "types": [
-      "G1-626"
-     ],
-     "title": "Lydstasjoner: Kjenn at det dirrer",
-     "line": "KM13809 KM13807"
-    },
-    {
-     "point": "1:sounds-from-moving-air",
-     "types": [
-      "G1-161"
-     ],
-     "title": "Lyd fra luft: blåse, plystre, pipe",
-     "line": "KM13806"
-    },
-    {
-     "point": "1:cup-telephone",
-     "types": [
-      "G1-628"
-     ],
-     "title": "Boksetelefonen",
-     "line": "KM13808 KM13806"
+     "title": "Været gjennom året",
+     "line": "KM13812 KM13811",
+     "planDays": 1
     }
    ]
   },
@@ -342,7 +388,7 @@
    "subject": "science",
    "metaTitle": "Naturfag 1. trinn: Stoffer og oppfinnelser | Opplegg",
    "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene sorterer ting etter egenskaper, tester hva som flyter, bygger flåte og finner på en oppfinnelse.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "1:sort-by-property",
@@ -350,7 +396,8 @@
       "G1-898"
      ],
      "title": "Sorter etter egenskap: myk, hard, glatt, ru",
-     "line": "KM13809"
+     "line": "KM13809",
+     "planDays": 2
     },
     {
      "point": "1:materials-recycling",
@@ -359,7 +406,8 @@
       "G1-365"
      ],
      "title": "Hva er det laget av? Vi kildesorterer",
-     "line": "KM13809 KM13815"
+     "line": "KM13809",
+     "planDays": 2
     },
     {
      "point": "1:sink-float",
@@ -368,7 +416,8 @@
       "G1-399"
      ],
      "title": "Flyter eller synker? Gjett og test",
-     "line": "KM13809 KM13806"
+     "line": "KM13809",
+     "planDays": 2
     },
     {
      "point": "1:sink-float",
@@ -377,7 +426,8 @@
       "G1-408"
      ],
      "title": "Tung eller lett: Synker alltid det tunge?",
-     "line": "KM13809"
+     "line": "KM13809",
+     "planDays": 1
     },
     {
      "point": "1:design-a-raft",
@@ -385,13 +435,18 @@
       "G1-642"
      ],
      "title": "Vi bygger en flåte",
-     "line": "KM13808"
+     "line": "KM13808",
+     "planDays": 2
     },
     {
      "point": "1:my-invention",
-     "needs": "no-science-7",
      "title": "Min oppfinnelse",
-     "line": "KM13808"
+     "line": "KM13808",
+     "types": [
+      "G1-975"
+     ],
+     "kind": "made",
+     "planDays": 2
     }
    ]
   },
@@ -403,7 +458,7 @@
    "subject": "science",
    "metaTitle": "Naturfag 1. trinn: Vår, blomster og dyr | Opplegg",
    "metaDescription": "Naturfag 1. trinn: {L} økter over {W} uker der elevene finner vårtegn, sår frø, følger livssykluser og sorterer dyr etter hva de er dekket av og hvor de bor.",
-   "weeks": 6,
+   "weeks": 8,
    "points": [
     {
      "point": "1:spring-flowers",
@@ -411,7 +466,8 @@
       "G1-765"
      ],
      "title": "Vårtegn: hestehov, blåveis og hvitveis",
-     "line": "KM13811 KM13810"
+     "line": "KM13811",
+     "planDays": 2
     },
     {
      "point": "1:plant-parts",
@@ -419,7 +475,8 @@
       "G1-376"
      ],
      "title": "Delene av en plante",
-     "line": "KM13810"
+     "line": "KM13810",
+     "planDays": 2
     },
     {
      "point": "1:sow-and-plant",
@@ -427,7 +484,8 @@
       "G1-955"
      ],
      "title": "Så og plante: Hva gjør vi først?",
-     "line": "KM13811 KM13806"
+     "line": "KM13811",
+     "planDays": 2
     },
     {
      "point": "1:life-cycles",
@@ -435,7 +493,8 @@
       "G1-388"
      ],
      "title": "Fra frø til plante",
-     "line": "KM13811"
+     "line": "KM13811",
+     "planDays": 2
     },
     {
      "point": "1:life-cycles",
@@ -445,7 +504,8 @@
       "G1-377"
      ],
      "title": "Fra egg til kylling og sommerfugl",
-     "line": "KM13811"
+     "line": "KM13811",
+     "planDays": 2
     },
     {
      "point": "1:like-parents",
@@ -453,7 +513,8 @@
       "G1-640"
      ],
      "title": "Ungen ligner, men er ikke helt lik",
-     "line": "KM13810"
+     "line": "KM13810",
+     "planDays": 1
     },
     {
      "point": "1:animal-classes-coverings",
@@ -462,7 +523,8 @@
       "G1-205"
      ],
      "title": "Pels, fjær eller skjell?",
-     "line": "KM13810 KM13809"
+     "line": "KM13810",
+     "planDays": 2
     },
     {
      "point": "1:habitats-needs",
@@ -471,7 +533,8 @@
       "G1-206"
      ],
      "title": "Hvor bor dyrene, og hva spiser de?",
-     "line": "KM13810"
+     "line": "KM13810",
+     "planDays": 2
     },
     {
      "point": "1:pet-care",
@@ -479,7 +542,8 @@
       "G1-761"
      ],
      "title": "Stellet av kjæledyret",
-     "line": "KM13810"
+     "line": "KM13810",
+     "planDays": 2
     }
    ]
   }
@@ -489,8 +553,8 @@
    "no1-nat-host",
    "no1-nat-kroppen",
    "no1-nat-mat",
-   "no1-nat-vinter",
    "no1-nat-lys-lyd",
+   "no1-nat-vinter",
    "no1-nat-ting-og-stoffer",
    "no1-nat-var-og-dyr"
   ]

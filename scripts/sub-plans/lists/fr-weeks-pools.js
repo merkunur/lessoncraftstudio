@@ -329,3 +329,30 @@ module.exports = {
   },
   },
 };
+
+// (fr-last, 2026-12-23) moments whose page was the very copy a lesson of the class hands out: each has a page of its own for its week
+const OWN_PAGES = {
+  'K math math': 'P:how-many-are-we K-157 from1 to1; P:harvest-table-count K-984 from2 to2; P:how-many-are-we K-157 from4 to4; K:count-sides K-076 from24 to24',
+  'K math morning': 'P:harvest-table-count K-984 from7 to7; K:shape-naming K-368 from8 to8; P:lantern-patterns K-986 from10 to10; P:tree-coming-down K-144 from16 to16; K:conservation K-445 from18 to18; P:bird-table-count K-150 from20 to20; K:count-forward-missing K-020 from22 to22',
+  'K math logic': 'K:what-is-missing K-768 from10 to10',
+  'K math numbers': 'K:shape-naming K-368 from11 to11; K:shape-naming K-368 from13 to13',
+  '1 math morning': 'K:before-after-back K-022 from20 to20',
+  '2 math closing': '2:skip-count-5-10-100 G2-314 from13 to13; 1:find-the-differences G1-412 from27 to27',
+  '2 math numbers': '2:hundreds-chart-moves G2-322 from36 to36',
+  '3 math math': '3:rounding G3-323 from30 to30',
+  '1 literacy phonics': '1:letters-that-change-sound G1-056 from30 to30',
+  '1 literacy morning': '1:opposites G1-336 from34 to34',
+  'K literacy morning': 'P:harvest-table-count K-984 from5 to5; K:pre-writing-strokes K-247 from7 to7; K:spot-the-difference K-397 from9 to9 pg:k397(-1[4-9])$; K:spot-the-difference K-397 from14 to14 pg:k397(-1[4-9])$; K:spot-the-difference K-397 from18 to18 pg:k397(-1[4-9])$; K:letter-case K-222 from25 to25; K:pre-writing-strokes K-247 from28 to28; K:spot-the-difference K-397 from32 to32 pg:k397(-1[4-9])$; K:letter-case K-222 from36 to36',
+  'K literacy reading': 'K:greet-ask-and-tell K-922 from8 to8',
+  'K literacy closing': 'K:fruit-vegetable K-202 from8 to8; K:fruit-vegetable K-202 from11 to11; P:lantern-patterns K-986 from13 to13; P:easter-egg-patterns K-995 from24 to24; P:flower-wreath-pattern K-147 from25 to25; P:carnival-mask-mirror K-992 from22 to22',
+  'K literacy phonics': 'K:digraphs-k K-378 from28 to28; K:digraphs-k K-378 from30 to30',
+  '2 literacy reading': '2:read-and-answer G2-254 from15 to15; 2:hard-words-detective G2-712 from19 to19; 2:pronouns G2-354 from27 to27; 2:read-and-answer G2-254 from32 to32; 2:word-classes G2-285 from33 to33',
+  '2 literacy morning': '2:digraphs G2-372 from22 to22; 2:word-classes G2-275 from27 to27; 2:digraphs G2-372 from29 to29; 2:digraphs G2-372 from31 to31',
+  '2 literacy writing': '2:sentence-boundaries G2-274 from24 to24; 2:sentence-boundaries G2-311 from29 to29',
+  '3 literacy closing': '2:cursive-writing G2-385 from31 to31',
+  'K social morning': 'P:be-seen K-997 from17 to17; P:easter-egg-patterns K-995 from29 to29',
+  'K social closing': 'K:pre-writing-strokes K-247 from21 to21; P:snow-tracks K-990 from23 to23',
+  '1 science closing': '1:find-the-differences G1-414 from31 to31',
+  'K social logic': 'K:road-safety K-373 from32 to32',
+};
+for (const [k, list] of Object.entries(OWN_PAGES)) { const [grade, subject, kind] = k.split(' '); const pool = module.exports[grade][subject]; pool[kind] = pool[kind] ? pool[kind].replace(/;?\s*$/, '; ') + list : list; }

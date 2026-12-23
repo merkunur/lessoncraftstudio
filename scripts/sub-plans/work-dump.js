@@ -18,7 +18,7 @@ const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', 'wee
 const scripts = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'scripts', 'en.json'), 'utf8')).points;
 const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.en.json'), 'utf8'));
 const groups = new Map();
-for (const b of plan) { const k = b.point + ' ' + b.type + (b.level ? '+' : ''); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(b); }
+for (const b of plan) { const k = b.point + ' ' + b.type + (b.level === 'hard' ? '+' : ''); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(b); }
 const byPoint = new Map();
 for (const [k, bs] of [...groups].sort()) { const p = k.split(' ')[0]; if (!byPoint.has(p)) byPoint.set(p, []); byPoint.get(p).push([k, bs]); }
 const clip = (t, n) => t.replace(/(?:Made with|Créé avec) LessonCraftStudio[.]com/g, '').replace(/\s+/g, ' ').trim().slice(0, n);

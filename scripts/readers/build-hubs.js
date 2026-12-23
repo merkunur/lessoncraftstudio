@@ -378,7 +378,9 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
         // the words each picture carries, as the Read and Talk page lists them: one phrase when they stand side by
         // side in the page's text ("teddy bear", "ice cream"), else each word apart ("nest", "chicks")
         const words = [];
-        for (const [i, p] of (b.pics || []).entries()) {
+        // a language may name its pictures itself (hub-text/<loc>.js: French, 2026-12-23)
+        if (T.pictureWords) words.push(...T.pictureWords(b));
+        else for (const [i, p] of (b.pics || []).entries()) {
           const ws = p.words || [];
           const text = ` ${String((b.pages || [])[i] || '').replace(/ \| /g, ' ').toLowerCase().replace(T.notLetter, ' ')} `.replace(/\s+/g, ' ');
           const phrase = ws.join(' ');
@@ -393,8 +395,11 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
     });
   }
 
+  // a language may set the spaces and apostrophes of everything a hub shows (hub-text/<loc>.js finish)
+  const SHOWN = new Set(['title', 'metaTitle', 'metaDescription', 'skill', 'line', 'example', 'pictureWords', 'newWords', 'heart']);
+  const show = (v, k) => (typeof v === 'string' ? (T.finish && SHOWN.has(k) ? T.finish(v) : v) : Array.isArray(v) ? v.map((x) => show(x, k)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([n, x]) => [n, show(x, n)])) : v);
   return {
-    hubs: {
+    hubs: show({
       locale,
       minBooks: MIN_BOOKS,
       index: (({ metaTitle, metaDescription }) => ({ metaTitle, metaDescription }))(typeof T.index === 'function'
@@ -402,7 +407,7 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
         : T.index),
       sets,
       levels,
-    },
+    }),
     unused,
   };
 }

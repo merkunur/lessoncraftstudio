@@ -39,6 +39,7 @@ const NOT = { en: /\bnot\b/i, de: /\bnicht\b/i, sv: /\binte\b/i, fr: /\bne\b|\bn
 // the strings a page of parts reads (a framework without public codes), besides the ones every page reads
 const PARTS_KEYS = ['factParts', 'factObjectives', 'partCount', 'unitLine', 'hubPageFactsParts'];
 const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9äöüßåéèáíóúñçàâêëîïôùûœæø]+/gi, ' ').trim();
+const { frSpaces } = require('../daily/fr-spaces.js');
 
 function load() {
   const d = {};
@@ -67,7 +68,7 @@ function objectiveTexts(reg) {
 
 const headings = new Map();
 function headingsOf(reg) {
-  if (!headings.has(reg)) headings.set(reg, new Set(readJson(path.join(C, 'curricula', reg, 'framework.json')).nodes.filter((n) => ['domain', 'cluster', 'strand', 'topic', 'area', 'subarea'].includes(n.kind)).map((n) => n.text).concat(readJson(path.join(C, 'curricula', reg, 'framework.json')).nodes.flatMap((n) => (n.domain ? n.domain.split(' › ') : [])))));
+  if (!headings.has(reg)) headings.set(reg, new Set(readJson(path.join(C, 'curricula', reg, 'framework.json')).nodes.filter((n) => ['domain', 'cluster', 'strand', 'topic', 'area', 'subarea'].includes(n.kind)).map((n) => n.text).concat(readJson(path.join(C, 'curricula', reg, 'framework.json')).nodes.flatMap((n) => (n.domain ? n.domain.split(' › ') : []))).flatMap((t) => [t, frSpaces('fr', t)])));   // a French page shows the heading with its no-break spaces
   return headings.get(reg);
 }
 

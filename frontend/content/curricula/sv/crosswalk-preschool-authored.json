@@ -5368,6 +5368,332 @@
     }
    ],
    "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "LPFO.1.8.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin."
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one."
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches heart, lungs, stomach, muscles, knee and elbow to what they do and finds what goes faster after running. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have."
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who helps when (family doctor, dentist, youth doctor, hospital), names the tools of the doctor and draws its own visit. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.25",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tests a winding crane it built itself, finds things with a hinge and draws its own crane."
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.1.7.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a parcel van, a truck, a train, a water pipe, a power cable and the internet to what they carry and colours pipe and cable. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises high water at the dike, a whirlwind and the crack of an earthquake, says what helps and draws a strong dike. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a gesture means, hears a feeling in a voice and judges whether a face fits the words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what we do now when something changes, compares the day cards of yesterday and today and draws tomorrow. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells how it and a friend eat, travel, rest and greet, and tells a kind remark about a difference from an unkind one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a compliment from another remark, chooses one that fits and draws a medal for a friend. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.1.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the arrival of the boat, the shoe, the evening of presents and the leaving in order, says what belongs to the feast and draws a present for a friend. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what friends do for each other and with whom it does what, and draws someone who is important to it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what belongs to being in love, sees couples of every kind, judges true and false and learns to ask before touching someone."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses with a small group what to make, shares the tasks, makes it and looks back. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws the groups it belongs to (home, class, club) and says who helps or leads there. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "LPFO.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "LPFO.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "LPFO.2.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts rules by home, school and street, finds the ones that hold at home and at school and draws a rule of its own."
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts a move in order, says what comes along and how it feels, and draws the old and the new house. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says for what one goes to which place in the neighbourhood, asks four children what they like and draws an outing. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.18",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "prepares"
+    },
+    {
+     "id": "LPFO.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

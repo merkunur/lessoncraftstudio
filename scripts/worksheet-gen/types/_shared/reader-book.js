@@ -124,47 +124,60 @@ const SCREEN_UI = {
    colour, the heading of sheet 2, the heading of the second page of Read and Talk. Only a language with booklets has them. */
 const BOOKLET_UI = {
   en: {
-    theme: 'Fold each sheet: the top half back, then the left half back. Put sheet 2 inside sheet 1; a staple or a glue dot at the spine keeps the two sheets together. Name the pictures. Then point under each word as you read.',
+    theme: 'Fold each sheet: the top half back, then the left half back. Put sheet 2 inside sheet 1; a staple or a glue dot at the spine keeps the two sheets together. Name the pictures. Then read each page.',
     color: 'Fold each sheet: the top half back, then the left half back. Put sheet 2 inside sheet 1; a staple or a glue dot at the spine keeps the two sheets together. Name the pictures, read each page, and color.',
     sheet2: '{T}: Sheet 2 (it goes inside sheet 1)',
     words: '{T}: The Words of the Book',
   },
   // German (G2c, 2026-12-17: the first German booklets, Lesestufe G and H)
   de: {
-    theme: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen. Dann beim Lesen unter jedes Wort zeigen.',
+    theme: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen. Dann Seite für Seite lesen.',
     color: 'Jedes Blatt falten: zuerst die obere Hälfte nach hinten, dann die linke Hälfte nach hinten. Blatt 2 in Blatt 1 legen; eine Heftklammer oder ein Klebepunkt am Falz hält die beiden Blätter zusammen. Die Bilder benennen, jede Seite lesen und ausmalen.',
     sheet2: '{T}: Blatt 2 (kommt in Blatt 1)',
     words: '{T}: Die Wörter des Heftes',
   },
   // Swedish (2026-12-21: nivå G to I)
   sv: {
-    theme: 'Vik varje blad: först den övre halvan bakåt, sedan den vänstra halvan bakåt. Lägg blad 2 inuti blad 1 och häfta eller limma i ryggen. Benämn bilderna tillsammans. Läs sedan och peka under varje ord.',
+    theme: 'Vik varje blad: först den övre halvan bakåt, sedan den vänstra halvan bakåt. Lägg blad 2 inuti blad 1 och häfta eller limma i ryggen. Benämn bilderna tillsammans. Läs sedan sida för sida.',
     color: 'Vik varje blad: först den övre halvan bakåt, sedan den vänstra halvan bakåt. Lägg blad 2 inuti blad 1 och häfta eller limma i ryggen. Benämn bilderna, läs varje sida och måla.',
     sheet2: '{T}: blad 2 (läggs inuti blad 1)',
     words: '{T}: orden i boken',
   },
   // Norwegian bokmål (2026-12-21: nivå G to I)
   no: {
-    theme: 'Brett hvert ark: først den øverste halvdelen bakover, så den venstre halvdelen bakover. Legg ark 2 inni ark 1; en stift eller litt lim i ryggen holder arkene sammen. Si sammen hva bildene viser. Les så, og pek under hvert ord.',
+    theme: 'Brett hvert ark: først den øverste halvdelen bakover, så den venstre halvdelen bakover. Legg ark 2 inni ark 1; en stift eller litt lim i ryggen holder arkene sammen. Si sammen hva bildene viser. Les så side for side.',
     color: 'Brett hvert ark: først den øverste halvdelen bakover, så den venstre halvdelen bakover. Legg ark 2 inni ark 1; en stift eller litt lim i ryggen holder arkene sammen. Si sammen hva bildene viser, les hver side og fargelegg.',
     sheet2: '{T}: ark 2 (legges inni ark 1)',
     words: '{T}: ordene i boka',
   },
   // French (2026-12-21: niveaux G to I)
   fr: {
-    theme: 'Plie chaque feuille : d’abord la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière. Glisse la feuille 2 dans la feuille 1 et agrafe au milieu. Nommez les images ensemble. Puis lis en montrant chaque mot du doigt.',
+    theme: 'Plie chaque feuille : d’abord la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière. Glisse la feuille 2 dans la feuille 1 et agrafe au milieu. Nommez les images ensemble. Puis lis le livre page par page.',
     color: 'Plie chaque feuille : d’abord la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière. Glisse la feuille 2 dans la feuille 1 et agrafe au milieu. Nommez les images, lis chaque page et colorie.',
     sheet2: '{T} : feuille\u00a02 (à glisser dans la feuille\u00a01)',
     words: '{T} : les mots du livre',
   },
   // Dutch (2026-12-21: niveau G to I)
   nl: {
-    theme: 'Vouw elk blad: eerst de bovenste helft naar achteren, dan de linkerhelft naar achteren. Leg blad 2 in blad 1; een nietje of een beetje lijm in de vouw houdt de bladen bij elkaar. Benoem samen de plaatjes. Lees dan en wijs elk woord aan.',
+    theme: 'Vouw elk blad: eerst de bovenste helft naar achteren, dan de linkerhelft naar achteren. Leg blad 2 in blad 1; een nietje of een beetje lijm in de vouw houdt de bladen bij elkaar. Benoem samen de plaatjes. Lees dan bladzijde voor bladzijde.',
     color: 'Vouw elk blad: eerst de bovenste helft naar achteren, dan de linkerhelft naar achteren. Leg blad 2 in blad 1; een nietje of een beetje lijm in de vouw houdt de bladen bij elkaar. Benoem de plaatjes, lees elke bladzijde en kleur.',
     sheet2: '{T}: blad 2 (komt in blad 1)',
     words: '{T}: de woorden van het boekje',
   },
 };
+/* Levels F to I (2026-12-23, six languages): the finger under every word belongs to the first levels (A to E); a child at Level F
+   reads in phrases. `mini` = the line of the one-sheet book (Level F; the booklets of G to I have theirs above), `screen` =
+   the line of the screen version of F to I. A language without an entry keeps the type's own lines. */
+const NO_FINGER_FROM = 'F';
+const NO_FINGER = {
+  en: { mini: 'Fold the top half back, then fold the left half back to make a little book. Name the pictures. Then read each page.', screen: 'Look at the picture. Then read the page. Tap Next.' },
+  de: { mini: 'Falte die obere Hälfte nach hinten, dann die linke Hälfte nach hinten: So entsteht ein kleines Heft. Benennt zuerst zusammen die Bilder. Lies dann Seite für Seite.', screen: 'Benennt zuerst zusammen das Bild. Lies dann die Seite. Tippe danach auf Weiter.' },
+  sv: { mini: 'Vik den övre halvan bakåt och sedan den vänstra halvan bakåt, så blir det en liten bok. Benämn bilderna tillsammans först. Läs sedan sida för sida.', screen: 'Säg först tillsammans vad bilden visar. Läs sedan sidan. Tryck på Nästa.' },
+  no: { mini: 'Brett den øverste halvdelen bakover, så den venstre. Da får du en liten bok. Si sammen hva bildene viser. Les så side for side.', screen: 'Si først sammen hva bildet viser. Les så siden. Trykk på Neste.' },
+  fr: { mini: 'Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Nommez d’abord les images ensemble. Puis lis le livre page par page.', screen: 'Nommez d’abord l’image ensemble. Lis ensuite la page. Puis touche Suivant.' },
+  nl: { mini: 'Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Benoem samen de plaatjes. Lees dan bladzijde voor bladzijde.', screen: 'Benoem eerst samen het plaatje. Lees dan de bladzijde. Tik daarna op Volgende.' },
+};
+const noFinger = (loc, b, cfg) => (cfg.mode === 'theme' && !cfg.bw && b.level >= NO_FINGER_FROM && NO_FINGER[loc]) || null;
 const bookletUi = (loc) => {
   const u = BOOKLET_UI[loc];
   if (!u) throw new Error(`reader-book: no booklet strings for "${loc}" — a language gets them with its first booklet`);
@@ -212,7 +225,11 @@ function makeReaderBook(cfg) {
     ...(cfg.mode === 'theme' ? { copyInstruction: true } : {}),
     // the screen version: the two books a child reads (not the version to colour, not the companion page)
     ...(cfg.mode !== 'talk' && !cfg.bw ? { interactive: { kind: 'page-turn', instructionKey: cfg.mode === 'first' ? 'readFirst' : 'readTheme', ui: screenUi } } : {}),
-    seoName: (title, loc) => ((cfg.i18n[loc] || cfg.i18n.en).seoName || '{T}').replace('{T}', title),
+    // (no 2026-12-23) seoNameFrom: { stage, text }: from that steg on the book has another name ("lydrett" is true to steg 8 only)
+    seoName: (title, loc) => {
+      const own = cfg.i18n[loc] || cfg.i18n.en, late = own.seoNameFrom, b = late && booksOf(loc).find((x) => x.series === 'first' && x.title === title);
+      return ((b && b.stage >= late.stage ? late.text.replace('{N}', b.stage) : own.seoName) || '{T}').replace('{T}', title);
+    },
 
     build({ locale, unit }, ctx) {
       const loc = (locale || 'en').slice(0, 2);
@@ -307,7 +324,7 @@ function makeReaderBook(cfg) {
           (coverPic ? img(coverPic, 260) : `<div style="font:800 30px ${BODY};color:${CORAL};letter-spacing:0.08em">${esc(gate.stageName(b.stage))}</div>`) +
           `<div style="font:700 18px ${BODY};color:${SOFT}">${esc(tag)}</div></div>`;
         const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-screen-book="${esc(JSON.stringify(book))}">${coverHtml}</div>`;
-        return { bodyHtml: body, meta: { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, ...(cfg.mode === 'theme' ? { pictures: [coverPic, ...pics].map((p) => p.theme + '/' + p.noun) } : { pictures: [] }), texts: b.pages } };
+        return { bodyHtml: body, ...(noFinger(loc, b, cfg) ? { strings: { screenInstruction: noFinger(loc, b, cfg).screen } } : {}), meta: { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, ...(cfg.mode === 'theme' ? { pictures: [coverPic, ...pics].map((p) => p.theme + '/' + p.noun) } : { pictures: [] }), texts: b.pages } };
       }
 
       const pw = 330, ph = Math.floor((706 - extra) / 2);
@@ -348,7 +365,7 @@ function makeReaderBook(cfg) {
       }
       const sheet = sheetOf([[3, true], [2, true], [4, false], [1, false]], 0);
       const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-pictures="${pictures.length}">${sheet}</div>`;
-      return { bodyHtml: body, meta };
+      return { bodyHtml: body, ...(noFinger(loc, b, cfg) ? { strings: { instruction: noFinger(loc, b, cfg).mini } } : {}), meta };
     },
 
     async verify(page) {

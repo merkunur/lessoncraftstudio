@@ -1429,6 +1429,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "MA.1-2.2.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3634,6 +3644,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "MA.1-2.2.6.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4485,6 +4505,16 @@
     {
      "id": "MA.3.1.4.1",
      "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "MA.3.1.1.2",
+     "rel": "prepares",
      "grade": "3"
     }
    ],
@@ -11146,6 +11176,21 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.1.1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "rows": [
     {
@@ -11220,6 +11265,17 @@
    ],
    "by": "authored"
   },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:joints-where-i-bend": {
    "rows": [
     {
@@ -11286,6 +11342,21 @@
     },
     {
      "id": "SBP.2.2.3.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5.6",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.5.3.2",
      "rel": "prepares",
      "grade": "P"
     }
@@ -11386,6 +11457,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:wind-watch": {
    "rows": [
@@ -11503,6 +11585,21 @@
    "noneSchool": "not yet read against this curriculum"
   },
   "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
    "rows": [
     {
      "id": "SU.1-2.3.5",
@@ -11696,6 +11793,21 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "SU.1-2.5.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -11817,6 +11929,17 @@
    ],
    "by": "authored",
    "noneSchool": "the Saxon Sachunterricht plan names no goal on electricity"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:body-needs": {
    "rows": [
@@ -11973,6 +12096,37 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "SU.1-2.3.5",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SBP.2.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12006,6 +12160,17 @@
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
    "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "SBP.2.5.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:follow-a-build-sheet": {
    "rows": [
@@ -13505,6 +13670,31 @@
    ],
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "SU.3.3.3",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SU.1-2.3.1.2",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "SU.4.3.3.2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -13639,6 +13829,21 @@
      "id": "SU.3.4.2.2",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "SU.1-2.4.7",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.4.3.4",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -14298,6 +14503,17 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "SBP.2.6.3.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:what-is-this-place-like": {
    "rows": [
     {
@@ -14319,6 +14535,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:homes-near-school": {
    "rows": [
@@ -14361,6 +14588,21 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -14371,6 +14613,17 @@
    ],
    "by": "authored",
    "noneSchool": "the Saxon Sachunterricht has no goal on family members"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:many-kinds-of-families": {
    "rows": [
@@ -14433,6 +14686,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:songs-from-around-the-world": {
    "none": "not yet read against this curriculum",
@@ -14562,6 +14826,26 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "SU.1-2.1.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.2.3.4",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
   },
   "K:take-turns-share": {
    "rows": [
@@ -14859,6 +15143,32 @@
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "SU.1-2.2.4",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "1:map-key": {
@@ -15960,6 +16270,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "none": "no goal of the Saxon plans registered here asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "none": "no goal of the Saxon plans registered here asks for the cities, rivers and lakes of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "none": "no goal of the Saxon plans registered here asks for the countries of Europe and their capitals",
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "none": "no goal of the Saxon plans registered here asks for the Caribbean islands of the Kingdom of the Netherlands",
+   "by": "authored"
+  },
   "3:our-district": {
    "rows": [
     {
@@ -16042,6 +16368,14 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "none": "no goal of the Saxon plans registered here asks for how a lake became land and how a polder is kept dry",
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "none": "no goal of the Saxon plans registered here asks for the flood of 1953 and the works that protect the coast",
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -16134,6 +16468,10 @@
   },
   "3:two-sources-one-event": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:war-and-liberation": {
+   "none": "no goal of the Saxon plans registered here asks for the Second World War in the Netherlands",
    "by": "authored"
   },
   "3:who-made-a-source": {
@@ -16248,8 +16586,27 @@
    ],
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "SU.4.1.5.2",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "SU.4.1.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "none": "no goal of the Saxon plans registered here asks for the work and the place of a large sea port",
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -16354,12 +16711,24 @@
    "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "none": "no goal of the Saxon plans registered here asks for the Stone Age and its graves",
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
    "by": "authored"
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "no goal of the Saxon plans registered here asks for the Romans at the border on the Rhine",
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "none": "no goal of the Saxon plans registered here asks for life in a castle of the Middle Ages",
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -16741,6 +17110,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "SBP.2.1.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:bug-bites-and-head-lice": {
    "rows": [
@@ -17867,6 +18247,21 @@
    ],
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "SU.3.5.4.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SU.4.5.5",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "rows": [
     {
@@ -18157,6 +18552,10 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "none": "no goal of the Saxon plans registered here asks for the kinds of relationships between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -18585,6 +18984,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18635,6 +19045,44 @@
     }
    ],
    "by": "authored"
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:plan-do-review": {
    "rows": [
@@ -18699,6 +19147,88 @@
     }
    ],
    "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "SBP.2.2.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "SBP.2.3.3.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:what-is-right": {
    "none": "no goal of the Saxon plans registered here asks for a talk about what is right to do",

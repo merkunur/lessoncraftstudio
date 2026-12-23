@@ -9,6 +9,7 @@
  * content/units/looks.<language>.json; a language or grade without them shows nothing.
  * Every sentence is one a native reader has already read (content/teacher-gate/ui.<language>.json).
  */
+import { colon } from '@/lib/colon';
 import type { TopicTeaching, TeachingLookItem } from '@/lib/topic-teaching';
 
 const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? `{${k}}`));
@@ -34,14 +35,14 @@ export default function TeachingLook({ locale, data, from = 'topic-look' }: { lo
   return (
     <section data-teaching-look aria-labelledby="teaching-look-title" className="mt-12 rounded-2xl border border-[#CFC5AE] bg-[#FFFDF8] px-5 py-6 shadow-[0_2px_6px_-2px_rgba(74,56,24,0.18)] md:px-7 print:hidden">
       <h2 id="teaching-look-title" className="font-display text-2xl font-semibold leading-tight text-[#14322D]">{ui.pricingTitle}</h2>
-      <p className="mt-2 max-w-3xl text-[#3D4F49]">{ui.pricingLead.replace(/:\s*$/, '.')}</p>
+      <p className="mt-2 max-w-3xl text-[#3D4F49]">{ui.pricingLead.replace(/\s*:\s*$/, '.')}</p>
       <ul className="mt-5 grid gap-6 md:grid-cols-3">
         <Figure item={look.unit} href={`/${locale}/units/${look.unit.slug}`} caption={ui['what_unit-guide']} label={ui.link_units} />
         {look.pack ? <Figure item={look.pack} href={`/${locale}/sub-plans/${look.pack.slug}`} caption={ui['what_sub-plan-file']} label={ui.link_subPlans} /> : null}
         {look.check ? <Figure item={look.check} href={`/${locale}/assessments`} caption={ui['what_check-teacher-pages']} label={ui.link_checks} linkText={ui.link_checks} /> : null}
       </ul>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-[#E3DCC9] pt-5">
-        <p className="font-semibold text-[#0F5A4F]">{fill(ui.planTitle, { plan })}: {fill(ui.planPrice, { price: gate.price, monthly: gate.monthly })}</p>
+        <p className="font-semibold text-[#0F5A4F]">{fill(ui.planTitle, { plan })}{colon(locale)} {fill(ui.planPrice, { price: gate.price, monthly: gate.monthly })}</p>
         <a href={`/${locale}/pricing?from=${from}`} className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-[#F2784B] px-6 py-2.5 text-center font-display font-semibold text-[#2A1206] no-underline transition-shadow hover:shadow-[0_3px_10px_-2px_rgba(74,56,24,0.35)]">
           {fill(ui.seePlan, { plan })}
         </a>

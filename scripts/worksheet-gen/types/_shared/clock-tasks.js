@@ -177,14 +177,15 @@ function convKit() {
     fr: { h: '{h} h {w}', hm: '{h} h {mm} {w}', w: { m: 'du matin', a: "de l'après-midi", e: 'du soir' } },
     it: { h: '{h} {w}', hm: '{h}:{mm} {w}', w: { m: 'di mattina', a: 'del pomeriggio', e: 'di sera' } },
     pt: { h: '{h}h {w}', hm: '{h}h{mm} {w}', w: { m: 'da manhã', a: 'da tarde', e: 'da noite' } },
-    nl: { h: '{h} uur {w}', hm: '{h}:{mm} uur {w}', w: { m: "'s ochtends", a: "'s middags", e: "'s avonds" } },
+    nl: { h: '{h} uur {w}', hm: '{h}:{mm} uur {w}', w: { n: "'s nachts", m: "'s ochtends", a: "'s middags", e: "'s avonds" } },
     sv: { h: '{h} {w}', hm: '{h}:{mm} {w}', w: { m: 'på morgonen', a: 'på eftermiddagen', e: 'på kvällen' } },
     da: { h: '{h} {w}', hm: '{h}:{mm} {w}', w: { m: 'om morgenen', a: 'om eftermiddagen', e: 'om aftenen' } },
     no: { h: '{h} {w}', hm: '{h}:{mm} {w}', w: { m: 'om morgenen', a: 'om ettermiddagen', e: 'om kvelden' } },
     fi: { h: '{h} {w}', hm: '{h}.{mm} {w}', w: { m: 'aamulla', a: 'iltapäivällä', e: 'illalla' } },
   };
   var SAFE = { m: [6, 7, 8], a: [14, 15, 16], e: [19, 20] };
-  var band = function (h24) { return h24 < 12 ? 'm' : h24 < 18 ? 'a' : 'e'; };
+  // (2026-12-23) Dutch: from midnight to six it is ’s nachts, never ’s ochtends
+  var band = function (h24, loc) { return W[loc] && W[loc].w.n && h24 < 6 ? 'n' : h24 < 12 ? 'm' : h24 < 18 ? 'a' : 'e'; };
   var fill = function (t, o) { return t.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); };
   /** the 12-hour form with an explicit part of the day (h12 1..12) */
   var word12 = function (loc, h12, m, b) { var L = W[loc]; return fill(m ? L.hm : L.h, { h: h12, mm: pad(m), w: L.w[b] }); };
@@ -192,7 +193,7 @@ function convKit() {
   return {
     W: W, SAFE: SAFE, band: band, word12: word12, ap: ap,
     dayParts: function (loc) { return !!W[loc]; },
-    conv12: function (loc, h24, m) { var h12 = (h24 % 12) || 12; return W[loc] ? word12(loc, h12, m, band(h24)) : h12 + ':' + pad(m) + ' ' + ap(loc, h24 >= 12); },
+    conv12: function (loc, h24, m) { var h12 = (h24 % 12) || 12; return W[loc] ? word12(loc, h12, m, band(h24, loc)) : h12 + ':' + pad(m) + ' ' + ap(loc, h24 >= 12); },
     conv24: function (loc, h24, m) { return loc === 'fr' ? (m ? h24 + ' h ' + pad(m) : h24 + ' h') : loc === 'fi' ? h24 + '.' + pad(m) : pad(h24) + ':' + pad(m); },
     /** an add / subtract answer (a clock time 1:00-12:59) */
     clockTime: function (loc, h, m) { return loc === 'fr' ? (m ? h + ' h ' + pad(m) : h + ' h') : loc === 'fi' ? h + '.' + pad(m) : h + ':' + pad(m); },
@@ -694,8 +695,8 @@ function makeClockType(cfg) {
           used.add('a' + op + sH + ':' + sM + '+' + delta);
           const answer = KIT.clockTime(loc, Math.floor(eMin / 60), eMin % 60);
           const durH2 = Math.floor(delta / 60), durM2 = delta % 60;
-          // (2026-11-19, review en-1119-math: an American page writes "2 hours", not "2 h"; the other languages keep h / min)
-          const hr = (n) => (loc === 'en' ? `${n} hour${n > 1 ? 's' : ''}` : `${n} h`), mn = (n) => (loc === 'en' ? `${n} minutes` : `${n} min`);
+          // (2026-11-19, review en-1119-math: an American page writes "2 hours", not "2 h"; the other languages keep h / min; nl, 2026-12-23: Dutch schools write "2 uur 30 min")
+          const hr = (n) => (loc === 'en' ? `${n} hour${n > 1 ? 's' : ''}` : loc === 'nl' ? `${n} uur` : loc === 'no' ? `${n} time${n > 1 ? 'r' : ''}` : `${n} h`), mn = (n) => (loc === 'en' ? `${n} minutes` : `${n} min`);
           const durLabel = durM2 ? (durH2 ? `${hr(durH2)} ${mn(durM2)}` : mn(durM2)) : hr(durH2);
           const opColor = op === '+' ? '#146B5E' : '#F2784B';
           data.push({ h: sH, m: sM, op, delta });

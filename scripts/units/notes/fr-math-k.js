@@ -98,7 +98,7 @@ module.exports = {
       objective: "Les élèves reconnaissent et nomment le carré, le rectangle, le triangle et le disque, même tournés, allongés ou de tailles différentes, et colorient chaque forme selon un code.",
       note: {
         mistake: "Les élèves ne reconnaissent le triangle que posé sur sa base, pointe en haut : posé sur une pointe, il est « à l'envers » ou « pas un triangle », et le carré tourné devient « un losange ». Le triangle très allongé est rejeté parce qu'il « ne ressemble pas ».",
-        words: "Tournez une forme dans votre main : « Est-ce toujours un triangle ? Pourquoi ? » Donnez toujours la raison : « Il a trois côtés droits et trois pointes, c'est un triangle. » Pour le carré tourné : « Quatre côtés pareils, quatre coins droits : c'est toujours un carré. » Les noms sont écrits sur la fiche : lisez-les avec les élèves avant qu'ils entourent.",
+        words: "Tournez une forme dans votre main : « Est-ce toujours un triangle ? Pourquoi ? » Donnez toujours la raison : « Il a trois côtés droits et trois pointes, c'est un triangle. » Pour le carré tourné : « Quatre côtés pareils, quatre coins droits : c'est toujours un carré. » La fiche des noms se fait en petit groupe, avec vous : l'enfant nomme la figure tout haut, vous lisez les noms en les montrant du doigt, il entoure celui qu'il a reconnu. À cet âge, on ne lui demande pas de le lire.",
         watch: "Écoutez ce qu'ils disent du triangle allongé et du carré tourné. L'élève qui compte les côtés pour décider utilise une règle ; celui qui dit « ça ne ressemble pas » se fie à l'image. Dans le coloriage magique, vérifiez qu'il revient au code pour chaque forme ; celui qui réussit peut trier une boîte de formes de toutes tailles et de toutes couleurs.",
       },
     },

@@ -18,7 +18,7 @@
   "deckSee": "Combien de réponses chaque élève a eues justes à la première vérification, et lesquelles. Si un élève a corrigé ses réponses et vérifié de nouveau, vous voyez combien de fois.",
   "deckNote": "Les pages sans rien à corriger, comme les labyrinthes, affichent « Essayée » puis « Terminée », jamais un nombre.",
   "ladderName": "Séries par niveau",
-  "ladderSee": "Le niveau atteint par chaque élève. Après chaque page, la série choisit la page suivante, plus facile ou plus difficile, selon la même règle que la feuille de classe imprimée. Pour chaque niveau : réussi, s’entraîne encore ou a eu du mal.",
+  "ladderSee": "Le niveau atteint par chaque élève. Après chaque page, la série choisit la page suivante, plus facile ou plus difficile, selon la même règle que la feuille de classe imprimée. Pour chaque niveau : réussi, s’entraine encore ou a eu du mal.",
   "makerName": "Vos propres fiches créées avec les générateurs",
   "makerSee": "Un seul résultat pour toute la fiche : les réponses justes à la première vérification sur chaque page qui peut se faire à l’écran.",
   "activityName": "Activités",
@@ -40,7 +40,7 @@
   "step1Title": "Créer une classe",
   "step1Text": "Dans votre espace, donnez un nom à la classe, par exemple son niveau, et indiquez combien d’élèves elle compte.",
   "step2Title": "Chaque élève reçoit une place",
-  "step2Text": "Une place, c’est un numéro et une image d’animal. Pas de prénom : chaque élève apprend à reconnaître son animal.",
+  "step2Text": "Une place, c’est un numéro et une image d’animal. Pas de prénom : chaque élève apprend à reconnaitre son animal.",
   "step3Title": "Donner des pages",
   "step3Text": "Appuyez sur « Ajouter à ma classe » sur une fiche, une série par niveau, une activité ou un livre, puis choisissez la classe. C’est tout.",
   "step4Title": "Montrer le lien de classe",
@@ -83,6 +83,6 @@
   "checkSee": "Les points de chaque enfant pour chaque partie de l’évaluation, la leçon de la partie et la suite à donner. Les versions A et B côte à côte. Une évaluation de positionnement indique où l’enfant commence.",
   "checkNote": "Chaque réponse est vérifiée quand l’enfant touche « J’ai fini » ; l’enfant ne voit aucune note. Une partie que l’écran ne peut pas proposer (dessiner, colorier, écrire à la main, écouter) reste sur papier.",
   "viewCheckTitle": "Par évaluation",
-  "viewCheckText": "Les enfants en lignes, les parties d’une évaluation en colonnes, les versions A et B côte à côte. En dessous, pour chaque partie où un enfant n’a pas tous les points : qui, la leçon à reprendre, une fiche plus facile et l’entraînement à l’écran.",
+  "viewCheckText": "Les enfants en lignes, les parties d’une évaluation en colonnes, les versions A et B côte à côte. En dessous, pour chaque partie où un enfant n’a pas tous les points : qui, la leçon à reprendre, une fiche plus facile et l’entrainement à l’écran.",
   "assignCheckBtn": "Attribuer l’évaluation {form} à ma classe"
 }

@@ -275,7 +275,7 @@ S['K-855'] = {
 };
 /* ================================================================ K-856: ways of speaking */
 const TALER = { Nora: { id: 'Nora', j: 'jæi', sted: 'Oslo', i: 'ikke' }, Jonas: { id: 'Jonas', j: 'eg', sted: 'Førde', i: 'ikkje' }, Sara: { id: 'Sara', j: 'æ', sted: 'Tromsø' } };
-const SI = [(j) => `Her er ${j}!`, (j) => `Det er ${j}!`, (j) => `${store(j)} er glad!`, (j) => `${store(j)} vil ut!`, (j) => `Kan ${j} få is?`, (j) => `Du og ${j}!`, (j) => `Der er ${j}!`, (j) => `${store(j)} har fisk!`];
+const SI = [(j) => `Her er ${j}!`, (j) => `Det er ${j}!`, (j) => `${store(j)} ${j === 'æ' ? 'e' : 'er'} glad!`, (j) => `${store(j)} vil ut!`, (j) => `Kan ${j} få is?`, (j) => `Du og ${j}!`, (j) => `Der er ${j}!`, (j) => `${store(j)} har fisk!`];
 const colT = (k) => ({ id: k, w: k, p: 'd:barn-' + k }), talt = (k) => SI.map((f) => ({ say: `«${f(TALER[k].j)}»`, key: `${k} (${TALER[k].j})` }));
 const HILS = [['Nora fra Oslo', '«Jæi heter Nora.»'], ['Jonas fra Førde', '«Eg heiter Jonas.»'], ['Sara fra Tromsø', '«Æ heter Sara.»']];
 S['K-856'] = {

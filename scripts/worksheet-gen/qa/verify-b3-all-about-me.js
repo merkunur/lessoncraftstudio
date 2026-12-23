@@ -599,6 +599,23 @@ const LONG = {
     instruction: 'Kirjoita ensin nimesi viivalle ja ikäsi laatikkoon, piirrä sitten kuva itsestäsi ja perheestäsi ja lopuksi kolme lempiasiaasi omiin ikkunoihin tänään.', body: 705 },
 };
 
+/**
+ * (2026-12-23) the face was redrawn on 6 December and the seven places stayed where the old one had its features: the nose's dot lay on the mouth,
+ * the ear's beside the head, the mouth's on the neck, on every live page. Each dot must lie on its own colour of the drawing.
+ */
+const PART_RGB = { hair: [92, 58, 42], eyebrow: [91, 56, 34], eye: [44, 35, 31], nose: [196, 126, 93], mouth: [169, 54, 47], ear: [217, 152, 117], chin: [217, 152, 117] };
+async function anchorPixels(face) {
+  const file = decodeURIComponent(fileUri(face.theme, face.noun).replace(/^file:\/\/\//, ''));
+  const { data, info } = await require('sharp')(file).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const at = (x, y) => { const i = 4 * (Math.round(y * info.height) * info.width + Math.round(x * info.width)); return [...data.slice(i, i + 4)]; };
+  const near = (p, c) => p[3] > 200 && Math.hypot(p[0] - c[0], p[1] - c[1], p[2] - c[2]) < 28;
+  const out = [];
+  for (const [id, a] of Object.entries(face.anchors)) if (!near(at(a.x, a.y), PART_RGB[id])) out.push(`the dot of "${id}" lies on ${at(a.x, a.y)}, not on the ${id}`);
+  // the skin has one colour: the ear lies outside the cheeks and the chin under the mouth
+  if (face.anchors.ear.x < 0.79 && face.anchors.ear.x > 0.21) out.push('the dot of "ear" lies on the cheek');
+  if (face.anchors.chin.y < face.anchors.mouth.y + 0.05) out.push('the dot of "chin" is not under the mouth');
+  return out;
+}
 async function main() {
   const banks = bankMod.ALL_ABOUT_ME;
   const P = bankMod.ALL_ABOUT_ME_PICTURES;
@@ -622,6 +639,10 @@ async function main() {
     const f = validatePictures(P);
     ok(f.length === 0, `pictures: ${f.length} findings\n    ` + f.slice(0, 12).join('\n    '));
     console.log(`pictures: ${P.categories.map((c) => c.id + ' ' + c.options.length).join(' / ')}, ${P.actions.length} actions, ${Object.keys(P.face.anchors).length} anchors`);
+  }
+  {
+    const f = await anchorPixels(P.face);
+    ok(f.length === 0, 'the face: ' + f.join('; '));
   }
   const en = banks.en;
   for (const k of Object.keys(LONG)) ok([...LONG[k].title].length === 70 && [...LONG[k].instruction].length === 150, `long-chrome fixture ${k} is ${[...LONG[k].title].length}/${[...LONG[k].instruction].length} chars, want 70/150`);
@@ -849,14 +870,20 @@ async function main() {
     }
     // P10 — F3: the eye and nose sides swapped → the pointer to the RIGHT eye runs through the LEFT eye (the mirror disc)
     {
-      const seed = clone(P); seed.face.anchors.eye.side = 'L'; seed.face.anchors.nose.side = 'R'; delete seed.face.anchors.nose.lane;
+      const seed = clone(P); seed.face.anchors.eye.side = 'L'; seed.face.anchors.nose.side = 'R'; delete seed.face.anchors.nose.lane; delete seed.face.anchors.eye.lane;
       const { r, hit } = await facePoison('P10', 'face', null, null, seed, /pointer (eye|nose) crosses the [\w-]+ disc/, (r) => r.verify.filter((x) => /crosses/.test(x)).join('; '));
       const ctl = faceRefusal(faces.face, en, null, seed);
       if (hit && ctl.length === 0) killed++; else poisonLog.push(`  P10 control: the spec refused the swapped seed ${JSON.stringify(ctl)} (verify ${r.verify.length})`);
     }
-    // PN2 — F3: the nose lane at the design's anchor-centred slot (no `lane` pin, y 196) → its pointer runs through the left ear
+    // PPX — F3: the places of the old drawing on the redrawn face → the pixel check names every one of them (counted in killed only when all fire)
     {
-      const seed = clone(P); delete seed.face.anchors.nose.lane;
+      const seed = clone(P); Object.assign(seed.face.anchors, { nose: { x: 0.5, y: 0.68, side: 'L' }, eye: { x: 0.655, y: 0.59, side: 'R' }, ear: { x: 0.86, y: 0.64, side: 'R' }, mouth: { x: 0.5, y: 0.84, side: 'R' }, eyebrow: { x: 0.32, y: 0.47, side: 'L' }, chin: { x: 0.5, y: 0.93, side: 'R' } });
+      const f = await anchorPixels(seed.face);
+      ok(f.length === 6, `PPX: the old places of the face must all be refused, got ${f.length}: ${f.join('; ')}`);
+    }
+    // PN2 — F3: the nose lane level with the left ear (no pin low on the page) → its pointer runs through the left ear
+    {
+      const seed = clone(P); seed.face.anchors.nose.lane = 0.4;
       const { hit } = await facePoison('PN2', 'face', null, null, seed, /pointer nose crosses the ear-mirror disc \([\d.]+ px < 16\)/, (r) => (r.verify.find((x) => /ear-mirror/.test(x)) || '').replace(/.*\(/, '('));
       if (hit) killed++;
     }

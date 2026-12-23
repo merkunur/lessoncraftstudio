@@ -29,7 +29,7 @@ module.exports = {
       'Au tableau, calculez ensemble 27 + 15 : dessinez 2 barres et 7 points, puis 1 barre et 5 points. Entourez dix points, dessinez une barre à la place : 4 barres et 2 points, 42.',
       'L\'élève dessine les points par cinq, bien rangés : on voit tout de suite dix. Rappelez-lui de rayer les dix points échangés contre une barre.'),
     '2:arrays': T('« Les images sont bien rangées. Combien y a-t-il de lignes ? Combien d\'images dans chaque ligne ? Le premier nombre dit les lignes, le deuxième dit combien il y en a dans chacune. Écrivez le total. »',
-      'Dessinez au tableau trois lignes de cinq points. Dites : « Trois lignes de cinq : cinq, dix, quinze. » Écrivez 3 × 5 = 15 et lisez « trois fois cinq ». Faites le premier exercice ensemble.',
+      'Dessinez au tableau deux lignes de cinq points. Dites : « Deux lignes de cinq : cinq, dix. » Écrivez 2 × 5 = 10 et lisez « deux fois cinq ». Faites le premier exercice ensemble.',
       'L\'élève glisse une feuille et découvre une ligne à la fois en ajoutant. Il peut écrire le total au bout de chaque ligne.'),
     '2:bar-graphs': T('« Le tableau en haut a été rempli avec des bâtons. Comptez les bâtons de chaque image. Coloriez ensuite sa barre, en partant de 0, jusqu\'à la ligne de ce nombre. »',
       'Rappelez au tableau qu\'un paquet barré fait cinq. Comptez ensemble la première image. Montrez où se trouve sa barre, suivez la ligne du bon nombre avec la règle et coloriez en partant du bas.',
@@ -45,7 +45,7 @@ module.exports = {
       'L\'élève souligne les centaines dans les deux nombres, puis, si elles sont égales, les dizaines. Il lit le résultat : « est plus grand que », « est plus petit que », « est égal à ».'),
     '2:equal-groups-times': {
       ...T('« Dans chaque groupe, il y a autant d\'images. Combien y a-t-il de groupes ? Combien d\'images dans chacun ? La multiplication le dit déjà : trouvez le total. »',
-        'Dessinez au tableau trois ronds avec deux points dans chacun. Écrivez 2 + 2 + 2 = 6, puis 3 × 2 = 6. Lisez : « Trois fois deux. » Faites le premier exercice ensemble.',
+        'Dessinez au tableau cinq ronds avec deux points dans chacun. Écrivez 2 + 2 + 2 + 2 + 2 = 10, puis 5 × 2 = 10. Lisez : « Cinq fois deux. » Faites le premier exercice ensemble.',
         'L\'élève compte un groupe, puis ajoute groupe après groupe en les touchant. Il peut écrire l\'addition sous les images avant de finir la multiplication.'),
       byType: {
         'G2-213': T('« Tous les groupes ont le même nombre d\'images. Comptez de 2 en 2, de 5 en 5 ou de 10 en 10, groupe par groupe, et écrivez le total. »',
@@ -130,7 +130,7 @@ module.exports = {
     '2:round-to-ten': T('« Arrondir, c\'est aller à la dizaine la plus proche. Regardez le chiffre des unités : de 0 à 4, on descend ; de 5 à 9, on monte. Écrivez la dizaine. »',
       'Lisez ensemble l\'exemple du haut. Puis placez 63 au tableau entre 60 et 70 : « Il est plus près de 60. » Pour 65, on monte à 70. Faites les deux premiers ensemble.',
       'L\'élève souligne le chiffre des unités et écrit les deux dizaines voisines. Avec un nombre à trois chiffres, les centaines ne le gênent pas : il garde le début et regarde la fin.'),
-    '2:share-and-group': T('« Il faut partager pour que chacun ait autant. Mettez un dans chaque bac, puis encore un dans chaque bac, jusqu\'à ce qu\'il ne reste rien. Combien y en a-t-il dans un bac ? »',
+    '2:share-and-group': T('« Il faut partager pour que chacun ait autant. Mettez-en un dans chaque bac, puis encore un dans chaque bac, jusqu\'à ce qu\'il ne reste rien. Combien y en a-t-il dans un bac ? »',
       'Partagez six jetons entre deux élèves : « Un pour toi, un pour toi … » Demandez : « Chacun en a combien ? » Faites le premier partage ensemble, en barrant chaque image donnée.',
       'L\'élève barre une image et dessine un rond dans un bac, puis passe au bac suivant. À la fin, il compte un seul bac et vérifie que les autres en ont autant.'),
     '2:shopping-money': {

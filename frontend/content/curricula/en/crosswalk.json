@@ -1174,6 +1174,16 @@
    ],
    "by": "review"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "K.CC.B.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "code"
+  },
   "1:quick-look-say-how": {
    "none": "the point names no standard of these documents (\"DE BY M1/2.1.1.3\")",
    "by": "code"
@@ -2971,6 +2981,16 @@
    ],
    "by": "review"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "3.OA.B.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:operation-words": {
    "none": "the point names no standard of these documents (\"DE NW M.1.2.k1\")",
    "by": "code"
@@ -3542,6 +3562,16 @@
      "id": "3.G.A.2",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "5.G.A.1",
+     "rel": "teaches",
+     "grade": "5"
     }
    ],
    "by": "code"
@@ -9558,6 +9588,18 @@
    ],
    "by": "review"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:light-helps-us-see": {
    "rows": [
     {
@@ -9618,6 +9660,16 @@
    ],
    "by": "review"
   },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
   "K:joints-where-i-bend": {
    "rows": [
     {
@@ -9668,6 +9720,16 @@
   "K:harvest-festival": {
    "none": "the point names no standard of these documents (\"READINESS:harvest-festival\")",
    "by": "code"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "K:seasons": {
    "rows": [
@@ -9742,6 +9804,21 @@
     }
    ],
    "by": "code"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "D2.Geo.12.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "4-ESS3-2",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
   },
   "K:wind-watch": {
    "rows": [
@@ -9865,6 +9942,22 @@
    ],
    "by": "code"
   },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "1-LS1-1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:animal-food": {
    "rows": [
     {
@@ -9979,6 +10072,27 @@
    ],
    "by": "code"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "1-ESS1-1",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "1-ESS1-2",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -10055,6 +10169,16 @@
   "K:electricity-detectives": {
    "none": "the point names no standard of these documents (\"READINESS:electricity-detectives\")",
    "by": "code"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "K:body-needs": {
    "rows": [
@@ -10208,6 +10332,38 @@
    ],
    "by": "code"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "3-LS1-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:what-things-are-for": {
    "none": "the point names no standard of these documents (\"READINESS:what-things-are-for\")",
    "by": "code"
@@ -10254,6 +10410,21 @@
   "K:build-towers-bridges": {
    "none": "the point names no standard of these documents (\"READINESS:build-towers-bridges\")",
    "by": "code"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "K-PS2-2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:follow-a-build-sheet": {
    "rows": [
@@ -11829,6 +12000,41 @@
    "none": "the point names no standard of these documents (\"DE:animals-in-water\")",
    "by": "code"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "3-LS4-3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3-LS4-4",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "4-LS1-1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "3-LS4-3",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "RI.3.7",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -11930,6 +12136,16 @@
     },
     {
      "id": "5-ESS2-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "5-ESS3-1",
      "rel": "prepares",
      "grade": "5"
     }
@@ -12684,6 +12900,21 @@
    ],
    "by": "review"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:what-is-this-place-like": {
    "rows": [
     {
@@ -12703,6 +12934,16 @@
     },
     {
      "id": "D2.Geo.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
      "rel": "prepares",
      "grade": "K-2"
     }
@@ -12735,8 +12976,40 @@
    "by": "review",
    "noneSchool": "Telling how one is like a friend and different is a goal of the Head Start ELOF (P-SE 9); C3 names no Kindergarten standard for it."
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "1.MD.C.4",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "P-SE 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:family": {
    "none": "The C3 Framework names no family members, kinship words or family tree in its K-2 indicators (civics, economics, geography, history).",
+   "by": "review"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "D2.Civ.1.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "P-SE 11",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
    "by": "review"
   },
   "K:many-kinds-of-families": {
@@ -12774,6 +13047,21 @@
   "K:festivals-of-the-world": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-world\")",
    "by": "code"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "K:songs-from-around-the-world": {
    "none": "the point names no standard of these documents (\"DE BG 6.6.3\")",
@@ -12890,6 +13178,21 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "D2.Civ.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Civ.12.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
     }
    ],
    "by": "review"
@@ -13223,6 +13526,36 @@
   "K:rights-of-every-child": {
    "none": "the point names no standard of these documents (\"READINESS:rights-of-every-child\")",
    "by": "code"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "D2.Geo.7.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.3.2.3",
+     "rel": "prepares",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
   },
   "1:map-key": {
    "rows": [
@@ -14737,6 +15070,51 @@
    ],
    "by": "review"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "D2.Geo.3.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:our-district": {
    "none": "the point names no standard of these documents (\"DE:our-district\")",
    "by": "code"
@@ -14846,6 +15224,41 @@
     {
      "id": "D2.Geo.4.3-5",
      "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "3-ESS3-1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "D2.Geo.9.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "prepares",
      "grade": "3-5"
     }
    ],
@@ -15025,6 +15438,16 @@
    ],
    "by": "review"
   },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "D2.His.14.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:who-made-a-source": {
    "rows": [
     {
@@ -15199,9 +15622,39 @@
    "none": "the point names no standard of these documents (\"DE:craft-to-factory\")",
    "by": "code"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.12.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Civ.14.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:mass-production-and-resources": {
    "none": "the point names no standard of these documents (\"DE HSU3/4.6.1.4\")",
    "by": "code"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:jobs-for-everyone": {
    "none": "the point names no standard of these documents (\"DE:jobs-for-everyone\")",
@@ -15420,6 +15873,21 @@
    "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
    "by": "code"
   },
+  "3:hunebedden": {
+   "rows": [
+    {
+     "id": "D2.His.9.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:megalith-graves": {
    "rows": [
     {
@@ -15438,6 +15906,31 @@
   "3:timeline-thousands-of-years": {
    "none": "the point names no standard of these documents (\"READINESS:timeline-thousands-of-years\")",
    "by": "code"
+  },
+  "3:romans-along-the-rhine": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.Geo.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:knights-and-castles": {
+   "rows": [
+    {
+     "id": "D2.His.2.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:map-of-the-roman-empire": {
    "rows": [
@@ -15918,6 +16411,21 @@
   "K:tooth-brushing": {
    "none": "the point names no standard of these documents (\"READINESS:tooth-brushing\")",
    "by": "code"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "NHES.3.2.3",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.1.2.7",
+     "rel": "prepares",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
   },
   "K:bug-bites-and-head-lice": {
    "rows": [
@@ -17216,6 +17724,16 @@
    "none": "the point names no standard of these documents (\"READINESS:safe-bicycle\")",
    "by": "code"
   },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:cycling-signs-and-rules": {
    "none": "the point names no standard of these documents (\"DE SU.3.5.4.1\")",
    "by": "code"
@@ -17699,6 +18217,21 @@
    ],
    "by": "review"
   },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.4.5.4",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:support-and-acceptance": {
    "rows": [
     {
@@ -18135,6 +18668,22 @@
    "none": "the point names no standard of these documents (\"DE SU.5.1.k4\")",
    "by": "code"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "D2.Eco.2.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    },
+    {
+     "id": "P-ATL 4",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
   "K:put-materials-back": {
    "rows": [
     {
@@ -18212,6 +18761,58 @@
    ],
    "by": "review"
   },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "P-ATL 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-ATL 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "NHES.4.2.4",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "P-SE 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 5",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
   "K:plan-do-review": {
    "rows": [
     {
@@ -18269,6 +18870,122 @@
   "K:kita-group-rules": {
    "none": "the point names no standard of these documents (\"READINESS:kita-group-rules\")",
    "by": "code"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "P-ATL 9",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 8",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 9",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "NHES.4.2.2",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "D2.Civ.11.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    },
+    {
+     "id": "P-SE 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "P-SE 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "prepares",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "prepares",
+     "grade": "P-2"
+    },
+    {
+     "id": "P-SE 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review"
   },
   "1:what-is-right": {
    "rows": [

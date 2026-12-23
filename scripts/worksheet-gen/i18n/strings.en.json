@@ -13825,5 +13825,133 @@
   "G2-144": {
     "title": "Diwali: Rama and Sita (Norwegian)",
     "instruction": "Read the story. Number the steps. Who is it? Draw lines."
+  },
+  "G3-065": {
+    "title": "The godwit: bird of the wet meadow (Dutch)",
+    "instruction": "Look at the bird. Match and answer."
+  },
+  "G3-066": {
+    "title": "The Wadden Sea: ebb and flood (Dutch)",
+    "instruction": "Low or high water? Tick the box and match."
+  },
+  "G3-067": {
+    "title": "From Source to Tap: Drinking Water in the Netherlands (Dutch)",
+    "instruction": "Put the steps in order. Is it true? Tick."
+  },
+  "G3-068": {
+    "title": "The Hunebedden of Drenthe: Tombs of the First Farmers (Dutch)",
+    "instruction": "Look at the hunebed. Is it true? Tick."
+  },
+  "G3-069": {
+    "title": "The Romans Along the Rhine (Dutch)",
+    "instruction": "Read the map. Roman or Batavian? Tick."
+  },
+  "G3-070": {
+    "title": "Knights and Castles (Dutch)",
+    "instruction": "Label the castle. Who does what? Draw a line."
+  },
+  "G3-071": {
+    "title": "The Twelve Provinces (Dutch)",
+    "instruction": "Find the letter on the map. Write the province."
+  },
+  "G3-072": {
+    "title": "Capitals, Cities and Waters (Dutch)",
+    "instruction": "Which capital belongs to the province? Draw a line."
+  },
+  "G3-073": {
+    "title": "Our Neighbours and Europe (Dutch)",
+    "instruction": "Find the letter on the map. Is it true? Tick."
+  },
+  "G3-074": {
+    "title": "From Lake to Polder (Dutch)",
+    "instruction": "Label the polder. Put the steps in order."
+  },
+  "G3-075": {
+    "title": "The Flood of 1953 and the Delta Works (Dutch)",
+    "instruction": "Read the text. Is it true? Tick."
+  },
+  "G3-076": {
+    "title": "Signs and Right of Way on the Bike (Dutch)",
+    "instruction": "What does the sign mean? Draw a line. Who goes first?"
+  },
+  "G3-077": {
+    "title": "In Love, Friends, Living Together: Every Relationship Counts (Dutch)",
+    "instruction": "Which word fits? Draw a line. Is it kind? Tick."
+  },
+  "G3-078": {
+    "title": "War and Liberation, 1940-1945 (Dutch)",
+    "instruction": "What does the word mean? Draw a line. Read the time line."
+  },
+  "G3-079": {
+    "title": "Child Labour and the Law of 1874 (Dutch)",
+    "instruction": "Read the short story. Then or now? Tick."
+  },
+  "G3-080": {
+    "title": "The Port of Rotterdam (Dutch)",
+    "instruction": "Who does what in the port? Draw a line. Tick."
+  },
+  "G3-081": {
+    "title": "The Kingdom in the Caribbean (Dutch)",
+    "instruction": "Find the letter on the map. Is it true? Tick."
+  },
+  "K-094": {
+    "title": "From the Farm to the Table: Where Does It Start? (Dutch)",
+    "instruction": "Number the pictures. Circle where each food begins."
+  },
+  "K-096": {
+    "title": "What My Body Does: Heart, Lungs, Muscles, Joints (Dutch)",
+    "instruction": "Draw lines: what does each part of the body do?"
+  },
+  "K-215": {
+    "title": "My Body and the Bodies of Animals (Dutch)",
+    "instruction": "Circle the animal part that does the same job as yours."
+  },
+  "K-216": {
+    "title": "A Baby Grows in the Belly: Who Has Which Young? (Dutch)",
+    "instruction": "Draw a line from each mother to her baby."
+  },
+  "K-217": {
+    "title": "How Does It Reach Us? Parcels, Water and Electricity (Dutch)",
+    "instruction": "Draw lines: how do people and things reach us?"
+  },
+  "K-218": {
+    "title": "High Water, a Whirlwind and an Earthquake: What Helps? (Dutch)",
+    "instruction": "Draw lines: what helps here?"
+  },
+  "K-219": {
+    "title": "Stop, Think, Do (Dutch)",
+    "instruction": "Number stop, think, do. What do you do then?"
+  },
+  "K-220": {
+    "title": "Being in Love: What Can It Feel Like? (Dutch)",
+    "instruction": "Is it true? Color a thumb."
+  },
+  "K-301": {
+    "title": "By Accident or on Purpose? (Dutch)",
+    "instruction": "By accident or on purpose? Look at all six pictures."
+  },
+  "K-304": {
+    "title": "If I Choose This, What Happens? (Dutch)",
+    "instruction": "Draw a line from what you do to what happens."
+  },
+  "K-305": {
+    "title": "Moving to a New House (Dutch)",
+    "instruction": "Number the pictures. What goes into the van?"
+  },
+  "G3-185": {
+    "title": "Doubling and Halving Two-Digit Numbers (Norwegian)",
+    "instruction": "Double and halve when you have to regroup."
+  },
+  "G3-186": {
+    "title": "The Coordinate System: Find and Plot Points (Norwegian)",
+    "instruction": "Find the letters, and draw the figure with points and lines."
+  },
+  "G3-187": {
+    "title": "Treasure Hunt with Coordinates (Norwegian)",
+    "instruction": "Write instructions to the treasures and correct the wrong step."
+  },
+  "K-168": {
+    "title": "Numbers in Play, Nature, Music and Tales (Norwegian)",
+    "instruction": "Listen to the tale, clap the rhythm and write how many."
   }
 }

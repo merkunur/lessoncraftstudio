@@ -7905,6 +7905,89 @@
     "instruction": "Lees de berichten uit de groepschat. Wat doe je? Kruis aan.",
     "printTitle": "Pesten en online pesten: wat doe je?"
   },
+  "G3-065": {
+    "title": "De grutto: vogel van het natte weiland",
+    "instruction": "Lees de tekst. Nummer het jaar van de grutto en kruis aan.",
+    "printTitle": "De grutto: vogel van het natte weiland"
+  },
+  "G3-066": {
+    "title": "De Waddenzee: eb en vloed",
+    "instruction": "Lees de tekst en de tabel. Kruis het goede antwoord aan.",
+    "printTitle": "De Waddenzee: eb en vloed"
+  },
+  "G3-067": {
+    "title": "Van bron tot kraan: ons drinkwater",
+    "instruction": "Lees de tekst. Nummer de stappen en reken met liters.",
+    "printTitle": "Van bron tot kraan: ons drinkwater"
+  },
+  "G3-068": {
+    "title": "Hunebedden in Drenthe",
+    "instruction": "Lees de tekst. Zet het bouwen op volgorde en kruis aan.",
+    "printTitle": "Hunebedden in Drenthe"
+  },
+  "G3-069": {
+    "title": "Romeinen langs de Rijn",
+    "instruction": "Lees over de grens. Welk Latijns woord hoort bij ons woord?",
+    "printTitle": "Romeinen langs de Rijn"
+  },
+  "G3-070": {
+    "title": "Ridders en kastelen",
+    "instruction": "Schrijf de letters op. Hoe word je ridder? Nummer de zinnen.",
+    "printTitle": "Ridders en kastelen"
+  },
+  "G3-071": {
+    "title": "De twaalf provincies",
+    "instruction": "Schrijf de twaalf provincies op. Kies uit de namen."
+  },
+  "G3-072": {
+    "title": "Hoofdsteden, steden en grote wateren",
+    "instruction": "Schrijf de hoofdsteden op. Zoek het water op de kaart.",
+    "printTitle": "Hoofdsteden, steden en grote wateren"
+  },
+  "G3-073": {
+    "title": "Buurlanden en Europa",
+    "instruction": "Schrijf de letters op. Welke hoofdstad hoort bij het land?",
+    "printTitle": "Buurlanden en Europa"
+  },
+  "G3-074": {
+    "title": "Van meer tot polder",
+    "instruction": "Lees over de Beemster. Nummer de stappen en kruis aan."
+  },
+  "G3-075": {
+    "title": "De watersnood van 1953 en de Deltawerken",
+    "instruction": "Lees de tekst. Nummer de zinnen en beantwoord de vragen.",
+    "printTitle": "De watersnood van 1953 en de Deltawerken"
+  },
+  "G3-076": {
+    "title": "Borden en voorrang op de fiets",
+    "instruction": "Bekijk de borden en de kruisingen. Wie mag eerst? Kruis aan.",
+    "printTitle": "Borden en voorrang op de fiets"
+  },
+  "G3-077": {
+    "title": "Houden van: verliefd, bevriend, samen",
+    "instruction": "Lees de zes zinnen. Schrijf het woord op dat past.",
+    "printTitle": "Houden van: verliefd, bevriend, samen"
+  },
+  "G3-078": {
+    "title": "Oorlog en bevrijding: 1940-1945",
+    "instruction": "Lees de tekst. Zet op volgorde wat er gebeurde.",
+    "printTitle": "Oorlog en bevrijding: 1940-1945"
+  },
+  "G3-079": {
+    "title": "Kinderen in de fabriek: de wet van 1874",
+    "instruction": "Lees de tekst. Zet op volgorde en reken met uren.",
+    "printTitle": "Kinderen in de fabriek: de wet van 1874"
+  },
+  "G3-080": {
+    "title": "De haven van Rotterdam",
+    "instruction": "Lees over de reis van een container. Nummer de stappen.",
+    "printTitle": "De haven van Rotterdam"
+  },
+  "G3-081": {
+    "title": "Het Koninkrijk in het Caribisch gebied",
+    "instruction": "Lees de tekst. Land of bijzondere gemeente? Kruis aan.",
+    "printTitle": "Het Koninkrijk in het Caribisch gebied"
+  },
   "K-745": {
     "title": "Herfstwandeling: wat hebben we gevonden?",
     "instruction": "Een blad, een vrucht of iets anders? Kleur het rondje.",
@@ -8418,6 +8501,61 @@
     "instruction": "Zoek Nederland op de kaart van Europa. Kleur het. Klopt het?",
     "printTitle": "Nederland op de kaart: waar wonen wij?"
   },
+  "K-094": {
+    "title": "Van het land op je bord: waar begint het?",
+    "instruction": "Schrijf 1, 2, 3 en 4. Waar begint het eten? Omcirkel.",
+    "printTitle": "Van het land op je bord: waar begint het?"
+  },
+  "K-096": {
+    "title": "Wat doet mijn lichaam? Voel, buig en luister",
+    "instruction": "Wat doet elk deel van je lichaam? Trek een lijn.",
+    "printTitle": "Wat doet mijn lichaam? Voel, buig en luister"
+  },
+  "K-215": {
+    "title": "Mijn lichaam en dat van dieren: wat lijkt op elkaar?",
+    "instruction": "Welk deel van een dier doet hetzelfde als dat van jou? Omcirkel het dier.",
+    "printTitle": "Mijn lichaam en dat van dieren: wat lijkt op elkaar?"
+  },
+  "K-216": {
+    "title": "Een baby groeit in de buik: wie krijgt welk jong?",
+    "instruction": "Welk jong hoort bij welke moeder? Trek een lijn.",
+    "printTitle": "Een baby groeit in de buik: wie krijgt welk jong?"
+  },
+  "K-217": {
+    "title": "Hoe komt het bij ons thuis? Pakjes, water, stroom",
+    "instruction": "Hoe komen mensen en spullen bij ons? Trek een lijn.",
+    "printTitle": "Hoe komt het bij ons thuis? Pakjes, water, stroom"
+  },
+  "K-218": {
+    "title": "Hoog water, harde wind, een trillende aarde",
+    "instruction": "Wat helpt hier? Trek een lijn van stip naar stip.",
+    "printTitle": "Hoog water, harde wind, een trillende aarde"
+  },
+  "K-219": {
+    "title": "Stop, denk, doe: eerst nadenken",
+    "instruction": "Stop, denk, doe: schrijf 1, 2 en 3. Wat doe je dan? Omcirkel het.",
+    "printTitle": "Stop, denk, doe: eerst nadenken"
+  },
+  "K-220": {
+    "title": "Verliefd zijn: kriebels in je buik",
+    "instruction": "Klopt het wat je over verliefd zijn hoort? Kleur een duim.",
+    "printTitle": "Verliefd zijn: kriebels in je buik"
+  },
+  "K-301": {
+    "title": "Per ongeluk of expres? Wat is het verschil?",
+    "instruction": "Per ongeluk of expres? Kijk naar alle zes de plaatjes.",
+    "printTitle": "Per ongeluk of expres? Wat is het verschil?"
+  },
+  "K-304": {
+    "title": "Als ik dit doe, wat gebeurt er dan?",
+    "instruction": "Wat hoort bij elkaar? Trek een lijn van wat je doet naar wat er gebeurt.",
+    "printTitle": "Als ik dit doe, wat gebeurt er dan?"
+  },
+  "K-305": {
+    "title": "Verhuizen: een nieuw huis, een nieuwe buurt",
+    "instruction": "Schrijf 1, 2, 3 en 4. Omcirkel wat er meegaat in de verhuiswagen.",
+    "printTitle": "Verhuizen: een nieuw huis, een nieuwe buurt"
+  },
   "K-149": {
     "title": "Mijn kapstok, mijn plaatje",
     "instruction": "Bij elk plaatje hoort een haak. Trek een lijn.",
@@ -8531,5 +8669,15 @@
     "title": "Altijd een volwassene bij het water",
     "instruction": "Wie is er klaar? Omcirkel in elke rij één plaatje.",
     "printTitle": "Altijd een volwassene bij het water"
+  },
+  "G2-167": {
+    "title": "Programmeer de robot: maak een stappenplan",
+    "instruction": "Vul het stappenplan aan en verbeter de stap die niet klopt.",
+    "printTitle": "Programmeer de robot: maak een stappenplan"
+  },
+  "K-822": {
+    "title": "Blokken stempelen: welke vorm hoort erbij?",
+    "instruction": "Welk blok kan deze afdruk maken? Omcirkel.",
+    "printTitle": "Blokken stempelen: welke vorm hoort erbij?"
   }
 }

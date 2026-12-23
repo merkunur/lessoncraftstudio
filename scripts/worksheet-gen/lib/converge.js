@@ -38,6 +38,11 @@ function wrap(spec) {
     // (round 10, lib/colour-art.js: a redrawn or new drawing whose native read passed in this role is read like any other tile)
     const CA = require('./colour-art.js');
     if (CA.on()) for (const r of page.r) for (const k of CA.readKeys(L, D.roles[r])) _allowed.add(k);
+    // (2026-12-23, nl-defects) a Dutch page that cannot be built from the drawings read in round 8 is built from the whole library: every such page is
+    // looked at before it goes live. A page that can be built keeps its drawings. (The seed again: the first try used up the draws.)
+    if (L === 'nl' && ctx && ctx.rng && typeof ctx.rng.seed === 'string') {
+      try { return build0.call(this, params, ctx); } catch (e) { _allowed = null; return build0.call(this, params, { ...ctx, rng: require('./rng.js').makeRng(ctx.rng.seed) }); } finally { _allowed = null; }
+    }
     try { return build0.call(this, params, ctx); } finally { _allowed = null; }
   };
   convergeBuild.__converge = true;

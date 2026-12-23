@@ -2841,7 +2841,7 @@
     "instruction": "Dis le nom de chaque image et colorie une case pour dire où tu entends le son : au début, au milieu ou à la fin."
   },
   "G2-372": {
-    "title": "Le son ou dans des phrases : entoure et compte",
+    "title": "Les lettres « ou » dans des phrases : entoure et compte",
     "instruction": "Lis les phrases, entoure chaque « ou » et écris dans la case combien tu en as trouvé dans chaque phrase."
   },
   "G1-395": {
@@ -7363,7 +7363,7 @@
   },
   "K-091": {
     "title": "Les mois et les anniversaires de la classe",
-    "instruction": "Le train de l’année : quel mois va dans le wagon vide ? Écris son numéro.",
+    "instruction": "Le train de l’année : quel mois va dans chaque wagon vide ? Écris son numéro.",
     "printTitle": "Les mois et les anniversaires de la classe"
   },
   "K-092": {

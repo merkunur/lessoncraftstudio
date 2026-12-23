@@ -7,6 +7,7 @@
  * The same page for everyone: no cookie, no query. Same look as the units (components/units/units.css). */
 import '@/components/units/units.css';
 import '@/components/curriculum/curriculum.css';
+import { colon } from '@/lib/colon';
 import { baloo2, nunito } from '@/lib/fonts/direction-a';
 import { getTranslations } from 'next-intl/server';
 import PrintButton from '@/components/curriculum/PrintButton';
@@ -56,7 +57,7 @@ function PartItem({ it, locale, ui, s, gradeLabel, byGrade }: { byGrade?: boolea
           </div>
         ))}
         {it.papers && it.papers.length ? (
-          <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}:</span>{' '}
+          <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}{colon(locale)}</span>{' '}
             {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={paperHref(locale, p.core)}>{p.title}</a></span>)}
           </p>
         ) : null}
@@ -186,7 +187,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
                             </ul>
                           ) : null}
                           {it.papers && it.papers.length ? (
-                            <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}:</span>{' '}
+                            <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}{colon(locale)}</span>{' '}
                               {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={paperHref(locale, p.core)}>{p.title}</a></span>)}
                             </p>
                           ) : null}

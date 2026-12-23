@@ -9,6 +9,7 @@
  * parts have no page and which page the guest teacher only holds up. */
 import '@/components/units/units.css';
 import '@/components/sub-plans/sub-plans.css';
+import { colon } from '@/lib/colon';
 import { baloo2, nunito } from '@/lib/fonts/direction-a';
 import { getTranslations } from 'next-intl/server';
 import { canonicalUrl, localePath } from '@/lib/seo/url';
@@ -193,7 +194,7 @@ export default async function SubPlanPage({ locale, pack, ui: baseUi, others = [
                   <a href={pageHref(locale, b.core as string)} className="sp-sample">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={pageThumb(locale, b.core as string)} alt="" width={360} height={466} loading="lazy" decoding="async" />
-                    <span className="sp-sample-name">{ui[`block_${b.key}`]}: {b.title}</span>
+                    <span className="sp-sample-name">{ui[`block_${b.key}`]}{colon(locale)} {b.title}</span>
                   </a>
                 </li>
               ))}

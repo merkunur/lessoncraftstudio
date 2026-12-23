@@ -30,8 +30,8 @@ module.exports = {
     },
     '1:doubles-halves': {
       ...T('« Un double, c\'est deux fois le même nombre. Regardez les images de chaque côté des pointillés : il y en a autant. Écrivez combien cela fait en tout. »',
-        'Montrez trois doigts à chaque main : « Trois et encore trois, six. Le double de 3, c\'est 6. » Écrivez 3 + 3 = 6. Faites la première carte ensemble.',
-        'L\'élève compte un côté, garde ce nombre dans la tête et continue de l\'autre côté. Pour les doubles après 5, il pense à 5 + 5 = 10 et ajoute le reste.'),
+        'Levez un doigt à chaque main : « Un et encore un, deux. Le double de 1, c\'est 2. » Écrivez 1 + 1 = 2. Faites la première carte ensemble.',
+        'L\'élève compte un côté, garde ce nombre dans la tête et continue de l\'autre côté. Quand il y a plus de cinq images d\'un côté, il lève ses doigts : une main entière de chaque côté, cela fait déjà dix.'),
       byType: {
         'G1-298': T('« Un double, c\'est deux fois le même nombre. Cette fois, il n\'y a pas d\'images : cherchez dans votre tête et écrivez le résultat. »',
           'Récitez ensemble les doubles de 1 à 5, puis ceux de 6 à 10 : « Six et six, douze … » Faites le premier calcul ensemble et demandez : « Comment le savez-vous ? »',

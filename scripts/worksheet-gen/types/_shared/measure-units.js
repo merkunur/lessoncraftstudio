@@ -43,7 +43,7 @@ const PLOT_WORDS = {
   nl: { thing: 'Potlood', length: 'Lengte', most: 'Deze lengte komt het vaakst voor:', longer: 'Hoeveel potloden zijn langer dan {K} {U}?', diff: 'Hoeveel langer is het langste potlood dan het kortste?', shortest: 'Het kortste potlood:', longest: 'Het langste potlood:' },
   sv: { thing: 'Penna', length: 'Längd', most: 'Den vanligaste längden:', longer: 'Hur många pennor är längre än {K} {U}?', diff: 'Så mycket längre är den längsta pennan än den kortaste:', shortest: 'Den kortaste pennan:', longest: 'Den längsta pennan:' },
   da: { thing: 'Blyant', length: 'Længde', most: 'Den længde, der er flest af:', longer: 'Hvor mange blyanter er længere end {K} {U}?', diff: 'Så meget længere er den længste blyant end den korteste:', shortest: 'Den korteste blyant:', longest: 'Den længste blyant:' },
-  no: { thing: 'Blyant', length: 'Lengde', most: 'Den lengden det er flest av:', longer: 'Hvor mange blyanter er lengre enn {K} {U}?', diff: 'Så mye lengre er den lengste blyanten enn den korteste:', shortest: 'Den korteste blyanten:', longest: 'Den lengste blyanten:' },
+  no: { thing: 'Blyant', length: 'Lengde', most: 'Lengden det er flest av:', longer: 'Hvor mange blyanter er lengre enn {K} {U}?', diff: 'Så mye lengre er den lengste blyanten enn den korteste:', shortest: 'Den korteste blyanten:', longest: 'Den lengste blyanten:' },
   fi: { thing: 'Kynä', length: 'Pituus', most: 'Yleisin pituus:', longer: 'Kuinka moni kynä on pidempi kuin {K} {U}?', diff: 'Näin paljon pidempi pisin kynä on kuin lyhin:', shortest: 'Lyhin kynä:', longest: 'Pisin kynä:' },
 };
 const unitOf = (L) => (L === 'en' ? 'in.' : 'cm');

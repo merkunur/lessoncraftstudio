@@ -119,6 +119,8 @@ module.exports = {
   },
 
   build({ theme, difficulty, locale }, ctx) {
+    // (2026-12-23, nl-defects) a drop of paint called « koraal » or « limoen » has no de/het a child can hear: the Dutch page shows farm animals
+    if (locale === 'nl' && theme === 'colors') theme = 'farm animals';
     // the printed noun (L1) takes a line of the card: the picture gives it the room (measured: the
     // 8-card page and the fr/pt 6-card page overflowed the paper by 15-60 px at full picture size)
     const d0 = this.difficulty[difficulty];

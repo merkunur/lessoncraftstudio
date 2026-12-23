@@ -1218,6 +1218,184 @@
     }
    ],
    "why": "The child puts the pictures of a singing game in order: the bear sleeps, the children tiptoe, the bear wakes up, the bear chases."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle."
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "P-SE 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what a gesture means, hears a feeling in a voice and judges whether a face fits the words."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "P-ATL 5",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "P-ATL 9",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what we do now when something changes, compares the day cards of yesterday and today and draws tomorrow. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "P-SE 9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how it and a friend eat, travel, rest and greet, and tells a kind remark about a difference from an unkind one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "P-SE 7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a compliment from another remark, chooses one that fits and draws a medal for a friend."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "P-SE 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what friends do for each other and with whom it does what, and draws someone who is important to it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what belongs to being in love, sees couples of every kind, judges true and false and learns to ask before touching someone. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "P-SE 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses with a small group what to make, shares the tasks, makes it and looks back."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "P-SE 11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws the groups it belongs to (home, class, club) and says who helps or leads there."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "P-SE 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "P-ATL 4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

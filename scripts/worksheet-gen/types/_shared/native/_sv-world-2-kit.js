@@ -75,6 +75,9 @@ function T(pools, n, ctx, key, size = null) {
   const run = (a) => a.some((x, i) => i > 1 && x === a[i - 1] && x === a[i - 2]), alt = (a) => C === 2 && n > 3 && (a.every((x, i) => !i || x !== a[i - 1]) || a.filter((x, i) => i && x !== a[i - 1]).length === 1);
   let seat = n === 1 ? [cols[half ? 1 : 0]] : null; if (n === 1) base.fill(1);
   for (let t = 0; t < 9000 && !seat; t++) { const a = rng.shuffle(bag.slice()), b = rng.shuffle(bag.slice()); if (t < 6000 && (run(a) || run(b) || alt(a) || alt(b))) continue; if (a.filter((x, i) => x !== b[i]).length < Math.min(2, n)) continue; seat = half ? b : a; }
+  // four rows, two of each: the loop above knows only 1001 and 0110, so the first row gave the other three away. The pairs of copies now take
+  // turns with 1001/0110, 1100/0011 and 1010/0101 (sv and fr; the Norwegian kit has its own orders, the Dutch keys begin with nl; sv-fr-defects-3 2026-12-23; the same sentences stand on the sheet)
+  if (seat && C === 2 && n === 4 && base[0] === 2 && !/^(nl|no)/.test(String(key))) { const o = [[1, 0, 0, 1], [1, 1, 0, 0], [1, 0, 1, 0]][(p + [...String(key)].reduce((h, z) => h + z.charCodeAt(0), 0)) % 3]; seat = o.map((x) => (half ? 1 - x : x)); }
   if (!seat) throw new Error('sv-world-2: no places for ' + key);
   const left = pools.map((q, c) => { const s = B.makeRng(`svw2|${key}|${p}|T${c}`).shuffle(q.slice()), k = base[c]; if (q.length < k) throw new Error('sv-world-2: the pool is too small: ' + key); return half ? s.slice(-k) : s.slice(0, k); });
   return seat.map((c) => ({ c, x: left[c].shift() }));

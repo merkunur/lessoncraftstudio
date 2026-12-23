@@ -16,6 +16,9 @@ const uri = (p) => { const i = p.indexOf('/'), th = p.slice(0, i), n = p.slice(i
 /** p: "su/<noun>" (the Swedish picture set), "theme/noun", "obj:<thing>" (a drawing), "sc:<scene>" (a scene card) */
 const full = (p) => p.replace(/^su\//, 'sachunterricht/');
 const img = (p, px, again, style = '') => `<img class="ws-icon" src="${uri(full(p))}" alt="" data-vk-pic="${esc(full(p))}" style="width:${Math.floor(px)}px;height:${Math.floor(px)}px;display:block;object-fit:contain;flex-shrink:0;${style}"${again ? ' data-svk-again="1"' : ''}>`;
+// (sv-fr-defects-3, 2026-12-23) two drawings of no-world-k: a millipede that is no caterpillar, a reflector without rays (it gives no light of its own)
+A.OBJ.tusenfoting5 = () => require('./_no-world-k-art-5.js').OBJ.tusenbein();
+A.OBJ.reflexlugn = () => require('./_no-world-k-art-5.js').OBJ.refleks();
 const pic = (p, px, again, a) => (/^obj:/.test(p) ? A.obj(p.slice(4), Math.floor(px), a) : /^sc:/.test(p) ? A.scene(p.slice(3), Math.floor(px * 1.33), Math.floor(px), a || 0) : /^sign:/.test(p) ? `<div style="line-height:0">${BASE.ART.sign(p.slice(5), Math.floor(px))}</div>` : img(p, px, again));
 
 /* ---------------------------------------------------------------- options, rows, tables on top of the base kit */

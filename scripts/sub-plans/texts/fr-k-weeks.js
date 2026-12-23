@@ -16,7 +16,7 @@ module.exports = {
         'L\'élève compte à voix basse depuis 1 et s\'arrête au nombre écrit. Écrivez la suite des nombres au tableau : il pose le doigt sur le nombre et regarde à gauche, puis à droite.'),
       byType: {
         'K-022': T('« Un nombre s\'est caché entre deux autres. Dites le premier et comptez jusqu\'au dernier : quel nombre avez-vous dit entre les deux ? Écrivez-le dans la case du milieu. »',
-          'Écrivez au tableau 3, une case vide, 5. Comptez ensemble à partir de 3 : « Trois, quatre, cinq. » Demandez : « Lequel est caché ? » Écrivez 4 dans la case.',
+          'Écrivez au tableau 11, une case vide, 13. Comptez ensemble à partir de 11 : « Onze, douze, treize. » Demandez : « Lequel est caché ? » Écrivez 12 dans la case.',
           'L\'élève part de 1 et compte jusqu\'au dernier nombre écrit. Il peut aussi poser les deux doigts sur la suite des nombres au tableau et regarder celui qui reste entre les deux.'),
         'K-308': T('« Aujourd\'hui, on compte à l\'envers. Partez du point orange, trouvez le nombre qui vient juste avant et tracez un trait jusqu\'à lui. Continuez jusqu\'à 1. »',
           'Récitez ensemble de 10 à 1, en baissant un doigt à chaque nombre. Montrez le point orange, puis suivez du doigt le premier trait, puis le deuxième.',
@@ -56,7 +56,7 @@ module.exports = {
         'K-037': T('« Cette fois, on regarde la longueur, d\'un bout à l\'autre. Laquelle est la PLUS LONGUE de la rangée ? Entourez-la. »',
           'Montrez deux bandes de papier, une longue et une courte, posées l\'une au-dessus de l\'autre et bien alignées. Demandez : « Laquelle dépasse ? » Faites ensuite la première rangée ensemble.',
           'L\'élève marque sur une bande de papier la longueur de la première image et la reporte sur les autres. Il garde la plus longue.'),
-        'K-035': T('« Cette fois, on regarde la hauteur. Imaginez que les images se mettent debout, comme vous. Laquelle est la PLUS HAUTE ? Entourez-la. »',
+        'K-035': T('« Cette fois, on regarde la hauteur. Dans une rangée, toutes les images sont posées sur la même ligne. Laquelle est la PLUS HAUTE ? Entourez-la. »',
           'Mettez debout sur une table une gourde, un livre et un pot de colle : « Lequel est le plus haut ? » Montez ensuite le plus petit sur une boîte : est-ce juste ? Non, ils doivent tous partir de la table. Faites ensuite la première rangée ensemble.',
           'Posez une règle ou une bande de papier bien droite au-dessus des images : celle qui touche la première est la plus haute.'),
       },
@@ -264,7 +264,7 @@ module.exports = {
       'Comptez six élèves et tracez un bâton pour chacun au tableau : quatre debout, le cinquième en travers, puis le sixième à côté. Faites la première case ensemble.',
       'L\'élève barre une image, trace un bâton, et ainsi de suite. Aidez-le à dire : « Un, deux, trois, quatre, et cinq qui ferme le paquet. »'),
     'K:teen-numbers': T('« La première grille est pleine : elle contient dix. Partez de dix et continuez à compter dans la deuxième. Écrivez le nombre, puis dites-le comme dix plus quelque chose. »',
-      'Montrez dix doigts, puis encore trois : « Dix … onze, douze, treize. » Écrivez 13 = 10 + 3 au tableau. Faites la première ligne ensemble.',
+      'Montrez dix doigts, puis encore quatre : « Dix… onze, douze, treize, quatorze. » Écrivez 14 = 10 + 4 au tableau. Faites la première ligne ensemble.',
       'L\'élève vérifie que la première grille est pleine, pose la main dessus et dit « dix ». Il touche ensuite les autres un à un : « onze, douze … »'),
   },
 };

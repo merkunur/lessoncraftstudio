@@ -2360,6 +2360,219 @@
    ],
    "why": "C1.6.2.M5.2 prepares: The routine: makes shadows with what lets no light through (the opacity the goal asks to use in an object).",
    "review": "fr-units-world-k, read against the goal texts and the pages 2026-12-22"
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches heart, lungs, stomach, muscles, knee and elbow to what they do and finds what goes faster after running. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "C1.6.1.M5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.1.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.6.2.M5.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests a winding crane it built itself, finds things with a hinge and draws its own crane. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "C1.0.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "C1.0.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a gesture means, hears a feeling in a voice and judges whether a face fits the words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "C1.0.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what we do now when something changes, compares the day cards of yesterday and today and draws tomorrow. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the arrival of the boat, the shoe, the evening of presents and the leaving in order, says what belongs to the feast and draws a present for a friend."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "C1.0.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.0.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child chooses with a small group what to make, shares the tasks, makes it and looks back. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws the groups it belongs to (home, class, club) and says who helps or leads there. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "C1.0.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "C1.0.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "C1.0.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child sorts rules by home, school and street, finds the ones that hold at home and at school and draws a rule of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts a move in order, says what comes along and how it feels, and draws the old and the new house."
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.14",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says for what one goes to which place in the neighbourhood, asks four children what they like and draws an outing. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "C1.5.2.M5.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "C1.6.2.M5.11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

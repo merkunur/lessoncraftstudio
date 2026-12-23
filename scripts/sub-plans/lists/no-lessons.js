@@ -28,7 +28,7 @@ const sheets = (n) => '2 arbeidsark og ' + (n - 2) + ' i reserve';
 // (no-units-k) the area of the barnehage is «språk», the subject of the school «norsk»
 const area = (S, G) => (G.id === 's' && S.id === 'no' ? 'språk' : S.word), areaSlug = (S, G) => (G.id === 's' && S.id === 'no' ? 'sprak' : S.slug);
 module.exports = {
-  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38, typeCap: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 3 : 4), preferFresh: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 5000 : 0),
+  locale: 'no', SUBJECTS, GRADES, POSITIONS, schoolWeeks: 38, typeCap: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 3 : g === '2' && s === 'science' ? 6 : 4), preferFresh: (g, s) => (['2', '3'].includes(g) && s === 'literacy' ? 5000 : 0),
   weekSlug: 'uke',
   slug: (S, G) => 'vikartime-' + areaSlug(S, G) + '-' + G.slug,
   // «uke 36» is the calendar week for a Norwegian teacher: the weeks are counted as «skoleuke» (barnehagen: «uke n i barnehageåret»)
@@ -53,6 +53,8 @@ module.exports = {
   SLOTS: require('./_lesson-slots.js'),
   // The order of the file. 'fixed' = the three times of year (LESSONS below), 'weeks' = the weeks of the plan. A group whose
   // plan, lessons or pool do not exist yet is skipped; a NEW group goes at the END, so the lessons before it keep their pages.
+  // (no-units-world-1) the spare sheet of the closing moment has a new drawing every time: it may come back more often
+  capClosing: (g, s) => (/^[12]$/.test(g) && /^(science|social)$/.test(s) ? 6 : 0),
   ORDER: [
     ...['K', '1', '2', '3'].flatMap((g) => [['fixed', g, 'math'], ['fixed', g, 'literacy']]).filter(([, g, s]) => !(['K', '1', '2', '3'].includes(g) && s === 'literacy')),
     ...['K', '1', '2', '3'].flatMap((g) => [['weeks', g, 'literacy'], ['weeks', g, 'math']]).filter(([, g, s]) => !(['K', '1', '2', '3'].includes(g) && s === 'literacy')),
@@ -61,9 +63,13 @@ module.exports = {
     ['fixed', '2', 'literacy'], ['weeks', '2', 'literacy'],   // (no-units-2)
     ['fixed', 'K', 'literacy'], ['weeks', 'K', 'literacy'],   // (no-units-k) språk of barnehage: at the end, so the lessons before it keep their pages
     ['fixed', '3', 'literacy'], ['weeks', '3', 'literacy'],   // (no-units-3)
+    // naturfag and samfunnsfag of 1. trinn: at the end (no-units-world-1)
+    ['fixed', '1', 'science'], ['weeks', '1', 'science'], ['fixed', '1', 'social'], ['weeks', '1', 'social'],
+    // naturfag and samfunnsfag of 2. trinn: at the end (no-units-world-2)
+    ['fixed', '2', 'science'], ['weeks', '2', 'science'], ['fixed', '2', 'social'], ['weeks', '2', 'social'],
   ],
   // (no-units-1) norsk of 1. trinn: a game in the ring and an ending together, two sheets between them, two spare ones
-  oral: (...a) => require('./no-rings-k.js')(...a) || require('./no-rings.js')(...a) || require('./no-rings-2.js')(...a) || require('./no-rings-3.js')(...a),   // norsk of 2. trinn: no-units-2
+  oral: (...a) => require('./no-rings-k.js')(...a) || require('./no-rings.js')(...a) || require('./no-rings-2.js')(...a) || require('./no-rings-3.js')(...a) || require('./no-rings-world-1.js')(...a) || require('./no-rings-world-2.js')(...a),   // norsk of 2. trinn: no-units-2
   pause: (...a) => require('./no-rings-k.js').pause(...a),   // (no-units-k) half a minute of movement between the two sheets
   // a picture task stands under «Ord og språk», not under «Lesing» (review 2026-12-22)
   keyOf: (subject, e) => (subject === 'literacy' && e.kind === 'reading' && ['K:category-sort', 'K:opposites', 'K:story-sequencing'].includes(e.point) ? 'phonics' : e.kind),
@@ -81,7 +87,15 @@ module.exports = {
       middle: [['morning', 10, 'K:compare-size-extremes', 'K-032'], ['math', 15, 'K:count-out-n', 'K-011'], ['numbers', 10, 'K:count-sides', 'K-075'], ['closing', 10, 'K:mazes', 'K-413']],
       late: [['morning', 10, 'K:before-after-back', 'K-021'], ['math', 15, 'K:combine-groups', 'K-028'], ['numbers', 10, 'K:compare-groups', 'K-008'], ['closing', 10, 'K:patterns', 'K-049']],
     } },
-    1: { literacy: {
+    1: { science: {
+      early: [['morning', 10, 'K:five-senses', 'K-355'], ['science', 15, 'K:animal-groups-homes', 'K-204'], ['logic', 10, 'K:fruit-vegetable', 'K-202'], ['closing', 10, 'K:spot-the-difference', 'K-399']],
+      middle: [['morning', 10, '1:body-parts', 'G1-356'], ['science', 15, '1:animal-products', 'G1-751'], ['logic', 10, '1:food-groups', 'G1-207'], ['closing', 10, '1:find-the-differences', 'G1-414']],
+      late: [['morning', 10, '1:sink-float', 'G1-204'], ['science', 15, '1:animal-classes-coverings', 'G1-201'], ['reading', 10, '1:weather', 'G1-363'], ['closing', 10, '1:mazes', 'G1-425']],
+    }, social: {
+      early: [['morning', 10, 'K:day-night', 'K-208'], ['social', 15, 'K:transport-flying', 'K-210'], ['logic', 10, 'K:talk-rules', 'K-735'], ['closing', 10, 'K:mazes', 'K-411']],
+      middle: [['morning', 10, 'K:road-safety', 'K-369'], ['social', 15, '1:good-citizen', 'G1-654'], ['reading', 10, '1:festivals-of-the-year', 'G1-766'], ['closing', 10, '1:picture-sudoku', 'G1-158']],
+      late: [['morning', 10, '1:family-generations', 'G1-385'], ['social', 15, '1:school-play-long-ago', 'G1-658'], ['writing', 10, '1:map-key', 'G1-379'], ['closing', 10, '1:find-the-differences', 'G1-412']],
+    }, literacy: {
       early: [['morning', 10, 'K:shadow-closure', 'K-069'], ['phonics', 15, 'K:rhyme', 'K-232'], ['writing', 10, 'K:pre-writing-strokes', 'K-245'], ['closing', 10, 'K:grid-copy', 'K-286']],
       middle: [['morning', 10, 'K:letter-case', 'K-222'], ['phonics', 15, 'K:segment-phonemes', 'K-318'], ['writing', 10, 'K:cvc-build', 'K-224'], ['closing', 10, 'K:pre-writing-strokes', 'K-424']],
       late: [['morning', 10, 'K:alphabet-order', 'K-223'], ['reading', 15, '1:story-key-details', 'G1-739'], ['writing', 10, '1:unscramble-sentence', 'G1-282'], ['closing', 10, '1:read-and-follow', 'G1-252']],
@@ -90,7 +104,15 @@ module.exports = {
       middle: [['morning', 10, '1:doubles-halves', 'G1-287'], ['math', 15, '1:fact-families', 'G1-220'], ['numbers', 10, '1:number-line-placement', 'G1-275'], ['closing', 10, '1:find-the-differences', 'G1-413']],
       late: [['morning', 10, '1:missing-number-equations', 'G1-215'], ['math', 15, '1:word-problems', 'G1-238'], ['numbers', 10, '1:hundreds-chart', 'K-633'], ['closing', 10, '1:mazes', 'G1-421']],
     } },
-    2: { literacy: {
+    2: { science: {
+      early: [['morning', 10, 'K:seasons', 'K-322'], ['science', 15, '1:habitats-needs', 'G1-398'], ['reading', 10, '1:animal-classes-coverings', 'G1-205'], ['closing', 10, '1:find-the-differences', 'G1-412']],
+      middle: [['morning', 10, '1:weather', 'G1-363'], ['science', 15, '2:food-chains', 'G2-698'], ['reading', 10, '2:where-it-comes-from', 'G3-718'], ['closing', 10, '1:mazes', 'G1-424']],
+      late: [['morning', 10, '2:from-milk-to-cheese', 'G2-123'], ['science', 15, '3:changes-of-state', 'G3-719'], ['reading', 10, '2:save-water-energy', 'G2-694'], ['closing', 10, '1:read-and-follow', 'G1-411']],
+    }, social: {
+      early: [['morning', 10, '1:map-key', 'G1-528'], ['social', 15, 'K:road-safety', 'G1-767'], ['reading', 10, '1:our-town-places', 'G1-959'], ['closing', 10, 'K:spot-the-difference', 'K-399']],
+      middle: [['morning', 10, '1:alphabetical-order', 'G1-245'], ['social', 15, '2:community-laws', 'G2-615'], ['reading', 10, '2:who-does-what-in-town', 'G2-757'], ['closing', 10, '1:read-and-follow', 'G1-242']],
+      late: [['morning', 10, '1:family-generations', 'G1-386'], ['social', 15, '2:continents', 'G2-370'], ['reading', 10, '2:home-in-the-1960s', 'G2-139'], ['closing', 10, '1:find-the-differences', 'G1-413']],
+    }, literacy: {
       early: [['morning', 10, '1:opposites', 'G1-336'], ['reading', 15, '1:story-key-details', 'G1-739'], ['writing', 10, '1:unscramble-sentence', 'G1-282'], ['closing', 10, '1:find-the-differences', 'G1-413']],
       middle: [['morning', 10, '1:alphabetical-order', 'G1-245'], ['reading', 15, '2:questions-on-and-between-lines', 'G2-714'], ['writing', 10, '2:sentence-boundaries', 'G2-307'], ['closing', 10, '1:read-and-follow', 'G1-409']],
       late: [['morning', 10, '1:pronouns', 'G1-371'], ['reading', 15, '2:read-and-answer', 'G2-272'], ['writing', 10, '2:compare-with-adjectives', 'G2-718'], ['closing', 10, '1:mazes', 'G1-424']],

@@ -501,6 +501,8 @@
   "K-358": "Trace dans la forme le trait où les pièces se touchent.",
   "K-039": "Écoute la question. Entoure la bonne image.",
   "K-397": "Écoute la question. Entoure la bonne image.",
+  "K-068": "Écoute la question. Entoure la bonne image.",
+  "K-286": "Écoute la question. Entoure la bonne image.",
   "K-057": "Relie chaque image à son ombre.",
   "K-069": "Seul un morceau de l'image se voit. Entoure l'image entière.",
   "G2-279": "Repère chaque case de la liste par sa lettre et son nombre, comme B2 dans l'exemple. Colorie-la avec la couleur indiquée.",
@@ -1105,6 +1107,7 @@
   ]
  },
  "take": {
+  "K-286": 2,
   "G2-233": 2,
   "G1-444": 2,
   "K-066": 2,
@@ -1218,6 +1221,8 @@
   "K-065": "*",
   "K-308": "*",
   "K-039": "*",
+  "K-068": "*",
+  "K-286": "*",
   "K-397": "*",
   "G1-413": "*",
   "G1-349": "*",

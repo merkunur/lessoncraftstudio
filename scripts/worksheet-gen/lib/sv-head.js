@@ -3,7 +3,7 @@
  * The shared composer glues parts together that are no Swedish sentence ("Gratis utskrivbart arbetsblad: X Lätt Arbetsblad för
  * Årskurs 1. …", "… lätt — Set 2", a theme called "Hem och Natur SV"). Here:
  *   title        X – Tema – Årskurs 1 – lätt nivå, set 2                                             (at most 70 characters)
- *   description  X, tema, lätt nivå, set 2. Gratis arbetsblad för årskurs 1 att skriva ut. <what it trains>.   (120 to 160)
+ *   description  X, tema, lätt nivå, set 2. Arbetsblad för årskurs 1 att skriva ut. <what it trains>.   (120 to 160)
  * Only new and rebuilt pages get it; every other language is composed as before.
  */
 'use strict';
@@ -66,17 +66,17 @@ function svHead(o) {
   const tail = [o.theme ? 'tema ' + lc(o.theme) : '', extra].filter(Boolean).join(', ');
   const lead = /[.!?…]$/.test(T) ? T + (tail ? ' ' + tail.charAt(0).toLocaleUpperCase('sv') + tail.slice(1) + '.' : '') : T + (tail ? ', ' + tail : '') + '.';
   const forWhom = o.grade === 'Förskola' ? 'förskolan' : lc(o.grade);   // the preschool is always spoken of in the definite form
-  const base = lead + ' Gratis arbetsblad för ' + forWhom + ' att skriva ut.';
+  const base = lead + ' Arbetsblad för ' + forWhom + ' att skriva ut.';
   const S = dot(o.short), F = dot(o.full), I = dot(straight(o.instruction)), I1 = I.split(/(?<=[.!?])\s+/)[0] || '';
   const cand = o.own ? [S + ' ' + F, S, F] : [S + ' ' + I, S + ' ' + I1, S, I, I1, F];
   const PDF = ' Ladda ner som pdf.', KEY = ' Ladda ner som pdf och skriv ut.';
   const fits = (d) => len(d) >= 120 && len(d) <= 160;
-  const bases = [base, lead + ' Gratis arbetsblad för ' + forWhom + '.', lead + ' För ' + forWhom + '.'];
+  const bases = [base, lead + ' Arbetsblad för ' + forWhom + '.', lead + ' För ' + forWhom + '.'];
   let description = null;
   const pick = (list) => { for (const b of bases) for (const c of list) { const m = c.trim(); if (!m) continue; const d = [b + ' ' + m, b + ' ' + m + PDF, b + ' ' + m + KEY].find(fits); if (d) return d; } return null; };
   // a type with its own short sentence borrows the page's instruction only when its own sentences do not reach the length
   description = pick(cand) || (o.own ? pick([S + ' ' + I, S + ' ' + I1, I]) : null);
-  if (!description) description = [base + PDF, base + KEY, lead + ' Gratis arbetsblad.' + PDF].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];
+  if (!description) description = [base + PDF, base + KEY, lead + ' Arbetsblad.' + PDF, base + ' Ladda ner som pdf, för skolan och hemmet.'].sort((a, b) => Math.abs(140 - len(a)) - Math.abs(140 - len(b)))[0];
   return { title, description };
 }
 module.exports = { svHead, themeName, pageName, SKILL };

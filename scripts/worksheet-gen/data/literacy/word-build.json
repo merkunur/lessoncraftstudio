@@ -1143,7 +1143,8 @@
         "theme": "farm animals",
         "noun": "bee",
         "word": "bij",
-        "blank": 1
+        "blank": 1,
+        "retired": true
       },
       {
         "theme": "around the house",
@@ -1203,7 +1204,8 @@
         "theme": "farm animals",
         "noun": "cow",
         "word": "koe",
-        "blank": 1
+        "blank": 1,
+        "retired": true
       },
       {
         "theme": "toys",
@@ -1215,7 +1217,8 @@
         "theme": "body parts",
         "noun": "ear",
         "word": "oor",
-        "blank": 0
+        "blank": 0,
+        "retired": true
       },
       {
         "theme": "classroom",
@@ -1227,7 +1230,8 @@
         "theme": "body parts",
         "noun": "eye",
         "word": "oog",
-        "blank": 0
+        "blank": 0,
+        "retired": true
       },
       {
         "theme": "around the house",

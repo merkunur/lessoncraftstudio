@@ -74,6 +74,10 @@ const dayTitle = (loc, b, s) => { const own = b.title || s.printTitle || s.title
 const upTo = new Map(), lessonsUpTo = (loc, units, grade) => { const k = loc + ' ' + grade; if (!upTo.has(k)) { const L = (units || []).filter((u) => !(loc === 'fr' && u.grade === 'P') && 'PK123'.indexOf(String(u.grade)) <= 'PK123'.indexOf(grade)); upTo.set(k, new Set([...lessonPages(L), ...L.flatMap((u) => (u.lessons || []).map((l) => (l.screen || {}).slug)).filter(Boolean)])); } return upTo.get(k); };
 // (fr-last, 2026-12-23) fresh-copies.json `own`: never a copy or screen page of a lesson of the SAME school year (every subject); a copy of another school year's lesson only when the type has no other
 const OWN = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).own || []), ofYear = new Map(), lessonsOf = (loc, units, grade) => { const k = loc + ' ' + grade; if (!ofYear.has(k)) { const L = (units || []).filter((u) => String(u.grade) === grade); ofYear.set(k, new Set([...lessonPages(L), ...L.flatMap((u) => (u.lessons || []).map((l) => (l.screen || {}).slug)).filter(Boolean)])); } return ofYear.get(k); };
+// (sv-fr-defects-3, 2026-12-23) fresh-copies.json `exit`: languages whose substitute lessons never hand out the exit sheet of a lesson of the same school year: such a copy gives way to the next one of the list. The blocks that had one are pinned in defs/<loc>.json (`pin`) to a copy no lesson of the class uses, so every other block keeps its copy
+const EXIT = new Set(readJson(path.join(__dirname, 'fresh-copies.json')).exit || []), exitMap = new Map(), exitsOf = (loc, units, grade) => { const k = loc + ' ' + grade; if (!exitMap.has(k)) exitMap.set(k, new Set((units || []).filter((u) => String(u.grade) === grade).flatMap((u) => (u.lessons || []).map((l) => l.exit && (l.exit.slug || l.exit))).filter((x) => typeof x === 'string'))); return exitMap.get(k); };
+/** x, or the next free copy of the list when x is the exit sheet of a lesson of the class (null: the type has no other copy); used here and by the week builders in lists/ */
+const notExit = (loc, units, grade, list, ok, x) => (!x || !EXIT.has(loc) || !exitsOf(loc, units, grade).has(x.slug) ? x : list.find((y) => ok(y) && !exitsOf(loc, units, grade).has(y.slug)) || null);
 const lessonPages = (units) => { const out = new Set(); const add = (v) => { const x = v && (v.slug || v); if (typeof x === 'string') out.add(x); }; for (const u of units || []) for (const l of u.lessons || []) { for (const p of l.paper || []) for (const r of ['core', 'easy', 'hard']) add(p[r]); add(l.exit); } return out; };
 const skippedIn = (loc, grade, subject, slug) => { const s = SKIP_IN[loc + ' ' + grade + ' ' + subject]; return !!(s && s.has(slug)); };
 
@@ -85,6 +89,7 @@ function assemble(loc, opt = {}) {
   const scripts = readJson(path.join(S, 'scripts', loc + '.json')).points;
   const points = new Map(readJson(path.join(REPO, 'frontend', 'content', 'teaching-graph', 'points.json')).points.map((p) => [p.id, p]));
   const strings = readJson(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + loc + '.json'));
+  for (const x of Object.values(strings)) if (x && typeof x.printTitle === 'string') x.printTitle = x.printTitle.replace(/\s*\|\s*/g, ' ');   // (nl-units-world-1) a title of two lines is one line in a lesson
   const pages = pagesOf(loc, opt.decksText);
   // where in the year each point has been taught, by the plans of the language's units (position.js)
   const unitsPath = path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json');
@@ -165,8 +170,9 @@ function assemble(loc, opt = {}) {
       const base = scripts[b.point];
       // level 'hard': the type's harder page is the page for everyone (a grade above the type's own), the standard
       // page is the easier one, and the block needs a script of its own for that page (byType key '<type>+')
-      const up = b.level === 'hard';
-      if (b.level && !up) { bad(bw + ': unknown level ' + b.level); continue; }
+      // level 'easy' (2026-12-23): the type's easier page is the page for everyone and its harder page waits for those who finish early (its standard pages are all with the class already); same task, same script
+      const up = b.level === 'hard', soft = b.level === 'easy';
+      if (b.level && !up && !soft) { bad(bw + ': unknown level ' + b.level); continue; }
       if (up && !(base && base.byType && base.byType[b.type + '+'])) { bad(bw + ': the harder page of ' + b.type + ' is the page for everyone and has no script of its own (' + b.type + '+)'); continue; }
       // a week day (Part 5.4) takes the type's week script ('<type>@w') where there is one: what is true of EVERY page
       // of the type, where the type's own script names something of the page a day of Parts 5.1-5.2 hands out
@@ -184,8 +190,8 @@ function assemble(loc, opt = {}) {
       const free = (y) => (!pin || pin.test(y.slug)) && !(OWN.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsOf(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !(lessonCopies && NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) && lessonsUpTo(loc, unitsFile.units, String(d.grade)).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !skippedIn(loc, String(d.grade), d.subject, y.slug);
       const inLessons = (opt.fresh || FRESH.has(loc) || FRESH_YEARS.has(loc + ' ' + d.grade + ' ' + d.subject)) ? (NEVER.has(loc + ' ' + d.grade + ' ' + d.subject) ? lessonsUpTo(loc, unitsFile.units, String(d.grade)) : schoolCopies && String(d.grade) !== 'K' ? schoolCopies : lessonCopies) : null;
       const elsewhere = (y) => across && across.has(y.slug) && across.get(y.slug) !== String(d.grade);
-      const pick = (r) => { const x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };
-      const core = pick(up ? 'hard' : 'core');
+      const pick = (r) => { let x = (inLessons && across && pg[r].find((y) => free(y) && !inLessons.has(y.slug) && !elsewhere(y))) || (inLessons && pg[r].find((y) => free(y) && !inLessons.has(y.slug))) || (across && pg[r].find((y) => free(y) && !elsewhere(y))) || pg[r].find(free); x = notExit(loc, unitsFile.units, String(d.grade), pg[r], free, x); if (x) { used.add(x.slug); if (across && !across.has(x.slug)) across.set(x.slug, String(d.grade)); } return x ? x.slug : null; };
+      const core = pick(up ? 'hard' : soft ? 'easy' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
       // byPage: what is true of ONE page of the type (the picture words of a sound task, Part 5.4), over the type's script
       const own = base && base.byPage && base.byPage[core];
@@ -195,8 +201,8 @@ function assemble(loc, opt = {}) {
       const forPack = base && base.byPack && base.byPack[d.id];
       if (forPack) { Object.assign(sc, forPack); pagesScripted.add(b.point + ' #' + d.id); }
       const block = { key: b.key, minutes: b.minutes, point: b.point, type: b.type, title: printedTitle(loc, core, b.title, s), instruction: (PRINTED[loc] || {})[core] || s.instruction, core };
-      if (up) block.level = 'hard';
-      const hard = up || b.spare ? null : pick('hard'), easy = b.spare ? null : pick(up ? 'core' : 'easy');
+      if (up || soft) block.level = b.level;
+      const hard = up || b.spare ? null : pick('hard'), easy = b.spare || soft ? null : pick(up ? 'core' : 'easy');
       if (b.spare && !b.together) bad(bw + ': a spare page, and no closing for the class (together)');
       if (b.spare) { block.spare = true; block.together = b.together; }
       if (b.workshop) { for (const k of ['kit', 'say', 'first', 'stuck']) if (!b.workshop[k]) bad(bw + ': a workshop without its ' + k); block.workshop = b.workshop; }   // a main block without a sheet (French grande section, REVIEW-3)
@@ -217,8 +223,14 @@ function assemble(loc, opt = {}) {
   // a page's own script that no block hands out is text nobody reads (the page moved to another pack or left)
   for (const [id, sc] of Object.entries(scripts)) for (const slug of Object.keys(sc.byPage || {})) if (!pagesScripted.has(id + ' ' + slug)) bad(loc + ' scripts ' + id + ': the script of the page ' + slug + ' is for a page no pack hands out');
   for (const [id, sc] of Object.entries(scripts)) for (const pack of Object.keys(sc.byPack || {})) if (!pagesScripted.has(id + ' #' + pack)) bad(loc + ' scripts ' + id + ': the script for the lesson ' + pack + ' is for a lesson that has no block of the point');
-  return { file: { $comment: 'GENERATED by scripts/sub-plans/assemble.js from defs/' + loc + '.json, scripts/' + loc + '.json, the content graph and the published catalogue. Do not edit by hand.', locale: loc, packs }, problems, notes };
+  return { file: { $comment: 'GENERATED by scripts/sub-plans/assemble.js from defs/' + loc + '.json, scripts/' + loc + '.json, the content graph and the published catalogue. Do not edit by hand.', locale: loc, packs: loc === 'fr' ? packs.map((p) => frPack(p, ['K', 'P'].includes(String(p.grade)))) : packs }, problems, notes };
 }
+// (fr-last, 2026-12-23, native reviewer) French typography once, when the file is made: no-break spaces and the typographic apostrophe in
+// every text of a pack; and in the grande section (and the petite and moyenne section) the script says « l’enfant », never « l’élève ».
+// The sheet's own title and instruction only get their spaces and apostrophes.
+const FR_SAID = new Set(['say', 'first', 'stuck', 'together', 'kit']), FR_SHOWN = new Set(['title', 'metaTitle', 'metaDescription', 'instruction']);
+const enfant = (s) => s.replace(/élève(s?)(?!\p{L})/gu, 'enfant$1').replace(/Élève(s?)(?!\p{L})/gu, 'Enfant$1');
+const frPack = (v, small, key) => { const { frSpaces } = require('../daily/fr-spaces.js'); return typeof v === 'string' ? (FR_SAID.has(key) ? frSpaces('fr', small ? enfant(v) : v) : FR_SHOWN.has(key) ? frSpaces('fr', v) : v) : Array.isArray(v) ? v.map((x) => frPack(x, small, key)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, frPack(x, small, k)])) : v; };
 const fileText = (f) => JSON.stringify(f, null, 1) + '\n';
 
 if (require.main === module) {
@@ -238,4 +250,4 @@ if (require.main === module) {
     console.log(loc + ': ' + file.packs.length + ' pack(s), ' + file.packs.reduce((n, p) => n + p.blocks.length, 0) + ' blocks → ' + path.relative(REPO, out));
   }
 }
-module.exports = { SCREENS, lessonsUpTo, lessonsOf, assemble, fileText, lessonPages };
+module.exports = { SCREENS, lessonsUpTo, lessonsOf, exitsOf, notExit, EXIT, assemble, fileText, lessonPages };

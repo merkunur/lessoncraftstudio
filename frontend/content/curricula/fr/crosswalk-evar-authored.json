@@ -1269,6 +1269,164 @@
     }
    ],
    "why": "The child says which right of the child is broken in a scene, who can help and the number of the help line and writes two adults it can tell. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "EV.M4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "EV.M5.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "EV.M5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "EV.M5.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says what a gesture means, hears a feeling in a voice and judges whether a face fits the words."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "EV.CP.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "EV.M5.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how it and a friend eat, travel, rest and greet, and tells a kind remark about a difference from an unkind one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "EV.M5.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells a compliment from another remark, chooses one that fits and draws a medal for a friend. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "EV.M5.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.M5.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what friends do for each other and with whom it does what, and draws someone who is important to it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "EV.M5.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE1.2.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "EV.CE2.2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what belongs to being in love, sees couples of every kind, judges true and false and learns to ask before touching someone. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "EV.M5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses with a small group what to make, shares the tasks, makes it and looks back."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "EV.CP.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads about a girl in a factory in 1870, tells then from now, reckons her hours, puts the laws of 1874 and 1901 in order and writes to the minister. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "EV.CE2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "EV.CE2.2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches words such as in love, married, living together, divorced and friends to people, tells a kind remark from an unkind one and writes a kind and honest answer to a love letter. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "EV.M4.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
   }
  }
 }

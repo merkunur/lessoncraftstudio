@@ -20,7 +20,10 @@ async function load(locale: string, slug: string) {
   if (!grade) return null;
   const mine = await myTeachingProps(locale);
   if (!mine || !mine.data.grades.some((g) => g.grade === grade) || !mine.hubTitle) return null;
-  return { mine, grade, heading: `${mine.gradeLabels[grade]}: ${mine.hubTitle}` };
+  // a language may write the heading itself (teachHeading, teachHeading_<grade>: French « Grande section : les séquences »)
+  const ui = mine.data.ui as unknown as Record<string, string>;
+  const own = ui[`teachHeading_${grade}`] ?? ui.teachHeading;
+  return { mine, grade, heading: own ? own.replace('{grade}', mine.gradeLabels[grade]) : `${mine.gradeLabels[grade]}: ${mine.hubTitle}` };
 }
 
 export async function generateMetadata({ params }: { params: { locale: string; grade: string } }): Promise<Metadata> {

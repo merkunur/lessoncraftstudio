@@ -50,7 +50,40 @@ const FAMILLES = {
   ],
 };
 const familles = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: FAMILLES, i18n: spec.i18n });
+// nl, 2026-12-23 (nl-defects): the Dutch school teaches the Schijf van Vijf (Voedingscentrum), not four food groups: three of its parts that a
+// child can sort by picture. No ham, bacon, muffin or bagel (outside the Schijf van Vijf); no milk (a drink to a child, dairy to the Schijf).
+const SCHIJF = {
+  bins: [
+    { key: 'green', label: { en: 'Vegetables and fruit', nl: 'Groente en fruit' } },
+    { key: 'carbs', label: { en: 'Bread, pasta, rice and potatoes', nl: 'Brood, pasta, rijst en aardappelen' } },
+    { key: 'protein', label: { en: 'Fish, eggs and dairy', nl: 'Vis, ei en zuivel' } },
+  ],
+  items: [
+    ...PLATE.items.filter((it) => it.bin === 'green'),
+    { theme: 'vegetables', noun: 'potato', bin: 'carbs' },
+    ...['pasta', 'bread', 'rice'].map((noun) => ({ theme: 'At the Supermarket', noun, bin: 'carbs' })),
+    ...['egg', 'fish'].map((noun) => ({ theme: 'At the Supermarket', noun, bin: 'protein' })),
+    ...['yoghurt', 'cheese'].map((noun) => ({ theme: 'breakfast', noun, bin: 'protein' })),
+  ],
+};
+const schijf = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: SCHIJF, i18n: spec.i18n });
+// no, 2026-12-23 (no-defects): the Norwegian school speaks of the plate model (Helsedirektoratet): a third vegetables and fruit, a third bread, pasta, rice or
+// potatoes, a third fish, egg, beans or meat. No bacon, ham, muffin or bagel; three groups a child can sort by picture.
+const TALLERKEN = {
+  bins: [
+    { key: 'green', label: { en: 'Vegetables and fruit', no: 'Grønnsaker, frukt og bær' } },
+    { key: 'carbs', label: { en: 'Bread, pasta, oatmeal and potatoes', no: 'Brød, pasta, havregrøt og poteter' } },
+    { key: 'protein', label: { en: 'Fish, eggs and cheese', no: 'Fisk, egg og ost' } },
+  ],
+  items: [
+    ...PLATE.items.filter((it) => it.bin === 'green'),
+    ...PLATE.items.filter((it) => it.bin === 'carbs'),
+    ...['egg', 'fish'].map((noun) => ({ theme: 'At the Supermarket', noun, bin: 'protein' })),
+    { theme: 'breakfast', noun: 'cheese', bin: 'protein' },
+  ],
+};
+const tallerken = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: TALLERKEN, i18n: spec.i18n });
 const fourGroups = spec.build;
-const OWN = { sv: plate, fr: familles };
+const OWN = { sv: plate, fr: familles, nl: schijf, no: tallerken };
 spec.build = function (coord, ctx) { const own = OWN[String(coord.locale || 'en').slice(0, 2)]; return own ? own.build(coord, ctx) : fourGroups.call(this, coord, ctx); };
 module.exports = spec;

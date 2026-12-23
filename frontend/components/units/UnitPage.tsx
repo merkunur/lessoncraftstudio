@@ -14,6 +14,7 @@ import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, gradeTexts, pageHref, pageThumb, paperHref, preschoolTexts, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { colon } from '@/lib/colon';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
@@ -47,8 +48,8 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
           <li key={i} className={`un-standard un-standard-${s.rel}`}>
             <span className="un-standard-rel">{label[s.rel]}</span>
             {byCode
-              ? <a className="un-standard-code un-standard-link" href={byCode}>{[s.framework, s.code].filter(Boolean).join(' ')}</a>
-              : <span className="un-standard-code">{[s.framework, s.code].filter(Boolean).join(' ')}</span>}
+              ? <a className="un-standard-code un-standard-link" href={byCode}>{/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')}</a>
+              : <span className="un-standard-code">{/^kerndoel /.test(s.code || '') ? s.code : [s.framework, s.code].filter(Boolean).join(' ')}</span>}
             {s.title ? (byTitle ? <a className="un-standard-title un-standard-link" href={byTitle}>{s.title}{s.goal ? ':' : ''}</a> : <span className="un-standard-title">{s.title}{s.goal ? ':' : ''}</span>) : null}
             {s.goal ? <span className="un-standard-title">{s.goal}</span> : null}
           </li>
@@ -65,7 +66,7 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
  * easier and the harder page, the screen task, the check-up page), day 3 acts on the check where the lesson has the
  * material for it.
  */
-function LessonDays({ lesson, ui, pair }: { lesson: UnitLesson; ui: UnitUi; pair?: number }) {
+function LessonDays({ lesson, ui, pair, locale }: { lesson: UnitLesson; ui: UnitUi; pair?: number; locale: string }) {
   // a planned school year (scripts/units/pacing.js): a lesson without days of its own says where it belongs
   const place = lesson.extra ? ui.lessonExtra : lesson.start ? lesson.start : lesson.withLesson ? fill(ui.lessonWith, { n: lesson.withLesson }) : null;
   if (place) return <div className="un-days un-days-one" data-lesson-days={0}><p className="un-days-line">{place}</p></div>;
@@ -99,7 +100,7 @@ function LessonDays({ lesson, ui, pair }: { lesson: UnitLesson; ui: UnitUi; pair
         {rows.map((d, i) => (
           <li key={i}>
             <span className="un-days-day">{fill(ui.dayWord, { n: i + 1 })}</span>
-            <span>{role(i) ? <b className="un-days-role">{role(i)}: </b> : null}{d.join(' · ')}</span>
+            <span>{role(i) ? <b className="un-days-role">{role(i)}{colon(locale)} </b> : null}{d.join(' · ')}</span>
           </li>
         ))}
       </ol>
@@ -142,7 +143,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: numbe
         <h3 id={`lesson-${lesson.n}-title`} className="un-lesson-title">{lesson.title}</h3>
         <p className="un-lesson-objective">{lesson.objective}</p>
         <Standards lesson={lesson} ui={ui} codeLinks={codeLinks} />
-        {lesson.week ? <ThemeWeek lesson={lesson} ui={ui} /> : <LessonDays lesson={lesson} ui={ui} pair={pair} />}
+        {lesson.week ? <ThemeWeek lesson={lesson} ui={ui} /> : <LessonDays lesson={lesson} ui={ui} pair={pair} locale={locale} />}
       </header>
 
       <div className="un-slots">

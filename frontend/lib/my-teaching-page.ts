@@ -30,10 +30,16 @@ export async function myTeachingProps(locale: string): Promise<MyTeachingProps |
   const axis = (taxonomy as unknown as { axes: Record<string, Record<string, { slug: Record<string, string> }>> }).axes['educational-level'];
   const gradeLabels: Record<string, string> = {}, topicHrefs: Record<string, string> = {}, subjectLabels: Record<string, string> = {}, teachHrefs: Record<string, string> = {};
   for (const g of data.grades) {
-    gradeLabels[g.grade] = LEVEL_KEY[g.grade] ? tLevel(LEVEL_KEY[g.grade]) : g.grade;
+    // the units strings may name a grade themselves (French: P is the petite and moyenne section, not the whole maternelle)
+    gradeLabels[g.grade] = unitUi?.[`gradeName_${g.grade}`] ? unitUi[`gradeName_${g.grade}`] : LEVEL_KEY[g.grade] ? tLevel(LEVEL_KEY[g.grade]) : g.grade;
     const slug = axis[LEVEL_AXIS[g.grade]]?.slug?.[locale];
     if (slug) { topicHrefs[g.grade] = `/${locale}/topic/${slug}`; teachHrefs[g.grade] = `/${locale}/teach/${slug}`; }
-    for (const s of g.subjects) subjectLabels[s.subject] = unitUi?.[`subject_${s.subject}`] || s.subject;
+    for (const s of g.subjects) {
+      subjectLabels[s.subject] = unitUi?.[`subject_${s.subject}`] || s.subject;
+      // the grande section, preschool: a subject has its own name there (subject_<subject>_<grade>), as on the unit pages
+      const own = unitUi?.[`subject_${s.subject}_${g.grade}`];
+      if (own) subjectLabels[`${s.subject}_${g.grade}`] = own;
+    }
   }
   return { data, gate, plan: tTier('name'), gradeLabels, subjectLabels, topicHrefs, teachHrefs, hubTitle: unitUi?.hubTitle || '' };
 }

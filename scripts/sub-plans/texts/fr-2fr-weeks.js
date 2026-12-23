@@ -8,7 +8,7 @@ const T = (say, first, stuck) => ({ say, first, stuck });
 const byType = {
   '2:spelling-rules': {
     'G2-052': T('« La lettre c et la lettre g changent de son selon la voyelle qui vient après. Avant d’écrire, posez le doigt sur cette voyelle. Ensuite, choisissez. »',
-      'Écrivez « facile » et « façade » au tableau. Demandez : « Quelle voyelle suit le c ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.',
+      'Écrivez au tableau « facile » et « façade » si la fiche travaille la lettre c, « givre » et « gomme » si elle travaille la lettre g. Demandez : « Quelle voyelle suit ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.',
       'L’élève entoure la voyelle qui suit le trou, puis relit la règle : cette voyelle est-elle dans la liste ? Il lit enfin le mot entier pour entendre s’il sonne juste.'),
   },
   '2:question-words': {

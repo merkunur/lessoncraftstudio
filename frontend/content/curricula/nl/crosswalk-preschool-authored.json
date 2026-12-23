@@ -6151,6 +6151,548 @@
     }
    ],
    "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.15.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.15.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.22.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child goes outside, colours what it saw, heard, felt and smelled, draws its finest find and shows it in the circle."
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.13.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the way of milk and of bread in order from the cow and the field to the table and finds where cheese, butter, honey, jam and crisps begin."
+  },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.11.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.11.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.20.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches and draws the sun low, high and low again and the moon at night, and tells the light summer evening from the dark winter one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.17.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches heart, lungs, stomach, muscles, knee and elbow to what they do and finds what goes faster after running."
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.17.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.16.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child finds the part of an animal that does the same job as its own mouth, foot, hand, ear or sweater and says what an animal has that it does not have."
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.19.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says who helps when (family doctor, dentist, youth doctor, hospital), names the tools of the doctor and draws its own visit. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the hatching of a chick in order and tells which animals come from an egg and which from the belly of the mother."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.18.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches mothers and young, a woman and her baby among them, and puts in order how a baby grows in the belly, is born and takes its first steps."
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.24.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tests a winding crane it built itself, finds things with a hinge and draws its own crane. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.13.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.13.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.4.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches a parcel van, a truck, a train, a water pipe, a power cable and the internet to what they carry and colours pipe and cable. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.10.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child recognises high water at the dike, a whirlwind and the crack of an earthquake, says what helps and draws a strong dike."
+  },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.11.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child asks children in the group for their name and what they like, tallies the answers and finds who likes the same."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.8.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.12.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.TAAL.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what a gesture means, hears a feeling in a voice and judges whether a face fits the words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.8.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts stop, think and do in order, chooses the considered act in a scene and says what to do while it has to wait. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.8.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what we do now when something changes, compares the day cards of yesterday and today and draws tomorrow. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.11.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.11.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.12.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells how it and a friend eat, travel, rest and greet, and tells a kind remark about a difference from an unkind one. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.10.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells a compliment from another remark, chooses one that fits and draws a medal for a friend."
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child puts the arrival of the boat, the shoe, the evening of presents and the leaving in order, says what belongs to the feast and draws a present for a friend."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.4.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what friends do for each other and with whom it does what, and draws someone who is important to it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.OJW.3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what belongs to being in love, sees couples of every kind, judges true and false and learns to ask before touching someone. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.5.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child chooses with a small group what to make, shares the tasks, makes it and looks back. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.11.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child draws the groups it belongs to (home, class, club) and says who helps or leads there. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.12.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.14.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.7.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.13.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.9.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says what happens next, matches an act to its consequence, puts pictures in order and makes a choice of its own. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child sorts rules by home, school and street, finds the ones that hold at home and at school and draws a rule of its own."
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts a move in order, says what comes along and how it feels, and draws the old and the new house. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.6.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "JK.K.SEO.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says for what one goes to which place in the neighbourhood, asks four children what they like and draws an outing. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.12.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child matches the fire brigade, the police and the ambulance to their numbers, tells which situations need a call and practises what to say."
   }
  }
 }

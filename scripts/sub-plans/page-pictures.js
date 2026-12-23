@@ -24,6 +24,8 @@ const SEEN = {
   'word-building-k224-5': ['dog', 'fig', 'bun'], 'word-building-k231-2': ['fig'], 'word-building-k231-3': ['ham', 'jar', 'arm'], 'word-building-k231-4': ['bun'],
   'articles-animals-k306': ['pig'], 'articles-food-bw-2-k306-2': ['avocado'], 'beginning-sounds-k228-2': ['bun', 'bread'], 'science-match-k205': ['calf', 'chick', 'hen'],
   'sound-boxes-things-that-fly-g1312-2': ['jet', 'seagull'], 'sound-boxes-camping-g1312-5': ['boots', 'vest'], 'digraphs-g1493': ['snail'], 'digraphs-g1493-3': ['flute', 'snorkel'],
+  // (sv-fr-defects-3, 2026-12-23: seen on the live sheets)
+  'phonological-awareness-k227-4': ['pig'], 'rhyming-words-k352-6-at': ['coat', 'snail', 'stamp'], 'letter-of-the-week-k328-10-g': ['jellyfish', 'jar', 'globe', 'guitar'], 'rhyming-words-g1309-4-at': ['stamp'], 'phonological-awareness-g1495-4': ['fish'], 'phonological-awareness-k233-5': ['grater'],
   'vara-sinnen-k355': ['nose'], 'vara-sinnen-k355-3': ['nose'], 'vara-sinnen-k355-4': ['nose'], 'vara-sinnen-k355-5': ['nose'], 'vara-sinnen-k355-6': ['nose'], 'vara-sinnen-g1360': ['nose'],
 };
 // the English week days, the German week lessons (Stage F-5) and the Swedish week lessons (2026-12-09): picture words in the language of the pack

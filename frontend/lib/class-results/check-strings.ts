@@ -97,7 +97,7 @@ export const CHECK_STRINGS: Record<string, CheckStrings> = {
     hintWrite: 'Tik op een vakje en schrijf.', hintTap: 'Tik op je antwoord.',
     erase: 'Wissen', ok: 'OK', space: 'Spatie', partOf: 'Deel {n} van {m}',
     loading: 'Even geduld…', error: 'Dat lukte niet. Tik om het opnieuw te proberen.',
-    notOpen: 'Deze toets is nu niet open.', askTeacher: 'Vraag het aan je juf of meester.',
+    notOpen: 'Deze pagina is nu niet open.', askTeacher: 'Vraag het aan je juf of meester.',
   },
   da: {
     next: 'Næste', back: 'Tilbage', finish: 'Jeg er færdig',
@@ -113,7 +113,7 @@ export const CHECK_STRINGS: Record<string, CheckStrings> = {
     hintWrite: 'Trykk på en rute, og skriv.', hintTap: 'Trykk på svaret ditt.',
     erase: 'Visk ut', ok: 'OK', space: 'Mellomrom', partOf: 'Del {n} av {m}',
     loading: 'Et øyeblikk …', error: 'Det virket ikke. Trykk for å prøve igjen.',
-    notOpen: 'Denne kartleggingen er ikke åpen akkurat nå.', askTeacher: 'Si fra til en voksen.',
+    notOpen: 'Denne siden er ikke åpen akkurat nå.', askTeacher: 'Si fra til en voksen.',
   },
   fi: {
     next: 'Seuraava', back: 'Takaisin', finish: 'Olen valmis',

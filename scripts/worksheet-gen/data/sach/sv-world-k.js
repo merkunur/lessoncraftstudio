@@ -108,7 +108,7 @@ B.MOVECARDS = [
 /* ---------------------------------------------------------------- ljus, rymd, magneter */
 B.SHINES = [x('ficklampan', 'obj:ficklampa'), x('stearinljuset', 'christmas/candle'), x('lampan', 'obj:lampa'), x('lägerelden', 'camping/campfire'), x('solen', 'obj:sol'), x('stjärnorna', 'obj:stjarnor'), x('lyktan', 'camping/lantern')];
 B.NOTSHINE = [x('boken', 'classroom/book'), x('nallen', 'toys/teddy_bear'), x('stenen', 'obj:stenar'), x('mössan', 'accessories/beanie'), x('stolen', 'furniture/chair'), x('äpplet', 'fruits/apple')];
-B.ONLYBACK = [x('reflexen', 'su/refleks'), x('månen', 'obj:manen')];
+B.ONLYBACK = [x('reflexen', 'obj:reflexlugn'), x('månen', 'obj:manen')];
 B.SHADOWS = [
   [x('katten', 'animals/cat'), x('hunden', 'animals/dog'), x('räven', 'animals/fox')], [x('cykeln', 'vehicles/bicycle'), x('bilen', 'vehicles/car'), x('bussen', 'vehicles/bus')],
   [x('ekorren', 'su/ekorre'), x('haren', 'su/hare'), x('musen', 'forest creatures/mouse')], [x('nyckeln', 'around the house/key'), x('saxen', 'classroom/scissors'), x('skeden', 'kitchen tools/spoon')],
@@ -366,7 +366,7 @@ B.WINTER.why = [
   { pic: 'animals/moose', q: 'Hur klarar älgen sig när gräset är under snön?', right: 'Den äter kvistar från träden.', wrong: ['Den går i ide och sover till våren.', 'Den äter snö och is.'] },
 ];
 B.HARVEST.list.push(x('löken', 'At the Supermarket/onion', { c: 0 }), x('pastan', 'su/spaghetti', { c: 2, gj: 'gjord', note: 'Mjölet kommer från sädeskornen på åkern.' }));
-B.LEGS.list.push(x('biet', 'su/honungsbi', { c: 1 }), x('gräshoppan', 'forest creatures/grasshopper', { c: 1 }), x('lockespindeln', 'obj:lockespindel', { c: 2 }), x('tusenfotingen', 'insects and bugs/millipede', { c: 3 }));
+B.LEGS.list.push(x('biet', 'su/honungsbi', { c: 1 }), x('gräshoppan', 'forest creatures/grasshopper', { c: 1 }), x('lockespindeln', 'obj:lockespindel', { c: 2 }), x('tusenfotingen', 'obj:tusenfoting5', { c: 3 }));
 B.SAFEFOOD.push(x('vindruvorna', 'At the Supermarket/grapes'), x('melonen', 'At the Supermarket/melon'), x('broccolin', 'vegetables/broccoli'), x('kålen', 'vegetables/cabbage'));
 B.ALLERGY = [
   { id: 'mjolk', name: 'Ella', tal: 'mjölk', pic: 'At the Supermarket/milk', easy: [x('osten', 'At the Supermarket/cheese'), x('yoghurten', 'breakfast/yoghurt')], hid: [x('glassen', 'beach/ice_cream'), x('smöret', 'At the Supermarket/butter'), x('yoghurten', 'breakfast/yoghurt'), x('osten', 'At the Supermarket/cheese')], why: 'Ost, smör, yoghurt och glass görs av mjölk.' },

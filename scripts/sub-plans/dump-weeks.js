@@ -50,7 +50,7 @@ for (const p of packs) {
   if (head !== grade) { grade = head; L.push('', '=================== ' + head + ' ===================='); }
   L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks' + (LESSONS ? ' · meta title: ' + p.metaTitle + ' · meta description: ' + p.metaDescription : ''));
   for (const b of p.blocks) {
-    const t = b.type + (b.level ? '+' : '');
+    const t = b.type + (b.level === 'hard' ? '+' : '');
     // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
     if (b.spare) L.push('  ' + (loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
     if (b.pause) L.push((loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);

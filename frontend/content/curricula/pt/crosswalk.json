@@ -1017,6 +1017,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "EF01MA02",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2821,6 +2831,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "EF02MA08",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3380,6 +3400,21 @@
      "id": "EF03MA09",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "EF05MA14",
+     "rel": "prepares",
+     "grade": "5"
+    },
+    {
+     "id": "EF05MA15",
+     "rel": "prepares",
+     "grade": "5"
     }
    ],
    "by": "authored"
@@ -7366,6 +7401,16 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "EI03ET04",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7417,6 +7462,16 @@
    ],
    "by": "authored"
   },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "EF01CI02",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:joints-where-i-bend": {
    "rows": [
     {
@@ -7461,6 +7516,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -7502,6 +7567,10 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "none": "no skill of the BNCC registered here asks for high water, whirlwinds and earthquakes",
    "by": "authored"
   },
   "K:wind-watch": {
@@ -7555,6 +7624,16 @@
      "rel": "teaches",
      "grade": "P"
     },
+    {
+     "id": "EF02CI04",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
     {
      "id": "EF02CI04",
      "rel": "prepares",
@@ -7634,6 +7713,21 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "EF01GE05",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF03CI08",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -7696,6 +7790,16 @@
   },
   "K:electricity-detectives": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "EF02GE03",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:body-needs": {
@@ -7778,6 +7882,31 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "EF03CI05",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "EF03CI05",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "EI03ET06",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7823,6 +7952,16 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "EF02CI02",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "K:follow-a-build-sheet": {
@@ -9005,6 +9144,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -9112,6 +9271,21 @@
      "id": "EF04CI03",
      "rel": "prepares",
      "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "EF03GE09",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "EF03GE10",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9598,12 +9772,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "none": "no skill of the BNCC registered here asks for the Netherlands on the map of Europe",
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "EF01GE03",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:homes-near-school": {
@@ -9624,6 +9812,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "EI03EO03",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03ET04",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -9635,6 +9838,21 @@
      "id": "EF01HI02",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "EF01HI03",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF02HI01",
+     "rel": "prepares",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9653,6 +9871,16 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:songs-from-around-the-world": {
@@ -9744,6 +9972,21 @@
   },
   "K:class-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "EF01HI04",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "EF01GE04",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:take-turns-share": {
@@ -9906,6 +10149,20 @@
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "EF02HI03",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:emergency-numbers": {
+   "none": "no skill of the BNCC registered here asks for the three emergency numbers and what to say when calling",
    "by": "authored"
   },
   "1:map-key": {
@@ -10855,6 +11112,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "EF03GE06",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10915,6 +11212,20 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "EF03GE04",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "none": "no skill of the BNCC registered here asks for the flood of 1953 and the works that protect the coast",
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -11047,6 +11358,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:war-and-liberation": {
+   "none": "no skill of the BNCC registered here asks for the Second World War in the Netherlands",
+   "by": "authored"
+  },
   "3:who-made-a-source": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11134,8 +11449,33 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "EF03HI12",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "EF04HI07",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "EF04GE08",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -11262,12 +11602,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "none": "no skill of the BNCC registered here asks for the Stone Age and its graves",
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
    "by": "authored"
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "no skill of the BNCC registered here asks for the Romans at the border on the Rhine",
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "none": "no skill of the BNCC registered here asks for life in a castle of the Middle Ages",
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -11573,6 +11925,10 @@
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "none": "no skill of the BNCC registered here asks for who helps when a child is ill",
    "by": "authored"
   },
   "K:bug-bites-and-head-lice": {
@@ -12264,6 +12620,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "none": "no skill of the BNCC registered here asks for signs and right of way for a child on a bicycle",
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12478,6 +12838,10 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "none": "no skill of the BNCC registered here asks for the kinds of relationships between people",
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -12890,6 +13254,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "none": "no skill of the BNCC registered here asks for the consequence of an own choice",
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12934,6 +13302,36 @@
    ],
    "by": "authored"
   },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "EI03EO07",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "EI03EO07",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12952,6 +13350,90 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "none": "no skill of the BNCC registered here asks for coping with a change in the day",
+   "by": "authored"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "EI03EO04",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EO05",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "EI03EO06",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EO01",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "EI03EO01",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "EI03CG01",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "EI03EO03",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "EI03EO03",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EO01",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "1:what-is-right": {

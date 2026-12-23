@@ -34,7 +34,7 @@
    "standards": {
     "slug": "kompetansemal-matematikk-1-3-trinn",
     "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
-    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.59dd7d6e.webp",
     "width": 640,
     "height": 828
    }
@@ -71,7 +71,7 @@
    "standards": {
     "slug": "kompetansemal-matematikk-1-3-trinn",
     "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
-    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.59dd7d6e.webp",
     "width": 640,
     "height": 828
    }
@@ -108,9 +108,25 @@
    "standards": {
     "slug": "kompetansemal-matematikk-1-3-trinn",
     "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
-    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.59dd7d6e.webp",
     "width": 640,
     "height": 828
+   }
+  },
+  "P": {
+   "unit": {
+    "slug": "velkommen-i-barnehagen-tilvenning",
+    "title": "Velkommen i barnehagen",
+    "src": "/teaching-looks/no/gp-unit.8743807d.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "arsplan-temaer-barnehagen-3-5-ar",
+    "title": "Temaåret i barnehagen",
+    "src": "/teaching-looks/no/gp-plan.6fd2b645.webp",
+    "width": 640,
+    "height": 906
    }
   },
   "K": {
@@ -124,7 +140,7 @@
    "pack": {
     "slug": "vikartime-matematikk-skolestart-starten-av-skolearet",
     "title": "Vikaropplegg i matematikk før skolestart: starten av barnehageåret",
-    "src": "/teaching-looks/no/gk-pack.cd4f1c54.webp",
+    "src": "/teaching-looks/no/gk-pack.9974c7e3.webp",
     "width": 640,
     "height": 906
    },
@@ -138,14 +154,14 @@
    "check": {
     "slug": "storrelse-og-plassering-skolestart",
     "title": "Størrelse og plassering",
-    "src": "/teaching-looks/no/gk-check.2cfe0c38.webp",
+    "src": "/teaching-looks/no/gk-check.2c1a5429.webp",
     "width": 640,
     "height": 906
    },
    "standards": {
     "slug": "kompetansemal-matematikk-1-3-trinn",
     "title": "Kompetansemål i matematikk etter 2. og 3. trinn, med våre økter",
-    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.909d2555.webp",
+    "src": "/teaching-looks/no/standards-kompetansemal-matematikk-1-3-trinn.59dd7d6e.webp",
     "width": 640,
     "height": 828
    }

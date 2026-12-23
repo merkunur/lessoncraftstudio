@@ -111,9 +111,9 @@ module.exports = {
      "stuck": "L’élève vérifie trois endroits avec le doigt : le premier mot, les prénoms, la fin. Il ne copie qu’ensuite."
     },
     "G2-311": {
-     "say": "« Deux phrases sont collées. Trouvez où la première s’arrête. L’une raconte, l’autre pose une question : écoutez-les bien dans votre tête. »",
+     "say": '« Deux phrases sont collées. Trouvez où la première s’arrête. Attention : parfois l’une pose une question, parfois les deux racontent. Écoutez-les bien dans votre tête. »',
      "first": "Dites d’une traite : « il fait froid veux-tu rentrer ». La classe lève la main à l’endroit de la coupure, puis choisit les signes. Écrivez les deux phrases avec leurs majuscules.",
-     "stuck": "L’élève lit tout bas et fait une barre au crayon là où sa voix s’arrête. Il cherche quelle moitié attend une réponse."
+     "stuck": 'L’élève lit tout bas et fait une barre au crayon là où sa voix s’arrête. Pour chaque phrase, il se demande : est-ce que j’attends une réponse ?'
     }
    }
   },
@@ -592,12 +592,12 @@ module.exports = {
    }
   },
   "3:proofread-own-text": {
-   "say": "« Vous êtes le détective : les erreurs sont dans les accords. Cherchez une seule sorte d’erreur à la fois, les noms d’abord, les verbes ensuite. »",
+   "say": '« Vous êtes le détective et la grille est en haut de la page. Cherchez une seule sorte d’erreur à la fois : les noms d’abord, les verbes ensuite, puis le reste de la grille. »',
    "first": "Écrivez « Les voisin arrive. » La classe trouve les deux oublis et dit quel mot donne l’indice : « Les ». Corrigez avec une couleur.",
    "stuck": "L’élève relit une seule phrase, un doigt sous chaque mot. À chaque nom, il se demande : un ou plusieurs ? À chaque verbe : qui est-ce qui ?",
    "byType": {
     "G3-668": {
-     "say": "« Vous êtes le détective : les erreurs sont dans les accords. Cherchez une seule sorte d’erreur à la fois, les noms d’abord, les verbes ensuite. »",
+     "say": '« Vous êtes le détective et la grille est en haut de la page. Cherchez une seule sorte d’erreur à la fois : les noms d’abord, les verbes ensuite, puis le reste de la grille. »',
      "first": "Écrivez « Les voisin arrive. » La classe trouve les deux oublis et dit quel mot donne l’indice : « Les ». Corrigez avec une couleur.",
      "stuck": "L’élève relit une seule phrase, un doigt sous chaque mot. À chaque nom, il se demande : un ou plusieurs ? À chaque verbe : qui est-ce qui ?"
     }

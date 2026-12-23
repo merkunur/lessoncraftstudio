@@ -42,7 +42,7 @@ module.exports = (K) => {
     ins: ['Let i skogen. Kryss av det du finner. Tegn det fineste funnet.', 'Bruk bildenøkkelen ute. Kryss av det dere finner. Hva er det? Kryss av.', 'Skriv hva du finner og hvor. Tenk etter og kryss av.'],
     how: 'Del klassen i lag på tre. Hvert lag har et tau på fem meter som de legger i en ring. De leter bare inne i ringen, så rekker de å se nøye.',
     know: 'En art er en type levende vesen, for eksempel ekorn, gran eller skogmaur. Hvor mange arter dere finner, kommer an på stedet, været og årstida. Derfor finnes det ikke ett riktig svar på jakta.',
-    safe: 'Vi lar dyr og fuglereir være i fred. Vi smaker ikke på sopp eller bær uten at en voksen har sagt ja. Sjekk for flått etter turen.',
+    safe: 'Vi lar dyr og fuglereir være i fred. Vi smaker aldri på sopp, og bær spiser vi bare når en voksen har sagt ja. Sjekk for flått etter turen.',
     lv: (lv, c) => {
       const A = [['su/mossa', 'mose'], ['su/blabarsris', 'blåbærlyng'], ['su/myrstack', 'maurtue'], ['su/grankotte', 'grankongle'], ['w:tallkotte', 'furukongle'], ['su/bjorklov', 'bjørkeblad'], ['forest creatures/spider', 'edderkopp'], ['su/snigel', 'snegle'], ['su/ronnbar', 'rognebær'], ['su/karljohan', 'sopp']];
       const q = [['Den er grønn og myk og ligger på steiner og røtter.', 'mose', ['maurtue', 'grankongle']], ['Mange små dyr har bygd den av barnåler.', 'maurtue', ['mose', 'rognebær']], ['Den har åtte bein og spinner tråd.', 'edderkopp', ['snegle', 'maur']], ['Den har hatt og stilk, men er ikke en plante.', 'sopp', ['blåbærlyng', 'mose']], ['Den kryper sakte og lager slim.', 'snegle', ['edderkopp', 'maur']], ['Bærene er røde og sitter i klaser på et tre.', 'rognebær', ['blåbær', 'einebær']]];

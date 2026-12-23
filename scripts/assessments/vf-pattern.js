@@ -6,8 +6,14 @@
  *   - never alternate, not even for four sentences (vfvf), and never repeat a pattern of three (vvfvvf), never stand in two blocks (vvvfff), never four the same in a row;
  *   - and form B is neither form A over again nor its exact opposite, in the unit checks and in the checks of the year.
  * The right places of the questions follow the same idea: no row in one place, none that turns 1 2 3 1 2 3.
+ * And the words must not give the answer away (batch no-units-world-1, 2026-12-23): « alle, alltid, aldri, bare, må, helt » and their like
+ * (SIGNAL below, per language) may not stand far more often in the false sentences than in the true ones: a child who answers « false » at every
+ * such word would be right without knowing the subject. Fault: the share among the false sentences is more than 2.5 times the share among the
+ * true ones, and there are at least 8 such false sentences. Measured over all checks of the run together, not check by check.
  *
  *   node scripts/assessments/vf-pattern.js [--dir=out/assessments/fr] [--ids='^fr[123]-(sci|soc)-|^year-[123]-(science|social)-']      reads the dump.json of the built checks
+ *   node scripts/assessments/vf-pattern.js --dir=out/assessments/no --ids='^no1-(nat|sam|krle)-'      any language whose sentences are answered vrai / faux, sant / usant, stämmer / stämmer inte, waar / niet waar
+ *   node scripts/assessments/vf-pattern.js --signals[=no,sv,nl,fr] [--md=<file>]      only the signal words, over every built check of these languages; --list also prints the sentences
  *   node scripts/assessments/vf-pattern.js --poison      plants each fault in the built rows and expects it to be found
  */
 'use strict';
@@ -44,14 +50,58 @@ function rowBad(r) {
   if (longest(r) > 2) return 'three right answers in the same place in a row';
   return '';
 }
-module.exports = { vfBad, pairBad, rowBad };
+const YES = /^(vrai|sant|stämmer|waar)$/, NO = /^(faux|usant|stämmer inte|niet waar)$/;
+/** words that sound like « false » to a child: everything, never, only, must, wholly */
+const SIGNAL = {
+  no: ['alle', 'all', 'alt', 'alltid', 'aldri', 'bare', 'kun', 'må', 'helt', 'ingen'],
+  sv: ['alla', 'all', 'allt', 'alltid', 'aldrig', 'bara', 'endast', 'måste', 'helt', 'ingen', 'inga'],
+  nl: ['alle', 'alles', 'iedereen', 'altijd', 'nooit', 'alleen', 'enkel', 'moet', 'moeten', 'helemaal', 'niemand'],
+  fr: ['tous', 'toutes', 'tout', 'toute', 'toujours', 'jamais', 'seulement', 'uniquement', 'doit', 'doivent', 'aucun', 'aucune', 'complètement', 'entièrement'],
+};
+const SHARE = 2.5, CASES = 8;
+const signalOf = (text, loc) => (String(text).toLowerCase().replace(/[\u2060\u00ad]/g, '').match(/[\p{L}]+/gu) || []).filter((w) => (SIGNAL[loc] || []).includes(w));
+/** sentences [{ text, yes }] of one language → { yes: [with a signal word, all], no: […], bad: '' or what is wrong } */
+function signalCount(list, loc) {
+  const n = { yes: [0, 0], no: [0, 0], words: {} };
+  for (const x of list) { const c = n[x.yes ? 'yes' : 'no'], w = signalOf(x.text, loc); c[1]++; if (w.length) c[0]++; for (const k of new Set(w)) (n.words[k] = n.words[k] || [0, 0])[x.yes ? 0 : 1]++; }
+  const s = (c) => (c[1] ? c[0] / c[1] : 0); n.shareYes = s(n.yes); n.shareNo = s(n.no);
+  n.bad = n.no[0] >= CASES && n.shareNo > SHARE * n.shareYes ? 'signal words (' + SIGNAL[loc].slice(0, 6).join(', ') + ' …) stand in ' + n.no[0] + ' of ' + n.no[1] + ' false sentences but only in ' + n.yes[0] + ' of ' + n.yes[1] + ' true ones' : '';
+  return n;
+}
+/** the sentences to judge of every built check under dir (and dir/year) whose id fits */
+function sentences(dir, ids) {
+  const out = [], list = (d) => (fs.existsSync(d) ? fs.readdirSync(d) : []);
+  for (const [d, sub] of [[dir, ''], [path.join(dir, 'year'), 'year/']]) for (const u of list(d).filter((x) => ids.test(x)).sort()) {
+    const f = path.join(d, u, 'dump.json'); if (!fs.existsSync(f)) continue;
+    for (const p of JSON.parse(fs.readFileSync(f, 'utf8')).parts) for (const form of ['formA', 'formB']) for (const c of p[form] || []) if (YES.test(c.answer) || NO.test(c.answer)) out.push({ id: sub + u, form: form.slice(-1), text: String(c.text || '').replace(/ (sant usant|usant sant|vrai faux|waar niet waar|stämmer stämmer inte)$/, ''), yes: YES.test(c.answer) });
+  }
+  return out;
+}
+module.exports = { vfBad, pairBad, rowBad, SIGNAL, signalOf, signalCount, sentences };
 if (require.main === module) {
   const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
   const dir = path.resolve(arg('dir', path.join(__dirname, '..', '..', 'out', 'assessments', 'fr'))), ids = new RegExp(arg('ids', '^fr[123]-(sci|soc)-|^year-[123]-(science|social)-'));
+  const loc = (/(?:^|[\\/])(no|sv|nl|fr)$/.exec(dir) || [])[1];
+  const sig = process.argv.find((x) => /^--signals(=|$)/.test(x));
+  if (sig) {
+    const root = path.join(__dirname, '..', '..', 'out', 'assessments'), langs = (sig.split('=')[1] || 'no,sv,nl,fr').split(','), pc = (x) => (100 * x).toFixed(1) + ' %', md = [];
+    let faults = 0;
+    for (const l of langs) {
+      const all = sentences(path.join(root, l), /./), n = signalCount(all, l); if (n.bad) faults++;
+      console.log(l + ': true ' + n.yes.join(' of ') + ' (' + pc(n.shareYes) + '), false ' + n.no.join(' of ') + ' (' + pc(n.shareNo) + ')' + (n.bad ? '  FAIL' : '  ok'));
+      const g = {}; for (const x of all) { const k = x.id.replace(/^(year\/year-[^-]+-[^-]+).*$/, '$1').replace(/^([a-z]+\d?|[a-z]+-\d)-([a-z]+)-.*$/, '$1-$2'); (g[k] = g[k] || []).push(x); }
+      md.push({ l, n, checks: new Set(all.map((x) => x.id)).size, groups: Object.entries(g).map(([k, v]) => [k, signalCount(v, l)]), hits: all.filter((x) => !x.yes && signalOf(x.text, l).length) });
+      if (process.argv.includes('--list')) md[md.length - 1].hits.forEach((x) => console.log('  ' + x.id + ' ' + x.form + ' ' + x.text));
+    }
+    const file = arg('md', ''); if (file) fs.writeFileSync(file, ['# Signal words in the sentences to judge (true or false)', '', 'Written by `node scripts/assessments/vf-pattern.js --signals --md=<file>` over the built checks in `out/assessments/<language>`. Fault: the share among the false sentences is more than ' + SHARE + ' times the share among the true ones, with at least ' + CASES + ' cases.', '', '| language | checks with such sentences | true with a signal word | false with a signal word | ratio | rule |', '|---|---|---|---|---|---|',
+      ...md.map((m) => `| ${m.l} | ${m.checks} | ${m.n.yes[0]} of ${m.n.yes[1]} (${pc(m.n.shareYes)}) | ${m.n.no[0]} of ${m.n.no[1]} (${pc(m.n.shareNo)}) | ${m.n.shareYes ? (m.n.shareNo / m.n.shareYes).toFixed(1) : '-'} | ${m.n.bad ? 'FAULT' : 'ok'} |`),
+      ...md.flatMap((m) => ['', '## ' + m.l, '', 'Words, true / false: ' + (Object.entries(m.n.words).sort((a, b) => b[1][1] - a[1][1]).map(([w, c]) => w + ' ' + c.join('/')).join(', ') || 'none'), '', '| checks | true | false | rule |', '|---|---|---|---|', ...m.groups.map(([k, n]) => `| ${k} | ${n.yes.join(' of ')} | ${n.no.join(' of ')} | ${n.bad ? 'FAULT' : 'ok'} |`), '', ...(m.n.bad || m.groups.some((x) => x[1].bad) ? ['False sentences with a signal word:', '', ...m.hits.map((x) => `- ${x.id} ${x.form}: ${x.text}`)] : [])]), ''].join('\n'));
+    process.exit(faults ? 1 : 0);
+  }
   const rows = [], list = (d) => (fs.existsSync(d) ? fs.readdirSync(d) : []);
   for (const [d, sub] of [[dir, ''], [path.join(dir, 'year'), 'year/']]) for (const u of list(d).filter((x) => ids.test(x)).sort()) {
     const f = path.join(d, u, 'dump.json'); if (!fs.existsSync(f)) continue;
-    const j = JSON.parse(fs.readFileSync(f, 'utf8')), row = (form) => j.parts.flatMap((p) => (p[form] || []).map((c) => c.answer).filter((a) => /^(vrai|faux)$/.test(a)).map((a) => a === 'vrai'));
+    const j = JSON.parse(fs.readFileSync(f, 'utf8')), row = (form) => j.parts.flatMap((p) => (p[form] || []).map((c) => c.answer).filter((a) => YES.test(a) || NO.test(a)).map((a) => YES.test(a)));
     rows.push({ id: sub + u, A: row('formA'), B: row('formB') });
   }
   const run = (l) => l.flatMap((c) => [['A', vfBad(c.A)], ['B', vfBad(c.B)], ['A and B', pairBad(c.A, c.B)]].filter((x) => x[1]).map(([f, m]) => c.id + ' ' + f + ' ' + [c.A, c.B].map((r) => r.map((x) => (x ? 'v' : 'f')).join('')).join(' | ') + ': ' + m));
@@ -63,8 +113,15 @@ if (require.main === module) {
       const l = rows.map((c) => ({ ...c, A: c.A.slice(), B: c.B.slice() })), base = run(l).length; spoil(l[at]); const hit = run(l).some((m) => m.startsWith(l[at].id + ' ') && m.includes(says));
       console.log((hit ? 'caught ' : 'MISSED ') + says + ' in ' + l[at].id); if (!hit) missed++;
     }
+    if (loc) {
+      // every false sentence without a signal word gets one: the rule must see it; true and false alike: it must stay quiet
+      const all = sentences(dir, ids), w = SIGNAL[loc][3], odd = signalCount(all.map((x) => (x.yes ? { ...x, text: x.text.replace(/[\p{L}]+/gu, (y) => (SIGNAL[loc].includes(y.toLowerCase()) ? 'x' : y)) } : { ...x, text: x.text + ' ' + w })), loc), even = signalCount(all.map((x) => ({ ...x, text: x.text + ' ' + w })), loc);
+      console.log((odd.bad ? 'caught ' : 'MISSED ') + 'a signal word in every false sentence (' + loc + ')'); if (!odd.bad) missed++;
+      console.log((even.bad ? 'WRONGLY FOUND ' : 'quiet at ') + 'a signal word in every sentence, true and false (' + loc + ')'); if (even.bad) missed++;
+    }
     process.exit(missed ? 1 : 0);
   }
-  const bad = run(rows); bad.forEach((m) => console.log('FAIL ' + m)); console.log(rows.length + ' checks, ' + rows.reduce((n, c) => n + c.A.length + c.B.length, 0) + ' sentences, ' + bad.length + ' faults');
+  const bad = run(rows); if (loc) { const n = signalCount(sentences(dir, ids), loc); if (n.bad) bad.push(loc + ': ' + n.bad); }
+  bad.forEach((m) => console.log('FAIL ' + m)); console.log(rows.length + ' checks, ' + rows.reduce((n, c) => n + c.A.length + c.B.length, 0) + ' sentences, ' + bad.length + ' faults');
   process.exit(bad.length || !rows.length ? 1 : 0);
 }

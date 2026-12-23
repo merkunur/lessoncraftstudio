@@ -23,7 +23,7 @@ const byType = {
       'L’élève cherche d’abord le tout début et la toute fin. Il place ensuite ce qui se passe entre les deux.'),
   },
   'K:pre-writing-strokes': {
-    'K-247': T('« Partez du point orange et suivez la flèche. Avancez doucement, sans lever le crayon, puis continuez la ligne jusqu’au bout. »',
+    'K-247': T('« Partez du point orange et suivez la flèche. Repassez chaque motif doucement, l’un après l’autre, jusqu’au bout de la ligne. »',
       'Tracez le premier motif en grand au tableau, en partant de la gauche. La classe le trace en l’air avec le doigt avant de prendre le crayon.',
       'L’élève suit d’abord la ligne avec le doigt. Rappelez-lui de tourner un peu sa feuille et de laisser le bras avancer avec la main.'),
     'G1-433': T('« Des animaux se cachent dans ce dessin. Cherchez-les avec les yeux, puis repassez sur leurs pointillés. Quand tout est trouvé, vous pouvez colorier. »',
@@ -70,7 +70,7 @@ const byType = {
       'Soulignez avec l’élève deux mots importants de la phrase. Il regarde ensuite toutes les images avant de choisir.'),
   },
   '1:spell-picture-words': {
-    'G1-303': T('« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre. Écrivez le mot, puis comptez ses lettres. »',
+    'G1-303': T('« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre : écrivez une lettre dans chaque case, puis relisez le mot. »',
       'Dites les noms des images avec la classe. Faites le premier mot ensemble : dites-le lentement, écrivez-le au tableau et comptez les lettres avec les cases.',
       'S’il reste une case vide, demandez : « Est-ce qu’il y a une lettre que l’on n’entend pas ? » L’élève peut chercher le mot sur les affiches de la classe.'),
     'G1-291': T('« Dites le nom de l’image. La première lettre est déjà là. Écrivez la suite du mot sur la ligne. »',
@@ -90,7 +90,7 @@ const byType = {
       'Écrivez un prénom de la classe au tableau. Frappez-le, puis dessinez un arc sous chaque syllabe. Faites la première image ensemble.',
       'L’élève frappe d’abord, compte ses syllabes, puis dessine le même nombre d’arcs. Une seule syllabe, c’est un seul grand arc.'),
     'G1-326': T('« Dites le nom de l’image et frappez les syllabes. Regardez le mot : une syllabe manque. Écrivez-la dans la case. »',
-      'Écrivez au tableau le début d’un mot, par exemple « la… », et dites « lapin ». « Quelle syllabe manque ? » Faites la première case de la feuille ensemble.',
+      'Écrivez au tableau le début d’un mot, par exemple « ta… », et dites « tapis ». « Quelle syllabe manque ? » Faites la première case de la feuille ensemble.',
       'L’élève montre du doigt chaque morceau écrit en disant sa syllabe. Le morceau qu’il ne peut pas montrer est celui qui manque.'),
   },
   'K:story-questions': {
@@ -169,7 +169,7 @@ const byType = {
   },
   'K:digraphs-k': {
     'K-378': T('« Dites le nom de chaque image. Quel son entendez-vous ? Tracez un trait de l’image jusqu’à ce son. »',
-      'Lisez les deux sons écrits sur la feuille et dites un mot de la classe pour chacun. Nommez toutes les images, puis faites la première ensemble.',
+      'Lisez les deux sons écrits sur la feuille et dites un mot pour chacun. Dessinez au tableau, au-dessus de chaque son, une image repère, par exemple un gâteau pour « eau », une araignée pour « gn », un sapin pour « in ». Les enfants la recopient en haut de la colonne. Nommez toutes les images, puis faites la première ensemble.',
       'L’élève dit le mot, puis chacun des deux sons, puis encore le mot. Dites le mot lentement avec lui s’il hésite.'),
   },
   '2:cursive-writing': {
@@ -222,8 +222,8 @@ const byType = {
       'Rappelez à l’élève que le s du pluriel ne s’entend pas : c’est le nombre d’images qui dit de l’écrire.'),
   },
   '1:letters-that-change-sound': {
-    'G1-056': T('« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez la règle avec moi, puis lisez chaque mot. »',
-      'Lisez la règle écrite en haut de l’exercice et cherchez ensemble deux mots connus qui la montrent. Faites le premier mot : on entoure des yeux la lettre d’à côté, puis on lit.',
+    'G1-056': T('« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez les règles avec moi, puis lisez chaque mot, regardez la lettre d’à côté et entourez le son que vous entendez. »',
+      'Lisez les règles écrites en haut de l’exercice et cherchez ensemble deux mots connus qui les montrent. Faites le premier mot : on repère la lettre d’à côté, on lit, puis on entoure le son.',
       'L’élève essaie les deux sons à voix haute et garde celui qui donne un vrai mot. L’image l’aide quand il y en a une.'),
   },
   '1:pronouns': {
@@ -283,7 +283,7 @@ const byType = {
   },
   '1:words-by-category': {
     'G2-651': T('« Sur chaque ligne, un mot ne va pas avec les autres. Lisez tout, entourez cet intrus, puis choisissez le nom du groupe. »',
-      'Écrivez « pomme, poire, chaise, banane » au tableau. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.',
+      'Dites trois noms de fruits et un nom de meuble. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.',
       'Lisez les mots à l’élève. Il cherche deux mots qui vont bien ensemble, dit ce qu’ils sont, puis vérifie les deux autres.'),
   },
   '1:opposites': {
@@ -331,7 +331,7 @@ const byType = {
   },
   '1:who-does-the-action': {
     'G1-061': T('« Dans la phrase, quelqu’un fait quelque chose. Le mot qui dit ce qu’il fait, c’est le verbe. Lisez bien les deux phrases avant de choisir. »',
-      'Écrivez « Le chat dort. Les chats dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.',
+      'Écrivez « Il dort. Ils dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.',
       'L’élève regarde l’image et compte : un seul, ou plusieurs ? Il cherche ensuite la phrase qui commence comme il faut.'),
   },
   '2:read-cursive': {

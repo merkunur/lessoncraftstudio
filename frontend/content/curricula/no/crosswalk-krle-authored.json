@@ -908,6 +908,64 @@
     }
    ],
    "why": "The child puts the story of Rama and Sita in order, says who is who, decorates a lamp and tells why Hindus light lamps. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "KM14592",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child says how it would feel in a situation, with one or two feelings, and draws something that happened to it and the face that goes with it. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child puts the arrival of the boat, the shoe, the evening of presents and the leaving in order, says what belongs to the feast and draws a present for a friend. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child judges whether something happened by accident or on purpose, chooses the sentence that helps and draws how it is made good again. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child finds six islands on the map, tells the countries of the Kingdom from the special municipalities, looks up years in a table and says why the history of slavery must be known. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches words such as occupation, resistance, hiding and liberation, puts events of 1940 to 1945 in order, reads about Anne Frank and writes what freedom is. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "KM14594",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14595",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child matches words such as in love, married, living together, divorced and friends to people, tells a kind remark from an unkind one and writes a kind and honest answer to a love letter. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

@@ -873,6 +873,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2603,6 +2613,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "MA.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3147,6 +3167,16 @@
     },
     {
      "id": "MA.3-6.T9",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "MA.3-6.S4",
      "rel": "teaches",
      "grade": "3-6"
     }
@@ -6947,6 +6977,21 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "YM.1-2.T6",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6974,6 +7019,16 @@
    "by": "authored"
   },
   "K:human-body": {
+   "rows": [
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-my-body-does": {
    "rows": [
     {
      "id": "YM.1-2.S1",
@@ -7022,6 +7077,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "YM.1-2.S5",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -7053,6 +7118,16 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:wind-watch": {
@@ -7113,6 +7188,16 @@
     },
     {
      "id": "YM.1-2.S3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -7195,6 +7280,21 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.3-6.S5",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
    "by": "authored"
@@ -7246,6 +7346,16 @@
   },
   "K:electricity-detectives": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "YM.1-2.T9",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:body-needs": {
@@ -7318,6 +7428,26 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "YM.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7348,6 +7478,16 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "YM.1-2.T9",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:follow-a-build-sheet": {
@@ -8664,6 +8804,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "YM.3-6.T15",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.S5",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "YM.3-6.T15",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.S5",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -8777,6 +8947,21 @@
      "id": "YM.3-6.S5",
      "rel": "teaches",
      "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "YM.3-6.S6",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.1-2.S5",
+     "rel": "extends",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -9345,12 +9530,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "YM.1-2.T13",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:free-time": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the places for free time in the neighbourhood",
    "by": "authored"
   },
   "K:homes-near-school": {
@@ -9371,6 +9570,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -9380,6 +9589,16 @@
     },
     {
      "id": "AI.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
      "rel": "prepares",
      "grade": "1-2"
     }
@@ -9400,6 +9619,10 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Dutch feast of Sinterklaas",
    "by": "authored"
   },
   "K:songs-from-around-the-world": {
@@ -9474,6 +9697,16 @@
   },
   "K:class-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "YM.1-2.T8",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:take-turns-share": {
@@ -9637,6 +9870,25 @@
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "none": "no goal of the Finnish syllabuses registered here asks for a move to another house",
+   "by": "authored"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:map-key": {
@@ -10592,6 +10844,56 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.S3",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "YM.3-6.T16",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10657,6 +10959,26 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -10780,6 +11102,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:war-and-liberation": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Second World War in the Netherlands",
+   "by": "authored"
+  },
   "3:who-made-a-source": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10856,8 +11182,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "none": "no goal of the Finnish syllabuses registered here asks for child labour in the past and the laws that ended it",
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "YM.3-6.S3",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -10956,12 +11296,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Stone Age and its graves",
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
    "by": "authored"
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "no goal of the Finnish syllabuses registered here asks for the Romans at the border on the Rhine",
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "none": "no goal of the Finnish syllabuses registered here asks for life in a castle of the Middle Ages",
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -11260,6 +11612,16 @@
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:bug-bites-and-head-lice": {
@@ -12054,6 +12416,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "YM.3-6.S2",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T8",
+     "rel": "teaches",
+     "grade": "3-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12284,6 +12661,21 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "YM.3-6.S2",
+     "rel": "prepares",
+     "grade": "3-6"
+    },
+    {
+     "id": "YM.3-6.T10",
+     "rel": "prepares",
+     "grade": "3-6"
+    }
+   ],
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -12752,6 +13144,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "YM.1-2.S6",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12791,6 +13193,36 @@
    ],
    "by": "authored"
   },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12809,6 +13241,91 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.T9",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "YM.1-2.T10",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:what-is-right": {

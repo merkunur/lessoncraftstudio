@@ -26,13 +26,14 @@ ALT="$(echo "$CODES" | tr ',' '|')"
 echo "== 1+2. the pages in the database; the staging folder"
 # third argument (2026-12-22): the language of the batch. A page type may be live and searchable in another language already.
 LOC="${3:-}"; [[ "$LOC" =~ ^([a-z]{2})?$ ]] || { echo "not a language: $LOC"; exit 1; }
-ssh -i "$KEY" "$HOST" "PREFIX='$PREFIX' ALT='$ALT' LOC='$LOC' bash -s" <<'REMOTE'
+ssh -i "$KEY" "$HOST" "PREFIX='$PREFIX' ALT='$ALT' LOC='$LOC' OLDER='${ALLOW_INDEXED:-}' bash -s" <<'REMOTE'
 set -euo pipefail
 . /opt/lessoncraftstudio/.deploy-env
 WHERE="status='published' AND content_language IS NULL AND slug ~ ('-(' || '$ALT' || ')(-|\$)')"
 if [ -n "$LOC" ]; then WHERE="$WHERE AND language = '$LOC'"; fi
 PGPASSWORD="$LCS_DB_PASSWORD" psql -U lcs_user -h localhost lessoncraftstudio_prod -At -c "SELECT language || ' ' || count(*) || (CASE WHEN bool_or(indexable) THEN ' INDEXABLE' ELSE '' END) FROM decks WHERE $WHERE GROUP BY language ORDER BY language" | tr '\n' ';'; echo
-if PGPASSWORD="$LCS_DB_PASSWORD" psql -U lcs_user -h localhost lessoncraftstudio_prod -At -c "SELECT 1 FROM decks WHERE $WHERE AND indexable LIMIT 1" | grep -q 1; then echo "FAIL: a page of the batch is indexable"; exit 1; fi
+# ALLOW_INDEXED=1: the batch adds hidden copies to a kind whose older pages are in search (K-286, 2026-12-23)
+if [ -z "${OLDER:-}" ] && PGPASSWORD="$LCS_DB_PASSWORD" psql -U lcs_user -h localhost lessoncraftstudio_prod -At -c "SELECT 1 FROM decks WHERE $WHERE AND indexable LIMIT 1" | grep -q 1; then echo "FAIL: a page of the batch is indexable"; exit 1; fi
 # the rows for the PC's catalogue table: language, slug, exercise_type, level word, indexable, and whether the PAGE has
 # a screen version, read from the page itself as scripts/teaching-graph/pull-decks.sh does (a Check button or a
 # celebration). The first version of this script wrote 0 for every page and then accused 91 playable pages.
@@ -54,7 +55,7 @@ REMOTE
 echo "== 3. class sheets"
 scp -q -i "$KEY" "$HOST:/root/ladders/*.json" "$ROOT/scripts/worksheet-gen/out/ladders/"
 ssh -i "$KEY" "$HOST" "rm -rf /root/ladders"
-(cd "$ROOT" && node scripts/worksheet-gen/tools/level-set/teacher-sheet.js --ladders=scripts/worksheet-gen/out/ladders --locales=all --codes="$CODES" | tail -11)
+(cd "$ROOT" && node scripts/worksheet-gen/tools/level-set/teacher-sheet.js --ladders=scripts/worksheet-gen/out/ladders --locales="${LOC:-all}" --codes="$CODES" | tail -11)
 TAR="$(mktemp -u).tar"
 ( cd "$ROOT/scripts/worksheet-gen/out/teacher-sheets" && LIST=""; for l in en de es fr it pt nl sv da no fi; do for c in $(echo "$CODES" | tr ',' ' '); do [ -f "$l/$c-teacher-sheet.pdf" ] && LIST="$LIST $l/$c-teacher-sheet.pdf"; done; done; if [ -n "$LIST" ]; then tar -cf "$TAR" $LIST; echo "class sheets: $(tar -tf "$TAR" | wc -l)"; else echo "class sheets: none (the batch has no ladder: a type with one level, such as a reader)"; fi )
 # a batch without ladders (readers: one book, one level) has no class sheet to upload

@@ -135,6 +135,12 @@ const CONTAINER = {
   it: /\b(borsa|cestino|cesto|sacchetto)\b/i, nl: /\b(tas|mand|zak)\b/i, sv: /(påse|korg)/i, da: /(pose|kurv)/i, no: /(pose|kurv)/i,
   fi: /(^|[^\p{L}])(pussi|kori(?!ste))/iu,
 };
+// (2026-12-23, no-defects) only fruit, baking and dishes lie on plates ("12 hatter på 3 tallerkener", "12 tallerkner på 2 tallerkener"): on any other
+// theme the plate frames speak of shelves. One row per language; a language without a row keeps its frames.
+const PLATE_THEMES = /^(fruits|bakery|desserts and sweets|food)\b/i;
+const SHELF = { no: [[/tallerkenene/g, 'hyllene'], [/tallerkener/g, 'hyller'], [/tallerken/g, 'hylle']] };
+/** the frame of a NEW page as its theme needs it: plates for things eaten from one, shelves for everything else */
+function plateOrShelf(tpl, theme, loc) { return !SHELF[loc] || PLATE_THEMES.test(theme) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); }
 /** true when a frame suits the noun (a NEW page): no big thing in a bag or a basket */
 function frameFits(tpl, noun, loc) { return !(LARGE.has(noun) && CONTAINER[loc] && CONTAINER[loc].test(tpl)); }
 /** the largest count of a noun on a NEW page: a small thing up to max, anything else up to 20 */
@@ -255,4 +261,4 @@ function fillLegacy(tpl, slots, loc, vocabKey) {
   return loc === 'fr' ? frElide(out) : loc === 'it' ? itEuphony(out) : out;
 }
 
-module.exports = { fillLegacy, ALLOW, THEMES, nounsFor, fiForm, framesFor, namesFor, fill, frElide, itEuphony, quantWord, drawG1, g1Answer, iconImg, changeStrip, compareStrip, writeBox, fillAnswerBoxes, frameFits, maxFor, newFrame, CORAL, TEAL, INK, LS };
+module.exports = { fillLegacy, ALLOW, THEMES, nounsFor, fiForm, framesFor, namesFor, fill, frElide, itEuphony, quantWord, drawG1, g1Answer, iconImg, changeStrip, compareStrip, writeBox, fillAnswerBoxes, frameFits, plateOrShelf, maxFor, newFrame, CORAL, TEAL, INK, LS };

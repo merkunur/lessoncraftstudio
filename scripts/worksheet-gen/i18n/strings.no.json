@@ -7083,7 +7083,7 @@
   },
   "K-088": {
     "title": "Tell høyt og beveg deg",
-    "instruction": "Tell høyt til bildene, og beveg deg samtidig."
+    "instruction": "Tell prikkene og beveg deg. Fargelegg én ring for hver gang."
   },
   "K-768": {
     "title": "Hva er borte?",
@@ -7095,7 +7095,7 @@
   },
   "K-796": {
     "title": "Mat på gryta: oppskrift i bilder",
-    "instruction": "Følg oppskriften. Fargelegg en ring for alt som skal oppi.",
+    "instruction": "Følg oppskriften. Fargelegg én ring for hver ting som skal oppi.",
     "printTitle": "Mat på gryta: oppskrift i bilder"
   },
   "K-994": {
@@ -7119,7 +7119,7 @@
   },
   "K-998": {
     "title": "Naturbingo",
-    "instruction": "Hva finner du ute? Fargelegg ringen ved hver ting."
+    "instruction": "Hva finner du ute? Fargelegg ringen ved det du har funnet."
   },
   "K-885": {
     "title": "Hvor er det plass til mest vann?",
@@ -7167,8 +7167,9 @@
     "printTitle": "Hvor mange lys er det i luciatoget?"
   },
   "K-144": {
-    "title": "Pynten av juletreet",
-    "instruction": "Sett kryss over det som ligger i kassa. Hvor mange henger igjen?"
+    "title": "Vi tar pynten av juletreet",
+    "instruction": "Sett kryss over det som er i kassa. Fargelegg én ring for hver ting som henger igjen.",
+    "printTitle": "Vi tar pynten av juletreet"
   },
   "K-989": {
     "title": "To og to: votter og støvler",
@@ -7237,5 +7238,823 @@
     "title": "Bålet: Vi står utenfor tauet",
     "instruction": "Én ting ligger innenfor tauet. Sett ring rundt den.",
     "printTitle": "Bålet: Vi står utenfor tauet"
+  },
+  "G2-031": {
+    "title": "Muhammad og Koranen",
+    "instruction": "Nummerer det som skjer. Hva er de fem søylene? Trekk en strek, og kryss av."
+  },
+  "G3-022": {
+    "title": "Hvorfor dør noen arter ut? Geirfuglen og fjellreven",
+    "instruction": "Les om fjellreven. Truer det, eller hjelper det? Kryss av, og skriv.",
+    "printTitle": "Hvorfor dør noen arter ut? Geirfuglen og fjellreven"
+  },
+  "G3-024": {
+    "title": "Natron og eddik, olje og vann: Hva skjer?",
+    "instruction": "Gjett først, og prøv etterpå. Skriv det du ser, og kryss av."
+  },
+  "G3-027": {
+    "title": "Vi lager en fuglemater etter kravspesifikasjon",
+    "instruction": "Les kravene. Tegn planen, bygg, og test. Fyll ut tabellen. Kryss av."
+  },
+  "G3-036": {
+    "title": "Hvorfor har vi menneskerettigheter?",
+    "instruction": "Les teksten. Svar, og kryss av."
+  },
+  "G3-037": {
+    "title": "Stortinget, regjeringen og kongen",
+    "instruction": "Hvem har oppgaven? Skriv riktig ord, og kryss av."
+  },
+  "G3-038": {
+    "title": "Skatt: Vi spleiser på det vi trenger",
+    "instruction": "Nummerer trinnene fra lønn til skole. Sorter, og svar."
+  },
+  "G3-042": {
+    "title": "Fjord, vidde, skog og kyst: landskap i Norge",
+    "instruction": "Finn landskapene på kartet. Skriv bokstaven, og kryss av.",
+    "printTitle": "Fjord, vidde, skog og kyst: landskap i Norge"
+  },
+  "G3-043": {
+    "title": "Den bortkomne sønnen",
+    "instruction": "Les lignelsen. Skriv følelser, og svar."
+  },
+  "G3-044": {
+    "title": "Dilemma: Hva ville du gjort?",
+    "instruction": "Les dilemmaet. Skriv en grunn for hver side. Kryss av.",
+    "printTitle": "Dilemma: Hva ville du gjort?"
+  },
+  "G3-071": {
+    "title": "Fylkene i Norge",
+    "instruction": "Finn alle de 15 fylkene på kartet. Skriv tallet."
+  },
+  "G3-143": {
+    "title": "Feltark: Religion og livssyn der vi bor",
+    "instruction": "Let etter seks spor der du bor. Skriv hvor du fant dem. Kryss av."
+  },
+  "G3-201": {
+    "title": "Hva husker stedet vårt? Bauta, skilt og gatenavn",
+    "instruction": "Hva forteller gatenavnet? Skriv, og kryss av.",
+    "printTitle": "Hva husker stedet vårt? Bauta, skilt og gatenavn"
+  },
+  "G3-202": {
+    "title": "En T-skjorte: Hva koster den jorda?",
+    "instruction": "Les om reisen til T-skjorta. Svar på spørsmålene.",
+    "printTitle": "En T-skjorte: Hva koster den jorda?"
+  },
+  "G3-205": {
+    "title": "Kulturminner i Norge",
+    "instruction": "Les tabellen om kulturminnene. Svar, og kryss av."
+  },
+  "G3-207": {
+    "title": "Vi undersøker en høytid og presenterer",
+    "instruction": "Lag en plan for undersøkelsen. Velg det beste. Kryss av."
+  },
+  "G3-208": {
+    "title": "Klasserommet som modell",
+    "instruction": "Modell og virkelighet: Hva er likt, og hva er ulikt? Tegn, og kryss av."
+  },
+  "G3-209": {
+    "title": "Inn, behandling, ut: panteautomaten",
+    "instruction": "Hva skjer inne i maskinen? Skriv ordene, og nummerer. Kryss av.",
+    "printTitle": "Inn, behandling, ut: panteautomaten"
+  },
+  "G3-211": {
+    "title": "Rollespill: Skal skogen bli skatepark?",
+    "instruction": "Hvilken grunn har de? Trekk en strek, og finn et kompromiss. Kryss av.",
+    "printTitle": "Rollespill: Skal skogen bli skatepark?"
+  },
+  "G3-213": {
+    "title": "Vi bestemmer planter med nøkkel",
+    "instruction": "Les nøkkelen. Hvilken plante er det? Skriv navnet. Kryss av."
+  },
+  "G3-215": {
+    "title": "Skjelettet og musklene",
+    "instruction": "Bein, ledd eller muskel? Kryss av, og les om armen din."
+  },
+  "G3-216": {
+    "title": "Hjertet og pulsen",
+    "instruction": "Mål pulsen din tre ganger. Les målingene i tabellen, og regn. Kryss av."
+  },
+  "G3-218": {
+    "title": "Tyngdekraften: Hvilken ball lander først?",
+    "instruction": "Les om de to kulene, og kryss av.",
+    "printTitle": "Tyngdekraften: Hvilken ball lander først?"
+  },
+  "G3-219": {
+    "title": "Hvor langt ruller bilen? Et rettferdig forsøk",
+    "instruction": "Les målingene og regn. Hva viser tabellen? Kryss av.",
+    "printTitle": "Hvor langt ruller bilen? Et rettferdig forsøk"
+  },
+  "G3-222": {
+    "title": "Styrt av et program",
+    "instruction": "Hva reagerer tingen på? Trekk en strek, og nummerer. Kryss av."
+  },
+  "G3-224": {
+    "title": "Livet i tjernet",
+    "instruction": "Hvordan passer dyret til livet i vann? Kryss av."
+  },
+  "G3-225": {
+    "title": "Livet i havet",
+    "instruction": "Fjæra eller åpent hav? Hvorfor er det slik? Kryss av."
+  },
+  "G3-226": {
+    "title": "Feltarbeid: Vi håver i tjernet",
+    "instruction": "Les feltskjemaet, og svar. Fyll ut deres eget skjema.",
+    "printTitle": "Feltarbeid: Vi håver i tjernet"
+  },
+  "G3-227": {
+    "title": "Vi veier matsvinnet",
+    "instruction": "Les diagrammet før og etter planen. Regn ut."
+  },
+  "G3-228": {
+    "title": "Klassens miljøplan",
+    "instruction": "Les målingene. Virker planen? Regn ut, og svar. Kryss av."
+  },
+  "G3-230": {
+    "title": "De første menneskene",
+    "instruction": "Les om de første menneskene. Svar, og kryss av."
+  },
+  "G3-231": {
+    "title": "Isen smelter: Folk kommer til Norge",
+    "instruction": "Les teksten. Svar, og sett hendelsene i rekkefølge.",
+    "printTitle": "Isen smelter: Folk kommer til Norge"
+  },
+  "G3-232": {
+    "title": "Tidslinja: før og etter vår tidsregning",
+    "instruction": "Hva kom først? Nummerer, og regn ut årene. Kryss av.",
+    "printTitle": "Tidslinja: før og etter vår tidsregning"
+  },
+  "G3-233": {
+    "title": "Helleristninger: Vi leser bilder i stein",
+    "instruction": "Les om to steder med helleristninger. Svar, og kryss av.",
+    "printTitle": "Helleristninger: Vi leser bilder i stein"
+  },
+  "G3-234": {
+    "title": "Runer og jernaldergården",
+    "instruction": "Les navnene med runenøkkelen. Svar på spørsmålene."
+  },
+  "G3-235": {
+    "title": "Vikingene: reiser, funn og myter",
+    "instruction": "Funn eller myte? Kryss av, og svar på spørsmålene.",
+    "printTitle": "Vikingene: reiser, funn og myter"
+  },
+  "G3-236": {
+    "title": "Norrøne guder: Odin, Tor og Frøya",
+    "instruction": "Les om de norrøne gudene. Svar, og sammenlign. Trekk en strek.",
+    "printTitle": "Norrøne guder: Odin, Tor og Frøya"
+  },
+  "G3-238": {
+    "title": "Hvem hjelper i samfunnet?",
+    "instruction": "Hvilket nummer ringer du? Kryss av, og svar."
+  },
+  "G3-239": {
+    "title": "Hvorfor flytter folk?",
+    "instruction": "Les hva de forteller. Skriv grunnen til at de flytter. Kryss av."
+  },
+  "G3-240": {
+    "title": "Hvor bor folk i Norge, og hvorfor?",
+    "instruction": "Les tabellen over de største byene. Svar på spørsmålene."
+  },
+  "G3-241": {
+    "title": "Nyheter for barn: hvem, hva, hvor, når, hvorfor",
+    "instruction": "Les nyheten. Fyll ut tabellen. Fakta eller mening? Kryss av."
+  },
+  "G3-415": {
+    "title": "Kommunestyret og ordføreren",
+    "instruction": "Hva bestemmer kommunen? Kryss av. Nummerer trinnene i et forslag."
+  },
+  "G3-416": {
+    "title": "Historien til et sted på tidslinja",
+    "instruction": "Les om Elvevik. Regn ut årene, og finn årsaken. Trekk en strek."
+  },
+  "G3-417": {
+    "title": "Museum og arkiv",
+    "instruction": "Hvorfor gjør de det slik? Trekk en strek, og kryss av."
+  },
+  "G3-421": {
+    "title": "Papir blir sterkt: brette, rulle, folde",
+    "instruction": "Les tabellen fra bruforsøket. Regn, og trekk en konklusjon. Kryss av.",
+    "printTitle": "Papir blir sterkt: brette, rulle, folde"
+  },
+  "G3-422": {
+    "title": "Huska og skålvekta",
+    "instruction": "Regn med klosser og plasser. Er vippa i balanse? Kryss av."
+  },
+  "G3-428": {
+    "title": "Sykkelklokka og lykta: Hvordan virker de?",
+    "instruction": "Hvordan virker den? Nummerer fra 1 til 4, og kryss av.",
+    "printTitle": "Sykkelklokka og lykta: Hvordan virker de?"
+  },
+  "G3-431": {
+    "title": "Kortreist eller langreist?",
+    "instruction": "Les tabellen over høsten. Svar, og kryss av."
+  },
+  "G3-432": {
+    "title": "Kompass og sola",
+    "instruction": "Følg ruta på kartet. Skriv ordene som mangler i setningene om sola."
+  },
+  "G3-468": {
+    "title": "Kan vi stole på det? Fakta, reklame eller mening",
+    "instruction": "Hvem står bak? Velg den beste kilden, og kryss av.",
+    "printTitle": "Kan vi stole på det? Fakta, reklame eller mening"
+  },
+  "G3-583": {
+    "title": "Friksjon: glatt eller ru?",
+    "instruction": "Gjør dette friksjonen større eller mindre? Kryss av, og svar.",
+    "printTitle": "Friksjon: glatt eller ru?"
+  },
+  "G3-584": {
+    "title": "Ballongtriks: statisk elektrisitet",
+    "instruction": "Gjett først, og prøv etterpå. Skriv det du ser, og kryss av.",
+    "printTitle": "Ballongtriks: statisk elektrisitet"
+  },
+  "G3-585": {
+    "title": "Hva trekker magneten på?",
+    "instruction": "Gjett først, og prøv etterpå. Hvilke metaller fester seg? Kryss av."
+  },
+  "G3-597": {
+    "title": "Dyr som lever i flokk",
+    "instruction": "I flokk eller mest alene? Kryss av, og svar."
+  },
+  "G3-598": {
+    "title": "Kamuflasje: Gjem deg og overlev",
+    "instruction": "Synes dyret godt, eller blir det borte? Kryss av.",
+    "printTitle": "Kamuflasje: Gjem deg og overlev"
+  },
+  "G3-604": {
+    "title": "Søvn, skjerm og bevegelse",
+    "instruction": "Les dagstripa, og regn. Hva gjør det lettere å sovne? Kryss av."
+  },
+  "G3-608": {
+    "title": "Vold og overgrep er aldri barnets skyld",
+    "instruction": "Les setningene. Kryss av. Hvem kan hjelpe?"
+  },
+  "G3-609": {
+    "title": "Store følelser: Hva hjelper meg?",
+    "instruction": "Hva kjenner barnet? Skriv følelsen, og kryss av for det som hjelper.",
+    "printTitle": "Store følelser: Hva hjelper meg?"
+  },
+  "G3-610": {
+    "title": "Vi løser en konflikt",
+    "instruction": "Nummerer trinnene. Skriv du-setningen om til en jeg-setning. Kryss av."
+  },
+  "G3-612": {
+    "title": "Ærlig, modig, rettferdig: Hva krever situasjonen?",
+    "instruction": "Skriv ærlig, modig, hjelpsom eller rettferdig. Kryss av.",
+    "printTitle": "Ærlig, modig, rettferdig: Hva krever situasjonen?"
+  },
+  "G3-626": {
+    "title": "Livet for hundre år siden",
+    "instruction": "Hva bruker vi i dag? Trekk en strek, og kryss av."
+  },
+  "G3-708": {
+    "title": "Barn har rettigheter",
+    "instruction": "Rettighet eller ønske? Kryss av, og svar."
+  },
+  "G3-709": {
+    "title": "Vi stemmer og teller",
+    "instruction": "Tell strekene. Skriv hvem som ble valgt til elevrådet, og kryss av."
+  },
+  "G3-710": {
+    "title": "Høytider i fem religioner",
+    "instruction": "Les tabellen om fem høytider. Svar på spørsmålene."
+  },
+  "G3-713": {
+    "title": "Næringsnettet i skogen",
+    "instruction": "Les næringsnettet. Følg pilene, og kryss av."
+  },
+  "G3-721": {
+    "title": "Vannet er dyrebart",
+    "instruction": "Les tabellen, og regn. Hva sparer mest vann? Kryss av."
+  },
+  "G3-722": {
+    "title": "Nordpol og sørpol: Magneter tiltrekker og frastøter",
+    "instruction": "Tenk på polene. Hva skjer? Kryss av."
+  },
+  "G3-723": {
+    "title": "Strømkretsen",
+    "instruction": "Hva leder strøm? Hva gjør delene i kretsen? Kryss av."
+  },
+  "G3-724": {
+    "title": "Trygg med strøm",
+    "instruction": "Hva gjør du? Kryss av for det tryggeste."
+  },
+  "G3-725": {
+    "title": "Vann, vind, sol, olje og gass",
+    "instruction": "Tar energikilden slutt? Kryss av. Sparer det energi?"
+  },
+  "G3-728": {
+    "title": "Gode og vonde hemmeligheter",
+    "instruction": "Hva gjør du med hemmeligheten? Kryss av, og svar."
+  },
+  "G3-729": {
+    "title": "Målestokk: fra modell til kart",
+    "instruction": "Les kartet over klasserommet. Regn ut hvor langt det er. Kryss av.",
+    "printTitle": "Målestokk: fra modell til kart"
+  },
+  "G3-731": {
+    "title": "Den trygge sykkelen",
+    "instruction": "Hva er delen til? Trekk en strek, og svar. Kryss av."
+  },
+  "G3-732": {
+    "title": "Farer i trafikken: Blindsonen",
+    "instruction": "Hva kan skje? Trekk en strek, og svar.",
+    "printTitle": "Farer i trafikken: Blindsonen"
+  },
+  "G3-734": {
+    "title": "Livet i steinalderen",
+    "instruction": "Les teksten. Finn hva som fulgte av å dyrke jorda. Trekk en strek, og kryss av."
+  },
+  "G3-735": {
+    "title": "Levning eller fortelling? Spor fra fortida",
+    "instruction": "Hva kan sporet fortelle? Trekk en strek, og svar. Kryss av.",
+    "printTitle": "Levning eller fortelling? Spor fra fortida"
+  },
+  "G3-789": {
+    "title": "To syn på samme sak",
+    "instruction": "Les hva de sier. Skriv hva som er viktig for hver av dem. Kryss av."
+  },
+  "G3-803": {
+    "title": "Fysisk og psykisk helse",
+    "instruction": "Hva hjelper den fysiske, den psykiske eller begge? Kryss av."
+  },
+  "G3-815": {
+    "title": "Mine grenser og dine",
+    "instruction": "Sier barnet ja eller nei? Kryss av, og svar."
+  },
+  "G3-861": {
+    "title": "Hvor vet vi det fra? Kilder om religion",
+    "instruction": "Hvilken kilde passer til spørsmålet? Kryss av.",
+    "printTitle": "Hvor vet vi det fra? Kilder om religion"
+  },
+  "G3-864": {
+    "title": "Værdata i tabell og diagram",
+    "instruction": "Les tabellen for en uke. Tegn stolpediagrammet, og regn. Kryss av."
+  },
+  "G3-868": {
+    "title": "Lukt og smak: Best før, ikke dårlig etter",
+    "instruction": "Les om de to datoene. Svar, og kryss av.",
+    "printTitle": "Lukt og smak: Best før, ikke dårlig etter"
+  },
+  "G3-869": {
+    "title": "Poteten: fra settepotet til poteter",
+    "instruction": "Nummerer trinnene fra settepotet til nye poteter, og kryss av.",
+    "printTitle": "Poteten: fra settepotet til poteter"
+  },
+  "G3-882": {
+    "title": "Personvern: Hva deler jeg på nettet?",
+    "instruction": "Les meldingen. Hvilket svar er best? Kryss av.",
+    "printTitle": "Personvern: Hva deler jeg på nettet?"
+  },
+  "G3-886": {
+    "title": "Hva kan vi ikke skylle ned?",
+    "instruction": "Les teksten. Hvor skal avfallet? Trekk en strek, og kryss av."
+  },
+  "G3-887": {
+    "title": "Førstehjelp ved små skader",
+    "instruction": "Nummerer trinnene. Hva gjør du, og hva gjør du ikke? Kryss av."
+  },
+  "G3-888": {
+    "title": "Hvilket kart hjelper meg?",
+    "instruction": "Les turkartet. Finn den korteste veien. Skriv, og kryss av."
+  },
+  "G3-894": {
+    "title": "Ukepenger, sparing og et lite budsjett",
+    "instruction": "Les budsjettet for fire uker. Regn ut hva som er igjen. Kryss av."
+  },
+  "G3-898": {
+    "title": "Dugnad og frivillig arbeid",
+    "instruction": "Les om dugnaden. Svar på spørsmålene. Kryss av."
+  },
+  "G3-901": {
+    "title": "Handle bærekraftig",
+    "instruction": "Sammenlign prisene. Regn ut, og kryss av."
+  },
+  "G3-902": {
+    "title": "Retusjert? Bilder i reklamen",
+    "instruction": "Sammenlign kaka og bildet i reklamen. Hva er forandret? Kryss av.",
+    "printTitle": "Retusjert? Bilder i reklamen"
+  },
+  "G3-904": {
+    "title": "Værmeldingen: Hvem trenger den?",
+    "instruction": "Les værmeldingen for tre dager. Skriv dagen, og kryss av.",
+    "printTitle": "Værmeldingen: Hvem trenger den?"
+  },
+  "G3-915": {
+    "title": "Fart og energi i akebakken",
+    "instruction": "Les målingene fra akebakken. Regn, og svar. Kryss av."
+  },
+  "G3-916": {
+    "title": "Modell av sola, jorda og månen",
+    "instruction": "Et døgn, fire uker eller et år? Se på modellen, og kryss av."
+  },
+  "G3-919": {
+    "title": "Fast stoff, væske og gass",
+    "instruction": "Les reglene. Hva er det? Kryss av."
+  },
+  "G3-920": {
+    "title": "Energi finnes overalt",
+    "instruction": "Bevegelse, varme eller lys? Kryss av. Hvor kommer energien fra?"
+  },
+  "G3-924": {
+    "title": "Trekk, dvale og vinterro",
+    "instruction": "Les teksten. Hva gjør dyret om vinteren? Trekk en strek, og kryss av."
+  },
+  "G3-928": {
+    "title": "Ulv og hund",
+    "instruction": "Les om ulven, og svar på spørsmålene. Kryss av."
+  },
+  "G3-969": {
+    "title": "Mobbing og nettmobbing: Hva gjør vi?",
+    "instruction": "Les gruppechatten. Svar, og velg det som hjelper. Kryss av.",
+    "printTitle": "Mobbing og nettmobbing: Hva gjør vi?"
+  },
+  "G3-292": {
+    "title": "Addisjon og subtraksjon: Sjekk svaret med motsatt regneart",
+    "instruction": "Regn motsatt vei for å sjekke. Er svaret riktig eller feil?",
+    "printTitle": "Addisjon og subtraksjon: Sjekk svaret med motsatt regneart"
+  },
+  "G3-185": {
+    "title": "Dobling og halvering med tosifrede tall",
+    "instruction": "Doble og halver tall når du må veksle.",
+    "printTitle": "Dobling og halvering med tosifrede tall"
+  },
+  "G3-186": {
+    "title": "Koordinatsystemet: Finn og tegn punkter",
+    "instruction": "Finn bokstavene, og tegn figuren med punkter og streker.",
+    "printTitle": "Koordinatsystemet: Finn og tegn punkter"
+  },
+  "G3-187": {
+    "title": "Skattejakt med koordinater: Følg og lag instruksjoner",
+    "instruction": "Skriv instruksjoner til skattene, og rett steget som er feil.",
+    "printTitle": "Skattejakt med koordinater: Følg og lag instruksjoner"
+  },
+  "K-168": {
+    "title": "Tall i lek, natur, musikk og eventyr",
+    "instruction": "Hør på eventyret, klapp rytmen, og skriv hvor mange.",
+    "printTitle": "Tall i lek, natur, musikk og eventyr"
+  },
+  "K-745": {
+    "title": "Høsttur: Hva har vi funnet?",
+    "instruction": "Blad, noe med frø i eller noe annet? Fargelegg ringen.",
+    "printTitle": "Høsttur: Hva har vi funnet?"
+  },
+  "K-962": {
+    "title": "Treet vårt gjennom året",
+    "instruction": "Høsten er nummer 1. Hva kommer så? Skriv 2, 3 og 4.",
+    "printTitle": "Treet vårt om høsten, vinteren, våren og sommeren"
+  },
+  "K-963": {
+    "title": "Vinteren kommer: Hva gjør dyrene?",
+    "instruction": "Sover det, reiser det eller er det våkent? Fargelegg ringen.",
+    "printTitle": "Vinteren kommer: Hva gjør dyrene?"
+  },
+  "K-746": {
+    "title": "Allemannsretten: Hva får vi gjøre i naturen?",
+    "instruction": "Er det greit i naturen? Sett ring rundt tommel opp eller ned.",
+    "printTitle": "Allemannsretten: Hva får vi gjøre i naturen?"
+  },
+  "K-964": {
+    "title": "Vi høster: Hvor vokste maten?",
+    "instruction": "Under jorda, på en lav plante eller på et tre? Fargelegg ringen.",
+    "printTitle": "Vi høster: Hvor vokste maten?"
+  },
+  "K-969": {
+    "title": "Vi spiser sammen: Vi dekker bordet",
+    "instruction": "Hva trenger vi? Sett ring rundt én ting i hver rad.",
+    "printTitle": "Vi spiser sammen: Vi dekker bordet"
+  },
+  "K-802": {
+    "title": "Matallergi: Vi passer på hverandre",
+    "instruction": "Hva kan dette barnet ikke spise? Sett ring rundt det.",
+    "printTitle": "Matallergi: Vi passer på hverandre"
+  },
+  "K-779": {
+    "title": "Skje, pinner eller fingre? Mat fra hele verden",
+    "instruction": "Skje, pinner eller fingre? Fargelegg ringen.",
+    "printTitle": "Skje, pinner eller fingre? Mat fra hele verden"
+  },
+  "K-687": {
+    "title": "Hva trenger kroppen min hver dag?",
+    "instruction": "Hva trenger dette barnet? Sett ring rundt det.",
+    "printTitle": "Hva trenger kroppen min hver dag?"
+  },
+  "K-901": {
+    "title": "Hvordan smitter forkjølelse?",
+    "instruction": "Hvordan vasker vi hendene? Skriv 2, 3 og 4."
+  },
+  "K-968": {
+    "title": "Tannpuss morgen og kveld",
+    "instruction": "Hva bruker vi når vi pusser tennene? Sett ring rundt fire ting.",
+    "printTitle": "Tannpuss morgen og kveld"
+  },
+  "K-706": {
+    "title": "Søvn og lek: Slik får kroppen det godt",
+    "instruction": "Rører kroppen seg mye, eller hviler den? Fargelegg ringen.",
+    "printTitle": "Søvn og lek: Slik får kroppen det godt"
+  },
+  "K-690": {
+    "title": "Kle på seg etter været",
+    "instruction": "Se på været. Hva blir hjemme? Sett ring rundt det.",
+    "printTitle": "Kle på seg etter været"
+  },
+  "K-688": {
+    "title": "Vindvakta: Hvor mye blåser det?",
+    "instruction": "Vindstille, litt vind eller mye vind? Fargelegg ringen.",
+    "printTitle": "Vindvakta: Hvor mye blåser det?"
+  },
+  "K-747": {
+    "title": "Hvor smelter isen først?",
+    "instruction": "Smelter det, eller holder det seg frossent? Fargelegg ringen."
+  },
+  "K-898": {
+    "title": "Lyst, skumring og mørkt: Lys hjelper oss å se",
+    "instruction": "Lager det lys selv eller ikke? Fargelegg ringen.",
+    "printTitle": "Lyst, skumring og mørkt: Lys hjelper oss å se"
+  },
+  "K-967": {
+    "title": "Skyggelek med lommelykt",
+    "instruction": "Er skyggen på rett side? Sett ring rundt tommel opp eller ned.",
+    "printTitle": "Skyggelek med lommelykt"
+  },
+  "K-896": {
+    "title": "Forskerverktøy: lupe, vekt, linjal og målebeger",
+    "instruction": "Hva hjelper oss å finne det ut? Fargelegg ringen.",
+    "printTitle": "Forskerverktøy: lupe, vekt, linjal og målebeger"
+  },
+  "K-694": {
+    "title": "Dytte eller dra?",
+    "instruction": "Dytter de, eller drar de? Fargelegg ringen."
+  },
+  "K-695": {
+    "title": "Dytt litt, dytt hardt: Hvor langt ruller ballen?",
+    "instruction": "Kortest er nummer 1. Skriv 1, 2, 3 og 4.",
+    "printTitle": "Dytt litt, dytt hardt: Hvor langt ruller ballen?"
+  },
+  "K-697": {
+    "title": "Rampa: Treff koppen!",
+    "instruction": "Gjett og prøv: Hvor stopper ballen? Fargelegg to ruter ved hver rampe.",
+    "printTitle": "Rampa: Treff koppen!"
+  },
+  "K-897": {
+    "title": "Hva drar magneten til seg?",
+    "instruction": "Hva henger fast i magneten? Sett ring rundt fire ting.",
+    "printTitle": "Hva drar magneten til seg?"
+  },
+  "K-700": {
+    "title": "Vi prøver båtene våre",
+    "instruction": "Fargelegg ringen for det du tror og for det du ser. Tegn den beste båten.",
+    "printTitle": "Vi prøver båtene våre"
+  },
+  "K-974": {
+    "title": "Hvilken båt bærer mest?",
+    "instruction": "Færrest klinkekuler er nummer 1. Skriv 1, 2, 3 og 4.",
+    "printTitle": "Hvilken båt bærer mest?"
+  },
+  "K-749": {
+    "title": "Vi bygger tårn og bruer: Blir det stående?",
+    "instruction": "Tell klossene. Hvilken eske passer? Sett ring rundt den.",
+    "printTitle": "Vi bygger tårn og bruer: Blir det stående?"
+  },
+  "K-748": {
+    "title": "Hva bruker vi det til?",
+    "instruction": "Hva hører sammen? Tegn en strek.",
+    "printTitle": "Hva bruker vi det til?"
+  },
+  "K-975": {
+    "title": "Strømdetektivene: Støpsel, batteri eller ingen strøm?",
+    "instruction": "Støpsel, batteri eller ingen strøm? Fargelegg ringen."
+  },
+  "K-784": {
+    "title": "Vi lager instrumenter",
+    "instruction": "Hva hører til hvilket instrument? Tegn en strek.",
+    "printTitle": "Vi lager instrumenter"
+  },
+  "K-702": {
+    "title": "Spiredagboka mi",
+    "instruction": "Tegn planten fire ganger. Er den høyere eller like høy? Fargelegg ringen."
+  },
+  "K-972": {
+    "title": "Så, vanne og høste i pallekarmen",
+    "instruction": "Hva gjør vi først? Skriv 1, 2, 3 og 4 i hver rekke. Tegn det dere vil høste.",
+    "printTitle": "Så, vanne og høste i pallekarmen"
+  },
+  "K-973": {
+    "title": "Småkryp: Hvor mange bein teller du?",
+    "instruction": "Ingen bein, seks bein eller åtte og flere? Fargelegg ringen."
+  },
+  "K-971": {
+    "title": "Vi er forsiktige med dyrene",
+    "instruction": "Hva trenger dyret? Sett ring rundt det.",
+    "printTitle": "Vi er forsiktige med dyrene"
+  },
+  "K-691": {
+    "title": "Hva spiser dyrene?",
+    "instruction": "Hvem spiser hva? Tegn en strek.",
+    "printTitle": "Hva spiser dyrene?"
+  },
+  "K-976": {
+    "title": "Reparere i stedet for å kaste",
+    "instruction": "Hva hører sammen? Tegn en strek fra ødelagt til reparert.",
+    "printTitle": "Reparere i stedet for å kaste"
+  },
+  "K-778": {
+    "title": "Vi tar vare på jorda: Hva er lurt?",
+    "instruction": "Hva er best for jorda? Sett ring rundt bildet.",
+    "printTitle": "Vi tar vare på jorda: Hva er lurt?"
+  },
+  "K-829": {
+    "title": "Vi ser nøye på steiner",
+    "instruction": "Hør etter. Hvilken av de tre steinene er det? Sett ring rundt den.",
+    "printTitle": "Vi ser nøye på steiner"
+  },
+  "K-750": {
+    "title": "Dette er meg: Det liker jeg",
+    "instruction": "Hva liker du? Fargelegg ringen under det. Tegn noe annet i ruta.",
+    "printTitle": "Dette er meg: Det liker jeg"
+  },
+  "K-887": {
+    "title": "Likt eller ulikt? Jeg og en venn",
+    "instruction": "Fargelegg én ring hver. Du: svart ring. Vennen din: oransje ring.",
+    "printTitle": "Likt eller ulikt? Jeg og en venn"
+  },
+  "K-708": {
+    "title": "Når følelsene blir store: Hva hjelper?",
+    "instruction": "Først sint, så rolig igjen: Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
+    "printTitle": "Når følelsene blir store: Hva hjelper?"
+  },
+  "K-960": {
+    "title": "Reglene i gruppa vår",
+    "instruction": "Følger de reglene våre? Sett ring rundt tommel opp eller tommel ned.",
+    "printTitle": "Reglene i gruppa vår"
+  },
+  "K-713": {
+    "title": "Bytte på og dele: Hvem sin tur er det?",
+    "instruction": "Hvordan kan de løse det? Tegn en strek fra krangelen til løsningen.",
+    "printTitle": "Bytte på og dele: Hvem sin tur er det?"
+  },
+  "K-709": {
+    "title": "Snille ord og snille hender",
+    "instruction": "Er det snilt sagt? Sett ring rundt tommel opp eller tommel ned.",
+    "printTitle": "Snille ord og snille hender"
+  },
+  "K-807": {
+    "title": "Bli kjent med en ny venn: Kan jeg være med?",
+    "instruction": "Se, si hei, spørre og leke: Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
+    "printTitle": "Bli kjent med en ny venn: Kan jeg være med?"
+  },
+  "K-852": {
+    "title": "Vi lærer på hver vår måte",
+    "instruction": "Er dette greit? Sett ring rundt tommel opp eller tommel ned.",
+    "printTitle": "Vi lærer på hver vår måte"
+  },
+  "K-714": {
+    "title": "Familier er forskjellige",
+    "instruction": "Hvor mange bor her? Tell, og sett ring rundt tallet.",
+    "printTitle": "Familier er forskjellige"
+  },
+  "K-978": {
+    "title": "Det gjør vi i familien vår",
+    "instruction": "Lytt. Hvilket bilde passer? Sett ring rundt det. Tegn noe dere pleier å gjøre.",
+    "printTitle": "Det gjør vi i familien vår"
+  },
+  "K-716": {
+    "title": "Før og nå: Hva brukte de?",
+    "instruction": "Er det fra før eller fra nå? Fargelegg riktig ring.",
+    "printTitle": "Før og nå: Hva brukte de?"
+  },
+  "K-105": {
+    "title": "Stedet vårt da besteforeldrene var små",
+    "instruction": "Samme sted, før og nå: Tegn en strek mellom de to som hører sammen.",
+    "printTitle": "Stedet vårt da besteforeldrene var små"
+  },
+  "K-965": {
+    "title": "Høytider i familiene våre: Hva hører til?",
+    "instruction": "Lytt til navnet på festen. Hvilket bilde hører til? Sett ring rundt det.",
+    "printTitle": "Høytider i familiene våre: Hva hører til?"
+  },
+  "K-780": {
+    "title": "Kirke, moské, synagoge og tempel",
+    "instruction": "Hvilket tegn ser du på bygningen? Tegn en strek.",
+    "printTitle": "Kirke, moské, synagoge og tempel"
+  },
+  "K-785": {
+    "title": "Store spørsmål: Hva tenker du?",
+    "instruction": "Lytt til spørsmålene. Tegn det du tenker, og det en venn tenker.",
+    "printTitle": "Store spørsmål: Hva tenker du?"
+  },
+  "K-790": {
+    "title": "Ett spørsmål, mange svar",
+    "instruction": "Fargelegg én ring hver. Du: svart ring. Vennen din: oransje ring.",
+    "printTitle": "Ett spørsmål, mange svar"
+  },
+  "K-786": {
+    "title": "Å hjelpe: Hvem trenger hva?",
+    "instruction": "Hvem trenger hva? Tegn en strek.",
+    "printTitle": "Å hjelpe: Hvem trenger hva?"
+  },
+  "K-751": {
+    "title": "Alle barn har rettigheter",
+    "instruction": "Rettighet eller ønske? Fargelegg riktig ring.",
+    "printTitle": "Alle barn har rettigheter"
+  },
+  "K-721": {
+    "title": "Hva er rettferdig? Vi deler kjeks",
+    "instruction": "Del kjeksene så alle får like mange. Tegn dem på tallerkenene.",
+    "printTitle": "Hva er rettferdig? Vi deler kjeks"
+  },
+  "K-966": {
+    "title": "Barnemøte: Vi stemmer",
+    "instruction": "Tell stemmene i hver rad. Hva fikk flest? Sett ring rundt det.",
+    "printTitle": "Barnemøte: Vi stemmer"
+  },
+  "K-900": {
+    "title": "Vi løser en krangel: seks steg",
+    "instruction": "Fra krangel til lek: Skriv 1, 2, 3, 4, 5 og 6 i riktig rekkefølge.",
+    "printTitle": "Vi løser en krangel: seks steg"
+  },
+  "K-710": {
+    "title": "Jeg spør først: kroppen min bestemmer jeg over",
+    "instruction": "Hvordan kan vi hilse uten å ta på hverandre? Sett ring rundt tre bilder.",
+    "printTitle": "Jeg spør først: kroppen min bestemmer jeg over"
+  },
+  "K-791": {
+    "title": "Sanger fra hele verden: sangkortet vårt",
+    "instruction": "Hva kommer nå? Sett ring rundt det. Fargelegg ringen under det du hører og vil gjøre.",
+    "printTitle": "Sanger fra hele verden: sangkortet vårt"
+  },
+  "K-803": {
+    "title": "Belte, barnesete og hjelm: godt festet, lett å se",
+    "instruction": "Er dette trygt? Sett ring rundt tommel opp eller tommel ned.",
+    "printTitle": "Belte, barnesete og hjelm: godt festet, lett å se"
+  },
+  "K-804": {
+    "title": "Hvor er det trygt å leke?",
+    "instruction": "Se på bildene, og lytt til setningene. Sett ring rundt tommelen.",
+    "printTitle": "Hvor er det trygt å leke?"
+  },
+  "K-970": {
+    "title": "110, 112 og 113: Vi ringer etter hjelp",
+    "instruction": "Hvilket nummer hører til? Tegn en strek. Når ringer vi? Sett ring rundt tre bilder.",
+    "printTitle": "110, 112 og 113: Vi ringer etter hjelp"
+  },
+  "K-983": {
+    "title": "Adressen min kan jeg: Hvor bor jeg?",
+    "instruction": "Hvilket nummer kommer først? Skriv 1 ved det minste tallet, så 2, 3 og 4.",
+    "printTitle": "Adressen min kan jeg: Hvor bor jeg?"
+  },
+  "K-707": {
+    "title": "Trygge voksne: Hvem kan jeg si det til?",
+    "instruction": "Tegn voksne du stoler på, på fingrene. Fargelegg én ring nederst.",
+    "printTitle": "Trygge voksne: Hvem kan jeg si det til?"
+  },
+  "K-808": {
+    "title": "Stopp! Hjelp og si ifra",
+    "instruction": "Si stopp, trøste, si ifra: Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
+    "printTitle": "Stopp! Hjelp og si ifra"
+  },
+  "K-854": {
+    "title": "Noe ekkelt på skjermen? Vis en voksen",
+    "instruction": "Bli skremt, stoppe, si ifra: Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
+    "printTitle": "Noe ekkelt på skjermen? Vis en voksen"
+  },
+  "K-723": {
+    "title": "Et kart over nabolaget: Hva er hvor?",
+    "instruction": "Gå med fingeren langs gata. Hvor havner du? Sett ring rundt det.",
+    "printTitle": "Et kart over nabolaget: Hva er hvor?"
+  },
+  "K-777": {
+    "title": "By eller bygd?",
+    "instruction": "Mest i byen, mest på bygda, eller begge steder? Fargelegg ringen.",
+    "printTitle": "By eller bygd?"
+  },
+  "K-980": {
+    "title": "Land og hav på globusen",
+    "instruction": "Hvor er spissen av nåla: på land eller i havet? Fargelegg ringen.",
+    "printTitle": "Land og hav på globusen"
+  },
+  "K-888": {
+    "title": "Vi leker bakeri: Hva skal det være?",
+    "instruction": "Hvor mange mynter koster det? Tell prikkene, og sett ring rundt myntene.",
+    "printTitle": "Vi leker bakeri: Hva skal det være?"
+  },
+  "K-977": {
+    "title": "Vi øver på skoleveien",
+    "instruction": "Er dette trygt? Sett ring rundt tommel opp eller tommel ned.",
+    "printTitle": "Vi øver på skoleveien"
+  },
+  "K-812": {
+    "title": "Rommene på skolen",
+    "instruction": "Hva hører til hvor? Tegn en strek fra tingen til rommet.",
+    "printTitle": "Rommene på skolen"
+  },
+  "K-725": {
+    "title": "Hvem møter jeg på skolen?",
+    "instruction": "Hvem bruker hva på jobben? Tegn en strek.",
+    "printTitle": "Hvem møter jeg på skolen?"
+  },
+  "K-705": {
+    "title": "Dette kan jeg! Og det øver jeg på",
+    "instruction": "Alene, med hjelp, eller øver du? Fargelegg én ring.",
+    "printTitle": "Dette kan jeg! Og det øver jeg på"
   }
 }

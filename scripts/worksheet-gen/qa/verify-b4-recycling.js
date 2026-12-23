@@ -614,7 +614,7 @@ const FIX = {
     colorConvention: 'national', refuse: [], materialWords: { organic: 'orgánico', paper: 'reciclable', cardboard: 'reciclable', glass: 'reciclable', plastic: 'reciclable', metal: 'reciclable' }, strand: 'Conocimiento del Medio' }),
 };
 function typeWith(global, block) {
-  return Object.assign({}, TYPE, { build(args, ctx) { return this._buildWith({ global, block }, args, ctx); } });
+  return Object.assign({}, TYPE, { build(args, ctx) { return this._buildWith({ global: block && (block.extraItemsOn || []).includes(id) ? { ...global, items: [...global.items, ...block.extraItems] } : global, block }, args, ctx); } });
 }
 /** The tile fragments of a built body (each `<span class="rc-tile" …>…<span class="rc-dot"></span></span>`). */
 const TILE_RE = /<span class="rc-tile" [^>]*data-lcs-item="([^"]+)"[^>]*data-lcs-bin="([^"]+)"[^>]*>[\s\S]*?<span class="rc-dot"><\/span><\/span>/g;
@@ -712,7 +712,7 @@ async function renderFace(page, type, { locale, baseName, strings }) {
 /** A face type over an injected bank {global, block}: the emitted spec's config + the base's builders. */
 function faceType(id, global, block) {
   const spec = loadType(id);
-  return Object.assign({}, spec, { build(args, ctx) { return this._buildWith({ global, block }, args, ctx); } });
+  return Object.assign({}, spec, { build(args, ctx) { return this._buildWith({ global: block && (block.extraItemsOn || []).includes(id) ? { ...global, items: [...global.items, ...block.extraItems] } : global, block }, args, ctx); } });
 }
 const srcPair = (u) => { const p = decodeURIComponent(u || '').split('/'); return (p[p.length - 2] || '') + '/' + (p[p.length - 1] || '').replace(/@\dx\.webp$/, ''); };
 const wantSrc = (it) => srcPair(fileUri(it.theme, it.noun));
@@ -939,7 +939,7 @@ async function main() {
     // 3. seed sweep (build only)
     if (!QUICK) {
       const sets = new Set(), perBin = {};
-      const IDS = byId(TYPE._globalFor(block, block.extraItemsOn && block.extraItemsOn[0]));
+      const IDS = byId(TYPE._globalFor(en, en.extraItemsOn && en.extraItemsOn[0]));
       const rules = GLOBAL.pageRules;
       for (let k = 1; k <= 20; k++) {
         const rng = makeRng(instanceSeed({ typeId: BASE_ID, theme: null, difficulty: 2, seedEpoch: k }));

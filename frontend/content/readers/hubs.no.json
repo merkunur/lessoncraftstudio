@@ -2,8 +2,8 @@
  "locale": "no",
  "minBooks": 3,
  "index": {
-  "metaTitle": "Småbøker til utskrift for 1. trinn: lydrette og med bilder",
-  "metaDescription": "Småbøker til leseopplæringen på 1. trinn: lydrette bøker steg for steg og bøker med bilder på flere nivåer. Til å skrive ut og brette."
+  "metaTitle": "Småbøker til utskrift, 1.–3. trinn: lydrette og med bilder",
+  "metaDescription": "Småbøker til leseopplæringen på 1. til 3. trinn: lydrette bøker steg for steg og bøker med bilder på flere nivåer. Til å skrive ut og brette."
  },
  "sets": [
   {
@@ -1216,8 +1216,8 @@
      ]
     }
    ],
-   "metaTitle": "Lydrette småbøker til utskrift, steg 9: c, q, w, x og z",
-   "metaDescription": "Lydrette småbøker til utskrift for 1. trinn, steg 9: c, q, w, x og z. Ordbilder: glad, skal og hei. Hver bok brettes av ett ark, med spørsmål til teksten.",
+   "metaTitle": "Småbøker for 1. trinn, steg 9: c, q, w, x og z",
+   "metaDescription": "Småbøker til utskrift for 1. trinn, steg 9: c, q, w, x og z. Ordbilder: glad, skal og hei. Hver bok brettes av ett ark, med spørsmål til teksten.",
    "books": [
     {
      "id": "taxi-til-max",
@@ -4655,7 +4655,7 @@
     1
    ],
    "metaTitle": "Småbøker med bilder til utskrift, nivå C | 1. trinn",
-   "metaDescription": "Småbøker med bilder til utskrift, nivå C: små fortellinger og faktabøker, noen sider med to setninger. For lesetrening på 1. trinn.",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå C: små fortellinger og faktabøker, de fleste sidene med to setninger. For lesetrening på 1. trinn.",
    "books": [
     {
      "id": "dyr-i-nord",
@@ -5007,8 +5007,7 @@
      "title": "Ser du meg nå?",
      "pictureWords": [
       "mørkt",
-      "refleks",
-      "refleksen"
+      "refleks"
      ],
      "newWords": [],
      "pages": {
@@ -5488,8 +5487,7 @@
      "title": "Slik vokser en frosk",
      "pictureWords": [
       "frosken",
-      "rumpetroll",
-      "frosk"
+      "rumpetroll"
      ],
      "newWords": [],
      "pages": {
@@ -5883,8 +5881,7 @@
      "title": "Dinosauren på museet",
      "pictureWords": [
       "dinosaur",
-      "hånda",
-      "dinosauren"
+      "hånda"
      ],
      "newWords": [
       "museet"
@@ -6406,7 +6403,7 @@
     2
    ],
    "metaTitle": "Småbøker med bilder til utskrift, nivå G | 2. trinn",
-   "metaDescription": "Småbøker med bilder til utskrift, nivå G: bøker på sju sider med replikker og opptil tre setninger på siden. For lesetrening på 2. trinn.",
+   "metaDescription": "Småbøker med bilder til utskrift, nivå G: bøker på sju sider med replikker, som regel to eller tre setninger på siden. For lesetrening på 2. trinn.",
    "books": [
     {
      "id": "natt-i-teltet",
@@ -6487,8 +6484,7 @@
       "spekkhoggeren",
       "håkjerringa",
       "kjempeblekkspruten",
-      "båt",
-      "blåhval"
+      "båt"
      ],
      "newWords": [
       "silda",
@@ -6533,7 +6529,6 @@
      "title": "Kalven på vidda",
      "pictureWords": [
       "kalven",
-      "time",
       "fjellet",
       "elva",
       "mygg",
@@ -6558,7 +6553,6 @@
      "pictureWords": [
       "ost",
       "trollet",
-      "osten",
       "vannet",
       "stein",
       "veden",
@@ -6746,7 +6740,6 @@
      "id": "ikke-av-sukker",
      "title": "Ikke av sukker",
      "pictureWords": [
-      "regner",
       "læreren",
       "tau",
       "matpakke",
@@ -7082,7 +7075,6 @@
      "pictureWords": [
       "bukker",
       "troll",
-      "bukken",
       "elva",
       "gress"
      ],
@@ -7229,7 +7221,6 @@
      "pictureWords": [
       "ulven",
       "hunden",
-      "ulver",
       "månen",
       "elg",
       "sau",
@@ -7302,16 +7293,14 @@
      "title": "Ferie på en planet?",
      "pictureWords": [
       "raketten",
-      "sola",
-      "skyer",
+      "Merkur",
+      "Venus",
       "Mars",
       "Jupiter",
       "Saturn",
       "jorda"
      ],
-     "newWords": [
-      "Merkur"
-     ],
+     "newWords": [],
      "pages": {
       "book": "smaboker-k629-feriepaenplanet",
       "color": null,
@@ -7415,8 +7404,7 @@
       "benken",
       "støvler",
       "ballen",
-      "hanskene",
-      "støvelen"
+      "hanskene"
      ],
      "newWords": [
       "keeperen"
@@ -7482,7 +7470,6 @@
       "ski",
       "føtter",
       "satellitt",
-      "meter",
       "kniv",
       "snø"
      ],
@@ -7712,7 +7699,8 @@
      "title": "Puslespillet på Svalbard",
      "pictureWords": [
       "hav",
-      "svane",
+      "svaneøgla",
+      "fiskeøgla",
       "delfin",
       "stein",
       "isbjørnen",
@@ -7742,9 +7730,7 @@
       "foten",
       "hjulet",
       "plaster",
-      "hjul",
-      "motor",
-      "sykkel"
+      "motor"
      ],
      "newWords": [],
      "pages": {
@@ -7895,6 +7881,7 @@
      "pictureWords": [
       "beveren",
       "jakker",
+      "pels",
       "skoger",
       "kartet",
       "tre",
@@ -7918,6 +7905,7 @@
      "id": "101-dager-pa-flate",
      "title": "101 dager på flåte",
      "pictureWords": [
+      "flåte",
       "stokker",
       "globusen",
       "nordmenn",
@@ -7999,8 +7987,7 @@
       "tone",
       "synger",
       "nett",
-      "palmene",
-      "hører"
+      "palmene"
      ],
      "newWords": [],
      "pages": {
@@ -8020,7 +8007,6 @@
       "skjelett",
       "linjal",
       "skjell",
-      "jaktet",
       "hunder",
       "ball",
       "øret"
@@ -8096,7 +8082,6 @@
       "lastebil",
       "stein",
       "bil",
-      "trøtt",
       "sola"
      ],
      "newWords": [],
@@ -8140,7 +8125,9 @@
       "sand",
       "sjakkbrikker",
       "hvalross",
+      "dronningene",
       "kinnet",
+      "soldatene",
       "skjoldet",
       "kart",
       "stol"
@@ -8154,10 +8141,7 @@
       "color": null,
       "talk": "smaboker-k631-sjakkbrikkeneisanda"
      },
-     "cover": {
-      "theme": "activities",
-      "noun": "chess"
-     }
+     "cover": null
     },
     {
      "id": "snekkeren-og-osten",
@@ -8191,10 +8175,8 @@
      "pictureWords": [
       "papegøyer",
       "elgen",
-      "drypper",
       "gran",
       "mose",
-      "hogd",
       "regnjakka"
      ],
      "newWords": [
@@ -8239,7 +8221,6 @@
       "spaden",
       "brødet",
       "eple",
-      "varmere",
       "sola",
       "meitemark",
       "epletre"
@@ -8452,7 +8433,6 @@
       "kappe",
       "låsen",
       "nattvakta",
-      "kappa",
       "lykt",
       "larve",
       "fryseren"
@@ -8474,7 +8454,6 @@
       "kartet",
       "is",
       "munnen",
-      "år",
       "øsa"
      ],
      "newWords": [
@@ -8567,6 +8546,7 @@
       "øret",
       "trapp",
       "vann",
+      "trinn",
       "kamera",
       "steinene"
      ],
@@ -8578,15 +8558,13 @@
       "color": null,
       "talk": "smaboker-k631-trappaforfisk"
      },
-     "cover": {
-      "theme": "At the Supermarket",
-      "noun": "fish"
-     }
+     "cover": null
     },
     {
      "id": "fram-i-rommet",
      "title": "Fram i rommet",
      "pictureWords": [
+      "skip",
       "isen",
       "rakett",
       "sjefen",

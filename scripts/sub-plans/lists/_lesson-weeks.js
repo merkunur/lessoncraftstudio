@@ -73,18 +73,19 @@ const hasOwnPage = (used, type, pin, g) => { const pg = pages.get(type); return 
 const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
 // (fr-units-k, 2026-12-22) cfg.oral(grade, subject, week or time of year, key): what the class does together in a moment without a
 // sheet (the French grande section); the sheet of that moment is a spare one, one page and no easier or harder one, as in assemble.js
+const NOT_EXIT = (list, ok, x) => require('../assemble.js').notExit(loc, unitsFile.units, SCOPE.split(' ')[0], list, ok, x);   // never the exit sheet of a lesson of the class (fresh-copies.json `exit`)
 function takePages(used, type, level, pin, spare) {
   const pg = pages.get(type);
   const g0 = SCOPE.split(' ')[0], elsewhere = (y) => ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g0;   // (fresh-copies.json acrossYears, as assemble.js)
   const LESSON_COPIES = (FRESH.never || []).includes(loc + ' ' + SCOPE) ? lessonsUpTo(loc, unitsFile.units, g0) : ALL_LESSON_COPIES;
-  const pick = (r) => { const all = pg[r].filter(pinned(pin)), x = (freshHere() && ACROSS && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug) && !elsewhere(y))) || (freshHere() && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug))) || (ACROSS && all.find((y) => free(used)(y) && !elsewhere(y))) || all.find(free(used)); if (x) { used.add(x.slug); if (ACROSS && !ACROSS.has(x.slug)) ACROSS.set(x.slug, g0); } return x ? x.slug : null; };
+  const pick = (r) => { const all = pg[r].filter(pinned(pin)); let x = (freshHere() && ACROSS && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug) && !elsewhere(y))) || (freshHere() && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug))) || (ACROSS && all.find((y) => free(used)(y) && !elsewhere(y))) || all.find(free(used)); x = NOT_EXIT(all, free(used), x); if (x) { used.add(x.slug); if (ACROSS && !ACROSS.has(x.slug)) ACROSS.set(x.slug, g0); } return x ? x.slug : null; };
   const up = level === 'hard';
   const core = pick(up ? 'hard' : 'core');
   if (!core) return null;
   if (spare) return { core, hard: null, easy: null };
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
-const hasPage = (used, type, pin) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some(free(used)); };
+const hasPage = (used, type, pin) => { const pg = pages.get(type), ok = free(used); if (!pg) return false; const all = pg.core.filter(pinned(pin)); return !!NOT_EXIT(all, ok, (freshHere() && all.find((y) => ok(y) && !ALL_LESSON_COPIES.has(y.slug))) || all.find(ok)); };
 
 const out = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);

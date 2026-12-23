@@ -25,6 +25,7 @@ const { dotPanel, equalGroups, rulingBlock } = require('../../templates/componen
 const { fileUri, labelsForKey: labels } = require('../../image-cache/resolve.js');
 const { safeNouns } = require('../../lib/b2-common.js');
 const { WP_MULDIV } = require('../../data/b2/wp-muldiv-frames.js');
+const { framesOf } = require('../../data/word-problems/animal-frames.js');
 const W = require('../../lib/word-problems-levelset.js');
 const { seatOnRow } = require('../../lib/key-on-row.js');
 const { divGlyph, mulGlyph } = require('../_shared/notation.js');
@@ -112,7 +113,7 @@ module.exports = {
         guard++;
       } while ((answer === n1 || answer === n2 || (op === 'mul' ? answer > d.max : n1 > d.max) || n1 * (op === 'mul' ? n2 : 1) > d.max) && guard < 100);
       let frame; let g2 = 0;
-      do { frame = rng.pick(bank.frames[op]); g2++; } while (usedFrames.has(frame) && g2 < 20);
+      do { frame = rng.pick(framesOf(bank, op, theme, loc)); g2++; } while (usedFrames.has(frame) && g2 < 20);
       usedFrames.add(frame);
       const name = rng.pick(bank.names);
       const sentence = W.fillLegacy(frame, { name, n1, n2, noun: nounText }, loc, noun.vocabKey);
@@ -171,7 +172,7 @@ module.exports = {
       const name = rng.pick(names);
       const name2 = rng.pick(names.filter((n) => n !== name));
       const noun = nouns[i];
-      const sentence = W.fill(list[fk], { name, name2, n1, n2, n3: '', noun: noun.text, gender: noun.gender }, loc);
+      const sentence = W.fill(W.plateOrShelf(list[fk], theme, loc), { name, name2, n1, n2, n3: '', noun: noun.text, gender: noun.gender }, loc);
       return { op, n1, n2, answer, noun: noun.noun, vocabKey: noun.vocabKey, frame: op + fk, sentence };
     });
     const eq = (p) => (p.op === 'mul' ? `${p.n1} ${mulGlyph(loc)} ${p.n2} = ${p.answer}` : `${p.n1} ${divGlyph(loc)} ${p.n2} = ${p.answer}`);

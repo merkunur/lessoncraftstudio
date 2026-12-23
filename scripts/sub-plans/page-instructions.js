@@ -60,6 +60,10 @@ const readDirection = (type, title, text) => {
 const HAND = { fr: { 'lecture-de-consignes-k086-2': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'lecture-de-consignes-k086-4': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.' } }[loc] || {};
 // native pages with a direction in quite other words than the type's; each read on its printed page (2026-12-23)
 const SEEN = { nl: 'G1-167 G1-168 G1-173 G1-591 G1-624 G1-882 K-664'.split(' ') }[loc] || [];
+// (sv-fr-defects-3, 2026-12-23) the easier copies have a direction of their own (level-instructions.json, or an instruction of the type's strings) and an
+// information box or a text right after it: a printed direction that begins with one of them ends where it ends
+const LEVELS = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'level-instructions.json'), 'utf8'));
+const levelOwn = (type, d) => { const list = [...Object.values(LEVELS[type] || {}).map((x) => x && x[loc]), ...Object.entries(strings[type]).filter(([k]) => /instruct/i.test(k)).map(([, v]) => v)].filter((x) => typeof x === 'string' && bare(x).length > 15 && bare(d).startsWith(bare(x))); return list.length ? flat(list.sort((a, b) => b.length - a.length)[0]) : d; };
 const out = {}, bad = [];
 for (const b of plan) {
   const f = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text', textName(loc, b.core) + '.txt');
@@ -68,7 +72,7 @@ for (const b of plan) {
   if (out[b.core] || !fs.existsSync(f)) continue;
   const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/-[⁠​]?t[⁠​]? [⁠​]?u(?!\p{L})/gu, '-tu').replace(/ (?:Made with|Créé avec) .*$/, '');
   if (READ && bare(text.replace(/[\u2060\u200b\u00ad]/g, '')).includes(bare(own))) continue;
-  if (READ) { const d = readDirection(b.type, b.title, text); if (d) out[b.core] = d; else bad.push(b.type + ' ' + b.core + ': ' + text.slice(0, 160)); continue; }
+  if (READ) { const d = readDirection(b.type, b.title, text); if (d) out[b.core] = levelOwn(b.type, d); else bad.push(b.type + ' ' + b.core + ': ' + text.slice(0, 160)); continue; }
   if (text.includes(own)) continue;
   // the sentences after the name and date lines, or after the title: from a capital to the last full stop before the first exercise
   let best = null;

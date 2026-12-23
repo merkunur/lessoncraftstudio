@@ -20,6 +20,17 @@
     "1:syllables-split",
     "1:phoneme-boxes",
     "1:letter-sound-intro"
+   ],
+   "science": [
+    "K:seasons#arstidene-skifter",
+    "1:body-parts",
+    "1:food-groups"
+   ],
+   "social": [
+    "K:class-rules",
+    "1:make-friends-solve-conflicts",
+    "1:different-ways-to-learn",
+    "K:road-safety#hvor-er-det-trygt-a-krysse"
    ]
   },
   "K": {

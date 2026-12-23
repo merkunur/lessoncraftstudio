@@ -15,7 +15,7 @@
    "gradeLabel": "grande section",
    "slug": "attendus-maths-grande-section",
    "title": "Attendus de grande section en maths : le programme en vigueur et nos leçons",
-   "metaTitle": "Attendus grande section en maths : programme en vigueur",
+   "metaTitle": "Attendus de grande section en maths : programme en vigueur",
    "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "place": [
     [
@@ -361,7 +361,7 @@
    "gradeLabel": "grande section",
    "slug": "attendus-francais-grande-section",
    "title": "Attendus de grande section en langage oral et écrit : le programme et nos séances",
-   "metaTitle": "Attendus grande section en français : programme et séances",
+   "metaTitle": "Attendus de grande section en langage oral et écrit",
    "metaDescription": "Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun."
   },
   {
@@ -441,6 +441,7 @@
    "status": "live",
    "registry": "fr",
    "framework": "programme-2026-histoire-geographie-cycle2",
+   "groupBy": "domain",
    "partsTitle": "Le temps, l’école et le monde",
    "subject": "social",
    "grades": [
@@ -491,7 +492,7 @@
    "registry": "fr",
    "framework": "programme-2026-sciences-technologie-cycle2",
    "partBy": "domain",
-   "partsTitle": "Matière, vivant, corps et objets techniques",
+   "partsTitle": "Les objets techniques",
    "subject": "science",
    "grades": [
     "2"
@@ -507,6 +508,7 @@
    "status": "live",
    "registry": "fr",
    "framework": "programme-2026-histoire-geographie-cycle2",
+   "groupBy": "domain",
    "partsTitle": "Le passé, ses traces et les espaces du monde",
    "subject": "social",
    "grades": [
@@ -574,7 +576,7 @@
    "registry": "fr",
    "framework": "programme-2026-sciences-technologie-cycle2",
    "partBy": "domain",
-   "partsTitle": "Matière, vivant, corps et objets techniques",
+   "partsTitle": "Les objets techniques",
    "subject": "science",
    "grades": [
     "3"
@@ -590,6 +592,7 @@
    "status": "live",
    "registry": "fr",
    "framework": "programme-2026-histoire-geographie-cycle2",
+   "groupBy": "domain",
    "partsTitle": "De la Préhistoire au Moyen Âge, et les espaces français",
    "subject": "social",
    "grades": [

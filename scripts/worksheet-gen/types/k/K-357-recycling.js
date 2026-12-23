@@ -1017,7 +1017,7 @@ module.exports = {
   async verify(page) {
     const layout = await page.evaluate(() => { const r = document.querySelector('[data-ws-content][data-lcs-recycling]'); return r ? (r.dataset.lcsLayout === undefined ? null : r.dataset.lcsLayout) : null; });
     if (layout !== null) return this._verifyFace(page);
-    return page.evaluate(() => {
+    return page.evaluate((OWN_STEMS) => {   // OWN_STEMS: a language may show its own drawing for a library noun (lib/colour-art.js LOC_PICTURES)
       const fails = [];
       const MATERIALS = ['paper', 'cardboard', 'glass', 'plastic', 'metal', 'organic'];
       // the global bank's pageRules (data/b4/recycling.json) — the gate asserts these two copies agree
@@ -1094,7 +1094,7 @@ module.exports = {
         const dir = parts[parts.length - 2] || '', file = parts[parts.length - 1].replace(/@\dx\.webp$/, '').replace(/\.\w+$/, '');
         if (BW.test(dir)) fails.push(`${what}: picture from a B&W directory "${dir}"`);
         // (a language's own drawing is a data: URI built from its id, it has no folder and file name to compare)
-        if (!(/^data:image\/svg/.test(im.src) && el.dataset.lcsTheme === 'recycling-art-sv') && (dir !== el.dataset.lcsTheme || file !== el.dataset.lcsNoun)) fails.push(`${what}: picture ${dir}/${file} ≠ the stamped ${el.dataset.lcsTheme}/${el.dataset.lcsNoun} (src is not the opened picture)`);
+        if (!(/^data:image\/svg/.test(im.src) && el.dataset.lcsTheme === 'recycling-art-sv') && !((((OWN_STEMS || {})[(document.documentElement.lang || '').slice(0, 2)] || {})[el.dataset.lcsNoun] || []).includes(file)) && (dir !== el.dataset.lcsTheme || file !== el.dataset.lcsNoun)) fails.push(`${what}: picture ${dir}/${file} ≠ the stamped ${el.dataset.lcsTheme}/${el.dataset.lcsNoun} (src is not the opened picture)`);
         const r = im.getBoundingClientRect();
         if (Math.min(r.width, r.height) < minIcon - 0.6) fails.push(`${what}: icon ${Math.round(Math.min(r.width, r.height))} px < ${minIcon}`);
         const tr = el.getBoundingClientRect();
@@ -1136,7 +1136,7 @@ module.exports = {
       if (tiles.length && pillRects.length) { const z = pillTop - stripBottom; if (z < 200 || z > 300) fails.push(`measured line zone ${Math.round(z)} px outside 200..300 (dot to pill)`); }
       if (body && rr.top - body.getBoundingClientRect().top > 8) fails.push(`the stage floats ${Math.round(rr.top - body.getBoundingClientRect().top)} px below the body top (slack must fall below the bins)`);
       return fails;
-    });
+    }, require('../../lib/colour-art.js').localFileStems());
   },
 };
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-357'));

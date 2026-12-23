@@ -1063,6 +1063,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "none": "counting small sets of the surroundings is a process of preschool; the processes of first grade start with the numbers to 100",
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2809,6 +2813,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "F4.SPC.13.G4.3",
+     "rel": "teaches",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3346,6 +3360,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "none": "no process of Fases 3 and 4 names points in a coordinate system",
    "by": "authored"
   },
   "3:fraction-unit-build": {
@@ -7125,6 +7143,21 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.SPC.3.GP1.2",
+     "rel": "extends",
+     "grade": "P1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7167,6 +7200,21 @@
      "id": "F3.SPC.1.G1.1",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "F2.SPC.3.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.2.GP2.3",
+     "rel": "prepares",
+     "grade": "P2"
     }
    ],
    "by": "authored"
@@ -7220,6 +7268,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "F2.ENS.2.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.2.GP1.2",
+     "rel": "extends",
+     "grade": "P1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -7261,6 +7324,21 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "F2.HC.8.GP2.3",
+     "rel": "prepares",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.8.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:wind-watch": {
@@ -7324,6 +7402,21 @@
      "rel": "teaches",
      "grade": "P2"
     },
+    {
+     "id": "F2.SPC.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.SPC.3.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
     {
      "id": "F2.SPC.1.GP3.3",
      "rel": "teaches",
@@ -7419,6 +7512,16 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP3.5",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -7481,6 +7584,16 @@
   },
   "K:electricity-detectives": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "F2.SPC.9.GP2.1",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "K:body-needs": {
@@ -7568,6 +7681,36 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "F2.SPC.1.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.1.GP3.3",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "F2.SPC.3.GP2.4",
+     "rel": "prepares",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.SPC.1.GP2.3",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7608,6 +7751,21 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "F2.SPC.9.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:follow-a-build-sheet": {
@@ -8805,6 +8963,31 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.SPC.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -8907,6 +9090,16 @@
      "id": "F3.SPC.5.G2.3",
      "rel": "extends",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "F4.ENS.2.G3.2",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9389,12 +9582,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "none": "no content of the Mexican programme for these grades asks for the Netherlands on the map of Europe",
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "F3.ENS.1.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:homes-near-school": {
@@ -9420,6 +9627,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "F2.SPC.4.GP3.7",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.ENS.7.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.ENS.7.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -9429,6 +9656,21 @@
     },
     {
      "id": "F3.ENS.10.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "F2.HC.1.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F3.ENS.5.G1.1",
      "rel": "prepares",
      "grade": "1"
     }
@@ -9449,6 +9691,16 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "F2.ENS.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:songs-from-around-the-world": {
@@ -9560,6 +9812,21 @@
   },
   "K:class-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "F2.HC.5.GP1.3",
+     "rel": "prepares",
+     "grade": "P1"
+    },
+    {
+     "id": "F3.ENS.12.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:take-turns-share": {
@@ -9738,6 +10005,31 @@
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "F3.ENS.18.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.5",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.8.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "1:map-key": {
@@ -10713,6 +11005,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "none": "no content of the Mexican programme for these grades asks for the provinces of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "none": "no content of the Mexican programme for these grades asks for the cities, rivers and lakes of the Netherlands; where it names such things, it names those of its own country",
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "none": "no content of the Mexican programme for these grades asks for the countries of Europe and their capitals",
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "none": "no content of the Mexican programme for these grades asks for the Caribbean islands of the Kingdom of the Netherlands",
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10773,6 +11081,20 @@
   },
   "3:adapt-or-modify": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "none": "no content of the Mexican programme for these grades asks for how a lake became land and how a polder is kept dry",
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "F4.ENS.5.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -10859,6 +11181,10 @@
   },
   "3:two-sources-one-event": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:war-and-liberation": {
+   "none": "no content of the Mexican programme for these grades asks for the Second World War in the Netherlands",
    "by": "authored"
   },
   "3:who-made-a-source": {
@@ -10948,8 +11274,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "none": "no content of the Mexican programme for these grades asks for child labour in the past and the laws that ended it",
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "none": "no content of the Mexican programme for these grades asks for the work and the place of a large sea port",
    "by": "authored"
   },
   "3:jobs-for-everyone": {
@@ -11078,12 +11412,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:hunebedden": {
+   "none": "no content of the Mexican programme for these grades asks for the Stone Age and its graves",
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "none": "no goal of this curriculum for these grades names the Stone Age or its graves",
    "by": "authored"
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "none": "no content of the Mexican programme for these grades asks for the Romans at the border on the Rhine",
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "none": "no content of the Mexican programme for these grades asks for life in a castle of the Middle Ages",
    "by": "authored"
   },
   "3:map-of-the-roman-empire": {
@@ -11399,6 +11745,21 @@
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "F2.HC.6.GP2.5",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.ENS.5.GP2.1",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
    "by": "authored"
   },
   "K:bug-bites-and-head-lice": {
@@ -12175,6 +12536,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "F4.ENS.17.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12400,6 +12771,21 @@
   },
   "3:healthy-unhealthy-friendships": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "F4.HC.2.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.HC.8.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:support-and-acceptance": {
@@ -12735,6 +13121,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "F2.HC.5.GP1.2",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F3.ENS.14.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12784,6 +13185,46 @@
    ],
    "by": "authored"
   },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.3",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.4.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "F2.HC.1.GP2.3",
+     "rel": "prepares",
+     "grade": "P2"
+    },
+    {
+     "id": "F3.ENS.8.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "F2.HC.5.GP1.2",
+     "rel": "prepares",
+     "grade": "P1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12802,6 +13243,101 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "F2.SPC.6.GP2.5",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "F2.HC.1.GP3.2",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "F2.HC.1.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.ENS.7.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.1.GP2.3",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "F2.HC.4.GP1.1",
+     "rel": "teaches",
+     "grade": "P1"
+    },
+    {
+     "id": "F2.HC.4.GP2.4",
+     "rel": "prepares",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "F2.HC.5.GP2.2",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.5.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "F2.HC.4.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "F2.HC.4.GP2.1",
+     "rel": "teaches",
+     "grade": "P2"
+    },
+    {
+     "id": "F2.HC.4.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "1:what-is-right": {

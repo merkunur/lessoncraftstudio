@@ -2,132 +2,6 @@
  "$comment": "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject and one school year, for one time of year (written by scripts/sub-plans/lists/build-fr-defs.js) or for one week of a plan (position 'week', written by scripts/sub-plans/lists/build-fr-weeks.js, which also sets the order of this file). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex and linked from nowhere.",
  "packs": [
   {
-   "id": "mags-early",
-   "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "early",
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, grande section : début d'année",
-   "metaTitle": "Séance de remplacement maths GS : début d'année",
-   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en début d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039",
-     "spare": true,
-     "together": "Les doigts cachés : les mains dans le dos, vous dites « trois ». Chacun prépare trois doigts sans regarder, puis tout le monde montre. Qui a fait autrement, avec les deux mains ? Continuez jusqu'à cinq, et avancez jusqu'à dix si la classe suit."
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "K:count-how-many",
-     "type": "K-027"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:shape-naming",
-     "type": "K-368"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-405",
-     "spare": true,
-     "together": "Le compte à rebours du silence : dites « cinq » à voix normale, « quatre » plus bas, « trois » encore plus bas, « deux » du bout des lèvres, et « un » sans aucun bruit. Restez ainsi quelques secondes. Un élève mène le deuxième compte."
-    }
-   ]
-  },
-  {
-   "id": "mags-middle",
-   "slug": "seance-de-remplacement-mathematiques-grande-section-milieu-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, grande section : milieu d'année",
-   "metaTitle": "Séance de remplacement maths GS : milieu d'année",
-   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en milieu d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:numeral-formation",
-     "type": "K-237",
-     "spare": true,
-     "together": "Cache-cubes : montrez six cubes, comptez-les ensemble. Couvrez-en quelques-uns avec un foulard. On en voit quatre : combien sont cachés ? Les élèves répondent avec les doigts, puis on soulève. Un élève prépare la cachette suivante."
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "K:number-bonds-k",
-     "type": "K-274"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-413",
-     "spare": true,
-     "together": "Le miroir lent : levez les bras très doucement, penchez-vous, ouvrez une main, puis l'autre. Les élèves sont votre reflet. Un volontaire prend votre place. Terminez assis, les deux mains à plat, sans un bruit."
-    }
-   ]
-  },
-  {
-   "id": "mags-late",
-   "slug": "seance-de-remplacement-mathematiques-grande-section-fin-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "late",
-   "form": "lesson",
-   "subject": "math",
-   "title": "Séance de remplacement en mathématiques, grande section : fin d'année",
-   "metaTitle": "Séance de remplacement maths GS : fin d'année",
-   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en fin d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-294",
-     "spare": true,
-     "together": "Roule ou ne roule pas : rassemblez une balle, une boîte, un tube de colle fermé, un gros feutre. Avant chaque essai sur le sol, la classe vote. Ensuite, un élève décrit un objet sans le nommer : « Il est plat dessus, plat dessous, et il roule. »"
-    },
-    {
-     "key": "math",
-     "minutes": 15,
-     "point": "K:count-on",
-     "type": "K-444"
-    },
-    {
-     "key": "numbers",
-     "minutes": 10,
-     "point": "K:count-sides",
-     "type": "K-075"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:patterns",
-     "type": "K-049",
-     "spare": true,
-     "together": "La question pour finir : « Où as-tu vu un nombre depuis ce matin ? » Sur la porte, sur un vêtement, dans un livre… Cinq réponses, sans commentaire. On respire deux fois lentement, et la séance est finie."
-    }
-   ]
-  },
-  {
    "id": "ma1-early",
    "slug": "seance-de-remplacement-mathematiques-cp-debut-d-annee",
    "status": "live",
@@ -250,6 +124,384 @@
      "type": "G1-424",
      "spare": true,
      "together": "L'objet mystère : pensez à un objet de la classe et donnez trois indices avec des nombres : « Il a quatre pieds. Il y en a plus de dix. Il est moins haut que moi. » La classe chuchote sa réponse au signal. Un élève propose le suivant."
+    }
+   ]
+  },
+  {
+   "id": "fr1-early",
+   "slug": "seance-de-remplacement-francais-cp-debut-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : début d'année",
+   "metaTitle": "Séance de remplacement français CP : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en début d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "spare": true,
+     "together": "La lettre qui se montre peu à peu : tracez au tableau une lettre que la classe connaît, un trait après l’autre, sans rien dire. Qui la reconnaît dit son nom, le bruit qu’elle fait et un mot où on l’entend. Faites cinq lettres."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-247",
+     "spare": true,
+     "together": "Le mot chuchoté : dites une petite phrase à l’oreille d’un élève, il la passe à son voisin, et ainsi de suite. Le dernier la dit tout haut. A-t-elle changé en route ? Recommencez avec la phrase d’un élève."
+    }
+   ]
+  },
+  {
+   "id": "fr1-middle",
+   "slug": "seance-de-remplacement-francais-cp-milieu-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : milieu d'année",
+   "metaTitle": "Séance de remplacement français CP : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en milieu d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-case",
+     "type": "K-222",
+     "spare": true,
+     "together": "Deux mots sur l’ardoise : dites « moto », puis « tapis ». Chacun écrit, on lève les ardoises ensemble. Demandez : « Comment avez-vous fait ? Qu’est-ce que l’on n’entend pas ? » Écrivez le mot au tableau ; chacun corrige le sien."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:silent-final-letters",
+     "type": "G1-058"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "spare": true,
+     "together": "Le personnage : ouvrez un livre que la classe connaît, sans montrer la page. Décrivez un personnage en trois phrases. La classe trouve qui c’est. Un élève choisit ensuite une page et décrit à son tour."
+    }
+   ]
+  },
+  {
+   "id": "fr1-late",
+   "slug": "seance-de-remplacement-francais-cp-fin-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CP : fin d'année",
+   "metaTitle": "Séance de remplacement français CP : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CP en fin d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225",
+     "spare": true,
+     "together": "Hier, aujourd’hui, demain : faites un geste et dites « Je marche ». Demandez : « Et hier ? Et demain ? » La classe répond « Hier, j’ai marché. Demain, je marcherai. » Continuez avec « chanter » et « sauter »."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-368"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-303"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "L’histoire lue à plusieurs : prenez un livre court. Vous lisez, et à chaque page un élève volontaire lit une phrase. À la fin, la classe raconte l’histoire en trois phrases : le début, le problème, la fin."
+    }
+   ]
+  },
+  {
+   "id": "sc1-early",
+   "slug": "seance-de-remplacement-sciences-cp-debut-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CP : début d'année",
+   "metaTitle": "Séance de remplacement sciences CP : début d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CP, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355",
+     "spare": true,
+     "together": "Le corps en vingt mots : la classe a deux minutes pour trouver vingt parties du corps. Un élève en dit une et la montre, un autre tient le compte sur ses doigts. Quelle partie personne n’avait trouvée au début ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animal-groups-homes",
+     "type": "K-204"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "P:caterpillar-to-butterfly",
+     "type": "K-996"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Ce que mes oreilles ont trouvé : une minute de silence, les yeux fermés. Combien de bruits différents ? On compte sur ses doigts, sans parler. Cinq élèves nomment un bruit chacun, sans répéter celui d’un autre."
+    }
+   ]
+  },
+  {
+   "id": "sc1-middle",
+   "slug": "seance-de-remplacement-sciences-cp-milieu-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CP : milieu d'année",
+   "metaTitle": "Séance de remplacement sciences CP : milieu d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CP, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:body-parts",
+     "type": "G1-356",
+     "spare": true,
+     "together": "Je pense à une chose : « Elle n’est pas vivante. Elle est dure. Des humains l’ont fabriquée. » La classe pose des questions auxquelles vous répondez par oui ou par non. À dix questions, donnez la réponse. Un élève prend votre place."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Un livre sur la nature : choisissez un documentaire du coin lecture. Montrez trois pages et lisez une phrase par page. « Qu’est-ce que vous ne saviez pas ? » Le livre reste ouvert sur la table pour ceux qui veulent le regarder."
+    }
+   ]
+  },
+  {
+   "id": "sc1-late",
+   "slug": "seance-de-remplacement-sciences-cp-fin-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CP : fin d'année",
+   "metaTitle": "Séance de remplacement sciences CP : fin d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CP, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214",
+     "spare": true,
+     "together": "La chaîne des animaux : un élève nomme un animal, le suivant dit s’il a des poils, des plumes ou des écailles, le troisième dit où il vit, le quatrième propose un autre animal. Faites passer un objet pour savoir qui parle."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:where-food-comes-from",
+     "type": "G1-079"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Une promesse à la planète : chacun pense à un petit geste, éteindre la lampe, finir son verre d’eau. Six élèves le disent. Écrivez les gestes au tableau ; en sortant, le dernier éteint la lumière."
+    }
+   ]
+  },
+  {
+   "id": "hg1-early",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-debut-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CP : début d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CP : début d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208",
+     "spare": true,
+     "together": "Le lieu et la règle : dites « la bibliothèque », la classe chuchote ; « la cour », elle fait le geste de courir ; « le couloir », elle marche sur place ; « la cantine », elle s’assoit bien droite. Un élève donne les lieux."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Le silence qui voyage : un élève se lève, va toucher la porte sans un bruit et revient s’asseoir. La classe écoute, les yeux fermés, et lève la main si elle entend quelque chose. Trois élèves essaient."
+    }
+   ]
+  },
+  {
+   "id": "hg1-middle",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-milieu-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CP : milieu d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CP : milieu d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:keep-trying",
+     "type": "K-870",
+     "spare": true,
+     "together": "La date en équipe : un élève dit le jour, un autre le nombre, un troisième le mois. Écrivez la date au tableau. « Et hier ? Et demain ? » Continuez : combien de jours d’école y a-t-il encore cette semaine ?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:where-in-the-classroom",
+     "type": "G1-852"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "Le film de la journée : les yeux fermés, chacun revoit sa journée depuis l’arrivée à l’école. Deux élèves la racontent dans l’ordre, avec « d’abord », « ensuite », « enfin ». La classe ajoute ce qui manque."
+    }
+   ]
+  },
+  {
+   "id": "hg1-late",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-fin-d-annee",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CP : fin d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CP : fin d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:family-generations",
+     "type": "G1-385",
+     "spare": true,
+     "together": "Vrai partout ? « Tous les enfants ont le droit d’apprendre. » « Il fait nuit partout en même temps. » « La France a des îles loin d’ici. » Debout si c’est vrai. Un élève explique, un autre complète."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:our-town-places",
+     "type": "G1-959"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:tools-that-measure-time",
+     "type": "G1-091"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "« Sur le pont d’Avignon » : on chante et l’on fait les gestes assis, les musiciens, les jardiniers. Les élèves ajoutent un métier de la commune. Le dernier couplet se chante bouche fermée."
     }
    ]
   },
@@ -380,6 +632,384 @@
    ]
   },
   {
+   "id": "fr2-early",
+   "slug": "seance-de-remplacement-francais-ce1-debut-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : début d'année",
+   "metaTitle": "Séance de remplacement français CE1 : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "spare": true,
+     "together": "Le son [s] a plusieurs habits : dictez sur l’ardoise « poisson », puis « garçon », « cerise », « salade ». Après chaque mot, comparez les ardoises et cherchez les lettres qui font ce son. Gardez une liste au tableau pour la classe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:agreement-chain",
+     "type": "G1-057"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Le téléphone des mots : chuchotez une courte phrase à un élève, qui la passe à son voisin. Le dernier la dit à voix haute. On compare avec la phrase du départ, puis un élève en choisit une autre."
+    }
+   ]
+  },
+  {
+   "id": "fr2-middle",
+   "slug": "seance-de-remplacement-francais-ce1-milieu-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : milieu d'année",
+   "metaTitle": "Séance de remplacement français CE1 : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "spare": true,
+     "together": "Point, question ou exclamation ? Lisez une phrase avec votre voix. Les élèves dessinent le signe dans l’air : « Tu viens ? », « Tu viens. », « Tu viens ! » Un élève dit à son tour « Il pleut » de trois façons, et la classe trouve le signe."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "spare": true,
+     "together": "Merci : chacun pense à une aide reçue pendant la séance et le dit en une phrase entière, « Merci, Lou, de m’avoir prêté ta gomme ». Commencez en remerciant la classe."
+    }
+   ]
+  },
+  {
+   "id": "fr2-late",
+   "slug": "seance-de-remplacement-francais-ce1-fin-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE1 : fin d'année",
+   "metaTitle": "Séance de remplacement français CE1 : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE1 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Ni oui ni non : un volontaire s’assoit face à la classe. On lui pose des questions pendant une minute ; il répond par des phrases entières, sans dire oui ni non. La classe vérifie que chaque question en est bien une."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-or-information",
+     "type": "G2-887"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-261"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
+    }
+   ]
+  },
+  {
+   "id": "sc2-early",
+   "slug": "seance-de-remplacement-sciences-ce1-debut-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE1 : début d'année",
+   "metaTitle": "Séance de remplacement sciences CE1 : début d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE1, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:where-food-comes-from",
+     "type": "G1-079",
+     "spare": true,
+     "together": "Vingt questions au corps : un élève choisit en secret une partie du corps. La classe demande : « Est-elle au-dessus de la taille ? Peut-elle plier ? » Il répond par oui ou par non. Trois tours."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:small-animals-in-the-grass",
+     "type": "G2-743"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "La main qui respire : on suit le contour de sa main avec un doigt. On monte, on inspire ; on descend, on souffle. Cinq doigts, cinq respirations. Recommencez avec l’autre main, un peu plus lentement."
+    }
+   ]
+  },
+  {
+   "id": "sc2-middle",
+   "slug": "seance-de-remplacement-sciences-ce1-milieu-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE1 : milieu d'année",
+   "metaTitle": "Séance de remplacement sciences CE1 : milieu d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE1, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348",
+     "spare": true,
+     "together": "Vrai, faux, je vérifie : « L’air existe, même si on ne le voit pas. » « Un insecte a huit pattes. » « Le verre se trie avec le papier. » Debout pour vrai, assis pour faux. À chaque erreur, un élève répare la phrase."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:clean-air",
+     "type": "G2-900"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:migrating-birds",
+     "type": "G1-952"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "La tablette de chocolat : la tête, les épaules, les bras fondent l’un après l’autre sur la table. Attendez que tout soit fondu, comptez dix secondes, puis on durcit de nouveau, bien droit sur sa chaise."
+    }
+   ]
+  },
+  {
+   "id": "sc2-late",
+   "slug": "seance-de-remplacement-sciences-ce1-fin-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE1 : fin d'année",
+   "metaTitle": "Séance de remplacement sciences CE1 : fin d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE1, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G2-505",
+     "spare": true,
+     "together": "Le savant de la minute : tirez au sort quatre élèves. Chacun parle trente secondes d’une chose apprise en sciences, une plante, un animal, une ampoule. La classe pose une question à chacun."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:body-parts-food-water-air",
+     "type": "G2-857"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:best-material",
+     "type": "G2-585"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Une gorgée d’eau : chacun boit un peu d’eau, lentement, en pensant au chemin qu’elle fait. On pose la gourde, on respire trois fois, on range sa table pour que le regard soit tranquille."
+    }
+   ]
+  },
+  {
+   "id": "hg2-early",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-debut-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : début d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE1 : début d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654",
+     "spare": true,
+     "together": "Le bonjour qui convient : un élève croise un camarade, la directrice, un petit de maternelle, le facteur. Que dit-il ? Tu ou vous ? La classe écoute et propose une autre façon polie."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:polite-requests",
+     "type": "G2-659"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:class-agreement",
+     "type": "G2-614"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Un mot pour plus tard : chacun pense à un mot gentil qu’il dira au prochain retour en classe. Trois élèves le partagent. Ceux qui préfèrent le garder le gardent."
+    }
+   ]
+  },
+  {
+   "id": "hg2-middle",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-milieu-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : milieu d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE1 : milieu d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:past-present-future",
+     "type": "G2-911",
+     "spare": true,
+     "together": "Avant ou après moi ? Dites « l’invention du train », « la naissance de mon petit cousin », « les châteaux forts », « mon entrée au CE1 ». Les élèves montrent derrière eux si c’est avant leur naissance, devant eux si c’est après."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:flag-and-national-symbols",
+     "type": "G2-083"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157",
+     "spare": true,
+     "together": "L’histoire à suivre : lisez deux pages d’un livre de la classe et arrêtez-vous au bon moment. « Que va-t-il se passer ? » Chacun répond à son voisin. Laissez un marque-page pour l’enseignant."
+    }
+   ]
+  },
+  {
+   "id": "hg2-late",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-fin-d-annee",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : fin d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE1 : fin d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361",
+     "spare": true,
+     "together": "Le globe dans la tête : un élève nomme un lieu, une montagne, un fleuve, une ville, un désert. Le suivant dit le continent, ou demande de l’aide. Dix lieux, tous différents, pour faire le tour de la Terre."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:city-suburb-town",
+     "type": "G2-679"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:museum-and-archive",
+     "type": "G3-417"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Merci pour l’année : chacun cherche une personne de l’école à remercier, pour un sourire, un repas ou une porte tenue. Écrivez cinq noms au tableau. Qui ira le lui dire ?"
+    }
+   ]
+  },
+  {
    "id": "ma3-early",
    "slug": "seance-de-remplacement-mathematiques-ce2-debut-d-annee",
    "status": "live",
@@ -506,6 +1136,888 @@
    ]
   },
   {
+   "id": "fr3-early",
+   "slug": "seance-de-remplacement-francais-ce2-debut-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : début d'année",
+   "metaTitle": "Séance de remplacement français CE2 : début d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Jamais, plus, rien : posez une question, « Bois-tu encore du lait ? » L’élève répond par une phrase négative entière : « Non, je ne bois plus de lait. » On guette le petit « ne », que l’on oublie souvent en parlant."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:plural-nouns",
+     "type": "G2-349"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Merci à… : chacun pense à quelqu’un qui l’a aidé pendant la séance et le dit en une phrase entière. Commencez vous-même, avec quelque chose de précis : « Merci à la table du fond d’avoir ramassé les feuilles. »"
+    }
+   ]
+  },
+  {
+   "id": "fr3-middle",
+   "slug": "seance-de-remplacement-francais-ce2-milieu-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : milieu d'année",
+   "metaTitle": "Séance de remplacement français CE2 : milieu d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "spare": true,
+     "together": "La valise : « Dans ma valise, je mets un pull rouge. » Chacun répète et ajoute un nom avec un adjectif. Au bout de six objets, on met toute la valise au pluriel : « des pulls rouges ». On écrit au tableau les deux plus difficiles."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:endings-that-agree",
+     "type": "G3-452"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-379",
+     "spare": true,
+     "together": "Le film dans la tête : lisez un court passage d’un livre de la classe. Les élèves ferment les yeux, puis dessinent en deux minutes ce qu’ils ont vu. On compare : qu’est-ce que le texte disait, qu’a-t-on ajouté ?"
+    }
+   ]
+  },
+  {
+   "id": "fr3-late",
+   "slug": "seance-de-remplacement-francais-ce2-fin-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en français, CE2 : fin d'année",
+   "metaTitle": "Séance de remplacement français CE2 : fin d'année",
+   "metaDescription": "Séance de remplacement en français pour le CE2 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:superordinate-words",
+     "type": "G3-442",
+     "spare": true,
+     "together": "Prendre la mouche, donner sa langue au chat : dessinez une expression au tableau, mot à mot. La classe la reconnaît et explique ce qu’elle veut vraiment dire. Un élève en dessine une autre. On cherche dans quelle situation on l’emploie."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:main-idea-key-details",
+     "type": "G3-672"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "spare": true,
+     "together": "Cinq minutes de lecture à soi : chacun prend un livre et s’installe comme il veut, en silence. À la fin, trois volontaires lisent la première phrase de leur page. Donne-t-elle envie de lire la suite ?"
+    }
+   ]
+  },
+  {
+   "id": "sc3-early",
+   "slug": "seance-de-remplacement-sciences-ce2-debut-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE2 : début d'année",
+   "metaTitle": "Séance de remplacement sciences CE2 : début d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE2, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:best-material",
+     "type": "G2-585",
+     "spare": true,
+     "together": "Le débat du matin : « Le vent, est-ce vivant ? Et le feu ? Et une graine ? » Laissez trois élèves défendre leur idée, puis cherchez ensemble ce que fait un être vivant : il naît, il se nourrit, il grandit."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:relations-between-living-things",
+     "type": "G2-068"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-364"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Une question pour plus tard : chacun écrit sur une bande de papier une question que la séance n’a pas résolue. Glissez-les dans une enveloppe pour l’enseignant de la classe et lisez-en deux à voix haute."
+    }
+   ]
+  },
+  {
+   "id": "sc3-middle",
+   "slug": "seance-de-remplacement-sciences-ce2-milieu-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE2 : milieu d'année",
+   "metaTitle": "Séance de remplacement sciences CE2 : milieu d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE2, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:people-change-the-land",
+     "type": "G2-886",
+     "spare": true,
+     "together": "Vingt secondes pour convaincre : un élève tire un mot, « glaçon », « muscle », « ver de terre », « filtre ». Il en dit deux choses vraies. La classe en ajoute une. Quatre élèves passent."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:changes-of-state",
+     "type": "G3-719"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:living-thing-id-card",
+     "type": "G3-119"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:logic-grids",
+     "type": "G3-378",
+     "spare": true,
+     "together": "Le cœur au repos : assis bien droit, une main sur la poitrine, on attend que le cœur se calme. Personne ne compte. Quand chacun sent que tout est tranquille, il pose sa main sur la table."
+    }
+   ]
+  },
+  {
+   "id": "sc3-late",
+   "slug": "seance-de-remplacement-sciences-ce2-fin-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en sciences, CE2 : fin d'année",
+   "metaTitle": "Séance de remplacement sciences CE2 : fin d'année",
+   "metaDescription": "Séance de remplacement en sciences pour le CE2, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:levers-spin-and-gears",
+     "type": "G3-203",
+     "spare": true,
+     "together": "Le vrai du faux : par groupes de trois, écrivez deux phrases vraies et une fausse sur ce que vous avez appris en sciences. Chaque groupe lit les siennes. Les autres cherchent l’erreur et la réparent."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:organs-that-move-animals",
+     "type": "G3-122"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:from-seed-to-fruit",
+     "type": "G3-126"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "L’affût : comme un naturaliste derrière sa haie, on observe la fenêtre ou un coin de la classe pendant une minute. Quelqu’un a-t-il vu ce que personne n’avait vu ? On chuchote sa découverte à son voisin."
+    }
+   ]
+  },
+  {
+   "id": "hg3-early",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-debut-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : début d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE2 : début d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:past-present-future",
+     "type": "G2-911",
+     "spare": true,
+     "together": "Le quiz du CE1 : « Quel est le symbole de la République qui porte un bonnet ? » « Qui a dessiné des machines dans ses carnets ? » « Où se jette un fleuve ? » Les réponses s’écrivent sur l’ardoise."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:five-periods-of-history",
+     "type": "G2-088"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:river-or-tributary",
+     "type": "G2-096"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Le mot du jour sur l’ardoise : chacun écrit un seul mot appris pendant la séance, et le montre. On lit en silence les ardoises des autres. Un élève efface la sienne en dernier."
+    }
+   ]
+  },
+  {
+   "id": "hg3-middle",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-milieu-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : milieu d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE2 : milieu d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:riksdag-government-king",
+     "type": "G3-037",
+     "spare": true,
+     "together": "Le personnage mystère : trois indices, du plus vague au plus précis. « Je vis avant Jésus-Christ. Je suis gaulois. J’ai réuni plusieurs peuples contre César, puis je me suis rendu à Alésia. » La classe attend le troisième. Deux élèves préparent le suivant."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:first-humans",
+     "type": "G3-230"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:mayor-and-council",
+     "type": "G3-415"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "La voie romaine : du bout du doigt, chacun trace sur sa table une longue route droite. Elle passe un pont, traverse une forêt, arrive aux portes d’une ville. La main se pose. On écoute la classe respirer."
+    }
+   ]
+  },
+  {
+   "id": "hg3-late",
+   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-fin-d-annee",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : fin d'année",
+   "metaTitle": "Séance de remplacement histoire-géo CE2 : fin d'année",
+   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:gaulish-roman-or-both",
+     "type": "G3-142",
+     "spare": true,
+     "together": "Pour ou contre ? Une phrase, « Il faut fermer la rue de l’école aux voitures. » Ceux qui sont pour vont à gauche, les autres à droite. Chaque camp donne deux raisons. Peut-on changer de côté ? Oui, bien sûr."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:regional-traffic-routes",
+     "type": "G3-414"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:grain-to-bread",
+     "type": "G3-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Ce que je laisse : chacun écrit un conseil pour un élève qui entrera au CE2 en septembre. Une seule phrase. Ramassez les papiers et déposez-les sur le bureau de l’enseignant."
+    }
+   ]
+  },
+  {
+   "id": "mags-early",
+   "slug": "seance-de-remplacement-mathematiques-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Séance de remplacement en mathématiques, grande section : début d'année",
+   "metaTitle": "Séance de remplacement maths GS : début d'année",
+   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en début d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Les doigts cachés : les mains dans le dos, vous dites « trois ». Chacun prépare trois doigts sans regarder, puis tout le monde montre. Qui a fait autrement, avec les deux mains ? Continuez jusqu'à cinq, et avancez jusqu'à dix si la classe suit."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-how-many",
+     "type": "K-027"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:shape-naming",
+     "type": "K-368"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "spare": true,
+     "together": "Le compte à rebours du silence : dites « cinq » à voix normale, « quatre » plus bas, « trois » encore plus bas, « deux » du bout des lèvres, et « un » sans aucun bruit. Restez ainsi quelques secondes. Un élève mène le deuxième compte."
+    }
+   ]
+  },
+  {
+   "id": "mags-middle",
+   "slug": "seance-de-remplacement-mathematiques-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Séance de remplacement en mathématiques, grande section : milieu d'année",
+   "metaTitle": "Séance de remplacement maths GS : milieu d'année",
+   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en milieu d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "spare": true,
+     "together": "Cache-cubes : montrez six cubes, comptez-les ensemble. Couvrez-en quelques-uns avec un foulard. On en voit quatre : combien sont cachés ? Les élèves répondent avec les doigts, puis on soulève. Un élève prépare la cachette suivante."
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:number-bonds-k",
+     "type": "K-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "spare": true,
+     "together": "Le miroir lent : levez les bras très doucement, penchez-vous, ouvrez une main, puis l'autre. Les élèves sont votre reflet. Un volontaire prend votre place. Terminez assis, les deux mains à plat, sans un bruit."
+    }
+   ]
+  },
+  {
+   "id": "mags-late",
+   "slug": "seance-de-remplacement-mathematiques-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Séance de remplacement en mathématiques, grande section : fin d'année",
+   "metaTitle": "Séance de remplacement maths GS : fin d'année",
+   "metaDescription": "Séance de remplacement en mathématiques pour la grande section en fin d'année : un jeu de nombres, deux fiches de révision, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-294",
+     "spare": true,
+     "together": "Roule ou ne roule pas : rassemblez une balle, une boîte, un tube de colle fermé, un gros feutre. Avant chaque essai sur le sol, la classe vote. Ensuite, un élève décrit un objet sans le nommer : « Il est plat dessus, plat dessous, et il roule. »"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:count-on",
+     "type": "K-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "La question pour finir : « Où as-tu vu un nombre depuis ce matin ? » Sur la porte, sur un vêtement, dans un livre… Cinq réponses, sans commentaire. On respire deux fois lentement, et la séance est finie."
+    }
+   ]
+  },
+  {
+   "id": "frgs-early",
+   "slug": "seance-de-remplacement-francais-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en langage, grande section : début d'année",
+   "metaTitle": "Séance de remplacement langage GS : début d'année",
+   "metaDescription": "Séance de remplacement en langage pour la grande section en début d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-042",
+     "spare": true,
+     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:how-many-words",
+     "type": "K-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:voice-that-fits",
+     "type": "K-930"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "spare": true,
+     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse."
+    }
+   ]
+  },
+  {
+   "id": "frgs-middle",
+   "slug": "seance-de-remplacement-francais-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en langage, grande section : milieu d'année",
+   "metaTitle": "Séance de remplacement langage GS : milieu d'année",
+   "metaDescription": "Séance de remplacement en langage pour la grande section en milieu d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229",
+     "spare": true,
+     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-who-where",
+     "type": "K-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas."
+    }
+   ]
+  },
+  {
+   "id": "frgs-late",
+   "slug": "seance-de-remplacement-francais-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Séance de remplacement en langage, grande section : fin d'année",
+   "metaTitle": "Séance de remplacement langage GS : fin d'année",
+   "metaDescription": "Séance de remplacement en langage pour la grande section en fin d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "spare": true,
+     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:beginning-sounds",
+     "type": "K-535"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "spare": true,
+     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre."
+    }
+   ]
+  },
+  {
+   "id": "scgs-early",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, début d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : début d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:fire-brigade-kit",
+     "type": "K-994",
+     "spare": true,
+     "together": "« Tête, épaules, genoux et pieds » : chantez en touchant chaque partie. Au deuxième tour, on ne dit plus « tête », on la touche en silence ; au troisième, on tait aussi les épaules. Finissez sans une parole, rien qu'avec les gestes."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:turn-a-shape-into-a-picture",
+     "type": "K-770",
+     "spare": true,
+     "together": "Ma main de près : chacun regarde l'intérieur de sa main comme s'il ne l'avait jamais vue. Les lignes, les plis, les ongles, une petite marque. Dessinez au tableau une main vide : trois élèves disent ce qu'il faut y ajouter."
+    }
+   ]
+  },
+  {
+   "id": "scgs-middle",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, milieu d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : milieu d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:what-is-missing",
+     "type": "K-768",
+     "spare": true,
+     "together": "Ce qui a disparu : posez cinq objets de la classe sur un tissu. La classe les nomme et les regarde bien. Les yeux se ferment, vous en retirez un. Lequel manque ? À quoi servait-il ? Un élève prend ensuite votre place."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:what-things-are-for",
+     "type": "K-748"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:garden-minibeasts",
+     "type": "K-973"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:snow-tracks",
+     "type": "K-990",
+     "spare": true,
+     "together": "Le son qui s'éteint : faites tinter un triangle ou un verre avec une cuillère. Chacun lève un doigt quand il n'entend plus rien. Tout le monde l'a-t-il perdu au même moment ? Recommencez deux fois, les yeux fermés."
+    }
+   ]
+  },
+  {
+   "id": "scgs-late",
+   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Séance de remplacement en grande section : explorer le monde, fin d'année",
+   "metaTitle": "Remplacement GS, explorer le monde : fin d'année",
+   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:safe-at-the-water",
+     "type": "K-159",
+     "spare": true,
+     "together": "Une minute aux aguets : la fenêtre ouverte, les yeux fermés, chacun lève un doigt pour chaque bruit différent. On compte ensuite les doigts et l'on nomme : un oiseau, un moteur, le vent. Qu'est-ce qui est vivant dans tout cela ?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:emergency-112",
+     "type": "K-970"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
+     "spare": true,
+     "together": "Le ballon se dégonfle : debout, les bras en rond, on se remplit d'air par le nez. Puis l'air sort tout doucement, pffff, les bras descendent, les genoux plient, et l'on se retrouve assis. Recommencez deux fois, chaque fois plus lentement."
+    }
+   ]
+  },
+  {
+   "id": "hggs-early",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-debut-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, début d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : début d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "P:my-coat-hook",
+     "type": "K-149",
+     "spare": true,
+     "together": "« Le facteur n'est pas passé » : assis en rond, on chante. Un élève marche derrière les autres et pose un foulard dans un dos. Celui qui le trouve se lève et le suit jusqu'à la place vide. Ceux qui ont déjà couru aident à chanter."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:put-materials-back",
+     "type": "K-871"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:how-many-are-we",
+     "type": "K-157",
+     "spare": true,
+     "together": "La nuit tombe : le soleil descend, les oiseaux se taisent, une lumière s'éteint, puis une autre. Dites-le presque à voix basse. Les élèves posent la tête sur leurs bras. Quand le jour se lève, on s'étire et l'on se dit bonjour."
+    }
+   ]
+  },
+  {
+   "id": "hggs-middle",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-milieu-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, milieu d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : milieu d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Un, deux, trois, soleil : un meneur, face au mur, compte et se retourne. Celui qui bouge repart du début, et il le fait sans discuter. Après deux tours, demandez : « Qu'est-ce qui rend le jeu agréable pour tout le monde ? »"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:making-a-new-friend",
+     "type": "K-807"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:my-day",
+     "type": "K-886"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "P:bird-table-count",
+     "type": "K-150",
+     "spare": true,
+     "together": "Les mois s'éloignent : récitez les mois ensemble, à voix normale, puis plus bas à chaque nom. Décembre ne s'entend plus, on le lit sur les lèvres. Restez un instant dans le silence, puis dites-vous « Bonne année » en chuchotant."
+    }
+   ]
+  },
+  {
+   "id": "hggs-late",
+   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-fin-d-annee",
+   "status": "live",
+   "grade": "K",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, fin d'année",
+   "metaTitle": "Remplacement GS, vivre ensemble : fin d'année",
+   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Bonjour en combien de langues ? Chacun donne un bonjour qu'il connaît, à la maison, en voyage ou dans une chanson. La classe le répète trois fois avec soin. Comptez-les sur les doigts. Personne n'est obligé d'en donner un."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:neighborhood-map",
+     "type": "K-723"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "spare": true,
+     "together": "Demain : chacun pense à une chose qui l'attend demain, une grande ou une toute petite. Quatre élèves la disent en commençant par « Demain, je… ». Les autres la gardent dans leur tête ou la dessinent du doigt sur la table."
+    }
+   ]
+  },
+  {
    "id": "mags-semaine-1",
    "slug": "seance-de-remplacement-mathematiques-grande-section-semaine-1",
    "status": "live",
@@ -529,8 +2041,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:one-to-one",
-     "type": "K-012",
+     "point": "P:how-many-are-we",
+     "type": "K-157",
      "spare": true,
      "together": "La commande",
      "workshop": {
@@ -582,8 +2094,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:subitize",
-     "type": "K-018",
+     "point": "P:harvest-table-count",
+     "type": "K-984",
      "spare": true,
      "together": "Les cerceaux",
      "workshop": {
@@ -678,8 +2190,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:shape-naming",
-     "type": "K-265",
+     "point": "P:how-many-are-we",
+     "type": "K-157",
      "spare": true,
      "together": "Dix places",
      "workshop": {
@@ -809,8 +2321,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039",
+     "point": "P:harvest-table-count",
+     "type": "K-984",
      "spare": true,
      "together": "La figure mystère : cachez une forme découpée ou un livre derrière un dossier et faites dépasser un seul coin. « Est-ce qu'elle a une pointe ? Est-ce que ça pourrait être un disque ? » Montrez-en un peu plus à chaque réponse."
     },
@@ -854,8 +2366,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-018",
+     "point": "K:shape-naming",
+     "type": "K-368",
      "spare": true,
      "together": "Trop, pas assez, juste ce qu'il faut : posez cinq livres et appelez quatre élèves. Chacun en prend un. « En reste-t-il ? » Recommencez avec sept élèves. Avant chaque distribution, la classe dit ce qui va arriver."
     },
@@ -942,8 +2454,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:same-different-visual",
-     "type": "K-039",
+     "point": "P:lantern-patterns",
+     "type": "K-986",
      "spare": true,
      "together": "Les tours : construisez deux tours de cubes, l'une derrière un livre. La classe voit la première, de cinq cubes, et reçoit un indice : « L'autre en a un de plus. » Combien ? On soulève le livre. Faites ensuite « un de moins »."
     },
@@ -964,8 +2476,8 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:grid-copy",
-     "type": "K-286"
+     "point": "K:what-is-missing",
+     "type": "K-768"
     },
     {
      "key": "closing",
@@ -1006,11 +2518,10 @@
      "type": "K-451"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068",
-     "title": "Qu'est-ce qui complète ?"
+     "point": "K:shape-naming",
+     "type": "K-368"
     },
     {
      "key": "closing",
@@ -1094,11 +2605,10 @@
      "type": "K-414"
     },
     {
-     "key": "logic",
+     "key": "numbers",
      "minutes": 10,
-     "point": "K:matrix-logic",
-     "type": "K-068",
-     "title": "Qu'est-ce qui complète ?"
+     "point": "K:shape-naming",
+     "type": "K-368"
     },
     {
      "key": "closing",
@@ -1215,8 +2725,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606",
+     "point": "P:tree-coming-down",
+     "type": "K-144",
      "spare": true,
      "together": "Le compte des présents : faites passer un doudou ou une balle de main en main. Celui qui le reçoit dit le nombre suivant, et la classe l'aide. Au deuxième tour, on compte seulement les enfants assis par terre, puis seulement ceux qui portent du bleu."
     },
@@ -1304,8 +2814,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-606",
+     "point": "K:conservation",
+     "type": "K-445",
      "spare": true,
      "together": "La maison du cinq : cinq élèves se placent dans une ronde. Au signal, chacun choisit l'un des deux coins de la salle. « Deux ici et trois là, cela fait toujours cinq. » On rejoue : combien de façons différentes la classe trouve-t-elle ?"
     },
@@ -1391,8 +2901,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-009",
+     "point": "P:bird-table-count",
+     "type": "K-150",
      "spare": true,
      "together": "Cache-cubes : montrez six cubes, comptez-les ensemble. Couvrez-en quelques-uns avec un foulard. On en voit quatre : combien sont cachés ? Les élèves répondent avec les doigts, puis on soulève. Un élève prépare la cachette suivante."
     },
@@ -1478,8 +2988,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:subitize",
-     "type": "K-017",
+     "point": "K:count-forward-missing",
+     "type": "K-020",
      "spare": true,
      "together": "Le nombre qui manque : dites la suite en oubliant un nombre, « sept, huit, dix ». La classe lève la main quand elle entend le trou et dit le nombre perdu. Jouez ensuite à rebours, comme une fusée : dix, neuf, sept…"
     },
@@ -1574,8 +3084,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "K:patterns",
-     "type": "K-049"
+     "point": "K:count-sides",
+     "type": "K-076"
     },
     {
      "key": "numbers",
@@ -2963,8 +4473,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:doubles-halves",
-     "type": "G1-287",
+     "point": "K:before-after-back",
+     "type": "K-022",
      "spare": true,
      "together": "La famille de trois : écrivez 8, 5 et 13. Avec ces trois nombres seulement, quels calculs peut-on écrire ? Deux additions, deux soustractions. La classe les cherche sur l'ardoise. Recommencez avec 7, 4 et 11."
     },
@@ -4264,9 +5774,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-422",
-     "title": "Le plus court chemin jusqu'au mécanicien",
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-314",
      "spare": true,
      "together": "Trois mots sur l'ardoise : aujourd'hui, j'ai revu…, j'ai aimé…, je veux encore m'entraîner à… Un mot ou deux suffisent. Lisez-en quelques-uns avec l'accord de leur auteur et laissez une note à l'enseignant de la classe."
     }
@@ -4880,9 +6389,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-388",
-     "title": "Trouve les 10 erreurs : Au jardin",
+     "point": "1:find-the-differences",
+     "type": "G1-412",
      "spare": true,
      "together": "Le message de la classe : ensemble, dictez en deux phrases ce que vous avez fait pendant cette séance. Écrivez-les au tableau pour l'enseignant de la classe. Quelqu'un ajoute un nombre à la fin, celui des présents, par exemple."
     }
@@ -5268,8 +6776,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "3:right-angles",
-     "type": "G3-341"
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-322"
     },
     {
      "key": "closing",
@@ -6590,8 +8098,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:symmetry",
-     "type": "G3-342"
+     "point": "3:rounding",
+     "type": "G3-323"
     },
     {
      "key": "numbers",
@@ -6870,132 +8378,6 @@
      "type": "G3-348",
      "spare": true,
      "together": "La chaîne tranquille : le premier élève dit un nombre, le suivant l'augmente de 5, et ainsi de suite, à voix basse, jusqu'au dernier rang. On ne corrige pas en route. À la fin, on regarde ensemble si le compte tombe juste."
-    }
-   ]
-  },
-  {
-   "id": "fr1-early",
-   "slug": "seance-de-remplacement-francais-cp-debut-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "early",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CP : début d'année",
-   "metaTitle": "Séance de remplacement français CP : début d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en début d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233",
-     "spare": true,
-     "together": "La lettre qui se montre peu à peu : tracez au tableau une lettre que la classe connaît, un trait après l’autre, sans rien dire. Qui la reconnaît dit son nom, le bruit qu’elle fait et un mot où on l’entend. Faites cinq lettres."
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:beginning-sounds",
-     "type": "K-535"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "K:story-sequencing",
-     "type": "K-379"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-247",
-     "spare": true,
-     "together": "Le mot chuchoté : dites une petite phrase à l’oreille d’un élève, il la passe à son voisin, et ainsi de suite. Le dernier la dit tout haut. A-t-elle changé en route ? Recommencez avec la phrase d’un élève."
-    }
-   ]
-  },
-  {
-   "id": "fr1-middle",
-   "slug": "seance-de-remplacement-francais-cp-milieu-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CP : milieu d'année",
-   "metaTitle": "Séance de remplacement français CP : milieu d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en milieu d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:letter-case",
-     "type": "K-222",
-     "spare": true,
-     "together": "Deux mots sur l’ardoise : dites « moto », puis « tapis ». Chacun écrit, on lève les ardoises ensemble. Demandez : « Comment avez-vous fait ? Qu’est-ce que l’on n’entend pas ? » Écrivez le mot au tableau ; chacun corrige le sien."
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "1:silent-final-letters",
-     "type": "G1-058"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "K:spaces-between-words",
-     "type": "G1-730"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-309",
-     "spare": true,
-     "together": "Le personnage : ouvrez un livre que la classe connaît, sans montrer la page. Décrivez un personnage en trois phrases. La classe trouve qui c’est. Un élève choisit ensuite une page et décrit à son tour."
-    }
-   ]
-  },
-  {
-   "id": "fr1-late",
-   "slug": "seance-de-remplacement-francais-cp-fin-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "late",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CP : fin d'année",
-   "metaTitle": "Séance de remplacement français CP : fin d'année",
-   "metaDescription": "Séance de remplacement en français pour le CP en fin d'année : 2 fiches de révision, 2 fiches de réserve et le déroulé pour le remplaçant. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:word-picture-match",
-     "type": "K-225",
-     "spare": true,
-     "together": "Hier, aujourd’hui, demain : faites un geste et dites « Je marche ». Demandez : « Et hier ? Et demain ? » La classe répond « Hier, j’ai marché. Demain, je marcherai. » Continuez avec « chanter » et « sauter »."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "1:cloze",
-     "type": "G1-368"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "1:spell-picture-words",
-     "type": "G1-303"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-252",
-     "spare": true,
-     "together": "L’histoire lue à plusieurs : prenez un livre court. Vous lisez, et à chaque page un élève volontaire lit une phrase. À la fin, la classe raconte l’histoire en trois phrases : le début, le problème, la fin."
     }
    ]
   },
@@ -8321,8 +9703,8 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "1:silent-final-letters",
-     "type": "G1-058"
+     "point": "1:letters-that-change-sound",
+     "type": "G1-056"
     },
     {
      "key": "closing",
@@ -8482,8 +9864,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:synonyms",
-     "type": "G1-395",
+     "point": "1:opposites",
+     "type": "G1-336",
      "spare": true,
      "together": "Le contraire : vous dites « grand », la classe répond « petit ». Continuez avec « chaud », « ouvert », « monter », « le jour ». Un élève devient le meneur. À la fin, choisissez deux contraires et mettez-les dans la même phrase."
     },
@@ -8594,132 +9976,6 @@
      "type": "G1-426",
      "spare": true,
      "together": "Trois mots, une histoire : la classe donne trois mots, par exemple « lune, chat, gâteau ». Commencez : « Un soir… » Chacun ajoute une phrase, il faut placer les trois mots. Vous dites la dernière phrase."
-    }
-   ]
-  },
-  {
-   "id": "frgs-early",
-   "slug": "seance-de-remplacement-francais-grande-section-debut-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "early",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : début d'année",
-   "metaTitle": "Séance de remplacement français GS : début d'année",
-   "metaDescription": "Séance de remplacement en français pour la grande section en début d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:category-sort",
-     "type": "K-042",
-     "spare": true,
-     "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier."
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:how-many-words",
-     "type": "K-911"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "K:voice-that-fits",
-     "type": "K-930"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-422",
-     "spare": true,
-     "together": "La pluie : un doigt tape dans la paume, puis deux, puis toute la main, il pleut de plus en plus fort. L'averse s'éloigne, il ne reste qu'un doigt, puis plus rien. Un élève conduit la deuxième averse."
-    }
-   ]
-  },
-  {
-   "id": "frgs-middle",
-   "slug": "seance-de-remplacement-francais-grande-section-milieu-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : milieu d'année",
-   "metaTitle": "Séance de remplacement français GS : milieu d'année",
-   "metaDescription": "Séance de remplacement en français pour la grande section en milieu d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229",
-     "spare": true,
-     "together": "Les familles de mots : lancez « les animaux de la ferme ». Un élève en donne un, un autre continue, et la classe compte sur ses doigts jusqu'à dix. Changez de famille : ce qui roule, ce qui se boit, ce que l'on met quand il pleut."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "K:story-who-where",
-     "type": "K-742"
-    },
-    {
-     "key": "phonics",
-     "minutes": 10,
-     "point": "K:rhyme",
-     "type": "K-352"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-424",
-     "spare": true,
-     "together": "Un album en entier : choisissez-en un que la classe aime et lisez-le sans vous arrêter, en montrant les images. À la fin, une seule question : « Quelle image gardes-tu dans ta tête ? » Chacun répond à son voisin, tout bas."
-    }
-   ]
-  },
-  {
-   "id": "frgs-late",
-   "slug": "seance-de-remplacement-francais-grande-section-fin-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "late",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : fin d'année",
-   "metaTitle": "Séance de remplacement français GS : fin d'année",
-   "metaDescription": "Séance de remplacement en français pour la grande section en fin d'année : jeux de langue, deux ateliers avec fiche, retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-223",
-     "spare": true,
-     "together": "Long ou court ? Dites deux noms : « bus », « parapluie ». Bras écartés pour le mot le plus long à dire, mains serrées pour le plus court. Gardez un piège pour la fin : « train » et « coccinelle ». Le train est grand, son nom est tout petit."
-    },
-    {
-     "key": "phonics",
-     "minutes": 15,
-     "point": "K:beginning-sounds",
-     "type": "K-535"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "K:retell-beginning-middle-end",
-     "type": "K-941"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-424",
-     "spare": true,
-     "together": "« Un, deux, trois, nous irons au bois » : les doigts se lèvent un par un, jusqu'à neuf, « dans mon panier neuf ». Dites-la debout, puis assis, puis en chuchotant. À la fin, les neuf doigts se couchent l'un après l'autre."
     }
    ]
   },
@@ -8906,16 +10162,15 @@
    "week": 5,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 5",
-   "metaTitle": "Séance de remplacement français GS : semaine 5",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 5 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 5",
+   "metaTitle": "Séance de remplacement langage GS : semaine 5",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 5 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:category-sort",
-     "type": "K-042",
-     "title": "Faire le tri",
+     "point": "P:harvest-table-count",
+     "type": "K-984",
      "spare": true,
      "together": "Devine à quoi je pense : « C'est un animal. Il est petit et gris. Il aime le fromage. » La classe attend le dernier indice, puis chuchote la réponse tous ensemble. Continuez avec un fruit, un objet de la classe, un métier."
     },
@@ -8993,15 +10248,15 @@
    "week": 7,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 7",
-   "metaTitle": "Séance de remplacement français GS : semaine 7",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 7 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 7",
+   "metaTitle": "Séance de remplacement langage GS : semaine 7",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 7 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:category-odd-one-out",
-     "type": "K-043",
+     "point": "K:pre-writing-strokes",
+     "type": "K-247",
      "spare": true,
      "together": "Les syllabes sautées : dites « lapin » et frappez deux fois avec la classe. Continuez avec « chat », « moto », « pantalon », « éléphant ». Les élèves sautent ensuite sur place, un saut par syllabe. Un élève propose le mot suivant."
     },
@@ -9037,9 +10292,9 @@
    "week": 8,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 8",
-   "metaTitle": "Séance de remplacement français GS : semaine 8",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 8 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 8",
+   "metaTitle": "Séance de remplacement langage GS : semaine 8",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 8 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -9058,14 +10313,14 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "K:opposites",
-     "type": "K-351"
+     "point": "K:greet-ask-and-tell",
+     "type": "K-922"
     },
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:turn-a-shape-into-a-picture",
-     "type": "K-770",
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
      "spare": true,
      "together": "Le bonhomme de neige : debout, bien droits, les élèves sont des bonshommes de neige. Le soleil arrive : la tête penche, les bras tombent, le dos s'arrondit, et chacun fond jusqu'au sol. On écoute le silence, puis on se relève un par un."
     }
@@ -9080,17 +10335,19 @@
    "week": 9,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 9",
-   "metaTitle": "Séance de remplacement français GS : semaine 9",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 9 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 9",
+   "metaTitle": "Séance de remplacement langage GS : semaine 9",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 9 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:category-odd-one-out",
-     "type": "K-043",
+     "point": "K:spot-the-difference",
+     "type": "K-397",
      "spare": true,
-     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs."
+     "together": "« Une souris verte » : dites la comptine une fois ensemble, puis en chuchotant, puis en marchant sur place. Arrêtez-vous juste avant la fin d'un vers : la classe dit le mot qui manque. Quels mots sonnent pareil ? Queue et messieurs.",
+     "title": "Cherche les 3 grandes différences",
+     "pin": "k397-1[4-9]$"
     },
     {
      "key": "reading",
@@ -9167,9 +10424,9 @@
    "week": 11,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 11",
-   "metaTitle": "Séance de remplacement français GS : semaine 11",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 11 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 11",
+   "metaTitle": "Séance de remplacement langage GS : semaine 11",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 11 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -9194,8 +10451,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:day-night",
-     "type": "K-208",
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
      "spare": true,
      "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée."
     }
@@ -9255,9 +10512,9 @@
    "week": 13,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 13",
-   "metaTitle": "Séance de remplacement français GS : semaine 13",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 13 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 13",
+   "metaTitle": "Séance de remplacement langage GS : semaine 13",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 13 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -9282,8 +10539,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:day-night",
-     "type": "K-208",
+     "point": "P:lantern-patterns",
+     "type": "K-986",
      "spare": true,
      "together": "« Au clair de la lune » : chantez le premier couplet assis, à mi-voix, en mimant la plume, la chandelle et la porte. Demandez ce que cherche celui qui chante. Une dernière fois, bouche fermée."
     }
@@ -9298,17 +10555,19 @@
    "week": 14,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 14",
-   "metaTitle": "Séance de remplacement français GS : semaine 14",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 14 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 14",
+   "metaTitle": "Séance de remplacement langage GS : semaine 14",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 14 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233",
+     "point": "K:spot-the-difference",
+     "type": "K-397",
      "spare": true,
-     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?"
+     "together": "Les visages : sans parler, montrez la joie, la colère, la peur, la surprise. La classe nomme ce qu'elle voit, puis le montre à son tour. Cherchez un personnage d'album qui a ressenti cela : que lui était-il arrivé ?",
+     "title": "Cherche les 3 grandes différences",
+     "pin": "k397-1[4-9]$"
     },
     {
      "key": "reading",
@@ -9472,17 +10731,19 @@
    "week": 18,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 18",
-   "metaTitle": "Séance de remplacement français GS : semaine 18",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 18 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 18",
+   "metaTitle": "Séance de remplacement langage GS : semaine 18",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 18 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-233",
+     "point": "K:spot-the-difference",
+     "type": "K-397",
      "spare": true,
-     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide."
+     "together": "Avant, pendant, après : dites « Je vais fermer la porte », fermez-la en disant « Je ferme la porte », revenez : « J'ai fermé la porte. » Un élève choisit une action, la fait et dit les trois phrases ; la classe l'aide.",
+     "title": "Cherche les 3 grandes différences",
+     "pin": "k397-1[4-9]$"
     },
     {
      "key": "phonics",
@@ -9644,9 +10905,9 @@
    "week": 22,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 22",
-   "metaTitle": "Séance de remplacement français GS : semaine 22",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 22 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 22",
+   "metaTitle": "Séance de remplacement langage GS : semaine 22",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 22 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -9671,8 +10932,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-207",
+     "point": "P:carnival-mask-mirror",
+     "type": "K-992",
      "spare": true,
      "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée."
     }
@@ -9730,9 +10991,9 @@
    "week": 24,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 24",
-   "metaTitle": "Séance de remplacement français GS : semaine 24",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 24 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 24",
+   "metaTitle": "Séance de remplacement langage GS : semaine 24",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 24 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -9757,8 +11018,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-309",
+     "point": "P:easter-egg-patterns",
+     "type": "K-995",
      "spare": true,
      "together": "La fin du conte : lisez ou racontez un conte de la classe jusqu'à l'avant-dernière page. Chacun dit à son voisin comment il le finirait. Lisez la fin. Une autre fin était-elle aussi belle ?"
     }
@@ -9773,15 +11034,15 @@
    "week": 25,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 25",
-   "metaTitle": "Séance de remplacement français GS : semaine 25",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 25 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 25",
+   "metaTitle": "Séance de remplacement langage GS : semaine 25",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 25 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-formation",
-     "type": "K-258",
+     "point": "K:letter-case",
+     "type": "K-222",
      "spare": true,
      "together": "Qui est-ce ? Décrivez les vêtements d'un élève, et seulement les vêtements : « Cet enfant porte un pull rouge avec une poche. » La classe trouve. Un élève décrit à son tour, avec des phrases entières : la couleur, les boutons, la capuche."
     },
@@ -9801,8 +11062,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:seasons",
-     "type": "K-207",
+     "point": "P:flower-wreath-pattern",
+     "type": "K-147",
      "spare": true,
      "together": "« À la claire fontaine » : chantez-la à la classe, sans rien demander. Au deuxième couplet, les élèves reprennent avec vous « Il y a longtemps que je t'aime, jamais je ne t'oublierai ». Finissez bouche fermée."
     }
@@ -9904,15 +11165,15 @@
    "week": 28,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 28",
-   "metaTitle": "Séance de remplacement français GS : semaine 28",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 28 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 28",
+   "metaTitle": "Séance de remplacement langage GS : semaine 28",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 28 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:letter-identification",
-     "type": "K-229",
+     "point": "K:pre-writing-strokes",
+     "type": "K-247",
      "spare": true,
      "together": "Les écrits de la classe : « Comment savoir quel jour on est, qui distribue les gobelets, ce que l'on mange à midi ? » Un élève va montrer l'affichage qui répond, un autre explique. Cachez ensuite le calendrier : que ne sait-on plus ?"
     },
@@ -9925,8 +11186,8 @@
     {
      "key": "phonics",
      "minutes": 10,
-     "point": "K:beginning-sounds",
-     "type": "K-535"
+     "point": "K:digraphs-k",
+     "type": "K-378"
     },
     {
      "key": "closing",
@@ -9991,9 +11252,9 @@
    "week": 30,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 30",
-   "metaTitle": "Séance de remplacement français GS : semaine 30",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 30 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 30",
+   "metaTitle": "Séance de remplacement langage GS : semaine 30",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 30 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
@@ -10011,10 +11272,10 @@
      "title": "Cette histoire me rappelle : ma vie ou un livre ?"
     },
     {
-     "key": "writing",
+     "key": "phonics",
      "minutes": 10,
-     "point": "K:letter-case",
-     "type": "K-115"
+     "point": "K:digraphs-k",
+     "type": "K-378"
     },
     {
      "key": "closing",
@@ -10079,17 +11340,19 @@
    "week": 32,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 32",
-   "metaTitle": "Séance de remplacement français GS : semaine 32",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 32 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 32",
+   "metaTitle": "Séance de remplacement langage GS : semaine 32",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 32 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-234",
+     "point": "K:spot-the-difference",
+     "type": "K-397",
      "spare": true,
-     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule »."
+     "together": "Au début ou à la fin ? On écoute le son sss. « Souris » : les mains sur la tête, il est au début. « Bus » : les mains sur les pieds, il est à la fin. Continuez avec « sapin », « ours », « sac », « tasse », puis avec lll : « lune », « bol », « poule ».",
+     "title": "Cherche les 3 grandes différences",
+     "pin": "k397-1[4-9]$"
     },
     {
      "key": "phonics",
@@ -10253,15 +11516,15 @@
    "week": 36,
    "form": "lesson",
    "subject": "literacy",
-   "title": "Séance de remplacement en français, grande section : semaine 36",
-   "metaTitle": "Séance de remplacement français GS : semaine 36",
-   "metaDescription": "Séance de remplacement en français pour la grande section, semaine 36 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
+   "title": "Séance de remplacement en langage, grande section : semaine 36",
+   "metaTitle": "Séance de remplacement langage GS : semaine 36",
+   "metaDescription": "Séance de remplacement en langage pour la grande section, semaine 36 : jeux de langue, deux ateliers avec fiche, retour au calme. Déroulé complet, 45 minutes.",
    "blocks": [
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-syllables",
-     "type": "K-234",
+     "point": "K:letter-case",
+     "type": "K-222",
      "spare": true,
      "together": "La phrase en marche : « Le chat dort sur le lit. » Six élèves viennent, chacun est un mot et le dit quand vous touchez son épaule. Le mot « gros » veut entrer : où se place-t-il ? Recommencez avec une phrase inventée par la classe."
     },
@@ -10284,132 +11547,6 @@
      "type": "K-425",
      "spare": true,
      "together": "« Savez-vous planter les choux » : on plante avec le doigt, la main, le coude, le pied. Deux élèves proposent la suite. Le dernier chou se plante avec le nez, sans bruit, et tout le monde s'assoit."
-    }
-   ]
-  },
-  {
-   "id": "fr2-early",
-   "slug": "seance-de-remplacement-francais-ce1-debut-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "early",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE1 : début d'année",
-   "metaTitle": "Séance de remplacement français CE1 : début d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE1 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:opposites",
-     "type": "G1-336",
-     "spare": true,
-     "together": "Le son [s] a plusieurs habits : dictez sur l’ardoise « poisson », puis « garçon », « cerise », « salade ». Après chaque mot, comparez les ardoises et cherchez les lettres qui font ce son. Gardez une liste au tableau pour la classe."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "1:story-key-details",
-     "type": "G1-739"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "1:agreement-chain",
-     "type": "G1-057"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-413",
-     "spare": true,
-     "together": "Le téléphone des mots : chuchotez une courte phrase à un élève, qui la passe à son voisin. Le dernier la dit à voix haute. On compare avec la phrase du départ, puis un élève en choisit une autre."
-    }
-   ]
-  },
-  {
-   "id": "fr2-middle",
-   "slug": "seance-de-remplacement-francais-ce1-milieu-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE1 : milieu d'année",
-   "metaTitle": "Séance de remplacement français CE1 : milieu d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE1 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:alphabetical-order",
-     "type": "G1-245",
-     "spare": true,
-     "together": "Point, question ou exclamation ? Lisez une phrase avec votre voix. Les élèves dessinent le signe dans l’air : « Tu viens ? », « Tu viens. », « Tu viens ! » Un élève dit à son tour « Il pleut » de trois façons, et la classe trouve le signe."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "2:questions-on-and-between-lines",
-     "type": "G2-714"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "2:verb-forms",
-     "type": "G2-337"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-409",
-     "spare": true,
-     "together": "Merci : chacun pense à une aide reçue pendant la séance et le dit en une phrase entière, « Merci, Lou, de m’avoir prêté ta gomme ». Commencez en remerciant la classe."
-    }
-   ]
-  },
-  {
-   "id": "fr2-late",
-   "slug": "seance-de-remplacement-francais-ce1-fin-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "late",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE1 : fin d'année",
-   "metaTitle": "Séance de remplacement français CE1 : fin d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE1 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-375",
-     "spare": true,
-     "together": "Ni oui ni non : un volontaire s’assoit face à la classe. On lui pose des questions pendant une minute ; il répond par des phrases entières, sans dire oui ni non. La classe vérifie que chaque question en est bien une."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "1:story-or-information",
-     "type": "G2-887"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:past-tense-verbs",
-     "type": "G3-261"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-424",
-     "spare": true,
-     "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
     }
    ]
   },
@@ -11044,8 +12181,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:read-and-answer",
+     "type": "G2-254"
     },
     {
      "key": "writing",
@@ -11224,8 +12361,8 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "2:cloze-context",
-     "type": "G2-350"
+     "point": "2:hard-words-detective",
+     "type": "G2-712"
     },
     {
      "key": "closing",
@@ -11341,8 +12478,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:opposites",
-     "type": "G1-336",
+     "point": "2:digraphs",
+     "type": "G2-372",
      "spare": true,
      "together": "Un, deux, plusieurs : dites « un petit garçon », les élèves écrivent sur l’ardoise « les petits garçons ». Combien de lettres a-t-on ajoutées que l’on n’entend pas ? Continuez avec « une feuille verte », puis « un gâteau rond »."
     },
@@ -11436,8 +12573,8 @@
     {
      "key": "writing",
      "minutes": 15,
-     "point": "2:negative-exclamative",
-     "type": "G2-054"
+     "point": "2:sentence-boundaries",
+     "type": "G2-274"
     },
     {
      "key": "phonics",
@@ -11561,8 +12698,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "1:opposites",
-     "type": "G1-336",
+     "point": "2:word-classes",
+     "type": "G2-275",
      "spare": true,
      "together": "La grande famille : écrivez « dent » au milieu du tableau. Les élèves cherchent des mots de sa famille : dentiste, dentifrice, édenté. « Dedans » est-il de la famille ? On cherche le sens avant de décider. Recommencez avec « jardin »."
     },
@@ -11575,8 +12712,8 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "2:articles-definite-indefinite",
-     "type": "G2-639"
+     "point": "2:pronouns",
+     "type": "G2-354"
     },
     {
      "key": "closing",
@@ -11647,8 +12784,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-375",
+     "point": "2:digraphs",
+     "type": "G2-372",
      "spare": true,
      "together": "Vrai ou inventé ? Dites une phrase : « La chouette voit bien la nuit. » « La chouette prépare une tarte. » Vrai : on lève la main ; inventé : on touche son nez. Les élèves inventent deux phrases sur l’escargot avec leur voisin."
     },
@@ -11661,8 +12798,8 @@
     {
      "key": "writing",
      "minutes": 10,
-     "point": "2:verb-forms",
-     "type": "G2-337"
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
     },
     {
      "key": "closing",
@@ -11733,8 +12870,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "2:root-words",
-     "type": "G2-375",
+     "point": "2:digraphs",
+     "type": "G2-372",
      "spare": true,
      "together": "À la fin du vers : dites « Dans la forêt, un petit loup… » La classe cherche un mot qui rime : hibou, genou, caillou. Écrivez deux vers avec les meilleures idées et lisez-les ensemble, une fois tout bas, une fois avec une grosse voix."
     },
@@ -11790,8 +12927,8 @@
     {
      "key": "reading",
      "minutes": 10,
-     "point": "3:subject",
-     "type": "G3-661"
+     "point": "2:read-and-answer",
+     "type": "G2-254"
     },
     {
      "key": "closing",
@@ -11833,10 +12970,10 @@
      "title": "Je change le temps de la phrase : imparfait et futur"
     },
     {
-     "key": "phonics",
+     "key": "reading",
      "minutes": 10,
-     "point": "2:lengthen-to-spell",
-     "type": "G2-643"
+     "point": "2:word-classes",
+     "type": "G2-285"
     },
     {
      "key": "closing",
@@ -11974,132 +13111,6 @@
      "type": "G1-337",
      "spare": true,
      "together": "Le petit mot pour l’enseignant : la classe dicte trois phrases, « Chère… » ou « Cher… », puis « Aujourd’hui, nous avons… » Écrivez-les au tableau ou sur une feuille, avec le bonjour, la fin et la signature. Un élève pose la lettre sur le bureau."
-    }
-   ]
-  },
-  {
-   "id": "fr3-early",
-   "slug": "seance-de-remplacement-francais-ce2-debut-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "early",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE2 : début d'année",
-   "metaTitle": "Séance de remplacement français CE2 : début d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE2 en début d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:synonyms",
-     "type": "G2-373",
-     "spare": true,
-     "together": "Jamais, plus, rien : posez une question, « Bois-tu encore du lait ? » L’élève répond par une phrase négative entière : « Non, je ne bois plus de lait. » On guette le petit « ne », que l’on oublie souvent en parlant."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "2:questions-on-and-between-lines",
-     "type": "G2-714"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "2:plural-nouns",
-     "type": "G2-349"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:logic-grids",
-     "type": "G3-378",
-     "spare": true,
-     "together": "Merci à… : chacun pense à quelqu’un qui l’a aidé pendant la séance et le dit en une phrase entière. Commencez vous-même, avec quelque chose de précis : « Merci à la table du fond d’avoir ramassé les feuilles. »"
-    }
-   ]
-  },
-  {
-   "id": "fr3-middle",
-   "slug": "seance-de-remplacement-francais-ce2-milieu-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE2 : milieu d'année",
-   "metaTitle": "Séance de remplacement français CE2 : milieu d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE2 en milieu d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:digraphs",
-     "type": "G2-372",
-     "spare": true,
-     "together": "La valise : « Dans ma valise, je mets un pull rouge. » Chacun répète et ajoute un nom avec un adjectif. Au bout de six objets, on met toute la valise au pluriel : « des pulls rouges ». On écrit au tableau les deux plus difficiles."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "3:story-evidence",
-     "type": "G3-738"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:endings-that-agree",
-     "type": "G3-452"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:logic-grids",
-     "type": "G3-379",
-     "spare": true,
-     "together": "Le film dans la tête : lisez un court passage d’un livre de la classe. Les élèves ferment les yeux, puis dessinent en deux minutes ce qu’ils ont vu. On compare : qu’est-ce que le texte disait, qu’a-t-on ajouté ?"
-    }
-   ]
-  },
-  {
-   "id": "fr3-late",
-   "slug": "seance-de-remplacement-francais-ce2-fin-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "late",
-   "form": "lesson",
-   "subject": "literacy",
-   "title": "Séance de remplacement en français, CE2 : fin d'année",
-   "metaTitle": "Séance de remplacement français CE2 : fin d'année",
-   "metaDescription": "Séance de remplacement en français pour le CE2 en fin d'année : un jeu de mots, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:superordinate-words",
-     "type": "G3-442",
-     "spare": true,
-     "together": "Prendre la mouche, donner sa langue au chat : dessinez une expression au tableau, mot à mot. La classe la reconnaît et explique ce qu’elle veut vraiment dire. Un élève en dessine une autre. On cherche dans quelle situation on l’emploie."
-    },
-    {
-     "key": "reading",
-     "minutes": 15,
-     "point": "3:main-idea-key-details",
-     "type": "G3-672"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:perfect-tense",
-     "type": "G3-656"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:two-attribute-sort",
-     "type": "G3-353",
-     "spare": true,
-     "together": "Cinq minutes de lecture à soi : chacun prend un livre et s’installe comme il veut, en silence. À la fin, trois volontaires lisent la première phrase de leur page. Donne-t-elle envie de lire la suite ?"
     }
    ]
   },
@@ -13438,8 +14449,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "3:root-words-in-context",
-     "type": "G3-399",
+     "point": "2:cursive-writing",
+     "type": "G2-385",
      "spare": true,
      "together": "Respiration carrée : tracez un carré dans l’air avec le doigt. On inspire sur le premier côté, on attend sur le deuxième, on souffle sur le troisième, on attend sur le quatrième. Quatre carrés, puis on range."
     }
@@ -13664,258 +14675,6 @@
      "title": "Qu'est-ce qui complète ?",
      "spare": true,
      "together": "Le vers qui revient : choisissez ensemble une phrase courte, « Et le vent tourne encore. » Cinq élèves disent chacun une phrase ; entre deux phrases, la classe répond avec le vers choisi, de plus en plus doucement."
-    }
-   ]
-  },
-  {
-   "id": "scgs-early",
-   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-debut-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "early",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en grande section : explorer le monde, début d'année",
-   "metaTitle": "Remplacement GS, explorer le monde : début d'année",
-   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "P:fire-brigade-kit",
-     "type": "K-994",
-     "spare": true,
-     "together": "« Tête, épaules, genoux et pieds » : chantez en touchant chaque partie. Au deuxième tour, on ne dit plus « tête », on la touche en silence ; au troisième, on tait aussi les épaules. Finissez sans une parole, rien qu'avec les gestes."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "K:five-senses",
-     "type": "K-355"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:natural-made",
-     "type": "K-214"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:turn-a-shape-into-a-picture",
-     "type": "K-770",
-     "spare": true,
-     "together": "Ma main de près : chacun regarde l'intérieur de sa main comme s'il ne l'avait jamais vue. Les lignes, les plis, les ongles, une petite marque. Dessinez au tableau une main vide : trois élèves disent ce qu'il faut y ajouter."
-    }
-   ]
-  },
-  {
-   "id": "scgs-middle",
-   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-milieu-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en grande section : explorer le monde, milieu d'année",
-   "metaTitle": "Remplacement GS, explorer le monde : milieu d'année",
-   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:what-is-missing",
-     "type": "K-768",
-     "spare": true,
-     "together": "Ce qui a disparu : posez cinq objets de la classe sur un tissu. La classe les nomme et les regarde bien. Les yeux se ferment, vous en retirez un. Lequel manque ? À quoi servait-il ? Un élève prend ensuite votre place."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "K:what-things-are-for",
-     "type": "K-748"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:garden-minibeasts",
-     "type": "K-973"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "P:snow-tracks",
-     "type": "K-990",
-     "spare": true,
-     "together": "Le son qui s'éteint : faites tinter un triangle ou un verre avec une cuillère. Chacun lève un doigt quand il n'entend plus rien. Tout le monde l'a-t-il perdu au même moment ? Recommencez deux fois, les yeux fermés."
-    }
-   ]
-  },
-  {
-   "id": "scgs-late",
-   "slug": "seance-de-remplacement-explorer-le-monde-grande-section-fin-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "late",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en grande section : explorer le monde, fin d'année",
-   "metaTitle": "Remplacement GS, explorer le monde : fin d'année",
-   "metaDescription": "Séance de remplacement pour explorer le monde en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "P:safe-at-the-water",
-     "type": "K-159",
-     "spare": true,
-     "together": "Une minute aux aguets : la fenêtre ouverte, les yeux fermés, chacun lève un doigt pour chaque bruit différent. On compte ensuite les doigts et l'on nomme : un oiseau, un moteur, le vent. Qu'est-ce qui est vivant dans tout cela ?"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "K:emergency-112",
-     "type": "K-970"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:animal-groups-homes",
-     "type": "K-209"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "P:flower-wreath-pattern",
-     "type": "K-147",
-     "spare": true,
-     "together": "Le ballon se dégonfle : debout, les bras en rond, on se remplit d'air par le nez. Puis l'air sort tout doucement, pffff, les bras descendent, les genoux plient, et l'on se retrouve assis. Recommencez deux fois, chaque fois plus lentement."
-    }
-   ]
-  },
-  {
-   "id": "hggs-early",
-   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-debut-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "early",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, début d'année",
-   "metaTitle": "Remplacement GS, vivre ensemble : début d'année",
-   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en début d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "P:my-coat-hook",
-     "type": "K-149",
-     "spare": true,
-     "together": "« Le facteur n'est pas passé » : assis en rond, on chante. Un élève marche derrière les autres et pose un foulard dans un dos. Celui qui le trouve se lève et le suit jusqu'à la place vide. Ceux qui ont déjà couru aident à chanter."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "K:class-rules",
-     "type": "K-712"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:put-materials-back",
-     "type": "K-871"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "P:how-many-are-we",
-     "type": "K-157",
-     "spare": true,
-     "together": "La nuit tombe : le soleil descend, les oiseaux se taisent, une lumière s'éteint, puis une autre. Dites-le presque à voix basse. Les élèves posent la tête sur leurs bras. Quand le jour se lève, on s'étire et l'on se dit bonjour."
-    }
-   ]
-  },
-  {
-   "id": "hggs-middle",
-   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-milieu-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, milieu d'année",
-   "metaTitle": "Remplacement GS, vivre ensemble : milieu d'année",
-   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en milieu d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:dot-to-dot-sequence",
-     "type": "K-285",
-     "spare": true,
-     "together": "Un, deux, trois, soleil : un meneur, face au mur, compte et se retourne. Celui qui bouge repart du début, et il le fait sans discuter. Après deux tours, demandez : « Qu'est-ce qui rend le jeu agréable pour tout le monde ? »"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "K:making-a-new-friend",
-     "type": "K-807"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:my-day",
-     "type": "K-886"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "P:bird-table-count",
-     "type": "K-150",
-     "spare": true,
-     "together": "Les mois s'éloignent : récitez les mois ensemble, à voix normale, puis plus bas à chaque nom. Décembre ne s'entend plus, on le lit sur les lèvres. Restez un instant dans le silence, puis dites-vous « Bonne année » en chuchotant."
-    }
-   ]
-  },
-  {
-   "id": "hggs-late",
-   "slug": "seance-de-remplacement-temps-espace-vivre-ensemble-grande-section-fin-d-annee",
-   "status": "live",
-   "grade": "K",
-   "position": "late",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en grande section : temps, espace et vivre ensemble, fin d'année",
-   "metaTitle": "Remplacement GS, vivre ensemble : fin d'année",
-   "metaDescription": "Séance de remplacement sur le temps, l'espace et le vivre ensemble en grande section, en fin d'année : un jeu, deux fiches, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399",
-     "spare": true,
-     "together": "Bonjour en combien de langues ? Chacun donne un bonjour qu'il connaît, à la maison, en voyage ou dans une chanson. La classe le répète trois fois avec soin. Comptez-les sur les doigts. Personne n'est obligé d'en donner un."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "K:neighborhood-map",
-     "type": "K-723"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:road-safety",
-     "type": "K-369"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-406",
-     "spare": true,
-     "together": "Demain : chacun pense à une chose qui l'attend demain, une grande ou une toute petite. Quatre élèves la disent en commençant par « Demain, je… ». Les autres la gardent dans leur tête ou la dessinent du doigt sur la table."
     }
    ]
   },
@@ -16242,8 +17001,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399",
+     "point": "P:be-seen",
+     "type": "K-997",
      "spare": true,
      "together": "Le bulletin météo : un élève va à la fenêtre, regarde le ciel et les manteaux des passants, puis présente le temps comme à la télévision. La classe mime chaque mot : le vent, la pluie, le brouillard. Que prévoit-il pour demain ?"
     },
@@ -16441,7 +17200,7 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "K-245",
+     "type": "K-247",
      "spare": true,
      "together": "Une minute dans la tête : assis, les yeux fermés, chacun lève la main quand il pense qu'une minute est passée. Vous regardez la montre et vous dites, à la fin, qui était tout près. Une minute, est-ce long ? Cela dépend de quoi ?"
     }
@@ -16529,8 +17288,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-245",
+     "point": "P:snow-tracks",
+     "type": "K-990",
      "spare": true,
      "together": "Quand j'étais petit : racontez en trois phrases un souvenir de vos cinq ans, votre cour, votre goûter, un jeu. La classe pose deux questions. Proposez ensuite aux élèves d'en demander un, eux aussi, à une personne plus âgée."
     }
@@ -16774,8 +17533,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "P:flower-wreath-pattern",
-     "type": "K-147",
+     "point": "P:easter-egg-patterns",
+     "type": "K-995",
      "spare": true,
      "together": "La phrase qui protège : debout, la main tendue devant soi, on regarde l'autre et l'on dit, d'une voix ferme, sans crier : « Stop, je n'aime pas ça. » Essayez trop bas, puis en hurlant, puis juste comme il faut. Et si l'autre continue ? On va chercher un adulte."
     },
@@ -16920,8 +17679,8 @@
     {
      "key": "logic",
      "minutes": 10,
-     "point": "K:story-sequencing",
-     "type": "K-379"
+     "point": "K:road-safety",
+     "type": "K-373"
     },
     {
      "key": "closing",
@@ -17110,132 +17869,6 @@
      "title": "Apprendre à dessiner un pélican étape par étape",
      "spare": true,
      "together": "La photo de la classe : tout le monde se place, les petits devant, les bras le long du corps, et ne bouge plus pendant dix secondes. « Clic ! » Il n'y a pas d'appareil : chacun garde la photo dans sa tête et dit qui était à côté de lui."
-    }
-   ]
-  },
-  {
-   "id": "sc1-early",
-   "slug": "seance-de-remplacement-sciences-cp-debut-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "early",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CP : début d'année",
-   "metaTitle": "Séance de remplacement sciences CP : début d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CP, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:five-senses",
-     "type": "K-355",
-     "spare": true,
-     "together": "Le corps en vingt mots : la classe a deux minutes pour trouver vingt parties du corps. Un élève en dit une et la montre, un autre tient le compte sur ses doigts. Quelle partie personne n’avait trouvée au début ?"
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "K:animal-groups-homes",
-     "type": "K-204"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "P:caterpillar-to-butterfly",
-     "type": "K-996"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:spot-the-difference",
-     "type": "K-399",
-     "spare": true,
-     "together": "Ce que mes oreilles ont trouvé : une minute de silence, les yeux fermés. Combien de bruits différents ? On compte sur ses doigts, sans parler. Cinq élèves nomment un bruit chacun, sans répéter celui d’un autre."
-    }
-   ]
-  },
-  {
-   "id": "sc1-middle",
-   "slug": "seance-de-remplacement-sciences-cp-milieu-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CP : milieu d'année",
-   "metaTitle": "Séance de remplacement sciences CP : milieu d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CP, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:body-parts",
-     "type": "G1-356",
-     "spare": true,
-     "together": "Je pense à une chose : « Elle n’est pas vivante. Elle est dure. Des humains l’ont fabriquée. » La classe pose des questions auxquelles vous répondez par oui ou par non. À dix questions, donnez la réponse. Un élève prend votre place."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "K:living-nonliving",
-     "type": "K-201"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "1:tree-leaves-fruits",
-     "type": "G1-764"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414",
-     "spare": true,
-     "together": "Un livre sur la nature : choisissez un documentaire du coin lecture. Montrez trois pages et lisez une phrase par page. « Qu’est-ce que vous ne saviez pas ? » Le livre reste ouvert sur la table pour ceux qui veulent le regarder."
-    }
-   ]
-  },
-  {
-   "id": "sc1-late",
-   "slug": "seance-de-remplacement-sciences-cp-fin-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "late",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CP : fin d'année",
-   "metaTitle": "Séance de remplacement sciences CP : fin d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CP, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:natural-made",
-     "type": "K-214",
-     "spare": true,
-     "together": "La chaîne des animaux : un élève nomme un animal, le suivant dit s’il a des poils, des plumes ou des écailles, le troisième dit où il vit, le quatrième propose un autre animal. Faites passer un objet pour savoir qui parle."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:animal-classes-coverings",
-     "type": "G1-201"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "1:where-food-comes-from",
-     "type": "G1-079"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "spare": true,
-     "together": "Une promesse à la planète : chacun pense à un petit geste, éteindre la lampe, finir son verre d’eau. Six élèves le disent. Écrivez les gestes au tableau ; en sortant, le dernier éteint la lumière."
     }
    ]
   },
@@ -18576,9 +19209,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-423",
-     "title": "À qui est chaque fil ?",
+     "point": "1:find-the-differences",
+     "type": "G1-414",
      "spare": true,
      "together": "L’animal qui dort : chacun choisit un animal et s’installe comme lui pour dormir, sur la table ou sur sa chaise. Passez entre les rangs et nommez-en quelques-uns, tout bas. Celui que l’on a nommé se redresse et range ses affaires."
     }
@@ -18798,132 +19430,6 @@
      "title": "Jeu des 5 différences : Chien au jardin",
      "spare": true,
      "together": "L’animal qui dort : chacun choisit un animal et s’installe comme lui pour dormir, sur la table ou sur sa chaise. Passez entre les rangs et nommez-en quelques-uns, tout bas. Celui que l’on a nommé se redresse et range ses affaires."
-    }
-   ]
-  },
-  {
-   "id": "hg1-early",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-debut-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "early",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CP : début d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CP : début d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:day-night",
-     "type": "K-208",
-     "spare": true,
-     "together": "Le lieu et la règle : dites « la bibliothèque », la classe chuchote ; « la cour », elle fait le geste de courir ; « le couloir », elle marche sur place ; « la cantine », elle s’assoit bien droite. Un élève donne les lieux."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "K:community-helpers",
-     "type": "K-213"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "K:transport-flying",
-     "type": "K-210"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-409",
-     "spare": true,
-     "together": "Le silence qui voyage : un élève se lève, va toucher la porte sans un bruit et revient s’asseoir. La classe écoute, les yeux fermés, et lève la main si elle entend quelque chose. Trois élèves essaient."
-    }
-   ]
-  },
-  {
-   "id": "hg1-middle",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-milieu-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CP : milieu d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CP : milieu d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "K:keep-trying",
-     "type": "K-870",
-     "spare": true,
-     "together": "La date en équipe : un élève dit le jour, un autre le nombre, un troisième le mois. Écrivez la date au tableau. « Et hier ? Et demain ? » Continuez : combien de jours d’école y a-t-il encore cette semaine ?"
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:where-in-the-classroom",
-     "type": "G1-852"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "1:map-key",
-     "type": "G1-379"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:picture-analogies",
-     "type": "G1-157",
-     "spare": true,
-     "together": "Le film de la journée : les yeux fermés, chacun revoit sa journée depuis l’arrivée à l’école. Deux élèves la racontent dans l’ordre, avec « d’abord », « ensuite », « enfin ». La classe ajoute ce qui manque."
-    }
-   ]
-  },
-  {
-   "id": "hg1-late",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-cp-fin-d-annee",
-   "status": "live",
-   "grade": "1",
-   "position": "late",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CP : fin d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CP : fin d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CP, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:family-generations",
-     "type": "G1-385",
-     "spare": true,
-     "together": "Vrai partout ? « Tous les enfants ont le droit d’apprendre. » « Il fait nuit partout en même temps. » « La France a des îles loin d’ici. » Debout si c’est vrai. Un élève explique, un autre complète."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:our-town-places",
-     "type": "G1-959"
-    },
-    {
-     "key": "logic",
-     "minutes": 10,
-     "point": "1:tools-that-measure-time",
-     "type": "G1-091"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421",
-     "spare": true,
-     "together": "« Sur le pont d’Avignon » : on chante et l’on fait les gestes assis, les musiciens, les jardiniers. Les élèves ajoutent un métier de la commune. Le dernier couplet se chante bouche fermée."
     }
    ]
   },
@@ -20500,132 +21006,6 @@
    ]
   },
   {
-   "id": "sc2-early",
-   "slug": "seance-de-remplacement-sciences-ce1-debut-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "early",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE1 : début d'année",
-   "metaTitle": "Séance de remplacement sciences CE1 : début d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE1, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:where-food-comes-from",
-     "type": "G1-079",
-     "spare": true,
-     "together": "Vingt questions au corps : un élève choisit en secret une partie du corps. La classe demande : « Est-elle au-dessus de la taille ? Peut-elle plier ? » Il répond par oui ou par non. Trois tours."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "1:food-groups",
-     "type": "G1-207"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "2:small-animals-in-the-grass",
-     "type": "G2-743"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-413",
-     "spare": true,
-     "together": "La main qui respire : on suit le contour de sa main avec un doigt. On monte, on inspire ; on descend, on souffle. Cinq doigts, cinq respirations. Recommencez avec l’autre main, un peu plus lentement."
-    }
-   ]
-  },
-  {
-   "id": "sc2-middle",
-   "slug": "seance-de-remplacement-sciences-ce1-milieu-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE1 : milieu d'année",
-   "metaTitle": "Séance de remplacement sciences CE1 : milieu d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE1, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:materials",
-     "type": "G2-348",
-     "spare": true,
-     "together": "Vrai, faux, je vérifie : « L’air existe, même si on ne le voit pas. » « Un insecte a huit pattes. » « Le verre se trie avec le papier. » Debout pour vrai, assis pour faux. À chaque erreur, un élève répare la phrase."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:clean-air",
-     "type": "G2-900"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "1:migrating-birds",
-     "type": "G1-952"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-414",
-     "spare": true,
-     "together": "La tablette de chocolat : la tête, les épaules, les bras fondent l’un après l’autre sur la table. Attendez que tout soit fondu, comptez dix secondes, puis on durcit de nouveau, bien droit sur sa chaise."
-    }
-   ]
-  },
-  {
-   "id": "sc2-late",
-   "slug": "seance-de-remplacement-sciences-ce1-fin-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "late",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE1 : fin d'année",
-   "metaTitle": "Séance de remplacement sciences CE1 : fin d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE1, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:map-key",
-     "type": "G2-505",
-     "spare": true,
-     "together": "Le savant de la minute : tirez au sort quatre élèves. Chacun parle trente secondes d’une chose apprise en sciences, une plante, un animal, une ampoule. La classe pose une question à chacun."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:body-parts-food-water-air",
-     "type": "G2-857"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "2:best-material",
-     "type": "G2-585"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "spare": true,
-     "together": "Une gorgée d’eau : chacun boit un peu d’eau, lentement, en pensant au chemin qu’elle fait. On pose la gourde, on respire trois fois, on range sa table pour que le regard soit tranquille."
-    }
-   ]
-  },
-  {
    "id": "sc2-semaine-1",
    "slug": "seance-de-remplacement-sciences-ce1-semaine-1",
    "status": "live",
@@ -22182,132 +22562,6 @@
      "type": "G2-094",
      "spare": true,
      "together": "Ce que je garde : chacun écrit un seul mot de la séance sur un petit papier. Ramassez-en cinq et lisez-les. La classe fait une phrase avec l’un d’eux."
-    }
-   ]
-  },
-  {
-   "id": "hg2-early",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-debut-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "early",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : début d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE1 : début d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "1:good-citizen",
-     "type": "G1-654",
-     "spare": true,
-     "together": "Le bonjour qui convient : un élève croise un camarade, la directrice, un petit de maternelle, le facteur. Que dit-il ? Tu ou vous ? La classe écoute et propose une autre façon polie."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "2:polite-requests",
-     "type": "G2-659"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "2:class-agreement",
-     "type": "G2-614"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421",
-     "spare": true,
-     "together": "Un mot pour plus tard : chacun pense à un mot gentil qu’il dira au prochain retour en classe. Trois élèves le partagent. Ceux qui préfèrent le garder le gardent."
-    }
-   ]
-  },
-  {
-   "id": "hg2-middle",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-milieu-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : milieu d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE1 : milieu d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:past-present-future",
-     "type": "G2-911",
-     "spare": true,
-     "together": "Avant ou après moi ? Dites « l’invention du train », « la naissance de mon petit cousin », « les châteaux forts », « mon entrée au CE1 ». Les élèves montrent derrière eux si c’est avant leur naissance, devant eux si c’est après."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:flag-and-national-symbols",
-     "type": "G2-083"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "1:everyone-can",
-     "type": "G1-021"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:picture-analogies",
-     "type": "G1-157",
-     "spare": true,
-     "together": "L’histoire à suivre : lisez deux pages d’un livre de la classe et arrêtez-vous au bon moment. « Que va-t-il se passer ? » Chacun répond à son voisin. Laissez un marque-page pour l’enseignant."
-    }
-   ]
-  },
-  {
-   "id": "hg2-late",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce1-fin-d-annee",
-   "status": "live",
-   "grade": "2",
-   "position": "late",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE1 : fin d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE1 : fin d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE1, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:road-signs",
-     "type": "G2-361",
-     "spare": true,
-     "together": "Le globe dans la tête : un élève nomme un lieu, une montagne, un fleuve, une ville, un désert. Le suivant dit le continent, ou demande de l’aide. Dix lieux, tous différents, pour faire le tour de la Terre."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "1:city-suburb-town",
-     "type": "G2-679"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:museum-and-archive",
-     "type": "G3-417"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:find-the-differences",
-     "type": "G1-415",
-     "spare": true,
-     "together": "Merci pour l’année : chacun cherche une personne de l’école à remercier, pour un sourire, un repas ou une porte tenue. Écrivez cinq noms au tableau. Qui ira le lui dire ?"
     }
    ]
   },
@@ -23878,132 +24132,6 @@
    ]
   },
   {
-   "id": "sc3-early",
-   "slug": "seance-de-remplacement-sciences-ce2-debut-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "early",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE2 : début d'année",
-   "metaTitle": "Séance de remplacement sciences CE2 : début d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE2, en début d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:best-material",
-     "type": "G2-585",
-     "spare": true,
-     "together": "Le débat du matin : « Le vent, est-ce vivant ? Et le feu ? Et une graine ? » Laissez trois élèves défendre leur idée, puis cherchez ensemble ce que fait un être vivant : il naît, il se nourrit, il grandit."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "2:relations-between-living-things",
-     "type": "G2-068"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "2:plant-parts",
-     "type": "G2-364"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389",
-     "spare": true,
-     "together": "Une question pour plus tard : chacun écrit sur une bande de papier une question que la séance n’a pas résolue. Glissez-les dans une enveloppe pour l’enseignant de la classe et lisez-en deux à voix haute."
-    }
-   ]
-  },
-  {
-   "id": "sc3-middle",
-   "slug": "seance-de-remplacement-sciences-ce2-milieu-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE2 : milieu d'année",
-   "metaTitle": "Séance de remplacement sciences CE2 : milieu d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE2, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:people-change-the-land",
-     "type": "G2-886",
-     "spare": true,
-     "together": "Vingt secondes pour convaincre : un élève tire un mot, « glaçon », « muscle », « ver de terre », « filtre ». Il en dit deux choses vraies. La classe en ajoute une. Quatre élèves passent."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "3:changes-of-state",
-     "type": "G3-719"
-    },
-    {
-     "key": "reading",
-     "minutes": 10,
-     "point": "3:living-thing-id-card",
-     "type": "G3-119"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "3:logic-grids",
-     "type": "G3-378",
-     "spare": true,
-     "together": "Le cœur au repos : assis bien droit, une main sur la poitrine, on attend que le cœur se calme. Personne ne compte. Quand chacun sent que tout est tranquille, il pose sa main sur la table."
-    }
-   ]
-  },
-  {
-   "id": "sc3-late",
-   "slug": "seance-de-remplacement-sciences-ce2-fin-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "late",
-   "form": "lesson",
-   "subject": "science",
-   "title": "Séance de remplacement en sciences, CE2 : fin d'année",
-   "metaTitle": "Séance de remplacement sciences CE2 : fin d'année",
-   "metaDescription": "Séance de remplacement en sciences pour le CE2, en fin d'année : un jeu, deux fiches de révision, un retour au calme. Déroulé complet, 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:levers-spin-and-gears",
-     "type": "G3-203",
-     "spare": true,
-     "together": "Le vrai du faux : par groupes de trois, écrivez deux phrases vraies et une fausse sur ce que vous avez appris en sciences. Chaque groupe lit les siennes. Les autres cherchent l’erreur et la réparent."
-    },
-    {
-     "key": "science",
-     "minutes": 15,
-     "point": "3:organs-that-move-animals",
-     "type": "G3-122"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:from-seed-to-fruit",
-     "type": "G3-126"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-425",
-     "spare": true,
-     "together": "L’affût : comme un naturaliste derrière sa haie, on observe la fenêtre ou un coin de la classe pendant une minute. Quelqu’un a-t-il vu ce que personne n’avait vu ? On chuchote sa découverte à son voisin."
-    }
-   ]
-  },
-  {
    "id": "sc3-semaine-1",
    "slug": "seance-de-remplacement-sciences-ce2-semaine-1",
    "status": "live",
@@ -25558,132 +25686,6 @@
      "title": "Dessine un papillon de mémoire",
      "spare": true,
      "together": "Tout éteindre : chaque élève est un appareil. Vous passez dans les rangs et touchez une table. La lampe, le ventilateur, l’ordinateur s’éteignent un à un. Le dernier baisse la tête."
-    }
-   ]
-  },
-  {
-   "id": "hg3-early",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-debut-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "early",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : début d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE2 : début d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en début d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "2:past-present-future",
-     "type": "G2-911",
-     "spare": true,
-     "together": "Le quiz du CE1 : « Quel est le symbole de la République qui porte un bonnet ? » « Qui a dessiné des machines dans ses carnets ? » « Où se jette un fleuve ? » Les réponses s’écrivent sur l’ardoise."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "2:five-periods-of-history",
-     "type": "G2-088"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "2:river-or-tributary",
-     "type": "G2-096"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-421",
-     "spare": true,
-     "together": "Le mot du jour sur l’ardoise : chacun écrit un seul mot appris pendant la séance, et le montre. On lit en silence les ardoises des autres. Un élève efface la sienne en dernier."
-    }
-   ]
-  },
-  {
-   "id": "hg3-middle",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-milieu-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "middle",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : milieu d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE2 : milieu d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en milieu d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:riksdag-government-king",
-     "type": "G3-037",
-     "spare": true,
-     "together": "Le personnage mystère : trois indices, du plus vague au plus précis. « Je vis avant Jésus-Christ. Je suis gaulois. J’ai réuni plusieurs peuples contre César, puis je me suis rendu à Alésia. » La classe attend le troisième. Deux élèves préparent le suivant."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:first-humans",
-     "type": "G3-230"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:mayor-and-council",
-     "type": "G3-415"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "2:find-differences",
-     "type": "G2-389",
-     "spare": true,
-     "together": "La voie romaine : du bout du doigt, chacun trace sur sa table une longue route droite. Elle passe un pont, traverse une forêt, arrive aux portes d’une ville. La main se pose. On écoute la classe respirer."
-    }
-   ]
-  },
-  {
-   "id": "hg3-late",
-   "slug": "seance-de-remplacement-histoire-geographie-emc-ce2-fin-d-annee",
-   "status": "live",
-   "grade": "3",
-   "position": "late",
-   "form": "lesson",
-   "subject": "social",
-   "title": "Séance de remplacement en histoire, géographie et EMC, CE2 : fin d'année",
-   "metaTitle": "Séance de remplacement histoire-géo CE2 : fin d'année",
-   "metaDescription": "Séance de remplacement en histoire, géographie et EMC pour le CE2, en fin d'année : un jeu, deux fiches de révision, un retour au calme. 45 minutes.",
-   "blocks": [
-    {
-     "key": "morning",
-     "minutes": 10,
-     "point": "3:gaulish-roman-or-both",
-     "type": "G3-142",
-     "spare": true,
-     "together": "Pour ou contre ? Une phrase, « Il faut fermer la rue de l’école aux voitures. » Ceux qui sont pour vont à gauche, les autres à droite. Chaque camp donne deux raisons. Peut-on changer de côté ? Oui, bien sûr."
-    },
-    {
-     "key": "social",
-     "minutes": 15,
-     "point": "3:regional-traffic-routes",
-     "type": "G3-414"
-    },
-    {
-     "key": "writing",
-     "minutes": 10,
-     "point": "3:grain-to-bread",
-     "type": "G3-716"
-    },
-    {
-     "key": "closing",
-     "minutes": 10,
-     "point": "1:mazes",
-     "type": "G1-424",
-     "spare": true,
-     "together": "Ce que je laisse : chacun écrit un conseil pour un élève qui entrera au CE2 en septembre. Une seule phrase. Ramassez les papiers et déposez-les sur le bureau de l’enseignant."
     }
    ]
   },

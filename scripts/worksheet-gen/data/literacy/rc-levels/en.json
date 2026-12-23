@@ -410,7 +410,7 @@
   "rainy-school-day": {
    "sentences": [
     "It rains and rains on Monday morning.",
-    "The children cannot go out for break, so the teacher opens the big game cupboard.",
+    "The children cannot go out for recess, so the teacher opens the big game cabinet.",
     "Sam and Lena build a tall tower out of blocks, and two girls paint pictures of the rain.",
     "When the bell rings, nobody wants to stop.",
     "Maybe rainy days are not so bad after all, Sam thinks."
@@ -431,7 +431,7 @@
      "choices": [
       "the big classroom window",
       "the front door",
-      "the big game cupboard"
+      "the big game cabinet"
      ],
      "correct": 2,
      "sentence": 2
@@ -469,7 +469,7 @@
      }
     ],
     "write": {
-     "q": "Why does the teacher open the game cupboard?",
+     "q": "Why does the teacher open the game cabinet?",
      "model": "The children cannot go outside.",
      "evidence": 2
     }

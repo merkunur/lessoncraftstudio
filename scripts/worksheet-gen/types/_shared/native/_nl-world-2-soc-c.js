@@ -122,7 +122,7 @@ module.exports = (K) => {
     ins: ['Bel je 112 of niet? Kruis aan. Wie komt er helpen?', 'Wie komt er helpen? Trek een lijn. Zet het gesprek op volgorde.', 'Lees wat er gebeurt. Schrijf op wat je zegt als je 112 belt.'],
     how: 'Oefen met een nagemaakte telefoon van karton, nooit met een echte. Laat elk kind eerst het eigen adres hardop zeggen: straat, huisnummer en plaats.',
     know: 'De centrale vraagt: politie, brandweer of ambulance? En: in welke plaats? 112 is gratis en alleen voor spoed. Voor politie zonder spoed is er 0900-8844. Blijf aan de lijn tot de ander zegt dat je mag ophangen. Twijfel je, dan bel je 112.',
-    safe: 'Eerst zelf veilig zijn, dan pas bellen. Is er een volwassene bij? Dan belt die. Ben je alleen, dan bel jij. Een kind dat voor de grap belt, houdt de lijn bezet voor iemand die hulp nodig heeft.',
+    safe: 'Eerst zelf veilig zijn, dan pas bellen. Is er een volwassene bij die kan bellen? Dan belt die. Ben je alleen, of kan de volwassene het niet, dan bel jij. Een kind dat voor de grap belt, houdt de lijn bezet voor iemand die hulp nodig heeft.',
     lv: (lv, c) => {
       const ja = ['Er komt vuur uit een raam.', 'Oma ligt op de grond en wordt niet wakker.', 'Er is een ongeluk met gewonden.', 'Iemand is door het ijs gezakt.'], nee = ['Mijn fiets heeft een lekke band.', 'Ik heb een schaafwond op mijn knie.', 'De tv doet het niet.', 'Mijn broer pakt mijn boek af.'];
       const W = [['@brandweer', 'de brandweer', '', 'Er komen vlammen uit een dak.', 'vlammen'], ['su/ziekenauto-nl', 'de ambulance', '', 'Iemand is erg gewond.', 'gewond'], ['@politieauto', 'de politie', '', 'Er wordt nu ingebroken.', 'inbraak']];

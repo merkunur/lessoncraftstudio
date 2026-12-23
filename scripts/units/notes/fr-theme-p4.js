@@ -296,7 +296,7 @@ module.exports = { loc: 'fr', points: {
 "K:five-senses#mat-sens": {
   title: "Je vois, j’entends, je sens, je goûte, je touche",
   objective: "Les enfants cherchent avec quoi ils ont découvert une chose : les yeux, les oreilles, le nez, la langue ou la peau.",
-  routine: "Cinq tables, cinq façons de découvrir. Une boîte fermée à secouer, un pot percé à sentir, un sac où glisser la main, une loupe, un petit morceau de clémentine. Qu’as-tu trouvé, et avec quoi ? Essayez de goûter en vous pinçant le nez : bizarre, le goût s’en va ! Un enfant dit alors à l’autre : « Je l’ai senti avec mon nez », et lui prête son pot.",
+  routine: "Cinq tables, cinq façons de découvrir. Une boîte fermée à secouer, un pot percé à sentir, un sac où glisser la main, une loupe, un petit morceau de clémentine. Qu’as-tu trouvé, et avec quoi ? Essayez de goûter en vous pinçant le nez : bizarre, le goût s’en va ! Un enfant dit alors à l’autre : « Je l’ai senti avec mon nez », et lui prête son pot. Et ton corps, qu’a-t-il aimé, qu’a-t-il trouvé désagréable ? Où l’as-tu senti ?",
   week: [
     "Le pot qui sent : citron, menthe, café. J’aime, je n’aime pas.",
     "Le sac à toucher : doux, rugueux, froid. Trouve-moi le pareil !",

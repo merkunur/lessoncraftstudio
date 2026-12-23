@@ -4,8 +4,9 @@
  * The shared composer glues parts together that are no sentence in these languages ("Fiche imprimable gratuite : X Facile Fiche
  * d'exercices pour CE1.", "Gratis printbaar X Werkblad voor Kleuters.", "Gratis utskrivbart X Arbeidsark for 1. trinn."). Here:
  *   title        X – thème – CE1 – facile, fiche 12                       the class NEVER falls out, also when the title gets long
- *   description  X (niveau facile, fiche 12). Fiche d’exercices gratuite à imprimer pour le CE1. Objectif : <what it trains>.
+ *   description  X (niveau facile, fiche 12). Fiche d’exercices à imprimer pour le CE1. Objectif : <what it trains>.
  *                Corrigé inclus.                                                                                    (120 to 160)
+ * Nothing says "free" or "without an account" (2026-12-23): a download needs an account and its number is limited.
  * One voice only: never the child's instruction, never a sentence that says the title again. "Corrigé inclus" only when the file
  * really has its answers. Only new and rebuilt pages get this; Swedish has its own file (sv-head.js), every other language is
  * composed as before.
@@ -17,24 +18,24 @@ const L = {
     level: { facile: 'niveau facile', difficile: 'niveau difficile' }, sheet: 'fiche ',
     short: (g) => (g === 'Grande section' ? 'GS' : g), inTitle: (g) => (g === 'Grande section' ? /\bGS\b|grande section/i : new RegExp('\\b' + g + '\\b', 'i')),
     who: (g) => 'pour ' + (/^(CP|CE1|CE2|CM1|CM2)$/.test(g) ? 'le ' + g : g === 'Grande section' ? 'la grande section de maternelle' : /^maternelle$/i.test(g) ? 'la maternelle' : 'la classe de ' + g),
-    free: (g) => (/^C[PEM]/.test(g) ? 'Fiche d’exercices gratuite à imprimer' : 'Fiche gratuite à imprimer'), plain: 'Fiche gratuite',
-    aim: 'Objectif : ', aimable: /^(?:\p{Lu}\p{Ll}*(?:er|ir|re|oir)|S’\p{Ll}+|Se \p{Ll}+)(?=[ ,.])/u, key: 'Corrigé inclus.', pdf: 'PDF à télécharger.', print: 'PDF à télécharger, prêt à photocopier.', open: 'Gratuit et sans inscription.',
+    free: (g) => (/^C[PEM]/.test(g) ? 'Fiche d’exercices à imprimer' : 'Fiche à imprimer'), plain: 'Fiche',
+    aim: 'Objectif : ', aimable: /^(?:\p{Lu}\p{Ll}*(?:er|ir|re|oir)|S’\p{Ll}+|Se \p{Ll}+)(?=[ ,.])/u, key: 'Corrigé inclus.', pdf: 'PDF à télécharger.', print: 'PDF à télécharger, prêt à photocopier.', open: 'Pour la classe et pour la maison.',
   },
   nl: {
     bw: /\s*\(?Z\s*[&/]?\s*W\)?/, inBw: ' in zwart-wit', theme: 'thema: ', keep: /^(Kerstmis|Pasen|Valentijnsdag|Thanksgiving|Halloween)/,
     level: { makkelijk: 'makkelijk niveau', moeilijk: 'moeilijk niveau' }, sheet: 'blad ',
     short: (g) => g, inTitle: (g) => new RegExp('\\b' + g + '\\b', 'i'),
     who: (g) => 'voor ' + lc(g),
-    free: () => 'Gratis werkblad om te printen', plain: 'Gratis werkblad',
-    aim: 'Doel: ', aimable: /^[^:]+$/, key: 'Met antwoorden.', pdf: 'Download de pdf.', print: 'Download de pdf, klaar voor de klas.', open: 'Gratis en zonder account te gebruiken.',
+    free: () => 'Werkblad om te printen', plain: 'Werkblad',
+    aim: 'Doel: ', aimable: /^[^:]+$/, key: 'Met antwoorden.', pdf: 'Download de pdf.', print: 'Download de pdf, klaar voor de klas.', open: 'Voor in de klas en om thuis te oefenen.',
   },
   no: {
     bw: /\s*\(?S\s*[&/]?\s*H\)?/, inBw: ' i svart-hvitt', theme: 'tema: ', keep: /^(Thanksgiving)/,
     level: { lett: 'lett nivå', vanskelig: 'vanskelig nivå' }, sheet: 'ark ',
     short: (g) => g, inTitle: (g) => new RegExp(g.replace('.', '\\.'), 'i'),
     who: (g) => 'for ' + (g === 'Barnehage' ? 'barnehagen' : lc(g)),
-    free: () => 'Gratis arbeidsark til utskrift', plain: 'Gratis arbeidsark',
-    aim: 'Mål: ', aimable: /^[^:]+$/, key: 'Med fasit.', pdf: 'Last ned som PDF.', print: 'Last ned som PDF, klar til kopiering.', open: 'Gratis og uten innlogging.',
+    free: () => 'Arbeidsark til utskrift', plain: 'Arbeidsark',
+    aim: 'Mål: ', aimable: /^[^:]+$/, key: 'Med fasit.', pdf: 'Last ned som PDF.', print: 'Last ned som PDF, klar til kopiering.', open: 'Til bruk på skolen og hjemme.',
   },
 };
 /** the words with which the teacher page of a file calls its answers: the description may promise them only when one is there */
@@ -46,6 +47,7 @@ const dot = (s) => { const t = String(s || '').trim(); return !t || /[.!?…]$/.
 const curly = (s) => String(s || '').replace(/(\p{L}|\d)'(?=\p{L}|\d|\s|$)/gu, '$1’');
 /** a black-and-white picture folder says so in words, never with the mark of the folder (NB, ZW, S/H) */
 function themeName(locale, key, raw) {
+  if (locale === 'nl' && key === 'birds_2' && raw) return 'Meer vogels';   // the number of a picture folder says nothing to a teacher
   if (!raw || !key || !L[locale] || !/_bw(_\d+)?$/.test(key)) return raw || null;
   const n = (/_bw_(\d+)$/.exec(key) || [])[1];
   return raw.replace(L[locale].bw, '').replace(/\s+\d+$/, '').trim() + L[locale].inBw + (n ? ' (' + n + ')' : '');
@@ -77,7 +79,7 @@ function localeHead(o) {
   const long = list([W.level[m] || m, sheet]), brief = list([m, sheet]);
   // too long: first the word "niveau" goes, then the level (the sheet number still tells the pages apart), then the last part of the
   // page name (behind its colon, comma or first question mark); the class stays
-  const cuts = []; for (let i = T.length - 1; i > 12; i--) if (/[:,?!(]/.test(T[i]) || (T[i] === '–')) { const c = cutAt(T, i); if (only(o.locale, c)) cuts.push(c); }
+  const cuts = []; for (let i = T.length - 1; i > 12; i--) if (/[:,?!(]/.test(T[i]) || (T[i] === '–')) { const c = cutAt(T, i); if (!/-$/.test(c) && only(o.locale, c)) cuts.push(c); }
   const tries = [[T, long], [T, brief], ...(sheet ? [[T, sheet]] : []), ...cuts.flatMap((c) => [[c, brief], ...(sheet ? [[c, sheet]] : [])])];
   // (2026-12-22, G2-250 fr) the easy and the hard ladder of a page can carry the same sheet numbers as the middle one: the level stays while the title is at most 80
   const all70 = tries.map(([t, x]) => join([t, theme, grade, x])); const withLevel = join([T, theme, grade, brief]);
@@ -92,7 +94,7 @@ function localeHead(o) {
   const key = o.keyed ? W.key : '';
   const fits = (d) => len(d) >= 120 && len(d) <= 160; const say = (a) => a.filter(Boolean).join(' ');
   const all = [];
-  for (const g of goals) for (const b of [lead + ' ' + W.free(o.grade) + who, lead + ' ' + W.plain + who]) for (const end of [[key], [key, W.pdf], [key, W.print], [key, W.print, W.open], [W.pdf], []]) all.push(say([b, g, ...end]));
+  for (const g of goals) for (const b of [lead + ' ' + W.free(o.grade) + who, lead + ' ' + W.plain + who]) for (const end of [[key], [key, W.pdf], [key, W.print], [key, W.print, W.open], [W.pdf], [W.pdf, W.open], []]) all.push(say([b, g, ...end]));
   // with its goal first; a page that has one shows it even when the text gets a little shorter or longer than the ideal
   const near = (a) => a.sort((x, y) => Math.abs(140 - len(x)) - Math.abs(140 - len(y)))[0];
   const description = all.find(fits) || near(all.slice());

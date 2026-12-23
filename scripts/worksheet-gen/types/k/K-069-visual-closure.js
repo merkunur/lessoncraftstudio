@@ -45,6 +45,9 @@ module.exports = {
       const targets = rng.shuffle(pool.filter((n) => !used.has(n.noun) && PM.partInk(theme, n.noun, d.visible) >= PM.MIN_PART_INK));
       let target = null, others = null;
       for (const t of targets) {
+        // a flat drawing (the redrawn rug, the redrawn knee) would show a strip lower than the check below allows: the next one
+        const te = artExtentSync(theme, t.noun);
+        if (Math.round((INK / Math.max(te.widthFrac, te.heightFrac)) * te.heightFrac * d.visible) < 18) continue;
         const ok = rng.shuffle(pool.filter((n) => n.noun !== t.noun && n.vocabKey !== t.vocabKey && !PM.partLooksLike(theme, t.noun, n.noun, d.visible)));
         if (ok.length >= 2) { target = t; others = ok.slice(0, 2); break; }
       }

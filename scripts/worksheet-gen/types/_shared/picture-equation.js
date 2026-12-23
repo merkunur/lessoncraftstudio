@@ -25,6 +25,8 @@ function group(theme, noun, n, rng, opts) {
 }
 
 /** n icons in rows; the LAST k get a coral cross-out X overlay. */
+/** the coral cross can hardly be seen on the yellow and orange faces: a dark one there (nl no sv fr en de, 2026-12-23; every other language keeps its pages until its own round) */
+const crossInkFor = (theme, loc) => (theme === 'emotions' && ['nl', 'no', 'sv', 'fr', 'en', 'de'].includes(String(loc).slice(0, 2)) ? '#3A3530' : undefined);
 function crossoutGroup(theme, noun, n, k, rng, opts) {
   const o = opts || {};   // additive (2026-11-01, addsub-more.js): a shorter stage; the defaults are the published size
   const fit = fitIcons({ n, stageW: o.w || 360, stageH: o.h || 110, maxPx: o.maxPx || 50, gapX: 6, gapY: 5 });
@@ -33,7 +35,7 @@ function crossoutGroup(theme, noun, n, k, rng, opts) {
     const crossed = i >= n - k;
     const X = crossed
       ? `<svg style="position:absolute;inset:0" width="${fit.iconPx}" height="${fit.iconPx}" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">` +
-        `<path d="M7 7l26 26M33 7L7 33" stroke="#F2784B" stroke-width="5" stroke-linecap="round"/></svg>`
+        `<path d="M7 7l26 26M33 7L7 33" stroke="${o.crossInk || '#F2784B'}" stroke-width="5" stroke-linecap="round"/></svg>`
       : '';
     imgs.push(`<span style="position:relative;display:inline-block;width:${fit.iconPx}px;height:${fit.iconPx}px"` +
       `${crossed ? ' data-lcs-crossed="1"' : ''}>` +
@@ -65,7 +67,7 @@ function makePictureEquationType(cfg) {
     },
     i18n,
 
-    build({ theme, difficulty }, ctx) {
+    build({ theme, difficulty, locale }, ctx) {
       const d = this.difficulty[difficulty];
       const rng = ctx.rng;
       // in a maker the teacher may swap a row's picture (lib/slot.js — the random stream and the catalogue page are untouched)
@@ -110,7 +112,7 @@ function makePictureEquationType(cfg) {
           const left = rng.int(1, d.maxTotal - 1);
           const n = rng.int(left + 1, d.maxTotal);
           const k = n - left;
-          stage = crossoutGroup(theme, noun, n, k, rng) + OP('') +
+          stage = crossoutGroup(theme, noun, n, k, rng, { crossInk: crossInkFor(theme, locale) }) + OP('') +
             `<span style="display:inline-flex;align-items:center;gap:8px;flex:0 0 auto">` +
             NUM(n) + OP('−') + NUM(k) + OP('=') + answerBox({ w: 64, h: 56, answer: n - k }) + `</span>`;
           truth.push({ n, k, ans: n - k });
@@ -173,4 +175,4 @@ function makePictureEquationType(cfg) {
   };
 }
 
-module.exports = { makePictureEquationType, group, crossoutGroup };   // group + crossoutGroup: reused by addsub-more.js (2026-11-01)
+module.exports = { makePictureEquationType, group, crossoutGroup, crossInkFor };   // group + crossoutGroup: reused by addsub-more.js (2026-11-01)

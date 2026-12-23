@@ -1,0 +1,4614 @@
+{
+ "$comment": "Norwegian theme year of the barnehage (3 to 5 years): 38 themes of one week, from August to June. A point names its exact pages (`pages`) or a type and its copies (`copies`: [copy, age]); `lines` are the goals of the Rammeplan for barnehagen the activity works on. Read by scripts/units/year/place-ready-no-themes-p.js.",
+ "units": [
+  {
+   "id": "nop-velkommen",
+   "slug": "velkommen-i-barnehagen-tilvenning",
+   "title": "Velkommen i barnehagen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Velkommen i barnehagen: tema for tilvenning, 3–5 år",
+   "metaDescription": "{L} aktiviteter for de første ukene i barnehagen: hilse på hverandre, finne sin egen plass, telle hvem som er her, og bli kjent ute og inne.",
+   "weeks": 1,
+   "why": "Tilvenningen kommer først. Ingen skal kunne noe på forhånd, og de voksne er viktigere enn arkene.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-velkommen",
+     "title": "På lekeplassen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-palekeplassen",
+      "smaboker-k631-palekeplassen"
+     ],
+     "titles": {
+      "smaboker-k629-palekeplassen": "Liten bok: På lekeplassen",
+      "smaboker-k631-palekeplassen": "Les og snakk: På lekeplassen"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.3.5.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "tema-velkommen",
+     "title": "Hei! Hva heter du?",
+     "types": [
+      "K-922"
+     ],
+     "pages": [
+      "alt-om-meg-lett-k922-7"
+     ],
+     "lines": [
+      "RP.9.1.2",
+      "RP.3.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-velkommen",
+     "title": "Hvor mange er vi i dag?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.1.2.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "tema-velkommen",
+     "title": "Plassen min og bildet mitt",
+     "types": [
+      "K-149"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.7.1",
+      "RP.9.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-velkommen",
+     "title": "Veien til huska",
+     "types": [
+      "K-406"
+     ],
+     "pages": [
+      "labyrintoppgaver-lett-k406-4"
+     ],
+     "titles": {
+      "labyrintoppgaver-lett-k406-4": "Min første labyrint: veien til huska"
+     },
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-meg",
+   "slug": "dette-er-jeg-i-barnehagen",
+   "title": "Dette er jeg",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "metaTitle": "Dette er jeg: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om meg selv for barn i barnehagen: navnet mitt, hvor gammel jeg er, hva jeg liker, ansiktet i speilet og en bursdag i leken.",
+   "weeks": 1,
+   "why": "Når barna er trygge på stedet, kommer turen til hvert barn: navn, alder og det de er glade i.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-meg",
+     "title": "Boka om meg",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-bokaommeg",
+      "smaboker-k631-bokaommeg"
+     ],
+     "titles": {
+      "smaboker-k629-bokaommeg": "Liten bok: Boka om meg",
+      "smaboker-k631-bokaommeg": "Les og snakk: Boka om meg"
+     },
+     "lines": [
+      "RP.9.1.1",
+      "RP.9.2.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "tema-meg",
+     "title": "Navnet mitt: klapp og prikk",
+     "types": [
+      "K-736"
+     ],
+     "pages": [
+      "alt-om-meg-lett-k736-7"
+     ],
+     "lines": [
+      "RP.9.1.7",
+      "RP.9.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-meg",
+     "title": "Så gammel er jeg: tell og hopp",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.2.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:all-about-me-personal",
+     "id": "tema-meg",
+     "title": "Dette liker jeg",
+     "types": [
+      "K-323"
+     ],
+     "pages": [
+      "alt-om-meg-k323-2"
+     ],
+     "lines": [
+      "RP.1.1.1",
+      "RP.9.6.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "tema-meg",
+     "title": "Ansiktet mitt i speilet",
+     "types": [
+      "K-344"
+     ],
+     "pages": [
+      "alt-om-meg-lett-k344"
+     ],
+     "lines": [
+      "RP.9.2.5",
+      "RP.9.2.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-meg",
+     "title": "Bursdagskaka og ballongene",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k425-3"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k425-3": "Tegn over og fargelegg: bursdagskaka"
+     },
+     "lines": [
+      "RP.9.3.2",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-venner",
+   "slug": "venner-og-folelser-i-barnehagen",
+   "title": "Venner og følelser",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Venner og følelser i barnehagen: tema, 3–5 år",
+   "metaDescription": "{L} aktiviteter om vennskap og følelser i barnehagen: spørre om noen vil leke, finne ord som varmer, lære bort en lek og se hvordan andre har det.",
+   "weeks": 1,
+   "why": "Nå finnes de første vennskapene og de første kranglene om spannet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-venner",
+     "title": "Vi flytter",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-viflytter",
+      "smaboker-k631-viflytter"
+     ],
+     "titles": {
+      "smaboker-k629-viflytter": "Liten bok: Vi flytter",
+      "smaboker-k631-viflytter": "Les og snakk: Vi flytter"
+     },
+     "lines": [
+      "RP.3.5.1",
+      "RP.9.1.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:words-affect-others",
+     "id": "tema-venner",
+     "title": "Ord som varmer",
+     "types": [
+      "K-081"
+     ],
+     "pages": [
+      "folelsene-mine-lett-k081-7"
+     ],
+     "lines": [
+      "RP.1.1.2",
+      "RP.9.6.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "tema-venner",
+     "title": "Hva er borte?",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.7",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "tema-venner",
+     "title": "Glad, sint, redd eller lei seg",
+     "types": [
+      "K-331"
+     ],
+     "pages": [
+      "folelsene-mine-lett-k331-7"
+     ],
+     "lines": [
+      "RP.1.6.1",
+      "RP.9.2.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-venner",
+     "title": "Vi lærer bort en lek",
+     "types": [
+      "K-086"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k086-7"
+     ],
+     "lines": [
+      "RP.9.1.2",
+      "RP.9.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-baer",
+   "slug": "baer-epler-og-hostbord-i-barnehagen",
+   "title": "Bær, epler og høstbord",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Bær, epler og høstbord i barnehagen: høsttema, 3–5 år",
+   "metaDescription": "{L} høstaktiviteter for barnehagen: smake på frukt og bær, telle det som ligger på høstbordet, koke eplemos og tegne et stort eple og et lite.",
+   "weeks": 1,
+   "why": "I september er epler og bær modne, og alt kan kjennes på, telles og smakes.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-baer",
+     "title": "Rødt, gult og blått",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-rodtgultogblatt",
+      "smaboker-k631-rodtgultogblatt"
+     ],
+     "titles": {
+      "smaboker-k629-rodtgultogblatt": "Liten bok: Rødt, gult og blått",
+      "smaboker-k631-rodtgultogblatt": "Les og snakk: Rødt, gult og blått"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-baer",
+     "title": "Smak på frukten, si ordet",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildekort-lett-frukter-k324-50"
+     ],
+     "titles": {
+      "bildekort-lett-frukter-k324-50": "Bildekort med ord: frukt"
+     },
+     "lines": [
+      "RP.9.2.9",
+      "RP.9.1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "tema-baer",
+     "title": "Høstbordet vårt",
+     "types": [
+      "K-984"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-baer",
+     "title": "Vi koker eplemos",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.2.7",
+      "RP.1.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-baer",
+     "title": "Et stort eple og et lite",
+     "types": [
+      "K-432"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k432-3"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k432-3": "Stor, mellomstor og liten: epler"
+     },
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-brann",
+   "slug": "brannvern-i-barnehagen",
+   "title": "Brannvern",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Brannvernuka i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter til brannvernuka i barnehagen: høre om alarmen, vite hvem som kan hjelpe, finne møteplassen og leke brannstasjon uten skremsler.",
+   "weeks": 1,
+   "why": "Barnehager over hele landet er med på Brannvernuka i september.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-brann",
+     "title": "Når alarmen uler",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-alarmenuler",
+      "smaboker-k631-alarmenuler"
+     ],
+     "titles": {
+      "smaboker-k629-alarmenuler": "Liten bok: Når alarmen uler",
+      "smaboker-k631-alarmenuler": "Les og snakk: Når alarmen uler"
+     },
+     "lines": [
+      "RP.9.7.9",
+      "RP.1.6.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "tema-brann",
+     "title": "Hvem kan hjelpe meg?",
+     "types": [
+      "K-932"
+     ],
+     "pages": [
+      "matching-lett-k932-7"
+     ],
+     "lines": [
+      "RP.3.1.1",
+      "RP.9.1.8"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:place-words",
+     "id": "tema-brann",
+     "title": "Foran, bak og ved siden av",
+     "types": [
+      "K-199"
+     ],
+     "pages": [
+      "plassering-ord-lett-k199-8"
+     ],
+     "lines": [
+      "RP.9.5.2",
+      "RP.9.5.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "tema-brann",
+     "title": "Hva har brannfolkene med seg?",
+     "types": [
+      "K-994"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.7.9",
+      "RP.9.4.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-brann",
+     "title": "Ut og bort til møteplassen: hinderløype",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.2.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-brann",
+     "title": "Bort til brannbilen",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintoppgaver-lett-k405-8"
+     ],
+     "titles": {
+      "labyrintoppgaver-lett-k405-8": "Labyrint: bort til brannbilen"
+     },
+     "lines": [
+      "RP.9.5.5",
+      "RP.9.5.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-host",
+   "slug": "host-i-skogen-i-barnehagen",
+   "title": "Høst i skogen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "metaTitle": "Høst i skogen: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} høstaktiviteter for tur og barnehage: samle blader og kongler, legge mønster, gå på naturbingo og vise soppen til en voksen.",
+   "weeks": 1,
+   "why": "Bladene skifter farge, og skogen er full av ting å samle på.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-host",
+     "title": "Høstblader",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-hostblader",
+      "smaboker-k631-hostblader"
+     ],
+     "titles": {
+      "smaboker-k629-hostblader": "Liten bok: Høstblader",
+      "smaboker-k631-hostblader": "Les og snakk: Høstblader"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-host",
+     "title": "Kongle, blad, kongle, blad",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "tema-host",
+     "title": "Sopp: se, og vis en voksen",
+     "types": [
+      "K-145"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.1",
+      "RP.9.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "tema-host",
+     "title": "Skogsbingo",
+     "types": [
+      "K-998"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.1",
+      "RP.9.4.2",
+      "RP.1.5.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-host",
+     "title": "Bladet daler ned",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k423-2"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k423-2": "Tegn over: høstbladene"
+     },
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-skogsdyr",
+   "slug": "dyrene-i-skogen-i-barnehagen",
+   "title": "Dyrene i skogen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Dyrene i skogen: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om dyrene i skogen: løse gåter, kjenne igjen skygger, smyge som reven og finne ut hvem som sover om vinteren.",
+   "weeks": 1,
+   "why": "I oktober samler dyrene mat og finner et sted å være før vinteren kommer.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-skogsdyr",
+     "title": "Hvem sover om vinteren?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-hvemsoveromvinteren",
+      "smaboker-k631-hvemsoveromvinteren"
+     ],
+     "titles": {
+      "smaboker-k629-hvemsoveromvinteren": "Liten bok: Hvem sover om vinteren?",
+      "smaboker-k631-hvemsoveromvinteren": "Les og snakk: Hvem sover om vinteren?"
+     },
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-skogsdyr",
+     "title": "Gåter: Hvem er jeg?",
+     "types": [
+      "K-928"
+     ],
+     "pages": [
+      "gjett-ordet-lett-k928-8"
+     ],
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.1.10"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "tema-skogsdyr",
+     "title": "Hvem eier skyggen?",
+     "types": [
+      "K-057"
+     ],
+     "pages": [
+      "finn-par-lett-dyr-k057-3"
+     ],
+     "lines": [
+      "RP.9.5.6",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-skogsdyr",
+     "title": "Reir, hi og maurtue",
+     "types": [
+      "K-383"
+     ],
+     "pages": [
+      "dyrenes-leveomrader-k383"
+     ],
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.4.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-skogsdyr",
+     "title": "Smyge som reven, hoppe som frosken",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synonymer-lett-k935-7"
+     ],
+     "lines": [
+      "RP.9.2.1",
+      "RP.9.2.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-skogsdyr",
+     "title": "Ekornet leter etter kongla",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintoppgaver-lett-k405-4"
+     ],
+     "titles": {
+      "labyrintoppgaver-lett-k405-4": "Labyrint: ekornet og kongla"
+     },
+     "lines": [
+      "RP.9.5.5",
+      "RP.9.4.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-regn",
+   "slug": "regn-og-vind-i-barnehagen",
+   "title": "Regn og vind",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Regn og vind i barnehagen: tema om vær, 3–5 år",
+   "metaDescription": "{L} aktiviteter om været for barnehagen: hoppe i sølepytter, lage lyden av en storm, samle regnvann og finne ut hvordan været er i dag.",
+   "weeks": 1,
+   "why": "Oktober gir både regn, vind og sølepytter, og alle har støvler på knaggen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-regn",
+     "title": "Det regner!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-detregner",
+      "smaboker-k631-detregner"
+     ],
+     "titles": {
+      "smaboker-k629-detregner": "Liten bok: Det regner",
+      "smaboker-k631-detregner": "Les og snakk: Det regner"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.4.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:sound-story",
+     "id": "tema-regn",
+     "title": "Vi lager lyden av en storm",
+     "types": [
+      "K-084"
+     ],
+     "pages": [
+      "sansene-vare-lett-k084-7"
+     ],
+     "lines": [
+      "RP.9.3.4",
+      "RP.9.1.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-regn",
+     "title": "Hvor er det plass til mest regnvann?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "tema-regn",
+     "title": "Hvordan er været i dag?",
+     "types": [
+      "K-356"
+     ],
+     "pages": [
+      "vaersymboler-lett-k356-2"
+     ],
+     "lines": [
+      "RP.9.4.3",
+      "RP.9.4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-regn",
+     "title": "Med støvler i sølepytten",
+     "types": [
+      "K-418"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k418-5"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k418-5": "Tegn over: regn og sølepytter"
+     },
+     "lines": [
+      "RP.9.2.1",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-sprak",
+   "slug": "mange-sprak-i-barnehagen",
+   "title": "Mange språk, én barnehage",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Mange språk i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter om språk og feiringer i barnehagen: hilse og telle på mange språk, høre om id, smake på mat og lære en lek av hverandre.",
+   "weeks": 1,
+   "why": "FN-dagen er 24. oktober, og i gruppa finnes det flere språk enn vi tror.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-sprak",
+     "title": "Id hos Fatima",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-idhosfatima",
+      "smaboker-k631-idhosfatima"
+     ],
+     "titles": {
+      "smaboker-k629-idhosfatima": "Liten bok: Id hos Fatima",
+      "smaboker-k631-idhosfatima": "Les og snakk: Id hos Fatima"
+     },
+     "lines": [
+      "RP.9.6.6",
+      "RP.9.6.1",
+      "RP.9.6.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "tema-sprak",
+     "title": "Én ting, mange språk",
+     "types": [
+      "K-906"
+     ],
+     "pages": [
+      "bildekort-lett-k906-7"
+     ],
+     "lines": [
+      "RP.9.1.9",
+      "RP.9.3.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ways-of-speaking",
+     "id": "tema-sprak",
+     "title": "Hei på mange måter",
+     "types": [
+      "K-856"
+     ],
+     "pages": [
+      "sortere-i-grupper-lett-k856-7"
+     ],
+     "lines": [
+      "RP.9.7.7",
+      "RP.9.1.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-sprak",
+     "title": "Vi teller på mange språk",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       8,
+       "3 år"
+      ],
+      [
+       3,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.6.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "tema-sprak",
+     "title": "Mat fra mange kjøkken",
+     "types": [
+      "K-202"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k202-2"
+     ],
+     "lines": [
+      "RP.1.3.1",
+      "RP.9.2.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-sprak",
+     "title": "En lek hjemmefra",
+     "types": [
+      "K-086"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k086-8"
+     ],
+     "lines": [
+      "RP.9.7.5",
+      "RP.9.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-bord",
+   "slug": "fra-jord-til-bord-i-barnehagen",
+   "title": "Fra jord til bord",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Fra jord til bord i barnehagen: tema om mat, 3–5 år",
+   "metaDescription": "{L} aktiviteter om maten vi spiser: potetene i jorda, grønnsaker i en pose, suppe på gryta, hva som veier mest, og skrellet som blir til jord.",
+   "weeks": 1,
+   "why": "Grønnsakene er høstet, og en dag med varm suppe smaker best når det er kaldt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-bord",
+     "title": "En potet blir til ti",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-enpotetblirtilti",
+      "smaboker-k631-enpotetblirtilti"
+     ],
+     "titles": {
+      "smaboker-k629-enpotetblirtilti": "Liten bok: En potet blir til ti",
+      "smaboker-k631-enpotetblirtilti": "Les og snakk: En potet blir til ti"
+     },
+     "lines": [
+      "RP.9.2.7",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-bord",
+     "title": "Kjenn etter i posen: grønnsaker",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildekort-lett-gronnsaker-k324-89"
+     ],
+     "titles": {
+      "bildekort-lett-gronnsaker-k324-89": "Bildekort med ord: grønnsaker"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.2.9"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "tema-bord",
+     "title": "Hva veier mest?",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "maling-lett-frukter-k038"
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "tema-bord",
+     "title": "Hvor blir det av skrellet?",
+     "types": [
+      "K-151"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.3",
+      "RP.9.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-bord",
+     "title": "Vi koker grønnsakssuppe",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.6.2",
+      "RP.9.2.9"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-bord",
+     "title": "I kjøkkenhagen",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k425-11"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k425-11": "Tegn over og fargelegg: i kjøkkenhagen"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-eventyr",
+   "slug": "eventyr-i-barnehagen",
+   "title": "Det var en gang",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Eventyr i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter med eventyr for barnehagen: høre om bukkene Bruse, spille med dukker, trille som pannekaka og bygge ei bru over elva.",
+   "weeks": 1,
+   "why": "Høstmørket er på vei, og det er god tid til å fortelle.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-eventyr",
+     "title": "De tre bukkene Bruse",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-detrebukkenebruse",
+      "smaboker-k631-detrebukkenebruse"
+     ],
+     "titles": {
+      "smaboker-k629-detrebukkenebruse": "Liten bok: De tre bukkene Bruse",
+      "smaboker-k631-detrebukkenebruse": "Les og snakk: De tre bukkene Bruse"
+     },
+     "lines": [
+      "RP.9.1.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "tema-eventyr",
+     "title": "Vi spiller eventyret med dukker",
+     "types": [
+      "K-944"
+     ],
+     "pages": [
+      "matching-lett-k944-7"
+     ],
+     "lines": [
+      "RP.9.3.4",
+      "RP.9.1.11"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "tema-eventyr",
+     "title": "Pannekaka triller av sted",
+     "types": [
+      "K-941"
+     ],
+     "pages": [
+      "bildeserier-lett-k941-7"
+     ],
+     "lines": [
+      "RP.9.1.5",
+      "RP.9.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:story-sequencing",
+     "id": "tema-eventyr",
+     "title": "Den minste, den mellomste og den største",
+     "types": [
+      "K-743"
+     ],
+     "pages": [
+      "bildeserier-lett-k743-7"
+     ],
+     "lines": [
+      "RP.9.5.2",
+      "RP.9.5.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:build-like-the-picture",
+     "id": "tema-eventyr",
+     "title": "Vi bygger bru over elva",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.6",
+      "RP.9.5.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-eventyr",
+     "title": "Trippe, trampe og snike",
+     "types": [
+      "K-935"
+     ],
+     "pages": [
+      "synonymer-lett-k935-8"
+     ],
+     "lines": [
+      "RP.9.3.2",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-morke",
+   "slug": "lys-i-morket-i-barnehagen",
+   "title": "Lys i mørket",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Lys i mørket: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om lys og mørke for barnehagen: se refleksen skinne, legge mønster med lykter, snakke om dag og natt og fly som ugla.",
+   "weeks": 1,
+   "why": "I november er det mørkt når vi kommer, og da må vi synes.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-morke",
+     "title": "Ser du meg nå?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-serdumegna",
+      "smaboker-k631-serdumegna"
+     ],
+     "titles": {
+      "smaboker-k629-serdumegna": "Liten bok: Ser du meg nå?",
+      "smaboker-k631-serdumegna": "Les og snakk: Ser du meg nå?"
+     },
+     "lines": [
+      "RP.9.7.3",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "tema-morke",
+     "title": "Ei rekke med lykter",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "tema-morke",
+     "title": "Refleksen skinner når lyset treffer den",
+     "types": [
+      "K-997"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.7.3",
+      "RP.1.5.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "tema-morke",
+     "title": "Dag og natt",
+     "types": [
+      "K-208"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k208-2"
+     ],
+     "lines": [
+      "RP.9.4.3",
+      "RP.9.4.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:keep-a-conversation-going",
+     "id": "tema-morke",
+     "title": "Hvor er mørket når det er lyst?",
+     "types": [
+      "K-929"
+     ],
+     "pages": [
+      "sporreord-lett-k929-7"
+     ],
+     "lines": [
+      "RP.9.6.2",
+      "RP.9.6.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-morke",
+     "title": "Fly som ugla, tusle som pinnsvinet",
+     "types": [
+      "K-420"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k420-11"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k420-11": "Tegn over: dyrene om natta"
+     },
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-hjemme",
+   "slug": "hjemme-hos-oss-i-barnehagen",
+   "title": "Hjemme hos oss",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Hjemme hos oss: tema om familie i barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om familie og hverdag for barnehagen: gamle ting på loftet, mange slags familier, morgen og kveld, og et dukkehus å leke i.",
+   "weeks": 1,
+   "why": "Dagene er korte, og leken flytter inn i dukkekroken.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-hjemme",
+     "title": "På loftet",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-paloftet",
+      "smaboker-k631-paloftet"
+     ],
+     "titles": {
+      "smaboker-k629-paloftet": "Liten bok: På loftet",
+      "smaboker-k631-paloftet": "Les og snakk: På loftet"
+     },
+     "lines": [
+      "RP.9.7.4",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "tema-hjemme",
+     "title": "Fem fingre, fem spørsmål",
+     "types": [
+      "K-737"
+     ],
+     "pages": [
+      "bildeserier-lett-k737-7"
+     ],
+     "lines": [
+      "RP.9.1.1",
+      "RP.3.6.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "tema-hjemme",
+     "title": "Hvem bor hjemme hos meg?",
+     "types": [
+      "K-343"
+     ],
+     "pages": [
+      "alt-om-meg-k343"
+     ],
+     "lines": [
+      "RP.9.7.5",
+      "RP.9.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "tema-hjemme",
+     "title": "Morgen og kveld",
+     "types": [
+      "K-380"
+     ],
+     "pages": [
+      "hygiene-og-gode-vaner-lett-k380-5"
+     ],
+     "lines": [
+      "RP.9.2.2",
+      "RP.9.7.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "tema-hjemme",
+     "title": "Alle har en kropp, ingen er like",
+     "types": [
+      "K-363"
+     ],
+     "pages": [
+      "kroppen-var-k363"
+     ],
+     "lines": [
+      "RP.9.6.5",
+      "RP.9.4.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-hjemme",
+     "title": "Dukkehuset",
+     "types": [
+      "K-428"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k428-3"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k428-3": "Stiplede linjer: dukkehuset"
+     },
+     "lines": [
+      "RP.9.3.1",
+      "RP.9.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-rett",
+   "slug": "barn-har-rettigheter-i-barnehagen",
+   "title": "Barn har rettigheter",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Barnekonvensjonen i barnehagen: tema om barns rettigheter",
+   "metaDescription": "{L} aktiviteter om barns rettigheter for barn fra 3 til 5 år: bli hørt, spørre før vi tar bilde, stemme over en lek og bestemme over egen kropp.",
+   "weeks": 1,
+   "why": "Barnekonvensjonen har bursdag 20. november.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "tema-rett",
+     "title": "Én snakker, alle lytter",
+     "types": [
+      "K-735"
+     ],
+     "pages": [
+      "folelsene-mine-lett-k735-7"
+     ],
+     "lines": [
+      "RP.3.6.1",
+      "RP.9.7.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:what-to-share-online",
+     "id": "tema-rett",
+     "title": "Spør først, så bilde",
+     "types": [
+      "K-740"
+     ],
+     "pages": [
+      "folelsene-mine-lett-k740-7"
+     ],
+     "lines": [
+      "RP.8.2.1",
+      "RP.9.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-rett",
+     "title": "Vi stemmer: Hva skal vi leke?",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "sammenligne-mengder-lett-kjokkenredskaper-k641-3"
+     ],
+     "lines": [
+      "RP.1.2.2",
+      "RP.9.7.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "tema-rett",
+     "title": "Alle barn har rett til det",
+     "types": [
+      "K-142"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.7.10",
+      "RP.9.7.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "tema-rett",
+     "title": "Kroppen min bestemmer jeg over",
+     "types": [
+      "K-361"
+     ],
+     "pages": [
+      "kroppen-var-k361"
+     ],
+     "lines": [
+      "RP.9.2.6",
+      "RP.9.2.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-rett",
+     "title": "En lek alle kan være med på",
+     "types": [
+      "K-086"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k086-9"
+     ],
+     "lines": [
+      "RP.1.4.1",
+      "RP.9.7.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-bygge",
+   "slug": "vi-bygger-i-barnehagen",
+   "title": "Vi bygger",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Vi bygger: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om bygging for barnehagen: bygge som på bildet, finne ut hva som ruller, bli kjent med verktøy og lage et hus av former.",
+   "weeks": 1,
+   "why": "Når det er kaldt og mørkt ute, trenger byggeprosjekter flere dager på gulvet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-bygge",
+     "title": "Et hus blir til",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-ethusblirtil",
+      "smaboker-k631-ethusblirtil"
+     ],
+     "titles": {
+      "smaboker-k629-ethusblirtil": "Liten bok: Et hus blir til",
+      "smaboker-k631-ethusblirtil": "Les og snakk: Et hus blir til"
+     },
+     "lines": [
+      "RP.9.7.9",
+      "RP.9.4.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-bygge",
+     "title": "I verktøykassa",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildekort-lett-verktoy-k324-81"
+     ],
+     "titles": {
+      "bildekort-lett-verktoy-k324-81": "Bildekort med ord: verktøy"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.4.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "tema-bygge",
+     "title": "Bygg som på bildet",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.6",
+      "RP.9.5.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:name-solid-shapes",
+     "id": "tema-bygge",
+     "title": "Hva ruller, og hva står?",
+     "types": [
+      "K-644"
+     ],
+     "pages": [
+      "geometri-lett-k644-7"
+     ],
+     "lines": [
+      "RP.9.5.6",
+      "RP.9.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-bygge",
+     "title": "Tre, stein og plast",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k214-2"
+     ],
+     "lines": [
+      "RP.9.4.6",
+      "RP.9.4.9"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-bygge",
+     "title": "Et hus av former",
+     "types": [
+      "K-430"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k430-3"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k430-3": "Tegn over: et hus av former"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.5.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-advent",
+   "slug": "advent-og-pepperkaker-i-barnehagen",
+   "title": "Advent og pepperkaker",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Advent og pepperkaker i barnehagen: tema, 3–5 år",
+   "metaDescription": "{L} aktiviteter til adventstida i barnehagen: telle ett lys til hver søndag, bake pepperkaker, si takk til noen og høre om pepperkakemannen.",
+   "weeks": 1,
+   "why": "Advent begynner fire søndager før jul, og tida fram til jul kan telles.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-advent",
+     "title": "Pepperkakemannen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-pepperkakemannen",
+      "smaboker-k631-pepperkakemannen"
+     ],
+     "titles": {
+      "smaboker-k629-pepperkakemannen": "Liten bok: Pepperkakemannen",
+      "smaboker-k631-pepperkakemannen": "Les og snakk: Pepperkakemannen"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.1.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "tema-advent",
+     "title": "Takk skal du ha!",
+     "types": [
+      "K-880"
+     ],
+     "pages": [
+      "skriv-til-bildet-lett-k880-7"
+     ],
+     "lines": [
+      "RP.1.1.2",
+      "RP.9.7.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:advent-wreath-count",
+     "id": "tema-advent",
+     "title": "Ett lys til hver søndag",
+     "types": [
+      "K-988"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.6.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "tema-advent",
+     "title": "Pepperkaker: først, så og til slutt",
+     "types": [
+      "K-987"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.2.7",
+      "RP.1.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-advent",
+     "title": "Juletreet og koppen med kakao",
+     "types": [
+      "K-429"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k429-2"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k429-2": "Tegn over: juletreet og kakaoen"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-lucia",
+   "slug": "lucia-i-barnehagen",
+   "title": "Lucia",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Lucia i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter til lucia i barnehagen: synge, telle lysene i toget, bruke alle sansene og tegne rundt og rundt. Ingen må gå i toget.",
+   "weeks": 1,
+   "why": "Luciadagen er 13. desember.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-lucia",
+     "title": "Lucia",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-lucia",
+      "smaboker-k631-lucia"
+     ],
+     "titles": {
+      "smaboker-k629-lucia": "Liten bok: Lucia",
+      "smaboker-k631-lucia": "Les og snakk: Lucia"
+     },
+     "lines": [
+      "RP.9.6.6",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "tema-lucia",
+     "title": "En sang i bilder: Ro, ro til fiskeskjær",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.1.9",
+      "RP.9.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lucia-procession-count",
+     "id": "tema-lucia",
+     "title": "Hvor mange lys er det i toget?",
+     "types": [
+      "K-143"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.3.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "tema-lucia",
+     "title": "Luciamorgen med alle sansene",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "sansene-vare-lett-k355-7"
+     ],
+     "lines": [
+      "RP.9.2.2",
+      "RP.9.4.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-lucia",
+     "title": "Rundt og rundt: julekuler og krans",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k421-11"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k421-11": "Rundt og rundt: julekulene"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-jul",
+   "slug": "jul-i-barnehagen",
+   "title": "Jul",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "metaTitle": "Jul i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter til jul i barnehagen: høre om grøten til nissen, gå rundt juletreet, dele likt og sende en hilsen til noen vi er glade i.",
+   "weeks": 1,
+   "why": "Dette er den siste uka før ferien, og den bør være rolig.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-jul",
+     "title": "Grøten til nissen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-grotentilnissen",
+      "smaboker-k631-grotentilnissen"
+     ],
+     "titles": {
+      "smaboker-k629-grotentilnissen": "Liten bok: Grøten til nissen",
+      "smaboker-k631-grotentilnissen": "Les og snakk: Grøten til nissen"
+     },
+     "lines": [
+      "RP.9.1.5",
+      "RP.9.6.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "tema-jul",
+     "title": "Vi går rundt juletreet",
+     "types": [
+      "K-155"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.1.9",
+      "RP.9.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "2:share-and-group",
+     "id": "tema-jul",
+     "title": "Én til deg og én til meg",
+     "types": [
+      "K-639"
+     ],
+     "pages": [
+      "ganging-med-rader-lett-dyrehagedyr-k639-3"
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.6.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:ways-to-send-a-message",
+     "id": "tema-jul",
+     "title": "En hilsen på vei",
+     "types": [
+      "K-739"
+     ],
+     "pages": [
+      "sortere-i-grupper-lett-k739-7"
+     ],
+     "lines": [
+      "RP.9.7.8",
+      "RP.9.1.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-jul",
+     "title": "Gjør reinsdyret ferdig",
+     "types": [
+      "K-403"
+     ],
+     "pages": [
+      "tegn-steg-for-steg-k403-12"
+     ],
+     "titles": {
+      "tegn-steg-for-steg-k403-12": "Tegn reinsdyret ferdig"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-sno",
+   "slug": "sno-og-is-i-barnehagen",
+   "title": "Snø og is",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Snø og is i barnehagen: vintertema, 3–5 år",
+   "metaDescription": "{L} aktiviteter om snø og is for barnehagen: bygge en snømann, se is smelte, ta pynten av juletreet, skli og ake og besøke treet vårt om vinteren.",
+   "weeks": 1,
+   "why": "Jula er over, og mange steder ligger snøen utenfor døra.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-sno",
+     "title": "Vi lager snømann",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-vilagersnomann",
+      "smaboker-k631-vilagersnomann"
+     ],
+     "titles": {
+      "smaboker-k629-vilagersnomann": "Liten bok: Vi lager snømann",
+      "smaboker-k631-vilagersnomann": "Les og snakk: Vi lager snømann"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.4.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "tema-sno",
+     "title": "Vi tar pynten av juletreet",
+     "types": [
+      "K-144"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "tema-sno",
+     "title": "Varmt og kaldt: Hvor smelter isen først?",
+     "types": [
+      "K-211"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k211-2"
+     ],
+     "lines": [
+      "RP.9.4.3",
+      "RP.3.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "tema-sno",
+     "title": "Treet vårt om vinteren",
+     "types": [
+      "K-341"
+     ],
+     "pages": [
+      "arstider-k341"
+     ],
+     "lines": [
+      "RP.1.5.4",
+      "RP.9.4.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-sno",
+     "title": "Skli, ake og gå på skøyter",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-ovelser-lett-vinter-k236-97"
+     ],
+     "titles": {
+      "skriveforberedende-ovelser-lett-vinter-k236-97": "Blyantløyper: vinter"
+     },
+     "lines": [
+      "RP.9.2.1",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-klaer",
+   "slug": "klaer-i-kulda-i-barnehagen",
+   "title": "Klær i kulda",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Klær i kulda: tema om påkledning i barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om vinterklær for barnehagen: finne votter som er par, prøve hva vi tar på først, lytte til beskjeder og pynte en stor vott.",
+   "weeks": 1,
+   "why": "I januar tar garderoben en stor del av dagen, og der er det mye å lære.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-klaer",
+     "title": "Vinterklær",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-vinterklar",
+      "smaboker-k631-vinterklar"
+     ],
+     "titles": {
+      "smaboker-k629-vinterklar": "Liten bok: Vinterklær",
+      "smaboker-k631-vinterklar": "Les og snakk: Vinterklær"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "tema-klaer",
+     "title": "Hør etter og fargelegg klærne",
+     "types": [
+      "K-933"
+     ],
+     "pages": [
+      "les-og-fargelegg-lett-k933-10"
+     ],
+     "lines": [
+      "RP.9.1.8",
+      "RP.3.6.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "tema-klaer",
+     "title": "To og to: votter og støvler",
+     "types": [
+      "K-989"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.6",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "tema-klaer",
+     "title": "Hva tar du på først?",
+     "types": [
+      "K-991"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.3.5.1",
+      "RP.9.2.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-klaer",
+     "title": "Bort til skjerfet og lua",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-ovelser-lett-klaer-k236-33"
+     ],
+     "titles": {
+      "skriveforberedende-ovelser-lett-klaer-k236-33": "Blyantløyper: klær"
+     },
+     "lines": [
+      "RP.9.3.1",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-fugl",
+   "slug": "fuglene-ved-fuglebrettet-i-barnehagen",
+   "title": "Fuglene ved fuglebrettet",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Fuglene ved fuglebrettet: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om småfuglene om vinteren: mate dem, telle hvem som kommer, høre hvem som synger, og finne ut hvem som kan fly.",
+   "weeks": 1,
+   "why": "Om vinteren kommer fuglene nær, og de er lette å se på bare greiner.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-fugl",
+     "title": "Fuglene får mat",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-fuglenefarmat",
+      "smaboker-k631-fuglenefarmat"
+     ],
+     "titles": {
+      "smaboker-k629-fuglenefarmat": "Liten bok: Fuglene får mat",
+      "smaboker-k631-fuglenefarmat": "Les og snakk: Fuglene får mat"
+     },
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "tema-fugl",
+     "title": "Hvem synger der?",
+     "types": [
+      "K-324"
+     ],
+     "pages": [
+      "bildekort-lett-fugler-2-k324-23"
+     ],
+     "titles": {
+      "bildekort-lett-fugler-2-k324-23": "Bildekort med ord: fugler"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.4.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "tema-fugl",
+     "title": "Hvem kom til fuglebrettet?",
+     "types": [
+      "K-150"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "tema-fugl",
+     "title": "Hvem kan fly?",
+     "types": [
+      "K-206"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k206-2"
+     ],
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-fugl",
+     "title": "Fly, hopp og vipp med halen",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-ovelser-lett-fugler-k236-22"
+     ],
+     "titles": {
+      "skriveforberedende-ovelser-lett-fugler-k236-22": "Blyantløyper: fugler"
+     },
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.3.2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-spor",
+   "slug": "spor-i-snoen-i-barnehagen",
+   "title": "Spor i snøen",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "metaTitle": "Spor i snøen: vintertema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om dyr og spor i snøen: høre om reven som lytter, gjette hvem som har gått her, legge mønster ute og finne veien ned bakken.",
+   "weeks": 1,
+   "why": "Nysnø forteller hvem som har vært her i natt.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-spor",
+     "title": "Reven lytter",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-revenlytter",
+      "smaboker-k631-revenlytter"
+     ],
+     "titles": {
+      "smaboker-k629-revenlytter": "Liten bok: Reven lytter",
+      "smaboker-k631-revenlytter": "Les og snakk: Reven lytter"
+     },
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:fact-text-key-details",
+     "id": "tema-spor",
+     "title": "Hva vet vi om ekornet?",
+     "types": [
+      "K-945"
+     ],
+     "pages": [
+      "faktaark-om-dyr-lett-k945-7"
+     ],
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.1.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-spor",
+     "title": "Mønster i snøen",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "tema-spor",
+     "title": "Hvem har gått her?",
+     "types": [
+      "K-990"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.1",
+      "RP.9.4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-spor",
+     "title": "Med akebrettet bort til hytta",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintoppgaver-lett-k405-6"
+     ],
+     "titles": {
+      "labyrintoppgaver-lett-k405-6": "Labyrint: med akebrett til hytta"
+     },
+     "lines": [
+      "RP.9.2.4",
+      "RP.9.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-ute",
+   "slug": "ute-om-vinteren-i-barnehagen",
+   "title": "Ute om vinteren",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Ute om vinteren: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} vinteraktiviteter for barnehagen: ake og gå på ski, holde værdagbok, bygge hinderløype i snøen og markere samenes nasjonaldag 6. februar.",
+   "weeks": 1,
+   "why": "I februar er det lysere igjen, og 6. februar er samenes nasjonaldag.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-ute",
+     "title": "Vinterferie",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-vinterferie",
+      "smaboker-k631-vinterferie"
+     ],
+     "titles": {
+      "smaboker-k629-vinterferie": "Liten bok: Vinterferie",
+      "smaboker-k631-vinterferie": "Les og snakk: Vinterferie"
+     },
+     "lines": [
+      "RP.9.2.1",
+      "RP.9.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "tema-ute",
+     "title": "Først, så og sist i akebakken",
+     "types": [
+      "K-320"
+     ],
+     "pages": [
+      "ordenstall-lett-vinter-k320-49"
+     ],
+     "lines": [
+      "RP.9.5.2",
+      "RP.9.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "tema-ute",
+     "title": "Uka vår ute",
+     "types": [
+      "K-364"
+     ],
+     "pages": [
+      "vaersymboler-k364"
+     ],
+     "lines": [
+      "RP.9.4.2",
+      "RP.9.4.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "tema-ute",
+     "title": "6. februar: samenes nasjonaldag",
+     "types": [
+      "K-156"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.3.2",
+      "RP.9.7.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-ute",
+     "title": "Hinderløype i snøen",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.2.4",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-karneval",
+   "slug": "karneval-og-fastelavn-i-barnehagen",
+   "title": "Karneval og fastelavn",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Karneval og fastelavn i barnehagen: tema, 3–5 år",
+   "metaDescription": "{L} aktiviteter til karneval i barnehagen: lage masker og hatter, gjette hvem som har kledd seg ut, bake fastelavnsboller og danse.",
+   "weeks": 1,
+   "why": "Fastelavn faller på ulike datoer, oftest i februar.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-karneval",
+     "title": "Fastelavn",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-fastelavn",
+      "smaboker-k631-fastelavn"
+     ],
+     "titles": {
+      "smaboker-k629-fastelavn": "Liten bok: Fastelavn",
+      "smaboker-k631-fastelavn": "Les og snakk: Fastelavn"
+     },
+     "lines": [
+      "RP.9.6.6",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:describe-and-say-more",
+     "id": "tema-karneval",
+     "title": "Hvem har kledd seg ut?",
+     "types": [
+      "K-928"
+     ],
+     "pages": [
+      "gjett-ordet-lett-k928-10"
+     ],
+     "lines": [
+      "RP.9.1.10",
+      "RP.9.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "tema-karneval",
+     "title": "En maske med runde eller firkantede øyne",
+     "types": [
+      "K-368"
+     ],
+     "pages": [
+      "geometriske-figurer-lett-k368-8"
+     ],
+     "lines": [
+      "RP.9.5.6",
+      "RP.9.3.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "tema-karneval",
+     "title": "Vi baker boller",
+     "types": [
+      "K-987"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.2.7",
+      "RP.1.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:carnival-mask-mirror",
+     "id": "tema-karneval",
+     "title": "En maske med to like sider",
+     "types": [
+      "K-992"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-karneval",
+     "title": "Girlandere og hatter",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k423-8"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k423-8": "Tegn over: bursdagshatter"
+     },
+     "lines": [
+      "RP.9.3.2",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-kropp",
+   "slug": "kropp-og-sanser-i-barnehagen",
+   "title": "Kroppen og sansene",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Kroppen og sansene: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om kroppen for barnehagen: se, høre, lukte, smake og kjenne, si stopp, måle seg med en papirstrimmel og leke med beskjeder.",
+   "weeks": 1,
+   "why": "Etter karnevalet er det godt å være seg selv igjen, med hele kroppen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-kropp",
+     "title": "Hos frisøren",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-hosfrisoren",
+      "smaboker-k631-hosfrisoren"
+     ],
+     "titles": {
+      "smaboker-k629-hosfrisoren": "Liten bok: Hos frisøren",
+      "smaboker-k631-hosfrisoren": "Les og snakk: Hos frisøren"
+     },
+     "lines": [
+      "RP.9.2.6",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "tema-kropp",
+     "title": "Ørene åpne!",
+     "types": [
+      "K-903"
+     ],
+     "pages": [
+      "sansene-vare-lett-k903-7"
+     ],
+     "lines": [
+      "RP.9.1.4",
+      "RP.9.2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-kropp",
+     "title": "Min egen strimmel: så lang er jeg",
+     "types": [
+      "K-035"
+     ],
+     "pages": [
+      "sammenligne-storrelser-kjoretoy-k035"
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.4.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "tema-kropp",
+     "title": "Se, høre, lukte, smake og kjenne",
+     "types": [
+      "K-355"
+     ],
+     "pages": [
+      "sansene-vare-lett-k355-8"
+     ],
+     "lines": [
+      "RP.9.2.8",
+      "RP.9.2.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:follow-steps-in-order",
+     "id": "tema-kropp",
+     "title": "Nese, øre, mage: Gjør som jeg sier",
+     "types": [
+      "K-934"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k934-7"
+     ],
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.1.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-frisk",
+   "slug": "frisk-og-sterk-i-barnehagen",
+   "title": "Frisk og sterk",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Frisk og sterk: tema om helse i barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om helse for barnehagen: leke legekontor, vaske hendene, smøre skiva selv, trøste bamsen og øve på noe nytt.",
+   "weeks": 1,
+   "why": "Mange er forkjølet i mars, og da er legekontoret den mest populære leken.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-frisk",
+     "title": "Vondt i øret",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-vondtioret",
+      "smaboker-k631-vondtioret"
+     ],
+     "titles": {
+      "smaboker-k629-vondtioret": "Liten bok: Vondt i øret",
+      "smaboker-k631-vondtioret": "Les og snakk: Vondt i øret"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.1.1.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:numbered-steps-how-to",
+     "id": "tema-frisk",
+     "title": "Skiva mi, steg for steg",
+     "types": [
+      "K-947"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k947-8"
+     ],
+     "lines": [
+      "RP.9.2.7",
+      "RP.9.1.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-frisk",
+     "title": "Hvem er her, og hvem er hjemme i dag?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "tema-frisk",
+     "title": "Vaske hendene, steg for steg",
+     "types": [
+      "K-382"
+     ],
+     "pages": [
+      "hygiene-og-gode-vaner-k382"
+     ],
+     "lines": [
+      "RP.9.2.2",
+      "RP.1.5.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:healthy-food",
+     "id": "tema-frisk",
+     "title": "Mat på matbordet vårt",
+     "types": [
+      "K-203"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k203-2"
+     ],
+     "lines": [
+      "RP.9.2.9",
+      "RP.1.6.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:all-about-me-personal",
+     "id": "tema-frisk",
+     "title": "Dette kan jeg, dette øver jeg på",
+     "types": [
+      "K-345"
+     ],
+     "pages": [
+      "alt-om-meg-k345-2"
+     ],
+     "lines": [
+      "RP.9.2.5",
+      "RP.1.1.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:how-to-draw",
+     "id": "tema-frisk",
+     "title": "Bamsen er syk",
+     "types": [
+      "K-401"
+     ],
+     "pages": [
+      "tegn-steg-for-steg-lett-k401-7"
+     ],
+     "titles": {
+      "tegn-steg-for-steg-lett-k401-7": "Tegn en bamse av enkle former"
+     },
+     "lines": [
+      "RP.9.3.3",
+      "RP.9.3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-vann",
+   "slug": "vann-i-barnehagen",
+   "title": "Vann",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Vann i barnehagen: tema med forsøk og lek, 3–5 år",
+   "metaDescription": "{L} aktiviteter om vann for barnehagen: fylle og helle, prøve hva som flyter, bade dukka og lære regelen om alltid en voksen ved vannet.",
+   "weeks": 1,
+   "why": "Snøen smelter, og Verdens vanndag er 22. mars.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-vann",
+     "title": "I svømmehallen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-isvommehallen",
+      "smaboker-k631-isvommehallen"
+     ],
+     "titles": {
+      "smaboker-k629-isvommehallen": "Liten bok: I svømmehallen",
+      "smaboker-k631-isvommehallen": "Les og snakk: I svømmehallen"
+     },
+     "lines": [
+      "RP.9.2.1",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-vann",
+     "title": "Fullt, tomt og litt til",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "tema-vann",
+     "title": "Flyter det, eller synker det?",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "flyte-eller-synke-forsok-k384"
+     ],
+     "lines": [
+      "RP.9.4.3",
+      "RP.9.4.9",
+      "RP.3.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "tema-vann",
+     "title": "Alltid en voksen ved vannet",
+     "types": [
+      "K-159"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.1",
+      "RP.9.7.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-vann",
+     "title": "Båten finner bamsen",
+     "types": [
+      "K-407"
+     ],
+     "pages": [
+      "labyrintoppgaver-k407"
+     ],
+     "lines": [
+      "RP.9.5.5",
+      "RP.9.5.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-vann",
+     "title": "Badetid for dukka",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k425-2"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k425-2": "Tegn over og fargelegg: badetid"
+     },
+     "lines": [
+      "RP.9.3.1",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-musikk",
+   "slug": "musikk-og-teater-i-barnehagen",
+   "title": "Musikk og teater",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Musikk og teater i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter med musikk og kunst for barnehagen: spille på tromme, klappe regler, danse med bånd, bygge lydting og gå på utstilling.",
+   "weeks": 1,
+   "why": "Inne er det tid til å øve på noe sammen før våren tar over.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-musikk",
+     "title": "Bom, bom!",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-bombom",
+      "smaboker-k631-bombom"
+     ],
+     "titles": {
+      "smaboker-k629-bombom": "Liten bok: Bom, bom",
+      "smaboker-k631-bombom": "Les og snakk: Bom, bom"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-musikk",
+     "title": "Klapp takten i regla",
+     "types": [
+      "K-910"
+     ],
+     "pages": [
+      "rimord-lett-k910-8"
+     ],
+     "lines": [
+      "RP.9.1.4",
+      "RP.9.1.9"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:picture-talk",
+     "id": "tema-musikk",
+     "title": "Vi går på utstilling",
+     "types": [
+      "K-083"
+     ],
+     "pages": [
+      "sporreord-lett-k083-9"
+     ],
+     "lines": [
+      "RP.9.3.7",
+      "RP.9.3.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-musikk",
+     "title": "Klapp, tramp og stopp!",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.2.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:real-life-word-connections",
+     "id": "tema-musikk",
+     "title": "Stille eller høyt?",
+     "types": [
+      "K-936"
+     ],
+     "pages": [
+      "motsetninger-lett-k936-9"
+     ],
+     "lines": [
+      "RP.9.4.3",
+      "RP.9.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-musikk",
+     "title": "Dans med bånd",
+     "types": [
+      "K-424"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k424-5"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k424-5": "Spiraler og løkker: dans med bånd"
+     },
+     "lines": [
+      "RP.9.3.3",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-var",
+   "slug": "vartegn-i-barnehagen",
+   "title": "Vårtegn",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Vårtegn i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} våraktiviteter for barnehagen: lete etter hestehov og knopper, bygge fuglekasse, høre hvem som er kommet tilbake, og hoppe over bekken.",
+   "weeks": 1,
+   "why": "I slutten av mars kommer de første fuglene og blomstene, først i sør.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-var",
+     "title": "Vi bygger fuglekasse",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-vibyggerfuglekasse",
+      "smaboker-k631-vibyggerfuglekasse"
+     ],
+     "titles": {
+      "smaboker-k629-vibyggerfuglekasse": "Liten bok: Vi bygger fuglekasse",
+      "smaboker-k631-vibyggerfuglekasse": "Les og snakk: Vi bygger fuglekasse"
+     },
+     "lines": [
+      "RP.9.4.4",
+      "RP.9.4.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:conservation",
+     "id": "tema-var",
+     "title": "Like mange fugler på greina?",
+     "types": [
+      "K-445"
+     ],
+     "pages": [
+      "telle-bilder-lett-fugler-k445-3"
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "tema-var",
+     "title": "Trekkfuglene kommer tilbake",
+     "types": [
+      "K-158"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "tema-var",
+     "title": "Vårbingo",
+     "types": [
+      "K-998"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.2",
+      "RP.9.4.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-var",
+     "title": "Hopp over bekken, balanser på stokken",
+     "types": [
+      "K-236"
+     ],
+     "pages": [
+      "skriveforberedende-ovelser-lett-var-k236-78"
+     ],
+     "titles": {
+      "skriveforberedende-ovelser-lett-var-k236-78": "Blyantløyper: vår"
+     },
+     "lines": [
+      "RP.9.2.4",
+      "RP.9.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-paske",
+   "slug": "paske-i-barnehagen",
+   "title": "Påske",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Påske i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter til påske i barnehagen: finne egget i snøen, lage mønster på egg, pakke sekken til tur og leke inni og utenfor.",
+   "weeks": 1,
+   "why": "Påsken faller på en ny dato hvert år, i mars eller april: Flytt uka dit den passer.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-paske",
+     "title": "Egget i snøen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-eggetisnoen",
+      "smaboker-k631-eggetisnoen"
+     ],
+     "titles": {
+      "smaboker-k629-eggetisnoen": "Liten bok: Egget i snøen",
+      "smaboker-k631-eggetisnoen": "Les og snakk: Egget i snøen"
+     },
+     "lines": [
+      "RP.9.1.6",
+      "RP.9.7.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "tema-paske",
+     "title": "Egg med striper",
+     "types": [
+      "K-995"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.3.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "tema-paske",
+     "title": "Inni eller utenfor?",
+     "types": [
+      "K-067"
+     ],
+     "pages": [
+      "plassering-ord-leker-k067"
+     ],
+     "lines": [
+      "RP.9.5.2",
+      "RP.9.5.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "tema-paske",
+     "title": "Hva trenger vi på påsketuren?",
+     "types": [
+      "K-207"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k207-2"
+     ],
+     "lines": [
+      "RP.9.4.2",
+      "RP.9.4.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-paske",
+     "title": "Kyllingen og egget",
+     "types": [
+      "K-421"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k421-3"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k421-3": "Rundt og rundt: kyllingen og egget"
+     },
+     "lines": [
+      "RP.9.2.3",
+      "RP.9.1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-gjenbruk",
+   "slug": "vi-tar-vare-pa-tingene-i-barnehagen",
+   "title": "Vi tar vare på tingene våre",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Vi tar vare på tingene: gjenbruk i barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om gjenbruk for barnehagen: sortere avfall, lage plakat, sette skilt på hyllene, rydde ute og gjøre gamle esker til noe nytt.",
+   "weeks": 1,
+   "why": "Når snøen er borte, ligger det mye på bakken som noen har mistet.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-gjenbruk",
+     "title": "Hva blir det til?",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-hvablirdettil",
+      "smaboker-k631-hvablirdettil"
+     ],
+     "titles": {
+      "smaboker-k629-hvablirdettil": "Liten bok: Hva blir det til?",
+      "smaboker-k631-hvablirdettil": "Les og snakk: Hva blir det til?"
+     },
+     "lines": [
+      "RP.1.5.2",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:posters-persuade",
+     "id": "tema-gjenbruk",
+     "title": "Vi lager en plakat",
+     "types": [
+      "K-949"
+     ],
+     "pages": [
+      "matching-lett-k949-7"
+     ],
+     "lines": [
+      "RP.3.3.3",
+      "RP.9.7.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:category-sort",
+     "id": "tema-gjenbruk",
+     "title": "Hva hører sammen?",
+     "types": [
+      "K-240"
+     ],
+     "pages": [
+      "klipp-og-lim-dyr-k240"
+     ],
+     "lines": [
+      "RP.9.5.8",
+      "RP.9.5.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "tema-gjenbruk",
+     "title": "Hvilken dunk?",
+     "types": [
+      "K-357"
+     ],
+     "pages": [
+      "kildesortering-lett-k357-7"
+     ],
+     "lines": [
+      "RP.1.5.2",
+      "RP.9.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:picture-signs-for-order",
+     "id": "tema-gjenbruk",
+     "title": "Alt har sin plass",
+     "types": [
+      "K-782"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.3.3.1",
+      "RP.1.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "tema-gjenbruk",
+     "title": "Hva kan rundingen bli?",
+     "types": [
+      "K-770"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.3.2",
+      "RP.9.3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-sa",
+   "slug": "vi-sar-og-dyrker-i-barnehagen",
+   "title": "Vi sår og dyrker",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Vi sår og dyrker i barnehagen: tema, 3–5 år",
+   "metaDescription": "{L} aktiviteter om å så og dyrke i barnehagen: så solsikker, prøve hva et frø trenger, vanne passe mye og se skrell bli til jord.",
+   "weeks": 1,
+   "why": "I april spirer frøene i vinduskarmen, og de rekker å bli store til sommeren.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-sa",
+     "title": "Vi sår solsikker",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-visarsolsikker",
+      "smaboker-k631-visarsolsikker"
+     ],
+     "titles": {
+      "smaboker-k629-visarsolsikker": "Liten bok: Vi sår solsikker",
+      "smaboker-k631-visarsolsikker": "Les og snakk: Vi sår solsikker"
+     },
+     "lines": [
+      "RP.9.4.4",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-sa",
+     "title": "Hvor mye vann er det i kanna?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       8,
+       "3 år"
+      ],
+      [
+       3,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "tema-sa",
+     "title": "Komposten blir til jord",
+     "types": [
+      "K-151"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.3",
+      "RP.9.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plant-needs",
+     "id": "tema-sa",
+     "title": "Hva trenger frøet?",
+     "types": [
+      "K-376"
+     ],
+     "pages": [
+      "plantens-deler-k376"
+     ],
+     "lines": [
+      "RP.9.4.4",
+      "RP.9.4.9"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-sa",
+     "title": "Blomsten i vinduet",
+     "types": [
+      "K-425"
+     ],
+     "pages": [
+      "tegn-etter-linjene-lett-k425-4"
+     ],
+     "titles": {
+      "tegn-etter-linjene-lett-k425-4": "Tegn over og fargelegg: blomsterpotta"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-gard",
+   "slug": "dyreunger-pa-garden-i-barnehagen",
+   "title": "Dyreunger på gården",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "metaTitle": "Dyreunger på gården: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om gården for barnehagen: finne ungen til hvert dyr, høre lydene i fjøset, huske hvem som er borte, og hjelpe ungene hjem.",
+   "weeks": 1,
+   "why": "Om våren blir det født lam og kalver, og mange gårder tar imot besøk.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-gard",
+     "title": "På gården",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-pagarden",
+      "smaboker-k631-pagarden"
+     ],
+     "titles": {
+      "smaboker-k629-pagarden": "Liten bok: På gården",
+      "smaboker-k631-pagarden": "Les og snakk: På gården"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "tema-gard",
+     "title": "Hvem er borte fra fjøset?",
+     "types": [
+      "K-768"
+     ],
+     "copies": [
+      [
+       7,
+       "3 år"
+      ],
+      [
+       2,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.7",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "tema-gard",
+     "title": "Hvem er ungen til hvem?",
+     "types": [
+      "K-205"
+     ],
+     "pages": [
+      "para-sammen-i-naturfag-lett-k205-2"
+     ],
+     "lines": [
+      "RP.9.4.7",
+      "RP.9.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "tema-gard",
+     "title": "Gårdsdyr eller ville dyr?",
+     "types": [
+      "K-209"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k209-2"
+     ],
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.5.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-gard",
+     "title": "Kyllingen, kalven og lammet finner fram",
+     "types": [
+      "K-408"
+     ],
+     "pages": [
+      "labyrintoppgaver-lett-k408-2"
+     ],
+     "lines": [
+      "RP.9.5.5",
+      "RP.9.5.7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-mai",
+   "slug": "syttende-mai-i-barnehagen",
+   "title": "17. mai",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "17. mai i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter til 17. mai i barnehagen: gå i tog, farge flagget, rope hurra, lage sløyfer og prøve leker fra gamle dager.",
+   "weeks": 1,
+   "why": "Nasjonaldagen er 17. mai, og forberedelsene er halve moroa.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-mai",
+     "title": "Syttende mai",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-syttendemai",
+      "smaboker-k631-syttendemai"
+     ],
+     "titles": {
+      "smaboker-k629-syttendemai": "Liten bok: Syttende mai",
+      "smaboker-k631-syttendemai": "Les og snakk: Syttende mai"
+     },
+     "lines": [
+      "RP.9.7.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:voice-that-fits",
+     "id": "tema-mai",
+     "title": "Rope hurra, hviske hysj",
+     "types": [
+      "K-930"
+     ],
+     "pages": [
+      "motsetninger-lett-k930-7"
+     ],
+     "lines": [
+      "RP.3.3.1",
+      "RP.9.1.10"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-mai",
+     "title": "Ett flagg til hver",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "sammenligne-mengder-lett-sport-sh-k641-2"
+     ],
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.5.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "tema-mai",
+     "title": "Rødt, hvitt og blått",
+     "types": [
+      "K-156"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.3.6",
+      "RP.9.6.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-mai",
+     "title": "Ei sløyfe til festen",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k423-11"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k423-11": "Tegn over: rosetten"
+     },
+     "lines": [
+      "RP.9.3.5",
+      "RP.9.1.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-mai",
+     "title": "Leker fra gamle dager",
+     "types": [
+      "K-086"
+     ],
+     "pages": [
+      "les-og-gjor-lett-k086-10"
+     ],
+     "lines": [
+      "RP.9.7.4",
+      "RP.9.2.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-kryp",
+   "slug": "smakryp-i-barnehagen",
+   "title": "Småkryp",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Småkryp i barnehagen: tema for 3–5 år",
+   "metaDescription": "{L} aktiviteter om småkryp for barnehagen: følge maurstien, være larve og sommerfugl, telle prikker på marihøner og lage et sted for frosken.",
+   "weeks": 1,
+   "why": "Under steinene er det liv igjen, og barna ser det før de voksne.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-kryp",
+     "title": "Larven",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-larven",
+      "smaboker-k631-larven"
+     ],
+     "titles": {
+      "smaboker-k629-larven": "Liten bok: Larven",
+      "smaboker-k631-larven": "Les og snakk: Larven"
+     },
+     "lines": [
+      "RP.9.4.5",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "tema-kryp",
+     "title": "Først i maurstien",
+     "types": [
+      "K-320"
+     ],
+     "pages": [
+      "ordenstall-lett-insekter-og-kryp-k320-28"
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "tema-kryp",
+     "title": "Fra larve til sommerfugl",
+     "types": [
+      "K-996"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.4.7",
+      "RP.9.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-home",
+     "id": "tema-kryp",
+     "title": "Hva trenger frosken?",
+     "types": [
+      "K-692"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.3",
+      "RP.9.4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-kryp",
+     "title": "Marihøner på bladet",
+     "types": [
+      "K-427"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k427-8"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k427-8": "Tegn over og tell: marihønene"
+     },
+     "lines": [
+      "RP.9.5.3",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-trafikk",
+   "slug": "ut-i-naermiljoet-i-barnehagen",
+   "title": "Ut i nærmiljøet",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "Ut i nærmiljøet: tema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om stedet der vi bor: finne skilt, øve på rød og grønn mann, møte folk på jobb, gå med post og se byen ovenfra.",
+   "weeks": 1,
+   "why": "Veiene er tørre, og det er lett å gå langt med små bein.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-trafikk",
+     "title": "Høyt over byen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-hoytoverbyen",
+      "smaboker-k631-hoytoverbyen"
+     ],
+     "titles": {
+      "smaboker-k629-hoytoverbyen": "Liten bok: Høyt over byen",
+      "smaboker-k631-hoytoverbyen": "Les og snakk: Høyt over byen"
+     },
+     "lines": [
+      "RP.9.7.8",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-trafikk",
+     "title": "Skilt vi kjenner igjen",
+     "types": [
+      "K-905"
+     ],
+     "pages": [
+      "bokstavkjennskap-lett-k905-9"
+     ],
+     "lines": [
+      "RP.9.1.7",
+      "RP.9.7.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:birds-eye-view",
+     "id": "tema-trafikk",
+     "title": "Sett fra siden og ovenfra",
+     "types": [
+      "K-377"
+     ],
+     "pages": [
+      "kart-og-himmelretninger-lett-k377-7"
+     ],
+     "lines": [
+      "RP.9.5.5",
+      "RP.9.5.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "tema-trafikk",
+     "title": "Rød mann, grønn mann",
+     "types": [
+      "K-369"
+     ],
+     "pages": [
+      "trafikkskilt-og-trafikkregler-lett-k369-7"
+     ],
+     "lines": [
+      "RP.9.7.3",
+      "RP.1.5.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "tema-trafikk",
+     "title": "Hvem jobber der vi bor?",
+     "types": [
+      "K-213"
+     ],
+     "pages": [
+      "para-sammen-i-naturfag-lett-k213-2"
+     ],
+     "lines": [
+      "RP.9.7.9",
+      "RP.9.7.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "tema-trafikk",
+     "title": "Postbudet finner fram",
+     "types": [
+      "K-405"
+     ],
+     "pages": [
+      "labyrintoppgaver-k405-18"
+     ],
+     "titles": {
+      "labyrintoppgaver-k405-18": "Labyrint: postbudet og postkassa"
+     },
+     "lines": [
+      "RP.9.7.8",
+      "RP.9.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-fjaera",
+   "slug": "i-fjaera-i-barnehagen",
+   "title": "I fjæra",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "I fjæra: sommertema for barnehagen, 3–5 år",
+   "metaDescription": "{L} aktiviteter om fjæra for barnehagen: finne krabber og skjell, kjenne hva som lever, ro i ei gammel regle og tegne i våt sand.",
+   "weeks": 1,
+   "why": "I juni er det fint å vasse i kanten, alltid med en voksen.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-fjaera",
+     "title": "I fjæra",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-ifjaera",
+      "smaboker-k631-ifjaera"
+     ],
+     "titles": {
+      "smaboker-k629-ifjaera": "Liten bok: I fjæra",
+      "smaboker-k631-ifjaera": "Les og snakk: I fjæra"
+     },
+     "lines": [
+      "RP.9.1.3",
+      "RP.9.4.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:one-rhyme-two-ways",
+     "id": "tema-fjaera",
+     "title": "Samme regle på to måter",
+     "types": [
+      "K-855"
+     ],
+     "pages": [
+      "rimord-lett-k855-7"
+     ],
+     "lines": [
+      "RP.9.1.9",
+      "RP.9.1.10"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "tema-fjaera",
+     "title": "Stor, liten og like stor på stranda",
+     "types": [
+      "K-044"
+     ],
+     "pages": [
+      "finn-forskjeller-lett-strand-k044"
+     ],
+     "lines": [
+      "RP.9.5.4",
+      "RP.9.5.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:living-nonliving",
+     "id": "tema-fjaera",
+     "title": "Lever det?",
+     "types": [
+      "K-201"
+     ],
+     "pages": [
+      "sortere-i-naturfag-lett-k201-2"
+     ],
+     "lines": [
+      "RP.9.4.1",
+      "RP.3.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-fjaera",
+     "title": "Pyttene i fjæra",
+     "types": [
+      "K-431"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k431-10"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k431-10": "Tegn over: pyttene i fjæra"
+     },
+     "lines": [
+      "RP.9.3.3",
+      "RP.9.2.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nop-sommer",
+   "slug": "sommer-og-sankthans-i-barnehagen",
+   "title": "Sommer og sankthans",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "metaTitle": "Sommer og sankthans i barnehagen: tema, 3–5 år",
+   "metaDescription": "{L} aktiviteter til siste uka før ferien: lage blomsterkrans, vise fram året vårt, øve på regelen ved bålet og sende et postkort.",
+   "weeks": 1,
+   "why": "Sankthansaften er 23. juni, og barnehageåret går mot slutten.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "tema-sommer",
+     "title": "Sankthans",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "pages": [
+      "smaboker-k629-sankthans",
+      "smaboker-k631-sankthans"
+     ],
+     "titles": {
+      "smaboker-k629-sankthans": "Liten bok: Sankthans",
+      "smaboker-k631-sankthans": "Les og snakk: Sankthans"
+     },
+     "lines": [
+      "RP.9.6.6",
+      "RP.9.1.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:share-and-celebrate",
+     "id": "tema-sommer",
+     "title": "Vi viser fram året vårt",
+     "types": [
+      "K-881"
+     ],
+     "pages": [
+      "skriv-til-bildet-lett-k881-7"
+     ],
+     "lines": [
+      "RP.9.3.4",
+      "RP.9.1.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "tema-sommer",
+     "title": "En krans av blomster",
+     "types": [
+      "K-147"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.9.5.1",
+      "RP.9.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:bonfire-distance",
+     "id": "tema-sommer",
+     "title": "Vi står utenfor tauet",
+     "types": [
+      "K-146"
+     ],
+     "copies": [
+      [
+       6,
+       "3 år"
+      ],
+      [
+       1,
+       "4 år"
+      ]
+     ],
+     "lines": [
+      "RP.1.5.1",
+      "RP.3.3.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:opinion-favorite-why",
+     "id": "tema-sommer",
+     "title": "Jeg synes, du synes",
+     "types": [
+      "K-919"
+     ],
+     "pages": [
+      "skriv-til-bildet-lett-k919-7"
+     ],
+     "lines": [
+      "RP.3.3.2",
+      "RP.9.6.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-sommer",
+     "title": "Et postkort om sommeren",
+     "types": [
+      "K-431"
+     ],
+     "pages": [
+      "tegn-etter-linjene-k431"
+     ],
+     "titles": {
+      "tegn-etter-linjene-k431": "Tegn over: et postkort fra stranda"
+     },
+     "lines": [
+      "RP.9.1.7",
+      "RP.9.3.5"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "P": [
+   "nop-velkommen",
+   "nop-meg",
+   "nop-venner",
+   "nop-baer",
+   "nop-brann",
+   "nop-host",
+   "nop-skogsdyr",
+   "nop-regn",
+   "nop-sprak",
+   "nop-bord",
+   "nop-eventyr",
+   "nop-morke",
+   "nop-hjemme",
+   "nop-rett",
+   "nop-bygge",
+   "nop-advent",
+   "nop-lucia",
+   "nop-jul",
+   "nop-sno",
+   "nop-klaer",
+   "nop-fugl",
+   "nop-spor",
+   "nop-ute",
+   "nop-karneval",
+   "nop-kropp",
+   "nop-frisk",
+   "nop-vann",
+   "nop-musikk",
+   "nop-var",
+   "nop-paske",
+   "nop-gjenbruk",
+   "nop-sa",
+   "nop-gard",
+   "nop-mai",
+   "nop-kryp",
+   "nop-trafikk",
+   "nop-fjaera",
+   "nop-sommer"
+  ]
+ }
+}

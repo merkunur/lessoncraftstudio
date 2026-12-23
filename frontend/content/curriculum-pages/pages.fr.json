@@ -18,9 +18,9 @@
    "grade": "M5",
    "gradeLabel": "grande section",
    "subject": "math",
-   "title": "Attendus de grande section en maths : le programme en vigueur et nos leçons",
-   "metaTitle": "Attendus grande section en maths : programme en vigueur",
-   "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "title": "Attendus de grande section en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus de grande section en maths : programme en vigueur",
+   "metaDescription": "Les attendus de grande section en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 35,
     "taught": 35,
@@ -46,7 +46,7 @@
        "units": [
         {
          "unit": "denombrer-jusqu-a-10-grande-section",
-         "unitTitle": "Dénombrer jusqu’à 10",
+         "unitTitle": "Dénombrer jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -124,7 +124,7 @@
         },
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -204,7 +204,7 @@
           },
           {
            "n": 9,
-           "title": "Au-delà de 10 : points à relier jusqu’à 30"
+           "title": "Au-delà de 10 : points à relier jusqu’à 30"
           },
           {
            "n": 12,
@@ -237,7 +237,7 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
@@ -246,7 +246,7 @@
           },
           {
            "n": 2,
-           "title": "Les nombres jusqu’à 20 sur deux grilles de dix"
+           "title": "Les nombres jusqu’à 20 sur deux grilles de dix"
           },
           {
            "n": 3,
@@ -258,7 +258,7 @@
           },
           {
            "n": 7,
-           "title": "Les nombres manquants jusqu’à 20"
+           "title": "Les nombres manquants jusqu’à 20"
           }
          ]
         }
@@ -303,12 +303,12 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
            "n": 7,
-           "title": "Les nombres manquants jusqu’à 20"
+           "title": "Les nombres manquants jusqu’à 20"
           }
          ]
         }
@@ -331,7 +331,7 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -569,7 +569,7 @@
      ]
     },
     {
-     "title": "Explorer des grandeurs : la longueur, la masse",
+     "title": "Explorer des grandeurs : la longueur, la masse",
      "items": [
       {
        "code": "",
@@ -661,9 +661,9 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "math",
-   "title": "Attendus de CP en maths : le programme en vigueur et nos leçons",
-   "metaTitle": "Attendus CP en maths : programme en vigueur et leçons",
-   "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "title": "Attendus de CP en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CP en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CP en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 68,
     "taught": 66,
@@ -704,7 +704,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -715,7 +715,7 @@
         },
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
@@ -728,11 +728,11 @@
           },
           {
            "n": 8,
-           "title": "La droite graduée jusqu’à 30"
+           "title": "La droite graduée jusqu’à 30"
           },
           {
            "n": 9,
-           "title": "Les nombres en lettres jusqu’à 20"
+           "title": "Les nombres en lettres jusqu’à 20"
           },
           {
            "n": 10,
@@ -746,7 +746,7 @@
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -757,7 +757,7 @@
         },
         {
          "unit": "nombres-jusqu-a-100-cp",
-         "unitTitle": "Les nombres jusqu’à 100",
+         "unitTitle": "Les nombres jusqu’à 100",
          "unitGrade": "1",
          "lessons": [
           {
@@ -774,15 +774,15 @@
           },
           {
            "n": 4,
-           "title": "Le tableau des nombres jusqu’à 50"
+           "title": "Le tableau des nombres jusqu’à 50"
           },
           {
            "n": 5,
-           "title": "Le tableau des nombres jusqu’à 99"
+           "title": "Le tableau des nombres jusqu’à 99"
           },
           {
            "n": 7,
-           "title": "Les nombres en lettres jusqu’à 100"
+           "title": "Les nombres en lettres jusqu’à 100"
           },
           {
            "n": 8,
@@ -792,7 +792,7 @@
         },
         {
          "unit": "nombres-jusqu-a-1000-ce1",
-         "unitTitle": "Les nombres jusqu’à 1 000",
+         "unitTitle": "Les nombres jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -830,7 +830,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -849,7 +849,7 @@
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -891,7 +891,7 @@
         },
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -918,7 +918,7 @@
          "lessons": [
           {
            "n": 4,
-           "title": "Familles d’opérations jusqu’à 20"
+           "title": "Familles d’opérations jusqu’à 20"
           }
          ]
         },
@@ -951,7 +951,7 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -962,7 +962,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -977,7 +977,7 @@
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1032,7 +1032,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : additions et soustractions jusqu’à 20"
+           "title": "Calcul mental : additions et soustractions jusqu’à 20"
           },
           {
            "n": 2,
@@ -1044,7 +1044,7 @@
           },
           {
            "n": 4,
-           "title": "Familles d’opérations jusqu’à 20"
+           "title": "Familles d’opérations jusqu’à 20"
           }
          ]
         }
@@ -1062,7 +1062,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-20-la-dizaine-cp",
-         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
+         "unitTitle": "Les nombres jusqu’à 20 : la dizaine",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1073,7 +1073,7 @@
         },
         {
          "unit": "nombres-jusqu-a-100-cp",
-         "unitTitle": "Les nombres jusqu’à 100",
+         "unitTitle": "Les nombres jusqu’à 100",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1084,7 +1084,7 @@
         },
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1142,7 +1142,7 @@
        "units": [
         {
          "unit": "composer-et-decomposer-les-nombres-jusqu-a-10-grande-section",
-         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
+         "unitTitle": "Composer et décomposer les nombres jusqu’à 10",
          "unitGrade": "K",
          "lessons": [
           {
@@ -1153,7 +1153,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1168,7 +1168,7 @@
         },
         {
          "unit": "calculer-jusqu-a-20-doubles-et-complements-cp",
-         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
+         "unitTitle": "Calculer jusqu’à 20 : doubles, compléments, droite graduée",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1194,7 +1194,7 @@
         },
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1234,7 +1234,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Calcul mental : additions et soustractions jusqu’à 20"
+           "title": "Calcul mental : additions et soustractions jusqu’à 20"
           },
           {
            "n": 2,
@@ -1294,7 +1294,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10-ajouter-et-retirer-cp",
-         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
+         "unitTitle": "Les nombres jusqu’à 10 : ajouter et retirer",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1310,7 +1310,7 @@
          "lessons": [
           {
            "n": 1,
-           "title": "Petits problèmes jusqu’à 10"
+           "title": "Petits problèmes jusqu’à 10"
           },
           {
            "n": 2,
@@ -1336,7 +1336,7 @@
         },
         {
          "unit": "resoudre-des-problemes-jusqu-a-100-ce1",
-         "unitTitle": "Résoudre des problèmes jusqu’à 100",
+         "unitTitle": "Résoudre des problèmes jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1742,9 +1742,9 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "math",
-   "title": "Attendus de CE1 en maths : le programme en vigueur et nos leçons",
-   "metaTitle": "Attendus CE1 en maths : programme en vigueur et leçons",
-   "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "title": "Attendus de CE1 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE1 en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CE1 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 82,
     "taught": 82,
@@ -1770,7 +1770,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-1000-ce1",
-         "unitTitle": "Les nombres jusqu’à 1 000",
+         "unitTitle": "Les nombres jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1821,7 +1821,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu’à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1906,7 +1906,7 @@
        "units": [
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -1944,7 +1944,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu’à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -1991,7 +1991,7 @@
          "lessons": [
           {
            "n": 3,
-           "title": "Pair ou impair jusqu’à 100"
+           "title": "Pair ou impair jusqu’à 100"
           }
          ]
         },
@@ -2046,7 +2046,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres jusqu’à 10 000",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
@@ -2111,7 +2111,7 @@
         },
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu’à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2145,7 +2145,7 @@
        "units": [
         {
          "unit": "calculer-jusqu-a-100-calcul-en-ligne-et-pose-cp",
-         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
+         "unitTitle": "Calculer jusqu’à 100 : calcul en ligne et calcul posé",
          "unitGrade": "1",
          "lessons": [
           {
@@ -2228,12 +2228,12 @@
         },
         {
          "unit": "resoudre-des-problemes-jusqu-a-100-ce1",
-         "unitTitle": "Résoudre des problèmes jusqu’à 100",
+         "unitTitle": "Résoudre des problèmes jusqu’à 100",
          "unitGrade": "2",
          "lessons": [
           {
            "n": 1,
-           "title": "Problèmes jusqu’à 100 avec un schéma en barres"
+           "title": "Problèmes jusqu’à 100 avec un schéma en barres"
           },
           {
            "n": 2,
@@ -2387,7 +2387,7 @@
           },
           {
            "n": 8,
-           "title": "Gramme et kilogramme : 1 kg = 1 000 g"
+           "title": "Gramme et kilogramme : 1 kg = 1 000 g"
           }
          ]
         },
@@ -2729,9 +2729,9 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "math",
-   "title": "Attendus de CE2 en maths : le programme en vigueur et nos leçons",
-   "metaTitle": "Attendus CE2 en maths : programme en vigueur et leçons",
-   "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
+   "title": "Attendus de CE2 en maths : le programme en vigueur et nos leçons",
+   "metaTitle": "Attendus CE2 en maths : programme en vigueur et leçons",
+   "metaDescription": "Les attendus de CE2 en mathématiques (programme 2024, en vigueur depuis la rentrée 2025) : nos leçons et nos fiches, domaine par domaine.",
    "counts": {
     "objectives": 76,
     "taught": 75,
@@ -2757,7 +2757,7 @@
        "units": [
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres jusqu’à 10 000",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
@@ -2774,7 +2774,7 @@
           },
           {
            "n": 6,
-           "title": "Comparer, encadrer, ranger jusqu’à 10 000"
+           "title": "Comparer, encadrer, ranger jusqu’à 10 000"
           },
           {
            "n": 7,
@@ -2854,7 +2854,7 @@
        "units": [
         {
          "unit": "calcul-pose-jusqu-a-1000-ce1",
-         "unitTitle": "Calcul posé jusqu’à 1 000",
+         "unitTitle": "Calcul posé jusqu’à 1 000",
          "unitGrade": "2",
          "lessons": [
           {
@@ -2983,7 +2983,7 @@
         },
         {
          "unit": "nombres-jusqu-a-10000-ce2",
-         "unitTitle": "Les nombres jusqu’à 10 000",
+         "unitTitle": "Les nombres jusqu’à 10 000",
          "unitGrade": "3",
          "lessons": [
           {
@@ -3183,7 +3183,7 @@
           },
           {
            "n": 5,
-           "title": "Problèmes en deux étapes jusqu’à 1 000"
+           "title": "Problèmes en deux étapes jusqu’à 1 000"
           },
           {
            "n": 6,
@@ -3231,7 +3231,7 @@
           },
           {
            "n": 3,
-           "title": "1 km = 1 000 m : trajets et promenades"
+           "title": "1 km = 1 000 m : trajets et promenades"
           },
           {
            "n": 4,
@@ -3579,12 +3579,12 @@
    "grade": "M5",
    "gradeLabel": "grande section",
    "subject": "ela",
-   "title": "Attendus de grande section en langage oral et écrit : le programme et nos séances",
-   "metaTitle": "Attendus grande section en français : programme et séances",
-   "metaDescription": "Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.",
+   "title": "Attendus de grande section en langage oral et écrit : le programme et nos séances",
+   "metaTitle": "Attendus de grande section en langage oral et écrit",
+   "metaDescription": "Les attendus de grande section en langage oral et écrit, depuis la rentrée 2025 : syllabes, sons, lettres, cursive, récits, et nos séances pour chacun.",
    "counts": {
     "objectives": 39,
-    "taught": 37,
+    "taught": 39,
     "near": 0,
     "open": 0,
     "lessons": 75,
@@ -3796,7 +3796,7 @@
      ]
     },
     {
-     "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire",
+     "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire",
      "items": [
       {
        "code": "",
@@ -4080,7 +4080,7 @@
      ]
     },
     {
-     "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire",
+     "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire",
      "items": [
       {
        "code": "",
@@ -4143,7 +4143,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 7
+        "taught": 9
        },
        "units": [
         {
@@ -4166,6 +4166,17 @@
           {
            "n": 4,
            "title": "Mot long, mot court : le train et la coccinelle"
+          }
+         ]
+        },
+        {
+         "unit": "alphabet-et-trois-ecritures-grande-section",
+         "unitTitle": "Les lettres : leur nom, leur son, leurs trois écritures",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "La frise alphabétique et la chanson de l’alphabet"
           }
          ]
         },
@@ -4263,8 +4274,8 @@
    "grade": "K",
    "gradeLabel": "grande section",
    "subject": "science",
-   "title": "Attendus de grande section pour explorer le monde : le programme et nos séances",
-   "metaTitle": "Attendus GS explorer le monde : programme et séances",
+   "title": "Attendus de grande section pour explorer le monde : le programme et nos séances",
+   "metaTitle": "Attendus GS explorer le monde : programme et séances",
    "metaDescription": "Les attendus de grande section dans le temps, l’espace, le vivant, les objets et la matière (programme de maternelle 2026), et nos séances pour chacun.",
    "counts": {
     "objectives": 47,
@@ -4985,9 +4996,9 @@
    "grade": "K",
    "gradeLabel": "grande section",
    "subject": "social",
-   "title": "EVAR en grande section : les objectifs du programme et nos séances",
-   "metaTitle": "EVAR en grande section : objectifs et séances",
-   "metaDescription": "L’éducation à la vie affective et relationnelle en grande section (programme 2025) : le corps, les émotions, les relations, l’égalité, et nos séances.",
+   "title": "EVAR en grande section : les objectifs du programme et nos séances",
+   "metaTitle": "EVAR en grande section : objectifs et séances",
+   "metaDescription": "L’éducation à la vie affective et relationnelle en grande section (programme 2025) : le corps, les émotions, les relations, l’égalité, et nos séances.",
    "counts": {
     "objectives": 9,
     "taught": 8,
@@ -5136,15 +5147,15 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "ela",
-   "title": "Attendus de CP en français : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CP en français : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "title": "Attendus de CP en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CP en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CP en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
    "counts": {
     "objectives": 70,
-    "taught": 65,
+    "taught": 69,
     "near": 0,
     "open": 0,
-    "lessons": 117,
+    "lessons": 118,
     "parts": 17,
     "partsTaught": 17
    },
@@ -6298,7 +6309,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -6313,6 +6324,10 @@
           {
            "n": 2,
            "title": "Quoi de neuf ? Je présente un objet"
+          },
+          {
+           "n": 3,
+           "title": "Je m’écoute, je reformule, je progresse"
           }
          ]
         }
@@ -6375,7 +6390,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -6383,6 +6398,10 @@
          "unitTitle": "Des mots en familles, des mots contraires, des mots à deux sens",
          "unitGrade": "1",
          "lessons": [
+          {
+           "n": 5,
+           "title": "Du plus faible au plus fort"
+          },
           {
            "n": 6,
            "title": "L’ordre alphabétique et le dictionnaire"
@@ -6467,7 +6486,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -6476,8 +6495,23 @@
          "unitGrade": "1",
          "lessons": [
           {
+           "n": 1,
+           "title": "Je range les mots et j’explique pourquoi"
+          },
+          {
            "n": 8,
            "title": "Tu ou vous ?"
+          }
+         ]
+        },
+        {
+         "unit": "production-d-ecrit-cp-premiers-textes-cp",
+         "unitTitle": "Écrire ses premiers textes",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "J’écris à la façon de… : une ritournelle de plus"
           }
          ]
         }
@@ -6769,9 +6803,9 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "science",
-   "title": "Attendus de CP en sciences et technologie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CP en sciences : programme 2026 et leçons",
-   "metaDescription": "Les attendus de CP en sciences et technologie (programme 2026, en vigueur au CP) : température, eau, vivant, corps, aliments, objets, et nos leçons.",
+   "title": "Attendus de CP en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CP en sciences et technologie (programme 2026, en vigueur au CP) : température, eau, vivant, corps, aliments, objets, et nos leçons.",
    "counts": {
     "objectives": 18,
     "taught": 18,
@@ -7240,9 +7274,9 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "social",
-   "title": "Attendus de CP en histoire-géographie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CP en histoire-géographie : programme et leçons",
-   "metaDescription": "Les attendus de CP en histoire-géographie (programme 2026) : jours, mois et saisons, frises, plan de la classe, trajet, globe et planisphère, et nos leçons.",
+   "title": "Attendus de CP en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CP en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CP en histoire-géographie (programme 2026) : jours, mois et saisons, frises, plan de la classe, trajet, globe et planisphère, et nos leçons.",
    "counts": {
     "objectives": 33,
     "taught": 33,
@@ -7254,11 +7288,11 @@
    },
    "groups": [
     {
-     "title": "Programme d’histoire-géographie pour le cycle 2 — CP",
+     "title": "Histoire",
      "items": [
       {
        "code": "",
-       "title": "Thème 1 : Les manifestations naturelles du temps",
+       "title": "Thème 1 : Les manifestations naturelles du temps",
        "key": "part-hg-cp-h1",
        "state": "taught",
        "counts": {
@@ -7311,7 +7345,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Les représentations humaines du temps",
+       "title": "Thème 2 : Les représentations humaines du temps",
        "key": "part-hg-cp-h2",
        "state": "taught",
        "counts": {
@@ -7402,7 +7436,7 @@
       },
       {
        "code": "",
-       "title": "Thème 3 : Situer des évènements dans le temps",
+       "title": "Thème 3 : Situer des évènements dans le temps",
        "key": "part-hg-cp-h3",
        "state": "taught",
        "counts": {
@@ -7475,10 +7509,15 @@
          ]
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "title": "Géographie",
+     "items": [
       {
        "code": "",
-       "title": "Thème 1 : Autour de l’école (trois périodes)",
+       "title": "Thème 1 : Autour de l’école (trois périodes)",
        "key": "part-hg-cp-g1",
        "state": "taught",
        "counts": {
@@ -7555,7 +7594,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Des représentations du monde (deux périodes)",
+       "title": "Thème 2 : Des représentations du monde (deux périodes)",
        "key": "part-hg-cp-g2",
        "state": "taught",
        "counts": {
@@ -7615,9 +7654,9 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "social",
-   "title": "Attendus de CP en EMC : le programme 2024 et nos leçons",
-   "metaTitle": "Attendus CP en EMC : programme 2024 et leçons",
-   "metaDescription": "Les contenus d’enseignement moral et civique au CP (programme 2024) : émotions, règles, droits, hygiène, intimité, drapeau et Marseillaise, et nos leçons.",
+   "title": "Attendus de CP en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CP en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CP (programme 2024) : émotions, règles, droits, hygiène, intimité, drapeau et Marseillaise, et nos leçons.",
    "counts": {
     "objectives": 16,
     "taught": 16,
@@ -7629,7 +7668,7 @@
    },
    "groups": [
     {
-     "title": "CP : Se reconnaitre comme individu et élève",
+     "title": "CP : Se reconnaitre comme individu et élève",
      "items": [
       {
        "code": "",
@@ -7939,9 +7978,9 @@
    "grade": "1",
    "gradeLabel": "CP",
    "subject": "social",
-   "title": "EVAR au CP : les objectifs du programme et nos leçons",
-   "metaTitle": "EVAR au CP : objectifs du programme et leçons",
-   "metaDescription": "L’éducation à la vie affective et relationnelle au CP (programme 2025) : corps, intimité, émotions, conflits, familles, égalité, et nos leçons pour chacun.",
+   "title": "EVAR au CP : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CP : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CP (programme 2025) : corps, intimité, émotions, conflits, familles, égalité, et nos leçons pour chacun.",
    "counts": {
     "objectives": 11,
     "taught": 11,
@@ -8109,9 +8148,9 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "science",
-   "title": "Attendus de CE1 en sciences et technologie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CE1 en sciences : programme 2026 et leçons",
-   "metaDescription": "Les attendus de CE1 en sciences et technologie (programme 2026, au CE1 dès la rentrée 2027) : air, glace, circuit, vivant, santé, objets, et nos leçons.",
+   "title": "Attendus de CE1 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE1 en sciences et technologie (programme 2026, au CE1 dès la rentrée 2027) : air, glace, circuit, vivant, santé, objets, et nos leçons.",
    "counts": {
     "objectives": 29,
     "taught": 29,
@@ -8575,7 +8614,7 @@
      ]
     },
     {
-     "title": "Matière, vivant, corps et objets techniques",
+     "title": "Les objets techniques",
      "items": [
       {
        "code": "",
@@ -8650,9 +8689,9 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "social",
-   "title": "Attendus de CE1 en histoire-géographie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CE1 en histoire-géographie : programme et leçons",
-   "metaDescription": "Les attendus de CE1 en histoire-géographie (programme 2026) : traces du passé, grandes périodes, ville et campagne, climats, reliefs, et nos leçons.",
+   "title": "Attendus de CE1 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE1 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE1 en histoire-géographie (programme 2026) : traces du passé, grandes périodes, ville et campagne, climats, reliefs, et nos leçons.",
    "counts": {
     "objectives": 26,
     "taught": 26,
@@ -8664,11 +8703,11 @@
    },
    "groups": [
     {
-     "title": "Programme d’histoire-géographie pour le cycle 2 — CE1",
+     "title": "Histoire",
      "items": [
       {
        "code": "",
-       "title": "Thème 1 : Du passé proche au passé lointain",
+       "title": "Thème 1 : Du passé proche au passé lointain",
        "key": "part-hg-ce1-h1",
        "state": "taught",
        "counts": {
@@ -8714,7 +8753,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Les grandes périodes de l’histoire",
+       "title": "Thème 2 : Les grandes périodes de l’histoire",
        "key": "part-hg-ce1-h2",
        "state": "taught",
        "counts": {
@@ -8783,7 +8822,7 @@
       },
       {
        "code": "",
-       "title": "Thème 3 : Les traces du passé",
+       "title": "Thème 3 : Les traces du passé",
        "key": "part-hg-ce1-h3",
        "state": "taught",
        "counts": {
@@ -8827,10 +8866,15 @@
          ]
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "title": "Géographie",
+     "items": [
       {
        "code": "",
-       "title": "Thème 1 : La Terre est peuplée (une ou deux périodes)",
+       "title": "Thème 1 : La Terre est peuplée (une ou deux périodes)",
        "key": "part-hg-ce1-g1",
        "state": "taught",
        "counts": {
@@ -8865,7 +8909,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Découvrir les lieux où vivent les êtres humains (trois ou quatre périodes)",
+       "title": "Thème 2 : Découvrir les lieux où vivent les êtres humains (trois ou quatre périodes)",
        "key": "part-hg-ce1-g2",
        "state": "taught",
        "counts": {
@@ -8951,9 +8995,9 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "social",
-   "title": "Attendus de CE1 en EMC : le programme 2024 et nos leçons",
-   "metaTitle": "Attendus CE1 en EMC : programme 2024 et leçons",
-   "metaDescription": "Les contenus d’enseignement moral et civique au CE1 (programme 2024) : respect, égalité, devise, laïcité, langue française, dangers, et nos leçons.",
+   "title": "Attendus de CE1 en EMC : le programme 2024 et nos leçons",
+   "metaTitle": "Attendus CE1 en EMC : programme 2024 et leçons",
+   "metaDescription": "Les contenus d’enseignement moral et civique au CE1 (programme 2024) : respect, égalité, devise, laïcité, langue française, dangers, et nos leçons.",
    "counts": {
     "objectives": 13,
     "taught": 13,
@@ -8965,7 +9009,7 @@
    },
    "groups": [
     {
-     "title": "CE1 : Respecter les autres",
+     "title": "CE1 : Respecter les autres",
      "items": [
       {
        "code": "",
@@ -9192,9 +9236,9 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "social",
-   "title": "EVAR au CE1 : les objectifs du programme et nos leçons",
-   "metaTitle": "EVAR au CE1 : objectifs du programme et leçons",
-   "metaDescription": "L’éducation à la vie affective et relationnelle au CE1 (programme 2025) : corps, intimité, amitié, égalité, aide et protection, et nos leçons.",
+   "title": "EVAR au CE1 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE1 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE1 (programme 2025) : corps, intimité, amitié, égalité, aide et protection, et nos leçons.",
    "counts": {
     "objectives": 15,
     "taught": 15,
@@ -9361,12 +9405,12 @@
    "grade": "2",
    "gradeLabel": "CE1",
    "subject": "ela",
-   "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "title": "Attendus de CE1 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE1 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE1 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
    "counts": {
     "objectives": 60,
-    "taught": 57,
+    "taught": 59,
     "near": 0,
     "open": 0,
     "lessons": 122,
@@ -9472,7 +9516,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -9782,7 +9826,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -10682,9 +10726,9 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "science",
-   "title": "Attendus de CE2 en sciences et technologie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CE2 en sciences : programme 2026 et leçons",
-   "metaDescription": "Les attendus de CE2 en sciences et technologie (programme 2026, au CE2 dès la rentrée 2027) : états de l’eau, classement, squelette, fleur, et nos leçons.",
+   "title": "Attendus de CE2 en sciences et technologie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en sciences : programme 2026 et leçons",
+   "metaDescription": "Les attendus de CE2 en sciences et technologie (programme 2026, au CE2 dès la rentrée 2027) : états de l’eau, classement, squelette, fleur, et nos leçons.",
    "counts": {
     "objectives": 30,
     "taught": 30,
@@ -11108,7 +11152,7 @@
      ]
     },
     {
-     "title": "Matière, vivant, corps et objets techniques",
+     "title": "Les objets techniques",
      "items": [
       {
        "code": "",
@@ -11199,9 +11243,9 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "social",
-   "title": "Attendus de CE2 en histoire-géographie : le programme 2026 et nos leçons",
-   "metaTitle": "Attendus CE2 en histoire-géographie : programme et leçons",
-   "metaDescription": "Les attendus de CE2 en histoire-géographie (programme 2026) : Préhistoire, Rome, Gaule romaine, Capétiens, habiter et travailler en France, et nos leçons.",
+   "title": "Attendus de CE2 en histoire-géographie : le programme 2026 et nos leçons",
+   "metaTitle": "Attendus CE2 en histoire-géographie : programme et leçons",
+   "metaDescription": "Les attendus de CE2 en histoire-géographie (programme 2026) : Préhistoire, Rome, Gaule romaine, Capétiens, habiter et travailler en France, et nos leçons.",
    "counts": {
     "objectives": 27,
     "taught": 27,
@@ -11213,11 +11257,11 @@
    },
    "groups": [
     {
-     "title": "Programme d’histoire-géographie pour le cycle 2 — CE2",
+     "title": "Histoire",
      "items": [
       {
        "code": "",
-       "title": "Thème 1 : La vie des femmes et des hommes au Paléolithique et au Néolithique (environ 3 millions d'années à 3000 av. J.-C.) (première période)",
+       "title": "Thème 1 : La vie des femmes et des hommes au Paléolithique et au Néolithique (environ 3 millions d’années à 3000 av. J.-C.) (première période)",
        "key": "part-hg-ce2-h1",
        "state": "taught",
        "counts": {
@@ -11260,7 +11304,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Vivre à Rome et en Gaule romaine du Ier siècle avant J.-C. au IIe siècle après J.-C. (deuxième et troisième périodes)",
+       "title": "Thème 2 : Vivre à Rome et en Gaule romaine du Ier siècle avant J.-C. au IIe siècle après J.-C. (deuxième et troisième périodes)",
        "key": "part-hg-ce2-h2",
        "state": "taught",
        "counts": {
@@ -11318,7 +11362,7 @@
       },
       {
        "code": "",
-       "title": "Thème 3 : La construction du royaume de France (Xe – XVe siècles) (quatrième et cinquième périodes)",
+       "title": "Thème 3 : La construction du royaume de France (Xe – XVe siècles) (quatrième et cinquième périodes)",
        "key": "part-hg-ce2-h3",
        "state": "taught",
        "counts": {
@@ -11377,10 +11421,15 @@
          ]
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "title": "Géographie",
+     "items": [
       {
        "code": "",
-       "title": "Thème 1 : L’inégale répartition de la population en France (une période)",
+       "title": "Thème 1 : L’inégale répartition de la population en France (une période)",
        "key": "part-hg-ce2-g1",
        "state": "taught",
        "counts": {
@@ -11419,7 +11468,7 @@
       },
       {
        "code": "",
-       "title": "Thème 2 : Se loger en France (deux périodes)",
+       "title": "Thème 2 : Se loger en France (deux périodes)",
        "key": "part-hg-ce2-g2",
        "state": "taught",
        "counts": {
@@ -11462,7 +11511,7 @@
       },
       {
        "code": "",
-       "title": "Thème 3 : Travailler en France (deux périodes)",
+       "title": "Thème 3 : Travailler en France (deux périodes)",
        "key": "part-hg-ce2-g3",
        "state": "taught",
        "counts": {
@@ -11519,9 +11568,9 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "social",
-   "title": "EVAR au CE2 : les objectifs du programme et nos leçons",
-   "metaTitle": "EVAR au CE2 : objectifs du programme et leçons",
-   "metaDescription": "L’éducation à la vie affective et relationnelle au CE2 (programme 2025) : bien-être, accord et refus, secrets, égalité, aide, et nos leçons.",
+   "title": "EVAR au CE2 : les objectifs du programme et nos leçons",
+   "metaTitle": "EVAR au CE2 : objectifs du programme et leçons",
+   "metaDescription": "L’éducation à la vie affective et relationnelle au CE2 (programme 2025) : bien-être, accord et refus, secrets, égalité, aide, et nos leçons.",
    "counts": {
     "objectives": 13,
     "taught": 13,
@@ -11674,12 +11723,12 @@
    "grade": "3",
    "gradeLabel": "CE2",
    "subject": "ela",
-   "title": "Attendus de CE2 en français : le programme 2024 avec nos leçons",
-   "metaTitle": "Attendus CE2 en français : programme 2024 et leçons",
-   "metaDescription": "Les attendus de CE2 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
+   "title": "Attendus de CE2 en français : le programme 2024 avec nos leçons",
+   "metaTitle": "Attendus CE2 en français : programme 2024 et leçons",
+   "metaDescription": "Les attendus de CE2 en français (programme 2024, en vigueur depuis la rentrée 2025) : lecture, écriture, oral, vocabulaire et grammaire, avec nos leçons.",
    "counts": {
     "objectives": 52,
-    "taught": 51,
+    "taught": 52,
     "near": 0,
     "open": 0,
     "lessons": 101,
@@ -11697,7 +11746,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {

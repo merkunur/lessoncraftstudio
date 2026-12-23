@@ -249,10 +249,10 @@
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Écouter, identifier, discriminer et reproduire des sons"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Oral › Participer à des échanges"
+       "title": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons"
       }
      ],
      "paper": [
@@ -1269,16 +1269,16 @@
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur"
+       "title": "Dessiner"
       },
       {
        "rel": "prepares",
        "framework": "Programmes",
        "code": null,
-       "title": "Lecture › Comprendre un texte"
+       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur"
       }
      ],
      "paper": [
@@ -1591,12 +1591,6 @@
        "rel": "prepares",
        "framework": "Programmes",
        "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Manipuler des syllabes orales puis des phonèmes"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Programmes",
-       "code": null,
        "title": "Acquérir le langage oral › Produire des discours variés"
       }
      ],
@@ -1610,7 +1604,7 @@
       }
      ],
      "id": "K:rhyme-and-beat-in-poems#dire-des-comptines",
-     "routine": "Séance 1 : « Une souris verte » se dit en chuchotant, se parle, puis se chante, pendant que les pieds marchent sur place. Une moitié de la classe frappe la pulsation sur les cuisses, l’autre dit les paroles, et l’on échange. Que veut dire « messieurs » ? On joue la scène une fois avec des chapeaux. Séance 2 : au coin d’écoute, vous dites un petit vers sans son dernier mot. Les enfants nomment les images de la ligne, essaient chacune à voix haute et gardent celle qui sonne juste. Un cahier de comptines commence : le texte collé, un dessin en face, et l’enfant le « lit » à la maison en suivant du doigt.",
+     "routine": "Séance 1 : « Une souris verte » se dit en chuchotant, se parle, puis se chante, pendant que les pieds marchent sur place. Une moitié de la classe frappe la pulsation sur les cuisses, l’autre dit les paroles, et l’on échange. Que veut dire « messieurs » ? On joue la scène une fois avec des chapeaux. Séance 2 : au coin d’écoute, vous dites un petit vers sans son dernier mot. Les enfants nomment les images de la ligne, essaient chacune à voix haute et gardent celle qui sonne juste. Un cahier de comptines commence : le texte collé, un dessin en face, et l’enfant le « lit » à la maison en suivant du doigt. Un autre jour, une comptine où deux sons se ressemblent : « Sacha chasse six souris, six souris chassent Sacha ! » Très lentement d’abord, puis de plus en plus vite.",
      "exit": {
       "slug": "mots-qui-riment-k910-2",
       "title": "Comptines et rimes : quel mot rime ?"
@@ -2212,7 +2206,7 @@
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Connaitre le nom des lettres"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
@@ -2240,7 +2234,7 @@
       }
      ],
      "id": "K:alphabet-order#la-frise-alphabetique",
-     "routine": "Séance 1 : en chantant l’alphabet, un enfant marche le long de la frise posée au sol et met le pied sur chaque lettre. Trop vite, « elle-emme-enne » devient un seul mot : on ralentit. Le train des prénoms se forme ensuite, de A à Z, et chacun trouve son wagon. Séance 2 : une lettre a quitté la frise pendant la nuit. Laquelle ? Il suffit d’écouter celle d’avant et celle d’après. À table, un dessin apparaît quand on relie les points de a en t ; l’autre fiche a des cases vides, où l’on pose des lettres mobiles avant d’écrire, la frise sous les yeux.",
+     "routine": "Séance 1 : en chantant l’alphabet, un enfant marche le long de la frise posée au sol et met le pied sur chaque lettre. Trop vite, « elle-emme-enne » devient un seul mot : on ralentit. Le train des prénoms se forme ensuite, de A à Z, et chacun trouve son wagon. Séance 2 : une lettre a quitté la frise pendant la nuit. Laquelle ? Il suffit d’écouter celle d’avant et celle d’après. À table, un dessin apparaît quand on relie les points de a en t ; l’autre fiche a des cases vides, où l’on pose des lettres mobiles avant d’écrire, la frise sous les yeux. Ensuite, la frise sert pour de vrai : pour écrire « jus » sous un dessin, l’enfant chante jusqu’au j, le trouve et le recopie.",
      "exit": {
       "slug": "points-a-relier-k309-2",
       "title": "Points à relier dans l’ordre de l’alphabet"
@@ -3452,16 +3446,10 @@
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Écouter, identifier, discriminer et reproduire des sons"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Programmes",
-       "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Comprendre des textes lus par le professeur"
+       "title": "Pratiquer"
       }
      ],
      "paper": [
@@ -3683,7 +3671,7 @@
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Découvrir les supports de l’écrit"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
@@ -4019,12 +4007,6 @@
      "standards": [
       {
        "rel": "teaches",
-       "framework": "Programmes",
-       "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
-      },
-      {
-       "rel": "prepares",
        "framework": "Programmes",
        "code": null,
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
@@ -4830,7 +4812,7 @@
      },
      "note": {
       "mistake": "Les élèves ne reconnaissent le triangle que posé sur sa base, pointe en haut : posé sur une pointe, il est « à l’envers » ou « pas un triangle », et le carré tourné devient « un losange ». Le triangle très allongé est rejeté parce qu’il « ne ressemble pas ».",
-      "words": "Tournez une forme dans votre main : « Est-ce toujours un triangle ? Pourquoi ? » Donnez toujours la raison : « Il a trois côtés droits et trois pointes, c’est un triangle. » Pour le carré tourné : « Quatre côtés pareils, quatre coins droits : c’est toujours un carré. » Les noms sont écrits sur la fiche : lisez-les avec les élèves avant qu’ils entourent.",
+      "words": "Tournez une forme dans votre main : « Est-ce toujours un triangle ? Pourquoi ? » Donnez toujours la raison : « Il a trois côtés droits et trois pointes, c’est un triangle. » Pour le carré tourné : « Quatre côtés pareils, quatre coins droits : c’est toujours un carré. » La fiche des noms se fait en petit groupe, avec vous : l’enfant nomme la figure tout haut, vous lisez les noms en les montrant du doigt, il entoure celui qu’il a reconnu. À cet âge, on ne lui demande pas de le lire.",
       "watch": "Écoutez ce qu’ils disent du triangle allongé et du carré tourné. L’élève qui compte les côtés pour décider utilise une règle ; celui qui dit « ça ne ressemble pas » se fie à l’image. Dans le coloriage magique, vérifiez qu’il revient au code pour chaque forme ; celui qui réussit peut trier une boîte de formes de toutes tailles et de toutes couleurs."
      },
      "days": 2
@@ -12535,7 +12517,7 @@
        "title": "Vocabulaire › Établir des relations entre les mots"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
        "title": "Vocabulaire › Réemployer le vocabulaire étudié"
@@ -12738,7 +12720,7 @@
      "objective": "Les élèves rangent trois mots de sens proche du plus faible au plus fort.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
        "title": "Vocabulaire › Enrichir son vocabulaire dans tous les enseignements"
@@ -13921,6 +13903,12 @@
        "title": "Écriture › Produire des écrits › Dès la 2e période"
       },
       {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Vocabulaire › Réemployer le vocabulaire étudié"
+      },
+      {
        "rel": "prepares",
        "framework": "Programmes",
        "code": null,
@@ -14134,7 +14122,7 @@
        "title": "Oral › Participer à des échanges"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Programmes",
        "code": null,
        "title": "Oral › Dire pour être compris"
@@ -14280,7 +14268,7 @@
      "paper": [
       {
        "type": "G2-372",
-       "title": "Le son ou dans des phrases : entoure et compte",
+       "title": "Les lettres « ou » dans des phrases : entoure et compte",
        "core": "sons-complexes-g2372",
        "easy": "sons-complexes-facile-g2372-9",
        "landing": "le-son-ou-dans-des-phrases-ce1"
@@ -14291,11 +14279,11 @@
      "screen": {
       "kind": "page",
       "slug": "sons-complexes-g2372-3",
-      "title": "Le son ou dans des phrases : entoure et compte"
+      "title": "Les lettres « ou » dans des phrases : entoure et compte"
      },
      "exit": {
       "slug": "sons-complexes-g2372-2",
-      "title": "Le son ou dans des phrases : entoure et compte"
+      "title": "Les lettres « ou » dans des phrases : entoure et compte"
      },
      "maker": {
       "id": "phonics",
@@ -15121,10 +15109,15 @@
        "easy": "lecture-comprehension-facile-g2270-7",
        "hard": "lecture-comprehension-difficile-g2270-12",
        "landing": "lecture-ce1-escargot-du-potager"
+      },
+      {
+       "type": "K-631",
+       "title": "Je lis seul un texte plus long : « Qui a pris le sucre ? »",
+       "core": "petits-livres-k631-quiaprislesucre"
       }
      ],
      "id": "2:read-and-answer#lecture-et-questions",
-     "routine": "Séance 1 : « Le vélo de Hugo ». Première lecture silencieuse, puis on ferme et l’on raconte : qui, où, que se passe-t-il ? Ensuite seulement viennent les questions. Après chaque réponse, le doigt retourne sur la phrase qui le dit ; un élève la lit à la classe. Séance 2 : « L’escargot du potager », cette fois sans vous. L’escargot préfère sa feuille de salade aux fraises de Papi. Les élèves entourent, puis comparent avec leur voisin ; s’ils ne sont pas d’accord, c’est le texte qui départage. À l’écran, avec la loupe de Marlo, il s’agit d’aller plus loin : quel moment de l’histoire montre que Mira est courageuse ?",
+     "routine": "Séance 1 : « Le vélo de Hugo ». Première lecture silencieuse, puis on ferme et l’on raconte : qui, où, que se passe-t-il ? Ensuite seulement viennent les questions. Après chaque réponse, le doigt retourne sur la phrase qui le dit ; un élève la lit à la classe. Séance 2 : « L’escargot du potager », cette fois sans vous. L’escargot préfère sa feuille de salade aux fraises de Papi. Les élèves entourent, puis comparent avec leur voisin ; s’ils ne sont pas d’accord, c’est le texte qui départage. À l’écran, avec la loupe de Marlo, il s’agit d’aller plus loin : quel moment de l’histoire montre que Mira est courageuse ? Dans la semaine, chacun lit seul un texte plus long, « Qui a pris le sucre ? », une bonne douzaine de lignes, puis répond aux trois questions avec un camarade, le doigt sur le texte.",
      "screen": {
       "kind": "activity",
       "id": "marlo-magnifier.trait-evidence.rl-1-3",
@@ -15938,7 +15931,7 @@
       }
      ],
      "id": "2:fair-copy#recopier-un-texte",
-     "routine": "Séance 1 : montrez trois copies du même texte, inventées par vous. L’une n’a pas de titre, l’autre commence au milieu de la page. Laquelle a-t-on envie de lire ? Les critères sortent des élèves : la date, le titre souligné, une ligne sautée, un petit retrait au début. Tracez un gabarit au tableau. Séance 2 : « Le premier jour de neige ». Lecture d’abord, barres entre les groupes, puis copie par groupes de mots, comme on l’a appris. La relecture se fait au doigt, avec les cases à cocher. Si quelqu’un n’a pas fini, il s’arrête à un point et reprend le lendemain, au calme.",
+     "routine": "Séance 1 : montrez trois copies du même texte, inventées par vous. L’une n’a pas de titre, l’autre commence au milieu de la page. Laquelle a-t-on envie de lire ? Les critères sortent des élèves : la date, le titre souligné, une ligne sautée, un petit retrait au début. Tracez un gabarit au tableau. Séance 2 : « Le premier jour de neige ». Lecture d’abord, barres entre les groupes, puis copie par groupes de mots, comme on l’a appris. La relecture se fait au doigt, avec les cases à cocher. Si quelqu’un n’a pas fini, il s’arrête à un point et reprend le lendemain, au calme. Les semaines suivantes, gardez un petit rituel : un texte court, un sablier de cinq minutes, chacun copie en cursive et compte ses mots bien lisibles. On ne se compare qu’à soi-même, d’une semaine à l’autre.",
      "exit": {
       "slug": "dictee-muette-g2919-2",
       "title": "Recopier un texte de dix lignes, bien présenté"
@@ -19179,12 +19172,6 @@
        "framework": "Programmes",
        "code": null,
        "title": "Lecture › Identifier les mots de manière de plus en plus aisée"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Programmes",
-       "code": null,
-       "title": "Lecture › Identifier les mots de manière de plus en plus aisée"
       }
      ],
      "paper": [
@@ -19197,7 +19184,7 @@
       }
      ],
      "id": "2:spell-by-syllables#mots-longs",
-     "routine": "Séance 1 : écrivez « hippopotame » au tableau, puis cachez tout sauf « hip ». Découvrez une syllabe à la fois ; la classe lit ce qu’elle voit, sans deviner la suite. Même jeu avec « hélicoptère » et « extraordinaire ». Les élèves préparent ensuite un mot long de leur choix sur une bande de papier, le plient à chaque syllabe et le font lire à un camarade, pli par pli. Séance 2 : sur la fiche, les syllabes de « température » sont mélangées. On cherche d’abord celle qui commence, on la met en rouge, puis on assemble. L’exercice 2 oblige à lire jusqu’au bout : un champignon, un championnat et un compagnon se ressemblent beaucoup. Les bandes pliées restent dans une boîte pour les cinq minutes du matin.",
+     "routine": "Séance 1 : écrivez « hippopotame » au tableau, puis cachez tout sauf « hip ». Découvrez une syllabe à la fois ; la classe lit ce qu’elle voit, sans deviner la suite. Même jeu avec « hélicoptère » et « extraordinaire ». Les élèves préparent ensuite un mot long de leur choix sur une bande de papier, le plient à chaque syllabe et le font lire à un camarade, pli par pli. Séance 2 : sur la fiche, les syllabes de « température » sont mélangées. On cherche d’abord celle qui commence, on la met en rouge, puis on assemble. L’exercice 2 oblige à lire jusqu’au bout : un champignon, un championnat et un compagnon se ressemblent beaucoup. Les bandes pliées restent dans une boîte pour les cinq minutes du matin. Ajoutez-y un paquet de cartes avec toutes les graphies apprises depuis le CP, « ouil », « gn », « ien », « ph », « ç » : on lit la graphie, puis un mot qui la contient ; la carte qui a fait hésiter revient le lendemain.",
      "exit": {
       "slug": "decouper-les-mots-en-syllabes-g2873-2",
       "title": "Lire les mots longs sans hésiter"
@@ -37094,9 +37081,9 @@
    "subject": "thinking",
    "title": "Observer et réfléchir",
    "metaTitle": "Logique GS : observer et réfléchir | Séquence",
-   "metaDescription": "Grande section : 4 leçons, 8 séances sur 2 semaines pour observer, comparer, trouver les différences, reconnaître les ombres et sortir du labyrinthe.",
-   "days": 11,
-   "weeks": 2,
+   "metaDescription": "Grande section : 6 leçons en 3 semaines pour comparer deux images, trouver l’intrus, l’ombre, le chemin, l’image qui manque, et copier un dessin.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -37258,6 +37245,80 @@
       "mistake": "Les élèves filent tout droit vers le but en traversant l’herbe entre les chemins, ou insistent dans une impasse au lieu de revenir. Certains lèvent le crayon et repartent d’un endroit qui leur semble plus près ; d’autres partent de l’arrivée.",
       "words": "« Montre-moi le départ : le rond vert. Montre-moi l’arrivée, là où l’animal veut aller. » « D’abord le doigt, ensuite le crayon. Si le chemin s’arrête, reviens au dernier croisement et essaie l’autre côté. » « Ton crayon reste sur le chemin. » L’animal et son but changent d’une fiche à l’autre (le hérisson et le pommier, l’agneau et la meule de foin) ; chaque niveau ajoute des chemins et des impasses.",
       "watch": "Réussi : une ligne continue, sans lever le crayon, du rond vert à l’arrivée, jamais sur l’herbe. L’élève qui coupe à travers devine : refaites le trajet au doigt en lui faisant dire chaque virage (« je monte, je tourne »). Sur la version à l’écran, l’élève suit le chemin du doigt et fait vérifier son tracé ; le corrigé montre le bon trajet."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "K:matrix-logic",
+     "title": "Quelle image manque dans le tableau ?",
+     "objective": "Les élèves regardent un tableau de trois rangées, disent ce qui est pareil dans chacune, choisissent parmi trois images celle qui va dans la case vide et expliquent leur choix.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-068",
+       "title": "Tableau d’images : quelle image manque ?",
+       "core": "logique-visuelle-formes-k068"
+      }
+     ],
+     "routine": "Séance 1 : au tapis, posez trois rangées avec les objets de la classe : trois cubes, trois feutres et, en bas, un livre, une place vide, un livre. Qu’est-ce qui manque ? Tout le monde ferme les yeux, vous videz une autre place et l’on cherche encore. Puis c’est à eux. Par deux, avec les cartes d’un loto, l’un prépare ses rangées et retire une carte ; l’autre la retrouve et dit pourquoi. Séance 2 : la fiche est courte, elle se fait en petit groupe. Un doigt suit la rangée à trou, de gauche à droite, avant d’entourer. Au dos, chacun invente ensuite une rangée : deux dessins pareils, une case vide entre les deux, et le voisin dessine ce qui manque.",
+     "exit": {
+      "slug": "logique-visuelle-jouets-k068",
+      "title": "Tableau d’images : quelle image manque ?"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "K-068"
+     },
+     "note": {
+      "mistake": "Il entoure l’image qu’il préfère ou celle qu’il a vue trois fois dans une autre rangée. Il regarde de haut en bas, alors que les images vont ensemble dans la rangée, pas dans la colonne.",
+      "words": "« Lis la rangée avec moi : rectangle, quelque chose, rectangle. » « Et le rond rose, pourquoi ne va-t-il pas là ? » Trompez-vous exprès : posez le mauvais objet et attendez que quelqu’un proteste.",
+      "watch": "Réussi : un seul rond, autour du rectangle, et une raison, même courte : « Dans la rangée, c’est toujours pareil. » La fiche n’a qu’une case vide et n’existe pas en plus facile ; le vrai travail se fait au tapis. L’enfant qui hésite essaie les trois objets, l’un après l’autre, dans la place vide et regarde si la rangée va bien. Pour aller plus loin, changez la règle sans la dire : dans chaque rangée, un petit, un moyen, un grand."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "K:grid-copy",
+     "title": "Copier un dessin case par case",
+     "objective": "Les élèves colorient sur un quadrillage vide les mêmes cases que sur le modèle, une ligne après l’autre, puis comparent les deux dessins.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Dessiner"
+      }
+     ],
+     "paper": [
+      {
+       "type": "K-298",
+       "title": "Reproduction sur quadrillage 6 x 6",
+       "core": "reproduction-sur-quadrillage-k298",
+       "landing": "reproduction-sur-quadrillage-6x6"
+      },
+      {
+       "type": "K-286",
+       "title": "Reproduction sur quadrillage",
+       "core": "reproduction-sur-quadrillage-k286",
+       "easy": "reproduction-sur-quadrillage-facile-k286-7",
+       "hard": "reproduction-sur-quadrillage-difficile-k286-12",
+       "landing": "reproduction-sur-quadrillage-maternelle"
+      }
+     ],
+     "routine": "Séance 1 : deux carrés de neuf cases, à la craie dans la cour ou au ruban adhésif en salle de motricité. Un enfant se place sur une case du premier ; un camarade doit trouver la même case dans le second. Comment as-tu fait ? « La ligne du haut, la case du milieu. » On pose ensuite trois foulards d’un côté et l’on refait la même figure de l’autre. Séance 2 : à table, une bande de carton posée sous la ligne à copier cache la suite du modèle. L’enfant compte les cases, marque d’un point celles qu’il va colorier, vérifie, puis colorie. Un des deux dessins suffit ; l’autre attendra un autre jour. À la fin, on compare à deux, case par case.",
+     "maker": {
+      "id": "symmetry-grids",
+      "name": "Symétrie et reproduction sur quadrillage",
+      "slug": "creer-des-fiches-de-symetrie-et-de-quadrillage",
+      "template": "K-298"
+     },
+     "note": {
+      "mistake": "Il dessine la forme de mémoire, sans compter les cases, et son dessin glisse d’une colonne. Ou bien il ne sait plus à quelle ligne il en est et colorie deux fois la même.",
+      "words": "« Mets ton doigt au début de la ligne. Combien de cases blanches avant la première case colorée ? » « Un petit point d’abord, la couleur ensuite. »",
+      "watch": "Réussi : chaque case colorée a sa jumelle au même endroit sur le modèle. Si la couleur déborde un peu, ce n’est pas une erreur. La première fiche a six cases de côté. L’autre en a six aussi en version facile, sept en version moyenne ; la version difficile en a huit, avec des lettres et des nombres au bord. À celui qui se perd, donnez une planche à picots et un modèle de quatre cases sur quatre : un picot mal placé se déplace sans gomme."
      },
      "days": 2
     }
@@ -56460,12 +56521,6 @@
        "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
-      },
-      {
-       "rel": "teaches",
-       "framework": "Programmes",
-       "code": null,
        "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Initier un parcours de lecteur et une première culture littéraire › Découvrir les supports de l’écrit"
       },
       {
@@ -56473,6 +56528,12 @@
        "framework": "Programmes",
        "code": null,
        "title": "Se repérer dans le temps"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à écrire › Produire de premiers écrits › Produire des écrits"
       }
      ],
      "paper": [
@@ -60664,13 +60725,13 @@
        "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Manipuler des syllabes orales puis des phonèmes"
+       "title": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons"
       },
       {
        "rel": "teaches",
        "framework": "Programmes",
        "code": null,
-       "title": "Jouer avec sa voix et acquérir un répertoire de comptines et de chansons"
+       "title": "Passer de l’oral à l’écrit : se préparer à apprendre à lire › Acquérir les habiletés phonologiques et le principe alphabétique › Manipuler des syllabes orales puis des phonèmes"
       }
      ],
      "paper": [
@@ -60681,7 +60742,7 @@
        "level": 1
       }
      ],
-     "routine": "« Une poule sur un mur, qui picote du pain dur… » Dites-la très lentement, puis à toute vitesse, puis sans la voix, avec les lèvres seulement. Mur, dur : tiens, la fin est la même ! Lancez alors un mot à la ronde : « souris ». Qui a un mot qui finit comme lui ? Tapis, radis, et même « ouistiti » : on garde tout ce qui sonne.",
+     "routine": "« Une poule sur un mur, qui picote du pain dur… » Dites-la très lentement, puis à toute vitesse, puis sans la voix, avec les lèvres seulement. Mur, dur : tiens, la fin est la même ! Lancez un mot à la ronde : « souris ». Qui a un mot qui finit comme lui ? Tapis, radis, même « ouistiti » : on garde tout ce qui sonne. Le lendemain : « Poule, boule, pain, bain, la poule prend son bain ! » Ils posent la main sur la gorge : p ou b ? Pour b, ça vibre.",
      "note": {
       "mistake": "On cherche des mots qui vont ensemble : pour chat, ils disent « chien ». L’oreille écoute encore le sens. Faites traîner la fin du mot, chocolaaat, chaaat.",
       "words": "« Écoute la queue du mot : ci-trouille, gre-nouille ! » « Et tapis, ça finit comme quoi ? »",
@@ -62580,7 +62641,7 @@
        "core": "les-5-sens-k355-2"
       }
      ],
-     "routine": "Cinq tables, cinq façons de découvrir. Une boîte fermée à secouer, un pot percé à sentir, un sac où glisser la main, une loupe, un petit morceau de clémentine. Qu’as-tu trouvé, et avec quoi ? Essayez de goûter en vous pinçant le nez : bizarre, le goût s’en va ! Un enfant dit alors à l’autre : « Je l’ai senti avec mon nez », et lui prête son pot.",
+     "routine": "Cinq tables, cinq façons de découvrir. Une boîte fermée à secouer, un pot percé à sentir, un sac où glisser la main, une loupe, un petit morceau de clémentine. Qu’as-tu trouvé, et avec quoi ? Essayez de goûter en vous pinçant le nez : bizarre, le goût s’en va ! Un enfant dit alors à l’autre : « Je l’ai senti avec mon nez », et lui prête son pot. Et ton corps, qu’a-t-il aimé, qu’a-t-il trouvé désagréable ? Où l’as-tu senti ?",
      "note": {
       "mistake": "Sentir veut dire deux choses, avec la peau et avec le nez, et l’enfant se perd dans nos mots. Ajoutez toujours : avec quoi l’as-tu senti ?",
       "words": "« Est-ce doux partout ? » « Ton nez te dit quoi ? Et ta langue, elle est d’accord ? »",

@@ -3281,10 +3281,10 @@
      "cards": [
       [
        "8627113d18d5e1ef",
-       "5fe171bceb3bb947"
+       "70eb97e71c0acfb9"
       ],
       [
-       "2da6a42dd98b6ba8",
+       "e0f2b47ade979c69",
        "02f089ec1a11df24"
       ],
       [
@@ -3382,7 +3382,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "7764a1a1360a4670",
@@ -3449,7 +3449,7 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 1,
      "cards": [
       [
        "d609e17792b5f848",
@@ -19337,6 +19337,3647 @@
    }
   },
   {
+   "unit": "no1-nat-host",
+   "slug": "host-i-naturen-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Løvtre og bartre: rot, stamme og krone",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hvilket tre er det? Blader, frø og kongler",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Sopp: Vi ser, men smaker ikke",
+     "type": "G1-769",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Trekkfugler og fugler som blir her",
+     "type": "G1-952",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Årstidene skifter",
+     "type": "K-338",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Dyrene om vinteren: Hvem sover, og hvem er våken?",
+     "type": "G1-753",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3b79e11d0eec6506",
+       "0fa5ef447d0049f4"
+      ],
+      [
+       "be69e90e9b607627",
+       "5bc5bdd0853bff30"
+      ],
+      [
+       "91a50bbe089ada48",
+       "53b099316aa526d0"
+      ],
+      [
+       "834d469cf0bd50c3",
+       "d93014f46a198078"
+      ],
+      [
+       "9c98e14e71057167",
+       "152e4c25153b0196"
+      ],
+      [
+       "919e2f9dbcd82e3b",
+       "3d8439bba88b4054"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c217a224307408e5",
+       "ecfe3c1c5acf44af"
+      ],
+      [
+       "776187cca9cb00e5",
+       "d119c127bc37f1c4"
+      ],
+      [
+       "5fe87b409ebc1d5c",
+       "62fb233cadbcb414"
+      ],
+      [
+       "af2cd3a672c14a4a",
+       "0731b779cd9390fa"
+      ],
+      [
+       "da79b248e4506476",
+       "65b8e0f4735e613b"
+      ],
+      [
+       "fd2dcab668f9ab91",
+       "b86823192f49e930"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G1-971",
+    "level": 2,
+    "taskA": "kongle",
+    "taskB": "stein",
+    "points": [
+     {
+      "id": "sporsmal",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "prove",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Undre seg, prøve og fortelle. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-kroppen",
+   "slug": "kroppen-og-sansene-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kroppsdelene: Skriv ordet",
+     "type": "G1-356",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tannpuss og rene hender",
+     "type": "G1-404",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "De fem sansene",
+     "type": "G1-357",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sansestasjoner: lukte, smake, kjenne og lytte",
+     "type": "G1-770",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0803553bad5b04d4",
+       "e84df5bf729e6e72"
+      ],
+      [
+       "7107444fc7c146f5",
+       "7cdb570f278e508a"
+      ],
+      [
+       "7f135f8b46687ad6",
+       "5371d8b23a1fc023"
+      ],
+      [
+       "ae9105aa3cffb60d",
+       "348f1a7fe95a0583"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c02467edbaf0477e",
+       "e4d861f93a6d8b6e"
+      ],
+      [
+       "0286b39b0b126c0b",
+       "0bf6eb94d369b2fc"
+      ],
+      [
+       "58c1af8107fe4f75",
+       "4dabaeb570920fee"
+      ],
+      [
+       "2165a9d7270ff388",
+       "775ea79c57a4f3ea"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-403",
+    "level": 2,
+    "taskA": "mat",
+    "taskB": "ute",
+    "points": [
+     {
+      "id": "sape",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "steder",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvorfor",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Vaske hendene. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-mat",
+   "slug": "matpakka-og-skolemaltidet-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vi sorterer maten i grupper",
+     "type": "G1-207",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hva får vi fra dyrene?",
+     "type": "G1-751",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Matpakka mi: grovt, pålegg og noe grønt",
+     "type": "G1-954",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tallerkenen: Halvparten grønt",
+     "type": "G1-771",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Matallergi: Vi tar hensyn til hverandre",
+     "type": "G1-834",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Rent kjøkken: før vi lager mat",
+     "type": "G1-974",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2822b460b5153e88",
+       "62d35cc30a2660f3"
+      ],
+      [
+       "bcaf57db6b8b86c7",
+       "b9d83ddff81b3d15"
+      ],
+      [
+       "572b18d71d04a6a2",
+       "c42662476b98b515"
+      ],
+      [
+       "d9c605bb55ba443b",
+       "14e49fa803abddbe"
+      ],
+      [
+       "4ca4401397b69395",
+       "28618749b208c70a"
+      ],
+      [
+       "132e731d96dc5e33",
+       "8d43ffe48b30366f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2599ec473ecc4802",
+       "01bee501c5bcf554"
+      ],
+      [
+       "c396037b2c60de76",
+       "741302930fa70d08"
+      ],
+      [
+       "9325555f0c320646",
+       "d4b7688a66cf87a7"
+      ],
+      [
+       "5a80883f63acf2f5",
+       "c4b88a8c0f7bd080"
+      ],
+      [
+       "c8209c0321889c1e",
+       "6570a89399a99d80"
+      ],
+      [
+       "dcc2db67d5772419",
+       "b0748427f33dc40c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-lys-lyd",
+   "slug": "lys-og-lyd-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Går lyset gjennom?",
+     "type": "G1-630",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Slik blir en skygge til",
+     "type": "G2-689",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lydstasjoner: Kjenn at det dirrer",
+     "type": "G1-626",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Lyd fra luft: blåse, plystre, pipe",
+     "type": "G1-161",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Boksetelefonen",
+     "type": "G1-628",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dae1d14e8a9588fc",
+       "64cc98c00a66cec3"
+      ],
+      [
+       "b58c10b69e8bde37",
+       "6e8d152830cdc10b"
+      ],
+      [
+       "6baec98fb2b0f335",
+       "e13411089b10e898"
+      ],
+      [
+       "a86aebd2a9a03750",
+       "07ca1842fb8fe1a4"
+      ],
+      [
+       "0fb27f97d561432a",
+       "70eb0dfcfdeca10c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "821292f05c268a74",
+       "a2318d23d258e920"
+      ],
+      [
+       "c00752485e99edd7",
+       "78d233bb2a6c9870"
+      ],
+      [
+       "eef75602d883f3b2",
+       "a4b0b70ed0027dd6"
+      ],
+      [
+       "3e4d31139e4ef8dd",
+       "1ea65da545859edc"
+      ],
+      [
+       "fe951818c5b95be4",
+       "65c6a53ebc839204"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-vinter",
+   "slug": "vaer-vinter-og-himmel-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Værord og værmeldingen for uka",
+     "type": "G1-362",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Spor i snøen: Hvem har gått her?",
+     "type": "G1-772",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvor smelter isbiten raskest?",
+     "type": "G2-595",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Sola, jorda og månen",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Hvor lang er dagen?",
+     "type": "G1-637",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Været gjennom året",
+     "type": "G1-162",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "efec6acac0cba62f",
+       "5b4b40342500e0a8"
+      ],
+      [
+       "9caa7628dacaf5e1",
+       "493659d81e7d9d60"
+      ],
+      [
+       "a037ceb71f922991",
+       "075e6938c8181b70"
+      ],
+      [
+       "55b88d600b78ba69",
+       "804e3ad83e18bea2"
+      ],
+      [
+       "d0f13444c0d3829d",
+       "c58654bbdd01ba60"
+      ],
+      [
+       "39644e08dc11f7cf",
+       "3b8018f973b0b005"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "87ab4a53669c0b4a",
+       "a2dbf79a0dac148b"
+      ],
+      [
+       "eafc44bf8014b631",
+       "ec5709e5e31e3935"
+      ],
+      [
+       "a37c411e1daee040",
+       "f24d92a1d98de3bd"
+      ],
+      [
+       "f216584a1aeed512",
+       "be94cbf4e7bfdf01"
+      ],
+      [
+       "fcfb7a55bfd99156",
+       "dce8cd279b9af913"
+      ],
+      [
+       "9bac171e7fabe994",
+       "2ef68b5c51900c74"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-ting-og-stoffer",
+   "slug": "ting-stoffer-og-oppfinnelser-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sorter etter egenskap: myk, hard, glatt, ru",
+     "type": "G1-898",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hva er det laget av? Vi kildesorterer",
+     "type": "G1-364",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Flyter eller synker? Gjett og test",
+     "type": "G1-399",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tung eller lett: Synker alltid det tunge?",
+     "type": "G1-408",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Min oppfinnelse",
+     "type": "G1-975",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d60d47b59fc9a07a",
+       "5965538bd07131fd"
+      ],
+      [
+       "cfe2dcc6315e220d",
+       "ef6f4931cc847dba"
+      ],
+      [
+       "30195e1837c6d6d0",
+       "8de3f58edda06f61"
+      ],
+      [
+       "1840395b028399fb",
+       "d0b3472a009ec995"
+      ],
+      [
+       "7ac90efc89f2a634",
+       "55311aea7b4e7026"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "bb3a5dff72865a28",
+       "328975973d7a5d26"
+      ],
+      [
+       "9fabf3e1447982c7",
+       "74f5c0b62907db62"
+      ],
+      [
+       "d877fe5ab7418467",
+       "ca8844ec8b01c34c"
+      ],
+      [
+       "11b9a245366d1327",
+       "eb6aeae6eff1a4e3"
+      ],
+      [
+       "ed7534953828b5ed",
+       "39068f95832cc12c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G1-642",
+    "level": 2,
+    "taskA": "pinner",
+    "taskB": "korker",
+    "points": [
+     {
+      "id": "plan",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "bedre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Bygge en flåte. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-nat-var-og-dyr",
+   "slug": "var-blomster-og-dyr-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vårtegn: hestehov, blåveis og hvitveis",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Delene av en plante",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Fra frø til plante",
+     "type": "G1-388",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Fra egg til kylling og sommerfugl",
+     "type": "G1-203",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Pels, fjær eller skjell?",
+     "type": "G1-201",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Hvor bor dyrene, og hva spiser de?",
+     "type": "G1-202",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4ba032874fbab244",
+       "5ffb9a6c96f6479e"
+      ],
+      [
+       "b68b34671192cca7",
+       "adb59fd562716e0b"
+      ],
+      [
+       "52cdf3b9ac27c638",
+       "319cfae4738048a0"
+      ],
+      [
+       "07590f4337388c0f",
+       "eb6b74638b66f891"
+      ],
+      [
+       "dccfa15bebe983b4",
+       "1d935e3eabb5b5cf"
+      ],
+      [
+       "2c4cd75aa96dc44e",
+       "93a16011544f4985"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "6606fd156a1b7dd5",
+       "1ffa2306c46b9fe4"
+      ],
+      [
+       "84f07314a054c32f",
+       "742522cd0f7e65a9"
+      ],
+      [
+       "4f82c737723ae0ed",
+       "94a306f5a8a64287"
+      ],
+      [
+       "ea85a62b0604a4de",
+       "0028856998b874c0"
+      ],
+      [
+       "93a81da755273e26",
+       "483fd2aa43058007"
+      ],
+      [
+       "69ff0d40e21d5c87",
+       "38b96fcab90df5ac"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-sam-klassen",
+   "slug": "klassen-var-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Klassereglene våre",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Regler på ulike steder",
+     "type": "G1-653",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Å få venner og bli venner igjen",
+     "type": "G1-836",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vi lærer på ulike måter",
+     "type": "G1-837",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lek, erting eller mobbing?",
+     "type": "G1-838",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Klassemøte: forslag og avstemning",
+     "type": "G1-773",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "43b7e02ba0185e36",
+       "76a9471e0949f6c2"
+      ],
+      [
+       "124981c8e16fc817",
+       "4b9581caf98be954"
+      ],
+      [
+       "cdfbeabfa5efd028",
+       "98e849a6c52deb92"
+      ],
+      [
+       "3365eb48b8bc9f97",
+       "a6122fd5d1abcac9"
+      ],
+      [
+       "46579130968ec1bb",
+       "82fad8795f15ceaf"
+      ],
+      [
+       "f9688547ee6eda2e",
+       "1f4b68f902a2dad2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cb7e7f3da39dc1c1",
+       "635493ef82eb9fff"
+      ],
+      [
+       "1dcdf6e0780e567c",
+       "054fbed07e15c4a4"
+      ],
+      [
+       "3d25baf1ea5313f7",
+       "5d15245473dae05f"
+      ],
+      [
+       "31caeb72714a015b",
+       "68e21ffc7c9e8027"
+      ],
+      [
+       "c0c7c1cc24951733",
+       "f72a5ee667c81101"
+      ],
+      [
+       "dea016bc77acd902",
+       "fec8e04528988073"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-sam-skoleveien",
+   "slug": "trygg-pa-skoleveien-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvor er det trygt å krysse?",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Trafikkskilt på skoleveien",
+     "type": "G1-384",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Nødnumre: 110, 112 og 113",
+     "type": "G1-950",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Refleks: Blir du sett i mørket?",
+     "type": "G1-758",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "26dea673a171c562",
+       "78e1591f304d2cd2"
+      ],
+      [
+       "8413fc874ae4b1fc",
+       "ca75735e649f70a8"
+      ],
+      [
+       "d69c5698b68d5b6d",
+       "1ad350af22b0b6a7"
+      ],
+      [
+       "0163dcae23bf1cb0",
+       "d3a36c9cf355cc6d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a7db4dcf8a198a36",
+       "991a2a3275d6deef"
+      ],
+      [
+       "01f1d845bd5f0055",
+       "e9883518b734c27a"
+      ],
+      [
+       "4279d836c2a3df0f",
+       "154d9c5f0e712d3f"
+      ],
+      [
+       "d25ead922456a61d",
+       "132f2440f91a3f15"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G1-777",
+    "level": 2,
+    "taskA": "gangfelt",
+    "taskB": "lys",
+    "points": [
+     {
+      "id": "kart",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stoppe",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "forklare",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Krysse veien i skolegården. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-krle-undre-seg",
+   "slug": "vi-undrer-oss-krle-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Ærlig, hjelpsom og rettferdig",
+     "type": "G1-654",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Hva er rett å gjøre?",
+     "type": "G1-979",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvordan ble verden til? Mange svar",
+     "type": "G1-980",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "24487dd40cccaf16",
+       "c648b63d8ef1c762"
+      ],
+      [
+       "dc530b4ecd8a4a27",
+       "b39d837e88664844"
+      ],
+      [
+       "16ad26f7ce43b533",
+       "7428a7171644a465"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "1645c81d423a89e0",
+       "dd2f271f03f9cd87"
+      ],
+      [
+       "5d524b5a69f6f122",
+       "925ee562e31d17da"
+      ],
+      [
+       "26a1e3e3bf819eec",
+       "50534a82d19e27ac"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-krle-hoytider",
+   "slug": "hoytider-gjennom-aret-krle-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Høytidene på årshjulet",
+     "type": "G1-766",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Advent, lucia og jul",
+     "type": "G1-775",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Julefortellingen",
+     "type": "G1-776",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "To familier feirer: id og jul",
+     "type": "G2-910",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bc2170c1545b2be1",
+       "0173d4f632055eb9"
+      ],
+      [
+       "fa8c973515ca4d5f",
+       "ab21aaf807cf4ece"
+      ],
+      [
+       "2e4a8d42a28c589d",
+       "d94499fea1cde572"
+      ],
+      [
+       "0d0f7c4e3b0ce40f",
+       "ad4c91b684e8c524"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "014c2a01736f866d",
+       "96cbe3657edf629d"
+      ],
+      [
+       "4c42090726981e14",
+       "dff40280d82ff25f"
+      ],
+      [
+       "770a6d9c5bcdbfbe",
+       "f303fc07e0af44df"
+      ],
+      [
+       "5b62f059fe7a3b48",
+       "8a20a9124d21c291"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-sam-familien",
+   "slug": "familien-min-for-og-na-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tidslinja mi: fra baby til i dag",
+     "type": "G1-756",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Barn, foreldre og besteforeldre",
+     "type": "G1-385",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Familier gjør det på ulike måter",
+     "type": "G1-846",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Spør en i familien: Hvilke språk snakker vi?",
+     "type": "G1-774",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Skole og lek før og nå",
+     "type": "G1-658",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Hva forteller et gammelt postkort?",
+     "type": "G1-656",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b3df77716da09fda",
+       "1f6795ae32cd46e1"
+      ],
+      [
+       "69b164767a828b82",
+       "dd2579bf8f53ba1e"
+      ],
+      [
+       "da5b7962bd887dfa",
+       "43debac4a16ea209"
+      ],
+      [
+       "f9fb856715bcf43f",
+       "3c7355e1bd8ba0ee"
+      ],
+      [
+       "0d2a17d19ff4ba3f",
+       "13da745b9f641257"
+      ],
+      [
+       "09c35743ee8dc435",
+       "3fc362ad3d716619"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b12c10322aac9a66",
+       "38e5ca0ff55d7a99"
+      ],
+      [
+       "09f88312aab4c6a4",
+       "9199d5a0a0c48621"
+      ],
+      [
+       "b30982cabb5eb27a",
+       "ad19e467f70f361c"
+      ],
+      [
+       "36e4a63abf08b4f7",
+       "85ea576089f9b86c"
+      ],
+      [
+       "d72efaca0c862902",
+       "82ef9cc2e23c9dc4"
+      ],
+      [
+       "7077542d39705fb2",
+       "1e8eba96e10d0b08"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G1-657",
+    "level": 2,
+    "taskA": "skole",
+    "taskB": "lek",
+    "points": [
+     {
+      "id": "sporsmal",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "svaret",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "na",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Spørre en som er eldre. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-sam-kropp-og-folelser",
+   "slug": "folelser-kropp-og-grenser-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvordan har jeg det i dag?",
+     "type": "G1-969",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Store følelser i magen",
+     "type": "G1-835",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kroppen min er min: ord for hele kroppen",
+     "type": "G1-953",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Si nei, gå, si fra",
+     "type": "G1-651",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Når passer det med skjerm?",
+     "type": "G1-958",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Noe på nettet kjennes feil",
+     "type": "G1-896",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "65095b3c08031389",
+       "24b9ddf9e34d6656"
+      ],
+      [
+       "b34418e6d7476783",
+       "ac700a37faa3fe12"
+      ],
+      [
+       "ed68d3d67f509e9a",
+       "9481c47d9ad871d1"
+      ],
+      [
+       "c85c430a0da55faf",
+       "9ed8635744acb6cc"
+      ],
+      [
+       "901932217812dbb9",
+       "60b3d06213dfaba2"
+      ],
+      [
+       "126a4a5fe0217832",
+       "0981f8977cfccd8d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2f96bfa58e624c5e",
+       "437b511ef708d333"
+      ],
+      [
+       "26fc67f65db56b37",
+       "5e9c81461964df84"
+      ],
+      [
+       "8cabda807977a1b9",
+       "ab641a12392bd114"
+      ],
+      [
+       "ce96136856ae09f4",
+       "48d90bfc3c30fdc6"
+      ],
+      [
+       "a3be4555c43ea6b6",
+       "33acc665fa86054c"
+      ],
+      [
+       "ce41b764de2a3b77",
+       "37f43399e7ae1647"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no1-krle-fortellinger",
+   "slug": "fortellinger-fra-religionene-krle-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Sauen som ble borte",
+     "type": "G1-982",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Muhammad og kamelen som gråt",
+     "type": "G1-983",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Siddhartha og svanen",
+     "type": "G1-984",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ceea194f2e79febf",
+       "e2dbfafc0bc0b948"
+      ],
+      [
+       "9fcb84ee94fed728",
+       "c4861ecef96772dc"
+      ],
+      [
+       "81db3f7a458b77c9",
+       "ade582d54ca50520"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5959e7f5739e6a7c",
+       "6f5454dd258f284b"
+      ],
+      [
+       "834226262673d624",
+       "0e80cbb7c0b5d687"
+      ],
+      [
+       "c64665c2bd8b8967",
+       "030187c44ddb486a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-981",
+    "level": 2,
+    "taskA": "noa",
+    "taskB": "sauen",
+    "points": [
+     {
+      "id": "rekkefolge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvem",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "binde",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Gjenfortelle en fortelling. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no1-sam-stedet",
+   "slug": "stedet-der-vi-bor-og-17-mai-1-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kart og tegnforklaring",
+     "type": "G1-379",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Skattejakt: Følg veien på kartet",
+     "type": "G1-528",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Steder der vi bor",
+     "type": "G1-959",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "17. mai: Hva er det vi feirer?",
+     "type": "G1-976",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Flagget, kongen og riksvåpenet",
+     "type": "G1-977",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Vi tar vare på stedet vårt",
+     "type": "G1-661",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a76ebe3357a9210f",
+       "6d6a66ed022c7757"
+      ],
+      [
+       "981da1683c9397d0",
+       "48093081a3eb6530"
+      ],
+      [
+       "eddd6bbbac4c5c64",
+       "40b70aea8b95d2c0"
+      ],
+      [
+       "df2ccefe5601b0c3",
+       "96e7366efb5f2723"
+      ],
+      [
+       "bdbef788043a09d2",
+       "97cf7d159c2e6cb2"
+      ],
+      [
+       "e770a7c645ab90df",
+       "71cb8f0a53497a8f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "55a3ddab4b371514",
+       "36ca1f344c315078"
+      ],
+      [
+       "ae8436686629a16c",
+       "55a812b3a529898b"
+      ],
+      [
+       "b8822d23672b9b45",
+       "be5bb9563b0a334c"
+      ],
+      [
+       "193966e64080a041",
+       "d8ac504122422bd4"
+      ],
+      [
+       "0a05105a3a313f4b",
+       "93ba8dd32cf0e776"
+      ],
+      [
+       "a13f20a02ba325ac",
+       "8002a652f43cf1e0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "no2-ledetrader-og-grunner",
    "slug": "ledetrader-og-grunner-2-trinn",
    "status": "live",
@@ -19639,6 +23280,4216 @@
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-skogen",
+   "slug": "skogen-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skogens etasjer",
+     "type": "G3-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gran, furu og einer",
+     "type": "G1-951",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Hvem bor her, og hva trenger dyret?",
+     "type": "G1-406",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hvordan er dyrene tilpasset?",
+     "type": "G2-380",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Hvem spiser hvem? Næringskjeder",
+     "type": "G2-698",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f5f487104ddb9ea9",
+       "d0c0dab1a8a530d0"
+      ],
+      [
+       "a10bc3a41a1a2040",
+       "4facd1f1a90c02dd"
+      ],
+      [
+       "01b1f96948cfe1fa",
+       "21601f44d7bb1d6c"
+      ],
+      [
+       "35c2cb1725620ae6",
+       "df617efb16928209"
+      ],
+      [
+       "8a228af9a5ae7098",
+       "bd665cc7604a85ae"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c04dd486a074a8f9",
+       "4cb196d601dd7198"
+      ],
+      [
+       "78466f8eaa1ea269",
+       "00b9837badf1bfad"
+      ],
+      [
+       "e62f0726df587b13",
+       "f572cf20654af223"
+      ],
+      [
+       "9ed966ff78f026b4",
+       "22a7d482c11535f3"
+      ],
+      [
+       "1aa1d686c5c36996",
+       "576932760f5ae774"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-742",
+    "level": 2,
+    "taskA": "mose",
+    "taskB": "tre",
+    "points": [
+     {
+      "id": "se",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "navn",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hvor",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Finne, se nøye og sette navn. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-kjokken",
+   "slug": "fra-ravare-til-maltid-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hva er i sesong? Norsk mat gjennom året",
+     "type": "G3-718",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvilke deler av planten spiser vi?",
+     "type": "G2-363",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Fra korn til brød",
+     "type": "G3-716",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Fra ku til melk, ost og brunost",
+     "type": "G2-123",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Mindre søppel i matpausen",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Kildesortering: Finn den som ikke passer",
+     "type": "G2-348",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6d249a86113136d5",
+       "45946abad5665eaa"
+      ],
+      [
+       "410c9303fa49ed2d",
+       "ff08b34ea9592473"
+      ],
+      [
+       "c4bac7b779f6eae4",
+       "e410e23a6b7a0c23"
+      ],
+      [
+       "75c12bb7c79c41e2",
+       "eacfc15ee2d9ab53"
+      ],
+      [
+       "bb0f6afb6708a2a6",
+       "32878e3c9e9ba820"
+      ],
+      [
+       "ad9f7600d609fa51",
+       "bd398d2475d18e60"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "aa4a3ae77b516b5c",
+       "54bb4a8c7438b992"
+      ],
+      [
+       "24f4347177405252",
+       "5f32503af4a91be5"
+      ],
+      [
+       "dce3ef8c2717a5c4",
+       "6a6acf0153c83798"
+      ],
+      [
+       "3f455feeaefc6a6f",
+       "76afda13e6e7c131"
+      ],
+      [
+       "911b52d8457e5d30",
+       "071e46c361683887"
+      ],
+      [
+       "57ddbb328f491cfd",
+       "d65644f6d944d01e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G2-134",
+    "level": 2,
+    "taskA": "gulrot",
+    "taskB": "potet",
+    "points": [
+     {
+      "id": "rent",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kniv",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Gjøre grønnsaker klare til suppe. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-kroppen",
+   "slug": "kroppen-og-sykdom-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Forkjølet, omgangssyk eller vannkopper?",
+     "type": "G2-133",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Smitte og vaksiner",
+     "type": "G2-800",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Gode vaner: Hvorfor gjør vi det?",
+     "type": "G2-379",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ta vare på sansene",
+     "type": "G2-884",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lege, legevakt, tannlege eller helsesykepleier?",
+     "type": "G2-904",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Hvordan har den andre det?",
+     "type": "G2-809",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c5bf1e0de341cb05",
+       "9095ce4adbf89459"
+      ],
+      [
+       "617a1cc5c7ddf9d2",
+       "93f17f3e9b790cb0"
+      ],
+      [
+       "579de41c613dcbaf",
+       "079605984ab0e93d"
+      ],
+      [
+       "0a427b648a215923",
+       "cddae00b7d1309bc"
+      ],
+      [
+       "c8262e3149da52c0",
+       "15d2735d441572d3"
+      ],
+      [
+       "cf007efdf9d3f152",
+       "e20d9f3a45545195"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b54fb5f8734bde54",
+       "15b22640b27b3bf8"
+      ],
+      [
+       "5dd8df10e7247907",
+       "b02e3b14c01ca692"
+      ],
+      [
+       "8d9f5cba25ff5580",
+       "953b0bab0d10f10b"
+      ],
+      [
+       "098d40ac4d4d3a1b",
+       "d61bb9ae0f11c4bb"
+      ],
+      [
+       "ec953c61cb49f333",
+       "b480f34ee3889f37"
+      ],
+      [
+       "7209fe20a8ed3eb9",
+       "876a7de8a2385184"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-himmel-aar",
+   "slug": "himmelen-og-aaret-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvorfor har vi dag og natt?",
+     "type": "G2-368",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mørketid og midnattssol",
+     "type": "G3-026",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Månen forandrer seg",
+     "type": "G2-367",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Primstaven: sommerside og vinterside",
+     "type": "G2-135",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vi leser av termometeret",
+     "type": "G2-902",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Værtegn: Stemmer det?",
+     "type": "G2-136",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2af20b321e38fd45",
+       "613a78fb46033216"
+      ],
+      [
+       "e7bf959f11a0381c",
+       "6622a9246ba15188"
+      ],
+      [
+       "500e90747aa673e4",
+       "602e93674b0f2d05"
+      ],
+      [
+       "767a1243b777e78a",
+       "012b30d4d6cad6a5"
+      ],
+      [
+       "9eb815a78cef3569",
+       "80bbeaa85c37fe33"
+      ],
+      [
+       "f7a0559c1eb69a63",
+       "b59173c1382d1de1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e5a01f8c2328c06b",
+       "b83d9ce4ea51fa17"
+      ],
+      [
+       "503ba226a108a220",
+       "93579739a6116346"
+      ],
+      [
+       "0dd621ec1d9a289c",
+       "813598e6c67e0035"
+      ],
+      [
+       "4bf26ae987473d37",
+       "b2751fc70883c520"
+      ],
+      [
+       "3b1ba2abfbb63a3e",
+       "969e8c93e96c5742"
+      ],
+      [
+       "e4ef7c83924da16b",
+       "b39bb8e81f463671"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-vann-luft",
+   "slug": "vann-is-og-luft-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Is, vann og vanndamp",
+     "type": "G3-719",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Smelte og fryse tilbake",
+     "type": "G2-596",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hvor blir vannet av?",
+     "type": "G2-744",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Vi renser vann",
+     "type": "G2-745",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Fra dam til hav",
+     "type": "G1-899",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Luft er ikke ingenting",
+     "type": "G2-682",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "4a64f0ae197b58b0",
+       "374e0c39729e40de"
+      ],
+      [
+       "ca2d2dcc832b42a1",
+       "f5440ce7486a51c1"
+      ],
+      [
+       "30b8842fc5b459ed",
+       "06ce5cf71b29420b"
+      ],
+      [
+       "20316f91c8fc7690",
+       "ea9c8b894c0e47e6"
+      ],
+      [
+       "800a6eb97240b5fa",
+       "12fcfa00ce982444"
+      ],
+      [
+       "605bdffd37c9e8a8",
+       "848f57b266a2280a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e55728e2b70420f8",
+       "7b3014e88f8676f6"
+      ],
+      [
+       "19c744bcff34dbf1",
+       "e6588411f34456ec"
+      ],
+      [
+       "0129c8d3e844828b",
+       "8e6e83b97d7b127e"
+      ],
+      [
+       "51b0255b6e68d2a1",
+       "1d7ea80f794f16ce"
+      ],
+      [
+       "ca7f11a79ba43b81",
+       "2702ee2c54a78f85"
+      ],
+      [
+       "9444a5a3421444a9",
+       "c9e213763fbe516a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 7,
+    "type": "G2-691",
+    "level": 2,
+    "taskA": "sukker",
+    "taskB": "sand",
+    "points": [
+     {
+      "id": "gjette",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "prove",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Gjette, prøve og fortelle. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-teknologi",
+   "slug": "teknologi-og-bygging-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Vi beskriver materialer",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hvilket stoff holder deg tørr?",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Trygg med verktøy",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Enkle maskiner: vektstang, hjul og skråplan",
+     "type": "G2-746",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vi bygger en bil som ruller",
+     "type": "G2-701",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Ta fra hverandre og bygg nytt",
+     "type": "G2-586",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Spare strøm og vann",
+     "type": "G2-694",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9f9d12a6996ab324",
+       "ed8a5b5a7e9d486d"
+      ],
+      [
+       "abc87add7cc9eee3",
+       "0bcfb5cc3782e314"
+      ],
+      [
+       "c1c84d97615e1f39",
+       "3d5396aad072011d"
+      ],
+      [
+       "2e918b96b2ac35dc",
+       "e2e01ce1437c2151"
+      ],
+      [
+       "1bd019c2f85a7da8",
+       "05d30cbe7e200da1"
+      ],
+      [
+       "35d4e08ec0c90a00",
+       "f0f8136fe8e3f075"
+      ],
+      [
+       "86724d8e4fad023e",
+       "39778153aa759a5f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "5b08bc244240e7fd",
+       "6987254c9070df10"
+      ],
+      [
+       "d78b351bfc7d5b8e",
+       "f84189c3bae0a6ed"
+      ],
+      [
+       "1b59e69f8ca67b73",
+       "e57dcec0e1b79ed4"
+      ],
+      [
+       "f138d658c2747a98",
+       "2499789aa638ddb8"
+      ],
+      [
+       "56b079a4c930e729",
+       "b1a7f04fd38fb02c"
+      ],
+      [
+       "8c418882e92292e5",
+       "970181c877e3f100"
+      ],
+      [
+       "8caadd4b34403643",
+       "9c2ec6aa2d930539"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 8,
+    "type": "G2-700",
+    "level": 2,
+    "taskA": "papir",
+    "taskB": "klosser",
+    "points": [
+     {
+      "id": "plan",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "bedre",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fortelle",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Bygge et tårn som står. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-nat-var",
+   "slug": "spirer-insekter-og-fjaera-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Plantedelene og jobben deres",
+     "type": "G2-364",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Karseforsøket: Trenger planter lys og vann?",
+     "type": "G2-903",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Sommerfuglens liv",
+     "type": "G2-365",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Humla og blomsten: pollinering",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Frø på reise",
+     "type": "G2-600",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 9,
+     "title": "Leirbåten: Fasong hjelper",
+     "type": "G2-382",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ca1198b1aacc137f",
+       "760f581d43233930"
+      ],
+      [
+       "28644e3d1ed24312",
+       "9785b92ba06cc5b3"
+      ],
+      [
+       "0480f607d1d50954",
+       "cb2ca7d9bab211d0"
+      ],
+      [
+       "f4501ce4c1f208cb",
+       "846471388a726330"
+      ],
+      [
+       "432c1416b4ee6578",
+       "5ca161d4a9bcc750"
+      ],
+      [
+       "1f5ed9860936fcdc",
+       "1b6257d6b283d3b6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ac980851b5a559fd",
+       "0528d85bfb0eb2cd"
+      ],
+      [
+       "1466772b0d2ec10e",
+       "06755d3ddca97b04"
+      ],
+      [
+       "90dca0e0f705a763",
+       "82cebd3b348420ac"
+      ],
+      [
+       "39b1012474c3de00",
+       "e3c797fee2bcc5e3"
+      ],
+      [
+       "e8c8f210e7a87b7e",
+       "65852e822228ac7e"
+      ],
+      [
+       "925ab7b200eeddbe",
+       "b7d0c2291c057682"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-demokrati",
+   "slug": "vi-bestemmer-sammen-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Min mening, din mening: klasseavtalen",
+     "type": "G2-614",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Flertallet bestemmer. Og de andre?",
+     "type": "G2-747",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lover vi alle følger",
+     "type": "G2-615",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Når en rettighet blir brutt: Hvem sier jeg fra til?",
+     "type": "G2-138",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Korpsets loppemarked: Hvem gjør hva?",
+     "type": "G2-757",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "74ca80879039445d",
+       "c93af0069c6f1ee2"
+      ],
+      [
+       "b7f89b5ac4c57feb",
+       "832ed639b75503dd"
+      ],
+      [
+       "ecee543112fa7af4",
+       "532d1b78baca58e8"
+      ],
+      [
+       "926693762d64b8df",
+       "fe1ef4459629ae42"
+      ],
+      [
+       "217accdcb65c2f3d",
+       "2f45c033be4460af"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "05b8dc95791a332e",
+       "3ff3002c0ebe55d1"
+      ],
+      [
+       "5a0bc712bb4757a5",
+       "3b2ee2ac22f2f4bf"
+      ],
+      [
+       "7c553a48901280a7",
+       "dc40a5e63979fd39"
+      ],
+      [
+       "35d1d6363067bc47",
+       "51f39127011b92d2"
+      ],
+      [
+       "f4ef037692ac09c5",
+       "0f3d087eee87ea1b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-trygg",
+   "slug": "trafikk-brann-og-forstehjelp-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skiltene i trafikken",
+     "type": "G2-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Trygt med buss",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ild: nyttig og farlig",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Brannøvelse på skolen",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "110, 112 eller 113? Når du ringer",
+     "type": "G2-686",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "eed72f303110d4ae",
+       "5c0f190f2072c83b"
+      ],
+      [
+       "b6c747f3db889cc5",
+       "343628215949ec06"
+      ],
+      [
+       "19db45565390057b",
+       "9f9f0d6f851823fe"
+      ],
+      [
+       "fa2223aa8d44035c",
+       "59a341f29a54217c"
+      ],
+      [
+       "9c88f48edd6b8e4f",
+       "885c4105d780eca6"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4f764ce345717245",
+       "2f6ea5f4233e567a"
+      ],
+      [
+       "aac6f596eaa0d31b",
+       "8f0f97ada3f341b6"
+      ],
+      [
+       "fa4a7cd3c2c24799",
+       "76f0ff673e977513"
+      ],
+      [
+       "3519074f9f7b74c9",
+       "32819311709a6d56"
+      ],
+      [
+       "c1b6e6d0a809e62e",
+       "3190cb9c110cef1a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-krle-bygg",
+   "slug": "hellige-steder-divali-og-lys-krle-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kristendom, jødedom og islam: bygg, bok og tegn",
+     "type": "G2-751",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hinduisme og buddhisme: templet",
+     "type": "G2-142",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Divali: Rama og Sita",
+     "type": "G2-144",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Lys i mørket: vinterfester",
+     "type": "G2-620",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "84f8c7f6d7d3493b",
+       "b38e354114d12eaa"
+      ],
+      [
+       "93f2fb2625465641",
+       "8386386b573187b2"
+      ],
+      [
+       "15bcfc20758ec946",
+       "64bd648890fcb632"
+      ],
+      [
+       "3de7865ef3037d22",
+       "39fb55fec7f51890"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "116b83edb847396e",
+       "a1e367aba08894b5"
+      ],
+      [
+       "9ff4253a6f034aed",
+       "6f7a9df14e6e2295"
+      ],
+      [
+       "7e378dd2261cbd11",
+       "ef3d3d8b4aeeee65"
+      ],
+      [
+       "d90048c5ee2a11e1",
+       "6a403145247d588f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-krle-rett-galt",
+   "slug": "den-gylne-regel-krle-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Den gylne regel",
+     "type": "G2-032",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Alle er like mye verdt",
+     "type": "G2-748",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Fortellinger fra Bibelen",
+     "type": "G2-750",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4bcc015a665dd5ab",
+       "498dfd19f1844b1d"
+      ],
+      [
+       "0561d45e3ed1989c",
+       "607f6c0843be303b"
+      ],
+      [
+       "0d83a0aa3515b645",
+       "f3ee54617a972060"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eb5bd9b887961ef2",
+       "419018f47dc23c65"
+      ],
+      [
+       "65712518af8a9fb3",
+       "71b0c221da422fb6"
+      ],
+      [
+       "ec0d4df044e6a015",
+       "a82ebdffb2d2ca16"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-979",
+    "level": 2,
+    "taskA": "dyr",
+    "taskB": "ute",
+    "points": [
+     {
+      "id": "mening",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "grunn",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "hore",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Mene noe og høre på en annen. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-venner",
+   "slug": "venner-og-nettvett-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "En god venn, og bli venner igjen",
+     "type": "G2-810",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Jeg-budskap: Si hva du trenger",
+     "type": "G2-808",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Stopp, tenk, velg",
+     "type": "G2-611",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sladre eller si fra?",
+     "type": "G2-817",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Nettvett: Hva svarer jeg?",
+     "type": "G2-816",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "878ca044193f60c2",
+       "82db076bff8cddda"
+      ],
+      [
+       "f111ddbb98c9a106",
+       "ecfc4f7599fe1880"
+      ],
+      [
+       "5fbbb41366f50747",
+       "f60d0228f90300c6"
+      ],
+      [
+       "bd89c76960193fff",
+       "d24d1a6c34260314"
+      ],
+      [
+       "e8c831048ace88c1",
+       "04084544e8865ccc"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5176d732b302b0dc",
+       "6fbe42df924c0b5a"
+      ],
+      [
+       "2e679e7f8d4be293",
+       "14c70d809e0ee95d"
+      ],
+      [
+       "02e7f61ce81c2f43",
+       "248b10dd9c39df46"
+      ],
+      [
+       "334f6d1e250b19f3",
+       "5d2d3b9612d996cf"
+      ],
+      [
+       "f8c3e4446ff6e6e8",
+       "78534ac058bbed1d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-mange-folk",
+   "slug": "mange-folk-og-hele-verden-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Verdensdelene",
+     "type": "G2-370",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Å vokse opp på ulike steder i verden",
+     "type": "G2-777",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Bananen og T-skjorta på reise",
+     "type": "G2-140",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "De fem nasjonale minoritetene",
+     "type": "G3-040",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8224b4a9ee8032b9",
+       "021906970489ffac"
+      ],
+      [
+       "3c019fd48e40d6b1",
+       "2c02e75763d13518"
+      ],
+      [
+       "21d3c44c8f7e233c",
+       "4e45b64342ccf37d"
+      ],
+      [
+       "738fdf35362578b8",
+       "64cd05151cb0c438"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "4b80223f78fcff35",
+       "181a873ff3a5ad30"
+      ],
+      [
+       "db1e27e8e5eed4ba",
+       "057820cbea153277"
+      ],
+      [
+       "decee4c7b4f8e2b8",
+       "3cc05a57043a42a5"
+      ],
+      [
+       "b15b616730275e7d",
+       "6a5530e68c6aa7a4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-krle-hoytider",
+   "slug": "kirka-monstre-pesach-og-paske-krle-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kirka på stedet vårt",
+     "type": "G2-752",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mønstre i moskeen og stavkirken",
+     "type": "G2-143",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Moses og pesach",
+     "type": "G1-025",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Påskefortellingen",
+     "type": "G1-024",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ec41ef3e7c6d927e",
+       "0acf98193ff6e589"
+      ],
+      [
+       "dc490f1a2a94d1a7",
+       "1c473aa0f0dd5407"
+      ],
+      [
+       "8027a9f269c6c616",
+       "2d70a71f74eac569"
+      ],
+      [
+       "68125fd28e597959",
+       "eef66b1e41337211"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "616be6151c0ced60",
+       "65faef6c71d180f4"
+      ],
+      [
+       "7ce017a5b8113724",
+       "3e1f9c9e4d410a45"
+      ],
+      [
+       "612db372bd60a675",
+       "4deb8b43d7034b19"
+      ],
+      [
+       "e1c9f50c64ae4940",
+       "a15db07202c0e0f7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-for",
+   "slug": "da-besteforeldrene-var-barn-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Fortid, nåtid og framtid",
+     "type": "G2-911",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vi lager en tidslinje",
+     "type": "G2-912",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Slektsgåter: tante, onkel og søskenbarn",
+     "type": "G2-362",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Spørsmål til et gammelt bilde",
+     "type": "G2-625",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hjemme på 1960-tallet",
+     "type": "G2-139",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Oppfinnelser som forandret hverdagen",
+     "type": "G3-736",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Penger før og nå: fra bytte til mobil",
+     "type": "G2-754",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d94f9d4b4e04f075",
+       "c21058e3fa78e013"
+      ],
+      [
+       "c6c4de58465febb5",
+       "24731cbf623f2ae1"
+      ],
+      [
+       "3dc6b2ac932d98df",
+       "93fc844a5e28c2ac"
+      ],
+      [
+       "41a4087f2adef3c8",
+       "80c46e28768a919d"
+      ],
+      [
+       "4ff903e553b7d1e9",
+       "d301cc920076be0f"
+      ],
+      [
+       "e79cf9c61ff617b2",
+       "d6828b73f9c1ff00"
+      ],
+      [
+       "5259f4c4b42be59b",
+       "f496de2c1e7767b9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "f6f139d4d24f5be5",
+       "be3e953946fc7acf"
+      ],
+      [
+       "b604dd23cfb9353b",
+       "f62fafd008ff3d4a"
+      ],
+      [
+       "68ab353b2f513c76",
+       "66db1e83ce36e4ff"
+      ],
+      [
+       "6246bed4b91f3658",
+       "e512a3a0136e093a"
+      ],
+      [
+       "76d9dd58d23bba94",
+       "61881da3063df19b"
+      ],
+      [
+       "965f7fdcb5a87e70",
+       "8845d809fcaa1dcc"
+      ],
+      [
+       "be5b1a46a8d12609",
+       "355e9028c8f8632f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-kart",
+   "slug": "kart-over-norge-og-norden-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Himmelretningene",
+     "type": "G2-369",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Landskapet som modell",
+     "type": "G2-588",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Norge og Norden på kartet",
+     "type": "G2-028",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Naturlandskap og kulturlandskap",
+     "type": "G2-753",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f306f4931ed354ec",
+       "8f62be6853bd3e17"
+      ],
+      [
+       "e97e6a8b4398cd89",
+       "67fcfab03d3d57e4"
+      ],
+      [
+       "237914054f36f726",
+       "fe59a1695291a015"
+      ],
+      [
+       "915a350c27afc9dc",
+       "e2aee86443e91496"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c688348f49ed70af",
+       "08407262239875fd"
+      ],
+      [
+       "ed5543312d3260d1",
+       "b35fb75d3c8cbaab"
+      ],
+      [
+       "9a9900fc64f84159",
+       "5465f2c813dccca1"
+      ],
+      [
+       "b47bd0ace2e577d1",
+       "e03b405571b0eabf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G2-833",
+    "level": 2,
+    "taskA": "vindu",
+    "taskB": "dor",
+    "points": [
+     {
+      "id": "retning",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ruter",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tilbake",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Følge og fortelle en rute. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert)."
+    }
+   }
+  },
+  {
+   "unit": "no2-sam-penger-miljo",
+   "slug": "penger-forbruk-og-miljo-2-trinn",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ukepengene: Har jeg nok?",
+     "type": "G2-676",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lage, selge og kjøpe",
+     "type": "G2-835",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Reklamedetektiven",
+     "type": "G2-677",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Bruke mindre, bruke om igjen, sortere",
+     "type": "G2-885",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Spor av mennesker i nærmiljøet",
+     "type": "G2-141",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Ren luft: Hva gjør lufta skitten?",
+     "type": "G2-900",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "50d5f435006dc96b",
+       "3e99d56eb3e41e13"
+      ],
+      [
+       "36abca20b684d253",
+       "52d5d2d456a9f4ef"
+      ],
+      [
+       "bee485e27159bc5f",
+       "4db65c38b72d2892"
+      ],
+      [
+       "255c4e021e402619",
+       "4279fa10b47d3f85"
+      ],
+      [
+       "b6e79a0fb0aef9de",
+       "b58873a723e3e9b4"
+      ],
+      [
+       "9948c1267859acf5",
+       "d0489dbc228e461c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c8fbad5fa115c7ad",
+       "8e7effa160b70dda"
+      ],
+      [
+       "154c50c1af713da8",
+       "2a1f7ab337048112"
+      ],
+      [
+       "42d38d27cb8fe75f",
+       "9d528c9982bd7bf0"
+      ],
+      [
+       "5a371c75c43ed19f",
+       "3d409c42a43b2ffd"
+      ],
+      [
+       "dcddacc2f9fe1090",
+       "9ee8c7ec9f9ed1f2"
+      ],
+      [
+       "9185df6d31563377",
+       "c9e0c07a261b96f5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0

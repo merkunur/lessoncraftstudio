@@ -1907,6 +1907,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:numbers-in-play-nature-music": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:quick-look-say-how": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3541,6 +3551,16 @@
    ],
    "by": "authored"
   },
+  "3:double-halve-two-digit": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4035,6 +4055,16 @@
    "rows": [
     {
      "id": "K10.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:coordinate-points": {
+   "rows": [
+    {
+     "id": "K14.A",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -11857,6 +11887,31 @@
    ],
    "by": "authored"
   },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.15.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.15.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.22.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:light-helps-us-see": {
    "rows": [
     {
@@ -11988,6 +12043,21 @@
    ],
    "by": "authored"
   },
+  "K:what-my-body-does": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.17.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:joints-where-i-bend": {
    "rows": [
     {
@@ -12087,6 +12157,36 @@
     },
     {
      "id": "JK.K.OJW.9.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:from-the-farm-not-the-factory": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.13.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.13.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.13.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.16.4",
      "rel": "teaches",
      "grade": "K"
     }
@@ -12212,6 +12312,21 @@
     },
     {
      "id": "JK.K.OJW.11.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:when-the-earth-moves": {
+   "rows": [
+    {
+     "id": "KD48",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.10.3",
      "rel": "teaches",
      "grade": "K"
     }
@@ -12408,6 +12523,31 @@
     },
     {
      "id": "JK.K.OJW.16.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:people-and-animal-bodies": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.17.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.16.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.16.2",
      "rel": "teaches",
      "grade": "K"
     }
@@ -12623,6 +12763,31 @@
    ],
    "by": "authored"
   },
+  "K:sun-day-night-seasons": {
+   "rows": [
+    {
+     "id": "KD46",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.11.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.11.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.20.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:sky-objects": {
    "rows": [
     {
@@ -12785,6 +12950,31 @@
     {
      "id": "JK.K.OJW.22.3",
      "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-travels": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.13.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.13.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.4.3",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -13024,6 +13214,51 @@
    ],
    "by": "authored"
   },
+  "K:from-egg-to-chick": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.18.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.18.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.18.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.18.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-things-are-for": {
    "rows": [
     {
@@ -13109,6 +13344,26 @@
     {
      "id": "JK.K.REK.16.2",
      "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:crane-and-hinge": {
+   "rows": [
+    {
+     "id": "KD44",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.24.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.23.3",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -15206,6 +15461,41 @@
    ],
    "by": "authored"
   },
+  "3:meadow-birds": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:wadden-sea-tides": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD50",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:living-thing-id-card": {
    "rows": [
     {
@@ -15368,6 +15658,26 @@
     },
     {
      "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:drinking-water": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD44",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD48",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -16308,6 +16618,26 @@
    ],
    "by": "authored"
   },
+  "K:our-country-on-the-map": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.12.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.14.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:what-is-this-place-like": {
    "rows": [
     {
@@ -16343,6 +16673,31 @@
     },
     {
      "id": "JK.K.REK.15.5",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:free-time": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.6.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.6.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.3.2",
      "rel": "prepares",
      "grade": "K"
     }
@@ -16424,6 +16779,36 @@
    ],
    "by": "authored"
   },
+  "K:everyone-in-our-group": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.11.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.12.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.3.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.4.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:family": {
    "rows": [
     {
@@ -16434,6 +16819,31 @@
     {
      "id": "JK.K.OJW.21.4",
      "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:my-groups": {
+   "rows": [
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.11.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.2.9",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.5.1",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -16519,6 +16929,26 @@
     },
     {
      "id": "JK.K.OJW.9.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:sinterklaas-feast": {
+   "rows": [
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.9.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.4",
      "rel": "teaches",
      "grade": "K"
     }
@@ -16774,6 +17204,36 @@
     },
     {
      "id": "JK.K.OJW.5.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.6.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.5.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.6.1",
      "rel": "teaches",
      "grade": "K"
     }
@@ -17359,6 +17819,52 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:moving-house": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.REK.13.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:emergency-numbers": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.6.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
   },
   "1:map-key": {
    "rows": [
@@ -19199,6 +19705,76 @@
    ],
    "by": "authored"
   },
+  "3:dutch-provinces": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:dutch-capitals-and-waters": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:neighbours-and-europe": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kingdom-in-the-caribbean": {
+   "rows": [
+    {
+     "id": "KD50",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:our-district": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19326,6 +19902,51 @@
     {
      "id": "KD49",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:polder-and-mill": {
+   "rows": [
+    {
+     "id": "KD48",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD52",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD44",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:flood-1953-delta-works": {
+   "rows": [
+    {
+     "id": "KD48",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -19475,6 +20096,26 @@
     {
      "id": "KD53",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:war-and-liberation": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -19634,6 +20275,26 @@
    ],
    "by": "authored"
   },
+  "3:child-labour-law": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD36",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:mass-production-and-resources": {
    "rows": [
     {
@@ -19643,6 +20304,21 @@
     },
     {
      "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:rotterdam-port": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD50",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -19831,6 +20507,31 @@
    ],
    "by": "authored"
   },
+  "3:hunebedden": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD51",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:megalith-graves": {
    "rows": [
     {
@@ -19856,6 +20557,41 @@
     {
      "id": "KD52",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:romans-along-the-rhine": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD53",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:knights-and-castles": {
+   "rows": [
+    {
+     "id": "KD52",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -20498,6 +21234,26 @@
     {
      "id": "JK.K.OJW.19.1",
      "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:visit-the-doctor": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.19.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.5.3",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -22089,6 +22845,16 @@
    ],
    "by": "authored"
   },
+  "3:cycling-priority-rules": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:cycling-signs-and-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -22477,6 +23243,26 @@
     },
     {
      "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:love-and-relationships": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD34",
      "rel": "prepares",
      "grade": "1-8"
     }
@@ -22980,6 +23766,36 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.13.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.13.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.9.8",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.13.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:put-materials-back": {
    "rows": [
     {
@@ -23096,6 +23912,86 @@
     {
      "id": "JK.K.SEO.12.1",
      "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:stop-think-do": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.8.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.8",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.9",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:being-in-love": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.3.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.3.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.3.4",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.12.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.14.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.7.2",
+     "rel": "prepares",
      "grade": "K"
     }
    ],
@@ -23305,6 +24201,252 @@
     },
     {
      "id": "JK.K.SEO.6.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:a-new-situation": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.6.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.10",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:compliments": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.4.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.10.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.OJW.2.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.1.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.11.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.11.7",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.12.2",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:face-voice-body": {
+   "rows": [
+    {
+     "id": "JK.K.SEO.4.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.10.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.12.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.4.1",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.2.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.3.5",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:make-it-together": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD55",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.5.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.8",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.5.9",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.2.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.4.10",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.4.8",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.SEO.1.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.3.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.4",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.1.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.SEO.8.2",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.OJW.1.1",
      "rel": "teaches",
      "grade": "K"
     }

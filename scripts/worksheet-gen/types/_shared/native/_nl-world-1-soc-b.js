@@ -59,7 +59,7 @@ module.exports = (K) => {
     ins: ['Bel je 112? Kruis aan. Schrijf je naam en het nummer van thuis op.', 'Bel je 112? Kruis aan. Wat zeg je aan de telefoon? Vul je kaart in.', 'Wat zeg je aan de telefoon? Schrijf 1 tot en met 4. Vul je kaart in.'],
     how: 'Vraag het telefoonnummer van tevoren aan de ouders. Oefen het gesprek met een speelgoedtelefoon, nooit met een echte. Laat het kind de ingevulde kaart mee naar huis nemen.',
     know: '112 is voor als elke seconde telt: brand, een ongeluk, iemand die niet wakker wordt. De telefonist vraagt: politie, brandweer of ambulance? En: waar bent u? Hang niet zelf op.',
-    safe: 'Is er een volwassene? Dan belt die. Ben je alleen, dan bel jij. Iemand in het ijs? Ga zelf nooit het ijs op. Bel nooit 112 voor de grap. Een ingevulde kaart met naam en nummer hang je niet zichtbaar in de klas.',
+    safe: 'Is er een volwassene die kan bellen? Dan belt die. Ben je alleen, of kan de volwassene het niet, dan bel jij. Iemand in het ijs? Ga zelf nooit het ijs op. Bel nooit 112 voor de grap. Een ingevulde kaart met naam en nummer hang je niet zichtbaar in de klas.',
     lv: (lv, c) => {
       const G = [['6:feuappart', 'Er is brand in huis.'], ['k:medvetslos', 'Iemand wordt niet wakker.'], ['k:isvak', 'Iemand is door het ijs gezakt.'], ['!ongeluk', 'Er is een groot ongeluk op straat.']], S = [['k:tappat', 'Mijn beer is gevallen.'], ['k:hungrig', 'Ik heb honger.'], ['k:bruten', 'Mijn speelgoed is stuk.']];
       const GE = [['', 'Ik toets 112.', '112 toetsen'], ['', 'Ik zeg wie ik nodig heb: politie, brandweer of ambulance.', 'wie nodig'], ['', 'Ik zeg waar ik ben en wat er is gebeurd.', 'waar en wat'], ['', 'Ik luister en hang niet zelf op.', 'luisteren']];

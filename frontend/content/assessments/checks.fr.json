@@ -19412,6 +19412,20 @@
      "title": "Ombres et images cachées",
      "type": "K-069",
      "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Quelle image manque dans le tableau ?",
+     "type": "K-068",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Copier un dessin case par case",
+     "type": "K-286",
+     "tasks": 2
     }
    ],
    "notCovered": [
@@ -19419,7 +19433,7 @@
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "0c104d44dc8eca84",
@@ -19432,6 +19446,14 @@
       [
        "34f62f2e388d816d",
        "ad2ee4ef6ea70187"
+      ],
+      [
+       "5d27425b128e8e6f",
+       "589ff7ba856e0a35"
+      ],
+      [
+       "f7af3dafbf5c4956",
+       "a6a5c1dcf2a1f3b1"
       ]
      ],
      "pos": [
@@ -19442,6 +19464,14 @@
       [
        2,
        1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
       ],
       [
        2,
@@ -19460,9 +19490,25 @@
       [
        "own · 1",
        "own · 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0
@@ -19478,33 +19524,49 @@
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
-       "ca600a86ab33fcff",
-       "5e3cb2f3762432e2"
+       "5e3cb2f3762432e2",
+       "ca600a86ab33fcff"
       ],
       [
-       "640fd65e62f439c6",
-       "dc69fe43eeec2fe0"
+       "dc69fe43eeec2fe0",
+       "640fd65e62f439c6"
       ],
       [
-       "7c3c91ecfe7cbe2d",
-       "c58ceb3fbe5356a8"
+       "0b1ca0c5e8b98eaf",
+       "0eb92ce532b063e6"
+      ],
+      [
+       "361f4eaa7f93dd37",
+       "d7d389aefbe0a476"
+      ],
+      [
+       "fa0bc58e79431938",
+       "51d940fc1c7bdc7d"
       ]
      ],
      "pos": [
       [
-       1,
-       0
-      ],
-      [
-       2,
+       0,
        1
       ],
       [
        1,
-       0
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
       ]
      ],
      "kinds": [
@@ -19519,9 +19581,25 @@
       [
        "own · 1",
        "own · 1"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
       ]
      ],
      "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
       [
        0,
        0

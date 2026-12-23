@@ -5,7 +5,7 @@
  * to native/_sv-p-themes-modes-b.js (make(bank, kit)) and has its pages, without a change in a type file.
  */
 'use strict';
-const lbl = { adult: 'Till den vuxna', how: 'Så gör ni', read: 'Läs högt', key: 'Facit', talk: 'Prata om det', think: 'Tänk på' };
+const lbl = { adult: 'Till den vuxna', how: 'Så gör ni', read: 'Läs högt', key: 'Så kan det bli', talk: 'Prata om det', think: 'Tänk på' };
 module.exports = {
   lbl,
   dag: [

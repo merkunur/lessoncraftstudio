@@ -121,7 +121,8 @@ function makeLitWordBuild(cfg) {
       return {
         bodyHtml:
           `<style>${SCOPED_CSS}</style>` +
-          `<div class="lit-wb"><div class="lit-wb-grid" style="grid-template-columns:repeat(${cols},auto)">` +
+          // (nl-defects) four cards of 158 px with 24 px between them are wider than the 675 px body: the outer cards ran to the paper edge
+          `<div class="lit-wb"><div class="lit-wb-grid" style="grid-template-columns:repeat(${cols},auto)${cols === 4 && String(locale || '').slice(0, 2) === 'nl' ? ';column-gap:12px' : ''}">` +
           `${cards}</div></div>`,
         meta: {
           mode: this.mode,

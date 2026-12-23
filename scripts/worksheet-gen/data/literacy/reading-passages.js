@@ -215,10 +215,10 @@ const READING_PASSAGES = {
     {
       "id": "rainy-school-day",
       "title": "A Rainy School Day",
-      "text": "It rains and rains on Monday morning. The children cannot go out for break, so the teacher opens the big game cupboard. Sam and Lena build a tall tower out of blocks, and two girls paint pictures of the rain. When the bell rings, nobody wants to stop. Maybe rainy days are not so bad after all, Sam thinks.",
+      "text": "It rains and rains on Monday morning. The children cannot go out for recess, so the teacher opens the big game cabinet. Sam and Lena build a tall tower out of blocks, and two girls paint pictures of the rain. When the bell rings, nobody wants to stop. Maybe rainy days are not so bad after all, Sam thinks.",
       "questions": [
         {
-          "q": "Why do the children stay inside at break?",
+          "q": "Why do the children stay inside at recess?",
           "choices": [
             "it is raining",
             "it is too cold",

@@ -204,6 +204,8 @@ for (const g of GRADES) for (const s of SUBJECTS) {
   // (the END check of a grade and subject is built first, then the middle, then the beginning: a check keeps clear of the
   // boxes of the checks built before it where the pool allows, and the end check of the year should have the first pick)
   for (const t of BUILD_ORDER) {
+    // (nl-units-world-1, 2026-12-23) the check of the beginning of groep 3 in the world subjects waits for the year of groep 2: its parts come from that year's end
+    if (t === 'beginning' && loc === 'nl' && g === '1' && /^(science|social)$/.test(s) && !planOf('K', s)) continue;
     const id = 'year-' + g.toLowerCase() + '-' + s + '-' + t;
     const c = { id, grade: g, subject: s, time: t, slug: SL.of(SLUG_GRADE[g], SLUG_SUBJECT[s]), plan: plan.id };
     if (t === 'end') { const e = endOf(plan); c.parts = e.parts; if (e.left.length) c.left = e.left; }

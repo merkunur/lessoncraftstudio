@@ -44,8 +44,8 @@
   },
   "1:doubles-halves": {
    "say": "« Un double, c'est deux fois le même nombre. Regardez les images de chaque côté des pointillés : il y en a autant. Écrivez combien cela fait en tout. »",
-   "first": "Montrez trois doigts à chaque main : « Trois et encore trois, six. Le double de 3, c'est 6. » Écrivez 3 + 3 = 6. Faites la première carte ensemble.",
-   "stuck": "L'élève compte un côté, garde ce nombre dans la tête et continue de l'autre côté. Pour les doubles après 5, il pense à 5 + 5 = 10 et ajoute le reste.",
+   "first": "Levez un doigt à chaque main : « Un et encore un, deux. Le double de 1, c'est 2. » Écrivez 1 + 1 = 2. Faites la première carte ensemble.",
+   "stuck": "L'élève compte un côté, garde ce nombre dans la tête et continue de l'autre côté. Quand il y a plus de cinq images d'un côté, il lève ses doigts : une main entière de chaque côté, cela fait déjà dix.",
    "byType": {
     "G1-298": {
      "say": "« Un double, c'est deux fois le même nombre. Cette fois, il n'y a pas d'images : cherchez dans votre tête et écrivez le résultat. »",
@@ -53,7 +53,7 @@
      "stuck": "L'élève peut dessiner des points dans le cadre, deux fois le même nombre. Pour 7 + 7, il pense à 5 + 5, puis à 2 + 2."
     },
     "G1-288": {
-     "say": "« La moitié, c'est quand on partage en deux parts égales : autant pour l'un que pour l'autre. Partagez chaque groupe et écrivez combien il y en a dans une part. »",
+     "say": "« La moitié, c'est quand on partage en deux parts égales : autant pour l'un que pour l'autre. Partagez chaque groupe et écrivez combien il y en a dans chaque part. »",
      "first": "Dessinez six points au tableau. « Un pour toi, un pour moi… » Reliez-les deux par deux ou séparez-les par un trait : trois de chaque côté. « La moitié de 6, c'est 3. » Faites le premier groupe ensemble.",
      "stuck": "L'élève barre une image pour l'un, une image pour l'autre, jusqu'à la dernière. Il compte ensuite une seule part et vérifie avec le double."
     }
@@ -102,6 +102,16 @@
      "say": "« Aujourd'hui, uniquement des soustractions. Calculez dans votre tête et écrivez le résultat. Si l'une d'elles ne vient pas, passez à la suivante et revenez-y à la fin. »",
      "first": "Écrivez 14 − 6 au tableau. Montrez le chemin par 10 : « Quatorze moins quatre, dix. Encore deux à enlever : huit. » Faites les deux premiers calculs ensemble.",
      "stuck": "L'élève demande : « Combien faut-il ajouter au petit nombre pour arriver au grand ? » Il peut tracer une droite avec 10 au milieu et y faire ses sauts."
+    },
+    "G1-216": {
+     "say": "« Aujourd'hui, uniquement des additions. Calculez dans votre tête et écrivez le résultat. Si l'une d'elles ne vient pas, passez à la suivante et revenez-y à la fin. »",
+     "first": "Écrivez 8 + 7 au tableau. Des élèves disent comment ils ont trouvé : avec le double de 7, ou en passant par 10. Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève part du plus grand nombre et avance. Quand il passe 10, il s'y arrête : 9 + 5, c'est 9 + 1 + 4. Les doigts sont permis."
+    },
+    "G1-214": {
+     "say": "« Calculez dans votre tête et écrivez le résultat. Regardez bien le signe : plus ou moins. Si un calcul ne vient pas, passez au suivant et revenez-y à la fin. »",
+     "first": "Écrivez deux calculs au tableau, par exemple 7 + 3 et 9 − 1. Des élèves disent comment ils ont trouvé : avec un double, avec 10, avec les doigts. Faites les deux premiers calculs ensemble.",
+     "stuck": "Pour plus, l'élève part du plus grand nombre et avance. Pour moins, il recule, ou il demande : « Combien faut-il pour aller du petit au grand ? » Les doigts sont permis."
     }
    }
   },
@@ -186,8 +196,8 @@
     },
     "G1-565": {
      "say": "« On enlève des dizaines entières. Chaque barre vaut dix. Barrez autant de barres qu'il faut, puis écrivez combien il reste. »",
-     "first": "Dessinez cinq barres au tableau, écrivez 50 − 20. « Vingt, c'est deux barres. » Un élève les barre. « Il reste trois barres, trente. » Faites le premier calcul de la fiche ensemble.",
-     "stuck": "L'élève dit le nombre à enlever en dizaines avant de barrer : quarante, quatre barres. Il compte ensuite les barres qui restent de dix en dix."
+     "first": "Dessinez neuf barres au tableau, écrivez 90 − 40. « Quarante, c'est quatre barres. » Un élève les barre. « Il reste cinq barres, cinquante. » Faites le premier calcul de la fiche ensemble.",
+     "stuck": "L'élève dit le nombre à enlever en dizaines avant de barrer : vingt, deux barres. Il compte ensuite les barres qui restent de dix en dix."
     }
    }
   },
@@ -378,7 +388,7 @@
   },
   "2:arrays": {
    "say": "« Les images sont bien rangées. Combien y a-t-il de lignes ? Combien d'images dans chaque ligne ? Le premier nombre dit les lignes, le deuxième dit combien il y en a dans chacune. Écrivez le total. »",
-   "first": "Dessinez au tableau trois lignes de cinq points. Dites : « Trois lignes de cinq : cinq, dix, quinze. » Écrivez 3 × 5 = 15 et lisez « trois fois cinq ». Faites le premier exercice ensemble.",
+   "first": "Dessinez au tableau deux lignes de cinq points. Dites : « Deux lignes de cinq : cinq, dix. » Écrivez 2 × 5 = 10 et lisez « deux fois cinq ». Faites le premier exercice ensemble.",
    "stuck": "L'élève glisse une feuille et découvre une ligne à la fois en ajoutant. Il peut écrire le total au bout de chaque ligne.",
    "byType": {
     "G2-212": {
@@ -408,7 +418,14 @@
   "2:compare-lengths": {
    "say": "« Il y a deux objets, chacun posé sur des carreaux. Mesurez l'un, puis l'autre. De combien le plus long dépasse-t-il l'autre ? Écrivez seulement cette différence. »",
    "first": "Posez deux bandes de papier l'une au-dessus de l'autre au tableau, bien alignées à gauche. Montrez le morceau qui dépasse : « C'est lui que l'on cherche. » Faites le premier exercice ensemble.",
-   "stuck": "L'élève écrit la longueur de chaque objet à côté, puis part du plus petit nombre et avance jusqu'au plus grand. Rappelez-lui : on n'écrit pas la longueur, mais l'écart."
+   "stuck": "L'élève écrit la longueur de chaque objet à côté, puis part du plus petit nombre et avance jusqu'au plus grand. Rappelez-lui : on n'écrit pas la longueur, mais l'écart.",
+   "byType": {
+    "G2-518": {
+     "say": "« Lisez le problème. Complétez le schéma en barres : la plus grande longueur va dans la barre du haut, et un point d'interrogation prend la place de ce que l'on cherche. Écrivez ensuite le calcul et la réponse. »",
+     "first": "Racontez : « Un ruban mesure 30 cm, j'en coupe 12 cm. » Dessinez au tableau une longue barre, 30, et dessous une barre partagée en deux, 12 et « ? ». La classe trouve le calcul : 30 − 12. Faites le premier problème ensemble.",
+     "stuck": "Demandez : « Quelle est la plus grande longueur ? La connaît-on ? » Si on la connaît, on enlève ; si on la cherche, on ajoute. L'élève écrit l'unité à côté de la réponse."
+    }
+   }
   },
   "2:compare-order-3-digit": {
    "say": "« Deux nombres se font face. Lequel est le plus grand ? Regardez d'abord les centaines, puis les dizaines, puis les unités. Entourez le bon signe. »",
@@ -424,7 +441,7 @@
   },
   "2:equal-groups-times": {
    "say": "« Dans chaque groupe, il y a autant d'images. Combien y a-t-il de groupes ? Combien d'images dans chacun ? La multiplication le dit déjà : trouvez le total. »",
-   "first": "Dessinez au tableau trois ronds avec deux points dans chacun. Écrivez 2 + 2 + 2 = 6, puis 3 × 2 = 6. Lisez : « Trois fois deux. » Faites le premier exercice ensemble.",
+   "first": "Dessinez au tableau cinq ronds avec deux points dans chacun. Écrivez 2 + 2 + 2 + 2 + 2 = 10, puis 5 × 2 = 10. Lisez : « Cinq fois deux. » Faites le premier exercice ensemble.",
    "stuck": "L'élève compte un groupe, puis ajoute groupe après groupe en les touchant. Il peut écrire l'addition sous les images avant de finir la multiplication.",
    "byType": {
     "G2-213": {
@@ -566,7 +583,7 @@
    "stuck": "L'élève souligne le chiffre des unités et écrit les deux dizaines voisines. Avec un nombre à trois chiffres, les centaines ne le gênent pas : il garde le début et regarde la fin."
   },
   "2:share-and-group": {
-   "say": "« Il faut partager pour que chacun ait autant. Mettez un dans chaque bac, puis encore un dans chaque bac, jusqu'à ce qu'il ne reste rien. Combien y en a-t-il dans un bac ? »",
+   "say": "« Il faut partager pour que chacun ait autant. Mettez-en un dans chaque bac, puis encore un dans chaque bac, jusqu'à ce qu'il ne reste rien. Combien y en a-t-il dans un bac ? »",
    "first": "Partagez six jetons entre deux élèves : « Un pour toi, un pour toi … » Demandez : « Chacun en a combien ? » Faites le premier partage ensemble, en barrant chaque image donnée.",
    "stuck": "L'élève barre une image et dessine un rond dans un bac, puis passe au bac suivant. À la fin, il compte un seul bac et vérifie que les autres en ont autant."
   },
@@ -582,7 +599,7 @@
     },
     "G2-162": {
      "say": "« Un euro, c'est 100 centimes. On compte d'abord les euros, puis les centimes, et on échange dès que l'on a 100 centimes. »",
-     "first": "Dessinez une pièce de 2 €, une de 50 c et une de 20 c. « Deux euros soixante-dix. » Ajoutez une autre pièce de 50 c : cela fait 120 centimes, donc encore un euro. Écrivez 3 € 20 c.",
+     "first": "Dessinez une pièce de 2 €, une de 50 c et une de 20 c. « Deux euros soixante-dix. » Ajoutez une autre pièce de 50 c : cela fait 120 centimes, donc encore un euro. Écrivez 3 € 20 c. Lisez ensuite la consigne : que faut-il écrire, et que faut-il entourer ?",
      "stuck": "L'élève barre les pièces comptées et tient deux colonnes, les euros et les centimes. Il cherche des pièces qui font ensemble 100 centimes."
     }
    }
@@ -701,7 +718,7 @@
   },
   "3:division-sharing": {
    "say": "« On partage le tas entre les bacs : chacun doit en recevoir autant. Distribuez les images une par une, puis écrivez combien il y en a dans un bac. »",
-   "first": "Partagez douze jetons entre quatre élèves, un par un. « Chacun en a trois : 12 ÷ 4 = 3. » Dites aussi : « Quatre fois trois égale douze. » Faites le premier partage ensemble.",
+   "first": "Partagez quinze jetons entre trois élèves, un par un. « Chacun en a cinq : 15 ÷ 3 = 5. » Dites aussi : « Trois fois cinq égale quinze. » Faites le premier partage ensemble.",
    "stuck": "L'élève barre une image et fait un point dans un bac, à tour de rôle. Il peut aussi chercher dans la table : combien de fois le nombre de bacs pour arriver au total ?"
   },
   "3:elapsed-duration": {
@@ -717,7 +734,14 @@
   "3:fraction-unit-build": {
    "say": "« Une forme est coupée en parts égales. En bas, écrivez combien il y a de parts en tout. En haut, écrivez combien de parts sont coloriées. »",
    "first": "Dessinez au tableau un rectangle en cinq parts et coloriez-en trois : « Trois parts sur cinq : trois cinquièmes. » Écrivez 3/5, le 5 en bas. Faites la première fraction ensemble.",
-   "stuck": "L'élève commence toujours par le nombre du bas : il compte toutes les parts, coloriées ou non. Ensuite, il lit la fraction tout haut."
+   "stuck": "L'élève commence toujours par le nombre du bas : il compte toutes les parts, coloriées ou non. Ensuite, il lit la fraction tout haut.",
+   "byType": {
+    "G3-316": {
+     "say": "« La fraction est écrite, à vous de colorier. Le nombre du bas dit en combien de parts égales la forme est coupée. Le nombre du haut dit combien de parts il faut colorier. »",
+     "first": "Dessinez au tableau un rectangle en cinq parts et écrivez 3/5 à côté : « Trois cinquièmes. Cinq parts en tout, j’en colorie trois. » Coloriez-les avec la classe, puis faites la première fraction ensemble.",
+     "stuck": "L’élève vérifie d’abord que la forme a autant de parts que le nombre du bas. Il montre ensuite du doigt les parts à colorier en les comptant, puis il colorie."
+    }
+   }
   },
   "3:logic-grids": {
    "say": "« Quatre enfants, quatre images : chacun en a une seule. Lisez les indices un par un, barrez sur la grille ce qui est impossible et cochez ce qui est sûr. »",
@@ -821,12 +845,12 @@
     "G3-365": {
      "say": "« C'est la table de 5, dans l'ordre. Écrivez les résultats dans les cases, puis regardez-les bien : que remarquez-vous à la fin des nombres ? »",
      "first": "Comptez ensemble de 5 en 5 jusqu'à 50, une main ouverte à chaque nombre. Demandez : « Par quoi se terminent-ils ? Par 0 ou par 5. » Faites les deux premiers calculs ensemble.",
-     "stuck": "L'élève lève un doigt par bond de 5 : quatre doigts, 5, 10, 15, 20. Il peut aussi partir du résultat du dessus et ajouter 5."
+     "stuck": "L'élève lève un doigt par bond de 5 : quatre doigts, 5, 10, 15, 20. Il peut aussi partir d'un résultat voisin et ajouter ou enlever 5."
     },
     "G3-364": {
      "say": "« C'est la table de 2 : ce sont les doubles, que vous connaissez depuis longtemps. Écrivez les résultats dans les cases. »",
-     "first": "Dites ensemble les doubles de 1 à 10. Écrivez 6 × 2 = 6 + 6 = 12 au tableau. Demandez : « Que remarquez-vous ? Tous les résultats sont pairs. » Faites les deux premiers calculs ensemble.",
-     "stuck": "L'élève ajoute le nombre à lui-même. Il peut aussi partir du résultat du dessus et ajouter 2."
+     "first": "Dites ensemble les doubles de 1 à 10. Écrivez 2 × 11 = 11 + 11 = 22 au tableau. Demandez : « Que remarquez-vous ? Tous les résultats sont pairs. » Faites les deux premiers calculs ensemble.",
+     "stuck": "L'élève ajoute le nombre à lui-même. Il peut aussi partir du résultat d'avant et ajouter 2."
     },
     "G3-407": {
      "say": "« Dans cette table, on multiplie le nombre du début de la ligne par celui du haut de la colonne. Le résultat s'écrit là où ils se rencontrent. Complétez les cases vides. »",
@@ -837,6 +861,36 @@
      "say": "« Certains résultats servent tout le temps, on les apprend par cœur : des doubles, des moitiés, et les façons de faire 60 et 100. »",
      "first": "Demandez combien de quarts d'heure il y a dans une heure, puis combien de fois 25 dans 100. Écrivez les deux multiplications au tableau. Faites ensuite les deux premiers calculs ensemble.",
      "stuck": "L'élève part d'un résultat qu'il connaît et double ou partage en deux : 2 × 15, 30, donc 4 × 15, 60. Il peut noter son chemin à côté."
+    },
+    "G3-358": {
+     "say": "« Écrivez les résultats que vous connaissez déjà par cœur. Pour les autres, partez d'une multiplication que vous savez et ajoutez ou enlevez un groupe. »",
+     "first": "Récitez ensemble une table que la classe connaît. Puis demandez : « Comment trouver 6 × 11 si je sais 6 × 10 ? » 60 et encore 6 : 66. Faites les deux premiers calculs ensemble.",
+     "stuck": "L’élève peut retourner la multiplication : 2 × 9, c’est comme 9 × 2. S’il ne sait plus, il passe et revient à la fin."
+    },
+    "G3-366": {
+     "say": "« C’est la table de 10. Écrivez les résultats dans les cases, puis regardez-les bien : que devient le chiffre des unités ? »",
+     "first": "Comptez ensemble de 10 en 10 jusqu’à 100. Écrivez 12 × 10 : « Douze dizaines, 120. » Demandez pourquoi : chaque unité est devenue une dizaine. Faites les deux premiers calculs ensemble.",
+     "stuck": "L’élève dit le calcul en dizaines : six fois dix, six dizaines, soixante. Il peut poser des barres de dix, ou dessiner des traits, et les compter."
+    },
+    "G3-367": {
+     "say": "« C’est la table de 3. Écrivez d’abord les résultats que vous savez par cœur. Pour les autres, partez du résultat d’avant et ajoutez 3. »",
+     "first": "Comptez ensemble de 3 en 3 jusqu’à 30. Puis demandez : « Comment trouver 3 × 11 si je sais 3 × 10 ? » 30 et encore 3 : 33. Faites les deux premiers calculs ensemble.",
+     "stuck": "L’élève dit le double, puis ajoute encore une fois le nombre : pour 3 × 12, 24 et 12, 36. Il vérifie que les résultats avancent de 3 en 3."
+    },
+    "G3-368": {
+     "say": "« C’est la table de 4 : multiplier par 4, c’est doubler deux fois. Écrivez d’abord les résultats que vous savez par cœur. »",
+     "first": "Écrivez 4 × 11 au tableau : « Le double de 11, 22 ; encore le double, 44. » Faites les deux premiers calculs ensemble, de la même façon.",
+     "stuck": "L’élève écrit le double du nombre, puis le double de ce double. Il compare avec le résultat voisin : il y a toujours 4 d’écart."
+    },
+    "G3-402": {
+     "say": "« C’est la table de 6. Écrivez d’abord les résultats que vous savez par cœur. Pour les autres, partez du résultat d’avant et ajoutez 6. »",
+     "first": "Comptez ensemble de 6 en 6 jusqu’à 30. Puis demandez : « Comment trouver 6 × 11 si je sais 6 × 10 ? » 60 et encore 6 : 66. Faites les deux premiers calculs ensemble.",
+     "stuck": "L’élève peut retourner la multiplication et se servir d’une table qu’il connaît : 6 × 2, c’est comme 2 × 6. S’il ne sait plus, il passe et revient à la fin."
+    },
+    "G3-403": {
+     "say": "« C’est la table de 7. Écrivez d’abord les résultats que vous savez par cœur. Pour les autres, partez d’un résultat voisin et ajoutez ou enlevez 7. »",
+     "first": "Comptez ensemble de 7 en 7 jusqu’à 35. Puis demandez : « Comment trouver 11 × 7 si je sais 10 × 7 ? » 70 et encore 7 : 77. Faites les deux premiers calculs ensemble.",
+     "stuck": "L’élève peut retourner la multiplication et se servir d’une table qu’il connaît : 7 × 2, c’est comme 2 × 7. S’il ne sait plus, il passe et revient à la fin."
     }
    }
   },
@@ -862,7 +916,7 @@
    "byType": {
     "K-022": {
      "say": "« Un nombre s'est caché entre deux autres. Dites le premier et comptez jusqu'au dernier : quel nombre avez-vous dit entre les deux ? Écrivez-le dans la case du milieu. »",
-     "first": "Écrivez au tableau 3, une case vide, 5. Comptez ensemble à partir de 3 : « Trois, quatre, cinq. » Demandez : « Lequel est caché ? » Écrivez 4 dans la case.",
+     "first": "Écrivez au tableau 11, une case vide, 13. Comptez ensemble à partir de 11 : « Onze, douze, treize. » Demandez : « Lequel est caché ? » Écrivez 12 dans la case.",
      "stuck": "L'élève part de 1 et compte jusqu'au dernier nombre écrit. Il peut aussi poser les deux doigts sur la suite des nombres au tableau et regarder celui qui reste entre les deux."
     },
     "K-308": {
@@ -915,7 +969,7 @@
      "stuck": "L'élève ne regarde que deux formes à la fois, garde la plus grande et la compare à la suivante."
     },
     "K-035": {
-     "say": "« Cette fois, on regarde la hauteur. Imaginez que les images se mettent debout, comme vous. Laquelle est la PLUS HAUTE ? Entourez-la. »",
+     "say": "« Cette fois, on regarde la hauteur. Dans une rangée, toutes les images sont posées sur la même ligne. Laquelle est la PLUS HAUTE ? Entourez-la. »",
      "first": "Mettez debout sur une table une gourde, un livre et un pot de colle : « Lequel est le plus haut ? » Montez ensuite le plus petit sur une boîte : est-ce juste ? Non, ils doivent tous partir de la table. Faites ensuite la première rangée ensemble.",
      "stuck": "Posez une règle ou une bande de papier bien droite au-dessus des images : celle qui touche la première est la plus haute."
     },
@@ -987,7 +1041,7 @@
    "byType": {
     "K-076": {
      "say": "« Suivez le tour de chaque forme avec le doigt et comptez les côtés. Tracez ensuite un trait vers le nombre que vous avez trouvé. »",
-     "first": "Dessinez un triangle au tableau, marquez le premier côté et comptez en suivant le tour : « Un, deux, trois. » Écrivez 3 et 4 plus loin, reliez le triangle au 3. Faites la première forme de la fiche ensemble.",
+     "first": "Dessinez un triangle au tableau, marquez le premier côté et comptez en suivant le tour : « Un, deux, trois. » Écrivez plus loin les trois nombres de la fiche et reliez le triangle au 3. Faites la première forme de la fiche ensemble.",
      "stuck": "L'enfant fait un petit trait sur chaque côté compté. Ainsi, il ne compte pas deux fois le même."
     }
    }
@@ -1065,6 +1119,11 @@
      "say": "« On marche seulement sur les images qui commencent par le même son que l'animal du départ. Dites chaque nom avant d'avancer. »",
      "first": "Dites lentement le nom de l'animal du départ et faites entendre son début. Nommez toutes les images du labyrinthe avec la classe, puis choisissez la première ensemble.",
      "stuck": "L'élève dit le nom de l'animal, puis celui de l'image, l'un après l'autre. Le début est-il le même ?"
+    },
+    "K-242": {
+     "say": "« Il faut trouver le chemin. Suivez-le d'abord avec le doigt, du départ jusqu'à l'arrivée. Quand vous êtes sûrs, tracez-le au crayon sans toucher les bords. »",
+     "first": "Lisez la consigne. Montrez l’entrée en haut, puis l’arrivée en bas, et nommez l’image qui se trouve près de chacune. Dites : « Si le chemin est fermé, on revient au dernier croisement. » Faites le début ensemble avec le doigt.",
+     "stuck": "L'élève lève le crayon et repart avec le doigt. Il peut aussi partir de l'arrivée et revenir vers le départ."
     }
    },
    "byPack": {
@@ -1214,6 +1273,11 @@
      "say": "« Dans chaque rangée, une forme n'est pas comme les autres. Regardez-les une par une et entourez-la. »",
      "first": "Dessinez au tableau trois carrés et un rond. « Lequel n'a pas sa place ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu'il voit.",
      "stuck": "L'enfant suit le contour de chaque forme du doigt et compte les pointes. Il compare ensuite deux voisines à la fois."
+    },
+    "K-039": {
+     "say": "« Dans chaque rangée, une image n’est pas comme les autres. Regardez-les une par une et entourez-la. »",
+     "first": "Dessinez au tableau trois ronds et une croix. Demandez : « Lequel est différent ? Pourquoi ? » Faites la première rangée ensemble : chacun dit ce qu’il voit.",
+     "stuck": "L’enfant suit la rangée avec le doigt et nomme chaque image. S’il hésite, il compare la première image à chacune des autres."
     }
    }
   },
@@ -1239,6 +1303,28 @@
      "first": "Lisez le code ensemble : le nom de la forme, puis sa couleur. Les élèves préparent les crayons du code. Cherchez toutes les formes de la première sorte et montrez-les du doigt avant de colorier.",
      "stuck": "L'élève met d'abord un petit point de la bonne couleur dans chaque forme. Vérifiez les points ensemble, puis il colorie."
     }
+   },
+   "byPack": {
+    "mags-early": {
+     "say": "« Regardez bien la figure : elle est parfois tournée ou très allongée. Je dis trois noms. Lequel va avec elle ? Dites-le tous, puis entourez celui que je vous montre au tableau. »",
+     "first": "Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Pour la première figure de la fiche, écrivez les trois noms au tableau, dites-les en les montrant, puis montrez le bon : les enfants cherchent le même mot et l'entourent.",
+     "stuck": "L'enfant suit le tour avec le doigt et compte les côtés. Trois côtés : triangle. Aucun côté droit : cercle. Quatre côtés égaux et quatre coins bien droits : carré. Deux longs, deux courts et quatre coins bien droits : rectangle. Montrez-lui le nom à entourer."
+    },
+    "mags-semaine-8": {
+     "say": "« Regardez bien la figure : elle est parfois tournée ou très allongée. Je dis trois noms. Lequel va avec elle ? Dites-le tous, puis entourez celui que je vous montre au tableau. »",
+     "first": "Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Pour la première figure de la fiche, écrivez les trois noms au tableau, dites-les en les montrant, puis montrez le bon : les enfants cherchent le même mot et l'entourent.",
+     "stuck": "L'enfant suit le tour avec le doigt et compte les côtés. Trois côtés : triangle. Aucun côté droit : cercle. Quatre côtés égaux et quatre coins bien droits : carré. Deux longs, deux courts et quatre coins bien droits : rectangle. Montrez-lui le nom à entourer."
+    },
+    "mags-semaine-11": {
+     "say": "« Regardez bien la figure : elle est parfois tournée ou très allongée. Je dis trois noms. Lequel va avec elle ? Dites-le tous, puis entourez celui que je vous montre au tableau. »",
+     "first": "Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Pour la première figure de la fiche, écrivez les trois noms au tableau, dites-les en les montrant, puis montrez le bon : les enfants cherchent le même mot et l'entourent.",
+     "stuck": "L'enfant suit le tour avec le doigt et compte les côtés. Trois côtés : triangle. Aucun côté droit : cercle. Quatre côtés égaux et quatre coins bien droits : carré. Deux longs, deux courts et quatre coins bien droits : rectangle. Montrez-lui le nom à entourer."
+    },
+    "mags-semaine-13": {
+     "say": "« Regardez bien la figure : elle est parfois tournée ou très allongée. Je dis trois noms. Lequel va avec elle ? Dites-le tous, puis entourez celui que je vous montre au tableau. »",
+     "first": "Dessinez au tableau un carré, puis le même carré posé sur une pointe. Demandez : « Est-ce encore un carré ? » Pour la première figure de la fiche, écrivez les trois noms au tableau, dites-les en les montrant, puis montrez le bon : les enfants cherchent le même mot et l'entourent.",
+     "stuck": "L'enfant suit le tour avec le doigt et compte les côtés. Trois côtés : triangle. Aucun côté droit : cercle. Quatre côtés égaux et quatre coins bien droits : carré. Deux longs, deux courts et quatre coins bien droits : rectangle. Montrez-lui le nom à entourer."
+    }
    }
   },
   "K:spot-the-difference": {
@@ -1260,6 +1346,16 @@
      "say": "« Chaque ligne montre deux fois le même morceau d'image. À droite, une seule chose est différente. Trouvez-la, entourez-la et cochez la case. »",
      "first": "Regardez ensemble la première ligne et dites tout ce que l'on voit à gauche. Cherchez chaque chose à droite, jusqu'à trouver celle qui a changé.",
      "stuck": "L'élève nomme une chose à gauche, puis la cherche à droite, au même endroit. Il peut manquer quelque chose : on entoure alors l'endroit vide."
+    },
+    "K-395": {
+     "say": "« Les deux images se ressemblent, mais des choses ont changé dans l'image du bas. Cherchez-les, entourez-les dans l'image du bas et cochez une case pour chacune. »",
+     "first": "Choisissez un coin de l'image du haut et regardez le même coin en bas. Dites : « On regarde un petit morceau à la fois, puis le suivant. » Cherchez ensemble la première différence.",
+     "stuck": "L'élève cache la moitié des deux images avec une feuille. Comptez les cases vides : elles disent combien il en reste à trouver."
+    },
+    "K-397": {
+     "say": "« Les deux images se ressemblent, mais des choses ont changé dans l'image du bas. Cherchez-les, entourez-les dans l'image du bas et cochez une case pour chacune. »",
+     "first": "Choisissez un coin de l'image du haut et regardez le même coin en bas. Dites : « On regarde un petit morceau à la fois, puis le suivant. » Cherchez ensemble la première différence.",
+     "stuck": "L'élève cache la moitié des deux images avec une feuille. Comptez les cases vides : elles disent combien il en reste à trouver. Pensez aussi à la taille : une chose peut être devenue plus petite."
     }
    }
   },
@@ -1287,7 +1383,7 @@
   },
   "K:teen-numbers": {
    "say": "« La première grille est pleine : elle contient dix. Partez de dix et continuez à compter dans la deuxième. Écrivez le nombre, puis dites-le comme dix plus quelque chose. »",
-   "first": "Montrez dix doigts, puis encore trois : « Dix … onze, douze, treize. » Écrivez 13 = 10 + 3 au tableau. Faites la première ligne ensemble.",
+   "first": "Montrez dix doigts, puis encore quatre : « Dix… onze, douze, treize, quatorze. » Écrivez 14 = 10 + 4 au tableau. Faites la première ligne ensemble.",
    "stuck": "L'élève vérifie que la première grille est pleine, pose la main dessus et dit « dix ». Il touche ensuite les autres un à un : « onze, douze … »"
   },
   "K:count-syllables": {
@@ -1332,12 +1428,12 @@
    }
   },
   "K:pre-writing-strokes": {
-   "say": "« Partez du point orange et suivez la flèche. Avancez doucement, sans lever le crayon, puis continuez la ligne jusqu’au bout. »",
+   "say": "« Partez du point orange et suivez la flèche. Repassez chaque motif doucement, l’un après l’autre, jusqu’au bout de la ligne. »",
    "first": "Tracez le premier motif en grand au tableau, en partant de la gauche. La classe le trace en l’air avec le doigt avant de prendre le crayon.",
    "stuck": "L’élève suit d’abord la ligne avec le doigt. Rappelez-lui de tourner un peu sa feuille et de laisser le bras avancer avec la main.",
    "byType": {
     "K-247": {
-     "say": "« Partez du point orange et suivez la flèche. Avancez doucement, sans lever le crayon, puis continuez la ligne jusqu’au bout. »",
+     "say": "« Partez du point orange et suivez la flèche. Repassez chaque motif doucement, l’un après l’autre, jusqu’au bout de la ligne. »",
      "first": "Tracez le premier motif en grand au tableau, en partant de la gauche. La classe le trace en l’air avec le doigt avant de prendre le crayon.",
      "stuck": "L’élève suit d’abord la ligne avec le doigt. Rappelez-lui de tourner un peu sa feuille et de laisser le bras avancer avec la main."
     },
@@ -1377,22 +1473,22 @@
      "stuck": "L'élève repasse trois dessins, les colorie, et revient aux autres s'il reste du temps."
     },
     "K-385": {
-     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
-     "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez un trait, levez le crayon, puis repassez le suivant, jusqu’au bout de la ligne. »",
+     "first": "Tracez au tableau les traits de la première ligne, en grand, en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
     },
     "K-244": {
-     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez chaque motif d’un seul geste, lentement, l’un après l’autre jusqu’au bout de la ligne. »",
      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
     },
     "K-245": {
-     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez chaque motif d’un seul geste, lentement, l’un après l’autre jusqu’au bout de la ligne. »",
      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
     },
     "K-246": {
-     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez toute la ligne, lentement, sans lever la main. »",
+     "say": "« Posez le crayon sur le point orange et suivez la flèche. Repassez chaque motif d’un seul geste, lentement, l’un après l’autre jusqu’au bout de la ligne. »",
      "first": "Tracez une grande ligne au tableau en disant le geste. La classe la refait dans l'air avec le doigt, puis sur la table. Montrez où est le point orange de la première ligne.",
      "stuck": "L'élève repasse d'abord avec le doigt. Rapprochez sa feuille, vérifiez que l'autre main la tient, et laissez-le s'arrêter entre deux lignes."
     },
@@ -1437,7 +1533,7 @@
     },
     "K-115": {
      "say": "« Je lis le mot modèle, vous le répétez. Où est-il écrit en cursive ? Entourez-le. »",
-     "first": "Écrivez un mot au tableau en scripte, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
+     "first": "Écrivez un mot au tableau en script, puis en cursive. Comparez : la première lettre, la dernière, les lettres qui montent. Faites la première ligne de la même façon.",
      "stuck": "L'élève compare seulement la première lettre, puis la dernière. Montrez-lui dans la classe l'affichage des lettres en plusieurs écritures."
     }
    }
@@ -1508,12 +1604,12 @@
    }
   },
   "1:spell-picture-words": {
-   "say": "« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre. Écrivez le mot, puis comptez ses lettres. »",
+   "say": "« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre : écrivez une lettre dans chaque case, puis relisez le mot. »",
    "first": "Dites les noms des images avec la classe. Faites le premier mot ensemble : dites-le lentement, écrivez-le au tableau et comptez les lettres avec les cases.",
    "stuck": "S’il reste une case vide, demandez : « Est-ce qu’il y a une lettre que l’on n’entend pas ? » L’élève peut chercher le mot sur les affiches de la classe.",
    "byType": {
     "G1-303": {
-     "say": "« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre. Écrivez le mot, puis comptez ses lettres. »",
+     "say": "« Dites le nom de l’image. La première lettre est écrite. Il y a une petite case par lettre : écrivez une lettre dans chaque case, puis relisez le mot. »",
      "first": "Dites les noms des images avec la classe. Faites le premier mot ensemble : dites-le lentement, écrivez-le au tableau et comptez les lettres avec les cases.",
      "stuck": "S’il reste une case vide, demandez : « Est-ce qu’il y a une lettre que l’on n’entend pas ? » L’élève peut chercher le mot sur les affiches de la classe."
     },
@@ -1563,7 +1659,7 @@
     },
     "G1-326": {
      "say": "« Dites le nom de l’image et frappez les syllabes. Regardez le mot : une syllabe manque. Écrivez-la dans la case. »",
-     "first": "Écrivez au tableau le début d’un mot, par exemple « la… », et dites « lapin ». « Quelle syllabe manque ? » Faites la première case de la feuille ensemble.",
+     "first": "Écrivez au tableau le début d’un mot, par exemple « ta… », et dites « tapis ». « Quelle syllabe manque ? » Faites la première case de la feuille ensemble.",
      "stuck": "L’élève montre du doigt chaque morceau écrit en disant sa syllabe. Le morceau qu’il ne peut pas montrer est celui qui manque."
     }
    }
@@ -1746,12 +1842,12 @@
   },
   "K:digraphs-k": {
    "say": "« Dites le nom de chaque image. Quel son entendez-vous ? Tracez un trait de l’image jusqu’à ce son. »",
-   "first": "Lisez les deux sons écrits sur la feuille et dites un mot de la classe pour chacun. Nommez toutes les images, puis faites la première ensemble.",
+   "first": "Lisez les deux sons écrits sur la feuille et dites un mot pour chacun. Dessinez au tableau, au-dessus de chaque son, une image repère, par exemple un gâteau pour « eau », une araignée pour « gn », un sapin pour « in ». Les enfants la recopient en haut de la colonne. Nommez toutes les images, puis faites la première ensemble.",
    "stuck": "L’élève dit le mot, puis chacun des deux sons, puis encore le mot. Dites le mot lentement avec lui s’il hésite.",
    "byType": {
     "K-378": {
      "say": "« Dites le nom de chaque image. Quel son entendez-vous ? Tracez un trait de l’image jusqu’à ce son. »",
-     "first": "Lisez les deux sons écrits sur la feuille et dites un mot de la classe pour chacun. Nommez toutes les images, puis faites la première ensemble.",
+     "first": "Lisez les deux sons écrits sur la feuille et dites un mot pour chacun. Dessinez au tableau, au-dessus de chaque son, une image repère, par exemple un gâteau pour « eau », une araignée pour « gn », un sapin pour « in ». Les enfants la recopient en haut de la colonne. Nommez toutes les images, puis faites la première ensemble.",
      "stuck": "L’élève dit le mot, puis chacun des deux sons, puis encore le mot. Dites le mot lentement avec lui s’il hésite."
     }
    }
@@ -1775,6 +1871,11 @@
      "say": "« Repassez d’abord les lettres grises, en commençant au bon endroit. Écrivez ensuite les prénoms en cursive sur la ligne vide. Prenez votre temps. »",
      "first": "Tracez au tableau une majuscule de la fiche, lentement, en disant le geste. La classe la fait dans l’air, puis sur la table avec le doigt.",
      "stuck": "L’élève écrit la majuscule trois fois, en grand, sur une ardoise. Il revient ensuite à la ligne et ne cherche pas à aller vite."
+    },
+    "G2-386": {
+     "say": "« Repassez le mot gris sans lever le crayon entre les lettres. Ajoutez ensuite les points, les barres et les accents. Écrivez enfin le mot tout seuls sur la ligne du dessous. »",
+     "first": "Écrivez le premier mot en grand au tableau, d’un seul trait, puis ajoutez les points, les barres et les accents. La classe l’écrit en l’air, puis sur la table avec le doigt.",
+     "stuck": "L’élève suit le mot modèle avec le doigt, puis le copie syllabe par syllabe. Entourez avec lui la lettre la mieux réussie : il la prend pour modèle."
     }
    }
   },
@@ -1883,13 +1984,13 @@
    }
   },
   "1:letters-that-change-sound": {
-   "say": "« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez la règle avec moi, puis lisez chaque mot. »",
-   "first": "Lisez la règle écrite en haut de l’exercice et cherchez ensemble deux mots connus qui la montrent. Faites le premier mot : on entoure des yeux la lettre d’à côté, puis on lit.",
+   "say": "« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez les règles avec moi, puis lisez chaque mot, regardez la lettre d’à côté et entourez le son que vous entendez. »",
+   "first": "Lisez les règles écrites en haut de l’exercice et cherchez ensemble deux mots connus qui les montrent. Faites le premier mot : on repère la lettre d’à côté, on lit, puis on entoure le son.",
    "stuck": "L’élève essaie les deux sons à voix haute et garde celui qui donne un vrai mot. L’image l’aide quand il y en a une.",
    "byType": {
     "G1-056": {
-     "say": "« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez la règle avec moi, puis lisez chaque mot. »",
-     "first": "Lisez la règle écrite en haut de l’exercice et cherchez ensemble deux mots connus qui la montrent. Faites le premier mot : on entoure des yeux la lettre d’à côté, puis on lit.",
+     "say": "« Certaines lettres changent de son. Pour le savoir, on regarde la lettre d’à côté. Lisez les règles avec moi, puis lisez chaque mot, regardez la lettre d’à côté et entourez le son que vous entendez. »",
+     "first": "Lisez les règles écrites en haut de l’exercice et cherchez ensemble deux mots connus qui les montrent. Faites le premier mot : on repère la lettre d’à côté, on lit, puis on entoure le son.",
      "stuck": "L’élève essaie les deux sons à voix haute et garde celui qui donne un vrai mot. L’image l’aide quand il y en a une."
     }
    }
@@ -2041,12 +2142,12 @@
   },
   "1:words-by-category": {
    "say": "« Sur chaque ligne, un mot ne va pas avec les autres. Lisez tout, entourez cet intrus, puis choisissez le nom du groupe. »",
-   "first": "Écrivez « pomme, poire, chaise, banane » au tableau. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.",
+   "first": "Dites trois noms de fruits et un nom de meuble. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.",
    "stuck": "Lisez les mots à l’élève. Il cherche deux mots qui vont bien ensemble, dit ce qu’ils sont, puis vérifie les deux autres.",
    "byType": {
     "G2-651": {
      "say": "« Sur chaque ligne, un mot ne va pas avec les autres. Lisez tout, entourez cet intrus, puis choisissez le nom du groupe. »",
-     "first": "Écrivez « pomme, poire, chaise, banane » au tableau. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.",
+     "first": "Dites trois noms de fruits et un nom de meuble. Demandez l’intrus, puis le nom du groupe : les fruits. Faites la première ligne ensemble.",
      "stuck": "Lisez les mots à l’élève. Il cherche deux mots qui vont bien ensemble, dit ce qu’ils sont, puis vérifie les deux autres."
     }
    },
@@ -2176,12 +2277,12 @@
   },
   "1:who-does-the-action": {
    "say": "« Dans la phrase, quelqu’un fait quelque chose. Le mot qui dit ce qu’il fait, c’est le verbe. Lisez bien les deux phrases avant de choisir. »",
-   "first": "Écrivez « Le chat dort. Les chats dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.",
+   "first": "Écrivez « Il dort. Ils dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.",
    "stuck": "L’élève regarde l’image et compte : un seul, ou plusieurs ? Il cherche ensuite la phrase qui commence comme il faut.",
    "byType": {
     "G1-061": {
      "say": "« Dans la phrase, quelqu’un fait quelque chose. Le mot qui dit ce qu’il fait, c’est le verbe. Lisez bien les deux phrases avant de choisir. »",
-     "first": "Écrivez « Le chat dort. Les chats dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.",
+     "first": "Écrivez « Il dort. Ils dorment. » au tableau. Lisez : on entend la différence, et on voit les lettres « nt » à la fin. Lisez les consignes une par une et faites la première ligne.",
      "stuck": "L’élève regarde l’image et compte : un seul, ou plusieurs ? Il cherche ensuite la phrase qui commence comme il faut."
     }
    }
@@ -2413,8 +2514,13 @@
    "byType": {
     "G1-763": {
      "say": "« En quelle saison récolte-t-on ce fruit ou ce légume chez nous ? Cochez. »",
-     "first": "Demandez quand on mange des fraises du jardin, et quand on ramasse les pommes. Faites la première ligne avec le calendrier de la fiche.",
+     "first": "Demandez quand on mange des fraises du jardin, et quand on ramasse les pommes. Faites la première ligne dans le tableau de la fiche.",
      "stuck": "L’élève pense au temps qu’il fait quand on cueille : beaucoup de soleil, ou des feuilles qui tombent ?"
+    },
+    "K-202": {
+     "say": "« Chaque aliment va avec les fruits ou avec les légumes. Dites son nom, puis reliez-le à son groupe. »",
+     "first": "Demandez : « Qu'avez-vous mangé hier comme fruit ? Et comme légume ? » Nommez toutes les images avec leur article. Reliez ensemble la première.",
+     "stuck": "L'enfant dit quand on le mange : au dessert, ou en entrée et avec le plat. Expliquez-lui que c'est la façon de ranger de la cuisine."
     }
    }
   },
@@ -2460,7 +2566,14 @@
   "K:greet-ask-and-tell": {
    "say": "« Regardez la personne à qui l'enfant parle. Est-ce qu'il lui dit « tu » ou « vous » ? Dites la phrase, puis coloriez le rond. »",
    "first": "Saluez un élève, puis faites-vous saluer comme si vous étiez une dame que l'on rencontre au marché. « Bonjour madame, comment allez-vous ? » À vous, la classe dit peut-être tu : précisez que la fiche parle des adultes que l'on ne connaît pas.",
-   "stuck": "L'élève dit les deux phrases à voix haute et écoute laquelle va avec la personne. Demandez : « Est-ce que tu joues avec elle à la récréation ? »"
+   "stuck": "L'élève dit les deux phrases à voix haute et écoute laquelle va avec la personne. Demandez : « Est-ce que tu joues avec elle à la récréation ? »",
+   "byType": {
+    "K-922": {
+     "say": "« Regardez la personne à qui l'enfant parle. Est-ce qu'il lui dit « tu » ou « vous » ? Dites la phrase, puis coloriez le rond. »",
+     "first": "Saluez un élève, puis faites-vous saluer comme si l'on vous rencontrait au marché : « Bonjour madame » ou « Bonjour monsieur, comment allez-vous ? » À vous, la classe dit peut-être tu : précisez que la fiche parle des adultes que l'on ne connaît pas.",
+     "stuck": "L'élève dit les deux phrases à voix haute et écoute laquelle va avec la personne. Demandez : « Est-ce que tu joues avec elle à la récréation ? »"
+    }
+   }
   },
   "K:long-and-short-words": {
    "say": "« Dites les trois mots et frappez leurs syllabes. Lequel est le plus long à dire ? Entourez son image. »",
@@ -2587,7 +2700,14 @@
   "K:push-the-sounds": {
    "say": "« Dites le mot très lentement. Écoutez où est le son demandé et coloriez le rond. »",
    "first": "Posez trois jetons. Dites « s-o-l » en poussant un jeton par son, puis rapprochez-les : « sol ». Demandez : « Où est le son o ? » Faites la première ligne de la même façon.",
-   "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché."
+   "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché.",
+   "byType": {
+    "K-916": {
+     "say": "« Dites le mot très lentement. Écoutez où est le son demandé et coloriez le rond. »",
+     "first": "Posez trois jetons. Dites « s-o-l » en poussant un jeton par son, puis rapprochez-les : « sol ». Demandez : « Où est le son s, au début ou à la fin ? Et le son l ? » Faites la première ligne de la même façon.",
+     "stuck": "Reprenez les jetons : l'élève les pousse pendant que vous parlez. Il montre ensuite celui du son cherché."
+    }
+   }
   },
   "K:compare-two-stories": {
    "say": "« Deux contes, un loup dans chacun. Ce que je montre, est-ce dans le premier, dans le deuxième ou dans les deux ? Coloriez le rond. »",
@@ -2646,12 +2766,12 @@
   },
   "2:spelling-rules": {
    "say": "« La lettre c et la lettre g changent de son selon la voyelle qui vient après. Avant d’écrire, posez le doigt sur cette voyelle. Ensuite, choisissez. »",
-   "first": "Écrivez « facile » et « façade » au tableau. Demandez : « Quelle voyelle suit le c ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
+   "first": "Écrivez au tableau « facile » et « façade » si la fiche travaille la lettre c, « givre » et « gomme » si elle travaille la lettre g. Demandez : « Quelle voyelle suit ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
    "stuck": "L’élève entoure la voyelle qui suit le trou, puis relit la règle : cette voyelle est-elle dans la liste ? Il lit enfin le mot entier pour entendre s’il sonne juste.",
    "byType": {
     "G2-052": {
      "say": "« La lettre c et la lettre g changent de son selon la voyelle qui vient après. Avant d’écrire, posez le doigt sur cette voyelle. Ensuite, choisissez. »",
-     "first": "Écrivez « facile » et « façade » au tableau. Demandez : « Quelle voyelle suit le c ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
+     "first": "Écrivez au tableau « facile » et « façade » si la fiche travaille la lettre c, « givre » et « gomme » si elle travaille la lettre g. Demandez : « Quelle voyelle suit ? » Lisez la règle de la fiche à voix haute, puis faites le premier mot avec la classe.",
      "stuck": "L’élève entoure la voyelle qui suit le trou, puis relit la règle : cette voyelle est-elle dans la liste ? Il lit enfin le mot entier pour entendre s’il sonne juste."
     }
    }
@@ -3040,9 +3160,9 @@
      "stuck": "L’élève vérifie trois endroits avec le doigt : le premier mot, les prénoms, la fin. Il ne copie qu’ensuite."
     },
     "G2-311": {
-     "say": "« Deux phrases sont collées. Trouvez où la première s’arrête. L’une raconte, l’autre pose une question : écoutez-les bien dans votre tête. »",
+     "say": "« Deux phrases sont collées. Trouvez où la première s’arrête. Attention : parfois l’une pose une question, parfois les deux racontent. Écoutez-les bien dans votre tête. »",
      "first": "Dites d’une traite : « il fait froid veux-tu rentrer ». La classe lève la main à l’endroit de la coupure, puis choisit les signes. Écrivez les deux phrases avec leurs majuscules.",
-     "stuck": "L’élève lit tout bas et fait une barre au crayon là où sa voix s’arrête. Il cherche quelle moitié attend une réponse."
+     "stuck": "L’élève lit tout bas et fait une barre au crayon là où sa voix s’arrête. Pour chaque phrase, il se demande : est-ce que j’attends une réponse ?"
     }
    }
   },
@@ -3494,12 +3614,12 @@
    }
   },
   "3:proofread-own-text": {
-   "say": "« Vous êtes le détective : les erreurs sont dans les accords. Cherchez une seule sorte d’erreur à la fois, les noms d’abord, les verbes ensuite. »",
+   "say": "« Vous êtes le détective et la grille est en haut de la page. Cherchez une seule sorte d’erreur à la fois : les noms d’abord, les verbes ensuite, puis le reste de la grille. »",
    "first": "Écrivez « Les voisin arrive. » La classe trouve les deux oublis et dit quel mot donne l’indice : « Les ». Corrigez avec une couleur.",
    "stuck": "L’élève relit une seule phrase, un doigt sous chaque mot. À chaque nom, il se demande : un ou plusieurs ? À chaque verbe : qui est-ce qui ?",
    "byType": {
     "G3-668": {
-     "say": "« Vous êtes le détective : les erreurs sont dans les accords. Cherchez une seule sorte d’erreur à la fois, les noms d’abord, les verbes ensuite. »",
+     "say": "« Vous êtes le détective et la grille est en haut de la page. Cherchez une seule sorte d’erreur à la fois : les noms d’abord, les verbes ensuite, puis le reste de la grille. »",
      "first": "Écrivez « Les voisin arrive. » La classe trouve les deux oublis et dit quel mot donne l’indice : « Les ». Corrigez avec une couleur.",
      "stuck": "L’élève relit une seule phrase, un doigt sous chaque mot. À chaque nom, il se demande : un ou plusieurs ? À chaque verbe : qui est-ce qui ?"
     }
@@ -3581,9 +3701,9 @@
    "stuck": "Faites jouer l'histoire avec des jetons : une rangée pour le premier enfant, la même pour le second, puis on ajoute ou l'on retire. L'enfant dessine après."
   },
   "K:faces-of-solids": {
-   "say": "« Pensez au vrai objet. Est-ce qu'il roule ? Est-ce qu'il a une pointe ? A-t-il des côtés plats ? »",
-   "first": "Prenez une balle et une boîte dans la classe. Essayez de les faire rouler sur la table. Touchez les faces plates de la boîte. Nommez ensuite avec la classe toutes les images de la fiche.",
-   "stuck": "Donnez à l'enfant un objet qui ressemble à l'image. Il le pose, le pousse du doigt, passe la main dessus, puis il répond."
+   "say": "« Imaginez que l’on trempe l’objet dans la peinture et qu’on le pose sur une feuille. Quelle trace laisse sa face plate ? Regardez les trois formes et entourez la bonne. »",
+   "first": "Posez une boîte sur une feuille, tracez le tour au crayon et soulevez-la : « Voici sa trace. Quelle forme est-ce ? » Nommez ensuite toutes les images de la fiche avec la classe et faites la première ligne ensemble.",
+   "stuck": "Donnez à l’enfant un objet qui ressemble à l’image. Il passe la main sur la face plate, suit le bord avec le doigt, puis cherche la même forme."
   },
   "K:moves-on-a-track": {
    "say": "« L'oie avance sur la piste ou elle recule. On ne compte pas la case où elle est : le premier pas, c'est la case d'à côté. »",
@@ -3591,7 +3711,7 @@
    "stuck": "L'enfant fait sauter un jeton de case en case et compte les sauts à voix haute. S'il a compté la case de départ, on recommence en gardant le jeton immobile jusqu'au mot « un »."
   },
   "K:patterns-around-us": {
-   "say": "« Un collier suit une règle. Dites les couleurs à voix haute, comme une chanson : vous entendrez ce qui vient après. »",
+   "say": "« Un collier suit une règle. Dites les couleurs à voix haute, comme une chanson : vous entendrez ce qui se répète. Refaites ensuite le même collier, mais avec d’autres couleurs. »",
    "first": "Dessinez au tableau rouge, bleu, rouge, bleu. La classe le dit en chœur et continue. Montrez ensuite le premier collier de la fiche et chantez-le avec les élèves.",
    "stuck": "L'enfant pointe chaque perle et dit sa couleur. Il entoure le premier morceau qui se répète, puis cherche le même morceau un peu plus loin."
   },
@@ -3717,18 +3837,18 @@
    "stuck": "L'élève sépare d'abord les images en paquets égaux par des traits, sans regarder le nombre du haut. Il entoure ensuite le nombre de paquets demandé et compte les images."
   },
   "1:logic-picture-clues": {
-   "say": "« C'est une petite enquête. Chaque indice permet de barrer quelque chose sur la grille. Quand il ne reste qu'une image pour un enfant, on l'a trouvée. »",
-   "first": "Dessinez une petite grille : deux prénoms, Ana et Tom, et deux couleurs, le rouge et le vert. « Ana n'a pas le rouge. » Barrez le rouge pour Ana : elle a donc le vert, et Tom a le rouge. Lisez ensuite le premier indice de la fiche et barrez ensemble.",
+   "say": "« C'est une petite enquête. Les indices sont des images à côté d'un prénom : si l'image est barrée, l'enfant ne l'a pas ; si elle est entourée, il l'a. Barrez sur la grille, puis entourez la réponse de chaque enfant. »",
+   "first": "Dessinez une petite grille : deux prénoms, Ana et Tom, et deux couleurs, le rouge et le vert. « Ana n'a pas le rouge. » Barrez le rouge pour Ana : elle a donc le vert, et Tom a le rouge. Regardez ensuite le premier indice de la fiche : l'image est-elle barrée ou entourée ? Barrez ensemble sur la grille.",
    "stuck": "L'élève relit un seul indice et dit ce qu'il interdit avant de barrer. Rappelez-lui qu'une image déjà trouvée pour un enfant se barre chez tous les autres."
   },
   "3:commutative": {
-   "say": "« Quand on tourne le quadrillage, les rangées deviennent des colonnes, mais le nombre de carreaux ne change pas. 3 fois 5 et 5 fois 3 donnent le même résultat. »",
-   "first": "Dessinez deux rangées de quatre points. « Deux fois quatre, huit. » Tournez la feuille, ou penchez la tête : quatre rangées de deux, huit aussi. Écrivez les deux multiplications, puis faites le premier exemple ensemble.",
+   "say": "« Quand on tourne l’ensemble d’images, les lignes deviennent des colonnes, mais le nombre d’images ne change pas. 2 fois 7 et 7 fois 2 donnent le même résultat. »",
+   "first": "Dessinez deux rangées de sept points. « Deux fois sept, quatorze. » Tournez la feuille, ou penchez la tête : sept rangées de deux, quatorze aussi. Écrivez les deux multiplications, puis faites le premier exemple ensemble.",
    "stuck": "L'élève compte les rangées, puis ce qu'il y a dans une rangée, et écrit la première multiplication. Il échange ensuite les deux nombres.",
    "byType": {
     "G3-410": {
      "say": "« Pour chaque multiplication, une astuce rend le calcul plus facile. Lisez toute la ligne, puis remplissez les cases l'une après l'autre. »",
-     "first": "Écrivez 6 × 9 au tableau. « 9, c'est presque 10. 6 fois 10, 60 ; on enlève un 6, 54. » Écrivez ensuite 3 × 8 : 3 × 4, 12, et le double, 24. Faites la première ligne de la fiche ensemble.",
+     "first": "Écrivez 11 × 9 au tableau. « 9, c’est presque 10. 11 fois 10, 110 ; on enlève un 11, 99. » Écrivez ensuite 10 × 8 : 10 × 4, 40, et le double, 80. Faites la première ligne de la fiche ensemble.",
      "stuck": "L'élève calcule d'abord la multiplication facile et l'écrit dans la première case. Demandez : « Que fait la ligne ensuite, elle double ou elle enlève ? »"
     }
    }
@@ -3755,7 +3875,7 @@
   },
   "3:multiply-multiples-of-10": {
    "say": "« Multiplier par 10, c'est avoir dix fois plus : les unités deviennent des dizaines. Par 100, elles deviennent des centaines. Quatre fois 30, c'est quatre fois trois dizaines. »",
-   "first": "Écrivez 5 × 30. « Cinq fois trois dizaines, quinze dizaines, 150. » Faites de même avec 12 × 100, douze centaines, 1 200. Traitez ensuite le premier calcul de la fiche avec la classe.",
+   "first": "Écrivez 8 × 20. « Huit fois deux dizaines, seize dizaines, 160. » Faites de même avec 12 × 100, douze centaines, 1 200. Traitez ensuite le premier calcul de la fiche avec la classe.",
    "stuck": "L'élève dit le calcul en dizaines avant d'écrire. Un tableau milliers, centaines, dizaines, unités au brouillon lui montre où va chaque chiffre."
   },
   "3:clever-calculating": {
@@ -3933,9 +4053,9 @@
    "stuck": "Donnez l'information quand l'enfant ne la connaît pas : « Celui-ci mange des insectes, et en hiver il n'y en a presque plus. Que va-t-il faire ? » L'important est de raisonner, pas de deviner."
   },
   "1:animal-classes-coverings": {
-   "say": "« Des poils, des plumes, des écailles : le corps des animaux n'est pas couvert de la même façon. Reliez chaque animal à ce qui recouvre son corps. »",
-   "first": "Touchez vos cheveux, puis un tissu à longs poils. Demandez qui a déjà caressé un animal et ce que sa main a senti. Nommez les images de droite, puis les animaux, avant de tracer le premier trait.",
-   "stuck": "« Si tu le caressais, que sentirais-tu sous ta main ? » L'enfant pose un doigt sur l'animal et un doigt sur la réponse, puis il relie les deux.",
+   "say": "« Des poils, des plumes, des écailles : le corps des animaux n'est pas couvert de la même façon. Reliez chaque animal au bon cadre, en bas : poils, plumes ou écailles. »",
+   "first": "Touchez vos cheveux, puis un tissu à longs poils. Demandez qui a déjà caressé un animal et ce que sa main a senti. Lisez les trois mots des cadres du bas en les montrant du doigt, nommez les animaux, puis tracez le premier trait ensemble.",
+   "stuck": "« Si tu le caressais, que sentirais-tu sous ta main ? » L'enfant pose un doigt sur l'animal ; vous lui montrez le cadre qui dit sa réponse, et il relie les deux.",
    "byType": {
     "G1-201": {
      "say": "« Mammifère, oiseau ou reptile ? Regardez ce qui couvre le corps de l’animal et reliez-le à son groupe. »",
@@ -4278,7 +4398,7 @@
     "G2-678": {
      "say": "« Voici le plan d’une classe. Écrivez la lettre de chaque chose, puis comptez et cochez. »",
      "first": "Demandez : « Où faut-il être pour voir la classe comme cela ? » Trouvez ensemble le tableau et écrivez sa lettre.",
-     "stuck": "L’élève lit la légende, un mot à la fois, et cherche le dessin sur le plan avec le doigt."
+     "stuck": "L’élève lit les mots à placer, un à la fois, et cherche le dessin sur le plan avec le doigt."
     }
    }
   },
@@ -4362,7 +4482,7 @@
    "stuck": "Séparez la date en trois et faites une pause : l'enfant montre une étiquette à chaque morceau. Celle où l'on voit des chiffres est le nombre."
   },
   "K:months-and-birthdays": {
-   "say": "« Voici le train de l'année. Un wagon par mois, et le train commence en janvier. Un wagon est vide : quel mois y manque ? Écrivez son numéro. »",
+   "say": "« Voici le train de l’année. Un wagon par mois, et le train commence en janvier. Des wagons sont vides : quel mois manque dans chacun ? Écrivez dans le wagon le numéro de la bonne étiquette. »",
    "first": "Récitez les douze mois en frappant dans les mains. Montrez le wagon orange : c'est septembre, le mois de la rentrée. Lisez les étiquettes proposées.",
    "stuck": "Dites la comptine des mois pendant que l'enfant touche un wagon à la fois. Arrêtez-vous avant le wagon vide : « Et maintenant ? »"
   },
@@ -4419,9 +4539,9 @@
    "stuck": "L'enfant nomme son image et la cherche à voix haute parmi les autres : « Est-ce celle-ci ? » Il relie dès qu'il l'a trouvée."
   },
   "P:how-many-are-we": {
-   "say": "« Combien d'enfants sont là ce matin ? Comptez-les sur l'image. Pour chacun, coloriez un bonhomme. »",
-   "first": "Comptez les enfants d'une table en posant la main sur chaque chaise. Faites de même sur l'image : un enfant, un bonhomme.",
-   "stuck": "L'enfant fait un petit point sur chaque enfant déjà compté. S'il s'embrouille, il avance en deux temps : un point, un bonhomme colorié, et on recommence."
+   "say": "« Combien sommes-nous ce matin ? Comptons ensemble. Ensuite, coloriez un bonhomme pour chaque enfant qui est là. »",
+   "first": "Comptez les présents au regroupement, une main au-dessus de chaque tête. Puis reprenez l'appel : un prénom, un bonhomme colorié. La feuille a quinze bonshommes ; s'il en manque, prenez-en une deuxième.",
+   "stuck": "Redites les prénoms des présents, un par un : l'enfant colorie un bonhomme à chaque prénom."
   },
   "P:boot-pairs": {
    "say": "« Des paires se sont mélangées. Les couleurs se ressemblent : regardez aussi le dessin. Reliez ce qui va ensemble. »",
@@ -4429,7 +4549,7 @@
    "stuck": "« Trouve d'abord toutes celles qui ont cette couleur. Laquelle a aussi le même dessin ? » On vérifie deux choses avant de relier."
   },
   "P:harvest-table-count": {
-   "say": "« La table est couverte de récoltes. Comptez chaque sorte. Pour chacune, coloriez autant de ronds. »",
+   "say": "« La table est couverte de fruits et de légumes. Comptez chaque sorte. Pour chacune, coloriez autant de ronds. »",
    "first": "Nommez tout ce qu'il y a sur la table. Choisissez une sorte et comptez-la ensemble, le doigt sur chaque image, puis coloriez le même nombre de ronds.",
    "stuck": "Une sorte à la fois, avec un crayon de sa couleur : l'enfant marque chaque image comptée et colorie aussitôt un rond."
   },
@@ -4439,9 +4559,9 @@
    "stuck": "L'enfant redit les couleurs depuis le début, sans s'arrêter, et sa voix lui donne la suivante. Il colorie une lanterne, puis il recommence."
   },
   "P:tree-coming-down": {
-   "say": "« On range le sapin de la classe. Les décorations déjà rangées, barrez-les. Combien en reste-t-il ? »",
-   "first": "Posez cinq cubes, retirez-en deux et cachez-les : combien en reste-t-il ? Faites la première ligne de la même façon : on barre, puis on compte ce qui n'est pas barré.",
-   "stuck": "Cachez avec la main ce qui est barré : l'enfant ne compte que le reste, le doigt sur chaque décoration."
+   "say": "« La fête est finie, on décroche les décorations. Regardez dans la caisse : quelle décoration est déjà rangée ? Barrez la même dans le sapin. Combien en reste-t-il ? Coloriez autant de ronds. »",
+   "first": "Posez quatre cubes, mettez-en un dans une boîte : combien en reste-t-il ? Nommez ensuite ce qu'il y a dans la caisse et cherchez ensemble la même décoration dans le sapin.",
+   "stuck": "Cachez du doigt ce qui est barré : l'enfant compte les décorations qui restent, puis colorie un rond pour chacune."
   },
   "P:bird-table-count": {
    "say": "« Les oiseaux sont venus à la mangeoire. Comptez-les. Où y en a-t-il le plus ? Entourez. »",
@@ -4460,7 +4580,7 @@
   },
   "P:easter-egg-patterns": {
    "say": "« Les rayures de l'œuf se suivent toujours dans le même ordre. Dites les couleurs, puis continuez. Sur le dernier œuf, inventez les vôtres. »",
-   "first": "Lisez les rayures du premier œuf de bas en haut, en disant les couleurs. Laissez la classe annoncer la prochaine. Le dernier œuf est vide : chacun y fait ce qu'il veut, pourvu que cela se répète.",
+   "first": "Lisez les rayures du premier œuf de haut en bas, en disant les couleurs. Laissez la classe annoncer la prochaine. Le dernier œuf est vide : chacun y fait ce qu'il veut, pourvu que cela se répète.",
    "stuck": "Préparez les crayons de l'œuf, alignés dans l'ordre des rayures. L'enfant prend le premier, puis le suivant, et recommence au début de la rangée."
   },
   "P:flower-wreath-pattern": {
@@ -4688,7 +4808,7 @@
     "G1-403": {
      "say": "« Se brosser les dents, c’est toute une histoire. L’image se passe-t-elle avant, pendant ou après le brossage ? Entourez. »",
      "first": "Mimez : prendre la brosse, brosser, rincer la brosse. La classe dit « avant », « pendant » ou « après ». Faites la première image.",
-     "stuck": "Demandez : « La brosse est-elle dans la bouche ? » Si oui, c’est pendant."
+     "stuck": "Demandez : « La brosse frotte-t-elle les dents ? » Si oui, c’est pendant."
     },
     "G1-752": {
      "say": "« Voici la méthode de la classe pour se brosser les dents. Lisez-la, puis numérotez les gestes dans l’ordre. »",
@@ -5388,7 +5508,7 @@
    "stuck": "L’élève tourne sa feuille jusqu’à ce que la pointe orange soit en haut, puis il écrit.",
    "byType": {
     "G2-369": {
-     "say": "« La pointe orange montre le nord. Écrivez les lettres qui manquent : l’est, le sud, l’ouest. »",
+     "say": "« La pointe orange montre toujours le nord, même quand la rose est tournée. Écrivez les lettres qui manquent. »",
      "first": "Dessinez une rose des vents au tableau, N en haut. Placez S en face, E à droite, O à gauche. Tournez ensuite le dessin dans l’air.",
      "stuck": "L’élève tourne sa feuille jusqu’à ce que la pointe orange soit en haut, puis il écrit."
     },
@@ -6043,12 +6163,12 @@
   "1:city-suburb-town": {
    "say": "« Est-ce plutôt un village ou une grande ville ? Cochez pour chaque phrase. »",
    "first": "Demandez si l’école est dans un village ou dans une ville, et combien il y a d’écoles. Lisez la première phrase et cherchez le mot qui aide.",
-   "stuck": "L’élève cherche s’il y en a beaucoup ou un seul. Beaucoup de gens, de bus, de cinémas : la grande ville.",
+   "stuck": "L’élève cherche s’il y en a beaucoup ou un seul. Beaucoup de gens, d’immeubles, de cinémas : la grande ville.",
    "byType": {
     "G2-679": {
      "say": "« Est-ce plutôt un village ou une grande ville ? Cochez pour chaque phrase. »",
      "first": "Demandez si l’école est dans un village ou dans une ville, et combien il y a d’écoles. Lisez la première phrase et cherchez le mot qui aide.",
-     "stuck": "L’élève cherche s’il y en a beaucoup ou un seul. Beaucoup de gens, de bus, de cinémas : la grande ville."
+     "stuck": "L’élève cherche s’il y en a beaucoup ou un seul. Beaucoup de gens, d’immeubles, de cinémas : la grande ville."
     }
    }
   },
@@ -6208,7 +6328,7 @@
    "byType": {
     "G1-099": {
      "say": "« Coloriez la France, puis écrivez la lettre de chaque voisin. »",
-     "first": "Cherchez la France sur la carte. Lisez les noms des voisins et trouvez l’Espagne ensemble, au sud.",
+     "first": "Cherchez la France sur la carte. Lisez les noms des voisins et trouvez l’Espagne ensemble, au sud-ouest.",
      "stuck": "L’élève fait le tour de la France avec le doigt et lit la direction écrite à côté de chaque nom."
     }
    }

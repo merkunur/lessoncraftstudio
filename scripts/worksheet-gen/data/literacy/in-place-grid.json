@@ -9566,5 +9566,74 @@
   "why": "2026-12-22 (French defect batch): the keyboard, 3 units long, fills 25 % of its card, under the card-fill rule (younger than the page); the page takes another instrument",
   "slug": "mesures-facile-musique-g2235-5",
   "loc": "fr"
+ },
+ "G2-362|no||2||4|4": {
+  "reseed": 1,
+  "why": "2026-12-23 (no-defects): with tante and onkel this copy drew three riddles of two lines (at most two); the page is drawn from another seed",
+  "slug": "familie-og-slekt-g2362-4",
+  "loc": "no"
+ },
+ "G3-373|no|toys|2||1|": {
+  "drop": [
+   "toys/girl",
+   "toys/boy",
+   "toys/baby",
+   "toys/sandbox"
+  ],
+  "why": "2026-12-23 (no-defects): children, babies and sandpits are no things a child owns or shares out (\"Emma har 24 jenter\")",
+  "slug": "regnefortellinger-leker-g3373",
+  "loc": "no"
+ },
+ "G3-376|no|toys|2||1|": {
+  "drop": [
+   "toys/girl",
+   "toys/boy",
+   "toys/baby",
+   "toys/sandbox"
+  ],
+  "why": "2026-12-23 (no-defects): children, babies and sandpits are no things a child owns or shares out (\"Emma har 24 jenter\")",
+  "slug": "regnefortellinger-leker-g3376",
+  "loc": "no"
+ },
+ "G2-235|no|animals|1||1|": {
+  "drop": [
+   "animals/dolphin",
+   "animals/fish"
+  ],
+  "why": "2026-12-23 (no-defects): the dolphin drawn again (art-4) is flatter; 3 units long it fills 22 % of its card (the fish 24 %), under the card-fill rule; the page takes another animal",
+  "slug": "maling-lett-dyr-g2235",
+  "loc": "no"
+ },
+ "G2-278|de|farm animals bw|2||142|": {
+  "grid": {
+   "nouns": 5
+  },
+  "why": "sv-fr-defects-3 2026-12-23: camel and antelope are no farm animals; five animals read for the page are left (the level draws 6)",
+  "slug": "schreiben-zum-bild-bauernhoftiere-sw-g2278-142",
+  "loc": "de"
+ },
+ "G2-278|en|farm animals bw|2||142|": {
+  "grid": {
+   "nouns": 5
+  },
+  "why": "sv-fr-defects-3 2026-12-23: the camel is no farm animal; five animals read for the page are left (the level draws 6)",
+  "slug": "picture-writing-farm-animals-bw-g2278-142",
+  "loc": "en"
+ },
+ "G1-262|de|farm animals bw|1||4|": {
+  "grid": {
+   "gap": 4
+  },
+  "why": "sv-fr-defects-3 2026-12-23: crab and yak are no farm animals; the first letters of the farm animals left stand at most four apart (the level asks five)",
+  "slug": "alphabetisch-ordnen-leicht-bauernhoftiere-sw-g1262-4",
+  "loc": "de"
+ },
+ "G1-264|de|farm animals bw|3||4|": {
+  "grid": {
+   "closePairs": 0
+  },
+  "why": "sv-fr-defects-3 2026-12-23: crab, fish and antelope are no farm animals; no two farm animals left have second letters one or two apart",
+  "slug": "alphabetisch-ordnen-schwer-bauernhoftiere-sw-g1264-4",
+  "loc": "de"
  }
 }

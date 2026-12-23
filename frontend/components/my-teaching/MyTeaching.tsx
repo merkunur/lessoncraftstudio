@@ -52,6 +52,8 @@ export default function MyTeaching({ locale, plan, data, gate, gradeLabels, subj
     track('my-teaching-grade', { grade: g });
   };
   const now = grades.find((x) => x.grade === grade) || grades[0];
+  // a grade with its own words (<key>_<grade>: the French petite and moyenne section has themes, the grande section bilans)
+  const say = (k: string) => (ui as unknown as Record<string, string>)[`${k}_${now.grade}`] ?? (ui as unknown as Record<string, string>)[k];
   const gives: string[] = [];
   if (gate) {
     gives.push(gate.ui.gives_downloads);
@@ -94,8 +96,8 @@ export default function MyTeaching({ locale, plan, data, gate, gradeLabels, subj
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="grid gap-6 lg:col-span-2">
           {now.subjects.map((s) => (
-            <section key={s.subject} className={card} aria-label={fill(ui.unitsTitle, { subject: subjectLabels[s.subject] || s.subject })}>
-              <h2 className={h2}>{fill(ui.unitsTitle, { subject: subjectLabels[s.subject] || s.subject })}</h2>
+            <section key={s.subject} className={card} aria-label={fill(say('unitsTitle'), { subject: subjectLabels[`${s.subject}_${now.grade}`] || subjectLabels[s.subject] || s.subject })}>
+              <h2 className={h2}>{fill(say('unitsTitle'), { subject: subjectLabels[`${s.subject}_${now.grade}`] || subjectLabels[s.subject] || s.subject })}</h2>
               {s.plan ? <p className="mt-1"><a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/units/${s.plan.slug}`}>{fill(ui.planLink, { weeks: s.plan.weeks })}</a></p> : null}
               <ol className="mt-4 grid gap-2">
                 {s.units.map((u, i) => (
@@ -103,7 +105,7 @@ export default function MyTeaching({ locale, plan, data, gate, gradeLabels, subj
                     <span aria-hidden="true" className="font-lcsDisplay font-bold text-[#5E706A]">{i + 1}</span>
                     <a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/units/${u.slug}`}>{u.title}</a>
                     {i === 0 ? <span className="rounded-full bg-lcs-coral px-2.5 py-0.5 text-sm font-bold text-[#2A1206]">{ui.startHere}</span> : null}
-                    <span className="basis-full text-sm text-[#3D4F49] sm:basis-auto">{u.weeks === 1 ? fill(ui.unitFactsOneWeek, { lessons: u.lessons }) : fill(ui.unitFacts, { lessons: u.lessons, weeks: u.weeks })}</span>
+                    <span className="basis-full text-sm text-[#3D4F49] sm:basis-auto">{u.weeks === 1 ? fill(say('unitFactsOneWeek'), { lessons: u.lessons }) : fill(say('unitFacts'), { lessons: u.lessons, weeks: u.weeks })}</span>
                   </li>
                 ))}
               </ol>
@@ -117,7 +119,7 @@ export default function MyTeaching({ locale, plan, data, gate, gradeLabels, subj
             <h2 className={h2}>{ui.alsoTitle}</h2>
             <ul className="mt-3 grid gap-1">
               {data.hasSubPlans && now.subPlans > 1 ? <li><a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/sub-plans`}>{fill(ui.alsoSubPlans, { n: now.subPlans })}</a></li> : null}
-              {data.hasChecks && now.checks > 1 ? <li><a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/assessments`}>{fill(ui.alsoChecks, { n: now.checks })}</a></li> : null}
+              {data.hasChecks && now.checks > 1 ? <li><a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/assessments`}>{fill(say('alsoChecks'), { n: now.checks })}</a></li> : null}
               {data.hasStandards ? <li><a className={`${link} inline-flex min-h-[44px] items-center`} href={`/${locale}/curriculum`}>{ui.alsoStandards}</a></li> : null}
               {topicHrefs[now.grade] ? <li><a className={`${link} inline-flex min-h-[44px] items-center`} href={topicHrefs[now.grade]}>{ui.alsoWorksheets}</a></li> : null}
             </ul>

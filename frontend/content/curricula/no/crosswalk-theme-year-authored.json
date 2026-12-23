@@ -1,0 +1,1307 @@
+{
+ "$comment": "Norwegian theme year (batch no-themes-p, 2026-12-23): the teaching points → the goals of the Rammeplan for barnehagen (band P) the activities of the 38 themes teach. Read by scripts/curricula/build-no.js through theme-year-no.js, after the other authored files; a goal already there is not repeated.",
+ "points": {
+  "K:read-picture-book": {
+   "rows": [
+    {
+     "id": "RP.9.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"På lekeplassen\" (Velkommen i barnehagen), \"Boka om meg\" (Dette er jeg), \"Vi flytter\" (Venner og følelser) and 34 more themes."
+  },
+  "K:greet-ask-and-tell": {
+   "rows": [
+    {
+     "id": "RP.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hei! Hva heter du?\" (Velkommen i barnehagen)."
+  },
+  "P:how-many-are-we": {
+   "rows": [
+    {
+     "id": "RP.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvor mange er vi i dag?\" (Velkommen i barnehagen), \"Vi teller på mange språk\" (Mange språk, én barnehage), \"Hvem er her, og hvem er hjemme i dag?\" (Frisk og sterk)."
+  },
+  "P:my-coat-hook": {
+   "rows": [
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Plassen min og bildet mitt\" (Velkommen i barnehagen)."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Veien til huska\" (Velkommen i barnehagen), \"Bort til brannbilen\" (Brannvern), \"Ekornet leter etter kongla\" (Dyrene i skogen) and 4 more themes."
+  },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Navnet mitt: klapp og prikk\" (Dette er jeg)."
+  },
+  "K:move-and-count": {
+   "rows": [
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Så gammel er jeg: tell og hopp\" (Dette er jeg), \"Klapp, tramp og stopp!\" (Musikk og teater)."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "RP.1.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Dette liker jeg\" (Dette er jeg), \"Dette kan jeg, dette øver jeg på\" (Frisk og sterk)."
+  },
+  "K:human-body": {
+   "rows": [
+    {
+     "id": "RP.9.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ansiktet mitt i speilet\" (Dette er jeg), \"Alle har en kropp, ingen er like\" (Hjemme hos oss), \"Kroppen min bestemmer jeg over\" (Barn har rettigheter)."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Bursdagskaka og ballongene\" (Dette er jeg), \"Et stort eple og et lite\" (Bær, epler og høstbord), \"Bladet daler ned\" (Høst i skogen) and 20 more themes."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ord som varmer\" (Venner og følelser)."
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva er borte?\" (Venner og følelser), \"Hvem er borte fra fjøset?\" (Dyreunger på gården)."
+  },
+  "K:teach-a-game": {
+   "rows": [
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi lærer bort en lek\" (Venner og følelser), \"En lek hjemmefra\" (Mange språk, én barnehage), \"En lek alle kan være med på\" (Barn har rettigheter) and 1 more themes."
+  },
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Smak på frukten, si ordet\" (Bær, epler og høstbord), \"Kjenn etter i posen: grønnsaker\" (Fra jord til bord), \"I verktøykassa\" (Vi bygger) and 1 more themes."
+  },
+  "P:kitchen-lab": {
+   "rows": [
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi koker eplemos\" (Bær, epler og høstbord), \"Vi koker grønnsakssuppe\" (Fra jord til bord)."
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "RP.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem kan hjelpe meg?\" (Brannvern)."
+  },
+  "K:place-words": {
+   "rows": [
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Foran, bak og ved siden av\" (Brannvern)."
+  },
+  "P:fire-brigade-kit": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva har brannfolkene med seg?\" (Brannvern)."
+  },
+  "P:movement-course": {
+   "rows": [
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ut og bort til møteplassen: hinderløype\" (Brannvern), \"Hinderløype i snøen\" (Ute om vinteren)."
+  },
+  "P:mushroom-show-an-adult": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Sopp: se, og vis en voksen\" (Høst i skogen)."
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Gåter: Hvem er jeg?\" (Dyrene i skogen), \"Hvem har kledd seg ut?\" (Karneval og fastelavn)."
+  },
+  "K:shadow-closure": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem eier skyggen?\" (Dyrene i skogen)."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "RP.9.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Reir, hi og maurtue\" (Dyrene i skogen), \"Gårdsdyr eller ville dyr?\" (Dyreunger på gården)."
+  },
+  "K:act-out-verbs": {
+   "rows": [
+    {
+     "id": "RP.9.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Smyge som reven, hoppe som frosken\" (Dyrene i skogen), \"Trippe, trampe og snike\" (Det var en gang)."
+  },
+  "K:sound-story": {
+   "rows": [
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi lager lyden av en storm\" (Regn og vind)."
+  },
+  "K:which-holds-more": {
+   "rows": [
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvor er det plass til mest regnvann?\" (Regn og vind), \"Fullt, tomt og litt til\" (Vann), \"Hvor mye vann er det i kanna?\" (Vi sår og dyrker)."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvordan er været i dag?\" (Regn og vind), \"Varmt og kaldt: Hvor smelter isen først?\" (Snø og is), \"Uka vår ute\" (Ute om vinteren)."
+  },
+  "K:bilingual-cards": {
+   "rows": [
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Én ting, mange språk\" (Mange språk, én barnehage)."
+  },
+  "K:ways-of-speaking": {
+   "rows": [
+    {
+     "id": "RP.9.7.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hei på mange måter\" (Mange språk, én barnehage)."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "RP.1.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Mat fra mange kjøkken\" (Mange språk, én barnehage)."
+  },
+  "P:peel-to-soil": {
+   "rows": [
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvor blir det av skrellet?\" (Fra jord til bord), \"Komposten blir til jord\" (Vi sår og dyrker)."
+  },
+  "K:characters-in-a-play": {
+   "rows": [
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi spiller eventyret med dukker\" (Det var en gang)."
+  },
+  "K:retell-beginning-middle-end": {
+   "rows": [
+    {
+     "id": "RP.9.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Pannekaka triller av sted\" (Det var en gang)."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Den minste, den mellomste og den største\" (Det var en gang)."
+  },
+  "P:build-like-the-picture": {
+   "rows": [
+    {
+     "id": "RP.9.5.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi bygger bru over elva\" (Det var en gang), \"Bygg som på bildet\" (Vi bygger)."
+  },
+  "P:lantern-patterns": {
+   "rows": [
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ei rekke med lykter\" (Lys i mørket)."
+  },
+  "P:be-seen": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Refleksen skinner når lyset treffer den\" (Lys i mørket)."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Dag og natt\" (Lys i mørket)."
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "RP.9.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvor er mørket når det er lyst?\" (Lys i mørket)."
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Fem fingre, fem spørsmål\" (Hjemme hos oss)."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem bor hjemme hos meg?\" (Hjemme hos oss)."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "RP.9.7.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Morgen og kveld\" (Hjemme hos oss), \"Vaske hendene, steg for steg\" (Frisk og sterk)."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "RP.9.7.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Én snakker, alle lytter\" (Barn har rettigheter)."
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "RP.9.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Spør først, så bilde\" (Barn har rettigheter)."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "RP.1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi stemmer: Hva skal vi leke?\" (Barn har rettigheter), \"Ett flagg til hver\" (17. mai)."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "RP.9.7.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Alle barn har rett til det\" (Barn har rettigheter)."
+  },
+  "K:name-solid-shapes": {
+   "rows": [
+    {
+     "id": "RP.9.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva ruller, og hva står?\" (Vi bygger)."
+  },
+  "K:natural-made": {
+   "rows": [
+    {
+     "id": "RP.9.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Tre, stein og plast\" (Vi bygger)."
+  },
+  "K:class-thank-you-note": {
+   "rows": [
+    {
+     "id": "RP.1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Takk skal du ha!\" (Advent og pepperkaker)."
+  },
+  "P:advent-wreath-count": {
+   "rows": [
+    {
+     "id": "RP.9.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ett lys til hver søndag\" (Advent og pepperkaker)."
+  },
+  "P:song-in-pictures": {
+   "rows": [
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"En sang i bilder: Ro, ro til fiskeskjær\" (Lucia), \"Vi går rundt juletreet\" (Jul)."
+  },
+  "P:lucia-procession-count": {
+   "rows": [
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvor mange lys er det i toget?\" (Lucia)."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Luciamorgen med alle sansene\" (Lucia), \"Se, høre, lukte, smake og kjenne\" (Kroppen og sansene)."
+  },
+  "2:share-and-group": {
+   "rows": [
+    {
+     "id": "RP.9.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Én til deg og én til meg\" (Jul)."
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "RP.9.7.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"En hilsen på vei\" (Jul)."
+  },
+  "K:how-to-draw": {
+   "rows": [
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Gjør reinsdyret ferdig\" (Jul), \"Bamsen er syk\" (Frisk og sterk)."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "RP.1.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Treet vårt om vinteren\" (Snø og is), \"Hva trenger vi på påsketuren?\" (Påske)."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "RP.3.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hør etter og fargelegg klærne\" (Klær i kulda)."
+  },
+  "P:boot-pairs": {
+   "rows": [
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"To og to: votter og støvler\" (Klær i kulda)."
+  },
+  "P:dressing-order": {
+   "rows": [
+    {
+     "id": "RP.3.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva tar du på først?\" (Klær i kulda)."
+  },
+  "P:bird-table-count": {
+   "rows": [
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem kom til fuglebrettet?\" (Fuglene ved fuglebrettet)."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem kan fly?\" (Fuglene ved fuglebrettet)."
+  },
+  "K:fact-text-key-details": {
+   "rows": [
+    {
+     "id": "RP.9.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva vet vi om ekornet?\" (Spor i snøen)."
+  },
+  "P:our-flag": {
+   "rows": [
+    {
+     "id": "RP.1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.6.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"6. februar: samenes nasjonaldag\" (Ute om vinteren), \"Rødt, hvitt og blått\" (17. mai)."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"En maske med runde eller firkantede øyne\" (Karneval og fastelavn)."
+  },
+  "P:carnival-mask-mirror": {
+   "rows": [
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"En maske med to like sider\" (Karneval og fastelavn)."
+  },
+  "K:listening-to-noises": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Ørene åpne!\" (Kroppen og sansene)."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Min egen strimmel: så lang er jeg\" (Kroppen og sansene)."
+  },
+  "K:follow-steps-in-order": {
+   "rows": [
+    {
+     "id": "RP.9.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Nese, øre, mage: Gjør som jeg sier\" (Kroppen og sansene)."
+  },
+  "K:numbered-steps-how-to": {
+   "rows": [
+    {
+     "id": "RP.9.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Skiva mi, steg for steg\" (Frisk og sterk)."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "RP.1.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Mat på matbordet vårt\" (Frisk og sterk)."
+  },
+  "K:sink-float": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Flyter det, eller synker det?\" (Vann)."
+  },
+  "P:safe-at-the-water": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Alltid en voksen ved vannet\" (Vann)."
+  },
+  "K:picture-talk": {
+   "rows": [
+    {
+     "id": "RP.9.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi går på utstilling\" (Musikk og teater)."
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "RP.9.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Stille eller høyt?\" (Musikk og teater)."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Like mange fugler på greina?\" (Vårtegn)."
+  },
+  "P:birds-that-leave": {
+   "rows": [
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Trekkfuglene kommer tilbake\" (Vårtegn)."
+  },
+  "K:posters-persuade": {
+   "rows": [
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi lager en plakat\" (Vi tar vare på tingene våre)."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "RP.9.5.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva hører sammen?\" (Vi tar vare på tingene våre)."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "RP.1.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvilken dunk?\" (Vi tar vare på tingene våre)."
+  },
+  "K:picture-signs-for-order": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Alt har sin plass\" (Vi tar vare på tingene våre)."
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "RP.9.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva kan rundingen bli?\" (Vi tar vare på tingene våre)."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "RP.9.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva trenger frøet?\" (Vi sår og dyrker)."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hvem er ungen til hvem?\" (Dyreunger på gården)."
+  },
+  "K:voice-that-fits": {
+   "rows": [
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Rope hurra, hviske hysj\" (17. mai)."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "RP.9.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Først, så og sist i akebakken\" (Ute om vinteren), \"Først i maurstien\" (Småkryp)."
+  },
+  "P:caterpillar-to-butterfly": {
+   "rows": [
+    {
+     "id": "RP.9.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Fra larve til sommerfugl\" (Småkryp)."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "RP.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Hva trenger frosken?\" (Småkryp)."
+  },
+  "K:print-around-us": {
+   "rows": [
+    {
+     "id": "RP.9.7.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Skilt vi kjenner igjen\" (Ut i nærmiljøet)."
+  },
+  "K:birds-eye-view": {
+   "rows": [
+    {
+     "id": "RP.9.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Sett fra siden og ovenfra\" (Ut i nærmiljøet)."
+  },
+  "K:road-safety": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Rød mann, grønn mann\" (Ut i nærmiljøet)."
+  },
+  "K:one-rhyme-two-ways": {
+   "rows": [
+    {
+     "id": "RP.9.1.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Samme regle på to måter\" (I fjæra)."
+  },
+  "K:same-different-visual": {
+   "rows": [
+    {
+     "id": "RP.9.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.9.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Stor, liten og like stor på stranda\" (I fjæra)."
+  },
+  "K:living-nonliving": {
+   "rows": [
+    {
+     "id": "RP.9.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Lever det?\" (I fjæra)."
+  },
+  "K:share-and-celebrate": {
+   "rows": [
+    {
+     "id": "RP.9.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi viser fram året vårt\" (Sommer og sankthans)."
+  },
+  "P:flower-wreath-pattern": {
+   "rows": [
+    {
+     "id": "RP.9.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"En krans av blomster\" (Sommer og sankthans)."
+  },
+  "P:bonfire-distance": {
+   "rows": [
+    {
+     "id": "RP.1.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "RP.3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Vi står utenfor tauet\" (Sommer og sankthans)."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "RP.9.6.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In the theme year of the barnehage (3 to 5 years) the group works on these goals with real things, play and talk, then with the sheet: \"Jeg synes, du synes\" (Sommer og sankthans)."
+  }
+ }
+}

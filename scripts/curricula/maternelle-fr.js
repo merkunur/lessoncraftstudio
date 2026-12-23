@@ -389,4 +389,11 @@ const addWorldCe1Rows = (rows, nodes, problems) => addRows('crosswalk-world-ce1-
 /** the rows of the French CE2, sciences and histoire-géographie-EMC (batch fr-units-world-3): the programmes of CE2, and the cycle 2 programme of 2020, still in force for sciences in CE2 */
 const addWorldCe2Rows = (rows, nodes, problems) => addRows('crosswalk-world-ce2-authored.json', (n) => /^(HG|ST|EMC|EV)\.CE2\.|^QM/.test(n.id), rows, nodes, problems);
 
-module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows, addThemeYearRows, addWorldCpRows, addWorldCe1Rows, addWorldCe2Rows };
+/** the last open lines, all years (batch fr-last, 2026-12-23): `teaches` where another file only said `prepares` on the same point */
+const addLastRows = (rows, nodes, problems) => {
+  const o = addRows('crosswalk-last-authored.json', (n) => !/^HG|^ST|^EMC/.test(n.id), rows, nodes, problems);
+  for (const e of Object.values(rows || {})) if (e.rows) e.rows = e.rows.filter((r, i) => r.rel !== 'prepares' || !e.rows.some((x, k) => k !== i && x.id === r.id && x.rel === 'teaches'));
+  return o;
+};
+
+module.exports = { maternelle, emcCycle2, evar, addPreschoolRows, addEmcRows, addPsRows, addEvarRows, addThemeYearRows, addWorldCpRows, addWorldCe1Rows, addWorldCe2Rows, addLastRows };

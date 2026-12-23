@@ -23,7 +23,8 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
     getTranslations({ locale, namespace: 'topicPage.breadcrumb' }),
   ]);
-  const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
+  // (texts-nl-no, 2026-12-23) a language may name the year before school itself (gradeName_K: «Siste år i barnehagen»), as the unit pages do
+  const gradeLabel = (g: string) => (g === 'K' && ui.gradeName_K ? ui.gradeName_K : LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const [cuListed, cuUi] = await Promise.all([listedCurriculumPages(locale), getCurriculumUi(locale)]);
   const checklists = cuListed.live && cuUi ? cuUi.hubTitle : null;
   const [asChecks, asUi] = await Promise.all([listedChecks(locale), getAssessmentUi(locale)]);

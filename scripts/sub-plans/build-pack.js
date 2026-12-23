@@ -84,7 +84,7 @@ function html(pack, ver) {
   const any = pre ? ['pkAny1', 'pkAny2', 'pkAny3', 'pkAny4'] : ['pdfAny1', 'pdfAny2', 'pdfAny3', 'pdfAny4'];
   const anyTitle = kind === 'half' ? ui.verAnyTitleHalf : kind === 'lesson' ? ui.verAnyTitleLesson : ui.pdfAnyTitle;
   const glance = kind === 'half' ? ui.verGlanceHalf : kind === 'lesson' ? ui.verGlanceLesson : ui.dayTitle;
-  const note = '<section class="sheet"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ui.packWord, ...(ver ? [ui['verLabel_' + ver.id]] : [])].join(' · ')) + '</p><h1>' + esc(ui.pdfTitle) + '</h1><p class="hello">' + esc(ui.pdfHello) + '</p><p class="intro">' + esc(intro) + '</p>'
+  const note = '<section class="sheet' + (blocks.length >= 9 ? ' nine' : '') + '"><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, ui.packWord, ...(ver ? [ui['verLabel_' + ver.id]] : [])].join(' · ')) + '</p><h1>' + esc(ui.pdfTitle) + '</h1><p class="hello">' + esc(ui.pdfHello) + '</p><p class="intro">' + esc(intro) + '</p>'
     + '<div class="two"><div><h3>' + esc(ui.pdfBeforeTitle) + '</h3>' + li(before) + '</div><div><h3>' + esc(anyTitle) + '</h3>' + li(any) + '</div></div>'
     + '<h2>' + esc(glance) + '</h2><table class="day"><thead><tr><th></th><th>' + esc(ui.dayColBlock) + '</th><th>' + esc(ui.dayColPage) + '</th><th class="m">' + esc(ui.dayColTime) + '</th><th></th></tr></thead><tbody>' + day + '</tbody></table></section>';
   // what the guest teacher says first and does first in the opening block of the version: the morning greeting where
@@ -94,7 +94,9 @@ function html(pack, ver) {
   const morningGreet = (b) => b.key === 'morning' && kind !== 'lesson' && !(ver && ver.id === 'half-day-afternoon');
   // the end of the day: the dismissal (or a preschool pick-up) where the version ends the day; lunch where the morning half ends
   const last = blocks[blocks.length - 1];
-  const handOut = (b) => (pre
+  // a title that ends in ? or ! is its own sentence: «Wie viele Laute hörst du? Das Blatt für alle.», never «hörst du?: das Blatt»
+  const ask = (x) => x.replace(/([?!…])[\s\u00a0\u202f]?: *(\S)/, (m, q, c) => q + ' ' + c.toUpperCase());
+  const handOut = (b) => ask(pre
     ? fill(b.use === 'show' ? ui.pkHandOutShow : b.core ? ui.pkHandOutClass : ui.pkHandOutNone, { title: b.title })
     : fill(b.hard && b.easy ? ui.pdfHandOutText : b.easy ? ui.pdfHandOutTextEasy : b.hard ? ui.pdfHandOutTextHard : ui.pdfHandOutTextPlain, { title: b.title }));
   const ending = (b) => (pre && b.key === 'calm' ? [ui.pdfBellTitle, ui.pkBell]
@@ -121,10 +123,10 @@ function html(pack, ver) {
       + '<dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(b.script.stuck) + '</dd>' + (end ? '<dt>' + esc(end[0]) + '</dt><dd class="bell">' + esc(end[1]) + '</dd>' : '') + (b.pause ? '<dt>' + esc(ui.verPauseTitle) + '</dt><dd class="bell">' + esc(b.pause) + '</dd>' : '')]);
   }
   if (kind === 'lesson') articles.push(['close', ui.verBlockClose, ver.close, '<dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(ui.verCloseSay) + '</dd><dt>' + esc(ui.pdfFirst) + '</dt><dd>' + esc(ui.verCloseDo) + '</dd>']);
-  const extra = spares.map((spare) => '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(fill((spare.group && ui.verSpareHandOutGroup) || ui['verSpareHandOut_' + pack.grade] || ui.verSpareHandOut, { title: spare.title })) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>').join('');
+  const extra = spares.map((spare) => '<article class="block"><header><h3>' + esc(ui.verSpareName) + '</h3></header><dl><dt>' + esc(ui.pdfHandOut) + '</dt><dd>' + esc(ask(fill((spare.group && ui.verSpareHandOutGroup) || ui['verSpareHandOut_' + pack.grade] || ui.verSpareHandOut, { title: spare.title }))) + '</dd><dt>' + esc(ui.pdfSay) + '</dt><dd class="say">' + esc(spare.script.say) + '</dd><dt>' + esc(ui.pdfStuck) + '</dt><dd>' + esc(spare.script.stuck) + '</dd></dl></article>').join('');
   // first what to do with the class between the blocks (nothing on this list needs a copy or a screen), then the blocks
   const over = '<article class="block fill"><header><h3>' + esc(ui.pdfFillTitle) + '</h3></header>' + li(['pdfFill1', 'pdfFill2', 'pdfFill3', 'pdfFill4', 'pdfFill5']) + '</article>';
-  const flow = '<section class="flow">' + over + '<h2 class="top' + (spare ? ' after' : '') + '">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
+  const flow = '<section class="flow">' + over + '<h2 class="top after">' + esc(ui.pdfScriptTitle) + '</h2>' + articles.map((a, i) => card(i + 1, a[1], a[2], a[3])).join('') + extra + '</section>';
   const field = (k, n) => '<div class="field"><h3>' + esc(ui[k]) + '</h3>' + lines(n) + '</div>';
   const report = '<section class="sheet"><h1 class="small">' + esc(ui.pdfReportTitle) + '</h1><p class="intro">' + esc(ui.pdfReportLead) + '</p>' + field('pdfReportDone', 3) + field('pdfReportNot', 2) + field('pdfReportHelp', 4) + field('pdfReportGood', 2) + field('pdfReportAbsent', 2) + field('pdfReportNotes', 4) + field('pdfReportSign', 1) + '</section>';
   const sheet = (fields, lead) => '<section class="sheet"><h1 class="small">' + esc(ui.pdfClassTitle) + '</h1>' + (lead ? '<p class="intro">' + esc(ui.pdfClassLead) + '</p>' : '') + fields.map(([k, n]) => field(k, n)).join('') + '</section>';
@@ -187,6 +189,9 @@ h2 { font-size: 15pt; margin-top: 5mm; }
 h2.top { margin-top: 0; font-size: 22pt; }
 h2.top.after { margin-top: 7mm; }
 table { border-collapse: collapse; width: 100%; margin-top: 2mm; font-size: 10.5pt; }
+/* nine blocks: the whole day table stays on the first page (sv-fr-defects-3, 2026-12-23) */
+.nine .two { font-size: 9.3pt; line-height: 1.28; margin-top: 2.5mm; }
+.nine .day td, .nine .day th { padding-top: 1.05mm; padding-bottom: 1.05mm; }
 .day th { text-align: left; font-size: 8.5pt; letter-spacing: 0.05em; text-transform: uppercase; color: #46625b; padding: 0 3mm 1.5mm 0; border-bottom: 1.5pt solid #14332d; }
 .day td { padding: 1.6mm 3mm 1.6mm 0; border-bottom: 0.5pt solid #b9c7c3; vertical-align: top; }
 .day td.n { font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #146b5e; width: 8mm; }

@@ -30,7 +30,7 @@ const SKILL = {
   'G1-685': ["Het kind ziet het verschil tussen een letter, een woord en een zin, telt de woorden in een zin en maakt van losse woorden zelf een zin.","Letter, woord en zin uit elkaar houden."],
   'G1-731': ["Sommige letters hebben alleen een romp, andere een stok of een staart. Het kind zet de letters goed op de schrijflijnen en schrijft woorden over.","Letters met romp, stok en staart goed op de lijn zetten."],
   'G1-903': ["Een zin leest pas fijn als er ruimte tussen de woorden zit. Het kind verdeelt een plakzin in woorden en schrijft hem daarna goed op.","Een zin schrijven met ruimte tussen de woorden."],
-  'K-664': ["Zak of zaak, pan of pen: één andere letter maakt een ander woord. Het kind leest precies, kiest het woord bij het plaatje en schrijft het.","Woorden met één andere letter precies lezen."],
+  'K-664': ["Zak of zaak, pan of pen: één andere klank maakt een ander woord. Het kind leest precies, kiest het woord bij het plaatje en schrijft het.","Woorden met één andere klank precies lezen."],
   'G1-692': ["Een kort winterversje om uit het hoofd te leren: het kind zegt het na met bewegingen, zoekt rijmwoorden en zegt het daarna voor de klas.","Een versje leren en rijmwoorden horen."],
   'G1-738': ["Het kind luistert naar een opdracht met twee stappen en voert die in de goede volgorde uit met potlood: omcirkelen, onderstrepen en tekenen.","Een opdracht met twee stappen onthouden en doen."],
   'G1-737': ["Het kind neemt iets mee, maakt een spreekkaart met vier vragen en vertelt daarmee aan de klas wat het is, van wie het is en waarom het bijzonder is.","Iets laten zien en erover vertellen met een spreekkaart."],

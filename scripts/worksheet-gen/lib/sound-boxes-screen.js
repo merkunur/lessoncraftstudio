@@ -42,7 +42,7 @@ function spellItem(c, theme, loc, face) {
   }
   const tiles = row(order.map((v) => `<span class="ws-achip" data-lcs-tile data-lcs-label="${esc(sounds[v])}" style="width:${TILE}px;height:${TILE}px;box-sizing:border-box;font-size:40px">${esc(sounds[v])}</span>`).join(''), 12);
   return card(`data-lcs-vocab="${esc(c.key)}" data-lcs-face="${face}" data-lcs-given="${given}" data-lcs-word="${esc(sounds.join(''))}"`,
-    pic(theme, c.noun, c.key, 150) + slots + tiles);
+    pic(c.theme || theme, c.noun, c.key, 150) + slots + tiles);
 }
 
 // the counts on offer run from the page's fewest sounds to its most (2026-10-06: 1-6 offered on pages of 2-5 sounds —
@@ -50,12 +50,12 @@ function spellItem(c, theme, loc, face) {
 function countItem(c, theme, NUMS) {
   const w = Math.floor((SCR_W - 24 - (NUMS.length - 1) * 12) / Math.max(NUMS.length, 4));
   const opts = NUMS.map((n, i) => `<span class="ws-achip" data-lcs-opt="${i}" data-lcs-label="${n}"${n === c.chunks.length ? ' data-lcs-correct="1"' : ''} style="width:${w}px;height:${OPT_H}px;box-sizing:border-box;font-size:40px">${n}</span>`).join('');
-  return card(`data-lcs-vocab="${esc(c.key)}" data-lcs-face="count"`, pic(theme, c.noun, c.key, 170) + row(opts, 12));
+  return card(`data-lcs-vocab="${esc(c.key)}" data-lcs-face="count"`, pic(c.theme || theme, c.noun, c.key, 170) + row(opts, 12));
 }
 
 function blendItem(c, theme) {
   const boxes = row(c.chunks.map(printedBox).join(''));
-  const opts = c.choices.map((ch, i) => `<span class="ws-achip" data-lcs-opt="${i}" data-lcs-label="${esc(ch.key)}"${i === c.target ? ' data-lcs-correct="1"' : ''} style="width:190px;height:170px;box-sizing:border-box;padding:10px">${pic(theme, ch.noun, ch.key, 140)}</span>`).join('');
+  const opts = c.choices.map((ch, i) => `<span class="ws-achip" data-lcs-opt="${i}" data-lcs-label="${esc(ch.key)}"${i === c.target ? ' data-lcs-correct="1"' : ''} style="width:190px;height:170px;box-sizing:border-box;padding:10px">${pic(ch.theme || theme, ch.noun, ch.key, 140)}</span>`).join('');
   return card(`data-lcs-face="blend" data-lcs-sounds="${esc(c.chunks.join('|'))}"`, boxes + row(opts, 14));
 }
 

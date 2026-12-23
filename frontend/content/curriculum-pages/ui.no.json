@@ -1,7 +1,7 @@
 {
  "hubCrumb": "Kompetansemål",
- "hubMetaTitle": "Kompetansemål i norsk og matematikk i LK20, med økter",
- "hubMetaDescription": "Kompetansemålene i norsk og matematikk i LK20 og to fagområder i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
+ "hubMetaTitle": "LK20: kompetansemål i norsk, matematikk og naturfag",
+ "hubMetaDescription": "Kompetansemålene i norsk, matematikk, naturfag og samfunnsfag i LK20 og to fagområder i rammeplanen: økter og arbeidsark, og hvor mange mål de dekker.",
  "hubEyebrow": "LK20 og rammeplanen",
  "hubTitle": "Kompetansemål og rammeplan med øktene våre",
  "hubLead": "Hver side hører til én læreplan i LK20 eller ett fagområde i Rammeplan for barnehagen. Målene står samlet, med øktene og arbeidsarkene våre under, ordnet etter emne. Du ser hvor mange av målene vi har økter til, og hvor mange som mangler.",
@@ -10,7 +10,7 @@
  "hubPageFacts": "{taught} av {objectives} mål med økter eller arbeidsark",
  "hubPageFactsParts": "{taught} av {parts} deler med økter eller arbeidsark",
  "hubMissingTitle": "Ingen oversikt ennå",
- "hubMissing": "En oversikt kommer når øktene våre dekker nok av målene i en læreplan. De andre fagene følger etter hvert som emnene blir ferdige.",
+ "hubMissing": "En læreplan får sin egen oversikt når øktene våre dekker nok av målene i den.",
  "hubNote": "Hvilke økter som hører til hvilke mål, har vi selv bestemt. Utdanningsdirektoratet har ikke laget, gjennomgått eller godkjent oversiktene.",
  "set_no": "LK20 og Rammeplan for barnehagen",
  "subject_math": "Matematikk",
@@ -35,7 +35,7 @@
  "printSource": "LessonCraftStudio · {url}",
  "howTitle": "Slik leser du oversikten",
  "howText": "Hver del samler kompetansemålene etter ett trinn. Under står øktene våre, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. Ordlyden i målene er ikke gjengitt her.",
- "howText_lk20-matematikk": "Hver del samler kompetansemålene etter ett trinn. Under står øktene våre, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. Vi har ennå ingen økter til koordinatsystemet. Ordlyden i målene er ikke gjengitt her.",
+ "howText_lk20-matematikk": "Hver del samler kompetansemålene etter ett trinn. Under står øktene våre, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. Målene om koordinatsystemet forbereder vi bare, med koordinater i et rutenett. Ordlyden i målene er ikke gjengitt her.",
  "officialLead": "Den nøyaktige ordlyden finner du i læreplanen:",
  "officialLink": "{title} ({year})",
  "groupsTitle": "Målene",
@@ -58,5 +58,11 @@
  "lead_lk20-norsk": "Kompetansemålene i norsk etter 2. og 4. trinn, med øktene og arbeidsarkene våre til 1., 2. og 3. trinn: bokstaver og lyder, lesing, skriving, rettskriving, grammatikk, faktatekster, nynorsk og muntlig. Målene gjelder ved utgangen av 2. og 4. trinn, og arbeidet med dem går over to år.",
  "howText_lk20-norsk": "Målene er samlet etter 2. og etter 4. trinn. Under står øktene våre til 1., 2. og 3. trinn, ordnet etter emne. Øktene til 3. trinn begynner på målene etter 4. trinn; elevene arbeider videre med dem på 4. trinn. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Ordlyden i målene er ikke gjengitt her.",
  "lead_rammeplan-kommunikasjon-sprak-tekst": "Punktene i fagområdet «Kommunikasjon, språk og tekst» fra Rammeplan for barnehagen, med øktene og arkene våre til de eldste barna. Rammeplanen sier hva barnehagen skal bidra til. Den setter ikke mål for hva det enkelte barnet skal kunne.",
- "howText_rammeplan-kommunikasjon-sprak-tekst": "Under fagområdet står øktene våre, ordnet etter emne. Tallet viser hvor mange av punktene i fagområdet vi har minst én økt til. Ordlyden i punktene er ikke gjengitt her. Øktene er bare en liten del av språkarbeidet i barnehagen: Samtalene ved matbordet, i garderoben og i leken gir barna minst like mye."
+ "howText_rammeplan-kommunikasjon-sprak-tekst": "Under fagområdet står øktene våre, ordnet etter emne. Tallet viser hvor mange av punktene i fagområdet vi har minst én økt til. Ordlyden i punktene er ikke gjengitt her. Øktene er bare en liten del av språkarbeidet i barnehagen: Samtalene ved matbordet, i garderoben og i leken gir barna minst like mye.",
+ "subject_science": "Naturfag",
+ "lead_lk20-naturfag": "Kompetansemålene i naturfag etter 2. trinn, med øktene og arbeidsarkene våre til 1. og 2. trinn: undring og undersøkelser, kroppen og sansene, planter og dyr, årstidene, vær og himmel, stoffer og ting, oppfinnelser og miljøvalg. Målene gjelder ved utgangen av 2. trinn, og arbeidet med dem går over to år.",
+ "howText_lk20-naturfag": "Målene er samlet etter 2. trinn. Under står øktene våre til 1. og 2. trinn, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Samiske tradisjoner for å dele inn året er ikke med i øktene ennå. Mye av naturfaget foregår ute, og arkene er bare en del av det. Ordlyden i målene er ikke gjengitt her.",
+ "subject_social": "Samfunnsfag",
+ "lead_lk20-samfunnsfag": "Kompetansemålene i samfunnsfag etter 2. trinn, med øktene og arbeidsarkene våre til 1. og 2. trinn: regler og avstemninger, vennskap og grenser, familie og slekt, kart og landskap, livet før i tida, nettvett, penger og miljø. Målene gjelder ved utgangen av 2. trinn, og arbeidet med dem går over to år.",
+ "howText_lk20-samfunnsfag": "Målene er samlet etter 2. trinn. Under står øktene våre til 1. og 2. trinn, ordnet etter emne. Tallet viser hvor mange av målene vi har minst én økt til. At en økt står her, betyr at elevene arbeider mot målet, ikke at de har nådd det. Målet om mangfold og folkegrupper forbereder vi med de nasjonale minoritetene; økter om samisk språk og kultur har vi ikke ennå. Ordlyden i målene er ikke gjengitt her."
 }

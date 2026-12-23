@@ -5354,10 +5354,17 @@
      "id": "2:read-and-answer#lecture-et-questions",
      "types": [
       "G2-254",
-      "G2-270"
+      "G2-270",
+      "K-631"
      ],
      "tool": null,
-     "activity": "marlo-magnifier.trait-evidence.rl-1-3"
+     "activity": "marlo-magnifier.trait-evidence.rl-1-3",
+     "titles": {
+      "K-631": "Je lis seul un texte plus long : « Qui a pris le sucre ? »"
+     },
+     "prefer": [
+      "petits-livres-k631-quiaprislesucre"
+     ]
     },
     {
      "point": "2:pronouns",
@@ -13118,8 +13125,8 @@
    "subject": "thinking",
    "title": "Observer et réfléchir",
    "metaTitle": "Logique GS : observer et réfléchir | Séquence",
-   "metaDescription": "Grande section : 4 leçons, 8 séances sur 2 semaines pour observer, comparer, trouver les différences, reconnaître les ombres et sortir du labyrinthe.",
-   "weeks": 2,
+   "metaDescription": "Grande section : {L} leçons en {W} semaines pour comparer deux images, trouver l'intrus, l'ombre, le chemin, l'image qui manque, et copier un dessin.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:same-different-visual",
@@ -13146,6 +13153,19 @@
      "point": "K:mazes",
      "types": [
       "K-405"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-298",
+      "K-286"
      ]
     }
    ]

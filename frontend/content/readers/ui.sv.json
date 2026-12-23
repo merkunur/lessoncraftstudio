@@ -16,7 +16,7 @@
  "kindDecodableTitle": "Ljudenliga småböcker",
  "kindDecodableText": "Varje ord i en ljudenlig småbok går att ljuda med de bokstäver klassen redan kan, eller är ett hjärtord som klassen redan har lärt sig. Textsidorna har inga bilder: barnet läser varje mening och ritar en bild till den. Barnets bild visar om meningen är förstådd, och det finns ingen färdig bild som avslöjar vad det står.",
  "kindPictureTitle": "Småböcker med bilder",
- "kindPictureText": "Småböckerna med bilder på nivå {levels} har en tydlig bild och kort text på varje sida. Texten består av hjärtord, ord som går att ljuda och ordet som bilden visar. Prata om bilderna och sätt ord på dem före läsningen, och läs bokens nya ord tillsammans (högst tre). Sedan läser barnet och pekar under varje ord.",
+ "kindPictureText": "Småböckerna med bilder på nivå {levels} har en tydlig bild och kort text på varje sida. Texten består av hjärtord, ord som går att ljuda och ordet som bilden visar. Prata om bilderna och sätt ord på dem före läsningen, och läs bokens nya ord tillsammans (högst tre). Sedan läser barnet själv, på de första nivåerna med fingret under varje ord.",
  "setsTitle": "Ljudenliga småböcker steg för steg",
  "setsLead": "I varje steg kommer något nytt: nya bokstäver, ett nytt ljud eller en ny stavning, och oftast nya hjärtord. En bok i ett steg använder bara det som klassen har lärt sig i det steget och i stegen före.",
  "levelsTitle": "Småböcker med bilder efter nivå",

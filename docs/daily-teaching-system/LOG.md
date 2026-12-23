@@ -3089,3 +3089,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 84 live Dutch substitute lessons quoted the direction of the sheet TYPE, not the one printed on their sheet (another maze animal, another letter): `page-instructions.js` / `page-directions.js --loc=nl` now 0 wrong. fr: 47 left, their older sheets are renewed by fr-last.
 - Found: substitute lessons that hand out a lesson's EXIT sheet (`stage-p/publish/exitclash.js`): sv 119, no 37, fr 12, nl 29; true/false statements recognisable by "always/only/never". Both now in CHECKS-FAULTS.md; corrections in work.
 - 46 new goals have rows in all 15 registries.
+
+## 2026-12-23 (5) — PARALLEL ROUND 19 (NORWEGIAN world years 1. + 2. trinn and preschool themes; FRENCH last open points)
+
+- Readers: 300 live in sv, fr, no, nl; 614 French book descriptions corrected.
+- Norwegian live with this release: 70 units (natur og samfunn 1. trinn 15, 2. trinn 17, preschool themes 38), 162 substitute lessons, 32 unit checks, 12 checks of the year. Norwegian: 173 units / 1,089 lessons, coverage 0 gaps.
+- French: every STATUS row met (225 units / 1,444 lessons, breadth and curriculum lines complete); corrected guides, packs and teacher pages; 175 pages renewed with the school handwriting whose d has the right height.
+- Pages published: yqh (nl groep 5, 1,800), yqe (nl groep 2, 1,710), yqp (no preschool, 555), yqs (no maths gaps, 78), yqr (nl gaps, 34); K-029 corrected in 11 languages (22 pages).
+- 29 new goals placed in order.json; new `stage-p/publish/ordgaps.js` lists goals without a place (they give dozens of false "comes LATER" failures).
+- FOUND: three kits also changed the quotes inside `<style>`: 5,055 live sheets print in Arial instead of Nunito. Repair + a gate in work.
+- Release copy: other languages keep their committed lists (`relother.js`), so a half-finished Dutch list cannot change live Dutch lessons.

@@ -94,7 +94,7 @@ const LANG = {
     entryGrades: [],
     notStandardized: L('geen gestandaardiseerde toets'),
     standardized: /gestandaardiseerd\p{L}*|genormeerd\p{L}*/giu,
-    yearSlug: { grade: { K: 'groep-2', 1: 'groep-3', 2: 'groep-4', 3: 'groep-5' }, subject: { math: 'rekenen', literacy: 'taal-en-lezen', science: 'natuur-en-techniek', social: 'wereldorientatie' }, of: (g, s) => 'toets-' + s + '-' + g },
+    yearSlug: { grade: { K: 'groep-2', 1: 'groep-3', 2: 'groep-4', 3: 'groep-5' }, subject: { math: 'rekenen', literacy: 'taal-en-lezen', science: 'natuur-en-techniek', social: 'mens-en-maatschappij' }, of: (g, s) => 'toets-' + s + '-' + g },
     placementSlug: {
       'counting-number-sense': 'instaptoets-rekenen-getallen-en-tellen',
       'addition-subtraction-facts': 'instaptoets-rekenen-plus-en-min',

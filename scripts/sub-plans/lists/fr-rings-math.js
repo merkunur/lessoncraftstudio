@@ -142,17 +142,17 @@ const CE2 = {
 // The grande section: a main workshop played with things of the classroom, no sheet (native review of 2026-12-22: in these weeks the sheet
 // of the point is the one the lesson itself hands out). `spare`: the sheet kept for the afternoon, the first of the list that still has a page.
 const WORKSHOPS = {
-  1: { title: 'La commande', spare: ['K:one-to-one K-012', 'K:shadow-closure K-057'],
+  1: { title: 'La commande', spare: ['K:one-to-one K-012', 'P:how-many-are-we K-157', 'K:shadow-closure K-057'],
     kit: `Des assiettes ou des feuilles, et de gros objets de la classe : cubes, feutres, voitures.`,
     say: `« Je suis le client. Je montre mes doigts : trois. Apportez juste ce qu'il faut, en un seul voyage. »`,
     first: `Jouez une commande de 2 devant la classe et vérifiez avec elle en montrant un doigt et un objet à la fois. Ensuite, un enfant est le client et commande de 1 à 5 objets, les autres vont les chercher.`,
     stuck: `L'enfant garde ses propres doigts levés pendant le voyage, puis pose un objet sur chaque doigt.` },
-  2: { title: 'Les cerceaux', spare: ['K:subitize K-018', 'K:subitize K-017'],
+  2: { title: 'Les cerceaux', spare: ['K:subitize K-018', 'K:subitize K-017', 'P:harvest-table-count K-984'],
     kit: `Quatre cerceaux, ou quatre ronds tracés à la craie. Cet atelier se fait debout.`,
     say: `« Je lève des doigts. Dans chaque rond, il faut juste ce nombre d'enfants. »`,
     first: `Commencez avec 2 : deux enfants entrent dans un rond et la classe dit « juste assez ». Continuez avec 3, 4 et 5. À chaque tour : « Trop ? Pas assez ? Que faut-il faire ? » Ceux qui n'ont pas de place comptent et vérifient, puis on échange.`,
     stuck: `On s'assied par terre et l'on compte en touchant l'épaule de la poupée ou du doudou de chacun.` },
-  4: { title: 'Dix places', spare: ['K:shape-naming K-265', 'K:shape-naming K-368'],
+  4: { title: 'Dix places', spare: ['K:shape-naming K-265', 'P:how-many-are-we K-157', 'K:shape-naming K-368'],
     kit: `Pour deux enfants : une feuille avec deux lignes de cinq cases, tracées ou pliées, et dix gros objets, des cubes ou des bouchons larges.`,
     say: `« Un objet par case, on remplit d'abord la ligne du haut. Posez-en six. »`,
     first: `Remplissez la première ligne ensemble : « cinq, et encore un, six ». Puis 7, 8 et 9 : « Combien de cases sont vides ? » L'un annonce, l'autre pose, puis on échange.`,

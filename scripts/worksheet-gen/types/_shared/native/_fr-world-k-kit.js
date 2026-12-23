@@ -49,6 +49,8 @@ const NUQUE = /<g transform="translate\(0 (-[\d.]+)\)"><path d="M-([\d.]+),-[\d.
 const nuque = (s) => s.replace(NUQUE, (m, hy, a, b, c, d, e, col) => { const r = a / 1.08, q = (x) => (x * r).toFixed(1), P = (z, w, fill) => `<path d="${z}" fill="${fill}" stroke="${w > 1 ? '#3A3530' : 'rgba(58,53,48,.45)'}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`; return `<g transform="translate(0 ${hy})" data-fwk-nuque="1">` + P(`M${q(-1.04)},${q(-0.1)} Q${q(-1.12)},${q(-1.1)} 0,${q(-1.1)} Q${q(1.12)},${q(-1.1)} ${q(1.04)},${q(-0.1)} Q${q(1.2)},${q(1.5)} ${q(0.9)},${q(1.75)} L${q(-0.9)},${q(1.75)} Q${q(-1.2)},${q(1.5)} ${q(-1.04)},${q(-0.1)} Z`, 1.2, col) + P(`M${q(-0.4)},${q(0.3)} L${q(-0.46)},${q(1.4)} M0,${q(0.2)} V${q(1.45)} M${q(0.4)},${q(0.3)} L${q(0.46)},${q(1.4)}`, 0.8, 'none') + '</g>'; });
 const fullKey = (p) => p.replace(/^su\//, 'sachunterricht/');
 const uri = (p) => { const i = p.indexOf('/'), th = p.slice(0, i), n = p.slice(i + 1); return th === 'sachunterricht' ? require('../../../lib/colour-art.js').pageArtUri(th, n) : SV.ART.src(p); };
+// (sv-fr-defects-3, 2026-12-23) the drawings of no-world-k that this kit shares: a child in danger does not laugh (s:uro-<scene>), a millipede that is no caterpillar (o:tusenbein)
+{ const N5 = require('./_no-world-k-art-5.js'); for (const k of Object.keys(N5.SC)) if (/^uro-/.test(k) && !FW.SC[k]) FW.SC[k] = N5.SC[k]; if (!FW.OBJ.tusenbein) FW.OBJ.tusenbein = N5.OBJ.tusenbein; }
 const isScene = (p) => /^s:/.test(p);
 /** s:<scene>[#which child] · o:<thing> · f:<family> · t:<tree>-<season> · d:<kind>-<id> (drawings of fr-lit-k) · su/<noun>, theme/<noun> (the library) */
 function pic(p0, w, h = w, attrs = '') {
@@ -57,7 +59,7 @@ function pic(p0, w, h = w, attrs = '') {
   if (isScene(p)) {
     const m = /^s:([\w-]+)(?:#(\d+))?$/.exec(p), v = Number(m[2] || 0), q = Math.min(w, h / 0.75), a = Math.floor(q), b = Math.floor(q * 0.75);
     const sable = (s) => (/^p[1-4]$/.test(m[1]) ? s.replace(/#A8653A/g, '#EBCB8B').replace(/#C98A5A/g, '#F6E3B8') : s);
-    return `<div data-fwk-pic="${esc(p)}"${at} style="line-height:0;flex-shrink:0">${nuque(FW.SC[m[1]] ? FW.scene(m[1], a, b, v) : fr(sable(A.SC[m[1]] || A.A0.SC[m[1]] ? A.scene(m[1], a, b, v) : FA.scene(m[1], a, b))))}</div>`;
+    return `<div data-fwk-pic="${esc(p)}"${at} style="line-height:0;flex-shrink:0">${nuque(/^uro-/.test(m[1]) ? fr(FW.scene(m[1], a, b, v)) : FW.SC[m[1]] ? FW.scene(m[1], a, b, v) : fr(sable(A.SC[m[1]] || A.A0.SC[m[1]] ? A.scene(m[1], a, b, v) : FA.scene(m[1], a, b))))}</div>`;
   }
   if (/^o:/.test(p)) { const [id, arg] = p.slice(2).split('#'); return `<div data-fwk-pic="${esc(p)}"${at} style="line-height:0;flex-shrink:0">${FW.OBJ[id] ? FW.obj(id, sq, arg) : A.OBJ[id] ? A.obj(id, sq) : A.A0.obj(id, sq, arg && Number(arg))}</div>`; }
   if (/^f:/.test(p)) return `<div data-fwk-pic="${esc(p)}"${at} style="line-height:0;flex-shrink:0">${A.A0.family(p.slice(2), Math.floor(Math.min(w, h / 0.74)), Math.floor(Math.min(w, h / 0.74) * 0.74))}</div>`;

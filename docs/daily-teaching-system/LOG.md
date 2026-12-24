@@ -3191,3 +3191,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Topic headings and titles: correct grammar in 10 languages, 141 type names without English-style capitals.
 - Starting figures to compare with (crawl report 10-24 Dec): 169,048 Googlebot requests, 53 % on copies, 20 % on sitemap addresses, 13,521 sitemap pages fetched. Clicks a day: Sept 286, Oct 418, Nov 763, first days of Dec 923. **Next crawl report: about 7 January 2027**; the clicks need 4-8 weeks. Next round of the lists: after a new Search Console export in mid-January.
 - Open: tool and maker pages at positions 4-10 (84) get no extra links yet; the introduction sentences of the topic pages put type names into a fixed sentence, which can read stiffly outside English.
+
+## 2026-12-24/25: FINNISH started; the first 60 minikirjat live (/fi/readers, 17 pages)
+
+- Plans of all Finnish years are written and committed: äidinkieli 459 lessons, matematiikka 288, ajattelutaidot 27, ympäristöoppi + yhteiskunta 515, theme year 241 activities; every framework registered, preschool rulings in `curriculum-rulings/fi.json`.
+- Readers: reading order (17 vaihetta, syllables printed), word list, gate `gate.fi.js` (191 planted mistakes caught), all 300 books written; batches 1, 1b, 2a, 2b, 2c each read by a fresh native reviewer (35 to 115 findings a batch); batch 1 = 60 books, 126 pages live, the others in their one fix round.
+- The Finnish texts of every teaching product are in and read; 82 Finnish pictures drawn (sauna, Saimaa ringed seal, sima ...) and 87 line-art twins.
+- Traps: a word may stand only in the list of a LATER batch: test each batch with `RDR_SKIP_PARTS`. The server's own copy of `topics-taxonomy.json` decides the address: pull there before a trial. Live looks need the QA header (`~/.lcs-secrets/cf-qa-header.txt`, header x-lcs-qa, own host only).
+- First page review (maths, 46 types): no wrong key, 5 types with a second right answer; its 12 lessons stand at the end of `stage-p/briefs/FI-PAGES.md`.
+- Held until a member of the group has read them: `nimi-kasilla` (sign names), the Sámi pages and `3:languages-of-finland`.

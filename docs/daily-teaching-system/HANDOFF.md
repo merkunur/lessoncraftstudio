@@ -10,6 +10,10 @@
    `node scripts/daily/status.js` names every open language and row; the measurement wins over any prose.
    **Google visibility:** the three steps are live since 24 December (LOG entries (2) and (3); `seo-standard-and-landings.md` §21.9). What is known to help
    is done at once with the data at hand, never postponed for a measurement or a new export (operator 24 December). The crawl report is only a figure for LOG.
+   **FINNISH IS IN WORK since 24 December.** What runs, what is done and what the lead owes: `lcs-stage-d/stage-p/publish/AGENTS-FI.md` (running log, last lines
+   first) and `stage-p/progress/fi-*.md`. Readers: 60 of 300 live, 240 written and in their fix round (`stage-p/fi/rdr2..rdr5`, READY-ids.txt). Pages:
+   `stage-p/fi/{math-1,math-2,lit-k,lit-1,lit-2,lit-3a,lit-3b}`; still to start: world pages (prefixes yre, yrn, yrf to yrh, yro, yrp) and varhaiskasvatus.
+   Then crosswalk (`fi/adapt-*/crosswalk-wanted.json`), units (`FI-UNITS.md`), checks, sub plans, checklists, renewal of live pages (`fi/defects/LEAD.md`).
 1. **Read** PLAN.md §0, the Finnish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
 2. **ONE SESSION = ONE WHOLE LANGUAGE; quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG
    entry of at most 10 lines, this section current), then go straight on. Stop only when every STATUS row of the language is ✅.

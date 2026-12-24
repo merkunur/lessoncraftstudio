@@ -47,6 +47,19 @@ cd "$REPO"
 #    Written only when no page for search is closed; on any failure the earlier file stays.
 if out=$(node "$REPO/scripts/seo/build-robots.js" --out=/var/www/lcs-media/seo/robots.txt 2>&1); then log "robots: $(echo "$out" | head -1)"; else log "WARN robots.txt not renewed: $(echo "$out" | tail -1)"; fi
 
+# 0b. PDF addresses (2026-12-24): every printable of a deck for search names its worksheet page (build-pdf-canonical.js refuses a short table).
+PDF_MAP=/etc/nginx/pdf-canonical.map
+PDF_STAGE="$REPO/pdf-canonical.map.new"
+if out=$(node "$REPO/scripts/seo/build-pdf-canonical.js" --out="$PDF_STAGE" 2>&1); then
+  if cmp -s "$PDF_STAGE" "$PDF_MAP"; then log "pdf table unchanged"; else
+    [ -f "$PDF_MAP" ] && cp -p "$PDF_MAP" "$PDF_MAP.previous"
+    cp "$PDF_STAGE" "$PDF_MAP"
+    if nginx -t >/dev/null 2>&1; then systemctl reload nginx; log "pdf table renewed: $(echo "$out" | head -1)"
+    else log "ERROR: nginx -t failed with the new pdf table; the previous one is back"; [ -f "$PDF_MAP.previous" ] && cp "$PDF_MAP.previous" "$PDF_MAP"; fi
+  fi
+else log "WARN pdf table not renewed: $(echo "$out" | tail -1)"; fi
+rm -f "$PDF_STAGE" "$PDF_MAP.previous"
+
 # 1. regenerate to a STAGING path — never straight over the live map, so a failed
 #    generation cannot leave nginx including a truncated file.
 node "$GEN" --out="$STAGE" >/dev/null

@@ -11,7 +11,11 @@
  * HOW. Every copy carries its type code in the slug (…-g2337-11). Per code: Disallow the numbered pages
  * (the pattern decks, any name, -g2337-, any tail, final slash) and the bare one (`-g2337/$`); a page that IS for search under the same code gets an Allow
  * with its own language, which is one character longer than the Disallow, and the longest rule wins (RFC 9309).
- * Only the PAGE (URL ending in "/") is closed: pictures and PDFs keep their addresses open.
+ * The PAGE of a copy and (2026-12-24) its PDF are closed; pictures keep their addresses open. 44 % of all Googlebot requests were PDFs, and 932 of
+ * 1,000 addresses Google read and refused were PDFs of copies. A visitor who lands on a bare PDF finds no menu and no other page: "It doesn't
+ * help the website at all" (operator). Answer keys are closed too. The PDFs of decks for search stay readable, because they name their worksheet
+ * page as the original (Link rel="canonical", scripts/seo/build-pdf-canonical.js) and Google must be able to read that.
+ * The patterns leave out "/decks/" to keep the file small; the check below proves that no page for search is caught.
  * Only Googlebot and Bingbot get the rules: link previews (Facebook, WhatsApp, Classroom) must still read a shared copy.
  *
  * SAFETY. Nothing is written unless every published indexable deck and every URL of the sitemap is still allowed.
@@ -61,12 +65,15 @@ function build(base, decks) {
   const out = [];
   for (const c of [...hidden.keys()].sort()) {
     const h = hidden.get(c); const o = open.get(c) || [];
-    if (h.some((x) => x.tail)) out.push(`Disallow: /*/decks/*-${c}-*/$`);
-    for (const x of o) if (x.tail) out.push(`Allow: /${x.loc}/decks/*-${c}-${x.tail}/$`);
+    const from = out.length;
+    if (h.some((x) => x.tail)) out.push(`Disallow: /*-${c}-*/$`);
+    for (const x of o) if (x.tail) out.push(`Allow: /${x.loc}/*-${c}-${x.tail}/$`);
     const bareHidden = [...new Set(h.filter((x) => !x.tail).map((x) => x.loc))]; const bareOpen = new Set(o.filter((x) => !x.tail).map((x) => x.loc));
-    if (bareHidden.length && !bareOpen.size) out.push(`Disallow: /*/decks/*-${c}/$`);
-    else for (const l of bareHidden) if (!bareOpen.has(l)) out.push(`Disallow: /${l}/decks/*-${c}/$`);
+    if (bareHidden.length && !bareOpen.size) out.push(`Disallow: /*-${c}/$`);
+    else for (const l of bareHidden) if (!bareOpen.has(l)) out.push(`Disallow: /${l}/*-${c}/$`);
+    out.push(...out.slice(from).map((x) => x.replace(/\/\$$/, '/*.pdf$')));
   }
+  out.push('Disallow: /*-answer-key.pdf$');
   // Googlebot takes only its own group: it gets every rule of *; Bingbot's base group is folded in the same way.
   const star = parse(base, '*').map((r) => `${r.allow ? 'Allow' : 'Disallow'}: ${r.path}`);
   const noBing = base.replace(/# Bingbot rate limiting\r?\nUser-agent: Bingbot[\s\S]*?Crawl-delay: \d+\r?\n/, '');
@@ -83,14 +90,14 @@ function judge(text, agent) {
 }
 
 function check(text, decks, urls) {
-  const bad = []; let closed = 0; let hidden = 0;
+  const bad = []; let closed = 0; let hidden = 0; let pdfs = 0; const pdfOf = (d) => `/${d.loc}/decks/${d.slug}/${d.slug}-printable.pdf`;
   for (const agent of ['Googlebot', 'Bingbot']) {
     const ok = judge(text, agent);
-    for (const d of decks) { const u = `/${d.loc}/decks/${d.slug}/`; const a = ok(u); if (d.open && !a) bad.push(u); if (!d.open && agent === 'Googlebot') { hidden++; if (!a) closed++; } }
+    for (const d of decks) { const u = `/${d.loc}/decks/${d.slug}/`; const a = ok(u); if (d.open && !a) bad.push(u); if (!d.open && agent === 'Googlebot') { hidden++; if (!a) closed++; if (!ok(pdfOf(d))) pdfs++; } if (d.open && !ok(pdfOf(d))) bad.push(pdfOf(d)); }
     for (const u of urls) if (!ok(u)) bad.push(u);
   }
   const star = judge(text, '*'); const sample = decks.find((d) => !d.open); if (sample && !star(`/${sample.loc}/decks/${sample.slug}/`)) bad.push('link previews (*) are closed too');
-  return { bad, closed, hidden };
+  return { bad, closed, hidden, pdfs };
 }
 
 function selfTest() {
@@ -102,7 +109,11 @@ function selfTest() {
   t('nothing for search is closed', r.bad.length === 0);
   t('every copy is closed', r.closed === r.hidden && r.hidden === 5);
   t('a short code does not catch a longer one', ok('/da/decks/x-g114/'));
-  t('pictures and PDFs of a copy stay open', ok('/en/decks/a-c-k324-12/thumbnail.webp'));
+  t('pictures of a copy stay open', ok('/en/decks/a-c-k324-12/thumbnail.webp') && ok('/da/decks/klokken-let-g1148-7/thumbnail.webp'));
+  t('the PDF of every copy is closed', r.pdfs === 5);
+  t('the PDFs of decks for search stay open', ok('/da/decks/klokken-g1148-3/klokken-g1148-3-printable.pdf') && ok('/en/decks/sudoku-easy-toys/sudoku-easy-toys-printable.pdf'));
+  t('answer keys are closed', !ok('/en/decks/sudoku-easy-toys/sudoku-easy-toys-answer-key.pdf'));
+  t('a closed PDF of a deck for search is caught', check(text + 'Disallow: /en/decks/*-printable.pdf$\n', decks, []).bad.length > 0);
   t('the rules of * are kept', !ok('/en/topic/animals?x=1') && !ok('/en/auth/signin'));
   t('Bingbot gets the same', !judge(text, 'Bingbot')('/en/decks/a-c-k324-12/') && parse(text, 'Yandex').length > 5);
   t('a wrong rule is caught', check(text + 'Disallow: /en/topic/\n', decks, ['/en/topic/animals']).bad.length > 0);
@@ -125,7 +136,7 @@ async function main() {
   else { urls = []; for (let i = 0; i <= 10; i++) for (const m of (await get(`/sitemap/${i}.xml`)).matchAll(/<loc>https:\/\/[^/]+([^<]*)/g)) urls.push(m[1] || '/'); }
   if (urls.length < MIN_URLS || decks.length < 100000) { console.error(`cannot measure: ${urls.length} sitemap URLs, ${decks.length} decks`); process.exit(3); }
   const { text, rules, noCode } = build(fs.readFileSync(BASE, 'utf8'), decks); const r = check(text, decks, urls); const size = Buffer.byteLength(text);
-  console.log(`${rules} rules, ${Math.round(size / 1024)} KB; ${r.closed} of ${r.hidden} copies closed (${noCode} without a code); ${decks.length - r.hidden} decks and ${urls.length} sitemap URLs for search checked, ${r.bad.length} closed by mistake`);
+  console.log(`${rules} rules, ${Math.round(size / 1024)} KB; ${r.closed} of ${r.hidden} copies closed (${noCode} without a code), the PDFs of ${r.pdfs}; ${decks.length - r.hidden} decks and ${urls.length} sitemap URLs for search checked, ${r.bad.length} closed by mistake`);
   if (r.bad.length || size > MAX_BYTES || r.closed < r.hidden * 0.9) { console.error('NOT WRITTEN. ' + r.bad.slice(0, 10).join(' ')); process.exit(1); }
   const out = arg('out'); if (out) { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out + '.new', text); fs.renameSync(out + '.new', out); console.log('written ' + out); }
 }

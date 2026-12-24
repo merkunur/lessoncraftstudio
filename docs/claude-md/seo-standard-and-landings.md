@@ -148,6 +148,8 @@ shortfall. Decide deliberately; do not 301-map behind a live Disallow.
 **Only Googlebot and Bingbot get the rules:** Facebook, WhatsApp and Classroom previews must still read a copy a teacher shares.
 **Search Console exports:** top 1,000 rows each. For a full view: Performance → Pages, filter "URL contains /<language>/worksheets/", one export per language.
 
+**PDFs (2026-12-24).** 44 % of Googlebot requests were PDFs, and PDFs competed with their own pages. Copies: page and PDF closed (`scripts/seo/build-robots.js`). Pages for search: the PDF stays readable and sends `Link: <page>; rel="canonical"` from `/etc/nginx/pdf-canonical.map` (`scripts/seo/build-pdf-canonical.js`, installed by `scripts/publish-cli/patch-nginx-pdf-canonical.py`, `--revert` undoes it). A printable without a line in that table is noindex. Never a blanket noindex on the PDFs of pages for search (May 2026 crash). The server log does not record PDFs: measure them with Cloudflare analytics.
+
 ### 21.5a 🧊 CHURN FREEZE (2026-07-10 → ~2026-09-01, forensic-audit remediation)
 
 **NO mass rewrites of titles, meta descriptions, canonicals, slugs, or URL structure until

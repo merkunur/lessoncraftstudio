@@ -483,6 +483,7 @@ node /opt/lessoncraftstudio/scripts/verify-hub-type-rows.js --expect=docs/worksh
 node /opt/lessoncraftstudio/scripts/verify-sitemap-integrity.js --poison || { echo "ERROR: the sitemap would carry a duplicate topic URL or one-way hreflang — see scripts/verify-sitemap-integrity.js"; exit 1; }
 # The judge of the post-flip sitemap URL check (noindex / redirect / status / canonical), both directions. Pure.
 node /opt/lessoncraftstudio/scripts/seo/build-robots.js --self-test > /dev/null || { echo "ERROR: scripts/seo/build-robots.js --self-test failed"; exit 1; }
+node /opt/lessoncraftstudio/scripts/seo/build-pdf-canonical.js --self-test > /dev/null || { echo "ERROR: scripts/seo/build-pdf-canonical.js --self-test failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/check-sitemap-urls.js --self-test > /dev/null || { echo "ERROR: scripts/seo/check-sitemap-urls.js --self-test failed"; exit 1; }
 
 # Guard: a `font:` shorthand with an UNQUOTED family whose identifier starts with a

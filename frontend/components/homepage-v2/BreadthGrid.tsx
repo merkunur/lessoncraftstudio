@@ -48,7 +48,7 @@ function toRenderDeck(deck: BreadthGridDeck, visitorLocale: string): RenderDeck 
     languageLabel: deck.language.toUpperCase(),
     thumbnailUrl: deck.thumbnailUrl,
     deckUrl: `/${deck.language}/decks/${deck.slug}/`,
-    topicUrl: `/${visitorLocale}/topic/${typeSlug}/`,
+    topicUrl: `/${visitorLocale}/topic/${typeSlug}`,
   };
 }
 

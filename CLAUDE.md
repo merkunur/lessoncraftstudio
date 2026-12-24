@@ -33,7 +33,7 @@ Operator, verbatim: *"it is better to focus on making the website more visible t
 3. **Strengthen before adding:** pages at positions 4-10 get links from our related pages first (`frontend/content/seo-priority.json`, renewed from every Search Console export).
 4. **Judge pages only on enough data.** The Search Console export shows only the top 1,000 pages (about half of all clicks) and Umami does not run on worksheet landings: "no visitor seen" is never "useless". Mergers go in rounds, reversible, visited pages untouched.
 5. **No mass rewriting** of titles or pages that Google has indexed; a page changes when it clearly gains.
-6. **End of every language session:** run `scripts/seo/googlebot-crawl-report.py`, write the figures in LOG.md, act on what fell.
+6. **These rules are machines now, not notes** (operator 2026-12-24: "automate"): `scripts/seo/seo-rules-gate.js` stops a release that offers more picture variants to Google, doubles a theme or links through a redirect; `scripts/seo/seo-watch.js` runs daily on the server, e-mails the operator, and a fault open for 2 days blocks every release. **START of every session: `ssh … cat /var/lib/lcs-seo/latest.txt`; an open fault is repaired before other work.** A new SEO mistake = a new check in one of the two, in the same piece of work. End of every language session: its figures go into LOG.md.
 7. **No link outreach, no cold e-mails** (operator 2026-12-24).
 
 ---

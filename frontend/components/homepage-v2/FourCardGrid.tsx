@@ -58,7 +58,7 @@ export default async function FourCardGrid({ locale }: FourCardGridProps) {
       title: t('worksheets.title'),
       description: t('worksheets.description'),
       ctaLabel: t('worksheets.cta'),
-      href: `/${locale}/topic/${worksheetsAnchorSlug}/`,
+      href: `/${locale}/topic/${worksheetsAnchorSlug}`,
     },
     {
       key: 'apps',
@@ -74,7 +74,7 @@ export default async function FourCardGrid({ locale }: FourCardGridProps) {
       title: t('interactive.title'),
       description: t('interactive.description'),
       ctaLabel: t('interactive.cta'),
-      href: `/${locale}/topic/${interactiveAnchorSlug}/`,
+      href: `/${locale}/topic/${interactiveAnchorSlug}`,
     },
   ];
 

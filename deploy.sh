@@ -484,6 +484,11 @@ node /opt/lessoncraftstudio/scripts/verify-sitemap-integrity.js --poison || { ec
 # The judge of the post-flip sitemap URL check (noindex / redirect / status / canonical), both directions. Pure.
 node /opt/lessoncraftstudio/scripts/seo/build-robots.js --self-test > /dev/null || { echo "ERROR: scripts/seo/build-robots.js --self-test failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/build-pdf-canonical.js --self-test > /dev/null || { echo "ERROR: scripts/seo/build-pdf-canonical.js --self-test failed"; exit 1; }
+# SEO is guarded like the payments (operator 2026-12-24): these STOP a release. The rules: header of seo-rules-gate.js; the daily watch: seo-watch.js.
+node /opt/lessoncraftstudio/scripts/seo/seo-rules-gate.js --self-test > /dev/null || { echo "ERROR: scripts/seo/seo-rules-gate.js --self-test failed"; exit 1; }
+node /opt/lessoncraftstudio/scripts/seo/seo-rules-gate.js || { echo "ERROR: this release breaks an SEO rule — see the lines above"; exit 1; }
+node /opt/lessoncraftstudio/scripts/seo/seo-watch.js --self-test > /dev/null || { echo "ERROR: scripts/seo/seo-watch.js --self-test failed"; exit 1; }
+node /opt/lessoncraftstudio/scripts/seo/seo-watch.js --lock || [ "${SEO_OVERRIDE:-0}" = "1" ] || { echo "ERROR: an SEO fault has been open for two days or more: repair it first"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/check-sitemap-urls.js --self-test > /dev/null || { echo "ERROR: scripts/seo/check-sitemap-urls.js --self-test failed"; exit 1; }
 
 # Guard: a `font:` shorthand with an UNQUOTED family whose identifier starts with a

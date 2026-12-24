@@ -223,7 +223,7 @@ export default async function PillarInteractive({ locale }: PillarInteractivePro
                       richAlt={richAltFor(deck)}
                       languageLabel={deck.language.toUpperCase()}
                       thumbnailUrl={deck.thumbnailUrl}
-                      topicUrl={`/${locale}/topic/${typeSlug}/`}
+                      topicUrl={`/${locale}/topic/${typeSlug}`}
                     />
                   );
                 })}

@@ -83,11 +83,11 @@ export default async function BrowseByTopicSSR({
   }
 
   const themeLinks = themeKeys.slice(0, maxThemesPerGroup).map(k => ({
-    href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'theme')}/`,
+    href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'theme')}`,
     label: resolveAxisName(k, locale, 'theme'),
   }));
   const typeLinks = typeKeys.slice(0, MAX_PER_GROUP).map(k => ({
-    href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'exercise-type')}/`,
+    href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'exercise-type')}`,
     label: resolveAxisName(k, locale, 'exercise-type'),
   }));
 
@@ -122,7 +122,7 @@ export default async function BrowseByTopicSSR({
   const seasonalLinks = seasonsByProximity(new Date().getUTCMonth())
     .filter(k => themeKeys.includes(k) && isSeasonalHubUpgraded(locale, k))
     .map(k => ({
-      href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'theme')}/`,
+      href: `/${locale}/topic/${resolveAxisSlug(k, locale, 'theme')}`,
       label: resolveAxisName(k, locale, 'theme'),
     }));
 
@@ -136,7 +136,7 @@ export default async function BrowseByTopicSSR({
       const gradeKeys = await listNonEmptyAxisKeys('educational-level', locale);
       gradeHeading = tBrowse('byGrade');
       gradeLinks = gradeKeys.map(k => ({
-        href: `/${locale}/topic/${getAxisSlug('educational-level', k, locale) ?? k}/`,
+        href: `/${locale}/topic/${getAxisSlug('educational-level', k, locale) ?? k}`,
         label: getAxisName('educational-level', k, locale) ?? k,
       }));
     } catch { /* DB unreachable — omit the group, honesty */ }
@@ -208,8 +208,8 @@ export default async function BrowseByTopicSSR({
   const groups = (
     <>
       {group(subjectGradeHeading, subjectGradeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
-      {group(seasonalHeading(locale), seasonalLinks, `/${locale}/topic/`, labels.browseAllTopics)}
-      {group(tFooter('byTopic'), themeLinks, `/${locale}/topic/`, labels.browseAllTopics)}
+      {group(seasonalHeading(locale), seasonalLinks, `/${locale}/topic`, labels.browseAllTopics)}
+      {group(tFooter('byTopic'), themeLinks, `/${locale}/topic`, labels.browseAllTopics)}
       {group(tFooter('byExerciseType'), typeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
       {includeGradeGroup && group(gradeHeading, gradeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
       {isHv6 && group(tBrowse6!('toolsHeading'), toolLinks)}

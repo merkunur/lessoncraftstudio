@@ -278,7 +278,7 @@ export function buildCategories({
 
   const worksheetsItems: DropdownItem[] = [
     ...worksheetsKeys.map(key => ({
-      href: `/${locale}/topic/${axisSlugFrom(axisLabels, key, 'exercise-type')}/`,
+      href: `/${locale}/topic/${axisSlugFrom(axisLabels, key, 'exercise-type')}`,
       label: axisNameFrom(axisLabels, key, 'exercise-type'),
     })),
     // Where the deleted "Interactive" button used to go — now a scope on the
@@ -362,7 +362,7 @@ export function buildCategories({
     : TOPICS_THEME_ANCHOR_CANDIDATES.filter(k => themeAvailSet.has(k)).slice(0, 6)
   );
   const topicsItems: DropdownItem[] = topicsKeys.map(key => ({
-    href: `/${locale}/topic/${axisSlugFrom(axisLabels, key, 'theme')}/`,
+    href: `/${locale}/topic/${axisSlugFrom(axisLabels, key, 'theme')}`,
     label: axisNameFrom(axisLabels, key, 'theme'),
   }));
 

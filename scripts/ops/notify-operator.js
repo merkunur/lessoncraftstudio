@@ -70,16 +70,19 @@ async function sendMail(subject, lines) {
   const fromName = process.env.SMTP_FROM_NAME || process.env.EMAIL_FROM_NAME || 'LessonCraftStudio';
   const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const linkify = (v) => esc(v).replace(/(https:\/\/[^\s<]+)/g, '<a href="$1">$1</a>');
+  // 2026-12-24: the SEO watch uses the same mail; its hint is not the payments runbook, and its weekly report is not red
+  const seo = subject.includes('Google visibility');
+  const hint = seo ? 'Claude can do every step for you (scripts/seo/seo-watch.js).' : 'What each alert means and what to do: docs/ops/payments-runbook.md (Claude can do every step for you).';
   const info = await transporter.sendMail({
     from: `${fromName} <${fromEmail}>`,
     to,
     subject: `[LCS] ${subject}`,
-    text: `${subject}\n\n${lines.join('\n\n')}\n\nWhat each alert means and what to do: docs/ops/payments-runbook.md (Claude can do every step for you).\n`,
+    text: `${subject}\n\n${lines.join('\n\n')}\n\n${hint}\n`,
     html:
       `<!DOCTYPE html><html><body style="font-family:Arial,sans-serif;color:#222;line-height:1.5">` +
-      `<h2 style="color:#B3261E;margin:0 0 12px">${esc(subject)}</h2>` +
+      `<h2 style="color:${seo && subject.includes('week in short') ? '#1E5B4F' : '#B3261E'};margin:0 0 12px">${esc(subject)}</h2>` +
       lines.map((l) => `<p style="margin:0 0 10px">${linkify(l)}</p>`).join('') +
-      `<p style="color:#666;font-size:13px;margin-top:18px">Sent by the website's server checks. What each alert means and what to do: docs/ops/payments-runbook.md (Claude can do every step for you).</p>` +
+      `<p style="color:#666;font-size:13px;margin-top:18px">Sent by the website's server checks. ${hint}</p>` +
       `</body></html>`,
   });
   return info && info.response;

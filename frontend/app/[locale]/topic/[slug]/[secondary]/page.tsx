@@ -54,6 +54,7 @@ import {
   getSubjectHubDeepCopy,
 } from '@/lib/subject-hub';
 import { landingSlugForDeck, canonicalDeckAssets, landingsForIntersection } from '@/lib/seo/landing-content';
+import { renderTopicTitle } from '@/lib/seo/topic-title-format';
 import TopicLandingLinks from '@/components/topic/TopicLandingLinks';
 import { isSeasonalHubUpgraded, seasonalGradeTitle, SeasonalKey } from '@/lib/seasonal-hub';
 import { getIntersectionOverride } from '@/lib/seo/topic-overrides';
@@ -562,7 +563,8 @@ export async function generateMetadata({
   const primaryIsAxis2 = axis2 === 'exercise-type';
   const primaryName = capFirst(primaryIsAxis2 ? name2 : name1);
   const secondaryName = capFirst(primaryIsAxis2 ? name1 : name2);
-  const primaryTitle = t('title', { topic: primaryName });
+  // the same grammar as the single-axis pages (topic-title-format.ts): "Fiches d'addition", "Manglende brikker: arbejdsark"
+  const primaryTitle = renderTopicTitle(locale, t, 'title', primaryName, primaryIsAxis2 ? 'exerciseType' : undefined);
   const withSecondary = `${primaryTitle} — ${secondaryName}`;
   // Keep the full rendered title (incl. root brand " · LessonCraftStudio" ≈ 19 chars)
   // ≤ 70; on overflow drop the secondary segment (rare; long type+theme in a verbose locale).

@@ -8,8 +8,7 @@ is renewed (TRAPS.md "Republish"). Content that teaches something FALSE is corre
 One line per defect: language · page or picture · what is wrong · the correction.
 
 ## 1. Small things in the closed languages (nothing here teaches something false)
-- fr · the cursive q on the sheet of a sound has a short tail.
-- sv · words `mango` and `sphere` in the picture vocabulary.
+- sv · 13 pages of the retired apps say « Sfär » for « klot » (shapes theme); app pages are never regenerated.
 - all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December).
 - Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`).
 

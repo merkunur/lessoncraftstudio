@@ -93,8 +93,8 @@ function header(id) {
   const cell = ([s, w, txt]) => {
     const under = txt && w ? `<span class="fr-t" data-dk-box style="font-size:15px;line-height:18px;color:#3A3530">${esc(txt)}</span>` : '';
     const pic = !w && txt ? `<span class="fr-t" data-dk-box data-fr-repere="${esc(txt)}" style="font-size:19px;line-height:24px">${esc(txt).replace(s, `<span style="color:${T.teal}">${esc(s)}</span>`)}</span>` : w ? `<div style="display:flex;flex-direction:column;align-items:center;gap:0">${X.fig(I[w].p, under ? 40 : 44)}<span class="fr-t" data-dk-box data-fr-repere="${esc(w)}" style="font-size:15px;line-height:18px">${repere(w, s, id)}</span>${under}</div>` : '';
-    const big = n > 3 ? 30 : s.length > 2 ? 32 : 38, curs = `<div data-dk-box style="flex:none;height:${n > 3 ? 36 : 62}px;display:flex;align-items:center;color:${T.ink}">${X.cur(s, n > 3 ? 22 : 30)}</div>`;   // four graphèmes: the cursive stands under the print
-    return `<div style="width:${cw}px;display:flex;align-items:center;justify-content:center;gap:${n > 3 ? 8 : 12}px"><div style="display:flex;flex-direction:column;align-items:center"><span class="fr-t" data-dk-box data-fr-gr="${esc(s)}" style="font-size:${big}px;line-height:${big + 2}px;color:${T.teal}">${esc(s)}</span>${n < 4 ? `<span class="fr-t" data-dk-box style="font-size:17px;line-height:20px">${esc(U(s))}</span>` : curs}</div>${n < 4 ? curs : ''}${pic}</div>`;
+    const big = n > 3 ? 26 : s.length > 2 ? 32 : 38, curs = `<div data-dk-box style="flex:none;height:${n > 3 ? 36 : 62}px;display:flex;align-items:center;color:${T.ink}${/[fgjpqyz]/.test(s) ? `;position:relative;top:-${n > 3 ? 0 : 6}px` : ''}">${X.cur(s, n > 3 ? 20 : 30)}</div>`;   // four graphèmes: the cursive stands under the print
+    return `<div style="width:${cw}px;display:flex;align-items:center;justify-content:center;gap:${n > 3 ? 8 : 12}px"><div style="display:flex;flex-direction:column;align-items:center${n > 3 ? ';padding-bottom:15px' : ''}"><span class="fr-t" data-dk-box data-fr-gr="${esc(s)}" style="font-size:${big}px;line-height:${big + 2}px;color:${T.teal}">${esc(s)}</span>${n < 4 ? `<span class="fr-t" data-dk-box style="font-size:17px;line-height:20px">${esc(U(s))}</span>` : curs}</div>${n < 4 ? curs : ''}${pic}</div>`;
   };
   const more = (D[id].ex || []).map((w) => `<div style="display:flex;flex-direction:column;align-items:center;width:104px">${X.fig(I[w].p, 44)}<span class="fr-t" data-dk-box data-fr-repere="${esc(w)}" style="font-size:15px;line-height:18px">${repere(w, g[0][0], id)}</span></div>`).join('');
   return X.cream(more ? `<div style="display:flex;align-items:center;justify-content:center;width:${W - 24}px;gap:26px">${cell(g[0]).replace(/width:\d+px/, 'width:220px')}${more}</div>` : g.map(cell).join(''), W, 82, 'padding:0 10px;');
@@ -102,7 +102,7 @@ function header(id) {
 /** the reference word, its graphème in teal (the one with the lesson's sound) */
 function repere(w, s, id) {
   const parts = I[w].g.split(' '); const mine = L(id).gpc; let done = false;
-  return parts.map((g) => { const sp = g.split(':')[0]; const hit = !done && (sp === s || (s === 'ail' || s === 'eil' || s === 'euil' || s === 'ouil' ? /^(il|ill)$/.test(sp) : false)) && (mine.includes(g) || s.length > 2 || sp === s); if (hit) done = true; return hit ? `<span style="color:${T.teal}">${esc(sp)}</span>` : /:_$/.test(g) ? `<span class="fr-m">${esc(sp)}</span>` : esc(sp); }).join('');
+  return parts.map((g) => { const sp = g.split(':')[0]; const hit = !done && (sp === s || (s === 'ail' || s === 'eil' || s === 'euil' || s === 'ouil' ? /^(il|ill)$/.test(sp) : false)) && (mine.includes(g) || s.length > 2 || sp === s); if (hit) done = true; if (!done && s === 'y' && sp.length > 1 && sp.includes('y')) { done = true; return esc(sp).replace('y', `<span style="color:${T.teal}">y</span>`); } return hit ? `<span style="color:${T.teal}">${esc(sp)}</span>` : /:_$/.test(g) ? `<span class="fr-m">${esc(sp)}</span>` : esc(sp); }).join('');
 }
 
 /* ------------------------------------------------------------------ part 1: j'entends */
@@ -194,20 +194,23 @@ function balance(rng, pool, s, n, v, used, shift = 0) {   // shift: the next sou
 
 /* ------------------------------------------------------------------ part 2: je vois */
 const FORM = ['s', 'c', 'm'];   // script, cursive, capitals
-const show = (g, f) => (f === 'c' ? { text: g + ' (cursive)', html: X.cur(g, 22) } : f === 'm' ? { text: U(g), html: esc(U(g)) } : { text: g, html: esc(g) });
-function spotRow(g, decoys, rng, v, k = 10) {
+/** the cursive's strokes reach 2.3 times its size: 18 px in a box of 46, lifted so that the long strokes keep the same distance to both edges */
+const FULL = ['a-i-o', 'ail-eil-euil', 'ien-oin-ph'];   // three rows on a full page: 16 px in a box of 41
+const curBox = (t, id) => `<span style="position:relative;top:-${FULL.includes(id) ? 4 : 5}px">${X.cur(t, FULL.includes(id) ? 16 : 18)}</span>`;
+const show = (g, f, id) => (f === 'c' ? { text: g + ' (cursive)', html: curBox(g, id) } : f === 'm' ? { text: U(g), html: esc(U(g)) } : { text: g, html: esc(g) });
+function spotRow(g, decoys, rng, v, k = 10, id = '') {
   const hits = 4 + ((v + hash(g)) % 2), forms = rng.shuffle(['s', 'c', 'm', 's', 'c']).slice(0, hits);
-  const dec = rng.shuffle(decoys.concat(decoys)).slice(0, k - hits).map((d, i) => ({ ...show(d, FORM[(i + v) % 3]), right: false }));
-  const cells = X.unpat(rng, forms.map((f) => ({ ...show(g, f), right: true })).concat(dec), (c) => c.right);
+  const dec = rng.shuffle(decoys.concat(decoys)).slice(0, k - hits).map((d, i) => ({ ...show(d, FORM[(i + v) % 3], id), right: false }));
+  const cells = X.unpat(rng, forms.map((f) => ({ ...show(g, f, id), right: true })).concat(dec), (c) => c.right);
   return cells;
 }
 function spotRows(id, rng, v) {
   const t = SPOT(id), rows = t.length === 1 ? [t[0], t[0]] : t.slice(0, 3); const long = t.some((x) => x.length > 3);
   const hd = X.part(rows[0] === rows[1] ? `Entoure « ${t[0]} » partout où tu le vois.` : 'Dans chaque ligne, entoure ce que montre l’étiquette.');
   const html = rows.map((g, i) => {
-    const cells = spotRow(g, D[id].look[g].split(' '), rng, v + i, long ? 8 : g.length > 1 ? 9 : 11);
+    const cells = spotRow(g, D[id].look[g].split(' '), rng, v + i, long ? 8 : g.length > 1 ? 9 : 11, id);
     const n = cells.filter((c) => c.right).length;
-    return X.row(`<span class="fr-chip" data-dk-box style="height:38px;width:54px;font-size:20px;background:${T.tealSoft};color:${T.ink}">${esc(g)}</span>${X.multi(cells, { h: 41, minW: 36, pad: 4, fs: 20, justify: 'space-between', style: `width:${W - 66}px;`, keyText: `${g} : ${n} fois`, calc: `lettres:${g}` })}`, 12);
+    return X.row(`<span class="fr-chip" data-dk-box style="height:38px;width:54px;font-size:20px;background:${T.tealSoft};color:${T.ink}">${esc(g)}</span>${X.multi(cells, { h: FULL.includes(id) ? 41 : 46, minW: 36, pad: 4, fs: 20, justify: 'space-between', style: `width:${W - 66}px;`, keyText: `${g} : ${n} fois`, calc: `lettres:${g}` })}`, 12);
   }).join('');
   return hd + X.col(html, 5);
 }
@@ -221,9 +224,9 @@ function spotWords(id, rng, v) {
   const kY = 5 + (v % 2), a = everyKind(vis, yes.slice().sort((x, y) => hash(x) - hash(y)), kY, v), b = X.window(no.slice().sort((x, y) => hash(x + 'n') - hash(y + 'n')), 12 - a.length, v, 0, 7);
   const forms = rng.shuffle(Array.from({ length: 12 }, (_, i) => FORM[i % 3]));
   const cells = X.unpat(rng, a.map((w) => [w, true]).concat(b.map((w) => [w, false])), (c) => c[1]).map(([w, r], i) => {
-    const f = forms[i], cap = f === 'm'; return { text: w, right: r, html: f === 'c' ? `<span data-fr-read="1">${X.cur(w.toLowerCase(), 19)}</span>` : `<span data-fr-read="1">${esc(cap ? U(w) : w)}</span>`, style: `width:${Math.floor((W - 30) / 4)}px` };
+    const f = forms[i], cap = f === 'm'; return { text: w, right: r, html: f === 'c' ? `<span data-fr-read="1">${curBox(w.toLowerCase(), id)}</span>` : `<span data-fr-read="1">${esc(cap ? U(w) : w)}</span>`, style: `width:${Math.floor((W - 30) / 4)}px` };
   });
-  return X.part(`Entoure les mots où tu vois ${orList(vis.map(guil))}.`) + X.multi(cells, { h: 38, wrap: true, gap: 8, pad: 4, fs: 18, style: `width:${W}px;`, calc: `vois:${vis.join(',')}` });
+  return X.part(`Entoure les mots où tu vois ${orList(vis.map(guil))}.`) + X.multi(cells, { h: FULL.includes(id) ? 41 : 46, wrap: true, gap: FULL.includes(id) ? 5 : 7, pad: 4, fs: 18, style: `width:${W}px;`, calc: `vois:${vis.join(',')}` });
 }
 /** k words, every graphème asked for in one of them at least (« un » has only a few words) */
 function everyKind(vis, list, k, v) {

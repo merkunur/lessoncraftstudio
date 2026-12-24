@@ -243,7 +243,7 @@ const IMAGE_TRANSLATIONS = {
     it: 'Sfera',
     pt: 'Esfera',
     nl: 'Bol',
-    sv: 'Sfär',
+    sv: 'Klot',
     da: 'Kugle',
     no: 'Kule',
     fi: 'Pallo'

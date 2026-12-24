@@ -3147,6 +3147,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Held: 15 pages about Sami life and minorities, until a member of the group has read them.
 - Last French point: 224 of the oldest pages printed "Prénom:" without the French space and "Made with"; renewed, 52 guides and 37 substitute lessons built again. All replaced page versions deleted on the server (145 GB) and on the PC.
 
+## 2026-12-24 (4) – sv, fr, no, nl measured once more; the last two small points
+
+- Measured: every STATUS row met; 0 coverage gaps; 300 readers each; 1,367 teaching pages (units, checks, sub plans, readers, curricula) opened on the server: all 200, all in the right language.
+- fr · G1-051 « Fiche de son » (495 pages) renewed in place: the long strokes of the cursive stay inside their boxes (18 px in a box of 46, 16 in 41 on the three full series), « fleur » colours only the f (no fl ligature), « crayon » colours its y. The old note (a short q) was wrong: look at the page before writing a defect down.
+- sv · the solid shape is « klot » (Lgr22) at the source: vocabulary (3 copies), article and rival tables, the descriptions of 3 pages. 13 pages of the old apps still print « Sfär » (never regenerated).
+- The makers read the vocabulary at their next release.
+
 ## 2026-12-24 (3) — GOOGLE VISIBILITY, the rest at once
 
 - The /worksheets hub of all 11 languages linked 144 topic pages through addresses with a slash at the end, which are redirects (1,199 of the 1,261 redirects Googlebot

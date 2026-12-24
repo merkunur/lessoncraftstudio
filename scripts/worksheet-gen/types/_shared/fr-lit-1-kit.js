@@ -22,7 +22,7 @@ const SC = require('../../data/literacy/fr-lit-1-scope.js');
 const K = S.K, T = S.T, W = S.W, esc = S.esc;
 const UNIT = 'fr-trad', FAM = CW.cwFamily(UNIT), GREY = '#767676';
 const CSS = S.CSS + `
-.fr-t{font-family:'Nunito',sans-serif;font-weight:800;color:${T.ink};white-space:nowrap}
+.fr-t{font-family:'Nunito',sans-serif;font-weight:800;font-variant-ligatures:none;color:${T.ink};white-space:nowrap}
 .fr-p{font-family:'Nunito',sans-serif;font-weight:700;color:${T.ink};white-space:normal}
 .fr-m{color:${GREY}}
 .fr-snd{font-family:'Baloo 2',cursive;font-weight:700;color:${T.teal};white-space:nowrap}

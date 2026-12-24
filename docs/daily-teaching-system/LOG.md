@@ -3156,6 +3156,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
   sentence form ("pour le CP", `nameInSentence`); wrong claims removed ("every sheet has an answer key / exists in 11 languages"). One native review, all applied.
 - Checked: Google is not blocked (Cloudflare stopped 0 visits of the real Googlebot in 3 days), served in 0.02-0.8 s. Of 89,892 visits in 8 days 49,022 went to
   worksheet copies and 5,298 to worksheet pages for search: this is what step 1 closed.
+- Google updates: core 10-24 November, core 2-18 December, spam 8-9 December, the next core update announced for January 2027. Search Console export of 24 December
+  (`Pictures/seo`), Monday-Thursday clicks per day: 1,216 (30 Nov), 1,060 (7 Dec, before the holidays: a real fall of 13 %), 975 (14 Dec). No manual action.
+  Of the sitemap pages Google has 37,790 in its index and leaves 15,335 out after reading them; the November update cost about 5,000 indexed pages.
+- 74 pages that are new at positions 4-10 in that export are added to `seo-priority.json`; none of the 9,985 merged pages is seen in it.
 
 ## 2026-12-24 (2) — GOOGLE VISIBILITY, the three steps (after the four languages were closed)
 

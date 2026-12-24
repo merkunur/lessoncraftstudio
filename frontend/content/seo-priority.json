@@ -58,6 +58,10 @@
    {
     "p": "/en/topic/breakfast",
     "h": "Breakfast Foods"
+   },
+   {
+    "p": "/en/topic/at-the-supermarket",
+    "h": "At the Supermarket"
    }
   ],
   "activities": [
@@ -107,6 +111,10 @@
    {
     "p": "/en/tools/calendar-wall",
     "h": "Calendar Wall"
+   },
+   {
+    "p": "/en/tools/hush-owl",
+    "h": "Hush Owl: classroom noise meter"
    }
   ]
  },
@@ -143,7 +151,15 @@
    "schwunguebungen-schleifen-und-spiralen",
    "lesetext-der-kleine-igel",
    "die-vier-jahreszeiten-bilder-zuordnen",
-   "von-punkt-zu-punkt-abc-a-bis-t"
+   "von-punkt-zu-punkt-abc-a-bis-t",
+   "rechengeschichten-plusaufgaben",
+   "diagramme-klasse-3",
+   "rechengeschichten-mit-bildern",
+   "vogelperspektive-von-der-seite-und-von-oben",
+   "die-kontinente-beschriften-klasse-2",
+   "wortarten-nomen-verben-adjektive-2-klasse",
+   "reimwoerter-reimen-und-schreiben-1-klasse",
+   "silbenwoerter-lesen-und-das-bild-finden"
   ],
   "topics": [
    {
@@ -309,6 +325,14 @@
    {
     "p": "/de/topic/1-klasse/muster-arbeitsblatt",
     "h": "Muster fortsetzen in der 1. Klasse"
+   },
+   {
+    "p": "/de/topic/wortfamilien-und-wortbausteine",
+    "h": "Wortfamilien, Vorsilben und Nachsilben: Arbeitsblätter"
+   },
+   {
+    "p": "/de/topic/schuettelsaetze",
+    "h": "Schüttelsätze: Arbeitsblätter"
    }
   ],
   "activities": [
@@ -356,6 +380,22 @@
    {
     "p": "/de/tools/klassen-timer",
     "h": "Klassen-Timer"
+   },
+   {
+    "p": "/de/tools/kryptogramm-ersteller",
+    "h": "Kryptogramm-Generator"
+   },
+   {
+    "p": "/de/tools/rechenstrich",
+    "h": "Rechenstrich"
+   },
+   {
+    "p": "/de/worksheet-makers/fehlerbilder-arbeitsblaetter-erstellen",
+    "h": "Fehlerbilder: Arbeitsblätter erstellen"
+   },
+   {
+    "p": "/de/tools/klassendiagramm-saulendiagramm-grundschule",
+    "h": "Klassendiagramm"
    }
   ]
  },
@@ -412,7 +452,16 @@
    "trouve-les-objets-je-vois-je-vois-salle-de-classe-22fb",
    "trier-les-images-accessories-vs-around-the-house-9937",
    "anglais-mots-meles-emotions-0d4e",
-   "mots-meles-ustensiles-de-cuisine-57dd"
+   "mots-meles-ustensiles-de-cuisine-57dd",
+   "decoupage-collage-fruits",
+   "logigrammes-a-deux-criteres-animaux-de-compagnie-ce2",
+   "lire-des-mots-avec-ou-on-oi-cp",
+   "relie-chaque-phrase-a-son-image",
+   "grand-petit-trouve-le-grand-dinosaures-5558",
+   "carte-d-identite-de-l-animal-creatures-de-la-foret",
+   "complements-a-10",
+   "ecriture-cursive-copier-des-mots-avec-images",
+   "nombre-manquant-jusqu-a-20"
   ],
   "topics": [
    {
@@ -594,6 +643,10 @@
    {
     "p": "/fr/topic/animaux/trouve-et-compte",
     "h": "Animaux · Trouve et compte"
+   },
+   {
+    "p": "/fr/topic/mots-qui-riment",
+    "h": "Fiches de mots qui riment"
    }
   ],
   "activities": [
@@ -609,7 +662,8 @@
    "ajouter-et-retrancher-10-et-100-jusqu-a-1000-ce1",
    "la-virgule-dans-une-enumeration-ce2",
    "soustraction-avec-retenue-casser-une-centaine-ce2",
-   "les-mots-de-liaison-et-ou-mais-car-ce2"
+   "les-mots-de-liaison-et-ou-mais-car-ce2",
+   "lire-les-nombres-jusqu-a-20-cp"
   ],
   "tools": [
    {
@@ -671,6 +725,10 @@
    {
     "p": "/fr/tools/generateur-cherche-objets",
     "h": "Générateur de cherche-objets"
+   },
+   {
+    "p": "/fr/tools/boites-a-sons",
+    "h": "Boîtes à sons"
    }
   ]
  },
@@ -753,6 +811,10 @@
    {
     "p": "/es/worksheet-makers/generador-de-hojas-para-encontrar-las-diferencias",
     "h": "Generador de hojas para encontrar las diferencias"
+   },
+   {
+    "p": "/es/tools/generador-piezas-faltantes",
+    "h": "Generador de piezas que faltan"
    }
   ]
  },
@@ -764,7 +826,9 @@
    "amigos-do-10-com-bolinhas",
    "antonimos-com-prefixo-in-des-im-2o-ano",
    "subtracao-misto-natal-3a8a",
-   "encontre-os-objetos-vejo-vejo-praia-299c"
+   "encontre-os-objetos-vejo-vejo-praia-299c",
+   "numeros-pontilhados-1-a-10",
+   "jogo-dos-10-erros-no-jardim-nivel-dificil"
   ],
   "topics": [
    {
@@ -794,6 +858,10 @@
    {
     "p": "/pt/topic/consciencia-fonologica",
     "h": "Consciência fonológica"
+   },
+   {
+    "p": "/pt/topic/matematica/educacao-infantil-pre-escola-5-7-anos",
+    "h": "Atividades de matemática – pré-escola"
    }
   ],
   "activities": [],
@@ -884,7 +952,11 @@
    "colora-con-le-somme-fino-a-20",
    "leggere-il-calendario-classe-seconda",
    "i-gradi-di-parentela-indovinelli",
-   "i-cinque-sensi-l-intruso"
+   "i-cinque-sensi-l-intruso",
+   "amici-del-5-con-i-puntini",
+   "legare-le-lettere-in-corsivo-a-due-a-due",
+   "tavola-del-100-completa-i-pezzi-del-puzzle",
+   "disegna-figure-piane-sui-puntini"
   ],
   "topics": [
    {
@@ -1034,6 +1106,26 @@
    {
     "p": "/it/topic/logica/scuola-dell-infanzia-5-7-anni",
     "h": "Giochi di logica per l’ultimo anno dell’infanzia (5-6 anni)"
+   },
+   {
+    "p": "/it/topic/unisci-i-puntini",
+    "h": "Unisci i puntini: schede da stampare"
+   },
+   {
+    "p": "/it/topic/inverno",
+    "h": "Schede didattiche d'inverno"
+   },
+   {
+    "p": "/it/topic/disegni-tratteggiati",
+    "h": "Schede di disegni tratteggiati"
+   },
+   {
+    "p": "/it/topic/frasi-in-disordine",
+    "h": "Schede di frasi in disordine"
+   },
+   {
+    "p": "/it/topic/ritaglia-e-incolla",
+    "h": "Ritaglia e incolla: schede"
    }
   ],
   "activities": [
@@ -1089,6 +1181,10 @@
    {
     "p": "/it/tools/abaco-da-20",
     "h": "Abaco da 20"
+   },
+   {
+    "p": "/it/tools/generatore-cruciverba-immagini",
+    "h": "Generatore di Cruciverba con Immagini"
    }
   ]
  },
@@ -1124,7 +1220,9 @@
    "meetkunde-groep-5",
    "klokkijken-groep-3",
    "gelijke-delen-groep-4",
-   "vooraan-in-het-midden-of-achteraan-kleuters"
+   "vooraan-in-het-midden-of-achteraan-kleuters",
+   "bezittelijke-voornaamwoorden-zijn-haar-of-hun",
+   "windroos-invullen-noord-oost-zuid-west"
   ],
   "topics": [
    {
@@ -1302,6 +1400,10 @@
    {
     "p": "/nl/topic/logigrammen",
     "h": "Werkbladen voor logigrammen"
+   },
+   {
+    "p": "/nl/topic/winter",
+    "h": "Werkbladen winter"
    }
   ],
   "activities": [
@@ -1362,7 +1464,12 @@
    "spara-talen-11-20",
    "diagram-ak-2",
    "mer-mindre-bild-bild-rymden-1a72",
-   "mata-langd-med-enheter-ak-1"
+   "mata-langd-med-enheter-ak-1",
+   "rita-steg-for-steg-snogubbe",
+   "engelska-korsord-verktyg-0dd1",
+   "kroppens-delar",
+   "hundraruta-ak-2",
+   "bokstavspussel-latt-farger-a15c"
   ],
   "topics": [
    {
@@ -1652,6 +1759,30 @@
    {
     "p": "/sv/topic/forskoleklass/jamfora-storlekar",
     "h": "Jämföra storlekar i förskoleklass: störst och minst"
+   },
+   {
+    "p": "/sv/topic/musik",
+    "h": "Musik: arbetsblad om instrument och musik"
+   },
+   {
+    "p": "/sv/topic/finn-fem-fel",
+    "h": "Finn fem fel: arbetsblad"
+   },
+   {
+    "p": "/sv/topic/matchning",
+    "h": "Para ihop: vad hör samman?"
+   },
+   {
+    "p": "/sv/topic/klippovningar",
+    "h": "Klippövningar: arbetsblad"
+   },
+   {
+    "p": "/sv/topic/prick-till-prick",
+    "h": "Prick till prick: arbetsblad"
+   },
+   {
+    "p": "/sv/topic/verb-presens-och-preteritum",
+    "h": "Verb: presens och preteritum – arbetsblad"
    }
   ],
   "activities": [
@@ -1694,6 +1825,14 @@
    {
     "p": "/sv/tools/linjer-ovningar-skapare",
     "h": "Skapa linjeövningar"
+   },
+   {
+    "p": "/sv/tools/bildbingo-skapare",
+    "h": "Skapa bildbingo"
+   },
+   {
+    "p": "/sv/worksheet-makers/skapa-arbetsblad-om-monster",
+    "h": "Skapa arbetsblad om mönster"
    }
   ]
  },
@@ -1704,7 +1843,8 @@
    "stamtrae-skabelon-til-boern",
    "sammenhaengende-skrift-store-bogstaver-navne",
    "talpyramider-med-tocifrede-tal",
-   "farvelaeg-med-plus-og-minus"
+   "farvelaeg-med-plus-og-minus",
+   "skriv-tallene-11-20"
   ],
   "topics": [
    {
@@ -1730,6 +1870,14 @@
    {
     "p": "/da/topic/tiere-og-enere",
     "h": "Tiere og enere: forstå positionssystemet"
+   },
+   {
+    "p": "/da/topic/musik",
+    "h": "Musik: opgaver om instrumenter og lyd"
+   },
+   {
+    "p": "/da/topic/logikopgaver",
+    "h": "Logikopgaver: arbejdsark"
    }
   ],
   "activities": [],
@@ -1760,7 +1908,10 @@
    "det-dobbelte-og-halvparten-med-bilder-til-20",
    "alfabettoget-dyr-cd6c",
    "regning-med-tierovergang",
-   "alfabettoget-aktiviteter-5408"
+   "alfabettoget-aktiviteter-5408",
+   "spore-bokstavene-ae-o-a",
+   "prikk-til-prikk-1-20",
+   "ordleting-aktiviteter-ef7d"
   ],
   "topics": [
    {
@@ -1926,6 +2077,30 @@
    {
     "p": "/no/topic/yrker",
     "h": "Yrker: oppgaver om jobber og yrker"
+   },
+   {
+    "p": "/no/topic/finn-fem-feil",
+    "h": "Finn fem feil: arbeidsark"
+   },
+   {
+    "p": "/no/topic/prikk-til-prikk",
+    "h": "Prikk til prikk: arbeidsark"
+   },
+   {
+    "p": "/no/topic/det-dobbelte-og-halvparten",
+    "h": "Det dobbelte og halvparten: arbeidsark"
+   },
+   {
+    "p": "/no/topic/norsk/barnehage-5-7-ar",
+    "h": "Bokstavoppgaver – skolestartere (5-7 år)"
+   },
+   {
+    "p": "/no/topic/logikkoppgaver",
+    "h": "Logikkoppgaver: arbeidsark"
+   },
+   {
+    "p": "/no/topic/geometriske-figurer",
+    "h": "Geometriske figurer: arbeidsark"
    }
   ],
   "activities": [
@@ -1964,6 +2139,10 @@
    {
     "p": "/no/tools/stasjonstavle",
     "h": "Stasjonstavle"
+   },
+   {
+    "p": "/no/worksheet-makers/lag-finn-forskjellene-oppgaver",
+    "h": "Lag finn forskjellene-oppgaver"
    }
   ]
  },
@@ -1980,7 +2159,9 @@
    "pienten-kirjainten-kirjoittaminen-g-l",
    "enemman-vahemman-kuva-kuva-muodot-9d9e",
    "enemman-vahemman-kuva-kuva-hedelmat-0b7c",
-   "kynaharjoitukset"
+   "kynaharjoitukset",
+   "geometria-piiri-ja-pinta-ala-3-luokka",
+   "vastakohdat-kuvina-esikoulu"
   ],
   "topics": [
    {
@@ -2082,6 +2263,10 @@
    {
     "p": "/fi/topic/saa",
     "h": "Sää: tehtäviä auringosta lumeen"
+   },
+   {
+    "p": "/fi/topic/aidinkieli/esiopetus",
+    "h": "Kirjain- ja äännetehtävät esikoululaisille"
    }
   ],
   "activities": [],

@@ -8,8 +8,6 @@ is renewed (TRAPS.md "Republish"). Content that teaches something FALSE is corre
 One line per defect: language · page or picture · what is wrong · the correction.
 
 ## 1. Small things in the closed languages (nothing here teaches something false)
-- nl · 35 screen lessons use the same sheet on paper and on screen.
-- no · the colouring book sauene-skal-hjem has no drawing of a bell.
 - fr · the cursive q on the sheet of a sound has a short tail.
 - sv · words `mango` and `sphere` in the picture vocabulary.
 - all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December).

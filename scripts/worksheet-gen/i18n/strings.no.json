@@ -5,11 +5,11 @@
   },
   "K-004": {
     "title": "Tell i tierruta",
-    "instruction": "Tell bildene i ruten. Skriv tallet."
+    "instruction": "Tell bildene i tierruta. Skriv tallet."
   },
   "K-005": {
     "title": "Fyll tierruta",
-    "instruction": "Tegn en prikk i ruten for hver enhet tallet viser."
+    "instruction": "Tegn like mange prikker i tierruta som tallet viser."
   },
   "K-006": {
     "title": "Tell og skriv",
@@ -21,16 +21,16 @@
   },
   "K-008": {
     "title": "Flere eller færre?",
-    "instruction": "Se på begge gruppene. Sett ring rundt gruppen med FLEST."
+    "instruction": "Se på begge gruppene. Sett ring rundt gruppen der det er FLEST."
   },
   "K-009": {
     "title": "Hvilken gruppe har færrest?",
-    "instruction": "Se på begge gruppene. Sett ring rundt gruppen med FÆRREST.",
+    "instruction": "Se på begge gruppene. Sett ring rundt gruppen der det er FÆRREST.",
     "printTitle": "Hvilken gruppe har færrest?"
   },
   "K-010": {
     "title": "Finn gruppene med like mange",
-    "instruction": "To grupper har samme antall. Sett ring rundt begge."
+    "instruction": "I to av gruppene er det like mange. Sett ring rundt begge."
   },
   "K-011": {
     "title": "Tell og fargelegg",
@@ -62,15 +62,15 @@
   },
   "K-018": {
     "title": "Hvor mange ser du med én gang?",
-    "instruction": "Se raskt og sett ring rundt hvor mange du ser."
+    "instruction": "Se fort, og sett ring rundt hvor mange det er."
   },
   "K-019": {
     "title": "Hvilke tall mangler? Tall til 10",
-    "instruction": "Tell langs stripen. Skriv hvert tall som mangler."
+    "instruction": "Tell bortover stripa. Skriv tallene som mangler."
   },
   "K-020": {
     "title": "Hvilke tall mangler? Tall til 20",
-    "instruction": "Tell langs stripen. Skriv hvert tall som mangler."
+    "instruction": "Tell bortover stripa. Skriv tallene som mangler."
   },
   "K-021": {
     "title": "Tallet før og tallet etter",
@@ -83,7 +83,7 @@
   },
   "K-023": {
     "title": "Tell ned: 10, 9, 8",
-    "instruction": "Tell baklengs. Skriv hvert tall som mangler."
+    "instruction": "Tell nedover. Skriv tallene som mangler."
   },
   "K-024": {
     "title": "Finn tierruta til tallet",
@@ -91,7 +91,7 @@
   },
   "K-025": {
     "title": "Finn tellestrekene til tallet",
-    "instruction": "Tegn en strek fra hvert tall til tellestrekene sine."
+    "instruction": "Tegn en strek fra hvert tall til tellestrekene som viser like mange."
   },
   "K-027": {
     "title": "Tell i rader",
@@ -140,7 +140,7 @@
   },
   "K-038": {
     "title": "Tung eller lett?",
-    "instruction": "Tenk på det virkelige livet! Sett ring rundt den TYNGSTE.",
+    "instruction": "Hva er tyngst i virkeligheten? Sett ring rundt det som er TYNGST.",
     "printTitle": "Tung eller lett?"
   },
   "K-039": {
@@ -180,7 +180,7 @@
   },
   "K-049": {
     "title": "Fullfør mønsteret",
-    "instruction": "Et bilde mangler. Sett ring rundt det som hører i den tomme ruten."
+    "instruction": "Et bilde mangler. Sett ring rundt det som hører hjemme i den tomme ruta."
   },
   "K-050": {
     "title": "Store og små mønstre",
@@ -197,7 +197,7 @@
   },
   "K-057": {
     "title": "Finn skyggen",
-    "instruction": "Tegn en strek fra hvert bilde til skyggen sin."
+    "instruction": "Tegn en strek fra hvert bilde til skyggen av det samme bildet."
   },
   "K-058": {
     "title": "Finn parene",
@@ -205,7 +205,7 @@
   },
   "K-059": {
     "title": "Finn like bilder",
-    "instruction": "Finn hvert bilde som ligner det i ruten. Sett ring rundt alle."
+    "instruction": "Se på bildet i ruta. Finn alle som er helt like, og sett ring rundt dem."
   },
   "K-060": {
     "title": "Let og tell",
@@ -213,7 +213,7 @@
   },
   "K-061": {
     "title": "Finn forskjellene",
-    "instruction": "Sammenlign de to bildene. Sett ring rundt det som er endret til høyre."
+    "instruction": "Sammenlign de to bildene. Sett ring rundt det som er annerledes i bildet til høyre."
   },
   "K-062": {
     "title": "Finn tvillingene",
@@ -221,7 +221,7 @@
   },
   "K-063": {
     "title": "Speilbilde",
-    "instruction": "Sett ring rundt bildet som viser speilbildet."
+    "instruction": "Sett ring rundt bildet som er speilvendt."
   },
   "K-064": {
     "title": "På, under, ved siden av",
@@ -233,7 +233,7 @@
   },
   "K-066": {
     "title": "Øverst, i midten, nederst",
-    "instruction": "Sett ring rundt hvert bilde i MIDTERSTE rad.",
+    "instruction": "Sett ring rundt hvert bilde i den MIDTERSTE raden.",
     "printTitle": "Øverst, i midten, nederst"
   },
   "K-067": {
@@ -250,7 +250,7 @@
   },
   "K-070": {
     "title": "Finn like figurer",
-    "instruction": "Finn hver figur som ligner den i ruten. Sett ring rundt alle."
+    "instruction": "Se på figuren i ruta. Finn alle som er like, og sett ring rundt dem."
   },
   "K-075": {
     "title": "Tell sidene",
@@ -291,7 +291,7 @@
   },
   "G1-104": {
     "title": "Subtraksjon med bilder",
-    "instruction": "Noen bilder er streket over. Skriv hvor mange som er igjen."
+    "instruction": "Noen bilder er krysset ut. Skriv hvor mange som er igjen."
   },
   "G1-105": {
     "title": "Addisjon i tierruta",
@@ -404,11 +404,11 @@
   },
   "G1-138": {
     "title": "Hvor er tallet på tallinja?",
-    "instruction": "Finn tallet på linja. Sett ring rundt prikken til tallet."
+    "instruction": "Finn tallet på tallinja. Sett ring rundt riktig prikk."
   },
   "G1-139": {
     "title": "Mål med ruter",
-    "instruction": "Hver ting står på enhetsruter. Tell dem og skriv lengden.",
+    "instruction": "Tell rutene under hver ting. Skriv hvor lang tingen er.",
     "printTitle": "Mål med ruter"
   },
   "G1-140": {
@@ -433,7 +433,7 @@
   },
   "G1-146": {
     "title": "Sorter og tell",
-    "instruction": "Tell hver type i stripen. Skriv summene i tabellen."
+    "instruction": "Tell hvor mange det er av hver sort. Skriv tallene i tabellen."
   },
   "G1-147": {
     "title": "Tell og lag diagram",
@@ -442,11 +442,11 @@
   "G1-148": {
     "title": "Hva er klokka? Hele timer",
     "printTitle": "Hva er klokka? Hele timer",
-    "instruction": "Les hver klokke. Sett ring rundt tiden som passer."
+    "instruction": "Se på hver klokke. Sett ring rundt klokkeslettet som passer."
   },
   "G1-149": {
     "title": "Hva er klokka? Halve timer",
-    "instruction": "Les hver klokke. Sett ring rundt tiden som passer."
+    "instruction": "Se på hver klokke. Sett ring rundt klokkeslettet som passer."
   },
   "G1-150": {
     "title": "Klokke og digital tid: finn parene",
@@ -458,7 +458,7 @@
   },
   "G1-157": {
     "title": "Bildegåter",
-    "instruction": "Se på det første paret. Sett ring rundt det som fullfører det andre paret likt."
+    "instruction": "Se hvordan de to første bildene hører sammen. Sett ring rundt bildet som gjør det andre paret likt."
   },
   "G1-158": {
     "title": "Bildesudoku",
@@ -490,7 +490,7 @@
   },
   "G2-209": {
     "title": "Gjentatt addisjon",
-    "instruction": "Hver ring har like mange. Fullfør addisjonen."
+    "instruction": "Det er like mange i hver ramme. Fullfør addisjonsstykket."
   },
   "G2-210": {
     "title": "Fra addisjon til multiplikasjon",
@@ -502,7 +502,7 @@
   },
   "G2-212": {
     "title": "Hvilket rutenett passer til gangestykket?",
-    "instruction": "Sett ring rundt rutenettet som passer til multiplikasjonen."
+    "instruction": "Sett ring rundt rutenettet som passer til gangestykket."
   },
   "G2-213": {
     "title": "Gangestykker med like store grupper",
@@ -510,7 +510,7 @@
   },
   "G2-216": {
     "title": "Del likt",
-    "instruction": "Del haugen likt i kurvene. Skriv hvor mange hver får."
+    "instruction": "Del haugen likt i kurvene. Skriv hvor mange det blir i hver kurv."
   },
   "G2-217": {
     "title": "Hvor mange grupper?",
@@ -594,7 +594,7 @@
   },
   "G2-237": {
     "title": "Diagramdetektiv",
-    "instruction": "Bruk diagrammet til å løse begge bildespørsmålene."
+    "instruction": "Se på diagrammet, og svar på de to spørsmålene."
   },
   "G2-238": {
     "title": "Hvert bilde teller dobbelt",
@@ -627,7 +627,7 @@
   },
   "G2-245": {
     "title": "Romfigurer: tell kantene",
-    "instruction": "Skriv hvor mange kanter hvert romlegeme har."
+    "instruction": "Skriv hvor mange kanter hver romfigur har."
   },
   "G2-246": {
     "title": "Romfigurer: tell hjørnene",
@@ -645,11 +645,11 @@
   },
   "G2-249": {
     "title": "Hva er klokka?",
-    "instruction": "Les hver klokke. Sett ring rundt tiden som passer."
+    "instruction": "Se på hver klokke. Sett ring rundt klokkeslettet som passer."
   },
   "G2-250": {
     "title": "Kvart over og kvart på",
-    "instruction": "Les hver klokke. Sett ring rundt tiden som passer."
+    "instruction": "Se på hver klokke. Sett ring rundt klokkeslettet som passer."
   },
   "G3-301": {
     "title": "Store rutenett",
@@ -657,7 +657,7 @@
   },
   "G3-302": {
     "title": "Gangestykker med større grupper",
-    "instruction": "Tell de like store gruppene. Fullfør multiplikasjonen."
+    "instruction": "Tell de like store gruppene. Fullfør gangestykket."
   },
   "G3-308": {
     "title": "Gangestykker på tallinja",
@@ -665,7 +665,7 @@
   },
   "G3-309": {
     "title": "Del store mengder likt",
-    "instruction": "Del haugen likt i kurvene. Skriv hvor mange hver får."
+    "instruction": "Del haugen likt i kurvene. Skriv hvor mange det blir i hver kurv."
   },
   "G3-310": {
     "title": "Deling på tallinja: hopp ned til null",
@@ -734,19 +734,19 @@
   },
   "G3-327": {
     "title": "Tallrekker: like mye mindre",
-    "instruction": "Tallene minker med like mye. Skriv dem som mangler."
+    "instruction": "Tallene blir like mye mindre hver gang. Skriv tallene som mangler."
   },
   "G3-328": {
     "title": "Tallmaskiner",
-    "instruction": "Hver maskin bruker regelen sin på hvert tall. Fyll inn dem som mangler."
+    "instruction": "Hver maskin gjør det samme med alle tallene. Fyll inn tallene som mangler."
   },
   "G3-329": {
     "title": "Tell med store hopp",
-    "instruction": "Finn telleregelen. Skriv hvert tall som mangler."
+    "instruction": "Hvor store er hoppene? Skriv tallene som mangler."
   },
   "G3-332": {
     "title": "Søylediagram: skala med fem og fem",
-    "instruction": "Pass på — skalaen går i steg på 5! Skriv verdien til hver søyle.",
+    "instruction": "Pass på: Skalaen går fem og fem. Les av hver søyle, og skriv tallet.",
     "printTitle": "Søylediagram: skala med fem og fem"
   },
   "G3-333": {
@@ -764,7 +764,7 @@
   },
   "G3-337": {
     "title": "Omkrets: tell rundt kanten",
-    "instruction": "Tell enhetskantene rundt hvert rektangel. Skriv omkretsen."
+    "instruction": "Tell rutekantene rundt hvert rektangel. Skriv omkretsen."
   },
   "G3-338": {
     "title": "Samme areal, ny form",
@@ -772,7 +772,7 @@
   },
   "G3-339": {
     "title": "Samme omkrets, nytt rektangel",
-    "instruction": "Sett ring rundt rektangelet med SAMME avstand rundt."
+    "instruction": "Sett ring rundt rektangelet med SAMME omkrets."
   },
   "G3-340": {
     "title": "Sorter firkanter: rektangel eller ikke?",
@@ -797,7 +797,7 @@
   },
   "G3-345": {
     "title": "Les av termometeret",
-    "instruction": "Les hvert termometer. Skriv temperaturen det viser."
+    "instruction": "Les av hvert termometer. Skriv temperaturen."
   },
   "G3-346": {
     "title": "Klosstårn",
@@ -805,7 +805,7 @@
   },
   "G3-354": {
     "title": "Klokka på minuttet",
-    "instruction": "Les hver klokke. Sett ring rundt tiden som passer."
+    "instruction": "Se på hver klokke. Sett ring rundt klokkeslettet som passer."
   },
   "G3-355": {
     "title": "Klokka med 12 og 24 timer",
@@ -871,7 +871,7 @@
   },
   "K-210": {
     "title": "Transport på land, på vann og i lufta",
-    "instruction": "Trekk en strek fra hvert fremkomstmiddel til der det ferdes.",
+    "instruction": "Trekk en strek fra hvert bilde til stedet der det hører hjemme.",
     "printTitle": "Transport på land, på vann og i lufta"
   },
   "K-211": {
@@ -908,7 +908,7 @@
   },
   "G1-207": {
     "title": "Sorter maten i tre grupper",
-    "instruction": "Trekk en strek fra hver matvare til matvaregruppen sin.",
+    "instruction": "Trekk en strek fra hver matvare til gruppen den hører til.",
     "printTitle": "Sorter maten i tre grupper"
   },
   "G1-203": {
@@ -1257,11 +1257,11 @@
   },
   "G1-228": {
     "title": "Telle penger: de første myntene",
-    "instruction": "Tell myntene i hver pung. Skriv hvor mye det er til sammen i ruten."
+    "instruction": "Tell myntene i hver lommebok. Skriv hvor mye det er til sammen i ruta."
   },
   "G1-229": {
     "title": "Telle penger: alle myntene",
-    "instruction": "Tell myntene i hver pung. Skriv hvor mye det er til sammen i ruten."
+    "instruction": "Tell myntene i hver lommebok. Skriv hvor mye det er til sammen i ruta."
   },
   "G1-230": {
     "title": "Øv på å telle mynter",
@@ -1821,11 +1821,11 @@
   },
   "G2-305": {
     "title": "Les av tallinja fra 40 til 60",
-    "instruction": "Denne tallinjen starter ikke på null. Tell videre fra nærmeste tall."
+    "instruction": "Denne tallinja starter ikke på null. Tell videre fra nærmeste tall."
   },
   "G2-310": {
     "title": "Les av tallinja fra 60 til 100",
-    "instruction": "Tallinjen starter på 60. Hvert femte tall står der til hjelp. Tell videre fra nærmeste tall, og skriv tallet hver pil peker på."
+    "instruction": "Tallinja starter på 60. Hvert femte tall står der til hjelp. Tell videre fra nærmeste tall, og skriv tallet hver pil peker på."
   },
   "G1-295": {
     "title": "Les av tallinja fra 20 til 40",
@@ -1881,7 +1881,7 @@
   },
   "G1-292": {
     "title": "En eller et? Sorter ordene",
-    "instruction": "Ingen bilder her. Skriv hvert ord i boksen for en eller et."
+    "instruction": "Les hvert ord, og skriv det i boksen for en eller et."
   },
   "G1-298": {
     "title": "Det dobbelte opp til 20: bare tall",
@@ -2283,7 +2283,7 @@
   },
   "G1-347": {
     "title": "Hvor passer puslebiten i hundreruta?",
-    "instruction": "Les tallene på hver bit, finn plassen dens i den tomme hundrerruta og skriv dem inn der."
+    "instruction": "Les tallene på hver bit, finn plassen dens i den tomme hundreruta og skriv dem inn der."
   },
   "G2-321": {
     "title": "Hopp i hundreruta: Følg pilene",
@@ -2291,7 +2291,7 @@
   },
   "G2-322": {
     "title": "Hemmelig tall: To piler, én rute",
-    "instruction": "Følg begge pilene. De peker på den samme ruta i hundrerruta. Skriv det hemmelige tallet.",
+    "instruction": "Følg begge pilene. De peker på den samme ruta i hundreruta. Skriv det hemmelige tallet.",
     "printTitle": "Hemmelig tall: to piler, én rute"
   },
   "G1-348": {
@@ -2383,7 +2383,7 @@
   },
   "G2-344": {
     "title": "Logikkoppgaver med enten-eller-ledetråder",
-    "instruction": "En ja-ledetråd får en hake, en nei-ledetråd et kryss, og en enten-eller-ledetråd stryker det tredje bildet. Fyll ut tabellen og sett ring om svaret."
+    "instruction": "En ja-ledetråd får en hake, en nei-ledetråd et kryss, og en enten-eller-ledetråd stryker det tredje bildet. Fyll ut tabellen, og sett ring rundt svaret."
   },
   "G3-378": {
     "title": "Logikkoppgaver 4 x 4: Seks ledetråder",
@@ -2441,11 +2441,11 @@
   },
   "K-357": {
     "title": "Kildesortering",
-    "instruction": "Hver ting er tom eller ferdig brukt. Tegn en strek fra tingen til dunken den skal i."
+    "instruction": "Alt på bildene skal kastes. Tegn en strek fra hver ting til riktig dunk."
   },
   "G1-350": {
     "title": "Sett inn riktig ord",
-    "instruction": "Se på bildet. Finn ordet som passer i setningen i ordbanken, og skriv det i ruta."
+    "instruction": "Se på bildet. Finn ordet i ordbanken som passer i setningen, og skriv det i ruta."
   },
   "G1-351": {
     "title": "Partall og oddetall: hvilket hus?",
@@ -2506,7 +2506,7 @@
   },
   "G1-357": {
     "title": "Sansene våre: sorter etter sans",
-    "instruction": "Se på hvert bilde og tegn en strek fra prikken til boksen for sansen du bruker til det."
+    "instruction": "Hvilken sans bruker du mest? Tegn en strek fra hvert bilde til boksen for sansen."
   },
   "G1-358": {
     "title": "Sansene våre: hvilken sans bruker du?",
@@ -2546,7 +2546,7 @@
   },
   "K-366": {
     "title": "Kildesortering: hvilken dunk?",
-    "instruction": "Se på hver ting og sett ring rundt dunken den skal i når den er tom eller ferdig brukt."
+    "instruction": "Alt på bildene skal kastes. Se på hver ting, og sett ring rundt riktig dunk."
   },
   "G1-364": {
     "title": "Kildesortering: hva er det laget av?",
@@ -2667,11 +2667,11 @@
   },
   "K-368": {
     "title": "Geometriske figurer: hva heter figuren?",
-    "instruction": "Se på hver figur, også de som er snudd og smale, og ring rundt navnet til figuren."
+    "instruction": "Se på hver figur, også de som er snudd og smale, og sett ring rundt navnet på figuren."
   },
   "K-369": {
     "title": "Trafikk for barn: hva viser trafikklyset?",
-    "instruction": "Se på lampen som lyser, og ring rundt det du skal gjøre."
+    "instruction": "Se på lampen som lyser, og sett ring rundt det du skal gjøre."
   },
   "K-370": {
     "title": "Familie og slekt: hvem er hvem?",
@@ -2687,7 +2687,7 @@
   },
   "G1-378": {
     "title": "Sola, jorda og månen",
-    "instruction": "Les hver setning og sett kryss for om den handler om Solen, Jorden eller Månen."
+    "instruction": "Les hver setning og sett kryss for om den handler om sola, jorda eller månen."
   },
   "G1-379": {
     "title": "Kartlesing: les tegnforklaringen",
@@ -2695,7 +2695,7 @@
   },
   "G2-358": {
     "title": "Synonymer: finn ordet som betyr det samme",
-    "instruction": "Les det store ordet på hvert kort og ring rundt ordet under som betyr det samme."
+    "instruction": "Les det store ordet på hvert kort, og sett ring rundt ordet under som betyr det samme."
   },
   "G2-359": {
     "title": "Rotord: sorter ordene etter roten",
@@ -2703,7 +2703,7 @@
   },
   "G1-381": {
     "title": "Geometriske figurer: er det riktig figur?",
-    "instruction": "Les navnet i hver rad og ring rundt alle figurene som virkelig er en slik figur."
+    "instruction": "Les navnet i hver rad, og sett ring rundt alle figurene som har det navnet."
   },
   "K-371": {
     "title": "Geometriske figurer rundt oss",
@@ -2715,11 +2715,11 @@
   },
   "G1-383": {
     "title": "Gåter om geometriske figurer",
-    "instruction": "Les hver gåte og ring rundt navnet til figuren."
+    "instruction": "Les hver gåte, og sett ring rundt navnet på figuren."
   },
   "K-372": {
     "title": "Tegn geometriske figurer på prikkark",
-    "instruction": "Les navnet og trekk streker mellom prikkene slik at figuren blir tegnet, start ved den tykke streken hvis det er en."
+    "instruction": "Les navnet, og tegn figuren ved å trekke streker mellom prikkene. Begynn ved den tykke streken hvis det er en."
   },
   "K-373": {
     "title": "Trafikk for barn: fargelegg trafikklysene",
@@ -2739,7 +2739,7 @@
   },
   "G2-361": {
     "title": "Trafikkquiz for barn: hvilket skilt passer?",
-    "instruction": "Les hver setning og ring rundt det ene trafikkskiltet som passer."
+    "instruction": "Les hver setning, og sett ring rundt det ene trafikkskiltet som passer."
   },
   "G1-385": {
     "title": "Generasjoner i slekta: fra eldst til yngst",
@@ -2755,7 +2755,7 @@
   },
   "G2-362": {
     "title": "Slektsgåter: mormor, farfar, tante eller onkel?",
-    "instruction": "Les hver gåte og skriv riktig familieord fra ruten på streken."
+    "instruction": "Les hver gåte, og skriv riktig familieord fra ruta på streken (ett ord kan passe til flere gåter)."
   },
   "G1-387": {
     "title": "Slektstre: mal til å fylle ut selv",
@@ -2763,7 +2763,7 @@
   },
   "K-376": {
     "title": "Hva trenger en plante for å vokse?",
-    "instruction": "Ring rundt planten i hver rad som får begge tingene den trenger for å vokse."
+    "instruction": "Sett ring rundt planten i hver rad som får begge tingene den trenger for å vokse."
   },
   "G1-388": {
     "title": "Fra frø til plante",
@@ -2803,7 +2803,7 @@
   },
   "G1-391": {
     "title": "Månens faser i riktig rekkefølge",
-    "instruction": "Se på kilen i hver rad, om månen vokser eller minker, og skriv 1 til 5 under månene i den rekkefølgen."
+    "instruction": "Kilen i hver rad viser om månen vokser eller minker. Skriv 1 til 5 under månene i riktig rekkefølge."
   },
   "G2-367": {
     "title": "Månens faser: skriv navnene",
@@ -2811,7 +2811,7 @@
   },
   "G2-368": {
     "title": "Hvorfor blir det dag og natt?",
-    "instruction": "Se hvor Solen er, og ring rundt dag eller natt i tabellen for hver nummererte nål."
+    "instruction": "Se hvor sola er. Sett ring rundt dag eller natt i tabellen for hvert nummer på jordkloden."
   },
   "G3-394": {
     "title": "Planetene i rekkefølge fra sola",
@@ -2823,15 +2823,15 @@
   },
   "K-377": {
     "title": "Fugleperspektiv: fra siden og ovenfra",
-    "instruction": "Hver ting er tegnet fra siden, så trekk en strek til den samme tingen sett ovenfra."
+    "instruction": "Hver ting er tegnet fra siden. Trekk en strek til den samme tingen sett ovenfra."
   },
   "G2-369": {
     "title": "Himmelretninger: nord, øst, sør og vest",
-    "instruction": "Den oransje spissen viser nord, og hver kompassrose viser én bokstav, så skriv de tre andre bokstavene i de tomme rutene."
+    "instruction": "Den oransje spissen viser nord. På hver kompassrose står det én bokstav. Skriv de tre andre bokstavene i de tomme rutene."
   },
   "G2-370": {
     "title": "Verdensdeler: skriv navnene",
-    "instruction": "Skriv navnet på hver nummerert verdensdel på streken og ta navnene fra ruten."
+    "instruction": "Skriv navnet på hver nummererte verdensdel på streken. Navnene står i ruta."
   },
   "G3-396": {
     "title": "Verdensdeler og verdenshav",
@@ -2839,11 +2839,11 @@
   },
   "G2-371": {
     "title": "Himmelretninger på kartet",
-    "instruction": "Finn det første bildet på kartet, se i retningen ordet sier, og ring rundt det av de tre bildene som ligger der."
+    "instruction": "Finn det første bildet på kartet og se i retningen ordet sier. Sett ring rundt det av de tre bildene som ligger der."
   },
   "G1-395": {
     "title": "Synonymer med bilder: to ord til ett bilde",
-    "instruction": "Se på hvert bilde og ring rundt de to ordene under som betyr det samme og passer til bildet."
+    "instruction": "Se på hvert bilde, og sett ring rundt de to ordene under som betyr det samme og passer til bildet."
   },
   "G2-373": {
     "title": "Synonympar: finn ordene som betyr det samme",
@@ -3448,7 +3448,7 @@
   },
   "K-451": {
     "title": "Ta bort i tierruta",
-    "instruction": "Tell prikkene. De overstrøkne prikkene er tatt bort. Skriv hvor mange som er igjen."
+    "instruction": "Tell prikkene. Prikkene med kryss er tatt bort. Skriv hvor mange som er igjen."
   },
   "K-452": {
     "title": "Et tall på tre måter",
@@ -4810,7 +4810,7 @@
   },
   "G2-501": {
     "title": "Minus på den tomme tallinja",
-    "instruction": "Tegn hoppene dine bakover på den tomme tallinjen. Skriv svaret."
+    "instruction": "Tegn hoppene dine bakover på den tomme tallinja. Skriv svaret."
   },
   "G1-558": {
     "title": "Legg til og trekk fra hele tiere",
@@ -4834,7 +4834,7 @@
   },
   "K-633": {
     "title": "Tallruta til 50",
-    "instruction": "Noen tall gjemmer seg. Skriv hvert tall som mangler i ruten sin."
+    "instruction": "Noen tall mangler. Skriv dem inn i tallruta."
   },
   "K-634": {
     "title": "Ti og hvor mange til?",

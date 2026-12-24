@@ -42,12 +42,22 @@ const OUT = path.resolve(REPO, args.out || 'out/makers');
 const rel = (p) => path.relative(REPO, p).replace(/\\/g, '/');
 const sha = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 12);
 
+// (2026-12-23) HELD: worksheet types that no maker offers until the lead session releases them. Pages about the Sami people and
+// the national minorities wait until members of the group have read them; the other three are research sheets of the
+// Norwegian 3rd-grade world year. None is in the inventory of a maker today: this list keeps it so when the inventory is
+// made again. The pages themselves are untouched (they are built and published apart from the makers).
+const HELD = {
+  'K-521': 'national minorities of Norway: waits for readers from the groups',
+  ...Object.fromEntries(['K-104', 'K-148', 'K-156', 'K-791', 'K-906', 'G1-680', 'G1-751', 'G1-774', 'G2-028', 'G3-040', 'G3-207', 'G3-237'].map((i) => [i, 'names the Sami people or a national minority'])),
+  'G2-149': 'research sheet (no), not a template', 'G3-168': 'research sheet (no), not a template', 'G3-169': 'research sheet (no), not a template',
+};
+
 function makerTypes(id) {
   const { MAKERS } = require('./topic-map.js');
   const m = MAKERS.find((x) => x.id === id);
   if (!m) throw new Error('no maker ' + id);
   const inv = JSON.parse(fs.readFileSync(path.join(REPO, 'docs', 'makers', 'inventory', 'types.json'), 'utf8')).rows;
-  return { maker: m, types: inv.filter((r) => !r.science && (m.families.includes(r.family) || (m.extraIds || []).includes(r.id)) && !(m.hideIds || []).includes(r.id)) };
+  return { maker: m, types: inv.filter((r) => !r.science && (m.families.includes(r.family) || (m.extraIds || []).includes(r.id)) && !(m.hideIds || []).includes(r.id) && !HELD[r.id]) };
 }
 
 // a build that fails because a bank disagrees with the vocabulary is a DATA DEFECT, never an honest refusal: the
@@ -417,6 +427,7 @@ async function main() {
   // the screen's own words (frontend/messages/makers/<loc>.json, checked: parity, no empty, no untranslated)
   const ui = require('./build-ui-strings.js').build();
   console.log(`ui strings: ${ui.keys} keys × ${ui.locales} languages`);
+  console.log('held, in no maker: ' + Object.entries(HELD).map(([i, why]) => `${i} (${why})`).join('; '));
   // pdf-lib for the raster PDF (ARCHITECTURE §3), loaded by the screen only when a PDF is downloaded
   const vendor = path.join(OUT, 'vendor');
   fs.mkdirSync(vendor, { recursive: true });

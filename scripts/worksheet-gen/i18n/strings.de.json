@@ -97,7 +97,7 @@
   },
   "K-028": {
     "title": "Wie viele zusammen?",
-    "instruction": "Zähle beide Gruppen zusammen. Schreibe auf, wie viele es insgesamt sind."
+    "instruction": "Zähle beide Gruppen zusammen. Schreibe auf, wie viele es zusammen sind."
   },
   "K-029": {
     "title": "Gut geschätzt",
@@ -483,7 +483,7 @@
   },
   "G2-210": {
     "title": "Vom Plus zum Mal",
-    "instruction": "Zähle die gleich großen Gruppen. Vervollständige die Malaufgabe."
+    "instruction": "Wie viele Gruppen sind es? Wie viele Bilder sind in jeder Gruppe? Löse die Malaufgabe."
   },
   "G2-211": {
     "title": "Reihen und Spalten",
@@ -661,7 +661,7 @@
   },
   "G3-311": {
     "title": "Mal-Familien",
-    "instruction": "Vervollständige mit dem Punktefeld alle vier Rechenaufgaben."
+    "instruction": "Schau dir das Bilderfeld an. Löse mit ihm alle vier Aufgaben."
   },
   "G3-312": {
     "title": "Der fehlende Faktor",
@@ -818,7 +818,7 @@
   },
   "G3-353": {
     "title": "Sortieren mit zwei Kreisen",
-    "instruction": "Schreibe die Nummer jedes Bildes an seinen Platz: in den linken Kreis, was darüber zu sehen ist, in den rechten Kreis große Bilder, in die Mitte, was in beide passt, und in den Kasten außerhalb der Kreise, was in keinen passt."
+    "instruction": "Schreibe die Nummer jedes Bildes an seinen Platz. Links: Bilder der Art, die über dem Kreis steht. Rechts: große Bilder. Mitte: Bilder, die in beide Kreise passen. Kasten: Bilder, die in keinen Kreis passen."
   },
   "K-201": {
     "title": "Lebendig und nicht lebendig",
@@ -830,7 +830,7 @@
   },
   "K-203": {
     "title": "Gesund essen: jeden Tag oder nur manchmal?",
-    "instruction": "Verbinde jedes Bild mit der Gruppe, zu der es gehört."
+    "instruction": "Essen oder trinken wir das jeden Tag oder nur manchmal? Ziehe eine Linie zum richtigen Kasten."
   },
   "K-204": {
     "title": "Haustiere und Wildtiere",
@@ -1864,7 +1864,7 @@
   },
   "G1-292": {
     "title": "Der, die oder das? Wörter sortieren",
-    "instruction": "Ohne Bilder: Lies jedes Wort genau und schreibe es unter den passenden Artikel."
+    "instruction": "Lies jedes Wort genau und schreibe es unter den passenden Artikel."
   },
   "G1-298": {
     "title": "Verdoppeln bis 20 ohne Bilder",
@@ -2458,7 +2458,7 @@
   },
   "K-360": {
     "title": "Der Körper: Wie viele?",
-    "instruction": "Wie viele davon hast du? Zähle an deinem eigenen Körper und schreibe die Zahl in das Kästchen."
+    "instruction": "Schau dir das Kind auf dem Bild an. Wie viele siehst du? Schreibe die Zahl in das Kästchen."
   },
   "K-361": {
     "title": "Der Körper: nach Legende ausmalen",
@@ -2474,7 +2474,7 @@
   },
   "K-363": {
     "title": "Der Körper: Was gibt es zweimal?",
-    "instruction": "Kreise jeden Körperteil ein, den du zweimal hast."
+    "instruction": "Schau dir das Kind auf dem Bild an. Kreise ein, was es zweimal gibt."
   },
   "G1-357": {
     "title": "Die fünf Sinne: nach Sinn sortieren",
@@ -2510,7 +2510,7 @@
   },
   "G3-385": {
     "title": "Wasserkreislauf beschriften",
-    "instruction": "Lies die vier Wörter im Kasten und schreibe jedes auf die Linie mit derselben Nummer wie in der Abbildung."
+    "instruction": "Lies, was im Kasten steht, und schreibe es auf die Linie mit derselben Nummer wie in der Abbildung."
   },
   "G1-363": {
     "title": "Wettersymbole: Wetterbericht lesen",
@@ -2518,7 +2518,7 @@
   },
   "K-366": {
     "title": "Mülltrennung: Welche Tonne?",
-    "instruction": "Schau dir jedes Ding an und kreise die Tonne ein, in die es gehört, wenn es leer oder aufgebraucht ist."
+    "instruction": "Schau dir jedes Ding an. Kreise die Tonne ein, in die es gehört, wenn man es wegwirft."
   },
   "G1-364": {
     "title": "Mülltrennung: Woraus ist es gemacht?",
@@ -5732,7 +5732,7 @@
   },
   "K-712": {
     "title": "Unsere Regeln",
-    "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch."
+    "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind sich an eine Regel hält. Streiche das andere Bild durch."
   },
   "K-710": {
     "title": "Meine Wohlfühlblase: Erst fragen",

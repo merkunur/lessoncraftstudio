@@ -33,7 +33,7 @@ const arg = (k) => { const a = process.argv.find((x) => x.startsWith(`--${k}=`))
   const srv = http.createServer(handler); await new Promise((r) => srv.listen(0, r));
   const base = `http://localhost:${srv.address().port}`;
   await fetch(`${base}/__dev/access?as=sub`);
-  const browser = await puppeteer.launch();
+  const browser = await puppeteer.launch({ protocolTimeout: 900000 });
   const page = await browser.newPage();
   await page.setViewport({ width: 1366, height: 1000, deviceScaleFactor: 1 });
   const errs = [];

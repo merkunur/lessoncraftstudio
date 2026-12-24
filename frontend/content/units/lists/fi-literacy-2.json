@@ -1,0 +1,1119 @@
+{
+ "$comment": "2. luokka, Äidinkieli ja kirjallisuus: the Finnish year authored 2026-12-24 on the esiopetus programme and OPS 2014. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi2-ai-lukeminen",
+   "slug": "lukemisen-keinot-2-luokka",
+   "title": "Lukemisen keinot",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Luetunymmärtämisen strategiat 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: lue ajatuskokonaisuuksina, ennusta, selvitä vaikea sana, näe kuvia mielessäsi ja kerro tärkein.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "title": "Lukukaaret: lue sanat ryhminä",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "Ennen lukemista: mitä luulen, että tapahtuu?",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Kun sana on vaikea",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Näen kuvia mielessäni",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "title": "Kerro tärkein",
+     "line": "AI.1-2.T5 AI.1-2.T9 AI.1-2.S2"
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "title": "Lukupari: luemme yhdessä",
+     "line": "AI.1-2.T5 AI.1-2.T2 AI.1-2.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-kesto",
+   "slug": "yksi-vai-kaksi-kirjainta-2-luokka",
+   "title": "Yksi vai kaksi kirjainta?",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Kaksoiskonsonantti ja pitkä vokaali 2. lk | Opetusjakso",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: pitkä vokaali ja kaksoiskonsonantti sujuviksi: kuuntele, valitse k vai kk, taivuta kukka ja kukat ja tee sanelu.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:short-or-long-vowel",
+     "types": [
+      "G2-703"
+     ],
+     "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:digraphs",
+     "types": [
+      "G2-372"
+     ],
+     "title": "Pitkät vokaalit lauseissa",
+     "line": "AI.1-2.T11 AI.1-2.S2"
+    },
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-327"
+     ],
+     "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "m-n-r-ja-s-yksi",
+     "types": [
+      "G2-704"
+     ],
+     "title": "M, n, r ja s: yksi vai kaksi?",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "kumpi-on-oikein-lajittele-sanat",
+     "types": [
+      "G2-324",
+      "G2-326"
+     ],
+     "title": "Kumpi on oikein? Lajittele sanat",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:vowel-length-word-pairs",
+     "types": [
+      "G2-706"
+     ],
+     "title": "Kesto muuttaa merkityksen: tili ja tilli",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3 AI.1-2.S4"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "kukka-ja-kukat-kaksoiskonsonantti-lyhenee",
+     "types": [
+      "G2-328",
+      "G2-325"
+     ],
+     "title": "Kukka ja kukat: kaksoiskonsonantti lyhenee",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+    },
+    {
+     "point": "2:dictation-vowel-length",
+     "types": [
+      "G2-709"
+     ],
+     "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-tavutus",
+   "slug": "tavutus-ja-ang-aanne-2-luokka",
+   "title": "Tavutus, äng-äänne ja pitkät sanat",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Tavutus ja äng-äänne 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: tavutuksen säännöt, tavuviiva rivin lopussa, kenkä ja kengät, -ssa vai -ssä sekä pitkien sanojen lukeminen osissa.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:syllable-rules",
+     "needs": "fi-literacy-9",
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "types": [
+      "G3-445"
+     ],
+     "title": "Sana ei mahdu riville: tavuviiva",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "tavupalapeli-kokoa-sanat",
+     "types": [
+      "G1-496"
+     ],
+     "title": "Tavupalapeli: kokoa sanat",
+     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "2:word-monsters",
+     "needs": "fi-literacy-10",
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "line": "AI.1-2.T5 AI.1-2.T12 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:nk-to-ng",
+     "needs": "fi-literacy-11",
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+    },
+    {
+     "point": "2:vowel-harmony",
+     "needs": "fi-literacy-12",
+     "title": "Talossa ja kylässä: -ssa vai -ssä?",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3 AI.1-2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-virke",
+   "slug": "virke-ja-lopetusmerkit-2-luokka",
+   "title": "Virke ja lopetusmerkit",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Virke ja lopetusmerkit 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: iso alkukirjain, piste, kysymysmerkki ja huutomerkki, tutut erisnimet, kysymykset kuvasta ja virkkeen laajentaminen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-307"
+     ],
+     "title": "Iso alkukirjain ja piste",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "line": "AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "2:sentence-boundaries",
+     "id": "mika-merkki-sopii-loppuun",
+     "types": [
+      "G2-281",
+      "G2-311"
+     ],
+     "title": "Mikä merkki sopii loppuun?",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "title": "Tutut erisnimet alkavat isolla",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "title": "Tee kysymyksiä kuvasta",
+     "line": "AI.1-2.T1 AI.1-2.T7 AI.1-2.S1 AI.1-2.S2"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "onko-tama-virke-yhdista-puolikkaat",
+     "types": [
+      "G1-501",
+      "G1-502"
+     ],
+     "title": "Onko tämä virke? Yhdistä puolikkaat",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "title": "Ja, mutta, koska: yhdistä virkkeet",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "title": "Laajenna virkettä: missä, milloin, miten?",
+     "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-puhe",
+   "slug": "keskustelu-ja-kuuntelu-2-luokka",
+   "title": "Keskustelen, kuuntelen ja kerron",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Keskustelutaidot 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: jatka toisen ajatusta, kerro tapahtumasta, ohjaa sanoin, pyydä ystävällisesti ja huomaa, mitä sanat tekevät.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Ryhmäkeskustelu: jatka ja kysy lisää",
+     "line": "AI.1-2.T1 AI.1-2.T2 AI.1-2.S1"
+    },
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-657"
+     ],
+     "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja ajan vahti",
+     "line": "AI.1-2.T2 AI.1-2.T1 AI.1-2.S1"
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "title": "Kerron, mitä tapahtui",
+     "line": "AI.1-2.T9 AI.1-2.T1 AI.1-2.S1 AI.1-2.S3"
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "title": "Kuuntelutehtävä: kuuntele tarkasti",
+     "line": "AI.1-2.T1 AI.1-2.T5 AI.1-2.S1"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Piirrä, mitä sanon",
+     "line": "AI.1-2.T1 AI.1-2.S1"
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "title": "Kuuntele ja anna palaute",
+     "line": "AI.1-2.T1 AI.1-2.T4 AI.1-2.S1"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Miten pyydän? Ystävällisesti ja selvästi",
+     "line": "AI.1-2.T12 AI.1-2.T4 AI.1-2.S4"
+    },
+    {
+     "point": "2:words-do-something",
+     "types": [
+      "G2-181"
+     ],
+     "title": "Sama asia, eri sanat: mitä sanat tekevät?",
+     "line": "AI.1-2.T12 AI.1-2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-kirjat",
+   "slug": "luetun-ymmartaminen-2-luokka-tarinat",
+   "title": "Luen tarinoita ja valitsen kirjoja",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Luetun ymmärtäminen 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: tarinoita ja kysymyksiä, aukkotarina, sama satu kahdella tavalla, kirjastokäynti ja lukupäiväkirja.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-254",
+      "G2-269"
+     ],
+     "title": "Lue ja vastaa: Ensilumi",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "lue-ja-vastaa-kirjastoauto-ja-uimahallissa",
+     "types": [
+      "G2-270",
+      "G2-271"
+     ],
+     "title": "Lue ja vastaa: Kirjastoauto ja Uimahallissa",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "lue-ja-vastaa-maatilan-retki-ja",
+     "types": [
+      "G2-272",
+      "G2-273"
+     ],
+     "title": "Lue ja vastaa: Maatilan retki ja Yö mökillä",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:cloze-context",
+     "types": [
+      "G2-350"
+     ],
+     "title": "Täydennä tarina",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "title": "Sama satu kahdella tavalla",
+     "line": "AI.1-2.T6 AI.1-2.T8 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "title": "Käymme kirjastossa",
+     "line": "AI.1-2.T13 AI.1-2.T7 AI.1-2.S4"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "title": "Lukupäiväkirjani",
+     "line": "AI.1-2.T13 AI.1-2.T8 AI.1-2.S4"
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "title": "Kirjailija ja kuvittaja: kuka teki kirjan?",
+     "line": "AI.1-2.T13 AI.1-2.T8 AI.1-2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-sadut-runot",
+   "slug": "satuja-ja-runoja-2-luokka",
+   "title": "Satuja, runoja ja kiusankappaleita",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Satu ja runo 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: sadun tuntomerkit, oma satu, runon säkeet ja riimit, runo ulkoa sekä kiusankappaleita ja alkusointuja.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "title": "Olipa kerran: mistä tunnistan sadun?",
+     "line": "AI.1-2.T6 AI.1-2.T8 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "title": "Näyttele hahmoa: ääni ja liike",
+     "line": "AI.1-2.T3 AI.1-2.S1"
+    },
+    {
+     "point": "2:write-short-fairy-tale",
+     "needs": "fi-literacy-13",
+     "title": "Kirjoitan oman sadun",
+     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3 AI.1-2.S4"
+    },
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "title": "Runo, säe, säkeistö ja riimi",
+     "line": "AI.1-2.T6 AI.1-2.T14 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "Runo soi: riimi, rytmi ja toisto",
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4"
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "lausun-runon",
+     "types": [
+      "G2-675"
+     ],
+     "title": "Lausun runon",
+     "line": "AI.1-2.T3 AI.1-2.T14 AI.1-2.S1 AI.1-2.S4"
+    },
+    {
+     "point": "2:tongue-twisters",
+     "needs": "fi-literacy-14",
+     "title": "Vesihiisi sihisi hississä: kiusankappaleet",
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-tarina",
+   "slug": "tarinan-kirjoittaminen-2-luokka",
+   "title": "Kirjoitan tarinan",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Tarinan kirjoittaminen 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: kuvasta virkkeiksi, kuvasarjasta tarinaksi, alku, tapahtuma ja loppu, henkilön kuvaus, tarinakartta ja palaute.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-299",
+      "G2-300"
+     ],
+     "title": "Kirjoita kuvasta",
+     "line": "AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "title": "Kirjoita kuvasarjasta tarina",
+     "line": "AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "1:story-writing",
+     "id": "noppatarina-noppa-keksii-aiheen",
+     "types": [
+      "G1-508"
+     ],
+     "title": "Noppatarina: noppa keksii aiheen",
+     "line": "AI.1-2.T9 AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "title": "Tarinan alku, tapahtuma ja loppu",
+     "line": "AI.1-2.T6 AI.1-2.T10 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "title": "Kuvaile henkilö",
+     "line": "AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "title": "Suunnittele tarina tarinakartalla",
+     "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "title": "Kirjoita tarina kolmessa osassa",
+     "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "title": "Lue ystävälle ja paranna tekstiä",
+     "line": "AI.1-2.T11 AI.1-2.T2 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-yhdyssanat",
+   "slug": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
+   "title": "Yhdyssanat ja aakkosjärjestys",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Yhdyssanat ja aakkosjärjestys 2. lk | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: yhdistä ja jaa yhdyssanoja, päätä, yhteen vai erikseen, ja laita sanat aakkosjärjestykseen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-331",
+      "G2-330"
+     ],
+     "title": "Kaksi sanaa, yksi yhdyssana",
+     "line": "AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "yhdyssanaetsiva",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "title": "Yhdyssanaetsivä",
+     "line": "AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "viimeinen-osa-kertoo-mika-se-on",
+     "types": [
+      "G3-449"
+     ],
+     "title": "Viimeinen osa kertoo, mikä se on",
+     "line": "AI.1-2.T12 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "title": "Yhteen vai erikseen?",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "title": "Aakkosjärjestykseen",
+     "line": "AI.1-2.T7 AI.1-2.T11 AI.1-2.S2"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "id": "etsi-jarjesta-ja-kirjoita-aakkoset",
+     "types": [
+      "G1-245",
+      "G1-263"
+     ],
+     "title": "Etsi, järjestä ja kirjoita: aakkoset",
+     "line": "AI.1-2.T7 AI.1-2.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-sanat",
+   "slug": "sanojen-merkityksia-2-luokka",
+   "title": "Sanojen merkityksiä",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Synonyymit ja sanavarasto 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: synonyymejä, sanoja sanoi-sanan tilalle, yksi sana ja kaksi merkitystä, kantasana, monikko ja tarkka kuvailu.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "title": "Synonyymit: sama merkitys, eri sana",
+     "line": "AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "title": "Mitä voi sanoa sanan sanoi tilalla?",
+     "line": "AI.1-2.T6 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "title": "Yksi sana, kaksi merkitystä",
+     "line": "AI.1-2.T6 AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-359",
+      "G2-375"
+     ],
+     "title": "Etsi kantasana",
+     "line": "AI.1-2.T6 AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320"
+     ],
+     "title": "Reilu ja epäreilu",
+     "line": "AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Yksi ja monta: täydennä monikko",
+     "line": "AI.1-2.T12 AI.1-2.S4"
+    },
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "title": "Millainen se on? Kuvaile tarkasti",
+     "line": "AI.1-2.T6 AI.1-2.T10 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "sanaristikko",
+     "types": [
+      "G1-535",
+      "G1-537"
+     ],
+     "title": "Sanaristikko",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-tieto",
+   "slug": "tietotekstit-2-luokka",
+   "title": "Luen ja kirjoitan tietotekstejä",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Tietoteksti 2. luokka: eläimet | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: eläinarvoitus, eläinkortti, tiedonhaku kirjasta ja verkkosivulta sekä oma tietoteksti, jossa on väliotsikot.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "title": "Kuka minä olen? Arvaa eläin",
+     "line": "AI.1-2.T6 AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "title": "Eläinkortti: etsi tiedot",
+     "line": "AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:animal-fact-file",
+     "id": "elainkortista-omiksi-virkkeiksi",
+     "types": [
+      "G2-341",
+      "G2-318"
+     ],
+     "title": "Eläinkortista omiksi virkkeiksi",
+     "line": "AI.1-2.T7 AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "title": "Kaksi eläintä: samaa ja erilaista",
+     "line": "AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "types": [
+      "G2-925"
+     ],
+     "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste",
+     "line": "AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "title": "Etsi tietoa tietokirjasta",
+     "line": "AI.1-2.T7 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "1:parts-of-digital-texts",
+     "types": [
+      "G1-890"
+     ],
+     "title": "Luen verkkosivua: linkki, kuva ja video",
+     "line": "AI.1-2.T6 AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "title": "Kirjoitan tietotekstin väliotsikoilla",
+     "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-ohje-kirje",
+   "slug": "ohje-kirje-ja-kutsu-2-luokka",
+   "title": "Ohje, kirje, kutsu ja viesti",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Kirje, kutsu ja ohje 2. luokka: kirjoita | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: lue ohje ja tee, kirjoita oma ohje, kutsu, kirje ja viesti sekä tee juliste, jossa kuva ja teksti toimivat yhdessä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "title": "Lue ohje ja tee",
+     "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "title": "Kirjoitan ohjeen: tee näin",
+     "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "title": "Kirjoitan kutsun",
+     "line": "AI.1-2.T10 AI.1-2.T14 AI.1-2.S3"
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "title": "Kirjoitan kirjeen",
+     "line": "AI.1-2.T9 AI.1-2.T10 AI.1-2.S3"
+    },
+    {
+     "point": "2:short-message",
+     "needs": "fi-literacy-15",
+     "title": "Viesti: kuka, missä ja milloin?",
+     "line": "AI.1-2.T10 AI.1-2.T1 AI.1-2.S3"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "Teen julisteen: kuva ja teksti",
+     "line": "AI.1-2.T10 AI.1-2.T6 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-kasiala",
+   "slug": "kasiala-ja-nappaintaidot-2-luokka",
+   "title": "Käsiala, näppäintaidot ja virkesanelu",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Käsiala ja näppäintaidot 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: selkeä käsiala, virheetön jäljentäminen, puhtaaksikirjoitus, harjoitussanat, virkesanelu ja kymmensormijärjestelmä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:writing-tools-and-legible-script",
+     "types": [
+      "G2-929"
+     ],
+     "title": "Kokeile kyniä ja tarkista käsialasi",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "title": "Harjoitussanat ja parisanelu",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:typing-fluency",
+     "needs": "fi-literacy-16",
+     "title": "Kymmenen sormea: isot kirjaimet ja merkit",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti",
+     "line": "AI.1-2.T11 AI.1-2.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-kieli",
+   "slug": "puhuttu-kieli-ja-murteet-2-luokka",
+   "title": "Puhuttua, kirjoitettua ja monia kieliä",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Puhekieli ja murteet 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: näin puhutaan, näin kirjoitetaan, minä, mä ja mie, kieliä lähiympäristössä, ilmeet ja eleet sekä äänen sävy.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "title": "Näin puhumme, näin kirjoitamme",
+     "line": "AI.1-2.T12 AI.1-2.S3 AI.1-2.S4"
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "title": "Minä, mä, mie ja mää: Suomen murteita",
+     "line": "AI.1-2.T12 AI.1-2.T4 AI.1-2.S4"
+    },
+    {
+     "point": "2:languages-around-us",
+     "needs": "fi-literacy-17",
+     "title": "Kieliä ympärilläni",
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4"
+    },
+    {
+     "point": "2:body-language-and-views",
+     "types": [
+      "G2-979"
+     ],
+     "title": "Ilmeet ja eleet kertovat",
+     "line": "AI.1-2.T4 AI.1-2.S1"
+    },
+    {
+     "point": "2:voice-and-effect",
+     "types": [
+      "G2-658"
+     ],
+     "title": "Miltä ääneni kuulostaa?",
+     "line": "AI.1-2.T4 AI.1-2.T12 AI.1-2.S1"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-media",
+   "slug": "sarjakuva-elokuva-ja-peli-2-luokka",
+   "title": "Sarjakuva, elokuva, peli ja esitys",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sarjakuva ja elokuva 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: oma sarjakuva, digitarina, elokuvasta puhuminen, pelin säännöt, ensimmäinen esitelmä ja tekstien julkaiseminen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:story-writing",
+     "id": "teen-sarjakuvan",
+     "types": [
+      "G1-507"
+     ],
+     "title": "Teen sarjakuvan",
+     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3"
+    },
+    {
+     "point": "2:digital-story",
+     "needs": "fi-literacy-18",
+     "title": "Digitarina: kuva, ääni ja teksti",
+     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3"
+    },
+    {
+     "point": "2:talk-about-a-film",
+     "needs": "fi-literacy-19",
+     "title": "Katsomme elokuvan: ennen ja jälkeen",
+     "line": "AI.1-2.T8 AI.1-2.T6 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "2:game-rules",
+     "needs": "fi-literacy-20",
+     "title": "Pelin säännöt: lue ja selitä",
+     "line": "AI.1-2.T1 AI.1-2.T6 AI.1-2.S1 AI.1-2.S2"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "title": "Ensimmäinen esitelmäni: lempieläin",
+     "line": "AI.1-2.T1 AI.1-2.T3 AI.1-2.S1"
+    },
+    {
+     "point": "2:publish-and-share",
+     "types": [
+      "G2-879"
+     ],
+     "title": "Julkaisemme tekstimme",
+     "line": "AI.1-2.T14 AI.1-2.T10 AI.1-2.S3 AI.1-2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-oppiminen",
+   "slug": "sujuva-lukeminen-2-luokka",
+   "title": "Luen jo sujuvasti",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Sujuva lukeminen 2. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: lue eläytyen merkkien avulla, lue kolme kertaa, vertaa ennen ja jälkeen, vastaa kysymyksiin ja aseta oma tavoite.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "title": "Lue ääneen: tauot, painot ja sävy",
+     "line": "AI.1-2.T5 AI.1-2.T3 AI.1-2.S2"
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "title": "Lue kolme kertaa ja huomaa ero",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:what-i-knew-what-i-learned",
+     "types": [
+      "G2-924"
+     ],
+     "title": "Mitä tiesin, mitä opin?",
+     "line": "AI.1-2.T5 AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "lue-ja-vastaa-oikein-vai-vaarin",
+     "types": [
+      "G1-504",
+      "G1-505"
+     ],
+     "title": "Lue ja vastaa: oikein vai väärin?",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:before-during-after-reading",
+     "types": [
+      "G2-874"
+     ],
+     "title": "Ennen, aikana ja jälkeen: kaikki keinot yhdessä",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "2:my-practice-plan",
+     "types": [
+      "G2-917"
+     ],
+     "title": "Oma tavoitteeni lukijana ja kirjoittajana",
+     "line": "AI.1-2.T5 AI.1-2.T13 AI.1-2.S4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "fi2-ai-lukeminen",
+   "fi2-ai-kesto",
+   "fi2-ai-tavutus",
+   "fi2-ai-virke",
+   "fi2-ai-puhe",
+   "fi2-ai-kirjat",
+   "fi2-ai-sadut-runot",
+   "fi2-ai-tarina",
+   "fi2-ai-yhdyssanat",
+   "fi2-ai-sanat",
+   "fi2-ai-tieto",
+   "fi2-ai-ohje-kirje",
+   "fi2-ai-kasiala",
+   "fi2-ai-kieli",
+   "fi2-ai-media",
+   "fi2-ai-oppiminen"
+  ]
+ }
+}

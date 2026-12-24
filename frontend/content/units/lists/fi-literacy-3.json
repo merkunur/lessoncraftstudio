@@ -1,0 +1,1195 @@
+{
+ "$comment": "3. luokka, Äidinkieli ja kirjallisuus: the Finnish year authored 2026-12-24 on the esiopetus programme and OPS 2014. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi3-ai-kirjat",
+   "slug": "kirjan-lukeminen-3-luokka",
+   "title": "Luen kokonaisen kirjan",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Luetun ymmärtäminen 3. luokka: kirja | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: valitse kirja, löydä se hyllystä, lue eläytyen, etsi vastaus rivien välistä ja pidä lukupäiväkirjaa.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "title": "Valitse sinulle sopiva kirja",
+     "line": "AI.3-6.T14 AI.3-6.T8 AI.3-6.S4"
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "title": "Löydä kirja kirjaston hyllystä",
+     "line": "AI.3-6.T14 AI.3-6.T7 AI.3-6.S4"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "title": "Lue sujuvasti ja eläytyen",
+     "line": "AI.3-6.T5 AI.3-6.T3 AI.3-6.S2 AI.3-6.S1"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "title": "Vastaus tekstistä tai rivien välistä",
+     "line": "AI.3-6.T5 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "title": "Miltä päähenkilöstä tuntuu?",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "title": "Aihe ja teema: mitä tarina haluaa sanoa?",
+     "line": "AI.3-6.T6 AI.3-6.T8 AI.3-6.S2"
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "title": "Kirjakeskustelu: mistä pidin, mitä jäin miettimään",
+     "line": "AI.3-6.T8 AI.3-6.T1 AI.3-6.S4 AI.3-6.S1"
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "title": "Luen kokonaisen kirjan: lukupäiväkirja",
+     "line": "AI.3-6.T14 AI.3-6.T5 AI.3-6.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-strategiat",
+   "slug": "lukustrategiat-3-luokka",
+   "title": "Luen oppiakseni",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lukustrategiat 3. luokka: lue ja opi | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: mitä jo tiedän, avainsanat, ydinasia, miellekartta, vieras sana, syy ja seuraus, fakta vai mielipide.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "title": "Ennen lukemista: mitä jo tiedän?",
+     "line": "AI.3-6.T5 AI.3-6.S2"
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "title": "Lukiessa: alleviivaa avainsanat",
+     "line": "AI.3-6.T5 AI.3-6.S2"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "Lukemisen jälkeen: mikä on kappaleen ydinasia?",
+     "line": "AI.3-6.T5 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "title": "Miellekartta: kokoa, ryhmittele ja muista",
+     "line": "AI.3-6.T5 AI.3-6.T11 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Vieras sana: päättele merkitys tekstistä",
+     "line": "AI.3-6.T5 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "title": "Syy ja seuraus tietotekstissä",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "title": "Yläkäsite ja alakäsitteet",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-548"
+     ],
+     "title": "Fakta vai mielipide?",
+     "line": "AI.3-6.T6 AI.3-6.T7 AI.3-6.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-substantiivi",
+   "slug": "substantiivi-ja-adjektiivi-3-luokka",
+   "title": "Substantiivit ja adjektiivit",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Substantiivi ja adjektiivi 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: tunnista substantiivi ja adjektiivi, yleisnimi vai erisnimi, yksikkö ja monikko, taivutus ja vertailumuodot.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "title": "Substantiivi: ihmisten, eläinten ja asioiden nimiä",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:common-and-proper-nouns",
+     "needs": "fi-literacy-21",
+     "title": "Yleisnimi vai erisnimi?",
+     "line": "AI.3-6.T13 AI.3-6.T11 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "3:noun-four-forms",
+     "types": [
+      "G3-151"
+     ],
+     "title": "Yksikkö ja monikko: kissa, kissat, kissan, kissojen",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:what-the-ending-tells",
+     "needs": "fi-literacy-22",
+     "title": "Talossa, talosta, taloon: mitä pääte kertoo?",
+     "line": "AI.3-6.T13 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "title": "Pilvinen ja pilvetön: adjektiiveja johtimilla",
+     "line": "AI.3-6.T13 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-486"
+     ],
+     "title": "Punainen pallo, punaisen pallon: adjektiivi taipuu mukana",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "title": "Iso, isompi, isoin: vertailumuodot",
+     "line": "AI.3-6.T13 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "2:word-classes",
+     "id": "substantiivi-verbi-vai-adjektiivi",
+     "types": [
+      "G2-275",
+      "G2-286"
+     ],
+     "title": "Substantiivi, verbi vai adjektiivi?",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-verbi",
+   "slug": "verbit-3-luokka-persoonamuodot-ja-aikamuodot",
+   "title": "Verbit: persoonat ja aikamuodot",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Verbit 3. luokka: persoona- ja aikamuodot | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: verbin perusmuoto, minä, sinä ja hän, me, te ja he, nyt ja eilen, kielteinen lause ja teksti toiseen aikamuotoon.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "title": "Mitä tehdään? Verbi ja sen perusmuoto",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "persoonamuodot-mina-luen-sina-luet-han",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "title": "Persoonamuodot: minä luen, sinä luet, hän lukee",
+     "line": "AI.3-6.T13 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "verbit-lauseissa-olla-tulla-menna-ja",
+     "types": [
+      "G2-335",
+      "G2-336"
+     ],
+     "title": "Verbit lauseissa: olla, tulla, mennä ja tehdä",
+     "line": "AI.3-6.T13 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "taivuta-verbi-me-te-ja-he",
+     "types": [
+      "G2-485"
+     ],
+     "title": "Taivuta verbi: me, te ja he",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "1:negative-sentences",
+     "types": [
+      "G1-063"
+     ],
+     "title": "En, et, ei: kielteinen lause",
+     "line": "AI.3-6.T13 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-654"
+     ],
+     "title": "Nyt ja eilen: preesens ja imperfekti",
+     "line": "AI.3-6.T13 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "title": "Siirrä tarina eiliseen",
+     "line": "AI.3-6.T13 AI.3-6.T11 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-sanaluokat",
+   "slug": "sanaluokat-3-luokka-numeraalit-ja-pronominit",
+   "title": "Numeraalit, pronominit ja kaikki sanaluokat",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Sanaluokat 3. luokka: harjoituksia | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: numeraalit, persoonapronominit, hän ja he lauseessa, sanojen lajittelu, sanaluokat tekstissä ja hassut sanat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:numerals",
+     "needs": "fi-literacy-23",
+     "title": "Numeraali: kolme, kolmas ja kolme kissaa",
+     "line": "AI.3-6.T13 AI.3-6.T11 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352",
+      "G1-371"
+     ],
+     "title": "Pronomini nimen paikalla",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "title": "Kuka on hän? Pronominit tekstissä",
+     "line": "AI.3-6.T13 AI.3-6.T11 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "2:word-classes",
+     "id": "lajittele-sanat-sanaluokkiin",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ],
+     "title": "Lajittele sanat sanaluokkiin",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "title": "Sanaluokat tekstissä: viisi väriä",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:parts-of-speech",
+     "id": "hassut-sanat-mihin-sanaluokkaan-ne-kuuluvat",
+     "types": [
+      "G3-454"
+     ],
+     "title": "Hassut sanat: mihin sanaluokkaan ne kuuluvat?",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-tarina",
+   "slug": "tarinan-kirjoittaminen-3-luokka",
+   "title": "Kirjoitan jännittävän tarinan",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Tarinan kirjoittaminen 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kiinnostava aloitus, tapahtumapaikan kuvaus, suunnitelma, kappaleet, lopetus, muokkaaminen ja rakentava palaute.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "title": "Aloitus, joka saa jatkamaan lukemista",
+     "line": "AI.3-6.T10 AI.3-6.T12 AI.3-6.S3"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "title": "Missä olemme? Kuvaa kaikilla aisteilla",
+     "line": "AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "title": "Suunnitelmasta tarinaksi",
+     "line": "AI.3-6.T10 AI.3-6.T12 AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "title": "Äkkiä, samaan aikaan, lopulta: sanat vievät tarinaa",
+     "line": "AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "title": "Jaa teksti kappaleisiin",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "title": "Lopetus, joka sitoo langat yhteen",
+     "line": "AI.3-6.T10 AI.3-6.T12 AI.3-6.S3"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "title": "Muokkaa tekstiä: lisää, poista ja vaihda",
+     "line": "AI.3-6.T12 AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "kaksi-tahtea-ja-toive-rakentava-palaute",
+     "types": [
+      "G3-750"
+     ],
+     "title": "Kaksi tähteä ja toive: rakentava palaute",
+     "line": "AI.3-6.T12 AI.3-6.T9 AI.3-6.S3 AI.3-6.S1"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-sadut",
+   "slug": "sadut-ja-tarinat-maailmalta-3-luokka",
+   "title": "Satuja ja tarinoita maailmalta",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Sadut 3. luokka: lue ja kirjoita | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kansansadun piirteet, satu, eläinsatu vai tarina, satuja eri maista, oma satu ja kirjailijoita lapsille.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "title": "Mistä tunnistan kansansadun?",
+     "line": "AI.3-6.T6 AI.3-6.T15 AI.3-6.S2 AI.3-6.S4"
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Satu, eläinsatu vai paikallistarina?",
+     "line": "AI.3-6.T6 AI.3-6.S2 AI.3-6.S4"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "title": "Satuja eri maista",
+     "line": "AI.3-6.T8 AI.3-6.T15 AI.3-6.S4"
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "title": "Kirjoitan sadun, jossa kaikki on toisin",
+     "line": "AI.3-6.T10 AI.3-6.T9 AI.3-6.S3 AI.3-6.S4"
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "title": "Kertomus, runo vai näytelmä?",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "title": "Kirjailijoita, jotka kirjoittivat lapsille",
+     "line": "AI.3-6.T14 AI.3-6.T8 AI.3-6.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-oikeinkirjoitus",
+   "slug": "oikeinkirjoitus-3-luokka",
+   "title": "Oikeinkirjoitus: sanoja, joissa pitää miettiä",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Oikeinkirjoitus 3. luokka: harjoituksia | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: vaikeat tutut sanat, lukija ja lattia, astevaihtelu, yhdyssanat, yhdysmerkki, iso alkukirjain ja virkesanelu.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "title": "Tutut sanat oikein: enää, tervetuloa, sitä paitsi",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:ia-or-ija",
+     "needs": "fi-literacy-24",
+     "title": "Lukija vai lattia: -ija vai -ia?",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:double-consonant-before-ending",
+     "types": [
+      "G3-154"
+     ],
+     "title": "Kukka ja kukan, pöytä ja pöydän: astevaihtelu",
+     "line": "AI.3-6.T11 AI.3-6.T13 AI.3-6.S3"
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "types": [
+      "G3-441"
+     ],
+     "title": "Kirjahylly ja koulunpiha: yhdyssanan ensimmäinen osa",
+     "line": "AI.3-6.T11 AI.3-6.T13 AI.3-6.S3"
+    },
+    {
+     "point": "3:hyphen-in-compounds",
+     "needs": "fi-literacy-25",
+     "title": "Linja-auto ja ilta-aurinko: yhdysmerkki",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "title": "Iso vai pieni alkukirjain?",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:sentence-dictation",
+     "types": [
+      "G3-103"
+     ],
+     "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "title": "Virhe-etsivä: tarkistan oman tekstini",
+     "line": "AI.3-6.T11 AI.3-6.T12 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-valimerkit",
+   "slug": "valimerkit-ja-vuorosanat-3-luokka",
+   "title": "Välimerkit ja vuorosanat",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Vuorosanat ja välimerkit 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: lopetusmerkit omassa tekstissä, pilkku luettelossa ja ennen että-sanaa, vuorosanat lainausmerkein ja sidesanat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "title": "Lopetusmerkit omassa tekstissä",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "title": "Pilkku luettelossa",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:comma-before-men",
+     "types": [
+      "G3-156"
+     ],
+     "title": "Pilkku ennen sanoja että, koska, jos ja kun",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "title": "Vuorosanat: kun henkilöt puhuvat",
+     "line": "AI.3-6.T11 AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "johtolause-alussa-tai-lopussa",
+     "types": [
+      "G3-664"
+     ],
+     "title": "Johtolause alussa tai lopussa",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Koska, mutta, joten ja vaikka: yhdistä virkkeet",
+     "line": "AI.3-6.T10 AI.3-6.T11 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-kalevala",
+   "slug": "kalevala-loitsut-ja-sananlaskut-3-luokka",
+   "title": "Kalevala, loitsut ja sananlaskut",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Kalevala alakoulu: 3. luokka, loitsut | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa Kalevalan päivän aikaan: Kalevalan tarinoita, oma loitsu, sananlaskuja, arvoituksia, sanaleikkejä ja kansanlaulu.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:kalevala-tales",
+     "needs": "fi-literacy-26",
+     "title": "Kalevalan tarinoita: Sampo ja kantele",
+     "line": "AI.3-6.T15 AI.3-6.T8 AI.3-6.S4"
+    },
+    {
+     "point": "3:write-a-spell",
+     "needs": "fi-literacy-27",
+     "title": "Loitsu: alkusointu, toisto ja poljento",
+     "line": "AI.3-6.T10 AI.3-6.T15 AI.3-6.S3 AI.3-6.S4"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Sananlaskut ja sanonnat: mitä ne oikeasti tarkoittavat?",
+     "line": "AI.3-6.T6 AI.3-6.T15 AI.3-6.S2 AI.3-6.S4"
+    },
+    {
+     "point": "3:wordplay",
+     "types": [
+      "G3-157"
+     ],
+     "title": "Arvoituksia ja sanaleikkejä",
+     "line": "AI.3-6.T13 AI.3-6.T15 AI.3-6.S4"
+    },
+    {
+     "point": "3:song-lyrics",
+     "types": [
+      "G3-158"
+     ],
+     "title": "Kansanlaulu on myös runo",
+     "line": "AI.3-6.T15 AI.3-6.T6 AI.3-6.S4 AI.3-6.S2"
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "title": "Runon kieli: riimi, toisto ja vertaus",
+     "line": "AI.3-6.T6 AI.3-6.T8 AI.3-6.S2 AI.3-6.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-runo-naytelma",
+   "slug": "runo-naytelma-ja-sarjakuva-3-luokka",
+   "title": "Runo, näytelmä ja sarjakuva",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Näytelmä ja sarjakuva 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: oma runo, sarjakuvan keinot, eläinsatu sarjakuvana, pysäytyskuvat, pieni näytelmä, juliste ja esitys yleisölle.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "title": "Kirjoitan runon",
+     "line": "AI.3-6.T9 AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "title": "Sarjakuvan keinot: ruutu, puhekupla ja äänitehoste",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "elainsadusta-sarjakuvaksi",
+     "types": [
+      "G3-266"
+     ],
+     "title": "Eläinsadusta sarjakuvaksi",
+     "line": "AI.3-6.T10 AI.3-6.T6 AI.3-6.S3"
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "title": "Pysäytyskuvat: näytä kohtaus keholla",
+     "line": "AI.3-6.T3 AI.3-6.S1"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Luemme ja esitämme pienen näytelmän",
+     "line": "AI.3-6.T3 AI.3-6.T15 AI.3-6.S1 AI.3-6.S4"
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "title": "Teen julisteen esityksestä",
+     "line": "AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "title": "Luen lempitekstini yleisölle",
+     "line": "AI.3-6.T3 AI.3-6.T8 AI.3-6.S1 AI.3-6.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-tieto",
+   "slug": "tiedonhaku-ja-tietoteksti-3-luokka",
+   "title": "Etsin tietoa ja kirjoitan tietotekstin",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Tiedonhaku ja tietoteksti 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: lue tietoteksti, käytä hakemistoa, hae verkosta, arvioi lähdettä, tee muistiinpanoja ja kirjoita omin sanoin.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "title": "Lue ja ymmärrä tietoteksti",
+     "line": "AI.3-6.T5 AI.3-6.T7 AI.3-6.S2"
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "title": "Sisällysluettelo ja hakemisto",
+     "line": "AI.3-6.T7 AI.3-6.S2"
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "title": "Haen verkosta hyvillä hakusanoilla",
+     "line": "AI.3-6.T7 AI.3-6.S2"
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "title": "Kuka tekstin on tehnyt, ja miksi?",
+     "line": "AI.3-6.T7 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "title": "Muistiinpanot: kirjoita vain tärkein",
+     "line": "AI.3-6.T7 AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "title": "Taulukot ja kaaviot tietotekstissä",
+     "line": "AI.3-6.T6 AI.3-6.T7 AI.3-6.S2"
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "title": "Haastattelu: hyviä kysymyksiä",
+     "line": "AI.3-6.T7 AI.3-6.T1 AI.3-6.S1"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "title": "Kirjoitan tietotekstin omin sanoin",
+     "line": "AI.3-6.T10 AI.3-6.T11 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-puhe",
+   "slug": "suullinen-esitys-ja-keskustelu-3-luokka",
+   "title": "Keskustelen, perustelen ja esitän",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Esitelmä ja keskustelu 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: perustele mielipide, vie keskustelua eteenpäin, kuuntele ydinasia, neuvo tie ja pidä esitelmä avainsanojen avulla.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "title": "Mielipide ja perustelu",
+     "line": "AI.3-6.T1 AI.3-6.S1"
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "title": "Ryhmäkeskustelu: kysy, kommentoi ja jatka",
+     "line": "AI.3-6.T1 AI.3-6.T2 AI.3-6.S1"
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "title": "Aktiivinen kuuntelu: toista omin sanoin",
+     "line": "AI.3-6.T2 AI.3-6.T1 AI.3-6.S1"
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "title": "Kuuntele ja poimi ydinasia",
+     "line": "AI.3-6.T5 AI.3-6.T2 AI.3-6.S1 AI.3-6.S2"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "title": "Neuvo tie ja seuraa ohjetta",
+     "line": "AI.3-6.T1 AI.3-6.S1"
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "title": "Valmistelen esitelmän: avainsanat ja kuva",
+     "line": "AI.3-6.T3 AI.3-6.T4 AI.3-6.S1"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "title": "Pidän esitelmän: ääni, katse ja asento",
+     "line": "AI.3-6.T3 AI.3-6.T4 AI.3-6.T2 AI.3-6.S1"
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "title": "Sama lause eri tavoin",
+     "line": "AI.3-6.T2 AI.3-6.T13 AI.3-6.S1"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-sanat",
+   "slug": "sanavarasto-ja-johdokset-3-luokka",
+   "title": "Sanojen rakenne ja sanakirja",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Johdokset ja sanakirja 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: mennä ja katsoa eri sanoin, tekijän nimet, johdokset, sanan osat, sanakirjan käyttö ja vanhat ja uudet sanat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "title": "Mennä ja katsoa: löydä tarkempi sana",
+     "line": "AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "title": "Kuka tekee? Leipuri, lukija ja soittaja",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "title": "Kirja, kirjasto, kirjailija: johdokset lauseissa",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "title": "Sanan osat: vartalo, johdin ja pääte",
+     "line": "AI.3-6.T13 AI.3-6.S2"
+    },
+    {
+     "point": "3:abc-order-third-letter",
+     "types": [
+      "G3-972"
+     ],
+     "title": "Aakkosjärjestys kolmannen kirjaimen mukaan",
+     "line": "AI.3-6.T7 AI.3-6.S2"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "title": "Etsi sana sanakirjasta",
+     "line": "AI.3-6.T7 AI.3-6.T11 AI.3-6.S2 AI.3-6.S3"
+    },
+    {
+     "point": "3:old-and-new-words",
+     "types": [
+      "G3-113"
+     ],
+     "title": "Vanhoja ja uusia sanoja",
+     "line": "AI.3-6.T13 AI.3-6.T15 AI.3-6.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-teksteja",
+   "slug": "kirje-arvostelu-ja-mielipide-3-luokka",
+   "title": "Kirjoitan jollekulle: kirje, arvostelu ja mielipide",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Mielipide ja kirja-arvostelu 3. lk | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kirje ja kutsu, kenelle kirjoitan, kirja-arvostelu, mielipide perusteluineen, tarkka kuvaus, ohje ja uutinen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "title": "Kirjoitan kirjeen aikuiselle, jota en tunne",
+     "line": "AI.3-6.T10 AI.3-6.T12 AI.3-6.S3"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "title": "Rehtorille vai ystävälle? Sama asia, eri lukija",
+     "line": "AI.3-6.T12 AI.3-6.T13 AI.3-6.S3"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "title": "Kirja-arvostelu: suosittele kirjaa",
+     "line": "AI.3-6.T9 AI.3-6.T8 AI.3-6.S3 AI.3-6.S4"
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "mielipidekirjoitus-minun-mielestani",
+     "types": [
+      "G3-694"
+     ],
+     "title": "Mielipidekirjoitus: minun mielestäni…",
+     "line": "AI.3-6.T10 AI.3-6.T9 AI.3-6.S3"
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "title": "Löytötavarat: kuvaile esine tarkasti",
+     "line": "AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "title": "Kirjoitan ohjeen, jota voi noudattaa",
+     "line": "AI.3-6.T10 AI.3-6.S3"
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "title": "Uutinen koulusta: mitä, missä, milloin?",
+     "line": "AI.3-6.T10 AI.3-6.T7 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-verkko",
+   "slug": "nappaintaidot-ja-viestit-3-luokka",
+   "title": "Näppäimistöllä ja verkossa",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Näppäintaidot ja viestit 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kirjoita ja muokkaa koneella, ajattele lukijaa verkossa, ymmärrä viesti oikein ja kysy lupa kuvaan.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "title": "Kirjoitan ja muokkaan tekstiä koneella",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "kuka-viestini-lukee-kirjoitan-verkkoon",
+     "types": [
+      "G3-784"
+     ],
+     "title": "Kuka viestini lukee? Kirjoitan verkkoon",
+     "line": "AI.3-6.T12 AI.3-6.T1 AI.3-6.S3"
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "title": "Viesti ilman kasvoja: miten se ymmärretään?",
+     "line": "AI.3-6.T2 AI.3-6.T12 AI.3-6.S1 AI.3-6.S3"
+    },
+    {
+     "point": "3:check-a-claim",
+     "needs": "fi-literacy-33",
+     "title": "Totta vai ei? Tarkista väite",
+     "line": "AI.3-6.T7 AI.3-6.T6 AI.3-6.S2"
+    },
+    {
+     "point": "3:ask-permission-and-name-the-maker",
+     "needs": "fi-literacy-28",
+     "title": "Kenen kuva, kenen teksti? Kysy lupa",
+     "line": "AI.3-6.T12 AI.3-6.S3"
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "types": [
+      "G3-459"
+     ],
+     "title": "Käsialatarkistus: koko, väli ja viiva",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "title": "Selkeä käsiala: kirjoitan puhtaaksi",
+     "line": "AI.3-6.T11 AI.3-6.S3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ai-kielet",
+   "slug": "murteet-ja-kielet-suomessa-3-luokka",
+   "title": "Kieli elää: murteet, sukukielet ja monta kieltä",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Murteet ja sukukielet 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: puhekieli ja kirjakieli, Suomen murteita, suomi ja viro, sama sana monella kielellä ja Suomen kieliä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-707"
+     ],
+     "title": "Me mennään vai me menemme? Puhekieli ja kirjakieli",
+     "line": "AI.3-6.T13 AI.3-6.S3 AI.3-6.S4"
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "title": "Suomen murteita: vasta vai vihta?",
+     "line": "AI.3-6.T13 AI.3-6.T15 AI.3-6.S4"
+    },
+    {
+     "point": "3:finnish-and-its-relatives",
+     "needs": "fi-literacy-29",
+     "title": "Suomi ja viro: kielet, jotka ovat sukua",
+     "line": "AI.3-6.T15 AI.3-6.T13 AI.3-6.S4"
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "title": "Sama sana monella kielellä",
+     "line": "AI.3-6.T15 AI.3-6.S4"
+    },
+    {
+     "point": "3:languages-of-finland",
+     "needs": "fi-literacy-30",
+     "title": "Suomessa puhutaan monta kieltä",
+     "line": "AI.3-6.T15 AI.3-6.S4"
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "title": "Oppimiskarttani: mitä osaan 3. luokan jälkeen",
+     "line": "AI.3-6.T5 AI.3-6.T9 AI.3-6.S4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fi3-ai-kirjat",
+   "fi3-ai-strategiat",
+   "fi3-ai-substantiivi",
+   "fi3-ai-verbi",
+   "fi3-ai-sanaluokat",
+   "fi3-ai-tarina",
+   "fi3-ai-sadut",
+   "fi3-ai-oikeinkirjoitus",
+   "fi3-ai-valimerkit",
+   "fi3-ai-kalevala",
+   "fi3-ai-runo-naytelma",
+   "fi3-ai-tieto",
+   "fi3-ai-puhe",
+   "fi3-ai-sanat",
+   "fi3-ai-teksteja",
+   "fi3-ai-verkko",
+   "fi3-ai-kielet"
+  ]
+ }
+}

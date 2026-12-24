@@ -1,0 +1,769 @@
+{
+ "$comment": "Matematiikka, esiopetus (2026-12-24): complete year, 34 weeks. Drafting input. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.math.md. Lessons with one worksheet and no tool or activity carry a hands-on routine (draft with --routines).",
+ "units": [
+  {
+   "id": "fik-ma-sijainti-ja-koko",
+   "slug": "missa-ja-minka-kokoinen-esiopetus",
+   "title": "Missä ja minkä kokoinen?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Missä ja minkä kokoinen?: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Sijainti ja koko esiopetuksessa: päällä, alla, vieressä, vasen ja oikea, iso ja pieni, pitkä ja lyhyt sekä järjestäminen. 6 hetkeä eskariin.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "title": "Päällä, alla, vieressä"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-065",
+      "K-067"
+     ],
+     "id": "vasen-ja-oikea-sisalla-ja-ulkona",
+     "title": "Vasen ja oikea, sisällä ja ulkona"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "title": "Iso ja pieni, korkea ja matala"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "id": "pitka-ja-lyhyt",
+     "title": "Pitkä ja lyhyt"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "title": "Pienimmästä suurimpaan"
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "title": "Lajittele ja laske"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-lukumaarat-0-10",
+   "slug": "lukumaarat-0-10-esiopetus",
+   "title": "Lukumäärät 0–10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Lukumäärät 0–10: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Lukumäärät 0–10 eskarissa: laske, vilkaise, näytä, liiku ja vertaa lukumäärää numeroon. 8 hetkeä, joissa on leikkiä, välineitä ja tulostettavia tehtäviä.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "title": "Montako meitä on tänään?"
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "title": "Yksi jokaiselle"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "title": "Laske ja etsi luku"
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "title": "Liiku ja laske"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "title": "Montako? Vilkaise nopeasti"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011",
+      "K-005"
+     ],
+     "title": "Ota juuri niin monta"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "title": "Yhtä monta, vaikka ne siirretään"
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "title": "Nolla: ei yhtään"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-enemman-vahemman",
+   "slug": "enemman-vahemman-yhta-monta-esiopetus",
+   "title": "Enemmän, vähemmän, yhtä monta",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Enemmän, vähemmän, yhtä monta: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Vertaile lukumääriä parittamalla, etsi yhtä monta, lisää yksi ja arvioi ennen laskemista. 6 hetkeä esiopetukseen, mukana tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "title": "Muodosta parit: kummassa on enemmän?"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "id": "enemman-vai-vahemman",
+     "title": "Enemmän vai vähemmän?"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-010",
+      "K-346"
+     ],
+     "id": "yhta-monta-kuvia-ja-nimen-kirjaimia",
+     "title": "Yhtä monta: kuvia ja nimen kirjaimia"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "Yksi lisää, yksi vähemmän"
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "title": "Mikä muuttui? Ennen ja jälkeen"
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "title": "Arvioi ensin, laske sitten"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-muodot-ja-rakentelu",
+   "slug": "muodot-ja-rakentelu-esiopetus",
+   "title": "Muodot ja rakentelu",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Muodot ja rakentelu: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Tasokuviot ja kappaleet eskarissa: nimeä, etsi muotoja ympäristöstä, rakenna, leimaa kappaleilla ja kokoa tangram. 8 hetkeä ja tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "title": "Ympyrä, neliö, kolmio ja suorakulmio"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "title": "Muotojahti: muodot ympärillämme"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "title": "Montako sivua kuviolla on?"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "title": "Tangram: kokoa kuvio paloista"
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "K-644"
+     ],
+     "id": "pallo-kuutio-lierio-ja-kartio",
+     "title": "Pallo, kuutio, lieriö ja kartio"
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "title": "Leimaa kappaleella: mikä muoto tulee?"
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "title": "Rakenna kuvan mukaan"
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "title": "Peilikuva"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-saannot-ja-reitit",
+   "slug": "saannonmukaiset-jonot-ja-nuolireitit-esiopetus",
+   "title": "Säännönmukaiset jonot ja nuolireitit",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Säännönmukaiset jonot ja nuolireitit | Esiopetus",
+   "metaDescription": "Jatka jonoa, keksi oma sääntö luonnon aarteilla ja ohjaa mehiläinen nuolten avulla kukalle. 6 hetkeä eskariin, mukana tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "title": "Mikä tulee seuraavaksi?"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "id": "mika-jonosta-puuttuu",
+     "title": "Mikä jonosta puuttuu?"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "id": "jonot-koon-ja-suunnan-mukaan",
+     "title": "Jonot koon ja suunnan mukaan"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-053",
+      "K-077"
+     ],
+     "id": "kasvavat-jonot-ja-muotojonot",
+     "title": "Kasvavat jonot ja muotojonot"
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "title": "Käpy, lehti, käpy, lehti: oma jono"
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "title": "Nuolireitti: anna ohje ja testaa se"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-numerot-ja-lukujono",
+   "slug": "numerot-ja-lukujono-esiopetus",
+   "title": "Numerot ja lukujono",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Numerot ja lukujono: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Numeromerkit ja lukujono: numerot ympärillämme, kirjoitussuunta, puuttuva luku, lähtölaskenta ja järjestysluvut. 8 hetkeä esiopetukseen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "title": "Missä numeroita on?"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "title": "Numerot 0–4: kirjoitussuunta"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "id": "numerot-5-9-kirjoitussuunta",
+     "title": "Numerot 5–9: kirjoitussuunta"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ],
+     "id": "lukujono-1-10-mika-puuttuu",
+     "title": "Lukujono 1–10: mikä puuttuu?"
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "title": "Yhdistä pisteet lukujonon mukaan"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "title": "Edellinen ja seuraava luku"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "id": "lahtolaskenta-kymmenesta",
+     "title": "Lähtölaskenta kymmenestä"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "title": "Ensimmäinen, toinen, kolmas"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-piiloleikit",
+   "slug": "piiloleikkeja-luvuilla-hajotelmat-esiopetus",
+   "title": "Piiloleikkejä luvuilla: hajotelmat",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Piiloleikkejä luvuilla: hajotelmat: eskarin jaksosuunnitelma",
+   "metaDescription": "Luvut voi jakaa osiin monella tavalla: väritä, piilota nappeja mukin alle ja etsi kymppiparit. 4 leikillistä hetkeä eskariin ja tulostettavat tehtävät.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "id": "kaksi-varia-monta-tapaa",
+     "title": "Kaksi väriä: monta tapaa"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-635"
+     ],
+     "id": "montako-on-piilossa",
+     "title": "Montako on piilossa?"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-456"
+     ],
+     "id": "lukutalot",
+     "title": "Lukutalot"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "K-457"
+     ],
+     "id": "montako-puuttuu-kymmenesta",
+     "title": "Montako puuttuu kymmenestä?"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-lisaa-ota-pois-jaa",
+   "slug": "lisaa-ota-pois-ja-jaa-tasan-esiopetus",
+   "title": "Lisää, ota pois ja jaa tasan",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Lisää, ota pois ja jaa tasan: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Laskutarinoita leikkien ja piirtäen: lisää, ota pois, jaa tasan ja kerro, miten ratkaisit. 6 hetkeä esiopetukseen, mukana tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "title": "Montako yhteensä?"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Montako jää, kun otetaan pois?"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "id": "laskutarinat-kuuntele-piirra-ja-kerro",
+     "title": "Laskutarinat: kuuntele, piirrä ja kerro"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "K-639"
+     ],
+     "id": "yksi-sinulle-yksi-minulle",
+     "title": "Yksi sinulle, yksi minulle"
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "title": "Kokonainen ja puolikas"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Näytä ja kerro, miten ratkaisit"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-mittaaminen",
+   "slug": "mittaa-keholla-ja-valineilla-esiopetus",
+   "title": "Mittaa keholla ja välineillä",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mittaa keholla ja välineillä: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Mittaaminen esiopetuksessa: kädet ja jalat, sama mittaväline, painava ja kevyt, tasapainovaaka ja mihin mahtuu eniten vettä. 5 tutkivaa hetkeä eskariin.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "title": "Montako jalanjälkeä? Arvioi ja mittaa"
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "title": "Mittaa reilusti palikoilla"
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "title": "Painava vai kevyt?"
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "title": "Tasapainovaaka"
+    },
+    {
+     "point": "K:compare-capacity",
+     "types": [
+      "K-727"
+     ],
+     "title": "Mihin mahtuu eniten?"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-paiva-viikko-tieto",
+   "slug": "paiva-viikko-ja-keratyt-tiedot-esiopetus",
+   "title": "Päivä, viikko ja kerätyt tiedot",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Päivä, viikko ja kerätyt tiedot: eskarin jaksosuunnitelma",
+   "metaDescription": "Vuorokaudenajat, viikonpäivät ja kalenteri sekä tukkimiehen viivat ja ensimmäinen kuvadiagrammi. 6 hetkeä esiopetukseen ja tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "title": "Aamu, päivä, ilta ja yö"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "title": "Viikonpäivät järjestyksessä"
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "title": "Kalenteri: montako yötä vielä?"
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "title": "Kumpi kestää kauemmin?"
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "title": "Tukkimiehen viivat"
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "title": "Mitä löysimme eniten? Kuvadiagrammi"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-luvut-11-20",
+   "slug": "luvut-11-20-esiopetus",
+   "title": "Luvut 11–20",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Luvut 11–20: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Kymmenen ja vähän lisää: laske ja näytä luvut 11–20 kymppiruudukossa, jatka lukujonoa ja yhdistä pisteet. 5 hetkeä esiopetukseen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-640"
+     ],
+     "id": "laske-11-20",
+     "title": "Laske 11–20"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "title": "Kymmenen ja vähän lisää"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-020"
+     ],
+     "id": "lukujono-20-een",
+     "title": "Lukujono 20:een"
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-285",
+      "K-295"
+     ],
+     "id": "yhdista-pisteet-20-een-asti",
+     "title": "Yhdistä pisteet 20:een asti"
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "title": "Jatka laskemista"
+    }
+   ]
+  },
+  {
+   "id": "fik-ma-pelit-ja-kauppa",
+   "slug": "lautapelit-ja-kauppaleikki-esiopetus",
+   "title": "Lautapelit ja kauppaleikki",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Lautapelit ja kauppaleikki: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Luvut käyttöön peleissä ja leikissä: liiku pelilaudalla, heitä noppaa, etsi parit ja maksa kaupassa tasan. 4 hetkeä eskariin.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "title": "Pelilauta: eteen ja taakse"
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "title": "Parit: jääkö joku yksin?"
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "title": "Noppa ja viivat: mikä luku tuli useimmin?"
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "title": "Kauppaleikki: maksa tasan"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "fik-ma-sijainti-ja-koko",
+   "fik-ma-lukumaarat-0-10",
+   "fik-ma-enemman-vahemman",
+   "fik-ma-muodot-ja-rakentelu",
+   "fik-ma-saannot-ja-reitit",
+   "fik-ma-numerot-ja-lukujono",
+   "fik-ma-piiloleikit",
+   "fik-ma-lisaa-ota-pois-jaa",
+   "fik-ma-mittaaminen",
+   "fik-ma-paiva-viikko-tieto",
+   "fik-ma-luvut-11-20",
+   "fik-ma-pelit-ja-kauppa"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:find-the-change",
+   "line": "ESI.4.3.4.13",
+   "rel": "teaches",
+   "why": "«Mikä muuttui? Ennen ja jälkeen»"
+  },
+  {
+   "point": "K:find-the-change",
+   "line": "ESI.4.3.4.10",
+   "rel": "teaches",
+   "why": "«Mikä muuttui? Ennen ja jälkeen»"
+  },
+  {
+   "point": "K:compose-shapes",
+   "line": "ESI.4.3.4.17",
+   "rel": "teaches",
+   "why": "«Tangram: kokoa kuvio paloista»"
+  },
+  {
+   "point": "K:whole-and-half",
+   "line": "ESI.4.3.4.13",
+   "rel": "teaches",
+   "why": "«Kokonainen ja puolikas»"
+  },
+  {
+   "point": "K:explain-how-i-solved",
+   "line": "ESI.4.3.4.8",
+   "rel": "teaches",
+   "why": "«Näytä ja kerro, miten ratkaisit»"
+  },
+  {
+   "point": "K:explain-how-i-solved",
+   "line": "ESI.4.3.4.5",
+   "rel": "teaches",
+   "why": "«Näytä ja kerro, miten ratkaisit»"
+  },
+  {
+   "point": "K:moves-on-a-track",
+   "line": "ESI.4.3.4.14",
+   "rel": "teaches",
+   "why": "«Pelilauta: eteen ja taakse»"
+  },
+  {
+   "point": "K:moves-on-a-track",
+   "line": "ESI.4.3.4.13",
+   "rel": "teaches",
+   "why": "«Pelilauta: eteen ja taakse»"
+  }
+ ]
+}

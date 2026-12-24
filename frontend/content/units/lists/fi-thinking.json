@@ -1,0 +1,353 @@
+{
+ "$comment": "Ajattelutaidot ja ongelmanratkaisu (subject thinking), esiopetus and 1.-3. luokka (2026-12-24): one unit per grade. Drafting input. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.math.md. Lessons with one worksheet and no tool or activity carry a hands-on routine (draft with --routines).",
+ "units": [
+  {
+   "id": "fik-aj-eskarin-pulmat",
+   "slug": "katso-vertaa-ja-paattele-esiopetus",
+   "title": "Katso, vertaa ja päättele",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Katso, vertaa ja päättele: esiopetuksen jaksosuunnitelma",
+   "metaDescription": "Eskarin pulmatehtävät: sama ja erilainen, etsi erot, varjot, muistipeli, labyrintit ja ruudukkopiirros. 7 hetkeä päättelyä ja tarkkaa katsomista.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "Sama vai erilainen? Etsi parit"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Etsi virheet: mitä kuvasta puuttuu?"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "Varjot ja piilossa olevat kuvat"
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "title": "Mikä katosi? Muistileikki"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "Löydä tie labyrintin läpi"
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "title": "Piirrä mallin mukaan ruudukkoon"
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "title": "Mikä pala sopii aukkoon?"
+    }
+   ]
+  },
+  {
+   "id": "fi1-aj-pulmat",
+   "slug": "pulmia-ja-salakirjoitusta-1-luokka",
+   "title": "Pulmia ja salakirjoitusta",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Pulmia ja salakirjoitusta: ongelmanratkaisu, 1. luokka",
+   "metaDescription": "Ongelmanratkaisua 1. luokalle: etsi virheet, suunnittele reitti, kuvasudoku, vihjepulma ja salakirjoitus. 6 oppituntia ja tulostettavat tehtävät.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "Montako virhettä löydät?"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "title": "Lyhin reitti ja sotkuiset narut"
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "title": "Kuvapulmat: miten kuvat kuuluvat yhteen?"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "title": "Kuvasudoku: yksi jokaista"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Päättele vihjeistä"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "title": "Salakirjoitus: kuvista kirjaimiksi"
+    }
+   ]
+  },
+  {
+   "id": "fi2-aj-paattely",
+   "slug": "paattele-kokeile-ja-kerro-2-luokka",
+   "title": "Päättele, kokeile ja kerro",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Päättele, kokeile ja kerro: ongelmanratkaisu, 2. luokka",
+   "metaDescription": "Ongelmanratkaisua 2. luokalle: päättelyruudukko, arvaa ja kokeile, kaikki vaihtoehdot järjestyksessä ja omat laskukysymykset. 6 oppituntia.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Etsi virheet ja kerro, mikä on erilaista"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "title": "Kolme vihjettä, yksi vastaus"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344",
+      "G2-345"
+     ],
+     "id": "kylla-ei-vai-jompikumpi",
+     "title": "Kyllä, ei vai jompikumpi?"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Pipot ja kintaat: löydä kaikki tavat"
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "title": "Arvaa, kokeile ja korjaa"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "Mitä voit laskea? Keksi oma tehtävä"
+    }
+   ]
+  },
+  {
+   "id": "fi3-aj-strategiat",
+   "slug": "paattely-ja-ratkaisustrategiat-3-luokka",
+   "title": "Päättely ja ratkaisustrategiat",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Päättely ja ratkaisustrategiat: ongelmanratkaisu, 3. luokka",
+   "metaDescription": "Ongelmanratkaisua 3. luokalle: valitse strategia, päättele vihjeistä, etsi kaikki vaihtoehdot ja perustele: aina, joskus vai ei koskaan? 8 oppituntia.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Lajittele kahteen ympyrään"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Päättelypulma kuudella vihjeellä"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "title": "Iso kuvasudoku"
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "title": "Taikaneliöt"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "title": "Valitse strategia: piirrä, kokeile, tee taulukko"
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "title": "Kaikki vaihtoehdot taulukkona ja puuna"
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "title": "Aina, joskus vai ei koskaan?"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Keksi laskusta oma tehtävä"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "fi1-aj-pulmat"
+  ],
+  "2": [
+   "fi2-aj-paattely"
+  ],
+  "3": [
+   "fi3-aj-strategiat"
+  ],
+  "K": [
+   "fik-aj-eskarin-pulmat"
+  ]
+ },
+ "crosswalk": [
+  {
+   "point": "K:mazes",
+   "line": "ESI.4.3.4.11",
+   "rel": "teaches",
+   "why": "«Löydä tie labyrintin läpi»"
+  },
+  {
+   "point": "K:mazes",
+   "line": "ESI.4.3.4.15",
+   "rel": "teaches",
+   "why": "«Löydä tie labyrintin läpi»"
+  },
+  {
+   "point": "1:mazes",
+   "line": "MA.1-2.T4",
+   "rel": "teaches",
+   "why": "«Lyhin reitti ja sotkuiset narut»"
+  },
+  {
+   "point": "1:mazes",
+   "line": "MA.1-2.S1",
+   "rel": "teaches",
+   "why": "«Lyhin reitti ja sotkuiset narut»"
+  },
+  {
+   "point": "1:secret-code",
+   "line": "MA.1-2.S1",
+   "rel": "teaches",
+   "why": "«Salakirjoitus: kuvista kirjaimiksi»"
+  },
+  {
+   "point": "1:secret-code",
+   "line": "MA.1-2.T12",
+   "rel": "teaches",
+   "why": "«Salakirjoitus: kuvista kirjaimiksi»"
+  },
+  {
+   "point": "2:find-all-combinations",
+   "line": "MA.1-2.S1",
+   "rel": "teaches",
+   "why": "«Pipot ja kintaat: löydä kaikki tavat»"
+  },
+  {
+   "point": "2:find-all-combinations",
+   "line": "MA.1-2.T4",
+   "rel": "teaches",
+   "why": "«Pipot ja kintaat: löydä kaikki tavat»"
+  },
+  {
+   "point": "2:ask-and-write-story-problems",
+   "line": "MA.1-2.T3",
+   "rel": "teaches",
+   "why": "«Mitä voit laskea? Keksi oma tehtävä»"
+  },
+  {
+   "point": "2:ask-and-write-story-problems",
+   "line": "MA.1-2.T4",
+   "rel": "teaches",
+   "why": "«Mitä voit laskea? Keksi oma tehtävä»"
+  },
+  {
+   "point": "3:count-all-possibilities",
+   "line": "MA.3-6.S1",
+   "rel": "teaches",
+   "why": "«Kaikki vaihtoehdot taulukkona ja puuna»"
+  },
+  {
+   "point": "3:count-all-possibilities",
+   "line": "MA.3-6.T5",
+   "rel": "teaches",
+   "why": "«Kaikki vaihtoehdot taulukkona ja puuna»"
+  },
+  {
+   "point": "3:invent-word-problems",
+   "line": "MA.3-6.T3",
+   "rel": "teaches",
+   "why": "«Keksi laskusta oma tehtävä»"
+  },
+  {
+   "point": "3:invent-word-problems",
+   "line": "MA.3-6.T4",
+   "rel": "teaches",
+   "why": "«Keksi laskusta oma tehtävä»"
+  }
+ ]
+}

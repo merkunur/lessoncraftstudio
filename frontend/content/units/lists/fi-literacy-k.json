@@ -1,0 +1,1165 @@
+{
+ "$comment": "Esiopetus, Äidinkieli ja kirjallisuus: the Finnish year authored 2026-12-24 on the esiopetus programme and OPS 2014. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.literacy.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fik-kie-kuuntelu",
+   "slug": "kuunteluleikit-esiopetuksessa",
+   "title": "Kuunteluleikkejä aamupiirissä",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Kuunteluleikit esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lapset kuuntelevat ääniä, tervehtivät, sopivat keskustelun säännöt ja toimivat ohjeen mukaan.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Mikä pitää tätä ääntä?",
+     "line": "ESI.4.3.2.2 ESI.4.3.2.5"
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Hei, minä olen…: tervehdi, kysy ja kerro",
+     "line": "ESI.4.3.2.2 ESI.4.3.2.3 ESI.4.3.3.10"
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Silmät, korvat ja keho: näin kuuntelen",
+     "line": "ESI.4.3.2.2"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "title": "Keskustelun säännöt: yksi puhuu, muut kuuntelevat",
+     "line": "ESI.4.3.2.2 ESI.4.3.3.8"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Sisä-ääni ja ulkoääni",
+     "line": "ESI.4.3.2.2"
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "title": "Kuuntele ja väritä: syysvaatteet",
+     "line": "ESI.4.3.2.2 ESI.4.3.2.3 ESI.4.3.2.13"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-nimi",
+   "slug": "oma-nimi-ja-kirjaimet-esiopetus",
+   "title": "Minun nimeni",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Oma nimi esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lapsi tutkii oman nimensä kirjaimia, värittää, kirjoittaa ja näppäilee nimensä ja kertoo itsestään.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "title": "Nimeni kirjaimet ja tavut",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-581",
+      "K-625"
+     ],
+     "title": "Väritän nimeni ja teen nimijulisteen",
+     "line": "ESI.4.3.2.11 ESI.4.3.1.12"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "kirjoitan-nimeni",
+     "types": [
+      "K-523"
+     ],
+     "title": "Kirjoitan nimeni",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:type-my-name",
+     "needs": "fi-literacy-31",
+     "title": "Nimeni näppäimistöllä",
+     "line": "ESI.4.3.2.14 ESI.4.3.2.10"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "tallainen-mina-olen",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Tällainen minä olen",
+     "line": "ESI.4.3.2.3 ESI.4.3.1.2"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Näytän ja kerron: arvaa, mikä se on",
+     "line": "ESI.4.3.2.3 ESI.4.3.2.4"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-lorut",
+   "slug": "lorut-ja-riimit-esiopetuksessa",
+   "title": "Lorut ja riimit",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lorut ja riimit esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lorujen rytmi, riimiparit kuvina, riimimuistipeli, sormiloru ja lorun viimeinen sana lasten keksimänä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Taputa lorun rytmi ja löydä riimi",
+     "line": "ESI.4.3.2.1 ESI.4.3.1.17"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "Rimmaako vai ei?",
+     "line": "ESI.4.3.2.1 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "riimimuistipeli",
+     "types": [
+      "K-537"
+     ],
+     "title": "Riimimuistipeli",
+     "line": "ESI.4.3.2.1 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "title": "Miten loru päättyy?",
+     "line": "ESI.4.3.2.1 ESI.4.3.2.4 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "title": "Sama sana vai eri sana? Kuuntele tarkasti",
+     "line": "ESI.4.3.2.9 ESI.4.3.2.2"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "mika-ei-rimmaa",
+     "types": [
+      "K-538"
+     ],
+     "title": "Mikä ei rimmaa?",
+     "line": "ESI.4.3.2.1 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:finger-rhymes",
+     "needs": "fi-literacy-32",
+     "title": "Sormiloru: peukalosta pikkurilliin",
+     "line": "ESI.4.3.2.1 ESI.4.3.2.13 ESI.4.3.1.17"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-kyna",
+   "slug": "kynaote-ja-hienomotoriikka-esiopetus",
+   "title": "Kynä ja sakset kädessä",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Kynäote ja hienomotoriikka esiopetus | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: suoria viivoja, siksakkia, aaltoja, ympyröitä ja silmukoita sekä leikkaamista, jotta kynä pysyy kädessä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "title": "Mistä aloitan? Pisteestä nuolen suuntaan",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "suorat-viivat-alas-sivulle-ja-vinoon",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "title": "Suorat viivat: alas, sivulle ja vinoon",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "siksakkia-vuorten-yli",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "title": "Siksakkia vuorten yli",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "aaltoja-vedessa",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "title": "Aaltoja vedessä",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "ympyroita-ja-muita-muotoja",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "title": "Ympyröitä ja muita muotoja",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "silmukoita-ja-spiraaleja",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "title": "Silmukoita ja spiraaleja",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "leikkaan-viivoja-pitkin",
+     "types": [
+      "K-481"
+     ],
+     "title": "Leikkaan viivoja pitkin",
+     "line": "ESI.4.3.2.13 ESI.4.3.1.7"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "taydenna-kuvat",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "title": "Täydennä kuvat",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.14"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-tavut",
+   "slug": "tavut-ja-sanat-esiopetuksessa",
+   "title": "Tavut ja sanat",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Tavuleikit esiopetuksessa: taputa tavut | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: taputa tavut, etsi pisin sana, yhdistä lumi ja ukko, leiki tavuilla ja laske lauseen sanat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Taputa ja laske tavut",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "tavukortit-taputa-hyppaa-ja-laske",
+     "types": [
+      "K-541"
+     ],
+     "title": "Tavukortit: taputa, hyppää ja laske",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Pitkä sana, lyhyt sana",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Kahdesta sanasta uusi sana",
+     "line": "ESI.4.3.2.4 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Tavuleikki: mikä jää jäljelle?",
+     "line": "ESI.4.3.2.9 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Montako sanaa kuulet?",
+     "line": "ESI.4.3.2.9"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-sadut",
+   "slug": "sadut-esiopetuksessa",
+   "title": "Satuja: kuuntele, kerro ja esitä",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sadut esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: Pukit ja karhut, Kettu ja karhu, arvaaminen, uudelleen kertominen, kahden sadun vertailu ja nukketeatteri.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "title": "Kolme pukkia ja kolme karhua",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Mitä tapahtuu seuraavaksi? Etsi vihje",
+     "line": "ESI.4.3.2.5 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "Kerron sadun uudelleen",
+     "line": "ESI.4.3.2.3 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Nukketeatteri: kuka sanoo mitä?",
+     "line": "ESI.4.3.2.3 ESI.4.3.1.16 ESI.4.3.1.18"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "Kaksi satua: mitä samaa, mitä erilaista?",
+     "line": "ESI.4.3.2.5 ESI.4.3.2.7"
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "title": "Satu, eläinsatu vai loru?",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.1"
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "ensin-sitten-ja-lopuksi",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Ensin, sitten ja lopuksi",
+     "line": "ESI.4.3.2.3"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-kirjat",
+   "slug": "kirjahetki-esiopetuksessa",
+   "title": "Kirjahetki: luetaan ja jutellaan",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Kirjahetki esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: kirjan kansi, tarinan henkilöt, uusi sana kirjasta, pulma ja ratkaisu, lempikirja ja kirjaston hylly.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "title": "Kirjan kansi: nimi, kirjailija ja kuvittaja",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.8"
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "Kuka, missä ja mitä tapahtui?",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Uusi sana kirjasta",
+     "line": "ESI.4.3.2.4 ESI.4.3.2.7"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Mikä on pulma, ja miten se ratkeaa?",
+     "line": "ESI.4.3.2.5 ESI.4.3.2.7"
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "title": "Tästä kirjasta tulee mieleeni…",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "title": "Satukirja vai tietokirja?",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "title": "Lempikirjani, koska…",
+     "line": "ESI.4.3.2.5 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Valitsen kirjan kirjastosta",
+     "line": "ESI.4.3.2.12 ESI.4.3.2.7"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-sanat",
+   "slug": "sanaleikit-esiopetuksessa",
+   "title": "Sanoilla leikitään",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sanaleikit esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lajittele sanoja, etsi vastakohtia, leiki paikan sanoilla, löydä sanan kaksi merkitystä ja näytä teko.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "title": "Mikä kuuluu yhteen?",
+     "line": "ESI.4.3.2.4"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "title": "Mikä ei kuulu joukkoon?",
+     "line": "ESI.4.3.2.4 ESI.4.3.2.5"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351",
+      "K-551"
+     ],
+     "title": "Vastakohdat",
+     "line": "ESI.4.3.2.4"
+    },
+    {
+     "point": "K:place-words",
+     "id": "paalla-alla-edessa-ja-takana",
+     "types": [
+      "K-199"
+     ],
+     "title": "Päällä, alla, edessä ja takana",
+     "line": "ESI.4.3.2.13 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "title": "Yksi sana, kaksi kuvaa",
+     "line": "ESI.4.3.2.4"
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "title": "Hiljaiset ja äänekkäät asiat",
+     "line": "ESI.4.3.2.4"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Hiipiä, hyppiä, taapertaa: näytä keholla",
+     "line": "ESI.4.3.2.4 ESI.4.3.1.16"
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "title": "Yksi auto, monta autoa",
+     "line": "ESI.4.3.2.4 ESI.4.3.2.1"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-kielet",
+   "slug": "monikielisyys-esiopetuksessa",
+   "title": "Monta kieltä ja monta tapaa puhua",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Monikielisyys esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa äidinkielen päivän 21.2. aikaan: sama sana monella kielellä, murteita, ystävällisiä sanoja ja kysymyksiä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "title": "Yksi asia, monta kieltä",
+     "line": "ESI.4.3.2.15 ESI.4.3.2.16"
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "kaksikieliset-kuvakortit",
+     "types": [
+      "K-350"
+     ],
+     "title": "Kaksikieliset kuvakortit",
+     "line": "ESI.4.3.2.15 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "title": "Minä, mä vai mie? Puhumme eri tavoin",
+     "line": "ESI.4.3.2.15 ESI.4.3.2.16 ESI.4.3.2.1"
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat",
+     "line": "ESI.4.3.2.4 ESI.4.3.3.10 ESI.4.3.3.11"
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "title": "Kysy lisää: mikä kysymys sopii?",
+     "line": "ESI.4.3.2.5 ESI.4.3.2.2"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-kertominen",
+   "slug": "kertominen-ja-sadutus-esiopetuksessa",
+   "title": "Minä kerron: tarinoita ja sadutusta",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sadutus ja kertominen esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sadutus, kertova käsi, pitempiä lauseita, kolmen kohdan ohjeita, avun pyytäminen ja oma kokemus.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Sadutus: minä kerron, sinä kirjoitat",
+     "line": "ESI.4.3.2.6 ESI.4.3.2.8"
+    },
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "title": "Kertova käsi",
+     "line": "ESI.4.3.2.3"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "title": "Kerro lisää: lause kasvaa",
+     "line": "ESI.4.3.2.3 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "title": "Kuuntele ja tee: kolme asiaa peräkkäin",
+     "line": "ESI.4.3.2.2 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "title": "Olen iloinen, koska…",
+     "line": "ESI.4.3.2.3 ESI.4.3.3.10"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Kuka voi auttaa? Sanon, mitä tarvitsen",
+     "line": "ESI.4.3.2.2 ESI.2.5.3.5"
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "title": "Piirrän ja kerron, mitä tein",
+     "line": "ESI.4.3.2.3 ESI.4.3.2.8 ESI.4.3.1.2"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-aanteet",
+   "slug": "aanneleikit-esiopetuksessa",
+   "title": "Äänteet sanassa",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Äänneleikit esiopetuksessa: alkuäänne | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sanan alkuäänne ja loppuäänne, robottipuhe, palikka joka äänteelle ja äänteen paikka sanassa.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "sama-alkuaanne",
+     "types": [
+      "K-535"
+     ],
+     "title": "Sama alkuäänne?",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "lajittele-kuvat-alkuaanteen-mukaan",
+     "types": [
+      "K-228"
+     ],
+     "title": "Lajittele kuvat alkuäänteen mukaan",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "title": "Robottipuhe: mikä sana se on?",
+     "line": "ESI.4.3.2.9 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "Palikka joka äänteelle",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329"
+     ],
+     "title": "Montako äännettä kuulet?",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:sound-position",
+     "id": "missa-tavussa-aani-kuuluu",
+     "types": [
+      "K-326"
+     ],
+     "title": "Missä tavussa ääni kuuluu?",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:sound-position",
+     "id": "sanan-viimeinen-aanne",
+     "types": [
+      "K-226"
+     ],
+     "title": "Sanan viimeinen äänne",
+     "line": "ESI.4.3.2.9"
+    },
+    {
+     "point": "K:digraphs-k",
+     "types": [
+      "K-378"
+     ],
+     "title": "Pitkä vokaali: kuuletko aa vai uu?",
+     "line": "ESI.4.3.2.9"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-kirjaimet",
+   "slug": "kirjaimet-ja-merkit-esiopetuksessa",
+   "title": "Kirjaimia ja merkkejä ympärillä",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Kirjaimet esiopetuksessa: leikit | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: kylttejä ja merkkejä, lukusuunta, kirjainjahti, isot ja pienet kirjaimet, aakkosjuna ja lauseen sanat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Kylttejä ja merkkejä ympärillämme",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.12 ESI.2.5.4.1"
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "title": "Mistä lukeminen alkaa?",
+     "line": "ESI.4.3.2.8 ESI.4.3.2.13"
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "kirjainjahti",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "title": "Kirjainjahti",
+     "line": "ESI.4.3.2.11"
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "title": "Iso kirjain ja pieni kirjain",
+     "line": "ESI.4.3.2.11"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "viikon-kirjain-kirjainjahti",
+     "types": [
+      "K-317"
+     ],
+     "title": "Viikon kirjain: kirjainjahti",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "jaljennan-isoja-kirjaimia",
+     "types": [
+      "K-238",
+      "K-258"
+     ],
+     "title": "Jäljennän isoja kirjaimia",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "aakkosjuna",
+     "types": [
+      "K-530"
+     ],
+     "title": "Aakkosjuna",
+     "line": "ESI.4.3.2.11"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "yksi-sana-yksi-ruutu",
+     "types": [
+      "K-738"
+     ],
+     "title": "Yksi sana, yksi ruutu",
+     "line": "ESI.4.3.2.8 ESI.4.3.2.9"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-leikkikirjoitus",
+   "slug": "leikkikirjoitus-esiopetuksessa",
+   "title": "Leikkikirjoitusta",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Leikkikirjoitus esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lappuja ja listoja omalla tavalla, nimilappuja, salainen viesti, ensimmäisiä sanoja ja kiitoskortti.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Kirjoitan omalla tavallani: lappu ja lista",
+     "line": "ESI.4.3.2.10 ESI.4.3.2.11"
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "title": "Nimilappuja: kirjoita alkuäänne",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.9"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "K-857"
+     ],
+     "title": "Salainen viesti: kuvista kirjaimiksi",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.9"
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "ensimmaisia-sanojani",
+     "types": [
+      "K-289",
+      "K-310"
+     ],
+     "title": "Ensimmäisiä sanojani",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.14"
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "title": "Miten viesti kulkee?",
+     "line": "ESI.2.5.4.1 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Kiitoskortti auttajalle",
+     "line": "ESI.4.3.2.10 ESI.4.3.2.11 ESI.4.3.2.8"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-tieto",
+   "slug": "tietokirjat-ja-media-esiopetuksessa",
+   "title": "Tietokirjoja, julisteita ja mediaa",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Mediakasvatus esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: tietoa eläimestä, selittävä kuva, kuvaohje, julisteen viesti, kirja, elokuva ja äänikirja sekä lupa kuvaan.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "title": "Mitä opimme tietokirjasta?",
+     "line": "ESI.4.3.2.7 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "title": "Kuva, joka selittää",
+     "line": "ESI.2.5.4.3 ESI.4.3.1.15"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Askel askeleelta: kuvaohje",
+     "line": "ESI.4.3.2.12 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "title": "Mitä juliste haluaa meidän tekevän?",
+     "line": "ESI.2.5.4.2 ESI.4.3.3.6"
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "title": "Kirja, elokuva vai äänikirja?",
+     "line": "ESI.2.5.4.3 ESI.4.3.2.12 ESI.4.3.3.5"
+    },
+    {
+     "point": "K:is-it-true-in-media",
+     "needs": "fi-literacy-34",
+     "title": "Onko tämä totta? Kuva, video ja mainos",
+     "line": "ESI.4.3.3.6 ESI.2.5.4.2 ESI.4.3.2.5"
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "title": "Mitä voimme näyttää? Kysy ensin!",
+     "line": "ESI.4.3.3.5 ESI.4.3.3.10"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-ilmaisu",
+   "slug": "kuva-aani-ja-draama-esiopetuksessa",
+   "title": "Tarina kuvina, ääninä ja leikkinä",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Digitarina ja draama esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: juttelua kuvasta, äänisatu, kuvakirjan kuva ja teksti, oma elokuva kuva kuvalta ja leikin opettaminen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Mitä kuva kertoo?",
+     "line": "ESI.4.3.1.14 ESI.4.3.1.15 ESI.4.3.2.5"
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "title": "Äänisatu: tarina ja äänet",
+     "line": "ESI.4.3.1.18 ESI.4.3.2.6 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "title": "Kuvakirjan kuva, teksti ja ääni",
+     "line": "ESI.4.3.2.7 ESI.2.5.4.3"
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "title": "Oma elokuva kuva kuvalta",
+     "line": "ESI.4.3.2.6 ESI.4.3.1.13 ESI.4.3.3.5"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Opetan leikin kaverille",
+     "line": "ESI.4.3.2.3 ESI.4.3.2.2"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-lukemaan",
+   "slug": "luen-omia-sanoja-esiopetus",
+   "title": "Luetaan yhdessä ja omin päin",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lukuleikit esiopetuksessa | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sana- ja kuvakortteja, äänteet laatikoihin, yksi vai monta, muistipeli ja kuvabingo kiinnostuneille.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:word-picture-match",
+     "id": "kuvakortit-ja-sanakortit",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "title": "Kuvakortit ja sanakortit",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "aanteet-laatikoihin",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "title": "Äänteet laatikoihin",
+     "line": "ESI.4.3.2.9 ESI.4.3.2.11"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "kuvamuistipeli-sana-ja-kuva",
+     "types": [
+      "K-542"
+     ],
+     "title": "Kuvamuistipeli: sana ja kuva",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.12"
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-288",
+      "K-306"
+     ],
+     "title": "Yksi vai monta? Lue ja valitse",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.4"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "kuvabingo",
+     "types": [
+      "K-569",
+      "K-574"
+     ],
+     "title": "Kuvabingo",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.12"
+    }
+   ]
+  },
+  {
+   "id": "fik-kie-eskarikirja",
+   "slug": "eskarikirja-esiopetuksen-paattyessa",
+   "title": "Minun eskarikirjani",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Eskarikirja esiopetuksen päättyessä | Toimintatuokiot",
+   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa esiopetuksen lopussa: minä osaan, oma kuvasanakirja, väritettävä pikkukirja ja eskarikirjan esittely.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "mina-osaan",
+     "types": [
+      "K-345"
+     ],
+     "title": "Minä osaan!",
+     "line": "ESI.2.5.1.5 ESI.4.3.2.3"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "oma-kuvasanakirjani",
+     "types": [
+      "K-544"
+     ],
+     "title": "Oma kuvasanakirjani",
+     "line": "ESI.4.3.2.11 ESI.4.3.2.10"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "varitan-ja-luen-oman-pikkukirjan",
+     "types": [
+      "K-630"
+     ],
+     "title": "Väritän ja luen oman pikkukirjan",
+     "line": "ESI.4.3.2.12 ESI.4.3.2.7"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Esittelemme eskarikirjamme",
+     "line": "ESI.4.3.2.3 ESI.2.5.1.5 ESI.4.3.1.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "fik-kie-kuuntelu",
+   "fik-kie-nimi",
+   "fik-kie-lorut",
+   "fik-kie-kyna",
+   "fik-kie-tavut",
+   "fik-kie-sadut",
+   "fik-kie-kirjat",
+   "fik-kie-sanat",
+   "fik-kie-kielet",
+   "fik-kie-kertominen",
+   "fik-kie-aanteet",
+   "fik-kie-kirjaimet",
+   "fik-kie-leikkikirjoitus",
+   "fik-kie-tieto",
+   "fik-kie-ilmaisu",
+   "fik-kie-lukemaan",
+   "fik-kie-eskarikirja"
+  ]
+ }
+}

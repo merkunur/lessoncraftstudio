@@ -3146,3 +3146,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - About 75 teacher pages of checks no longer spill a row or two onto a page of their own (`build-teacher-pages.js`, all six languages); 14 Norwegian headings start with a capital letter.
 - Held: 15 pages about Sami life and minorities, until a member of the group has read them.
 - Last French point: 224 of the oldest pages printed "Prénom:" without the French space and "Made with"; renewed, 52 guides and 37 substitute lessons built again. All replaced page versions deleted on the server (145 GB) and on the PC.
+
+## 2026-12-24 (2) — GOOGLE VISIBILITY, the three steps (after the four languages were closed)
+
+- Full backup on the PC first: 264,967 of 264,967 pages, 200 GB; the November base and its four increments are gone.
+- Step 1 live: robots.txt closes 202,757 of 208,107 noindex copies to Googlebot and Bingbot (the other 5,350 carry a code that a page for search shares); 0 pages for search closed. Renewed hourly and at every deploy.
+- Step 2 live: 220 series of picture variants (9,985 worksheet pages without a search visitor) left the sitemap (57,813 → 47,828 addresses) and say noindex, follow. Undo: `frontend/content/seo-merged-series.json`.
+- Step 3 live: 284 worksheet, 335 topic and 34 activity pages at positions 4-10 are linked first by their related pages. Typical links from other worksheet pages, estimated on every fourth page: Italian 128 (other pages 16), Swedish 400 (12).
+- Topic headings and titles: correct grammar in 10 languages, 141 type names without English-style capitals.
+- Starting figures to compare with (crawl report 10-24 Dec): 169,048 Googlebot requests, 53 % on copies, 20 % on sitemap addresses, 13,521 sitemap pages fetched. Clicks a day: Sept 286, Oct 418, Nov 763, first days of Dec 923. **Next crawl report: about 7 January 2027**; the clicks need 4-8 weeks. Next round of the lists: after a new Search Console export in mid-January.
+- Open: tool and maker pages at positions 4-10 (84) get no extra links yet; the introduction sentences of the topic pages put type names into a fixed sentence, which can read stiffly outside English.

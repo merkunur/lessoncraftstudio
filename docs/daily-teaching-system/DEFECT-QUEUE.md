@@ -45,6 +45,9 @@ One line per defect: language · page or picture · what is wrong · the correct
 ## 7. Search only
 - all · G1-110 "Domino Math" has `arrays-multiplication` in its address. Content right; advice: leave it.
 
+- all but en · topic pages: introduction, questions and automatic descriptions put a type name into a fixed sentence ("fiches de {name} pour {grade}");
+  names that are a phrase or a verb read wrongly there (messages `topicPage.intersection`, `topicFaq`). Headings and titles were corrected on 24 December.
+
 ## 8. For the sessions of fi, da, it, es, pt
 - da · G2-332: "vandpyt" has no picture any more, levels 1 and 2 do not build.
 - es · palabras-que-riman-k352: description too short.

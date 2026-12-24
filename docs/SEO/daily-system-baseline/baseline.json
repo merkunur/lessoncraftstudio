@@ -1,15 +1,15 @@
 {
- "captured": "2026-12-24T07:14:59.653Z",
+ "captured": "2026-12-24T15:17:45.724Z",
  "via": "origin 127.0.0.1",
  "shards": {
   "/sitemap/0.xml": 4930,
   "/sitemap/1.xml": 4862,
   "/sitemap/2.xml": 952,
   "/sitemap/3.xml": 6855,
-  "/sitemap/4.xml": 9291,
-  "/sitemap/5.xml": 8909,
-  "/sitemap/6.xml": 9202,
-  "/sitemap/7.xml": 9125,
+  "/sitemap/4.xml": 6738,
+  "/sitemap/5.xml": 6465,
+  "/sitemap/6.xml": 6652,
+  "/sitemap/7.xml": 6687,
   "/sitemap/8.xml": 1996,
   "/sitemap/9.xml": 1044,
   "/sitemap/10.xml": 647
@@ -271,8 +271,8 @@
   "https://www.lessoncraftstudio.com/fr/decks/logique-visuelle-g3350/": {
    "status": 200,
    "location": null,
-   "title": "Faire l'équilibre — CE2 — à imprimer (PDF gratuit)",
-   "description": "Fiche imprimable gratuite : Faire l'équilibre Fiche d'exercices pour CE2. Les deux côtés doivent peser pareil. Écris le nombre manquant. Télécharger le PDF gratuit.",
+   "title": "Faire l’équilibre – CE2",
+   "description": "Faire l’équilibre. Fiche d’exercices à imprimer pour le CE2. Les deux côtés doivent peser pareil. Écris le nombre manquant.",
    "canonical": "https://www.lessoncraftstudio.com/fr/decks/logique-visuelle-g3350/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
    "xRobotsTag": null,
@@ -347,8 +347,8 @@
   "https://www.lessoncraftstudio.com/nl/decks/natuur-sorteren-k204-3/": {
    "status": 200,
    "location": null,
-   "title": "Huisdieren en wilde dieren — Kleuters — Set 3 — printen (PDF gratis)",
-   "description": "Gratis printbaar Huisdieren en wilde dieren Werkblad voor Kleuters. Trek een lijn van elk dier naar de groep waar het bij hoort. Download de gratis PDF (Set 3).",
+   "title": "Huisdieren en wilde dieren – Kleuters – blad 3",
+   "description": "Huisdieren en wilde dieren (blad 3). Werkblad om te printen voor kleuters. Download de pdf, klaar voor de klas. Voor in de klas en om thuis te oefenen.",
    "canonical": "https://www.lessoncraftstudio.com/nl/decks/natuur-sorteren-k204-3/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
    "xRobotsTag": null,
@@ -373,8 +373,8 @@
   "https://www.lessoncraftstudio.com/no/decks/bildeordforraad-k225-5/": {
    "status": 200,
    "location": null,
-   "title": "Koble ord til bilde — Skolestart — Sett 5 — til utskrift (PDF gratis)",
-   "description": "Gratis utskrivbart Koble ord til bilde Arbeidsark for Skolestart. Tegn en strek fra hvert ord til bildet det viser. Last ned PDF gratis (Sett 5).",
+   "title": "Koble ord til bilde – Skolestart – ark 5",
+   "description": "Koble ord til bilde (ark 5). Arbeidsark til utskrift for skolestart. Last ned som PDF, klar til kopiering. Til bruk på skolen og hjemme.",
    "canonical": "https://www.lessoncraftstudio.com/no/decks/bildeordforraad-k225-5/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
    "xRobotsTag": null,
@@ -826,8 +826,8 @@
   "https://www.lessoncraftstudio.com/nl/decks/visuele-waarneming-speelgoed-k062/": {
    "status": 200,
    "location": null,
-   "title": "Vind de tweelingen — Speelgoed — Kleuters — printen (PDF gratis)",
-   "description": "Gratis printbaar Vind de tweelingen Werkblad (Speelgoed) voor Kleuters. Twee plaatjes zijn precies gelijk. Zoek ze en omcirkel ze allebei. Download de gratis PDF.",
+   "title": "Zoek de tweelingen – Speelgoed – Kleuters",
+   "description": "Zoek de tweelingen (thema: speelgoed). Werkblad om te printen voor kleuters. Download de pdf, klaar voor de klas. Voor in de klas en om thuis te oefenen.",
    "canonical": "https://www.lessoncraftstudio.com/nl/decks/visuele-waarneming-speelgoed-k062/",
    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
    "xRobotsTag": null,
@@ -956,13 +956,13 @@
   "https://www.lessoncraftstudio.com/da/topic/bornehaveklasse/manglende-brikker": {
    "status": 200,
    "location": null,
-   "title": "Manglende Brikker-arbejdsark — Børnehaveklasse · LessonCraftStudio",
+   "title": "Manglende brikker: arbejdsark — Børnehaveklasse · LessonCraftStudio",
    "description": "Børnehaveklasse-manglende-stykker-arbejdsark øver visuel komplettering på det niveau, børnehaveklasse-børn kan håndtere — lige former, entydige mål, små…",
    "canonical": "https://www.lessoncraftstudio.com/da/topic/bornehaveklasse/manglende-brikker",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Børnehaveklasse · Manglende Brikker",
+   "h1": "Børnehaveklasse · Manglende brikker",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/topic/bornehaveklasse/manglende-brikker",
     "de https://www.lessoncraftstudio.com/de/topic/kindergarten/was-fehlt",
@@ -1008,7 +1008,7 @@
   "https://www.lessoncraftstudio.com/de/topic/kindergarten/bildpfad": {
    "status": 200,
    "location": null,
-   "title": "Bildpfad-Arbeitsblätter — Kindergarten · LessonCraftStudio",
+   "title": "Bildpfad: Arbeitsblätter — Kindergarten · LessonCraftStudio",
    "description": "Bildpfad-Arbeitsblätter geben Kindergartenkindern eine ruhige Aufgabe zum genauen Hinsehen: Das Kind zeichnet Feld für Feld einen Weg über ein Gitter…",
    "canonical": "https://www.lessoncraftstudio.com/de/topic/kindergarten/bildpfad",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
@@ -1032,7 +1032,7 @@
   "https://www.lessoncraftstudio.com/de/topic/tiere/subtraktion": {
    "status": 200,
    "location": null,
-   "title": "Subtraktion-Arbeitsblätter — Tiere · LessonCraftStudio",
+   "title": "Subtraktion: Arbeitsblätter — Tiere · LessonCraftStudio",
    "description": "Mit diesen Arbeitsblättern zur Subtraktion mit Tieren wird das Wegnehmen freundlich: Kinder sehen eine Gruppe Tiere, streichen die durch, die weggehen…",
    "canonical": "https://www.lessoncraftstudio.com/de/topic/tiere/subtraktion",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
@@ -1110,7 +1110,7 @@
   "https://www.lessoncraftstudio.com/es/topic/animales/resta": {
    "status": 200,
    "location": null,
-   "title": "Hojas de trabajo de Resta — Animales · LessonCraftStudio",
+   "title": "Hojas de trabajo de resta — Animales · LessonCraftStudio",
    "description": "Estas fichas de restas con tema de Animales hacen amable el quitar: el niño ve un grupo de animales, tacha los que se van y cuenta los que quedan, antes…",
    "canonical": "https://www.lessoncraftstudio.com/es/topic/animales/resta",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
@@ -1344,13 +1344,13 @@
   "https://www.lessoncraftstudio.com/nl/topic/dieren/meer-minder": {
    "status": 200,
    "location": null,
-   "title": "Werkbladen voor Meer Of Minder — Dieren · LessonCraftStudio",
+   "title": "Werkbladen voor meer of minder — Dieren · LessonCraftStudio",
    "description": "Meer-minder-werkbladen met dierenthema vragen kinderen hoeveelheden vertrouwde wezens te vergelijken — drie schapen of vijf schapen — en te beslissen…",
    "canonical": "https://www.lessoncraftstudio.com/nl/topic/dieren/meer-minder",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Dieren · Meer Of Minder",
+   "h1": "Dieren · Meer of minder",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/topic/dyr/mere-mindre",
     "de https://www.lessoncraftstudio.com/de/topic/tiere/mehr-weniger",
@@ -1474,13 +1474,13 @@
   "https://www.lessoncraftstudio.com/pt/topic/educacao-infantil-pre-escola-5-7-anos/adicao-com-codigo": {
    "status": 200,
    "location": null,
-   "title": "Atividades de Adição Com Código · LessonCraftStudio",
+   "title": "Atividades de adição com código · LessonCraftStudio",
    "description": "As atividades de Adição Com Código para educação infantil pré-escola (5-7 anos) trazem um quê de mistério à matemática inicial: a criança associa símbolos…",
    "canonical": "https://www.lessoncraftstudio.com/pt/topic/educacao-infantil-pre-escola-5-7-anos/adicao-com-codigo",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Educação infantil (pré-escola, 5-7 anos) · Adição Com Código",
+   "h1": "Educação infantil (pré-escola, 5-7 anos) · Adição com código",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/topic/bornehaveklasse/kodeaddition",
     "de https://www.lessoncraftstudio.com/de/topic/kindergarten/code-addition",
@@ -1890,13 +1890,13 @@
   "https://www.lessoncraftstudio.com/fr/topic/soleil-terre-lune-planetes": {
    "status": 200,
    "location": null,
-   "title": "Fiches de le soleil, la lune et les planètes · LessonCraftStudio",
+   "title": "Le Soleil, la Lune et les planètes : fiches · LessonCraftStudio",
    "description": "Le Soleil, la Terre et la Lune en fiches gratuites : vrai pour quel astre, phases de la Lune, jour et nuit et planètes du système solaire dans l’ordre. Du CP au CE2.",
    "canonical": "https://www.lessoncraftstudio.com/fr/topic/soleil-terre-lune-planetes",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Fiches de le soleil, la lune et les planètes",
+   "h1": "Le Soleil, la Lune et les planètes : fiches",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/topic/solsystemet",
     "de https://www.lessoncraftstudio.com/de/topic/sonne-mond-und-planeten",
@@ -2205,22 +2205,14 @@
    "title": "Gør billedet helt – Rundt i huset | opgaver til print PDF gratis · LessonCraftStudio",
    "description": "Gør billedet helt – Rundt i huset. Forbind de to halvdele til et helt billede. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/match-skygger-gor-hel-rundt-i-huset-0407",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Gør billedet helt: ting – opgave til børnehaveklassen",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/match-skygger-gor-hel-rundt-i-huset-0407",
-    "de https://www.lessoncraftstudio.com/de/worksheets/schatten-zuordnen-ganz-machen-rund-ums-haus-0b22",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdista-varjot-tee-kokonaiseksi-kodin-ymparilla-24d7",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/apparier-les-ombres-complete-autour-de-la-maison-eeb1",
-    "it https://www.lessoncraftstudio.com/it/worksheets/abbina-le-ombre-completa-in-giro-per-casa-3c68",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/schaduw-koppelen-maak-het-heel-rond-het-huis-f24f",
-    "no https://www.lessoncraftstudio.com/no/worksheets/match-skygger-gjor-hel-rundt-i-huset-fbe3",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pareamento-de-sombras-complete-pela-casa-5d83",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/matcha-skuggor-gor-hel-runt-huset-73d5"
+    "da https://www.lessoncraftstudio.com/da/worksheets/match-skygger-gor-hel-rundt-i-huset-0407"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/worksheets/subtraktion-blandet-havliv-e508": {
    "status": 200,
@@ -2228,25 +2220,14 @@
    "title": "Minusopgaver til 10 uden tierovergang – Havliv | til print PDF gratis · LessonCraftStudio",
    "description": "Minusopgaver til 10 uden tierovergang – Havliv. Regn minusstykkerne og skriv svaret. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/subtraktion-blandet-havliv-e508",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Minusopgaver til 10: havdyr – blandede opgaver til 1. klasse",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/subtraktion-blandet-havliv-e508",
-    "de https://www.lessoncraftstudio.com/de/worksheets/subtraktion-gemischt-meeresleben-d605",
-    "en https://www.lessoncraftstudio.com/en/worksheets/subtraction-mixed-ocean-life",
-    "es https://www.lessoncraftstudio.com/es/worksheets/resta-mixto-vida-marina-1507",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/vahennyslasku-sekoitettu-merielama-e501",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/soustraction-mixte-vie-oceanique-f2d3",
-    "it https://www.lessoncraftstudio.com/it/worksheets/sottrazione-misto-vita-oceanica-1b49",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/aftrekken-gemengd-oceaanleven-f89c",
-    "no https://www.lessoncraftstudio.com/no/worksheets/subtraksjon-blandet-havliv-3647",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/subtracao-misto-vida-marinha-e86c",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/subtraktion-blandat-havsliv-30d4",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/subtraction-mixed-ocean-life"
+    "da https://www.lessoncraftstudio.com/da/worksheets/subtraktion-blandet-havliv-e508"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/worksheets/mathe-arbeitsblatt-zootiere": {
    "status": 200,
@@ -2266,8 +2247,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/matematiikkatehtava-3-symbolia-yht-vahen-elaintarhan-elaimet-c7fd",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/fiche-de-mathematiques-3-symboles-add-sous-animaux-du-zoo-dc29",
     "it https://www.lessoncraftstudio.com/it/worksheets/scheda-di-matematica-3-simboli-add-sott-animali-dello-zoo-2c46",
-    "no https://www.lessoncraftstudio.com/no/worksheets/matteark-3-symboler-add-sub-dyrehagedyr-84eb",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/atividade-de-matematica-3-simbolos-soma-sub-animais-do-zoologico-bea7",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/math-worksheet-zoo-animals"
    ],
    "inShard": true
@@ -2283,15 +2262,11 @@
    "h1Count": 1,
    "h1": "Wörter schreiben mit Bäumen, Christbaumkugeln und Weihnachtsstrümpfen – Arbeitsblatt für die 1. Klasse",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/gaet-ordet-normal-jul-46cc",
     "de https://www.lessoncraftstudio.com/de/worksheets/wort-raten-normal-weihnachten-acb4",
-    "es https://www.lessoncraftstudio.com/es/worksheets/adivina-la-palabra-normal-navidad-234e",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/arvaa-sana-normaali-joulu-d3f0",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/devine-le-mot-normal-noel-5e8a",
     "it https://www.lessoncraftstudio.com/it/worksheets/indovina-la-parola-normale-natale-9e67",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/woord-raden-normaal-kerstmis-6843",
     "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-normal-jul-6795",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adivinhe-a-palavra-normal-natal-7e54",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/gissa-ordet-normal-jul-63d9"
    ],
    "inShard": true
@@ -2334,16 +2309,9 @@
    "h1": "AABB Pattern with Community Helpers",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-aabb-erhverv-9fb0",
-    "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-aabb-berufe-837b",
     "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aabb-occupations",
     "es https://www.lessoncraftstudio.com/es/worksheets/tren-de-patrones-aabb-ocupaciones-fe63",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-aabb-ammatit-3621",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-aabb-metiers-a511",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-aabb-professioni-e0cf",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-aabb-beroepen-90f1",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-aabb-yrker-216d",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-aabb-profissoes-d767",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-aabb-yrken-79d8",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aabb-occupations"
    ],
    "inShard": true
@@ -2354,23 +2322,14 @@
    "title": "Escribe la Palabra para Primer Grado – Accesorios | PDF · LessonCraftStudio",
    "description": "Escribe la Palabra para Primer Grado con Accesorios. Lenguaje y comunicación: escribe la palabra correcta. Hojas de trabajo gratis para imprimir en PDF.",
    "canonical": "https://www.lessoncraftstudio.com/es/worksheets/adivina-la-palabra-normal-accesorios-77fc",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Completa la palabra letra por letra: accesorios",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/gaet-ordet-normal-tilbehor-43c2",
-    "de https://www.lessoncraftstudio.com/de/worksheets/wort-raten-normal-accessoires-874b",
-    "es https://www.lessoncraftstudio.com/es/worksheets/adivina-la-palabra-normal-accesorios-77fc",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/arvaa-sana-normaali-asusteet-79e1",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/devine-le-mot-normal-accessoires-ee25",
-    "it https://www.lessoncraftstudio.com/it/worksheets/indovina-la-parola-normale-accessori-bd1e",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/woord-raden-normaal-accessoires-4a2f",
-    "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-normal-tilbehor-7718",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adivinhe-a-palavra-normal-acessorios-0a76",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/gissa-ordet-normal-tillbehor-37f0"
+    "es https://www.lessoncraftstudio.com/es/worksheets/adivina-la-palabra-normal-accesorios-77fc"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/worksheets/portugues-sopa-de-letras-navidad-5877": {
    "status": 200,
@@ -2406,9 +2365,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/arvaa-sana-helppo-ruumiinosat-876f",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/devine-le-mot-facile-parties-du-corps-aa54",
     "it https://www.lessoncraftstudio.com/it/worksheets/indovina-la-parola-facile-parti-del-corpo-957f",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/woord-raden-makkelijk-lichaamsdelen-fe4b",
-    "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-lett-kroppsdeler-51d6",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adivinhe-a-palavra-facil-partes-do-corpo-3a1f",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/gissa-ordet-latt-kroppsdelar-0026",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/word-guess-easy-body-parts"
    ],
@@ -2420,14 +2376,14 @@
    "title": "Lajittele kuvat – Metsän eläimet ja Dinosaurukset | ilmaisia tulostettavia tehtäviä · LessonCraftStudio",
    "description": "Lajittele kuvat – Metsän eläimet ja Dinosaurukset. Lajittele kuvat oikeisiin ryhmiin. Ilmaisia tulostettavia tehtäviä (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/fi/worksheets/lajittele-kuvat-forest-creatures-vs-dinosaurs-0dbb",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Lajittele kuvat: Metsän eläimet ja Dinosaurukset – esikouluikäisille",
    "hreflang": [
     "fi https://www.lessoncraftstudio.com/fi/worksheets/lajittele-kuvat-forest-creatures-vs-dinosaurs-0dbb"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-kuva-numero-leipomo-efe6": {
    "status": 200,
@@ -2440,16 +2396,12 @@
    "h1Count": 1,
    "h1": "Kuvat ja luku yhteen: Leipomo – 1. luokan oppilaille",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/addition-billede-tal-bageri-65d8",
-    "de https://www.lessoncraftstudio.com/de/worksheets/addition-bild-zahl-backerei-3aa9",
     "en https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-bakery",
     "es https://www.lessoncraftstudio.com/es/worksheets/suma-imagen-numero-panaderia-26fb",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-kuva-numero-leipomo-efe6",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-boulangerie-0aa3",
     "it https://www.lessoncraftstudio.com/it/worksheets/addizione-immagine-numero-panetteria-f3d3",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/optellen-beeld-getal-bakkerij-f7a0",
     "no https://www.lessoncraftstudio.com/no/worksheets/addisjon-bilde-tall-bakeri-02f6",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adicao-imagem-numero-padaria-63b5",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/addition-bild-nummer-bageri-7dfd",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-bakery"
    ],
@@ -2491,7 +2443,6 @@
    "h1": "Trier les images : Animaux et Meubles – fiche pour la maternelle",
    "hreflang": [
     "en https://www.lessoncraftstudio.com/en/worksheets/picture-sort-animals-vs-furniture",
-    "es https://www.lessoncraftstudio.com/es/worksheets/clasificar-imagenes-animals-vs-furniture-b9b1",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trier-les-images-animals-vs-furniture-ced4",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/beelden-sorteren-animals-vs-furniture-167b",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/ordenar-imagens-animals-vs-furniture-4c62",
@@ -2529,25 +2480,14 @@
    "title": "Il treno dei modelli ABC – Mobili | schede da stampare PDF gratis · LessonCraftStudio",
    "description": "Il treno dei modelli ABC – Mobili. Osserva la sequenza e completa il treno. Schede gratis da stampare in PDF.",
    "canonical": "https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abc-mobili-352b",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Treno dei modelli ABC: mobili – per la scuola dell&#39;infanzia",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-abc-mobler-26c2",
-    "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-abc-mobel-ce05",
-    "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-abc-furniture",
-    "es https://www.lessoncraftstudio.com/es/worksheets/tren-de-patrones-abc-muebles-fe63",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-abc-huonekalut-1646",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-abc-meubles-620a",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abc-mobili-352b",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-abc-meubels-9f2f",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-abc-mobler-ea62",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-abc-moveis-6208",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-abc-mobler-7eee",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-abc-furniture"
+    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abc-mobili-352b"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/worksheets/maanden-van-het-jaar-op-volgorde": {
    "status": 200,
@@ -2586,12 +2526,7 @@
    "h1Count": 1,
    "h1": "Voorzetsels kiezen met insecten – werkblad voor groep 3 (meerkeuze)",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/praepositioner-flervalg-insekter-og-kryb-502e",
     "en https://www.lessoncraftstudio.com/en/worksheets/prepositions-multiplechoice-insects-and-bugs",
-    "es https://www.lessoncraftstudio.com/es/worksheets/preposiciones-opcion-multiple-insectos-y-bichos-e7ce",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/prepositiot-monivalinta-hyonteiset-ja-otokat-e3b2",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/prepositions-choix-multiple-insectes-et-bestioles-b436",
-    "it https://www.lessoncraftstudio.com/it/worksheets/preposizioni-scelta-multipla-insetti-e-scarafaggi-22b7",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/voorzetsels-meerkeuze-insecten-en-beestjes-8f90",
     "no https://www.lessoncraftstudio.com/no/worksheets/preposisjoner-flervalg-insekter-og-kryp-5766",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/preposicoes-multipla-escolha-insetos-e-bichos-bcc3",
@@ -2605,24 +2540,14 @@
    "title": "Manglende bokstaver 2. trinn korte ord – Gårdsdyr | oppgaver for barn til utskrift PDF gratis · LessonCraftStudio",
    "description": "Manglende bokstaver 2. trinn korte ord – Gårdsdyr. Skriv de manglende bokstavene og gjør ordet ferdig. Gratis arbeidsark til utskrift (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-lett-gardsdyr-1ec1",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Manglende bokstaver: korte ord med gårdsdyr – oppgaver til 2. trinn",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/gaet-ordet-let-bondegardsdyr-b4a6",
-    "de https://www.lessoncraftstudio.com/de/worksheets/wort-raten-leicht-bauernhoftiere-c37d",
-    "en https://www.lessoncraftstudio.com/en/worksheets/word-guess-easy-farm-animals",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/arvaa-sana-helppo-maatilan-elaimet-35f8",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/devine-le-mot-facile-animaux-de-la-ferme-92e8",
-    "it https://www.lessoncraftstudio.com/it/worksheets/indovina-la-parola-facile-animali-della-fattoria-64f7",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/woord-raden-makkelijk-boerderijdieren-626a",
-    "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-lett-gardsdyr-1ec1",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adivinhe-a-palavra-facil-animais-da-fazenda-0e67",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/gissa-ordet-latt-bondgardsdjur-04a8",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/word-guess-easy-farm-animals"
+    "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-lett-gardsdyr-1ec1"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/no/worksheets/regnefortellinger-addisjon": {
    "status": 200,
@@ -2663,16 +2588,13 @@
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/bingo-rundt-i-huset-e521",
     "de https://www.lessoncraftstudio.com/de/worksheets/bingo-rund-ums-haus-e331",
-    "en https://www.lessoncraftstudio.com/en/worksheets/bingo-around-the-house-kindergarten",
-    "es https://www.lessoncraftstudio.com/es/worksheets/bingo-alrededor-de-la-casa-98be",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/bingo-kodin-ymparilla-296a",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/loto-autour-de-la-maison-ac7a",
     "it https://www.lessoncraftstudio.com/it/worksheets/bingo-in-giro-per-casa-3305",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/bingo-rond-het-huis-9e71",
     "no https://www.lessoncraftstudio.com/no/worksheets/bingo-rundt-i-huset-a67e",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/bingo-pela-casa-d174",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/bingo-runt-huset-49d1",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/bingo-around-the-house-kindergarten"
+    "sv https://www.lessoncraftstudio.com/sv/worksheets/bingo-runt-huset-49d1"
    ],
    "inShard": true
   },
@@ -2713,16 +2635,13 @@
    "h1Count": 1,
    "h1": "Blandad addition med verktyg – arbetsblad för årskurs 1",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/addition-blandet-vaerktoj-64b1",
     "de https://www.lessoncraftstudio.com/de/worksheets/addition-gemischt-werkzeuge-31c7",
     "en https://www.lessoncraftstudio.com/en/worksheets/addition-mixed-tools",
     "es https://www.lessoncraftstudio.com/es/worksheets/suma-mixto-herramientas-a45b",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-sekoitettu-tyokalut-208b",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-mixte-outils-8081",
     "it https://www.lessoncraftstudio.com/it/worksheets/addizione-misto-attrezzi-c378",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/optellen-gemengd-gereedschap-b814",
     "no https://www.lessoncraftstudio.com/no/worksheets/addisjon-blandet-verktoy-fb63",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adicao-misto-ferramentas-3ea9",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/addition-blandat-verktyg-5337",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/addition-mixed-tools"
    ],
@@ -2734,20 +2653,14 @@
    "title": "Blommor Fler eller färre med bilder och tal – Förskola | skriva ut PDF gratis · LessonCraftStudio",
    "description": "Fler eller färre med bilder och tal, förskolan: blommor. Jämför bilderna med talet: fler, färre eller lika många? Arbetsblad som PDF med facit.",
    "canonical": "https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-nummer-blommor-2f5c",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Fler eller färre med blommor – arbetsblad för förskolan",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/mere-mindre-billede-tal-blomster-47f6",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/enemman-vahemman-kuva-numero-kukat-528b",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/plus-ou-moins-image-nombre-fleurs-959b",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/meer-minder-beeld-getal-bloemen-2b08",
-    "no https://www.lessoncraftstudio.com/no/worksheets/mer-mindre-bilde-tall-blomster-1f6b",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/mais-ou-menos-imagem-numero-flores-8f6f",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-nummer-blommor-2f5c"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/worksheets/4-tabellen": {
    "status": 200,
@@ -2781,22 +2694,14 @@
    "title": "To manglende brikker – Dinosaurer | opgaver til print PDF gratis · LessonCraftStudio",
    "description": "To manglende brikker – Dinosaurer. Find de to brikker, der mangler. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-2-manglende-brikker-dinosaurer-e30b",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "De manglende brikker: dinosaurer – opgave til børnehaveklassen",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-2-manglende-brikker-dinosaurer-e30b",
-    "de https://www.lessoncraftstudio.com/de/worksheets/was-fehlt-2-fehlende-teile-dinosaurier-163f",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/puuttuvat-palat-2-puuttuvaa-palaa-dinosaurukset-972e",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/pieces-manquantes-2-pieces-manquantes-dinosaures-a4d9",
-    "it https://www.lessoncraftstudio.com/it/worksheets/pezzi-mancanti-2-pezzi-mancanti-dinosauri-4c39",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/ontbrekende-stukken-2-ontbrekende-stukjes-dinosaurussen-a75f",
-    "no https://www.lessoncraftstudio.com/no/worksheets/manglende-brikker-2-manglende-brikker-dinosaurer-bf9c",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pecas-faltantes-2-pecas-faltando-dinossauros-1cd9",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/saknade-bitar-2-saknade-bitar-dinosaurier-66f1"
+    "da https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-2-manglende-brikker-dinosaurer-e30b"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/worksheets/spoerg-om-billedet-hvorfor-og-hvordan": {
    "status": 200,
@@ -2835,14 +2740,11 @@
    "h1Count": 1,
    "h1": "Zahlenpuzzle zum Addieren mit Hemden, Socken und Hüten – für die 1. Klasse",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/matematikpuslespil-addition-toj-c402",
     "de https://www.lessoncraftstudio.com/de/worksheets/mathe-raetsel-addition-kleidung-814e",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/matematiikkapulma-yhteenlasku-vaatteet-7b56",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/puzzle-mathematique-addition-vetements-1b10",
     "it https://www.lessoncraftstudio.com/it/worksheets/puzzle-matematico-addizione-abbigliamento-c886",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/rekenpuzzel-optellen-kleding-f1e4",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/quebra-cabeca-matematico-soma-roupas-319f",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/mattepussel-addition-klader-1584"
+    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/quebra-cabeca-matematico-soma-roupas-319f"
    ],
    "inShard": true
   },
@@ -2888,7 +2790,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-esineet-naen-naen-metsan-elaimet-63b0",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-les-objets-je-vois-je-vois-creatures-de-la-foret-f4c0",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/objecten-zoeken-ik-zie-ik-zie-boswezens-a437",
-    "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-skogsdyr-60bb",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/encontre-os-objetos-vejo-vejo-criaturas-da-floresta-21b9",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/hitta-foremalen-jag-ser-jag-ser-skogsdjur-d2f8",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/find-objects-i-spy-forest-creatures-3075"
@@ -2932,15 +2833,10 @@
    "h1Count": 1,
    "h1": "Mapa del tesoro: la primavera – arriba, abajo, derecha, izquierda",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/skattejagt-op-ned-venstre-hojre-forar-a68a",
     "de https://www.lessoncraftstudio.com/de/worksheets/schatzsuche-fruhling",
     "en https://www.lessoncraftstudio.com/en/worksheets/treasure-hunt-spring",
     "es https://www.lessoncraftstudio.com/es/worksheets/busqueda-del-tesoro-primavera",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/aarteenetsinta-ylos-alas-vasen-oikea-kevat-e976",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/chasse-au-tresor-haut-bas-gauche-droite-printemps-c9e6",
-    "it https://www.lessoncraftstudio.com/it/worksheets/caccia-al-tesoro-su-giu-sinistra-destra-primavera-412a",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/schatzoektocht-op-neer-links-rechts-lente-c792",
-    "no https://www.lessoncraftstudio.com/no/worksheets/skattejakt-opp-ned-venstre-hoyre-var-c5f1",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/skattjakt-upp-ner-vanster-hoger-var-195f",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/treasure-hunt-spring"
    ],
@@ -2983,13 +2879,10 @@
    "h1Count": 1,
    "h1": "Enemmän vai vähemmän: Lemmikit – esikouluikäisille",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/mere-mindre-billede-tal-kaeledyr-0dcc",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/enemman-vahemman-kuva-numero-lemmikit-e584",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/plus-ou-moins-image-nombre-animaux-de-compagnie-c908",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/meer-minder-beeld-getal-huisdieren-e922",
     "no https://www.lessoncraftstudio.com/no/worksheets/mer-mindre-bilde-tall-kjaeledyr-9fa3",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/mais-ou-menos-imagem-numero-animais-de-estimacao-9987",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-nummer-husdjur-ba77"
+    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/mais-ou-menos-imagem-numero-animais-de-estimacao-9987"
    ],
    "inShard": true
   },
@@ -3025,25 +2918,14 @@
    "title": "Insectes et bestioles addition exercices pdf – CP · LessonCraftStudio",
    "description": "Additions avec images et nombres pour le CP : insectes et bestioles. L&#39;enfant compte les images, ajoute le nombre et écrit le total, jusqu&#39;à 10.",
    "canonical": "https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-insectes-et-bestioles-17ff",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Additions CP : Insectes et bestioles – fiche à imprimer",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/addition-billede-tal-insekter-og-kryb-5c74",
-    "de https://www.lessoncraftstudio.com/de/worksheets/addition-bild-zahl-insekten-und-kafer-e821",
-    "en https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-insects-and-bugs",
-    "es https://www.lessoncraftstudio.com/es/worksheets/suma-imagen-numero-insectos-y-bichos-c16e",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-kuva-numero-hyonteiset-ja-otokat-1418",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-insectes-et-bestioles-17ff",
-    "it https://www.lessoncraftstudio.com/it/worksheets/addizione-immagine-numero-insetti-e-scarafaggi-5c73",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/optellen-beeld-getal-insecten-en-beestjes-a8b7",
-    "no https://www.lessoncraftstudio.com/no/worksheets/addisjon-bilde-tall-insekter-og-kryp-f8f8",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adicao-imagem-numero-insetos-e-bichos-2377",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/addition-bild-nummer-insekter-och-kryp-0d44",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-insects-and-bugs"
+    "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-insectes-et-bestioles-17ff"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fr/worksheets/mots-meles-animaux-3654": {
    "status": 200,
@@ -3081,7 +2963,6 @@
    "h1": "Cherche et compte : Animaux du zoo – fiche pour la maternelle",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/find-og-tael-skjulte-genstande-zoodyr-1b1f",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-ja-laske-piilotetut-esineet-elaintarhan-elaimet-65b6",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-et-compte-objets-caches-animaux-du-zoo-28eb",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/zoek-en-tel-verborgen-objecten-dierentuindieren-6ce0",
     "no https://www.lessoncraftstudio.com/no/worksheets/finn-og-tell-skjulte-gjenstander-dyrehagedyr-1b61",
@@ -3120,25 +3001,14 @@
    "title": "Il treno dei modelli ABB – Colori | schede da stampare PDF gratis · LessonCraftStudio",
    "description": "Il treno dei modelli ABB – Colori. Osserva la sequenza e completa il treno. Schede gratis da stampare in PDF.",
    "canonical": "https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abb-colori-3d9f",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Treno dei modelli ABB: colori – per la scuola dell&#39;infanzia",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-abb-farver-5e3a",
-    "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-abb-farben-1d6c",
-    "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-abb-colors",
-    "es https://www.lessoncraftstudio.com/es/worksheets/tren-de-patrones-abb-colores-fe63",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-abb-varit-4863",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-abb-couleurs-0dde",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abb-colori-3d9f",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-abb-kleuren-f68b",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-abb-farger-2e02",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-abb-cores-ee63",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-abb-farger-10cb",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-abb-colors"
+    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-abb-colori-3d9f"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-desserts-en-snoep-806e": {
    "status": 200,
@@ -3146,25 +3016,14 @@
    "title": "Werkbladen Beginletters – Desserts en snoep | printen PDF gratis · LessonCraftStudio",
    "description": "Beginletters – Desserts en snoep. Trek een lijn tussen het plaatje en de letter of het woord. Gratis werkbladen om te printen (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-desserts-en-snoep-806e",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Beginletters oefenen met toetjes – werkblad voor kleuters",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/matchning-bogstav-desserter-og-slik-b1b3",
-    "de https://www.lessoncraftstudio.com/de/worksheets/zuordnung-buchstaben-desserts-und-sussigkeiten-d966",
-    "en https://www.lessoncraftstudio.com/en/worksheets/matching-letter-desserts-and-sweets",
-    "es https://www.lessoncraftstudio.com/es/worksheets/emparejar-letras-postres-y-dulces-45fa",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdistaminen-kirjain-jalkiruoat-ja-makeiset-15b4",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/appariement-lettre-desserts-et-sucreries-1963",
-    "it https://www.lessoncraftstudio.com/it/worksheets/abbinamento-lettera-dolci-e-dolciumi-22e3",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-desserts-en-snoep-806e",
-    "no https://www.lessoncraftstudio.com/no/worksheets/matching-bokstav-desserter-og-godteri-bf49",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pareamento-letra-sobremesas-e-doces-f593",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/matchning-bokstav-efterratter-och-godis-75df",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/matching-letter-desserts-and-sweets"
+    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-desserts-en-snoep-806e"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/worksheets/voorzetsels-meerkeuze-kerstmis-3f35": {
    "status": 200,
@@ -3177,17 +3036,10 @@
    "h1Count": 1,
    "h1": "Voorzetsels kiezen met kerstspullen – werkblad voor groep 3 (meerkeuze)",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/praepositioner-flervalg-jul-fffd",
-    "de https://www.lessoncraftstudio.com/de/worksheets/praepositionen-multiple-choice-weihnachten-06fa",
     "en https://www.lessoncraftstudio.com/en/worksheets/prepositions-multiplechoice-christmas",
-    "es https://www.lessoncraftstudio.com/es/worksheets/preposiciones-opcion-multiple-navidad-44af",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/prepositiot-monivalinta-joulu-8505",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/prepositions-choix-multiple-noel-917f",
-    "it https://www.lessoncraftstudio.com/it/worksheets/preposizioni-scelta-multipla-natale-1b91",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/voorzetsels-meerkeuze-kerstmis-3f35",
     "no https://www.lessoncraftstudio.com/no/worksheets/preposisjoner-flervalg-jul-0109",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/preposicoes-multipla-escolha-natal-0d99",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/prepositioner-flerval-jul-cdca",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/prepositions-multiplechoice-christmas"
    ],
    "inShard": true
@@ -3203,15 +3055,11 @@
    "h1Count": 1,
    "h1": "Manglende bokstaver: lengre ord med campingting – oppgaver til 3. trinn",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/gaet-ordet-normal-camping-5dc5",
     "de https://www.lessoncraftstudio.com/de/worksheets/wort-raten-normal-camping-25b8",
-    "es https://www.lessoncraftstudio.com/es/worksheets/adivina-la-palabra-normal-campamento-4188",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/arvaa-sana-normaali-leirielama-a8da",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/devine-le-mot-normal-camping-caf5",
     "it https://www.lessoncraftstudio.com/it/worksheets/indovina-la-parola-normale-campeggio-cb0a",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/woord-raden-normaal-kamperen-5f5f",
     "no https://www.lessoncraftstudio.com/no/worksheets/gjett-ordet-normal-camping-7b47",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adivinhe-a-palavra-normal-acampamento-657c",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/gissa-ordet-normal-camping-838d"
    ],
    "inShard": true
@@ -3279,9 +3127,6 @@
    "h1Count": 1,
    "h1": "Complete a figura: pássaros 2 – para a educação infantil",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/match-skygger-gor-hel-fugle-2-d4df",
-    "de https://www.lessoncraftstudio.com/de/worksheets/schatten-zuordnen-ganz-machen-vogel-2-96c0",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdista-varjot-tee-kokonaiseksi-linnut-2-c7f3",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/apparier-les-ombres-complete-oiseaux-2-683d",
     "it https://www.lessoncraftstudio.com/it/worksheets/abbina-le-ombre-completa-uccelli-2-6c84",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/schaduw-koppelen-maak-het-heel-vogels-2-f87c",
@@ -3307,7 +3152,6 @@
     "en https://www.lessoncraftstudio.com/en/worksheets/alphabet-train-hospital",
     "es https://www.lessoncraftstudio.com/es/worksheets/tren-del-abecedario-hospital-fe63",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-l-alphabet-hopital-9db3",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dell-alfabeto-ospedale-6ed5",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/alfabettrein-ziekenhuis-5c13",
     "no https://www.lessoncraftstudio.com/no/worksheets/alfabettoget-sykehus-4687",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-do-alfabeto-hospital-4942",
@@ -3327,16 +3171,11 @@
    "h1Count": 1,
    "h1": "Fler eller färre med varor – arbetsblad för förskolan",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/mere-mindre-billede-billede-i-supermarkedet-e366",
     "de https://www.lessoncraftstudio.com/de/worksheets/mehr-weniger-bild-bild-im-supermarkt-9fd7",
     "en https://www.lessoncraftstudio.com/en/worksheets/more-less-at-the-supermarket-preschool",
-    "es https://www.lessoncraftstudio.com/es/worksheets/mas-o-menos-imagen-imagen-en-el-supermercado-8743",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/enemman-vahemman-kuva-kuva-ruokakaupassa-e764",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/plus-ou-moins-image-image-au-supermarche-3667",
-    "it https://www.lessoncraftstudio.com/it/worksheets/piu-o-meno-immagine-immagine-al-supermercato-d177",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/meer-minder-beeld-beeld-in-de-supermarkt-eab6",
-    "no https://www.lessoncraftstudio.com/no/worksheets/mer-mindre-bilde-bilde-i-supermarkedet-5a29",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/mais-ou-menos-imagem-imagem-no-supermercado-8682",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-bild-i-snabbkopet-50a1",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/more-less-at-the-supermarket-preschool"
    ],
@@ -3374,24 +3213,14 @@
    "title": "Én manglende brik – Kropsdele | opgaver til print PDF gratis · LessonCraftStudio",
    "description": "Én manglende brik – Kropsdele. Find den brik, der mangler. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-1-manglende-brik-kropsdele-b034",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Den manglende brik: kropsdele – opgave til børnehaveklassen",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-1-manglende-brik-kropsdele-b034",
-    "de https://www.lessoncraftstudio.com/de/worksheets/was-fehlt-1-fehlendes-teil-korperteile-de74",
-    "en https://www.lessoncraftstudio.com/en/worksheets/missing-pieces-body-parts-kindergarten",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/puuttuvat-palat-1-puuttuva-pala-ruumiinosat-5837",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/pieces-manquantes-1-piece-manquante-parties-du-corps-8a1f",
-    "it https://www.lessoncraftstudio.com/it/worksheets/pezzi-mancanti-1-pezzo-mancante-parti-del-corpo-02ea",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/ontbrekende-stukken-1-ontbrekend-stukje-lichaamsdelen-123c",
-    "no https://www.lessoncraftstudio.com/no/worksheets/manglende-brikker-1-manglende-brikke-kroppsdeler-194b",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pecas-faltantes-1-peca-faltando-partes-do-corpo-6ecd",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/saknade-bitar-1-saknad-bit-kroppsdelar-e5bd",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/missing-pieces-body-parts-kindergarten"
+    "da https://www.lessoncraftstudio.com/da/worksheets/manglende-brikker-1-manglende-brik-kropsdele-b034"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/worksheets/stor-lille-find-den-store-ting-der-flyver-b63f": {
    "status": 200,
@@ -3399,25 +3228,14 @@
    "title": "Størst og mindst – Ting, der flyver | opgaver til print PDF gratis · LessonCraftStudio",
    "description": "Størst og mindst – Ting, der flyver. Sammenlign størrelserne og sortér dem. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/stor-lille-find-den-store-ting-der-flyver-b63f",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Størst og mindst: flyvende ting – opgave til børnehaveklassen",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/stor-lille-find-den-store-ting-der-flyver-b63f",
-    "de https://www.lessoncraftstudio.com/de/worksheets/gross-klein-grosses-finden-dinge-die-fliegen-51eb",
-    "en https://www.lessoncraftstudio.com/en/worksheets/big-small-findbig-things-that-fly",
-    "es https://www.lessoncraftstudio.com/es/worksheets/grande-pequeno-encontrar-el-grande-cosas-que-vuelan-5624",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/iso-pieni-etsi-iso-lentavat-asiat-3fc7",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/grand-petit-trouve-le-grand-choses-qui-volent-3df2",
-    "it https://www.lessoncraftstudio.com/it/worksheets/grande-piccolo-trova-il-grande-cose-che-volano-9a66",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/groot-klein-vind-de-grote-dingen-die-vliegen-75f0",
-    "no https://www.lessoncraftstudio.com/no/worksheets/stor-liten-finn-den-store-ting-som-flyr-814c",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/grande-pequeno-encontre-o-grande-coisas-que-voam-db33",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/stor-liten-hitta-den-stora-saker-som-flyger-c08e",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/big-small-findbig-things-that-fly"
+    "da https://www.lessoncraftstudio.com/da/worksheets/stor-lille-find-den-store-ting-der-flyver-b63f"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/worksheets/mathe-arbeitsblatt-kleidung": {
    "status": 200,
@@ -3437,8 +3255,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/matematiikkatehtava-3-symbolia-yht-vahen-vaatteet-962a",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/fiche-de-mathematiques-3-symboles-add-sous-vetements-4bc3",
     "it https://www.lessoncraftstudio.com/it/worksheets/scheda-di-matematica-3-simboli-add-sott-abbigliamento-90ff",
-    "no https://www.lessoncraftstudio.com/no/worksheets/matteark-3-symboler-add-sub-klaer-ed30",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/atividade-de-matematica-3-simbolos-soma-sub-roupas-ba66",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/math-worksheet-clothing"
    ],
    "inShard": true
@@ -3454,11 +3270,9 @@
    "h1Count": 1,
    "h1": "Addition with Flowers — Kindergarten",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/addition-billede-billede-blomster-16f3",
     "de https://www.lessoncraftstudio.com/de/worksheets/addition-bild-bild-blumen-11fd",
     "en https://www.lessoncraftstudio.com/en/worksheets/addition-image-image-flowers",
     "es https://www.lessoncraftstudio.com/es/worksheets/suma-imagen-imagen-flores-f4ff",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-kuva-kuva-kukat-7ba7",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-image-fleurs-5809",
     "it https://www.lessoncraftstudio.com/it/worksheets/addizione-immagine-immagine-fiori-0d41",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/optellen-beeld-beeld-bloemen-676b",
@@ -3501,7 +3315,7 @@
    "title": "Picture Maze for Kindergarten – Desserts and Sweets | PDF · LessonCraftStudio",
    "description": "Picture Maze for Kindergarten with desserts and sweets. Follow the picture maze. Free printable PDF worksheets for kids.",
    "canonical": "https://www.lessoncraftstudio.com/en/worksheets/picture-trail-desserts-and-sweets",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Picture Maze with Desserts and Sweets",
@@ -3509,7 +3323,7 @@
     "en https://www.lessoncraftstudio.com/en/worksheets/picture-trail-desserts-and-sweets",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/picture-trail-desserts-and-sweets"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/es/worksheets/colorear-sumas-y-restas": {
    "status": 200,
@@ -3543,25 +3357,14 @@
    "title": "Animales – Restas con dibujos y números hasta 10 – Primer grado | PDF · LessonCraftStudio",
    "description": "Restas con dibujos y números hasta 10 para primer grado: animales. El niño cuenta los dibujos, quita y escribe el resultado.",
    "canonical": "https://www.lessoncraftstudio.com/es/worksheets/resta-imagen-numero-animales-808f",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Quita el número y cuenta los que quedan: animales",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/subtraktion-billede-tal-dyr-2284",
-    "de https://www.lessoncraftstudio.com/de/worksheets/subtraktion-bild-zahl-tiere-0b42",
-    "en https://www.lessoncraftstudio.com/en/worksheets/subtraction-image-number-animals",
-    "es https://www.lessoncraftstudio.com/es/worksheets/resta-imagen-numero-animales-808f",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/vahennyslasku-kuva-numero-elaimet-6f73",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/soustraction-image-nombre-animaux-33c8",
-    "it https://www.lessoncraftstudio.com/it/worksheets/sottrazione-immagine-numero-animali-634f",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/aftrekken-beeld-getal-dieren-e5f5",
-    "no https://www.lessoncraftstudio.com/no/worksheets/subtraksjon-bilde-tall-dyr-0fbe",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/subtracao-imagem-numero-animais-4a99",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/subtraktion-bild-nummer-djur-e7dd",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/subtraction-image-number-animals"
+    "es https://www.lessoncraftstudio.com/es/worksheets/resta-imagen-numero-animales-808f"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/worksheets/englanti-ristikko-postitoimisto-17fa": {
    "status": 200,
@@ -3598,16 +3401,13 @@
    "h1Count": 1,
    "h1": "Matematiikkapulma: Metsän eläimet – 2. luokan oppilaille",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/matematikpuslespil-blandet-skovdyr-1969",
     "de https://www.lessoncraftstudio.com/de/worksheets/mathe-raetsel-gemischt-waldtiere-a98b",
     "en https://www.lessoncraftstudio.com/en/worksheets/math-puzzle-forest-creatures-grade-2",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/matematiikkapulma-sekoitettu-metsan-elaimet-10f5",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/puzzle-mathematique-mixte-creatures-de-la-foret-dddb",
     "it https://www.lessoncraftstudio.com/it/worksheets/puzzle-matematico-misto-creature-della-foresta-5809",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/rekenpuzzel-gemengd-boswezens-2d2e",
     "no https://www.lessoncraftstudio.com/no/worksheets/mattepuslespill-blandet-skogsdyr-aa9d",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/quebra-cabeca-matematico-misto-criaturas-da-floresta-7ae8",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/mattepussel-blandat-skogsdjur-6d11",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/math-puzzle-forest-creatures-grade-2"
    ],
    "inShard": true
@@ -3618,25 +3418,14 @@
    "title": "Noël addition exercices pdf avec images et nombres – CP · LessonCraftStudio",
    "description": "Noël : additions avec images et nombres pour le CP. L&#39;enfant compte les images, ajoute le nombre et écrit le total, jusqu&#39;à 10. PDF avec corrigé.",
    "canonical": "https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-noel-e562",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Additions CP : Noël – fiche à imprimer",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/addition-billede-tal-jul-2fb8",
-    "de https://www.lessoncraftstudio.com/de/worksheets/addition-bild-zahl-weihnachten-7579",
-    "en https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-christmas",
-    "es https://www.lessoncraftstudio.com/es/worksheets/suma-imagen-numero-navidad-ceb8",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhteenlasku-kuva-numero-joulu-546c",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-noel-e562",
-    "it https://www.lessoncraftstudio.com/it/worksheets/addizione-immagine-numero-natale-246e",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/optellen-beeld-getal-kerstmis-39b4",
-    "no https://www.lessoncraftstudio.com/no/worksheets/addisjon-bilde-tall-jul-63d6",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adicao-imagem-numero-natal-384e",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/addition-bild-nummer-jul-9ff9",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/addition-image-number-christmas"
+    "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-image-nombre-noel-e562"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fr/worksheets/mots-croises-bureau-de-poste-b5a6": {
    "status": 200,
@@ -3653,7 +3442,6 @@
     "de https://www.lessoncraftstudio.com/de/worksheets/kreuzwortraetsel-postamt-ee97",
     "en https://www.lessoncraftstudio.com/en/worksheets/crossword-post-office",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/mots-croises-bureau-de-poste-b5a6",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/kruiswoordraadsel-postkantoor-9e0e",
     "no https://www.lessoncraftstudio.com/no/worksheets/kryssord-postkontor-9fef",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/palavras-cruzadas-4a91",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/korsord-postkontor-f3be",
@@ -3677,7 +3465,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-esineet-naen-naen-kiitospaiva-d543",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-les-objets-je-vois-je-vois-action-de-grace-6bf1",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/objecten-zoeken-ik-zie-ik-zie-thanksgiving-20e2",
-    "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-thanksgiving-4850",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/encontre-os-objetos-vejo-vejo-dia-de-acao-de-gracas-9b26",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/hitta-foremalen-jag-ser-jag-ser-thanksgiving-7334",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/find-objects-i-spy-thanksgiving-b548"
@@ -3718,14 +3505,11 @@
    "h1Count": 1,
    "h1": "Trova le figure spaiate: musica – scheda per la scuola dell&#39;infanzia",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/find-genstandene-find-den-anderledes-musik-35b2",
     "de https://www.lessoncraftstudio.com/de/worksheets/objekte-finden-anders-finden-musik-f05a",
     "en https://www.lessoncraftstudio.com/en/worksheets/find-objects-find-odd-music-c820",
-    "es https://www.lessoncraftstudio.com/es/worksheets/encuentra-los-objetos-encontrar-el-diferente-musica-290e",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-esineet-etsi-erilainen-musiikki-29a7",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-les-objets-trouve-l-intrus-musique-3ae0",
     "it https://www.lessoncraftstudio.com/it/worksheets/trova-gli-oggetti-trova-il-diverso-musica-1e4f",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/objecten-zoeken-vind-de-andere-muziek-8aef",
     "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-finn-den-som-er-ulik-musikk-f8f2",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/encontre-os-objetos-encontre-o-diferente-musica-eb97",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/hitta-foremalen-hitta-den-udda-musik-eb16",
@@ -3749,7 +3533,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-esineet-naen-naen-ranta-89a2",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-les-objets-je-vois-je-vois-plage-dd55",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/objecten-zoeken-ik-zie-ik-zie-strand-b799",
-    "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-strand-34ad",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/encontre-os-objetos-vejo-vejo-praia-299c",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/hitta-foremalen-jag-ser-jag-ser-strand-c295",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/find-objects-i-spy-beach-9e03"
@@ -3794,15 +3577,12 @@
    "h1": "Tallkode: påskebilder – oppgaver til 2. trinn",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/kodeaddition-paske-0b6a",
-    "de https://www.lessoncraftstudio.com/de/worksheets/code-addition-ostern-45ff",
     "en https://www.lessoncraftstudio.com/en/worksheets/code-addition-easter-grade-2",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/koodattu-yhteenlasku-paasiainen-6778",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/addition-codee-paques-4567",
-    "it https://www.lessoncraftstudio.com/it/worksheets/addizione-codificata-pasqua-4d58",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/code-optellen-pasen-5aea",
     "no https://www.lessoncraftstudio.com/no/worksheets/kodeaddisjon-paske-a7d8",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/adicao-com-codigo-pascoa-4078",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/kodaddition-pask-c97a",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/code-addition-easter-grade-2"
    ],
    "inShard": true
@@ -3839,18 +3619,14 @@
    "title": "Labirinto clássico – Cores | atividades para imprimir grátis · LessonCraftStudio",
    "description": "Labirinto clássico – Cores. Siga o labirinto até a saída. Atividades grátis para imprimir em PDF.",
    "canonical": "https://www.lessoncraftstudio.com/pt/worksheets/caminho-ilustrado-labirinto-classico-cores-3e1a",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Labirinto: cores – para a educação infantil",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/billedvej-klassisk-labyrint-farver-00ac",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuvapolku-perinteinen-sokkelo-varit-495e",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/parcours-illustre-labyrinthe-classique-couleurs-17ab",
-    "no https://www.lessoncraftstudio.com/no/worksheets/bildevei-klassisk-labyrint-farger-6d6d",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/caminho-ilustrado-labirinto-classico-cores-3e1a"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/pt/worksheets/pareamento-nomes-9188": {
    "status": 200,
@@ -3866,9 +3642,7 @@
     "da https://www.lessoncraftstudio.com/da/worksheets/matchning-navne-zoodyr-e640",
     "en https://www.lessoncraftstudio.com/en/worksheets/matching-name-zoo-animals",
     "es https://www.lessoncraftstudio.com/es/worksheets/emparejar-nombres-animales-del-zoologico-0007",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdistaminen-nimet-elaintarhan-elaimet-97ed",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/appariement-noms-animaux-du-zoo-f017",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-namen-dierentuindieren-1ebb",
     "no https://www.lessoncraftstudio.com/no/worksheets/matching-navn-dyrehagedyr-0bbe",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pareamento-nomes-9188",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/matchning-namn-djurparksdjur-540b",
@@ -3882,22 +3656,14 @@
    "title": "Arbetsblad Bildsudoku lätt – Leksaker | skriva ut PDF gratis · LessonCraftStudio",
    "description": "Bildsudoku lätt – Leksaker. Fyll i sudokurutan med rätt bild. Gratis arbetsblad att skriva ut (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/sv/worksheets/bildsudoku-latt-leksaker-4da8",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Bildsudoku med leksaker – arbetsblad för förskolan",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/billedsudoku-let-legetoj-3ae9",
-    "de https://www.lessoncraftstudio.com/de/worksheets/bilder-sudoku-leicht-spielzeug-1ae2",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuvasudoku-helppo-lelut-89fe",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/sudoku-illustre-facile-jouets-4e52",
-    "it https://www.lessoncraftstudio.com/it/worksheets/sudoku-illustrato-facile-giocattoli-cb72",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/foto-sudoku-makkelijk-speelgoed-6977",
-    "no https://www.lessoncraftstudio.com/no/worksheets/bildesudoku-lett-leker-740e",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/sudoku-ilustrado-facil-8356",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/bildsudoku-latt-leksaker-4da8"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/sv/worksheets/monsterblad-jul-f95a": {
    "status": 200,
@@ -3910,9 +3676,7 @@
    "h1Count": 1,
    "h1": "Mönster med julsaker – arbetsblad för förskolan",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/monsterark-jul-304b",
     "en https://www.lessoncraftstudio.com/en/worksheets/pattern-worksheet-christmas",
-    "es https://www.lessoncraftstudio.com/es/worksheets/ficha-de-patrones-navidad-002a",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviotehtava-joulu-a00e",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/fiche-de-modeles-noel-6689",
     "it https://www.lessoncraftstudio.com/it/worksheets/scheda-di-modelli-natale-fb9f",
@@ -3982,16 +3746,14 @@
    "title": "Sortér billederne – Grøntsager og Dinosaurer | opgaver til print PDF gratis · LessonCraftStudio",
    "description": "Sortér billederne – Grøntsager og Dinosaurer. Sortér billederne i de rigtige grupper. Gratis opgaver til print (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/da/worksheets/sorter-billeder-vegetables-vs-dinosaurs-10c8",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Sortér billederne: Grøntsager og Dinosaurer – opgave til børnehaveklassen",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/sorter-billeder-vegetables-vs-dinosaurs-10c8",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/lajittele-kuvat-vegetables-vs-dinosaurs-e4dc",
-    "no https://www.lessoncraftstudio.com/no/worksheets/sorter-bilder-vegetables-vs-dinosaurs-5f59"
+    "da https://www.lessoncraftstudio.com/da/worksheets/sorter-billeder-vegetables-vs-dinosaurs-10c8"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/de/worksheets/kreuzwortraetsel-weltraum-2d35": {
    "status": 200,
@@ -4011,7 +3773,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/ristikko-avaruus-0ea4",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/mots-croises-espace-fd59",
     "it https://www.lessoncraftstudio.com/it/worksheets/cruciverba-spazio-b6be",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/kruiswoordraadsel-ruimte-9390",
     "no https://www.lessoncraftstudio.com/no/worksheets/kryssord-verdensrommet-574d",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/palavras-cruzadas-d024",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/korsord-rymden-e18d",
@@ -4072,7 +3833,6 @@
    "h1Count": 1,
    "h1": "Odd One Out with Animals",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/hvilken-passer-ikke-samme-tema-dyr",
     "de https://www.lessoncraftstudio.com/de/worksheets/was-passt-nicht-gleiches-thema-tiere",
     "en https://www.lessoncraftstudio.com/en/worksheets/odd-one-out-animals-kindergarten",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/mika-ei-kuulu-sama-aihe-elaimet",
@@ -4144,17 +3904,14 @@
    "title": "Aakkosjuna – Huonekalut | ilmaisia tulostettavia tehtäviä · LessonCraftStudio",
    "description": "Aakkosjuna – Huonekalut. Aseta kirjaimet aakkosjärjestykseen. Ilmaisia tulostettavia tehtäviä (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/fi/worksheets/aakkosjuna-huonekalut-5add",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Aakkosjuna: Huonekalut – esikouluikäisille",
    "hreflang": [
-    "en https://www.lessoncraftstudio.com/en/worksheets/alphabet-train-furniture",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/aakkosjuna-huonekalut-5add",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/alfabettrein-meubels-f704",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/alphabet-train-furniture"
+    "fi https://www.lessoncraftstudio.com/fi/worksheets/aakkosjuna-huonekalut-5add"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-jalkiruoat-ja-makeiset-28aa": {
    "status": 200,
@@ -4167,14 +3924,10 @@
    "h1Count": 1,
    "h1": "AB-kuvio: Jälkiruoat ja makeiset – esikouluikäisille",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-desserter-og-slik-2a2a",
     "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-desserts-und-sussigkeiten-a902",
     "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-desserts-and-sweets",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-jalkiruoat-ja-makeiset-28aa",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-desserts-et-sucreries-1b25",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-dolci-e-dolciumi-2c9c",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-desserts-en-snoep-5fbd",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-desserter-og-godteri-a680",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-sobremesas-e-doces-534c",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-efterratter-och-godis-3ba1",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-desserts-and-sweets"
@@ -4195,11 +3948,9 @@
     "da https://www.lessoncraftstudio.com/da/worksheets/matchning-bogstav-thanksgiving-85f7",
     "de https://www.lessoncraftstudio.com/de/worksheets/zuordnung-buchstaben-erntedankfest-4d60",
     "en https://www.lessoncraftstudio.com/en/worksheets/matching-letter-thanksgiving",
-    "es https://www.lessoncraftstudio.com/es/worksheets/emparejar-letras-dia-de-accion-de-gracias-fb00",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdistaminen-kirjain-kiitospaiva-047e",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/appariement-lettre-action-de-grace-746c",
     "it https://www.lessoncraftstudio.com/it/worksheets/abbinamento-lettera-giorno-del-ringraziamento-7e05",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-thanksgiving-778d",
     "no https://www.lessoncraftstudio.com/no/worksheets/matching-bokstav-thanksgiving-5d5a",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pareamento-letra-dia-de-acao-de-gracas-e897",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/matchning-bokstav-thanksgiving-6861",
@@ -4218,7 +3969,6 @@
    "h1Count": 1,
    "h1": "Trouve l&#39;intrus : Meubles – fiche pour la maternelle",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/hvilken-passer-ikke-samme-tema-mobler-9fbb",
     "de https://www.lessoncraftstudio.com/de/worksheets/was-passt-nicht-gleiches-thema-mobel-188a",
     "en https://www.lessoncraftstudio.com/en/worksheets/odd-one-out-furniture",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/mika-ei-kuulu-sama-aihe-huonekalut-bc54",
@@ -4244,16 +3994,9 @@
    "h1": "Algorithme AABB : Printemps – fiche pour la maternelle",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-aabb-forar-f886",
-    "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-aabb-fruhling-16d5",
     "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aabb-spring",
     "es https://www.lessoncraftstudio.com/es/worksheets/tren-de-patrones-aabb-primavera-fe63",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-aabb-kevat-cca0",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-aabb-printemps-0383",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-aabb-primavera-3256",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-aabb-lente-5fcb",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-aabb-var-e076",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-aabb-primavera-c0bc",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-aabb-var-d03b",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aabb-spring"
    ],
    "inShard": true
@@ -4290,25 +4033,14 @@
    "title": "Il treno dei modelli AAB – Alberi | schede da stampare PDF gratis · LessonCraftStudio",
    "description": "Il treno dei modelli AAB – Alberi. Osserva la sequenza e completa il treno. Schede gratis da stampare in PDF.",
    "canonical": "https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-aab-alberi-1296",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Treno dei modelli AAB: alberi – per la scuola dell&#39;infanzia",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/monstertoget-aab-traeer-aa61",
-    "de https://www.lessoncraftstudio.com/de/worksheets/muster-zug-aab-baume-3881",
-    "en https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aab-tree",
-    "es https://www.lessoncraftstudio.com/es/worksheets/tren-de-patrones-aab-arboles-fe63",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/kuviojuna-aab-puut-5598",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-modeles-aab-arbres-ccbf",
-    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-aab-alberi-1296",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/patroontrein-aab-bomen-a665",
-    "no https://www.lessoncraftstudio.com/no/worksheets/monstertoget-aab-traer-4598",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-de-padroes-aab-arvores-be65",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/monstertaget-aab-trad-0bd5",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/pattern-train-aab-tree"
+    "it https://www.lessoncraftstudio.com/it/worksheets/treno-dei-modelli-aab-alberi-1296"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-rond-het-huis-bc48": {
    "status": 200,
@@ -4316,25 +4048,14 @@
    "title": "Werkbladen Beginletters – Rond het huis | printen PDF gratis · LessonCraftStudio",
    "description": "Beginletters – Rond het huis. Trek een lijn tussen het plaatje en de letter of het woord. Gratis werkbladen om te printen (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-rond-het-huis-bc48",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Beginletters oefenen met spullen in huis – werkblad voor kleuters",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/matchning-bogstav-rundt-i-huset-0e4e",
-    "de https://www.lessoncraftstudio.com/de/worksheets/zuordnung-buchstaben-rund-ums-haus-e1d1",
-    "en https://www.lessoncraftstudio.com/en/worksheets/matching-letter-around-the-house",
-    "es https://www.lessoncraftstudio.com/es/worksheets/emparejar-letras-alrededor-de-la-casa-6b1e",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/yhdistaminen-kirjain-kodin-ymparilla-4312",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/appariement-lettre-autour-de-la-maison-5e48",
-    "it https://www.lessoncraftstudio.com/it/worksheets/abbinamento-lettera-in-giro-per-casa-0ee8",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-rond-het-huis-bc48",
-    "no https://www.lessoncraftstudio.com/no/worksheets/matching-bokstav-rundt-i-huset-275f",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/pareamento-letra-pela-casa-07f7",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/matchning-bokstav-runt-huset-e6db",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/matching-letter-around-the-house"
+    "nl https://www.lessoncraftstudio.com/nl/worksheets/koppelen-letter-rond-het-huis-bc48"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/nl/worksheets/van-stip-naar-stip-terugtellen-vanaf-10": {
    "status": 200,
@@ -4368,22 +4089,14 @@
    "title": "Finn de skjulte tingene – Kroppsdeler | oppgaver for barn til utskrift PDF gratis · LessonCraftStudio",
    "description": "Finn de skjulte tingene – Kroppsdeler. Finn tingene i det store bildet. Gratis arbeidsark til utskrift (PDF).",
    "canonical": "https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-kroppsdeler-6754",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Finn de skjulte kroppsdelene i vrimmelbildet – oppgave for de yngste",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/find-genstandene-jeg-ser-jeg-ser-kropsdele-e8fb",
-    "en https://www.lessoncraftstudio.com/en/worksheets/find-objects-i-spy-body-parts-0745",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/etsi-esineet-naen-naen-ruumiinosat-761f",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/trouve-les-objets-je-vois-je-vois-parties-du-corps-ff78",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/objecten-zoeken-ik-zie-ik-zie-lichaamsdelen-b131",
-    "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-kroppsdeler-6754",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/encontre-os-objetos-vejo-vejo-partes-do-corpo-d2d0",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/hitta-foremalen-jag-ser-jag-ser-kroppsdelar-7bf9",
-    "x-default https://www.lessoncraftstudio.com/en/worksheets/find-objects-i-spy-body-parts-0745"
+    "no https://www.lessoncraftstudio.com/no/worksheets/finn-objektene-jeg-ser-jeg-ser-kroppsdeler-6754"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/no/worksheets/preposisjoner-flervalg-frokost-adc5": {
    "status": 200,
@@ -4396,16 +4109,10 @@
    "h1Count": 1,
    "h1": "Preposisjoner: velg riktig posisjonsord for frokostretter – oppgaver til 2. trinn",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/praepositioner-flervalg-morgenmad-314d",
-    "de https://www.lessoncraftstudio.com/de/worksheets/praepositionen-multiple-choice-fruhstuck-0875",
     "en https://www.lessoncraftstudio.com/en/worksheets/prepositions-multiplechoice-breakfast",
-    "es https://www.lessoncraftstudio.com/es/worksheets/preposiciones-opcion-multiple-desayuno-5db7",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/prepositiot-monivalinta-aamiainen-acce",
-    "it https://www.lessoncraftstudio.com/it/worksheets/preposizioni-scelta-multipla-colazione-ff93",
     "nl https://www.lessoncraftstudio.com/nl/worksheets/voorzetsels-meerkeuze-ontbijt-dec3",
     "no https://www.lessoncraftstudio.com/no/worksheets/preposisjoner-flervalg-frokost-adc5",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/preposicoes-multipla-escolha-cafe-da-manha-79f0",
-    "sv https://www.lessoncraftstudio.com/sv/worksheets/prepositioner-flerval-frukost-f29d",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/prepositions-multiplechoice-breakfast"
    ],
    "inShard": true
@@ -4423,7 +4130,6 @@
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da/worksheets/bingo-farver-5ba4",
     "de https://www.lessoncraftstudio.com/de/worksheets/bingo-farben-a288",
-    "es https://www.lessoncraftstudio.com/es/worksheets/bingo-colores-98be",
     "fi https://www.lessoncraftstudio.com/fi/worksheets/bingo-varit-6f88",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/loto-couleurs-443a",
     "it https://www.lessoncraftstudio.com/it/worksheets/bingo-colori-b21b",
@@ -4452,7 +4158,6 @@
     "fi https://www.lessoncraftstudio.com/fi/worksheets/ristikko-avaruus-0ea4",
     "fr https://www.lessoncraftstudio.com/fr/worksheets/mots-croises-espace-fd59",
     "it https://www.lessoncraftstudio.com/it/worksheets/cruciverba-spazio-b6be",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/kruiswoordraadsel-ruimte-9390",
     "no https://www.lessoncraftstudio.com/no/worksheets/kryssord-verdensrommet-574d",
     "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/palavras-cruzadas-d024",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/korsord-rymden-e18d",
@@ -4471,16 +4176,10 @@
    "h1Count": 1,
    "h1": "Lägg bilderna med accessoarer i bokstavsordning efter första bokstaven",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/alfabettoget-bogstavhjaelp-tilbehor-2643",
-    "de https://www.lessoncraftstudio.com/de/worksheets/buchstabenzug-buchstaben-hilfe-accessoires-8499",
     "en https://www.lessoncraftstudio.com/en/worksheets/alphabet-train-letter-hint-accessories",
     "es https://www.lessoncraftstudio.com/es/worksheets/tren-del-abecedario-pista-de-letra-accesorios-8f0d",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/aakkosjuna-kirjainvihje-asusteet-1b68",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/train-de-l-alphabet-indice-de-lettre-accessoires-6d18",
     "it https://www.lessoncraftstudio.com/it/worksheets/treno-dell-alfabeto-indizio-lettera-accessori-ea2b",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/alfabettrein-letterhint-accessoires-bf65",
     "no https://www.lessoncraftstudio.com/no/worksheets/alfabettoget-bokstavhint-tilbehor-5661",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/trem-do-alfabeto-dica-de-letra-acessorios-e89e",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/alfabetstaget-bokstavsledtrad-tillbehor-83af",
     "x-default https://www.lessoncraftstudio.com/en/worksheets/alphabet-train-letter-hint-accessories"
    ],
@@ -4492,20 +4191,14 @@
    "title": "Tillbehör Fler eller färre med bilder och tal – Förskola | skriva ut PDF gratis · LessonCraftStudio",
    "description": "Fler eller färre med bilder och tal för förskolan, tema tillbehör. Jämför bilderna med talet: fler, färre eller lika många? Arbetsblad som PDF med facit.",
    "canonical": "https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-nummer-tillbehor-0bc9",
-   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+   "robots": "noindex, follow",
    "xRobotsTag": null,
    "h1Count": 1,
    "h1": "Fler eller färre med accessoarer – arbetsblad för förskolan",
    "hreflang": [
-    "da https://www.lessoncraftstudio.com/da/worksheets/mere-mindre-billede-tal-tilbehor-b32c",
-    "fi https://www.lessoncraftstudio.com/fi/worksheets/enemman-vahemman-kuva-numero-asusteet-9718",
-    "fr https://www.lessoncraftstudio.com/fr/worksheets/plus-ou-moins-image-nombre-accessoires-8293",
-    "nl https://www.lessoncraftstudio.com/nl/worksheets/meer-minder-beeld-getal-accessoires-9b30",
-    "no https://www.lessoncraftstudio.com/no/worksheets/mer-mindre-bilde-tall-tilbehor-0f28",
-    "pt-BR https://www.lessoncraftstudio.com/pt/worksheets/mais-ou-menos-imagem-numero-acessorios-5d1a",
     "sv https://www.lessoncraftstudio.com/sv/worksheets/mer-mindre-bild-nummer-tillbehor-0bc9"
    ],
-   "inShard": true
+   "inShard": false
   },
   "https://www.lessoncraftstudio.com/da/activities/24-timers-ur-omregn-klokkeslaet-3-klasse": {
    "status": 200,

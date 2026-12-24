@@ -10,7 +10,7 @@ One line per defect: language · page or picture · what is wrong · the correct
 ## 1. Small things in the closed languages (nothing here teaches something false)
 - sv · 13 pages of the retired apps say « Sfär » for « klot » (shapes theme); app pages are never regenerated.
 - all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December).
-- Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`).
+- Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`). Operator 2026-12-24: sv, fr, no and nl count as COMPLETE without them; they stay offline until read.
 
 ## 3. German session
 - One plan per Land, each one school year (Mathe 2: 43 weeks, 3: 46; Deutsch 46, 58, 62; Sachunterricht 47 to 50).

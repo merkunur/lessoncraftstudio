@@ -133,6 +133,17 @@ are **mutually exclusive with equity recovery**: a Disallow means Google cannot 
 if one is ever built. Un-blocking also re-spends crawl budget on a dead prefix during the
 shortfall. Decide deliberately; do not 301-map behind a live Disallow.
 
+### 21.9 Google visibility: why the rules of 2026-12-24 exist
+
+**What was wrong (measured 24 Dec 2026).** About 21,000 search impressions a day over all 11 languages; 1,000 clicks a day in one language needs about 16,000 impressions a day in that language. Of 1,000 top pages only 15 averaged position 1-3, 384 stood at 4-6 (9.7 % clicked), 432 at 7-10 (5.9 %).
+1. **We buried our own pages.** 208,107 noindex copies beside 57,813 pages for search. Googlebot, 10-24 Dec: 89,358 of 169,048 requests on the copies, 20 % on sitemap URLs (26 Nov: 33 %), 13,521 of 57,813 sitemap pages fetched (26 Nov: ~20,790 of 56,090). `noindex, nofollow` did not stop it: a noindex page is still fetched. Google's own advice for large sites is robots.txt (https://developers.google.com/crawling/docs/crawl-budget).
+2. **Too many pages for one search.** 31,447 of 36,344 worksheet landings differ from a sister only in the picture theme. They are 87 % of the landings and bring 36 % of the search views (nginx log, 14 days); 219 whole series (10,034 pages) had no search visitor in those 14 days and no page in the Search Console top 1,000.
+3. **What is NOT a duplicate:** the Italian number-line pages (up to 20, 30, 50 …) answer different searches ("linea dei numeri fino a 30"). Same topic is not same search: look at the queries before merging.
+
+**Tools.** `scripts/seo/build-robots.js` (closes the copies; refuses to write if any published indexable deck or sitemap URL would be closed; `--self-test` in deploy.sh) · `scripts/publish-cli/patch-nginx-robots.py` (`--revert` = the base file again) · `scripts/seo/googlebot-crawl-report.py` (run on the server) · `scripts/seo/measure-organic-clicks.sh` (tools, topics, activities; NOT worksheet landings).
+**Only Googlebot and Bingbot get the rules:** Facebook, WhatsApp and Classroom previews must still read a copy a teacher shares.
+**Search Console exports:** top 1,000 rows each. For a full view: Performance → Pages, filter "URL contains /<language>/worksheets/", one export per language.
+
 ### 21.5a 🧊 CHURN FREEZE (2026-07-10 → ~2026-09-01, forensic-audit remediation)
 
 **NO mass rewrites of titles, meta descriptions, canonicals, slugs, or URL structure until

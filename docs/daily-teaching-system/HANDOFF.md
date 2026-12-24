@@ -72,7 +72,8 @@ backup is a new full copy. After every in-place renewal: `prune-superseded-versi
 6. Each finished subject goes live at once and is visible everywhere. Finnish is complete only at the full bar of PLAN §0 rules 9b and 9c, with no known mistake left on a live page.
 7. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words; ask me only for what the rules reserve for me, and go on with the rest while you wait.
 8. After every round: LOG.md, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers and replaced page versions deleted. If usage stops, continue exactly where HANDOFF stands.
-9. At the end, write me the prompt for DANISH (its 300 readers named first) and tell me plainly what is done and what is left.
+9. Google visibility is part of the goal: follow the standing rule in CLAUDE.md (one search = one page, copies closed to Google, strengthen before adding) and end with the crawl report, its figures in LOG.md.
+10. At the end, write me the prompt for DANISH (its 300 readers named first) and tell me plainly what is done and what is left.
 ```
 
 ## Not without the owner

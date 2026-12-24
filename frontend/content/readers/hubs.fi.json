@@ -1,0 +1,2936 @@
+{
+ "locale": "fi",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Tulostettavat minikirjat lukemaan oppimiseen, 1.–3. luokka",
+  "metaDescription": "Pieniä kirjoja lapselle, joka opettelee lukemaan: tavutettuja minikirjoja vaihe vaiheelta ja kuvallisia minikirjoja tasoittain. Tulosta, taittele ja lue."
+ },
+ "sets": [
+  {
+   "n": 2,
+   "slug": "vaihe-2",
+   "hasPage": true,
+   "skill": "o, l ja e",
+   "sounds": [
+    {
+     "spelling": "o"
+    },
+    {
+     "spelling": "l"
+    },
+    {
+     "spelling": "e"
+    },
+    {
+     "spelling": "pitkä vokaali",
+     "example": "siili"
+    }
+   ],
+   "heart": [
+    "on",
+    "ja"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 2: o, l ja e",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 2: o, l ja e. Tutut sanat: on, ja. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "iso-susi",
+     "title": "Iso susi",
+     "line": "Uutta vaiheessa 2: o, l ja e (”iso”, ”lelu”) ja kaksi samaa vokaalia (”uu”).",
+     "pages": {
+      "book": "minikirjat-k628-isosusi",
+      "color": null,
+      "talk": "minikirjat-k631-isosusi"
+     }
+    },
+    {
+     "id": "ali-ja-lelu",
+     "title": "Ali ja lelu",
+     "line": "Uutta vaiheessa 2: o, l ja e (”lelu”, ”iso”) ja kaksi samaa vokaalia (”siili”, ”uusi”, ”Liisa”).",
+     "pages": {
+      "book": "minikirjat-k628-alijalelu",
+      "color": null,
+      "talk": "minikirjat-k631-alijalelu"
+     }
+    },
+    {
+     "id": "lila-osaa",
+     "title": "Lila osaa",
+     "line": "Uutta vaiheessa 2: o, l ja e (”Elo”, ”ilo”) ja kaksi samaa vokaalia (”osaa”).",
+     "pages": {
+      "book": "minikirjat-k628-lilaosaa",
+      "color": null,
+      "talk": "minikirjat-k631-lilaosaa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "vaihe-3",
+   "hasPage": true,
+   "skill": "n ja m",
+   "sounds": [
+    {
+     "spelling": "n"
+    },
+    {
+     "spelling": "m"
+    },
+    {
+     "spelling": "konsonantti tavun lopussa",
+     "example": "on"
+    }
+   ],
+   "heart": [
+    "ei"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 3: n ja m",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 3: n ja m. Tuttu sana: ei. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "lumi-sulaa",
+     "title": "Lumi sulaa",
+     "line": "Uutta vaiheessa 3: n ja m (”lumi”, ”maa”, ”menee”).",
+     "pages": {
+      "book": "minikirjat-k628-lumisulaa",
+      "color": null,
+      "talk": "minikirjat-k631-lumisulaa"
+     }
+    },
+    {
+     "id": "oma-nimi",
+     "title": "Oma nimi",
+     "line": "Uutta vaiheessa 3: n ja m (”nimi”, ”Mila”) ja tavu, joka loppuu konsonanttiin (”lu-meen”, ”Mi-lan”).",
+     "pages": {
+      "book": "minikirjat-k628-omanimi",
+      "color": null,
+      "talk": "minikirjat-k631-omanimi"
+     }
+    },
+    {
+     "id": "elsan-uni",
+     "title": "Elsan uni",
+     "line": "Uutta vaiheessa 3: n ja m (”uni”, ”aamu”) ja tavu, joka loppuu konsonanttiin (”El-san”, ”il-maan”).",
+     "pages": {
+      "book": "minikirjat-k628-elsanuni",
+      "color": null,
+      "talk": "minikirjat-k631-elsanuni"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "vaihe-4",
+   "hasPage": true,
+   "skill": "t, r ja ai, ei, oi, ui",
+   "sounds": [
+    {
+     "spelling": "t"
+    },
+    {
+     "spelling": "r"
+    },
+    {
+     "spelling": "ai"
+    },
+    {
+     "spelling": "ei"
+    },
+    {
+     "spelling": "oi"
+    },
+    {
+     "spelling": "ui"
+    }
+   ],
+   "heart": [
+    "hän"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 4: t, r ja ai, ei, oi, ui",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 4: t, r ja ai, ei, oi, ui. Tuttu sana: hän. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "aino-ui",
+     "title": "Aino ui",
+     "line": "Uutta vaiheessa 4: t (”Taimi”, ”istuu”) ja vokaaliparit ai, ei ja ui (”Aino”, ”ei”, ”ui”).",
+     "pages": {
+      "book": "minikirjat-k628-ainoui",
+      "color": null,
+      "talk": "minikirjat-k631-ainoui"
+     }
+    },
+    {
+     "id": "mato-ja-lintu",
+     "title": "Mato ja lintu",
+     "line": "Uutta vaiheessa 4: t (”mato”, ”lintu”) ja vokaalipari oi.",
+     "pages": {
+      "book": "minikirjat-k628-matojalintu",
+      "color": null,
+      "talk": "minikirjat-k631-matojalintu"
+     }
+    },
+    {
+     "id": "raisa-maalaa",
+     "title": "Raisa maalaa",
+     "line": "Uutta vaiheessa 4: t ja r (”Raisa”, ”talo”, ”sormi”) ja vokaaliparit ai ja ei.",
+     "pages": {
+      "book": "minikirjat-k628-raisamaalaa",
+      "color": null,
+      "talk": "minikirjat-k631-raisamaalaa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "vaihe-5",
+   "hasPage": true,
+   "skill": "ä ja k",
+   "sounds": [
+    {
+     "spelling": "ä"
+    },
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "ää"
+    },
+    {
+     "spelling": "äi"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 5: ä ja k",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 5: ä ja k. Jokainen kirja taitellaan yhdestä arkista, ja mukana on kysymyksiä juteltavaksi.",
+   "books": [
+    {
+     "id": "kani-karkaa",
+     "title": "Kani karkaa",
+     "line": "Uutta vaiheessa 5: k (”kani”, ”Aki”, ”kuusen”).",
+     "pages": {
+      "book": "minikirjat-k628-kanikarkaa",
+      "color": null,
+      "talk": "minikirjat-k631-kanikarkaa"
+     }
+    },
+    {
+     "id": "aki-ja-keksi",
+     "title": "Aki ja keksi",
+     "line": "Uutta vaiheessa 5: k (”keksi”, ”kaksi”, ”itkee”).",
+     "pages": {
+      "book": "minikirjat-k628-akijakeksi",
+      "color": null,
+      "talk": "minikirjat-k631-akijakeksi"
+     }
+    },
+    {
+     "id": "aiti-katso",
+     "title": "Äiti, katso!",
+     "line": "Uutta vaiheessa 5: ä ja k (”äiti”, ”katso”, ”mikä”, ”kala”).",
+     "pages": {
+      "book": "minikirjat-k628-aitikatso",
+      "color": null,
+      "talk": "minikirjat-k631-aitikatso"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "vaihe-6",
+   "hasPage": true,
+   "skill": "p, v ja au, ou, eu, iu",
+   "sounds": [
+    {
+     "spelling": "p"
+    },
+    {
+     "spelling": "v"
+    },
+    {
+     "spelling": "au"
+    },
+    {
+     "spelling": "ou"
+    },
+    {
+     "spelling": "eu"
+    },
+    {
+     "spelling": "iu"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 6: p, v ja au, ou, eu, iu",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 6: p, v ja au, ou, eu, iu. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "paavo-ja-pipo",
+     "title": "Paavo ja pipo",
+     "line": "Uutta vaiheessa 6: p ja v (”pipo”, ”Paavo”, ”veli”).",
+     "pages": {
+      "book": "minikirjat-k628-paavojapipo",
+      "color": null,
+      "talk": "minikirjat-k631-paavojapipo"
+     }
+    },
+    {
+     "id": "vauva-nauraa",
+     "title": "Vauva nauraa",
+     "line": "Uutta vaiheessa 6: v (”vauva”, ”Veera”) ja vokaalipari au (”nauraa”, ”laulaa”).",
+     "pages": {
+      "book": "minikirjat-k628-vauvanauraa",
+      "color": null,
+      "talk": "minikirjat-k631-vauvanauraa"
+     }
+    },
+    {
+     "id": "koulu-alkaa",
+     "title": "Koulu alkaa",
+     "line": "Uutta vaiheessa 6: v (”Toivo”, ”Eevi”) ja vokaalipari ou (”koulu”).",
+     "pages": {
+      "book": "minikirjat-k628-koulualkaa",
+      "color": null,
+      "talk": "minikirjat-k631-koulualkaa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "vaihe-7",
+   "hasPage": true,
+   "skill": "h, j ja ie, uo",
+   "sounds": [
+    {
+     "spelling": "h"
+    },
+    {
+     "spelling": "j"
+    },
+    {
+     "spelling": "ie"
+    },
+    {
+     "spelling": "uo"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 7: h, j ja ie, uo",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 7: h, j ja ie, uo. Jokainen kirja taitellaan yhdestä arkista, ja mukana on kysymyksiä juteltavaksi.",
+   "books": [
+    {
+     "id": "juho-hiihtaa",
+     "title": "Juho hiihtää",
+     "line": "Uutta vaiheessa 7: h ja j (”Juho”, ”hiihtää”, ”jo”) ja vokaalipari uo (”juo”).",
+     "pages": {
+      "book": "minikirjat-k628-juhohiihtaa",
+      "color": null,
+      "talk": "minikirjat-k631-juhohiihtaa"
+     }
+    },
+    {
+     "id": "hiiri-ja-juusto",
+     "title": "Hiiri ja juusto",
+     "line": "Uutta vaiheessa 7: h ja j (”hiiri”, ”juusto”) ja vokaaliparit ie ja uo (”pieni”, ”juoksee”).",
+     "pages": {
+      "book": "minikirjat-k628-hiirijajuusto",
+      "color": null,
+      "talk": "minikirjat-k631-hiirijajuusto"
+     }
+    },
+    {
+     "id": "maija-ja-sieni",
+     "title": "Maija ja sieni",
+     "line": "Uutta vaiheessa 7: h ja j (”hei”, ”Maija”) ja vokaalipari ie (”sieni”, ”sientä”).",
+     "pages": {
+      "book": "minikirjat-k628-maijajasieni",
+      "color": null,
+      "talk": "minikirjat-k631-maijajasieni"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "vaihe-8",
+   "hasPage": true,
+   "skill": "y, ö, d ja yö, äy, öy, öi",
+   "sounds": [
+    {
+     "spelling": "y"
+    },
+    {
+     "spelling": "ö"
+    },
+    {
+     "spelling": "d"
+    },
+    {
+     "spelling": "yö"
+    },
+    {
+     "spelling": "äy"
+    },
+    {
+     "spelling": "öy"
+    },
+    {
+     "spelling": "öi"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 8: y, ö, d ja yö, äy, öy, öi",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 8: y, ö, d ja yö, äy, öy, öi. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "pyry-ja-lyhty",
+     "title": "Pyry ja lyhty",
+     "line": "Uutta vaiheessa 8: y, ö ja d (”Pyry”, ”lyhty”, ”lyhdyn”) ja vokaalipari öy (”löytää”).",
+     "pages": {
+      "book": "minikirjat-k628-pyryjalyhty",
+      "color": null,
+      "talk": "minikirjat-k631-pyryjalyhty"
+     }
+    },
+    {
+     "id": "kylma-loyly",
+     "title": "Kylmä löyly",
+     "line": "Uutta vaiheessa 8: y, ö ja d (”kylmä”, ”veden”, ”Aada”) ja vokaalipari öy (”löyly”).",
+     "pages": {
+      "book": "minikirjat-k628-kylmaloyly",
+      "color": null,
+      "talk": "minikirjat-k631-kylmaloyly"
+     }
+    },
+    {
+     "id": "vaino-loytaa-koyden",
+     "title": "Väinö löytää köyden",
+     "line": "Uutta vaiheessa 8: y, ö ja d (”Väinö”, ”köyden”) ja vokaalipari öy (”köysi”).",
+     "pages": {
+      "book": "minikirjat-k628-vainoloytaakoyden",
+      "color": null,
+      "talk": "minikirjat-k631-vainoloytaakoyden"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "vaihe-9",
+   "hasPage": true,
+   "skill": "ll, mm, nn, rr ja ss",
+   "sounds": [
+    {
+     "spelling": "ll"
+    },
+    {
+     "spelling": "mm"
+    },
+    {
+     "spelling": "nn"
+    },
+    {
+     "spelling": "rr"
+    },
+    {
+     "spelling": "ss"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 9: ll, mm, nn, rr ja ss",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 9: ll, mm, nn, rr ja ss. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "mummon-pulla",
+     "title": "Mummon pulla",
+     "line": "Uutta vaiheessa 9: kaksi samaa konsonanttia (”mummo”, ”pulla”, ”Emman”, ”täynnä”).",
+     "pages": {
+      "book": "minikirjat-k628-mummonpulla",
+      "color": null,
+      "talk": "minikirjat-k631-mummonpulla"
+     }
+    },
+    {
+     "id": "kissa-ja-hissi",
+     "title": "Kissa ja hissi",
+     "line": "Uutta vaiheessa 9: kaksi samaa konsonanttia (”kissa”, ”hissi”, ”Anna”, ”kehrää”).",
+     "pages": {
+      "book": "minikirjat-k628-kissajahissi",
+      "color": null,
+      "talk": "minikirjat-k631-kissajahissi"
+     }
+    },
+    {
+     "id": "hassu-kello",
+     "title": "Hassu kello",
+     "line": "Uutta vaiheessa 9: kaksi samaa konsonanttia (”kello”, ”hassu”, ”Milla”).",
+     "pages": {
+      "book": "minikirjat-k628-hassukello",
+      "color": null,
+      "talk": "minikirjat-k631-hassukello"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "vaihe-10",
+   "hasPage": true,
+   "skill": "kk, pp ja tt",
+   "sounds": [
+    {
+     "spelling": "kk"
+    },
+    {
+     "spelling": "pp"
+    },
+    {
+     "spelling": "tt"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 10: kk, pp ja tt",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 10: kk, pp ja tt. Jokainen kirja taitellaan yhdestä arkista, ja mukana on kysymyksiä juteltavaksi.",
+   "books": [
+    {
+     "id": "kissa-ja-pallo",
+     "title": "Kissa ja pallo",
+     "line": "Uutta vaiheessa 10: pp (”hyppää”).",
+     "pages": {
+      "book": "minikirjat-k628-kissajapallo",
+      "color": null,
+      "talk": "minikirjat-k631-kissajapallo"
+     }
+    },
+    {
+     "id": "kuka-soi-kakun",
+     "title": "Kuka söi kakun?",
+     "line": "Uutta vaiheessa 10: kk ja tt (”kakku”, ”ukki”, ”Otto”).",
+     "pages": {
+      "book": "minikirjat-k628-kukasoikakun",
+      "color": null,
+      "talk": "minikirjat-k631-kukasoikakun"
+     }
+    },
+    {
+     "id": "hattu-lentaa",
+     "title": "Hattu lentää",
+     "line": "Uutta vaiheessa 10: tt, pp ja kk (”hattu”, ”nappaa”, ”Mikko”).",
+     "pages": {
+      "book": "minikirjat-k628-hattulentaa",
+      "color": null,
+      "talk": "minikirjat-k631-hattulentaa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "vaihe-11",
+   "hasPage": true,
+   "skill": "kolmen tavun sanat",
+   "sounds": [
+    {
+     "spelling": "kolme tavua",
+     "example": "omena"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 11: kolmen tavun sanat",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 11: kolmen tavun sanat. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "orava-ja-omena",
+     "title": "Orava ja omena",
+     "line": "Uutta vaiheessa 11: kolmen tavun sanat (”omena”, ”orava”, ”oksalla”).",
+     "pages": {
+      "book": "minikirjat-k628-oravajaomena",
+      "color": null,
+      "talk": "minikirjat-k631-oravajaomena"
+     }
+    },
+    {
+     "id": "lapanen-hukassa",
+     "title": "Lapanen hukassa",
+     "line": "Uutta vaiheessa 11: kolmen tavun sanat (”lapanen”, ”Aleksi”, ”repussa”, ”pihalla”).",
+     "pages": {
+      "book": "minikirjat-k628-lapanenhukassa",
+      "color": null,
+      "talk": "minikirjat-k631-lapanenhukassa"
+     }
+    },
+    {
+     "id": "sateella-metsassa",
+     "title": "Sateella metsässä",
+     "line": "Uutta vaiheessa 11: kolmen tavun sanat (”sateella”, ”metsässä”, ”Samira”).",
+     "pages": {
+      "book": "minikirjat-k628-sateellametsassa",
+      "color": null,
+      "talk": "minikirjat-k631-sateellametsassa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "vaihe-12",
+   "hasPage": true,
+   "skill": "tavuraja vokaalien välissä",
+   "sounds": [
+    {
+     "spelling": "tavuraja vokaalien välissä",
+     "example": "lukea"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "kolme tavua",
+       "example": "omena"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 12: tavuraja vokaalien välissä",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 12: tavuraja vokaalien välissä. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "haluan-koiran",
+     "title": "Haluan koiran",
+     "line": "Uutta vaiheessa 12: kaksi vokaalia, jotka kuuluvat eri tavuihin (”ki-pe-ä”, ”ha-lu-an”, ”Le-a”).",
+     "pages": {
+      "book": "minikirjat-k628-haluankoiran",
+      "color": null,
+      "talk": "minikirjat-k631-haluankoiran"
+     }
+    },
+    {
+     "id": "vihrea-ovi",
+     "title": "Vihreä ovi",
+     "line": "Uutta vaiheessa 12: kaksi vokaalia, jotka kuuluvat eri tavuihin (”vih-re-ä”, ”o-ve-a”, ”Le-on”).",
+     "pages": {
+      "book": "minikirjat-k628-vihreaovi",
+      "color": null,
+      "talk": "minikirjat-k631-vihreaovi"
+     }
+    },
+    {
+     "id": "pimea-metsa",
+     "title": "Pimeä metsä",
+     "line": "Uutta vaiheessa 12: kaksi vokaalia, jotka kuuluvat eri tavuihin (”pi-me-ä”, ”va-lo-a”, ”Pi-a”).",
+     "pages": {
+      "book": "minikirjat-k628-pimeametsa",
+      "color": null,
+      "talk": "minikirjat-k631-pimeametsa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "vaihe-13",
+   "hasPage": true,
+   "skill": "nk ja ng",
+   "sounds": [
+    {
+     "spelling": "nk"
+    },
+    {
+     "spelling": "ng"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "kolme tavua",
+       "example": "omena"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "tavuraja vokaalien välissä",
+       "example": "lukea"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 13: nk ja ng",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 13: nk ja ng. Jokainen kirja taitellaan yhdestä arkista, ja mukana on kysymyksiä juteltavaksi.",
+   "books": [
+    {
+     "id": "tyhja-rengas",
+     "title": "Tyhjä rengas",
+     "line": "Uutta vaiheessa 13: ng ja nk (”rengas”, ”Inka”).",
+     "pages": {
+      "book": "minikirjat-k628-tyhjarengas",
+      "color": null,
+      "talk": "minikirjat-k631-tyhjarengas"
+     }
+    },
+    {
+     "id": "kengat-hukassa",
+     "title": "Kengät hukassa",
+     "line": "Uutta vaiheessa 13: ng ja nk (”kengät”, ”kenkiään”).",
+     "pages": {
+      "book": "minikirjat-k628-kengathukassa",
+      "color": null,
+      "talk": "minikirjat-k631-kengathukassa"
+     }
+    },
+    {
+     "id": "kuningas-nukkuu",
+     "title": "Kuningas nukkuu",
+     "line": "Uutta vaiheessa 13: ng (”kuningas”).",
+     "pages": {
+      "book": "minikirjat-k628-kuningasnukkuu",
+      "color": null,
+      "talk": "minikirjat-k631-kuningasnukkuu"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "vaihe-14",
+   "hasPage": true,
+   "skill": "neljän tavun sanat",
+   "sounds": [
+    {
+     "spelling": "neljä tavua",
+     "example": "perunoita"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "grades": [
+    1,
+    1
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "s"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "pitkä vokaali",
+       "example": "siili"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "konsonantti tavun lopussa",
+       "example": "on"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ei"
+      },
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "ui"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ää"
+      },
+      {
+       "spelling": "äi"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "p"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "eu"
+      },
+      {
+       "spelling": "iu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "uo"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "d"
+      },
+      {
+       "spelling": "yö"
+      },
+      {
+       "spelling": "äy"
+      },
+      {
+       "spelling": "öy"
+      },
+      {
+       "spelling": "öi"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "kk"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "kolme tavua",
+       "example": "omena"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "tavuraja vokaalien välissä",
+       "example": "lukea"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "nk"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Tavutetut minikirjat, vaihe 14: neljän tavun sanat",
+   "metaDescription": "Tulostettavia tavutettuja minikirjoja 1. luokalle, vaihe 14: neljän tavun sanat. Jokainen kirja taitellaan yhdestä arkista.",
+   "books": [
+    {
+     "id": "kilpikonna-karkaa",
+     "title": "Kilpikonna karkaa",
+     "line": "Uutta vaiheessa 14: neljän tavun sanat (”kilpikonna”, ”karkulainen”, ”Emilia”).",
+     "pages": {
+      "book": "minikirjat-k628-kilpikonnakarkaa",
+      "color": null,
+      "talk": "minikirjat-k631-kilpikonnakarkaa"
+     }
+    },
+    {
+     "id": "muurahaisen-matka",
+     "title": "Muurahaisen matka",
+     "line": "Uutta vaiheessa 14: neljän tavun sanat (”muurahainen”, ”muurahaisen”).",
+     "pages": {
+      "book": "minikirjat-k628-muurahaisenmatka",
+      "color": null,
+      "talk": "minikirjat-k631-muurahaisenmatka"
+     }
+    },
+    {
+     "id": "perunoita-maasta",
+     "title": "Perunoita maasta",
+     "line": "Uutta vaiheessa 14: neljän tavun sanat (”perunoita”).",
+     "pages": {
+      "book": "minikirjat-k628-perunoitamaasta",
+      "color": null,
+      "talk": "minikirjat-k631-perunoitamaasta"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "taso-a",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Kuvalliset minikirjat 1. luokalle, taso A",
+   "metaDescription": "Tulostettavia kuvallisia minikirjoja, taso A: yksi lyhyt lause sivulla, toistuva lausemalli ja selkeä kuva. Lukemisen harjoitteluun 1. luokalle.",
+   "books": [
+    {
+     "id": "metsan-elaimet",
+     "title": "Kuka asuu metsässä?",
+     "pictureWords": [
+      "siili",
+      "orava",
+      "karhu"
+     ],
+     "newWords": [
+      "metsässä"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-metsanelaimet",
+      "color": "minikirjat-k630-metsanelaimet",
+      "talk": "minikirjat-k631-metsanelaimet"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "squirrel"
+     }
+    },
+    {
+     "id": "otan-omenan",
+     "title": "Otan omenan",
+     "pictureWords": [
+      "omenan",
+      "banaanin",
+      "päärynä"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-otanomenan",
+      "color": "minikirjat-k630-otanomenan",
+      "talk": "minikirjat-k631-otanomenan"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "nalle-on-rakas",
+     "title": "Nalle on rakas",
+     "pictureWords": [
+      "pallo",
+      "juna",
+      "nalle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-nalleonrakas",
+      "color": "minikirjat-k630-nalleonrakas",
+      "talk": "minikirjat-k631-nalleonrakas"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "teddy_bear"
+     }
+    },
+    {
+     "id": "ulos-lumeen",
+     "title": "Ulos lumeen!",
+     "pictureWords": [
+      "pipo",
+      "lapaset",
+      "saappaat"
+     ],
+     "newWords": [
+      "päähän",
+      "jalkaan"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-uloslumeen",
+      "color": "minikirjat-k630-uloslumeen",
+      "talk": "minikirjat-k631-uloslumeen"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "hat"
+     }
+    },
+    {
+     "id": "aamupala",
+     "title": "Aamupala",
+     "pictureWords": [
+      "puuroa",
+      "leipää",
+      "munan"
+     ],
+     "newWords": [
+      "aamupala",
+      "syö",
+      "syön"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-aamupala",
+      "color": null,
+      "talk": "minikirjat-k631-aamupala"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "porridge"
+     }
+    },
+    {
+     "id": "naen-linnun",
+     "title": "Näen linnun",
+     "pictureWords": [
+      "tikan",
+      "joutsenen",
+      "lokki"
+     ],
+     "newWords": [
+      "linnun"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-naenlinnun",
+      "color": null,
+      "talk": "minikirjat-k631-naenlinnun"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "seagull"
+     }
+    },
+    {
+     "id": "rannalla",
+     "title": "Rannalla",
+     "pictureWords": [
+      "lapio",
+      "ämpäri",
+      "simpukka"
+     ],
+     "newWords": [
+      "rannalla"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-rannalla",
+      "color": null,
+      "talk": "minikirjat-k631-rannalla"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "seashell"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "taso-b",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Kuvalliset minikirjat 1. luokalle, taso B",
+   "metaDescription": "Tulostettavia kuvallisia minikirjoja, taso B: lyhyitä lauseita ja lausemalli, joka muuttuu usein viimeisellä sivulla. Lukemisen harjoitteluun 1. luokalle.",
+   "books": [
+    {
+     "id": "jarvella",
+     "title": "Järvellä",
+     "pictureWords": [
+      "liivit",
+      "vene",
+      "joutsen"
+     ],
+     "newWords": [
+      "järvellä",
+      "puen"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-jarvella",
+      "color": null,
+      "talk": "minikirjat-k631-jarvella"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "boat"
+     }
+    },
+    {
+     "id": "marjat",
+     "title": "Marjat",
+     "pictureWords": [
+      "mustikka",
+      "mansikka",
+      "vadelma"
+     ],
+     "newWords": [
+      "sininen",
+      "punainen",
+      "suussa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-marjat",
+      "color": null,
+      "talk": "minikirjat-k631-marjat"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "strawberry"
+     }
+    },
+    {
+     "id": "missa-kaikki-ovat",
+     "title": "Missä kaikki ovat?",
+     "pictureWords": [
+      "keinu",
+      "liukumäki",
+      "palikoiden"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-missakaikkiovat",
+      "color": "minikirjat-k630-missakaikkiovat",
+      "talk": "minikirjat-k631-missakaikkiovat"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "swing"
+     }
+    },
+    {
+     "id": "kuka-menee-lujaa",
+     "title": "Kuka menee lujaa?",
+     "pictureWords": [
+      "pulkka",
+      "hiihtäjä",
+      "lumiukko"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kukameneelujaa",
+      "color": null,
+      "talk": "minikirjat-k631-kukameneelujaa"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "olen-iloinen",
+     "title": "Olen iloinen",
+     "pictureWords": [
+      "vihainen",
+      "surullinen",
+      "iloinen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-oleniloinen",
+      "color": null,
+      "talk": "minikirjat-k631-oleniloinen"
+     },
+     "cover": {
+      "theme": "emotions",
+      "noun": "happy"
+     }
+    },
+    {
+     "id": "kaikki-reppuun",
+     "title": "Kaikki reppuun!",
+     "pictureWords": [
+      "kartta",
+      "taskulamppu",
+      "makuupussi"
+     ],
+     "newWords": [
+      "reppuun",
+      "mahdu"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kaikkireppuun",
+      "color": null,
+      "talk": "minikirjat-k631-kaikkireppuun"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "map"
+     }
+    },
+    {
+     "id": "iltapesu",
+     "title": "Iltapesu",
+     "pictureWords": [
+      "hammasharja",
+      "suihku",
+      "pyjama"
+     ],
+     "newWords": [
+      "iltapesu"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-iltapesu",
+      "color": null,
+      "talk": "minikirjat-k631-iltapesu"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "toothbrush"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "taso-c",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Kuvalliset minikirjat 1. luokalle, taso C",
+   "metaDescription": "Tulostettavia kuvallisia minikirjoja, taso C: pieniä tarinoita ja tietokirjoja, useimmilla sivuilla kaksi lausetta. Lukemisen harjoitteluun 1. luokalle.",
+   "books": [
+    {
+     "id": "saunailta",
+     "title": "Saunailta",
+     "pictureWords": [
+      "sauna",
+      "kiuas",
+      "järvi"
+     ],
+     "newWords": [
+      "saunailta"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-saunailta",
+      "color": null,
+      "talk": "minikirjat-k631-saunailta"
+     },
+     "cover": null
+    },
+    {
+     "id": "eeva-kalassa",
+     "title": "Eeva kalassa",
+     "pictureWords": [
+      "vapa",
+      "ahven",
+      "järvessä"
+     ],
+     "newWords": [
+      "kalassa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-eevakalassa",
+      "color": null,
+      "talk": "minikirjat-k631-eevakalassa"
+     },
+     "cover": null
+    },
+    {
+     "id": "joulu-tulee",
+     "title": "Joulu tulee",
+     "pictureWords": [
+      "kynttilä",
+      "pipari",
+      "joulupukki"
+     ],
+     "newWords": [
+      "joulua"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-joulutulee",
+      "color": "minikirjat-k630-joulutulee",
+      "talk": "minikirjat-k631-joulutulee"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "candle"
+     }
+    },
+    {
+     "id": "siilin-talvi",
+     "title": "Siilin talvi",
+     "pictureWords": [
+      "siili",
+      "puu",
+      "kuusi"
+     ],
+     "newWords": [
+      "pudottaa",
+      "lumessa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-siilintalvi",
+      "color": null,
+      "talk": "minikirjat-k631-siilintalvi"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "hedgehog"
+     }
+    },
+    {
+     "id": "siemen-ja-kukka",
+     "title": "Siemen ja kukka",
+     "pictureWords": [
+      "siemen",
+      "kannu",
+      "auringonkukka"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-siemenjakukka",
+      "color": null,
+      "talk": "minikirjat-k631-siemenjakukka"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "kuka-valvoo",
+     "title": "Kuka valvoo?",
+     "pictureWords": [
+      "talo",
+      "ikkuna",
+      "vauva"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kukavalvoo",
+      "color": null,
+      "talk": "minikirjat-k631-kukavalvoo"
+     },
+     "cover": null
+    },
+    {
+     "id": "paasiainen-tulee",
+     "title": "Pääsiäinen tulee",
+     "pictureWords": [
+      "munan",
+      "pajunkissa",
+      "tipu"
+     ],
+     "newWords": [
+      "pääsiäinen"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-paasiainentulee",
+      "color": null,
+      "talk": "minikirjat-k631-paasiainentulee"
+     },
+     "cover": {
+      "theme": "easter",
+      "noun": "chick"
+     }
+    }
+   ]
+  }
+ ]
+}

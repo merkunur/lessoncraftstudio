@@ -1,0 +1,812 @@
+{
+ "$comment": "1. luokka, Ympäristöoppi: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi1-ymp-koulutie",
+   "slug": "turvallinen-koulutie-1-luokka",
+   "title": "Turvallinen koulutie",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Turvallinen koulutie",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat piirtävät koulutiensä, etsivät turvallisen ylityspaikan ja opettelevat liikennemerkkejä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:my-way-to-school-map",
+     "types": [
+      "G1-777"
+     ],
+     "title": "Koulutieni kartalla",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T13"
+    },
+    {
+     "point": "K:road-safety",
+     "types": [
+      "G1-767"
+     ],
+     "title": "Mistä ylitän kadun turvallisesti?",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-384"
+     ],
+     "title": "Liikennemerkkejä koulutiellä",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T13"
+    },
+    {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-950"
+     ],
+     "title": "Hätäkorttini: 112 ja aikuisen numero",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-syksy",
+   "slug": "syksy-luonnossa-1-luokka",
+   "title": "Syksy metsässä ja pihalla",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Syksy luonnossa | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat pakkaavat retkirepun, tunnistavat puita, katsovat sieniä ja seuraavat muuttolintuja.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:pack-for-a-trip",
+     "types": [
+      "G1-018"
+     ],
+     "title": "Retkireppu: mitä puen ja mitä pakkaan?",
+     "line": "YM.1-2.T4 YM.1-2.S2"
+    },
+    {
+     "point": "1:same-spot-four-seasons",
+     "types": [
+      "G1-011"
+     ],
+     "title": "Oma tutkimusruutu: sama paikka neljä kertaa vuodessa",
+     "line": "YM.1-2.S3 YM.1-2.T1 YM.1-2.T6"
+    },
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "title": "Puun osat: lehtipuu ja havupuu",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Mikä puu? Koivu, pihlaja, vaahtera ja haapa",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:conifers",
+     "types": [
+      "G1-951"
+     ],
+     "title": "Kuusi, mänty ja kataja",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:mushrooms-look-never-taste",
+     "types": [
+      "G1-769"
+     ],
+     "title": "Sienet: katson, en maista",
+     "line": "YM.1-2.S3 YM.1-2.T8"
+    },
+    {
+     "point": "1:migrating-birds",
+     "types": [
+      "G1-952"
+     ],
+     "title": "Muuttolinnut ja talvehtivat linnut",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "G1-753"
+     ],
+     "title": "Miten metsän eläimet valmistautuvat talveen?",
+     "line": "YM.1-2.S3 YM.1-2.S5"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-keho",
+   "slug": "keho-aistit-ja-hyvat-tavat-1-luokka",
+   "title": "Keho, aistit ja hyvät tavat",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Keho ja aistit | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat nimeävät kehon osat, tutkivat viittä aistia, tuntevat nivelet ja harjoittelevat hyviä tapoja.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "Kehon osat: kirjoita sana",
+     "line": "YM.1-2.S1 YM.1-2.T12"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "title": "Viisi aistia: millä aistin tämän?",
+     "line": "YM.1-2.S1 YM.1-2.T6"
+    },
+    {
+     "point": "1:five-senses",
+     "id": "aistielimet-ja-mita-ne-kertovat",
+     "types": [
+      "G1-360",
+      "G1-361"
+     ],
+     "title": "Aistielimet ja mitä ne kertovat",
+     "line": "YM.1-2.S1 YM.1-2.T6"
+    },
+    {
+     "point": "1:five-senses",
+     "id": "aistirata-haista-maista-tunnustele-ja-kuuntele",
+     "types": [
+      "G1-770"
+     ],
+     "title": "Aistirata: haista, maista, tunnustele ja kuuntele",
+     "line": "YM.1-2.T6 YM.1-2.S1 YM.1-2.S4"
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "title": "Nivelet ja luut: missä keho taipuu?",
+     "line": "YM.1-2.S1 YM.1-2.T12"
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404"
+     ],
+     "title": "Puhtaat hampaat ja puhtaat kädet",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "1:healthy-habits",
+     "id": "hyvien-tapojen-viikko",
+     "types": [
+      "G1-405"
+     ],
+     "title": "Hyvien tapojen viikko",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "title": "Päiväni rytmi: liikun, opin, syön ja nukun",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-ruoka",
+   "slug": "ruoka-ja-kouluruokailu-1-luokka",
+   "title": "Ruoka ja kouluruokailu",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Ruoka ja kouluruokailu",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat kokoavat lautasmallin, maistelevat, tutkivat leivän matkaa ja sopivat ruokailun tavoista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:plate-model-lunch",
+     "types": [
+      "G1-771"
+     ],
+     "title": "Lautasmalli: puolet kasviksia",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "1:school-meal",
+     "types": [
+      "G1-973"
+     ],
+     "title": "Kouluruokala: mikä tekee ruokahetkestä mukavan?",
+     "line": "YM.1-2.S5 YM.1-2.S2 YM.1-2.T10"
+    },
+    {
+     "point": "1:taste-tests",
+     "types": [
+      "G1-972"
+     ],
+     "title": "Makea, suolainen, hapan vai kitkerä? Maistellaan yhdessä",
+     "line": "YM.1-2.T6 YM.1-2.S5"
+    },
+    {
+     "point": "1:many-jobs-one-good",
+     "types": [
+      "G1-855"
+     ],
+     "title": "Ruisleivän matka pellolta pöytään",
+     "line": "YM.1-2.S5 YM.1-2.T9"
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "title": "Mitä saamme eläimiltä?",
+     "line": "YM.1-2.S5 YM.1-2.T7"
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "Hyvä välipala iltapäiväksi",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ],
+     "title": "Ruoka-allergia: huolehdimme toisistamme",
+     "line": "YM.1-2.S5 YM.1-2.S2 YM.1-2.T10"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-valo",
+   "slug": "pimea-ja-valo-1-luokka",
+   "title": "Pimeä ja valo",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Pimeä ja valo | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat kokeilevat valoa ja varjoa, tutkivat heijastinta ja vertaavat päivän pituutta eri puolilla Suomea.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "title": "Heijastin: näynkö pimeässä?",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Näkeekö pimeässä? Kurkistuslaatikko",
+     "line": "YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "Pääseekö valo läpi?",
+     "line": "YM.1-2.S4 YM.1-2.T6 YM.1-2.T7"
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Näin syntyy varjo",
+     "line": "YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "Taivas päivällä ja yöllä",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "1:daylight-hours",
+     "types": [
+      "G1-637"
+     ],
+     "title": "Kuinka pitkä on päivä? Helsinki ja Utsjoki",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-turvataidot",
+   "slug": "tunnetaidot-ja-turvataidot-1-luokka",
+   "title": "Tunnetaidot ja turvataidot",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Tunnetaidot ja turvataidot 1. luokka | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat nimeävät tunteita, opettelevat turvataitoja ja harjoittelevat, kenelle kerrotaan ja mistä saa apua.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:meet-tell-share-feelings",
+     "types": [
+      "G1-969"
+     ],
+     "title": "Miltä minusta tuntuu tänään?",
+     "line": "YM.1-2.S1 YM.1-2.T10"
+    },
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ],
+     "title": "Vatsassa kutittaa: kun jännittää",
+     "line": "YM.1-2.S1 YM.1-2.T10"
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ],
+     "title": "Leikkiä, kiusoittelua vai kiusaamista?",
+     "line": "YM.1-2.S2 YM.1-2.T10"
+    },
+    {
+     "point": "1:my-body-belongs-to-me",
+     "types": [
+      "G1-953"
+     ],
+     "title": "Kehoni on minun: oikeat sanat ja uimapukusääntö",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T10"
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "title": "Sano ei, lähde pois, kerro aikuiselle",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "1:home-after-school",
+     "needs": "fi-science-1",
+     "title": "Avain mukana: kun tulen kotiin yksin",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "1:medicine-safety",
+     "types": [
+      "G1-841"
+     ],
+     "title": "Lääkkeen antaa aina aikuinen",
+     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8"
+    },
+    {
+     "point": "1:online-feels-wrong-get-help",
+     "types": [
+      "G1-896"
+     ],
+     "title": "Outoa näytöllä? Näytä aikuiselle",
+     "line": "YM.1-2.S2 YM.1-2.T11 YM.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-talvi",
+   "slug": "talvi-saa-ja-jaa-1-luokka",
+   "title": "Talvi, sää ja jää",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Talvi, sää ja jää",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat lukevat sääennustetta, tutkivat jäätä, seuraavat lumijälkiä ja opettelevat jääturvallisuutta.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Säätilat ja viikon sääennuste",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    },
+    {
+     "point": "1:dress-in-layers",
+     "needs": "fi-science-2",
+     "title": "Pakkaspäivä: puen kerroksia",
+     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8"
+    },
+    {
+     "point": "1:ice-on-the-lake",
+     "types": [
+      "G1-019"
+     ],
+     "title": "Jäälle vain aikuisen kanssa",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:ice-melt-fastest",
+     "types": [
+      "G2-595"
+     ],
+     "title": "Missä jääpala sulaa nopeimmin?",
+     "line": "YM.1-2.S4 YM.1-2.T5 YM.1-2.T6"
+    },
+    {
+     "point": "1:animal-tracks",
+     "types": [
+      "G1-772"
+     ],
+     "title": "Lumijäljet: kuka tästä meni?",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:winter-birds",
+     "types": [
+      "G1-957"
+     ],
+     "title": "Talvilintuja ruokintapaikalla",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Sää eri vuodenaikoina",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-tekniikka",
+   "slug": "arjen-tekniikka-ja-keksinnot-1-luokka",
+   "title": "Arjen tekniikka ja keksinnöt",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Arjen tekniikka | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat saranoita ja lukkoja, lajittelevat materiaaleja, palauttavat pantin ja keksivät itse.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:hinge-lock-zipper",
+     "types": [
+      "G1-013"
+     ],
+     "title": "Miten se aukeaa? Sarana, lukko ja vetoketju",
+     "line": "YM.1-2.T9 YM.1-2.S4"
+    },
+    {
+     "point": "1:sort-by-property",
+     "types": [
+      "G1-898"
+     ],
+     "title": "Lajittelen ominaisuuden mukaan: kova, pehmeä, sileä, karhea",
+     "line": "YM.1-2.T7 YM.1-2.S4"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Mistä se on tehty? Lajittelen jätteet",
+     "line": "YM.1-2.S6 YM.1-2.T3"
+    },
+    {
+     "point": "1:deposit-return",
+     "types": [
+      "G1-012"
+     ],
+     "title": "Pullon ja tölkin matka: panttikone",
+     "line": "YM.1-2.S6 YM.1-2.T3 YM.1-2.T9"
+    },
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Äänipisteet: tunnetko värähtelyn?",
+     "line": "YM.1-2.T6 YM.1-2.S4"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Purkkipuhelin: kuuletko minut?",
+     "line": "YM.1-2.T9 YM.1-2.S4"
+    },
+    {
+     "point": "1:my-invention",
+     "types": [
+      "G1-975"
+     ],
+     "title": "Oma keksintöni",
+     "line": "YM.1-2.T9 YM.1-2.S4 YM.1-2.T14"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-vesi",
+   "slug": "vesi-kelluu-ja-uppoaa-1-luokka",
+   "title": "Vesi: kelluu vai uppoaa?",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Kelluu vai uppoaa",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat vertaavat lätäkköä, järveä ja merta, kokeilevat kellumista ja rakentavat lautan.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:puddle-to-ocean",
+     "types": [
+      "G1-899"
+     ],
+     "title": "Lätäköstä mereen: puro, joki, järvi ja meri",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T12"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399"
+     ],
+     "title": "Kelluuko vai uppoaako? Arvaan ja kokeilen",
+     "line": "YM.1-2.S4 YM.1-2.T5 YM.1-2.T6"
+    },
+    {
+     "point": "1:sink-float",
+     "id": "painava-vai-kevyt-uppoaako-painava-aina",
+     "types": [
+      "G1-408"
+     ],
+     "title": "Painava vai kevyt: uppoaako painava aina?",
+     "line": "YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "1:design-a-raft",
+     "types": [
+      "G1-642"
+     ],
+     "title": "Rakennamme lautan",
+     "line": "YM.1-2.T9 YM.1-2.T10 YM.1-2.S4"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-elaimet",
+   "slug": "lemmikit-ja-kotielaimet-1-luokka",
+   "title": "Lemmikit ja maatilan eläimet",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Lemmikit ja kotieläimet",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat ryhmittelevät eläimiä, hoitavat lemmikkiä, lukevat koiran eleitä ja nimeävät eläinperheet.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Karvaa, höyheniä vai suomuja?",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Näin hoidan lemmikkiä",
+     "line": "YM.1-2.S5 YM.1-2.T3"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "Mitä koira ja kissa kertovat eleillään?",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "1:farm-animal-families",
+     "types": [
+      "G1-014"
+     ],
+     "title": "Lehmä, sonni ja vasikka: maatilan eläinperheet",
+     "line": "YM.1-2.S5 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-kevat",
+   "slug": "kevat-kasvit-ja-elaimet-1-luokka",
+   "title": "Kevät: kasvit ja eläimet heräävät",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Kevät luonnossa | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat etsivät kevään merkkejä, kylvävät siemeniä ja seuraavat, miten perhonen, sammakko ja kana kasvavat.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "title": "Kevään merkkejä: leskenlehti, sinivuokko ja valkovuokko",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Kasvin osat",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "title": "Kylvän ja istutan: mitä teen ensin?",
+     "line": "YM.1-2.S4 YM.1-2.S5"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-388"
+     ],
+     "title": "Siemenestä kasviksi: kasvun vaiheet",
+     "line": "YM.1-2.S3 YM.1-2.S4"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "munasta-tipuksi",
+     "types": [
+      "G1-203"
+     ],
+     "title": "Munasta tipuksi",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "munasta-perhoseksi",
+     "types": [
+      "G1-377",
+      "G1-390"
+     ],
+     "title": "Munasta perhoseksi",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:life-cycles",
+     "id": "kudusta-sammakoksi",
+     "types": [
+      "G1-389"
+     ],
+     "title": "Kudusta sammakoksi",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:like-parents",
+     "types": [
+      "G1-640"
+     ],
+     "title": "Poikanen on melkein kuin emonsa",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206"
+     ],
+     "title": "Missä eläin elää ja mitä se syö?",
+     "line": "YM.1-2.S3 YM.1-2.S5"
+    }
+   ]
+  },
+  {
+   "id": "fi1-ymp-pihakartta",
+   "slug": "pihakartta-ja-lahiymparisto-1-luokka",
+   "title": "Pihakartta ja lähiympäristö",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 1. luokka: Pihakartta | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 1. luokka: {L} oppituntia {W} viikoksi. Oppilaat lukevat karttamerkkejä, piirtävät pihakartan ja pitävät huolta omasta lähiympäristöstään.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:where-in-the-classroom",
+     "types": [
+      "G1-852"
+     ],
+     "title": "Luokan kartta: vasemmalla, oikealla, vieressä",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-379"
+     ],
+     "title": "Karttamerkit: etsin ja lasken",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    },
+    {
+     "point": "1:map-key",
+     "id": "kerro-reitti-ja-loyda-aarre",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "title": "Kerro reitti ja löydä aarre",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    },
+    {
+     "point": "1:map-key",
+     "id": "piirran-pihakartan",
+     "types": [
+      "G1-530"
+     ],
+     "title": "Piirrän pihakartan",
+     "line": "YM.1-2.S3 YM.1-2.T13 YM.1-2.T4"
+    },
+    {
+     "point": "1:explore-the-neighbourhood",
+     "types": [
+      "G1-778"
+     ],
+     "title": "Löytöretki lähiympäristöön",
+     "line": "YM.1-2.S3 YM.1-2.S6 YM.1-2.T4"
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "G2-687"
+     ],
+     "title": "Kuka täällä työskentelee?",
+     "line": "YM.1-2.S3 YM.1-2.S6"
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G1-661"
+     ],
+     "title": "Pidämme huolta lähipaikastamme",
+     "line": "YM.1-2.S6 YM.1-2.T3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "fi1-ymp-koulutie",
+   "fi1-ymp-syksy",
+   "fi1-ymp-keho",
+   "fi1-ymp-ruoka",
+   "fi1-ymp-valo",
+   "fi1-ymp-turvataidot",
+   "fi1-ymp-talvi",
+   "fi1-ymp-tekniikka",
+   "fi1-ymp-vesi",
+   "fi1-ymp-elaimet",
+   "fi1-ymp-kevat",
+   "fi1-ymp-pihakartta"
+  ]
+ }
+}

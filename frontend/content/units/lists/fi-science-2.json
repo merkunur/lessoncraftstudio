@@ -1,0 +1,816 @@
+{
+ "$comment": "2. luokka, Ympäristöoppi: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi2-ymp-metsa",
+   "slug": "metsa-ja-suo-2-luokka",
+   "title": "Metsä ja suo",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Metsä ja suo | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat metsän kerroksia, marjoja, eläinten jälkiä ja suota ja rakentavat ravintoketjun.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712"
+     ],
+     "title": "Metsän kerrokset maasta latvaan",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T12"
+    },
+    {
+     "point": "2:forest-berries",
+     "types": [
+      "G2-016"
+     ],
+     "title": "Metsän marjat: mustikka, puolukka, vadelma ja ne, joihin ei kosketa",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T8"
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "title": "Lajibongaus metsäretkellä",
+     "line": "YM.1-2.S3 YM.1-2.T4 YM.1-2.T7 YM.1-2.T2"
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "title": "Kuka täällä on käynyt? Syödyt kävyt ja muut merkit",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T5"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "sopiva-kotiinsa-elainten-sopeutuminen",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "Sopiva kotiinsa: eläinten sopeutuminen",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "metsa-niitty-jarvi-ja-meri-kuka",
+     "types": [
+      "G1-398",
+      "G1-406"
+     ],
+     "title": "Metsä, niitty, järvi ja meri: kuka ei asu täällä?",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "title": "Kuka syö kenet? Metsän ravintoketju",
+     "line": "YM.1-2.S5 YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "2:moose-year",
+     "needs": "fi-science-3",
+     "title": "Hirven vuosi",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T1"
+    },
+    {
+     "point": "2:bog-life",
+     "needs": "fi-science-4",
+     "title": "Suo: märkä ja hiljainen elinympäristö",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.S6"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-keho",
+   "slug": "keho-ja-terveys-2-luokka",
+   "title": "Kehon sisällä ja terveenä",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Keho ja terveys | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat löytävät sydämen ja keuhkot, laskevat hampaita, seuraavat untaan ja estävät tautien tarttumista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "title": "Aivot, sydän, keuhkot ja vatsa: missä ne ovat?",
+     "line": "YM.1-2.S1 YM.1-2.T12 YM.1-2.T13"
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "title": "Maitohampaat ja pysyvät hampaat",
+     "line": "YM.1-2.S1 YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "title": "Kasvan: pituus, jalka ja käsi",
+     "line": "YM.1-2.S1 YM.1-2.T6 YM.1-2.T15"
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Miksi pesen kädet ja harjaan hampaat?",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Bakteerit, virukset ja rokote",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "2:common-illnesses",
+     "types": [
+      "G2-133"
+     ],
+     "title": "Flunssa, vatsatauti vai vesirokko?",
+     "line": "YM.1-2.S5 YM.1-2.S2 YM.1-2.T15"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Suojelen aistejani",
+     "line": "YM.1-2.S1 YM.1-2.S5 YM.1-2.T8"
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "title": "Miksi nukumme? Univiikkoni",
+     "line": "YM.1-2.S5 YM.1-2.T15 YM.1-2.T11"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "Terveydenhoitaja, lääkäri vai hammaslääkäri?",
+     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-turvallisuus",
+   "slug": "liikenne-ja-paloturvallisuus-2-luokka",
+   "title": "Liikenne, tuli ja 112",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Paloturvallisuus ja 112",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat harjoittelevat hätäpuhelua, poistumisharjoitusta, tulen käsittelyä ja bussilla kulkemista.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "title": "Varoitusmerkki, kieltomerkki vai määräysmerkki?",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T13"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "Turvallisesti koulukyydissä ja bussissa",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "Tuli: hyödyllinen ja vaarallinen",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Poistumisharjoitus: kun hälytys soi",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "Hätäpuhelu 112: mitä kerron?",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "title": "Pysähdy, mieti, valitse",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T14"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-tunnetaidot",
+   "slug": "tunnetaidot-ja-kaveritaidot-2-luokka",
+   "title": "Tunnetaidot, kaverit ja netti",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Tunnetaidot ja kaveritaidot 2. luokka | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat käyttävät minäviestiä, sopivat riidan, erottavat kantelun ja kertomisen ja toimivat netissä oikein.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "title": "Minäviesti: kerron, mitä tarvitsen",
+     "line": "YM.1-2.S1 YM.1-2.T10 YM.1-2.T14"
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "title": "Miltä toisesta tuntuu?",
+     "line": "YM.1-2.S1 YM.1-2.T10"
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "Hyvä kaveri ja riidan sopiminen",
+     "line": "YM.1-2.S1 YM.1-2.S2 YM.1-2.T10"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Kantelua vai kertomista?",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T10"
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "title": "Kaksi aikuista, joille voin puhua",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "title": "Netissä: mitä vastaan?",
+     "line": "YM.1-2.S2 YM.1-2.T11 YM.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-taivas",
+   "slug": "kaamos-ja-yoton-yo-2-luokka",
+   "title": "Taivas, lämpötila ja kaamos",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kaamos ja yötön yö",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat selvittävät, miksi on päivä ja yö, lukevat pakkasmittaria ja vertaavat kaamosta ja yötöntä yötä.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "title": "Miksi on päivä ja yö?",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "title": "Aurinko, Maa ja Kuu: mikä on mikä?",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "2:polar-night-midnight-sun",
+     "types": [
+      "G3-026"
+     ],
+     "title": "Kaamos ja yötön yö: Utsjoki ja Helsinki",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T13"
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "title": "Kuun vaiheiden nimet",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "title": "Kuupäiväkirja: miltä kuu näyttää tänään?",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T11"
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Lämpömittari: plussaa ja pakkasta",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-vesi-ja-ilma",
+   "slug": "vesi-ja-ilma-2-luokka",
+   "title": "Vesi ja ilma: pieniä tutkimuksia",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Vesi ja ilma | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat jäädyttävät, liuottavat ja suodattavat vettä, tutkivat ilmaa ja ottavat selvää, mistä hanavesi tulee.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "title": "Sulaa ja jähmettyy: pääseekö takaisin?",
+     "line": "YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "Mihin vesi katoaa? Haihtumispäiväkirja",
+     "line": "YM.1-2.S4 YM.1-2.T5 YM.1-2.T6"
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "title": "Mikä liukenee veteen?",
+     "line": "YM.1-2.S4 YM.1-2.T5 YM.1-2.T6"
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "title": "Suodatamme likaista vettä",
+     "line": "YM.1-2.S5 YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "3:drinking-water",
+     "types": [
+      "G3-067"
+     ],
+     "title": "Mistä hanavesi tulee?",
+     "line": "YM.1-2.S5 YM.1-2.T9"
+    },
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "title": "Ilma ei ole tyhjää",
+     "line": "YM.1-2.S5 YM.1-2.S4 YM.1-2.T6"
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "title": "Tuuliviiri: mistä tuulee?",
+     "line": "YM.1-2.S3 YM.1-2.T9 YM.1-2.T6"
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "title": "Muovailuvaha kellumaan",
+     "line": "YM.1-2.S4 YM.1-2.T5"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-rakentaminen",
+   "slug": "liike-ja-rakentaminen-2-luokka",
+   "title": "Liike, rakentaminen ja koneet",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Liike ja rakentaminen",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat liikettä, vertaavat materiaaleja ja rakentavat tornin, auton ja liikkuvan kortin.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:pushes-change-shape-motion",
+     "types": [
+      "G2-858"
+     ],
+     "title": "Työnnän, vedän, törmään: miten liike muuttuu?",
+     "line": "YM.1-2.S4 YM.1-2.T6 YM.1-2.T12"
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Millaista se on? Tutkimme materiaaleja",
+     "line": "YM.1-2.T7 YM.1-2.S4"
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "Mikä kangas pitää sateen?",
+     "line": "YM.1-2.S4 YM.1-2.T5 YM.1-2.S2"
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "title": "Vasara, saha ja puukko: näin käytän työkaluja",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T9"
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "title": "Vipu, pyörä ja kalteva taso",
+     "line": "YM.1-2.T9 YM.1-2.S4"
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "title": "Rakennamme auton, joka rullaa",
+     "line": "YM.1-2.T9 YM.1-2.T10 YM.1-2.S4"
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "title": "Torni, joka pysyy pystyssä",
+     "line": "YM.1-2.T9 YM.1-2.S4"
+    },
+    {
+     "point": "2:moving-picture-card",
+     "types": [
+      "G2-020"
+     ],
+     "title": "Kuva, joka liikkuu: vipu ja haaraniitti",
+     "line": "YM.1-2.T9"
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Puran ja rakennan uutta",
+     "line": "YM.1-2.T9 YM.1-2.S6"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-ruoka",
+   "slug": "mista-ruoka-tulee-2-luokka",
+   "title": "Mistä ruoka tulee?",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Mistä ruoka tulee?",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat seuraavat ruoan matkaa, tutkivat kasvin syötäviä osia, juustoa ja kalaa ja lukevat keiton ohjeen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "title": "Banaani, peruna ja ruis: mistä ruokani tulee?",
+     "line": "YM.1-2.S5 YM.1-2.T7 YM.1-2.T13"
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363"
+     ],
+     "title": "Minkä kasvin osan syömme?",
+     "line": "YM.1-2.S5 YM.1-2.T7"
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "title": "Maidosta juustoksi, jogurtiksi ja voiksi",
+     "line": "YM.1-2.S5 YM.1-2.T9"
+    },
+    {
+     "point": "2:fish-of-the-lake",
+     "needs": "fi-science-5",
+     "title": "Ahven, hauki ja muikku: kala järvestä lautaselle",
+     "line": "YM.1-2.S5 YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "Mitä ruoka antaa minulle?",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    },
+    {
+     "point": "2:vegetable-soup",
+     "types": [
+      "G2-134"
+     ],
+     "title": "Kesäkeitto: luen ohjeen ja keitän",
+     "line": "YM.1-2.S5 YM.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-kestava",
+   "slug": "vahennan-jatetta-2-luokka",
+   "title": "Vähemmän jätettä, puhtaampi ilma",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kierrätys ja jäte",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat lajittelevat jätteet, tutkivat maatuvaa ja säästävät sähköä ja vettä kotona ja koulussa.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Mikä ei kuulu tähän astiaan?",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Eväsretki ilman roskia",
+     "line": "YM.1-2.S6 YM.1-2.T3 ET.1-2.T9 ET.1-2.S4"
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "title": "Vähennän, käytän uudelleen, kierrätän",
+     "line": "YM.1-2.S6 YM.1-2.T3"
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "title": "Mikä maatuu? Kaivamme maahan ja kaivamme ylös",
+     "line": "YM.1-2.S6 YM.1-2.S4 YM.1-2.T5"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Säästän sähköä ja vettä",
+     "line": "YM.1-2.S6 YM.1-2.S5 YM.1-2.T9"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-kevat",
+   "slug": "kasvit-ja-pikkuelaimet-2-luokka",
+   "title": "Kasvit ja pikkueläimet keväällä",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kasvit ja hyönteiset",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat kasvattavat krassia, tutkivat pölytystä, haavivat pikkueläimiä ja tunnistavat niityn kukkia.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "title": "Krassikoe: tarvitseeko kasvi valoa ja vettä?",
+     "line": "YM.1-2.S4 YM.1-2.S5 YM.1-2.T5 YM.1-2.T6"
+    },
+    {
+     "point": "2:plant-parts",
+     "id": "mita-juuri-varsi-ja-lehti-tekevat",
+     "types": [
+      "G2-364"
+     ],
+     "title": "Mitä juuri, varsi ja lehti tekevät?",
+     "line": "YM.1-2.S3 YM.1-2.T12"
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Muodonvaihdos: mikä siitä kasvaa?",
+     "line": "YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "Kimalainen kukassa: pölytys",
+     "line": "YM.1-2.S5 YM.1-2.T6"
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "Pikkueläimiä ruohikossa: haavi ja luuppi",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T4"
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "title": "Niityn ja pientareen kukkia",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T8"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Siemenet matkustavat",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T5"
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "title": "Kuinka monta lajia löydämme koulun pihalta?",
+     "line": "YM.1-2.S3 YM.1-2.T6 YM.1-2.T11"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-kartta",
+   "slug": "kartta-ja-suunnistus-2-luokka",
+   "title": "Kartta, ilmansuunnat ja retki",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kartta ja ilmansuunnat",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat oppivat ilmansuunnat, lukevat karttaa, tekevät maiseman hiekkalaatikkoon ja suunnistavat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "Pohjoinen, etelä, itä ja länsi",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "Suunnistus: luen karttaa ja löydän rastit",
+     "line": "YM.1-2.S3 YM.1-2.T13 YM.1-2.T4"
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "title": "Teemme maiseman hiekkalaatikkoon",
+     "line": "YM.1-2.S3 YM.1-2.T13 YM.1-2.T9"
+    },
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "title": "Kartta päässäni",
+     "line": "YM.1-2.S3 YM.1-2.T13"
+    }
+   ]
+  },
+  {
+   "id": "fi2-ymp-kesa",
+   "slug": "turvallinen-kesa-2-luokka",
+   "title": "Turvallinen kesä",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 2. luokka: Turvallinen kesä | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Vesiturvallisuus, pyöräilykypärä, potkulaudan hallinta, auringolta suojautuminen ja muut kesän turvataidot.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "title": "Uimarannalla ja laiturilla",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:water-skills",
+     "types": [
+      "G2-025"
+     ],
+     "title": "Vedessä: kastaudun, kellun, liu’un ja uin",
+     "line": "YM.1-2.S2 YM.1-2.S5"
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "title": "Pyörä kuntoon ja kypärä päähän",
+     "line": "YM.1-2.S2 YM.1-2.T8 YM.1-2.T9"
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "title": "Potkulautarata: jarruta, väistä, katso taakse",
+     "line": "YM.1-2.S2 YM.1-2.T8"
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "title": "Aurinko, helle ja ukkonen",
+     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "fi2-ymp-metsa",
+   "fi2-ymp-keho",
+   "fi2-ymp-turvallisuus",
+   "fi2-ymp-tunnetaidot",
+   "fi2-ymp-taivas",
+   "fi2-ymp-vesi-ja-ilma",
+   "fi2-ymp-rakentaminen",
+   "fi2-ymp-ruoka",
+   "fi2-ymp-kestava",
+   "fi2-ymp-kevat",
+   "fi2-ymp-kartta",
+   "fi2-ymp-kesa"
+  ]
+ }
+}

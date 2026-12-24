@@ -1,0 +1,367 @@
+{
+ "$comment": "1. luokka, Yhteiskunta, historia ja katsomusaineet: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi1-yht-luokka",
+   "slug": "meidan-luokka-1-luokka",
+   "title": "Meidän luokka",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Meidän luokka: ryhmäytyminen ja säännöt 1. luokka",
+   "metaDescription": "Ryhmäytyminen 1. luokalla: {L} oppituntia {W} viikoksi. Oppilaat sopivat säännöistä, pitävät luokkakokouksen, harjoittelevat kaveritaitoja ja kuuntelevat toisia.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:rules-in-places",
+     "types": [
+      "G1-653"
+     ],
+     "title": "Säännöt eri paikoissa: miksi ne ovat?",
+     "line": "YM.1-2.S2 YM.1-2.T8 ET.1-2.S3 ET.1-2.T8"
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ],
+     "title": "Uusi kaveri ja sovinnon taito",
+     "line": "YM.1-2.S2 YM.1-2.T10 ET.1-2.S1"
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ],
+     "title": "Opimme eri tavoin",
+     "line": "YM.1-2.T10 YM.1-2.S1 ET.1-2.T3"
+    },
+    {
+     "point": "1:class-meeting",
+     "types": [
+      "G1-773"
+     ],
+     "title": "Luokkakokous ja oppilaskunta",
+     "line": "YM.1-2.T14 YM.1-2.S5 ET.1-2.T8 ET.1-2.S3"
+    },
+    {
+     "point": "1:good-citizen",
+     "types": [
+      "G1-654"
+     ],
+     "title": "Reilu, rehellinen ja auttavainen",
+     "line": "YM.1-2.T10 ET.1-2.T6 ET.1-2.S3"
+    },
+    {
+     "point": "1:rights-of-the-child-week",
+     "needs": "fi-social-1",
+     "title": "Lapsen oikeudet: mikä kuuluu jokaiselle?",
+     "line": "ET.1-2.S3 US.1-2.T7 YM.1-2.S5"
+    }
+   ]
+  },
+  {
+   "id": "fi1-yht-perhe-ja-vanha-aika",
+   "slug": "perhe-suku-ja-vanha-aika-1-luokka",
+   "title": "Perhe, suku ja vanha aika",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Perhe, suku ja vanha aika 1. luokka | Jaksosuunnitelma",
+   "metaDescription": "Oma perhe ja vanha aika 1. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan ja sukupuun ja kysyvät vanhalta ihmiseltä, millaista ennen oli.",
+   "weeks": 8,
+   "points": [
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "title": "Oma aikajanani vauvasta koululaiseksi",
+     "line": "YM.1-2.S1 YM.1-2.T15 US.1-2.T1"
+    },
+    {
+     "point": "1:how-families-meet-needs",
+     "types": [
+      "G1-846"
+     ],
+     "title": "Perheet ovat erilaisia",
+     "line": "YM.1-2.S1 ET.1-2.S2 US.1-2.S1"
+    },
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-385",
+      "G1-386"
+     ],
+     "title": "Sukupolvet: kuka on vanhin?",
+     "line": "YM.1-2.S1 US.1-2.T1"
+    },
+    {
+     "point": "1:family-generations",
+     "id": "oma-sukupuuni",
+     "types": [
+      "G1-387"
+     ],
+     "title": "Oma sukupuuni",
+     "line": "YM.1-2.S1 US.1-2.T1 ET.1-2.S2"
+    },
+    {
+     "point": "1:ask-someone-older",
+     "types": [
+      "G1-657"
+     ],
+     "title": "Haastattelen: millaista oli, kun olit lapsi?",
+     "line": "YM.1-2.S6 YM.1-2.T5 US.1-2.T1"
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "title": "Koulu ja leikit ennen vanhaan",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    },
+    {
+     "point": "1:home-hundred-years-ago",
+     "types": [
+      "G1-022"
+     ],
+     "title": "Tupa sata vuotta sitten",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi1-yht-talven-juhlat",
+   "slug": "itsenaisyyspaiva-ja-joulu-1-luokka",
+   "title": "Itsenäisyyspäivä, Lucia ja joulu",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Itsenäisyyspäivä ja joulu 1. luokka: tehtäviä",
+   "metaDescription": "Suomalaiset juhlat 1. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tutustuvat itsenäisyyspäivään, Suomen lippuun, joulun tapoihin ja perheiden omiin juhliin.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "title": "Vuoden juhlat järjestyksessä",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.S2"
+    },
+    {
+     "point": "1:independence-day-finland",
+     "needs": "fi-social-2",
+     "title": "Itsenäisyyspäivä 6.12.: Suomi täyttää vuosia",
+     "line": "ET.1-2.S2 US.1-2.S2 YM.1-2.S6"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G1-028"
+     ],
+     "title": "Suomen lippu ja kansalliseläin karhu",
+     "line": "YM.1-2.S6 ET.1-2.S2"
+    },
+    {
+     "point": "1:advent-lucia-christmas",
+     "types": [
+      "G1-775"
+     ],
+     "title": "Adventti, Lucia ja joulu",
+     "line": "US.1-2.T4 ET.1-2.T7 US.1-2.S1 ET.1-2.S2"
+    },
+    {
+     "point": "1:christmas-story",
+     "types": [
+      "G1-776"
+     ],
+     "title": "Joulun kertomus: Jeesus syntyy",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.S2 US.1-2.S1"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "title": "Kaksi perhettä, kaksi uuttavuotta",
+     "line": "US.1-2.T4 ET.1-2.T7 ET.1-2.S2"
+    }
+   ]
+  },
+  {
+   "id": "fi1-yht-media-ja-raha",
+   "slug": "media-ja-raha-1-luokka",
+   "title": "Media, raha ja omat valinnat",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Media ja raha 1. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Mediataidot ja raha 1. luokalla: {L} oppituntia {W} viikoksi. Oppilaat pitävät mediapäivää, erottavat toden ja tarun, lukevat hintoja ja säästävät toiveeseen.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:media-in-my-day",
+     "types": [
+      "G1-958"
+     ],
+     "title": "Media minun päivässäni",
+     "line": "YM.1-2.T11 YM.1-2.S5"
+    },
+    {
+     "point": "1:fact-or-fiction",
+     "types": [
+      "G1-757"
+     ],
+     "title": "Totta vai tarua?",
+     "line": "ET.1-2.T5 YM.1-2.T11 ET.1-2.S4"
+    },
+    {
+     "point": "1:prices-market",
+     "types": [
+      "G1-670"
+     ],
+     "title": "Mitä se maksaa? Torilla",
+     "line": "YM.1-2.S6 ET.1-2.S3"
+    },
+    {
+     "point": "1:goods-services-near-far",
+     "types": [
+      "G1-666"
+     ],
+     "title": "Tavara vai palvelu?",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    },
+    {
+     "point": "1:saving-goal",
+     "types": [
+      "G1-668"
+     ],
+     "title": "Säästän toiveeseen",
+     "line": "YM.1-2.S6 ET.1-2.S1"
+    }
+   ]
+  },
+  {
+   "id": "fi1-kat-ihmettely",
+   "slug": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
+   "title": "Ihmettelemme yhdessä: kuka olen ja mikä on oikein?",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Katsomusaineet 1. luokka: ihmettelemme yhdessä",
+   "metaDescription": "Uskonto ja elämänkatsomustieto 1. luokka: {L} yhteistä oppituntia {W} viikoksi. Kuka minä olen, mikä on ystävä, mikä on oikein ja miten maailma syntyi?",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:who-am-i",
+     "needs": "fi-social-3",
+     "title": "Kuka minä olen?",
+     "line": "US.1-2.T5 US.1-2.T1 ET.1-2.S2 ET.1-2.T2 YM.1-2.S1"
+    },
+    {
+     "point": "1:philosophical-circle",
+     "types": [
+      "G1-978"
+     ],
+     "title": "Keskustelupiiri: mikä on ystävä?",
+     "line": "US.1-2.T5 US.1-2.T8 ET.1-2.S1 ET.1-2.T1 ET.1-2.T4"
+    },
+    {
+     "point": "1:what-is-right",
+     "types": [
+      "G1-979"
+     ],
+     "title": "Mikä on oikein? Mietin loppuratkaisun",
+     "line": "ET.1-2.T6 ET.1-2.T5 US.1-2.T7"
+    },
+    {
+     "point": "1:everyone-can",
+     "types": [
+      "G1-021"
+     ],
+     "title": "Kuka saa? Kaikki saavat!",
+     "line": "ET.1-2.S3 ET.1-2.T3"
+    },
+    {
+     "point": "1:how-the-world-began",
+     "types": [
+      "G1-980"
+     ],
+     "title": "Miten maailma syntyi? Monta kertomusta",
+     "line": "ET.1-2.S4 ET.1-2.T4 US.1-2.S2"
+    },
+    {
+     "point": "1:church-in-our-place",
+     "needs": "fi-social-4",
+     "title": "Kirkko, tapuli ja hautausmaa: tutustun paikkaan",
+     "line": "US.1-2.T4 US.1-2.S2 US.1-2.S1 ET.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi1-yht-kevaan-juhlat",
+   "slug": "kevaan-juhlat-1-luokka",
+   "title": "Kevään juhlat ja monta tapaa juhlia",
+   "grade": "1",
+   "subject": "social",
+   "metaTitle": "Kevään juhlat 1. luokka: laskiaisesta juhannukseen",
+   "metaDescription": "Kevään juhlat 1. luokalla: {L} oppituntia {W} viikoksi. Laskiainen, ramadan ja id, vappu, äitienpäivä ja juhannus sekä kertomuksia eri uskonnoista.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:laskiainen-shrovetide",
+     "needs": "fi-social-5",
+     "title": "Laskiainen: mäkeen ja pullalle",
+     "line": "US.1-2.T4 ET.1-2.T7 ET.1-2.S2 YM.1-2.S3"
+    },
+    {
+     "point": "1:easter-story-and-customs",
+     "types": [
+      "G1-024"
+     ],
+     "title": "Pääsiäinen: kertomus ja tavat",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.S2 US.1-2.S1"
+    },
+    {
+     "point": "1:ramadan-and-eid",
+     "types": [
+      "G1-023"
+     ],
+     "title": "Ramadan ja id al-fitr",
+     "line": "US.1-2.T4 ET.1-2.T7 US.1-2.S2"
+    },
+    {
+     "point": "1:the-crying-camel",
+     "types": [
+      "G1-983"
+     ],
+     "title": "Muhammad ja itkevä kameli",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "1:siddhartha-and-the-swan",
+     "types": [
+      "G1-984"
+     ],
+     "title": "Siddhartha ja joutsen",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "1:valborg-to-midsummer",
+     "types": [
+      "G1-026"
+     ],
+     "title": "Vappu, äitienpäivä, kevätjuhla ja juhannus",
+     "line": "ET.1-2.T7 ET.1-2.S2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "fi1-yht-luokka",
+   "fi1-yht-perhe-ja-vanha-aika",
+   "fi1-yht-talven-juhlat",
+   "fi1-yht-media-ja-raha",
+   "fi1-kat-ihmettely",
+   "fi1-yht-kevaan-juhlat"
+  ]
+ }
+}

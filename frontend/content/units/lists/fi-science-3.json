@@ -1,0 +1,946 @@
+{
+ "$comment": "3. luokka, Ympäristöoppi: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi3-ymp-metsa",
+   "slug": "jokaisenoikeudet-ja-metsa-3-luokka",
+   "title": "Jokaisenoikeudet ja metsä",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Metsä ja jokaisenoikeudet",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat oppivat jokaisenoikeudet, tekevät kasvion ja tutkivat metsän ravintoverkkoa ja puun matkaa.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:right-to-roam",
+     "types": [
+      "G3-083"
+     ],
+     "title": "Jokaisenoikeudet: mitä saan ja mitä en saa tehdä?",
+     "line": "YM.3-6.S4 YM.3-6.T9 YM.3-6.T8"
+    },
+    {
+     "point": "3:herbarium",
+     "needs": "fi-science-6",
+     "title": "Kasvio: kerään, prässään ja nimeän",
+     "line": "YM.3-6.S4 YM.3-6.T15 YM.3-6.T5"
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "title": "Mikä kasvi? Määrityskaava",
+     "line": "YM.3-6.S4 YM.3-6.T15"
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "title": "Metsän ravintoverkko",
+     "line": "YM.3-6.S5 YM.3-6.T15 YM.3-6.T6"
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "types": [
+      "G3-084"
+     ],
+     "title": "Marjoja ja sieniä metsästä: jätän osan seuraavalle",
+     "line": "YM.3-6.S4 YM.3-6.S6 YM.3-6.T3"
+    },
+    {
+     "point": "3:uses-of-the-forest",
+     "needs": "fi-science-7",
+     "title": "Puun matka: metsästä kirjaksi, taloksi ja lämmöksi",
+     "line": "YM.3-6.S5 YM.3-6.S6 YM.3-6.T7"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Suojaväri: kuka katoaa taustaan?",
+     "line": "YM.3-6.S5 YM.3-6.T15 YM.3-6.T6"
+    },
+    {
+     "point": "3:tick-check",
+     "types": [
+      "G3-872"
+     ],
+     "title": "Punkkitarkastus retken jälkeen",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-elaimet",
+   "slug": "suomen-elaimia-3-luokka",
+   "title": "Suomen eläimiä",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Suomen eläimiä | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Suurpedot, saimaannorppa, merikotkan paluu, talvehtiminen ja eläinten hyvinvointi tutkimustehtävinä.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:five-large-predators",
+     "types": [
+      "G3-021"
+     ],
+     "title": "Suomen suurpedot: karhu, susi, ilves ja ahma",
+     "line": "YM.3-6.S4 YM.3-6.T15 YM.3-6.T14"
+    },
+    {
+     "point": "3:saimaa-ringed-seal",
+     "needs": "fi-science-8",
+     "title": "Saimaannorppa: maailman ainoa kotijärvi",
+     "line": "YM.3-6.S6 YM.3-6.T15 YM.3-6.T3"
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "title": "Laulujoutsen ja merikotka palasivat",
+     "line": "YM.3-6.S6 YM.3-6.T15 YM.3-6.T6"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "title": "Susi ja koira: sukua mutta erilaisia",
+     "line": "YM.3-6.S5 YM.3-6.T15"
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Muuttaa, nukkuu vai valvoo: kolme tapaa selvitä talvesta",
+     "line": "YM.3-6.S5 YM.3-6.T15"
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "title": "Hyvä elämä: kana, lehmä, koira ja poro",
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T14"
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "title": "Perhonen ja sammakko: mitä samaa, mitä eri?",
+     "line": "YM.3-6.S5 YM.3-6.T15"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-keho",
+   "slug": "ihmisen-keho-3-luokka",
+   "title": "Ihmisen keho ja hyvinvointi",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Ihmisen keho | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Luut ja lihakset, sydän, keuhkot, ruoan matka, uni, tunteet ja uuden elämän alku tutkimustehtävinä.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "title": "Luuranko ja lihakset",
+     "line": "YM.3-6.S1 YM.3-6.T15 YM.3-6.T13"
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "title": "Sydän ja syke: mittaan pulssin",
+     "line": "YM.3-6.S1 YM.3-6.T5 YM.3-6.T15"
+    },
+    {
+     "point": "3:lungs-and-breathing",
+     "types": [
+      "G3-023"
+     ],
+     "title": "Keuhkot: mitä tapahtuu, kun hengitän?",
+     "line": "YM.3-6.S1 YM.3-6.T15"
+    },
+    {
+     "point": "3:way-of-the-food",
+     "types": [
+      "G3-217"
+     ],
+     "title": "Ruoan matka suusta suolistoon",
+     "line": "YM.3-6.S1 YM.3-6.T15 YM.3-6.T13"
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "title": "Uni, ruutu ja liike: vuorokauteni värein",
+     "line": "YM.3-6.S1 YM.3-6.T19"
+    },
+    {
+     "point": "3:parts-of-wellness",
+     "types": [
+      "G3-803"
+     ],
+     "title": "Mieli ja keho: mikä tekee hyvää?",
+     "line": "YM.3-6.S1 YM.3-6.T19"
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "title": "Suuri tunne: nimeän ja rauhoitan",
+     "line": "YM.3-6.S1 YM.3-6.T10 YM.3-6.T19"
+    },
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "title": "Uusi elämä: hedelmöityneestä munasolusta vauvaksi",
+     "line": "YM.3-6.S1 YM.3-6.T19 YM.3-6.T15"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-turvataidot",
+   "slug": "turvataidot-ja-ensiapu-3-luokka",
+   "title": "Turvataidot ja ensiapu",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Turvataidot ja ensiapu",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Ensiapu, omat rajat, hyvä ja paha salaisuus, kaverin painostus, kiusaaminen ja turvallinen netti.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "title": "Ensiapu: haava, nenäverenvuoto ja palovamma",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
+     "point": "3:signs-of-poisoning",
+     "types": [
+      "G3-953"
+     ],
+     "title": "Myrkytys: en koske, kysyn aikuiselta, soitan",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "title": "Minun rajani ja sinun rajasi",
+     "line": "YM.3-6.S2 YM.3-6.T10"
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "title": "Hyvä salaisuus, paha salaisuus",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T19"
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "title": "Kaveri painostaa: osaan sanoa ei",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T10"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Kiusaaminen ja nettikiusaaminen: mitä teemme?",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T10 YM.3-6.T11"
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "title": "Turvallisesti netissä",
+     "line": "YM.3-6.S2 YM.3-6.T11"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-avaruus",
+   "slug": "avaruus-ja-vuodenajat-3-luokka",
+   "title": "Avaruus ja vuodenajat",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Avaruus ja planeetat",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat järjestävät planeetat, mallintavat Maan ja Kuun liikkeet ja selvittävät, miksi vuodenajat vaihtuvat.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "title": "Planeetat Auringosta alkaen",
+     "line": "YM.3-6.S5 YM.3-6.T13"
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "title": "Mikä kiertää mitä? Aurinko, Maa ja Kuu mallina",
+     "line": "YM.3-6.S5 YM.3-6.T13"
+    },
+    {
+     "point": "3:why-the-seasons-change",
+     "needs": "fi-science-9",
+     "title": "Miksi vuodenajat vaihtuvat?",
+     "line": "YM.3-6.S5 YM.3-6.T13 YM.3-6.T6"
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "title": "Ihminen avaruudessa: aikajana",
+     "line": "YM.3-6.S5 YM.3-6.T1 YM.3-6.T14"
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "title": "Kompassi ja aurinko: missä on pohjoinen?",
+     "line": "YM.3-6.S5 YM.3-6.S3 YM.3-6.T16"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-aineet",
+   "slug": "aineet-ja-veden-kierto-3-luokka",
+   "title": "Aineet, seokset ja veden kierto",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Olomuodot ja veden kierto",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Kiinteä, neste ja kaasu, veden kiertokulku, seosten erottelu ja oma tutkimus ohjeineen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ],
+     "title": "Kiinteä, neste vai kaasu?",
+     "line": "YM.3-6.S5 YM.3-6.T18"
+    },
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "title": "Vesi vaihtaa olomuotoa",
+     "line": "YM.3-6.S5 YM.3-6.T18 YM.3-6.T5"
+    },
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "title": "Veden kiertokulku",
+     "line": "YM.3-6.S5 YM.3-6.T18 YM.3-6.T13"
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "title": "Sekoitamme neljä ainetta: mitä tapahtuu?",
+     "line": "YM.3-6.S5 YM.3-6.T18 YM.3-6.T5"
+    },
+    {
+     "point": "3:separate-a-mixture",
+     "types": [
+      "G3-025"
+     ],
+     "title": "Erottelen seoksen: magneetti, vesi ja suodatin",
+     "line": "YM.3-6.S5 YM.3-6.T18 YM.3-6.T5"
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "title": "Oma tutkimusraportti: kelluu vai uppoaa?",
+     "line": "YM.3-6.T4 YM.3-6.T5 YM.3-6.T6 YM.3-6.S4"
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "Mitä viemäriin ei saa laittaa?",
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T18"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-energia",
+   "slug": "energia-ja-sahko-3-luokka",
+   "title": "Tuli, sähkö ja energia",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Sähkö, energia ja palaminen",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mitä tuli tarvitsee, milloin lamppu syttyy, mistä Suomen sähkö tulee ja miten käytän laitteita turvallisesti.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:fire-triangle",
+     "types": [
+      "G3-423"
+     ],
+     "title": "Mitä tuli tarvitsee? Palamisen kolme ehtoa",
+     "line": "YM.3-6.S5 YM.3-6.T18 YM.3-6.S2"
+    },
+    {
+     "point": "3:extinguish",
+     "types": [
+      "G3-424"
+     ],
+     "title": "Miten tuli sammutetaan? Kansi, vesi vai sammutuspeite",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T18"
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "title": "Kodin poistumissuunnitelma",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "title": "Suljettu virtapiiri: milloin lamppu syttyy?",
+     "line": "YM.3-6.S5 YM.3-6.T17 YM.3-6.T5"
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "title": "Sähköturvallisuus kotona",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T7"
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "title": "Mistä Suomen sähkö tulee?",
+     "line": "YM.3-6.S5 YM.3-6.S6 YM.3-6.T17"
+    },
+    {
+     "point": "3:energy-chains",
+     "types": [
+      "G3-089"
+     ],
+     "title": "Energiaketju: koskesta lampuksi",
+     "line": "YM.3-6.S5 YM.3-6.T17"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-voimat",
+   "slug": "voima-magneetit-ja-rakenteet-3-luokka",
+   "title": "Voima, magneetit ja rakenteet",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Voimat ja magneetit",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat magneetteja, kitkaa ja painovoimaa ja rakentavat sillan paperista.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:what-magnets-pull",
+     "types": [
+      "G3-585"
+     ],
+     "title": "Mihin magneetti tarttuu?",
+     "line": "YM.3-6.S5 YM.3-6.T17 YM.3-6.T5"
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "title": "Magneetin kohtiot: N ja S",
+     "line": "YM.3-6.S5 YM.3-6.T17"
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "title": "Kitka: liukas vai pitävä?",
+     "line": "YM.3-6.S4 YM.3-6.T17 YM.3-6.T5"
+    },
+    {
+     "point": "3:gravity-falling-balls",
+     "types": [
+      "G3-218"
+     ],
+     "title": "Painovoima vetää kaiken alas",
+     "line": "YM.3-6.S4 YM.3-6.T17"
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "title": "Ramppi: mikä rullaa pisimmälle?",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T6"
+    },
+    {
+     "point": "3:balance-devices",
+     "types": [
+      "G3-422"
+     ],
+     "title": "Keinulauta ja tasapaino",
+     "line": "YM.3-6.S2 YM.3-6.T17"
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "title": "Paperista vahva: taitan, rullaan, laskostan",
+     "line": "YM.3-6.S2 YM.3-6.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-saa",
+   "slug": "saa-ja-kalliopera-3-luokka",
+   "title": "Sää, ilmasto ja kallioperä",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Sää ja kallioperä",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat mittaavat säätä, lukevat ennustetta, vertaavat ilmastoja ja tutkivat kiviä ja maata.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "title": "Luokan sääasema: taulukko ja pylväät",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T6 YM.3-6.T11"
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "title": "Lämpötilan mittaaminen: luen asteikon",
+     "line": "YM.3-6.S5 YM.3-6.T5"
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "title": "Sääennuste: kuka sitä tarvitsee?",
+     "line": "YM.3-6.S4 YM.3-6.T11 YM.3-6.T14"
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "types": [
+      "G3-865"
+     ],
+     "title": "Lämmin, kylmä, kuiva, sateinen: ilmasto maailmalla",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "title": "Maaperän tutkijat: hiekka, savi ja multa",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T15"
+    },
+    {
+     "point": "3:finnish-rocks",
+     "needs": "fi-science-10",
+     "title": "Graniitti ja muut kivet: kolme väriä yhdessä kivessä",
+     "line": "YM.3-6.S4 YM.3-6.S5 YM.3-6.T18"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-suomi",
+   "slug": "suomen-kartta-ja-maakunnat-3-luokka",
+   "title": "Suomi ja maailma kartalla",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Suomen kartta ja maakunnat",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mittakaava, 19 maakuntaa, kaupungit, järvet ja joet, Euroopan maat ja maanosat ja valtameret.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Mikä kartta auttaa minua?",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Mittakaava: mallista kartaksi",
+     "line": "YM.3-6.S3 YM.3-6.T16 YM.3-6.T13"
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "title": "Suomen 19 maakuntaa",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "3:dutch-capitals-and-waters",
+     "types": [
+      "G3-072"
+     ],
+     "title": "Suomen kaupunkeja, järviä ja jokia",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "title": "Tunturit, vaarat, järvet, pellot ja saaristo",
+     "line": "YM.3-6.S3 YM.3-6.S4 YM.3-6.T16"
+    },
+    {
+     "point": "2:landscapes-and-animals",
+     "types": [
+      "G2-029"
+     ],
+     "title": "Kuka elää missä? Eläimiä Lapista saaristoon",
+     "line": "YM.3-6.S3 YM.3-6.T15 YM.3-6.T16"
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "title": "Missä suomalaiset asuvat?",
+     "line": "YM.3-6.S3 YM.3-6.T16 YM.3-6.T6"
+    },
+    {
+     "point": "3:neighbours-and-europe",
+     "types": [
+      "G3-073"
+     ],
+     "title": "Naapurit ja Euroopan maita",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "title": "Maanosat ja valtameret",
+     "line": "YM.3-6.S3 YM.3-6.T16"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-vedet",
+   "slug": "jarvi-ja-itameri-3-luokka",
+   "title": "Järvi, Itämeri ja kasvit",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Järvi ja Itämeri | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Elämää järvessä ja Itämeressä, haavintaa rannassa, kukan osat, pavun kasvu ja vesiturvallisuus.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "title": "Elämää järvessä",
+     "line": "YM.3-6.S4 YM.3-6.S5 YM.3-6.T15"
+    },
+    {
+     "point": "3:animals-in-water",
+     "types": [
+      "G3-412"
+     ],
+     "title": "Hauki, sammakko ja sudenkorento: kuka hengittää kiduksilla?",
+     "line": "YM.3-6.S5 YM.3-6.T15"
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "title": "Elämää Itämeressä",
+     "line": "YM.3-6.S4 YM.3-6.T15 YM.3-6.S6"
+    },
+    {
+     "point": "3:baltic-sea-care",
+     "needs": "fi-science-11",
+     "title": "Itämeri voi huonosti: mitä voimme tehdä?",
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T6"
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "title": "Haavimme rannassa: kenttätutkimus",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T9"
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "title": "Kukan osat ja niiden tehtävät",
+     "line": "YM.3-6.S5 YM.3-6.T15"
+    },
+    {
+     "point": "3:graph-a-growing-plant",
+     "types": [
+      "G3-127"
+     ],
+     "title": "Papu kasvaa: mittaan ja piirrän kuvaajan",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T6"
+    },
+    {
+     "point": "3:emergency-at-the-water",
+     "types": [
+      "G3-031"
+     ],
+     "title": "Pelasta turvallisesti: ojenna pitkä apu",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-tekniikka",
+   "slug": "laitteet-ja-ohjelmointi-3-luokka",
+   "title": "Laitteet, jotka toimivat ohjeilla",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Teknologia ja ohjelmointi",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mitä ohjelma ohjaa, miten pullonpalautusautomaatti toimii ja miten suunnitellaan parempi koulureppu.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "title": "Soittokello ja taskulamppu: näin ne toimivat",
+     "line": "YM.3-6.S2 YM.3-6.T7"
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "title": "Mitä ohjelma ohjaa? Laitteita arjessa",
+     "line": "YM.3-6.S2 YM.3-6.T7"
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "title": "Syöte, käsittely, tuloste: pullonpalautusautomaatti",
+     "line": "YM.3-6.S2 YM.3-6.T7"
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "types": [
+      "G3-027"
+     ],
+     "title": "Parempi koulureppu",
+     "line": "YM.3-6.T7 YM.3-6.T10 YM.3-6.T2"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-kestava",
+   "slug": "kestava-arki-3-luokka",
+   "title": "Kestävä arki ja yhteinen projekti",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Kestävä kehitys | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat mittaavat ruokahävikkiä, vertaavat ostoksia ja kulkutapoja ja toteuttavat luokan ympäristöprojektin.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "title": "Ruokahävikki: punnitsemme koulun lautastähteet",
+     "line": "YM.3-6.S6 YM.3-6.T5 YM.3-6.T3"
+    },
+    {
+     "point": "3:food-waste",
+     "types": [
+      "G3-868"
+     ],
+     "title": "Parasta ennen: haistan, katson, maistan",
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T8"
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "title": "Lähiruokaa vai kaukaa?",
+     "line": "YM.3-6.S5 YM.3-6.S6 YM.3-6.T16"
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "title": "Ostan harkiten: kumpi on ympäristölle parempi?",
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T14"
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "title": "T-paidan pitkä matka",
+     "line": "YM.3-6.S6 YM.3-6.S3 YM.3-6.T3"
+    },
+    {
+     "point": "3:compare-transport",
+     "types": [
+      "G3-430"
+     ],
+     "title": "Pyörä, bussi, juna vai auto?",
+     "line": "YM.3-6.S6 YM.3-6.T14 YM.3-6.T16"
+    },
+    {
+     "point": "3:climate-is-changing",
+     "needs": "fi-science-12",
+     "title": "Sää vai ilmasto? Mitä Suomessa on jo muuttunut",
+     "line": "YM.3-6.S6 YM.3-6.T6 YM.3-6.T14"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "title": "Luokan ympäristöprojekti",
+     "line": "ET.3-6.S4 ET.3-6.T10 YM.3-6.S6 YM.3-6.T3 YM.3-6.T10 YM.3-6.T2"
+    }
+   ]
+  },
+  {
+   "id": "fi3-ymp-pyora",
+   "slug": "pyoraily-ja-retki-3-luokka",
+   "title": "Pyörällä ja retkellä",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ympäristöoppi 3. luokka: Pyöräily ja suunnistus",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Turvallinen pyörä, liikennesäännöt, kuolleet kulmat, suunnistuskartta ja luokan oma retkisuunnitelma.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "title": "Pyörän katsastus: jarrut, valot ja heijastimet",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.T7"
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "types": [
+      "G3-214"
+     ],
+     "title": "Pyöräilijän merkit ja säännöt",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "title": "Kuollut kulma: ennakoin liikenteessä",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
+     "point": "3:orienteering-schoolyard",
+     "types": [
+      "G3-029"
+     ],
+     "title": "Suunnistus koulun pihalla: suuntaan kartan",
+     "line": "YM.3-6.S4 YM.3-6.T9 YM.3-6.T16"
+    },
+    {
+     "point": "3:plan-an-outing",
+     "types": [
+      "G3-030"
+     ],
+     "title": "Suunnittelemme luokkaretken",
+     "line": "YM.3-6.T9 YM.3-6.T2 YM.3-6.T10"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fi3-ymp-metsa",
+   "fi3-ymp-elaimet",
+   "fi3-ymp-keho",
+   "fi3-ymp-turvataidot",
+   "fi3-ymp-avaruus",
+   "fi3-ymp-aineet",
+   "fi3-ymp-energia",
+   "fi3-ymp-voimat",
+   "fi3-ymp-saa",
+   "fi3-ymp-suomi",
+   "fi3-ymp-vedet",
+   "fi3-ymp-tekniikka",
+   "fi3-ymp-kestava",
+   "fi3-ymp-pyora"
+  ]
+ }
+}

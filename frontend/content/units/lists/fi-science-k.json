@@ -1,0 +1,735 @@
+{
+ "$comment": "Esiopetus, Ympäristöoppi: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fik-ymp-syksy",
+   "slug": "syksy-metsassa-esiopetus",
+   "title": "Syksy metsässä",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Syksy esiopetuksessa: metsäretki ja eläimet",
+   "metaDescription": "Metsäretki esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset keräävät syksyn löytöjä, seuraavat omaa puuta, tutustuvat metsän eläimiin ja oppivat retken säännöt.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24 ESI.4.3.4.4 ESI.4.3.4.9"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "Oma puumme koko vuoden",
+     "line": "ESI.4.3.4.1 ESI.4.3.4.22 ESI.4.3.4.6"
+    },
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "title": "Saanko tehdä näin metsässä?",
+     "line": "ESI.4.3.4.27 ESI.4.3.4.28 ESI.4.3.5.23"
+    },
+    {
+     "point": "P:mushroom-show-an-adult",
+     "types": [
+      "K-145"
+     ],
+     "title": "Sieni: katson ja näytän aikuiselle",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.23 ESI.4.3.4.22"
+    },
+    {
+     "point": "K:lost-in-the-forest",
+     "types": [
+      "K-102"
+     ],
+     "title": "Jos eksyn metsään: jään puun luo",
+     "line": "ESI.4.3.5.23 ESI.2.5.3.5"
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "title": "Miten eläimet valmistautuvat talveen?",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-383",
+      "K-204"
+     ],
+     "title": "Kuka asuu missäkin? Pesät ja kodit",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "Mitä eläimet syövät?",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.25"
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "title": "Metsäretki: katson, kuuntelen ja etsin",
+     "line": "ESI.4.3.4.23 ESI.4.3.4.1 ESI.4.3.4.3"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-ruoka",
+   "slug": "ruoka-ja-ruokailu-esiopetus",
+   "title": "Ruokaa pellolta lautaselle",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Terveellinen ruoka esiopetuksessa: tehtäviä",
+   "metaDescription": "Ruoka esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset lajittelevat sadon, kattavat pöydän, leipovat ja pitävät huolta allergisesta kaverista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Sadonkorjuu: maasta, puusta ja pellolta",
+     "line": "ESI.4.3.5.2 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Hedelmät ja vihannekset",
+     "line": "ESI.4.3.5.2 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "title": "Lehmästä lasiin: mistä maito tulee?",
+     "line": "ESI.4.3.5.2 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "Joka päivä vai joskus?",
+     "line": "ESI.4.3.5.2 ESI.2.5.3.2"
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "title": "Katan pöydän ja syömme yhdessä",
+     "line": "ESI.4.3.5.12 ESI.4.3.5.2 ESI.2.5.2.4"
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "title": "Ruoka-allergia: pidän kaverista huolta",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.18 ESI.4.3.3.10"
+    },
+    {
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "title": "Leivomme sämpylöitä",
+     "line": "ESI.4.3.5.2 ESI.4.3.4.6 ESI.4.3.5.12"
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "title": "Juon vettä ja kuuntelen vatsaani",
+     "line": "ESI.4.3.5.2 ESI.4.3.5.3 ESI.2.5.3.2"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-keho",
+   "slug": "kehoni-ja-aistit-esiopetus",
+   "title": "Kehoni, uni ja puhtaat kädet",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Oma keho ja aistit esiopetuksessa: tehtäviä",
+   "metaDescription": "Keho ja terveys esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset nimeävät kehon osia, käyttävät viittä aistia, pesevät kädet ja miettivät unta ja liikkumista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-363",
+      "K-360"
+     ],
+     "title": "Mitkä kehon osat ovat pareittain?",
+     "line": "ESI.4.3.5.6 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "title": "Missä kehoni taipuu? Nivelet",
+     "line": "ESI.4.3.5.6 ESI.4.3.5.7"
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "title": "Sydän, keuhkot ja lihakset töissä",
+     "line": "ESI.4.3.5.1 ESI.4.3.5.16"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Viisi aistia",
+     "line": "ESI.4.3.4.23 ESI.4.3.5.6"
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "title": "Pesen kädet kunnolla",
+     "line": "ESI.4.3.5.20 ESI.4.3.5.16"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "Flunssa: miten se tarttuu?",
+     "line": "ESI.4.3.5.16 ESI.4.3.5.20"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Harjaan hampaat aamulla ja illalla",
+     "line": "ESI.4.3.5.20 ESI.4.3.5.16"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Uni ja liike antavat voimia",
+     "line": "ESI.4.3.5.15 ESI.2.5.3.2 ESI.4.3.5.19"
+    },
+    {
+     "point": "K:sleep-and-move-week",
+     "needs": "fi-science-13",
+     "title": "Uni- ja liikuntaviikkoni: millainen olo on?",
+     "line": "ESI.4.3.5.19 ESI.2.5.3.3 ESI.4.3.5.15"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-valo",
+   "slug": "valo-ja-pimea-esiopetus",
+   "title": "Valo, varjo ja pimeä",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Valo ja varjo esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Valo ja pimeä esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutkivat varjoja taskulampulla, vertaavat päivää ja yötä ja oppivat, miten heijastin näkyy pimeässä.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "Päivä ja yö",
+     "line": "ESI.4.3.4.21 ESI.4.3.4.24 ESI.4.3.4.20"
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "title": "Valoisa, hämärä ja pimeä",
+     "line": "ESI.4.3.4.25 ESI.4.3.4.23"
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "title": "Varjoteatteri taskulampulla",
+     "line": "ESI.4.3.4.3 ESI.4.3.4.25 ESI.4.3.4.5"
+    },
+    {
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "title": "Näyn pimeässä: heijastin",
+     "line": "ESI.4.3.5.25 ESI.2.5.3.4 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:see-through-or-not",
+     "types": [
+      "K-054"
+     ],
+     "title": "Näkyykö läpi? Lasi, kangas ja pahvi",
+     "line": "ESI.4.3.4.24 ESI.4.3.4.3 ESI.4.3.4.5"
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "title": "Aurinko, maapallo, kuu ja tähdet",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.26"
+    },
+    {
+     "point": "K:moon-watch",
+     "types": [
+      "K-098"
+     ],
+     "title": "Kuupäiväkirja: miltä kuu näyttää tänä iltana?",
+     "line": "ESI.4.3.4.6 ESI.4.3.4.22 ESI.4.3.4.23"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-talvi",
+   "slug": "talvi-saa-ja-jaa-esiopetus",
+   "title": "Talvi, sää ja jää",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Talvi esiopetuksessa: sää, lumi ja jää | Jaksosuunnitelma",
+   "metaDescription": "Talvi esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset seuraavat säätä, sulattavat lunta, tutkivat jälkiä hangella ja oppivat, ettei jäälle mennä ilman aikuista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:seasons",
+     "id": "nelja-vuodenaikaa",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "title": "Neljä vuodenaikaa",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24 ESI.4.3.4.21"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "Säätilat: minun viikkoni",
+     "line": "ESI.4.3.4.6 ESI.4.3.4.22 ESI.4.3.4.4"
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "kylma-lammin-vai-kuuma",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Kylmä, lämmin vai kuuma?",
+     "line": "ESI.4.3.4.4 ESI.4.3.4.23"
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "title": "Mitä puen tänään?",
+     "line": "ESI.4.3.5.23 ESI.2.5.3.1 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "Missä lumi sulaa nopeimmin?",
+     "line": "ESI.4.3.4.3 ESI.4.3.4.5 ESI.4.3.4.25"
+    },
+    {
+     "point": "P:snow-tracks",
+     "types": [
+      "K-990"
+     ],
+     "title": "Kuka on kävellyt hangella?",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.25"
+    },
+    {
+     "point": "P:safe-at-the-water",
+     "types": [
+      "K-159"
+     ],
+     "title": "Jäälle ja laiturille vain aikuisen kanssa",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.23"
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "title": "Talitiainen jää, kurki lähtee",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "title": "Ulkona liikun kaikilla säillä",
+     "line": "ESI.4.3.5.4 ESI.4.3.5.1 ESI.4.3.5.7 ESI.4.3.5.9 ESI.4.3.5.10"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-tutkijat",
+   "slug": "pienet-tutkijat-esiopetus",
+   "title": "Pienet tutkijat: työnnä, vedä ja kellu",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Kokeita esiopetukseen: kelluu ja uppoaa | Jaksosuunnitelma",
+   "metaDescription": "Kokeita esiopetukseen: {L} tuokiota {W} viikoksi. Lapset työntävät ja vetävät, testaavat magneettia, rakentavat veneen ja tornin ja kertovat, mitä he huomasivat.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "title": "Tutkijan välineet: suurennuslasi, vaaka ja viivain",
+     "line": "ESI.4.3.4.23 ESI.4.3.4.4 ESI.4.3.4.19"
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "title": "Työnnänkö vai vedänkö?",
+     "line": "ESI.4.3.4.25 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "types": [
+      "K-099"
+     ],
+     "title": "Liukas vai karhea?",
+     "line": "ESI.4.3.4.3 ESI.4.3.4.5 ESI.4.3.4.4"
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "title": "Auto alas ramppia",
+     "line": "ESI.4.3.4.5 ESI.4.3.4.31 ESI.2.5.1.2"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "Magneetti: mitä se vetää?",
+     "line": "ESI.4.3.4.3 ESI.4.3.4.24 ESI.4.3.4.5"
+    },
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "title": "Kelluu vai uppoaa?",
+     "line": "ESI.4.3.4.3 ESI.4.3.4.5 ESI.4.3.4.6"
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "title": "Kumpi vene kantaa enemmän?",
+     "line": "ESI.4.3.4.31 ESI.4.3.4.32 ESI.4.3.4.4 ESI.4.3.4.2"
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "title": "Torni ja silta",
+     "line": "ESI.4.3.4.31 ESI.4.3.4.17 ESI.4.3.4.32 ESI.2.5.1.4 ESI.4.3.4.11"
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "title": "Rakennamme soittimia",
+     "line": "ESI.4.3.4.31 ESI.4.3.4.2"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-tekniikka",
+   "slug": "tekniikkaa-ja-kierratysta-esiopetus",
+   "title": "Arjen tekniikkaa ja kierrätystä",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Kierrätys ja tekniikka esiopetuksessa | Jaksosuunnitelma",
+   "metaDescription": "Kierrätys ja tekniikka esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset lajittelevat jätteitä, korjaavat rikkinäistä, etsivät sähköä ja tutkivat esineitä.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "title": "Mihin tätä käytetään?",
+     "line": "ESI.4.3.4.29 ESI.4.3.4.30 ESI.2.5.3.6"
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "title": "Mikä tarvitsee sähköä?",
+     "line": "ESI.4.3.4.29 ESI.2.5.3.6 ESI.4.3.5.23"
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "title": "Luonnosta vai ihmisen tekemä?",
+     "line": "ESI.4.3.4.24 ESI.4.3.4.30"
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-366",
+      "K-357"
+     ],
+     "title": "Mihin astiaan?",
+     "line": "ESI.4.3.4.27 ESI.4.3.4.28 ESI.4.3.5.3"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Korjaan, en heitä pois",
+     "line": "ESI.4.3.4.5 ESI.4.3.5.3 ESI.4.3.4.31"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Hyvä luonnolle: mitä me voimme tehdä?",
+     "line": "ESI.4.3.4.27 ESI.4.3.4.28 ESI.2.5.3.1"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-kevat",
+   "slug": "kevat-pihalla-esiopetus",
+   "title": "Kevät pihalla: siemen, toukka ja poikanen",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Kevät esiopetuksessa: siemen ja pikkueläimet",
+   "metaDescription": "Kevät esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset kylvävät siemenen, hoitavat taimia, tutkivat pikkueläimiä ja yhdistävät poikaset emoihinsa.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "Mitä kasvi tarvitsee?",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "Siemenpäiväkirja",
+     "line": "ESI.4.3.4.6 ESI.4.3.4.22 ESI.4.3.4.4"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Kylvämme kasvimaalle",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.28 ESI.2.5.6.1"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Elävä vai eloton?",
+     "line": "ESI.4.3.4.24 ESI.4.3.4.25"
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "title": "Toukasta perhoseksi",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.25"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Pihan pikkueläimet",
+     "line": "ESI.4.3.4.23 ESI.4.3.4.22 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "Eläinten poikaset",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Hoidan eläintä hellästi",
+     "line": "ESI.4.3.4.22 ESI.2.5.3.1 ESI.4.3.5.18"
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "title": "Kivi suurennuslasin alla",
+     "line": "ESI.4.3.4.23 ESI.4.3.4.24 ESI.4.3.4.22"
+    }
+   ]
+  },
+  {
+   "id": "fik-ymp-turvassa",
+   "slug": "turvassa-ulkona-ja-kotona-esiopetus",
+   "title": "Turvassa liikenteessä ja kotona",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Turvataidot esiopetuksessa: liikenne ja 112",
+   "metaDescription": "Turvataidot esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset harjoittelevat kadun ylittämistä, hätänumeroa 112, omaa osoitetta, kypärän käyttöä ja avun hakemista.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "id": "punainen-vihrea-ja-suojatie",
+     "types": [
+      "K-369",
+      "K-374"
+     ],
+     "title": "Punainen, vihreä ja suojatie",
+     "line": "ESI.4.3.5.25 ESI.2.5.3.4"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Kypärä päähän ja vyö kiinni",
+     "line": "ESI.4.3.5.25 ESI.4.3.5.23 ESI.2.5.3.4"
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "title": "Hyvä paikka leikkiä",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.23"
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "title": "Osaan oman osoitteeni",
+     "line": "ESI.4.3.5.23 ESI.2.5.3.5"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Soitan 112: hätä vai pieni harmi?",
+     "line": "ESI.4.3.5.23 ESI.2.5.3.5 ESI.4.3.5.22"
+    },
+    {
+     "point": "P:fire-brigade-kit",
+     "types": [
+      "K-994"
+     ],
+     "title": "Palokunnan varusteet",
+     "line": "ESI.4.3.3.1 ESI.4.3.5.23"
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "title": "Terävä tai kuuma: milloin jätän sen rauhaan?",
+     "line": "ESI.4.3.5.22 ESI.2.5.3.6"
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "title": "En koske: lääkkeet ja pesuaineet",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.16"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Aikuiset, joihin luotan",
+     "line": "ESI.4.3.5.21 ESI.4.3.5.24 ESI.2.5.6.3 ESI.2.5.6.2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "fik-ymp-syksy",
+   "fik-ymp-ruoka",
+   "fik-ymp-keho",
+   "fik-ymp-valo",
+   "fik-ymp-talvi",
+   "fik-ymp-tutkijat",
+   "fik-ymp-tekniikka",
+   "fik-ymp-kevat",
+   "fik-ymp-turvassa"
+  ]
+ }
+}

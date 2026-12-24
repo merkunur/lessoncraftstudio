@@ -1,0 +1,415 @@
+{
+ "$comment": "2. luokka, Yhteiskunta, historia ja katsomusaineet: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi2-yht-paatamme",
+   "slug": "paatamme-yhdessa-2-luokka",
+   "title": "Päätämme yhdessä",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Päätämme yhdessä 2. luokka: säännöt ja äänestys",
+   "metaDescription": "Yhteiset säännöt 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät luokkasopimuksen, äänestävät, tutkivat lakeja ja järjestävät talkoot.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "title": "Minun mielipiteeni, sinun mielipiteesi: teemme luokkasopimuksen",
+     "line": "YM.1-2.T14 YM.1-2.S5 ET.1-2.S3 ET.1-2.T8"
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "title": "Enemmistö päättää, entä muut?",
+     "line": "YM.1-2.T14 ET.1-2.T8 ET.1-2.T3"
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "title": "Lait, jotka koskevat kaikkia",
+     "line": "YM.1-2.T8 ET.1-2.S3 US.1-2.T6"
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Kaikki ovat yhtä arvokkaita",
+     "line": "YM.1-2.T10 ET.1-2.T3 US.1-2.T6"
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "types": [
+      "G2-138"
+     ],
+     "title": "Kun oikeuttani rikotaan: kenelle kerron?",
+     "line": "YM.1-2.S2 ET.1-2.S3 US.1-2.S3"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Kylätalkoot: kuka tekee mitäkin?",
+     "line": "YM.1-2.S6 YM.1-2.T10 ET.1-2.T8"
+    }
+   ]
+  },
+  {
+   "id": "fi2-yht-vanha-aika",
+   "slug": "vanha-aika-2-luokka",
+   "title": "Kun isovanhemmat olivat lapsia",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Vanha aika 2. luokka: Kun isovanhemmat olivat lapsia",
+   "metaDescription": "Vanha aika 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan, tutkivat vanhoja valokuvia ja vertaavat kotia, koulua ja rahaa ennen ja nyt.",
+   "weeks": 9,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "title": "Ennen, nyt ja tulevaisuudessa",
+     "line": "YM.1-2.S6 YM.1-2.T12"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Teemme aikajanan: yhden ihmisen elämä",
+     "line": "YM.1-2.S1 YM.1-2.S6 YM.1-2.T13"
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "title": "Kuka sukulainen? Arvoituksia",
+     "line": "YM.1-2.S1 US.1-2.T1"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Vanha valokuva kertoo",
+     "line": "YM.1-2.S6 YM.1-2.T5"
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "title": "Miltä täällä näytti ennen?",
+     "line": "YM.1-2.S6 YM.1-2.S3 YM.1-2.T7"
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "title": "Koti 1960-luvulla",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "title": "Kansakoulu sata vuotta sitten",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Laitteet ennen ja nyt",
+     "line": "YM.1-2.T9 YM.1-2.S6"
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "title": "Markasta euroon: raha ennen ja nyt",
+     "line": "YM.1-2.S6 YM.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi2-kat-juhlat-ja-paikat",
+   "slug": "juhlat-ja-pyhat-paikat-2-luokka",
+   "title": "Juhlat, pyhät paikat ja kertomukset",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Uskontojen juhlat ja pyhät paikat 2. luokka",
+   "metaDescription": "Juhlat ja pyhät paikat 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat vertaavat valon juhlia ja tutustuvat kirkkoon, moskeijaan, synagogaan ja temppeliin.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "title": "Valoa pimeään: talven juhlia",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7 ET.1-2.S2"
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "title": "Kirkko, moskeija ja synagoga",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "2:temples-hindu-buddhist",
+     "types": [
+      "G2-142"
+     ],
+     "title": "Hindutemppeli ja buddhalainen temppeli",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "2:diwali-rama-sita",
+     "types": [
+      "G2-144"
+     ],
+     "title": "Diwali: Rama ja Sita",
+     "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "types": [
+      "G1-025"
+     ],
+     "title": "Mooses ja pesah",
+     "line": "US.1-2.T4 US.1-2.S2"
+    },
+    {
+     "point": "2:patterns-in-holy-buildings",
+     "types": [
+      "G2-143"
+     ],
+     "title": "Kuvioita moskeijassa ja puukirkossa",
+     "line": "ET.1-2.T7"
+    },
+    {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "title": "Abraham: yksi kertomus, kolme uskontoa",
+     "line": "US.1-2.T4 US.1-2.S2"
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "title": "Kirkko vanhaan aikaan",
+     "line": "US.1-2.T4 US.1-2.S1 YM.1-2.S6 ET.1-2.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi2-kat-pohdimme",
+   "slug": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+   "title": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Katsomusaineet 2. luokka: pohdimme yhdessä",
+   "metaDescription": "Uskonto ja elämänkatsomustieto 2. luokka: {L} yhteistä oppituntia {W} viikoksi. Kultainen sääntö, hyvä kysymys, lupaus, toisen asema, elämän juhlat ja suru.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "2:good-question",
+     "needs": "fi-social-6",
+     "title": "Hyvä kysymys: miksi, mistä sen tietää?",
+     "line": "US.1-2.T8 ET.1-2.T4 ET.1-2.T1 YM.1-2.T5"
+    },
+    {
+     "point": "2:body-language-and-views",
+     "types": [
+      "G2-979"
+     ],
+     "title": "Olen eri mieltä, ja kuuntelen silti",
+     "line": "US.1-2.T8 US.1-2.T5 ET.1-2.T1 ET.1-2.T3 YM.1-2.T14"
+    },
+    {
+     "point": "2:promise-and-trust",
+     "needs": "fi-social-7",
+     "title": "Lupaus ja luottamus",
+     "line": "US.1-2.T7 US.1-2.S3 ET.1-2.S3 ET.1-2.T5 ET.1-2.T6"
+    },
+    {
+     "point": "2:in-your-shoes",
+     "types": [
+      "G2-082"
+     ],
+     "title": "Toisen asemassa",
+     "line": "ET.1-2.T3 ET.1-2.S1 US.1-2.T6"
+    },
+    {
+     "point": "2:golden-rule",
+     "types": [
+      "G2-032"
+     ],
+     "title": "Kultainen sääntö",
+     "line": "US.1-2.T6 US.1-2.T8 US.1-2.T7 US.1-2.S3 ET.1-2.T6"
+    },
+    {
+     "point": "2:feasts-of-life",
+     "needs": "fi-social-8",
+     "title": "Kaste, rippijuhla, häät ja hautajaiset",
+     "line": "US.1-2.T4 US.1-2.S3 US.1-2.S1 ET.1-2.S2 ET.1-2.T7"
+    },
+    {
+     "point": "2:freedom-of-conscience",
+     "types": [
+      "G2-086"
+     ],
+     "title": "Saa uskoa ja saa olla uskomatta",
+     "line": "ET.1-2.T7 ET.1-2.S3 US.1-2.S2 US.1-2.T4"
+    },
+    {
+     "point": "2:when-someone-has-died",
+     "types": [
+      "G2-027"
+     ],
+     "title": "Kun joku on kuollut: suru ja muistot",
+     "line": "ET.1-2.S4 ET.1-2.S1 US.1-2.S3 YM.1-2.S1"
+    }
+   ]
+  },
+  {
+   "id": "fi2-yht-raha",
+   "slug": "raha-ja-mainokset-2-luokka",
+   "title": "Raha, työ ja mainokset",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Raha ja mainokset 2. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Raha ja mainokset 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat suunnittelevat viikkorahan käyttöä, tutkivat mainoksia ja pitävät luokan kirpputorin.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "title": "Viikkoraha: riittävätkö rahat?",
+     "line": "YM.1-2.S6 ET.1-2.S1 YM.1-2.T14"
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "title": "Teen, myyn ja ostan",
+     "line": "YM.1-2.S6 YM.1-2.T12"
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "title": "Mainosetsivät",
+     "line": "YM.1-2.T11 YM.1-2.S6 ET.1-2.T5"
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "title": "Luokan kirpputori",
+     "line": "YM.1-2.S6 YM.1-2.T10 YM.1-2.T3"
+    },
+    {
+     "point": "2:my-free-time-week",
+     "types": [
+      "G2-413"
+     ],
+     "title": "Vapaa-aikani viikossa",
+     "line": "YM.1-2.S5 YM.1-2.T15"
+    }
+   ]
+  },
+  {
+   "id": "fi2-yht-suomi-ja-maailma",
+   "slug": "suomi-pohjoismaat-ja-maailma-2-luokka",
+   "title": "Suomi, Pohjoismaat ja maailma",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Suomen kartta ja Pohjoismaat 2. luokka | Jaksosuunnitelma",
+   "metaDescription": "Suomi, Pohjoismaat ja maailma 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat löytävät kotipaikkansa kartalta, tuntevat Pohjoismaat ja kaksi kansalliskieltä.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:sweden-nordic-map",
+     "types": [
+      "G2-749"
+     ],
+     "title": "Suomen kartta: kotipaikkani ja naapurimaat",
+     "line": "YM.1-2.T13 YM.1-2.S6 YM.1-2.S3"
+    },
+    {
+     "point": "2:two-national-languages",
+     "needs": "fi-social-9",
+     "title": "Suomi ja ruotsi: kaksi kansalliskieltä",
+     "line": "YM.1-2.T13 ET.1-2.S2 YM.1-2.S6"
+    },
+    {
+     "point": "2:nordic-neighbours",
+     "types": [
+      "G2-028"
+     ],
+     "title": "Pohjoismaat: liput ja pääkaupungit",
+     "line": "YM.1-2.T13 ET.1-2.S2"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Luonnonmaisema ja kulttuurimaisema",
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.S6"
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "title": "Maanosat: kirjoitan nimet",
+     "line": "YM.1-2.T13 YM.1-2.T1"
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "title": "Lapsia eri puolilta maailmaa",
+     "line": "ET.1-2.S2 YM.1-2.T7 US.1-2.S2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "fi2-yht-paatamme",
+   "fi2-yht-vanha-aika",
+   "fi2-kat-juhlat-ja-paikat",
+   "fi2-kat-pohdimme",
+   "fi2-yht-raha",
+   "fi2-yht-suomi-ja-maailma"
+  ]
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "$comment": "3. luokka, Yhteiskunta, historia ja katsomusaineet: the Finnish year authored 2026-12-24. See docs/daily-teaching-system/year/YEAR-ADAPT.fi.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Finnish page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "fi3-yht-esihistoria",
+   "slug": "kivikausi-ja-muinaisuus-3-luokka",
+   "title": "Kivikausi lähellä kotia",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Kivikausi Suomessa 3. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Kivikausi 3. luokalla: {L} oppituntia {W} viikoksi. Jään sulaminen, ensimmäiset asukkaat, kalliomaalaukset, vanhat uskomukset ja museo tutkimustehtävinä.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "Lähteet: esineitä, jälkiä ja kertomuksia",
+     "line": "YM.3-6.S6 YM.3-6.T14 US.3-6.T4"
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "title": "Jää sulaa ja ensimmäiset ihmiset saapuvat",
+     "line": "YM.3-6.S6 YM.3-6.S3 YM.3-6.T16"
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "title": "Kivikauden ihmisen vuosi",
+     "line": "YM.3-6.S6 YM.3-6.T12"
+    },
+    {
+     "point": "3:finnish-rock-paintings",
+     "needs": "fi-social-10",
+     "title": "Kalliomaalaus: hirvi, vene ja ihminen",
+     "line": "YM.3-6.S6 YM.3-6.T14 YM.3-6.T13"
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "title": "Aikajana: satoja ja tuhansia vuosia",
+     "line": "YM.3-6.S6 YM.3-6.T13"
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "title": "Ukko, Ahti ja Tapio: vanhoja suomalaisia uskomuksia",
+     "line": "YM.3-6.S6 ET.3-6.S4 ET.3-6.S2 ET.3-6.T5 US.3-6.T5"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Museo ja arkisto säilyttävät muistoja",
+     "line": "YM.3-6.S6 YM.3-6.T14"
+    }
+   ]
+  },
+  {
+   "id": "fi3-yht-suomi",
+   "slug": "itsenainen-suomi-ja-kunta-3-luokka",
+   "title": "Suomi 1917 ja kuka päättää?",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Suomen itsenäisyys ja päätöksenteko 3. luokka",
+   "metaDescription": "Kunta, eduskunta ja presidentti 3. luokalla: {L} oppituntia {W} viikoksi. Miten Suomi itsenäistyi, kuka päättää mistäkin ja mitä verorahoilla tehdään.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:finland-becomes-independent",
+     "needs": "fi-social-11",
+     "title": "Suomen tie itsenäiseksi: 1809, 1906 ja 1917",
+     "line": "YM.3-6.S6 YM.3-6.T14 ET.3-6.S2"
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "Kunta päättää: koulut, kirjastot ja leikkipuistot",
+     "line": "YM.3-6.S6 YM.3-6.T3 ET.3-6.S3"
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "title": "Eduskunta, hallitus ja tasavallan presidentti",
+     "line": "YM.3-6.S6 ET.3-6.S3"
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "title": "Äänestämme ja laskemme äänet",
+     "line": "YM.3-6.T10 ET.3-6.S3 YM.3-6.S2"
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "title": "Kuka auttaa missäkin?",
+     "line": "YM.3-6.S2 YM.3-6.T8 YM.3-6.S6"
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "types": [
+      "G3-038"
+     ],
+     "title": "Verot: maksamme yhdessä",
+     "line": "YM.3-6.S6 ET.3-6.S3 ET.3-6.T4"
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "title": "Yhdistykset: teemme sen yhdessä",
+     "line": "YM.3-6.S6 YM.3-6.S2 YM.3-6.T3"
+    }
+   ]
+  },
+  {
+   "id": "fi3-kat-suomessa",
+   "slug": "uskonnot-ja-katsomukset-3-luokka",
+   "title": "Uskontojen juuret ja juhlat Suomessa",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Uskonnot ja katsomukset 3. luokka: Suomi | Jaksosuunnitelma",
+   "metaDescription": "Uskonnot ja katsomukset 3. luokalla: {L} oppituntia {W} viikoksi. Mikael Agricola, juutalaisuus, kristinusko ja islam, juhlia, taidetta ja oma tutkimus.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "3:mikael-agricola",
+     "needs": "fi-social-12",
+     "title": "Mikael Agricola: suomen kirjakielen isä",
+     "line": "US.3-6.T5 US.3-6.S2 ET.3-6.T5 YM.3-6.S6"
+    },
+    {
+     "point": "3:three-religions-together",
+     "needs": "fi-social-13",
+     "title": "Juutalaisuus, kristinusko ja islam: mitä yhteistä?",
+     "line": "US.3-6.T6 US.3-6.T7 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:muhammad-and-the-quran",
+     "types": [
+      "G2-031"
+     ],
+     "title": "Muhammad ja Koraani",
+     "line": "US.3-6.T6 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:words-of-religions",
+     "types": [
+      "G3-094"
+     ],
+     "title": "Mihin uskontoon sana kuuluu?",
+     "line": "US.3-6.T7 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "title": "Joulu, id ja hanukka",
+     "line": "US.3-6.T6 US.3-6.T7 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:birth-and-name",
+     "types": [
+      "G3-095"
+     ],
+     "title": "Kun lapsi saa nimen",
+     "line": "US.3-6.T7 ET.3-6.S2 YM.3-6.S1"
+    },
+    {
+     "point": "3:siddhartha-four-sights",
+     "types": [
+      "G3-098"
+     ],
+     "title": "Siddharthasta tulee Buddha",
+     "line": "ET.3-6.T6 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:art-in-religions",
+     "types": [
+      "G3-096"
+     ],
+     "title": "Ikoni, kuviot, mandala ja kirkon maalaukset",
+     "line": "US.3-6.T5 US.3-6.S2 ET.3-6.T5"
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Tutkimme juhlaa ja kerromme siitä",
+     "line": "US.3-6.T4 ET.3-6.T5 YM.3-6.T14 YM.3-6.T11"
+    }
+   ]
+  },
+  {
+   "id": "fi3-kat-pohdimme",
+   "slug": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+   "title": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Katsomusaineet 3. luokka: pohdimme yhdessä",
+   "metaDescription": "Uskonto ja elämänkatsomustieto 3. luokka: {L} yhteistä oppituntia {W} viikoksi. Oppilaat arvioivat väitteitä, punnitsevat pulmia ja tekevät sopimuksen.",
+   "weeks": 7,
+   "points": [
+    {
+     "point": "3:claim-and-reason",
+     "needs": "fi-social-14",
+     "title": "Väite ja perustelu: mikä vakuuttaa?",
+     "line": "ET.3-6.T2 ET.3-6.T3 ET.3-6.S1 YM.3-6.T14"
+    },
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "title": "Pulmakortit: mitä sinä tekisit?",
+     "line": "ET.3-6.T1 ET.3-6.S1 US.3-6.T10 US.3-6.T11"
+    },
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "title": "Rehellinen, rohkea, oikeudenmukainen",
+     "line": "US.3-6.T12 ET.3-6.T1 ET.3-6.T4 ET.3-6.S3 US.3-6.T10"
+    },
+    {
+     "point": "3:good-samaritan",
+     "types": [
+      "G3-043"
+     ],
+     "title": "Laupias samarialainen koulun pihalla",
+     "line": "ET.3-6.T4 US.3-6.T8 US.3-6.S3"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "Kaksi näkökulmaa samaan asiaan",
+     "line": "ET.3-6.T3 ET.3-6.T8 YM.3-6.T14"
+    },
+    {
+     "point": "3:humanism",
+     "types": [
+      "G3-099"
+     ],
+     "title": "Humanismi: katsomus ilman jumalaa",
+     "line": "ET.3-6.S4 ET.3-6.T5 ET.3-6.T6 ET.3-6.S2 US.3-6.T7"
+    },
+    {
+     "point": "3:freedom-of-opinion",
+     "types": [
+      "G3-039"
+     ],
+     "title": "Mielipiteen vapaus: kaikkea ei silti saa sanoa",
+     "line": "ET.3-6.T8 ET.3-6.S3 YM.3-6.T10 US.3-6.T11"
+    },
+    {
+     "point": "3:make-an-agreement",
+     "needs": "fi-social-15",
+     "title": "Sopimus: kirjoitamme sen yhdessä",
+     "line": "ET.3-6.S3 ET.3-6.T7 ET.3-6.T10"
+    }
+   ]
+  },
+  {
+   "id": "fi3-yht-oikeudet",
+   "slug": "ihmisoikeudet-ja-monta-kansaa-3-luokka",
+   "title": "Oikeudet ja Suomen monta kansaa",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Lapsen oikeudet ja Suomen vähemmistöt 3. luokka",
+   "metaDescription": "Lapsen oikeudet 3. luokalla: {L} oppituntia {W} viikoksi. Lapsen oikeuksien sopimus, ihmisarvo, riidan sopiminen, muuttajat ja Suomen kansallisvähemmistöt.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Lapsen oikeuksien sopimus",
+     "line": "US.3-6.T9 ET.3-6.T9 YM.3-6.S6 ET.3-6.S3"
+    },
+    {
+     "point": "3:human-rights-why",
+     "types": [
+      "G3-036"
+     ],
+     "title": "Miksi ihmisoikeudet kirjoitettiin?",
+     "line": "US.3-6.T9 ET.3-6.T9 ET.3-6.S3"
+    },
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "title": "Ihmisarvo, kunnioitus ja suvaitsevaisuus",
+     "line": "ET.3-6.T9 US.3-6.T9 US.3-6.S3"
+    },
+    {
+     "point": "3:being-left-out",
+     "types": [
+      "G3-091"
+     ],
+     "title": "Ulkona porukasta ja mukaan",
+     "line": "YM.3-6.S2 YM.3-6.T10 ET.3-6.T4 ET.3-6.S1"
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Taas sovussa: riidan sovittelu",
+     "line": "YM.3-6.S2 YM.3-6.T10 ET.3-6.T4"
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "title": "Miksi ihmiset muuttavat?",
+     "line": "YM.3-6.S3 YM.3-6.S6 ET.3-6.S2"
+    },
+    {
+     "point": "2:five-national-minorities",
+     "types": [
+      "G3-040"
+     ],
+     "title": "Suomen vanhat vähemmistöt ja kielet",
+     "line": "ET.3-6.S2 ET.3-6.T5 YM.3-6.S6 YM.3-6.S3"
+    },
+    {
+     "point": "3:sami-indigenous-status-research",
+     "types": [
+      "G3-168"
+     ],
+     "title": "Saamelaiset: Euroopan unionin alkuperäiskansa",
+     "line": "ET.3-6.S2 ET.3-6.T5 YM.3-6.S3 YM.3-6.T14"
+    }
+   ]
+  },
+  {
+   "id": "fi3-yht-kotiseutu",
+   "slug": "kotiseudun-historia-3-luokka",
+   "title": "Kotiseudun tarina",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Kotiseutu 3. luokka: kotiseudun historia | Jaksosuunnitelma",
+   "metaDescription": "Kotiseudun historia 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan omasta paikkakunnasta ja tutkivat rakennuksia, esineitä ja pyykkipäivää.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "title": "Oman paikkakunnan aikajana",
+     "line": "YM.3-6.S6 YM.3-6.S4 YM.3-6.T14"
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Mitä paikkakuntamme muistaa? Patsaat, laatat ja kadunnimet",
+     "line": "YM.3-6.S6 YM.3-6.S4"
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "title": "Elämää sata vuotta sitten ja nyt",
+     "line": "YM.3-6.S6 YM.3-6.T6"
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "types": [
+      "G3-205"
+     ],
+     "title": "Olavinlinna, Suomenlinna ja puu-Rauma",
+     "line": "YM.3-6.S6 YM.3-6.S3 YM.3-6.T7"
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "title": "Vanhat esineet kertovat",
+     "line": "YM.3-6.S6 YM.3-6.T7"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "title": "Pyykkilaudasta pesukoneeseen",
+     "line": "YM.3-6.S6 YM.3-6.T7"
+    }
+   ]
+  },
+  {
+   "id": "fi3-yht-media-ja-raha",
+   "slug": "media-uutiset-ja-raha-3-luokka",
+   "title": "Uutiset, lähteet ja oma budjetti",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Mediataidot ja raha 3. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Mediataidot ja raha 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat kirjoittavat uutisen, tarkistavat lähteen, tutkivat muokattuja kuvia ja tekevät budjetin.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "title": "Uutinen: mitä, missä, milloin, kuka ja miksi?",
+     "line": "YM.3-6.T14 YM.3-6.T11 YM.3-6.S3"
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "title": "Voiko tähän luottaa? Tarkistan lähteen",
+     "line": "YM.3-6.T14 YM.3-6.T11 US.3-6.T4 ET.3-6.T2"
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "title": "Muokattu kuva: onko kukaan oikeasti tuollainen?",
+     "line": "YM.3-6.S1 YM.3-6.T19 YM.3-6.T14 ET.3-6.S1"
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "title": "Ryhmäviesti: miten toinen ymmärtää sen?",
+     "line": "YM.3-6.T11 YM.3-6.T10 YM.3-6.S2"
+    },
+    {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ],
+     "title": "Viikkoraha, säästäminen ja pieni budjetti",
+     "line": "YM.3-6.S6 YM.3-6.S2 ET.3-6.T7"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "fi3-yht-esihistoria",
+   "fi3-yht-suomi",
+   "fi3-kat-suomessa",
+   "fi3-kat-pohdimme",
+   "fi3-yht-oikeudet",
+   "fi3-yht-kotiseutu",
+   "fi3-yht-media-ja-raha"
+  ]
+ }
+}

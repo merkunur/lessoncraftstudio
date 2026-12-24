@@ -15,6 +15,10 @@
  *     last-wins coordinate index produced 18,603 one-way pairs in shards 4-7 and in
  *     the landing HTML. Reciprocity is a property of the output — the gate does not
  *     re-implement the clustering it checks.
+ *  5. THE GOOGLE VISIBILITY LISTS (2026-12-24, frontend/content/seo-merged-series.json + seo-priority.json): every merged
+ *     series exists and its type has a topic page (the page for search); a merged landing is in no hreflang cluster and in no
+ *     related-links list; the static page says noindex exactly for the merged ones; both copies of the code pick the SAME
+ *     related links; every page to strengthen exists and is not merged.
  *  3. The hand-copied port in scripts/seo-landing/render-landing-html.js (which renders
  *     the static landing HTML) carries the same cluster key regex and uniqueness rule.
  *
@@ -141,7 +145,49 @@ const deckBad = deckFamilyCheck();
 if (deckBad) fails.push(`deck family hreflang: ${deckBad} one-way pairs`);
 console.log(`${deckBad ? 'FAIL' : 'PASS'} deck family with two decks of one locale: ${deckBad} one-way pairs`);
 
+// 5 — the Google visibility lists, through the real TS module and the real renderer
+function visibilityCheck(tamper) {
+  const bad = [];
+  const { lc, run } = loadLandingContent();
+  const R = require(PORT);
+  const M = JSON.parse(fs.readFileSync(path.join(FE, 'content', 'seo-merged-series.json'), 'utf8'));
+  const P = JSON.parse(fs.readFileSync(path.join(FE, 'content', 'seo-priority.json'), 'utf8'));
+  let merged = 0; let compared = 0;
+  run(() => {
+    for (const loc of lc.getLandingLocales()) {
+      const all = lc.getAllLandings(loc); const isM = (l) => lc.isMergedLanding(loc, l);
+      const mSlugs = new Set(all.filter(isM).map((l) => l.slug)); merged += mSlugs.size;
+      const bySlug = new Map(all.map((l) => [l.slug, l]));
+      for (const k of M[loc] || []) {
+        const [type, mode] = k.split('|');
+        if (!all.some((l) => l.coordinate.type === type && String(l.coordinate.mode) === mode && isM(l))) bad.push(`${loc}: merged series ${k} has no landing`);
+        if (!((TAX.axes['exercise-type'][type] || {}).slug || {})[loc]) bad.push(`${loc}: merged series ${k} has no topic page`);
+        const listed = lc.getMergedLandingsByType(loc, type); if (!listed.length || !listed.every(isM)) bad.push(`${loc}: the topic page of ${type} does not list its merged pages`);
+      }
+      for (const s of (P[loc] || { worksheets: [] }).worksheets.concat(tamper === 'priority' ? ['no-such-page'] : [])) if (!bySlug.has(s) || mSlugs.has(s)) bad.push(`${loc}: page to strengthen ${s} does not exist or is merged`);
+      all.forEach((l, i) => {
+        for (const s of lc.getSiblingLandingsByCoordinate(l, loc)) if (isM(l) || lc.isMergedLanding(s.locale, lc.getLandingBySlug(s.locale, s.slug))) bad.push(`${loc}/${l.slug}: merged page in hreflang`);
+        if (i % 60) return; // a sample: the two copies of the link code and the rendered robots line
+        compared++;
+        const a = lc.getRelatedLandings(loc, l); const b = R.getRelatedLandings(loc, tamper === 'port' ? { ...l, slug: l.slug + 'x' } : l);
+        const flat = (m) => ['sameType', 'sameTheme', 'sameLevel'].map((g) => m[g].map((x) => x.slug).join()).join('|');
+        if (flat(a) !== flat(b)) bad.push(`${loc}/${l.slug}: the two copies pick different related links`);
+        if ([...a.sameType, ...a.sameTheme, ...a.sameLevel].some((x) => mSlugs.has(x.slug))) bad.push(`${loc}/${l.slug}: links to a merged page as a related page`);
+        const noindex = /<meta name="robots" content="noindex, follow"/.test(R.renderLanding(loc, l));
+        if (noindex !== (tamper === 'robots' ? !isM(l) : isM(l))) bad.push(`${loc}/${l.slug}: robots line does not match the merged list`);
+      });
+    }
+  });
+  if (!/if \(isMergedLanding\(locale, l\)\) continue;/.test(fs.readFileSync(path.join(FE, 'lib', 'seo', 'landing-sitemap.ts'), 'utf8'))) bad.push('landing-sitemap.ts does not leave the merged pages out');
+  return { bad, merged, compared };
+}
+const v = visibilityCheck();
+if (v.compared < 300) { console.error('REFUSED: only ' + v.compared + ' landings compared'); process.exit(2); }
+if (v.bad.length) fails.push(...v.bad.slice(0, 10));
+console.log(`${v.bad.length ? 'FAIL' : 'PASS'} Google visibility lists: ${v.merged} merged pages, ${v.compared} pages rendered and compared, ${v.bad.length} faults`);
+
 if (POISON) {
+  for (const t of ['priority', 'port', 'robots']) { const n = visibilityCheck(t).bad.length; console.log(`${n ? 'PASS' : 'FAIL'} poison: visibility lists with a wrong ${t} are caught (${n})`); if (!n) fails.push('visibility poison not caught: ' + t); }
   const p3 = deckFamilyCheck((src) => src.replace('if (byCode.get(getHreflangCode(deck.language)) !== urlFor(deck)) {', 'if (false) {')) > 0;
   console.log(`${p3 ? 'PASS' : 'FAIL'} poison: deck builder without the representative guard is caught`);
   if (!p3) fails.push('deck poison not caught');

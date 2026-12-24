@@ -81,6 +81,24 @@ function loadFile(locale) {
   _fileCache[locale] = data;
   return data;
 }
+/* Google visibility lists (2026-12-24): port of frontend/lib/seo/landing-content.ts visibilityList / isMergedLanding /
+   prioritySlugs — KEEP IN SYNC (gate: scripts/verify-sitemap-integrity.js). */
+const _lists = {};
+function visibilityList(name, locale) {
+  if (!(name in _lists)) {
+    const p = path.join(ROOT, 'frontend', 'content', name);
+    _lists[name] = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {};
+  }
+  return _lists[name][locale];
+}
+function isMergedLanding(locale, l) {
+  const c = l.coordinate;
+  if (!c.theme || c.target) return false;
+  return (visibilityList('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`);
+}
+const _prio = {};
+function priorityList(locale) { return visibilityList('seo-priority.json', locale) || { worksheets: [], topics: [], activities: [] }; }
+function prioritySlugs(locale) { return _prio[locale] || (_prio[locale] = new Set(priorityList(locale).worksheets)); }
 function getAllLandings(locale) { const f = loadFile(locale); return f ? f.landings : []; }
 
 /* -------- Level Set HUB pages (2026-10-28) --------
@@ -324,6 +342,8 @@ function relatedActivitiesFor(locale, l) {
   const take = (pool, seed) => {
     const cand = (pool || []).filter((a) => a.slug[locale] && a.page_title[locale] && !seen.has(a.id));
     if (!cand.length) return;
+    const first = new Set(priorityList(locale).activities || []); // activity pages at Google positions 4-10 first (2026-12-24)
+    for (const a of cand) if (first.has(a.slug[locale]) && picks.length < 2) { seen.add(a.id); picks.push(a); }
     const off = _hashStr(l.slug + seed) % cand.length;
     for (let k = 0; k < cand.length && picks.length < 4; k++) {
       const a = cand[(off + k) % cand.length];
@@ -504,7 +524,7 @@ function clusterIndex(locale) {
   if (_clusterIndex[locale]) return _clusterIndex[locale];
   const m = new Map();
   const f = loadFile(locale);
-  if (f) for (const l of f.landings) { const k = clusterKey(l); m.set(k, m.has(k) ? null : l); }
+  if (f) for (const l of f.landings) { if (isMergedLanding(locale, l)) continue; const k = clusterKey(l); m.set(k, m.has(k) ? null : l); }
   _clusterIndex[locale] = m;
   return m;
 }
@@ -529,6 +549,7 @@ function facets(locale) {
   const f = loadFile(locale);
   if (f) {
     for (const l of f.landings) {
+      if (isMergedLanding(locale, l)) continue;
       push(fx.byType, l.coordinate.type, l);
       if (l.coordinate.theme) push(fx.byTheme, l.coordinate.theme, l);
       push(fx.byLevel, l.coordinate.level, l);
@@ -541,11 +562,31 @@ function facets(locale) {
   _facets[locale] = fx;
   return fx;
 }
+function priorityPicks(locale, pool, self, take, exclude) {
+  const p = prioritySlugs(locale);
+  const c = self.coordinate;
+  const cand = pool.filter((l) => p.has(l.slug) && !exclude.has(l.slug));
+  const near = (l) => l.coordinate.type === c.type || (!!self.strand && l.strand === self.strand) || (!!c.theme && l.coordinate.theme === c.theme);
+  const turn = (a) => { const k = a.length ? _hashStr(self.slug) % a.length : 0; return [...a.slice(k), ...a.slice(0, k)]; };
+  const out = [...turn(cand.filter(near)), ...turn(cand.filter((l) => !near(l)))].slice(0, take);
+  for (const l of out) exclude.add(l.slug);
+  return out;
+}
+/** Up to 4 topic pages at Google positions 4-10 for the "Worksheets by topic" column: the same type, then theme, then
+ *  grade as this page, then others; equal ones rotated by the page's slug. The hubs the page links anyway are left out. */
+function priorityTopicsFor(locale, l, linked) {
+  const slugs = [typeHubSlug(l, locale), l.coordinate.theme ? themeHubSlug(l, locale) : null, l.coordinate.level];
+  const score = (t) => { const s = t.p.split('/').slice(3); return (s.includes(slugs[0]) ? 4 : 0) + (slugs[1] && s.includes(slugs[1]) ? 2 : 0) + (s.includes(slugs[2]) ? 1 : 0); };
+  const all = (priorityList(locale).topics || []).filter((t) => !linked.includes(t.p));
+  if (!all.length) return [];
+  const k = _hashStr(l.slug) % all.length;
+  return [...all.slice(k), ...all.slice(0, k)].map((t) => ({ t, s: score(t) })).sort((a, b) => b.s - a.s).slice(0, 4).map((x) => x.t);
+}
 function neighborWindow(list, self, take, exclude) {
   if (take <= 0 || list.length === 0) return [];
   const i = list.findIndex((l) => l.slug === self.slug);
   const out = [];
-  const start = i >= 0 ? i : 0;
+  const start = i >= 0 ? i : _hashStr(self.slug) % list.length;
   for (let d = 1; d <= list.length && out.length < take; d++) {
     const cand = list[(start + d) % list.length];
     if (cand.slug === self.slug || exclude.has(cand.slug)) continue;
@@ -563,16 +604,17 @@ function getRelatedLandings(locale, self) {
   const typeSameLevel = typeList.filter((l) => l.coordinate.level === self.coordinate.level);
   let sameType = neighborWindow(typeSameLevel, self, 6, exclude);
   if (sameType.length < 6) sameType = sameType.concat(neighborWindow(typeList, self, 6 - sameType.length, exclude));
-  const sameTheme = neighborWindow(
-    (fx.byTheme.get(self.coordinate.theme) || []).filter((l) => sameTier(l) && l.coordinate.type !== self.coordinate.type),
-    self, 8, exclude,
-  );
-  const sameLevel = neighborWindow(
+  for (const c of self.carousel || []) exclude.add(c.href); // already linked in the carousel
+  const themeList = (fx.byTheme.get(self.coordinate.theme) || []).filter((l) => sameTier(l) && l.coordinate.type !== self.coordinate.type);
+  let sameTheme = priorityPicks(locale, themeList, self, 4, exclude);
+  sameTheme = sameTheme.concat(neighborWindow(themeList, self, 8 - sameTheme.length, exclude));
+  const strengthen = priorityPicks(locale, (fx.byLevel.get(self.coordinate.level) || []).filter(sameTier), self, 4, exclude);
+  const sameLevel = strengthen.concat(neighborWindow(
     (fx.byLevel.get(self.coordinate.level) || []).filter(
       (l) => sameTier(l) && l.coordinate.type !== self.coordinate.type && l.coordinate.theme !== self.coordinate.theme,
     ),
     self, 4, exclude,
-  );
+  ));
   return { sameType, sameTheme, sameLevel };
 }
 
@@ -1300,10 +1342,19 @@ ${aug.siblingThumbs.map((s, i) => {
 ${items.map((m) => `        <li><a href="${esc(localePath(locale, 'worksheets', m.slug))}">${esc(m.h1)}</a></li>`).join('\n')}
       </ul>
     </div>`;
-  const meshHtml = (mesh.sameTheme.length === 0 && mesh.sameLevel.length === 0) ? '' : `
+  const byTopic = xlang ? [] : priorityTopicsFor(locale, l, [typeHub, themeHub, intersection]);
+  const byTopicHeading = ((loadMessages(locale) || {}).footer || {}).byTopic;
+  const byTopicCol = !byTopic.length || !byTopicHeading ? '' : `
+    <div>
+      <h2>${esc(byTopicHeading)}</h2>
+      <ul>
+${byTopic.map((t) => `        <li><a href="${esc(t.p)}">${esc(t.h)}</a></li>`).join('\n')}
+      </ul>
+    </div>`;
+  const meshHtml = (mesh.sameTheme.length === 0 && mesh.sameLevel.length === 0 && !byTopicCol) ? '' : `
 <section class="mesh">
 ${meshCol(ui.sameThemeHeading, mesh.sameTheme)}
-${meshCol(ui.sameLevelHeading, mesh.sameLevel)}
+${meshCol(ui.sameLevelHeading, mesh.sameLevel)}${byTopicCol}
 </section>`;
 
   // Related interactive activities — additive internal links into the activity
@@ -1375,7 +1426,7 @@ ${relActs.map((a) => `      <li><a href="${esc(localePath(locale, 'activities', 
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>${esc(title)} · LessonCraftStudio</title>
 <meta name="description" content="${esc(description)}"/>
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+<meta name="robots" content="${isMergedLanding(locale, l) ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}"/>
 <link rel="canonical" href="${esc(canonical)}"/>
 ${hreflangLinks}
 <meta property="og:title" content="${esc(l.h1)}"/>
@@ -1786,4 +1837,5 @@ function main() {
   console.log(`DONE: ${total} pages in ${((Date.now() - t0) / 1000).toFixed(1)}s → ${args.out}`);
 }
 
-main();
+if (require.main === module) main();
+else module.exports = { renderLanding, getRelatedLandings, isMergedLanding }; // for scripts/verify-sitemap-integrity.js

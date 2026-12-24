@@ -30,7 +30,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { targetLangName, targetLangSlug } from '@/lib/target-language';
 import {
   getLandingLocales, getLandingBySlug, deckAssets, getSiblingLandingsByCoordinate,
-  getRelatedLandings, Landing,
+  getRelatedLandings, isMergedLanding, Landing,
 } from '@/lib/seo/landing-content';
 import { getMakerContent, MAKER_KEYS, MakerKey } from '@/lib/seo/maker-content';
 import MakerRibbon from '@/components/maker-ribbon/MakerRibbon';
@@ -228,7 +228,7 @@ export async function generateMetadata(
       images: [{ url: og, alt: l.h1 }],
     },
     twitter: { card: 'summary_large_image', title: l.h1, description, images: [{ url: og, alt: l.h1 }] },
-    robots: INDEXABLE_ROBOTS,
+    robots: isMergedLanding(params.locale, l) ? { index: false, follow: true } : INDEXABLE_ROBOTS,
   };
 }
 

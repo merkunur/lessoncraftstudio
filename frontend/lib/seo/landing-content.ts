@@ -86,6 +86,35 @@ const _LANDING_DIRS = [
   '/opt/lessoncraftstudio/frontend/content/seo-landing',
 ];
 const _fileCache: Record<string, LandingFile | null> = {};
+
+/* Google visibility lists (2026-12-24, CLAUDE.md "GOOGLE VISIBILITY"), built by scripts/seo/build-visibility-lists.js:
+ *  - seo-merged-series.json { <locale>: ["type|mode"] }: series of picture-theme variants without one search visitor. "One
+ *    search = one page": they stay open for visitors but say `noindex, follow`, leave the sitemap, hreflang and the related
+ *    links, and the topic page of the type (which lists them) is the page for search.
+ *  - seo-priority.json { <locale>: { worksheets: [slug], … } }: pages at Google positions 4-10; related links show them first.
+ * render-landing-html.js carries the same rules by hand: KEEP IN SYNC (gate: scripts/verify-sitemap-integrity.js). */
+const _lists: Record<string, Record<string, unknown>> = {};
+function visibilityList<T>(name: string, locale: string): T | undefined {
+  if (!(name in _lists)) {
+    _lists[name] = {};
+    for (const dir of _LANDING_DIRS) {
+      const p = path.join(path.dirname(dir), name);
+      try {
+        if (fs.existsSync(p)) { _lists[name] = JSON.parse(fs.readFileSync(p, 'utf8')); break; }
+      } catch { /* try next candidate */ }
+    }
+  }
+  return _lists[name][locale] as T | undefined;
+}
+/** A variant of a merged series: open for visitors, not a page for search. */
+export function isMergedLanding(locale: string, l: Landing): boolean {
+  const c = l.coordinate;
+  if (!c.theme || c.target) return false;
+  return (visibilityList<string[]>('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`);
+}
+function prioritySlugs(locale: string): Set<string> {
+  return new Set((visibilityList<{ worksheets: string[] }>('seo-priority.json', locale) || { worksheets: [] }).worksheets);
+}
 function loadFile(locale: string): LandingFile | null {
   if (locale in _fileCache) return _fileCache[locale];
   let data: LandingFile | null = null;
@@ -284,7 +313,7 @@ function clusterIndex(locale: string): Map<string, Landing | null> {
   if (_clusterIndex[locale]) return _clusterIndex[locale];
   const m = new Map<string, Landing | null>();
   const f = loadFile(locale);
-  if (f) for (const l of f.landings) { const k = clusterKey(l); m.set(k, m.has(k) ? null : l); }
+  if (f) for (const l of f.landings) { if (isMergedLanding(locale, l)) continue; const k = clusterKey(l); m.set(k, m.has(k) ? null : l); }
   _clusterIndex[locale] = m;
   return m;
 }
@@ -340,6 +369,7 @@ function facets(locale: string): FacetIndexes {
   const f = loadFile(locale);
   if (f) {
     for (const l of f.landings) {
+      if (isMergedLanding(locale, l)) continue;
       push(fx.byType, l.coordinate.type, l);
       // themeless coordinates exist at runtime (es math-worksheet class) — skip
       if (l.coordinate.theme) push(fx.byTheme, l.coordinate.theme, l);
@@ -355,18 +385,27 @@ function facets(locale: string): FacetIndexes {
   return fx;
 }
 
+/** The pages at Google positions 4-10 first, the rest in its own order: every list below is cut to a maximum. */
+function priorityFirst(locale: string, list: Landing[]): Landing[] {
+  const p = prioritySlugs(locale);
+  return p.size ? [...list.filter((l) => p.has(l.slug)), ...list.filter((l) => !p.has(l.slug))] : list;
+}
 export function getLandingsByType(locale: string, type: string): Landing[] {
-  return facets(locale).byType.get(type) || [];
+  return priorityFirst(locale, facets(locale).byType.get(type) || []);
 }
 export function getLandingsByTheme(locale: string, theme: string): Landing[] {
-  return facets(locale).byTheme.get(theme) || [];
+  return priorityFirst(locale, facets(locale).byTheme.get(theme) || []);
 }
 export function getLandingsByLevel(locale: string, level: string): Landing[] {
-  return facets(locale).byLevel.get(level) || [];
+  return priorityFirst(locale, facets(locale).byLevel.get(level) || []);
+}
+/** The variants of the merged series of a type: its topic page is the one page for search and lists them for visitors. */
+export function getMergedLandingsByType(locale: string, type: string): Landing[] {
+  return getAllLandings(locale).filter((l) => l.coordinate.type === type && isMergedLanding(locale, l)).sort((a, b) => (a.slug < b.slug ? -1 : 1));
 }
 /** Landings carrying a CCSS code (exact match, e.g. "K.MD.B.3"). Readiness landings carry none. */
 export function getLandingsByStandard(locale: string, code: string): Landing[] {
-  return facets(locale).byStandard.get(code) || [];
+  return priorityFirst(locale, facets(locale).byStandard.get(code) || []);
 }
 
 /**
@@ -417,7 +456,7 @@ function collectIntersectionLandings(
   }
 
   const out: { slug: string; h1: string }[] = [];
-  for (const l of base) {
+  for (const l of priorityFirst(locale, base)) {
     const c = l.coordinate;
     if (!c) continue;
     if (filter.level && c.level !== filter.level) continue;
@@ -436,7 +475,8 @@ function collectIntersectionLandings(
  * revalidations, §16.2 ISR-cache-preserving discipline):
  *   - up to 6 same-type (prefer same-level) other-theme landings
  *   - up to 8 same-theme other-type landings
- *   - up to 4 same-level other-type/theme landings
+ *   - up to 4 same-level other-type/theme landings, after up to 4 same-level pages that stand at Google positions 4-10
+ *     (2026-12-24; closest first: same type, strand or theme; rotated by the page's slug so the links spread)
  * Every landing therefore both emits and receives ~18 sibling links (Lever B,
  * 2026-07-22 — densified from ~8-10 to turn each leaf into a mini-hub so crawl
  * propagates laterally across the landing tier the way it does across the topic
@@ -447,12 +487,28 @@ export interface MeshGroups {
   sameTheme: Landing[];
   sameLevel: Landing[];
 }
+function hashStr(s: string): number {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return h;
+}
+/** Up to `take` pages of `pool` that stand at Google positions 4-10: the closest to this page first, rotated by its slug. */
+function priorityPicks(locale: string, pool: Landing[], self: Landing, take: number, exclude: Set<string>): Landing[] {
+  const p = prioritySlugs(locale);
+  const c = self.coordinate;
+  const cand = pool.filter((l) => p.has(l.slug) && !exclude.has(l.slug));
+  const near = (l: Landing) => l.coordinate.type === c.type || (!!self.strand && l.strand === self.strand) || (!!c.theme && l.coordinate.theme === c.theme);
+  const turn = (a: Landing[]) => { const k = a.length ? hashStr(self.slug) % a.length : 0; return [...a.slice(k), ...a.slice(0, k)]; };
+  const out = [...turn(cand.filter(near)), ...turn(cand.filter((l) => !near(l)))].slice(0, take);
+  for (const l of out) exclude.add(l.slug);
+  return out;
+}
 function neighborWindow(list: Landing[], self: Landing, take: number, exclude: Set<string>): Landing[] {
   if (take <= 0 || list.length === 0) return [];
   const i = list.findIndex((l) => l.slug === self.slug);
   const out: Landing[] = [];
-  // walk outward from the landing's own position (or the start when absent)
-  const start = i >= 0 ? i : 0;
+  // walk outward from the landing's own position (a merged landing is not in the lists: a place of its own by its slug)
+  const start = i >= 0 ? i : hashStr(self.slug) % list.length;
   for (let d = 1; d <= list.length && out.length < take; d++) {
     const cand = list[(start + d) % list.length];
     if (cand.slug === self.slug || exclude.has(cand.slug)) continue;
@@ -476,16 +532,17 @@ export function getRelatedLandings(locale: string, self: Landing): MeshGroups {
   const typeSameLevel = typeList.filter((l) => l.coordinate.level === self.coordinate.level);
   let sameType = neighborWindow(typeSameLevel, self, 6, exclude);
   if (sameType.length < 6) sameType = sameType.concat(neighborWindow(typeList, self, 6 - sameType.length, exclude));
-  const sameTheme = neighborWindow(
-    (fx.byTheme.get(self.coordinate.theme) || []).filter((l) => sameTier(l) && l.coordinate.type !== self.coordinate.type),
-    self, 8, exclude,
-  );
-  const sameLevel = neighborWindow(
+  for (const c of self.carousel || []) exclude.add(c.href); // already linked in the carousel
+  const themeList = (fx.byTheme.get(self.coordinate.theme) || []).filter((l) => sameTier(l) && l.coordinate.type !== self.coordinate.type);
+  let sameTheme = priorityPicks(locale, themeList, self, 4, exclude);
+  sameTheme = sameTheme.concat(neighborWindow(themeList, self, 8 - sameTheme.length, exclude));
+  const strengthen = priorityPicks(locale, (fx.byLevel.get(self.coordinate.level) || []).filter(sameTier), self, 4, exclude);
+  const sameLevel = strengthen.concat(neighborWindow(
     (fx.byLevel.get(self.coordinate.level) || []).filter(
       (l) => sameTier(l) && l.coordinate.type !== self.coordinate.type && l.coordinate.theme !== self.coordinate.theme,
     ),
     self, 4, exclude,
-  );
+  ));
   return { sameType, sameTheme, sameLevel };
 }
 

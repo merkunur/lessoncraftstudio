@@ -31,7 +31,7 @@ import {
   topicLastModified,
 } from '@/lib/topic-decks';
 import { topicOgImage } from '@/lib/seo/topic-og-image';
-import { landingSlugForDeck, canonicalDeckAssets, getLandingsByType, getLandingsByTheme, getLandingsByLevel } from '@/lib/seo/landing-content';
+import { landingSlugForDeck, canonicalDeckAssets, getLandingsByType, getMergedLandingsByType, getLandingsByTheme, getLandingsByLevel } from '@/lib/seo/landing-content';
 import { laddersOfType, setsIndexPath } from '@/lib/level-sets';
 import { loadLadders } from '@/lib/level-sets-db';
 import { ladderCardProps } from '@/lib/level-sets-view';
@@ -729,7 +729,8 @@ export default async function TopicPage({
   // topic pages already do this (TopicLandingLinks). type/theme keys are canonical across locales;
   // educational-level is locale-derived so byLevel may be empty on non-en → the block self-hides.
   const axisLandings: { slug: string; h1: string }[] = (
-    axis === 'exercise-type' ? getLandingsByType(locale, axisKey)
+    // the variants of a merged series are listed here: this page is their page for search (2026-12-24)
+    axis === 'exercise-type' ? [...getLandingsByType(locale, axisKey), ...getMergedLandingsByType(locale, axisKey)]
       : axis === 'theme' ? getLandingsByTheme(locale, axisKey)
         : getLandingsByLevel(locale, axisKey)
   ).slice(0, 80).map((l) => ({ slug: l.slug, h1: l.h1 }));

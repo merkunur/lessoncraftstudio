@@ -26,6 +26,26 @@ const SENTENCE_CASE_LOCALES = new Set(['fr', 'es', 'it', 'pt', 'nl']);
 // Locales with ofTypeElision:true (connector "de" → "d'" before a vowel).
 const ELIDE_LOCALES = new Set(['fr']);
 
+/**
+ * Names the "worksheets of X" template cannot carry (2026-12-24): "Fiches de les contraires", "Schede di arrotondare i
+ * numeri", "Lebensräume der Tiere-Arbeitsblätter", "Labyrinter-arbetsblad" are all wrong. Those read "Les contraires :
+ * fiches", "Lebensräume der Tiere: Arbeitsblätter": the same words in the same order, joined correctly. Germanic languages
+ * and Finnish: every exercise-type name (a compound needs a joint form the name does not carry). Romance languages and
+ * Dutch: a name that starts with an article or a verb. A name that says "worksheet" itself (`own`) stands alone.
+ */
+const COLON_FORM: Record<string, { word: string; when: RegExp; own: RegExp }> = {
+  de: { word: 'Arbeitsblätter', when: /./, own: /bl(a|ä)tt/i },
+  sv: { word: 'arbetsblad', when: /./, own: /blad/i },
+  no: { word: 'arbeidsark', when: /./, own: /ark\b/i },
+  da: { word: 'arbejdsark', when: /./, own: /ark\b/i },
+  fi: { word: 'tehtäviä', when: /./, own: /tehtäv/i },
+  fr: { word: 'fiches', when: /^(le|la|les|lis|lire|compter|c'est|découper|arrondir|apprendre|flotte|apparier|trier|devine|trouve)\s/i, own: /^fiches?\b/i },
+  it: { word: 'schede', when: /^(ritaglia|contare|mi|arrotondare|galleggia|abbina|ordina|indovina|trova)\s/i, own: /^sched[ae]\b/i },
+  es: { word: 'hojas de trabajo', when: /^(el|la|los|las|todo|lee|completa|flota|busca|cómo|adivina|encuentra)\s/i, own: /^(fichas?|hojas?)\b/i },
+  pt: { word: 'atividades', when: /^(o|a|os|as|pinte|ligue|leia|escreva|quem|tudo|como|complete|adivinhe|encontre|qual)\s/i, own: /^atividades?\b/i },
+  nl: { word: 'werkbladen', when: /^(de of|lees|schrijf|dit ben|hij,|zoek|welke|van)\s/i, own: /werkblad/i },
+};
+
 function capFirst(s: string): string {
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 }
@@ -54,6 +74,12 @@ export function renderTopicTitle(
   topic: string,
   intent?: string,
 ): string {
+  const colon = COLON_FORM[locale];
+  if (intent === 'exerciseType' && colon && topic && colon.own.test(topic)) return capFirst(topic);
+  if (intent === 'exerciseType' && colon && topic && colon.when.test(topic)) {
+    const joint = topic.includes(':') ? ' – ' : locale === 'fr' ? '\u00a0: ' : ': ';
+    return capFirst(topic) + joint + colon.word;
+  }
   const formatted = formatTopicForTitle(locale, topic, intent);
   let out = t(key, { topic: formatted });
   if (ELIDE_LOCALES.has(locale) && VOWEL_INITIAL.test(formatted)) {

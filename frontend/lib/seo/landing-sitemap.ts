@@ -48,7 +48,7 @@ function shardOf(key: string, partCount: number): number {
  */
 export async function landingShardXml(partIndex: number, partCount: number): Promise<NextResponse> {
   try {
-    const { getLandingLocales, getAllLandings, getSiblingLandingsByCoordinate, deckAssets, getLandingAugment, landingContentMtimeMs, getLevelSetHubs, levelSetHubsMtimeMs } = await import(
+    const { getLandingLocales, getAllLandings, getSiblingLandingsByCoordinate, deckAssets, getLandingAugment, landingContentMtimeMs, getLevelSetHubs, levelSetHubsMtimeMs, isMergedLanding } = await import(
       '@/lib/seo/landing-content'
     );
     const { buildHreflangAlternates } = await import('@/lib/seo/hreflang');
@@ -64,6 +64,8 @@ export async function landingShardXml(partIndex: number, partCount: number): Pro
       const contentMs = landingContentMtimeMs(locale);
       const contentIso = contentMs ? new Date(contentMs).toISOString() : '';
       for (const l of getAllLandings(locale)) {
+        // a variant of a merged series says `noindex`: the topic page of its type is the page for search (2026-12-24)
+        if (isMergedLanding(locale, l)) continue;
         // Partition: each landing lands in exactly one shard (stable hash).
         if (shardOf(`${locale}/${l.slug}`, partCount) !== partIndex) continue;
 

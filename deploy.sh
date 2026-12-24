@@ -1065,6 +1065,16 @@ echo "💳 Payment webhook canary (signed activation + tier-bridge + bad-sig rej
 # 2026-12-03: the canary + a checkout probe, retried once, and a failure is e-mailed to the operator.
 bash /opt/lessoncraftstudio/scripts/payments/postflip-payment-canary.sh 9>&- || true
 
+# The sitemaps are served from an nginx cache (scripts/publish-cli/patch-nginx-sitemap-cache.py, 2026-11-25) that keeps
+# a copy for 30 minutes, so a crawler never waits on Next.js during a deploy. The new release is serving by now: its
+# copies are dropped here, so the sitemaps name the new pages at once (deploy 63 showed 31 new unit pages missing from
+# the sitemap for half an hour). The next request fills the cache from the new release.
+if [ -d /var/cache/nginx/lcs-sitemaps ]; then
+  find /var/cache/nginx/lcs-sitemaps -type f -delete 2>/dev/null || true
+  echo "Sitemap cache emptied (filled again from the new release on the next request)"
+fi
+# (Emptied BEFORE the two checks below since 2026-12-24: they read the old list and reported pages that had already left it.)
+
 # Post-flip (Daily Teaching System, PLAN.md §5 rule 1): did an EXISTING indexed page keep its search identity? The
 # script fetches a fixed sample of about 280 live URLs (every sitemap shard + the hubs) from nginx directly and compares
 # title, meta description, canonical, robots, h1 and hreflang, and the URL count of every shard, with the committed
@@ -1114,14 +1124,6 @@ echo "📡 Submitting recrawl signals (IndexNow → Bing/Yandex)..."
 # docs/seo/index-recovery-runbook.md. IndexNow notifies Bing/Yandex (+Seznam)
 # for near-real-time recrawl of the post-pivot clean pages.
 node /opt/lessoncraftstudio/scripts/indexnow-submit.js || true
-# The sitemaps are served from an nginx cache (scripts/publish-cli/patch-nginx-sitemap-cache.py, 2026-11-25) that keeps
-# a copy for 30 minutes, so a crawler never waits on Next.js during a deploy. The new release is serving by now: its
-# copies are dropped here, so the sitemaps name the new pages at once (deploy 63 showed 31 new unit pages missing from
-# the sitemap for half an hour). The next request fills the cache from the new release.
-if [ -d /var/cache/nginx/lcs-sitemaps ]; then
-  find /var/cache/nginx/lcs-sitemaps -type f -delete 2>/dev/null || true
-  echo "Sitemap cache emptied (filled again from the new release on the next request)"
-fi
 # robots.txt closes the noindex worksheet copies to Googlebot and Bingbot (2026-12-24). It is built from the published decks,
 # so it follows every publish; it is written only when no page for search is closed, else the old file stays.
 node /opt/lessoncraftstudio/scripts/seo/build-robots.js --out=/var/www/lcs-media/seo/robots.txt || echo "   WARN: robots.txt not renewed, the earlier file stays: see the line above"

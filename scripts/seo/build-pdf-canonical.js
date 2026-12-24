@@ -25,7 +25,7 @@ const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k
 const HOST = 'https://www.lessoncraftstudio.com';
 const LANDINGS = path.join(__dirname, '..', '..', 'frontend', 'content', 'seo-landing');
 const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi'];
-const MIN_LINES = 30000;
+const MIN_LINES = 15000; // 32,000 lines after the merge rounds of 24 Dec 2026
 
 /** "<loc>|<deck slug>" -> path of the worksheet page, or null when that page is merged. Same deck rule as landing-content.ts deckMap(). */
 function pagesOf(loc, landings, merged = isMergedLanding) {

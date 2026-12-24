@@ -3159,12 +3159,15 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Google updates: core 10-24 November, core 2-18 December, spam 8-9 December, the next core update announced for January 2027. Search Console export of 24 December
   (`Pictures/seo`), Monday-Thursday clicks per day: 1,216 (30 Nov), 1,060 (7 Dec, before the holidays: a real fall of 13 %), 975 (14 Dec). No manual action.
   Of the sitemap pages Google has 37,790 in its index and leaves 15,335 out after reading them; the November update cost about 5,000 indexed pages.
-- 74 pages that are new at positions 4-10 in that export are added to `seo-priority.json`; none of the 9,985 merged pages is seen in it.
+- 74 pages that are new at positions 4-10 in that export are added to `seo-priority.json`; none of the 9,985 merged pages is seen in its top 1,000.
 - The page report "Crawled - currently not indexed" (operator's export, 1,000 addresses): 932 are printable PDFs, 896 of them of hidden copies; 60 of the 1,000 are pages.
   Cloudflare 17-24 December: 44 % of Googlebot's requests (81,629 of 183,595) went to PDFs; the server log does not record PDFs, so googlebot-crawl-report.py never saw them.
   Google sent 1,361 visits to PDFs in 7 days. Operator: "It has no meaning that people land on PDF pages." Done: PDFs of the closed copies and all answer keys closed in
   robots.txt; 40,941 PDFs name their worksheet page (Link rel="canonical"); the PDFs of merged pages and remaining copies are noindex. Expected cost: about 116 PDF visits
   a day end, so the click figure falls by that much without a loss for the site.
+- Merge round 2 from the operator's second export (15,335 submitted pages Google read and refused): 690 of 1,000 are picture-theme variants, 5 of 1,000 worksheets with
+  their own subject. 8,476 more variants merged (18,461 in all), every page with a search visitor kept (271, 18 of them restored from round 1).
+- The release of the 74 pages was stopped by the visibility gate (a Swedish hub page on the landing list): run the local gates BEFORE every deploy, also for data files.
 - The hourly job refresh-deck-noindex-exempt.sh had lost its execute permission with the commit of 24 December (Windows): scripts run by cron directly are now 755 in git.
 
 ## 2026-12-24 (2) — GOOGLE VISIBILITY, the three steps (after the four languages were closed)

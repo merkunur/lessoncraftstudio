@@ -91,10 +91,12 @@ function visibilityList(name, locale) {
   }
   return _lists[name][locale];
 }
+const _kept = {};
 function isMergedLanding(locale, l) {
   const c = l.coordinate;
   if (!c.theme || c.target) return false;
-  return (visibilityList('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`);
+  if (!(visibilityList('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`)) return false;
+  return !(_kept[locale] || (_kept[locale] = new Set(visibilityList('seo-merged-keep.json', locale) || []))).has(l.slug); // had a search visitor
 }
 const _prio = {};
 function priorityList(locale) { return visibilityList('seo-priority.json', locale) || { worksheets: [], topics: [], activities: [], tools: [] }; }

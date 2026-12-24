@@ -152,6 +152,7 @@ function visibilityCheck(tamper) {
   const R = require(PORT);
   const M = JSON.parse(fs.readFileSync(path.join(FE, 'content', 'seo-merged-series.json'), 'utf8'));
   const P = JSON.parse(fs.readFileSync(path.join(FE, 'content', 'seo-priority.json'), 'utf8'));
+  const K = JSON.parse(fs.readFileSync(path.join(FE, 'content', 'seo-merged-keep.json'), 'utf8'));
   let merged = 0; let compared = 0;
   run(() => {
     for (const loc of lc.getLandingLocales()) {
@@ -164,6 +165,7 @@ function visibilityCheck(tamper) {
         if (!((TAX.axes['exercise-type'][type] || {}).slug || {})[loc]) bad.push(`${loc}: merged series ${k} has no topic page`);
         const listed = lc.getMergedLandingsByType(loc, type); if (!listed.length || !listed.every(isM)) bad.push(`${loc}: the topic page of ${type} does not list its merged pages`);
       }
+      for (const s of K[loc] || []) { const l = bySlug.get(s); if (!l || isM(l) || !(M[loc] || []).includes(`${l.coordinate.type}|${l.coordinate.mode}`)) bad.push(`${loc}: kept page ${s} does not exist, is merged, or its series is not merged`); }
       for (const s of (P[loc] || { worksheets: [] }).worksheets.concat(tamper === 'priority' ? ['no-such-page'] : [])) if (!bySlug.has(s) || mSlugs.has(s)) bad.push(`${loc}: page to strengthen ${s} does not exist or is merged`);
       all.forEach((l, i) => {
         for (const s of lc.getSiblingLandingsByCoordinate(l, loc)) if (isM(l) || lc.isMergedLanding(s.locale, lc.getLandingBySlug(s.locale, s.slug))) bad.push(`${loc}/${l.slug}: merged page in hreflang`);

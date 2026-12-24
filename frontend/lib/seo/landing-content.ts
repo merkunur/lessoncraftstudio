@@ -88,8 +88,8 @@ const _LANDING_DIRS = [
 const _fileCache: Record<string, LandingFile | null> = {};
 
 /* Google visibility lists (2026-12-24, CLAUDE.md "GOOGLE VISIBILITY"), built by scripts/seo/build-visibility-lists.js:
- *  - seo-merged-series.json { <locale>: ["type|mode"] }: series of picture-theme variants without one search visitor. "One
- *    search = one page": they stay open for visitors but say `noindex, follow`, leave the sitemap, hreflang and the related
+ *  - seo-merged-series.json { <locale>: ["type|mode"] }: series of picture-theme variants. "One search = one page" (pages that
+ *    had a search visitor are named in seo-merged-keep.json and stay for search): they stay open for visitors but say `noindex, follow`, leave the sitemap, hreflang and the related
  *    links, and the topic page of the type (which lists them) is the page for search.
  *  - seo-priority.json { <locale>: { worksheets: [slug], … } }: pages at Google positions 4-10; related links show them first.
  * render-landing-html.js carries the same rules by hand: KEEP IN SYNC (gate: scripts/verify-sitemap-integrity.js). */
@@ -106,11 +106,14 @@ function visibilityList<T>(name: string, locale: string): T | undefined {
   }
   return _lists[name][locale] as T | undefined;
 }
+const _kept: Record<string, Set<string>> = {};
+function keptSlugs(locale: string): Set<string> { return (_kept[locale] ||= new Set(visibilityList<string[]>('seo-merged-keep.json', locale) || [])); }
 /** A variant of a merged series: open for visitors, not a page for search. */
 export function isMergedLanding(locale: string, l: Landing): boolean {
   const c = l.coordinate;
   if (!c.theme || c.target) return false;
-  return (visibilityList<string[]>('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`);
+  if (!(visibilityList<string[]>('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`)) return false;
+  return !keptSlugs(locale).has(l.slug); // a variant that had a search visitor stays a page for search
 }
 function prioritySlugs(locale: string): Set<string> {
   return new Set((visibilityList<{ worksheets: string[] }>('seo-priority.json', locale) || { worksheets: [] }).worksheets);

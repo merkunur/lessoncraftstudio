@@ -274,7 +274,7 @@ export function buildCategories({
   // localized /[locale]/worksheets/ catalog hub. Previously linked to the
   // first available topic page; the hub became authoritative once
   // /[locale]/worksheets/ chrome was localized in all 11 languages.
-  const browseAllWorksheetsHref = `/${locale}/worksheets/`;
+  const browseAllWorksheetsHref = `/${locale}/worksheets`;
 
   const worksheetsItems: DropdownItem[] = [
     ...worksheetsKeys.map(key => ({
@@ -300,7 +300,7 @@ export function buildCategories({
     const label = axisNameFrom(axisLabels, key, 'exercise-type');
     const slug = hasMakerSlugs ? makerSlugs[key] : undefined;
     return {
-      href: slug ? `/${locale}/tools/${slug}` : `/${locale}/worksheet-makers/#${key}`,
+      href: slug ? `/${locale}/tools/${slug}` : `/${locale}/worksheet-makers#${key}`,
       label,
     };
   });
@@ -368,7 +368,7 @@ export function buildCategories({
 
   // Cross-language "Languages" category — only when this locale has cross-language decks.
   const languagesItems: DropdownItem[] = availableTargets.slice(0, 6).map(tg => ({
-    href: `/${locale}/learn/${tg.slug}/`,
+    href: `/${locale}/learn/${tg.slug}`,
     label: tg.name,
   }));
 

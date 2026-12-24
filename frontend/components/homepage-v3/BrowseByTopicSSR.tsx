@@ -208,11 +208,11 @@ export default async function BrowseByTopicSSR({
 
   const groups = (
     <>
-      {group(subjectGradeHeading, subjectGradeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
+      {group(subjectGradeHeading, subjectGradeLinks, `/${locale}/worksheets`, labels.browseAllTopics)}
       {group(seasonalHeading(locale), seasonalLinks, `/${locale}/topic`, labels.browseAllTopics)}
       {group(tFooter('byTopic'), themeLinks, `/${locale}/topic`, labels.browseAllTopics)}
-      {group(tFooter('byExerciseType'), typeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
-      {includeGradeGroup && group(gradeHeading, gradeLinks, `/${locale}/worksheets/`, labels.browseAllTopics)}
+      {group(tFooter('byExerciseType'), typeLinks, `/${locale}/worksheets`, labels.browseAllTopics)}
+      {includeGradeGroup && group(gradeHeading, gradeLinks, `/${locale}/worksheets`, labels.browseAllTopics)}
       {isHv6 && group(tBrowse6!('toolsHeading'), toolLinks)}
       {includeLanguageGroup && group(tFooter('byLanguage'), languageLinks)}
     </>

@@ -121,9 +121,9 @@ export async function LearnTargetView({
 
       {/* Format filter */}
       <div className="flex flex-wrap gap-2 mb-6">
-        <FilterChip href={basePath + '/'} active={!type} label={t('allFormats')} />
+        <FilterChip href={basePath} active={!type} label={t('allFormats')} />
         {CROSS_LANG_TYPES.map((ty) => (
-          <FilterChip key={ty} href={`${basePath}/?type=${ty}`} active={type === ty} label={resolveAxisName(ty, locale, 'exercise-type')} />
+          <FilterChip key={ty} href={`${basePath}?type=${ty}`} active={type === ty} label={resolveAxisName(ty, locale, 'exercise-type')} />
         ))}
       </div>
 
@@ -136,7 +136,7 @@ export async function LearnTargetView({
         />
       )}
 
-      <Pagination locale={locale} currentPage={page} pageCount={pageCount} basePath={basePath + '/'} searchParamsString={spString} />
+      <Pagination locale={locale} currentPage={page} pageCount={pageCount} basePath={basePath} searchParamsString={spString} />
     </main>
   );
 }

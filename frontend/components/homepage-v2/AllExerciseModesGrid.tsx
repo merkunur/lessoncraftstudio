@@ -33,7 +33,7 @@ interface ModeTileProps {
 function ModeTile({ tile, locale }: ModeTileProps) {
   const typeSlug = getAxisSlug('exercise-type', tile.exerciseType, locale) ?? tile.exerciseType;
   const topicUrl = tile.exerciseMode
-    ? `/${locale}/topic/${typeSlug}/?mode=${tile.exerciseMode}`
+    ? `/${locale}/topic/${typeSlug}?mode=${tile.exerciseMode}`
     : `/${locale}/topic/${typeSlug}`;
   const displayLabel = tile.modeLabel ?? tile.appLabel;
   const subLabel = tile.modeLabel ? tile.appLabel : null;

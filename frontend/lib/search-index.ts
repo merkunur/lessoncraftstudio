@@ -158,7 +158,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
         type: "manipulative",
         locale: loc,
         label: title,
-        url: `/${loc}/tools/`,
+        url: `/${loc}/tools`,
         hint: tagline,
       });
     }

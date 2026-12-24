@@ -3145,3 +3145,4 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - TRAP: the stored page copies must be newer than the live pages before plans are assembled (`P/stale.js`); count the teacher files per id before each upload (45 English files had never been built).
 - About 75 teacher pages of checks no longer spill a row or two onto a page of their own (`build-teacher-pages.js`, all six languages); 14 Norwegian headings start with a capital letter.
 - Held: 15 pages about Sami life and minorities, until a member of the group has read them.
+- Last French point: 224 of the oldest pages printed "Prénom:" without the French space and "Made with"; renewed, 52 guides and 37 substitute lessons built again. All replaced page versions deleted on the server (145 GB) and on the PC.

@@ -27,6 +27,10 @@ for (const [loc, slugs] of Object.entries(byLoc)) {
   const dir = path.join(ROOT, loc);
   const names = fs.readdirSync(dir);
   const set = new Set(slugs);
+  // an older address of a renamed page is a link of its own, sometimes to the FIRST version of the new page (977 of May 2026:
+  // deleting those versions broke them on 2026-12-24). A folder that any link still points to is never deleted.
+  const linked = new Map();
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) if (e.isSymbolicLink()) linked.set(path.basename(fs.readlinkSync(path.join(dir, e.name))), e.name);
   const byBase = new Map();
   for (const n of names) {
     const m = n.match(/^(.*)-v(\d+)$/);
@@ -40,12 +44,14 @@ for (const [loc, slugs] of Object.entries(byLoc)) {
     live++;
     for (const v of byBase.get(slug) || []) {
       if (v === target) continue;
+      if (linked.has(v)) { bad.push(`${loc}/${v}: the older address ${linked.get(v)} still points to it — repoint that link to ${target} first`); continue; }
       del.push(path.join(dir, v));
     }
   }
 }
 let bytes = 0;
-if (del.length) bytes = Number(execFileSync('du', ['-scb', ...del]).toString().trim().split('\n').pop().split('\t')[0]);
+// in parts: a list of a few thousand folders is too long for one call (E2BIG)
+for (let i = 0; i < del.length; i += 500) bytes += Number(execFileSync('du', ['-scb', ...del.slice(i, i + 500)], { maxBuffer: 1e8 }).toString().trim().split('\n').pop().split('\t')[0]);
 console.log(`locales ${Object.keys(byLoc).length} · live symlinks ok ${live} · superseded folders ${del.length} · ${(bytes / 1e9).toFixed(2)} GB`);
 const perLoc = {};
 for (const d of del) { const l = d.split('/')[5]; perLoc[l] = (perLoc[l] || 0) + 1; }

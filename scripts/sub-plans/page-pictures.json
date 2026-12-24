@@ -7430,9 +7430,9 @@
   },
   "compter-les-images-vehicules-k031": {
    "pictures": [
-    "airplane",
-    "ferry",
-    "taxi"
+    "bicycle",
+    "forklift",
+    "subway"
    ],
    "words": []
   },
@@ -33324,7 +33324,7 @@
   },
   "labyrinthes-animaux-k242": {
    "pictures": [
-    "raccoon",
+    "rabbit",
     "tiger"
    ],
    "words": []

@@ -1,3 +1,4 @@
+import mergedTopics from '@/content/seo-merged-topics.json';
 import { prisma } from './prisma';
 import { Axis, levelKeyToAgeRanges, listAxisKeys, listExerciseModeKeys, exerciseTypeKeysForSubject } from './taxonomy';
 import { INTERACTIVE_EXERCISE_TYPES, INTERACTIVE_PRINTABLE_FAMILIES } from '@/config/interactive-exercise-types';
@@ -116,6 +117,16 @@ export async function fetchDecksForAxis(
  * indexable "Readers" topic page that lists never-indexed books.
  */
 export const FAMILIES_WITH_OWN_HUB: ReadonlySet<string> = new Set(['readers']);
+
+/**
+ * "One search = one page" for themes (2026-12-24): the topic page of a black-and-white or second picture set of a theme
+ * ("Animals BW 3") answers the same search as the page of the theme itself. It stays open for visitors, is `noindex` and
+ * leaves the sitemap and hreflang. Data: frontend/content/seo-merged-topics.json (keep = pages that had a search visitor).
+ */
+export function isMergedTopic(axis: Axis, axisKey: string, locale: string): boolean {
+  if (axis !== 'theme' || !(axisKey in mergedTopics.main)) return false;
+  return !((mergedTopics.keep as Record<string, string[]>)[locale] ?? []).includes(axisKey);
+}
 
 export async function axisWhere(
   axis: Axis,

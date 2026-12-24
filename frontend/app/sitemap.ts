@@ -5,6 +5,7 @@ import { Axis, getAxisSlug, listSubjectKeys, getSubjectSlugStrict } from '@/lib/
 import { prisma } from '@/lib/prisma';
 import {
   listNonEmptyAxisKeys,
+  isMergedTopic,
   topicLastModified,
   listNonEmptyIntersections,
   intersectionLastModified,
@@ -505,7 +506,7 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
       const nonEmptyByAxisLocale = new Map<string, Set<string>>();
       for (const axis of TOPIC_AXES) {
         for (const locale of TOPIC_LOCALES) {
-          const keys = await listNonEmptyAxisKeys(axis, locale);
+          const keys = (await listNonEmptyAxisKeys(axis, locale)).filter((k) => !isMergedTopic(axis, k, locale));
           nonEmptyByAxisLocale.set(`${axis}::${locale}`, new Set(keys));
         }
       }

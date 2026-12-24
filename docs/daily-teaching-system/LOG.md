@@ -3167,6 +3167,7 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
   a day end, so the click figure falls by that much without a loss for the site.
 - Merge round 2 from the operator's second export (15,335 submitted pages Google read and refused): 690 of 1,000 are picture-theme variants, 5 of 1,000 worksheets with
   their own subject. 8,476 more variants merged (18,461 in all), every page with a search visitor kept (271, 18 of them restored from round 1).
+- 463 topic pages of doubled picture themes (black-and-white, second sets) are noindex as well; 10 with visitors stay.
 - The release of the 74 pages was stopped by the visibility gate (a Swedish hub page on the landing list): run the local gates BEFORE every deploy, also for data files.
 - The hourly job refresh-deck-noindex-exempt.sh had lost its execute permission with the commit of 24 December (Windows): scripts run by cron directly are now 755 in git.
 

@@ -25,6 +25,7 @@ import {
   listAllNonEmptyThemesWithCounts,
   listNonEmptyAxisKeys,
   FAMILIES_WITH_OWN_HUB,
+  isMergedTopic,
   TopicDeckSummary,
   TOPIC_PAGE_SIZE,
   TopicSortKey,
@@ -278,7 +279,7 @@ export async function generateMetadata({
     : (getSingleAxisOverride(locale, axisKey)?.title
         ?? renderTopicTitle(locale, t, 'title', topicName, intentForAxis(axis)));
 
-  const siblings = await getTopicSiblings(axis, axisKey);
+  const siblings = (await getTopicSiblings(axis, axisKey)).filter((s) => !isMergedTopic(axis, axisKey, s.locale));
   const hreflangAlternates: Record<string, string> = {};
   for (const sib of siblings) {
     hreflangAlternates[getHreflangCode(sib.locale)] =
@@ -320,7 +321,8 @@ export async function generateMetadata({
     title: renderedTitle,
     description,
     // a family with a hub of its own (the readers): this automatic page is for the family's own links, not for search
-    ...(axis === 'exercise-type' && FAMILIES_WITH_OWN_HUB.has(axisKey) ? { robots: { index: false, follow: true } } : {}),
+    // or a second picture set of a theme that has its own page (isMergedTopic)
+    ...((axis === 'exercise-type' && FAMILIES_WITH_OWN_HUB.has(axisKey)) || isMergedTopic(axis, axisKey, locale) ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical,
       languages: hreflangAlternates,

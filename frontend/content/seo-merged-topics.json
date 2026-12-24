@@ -1,0 +1,72 @@
+{
+ "why": "Topic pages of a black-and-white or second picture set of a theme that has its own page (24 Dec 2026: 10 of 561 had a search visitor). They stay open, are noindex and leave the sitemap; main = the page for search. keep = pages with a search visitor. Undo: delete the line.",
+ "main": {
+  "birds_2": "birds",
+  "animals_bw": "animals",
+  "animals_bw_2": "animals",
+  "animals_bw_3": "animals",
+  "animals_bw_4": "animals",
+  "animals_bw_5": "animals",
+  "apparel_bw": "clothing",
+  "beach_bw": "beach",
+  "beach_bw_2": "beach",
+  "birds_bw": "birds",
+  "birds_bw_2": "birds",
+  "christmas_bw": "christmas",
+  "christmas_bw_2": "christmas",
+  "classroom_bw": "classroom",
+  "classroom_bw_2": "classroom",
+  "dessert_bw": "desserts_and_sweets",
+  "easter_bw": "easter",
+  "easter_bw_2": "easter",
+  "faces_bw": "emotions",
+  "farm_animals_bw": "farm_animals",
+  "farm_bw": "farm_animals",
+  "food_bw_2": "food_bw",
+  "food_bw_3": "food_bw",
+  "fruits_bw": "fruits",
+  "furniture_bw": "furniture",
+  "home_bw": "around_the_house",
+  "home_bw_2": "around_the_house",
+  "household_bw": "around_the_house",
+  "kitchen_bw": "kitchen_tools",
+  "sea_life_bw": "ocean_life",
+  "sea_life_bw_2": "ocean_life",
+  "space_bw": "space",
+  "sports_bw_2": "sports_bw",
+  "tools_bw": "tools",
+  "toys_bw": "toys",
+  "toys_bw_2": "toys",
+  "valentine_bw_2": "valentine_bw",
+  "vegetables_bw": "vegetables",
+  "vegetables_bw_2": "vegetables",
+  "vehicles_bw": "vehicles",
+  "vehicles_bw_2": "vehicles",
+  "vehicles_bw_3": "vehicles",
+  "zoo_animals_bw": "zoo_animals"
+ },
+ "keep": {
+  "de": [
+   "beach_bw",
+   "christmas_bw"
+  ],
+  "it": [
+   "christmas_bw",
+   "home_bw_2"
+  ],
+  "sv": [
+   "christmas_bw",
+   "christmas_bw_2"
+  ],
+  "no": [
+   "christmas_bw"
+  ],
+  "fr": [
+   "fruits_bw",
+   "space_bw"
+  ],
+  "en": [
+   "home_bw_2"
+  ]
+ }
+}

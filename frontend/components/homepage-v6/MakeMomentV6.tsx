@@ -63,7 +63,7 @@ export default async function MakeMomentV6({ locale, travelerThumb }: Props) {
               </div>
             </div>
             <div className="mt-6">
-              <Link href={`/${locale}/worksheet-makers/`} className="hv6-cta hv6-cta-primary text-base px-7 py-3.5">
+              <Link href={`/${locale}/worksheet-makers`} className="hv6-cta hv6-cta-primary text-base px-7 py-3.5">
                 {t('cta')}
                 <svg className="ml-2 w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M5 10h10M11 5l5 5-5 5" />

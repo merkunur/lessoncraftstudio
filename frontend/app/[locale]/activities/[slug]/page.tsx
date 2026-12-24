@@ -647,7 +647,7 @@ export default async function ActivityPage({ params }: { params: PageParams }) {
         <BreadcrumbTrail
           locale={params.locale}
           trail={[
-            { href: `/${params.locale}/activities/`, label: sectionLabel },
+            { href: `/${params.locale}/activities`, label: sectionLabel },
             { label: row.page_title[params.locale] },
           ]}
         />

@@ -57,7 +57,7 @@ export default async function MoatLanguagesV4({ locale }: Props) {
             <p className="mt-5 font-lcsBody text-sm md:text-[15px] text-[#FBF3E4]/85 leading-relaxed border-l-2 border-lcs-coral pl-4">{t('grammarNote')}</p>
 
             <div className="mt-8">
-              <Link href={`/${locale}/worksheets/`} className="hv5-cta hv5-cta-cream text-base px-6 py-3">
+              <Link href={`/${locale}/worksheets`} className="hv5-cta hv5-cta-cream text-base px-6 py-3">
                 {t('cta')}
                 <svg className="ml-2 w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 10h10M11 5l5 5-5 5" /></svg>
               </Link>

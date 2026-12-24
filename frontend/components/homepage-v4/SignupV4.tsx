@@ -28,7 +28,7 @@ export default async function SignupV4({ locale }: Props) {
             {t('ctaPrimary')}
             <svg className="ml-2 w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 10h10M11 5l5 5-5 5" /></svg>
           </Link>
-          <Link href={`/${locale}/worksheets/`} className="hv5-cta hv5-cta-cream hv5-cta-lg">
+          <Link href={`/${locale}/worksheets`} className="hv5-cta hv5-cta-cream hv5-cta-lg">
             {t('ctaSecondary')}
           </Link>
         </div>

@@ -94,8 +94,8 @@ async function measure(day) {
   const sm = new Set(); for (let i = 0; i <= 10; i++) { const r = await get(`/sitemap/${i}.xml`); if (r.s !== 200) throw new Error(`sitemap ${i} answered ${r.s}`); for (const m of r.b.matchAll(/<loc>https:\/\/[^/]+([^<]*)/g)) sm.add(m[1].replace(/\/$/, '')); }
   if (sm.size < 20000) throw new Error(`the sitemap holds only ${sm.size} pages`);
   const t = { day, sitemap: sm.size };
-  const job = '/var/log/lessoncraftstudio-noindex-exempt.log'; const age = (Date.now() - fs.statSync(job).mtimeMs) / 36e5; const tail = fs.readFileSync(job, 'utf8').trim().split('\n').slice(-6);
-  const robots = (Date.now() - fs.statSync('/var/www/lcs-media/seo/robots.txt').mtimeMs) / 36e5; const wrong = tail.filter((l) => /WARN|ERROR|denied|Error/.test(l));
+  const job = '/var/log/lessoncraftstudio-noindex-exempt.log'; const age = (Date.now() - fs.statSync(job).mtimeMs) / 36e5; const tail = fs.readFileSync(job, 'utf8').trim().split('\n').slice(-12); const from = tail.map((l) => l.includes('robots')).lastIndexOf(true);
+  const robots = (Date.now() - fs.statSync('/var/www/lcs-media/seo/robots.txt').mtimeMs) / 36e5; const wrong = (from < 0 ? tail : tail.slice(from)).filter((l) => /* the latest run only */ /WARN|ERROR|denied|Error/.test(l));
   if (age > 3 || robots > 3 || wrong.length) t.rules = wrong[0] || `Last renewed ${Math.round(Math.max(age, robots))} hours ago.`;
   const c = spawnSync('node', [path.join(__dirname, 'check-sitemap-urls.js'), '--origin=127.0.0.1'], { encoding: 'utf8', maxBuffer: 5e7 }); if (c.status === 1) t.badPages = c.stdout.trim().split('\n').slice(-8).join(' | ').slice(0, 900);
   // links: 6 pages of every kind, every address they link to

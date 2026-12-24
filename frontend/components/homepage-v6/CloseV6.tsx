@@ -61,7 +61,7 @@ export default async function CloseV6({ locale, peekDecks = [] }: Props) {
               <Link href={`/${locale}/auth/signup`} className="hv6-cta hv6-cta-primary hv6-cta-lg sm:whitespace-nowrap">
                 {t('ctaPrimary')}
               </Link>
-              <Link href={`/${locale}/worksheets/`} className="hv6-cta hv6-cta-ghost hv6-cta-lg sm:whitespace-nowrap">
+              <Link href={`/${locale}/worksheets`} className="hv6-cta hv6-cta-ghost hv6-cta-lg sm:whitespace-nowrap">
                 {t('ctaSecondary')}
               </Link>
             </div>

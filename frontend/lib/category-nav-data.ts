@@ -334,7 +334,7 @@ export function buildCategories({
   const hasToolSlugs = Object.keys(toolSlugs).length > 0;
   const toolItem = (m: ToolLabel): DropdownItem[] => {
     const label = m.title;
-    if (!hasToolSlugs) return [{ href: `/${locale}/tools/`, label }];
+    if (!hasToolSlugs) return [{ href: `/${locale}/tools`, label }];
     const slug = toolSlugs[m.id];
     if (!slug) return [];
     return [{ href: `/${locale}/tools/${slug}`, label }];
@@ -384,14 +384,14 @@ export function buildCategories({
       key: 'activities',
       label: labels.activities,
       items: activitiesItems,
-      browseAllHref: `/${locale}/activities/`,
+      browseAllHref: `/${locale}/activities`,
       browseAllLabel: labels.browseAllActivities,
     },
     {
       key: 'manipulatives',
       label: labels.manipulatives,
       items: manipulativesItems,
-      browseAllHref: `/${locale}/tools/`,
+      browseAllHref: `/${locale}/tools`,
       browseAllLabel: labels.browseAllManipulatives,
       visibleCount: MANIPULATIVES_VISIBLE_COUNT,
     },
@@ -399,14 +399,14 @@ export function buildCategories({
       key: 'topics',
       label: labels.topics,
       items: topicsItems,
-      browseAllHref: `/${locale}/topic/`,
+      browseAllHref: `/${locale}/topic`,
       browseAllLabel: labels.browseAllTopics,
     },
     {
       key: 'apps',
       label: t('apps'),
       items: appsItems,
-      browseAllHref: `/${locale}/worksheet-makers/`,
+      browseAllHref: `/${locale}/worksheet-makers`,
       browseAllLabel: t('browseAll.apps'),
       visibleCount: newMakers.length ? MAKERS_VISIBLE_COUNT : undefined,
     },
@@ -425,7 +425,7 @@ export function buildCategories({
       key: 'languages',
       label: t('languages'),
       items: languagesItems,
-      browseAllHref: `/${locale}/learn/`,
+      browseAllHref: `/${locale}/learn`,
       browseAllLabel: t('browseAll.languages'),
     });
   }

@@ -236,7 +236,7 @@ export default async function StandardsPage({
           locale={params.locale}
           trail={[
             {
-              href: `/${params.locale}/activities/`,
+              href: `/${params.locale}/activities`,
               label: t('standardsBreadcrumb'),
             },
             { label: meta.code },

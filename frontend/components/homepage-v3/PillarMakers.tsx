@@ -50,7 +50,7 @@ export default async function PillarMakers({ locale }: PillarMakersProps) {
 
             <div className="mt-8">
               <Link
-                href={`/${locale}/worksheet-makers/`}
+                href={`/${locale}/worksheet-makers`}
                 className="hv3-cta-coral inline-flex items-center justify-center font-lcsDisplay font-semibold text-base px-6 py-3"
               >
                 {t('cta')}

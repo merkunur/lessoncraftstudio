@@ -34,7 +34,7 @@ function themeFaults(themes, merged) {
   return themes.filter((k) => /(_bw|_\d+)(_\d+)?$/.test(k) && !(k in merged) && !ok.has(k)).map((k) => `theme ${k} doubles another theme: add it to frontend/content/seo-merged-topics.json`);
 }
 function linkFaults(file, text) {
-  const bad = []; text.split(/\r?\n/).forEach((line, i) => { if (/\/topic\/\$\{[^`]+\}\/[`"']/.test(line)) bad.push(`${file}:${i + 1} a topic link ends with a slash: every click and every Google visit goes through a redirect`); }); return bad;
+  const bad = []; text.split(/\r?\n/).forEach((line, i) => { if (/\/topic\/\$\{[^`]+\}\/[`"']/.test(line) || /href\w*[:=]\s*\{?`\/\$\{[\w.]+\}\/[a-z-]+\/`/i.test(line)) bad.push(`${file}:${i + 1} a link ends with a slash: every click and every Google visit goes through a redirect`); }); return bad;
 }
 function pageFaults(loc, landings, skip) {
   const bad = []; const seen = { title: new Map(), h1: new Map() };
@@ -58,6 +58,7 @@ function selfTest() {
   t('a merged variant does not count', !variantCounts('sv', [L('a', 'x')], () => true)['bingo|null']);
   t('a doubled theme is refused', themeFaults(['cats_bw_2', 'cats'], {}).length === 1 && themeFaults(['cats_bw_2'], { cats_bw_2: 'cats' }).length === 0);
   t('a slash at the end is refused', linkFaults('f', 'href: `/${l}/topic/${s}/`').length === 1 && linkFaults('f', 'href: `/${l}/topic/${s}`').length === 0);
+  t('a hub link with a slash is refused', linkFaults('f', 'href: `/${params.locale}/activities/`,').length === 1);
   t('a double title and an empty description are refused', pageFaults('sv', [L('a', null, 'T'), { ...L('b', null, 'T'), metaDescription: '' }], none).length === 2);
   if (!process.exitCode) console.log('self-test ok');
 }

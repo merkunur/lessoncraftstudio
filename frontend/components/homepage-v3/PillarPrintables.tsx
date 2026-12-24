@@ -50,7 +50,7 @@ export default async function PillarPrintables({ locale }: PillarPrintablesProps
 
             <div className="mt-10">
               <Link
-                href={`/${locale}/worksheets/`}
+                href={`/${locale}/worksheets`}
                 className="hv3-cta-teal-outline inline-flex items-center justify-center font-lcsDisplay font-semibold text-base md:text-lg px-6 py-3"
               >
                 {t('cta')}

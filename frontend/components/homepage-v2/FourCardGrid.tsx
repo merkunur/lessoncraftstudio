@@ -66,7 +66,7 @@ export default async function FourCardGrid({ locale }: FourCardGridProps) {
       title: t('apps.title'),
       description: t('apps.description'),
       ctaLabel: t('apps.cta'),
-      href: `/${locale}/worksheet-makers/`,
+      href: `/${locale}/worksheet-makers`,
     },
     {
       key: 'interactive',

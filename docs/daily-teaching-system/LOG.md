@@ -3167,6 +3167,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
   a day end, so the click figure falls by that much without a loss for the site.
 - Merge round 2 from the operator's second export (15,335 submitted pages Google read and refused): 690 of 1,000 are picture-theme variants, 5 of 1,000 worksheets with
   their own subject. 8,476 more variants merged (18,461 in all), every page with a search visitor kept (271, 18 of them restored from round 1).
+- SEO AUTOMATED (operator: "aren't you supposed to automate some important seo practices"): `seo-rules-gate.js` stops a release, `seo-watch.js` runs daily at 05:40 on the
+  server, e-mails the operator (faults at once, a short report on Mondays) and locks releases after two days with an open fault. Its first run found 43 homepage links to
+  online pages without content and 36 menu, breadcrumb and button links through a redirect. Baseline: 22 % of Google's visits on pages for search (goal 60 %), 849 search
+  visitors a day in the week to 23 December.
 - 463 topic pages of doubled picture themes (black-and-white, second sets) are noindex as well; 10 with visitors stay.
 - The release of the 74 pages was stopped by the visibility gate (a Swedish hub page on the landing list): run the local gates BEFORE every deploy, also for data files.
 - The hourly job refresh-deck-noindex-exempt.sh had lost its execute permission with the commit of 24 December (Windows): scripts run by cron directly are now 755 in git.

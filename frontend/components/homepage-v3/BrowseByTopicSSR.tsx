@@ -107,7 +107,8 @@ export default async function BrowseByTopicSSR({
         if (c < MIN_INDEXABLE_SUBJECT_HUB_DECKS) return null;
         const gradeLabel = subjectHubGradeLabel(locale, g);
         // Online-exercise variant link (Unit 12) — same gate as the sitemap emitter.
-        const onlineHref = isOnlineHubAvailable(locale, s) ? `/${locale}/topic/${ss}/${gs}/online` : null;
+        // (its count is of the worksheets that PLAY on screen: science has none, and its link went through a redirect, 2026-12-24)
+        const onlineHref = isOnlineHubAvailable(locale, s) && (await countDecksForSubjectLevel(s, g, locale, { playable: true })) >= MIN_INDEXABLE_SUBJECT_HUB_DECKS ? `/${locale}/topic/${ss}/${gs}/online` : null;
         return { href: `/${locale}/topic/${ss}/${gs}`, label: `${getSubjectName(s, locale) ?? s} · ${gradeLabel}`, onlineHref };
       }),
     );

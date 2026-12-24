@@ -291,7 +291,7 @@ export default async function ToolPage({ params }: { params: PageParams }) {
         <BreadcrumbTrail
           locale={params.locale}
           trail={[
-            { href: `/${params.locale}/tools/`, label: content.labels.toolsBreadcrumb },
+            { href: `/${params.locale}/tools`, label: content.labels.toolsBreadcrumb },
             { label: content.name },
           ]}
         />

@@ -138,7 +138,7 @@ export default async function TryItBandV4({ locale }: TryItBandV4Props) {
 
         <div className="mt-10 text-center lg:text-left">
           <Link
-            href={`/${locale}/worksheets/`}
+            href={`/${locale}/worksheets`}
             className="hv5-cta hv5-cta-ghost text-base px-6 py-3"
           >
             {t4('seeAll')}

@@ -2,6 +2,8 @@
 
 ## START HERE (2026-12-24, after round 23: ENGLISH, GERMAN, SWEDISH, FRENCH, NORWEGIAN and DUTCH are complete; FINNISH is next) — replace this section at the end of every step; never stack notes
 
+**First, every session: `ssh root@65.108.5.250 cat /var/lib/lcs-seo/latest.txt`. An open SEO fault is repaired before other work (it blocks releases after two days).**
+
 0. **NEXT: FINNISH, one whole language, its 300 readers first.** One language per session (operator, confirmed 2026-12-24); then da, it, es-MX,
    pt-BR. Until 3 January 2027 (2x usage) up to 12 Opus agents work on that one language, at most 6 rendering: PLAN §0.0; afterwards 2.
    After pt-BR the second and last maker release (the first, postponed until after Dutch, went live on 24 December).

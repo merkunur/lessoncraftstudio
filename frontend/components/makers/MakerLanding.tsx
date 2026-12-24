@@ -143,7 +143,7 @@ export default async function MakerLanding({
         <BreadcrumbTrail
           locale={locale}
           trail={[
-            { href: `/${locale}/worksheet-makers/`, label: content.labels.makersBreadcrumb },
+            { href: `/${locale}/worksheet-makers`, label: content.labels.makersBreadcrumb },
             { label: content.name },
           ]}
         />

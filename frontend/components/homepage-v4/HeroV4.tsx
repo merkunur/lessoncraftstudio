@@ -50,11 +50,11 @@ export default async function HeroV4({ locale }: HeroV4Props) {
             </p>
 
             <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-              <Link href={`/${locale}/worksheets/`} className="hv5-cta hv5-cta-primary hv5-cta-lg w-full sm:w-auto">
+              <Link href={`/${locale}/worksheets`} className="hv5-cta hv5-cta-primary hv5-cta-lg w-full sm:w-auto">
                 {t('ctaPrimary')}
                 <svg className="ml-2 w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 10h10M11 5l5 5-5 5" /></svg>
               </Link>
-              <Link href={`/${locale}/worksheet-makers/`} className="hv5-cta hv5-cta-cream hv5-cta-lg w-full sm:w-auto">
+              <Link href={`/${locale}/worksheet-makers`} className="hv5-cta hv5-cta-cream hv5-cta-lg w-full sm:w-auto">
                 {t('ctaSecondary')}
               </Link>
             </div>

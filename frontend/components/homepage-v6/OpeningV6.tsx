@@ -42,7 +42,7 @@ export default async function OpeningV6({ locale, travelerThumb, fanDecks }: Pro
               {t('scope')}
             </p>
             <div className="mt-7 flex flex-col sm:flex-row sm:flex-wrap gap-4 items-start sm:items-center">
-              <Link href={`/${locale}/worksheets/`} className="hv6-cta hv6-cta-primary hv6-cta-lg sm:whitespace-nowrap">
+              <Link href={`/${locale}/worksheets`} className="hv6-cta hv6-cta-primary hv6-cta-lg sm:whitespace-nowrap">
                 {t('ctaWorksheets')}
               </Link>
               {/* the second button names the makers, as the live hero does (the activities text was retired with v10.2) */}

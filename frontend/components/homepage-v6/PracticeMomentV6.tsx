@@ -232,7 +232,7 @@ export default async function PracticeMomentV6({ locale, featured, thumbs }: Pro
         <Link href={`/${locale}/activities`} className="hv6-cta hv6-cta-primary text-base px-6 py-3">
           {t('browseActivities')}
         </Link>
-        <Link href={`/${locale}/worksheets/`} className="hv6-cta hv6-cta-ghost text-base px-6 py-3">
+        <Link href={`/${locale}/worksheets`} className="hv6-cta hv6-cta-ghost text-base px-6 py-3">
           {t('browseWorksheets')}
         </Link>
       </div>

@@ -281,6 +281,38 @@
     "ops2014-kuvataide": {
      "short": "OPS 2014",
      "show": "label"
+    },
+    "ops2014-uskonto": {
+     "short": "OPS 2014",
+     "show": "label"
+    },
+    "ops2014-elamankatsomustieto": {
+     "short": "OPS 2014",
+     "show": "label"
+    },
+    "vasu2022": {
+     "short": "Varhaiskasvatussuunnitelman perusteet",
+     "show": "area"
+    },
+    "vasu2022-arts": {
+     "short": "Varhaiskasvatussuunnitelman perusteet",
+     "show": "area"
+    },
+    "vasu2022-pe": {
+     "short": "Varhaiskasvatussuunnitelman perusteet",
+     "show": "area"
+    },
+    "esiopetus2014": {
+     "short": "Esiopetuksen opetussuunnitelman perusteet",
+     "show": "area"
+    },
+    "esiopetus2014-arts": {
+     "short": "Esiopetuksen opetussuunnitelman perusteet",
+     "show": "area"
+    },
+    "esiopetus2014-pe": {
+     "short": "Esiopetuksen opetussuunnitelman perusteet",
+     "show": "area"
     }
    }
   },

@@ -12,9 +12,9 @@
    "year": "2014",
    "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
    "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
-   "accessed": "2026-11-11",
-   "sha256": "cc0a34234d4ff572b708e6502303c996180214d9bb137c847906e0b175f1f54d",
-   "version": "Määräys 104/011/2014, valid from 2014-12-31 according to the service (the date of the order; schools took it into use later); the service's publication of 2026-09-15",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
    "band": "units of grades: vuosiluokat 1–2 and 3–6",
    "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
    "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
@@ -29,9 +29,9 @@
    "year": "2014",
    "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
    "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
-   "accessed": "2026-11-11",
-   "sha256": "cc0a34234d4ff572b708e6502303c996180214d9bb137c847906e0b175f1f54d",
-   "version": "Määräys 104/011/2014, valid from 2014-12-31 according to the service (the date of the order; schools took it into use later); the service's publication of 2026-09-15",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
    "band": "units of grades: vuosiluokat 1–2 and 3–6",
    "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
    "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
@@ -46,9 +46,9 @@
    "year": "2014",
    "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
    "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
-   "accessed": "2026-11-11",
-   "sha256": "cc0a34234d4ff572b708e6502303c996180214d9bb137c847906e0b175f1f54d",
-   "version": "Määräys 104/011/2014, valid from 2014-12-31 according to the service (the date of the order; schools took it into use later); the service's publication of 2026-09-15",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
    "band": "units of grades: vuosiluokat 1–2 and 3–6",
    "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
    "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
@@ -63,13 +63,161 @@
    "year": "2014",
    "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
    "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
-   "accessed": "2026-11-11",
-   "sha256": "cc0a34234d4ff572b708e6502303c996180214d9bb137c847906e0b175f1f54d",
-   "version": "Määräys 104/011/2014, valid from 2014-12-31 according to the service (the date of the order; schools took it into use later); the service's publication of 2026-09-15",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
    "band": "units of grades: vuosiluokat 1–2 and 3–6",
    "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
    "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
    "checkedAgainstPdf": "22 objectives and 6 content areas read; numbered without a gap in each unit; every objective names content areas of its own unit"
+  },
+  {
+   "key": "ops2014-uskonto",
+   "short": "OPS 2014",
+   "subject": "social",
+   "title": "Perusopetuksen opetussuunnitelman perusteet 2014: Uskonto",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
+   "band": "units of grades: vuosiluokat 1–2 and 3–6",
+   "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
+   "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
+   "checkedAgainstPdf": "20 objectives and 6 content areas read; numbered without a gap in each unit; every objective names content areas of its own unit"
+  },
+  {
+   "key": "ops2014-elamankatsomustieto",
+   "short": "OPS 2014",
+   "subject": "social",
+   "title": "Perusopetuksen opetussuunnitelman perusteet 2014: Elämänkatsomustieto",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419550",
+   "accessed": "2026-12-24",
+   "sha256": "9e7e0ff187ecfd3ba2d0b515dbec216319ab6e5ad209f7889c580c2a53c1929e",
+   "version": "Määräys 104/011/2014, in force since 2015-01-01 (taken into use in grades 1–6 on 2016-08-01), with the amendments up to OPH-6013-2026 (11 September 2026); the service's publication of 2026-12-17",
+   "band": "units of grades: vuosiluokat 1–2 and 3–6",
+   "ids": "T (tavoite) and S (sisältöalue) with their numbers are the curriculum's own; the subject letters and the band are this registry's",
+   "citation": "Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.",
+   "checkedAgainstPdf": "19 objectives and 8 content areas read; numbered without a gap in each unit; every objective names content areas of its own unit"
+  },
+  {
+   "key": "vasu2022",
+   "short": "Varhaiskasvatussuunnitelman perusteet",
+   "title": "Varhaiskasvatussuunnitelman perusteet 2022",
+   "publisher": "Opetushallitus",
+   "year": "2022",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/varhaiskasvatus/8265240/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/8265240",
+   "accessed": "2026-12-24",
+   "sha256": "dee637f54e8767aad9e3c68ffb675a0e89564b482ca11eead5b059fa86a152c4",
+   "version": "Määräys OPH-700-2022, in force since 2022-03-01 without an end date, as amended by OPH-7884-2025 (16 December 2025) and OPH-465-2026 (26 March 2026, in force since 1 August 2026); the service's publication of 2026-06-26",
+   "band": "one set of goals for all children in early education before esiopetus (no goals per age): grade P",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2.7 (laaja-alainen osaaminen) and 4.5 (oppimisen alueet) that state what children learn, practise, explore or become acquainted with; the document numbers no goals; sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Varhaiskasvatussuunnitelman perusteet 2022. Opetushallitus. Määräykset ja ohjeet 2022:2a.",
+   "checkedAgainstPdf": "129 sentences read; each found again in the PDF edition of the same publication (1 with a page break inside)",
+   "subject": "preschool",
+   "part": "every other part"
+  },
+  {
+   "key": "vasu2022-arts",
+   "short": "Varhaiskasvatussuunnitelman perusteet",
+   "title": "Varhaiskasvatussuunnitelman perusteet 2022",
+   "publisher": "Opetushallitus",
+   "year": "2022",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/varhaiskasvatus/8265240/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/8265240",
+   "accessed": "2026-12-24",
+   "sha256": "dee637f54e8767aad9e3c68ffb675a0e89564b482ca11eead5b059fa86a152c4",
+   "version": "Määräys OPH-700-2022, in force since 2022-03-01 without an end date, as amended by OPH-7884-2025 (16 December 2025) and OPH-465-2026 (26 March 2026, in force since 1 August 2026); the service's publication of 2026-06-26",
+   "band": "one set of goals for all children in early education before esiopetus (no goals per age): grade P",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2.7 (laaja-alainen osaaminen) and 4.5 (oppimisen alueet) that state what children learn, practise, explore or become acquainted with; the document numbers no goals; sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Varhaiskasvatussuunnitelman perusteet 2022. Opetushallitus. Määräykset ja ohjeet 2022:2a.",
+   "checkedAgainstPdf": "129 sentences read; each found again in the PDF edition of the same publication (1 with a page break inside)",
+   "subject": "arts",
+   "part": "Ilmaisun monet muodot: listed, not owed"
+  },
+  {
+   "key": "vasu2022-pe",
+   "short": "Varhaiskasvatussuunnitelman perusteet",
+   "title": "Varhaiskasvatussuunnitelman perusteet 2022",
+   "publisher": "Opetushallitus",
+   "year": "2022",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/varhaiskasvatus/8265240/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/8265240",
+   "accessed": "2026-12-24",
+   "sha256": "dee637f54e8767aad9e3c68ffb675a0e89564b482ca11eead5b059fa86a152c4",
+   "version": "Määräys OPH-700-2022, in force since 2022-03-01 without an end date, as amended by OPH-7884-2025 (16 December 2025) and OPH-465-2026 (26 March 2026, in force since 1 August 2026); the service's publication of 2026-06-26",
+   "band": "one set of goals for all children in early education before esiopetus (no goals per age): grade P",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2.7 (laaja-alainen osaaminen) and 4.5 (oppimisen alueet) that state what children learn, practise, explore or become acquainted with; the document numbers no goals; sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Varhaiskasvatussuunnitelman perusteet 2022. Opetushallitus. Määräykset ja ohjeet 2022:2a.",
+   "checkedAgainstPdf": "129 sentences read; each found again in the PDF edition of the same publication (1 with a page break inside)",
+   "subject": "pe",
+   "part": "the movement goals of Kasvan, liikun ja kehityn: listed, not owed"
+  },
+  {
+   "key": "esiopetus2014",
+   "short": "Esiopetuksen opetussuunnitelman perusteet",
+   "title": "Esiopetuksen opetussuunnitelman perusteet 2014",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/esiopetus/419551/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419551",
+   "accessed": "2026-12-24",
+   "sha256": "d2efea5416c9e1e963494a0556a8960a88442140b4469b0fe0f5fbc77101ffe7",
+   "version": "Määräys 102/011/2014, in force since 2015-01-01 without an end date, as amended by OPH-533-2025, OPH-5166-2025, OPH-7885-2025 and OPH-466-2026 (the last two in force since 1 August 2026); the service's publication of 2026-10-08",
+   "band": "esiopetus, the year before school (6 years): grade K",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2, 2.4, 2.5 (laaja-alainen osaaminen) and 4.3 (opetuksen yhteiset tavoitteet: the detailed goals, and the general goals no detailed goal repeats) that state what children learn, practise, explore or become acquainted with; the document numbers no goals (no T1, T2); sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Esiopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2016:1.",
+   "checkedAgainstPdf": "137 sentences read; each found again in the PDF edition of the same publication",
+   "subject": "preschool",
+   "part": "every other part"
+  },
+  {
+   "key": "esiopetus2014-arts",
+   "short": "Esiopetuksen opetussuunnitelman perusteet",
+   "title": "Esiopetuksen opetussuunnitelman perusteet 2014",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/esiopetus/419551/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419551",
+   "accessed": "2026-12-24",
+   "sha256": "d2efea5416c9e1e963494a0556a8960a88442140b4469b0fe0f5fbc77101ffe7",
+   "version": "Määräys 102/011/2014, in force since 2015-01-01 without an end date, as amended by OPH-533-2025, OPH-5166-2025, OPH-7885-2025 and OPH-466-2026 (the last two in force since 1 August 2026); the service's publication of 2026-10-08",
+   "band": "esiopetus, the year before school (6 years): grade K",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2, 2.4, 2.5 (laaja-alainen osaaminen) and 4.3 (opetuksen yhteiset tavoitteet: the detailed goals, and the general goals no detailed goal repeats) that state what children learn, practise, explore or become acquainted with; the document numbers no goals (no T1, T2); sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Esiopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2016:1.",
+   "checkedAgainstPdf": "137 sentences read; each found again in the PDF edition of the same publication",
+   "subject": "arts",
+   "part": "Ilmaisun monet muodot: listed, not owed"
+  },
+  {
+   "key": "esiopetus2014-pe",
+   "short": "Esiopetuksen opetussuunnitelman perusteet",
+   "title": "Esiopetuksen opetussuunnitelman perusteet 2014",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/esiopetus/419551/tiedot",
+   "readFrom": "https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/419551",
+   "accessed": "2026-12-24",
+   "sha256": "d2efea5416c9e1e963494a0556a8960a88442140b4469b0fe0f5fbc77101ffe7",
+   "version": "Määräys 102/011/2014, in force since 2015-01-01 without an end date, as amended by OPH-533-2025, OPH-5166-2025, OPH-7885-2025 and OPH-466-2026 (the last two in force since 1 August 2026); the service's publication of 2026-10-08",
+   "band": "esiopetus, the year before school (6 years): grade K",
+   "ids": "the chapter numbers are the document's own; the number of a goal inside its chapter is this registry's",
+   "objectives": "the sentences of chapters 2, 2.4, 2.5 (laaja-alainen osaaminen) and 4.3 (opetuksen yhteiset tavoitteet: the detailed goals, and the general goals no detailed goal repeats) that state what children learn, practise, explore or become acquainted with; the document numbers no goals (no T1, T2); sentences on staff, rooms, parents and reasons are not objectives",
+   "citation": "Esiopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2016:1.",
+   "checkedAgainstPdf": "137 sentences read; each found again in the PDF edition of the same publication",
+   "subject": "pe",
+   "part": "the movement goals of Kasvan, liikun ja kehityn: listed, not owed"
   }
  ],
  "nodes": [
@@ -2012,6 +2160,2981 @@
    "parent": "KU.3-6",
    "label": "S3",
    "text": "Taiteen maailmat: Opetuksen sisällöt valitaan eri aikoina, eri ympäristöissä ja eri kulttuureissa tuotetusta kuvataiteesta. Oppilaat perehtyvät taiteelle ominaisiin toimintatapoihin, taiteen eri lajeihin sekä erilaisiin käsityksiin taiteesta. Taideteoksia käytetään kuvallisen työskentelyn lähtökohtana. Opetuksessa käsitellään kulttuuri-identiteetin vaikutusta taiteen tekemiseen ja vastaanottamiseen."
+  },
+  {
+   "id": "US.1-2",
+   "f": "ops2014-uskonto",
+   "kind": "area",
+   "grade": "1-2",
+   "text": "Uskonto, vuosiluokat 1–2"
+  },
+  {
+   "id": "US.1-2.T1",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T1",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "herättää oppilaassa mielenkiinto uskonnon opiskelua kohtaan ja opastaa tuntemaan oman perheen uskonnollista ja katsomuksellista taustaa"
+  },
+  {
+   "id": "US.1-2.T2",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T2",
+   "contents": [
+    "S1"
+   ],
+   "text": "ohjata oppilasta tutustumaan opiskeltavan uskonnon keskeisiin käsitteisiin, kertomuksiin ja symboleihin"
+  },
+  {
+   "id": "US.1-2.T3",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T3",
+   "contents": [
+    "S1"
+   ],
+   "text": "ohjata oppilasta tutustumaan opiskeltavan uskonnon vuodenkiertoon, juhliin ja tapoihin"
+  },
+  {
+   "id": "US.1-2.T4",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T4",
+   "contents": [
+    "S2"
+   ],
+   "text": "kannustaa oppilasta tutustumaan luokan, koulun ja lähiympäristön uskontojen ja katsomusten tapoihin ja juhlaperinteisiin"
+  },
+  {
+   "id": "US.1-2.T5",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T5",
+   "contents": [
+    "S1",
+    "S3"
+   ],
+   "text": "rohkaista oppilasta tunnistamaan ja ilmaisemaan omia ajatuksiaan ja tunteitaan"
+  },
+  {
+   "id": "US.1-2.T6",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T6",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilasta toimimaan oikeudenmukaisesti, eläytymään toisen asemaan sekä kunnioittamaan toisen ihmisen ajatuksia ja vakaumusta sekä ihmisoikeuksia"
+  },
+  {
+   "id": "US.1-2.T7",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T7",
+   "contents": [
+    "S3"
+   ],
+   "text": "ohjata oppilaita eettiseen pohdintaan sekä hahmottamaan, mitä tarkoittaa vastuu itsestä, yhteisöstä, ympäristöstä ja luonnosta"
+  },
+  {
+   "id": "US.1-2.T8",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "T8",
+   "contents": [
+    "S1",
+    "S3"
+   ],
+   "text": "luoda oppilaalle tilaisuuksia harjoitella omien mielipiteiden esittämistä ja perustelemista sekä erilaisten mielipiteiden kuuntelemista ja ymmärtämistä"
+  },
+  {
+   "id": "US.1-2.S1",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "S1",
+   "text": "Suhde omaan uskontoon: Opetus aloitetaan tutustumalla oppilaan perheeseen: suku, historia, uskonto tai katsomus sekä erilaiset perheet. Tärkeitä opetuksen sisältöjä ovat oman uskonnon juhlat ja pyhät ajat sekä erilaisten juhlien sisältö, merkitys ja viettotavat. Opetuksen sisällöksi valitaan myös oman uskonnon kertomuksia, perinteitä ja tapoja. Tarkastellaan oman uskonnon keskeisiä käsitteitä ja symboleita sekä uskonnon monimuotoisuutta."
+  },
+  {
+   "id": "US.1-2.S2",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "S2",
+   "text": "Uskontojen maailma: Sisältöjen valinnassa lähtökohtana on oppilaan kouluyhteisön sekä lähiympäristön uskonnot ja niiden keskeiset tavat ja juhlat. Sisältöjen valinnassa otetaan huomioon myös uskonnottomuus."
+  },
+  {
+   "id": "US.1-2.S3",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "US.1-2",
+   "label": "S3",
+   "text": "Hyvä elämä: Opetuksessa tarkastellaan ihmisen syntymään ja kuolemaan liittyviä elämänkysymyksiä sekä elämän kunnioittamista. Keskeisiä sisältöjä ovat oppilaan omat teot ja niiden seuraukset, vastuu toisista ihmisistä, ympäristöstä ja luonnosta sekä toisen asemaan eläytyminen, ihmisarvo ja yksilöllisyys. Tutustutaan alustavasti lapsen oikeuksiin ja merkitykseen. Sisältöjen valinnassa otetaan huomioon YK:n Lapsen oikeuksien sopimus ja ihmisen kokonaisvaltainen hyvinvointi. Sisällöt tukevat oppilaan tunnetaitojen kehittymistä."
+  },
+  {
+   "id": "US.3-6",
+   "f": "ops2014-uskonto",
+   "kind": "area",
+   "grade": "3-6",
+   "text": "Uskonto, vuosiluokat 3–6"
+  },
+  {
+   "id": "US.3-6.T1",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T1",
+   "contents": [
+    "S1"
+   ],
+   "text": "ohjata oppilasta perehtymään opiskeltavan uskonnon pyhiin kirjoihin ja kertomuksiin sekä keskeisiin oppeihin"
+  },
+  {
+   "id": "US.3-6.T2",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T2",
+   "contents": [
+    "S1"
+   ],
+   "text": "ohjata oppilas tutustumaan opiskeltavan uskonnon rituaaleihin ja tapoihin sekä pyhiin paikkoihin ja rakennuksiin"
+  },
+  {
+   "id": "US.3-6.T3",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T3",
+   "contents": [
+    "S1",
+    "S2"
+   ],
+   "text": "auttaa oppilasta tunnistamaan uskonnollisen kielen erityispiirteitä ja vertauskuvallisuutta"
+  },
+  {
+   "id": "US.3-6.T4",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T4",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilasta etsimään, arvioimaan ja käyttämään uskontoa koskevaa tietoa erilaisista lähteistä"
+  },
+  {
+   "id": "US.3-6.T5",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T5",
+   "contents": [
+    "S1",
+    "S2"
+   ],
+   "text": "opastaa oppilasta perehtymään Suomen ja Euroopan uskonnollisiin ja katsomuksellisiin juuriin ja nykytilaan"
+  },
+  {
+   "id": "US.3-6.T6",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T6",
+   "contents": [
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilas tutustumaan juutalaisuuteen, kristinuskoon ja islamiin ja niiden vaikutukseen ja historiaan Euroopassa"
+  },
+  {
+   "id": "US.3-6.T7",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T7",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "kannustaa oppilasta kunnioittamaan omaa ja toisen pyhää sekä käyttäytymään asianmukaisesti erilaisissa uskonnollisissa tilaisuuksissa ja tilanteissa"
+  },
+  {
+   "id": "US.3-6.T8",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T8",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilas perehtymään opiskeltavan uskonnon eettisiin opetuksiin sekä eri uskontoja yhdistäviin eettisiin periaatteisiin"
+  },
+  {
+   "id": "US.3-6.T9",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T9",
+   "contents": [
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilasta ymmärtämään ihmisoikeuksiin ja erityisesti YK:n Lapsen oikeuksien sopimukseen sisältyviä arvoja yksilön ja yhteisön näkökulmasta"
+  },
+  {
+   "id": "US.3-6.T10",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T10",
+   "contents": [
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilasta arvioimaan tekemiään valintoja ja pohtimaan toiminnan taustalla vaikuttavia arvoja eettisten periaatteiden ja kestävän tulevaisuuden näkökulmasta"
+  },
+  {
+   "id": "US.3-6.T11",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T11",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "luoda oppilaalle mahdollisuuksia keskustella eettisistä kysymyksistä, ilmaista rakentavasti ajatuksiaan ja tunteitaan sekä harjoitella perustelemaan omia näkemyksiään"
+  },
+  {
+   "id": "US.3-6.T12",
+   "f": "ops2014-uskonto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "T12",
+   "contents": [
+    "S3"
+   ],
+   "text": "auttaa ja tukea oppilasta muodostamaan ja vahvistamaan myönteistä maailmankatsomusta, itsetuntoa ja luottamusta elämään"
+  },
+  {
+   "id": "US.3-6.S1",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "S1",
+   "text": "Suhde omaan uskontoon: Sisällöissä keskitytään uskonnon lähteisiin, pyhiin kirjoihin ja henkilöihin sekä musiikkiin, symboleihin, pyhiin paikkoihin ja rakennuksiin. Tärkeitä sisältöjä ovat opiskeltavan uskonnon oppi, tavat, rituaalit ja yhteisöt sekä uskonnon sisäinen monimuotoisuus. Tarkastellaan uskonnon keskeisiä kertomuksia ja niiden vuorovaikutusta taiteen, tieteen ja kulttuurin kanssa."
+  },
+  {
+   "id": "US.3-6.S2",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "S2",
+   "text": "Uskontojen maailma: Opetuksen sisältöjä ovat kristinusko, muut uskonnot ja uskonnottomuus suomalaisessa kulttuurissa ja arjessa. Tutustutaan erityisesti koulun lähialueella vaikuttaviin uskonnollisiin yhteisöihin ja niiden pyhiin tiloihin. Opetuksessa tarkastellaan Suomen ja Euroopan katsomuksellista ja uskonnollista taustaa ja nykytilaa. Sisällöt valitaan niin, että muodostuu kokonaiskuva Euroopan uskonnollisista juurista ja erityisesti juutalaisuuden, kristinuskon ja islamin perussisällöistä ja merkityksestä. Sisältöjen valinnassa otetaan huomioon uskontoon liittyvien teemojen käsittely mediassa ja populaarikulttuurissa."
+  },
+  {
+   "id": "US.3-6.S3",
+   "f": "ops2014-uskonto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "US.3-6",
+   "label": "S3",
+   "text": "Hyvä elämä: Keskeisiä sisältöjä ovat ihmisarvo, elämän kunnioittaminen ja luonnon vaaliminen. Pohdinnan kohteena ovat oppilaan omat valinnat ja toiminnan taustalla vaikuttavat arvot sekä globaali vastuu. Tärkeitä sisältöjä ovat elämäntaidot, itsetuntemus ja kokonaisvaltainen hyvinvointi. Tutustutaan opiskeltavan uskonnon keskeisiin eettisiin opetuksiin sekä eri uskontojen ja katsomusten yhteisiin eettisiin käsityksiin. Käsitellään YK:n Lapsen oikeuksien sopimusta. Sisällöt antavat oppilaalle välineitä eettiseen keskusteluun ja omien näkemysten perustelemiseen sekä uskonnoista käytävään keskusteluun."
+  },
+  {
+   "id": "ET.1-2",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "area",
+   "grade": "1-2",
+   "text": "Elämänkatsomustieto, vuosiluokat 1–2"
+  },
+  {
+   "id": "ET.1-2.T1",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T1",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilasta kuuntelemaan toisten oppilaiden mielipiteitä ja ajattelua"
+  },
+  {
+   "id": "ET.1-2.T2",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T2",
+   "contents": [
+    "S2"
+   ],
+   "text": "rohkaista oppilasta ilmaisemaan omaa ajatteluaan ja tunteitaan eri tavoin"
+  },
+  {
+   "id": "ET.1-2.T3",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T3",
+   "contents": [
+    "S1"
+   ],
+   "text": "ohjata oppilasta arvostamaan omaa ja muiden ajattelua"
+  },
+  {
+   "id": "ET.1-2.T4",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T4",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "edistää oppilaan taitoa tehdä kysymyksiä ja esittää perusteltuja väitteitä"
+  },
+  {
+   "id": "ET.1-2.T5",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T5",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilasta tunnistamaan kokemiensa arkipäiväisten tilanteiden syitä ja seurauksia sekä eettisiä ulottuvuuksia"
+  },
+  {
+   "id": "ET.1-2.T6",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T6",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "rohkaista oppilasta pohtimaan oikean ja väärän eroa sekä hyvyyttä"
+  },
+  {
+   "id": "ET.1-2.T7",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T7",
+   "contents": [
+    "S2"
+   ],
+   "text": "opastaa oppilasta tuntemaan lähiympäristön tapakulttuureja"
+  },
+  {
+   "id": "ET.1-2.T8",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T8",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilasta ymmärtämään ihmisten yhteiselämän perusteita"
+  },
+  {
+   "id": "ET.1-2.T9",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "T9",
+   "contents": [
+    "S4"
+   ],
+   "text": "ohjata oppilasta kunnioittamaan ja arvostamaan omaa ympäristöään ja luontoa"
+  },
+  {
+   "id": "ET.1-2.S1",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "S1",
+   "text": "Kasvaminen hyvään elämään: Harjoitetaan keskustelutaitoja opettelemalla kuuntelemaan toisia kunnioittavasti ja harjoittelemalla selkeää itseilmaisua. Pohditaan yhdessä hyvän, oikean ja väärän merkityksiä ja niiden erottamista sekä ihmisen hyvyyttä. Tutkitaan ystävyyden sisältöä ja merkitystä lasten elämässä."
+  },
+  {
+   "id": "ET.1-2.S2",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "S2",
+   "text": "Erilaisia elämäntapoja: Pohditaan kysymystä ”Kuka minä olen?” sekä erilaisia tapoja elää ja ajatella. Tutkitaan erilaisia elämäntapoja liittyen erityisesti oppilaan omaan koti- ja kulttuuritaustaan."
+  },
+  {
+   "id": "ET.1-2.S3",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "S3",
+   "text": "Yhteiselämän perusteita: Perehdytään ihmisten yhteiselämän perusteisiin tutkimalla esimerkiksi säännön, luottamuksen, rehellisyyden ja reiluuden merkityksiä erilaisissa oppilaan elämään liittyvissä arkipäivän tilanteissa ja ympäristöissä. Tutustutaan alustavasti lapsen oikeuksiin ja lapsen asemaan erilaisissa yhteisöissä."
+  },
+  {
+   "id": "ET.1-2.S4",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "1-2",
+   "parent": "ET.1-2",
+   "label": "S4",
+   "text": "Luonto ja kestävä tulevaisuus: Tutkitaan erilaisia elämänmuotoja maapallolla pohtien samalla elämän rajallisuutta. Perehdytään kertomuksiin maailman synnystä. Tutkitaan oppilaan omaa lähiympäristöä ja tarkastellaan omien valintojen ja toiminnan vaikutusta siihen. Etsitään luontoon liittyviä merkityksellisiä kokemuksia."
+  },
+  {
+   "id": "ET.3-6",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "area",
+   "grade": "3-6",
+   "text": "Elämänkatsomustieto, vuosiluokat 3–6"
+  },
+  {
+   "id": "ET.3-6.T1",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T1",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "luoda edellytyksiä oppilaan eettisten ajattelun taitojen kehittymiselle ja kannustaa oppilasta soveltamaan eettisiä periaatteita arjen tilanteisiin"
+  },
+  {
+   "id": "ET.3-6.T2",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T2",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilasta tunnistamaan ja arvioimaan väitteitä ja niiden perusteluita"
+  },
+  {
+   "id": "ET.3-6.T3",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T3",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "edistää oppilaan kykyä oivaltaa asioiden välisiä suhteita ja kehittää ajatteluaan"
+  },
+  {
+   "id": "ET.3-6.T4",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T4",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "ohjata oppilasta kantamaan vastuuta itsestä, toisista ihmisistä ja luonnosta"
+  },
+  {
+   "id": "ET.3-6.T5",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T5",
+   "contents": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilas tutustumaan suomalaiseen, eurooppalaiseen ja maailman kulttuuriperintöön sekä hahmottamaan kulttuurista moninaisuutta ilmiönä."
+  },
+  {
+   "id": "ET.3-6.T6",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T6",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "tukea oppilasta rakentamaan katsomuksellista ja kulttuurista yleissivistystään"
+  },
+  {
+   "id": "ET.3-6.T7",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T7",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "ohjata oppilasta suunnittelemaan ja arvioimaan omaa katsomuksellista oppimistaan"
+  },
+  {
+   "id": "ET.3-6.T8",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T8",
+   "contents": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "text": "rohkaista oppilasta ilmaisemaan katsomustaan ja kuuntelemaan muiden katsomuksellisia kannanottoja"
+  },
+  {
+   "id": "ET.3-6.T9",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T9",
+   "contents": [
+    "S3"
+   ],
+   "text": "ohjata oppilas tuntemaan YK:n yleismaailmalliseen ihmisoikeuksien julistukseen perustuvaa ihmisoikeusetiikkaa, erityisesti lapsen oikeuksia"
+  },
+  {
+   "id": "ET.3-6.T10",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "standard",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "T10",
+   "contents": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "text": "rohkaista oppilasta toimimaan aloitteellisesti ja vastuullisesti omassa ympäristössään"
+  },
+  {
+   "id": "ET.3-6.S1",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "S1",
+   "text": "Kasvaminen hyvään elämään: Harjoitellaan toisen kohtaamista ja erilaisten näkökulmien arvostamista. Tutkitaan oikeudenmukaisuuden ilmenemistä jokapäiväisessä elämässä. Tutkitaan vapautta ja vastuuta, erityisesti ajattelun-, uskonnon- ja elämänkatsomuksen vapauden näkökulmista. Perehdytään arvon ja normin käsitteisiin. Pohditaan yhdenvertaisuutta, onnellisuutta ja hyvää elämää. Harjoitellaan oman näkemyksen erittelyä ja perustelemista suhteessa toisiin."
+  },
+  {
+   "id": "ET.3-6.S2",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "S2",
+   "text": "Erilaisia elämäntapoja: Tutkitaan eri näkökulmista omaa identiteettiä. Perehdytään suomalaiseen kulttuuriin ja kulttuurivähemmistöihin sekä erilaisiin elämän- ja maailmankatsomuksiin. Pohditaan esimerkiksi yhdenvertaisuuden, hyväksymisen, ymmärtämisen, tietämisen, uskomisen ja luulemisen merkityksiä. Perehdytään maailman kulttuuriperintöön ja sen arvokkuuteen. Harjoitellaan oman näkemyksen erittelyä ja perustelemista suhteessa eri kulttuureihin ja katsomuksiin."
+  },
+  {
+   "id": "ET.3-6.S3",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "S3",
+   "text": "Yhteiselämän perusteita: Perehdytään ihmisten yhteiselämän perusteisiin tutkimalla esimerkiksi sopimuksen, lupauksen, oikeuden ja velvollisuuden, yhdenvertaisuuden, rauhan ja demokratian merkityksiä niin erilaisissa oppilaan elämään liittyvissä arkipäivän tilanteissa ja ympäristöissä kuin laajemminkin. Perehdytään lapsen oikeuksiin pohtien niiden toteutumista lähellä ja kaukana. Harjoitellaan tekojen eettistä arviointia niiden kontekstin, tarkoitusten ja seurausten näkökulmista. Harjoitellaan omien näkemysten erittelyä ja perustelemista suhteessa yhteiselämän vaatimuksiin."
+  },
+  {
+   "id": "ET.3-6.S4",
+   "f": "ops2014-elamankatsomustieto",
+   "kind": "content",
+   "grade": "3-6",
+   "parent": "ET.3-6",
+   "label": "S4",
+   "text": "Luonto ja kestävä tulevaisuus: Perehdytään erilaisiin aikakäsityksiin ja tapoihin selittää maailmaa sekä pohditaan niiden vaikutusta ihmisten elämään ja niihin liittyviä erilaisia tietokäsityksiä. Tutkitaan erilaisia luontokäsityksiä, luonnon ja ihmisen tulevaisuutta sekä kestävää kehitystä. Harjoitellaan omien näkemysten erittelyä ja perustelemista suhteessa maailmankuvaan ja kestävään tulevaisuuteen."
+  },
+  {
+   "id": "VASU.2.7.1",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Ajattelu ja oppiminen"
+  },
+  {
+   "id": "VASU.2.7.1.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Leikissä lapsilla on mahdollisuus käyttää mielikuvitustaan ja luovuuttaan, kokeilla yhdessä ideoitaan ja tutkia maailmaa."
+  },
+  {
+   "id": "VASU.2.7.1.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Lasten taitoja jäsentää, nimetä ja kuvata ympäristöä ja sen ilmiöitä tuetaan lasten iän ja kehityksen mukaisesti."
+  },
+  {
+   "id": "VASU.2.7.1.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Lapsia rohkaistaan kysymään ja kyseenalaistamaan."
+  },
+  {
+   "id": "VASU.2.7.1.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Heidän kanssaan iloitaan onnistumisista ja opetellaan kannustamaan toisia."
+  },
+  {
+   "id": "VASU.2.7.1.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Lapsia kannustetaan myös sinnikkyyteen ja olemaan lannistumatta epäonnistumisista sekä keksimään erilaisia ratkaisuja eri tilanteissa."
+  },
+  {
+   "id": "VASU.2.7.1.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Heitä ohjataan suuntaamaan ja ylläpitämään tarkkaavaisuuttaan."
+  },
+  {
+   "id": "VASU.2.7.1.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.1",
+   "text": "Toiminnan pedagoginen dokumentointi (luku 4.2) sekä yhteinen pohdinta auttavat lapsia havaitsemaan oppimistaan ja tunnistamaan vahvuuksiaan."
+  },
+  {
+   "id": "VASU.2.7.2",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Kulttuurinen osaaminen, vuorovaikutus ja ilmaisu"
+  },
+  {
+   "id": "VASU.2.7.2.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Lapsia rohkaistaan tutustumaan toisiin ihmisiin, kieliin ja kulttuureihin."
+  },
+  {
+   "id": "VASU.2.7.2.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Lapsia ohjataan ystävällisyyteen ja hyviin tapoihin."
+  },
+  {
+   "id": "VASU.2.7.2.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Yhteistyöhön perustuva toiminta luo mahdollisuuksia harjoitella vuorovaikutus- ja ilmaisutaitoja eri tilanteissa ja erilaisten ihmisten kanssa."
+  },
+  {
+   "id": "VASU.2.7.2.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Lasten kanssa harjoitellaan asettumista toisen asemaan, opetellaan tarkastelemaan asioita eri näkökulmista sekä ratkaisemaan ristiriitatilanteita rakentavasti."
+  },
+  {
+   "id": "VASU.2.7.2.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Lapsia tuetaan kulttuuri-identiteettien rakentamisessa."
+  },
+  {
+   "id": "VASU.2.7.2.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.2",
+   "text": "Esimerkiksi leikit, ruokailuhetket ja juhlat tarjoavat tilaisuuksia jakaa kokemuksia erilaisista perinteistä ja tavoista."
+  },
+  {
+   "id": "VASU.2.7.3",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Itsestä huolehtiminen ja arjen taidot"
+  },
+  {
+   "id": "VASU.2.7.3.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lapsia autetaan ja heitä kannustetaan pyytämään apua sitä tarvitessaan."
+  },
+  {
+   "id": "VASU.2.7.3.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lasten kanssa harjoitellaan erilaisia taitoja kuten pukeutumista, ruokailua sekä henkilökohtaisesta hygieniasta ja omista tavaroista huolehtimista."
+  },
+  {
+   "id": "VASU.2.7.3.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lapsia ohjataan toimimaan vastuullisesti ja turvallisesti varhaiskasvatuksen oppimisympäristöissä, kuten lähiluonnossa ja liikenteessä."
+  },
+  {
+   "id": "VASU.2.7.3.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lasten kanssa käsitellään heidän hyvinvointiaan edistäviä asioita kuten levon, ravinnon, liikkumisen ja mielen hyvinvoinnin merkitystä."
+  },
+  {
+   "id": "VASU.2.7.3.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lapsia autetaan tunteiden ja käyttäytymisen säätelyssä."
+  },
+  {
+   "id": "VASU.2.7.3.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lasten tunnetaidot vahvistuvat, kun heidän kanssaan opetellaan havaitsemaan, ymmärtämään, tiedostamaan ja nimeämään tunteita."
+  },
+  {
+   "id": "VASU.2.7.3.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.3",
+   "text": "Lapsia ohjataan myös kunnioittamaan ja suojelemaan omaa ja toisten kehoa."
+  },
+  {
+   "id": "VASU.2.7.4",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Monilukutaito"
+  },
+  {
+   "id": "VASU.2.7.4.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.4",
+   "text": "Lasten kanssa nimetään asioita ja esineitä sekä opetellaan erilaisia käsitteitä."
+  },
+  {
+   "id": "VASU.2.7.4.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.4",
+   "text": "Lapsia innostetaan tutkimaan, käyttämään ja tuottamaan viestejä erilaisissa, myös digitaalisissa, ympäristöissä."
+  },
+  {
+   "id": "VASU.2.7.5",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Digitaalinen osaaminen"
+  },
+  {
+   "id": "VASU.2.7.5.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.5",
+   "text": "Lasten kanssa tutkitaan ja havainnoidaan digitaalisuuden roolia arkielämässä."
+  },
+  {
+   "id": "VASU.2.7.5.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.5",
+   "text": "Mahdollisuudet harjoitella, kokeilla ja tuottaa sisältöjä itse ja yhdessä muiden lasten kanssa käyttäen apuna digitaalisia välineitä edistävät lasten luovan ajattelun ja yhteistoiminnan taitoja sekä monilukutaitoa."
+  },
+  {
+   "id": "VASU.2.7.5.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.5",
+   "text": "Henkilöstö ohjaa lapsia digitaalisten ympäristöjen monipuoliseen, vastuulliseen ja turvalliseen käyttöön."
+  },
+  {
+   "id": "VASU.2.7.6",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Osallistuminen ja vaikuttaminen"
+  },
+  {
+   "id": "VASU.2.7.6.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.6",
+   "text": "Lapset suunnittelevat, toteuttavat ja arvioivat toimintaa yhdessä henkilöstön kanssa."
+  },
+  {
+   "id": "VASU.2.7.6.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.6",
+   "text": "Samalla lapset oppivat vuorovaikutustaitoja sekä yhteisten sääntöjen, sopimusten ja luottamuksen merkitystä."
+  },
+  {
+   "id": "VASU.2.7.6.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.2.7.6",
+   "text": "Osallistumisen ja vaikuttamisen kautta lasten käsitys itsestään kehittyy, itseluottamus kasvaa ja yhteisössä tarvittavat sosiaaliset taidot muovautuvat."
+  },
+  {
+   "id": "VASU.4.5.1",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Kielten rikas maailma"
+  },
+  {
+   "id": "VASU.4.5.1.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Varhaiskasvatuksessa vahvistetaan lasten uteliaisuutta ja kiinnostusta kieliin, teksteihin ja kulttuureihin."
+  },
+  {
+   "id": "VASU.4.5.1.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Vuorovaikutustaitojen kehittymistä tuetaan kannustamalla lapsia kommunikoimaan toisten lasten ja henkilöstön kanssa."
+  },
+  {
+   "id": "VASU.4.5.1.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lasten kielen ymmärtämisen taitoja tuetaan runsaan kielellisen mallintamisen avulla."
+  },
+  {
+   "id": "VASU.4.5.1.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lapsia rohkaistaan puhumaan eri tilanteissa sekä aikuisten että toisten lasten kanssa."
+  },
+  {
+   "id": "VASU.4.5.1.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lasten kanssa kiinnitetään vähitellen huomiota myös äänensävyihin ja äänenpainoihin."
+  },
+  {
+   "id": "VASU.4.5.1.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Tavoitteena on tilannetietoisen kielen käytön vahvistuminen."
+  },
+  {
+   "id": "VASU.4.5.1.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lasten kanssa harjoitellaan kertomista, selittämistä ja puheen vuorottelua."
+  },
+  {
+   "id": "VASU.4.5.1.8",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lisäksi eläytyminen, huumorin käyttö sekä hyvien tapojen opettelu vahvistavat lasten kielen käyttötaitoja."
+  },
+  {
+   "id": "VASU.4.5.1.9",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Tutustuminen erilaisiin teksteihin tukee kielen käyttötaitojen kehittymistä ja auttaa lapsia havaitsemaan puhutun ja kirjoitetun kielen eroja."
+  },
+  {
+   "id": "VASU.4.5.1.10",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Kielellisen muistin kehittymistä tukevat esimerkiksi lorujen ja laululeikkien käyttö."
+  },
+  {
+   "id": "VASU.4.5.1.11",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Kielellä leikittely, nimeäminen sekä kuvaavien sanojen käyttäminen edistävät lasten kielellisen muistin ja sanavarannon kehittymistä."
+  },
+  {
+   "id": "VASU.4.5.1.12",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Kiireetön keskustelu ja lukeminen sekä tarinoiden kerronta tarjoavat mahdollisuuksia pohtia sanojen ja tekstien merkityksiä ja opetella uusia käsitteitä asiayhteyksissä."
+  },
+  {
+   "id": "VASU.4.5.1.13",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lähiympäristön eri kielten havainnointi tukee lasten kielitietoisuuden kehittymistä."
+  },
+  {
+   "id": "VASU.4.5.1.14",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Henkilöstön tehtävänä on herättää ja lisätä lasten kiinnostusta suullista ja kirjoitettua kieltä sekä vähitellen myös lukemista ja kirjoittamista kohtaan."
+  },
+  {
+   "id": "VASU.4.5.1.15",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Kielen havainnoinnin ja tutkimisen avulla suunnataan lasten huomiota sanojen merkityksistä kielen muotoihin ja rakenteisiin, kuten sanoihin, tavuihin ja äänteisiin."
+  },
+  {
+   "id": "VASU.4.5.1.16",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lapsia rohkaistaan kirjoittamaan ja lukemaan leikillisesti."
+  },
+  {
+   "id": "VASU.4.5.1.17",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lasten kanssa tutustutaan monipuolisesti lastenkirjallisuuteen."
+  },
+  {
+   "id": "VASU.4.5.1.18",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.1",
+   "text": "Lapsille kerrotaan tarinoita, ja heitä kannustetaan itse keksimään niitä."
+  },
+  {
+   "id": "VASU.4.5.2",
+   "f": "vasu2022-arts",
+   "kind": "area",
+   "grade": "P",
+   "text": "Ilmaisun monet muodot"
+  },
+  {
+   "id": "VASU.4.5.2.1",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Varhaiskasvatuksessa lapsille tarjotaan mahdollisuuksia nähdä ja kokea monipuolisesti taidetta ja muuta kulttuuria."
+  },
+  {
+   "id": "VASU.4.5.2.2",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Varhaiskasvatuksen musiikillisen ilmaisun tavoitteena on tuottaa lapsille musiikillisia kokemuksia sekä vahvistaa lasten kiinnostusta ja suhdetta musiikkiin."
+  },
+  {
+   "id": "VASU.4.5.2.3",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapsia ohjataan elämykselliseen kuuntelemiseen ja ääniympäristön havainnointiin."
+  },
+  {
+   "id": "VASU.4.5.2.4",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lasten valmiudet hahmottaa musiikkia sekä äänen kestoa, tasoa, sointiväriä ja voimaa, kehittyvät leikinomaisen musiikillisen toiminnan kautta."
+  },
+  {
+   "id": "VASU.4.5.2.5",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Heidän kanssaan lauletaan, loruillaan, kokeillaan ja soitetaan erilaisia soittimia, kuunnellaan musiikkia ja liikutaan musiikin mukaan."
+  },
+  {
+   "id": "VASU.4.5.2.6",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset saavat kokemuksia perussykkeestä, sanarytmeistä ja kehosoittamisesta."
+  },
+  {
+   "id": "VASU.4.5.2.7",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapsia rohkaistaan käyttämään mielikuvitustaan ja ilmaisemaan musiikin herättämiä ajatuksia ja tunteita esimerkiksi kertoen, kuvallisesti ilmaisten tai tanssien."
+  },
+  {
+   "id": "VASU.4.5.2.8",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset saavat myös kokemuksia musiikin tekemisestä yhdessä sekä pienimuotoisten musiikkiesitysten harjoitteluprosesseista ja esiintymistilanteiden tuomasta onnistumisen ilosta."
+  },
+  {
+   "id": "VASU.4.5.2.9",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Kuvallisen ilmaisun tavoitteena on kehittää lasten suhdetta kuvataiteeseen, muuhun visuaaliseen kulttuuriin ja kulttuuriperintöön."
+  },
+  {
+   "id": "VASU.4.5.2.10",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset harjoittavat kuvallista ajatteluaan, havainnointiaan ja kuvien tulkintaa monipuolisen kuvailmaisun avulla."
+  },
+  {
+   "id": "VASU.4.5.2.11",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset kokeilevat erilaisia kuvan tekemisen tapoja, välineitä ja materiaaleja esimerkiksi maalaamalla, piirtämällä, rakentamalla ja mediaesityksiä tekemällä."
+  },
+  {
+   "id": "VASU.4.5.2.12",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lasten kanssa havainnoidaan heidän itse tekemiään kuvia, taideteoksia, mediasisältöjä, esineitä sekä rakennetun ja luonnon ympäristön kohteita."
+  },
+  {
+   "id": "VASU.4.5.2.13",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapsia ohjataan tulkitsemaan ja kertomaan ajatuksiaan kuvallisista viesteistä."
+  },
+  {
+   "id": "VASU.4.5.2.14",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Suunnittelutaitoja, luovaa ongelmaratkaisua, hienomotorisia taitoja, rakenteiden, materiaalien ja tekniikoiden tuntemusta sekä muotoilua harjoitellaan lapsille soveltuvien käsityön teknisen työn ja tekstiilityön työtapojen avulla."
+  },
+  {
+   "id": "VASU.4.5.2.15",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Käsityöllisen ilmaisun tavoitteena on tarjota lapsille kokeilun, tutkimisen, yhteisöllisen tekemisen, kokemisen ja oivaltamisen iloa sekä nautintoa työskentelystä, jossa oma luovuus ja kädenjälki näkyvät."
+  },
+  {
+   "id": "VASU.4.5.2.16",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapsille tarjotaan mahdollisuuksia itse kokeilla, tutkia ja yhdistellä erilaisia materiaaleja sekä opetella työskentelyssä tarvittavia käsityön tekniikoita."
+  },
+  {
+   "id": "VASU.4.5.2.17",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset saavat ideoida ja toteuttaa erilaisia teoksia ja esineitä."
+  },
+  {
+   "id": "VASU.4.5.2.18",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapsia rohkaistaan sanalliseen ja keholliseen ilmaisuun esimerkiksi draaman, tanssin ja leikin keinoin."
+  },
+  {
+   "id": "VASU.4.5.2.19",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Tavoitteena on, että harjoitukset ja leikit tarjoavat lapsille mahdollisuuden monipuoliseen kielelliseen ja keholliseen kokemiseen, ilmaisuun ja viestintään."
+  },
+  {
+   "id": "VASU.4.5.2.20",
+   "f": "vasu2022-arts",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.2",
+   "text": "Lapset saavat kokemuksia sekä spontaanista ilmaisusta että yhteisesti suunnitellusta, toteutetusta ja arvioidusta luovasta prosessista."
+  },
+  {
+   "id": "VASU.4.5.3",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Minä ja meidän yhteisömme"
+  },
+  {
+   "id": "VASU.4.5.3.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Eettisen ajattelun taitojen kehittymistä tuetaan pohtimalla lasten kanssa eri tilanteissa esiintyviä tai lapsia askarruttavia eettisiä kysymyksiä."
+  },
+  {
+   "id": "VASU.4.5.3.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lasten kanssa pohditaan myös ryhmän sääntöjä ja niiden perusteita."
+  },
+  {
+   "id": "VASU.4.5.3.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Varhaiskasvatuksen katsomuskasvatuksessa yhteisen tutustumisen kohteena ovat lapsiryhmässä läsnä olevat uskonnot ja muut katsomukset."
+  },
+  {
+   "id": "VASU.4.5.3.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Vastaavasti tarkastellaan uskonnottomuutta."
+  },
+  {
+   "id": "VASU.4.5.3.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Tavoitteena on edistää keskinäistä kunnioitusta ja ymmärrystä eri katsomuksia kohtaan sekä tukea lasten kulttuuristen ja katsomuksellisten identiteettien kehittymistä."
+  },
+  {
+   "id": "VASU.4.5.3.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lasten kanssa tutustutaan erilaisiin katsomuksiin ja niihin liittyviin perinteisiin."
+  },
+  {
+   "id": "VASU.4.5.3.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lasten ihmettelylle annetaan tilaa, ja heidän kanssaan pohditaan heitä askarruttavia elämänkysymyksiä, esimerkiksi syntymästä ja kuolemasta."
+  },
+  {
+   "id": "VASU.4.5.3.8",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lähiyhteisön menneisyyttä, nykyisyyttä ja tulevaisuutta pohtimalla suunnataan lasten mielenkiintoa historiallisiin asioihin sekä hyvän tulevaisuuden rakentamiseen."
+  },
+  {
+   "id": "VASU.4.5.3.9",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lisäksi tarkastellaan lasten kasvuympäristöjen moninaisuutta."
+  },
+  {
+   "id": "VASU.4.5.3.10",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lapsille luodaan mahdollisuuksia eläytyä menneisyyden tapahtumiin ja tilanteisiin."
+  },
+  {
+   "id": "VASU.4.5.3.11",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Nykyhetkeä tarkastellaan käsittelemällä lasten kanssa heitä askarruttavia tai kiinnostavia ajankohtaisia asioita."
+  },
+  {
+   "id": "VASU.4.5.3.12",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Tarkastelun kohteena ovat muun muassa ihmisten, sukupuolten ja perheiden moninaisuus."
+  },
+  {
+   "id": "VASU.4.5.3.13",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Tavoitteena on kasvattaa lapsia ymmärtämään, että ihmiset ovat erilaisia mutta samanarvoisia."
+  },
+  {
+   "id": "VASU.4.5.3.14",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Menneisyyden ja nykyisyyden lisäksi on tärkeää pohtia tulevaisuutta ja sitä, miten voimme vaikuttaa suotuisan tulevaisuuden toteutumiseen."
+  },
+  {
+   "id": "VASU.4.5.3.15",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lasten kanssa tutustutaan eri medioihin ja kokeillaan median tuottamista leikinomaisesti turvallisissa ympäristöissä."
+  },
+  {
+   "id": "VASU.4.5.3.16",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lasten elämään liittyvää mediasisältöä ja sen todenmukaisuutta pohditaan yhdessä lasten kanssa."
+  },
+  {
+   "id": "VASU.4.5.3.17",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Samalla harjoitellaan kehittyvää lähde- ja mediakriittisyyttä."
+  },
+  {
+   "id": "VASU.4.5.3.18",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.3",
+   "text": "Lapsia ohjataan käyttämään mediaa vastuullisesti ottaen huomioon oma ja toisten hyvinvointi."
+  },
+  {
+   "id": "VASU.4.5.4",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Tutkin ja toimin ympäristössäni"
+  },
+  {
+   "id": "VASU.4.5.4.1",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia ohjataan tutkimaan ja toimimaan luonnossa ja rakennetussa ympäristössä."
+  },
+  {
+   "id": "VASU.4.5.4.2",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Keskeisiä matematiikan osa-alueita ovat matemaattiset ajattelu- ja päättelytaidot, lukukäsite ja laskemisen taidot, aritmeettiset taidot, geometriset taidot, mittaaminen ja aika sekä näihin liittyvät käsitteet."
+  },
+  {
+   "id": "VASU.4.5.4.3",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia ohjataan kiinnittämään huomiota päivittäisissä tilanteissa ja lähiympäristössä ilmeneviin muotoihin, määriin ja muutoksiin."
+  },
+  {
+   "id": "VASU.4.5.4.4",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia innostetaan pohtimaan ja kuvailemaan matemaattisia havaintojaan ilmaisemalla ja tarkastelemalla niitä esimerkiksi kehollisesti tai eri välineiden ja kuvien avulla."
+  },
+  {
+   "id": "VASU.4.5.4.5",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsille tarjotaan mahdollisuuksia luokitella, vertailla ja asettaa järjestykseen asioita ja esineitä sekä löytää ja tuottaa säännönmukaisuuksia ja muutoksia."
+  },
+  {
+   "id": "VASU.4.5.4.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia kannustetaan myös oppimisympäristöön liittyvien ongelmien löytämisessä, pohtimisessa ja päättelyssä sekä ratkaisujen etsimisessä."
+  },
+  {
+   "id": "VASU.4.5.4.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia innostetaan havainnoimaan lukumääriä ympäristöstä ja taitojen karttuessa liittämään ne lukusanaan ja numeromerkkeihin taitojensa mukaan."
+  },
+  {
+   "id": "VASU.4.5.4.8",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lukujonotaitoja ja nimeämistä voidaan kehittää esimerkiksi lorujen ja riimien avulla."
+  },
+  {
+   "id": "VASU.4.5.4.9",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lasten kanssa kokeillaan mittaamista ja harjoitellaan sijainti- ja suhdekäsitteitä esimerkiksi liikuntaleikeissä, piirtäen tai eri välineiden avulla."
+  },
+  {
+   "id": "VASU.4.5.4.10",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Erilaisilla harjoituksilla tuetaan lasten tilan ja tason hahmottamista."
+  },
+  {
+   "id": "VASU.4.5.4.11",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia kannustetaan tutkimaan kappaleita ja muotoja sekä leikkimään niillä."
+  },
+  {
+   "id": "VASU.4.5.4.12",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lasten geometrisen ajattelun vahvistamiseksi heille järjestetään mahdollisuuksia rakenteluun, askarteluun ja muovailuun."
+  },
+  {
+   "id": "VASU.4.5.4.13",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Aikakäsitettä avataan esimerkiksi vuorokauden- ja vuodenaikoja havainnoimalla."
+  },
+  {
+   "id": "VASU.4.5.4.14",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Ympäristökasvatuksen tavoitteena on vahvistaa lasten luontosuhdetta ja vastuullista toimimista ympäristössä sekä ohjata heitä kohti kestävää elämäntapaa."
+  },
+  {
+   "id": "VASU.4.5.4.15",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Luonnon ilmiöitä havainnoidaan eri aistein ja eri vuodenaikoina."
+  },
+  {
+   "id": "VASU.4.5.4.16",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Samalla opetellaan ympäristöön liittyvien käsitteiden käyttöä."
+  },
+  {
+   "id": "VASU.4.5.4.17",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Eri kasvi- ja eläinlajien tunnistamisen harjoitteleminen vahvistaa luonnon tuntemusta."
+  },
+  {
+   "id": "VASU.4.5.4.18",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lasten kanssa opetellaan etsimään tietoa heitä kiinnostavista asioista."
+  },
+  {
+   "id": "VASU.4.5.4.19",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia ohjataan kunnioittamaan luontoa, sen kasveja ja eläimiä."
+  },
+  {
+   "id": "VASU.4.5.4.20",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Näitä käytännön taitoja ovat esimerkiksi roskaamaton retkeily, kohtuullisuuden ja säästäväisyyden opettelu, ruokailuun liittyvä vastuullisuus, energian säästäminen sekä jätteiden vähentäminen esimerkiksi kierrätyksen, tavaroiden korjaamisen ja uudelleenkäytön avulla."
+  },
+  {
+   "id": "VASU.4.5.4.21",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Samalla lapsia ohjataan kiinnittämään huomiota tekojen vaikutuksiin."
+  },
+  {
+   "id": "VASU.4.5.4.22",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Teknologiakasvatuksen tavoitteena on kannustaa lapsia tutustumaan tutkivaan ja kokeilevaan työtapaan."
+  },
+  {
+   "id": "VASU.4.5.4.23",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia ohjataan myös havainnoimaan ympäristön teknologiaa ja keksimään omia luovia ratkaisuja."
+  },
+  {
+   "id": "VASU.4.5.4.24",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia rohkaistaan tekemään kysymyksiä, etsimään niihin yhdessä vastauksia ja tekemään päätelmiä."
+  },
+  {
+   "id": "VASU.4.5.4.25",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lasten kanssa havainnoidaan arjessa esiintyviä teknisiä ratkaisuja ja tutustutaan digitaalisiin laitteisiin ja sovelluksiin sekä niiden toimintaan."
+  },
+  {
+   "id": "VASU.4.5.4.26",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Erityistä huomiota kiinnitetään koneiden ja laitteiden turvalliseen käyttöön."
+  },
+  {
+   "id": "VASU.4.5.4.27",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsille tarjotaan mahdollisuuksia toteuttaa omia ideoitaan esimerkiksi rakennellen eri materiaaleista sekä kokeilla eri laitteiden toimintaa."
+  },
+  {
+   "id": "VASU.4.5.4.28",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Lapsia kannustetaan kuvailemaan tekemiään ratkaisuja."
+  },
+  {
+   "id": "VASU.4.5.4.29",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.4",
+   "text": "Tavoite on, että lasten omakohtaisten kokemusten myötä herää ymmärrys siitä, että teknologia on ihmisen toiminnan aikaansaamaa."
+  },
+  {
+   "id": "VASU.4.5.5",
+   "f": "vasu2022",
+   "kind": "area",
+   "grade": "P",
+   "text": "Kasvan, liikun ja kehityn"
+  },
+  {
+   "id": "VASU.4.5.5.1",
+   "f": "vasu2022-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Varhaiskasvatuksen tavoitteena on innostaa lapsia liikkumaan monipuolisesti sekä kokemaan liikkumisen iloa."
+  },
+  {
+   "id": "VASU.4.5.5.2",
+   "f": "vasu2022-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Lapsia kannustetaan ulkoiluun ja liikunnallisiin leikkeihin kaikkina vuodenaikoina."
+  },
+  {
+   "id": "VASU.4.5.5.3",
+   "f": "vasu2022-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Varhaiskasvatuksen tehtävänä on kehittää lasten kehontuntemusta ja -hallintaa sekä motorisia perustaitoja, kuten tasapaino-, liikkumis- ja välineenkäsittelytaitoja."
+  },
+  {
+   "id": "VASU.4.5.5.4",
+   "f": "vasu2022-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Varhaiskasvatuksessa lapset saavat kokemuksia erilaisista liikuntaleikeistä, kuten perinteisistä pihaleikeistä sekä satu- tai musiikkiliikunnasta."
+  },
+  {
+   "id": "VASU.4.5.5.5",
+   "f": "vasu2022-pe",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Eri vuodenaikoja tulee hyödyntää siten, että lapset saavat mahdollisuuksia opetella kullekin vuodenajalle tyypillisiä tapoja ulkoilla."
+  },
+  {
+   "id": "VASU.4.5.5.6",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Ruokakasvatuksen tavoitteena on edistää myönteistä suhtautumista ruokaan ja syömiseen sekä tukea monipuolisia ja terveellisiä ruokatottumuksia."
+  },
+  {
+   "id": "VASU.4.5.5.7",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Lapsia ohjataan omatoimiseen ruokailuun ja monipuoliseen, riittävään syömiseen."
+  },
+  {
+   "id": "VASU.4.5.5.8",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Päivittäiset ateriahetket järjestetään kiireettömässä ilmapiirissä opetellen ruokarauhaa ja hyviä pöytätapoja sekä yhdessä syömisen kulttuuria."
+  },
+  {
+   "id": "VASU.4.5.5.9",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Eri aistien avulla ja tutkimalla tutustutaan ruokiin, niiden alkuperään, ulkonäköön, koostumukseen ja makuominaisuuksiin."
+  },
+  {
+   "id": "VASU.4.5.5.10",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Ruokakasvatus tukee kestävää elämäntapaa ja vahvistaa lasten ymmärrystä esimerkiksi ruoan alkuperästä, merkityksestä ja arvosta."
+  },
+  {
+   "id": "VASU.4.5.5.11",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Ruoasta keskusteleminen, tarinat ja laulut edistävät lasten ruokasanaston kehittymistä."
+  },
+  {
+   "id": "VASU.4.5.5.12",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Lasten valmiuksia pitää huolta terveydestään sekä henkilökohtaisesta hygieniastaan tuetaan."
+  },
+  {
+   "id": "VASU.4.5.5.13",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Lasten kanssa keskustellaan liikkumisen, levon ja hyvien ihmissuhteiden merkityksestä hyvinvoinnille ja terveydelle."
+  },
+  {
+   "id": "VASU.4.5.5.14",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Lasten kanssa opetellaan turvallisuuteen liittyviä asioita päivittäisissä tilanteissa."
+  },
+  {
+   "id": "VASU.4.5.5.15",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Varhaiskasvatuksessa harjoitellaan lähiliikenteessä liikkumista ja turvalliseen liikkumiseen liittyviä sääntöjä ja tapoja."
+  },
+  {
+   "id": "VASU.4.5.5.16",
+   "f": "vasu2022",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "VASU.4.5.5",
+   "text": "Tavoitteena on tukea lasten turvallisuuden tunnetta, antaa heille valmiuksia pyytää ja hakea apua sekä toimia turvallisesti erilaisissa tilanteissa ja ympäristöissä."
+  },
+  {
+   "id": "ESI.2",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Esiopetuksen tehtävä ja yleiset tavoitteet"
+  },
+  {
+   "id": "ESI.2.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2",
+   "text": "Tavoitteena on, että lapset oppivat arvostamaan ihmisten yhdenvertaisuutta ja omaa ainutlaatuisuuttaan."
+  },
+  {
+   "id": "ESI.2.4",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Oppimiskäsitys"
+  },
+  {
+   "id": "ESI.2.4.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.4",
+   "text": "Esiopetuksen ohjatussa toiminnassa ja leikissä lapset opettelevat toimimaan yhteistyössä muiden kanssa ja asettamaan tavoitteita omalle ja yhteiselle toiminnalle."
+  },
+  {
+   "id": "ESI.2.5.1",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Ajattelu ja oppiminen"
+  },
+  {
+   "id": "ESI.2.5.1.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.1",
+   "text": "Lasten muistin ja mielikuvituksen kehittymistä tuetaan esimerkiksi lorujen, musisoinnin ja draamatoiminnan avulla."
+  },
+  {
+   "id": "ESI.2.5.1.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.1",
+   "text": "Leikin, pelien ja erilaisten ongelmanratkaisu- ja tutkimustehtävien käyttö tarjoaa lapsille elämyksiä sekä oivaltamisen ja uuden löytämisen iloa."
+  },
+  {
+   "id": "ESI.2.5.1.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.1",
+   "text": "Lapsia kannustetaan kokeilemaan ja opettelemaan myös heille vaativia asioita ja heitä ohjataan kysymään ja kyseenalaistamaan."
+  },
+  {
+   "id": "ESI.2.5.1.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.1",
+   "text": "Heitä rohkaistaan iloitsemaan onnistumisista ja kannustamaan toisia sekä samalla olemaan lannistumatta epäonnistumisista."
+  },
+  {
+   "id": "ESI.2.5.1.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.1",
+   "text": "Samalla autetaan lapsia havaitsemaan edistymistään ja oppimistaan."
+  },
+  {
+   "id": "ESI.2.5.2",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Kulttuurinen osaaminen, vuorovaikutus ja ilmaisu"
+  },
+  {
+   "id": "ESI.2.5.2.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Lasten kielitietoisuuden kehittymistä tuetaan ja heitä rohkaistaan ilmaisemaan itseään eri keinoin."
+  },
+  {
+   "id": "ESI.2.5.2.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Lapsia rohkaistaan tutustumaan toisiin ihmisiin ja toimimaan heidän kanssaan."
+  },
+  {
+   "id": "ESI.2.5.2.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Juhlat, leikit ja yhteistyöhön perustuva toiminta luovat mahdollisuuksia harjoitella käyttäytymistä eri tilanteissa ja erilaisten ihmisten kanssa."
+  },
+  {
+   "id": "ESI.2.5.2.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Lapsia kohdellaan arvostavasti ja heitä ohjataan ystävällisyyteen ja hyviin tapoihin."
+  },
+  {
+   "id": "ESI.2.5.2.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Lasten kanssa tutustutaan lähiympäristöön ja sen kulttuuriseen monimuotoisuuteen."
+  },
+  {
+   "id": "ESI.2.5.2.6",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.2",
+   "text": "Lapsia ohjataan arvostamaan oman ja toisten perheiden perinteitä ja tapoja."
+  },
+  {
+   "id": "ESI.2.5.3",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Itsestä huolehtiminen ja arjen taidot"
+  },
+  {
+   "id": "ESI.2.5.3.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Esiopetuksessa lapsia ohjataan edellytystensä mukaan huolehtimaan itsestään, toisista, omista tavaroista ja yhteisestä ympäristöstä."
+  },
+  {
+   "id": "ESI.2.5.3.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Opetuksessa ja yhteistyössä huoltajien kanssa käsitellään lasten arkielämän rytmiä sekä ruokailun, liikkumisen ja levon merkitystä."
+  },
+  {
+   "id": "ESI.2.5.3.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Lasten kanssa pohditaan heidän hyvää oloaan edistäviä ja haittaavia tekijöitä ja heille tarjotaan kokemuksia liikkumisen ilosta."
+  },
+  {
+   "id": "ESI.2.5.3.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Lapsia ohjataan toimimaan turvallisesti lähiliikenteessä."
+  },
+  {
+   "id": "ESI.2.5.3.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Heitä ohjataan pyytämään ja hakemaan apua tarvittaessa."
+  },
+  {
+   "id": "ESI.2.5.3.6",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.3",
+   "text": "Lasten kanssa kokeillaan teknologisia ratkaisuja ja harjoitellaan laitteiden ja välineiden turvallista käyttöä."
+  },
+  {
+   "id": "ESI.2.5.4",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Monilukutaito"
+  },
+  {
+   "id": "ESI.2.5.4.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.4",
+   "text": "Lapsia kannustetaan tutkimaan, käyttämään ja tuottamaan erilaisia viestejä."
+  },
+  {
+   "id": "ESI.2.5.4.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.4",
+   "text": "Niiden avulla opetellaan ilmaisua ja vuorovaikutusta ja niiden herättämiin ajatuksiin ja tunteisiin eläydytään yhdessä."
+  },
+  {
+   "id": "ESI.2.5.4.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.4",
+   "text": "Lasten kuvalukutaidon, kirjoittamisen, lukemisen ja numeerisen lukutaidon sekä medialukutaidon kehittymistä tuetaan."
+  },
+  {
+   "id": "ESI.2.5.5",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Tieto- ja viestintäteknologinen osaaminen"
+  },
+  {
+   "id": "ESI.2.5.5.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.5",
+   "text": "Opetuksessa tutustutaan erilaisiin tieto- ja viestintäteknologisiin välineisiin, palveluihin ja peleihin."
+  },
+  {
+   "id": "ESI.2.5.5.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.5",
+   "text": "Mahdollisuudet kokeilla ja tuottaa itse edistävät lasten luovan ajattelun ja yhteistoiminnan taitoja."
+  },
+  {
+   "id": "ESI.2.5.5.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.5",
+   "text": "Lapsia ohjataan omaksumaan turvallisia ja ergonomisia käyttötaitoja."
+  },
+  {
+   "id": "ESI.2.5.6",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Osallistuminen ja vaikuttaminen"
+  },
+  {
+   "id": "ESI.2.5.6.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.6",
+   "text": "Kun lapset ovat mukana vaikuttamassa, he oppivat samalla hahmottamaan yhteisten sääntöjen, sopimusten ja luottamuksen merkitystä."
+  },
+  {
+   "id": "ESI.2.5.6.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.6",
+   "text": "Lapsia kannustetaan auttamaan toisia ja pyytämään tarvittaessa apua."
+  },
+  {
+   "id": "ESI.2.5.6.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.2.5.6",
+   "text": "Lasten on tärkeä saada kokea ja tietää, että he lapsina ovat oikeutettuja aikuisten apuun ja suojeluun."
+  },
+  {
+   "id": "ESI.4.3.1",
+   "f": "esiopetus2014-arts",
+   "kind": "area",
+   "grade": "K",
+   "text": "Ilmaisun monet muodot"
+  },
+  {
+   "id": "ESI.4.3.1.1",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Esiopetuksessa lapsia rohkaistaan ja ohjataan käyttämään ilmaisun eri muotoja."
+  },
+  {
+   "id": "ESI.4.3.1.2",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsia kannustetaan kertomaan ideoistaan, työskentelystään ja niihin liittyvistä erilaisista kokemuksista."
+  },
+  {
+   "id": "ESI.4.3.1.3",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Esiopetuksen musiikillinen toiminta on monipuolista ja moniaistista, ja sen tavoitteena on vahvistaa lasten kiinnostusta ja suhdetta musiikkiin."
+  },
+  {
+   "id": "ESI.4.3.1.4",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsille tarjotaan kokemuksia heidän omista musiikillisista taidoistaan laulun, tanssin, liikkeen, soiton ja oman musiikin luomisen avulla."
+  },
+  {
+   "id": "ESI.4.3.1.5",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Heidän kanssaan opetellaan lauluja ja tutustutaan eri musiikkityyleihin ja soittimiin."
+  },
+  {
+   "id": "ESI.4.3.1.6",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lasten kanssa havainnoidaan äänen tasoa, kestoa, voimaa ja sointivärejä musiikillisessa toiminnassa."
+  },
+  {
+   "id": "ESI.4.3.1.7",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Esiopetuksessa harjoitellaan käsitöiden tekemistä ja erilaisten työvälineiden käyttöä."
+  },
+  {
+   "id": "ESI.4.3.1.8",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lasten kanssa kokeillaan sekä kovien että pehmeiden materiaalien käyttöä ja opetellaan niiden käsittelyssä tarvittavia tekniikoita ja perustaitoja."
+  },
+  {
+   "id": "ESI.4.3.1.9",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsia rohkaistaan suunnittelemaan ja toteuttamaan erilaisia käsitöitä mielikuvituksensa ja omien taitojensa puitteissa yhdessä toisten kanssa."
+  },
+  {
+   "id": "ESI.4.3.1.10",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapset suunnittelevat ja valmistavat opettajan ohjauksessa myös pitempikestoisen käsityön."
+  },
+  {
+   "id": "ESI.4.3.1.11",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Esiopetuksessa tuetaan lasten kuvallisen ajattelun ja kuvailmaisun kehittymistä tekemällä, tulkitsemalla ja arvioimalla erilaisia kuvia."
+  },
+  {
+   "id": "ESI.4.3.1.12",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsia rohkaistaan kokeilemaan erilaisia kuvan tekemisen tapoja, välineitä ja materiaaleja."
+  },
+  {
+   "id": "ESI.4.3.1.13",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Kuvan tekemisen taitoja harjoitellaan moniaistisesti esimerkiksi maalaamalla, rakentamalla ja mediaesityksiä tekemällä."
+  },
+  {
+   "id": "ESI.4.3.1.14",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lasten kanssa havainnoidaan heidän itse tuottamiensa kuvien lisäksi taideteoksia, median kuvia, esineiden muotoilua sekä rakennetun ja luonnon ympäristön kohteita."
+  },
+  {
+   "id": "ESI.4.3.1.15",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsia ohjataan tulkitsemaan ja kertomaan ajatuksiaan kuvallisista viesteistä."
+  },
+  {
+   "id": "ESI.4.3.1.16",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapsia rohkaistaan suulliseen ja keholliseen ilmaisuun monipuolisten harjoitusten ja leikin avulla."
+  },
+  {
+   "id": "ESI.4.3.1.17",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Tavoitteena on, että lapset saavat kokemuksia siitä, miten kielellä ja keholla voidaan leikkiä ja viestiä monimuotoisesti."
+  },
+  {
+   "id": "ESI.4.3.1.18",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lasten mielikuvituksesta nousevia tai heidän kokemiaan ja havaitsemiaan asioita työstetään yhdessä ilmaisun keinoin."
+  },
+  {
+   "id": "ESI.4.3.1.19",
+   "f": "esiopetus2014-arts",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.1",
+   "text": "Lapset saavat kokemuksia sekä spontaanista ilmaisusta että yhteisesti suunnitellusta prosessista."
+  },
+  {
+   "id": "ESI.4.3.2",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Kielten rikas maailma"
+  },
+  {
+   "id": "ESI.4.3.2.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lasten kielellisen tietoisuuden kehittymistä edistetään kielellä leikkien, loruillen sekä tutustuen monipuolisesti puhuttuun ja kirjoitettuun kieleen."
+  },
+  {
+   "id": "ESI.4.3.2.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Opetus tarjoaa lapsille mahdollisuuksia harjoitella kuuntelemista ja puhumista erilaisissa tilanteissa."
+  },
+  {
+   "id": "ESI.4.3.2.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Heitä ohjataan kertomaan ja keskustelemaan sekä eläytymään, ymmärtämään ja muistamaan kuulemaansa."
+  },
+  {
+   "id": "ESI.4.3.2.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Sanojen merkityksiä pohditaan yhdessä ja sanoilla leikitellään."
+  },
+  {
+   "id": "ESI.4.3.2.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Yhteisissä keskusteluissa lapset kehittävät taitojaan kysyä, päätellä ja arvioida kuulemaansa."
+  },
+  {
+   "id": "ESI.4.3.2.6",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsia innostetaan tarinoiden tekemiseen ja taitoa harjoitellaan esimerkiksi saduttamalla tai digitarinoita tekemällä."
+  },
+  {
+   "id": "ESI.4.3.2.7",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsille luetaan erilaisia tekstejä ja niistä keskustellaan yhdessä."
+  },
+  {
+   "id": "ESI.4.3.2.8",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Opettajan mallintamisen ja erilaisten harjoitusten avulla lapset saavat kokemuksia siitä, miten puheen voi muuttaa kirjoitetuksi kieleksi ja kirjoitetun kielen puheeksi."
+  },
+  {
+   "id": "ESI.4.3.2.9",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsia ohjataan havaitsemaan, että puheen voi jakaa pienempiin osiin, kuten sanoihin, tavuihin ja äänteisiin."
+  },
+  {
+   "id": "ESI.4.3.2.10",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lasten lukutaidon kehittymistä tuetaan järjestämällä heille mahdollisuuksia leikilliseen kirjoittamiseen ja omien tekstien tuottamiseen tieto- ja viestintäteknologiaa käyttäen."
+  },
+  {
+   "id": "ESI.4.3.2.11",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsia innostetaan yhdessä ja omatoimisesti tunnistamaan ja tuottamaan eri tavoin kirjaimia, sanoja ja tekstejä taitojensa ja mielenkiintonsa mukaisesti heille mielekkäissä asiayhteyksissä."
+  },
+  {
+   "id": "ESI.4.3.2.12",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsia rohkaistaan tutkimaan ja lukemaan oman taitonsa mukaisesti erilaisia tekstejä sekä kertomaan ja ilmaisemaan eri tavoin kuulemastaan tai lukemastaan."
+  },
+  {
+   "id": "ESI.4.3.2.13",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Erilaisten leikkien ja harjoitusten avulla tuetaan lasten hienomotoristen taitojen kehittymistä sekä heidän kykyään hahmottaa tilaa ja suuntia."
+  },
+  {
+   "id": "ESI.4.3.2.14",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Lapsia ohjataan tarkoituksenmukaiseen kynäotteeseen ja näppäimistöjen käyttöön."
+  },
+  {
+   "id": "ESI.4.3.2.15",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Esiopetuksessa tuetaan lasten kielellisiä valmiuksia havainnoimalla eri kieliä yhdessä lasten kanssa."
+  },
+  {
+   "id": "ESI.4.3.2.16",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.2",
+   "text": "Samalla lapsia autetaan havaitsemaan ympäröivän maailman kielellinen ja kulttuurinen rikkaus ja kiinnostavuus."
+  },
+  {
+   "id": "ESI.4.3.3",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Minä ja meidän yhteisömme"
+  },
+  {
+   "id": "ESI.4.3.3.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Tavoitteena on edistää lasten mielenkiintoa yhteiskunnan, erityisesti lähiyhteisön toimintaan ja vahvistaa heidän osallisuuttaan toimintaympäristössään."
+  },
+  {
+   "id": "ESI.4.3.3.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lapsia ohjataan havainnoimaan nykyisyyttä ja heille luodaan mahdollisuuksia eläytyä menneisyyden tapahtumiin ja tilanteisiin."
+  },
+  {
+   "id": "ESI.4.3.3.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lasten kanssa tutustutaan johonkin lähiympäristön henkilöön tai kohteeseen historiallisesta näkökulmasta."
+  },
+  {
+   "id": "ESI.4.3.3.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lasten kiinnostusta yhteiskunnallisiin asioihin herätetään keskustelemalla heitä kiinnostavista lähiyhteisön ja yhteiskunnan ajankohtaisista asioista."
+  },
+  {
+   "id": "ESI.4.3.3.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lasten kanssa tutustutaan mediaan ja kokeillaan median tuottamista leikinomaisesti."
+  },
+  {
+   "id": "ESI.4.3.3.6",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Mediatarjonnan sisältöä ja todenmukaisuutta pohditaan yhdessä lasten kanssa."
+  },
+  {
+   "id": "ESI.4.3.3.7",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Opetuksessa tutustutaan lasten oikeuksiin hyödyntäen YK:n yleissopimusta lapsen oikeuksista."
+  },
+  {
+   "id": "ESI.4.3.3.8",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lasten kanssa laaditaan ja kehitetään esiopetusryhmän sääntöjä."
+  },
+  {
+   "id": "ESI.4.3.3.9",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Samalla autetaan lapsia ymmärtämään, että yhteisön säännöt ovat ihmisten luomia sopimuksia."
+  },
+  {
+   "id": "ESI.4.3.3.10",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lapsia ohjataan tunnistamaan tunteitaan, toimimaan ystävällisesti ja vastuullisesti sekä ratkaisemaan rakentavasti lasten keskinäisiä ristiriitatilanteita."
+  },
+  {
+   "id": "ESI.4.3.3.11",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lasten kanssa pohditaan ystävyyttä ja toisten kunnioittamista, ilon ja pelon aiheita, tyttönä ja poikana olemiseen liittyviä oletuksia sekä oikean ja väärän erottamista."
+  },
+  {
+   "id": "ESI.4.3.3.12",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Esiopetuksen katsomuskasvatuksessa yhteisen tutustumisen kohteena ovat lapsiryhmässä läsnä olevat uskonnot ja katsomukset."
+  },
+  {
+   "id": "ESI.4.3.3.13",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Uskonnottomuutta tarkastellaan esiopetuksessa muiden katsomusten rinnalla."
+  },
+  {
+   "id": "ESI.4.3.3.14",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Katsomuskasvatus liitetään arjen asioihin, juhliin ja ajankohtaisiin tapahtumiin, joilla on uskonnollista tai katsomuksellista merkitystä."
+  },
+  {
+   "id": "ESI.4.3.3.15",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Tavoitteena on auttaa lapsia ymmärtämään ja kunnioittamaan sekä omia että toisten lasten ja perheiden erilaisia katsomuksellisia perinteitä sekä niihin liittyviä tapoja ja käsityksiä."
+  },
+  {
+   "id": "ESI.4.3.3.16",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Lapsia rohkaistaan erilaisten elämänkysymysten pohdintaan yhdessä toisten kanssa toimien."
+  },
+  {
+   "id": "ESI.4.3.3.17",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.3",
+   "text": "Samalla heidän valmiutensa ymmärtää uskontoihin ja katsomuksiin liittyviä sanoja ja käsitteitä vahvistuvat."
+  },
+  {
+   "id": "ESI.4.3.4",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Tutkin ja toimin ympäristössäni"
+  },
+  {
+   "id": "ESI.4.3.4.1",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lasten ympäristöherkkyyden ja luontosuhteen kehittymistä tuetaan tarjoamalla lapsille kokemuksia luonnossa liikkumisesta sekä sen tutkimisesta."
+  },
+  {
+   "id": "ESI.4.3.4.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia ohjataan myös havainnoimaan ympäristön teknologiaa sekä kokeilemaan ja keksimään omia ratkaisuja."
+  },
+  {
+   "id": "ESI.4.3.4.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia rohkaistaan tekemään kysymyksiä ja etsimään niihin yhdessä selityksiä."
+  },
+  {
+   "id": "ESI.4.3.4.4",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapset opettelevat vertailemaan, luokittelemaan sekä järjestämään havaintojen tai mittausten pohjalta saatuja tietoja."
+  },
+  {
+   "id": "ESI.4.3.4.5",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Heitä rohkaistaan tekemään päätelmiä ja keksimään ratkaisuja arjen ongelmiin sekä kokeilemaan ratkaisuja."
+  },
+  {
+   "id": "ESI.4.3.4.6",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opetuksessa harjoitellaan dokumentointia eri välinein sekä esittämään tuloksia eri tavoin."
+  },
+  {
+   "id": "ESI.4.3.4.7",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia innostetaan pohtimaan ja kuvailemaan matemaattisia havaintojaan erilaisissa arjen tilanteissa opettajan mallintamisen ja kielellistämisen avulla."
+  },
+  {
+   "id": "ESI.4.3.4.8",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Havaintoja harjoitellaan esittämään itse ja kuvien sekä erilaisten välineiden avulla."
+  },
+  {
+   "id": "ESI.4.3.4.9",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Toiminta suunnitellaan niin että siinä on paljon mahdollisuuksia luokitella, vertailla, asettaa järjestykseen asioita ja esineitä sekä löytää ja tuottaa säännönmukaisuuksia."
+  },
+  {
+   "id": "ESI.4.3.4.10",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opetukseen kuuluu muistia kehittäviä leikkejä ja tehtäviä."
+  },
+  {
+   "id": "ESI.4.3.4.11",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia kannustetaan myös toimintaympäristöön liittyvien ongelmanratkaisutehtävien päättelyyn ja ratkaisujen etsimiseen."
+  },
+  {
+   "id": "ESI.4.3.4.12",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia innostetaan havainnoimaan lukumääriä ympäristöstä sekä liittämään ne lukusanaan ja numeromerkkeihin taitojensa mukaan."
+  },
+  {
+   "id": "ESI.4.3.4.13",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lukumääriä vertaillaan ja tutkitaan lukumäärän muutosta käytännön esimerkkejä keksien."
+  },
+  {
+   "id": "ESI.4.3.4.14",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Erityisesti opetuksessa kiinnitetään huomiota lasten lukujonotaitojen ja nimeämisen kehittämiseen."
+  },
+  {
+   "id": "ESI.4.3.4.15",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Erilaisilla harjoituksilla tuetaan lasten tason ja tilan hahmottamista."
+  },
+  {
+   "id": "ESI.4.3.4.16",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia kannustetaan tutkimaan ja kokeilemaan 2- ja 3-ulotteisuutta sekä opettelemaan sijainti- ja suhdekäsitteitä, kuten edessä, ylhäällä ja joka toinen, esimerkiksi liikuntaleikkien avulla."
+  },
+  {
+   "id": "ESI.4.3.4.17",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lasten geometrisen ajattelun vahvistamiseksi heille järjestetään mahdollisuuksia rakenteluun, askarteluun ja muovailuun."
+  },
+  {
+   "id": "ESI.4.3.4.18",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opettajan ohjauksessa lapset tutustuvat ympäristössä oleviin muotoihin ja harjoittelevat nimeämään niitä."
+  },
+  {
+   "id": "ESI.4.3.4.19",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Esiopetuksessa kokeillaan mittaamista keholla ja eri välineillä."
+  },
+  {
+   "id": "ESI.4.3.4.20",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opetuksessa harjoitellaan ajankäsitteitä, kuten joskus, eilen ja aamulla."
+  },
+  {
+   "id": "ESI.4.3.4.21",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Aikajärjestystä pohditaan yhdessä esimerkiksi vuorokaudenaikoja havainnoimalla."
+  },
+  {
+   "id": "ESI.4.3.4.22",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Esiopetuksen ympäristökasvatus tarjoaa lapsille luontokokemuksia sekä mahdollisuuden tutkia ja tutustua kasveihin, eläimiin ja luonnon ilmiöihin."
+  },
+  {
+   "id": "ESI.4.3.4.23",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Ympäristöä havainnoidaan eri aistein sekä havaintovälineiden avulla."
+  },
+  {
+   "id": "ESI.4.3.4.24",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Havainnoista keskustellaan ja havaintotietoa harjoitellaan luokittelemaan."
+  },
+  {
+   "id": "ESI.4.3.4.25",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Samalla opetellaan luontoon liittyvien käsitteiden käyttöä ja päätelmien tekemistä sekä pohditaan syy-seuraus suhteita."
+  },
+  {
+   "id": "ESI.4.3.4.26",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lasten kanssa harjoitellaan tiedon hankintaa hakemalla yhdessä tietoa joistakin lapsia kiinnostavista asioista."
+  },
+  {
+   "id": "ESI.4.3.4.27",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opetuksessa luodaan pohjaa kestävälle elämäntavalle tutustumalla luonnonsuojeluun."
+  },
+  {
+   "id": "ESI.4.3.4.28",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia ohjataan huolehtimaan ympäristöstään ja sen viihtyisyydestä."
+  },
+  {
+   "id": "ESI.4.3.4.29",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lasten kanssa havainnoidaan ja pohditaan arjessa esiintyviä teknologisia ratkaisuja ja niiden ominaisuuksia ja toimivuutta."
+  },
+  {
+   "id": "ESI.4.3.4.30",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Opetuksessa tuodaan esille, että teknologia on ihmisen luovan toiminnan aikaansaamaa."
+  },
+  {
+   "id": "ESI.4.3.4.31",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapset tutustuvat teknologiaan keksimällä, askartelemalla ja rakentamalla itse erilaisia rakenteita ja ratkaisuja eri materiaaleja hyödyntäen."
+  },
+  {
+   "id": "ESI.4.3.4.32",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.4",
+   "text": "Lapsia kannustetaan kuvailemaan tekemiään ratkaisuja."
+  },
+  {
+   "id": "ESI.4.3.5",
+   "f": "esiopetus2014",
+   "kind": "area",
+   "grade": "K",
+   "text": "Kasvan, liikun ja kehityn"
+  },
+  {
+   "id": "ESI.4.3.5.1",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lapset saavat monipuolisia kokemuksia liikunnasta ja alkavat ymmärtää liikkumisen yhteyttä hyvinvointiin ja terveyteen."
+  },
+  {
+   "id": "ESI.4.3.5.2",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lasten kanssa tutustutaan terveelliseen ruokaan ja pohditaan sen merkitystä."
+  },
+  {
+   "id": "ESI.4.3.5.3",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lapsia ohjataan kohtuulliseen kulutukseen."
+  },
+  {
+   "id": "ESI.4.3.5.4",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Esiopetuksen tavoitteena on innostaa lapsia liikkumaan monipuolisesti ja kokemaan liikkumisen iloa."
+  },
+  {
+   "id": "ESI.4.3.5.5",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Liikkumisen ja leikkien avulla lasten yhdessä toimimisen taidot kehittyvät."
+  },
+  {
+   "id": "ESI.4.3.5.6",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Samalla heidän kehonhallintansa vahvistuu sekä heidän taitonsa hahmottaa omaan kehoaan ja sen eri osia suhteessa ympäröivään tilaan, käytettävään aikaan ja voimaan kehittyy."
+  },
+  {
+   "id": "ESI.4.3.5.7",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Esiopetuksessa harjoitellaan monipuolisesti ja säännöllisesti arkeen liittyviä motorisia perustaitoja eri ympäristöissä."
+  },
+  {
+   "id": "ESI.4.3.5.8",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Tasapainoa harjoitellaan pysähtymisiä ja harhauttamisia sisältävien leikkien avulla tai taitoradalla leikitellen."
+  },
+  {
+   "id": "ESI.4.3.5.9",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Liikkumistaitoja edistetään kierimistä, kiipeämistä, juoksua ja hyppelyjä sisältävillä harjoituksilla."
+  },
+  {
+   "id": "ESI.4.3.5.10",
+   "f": "esiopetus2014-pe",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Välineenkäsittelytaitoja harjoitellaan työntämällä ja vetämällä sekä käyttämällä monipuolisesti eri välineitä ja palloja."
+  },
+  {
+   "id": "ESI.4.3.5.11",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lisäksi lapsia innostetaan harjaannuttamaan hienomotorisia taitojaan sorminäppäryyttä ja tarkkuutta kehittävien pelien ja leikkien avulla."
+  },
+  {
+   "id": "ESI.4.3.5.12",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Ruokailutilanteista luodaan lasten kanssa mahdollisimman viihtyisiä ja lapsia ohjataan hyviin tapoihin."
+  },
+  {
+   "id": "ESI.4.3.5.13",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Suomalaisen ruoka- ja tapakulttuurin lisäksi opetuksessa tutustutaan johonkin muuhun ruoka- ja tapakulttuuriin kotien asiantuntemusta hyödyntäen."
+  },
+  {
+   "id": "ESI.4.3.5.14",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lasten kanssa tarkastellaan lapsiin kohdistuvaa mainontaa sekä pohditaan kohtuullisen kuluttamisen merkityksestä."
+  },
+  {
+   "id": "ESI.4.3.5.15",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lapsia ohjataan ymmärtämään liikunnan, levon ja hyvien ihmissuhteiden merkitystä hyvinvoinnille ja terveydelle."
+  },
+  {
+   "id": "ESI.4.3.5.16",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lasten kanssa pohditaan terveyttä ja sairauksia ja niiden syitä sekä ihmisen mahdollisuuksia vaikuttaa omaan fyysiseen terveyteensä ja mielen hyvinvointiin."
+  },
+  {
+   "id": "ESI.4.3.5.17",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Hyvistä ihmissuhteista ja niiden merkityksestä mielen hyvinvoinnille keskustellaan."
+  },
+  {
+   "id": "ESI.4.3.5.18",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Kaveruutta ja toisten huomioon ottamista sekä tunteiden tunnistamista ja hallintaa harjoitellaan arjen tilanteissa."
+  },
+  {
+   "id": "ESI.4.3.5.19",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lasten kanssa havainnoidaan nukkumisen ja liikkumisen määrää sekä mietitään niiden yhteyttä päivittäiseen virkeyteen ja hyvään oloon."
+  },
+  {
+   "id": "ESI.4.3.5.20",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Opetuksessa haetaan tietoa hygieniasta ja harjoitellaan siihen liittyviä perustaitoja osana esiopetuksen arkea."
+  },
+  {
+   "id": "ESI.4.3.5.21",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lapset saavat esiopetuksessa tietoa oikeudestaan turvalliseen elämään, arvostavaan kohteluun ja koskemattomuuteen."
+  },
+  {
+   "id": "ESI.4.3.5.22",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lasten kanssa havainnoidaan ja pohditaan arjen toimintaympäristöihin ja esiopetuksen oppimisympäristöihin liittyviä yleisimpiä fyysisiä ja psyykkisiä vaaratilanteita."
+  },
+  {
+   "id": "ESI.4.3.5.23",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Tavoitteena on tukea lasten turvallisuuden tunnetta, antaa heille valmiuksia pyytää ja hankkia apua sekä toimia turvallisesti tavallisimmissa arjen tilanteissa."
+  },
+  {
+   "id": "ESI.4.3.5.24",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Lapsia rohkaistaan hakemaan aikuisen apua esiopetuksen ongelmatilanteissa ja kiusaamista kohdatessaan sekä kertomaan huolistaan."
+  },
+  {
+   "id": "ESI.4.3.5.25",
+   "f": "esiopetus2014",
+   "kind": "standard",
+   "grade": "K",
+   "parent": "ESI.4.3.5",
+   "text": "Opetuksessa harjoitellaan lähiliikenteessä liikkumisen sääntöjä sekä turvallista toimintaa tieto- ja viestintäteknologisissa ympäristöissä ikäkaudelle sopivalla tavalla."
   }
  ]
 }

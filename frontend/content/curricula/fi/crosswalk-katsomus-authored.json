@@ -1,0 +1,717 @@
+{
+ "$comment": "fi-c1 (2026-12-24): teaching points of the preschool and kindergarten units -> the objectives and content areas of uskonto (US) and elämänkatsomustieto (ET) for grades 1-2 they teach or prepare, with a one-line why. Read by scripts/curricula/build-fi.js through vasu-fi.js addRows. Grades 3-6 have no row: their objectives ask for more than any page of the years before school. The study of one's own religion (US T1-T3) is at most prepared: no unit teaches it.",
+ "points": {
+  "K:family": {
+   "rows": [
+    {
+     "id": "US.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Teaching begins with the pupil's family; the family words and a family tree open it."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "US.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Different families and different ways to live are named contents of both subjects."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children tell about the traditions of their own family and listen to those of others."
+  },
+  "K:food-from-around-the-world": {
+   "rows": [
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People eat with spoon, chopsticks or hands: a first look at customs, not yet those near the school."
+  },
+  "K:everyone-does-it-differently": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "People eat, travel and greet in different ways: ways to live are compared."
+  },
+  "K:festivals-of-the-world": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children match symbols to the feasts of different religions and beliefs."
+  },
+  "K:special-places-of-faith": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Church, mosque and synagogue and a sign of each belong to the religions around the school."
+  },
+  "K:many-answers-to-big-questions": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Religious and non-religious families answer one question differently, and the child adds its own thought."
+  },
+  "K:big-questions": {
+   "rows": [
+    {
+     "id": "ET.1-2.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children wonder about friendship and fear, share a thought and listen to the thoughts of others."
+  },
+  "P:pictures-of-the-great": {
+   "rows": [
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children draw what they think of when they look at the sky and tell about the picture."
+  },
+  "P:saint-martin-story": {
+   "rows": [
+    {
+     "id": "US.1-2.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The man who shared his cloak is a Christian legend about helping; Martin's feast is not a Finnish school custom."
+  },
+  "K:sami-national-day": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A national day with its flag is a custom of a people in Finland too; the content needs Sami sources (SENSITIVE)."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Recognising feelings in faces and naming one's own is expressing feelings."
+  },
+  "K:what-made-me-feel": {
+   "rows": [
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what happened and how it felt, and that another may feel otherwise, expresses feelings."
+  },
+  "K:feelings-and-what-helps": {
+   "rows": [
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two children feel differently about one moment, and the child finds words for a big feeling."
+  },
+  "K:words-affect-others": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How somebody feels on hearing certain words asks for the other's place and shows what an act leads to."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling a kind act from an unkind one prepares the talk about good and right."
+  },
+  "K:everyone-learns-their-way": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Waiting for, including and never laughing at a child who learns differently is respect for a person's worth."
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What friends share and where they differ looks at friendship and at who I am."
+  },
+  "K:staying-friends": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What friends do for each other is the friendship content of the subject."
+  },
+  "K:friendship-and-other-feelings": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Friendship, love and tenderness are told apart in small stories: what friendship means."
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The words that make a new friend prepare talking about what friendship means."
+  },
+  "K:fair-for-everyone": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children judge what is fair and show how to make the other moment fair."
+  },
+  "K:things-for-everyone": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Judging \"only boys may …\" as unfair is acting justly and seeing each person's worth."
+  },
+  "K:by-accident-or-on-purpose": {
+   "rows": [
+    {
+     "id": "ET.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Whether an act was meant and how it is made good looks at one's own deeds and what follows."
+  },
+  "K:if-i-choose-this": {
+   "rows": [
+    {
+     "id": "ET.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching an act to what happens next looks at causes and consequences in daily life."
+  },
+  "K:solve-a-toy-problem": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Two friends want one toy and find a fair way: fairness in an everyday situation."
+  },
+  "K:solve-it-in-six-steps": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Weighing ideas for a problem of the group, choosing one and checking it shows how people live together."
+  },
+  "K:helping-others": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Helping a younger child or an animal shelter is responsibility for others."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "How a rule helps everybody is what the subject asks about the meaning of a rule."
+  },
+  "K:kita-group-rules": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling the rules of the day and agreeing on a new one studies what a rule is."
+  },
+  "K:rules-at-home-school-street": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Which rule belongs at home, at school or in the street studies rules in daily places."
+  },
+  "K:class-vote": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "One vote each and keeping to the result prepares understanding how people live together."
+  },
+  "K:children-conference": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Deciding together and keeping to what was agreed is a basis of living together."
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A first look at the rights of the child is named in both subjects."
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Listening with respect and waiting for one's turn are the talk skills the subject begins with."
+  },
+  "K:opinions-i-hear": {
+   "rows": [
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children give their opinion, hear those of others and give a reason."
+  },
+  "K:opinion-favorite-why": {
+   "rows": [
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saying what one likes best and why gives a reason for one's own opinion."
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "\"I feel … because …\" said so that others hear prepares clear expression of oneself."
+  },
+  "K:good-for-tomorrow": {
+   "rows": [
+    {
+     "id": "ET.1-2.S4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "What helps and what harms the earth looks at what one's own acts do to it."
+  },
+  "K:recycling": {
+   "rows": [
+    {
+     "id": "ET.1-2.S4",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Putting things into the right bin is one act of responsibility; the reason is only touched."
+  },
+  "K:caring-for-animals": {
+   "rows": [
+    {
+     "id": "ET.1-2.T9",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The gentle way with small animals respects nature."
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "ET.1-2.T9",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Do not disturb, do not destroy and leave no litter is respect for nature."
+  },
+  "K:nature-with-all-senses": {
+   "rows": [
+    {
+     "id": "ET.1-2.S4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Telling what was one's finest find outside is a meaningful experience of nature."
+  },
+  "K:human-life-cycle": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The stages of a life from baby to old age prepare questions about birth and death."
+  },
+  "K:baby-in-the-belly": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Knowing how a baby grows and is born prepares talk about birth and the respect for life."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Drawing oneself and one's favourite things prepares the question \"Kuka minä olen?\"."
+  },
+  "K:i-can": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming what one is good at and what one is learning prepares seeing oneself as one of a kind."
+  }
+ }
+}

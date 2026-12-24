@@ -3,6 +3,21 @@
  * The Finnish registry (Daily Teaching System, Part 2): the Perusopetuksen opetussuunnitelman perusteet 2014 — the
  * objectives of instruction (tavoitteet, T1 …) and the content areas (sisältöalueet, S1 …) of mathematics, Finnish
  * language and literature, environmental studies and visual arts, for vuosiluokat 1–2 and 3–6.
+ * (2026-12-24, fi-c1) also uskonto and elämänkatsomustieto, and the preschool bands: Varhaiskasvatussuunnitelman perusteet
+ * 2022 (P) and Esiopetuksen opetussuunnitelman perusteet 2014 (K), read by scripts/curricula/vasu-fi.js (see there which
+ * lines are objectives and which edition is in force). Their crosswalks are written by hand in files of their own
+ * (crosswalk-preschool-authored.json, crosswalk-katsomus-authored.json); the rows are added after a point's earlier rows.
+ *
+ * USKONTO AND ELÄMÄNKATSOMUSTIETO ARE OWED, as KRLE is in the Norwegian registry: every Finnish pupil has one of the two
+ * from 1. luokka, and both are world subjects (families, feasts, right and wrong, the rights of the child, living together,
+ * care for nature). The core curriculum sets one list of objectives and content areas for uskonto and repeats it for each
+ * of its religions; that common list is read (the builder checks that it is the same in all). What a lesson of the site may
+ * teach is what every child of a mixed class can learn; an objective on the practice of the pupil's own religion is for the
+ * planners to rule out with a reason. YHTEISKUNTAOPPI AND HISTORIA ARE NOT OWED: the document itself heads yhteiskuntaoppi
+ * "vuosiluokilla 4–6" (the service files the goals of both under the unit 3–6), and history builds on it; neither reaches
+ * 3. luokka. Money, work, home region and rules reach P–3 through esiopetus, matematiikka, ympäristöoppi and
+ * elämänkatsomustieto. Also not registered: the transversal competences L1–L7 (every objective of a subject carries them; they are no
+ * objectives of their own), the A1 language, suomi toisena kielenä, musiikki, käsityö and liikunta (not the site's subjects).
  *
  *   node scripts/curricula/build-fi.js            → frontend/content/curricula/fi/framework.json (+ crosswalk.json when
  *                                                   crosswalk-authored.json exists)
@@ -25,7 +40,7 @@
 'use strict';
 const { sha256, crosswalkFromAuthored, writeRegistry, fetchRaw } = require('./lib.js');
 const REG = 'fi';
-const ACCESSED = '2026-11-11';
+const ACCESSED = '2026-12-24';
 const ID = 419550;
 const URL = 'https://eperusteet.opintopolku.fi/eperusteet-service/api/external/peruste/' + ID;
 const SUBJECTS = [
@@ -33,8 +48,12 @@ const SUBJECTS = [
   { key: 'ops2014-aidinkieli', letter: 'AI', name: 'Äidinkieli ja kirjallisuus', syllabus: 'Suomen kieli ja kirjallisuus', subject: 'ela' },
   { key: 'ops2014-ymparistooppi', letter: 'YM', name: 'Ympäristöoppi', subject: 'science-social' },
   { key: 'ops2014-kuvataide', letter: 'KU', name: 'Kuvataide', subject: 'arts' },
+  { key: 'ops2014-uskonto', letter: 'US', name: 'Uskonto', subject: 'social', sameInAll: true },
+  { key: 'ops2014-elamankatsomustieto', letter: 'ET', name: 'Elämänkatsomustieto', subject: 'social' },
 ];
-const ent = (s) => String(s || '').replace(/­/g, '').replace(/&shy;/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&ndash;/g, '–').replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)));
+const ent = (s) => String(s || '').replace(/­/g, '').replace(/&shy;/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&ndash;/g, '–').replace(/&rdquo;/g, '”').replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)));
+const day = (ms) => new Date(ms).toLocaleDateString('sv-SE', { timeZone: 'Europe/Helsinki' });   // the service stores the midnight of Finland
+const AMENDED = 'OPH-6013-2026 (11 September 2026)';
 const txt = (s) => ent(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
 (async () => {
@@ -49,6 +68,8 @@ const txt = (s) => ent(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g,
     let sub = po.oppiaineet.find((o) => o.nimi && o.nimi.fi === s.name);
     if (sub && s.syllabus) sub = (sub.oppimaarat || []).find((o) => o.nimi && o.nimi.fi === s.syllabus);
     if (!sub) { problems.push(s.key + ': the subject "' + (s.syllabus || s.name) + '" was not found'); continue; }
+    const goalsOf = (o) => JSON.stringify(['1-2', '3-6'].map((band) => { const v = (o.vuosiluokkakokonaisuudet || []).find((x) => units.get(String(x._vuosiluokkaKokonaisuus)) === band) || {}; return [(v.tavoitteet || []).map((t) => txt((t.tavoite || {}).fi).replace(/oppila(sta|ita|s)/g, 'oppilas').replace(/ sekä /g, ' ja ')).sort(), (v.sisaltoalueet || []).map((c) => txt((c.nimi || {}).fi).replace(/:$/, '')).sort()]; }));
+    if (s.sameInAll) for (const o of sub.oppimaarat || []) if (goalsOf(o) !== goalsOf(sub)) problems.push(s.key + ': ' + o.nimi.fi + ' has other objectives than the common list');
     let goals = 0, contents = 0;
     for (const band of ['1-2', '3-6']) {
       const v = (sub.vuosiluokkakokonaisuudet || []).find((x) => units.get(String(x._vuosiluokkaKokonaisuus)) === band);
@@ -80,18 +101,24 @@ const txt = (s) => ent(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g,
       goals += gs.length; contents += cs.length;
     }
     frameworks.push({ key: s.key, short: 'OPS 2014', subject: s.subject, title: 'Perusopetuksen opetussuunnitelman perusteet 2014: ' + (s.syllabus || s.name), publisher: 'Opetushallitus', year: '2014', officialDocument: 'https://eperusteet.opintopolku.fi/#/fi/perusopetus/' + ID + '/tiedot', readFrom: URL, accessed: ACCESSED, sha256: sha256(buf),
-      version: 'Määräys ' + doc.diaarinumero + ', valid from ' + new Date(doc.voimassaoloAlkaa).toISOString().slice(0, 10) + ' according to the service (the date of the order; schools took it into use later)' + '; the service\'s publication of ' + new Date(doc.viimeisinJulkaisuAika || doc.muokattu).toISOString().slice(0, 10), band: 'units of grades: vuosiluokat 1–2 and 3–6',
+      version: 'Määräys ' + doc.diaarinumero + ', in force since ' + day(doc.voimassaoloAlkaa) + ' (taken into use in grades 1–6 on 2016-08-01), with the amendments up to ' + AMENDED + '; the service\'s publication of ' + day(doc.viimeisinJulkaisuAika || doc.muokattu), band: 'units of grades: vuosiluokat 1–2 and 3–6',
       ids: 'T (tavoite) and S (sisältöalue) with their numbers are the curriculum\'s own; the subject letters and the band are this registry\'s', citation: 'Perusopetuksen opetussuunnitelman perusteet 2014. Opetushallitus. Määräykset ja ohjeet 2014:96.',
       checkedAgainstPdf: goals + ' objectives and ' + contents + ' content areas read; numbered without a gap in each unit; every objective names content areas of its own unit' });
   }
+  // the preschool bands, after the school subjects
+  const pre = require('./vasu-fi.js');
+  const early = await pre.preschool(problems);
+  frameworks.push(...early.frameworks); nodes.push(...early.nodes);
   const seen = new Set();
   for (const n of nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); if (!n.text || n.text.length < 5) problems.push(n.id + ': no wording'); if (/<|&[a-z]+;/.test(n.text)) problems.push(n.id + ': markup is left in the wording'); }
   if (process.argv.includes('--list')) for (const n of nodes) console.log((n.kind === 'area' ? '' : '    ') + n.id + ' [' + n.grade + ']  ' + n.text);
   const cw = crosswalkFromAuthored(REG, nodes);
   problems.push(...cw.problems);
+  const katsomus = pre.addRows('crosswalk-katsomus-authored.json', ['ops2014-uskonto', 'ops2014-elamankatsomustieto'], cw.rows, nodes, problems);
+  const preschool = pre.addRows('crosswalk-preschool-authored.json', pre.KEYS, cw.rows, nodes, problems);
   for (const m of problems.slice(0, 50)) console.log('FAIL  ' + m);
   const framework = { $comment: 'GENERATED by scripts/curricula/build-fi.js from the Finnish National Agency for Education\'s ePerusteet service (the document named under `frameworks`). The wording of every node is the core curriculum\'s own; it is stored for reference and is never shown to a visitor as a quotation. Do not edit by hand.', locale: 'fi', country: 'FI', frameworks, nodes };
-  const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-fi.js from crosswalk-authored.json (written from the official text by reviewers who teach vuosiluokat 1–3 in Finland): every teaching point → the objectives and content areas it teaches, prepares or extends. The core curriculum places content in units of grades, never in a single year.', locale: 'fi', points: cw.rows } : null;
+  const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-fi.js from crosswalk-authored.json (written from the official text by reviewers who teach vuosiluokat 1–3 in Finland): every teaching point → the objectives and content areas it teaches, prepares or extends. The core curriculum places content in units of grades, never in a single year. The rows to uskonto and elämänkatsomustieto and to the preschool documents (grades P and K) come from crosswalk-katsomus-authored.json and crosswalk-preschool-authored.json and stand after the others; `noneSchool` = the point has no counterpart in the other school subjects.', locale: 'fi', points: cw.rows } : null;
   let diff = 0;
   if (!problems.length) diff = writeRegistry(REG, framework, crosswalk, process.argv.includes('--check'));
   const by = {};
@@ -99,5 +126,6 @@ const txt = (s) => ent(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g,
   console.log('fi framework: ' + nodes.length + ' nodes (' + Object.entries(by).map(([k, v]) => k + ' ' + v).join(', ') + ')');
   for (const f of frameworks) console.log('  ' + f.key + ': ' + f.checkedAgainstPdf + ' — ' + f.version);
   console.log(cw.rows ? 'fi crosswalk: ' + cw.authored + ' points mapped, ' + cw.none + ' with no counterpart' : 'fi: no crosswalk yet');
+  for (const [k, c] of [['uskonto + elämänkatsomustieto', katsomus], ['Vasu + esiopetus', preschool]]) console.log('fi crosswalk ' + k + ': ' + c.points + ' points with ' + c.rows + ' rows (' + c.teaches + ' teaches, ' + c.prepares + ' prepares)');
   if (problems.length || diff) { console.log((problems.length + diff) + ' problem(s)'); process.exit(1); }
 })().catch((e) => { console.error(e.message); process.exit(1); });

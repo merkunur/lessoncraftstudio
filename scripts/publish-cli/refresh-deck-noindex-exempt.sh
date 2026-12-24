@@ -43,6 +43,10 @@ log() { echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) refresh-deck-noindex-exempt: $*"; }
 
 cd "$REPO"
 
+# 0. robots.txt (2026-12-24): closes the noindex worksheet copies to Googlebot and Bingbot, from the published decks.
+#    Written only when no page for search is closed; on any failure the earlier file stays.
+if out=$(node "$REPO/scripts/seo/build-robots.js" --out=/var/www/lcs-media/seo/robots.txt 2>&1); then log "robots: $(echo "$out" | head -1)"; else log "WARN robots.txt not renewed: $(echo "$out" | tail -1)"; fi
+
 # 1. regenerate to a STAGING path — never straight over the live map, so a failed
 #    generation cannot leave nginx including a truncated file.
 node "$GEN" --out="$STAGE" >/dev/null

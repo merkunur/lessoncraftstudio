@@ -63,6 +63,7 @@ req 'location /_next/image'                    '/_next/image carve-out location'
 req 'location /mini-tools/'                    '/mini-tools/ location (activity previews)' "$REPO/scripts/studio/patch-nginx-minitools-static.py"
 req 'limit_req_zone .*zone=lcsperip'           'lcsperip rate-limit zone (bot defense)'    "$REPO/scripts/publish-cli/patch-nginx-bot-limits.py"
 req 'limit_req_zone .*zone=lcsasset'           'lcsasset rate-limit zone (asset fan-out)'  "$REPO/scripts/studio/patch-nginx-studio-limits.py"
+req 'location = /robots.txt'                  '/robots.txt from the built file (hidden copies closed)' "$REPO/scripts/publish-cli/patch-nginx-robots.py"
 req '@next_static_miss'                        '_next/static 404-no-store handler (§A.14.11)'
 
 # The carve-out must actually use the generous zone (a location without the

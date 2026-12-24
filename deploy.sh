@@ -482,6 +482,7 @@ node /opt/lessoncraftstudio/scripts/verify-hub-type-rows.js --expect=docs/worksh
 # before), the static-landing port in sync. Static, poison-tested.
 node /opt/lessoncraftstudio/scripts/verify-sitemap-integrity.js --poison || { echo "ERROR: the sitemap would carry a duplicate topic URL or one-way hreflang — see scripts/verify-sitemap-integrity.js"; exit 1; }
 # The judge of the post-flip sitemap URL check (noindex / redirect / status / canonical), both directions. Pure.
+node /opt/lessoncraftstudio/scripts/seo/build-robots.js --self-test > /dev/null || { echo "ERROR: scripts/seo/build-robots.js --self-test failed"; exit 1; }
 node /opt/lessoncraftstudio/scripts/seo/check-sitemap-urls.js --self-test > /dev/null || { echo "ERROR: scripts/seo/check-sitemap-urls.js --self-test failed"; exit 1; }
 
 # Guard: a `font:` shorthand with an UNQUOTED family whose identifier starts with a
@@ -1115,6 +1116,9 @@ if [ -d /var/cache/nginx/lcs-sitemaps ]; then
   find /var/cache/nginx/lcs-sitemaps -type f -delete 2>/dev/null || true
   echo "Sitemap cache emptied (filled again from the new release on the next request)"
 fi
+# robots.txt closes the noindex worksheet copies to Googlebot and Bingbot (2026-12-24). It is built from the published decks,
+# so it follows every publish; it is written only when no page for search is closed, else the old file stays.
+node /opt/lessoncraftstudio/scripts/seo/build-robots.js --out=/var/www/lcs-media/seo/robots.txt || echo "   WARN: robots.txt not renewed, the earlier file stays: see the line above"
 echo ""
 echo "Deployment complete!"
 echo ""

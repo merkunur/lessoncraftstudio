@@ -33,6 +33,8 @@
    the pack. Nobody edits `scripts/worksheet-gen` or `scripts/makers` while it is built and checked. A browser timeout in a gate is a finding.
 **Held until a member of the group has read them:** 15 pages about Sami life and the minorities (`stage-p/HELD-MINORITIES.md`). Three LK20 goals on
 this are taught by research lessons (G2-149, G3-168, G3-169): the class takes its answers from Sami sources.
+**Server state 24 December:** replaced page versions of round 20 to 23 deleted (34,180 folders). Replaced versions of older rounds (about 66,000 pages)
+still stand; deleting them waits for the owner's word. `/var/www/lcs-media/backups/makers-pointers-before-release.tgz` can go after 31 December.
 **Tracking (Part 9)** is live; open for the owner: the live walk with their own account (PART-9 §9 step 5).
 
 7. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →

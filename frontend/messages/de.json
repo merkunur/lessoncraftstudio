@@ -1044,7 +1044,7 @@
   "topicPage": {
     "meta": {
       "title": "{topic}-Arbeitsblätter",
-      "description": "Kostenlose {topic}-Arbeitsblätter und druckbare PDFs. Interaktive Aktivitäten für die frühe Kindheit."
+      "description": "{topic}: Arbeitsblätter als PDF zum Ausdrucken oder zum Üben am Bildschirm, vom Kindergarten bis Klasse 3."
     },
     "heading": {
       "exerciseType": "{topic}-Arbeitsblätter",
@@ -1052,9 +1052,9 @@
       "educationalLevel": "Arbeitsblätter für {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Hier finden Sie {topic}-Arbeitsblätter, sobald wir sie hinzufügen} =1 {Hier ist 1 {topic}-Arbeitsblatt} other {Hier sind # {topic}-Arbeitsblätter}}, jedes als PDF zum Ausdrucken und mit einem kostenlosen Konto online im Browser spielbar. Sie bieten Lehrkräften von der Vorschule bis Klasse 3 eine schnelle Möglichkeit ohne Vorbereitung, {topic} im Unterricht oder zu Hause zu üben, jedes Blatt kommt mit einem Lösungsbogen, und der ganze Satz ist in allen 11 Sprachen verfügbar, in denen wir veröffentlichen. Nutzen Sie sie als Aufwärmübung für die ganze Klasse, in Kleingruppen-Rotationen oder als Übung für zu Hause, die {topic}-Fertigkeiten im eigenen Tempo jedes Kindes aufbaut, und kombinieren Sie die interaktive Version mit dem Ausdruck, damit Kinder erst sofortige Rückmeldung und danach ruhige Festigung bekommen.",
-      "theme": "{count, plural, =0 {Arbeitsblätter mit {topic}-Motiven erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 Arbeitsblatt mit {topic}-Motiven} other {Diese Seite sammelt # Arbeitsblätter mit {topic}-Motiven}} für Vorschule bis Klasse 3 — Zähl-, Sortier-, Zuordnungs- und Erstlese-Aufgaben, die alle dieselben freundlichen {topic}-Bilder teilen. Jedes lässt sich mit einem kostenlosen Konto ausdrucken und online spielen, kommt mit einem Lösungsbogen und ist in allen 11 Sprachen verfügbar, die wir unterstützen. Weil die {topic}-Bilder über die Aktivitäten hinweg gleich bleiben, konzentrieren sich Kinder auf die Fertigkeit, statt jedes Mal einen neuen Kontext zu entschlüsseln, was den Satz praktisch für leistungsgemischte Gruppen und für Lernende macht, die noch die Unterrichtssprache aufbauen.",
-      "educationalLevel": "{count, plural, =0 {Arbeitsblätter für {topic} erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 Arbeitsblatt für {topic}} other {Diese Seite versammelt # Arbeitsblätter für {topic}}}, von erster Mathematik über Phonik bis Wortschatz auf dem passenden Anspruchsniveau. Jedes ist ein druckbares PDF mit passender Online-Aktivität und einem Lösungsbogen, und alle sind in den 11 Sprachen verfügbar, in denen wir veröffentlichen. Alles hier ist auf {topic} abgestimmt, sodass Sie es austeilen können in dem Wissen, dass der Anspruch bereits passt, und zu einem leichteren oder schwereren Thema greifen, wenn ein Kind einen anderen Schritt braucht."
+      "exerciseType": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter unter der Überschrift „{topic}“} =1 {Hier finden Sie 1 Arbeitsblatt unter der Überschrift „{topic}“} other {Hier finden Sie # Arbeitsblätter unter der Überschrift „{topic}“}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Mit den Blättern üben die Kinder dasselbe, mit anderen Bildern und auf verschiedenen Niveaus. Bearbeiten Sie zuerst ein leichtes Blatt gemeinsam, damit alle die Aufgabe verstehen. Danach arbeitet jedes Kind auf seinem Niveau weiter.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei.",
+      "theme": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter zum Thema „{topic}“} =1 {Hier finden Sie 1 Arbeitsblatt zum Thema „{topic}“} other {Hier finden Sie # Arbeitsblätter zum Thema „{topic}“}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Die Bilder gehören zum selben Thema, die Aufgaben sind verschieden: zählen, sortieren, zuordnen und erste Wörter lesen. So arbeitet die ganze Gruppe an einem Thema, jedes Kind auf seinem Niveau.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei.",
+      "educationalLevel": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter für {topic}} =1 {Hier finden Sie 1 Arbeitsblatt für {topic}} other {Hier finden Sie # Arbeitsblätter für {topic}}}{count, plural, =1 {} other {, unter anderem für Mathematik und Lesen}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Wählen Sie ein leichteres oder schwierigeres Blatt, wenn ein Kind es braucht.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei."
     },
     "decksCount": "{count, plural, =0 {Noch keine Arbeitsblätter} =1 {1 Arbeitsblatt} other {# Arbeitsblätter}}",
     "deckCard": {
@@ -1073,29 +1073,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-Arbeitsblätter für {secondary} erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 {primary}-Arbeitsblatt für {secondary}} other {Diese Seite vereint # {primary}-Arbeitsblätter für {secondary}}}. Jedes ist ein druckbares PDF mit passender Online-Aktivität und einem Lösungsbogen, gemacht für Vorschule bis Klasse 3 und verfügbar in allen 11 Sprachen, in denen LessonCraftStudio veröffentlicht. {primary} mit {secondary} zu kombinieren grenzt den ganzen Katalog auf die Arbeitsblätter ein, die zu beidem zugleich passen, sodass Sie die Aufgabe in einem Schritt auf das Niveau und die Interessen Ihrer Klasse abstimmen können — praktisch, um eine fokussierte Stunde zu planen, innerhalb einer gemischten Gruppe zu differenzieren oder schnellen Kindern etwas zu geben, das noch zur Stunde gehört.",
+      "intro": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter unter den Überschriften „{primary}“ und „{secondary}“} =1 {Hier finden Sie 1 Arbeitsblatt unter den Überschriften „{primary}“ und „{secondary}“} other {Hier finden Sie # Arbeitsblätter unter den Überschriften „{primary}“ und „{secondary}“}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm. Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-Arbeitsblätter für {secondary} erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 {primary}-Arbeitsblatt für {secondary}} other {Diese Seite vereint # {primary}-Arbeitsblätter für {secondary}}}. Jedes ist ein druckbares PDF mit passender Online-Aktivität und einem Lösungsbogen, gemacht für Vorschule bis Klasse 3 und verfügbar in allen 11 Sprachen, in denen LessonCraftStudio veröffentlicht. Das Thema {primary} mit der Stufe {secondary} zu verbinden grenzt den Katalog auf Aktivitäten ein, die zu Interesse und Niveau zugleich passen — praktisch, um eine Stunde zu planen, die Ihre Klasse wiedererkennt und auch bewältigen kann, oder um schnellen Kindern etwas zu geben, das noch zur Stunde gehört.",
-        "typeTheme": "{count, plural, =0 {{secondary}-Arbeitsblätter rund um {primary} erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 {secondary}-Arbeitsblatt rund um {primary}} other {Diese Seite vereint # {secondary}-Arbeitsblätter rund um {primary}}}. Jedes ist ein druckbares PDF mit passender Online-Aktivität und einem Lösungsbogen, gemacht für Vorschule bis Klasse 3 und verfügbar in allen 11 Sprachen, in denen LessonCraftStudio veröffentlicht. Die Aufgabenart {secondary} an das Thema {primary} zu binden hält die Übung stetig, während der Kontext motivierend bleibt — nützlich, um eine Fertigkeit anhand eines Themas zu üben, das Ihrer Klasse am Herzen liegt, oder um innerhalb einer gemischten Gruppe zu differenzieren.",
-        "typeLevel": "{count, plural, =0 {{secondary}-Arbeitsblätter für {primary} erscheinen hier, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 {secondary}-Arbeitsblatt für {primary}} other {Diese Seite vereint # {secondary}-Arbeitsblätter für {primary}}}. Jedes ist ein druckbares PDF mit passender Online-Aktivität und einem Lösungsbogen, gemacht für Vorschule bis Klasse 3 und verfügbar in allen 11 Sprachen, in denen LessonCraftStudio veröffentlicht. Die Aufgabenform {secondary} auf die Stufe {primary} abzustimmen hält die Herausforderung genau dort, wo Ihre Klasse steht — schnell zuzuteilen für gezieltes Üben, Wiederholung oder ein schnelles Kind, das eine Steigerung braucht."
+        "themeLevel": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter zum Thema „{primary}“ für {secondary}} =1 {Hier finden Sie 1 Arbeitsblatt zum Thema „{primary}“ für {secondary}} other {Hier finden Sie # Arbeitsblätter zum Thema „{primary}“ für {secondary}}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Alle Blätter gehören zum selben Thema und zur selben Stufe. So lässt sich leicht eine Stunde oder eine Themenwoche zusammenstellen.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei.",
+        "typeTheme": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter unter der Überschrift „{secondary}“ zum Thema „{primary}“} =1 {Hier finden Sie 1 Arbeitsblatt unter der Überschrift „{secondary}“ zum Thema „{primary}“} other {Hier finden Sie # Arbeitsblätter unter der Überschrift „{secondary}“ zum Thema „{primary}“}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Die Kinder üben dasselbe mehrmals, mit Bildern zu einem Thema, das sie kennen.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei.",
+        "typeLevel": "{count, plural, =0 {Hier sammeln wir Arbeitsblätter für {primary} unter der Überschrift „{secondary}“} =1 {Hier finden Sie 1 Arbeitsblatt für {primary} unter der Überschrift „{secondary}“} other {Hier finden Sie # Arbeitsblätter für {primary} unter der Überschrift „{secondary}“}}. Zum Ausdrucken als PDF oder, mit einem kostenlosen Konto, zum Üben am Bildschirm.{count, plural, =1 {} other { Sie eignen sich zum gemeinsamen Üben, zum Wiederholen oder als Zusatzaufgabe für Kinder, die früher fertig sind.}} Gibt es nur eine richtige Antwort, ist ein Lösungsblatt dabei."
       },
       "meta": {
-        "themeLevel": "Kostenlose druckbare und interaktive Arbeitsblätter zu {theme} für {level}: PDFs zum Ausdrucken plus Online-Übungen für Kita und Grundschule.",
-        "themeType": "Kostenlose druckbare und interaktive {type}-Arbeitsblätter mit {theme}-Motiven: PDFs zum Ausdrucken plus Online-Übungen für Kita und Grundschule.",
-        "levelType": "Kostenlose druckbare und interaktive {type}-Arbeitsblätter für {level}: PDFs zum Ausdrucken plus Online-Übungen für Kita und Grundschule.",
-        "themeLevelShort": "Kostenlose Arbeitsblätter zu {theme} für {level} — druckbare PDFs plus interaktive Online-Übungen für die Grundschule.",
-        "themeTypeShort": "Kostenlose {type}-Arbeitsblätter mit {theme}-Motiven — druckbare PDFs plus interaktive Online-Übungen für die Grundschule.",
-        "levelTypeShort": "Kostenlose {type}-Arbeitsblätter für {level} — druckbare PDFs plus interaktive Online-Übungen für die Grundschule."
+        "themeLevel": "Arbeitsblätter zum Thema „{theme}“ für {level}: als PDF ausdrucken oder mit einem kostenlosen Konto am Bildschirm üben. Für Schule und Zuhause.",
+        "themeType": "{type}, Thema „{theme}“: Arbeitsblätter als PDF ausdrucken oder mit einem kostenlosen Konto am Bildschirm üben. Für Schule und Zuhause.",
+        "levelType": "{type} für {level}: Arbeitsblätter als PDF ausdrucken oder mit einem kostenlosen Konto am Bildschirm üben. Für Schule und Zuhause.",
+        "themeLevelShort": "Arbeitsblätter zum Thema „{theme}“ für {level}: zum Ausdrucken oder für den Bildschirm.",
+        "themeTypeShort": "{type}, Thema „{theme}“: Arbeitsblätter zum Ausdrucken oder für den Bildschirm.",
+        "levelTypeShort": "{type} für {level}: Arbeitsblätter zum Ausdrucken oder für den Bildschirm."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} in anderen Sprachen",
+      "sameAxisKeyOtherLocales": "{topic}: andere Sprachen",
       "relatedTopics": {
         "exerciseType": "Andere Übungstypen",
         "theme": "Andere Themen",
         "educationalLevel": "Andere Altersgruppen"
       },
-      "otherAges": "{topic} für andere Altersgruppen",
+      "otherAges": "{topic}: andere Altersstufen",
       "catalogHighlights": "Mehr aus dem Katalog",
       "aria": {
         "languageBadge": "Sprache: {label}"
@@ -3135,20 +3135,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Welche Arbeitsblätter sind auf dieser {topic}-Seite?",
-        "a1": "{count, plural, =0 {Diese Seite sammelt jedes {topic}-Arbeitsblatt, sobald wir es veröffentlichen} =1 {Auf dieser Seite gibt es 1 {topic}-Arbeitsblatt — ein druckbares PDF plus eine Online-Version} other {Auf dieser Seite gibt es # {topic}-Arbeitsblätter, jedes mit einem druckbaren PDF, einem Lösungsbogen und einer Online-Version}}.",
-        "q2": "Sind diese {topic}-Arbeitsblätter kostenlos?",
+        "q1": "Was gibt es auf der Seite „{topic}“?",
+        "a1": "{count, plural, =0 {Wir stellen die Arbeitsblätter hier ein, sobald sie fertig sind} =1 {1 Arbeitsblatt, zum Ausdrucken als PDF oder zum Üben am Bildschirm} other {# Arbeitsblätter, zum Ausdrucken als PDF oder zum Üben am Bildschirm}}.",
+        "q2": "Sind die Arbeitsblätter kostenlos?",
         "a2": "Ja, mit einem kostenlosen Konto: 10 Nutzungen pro Tag am Bildschirm und 1 PDF-Download pro Monat. Das Konto ist in Sekunden erstellt, ganz ohne Kreditkarte.",
         "q3": "Für welche Altersgruppen und Sprachen sind sie gedacht?",
-        "a3": "Sie sind für Kinder von der Vorschule bis Klasse 3 (etwa 4 bis 8 Jahre) gemacht und in allen 11 Sprachen verfügbar, in denen LessonCraftStudio veröffentlicht, was sie praktisch für zweisprachige und internationale Klassen macht."
+        "a3": "Sie sind für Kinder vom Kindergarten bis Klasse 3 gemacht (etwa 3 bis 9 Jahre). LessonCraftStudio bietet Arbeitsblätter in 11 Sprachen, das ist praktisch in mehrsprachigen Gruppen."
       },
       "intersection": {
-        "q1": "Was ist auf dieser Seite zu {primary} und {secondary}?",
-        "a1": "{count, plural, =0 {Diese Seite versammelt {primary}-Arbeitsblätter für {secondary}, sobald wir sie veröffentlichen} =1 {Auf dieser Seite gibt es 1 {primary}-Arbeitsblatt für {secondary}, mit einem druckbaren PDF und einer Online-Version} other {Auf dieser Seite gibt es # {primary}-Arbeitsblätter für {secondary}, jedes mit einem druckbaren PDF, einem Lösungsbogen und einer Online-Version}}.",
-        "q2": "Sind diese {primary}-Arbeitsblätter für {secondary} kostenlos?",
+        "q1": "Was gibt es auf der Seite „{primary} · {secondary}“?",
+        "a1": "{count, plural, =0 {Wir stellen die Arbeitsblätter hier ein, sobald sie fertig sind} =1 {1 Arbeitsblatt, zum Ausdrucken als PDF oder zum Üben am Bildschirm} other {# Arbeitsblätter, zum Ausdrucken als PDF oder zum Üben am Bildschirm}}.",
+        "q2": "Sind die Arbeitsblätter kostenlos?",
         "a2": "Ja, mit einem kostenlosen Konto: 10 Nutzungen pro Tag am Bildschirm und 1 PDF-Download pro Monat. Das Konto ist in Sekunden erstellt, ganz ohne Kreditkarte.",
         "q3": "Für welche Altersgruppen und Sprachen sind sie gedacht?",
-        "a3": "Sie passen zu Kindern von der Vorschule bis Klasse 3 (etwa 4 bis 8 Jahre) und sind in allen 11 Sprachen verfügbar, in denen wir veröffentlichen."
+        "a3": "Sie sind für Kinder vom Kindergarten bis Klasse 3 gemacht (etwa 3 bis 9 Jahre). LessonCraftStudio bietet Arbeitsblätter in 11 Sprachen, das ist praktisch in mehrsprachigen Gruppen."
       },
       "activity": {
         "q1": "Was vermittelt die Aktivität {title}?",

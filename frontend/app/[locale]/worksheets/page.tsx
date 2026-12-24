@@ -580,7 +580,7 @@ export default async function AllWorksheetsPage({
     .map((key) => ({
       key,
       label: getAxisName('exercise-type', key, locale) || key,
-      href: `/${locale}/topic/${getAxisSlug('exercise-type', key, locale) || key}/`,
+      href: `/${locale}/topic/${getAxisSlug('exercise-type', key, locale) || key}`, // no slash at the end: that address is a redirect
     }))
     .filter((x) => Boolean(x.label))
     .sort((a, b) => a.label.localeCompare(b.label, locale));

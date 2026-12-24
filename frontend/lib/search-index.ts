@@ -142,7 +142,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
         type: "activity",
         locale: loc,
         label: title,
-        url: `/${loc}/activities/${slug}/`,
+        url: `/${loc}/activities/${slug}`,
         hint: [displayCode(a.alignment), gradeLabel, strandLabel].filter(Boolean).join(' · '),
       });
     }

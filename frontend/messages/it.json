@@ -1177,7 +1177,7 @@
   "topicPage": {
     "meta": {
       "title": "Schede di {topic}",
-      "description": "Schede di {topic} gratuite e PDF stampabili. Attività interattive per la scuola dell'infanzia."
+      "description": "{topic}: schede da stampare in PDF o da fare sullo schermo, dalla scuola dell’infanzia alla classe terza."
     },
     "heading": {
       "exerciseType": "Schede di {topic}",
@@ -1185,9 +1185,9 @@
       "educationalLevel": "Schede per {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Qui troverai le schede di {topic} man mano che le aggiungiamo} =1 {Ecco 1 scheda di {topic}} other {Ecco # schede di {topic}}}, tutte da stampare in PDF e da giocare online nel browser con un account gratuito. Offrono agli insegnanti dell'infanzia e della primaria un modo rapido e senza preparazione per esercitarsi con {topic} in classe o a casa, ogni scheda è accompagnata dalle soluzioni e l'intera raccolta è disponibile in tutte le 11 lingue in cui pubblichiamo. Usale per il riscaldamento con tutta la classe, per i turni in piccoli gruppi o come esercizio da portare a casa, così ogni bambino sviluppa le competenze su {topic} al proprio ritmo: abbina la versione interattiva a quella stampabile, perché i bambini ricevano prima un riscontro immediato e poi consolidino in tranquillità.",
-      "theme": "{count, plural, =0 {Le schede a tema {topic} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda a tema {topic}} other {Questa pagina raccoglie # schede a tema {topic}}} per l'infanzia e le classi prima-terza — contare, classificare, abbinare e attività di prima lettura, tutte con le stesse simpatiche immagini a tema {topic}. Ognuna si stampa e si gioca online con un account gratuito, è accompagnata dalle soluzioni ed è pronta in tutte le 11 lingue che supportiamo. Poiché le immagini di {topic} restano le stesse in ogni attività, i bambini si concentrano sulla competenza invece di decifrare ogni volta un contesto nuovo, il che rende la raccolta comoda per i gruppi a livelli misti e per chi sta ancora imparando la lingua della classe.",
-      "educationalLevel": "{count, plural, =0 {Le schede per {topic} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda per {topic}} other {Questa pagina raccoglie # schede per {topic}}}, che spaziano dalla prima matematica alla fonetica e al vocabolario, con il giusto livello di difficoltà. Ognuna è un PDF stampabile con una corrispondente attività da giocare online e le soluzioni, ed è disponibile in tutte le 11 lingue in cui pubblichiamo. Tutto ciò che trovi qui è pensato per {topic}, così puoi distribuirlo sapendo che il livello di difficoltà è già adatto, per poi passare a un tema più facile o più impegnativo quando un bambino ha bisogno di un altro passo."
+      "exerciseType": "{count, plural, =0 {Qui raccogliamo le schede della sezione «{topic}»} =1 {Qui trovi 1 scheda della sezione «{topic}»} other {Qui trovi # schede della sezione «{topic}»}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other { Le schede allenano la stessa abilità con immagini e livelli diversi. Comincia con una scheda facile da fare insieme, così tutti capiscono la consegna; poi ogni bambino continua al proprio livello.}} Quando la risposta giusta è una sola, ci sono anche le soluzioni.",
+      "theme": "{count, plural, =0 {Qui raccogliamo le schede sul tema «{topic}»} =1 {Qui trovi 1 scheda sul tema «{topic}»} other {Qui trovi # schede sul tema «{topic}»}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other { Le immagini appartengono allo stesso tema, ma le attività cambiano: contare, classificare, abbinare e leggere le prime parole. Così tutta la classe lavora sullo stesso tema, ognuno al proprio livello.}} Quando la risposta giusta è una sola, ci sono anche le soluzioni.",
+      "educationalLevel": "{count, plural, =0 {Qui raccogliamo le schede per {topic}} =1 {Qui trovi 1 scheda per {topic}} other {Qui trovi # schede per {topic}}}{count, plural, =1 {} other {, anche di matematica e di lettura}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other {{count, plural, =1 {} other { Scegli una scheda più facile o più difficile quando un bambino ne ha bisogno.}}}} Quando la risposta giusta è una sola, ci sono anche le soluzioni."
     },
     "decksCount": "{count, plural, =0 {Ancora nessuna scheda} =1 {1 scheda} other {# schede}}",
     "deckCard": {
@@ -1206,29 +1206,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {Le schede di {primary} per {secondary} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {primary} per {secondary}} other {Questa pagina riunisce # schede di {primary} per {secondary}}}. Ognuna è un PDF stampabile con una corrispondente attività da giocare online e le soluzioni, pensata per la scuola dell'infanzia e le classi prima-terza e disponibile in tutte le 11 lingue in cui pubblica LessonCraftStudio. Abbinare {primary} a {secondary} restringe l'intero catalogo alle schede che si adattano a entrambi insieme, così puoi calibrare l'attività sul livello della tua classe e sui suoi interessi in un solo passaggio — utile per pianificare una sessione mirata, differenziare all'interno di un gruppo misto o dare a chi finisce prima qualcosa che fa ancora parte della lezione.",
+      "intro": "{count, plural, =0 {Qui raccogliamo le schede delle sezioni «{primary}» e «{secondary}»} =1 {Qui trovi 1 scheda delle sezioni «{primary}» e «{secondary}»} other {Qui trovi # schede delle sezioni «{primary}» e «{secondary}»}}. Da stampare in PDF o da fare sullo schermo con un account gratuito. Quando la risposta giusta è una sola, ci sono anche le soluzioni.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {Le schede di {primary} per {secondary} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {primary} per {secondary}} other {Questa pagina riunisce # schede di {primary} per {secondary}}}. Ognuna è un PDF stampabile con una corrispondente attività da giocare online e le soluzioni, pensata per la scuola dell'infanzia e le classi prima-terza e disponibile in tutte le 11 lingue in cui pubblica LessonCraftStudio. Unire il tema {primary} al livello {secondary} restringe il catalogo alle attività adatte sia all'interesse sia al livello — utile per pianificare una lezione che la tua classe riconosce e sa davvero svolgere, o per dare a chi finisce prima qualcosa che fa ancora parte della lezione.",
-        "typeTheme": "{count, plural, =0 {Le schede di {secondary} sul tema {primary} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {secondary} sul tema {primary}} other {Questa pagina riunisce # schede di {secondary} sul tema {primary}}}. Ognuna è un PDF stampabile con una corrispondente attività da giocare online e le soluzioni, pensata per la scuola dell'infanzia e le classi prima-terza e disponibile in tutte le 11 lingue in cui pubblica LessonCraftStudio. Legare il tipo di esercizio {secondary} al tema {primary} mantiene la pratica costante mentre il contesto resta motivante — utile per allenare un'abilità attraverso un argomento che alla tua classe già piace, o per differenziare in un gruppo misto.",
-        "typeLevel": "{count, plural, =0 {Le schede di {secondary} per {primary} compariranno qui man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {secondary} per {primary}} other {Questa pagina riunisce # schede di {secondary} per {primary}}}. Ognuna è un PDF stampabile con una corrispondente attività da giocare online e le soluzioni, pensata per la scuola dell'infanzia e le classi prima-terza e disponibile in tutte le 11 lingue in cui pubblica LessonCraftStudio. Calibrare il formato {secondary} sul livello {primary} tiene la sfida proprio dov'è la tua classe — veloce da assegnare per pratica mirata, ripasso o chi finisce prima e ha bisogno di uno stimolo in più."
+        "themeLevel": "{count, plural, =0 {Qui raccogliamo le schede sul tema «{primary}» per {secondary}} =1 {Qui trovi 1 scheda sul tema «{primary}» per {secondary}} other {Qui trovi # schede sul tema «{primary}» per {secondary}}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other { Hanno tutte lo stesso tema e lo stesso livello, così è facile preparare una lezione o una settimana a tema.}} Quando la risposta giusta è una sola, ci sono anche le soluzioni.",
+        "typeTheme": "{count, plural, =0 {Qui raccogliamo le schede della sezione «{secondary}» sul tema «{primary}»} =1 {Qui trovi 1 scheda della sezione «{secondary}» sul tema «{primary}»} other {Qui trovi # schede della sezione «{secondary}» sul tema «{primary}»}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other { I bambini si esercitano più volte sulla stessa abilità con le immagini di un tema che conoscono.}} Quando la risposta giusta è una sola, ci sono anche le soluzioni.",
+        "typeLevel": "{count, plural, =0 {Qui raccogliamo le schede della sezione «{secondary}» per {primary}} =1 {Qui trovi 1 scheda della sezione «{secondary}» per {primary}} other {Qui trovi # schede della sezione «{secondary}» per {primary}}}. Da stampare in PDF o da fare sullo schermo con un account gratuito.{count, plural, =1 {} other {{count, plural, =1 {} other { Vanno bene per esercitarsi insieme, per ripassare o come attività in più per chi finisce prima.}}}} Quando la risposta giusta è una sola, ci sono anche le soluzioni."
       },
       "meta": {
-        "themeLevel": "Schede gratuite e interattive di {theme} per {level}: PDF da stampare e attività da giocare online per la scuola dell'infanzia e primaria.",
-        "themeType": "Schede gratuite e interattive di {type} sul tema {theme}: PDF da stampare e attività da giocare online per la scuola dell'infanzia e primaria.",
-        "levelType": "Schede gratuite e interattive di {type} per {level}: PDF da stampare e attività da giocare online per la scuola dell'infanzia e primaria.",
-        "themeLevelShort": "Schede di {theme} per {level} — PDF gratuiti da stampare e attività interattive da giocare online per la primaria.",
-        "themeTypeShort": "Schede di {type} sul tema {theme} — PDF gratuiti da stampare e attività interattive da giocare online.",
-        "levelTypeShort": "Schede di {type} per {level} — PDF gratuiti da stampare e attività interattive da giocare online per la primaria."
+        "themeLevel": "Schede sul tema «{theme}» per {level}: da stampare in PDF o da fare sullo schermo con un account gratuito. Per la scuola e per casa.",
+        "themeType": "{type}, tema «{theme}»: schede da stampare in PDF o da fare sullo schermo con un account gratuito. Per la scuola e per casa.",
+        "levelType": "{type} per {level}: schede da stampare in PDF o da fare sullo schermo con un account gratuito. Per la scuola e per casa.",
+        "themeLevelShort": "Schede sul tema «{theme}» per {level}: da stampare o da fare sullo schermo.",
+        "themeTypeShort": "{type}, tema «{theme}»: schede da stampare o da fare sullo schermo.",
+        "levelTypeShort": "{type} per {level}: schede da stampare o da fare sullo schermo."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} in altre lingue",
+      "sameAxisKeyOtherLocales": "{topic}: altre lingue",
       "relatedTopics": {
         "exerciseType": "Altri tipi di esercizio",
         "theme": "Altri temi",
         "educationalLevel": "Altre età"
       },
-      "otherAges": "{topic} per altre età",
+      "otherAges": "{topic}: altre età",
       "catalogHighlights": "Altro dal catalogo",
       "aria": {
         "languageBadge": "Lingua: {label}"
@@ -3268,20 +3268,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Quali schede ci sono in questa pagina di {topic}?",
-        "a1": "{count, plural, =0 {Questa pagina raccoglie tutte le schede di {topic} man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {topic} — un PDF stampabile più una versione da giocare online} other {Questa pagina contiene # schede di {topic}, ognuna con un PDF stampabile, le soluzioni e una versione da giocare online}}.",
-        "q2": "Queste schede di {topic} sono gratuite?",
+        "q1": "Che cosa trovo nella pagina «{topic}»?",
+        "a1": "{count, plural, =0 {Aggiungiamo qui le schede appena sono pronte} =1 {1 scheda, da stampare in PDF o da fare sullo schermo} other {# schede, da stampare in PDF o da fare sullo schermo}}.",
+        "q2": "Le schede sono gratuite?",
         "a2": "Sì, con un account gratuito: 10 utilizzi al giorno sullo schermo e 1 download in PDF al mese. L'account si crea in pochi secondi, senza carta di credito.",
         "q3": "Per quali età e lingue sono pensate?",
-        "a3": "Sono pensate per gli alunni dall'infanzia alla classe terza (circa 4-8 anni) e disponibili in tutte le 11 lingue in cui pubblica LessonCraftStudio, il che le rende comode per le classi bilingui e internazionali."
+        "a3": "Sono pensate per i bambini dalla scuola dell’infanzia alla classe terza (circa 3-9 anni). LessonCraftStudio ha schede in 11 lingue: è comodo nelle classi plurilingui."
       },
       "intersection": {
-        "q1": "Cosa c'è in questa pagina di {primary} e {secondary}?",
-        "a1": "{count, plural, =0 {Questa pagina raccoglie le schede di {primary} per {secondary} man mano che le pubblichiamo} =1 {Questa pagina contiene 1 scheda di {primary} per {secondary}, con un PDF stampabile e una versione da giocare online} other {Questa pagina contiene # schede di {primary} per {secondary}, ognuna con un PDF stampabile, le soluzioni e una versione da giocare online}}.",
-        "q2": "Queste schede di {primary} per {secondary} sono gratuite?",
+        "q1": "Che cosa trovo nella pagina «{primary} · {secondary}»?",
+        "a1": "{count, plural, =0 {Aggiungiamo qui le schede appena sono pronte} =1 {1 scheda, da stampare in PDF o da fare sullo schermo} other {# schede, da stampare in PDF o da fare sullo schermo}}.",
+        "q2": "Le schede sono gratuite?",
         "a2": "Sì, con un account gratuito: 10 utilizzi al giorno sullo schermo e 1 download in PDF al mese. L'account si crea in pochi secondi, senza carta di credito.",
         "q3": "Per quali età e lingue sono pensate?",
-        "a3": "Sono adatte agli alunni dall'infanzia alla classe terza (circa 4-8 anni) e disponibili in tutte le 11 lingue in cui pubblichiamo."
+        "a3": "Sono pensate per i bambini dalla scuola dell’infanzia alla classe terza (circa 3-9 anni). LessonCraftStudio ha schede in 11 lingue: è comodo nelle classi plurilingui."
       },
       "activity": {
         "q1": "Cosa insegna l'attività {title}?",

@@ -1,6 +1,7 @@
 import { getTranslations, getMessages } from 'next-intl/server';
 import { Axis } from '@/lib/taxonomy';
 import { getSingleAxisOverride, getIntersectionOverride } from '@/lib/seo/topic-overrides';
+import { nameInSentence } from '@/lib/seo/topic-title-format';
 import ProseClamp from './ProseClamp';
 
 // Arc 6a/6d — Descriptive prose container with Q3 fallback chain.
@@ -118,12 +119,12 @@ export default async function TopicProseContainer({
     const n = count ?? 0;
     if (axisKey2 && topicName2 && topicName1) {
       const variant = intentPairVariant(intent1, intent2);
-      const params = { primary: topicName1, secondary: topicName2, count: n };
+      const params = { primary: nameInSentence(locale, axisKey1, topicName1), secondary: nameInSentence(locale, axisKey2, topicName2), count: n };
       prose = variant && hasIntroByPair(messages, variant)
         ? t(`intersection.introByPair.${variant}`, params)
         : t('intersection.intro', params);
     } else if (intent1 && topicName1) {
-      prose = t(`intro.${intent1}`, { topic: topicName1, count: n });
+      prose = t(`intro.${intent1}`, { topic: nameInSentence(locale, axisKey1, topicName1), count: n });
     } else {
       return null;
     }

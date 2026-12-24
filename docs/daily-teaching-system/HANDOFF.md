@@ -6,8 +6,8 @@
    pt-BR. Until 3 January 2027 (2x usage) up to 12 Opus agents work on that one language, at most 6 rendering: PLAN §0.0; afterwards 2.
    After pt-BR the second and last maker release (the first, postponed until after Dutch, went live on 24 December).
    `node scripts/daily/status.js` names every open language and row; the measurement wins over any prose.
-   **Google visibility:** the three steps are live since 24 December (LOG entry (2); `seo-standard-and-landings.md` §21.9). From 7 January 2027 run
-   `scripts/seo/googlebot-crawl-report.py` on the server and compare: Googlebot on sitemap addresses was 20 %, goal > 60 %.
+   **Google visibility:** the three steps are live since 24 December (LOG entries (2) and (3); `seo-standard-and-landings.md` §21.9). What is known to help
+   is done at once with the data at hand, never postponed for a measurement or a new export (operator 24 December). The crawl report is only a figure for LOG.
 1. **Read** PLAN.md §0, the Finnish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
 2. **ONE SESSION = ONE WHOLE LANGUAGE; quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG
    entry of at most 10 lines, this section current), then go straight on. Stop only when every STATUS row of the language is ✅.

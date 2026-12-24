@@ -1164,7 +1164,7 @@
   "topicPage": {
     "meta": {
       "title": "{topic}-arbetsblad",
-      "description": "Gratis {topic}-arbetsblad och utskrivbara PDF-filer. Interaktiva aktiviteter för förskolan."
+      "description": "{topic}: arbetsblad att skriva ut som pdf och öva med på skärmen, från förskolan till årskurs 3."
     },
     "heading": {
       "exerciseType": "{topic}-arbetsblad",
@@ -1172,9 +1172,9 @@
       "educationalLevel": "Arbetsblad för {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Bläddra bland {topic}-arbetsblad här efterhand som vi lägger till dem} =1 {Här är 1 {topic}-arbetsblad} other {Här är # {topic}-arbetsblad}}, alla att skriva ut som PDF och att spela online i webbläsaren med ett gratiskonto. De ger lärare i förskoleklass till årskurs 3 ett snabbt sätt utan förberedelser att öva {topic} i klassen eller hemma, varje blad kommer med facit, och hela samlingen finns på de 11 språk vi publicerar på. Använd dem som uppvärmning för hela klassen, för rotationer i smågrupper eller som hemövning som bygger {topic}-färdigheter i varje barns egen takt, och kombinera den interaktiva versionen med den utskrivbara så att barnen först får direkt återkoppling och sedan lugn befästning.",
-      "theme": "{count, plural, =0 {Arbetsblad med tema {topic} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 arbetsblad med tema {topic}} other {Den här sidan samlar # arbetsblad med tema {topic}}} för förskoleklass till årskurs 3 — räkning, sortering, matchning och tidiga läsuppgifter som alla delar samma vänliga {topic}-bilder. Vart och ett går att skriva ut och att spela online med ett gratiskonto, kommer med facit och finns på alla 11 språk vi stödjer. Eftersom {topic}-bilderna är desamma i alla aktiviteter fokuserar barnen på färdigheten i stället för att avkoda ett nytt sammanhang varje gång, vilket gör samlingen praktisk för grupper med olika nivåer och för elever som fortfarande bygger upp klassrumsspråket.",
-      "educationalLevel": "{count, plural, =0 {Arbetsblad för {topic} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 arbetsblad för {topic}} other {Den här sidan samlar # arbetsblad för {topic}}}, som spänner över tidig matematik, fonik och ordförråd på rätt svårighetsnivå. Vart och ett är en utskrivbar PDF med en matchande aktivitet att spela online och ett facit, och alla finns på de 11 språk vi publicerar på. Allt här är anpassat för {topic}, så du kan dela ut det med vetskap om att svårighetsnivån redan passar, och sedan välja ett lättare eller svårare tema när ett barn behöver ett annat steg."
+      "exerciseType": "{count, plural, =0 {Här samlar vi arbetsblad under rubriken ”{topic}”} =1 {Här finns 1 arbetsblad under rubriken ”{topic}”} other {Här finns # arbetsblad under rubriken ”{topic}”}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { Med bladen tränar barnen samma sak, med olika bilder och på olika nivåer. Gör gärna ett lätt blad tillsammans först, så att alla vet hur uppgiften går till, och låt sedan varje barn fortsätta på sin egen nivå.}} Facit finns när uppgiften bara har ett rätt svar.",
+      "theme": "{count, plural, =0 {Här samlar vi arbetsblad på temat ”{topic}”} =1 {Här finns 1 arbetsblad på temat ”{topic}”} other {Här finns # arbetsblad på temat ”{topic}”}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { Bilderna hör till samma tema, men uppgifterna skiljer sig åt: räkna, sortera, para ihop och läsa de första orden. Då kan hela gruppen arbeta med samma tema fast på olika nivåer.}} Facit finns när uppgiften bara har ett rätt svar.",
+      "educationalLevel": "{count, plural, =0 {Här samlar vi arbetsblad för {topic}} =1 {Här finns 1 arbetsblad för {topic}} other {Här finns # arbetsblad för {topic}}}{count, plural, =1 {} other {, bland annat i matematik och läsning}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { Välj ett lättare eller svårare blad när ett barn behöver det.}} Facit finns när uppgiften bara har ett rätt svar."
     },
     "decksCount": "{count, plural, =0 {Inga arbetsblad ännu} =1 {1 arbetsblad} other {# arbetsblad}}",
     "deckCard": {
@@ -1193,29 +1193,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-arbetsblad för {secondary} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 {primary}-arbetsblad för {secondary}} other {Den här sidan samlar # {primary}-arbetsblad för {secondary}}}. Vart och ett är en utskrivbar PDF med en matchande aktivitet att spela online och ett facit, byggd för förskoleklass till årskurs 3 och tillgänglig på alla 11 språk som LessonCraftStudio publicerar på. Att kombinera {primary} med {secondary} avgränsar hela katalogen till de arbetsblad som passar båda samtidigt, så att du kan matcha uppgiften till klassens nivå och intressen i ett enda steg — praktiskt för att planera en fokuserad lektion, differentiera inom en blandad grupp eller ge dem som blir klara tidigt något som ändå hör till lektionen.",
+      "intro": "{count, plural, =0 {Här samlar vi arbetsblad under rubrikerna ”{primary}” och ”{secondary}”} =1 {Här finns 1 arbetsblad under rubrikerna ”{primary}” och ”{secondary}”} other {Här finns # arbetsblad under rubrikerna ”{primary}” och ”{secondary}”}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto. Facit finns när uppgiften bara har ett rätt svar.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-arbetsblad för {secondary} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 {primary}-arbetsblad för {secondary}} other {Den här sidan samlar # {primary}-arbetsblad för {secondary}}}. Vart och ett är en utskrivbar PDF med en matchande aktivitet att spela online och ett facit, byggd för förskoleklass till årskurs 3 och tillgänglig på alla 11 språk som LessonCraftStudio publicerar på. Att förena temat {primary} med nivån {secondary} avgränsar katalogen till aktiviteter som passar både intresset och nivån på en gång — praktiskt för att planera en lektion som klassen känner igen och faktiskt klarar, eller för att ge dem som blir klara tidigt något som ändå hör till lektionen.",
-        "typeTheme": "{count, plural, =0 {{secondary}-arbetsblad kring {primary} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 {secondary}-arbetsblad kring {primary}} other {Den här sidan samlar # {secondary}-arbetsblad kring {primary}}}. Vart och ett är en utskrivbar PDF med en matchande aktivitet att spela online och ett facit, byggd för förskoleklass till årskurs 3 och tillgänglig på alla 11 språk som LessonCraftStudio publicerar på. Att knyta uppgiftstypen {secondary} till temat {primary} håller övningen stadig medan sammanhanget förblir motiverande — bra för att träna en färdighet genom ett ämne klassen redan gillar, eller för att differentiera inom en blandad grupp.",
-        "typeLevel": "{count, plural, =0 {{secondary}-arbetsblad för {primary} dyker upp här efterhand som vi publicerar dem} =1 {Den här sidan har 1 {secondary}-arbetsblad för {primary}} other {Den här sidan samlar # {secondary}-arbetsblad för {primary}}}. Vart och ett är en utskrivbar PDF med en matchande aktivitet att spela online och ett facit, byggd för förskoleklass till årskurs 3 och tillgänglig på alla 11 språk som LessonCraftStudio publicerar på. Att anpassa formatet {secondary} till nivån {primary} håller utmaningen precis där klassen är — snabb att dela ut för fokuserad träning, repetition eller någon som blir klar tidigt och behöver en utmaning."
+        "themeLevel": "{count, plural, =0 {Här samlar vi arbetsblad på temat ”{primary}” för {secondary}} =1 {Här finns 1 arbetsblad på temat ”{primary}” för {secondary}} other {Här finns # arbetsblad på temat ”{primary}” för {secondary}}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { Alla blad hör till samma tema och är valda för samma nivå, så att det går lätt att sätta ihop en lektion eller en temavecka.}} Facit finns när uppgiften bara har ett rätt svar.",
+        "typeTheme": "{count, plural, =0 {Här samlar vi arbetsblad under rubriken ”{secondary}” på temat ”{primary}”} =1 {Här finns 1 arbetsblad under rubriken ”{secondary}” på temat ”{primary}”} other {Här finns # arbetsblad under rubriken ”{secondary}” på temat ”{primary}”}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { Barnen tränar samma sak flera gånger med bilder från ett tema som de känner igen.}} Facit finns när uppgiften bara har ett rätt svar.",
+        "typeLevel": "{count, plural, =0 {Här samlar vi arbetsblad för {primary} under rubriken ”{secondary}”} =1 {Här finns 1 arbetsblad för {primary} under rubriken ”{secondary}”} other {Här finns # arbetsblad för {primary} under rubriken ”{secondary}”}}. Skriv ut som pdf eller låt barnen öva på skärmen med ett gratiskonto.{count, plural, =1 {} other { De passar när gruppen ska öva samma sak, som repetition eller som extrauppgift till den som är klar tidigt.}} Facit finns när uppgiften bara har ett rätt svar."
       },
       "meta": {
-        "themeLevel": "Gratis utskrivbara och interaktiva arbetsblad om {theme} för {level}: PDF-filer att skriva ut plus aktiviteter att spela online för förskola och lågstadium.",
-        "themeType": "Gratis utskrivbara och interaktiva {type}-arbetsblad med {theme} som tema: PDF-filer att skriva ut plus aktiviteter att spela online för lågstadiet.",
-        "levelType": "Gratis utskrivbara och interaktiva {type}-arbetsblad för {level}: PDF-filer att skriva ut plus aktiviteter att spela online för förskola och lågstadium.",
-        "themeLevelShort": "Gratis arbetsblad om {theme} för {level} — utskrivbara PDF-filer plus interaktiva aktiviteter att spela online.",
-        "themeTypeShort": "Gratis {type}-arbetsblad med {theme} som tema — utskrivbara PDF-filer plus interaktiva aktiviteter online.",
-        "levelTypeShort": "Gratis {type}-arbetsblad för {level} — utskrivbara PDF-filer plus interaktiva aktiviteter att spela online."
+        "themeLevel": "Arbetsblad på temat ”{theme}” för {level}: skriv ut som pdf eller öva på skärmen med ett gratiskonto. För skolan och hemmet.",
+        "themeType": "{type} på temat ”{theme}”: arbetsblad att skriva ut som pdf eller öva med på skärmen med ett gratiskonto. För skolan och hemmet.",
+        "levelType": "{type} för {level}: arbetsblad att skriva ut som pdf eller öva med på skärmen med ett gratiskonto. För skolan och hemmet.",
+        "themeLevelShort": "Arbetsblad på temat ”{theme}” för {level}: skriv ut som pdf eller öva på skärmen.",
+        "themeTypeShort": "{type} på temat ”{theme}”: arbetsblad att skriva ut eller öva med på skärmen.",
+        "levelTypeShort": "{type} för {level}: arbetsblad att skriva ut eller öva med på skärmen."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} på andra språk",
+      "sameAxisKeyOtherLocales": "{topic}: andra språk",
       "relatedTopics": {
         "exerciseType": "Andra övningstyper",
         "theme": "Andra teman",
         "educationalLevel": "Andra åldrar"
       },
-      "otherAges": "{topic} för andra åldrar",
+      "otherAges": "{topic}: andra åldrar",
       "catalogHighlights": "Mer från katalogen",
       "aria": {
         "languageBadge": "Språk: {label}"
@@ -1813,20 +1813,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Vilka arbetsblad finns på den här {topic}-sidan?",
-        "a1": "{count, plural, =0 {Den här sidan samlar alla {topic}-arbetsblad efterhand som vi publicerar dem} =1 {Den här sidan har 1 {topic}-arbetsblad — en utskrivbar PDF plus en version att spela online} other {Den här sidan har # {topic}-arbetsblad, var och en med en utskrivbar PDF, ett facit och en version att spela online}}.",
-        "q2": "Är de här {topic}-arbetsbladen gratis?",
+        "q1": "Vad finns på sidan ”{topic}”?",
+        "a1": "{count, plural, =0 {Vi samlar arbetsbladen här efter hand som de blir klara} =1 {1 arbetsblad, att skriva ut som pdf eller öva med på skärmen} other {# arbetsblad, att skriva ut som pdf eller öva med på skärmen}}.",
+        "q2": "Är arbetsbladen gratis?",
         "a2": "Ja, med ett gratiskonto: öva på skärmen 10 gånger per dag och ladda ner 1 PDF-fil per månad. Kontot skapar du på några sekunder, utan betalkort.",
         "q3": "Vilka åldrar och språk är de för?",
-        "a3": "De är byggda för elever i förskoleklass till årskurs 3 (ungefär 4–8 år) och finns på alla 11 språk som LessonCraftStudio publicerar på, vilket gör dem praktiska för tvåspråkiga och internationella klassrum."
+        "a3": "De är gjorda för barn från förskolan till årskurs 3 (ungefär 3–9 år). LessonCraftStudio har arbetsblad på 11 språk, vilket är praktiskt i flerspråkiga grupper."
       },
       "intersection": {
-        "q1": "Vad finns på den här sidan för {primary} och {secondary}?",
-        "a1": "{count, plural, =0 {Den här sidan samlar {primary}-arbetsblad för {secondary} efterhand som vi publicerar dem} =1 {Den här sidan har 1 {primary}-arbetsblad för {secondary}, med en utskrivbar PDF och en version att spela online} other {Den här sidan har # {primary}-arbetsblad för {secondary}, var och en med en utskrivbar PDF, ett facit och en version att spela online}}.",
-        "q2": "Är de här {primary}-arbetsbladen för {secondary} gratis?",
+        "q1": "Vad finns på sidan ”{primary} · {secondary}”?",
+        "a1": "{count, plural, =0 {Vi samlar arbetsbladen här efter hand som de blir klara} =1 {1 arbetsblad, att skriva ut som pdf eller öva med på skärmen} other {# arbetsblad, att skriva ut som pdf eller öva med på skärmen}}.",
+        "q2": "Är arbetsbladen gratis?",
         "a2": "Ja, med ett gratiskonto: öva på skärmen 10 gånger per dag och ladda ner 1 PDF-fil per månad. Kontot skapar du på några sekunder, utan betalkort.",
         "q3": "Vilka åldrar och språk är de för?",
-        "a3": "De passar elever i förskoleklass till årskurs 3 (ungefär 4–8 år) och finns på alla 11 språk vi publicerar på."
+        "a3": "De är gjorda för barn från förskolan till årskurs 3 (ungefär 3–9 år). LessonCraftStudio har arbetsblad på 11 språk, vilket är praktiskt i flerspråkiga grupper."
       },
       "activity": {
         "q1": "Vad lär aktiviteten {title} ut?",

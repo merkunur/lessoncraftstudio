@@ -1177,7 +1177,7 @@
   "topicPage": {
     "meta": {
       "title": "Atividades de {topic}",
-      "description": "Atividades de {topic} gratuitas e PDFs imprimíveis. Atividades interativas para a educação infantil."
+      "description": "{topic}: atividades para imprimir em PDF ou praticar na tela, da educação infantil ao 3º ano."
     },
     "heading": {
       "exerciseType": "Atividades de {topic}",
@@ -1185,9 +1185,9 @@
       "educationalLevel": "Atividades para {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Explore as fichas de {topic} aqui à medida que as adicionamos} =1 {Aqui está 1 ficha de {topic}} other {Aqui estão # fichas de {topic}}}, todas para imprimir em PDF e jogar online no navegador com uma conta gratuita. Elas dão a professores da educação infantil e anos iniciais um jeito rápido e sem preparo de praticar {topic} na sala ou em casa, cada ficha vem com gabarito, e o conjunto inteiro está disponível nos 11 idiomas em que publicamos. Use-as em aquecimentos com a turma toda, rodízios em pequenos grupos ou tarefas para levar para casa que desenvolvem as habilidades de {topic} no ritmo de cada criança, e combine a versão interativa com a imprimível para que as crianças tenham feedback na hora primeiro e uma consolidação tranquila depois.",
-      "theme": "{count, plural, =0 {As fichas com o tema {topic} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha com o tema {topic}} other {Esta página reúne # fichas com o tema {topic}}} para salas da educação infantil e anos iniciais — tarefas de contagem, classificação, pareamento e leitura inicial que compartilham as mesmas figuras simpáticas de {topic}. Cada uma pode ser impressa e jogada online com uma conta gratuita, vem com gabarito e está pronta em todos os 11 idiomas que oferecemos. Como as figuras de {topic} se mantêm iguais entre as atividades, as crianças focam na habilidade em vez de decifrar um contexto novo a cada vez, o que torna o conjunto prático para grupos de níveis variados e para quem ainda está construindo a língua da sala.",
-      "educationalLevel": "{count, plural, =0 {As fichas para {topic} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha para {topic}} other {Esta página reúne # fichas para {topic}}}, abrangendo matemática inicial, fonética e vocabulário no nível certo de desafio. Cada uma é um PDF para imprimir, com uma atividade para jogar online correspondente e um gabarito, e todas estão disponíveis nos 11 idiomas em que publicamos. Tudo aqui é pensado para {topic}, então você pode distribuir sabendo que o nível de desafio já encaixa, e depois buscar um tema mais fácil ou mais difícil quando uma criança precisar de um passo diferente."
+      "exerciseType": "{count, plural, =0 {Aqui reunimos atividades da seção “{topic}”} =1 {Aqui você encontra 1 atividade da seção “{topic}”} other {Aqui você encontra # atividades da seção “{topic}”}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other { Elas trabalham a mesma habilidade com figuras e níveis diferentes. Comece com uma atividade fácil, feita com a turma, para que todos entendam a proposta; depois, cada criança continua no seu nível.}} Quando há uma única resposta certa, o gabarito acompanha a atividade.",
+      "theme": "{count, plural, =0 {Aqui reunimos atividades com o tema “{topic}”} =1 {Aqui você encontra 1 atividade com o tema “{topic}”} other {Aqui você encontra # atividades com o tema “{topic}”}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other { As figuras são do mesmo tema, mas as propostas mudam: contar, classificar, formar pares e ler as primeiras palavras. Assim, a turma toda trabalha o mesmo tema, cada um no seu nível.}} Quando há uma única resposta certa, o gabarito acompanha a atividade.",
+      "educationalLevel": "{count, plural, =0 {Aqui reunimos atividades para {topic}} =1 {Aqui você encontra 1 atividade para {topic}} other {Aqui você encontra # atividades para {topic}}}{count, plural, =1 {} other {, inclusive de matemática e leitura}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other {{count, plural, =1 {} other { Escolha uma atividade mais fácil ou mais difícil quando a criança precisar.}}}} Quando há uma única resposta certa, o gabarito acompanha a atividade."
     },
     "decksCount": "{count, plural, =0 {Nenhuma atividade ainda} =1 {1 atividade} other {# atividades}}",
     "deckCard": {
@@ -1206,29 +1206,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {As fichas de {primary} para {secondary} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha de {primary} para {secondary}} other {Esta página reúne # fichas de {primary} para {secondary}}}. Cada uma é um PDF para imprimir, com uma atividade para jogar online correspondente e um gabarito, feita para salas da educação infantil e anos iniciais e disponível em todos os 11 idiomas em que a LessonCraftStudio publica. Combinar {primary} com {secondary} reduz o catálogo inteiro às fichas que encaixam nos dois ao mesmo tempo, então você acerta o nível da turma e os interesses dela num passo só — prático para planejar uma aula focada, diferenciar dentro de um grupo variado ou dar a quem termina antes algo que ainda faz parte da lição.",
+      "intro": "{count, plural, =0 {Aqui reunimos atividades das seções “{primary}” e “{secondary}”} =1 {Aqui você encontra 1 atividade das seções “{primary}” e “{secondary}”} other {Aqui você encontra # atividades das seções “{primary}” e “{secondary}”}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis. Quando há uma única resposta certa, o gabarito acompanha a atividade.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {As fichas de {primary} para {secondary} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha de {primary} para {secondary}} other {Esta página reúne # fichas de {primary} para {secondary}}}. Cada uma é um PDF para imprimir, com uma atividade para jogar online correspondente e um gabarito, feita para salas da educação infantil e anos iniciais e disponível em todos os 11 idiomas em que a LessonCraftStudio publica. Juntar o tema {primary} ao nível {secondary} reduz o catálogo às atividades que combinam com o interesse e o nível ao mesmo tempo — prático para planejar uma aula que a sua turma reconhece e consegue fazer, ou para dar a quem termina antes algo que ainda faz parte da lição.",
-        "typeTheme": "{count, plural, =0 {As fichas de {secondary} sobre {primary} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha de {secondary} sobre {primary}} other {Esta página reúne # fichas de {secondary} sobre {primary}}}. Cada uma é um PDF para imprimir, com uma atividade para jogar online correspondente e um gabarito, feita para salas da educação infantil e anos iniciais e disponível em todos os 11 idiomas em que a LessonCraftStudio publica. Prender o tipo de tarefa {secondary} ao tema {primary} mantém a prática constante enquanto o contexto continua motivador — útil para treinar uma habilidade através de um assunto de que a turma já gosta, ou para diferenciar dentro de um grupo variado.",
-        "typeLevel": "{count, plural, =0 {As fichas de {secondary} para {primary} aparecerão aqui à medida que as publicamos} =1 {Esta página tem 1 ficha de {secondary} para {primary}} other {Esta página reúne # fichas de {secondary} para {primary}}}. Cada uma é um PDF para imprimir, com uma atividade para jogar online correspondente e um gabarito, feita para salas da educação infantil e anos iniciais e disponível em todos os 11 idiomas em que a LessonCraftStudio publica. Ajustar o formato {secondary} ao nível {primary} mantém o desafio exatamente onde a turma está — rápido de atribuir para prática focada, revisão ou quem termina antes e precisa de um avanço."
+        "themeLevel": "{count, plural, =0 {Aqui reunimos atividades com o tema “{primary}” para {secondary}} =1 {Aqui você encontra 1 atividade com o tema “{primary}” para {secondary}} other {Aqui você encontra # atividades com o tema “{primary}” para {secondary}}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other { Todas têm o mesmo tema e o mesmo nível, o que facilita montar uma aula ou uma semana temática.}} Quando há uma única resposta certa, o gabarito acompanha a atividade.",
+        "typeTheme": "{count, plural, =0 {Aqui reunimos atividades da seção “{secondary}” com o tema “{primary}”} =1 {Aqui você encontra 1 atividade da seção “{secondary}” com o tema “{primary}”} other {Aqui você encontra # atividades da seção “{secondary}” com o tema “{primary}”}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other { As crianças praticam a mesma habilidade várias vezes com figuras de um tema que já conhecem.}} Quando há uma única resposta certa, o gabarito acompanha a atividade.",
+        "typeLevel": "{count, plural, =0 {Aqui reunimos atividades da seção “{secondary}” para {primary}} =1 {Aqui você encontra 1 atividade da seção “{secondary}” para {primary}} other {Aqui você encontra # atividades da seção “{secondary}” para {primary}}}. Imprima em PDF ou deixe as crianças praticarem na tela com uma conta grátis.{count, plural, =1 {} other {{count, plural, =1 {} other { Servem para praticar em grupo, para revisar ou como atividade extra para quem termina antes.}}}} Quando há uma única resposta certa, o gabarito acompanha a atividade."
       },
       "meta": {
-        "themeLevel": "Atividades gratuitas e interativas de {theme} para {level}: PDFs para imprimir e jogos online para a educação infantil e anos iniciais.",
-        "themeType": "Atividades gratuitas e interativas de {type} com o tema {theme}: PDFs para imprimir e jogos online para a educação infantil e anos iniciais.",
-        "levelType": "Atividades gratuitas e interativas de {type} para {level}: PDFs para imprimir e jogos online para a educação infantil e anos iniciais.",
-        "themeLevelShort": "Atividades de {theme} para {level} — PDFs gratuitos para imprimir e jogos interativos online para os anos iniciais.",
-        "themeTypeShort": "Atividades de {type} com o tema {theme} — PDFs gratuitos para imprimir e jogos interativos online.",
-        "levelTypeShort": "Atividades de {type} para {level} — PDFs gratuitos para imprimir e jogos interativos online para os anos iniciais."
+        "themeLevel": "Atividades com o tema “{theme}” para {level}: imprima em PDF ou pratique na tela com uma conta grátis. Para a escola e para casa.",
+        "themeType": "{type}, tema “{theme}”: atividades para imprimir em PDF ou praticar na tela com uma conta grátis. Para a escola e para casa.",
+        "levelType": "{type} para {level}: atividades para imprimir em PDF ou praticar na tela com uma conta grátis. Para a escola e para casa.",
+        "themeLevelShort": "Atividades com o tema “{theme}” para {level}: para imprimir ou praticar na tela.",
+        "themeTypeShort": "{type}, tema “{theme}”: atividades para imprimir ou praticar na tela.",
+        "levelTypeShort": "{type} para {level}: atividades para imprimir ou praticar na tela."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} em outros idiomas",
+      "sameAxisKeyOtherLocales": "{topic}: outros idiomas",
       "relatedTopics": {
         "exerciseType": "Outros tipos de exercício",
         "theme": "Outros temas",
         "educationalLevel": "Outras idades"
       },
-      "otherAges": "{topic} para outras idades",
+      "otherAges": "{topic}: outras idades",
       "catalogHighlights": "Mais do catálogo",
       "aria": {
         "languageBadge": "Idioma: {label}"
@@ -3254,20 +3254,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Quais fichas estão nesta página de {topic}?",
-        "a1": "{count, plural, =0 {Esta página reúne todas as fichas de {topic} à medida que as publicamos} =1 {Esta página tem 1 ficha de {topic} — um PDF imprimível mais uma versão para jogar online} other {Esta página tem # fichas de {topic}, cada uma com PDF imprimível, gabarito e versão para jogar online}}.",
-        "q2": "Estas fichas de {topic} são grátis?",
+        "q1": "O que há na página “{topic}”?",
+        "a1": "{count, plural, =0 {Colocamos as atividades aqui assim que ficam prontas} =1 {1 atividade, para imprimir em PDF ou praticar na tela} other {# atividades, para imprimir em PDF ou praticar na tela}}.",
+        "q2": "As atividades são gratuitas?",
         "a2": "Sim, com uma conta grátis: 10 usos por dia na tela e 1 download em PDF por mês. A conta é criada em segundos, sem cartão.",
         "q3": "Para quais idades e idiomas elas servem?",
-        "a3": "Elas são feitas para crianças da educação infantil e anos iniciais (cerca de 4 a 8 anos) e estão disponíveis em todos os 11 idiomas em que a LessonCraftStudio publica, o que as torna práticas para salas bilíngues e escolas internacionais."
+        "a3": "Elas são feitas para crianças da educação infantil ao 3º ano (cerca de 3 a 9 anos). O LessonCraftStudio tem atividades em 11 idiomas, o que é prático em turmas multilíngues."
       },
       "intersection": {
-        "q1": "O que tem nesta página de {primary} e {secondary}?",
-        "a1": "{count, plural, =0 {Esta página reúne fichas de {primary} para {secondary} à medida que as publicamos} =1 {Esta página tem 1 ficha de {primary} para {secondary}, com PDF imprimível e versão para jogar online} other {Esta página tem # fichas de {primary} para {secondary}, cada uma com PDF imprimível, gabarito e versão para jogar online}}.",
-        "q2": "Estas fichas de {primary} para {secondary} são grátis?",
+        "q1": "O que há na página “{primary} · {secondary}”?",
+        "a1": "{count, plural, =0 {Colocamos as atividades aqui assim que ficam prontas} =1 {1 atividade, para imprimir em PDF ou praticar na tela} other {# atividades, para imprimir em PDF ou praticar na tela}}.",
+        "q2": "As atividades são gratuitas?",
         "a2": "Sim, com uma conta grátis: 10 usos por dia na tela e 1 download em PDF por mês. A conta é criada em segundos, sem cartão.",
         "q3": "Para quais idades e idiomas elas servem?",
-        "a3": "Elas servem para crianças da educação infantil e anos iniciais (cerca de 4 a 8 anos) e estão disponíveis em todos os 11 idiomas em que publicamos."
+        "a3": "Elas são feitas para crianças da educação infantil ao 3º ano (cerca de 3 a 9 anos). O LessonCraftStudio tem atividades em 11 idiomas, o que é prático em turmas multilíngues."
       },
       "activity": {
         "q1": "O que a atividade {title} ensina?",

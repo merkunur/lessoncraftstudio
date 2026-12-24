@@ -97,7 +97,7 @@ function isMergedLanding(locale, l) {
   return (visibilityList('seo-merged-series.json', locale) || []).includes(`${c.type}|${c.mode}`);
 }
 const _prio = {};
-function priorityList(locale) { return visibilityList('seo-priority.json', locale) || { worksheets: [], topics: [], activities: [] }; }
+function priorityList(locale) { return visibilityList('seo-priority.json', locale) || { worksheets: [], topics: [], activities: [], tools: [] }; }
 function prioritySlugs(locale) { return _prio[locale] || (_prio[locale] = new Set(priorityList(locale).worksheets)); }
 function getAllLandings(locale) { const f = loadFile(locale); return f ? f.landings : []; }
 
@@ -1362,14 +1362,27 @@ ${meshCol(ui.sameLevelHeading, mesh.sameLevel)}${byTopicCol}
   // cross-language ("Learn X") landings; self-skips below 2 matches. Reuses the
   // existing .mesh CSS for a single-column heading + link list.
   const relActs = xlang ? [] : relatedActivitiesFor(locale, l);
-  const relatedActivitiesHtml = relActs.length < 2 ? '' : `
+  // tools and worksheet makers at Google positions 4-10 (seo-priority.json), three per page, turned by the page's slug
+  const allTools = xlang ? [] : (priorityList(locale).tools || []);
+  const relTools = allTools.slice(0, 3).map((_, i) => allTools[(_hashStr(l.slug) + i) % allTools.length]);
+  const toolsHeading = ((loadMessages(locale) || {}).navigation || {}).tools;
+  const toolsCol = !relTools.length || !toolsHeading ? '' : `
+  <div>
+    <h2>${esc(toolsHeading)}</h2>
+    <ul>
+${relTools.map((t) => `      <li><a href="${esc(t.p)}">${esc(t.h)}</a></li>`).join('\n')}
+    </ul>
+  </div>`;
+  const relatedActivitiesHtml = relActs.length < 2 ? (toolsCol && `
+<section class="mesh">${toolsCol}
+</section>`) : `
 <section class="mesh">
   <div>
     <h2>${esc(REL_ACT_HEADING[locale] || REL_ACT_HEADING.en)}</h2>
     <ul>
 ${relActs.map((a) => `      <li><a href="${esc(localePath(locale, 'activities', a.slug[locale]))}">${esc(a.page_title[locale])}</a></li>`).join('\n')}
     </ul>
-  </div>
+  </div>${toolsCol}
 </section>`;
 
   /* Lever B (2026-07-22) — related-worksheets ItemList JSON-LD. Nudges the

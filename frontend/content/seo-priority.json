@@ -62,6 +62,52 @@
   ],
   "activities": [
    "which-group-has-more"
+  ],
+  "tools": [
+   {
+    "p": "/en/tools/hidden-object-maker",
+    "h": "Hidden Object Maker"
+   },
+   {
+    "p": "/en/tools/blending-board",
+    "h": "Blending Board"
+   },
+   {
+    "p": "/en/tools/picture-sort-maker",
+    "h": "Picture Sort Maker"
+   },
+   {
+    "p": "/en/tools/odd-one-out-maker",
+    "h": "Odd One Out Maker"
+   },
+   {
+    "p": "/en/tools/drawing-lines-maker",
+    "h": "Drawing Lines Maker"
+   },
+   {
+    "p": "/en/tools/sound-boxes",
+    "h": "Sound Boxes"
+   },
+   {
+    "p": "/en/tools/ruler",
+    "h": "Ruler"
+   },
+   {
+    "p": "/en/tools/missing-pieces-maker",
+    "h": "Missing Pieces Maker"
+   },
+   {
+    "p": "/en/tools/pattern-worksheet-maker",
+    "h": "Pattern Worksheet Maker"
+   },
+   {
+    "p": "/en/tools/ten-frame",
+    "h": "Ten Frame"
+   },
+   {
+    "p": "/en/tools/calendar-wall",
+    "h": "Calendar Wall"
+   }
   ]
  },
  "de": {
@@ -273,6 +319,44 @@
    "ursache-und-wirkung-reihenfolge-sachtexte-verstehen-klasse-2",
    "zehner-buendeln-mit-zehneruebergang-addieren-klasse-1",
    "lagebeziehungen-ueber-unter-neben-zwischen-klasse-1"
+  ],
+  "tools": [
+   {
+    "p": "/de/tools/laermpegel-klassenzimmer",
+    "h": "Schlummereule: Lärmpegel im Klassenzimmer"
+   },
+   {
+    "p": "/de/tools/blitzblick-tafel",
+    "h": "Blitzblick-Tafel"
+   },
+   {
+    "p": "/de/tools/lernuhr",
+    "h": "Lernuhr"
+   },
+   {
+    "p": "/de/tools/zehnerfeld",
+    "h": "Zehnerfeld"
+   },
+   {
+    "p": "/de/tools/buchstaben-nachspuren",
+    "h": "Buchstabenwerkstatt: Buchstaben nachspuren"
+   },
+   {
+    "p": "/de/tools/linien-ziehen-ersteller",
+    "h": "Linien-Ziehen Ersteller"
+   },
+   {
+    "p": "/de/tools/rechenrahmen",
+    "h": "Rechenrahmen"
+   },
+   {
+    "p": "/de/tools/gefuehlswetter",
+    "h": "Gefühlswetter"
+   },
+   {
+    "p": "/de/tools/klassen-timer",
+    "h": "Klassen-Timer"
+   }
   ]
  },
  "fr": {
@@ -526,6 +610,68 @@
    "la-virgule-dans-une-enumeration-ce2",
    "soustraction-avec-retenue-casser-une-centaine-ce2",
    "les-mots-de-liaison-et-ou-mais-car-ce2"
+  ],
+  "tools": [
+   {
+    "p": "/fr/tools/meteo-des-emotions",
+    "h": "La météo des émotions"
+   },
+   {
+    "p": "/fr/tools/generateur-cryptogramme",
+    "h": "Générateur de cryptogrammes"
+   },
+   {
+    "p": "/fr/tools/tableau-de-syllabes",
+    "h": "Tableau de syllabes"
+   },
+   {
+    "p": "/fr/tools/chouette-dodo-bruit-en-classe",
+    "h": "Chouette Dodo : le bruit en classe"
+   },
+   {
+    "p": "/fr/tools/dizaines-et-unites",
+    "h": "Labo des nombres : dizaines et unités"
+   },
+   {
+    "p": "/fr/worksheet-makers/generateur-de-jeux-des-differences",
+    "h": "Générateur de jeux des différences"
+   },
+   {
+    "p": "/fr/tools/imagier",
+    "h": "Imagier de la classe"
+   },
+   {
+    "p": "/fr/tools/boulier-de-calcul",
+    "h": "Boulier de calcul"
+   },
+   {
+    "p": "/fr/tools/generateur-deviner-mots",
+    "h": "Générateur de devinettes de mots"
+   },
+   {
+    "p": "/fr/tools/cadre-de-dix",
+    "h": "Cadre de dix"
+   },
+   {
+    "p": "/fr/tools/jeu-de-l-intrus",
+    "h": "Quel est l’intrus ?"
+   },
+   {
+    "p": "/fr/tools/generateur-parcours-images",
+    "h": "Générateur de parcours en images"
+   },
+   {
+    "p": "/fr/tools/cartes-a-points",
+    "h": "Cartes à points"
+   },
+   {
+    "p": "/fr/tools/generateur-mots-croises-images",
+    "h": "Générateur de mots croisés en images"
+   },
+   {
+    "p": "/fr/tools/generateur-cherche-objets",
+    "h": "Générateur de cherche-objets"
+   }
   ]
  },
  "es": {
@@ -566,6 +712,48 @@
   ],
   "activities": [
    "tiempos-verbales-presente-pasado-futuro-2-primaria"
+  ],
+  "tools": [
+   {
+    "p": "/es/tools/generador-criptogramas",
+    "h": "Generador de criptogramas"
+   },
+   {
+    "p": "/es/tools/generador-fichas-escritura",
+    "h": "Generador de fichas de escritura"
+   },
+   {
+    "p": "/es/tools/generador-busca-objetos",
+    "h": "Generador de busca y encuentra"
+   },
+   {
+    "p": "/es/tools/generador-fichas-grafomotricidad",
+    "h": "Generador de fichas de grafomotricidad"
+   },
+   {
+    "p": "/es/tools/generador-adivinar-palabras",
+    "h": "Generador de adivinar la palabra"
+   },
+   {
+    "p": "/es/tools/generador-fichas-suma",
+    "h": "Generador de fichas de suma"
+   },
+   {
+    "p": "/es/tools/regla",
+    "h": "Regla"
+   },
+   {
+    "p": "/es/tools/recta-numerica",
+    "h": "Recta numérica"
+   },
+   {
+    "p": "/es/tools/control-de-ruido-en-el-salon",
+    "h": "El búho dormilón: control de ruido en el salón"
+   },
+   {
+    "p": "/es/worksheet-makers/generador-de-hojas-para-encontrar-las-diferencias",
+    "h": "Generador de hojas para encontrar las diferencias"
+   }
   ]
  },
  "pt": {
@@ -608,7 +796,13 @@
     "h": "Consciência fonológica"
    }
   ],
-  "activities": []
+  "activities": [],
+  "tools": [
+   {
+    "p": "/pt/worksheet-makers/gerador-de-jogo-dos-sete-erros",
+    "h": "Gerador de jogo dos sete erros"
+   }
+  ]
  },
  "it": {
   "worksheets": [
@@ -850,6 +1044,52 @@
    "abbina-i-calcoli-alla-risposta-entro-il-20",
    "contare-a-salti-5-10-100-classe-seconda",
    "scomporre-i-numeri-entro-il-10-il-tutto-e-le-parti-classe-prima"
+  ],
+  "tools": [
+   {
+    "p": "/it/tools/generatore-schede-pregrafismo",
+    "h": "Generatore di schede di pregrafismo"
+   },
+   {
+    "p": "/it/tools/generatore-schede-abbinamento",
+    "h": "Generatore di Schede Collega le Immagini"
+   },
+   {
+    "p": "/it/tools/generatore-cerca-oggetti",
+    "h": "Generatore di Cerca gli Oggetti"
+   },
+   {
+    "p": "/it/worksheet-makers/generatore-di-schede-sulle-sillabe",
+    "h": "Generatore di schede sulle sillabe"
+   },
+   {
+    "p": "/it/tools/imparo-a-scrivere-le-lettere",
+    "h": "La bottega delle lettere: imparo a scrivere le lettere"
+   },
+   {
+    "p": "/it/tools/tabellone-delle-sillabe",
+    "h": "Tabellone delle sillabe"
+   },
+   {
+    "p": "/it/tools/righello",
+    "h": "Righello"
+   },
+   {
+    "p": "/it/tools/decine-e-unita",
+    "h": "Laboratorio di decine e unità"
+   },
+   {
+    "p": "/it/tools/generatore-crittogrammi",
+    "h": "Generatore di Crittogrammi"
+   },
+   {
+    "p": "/it/tools/generatore-puzzle-matematici",
+    "h": "Generatore di puzzle matematici"
+   },
+   {
+    "p": "/it/tools/abaco-da-20",
+    "h": "Abaco da 20"
+   }
   ]
  },
  "nl": {
@@ -1066,6 +1306,28 @@
   ],
   "activities": [
    "sorteren-en-tellen"
+  ],
+  "tools": [
+   {
+    "p": "/nl/tools/cryptogram-maker",
+    "h": "Cryptogram-maker"
+   },
+   {
+    "p": "/nl/tools/patronen-werkblad-maker",
+    "h": "Patronen Werkblad Maker"
+   },
+   {
+    "p": "/nl/tools/lettergrepen-klappen",
+    "h": "Klap de klankgroepen"
+   },
+   {
+    "p": "/nl/tools/flitsbeelden",
+    "h": "Flitsbeelden"
+   },
+   {
+    "p": "/nl/tools/rekenrek",
+    "h": "Rekenrek"
+   }
   ]
  },
  "sv": {
@@ -1395,6 +1657,44 @@
   "activities": [
    "las-vanliga-ord-ak-1",
    "skriv-siffrorna-0-till-9-skrivrad"
+  ],
+  "tools": [
+   {
+    "p": "/sv/tools/ordsoek-skapare",
+    "h": "Ordsöks-skaparen"
+   },
+   {
+    "p": "/sv/tools/klappa-stavelser",
+    "h": "Klappa stavelser"
+   },
+   {
+    "p": "/sv/tools/skriva-bokstaver",
+    "h": "Bokstavsverkstaden: skriva bokstäver"
+   },
+   {
+    "p": "/sv/tools/skrivoevningar-skapare",
+    "h": "Skapa skrivövningar"
+   },
+   {
+    "p": "/sv/tools/tom-tallinje",
+    "h": "Tom tallinje"
+   },
+   {
+    "p": "/sv/tools/moenster-arbetsblad-skapare",
+    "h": "Skapa arbetsblad i mönster"
+   },
+   {
+    "p": "/sv/worksheet-makers/skapa-arbetsblad-om-dubbelt-och-halften",
+    "h": "Skapa arbetsblad om dubbelt och hälften"
+   },
+   {
+    "p": "/sv/tools/tallinje",
+    "h": "Tallinje"
+   },
+   {
+    "p": "/sv/tools/linjer-ovningar-skapare",
+    "h": "Skapa linjeövningar"
+   }
   ]
  },
  "da": {
@@ -1432,7 +1732,17 @@
     "h": "Tiere og enere: forstå positionssystemet"
    }
   ],
-  "activities": []
+  "activities": [],
+  "tools": [
+   {
+    "p": "/da/tools/skriveovelser-skaber",
+    "h": "Skriveøvelser"
+   },
+   {
+    "p": "/da/tools/ordsoegning-skaber",
+    "h": "Ordsøgning"
+   }
+  ]
  },
  "no": {
   "worksheets": [
@@ -1621,6 +1931,40 @@
   "activities": [
    "les-hoyfrekvente-ord-2-trinn",
    "tell-pengene-2-trinn"
+  ],
+  "tools": [
+   {
+    "p": "/no/tools/bildekryssord-skaper",
+    "h": "Bildekryssord"
+   },
+   {
+    "p": "/no/tools/skriveverkstedet",
+    "h": "Skriveverkstedet"
+   },
+   {
+    "p": "/no/tools/ordsoek-skaper",
+    "h": "Ordsøk"
+   },
+   {
+    "p": "/no/tools/dagen-var",
+    "h": "Dagen vår"
+   },
+   {
+    "p": "/no/tools/bildebingo-skaper",
+    "h": "Bildebingo"
+   },
+   {
+    "p": "/no/tools/tom-tallinje",
+    "h": "Tom tallinje"
+   },
+   {
+    "p": "/no/tools/subtraksjons-arbeidsark-skaper",
+    "h": "Subtraksjons-arbeidsark"
+   },
+   {
+    "p": "/no/tools/stasjonstavle",
+    "h": "Stasjonstavle"
+   }
   ]
  },
  "fi": {
@@ -1740,6 +2084,20 @@
     "h": "Sää: tehtäviä auringosta lumeen"
    }
   ],
-  "activities": []
+  "activities": [],
+  "tools": [
+   {
+    "p": "/fi/tools/bingokortti-generaattori",
+    "h": "Bingokorttigeneraattori"
+   },
+   {
+    "p": "/fi/tools/helmitaulu",
+    "h": "Helmitaulu"
+   },
+   {
+    "p": "/fi/tools/lukusuora",
+    "h": "Lukusuora"
+   }
+  ]
  }
 }

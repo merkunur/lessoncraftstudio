@@ -3147,6 +3147,16 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Held: 15 pages about Sami life and minorities, until a member of the group has read them.
 - Last French point: 224 of the oldest pages printed "Prénom:" without the French space and "Made with"; renewed, 52 guides and 37 substitute lessons built again. All replaced page versions deleted on the server (145 GB) and on the PC.
 
+## 2026-12-24 (3) — GOOGLE VISIBILITY, the rest at once
+
+- The /worksheets hub of all 11 languages linked 144 topic pages through addresses with a slash at the end, which are redirects (1,199 of the 1,261 redirects Googlebot
+  got in 8 days were such addresses). The links are direct now; the same in the footer's activity links and the search index.
+- 84 tool and worksheet-maker pages at positions 4-10 are linked from the worksheet pages (`seo-priority.json` `tools`, three per page).
+- Topic pages in 10 languages: introduction, questions and automatic Google description written new, natively, so that any type name fits; class names in the
+  sentence form ("pour le CP", `nameInSentence`); wrong claims removed ("every sheet has an answer key / exists in 11 languages"). One native review, all applied.
+- Checked: Google is not blocked (Cloudflare stopped 0 visits of the real Googlebot in 3 days), served in 0.02-0.8 s. Of 89,892 visits in 8 days 49,022 went to
+  worksheet copies and 5,298 to worksheet pages for search: this is what step 1 closed.
+
 ## 2026-12-24 (2) — GOOGLE VISIBILITY, the three steps (after the four languages were closed)
 
 - Full backup on the PC first: 264,967 of 264,967 pages, 200 GB; the November base and its four increments are gone.

@@ -2,7 +2,8 @@
 /**
  * The two lists behind "one search = one page" and "strengthen before adding" (CLAUDE.md, Google visibility, 2026-12-24).
  *
- *  frontend/content/seo-priority.json       { <locale>: { worksheets: [slug], topics: [{ p: path, h: heading }], activities: [slug] } }
+ *  frontend/content/seo-priority.json       { <locale>: { worksheets: [slug], topics: [{ p: path, h: heading }], activities: [slug],
+ *      tools: [{ p, h }] (tools and worksheet makers; h = its heading, plus the searched words when the heading is a name) } }
  *      our pages at average position 3.5-10.5 in the Search Console export, most impressions first. The related links of every
  *      worksheet landing and the worksheet lists of the topic pages show them first.
  *  frontend/content/seo-merged-series.json  { <locale>: ["type|mode"] }
@@ -43,6 +44,7 @@ for (const loc of LOCALES) {
     worksheets: near.map(([u]) => u.split('/')).filter((s) => s[2] === 'worksheets' && s.length === 4 && slugs.has(s[3])).map((s) => s[3]),
     topics: near.map(([u]) => u).filter((u) => u.startsWith(`/${loc}/topic/`)).filter((u) => { if (heads[u]) return true; need.push(u); return false; }).map((u) => ({ p: u, h: heads[u] })),
     activities: near.map(([u]) => u.split('/')).filter((s) => s[2] === 'activities' && s.length === 4).map((s) => s[3]),
+    tools: near.map(([u]) => u).filter((u) => /^\/[a-z]{2}\/(tools|worksheet-makers)\/[^/]+$/.test(u)).filter((u) => { if (heads[u]) return true; need.push(u); return false; }).map((u) => ({ p: u, h: heads[u] })),
   };
   nP += priority[loc].worksheets.length; nT += priority[loc].topics.length;
 }

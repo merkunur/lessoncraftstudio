@@ -54,7 +54,7 @@ import {
   getSubjectHubDeepCopy,
 } from '@/lib/subject-hub';
 import { landingSlugForDeck, canonicalDeckAssets, landingsForIntersection } from '@/lib/seo/landing-content';
-import { renderTopicTitle } from '@/lib/seo/topic-title-format';
+import { nameInSentence, renderTopicTitle } from '@/lib/seo/topic-title-format';
 import TopicLandingLinks from '@/components/topic/TopicLandingLinks';
 import { isSeasonalHubUpgraded, seasonalGradeTitle, SeasonalKey } from '@/lib/seasonal-hub';
 import { getIntersectionOverride } from '@/lib/seo/topic-overrides';
@@ -623,7 +623,7 @@ export async function generateMetadata({
   // returning null when the authored prose is too short — chain then composes.
   const prosePreview = intersectionProseMeta(intersectionProse);
   const description =
-    intersectionMeta ?? prosePreview ?? composeIntersectionDescription(axis1, axis2, name1, name2, ti);
+    intersectionMeta ?? prosePreview ?? composeIntersectionDescription(axis1, axis2, nameInSentence(locale, axisKey1, name1), nameInSentence(locale, axisKey2, name2), ti);
 
   // SEO RESCUE Part 2 W1: a 2-axis intersection is GENUINELY UNIQUE only when it
   // has authored topicProse OR topicMeta; otherwise it's a thin generic-template

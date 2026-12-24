@@ -914,7 +914,7 @@
   "topicPage": {
     "meta": {
       "title": "Hojas de trabajo de {topic}",
-      "description": "Hojas de trabajo de {topic} gratuitas y PDFs imprimibles. Actividades interactivas para aulas de la primera infancia."
+      "description": "{topic}: hojas de trabajo para imprimir en PDF o practicar en pantalla, de preescolar a tercero de primaria."
     },
     "heading": {
       "exerciseType": "Hojas de trabajo de {topic}",
@@ -922,9 +922,9 @@
       "educationalLevel": "Hojas de trabajo para {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Aquí encontrarás las hojas de trabajo de {topic} a medida que las añadamos} =1 {Aquí tienes 1 hoja de trabajo de {topic}} other {Aquí tienes # hojas de trabajo de {topic}}}, todas para imprimir en PDF y para jugar en línea en el navegador con una cuenta gratuita. Dan a los docentes de preescolar y primaria una forma rápida y sin preparación de practicar {topic} en clase o en casa, cada hoja incluye su hoja de respuestas y todo el conjunto está disponible en los 11 idiomas en los que publicamos. Úsalas para calentamientos con todo el grupo, rotaciones en grupos pequeños o práctica para llevar a casa que afianza las destrezas de {topic} al ritmo de cada niño, y combina la versión interactiva con la imprimible para que los niños reciban primero respuesta inmediata y consoliden después con calma.",
-      "theme": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo con tema de {topic} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo con tema de {topic}} other {Esta página reúne # hojas de trabajo con tema de {topic}}} para aulas de preescolar y primaria: tareas de contar, clasificar, emparejar y lectura inicial que comparten los mismos dibujos amables de {topic}. Cada una se imprime y se juega en línea con una cuenta gratuita, incluye su hoja de respuestas y está lista en los 11 idiomas que admitimos. Como los dibujos de {topic} se mantienen iguales en todas las actividades, los niños se centran en la destreza en lugar de descifrar un contexto nuevo cada vez, lo que hace que el conjunto resulte práctico para grupos de distintos niveles y para quienes aún están aprendiendo la lengua del aula.",
-      "educationalLevel": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo para {topic} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo para {topic}} other {Esta página reúne # hojas de trabajo para {topic}}}, que abarcan matemáticas iniciales, fonética y vocabulario con el nivel de reto adecuado. Cada una es un PDF imprimible con su actividad correspondiente para jugar en línea y su hoja de respuestas, y todas están disponibles en los 11 idiomas en los que publicamos. Todo lo de aquí está pensado para {topic}, así que puedes repartirlo sabiendo que el nivel de dificultad ya encaja, y recurrir a un tema más fácil o más difícil cuando un niño necesite otro paso."
+      "exerciseType": "{count, plural, =0 {Aquí reunimos hojas de trabajo de la sección “{topic}”} =1 {Aquí hay 1 hoja de trabajo de la sección “{topic}”} other {Aquí hay # hojas de trabajo de la sección “{topic}”}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other { En todas las hojas se practica lo mismo, con dibujos y niveles distintos. Empieza con una hoja fácil entre todos para que quede clara la actividad; después, cada niño sigue a su nivel.}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas.",
+      "theme": "{count, plural, =0 {Aquí reunimos hojas de trabajo con el tema “{topic}”} =1 {Aquí hay 1 hoja de trabajo con el tema “{topic}”} other {Aquí hay # hojas de trabajo con el tema “{topic}”}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other { Los dibujos son del mismo tema, pero las actividades cambian: contar, clasificar, formar pares y leer las primeras palabras. Así todo el grupo trabaja el mismo tema, cada quien a su nivel.}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas.",
+      "educationalLevel": "{count, plural, =0 {Aquí reunimos hojas de trabajo para {topic}} =1 {Aquí hay 1 hoja de trabajo para {topic}} other {Aquí hay # hojas de trabajo para {topic}}}{count, plural, =1 {} other {, por ejemplo, de matemáticas y lectura}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other {{count, plural, =1 {} other { Elige una hoja más fácil o más difícil cuando un niño lo necesite.}}}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas."
     },
     "decksCount": "{count, plural, =0 {Aún no hay hojas de trabajo} =1 {1 hoja de trabajo} other {# hojas de trabajo}}",
     "deckCard": {
@@ -943,29 +943,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo de {primary} para {secondary} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo de {primary} para {secondary}} other {Esta página reúne # hojas de trabajo de {primary} para {secondary}}}. Cada una es un PDF imprimible con su actividad correspondiente para jugar en línea y su hoja de respuestas, creada para aulas de preescolar y primaria y disponible en los 11 idiomas en los que publica LessonCraftStudio. Combinar {primary} con {secondary} reduce todo el catálogo a las hojas de trabajo que encajan con ambos a la vez, así que puedes ajustar la tarea al nivel de tu clase y a sus intereses en un solo paso: práctico para planear una sesión concreta, diferenciar dentro de un grupo de distintos niveles o dar a quienes terminan pronto algo que sigue formando parte de la lección.",
+      "intro": "{count, plural, =0 {Aquí reunimos hojas de trabajo de las secciones “{primary}” y “{secondary}”} =1 {Aquí hay 1 hoja de trabajo de las secciones “{primary}” y “{secondary}”} other {Aquí hay # hojas de trabajo de las secciones “{primary}” y “{secondary}”}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis. Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo de {primary} para {secondary} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo de {primary} para {secondary}} other {Esta página reúne # hojas de trabajo de {primary} para {secondary}}}. Cada una es un PDF imprimible con su actividad correspondiente para jugar en línea y su hoja de respuestas, creada para aulas de preescolar y primaria y disponible en los 11 idiomas en los que publica LessonCraftStudio. Combinar el tema {primary} con el nivel {secondary} reduce el catálogo a las actividades que encajan con el interés y el nivel a la vez: práctico para planear una sesión que tu clase reconozca y pueda hacer, o para dar a quienes terminan pronto algo que sigue formando parte de la lección.",
-        "typeTheme": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo de {secondary} sobre {primary} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo de {secondary} sobre {primary}} other {Esta página reúne # hojas de trabajo de {secondary} sobre {primary}}}. Cada una es un PDF imprimible con su actividad correspondiente para jugar en línea y su hoja de respuestas, creada para aulas de preescolar y primaria y disponible en los 11 idiomas en los que publica LessonCraftStudio. Fijar el tipo de tarea {secondary} al tema {primary} mantiene la práctica constante mientras el contexto sigue siendo motivador: útil para trabajar una destreza a través de un tema que ya le gusta a tu clase, o para diferenciar dentro de un grupo de distintos niveles.",
-        "typeLevel": "{count, plural, =0 {Aquí aparecerán las hojas de trabajo de {secondary} para {primary} a medida que las publiquemos} =1 {Esta página tiene 1 hoja de trabajo de {secondary} para {primary}} other {Esta página reúne # hojas de trabajo de {secondary} para {primary}}}. Cada una es un PDF imprimible con su actividad correspondiente para jugar en línea y su hoja de respuestas, creada para aulas de preescolar y primaria y disponible en los 11 idiomas en los que publica LessonCraftStudio. Ajustar el formato {secondary} al nivel {primary} mantiene el reto justo donde está tu clase: rápido de asignar para práctica concreta, repaso o quien termina pronto y necesita un desafío."
+        "themeLevel": "{count, plural, =0 {Aquí reunimos hojas de trabajo con el tema “{primary}” para {secondary}} =1 {Aquí hay 1 hoja de trabajo con el tema “{primary}” para {secondary}} other {Aquí hay # hojas de trabajo con el tema “{primary}” para {secondary}}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other { Todas son del mismo tema y del mismo nivel, así que es fácil armar una clase o una semana temática.}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas.",
+        "typeTheme": "{count, plural, =0 {Aquí reunimos hojas de trabajo de la sección “{secondary}” con el tema “{primary}”} =1 {Aquí hay 1 hoja de trabajo de la sección “{secondary}” con el tema “{primary}”} other {Aquí hay # hojas de trabajo de la sección “{secondary}” con el tema “{primary}”}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other { Los niños practican lo mismo varias veces con dibujos de un tema que ya conocen.}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas.",
+        "typeLevel": "{count, plural, =0 {Aquí reunimos hojas de trabajo de la sección “{secondary}” para {primary}} =1 {Aquí hay 1 hoja de trabajo de la sección “{secondary}” para {primary}} other {Aquí hay # hojas de trabajo de la sección “{secondary}” para {primary}}}. Para imprimir en PDF o practicar en pantalla con una cuenta gratis.{count, plural, =1 {} other {{count, plural, =1 {} other { Sirven para practicar en grupo, para repasar o como actividad extra para quien termina antes.}}}} Cuando hay una sola respuesta correcta, se incluye la hoja de respuestas."
       },
       "meta": {
-        "themeLevel": "Fichas gratis e interactivas de {theme} para {level}: PDF imprimibles y actividades para jugar en línea en el aula de preescolar y primaria.",
-        "themeType": "Fichas gratis e interactivas de {type} con tema de {theme}: PDF imprimibles y actividades para jugar en línea en preescolar y primaria.",
-        "levelType": "Fichas gratis e interactivas de {type} para {level}: PDF imprimibles y actividades para jugar en línea en el aula de preescolar y primaria.",
-        "themeLevelShort": "Fichas de {theme} para {level} — PDF gratis imprimibles y actividades interactivas para jugar en línea en primaria.",
-        "themeTypeShort": "Fichas de {type} con tema de {theme} — PDF gratis imprimibles y actividades interactivas para jugar en línea.",
-        "levelTypeShort": "Fichas de {type} para {level} — PDF gratis imprimibles y actividades interactivas para jugar en línea en primaria."
+        "themeLevel": "Hojas de trabajo con el tema “{theme}” para {level}: imprímelas en PDF o practica en pantalla con una cuenta gratis. Para la escuela y la casa.",
+        "themeType": "{type}, tema “{theme}”: hojas de trabajo para imprimir en PDF o practicar en pantalla con una cuenta gratis. Para la escuela y la casa.",
+        "levelType": "{type} para {level}: hojas de trabajo para imprimir en PDF o practicar en pantalla con una cuenta gratis. Para la escuela y la casa.",
+        "themeLevelShort": "Hojas de trabajo con el tema “{theme}” para {level}: para imprimir o practicar en pantalla.",
+        "themeTypeShort": "{type}, tema “{theme}”: hojas de trabajo para imprimir o practicar en pantalla.",
+        "levelTypeShort": "{type} para {level}: hojas de trabajo para imprimir o practicar en pantalla."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} en otros idiomas",
+      "sameAxisKeyOtherLocales": "{topic}: otros idiomas",
       "relatedTopics": {
         "exerciseType": "Otros tipos de ejercicio",
         "theme": "Otros temas",
         "educationalLevel": "Otras edades"
       },
-      "otherAges": "{topic} para otras edades",
+      "otherAges": "{topic}: otras edades",
       "catalogHighlights": "Más del catálogo",
       "aria": {
         "languageBadge": "Idioma: {label}"
@@ -3005,20 +3005,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "¿Qué hojas de trabajo hay en esta página de {topic}?",
-        "a1": "{count, plural, =0 {Esta página reúne todas las hojas de trabajo de {topic} a medida que las publicamos} =1 {Esta página tiene 1 hoja de trabajo de {topic}: un PDF imprimible y una versión para jugar en línea} other {Esta página tiene # hojas de trabajo de {topic}, cada una con un PDF imprimible, una hoja de respuestas y una versión para jugar en línea}}.",
-        "q2": "¿Son gratis estas hojas de trabajo de {topic}?",
+        "q1": "¿Qué hay en la página “{topic}”?",
+        "a1": "{count, plural, =0 {Agregamos aquí las hojas de trabajo en cuanto están listas} =1 {1 hoja de trabajo, para imprimir en PDF o practicar en pantalla} other {# hojas de trabajo, para imprimir en PDF o practicar en pantalla}}.",
+        "q2": "¿Las hojas de trabajo son gratis?",
         "a2": "Sí, con una cuenta gratis: 10 usos al día en pantalla y 1 descarga en PDF al mes. La cuenta se crea en segundos, sin tarjeta.",
         "q3": "¿Para qué edades e idiomas son?",
-        "a3": "Están pensadas para niños de preescolar y primaria (de unos 4 a 8 años) y disponibles en los 11 idiomas en los que publica LessonCraftStudio, lo que las hace prácticas para aulas bilingües e internacionales."
+        "a3": "Están hechas para niños de preescolar a tercero de primaria (de unos 3 a 9 años). LessonCraftStudio tiene hojas de trabajo en 11 idiomas, lo que es práctico en grupos multilingües."
       },
       "intersection": {
-        "q1": "¿Qué hay en esta página de {primary} y {secondary}?",
-        "a1": "{count, plural, =0 {Esta página reúne las hojas de trabajo de {primary} para {secondary} a medida que las publicamos} =1 {Esta página tiene 1 hoja de trabajo de {primary} para {secondary}, con un PDF imprimible y una versión para jugar en línea} other {Esta página tiene # hojas de trabajo de {primary} para {secondary}, cada una con un PDF imprimible, una hoja de respuestas y una versión para jugar en línea}}.",
-        "q2": "¿Son gratis estas hojas de trabajo de {primary} para {secondary}?",
+        "q1": "¿Qué hay en la página “{primary} · {secondary}”?",
+        "a1": "{count, plural, =0 {Agregamos aquí las hojas de trabajo en cuanto están listas} =1 {1 hoja de trabajo, para imprimir en PDF o practicar en pantalla} other {# hojas de trabajo, para imprimir en PDF o practicar en pantalla}}.",
+        "q2": "¿Las hojas de trabajo son gratis?",
         "a2": "Sí, con una cuenta gratis: 10 usos al día en pantalla y 1 descarga en PDF al mes. La cuenta se crea en segundos, sin tarjeta.",
         "q3": "¿Para qué edades e idiomas son?",
-        "a3": "Sirven para niños de preescolar y primaria (de unos 4 a 8 años) y están disponibles en los 11 idiomas en los que publicamos."
+        "a3": "Están hechas para niños de preescolar a tercero de primaria (de unos 3 a 9 años). LessonCraftStudio tiene hojas de trabajo en 11 idiomas, lo que es práctico en grupos multilingües."
       },
       "activity": {
         "q1": "¿Qué enseña la actividad {title}?",

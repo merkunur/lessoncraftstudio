@@ -312,7 +312,7 @@ export function buildCategories({
   // crawlable index lives on /[locale]/activities, but a wider dropdown gives
   // more activities a persistent, every-page internal link.
   const activitiesItems: DropdownItem[] = availableActivities.slice(0, ACTIVITIES_NAV_COUNT).map(a => ({
-    href: `/${locale}/activities/${a.slug}/`,
+    href: `/${locale}/activities/${a.slug}`,
     label: a.title,
   }));
 

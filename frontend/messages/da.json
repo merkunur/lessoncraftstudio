@@ -1161,7 +1161,7 @@
   "topicPage": {
     "meta": {
       "title": "{topic}-arbejdsark",
-      "description": "Gratis {topic}-arbejdsark og udskrivbare PDF-filer. Interaktive aktiviteter til børnehaven."
+      "description": "{topic}: opgaveark til at printe som PDF og øve med på skærmen, fra børnehaven til 3. klasse."
     },
     "heading": {
       "exerciseType": "{topic}-arbejdsark",
@@ -1169,9 +1169,9 @@
       "educationalLevel": "Arbejdsark til {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Gennemse {topic}-arbejdsark her, efterhånden som vi lægger dem op} =1 {Her er 1 {topic}-arbejdsark} other {Her er # {topic}-arbejdsark}}, alle klar til at printe som PDF og løse online i browseren med en gratis konto. De giver lærere i børnehaveklasse til 3. klasse en hurtig måde uden forberedelse at øve {topic} i klassen eller hjemme, hvert ark kommer med facitliste, og hele sættet findes på de 11 sprog vi udgiver på. Brug dem til fælles opvarmning, rotation i små grupper eller øvelse derhjemme der bygger {topic}-færdigheder i hvert barns eget tempo, og kombinér den interaktive version med den printbare, så børnene først får øjeblikkelig feedback og bagefter rolig fastholdelse.",
-      "theme": "{count, plural, =0 {Arbejdsark med tema {topic} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 arbejdsark med tema {topic}} other {Denne side samler # arbejdsark med tema {topic}}} til klasser fra børnehaveklasse til 3. klasse — opgaver i tælling, sortering, parring og begyndende læsning, der alle deler de samme venlige {topic}-billeder. Hvert ark kan printes og løses online med en gratis konto, kommer med facitliste og er klar på alle 11 sprog vi understøtter. Fordi {topic}-billederne er de samme på tværs af aktiviteterne, fokuserer børnene på færdigheden i stedet for at skulle afkode en ny sammenhæng hver gang, hvilket gør sættet praktisk til grupper med blandede niveauer og til elever der stadig er ved at lære klassesproget.",
-      "educationalLevel": "{count, plural, =0 {Arbejdsark til {topic} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 arbejdsark til {topic}} other {Denne side samler # arbejdsark til {topic}}}, der spænder over tidlig matematik, fonologi og ordforråd på det rette udfordringsniveau. Hvert ark er en printbar PDF med en tilhørende spil-online-aktivitet og en facitliste, og alle findes på de 11 sprog vi udgiver på. Alt her er afstemt til {topic}, så du kan dele det ud velvidende at udfordringsniveauet allerede passer, og så gribe efter et lettere eller sværere tema når et barn har brug for et andet trin."
+      "exerciseType": "{count, plural, =0 {Her samler vi opgaveark under overskriften »{topic}«} =1 {Her finder du 1 opgaveark under overskriften »{topic}«} other {Her finder du # opgaveark under overskriften »{topic}«}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other { Med arkene øver børnene det samme med forskellige billeder og på forskellige niveauer. Lav gerne et let ark sammen først, så alle forstår opgaven, og lad derefter hvert barn fortsætte på sit eget niveau.}} Der er en facitliste, når opgaven har ét rigtigt svar.",
+      "theme": "{count, plural, =0 {Her samler vi opgaveark med temaet »{topic}«} =1 {Her finder du 1 opgaveark med temaet »{topic}«} other {Her finder du # opgaveark med temaet »{topic}«}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other { Billederne hører til samme tema, men opgaverne er forskellige: tælle, sortere, finde par og læse de første ord. Så kan hele gruppen arbejde med samme tema på forskellige niveauer.}} Der er en facitliste, når opgaven har ét rigtigt svar.",
+      "educationalLevel": "{count, plural, =0 {Her samler vi opgaveark til {topic}} =1 {Her finder du 1 opgaveark til {topic}} other {Her finder du # opgaveark til {topic}}}{count, plural, =1 {} other {, blandt andet i matematik og læsning}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other {{count, plural, =1 {} other { Vælg et lettere eller sværere ark, når et barn har brug for det.}}}} Der er en facitliste, når opgaven har ét rigtigt svar."
     },
     "decksCount": "{count, plural, =0 {Ingen arbejdsark endnu} =1 {1 arbejdsark} other {# arbejdsark}}",
     "deckCard": {
@@ -1190,29 +1190,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-arbejdsark til {secondary} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 {primary}-arbejdsark til {secondary}} other {Denne side samler # {primary}-arbejdsark til {secondary}}}. Hvert ark er en printbar PDF med en tilhørende spil-online-aktivitet og en facitliste, lavet til klasser fra børnehaveklasse til 3. klasse og tilgængelig på alle 11 sprog LessonCraftStudio udgiver på. At kombinere {primary} med {secondary} snævrer hele kataloget ind til de arbejdsark der passer til begge på én gang, så du kan matche opgaven til din klasses niveau og deres interesser i ét trin — praktisk, når du planlægger en fokuseret time, differentierer inden for en blandet gruppe eller giver dem, der hurtigt bliver færdige, noget, der stadig hører til timen.",
+      "intro": "{count, plural, =0 {Her samler vi opgaveark under overskrifterne »{primary}« og »{secondary}«} =1 {Her finder du 1 opgaveark under overskrifterne »{primary}« og »{secondary}«} other {Her finder du # opgaveark under overskrifterne »{primary}« og »{secondary}«}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto. Der er en facitliste, når opgaven har ét rigtigt svar.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-arbejdsark til {secondary} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 {primary}-arbejdsark til {secondary}} other {Denne side samler # {primary}-arbejdsark til {secondary}}}. Hvert ark er en printbar PDF med en tilhørende spil-online-aktivitet og en facitliste, lavet til klasser fra børnehaveklasse til 3. klasse og tilgængelig på alle 11 sprog LessonCraftStudio udgiver på. At forene temaet {primary} med niveauet {secondary} indsnævrer kataloget til aktiviteter, der passer til både interessen og niveauet på én gang — praktisk til at planlægge en time, klassen genkender og faktisk kan klare, eller til at give dem, der bliver hurtigt færdige, noget der stadig hører til timen.",
-        "typeTheme": "{count, plural, =0 {{secondary}-arbejdsark om {primary} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 {secondary}-arbejdsark om {primary}} other {Denne side samler # {secondary}-arbejdsark om {primary}}}. Hvert ark er en printbar PDF med en tilhørende spil-online-aktivitet og en facitliste, lavet til klasser fra børnehaveklasse til 3. klasse og tilgængelig på alle 11 sprog LessonCraftStudio udgiver på. At knytte opgavetypen {secondary} til temaet {primary} holder øvelsen stabil, mens konteksten forbliver motiverende — nyttigt til at træne én færdighed gennem et emne, klassen allerede holder af, eller til at differentiere inden for en blandet gruppe.",
-        "typeLevel": "{count, plural, =0 {{secondary}-arbejdsark til {primary} dukker op her, efterhånden som vi udgiver dem} =1 {Denne side har 1 {secondary}-arbejdsark til {primary}} other {Denne side samler # {secondary}-arbejdsark til {primary}}}. Hvert ark er en printbar PDF med en tilhørende spil-online-aktivitet og en facitliste, lavet til klasser fra børnehaveklasse til 3. klasse og tilgængelig på alle 11 sprog LessonCraftStudio udgiver på. At afstemme formatet {secondary} efter niveauet {primary} holder udfordringen præcis dér, hvor klassen er — hurtig at give for fokuseret træning, repetition eller en, der bliver hurtigt færdig og har brug for en udfordring."
+        "themeLevel": "{count, plural, =0 {Her samler vi opgaveark med temaet »{primary}« til {secondary}} =1 {Her finder du 1 opgaveark med temaet »{primary}« til {secondary}} other {Her finder du # opgaveark med temaet »{primary}« til {secondary}}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other { Alle ark hører til samme tema og er valgt til samme niveau, så det er let at sammensætte en time eller en temauge.}} Der er en facitliste, når opgaven har ét rigtigt svar.",
+        "typeTheme": "{count, plural, =0 {Her samler vi opgaveark under overskriften »{secondary}« med temaet »{primary}«} =1 {Her finder du 1 opgaveark under overskriften »{secondary}« med temaet »{primary}«} other {Her finder du # opgaveark under overskriften »{secondary}« med temaet »{primary}«}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other { Børnene øver det samme flere gange med billeder fra et tema, de kender.}} Der er en facitliste, når opgaven har ét rigtigt svar.",
+        "typeLevel": "{count, plural, =0 {Her samler vi opgaveark under overskriften »{secondary}« til {primary}} =1 {Her finder du 1 opgaveark under overskriften »{secondary}« til {primary}} other {Her finder du # opgaveark under overskriften »{secondary}« til {primary}}}. Print som PDF, eller lad børnene øve på skærmen med en gratis konto.{count, plural, =1 {} other {{count, plural, =1 {} other { De er gode, når gruppen skal øve sammen, til repetition eller som ekstraopgave til den, der er hurtigt færdig.}}}} Der er en facitliste, når opgaven har ét rigtigt svar."
       },
       "meta": {
-        "themeLevel": "Gratis printbare og interaktive opgaveark om {theme} til {level}: PDF-filer til at printe plus aktiviteter til at spille online for børnehave og indskoling.",
-        "themeType": "Gratis printbare og interaktive {type}-opgaveark med {theme} som tema: PDF-filer til at printe plus aktiviteter til at spille online for indskolingen.",
-        "levelType": "Gratis printbare og interaktive {type}-opgaveark til {level}: PDF-filer til at printe plus aktiviteter til at spille online for børnehave og indskoling.",
-        "themeLevelShort": "Gratis opgaveark om {theme} til {level} — printbare PDF-filer plus interaktive aktiviteter til at spille online.",
-        "themeTypeShort": "Gratis {type}-opgaveark med {theme} som tema — printbare PDF-filer plus interaktive aktiviteter online.",
-        "levelTypeShort": "Gratis {type}-opgaveark til {level} — printbare PDF-filer plus interaktive aktiviteter til at spille online."
+        "themeLevel": "Opgaveark med temaet »{theme}« til {level}: print dem som PDF, eller øv på skærmen med en gratis konto. Til skole og hjem.",
+        "themeType": "{type} med temaet »{theme}«: opgaveark til at printe som PDF eller øve med på skærmen med en gratis konto. Til skole og hjem.",
+        "levelType": "{type} til {level}: opgaveark til at printe som PDF eller øve med på skærmen med en gratis konto. Til skole og hjem.",
+        "themeLevelShort": "Opgaveark med temaet »{theme}« til {level}: til print og skærm.",
+        "themeTypeShort": "{type} med temaet »{theme}«: opgaveark til print og skærm.",
+        "levelTypeShort": "{type} til {level}: opgaveark til print og skærm."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} på andre sprog",
+      "sameAxisKeyOtherLocales": "{topic}: andre sprog",
       "relatedTopics": {
         "exerciseType": "Andre øvelsestyper",
         "theme": "Andre temaer",
         "educationalLevel": "Andre aldre"
       },
-      "otherAges": "{topic} for andre aldre",
+      "otherAges": "{topic}: andre aldre",
       "catalogHighlights": "Mere fra kataloget",
       "aria": {
         "languageBadge": "Sprog: {label}"
@@ -1810,20 +1810,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Hvilke arbejdsark er på denne {topic}-side?",
-        "a1": "{count, plural, =0 {Denne side samler hvert {topic}-arbejdsark, efterhånden som vi udgiver det} =1 {Denne side har 1 {topic}-arbejdsark — en printbar PDF plus en spil-online-version} other {Denne side har # {topic}-arbejdsark, hvert med en printbar PDF, en facitliste og en spil-online-version}}.",
-        "q2": "Er disse {topic}-arbejdsark gratis?",
+        "q1": "Hvad finder jeg på siden »{topic}«?",
+        "a1": "{count, plural, =0 {Vi samler opgavearkene her, efterhånden som de bliver færdige} =1 {1 opgaveark til at printe som PDF eller øve med på skærmen} other {# opgaveark til at printe som PDF eller øve med på skærmen}}.",
+        "q2": "Er opgavearkene gratis?",
         "a2": "Ja, med en gratis konto: øv på skærmen 10 gange om dagen, og download 1 PDF om måneden. Kontoen opretter du på få sekunder, uden betalingskort.",
         "q3": "Hvilke aldre og sprog er de til?",
-        "a3": "De er lavet til elever fra børnehaveklasse til 3. klasse (cirka 4-8 år) og findes på alle 11 sprog LessonCraftStudio udgiver på, hvilket gør dem praktiske til tosprogede og internationale klasseværelser."
+        "a3": "De er lavet til børn fra børnehaven til 3. klasse (cirka 3-9 år). LessonCraftStudio har opgaveark på 11 sprog, og det er praktisk i flersprogede grupper."
       },
       "intersection": {
-        "q1": "Hvad er der på denne side med {primary} og {secondary}?",
-        "a1": "{count, plural, =0 {Denne side samler {primary}-arbejdsark til {secondary}, efterhånden som vi udgiver dem} =1 {Denne side har 1 {primary}-arbejdsark til {secondary}, med en printbar PDF og en spil-online-version} other {Denne side har # {primary}-arbejdsark til {secondary}, hvert med en printbar PDF, en facitliste og en spil-online-version}}.",
-        "q2": "Er disse {primary}-arbejdsark til {secondary} gratis?",
+        "q1": "Hvad finder jeg på siden »{primary} · {secondary}«?",
+        "a1": "{count, plural, =0 {Vi samler opgavearkene her, efterhånden som de bliver færdige} =1 {1 opgaveark til at printe som PDF eller øve med på skærmen} other {# opgaveark til at printe som PDF eller øve med på skærmen}}.",
+        "q2": "Er opgavearkene gratis?",
         "a2": "Ja, med en gratis konto: øv på skærmen 10 gange om dagen, og download 1 PDF om måneden. Kontoen opretter du på få sekunder, uden betalingskort.",
         "q3": "Hvilke aldre og sprog er de til?",
-        "a3": "De passer til elever fra børnehaveklasse til 3. klasse (cirka 4-8 år) og findes på alle 11 sprog vi udgiver på."
+        "a3": "De er lavet til børn fra børnehaven til 3. klasse (cirka 3-9 år). LessonCraftStudio har opgaveark på 11 sprog, og det er praktisk i flersprogede grupper."
       },
       "activity": {
         "q1": "Hvad lærer {title}-aktiviteten?",

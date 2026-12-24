@@ -45,8 +45,8 @@ One line per defect: language · page or picture · what is wrong · the correct
 ## 7. Search only
 - all · G1-110 "Domino Math" has `arrays-multiplication` in its address. Content right; advice: leave it.
 
-- all but en · topic pages: introduction, questions and automatic descriptions put a type name into a fixed sentence ("fiches de {name} pour {grade}");
-  names that are a phrase or a verb read wrongly there (messages `topicPage.intersection`, `topicFaq`). Headings and titles were corrected on 24 December.
+- de, no, it, pt · names of the two youngest stages on the topic pages: de calls the 3-5 stage "Vorschule" and the 5-7 stage "Kindergarten" (the other way round
+  in Germany); no, it, pt say "5-7" for a stage that ends at 5 or 6. The sentences are right since 24 December, the headings still carry the old names.
 
 ## 8. For the sessions of fi, da, it, es, pt
 - da · G2-332: "vandpyt" has no picture any more, levels 1 and 2 do not build.

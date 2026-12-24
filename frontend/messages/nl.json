@@ -901,7 +901,7 @@
   "topicPage": {
     "meta": {
       "title": "Werkbladen voor {topic}",
-      "description": "Gratis {topic}-werkbladen en afdrukbare PDFs. Interactieve activiteiten voor klassen in de eerste schooljaren."
+      "description": "{topic}: werkbladen om als pdf te printen of op het scherm te maken, van peuters tot en met groep 5."
     },
     "heading": {
       "exerciseType": "Werkbladen voor {topic}",
@@ -909,9 +909,9 @@
       "educationalLevel": "Werkbladen voor {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Bekijk hier de {topic}-werkbladen zodra we ze toevoegen} =1 {Hier is 1 {topic}-werkblad} other {Hier zijn # {topic}-werkbladen}}, allemaal af te drukken als PDF en online te spelen in de browser met een gratis account. Ze geven leerkrachten van groep 1 tot en met 5 een snelle manier zonder voorbereiding om {topic} te oefenen in de klas of thuis, bij elk werkblad zit een antwoordblad, en de hele set is beschikbaar in de 11 talen waarin we publiceren. Gebruik ze als klassikale opwarmer, voor rotaties in kleine groepjes of als oefening voor thuis die {topic}-vaardigheden in het eigen tempo van elk kind opbouwt, en combineer de interactieve versie met de afdrukbare zodat kinderen eerst meteen feedback krijgen en daarna rustig kunnen inoefenen.",
-      "theme": "{count, plural, =0 {Werkbladen met het thema {topic} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 werkblad met het thema {topic}} other {Deze pagina verzamelt # werkbladen met het thema {topic}}} voor groep 1 tot en met 5 — tellen, sorteren, koppelen en eerste leesoefeningen die allemaal dezelfde vriendelijke {topic}-plaatjes delen. Elk werkblad is af te drukken en online te spelen met een gratis account, komt met een antwoordblad en is klaar in alle 11 talen die we ondersteunen. Doordat de {topic}-plaatjes in alle oefeningen gelijk blijven, richten kinderen zich op de vaardigheid in plaats van telkens een nieuwe context te ontcijferen, wat de set handig maakt voor groepen met verschillende niveaus en voor leerlingen die de klastaal nog aan het opbouwen zijn.",
-      "educationalLevel": "{count, plural, =0 {Werkbladen voor {topic} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 werkblad voor {topic}} other {Deze pagina bundelt # werkbladen voor {topic}}}, met beginnend rekenen, klankoefeningen en woordenschat op het juiste uitdagingsniveau. Elk werkblad is een afdrukbare PDF met een bijpassende online activiteit en een antwoordblad, en is beschikbaar in de 11 talen waarin we publiceren. Alles hier is afgestemd op {topic}, dus u kunt het uitdelen in de wetenschap dat het niveau al past, en grijp daarna naar een makkelijker of moeilijker thema wanneer een kind een andere stap nodig heeft."
+      "exerciseType": "{count, plural, =0 {Hier verzamelen we werkbladen onder de titel ‘{topic}’} =1 {Hier vind je 1 werkblad onder de titel ‘{topic}’} other {Hier vind je # werkbladen onder de titel ‘{topic}’}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { Met de werkbladen oefenen kinderen hetzelfde, met andere plaatjes en op verschillende niveaus. Maak eerst samen een makkelijk werkblad, zodat iedereen weet wat de bedoeling is. Daarna gaat elk kind op het eigen niveau verder.}} Als er één goed antwoord is, zit er een antwoordblad bij.",
+      "theme": "{count, plural, =0 {Hier verzamelen we werkbladen over het thema ‘{topic}’} =1 {Hier vind je 1 werkblad over het thema ‘{topic}’} other {Hier vind je # werkbladen over het thema ‘{topic}’}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { De plaatjes horen bij hetzelfde thema, maar de opdrachten verschillen: tellen, sorteren, paren zoeken en de eerste woorden lezen. Zo werkt de hele groep aan één thema, ieder op het eigen niveau.}} Als er één goed antwoord is, zit er een antwoordblad bij.",
+      "educationalLevel": "{count, plural, =0 {Hier verzamelen we werkbladen voor {topic}} =1 {Hier vind je 1 werkblad voor {topic}} other {Hier vind je # werkbladen voor {topic}}}{count, plural, =1 {} other {, onder andere voor rekenen en lezen}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { Kies een makkelijker of moeilijker werkblad als een kind dat nodig heeft.}} Als er één goed antwoord is, zit er een antwoordblad bij."
     },
     "decksCount": "{count, plural, =0 {Nog geen werkbladen} =1 {1 werkblad} other {# werkbladen}}",
     "deckCard": {
@@ -930,29 +930,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-werkbladen voor {secondary} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 {primary}-werkblad voor {secondary}} other {Deze pagina brengt # {primary}-werkbladen voor {secondary} samen}}. Elk werkblad is een afdrukbare PDF met een bijpassende online activiteit en een antwoordblad, gemaakt voor groep 1 tot en met 5 en beschikbaar in alle 11 talen waarin LessonCraftStudio publiceert. Door {primary} met {secondary} te combineren wordt de hele catalogus teruggebracht tot de werkbladen die bij allebei tegelijk passen, zodat u de oefening in één stap kunt afstemmen op het niveau én de interesses van uw klas — handig om een gerichte les te plannen, te differentiëren binnen een gemengde groep of snelle werkers iets te geven dat nog bij de les hoort.",
+      "intro": "{count, plural, =0 {Hier verzamelen we werkbladen onder de titels ‘{primary}’ en ‘{secondary}’} =1 {Hier vind je 1 werkblad onder de titels ‘{primary}’ en ‘{secondary}’} other {Hier vind je # werkbladen onder de titels ‘{primary}’ en ‘{secondary}’}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm. Als er één goed antwoord is, zit er een antwoordblad bij.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-werkbladen voor {secondary} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 {primary}-werkblad voor {secondary}} other {Deze pagina brengt # {primary}-werkbladen voor {secondary} samen}}. Elk werkblad is een afdrukbare PDF met een bijpassende online activiteit en een antwoordblad, gemaakt voor groep 1 tot en met 5 en beschikbaar in alle 11 talen waarin LessonCraftStudio publiceert. Het thema {primary} koppelen aan het niveau {secondary} beperkt de catalogus tot activiteiten die bij zowel de interesse als het niveau passen — handig om een les te plannen die uw klas herkent en ook echt aankan, of om snelle werkers iets te geven dat nog bij de les hoort.",
-        "typeTheme": "{count, plural, =0 {{secondary}-werkbladen rond {primary} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 {secondary}-werkblad rond {primary}} other {Deze pagina brengt # {secondary}-werkbladen rond {primary} samen}}. Elk werkblad is een afdrukbare PDF met een bijpassende online activiteit en een antwoordblad, gemaakt voor groep 1 tot en met 5 en beschikbaar in alle 11 talen waarin LessonCraftStudio publiceert. Het taaktype {secondary} aan het thema {primary} koppelen houdt de oefening gestaag terwijl de context motiverend blijft — handig om één vaardigheid te oefenen via een onderwerp waar uw klas al van houdt, of om binnen een gemengde groep te differentiëren.",
-        "typeLevel": "{count, plural, =0 {{secondary}-werkbladen voor {primary} verschijnen hier zodra we ze publiceren} =1 {Op deze pagina staat 1 {secondary}-werkblad voor {primary}} other {Deze pagina brengt # {secondary}-werkbladen voor {primary} samen}}. Elk werkblad is een afdrukbare PDF met een bijpassende online activiteit en een antwoordblad, gemaakt voor groep 1 tot en met 5 en beschikbaar in alle 11 talen waarin LessonCraftStudio publiceert. De vorm {secondary} afstemmen op het niveau {primary} houdt de uitdaging precies waar uw klas zit — snel te geven voor gerichte oefening, herhaling of een snelle werker die een uitdaging nodig heeft."
+        "themeLevel": "{count, plural, =0 {Hier verzamelen we werkbladen over het thema ‘{primary}’ voor {secondary}} =1 {Hier vind je 1 werkblad over het thema ‘{primary}’ voor {secondary}} other {Hier vind je # werkbladen over het thema ‘{primary}’ voor {secondary}}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { Alle werkbladen horen bij hetzelfde thema en hetzelfde niveau, zodat je er makkelijk een les of een themaweek mee samenstelt.}} Als er één goed antwoord is, zit er een antwoordblad bij.",
+        "typeTheme": "{count, plural, =0 {Hier verzamelen we werkbladen onder de titel ‘{secondary}’ over het thema ‘{primary}’} =1 {Hier vind je 1 werkblad onder de titel ‘{secondary}’ over het thema ‘{primary}’} other {Hier vind je # werkbladen onder de titel ‘{secondary}’ over het thema ‘{primary}’}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { Kinderen oefenen hetzelfde een paar keer, met plaatjes bij een thema dat ze kennen.}} Als er één goed antwoord is, zit er een antwoordblad bij.",
+        "typeLevel": "{count, plural, =0 {Hier verzamelen we werkbladen voor {primary} onder de titel ‘{secondary}’} =1 {Hier vind je 1 werkblad voor {primary} onder de titel ‘{secondary}’} other {Hier vind je # werkbladen voor {primary} onder de titel ‘{secondary}’}}. Printen kan als pdf, en met een gratis account oefenen kinderen ook op het scherm.{count, plural, =1 {} other { Handig om met een groepje te oefenen, om te herhalen of als extra werk voor wie eerder klaar is.}} Als er één goed antwoord is, zit er een antwoordblad bij."
       },
       "meta": {
-        "themeLevel": "Gratis printbare en interactieve werkbladen over {theme} voor {level}: PDF-bestanden om te printen plus online oefeningen voor de basisschool.",
-        "themeType": "Gratis printbare en interactieve {type}-werkbladen met {theme} als thema: PDF-bestanden om te printen plus online oefeningen voor de basisschool.",
-        "levelType": "Gratis printbare en interactieve {type}-werkbladen voor {level}: PDF-bestanden om te printen plus online oefeningen voor de basisschool.",
-        "themeLevelShort": "Gratis werkbladen over {theme} voor {level} — printbare PDF-bestanden plus interactieve online oefeningen voor de basisschool.",
-        "themeTypeShort": "Gratis {type}-werkbladen met {theme} als thema — printbare PDF-bestanden plus interactieve online oefeningen voor de basisschool.",
-        "levelTypeShort": "Gratis {type}-werkbladen voor {level} — printbare PDF-bestanden plus interactieve online oefeningen voor de basisschool."
+        "themeLevel": "Werkbladen over het thema ‘{theme}’ voor {level}: print ze als pdf of oefen op het scherm met een gratis account. Voor school en thuis.",
+        "themeType": "{type}, thema ‘{theme}’: werkbladen om als pdf te printen of op het scherm te maken met een gratis account. Voor school en thuis.",
+        "levelType": "{type} voor {level}: werkbladen om als pdf te printen of op het scherm te maken met een gratis account. Voor school en thuis.",
+        "themeLevelShort": "Werkbladen over het thema ‘{theme}’ voor {level}: om te printen of op het scherm te maken.",
+        "themeTypeShort": "{type}, thema ‘{theme}’: werkbladen om te printen of op het scherm te maken.",
+        "levelTypeShort": "{type} voor {level}: werkbladen om te printen of op het scherm te maken."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} in andere talen",
+      "sameAxisKeyOtherLocales": "{topic}: andere talen",
       "relatedTopics": {
         "exerciseType": "Andere oefentypen",
         "theme": "Andere thema's",
         "educationalLevel": "Andere leeftijden"
       },
-      "otherAges": "{topic} voor andere leeftijden",
+      "otherAges": "{topic}: andere leeftijden",
       "catalogHighlights": "Meer uit de catalogus",
       "aria": {
         "languageBadge": "Taal: {label}"
@@ -1550,20 +1550,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Welke werkbladen staan er op deze {topic}-pagina?",
-        "a1": "{count, plural, =0 {Deze pagina verzamelt elk {topic}-werkblad zodra we het publiceren} =1 {Op deze pagina staat 1 {topic}-werkblad — een afdrukbare PDF plus een online versie} other {Op deze pagina staan # {topic}-werkbladen, elk met een afdrukbare PDF, een antwoordblad en een online versie}}.",
-        "q2": "Zijn deze {topic}-werkbladen gratis?",
+        "q1": "Wat vind je op de pagina ‘{topic}’?",
+        "a1": "{count, plural, =0 {We zetten de werkbladen hier online zodra ze klaar zijn} =1 {1 werkblad, om als pdf te printen of op het scherm te maken} other {# werkbladen, om als pdf te printen of op het scherm te maken}}.",
+        "q2": "Zijn de werkbladen gratis?",
         "a2": "Ja, met een gratis account: 10 keer per dag op het scherm oefenen en 1 pdf per maand downloaden. Het account maak je in een paar seconden aan, zonder creditcard.",
         "q3": "Voor welke leeftijden en talen zijn ze?",
-        "a3": "Ze zijn gemaakt voor leerlingen van groep 1 tot en met 5 (ongeveer 4-8 jaar) en beschikbaar in alle 11 talen waarin LessonCraftStudio publiceert, wat ze handig maakt voor tweetalige en internationale klassen."
+        "a3": "Ze zijn gemaakt voor kinderen van de peutergroep tot en met groep 5 (ongeveer 3 tot 9 jaar). LessonCraftStudio heeft werkbladen in 11 talen, wat handig is in meertalige groepen."
       },
       "intersection": {
-        "q1": "Wat staat er op deze pagina over {primary} en {secondary}?",
-        "a1": "{count, plural, =0 {Deze pagina verzamelt {primary}-werkbladen voor {secondary} zodra we ze publiceren} =1 {Op deze pagina staat 1 {primary}-werkblad voor {secondary}, met een afdrukbare PDF en een online versie} other {Op deze pagina staan # {primary}-werkbladen voor {secondary}, elk met een afdrukbare PDF, een antwoordblad en een online versie}}.",
-        "q2": "Zijn deze {primary}-werkbladen voor {secondary} gratis?",
+        "q1": "Wat vind je op de pagina ‘{primary} · {secondary}’?",
+        "a1": "{count, plural, =0 {We zetten de werkbladen hier online zodra ze klaar zijn} =1 {1 werkblad, om als pdf te printen of op het scherm te maken} other {# werkbladen, om als pdf te printen of op het scherm te maken}}.",
+        "q2": "Zijn de werkbladen gratis?",
         "a2": "Ja, met een gratis account: 10 keer per dag op het scherm oefenen en 1 pdf per maand downloaden. Het account maak je in een paar seconden aan, zonder creditcard.",
         "q3": "Voor welke leeftijden en talen zijn ze?",
-        "a3": "Ze passen bij leerlingen van groep 1 tot en met 5 (ongeveer 4-8 jaar) en zijn beschikbaar in alle 11 talen waarin we publiceren."
+        "a3": "Ze zijn gemaakt voor kinderen van de peutergroep tot en met groep 5 (ongeveer 3 tot 9 jaar). LessonCraftStudio heeft werkbladen in 11 talen, wat handig is in meertalige groepen."
       },
       "activity": {
         "q1": "Wat leert de activiteit {title}?",

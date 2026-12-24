@@ -87,3 +87,26 @@ export function renderTopicTitle(
   }
   return out;
 }
+
+/**
+ * The class or stage inside a sentence (2026-12-24): "pour le CP", "für die 1. Klasse", "1. luokalle". The taxonomy name is a
+ * heading ("CP (cours préparatoire)") and reads wrongly after a preposition. Keys: preschool … grade-3.
+ */
+const LEVEL_IN_SENTENCE: Record<string, [string, string, string, string, string]> = {
+  de: ['die Vorschule', 'den Kindergarten', 'die 1. Klasse', 'die 2. Klasse', 'die 3. Klasse'],
+  fr: ['la petite et la moyenne section', 'la grande section', 'le CP', 'le CE1', 'le CE2'],
+  sv: ['förskolan', 'förskoleklass', 'årskurs 1', 'årskurs 2', 'årskurs 3'],
+  no: ['barnehagen (3–5 år)', 'de eldste barna i barnehagen', '1. trinn', '2. trinn', '3. trinn'],
+  da: ['børnehaven', 'børnehaveklassen', '1. klasse', '2. klasse', '3. klasse'],
+  nl: ['peuters', 'kleuters', 'groep 3', 'groep 4', 'groep 5'],
+  fi: ['varhaiskasvatukseen', 'esiopetukseen', '1. luokalle', '2. luokalle', '3. luokalle'],
+  it: ['la scuola dell’infanzia (3-5 anni)', 'l’ultimo anno della scuola dell’infanzia', 'la classe prima', 'la classe seconda', 'la classe terza'],
+  es: ['preescolar', 'kínder', 'primero de primaria', 'segundo de primaria', 'tercero de primaria'],
+  pt: ['a educação infantil (3 a 5 anos)', 'o último ano da educação infantil', 'o 1º ano', 'o 2º ano', 'o 3º ano'],
+};
+const LEVEL_KEYS = ['preschool', 'kindergarten', 'grade-1', 'grade-2', 'grade-3'];
+
+export function nameInSentence(locale: string, axisKey: string | undefined, name: string): string {
+  const i = axisKey ? LEVEL_KEYS.indexOf(axisKey) : -1;
+  return (i >= 0 && LEVEL_IN_SENTENCE[locale]?.[i]) || name;
+}

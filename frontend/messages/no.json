@@ -1168,7 +1168,7 @@
   "topicPage": {
     "meta": {
       "title": "{topic}-arbeidsark",
-      "description": "Gratis {topic}-arbeidsark og utskrivbare PDF-filer. Interaktive aktiviteter for barnehagen."
+      "description": "{topic}: arbeidsark til å skrive ut som PDF og øve med på skjermen, fra barnehagen til 3. trinn."
     },
     "heading": {
       "exerciseType": "{topic}-arbeidsark",
@@ -1176,9 +1176,9 @@
       "educationalLevel": "Arbeidsark for {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Bla i {topic}-arbeidsark her etter hvert som vi legger dem til} =1 {Her er 1 {topic}-arbeidsark} other {Her er # {topic}-arbeidsark}}, alle klare til å skrives ut som PDF og løses i nettleseren med en gratis konto. De gir lærere i barnehagen og på 1.–3. trinn en rask måte uten forberedelser til å øve {topic} i klassen eller hjemme, hvert ark har en fasit, og hele settet finnes på de 11 språkene vi publiserer på. Bruk dem til oppvarming i full klasse, stasjonsarbeid i smågrupper eller hjemmeøving som bygger {topic}-ferdigheter i hvert barns eget tempo, og kombiner den interaktive versjonen med den utskrivbare så barna først får umiddelbar tilbakemelding og deretter rolig festning av kunnskapen.",
-      "theme": "{count, plural, =0 {Arbeidsark med tema {topic} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 arbeidsark med tema {topic}} other {Denne siden samler # arbeidsark med tema {topic}}} for barnehagen og 1.–3. trinn — telling, sortering, parkobling og tidlig lesing som alle deler de samme vennlige {topic}-bildene. Hvert ark kan skrives ut og løses på skjermen med en gratis konto, har en fasit, og er klart på alle de 11 språkene vi støtter. Fordi {topic}-bildene er de samme på tvers av aktivitetene, kan barna konsentrere seg om ferdigheten i stedet for å tyde en ny sammenheng hver gang, noe som gjør settet praktisk for grupper med blandet nivå og for elever som fortsatt bygger opp klasseromsspråket.",
-      "educationalLevel": "{count, plural, =0 {Arbeidsark for {topic} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 arbeidsark for {topic}} other {Denne siden samler # arbeidsark for {topic}}}, som spenner over tidlig matematikk, fonologi og ordforråd på riktig vanskelighetsnivå. Hvert ark er en utskrivbar PDF med en tilhørende spill-online-aktivitet og en fasit, og alle finnes på de 11 språkene vi publiserer på. Alt her er tilpasset {topic}, så du kan dele det ut og vite at vanskelighetsgraden allerede passer, og så heller hente et lettere eller vanskeligere tema når et barn trenger et annet steg."
+      "exerciseType": "{count, plural, =0 {Her samler vi arbeidsark under overskriften «{topic}»} =1 {Her finner du 1 arbeidsark under overskriften «{topic}»} other {Her finner du # arbeidsark under overskriften «{topic}»}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { Med arkene øver barna på det samme, med ulike bilder og på ulike nivåer. Gjør gjerne et lett ark sammen først, så alle skjønner oppgaven, og la så hvert barn fortsette på sitt eget nivå.}} Fasit følger med når oppgaven har ett riktig svar.",
+      "theme": "{count, plural, =0 {Her samler vi arbeidsark med temaet «{topic}»} =1 {Her finner du 1 arbeidsark med temaet «{topic}»} other {Her finner du # arbeidsark med temaet «{topic}»}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { Bildene hører til samme tema, men oppgavene er forskjellige: telle, sortere, finne par og lese de første ordene. Slik kan hele gruppa jobbe med samme tema på ulike nivåer.}} Fasit følger med når oppgaven har ett riktig svar.",
+      "educationalLevel": "{count, plural, =0 {Her samler vi arbeidsark for {topic}} =1 {Her finner du 1 arbeidsark for {topic}} other {Her finner du # arbeidsark for {topic}}}{count, plural, =1 {} other {, blant annet i matematikk og lesing}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { Velg et lettere eller vanskeligere ark når et barn trenger det.}} Fasit følger med når oppgaven har ett riktig svar."
     },
     "decksCount": "{count, plural, =0 {Ingen arbeidsark ennå} =1 {1 arbeidsark} other {# arbeidsark}}",
     "deckCard": {
@@ -1197,29 +1197,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-arbeidsark for {secondary} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 {primary}-arbeidsark for {secondary}} other {Denne siden samler # {primary}-arbeidsark for {secondary}}}. Hvert ark er en utskrivbar PDF med en tilhørende spill-online-aktivitet og en fasit, laget for barnehagen og 1.–3. trinn og tilgjengelig på alle de 11 språkene LessonCraftStudio publiserer på. Å kombinere {primary} med {secondary} snevrer hele katalogen inn til de arbeidsarkene som passer begge deler på én gang, så du kan tilpasse oppgaven til klassens nivå og interesser i ett steg — praktisk når du planlegger en fokusert økt, differensierer i en blandet gruppe eller gir dem som er tidlig ferdige noe som fortsatt hører til timen.",
+      "intro": "{count, plural, =0 {Her samler vi arbeidsark under overskriftene «{primary}» og «{secondary}»} =1 {Her finner du 1 arbeidsark under overskriftene «{primary}» og «{secondary}»} other {Her finner du # arbeidsark under overskriftene «{primary}» og «{secondary}»}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto. Fasit følger med når oppgaven har ett riktig svar.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-arbeidsark for {secondary} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 {primary}-arbeidsark for {secondary}} other {Denne siden samler # {primary}-arbeidsark for {secondary}}}. Hvert ark er en utskrivbar PDF med en tilhørende spill-online-aktivitet og en fasit, laget for barnehagen og 1.–3. trinn og tilgjengelig på alle de 11 språkene LessonCraftStudio publiserer på. Å forene temaet {primary} med nivået {secondary} snevrer katalogen inn til aktiviteter som passer både interessen og nivået på én gang — praktisk for å planlegge en time klassen kjenner igjen og faktisk mestrer, eller for å gi dem som blir tidlig ferdige noe som fortsatt hører til timen.",
-        "typeTheme": "{count, plural, =0 {{secondary}-arbeidsark om {primary} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 {secondary}-arbeidsark om {primary}} other {Denne siden samler # {secondary}-arbeidsark om {primary}}}. Hvert ark er en utskrivbar PDF med en tilhørende spill-online-aktivitet og en fasit, laget for barnehagen og 1.–3. trinn og tilgjengelig på alle de 11 språkene LessonCraftStudio publiserer på. Å knytte oppgavetypen {secondary} til temaet {primary} holder øvingen jevn mens konteksten forblir motiverende — nyttig for å trene én ferdighet gjennom et emne klassen allerede liker, eller for å differensiere i en blandet gruppe.",
-        "typeLevel": "{count, plural, =0 {{secondary}-arbeidsark for {primary} dukker opp her etter hvert som vi publiserer dem} =1 {Denne siden har 1 {secondary}-arbeidsark for {primary}} other {Denne siden samler # {secondary}-arbeidsark for {primary}}}. Hvert ark er en utskrivbar PDF med en tilhørende spill-online-aktivitet og en fasit, laget for barnehagen og 1.–3. trinn og tilgjengelig på alle de 11 språkene LessonCraftStudio publiserer på. Å tilpasse formatet {secondary} til nivået {primary} holder utfordringen akkurat der klassen er — rask å dele ut for fokusert øving, repetisjon eller en som blir tidlig ferdig og trenger en utfordring."
+        "themeLevel": "{count, plural, =0 {Her samler vi arbeidsark med temaet «{primary}» for {secondary}} =1 {Her finner du 1 arbeidsark med temaet «{primary}» for {secondary}} other {Her finner du # arbeidsark med temaet «{primary}» for {secondary}}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { Alle arkene hører til samme tema og er valgt for samme nivå, så det er lett å sette sammen en time eller en temauke.}} Fasit følger med når oppgaven har ett riktig svar.",
+        "typeTheme": "{count, plural, =0 {Her samler vi arbeidsark under overskriften «{secondary}» med temaet «{primary}»} =1 {Her finner du 1 arbeidsark under overskriften «{secondary}» med temaet «{primary}»} other {Her finner du # arbeidsark under overskriften «{secondary}» med temaet «{primary}»}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { Barna øver på det samme flere ganger med bilder fra et tema de kjenner igjen.}} Fasit følger med når oppgaven har ett riktig svar.",
+        "typeLevel": "{count, plural, =0 {Her samler vi arbeidsark for {primary} under overskriften «{secondary}»} =1 {Her finner du 1 arbeidsark for {primary} under overskriften «{secondary}»} other {Her finner du # arbeidsark for {primary} under overskriften «{secondary}»}}. Skriv ut som PDF, eller la barna øve på skjermen med en gratis konto.{count, plural, =1 {} other { De passer når gruppa skal øve på det samme, til repetisjon eller som ekstraoppgave for den som er tidlig ferdig.}} Fasit følger med når oppgaven har ett riktig svar."
       },
       "meta": {
-        "themeLevel": "Gratis utskrivbare og interaktive oppgaveark om {theme} for {level}: PDF-filer til utskrift pluss aktiviteter du spiller online for barnehage og småtrinn.",
-        "themeType": "Gratis utskrivbare og interaktive {type}-oppgaveark med {theme} som tema: PDF-filer til utskrift pluss aktiviteter du spiller online for småtrinnet.",
-        "levelType": "Gratis utskrivbare og interaktive {type}-oppgaveark for {level}: PDF-filer til utskrift pluss aktiviteter du spiller online for barnehage og småtrinn.",
-        "themeLevelShort": "Gratis oppgaveark om {theme} for {level} — utskrivbare PDF-filer pluss interaktive aktiviteter du spiller online.",
-        "themeTypeShort": "Gratis {type}-oppgaveark med {theme} som tema — utskrivbare PDF-filer pluss interaktive aktiviteter online.",
-        "levelTypeShort": "Gratis {type}-oppgaveark for {level} — utskrivbare PDF-filer pluss interaktive aktiviteter du spiller online."
+        "themeLevel": "Arbeidsark med temaet «{theme}» for {level}: skriv ut som PDF eller øv på skjermen med en gratis konto. Til skole og hjem.",
+        "themeType": "{type} med temaet «{theme}»: arbeidsark til å skrive ut som PDF eller øve med på skjermen med en gratis konto. Til skole og hjem.",
+        "levelType": "{type} for {level}: arbeidsark til å skrive ut som PDF eller øve med på skjermen med en gratis konto. Til skole og hjem.",
+        "themeLevelShort": "Arbeidsark med temaet «{theme}» for {level}: skriv ut som PDF eller øv på skjermen.",
+        "themeTypeShort": "{type} med temaet «{theme}»: arbeidsark til utskrift og skjerm.",
+        "levelTypeShort": "{type} for {level}: arbeidsark til utskrift og skjerm."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} på andre språk",
+      "sameAxisKeyOtherLocales": "{topic}: andre språk",
       "relatedTopics": {
         "exerciseType": "Andre øvelsestyper",
         "theme": "Andre temaer",
         "educationalLevel": "Andre aldre"
       },
-      "otherAges": "{topic} for andre aldre",
+      "otherAges": "{topic}: andre aldre",
       "catalogHighlights": "Mer fra katalogen",
       "aria": {
         "languageBadge": "Språk: {label}"
@@ -1817,20 +1817,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Hvilke arbeidsark finnes på denne {topic}-siden?",
-        "a1": "{count, plural, =0 {Denne siden samler alle {topic}-arbeidsark etter hvert som vi publiserer dem} =1 {Denne siden har 1 {topic}-arbeidsark — en utskrivbar PDF pluss en spill-online-versjon} other {Denne siden har # {topic}-arbeidsark, hvert med en utskrivbar PDF, en fasit og en spill-online-versjon}}.",
-        "q2": "Er disse {topic}-arbeidsarkene gratis?",
+        "q1": "Hva finner jeg på siden «{topic}»?",
+        "a1": "{count, plural, =0 {Vi samler arbeidsarkene her etter hvert som de blir ferdige} =1 {1 arbeidsark, til å skrive ut som PDF eller øve med på skjermen} other {# arbeidsark, til å skrive ut som PDF eller øve med på skjermen}}.",
+        "q2": "Er arbeidsarkene gratis?",
         "a2": "Ja, med en gratis konto: øv på skjermen 10 ganger om dagen, og last ned 1 PDF i måneden. Kontoen oppretter du på noen sekunder, uten betalingskort.",
         "q3": "Hvilke aldre og språk er de for?",
-        "a3": "De er laget for barn i barnehagen og på 1.–3. trinn (omtrent 4-8 år) og finnes på alle de 11 språkene LessonCraftStudio publiserer på, noe som gjør dem praktiske for tospråklige og internasjonale klasserom."
+        "a3": "De er laget for barn fra barnehagen til 3. trinn (omtrent 3–9 år). LessonCraftStudio har arbeidsark på 11 språk, noe som er praktisk i flerspråklige grupper."
       },
       "intersection": {
-        "q1": "Hva finnes på denne siden om {primary} og {secondary}?",
-        "a1": "{count, plural, =0 {Denne siden samler {primary}-arbeidsark for {secondary} etter hvert som vi publiserer dem} =1 {Denne siden har 1 {primary}-arbeidsark for {secondary}, med en utskrivbar PDF og en spill-online-versjon} other {Denne siden har # {primary}-arbeidsark for {secondary}, hvert med en utskrivbar PDF, en fasit og en spill-online-versjon}}.",
-        "q2": "Er disse {primary}-arbeidsarkene for {secondary} gratis?",
+        "q1": "Hva finner jeg på siden «{primary} · {secondary}»?",
+        "a1": "{count, plural, =0 {Vi samler arbeidsarkene her etter hvert som de blir ferdige} =1 {1 arbeidsark, til å skrive ut som PDF eller øve med på skjermen} other {# arbeidsark, til å skrive ut som PDF eller øve med på skjermen}}.",
+        "q2": "Er arbeidsarkene gratis?",
         "a2": "Ja, med en gratis konto: øv på skjermen 10 ganger om dagen, og last ned 1 PDF i måneden. Kontoen oppretter du på noen sekunder, uten betalingskort.",
         "q3": "Hvilke aldre og språk er de for?",
-        "a3": "De passer for barn i barnehagen og på 1.–3. trinn (omtrent 4-8 år) og finnes på alle de 11 språkene vi publiserer på."
+        "a3": "De er laget for barn fra barnehagen til 3. trinn (omtrent 3–9 år). LessonCraftStudio har arbeidsark på 11 språk, noe som er praktisk i flerspråklige grupper."
       },
       "activity": {
         "q1": "Hva lærer {title}-aktiviteten?",

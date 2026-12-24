@@ -1153,7 +1153,7 @@
   "topicPage": {
     "meta": {
       "title": "{topic}-tehtäviä",
-      "description": "Ilmaisia {topic}-tehtäviä ja tulostettavia PDF-tiedostoja. Interaktiivisia tehtäviä varhaiskasvatukseen."
+      "description": "{topic}: tehtäviä tulostettavaksi ja näytöllä harjoiteltavaksi varhaiskasvatuksesta 3. luokalle."
     },
     "heading": {
       "exerciseType": "{topic}-tehtäviä",
@@ -1161,9 +1161,9 @@
       "educationalLevel": "Tehtäviä luokalle {topic}"
     },
     "intro": {
-      "exerciseType": "{count, plural, =0 {Selaa {topic}-tehtäviä täältä sitä mukaa kun lisäämme niitä} =1 {Tässä on 1 {topic}-tehtävä} other {Tässä on # {topic}-tehtävää}}, jokainen valmiina tulostettavaksi PDF:nä ja pelattavaksi selaimessa ilmaisella tilillä. Ne antavat esi- ja alkuopetuksen opettajille nopean, valmistelua vaatimattoman tavan harjoitella {topic} luokassa tai kotona, jokaiseen tehtävään kuuluu vastaukset, ja koko valikoima on saatavilla kaikilla 11 kielellä, joilla julkaisemme. Käytä niitä koko luokan alkulämmittelyihin, pienryhmäkiertoihin tai kotiin annettavaan harjoitteluun, joka kehittää {topic}-taitoja jokaisen lapsen omaan tahtiin, ja yhdistä interaktiivinen versio tulostettavaan, niin lapset saavat ensin välittömän palautteen ja sitten rauhallista kertaamista.",
-      "theme": "{count, plural, =0 {{topic}-aiheisia tehtäviä ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {topic}-aiheinen tehtävä} other {Tämä sivu kokoaa # {topic}-aiheista tehtävää}} esi- ja alkuopetukseen — laskemista, lajittelua, yhdistämistä ja varhaisen lukemisen tehtäviä, joissa kaikissa on samat ystävälliset {topic}-kuvat. Jokaisen voi tulostaa ja pelata verkossa ilmaisella tilillä. Jokainen sisältää vastaukset ja on valmiina kaikilla 11 tukemallamme kielellä. Koska {topic}-kuvat pysyvät samoina tehtävästä toiseen, lapset keskittyvät taitoon eivätkä uuden asiayhteyden tulkitsemiseen joka kerta, mikä tekee valikoimasta kätevän tasoltaan eri ryhmille ja oppijoille, jotka vielä opettelevat luokan kieltä.",
-      "educationalLevel": "{count, plural, =0 {Tehtäviä tasolle {topic} ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 tehtävä tasolle {topic}} other {Tämä sivu kokoaa # tehtävää tasolle {topic}}}, kattaen varhaista matematiikkaa, foniikkaa ja sanastoa sopivalla haastetasolla. Jokainen on tulostettava PDF, johon kuuluu verkossa pelattava harjoitus ja vastaukset, ja jokainen on saatavilla kaikilla 11 kielellä, joilla julkaisemme. Kaikki täällä on mitoitettu tasolle {topic}, joten voit jakaa tehtävät tietäen, että haastetaso sopii jo valmiiksi, ja valita helpomman tai vaikeamman teeman, kun lapsi tarvitsee toisenlaisen askeleen."
+      "exerciseType": "{count, plural, =0 {Kokoamme tänne tehtäviä otsikolla ”{topic}”} =1 {Tällä sivulla on 1 tehtävä otsikolla ”{topic}”} other {Tällä sivulla on # tehtävää otsikolla ”{topic}”}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other { Tehtävissä harjoitellaan samaa asiaa eri kuvilla ja eri tasoilla. Tehkää ensin yksi helppo tehtävä yhdessä, jotta kaikki ymmärtävät ohjeen. Sen jälkeen jokainen lapsi jatkaa omalla tasollaan.}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus.",
+      "theme": "{count, plural, =0 {Kokoamme tänne tehtäviä teemasta ”{topic}”} =1 {Tällä sivulla on 1 tehtävä teemasta ”{topic}”} other {Tällä sivulla on # tehtävää teemasta ”{topic}”}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other { Kuvat kuuluvat samaan teemaan, mutta tehtävät vaihtelevat: lasketaan, lajitellaan, etsitään pareja ja luetaan ensimmäisiä sanoja. Näin koko ryhmä voi työskennellä saman teeman parissa eri tasoilla.}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus.",
+      "educationalLevel": "{count, plural, =0 {Kokoamme tänne tehtäviä {topic}} =1 {Tällä sivulla on 1 tehtävä {topic}} other {Tällä sivulla on # tehtävää {topic}}}{count, plural, =1 {} other {, muun muassa matematiikkaan ja lukemiseen}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other {{count, plural, =1 {} other { Valitse lapselle tarvittaessa helpompi tai vaikeampi tehtävä.}}}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus."
     },
     "decksCount": "{count, plural, =0 {Ei vielä tehtäviä} =1 {1 tehtävä} other {# tehtävää}}",
     "deckCard": {
@@ -1182,29 +1182,29 @@
     },
     "intersection": {
       "heading": "{primary} · {secondary}",
-      "intro": "{count, plural, =0 {{primary}-tehtäviä aiheelle {secondary} ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {primary}-tehtävä aiheelle {secondary}} other {Tämä sivu kokoaa yhteen # {primary}-tehtävää aiheelle {secondary}}}. Jokainen on tulostettava PDF, johon kuuluu verkossa pelattava harjoitus ja vastaukset, tehty esi- ja alkuopetukseen ja saatavilla kaikilla 11 kielellä, joilla LessonCraftStudio julkaisee. Kun yhdistät {primary} ja {secondary}, koko katalogi kapenee niihin tehtäviin, jotka sopivat molempiin kerralla, joten voit sovittaa tehtävän luokkasi tasoon ja kiinnostuksen kohteisiin yhdellä askeleella — kätevää keskittyneen tuokion suunnitteluun, eriyttämiseen sekaryhmässä tai siihen, että nopeasti valmistuville annetaan jotain, mikä kuuluu silti samaan oppituntiin.",
+      "intro": "{count, plural, =0 {Kokoamme tänne tehtäviä otsikoilla ”{primary}” ja ”{secondary}”} =1 {Tällä sivulla on 1 tehtävä otsikoilla ”{primary}” ja ”{secondary}”} other {Tällä sivulla on # tehtävää otsikoilla ”{primary}” ja ”{secondary}”}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä. Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus.",
       "introByPair": {
-        "themeLevel": "{count, plural, =0 {{primary}-tehtäviä tasolle {secondary} ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {primary}-tehtävä tasolle {secondary}} other {Tämä sivu kokoaa yhteen # {primary}-tehtävää tasolle {secondary}}}. Jokainen on tulostettava PDF, johon kuuluu verkossa pelattava harjoitus ja vastaukset, tehty esi- ja alkuopetukseen ja saatavilla kaikilla 11 kielellä, joilla LessonCraftStudio julkaisee. Kun yhdistät aiheen {primary} tasoon {secondary}, katalogi kapenee aktiviteetteihin, jotka sopivat sekä kiinnostukseen että tasoon kerralla — kätevää, kun suunnittelet tunnin, jonka luokka tunnistaa ja todella osaa, tai kun annat nopeasti valmistuville jotain, mikä kuuluu silti samaan oppituntiin.",
-        "typeTheme": "{count, plural, =0 {{secondary}-tehtäviä aiheesta {primary} ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {secondary}-tehtävä aiheesta {primary}} other {Tämä sivu kokoaa yhteen # {secondary}-tehtävää aiheesta {primary}}}. Jokainen on tulostettava PDF, johon kuuluu verkossa pelattava harjoitus ja vastaukset, tehty esi- ja alkuopetukseen ja saatavilla kaikilla 11 kielellä, joilla LessonCraftStudio julkaisee. Kun sidot tehtävätyypin {secondary} aiheeseen {primary}, harjoittelu pysyy tasaisena ja konteksti motivoivana — hyödyllistä, kun harjoittelet yhtä taitoa luokkaa jo kiinnostavan aiheen kautta tai eriytät sekaryhmässä.",
-        "typeLevel": "{count, plural, =0 {{secondary}-tehtäviä tasolle {primary} ilmestyy tänne sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {secondary}-tehtävä tasolle {primary}} other {Tämä sivu kokoaa yhteen # {secondary}-tehtävää tasolle {primary}}}. Jokainen on tulostettava PDF, johon kuuluu verkossa pelattava harjoitus ja vastaukset, tehty esi- ja alkuopetukseen ja saatavilla kaikilla 11 kielellä, joilla LessonCraftStudio julkaisee. Kun sovitat muodon {secondary} tasoon {primary}, haaste pysyy juuri siellä missä luokka on — nopea antaa kohdennettuun harjoitteluun, kertaukseen tai nopeasti valmistuvalle, joka kaipaa lisähaastetta."
+        "themeLevel": "{count, plural, =0 {Kokoamme tänne tehtäviä teemasta ”{primary}” {secondary}} =1 {Tällä sivulla on 1 tehtävä teemasta ”{primary}” {secondary}} other {Tällä sivulla on # tehtävää teemasta ”{primary}” {secondary}}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other { Kaikki tehtävät kuuluvat samaan teemaan ja samalle tasolle, joten niistä on helppo koota tunti tai teemaviikko.}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus.",
+        "typeTheme": "{count, plural, =0 {Kokoamme tänne tehtäviä otsikolla ”{secondary}” teemasta ”{primary}”} =1 {Tällä sivulla on 1 tehtävä otsikolla ”{secondary}” teemasta ”{primary}”} other {Tällä sivulla on # tehtävää otsikolla ”{secondary}” teemasta ”{primary}”}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other { Lapset harjoittelevat samaa asiaa useamman kerran tutun teeman kuvilla.}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus.",
+        "typeLevel": "{count, plural, =0 {Kokoamme tänne tehtäviä otsikolla ”{secondary}” {primary}} =1 {Tällä sivulla on 1 tehtävä otsikolla ”{secondary}” {primary}} other {Tällä sivulla on # tehtävää otsikolla ”{secondary}” {primary}}}. Tulosta PDF-tiedostona tai luo ilmainen tili, niin lapset voivat harjoitella myös näytöllä.{count, plural, =1 {} other {{count, plural, =1 {} other { Ne sopivat yhteiseen harjoitteluun, kertaukseen tai lisätehtäväksi sille, joka on jo valmis.}}}} Vastaukset ovat mukana, kun tehtävään on vain yksi oikea vastaus."
       },
       "meta": {
-        "themeLevel": "Ilmaisia tulostettavia ja interaktiivisia {theme}-tehtäviä tasolle {level}: PDF-tiedostoja tulostettavaksi ja verkossa pelattavia harjoituksia esi- ja alkuopetukseen.",
-        "themeType": "Ilmaisia tulostettavia ja interaktiivisia {type}-tehtäviä teemalla {theme}: PDF-tiedostoja tulostettavaksi ja verkossa pelattavia harjoituksia esi- ja alkuopetukseen.",
-        "levelType": "Ilmaisia tulostettavia ja interaktiivisia {type}-tehtäviä tasolle {level}: PDF-tiedostoja tulostettavaksi ja verkossa pelattavia harjoituksia esi- ja alkuopetukseen.",
-        "themeLevelShort": "Ilmaisia {theme}-tehtäviä tasolle {level} — tulostettavia PDF-tiedostoja ja interaktiivisia verkkoharjoituksia esi- ja alkuopetukseen.",
-        "themeTypeShort": "Ilmaisia {type}-tehtäviä teemalla {theme} — tulostettavia PDF-tiedostoja ja interaktiivisia verkkoharjoituksia esi- ja alkuopetukseen.",
-        "levelTypeShort": "Ilmaisia {type}-tehtäviä tasolle {level} — tulostettavia PDF-tiedostoja ja interaktiivisia verkkoharjoituksia esi- ja alkuopetukseen."
+        "themeLevel": "Tehtäviä teemasta ”{theme}” {level}: tulosta PDF-tiedostona tai harjoittele näytöllä (ilmainen tili). Kouluun ja kotiin.",
+        "themeType": "{type}, teemana ”{theme}”: tehtäviä, jotka voi tulostaa PDF-tiedostona tai tehdä näytöllä (ilmainen tili). Kouluun ja kotiin.",
+        "levelType": "{type}: tehtäviä {level}. Tulosta PDF-tiedostona tai harjoittele näytöllä (ilmainen tili). Kouluun ja kotiin.",
+        "themeLevelShort": "Tehtäviä teemasta ”{theme}” {level}: tulosta tai harjoittele näytöllä.",
+        "themeTypeShort": "{type}, teemana ”{theme}”: tulosta tai harjoittele näytöllä.",
+        "levelTypeShort": "{type}: tehtäviä {level}. Tulosta tai harjoittele näytöllä."
       }
     },
     "variety": {
-      "sameAxisKeyOtherLocales": "{topic} muilla kielillä",
+      "sameAxisKeyOtherLocales": "{topic}: muut kielet",
       "relatedTopics": {
         "exerciseType": "Muut tehtävätyypit",
         "theme": "Muut teemat",
         "educationalLevel": "Muut ikäryhmät"
       },
-      "otherAges": "{topic} muille ikäryhmille",
+      "otherAges": "{topic}: muut ikäryhmät",
       "catalogHighlights": "Lisää katalogista",
       "aria": {
         "languageBadge": "Kieli: {label}"
@@ -1802,20 +1802,20 @@
     },
     "fallback": {
       "single": {
-        "q1": "Mitä tehtäviä tällä {topic}-sivulla on?",
-        "a1": "{count, plural, =0 {Tämä sivu kokoaa kaikki {topic}-tehtävät sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {topic}-tehtävä — tulostettava PDF sekä verkossa pelattava versio} other {Tällä sivulla on # {topic}-tehtävää, joista jokaisessa on tulostettava PDF, vastaukset ja verkossa pelattava versio}}.",
-        "q2": "Ovatko nämä {topic}-tehtävät ilmaisia?",
+        "q1": "Mitä sivulla ”{topic}” on?",
+        "a1": "{count, plural, =0 {Lisäämme tehtävät tänne sitä mukaa kuin ne valmistuvat} =1 {1 tehtävä, jonka voi tulostaa PDF-tiedostona tai tehdä näytöllä} other {# tehtävää, jotka voi tulostaa PDF-tiedostona tai tehdä näytöllä}}.",
+        "q2": "Ovatko tehtävät ilmaisia?",
         "a2": "Kyllä, ilmaisella tilillä: 10 käyttökertaa päivässä näytöllä ja 1 PDF-lataus kuukaudessa. Tilin luominen vie muutaman sekunnin eikä vaadi maksukorttia.",
         "q3": "Mille ikäryhmille ja kielille ne ovat?",
-        "a3": "Ne on rakennettu esi- ja alkuopetuksen oppijoille (noin 4-8-vuotiaille) ja saatavilla kaikilla 11 kielellä, joilla LessonCraftStudio julkaisee, mikä tekee niistä käteviä kaksikielisiin ja kansainvälisiin luokkiin."
+        "a3": "Ne on tehty lapsille varhaiskasvatuksesta 3. luokalle (noin 3–9-vuotiaille). LessonCraftStudiolla on tehtäviä 11 kielellä, mikä on kätevää monikielisissä ryhmissä."
       },
       "intersection": {
-        "q1": "Mitä tällä {primary}- ja {secondary}-sivulla on?",
-        "a1": "{count, plural, =0 {Tämä sivu kokoaa {primary}-tehtäviä aiheelle {secondary} sitä mukaa kun julkaisemme niitä} =1 {Tällä sivulla on 1 {primary}-tehtävä aiheelle {secondary}, tulostettavana PDF:nä ja verkossa pelattavana versiona} other {Tällä sivulla on # {primary}-tehtävää aiheelle {secondary}, joista jokaisessa on tulostettava PDF, vastaukset ja verkossa pelattava versio}}.",
-        "q2": "Ovatko nämä {primary}-tehtävät aiheelle {secondary} ilmaisia?",
+        "q1": "Mitä sivulla ”{primary} · {secondary}” on?",
+        "a1": "{count, plural, =0 {Lisäämme tehtävät tänne sitä mukaa kuin ne valmistuvat} =1 {1 tehtävä, jonka voi tulostaa PDF-tiedostona tai tehdä näytöllä} other {# tehtävää, jotka voi tulostaa PDF-tiedostona tai tehdä näytöllä}}.",
+        "q2": "Ovatko tehtävät ilmaisia?",
         "a2": "Kyllä, ilmaisella tilillä: 10 käyttökertaa päivässä näytöllä ja 1 PDF-lataus kuukaudessa. Tilin luominen vie muutaman sekunnin eikä vaadi maksukorttia.",
         "q3": "Mille ikäryhmille ja kielille ne ovat?",
-        "a3": "Ne sopivat esi- ja alkuopetuksen oppijoille (noin 4-8-vuotiaille) ja ovat saatavilla kaikilla 11 kielellä, joilla julkaisemme."
+        "a3": "Ne on tehty lapsille varhaiskasvatuksesta 3. luokalle (noin 3–9-vuotiaille). LessonCraftStudiolla on tehtäviä 11 kielellä, mikä on kätevää monikielisissä ryhmissä."
       },
       "activity": {
         "q1": "Mitä {title}-aktiviteetti opettaa?",

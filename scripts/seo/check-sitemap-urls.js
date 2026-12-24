@@ -36,7 +36,7 @@ let QA = {};
 try { QA = require('../lib/qa-header').headers(); } catch { /* on the server the origin needs no QA header */ }
 
 /** The sitemap of this site has held 55,000+ page URLs since 11 Nov 2026; far fewer means the read failed. */
-const MIN_URLS = 40000;
+const MIN_URLS = 25000; // 39,352 pages after the merge rounds of 24 Dec 2026
 
 function get(url) {
   return new Promise((resolve) => {

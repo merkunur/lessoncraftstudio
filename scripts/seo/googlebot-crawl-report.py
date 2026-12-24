@@ -89,7 +89,7 @@ def deck_kind(loc, slug, cache={}):
 
 def main():
     sm = sitemap_urls()
-    if len(sm) < 40000:
+    if len(sm) < 25000:
         print(f"COULD NOT MEASURE: the sitemap read gave {len(sm)} URLs")
         sys.exit(3)
     shard_size = collections.Counter(sm.values())

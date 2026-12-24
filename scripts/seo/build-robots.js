@@ -32,7 +32,7 @@ const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k
 const BASE = path.join(__dirname, '..', '..', 'frontend', 'public', 'robots.txt');
 const CODE = /-([gk]\d{2,5})(?:-([a-z0-9-]+))?$/;
 const MAX_BYTES = 450 * 1024; // Google reads the first 500 KiB
-const MIN_URLS = 40000;
+const MIN_URLS = 25000; // 39,352 pages after the merge rounds of 24 Dec 2026
 
 /** RFC 9309 matching: the longest matching rule wins, Allow wins a tie. */
 function compile(rules) {

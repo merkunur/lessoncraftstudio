@@ -89,7 +89,7 @@ function frTypoHtml(html) {
 const isFr = (locale) => String(locale || '').slice(0, 2) === 'fr';
 /** The companion page of a little book, "Geita vil ikke hjem: Les og snakk" (native review, 2026-12-21): balanced lines
  *  broke inside the book's title. When the heading needs two lines and the title fits on one, it breaks between them. */
-const COMPANION = /^(.{1,26}?[:?!…]) (Läs och prata|Lees en praat|Les og snakk)$/u;
+const COMPANION = /^(.{1,26}?[:?!…]) (Läs och prata|Lees en praat|Les og snakk|Lue ja juttele)$/u;
 const companionBreak = (html) => { const m = [...html].length > 28 && COMPANION.exec(html); return m ? m[1].replace(/ /g, '\u00A0') + ' ' + m[2].replace(/ /g, '\u00A0') : html; };
 /** French names the task first, "Lire et en parler : Le loup dort": the lines broke after the article (review, 2026-12-22). */
 const COMPANION_FR = /^(Lire et en parler\s*:) (.{1,26})$/u;

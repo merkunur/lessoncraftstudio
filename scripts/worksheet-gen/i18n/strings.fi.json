@@ -5014,5 +5014,21 @@
   "G2-518": {
     "title": "Sanallisia tehtäviä pituuksista",
     "instruction": "Lue jokainen tehtävä. Kirjoita palkkimalliin kaksi pituutta, jotka tiedät, ja kysymysmerkki etsittävän pituuden kohdalle. Suurin pituus kirjoitetaan ylempään palkkiin. Kirjoita lasku. Kirjoita sitten vastaus."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Taita ensin yläpuolisko taakse ja sitten vasen puolisko taakse, niin saat pienen kirjan. Lue jokainen sivu. Piirrä sitten, mitä sivulla tapahtuu."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Taita ensin yläpuolisko taakse ja sitten vasen puolisko taakse, niin saat pienen kirjan. Nimetkää kuvat yhdessä. Lue sitten ja seuraa sanoja sormella."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Taita ensin yläpuolisko taakse ja sitten vasen puolisko taakse, niin saat pienen kirjan. Nimetkää kuvat yhdessä. Lue sitten jokainen sivu ja väritä kuvat."
+  },
+  "K-631": {
+    "title": "{U}: Lue ja juttele",
+    "instruction": "Lue kirja uudelleen. Juttele siitä sitten aikuisen kanssa."
   }
 }

@@ -62,7 +62,7 @@ const PAGE_TITLES = readJson(path.join(__dirname, 'page-titles.json')).titles;  
 const PRINTED = (() => { const f = path.join(__dirname, 'page-instructions.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 // (sub-directions, 2026-12-22) the languages whose page texts were all read again: a block is named by the title its own page prints, also
 // where the definitions still carry the title of the page the block had before, or an older title of the page
-const TITLE_READ = new Set(['no', 'sv', 'de', 'en', 'nl', 'fr']);
+const TITLE_READ = new Set(['no', 'sv', 'de', 'en', 'nl', 'fr', 'fi']);
 // (fr-units-world-k, 2026-12-22) French: the plan names the page it meant; when another copy of the type is handed out, its own title is printed
 const TITLE_ROOT = (c) => c.replace(/-\d+$/, '');
 const printedTitle = (loc, core, own, s) => { const type = s.printTitle || s.title; if (loc === 'fr' && PAGE_TITLES[core]) return PAGE_TITLES[core]; if (loc === 'fr' && own && Object.keys(PAGE_TITLES).some((c) => c !== core && TITLE_ROOT(c) === TITLE_ROOT(core) && PAGE_TITLES[c] === own) && !/\{[A-Za-z_]+\}/.test(type)) return type; return TITLE_READ.has(loc) ? PAGE_TITLES[core] || (/\{[A-Za-z_]+\}/.test(type) ? own || type : type) : own || (PRINTED[loc] && (loc !== 'fr' || PRINTED.fr[core]) && PAGE_TITLES[core]) || type; };
@@ -97,7 +97,7 @@ function assemble(loc, opt = {}) {
   const weeks = planWeeks(unitsFile);
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
-  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(['fr', 'nl'].includes(loc) ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet; (nl-themes-p) and of peuters and groep 1 for groep 2 to 5
+  const lessonCopies = (opt.fresh || FRESH.has(loc) || [...FRESH_YEARS].some((x) => x.startsWith(loc + ' '))) ? lessonPages(['fr', 'nl', 'fi'].includes(loc) ? unitsFile.units.filter((u) => u.grade !== 'P') : unitsFile.units) : null;   // (fr-units-p) a sheet of the theme year of petite and moyenne section is another class's sheet; (nl-themes-p) and of peuters and groep 1 for groep 2 to 5
   const schoolCopies = loc === 'no' && lessonCopies ? lessonPages(unitsFile.units.filter((u) => !/^nok-nor-/.test(u.id))) : null;   // (no-units-k) a sheet of språk in barnehage is another class's sheet for 1. to 3. trinn
   // --units=<file> --out=<file>: a trial run, the Swedish NO and SO lessons judged by the units of a year being placed
   const trial = loc === 'sv' && opt.units ? readJson(opt.units) : unitsFile, weeksTrial = trial === unitsFile ? weeks : planWeeks(trial);

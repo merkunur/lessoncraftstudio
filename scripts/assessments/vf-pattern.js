@@ -52,13 +52,14 @@ function rowBad(r) {
   if (longest(r) > 2) return 'three right answers in the same place in a row';
   return '';
 }
-const YES = /^(vrai|sant|stämmer|waar)$/, NO = /^(faux|usant|stämmer inte|niet waar)$/;
+const YES = /^(vrai|sant|stämmer|waar|totta|oikein)$/, NO = /^(faux|usant|stämmer inte|niet waar|tarua|väärin)$/;
 /** words that sound like « false » to a child: everything, never, only, must, wholly */
 const SIGNAL = {
   no: ['alle', 'all', 'alt', 'alltid', 'aldri', 'bare', 'kun', 'må', 'helt', 'ingen'],
   sv: ['alla', 'all', 'allt', 'alltid', 'aldrig', 'bara', 'endast', 'måste', 'helt', 'ingen', 'inga'],
   nl: ['alle', 'alles', 'iedereen', 'altijd', 'nooit', 'alleen', 'enkel', 'moet', 'moeten', 'helemaal', 'niemand'],
   fr: ['tous', 'toutes', 'tout', 'toute', 'toujours', 'jamais', 'seulement', 'uniquement', 'doit', 'doivent', 'aucun', 'aucune', 'complètement', 'entièrement', 'faut', 'seul', 'seule', 'seuls', 'seules', 'rien', 'partout', 'forcément'],
+  fi: ['kaikki', 'kaikilla', 'aina', 'koskaan', 'vain', 'ainoastaan', 'ikinä', 'täytyy', 'kokonaan', 'mikään', 'kukaan', 'yksikään', 'jokainen', 'kaikkialla', 'ainoa'],
 };
 const SHARE = 2.5, CASES = 8;
 /** the rule inside the language: a group fails from `cases` sentences on one side at more than `share` times the other; one check fails when one side has `one` more than the other */
@@ -95,7 +96,7 @@ module.exports = { vfBad, pairBad, rowBad, SIGNAL, signalOf, signalCount, signal
 if (require.main === module) {
   const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };
   const dir = path.resolve(arg('dir', path.join(__dirname, '..', '..', 'out', 'assessments', 'fr'))), ids = new RegExp(arg('ids', '^fr[123]-(sci|soc)-|^year-[123]-(science|social)-'));
-  const loc = (/(?:^|[\\/])(no|sv|nl|fr)$/.exec(dir) || [])[1];
+  const loc = (/(?:^|[\\/])(no|sv|nl|fr|fi)$/.exec(dir) || [])[1];
   const sig = process.argv.find((x) => /^--signals(=|$)/.test(x));
   if (sig) {
     const root = path.join(__dirname, '..', '..', 'out', 'assessments'), langs = (sig.split('=')[1] || 'no,sv,nl,fr').split(','), pc = (x) => (100 * x).toFixed(1) + ' %', md = [];

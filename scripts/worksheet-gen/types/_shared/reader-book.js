@@ -61,6 +61,11 @@ const twin = (p) => { const th = manifest().themes; if (p.bw) { const t = p.bw.s
  *  them. A gate without `mute` prints its text as before. */
 const greyed = (mute, grey) => (s) => (mute ? String(s).split(/([^\s!?.,:;()«»…’-]+)/).map((x) => { const at = mute[x.toLowerCase()]; return at ? [...x].map((c, k) => (at.includes(k) ? `<span style="color:${grey}" data-lcs-mute>${esc(c)}</span>` : esc(c))).join('') : esc(x); }).join('') : esc(s));
 
+/** SYLLABLE HYPHENS (2026-12-24, Finnish): a gate with `syllables(book, lex)` says how the pages print («Kis-sa nä-kee», by the stage or
+ *  level of the book) and how a word chip of the companion page prints; the book itself holds plain text. The story on the companion page is
+ *  always plain: the child reads the book in syllables, then the same text as ordinary text. A gate without `syllables` prints as before. */
+const NO_SYLLABLES = { text: (t) => t, chip: (w) => w };
+
 const ownArt = (theme, noun) => { const t = manifest().themes[theme]; if (t && t.nouns[noun]) return false; try { return !!colourArt.pageArtUri(theme, noun); } catch (e) { return false; } };
 const uriOf = (pic) => (ownArt(pic.theme, pic.noun) ? colourArt.pageArtUri(pic.theme, pic.noun) : fileUri(pic.theme, pic.noun));
 /** the heading of a second sheet: «Vem snarkar? Blad 2 (…)», never «Vem snarkar?: blad 2» (2026-12-21) */
@@ -119,6 +124,12 @@ const SCREEN_UI = {
     done: 'Tu as lu tout le livre !', again: 'Relire le livre', print: 'Imprimer le petit livre',
     retell: 'Maintenant, raconte à quelqu’un de quoi parle le livre.',
   },
+  // Finnish (2026-12-24)
+  fi: {
+    back: 'Takaisin', next: 'Seuraava', end: 'Loppu', page: 'Sivu {n}/{total}', cover: 'Kansi',
+    done: 'Luit koko kirjan!', again: 'Lue uudelleen', print: 'Tulosta kirja',
+    retell: 'Kerro nyt jollekin, mitä kirjassa tapahtui.',
+  },
 };
 /* The booklet's paper strings (2026-12-13): the fold-and-nest instruction of the picture reader and of its version to
    colour, the heading of sheet 2, the heading of the second page of Read and Talk. Only a language with booklets has them. */
@@ -164,6 +175,13 @@ const BOOKLET_UI = {
     sheet2: '{T}: blad 2 (komt in blad 1)',
     words: '{T}: de woorden van het boekje',
   },
+  // Finnish (2026-12-24: tasot G to I)
+  fi: {
+    theme: 'Taita kumpikin arkki: ensin yläpuolisko taakse, sitten vasen puolisko taakse. Pujota arkki 2 arkin 1 sisään ja niittaa tai liimaa selästä. Nimetkää kuvat yhdessä. Lue sitten sivu kerrallaan.',
+    color: 'Taita kumpikin arkki: ensin yläpuolisko taakse, sitten vasen puolisko taakse. Pujota arkki 2 arkin 1 sisään ja niittaa tai liimaa selästä. Nimetkää kuvat, lue jokainen sivu ja väritä.',
+    sheet2: '{T}: arkki 2 (tulee arkin 1 sisään)',
+    words: '{T}: kirjan sanat',
+  },
 };
 /* Levels F to I (2026-12-23, six languages): the finger under every word belongs to the first levels (A to E); a child at Level F
    reads in phrases. `mini` = the line of the one-sheet book (Level F; the booklets of G to I have theirs above), `screen` =
@@ -176,6 +194,7 @@ const NO_FINGER = {
   no: { mini: 'Brett den øverste halvdelen bakover, så den venstre. Da får du en liten bok. Si sammen hva bildene viser. Les så side for side.', screen: 'Si først sammen hva bildet viser. Les så siden. Trykk på Neste.' },
   fr: { mini: 'Plie la moitié du haut vers l’arrière, puis la moitié gauche vers l’arrière : voilà un petit livre. Nommez d’abord les images ensemble. Puis lis le livre page par page.', screen: 'Nommez d’abord l’image ensemble. Lis ensuite la page. Puis touche Suivant.' },
   nl: { mini: 'Vouw eerst de bovenste helft naar achteren, dan de linkerhelft. Zo krijg je een klein boekje. Benoem samen de plaatjes. Lees dan bladzijde voor bladzijde.', screen: 'Benoem eerst samen het plaatje. Lees dan de bladzijde. Tik daarna op Volgende.' },
+  fi: { mini: 'Taita ensin yläpuolisko taakse ja sitten vasen puolisko taakse, niin saat pienen kirjan. Nimetkää kuvat yhdessä. Lue sitten sivu kerrallaan.', screen: 'Nimetkää kuva ensin yhdessä. Lue sitten sivu. Paina Seuraava.' },
 };
 const noFinger = (loc, b, cfg) => (cfg.mode === 'theme' && !cfg.bw && b.level >= NO_FINGER_FROM && NO_FINGER[loc]) || null;
 const bookletUi = (loc) => {
@@ -233,6 +252,15 @@ function makeReaderBook(cfg) {
       return (/[?!…]$/.test(title) ? text.replace(/^\{T\}: (.)/, (m, c) => '{T} ' + c.toUpperCase()) : text).replace('{T}', title);
     },
 
+    // (fi 2026-12-24, native review) a language with `desc` writes its own search description: the book, the grade in its case
+    // ("1. luokalle"), what the child does with the page; every other language keeps the composed one (emit/deck-html.js)
+    bookDescription: (unit, loc, grade) => {
+      const own = cfg.i18n[loc], b = own && own.desc && booksOf(loc).find((x) => x.id === unit); if (!b) return null;
+      const text = own.descFrom && b.series === 'first' && b.stage >= own.seoNameFrom.stage ? own.descFrom : own.descBooklet && b.pages.length === 7 ? own.descBooklet : own.desc;
+      const t = sheetTitle(text, b.title).replace('{G}', String(grade).replace(/luokka$/, 'luokalle')).replace('{N}', b.stage).replace('{Q}', { 2: 'kaksi', 3: 'kolme', 4: 'neljä' }[b.talk.length]);
+      return t + ' Tulostettava PDF.';   // never "free": a download needs an account (2026-12-23)
+    },
+
     build({ locale, unit }, ctx) {
       const loc = (locale || 'en').slice(0, 2);
       const books = mine(loc);
@@ -243,7 +271,8 @@ function makeReaderBook(cfg) {
       const mute = gate.mute ? gate.mute(b, lex) : null; const grey = greyed(mute, '#767676'); const greyTeal = greyed(mute, '#5F9489');   // the silent letters (French)
       const problems = gate.checkBook(b, lex);
       if (problems.length) throw new Error(`${cfg.id}: the book ${b.id} does not pass the gate — ${problems.join('; ')}`);
-      for (const [i, t] of b.pages.entries()) for (const ln of linesOf(t)) if ([...ln].length > MAX_LINE) throw new Error(`${cfg.id}: ${b.id} page ${i + 2}: the line "${ln}" holds ${[...ln].length} characters (${MAX_LINE} at most: break it with " | ")`);
+      const syl = gate.syllables ? gate.syllables(b, lex) : NO_SYLLABLES; const shown = b.pages.map(syl.text);   // the pages as they print
+      for (const [i, t] of shown.entries()) for (const ln of linesOf(t)) if ([...ln].length > MAX_LINE) throw new Error(`${cfg.id}: ${b.id} page ${i + 2}: the line "${ln}" holds ${[...ln].length} characters (${MAX_LINE} at most: break it with " | ")`);
       const S = (k) => (cfg.i18n[loc] || cfg.i18n.en)[k] || cfg.i18n.en[k];
       // a booklet: a picture reader of seven pages (Levels G to I; the gate holds the count), two sheets (see the header)
       const booklet = b.pages.length === 7;
@@ -269,11 +298,14 @@ function makeReaderBook(cfg) {
           // French (2026-12-21): niveau D on, and the decodable books with more text than 130 characters or of étape 15 on
           // Norwegian (2026-12-21): nivå D on, and the småbøker of steg 15 to 17
           (loc === 'no' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level))) ||
-          (loc === 'fr' && (b.series === 'first' ? b.stage >= 15 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level)));
+          (loc === 'fr' && (b.series === 'first' ? b.stage >= 15 || b.pages.join('').length > 130 : !['A', 'B', 'C'].includes(b.level))) ||
+          // Finnish (2026-12-24): taso D on, and the minikirjat of vaihe 11 on (long words, their chips printed in syllables)
+          (loc === 'fi' && (b.series === 'first' ? b.stage >= 11 : !['A', 'B', 'C'].includes(b.level)));
+        const fiFirst = loc === 'fi' && b.series === 'first';   // Finnish names the letters AND the new kind of syllable, a line each
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
         // French niveau F (three pages of five lines, some forty different words on one sheet): the smallest chips
         const tight = loc === 'fr' && b.level === 'F';
-        const chip = (x, kind) => `<span style="display:inline-block;padding:${tight ? '0 7px' : dense ? '1px 9px' : '2px 11px'};margin:${tight ? '1px 2px' : dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${tight ? 15 : dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${grey(x)}</span>`;
+        const chip = (x, kind) => `<span style="display:inline-block;padding:${tight ? '0 7px' : dense ? '1px 9px' : '2px 11px'};margin:${tight ? '1px 2px' : dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${tight ? 15 : dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${grey(syl.chip(x))}</span>`;
         const head = (t) => `<div style="font:700 18px ${DISPLAY};color:${TEAL};margin:0 0 3px">${esc(t)}</div>`;
         // a book with two sentences a page prints its text a size smaller here, so the page keeps room for the questions
         const long = Math.max(...b.pages.map((t) => gate.plain(t).length)) > 34;
@@ -284,7 +316,7 @@ function makeReaderBook(cfg) {
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
-            `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>').replace(/-/g, '\u2011') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
+            `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${fiFirst ? `font:800 22px/1.2 ${BODY};max-width:210px` : wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` :`font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense && !fiFirst ?gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>').replace(/-/g, '\u2011') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
         const present = kinds.filter(([k]) => w[k].length);
         const story = `<div class="ws-card" style="padding:12px 22px" data-lcs-story><div style="display:flex;justify-content:space-between;align-items:baseline">${head(b.title)}<span style="font:700 13px ${BODY};color:${SOFT}">${esc(tag)}</span></div>${lines}</div>`;
@@ -313,20 +345,20 @@ function makeReaderBook(cfg) {
         // German picture readers from Lesestufe D on (G2a): a page of four lines shows its picture smaller on the screen, so
         // the lines stay in the square card on a phone (gate-screen S4 at 320-412 px); every other page as before
         // (Swedish nivå D on the same, 2026-12-21)
-        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
+        const screenSmall = (t) => (loc === 'de' || loc === 'sv' || loc === 'nl' || loc === 'fr' || loc === 'fi') && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
         // Dutch books before the capitals are taught print their cover in small letters (coverLines): the screen cover too
         const screenTitle = loc === 'nl' && b.coverLines ? gate.plain(b.coverLines) : b.title;
         const book = {
           id: b.id, title: screenTitle, tag, series: b.series, ...(mute ? { mute } : {}),
           cover: coverPic ? uriOf(coverPic) : null,
-          pages: b.pages.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? uriOf(pics[i]) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) * (screenSmall(t) ? 0.7 : 1) : 1 })),
+          pages: shown.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? uriOf(pics[i]) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) * (screenSmall(t) ? 0.7 : 1) : 1 })),
         };
         const coverHtml = `<div style="box-sizing:border-box;width:560px;height:560px;margin:0 auto;border:2px solid #E6DCCB;border-radius:22px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px" data-lcs-screen-cover>` +
           `<div style="font:700 ${[...b.title].length > 14 ? 46 : 56}px/1.1 ${DISPLAY};color:${TEAL};text-align:center">${greyTeal(screenTitle)}</div>` +
           (coverPic ? img(coverPic, 260) : `<div style="font:800 30px ${BODY};color:${CORAL};letter-spacing:0.08em">${esc(gate.stageName(b.stage))}</div>`) +
           `<div style="font:700 18px ${BODY};color:${SOFT}">${esc(tag)}</div></div>`;
         const body = `<div style="flex:1;display:flex;align-items:center;justify-content:center" data-ws-content data-lcs-screen-book="${esc(JSON.stringify(book))}">${coverHtml}</div>`;
-        return { bodyHtml: body, ...(noFinger(loc, b, cfg) ? { strings: { screenInstruction: noFinger(loc, b, cfg).screen } } : {}), meta: { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, ...(cfg.mode === 'theme' ? { pictures: [coverPic, ...pics].map((p) => p.theme + '/' + p.noun) } : { pictures: [] }), texts: b.pages } };
+        return { bodyHtml: body, ...(noFinger(loc, b, cfg) ? { strings: { screenInstruction: noFinger(loc, b, cfg).screen } } : {}), meta: { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, ...(cfg.mode === 'theme' ? { pictures: [coverPic, ...pics].map((p) => p.theme + '/' + p.noun) } : { pictures: [] }), texts: shown } };
       }
 
       const pw = 330, ph = Math.floor((706 - extra) / 2);
@@ -343,21 +375,21 @@ function makeReaderBook(cfg) {
         const frame = (k, t) => `<div style="width:${pw - 56}px;height:${ph - 62 - textH(t)}px;border:2.5px dashed ${GRID};border-radius:16px;background:#FFFFFF" data-lcs-draw-frame="${k}"></div>`;
         const by = `<div style="display:flex;align-items:flex-end;gap:8px;font:700 17px ${BODY};color:${INK}" data-lcs-by><span>${esc(S('by'))}</span><span style="display:inline-block;width:150px;border-bottom:2px solid ${SOFT}"></span></div>`;
         pages = { 1: titleHtml + `<div style="width:${pw - 110}px;height:${ph - 210}px;border:2.5px dashed ${GRID};border-radius:16px;background:#FFFFFF" data-lcs-draw-frame="1"></div>` + by + tagHtml };
-        b.pages.forEach((t, i) => { pages[i + 2] = frame(i + 2, t) + sentence(t, i + 2); });
+        shown.forEach((t, i) => { pages[i + 2] = frame(i + 2, t) + sentence(t, i + 2); });
       } else {
         const cover = pictureOf(b.cover, cfg.bw, cfg.id);
         const pics = b.pics.map((p) => pictureOf(p, cfg.bw, cfg.id));
         pictures = [cover, ...pics].map((p) => p.theme + '/' + p.noun);
         pages = { 1: titleHtml + img(cover, Math.min(170, ph - 150)) + tagHtml };
         // a picture is 205 px unless the book scales it (the little mouse, the very big whale); never past its page
-        b.pages.forEach((t, i) => { const room = Math.min(ph - 62 - textH(t), pw - 40); pages[i + 2] = img(pics[i], Math.round(Math.min(room, 205 * (b.pics[i].scale || 1))), b.pics[i].words[0]) + sentence(t, i + 2); });
+        shown.forEach((t, i) => { const room = Math.min(ph - 62 - textH(t), pw - 40); pages[i + 2] = img(pics[i], Math.round(Math.min(room, 205 * (b.pics[i].scale || 1))), b.pics[i].words[0]) + sentence(t, i + 2); });
       }
       // one folded sheet: its four panels (page number, upside down) top left, top right, bottom left, bottom right
-      const sheetOf = (order, no) => `<div style="position:relative;display:grid;grid-template-columns:${pw}px ${pw}px;grid-template-rows:${ph}px ${ph}px;border:2px solid #E6DCCB;background:#FFFFFF" data-lcs-booklet${no ? ` data-lcs-sheet="${no}"` : ''} data-lcs-reader="${esc(b.id)}" data-lcs-texts="${esc(JSON.stringify(b.pages.map((t) => linesOf(t).join(''))))}">` +
+      const sheetOf = (order, no) => `<div style="position:relative;display:grid;grid-template-columns:${pw}px ${pw}px;grid-template-rows:${ph}px ${ph}px;border:2px solid #E6DCCB;background:#FFFFFF" data-lcs-booklet${no ? ` data-lcs-sheet="${no}"` : ''} data-lcs-reader="${esc(b.id)}" data-lcs-texts="${esc(JSON.stringify(shown.map((t) => linesOf(t).join(''))))}">` +
         order.map(([k, flip]) => panel(pages[k], k, flip)).join('') +
         `<div style="position:absolute;left:0;right:0;top:${ph - 1}px;border-top:2px dashed ${SOFT}" data-lcs-fold="1"></div>` +
         `<div style="position:absolute;top:0;bottom:0;left:${pw - 1}px;border-left:2px dashed ${SOFT}" data-lcs-fold="2"></div></div>`;
-      const meta = { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, pictures, texts: b.pages };
+      const meta = { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null, pictures, texts: shown };
       if (booklet) {
         // sheet 1 (outside): 7u 2u / 8 1; sheet 2 (inside, the PDF's second page): 5u 4u / 6 3 — see the header
         const U = bookletUi(loc);

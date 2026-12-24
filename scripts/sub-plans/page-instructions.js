@@ -46,11 +46,11 @@ const bare = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}{}]/gu, '');
 /** the direction as the page prints it: after the name and date lines (the date line may stand in the middle of it), or between the title and
  *  the name line; up to the first numbered task */
 const readDirection = (type, title, text) => {
-  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ Made with .*$/, ''), parts = t.split(/(?:Navn|Namn|Name): ?/);
+  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ Made with .*$/, ''), parts = t.split(/(?:Navn|Namn|Name|Nimi): ?/);
   const titles = [title, strings[type].printTitle, strings[type].title].filter(Boolean).map(flat);
   const head = titles.filter((x) => (parts[0] || '').startsWith(x)).sort((a, b) => b.length - a.length)[0];
   for (const part of [head ? parts[0].slice(head.length) : '', parts.slice(1).join(' ')]) {
-    const p = flat(part.replace(/(?:^| )(?:Dato|Datum|Date): ?/, ' ')).replace(/^(?:\d+ )+(?=\p{Lu})/u, '').replace(/ \d+ (?=\p{Lu}[^.!?]*[.!?:]).*$/u, '').replace(READ.note || /$^/, '');
+    const p = flat(part.replace(/(?:^| )(?:Dato|Datum|Date|Päivämäärä|Päiväys|Pvm): ?/, ' ')).replace(/^(?:\d+ )+(?=\p{Lu})/u, '').replace(/ \d+ (?=\p{Lu}[^.!?]*[.!?:]).*$/u, '').replace(READ.note || /$^/, '');
     const m = p.match(/^(?:[\p{Lu}¡¿"“”„«][^.!?]*[.!?][”“"»)]*(?:\s+|$))+/u);
     if (!m) continue;
     const list = flat(m[0]).match(/[^.!?]*[.!?]+[”“"»)]*/gu).map((x) => x.trim());

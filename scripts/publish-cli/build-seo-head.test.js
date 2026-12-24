@@ -1199,7 +1199,7 @@ test('fi of-type "compound" (no Fugen): addition -> "Yhteenlaskutehtävä"', fun
     educationalLevelLocalized: 'Esiopetus',
     differentiator: { kind: 'vocab', phrase: 'Lepakko', phraseShort: 'Lepakko', raw: 'bat' }
   }));
-  assert.strictEqual(titleText(out), 'Yhteenlaskutehtävä — Eläimet — Lepakko — Esiopetus');
+  assert.strictEqual(titleText(out), 'Yhteenlaskutehtävä – Eläimet – Lepakko – Esiopetus');
 });
 
 test('fi of-type "compound": subtraction -> "Vähennyslaskutehtävä"', function () {
@@ -1209,7 +1209,7 @@ test('fi of-type "compound": subtraction -> "Vähennyslaskutehtävä"', function
     educationalLevelLocalized: '1. luokka',
     differentiator: { kind: 'vocab', phrase: 'Omena', phraseShort: 'Omena', raw: 'apple' }
   }));
-  assert.strictEqual(titleText(out), 'Vähennyslaskutehtävä — Hedelmät — Omena — 1. luokka');
+  assert.strictEqual(titleText(out), 'Vähennyslaskutehtävä – Hedelmät – Omena – 1. luokka');
 });
 
 test('fi non-of-type: activity type stands alone, no tehtävä ("Ristikko")', function () {
@@ -1219,7 +1219,7 @@ test('fi non-of-type: activity type stands alone, no tehtävä ("Ristikko")', fu
     educationalLevelLocalized: '1. luokka',
     differentiator: { kind: 'none', phrase: null }
   }));
-  assert.strictEqual(titleText(out), 'Ristikko — Hedelmät — 1. luokka');
+  assert.strictEqual(titleText(out), 'Ristikko – Hedelmät – 1. luokka');
 });
 
 test('fi math-worksheet: "Matematiikkatehtävä" not ofType, stands alone (no double tehtävä)', function () {
@@ -1230,7 +1230,7 @@ test('fi math-worksheet: "Matematiikkatehtävä" not ofType, stands alone (no do
     differentiator: { kind: 'none', phrase: null }
   }));
   assert.strictEqual((titleText(out).match(/tehtävä/gi) || []).length, 1, 'no tehtävä double');
-  assert.strictEqual(titleText(out), 'Matematiikkatehtävä — Eläimet — 1. luokka');
+  assert.strictEqual(titleText(out), 'Matematiikkatehtävä – Eläimet – 1. luokka');
 });
 
 test('fi non-of-type: Title-Case type sentence-cased ("Enemmän Vai Vähemmän"->"Enemmän vai vähemmän")', function () {
@@ -1240,7 +1240,7 @@ test('fi non-of-type: Title-Case type sentence-cased ("Enemmän Vai Vähemmän"-
     educationalLevelLocalized: 'Varhaiskasvatus',
     differentiator: { kind: 'none', phrase: null }
   }));
-  assert.strictEqual(titleText(out), 'Enemmän vai vähemmän — Eläimet — Varhaiskasvatus');
+  assert.strictEqual(titleText(out), 'Enemmän vai vähemmän – Eläimet – Varhaiskasvatus');
 });
 
 test('fi differentiator: "ja" connector + sentence-case + ALL-CAPS normalized', function () {

@@ -17,6 +17,9 @@
  */
 const L = (words, flags = 'iu') => new RegExp('(?<!\\p{L})(?:' + words + ')(?!\\p{L})', flags);
 
+/** the word "free" in Finnish, one rule for every gate. Not a match: ilmaisu (expression), ilmaista as a verb, maksutapa */
+const FREE_FI = /(?<!\p{L})(?:ilmai(?:nen|se(?:n|na|t|en|ksi|ssa|sta|lla|lta|lle)|si(?:a|en|in|na|ksi|ssa|sta|lla|lta|lle))|maksut(?:on|ta|to\p{L}*))(?!\p{L})|(?<!\p{L})ilmaista (?:materiaali|tehtäv|moniste|arkk|tiedosto|opetusmateriaali|minikirj|pikkukirj)/iu;
+
 const LANG = {
   en: {
     alphabet: 'abcdefghijklmnopqrstuvwxyz',
@@ -131,6 +134,35 @@ const LANG = {
       'sentence-writing': 'nivakartlegging-skrive-setninger',
     },
   },
+  fi: {
+    // å stands in names only (the Swedish o); the words of a check are written with a-z, ä and ö
+    alphabet: 'abcdefghijklmnopqrstuvwxyzåäö',
+    // "kartoitus" is the everyday word of the teacher. The names of the tests and materials of others (ALLU, LukiMat, MAKEKO,
+    // KTLT, Lukiva, the assessments of Karvi and of the Niilo Mäki Institute) and the words of a screening (seula, seulonta,
+    // diagnoosi, persentiili) never stand on a page of ours, nor "virallinen" or the name of Opetushallitus
+    banned: new RegExp(FREE_FI.source + '|' + L('diagno\\p{L}*|persentiil\\p{L}*|prosenttipiste\\p{L}*|seulo\\p{L}*|seula\\p{L}*|allu|lukimat\\p{L}*|makeko\\p{L}*|ktlt\\p{L}*|lukiva\\p{L}*|niilo mäe\\p{L}*|niilo mäki\\p{L}*|karvi|karvin|valtakunnalli\\p{L}* (?:koe|kokee\\p{L}*|kokei\\p{L}*|testi\\p{L}*)|virallinen|viralli(?:se|si)\\p{L}*|opetushallitu\\p{L}*').source, 'iu'),
+    stopRule: [L('ensimmäisen portaan jälkeen'), L('kahdessa tehtävässä')],
+    entryWords: [L('mitä (?:oppilas|lapsi) jo osaa'), L('ei sitä, mitä on opetettu')],
+    // 1. luokka: the goals of esiopetus bind the teaching and not the child, so the check of August asks the first lessons of
+    // the year itself, as in Sweden and Norway
+    entryGrades: ['1'],
+    notStandardized: L('ei ole standardoitu testi'),
+    standardized: /standardoi\p{L}*|normitet\p{L}*/giu,
+    yearSlug: { grade: { K: 'esiopetus', 1: '1-luokka', 2: '2-luokka', 3: '3-luokka' }, subject: { math: 'matematiikka', literacy: 'aidinkieli', science: 'ymparistooppi', social: 'yhteiskunta-ja-katsomusaineet' },
+      // esiopetus has areas, not school subjects (ui.fi.json yearSubject_<subject>_K)
+      of: (g, s) => 'kartoitus-' + ((g === 'esiopetus' && { aidinkieli: 'kieli', ymparistooppi: 'ymparisto-ja-luonto', 'yhteiskunta-ja-katsomusaineet': 'mina-ja-yhteiso' }[s]) || s) + '-' + g },
+    placementSlug: {
+      'counting-number-sense': 'lahtotasokartoitus-luvut-ja-laskeminen',
+      'addition-subtraction-facts': 'lahtotasokartoitus-yhteen-ja-vahennyslasku',
+      'place-value': 'lahtotasokartoitus-ykkoset-kymmenet-sadat',
+      'multiplication-facts': 'lahtotasokartoitus-kertotaulut',
+      'letters-sounds': 'lahtotasokartoitus-kirjaimet-ja-aanteet',
+      'blending-decoding': 'lahtotasokartoitus-tavut-ja-sanat',
+      'sight-words': 'lahtotasokartoitus-tavalliset-sanat',
+      'spelling-patterns': 'lahtotasokartoitus-oikeinkirjoitus',
+      'sentence-writing': 'lahtotasokartoitus-lauseiden-kirjoittaminen',
+    },
+  },
 };
 
 /** the entry of a language; a language without one stops the program that asks for it (never English in its place) */
@@ -151,4 +183,4 @@ function gradeOf(unitId) {
   return (/^(?:g|de|sv-|sv|su)(\d)-/.exec(id) || [])[1] || '';
 }
 
-module.exports = { LANG, langOf, gradeOf };
+module.exports = { LANG, langOf, gradeOf, FREE_FI };

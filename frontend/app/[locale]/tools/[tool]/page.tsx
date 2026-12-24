@@ -9,7 +9,7 @@ import { CANONICAL_HOST, canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema, BreadcrumbCrumb } from '@/lib/seo/breadcrumb-schema';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { ActivityIframe } from '@/components/activities/ActivityIframe';
-import { getUnitUi, unitsForTool } from '@/lib/units';
+import { getUnitUi, lessonWordOf, unitsForTool } from '@/lib/units';
 import { LOCALE_NAMES, SupportedLocale } from '@/config/locales';
 import {
   TOOL_KEYS,
@@ -316,7 +316,7 @@ export default async function ToolPage({ params }: { params: PageParams }) {
               <ul>
                 {toolUnits.slice(0, 3).map((r) => (
                   <li key={r.slug}>
-                    <a href={`/${params.locale}/units/${r.slug}#lesson-${r.lesson}`} className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline underline-offset-2">{toolUnitUi.lessonWord.replace('{n}', String(r.lesson))}: {r.lessonTitle}</a>
+                    <a href={`/${params.locale}/units/${r.slug}#lesson-${r.lesson}`} className="inline-flex min-h-[44px] items-center font-semibold text-teal-700 underline underline-offset-2">{lessonWordOf(toolUnitUi, r.grade).replace('{n}', String(r.lesson))}: {r.lessonTitle}</a>
                     <span className="ml-2 text-ink-700">{r.title}</span>
                   </li>
                 ))}

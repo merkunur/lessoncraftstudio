@@ -52,7 +52,7 @@ const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const FREE = { en: /\bfree\b/i, de: /(?<!\p{L})(kostenlos\p{L}*|gratis|umsonst)(?!\p{L})/iu, sv: /(?<!\p{L})(gratis|kostnadsfri\p{L}*)(?!\p{L})/iu,
   fr: /(?<!\p{L})(gratuit\p{L}*|gratis)(?!\p{L})/iu, no: /(?<!\p{L})(gratis|kostnadsfri\p{L}*)(?!\p{L})/iu,
-  nl: /(?<!\p{L})(gratis|kosteloos|kosteloze|vrij te downloaden)(?!\p{L})/iu };
+  nl: /(?<!\p{L})(gratis|kosteloos|kosteloze|vrij te downloaden)(?!\p{L})/iu, fi: require('../assessments/lib/lang.js').FREE_FI };
 const OPTIONAL = new Set(['pricingHero']);
 const slots = (s) => (String(s).match(/\{\w+\}/g) || []).sort().join(' ');
 
@@ -61,8 +61,11 @@ function load() {
   for (const f of fs.readdirSync(path.join(C, 'teacher-gate')).filter((x) => /^ui\.[a-z]{2}\.json$/.test(x))) {
     const loc = f.split('.')[1];
     const unitsFile = path.join(C, 'units', 'units.' + loc + '.json');
-    d[loc] = { ui: readJson(path.join(C, 'teacher-gate', f)), liveUnits: fs.existsSync(unitsFile) ? readJson(unitsFile).units.filter((u) => u.status === 'live').length : 0 };
+    d[loc] = { ui: readJson(path.join(C, 'teacher-gate', f)), prepared: fs.existsSync(unitsFile), liveUnits: fs.existsSync(unitsFile) ? readJson(unitsFile).units.filter((u) => u.status === 'live').length : 0 };
   }
+  // (2026-12-24, Finnish) a language gets its strings before its units: nothing of it shows while the panel and the pricing page count every line first
+  const counted = (f) => ['units', 'plans', 'subPlans', 'checks'].every((k) => fs.readFileSync(path.join(FRONT, f), 'utf8').includes('facts.' + k + ' > 1'));
+  d.$counted = counted('app/[locale]/pricing/page.tsx') && counted('components/teacher-gate/TeacherGate.tsx');
   // the first page of a free account, the sign-up panel of the player frame, and the account rule
   d.$my = {};
   const myDir = path.join(C, 'my-teaching');
@@ -102,7 +105,7 @@ function run(d) {
       if (!FREE[loc]) fail('P3', loc + ': no wording rule for this language (add its words for "free" to FREE)');
       if (/\d+[.,]\d\d|\$|€|(?<!\{)\b69\b/.test(v)) fail('P4', loc + ' ' + k + ' holds a price');
     }
-    if (L.liveUnits < 2) fail('P5', loc + ' has the strings but ' + L.liveUnits + ' live unit(s)');
+    if (L.liveUnits < 2 && !(L.prepared && L.liveUnits === 0 && d.$counted)) fail('P5', loc + ' has the strings but ' + L.liveUnits + ' live unit(s)');
   }
   // P6
   if (!d.$my.en) fail('P6', 'there is no English file of the first page');
@@ -213,6 +216,8 @@ const POISONS = [
   ['a Swedish free claim', 'P3', (d) => { d.sv.ui.gives_downloads += ' Gratis.'; }],
   ['a price written into a string', 'P4', (d) => { d.en.ui.planPrice = '$69 a year, or $8.99 a month.'; }],
   ['strings for a language without units', 'P5', (d) => { d.it = { ui: JSON.parse(JSON.stringify(d.en.ui)), liveUnits: 0 }; }],
+  ['strings of a prepared language and a pricing page that counts nothing first', 'P5', (d) => { d.fi = Object.assign({}, d.fi || d.en, { prepared: true, liveUnits: 0 }); d.$counted = false; }],
+  ['a Finnish free claim', 'P3', (d) => { d.fi.ui.pricingLead += ' Kokeile ilmaiseksi.'; }],
   ['a first-page string that is missing', 'P6', (d) => { delete d.$my.de.startHere; }],
   ['a first-page placeholder that is lost', 'P6', (d) => { d.$my.sv.accountBody = d.$my.sv.accountBody.replace('{n}', '3'); }],
   ['a first page for a language without the panel', 'P6', (d) => { d.$my.it = JSON.parse(JSON.stringify(d.$my.en)); }],

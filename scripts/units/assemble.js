@@ -53,8 +53,8 @@ const THEME_STRANDS = ['literacy', 'math', 'science', 'motor'];
 /** the months of a US school year, in order: a theme plan runs through them (the plan page groups its weeks by month) */
 const SCHOOL_MONTHS = ['August', 'September', 'October', 'November', 'December', 'January', 'February', 'March', 'April', 'May', 'June', 'July'];
 const MIN_LESSONS = 4;
-/** the picture themes of a holiday, as the pages' addresses name them in en, de, sv, fr, no and nl (fr/no/nl added 2026-12-07) */
-const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen)(?:-|$)/;
+/** the picture themes of a holiday, as the pages' addresses name them in en, de, sv, fr, no and nl (fr/no/nl added 2026-12-07, fi 2026-12-24) */
+const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen|joulu|joulun|paasiainen|paasiaisen|ystavanpaiva|kiitospaiva|heinakuun-4)(?:-|$)/;
 const MIN_PLAN_UNITS = 3; // a year plan of one or two units is a thin page: those units are found on the hub
 
 /** the title the sheet prints (printTitle: the page's own words), else the type's title: a lesson names a worksheet as the teacher finds it on the page (2026-12-24) */
@@ -69,6 +69,7 @@ const GRADE_TAIL = {
   fr: '(?:maternelle|grande section|petite section|moyenne section|GS|MS|PS|CP|CE1|CE2|CM1|CM2|cycle [1-3])',
   no: '(?:[1-7]\\. trinn|skolestart|barnehage(?:n)?|småtrinnet)',
   nl: '(?:groep [1-8]|kleuters|onderbouw)',
+  fi: '(?:[1-6]\\. ?luokan (?:matematiikkaa?|äidinkiel(?:i|tä))|[1-6]\\. ?luo(?:kka|kan|kalla|kalle|killa|kille|kkien)|(?:[1-6]\\. ?(?:ja|–|-) ?)[1-6]\\. ?luo(?:kka|kan|kalle|kille|kkien)|alkuope(?:tus|tukseen|tuksen)|esiope(?:tus|tukseen|tuksen|tuksessa)|esikoulu(?:un|n)?|eskari(?:in|n|ssa|laisille)?|esikoululaisille|varhaiskasvatu(?:s|kseen|ksen))',
 };
 function tailFreeActivityName(title, grade) {
   let t = String(title).split(' | ')[0];

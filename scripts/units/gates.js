@@ -49,7 +49,7 @@ const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi
 // a cereal box with a "FREE TOY" burst (2:ad-detective, NHES 2.2.2).
 const FREE_ON_THE_PAGE = { en: { '2:ad-detective': /\bfree (prize|prizes|toy|toys)\b/gi } };
 const freeIn = (l, point, s) => { const ex = FREE_ON_THE_PAGE[l] && FREE_ON_THE_PAGE[l][point]; return FREE[l].test(ex ? s.replace(ex, '') : s); };
-const FREE = { en: /\bfree\b/i, de: /\b(kostenlos|gratis|umsonst)\b/i, fr: /\b(gratuit|gratuite|gratuits|gratuites|gratuitement)\b/i, es: /\b(gratis|gratuit[oa]s?)\b/i, pt: /\b(grátis|gratuit[oa]s?)\b/i, it: /\b(gratis|gratuit[oaie])\b/i, nl: /\b(gratis|kosteloos)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, da: /\b(gratis)\b/i, no: /\b(gratis)\b/i, fi: /(ilmai[ns]\w*|maksut\w*)/i };
+const FREE = { en: /\bfree\b/i, de: /\b(kostenlos|gratis|umsonst)\b/i, fr: /\b(gratuit|gratuite|gratuits|gratuites|gratuitement)\b/i, es: /\b(gratis|gratuit[oa]s?)\b/i, pt: /\b(grátis|gratuit[oa]s?)\b/i, it: /\b(gratis|gratuit[oaie])\b/i, nl: /\b(gratis|kosteloos)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, da: /\b(gratis)\b/i, no: /\b(gratis)\b/i, fi: require('../assessments/lib/lang.js').FREE_FI };
 // strings a language may still lack while its teacher has not read them (the page leaves the sentence out where the
 // key is missing); empty since the day plan of Part 4.8 was read in German and Swedish
 // strings of a product that exists in English only so far: German and Swedish get them with that product
@@ -84,7 +84,9 @@ const WHOLE_YEAR = { en: /(?<!not a )\b(whole|full|entire|complete)[- ](school[-
   // says that it fills the year. "Jaarplanning", "årsplan" and "progression annuelle" name the KIND of plan and stay allowed
   fr: /(?<!pas )(?<!pas pour )(?<![\p{L}])(toute l['’]année|toute une année|(?:l['’]|une )année (?:scolaire )?(?:entière|complète))(?![\p{L}])/iu,
   nl: /(?<!geen )(?<!niet het )(?<![\p{L}])(?:hele?|heel het|volledige?|complete?|compleet) (?:school)?jaar(?![\p{L}])/iu,
-  no: /(?<!ikke et )(?<!ikke hele )(?<![\p{L}])(?:hele|helt|fullt|komplett) (?:skoleåret|skoleår|året|år)(?![\p{L}])/iu };
+  no: /(?<!ikke et )(?<!ikke hele )(?<![\p{L}])(?:hele|helt|fullt|komplett) (?:skoleåret|skoleår|året|år)(?![\p{L}])/iu,
+  // Finnish (2026-12-24): "vuosisuunnitelma" names the KIND of plan and stays allowed; "koko lukuvuosi" is the claim, unless "ei" stands before it
+  fi: /(?<!(?<!\p{L})(?:ei|eivät)(?: \p{L}+)? )(?<!\p{L})(?:koko|täyde\p{L}*) (?:luku|koulu|toiminta)?vuo(?:si|den|tta|teen|deksi|delle|dessa)(?!\p{L})/iu };
 const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
 const QUOTED = /["“„«»”][^"“”„«»]{3,}["”“»«]/;
 
@@ -97,12 +99,12 @@ const NO_LESSON_COPY = new Set(readJson(path.join(SUB_DIR, 'fresh-copies.json'))
 const PACE = require('./pacing.js');
 // the week count a description names in words (the three languages that have units), for P9
 const WEEK_WORDS = { en: ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'], de: ['', 'eine', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn'], sv: ['', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'],
-  // French, Dutch and Norwegian descriptions write the number in digits: «sur 4 semaines», "in 3 weken", "over 5 uker"
-  ...Object.fromEntries(['fr', 'nl', 'no'].map((l) => [l, ['', ...Array.from({ length: 40 }, (_, i) => String(i + 1))]])) };
-const WEEK_RE = { en: /\b(?:an?) (one|two|three|four|five|six|seven|eight|nine|ten)-week\b/i, de: /^(eine) Woche\b|^(zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn) Wochen\b/i, sv: /cirka (en) vecka|cirka (två|tre|fyra|fem|sex|sju|åtta|nio|tio) veckor/i, fr: /\bsur (\d+) semaines?\b/i, nl: /\bin (\d+) we(?:ek|ken)\b/i, no: /\bover (\d+) uker?\b/i };
+  // French, Dutch, Norwegian and Finnish descriptions write the number in digits: «sur 4 semaines», "in 3 weken", "over 5 uker", "4 viikon jakso"
+  ...Object.fromEntries(['fr', 'nl', 'no', 'fi'].map((l) => [l, ['', ...Array.from({ length: 40 }, (_, i) => String(i + 1))]])) };
+const WEEK_RE = { en: /\b(?:an?) (one|two|three|four|five|six|seven|eight|nine|ten)-week\b/i, de: /^(eine) Woche\b|^(zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn) Wochen\b/i, sv: /cirka (en) vecka|cirka (två|tre|fyra|fem|sex|sju|åtta|nio|tio) veckor/i, fr: /\bsur (\d+) semaines?\b/i, nl: /\bin (\d+) we(?:ek|ken)\b/i, no: /\bover (\d+) uker?\b/i, fi: /\b(\d+) viiko(?:n|ssa|ksi)(?!\p{L})/iu };
 // what a language's pages call the sheet everybody gets: a week lesson hands out another page of its type every week, so its
 // script never speaks of it as if it knew that page's answers
-const PAGE_FOR_ALL = { fr: /fiche (?:commune|pour tous|de tout le monde)/i, nl: /blad voor (?:iedereen|allemaal)/i, no: /ark(?:et)? (?:for|til) alle/i };
+const PAGE_FOR_ALL = { fr: /fiche (?:commune|pour tous|de tout le monde)/i, nl: /blad voor (?:iedereen|allemaal)/i, no: /ark(?:et)? (?:for|til) alle/i, fi: /ark(?:ki|in|kia|issa|illa|ista) kaikille|kaikille yhtei\p{L}* ark/iu };
 function load() {
   const all = readJson(path.join(C, 'teaching-graph', 'points.json')).points;
   const d = { points: new Set(all.map((p) => p.id)), pointById: new Map(all.map((p) => [p.id, p])), loc: {} };
@@ -360,7 +362,7 @@ function run(d) {
       if (name === 'sub-plans/ui' && l !== 'en' && L.packs.some((x) => x.week)) for (const k of Object.keys((d.loc.sv && d.loc.sv.uiS) || {})) if ((/^(week[A-Z]|hubWeek(?!sSubject))/.test(k) || (ui.binderBtn && /^binder[A-Z]/.test(k))) && !ui[k]) fail('P6', l + ' sub-plans/ui: no "' + k + '", which its week lessons show');
       if (name === 'units/ui') for (const [k, needed] of Object.entries(NEEDED_KEYS)) if (needed(L.plans || []) && !ui[k]) fail('P6', l + ' units/ui: its plans need "' + k + '"');
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'sub-plans/ui' && /^block_[a-z]+_(science|social)_[PK123]$/.test(k)) && !(name === 'units/ui' && /_[PK]$/.test(k) && (o[k.slice(0, -2)] || k === 'guideColStandards_K' || k === 'gradeName_K' || k === 'gradeName_P')) && !(name === 'units/ui' && k === 'guideChecklistCols') && !(name === 'units/ui' && k === 'unitEnd_K' && (l === 'fr' || l === 'nl')) && !(name === 'units/ui' && l === 'fr' && /^subject_(science|social)_K$/.test(k)) && !(name === 'units/ui' && k === 'planHonest_K' && l === 'nl') &&!(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && (l === 'de' || l === 'sv' || l === 'nl' || l === 'no' || l === 'fr') && o[k.slice(0, -2)]) && !(name === 'sub-plans/ui' && /_K_math$/.test(k) && l === 'no' && o[k.slice(0, -7)]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'sub-plans/ui' && /^block_[a-z]+_(science|social)_[PK123]$/.test(k)) && !(name === 'units/ui' && /_[PK]$/.test(k) && (o[k.slice(0, -2)] || /^guideColStandards_[PK]$/.test(k) || k === 'gradeName_K' || k === 'gradeName_P')) && !(name === 'units/ui' && k === 'guideChecklistCols') && !(name === 'units/ui' && k === 'unitEnd_K' && (l === 'fr' || l === 'nl')) && !(name === 'units/ui' && l === 'fr' && /^subject_(science|social)_K$/.test(k)) && !(name === 'units/ui' && k === 'planHonest_K' && l === 'nl') &&!(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'units/ui' && NEEDED_KEYS[k]) && !(name === 'units/ui' && /^(hubChoicePlanLink|choicePlan[A-Za-z]+|planHonestOver)_(P|K|[1-3])$/.test(k)) && !(name === 'sub-plans/ui' && /_K$/.test(k) && (l === 'de' || l === 'sv' || l === 'nl' || l === 'no' || l === 'fr' || l === 'fi') && o[k.slice(0, -2)]) && !(name === 'sub-plans/ui' && /_K_math$/.test(k) && l === 'no' && o[k.slice(0, -7)]) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;
@@ -373,9 +375,12 @@ const WORD_LESSON = {
   fr: { say: '« Regardez votre fiche : voici la première ligne. »', first: 'Faites la première ligne au tableau avec toute la classe, puis laissez les élèves continuer.', stuck: 'Montrez encore une fois la première ligne et faites la suivante avec l\'élève.', picture: ' Montrez le morse.', all: ' Les réponses de la fiche pour tous : 3 et 4.', free: ' La fiche est gratuite.', year: ' pour toute l\'année', weeks: ' sur 19 semaines' },
   nl: { say: '„Kijk naar je blad: dit is de eerste regel.”', first: 'Maak de eerste regel samen op het bord en laat de kinderen daarna zelf verdergaan.', stuck: 'Laat de eerste regel nog een keer zien en maak de volgende samen met het kind.', picture: ' Wijs de walrus aan.', all: ' De antwoorden van het blad voor iedereen: 3 en 4.', free: ' Het blad is gratis.', year: ' voor het hele schooljaar', weeks: ' in 19 weken' },
   no: { say: '«Se på arket ditt: Her er den første linja.»', first: 'Gjør den første linja på tavla sammen med klassen, og la elevene fortsette på egen hånd.', stuck: 'Vis den første linja en gang til, og gjør den neste sammen med eleven.', picture: ' Pek på hvalrossen, en hvalross.', all: ' Svarene på arket for alle: 3 og 4.', free: ' Arket er gratis.', year: ' for hele skoleåret', weeks: ' over 19 uker' },
+  fi: { say: '”Katsokaa arkkianne: tässä on ensimmäinen rivi.”', first: 'Tehkää ensimmäinen rivi taululla yhdessä, ja anna oppilaiden sitten jatkaa itse.', stuck: 'Näytä ensimmäinen rivi vielä kerran, ja tee seuraava yhdessä oppilaan kanssa.', picture: ' Osoita mursua.', all: ' Kaikille yhteisen arkin vastaukset: 3 ja 4.', free: ' Arkki on ilmainen.', year: ' koko lukuvuodeksi', weeks: ' 19 viikon jakso' },
 };
 const lend = (d, l) => { const p = clone(d.loc.sv.packs.filter((x) => x.week).find((x) => x.blocks.every((b) => !((d.subPages[b.core] || { pictures: ['walrus'] }).pictures.includes('walrus'))))); const W = WORD_LESSON[l]; p.id = 'lent-' + l; for (const b of p.blocks) b.script = { say: W.say, first: W.first, stuck: W.stuck }; if (d.subProofs[l]) for (const b of p.blocks) d.subProofs[l].add(proofOf(l, b.core, b.instruction)); d.loc[l].packs = [p]; return p; };
 const WORD_LOCS = Object.keys(WORD_LESSON);
+// a language whose units are not placed yet (Finnish, 2026-12-24): a Swedish unit and plan stand in for the two poisons below
+const own = (d, l, key) => { if (!d.loc[l][key].length) d.loc[l][key] = [clone(d.loc.sv[key][0])]; return d.loc[l][key][0]; };
 const WORD_CLEAN = WORD_LOCS.map((l) => [l + ': a clean lesson of its own words', (d) => { lend(d, l); }, (f) => new RegExp('^P[456]  ' + l + ' (pack lent-|sub-plans/ui)').test(f)]);
 const WORD_POISONS = WORD_LOCS.flatMap((l) => [
   [l + ': a script that names a picture its page does not show', 'P4', (d) => { lend(d, l).blocks[1].script.stuck += WORD_LESSON[l].picture; }],
@@ -384,8 +389,8 @@ const WORD_POISONS = WORD_LOCS.flatMap((l) => [
   [l + ': a string of the sub-plan pages that says free', 'P5', (d) => { d.loc[l].uiS.hubLead += WORD_LESSON[l].free; }],
   [l + ': a missing string of the sub-plan pages', 'P6', (d) => { delete d.loc[l].uiS.pdfIntro; }],
   [l + ': a missing string of the week lessons', 'P6', (d) => { lend(d, l); delete d.loc[l].uiS.weekFact; }],
-  [l + ': a year plan that claims the whole year', 'P7', (d) => { d.loc[l].plans[0].metaTitle += WORD_LESSON[l].year; }],
-  [l + ': a description that names another length', 'P9', (d) => { const u = d.loc[l].units[0]; u.metaDescription = u.metaDescription.replace(WEEK_RE[l], '') + WORD_LESSON[l].weeks; }],
+  [l + ': a year plan that claims the whole year', 'P7', (d) => { own(d, l, 'plans').metaTitle += WORD_LESSON[l].year; }],
+  [l + ': a description that names another length', 'P9', (d) => { const u = own(d, l, 'units'); u.metaDescription = u.metaDescription.replace(WEEK_RE[l], '') + WORD_LESSON[l].weeks; }],
 ]);
 const POISONS = [
   ['two units with one slug', 'P1', (d) => { const u = clone(d.loc.en.units[0]); u.id += '-b'; d.loc.en.units.push(u); }],

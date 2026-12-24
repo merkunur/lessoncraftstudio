@@ -9,7 +9,7 @@
  * --packs (sub-directions, 2026-12-22): the pages of the language's finished packs instead of its week plan, so the days without a week
  * and the preschool days are in; run page-instructions.js first (a direction printed between the title and the name line is no title).
  *
- *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de|sv|fr|nl|no: the pages of that language's week lessons,
+ *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de|sv|fr|nl|no|fi: the pages of that language's week lessons,
  *                                                     out/sub-plans/weeks-plan-de.json; the other language's titles are kept)
  */
 'use strict';
@@ -35,7 +35,7 @@ for (const b of plan) {
   if (!fs.existsSync(f)) continue;
   const s = strings[b.type];
   const own = s.printTitle || s.title;
-  let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:|Prénom:|Prénom :|Naam:|Navn:/)[0].replace(/\s+/g, ' ').trim();
+  let printed = fs.readFileSync(f, 'utf8').split(/Name:|Namn:|Prénom:|Prénom :|Naam:|Navn:|Nimi:/)[0].replace(/\s+/g, ' ').trim();
   if (LOC === 'fr') printed = printed.replace(/(\p{L})- (?=\p{Ll})/gu, '$1-');   // (fr-last, 2026-12-23) a word broken at its hyphen: "Camping- car"
   // a page that prints its directions above the name line: the title is what comes before them (and no task number)
   const dir = (OWN[b.core] || s.instruction || '').replace(/\s+/g, ' ').trim();

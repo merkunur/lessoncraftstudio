@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 867,
+ "count": 893,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -2961,12 +2961,54 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/itsenaisyyspaivan-koti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/itsenaisyyspaivan-koti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/jaanmurtaja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/jaanmurtaja-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/jagd": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/juhannuskokko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/juhannuskokko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/jul-angel": {
    "kind": "new",
@@ -3017,12 +3059,40 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kaksi-kynttilaa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kaksi-kynttilaa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/kantarell": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/kantele": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kantele-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/kapsylopnare": {
    "kind": "new",
@@ -3142,6 +3212,20 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/kiuas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kiuas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/klesmoll-larve": {
    "kind": "new",
@@ -3437,6 +3521,20 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/loylykiulu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/loylykiulu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/luciakrona": {
    "kind": "new",
    "vocabKey": null,
@@ -3730,6 +3828,20 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/norpan-kuutti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/norpan-kuutti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/norrsken-stuga": {
    "kind": "new",
@@ -4130,6 +4242,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rairuoho": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/rairuoho-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/ramp": {
    "kind": "new",
    "vocabKey": null,
@@ -4305,6 +4431,20 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/saimaannorppa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saimaannorppa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/salz": {
    "kind": "new",
    "vocabKey": null,
@@ -4325,6 +4465,34 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sauna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sauna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saunan-lauteet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saunan-lauteet-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/schafgarbe": {
    "kind": "new",
@@ -4773,6 +4941,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/suomen-lippu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suomen-lippu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/suppe": {
    "kind": "new",

@@ -1,0 +1,3 @@
+{
+ "$comment": "The ladders of the Finnish placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check."
+}

@@ -30,12 +30,12 @@ const DUMP = path.join(REPO, 'out', 'teaching-graph', 'decks.tsv');
 const haveDump = () => fs.existsSync(DUMP);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 // (en: 'a free prize' is the trick of a pretend ad the health lesson takes apart, not a claim about our material)
-const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, fr: /\b(gratuit\w*|gratis)\b/i, nl: /\b(gratis|kosteloos)\b/i, no: /\b(gratis|kostnadsfri\w*|vederlagsfri\w*)\b/i };
+const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i, fr: /\b(gratuit\w*|gratis)\b/i, nl: /\b(gratis|kosteloos)\b/i, no: /\b(gratis|kostnadsfri\w*|vederlagsfri\w*)\b/i, fi: require('../assessments/lib/lang.js').FREE_FI };
 // one official code as the name of a page: K.CC.A.1, 2.NBT.B.5, RF.1.3.a, 1.2.B
 const ONE_CODE = /(^|[\s(])(?:[K1-5]\.[A-Z]{1,3}\.[A-Z]\.\d+|[A-Z]{1,2}\.[K1-5]\.\d+(?:\.[a-z])?|[K1-5]\.\d+\.[A-Z])(?=$|[\s),:])/;
-const CLAIM = /\b(approved|endorsed|certified|published|authorized) by\b|\b(genehmigt|geprüft|zugelassen|anerkannt|empfohlen|herausgegeben) (von|vom|durch)\b|\b(godkän\w+|granskad\w*|rekommendera\w+|utgiv\w+) av\b|(?<![\p{L}])(approuvée?s?|validée?s?|agréée?s?|recommandée?s?|publiée?s?|certifiée?s?) par(?![\p{L}])|\b(goedgekeurd|erkend|aanbevolen|gecertificeerd|uitgegeven|vastgesteld) door\b|\b(godkjent|anbefalt|sertifisert|utgitt|kvalitetssikret) av\b/iu;
+const CLAIM = /\b(approved|endorsed|certified|published|authorized) by\b|\b(genehmigt|geprüft|zugelassen|anerkannt|empfohlen|herausgegeben) (von|vom|durch)\b|\b(godkän\w+|granskad\w*|rekommendera\w+|utgiv\w+) av\b|(?<![\p{L}])(approuvée?s?|validée?s?|agréée?s?|recommandée?s?|publiée?s?|certifiée?s?) par(?![\p{L}])|\b(goedgekeurd|erkend|aanbevolen|gecertificeerd|uitgegeven|vastgesteld) door\b|\b(godkjent|anbefalt|sertifisert|utgitt|kvalitetssikret) av\b|(?<![\p{L}])(?:opetushallituksen|oph:n|ministeriön|opetusministeriön) (?:hyväksym|laati|suosittele|julkaise|tarkista|vahvista)\p{L}*|(?<![\p{L}])(?:opetushallitus|oph) (?:on )?(?:hyväksy|suosittele|vahvista|tarkasta|tarkista)\p{L}*/iu;
 // the hub note says that the pages are NOT the publishers' (the word that says so, per language)
-const NOT = { en: /\bnot\b/i, de: /\bnicht\b/i, sv: /\binte\b/i, fr: /\bne\b|\bn['’]|\bni\b/i, nl: /\b(niet|geen)\b/i, no: /\bikke\b/i };
+const NOT = { en: /\bnot\b/i, de: /\bnicht\b/i, sv: /\binte\b/i, fr: /\bne\b|\bn['’]|\bni\b/i, nl: /\b(niet|geen)\b/i, no: /\bikke\b/i, fi: /(?<!\p{L})(?:ei|eivät)(?!\p{L})/iu };
 // the strings a page of parts reads (a framework without public codes), besides the ones every page reads
 const PARTS_KEYS = ['factParts', 'factObjectives', 'partCount', 'unitLine', 'hubPageFactsParts'];
 const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9äöüßåéèáíóúñçàâêëîïôùûœæø]+/gi, ' ').trim();
@@ -90,7 +90,7 @@ function run(d, opt = {}) {
     if (!L.ui.hubNote || (NOT[loc] && !NOT[loc].test(L.ui.hubNote))) fail('Q6', loc + ' ui.hubNote does not say that the pages are NOT approved');
     // Q8: a language has every string its pages read (a missing one renders an empty heading or button)
     for (const k of Object.keys(d.en ? d.en.ui : {})) if (!/_[a-z0-9]+(-[a-z0-9]+)*$/.test(k) && !(k in L.ui)) fail('Q8', loc + ' ui.' + k + ' is missing');
-    if (L.pages.some((p) => p.mode === 'parts') || ['fr', 'nl', 'no'].includes(loc)) { for (const k of PARTS_KEYS) if (!L.ui[k]) fail('Q8', loc + ' ui.' + k + ' is missing (a page of parts reads it)'); for (const r of new Set(L.pages.filter((p) => p.mode === 'parts').map((p) => p.registry))) if (!L.ui['set_' + r]) fail('Q8', loc + ' ui.set_' + r + ' is missing'); }
+    if (L.pages.some((p) => p.mode === 'parts') || loc !== 'en') { for (const k of PARTS_KEYS) if (!L.ui[k]) fail('Q8', loc + ' ui.' + k + ' is missing (a page of parts reads it)'); for (const r of new Set(L.pages.filter((p) => p.mode === 'parts').map((p) => p.registry))) if (!L.ui['set_' + r]) fail('Q8', loc + ' ui.set_' + r + ' is missing'); }
     for (const p of L.pages) {
       const w = loc + ' page ' + p.id;
       const official = wordingOf(p.registry);
@@ -135,8 +135,8 @@ const POISONS = [
   ['a lesson of a part that does not exist', 'Q2', (d) => { if (!d.de) return 'skip'; d.de.pages[0].groups.flatMap((g) => g.items).find((i) => i.units).units[0].lessons[0].n = 99; }, { skipGenerated: true }],
   ['a missing string', 'Q8', (d) => { if (!d.de) return 'skip'; delete d.de.ui.partCount; }, { skipGenerated: true }],
   ['a hub note that does not say not', 'Q6', (d) => { d.en.ui.hubNote = 'These checklists match lessons to standards.'; }, { skipGenerated: true }],
-  // French, Dutch and Norwegian (2026-12-21), each in its own words; the numbered goals of the kerndoelen
-  ...Object.entries({ fr: [' Page gratuite.', ' Validée par le ministère.', 'Ces listes relient les leçons au programme.'], nl: [' Gratis te printen.', ' Goedgekeurd door SLO.', 'Deze overzichten koppelen lessen aan de kerndoelen.'], no: [' Helt gratis.', ' Godkjent av Utdanningsdirektoratet.', 'Oversiktene kobler økter til kompetansemålene.'] }).flatMap(([l, W]) => [
+  // French, Dutch, Norwegian (2026-12-21) and Finnish, each in its own words; the numbered goals of the kerndoelen
+  ...Object.entries({ fr: [' Page gratuite.', ' Validée par le ministère.', 'Ces listes relient les leçons au programme.'], nl: [' Gratis te printen.', ' Goedgekeurd door SLO.', 'Deze overzichten koppelen lessen aan de kerndoelen.'], no: [' Helt gratis.', ' Godkjent av Utdanningsdirektoratet.', 'Oversiktene kobler økter til kompetansemålene.'], fi: [' Ilmaiseksi tulostettavissa.', ' Opetushallituksen hyväksymä.', 'Sivut yhdistävät oppitunnit tavoitteisiin.'] }).flatMap(([l, W]) => [
     [l + ': a string that says free', 'Q5', (d) => { d[l].ui.hubLead += W[0]; }, { skipGenerated: true }],
     [l + ': a string that claims an approval', 'Q6', (d) => { d[l].ui.hubLead += W[1]; }, { skipGenerated: true }],
     [l + ': a hub note that does not say not', 'Q6', (d) => { d[l].ui.hubNote = W[2]; }, { skipGenerated: true }],

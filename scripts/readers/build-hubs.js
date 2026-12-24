@@ -342,7 +342,9 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
       if (!said) throw new Error(`SET_SKILL[${st.n}].sounds does not name "${spelling}" (${g}) of scope.en.js`);
     }
     }
-    const sounds = soundsOf(scope, st, T.soundExample);
+    // a language whose scope holds letters and kinds of syllable names its chips itself (hub-text/fi.js, 2026-12-24)
+    const chips = (s) => (T.soundsOf ? T.soundsOf(s) : soundsOf(scope, s, T.soundExample));
+    const sounds = chips(st);
     const description = T.setDescription(st, sk);
     sets.push({
       n: st.n,
@@ -356,7 +358,7 @@ function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(loc
       // the grades a set of grades 1 to 3 is taught in (the pilot's sets name none)
       ...(st.grades ? { grades: st.grades } : {}),
       // the sets before, as the set page names them ("Set 1 (m, s, a, t, p)"): their spellings, each once
-      before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: soundsOf(scope, s, T.soundExample) })),
+      before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: chips(s) })),
       metaTitle: T.setTitle(st.n, sk),
       metaDescription: description,
       books: own.map(({ b, pages }) => {

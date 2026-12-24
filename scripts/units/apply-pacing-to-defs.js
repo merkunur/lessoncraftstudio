@@ -19,8 +19,8 @@ const WORD = {
   en: ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'],
   de: ['', 'Eine', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben', 'Acht', 'Neun', 'Zehn'],
   sv: ['', 'en', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'],
-  // French, Dutch and Norwegian descriptions write the number in digits (2026-12-21)
-  ...Object.fromEntries(['fr', 'nl', 'no'].map((l) => [l, ['', ...Array.from({ length: 10 }, (_, i) => String(i + 1))]])),
+  // French, Dutch, Norwegian (2026-12-21) and Finnish descriptions write the number in digits
+  ...Object.fromEntries(['fr', 'nl', 'no', 'fi'].map((l) => [l, ['', ...Array.from({ length: 10 }, (_, i) => String(i + 1))]])),
 };
 // how each language's descriptions name the length, and how to say it for n weeks
 const PHRASE = {
@@ -30,8 +30,12 @@ const PHRASE = {
   fr: [{ re: /\bsur \d+ semaines?\b/, say: (n) => 'sur ' + n + (n === 1 ? ' semaine' : ' semaines') }],
   nl: [{ re: /\bin \d+ (?:week|weken)\b/, say: (n) => 'in ' + n + (n === 1 ? ' week' : ' weken') }],
   no: [{ re: /\bover \d+ uker?\b/, say: (n) => 'over ' + n + (n === 1 ? ' uke' : ' uker') }],
+  // one form for every number: "1 viikon jakso", "4 viikon jakso", "5 viikossa"
+  fi: [{ re: /\b\d+ viikon(?!\p{L})/u, say: (n) => n + ' viikon' }, { re: /\b\d+ viikossa(?!\p{L})/u, say: (n) => n + ' viikossa' }, { re: /\b\d+ viikoksi(?!\p{L})/u, say: (n) => n + ' viikoksi' }],
 };
-const MENTIONS = { en: /week/i, de: /Woche/i, sv: /veck/i, fr: /semaine/i, nl: /\bwe(?:ek|ken)\b/i, no: /\buker?\b/i };
+const MENTIONS = { en: /week/i, de: /Woche/i, sv: /veck/i, fr: /semaine/i, nl: /\bwe(?:ek|ken)\b/i, no: /\buker?\b/i,
+  // (a length, never "viikonpäivät" or "joka viikko")
+  fi: /(?:\d|(?<!\p{L})(?:yhde|kahde|kolme|neljä|viide|kuude|seitsemä|kahdeksa|yhdeksä|kymmene)(?:n|ssa|ksi)) ?viik(?:on|ossa|oksi|koa)(?!\p{L})/iu };
 const check = process.argv.includes('--check');
 let problems = 0, changed = 0;
 for (const loc of Object.keys(WORD)) {

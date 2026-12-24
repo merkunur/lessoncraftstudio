@@ -1,0 +1,8950 @@
+{
+ "asu": {
+  "syl": "a-su",
+  "stage": 1,
+  "why": "a, s, u, 2 syllables"
+ },
+ "isi": {
+  "syl": "i-si",
+  "stage": 1,
+  "why": "i, s, 2 syllables"
+ },
+ "sisu": {
+  "syl": "si-su",
+  "stage": 1,
+  "why": "s, i, u, 2 syllables"
+ },
+ "susi": {
+  "syl": "su-si",
+  "stage": 1,
+  "why": "s, u, i, 2 syllables"
+ },
+ "aasi": {
+  "syl": "aa-si",
+  "stage": 2,
+  "why": "long"
+ },
+ "asuu": {
+  "syl": "a-suu",
+  "stage": 2,
+  "why": "long"
+ },
+ "ilo": {
+  "syl": "i-lo",
+  "stage": 2,
+  "why": "l, o"
+ },
+ "iso": {
+  "syl": "i-so",
+  "stage": 2,
+  "why": "o"
+ },
+ "la": {
+  "syl": "la",
+  "stage": 2,
+  "why": "l"
+ },
+ "lasi": {
+  "syl": "la-si",
+  "stage": 2,
+  "why": "l"
+ },
+ "lelu": {
+  "syl": "le-lu",
+  "stage": 2,
+  "why": "l, e"
+ },
+ "liila": {
+  "syl": "lii-la",
+  "stage": 2,
+  "why": "l, long"
+ },
+ "lo": {
+  "syl": "lo",
+  "stage": 2,
+  "why": "l, o"
+ },
+ "luu": {
+  "syl": "luu",
+  "stage": 2,
+  "why": "l, long"
+ },
+ "luulee": {
+  "syl": "luu-lee",
+  "stage": 2,
+  "why": "l, long, e"
+ },
+ "ole": {
+  "syl": "o-le",
+  "stage": 2,
+  "why": "o, l, e"
+ },
+ "oli": {
+  "syl": "o-li",
+  "stage": 2,
+  "why": "o, l"
+ },
+ "olo": {
+  "syl": "o-lo",
+  "stage": 2,
+  "why": "o, l"
+ },
+ "osa": {
+  "syl": "o-sa",
+  "stage": 2,
+  "why": "o"
+ },
+ "osaa": {
+  "syl": "o-saa",
+  "stage": 2,
+  "why": "o, long"
+ },
+ "saa": {
+  "syl": "saa",
+  "stage": 2,
+  "why": "long"
+ },
+ "saali": {
+  "syl": "saa-li",
+  "stage": 2,
+  "why": "long, l"
+ },
+ "sali": {
+  "syl": "sa-li",
+  "stage": 2,
+  "why": "l"
+ },
+ "se": {
+  "syl": "se",
+  "stage": 2,
+  "why": "e"
+ },
+ "siili": {
+  "syl": "sii-li",
+  "stage": 2,
+  "why": "long, l"
+ },
+ "sula": {
+  "syl": "su-la",
+  "stage": 2,
+  "why": "l"
+ },
+ "sulaa": {
+  "syl": "su-laa",
+  "stage": 2,
+  "why": "l, long"
+ },
+ "suli": {
+  "syl": "su-li",
+  "stage": 2,
+  "why": "l"
+ },
+ "suu": {
+  "syl": "suu",
+  "stage": 2,
+  "why": "long"
+ },
+ "uu": {
+  "syl": "uu",
+  "stage": 2,
+  "why": "long"
+ },
+ "uusi": {
+  "syl": "uu-si",
+  "stage": 2,
+  "why": "long"
+ },
+ "aamu": {
+  "syl": "aa-mu",
+  "stage": 3,
+  "why": "m"
+ },
+ "aamun": {
+  "syl": "aa-mun",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "alas": {
+  "syl": "a-las",
+  "stage": 3,
+  "why": "closed"
+ },
+ "asun": {
+  "syl": "a-sun",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "elsan": {
+  "syl": "el-san",
+  "stage": 3,
+  "why": "closed, n"
+ },
+ "emo": {
+  "syl": "e-mo",
+  "stage": 3,
+  "why": "m"
+ },
+ "emon": {
+  "syl": "e-mon",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "en": {
+  "syl": "en",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "eno": {
+  "syl": "e-no",
+  "stage": 3,
+  "why": "n"
+ },
+ "ensin": {
+  "syl": "en-sin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "ilma": {
+  "syl": "il-ma",
+  "stage": 3,
+  "why": "closed, m"
+ },
+ "ilmaan": {
+  "syl": "il-maan",
+  "stage": 3,
+  "why": "closed, m, n"
+ },
+ "ilman": {
+  "syl": "il-man",
+  "stage": 3,
+  "why": "closed, m, n"
+ },
+ "isin": {
+  "syl": "i-sin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "ison": {
+  "syl": "i-son",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "lasin": {
+  "syl": "la-sin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "lelun": {
+  "syl": "le-lun",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "lensi": {
+  "syl": "len-si",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "limaa": {
+  "syl": "li-maa",
+  "stage": 3,
+  "why": "m"
+ },
+ "limsa": {
+  "syl": "lim-sa",
+  "stage": 3,
+  "why": "m, closed"
+ },
+ "limsaa": {
+  "syl": "lim-saa",
+  "stage": 3,
+  "why": "m, closed"
+ },
+ "limu": {
+  "syl": "li-mu",
+  "stage": 3,
+  "why": "m"
+ },
+ "loma": {
+  "syl": "lo-ma",
+  "stage": 3,
+  "why": "m"
+ },
+ "loman": {
+  "syl": "lo-man",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "lumeen": {
+  "syl": "lu-meen",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "lumen": {
+  "syl": "lu-men",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "lumi": {
+  "syl": "lu-mi",
+  "stage": 3,
+  "why": "m"
+ },
+ "maa": {
+  "syl": "maa",
+  "stage": 3,
+  "why": "m"
+ },
+ "maalaa": {
+  "syl": "maa-laa",
+  "stage": 3,
+  "why": "m"
+ },
+ "maalaan": {
+  "syl": "maa-laan",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "maali": {
+  "syl": "maa-li",
+  "stage": 3,
+  "why": "m"
+ },
+ "maalin": {
+  "syl": "maa-lin",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "maan": {
+  "syl": "maan",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "me": {
+  "syl": "me",
+  "stage": 3,
+  "why": "m"
+ },
+ "mela": {
+  "syl": "me-la",
+  "stage": 3,
+  "why": "m"
+ },
+ "meloo": {
+  "syl": "me-loo",
+  "stage": 3,
+  "why": "m"
+ },
+ "melu": {
+  "syl": "me-lu",
+  "stage": 3,
+  "why": "m"
+ },
+ "mene": {
+  "syl": "me-ne",
+  "stage": 3,
+  "why": "m, n"
+ },
+ "menee": {
+  "syl": "me-nee",
+  "stage": 3,
+  "why": "m, n"
+ },
+ "menen": {
+  "syl": "me-nen",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "meni": {
+  "syl": "me-ni",
+  "stage": 3,
+  "why": "m, n"
+ },
+ "menin": {
+  "syl": "me-nin",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "milan": {
+  "syl": "mi-lan",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "minun": {
+  "syl": "mi-nun",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "muna": {
+  "syl": "mu-na",
+  "stage": 3,
+  "why": "m, n"
+ },
+ "munaa": {
+  "syl": "mu-naa",
+  "stage": 3,
+  "why": "m, n"
+ },
+ "munan": {
+  "syl": "mu-nan",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "muumi": {
+  "syl": "muu-mi",
+  "stage": 3,
+  "why": "m"
+ },
+ "naama": {
+  "syl": "naa-ma",
+  "stage": 3,
+  "why": "n, m"
+ },
+ "nam": {
+  "syl": "nam",
+  "stage": 3,
+  "why": "n, m, closed"
+ },
+ "ne": {
+  "syl": "ne",
+  "stage": 3,
+  "why": "n"
+ },
+ "niin": {
+  "syl": "niin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "nimen": {
+  "syl": "ni-men",
+  "stage": 3,
+  "why": "n, m, closed"
+ },
+ "nimi": {
+  "syl": "ni-mi",
+  "stage": 3,
+  "why": "n, m"
+ },
+ "no": {
+  "syl": "no",
+  "stage": 3,
+  "why": "n"
+ },
+ "olen": {
+  "syl": "o-len",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "oma": {
+  "syl": "o-ma",
+  "stage": 3,
+  "why": "m"
+ },
+ "on": {
+  "syl": "on",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "osaan": {
+  "syl": "o-saan",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "saan": {
+  "syl": "saan",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "sama": {
+  "syl": "sa-ma",
+  "stage": 3,
+  "why": "m"
+ },
+ "saman": {
+  "syl": "sa-man",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "sana": {
+  "syl": "sa-na",
+  "stage": 3,
+  "why": "n"
+ },
+ "sanan": {
+  "syl": "sa-nan",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "sano": {
+  "syl": "sa-no",
+  "stage": 3,
+  "why": "n"
+ },
+ "sanoo": {
+  "syl": "sa-noo",
+  "stage": 3,
+  "why": "n"
+ },
+ "sen": {
+  "syl": "sen",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "siilin": {
+  "syl": "sii-lin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "sini": {
+  "syl": "si-ni",
+  "stage": 3,
+  "why": "n"
+ },
+ "sinun": {
+  "syl": "si-nun",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "suun": {
+  "syl": "suun",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "ulos": {
+  "syl": "u-los",
+  "stage": 3,
+  "why": "closed"
+ },
+ "unen": {
+  "syl": "u-nen",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "uni": {
+  "syl": "u-ni",
+  "stage": 3,
+  "why": "n"
+ },
+ "uuni": {
+  "syl": "uu-ni",
+  "stage": 3,
+  "why": "n"
+ },
+ "aalto": {
+  "syl": "aal-to",
+  "stage": 4,
+  "why": "t"
+ },
+ "aarteen": {
+  "syl": "aar-teen",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "aina": {
+  "syl": "ai-na",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "airo": {
+  "syl": "ai-ro",
+  "stage": 4,
+  "why": "dip-i, r"
+ },
+ "airot": {
+  "syl": "ai-rot",
+  "stage": 4,
+  "why": "dip-i, r, t"
+ },
+ "aita": {
+  "syl": "ai-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "antaa": {
+  "syl": "an-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "ei": {
+  "syl": "ei",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "eilen": {
+  "syl": "ei-len",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "etsi": {
+  "syl": "et-si",
+  "stage": 4,
+  "why": "t"
+ },
+ "etsii": {
+  "syl": "et-sii",
+  "stage": 4,
+  "why": "t"
+ },
+ "etsin": {
+  "syl": "et-sin",
+  "stage": 4,
+  "why": "t"
+ },
+ "ilta": {
+  "syl": "il-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "istun": {
+  "syl": "is-tun",
+  "stage": 4,
+  "why": "t"
+ },
+ "istuu": {
+  "syl": "is-tuu",
+  "stage": 4,
+  "why": "t"
+ },
+ "itse": {
+  "syl": "it-se",
+  "stage": 4,
+  "why": "t"
+ },
+ "laine": {
+  "syl": "lai-ne",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "lelut": {
+  "syl": "le-lut",
+  "stage": 4,
+  "why": "t"
+ },
+ "lento": {
+  "syl": "len-to",
+  "stage": 4,
+  "why": "t"
+ },
+ "lentoon": {
+  "syl": "len-toon",
+  "stage": 4,
+  "why": "t"
+ },
+ "lintu": {
+  "syl": "lin-tu",
+  "stage": 4,
+  "why": "t"
+ },
+ "litra": {
+  "syl": "lit-ra",
+  "stage": 4,
+  "why": "t, r"
+ },
+ "loistaa": {
+  "syl": "lois-taa",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "luistin": {
+  "syl": "luis-tin",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "lunta": {
+  "syl": "lun-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "maasta": {
+  "syl": "maas-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "mailan": {
+  "syl": "mai-lan",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "maistaa": {
+  "syl": "mais-taa",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "maistuu": {
+  "syl": "mais-tuu",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "maito": {
+  "syl": "mai-to",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "marsu": {
+  "syl": "mar-su",
+  "stage": 4,
+  "why": "r"
+ },
+ "marsun": {
+  "syl": "mar-sun",
+  "stage": 4,
+  "why": "r"
+ },
+ "mato": {
+  "syl": "ma-to",
+  "stage": 4,
+  "why": "t"
+ },
+ "maton": {
+  "syl": "ma-ton",
+  "stage": 4,
+  "why": "t"
+ },
+ "meren": {
+  "syl": "me-ren",
+  "stage": 4,
+  "why": "r"
+ },
+ "meri": {
+  "syl": "me-ri",
+  "stage": 4,
+  "why": "r"
+ },
+ "metri": {
+  "syl": "met-ri",
+  "stage": 4,
+  "why": "t, r"
+ },
+ "metro": {
+  "syl": "met-ro",
+  "stage": 4,
+  "why": "t, r"
+ },
+ "minut": {
+  "syl": "mi-nut",
+  "stage": 4,
+  "why": "t"
+ },
+ "moi": {
+  "syl": "moi",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "monta": {
+  "syl": "mon-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "multa": {
+  "syl": "mul-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "multaa": {
+  "syl": "mul-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "multaan": {
+  "syl": "mul-taan",
+  "stage": 4,
+  "why": "t"
+ },
+ "muru": {
+  "syl": "mu-ru",
+  "stage": 4,
+  "why": "r"
+ },
+ "murun": {
+  "syl": "mu-run",
+  "stage": 4,
+  "why": "r"
+ },
+ "musta": {
+  "syl": "mus-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "mustan": {
+  "syl": "mus-tan",
+  "stage": 4,
+  "why": "t"
+ },
+ "mustat": {
+  "syl": "mus-tat",
+  "stage": 4,
+  "why": "t"
+ },
+ "mustin": {
+  "syl": "mus-tin",
+  "stage": 4,
+  "why": "t"
+ },
+ "muta": {
+  "syl": "mu-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "mutaa": {
+  "syl": "mu-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "muut": {
+  "syl": "muut",
+  "stage": 4,
+  "why": "t"
+ },
+ "noita": {
+  "syl": "noi-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "norsu": {
+  "syl": "nor-su",
+  "stage": 4,
+  "why": "r"
+ },
+ "norsun": {
+  "syl": "nor-sun",
+  "stage": 4,
+  "why": "r"
+ },
+ "nosta": {
+  "syl": "nos-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "nostaa": {
+  "syl": "nos-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "oi": {
+  "syl": "oi",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "olet": {
+  "syl": "o-let",
+  "stage": 4,
+  "why": "t"
+ },
+ "omat": {
+  "syl": "o-mat",
+  "stage": 4,
+  "why": "t"
+ },
+ "ostaa": {
+  "syl": "os-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "osti": {
+  "syl": "os-ti",
+  "stage": 4,
+  "why": "t"
+ },
+ "ota": {
+  "syl": "o-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "otan": {
+  "syl": "o-tan",
+  "stage": 4,
+  "why": "t"
+ },
+ "otsa": {
+  "syl": "ot-sa",
+  "stage": 4,
+  "why": "t"
+ },
+ "raita": {
+  "syl": "rai-ta",
+  "stage": 4,
+  "why": "r, dip-i, t"
+ },
+ "raitaa": {
+  "syl": "rai-taa",
+  "stage": 4,
+  "why": "r, dip-i, t"
+ },
+ "ranta": {
+  "syl": "ran-ta",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "rantaan": {
+  "syl": "ran-taan",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "rata": {
+  "syl": "ra-ta",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "riisi": {
+  "syl": "rii-si",
+  "stage": 4,
+  "why": "r"
+ },
+ "rinteen": {
+  "syl": "rin-teen",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "ruusu": {
+  "syl": "ruu-su",
+  "stage": 4,
+  "why": "r"
+ },
+ "ruusun": {
+  "syl": "ruu-sun",
+  "stage": 4,
+  "why": "r"
+ },
+ "saaren": {
+  "syl": "saa-ren",
+  "stage": 4,
+  "why": "r"
+ },
+ "saari": {
+  "syl": "saa-ri",
+  "stage": 4,
+  "why": "r"
+ },
+ "sai": {
+  "syl": "sai",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "sairas": {
+  "syl": "sai-ras",
+  "stage": 4,
+  "why": "dip-i, r"
+ },
+ "saisi": {
+  "syl": "sai-si",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "sata": {
+  "syl": "sa-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "sataa": {
+  "syl": "sa-taa",
+  "stage": 4,
+  "why": "t"
+ },
+ "sateen": {
+  "syl": "sa-teen",
+  "stage": 4,
+  "why": "t"
+ },
+ "satoi": {
+  "syl": "sa-toi",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "satu": {
+  "syl": "sa-tu",
+  "stage": 4,
+  "why": "t"
+ },
+ "seisoo": {
+  "syl": "sei-soo",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "silta": {
+  "syl": "sil-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "soi": {
+  "syl": "soi",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "soita": {
+  "syl": "soi-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "sormen": {
+  "syl": "sor-men",
+  "stage": 4,
+  "why": "r"
+ },
+ "sormi": {
+  "syl": "sor-mi",
+  "stage": 4,
+  "why": "r"
+ },
+ "suuren": {
+  "syl": "suu-ren",
+  "stage": 4,
+  "why": "r"
+ },
+ "suuri": {
+  "syl": "suu-ri",
+  "stage": 4,
+  "why": "r"
+ },
+ "suuta": {
+  "syl": "suu-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "taas": {
+  "syl": "taas",
+  "stage": 4,
+  "why": "t"
+ },
+ "tai": {
+  "syl": "tai",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "talo": {
+  "syl": "ta-lo",
+  "stage": 4,
+  "why": "t"
+ },
+ "talon": {
+  "syl": "ta-lon",
+  "stage": 4,
+  "why": "t"
+ },
+ "talot": {
+  "syl": "ta-lot",
+  "stage": 4,
+  "why": "t"
+ },
+ "tee": {
+  "syl": "tee",
+  "stage": 4,
+  "why": "t"
+ },
+ "toi": {
+  "syl": "toi",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "toinen": {
+  "syl": "toi-nen",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "toisen": {
+  "syl": "toi-sen",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "toista": {
+  "syl": "tois-ta",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "tontun": {
+  "syl": "ton-tun",
+  "stage": 4,
+  "why": "t"
+ },
+ "tontut": {
+  "syl": "ton-tut",
+  "stage": 4,
+  "why": "t"
+ },
+ "torni": {
+  "syl": "tor-ni",
+  "stage": 4,
+  "why": "t, r"
+ },
+ "tornin": {
+  "syl": "tor-nin",
+  "stage": 4,
+  "why": "t, r"
+ },
+ "tule": {
+  "syl": "tu-le",
+  "stage": 4,
+  "why": "t"
+ },
+ "tulee": {
+  "syl": "tu-lee",
+  "stage": 4,
+  "why": "t"
+ },
+ "tulen": {
+  "syl": "tu-len",
+  "stage": 4,
+  "why": "t"
+ },
+ "tulet": {
+  "syl": "tu-let",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuli": {
+  "syl": "tu-li",
+  "stage": 4,
+  "why": "t"
+ },
+ "tulin": {
+  "syl": "tu-lin",
+  "stage": 4,
+  "why": "t"
+ },
+ "tunti": {
+  "syl": "tun-ti",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuntuu": {
+  "syl": "tun-tuu",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuulee": {
+  "syl": "tuu-lee",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuuli": {
+  "syl": "tuu-li",
+  "stage": 4,
+  "why": "t"
+ },
+ "ui": {
+  "syl": "ui",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "uimaan": {
+  "syl": "ui-maan",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "uin": {
+  "syl": "uin",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "unta": {
+  "syl": "un-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "aika": {
+  "syl": "ai-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "aikaa": {
+  "syl": "ai-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "alkaa": {
+  "syl": "al-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "elää": {
+  "syl": "e-lää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "isä": {
+  "syl": "i-sä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "isän": {
+  "syl": "i-sän",
+  "stage": 5,
+  "why": "ä"
+ },
+ "isää": {
+  "syl": "i-sää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "itkee": {
+  "syl": "it-kee",
+  "stage": 5,
+  "why": "k"
+ },
+ "itki": {
+  "syl": "it-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaataa": {
+  "syl": "kaa-taa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaatuu": {
+  "syl": "kaa-tuu",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaisla": {
+  "syl": "kais-la",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaksi": {
+  "syl": "kak-si",
+  "stage": 5,
+  "why": "k"
+ },
+ "kakun": {
+  "syl": "ka-kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "kala": {
+  "syl": "ka-la",
+  "stage": 5,
+  "why": "k"
+ },
+ "kalaa": {
+  "syl": "ka-laa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kalan": {
+  "syl": "ka-lan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kalat": {
+  "syl": "ka-lat",
+  "stage": 5,
+  "why": "k"
+ },
+ "kana": {
+  "syl": "ka-na",
+  "stage": 5,
+  "why": "k"
+ },
+ "kanan": {
+  "syl": "ka-nan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kanat": {
+  "syl": "ka-nat",
+  "stage": 5,
+  "why": "k"
+ },
+ "kani": {
+  "syl": "ka-ni",
+  "stage": 5,
+  "why": "k"
+ },
+ "kanin": {
+  "syl": "ka-nin",
+  "stage": 5,
+  "why": "k"
+ },
+ "kantaa": {
+  "syl": "kan-taa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kanto": {
+  "syl": "kan-to",
+  "stage": 5,
+  "why": "k"
+ },
+ "karkaa": {
+  "syl": "kar-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kartan": {
+  "syl": "kar-tan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kas": {
+  "syl": "kas",
+  "stage": 5,
+  "why": "k"
+ },
+ "kasa": {
+  "syl": "ka-sa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kasaan": {
+  "syl": "ka-saan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kasan": {
+  "syl": "ka-san",
+  "stage": 5,
+  "why": "k"
+ },
+ "katon": {
+  "syl": "ka-ton",
+  "stage": 5,
+  "why": "k"
+ },
+ "katso": {
+  "syl": "kat-so",
+  "stage": 5,
+  "why": "k"
+ },
+ "katson": {
+  "syl": "kat-son",
+  "stage": 5,
+  "why": "k"
+ },
+ "katsoo": {
+  "syl": "kat-soo",
+  "stage": 5,
+  "why": "k"
+ },
+ "katu": {
+  "syl": "ka-tu",
+  "stage": 5,
+  "why": "k"
+ },
+ "keinu": {
+  "syl": "kei-nu",
+  "stage": 5,
+  "why": "k"
+ },
+ "keinuu": {
+  "syl": "kei-nuu",
+  "stage": 5,
+  "why": "k"
+ },
+ "keitä": {
+  "syl": "kei-tä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "keksi": {
+  "syl": "kek-si",
+  "stage": 5,
+  "why": "k"
+ },
+ "keksin": {
+  "syl": "kek-sin",
+  "stage": 5,
+  "why": "k"
+ },
+ "keksit": {
+  "syl": "kek-sit",
+  "stage": 5,
+  "why": "k"
+ },
+ "kenen": {
+  "syl": "ke-nen",
+  "stage": 5,
+  "why": "k"
+ },
+ "kermaa": {
+  "syl": "ker-maa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kertoo": {
+  "syl": "ker-too",
+  "stage": 5,
+  "why": "k"
+ },
+ "kerää": {
+  "syl": "ke-rää",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "kesä": {
+  "syl": "ke-sä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "kesän": {
+  "syl": "ke-sän",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "ketun": {
+  "syl": "ke-tun",
+  "stage": 5,
+  "why": "k"
+ },
+ "kiitos": {
+  "syl": "kii-tos",
+  "stage": 5,
+  "why": "k"
+ },
+ "kintaat": {
+  "syl": "kin-taat",
+  "stage": 5,
+  "why": "k"
+ },
+ "koira": {
+  "syl": "koi-ra",
+  "stage": 5,
+  "why": "k"
+ },
+ "koiraa": {
+  "syl": "koi-raa",
+  "stage": 5,
+  "why": "k"
+ },
+ "koiran": {
+  "syl": "koi-ran",
+  "stage": 5,
+  "why": "k"
+ },
+ "koirat": {
+  "syl": "koi-rat",
+  "stage": 5,
+  "why": "k"
+ },
+ "koko": {
+  "syl": "ko-ko",
+  "stage": 5,
+  "why": "k"
+ },
+ "kolmas": {
+  "syl": "kol-mas",
+  "stage": 5,
+  "why": "k"
+ },
+ "kolme": {
+  "syl": "kol-me",
+  "stage": 5,
+  "why": "k"
+ },
+ "kortin": {
+  "syl": "kor-tin",
+  "stage": 5,
+  "why": "k"
+ },
+ "kortit": {
+  "syl": "kor-tit",
+  "stage": 5,
+  "why": "k"
+ },
+ "koska": {
+  "syl": "kos-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "koskee": {
+  "syl": "kos-kee",
+  "stage": 5,
+  "why": "k"
+ },
+ "koti": {
+  "syl": "ko-ti",
+  "stage": 5,
+  "why": "k"
+ },
+ "kotiin": {
+  "syl": "ko-tiin",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuin": {
+  "syl": "kuin",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuiskaa": {
+  "syl": "kuis-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuka": {
+  "syl": "ku-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "kukaan": {
+  "syl": "ku-kaan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kukan": {
+  "syl": "ku-kan",
+  "stage": 5,
+  "why": "k"
+ },
+ "kukat": {
+  "syl": "ku-kat",
+  "stage": 5,
+  "why": "k"
+ },
+ "kukon": {
+  "syl": "ku-kon",
+  "stage": 5,
+  "why": "k"
+ },
+ "kumi": {
+  "syl": "ku-mi",
+  "stage": 5,
+  "why": "k"
+ },
+ "kun": {
+  "syl": "kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "kurki": {
+  "syl": "kur-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "kurkun": {
+  "syl": "kur-kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "kutoo": {
+  "syl": "ku-too",
+  "stage": 5,
+  "why": "k"
+ },
+ "kutsu": {
+  "syl": "kut-su",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuu": {
+  "syl": "kuu",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuulee": {
+  "syl": "kuu-lee",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuuluu": {
+  "syl": "kuu-luu",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuuma": {
+  "syl": "kuu-ma",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuumaa": {
+  "syl": "kuu-maa",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuun": {
+  "syl": "kuun",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuusen": {
+  "syl": "kuu-sen",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuuset": {
+  "syl": "kuu-set",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuusi": {
+  "syl": "kuu-si",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuuta": {
+  "syl": "kuu-ta",
+  "stage": 5,
+  "why": "k"
+ },
+ "käsi": {
+  "syl": "kä-si",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "käteen": {
+  "syl": "kä-teen",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "lakin": {
+  "syl": "la-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "laskee": {
+  "syl": "las-kee",
+  "stage": 5,
+  "why": "k"
+ },
+ "laski": {
+  "syl": "las-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "leikin": {
+  "syl": "lei-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "lentää": {
+  "syl": "len-tää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "lokin": {
+  "syl": "lo-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "lukee": {
+  "syl": "lu-kee",
+  "stage": 5,
+  "why": "k"
+ },
+ "luki": {
+  "syl": "lu-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "luukun": {
+  "syl": "luu-kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "makaa": {
+  "syl": "ma-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "matka": {
+  "syl": "mat-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "matkaa": {
+  "syl": "mat-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "matkan": {
+  "syl": "mat-kan",
+  "stage": 5,
+  "why": "k"
+ },
+ "mekon": {
+  "syl": "me-kon",
+  "stage": 5,
+  "why": "k"
+ },
+ "melkein": {
+  "syl": "mel-kein",
+  "stage": 5,
+  "why": "k"
+ },
+ "metsä": {
+  "syl": "met-sä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "metsän": {
+  "syl": "met-sän",
+  "stage": 5,
+  "why": "ä"
+ },
+ "metsään": {
+  "syl": "met-sään",
+  "stage": 5,
+  "why": "ä"
+ },
+ "miksi": {
+  "syl": "mik-si",
+  "stage": 5,
+  "why": "k"
+ },
+ "mikä": {
+  "syl": "mi-kä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "minä": {
+  "syl": "mi-nä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "mistä": {
+  "syl": "mis-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "mitä": {
+  "syl": "mi-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "mitään": {
+  "syl": "mi-tään",
+  "stage": 5,
+  "why": "ä"
+ },
+ "mukaan": {
+  "syl": "mu-kaan",
+  "stage": 5,
+  "why": "k"
+ },
+ "mukin": {
+  "syl": "mu-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "mäkeen": {
+  "syl": "mä-keen",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "mäki": {
+  "syl": "mä-ki",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "märkä": {
+  "syl": "mär-kä",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "märät": {
+  "syl": "mä-rät",
+  "stage": 5,
+  "why": "ä"
+ },
+ "nenä": {
+  "syl": "ne-nä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "nenän": {
+  "syl": "ne-nän",
+  "stage": 5,
+  "why": "ä"
+ },
+ "niitä": {
+  "syl": "nii-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "nokan": {
+  "syl": "no-kan",
+  "stage": 5,
+  "why": "k"
+ },
+ "nuken": {
+  "syl": "nu-ken",
+  "stage": 5,
+  "why": "k"
+ },
+ "nukun": {
+  "syl": "nu-kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "näin": {
+  "syl": "näin",
+  "stage": 5,
+  "why": "ä"
+ },
+ "näkee": {
+  "syl": "nä-kee",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "nälkä": {
+  "syl": "näl-kä",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "oksa": {
+  "syl": "ok-sa",
+  "stage": 5,
+  "why": "k"
+ },
+ "oksan": {
+  "syl": "ok-san",
+  "stage": 5,
+  "why": "k"
+ },
+ "oksat": {
+  "syl": "ok-sat",
+  "stage": 5,
+  "why": "k"
+ },
+ "rakas": {
+  "syl": "ra-kas",
+  "stage": 5,
+  "why": "k"
+ },
+ "reikä": {
+  "syl": "rei-kä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "räntää": {
+  "syl": "rän-tää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "saako": {
+  "syl": "saa-ko",
+  "stage": 5,
+  "why": "k"
+ },
+ "sakset": {
+  "syl": "sak-set",
+  "stage": 5,
+  "why": "k"
+ },
+ "selkä": {
+  "syl": "sel-kä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "selän": {
+  "syl": "se-län",
+  "stage": 5,
+  "why": "ä"
+ },
+ "serkut": {
+  "syl": "ser-kut",
+  "stage": 5,
+  "why": "k"
+ },
+ "setä": {
+  "syl": "se-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "siinä": {
+  "syl": "sii-nä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "silmä": {
+  "syl": "sil-mä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "silmän": {
+  "syl": "sil-män",
+  "stage": 5,
+  "why": "ä"
+ },
+ "silmät": {
+  "syl": "sil-mät",
+  "stage": 5,
+  "why": "ä"
+ },
+ "sinä": {
+  "syl": "si-nä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "sisko": {
+  "syl": "sis-ko",
+  "stage": 5,
+  "why": "k"
+ },
+ "siskon": {
+  "syl": "sis-kon",
+  "stage": 5,
+  "why": "k"
+ },
+ "sisään": {
+  "syl": "si-sään",
+  "stage": 5,
+  "why": "ä"
+ },
+ "sitä": {
+  "syl": "si-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "sukan": {
+  "syl": "su-kan",
+  "stage": 5,
+  "why": "k"
+ },
+ "sukat": {
+  "syl": "su-kat",
+  "stage": 5,
+  "why": "k"
+ },
+ "suklaa": {
+  "syl": "suk-laa",
+  "stage": 5,
+  "why": "k"
+ },
+ "sukset": {
+  "syl": "suk-set",
+  "stage": 5,
+  "why": "k"
+ },
+ "suksi": {
+  "syl": "suk-si",
+  "stage": 5,
+  "why": "k"
+ },
+ "sulkee": {
+  "syl": "sul-kee",
+  "stage": 5,
+  "why": "k"
+ },
+ "sulki": {
+  "syl": "sul-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "sää": {
+  "syl": "sää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "taakse": {
+  "syl": "taak-se",
+  "stage": 5,
+  "why": "k"
+ },
+ "taika": {
+  "syl": "tai-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "takin": {
+  "syl": "ta-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "terä": {
+  "syl": "te-rä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "tikan": {
+  "syl": "ti-kan",
+  "stage": 5,
+  "why": "k"
+ },
+ "tikun": {
+  "syl": "ti-kun",
+  "stage": 5,
+  "why": "k"
+ },
+ "tämä": {
+  "syl": "tä-mä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "tämän": {
+  "syl": "tä-män",
+  "stage": 5,
+  "why": "ä"
+ },
+ "tänään": {
+  "syl": "tä-nään",
+  "stage": 5,
+  "why": "ä"
+ },
+ "täti": {
+  "syl": "tä-ti",
+  "stage": 5,
+  "why": "ä"
+ },
+ "ukin": {
+  "syl": "u-kin",
+  "stage": 5,
+  "why": "k"
+ },
+ "äiti": {
+  "syl": "äi-ti",
+  "stage": 5,
+  "why": "ä"
+ },
+ "aave": {
+  "syl": "aa-ve",
+  "stage": 6,
+  "why": "v"
+ },
+ "aivan": {
+  "syl": "ai-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "auki": {
+  "syl": "au-ki",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "auto": {
+  "syl": "au-to",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "auton": {
+  "syl": "au-ton",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "autot": {
+  "syl": "au-tot",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "avaa": {
+  "syl": "a-vaa",
+  "stage": 6,
+  "why": "v"
+ },
+ "avain": {
+  "syl": "a-vain",
+  "stage": 6,
+  "why": "v"
+ },
+ "eivät": {
+  "syl": "ei-vät",
+  "stage": 6,
+  "why": "v"
+ },
+ "kaapin": {
+  "syl": "kaa-pin",
+  "stage": 6,
+  "why": "p"
+ },
+ "kaivaa": {
+  "syl": "kai-vaa",
+  "stage": 6,
+  "why": "v"
+ },
+ "kaivoi": {
+  "syl": "kai-voi",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvaa": {
+  "syl": "kas-vaa",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvi": {
+  "syl": "kas-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvoi": {
+  "syl": "kas-voi",
+  "stage": 6,
+  "why": "v"
+ },
+ "kaulin": {
+  "syl": "kau-lin",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "kaunis": {
+  "syl": "kau-nis",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "kepin": {
+  "syl": "ke-pin",
+  "stage": 6,
+  "why": "p"
+ },
+ "kiven": {
+  "syl": "ki-ven",
+  "stage": 6,
+  "why": "v"
+ },
+ "kivet": {
+  "syl": "ki-vet",
+  "stage": 6,
+  "why": "v"
+ },
+ "kivi": {
+  "syl": "ki-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "koivu": {
+  "syl": "koi-vu",
+  "stage": 6,
+  "why": "v"
+ },
+ "koivun": {
+  "syl": "koi-vun",
+  "stage": 6,
+  "why": "v"
+ },
+ "korva": {
+  "syl": "kor-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "korvan": {
+  "syl": "kor-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "korvat": {
+  "syl": "kor-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "koulu": {
+  "syl": "kou-lu",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "koulun": {
+  "syl": "kou-lun",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "kouluun": {
+  "syl": "kou-luun",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "kova": {
+  "syl": "ko-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "kovaa": {
+  "syl": "ko-vaa",
+  "stage": 6,
+  "why": "v"
+ },
+ "kovan": {
+  "syl": "ko-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "kuiva": {
+  "syl": "kui-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "kuivaa": {
+  "syl": "kui-vaa",
+  "stage": 6,
+  "why": "v"
+ },
+ "kupin": {
+  "syl": "ku-pin",
+  "stage": 6,
+  "why": "p"
+ },
+ "kuva": {
+  "syl": "ku-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "kuvan": {
+  "syl": "ku-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "laavu": {
+  "syl": "laa-vu",
+  "stage": 6,
+  "why": "v"
+ },
+ "laiva": {
+  "syl": "lai-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "laivan": {
+  "syl": "lai-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "lampaan": {
+  "syl": "lam-paan",
+  "stage": 6,
+  "why": "p"
+ },
+ "lampi": {
+  "syl": "lam-pi",
+  "stage": 6,
+  "why": "p"
+ },
+ "lampun": {
+  "syl": "lam-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "lapun": {
+  "syl": "la-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "laulaa": {
+  "syl": "lau-laa",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "lauloi": {
+  "syl": "lau-loi",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "laulu": {
+  "syl": "lau-lu",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "laulun": {
+  "syl": "lau-lun",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "leipoi": {
+  "syl": "lei-poi",
+  "stage": 6,
+  "why": "p"
+ },
+ "leipoo": {
+  "syl": "lei-poo",
+  "stage": 6,
+  "why": "p"
+ },
+ "leipä": {
+  "syl": "lei-pä",
+  "stage": 6,
+  "why": "p"
+ },
+ "leipää": {
+  "syl": "lei-pää",
+  "stage": 6,
+  "why": "p"
+ },
+ "leivän": {
+  "syl": "lei-vän",
+  "stage": 6,
+  "why": "v"
+ },
+ "liivit": {
+  "syl": "lii-vit",
+  "stage": 6,
+  "why": "v"
+ },
+ "lipun": {
+  "syl": "li-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "liukas": {
+  "syl": "liu-kas",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "liukuu": {
+  "syl": "liu-kuu",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "naava": {
+  "syl": "naa-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "napin": {
+  "syl": "na-pin",
+  "stage": 6,
+  "why": "p"
+ },
+ "nauraa": {
+  "syl": "nau-raa",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "nauran": {
+  "syl": "nau-ran",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "nauroi": {
+  "syl": "nau-roi",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "neula": {
+  "syl": "neu-la",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "neulan": {
+  "syl": "neu-lan",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "nopan": {
+  "syl": "no-pan",
+  "stage": 6,
+  "why": "p"
+ },
+ "nousee": {
+  "syl": "nou-see",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "ovat": {
+  "syl": "o-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "oveen": {
+  "syl": "o-veen",
+  "stage": 6,
+  "why": "v"
+ },
+ "oven": {
+  "syl": "o-ven",
+  "stage": 6,
+  "why": "v"
+ },
+ "ovi": {
+  "syl": "o-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "paita": {
+  "syl": "pai-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "palaa": {
+  "syl": "pa-laa",
+  "stage": 6,
+  "why": "p"
+ },
+ "papan": {
+  "syl": "pa-pan",
+  "stage": 6,
+  "why": "p"
+ },
+ "pata": {
+  "syl": "pa-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "peili": {
+  "syl": "pei-li",
+  "stage": 6,
+  "why": "p"
+ },
+ "peilin": {
+  "syl": "pei-lin",
+  "stage": 6,
+  "why": "p"
+ },
+ "peiton": {
+  "syl": "pei-ton",
+  "stage": 6,
+  "why": "p"
+ },
+ "pelaa": {
+  "syl": "pe-laa",
+  "stage": 6,
+  "why": "p"
+ },
+ "pelaan": {
+  "syl": "pe-laan",
+  "stage": 6,
+  "why": "p"
+ },
+ "peli": {
+  "syl": "pe-li",
+  "stage": 6,
+  "why": "p"
+ },
+ "pelin": {
+  "syl": "pe-lin",
+  "stage": 6,
+  "why": "p"
+ },
+ "pelkää": {
+  "syl": "pel-kää",
+  "stage": 6,
+  "why": "p"
+ },
+ "pentu": {
+  "syl": "pen-tu",
+  "stage": 6,
+  "why": "p"
+ },
+ "pese": {
+  "syl": "pe-se",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesee": {
+  "syl": "pe-see",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesi": {
+  "syl": "pe-si",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesuun": {
+  "syl": "pe-suun",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesä": {
+  "syl": "pe-sä",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesän": {
+  "syl": "pe-sän",
+  "stage": 6,
+  "why": "p"
+ },
+ "pesään": {
+  "syl": "pe-sään",
+  "stage": 6,
+  "why": "p"
+ },
+ "piilo": {
+  "syl": "pii-lo",
+  "stage": 6,
+  "why": "p"
+ },
+ "piiloon": {
+  "syl": "pii-loon",
+  "stage": 6,
+  "why": "p"
+ },
+ "piip": {
+  "syl": "piip",
+  "stage": 6,
+  "why": "p"
+ },
+ "piirsi": {
+  "syl": "piir-si",
+  "stage": 6,
+  "why": "p"
+ },
+ "piirtää": {
+  "syl": "piir-tää",
+  "stage": 6,
+  "why": "p"
+ },
+ "pilaa": {
+  "syl": "pi-laa",
+  "stage": 6,
+  "why": "p"
+ },
+ "pilven": {
+  "syl": "pil-ven",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "pilvet": {
+  "syl": "pil-vet",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "pilvi": {
+  "syl": "pil-vi",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "pipo": {
+  "syl": "pi-po",
+  "stage": 6,
+  "why": "p"
+ },
+ "pipon": {
+  "syl": "pi-pon",
+  "stage": 6,
+  "why": "p"
+ },
+ "piti": {
+  "syl": "pi-ti",
+  "stage": 6,
+  "why": "p"
+ },
+ "pitkä": {
+  "syl": "pit-kä",
+  "stage": 6,
+  "why": "p"
+ },
+ "pitkän": {
+  "syl": "pit-kän",
+  "stage": 6,
+  "why": "p"
+ },
+ "pitää": {
+  "syl": "pi-tää",
+  "stage": 6,
+  "why": "p"
+ },
+ "poika": {
+  "syl": "poi-ka",
+  "stage": 6,
+  "why": "p"
+ },
+ "pois": {
+  "syl": "pois",
+  "stage": 6,
+  "why": "p"
+ },
+ "polven": {
+  "syl": "pol-ven",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "polvi": {
+  "syl": "pol-vi",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "poro": {
+  "syl": "po-ro",
+  "stage": 6,
+  "why": "p"
+ },
+ "poron": {
+  "syl": "po-ron",
+  "stage": 6,
+  "why": "p"
+ },
+ "portaat": {
+  "syl": "por-taat",
+  "stage": 6,
+  "why": "p"
+ },
+ "posken": {
+  "syl": "pos-ken",
+  "stage": 6,
+  "why": "p"
+ },
+ "poski": {
+  "syl": "pos-ki",
+  "stage": 6,
+  "why": "p"
+ },
+ "posti": {
+  "syl": "pos-ti",
+  "stage": 6,
+  "why": "p"
+ },
+ "potkii": {
+  "syl": "pot-kii",
+  "stage": 6,
+  "why": "p"
+ },
+ "pui": {
+  "syl": "pui",
+  "stage": 6,
+  "why": "p"
+ },
+ "puita": {
+  "syl": "pui-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "pulkan": {
+  "syl": "pul-kan",
+  "stage": 6,
+  "why": "p"
+ },
+ "puree": {
+  "syl": "pu-ree",
+  "stage": 6,
+  "why": "p"
+ },
+ "purkin": {
+  "syl": "pur-kin",
+  "stage": 6,
+  "why": "p"
+ },
+ "puro": {
+  "syl": "pu-ro",
+  "stage": 6,
+  "why": "p"
+ },
+ "puron": {
+  "syl": "pu-ron",
+  "stage": 6,
+  "why": "p"
+ },
+ "puu": {
+  "syl": "puu",
+  "stage": 6,
+  "why": "p"
+ },
+ "puun": {
+  "syl": "puun",
+  "stage": 6,
+  "why": "p"
+ },
+ "puuro": {
+  "syl": "puu-ro",
+  "stage": 6,
+  "why": "p"
+ },
+ "puuron": {
+  "syl": "puu-ron",
+  "stage": 6,
+  "why": "p"
+ },
+ "puut": {
+  "syl": "puut",
+  "stage": 6,
+  "why": "p"
+ },
+ "puuta": {
+  "syl": "puu-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "päivä": {
+  "syl": "päi-vä",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "päivän": {
+  "syl": "päi-vän",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "päivää": {
+  "syl": "päi-vää",
+  "stage": 6,
+  "why": "p, v"
+ },
+ "pää": {
+  "syl": "pää",
+  "stage": 6,
+  "why": "p"
+ },
+ "pään": {
+  "syl": "pään",
+  "stage": 6,
+  "why": "p"
+ },
+ "pääsee": {
+  "syl": "pää-see",
+  "stage": 6,
+  "why": "p"
+ },
+ "päästä": {
+  "syl": "pääs-tä",
+  "stage": 6,
+  "why": "p"
+ },
+ "päästää": {
+  "syl": "pääs-tää",
+  "stage": 6,
+  "why": "p"
+ },
+ "päätä": {
+  "syl": "pää-tä",
+  "stage": 6,
+  "why": "p"
+ },
+ "päätään": {
+  "syl": "pää-tään",
+  "stage": 6,
+  "why": "p"
+ },
+ "rapu": {
+  "syl": "ra-pu",
+  "stage": 6,
+  "why": "p"
+ },
+ "ravun": {
+  "syl": "ra-vun",
+  "stage": 6,
+  "why": "v"
+ },
+ "repun": {
+  "syl": "re-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "rouva": {
+  "syl": "rou-va",
+  "stage": 6,
+  "why": "dip-u, v"
+ },
+ "rumpu": {
+  "syl": "rum-pu",
+  "stage": 6,
+  "why": "p"
+ },
+ "saapas": {
+  "syl": "saa-pas",
+  "stage": 6,
+  "why": "p"
+ },
+ "sauna": {
+  "syl": "sau-na",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "saunaan": {
+  "syl": "sau-naan",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "saunan": {
+  "syl": "sau-nan",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "sauva": {
+  "syl": "sau-va",
+  "stage": 6,
+  "why": "dip-u, v"
+ },
+ "sauvaa": {
+  "syl": "sau-vaa",
+  "stage": 6,
+  "why": "dip-u, v"
+ },
+ "sauvat": {
+  "syl": "sau-vat",
+  "stage": 6,
+  "why": "dip-u, v"
+ },
+ "savu": {
+  "syl": "sa-vu",
+  "stage": 6,
+  "why": "v"
+ },
+ "siipi": {
+  "syl": "sii-pi",
+  "stage": 6,
+  "why": "p"
+ },
+ "siiven": {
+  "syl": "sii-ven",
+  "stage": 6,
+  "why": "v"
+ },
+ "siivet": {
+  "syl": "sii-vet",
+  "stage": 6,
+  "why": "v"
+ },
+ "soutaa": {
+  "syl": "sou-taa",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "soutu": {
+  "syl": "sou-tu",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "taipuu": {
+  "syl": "tai-puu",
+  "stage": 6,
+  "why": "p"
+ },
+ "taivaan": {
+  "syl": "tai-vaan",
+  "stage": 6,
+  "why": "v"
+ },
+ "taivas": {
+  "syl": "tai-vas",
+  "stage": 6,
+  "why": "v"
+ },
+ "talven": {
+  "syl": "tal-ven",
+  "stage": 6,
+  "why": "v"
+ },
+ "talvi": {
+  "syl": "tal-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "tempun": {
+  "syl": "tem-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "terve": {
+  "syl": "ter-ve",
+  "stage": 6,
+  "why": "v"
+ },
+ "tipu": {
+  "syl": "ti-pu",
+  "stage": 6,
+  "why": "p"
+ },
+ "tipun": {
+  "syl": "ti-pun",
+  "stage": 6,
+  "why": "p"
+ },
+ "vaari": {
+  "syl": "vaa-ri",
+  "stage": 6,
+  "why": "v"
+ },
+ "vaarin": {
+  "syl": "vaa-rin",
+  "stage": 6,
+  "why": "v"
+ },
+ "vai": {
+  "syl": "vai",
+  "stage": 6,
+  "why": "v"
+ },
+ "vain": {
+  "syl": "vain",
+  "stage": 6,
+  "why": "v"
+ },
+ "valmis": {
+  "syl": "val-mis",
+  "stage": 6,
+  "why": "v"
+ },
+ "valo": {
+  "syl": "va-lo",
+  "stage": 6,
+  "why": "v"
+ },
+ "valon": {
+  "syl": "va-lon",
+  "stage": 6,
+  "why": "v"
+ },
+ "valot": {
+  "syl": "va-lot",
+  "stage": 6,
+  "why": "v"
+ },
+ "valvoo": {
+  "syl": "val-voo",
+  "stage": 6,
+  "why": "v"
+ },
+ "vapa": {
+  "syl": "va-pa",
+  "stage": 6,
+  "why": "v, p"
+ },
+ "varis": {
+  "syl": "va-ris",
+  "stage": 6,
+  "why": "v"
+ },
+ "varpaat": {
+  "syl": "var-paat",
+  "stage": 6,
+  "why": "v, p"
+ },
+ "varsa": {
+  "syl": "var-sa",
+  "stage": 6,
+  "why": "v"
+ },
+ "varsan": {
+  "syl": "var-san",
+  "stage": 6,
+  "why": "v"
+ },
+ "varvas": {
+  "syl": "var-vas",
+  "stage": 6,
+  "why": "v"
+ },
+ "vatsa": {
+  "syl": "vat-sa",
+  "stage": 6,
+  "why": "v"
+ },
+ "vauva": {
+  "syl": "vau-va",
+  "stage": 6,
+  "why": "v, dip-u"
+ },
+ "vauvaa": {
+  "syl": "vau-vaa",
+  "stage": 6,
+  "why": "v, dip-u"
+ },
+ "vauvan": {
+  "syl": "vau-van",
+  "stage": 6,
+  "why": "v, dip-u"
+ },
+ "vei": {
+  "syl": "vei",
+  "stage": 6,
+  "why": "v"
+ },
+ "veitsen": {
+  "syl": "veit-sen",
+  "stage": 6,
+  "why": "v"
+ },
+ "veitsi": {
+  "syl": "veit-si",
+  "stage": 6,
+  "why": "v"
+ },
+ "veli": {
+  "syl": "ve-li",
+  "stage": 6,
+  "why": "v"
+ },
+ "vene": {
+  "syl": "ve-ne",
+  "stage": 6,
+  "why": "v"
+ },
+ "veneen": {
+  "syl": "ve-neen",
+  "stage": 6,
+  "why": "v"
+ },
+ "vesi": {
+  "syl": "ve-si",
+  "stage": 6,
+  "why": "v"
+ },
+ "vetää": {
+  "syl": "ve-tää",
+  "stage": 6,
+  "why": "v"
+ },
+ "viikon": {
+  "syl": "vii-kon",
+  "stage": 6,
+  "why": "v"
+ },
+ "viini": {
+  "syl": "vii-ni",
+  "stage": 6,
+  "why": "v"
+ },
+ "viisas": {
+  "syl": "vii-sas",
+  "stage": 6,
+  "why": "v"
+ },
+ "viisi": {
+  "syl": "vii-si",
+  "stage": 6,
+  "why": "v"
+ },
+ "viivain": {
+  "syl": "vii-vain",
+  "stage": 6,
+  "why": "v"
+ },
+ "virsi": {
+  "syl": "vir-si",
+  "stage": 6,
+  "why": "v"
+ },
+ "viulu": {
+  "syl": "viu-lu",
+  "stage": 6,
+  "why": "v, dip-u"
+ },
+ "viulun": {
+  "syl": "viu-lun",
+  "stage": 6,
+  "why": "v, dip-u"
+ },
+ "voi": {
+  "syl": "voi",
+  "stage": 6,
+  "why": "v"
+ },
+ "voiko": {
+  "syl": "voi-ko",
+  "stage": 6,
+  "why": "v"
+ },
+ "voin": {
+  "syl": "voin",
+  "stage": 6,
+  "why": "v"
+ },
+ "voita": {
+  "syl": "voi-ta",
+  "stage": 6,
+  "why": "v"
+ },
+ "voivat": {
+  "syl": "voi-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "väri": {
+  "syl": "vä-ri",
+  "stage": 6,
+  "why": "v"
+ },
+ "värin": {
+  "syl": "vä-rin",
+  "stage": 6,
+  "why": "v"
+ },
+ "värit": {
+  "syl": "vä-rit",
+  "stage": 6,
+  "why": "v"
+ },
+ "ahven": {
+  "syl": "ah-ven",
+  "stage": 7,
+  "why": "h"
+ },
+ "ajaa": {
+  "syl": "a-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "ehkä": {
+  "syl": "eh-kä",
+  "stage": 7,
+  "why": "h"
+ },
+ "haapa": {
+  "syl": "haa-pa",
+  "stage": 7,
+  "why": "h"
+ },
+ "hai": {
+  "syl": "hai",
+  "stage": 7,
+  "why": "h"
+ },
+ "hain": {
+  "syl": "hain",
+  "stage": 7,
+  "why": "h"
+ },
+ "haistaa": {
+  "syl": "hais-taa",
+  "stage": 7,
+  "why": "h"
+ },
+ "hakee": {
+  "syl": "ha-kee",
+  "stage": 7,
+  "why": "h"
+ },
+ "haki": {
+  "syl": "ha-ki",
+  "stage": 7,
+  "why": "h"
+ },
+ "halaa": {
+  "syl": "ha-laa",
+  "stage": 7,
+  "why": "h"
+ },
+ "hali": {
+  "syl": "ha-li",
+  "stage": 7,
+  "why": "h"
+ },
+ "hame": {
+  "syl": "ha-me",
+  "stage": 7,
+  "why": "h"
+ },
+ "hampaan": {
+  "syl": "ham-paan",
+  "stage": 7,
+  "why": "h"
+ },
+ "hampaat": {
+  "syl": "ham-paat",
+  "stage": 7,
+  "why": "h"
+ },
+ "hanhet": {
+  "syl": "han-het",
+  "stage": 7,
+  "why": "h"
+ },
+ "hanhi": {
+  "syl": "han-hi",
+  "stage": 7,
+  "why": "h"
+ },
+ "harmaa": {
+  "syl": "har-maa",
+  "stage": 7,
+  "why": "h"
+ },
+ "harmaan": {
+  "syl": "har-maan",
+  "stage": 7,
+  "why": "h"
+ },
+ "hatun": {
+  "syl": "ha-tun",
+  "stage": 7,
+  "why": "h"
+ },
+ "hatut": {
+  "syl": "ha-tut",
+  "stage": 7,
+  "why": "h"
+ },
+ "hau": {
+  "syl": "hau",
+  "stage": 7,
+  "why": "h"
+ },
+ "hauki": {
+  "syl": "hau-ki",
+  "stage": 7,
+  "why": "h"
+ },
+ "hauva": {
+  "syl": "hau-va",
+  "stage": 7,
+  "why": "h"
+ },
+ "hei": {
+  "syl": "hei",
+  "stage": 7,
+  "why": "h"
+ },
+ "heinä": {
+  "syl": "hei-nä",
+  "stage": 7,
+  "why": "h"
+ },
+ "heinän": {
+  "syl": "hei-nän",
+  "stage": 7,
+  "why": "h"
+ },
+ "heinää": {
+  "syl": "hei-nää",
+  "stage": 7,
+  "why": "h"
+ },
+ "heitän": {
+  "syl": "hei-tän",
+  "stage": 7,
+  "why": "h"
+ },
+ "helmet": {
+  "syl": "hel-met",
+  "stage": 7,
+  "why": "h"
+ },
+ "helmi": {
+  "syl": "hel-mi",
+  "stage": 7,
+  "why": "h",
+  "name": "Helmi"
+ },
+ "herää": {
+  "syl": "he-rää",
+  "stage": 7,
+  "why": "h"
+ },
+ "heti": {
+  "syl": "he-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "hetken": {
+  "syl": "het-ken",
+  "stage": 7,
+  "why": "h"
+ },
+ "hetki": {
+  "syl": "het-ki",
+  "stage": 7,
+  "why": "h"
+ },
+ "hieno": {
+  "syl": "hie-no",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "hienon": {
+  "syl": "hie-non",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "hiha": {
+  "syl": "hi-ha",
+  "stage": 7,
+  "why": "h"
+ },
+ "hihan": {
+  "syl": "hi-han",
+  "stage": 7,
+  "why": "h"
+ },
+ "hihat": {
+  "syl": "hi-hat",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiihti": {
+  "syl": "hiih-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiihto": {
+  "syl": "hiih-to",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiihtää": {
+  "syl": "hiih-tää",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiiren": {
+  "syl": "hii-ren",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiiret": {
+  "syl": "hii-ret",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiiri": {
+  "syl": "hii-ri",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiljaa": {
+  "syl": "hil-jaa",
+  "stage": 7,
+  "why": "h, j"
+ },
+ "hirven": {
+  "syl": "hir-ven",
+  "stage": 7,
+  "why": "h"
+ },
+ "hirvi": {
+  "syl": "hir-vi",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiukset": {
+  "syl": "hiuk-set",
+  "stage": 7,
+  "why": "h"
+ },
+ "housut": {
+  "syl": "hou-sut",
+  "stage": 7,
+  "why": "h"
+ },
+ "huilu": {
+  "syl": "hui-lu",
+  "stage": 7,
+  "why": "h"
+ },
+ "huilun": {
+  "syl": "hui-lun",
+  "stage": 7,
+  "why": "h"
+ },
+ "huivi": {
+  "syl": "hui-vi",
+  "stage": 7,
+  "why": "h"
+ },
+ "huivin": {
+  "syl": "hui-vin",
+  "stage": 7,
+  "why": "h"
+ },
+ "huomaa": {
+  "syl": "huo-maa",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "huone": {
+  "syl": "huo-ne",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "huoneen": {
+  "syl": "huo-neen",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "huono": {
+  "syl": "huo-no",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "huusi": {
+  "syl": "huu-si",
+  "stage": 7,
+  "why": "h"
+ },
+ "huutaa": {
+  "syl": "huu-taa",
+  "stage": 7,
+  "why": "h"
+ },
+ "hän": {
+  "syl": "hän",
+  "stage": 7,
+  "why": "h"
+ },
+ "hänen": {
+  "syl": "hä-nen",
+  "stage": 7,
+  "why": "h"
+ },
+ "hänet": {
+  "syl": "hä-net",
+  "stage": 7,
+  "why": "h"
+ },
+ "häntä": {
+  "syl": "hän-tä",
+  "stage": 7,
+  "why": "h"
+ },
+ "ihan": {
+  "syl": "i-han",
+  "stage": 7,
+  "why": "h"
+ },
+ "ja": {
+  "syl": "ja",
+  "stage": 7,
+  "why": "j"
+ },
+ "jalan": {
+  "syl": "ja-lan",
+  "stage": 7,
+  "why": "j"
+ },
+ "jalat": {
+  "syl": "ja-lat",
+  "stage": 7,
+  "why": "j"
+ },
+ "jalka": {
+  "syl": "jal-ka",
+  "stage": 7,
+  "why": "j"
+ },
+ "jalkaan": {
+  "syl": "jal-kaan",
+  "stage": 7,
+  "why": "j"
+ },
+ "jano": {
+  "syl": "ja-no",
+  "stage": 7,
+  "why": "j"
+ },
+ "jo": {
+  "syl": "jo",
+  "stage": 7,
+  "why": "j"
+ },
+ "joka": {
+  "syl": "jo-ka",
+  "stage": 7,
+  "why": "j"
+ },
+ "joki": {
+  "syl": "jo-ki",
+  "stage": 7,
+  "why": "j"
+ },
+ "jokin": {
+  "syl": "jo-kin",
+  "stage": 7,
+  "why": "j"
+ },
+ "joku": {
+  "syl": "jo-ku",
+  "stage": 7,
+  "why": "j"
+ },
+ "joo": {
+  "syl": "joo",
+  "stage": 7,
+  "why": "j"
+ },
+ "jos": {
+  "syl": "jos",
+  "stage": 7,
+  "why": "j"
+ },
+ "joulu": {
+  "syl": "jou-lu",
+  "stage": 7,
+  "why": "j"
+ },
+ "joulun": {
+  "syl": "jou-lun",
+  "stage": 7,
+  "why": "j"
+ },
+ "joutsen": {
+  "syl": "jout-sen",
+  "stage": 7,
+  "why": "j"
+ },
+ "juhla": {
+  "syl": "juh-la",
+  "stage": 7,
+  "why": "j, h"
+ },
+ "juhlan": {
+  "syl": "juh-lan",
+  "stage": 7,
+  "why": "j, h"
+ },
+ "juhlat": {
+  "syl": "juh-lat",
+  "stage": 7,
+  "why": "j, h"
+ },
+ "juna": {
+  "syl": "ju-na",
+  "stage": 7,
+  "why": "j"
+ },
+ "junan": {
+  "syl": "ju-nan",
+  "stage": 7,
+  "why": "j"
+ },
+ "juo": {
+  "syl": "juo",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juoksee": {
+  "syl": "juok-see",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juoksen": {
+  "syl": "juok-sen",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juoksi": {
+  "syl": "juok-si",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juoma": {
+  "syl": "juo-ma",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juomaa": {
+  "syl": "juo-maa",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juuri": {
+  "syl": "juu-ri",
+  "stage": 7,
+  "why": "j"
+ },
+ "juusto": {
+  "syl": "juus-to",
+  "stage": 7,
+  "why": "j"
+ },
+ "juuston": {
+  "syl": "juus-ton",
+  "stage": 7,
+  "why": "j"
+ },
+ "jäinen": {
+  "syl": "jäi-nen",
+  "stage": 7,
+  "why": "j"
+ },
+ "jänis": {
+  "syl": "jä-nis",
+  "stage": 7,
+  "why": "j"
+ },
+ "järveen": {
+  "syl": "jär-veen",
+  "stage": 7,
+  "why": "j"
+ },
+ "jää": {
+  "syl": "jää",
+  "stage": 7,
+  "why": "j"
+ },
+ "jään": {
+  "syl": "jään",
+  "stage": 7,
+  "why": "j"
+ },
+ "jäätä": {
+  "syl": "jää-tä",
+  "stage": 7,
+  "why": "j"
+ },
+ "kahvi": {
+  "syl": "kah-vi",
+  "stage": 7,
+  "why": "h"
+ },
+ "karhu": {
+  "syl": "kar-hu",
+  "stage": 7,
+  "why": "h"
+ },
+ "karhun": {
+  "syl": "kar-hun",
+  "stage": 7,
+  "why": "h"
+ },
+ "karhut": {
+  "syl": "kar-hut",
+  "stage": 7,
+  "why": "h"
+ },
+ "kehrää": {
+  "syl": "keh-rää",
+  "stage": 7,
+  "why": "h"
+ },
+ "kielen": {
+  "syl": "kie-len",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kieli": {
+  "syl": "kie-li",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kielo": {
+  "syl": "kie-lo",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kielon": {
+  "syl": "kie-lon",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kirja": {
+  "syl": "kir-ja",
+  "stage": 7,
+  "why": "j"
+ },
+ "kirjaa": {
+  "syl": "kir-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "kirjan": {
+  "syl": "kir-jan",
+  "stage": 7,
+  "why": "j"
+ },
+ "kirjat": {
+  "syl": "kir-jat",
+  "stage": 7,
+  "why": "j"
+ },
+ "kirje": {
+  "syl": "kir-je",
+  "stage": 7,
+  "why": "j"
+ },
+ "kirjeen": {
+  "syl": "kir-jeen",
+  "stage": 7,
+  "why": "j"
+ },
+ "kuori": {
+  "syl": "kuo-ri",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kurjet": {
+  "syl": "kur-jet",
+  "stage": 7,
+  "why": "j"
+ },
+ "lahja": {
+  "syl": "lah-ja",
+  "stage": 7,
+  "why": "h, j"
+ },
+ "lahjan": {
+  "syl": "lah-jan",
+  "stage": 7,
+  "why": "h, j"
+ },
+ "lehmä": {
+  "syl": "leh-mä",
+  "stage": 7,
+  "why": "h"
+ },
+ "lehmän": {
+  "syl": "leh-män",
+  "stage": 7,
+  "why": "h"
+ },
+ "lehmät": {
+  "syl": "leh-mät",
+  "stage": 7,
+  "why": "h"
+ },
+ "lehti": {
+  "syl": "leh-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "lohen": {
+  "syl": "lo-hen",
+  "stage": 7,
+  "why": "h"
+ },
+ "lohi": {
+  "syl": "lo-hi",
+  "stage": 7,
+  "why": "h"
+ },
+ "lujaa": {
+  "syl": "lu-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "luokan": {
+  "syl": "luo-kan",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "luokse": {
+  "syl": "luok-se",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "luona": {
+  "syl": "luo-na",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "lähtee": {
+  "syl": "läh-tee",
+  "stage": 7,
+  "why": "h"
+ },
+ "lähti": {
+  "syl": "läh-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "maahan": {
+  "syl": "maa-han",
+  "stage": 7,
+  "why": "h"
+ },
+ "marja": {
+  "syl": "mar-ja",
+  "stage": 7,
+  "why": "j"
+ },
+ "marjat": {
+  "syl": "mar-jat",
+  "stage": 7,
+  "why": "j"
+ },
+ "mehu": {
+  "syl": "me-hu",
+  "stage": 7,
+  "why": "h"
+ },
+ "mehun": {
+  "syl": "me-hun",
+  "stage": 7,
+  "why": "h"
+ },
+ "miehen": {
+  "syl": "mie-hen",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "mies": {
+  "syl": "mies",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "neljä": {
+  "syl": "nel-jä",
+  "stage": 7,
+  "why": "j"
+ },
+ "nuolee": {
+  "syl": "nuo-lee",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "nuoret": {
+  "syl": "nuo-ret",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "nuori": {
+  "syl": "nuo-ri",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "paljon": {
+  "syl": "pal-jon",
+  "stage": 7,
+  "why": "j"
+ },
+ "pehmo": {
+  "syl": "peh-mo",
+  "stage": 7,
+  "why": "h"
+ },
+ "perhe": {
+  "syl": "per-he",
+  "stage": 7,
+  "why": "h"
+ },
+ "perheen": {
+  "syl": "per-heen",
+  "stage": 7,
+  "why": "h"
+ },
+ "pienen": {
+  "syl": "pie-nen",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "pienet": {
+  "syl": "pie-net",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "pieni": {
+  "syl": "pie-ni",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "pientä": {
+  "syl": "pien-tä",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "piha": {
+  "syl": "pi-ha",
+  "stage": 7,
+  "why": "h"
+ },
+ "pihan": {
+  "syl": "pi-han",
+  "stage": 7,
+  "why": "h"
+ },
+ "pojan": {
+  "syl": "po-jan",
+  "stage": 7,
+  "why": "j"
+ },
+ "pojat": {
+  "syl": "po-jat",
+  "stage": 7,
+  "why": "j"
+ },
+ "puhuu": {
+  "syl": "pu-huu",
+  "stage": 7,
+  "why": "h"
+ },
+ "puoli": {
+  "syl": "puo-li",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "puuhun": {
+  "syl": "puu-hun",
+  "stage": 7,
+  "why": "h"
+ },
+ "päähän": {
+  "syl": "pää-hän",
+  "stage": 7,
+  "why": "h"
+ },
+ "ruoka": {
+  "syl": "ruo-ka",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "ruokaa": {
+  "syl": "ruo-kaa",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "siemen": {
+  "syl": "sie-men",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "sienen": {
+  "syl": "sie-nen",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "sienet": {
+  "syl": "sie-net",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "sieni": {
+  "syl": "sie-ni",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "sientä": {
+  "syl": "sien-tä",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "siihen": {
+  "syl": "sii-hen",
+  "stage": 7,
+  "why": "h"
+ },
+ "suihku": {
+  "syl": "suih-ku",
+  "stage": 7,
+  "why": "h"
+ },
+ "suo": {
+  "syl": "suo",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "suola": {
+  "syl": "suo-la",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tie": {
+  "syl": "tie",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tien": {
+  "syl": "tien",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tuo": {
+  "syl": "tuo",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tuoli": {
+  "syl": "tuo-li",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tuolin": {
+  "syl": "tuo-lin",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tuon": {
+  "syl": "tuon",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vanha": {
+  "syl": "van-ha",
+  "stage": 7,
+  "why": "h"
+ },
+ "vanhan": {
+  "syl": "van-han",
+  "stage": 7,
+  "why": "h"
+ },
+ "veljen": {
+  "syl": "vel-jen",
+  "stage": 7,
+  "why": "j"
+ },
+ "vie": {
+  "syl": "vie",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vielä": {
+  "syl": "vie-lä",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vieraan": {
+  "syl": "vie-raan",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vieras": {
+  "syl": "vie-ras",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vievät": {
+  "syl": "vie-vät",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vihko": {
+  "syl": "vih-ko",
+  "stage": 7,
+  "why": "h"
+ },
+ "vihkon": {
+  "syl": "vih-kon",
+  "stage": 7,
+  "why": "h"
+ },
+ "vihkoon": {
+  "syl": "vih-koon",
+  "stage": 7,
+  "why": "h"
+ },
+ "viuhka": {
+  "syl": "viuh-ka",
+  "stage": 7,
+  "why": "h"
+ },
+ "vuohen": {
+  "syl": "vuo-hen",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "vuohi": {
+  "syl": "vuo-hi",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "vuoren": {
+  "syl": "vuo-ren",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vuori": {
+  "syl": "vuo-ri",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "vuosi": {
+  "syl": "vuo-si",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "aidan": {
+  "syl": "ai-dan",
+  "stage": 8,
+  "why": "d"
+ },
+ "hidas": {
+  "syl": "hi-das",
+  "stage": 8,
+  "why": "d"
+ },
+ "hyi": {
+  "syl": "hyi",
+  "stage": 8,
+  "why": "y"
+ },
+ "hylkii": {
+  "syl": "hyl-kii",
+  "stage": 8,
+  "why": "y"
+ },
+ "hymy": {
+  "syl": "hy-my",
+  "stage": 8,
+  "why": "y"
+ },
+ "hyvin": {
+  "syl": "hy-vin",
+  "stage": 8,
+  "why": "y"
+ },
+ "hyvä": {
+  "syl": "hy-vä",
+  "stage": 8,
+  "why": "y"
+ },
+ "hyvän": {
+  "syl": "hy-vän",
+  "stage": 8,
+  "why": "y"
+ },
+ "hyvää": {
+  "syl": "hy-vää",
+  "stage": 8,
+  "why": "y"
+ },
+ "kadun": {
+  "syl": "ka-dun",
+  "stage": 8,
+  "why": "d"
+ },
+ "kevyt": {
+  "syl": "ke-vyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "kodin": {
+  "syl": "ko-din",
+  "stage": 8,
+  "why": "d"
+ },
+ "kylmä": {
+  "syl": "kyl-mä",
+  "stage": 8,
+  "why": "y"
+ },
+ "kylmää": {
+  "syl": "kyl-mää",
+  "stage": 8,
+  "why": "y"
+ },
+ "kylä": {
+  "syl": "ky-lä",
+  "stage": 8,
+  "why": "y"
+ },
+ "kylän": {
+  "syl": "ky-län",
+  "stage": 8,
+  "why": "y"
+ },
+ "kynä": {
+  "syl": "ky-nä",
+  "stage": 8,
+  "why": "y"
+ },
+ "kynän": {
+  "syl": "ky-nän",
+  "stage": 8,
+  "why": "y"
+ },
+ "kynät": {
+  "syl": "ky-nät",
+  "stage": 8,
+  "why": "y"
+ },
+ "kysyi": {
+  "syl": "ky-syi",
+  "stage": 8,
+  "why": "y"
+ },
+ "kysyy": {
+  "syl": "ky-syy",
+  "stage": 8,
+  "why": "y"
+ },
+ "kyyti": {
+  "syl": "kyy-ti",
+  "stage": 8,
+  "why": "y"
+ },
+ "kyytiin": {
+  "syl": "kyy-tiin",
+  "stage": 8,
+  "why": "y"
+ },
+ "käden": {
+  "syl": "kä-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "kädet": {
+  "syl": "kä-det",
+  "stage": 8,
+  "why": "d"
+ },
+ "käpy": {
+  "syl": "kä-py",
+  "stage": 8,
+  "why": "y"
+ },
+ "kävyn": {
+  "syl": "kä-vyn",
+  "stage": 8,
+  "why": "y"
+ },
+ "kävyt": {
+  "syl": "kä-vyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "käy": {
+  "syl": "käy",
+  "stage": 8,
+  "why": "y, dip-y"
+ },
+ "köyden": {
+  "syl": "köy-den",
+  "stage": 8,
+  "why": "ö, y, dip-y, d"
+ },
+ "köysi": {
+  "syl": "köy-si",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "lehden": {
+  "syl": "leh-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "lehdet": {
+  "syl": "leh-det",
+  "stage": 8,
+  "why": "d"
+ },
+ "lyhdyn": {
+  "syl": "lyh-dyn",
+  "stage": 8,
+  "why": "y, d"
+ },
+ "lyhty": {
+  "syl": "lyh-ty",
+  "stage": 8,
+  "why": "y"
+ },
+ "lyhyt": {
+  "syl": "ly-hyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "lähde": {
+  "syl": "läh-de",
+  "stage": 8,
+  "why": "d"
+ },
+ "lähdet": {
+  "syl": "läh-det",
+  "stage": 8,
+  "why": "d"
+ },
+ "lähtö": {
+  "syl": "läh-tö",
+  "stage": 8,
+  "why": "ö"
+ },
+ "löydän": {
+  "syl": "löy-dän",
+  "stage": 8,
+  "why": "ö, y, dip-y, d"
+ },
+ "löyly": {
+  "syl": "löy-ly",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "löylyn": {
+  "syl": "löy-lyn",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "löysi": {
+  "syl": "löy-si",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "löysin": {
+  "syl": "löy-sin",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "löytää": {
+  "syl": "löy-tää",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "löytö": {
+  "syl": "löy-tö",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "madon": {
+  "syl": "ma-don",
+  "stage": 8,
+  "why": "d"
+ },
+ "madot": {
+  "syl": "ma-dot",
+  "stage": 8,
+  "why": "d"
+ },
+ "mahdu": {
+  "syl": "mah-du",
+  "stage": 8,
+  "why": "d"
+ },
+ "maidon": {
+  "syl": "mai-don",
+  "stage": 8,
+  "why": "d"
+ },
+ "muiden": {
+  "syl": "mui-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "myy": {
+  "syl": "myy",
+  "stage": 8,
+  "why": "y"
+ },
+ "myös": {
+  "syl": "myös",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "mänty": {
+  "syl": "män-ty",
+  "stage": 8,
+  "why": "y"
+ },
+ "noidan": {
+  "syl": "noi-dan",
+  "stage": 8,
+  "why": "d"
+ },
+ "nyt": {
+  "syl": "nyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "paidan": {
+  "syl": "pai-dan",
+  "stage": 8,
+  "why": "d"
+ },
+ "pyy": {
+  "syl": "pyy",
+  "stage": 8,
+  "why": "y"
+ },
+ "pyörä": {
+  "syl": "pyö-rä",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "pyörän": {
+  "syl": "pyö-rän",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "pääsky": {
+  "syl": "pääs-ky",
+  "stage": 8,
+  "why": "y"
+ },
+ "pääskyn": {
+  "syl": "pääs-kyn",
+  "stage": 8,
+  "why": "y"
+ },
+ "pääskyt": {
+  "syl": "pääs-kyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "pöydän": {
+  "syl": "pöy-dän",
+  "stage": 8,
+  "why": "ö, y, dip-y, d"
+ },
+ "pöytä": {
+  "syl": "pöy-tä",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "raidat": {
+  "syl": "rai-dat",
+  "stage": 8,
+  "why": "d"
+ },
+ "ryömii": {
+  "syl": "ryö-mii",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "sade": {
+  "syl": "sa-de",
+  "stage": 8,
+  "why": "d"
+ },
+ "sadun": {
+  "syl": "sa-dun",
+  "stage": 8,
+  "why": "d"
+ },
+ "sedän": {
+  "syl": "se-dän",
+  "stage": 8,
+  "why": "d"
+ },
+ "sydän": {
+  "syl": "sy-dän",
+  "stage": 8,
+  "why": "y, d"
+ },
+ "syksy": {
+  "syl": "syk-sy",
+  "stage": 8,
+  "why": "y"
+ },
+ "syksyn": {
+  "syl": "syk-syn",
+  "stage": 8,
+  "why": "y"
+ },
+ "syli": {
+  "syl": "sy-li",
+  "stage": 8,
+  "why": "y"
+ },
+ "syö": {
+  "syl": "syö",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "syödä": {
+  "syl": "syö-dä",
+  "stage": 8,
+  "why": "y, ö, dip-y, d"
+ },
+ "syön": {
+  "syl": "syön",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "syönyt": {
+  "syl": "syö-nyt",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "söi": {
+  "syl": "söi",
+  "stage": 8,
+  "why": "ö"
+ },
+ "tuoda": {
+  "syl": "tuo-da",
+  "stage": 8,
+  "why": "d"
+ },
+ "tyhjä": {
+  "syl": "tyh-jä",
+  "stage": 8,
+  "why": "y"
+ },
+ "tyhjän": {
+  "syl": "tyh-jän",
+  "stage": 8,
+  "why": "y"
+ },
+ "tytön": {
+  "syl": "ty-tön",
+  "stage": 8,
+  "why": "y, ö"
+ },
+ "tytöt": {
+  "syl": "ty-töt",
+  "stage": 8,
+  "why": "y, ö"
+ },
+ "työ": {
+  "syl": "työ",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "työn": {
+  "syl": "työn",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "työtä": {
+  "syl": "työ-tä",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "tädin": {
+  "syl": "tä-din",
+  "stage": 8,
+  "why": "d"
+ },
+ "täysi": {
+  "syl": "täy-si",
+  "stage": 8,
+  "why": "y, dip-y"
+ },
+ "uida": {
+  "syl": "ui-da",
+  "stage": 8,
+  "why": "d"
+ },
+ "veden": {
+  "syl": "ve-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "viedä": {
+  "syl": "vie-dä",
+  "stage": 8,
+  "why": "d"
+ },
+ "vuoden": {
+  "syl": "vuo-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "yhden": {
+  "syl": "yh-den",
+  "stage": 8,
+  "why": "y, d"
+ },
+ "yhtä": {
+  "syl": "yh-tä",
+  "stage": 8,
+  "why": "y"
+ },
+ "yhä": {
+  "syl": "y-hä",
+  "stage": 8,
+  "why": "y"
+ },
+ "yksi": {
+  "syl": "yk-si",
+  "stage": 8,
+  "why": "y"
+ },
+ "yksin": {
+  "syl": "yk-sin",
+  "stage": 8,
+  "why": "y"
+ },
+ "ylös": {
+  "syl": "y-lös",
+  "stage": 8,
+  "why": "y, ö"
+ },
+ "yö": {
+  "syl": "yö",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "yöksi": {
+  "syl": "yök-si",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "yön": {
+  "syl": "yön",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "yötä": {
+  "syl": "yö-tä",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "äidin": {
+  "syl": "äi-din",
+  "stage": 8,
+  "why": "d"
+ },
+ "aallot": {
+  "syl": "aal-lot",
+  "stage": 9,
+  "why": "double"
+ },
+ "aarre": {
+  "syl": "aar-re",
+  "stage": 9,
+  "why": "double"
+ },
+ "alla": {
+  "syl": "al-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "allas": {
+  "syl": "al-las",
+  "stage": 9,
+  "why": "double"
+ },
+ "anna": {
+  "syl": "an-na",
+  "stage": 9,
+  "why": "double",
+  "name": "Anna"
+ },
+ "annan": {
+  "syl": "an-nan",
+  "stage": 9,
+  "why": "double"
+ },
+ "emman": {
+  "syl": "em-man",
+  "stage": 9,
+  "why": "double"
+ },
+ "halli": {
+  "syl": "hal-li",
+  "stage": 9,
+  "why": "double"
+ },
+ "hammas": {
+  "syl": "ham-mas",
+  "stage": 9,
+  "why": "double"
+ },
+ "hassu": {
+  "syl": "has-su",
+  "stage": 9,
+  "why": "double"
+ },
+ "hassun": {
+  "syl": "has-sun",
+  "stage": 9,
+  "why": "double"
+ },
+ "heille": {
+  "syl": "heil-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "heillä": {
+  "syl": "heil-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "hella": {
+  "syl": "hel-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "hellan": {
+  "syl": "hel-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "herra": {
+  "syl": "her-ra",
+  "stage": 9,
+  "why": "double"
+ },
+ "hilla": {
+  "syl": "hil-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "hillo": {
+  "syl": "hil-lo",
+  "stage": 9,
+  "why": "double"
+ },
+ "hissi": {
+  "syl": "his-si",
+  "stage": 9,
+  "why": "double"
+ },
+ "hissiin": {
+  "syl": "his-siin",
+  "stage": 9,
+  "why": "double"
+ },
+ "hissin": {
+  "syl": "his-sin",
+  "stage": 9,
+  "why": "double"
+ },
+ "hurraa": {
+  "syl": "hur-raa",
+  "stage": 9,
+  "why": "double"
+ },
+ "huurre": {
+  "syl": "huur-re",
+  "stage": 9,
+  "why": "double"
+ },
+ "hännän": {
+  "syl": "hän-nän",
+  "stage": 9,
+  "why": "double"
+ },
+ "illan": {
+  "syl": "il-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "jäällä": {
+  "syl": "jääl-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "kannon": {
+  "syl": "kan-non",
+  "stage": 9,
+  "why": "double"
+ },
+ "kannu": {
+  "syl": "kan-nu",
+  "stage": 9,
+  "why": "double"
+ },
+ "kannun": {
+  "syl": "kan-nun",
+  "stage": 9,
+  "why": "double"
+ },
+ "kasse": {
+  "syl": "kas-se",
+  "stage": 9,
+  "why": "double"
+ },
+ "kassi": {
+  "syl": "kas-si",
+  "stage": 9,
+  "why": "double"
+ },
+ "kassin": {
+  "syl": "kas-sin",
+  "stage": 9,
+  "why": "double"
+ },
+ "kello": {
+  "syl": "kel-lo",
+  "stage": 9,
+  "why": "double"
+ },
+ "kellon": {
+  "syl": "kel-lon",
+  "stage": 9,
+  "why": "double"
+ },
+ "kerran": {
+  "syl": "ker-ran",
+  "stage": 9,
+  "why": "double"
+ },
+ "kerros": {
+  "syl": "ker-ros",
+  "stage": 9,
+  "why": "double"
+ },
+ "kiinni": {
+  "syl": "kiin-ni",
+  "stage": 9,
+  "why": "double"
+ },
+ "kissa": {
+  "syl": "kis-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "kissaa": {
+  "syl": "kis-saa",
+  "stage": 9,
+  "why": "double"
+ },
+ "kissan": {
+  "syl": "kis-san",
+  "stage": 9,
+  "why": "double"
+ },
+ "kissat": {
+  "syl": "kis-sat",
+  "stage": 9,
+  "why": "double"
+ },
+ "kummi": {
+  "syl": "kum-mi",
+  "stage": 9,
+  "why": "double"
+ },
+ "kummin": {
+  "syl": "kum-min",
+  "stage": 9,
+  "why": "double"
+ },
+ "kunnes": {
+  "syl": "kun-nes",
+  "stage": 9,
+  "why": "double"
+ },
+ "lammas": {
+  "syl": "lam-mas",
+  "stage": 9,
+  "why": "double"
+ },
+ "linna": {
+  "syl": "lin-na",
+  "stage": 9,
+  "why": "double"
+ },
+ "linnan": {
+  "syl": "lin-nan",
+  "stage": 9,
+  "why": "double"
+ },
+ "linnun": {
+  "syl": "lin-nun",
+  "stage": 9,
+  "why": "double"
+ },
+ "linnut": {
+  "syl": "lin-nut",
+  "stage": 9,
+  "why": "double"
+ },
+ "lossi": {
+  "syl": "los-si",
+  "stage": 9,
+  "why": "double"
+ },
+ "lumme": {
+  "syl": "lum-me",
+  "stage": 9,
+  "why": "double"
+ },
+ "lämmin": {
+  "syl": "läm-min",
+  "stage": 9,
+  "why": "double"
+ },
+ "maassa": {
+  "syl": "maas-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "mannaa": {
+  "syl": "man-naa",
+  "stage": 9,
+  "why": "double"
+ },
+ "meille": {
+  "syl": "meil-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "meillä": {
+  "syl": "meil-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "mennä": {
+  "syl": "men-nä",
+  "stage": 9,
+  "why": "double"
+ },
+ "milloin": {
+  "syl": "mil-loin",
+  "stage": 9,
+  "why": "double"
+ },
+ "minne": {
+  "syl": "min-ne",
+  "stage": 9,
+  "why": "double"
+ },
+ "missä": {
+  "syl": "mis-sä",
+  "stage": 9,
+  "why": "double"
+ },
+ "mullan": {
+  "syl": "mul-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "mummi": {
+  "syl": "mum-mi",
+  "stage": 9,
+  "why": "double"
+ },
+ "mummin": {
+  "syl": "mum-min",
+  "stage": 9,
+  "why": "double"
+ },
+ "mummo": {
+  "syl": "mum-mo",
+  "stage": 9,
+  "why": "double"
+ },
+ "mummon": {
+  "syl": "mum-mon",
+  "stage": 9,
+  "why": "double"
+ },
+ "männyn": {
+  "syl": "män-nyn",
+  "stage": 9,
+  "why": "double"
+ },
+ "nalle": {
+  "syl": "nal-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "nallen": {
+  "syl": "nal-len",
+  "stage": 9,
+  "why": "double"
+ },
+ "olla": {
+  "syl": "ol-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "pallo": {
+  "syl": "pal-lo",
+  "stage": 9,
+  "why": "double"
+ },
+ "pallon": {
+  "syl": "pal-lon",
+  "stage": 9,
+  "why": "double"
+ },
+ "pallot": {
+  "syl": "pal-lot",
+  "stage": 9,
+  "why": "double"
+ },
+ "pannu": {
+  "syl": "pan-nu",
+  "stage": 9,
+  "why": "double"
+ },
+ "pannun": {
+  "syl": "pan-nun",
+  "stage": 9,
+  "why": "double"
+ },
+ "pennun": {
+  "syl": "pen-nun",
+  "stage": 9,
+  "why": "double"
+ },
+ "pennut": {
+  "syl": "pen-nut",
+  "stage": 9,
+  "why": "double"
+ },
+ "piirros": {
+  "syl": "piir-ros",
+  "stage": 9,
+  "why": "double"
+ },
+ "piirrän": {
+  "syl": "piir-rän",
+  "stage": 9,
+  "why": "double"
+ },
+ "pilli": {
+  "syl": "pil-li",
+  "stage": 9,
+  "why": "double"
+ },
+ "poissa": {
+  "syl": "pois-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "porras": {
+  "syl": "por-ras",
+  "stage": 9,
+  "why": "double"
+ },
+ "possu": {
+  "syl": "pos-su",
+  "stage": 9,
+  "why": "double"
+ },
+ "possun": {
+  "syl": "pos-sun",
+  "stage": 9,
+  "why": "double"
+ },
+ "pulla": {
+  "syl": "pul-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "pullaa": {
+  "syl": "pul-laa",
+  "stage": 9,
+  "why": "double"
+ },
+ "pullan": {
+  "syl": "pul-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "pullo": {
+  "syl": "pul-lo",
+  "stage": 9,
+  "why": "double"
+ },
+ "pullon": {
+  "syl": "pul-lon",
+  "stage": 9,
+  "why": "double"
+ },
+ "pussi": {
+  "syl": "pus-si",
+  "stage": 9,
+  "why": "double"
+ },
+ "puussa": {
+  "syl": "puus-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "päällä": {
+  "syl": "pääl-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "päässä": {
+  "syl": "pääs-sä",
+  "stage": 9,
+  "why": "double"
+ },
+ "pöllö": {
+  "syl": "pöl-lö",
+  "stage": 9,
+  "why": "double"
+ },
+ "pöllön": {
+  "syl": "pöl-lön",
+  "stage": 9,
+  "why": "double"
+ },
+ "rannan": {
+  "syl": "ran-nan",
+  "stage": 9,
+  "why": "double"
+ },
+ "rinne": {
+  "syl": "rin-ne",
+  "stage": 9,
+  "why": "double"
+ },
+ "sammal": {
+  "syl": "sam-mal",
+  "stage": 9,
+  "why": "double"
+ },
+ "sammuu": {
+  "syl": "sam-muu",
+  "stage": 9,
+  "why": "double"
+ },
+ "siellä": {
+  "syl": "siel-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "sillan": {
+  "syl": "sil-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "sillä": {
+  "syl": "sil-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "suolla": {
+  "syl": "suol-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "suussa": {
+  "syl": "suus-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "tallin": {
+  "syl": "tal-lin",
+  "stage": 9,
+  "why": "double"
+ },
+ "teille": {
+  "syl": "teil-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "tiellä": {
+  "syl": "tiel-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "tossu": {
+  "syl": "tos-su",
+  "stage": 9,
+  "why": "double"
+ },
+ "tossut": {
+  "syl": "tos-sut",
+  "stage": 9,
+  "why": "double"
+ },
+ "tulla": {
+  "syl": "tul-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "tulli": {
+  "syl": "tul-li",
+  "stage": 9,
+  "why": "double"
+ },
+ "tunnen": {
+  "syl": "tun-nen",
+  "stage": 9,
+  "why": "double"
+ },
+ "tunnin": {
+  "syl": "tun-nin",
+  "stage": 9,
+  "why": "double"
+ },
+ "tuolla": {
+  "syl": "tuol-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "tuossa": {
+  "syl": "tuos-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "tässä": {
+  "syl": "täs-sä",
+  "stage": 9,
+  "why": "double"
+ },
+ "järvi": {
+  "syl": "jär-vi",
+  "stage": 7,
+  "why": "j"
+ },
+ "lopuksi": {
+  "syl": "lo-puk-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "täynnä": {
+  "syl": "täyn-nä",
+  "stage": 9,
+  "why": "double"
+ },
+ "täällä": {
+  "syl": "tääl-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "uimme": {
+  "syl": "uim-me",
+  "stage": 9,
+  "why": "double"
+ },
+ "villa": {
+  "syl": "vil-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "villan": {
+  "syl": "vil-lan",
+  "stage": 9,
+  "why": "double"
+ },
+ "villi": {
+  "syl": "vil-li",
+  "stage": 9,
+  "why": "double"
+ },
+ "yöllä": {
+  "syl": "yöl-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "hattu": {
+  "syl": "hat-tu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "haukkui": {
+  "syl": "hauk-kui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "haukkuu": {
+  "syl": "hauk-kuu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "heitti": {
+  "syl": "heit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "heittää": {
+  "syl": "heit-tää",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hiekka": {
+  "syl": "hiek-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hiekkaa": {
+  "syl": "hiek-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hyppii": {
+  "syl": "hyp-pii",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hyppy": {
+  "syl": "hyp-py",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hyppää": {
+  "syl": "hyp-pää",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kaappi": {
+  "syl": "kaap-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kaikki": {
+  "syl": "kaik-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kakku": {
+  "syl": "kak-ku",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "katto": {
+  "syl": "kat-to",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "keitto": {
+  "syl": "keit-to",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "keittää": {
+  "syl": "keit-tää",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "keppi": {
+  "syl": "kep-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kettu": {
+  "syl": "ket-tu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kiitti": {
+  "syl": "kiit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kokki": {
+  "syl": "kok-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "koukku": {
+  "syl": "kouk-ku",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kukka": {
+  "syl": "kuk-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kukko": {
+  "syl": "kuk-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kuppi": {
+  "syl": "kup-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lakki": {
+  "syl": "lak-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lappu": {
+  "syl": "lap-pu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "leikki": {
+  "syl": "leik-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "leikkii": {
+  "syl": "leik-kii",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "liikkuu": {
+  "syl": "liik-kuu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lippu": {
+  "syl": "lip-pu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lokki": {
+  "syl": "lok-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "loppu": {
+  "syl": "lop-pu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "loppui": {
+  "syl": "lop-pui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "loppuu": {
+  "syl": "lop-puu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "luokka": {
+  "syl": "luok-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "luukku": {
+  "syl": "luuk-ku",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "matto": {
+  "syl": "mat-to",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "mekko": {
+  "syl": "mek-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "mukki": {
+  "syl": "muk-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "mutta": {
+  "syl": "mut-ta",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nakki": {
+  "syl": "nak-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nappaa": {
+  "syl": "nap-paa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nappi": {
+  "syl": "nap-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nokka": {
+  "syl": "nok-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "noppa": {
+  "syl": "nop-pa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nukke": {
+  "syl": "nuk-ke",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nukkui": {
+  "syl": "nuk-kui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "nukkuu": {
+  "syl": "nuk-kuu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "oppi": {
+  "syl": "op-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "oppii": {
+  "syl": "op-pii",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "ottaa": {
+  "syl": "ot-taa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "otti": {
+  "syl": "ot-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "pappa": {
+  "syl": "pap-pa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "peitto": {
+  "syl": "peit-to",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "pukki": {
+  "syl": "puk-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "rappu": {
+  "syl": "rap-pu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "reppu": {
+  "syl": "rep-pu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "reppuun": {
+  "syl": "rep-puun",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "rikki": {
+  "syl": "rik-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "saappaat": {
+  "syl": "saap-paat",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "sitten": {
+  "syl": "sit-ten",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "soittaa": {
+  "syl": "soit-taa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "soitti": {
+  "syl": "soit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "sukka": {
+  "syl": "suk-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "sukkaa": {
+  "syl": "suk-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "takki": {
+  "syl": "tak-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tikka": {
+  "syl": "tik-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tikku": {
+  "syl": "tik-ku",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tippa": {
+  "syl": "tip-pa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tippuu": {
+  "syl": "tip-puu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tukka": {
+  "syl": "tuk-ka",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tyttö": {
+  "syl": "tyt-tö",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "ukki": {
+  "syl": "uk-ki",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "vettä": {
+  "syl": "vet-tä",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "viikko": {
+  "syl": "viik-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "vuokko": {
+  "syl": "vuok-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "aamulla": {
+  "syl": "aa-mul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ahvenen": {
+  "syl": "ah-ve-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "anteeksi": {
+  "syl": "an-teek-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "asema": {
+  "syl": "a-se-ma",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "autolla": {
+  "syl": "au-tol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "autossa": {
+  "syl": "au-tos-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "avaimen": {
+  "syl": "a-vai-men",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "avaimet": {
+  "syl": "a-vai-met",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "avasi": {
+  "syl": "a-va-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "edessä": {
+  "syl": "e-des-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "eskari": {
+  "syl": "es-ka-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etana": {
+  "syl": "e-ta-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etanan": {
+  "syl": "e-ta-nan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "haalari": {
+  "syl": "haa-la-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "haarukka": {
+  "syl": "haa-ruk-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "halasi": {
+  "syl": "ha-la-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "halusi": {
+  "syl": "ha-lu-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hevonen": {
+  "syl": "he-vo-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hevosen": {
+  "syl": "he-vo-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hiekalla": {
+  "syl": "hie-kal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hiihtäjä": {
+  "syl": "hiih-tä-jä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hiljainen": {
+  "syl": "hil-jai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hissillä": {
+  "syl": "his-sil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hitaasti": {
+  "syl": "hi-taas-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "housuja": {
+  "syl": "hou-su-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hukassa": {
+  "syl": "hu-kas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huomenna": {
+  "syl": "huo-men-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huomenta": {
+  "syl": "huo-men-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huoneessa": {
+  "syl": "huo-nees-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hymyilee": {
+  "syl": "hy-myi-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hyppäsi": {
+  "syl": "hyp-pä-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hyttynen": {
+  "syl": "hyt-ty-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hänelle": {
+  "syl": "hä-nel-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hänellä": {
+  "syl": "hä-nel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ikkuna": {
+  "syl": "ik-ku-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ikkunan": {
+  "syl": "ik-ku-nan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "illalla": {
+  "syl": "il-lal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "iloinen": {
+  "syl": "i-loi-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "iltana": {
+  "syl": "il-ta-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jalassa": {
+  "syl": "ja-las-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jouluna": {
+  "syl": "jou-lu-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "joutsenen": {
+  "syl": "jout-se-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jumissa": {
+  "syl": "ju-mis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "junalla": {
+  "syl": "ju-nal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "junassa": {
+  "syl": "ju-nas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jäniksen": {
+  "syl": "jä-nik-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "järvellä": {
+  "syl": "jär-vel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "järvessä": {
+  "syl": "jär-ves-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jäätelö": {
+  "syl": "jää-te-lö",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jäätelön": {
+  "syl": "jää-te-lön",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaapissa": {
+  "syl": "kaa-pis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaapista": {
+  "syl": "kaa-pis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kadonnut": {
+  "syl": "ka-don-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kadulla": {
+  "syl": "ka-dul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kahdeksan": {
+  "syl": "kah-dek-san",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaikille": {
+  "syl": "kai-kil-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kalassa": {
+  "syl": "ka-las-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kalastaa": {
+  "syl": "ka-las-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kassissa": {
+  "syl": "kas-sis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kastelee": {
+  "syl": "kas-te-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kastelin": {
+  "syl": "kas-te-lin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kateissa": {
+  "syl": "ka-teis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katolla": {
+  "syl": "ka-tol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katosi": {
+  "syl": "ka-to-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kattila": {
+  "syl": "kat-ti-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kattilan": {
+  "syl": "kat-ti-lan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaveri": {
+  "syl": "ka-ve-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaverin": {
+  "syl": "ka-ve-rin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaverit": {
+  "syl": "ka-ve-rit",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keinussa": {
+  "syl": "kei-nus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kelkalla": {
+  "syl": "kel-kal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keltainen": {
+  "syl": "kel-tai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keltaisen": {
+  "syl": "kel-tai-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kesällä": {
+  "syl": "ke-säl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kiiltävät": {
+  "syl": "kiil-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kiipeilee": {
+  "syl": "kii-pei-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kiipesi": {
+  "syl": "kii-pe-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirahvi": {
+  "syl": "ki-rah-vi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjassa": {
+  "syl": "kir-jas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kissalla": {
+  "syl": "kis-sal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kitara": {
+  "syl": "ki-ta-ra",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kotona": {
+  "syl": "ko-to-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koulussa": {
+  "syl": "kou-lus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuuntelee": {
+  "syl": "kuun-te-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuvassa": {
+  "syl": "ku-vas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kymmenen": {
+  "syl": "kym-me-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kädessä": {
+  "syl": "kä-des-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "käsissä": {
+  "syl": "kä-sis-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kävelee": {
+  "syl": "kä-ve-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lainassa": {
+  "syl": "lai-nas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laivassa": {
+  "syl": "lai-vas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lammasta": {
+  "syl": "lam-mas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lapanen": {
+  "syl": "la-pa-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lapasen": {
+  "syl": "la-pa-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lapaset": {
+  "syl": "la-pa-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lapussa": {
+  "syl": "la-pus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lautanen": {
+  "syl": "lau-ta-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lautasen": {
+  "syl": "lau-ta-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "leikkimään": {
+  "syl": "leik-ki-mään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "leikkivät": {
+  "syl": "leik-ki-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lentävät": {
+  "syl": "len-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lepakko": {
+  "syl": "le-pak-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lepakon": {
+  "syl": "le-pa-kon",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "linnassa": {
+  "syl": "lin-nas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lintuja": {
+  "syl": "lin-tu-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "liukasta": {
+  "syl": "liu-kas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luistelee": {
+  "syl": "luis-te-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luistimet": {
+  "syl": "luis-ti-met",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lukevat": {
+  "syl": "lu-ke-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lumella": {
+  "syl": "lu-mel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lumessa": {
+  "syl": "lu-mes-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lumista": {
+  "syl": "lu-mis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luokassa": {
+  "syl": "luo-kas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lusikan": {
+  "syl": "lu-si-kan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lusikka": {
+  "syl": "lu-sik-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lämmintä": {
+  "syl": "läm-min-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lämpimän": {
+  "syl": "läm-pi-män",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lätäkön": {
+  "syl": "lä-tä-kön",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "maalissa": {
+  "syl": "maa-lis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "makkara": {
+  "syl": "mak-ka-ra",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "makkaraa": {
+  "syl": "mak-ka-raa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mansikan": {
+  "syl": "man-si-kan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mansikat": {
+  "syl": "man-si-kat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mansikka": {
+  "syl": "man-sik-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "marjoja": {
+  "syl": "mar-jo-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "matkalla": {
+  "syl": "mat-kal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "matolla": {
+  "syl": "ma-tol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "melonta": {
+  "syl": "me-lon-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "menevät": {
+  "syl": "me-ne-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "meressä": {
+  "syl": "me-res-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "metsässä": {
+  "syl": "met-säs-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "minulla": {
+  "syl": "mi-nul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "minulle": {
+  "syl": "mi-nul-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mustikan": {
+  "syl": "mus-ti-kan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mustikat": {
+  "syl": "mus-ti-kat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mustikka": {
+  "syl": "mus-tik-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "naapuri": {
+  "syl": "naa-pu-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "naapurin": {
+  "syl": "naa-pu-rin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nappasi": {
+  "syl": "nap-pa-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "naurattaa": {
+  "syl": "nau-rat-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nenässä": {
+  "syl": "ne-näs-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nukkuvat": {
+  "syl": "nuk-ku-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nälkäinen": {
+  "syl": "näl-käi-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oksalla": {
+  "syl": "ok-sal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oletko": {
+  "syl": "o-let-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "olivat": {
+  "syl": "o-li-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "omena": {
+  "syl": "o-me-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "omenaa": {
+  "syl": "o-me-naa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "omenan": {
+  "syl": "o-me-nan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "omenat": {
+  "syl": "o-me-nat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "onneksi": {
+  "syl": "on-nek-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "orava": {
+  "syl": "o-ra-va",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oravan": {
+  "syl": "o-ra-van",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oravat": {
+  "syl": "o-ra-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ovella": {
+  "syl": "o-vel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "painava": {
+  "syl": "pai-na-va",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paketin": {
+  "syl": "pa-ke-tin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paketti": {
+  "syl": "pa-ket-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palikat": {
+  "syl": "pa-li-kat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palikka": {
+  "syl": "pa-lik-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pannulla": {
+  "syl": "pan-nul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "parveke": {
+  "syl": "par-ve-ke",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "parvekkeen": {
+  "syl": "par-vek-keen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pelottaa": {
+  "syl": "pe-lot-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perhonen": {
+  "syl": "per-ho-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perhosen": {
+  "syl": "per-ho-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perhoset": {
+  "syl": "per-ho-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "peruna": {
+  "syl": "pe-ru-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perunan": {
+  "syl": "pe-ru-nan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perunat": {
+  "syl": "pe-ru-nat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pesässä": {
+  "syl": "pe-säs-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pienellä": {
+  "syl": "pie-nel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pihalla": {
+  "syl": "pi-hal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pihalle": {
+  "syl": "pi-hal-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pihlaja": {
+  "syl": "pih-la-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "piilossa": {
+  "syl": "pii-los-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pipari": {
+  "syl": "pi-pa-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "potkaisee": {
+  "syl": "pot-kai-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pudottaa": {
+  "syl": "pu-dot-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pulkalla": {
+  "syl": "pul-kal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punainen": {
+  "syl": "pu-nai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punaisen": {
+  "syl": "pu-nai-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puolukka": {
+  "syl": "puo-luk-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "purossa": {
+  "syl": "pu-ros-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyjama": {
+  "syl": "py-ja-ma",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyöräilee": {
+  "syl": "pyö-räi-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyörällä": {
+  "syl": "pyö-räl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "päivällä": {
+  "syl": "päi-väl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "päärynä": {
+  "syl": "pää-ry-nä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pöydälle": {
+  "syl": "pöy-däl-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pöydällä": {
+  "syl": "pöy-däl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rannalla": {
+  "syl": "ran-nal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rannalta": {
+  "syl": "ran-nal-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "repussa": {
+  "syl": "re-pus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rusina": {
+  "syl": "ru-si-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rusinaa": {
+  "syl": "ru-si-naa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rusinat": {
+  "syl": "ru-si-nat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sadetta": {
+  "syl": "sa-det-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sairaala": {
+  "syl": "sai-raa-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "salaisuus": {
+  "syl": "sa-lai-suus",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sammakko": {
+  "syl": "sam-mak-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sammakon": {
+  "syl": "sam-ma-kon",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sammalta": {
+  "syl": "sam-mal-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "satama": {
+  "syl": "sa-ta-ma",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sateella": {
+  "syl": "sa-teel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "saunassa": {
+  "syl": "sau-nas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "seitsemän": {
+  "syl": "seit-se-män",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siemenen": {
+  "syl": "sie-me-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sillalla": {
+  "syl": "sil-lal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "simpukan": {
+  "syl": "sim-pu-kan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "simpukka": {
+  "syl": "sim-puk-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sininen": {
+  "syl": "si-ni-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sinisen": {
+  "syl": "si-ni-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sinulle": {
+  "syl": "si-nul-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siskolla": {
+  "syl": "sis-kol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sisällä": {
+  "syl": "si-säl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sitruuna": {
+  "syl": "sit-ruu-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sukeltaa": {
+  "syl": "su-kel-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "suklaata": {
+  "syl": "suk-laa-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "suksilla": {
+  "syl": "suk-sil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sunnuntai": {
+  "syl": "sun-nun-tai",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sydämen": {
+  "syl": "sy-dä-men",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "syksyllä": {
+  "syl": "syk-syl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sylissä": {
+  "syl": "sy-lis-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taivaalla": {
+  "syl": "tai-vaal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "takana": {
+  "syl": "ta-ka-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "talossa": {
+  "syl": "ta-los-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "talvella": {
+  "syl": "tal-vel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tarina": {
+  "syl": "ta-ri-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tarinan": {
+  "syl": "ta-ri-nan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taskussa": {
+  "syl": "tas-kus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tehtävä": {
+  "syl": "teh-tä-vä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tiikeri": {
+  "syl": "tii-ke-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tiistaina": {
+  "syl": "tiis-tai-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tomaatit": {
+  "syl": "to-maa-tit",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tomaatti": {
+  "syl": "to-maat-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tornissa": {
+  "syl": "tor-nis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tottele": {
+  "syl": "tot-te-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tottelee": {
+  "syl": "tot-te-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tulevat": {
+  "syl": "tu-le-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tulivat": {
+  "syl": "tu-li-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tuolilla": {
+  "syl": "tuo-lil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uimari": {
+  "syl": "ui-ma-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uimassa": {
+  "syl": "ui-mas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ulkona": {
+  "syl": "ul-ko-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "unessa": {
+  "syl": "u-nes-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uunissa": {
+  "syl": "uu-nis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vaahtera": {
+  "syl": "vaah-te-ra",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vadelma": {
+  "syl": "va-del-ma",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valkoinen": {
+  "syl": "val-koi-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valkoisen": {
+  "syl": "val-koi-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valoisa": {
+  "syl": "va-loi-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valvovat": {
+  "syl": "val-vo-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "variksen": {
+  "syl": "va-rik-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "varpunen": {
+  "syl": "var-pu-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vauvalla": {
+  "syl": "vau-val-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vedessä": {
+  "syl": "ve-des-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "veljellä": {
+  "syl": "vel-jel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "veneellä": {
+  "syl": "ve-neel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "veneessä": {
+  "syl": "ve-nees-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vetävät": {
+  "syl": "ve-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vieressä": {
+  "syl": "vie-res-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vihainen": {
+  "syl": "vi-hai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "viivaimen": {
+  "syl": "vii-vai-men",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vuorella": {
+  "syl": "vuo-rel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "välissä": {
+  "syl": "vä-lis-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "värittää": {
+  "syl": "vä-rit-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "väsynyt": {
+  "syl": "vä-sy-nyt",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yhdeksän": {
+  "syl": "yh-dek-sän",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yhdessä": {
+  "syl": "yh-des-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ystävä": {
+  "syl": "ys-tä-vä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ystävän": {
+  "syl": "ys-tä-vän",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ystävät": {
+  "syl": "ys-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ämpäri": {
+  "syl": "äm-pä-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ämpärin": {
+  "syl": "äm-pä-rin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aukeaa": {
+  "syl": "au-ke-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "autoa": {
+  "syl": "au-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "etsiä": {
+  "syl": "et-si-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hakea": {
+  "syl": "ha-ke-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "haluaa": {
+  "syl": "ha-lu-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "haluan": {
+  "syl": "ha-lu-an",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "haluat": {
+  "syl": "ha-lu-at",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hauen": {
+  "syl": "hau-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hienoa": {
+  "syl": "hie-no-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hiiriä": {
+  "syl": "hii-ri-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hilloa": {
+  "syl": "hil-lo-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "iloa": {
+  "syl": "i-lo-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "istua": {
+  "syl": "is-tu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "itkeä": {
+  "syl": "it-ke-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "joella": {
+  "syl": "jo-el-la",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "joen": {
+  "syl": "jo-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "joulua": {
+  "syl": "jou-lu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "juustoa": {
+  "syl": "juus-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kaakao": {
+  "syl": "kaa-ka-o",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kahvia": {
+  "syl": "kah-vi-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kaikkien": {
+  "syl": "kaik-ki-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kakkua": {
+  "syl": "kak-ku-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "keittiö": {
+  "syl": "keit-ti-ö",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "keittoa": {
+  "syl": "keit-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "keppiä": {
+  "syl": "kep-pi-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kiipeän": {
+  "syl": "kii-pe-än",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kiipeää": {
+  "syl": "kii-pe-ää",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kipeä": {
+  "syl": "ki-pe-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kiuas": {
+  "syl": "kiu-as",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kiviä": {
+  "syl": "ki-vi-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "korkea": {
+  "syl": "kor-ke-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "koulua": {
+  "syl": "kou-lu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kukkia": {
+  "syl": "kuk-ki-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kuvia": {
+  "syl": "ku-vi-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lapio": {
+  "syl": "la-pi-o",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lapion": {
+  "syl": "la-pi-on",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lauantai": {
+  "syl": "lau-an-tai",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lehtiä": {
+  "syl": "leh-ti-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "leikkiä": {
+  "syl": "leik-ki-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "leon": {
+  "syl": "le-on",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "liian": {
+  "syl": "lii-an",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "limua": {
+  "syl": "li-mu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lippua": {
+  "syl": "lip-pu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "luen": {
+  "syl": "lu-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lukea": {
+  "syl": "lu-ke-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "maitoa": {
+  "syl": "mai-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "mehua": {
+  "syl": "me-hu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "minua": {
+  "syl": "mi-nu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "munia": {
+  "syl": "mu-ni-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "museo": {
+  "syl": "mu-se-o",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "museon": {
+  "syl": "mu-se-on",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "mäen": {
+  "syl": "mä-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "mäessä": {
+  "syl": "mä-es-sä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nallea": {
+  "syl": "nal-le-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nopea": {
+  "syl": "no-pe-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nuotio": {
+  "syl": "nuo-ti-o",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nuotion": {
+  "syl": "nuo-ti-on",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "näen": {
+  "syl": "nä-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "onnea": {
+  "syl": "on-ne-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ovea": {
+  "syl": "o-ve-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "palloa": {
+  "syl": "pal-lo-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pehmeä": {
+  "syl": "peh-me-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pehmeän": {
+  "syl": "peh-me-än",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "piano": {
+  "syl": "pi-a-no",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pimeä": {
+  "syl": "pi-me-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pimeää": {
+  "syl": "pi-me-ää",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pipoa": {
+  "syl": "pi-po-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "postia": {
+  "syl": "pos-ti-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "puen": {
+  "syl": "pu-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "puhua": {
+  "syl": "pu-hu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "puuroa": {
+  "syl": "puu-ro-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "radio": {
+  "syl": "ra-di-o",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "rakkaus": {
+  "syl": "rak-ka-us",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "riisiä": {
+  "syl": "rii-si-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ruoan": {
+  "syl": "ruo-an",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ruohoa": {
+  "syl": "ruo-ho-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ruskea": {
+  "syl": "rus-ke-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sanoa": {
+  "syl": "sa-no-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "satua": {
+  "syl": "sa-tu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sieniä": {
+  "syl": "sie-ni-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sinua": {
+  "syl": "si-nu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "taloa": {
+  "syl": "ta-lo-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "valoa": {
+  "syl": "va-lo-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "vihreä": {
+  "syl": "vih-re-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "vihreän": {
+  "syl": "vih-re-än",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "äitiä": {
+  "syl": "äi-ti-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ankan": {
+  "syl": "an-kan",
+  "stage": 13,
+  "why": "nk"
+ },
+ "auringon": {
+  "syl": "au-rin-gon",
+  "stage": 13,
+  "why": "nk"
+ },
+ "aurinko": {
+  "syl": "au-rin-ko",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hangella": {
+  "syl": "han-gel-la",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hangen": {
+  "syl": "han-gen",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hanki": {
+  "syl": "han-ki",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hengen": {
+  "syl": "hen-gen",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hengittää": {
+  "syl": "hen-git-tää",
+  "stage": 13,
+  "why": "nk"
+ },
+ "henki": {
+  "syl": "hen-ki",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kangas": {
+  "syl": "kan-gas",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kangasta": {
+  "syl": "kan-gas-ta",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kaupungin": {
+  "syl": "kau-pun-gin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kaupunki": {
+  "syl": "kau-pun-ki",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kaupunkiin": {
+  "syl": "kau-pun-kiin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kengän": {
+  "syl": "ken-gän",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kengät": {
+  "syl": "ken-gät",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kenkiä": {
+  "syl": "ken-ki-ä",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kenkiään": {
+  "syl": "ken-ki-ään",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kenkä": {
+  "syl": "ken-kä",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kuningas": {
+  "syl": "ku-nin-gas",
+  "stage": 13,
+  "why": "nk"
+ },
+ "kuninkaan": {
+  "syl": "ku-nin-kaan",
+  "stage": 13,
+  "why": "nk"
+ },
+ "langan": {
+  "syl": "lan-gan",
+  "stage": 13,
+  "why": "nk"
+ },
+ "lanka": {
+  "syl": "lan-ka",
+  "stage": 13,
+  "why": "nk"
+ },
+ "ongella": {
+  "syl": "on-gel-la",
+  "stage": 13,
+  "why": "nk"
+ },
+ "ongen": {
+  "syl": "on-gen",
+  "stage": 13,
+  "why": "nk"
+ },
+ "onki": {
+  "syl": "on-ki",
+  "stage": 13,
+  "why": "nk"
+ },
+ "onkii": {
+  "syl": "on-kii",
+  "stage": 13,
+  "why": "nk"
+ },
+ "onko": {
+  "syl": "on-ko",
+  "stage": 13,
+  "why": "nk"
+ },
+ "rangaistus": {
+  "syl": "ran-gais-tus",
+  "stage": 13,
+  "why": "nk"
+ },
+ "rengas": {
+  "syl": "ren-gas",
+  "stage": 13,
+  "why": "nk"
+ },
+ "renkaan": {
+  "syl": "ren-kaan",
+  "stage": 13,
+  "why": "nk"
+ },
+ "saanko": {
+  "syl": "saan-ko",
+  "stage": 13,
+  "why": "nk"
+ },
+ "sängyn": {
+  "syl": "sän-gyn",
+  "stage": 13,
+  "why": "nk"
+ },
+ "sängyssä": {
+  "syl": "sän-gys-sä",
+  "stage": 13,
+  "why": "nk"
+ },
+ "sänky": {
+  "syl": "sän-ky",
+  "stage": 13,
+  "why": "nk"
+ },
+ "sänkyyn": {
+  "syl": "sän-kyyn",
+  "stage": 13,
+  "why": "nk"
+ },
+ "tanko": {
+  "syl": "tan-ko",
+  "stage": 13,
+  "why": "nk"
+ },
+ "vanki": {
+  "syl": "van-ki",
+  "stage": 13,
+  "why": "nk"
+ },
+ "appelsiini": {
+  "syl": "ap-pel-sii-ni",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "asemalla": {
+  "syl": "a-se-mal-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "auringossa": {
+  "syl": "au-rin-gos-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "aurinkoinen": {
+  "syl": "au-rin-koi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "avaimia": {
+  "syl": "a-vai-mi-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "etsimässä": {
+  "syl": "et-si-mäs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "haluaisi": {
+  "syl": "ha-lu-ai-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hedelmiä": {
+  "syl": "he-del-mi-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hevosia": {
+  "syl": "he-vo-si-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hiirulainen": {
+  "syl": "hii-ru-lai-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ikkunasta": {
+  "syl": "ik-ku-nas-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "iloisesti": {
+  "syl": "i-loi-ses-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kaakaota": {
+  "syl": "kaa-ka-o-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kalastamaan": {
+  "syl": "ka-las-ta-maan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "karkulainen": {
+  "syl": "kar-ku-lai-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kaupungissa": {
+  "syl": "kau-pun-gis-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "keittiössä": {
+  "syl": "keit-ti-ös-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kilpikonna": {
+  "syl": "kil-pi-kon-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kilpikonnan": {
+  "syl": "kil-pi-kon-nan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kimalainen": {
+  "syl": "ki-ma-lai-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kipeästi": {
+  "syl": "ki-pe-äs-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "korkealla": {
+  "syl": "kor-ke-al-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "korkealle": {
+  "syl": "kor-ke-al-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kuningatar": {
+  "syl": "ku-nin-ga-tar",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kävelevät": {
+  "syl": "kä-ve-le-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lattialla": {
+  "syl": "lat-ti-al-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lauantaina": {
+  "syl": "lau-an-tai-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "leikkimässä": {
+  "syl": "leik-ki-mäs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "maanantaina": {
+  "syl": "maa-nan-tai-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mansikoita": {
+  "syl": "man-si-koi-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mehiläinen": {
+  "syl": "me-hi-läi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mehiläisen": {
+  "syl": "me-hi-läi-sen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mehiläiset": {
+  "syl": "me-hi-läi-set",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mummolassa": {
+  "syl": "mum-mo-las-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mustikoita": {
+  "syl": "mus-ti-koi-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "muurahainen": {
+  "syl": "muu-ra-hai-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "muurahaisen": {
+  "syl": "muu-ra-hai-sen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "muurahaiset": {
+  "syl": "muu-ra-hai-set",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "nopeasti": {
+  "syl": "no-pe-as-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "omenoita": {
+  "syl": "o-me-noi-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "opettaja": {
+  "syl": "o-pet-ta-ja",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "opettajan": {
+  "syl": "o-pet-ta-jan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "oravalla": {
+  "syl": "o-ra-val-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "palikoiden": {
+  "syl": "pa-li-koi-den",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "perjantaina": {
+  "syl": "per-jan-tai-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "perunoita": {
+  "syl": "pe-ru-noi-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pianoa": {
+  "syl": "pi-a-no-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pimeässä": {
+  "syl": "pi-me-äs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pääsiäinen": {
+  "syl": "pää-si-äi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "repussani": {
+  "syl": "re-pus-sa-ni",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sairaalassa": {
+  "syl": "sai-raa-las-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sammakoiden": {
+  "syl": "sam-ma-koi-den",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "satamassa": {
+  "syl": "sa-ta-mas-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "siemeniä": {
+  "syl": "sie-me-ni-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sunnuntaina": {
+  "syl": "sun-nun-tai-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "surullinen": {
+  "syl": "su-rul-li-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tomaattia": {
+  "syl": "to-maat-ti-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "äyriäinen": {
+  "syl": "äy-ri-äi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "baari": {
+  "syl": "baa-ri",
+  "stage": 15,
+  "why": "b"
+ },
+ "bambu": {
+  "syl": "bam-bu",
+  "stage": 15,
+  "why": "b"
+ },
+ "banaaneja": {
+  "syl": "ba-naa-ne-ja",
+  "stage": 15,
+  "why": "b"
+ },
+ "banaani": {
+  "syl": "ba-naa-ni",
+  "stage": 15,
+  "why": "b"
+ },
+ "banaanin": {
+  "syl": "ba-naa-nin",
+  "stage": 15,
+  "why": "b"
+ },
+ "banaanit": {
+  "syl": "ba-naa-nit",
+  "stage": 15,
+  "why": "b"
+ },
+ "bussi": {
+  "syl": "bus-si",
+  "stage": 15,
+  "why": "b"
+ },
+ "bussilla": {
+  "syl": "bus-sil-la",
+  "stage": 15,
+  "why": "b"
+ },
+ "bussin": {
+  "syl": "bus-sin",
+  "stage": 15,
+  "why": "b"
+ },
+ "bussissa": {
+  "syl": "bus-sis-sa",
+  "stage": 15,
+  "why": "b"
+ },
+ "delfiini": {
+  "syl": "del-fii-ni",
+  "stage": 15,
+  "why": "f"
+ },
+ "delfiinin": {
+  "syl": "del-fii-nin",
+  "stage": 15,
+  "why": "f"
+ },
+ "fagotti": {
+  "syl": "fa-got-ti",
+  "stage": 15,
+  "why": "f, g"
+ },
+ "faksi": {
+  "syl": "fak-si",
+  "stage": 15,
+  "why": "f"
+ },
+ "fani": {
+  "syl": "fa-ni",
+  "stage": 15,
+  "why": "f"
+ },
+ "farkut": {
+  "syl": "far-kut",
+  "stage": 15,
+  "why": "f"
+ },
+ "farmari": {
+  "syl": "far-ma-ri",
+  "stage": 15,
+  "why": "f"
+ },
+ "filmi": {
+  "syl": "fil-mi",
+  "stage": 15,
+  "why": "f"
+ },
+ "fossiili": {
+  "syl": "fos-sii-li",
+  "stage": 15,
+  "why": "f"
+ },
+ "gaselli": {
+  "syl": "ga-sel-li",
+  "stage": 15,
+  "why": "g"
+ },
+ "gorilla": {
+  "syl": "go-ril-la",
+  "stage": 15,
+  "why": "g"
+ },
+ "kefiiri": {
+  "syl": "ke-fii-ri",
+  "stage": 15,
+  "why": "f"
+ },
+ "pizza": {
+  "syl": "piz-za",
+  "stage": 15,
+  "why": "z"
+ },
+ "pizzaa": {
+  "syl": "piz-zaa",
+  "stage": 15,
+  "why": "z"
+ },
+ "robotin": {
+  "syl": "ro-bo-tin",
+  "stage": 15,
+  "why": "b"
+ },
+ "robotti": {
+  "syl": "ro-bot-ti",
+  "stage": 15,
+  "why": "b"
+ },
+ "safari": {
+  "syl": "sa-fa-ri",
+  "stage": 15,
+  "why": "f"
+ },
+ "sofian": {
+  "syl": "so-fi-an",
+  "stage": 15,
+  "why": "f"
+ },
+ "ankka": {
+  "syl": "ank-ka",
+  "stage": 16,
+  "why": "coda"
+ },
+ "hamsteri": {
+  "syl": "hams-te-ri",
+  "stage": 16,
+  "why": "coda"
+ },
+ "hamsterin": {
+  "syl": "hams-te-rin",
+  "stage": 16,
+  "why": "coda"
+ },
+ "helppo": {
+  "syl": "help-po",
+  "stage": 16,
+  "why": "coda"
+ },
+ "helppoa": {
+  "syl": "help-po-a",
+  "stage": 16,
+  "why": "coda"
+ },
+ "hurtta": {
+  "syl": "hurt-ta",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kanssa": {
+  "syl": "kans-sa",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kartta": {
+  "syl": "kart-ta",
+  "stage": 16,
+  "why": "coda"
+ },
+ "karttaa": {
+  "syl": "kart-taa",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kelkka": {
+  "syl": "kelk-ka",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kiltti": {
+  "syl": "kilt-ti",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kirkko": {
+  "syl": "kirk-ko",
+  "stage": 16,
+  "why": "coda"
+ },
+ "klovni": {
+  "syl": "klov-ni",
+  "stage": 16,
+  "why": "onset"
+ },
+ "klovnin": {
+  "syl": "klov-nin",
+  "stage": 16,
+  "why": "onset"
+ },
+ "kortti": {
+  "syl": "kort-ti",
+  "stage": 16,
+  "why": "coda"
+ },
+ "krokotiili": {
+  "syl": "kro-ko-tii-li",
+  "stage": 16,
+  "why": "onset"
+ },
+ "kruunu": {
+  "syl": "kruu-nu",
+  "stage": 16,
+  "why": "onset"
+ },
+ "kruunun": {
+  "syl": "kruu-nun",
+  "stage": 16,
+  "why": "onset"
+ },
+ "kurkku": {
+  "syl": "kurk-ku",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kurkkua": {
+  "syl": "kurk-ku-a",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kynttilä": {
+  "syl": "kynt-ti-lä",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kynttilän": {
+  "syl": "kynt-ti-län",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kynttilät": {
+  "syl": "kynt-ti-lät",
+  "stage": 16,
+  "why": "coda"
+ },
+ "lamppu": {
+  "syl": "lamp-pu",
+  "stage": 16,
+  "why": "coda"
+ },
+ "myrsky": {
+  "syl": "myrs-ky",
+  "stage": 16,
+  "why": "coda"
+ },
+ "oranssi": {
+  "syl": "o-rans-si",
+  "stage": 16,
+  "why": "coda"
+ },
+ "palkka": {
+  "syl": "palk-ka",
+  "stage": 16,
+  "why": "coda"
+ },
+ "pankki": {
+  "syl": "pank-ki",
+  "stage": 16,
+  "why": "coda"
+ },
+ "penkki": {
+  "syl": "penk-ki",
+  "stage": 16,
+  "why": "coda"
+ },
+ "porkkana": {
+  "syl": "pork-ka-na",
+  "stage": 16,
+  "why": "coda"
+ },
+ "porkkanaa": {
+  "syl": "pork-ka-naa",
+  "stage": 16,
+  "why": "coda"
+ },
+ "porkkanan": {
+  "syl": "pork-ka-nan",
+  "stage": 16,
+  "why": "coda"
+ },
+ "portti": {
+  "syl": "port-ti",
+  "stage": 16,
+  "why": "coda"
+ },
+ "prinssi": {
+  "syl": "prins-si",
+  "stage": 16,
+  "why": "onset, coda"
+ },
+ "pulkka": {
+  "syl": "pulk-ka",
+  "stage": 16,
+  "why": "coda"
+ },
+ "purkki": {
+  "syl": "purk-ki",
+  "stage": 16,
+  "why": "coda"
+ },
+ "serkku": {
+  "syl": "serk-ku",
+  "stage": 16,
+  "why": "coda"
+ },
+ "synttärit": {
+  "syl": "synt-tä-rit",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssi": {
+  "syl": "tans-si",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssia": {
+  "syl": "tans-si-a",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssii": {
+  "syl": "tans-sii",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tarkka": {
+  "syl": "tark-ka",
+  "stage": 16,
+  "why": "coda"
+ },
+ "temppu": {
+  "syl": "temp-pu",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tonttu": {
+  "syl": "tont-tu",
+  "stage": 16,
+  "why": "coda"
+ },
+ "torstaina": {
+  "syl": "tors-tai-na",
+  "stage": 16,
+  "why": "coda"
+ },
+ "traktori": {
+  "syl": "trak-to-ri",
+  "stage": 16,
+  "why": "onset"
+ },
+ "traktorin": {
+  "syl": "trak-to-rin",
+  "stage": 16,
+  "why": "onset"
+ },
+ "valssi": {
+  "syl": "vals-si",
+  "stage": 16,
+  "why": "coda"
+ },
+ "verkko": {
+  "syl": "verk-ko",
+  "stage": 16,
+  "why": "coda"
+ },
+ "aamupala": {
+  "syl": "aa-mu-pa-la",
+  "stage": 17,
+  "why": "compound",
+  "parts": "aamu|pala"
+ },
+ "auringonkukka": {
+  "syl": "au-rin-gon-kuk-ka",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "auringon|kukka"
+ },
+ "hammasharja": {
+  "syl": "ham-mas-har-ja",
+  "stage": 17,
+  "why": "compound",
+  "parts": "hammas|harja"
+ },
+ "hernekeitto": {
+  "syl": "her-ne-keit-to",
+  "stage": 17,
+  "why": "compound",
+  "parts": "herne|keitto"
+ },
+ "hiekkalaatikko": {
+  "syl": "hiek-ka-laa-tik-ko",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "hiekka|laatikko"
+ },
+ "iltapesu": {
+  "syl": "il-ta-pe-su",
+  "stage": 17,
+  "why": "compound",
+  "parts": "ilta|pesu"
+ },
+ "isosisko": {
+  "syl": "i-so-sis-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "iso|sisko"
+ },
+ "isäpuoli": {
+  "syl": "i-sä-puo-li",
+  "stage": 17,
+  "why": "compound",
+  "parts": "isä|puoli"
+ },
+ "jalkapallo": {
+  "syl": "jal-ka-pal-lo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jalka|pallo"
+ },
+ "jalkapalloa": {
+  "syl": "jal-ka-pal-lo-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "jalka|palloa"
+ },
+ "joulupukki": {
+  "syl": "jou-lu-puk-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "joulu|pukki"
+ },
+ "jääkaapin": {
+  "syl": "jää-kaa-pin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jää|kaapin"
+ },
+ "jääkaappi": {
+  "syl": "jää-kaap-pi",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jää|kaappi"
+ },
+ "kasvimaa": {
+  "syl": "kas-vi-maa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kasvi|maa"
+ },
+ "kaulaliina": {
+  "syl": "kau-la-lii-na",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kaula|liina"
+ },
+ "keskiviikko": {
+  "syl": "kes-ki-viik-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "keski|viikko"
+ },
+ "kesämökillä": {
+  "syl": "ke-sä-mö-kil-lä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kesä|mökillä"
+ },
+ "kesämökin": {
+  "syl": "ke-sä-mö-kin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kesä|mökin"
+ },
+ "kesämökki": {
+  "syl": "ke-sä-mök-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kesä|mökki"
+ },
+ "kirjahylly": {
+  "syl": "kir-ja-hyl-ly",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kirja|hylly"
+ },
+ "koulureppu": {
+  "syl": "kou-lu-rep-pu",
+  "stage": 17,
+  "why": "compound",
+  "parts": "koulu|reppu"
+ },
+ "leikkipuisto": {
+  "syl": "leik-ki-puis-to",
+  "stage": 17,
+  "why": "compound",
+  "parts": "leikki|puisto"
+ },
+ "leikkipuistossa": {
+  "syl": "leik-ki-puis-tos-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "leikki|puistossa"
+ },
+ "lentokone": {
+  "syl": "len-to-ko-ne",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lento|kone"
+ },
+ "leppäkerttu": {
+  "syl": "lep-pä-kert-tu",
+  "stage": 17,
+  "why": "compound",
+  "parts": "leppä|kerttu"
+ },
+ "leskenlehti": {
+  "syl": "les-ken-leh-ti",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lesken|lehti"
+ },
+ "liukumäki": {
+  "syl": "liu-ku-mä-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "liuku|mäki"
+ },
+ "lohikäärme": {
+  "syl": "lo-hi-käär-me",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lohi|käärme"
+ },
+ "lumipallo": {
+  "syl": "lu-mi-pal-lo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lumi|pallo"
+ },
+ "lumiukko": {
+  "syl": "lu-mi-uk-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lumi|ukko"
+ },
+ "lumiukon": {
+  "syl": "lu-mi-u-kon",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lumi|ukon"
+ },
+ "makuupussi": {
+  "syl": "ma-kuu-pus-si",
+  "stage": 17,
+  "why": "compound",
+  "parts": "makuu|pussi"
+ },
+ "merirosvo": {
+  "syl": "me-ri-ros-vo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "meri|rosvo"
+ },
+ "mustekala": {
+  "syl": "mus-te-ka-la",
+  "stage": 17,
+  "why": "compound",
+  "parts": "muste|kala"
+ },
+ "opettajalla": {
+  "syl": "o-pet-ta-jal-la",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "pajunkissa": {
+  "syl": "pa-jun-kis-sa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pajun|kissa"
+ },
+ "palapeli": {
+  "syl": "pa-la-pe-li",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pala|peli"
+ },
+ "pannukakku": {
+  "syl": "pan-nu-kak-ku",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pannu|kakku"
+ },
+ "pehmolelu": {
+  "syl": "peh-mo-le-lu",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pehmo|lelu"
+ },
+ "pikkuveli": {
+  "syl": "pik-ku-ve-li",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pikku|veli"
+ },
+ "polkupyörä": {
+  "syl": "pol-ku-pyö-rä",
+  "stage": 17,
+  "why": "compound",
+  "parts": "polku|pyörä"
+ },
+ "päivänkakkara": {
+  "syl": "päi-vän-kak-ka-ra",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "päivän|kakkara"
+ },
+ "sadetakki": {
+  "syl": "sa-de-tak-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sade|takki"
+ },
+ "sateenkaaren": {
+  "syl": "sa-teen-kaa-ren",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sateen|kaaren"
+ },
+ "sateenkaari": {
+  "syl": "sa-teen-kaa-ri",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sateen|kaari"
+ },
+ "saunailta": {
+  "syl": "sau-na-il-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sauna|ilta"
+ },
+ "sinivuokko": {
+  "syl": "si-ni-vuok-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sini|vuokko"
+ },
+ "taskulamppu": {
+  "syl": "tas-ku-lamp-pu",
+  "stage": 17,
+  "why": "compound",
+  "parts": "tasku|lamppu"
+ },
+ "uimapuku": {
+  "syl": "ui-ma-pu-ku",
+  "stage": 17,
+  "why": "compound",
+  "parts": "uima|puku"
+ },
+ "uimarannalla": {
+  "syl": "ui-ma-ran-nal-la",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "uima|rannalla"
+ },
+ "uimaranta": {
+  "syl": "ui-ma-ran-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "uima|ranta"
+ },
+ "villasukat": {
+  "syl": "vil-la-su-kat",
+  "stage": 17,
+  "why": "compound",
+  "parts": "villa|sukat"
+ },
+ "voikukan": {
+  "syl": "voi-ku-kan",
+  "stage": 17,
+  "why": "compound",
+  "parts": "voi|kukan"
+ },
+ "voikukka": {
+  "syl": "voi-kuk-ka",
+  "stage": 17,
+  "why": "compound",
+  "parts": "voi|kukka"
+ },
+ "ali": {
+  "syl": "a-li",
+  "stage": 2,
+  "why": "l",
+  "name": "Ali"
+ },
+ "liisa": {
+  "syl": "lii-sa",
+  "stage": 2,
+  "why": "l, long",
+  "name": "Liisa"
+ },
+ "lila": {
+  "syl": "li-la",
+  "stage": 2,
+  "why": "l",
+  "name": "Lila"
+ },
+ "elo": {
+  "syl": "e-lo",
+  "stage": 2,
+  "why": "e, l, o",
+  "name": "Elo"
+ },
+ "iiro": {
+  "syl": "ii-ro",
+  "stage": 4,
+  "why": "r",
+  "name": "Iiro"
+ },
+ "elsa": {
+  "syl": "el-sa",
+  "stage": 3,
+  "why": "closed",
+  "name": "Elsa"
+ },
+ "sami": {
+  "syl": "sa-mi",
+  "stage": 3,
+  "why": "m",
+  "name": "Sami"
+ },
+ "niilo": {
+  "syl": "nii-lo",
+  "stage": 3,
+  "why": "n",
+  "name": "Niilo"
+ },
+ "leena": {
+  "syl": "lee-na",
+  "stage": 3,
+  "why": "n",
+  "name": "Leena"
+ },
+ "selma": {
+  "syl": "sel-ma",
+  "stage": 3,
+  "why": "closed, m",
+  "name": "Selma"
+ },
+ "mila": {
+  "syl": "mi-la",
+  "stage": 3,
+  "why": "m",
+  "name": "Mila"
+ },
+ "aino": {
+  "syl": "ai-no",
+  "stage": 4,
+  "why": "dip-i",
+  "name": "Aino"
+ },
+ "toivo": {
+  "syl": "toi-vo",
+  "stage": 6,
+  "why": "v",
+  "name": "Toivo"
+ },
+ "raisa": {
+  "syl": "rai-sa",
+  "stage": 4,
+  "why": "r, dip-i",
+  "name": "Raisa"
+ },
+ "taimi": {
+  "syl": "tai-mi",
+  "stage": 4,
+  "why": "t, dip-i",
+  "name": "Taimi"
+ },
+ "tomi": {
+  "syl": "to-mi",
+  "stage": 4,
+  "why": "t",
+  "name": "Tomi"
+ },
+ "omar": {
+  "syl": "o-mar",
+  "stage": 4,
+  "why": "r",
+  "name": "Omar"
+ },
+ "amir": {
+  "syl": "a-mir",
+  "stage": 4,
+  "why": "r",
+  "name": "Amir"
+ },
+ "rasmus": {
+  "syl": "ras-mus",
+  "stage": 4,
+  "why": "r",
+  "name": "Rasmus"
+ },
+ "siiri": {
+  "syl": "sii-ri",
+  "stage": 4,
+  "why": "r",
+  "name": "Siiri"
+ },
+ "kaisa": {
+  "syl": "kai-sa",
+  "stage": 5,
+  "why": "k",
+  "name": "Kaisa"
+ },
+ "karim": {
+  "syl": "ka-rim",
+  "stage": 5,
+  "why": "k",
+  "name": "Karim"
+ },
+ "aki": {
+  "syl": "a-ki",
+  "stage": 5,
+  "why": "k",
+  "name": "Aki"
+ },
+ "väinö": {
+  "syl": "väi-nö",
+  "stage": 8,
+  "why": "ö",
+  "name": "Väinö"
+ },
+ "musti": {
+  "syl": "mus-ti",
+  "stage": 4,
+  "why": "t",
+  "name": "Musti"
+ },
+ "paavo": {
+  "syl": "paa-vo",
+  "stage": 6,
+  "why": "p, v",
+  "name": "Paavo"
+ },
+ "veera": {
+  "syl": "vee-ra",
+  "stage": 6,
+  "why": "v",
+  "name": "Veera"
+ },
+ "eeva": {
+  "syl": "ee-va",
+  "stage": 6,
+  "why": "v",
+  "name": "Eeva"
+ },
+ "vilma": {
+  "syl": "vil-ma",
+  "stage": 6,
+  "why": "v",
+  "name": "Vilma"
+ },
+ "eevi": {
+  "syl": "ee-vi",
+  "stage": 6,
+  "why": "v",
+  "name": "Eevi"
+ },
+ "oliver": {
+  "syl": "o-li-ver",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Oliver"
+ },
+ "hilja": {
+  "syl": "hil-ja",
+  "stage": 7,
+  "why": "h, j",
+  "name": "Hilja"
+ },
+ "juho": {
+  "syl": "ju-ho",
+  "stage": 7,
+  "why": "j, h",
+  "name": "Juho"
+ },
+ "hamid": {
+  "syl": "ha-mid",
+  "stage": 8,
+  "why": "d",
+  "name": "Hamid"
+ },
+ "maija": {
+  "syl": "mai-ja",
+  "stage": 7,
+  "why": "j",
+  "name": "Maija"
+ },
+ "tuomo": {
+  "syl": "tuo-mo",
+  "stage": 7,
+  "why": "dip-ie",
+  "name": "Tuomo"
+ },
+ "jasmin": {
+  "syl": "jas-min",
+  "stage": 7,
+  "why": "j",
+  "name": "Jasmin"
+ },
+ "pyry": {
+  "syl": "py-ry",
+  "stage": 8,
+  "why": "y",
+  "name": "Pyry"
+ },
+ "daniel": {
+  "syl": "da-ni-el",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Daniel"
+ },
+ "aada": {
+  "syl": "aa-da",
+  "stage": 8,
+  "why": "d",
+  "name": "Aada"
+ },
+ "ida": {
+  "syl": "i-da",
+  "stage": 8,
+  "why": "d",
+  "name": "Ida"
+ },
+ "nadja": {
+  "syl": "nad-ja",
+  "stage": 8,
+  "why": "d",
+  "name": "Nadja"
+ },
+ "emma": {
+  "syl": "em-ma",
+  "stage": 9,
+  "why": "double",
+  "name": "Emma"
+ },
+ "milla": {
+  "syl": "mil-la",
+  "stage": 9,
+  "why": "double",
+  "name": "Milla"
+ },
+ "hanna": {
+  "syl": "han-na",
+  "stage": 9,
+  "why": "double",
+  "name": "Hanna"
+ },
+ "ella": {
+  "syl": "el-la",
+  "stage": 9,
+  "why": "double",
+  "name": "Ella"
+ },
+ "nuutti": {
+  "syl": "nuut-ti",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Nuutti"
+ },
+ "mikko": {
+  "syl": "mik-ko",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Mikko"
+ },
+ "otto": {
+  "syl": "ot-to",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Otto"
+ },
+ "aatto": {
+  "syl": "aat-to",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Aatto"
+ },
+ "samira": {
+  "syl": "sa-mi-ra",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Samira"
+ },
+ "amina": {
+  "syl": "a-mi-na",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Amina"
+ },
+ "matilda": {
+  "syl": "ma-til-da",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Matilda"
+ },
+ "emilia": {
+  "syl": "e-mi-li-a",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Emilia"
+ },
+ "aleksi": {
+  "syl": "a-lek-si",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Aleksi"
+ },
+ "leo": {
+  "syl": "le-o",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Leo"
+ },
+ "mio": {
+  "syl": "mi-o",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Mio"
+ },
+ "pia": {
+  "syl": "pi-a",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Pia"
+ },
+ "noa": {
+  "syl": "no-a",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Noa"
+ },
+ "lea": {
+  "syl": "le-a",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Lea"
+ },
+ "inka": {
+  "syl": "in-ka",
+  "stage": 13,
+  "why": "nk",
+  "name": "Inka"
+ },
+ "fatima": {
+  "syl": "fa-ti-ma",
+  "stage": 15,
+  "why": "f",
+  "name": "Fatima"
+ },
+ "sofia": {
+  "syl": "so-fi-a",
+  "stage": 15,
+  "why": "f",
+  "name": "Sofia"
+ },
+ "edvin": {
+  "syl": "ed-vin",
+  "stage": 8,
+  "why": "d",
+  "name": "Edvin"
+ },
+ "bao": {
+  "syl": "ba-o",
+  "stage": 15,
+  "why": "b",
+  "name": "Bao"
+ },
+ "martta": {
+  "syl": "mart-ta",
+  "stage": 16,
+  "why": "coda",
+  "name": "Martta"
+ },
+ "antti": {
+  "syl": "ant-ti",
+  "stage": 16,
+  "why": "coda",
+  "name": "Antti"
+ },
+ "suomi": {
+  "syl": "suo-mi",
+  "stage": 7,
+  "why": "dip-ie",
+  "name": "Suomi"
+ },
+ "helsinki": {
+  "syl": "hel-sin-ki",
+  "stage": 13,
+  "why": "nk",
+  "name": "Helsinki"
+ },
+ "lappi": {
+  "syl": "lap-pi",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Lappi"
+ },
+ "oulu": {
+  "syl": "ou-lu",
+  "stage": 6,
+  "why": "dip-u",
+  "name": "Oulu"
+ },
+ "turku": {
+  "syl": "tur-ku",
+  "stage": 5,
+  "why": "k",
+  "name": "Turku"
+ },
+ "tampere": {
+  "syl": "tam-pe-re",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Tampere"
+ }
+}

@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 867,
+ "count": 893,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -458,7 +458,13 @@
   "sachunterricht/istiden-2": "8010b658022b5c0ecf61891083288b652c19769c",
   "sachunterricht/istiden-3": "e924a39f3c5bed34476bc7471c52d03d9bfaa8ec",
   "sachunterricht/istiden-4": "7f948b1e08d96bbdaf928dd5386cc3df23dcbabd",
+  "sachunterricht/itsenaisyyspaivan-koti": "ec98a41d41304b47ea2b86ea4b9b948b72dd050a",
+  "sachunterricht/itsenaisyyspaivan-koti-linje": "8987488cf49388293eb23c4732d64268e1f9eeff",
+  "sachunterricht/jaanmurtaja": "d1f2856fc1bb1ce1f603e2e1ac4f7ad08ab4e318",
+  "sachunterricht/jaanmurtaja-linje": "2f8535b02e779ca80516a5e62d073569b6884112",
   "sachunterricht/jagd": "5a1cad93ad9f7bddc86ed4227327fe14e55f4cf7",
+  "sachunterricht/juhannuskokko": "83376b38a0f0d1880663123687674104df49bcd3",
+  "sachunterricht/juhannuskokko-linje": "ac502f0318859a227a8473d0e006d10617a8fc0a",
   "sachunterricht/jul-angel": "2ce7a000913f8c8cd5897c28cec753adecf1ed45",
   "sachunterricht/jul-herdar": "bb81b772b3ec131ddbb4a69b7054a3c28b7ea55c",
   "sachunterricht/jul-resan": "f6627a346e721742d40744075c3d5a755f112902",
@@ -466,7 +472,11 @@
   "sachunterricht/jul-visemannen": "e00c16418ddf7130da13c07ee5dc094ec933aa90",
   "sachunterricht/junge-brille": "8e08238d9cf0273d5e52d6f885763f470e9a0b25",
   "sachunterricht/kakaopulver": "7261d7647cb169153d070ea9724fe8e4a9432612",
+  "sachunterricht/kaksi-kynttilaa": "9455143de313035878a838de6871ad2562cd13f1",
+  "sachunterricht/kaksi-kynttilaa-linje": "5d2172d24b52a93cf64c5e3d3afcd5ba6a8959f4",
   "sachunterricht/kantarell": "7359e4777304c020f7bee971a227ce022558a293",
+  "sachunterricht/kantele": "0319a43685136bad5c0781a06325498bf267cbfe",
+  "sachunterricht/kantele-linje": "89f986a30d39e8c40c593a861dcd77df360aced1",
   "sachunterricht/kapsylopnare": "f0b9a80e552193afa946641fd75428406713d937",
   "sachunterricht/karljohan": "3f1f1133697b78482b46ab64ceac3be896cfdca4",
   "sachunterricht/kas-tomaten": "3f912d2aff54a2b2ee5a6d32aaed518aa92ab5af",
@@ -484,6 +494,8 @@
   "sachunterricht/kippa": "8ee60c234ce092f775c1aad6d98326bc7cdf2a79",
   "sachunterricht/kirche": "a78e631752b36475645d03ea65f97e8a97021469",
   "sachunterricht/kiruna-kyrka": "8aa38dd6f97c3450dd066583d839432c73f4a0a5",
+  "sachunterricht/kiuas": "b4769a7155d8338562449cfa59e23d088641d4e8",
+  "sachunterricht/kiuas-linje": "aed060c606d2a43b2fd14d60b44bbd92375e5ef5",
   "sachunterricht/klesmoll-larve": "f8d0f73c4d129d19d5979ae3e2bbfb555f9c4d05",
   "sachunterricht/klette": "5175a2edc9ffaa2f3191c4cc6a7554a05908834e",
   "sachunterricht/koerper-badekleidung": "51f554106b7a6fb857c5ddc5436329ec927e8195",
@@ -526,6 +538,8 @@
   "sachunterricht/lonn": "416032aab9ebae1f33a0070551246862353e2995",
   "sachunterricht/los-tand": "8a7d5ca62d72f9d5d3df62fb879ab660cb61996c",
   "sachunterricht/lovhog": "1cbdf5e102667a5e4fea00f02fee916f65a34dc7",
+  "sachunterricht/loylykiulu": "7aea848d1e2e3daa4352854183dff6c977a55159",
+  "sachunterricht/loylykiulu-linje": "d053f38530fec6c3ec7eaf4838d9034f3cb75906",
   "sachunterricht/luciakrona": "ab59e05c77085b5307c254fe89ea4229308a8e18",
   "sachunterricht/luciatag": "d9c6633d311d95fdb4f30e4a71a7c1932c14eed1",
   "sachunterricht/lussekatt": "029fda5a0b6f0542d17fdafcbeeb40efbd9de976",
@@ -568,6 +582,8 @@
   "sachunterricht/niederrad": "3a8823abc254f99118b4af399f6ecd1f525aec80",
   "sachunterricht/nikolaus": "7ae1fe11b80b047543b888443a4a241efe61e38e",
   "sachunterricht/nordisk-strand": "ff0b196a54f3bf3202e91f85ea9fd01e1d672f61",
+  "sachunterricht/norpan-kuutti": "f5b9800b611bc99e79d602106b539227744765e4",
+  "sachunterricht/norpan-kuutti-linje": "7bbfe780c445c526f5a49c2c2eaba63ea59213af",
   "sachunterricht/norrsken-stuga": "695631131cb758be5259372f97f0ff15897d1bd8",
   "sachunterricht/norsk-flagg": "41fb802065339a6a8e4ee363b12888636a9e0fc7",
   "sachunterricht/notter": "9fd0faa12e7fc412897120d98039d2cd8190ef87",
@@ -625,6 +641,8 @@
   "sachunterricht/radiergummi": "6fda210865ef813aa6b9b85f9543de68c38525c7",
   "sachunterricht/radio": "a25ef1b45eeea9861a03861addce5e520f3ab2ed",
   "sachunterricht/radjur": "fa566628e3a9e1ca45ec74efa9b5fffd9ae50c29",
+  "sachunterricht/rairuoho": "265957072c3374a4d450e9be77f2c032150f8ad4",
+  "sachunterricht/rairuoho-linje": "0a4ad731f198a83eccfc53b5ddaea11d37e12dcc",
   "sachunterricht/ramp": "def5c8fee39d490721971d2c6765f6d660549020",
   "sachunterricht/rassel": "beed3f01cdf3225e24997c422bcaffdf135acdf8",
   "sachunterricht/rathaus": "3adc12e4d29ac6e632da637bc38d509236b32fe9",
@@ -650,9 +668,15 @@
   "sachunterricht/rullstensas": "67537ce554ff4a7d325df9318e42918ea0b53ca8",
   "sachunterricht/ryggsimmare": "36ec288ef1c1da92cc62738dad0d2485e9c3a286",
   "sachunterricht/saeen": "84ec525f75c345eb9197a78b5935a8f647e8f31a",
+  "sachunterricht/saimaannorppa": "73f83a81576a3dd7275aa6aefa68eaf3422abfbd",
+  "sachunterricht/saimaannorppa-linje": "e6e6458b974df3d5c720c08f2dec5d73169ae948",
   "sachunterricht/salz": "8430ff5c40782b33183b2c820c582c6e6edd9652",
   "sachunterricht/samisk-flagg": "095eb2e739cf1a08586ca9e732545d127a20dd84",
   "sachunterricht/sauebjelle": "6eb092ecaf8cbfa8fb217a0c1040d9b4edbe4569",
+  "sachunterricht/sauna": "eb5582a0de0159e89ce6cbaa32182b652f2478cb",
+  "sachunterricht/sauna-linje": "c66e6929dc56f39d6f03d1b42c5338ff75f269f9",
+  "sachunterricht/saunan-lauteet": "7733403b1734673c073c80d8515a5c8b9ea26912",
+  "sachunterricht/saunan-lauteet-linje": "96150950f663bd97c702e5a3ce792f8902e1d6aa",
   "sachunterricht/schafgarbe": "6f5c9e9d5d1fd132e7d247daf904bbfde9a5895c",
   "sachunterricht/schale-reis": "ca6bf6cdda96bf7e7dff14e4990cb437ac8915e6",
   "sachunterricht/schip-in-ijs": "63941901dc98d7ec3fb43cb3264d87ac40e88be6",
@@ -717,6 +741,8 @@
   "sachunterricht/streichhoelzer": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
   "sachunterricht/suchbild-strom": "ace8cc148dfa6d372f973ec5f3fd959af9d78aaa",
   "sachunterricht/sufganiot": "479c3db3a8ad3b641c4f3b1f4eec0bc4e5b9db73",
+  "sachunterricht/suomen-lippu": "39a514c23542c35fd8c8344b02cdf98780465a09",
+  "sachunterricht/suomen-lippu-linje": "3d40a3239e87e7096681965326fbf0d127fab2ed",
   "sachunterricht/suppe": "c87953322ff42328e07ac173f2ec54d944620bb1",
   "sachunterricht/svaneogle": "7aabc5c38d48c2190dc3a32004b2c9c14acdcc6f",
   "sachunterricht/synagoge": "e0e673994bc16a95b412dd971a8c02a595aadaf4",
@@ -3830,12 +3856,54 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/itsenaisyyspaivan-koti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/itsenaisyyspaivan-koti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/jaanmurtaja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/jaanmurtaja-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/jagd": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/juhannuskokko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/juhannuskokko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/jul-angel": {
    "kind": "new",
@@ -3886,12 +3954,40 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kaksi-kynttilaa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kaksi-kynttilaa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/kantarell": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/kantele": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kantele-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/kapsylopnare": {
    "kind": "new",
@@ -4011,6 +4107,20 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/kiuas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kiuas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/klesmoll-larve": {
    "kind": "new",
@@ -4306,6 +4416,20 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/loylykiulu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/loylykiulu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/luciakrona": {
    "kind": "new",
    "vocabKey": null,
@@ -4599,6 +4723,20 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/norpan-kuutti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/norpan-kuutti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/norrsken-stuga": {
    "kind": "new",
@@ -4999,6 +5137,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rairuoho": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/rairuoho-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/ramp": {
    "kind": "new",
    "vocabKey": null,
@@ -5174,6 +5326,20 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/saimaannorppa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saimaannorppa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/salz": {
    "kind": "new",
    "vocabKey": null,
@@ -5194,6 +5360,34 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sauna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sauna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saunan-lauteet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/saunan-lauteet-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/schafgarbe": {
    "kind": "new",
@@ -5642,6 +5836,20 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/suomen-lippu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suomen-lippu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/suppe": {
    "kind": "new",

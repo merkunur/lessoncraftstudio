@@ -4895,7 +4895,8 @@
           "sv": "smabocker",
           "nl": "leesboekjes",
           "fr": "petits-livres",
-          "no": "smaboker"
+          "no": "smaboker",
+          "fi": "minikirjat"
         },
         "name": {
           "en": "Readers",
@@ -4903,7 +4904,8 @@
           "sv": "Småböcker",
           "nl": "Leesboekjes",
           "fr": "Petits livres",
-          "no": "Småbøker"
+          "no": "Småbøker",
+          "fi": "Minikirjat"
         }
       },
       "secret-code": {

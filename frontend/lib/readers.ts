@@ -17,7 +17,7 @@ import { deckAssets } from '@/lib/seo/landing-content';
 import type { TeachNav } from '@/lib/category-nav-data';
 
 /** the languages that can have reader hubs: a page, a link or a sitemap line exists only with hubs.<loc>.json */
-export const READER_HUB_LOCALES = ['en', 'de', 'sv', 'fr', 'nl', 'no'] as const;
+export const READER_HUB_LOCALES = ['en', 'de', 'sv', 'fr', 'nl', 'no', 'fi'] as const;
 
 export interface ReaderPages { book: string; color: string | null; talk: string | null }
 export interface ReaderBook {

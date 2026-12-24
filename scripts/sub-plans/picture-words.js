@@ -12,7 +12,7 @@
  * or written on the board as examples, never as pictures of the page), each with its reason. A script that names the
  * things of one page is a `byPage` text of that page.
  *
- *   node scripts/sub-plans/picture-words.js [--loc=de|sv|fr|nl|no]   lists every finding of the week days (exit 1 when there is one)
+ *   node scripts/sub-plans/picture-words.js [--loc=de|sv|fr|nl|no|fi]   lists every finding of the week days (exit 1 when there is one)
  *   used by gate P4 (scripts/units/gates.js), with a poison in each direction
  */
 'use strict';
@@ -247,17 +247,25 @@ function vocab(loc = 'en') {
     if (!m[1]) continue;
     const forms = [...new Set(m[2].map((f) => f.toLowerCase()).filter(Boolean).map((f) => f.replace(/-/g, ' ')))];
     if (forms.some((f) => L.direction.has(f))) continue;
+    // a language whose nouns inflect (Finnish) adds the case forms of the word to the two forms of the library
+    if (L.inflect) for (const f of L.inflect(forms[0], forms[1])) if (!forms.includes(f)) forms.push(f);
     keyForms.set(m[0], forms);
     for (const f of forms) { if (!formKeys.has(f)) formKeys.set(f, new Set()); formKeys.get(f).add(m[0]); }
   }
   const all = [...formKeys.keys()].filter((f) => f.length >= 3 && !(L.homographs && L.homographs.has(f)) && new RegExp('^' + L.letter + '[' + L.letters + ' ]*' + L.letter + '$').test(f));
+  if (L.inflect) { VOCAB[loc] = { keyForms, formKeys, words: new Set(all) }; return VOCAB[loc]; }   // tens of thousands of forms: looked up word by word, never one long pattern
   const re = new RegExp('(?<!' + L.letter + ')(' + all.sort((a, b) => b.length - a.length).map((f) => f.replace(/ /g, '[- ]')).join('|') + ')(?!' + L.letter + ')', 'g');
   VOCAB[loc] = { keyForms, formKeys, re };
   return VOCAB[loc];
 }
 /** the picture words a text names (lowercased, in their library form) */
 function named(text, loc = 'en') {
-  const { re } = vocab(loc);
+  const { re, words } = vocab(loc);
+  if (words) {
+    const t = String(text).toLowerCase().split(new RegExp('[^' + LANG[loc].letters + ']+')).filter(Boolean), out = new Set();
+    for (let i = 0; i < t.length; i++) for (const n of [3, 2, 1]) { const w = t.slice(i, i + n).join(' '); if (i + n <= t.length && words.has(w)) { out.add(w); i += n - 1; break; } }
+    return [...out];
+  }
   return [...new Set([...String(text).toLowerCase().replace(/’/g, "'").matchAll(re)].map((m) => m[1].replace(/-/g, ' ')))];
 }
 /** every form of the library entries a word belongs to (a page that prints "cups" shows a "cup") */
@@ -267,6 +275,8 @@ function formsOf(w, loc = 'en') {
   for (const k of formKeys.get(w) || []) for (const f of keyForms.get(k)) out.add(f);
   return out;
 }
+/** the basic form of a word (its library singular) in a language whose nouns inflect; the word itself elsewhere */
+const baseOf = (w, loc) => { if (!LANG[loc].inflect) return w; const { keyForms, formKeys } = vocab(loc); const k = [...(formKeys.get(w) || [])][0]; return k ? keyForms.get(k)[0] : w; };
 /** findings for the week days of a packs file: [{ pack, block, point, type, core, word }] */
 function mismatches(packs, pagePictures, loc = 'en') {
   const { keyForms } = vocab(loc);
@@ -280,7 +290,7 @@ function mismatches(packs, pagePictures, loc = 'en') {
     for (const w of [...page.words, ...(L.drawn[b.type] || [])]) for (const f of formsOf(w, loc)) shown.add(f);
     for (const k of page.pictures) { shown.add(k.replace(/-/g, ' ')); for (const f of keyForms.get(k) || []) shown.add(f); }
     const ex = L.examples[b.point] || {};
-    for (const w of named([b.script.say, b.script.first, b.script.stuck].join(' '), loc)) if (!shown.has(w) && !L.generic[w] && !ex[w]) out.push({ ...at, word: w });
+    for (const w of named([b.script.say, b.script.first, b.script.stuck].join(' '), loc)) if (!shown.has(w) && !L.generic[w] && !ex[w] && !(L.inflect && (L.generic[baseOf(w, loc)] || ex[baseOf(w, loc)]))) out.push({ ...at, word: w });
   }
   return out;
 }

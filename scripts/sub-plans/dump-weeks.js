@@ -5,7 +5,7 @@
  * per teaching point the guest teacher's script: each of say / first / stuck once per distinct text, with the
  * worksheet types and pages that get it (a type's own sentences, or one page's picture words). Plain text.
  *
- *   node scripts/sub-plans/dump-weeks.js --loc=en|de|sv|fr|nl|no --out=<file>
+ *   node scripts/sub-plans/dump-weeks.js --loc=en|de|sv|fr|nl|no|fi --out=<file>
  *   --all: also the lessons of the beginning, the middle and the end of the year (nl, 2026-12-22: a review missed them)
  *   (de, Stage F-5: the German week lessons, one Mathe and one Deutsch per week; headed by the guest teacher pages' own
  *   strings, the overview and the class form, which every lesson shares)
@@ -27,6 +27,7 @@ const NAMES = {
   fr: { grade: { K: 'Grande section', 1: 'CP', 2: 'CE1', 3: 'CE2' }, subject: { math: 'Mathématiques', literacy: 'Français', science: 'Questionner le monde', social: 'Questionner le monde: le temps et l’espace' }, head: 'FRENCH WEEK LESSONS (séances de remplacement, one Mathématiques and one Français per school week)' },
   nl: { grade: { K: 'Groep 2', 1: 'Groep 3', 2: 'Groep 4', 3: 'Groep 5' }, subject: { math: 'Rekenen', literacy: 'Taal', science: 'Natuur en techniek', social: 'Mens en samenleving' }, head: 'DUTCH WEEK LESSONS (invallessen, one Rekenen and one Taal per school week)' },
   no: { grade: { K: 'Skolestart', 1: '1. trinn', 2: '2. trinn', 3: '3. trinn' }, subject: { math: 'Matematikk', literacy: 'Norsk', science: 'Naturfag', social: 'Samfunnsfag' }, head: 'NORWEGIAN WEEK LESSONS (vikartimer, one Matematikk and one Norsk per school week)' },
+  fi: { grade: { K: 'Esiopetus', 1: '1. luokka', 2: '2. luokka', 3: '3. luokka' }, subject: { math: 'Matematiikka', literacy: 'Äidinkieli', science: 'Ympäristöoppi', social: 'Yhteiskunta ja katsomusaineet' }, head: 'FINNISH WEEK LESSONS (sijaistunnit, esiopetus sijaistuokiot, one per subject and school week)' },
 };
 const GRADE = NAMES[loc] ? NAMES[loc].grade : loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : loc === 'sv' ? { K: 'Förskoleklass', 1: 'Åk 1', 2: 'Åk 2', 3: 'Åk 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
 const SUBJECT = NAMES[loc] ? NAMES[loc].subject : loc === 'sv' ? { math: 'Matematik', literacy: 'Svenska', science: 'NO', social: 'SO' } : { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
@@ -52,9 +53,9 @@ for (const p of packs) {
   for (const b of p.blocks) {
     const t = b.type + (b.level === 'hard' ? '+' : '');
     // the Swedish NO and SO lessons end with the class together; the page of that block is for children who finish early
-    if (b.spare) L.push('  ' + (loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
-    if (b.pause) L.push((loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);
-    L.push('  ' + (b.spare ? (loc === 'nl' ? 'Extra blad (wie eerder klaar is)' : 'Extra blad (den som blir klar tidigt)') : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
+    if (b.spare) L.push('  ' + (loc === 'nl' ? (b.key === 'morning' ? 'Start met de hele groep ' : 'Samen afsluiten ') : loc === 'fi' ? (b.key === 'morning' ? 'Yhteinen aloitus ' : 'Yhteinen lopetus ') : b.key === 'morning' ? 'Lek i ringen ' : 'Avslutning tillsammans ') + b.minutes + ' min · ' + b.together);
+    if (b.pause) L.push((loc === 'nl' ? '  (na het blad hieronder) Even bewegen · ' : loc === 'fi' ? '  (alla olevan arkin jälkeen) Liikuntatauko · ' : '  (efter bladet nedan) Rörelsepaus · ') + b.pause);
+    L.push('  ' + (b.spare ? (loc === 'nl' ? 'Extra blad (wie eerder klaar is)' : loc === 'fi' ? 'Lisäarkki (nopeille)' : 'Extra blad (den som blir klar tidigt)') : ui['block_' + b.key] + ' ' + b.minutes + ' min') + ' · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);
     if (!byPoint.has(b.point)) byPoint.set(b.point, { say: new Map(), first: new Map(), stuck: new Map() });
     const P = byPoint.get(b.point);
     for (const k of ['say', 'first', 'stuck']) { const m = P[k]; if (!m.has(b.script[k])) m.set(b.script[k], new Set()); m.get(b.script[k]).add(t + ' ' + b.core); }

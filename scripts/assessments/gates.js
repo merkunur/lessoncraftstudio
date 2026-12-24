@@ -532,13 +532,14 @@ function run(d) {
   return fails;
 }
 
-// (2026-12-21) the wording rules of French, Dutch and Norwegian, each proved in its own words: an official test named, the
+// (2026-12-21) the wording rules of French, Dutch and Norwegian (24 December: Finnish), each proved in its own words: an official test named, the
 // word free, a claim to be standardized, an honest sentence taken out, a missing string; and, with an empty file of checks
 // of the year and of placement checks, their honest sentences, the entry words and the stop rule
 const WORD_POISONS = {
   fr: { official: ' Elle prépare aux évaluations nationales de CP.', free: ' C\'est gratuit.', claim: ' Cette évaluation est standardisée.', plain: 'Cette évaluation porte sur les leçons de la séquence.' },
   nl: { official: ' De toets bereidt voor op de Cito-toets.', free: ' Gratis.', claim: ' De toets is gestandaardiseerd.', plain: 'Deze toets hoort bij de lessen van het blok.' },
   no: { official: ' Den forbereder elevene på kartleggingsprøven.', free: ' Helt gratis.', claim: ' Kartleggingen er standardisert.', plain: 'Denne kartleggingen hører til øktene i emnet.' },
+  fi: { official: ' Kartoitus valmistaa ALLU-testiin.', free: ' Ilmaiseksi.', claim: ' Kartoitus on standardoitu.', plain: 'Tämä kartoitus kuuluu jakson oppitunteihin.' },
 };
 const emptyYear = (L) => { L.year = L.year || []; L.placement = L.placement || []; L.unitTasks = L.unitTasks || {}; L.plans = L.plans || []; L.blueprint = L.blueprint || { checks: [], rulings: {} }; L.placeBlueprint = L.placeBlueprint || { checks: [] }; };
 const wordPoisons = Object.entries(WORD_POISONS).flatMap(([loc, W]) => [

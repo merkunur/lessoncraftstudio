@@ -1,0 +1,82 @@
+'use strict';
+/**
+ * Finnish: the lists of the picture-word rule (scripts/sub-plans/picture-words.js, 2026-12-24). A script of a week
+ * lesson names only things its page shows. A Finnish noun of the picture library found in a script is allowed without
+ * the page when it is one of these (write every word here in its basic form, the nominative singular):
+ *   direction  a library word that is also a word of the directions (what to draw, where to write, people, actions)
+ *   generic    a thing of the classroom or the body, with the reason
+ *   examples   point id → word → reason: the example words of a point's rule, said or written on the board
+ *   drawn      worksheet type → the things the type draws itself (not library pictures), read from its pages
+ *   homographs forms that are mostly not the picture ("kuusi" = six, "viittaa" = raises a hand)
+ * The Finnish team fills `examples` and `drawn` while it writes the scripts. Never widen `direction` to silence a
+ * finding about a picture.
+ *
+ * FINNISH INFLECTS: the library knows "omena" and "omenat", a script says "omenaa", "omenan", "omenoita". `inflect`
+ * makes the case forms from the two forms of the library: the weak stem is the plural without its t (kuppi, kupit → kupi-n,
+ * kupi-ssa), the strong stem is the singular. It makes some forms that no Finn says; they never stand in a script, so
+ * they do no harm. Not found: a possessive suffix ("omenasi"), a clitic ("omenakin") and a compound the library lacks.
+ */
+const generic = (list) => Object.fromEntries(list.map((w) => [w, 'the classroom or the body']));
+
+/** the case forms of a noun from its two library forms (both lowercased) → [] of further forms */
+function inflect(sg, pl) {
+  if (!sg || !pl || !/t$/.test(pl) || sg === pl) return [];
+  const out = new Set();
+  const add = (stem, ends) => { for (const e of ends) out.add(stem + e); };
+  const weak = pl.slice(0, -1);
+  const last = sg.slice(-1), v = weak.slice(-1);
+  add(weak, ['n', 'ssa', 'ssä', 'sta', 'stä', 'lla', 'llä', 'lta', 'ltä', 'lle', 'ksi', 'tta', 'ttä', 'ineen']);
+  if (/[aeiouyäö]$/.test(sg)) {
+    if (/nen$/.test(sg)) {                                         // hevonen, hevoset
+      const s = weak.slice(0, -1);
+      add(s, ['ta', 'tä', 'ena', 'enä', 'een', 'ia', 'iä', 'ina', 'inä', 'ten', 'ien', 'iin', 'issa', 'issä', 'ista', 'istä', 'illa', 'illä', 'ilta', 'iltä', 'ille', 'iksi']);
+    } else if (last === 'e') {                                      // herne, herneet
+      const s = weak.slice(0, -1);
+      add(sg, ['tta', 'ttä']); add(weak, ['seen', 'na', 'nä']);
+      add(s, ['ita', 'itä', 'iden', 'itten', 'isiin', 'issa', 'issä', 'ista', 'istä', 'illa', 'illä', 'ilta', 'iltä', 'ille', 'iksi', 'ina', 'inä']);
+    } else {
+      add(sg, ['a', 'ä', 'ta', 'tä', 'na', 'nä', last + 'n', 'h' + last + 'n']);
+      const many = (s, w) => { add(s, ['ja', 'jä', 'ita', 'itä', 'jen', 'iden', 'ihin', 'ina', 'inä']); add(w, ['issa', 'issä', 'ista', 'istä', 'illa', 'illä', 'ilta', 'iltä', 'ille', 'iksi']); };
+      const s = sg.slice(0, -1), w = weak.slice(0, -1);
+      if (/[oöuy]/.test(last)) many(sg, weak);                      // talo, talot
+      if (last === 'a') { many(s + 'o', w + 'o'); add(s, ['ia', 'ien', 'iin', 'ina']); add(w, ['issa', 'ista', 'illa', 'ilta', 'ille', 'iksi']); }
+      if (last === 'ä') { many(s + 'ö', w + 'ö'); add(s, ['iä', 'ien', 'iin', 'inä']); add(w, ['issä', 'istä', 'illä', 'iltä', 'ille', 'iksi']); }
+      if (last === 'i' && v === 'i') { many(s + 'e', w + 'e'); add(s, ['ien']); }                       // kuppi, kupit
+      if (last === 'i' && v === 'e') {                                                                   // kivi, kivet; käsi, kädet; lumi
+        const strong = /si$/.test(sg) ? sg.slice(0, -2) + (/nsi$/.test(sg) ? 't' : 't') : s;             // käsi → kät-, kansi → kant-
+        const cons = s.replace(/(.)$/, (m) => (m === 'm' ? 'n' : m === 'v' ? 'v' : m));                  // lumi → lun-ta, veri → ver-ta
+        add(s, ['iä', 'ia', 'ien', 'iin', 'inä', 'ina']); add(strong, ['een', 'enä', 'ena', 'tä', 'ta']); add(cons, ['ta', 'tä']); add(sg, ['ä', 'a']);
+        add(w, ['issa', 'issä', 'ista', 'istä', 'illa', 'illä', 'ilta', 'iltä', 'ille', 'iksi']);
+        if (/si$/.test(sg)) add(sg.slice(0, -2), ['ttä', 'tta']);
+      }
+    }
+  } else {                                                          // porras, portaat; kananmunakas; avain, avaimet; kynnys, kynnykset
+    add(sg, ['ta', 'tä']); add(weak, ['en', 'seen', 'na', 'nä']);
+    const s = weak.slice(0, -1);
+    add(s, ['ia', 'iä', 'ita', 'itä', 'ien', 'iden', 'iin', 'isiin', 'issa', 'issä', 'ista', 'istä', 'illa', 'illä', 'ilta', 'iltä', 'ille', 'iksi', 'ina', 'inä']);
+  }
+  out.delete(sg); out.delete(pl);
+  return [...out];
+}
+
+module.exports = {
+  letter: '[a-zäöåéšž]',
+  letters: 'a-zäöåéšž',
+  inflect,
+  generic: generic(['taulu', 'liitutaulu', 'paperi', 'arkki', 'kynä', 'lyijykynä', 'värikynä', 'väriliitu', 'liitu', 'tussi', 'kumi', 'pyyhekumi', 'kirja', 'vihko', 'tuoli', 'pulpetti', 'pöytä', 'ovi', 'ikkuna', 'kello', 'kalenteri',
+    'viivain', 'viivoitin', 'sakset', 'liima', 'kirjahylly', 'reppu', 'koulureppu', 'penaali', 'käsi', 'sormi', 'peukalo', 'suu', 'huuli', 'hammas', 'kieli', 'silmä', 'korva', 'nenä', 'leuka', 'käsivarsi', 'polvi', 'pää', 'keho', 'jalka',
+    'palikka', 'rakennuspalikka']),
+  direction: new Set(['ympyrä', 'puoliympyrä', 'neliö', 'vinoneliö', 'suorakulmio', 'kolmio', 'suunnikas', 'puolisuunnikas', 'viisikulmio', 'kuusikulmio', 'seitsenkulmio', 'kahdeksankulmio', 'kuutio', 'sylinteri', 'pyramidi', 'kartio',
+    'suorakulmainen särmiö', 'pallo', 'laatikko', 'kortti', 'kortit', 'merkki', 'risti', 'palapeli', 'noppa', 'domino', 'polku', 'portaat', 'hylly', 'vaaka', 'lämpömittari', 'peili', 'avain', 'kompassi', 'kartta', 'lippu', 'juna', 'talo', 'puu',
+    'kasvi', 'lehti', 'kivi', 'vesi', 'jää', 'maa', 'valo', 'ruoka', 'lahja', 'tähti', 'sydän', 'luu', 'kasvot', 'hiukset', 'perhe', 'vauva', 'poika', 'tyttö', 'lapsi', 'sisko', 'veli', 'äiti', 'isä', 'isoäiti', 'isoisä', 'opettaja', 'oppilas',
+    // library entries that are verbs of the directions or months, seasons and feasts
+    'lukea', 'juoda', 'syödä', 'hypätä', 'juosta', 'istua', 'kävellä', 'nukkua', 'seistä', 'leikkiä', 'laulaminen', 'mars', 'syksy', 'joulu', 'pääsiäinen']),
+  // kuulla = to hear (kuu), kokeilla = to try, kokeissa = in experiments (kokki), haista = smell! (hai), viittaa = raises a hand (viitta),
+  // kannusta = encourage! (kannu), valaista = to light (valas), kuutta/kuuteen = six, aitoja = genuine (aita), keinua = to swing
+  // keksiä = to make up, etsivät = who look for, voin = I can, joista = of which (joki), satojen = of the hundreds (sato), lasta = the child
+  homographs: new Set(['kuusi', 'keksi', 'keksiä', 'kirjoita', 'etsivät', 'liimaa', 'voi', 'voin', 'voit', 'voita', 'joissa', 'joista', 'joilla', 'joille', 'joihin', 'joiden', 'joiksi', 'joina', 'satoja', 'satojen', 'satoihin', 'sadoissa', 'sadoista',
+    'lasta', 'hain', 'laskin', 'luistin', 'päällä', 'päälle', 'päältä', 'päässä', 'päästä', 'vuorella',
+    'kuulla', 'kuutta', 'kuuteen', 'kuutena', 'kokeilla', 'kokeissa', 'kokeista', 'kokeille', 'kokeilta', 'kokeiksi', 'haista', 'viittaa', 'kannusta', 'valaista', 'aitoja', 'aitojen', 'keinua']),
+  examples: {},
+  drawn: {},
+};

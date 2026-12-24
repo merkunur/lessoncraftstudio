@@ -459,5 +459,10 @@
     "full": "Kokonaisten kuvien jäljentäminen harjoittaa rauhallista kynänkäyttöä, pitkiä yhtenäisiä vetoja ja tarkkaa katsomista: hyvä pohja kirjoittamiselle.",
     "short": "Hienomotoriikkaa ja kynänkäyttöä kokonaisilla kuvilla",
     "levelSetShort": "Hienomotoriikkaa ja kynänkäyttöä kuvien avulla"
+  },
+  "readers": {
+    "full": "Pieni kirja, jonka lapsi osaa lukea itse, tuo lukemisen iloa: jokainen sana luetaan tavu tavulta opituilla kirjaimilla, tai se on tuttu sana tai kuvasana, jonka sanotte ensin yhdessä.",
+    "short": "Pieni kirja, jonka lapsi taittaa, lukee itse ja vie kotiin.",
+    "levelSetShort": "Pieni kirja, jonka lapsi taittaa, lukee itse ja vie kotiin."
   }
 }

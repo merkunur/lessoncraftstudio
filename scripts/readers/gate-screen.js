@@ -41,6 +41,8 @@ function bookFor(man) {
   if (!b) throw new Error('no book "' + man.unit + '" in books.' + loc + '.js');
   // a Dutch book from before the capitals are taught prints its cover in small letters (coverLines): the screen must too
   if (loc === 'nl' && b.coverLines) return { ...b, title: norm(b.coverLines).replace(/ \| /g, ' ') };
+  // a Finnish book prints its pages in syllables («Kis-sa hyp-pää.») up to the vaihe or taso its gate names: the screen must too
+  if (loc === 'fi') { const g = require('./gate.fi.js'); return { ...b, pages: b.pages.map(g.syllables(b, require('./lexicon.fi.json')).text) }; }
   return b;
 }
 

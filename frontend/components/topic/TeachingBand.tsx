@@ -10,6 +10,7 @@
  * visitor came for must stay near; the list of what the plan gives is shown from tablet width up.
  */
 import type { TopicTeaching } from '@/lib/topic-teaching';
+import { lessonWordOf } from '@/lib/units';
 
 const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? `{${k}}`));
 const link = 'font-semibold text-[#0F5A4F] underline underline-offset-4 hover:text-[#14322D]';
@@ -56,7 +57,7 @@ export default function TeachingBand({ locale, data }: { locale: string; data: T
             <ul className="mt-2 grid">
               {data.lessons.map((l) => (
                 <li key={l.unitSlug + l.lesson}>
-                  <a className={`${link} ${tap}`} href={`/${locale}/units/${l.unitSlug}#lesson-${l.lesson}`}>{fill(unitUi.lessonWord, { n: l.lesson })}: {l.lessonTitle}</a>
+                  <a className={`${link} ${tap}`} href={`/${locale}/units/${l.unitSlug}#lesson-${l.lesson}`}>{fill(lessonWordOf(unitUi, l.grade), { n: l.lesson })}: {l.lessonTitle}</a>
                   <span className="ml-2 text-[0.9375rem] text-[#3D4F49] max-md:hidden">{l.gradeLabel} · {l.unitTitle}</span>
                 </li>
               ))}

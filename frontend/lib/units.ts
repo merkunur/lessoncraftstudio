@@ -167,7 +167,9 @@ export async function listedUnits(locale: string): Promise<{ live: boolean; unit
 export const GRADE_ORDER = ['P', 'K', '1', '2', '3', '4', '5'];
 export const SUBJECT_ORDER = ['math', 'literacy', 'sachunterricht', 'science', 'social', 'health', 'arts', 'thinking', 'sel', 'theme'];
 
-export interface UnitRef { slug: string; title: string; lesson: number; lessonTitle: string }
+export interface UnitRef { slug: string; title: string; grade: string; lesson: number; lessonTitle: string }
+/** "Lesson 3" in the word of the grade: a preschool class has its own (Finnish Tuokio, not Oppitunti) */
+export const lessonWordOf = (ui: UnitUi, grade: string): string => ui[`lessonWord_${grade}`] || ui.lessonWord;
 /**
  * The LIVE units that use a page of the site, for the "Part of the unit" block on that page (a worksheet landing or
  * an activity page). A pilot unit is linked from nowhere, so it never appears here.
@@ -177,7 +179,7 @@ async function unitRefs(locale: string, test: (l: UnitLesson) => boolean): Promi
   for (const u of await getUnits(locale)) {
     if (u.status !== 'live') continue;
     const l = u.lessons.find(test);
-    if (l) out.push({ slug: u.slug, title: u.title, lesson: l.n, lessonTitle: l.title });
+    if (l) out.push({ slug: u.slug, title: u.title, grade: u.grade, lesson: l.n, lessonTitle: l.title });
   }
   return out;
 }

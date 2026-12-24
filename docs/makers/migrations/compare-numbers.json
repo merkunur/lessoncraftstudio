@@ -27,5 +27,24 @@
   "kind": "content-fix",
   "note": "A word or a sentence on this page was corrected after a review by teachers.",
   "date": "2026-11-18"
+ },
+ {
+  "at": "1675e03d9819",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "G1-114",
+   "G1-135",
+   "G1-136",
+   "G1-137",
+   "G2-219",
+   "G2-220",
+   "G3-325",
+   "K-008",
+   "K-009",
+   "K-010"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
  }
 ]

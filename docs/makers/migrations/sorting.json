@@ -1,0 +1,25 @@
+[
+ {
+  "at": "97de529373c9",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "G1-160",
+   "G1-207",
+   "G1-485",
+   "K-042",
+   "K-203",
+   "K-206",
+   "K-210",
+   "K-212",
+   "K-213",
+   "K-235",
+   "K-240",
+   "K-264",
+   "K-472",
+   "K-511"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
+ }
+]

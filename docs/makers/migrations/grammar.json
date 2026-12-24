@@ -41,5 +41,26 @@
   "kind": "content-fix",
   "note": "A word or a sentence on this page was corrected after a review by teachers.",
   "date": "2026-11-18"
+ },
+ {
+  "at": "165ca390d3fa",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "G1-293",
+   "G1-300",
+   "G1-352",
+   "G1-371",
+   "G1-372",
+   "G2-275",
+   "G2-285",
+   "G2-286",
+   "G2-287",
+   "G2-353",
+   "G2-354",
+   "G2-355"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
  }
 ]

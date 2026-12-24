@@ -69,5 +69,34 @@
   "kind": "content-fix",
   "note": "A picture on this page was replaced after a review by teachers: it could be read as another word.",
   "date": "2026-11-19"
+ },
+ {
+  "at": "9cfb06ae9db1",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "G1-312",
+   "G1-313",
+   "G1-314",
+   "G1-380",
+   "G1-392",
+   "G1-393",
+   "G1-394",
+   "G1-493",
+   "G1-495",
+   "G2-372",
+   "K-221",
+   "K-226",
+   "K-227",
+   "K-228",
+   "K-233",
+   "K-234",
+   "K-318",
+   "K-329",
+   "K-330",
+   "K-378"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
  }
 ]

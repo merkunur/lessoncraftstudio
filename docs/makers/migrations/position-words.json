@@ -42,5 +42,21 @@
   "kind": "content-fix",
   "note": "Each new version of this page now asks something different.",
   "date": "2026-11-18"
+ },
+ {
+  "at": "21413255322d",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "K-065",
+   "K-066",
+   "K-067",
+   "K-546",
+   "K-547",
+   "K-548",
+   "K-549"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
  }
 ]

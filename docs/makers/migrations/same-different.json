@@ -8,5 +8,28 @@
   "kind": "content-fix",
   "note": "A word or a sentence on this page was corrected after a review by teachers.",
   "date": "2026-11-18"
+ },
+ {
+  "at": "1cad5f757085",
+  "atData": "0a75cd398db9",
+  "templates": [
+   "K-039",
+   "K-043",
+   "K-044",
+   "K-057",
+   "K-058",
+   "K-061",
+   "K-062",
+   "K-063",
+   "K-069",
+   "K-078",
+   "K-080",
+   "K-469",
+   "K-470",
+   "K-508"
+  ],
+  "kind": "content-fix",
+  "note": "A word, a sentence or a picture on this page was corrected after a review by teachers.",
+  "date": "2026-12-24"
  }
 ]

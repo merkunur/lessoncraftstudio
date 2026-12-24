@@ -277,7 +277,12 @@ module.exports = {
     let sc, m, out, lastMissing = [];
     for (let a = 0; a < 24; a++) {   // (mazes 13-24: the pass that may move or shrink a drawing, lib/hm-scene.js relax)
       ({ sc, m } = mazeFor(scene, rng, 12, locale));
-      out = sc.maze.gen === 'strands' ? composeStrands(sc, m, { key, screen: !!(ctx && ctx.interactive) }) : sc.maze.gen === 'hex' ? composeHex(sc, m, { key }) : composeScene(sc, m, { key, rnd: rng.next, screen: !!(ctx && ctx.interactive), relax: a >= 12 });
+      const compose = (relax) => sc.maze.gen === 'strands' ? composeStrands(sc, m, { key, screen: !!(ctx && ctx.interactive) }) : sc.maze.gen === 'hex' ? composeHex(sc, m, { key }) : composeScene(sc, m, { key, rnd: rng.next, screen: !!(ctx && ctx.interactive), relax });
+      out = compose(a >= 12);
+      // a pinned maker page never searches: its maze was measured fast, but a hero or goal redrawn wider since then (December
+      // 2026) is cut by the frame in every maze, so the page hunted through 12 more mazes (up to 7 minutes in a browser,
+      // 2026-12-24). The pinned maze is dressed again at once with the pass that moves or shrinks a drawing
+      if (pin && a < 12 && out.missing.length) { const again = compose(true); if (!again.missing.length) out = again; }
       if (!out.missing.length) break;
       lastMissing = out.missing;
     }

@@ -4604,7 +4604,7 @@
      "point": "K:healthy-food",
      "type": "K-203",
      "title": "Everyday Foods and Sometimes Foods",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
+     "instruction": "Do we eat or drink it every day or only sometimes? Draw a line to the right box.",
      "core": "science-sort-k203",
      "hard": "science-sort-hard-k203-7",
      "easy": "science-sort-easy-k203-2",
@@ -6224,7 +6224,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-421",
      "title": "Round and Round",
-     "instruction": "Start at each dot and trace round and round, like the letter o.",
+     "instruction": "Start at each dot and trace around and around, like the letter o.",
      "core": "picture-tracing-k421",
      "hard": "picture-tracing-hard-k421-12",
      "easy": "picture-tracing-easy-k421-2",
@@ -6873,7 +6873,7 @@
      "point": "K:healthy-food",
      "type": "K-203",
      "title": "Everyday Foods and Sometimes Foods",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
+     "instruction": "Do we eat or drink it every day or only sometimes? Draw a line to the right box.",
      "core": "science-sort-k203-3",
      "hard": "science-sort-hard-k203-8",
      "easy": "science-sort-easy-k203-3",
@@ -11529,7 +11529,7 @@
      "core": "sound-boxes-beach-g1312-4",
      "script": {
       "say": "\"Say the word for each picture slowly, like a turtle. Write one sound in each box, starting on the left. If the word has fewer sounds than boxes, leave the last boxes empty.\"",
-      "first": "Name the pictures together: fish, chair, sailboat, seagull, hat, bucket. Do \"fish\" on the board: say f-i-sh, one finger for each sound, and write one sound in each box: sh is one sound. Leave the boxes you do not need empty.",
+      "first": "Name the pictures together: shovel, sailboat, seagull, hat, bucket, dolphin. Do \"hat\" on the board: say h-a-t, one finger for each sound, and write one sound in each box. In \"shovel\", sh is one sound and goes in one box. Leave the boxes you do not need empty.",
       "stuck": "Have the child say the word slowly and push a finger forward for each sound. Two letters that make one sound, such as sh, go in one box together. A child who fills every box, whether the word needs them all or not, is spelling letter by letter and not listening for sounds; say the word together again and tap one box for each sound."
      }
     },
@@ -18661,7 +18661,7 @@
      "title": "Write About the Picture: What You See",
      "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
      "core": "picture-writing-household-bw-g2299-4",
-     "hard": "picture-writing-hard-sea-life-bw-2-g2299-2",
+     "hard": "picture-writing-hard-clothing-g2299-3",
      "easy": "picture-writing-easy-apparel-bw-g2299-2",
      "script": {
       "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
@@ -18674,8 +18674,8 @@
      "minutes": 15,
      "point": "1:mental-math-to-100",
      "type": "G1-558",
-     "title": "Add and Subtract Tens",
-     "instruction": "Take away the tens in your head. Only the tens change. Write the answer in the box.",
+     "title": "Subtract Tens",
+     "instruction": "Take away tens in your head. Only the tens change. Write the answer in the box.",
      "core": "mental-math-g1558",
      "hard": "mental-math-hard-g1558-11",
      "easy": "mental-math-easy-g1558-6",
@@ -20481,7 +20481,7 @@
      "title": "Write About the Picture: What You See",
      "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
      "core": "picture-writing-accessories-g2299-3",
-     "hard": "picture-writing-hard-clothing-g2299-3",
+     "hard": "picture-writing-hard-fruits-g2299-5",
      "easy": "picture-writing-easy-spring-g2299-3",
      "script": {
       "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
@@ -23361,7 +23361,7 @@
      "point": "2:day-and-night",
      "type": "G2-368",
      "title": "Why Do We Have Day and Night?",
-     "instruction": "Look where the Sun is. At each numbered pin, is it day or night? Circle the word in the table.",
+     "instruction": "Look where the Sun is. Is it day or night at each number? Circle the word in the table.",
      "core": "earth-and-space-g2368",
      "script": {
       "say": "\"Look where the Sun is. The side of Earth that faces the Sun has day; the other side has night. At each numbered pin, is it day or night? Circle the word in the table.\"",
@@ -26566,7 +26566,7 @@
      "title": "Write About the Picture: What You See",
      "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
      "core": "picture-writing-food-bw-g2299-2",
-     "hard": "picture-writing-hard-sea-life-bw-2-g2299-2",
+     "hard": "picture-writing-hard-clothing-g2299-3",
      "easy": "picture-writing-easy-apparel-bw-g2299-2",
      "script": {
       "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
@@ -29119,7 +29119,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-424",
      "title": "Bakery Swirls",
-     "instruction": "Trace the spirals and loops round and round.",
+     "instruction": "Trace the spirals and loops around and around.",
      "core": "picture-tracing-easy-k424-2",
      "use": "class",
      "script": {
@@ -29514,7 +29514,7 @@
      "point": "K:healthy-food",
      "type": "K-203",
      "title": "Everyday Foods and Sometimes Foods",
-     "instruction": "Draw a line from each picture to the group it belongs to.",
+     "instruction": "Do we eat or drink it every day or only sometimes? Draw a line to the right box.",
      "core": "science-sort-easy-k203-3",
      "use": "show",
      "script": {
@@ -30544,7 +30544,7 @@
      "point": "K:pre-writing-strokes",
      "type": "K-419",
      "title": "My First Tracing: The Turtle",
-     "instruction": "Start at the dot. Trace the big picture slowly, all the way round.",
+     "instruction": "Start at the dot. Trace the big picture slowly, all the way around.",
      "core": "picture-tracing-easy-k419-6",
      "use": "class",
      "script": {

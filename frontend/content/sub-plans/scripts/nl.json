@@ -1058,8 +1058,8 @@
    "stuck": "Laat het kind bij elke rechthoek een keersom schrijven: rijen keer hokjes in een rij. Daarna vergelijkt het de antwoorden."
   },
   "3:same-perimeter": {
-   "say": "“Stel je voor dat elke rechthoek een tuin is met een hek eromheen. Hoe lang is het hek vooraan? Welke andere tuin heeft een hek dat precies even lang is? Omcirkel hem.”",
-   "first": "Teken op het bord een rechthoek van 4 bij 2 en een vierkant van 3 bij 3 hokjes. Loop allebei rond: twaalf en twaalf. “Een andere tuin, een even lang hek.” Doe daarna samen de eerste opgave.",
+   "say": "“Ga met je vinger één keer rond de eerste rechthoek en tel de randjes. Dat is de omtrek. Welke andere rechthoek heeft precies dezelfde omtrek? Omcirkel hem.”",
+   "first": "Teken op het bord een rechthoek van 4 bij 2 en een vierkant van 3 bij 3 hokjes. Loop allebei rond: twaalf en twaalf. “Een andere rechthoek, dezelfde omtrek.” Doe daarna samen de eerste opgave.",
    "stuck": "Laat het kind bij elke zijde het aantal randen schrijven en de vier getallen optellen. Pas op: het gaat om de rand, niet om de hokjes binnenin."
   },
   "3:scaled-graphs": {
@@ -2227,7 +2227,7 @@
   },
   "1:syllables-split": {
    "say": "“Zeg het woord bij het plaatje en klap de stukjes. Teken onder elk stukje dat je hoort een boogje.”",
-   "first": "Klap “tafel” en schrijf tafel op het bord. Teken een boogje onder ta en een boogje onder fel. Doe het eerste woord van het blad samen. Er staan ook woorden van één stukje tussen, zoals kam: die krijgen één boogje.",
+   "first": "Klap “tafel” en schrijf tafel op het bord. Teken een boogje onder ta en een boogje onder fel. Doe het eerste woord van het blad samen. Er staan ook woorden van één stukje tussen, zoals pen: die krijgen één boogje.",
    "stuck": "Het kind klapt en zegt bij elke klap alleen dat stukje: “ko”, “nijn”. Daarna wijst het aan waar het eerste stukje ophoudt.",
    "byType": {
     "G1-326": {
@@ -2242,7 +2242,7 @@
     },
     "G1-305": {
      "say": "“Zeg het woord bij het plaatje en klap de stukjes. Teken onder elk stukje dat je hoort een boogje.”",
-     "first": "Klap “tafel” en schrijf tafel op het bord. Teken een boogje onder ta en een boogje onder fel. Doe het eerste woord van het blad samen. Er staan ook woorden van één stukje tussen, zoals kam: die krijgen één boogje.",
+     "first": "Klap “tafel” en schrijf tafel op het bord. Teken een boogje onder ta en een boogje onder fel. Doe het eerste woord van het blad samen. Er staan ook woorden van één stukje tussen, zoals pen: die krijgen één boogje.",
      "stuck": "Het kind klapt en zegt bij elke klap alleen dat stukje: “ko”, “nijn”. Daarna wijst het aan waar het eerste stukje ophoudt."
     },
     "G1-327": {
@@ -3807,12 +3807,12 @@
   },
   "K:fruit-vegetable": {
    "say": "“Is het fruit of is het groente? Trek van elk plaatje een lijn naar de goede bak.”",
-   "first": "Lees de twee woorden op de bakken voor: fruit en groenten. Vraag wie er vandaag fruit bij zich heeft. Noem samen de plaatjes en doe het eerste samen.",
+   "first": "Lees de twee woorden op de bakken voor: fruit en groente. Vraag wie er vandaag fruit bij zich heeft. Noem samen de plaatjes en doe het eerste samen.",
    "stuck": "Vraag: “Eet je het als tussendoortje of bij het warme eten?” Dat helpt meestal. Weet niemand het, zeg het dan gewoon.",
    "byType": {
     "K-202": {
      "say": "“Is het fruit of is het groente? Trek van elk plaatje een lijn naar de goede bak.”",
-     "first": "Lees de twee woorden op de bakken voor: fruit en groenten. Vraag wie er vandaag fruit bij zich heeft. Noem samen de plaatjes en doe het eerste samen.",
+     "first": "Lees de twee woorden op de bakken voor: fruit en groente. Vraag wie er vandaag fruit bij zich heeft. Noem samen de plaatjes en doe het eerste samen.",
      "stuck": "Vraag: “Eet je het als tussendoortje of bij het warme eten?” Dat helpt meestal. Weet niemand het, zeg het dan gewoon."
     },
     "G1-763": {

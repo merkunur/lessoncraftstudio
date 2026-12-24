@@ -3131,3 +3131,17 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - TRAP: a renewal list made by hand misses waves. `P/publish/rewgap2.js` compares each live PDF's date with the change of its printed instruction: 318 pages in five languages had been missed (108 of wave w10 in Norwegian), and 48 with an old moose/nest/peach drawing; all built and in the queue.
 - English footer gone from 1,316 checks (de sv no); standards pages: the codes come from the American Common Core, said so in 10 languages; arrow glyph of our own in checks.
 - Dutch live check: 10,502 + 5,236 checks, 0 failed; French 9,625, 0 failed.
+
+## 2026-12-24 — ROUND 23 (the four languages closed: Swedish, French, Norwegian, Dutch; the one maker release)
+
+- Readers: 300 live in each of sv, fr, no, nl (en 303, de 300); 806 books renewed in place, their shelves rebuilt.
+- About 14,000 older pages renewed in place (corrected words, pictures, typeface, directions). New titles and descriptions: sv 20,244, fr 22,814, no 15,997, nl 22,621, de 20,864. All guides and substitute lessons of the four languages built again (868 guides, 2,493 lessons), then en and de.
+- Lessons and plans now name a worksheet with the title the sheet prints (`sheetTitle` in units/assemble.js, `page-names.js` for copies with a title of their own; before, 300 lessons used an older or a search title).
+- Goal links open the lesson's own school year (French 587 → 2,120 links). Norwegian goal headings name the subject.
+- "Made with …" under every live worksheet page is in the page's language (197,000 pages, `publish-cli/localize-deck-footer.js`).
+- The one maker release is live: 59 makers (data `0a75cd398db9`), 0 templates lost, 38 gained, corrections recorded for 48 makers. A maze page that took up to 7 minutes in a browser now takes seconds. The student page of the makers (`build-play.js`, last built 1 November) was built again: "Assign to my class", maker names in the language. `MAKER-RELEASE.md` had missed that step: run it in every maker release.
+- TRAP: a batch of 16 December hid ten topic-backed pages from search (de 8, fr 1, it 1); the mark is sticky. Restored. Compare `indexable` before and after every in-place wave.
+- TRAP: a renewed page keeps its old heading; a changed sheet title needs the title run too (`P/h1type.js` compares per type). The "tails" step of `/root/chain.sh` once put old titles back in every language; it now touches only the languages given.
+- TRAP: the stored page copies must be newer than the live pages before plans are assembled (`P/stale.js`); count the teacher files per id before each upload (45 English files had never been built).
+- About 75 teacher pages of checks no longer spill a row or two onto a page of their own (`build-teacher-pages.js`, all six languages); 14 Norwegian headings start with a capital letter.
+- Held: 15 pages about Sami life and minorities, until a member of the group has read them.

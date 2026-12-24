@@ -35,6 +35,8 @@ const TITLE_CONFIG = require('../../publish-cli/seo-title-config.json');
 const { buildInteractive } = require('./interactive-runtime.js');
 const { insertShareRow } = require('./deck-share.js');
 const svHead = require('../lib/sv-head.js');
+// (2026-12-24) the credit line of the web page in the language of the page (the live pages: publish-cli/localize-deck-footer.js)
+const MADE_WITH = { sv: 'Skapat med', fr: 'Créé avec', no: 'Laget med', nl: 'Gemaakt met', de: 'Erstellt mit', da: 'Lavet med', it: 'Creato con', es: 'Hecho con', pt: 'Feito com', fi: 'Tehty palvelussa' };
 const locHead = require('../lib/locale-head.js');   // fr, nl, no
 const deHead = require('../lib/de-head.js');   // de: title and description
 
@@ -295,7 +297,7 @@ function buildDeckHtml(o) {
     '  </div>',
     '</aside>',
     buildSuggestionsStrip(),
-    '<footer class="lcs-footer">Made with <a href="https://www.lessoncraftstudio.com">LessonCraftStudio.com</a></footer>',
+    '<footer class="lcs-footer">' + (MADE_WITH[locale] || 'Made with') + ' <a href="https://www.lessoncraftstudio.com">LessonCraftStudio.com</a></footer>',
     (ia ? ia.script : null),
     '</body>',
     '</html>',

@@ -3068,7 +3068,7 @@
   "ui": {
    "observeLine": "Del {part}: Finne, se nøye og sette navn. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Finne, se nøye og sette navn",
-   "tpObsPart": "finne, se nøye og sette navn",
+   "tpObsPart": "Finne, se nøye og sette navn",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven finner noe i skogen, ser nøye på det og forteller hva det er. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -3159,7 +3159,7 @@
   "ui": {
    "observeLine": "Del {part}: Gjøre grønnsaker klare til suppe. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Gjøre grønnsaker klare til suppe",
-   "tpObsPart": "gjøre grønnsaker klare til suppe",
+   "tpObsPart": "Gjøre grønnsaker klare til suppe",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven vasker, skreller og deler en grønnsak og forteller underveis. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -3250,7 +3250,7 @@
   "ui": {
    "observeLine": "Del {part}: Gjette, prøve og fortelle. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Gjette, prøve og fortelle",
-   "tpObsPart": "gjette, prøve og fortelle",
+   "tpObsPart": "Gjette, prøve og fortelle",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven undersøker om noe løser seg i vann. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -3341,7 +3341,7 @@
   "ui": {
    "observeLine": "Del {part}: Bygge et tårn som står. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Bygge et tårn som står",
-   "tpObsPart": "bygge et tårn som står",
+   "tpObsPart": "Bygge et tårn som står",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven bygger, prøver og gjør tårnet stødigere. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -3432,7 +3432,7 @@
   "ui": {
    "observeLine": "Del {part}: Mene noe og høre på en annen. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Mene noe og høre på en annen",
-   "tpObsPart": "mene noe og høre på en annen",
+   "tpObsPart": "Mene noe og høre på en annen",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven sier sin mening, gir en grunn og svarer på det den andre sier. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -3523,7 +3523,7 @@
   "ui": {
    "observeLine": "Del {part}: Følge og fortelle en rute. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Følge og fortelle en rute",
-   "tpObsPart": "følge og fortelle en rute",
+   "tpObsPart": "Følge og fortelle en rute",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven går en rute med himmelretninger på et rutenett og forteller veien tilbake. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 2. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -4638,7 +4638,7 @@
   "ui": {
    "observeLine": "Del {part}: Gjøre et rettferdig forsøk. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Gjøre et rettferdig forsøk",
-   "tpObsPart": "gjøre et rettferdig forsøk",
+   "tpObsPart": "Gjøre et rettferdig forsøk",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven planlegger et forsøk med en bil og en planke, måler og sier hva hen fant ut. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -4729,7 +4729,7 @@
   "ui": {
    "observeLine": "Del {part}: Vise førstehjelp. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Vise førstehjelp",
-   "tpObsPart": "vise førstehjelp",
+   "tpObsPart": "Vise førstehjelp",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven hjelper en bamse som har skadet seg, og forteller hva hen gjør. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -4820,7 +4820,7 @@
   "ui": {
    "observeLine": "Del {part}: Lage og prøve en strømkrets. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Lage og prøve en strømkrets",
-   "tpObsPart": "lage og prøve en strømkrets",
+   "tpObsPart": "Lage og prøve en strømkrets",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven kobler et lite batteri, en pære og ledninger og undersøker om noe leder strøm. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -4911,7 +4911,7 @@
   "ui": {
    "observeLine": "Del {part}: Sortere avfall fra matlaging. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Sortere avfall fra matlaging",
-   "tpObsPart": "sortere avfall fra matlaging",
+   "tpObsPart": "Sortere avfall fra matlaging",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven sorterer det som er igjen etter matlagingen, og sier hva som kunne ha vært spist. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -5002,7 +5002,7 @@
   "ui": {
    "observeLine": "Del {part}: Løse en uenighet. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Løse en uenighet",
-   "tpObsPart": "løse en uenighet",
+   "tpObsPart": "Løse en uenighet",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: to elever spiller en uenighet som er funnet på, og finner en løsning. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -5093,7 +5093,7 @@
   "ui": {
    "observeLine": "Del {part}: Finne veien med kompass. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Finne veien med kompass",
-   "tpObsPart": "finne veien med kompass",
+   "tpObsPart": "Finne veien med kompass",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven bruker et kompass i skolegården og går en rute med himmelretninger. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -5184,7 +5184,7 @@
   "ui": {
    "observeLine": "Del {part}: Tenke gjennom et dilemma. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Tenke gjennom et dilemma",
-   "tpObsPart": "tenke gjennom et dilemma",
+   "tpObsPart": "Tenke gjennom et dilemma",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven finner grunner for begge valgene i et dilemma og velger med en grunn. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."
@@ -5275,7 +5275,7 @@
   "ui": {
    "observeLine": "Del {part}: Sjekke en sykkel. Læreren ser og hører på og bruker vurderingsskjemaet på lærersidene ({n} kriterier, 0 til 2 poeng på hvert).",
    "obsScoreTitle": "Slik vurderer du: Sjekke en sykkel",
-   "tpObsPart": "sjekke en sykkel",
+   "tpObsPart": "Sjekke en sykkel",
    "tpObsGridKey": "Dette ser og hører du etter, 0, 1 eller 2 poeng på hvert: {list}.",
    "tpObsLead": "I denne delen er det ingenting å sette ring rundt: eleven sjekker en sykkel og sier om den er klar til bruk. Gi 0, 1 eller 2 poeng for hvert kriterium: nivået som ligner mest på det du ser og hører. Eksemplene kommer fra 3. trinn. Vurder versjon A og B på samme måte.",
    "tpHow3Observe": "Vurder den siste delen mens eleven holder på, med skjemaet på disse sidene: 0, 1 eller 2 poeng for hvert kriterium."

@@ -91,24 +91,48 @@ export async function listedCurriculumPages(locale: string): Promise<{ live: boo
 export const groupAnchor = (s: string) => 'area-' + s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const codeAnchor = (code: string) => 'code-' + code.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+/** the school years a page is for, in the letters a unit uses (M5, the French grande section, is a K unit) */
+const pageYears = (p: CurriculumPageData): string[] => ([] as string[]).concat(p.grade || []).flatMap((g) => String(g).split(',')).flatMap((g) => {
+  const [a, b] = g.trim().split('-');
+  if (b && /^\d+$/.test(a) && /^\d+$/.test(b)) return Array.from({ length: Number(b) - Number(a) + 1 }, (_, i) => String(Number(a) + i));
+  return [a === 'M5' ? 'K' : a];
+});
+
 /**
  * Where an objective is on the LIVE curriculum pages of a language, by what a unit page shows for it ("Common Core
  * K.CC.A.1"): the label on a unit page links to the line of the checklist (PLAN Part 6: no crawlable filter
  * parameter, a plain link). A pilot page is linked from nowhere.
+ * `grade`: the unit's school year. One heading can stand on the page of every year (French "Les objets techniques"):
+ * the pages of the unit's own year come first (2026-12-23; before, a CE2 lesson could open the CP page).
  */
-export async function curriculumCodeLinks(locale: string): Promise<Record<string, string>> {
+export async function curriculumCodeLinks(locale: string, grade?: string): Promise<Record<string, string>> {
   const out: Record<string, string> = {};
-  for (const p of await getCurriculumPages(locale)) {
-    if (p.status !== 'live') continue;
+  const live = (await getCurriculumPages(locale)).filter((p) => p.status === 'live');
+  const own = grade ? live.filter((p) => pageYears(p).includes(String(grade))) : [];
+  for (const p of [...own, ...live.filter((x) => !own.includes(x))]) {
+    const put = (k: string, hash: string) => { if (!out[k]) out[k] = `/${locale}/curriculum/${p.slug}#${hash}`; };
     for (const g of p.groups) for (const it of g.items) {
-      // a page of parts is found by the title a unit page shows ("Bildungsstandards (KMK) · Zahlen und Operationen")
-      const k = p.mode === 'parts' ? `${p.frameworkShort} · ${it.title}` : `${p.frameworkShort} ${it.code}`;
-      if (!out[k]) out[k] = `/${locale}/curriculum/${p.slug}#${p.mode === 'parts' ? it.key : codeAnchor(it.code)}`;
+      if (p.mode !== 'parts') { put(`${p.frameworkShort} ${it.code}`, codeAnchor(it.code)); continue; }
+      // a page of parts is found by the title a unit page shows ("Bildungsstandards (KMK) · Zahlen und Operationen"),
+      // or by the whole path of the heading ("Grandeurs et mesures › Les longueurs")
+      if (!it.title || !it.key) continue;
+      put(`${p.frameworkShort} · ${it.title}`, it.key);
+      put(`${p.frameworkShort} · ${g.title} › ${it.title}`, it.key);
     }
     // a unit page may name a whole area of the document: it links to the area's place on the page
-    if (p.mode === 'parts') for (const g of p.groups) { const k = `${p.frameworkShort} · ${g.title}`; if (!out[k]) out[k] = `/${locale}/curriculum/${p.slug}#${groupAnchor(g.title)}`; }
+    if (p.mode === 'parts') for (const g of p.groups) put(`${p.frameworkShort} · ${g.title}`, groupAnchor(g.title));
   }
   return out;
+}
+
+/** the link of a heading without a code: the heading itself, else the nearest heading above it that stands on a page */
+export function titleLink(links: Record<string, string>, framework: string, title: string): string | undefined {
+  const path = title.split(' › ');
+  for (let n = path.length; n > 0; n--) {
+    const hit = links[`${framework} · ${path.slice(0, n).join(' › ')}`];
+    if (hit) return hit;
+  }
+  return undefined;
 }
 
 /** the pages of one framework and subject, in the order of the grades: the sets the hub and the "more" list show */

@@ -390,7 +390,7 @@ module.exports = {
       },
       byPage: {
         'sound-boxes-toys-g1312-3': { first: 'Name the pictures together: blocks, swing, cards, boat, rocket, shovel. Do "boat" on the board: say b-oa-t, one finger for each sound, and write one sound in each box: oa is one sound. Leave the boxes you do not need empty.' },
-        'sound-boxes-beach-g1312-4': { first: 'Name the pictures together: fish, chair, sailboat, seagull, hat, bucket. Do "fish" on the board: say f-i-sh, one finger for each sound, and write one sound in each box: sh is one sound. Leave the boxes you do not need empty.' },
+        'sound-boxes-beach-g1312-4': { first: 'Name the pictures together: shovel, sailboat, seagull, hat, bucket, dolphin. Do "hat" on the board: say h-a-t, one finger for each sound, and write one sound in each box. In "shovel", sh is one sound and goes in one box. Leave the boxes you do not need empty.' },
         'sound-boxes-camping-g1312-5': { first: 'Name the pictures together: hat, raccoon, boots, grill, bear, vest. Do "hat" on the board: say h-a-t, one finger for each sound, and write one sound in each box. Leave the boxes you do not need empty.' },
       },
     },

@@ -35,7 +35,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 2. trinn",
+       "title": "Kompetansemål i matematikk etter 2. trinn",
        "key": "part-mat-2",
        "state": "taught",
        "counts": {
@@ -800,7 +800,7 @@
       },
       {
        "code": "",
-       "title": "Kompetansemål etter 3. trinn",
+       "title": "Kompetansemål i matematikk etter 3. trinn",
        "key": "part-mat-3",
        "state": "taught",
        "counts": {
@@ -1060,7 +1060,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 2. trinn",
+       "title": "Kompetansemål i norsk etter 2. trinn",
        "key": "part-nor-2",
        "state": "taught",
        "counts": {
@@ -1957,7 +1957,7 @@
       },
       {
        "code": "",
-       "title": "Kompetansemål etter 4. trinn",
+       "title": "Kompetansemål i norsk etter 4. trinn",
        "key": "part-nor-4",
        "state": "taught",
        "counts": {
@@ -2968,7 +2968,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 2. trinn",
+       "title": "Kompetansemål i naturfag etter 2. trinn",
        "key": "part-nat-2",
        "state": "taught",
        "counts": {
@@ -3284,7 +3284,7 @@
       },
       {
        "code": "",
-       "title": "Kompetansemål etter 4. trinn",
+       "title": "Kompetansemål i naturfag etter 4. trinn",
        "key": "part-nat-4",
        "state": "taught",
        "counts": {
@@ -3549,7 +3549,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 2. trinn",
+       "title": "Kompetansemål i samfunnsfag etter 2. trinn",
        "key": "part-saf-2",
        "state": "taught",
        "counts": {
@@ -3816,7 +3816,7 @@
       },
       {
        "code": "",
-       "title": "Kompetansemål etter 4. trinn",
+       "title": "Kompetansemål i samfunnsfag etter 4. trinn",
        "key": "part-saf-4",
        "state": "taught",
        "counts": {
@@ -4079,7 +4079,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 4. trinn",
+       "title": "Kompetansemål i KRLE etter 4. trinn",
        "key": "part-krl-4",
        "state": "taught",
        "counts": {
@@ -4424,7 +4424,7 @@
      "items": [
       {
        "code": "",
-       "title": "Kompetansemål etter 4. trinn",
+       "title": "Kompetansemål i mat og helse etter 4. trinn",
        "key": "part-mhe-4",
        "state": "taught",
        "counts": {

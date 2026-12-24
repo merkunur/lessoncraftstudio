@@ -628,7 +628,7 @@
       },
       {
        "type": "G1-427",
-       "title": "Rechenlabyrinth 1. Klasse: Verliebte Zahlen",
+       "title": "Tritt nur auf Aufgaben mit dem Ergebnis 10",
        "core": "labyrinth-raetsel-g1427",
        "easy": "labyrinth-raetsel-leicht-g1427-2",
        "hard": "labyrinth-raetsel-schwer-g1427-8",
@@ -2754,7 +2754,7 @@
      "paper": [
       {
        "type": "G1-139",
-       "title": "Würfel für Würfel",
+       "title": "Kästchen für Kästchen",
        "core": "messen-formen-g1139",
        "easy": "messen-leicht-fahrzeuge-g1139",
        "hard": "messen-schwer-fahrzeuge-g1139",
@@ -2781,7 +2781,7 @@
      },
      "exit": {
       "slug": "messen-tiere-g1139",
-      "title": "Würfel für Würfel"
+      "title": "Kästchen für Kästchen"
      },
      "maker": {
       "id": "measurement",
@@ -3991,7 +3991,7 @@
       },
       {
        "type": "G2-393",
-       "title": "Rechenlabyrinth 2. Klasse: Plus und Minus bis 100",
+       "title": "Bring dem Kran seine Zahl",
        "core": "labyrinth-raetsel-g2393",
        "easy": "labyrinth-raetsel-leicht-g2393-2",
        "hard": "labyrinth-raetsel-schwer-g2393-6",
@@ -5128,7 +5128,7 @@
       },
       {
        "type": "G3-301",
-       "title": "Große Punktefelder",
+       "title": "Große Bilderfelder",
        "core": "einmaleins-formen-g3301",
        "easy": "einmaleins-leicht-zootiere-g3301",
        "hard": "einmaleins-schwer-krankenhaus-g3301"
@@ -6212,7 +6212,7 @@
       },
       {
        "type": "G2-248",
-       "title": "Das Spiegelbild finden",
+       "title": "Das symmetrische Bild finden",
        "core": "geometrie-fruchte-g2248",
        "easy": "geometrie-leicht-fruchte-g2248",
        "hard": "geometrie-schwer-fruchte-g2248"
@@ -6261,7 +6261,7 @@
      "paper": [
       {
        "type": "G1-432",
-       "title": "Symmetrische Bilder nachspuren: Die andere Hälfte",
+       "title": "Die andere Hälfte",
        "core": "bilder-nachspuren-g1432",
        "easy": "bilder-nachspuren-leicht-g1432-2",
        "hard": "bilder-nachspuren-schwer-g1432-12",
@@ -6281,7 +6281,7 @@
      },
      "exit": {
       "slug": "bilder-nachspuren-g1432-7",
-      "title": "Symmetrische Bilder nachspuren: Die andere Hälfte"
+      "title": "Die andere Hälfte"
      },
      "maker": {
       "id": "picture-tracing",
@@ -7065,7 +7065,7 @@
      "paper": [
       {
        "type": "G3-630",
-       "title": "Halbschriftlich addieren: den Rechenweg erklären",
+       "title": "Halbschriftlich addieren: den Rechenweg aufschreiben und erklären",
        "core": "zahlenstrahl-g3630",
        "easy": "zahlenstrahl-leicht-g3630-6",
        "hard": "zahlenstrahl-schwer-g3630-11"
@@ -7079,7 +7079,7 @@
      },
      "exit": {
       "slug": "zahlenstrahl-g3630-2",
-      "title": "Halbschriftlich addieren: den Rechenweg erklären"
+      "title": "Halbschriftlich addieren: den Rechenweg aufschreiben und erklären"
      },
      "note": {
       "mistake": "Manche rechnen Stellenwerte extra (300 + 100, 50 + 60, 1 + 2): Das ist ein richtiger Weg, passt aber nicht zu den Sprüngen am Rechenstrich; lass die Aufgabe dann noch einmal schrittweise ab der ersten Zahl rechnen. Beim Übergang rechnen viele 451 + 60 = 4111 oder 411. Die Erklärung nennt oft nur das Ergebnis.",
@@ -8654,7 +8654,7 @@
      "paper": [
       {
        "type": "G3-640",
-       "title": "Mit Komma schreiben: Euro und Cent, Meter und Zentimeter",
+       "title": "Mit Komma schreiben: Geld und Längen",
        "core": "rechnen-mit-geld-g3640",
        "easy": "rechnen-mit-geld-leicht-g3640-6",
        "hard": "rechnen-mit-geld-schwer-g3640-11"
@@ -8667,7 +8667,7 @@
      },
      "exit": {
       "slug": "rechnen-mit-geld-g3640-2",
-      "title": "Mit Komma schreiben: Euro und Cent, Meter und Zentimeter"
+      "title": "Mit Komma schreiben: Geld und Längen"
      },
      "note": {
       "mistake": "Viele schreiben 4 € 5 ct als 4,5 € oder 4,50 €, 506 cm als 5,6 m und 5,06 m als 56 cm. Beim Maßband lesen manche die beschriftete Zahl vor dem Pfeil statt der Stelle des Pfeils ab.",
@@ -12101,6 +12101,12 @@
      "exit": {
       "slug": "reimwoerter-g1309-2-and",
       "title": "Reimwörter: Reimen und schreiben"
+     },
+     "maker": {
+      "id": "rhyming",
+      "name": "Reimwörter",
+      "slug": "reimwoerter-arbeitsblaetter-erstellen",
+      "template": "G1-309"
      },
      "note": {
       "mistake": "Die Kinder wählen ein Bild, das mit demselben Laut anfängt (Haus und Hund), oder eines, das zum ersten Bild gehört (Hund und Katze). Steht das erste Wort gedruckt da, schreiben sie sein Ende ab und verlassen sich darauf, dass Reimwörter gleich geschrieben werden.",
@@ -23202,7 +23208,7 @@
      "paper": [
       {
        "type": "G1-207",
-       "title": "Lebensmittel nach Gruppen sortieren",
+       "title": "Lebensmittelgruppen",
        "core": "sachunterricht-sortieren-g1207",
        "easy": "sachunterricht-sortieren-leicht-g1207-2",
        "hard": "sachunterricht-sortieren-schwer-g1207-7"
@@ -23211,7 +23217,7 @@
      "routine": "Ihr spielt Kaufladen: Vier Regalbretter oder Kisten tragen die Schilder Obst, Gemüse, Getreide und Fleisch, Fisch, Eier. Du packst einen Einkaufskorb aus (echtes Obst und Gemüse, eine Packung Haferflocken, Brot, ein Ei, leere Verpackungen von Wurst und Fisch). Die Kinder räumen jedes Stück ins richtige Regal und sagen, warum. Frag vorher nach Allergien; gegessen wird nichts.",
      "exit": {
       "slug": "sachunterricht-sortieren-g1207-2",
-      "title": "Lebensmittel nach Gruppen sortieren"
+      "title": "Lebensmittelgruppen"
      },
      "maker": {
       "id": "sorting",
@@ -25128,7 +25134,7 @@
      "paper": [
       {
        "type": "G2-612",
-       "title": "Sonne, Hitze und Kälte: Was schützt uns?",
+       "title": "Sonne, Hitze und Kälte",
        "core": "hygiene-und-koerperpflege-g2612",
        "easy": "hygiene-und-koerperpflege-leicht-g2612-6",
        "hard": "hygiene-und-koerperpflege-schwer-g2612-11"
@@ -25137,7 +25143,7 @@
      "routine": "Ihr macht einen Versuch mit UV-Perlen: Jedes Kind fädelt drei weiße UV-Perlen auf einen Faden. Ihr geht an einem bewölkten Tag hinaus: Die Perlen färben sich trotzdem. Eine Perle cremt ihr dick mit Sonnencreme ein, eine legt ihr in den Schatten: Was ändert sich? Daraus sprecht ihr die Regel: Die Sonne wirkt auch durch Wolken. Nicht in die Sonne schauen.",
      "exit": {
       "slug": "hygiene-und-koerperpflege-g2612-2",
-      "title": "Sonne, Hitze und Kälte: Was schützt uns?"
+      "title": "Sonne, Hitze und Kälte"
      },
      "note": {
       "mistake": "Kinder meinen, an einem kühlen oder bewölkten Tag brauche man keine Sonnencreme. Sie ziehen nur eine Linie je Wetter, obwohl manches bei mehreren Wettern schützt. An die Trinkflasche denken sie nur im Sommer.",
@@ -25299,7 +25305,7 @@
       },
       {
        "type": "K-213",
-       "title": "Berufe und ihre Werkzeuge",
+       "title": "Berufe: Wer braucht was?",
        "core": "sachunterricht-zuordnen-k213",
        "easy": "sachunterricht-zuordnen-leicht-k213-2",
        "hard": "sachunterricht-zuordnen-schwer-k213-7"
@@ -25371,7 +25377,7 @@
      "paper": [
       {
        "type": "G1-667",
-       "title": "Arbeiten und Geld verdienen",
+       "title": "Arbeit und Geld",
        "core": "sachunterricht-zuordnen-g1667",
        "easy": "sachunterricht-zuordnen-leicht-g1667-2",
        "hard": "sachunterricht-zuordnen-schwer-g1667-7"
@@ -25401,7 +25407,7 @@
      "paper": [
       {
        "type": "G2-611",
-       "title": "Stopp, nachdenken, entscheiden: Helm und Schwimmweste",
+       "title": "Helm und Schwimmweste",
        "core": "hygiene-und-koerperpflege-g2611",
        "easy": "hygiene-und-koerperpflege-leicht-g2611-5",
        "hard": "hygiene-und-koerperpflege-schwer-g2611-7"
@@ -25410,7 +25416,7 @@
      "routine": "Du bringst einen Fahrradhelm und eine Schwimmweste mit. Ihr macht den Helm-Check an einem Kind: Der Helm sitzt waagerecht, zwei Finger breit über den Augenbrauen, die Riemen bilden unter den Ohren ein V, der Kinnriemen ist geschlossen, ein Finger passt darunter. Dann probiert ein Kind die Schwimmweste an. Zum Schluss spielt ihr Ampel: rot heißt Stopp, gelb nachdenken, grün entscheiden.",
      "exit": {
       "slug": "hygiene-und-koerperpflege-g2611-2",
-      "title": "Stopp, nachdenken, entscheiden: Helm und Schwimmweste"
+      "title": "Helm und Schwimmweste"
      },
      "note": {
       "mistake": "Kinder meinen, der Helm am Lenker reiche, oder sie tragen ihn mit offenem Kinnriemen weit hinten auf dem Kopf. Am Wasser fühlen sie sich sicher, weil sie schwimmen können. Auf dem Gehweg vergessen sie Ausfahrten.",
@@ -26656,7 +26662,7 @@
      "paper": [
       {
        "type": "G2-901",
-       "title": "Bauwerke mit Geschichte: Burg, Stadtmauer und Mühle",
+       "title": "Bauwerke mit Geschichte",
        "core": "karten-und-himmelsrichtungen-g2901",
        "easy": "karten-und-himmelsrichtungen-leicht-g2901-2",
        "hard": "karten-und-himmelsrichtungen-schwer-g2901-3"
@@ -27205,7 +27211,7 @@
     {
      "n": 5,
      "point": "2:forest-species-hunt",
-     "title": "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+     "title": "Artensuche im Wald: Beobachtungsblatt mit Bildschlüssel",
      "objective": "Die Kinder suchen im Wald Arten nach einem Bildschlüssel, ordnen sie als Baum, andere Pflanze, Tier oder Pilz ein und halten fest, wovon sie am meisten gefunden haben.",
      "standards": [
       {
@@ -30000,7 +30006,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Was wiegt mehr?",
+       "title": "Schwer oder leicht?",
        "core": "messen-fruchte-k038",
        "easy": "messen-leicht-fruchte-k038",
        "hard": "messen-schwer-fruchte-k038",
@@ -30011,11 +30017,11 @@
      "screen": {
       "kind": "page",
       "slug": "messen-waldtiere-k038-2",
-      "title": "Was wiegt mehr?"
+      "title": "Schwer oder leicht?"
      },
      "exit": {
       "slug": "messen-tiere-k038",
-      "title": "Was wiegt mehr?"
+      "title": "Schwer oder leicht?"
      },
      "maker": {
       "id": "measurement",
@@ -30090,7 +30096,7 @@
       },
       {
        "type": "G1-139",
-       "title": "Würfel für Würfel",
+       "title": "Kästchen für Kästchen",
        "core": "messen-formen-g1139",
        "easy": "messen-leicht-fahrzeuge-g1139",
        "hard": "messen-schwer-fahrzeuge-g1139",
@@ -31816,7 +31822,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum",
+       "title": "Hilf dem Igel zum Apfelbaum",
        "core": "labyrinth-raetsel-k405",
        "easy": "labyrinth-raetsel-leicht-k405-2",
        "hard": "labyrinth-raetsel-schwer-k405-24",
@@ -31825,7 +31831,7 @@
       },
       {
        "type": "K-406",
-       "title": "Mein erstes Labyrinth: Kita und Vorschule",
+       "title": "Hilf dem Hund zum Ball",
        "core": "labyrinth-raetsel-k406",
        "easy": "labyrinth-raetsel-leicht-k406-2",
        "hard": "labyrinth-raetsel-schwer-k406-10",
@@ -31837,11 +31843,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrinth-raetsel-k405-14",
-      "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum"
+      "title": "Hilf dem Igel zum Apfelbaum"
      },
      "exit": {
       "slug": "labyrinth-raetsel-k405-13",
-      "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum"
+      "title": "Hilf dem Igel zum Apfelbaum"
      },
      "maker": {
       "id": "mazes",
@@ -32023,7 +32029,7 @@
      "paper": [
       {
        "type": "G1-420",
-       "title": "Großes Labyrinth-Rätsel 1. Klasse: Dschungel",
+       "title": "Hilf dem Orang-Utan zur Bananenstaude",
        "core": "labyrinth-raetsel-g1420",
        "easy": "labyrinth-raetsel-leicht-g1420-2",
        "hard": "labyrinth-raetsel-schwer-g1420-10",
@@ -32032,7 +32038,7 @@
       },
       {
        "type": "G1-421",
-       "title": "Labyrinth unter der Erde: Ameisengänge",
+       "title": "Hilf der Ameise zu ihrer Himbeere",
        "core": "labyrinth-raetsel-g1421",
        "easy": "labyrinth-raetsel-leicht-g1421-2",
        "hard": "labyrinth-raetsel-schwer-g1421-8",
@@ -32043,11 +32049,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrinth-raetsel-g1420-7",
-      "title": "Großes Labyrinth-Rätsel 1. Klasse: Dschungel"
+      "title": "Hilf dem Orang-Utan zur Bananenstaude"
      },
      "exit": {
       "slug": "labyrinth-raetsel-g1420-6",
-      "title": "Großes Labyrinth-Rätsel 1. Klasse: Dschungel"
+      "title": "Hilf dem Orang-Utan zur Bananenstaude"
      },
      "maker": {
       "id": "mazes",
@@ -32078,7 +32084,7 @@
      "paper": [
       {
        "type": "G1-423",
-       "title": "Verflixte Schnüre: Wem gehört der Drachen?",
+       "title": "Wem gehört der Drachen?",
        "core": "labyrinth-raetsel-g1423",
        "easy": "labyrinth-raetsel-leicht-g1423-2",
        "hard": "labyrinth-raetsel-schwer-g1423-8",
@@ -32087,7 +32093,7 @@
       },
       {
        "type": "G1-425",
-       "title": "Labyrinth: Weiche den Walrossen aus",
+       "title": "Bring den Eisbären sicher nach Hause",
        "core": "labyrinth-raetsel-g1425",
        "easy": "labyrinth-raetsel-leicht-g1425-2",
        "hard": "labyrinth-raetsel-schwer-g1425-10",
@@ -32100,11 +32106,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrinth-raetsel-g1423-6",
-      "title": "Verflixte Schnüre: Wem gehört der Drachen?"
+      "title": "Wem gehört der Drachen?"
      },
      "exit": {
       "slug": "labyrinth-raetsel-g1423-5",
-      "title": "Verflixte Schnüre: Wem gehört der Drachen?"
+      "title": "Wem gehört der Drachen?"
      },
      "maker": {
       "id": "mazes",
@@ -32291,7 +32297,7 @@
      "paper": [
       {
        "type": "G1-422",
-       "title": "Stadt-Labyrinth: Finde den kürzesten Weg",
+       "title": "Der kürzeste Weg zum grünen Auto",
        "core": "labyrinth-raetsel-g1422",
        "easy": "labyrinth-raetsel-leicht-g1422-2",
        "hard": "labyrinth-raetsel-schwer-g1422-8",
@@ -32304,11 +32310,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrinth-raetsel-g1422-6",
-      "title": "Stadt-Labyrinth: Finde den kürzesten Weg"
+      "title": "Der kürzeste Weg zum grünen Auto"
      },
      "exit": {
       "slug": "labyrinth-raetsel-g1422-5",
-      "title": "Stadt-Labyrinth: Finde den kürzesten Weg"
+      "title": "Der kürzeste Weg zum grünen Auto"
      },
      "maker": {
       "id": "mazes",
@@ -32391,7 +32397,7 @@
      "paper": [
       {
        "type": "G2-319",
-       "title": "Logicals: Drei Hinweise, eine Lösung",
+       "title": "Logicals: drei Hinweise, eine Lösung",
        "core": "logicals-haustiere-g2319",
        "easy": "logicals-leicht-bauernhoftiere-g2319",
        "hard": "logicals-schwer-bauernhoftiere-g2319-12",
@@ -32414,7 +32420,7 @@
      },
      "exit": {
       "slug": "logicals-bauernhoftiere-g2319-7",
-      "title": "Logicals: Drei Hinweise, eine Lösung"
+      "title": "Logicals: drei Hinweise, eine Lösung"
      },
      "maker": {
       "id": "logic-puzzles",
@@ -32641,6 +32647,12 @@
      "exit": {
       "slug": "logicals-fahrzeuge-g3379-2",
       "title": "Logicals mit zwei Merkmalen"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Logikrätsel",
+      "slug": "logikraetsel-arbeitsblaetter-erstellen",
+      "template": "G3-379"
      },
      "note": {
       "mistake": "Die Kinder füllen eine Tabelle und vergessen die anderen. Ein Verbindungshinweis („Wer den Apfel hat, hat auch die Schildkröte“) wird nur in einer Tabelle eingetragen, obwohl er in der Tabelle der beiden Bildgruppen einen Haken setzt.",
@@ -32907,7 +32919,7 @@
       },
       {
        "type": "K-426",
-       "title": "Feinmotorik Vorschule: Wo fange ich an? Bilder auf der Treppe",
+       "title": "Wo fange ich an?",
        "core": "bilder-nachspuren-k426",
        "easy": "bilder-nachspuren-leicht-k426-2",
        "hard": "bilder-nachspuren-schwer-k426-12",
@@ -32956,7 +32968,7 @@
       },
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-k422",
        "easy": "bilder-nachspuren-leicht-k422-2",
        "hard": "bilder-nachspuren-schwer-k422-12",
@@ -33006,7 +33018,7 @@
       },
       {
        "type": "K-423",
-       "title": "Bilder nachspuren im Zickzack: Gewitter über dem Zeltlager",
+       "title": "Gewitter über dem Zeltlager",
        "core": "bilder-nachspuren-k423",
        "easy": "bilder-nachspuren-leicht-k423-2",
        "hard": "bilder-nachspuren-schwer-k423-12",
@@ -33056,7 +33068,7 @@
       },
       {
        "type": "K-431",
-       "title": "Sommer am Meer: Wellen, Boot und Strand nachspuren",
+       "title": "Eine Postkarte vom Meer",
        "core": "bilder-nachspuren-k431",
        "easy": "bilder-nachspuren-leicht-k431-2",
        "hard": "bilder-nachspuren-schwer-k431-12",
@@ -34000,7 +34012,7 @@
      "paper": [
       {
        "type": "K-421",
-       "title": "Bilder nachfahren für die Kleinen: Immer rundherum wie beim o",
+       "title": "Immer rundherum",
        "core": "bilder-nachspuren-k421",
        "easy": "bilder-nachspuren-leicht-k421-2",
        "hard": "bilder-nachspuren-schwer-k421-12",
@@ -34008,7 +34020,7 @@
       },
       {
        "type": "K-424",
-       "title": "Kringel und Spiralen nachspuren: Die Kringel-Galerie",
+       "title": "Die Kringel-Galerie",
        "core": "bilder-nachspuren-k424",
        "easy": "bilder-nachspuren-leicht-k424-2",
        "hard": "bilder-nachspuren-schwer-k424-12",
@@ -34019,7 +34031,7 @@
      "routine": "Rührt in einer großen Schüssel mit einem Kochlöffel Teig oder Wasser: immer rundherum. Dann malen die Kinder mit beiden Armen große Kreise in die Luft, mit Kreide auf den Boden und zuletzt mit dem Finger auf den Tisch. Zum Schluss rollt ihr Knete zu langen Würsten und legt sie zu Schnecken.",
      "exit": {
       "slug": "bilder-nachspuren-k421-7",
-      "title": "Bilder nachfahren für die Kleinen: Immer rundherum wie beim o"
+      "title": "Immer rundherum"
      },
      "maker": {
       "id": "picture-tracing",
@@ -34107,7 +34119,7 @@
       },
       {
        "type": "K-430",
-       "title": "Formen nachspuren: Eine Rakete aus Kreisen, Quadraten und Dreiecken",
+       "title": "Die Formen-Rakete",
        "core": "bilder-nachspuren-k430",
        "easy": "bilder-nachspuren-leicht-k430-2",
        "hard": "bilder-nachspuren-schwer-k430-12",
@@ -34149,7 +34161,7 @@
      "paper": [
       {
        "type": "K-432",
-       "title": "Fahrzeuge nachspuren: Groß, mittel und klein",
+       "title": "Groß, mittel, klein",
        "core": "bilder-nachspuren-k432",
        "easy": "bilder-nachspuren-leicht-k432-2",
        "hard": "bilder-nachspuren-schwer-k432-12",
@@ -34157,7 +34169,7 @@
       },
       {
        "type": "K-429",
-       "title": "Weihnachten nachspuren: Kugeln und Sterne am Weihnachtsbaum",
+       "title": "Heiligabend",
        "core": "bilder-nachspuren-k429",
        "easy": "bilder-nachspuren-leicht-k429-2",
        "hard": "bilder-nachspuren-schwer-k429-12",
@@ -34168,7 +34180,7 @@
      "routine": "Malt mit Wasser und einem breiten Pinsel große Kreise an die Hauswand oder auf die Pflastersteine, dann mit Kreide mittlere auf den Boden und zuletzt kleine mit dem Finger auf den Tisch. Dieselbe Bewegung wird immer kleiner. Zum Schluss legt ihr drei Tannenzapfen oder Kugeln nach Größe in eine Reihe.",
      "exit": {
       "slug": "bilder-nachspuren-k432-7",
-      "title": "Fahrzeuge nachspuren: Groß, mittel und klein"
+      "title": "Groß, mittel, klein"
      },
      "maker": {
       "id": "picture-tracing",
@@ -35396,7 +35408,7 @@
      "paper": [
       {
        "type": "K-418",
-       "title": "Bilder nachspuren: Der Gartenweg zur Haustür",
+       "title": "Der Weg zur Haustür",
        "core": "bilder-nachspuren-k418",
        "easy": "bilder-nachspuren-leicht-k418-2",
        "hard": "bilder-nachspuren-schwer-k418-12",
@@ -35404,7 +35416,7 @@
       },
       {
        "type": "K-428",
-       "title": "Nachspuren Vorlagen: Mach die Bilder im Regal wieder ganz",
+       "title": "Was fehlt noch?",
        "core": "bilder-nachspuren-k428",
        "easy": "bilder-nachspuren-leicht-k428-2",
        "hard": "bilder-nachspuren-schwer-k428-12",
@@ -35415,7 +35427,7 @@
      "routine": "Ein Bild wird lebendig: Du zeichnest an der Tafel ein Haus, eine Sonne und einen Weg, aber jedem Ding fehlt etwas (der Kanne der Schnabel, dem Auto die Räder). Die Kinder rufen, was fehlt, und ein Kind zeichnet es dazu. Dann fahren alle den Weg vom Himmel bis zur Haustür mit dem Finger in der Luft nach.",
      "exit": {
       "slug": "bilder-nachspuren-k418-7",
-      "title": "Bilder nachspuren: Der Gartenweg zur Haustür"
+      "title": "Der Weg zur Haustür"
      },
      "maker": {
       "id": "picture-tracing",
@@ -35596,7 +35608,7 @@
      "paper": [
       {
        "type": "G1-430",
-       "title": "Bild nachspuren, Namen sagen, Wort nachspuren – Klasse 1",
+       "title": "Bild und Wort",
        "core": "bilder-nachspuren-g1430",
        "easy": "bilder-nachspuren-leicht-g1430-2",
        "hard": "bilder-nachspuren-schwer-g1430-12",
@@ -35612,7 +35624,7 @@
      },
      "exit": {
       "slug": "bilder-nachspuren-g1430-7",
-      "title": "Bild nachspuren, Namen sagen, Wort nachspuren – Klasse 1"
+      "title": "Bild und Wort"
      },
      "maker": {
       "id": "picture-tracing",
@@ -44526,7 +44538,7 @@
      "paper": [
       {
        "type": "G2-614",
-       "title": "Meine Meinung, deine Meinung: unsere Vereinbarung",
+       "title": "Wir einigen uns",
        "core": "das-bin-ich-g2614",
        "easy": "das-bin-ich-leicht-g2614-6",
        "hard": "das-bin-ich-schwer-g2614-9"
@@ -44642,7 +44654,7 @@
      "paper": [
       {
        "type": "G2-617",
-       "title": "Was die Gemeinde für uns tut",
+       "title": "Was die Gemeinde tut",
        "core": "sachunterricht-sortieren-g2617",
        "easy": "sachunterricht-sortieren-leicht-g2617-2",
        "hard": "sachunterricht-sortieren-schwer-g2617-4"
@@ -44678,7 +44690,7 @@
      "paper": [
       {
        "type": "G2-757",
-       "title": "Wer macht was in unserem Ort?",
+       "title": "Wer macht was im Ort?",
        "core": "sachunterricht-zuordnen-g2757",
        "easy": "sachunterricht-zuordnen-leicht-g2757-3",
        "hard": "sachunterricht-zuordnen-schwer-g2757-5"
@@ -44687,7 +44699,7 @@
      "routine": "Ihr plant einen Aufräumtag auf dem Schulhof: Ein Kind ist die Leiterin und legt Zeit und Ort fest, eine Gruppe malt Plakate, eine Gruppe sammelt mit Greifzangen und Handschuhen Müll, ein Erwachsener bringt die vollen Säcke weg. Nach zehn Minuten setzt ihr euch zusammen: Wer hat was gemacht? Was wäre passiert, wenn eine Gruppe gefehlt hätte?",
      "exit": {
       "slug": "sachunterricht-zuordnen-g2757-2",
-      "title": "Wer macht was in unserem Ort?"
+      "title": "Wer macht was im Ort?"
      },
      "note": {
       "mistake": "Kinder meinen, die Leiterin mache die ganze Arbeit selbst. Freiwillige halten sie für Angestellte. Sie verbinden eine Aufgabe mit dem, der zuerst in der Geschichte genannt wird.",
@@ -44817,7 +44829,7 @@
      "paper": [
       {
        "type": "G2-584",
-       "title": "Hart oder weich, rau oder glatt: Materialien testen",
+       "title": "Materialien testen",
        "core": "sachunterricht-sortieren-g2584",
        "easy": "sachunterricht-sortieren-leicht-g2584-6",
        "hard": "sachunterricht-sortieren-schwer-g2584-11"
@@ -44826,7 +44838,7 @@
      "routine": "An vier Stationen testet jedes Paar die sechs Dinge: Drücken mit dem Daumen (hart oder weich), vorsichtig biegen (biegt sich oder bleibt steif), mit geschlossenen Augen darüberstreichen (rau oder glatt), einen Tropfen Wasser mit der Pipette darauf geben (saugt es auf oder perlt es ab?). Die Paare legen jedes Ding auf ein Feld der Station. Verschüttetes Wasser wischt ihr gleich auf.",
      "exit": {
       "slug": "sachunterricht-sortieren-g2584-2",
-      "title": "Hart oder weich, rau oder glatt: Materialien testen"
+      "title": "Materialien testen"
      },
      "note": {
       "mistake": "Kinder halten alles Weiche auch für biegsam und alles Harte für steif; der Plastikdeckel ist hart, biegt sich aber. Beim Wassertest warten sie nicht und schreiben, was sie vermuten. Rau und weich verwechseln sie beim Schwamm.",
@@ -44885,7 +44897,7 @@
      "paper": [
       {
        "type": "G2-586",
-       "title": "Zerlegen und etwas Neues bauen",
+       "title": "Zerlegen und neu bauen",
        "core": "sachunterricht-sortieren-g2586",
        "easy": "sachunterricht-sortieren-leicht-g2586-6",
        "hard": "sachunterricht-sortieren-schwer-g2586-11"
@@ -45177,7 +45189,7 @@
      "paper": [
       {
        "type": "G2-587",
-       "title": "Eine Karte von Land und Wasser",
+       "title": "Karte: Land und Wasser",
        "core": "karten-und-himmelsrichtungen-g2587",
        "easy": "karten-und-himmelsrichtungen-leicht-g2587-6",
        "hard": "karten-und-himmelsrichtungen-schwer-g2587-11"
@@ -45186,7 +45198,7 @@
      "routine": "In einer großen flachen Kiste formt ihr aus Knete oder feuchtem Sand eine Insel mit einem Hügel, einem See und einem Fluss, der ins Meer fließt. Dann gießt ihr blau gefärbtes Wasser rundherum. Die Kinder steigen auf einen Stuhl und schauen von oben: So sieht eine Karte aus. Sie legen grüne und blaue Papierschnipsel auf ein Foto der Insel und erklären die Farben.",
      "exit": {
       "slug": "karten-und-himmelsrichtungen-g2587-2",
-      "title": "Eine Karte von Land und Wasser"
+      "title": "Karte: Land und Wasser"
      },
      "note": {
       "mistake": "Kinder malen die Karte an, ohne die Legende zu beachten, und nehmen jede Farbe. See und Meer malen sie unterschiedlich blau, als wären sie verschieden. Den Fluss übersehen sie, weil er schmal ist, und malen ihn grün.",
@@ -45411,7 +45423,7 @@
      "paper": [
       {
        "type": "G2-601",
-       "title": "Wir spielen Biene: Blüten bestäuben",
+       "title": "Wir spielen Biene",
        "core": "teile-der-pflanze-g2601",
        "easy": "teile-der-pflanze-leicht-g2601-6",
        "hard": "teile-der-pflanze-schwer-g2601-11"
@@ -45441,7 +45453,7 @@
      "paper": [
       {
        "type": "G2-903",
-       "title": "Der Kresse-Versuch: Pflanzen brauchen Licht und Wasser",
+       "title": "Der Kresse-Versuch",
        "core": "teile-der-pflanze-g2903",
        "easy": "teile-der-pflanze-leicht-g2903-2",
        "hard": "teile-der-pflanze-schwer-g2903-3"
@@ -45477,7 +45489,7 @@
      "paper": [
       {
        "type": "G2-604",
-       "title": "Pflanzen für jeden Lebensraum",
+       "title": "Pflanzen im Lebensraum",
        "core": "lebensraeume-der-tiere-g2604",
        "easy": "lebensraeume-der-tiere-leicht-g2604-6",
        "hard": "lebensraeume-der-tiere-schwer-g2604-11"
@@ -45486,7 +45498,7 @@
      "routine": "Du stellst einen kleinen Kaktus, einen Farn und ein Foto einer Seerose auf den Tisch. Die Kinder fühlen vorsichtig den dicken Stamm des Kaktus (mit einem Handschuh, die Stacheln stechen), streichen über die großen, dünnen Farnwedel und legen ein Seerosenblatt aus Moosgummi in eine Schale Wasser: Es schwimmt. Dann legt ihr Bilder von Wüste, Wald und Teich dazu.",
      "exit": {
       "slug": "lebensraeume-der-tiere-g2604-2",
-      "title": "Pflanzen für jeden Lebensraum"
+      "title": "Pflanzen im Lebensraum"
      },
      "note": {
       "mistake": "Kinder meinen, der Kaktus brauche gar kein Wasser. Den Farn halten sie für ein Unkraut oder einen jungen Baum. Von der Seerose glauben sie, sie schwimme frei, ohne Wurzeln im Teichboden.",
@@ -45572,7 +45584,7 @@
      "paper": [
       {
        "type": "G2-605",
-       "title": "Gesund an Körper, Gefühlen und mit Freunden",
+       "title": "Rundum gesund",
        "core": "hygiene-und-koerperpflege-g2605",
        "easy": "hygiene-und-koerperpflege-leicht-g2605-6",
        "hard": "hygiene-und-koerperpflege-schwer-g2605-11"
@@ -45581,7 +45593,7 @@
      "routine": "Ihr baut ein Gesundheits-Haus aus drei Kartons: Körper, Gefühle, Freundschaften. Jedes Kind zieht eine Karte, spielt sie kurz vor (rennt auf der Stelle, atmet tief, lädt ein anderes Kind ein) und legt sie in den passenden Karton. Dann fragt ihr: Was hast du heute schon für deinen Körper getan? Für deine Gefühle? Für eine Freundschaft? Jedes Kind darf etwas sagen, keins muss.",
      "exit": {
       "slug": "hygiene-und-koerperpflege-g2605-2",
-      "title": "Gesund an Körper, Gefühlen und mit Freunden"
+      "title": "Rundum gesund"
      },
      "note": {
       "mistake": "Kinder meinen, gesund heiße nur Essen und Sport. Malen halten sie für reine Freizeit, nicht für etwas, das Gefühlen guttut. Manche Karten passen für sie in zwei Teile, und sie wissen nicht, wohin.",
@@ -45612,7 +45624,7 @@
      "paper": [
       {
        "type": "G2-608",
-       "title": "Mein Gesundheitsziel und wer mir hilft",
+       "title": "Mein Gesundheitsziel",
        "core": "hygiene-und-koerperpflege-g2608",
        "easy": "hygiene-und-koerperpflege-leicht-g2608-6",
        "hard": "hygiene-und-koerperpflege-schwer-g2608-11"
@@ -45648,7 +45660,7 @@
      "paper": [
       {
        "type": "G2-904",
-       "title": "Zum Kinderarzt oder zum Zahnarzt?",
+       "title": "Zum Arzt oder Zahnarzt?",
        "core": "hygiene-und-koerperpflege-g2904",
        "easy": "hygiene-und-koerperpflege-leicht-g2904-2",
        "hard": "hygiene-und-koerperpflege-schwer-g2904-3"
@@ -45975,7 +45987,7 @@
      "paper": [
       {
        "type": "G2-808",
-       "title": "Gedanken, Gefühle und sagen, was ich brauche",
+       "title": "Gedanken und Gefühle",
        "core": "hygiene-und-koerperpflege-g2808",
        "easy": "hygiene-und-koerperpflege-leicht-g2808-6",
        "hard": "hygiene-und-koerperpflege-schwer-g2808-11"
@@ -45984,7 +45996,7 @@
      "routine": "Du spielst mit zwei Handpuppen dieselbe Situation zweimal: Ein Turm fällt um. Die erste Puppe denkt laut „Ich kann gar nichts“ und lässt die Schultern hängen. Die zweite denkt „Ich baue ihn noch mal, diesmal breiter“ und macht weiter. Die Kinder sagen, wie sich jede Puppe fühlt. Dann übt ihr Ich-Botschaften mit einem Redestein: „Ich fühle mich …, wenn … Ich brauche …“.",
      "exit": {
       "slug": "hygiene-und-koerperpflege-g2808-2",
-      "title": "Gedanken, Gefühle und sagen, was ich brauche"
+      "title": "Gedanken und Gefühle"
      },
      "note": {
       "mistake": "Kinder meinen, Gefühle kommen von allein und Gedanken hätten nichts damit zu tun. Statt einer Ich-Botschaft sagen sie „Du bist schuld“. Ruhig sagen verwechseln sie mit gar nichts sagen.",
@@ -46049,7 +46061,7 @@
      "paper": [
       {
        "type": "G2-810",
-       "title": "Gute Freunde und eine Freundschaft wieder heilen",
+       "title": "Gute Freunde",
        "core": "hygiene-und-koerperpflege-g2810",
        "easy": "hygiene-und-koerperpflege-leicht-g2810-6",
        "hard": "hygiene-und-koerperpflege-schwer-g2810-11"
@@ -46058,7 +46070,7 @@
      "routine": "Ihr legt einen Freundschafts-Weg aus drei Teppichfliesen: Auf der ersten beruhigen sich zwei Kinder und atmen tief durch, auf der zweiten sagt jedes, was passiert ist, und das andere hört zu, auf der dritten sucht ihr zusammen eine Lösung. Du liest eine Streitlage vor (Lea hat Jonas’ Bild schlecht gemacht), zwei Freiwillige gehen den Weg. Die Klasse hilft mit Ideen.",
      "exit": {
       "slug": "hygiene-und-koerperpflege-g2810-2",
-      "title": "Gute Freunde und eine Freundschaft wieder heilen"
+      "title": "Gute Freunde"
      },
      "note": {
       "mistake": "Kinder meinen, ein guter Freund mache immer, was man will. Eifersucht („wird sauer, wenn du mit anderen spielst“) halten sie für ein Zeichen großer Freundschaft. Beim Streit wollen sie sofort die Lösung, ohne sich zu beruhigen.",
@@ -46297,7 +46309,7 @@
      "paper": [
       {
        "type": "G2-905",
-       "title": "Einkaufen auf dem Wochenmarkt: Preise in Euro",
+       "title": "Auf dem Wochenmarkt",
        "core": "rechnen-mit-geld-g2905",
        "easy": "rechnen-mit-geld-leicht-g2905-6",
        "hard": "rechnen-mit-geld-schwer-g2905-11"
@@ -46311,7 +46323,7 @@
      },
      "exit": {
       "slug": "rechnen-mit-geld-g2905-2",
-      "title": "Einkaufen auf dem Wochenmarkt: Preise in Euro"
+      "title": "Auf dem Wochenmarkt"
      },
      "note": {
       "mistake": "Kinder halten die Ware mit dem größten Bild oder der größten Menge für die teuerste. Beim Wechselgeld zählen sie den Preis und den Schein zusammen. „Reicht das Geld?“ beantworten sie, ohne alles zusammenzurechnen.",
@@ -46476,7 +46488,7 @@
      "paper": [
       {
        "type": "G2-912",
-       "title": "Eine Zeitleiste lesen und anlegen",
+       "title": "Die Zeitleiste",
        "core": "familie-und-verwandtschaft-g2912",
        "easy": "familie-und-verwandtschaft-leicht-g2912-6",
        "hard": "familie-und-verwandtschaft-schwer-g2912-11"
@@ -46485,7 +46497,7 @@
      "routine": "Ihr spannt eine Wäscheleine durch die Klasse und klammert Kärtchen mit den Jahrzehnten von 1820 bis 1920 daran. Dann hängen Kinder Bildkarten an ihr Jahr: die erste Eisenbahn 1835, die erste elektrische Straßenbahn 1881, das Auto von Carl Benz 1886, das erste Motorflugzeug 1903. Mit einem Zollstock zählt ihr: Wie viele Jahre liegen zwischen Auto und Flugzeug? Danach bringt jedes Kind fünf Ereignisse aus seinem Leben mit.",
      "exit": {
       "slug": "familie-und-verwandtschaft-g2912-2",
-      "title": "Eine Zeitleiste lesen und anlegen"
+      "title": "Die Zeitleiste"
      },
      "note": {
       "mistake": "Kinder lesen von rechts nach links oder halten das Ereignis, das oben steht, für das frühere. Beim Zählen der Jahre zählen sie die Striche statt der Abstände. 1881 und 1886 lesen sie als zehn Jahre auseinander, weil beide in den Achtzigern liegen.",
@@ -46516,7 +46528,7 @@
      "paper": [
       {
        "type": "G2-624",
-       "title": "Zwei Berichte vom selben Tag",
+       "title": "Zwei Berichte",
        "core": "leseverstaendnis-g2624",
        "easy": "leseverstaendnis-leicht-g2624-4",
        "hard": "leseverstaendnis-schwer-g2624-7"
@@ -46525,7 +46537,7 @@
      "routine": "Nach der großen Pause erzählen zwei Kinder getrennt voneinander, was auf dem Schulhof passiert ist, und du schreibst beides an die Tafel. Die Klasse unterstreicht blau, was beide gesagt haben, und orange, was nur einer gesagt hat. Ihr fragt: Warum hat Lena vom Fußball erzählt und Ole vom Regen? Wo war jeder? Was war jedem wichtig?",
      "exit": {
       "slug": "leseverstaendnis-g2624-2",
-      "title": "Zwei Berichte vom selben Tag"
+      "title": "Zwei Berichte"
      },
      "note": {
       "mistake": "Kinder halten einen der Berichte für falsch, wenn er etwas anderes erzählt. Sie unterstreichen nur ganze gleiche Sätze und übersehen, dass „Die Sonne schien“ und „Es war ein sonniger Tag“ dasselbe sagen. Den Bericht der Erwachsenen halten sie für wahrer.",
@@ -46590,7 +46602,7 @@
      "paper": [
       {
        "type": "G2-626",
-       "title": "Warum ist der Ort gewachsen?",
+       "title": "Ein Ort wächst",
        "core": "leseverstaendnis-g2626",
        "easy": "leseverstaendnis-leicht-g2626-6",
        "hard": "leseverstaendnis-schwer-g2626-10"
@@ -46599,7 +46611,7 @@
      "routine": "Ihr baut zwei Bilder eines Dorfes mit Bausteinen: zuerst ein paar Höfe an einem Fluss ohne Brücke, dann baut ein Kind eine Brücke aus einem Lineal. Was passiert jetzt? Die Kinder stellen neue Häuser, einen Laden und eine Schule dazu und erklären, warum. Wenn es geht, schaut ihr auf alte und neue Karten eures Ortes: Wo kamen Häuser dazu, als die Bahn oder eine Straße kam?",
      "exit": {
       "slug": "leseverstaendnis-g2626-2",
-      "title": "Warum ist der Ort gewachsen?"
+      "title": "Ein Ort wächst"
      },
      "note": {
       "mistake": "Kinder wählen den Grund, der am spannendsten klingt (die berühmte Sängerin), statt den, den der Text nennt. Beim Abschreiben lassen sie Wörter aus oder schreiben einen Satz über den Grund statt des Satzes, der ihn nennt.",
@@ -46698,7 +46710,7 @@
      "paper": [
       {
        "type": "G2-908",
-       "title": "Feiertage in Deutschland: wann und warum",
+       "title": "Feiertage in Deutschland",
        "core": "kalender-g2908",
        "easy": "kalender-leicht-g2908-2",
        "hard": "kalender-schwer-g2908-3"
@@ -51269,12 +51281,12 @@
      "note": {
       "mistake": "Die Kinder halten Regeln nur für Verbote oder glauben, ein Kind, das eine Regel nicht einhält, sei ein böses Kind. Manche kreisen das Bild ein, das mehr Spaß verspricht (das rennende Kind).",
       "words": "Sag: „Eine Regel schützt uns oder hilft uns.“ Frag bei jeder Regel: „Schützt sie uns, oder hilft sie uns?“ Sprich immer über das Tun, nie über das Kind: „Rennen im Flur ist gefährlich.“ Lies jede Bildreihe vor, die Kinder entscheiden.",
-      "watch": "Das Blatt heißt „Unsere Klassenregeln“; sag in der Kita „Gruppenregeln“. Es hat zwei Reihen; in jeder zeigt es dasselbe Kind zweimal, einmal hält es die Regel ein, einmal nicht. Du liest jede Reihe vor, das Kind kreist das Bild mit der Regel ein und streicht das andere durch. Die Dreijährigen zeigen auf das Bild, die Älteren sagen, ob die Regel uns schützt oder hilft."
+      "watch": "Es hat zwei Reihen; in jeder zeigt es dasselbe Kind zweimal, einmal hält es die Regel ein, einmal nicht. Du liest jede Reihe vor, das Kind kreist das Bild mit der Regel ein und streicht das andere durch. Die Dreijährigen zeigen auf das Bild, die Älteren sagen, ob die Regel uns schützt oder hilft."
      },
      "week": [
       "Regeln sammeln im Stuhlkreis: Was brauchen wir, damit es allen gut geht?",
       "Regeln vorspielen: einmal so, einmal anders; die Gruppe sagt, was hilft.",
-      "Arbeitsblatt: Unsere Klassenregeln (bei uns: Gruppenregeln); Regel-Bild einkreisen, das andere durchstreichen.",
+      "Arbeitsblatt: Unsere Regeln; Regel-Bild einkreisen, das andere durchstreichen.",
       "Regelbilder malen und gemeinsam an die Wand hängen.",
       "Rückschau: Welche Regel hat heute gut geklappt? Jedes Kind zeigt auf ein Bild."
      ],
@@ -51314,12 +51326,12 @@
      "note": {
       "mistake": "Die Kinder stimmen zweimal ab oder nehmen das Buch, das die Freundin nimmt. Viele finden es ungerecht, wenn ihr Buch verliert, oder halten das Gewinnerbuch für das „beste“.",
       "words": "Sag: „Jedes Kind hat eine Stimme. Die meisten Stimmen gewinnen, und wir machen alle mit.“ Frag: „Wie viele Stimmen hat dieses Buch? Wo sind mehr Kästchen angemalt?“ Zählt gemeinsam laut.",
-      "watch": "Das Blatt hat zwei Bücher (eins mit Dinosaurier, eins mit Rakete), zu jedem zwei Reihen mit zehn Kästchen; ihr malt oben von 1 bis 10 und unten weiter ab 11. Das Blatt heißt „Unsere Klassenabstimmung“; sag in der Kita „Gruppenabstimmung“. Es gibt kein Falsch: Jede Stimme gehört dem Kind. Bei Gleichstand stimmt ihr noch einmal ab."
+      "watch": "Das Blatt hat zwei Bücher (eins mit Dinosaurier, eins mit Rakete), zu jedem zwei Reihen mit zehn Kästchen; ihr malt oben von 1 bis 10 und unten weiter ab 11. Es gibt kein Falsch: Jede Stimme gehört dem Kind. Bei Gleichstand stimmt ihr noch einmal ab."
      },
      "week": [
       "Abstimmung mit Muggelsteinen: Jedes Kind legt einen Stein vor sein Lieblingsbuch.",
       "Steine zählen und in Reihen legen: Wo liegen mehr? Das Gewinnerbuch vorlesen.",
-      "Arbeitsblatt: Unsere Klassenabstimmung; Buch einkreisen, für jede Stimme ein Kästchen anmalen.",
+      "Arbeitsblatt: Wir stimmen ab; Buch einkreisen, für jede Stimme ein Kästchen anmalen.",
       "Das zweite Buch vorlesen: Auch wer verloren hat, hört eine Geschichte.",
       "Neue Abstimmung: Welches Spiel spielen wir im Garten? Mit Steinen abstimmen."
      ],
@@ -51422,7 +51434,7 @@
      "paper": [
       {
        "type": "K-418",
-       "title": "Bilder nachspuren: Der Gartenweg zur Haustür",
+       "title": "Der Weg zur Haustür",
        "core": "bilder-nachspuren-k418",
        "landing": "bilder-nachspuren-gartenweg-zur-haustuer"
       },
@@ -51831,7 +51843,7 @@
       },
       {
        "type": "K-421",
-       "title": "Bilder nachfahren für die Kleinen: Immer rundherum wie beim o",
+       "title": "Immer rundherum",
        "core": "bilder-nachspuren-k421",
        "landing": "bilder-nachfahren-immer-rundherum-wie-beim-o"
       }
@@ -52426,7 +52438,7 @@
      "paper": [
       {
        "type": "K-428",
-       "title": "Nachspuren Vorlagen: Mach die Bilder im Regal wieder ganz",
+       "title": "Was fehlt noch?",
        "core": "bilder-nachspuren-k428",
        "landing": "nachspuren-vorlagen-bilder-im-regal-wieder-ganz"
       },
@@ -52639,7 +52651,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Was wiegt mehr?",
+       "title": "Schwer oder leicht?",
        "core": "messen-fruchte-k038",
        "landing": "gewicht-vergleichen-vorschule"
       }
@@ -52735,7 +52747,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum",
+       "title": "Hilf dem Igel zum Apfelbaum",
        "core": "labyrinth-raetsel-k405",
        "screen": 1,
        "landing": "labyrinth-raetsel-igel-apfelbaum"
@@ -53171,7 +53183,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Was wiegt mehr?",
+       "title": "Schwer oder leicht?",
        "core": "messen-leicht-waldtiere-k038",
        "level": 1,
        "screen": 1
@@ -53261,7 +53273,7 @@
      "paper": [
       {
        "type": "K-423",
-       "title": "Bilder nachspuren im Zickzack: Gewitter über dem Zeltlager",
+       "title": "Herbstblätter",
        "core": "bilder-nachspuren-leicht-k423-2",
        "level": 1
       },
@@ -53565,7 +53577,7 @@
      "paper": [
       {
        "type": "K-408",
-       "title": "Labyrinth: Tierkinder finden ihre Mütter",
+       "title": "Hilf jedem Tierkind zu seiner Mutter",
        "core": "labyrinth-raetsel-k408",
        "screen": 1,
        "landing": "labyrinth-tierkinder-und-muetter-bauernhof"
@@ -54124,7 +54136,7 @@
      "paper": [
       {
        "type": "K-406",
-       "title": "Mein erstes Labyrinth: Kita und Vorschule",
+       "title": "Hilf dem Hamster zum Apfel",
        "core": "labyrinth-raetsel-leicht-k406-2",
        "level": 1,
        "screen": 1
@@ -54438,7 +54450,7 @@
       },
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-k422",
        "landing": "nachspuren-kindergarten-gerade-linien-runter-quer-schraeg"
       }
@@ -54870,7 +54882,7 @@
      "paper": [
       {
        "type": "K-424",
-       "title": "Kringel und Spiralen nachspuren: Die Kringel-Galerie",
+       "title": "Kringel aus der Bäckerei",
        "core": "bilder-nachspuren-leicht-k424-2",
        "level": 1
       },
@@ -55198,7 +55210,7 @@
      "paper": [
       {
        "type": "K-429",
-       "title": "Weihnachten nachspuren: Kugeln und Sterne am Weihnachtsbaum",
+       "title": "Heiligabend",
        "core": "bilder-nachspuren-k429",
        "landing": "weihnachten-nachspuren-kugeln-und-sterne-am-baum"
       }
@@ -55511,13 +55523,13 @@
      "paper": [
       {
        "type": "K-430",
-       "title": "Formen nachspuren: Eine Rakete aus Kreisen, Quadraten und Dreiecken",
+       "title": "Der Formen-Schneemann",
        "core": "bilder-nachspuren-leicht-k430-6",
        "level": 1
       },
       {
        "type": "K-421",
-       "title": "Bilder nachfahren für die Kleinen: Immer rundherum wie beim o",
+       "title": "Immer rundherum",
        "core": "bilder-nachspuren-k421-11"
       }
      ],
@@ -55863,7 +55875,7 @@
      "paper": [
       {
        "type": "K-407",
-       "title": "Fluss-Labyrinth: Das Boot zum Teddy",
+       "title": "Fahr mit dem Boot zum Teddy",
        "core": "labyrinth-raetsel-k407",
        "screen": 1,
        "landing": "fluss-labyrinth-boot-teddy"
@@ -55915,7 +55927,7 @@
       },
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-leicht-k422-5",
        "level": 1
       }
@@ -56510,13 +56522,13 @@
      "paper": [
       {
        "type": "K-430",
-       "title": "Formen nachspuren: Eine Rakete aus Kreisen, Quadraten und Dreiecken",
+       "title": "Die Formen-Rakete",
        "core": "bilder-nachspuren-k430",
        "landing": "formen-nachspuren-rakete-aus-kreisen-quadraten-dreiecken"
       },
       {
        "type": "K-424",
-       "title": "Kringel und Spiralen nachspuren: Die Kringel-Galerie",
+       "title": "Spiralen im Weltall",
        "core": "bilder-nachspuren-leicht-k424-3",
        "level": 1
       }
@@ -56780,7 +56792,7 @@
       },
       {
        "type": "K-424",
-       "title": "Kringel und Spiralen nachspuren: Die Kringel-Galerie",
+       "title": "Die Welle rollt sich ein",
        "core": "bilder-nachspuren-leicht-k424-4",
        "level": 1
       }
@@ -57120,7 +57132,7 @@
       },
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-leicht-k422-2",
        "level": 1
       }
@@ -57457,7 +57469,7 @@
       },
       {
        "type": "K-426",
-       "title": "Feinmotorik Vorschule: Wo fange ich an? Bilder auf der Treppe",
+       "title": "Wo fange ich an?",
        "core": "bilder-nachspuren-k426",
        "landing": "feinmotorik-vorschule-wo-fange-ich-an-treppe"
       }
@@ -57746,7 +57758,7 @@
       },
       {
        "type": "K-425",
-       "title": "Nachspuren und ausmalen: Picknick unter dem Baum",
+       "title": "Das Picknick",
        "core": "bilder-nachspuren-k425",
        "landing": "nachspuren-und-ausmalen-picknick-unter-dem-baum"
       }
@@ -58033,13 +58045,13 @@
      "paper": [
       {
        "type": "K-424",
-       "title": "Kringel und Spiralen nachspuren: Die Kringel-Galerie",
+       "title": "Ein windiger Tag",
        "core": "bilder-nachspuren-leicht-k424-6",
        "level": 1
       },
       {
        "type": "K-418",
-       "title": "Bilder nachspuren: Der Gartenweg zur Haustür",
+       "title": "Ein Regentag",
        "core": "bilder-nachspuren-leicht-k418-5",
        "level": 1
       }
@@ -58297,7 +58309,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum",
+       "title": "Hilf dem Briefträger zum Briefkasten",
        "core": "labyrinth-raetsel-k405-18",
        "screen": 1
       }
@@ -58544,7 +58556,7 @@
      "paper": [
       {
        "type": "K-213",
-       "title": "Berufe und ihre Werkzeuge",
+       "title": "Berufe: Wer braucht was?",
        "core": "sachunterricht-zuordnen-leicht-k213-6",
        "level": 1
       }
@@ -58691,7 +58703,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Was wiegt mehr?",
+       "title": "Schwer oder leicht?",
        "core": "messen-leicht-fahrzeuge-k038-2",
        "level": 1,
        "screen": 1
@@ -58788,7 +58800,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Labyrinth-Rätsel: Der Igel und der Apfelbaum",
+       "title": "Hilf dem Feuerwehrmann zum Feuerwehrauto",
        "core": "labyrinth-raetsel-leicht-k405-8",
        "level": 1,
        "screen": 1
@@ -58834,7 +58846,7 @@
      "paper": [
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-k422-11"
       }
      ],
@@ -59360,7 +59372,7 @@
      "paper": [
       {
        "type": "K-406",
-       "title": "Mein erstes Labyrinth: Kita und Vorschule",
+       "title": "Hilf dem Marienkäfer zur Sonnenblume",
        "core": "labyrinth-raetsel-leicht-k406-3",
        "level": 1,
        "screen": 1
@@ -59663,7 +59675,7 @@
      "paper": [
       {
        "type": "K-425",
-       "title": "Nachspuren und ausmalen: Picknick unter dem Baum",
+       "title": "Im Gemüsegarten",
        "core": "bilder-nachspuren-k425-11"
       },
       {
@@ -59915,7 +59927,7 @@
      "paper": [
       {
        "type": "K-413",
-       "title": "Labyrinth zum Ausmalen: Krabbe am Strand",
+       "title": "Löse das Labyrinth und male den Garten aus",
        "core": "labyrinth-raetsel-k413-10",
        "screen": 1
       }
@@ -60206,13 +60218,13 @@
      "paper": [
       {
        "type": "K-427",
-       "title": "Nachspuren und zählen: Wie viele Enten schwimmen auf dem Teich?",
+       "title": "Enten auf dem Teich",
        "core": "bilder-nachspuren-k427",
        "landing": "nachspuren-und-zaehlen-enten-auf-dem-teich"
       },
       {
        "type": "K-425",
-       "title": "Nachspuren und ausmalen: Picknick unter dem Baum",
+       "title": "Am Teich",
        "core": "bilder-nachspuren-leicht-k425-5",
        "level": 1
       }
@@ -60464,13 +60476,13 @@
      "paper": [
       {
        "type": "K-432",
-       "title": "Fahrzeuge nachspuren: Groß, mittel und klein",
+       "title": "Groß, mittel, klein",
        "core": "bilder-nachspuren-k432",
        "landing": "fahrzeuge-nachspuren-gross-mittel-klein"
       },
       {
        "type": "K-420",
-       "title": "Bilder nachzeichnen für Kinder: Erst anschauen, dann nachspuren",
+       "title": "Anschauen und nachspuren",
        "core": "bilder-nachspuren-leicht-k420-5",
        "level": 1
       }
@@ -60741,7 +60753,7 @@
      "paper": [
       {
        "type": "K-422",
-       "title": "Nachspuren Kindergarten: Gerade Linien – runter, quer und schräg",
+       "title": "Runter, quer und schräg",
        "core": "bilder-nachspuren-k422-7"
       }
      ],
@@ -61067,7 +61079,7 @@
      "paper": [
       {
        "type": "K-420",
-       "title": "Bilder nachzeichnen für Kinder: Erst anschauen, dann nachspuren",
+       "title": "Anschauen und nachspuren",
        "core": "bilder-nachspuren-k420-8"
       },
       {
@@ -61230,7 +61242,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Was wiegt mehr?",
+       "title": "Schwer oder leicht?",
        "core": "messen-leicht-meeresleben-k038-3",
        "level": 1,
        "screen": 1
@@ -61321,13 +61333,13 @@
      "paper": [
       {
        "type": "K-419",
-       "title": "Nachspuren Vorschule: Mein erster großer Wal",
+       "title": "Mein erstes Nachspuren",
        "core": "bilder-nachspuren-k419",
        "landing": "nachspuren-vorschule-mein-erster-wal"
       },
       {
        "type": "K-431",
-       "title": "Sommer am Meer: Wellen, Boot und Strand nachspuren",
+       "title": "Der Wal sagt Hallo",
        "core": "bilder-nachspuren-leicht-k431-6",
        "level": 1
       }
@@ -61649,7 +61661,7 @@
      "paper": [
       {
        "type": "K-431",
-       "title": "Sommer am Meer: Wellen, Boot und Strand nachspuren",
+       "title": "Ein Tag mit Eis",
        "core": "bilder-nachspuren-leicht-k431-2",
        "level": 1
       },
@@ -61899,13 +61911,13 @@
      "paper": [
       {
        "type": "G1-433",
-       "title": "Tiere nachspuren: Finde die 5 versteckten Tiere im Wald",
+       "title": "Wer versteckt sich im Wald?",
        "core": "bilder-nachspuren-g1433",
        "landing": "tiere-nachspuren-5-versteckte-tiere-im-wald"
       },
       {
        "type": "K-426",
-       "title": "Feinmotorik Vorschule: Wo fange ich an? Bilder auf der Treppe",
+       "title": "Wo fange ich an?",
        "core": "bilder-nachspuren-leicht-k426-3",
        "level": 1
       }
@@ -65627,7 +65639,7 @@
       "Nahrungsnetz im Wald und der Mensch",
       "Lebensräume vergleichen: Wald, Wiese und Teich",
       "Vom Laich zum Frosch",
-      "Artensuche im Wald: Feldblatt mit Bildschlüssel",
+      "Artensuche im Wald: Beobachtungsblatt mit Bildschlüssel",
       "Wiesenpflanzen bestimmen"
      ],
      "standards": [

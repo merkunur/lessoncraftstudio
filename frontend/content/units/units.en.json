@@ -125,7 +125,7 @@
      "paper": [
       {
        "type": "G1-103",
-       "title": "Cross Out and Subtract",
+       "title": "Crossed Out: How Many Are Left?",
        "core": "picture-arithmetic-animals-g1103"
       },
       {
@@ -142,7 +142,7 @@
      },
      "exit": {
       "slug": "picture-arithmetic-shapes-g1103",
-      "title": "Cross Out and Subtract"
+      "title": "Crossed Out: How Many Are Left?"
      },
      "maker": {
       "id": "addition-subtraction",
@@ -184,7 +184,7 @@
       },
       {
        "type": "G1-427",
-       "title": "Addition Maze for 1st Grade: Sums That Make 10",
+       "title": "Step on the Sums That Make 10",
        "core": "maze-puzzles-g1427",
        "easy": "maze-puzzles-easy-g1427-2",
        "hard": "maze-puzzles-hard-g1427-8",
@@ -5446,7 +5446,7 @@
      "paper": [
       {
        "type": "G1-558",
-       "title": "Add and Subtract Tens",
+       "title": "Add Tens",
        "core": "mental-math-easy-g1558-6",
        "level": 1
       }
@@ -5458,7 +5458,7 @@
      },
      "exit": {
       "slug": "mental-math-easy-g1558-7",
-      "title": "Add and Subtract Tens"
+      "title": "Add Tens"
      },
      "note": {
       "mistake": "Children add the tens to the ones: 34 + 20 = 36. Others count on by ones twenty times and lose track. When the first number is small, such as 12 + 50, some write 125 or add the 5 to the 2 and get 17.",
@@ -5522,7 +5522,7 @@
      "paper": [
       {
        "type": "G1-559",
-       "title": "Add and Subtract Ones",
+       "title": "Add Ones",
        "core": "mental-math-easy-g1559-6",
        "level": 1
       }
@@ -5535,7 +5535,7 @@
      },
      "exit": {
       "slug": "mental-math-easy-g1559-7",
-      "title": "Add and Subtract Ones"
+      "title": "Add Ones"
      },
      "note": {
       "mistake": "Children count on by ones on their fingers for every problem, when 2 + 5 already tells them the answer. Some add the single digit to the tens: 32 + 5 = 82. A big first number, such as 85 + 4, makes children unsure of a fact they know.",
@@ -6224,7 +6224,7 @@
      "paper": [
       {
        "type": "G1-139",
-       "title": "Cube by Cube",
+       "title": "Square by Square",
        "core": "measurement-animals-g1139",
        "easy": "measurement-easy-fruits-g1139",
        "hard": "measurement-hard-animals-g1139"
@@ -6251,7 +6251,7 @@
      },
      "exit": {
       "slug": "measurement-shapes-g1139",
-      "title": "Cube by Cube"
+      "title": "Square by Square"
      },
      "maker": {
       "id": "measurement",
@@ -7620,7 +7620,7 @@
       },
       {
        "type": "G2-393",
-       "title": "Math Maze for 2nd Grade: Add and Subtract Within 100",
+       "title": "Bring the Crane Its Number",
        "core": "maze-puzzles-g2393",
        "easy": "maze-puzzles-easy-g2393-2",
        "hard": "maze-puzzles-hard-g2393-6",
@@ -9833,14 +9833,14 @@
      "paper": [
       {
        "type": "G2-247",
-       "title": "Mirror Line?",
+       "title": "Line of Symmetry?",
        "core": "geometry-animals-g2247",
        "easy": "geometry-easy-animals-g2247",
        "hard": "geometry-hard-animals-g2247"
       },
       {
        "type": "G2-248",
-       "title": "Find the Mirror Picture",
+       "title": "Find the Symmetric Picture",
        "core": "geometry-fruits-g2248",
        "easy": "geometry-easy-fruits-g2248",
        "hard": "geometry-hard-fruits-g2248"
@@ -9854,11 +9854,11 @@
      "screen": {
       "kind": "page",
       "slug": "geometry-things-that-fly-g2247-3",
-      "title": "Mirror Line?"
+      "title": "Line of Symmetry?"
      },
      "exit": {
       "slug": "geometry-fruits-g2247",
-      "title": "Mirror Line?"
+      "title": "Line of Symmetry?"
      },
      "maker": {
       "id": "shapes-geometry",
@@ -9882,7 +9882,7 @@
      "paper": [
       {
        "type": "G1-432",
-       "title": "Symmetry Picture Tracing: Trace the Other Half",
+       "title": "The Other Half",
        "core": "picture-tracing-g1432",
        "easy": "picture-tracing-easy-g1432-2",
        "hard": "picture-tracing-hard-g1432-12",
@@ -9902,7 +9902,7 @@
      },
      "exit": {
       "slug": "picture-tracing-g1432-7",
-      "title": "Symmetry Picture Tracing: Trace the Other Half"
+      "title": "The Other Half"
      },
      "maker": {
       "id": "picture-tracing",
@@ -10136,7 +10136,7 @@
      "paper": [
       {
        "type": "G3-389",
-       "title": "Round, then Estimate the Sum",
+       "title": "Round, Then Estimate the Sum",
        "core": "rounding-g3389",
        "easy": "rounding-easy-g3389-7",
        "hard": "rounding-hard-g3389-12",
@@ -10151,7 +10151,7 @@
      },
      "exit": {
       "slug": "rounding-g3389-2",
-      "title": "Round, then Estimate the Sum"
+      "title": "Round, Then Estimate the Sum"
      },
      "maker": {
       "id": "place-value",
@@ -10587,7 +10587,7 @@
      "paper": [
       {
        "type": "G3-364",
-       "title": "Times Table of 2",
+       "title": "The 2 Times Table",
        "core": "multiplication-tables-g3364",
        "easy": "multiplication-tables-easy-g3364-4",
        "hard": "multiplication-tables-hard-g3364-6",
@@ -10595,7 +10595,7 @@
       },
       {
        "type": "G3-365",
-       "title": "Times Table of 5",
+       "title": "The 5 Times Table",
        "core": "multiplication-tables-g3365",
        "easy": "multiplication-tables-easy-g3365-4",
        "hard": "multiplication-tables-hard-g3365-6",
@@ -10623,7 +10623,7 @@
      },
      "exit": {
       "slug": "multiplication-tables-g3364-2",
-      "title": "Times Table of 2"
+      "title": "The 2 Times Table"
      },
      "maker": {
       "id": "multiplication-division",
@@ -10866,7 +10866,7 @@
       },
       {
        "type": "G3-311",
-       "title": "Times Families",
+       "title": "Multiplication Fact Families",
        "core": "arrays-multiplication-shapes-g3311",
        "easy": "arrays-multiplication-easy-birds-2-g3311",
        "hard": "arrays-multiplication-hard-animals-bw-g3311-2"
@@ -10911,7 +10911,7 @@
      "paper": [
       {
        "type": "G3-407",
-       "title": "Fill the Multiplication Square",
+       "title": "Fill In the Multiplication Chart",
        "core": "multiplication-tables-hard-g3407-11",
        "level": 3,
        "easy": "multiplication-tables-g3407"
@@ -10991,7 +10991,7 @@
      "paper": [
       {
        "type": "G3-377",
-       "title": "Division with Remainders: Ring the Groups",
+       "title": "Division with Remainders: Circle the Groups",
        "core": "division-with-remainder-animals-g3377",
        "easy": "division-with-remainder-easy-at-the-supermarket-g3377-2",
        "hard": "division-with-remainder-hard-at-the-supermarket-g3377-90",
@@ -11014,11 +11014,11 @@
      "screen": {
       "kind": "page",
       "slug": "division-with-remainder-things-that-fly-g3377-48",
-      "title": "Division with Remainders: Ring the Groups"
+      "title": "Division with Remainders: Circle the Groups"
      },
      "exit": {
       "slug": "division-with-remainder-at-the-supermarket-g3377-47",
-      "title": "Division with Remainders: Ring the Groups"
+      "title": "Division with Remainders: Circle the Groups"
      },
      "maker": {
       "id": "multiplication-division",
@@ -11056,7 +11056,7 @@
       },
       {
        "type": "G3-366",
-       "title": "Times Table of 10",
+       "title": "The 10 Times Table",
        "core": "multiplication-tables-g3366",
        "easy": "multiplication-tables-easy-g3366-4",
        "hard": "multiplication-tables-hard-g3366-6",
@@ -11067,7 +11067,7 @@
      "screen": {
       "kind": "page",
       "slug": "multiplication-tables-g3366-2",
-      "title": "Times Table of 10"
+      "title": "The 10 Times Table"
      },
      "exit": {
       "slug": "multiplication-tables-g3491-2",
@@ -11497,7 +11497,7 @@
       },
       {
        "type": "G2-252",
-       "title": "Measuring Jugs and Scales",
+       "title": "Measuring Cups and Scales",
        "core": "measurement-animals-g2252",
        "easy": "measurement-easy-fruits-g2252",
        "hard": "measurement-hard-bakery-g2252",
@@ -11553,7 +11553,7 @@
      "paper": [
       {
        "type": "G2-260",
-       "title": "Reading Measuring Jugs",
+       "title": "Reading Measuring Cups",
        "core": "measurement-g2260",
        "easy": "measurement-easy-g2260-7",
        "hard": "measurement-hard-g2260-12",
@@ -11561,7 +11561,7 @@
       },
       {
        "type": "G2-263",
-       "title": "Measuring Jugs to 2000 ml",
+       "title": "Measuring Cups to 2,000 mL",
        "core": "measurement-g2263",
        "easy": "measurement-easy-g2263-3",
        "hard": "measurement-hard-g2263-4",
@@ -11581,7 +11581,7 @@
      },
      "exit": {
       "slug": "measurement-g2260-2",
-      "title": "Reading Measuring Jugs"
+      "title": "Reading Measuring Cups"
      },
      "maker": {
       "id": "measurement",
@@ -12341,7 +12341,7 @@
      "paper": [
       {
        "type": "G3-317",
-       "title": "Fractions on the Line",
+       "title": "Fractions on the Number Line",
        "core": "fractions-g3317",
        "easy": "fractions-easy-g3317",
        "hard": "fractions-hard-g3317"
@@ -12350,11 +12350,11 @@
      "screen": {
       "kind": "page",
       "slug": "fractions-g3317-3",
-      "title": "Fractions on the Line"
+      "title": "Fractions on the Number Line"
      },
      "exit": {
       "slug": "fractions-g3317-2",
-      "title": "Fractions on the Line"
+      "title": "Fractions on the Number Line"
      },
      "maker": {
       "id": "fractions",
@@ -12708,7 +12708,7 @@
      "paper": [
       {
        "type": "G3-342",
-       "title": "How Many Mirror Lines?",
+       "title": "How Many Lines of Symmetry?",
        "core": "geometry-g3342",
        "easy": "geometry-easy-g3342",
        "hard": "geometry-hard-g3342"
@@ -12722,11 +12722,11 @@
      "screen": {
       "kind": "page",
       "slug": "geometry-g3342-3",
-      "title": "How Many Mirror Lines?"
+      "title": "How Many Lines of Symmetry?"
      },
      "exit": {
       "slug": "geometry-g3342-2",
-      "title": "How Many Mirror Lines?"
+      "title": "How Many Lines of Symmetry?"
      },
      "maker": {
       "id": "shapes-geometry",
@@ -12791,7 +12791,7 @@
      "paper": [
       {
        "type": "G3-332",
-       "title": "Big Scale Bars",
+       "title": "Bars That Count by 5",
        "core": "graphing-data-fruits-g3332",
        "easy": "graphing-data-easy-ocean-life-g3332",
        "hard": "graphing-data-hard-zoo-animals-g3332"
@@ -12813,7 +12813,7 @@
      },
      "exit": {
       "slug": "graphing-data-vehicles-g3332",
-      "title": "Big Scale Bars"
+      "title": "Bars That Count by 5"
      },
      "maker": {
       "id": "graphs-data",
@@ -17150,7 +17150,7 @@
      "paper": [
       {
        "type": "G1-350",
-       "title": "Fill in the Blank Sentences",
+       "title": "Fill-in-the-Blank Sentences",
        "core": "cloze-g1350",
        "easy": "cloze-easy-g1350-6",
        "hard": "cloze-hard-g1350-8",
@@ -17173,7 +17173,7 @@
      },
      "exit": {
       "slug": "cloze-g1350-2",
-      "title": "Fill in the Blank Sentences"
+      "title": "Fill-in-the-Blank Sentences"
      },
      "maker": {
       "id": "sentences",
@@ -20983,7 +20983,7 @@
       },
       {
        "type": "G2-286",
-       "title": "Word Classes: Sort Twelve Words",
+       "title": "Parts of Speech: Sort Twelve Words",
        "core": "word-classes-fruits-g2286",
        "easy": "word-classes-easy-desserts-and-sweets-g2286",
        "hard": "word-classes-hard-vegetables-g2286",
@@ -25048,7 +25048,7 @@
      "paper": [
       {
        "type": "G3-397",
-       "title": "Word Fields: Words for Go and Look",
+       "title": "Word Groups: Words for Go and Look",
        "core": "synonyms-g3397",
        "easy": "synonyms-easy-g3397-7",
        "hard": "synonyms-hard-g3397-12",
@@ -25063,7 +25063,7 @@
      },
      "exit": {
       "slug": "synonyms-g3397-2",
-      "title": "Word Fields: Words for Go and Look"
+      "title": "Word Groups: Words for Go and Look"
      },
      "maker": {
       "id": "word-meaning",
@@ -30133,7 +30133,7 @@
      "paper": [
       {
        "type": "K-203",
-       "title": "Healthy Eating: Everyday Foods and Sometimes Foods",
+       "title": "Everyday Foods and Sometimes Foods",
        "core": "science-sort-k203",
        "easy": "science-sort-easy-k203-2",
        "hard": "science-sort-hard-k203-7"
@@ -30142,7 +30142,7 @@
      "routine": "Children sort food pictures from grocery flyers and a few clean, empty packages (a milk carton, a raisin box, a cookie box) into two hula hoops, everyday foods and sometimes foods. Then plan a class picnic snack of everyday foods: children vote on the fruits and vegetables, and you check your allergy list.",
      "exit": {
       "slug": "science-sort-k203-2",
-      "title": "Healthy Eating: Everyday Foods and Sometimes Foods"
+      "title": "Everyday Foods and Sometimes Foods"
      },
      "maker": {
       "id": "sorting",
@@ -30439,7 +30439,7 @@
      "paper": [
       {
        "type": "K-374",
-       "title": "Crossing the Road Safely: the Steps",
+       "title": "Crossing the Road Safely: The Steps",
        "core": "road-safety-k374",
        "landing": "crossing-the-road-safely-steps"
       },
@@ -39218,7 +39218,7 @@
      "paper": [
       {
        "type": "K-377",
-       "title": "Bird's-Eye View: From the Side and From Above",
+       "title": "Bird's-Eye View: From the Side and from Above",
        "core": "maps-k377",
        "easy": "maps-easy-k377-7",
        "hard": "maps-hard-k377-12",
@@ -39235,7 +39235,7 @@
      "routine": "Hold a cup, a block, and a book at eye level: that is the side. Set each on the floor; children look straight down: that is from above. Trace around the bottom of each on paper. On butcher paper, draw the room's walls; children glue cut-paper shapes for the tables, rug, bookshelf, and door where they really are: our first map.",
      "exit": {
       "slug": "maps-k377-2",
-      "title": "Bird's-Eye View: From the Side and From Above"
+      "title": "Bird's-Eye View: From the Side and from Above"
      },
      "maker": {
       "id": "maps-grids",
@@ -45666,7 +45666,7 @@
       },
       {
        "type": "K-345",
-       "title": "I Can: Tick What You Can Do",
+       "title": "I Can: Check What You Can Do",
        "core": "all-about-me-k345",
        "landing": "i-can-checklist-worksheet"
       },
@@ -47134,7 +47134,7 @@
      "paper": [
       {
        "type": "K-432",
-       "title": "Tracing Pictures for Kids: Big, Middle and Small",
+       "title": "Big, Medium, Small",
        "core": "picture-tracing-easy-k432-3",
        "level": 1
       },
@@ -47887,7 +47887,7 @@
       },
       {
        "type": "K-408",
-       "title": "Babies and Mothers Maze on the Farm",
+       "title": "Help Each Baby Find Its Mother",
        "core": "maze-puzzles-k408",
        "screen": 1,
        "landing": "baby-animals-and-mothers-maze-farm"
@@ -50037,7 +50037,7 @@
      "paper": [
       {
        "type": "K-424",
-       "title": "Tracing Pictures for Kids: Spirals and Loops",
+       "title": "Bakery Swirls",
        "core": "picture-tracing-easy-k424-2",
        "level": 1
       },
@@ -51440,7 +51440,7 @@
      "paper": [
       {
        "type": "K-203",
-       "title": "Healthy Eating: Everyday Foods and Sometimes Foods",
+       "title": "Everyday Foods and Sometimes Foods",
        "core": "science-sort-easy-k203-3",
        "level": 1
       }
@@ -54823,7 +54823,7 @@
       },
       {
        "type": "K-432",
-       "title": "Tracing Pictures for Kids: Big, Middle and Small",
+       "title": "Big, Medium, Small",
        "core": "picture-tracing-easy-k432-4",
        "level": 1
       },
@@ -56458,7 +56458,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Picture Maze: Help the Hedgehog Reach the Apple Tree",
+       "title": "Help the Hedgehog Reach the Apple Tree",
        "core": "maze-puzzles-k405",
        "easy": "maze-puzzles-easy-k405-2",
        "hard": "maze-puzzles-hard-k405-24",
@@ -56470,11 +56470,11 @@
      "screen": {
       "kind": "page",
       "slug": "maze-puzzles-k405-14",
-      "title": "Picture Maze: Help the Hedgehog Reach the Apple Tree"
+      "title": "Help the Hedgehog Reach the Apple Tree"
      },
      "exit": {
       "slug": "maze-puzzles-k405-13",
-      "title": "Picture Maze: Help the Hedgehog Reach the Apple Tree"
+      "title": "Help the Hedgehog Reach the Apple Tree"
      },
      "maker": {
       "id": "mazes",
@@ -56626,7 +56626,7 @@
      "paper": [
       {
        "type": "G1-420",
-       "title": "Big Picture Maze for 1st Grade: The Orangutan in the Jungle",
+       "title": "Help the Orangutan Find the Banana Tree",
        "core": "maze-puzzles-g1420",
        "easy": "maze-puzzles-easy-g1420-2",
        "hard": "maze-puzzles-hard-g1420-10",
@@ -56635,7 +56635,7 @@
       },
       {
        "type": "G1-423",
-       "title": "Tangled Lines Puzzle: Whose Kite Is It?",
+       "title": "Whose Kite Is It?",
        "core": "maze-puzzles-g1423",
        "easy": "maze-puzzles-easy-g1423-2",
        "hard": "maze-puzzles-hard-g1423-8",
@@ -56644,7 +56644,7 @@
       },
       {
        "type": "G1-425",
-       "title": "Avoid the Walruses: Polar Bear Maze",
+       "title": "Bring the Polar Bear Home Safely",
        "core": "maze-puzzles-g1425",
        "easy": "maze-puzzles-easy-g1425-2",
        "hard": "maze-puzzles-hard-g1425-10",
@@ -56656,11 +56656,11 @@
      "screen": {
       "kind": "page",
       "slug": "maze-puzzles-g1420-7",
-      "title": "Big Picture Maze for 1st Grade: The Orangutan in the Jungle"
+      "title": "Help the Orangutan Find the Banana Tree"
      },
      "exit": {
       "slug": "maze-puzzles-g1420-6",
-      "title": "Big Picture Maze for 1st Grade: The Orangutan in the Jungle"
+      "title": "Help the Orangutan Find the Banana Tree"
      },
      "maker": {
       "id": "mazes",
@@ -56897,7 +56897,7 @@
      "paper": [
       {
        "type": "G1-422",
-       "title": "Town Maze: Find the Shortest Way",
+       "title": "The Shortest Way to the Surfboard",
        "core": "maze-puzzles-hard-g1422-8",
        "level": 3,
        "easy": "maze-puzzles-g1422",
@@ -56909,11 +56909,11 @@
      "screen": {
       "kind": "page",
       "slug": "maze-puzzles-hard-g1422-10",
-      "title": "Town Maze: Find the Shortest Way"
+      "title": "The Shortest Way to the Surfboard"
      },
      "exit": {
       "slug": "maze-puzzles-hard-g1422-9",
-      "title": "Town Maze: Find the Shortest Way"
+      "title": "The Shortest Way to the Surfboard"
      },
      "maker": {
       "id": "mazes",

@@ -499,7 +499,7 @@ module.exports = {
     },
     // ── Der Wald ───────────────────────────────────────────────────────────────────────────────────────────────────
     '2:forest-species-hunt': {
-      title: 'Artensuche im Wald: Feldblatt mit Bildschlüssel',
+      title: 'Artensuche im Wald: Beobachtungsblatt mit Bildschlüssel',
       objective: 'Die Kinder suchen im Wald Arten nach einem Bildschlüssel, ordnen sie als Baum, andere Pflanze, Tier oder Pilz ein und halten fest, wovon sie am meisten gefunden haben.',
       routine: 'Vor dem Waldgang füllt ihr eine Fühlkiste mit Fundstücken: Zapfen, Moos, Rinde, eine Feder, ein Fichtenzweig. Die Kinder ertasten und benennen sie. Im Wald bekommt jede Kleingruppe einen Eierkarton als Waldschatzkiste für Dinge, die schon am Boden liegen; lebende Pflanzen werden nicht ausgerissen. Ihr bleibt auf dem Weg, probiert nie Beeren oder Pilze und sucht euch danach nach Zecken ab.',
       note: {

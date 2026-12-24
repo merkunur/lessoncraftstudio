@@ -15,7 +15,7 @@ import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, countedLessons, fill, gradeTexts, pageHref, pageThumb, paperHref, preschoolTexts, standardName, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { colon } from '@/lib/colon';
-import { curriculumCodeLinks } from '@/lib/curriculum-pages';
+import { curriculumCodeLinks, titleLink } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
 import { getAssessmentUi, getUnitCheck, uiForGrade } from '@/lib/assessments';
@@ -44,7 +44,7 @@ function Standards({ lesson, ui, codeLinks }: { lesson: UnitLesson; ui: UnitUi; 
         // without codes is found by the title of the part the objective stands under
         const byCode = s.code ? codeLinks[`${s.framework} ${s.code}`] : undefined;
         const name = standardName(s.framework, s.code);
-        const byTitle = !s.code && s.title ? codeLinks[`${s.framework} · ${s.title}`] : undefined;
+        const byTitle = !s.code && s.title ? titleLink(codeLinks, s.framework, s.title) : undefined;
         return (
           <li key={i} className={`un-standard un-standard-${s.rel}`}>
             <span className="un-standard-rel">{label[s.rel]}</span>
@@ -241,7 +241,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: numbe
 export default async function UnitPage({ locale, unit, ui: texts, plan }: { locale: string; unit: Unit; ui: UnitUi; plan: UnitPlan | null }) {
   // a preschool theme takes the texts written for preschool where the language has them (`<key>_P`: Swedish förskola)
   const ui = unit.subject === THEME_SUBJECT ? preschoolTexts(texts) : unit.grade === 'K' ? gradeTexts(texts, 'K') : texts;
-  const codeLinks = await curriculumCodeLinks(locale);
+  const codeLinks = await curriculumCodeLinks(locale, unit.grade);
   // a lesson that hands out a reader links to the books of the same set or level (the reader hubs, Part 8.2)
   const readerUi = await getReaderUi(locale);
   const readerLinks: Record<number, ReaderLink> = {};

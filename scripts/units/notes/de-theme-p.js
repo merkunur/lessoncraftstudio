@@ -65,13 +65,13 @@ add('K:class-rules#kita-ankommen',
   'Stuhlkreis: Du fragst: „Was brauchen wir, damit es allen hier gut geht?“ Die Kinder schlagen Regeln vor; ihr wählt drei oder vier und spielt jede vor: langsam gehen statt rennen, warten, bis man dran ist, Spielsachen aufräumen, beim Vorlesen zuhören. Zu jeder Regel malt ein Kind ein Bild; die Regeln hängen in Augenhöhe der Kinder.',
   ['Regeln sammeln im Stuhlkreis: Was brauchen wir, damit es allen gut geht?',
     'Regeln vorspielen: einmal so, einmal anders; die Gruppe sagt, was hilft.',
-    'Arbeitsblatt: Unsere Klassenregeln (bei uns: Gruppenregeln); Regel-Bild einkreisen, das andere durchstreichen.',
+    'Arbeitsblatt: Unsere Regeln; Regel-Bild einkreisen, das andere durchstreichen.',
     'Regelbilder malen und gemeinsam an die Wand hängen.',
     'Rückschau: Welche Regel hat heute gut geklappt? Jedes Kind zeigt auf ein Bild.'],
   'Nennt eine Gruppenregel und zeigt, wie man sie einhält',
   'Die Kinder halten Regeln nur für Verbote oder glauben, ein Kind, das eine Regel nicht einhält, sei ein böses Kind. Manche kreisen das Bild ein, das mehr Spaß verspricht (das rennende Kind).',
   'Sag: „Eine Regel schützt uns oder hilft uns.“ Frag bei jeder Regel: „Schützt sie uns, oder hilft sie uns?“ Sprich immer über das Tun, nie über das Kind: „Rennen im Flur ist gefährlich.“ Lies jede Bildreihe vor, die Kinder entscheiden.',
-  'Das Blatt heißt „Unsere Klassenregeln“; sag in der Kita „Gruppenregeln“. Es hat zwei Reihen; in jeder zeigt es dasselbe Kind zweimal, einmal hält es die Regel ein, einmal nicht. Du liest jede Reihe vor, das Kind kreist das Bild mit der Regel ein und streicht das andere durch. Die Dreijährigen zeigen auf das Bild, die Älteren sagen, ob die Regel uns schützt oder hilft.');
+  'Es hat zwei Reihen; in jeder zeigt es dasselbe Kind zweimal, einmal hält es die Regel ein, einmal nicht. Du liest jede Reihe vor, das Kind kreist das Bild mit der Regel ein und streicht das andere durch. Die Dreijährigen zeigen auf das Bild, die Älteren sagen, ob die Regel uns schützt oder hilft.');
 
 add('K:class-vote#kita-ankommen',
   'Wir stimmen ab: Welches Buch lesen wir?',
@@ -79,13 +79,13 @@ add('K:class-vote#kita-ankommen',
   'Stuhlkreis mit zwei echten Bilderbüchern: Jedes Kind bekommt einen Muggelstein und legt ihn vor das Buch, das es hören möchte. Ihr zählt die Steine gemeinsam, legt sie in zwei Reihen nebeneinander und seht, wo mehr liegen. Das Gewinnerbuch liest du sofort vor; das andere kommt morgen dran.',
   ['Abstimmung mit Muggelsteinen: Jedes Kind legt einen Stein vor sein Lieblingsbuch.',
     'Steine zählen und in Reihen legen: Wo liegen mehr? Das Gewinnerbuch vorlesen.',
-    'Arbeitsblatt: Unsere Klassenabstimmung; Buch einkreisen, für jede Stimme ein Kästchen anmalen.',
+    'Arbeitsblatt: Wir stimmen ab; Buch einkreisen, für jede Stimme ein Kästchen anmalen.',
     'Das zweite Buch vorlesen: Auch wer verloren hat, hört eine Geschichte.',
     'Neue Abstimmung: Welches Spiel spielen wir im Garten? Mit Steinen abstimmen.'],
   'Gibt eine Stimme ab und weiß, dass die meisten Stimmen gewinnen',
   'Die Kinder stimmen zweimal ab oder nehmen das Buch, das die Freundin nimmt. Viele finden es ungerecht, wenn ihr Buch verliert, oder halten das Gewinnerbuch für das „beste“.',
   'Sag: „Jedes Kind hat eine Stimme. Die meisten Stimmen gewinnen, und wir machen alle mit.“ Frag: „Wie viele Stimmen hat dieses Buch? Wo sind mehr Kästchen angemalt?“ Zählt gemeinsam laut.',
-  'Das Blatt hat zwei Bücher (eins mit Dinosaurier, eins mit Rakete), zu jedem zwei Reihen mit zehn Kästchen; ihr malt oben von 1 bis 10 und unten weiter ab 11. Das Blatt heißt „Unsere Klassenabstimmung“; sag in der Kita „Gruppenabstimmung“. Es gibt kein Falsch: Jede Stimme gehört dem Kind. Bei Gleichstand stimmt ihr noch einmal ab.');
+  'Das Blatt hat zwei Bücher (eins mit Dinosaurier, eins mit Rakete), zu jedem zwei Reihen mit zehn Kästchen; ihr malt oben von 1 bis 10 und unten weiter ab 11. Es gibt kein Falsch: Jede Stimme gehört dem Kind. Bei Gleichstand stimmt ihr noch einmal ab.');
 
 add('K:put-materials-back#kita-ankommen',
   'Aufräumen: Alles hat seinen Platz',

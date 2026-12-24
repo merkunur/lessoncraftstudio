@@ -59,7 +59,7 @@ const readDirection = (type, title, text) => {
   return null;
 };
 // (fr-units-world-k, 2026-12-22) read on the page by hand: the song of the page stands right after the direction
-const HAND = { fr: { 'lecture-de-consignes-k086-2': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'lecture-de-consignes-k086-4': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.' } }[loc] || {};
+const HAND = { fr: { 'lecture-de-consignes-k086-2': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'lecture-de-consignes-k086-4': 'Écoute le loup. Colorie un rond pour chaque habit qu’il met.', 'droite-numerique-k160-3': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.', 'droite-numerique-k160-4': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.', 'droite-numerique-k160-5': 'Compte les points du dé. Avance ou recule, puis colorie la case d’arrivée.' } }[loc] || {};
 // native pages with a direction in quite other words than the type's; each read on its printed page (2026-12-23)
 const SEEN = { nl: 'G1-167 G1-168 G1-173 G1-591 G1-624 G1-882 K-664'.split(' ') }[loc] || [];
 // (sv-fr-defects-3, 2026-12-23) the easier copies have a direction of their own (level-instructions.json, or an instruction of the type's strings) and an

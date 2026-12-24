@@ -611,14 +611,14 @@ module.exports = {
       }
     },
     "1:sun-earth-moon": {
-      "say": "«Hver setning handler om Solen, Jorden eller Månen. Les den, og sett kryss på riktig sted.»",
+      "say": "«Hver setning handler om sola, jorda eller månen. Les den, og sett kryss på riktig sted.»",
       "first": "Les ordene øverst på arket høyt. Les den første setningen to ganger. Alle tenker litt før noen svarer. Sett krysset sammen.",
-      "stuck": "Les setningen høyt for eleven. Eleven prøver ett navn om gangen: «Kan dette være sant om Månen?» Passer det ikke, prøver eleven det neste.",
+      "stuck": "Les setningen høyt for eleven. Eleven prøver ett navn om gangen: «Kan dette være sant om månen?» Passer det ikke, prøver eleven det neste.",
       "byType": {
         "G1-378": {
-          "say": "«Hver setning handler om Solen, Jorden eller Månen. Les den, og sett kryss på riktig sted.»",
+          "say": "«Hver setning handler om sola, jorda eller månen. Les den, og sett kryss på riktig sted.»",
           "first": "Les ordene øverst på arket høyt. Les den første setningen to ganger. Alle tenker litt før noen svarer. Sett krysset sammen.",
-          "stuck": "Les setningen høyt for eleven. Eleven prøver ett navn om gangen: «Kan dette være sant om Månen?» Passer det ikke, prøver eleven det neste."
+          "stuck": "Les setningen høyt for eleven. Eleven prøver ett navn om gangen: «Kan dette være sant om månen?» Passer det ikke, prøver eleven det neste."
         },
         "G1-391": {
           "say": "«Se på kilen i hver rad. Blir den lyse delen større, eller blir den mindre? Skriv 1 til 5 under bildene i den rekkefølgen.»",

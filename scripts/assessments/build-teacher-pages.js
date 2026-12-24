@@ -247,6 +247,18 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
       const again = await page.pdf({ path: file, format: PAPER, printBackground: true, preferCSSPageSize: true });
       pages = (Buffer.from(again).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
     }
+    // (2026-12-24) a check whose first page runs over by a row or two (a second page that is nearly
+    // empty): the rows and the lists a little closer, kept only when that saves the page; the letters keep their size
+    if (pages > 3) {
+      const before = pages;
+      for (const w of [42, 58, 34]) { // the width of the lesson column: which one saves most lines depends on the texts beside it
+        const tight = await page.addStyleTag({ content: '.how, .honest, .rule, .lead { max-width: none !important; } .how { margin-top: 2mm; } .how li { margin-top: 0.4mm; } .honest { margin-top: 2mm; padding: 2mm 4mm; } .eyebrow { margin-top: 2.5mm; } h2 { margin-top: 4.5mm; } table { margin-top: 2.5mm; } .left { margin-top: 1.5mm; } .score td { padding-top: 1.3mm; padding-bottom: 1.3mm; } .score tr.wp td { padding-top: 0.7mm; padding-bottom: 0.7mm; } .score:not(.reads) td:nth-child(2) { width: ' + w + '%; }' });
+        const again = await page.pdf({ format: PAPER, printBackground: true, preferCSSPageSize: true });
+        const now = (Buffer.from(again).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+        if (now < before) { fs.writeFileSync(file, again); pages = now; break; }
+        await tight.evaluate((e) => e.remove());
+      }
+    }
     // how to use + points · what next · class record (Wave 4: and one or two pages of How to score the writing)
     // a check with read-aloud parts adds its texts on a page or two of their own (Kindergarten stories, 2026-11-19)
     const reads = c.sections.some((x) => (x.readsA || []).length || (x.readsB || []).length);
@@ -254,7 +266,7 @@ tr.sum { break-before: avoid; page-break-before: avoid; }
     //  to five pages; a check of ten parts may take a second page for its parts)
     // (a placement check: three to five pages; with its writing guide four to six, as a unit check with a writing part)
     const marked = ui.markSay && c.sections.some((x) => (x.marksA || []).some(Boolean));
-    const ok = marked ? pages >= 3 && pages <= 7 : PLACEMENT ? (c.writing ? pages >= 4 && pages <= 6 : pages >= 3 && pages <= 5) : YEAR ? pages >= 3 && pages <= 5 : c.writing ? pages >= 4 && pages <= 6 : reads ? pages >= 4 && pages <= 5 : pages === 3;
+    const ok = marked ? pages >= 3 && pages <= 7 : PLACEMENT ? (c.writing ? pages >= 4 && pages <= 6 : pages >= 3 && pages <= 5) : YEAR ? pages >= 3 && pages <= (c.sections.length > 12 ? 6 : 5) : c.writing ? pages >= 4 && pages <= 6 : reads ? pages >= 4 && pages <= 5 : pages === 3;
     console.log((ok ? 'ok    ' : 'FAIL  ') + c.unit + ': ' + pages + ' page(s) → ' + path.relative(REPO, file));
     if (!ok) process.exitCode = 1;
     const shot = arg('shot', '');

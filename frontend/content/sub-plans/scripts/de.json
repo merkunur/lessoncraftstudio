@@ -2326,7 +2326,7 @@
   "K:healthy-food": {
    "say": "„Auf diesem Blatt sortiert ihr Lebensmittel danach, ob man sie oft oder lieber selten isst. Es gibt zwei Gruppen: Jeden Tag und Nur manchmal. Schaut jedes Bild genau an und zieht eine Linie zu der Gruppe, zu der es gehört.“",
    "first": "Lesen Sie die Namen der Gruppen vor und zeigen Sie dabei auf die Kästen. Fragen Sie: „Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?“ Nehmen Sie das erste Bild gemeinsam: Ein Kind sagt, was es sieht, die Klasse zeigt auf die passende Gruppe, dann ziehen alle die Linie.",
-   "stuck": "Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag."
+   "stuck": "Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Süßes und süße Getränke gibt es manchmal, Frisches vom Feld und vom Baum jeden Tag."
   },
   "1:food-groups": {
    "say": "„Lebensmittel gehören zu Gruppen. Verbindet jedes Lebensmittel mit seiner Lebensmittelgruppe.“",

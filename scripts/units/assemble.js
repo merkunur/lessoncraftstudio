@@ -57,6 +57,12 @@ const MIN_LESSONS = 4;
 const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen)(?:-|$)/;
 const MIN_PLAN_UNITS = 3; // a year plan of one or two units is a thin page: those units are found on the hub
 
+/** the title the sheet prints (printTitle: the page's own words), else the type's title: a lesson names a worksheet as the teacher finds it on the page (2026-12-24) */
+const bare = (t) => t.replace(/\u2060/g, '').replace(/\u2011/g, '-').replace(/[\u00a0\u202f]/g, ' ').replace(/\s*\|\s*/g, ' ').replace(/\s+/g, ' ').trim();
+const sheetTitle = (x) => {
+  if (!x || !x.printTitle || (x.title && bare(x.printTitle) === bare(x.title))) return x && x.title;
+  return x.printTitle.replace(/\u2060/g, '').replace(/\u2011/g, '-').replace(/\s*\|\s*/g, ' ').replace(/[\u00a0\u202f](?![?!:;»%€])/g, (m, i, all) => all[i - 1] === '«' ? m : ' ');
+};
 /** The name of a Swedish activity without the school year its page title carries (see the call). */
 /** an activity's page title without its tag after " | " and without a trailing grade phrase (fr, no, nl) */
 const GRADE_TAIL = {
@@ -99,6 +105,8 @@ function assemble(loc, opt = {}) {
   const strings = readJson(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + loc + '.json'));
   const toolContent = readJson(path.join(REPO, 'frontend', 'messages', 'tool-content', loc + '.json'), {});
   const makerNames = (readJson(path.join(REPO, 'frontend', 'messages', 'makers', loc + '.json'), {}).makers) || {};
+  // the title a copy prints when it is not its type's (page-names.js reads it from the live sheet)
+  const PAGE_NAMES = (readJson(path.join(__dirname, 'page-names.json'), {}).names || {})[loc] || {};
   const makerCopy = readJson(path.join(REPO, 'frontend', 'content', 'maker-landings', 'copy.' + loc + '.json'), {});
   const reg = REGISTRY_OF[loc];
   const fw = readJson(path.join(C, reg, 'framework.json'));
@@ -233,7 +241,7 @@ function assemble(loc, opt = {}) {
       themePages.set(slug, d.id); usedPagesOf(d).add(slug);
       const entry = pg[rung].find((y) => y.slug === slug);
       const label = L.titles && L.titles[slug];
-      const title = label || (strings[typeId] && strings[typeId].title && strings[typeId].title.replace(/\s*:\s*\{[A-Za-z_]+\}\s*$/, ''));
+      const title = label || PAGE_NAMES[slug] || (sheetTitle(strings[typeId]) && sheetTitle(strings[typeId]).replace(/\s*:\s*\{[A-Za-z_]+\}\s*$/, ''));
       if (!title || /\{[A-Za-z_]+\}/.test(title)) { bad(lw + ': the page ' + slug + ' has no title to show (give it one in `titles`)'); continue; }
       const level = { easy: 1, core: 2, hard: 3 }[rung];
       const row = { type: typeId, title, core: slug };
@@ -339,7 +347,7 @@ function assemble(loc, opt = {}) {
         // a type made per picture or per letter carries a placeholder in its title ("Color by Number: {UNIT}"): the unit
         // names the type, so a placeholder at the end is dropped; one in the middle of a title cannot be shown
         const label = L.titles && L.titles[typeId];
-        const title = label || (strings[typeId] && strings[typeId].title && strings[typeId].title.replace(/\s*:\s*\{[A-Za-z_]+\}\s*$/, ''));
+        const title = label || (sheetTitle(strings[typeId]) && sheetTitle(strings[typeId]).replace(/\s*:\s*\{[A-Za-z_]+\}\s*$/, ''));
         if (title && /\{[A-Za-z_]+\}/.test(title)) { bad(lw + ': the title of type ' + typeId + ' carries a placeholder (' + title + ')'); continue; }
         // the level the lesson hands out as its core page: 2 unless the lesson names another (`core`), because some
         // types teach a different step at each level (plus over the ten at level 1, plus and minus at level 2)
@@ -358,7 +366,7 @@ function assemble(loc, opt = {}) {
         if (!core) { bad(lw + ': every page of type ' + typeId + ' at level ' + lv + ' is handed out by an earlier lesson of the unit'); continue; }
         const a = assets.types[typeId] || {};
         // a lesson may give a page a label of its own (`titles`), where two of its pages print the same title
-        const row = { type: typeId, title: (L.titles && L.titles[typeId]) || title, core: core.slug };
+        const row = { type: typeId, title: (L.titles && L.titles[typeId]) || PAGE_NAMES[core.slug] || title, core: core.slug };
         if (lv !== 2) row.level = lv;
         if (easy) row.easy = easy.slug;
         if (hard) row.hard = hard.slug;

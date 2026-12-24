@@ -448,7 +448,7 @@ module.exports = {
       },
     },
     'K:healthy-food': sort('Lebensmittel danach, ob man sie oft oder lieber selten isst', ['Jeden Tag', 'Nur manchmal'], 'Was esst ihr, damit ihr stark und gesund bleibt? Was ist eher etwas für besondere Tage?',
-      'Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Ungesundes darf man ab und zu essen, aber nicht jeden Tag.'),
+      'Fragen Sie: „Ist da viel Zucker oder viel Fett drin? Kommt es direkt vom Feld, vom Baum oder vom Tier?“ Sagen Sie dazu: Süßes und süße Getränke gibt es manchmal, Frisches vom Feld und vom Baum jeden Tag.'),
     '1:food-groups': {
       say: '„Lebensmittel gehören zu Gruppen. Verbindet jedes Lebensmittel mit seiner Lebensmittelgruppe.“',
       first: 'Lesen Sie die Namen der Gruppen vor und lassen Sie die Kinder zu jeder Gruppe ein Lebensmittel nennen. Lösen Sie das erste Lebensmittel gemeinsam.',

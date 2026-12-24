@@ -1,143 +1,54 @@
-# Defect queue: fixed in ONE batch per language group
+# Defect queue
 
-**Since 2026-12-21:** the worksheet-page items of a language are republished in one batch as the last milestone of that
-language's own session (PLAN §0 rule 7); only items that need the maker release wait for the long build after nl.
+Written 24 December 2026, when Swedish, French, Norwegian and Dutch were closed: only what is still open. The old text stays in git.
 
-Operator rulings 2026-12-07: a defect found in an existing page (a picture a child names differently, a weak picture,
-a style problem) is recorded here, not fixed one round at a time. When the daily teaching system is complete in the
-first six languages (en, de, sv, fr, no, nl), everything below for those languages is fixed together AT THE SOURCE
-(operator ruling 2026-12-07): the library picture itself is replaced (backup first) or the vocabulary word is fixed,
-then every page that shows it is regenerated, one republish chain with TRAPS.md "Republish" (was HANDOFF §6), one maker release. No page-local
-swaps, no overlay layer, no extra review round for a swap. The other five languages (fi, da, it, es-MX, pt-BR) get the same batch when they are complete.
+**Rules.** A defect in an existing page is written here, not corrected one round at a time; the worksheet pages of a language are renewed in one
+batch at the end of that language's own session (PLAN §0 rule 7). Pictures and words are corrected AT THE SOURCE, then every page that shows them
+is renewed (TRAPS.md "Republish"). Content that teaches something FALSE is corrected the same day.
+One line per defect: language · page or picture · what is wrong · the correction.
 
-**Exception:** content that teaches something FALSE (a wrong answer, a wrong word form, a picture of another thing than
-its word) is fixed the same day, not queued.
+## 1. Small things in the closed languages (nothing here teaches something false)
+- nl · 35 screen lessons use the same sheet on paper and on screen.
+- no · the colouring book sauene-skal-hjem has no drawing of a bell.
+- fr · the cursive q on the sheet of a sound has a short tail.
+- sv · words `mango` and `sphere` in the picture vocabulary.
+- all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December).
+- Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`).
 
-## Waiting for the final batch
+## 3. German session
+- One plan per Land, each one school year (Mathe 2: 43 weeks, 3: 46; Deutsch 46, 58, 62; Sachunterricht 47 to 50).
+- 41 sheets stand in a unit above their class (Mathe 2: 21, Deutsch 2: 15, Sachunterricht 5); G1-965 in Klasse 1 to 3; G2-975, 977, 978 in Klasse 3.
+- Kita units hand out 47 sheets that ask the child to read or write (K-324 31, others 16): `closing/kita-read-write.tsv`. Take the easy page, or a
+  direction for the ear. K-213: the easy page only.
+- New pages wanted: K-347 easy vehicles, K-351 level 3, K-258 level 1.
+- Some Sachunterricht types have the same page at all levels (not measured yet).
 
-1. **The held pages of live fix round 10** (`lcs-stage-d/stage-f/livefix-1130/held-10d.jsonl`, 372 pages, plus 4 that
-   failed the lf10d rebuild: en digraphs-hard-g1380-19, en digraphs-hard-g1394-16, en write-the-word-hard-weather-g1259,
-   es escribir-la-palabra-dificil-deportes-bn-g1259-4). Their live versions stay as they are until the batch. The batch replaces the
-   library pictures they wait for (the round-10 drawings in `data/art/colour-art.json` become the library pictures),
-   fixes the words, regenerates every page showing them (`tools/guessfix-regen.js --tag=<tag> --only-live`), compares and
-   republishes (chain as `r10/lf10d/chain-lf10d.sh`). The page-local swaps drafted in `in-place-grid.json` are NOT used.
-2. **The maker release with the round-10 drawings** (308 drawings in `data/art/colour-art.json`, committed
-   `de22f07f3`): one full `scripts/makers/build-bundles.js`, the gates the change touches (parity, play-shell,
-   copy-range, zoom-checks; the full suite already passed everything else on 2026-12-07), `release-pack.js`, deploy,
-   browser check that a redrawn picture is served from `/makers-assets/overlay-512/<sha>/…`.
-3. **The phonics pipeline rerun** for sv/da/de/fi (NEXT-SESSION.md: de evergreen, da sled back into the sound boxes).
-   **DONE 2026-12-09** (711d91b51, approved-words + quarantine reports).
+## 4. English and German checks and substitute lessons (one build, no new content)
+- 208 read-aloud cards without a picture mark (`lists/listening-cards-without-mark.tsv`, de 112, en 96): add `listenMark` to lists/en.json and lists/de.json and
+  `markSay`, `mark_*` to ui.en and ui.de, build these checks.
+- Substitute lessons hand out the copy of the lesson: switch `fresh-copies.json` on for en and de, read every spoken text against its new copy.
 
-**Batch DQDE, 2026-12-09 (711d91b51; chain `livefix-1130/r10/dqde/chain-dqde.sh`):** the 256 round-10 redraws became the
-library pictures (backup first), German reads applied, and every live page that shows a replaced picture was rebuilt
-and republished in place: 35,197 pages in 22 folders (11 languages × indexed/noindex), 0 failed; HANDOFF §6 done
-(injections restored, titles and descriptions restored against 08:00 that day, repoint, identity), ladder missing 0 in
-all 11. Items 1 and 3 above are done except for what is listed here, which stays for the final batch:
-- **766 live pages show a replaced picture but could not be rebuilt** (`r10/dqde/not-rebuilt.jsonl`): mostly a pinned
-  theme that no longer has enough pictures to render the page (fruits 83, post office 33, reptiles 21, farm animals 18,
-  animals 18, pets 17, spring 16, toys 13, insects 12, …: the theme gets pictures, never a substitute theme), 138 with
-  no fresh ZIP, and the K-405/G1-420 maze scenes whose hero or goal drawing no longer fits its cut (place them again).
-- **305 held pages** (`r10/dqde/held-dq.jsonl`): 223 wait for drawings, 58 for a ruling, 24 for a read; 30 of them
-  German (`de-held-final.txt`: winter/hat, camping/camper, boots redraws; stapler, octopus, ox, Strauß rulings).
-- 2 pages held for a description below the band: es palabras-que-riman-k352, en money-easy-desserts-and-sweets-g2290.
-- Item 2 (the maker release with the round-10 drawings) is not done.
+## 4b. English
+- The picture `trousers` prints the British word "Trousers"; an American child says "pants". One word in REFERENCE TRANSLATIONS/image-vocabulary.js, then
+  the English pages that print it (10 list the picture; seen on word-tracing-hard-clothing-k284-222).
 
-- all · library pictures found by the Swedish SV-2a review (2026-12-09; the new pages avoid them or print the word):
-  `around the house/pillow` (reads as a book or soap), `around the house/stairs` (reads as toy blocks; the library has no
-  staircase), `post office/scale` (reads as a lamp or post: draw a kitchen or bathroom scale), `post office/package`
-  (a box with holes in the lid is wanted for G2-711), `winter/sled` (not read as kälke), `clothing/shirt` (short-sleeved,
-  reads as a blouse: draw a buttoned long-sleeved shirt), `around the house/kitchen` (reads as a room: show a stove and
-  fridge) · redraw into the library, regenerate the live pages that show them.
-- all · library pictures found by the Swedish SV-2b review (2026-12-09; the new pages refuse them): `tools/nail` (a thin
-  line at print size: draw a nail with a clear head and point, at an angle), `camping/forest` (reads as a bush: a group of
-  fir trees), `animals/moose` and `forest creatures/moose` (read as a deer: a grown moose with broad flat antlers), and
-  two pictures the library lacks: a rowing boat with oars (`vehicles/boat` is a motorboat) and a lake fish such as a
-  perch or pike (`pets/fish` is a goldfish) · redraw/add into the library, regenerate the live pages that show them.
-- sv · G1-207 «De fyra matgrupperna» (published in Swedish) · teaches the US four food groups; Swedish schools teach
-  Livsmedelsverkets tallriksmodell (found by the NO/SO year design, 2026-12-09) · a Swedish bank on the plate model (or
-  refuse the type in sv and replace it by the NO plate-model page when that batch is built), regenerate the sv pages.
+## 5. Swedish
+- Nothing open. (K-375, long family words: no förskoleklass unit hands it out; the reviewer's change was "årskurs 1".)
 
-## Added later
-(one line per defect: language · page slug or library picture · what is wrong · the source fix)
-- sv · lesson and worksheet titles «Hjärteorden …» / «hjärteord» (units.sv.json 22×, strings.sv.json G1-712/717/721/728, and the checks that copy the lesson titles) · the Swedish school term is «hjärtord» (the check pages already say «Hjärtord»); «hjärte-» is the old compound form · rename at the source (units.sv.json lesson titles + the four type titles), regenerate the pages and re-assemble the checks (found by the checks-sv native read, 2026-12-09)
-- no · G2-344 logic-puzzles (data/b3/locales/logic-puzzles.no.json) · the instruction ends «sett ring om svaret»; «sett ring rundt svaret» is the natural bokmål · fix the string, regenerate the no G2-344 pages.
-- fr, nl (and check no) · the year plans run past the school year (fr CP 42 / CE1 43 weeks vs 36; nl groep 4 46 / groep 5 47 vs 40) · the year designers filled the sessions without the 3 closing days each unit adds · trim each over-long plan to its school year (move the last lessons/units to an extension list or merge thin lessons), re-run assemble + gates.
-- no · activity titles in English Title Case (e.g. «Vis Pluss Og Minus På Tierammen», «Raske Regnefakta Til 5 – Pluss Og Minus», «Sammenlign Tosifrede Tall Med Større Enn, Lik Og Mindre Enn») · Norwegian uses sentence case · fix the activity title strings (mini tools/*-activities.json, no) and re-assemble the units — titles of indexed activity pages: needs the operator's yes before changing <title>.
+## 6. Pictures to draw
+- rowing boat with oars · German police officer · German fire fighter · smartphone · brown and yellow ducklings (four German books) · butterfly pupa ·
+  white cherry blossom · Urkunde · hi-vis vest with stripes · Adventskranz · calf drinking · long-jumping child · Steinadler ·
+  a child recording a singing child, a child typing a name into a game (K-793) · stapler, octopus, ox, ostrich, winter hat (held pages)
+- About 300 live pages show an older picture and cannot be built today, mostly letter pages (K-317, K-318, G1-305) whose letter has too few
+  clear pictures: `closing/pages/NOT-BUILDABLE.tsv`. The way out is more pictures per letter. The pages are not wrong.
 
-- **DONE 2026-12-07 (3bdc945aa, chain afact, 37 pages ×11):** ~~SAME DAY (false content, live):~~ de G2-342 tiersteckbrief: Marienkäfer and Adler «Lebensraum: Luft» (the G2-318 ban), Marienkäfer «Nahrung: Fleisch» (eats aphids) · G2-343 card 1: Kaninchen clues also fit Bär (two right answers) · fix the bank at source, regenerate, republish in place, HANDOFF §6.
-- all · library picture `pets/hamster` · a long thin pink mouse tail (German reader review 2026-12-09: children say «Maus») · redraw without tail (lcs-stage-d/stage-f/readers-de/BRIEF-ART-RDR.md) into the colour overlay, regenerate the live pages that show it. **Drawing done 2026-12-09** (71520cbe2, colour overlay; new builds use it, the German readers show it); the live pages that show it regenerate in the final batch.
-- all · library picture `body parts/nose` · a free-floating bright red tapered shape that reads as a clown nose or a chili · redraw a child's face with the nose as subject, skin-coloured (same brief), regenerate the live pages that show it. **Drawing done 2026-12-09** (71520cbe2, colour overlay, with vehicles bw/train: a train with a carriage); the live pages regenerate in the final batch.
-- sv · G3-779 Skriva ett brev eller en inbjudan, Lättare blad kopia 1 · the receiver choices «kompisen / mormor / rektorn» under «Skriv en inbjudan till ditt kalas» let a child invite the headteacher to its own party · replace «rektorn» with «grannen» in the bank, regenerate, republish yfr in place (F-4 åk 3 native review, 2026-12-10)
-- sv · G3-779 Grundblad · the frame already prints «Hej ____» and «Kram ____» (copy 2: «Hej», «Många kramar») beside a choice box «Börja med: Hej / Kära · Sluta med: Hälsningar / Många kramar», so the choice does nothing and «Kära mormor» cannot be written · print «Hälsning: ____» and «Avslutning: ____» lines instead, regenerate, republish yfr in place (same review)
-- sv · G3-781 Skriva och redigera på dator · the key box names a key «sudda»; no key is called that · print «backsteg» (‹tar bort en bokstav›), as the lesson note now says; regenerate, republish yfr in place (same review)
-- sv · vocab `gopher` (image-vocabulary sv «Gopher» is English) + G2-299 skriv-till-bilden-skogsdjur copy 3 (prints «gopher» and «kardinal», neither a Swedish forest animal) · sv word «kindpåsråtta» (§A.13.58 gate), and the sv skogsdjur bank takes only Swedish forest animals (grävling, domherre, hackspett …); regenerate, republish in place (Swedish sub-day review 2026-12-13; the åk 3 sub days avoid that copy)
-- sv · G2-738 läsförståelse «Till läraren» · tells the teacher to cut the six pages apart and staple them; a page the vikarie also reads · drop the cut-and-staple sentence (read the fact book on the two sheets)
-- sv · G2-704 stavningsregler (all four copies) · facit words banan, paket, tomat, staket: if the gap sits after the unstressed first vowel the page's own rule «kort vokal → två konsonanter» gives a wrong answer · verify the gap position on the sheet; gap only in the stressed syllable or swap for first-syllable-stressed words
-- sv · G2-358 synonymer card «kvick» · distractor «lustig» is defensible (kvick = slagfärdig) · replace with a clearly wrong word («sömnig»)
-- sv · G2-349 fyll-i-rätt-ord · «Många ___ pickar korn på gården» (hen picture) takes both «hönor» and «höns» · «Två ___ pickar korn på gården.»
-- sv · G2-330 sammansatta-ord copy 3 «solglasögon» · three parts, so the line fits two places on a «two words» task · a two-part compound («snögubbe», «tandborste»)
-- sv · G3-755 rimord copy 2 «Snögubben» · «och moroten tog vår katt» reads as «the carrot took our cat» · «Till sist låg där bara en hatt. / Vår katt tog moroten i natt.», facit «hatt – natt»
-- sv · G3-751 läsförståelse saga + facit · mixed old adjective forms «Den äldste … Den yngste», «Den elake värden» · «Den äldsta … Den yngsta», «Den elaka värden»
-- sv · G3-758 (both copies) «Till läraren» facit · French quotes «…» · Swedish ”…”
-- sv · G3-738 copy 3 facit «Vad förstod Lisa på eftermiddagen?» restates the question · «Att morfar hade rätt: det blåste för mycket för att åka ut och fiska.» + the clue line
-- en · G1-331 / G1-334 core pages of the two-syllable unit · three-syllable words on a core page (E5 review) · two-syllable words only on core
-- all · library picture `fruits/mango` reads as a peach (E5 review) · redraw as a mango (cut shape, green-red skin)
-- all · G1-110 "Domino Math" (domino addition) pages carry `arrays-multiplication` in their address (array-tasks factory family word; content correct) · SEO only: re-slug with fix-deck-url-columns + redirects in the batch, if worth it
-- de · G3-311 «Mal-Familien» direction «Vervollständige mit dem Punktefeld …» while the field shows pictures (zebras, plums with a cut half that counts as 12) (G1 review 2026-12-14) · «Ergänze mit dem Bilderfeld alle vier Aufgaben.» + avoid the cut-fruit pictures in arrays
-- de · K-221 «Anlaute» direction says «Anfangslaut» where Fibel and Anlauttabelle say «Anlaut» (G1 review) · «Sprich das Wort zum Bild. Suche den Anlaut in der Anlauttabelle …»
-- de · letter types with letter groups (G1-697 Sch, G1-702 Eu, G1-704 St/Sp, G1-705 Pf, G1-698 ch) «Kreise den Buchstaben ein» (G1 review) · «Kreise den Buchstaben oder die Buchstabengruppe ein, die du hörst.»
-- de · G2-210 «Vom Plus zum Mal» direction «Zähle die gleich großen Gruppen» asks only for the groups, not their size (G1 review) · «Ergänze»; the step left the placement check
-- en, sv · placement forms still titled «… Check A» / «kunskapskoll A» (de now «Fassung A», `placeFormTitle`) · add placeFormTitle en/sv, rebuild the 18 placement form PDFs in the batch
-- all · year-check teacher pages: URLs break inside words (`year-pages.js` td.url word-break: break-all; placement pages fixed 2026-12-14 with urlBreaks) · same fix, rebuild year teacher pages
-- (2026-12-14, found during English C1) units.fr/nl/no.json are not what scripts/units/assemble.js writes today: a fresh assemble drops the "maker" link (logic-puzzles, template G3-379) from 6 lines per file — find why the maker lookup no longer resolves G3-379 for fr/nl/no, fix at the source, reassemble.
-- (2026-12-14, en wording) K-345 "I Can: Tick What You Can Do" and G1-414 "What Changed? Tick the Words" use British "tick" on live English pages: American = "check" ("I Can: Check What You Can Do", "Check the Words"); fix the en strings, republish in place (TRAPS "Republish" chain). ("tick marks" on G1-248/279/280 number lines is American and stays.)
-- (2026-12-16, G5a review) de · G3-353 (all levels) instruction «… in den linken Kreis, was darüber zu sehen ist» is unclear (darüber = über dem Kreis?) · «Schreibe die Nummer jedes Bildes an seinen Platz: in den linken Kreis die Bilder der Art, die über dem Kreis steht, in den rechten Kreis die großen Bilder, in die Mitte, was in beide Kreise passt, und in den Kasten außerhalb der Kreise, was in keinen passt.»; republish in place
-- (2026-12-16, German readers G2b review) all · library pictures: `vehicles/fire_truck` shows a Mercedes star on the grille (a brand) and no ladder; the `nest`/`bird_nest` pictures show chicks with combs (they read as hens, not songbird chicks); `pets/gerbil` is drawn as a golden hamster (round, no long furry tail) — a page that says «Rennmaus» would be wrong; there is no guinea-pig picture that reads as a Meerschweinchen · redraw fire truck without emblem with a ladder, nest chicks without combs, a true gerbil (keep the current drawing as a second hamster), a Meerschweinchen; regenerate the live pages that use them (G2b books avoid them for now)
-- (2026-12-16, LIT-A review) de · live G1-309 Reimwörter (16 pages) + K-546 Lagebeziehungen (15): German rhyme bank showed Lamm as a grown sheep, Eis as a frozen pond, Quadrat as a grey square; position sentences used Zylinder · banks fixed at source (rhyming-words.de.json, position-items.js de branch) → REPUBLISH IN PLACE with the LIT-A publish (republish chain, TRAPS.md)
-- (2026-12-16, Kita notes G5d) de · Kita-Themen hands out pages that ask a 3-6-year-old to READ: K-324 L2/L3 «lies sein Wort», K-629 «Lies dann», K-361/K-365 legend, K-356 match to the word, K-368 «kreise seinen Namen», K-372 shape name, K-064 AUF/UNTER on the cards · Kita copies say «Hör zu / zeig» (the adult reads); or hand out the leicht page only (kita-pages.de.js prefers leicht already)
-- (2026-12-16, Kita notes G5d) de · pages that ask a Kita child to WRITE: K-345 «Schreibe», K-354 lines, K-006/K-023/K-343/K-427/K-445 write the number, K-467 L3, K-374/K-379 «schreibe 1-4», K-991 L2/L3 «Schreib 1, 2, 3», K-870 L2/L3, K-885 L3, K-726 L3 · «male Punkte / kreise ein / lege» on the Kita-used levels (K-991 L1 already «Male 1, 2 oder 3 Punkte»)
-- (2026-12-16, Kita notes G5d) de · K-213 L2/L3 «Dienstleistung, Industrie» is school vocabulary (Kita uses the leicht page) · keep for Vorschule; Kita takes L1 only
-- (2026-12-16, Kita notes G5d) de · K-712 «Unsere Klassenregeln», K-726 «Klassenabstimmung»: a Kita says «Gruppe» (the Kita units show «Unsere Gruppenregeln», «Wir stimmen ab» as lesson titles) · a Kita variant title or a neutral «Unsere Regeln», «Wir stimmen ab»
-- (2026-12-16, G5bc fix) de · K-351 L3 does not build in German (7 picture pairs, needs 8) and K-258 L1 does not build in German: the Vorschule lessons keep those levels out (noHard / noEasy in defs) · add the missing German pair / level-1 bank, then lift noHard/noEasy
-- (2026-12-16, Kita units review) all · library theme `farm animals bw` holds crab, camel, yak, unicorn (and swan, fish, bee) beside the farm animals: every page drawn from it (picture cards, Paare bilden, Schwungübungen, sorting) can show a crab as a Bauernhoftier · fix at the source: take those pictures out of the theme (library theme membership, the protected library: no mv/rm, via the content manager / DB theme assignment), then regenerate the pages of that theme (422 live page versions in 11 languages, mostly K-236, K-324, G2-278, G1-242; list: lcs-stage-d/stage-f/vorschule-de/kita/farmbw-pages.txt); until then the Kita units never hand out a farm_animals_bw page
-- (2026-12-16, Kita units fix) de/all · K-294 Punkt zu Punkt: the picture is already drawn in full; the dots only close one outline, so nothing «appears» · hide more of the picture (the dots draw the main outline)
-- (2026-12-16, Kita units fix) de · K-347 Bildkarten und Wortkarten: no leicht vehicles page (only schwer with word cards a Kita child cannot read) · add a leicht vehicles page
+## 7. Search only
+- all · G1-110 "Domino Math" has `arrays-multiplication` in its address. Content right; advice: leave it.
 
-- **German Level Set meta descriptions read ungrammatically** (found 2026-12-17, publishing ygd): the shared lead in
-  `scripts/worksheet-gen/emit/deck-html.js` → `seoHead.buildSeoHead` puts the page title into the middle of the German
-  phrase: «Kostenloses druckbares Alle Spielpaarungen, alle Codes Leicht Arbeitsblatt für 3. Klasse.» All German Level
-  Set decks (noindex, so search never shows them) carry it. Fix at the source for `de`: a lead that names the title
-  apart, e.g. «Alle Spielpaarungen, alle Codes: kostenloses Arbeitsblatt (leicht) für die 3. Klasse.», then republish the
-  German Level Set decks in place with the long build (check the same pattern in the other ten languages).
-
-- (2026-12-17, C3 notes writers) de · pages in a unit of the wrong Klasse: G3-325 (to 9,999) in de3-zahlen-bis-1000; G1-447 (beyond 10) in a Klasse-1 «bis 10» unit; G2-477 (kg/g, ml/l) in Klasse 2; G1-965 in all three Klassen; several G3 pages in Klasse-2 units and G2-975/977/978 in Klasse-3 units · move each to the unit of its Klasse (defs + list), reassemble; and unit description openings differ in style from their neighbours · one opening pattern per subject
-- (2026-12-17, C3 SU writer) de · G2-348 honey picture vs. its title; G1-207 turtle sorted under «Schuppen» (a turtle has scutes, a child reads it as a shell, not scales); some SU types have identical levels; G3-421 data differ by level where the task says they are the same · fix at the bank, republish in place
-- (2026-12-17, C3 plans) de · Sachunterricht and Deutsch plans hold more than a school year (Deutsch 45/50/54 weeks, Vorschule SU 92; SU split into a year plan + «weitere Themen zur Auswahl», still 46-48 weeks) · the real fix: one Stoffverteilungsplan per Land (Bayern, NRW, Sachsen), each one school year, built from the crosswalk rows of that Land; until then the plan pages say honestly that they hold more than a year (planHonestOver, choice plans)
-- (2026-12-17, G2c readers review) all · library pictures with a brand: the "tongue" picture is a band logo (used in fünf-sinne) and a car carries a badge like a carmaker's (mein-schulweg, im-dunkeln-zur-schule); the G2c books swap them, the library pictures themselves are fixed at the source (redrawn) with the defect batch; uses listed in lcs-stage-d/stage-f/readers-de/b2c/PICTURE-SOURCE.md.
-- (2026-12-17, G2c readers) all · missing library pictures (draw, then put into the books): a butterfly pupa (Puppe; de reader vom-ei-zum-schmetterling p4-5 shows caterpillar and leaf), white cherry blossom, Urkunde, hi-vis vest with stripes, Adventskranz, a calf drinking, a long-jumping child, Steinadler.
-- (2026-12-20, LIT-C4) body parts · library `knee` shows a whole leg, `shoulder` reads as a torso: redraw both (K-791 now sings "Old MacDonald" instead). Missing scene drawings for K-793: a child recording a singing child (tablet/singer stand in), a child typing a friend's name into an online game (computer stands in).
-- (2026-12-20, Vorschule subs review) de K-028 "Wie viele zusammen?": the core pages print „+“ and „=“; German Vorschule math is symbol-free (the only one of 361 Vorschule pages). Make the German page symbol-free („und dazu … zusammen sind es“), republish the live de pages; the sub-week script already avoids the symbols.
-- (2026-12-20, C4 notes writer M) de G3-290 «Sachaufgaben erfinden», level 1 Aufgabe 2: the single tickets of 1 adult + 3 children (15 + 3 · 8 = 39 €) can equal the Familienkarte price printed in the table (39 €), so a child who copies the table gets the key without calculating. Fix at the generator: the family-card price must never equal a single-ticket sum the page asks for; then republish its pages (Level Set ygg).
-- (2026-12-20, C4 notes review) de K-795: the page title «Meine Bilder vom Großen: Himmel und Herz» is translated German (from "pictures of the great"); the unit now says «Himmel und Herz: Woran ich denke, was mir kostbar ist». Rename the type title in its type file and strings, then republish its 7 pages (Level Set ygh).
-- (2026-12-21, G2d readers review, should) pictures to DRAW for the German readers: a German police officer (blue, «POLIZEI» on chest; now the US-look badge in ole-auf-dem-stadtfest, die-polizei-hilft), a German firefighter (dark blue/sand gear, yellow-silver stripes; der-notruf p.1/7), a smartphone (der-notruf title/p.2/p.4 use the rotary telephone), brown-and-yellow mallard ducklings (die-entenfamilie title/p.3/p.7 use a yellow cartoon chick). Then swap them into the books and republish those 4 books in place.
-- (2026-12-21, German check review) library `fruits/peach` (red with one peach-coloured side, stem + leaf) reads as an APPLE at card and grid size; children name it Apfel/apple. Redraw a clearly peach-coloured, fuzzy peach with the crease, then regenerate the pages that show it. The new German check cards use the pear in its place (SWAP in de-check-items-g5t.js); English check cards (en-check-items-g1 G1-158 and others) still show it until the redraw.
-- (2026-12-21, NOSO-2 review) de · the `sachunterricht/alufolie` drawing reads as a crumpled box, not foil; redrawn (sachunterricht/aluminiumrulle) and wired into su-de-2 and su-de-3 → republish the live German pages that use it (su-de-2, su-de-3 magnet/light types) in place.
-- (2026-12-21, NOSO-2 review) en · G1-667 (jobs and pay): the bus "says" „I am paid to drive people“ — show a bus driver beside the bus → DONE in the drawing code (dk-social-1-art.js); republish the live English G1-667 pages. G2-618 (places change): the beach before/after pictures look the same at print size — the „after“ beach with clearly less sand → DONE in dk-social-2-art.js; republish the live English and German G2-618 pages.
-- (2026-12-21, NOSO-2) de · G2-742, G2-743, G2-744, G2-745, G2-746, G2-747, G2-748, G2-753: the source is better than the live German pages (small animals drawn from above so the legs can be counted, the third column «anderes Kleintier», clear winners in the votes, sentences that no longer give away a sorted row, the bumblebee called Hummel). The German texts are written and pass the gates → republish the live German pages of these 8 types in place.
-- (2026-12-21, NOSO-2) sv · G1-754 (trädets delar, lövträd/barrträd): the birch and the pine are redrawn (full trees, white trunk with black marks, orange-red upper trunk) and installed → republish the live Swedish G1-754 pages in place. de · G2-742 title «Artensuche im Wald: Feldblatt mit Bildschlüssel»: "Feldblatt" is not a German classroom word → «Artensuche im Wald: Beobachtungsblatt mit Bildern» (title, strings, the unit lesson that names it) with the same republish.
-- (2026-12-21) all but en/de · browser titles of worksheet pages lost the capitals of names and the capital after a question mark («Berättelser ur bibeln», «Mönster abc», «Skriv bogstaverne g til l»): the title builder sentence-cased the native title again. Builder fixed (`build-seo-head.js` exerciseTypeNameAuthored, set by worksheet-gen); the 34 affected NOSO-2 pages corrected live. Older live pages (100-180 types per language; the printed sheet and H1 are right) → correct the <title>/og/JSON-LD in the batch: a text replace of the wrongly cased title by the one in `i18n/strings.<loc>.json` (title hashes ignore case).
-- (2026-12-21, NOSO-3 review) sv · G2-749 (Norden på kartan): Gotland and Öland are missing on the live Swedish pages; the map is fixed at the source (`noso-sv-2-kit.js` SE_ISLANDS) → republish the live Swedish G2-749 pages in place.
-- (2026-12-21, NO/SO units review) sv · «Färga» → «färglägg» in the page text and instruction of G3-215, G3-216, G3-583, G3-227 (G3-216 also «varje femte slag» → «vart femte slag»); G1-357 core instruction → «Titta på varje bild. Dra ett streck från punkten vid bilden till rutan för det sinne du använder.»; G1-384 core → «Här måste alla som kör eller cyklar stanna helt och släppa fram de andra.»; G3-736 level 3 → «Skriv en förändring och varför det blev bättre.»; G3-385 «uppsamling» → «vattnet samlas»; G2-379 «Då blir leendet rent och fint» → «Då får tänderna inte hål lika lätt»; K-745 levels 2-3 instruction names three groups (löv, frö, kotte) but the page has two boxes → «är det ett löv eller en frukt/kotte från trädet?» in the boxes' words. Fix the strings, republish in place.
-- (2026-12-21, NO/SO units review) all · G1-202 level 2 (Var bor djuren: land/vatten/luft): eagle, bee and butterfly under «luft» live on land, two answers fit → take «luft» out or ask «var rör sig djuret oftast?»; G1-206 level 2: the fox under «köttätare» is an omnivore → another animal. The Swedish lesson hands out level 3 only, which is right; check which other languages' lessons hand out level 2.
-- ✅ DONE 2026-12-22 (republished in place) (2026-12-21, sv readers 1a) sv · the 60 live småböcker print «Hjärteord»; the school term is «Hjärtord» (the new books already say so) · `scope.sv.js` steg 10-15 carry no `grades`, so årskurs 2 is missing from their manifests (`[2,2]` changes 9 live books) → both in one republish of the live 60 (K-628…631) in the Swedish defect batch, then `build-hubs`.
-- ✅ DONE 2026-12-22 (republished in place) (2026-12-21, art-1) sv · 15 live picture books (batch 2a) get their right drawings: table book · page · noun · word in `lcs-stage-d\stage-p\progress\art-1.md`; the notes of i-pulkabacken, pa-isen and vaffeldagen that excuse the old picture are rewritten (no helmet / square waffle); «Benämn bilderna» follows a changed word → in the one republish of the live Swedish småböcker (with «Hjärtord» and the grades above).
-- (2026-12-21) en, de · 12 live booklets whose title ends in ? or ! print «Wer spielt mit?: Blatt 2» on the second sheet (paper K-629/K-630/K-631); the source now prints «Wer spielt mit? Blatt 2». en no-school-today, go-gus-go; de endlich-fruehling, hitzefrei, wer-lebt-auf-der-wiese, wer-spielt-mit, wo-ist-das-buch, wo-sind-die-nuesse, warum-fallen-die-blaetter, wer-kommt-zuerst, wie-viel-zucker, was-waechst-wann → republish with the long build.
-- (2026-12-22, sv-lit-g review) **Danish (da)** · G2-332 (sammensatte ord) refuses to build in Danish at levels 1 and 2 on every copy: «onePart item vandpyt: whole needs a colour picture». The puddle picture is no longer allowed by the shared picture rules and one word in `scripts/worksheet-gen/data/b3/locales/compound-words.da.json` (onePart) still asks for it → give it a right picture or take the one word out (the same fault was «blåbär» in Swedish, fixed 2026-12-22), in the Danish session.
-- (2026-12-22, sv-world-k) sv (and any language with the same page) · förskoleklass pages: K-357 and K-366 (källsortering): honey, glue and the white block have no clear bin → take them out; K-204: two hamsters on one page, one the known bad `pets/hamster`; K-383: the blue bird is no Swedish species; K-203 «Nyttig och onyttig mat» judges food → not used in förskoleklass, rewrite to «vardagsmat och kalasmat» or leave out of Swedish units; K-375 asks a six-year-old to trace and write long words. The reviewer of sv-world-k gives the exact change (stage-p/sv/world-k/REVIEW.tsv).
-- (2026-12-22) sv, no, nl, de · reading books of the SECOND school year (K-628/629/630/631) are titled and described as first grade («— Årskurs 1», «1. trinn», «Groep 3», «1. Klasse»): the type's band per language won over the book's own. Fixed at the source (`emit/manifest.js`, the unit's band first). Republish in place, titles only: sv nivå G + steg 10-15 · no steg 14-17 · nl stap 18 · de Stufen G, H, I. For sv, no, nl: together with the last update of that language's books; de: in the next German batch.
-- (2026-12-22) sv · G2-269 to G2-273 (level set copies): the page title named ONE of the texts ("Alma på simskolan") on copies with other texts; now "Läsförståelse: korta berättelser 2-6" in strings.sv. G3-348 "Stort bildsudoku" (was "Stor"). G2-332 sv without "blåbär". Republish with the Swedish batch at the end.
-- (2026-12-22, sv-world-k fix round) sv · K-357, K-366: honey, glue, white block and leaf are out at the source, new title and instruction in strings.sv; K-360, K-363: new wording (count on the picture, not on the own body) → republish these four Swedish pages in place with the Swedish batch at the end.
-- [en, de] (2026-12-22) Unit checks of Kindergarten / Vorschulklasse: 208 parts with two read-aloud cards that carry no picture mark ("look at the row with the sun"), so a child who cannot read numbers may answer on the wrong card. List: `docs/daily-teaching-system/lists/listening-cards-without-mark.tsv`; the mark exists in Swedish (sv-units-k). Not false content: one rebuild of these checks (paper, screen, key, teacher page) in the shared batch after nl.
-- [en, de, sv] (2026-12-22, French CE1 reviewer) Substitute lessons hand out the very copy a lesson of the year uses: en 1,660 of 3,440 sheets, de 1,729 of 4,322, sv 1,895 of 4,713. The rule for fresh copies is in `scripts/sub-plans/assemble.js`, switched on per language in `fresh-copies.json` (leaves en 296, de 627, sv 782). To do in the shared batch: switch on, read every spoken text against its NEW copy (scripts byPage/byPack; en 23 byPage scripts belong to pages no longer handed out), rebuild the packs and PDFs, upload. fr, nl, no: before they go live.
-- **all languages except fr** (2026-12-22, found by fr-defects): the library pictures for "cone" (blunt tip) and "cube" (not a true cube) and the `animals` jaguar (looks like a leopard) are redrawn for French only (per-language table in `scripts/worksheet-gen/lib/colour-art.js`). Take the new cone and cube into every language with that language's renewal batch (sv, no, nl in this period; en, de with their next batch).
-- (2026-12-22, sv-units-last) sv · G2-320 (motsatsord med o-): «nöjd → onöjd» (a teacher says missnöjd) and «tålig → otålig» (tålig = håller länge, otålig = kan inte vänta: no opposites) → in `data/b3/opposites-levelset.json` sv.prefixItems put «rättvis → orättvis» and «trygg → otrygg» if the bank has not got them, republish. The checks already leave both words out (lists/sv.json avoidAns).
+## 8. For the sessions of fi, da, it, es, pt
+- da · G2-332: "vandpyt" has no picture any more, levels 1 and 2 do not build.
+- es · palabras-que-riman-k352: description too short.
+- all five · browser titles that lost the capitals of names; the nest with hens, the moose, the peach, the cone, the cube, the jaguar and the farm animals
+  in black and white: add the language to the tables in `lib/colour-art.js` and `FARM_LOCALES` in `image-cache/resolve.js`; the turtle under scales (G1-205,
+  the bank is corrected); the weak pictures of the old list (all have new drawings): renew the pages that show the old one.
+- all five · `lib/locale-head.js`: no own head yet, the descriptions still say "free".

@@ -16,28 +16,13 @@ lowering quality.* This section is the answer. **Fable's plan below still define
 this section defines HOW the remaining languages are built.** Where a line below says "made natively per language",
 "its own year map", "rebuilt per locale", read it through these rules. Progress log: `LOG.md` (moved out of this file).
 
-### 0.0 THE 2x USAGE PERIOD (operator 2026-12-21) — while it lasts it overrides the agent and order limits below
+### 0.0 The 2x usage period (21 to 24 December 2026) is over
 
-Operator, verbatim: *"I got 2x usage and a free reset from Claude. So, we can accelerate the transformation launching as many
-agents as needed. You shouldn't try to economize but focus on the quality, completeness and speed of the work."* and *"if it
-would be better you can transform Swedish, French, Norwegian and Dutch in paralell."* It ends when he says so or when these
-four languages are complete; then rules 5-9 and §0.4 hold again (2 agents, one language at a time).
-
-1. **Four languages at once.** French adapts English, Dutch adapts German, Norwegian adapts Swedish: its norsk and
-   naturfag/samfunnsfag follow each finished Swedish subject; its readers, curriculum and mathematics checks start at once.
-   When agents are scarce: readers first, then the language nearest to complete (sv, fr, nl, no).
-2. **Up to 12 Opus agents, at most 5 of them rendering.** Start with 8; go to 12 after an hour without browser timeouts. One
-   wave generation, one publish, one deploy at a time. One builder per subject AND band (a whole-grade builder took 4-6.5 h).
-3. **Nobody overwrites anybody.** Shared JSON only through `scripts/daily/shared-put.js` (test: `shared-put.test.js`). Type numbers,
-   Level Set prefixes and batch names from `lcs-stage-d/stage-p/RESERVED.md`. Every brief starts with `stage-p/PRIMER-COMMON.md`.
-   Only the main session rebuilds generated files, edits `interactive-level-set-types.ts`, commits, publishes, deploys.
-4. **Deploy gates on a separate checkout** of the commit (`run-deploy-gates.js`, `LCS_REPO`); remove its `node_modules` links with
-   `cmd /c rmdir` BEFORE the checkout is removed.
-5. **Unchanged:** the native and pedagogical check before every publish, one review and one fix round per batch, reuse before
-   build, pictures only to a slot, every gate, the full bar (9b, 9c), what is reserved for the owner.
-6. After every round: LOG, HANDOFF, STATUS, commit, push, leftovers deleted. A usage stop must lose nothing.
-
-The approved plan with lanes and milestones: `C:\Users\rkgen\.claude\plans\we-will-continue-with-optimized-shell-of-9e7d9195-1285-4cd7-a30c-9778ea7f25e1.md`.
+Swedish, French, Norwegian and Dutch were transformed side by side with up to 12 agents and are complete. Rules 5-10 and §0.4 hold again:
+at most 2 Opus agents at a time, one language at a time. What stays from it: shared JSON files only through `scripts/daily/shared-put.js`,
+numbers and prefixes from `lcs-stage-d/stage-p/RESERVED.md`, pages rendered through `scripts/daily/render-slot.js`, deploy gates on a separate
+checkout (`run-deploy-gates.js`, `LCS_REPO`; remove its `node_modules` links with `cmd /c rmdir` BEFORE the checkout is removed), and the briefs
+with their fault lists in `lcs-stage-d/stage-p/briefs/`.
 
 ### 0.1 What the work so far cost, measured from the session transcripts
 
@@ -162,7 +147,7 @@ DEFECT-QUEUE.md with its one **maker release** (a full `scripts/makers/build-bun
 last five (operator 2026-12-07, confirmed 2026-12-13: "we had decided to do it less often and scheduled it after the
 Dutch completion"). Only defects that need the maker release wait for it; a language's page defects are done in its own session (rule 7).
 
-### 0.4 Order and what is left (during the 2x usage period: §0.0, sv + fr + no + nl together)
+### 0.4 Order and what is left (en, de, sv, fr, no, nl complete on 2026-12-24; next: fi, da, it, es-MX, pt-BR)
 
 **Re-ordered 2026-12-13 (operator: "Why you never complete a language before you move on? Even the Little books … of
 English is not complete").** Measured that day: English, German and Swedish were each marked done with open work.
@@ -176,8 +161,6 @@ Order (operator 2026-12-13: "Complete English first then German, Swedish, French
 readers to 300), then **German** (the 2 placement checks, readers to 300), then **Swedish** ((c)-(g), förskoleklass
 svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the defect batch + maker release of the six**, then fi → da → it → es-MX → pt-BR, each to the full bar
 (rule 9b) and live before the next. The tracking system (Part 9) is part of English's 100 % (operator 2026-12-13): switched on (numbers-only, as the legal decision allows), every content kind reporting, checks on screen. Then Part 10, Part 13.
-
-**Swedish, what is left (measured 2026-12-21, after the NO/SO units):** the list with its order is HANDOFF START HERE, item 5.
 
 ---
 

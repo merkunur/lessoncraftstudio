@@ -187,7 +187,7 @@
    "kind": "area",
    "grade": "1-2",
    "label": "KV1021",
-   "text": "Kompetansemål etter 2. trinn"
+   "text": "Kompetansemål i matematikk etter 2. trinn"
   },
   {
    "id": "KM13228",
@@ -315,7 +315,7 @@
    "kind": "area",
    "grade": "3",
    "label": "KV1022",
-   "text": "Kompetansemål etter 3. trinn"
+   "text": "Kompetansemål i matematikk etter 3. trinn"
   },
   {
    "id": "KM13243",
@@ -419,7 +419,7 @@
    "kind": "area",
    "grade": "4",
    "label": "KV1023",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i matematikk etter 4. trinn"
   },
   {
    "id": "KM13255",
@@ -507,7 +507,7 @@
    "kind": "area",
    "grade": "5",
    "label": "KV1024",
-   "text": "Kompetansemål etter 5. trinn"
+   "text": "Kompetansemål i matematikk etter 5. trinn"
   },
   {
    "id": "KM13265",
@@ -595,7 +595,7 @@
    "kind": "area",
    "grade": "1-2",
    "label": "KV1107",
-   "text": "Kompetansemål etter 2. trinn"
+   "text": "Kompetansemål i norsk etter 2. trinn"
   },
   {
    "id": "KM14139",
@@ -715,7 +715,7 @@
    "kind": "area",
    "grade": "3-4",
    "label": "KV1108",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i norsk etter 4. trinn"
   },
   {
    "id": "KM14153",
@@ -851,7 +851,7 @@
    "kind": "area",
    "grade": "1-2",
    "label": "KV1075",
-   "text": "Kompetansemål etter 2. trinn"
+   "text": "Kompetansemål i naturfag etter 2. trinn"
   },
   {
    "id": "KM13806",
@@ -939,7 +939,7 @@
    "kind": "area",
    "grade": "3-4",
    "label": "KV1076",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i naturfag etter 4. trinn"
   },
   {
    "id": "KM13816",
@@ -1083,7 +1083,7 @@
    "kind": "area",
    "grade": "1-2",
    "label": "KV1152",
-   "text": "Kompetansemål etter 2. trinn"
+   "text": "Kompetansemål i samfunnsfag etter 2. trinn"
   },
   {
    "id": "KM14717",
@@ -1195,7 +1195,7 @@
    "kind": "area",
    "grade": "3-4",
    "label": "KV1149",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i samfunnsfag etter 4. trinn"
   },
   {
    "id": "KM14673",
@@ -1307,7 +1307,7 @@
    "kind": "area",
    "grade": "1-4",
    "label": "KV1053",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i mat og helse etter 4. trinn"
   },
   {
    "id": "KM13616",
@@ -1387,7 +1387,7 @@
    "kind": "area",
    "grade": "1-2",
    "label": "KV1042",
-   "text": "Kompetansemål etter 2. trinn"
+   "text": "Kompetansemål i kunst og håndverk etter 2. trinn"
   },
   {
    "id": "KM13515",
@@ -1467,7 +1467,7 @@
    "kind": "area",
    "grade": "3-4",
    "label": "KV1043",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i kunst og håndverk etter 4. trinn"
   },
   {
    "id": "KM13524",
@@ -1555,7 +1555,7 @@
    "kind": "area",
    "grade": "1-4",
    "label": "KV1143",
-   "text": "Kompetansemål etter 4. trinn"
+   "text": "Kompetansemål i KRLE etter 4. trinn"
   },
   {
    "id": "KM14586",

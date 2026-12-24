@@ -6348,7 +6348,7 @@
      "minutes": 20,
      "point": "2:describe-a-picture",
      "type": "G2-299",
-     "pin": "^(picture-writing-household-bw-g2299-4|picture-writing-easy-apparel-bw-g2299-2|picture-writing-hard-sea-life-bw-2-g2299-2)$"
+     "pin": "^(picture-writing-household-bw-g2299-4|picture-writing-easy-apparel-bw-g2299-2|picture-writing-hard-clothing-g2299-3)$"
     },
     {
      "key": "math",

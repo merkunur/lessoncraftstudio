@@ -32,7 +32,14 @@ const COLLATION = {
 };
 
 /** Sort key: array of alphabet indices after folding; unknown chars skipped. */
+// (2026-12-24) the key of a word is kept: G1-245 asks for the same words thousands of times (its gate ran for more than an hour)
+const KEYS = {};
 function sortKey(word, loc) {
+  const kept = KEYS[loc] || (KEYS[loc] = new Map());
+  if (!kept.has(word)) kept.set(word, makeKey(word, loc));
+  return kept.get(word).slice();
+}
+function makeKey(word, loc) {
   const t = COLLATION[loc];
   if (!t) throw new Error(`collation: no table for ${loc}`);
   const idx = new Map(t.alphabet.map((ch, i) => [ch, i]));

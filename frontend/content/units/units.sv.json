@@ -347,7 +347,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Vad väger mest?",
+       "title": "Tung eller lätt?",
        "core": "matning-djur-k038",
        "easy": "matning-latt-djur-k038",
        "hard": "matning-svar-djur-k038",
@@ -357,11 +357,11 @@
      "screen": {
       "kind": "page",
       "slug": "matning-havsliv-k038-2",
-      "title": "Vad väger mest?"
+      "title": "Tung eller lätt?"
      },
      "exit": {
       "slug": "matning-frukter-k038",
-      "title": "Vad väger mest?"
+      "title": "Tung eller lätt?"
      },
      "maker": {
       "id": "measurement",
@@ -2601,7 +2601,7 @@
      "paper": [
       {
        "type": "K-043",
-       "title": "Vilken är olik?",
+       "title": "Vilken är annorlunda?",
        "core": "visuell-perception-former-k043"
       }
      ],
@@ -2618,7 +2618,7 @@
      },
      "exit": {
       "slug": "visuell-perception-leksaker-k043",
-      "title": "Vilken är olik?"
+      "title": "Vilken är annorlunda?"
      },
      "maker": {
       "id": "same-different",
@@ -4231,7 +4231,7 @@
       },
       {
        "type": "G1-427",
-       "title": "Mattelabyrint åk 1: tiokamrater",
+       "title": "Gå bara på uppgifterna som blir 10",
        "core": "labyrintpyssel-g1427",
        "easy": "labyrintpyssel-latt-g1427-2",
        "hard": "labyrintpyssel-svar-g1427-8",
@@ -9890,7 +9890,7 @@
       },
       {
        "type": "G2-393",
-       "title": "Mattelabyrint åk 2: plus och minus till 100",
+       "title": "Ge lyftkranen dess tal",
        "core": "labyrintpyssel-g2393",
        "easy": "labyrintpyssel-latt-g2393-2",
        "hard": "labyrintpyssel-svar-g2393-6",
@@ -11329,7 +11329,7 @@
      "paper": [
       {
        "type": "G2-242",
-       "title": "Räkna sidoytorna",
+       "title": "Räkna de plana ytorna",
        "core": "geometri-g2242",
        "easy": "geometri-latt-g2242",
        "hard": "geometri-svar-g2242"
@@ -11356,7 +11356,7 @@
      },
      "exit": {
       "slug": "geometri-g2242-2",
-      "title": "Räkna sidoytorna"
+      "title": "Räkna de plana ytorna"
      },
      "maker": {
       "id": "shapes-geometry",
@@ -11387,14 +11387,14 @@
      "paper": [
       {
        "type": "G2-247",
-       "title": "Spegellinje?",
+       "title": "Symmetrilinje?",
        "core": "geometri-djur-g2247",
        "easy": "geometri-latt-djur-g2247",
        "hard": "geometri-svar-djur-g2247"
       },
       {
        "type": "G2-248",
-       "title": "Hitta spegelbilden",
+       "title": "Hitta den symmetriska bilden",
        "core": "geometri-frukter-g2248",
        "easy": "geometri-latt-frukter-g2248",
        "hard": "geometri-svar-frukter-g2248"
@@ -11408,11 +11408,11 @@
      "screen": {
       "kind": "page",
       "slug": "geometri-klader-g2247-2",
-      "title": "Spegellinje?"
+      "title": "Symmetrilinje?"
      },
      "exit": {
       "slug": "geometri-frukter-g2247",
-      "title": "Spegellinje?"
+      "title": "Symmetrilinje?"
      },
      "maker": {
       "id": "shapes-geometry",
@@ -11443,7 +11443,7 @@
      "paper": [
       {
        "type": "G1-432",
-       "title": "Spåra den andra halvan: symmetri med fjäril, uggla och nalle",
+       "title": "Den andra halvan",
        "core": "spara-bilder-g1432",
        "easy": "spara-bilder-latt-g1432-2",
        "hard": "spara-bilder-svar-g1432-12",
@@ -11463,7 +11463,7 @@
      },
      "exit": {
       "slug": "spara-bilder-g1432-7",
-      "title": "Spåra den andra halvan: symmetri med fjäril, uggla och nalle"
+      "title": "Den andra halvan"
      },
      "maker": {
       "id": "picture-tracing",
@@ -11851,7 +11851,7 @@
      "paper": [
       {
        "type": "G3-332",
-       "title": "Staplar i stor skala",
+       "title": "Staplar i femsteg",
        "core": "diagram-fordon-g3332",
        "easy": "diagram-latt-husdjur-g3332",
        "hard": "diagram-svar-djurparksdjur-g3332"
@@ -11872,7 +11872,7 @@
      },
      "exit": {
       "slug": "diagram-frukter-g3332",
-      "title": "Staplar i stor skala"
+      "title": "Staplar i femsteg"
      },
      "maker": {
       "id": "graphs-data",
@@ -12801,7 +12801,7 @@
       },
       {
        "type": "G2-269",
-       "title": "Läsförståelse: korta berättelser 2",
+       "title": "Läsförståelse: Alma på simskolan",
        "core": "lasforstaelse-g2269",
        "easy": "lasforstaelse-latt-g2269-7",
        "hard": "lasforstaelse-svar-g2269-12",
@@ -14595,7 +14595,7 @@
       },
       {
        "type": "G2-224",
-       "title": "Sortera platserna",
+       "title": "Sortera efter talsort",
        "core": "tiotal-och-ental-g2224"
       }
      ],
@@ -15832,7 +15832,7 @@
      "paper": [
       {
        "type": "G3-377",
-       "title": "Division med rest: ringa in högarna",
+       "title": "Division med rest: ringa in grupper",
        "core": "division-med-rest-djur-g3377",
        "easy": "division-med-rest-latt-i-snabbkopet-g3377-2",
        "hard": "division-med-rest-svar-i-snabbkopet-g3377-90",
@@ -15855,11 +15855,11 @@
      "screen": {
       "kind": "page",
       "slug": "division-med-rest-saker-som-flyger-g3377-48",
-      "title": "Division med rest: ringa in högarna"
+      "title": "Division med rest: ringa in grupper"
      },
      "exit": {
       "slug": "division-med-rest-i-snabbkopet-g3377-47",
-      "title": "Division med rest: ringa in högarna"
+      "title": "Division med rest: ringa in grupper"
      },
      "maker": {
       "id": "multiplication-division",
@@ -15948,7 +15948,7 @@
      "paper": [
       {
        "type": "G3-355",
-       "title": "12-timmars och 24-timmars",
+       "title": "12-timmarsklocka och 24-timmarsklocka",
        "core": "klockan-g3355",
        "easy": "klockan-latt-g3355-2",
        "hard": "klockan-svar-g3355-7"
@@ -15962,7 +15962,7 @@
      },
      "exit": {
       "slug": "klockan-g3355-2",
-      "title": "12-timmars och 24-timmars"
+      "title": "12-timmarsklocka och 24-timmarsklocka"
      },
      "maker": {
       "id": "telling-time",
@@ -16329,7 +16329,7 @@
      "paper": [
       {
        "type": "G3-315",
-       "title": "Vad heter delen?",
+       "title": "Vilket bråk?",
        "core": "brak-g3315",
        "easy": "brak-latt-g3315",
        "hard": "brak-svar-g3315",
@@ -16337,7 +16337,7 @@
       },
       {
        "type": "G3-316",
-       "title": "Färglägg delen",
+       "title": "Färglägg bråket",
        "core": "brak-g3316",
        "easy": "brak-latt-g3316",
        "hard": "brak-svar-g3316"
@@ -16356,7 +16356,7 @@
      },
      "exit": {
       "slug": "brak-g3315-2",
-      "title": "Vad heter delen?"
+      "title": "Vilket bråk?"
      },
      "maker": {
       "id": "fractions",
@@ -16437,7 +16437,7 @@
      "paper": [
       {
        "type": "G3-319",
-       "title": "Vilken är större?",
+       "title": "Vilket är större?",
        "core": "brak-g3319",
        "easy": "brak-latt-g3319",
        "hard": "brak-svar-g3319"
@@ -16446,11 +16446,11 @@
      "screen": {
       "kind": "page",
       "slug": "brak-g3319-3",
-      "title": "Vilken är större?"
+      "title": "Vilket är större?"
      },
      "exit": {
       "slug": "brak-g3319-2",
-      "title": "Vilken är större?"
+      "title": "Vilket är större?"
      },
      "maker": {
       "id": "fractions",
@@ -16917,7 +16917,7 @@
      "paper": [
       {
        "type": "G3-342",
-       "title": "Hur många spegellinjer?",
+       "title": "Hur många symmetrilinjer?",
        "core": "geometri-g3342",
        "easy": "geometri-latt-g3342",
        "hard": "geometri-svar-g3342"
@@ -16931,11 +16931,11 @@
      "screen": {
       "kind": "page",
       "slug": "geometri-g3342-3",
-      "title": "Hur många spegellinjer?"
+      "title": "Hur många symmetrilinjer?"
      },
      "exit": {
       "slug": "geometri-g3342-2",
-      "title": "Hur många spegellinjer?"
+      "title": "Hur många symmetrilinjer?"
      },
      "maker": {
       "id": "shapes-geometry",
@@ -19576,7 +19576,7 @@
      "paper": [
       {
        "type": "G3-779",
-       "title": "Skriva ett brev eller en inbjudan",
+       "title": "Skriva ett brev",
        "core": "skriv-till-bilden-g3779",
        "easy": "skriv-till-bilden-latt-g3779-2",
        "hard": "skriv-till-bilden-svar-g3779-3"
@@ -21234,7 +21234,7 @@
      "paper": [
       {
        "type": "G1-207",
-       "title": "Sortera maten i matgrupper",
+       "title": "Matgrupper",
        "core": "sortera-i-naturen-g1207",
        "easy": "sortera-i-naturen-latt-g1207-2",
        "hard": "sortera-i-naturen-svar-g1207-7"
@@ -21243,7 +21243,7 @@
      "routine": "Skriv ut veckans matsedel från matsalen. Varje grupp får en dag och tre rockringar på golvet, en för varje del av tallriken. De ritar det som ingår i rätten på lappar och lägger lapparna i rätt ring. Den vegetariska rätten är med på samma villkor: bönor, linser och tofu hamnar i ringen med fisk och ägg. Vad gör ni med såsen? Låt gruppen motivera. Rita sedan strecken på bladet. När ni går till lunch har alla samma uppdrag: ta något från varje ring som du tycker om, och berätta efteråt vad det var.",
      "exit": {
       "slug": "sortera-i-naturen-g1207-2",
-      "title": "Sortera maten i matgrupper"
+      "title": "Matgrupper"
      },
      "maker": {
       "id": "sorting",
@@ -22280,7 +22280,7 @@
      "paper": [
       {
        "type": "G2-016",
-       "title": "Skogens bär: blåbär, lingon, hjortron – och de vi låter vara",
+       "title": "Skogens bär och de vi låter vara",
        "core": "vaxtens-delar-g2016",
        "easy": "vaxtens-delar-latt-g2016-6",
        "hard": "vaxtens-delar-svar-g2016-11"
@@ -22289,7 +22289,7 @@
      "routine": "Augusti eller september är rätt tid. Gå till en skogsbacke med blåbärsris och lingonris och låt paren hitta båda på bara bladen, utan att titta efter bären. Vilket blad är tjockt och blankt? Vilket är tunt och redan lite rött? Prata om trolldruvan: hur sitter bären på den? Visa bild, för den växer i lummig skog och är inte vanlig överallt. Allt som plockas läggs i en gemensam burk, och ingen äter förrän en vuxen har tittat på varje bär. Inne blir det ett smakprov av svenska frysta blåbär och lingon för den som vill och tål det. Bladet tar ni medan tungorna är blå.",
      "exit": {
       "slug": "vaxtens-delar-g2016-2",
-      "title": "Skogens bär: blåbär, lingon, hjortron – och de vi låter vara"
+      "title": "Skogens bär och de vi låter vara"
      },
      "note": {
       "mistake": "Svarta blanka bär är blåbär, är elevernas regel, och den stämmer inte för trolldruvan. Hjortronet som är rött tros vara moget, fast det blir gulorange först när det är färdigt.",
@@ -22391,7 +22391,7 @@
      "paper": [
       {
        "type": "G2-017",
-       "title": "Vem har varit här? Gnagda kottar och andra spår",
+       "title": "Vem har varit här? Kottar och andra spår",
        "core": "para-ihop-i-naturen-g2017",
        "easy": "para-ihop-i-naturen-latt-g2017-6",
        "hard": "para-ihop-i-naturen-svar-g2017-11"
@@ -22400,7 +22400,7 @@
      "routine": "Pass 1: Detektiverna får en äggkartong per par och en gräns att hålla sig inom. Uppdraget är att hitta sex saker som visar att ett djur har varit här: kottar, gnagda blad, hål i en stubbe, en fjäder på marken. Fjädrar, bon och spillning ritas eller fotograferas på plats och får ligga kvar. Tvätta händerna när ni kommer in. Pass 2: Lägg alla kottar på ett lakan och be gruppen sortera dem utan att säga hur. Några högar brukar bildas av sig själva: slät ände, fransig, sönderhackad och hel. Först nu tar ni fram bladet och ger högarna namn. Vilket djur har ätit mest i er skog? Skriv svaret på en skylt och ställ ut fynden i korridoren.",
      "exit": {
       "slug": "para-ihop-i-naturen-g2017-2",
-      "title": "Vem har varit här? Gnagda kottar och andra spår"
+      "title": "Vem har varit här? Kottar och andra spår"
      },
      "note": {
       "mistake": "Alla gnagda kottar är ekorrens, för den har de sett. De tittar på hur många fjäll som är borta och inte på hur änden ser ut. En kotte som har fallit isär av ålder tas för ett spår.",
@@ -22588,7 +22588,7 @@
      "paper": [
       {
        "type": "G2-902",
-       "title": "Läs av termometern: plusgrader och minusgrader",
+       "title": "Läs av termometern: plus och minus",
        "core": "matning-g2902",
        "easy": "matning-latt-g2902-6",
        "hard": "matning-svar-g2902-11"
@@ -22597,7 +22597,7 @@
      "routine": "Lägg ett rep över golvet med nollan i mitten och lappar för var femte grad åt båda hållen. En elev står på fem plusgrader. Det blir åtta grader kallare: vart går du? Låt flera pröva. Ge sedan grupperna varsin termometer och varsin plats: i skuggan vid väggen, i kylen i personalrummet, vid elementet, i en mugg kranvatten. Vänta tills pelaren står still. Varje grupp ställer sig på repet med sin siffra. Nu ser alla vilken plats som är kallast. Läs av bladets termometrar på samma sätt: hitta nollan först, räkna sedan uppåt eller nedåt.",
      "exit": {
       "slug": "matning-g2902-2",
-      "title": "Läs av termometern: plusgrader och minusgrader"
+      "title": "Läs av termometern: plus och minus"
      },
      "note": {
       "mistake": "Minus tolv läses som varmare än minus tre, för tolv är ju mer. Några läser neråt från fel streck när pelaren står under noll och får minus åtta till minus tolv.",
@@ -23212,7 +23212,7 @@
      "paper": [
       {
        "type": "G2-903",
-       "title": "Krasseförsöket: behöver växter ljus och vatten?",
+       "title": "Krasseförsöket: vad behöver växter?",
        "core": "vaxtens-delar-g2903",
        "easy": "vaxtens-delar-latt-g2903-6",
        "hard": "vaxtens-delar-svar-g2903-11"
@@ -23221,7 +23221,7 @@
      "routine": "Fyra dagar innan sår ett par elever krasse i fyra likadana krukor och vattnar alla lika mycket. Pass 1: Krassen är uppe och försöket börjar. Märk krukorna A till D och bestäm tillsammans vem som ska stå var: två i fönstret, två i ett mörkt skåp, två som får vatten och två som inte får. Stäng skåpet och skriv gissningarna på en lapp som klistras på dörren. Under veckan mäter två elever i taget dag två och fem och skriver i tabellen. Pass 2: Dag åtta står alla fyra krukorna på samma bord. Vad ser ni, och vad ser ni bara om ni jämför? Ta två krukor i taget: vad var olika mellan dem? Läs lappen från skåpdörren. Skriv till sist klassens slutsats med ord som en förskolegrupp skulle förstå.",
      "exit": {
       "slug": "vaxtens-delar-g2903-2",
-      "title": "Krasseförsöket: behöver växter ljus och vatten?"
+      "title": "Krasseförsöket: vad behöver växter?"
      },
      "note": {
       "mistake": "”Den här har vuxit mest, så den mår bäst”, säger någon och pekar på den bleka i skåpet. Några vill ge kruka B lite vatten av medlidande, och då går det inte längre att veta vad som gjorde skillnaden.",
@@ -23460,7 +23460,7 @@
      "paper": [
       {
        "type": "G2-023",
-       "title": "Vad förmultnar? Vi gräver ner och gräver upp",
+       "title": "Vad förmultnar? Gräv ner och gräv upp",
        "core": "sortera-i-naturen-g2023",
        "easy": "sortera-i-naturen-latt-g2023-6",
        "hard": "sortera-i-naturen-svar-g2023-11"
@@ -23469,7 +23469,7 @@
      "routine": "Pass 1: Var tar alla löv vägen? Ni sopar inte skogen, och ändå är den inte full. Samla teorierna. Gräv sedan ner fyra saker i rabatten, på samma djup och med en märkt pinne vid var och en. Gissningarna skrivs på bladet, som sparas i en mapp. Lyft på en sten eller en gammal gren i närheten: vilka bor där? Pass 2: Sex veckor har gått. Med handskar och små spadar gräver ni upp en sak i taget medan resten av klassen håller andan. Borta, mindre eller som förut? Lägg fynden på en tidning i samma ordning som ni grävde ner dem och jämför med gissningarna. Plasten följer med in och sorteras. Vad kan vi göra med matsalens äppelkärnhus nu när vi vet det här?",
      "exit": {
       "slug": "sortera-i-naturen-g2023-2",
-      "title": "Vad förmultnar? Vi gräver ner och gräver upp"
+      "title": "Vad förmultnar? Gräv ner och gräv upp"
      },
      "note": {
       "mistake": "Fråga vart löven tar vägen, och svaren blir att de blåser bort, regnar sönder eller försvinner av sig själva. Att papper också blir till jord förvånar, medan plast väntas göra detsamma bara man väntar.",
@@ -25386,14 +25386,14 @@
      "paper": [
       {
        "type": "K-210",
-       "title": "Transport på land, vatten och i luften",
+       "title": "Färdmedel på land, på vatten och i luften",
        "core": "sortera-i-naturen-k210",
        "easy": "sortera-i-naturen-latt-k210-2",
        "hard": "sortera-i-naturen-svar-k210-7"
       },
       {
        "type": "K-206",
-       "title": "Saker som flyger",
+       "title": "Vad kan flyga?",
        "core": "sortera-i-naturen-k206",
        "easy": "sortera-i-naturen-latt-k206-2",
        "hard": "sortera-i-naturen-svar-k206-7"
@@ -25402,7 +25402,7 @@
      "routine": "Pass 1: Lägg en blå filt som vatten, en matta som land och ställ en stol som himmel. Barnen drar en leksak eller ett bildkort och ställer det på rätt plats. Sedan rör sig alla som bussar, kanoter och helikoptrar. Pass 2: Gör ett stapeldiagram på golvet: varje barn lägger en kloss vid gå, cykel, buss eller bil för hur hen kom till skolan i dag. Räkna och jämför. Avsluta med bladet om vad som kan flyga.",
      "exit": {
       "slug": "sortera-i-naturen-k210-2",
-      "title": "Transport på land, vatten och i luften"
+      "title": "Färdmedel på land, på vatten och i luften"
      },
      "maker": {
       "id": "sorting",
@@ -26970,7 +26970,7 @@
      "paper": [
       {
        "type": "G2-614",
-       "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse",
+       "title": "Vi skriver en klassöverenskommelse",
        "core": "det-har-ar-jag-g2614",
        "easy": "det-har-ar-jag-latt-g2614-6",
        "hard": "det-har-ar-jag-svar-g2614-11"
@@ -26979,7 +26979,7 @@
      "routine": "Rummet får två väggar: håller med och håller inte med. Säg något ofarligt, till exempel att rasten borde vara längre på vintern. Alla ställer sig någonstans, också i mitten. En från varje håll säger varför, och den som ändrar sig får flytta. Samla nu lappar utan namn: vad behöver du för att trivas och kunna arbeta här? Läs högt och lägg lika lappar i samma hög. Skriv om alla inte till göra: inte skrika blir prata så att alla hör. Rösta fram de viktigaste. Var och en skriver under på sitt sätt. Bestäm redan nu vilken dag ni ska titta på överenskommelsen igen och ändra det som inte fungerar.",
      "exit": {
       "slug": "det-har-ar-jag-g2614-2",
-      "title": "Min åsikt, din åsikt: vi skriver en klassöverenskommelse"
+      "title": "Vi skriver en klassöverenskommelse"
      },
      "note": {
       "mistake": "Den som får flest röster har rätt, och de andra har fel. En åsikt blandas ihop med något som är sant för alla. Förslagen blir en lista över straff eller handlar i smyg om en viss klasskamrat.",
@@ -27327,7 +27327,7 @@
      "paper": [
       {
        "type": "G2-028",
-       "title": "Nordens länder: huvudstad, språk och flagga",
+       "title": "Nordens länder: stad, språk och flagga",
        "core": "kartor-och-vaderstreck-g2028",
        "easy": "kartor-och-vaderstreck-latt-g2028-6",
        "hard": "kartor-och-vaderstreck-svar-g2028-11"
@@ -27336,7 +27336,7 @@
      "routine": "Pass 1: Fem flaggor på väggen, och alla har ett kors som ligger lite åt vänster. Vad skiljer dem? Dela klassen i fem länder och låt varje grupp hitta sitt land, sin huvudstad och en granne på kartan. Sedan lägger ni Norden på golvet med tejp och går dit: vem måste åka båt eller flyga? Pass 2: Lyssna på ordet tack på fem språk och hela korta meningar, gärna av någon i skolan som kan språket. Vilka förstår vi nästan? Finskans kiitos låter helt annorlunda, för finska hör till en annan språkfamilj. Svara på bladet, skriv varsin fråga om Norden på en lapp och lägg alla i en skål. Fem minuter om dagen resten av veckan drar ni lappar.",
      "exit": {
       "slug": "kartor-och-vaderstreck-g2028-2",
-      "title": "Nordens länder: huvudstad, språk och flagga"
+      "title": "Nordens länder: stad, språk och flagga"
      },
      "note": {
       "mistake": "Danmark och Norge byter flagga, och Island glöms bort för att det ligger långt ut i havet. Finska tros vara svenska med konstig dialekt eftersom länderna ligger så nära varandra.",
@@ -28456,7 +28456,7 @@
      "paper": [
       {
        "type": "G2-035",
-       "title": "Landet som reser sig: båtringar mitt i skogen",
+       "title": "Landet som reser sig: båtringar i skogen",
        "core": "ordningsfoljd-och-livscykler-g2035",
        "easy": "ordningsfoljd-och-livscykler-latt-g2035-6",
        "hard": "ordningsfoljd-och-livscykler-svar-g2035-11"
@@ -28465,7 +28465,7 @@
      "routine": "En järnring sitter i en bergvägg, och runt omkring växer det gran. Vem sätter en ring för båtar i skogen? Samla teorier utan att avslöja något. Lägg sedan en tung bok på en skumgummikudde i ett fat med lite vatten runt om. Lyft boken och titta i sidled: kudden reser sig, sakta. Isen var ungefär tre kilometer tjock och låg kvar i många tusen år. Ordna bilderna på bladet med modellen framför er. Rita på tavlan åtta millimeter, så mycket stiger landet på ett år vid Höga kusten. Hur mycket sedan du föddes? Mät upp det på dörrposten. Gå tillbaka till teorierna om ringen: vem var närmast?",
      "exit": {
       "slug": "ordningsfoljd-och-livscykler-g2035-2",
-      "title": "Landet som reser sig: båtringar mitt i skogen"
+      "title": "Landet som reser sig: båtringar i skogen"
      },
      "note": {
       "mistake": "Havet har runnit bort eller torkat ut, är den vanligaste förklaringen. Några tror att landet far upp med ett ryck, eller att någon har flyttat ringen. Att något så stort som ett land kan röra sig låter påhittat.",
@@ -30108,7 +30108,7 @@
      "paper": [
       {
        "type": "K-426",
-       "title": "Finmotorik förskola: var börjar jag? Spåra bilderna på trappan",
+       "title": "Var börjar jag?",
        "core": "spara-bilder-k426",
        "easy": "spara-bilder-latt-k426-2",
        "hard": "spara-bilder-svar-k426-12",
@@ -30126,7 +30126,7 @@
      "routine": "Dag 1: Lägg långa rep på golvet med en röd prick (en ärtpåse) i ena änden och en papperspil efter den. Barnen ställer sig på pricken, tittar åt vilket håll pilen pekar och går repet med hela foten. Bygg egna repvägar åt varandra. Dag 2: samma väg i luften med stort finger, på bordet med fingertoppen och sist på bladet. Visa hur pennan håller stilla på pricken innan den ger sig av.",
      "exit": {
       "slug": "spara-bilder-k426-7",
-      "title": "Finmotorik förskola: var börjar jag? Spåra bilderna på trappan"
+      "title": "Var börjar jag?"
      },
      "maker": {
       "id": "picture-tracing",
@@ -30170,7 +30170,7 @@
       },
       {
        "type": "K-422",
-       "title": "Spåra raka linjer i bilder: ner, åt sidan och snett",
+       "title": "Ner, åt sidan, snett",
        "core": "spara-bilder-k422",
        "easy": "spara-bilder-latt-k422-2",
        "hard": "spara-bilder-svar-k422-12",
@@ -30218,7 +30218,7 @@
      "paper": [
       {
        "type": "K-423",
-       "title": "Följa linjer i sicksack: åska över tältet i bergen",
+       "title": "Åska över tältet",
        "core": "spara-bilder-k423",
        "easy": "spara-bilder-latt-k423-2",
        "hard": "spara-bilder-svar-k423-12",
@@ -30226,7 +30226,7 @@
       },
       {
        "type": "K-431",
-       "title": "Sommarpyssel: spåra vågorna över havet på vykortet",
+       "title": "Ett vykort från havet",
        "core": "spara-bilder-k431",
        "easy": "spara-bilder-latt-k431-2",
        "hard": "spara-bilder-svar-k431-12",
@@ -30237,7 +30237,7 @@
      "routine": "Dag 1: Rörelselek med två ljud: när du slår två klossar mot varandra går barnen i sicksack och stannar med ett hopp vid varje hörn, när du blåser ”schhh” går de mjukt som vågor. Dag 2: lägg en våg och en sicksack av garn på bordet och följ dem med fingret. Berätta sedan bildens historia medan barnen spårar: ”Det blåser upp till åska …” Avsluta med att barnen ritar något eget i bilden.",
      "exit": {
       "slug": "spara-bilder-k423-7",
-      "title": "Följa linjer i sicksack: åska över tältet i bergen"
+      "title": "Åska över tältet"
      },
      "maker": {
       "id": "picture-tracing",
@@ -30274,7 +30274,7 @@
      "paper": [
       {
        "type": "K-421",
-       "title": "Runt, runt som ett o: spåra runda bilder i förskolan",
+       "title": "Runt, runt",
        "core": "spara-bilder-k421",
        "easy": "spara-bilder-latt-k421-2",
        "hard": "spara-bilder-svar-k421-12",
@@ -30292,7 +30292,7 @@
      "routine": "Dag 1: Ge alla en tallrik eller ett lock. Följ kanten med fingret, börja där klockan visar ett och åk åt vänster. Rör om i en stor osynlig gryta åt samma håll. Rita sedan runt, runt på ett stort papper till musik och stanna när musiken stannar. Dag 2: leta runda saker och saker med hörn i rummet. Gör bladet Runt, runt först och formerna sedan. Räkna hörnen högt vid varje form.",
      "exit": {
       "slug": "spara-bilder-k421-7",
-      "title": "Runt, runt som ett o: spåra runda bilder i förskolan"
+      "title": "Runt, runt"
      },
      "maker": {
       "id": "picture-tracing",
@@ -30337,7 +30337,7 @@
       },
       {
        "type": "K-424",
-       "title": "Spåra bilder med spiraler och öglor: spiralgalleriet",
+       "title": "Spiralgalleriet",
        "core": "spara-bilder-k424",
        "easy": "spara-bilder-latt-k424-2",
        "hard": "spara-bilder-svar-k424-12",
@@ -30385,7 +30385,7 @@
      "paper": [
       {
        "type": "K-428",
-       "title": "Spåra bilder och gör dem hela: sex saker på hyllan",
+       "title": "Gör bilderna hela",
        "core": "spara-bilder-k428",
        "easy": "spara-bilder-latt-k428-2",
        "hard": "spara-bilder-svar-k428-12",
@@ -30404,7 +30404,7 @@
      "routine": "Dag 1: Vad fattas? Rita ett ansikte utan näsa eller en cykel utan hjul på tavlan. Barnen talar om vad som fattas och en av dem ritar dit det. Lek samma sak med kroppen: ni står som en staty, blundar, och du ändrar en arm. Dag 2: gör bildbladet. Häng upp en linjeutställning: varje barn väljer sin bästa linje, klipper ut raden eller bilden och säger vad linjen heter när den hängs upp.",
      "exit": {
       "slug": "spara-bilder-k428-7",
-      "title": "Spåra bilder och gör dem hela: sex saker på hyllan"
+      "title": "Gör bilderna hela"
      },
      "maker": {
       "id": "picture-tracing",
@@ -30948,7 +30948,7 @@
      "paper": [
       {
        "type": "G1-539",
-       "title": "Hemlig kod med bilder",
+       "title": "Hemligt meddelande: bilder blir bokstäver",
        "core": "hemlig-kod-g1539",
        "easy": "hemlig-kod-latt-g1539-6",
        "hard": "hemlig-kod-svar-g1539-11"
@@ -30958,7 +30958,7 @@
      "routine": "Dag 1: Lägg ett brev med tre bilder på mattan: en sax, en orm och en lampa. Någon har skickat en hemlighet! Säg bilderna sakta och lyssna på första ljudet: s, o, l. Barnen lägger magnetbokstäverna och drar ihop ljuden. Göm fler brev i rummet. Dag 2: gör bladet i par. Den som är klar vänder på svarskortet och ritar ordet. Låt någon göra en egen kod till dig.",
      "exit": {
       "slug": "hemlig-kod-g1539-2",
-      "title": "Hemlig kod med bilder"
+      "title": "Hemligt meddelande: bilder blir bokstäver"
      },
      "maker": {
       "id": "secret-code",
@@ -30989,7 +30989,7 @@
      "paper": [
       {
        "type": "K-879",
-       "title": "Jag skriver på mitt sätt: ett kort och en lista",
+       "title": "Jag skriver en lista",
        "core": "spara-linjer-k879",
        "easy": "spara-linjer-latt-k879-6",
        "hard": "spara-linjer-svar-k879-11"
@@ -30998,7 +30998,7 @@
      "routine": "Dag 1: Ta fram en riktig inköpslista och ett riktigt vykort. Vem skrev, till vem och varför? Skriv en lista ihop på tavlan inför något ni ska göra, till exempel en utflykt; barnen säger, du skriver och ritar. Dag 2: ordna ett skrivbord med kuvert, små lappar, pennor och en brevlåda av en skokartong. Alla skriver ett kort eller en lista. Töm lådan i samlingen och dela ut posten.",
      "exit": {
       "slug": "spara-linjer-k879-2",
-      "title": "Jag skriver på mitt sätt: ett kort och en lista"
+      "title": "Jag skriver en lista"
      },
      "note": {
       "mistake": "Många säger ”jag kan inte skriva” och menar att det måste vara riktiga bokstäver. Andra fyller sidan med fina bokstäver men har inte tänkt på vem som ska läsa.",
@@ -31668,7 +31668,7 @@
       },
       {
        "type": "G1-430",
-       "title": "Spåra bilden, säg ordet och spåra ordet: sol, fisk, katt, äpple",
+       "title": "Bilder och ord",
        "core": "spara-bilder-g1430",
        "easy": "spara-bilder-latt-g1430-2",
        "hard": "spara-bilder-svar-g1430-12",
@@ -33415,7 +33415,7 @@
      "paper": [
       {
        "type": "K-057",
-       "title": "Para ihop skuggan",
+       "title": "Para ihop bild och skugga",
        "core": "para-ihop-bilder-fordon-k057",
        "easy": "para-ihop-bilder-latt-sommar-k057",
        "hard": "para-ihop-bilder-svar-efterratter-och-godis-k057"
@@ -33431,7 +33431,7 @@
      "routine": "Dag 1: Gåtor på väggen: barnen sitter med ryggen mot dig och ser på väggen. Lys med en ficklampa på en kanna, en sax, en leksaksbil. Vad är det? Vrid saken: är det samma skugga nu? Barnen får vara skuggor själva. Dag 2: titthålet: lägg ett papper med ett litet hål över en bild och flytta det sakta. När vet du? Är det soligt går ni ut och fångar varandras skuggor med krita. Bladen sist.",
      "exit": {
       "slug": "para-ihop-bilder-leksaker-k057",
-      "title": "Para ihop skuggan"
+      "title": "Para ihop bild och skugga"
      },
      "maker": {
       "id": "same-different",
@@ -33468,7 +33468,7 @@
      "paper": [
       {
        "type": "K-405",
-       "title": "Labyrint för barn: igelkotten och äppelträdet",
+       "title": "Hjälp igelkotten till äppelträdet",
        "core": "labyrintpyssel-k405",
        "easy": "labyrintpyssel-latt-k405-2",
        "hard": "labyrintpyssel-svar-k405-24",
@@ -33477,7 +33477,7 @@
       },
       {
        "type": "K-406",
-       "title": "Min första labyrint: förskola",
+       "title": "Hjälp valpen till bollen",
        "core": "labyrintpyssel-k406",
        "easy": "labyrintpyssel-latt-k406-2",
        "hard": "labyrintpyssel-svar-k406-10",
@@ -33489,11 +33489,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrintpyssel-k405-14",
-      "title": "Labyrint för barn: igelkotten och äppelträdet"
+      "title": "Hjälp igelkotten till äppelträdet"
      },
      "exit": {
       "slug": "labyrintpyssel-k405-13",
-      "title": "Labyrint för barn: igelkotten och äppelträdet"
+      "title": "Hjälp igelkotten till äppelträdet"
      },
      "maker": {
       "id": "mazes",
@@ -35892,7 +35892,7 @@
      "paper": [
       {
        "type": "G2-605",
-       "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna",
+       "title": "Må bra på tre sätt",
        "core": "hygien-och-goda-vanor-g2605",
        "easy": "hygien-och-goda-vanor-latt-g2605-6",
        "hard": "hygien-och-goda-vanor-svar-g2605-11"
@@ -35901,7 +35901,7 @@
      "routine": "Tre korta stunder efter varandra: först hoppar ni tjugo hopp, sedan ligger ni tysta på golvet i en minut och lyssnar på andningen, sedan säger var och en något vänligt till den som sitter närmast. Efter varje stund visar alla med handen var det kändes: på benen, på pannan eller mot en kompis. Sätt upp tre plakat med orden kroppen, tankarna och kompisarna. Lapparna med vanor får flytta runt tills klassen är nöjd; vissa vill sitta på två plakat, och det får de. På bladet väljer var och en sin sak för i dag. Klockan ett frågar du: hann du?",
      "exit": {
       "slug": "hygien-och-goda-vanor-g2605-2",
-      "title": "Må bra på tre sätt: kroppen, tankarna, kompisarna"
+      "title": "Må bra på tre sätt"
      },
      "note": {
       "mistake": "Hälsa är grönsaker och idrott, säger eleverna, och att prata med någon när man är orolig räknas inte. De letar efter ett enda rätt plakat och blir osäkra när två passar.",
@@ -36133,7 +36133,7 @@
      "paper": [
       {
        "type": "G2-022",
-       "title": "Limma, sy, spika, knyta: så sätter vi ihop material",
+       "title": "Limma, sy, spika, knyta: så sätter vi ihop det",
        "core": "para-ihop-i-naturen-g2022",
        "easy": "para-ihop-i-naturen-latt-g2022-6",
        "hard": "para-ihop-i-naturen-svar-g2022-11"
@@ -36142,7 +36142,7 @@
      "routine": "Pass 1: Ut på jakt i skolan. Hur sitter stolen ihop? Väskan, boken, staketet? Rita eller fotografera och sortera fynden: limmat, sytt, spikat, skruvat, knutet. Tillbaka vid borden prövar varje grupp två sätt på papper, tyg, kartong eller pinnar och drar försiktigt. Höll det? Pass 2: Alla får samma uppdrag: en gubbe av kartong med minst en arm som rör sig och en jacka av tyg. Vilka sätt behöver ni? Rita först. När gubbarna är färdiga hänger ni dem på en lina och jämför: vilka fogar kan vi ta isär utan att något går sönder? De delar som går att lossa får bo i återbrukslådan när gubben har gjort sitt.",
      "exit": {
       "slug": "para-ihop-i-naturen-g2022-2",
-      "title": "Limma, sy, spika, knyta: så sätter vi ihop material"
+      "title": "Limma, sy, spika, knyta: så sätter vi ihop det"
      },
      "note": {
       "mistake": "Mer lim håller bättre, så det blir en pöl som aldrig torkar. Eleverna drar i fogen innan limmet har torkat och säger att lim är dåligt. Tejp är svaret på allt, även på en arm som ska kunna vinka.",
@@ -36260,7 +36260,7 @@
      "paper": [
       {
        "type": "G2-024",
-       "title": "Lekbanken: beskriv en rastlek så att andra kan leka den",
+       "title": "Lekbanken: beskriv en rastlek",
        "core": "lasforstaelse-g2024",
        "easy": "lasforstaelse-latt-g2024-6",
        "hard": "lasforstaelse-svar-g2024-11"
@@ -36269,7 +36269,7 @@
      "routine": "Läs kortet om leken på elevernas blad högt en enda gång och gå rakt ut. Var ska gränserna gå? Lek i tio minuter. Samla ihop: fanns det något som kortet inte berättade? Skriv in det som saknades. Grupper om tre väljer nu en lek de kan, gärna en som någon har lärt sig i ett annat land eller av en äldre person, och fyller i ett eget kort. Provet kommer direkt: en annan grupp leker enbart efter kortet medan författarna står tysta bredvid. Det är svårt! Ändra det som blev oklart. Korten plastas in och hänger i en ring vid dörren till skolgården, färdiga för nästa rast.",
      "exit": {
       "slug": "lasforstaelse-g2024-2",
-      "title": "Lekbanken: beskriv en rastlek så att andra kan leka den"
+      "title": "Lekbanken: beskriv en rastlek"
      },
      "note": {
       "mistake": "Det som är självklart för författaren glöms bort: hur många man är, var man står och när leken är slut. Regler skrivs som historier, sedan så och sedan så, utan att läsaren får veta vad den ska göra.",
@@ -36300,7 +36300,7 @@
      "paper": [
       {
        "type": "G2-025",
-       "title": "Vattenvana: doppa, flyta, glida, simma",
+       "title": "Vattenvana: doppa, flyta, glida",
        "core": "hygien-och-goda-vanor-g2025",
        "easy": "hygien-och-goda-vanor-latt-g2025-6",
        "hard": "hygien-och-goda-vanor-svar-g2025-11"
@@ -36309,7 +36309,7 @@
      "routine": "Den här lektionen ligger före besöket i simhallen. Lägg mattor på golvet och öva torrsim: ligg på rygg, rak och avslappnad, med luft i lungorna; rulla över till magen och sträck ut armarna som en pil. Vilket läge är vilket? Läs om Omar på bladet och prata om att alla börjar någonstans. Spela upp ett läge: en kompis har halkat i vid bryggan. Vad gör du? Ropa på en vuxen, kasta ut något som flyter, ring 112, och hoppa aldrig i efter. Låt alla öva på att ropa högt och kasta en flytring eller en tom dunk i ett rep. Berätta till sist exakt hur dagen i simhallen går till, från omklädningsrum till dusch.",
      "exit": {
       "slug": "hygien-och-goda-vanor-g2025-2",
-      "title": "Vattenvana: doppa, flyta, glida, simma"
+      "title": "Vattenvana: doppa, flyta, glida"
      },
      "note": {
       "mistake": "Den som bara blåser bubblor har inte börjat, menar de som redan simmar. Man flyter bättre om man sparkar hårt. En vän som ligger i ska man hoppa i till.",
@@ -38349,7 +38349,7 @@
      "paper": [
       {
        "type": "G3-415",
-       "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek",
+       "title": "Kommunen bestämmer",
        "core": "sortera-kategorier-g3415",
        "easy": "sortera-kategorier-latt-g3415-6",
        "hard": "sortera-kategorier-svar-g3415-11"
@@ -38358,7 +38358,7 @@
      "routine": "Följ med i en vanlig morgon: du vaknar, spolar vatten, går på trottoaren, lämnar syskonet på förskolan. Klassen klappar varje gång kommunen är inblandad. Det blir många klapp. Gör bladet och läs vad som är någon annans ansvar: sjukhuset, polisen, tågen. Gå sedan ut och titta på en sak som kunde bli bättre, en mörk gångväg eller en lekplats utan skugga. Ta bild, mät, räkna hur många som går där. Skriv ett gemensamt brev med ett förslag och två skäl. Skicka det. Vem svarar först, och vad?",
      "exit": {
       "slug": "sortera-kategorier-g3415-2",
-      "title": "Kommunen bestämmer: skolor, lekplatser och bibliotek"
+      "title": "Kommunen bestämmer"
      },
      "note": {
       "mistake": "Allt som är gemensamt är kommunens, även sjukhuset. Ett förslag är en önskelista: vi vill ha ett äventyrsbad. Eleverna tror att ett ja från en politiker betyder att bygget börjar nästa dag.",
@@ -39994,7 +39994,7 @@
      "paper": [
       {
        "type": "K-428",
-       "title": "Spåra bilder och gör dem hela: sex saker på hyllan",
+       "title": "Dockskåpet",
        "core": "spara-bilder-latt-k428-3",
        "level": 1
       }
@@ -40910,7 +40910,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Vad väger mest?",
+       "title": "Tung eller lätt?",
        "core": "matning-latt-skogsdjur-k038-2",
        "level": 1,
        "screen": 1
@@ -41959,7 +41959,7 @@
      "paper": [
       {
        "type": "K-406",
-       "title": "Min första labyrint: förskola",
+       "title": "Hjälp valpen till bollen",
        "core": "labyrintpyssel-k406",
        "screen": 1,
        "landing": "min-forsta-labyrint-forskola-valpen-bollen"
@@ -45206,7 +45206,7 @@
      "paper": [
       {
        "type": "K-424",
-       "title": "Spåra bilder med spiraler och öglor: spiralgalleriet",
+       "title": "Snurror på bageriet",
        "core": "spara-bilder-latt-k424-2",
        "level": 1
       }
@@ -45693,7 +45693,7 @@
      "paper": [
       {
        "type": "K-210",
-       "title": "Transport på land, vatten och i luften",
+       "title": "Färdmedel på land, på vatten och i luften",
        "core": "sortera-i-naturen-latt-k210-2",
        "level": 1
       }
@@ -45887,7 +45887,7 @@
      "paper": [
       {
        "type": "K-944",
-       "title": "Dockteater: vem säger vad?",
+       "title": "Dockteater: vilka är med?",
        "core": "matchning-latt-k944-6",
        "level": 1
       }
@@ -46655,7 +46655,7 @@
      "paper": [
       {
        "type": "K-406",
-       "title": "Min första labyrint: förskola",
+       "title": "Hjälp kycklingen till ägget",
        "core": "labyrintpyssel-k406-8",
        "screen": 1
       }
@@ -46701,7 +46701,7 @@
      "paper": [
       {
        "type": "K-421",
-       "title": "Runt, runt som ett o: spåra runda bilder i förskolan",
+       "title": "Runt, runt",
        "core": "spara-bilder-latt-k421-2",
        "level": 1
       }
@@ -47334,7 +47334,7 @@
      "paper": [
       {
        "type": "K-406",
-       "title": "Min första labyrint: förskola",
+       "title": "Hjälp nyckelpigan till solrosen",
        "core": "labyrintpyssel-latt-k406-3",
        "level": 1,
        "screen": 1
@@ -48660,7 +48660,7 @@
      "paper": [
       {
        "type": "K-038",
-       "title": "Vad väger mest?",
+       "title": "Tung eller lätt?",
        "core": "matning-latt-fordon-k038-3",
        "level": 1,
        "screen": 1
@@ -51237,7 +51237,7 @@
      "paper": [
       {
        "type": "G2-270",
-       "title": "Läsförståelse: korta berättelser 3",
+       "title": "Läsförståelse: Bullar hos mormor",
        "core": "lasforstaelse-g2270",
        "easy": "lasforstaelse-latt-g2270-7",
        "hard": "lasforstaelse-svar-g2270-12",
@@ -51245,7 +51245,7 @@
       },
       {
        "type": "G2-271",
-       "title": "Läsförståelse: korta berättelser 4",
+       "title": "Läsförståelse: Kortet på biblioteket",
        "core": "lasforstaelse-g2271",
        "easy": "lasforstaelse-latt-g2271-7",
        "hard": "lasforstaelse-svar-g2271-13",
@@ -51262,7 +51262,7 @@
      },
      "exit": {
       "slug": "lasforstaelse-g2270-2",
-      "title": "Läsförståelse: korta berättelser 3"
+      "title": "Läsförståelse: Bullar hos mormor"
      },
      "maker": {
       "id": "reading",
@@ -51299,7 +51299,7 @@
      "paper": [
       {
        "type": "G2-272",
-       "title": "Läsförståelse: korta berättelser 5",
+       "title": "Läsförståelse: Snölyktan",
        "core": "lasforstaelse-g2272",
        "easy": "lasforstaelse-latt-g2272-7",
        "hard": "lasforstaelse-svar-g2272-12",
@@ -51307,7 +51307,7 @@
       },
       {
        "type": "G2-273",
-       "title": "Läsförståelse: korta berättelser 6",
+       "title": "Läsförståelse: Färjan till ön",
        "core": "lasforstaelse-g2273",
        "easy": "lasforstaelse-latt-g2273-7",
        "hard": "lasforstaelse-svar-g2273-12",
@@ -51324,7 +51324,7 @@
      },
      "exit": {
       "slug": "lasforstaelse-g2272-2",
-      "title": "Läsförståelse: korta berättelser 5"
+      "title": "Läsförståelse: Snölyktan"
      },
      "maker": {
       "id": "reading",
@@ -52000,7 +52000,7 @@
      "paper": [
       {
        "type": "G1-263",
-       "title": "Alfabetisk ordning: numrera och skriv av",
+       "title": "Alfabetisk ordning: numrera och skriv av orden",
        "core": "alfabetisk-ordning-fordon-g1263",
        "easy": "alfabetisk-ordning-latt-former-g1263",
        "hard": "alfabetisk-ordning-svar-camping-g1263",
@@ -52020,11 +52020,11 @@
      "screen": {
       "kind": "page",
       "slug": "alfabetisk-ordning-faglar-2-g1263-3",
-      "title": "Alfabetisk ordning: numrera och skriv av"
+      "title": "Alfabetisk ordning: numrera och skriv av orden"
      },
      "exit": {
       "slug": "alfabetisk-ordning-hushall-sv-g1263-2",
-      "title": "Alfabetisk ordning: numrera och skriv av"
+      "title": "Alfabetisk ordning: numrera och skriv av orden"
      },
      "maker": {
       "id": "alphabet",
@@ -52593,7 +52593,7 @@
      "paper": [
       {
        "type": "G3-837",
-       "title": "Ett slut som knyter ihop berättelsen",
+       "title": "Slutet knyter ihop berättelsen",
        "core": "lasforstaelse-g3837",
        "easy": "lasforstaelse-latt-g3837-6",
        "hard": "lasforstaelse-svar-g3837-11"
@@ -52602,7 +52602,7 @@
      "routine": "Berätta om nyckeln som försvann och sluta med: ”Då vaknade Hugo, allt var en dröm.” Hur kändes det? Lurad, säger klassen. Prova några andra slut på samma berättelse: en cirkus kommer, alla går hem och lägger sig. Varför är inget av dem bra? För att ingen vet var nyckeln är. Läs berättelsen igen och leta efter ett ställe som inte är kontrollerat än. Trädet, dammen … och bänken! Författaren har redan lagt ut spåret. På bladet planerar eleverna innan de skriver: problemet är, det löser sig när. Avsluta med att läsa två slut högt efter samma berättelse.",
      "exit": {
       "slug": "lasforstaelse-g3837-2",
-      "title": "Ett slut som knyter ihop berättelsen"
+      "title": "Slutet knyter ihop berättelsen"
      },
      "note": {
       "mistake": "Det blir en dröm, eller ”och så var det slut”, för orken tog slut före berättelsen. Ett nytt problem dyker upp i sista meningen och löses aldrig.",
@@ -52755,7 +52755,7 @@
      "paper": [
       {
        "type": "G3-816",
-       "title": "Meddelanden på nätet: hur uppfattas det du skriver?",
+       "title": "Meddelanden på nätet: hur uppfattas de?",
        "core": "kanslor-g3816",
        "easy": "kanslor-latt-g3816-6",
        "hard": "kanslor-svar-g3816-11"
@@ -52764,7 +52764,7 @@
      "routine": "Skriv ”Ok.” på tavlan. Läs det glatt. Läs det surt. Vilket menade jag? Det syns inte. Eleverna lyfter en grön eller röd penna: så här läste jag det. Klassen blir nästan alltid oense, och det är hela poängen. Ta meddelandena från bladet ett i taget. Vad ville den som skrev? Vad trodde den som läste? Skriv om det så att alla lyfter grönt. Hitta aldrig på exempel om någon i klassen. Avsluta med tre frågor att ställa innan ett meddelande skickas, och skriv upp dem där ni laddar plattorna: Är det tydligt? Skulle jag säga det öga mot öga? Har jag frågat om bilden?",
      "exit": {
       "slug": "kanslor-g3816-2",
-      "title": "Meddelanden på nätet: hur uppfattas det du skriver?"
+      "title": "Meddelanden på nätet: hur uppfattas de?"
      },
      "note": {
       "mistake": "”Det var ju bara på skoj” får räcka som förklaring. Eleverna tror att en glad gubbe på slutet gör vad som helst snällt.",
@@ -53190,7 +53190,7 @@
      "paper": [
       {
        "type": "G1-420",
-       "title": "Stor labyrint åk 1: djungeln",
+       "title": "Hjälp orangutangen att hitta bananträdet",
        "core": "labyrintpyssel-g1420",
        "easy": "labyrintpyssel-latt-g1420-2",
        "hard": "labyrintpyssel-svar-g1420-10",
@@ -53199,7 +53199,7 @@
       },
       {
        "type": "G1-423",
-       "title": "Trassliga snören: vems drake är det?",
+       "title": "Vems drake är det?",
        "core": "labyrintpyssel-g1423",
        "easy": "labyrintpyssel-latt-g1423-2",
        "hard": "labyrintpyssel-svar-g1423-8",
@@ -53211,11 +53211,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrintpyssel-g1420-7",
-      "title": "Stor labyrint åk 1: djungeln"
+      "title": "Hjälp orangutangen att hitta bananträdet"
      },
      "exit": {
       "slug": "labyrintpyssel-g1420-6",
-      "title": "Stor labyrint åk 1: djungeln"
+      "title": "Hjälp orangutangen att hitta bananträdet"
      },
      "maker": {
       "id": "mazes",
@@ -53426,7 +53426,7 @@
      "paper": [
       {
        "type": "G1-422",
-       "title": "Stadslabyrint: hitta kortaste vägen",
+       "title": "Kortaste vägen till den gröna bilen",
        "core": "labyrintpyssel-g1422",
        "easy": "labyrintpyssel-latt-g1422-2",
        "hard": "labyrintpyssel-svar-g1422-8",
@@ -53435,7 +53435,7 @@
       },
       {
        "type": "G1-424",
-       "title": "Labyrint: plocka alla morötter",
+       "title": "Hjälp kaninen att plocka alla morötter",
        "core": "labyrintpyssel-g1424",
        "easy": "labyrintpyssel-latt-g1424-2",
        "hard": "labyrintpyssel-svar-g1424-10",
@@ -53448,11 +53448,11 @@
      "screen": {
       "kind": "page",
       "slug": "labyrintpyssel-g1422-6",
-      "title": "Stadslabyrint: hitta kortaste vägen"
+      "title": "Kortaste vägen till den gröna bilen"
      },
      "exit": {
       "slug": "labyrintpyssel-g1422-5",
-      "title": "Stadslabyrint: hitta kortaste vägen"
+      "title": "Kortaste vägen till den gröna bilen"
      },
      "maker": {
       "id": "mazes",
@@ -53611,7 +53611,7 @@
      "paper": [
       {
        "type": "G2-961",
-       "title": "Vilka frågor kan du räkna ut? Hitta på en egen",
+       "title": "Vilka frågor kan du räkna ut?",
        "core": "raknehandelser-g2961",
        "easy": "raknehandelser-latt-g2961-6",
        "hard": "raknehandelser-svar-g2961-11"
@@ -53620,7 +53620,7 @@
      "routine": "Berätta: ”Jag gick till affären med 50 kronor och köpte ett äpple för 6 kronor.” Hur mycket har jag kvar? Hur många kunder var där? Var äpplet gott? Eleverna ställer sig om det går att räkna ut och sätter sig om det inte gör det. Vad behövs för att en fråga ska gå att räkna ut? Tal som hör ihop. På bladet stryker eleverna under talen i texten innan de sorterar frågorna. De som är räknebara löses med uträkning och svar. Avsluta med att byta egna frågor med en kamrat. Går den att räkna ut? Annars lagar ni den tillsammans.",
      "exit": {
       "slug": "raknehandelser-g2961-2",
-      "title": "Vilka frågor kan du räkna ut? Hitta på en egen"
+      "title": "Vilka frågor kan du räkna ut?"
      },
      "note": {
       "mistake": "Finns det två tal i texten läggs de ihop, vad frågan än handlar om. Klockan tre på loppisen räknas in bland kronorna. Egna frågor blir ofta sådana som man bara kan läsa av: ”Vad kostar boken?”",
@@ -53809,7 +53809,7 @@
      "paper": [
       {
        "type": "G3-006",
-       "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån",
+       "title": "Välj strategi och lös problemet",
        "core": "raknehandelser-g3006",
        "easy": "raknehandelser-latt-g3006-6",
        "hard": "raknehandelser-svar-g3006-11"
@@ -53818,7 +53818,7 @@
      "routine": "Läs problemet om handslagen och sätt i gång det på riktigt med fem elever. Hur håller vi reda på dem? En ritar streck, en gör en tabell, en räknar högt. Alla kommer fram till samma tal på olika vägar. Vilken var enklast att lita på? Sätt upp fyra skyltar i rummet: rita, pröva, gör en tabell, börja bakifrån. Läs nästa problem, och eleverna ställer sig vid den strategi de tror på. Några byter plats efter en minut, och det är tillåtet. På bladet är valet ett kryss, men lösningen visas. Avsluta med Tims tre bussar: vad glömde han?",
      "exit": {
       "slug": "raknehandelser-g3006-2",
-      "title": "Välj strategi: rita, pröva, gör en tabell eller börja bakifrån"
+      "title": "Välj strategi och lös problemet"
      },
      "note": {
       "mistake": "Eleven räknar med alla tal i texten på en gång utan att veta vad som söks. Blommor och mellanrum blandas ihop, så rabatten på 6 meter får bara sex blommor.",

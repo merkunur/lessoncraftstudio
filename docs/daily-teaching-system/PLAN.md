@@ -16,13 +16,28 @@ lowering quality.* This section is the answer. **Fable's plan below still define
 this section defines HOW the remaining languages are built.** Where a line below says "made natively per language",
 "its own year map", "rebuilt per locale", read it through these rules. Progress log: `LOG.md` (moved out of this file).
 
-### 0.0 The 2x usage period (21 to 24 December 2026) is over
+### 0.0 THE 2x USAGE PERIOD (until 3 January 2027) — while it lasts it overrides the agent and order limits below
 
-Swedish, French, Norwegian and Dutch were transformed side by side with up to 12 agents and are complete. Rules 5-10 and §0.4 hold again:
-at most 2 Opus agents at a time, one language at a time. What stays from it: shared JSON files only through `scripts/daily/shared-put.js`,
-numbers and prefixes from `lcs-stage-d/stage-p/RESERVED.md`, pages rendered through `scripts/daily/render-slot.js`, deploy gates on a separate
-checkout (`run-deploy-gates.js`, `LCS_REPO`; remove its `node_modules` links with `cmd /c rmdir` BEFORE the checkout is removed), and the briefs
-with their fault lists in `lcs-stage-d/stage-p/briefs/`.
+Operator 2026-12-24, verbatim: *"I still have 2x usage gift until 3rd of January. So, the next session should have the same rules as this
+session."* The first period (21 to 24 December: sv, fr, no, nl side by side, up to 12 agents) finished four languages. From 4 January 2027,
+or when the five languages below are complete, rules 5-10 and §0.4 hold again (2 agents, one language at a time).
+
+1. **Four languages at once, then the fifth.** Finnish, Danish, Italian and Mexican Spanish start together; Brazilian Portuguese starts as soon as a
+   lane is free. Closest finished siblings: Danish from Norwegian and Swedish; Finnish from Swedish (its own reading instruction); Italian and
+   Spanish from French; Portuguese from Spanish. Each is made for its own country and curriculum, never translated.
+   When agents are scarce: readers first, then the language nearest to complete, in the order fi, da, it, es-MX, pt-BR.
+2. **Up to 12 Opus agents, at most 6 of them rendering** (measured 2026-12-22). Start with 8; go to 12 after an hour without browser
+   timeouts. One wave generation, one publish, one deploy at a time. One builder per subject AND band.
+3. **Nobody overwrites anybody.** Shared JSON only through `scripts/daily/shared-put.js`; type numbers, Level Set prefixes and batch names from
+   `lcs-stage-d/stage-p/RESERVED.md`; pages rendered through `scripts/daily/render-slot.js`. Every brief starts with `stage-p/PRIMER-COMMON.md` and
+   names the fault lists in `stage-p/briefs/`. Only the main session rebuilds generated files, edits `interactive-level-set-types.ts`,
+   commits, publishes, deploys.
+4. **Deploy gates on a separate checkout** of the commit (`run-deploy-gates.js`, `LCS_REPO`); remove its `node_modules` links with
+   `cmd /c rmdir` BEFORE the checkout is removed.
+5. **Unchanged:** the native and pedagogical check before every publish, one review and one fix round per batch, reuse before build, pictures only
+   to a slot, every gate, the full bar (9b, 9c), what is reserved for the owner.
+6. After every round: LOG, HANDOFF, STATUS, commit, push, leftovers deleted. A usage stop must lose nothing.
+7. When all five are complete: the second and last maker release (the first went live on 24 December 2026).
 
 ### 0.1 What the work so far cost, measured from the session transcripts
 
@@ -147,7 +162,7 @@ DEFECT-QUEUE.md with its one **maker release** (a full `scripts/makers/build-bun
 last five (operator 2026-12-07, confirmed 2026-12-13: "we had decided to do it less often and scheduled it after the
 Dutch completion"). Only defects that need the maker release wait for it; a language's page defects are done in its own session (rule 7).
 
-### 0.4 Order and what is left (en, de, sv, fr, no, nl complete on 2026-12-24; next: fi, da, it, es-MX, pt-BR)
+### 0.4 Order and what is left (until 3 January 2027: §0.0, fi + da + it + es-MX together, then pt-BR)
 
 **Re-ordered 2026-12-13 (operator: "Why you never complete a language before you move on? Even the Little books … of
 English is not complete").** Measured that day: English, German and Swedish were each marked done with open work.

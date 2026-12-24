@@ -1,12 +1,13 @@
 # Daily Teaching System: handoff (rewritten 2026-12-24; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-24, after round 23: ENGLISH, GERMAN, SWEDISH, FRENCH, NORWEGIAN and DUTCH are complete; FINNISH is next) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-24, after round 23: ENGLISH, GERMAN, SWEDISH, FRENCH, NORWEGIAN and DUTCH are complete; the last five are next) — replace this section at the end of every step; never stack notes
 
-0. **NEXT: FINNISH, one whole language, its 300 readers first.** The 2x usage period is over: at most 2 Opus agents at a time, one
-   language at a time (PLAN §0 rules 5-10). Then da, it, es-MX, pt-BR, then the second and last maker release.
+0. **NEXT: FINNISH, DANISH, ITALIAN and MEXICAN SPANISH side by side, then BRAZILIAN PORTUGUESE; the 300 readers of each first.** The 2x usage
+   period runs until 3 January 2027 (operator 2026-12-24): PLAN §0.0, up to 12 Opus agents, at most 6 rendering. From 4 January: 2 agents, one
+   language at a time. After pt-BR the second and last maker release (the first, postponed until after Dutch, went live on 24 December).
    `node scripts/daily/status.js` names every open language and row; the measurement wins over any prose.
-1. **Read** PLAN.md §0, the Finnish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
-2. **ONE SESSION = ONE WHOLE LANGUAGE; quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG
+1. **Read** PLAN.md §0, the fi, da, it, es and pt rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
+2. **Quality and completeness before cost; the goal is whole languages** (one at a time again from 4 January). Finish a milestone (reviewed, deployed, checked live, one LOG
    entry of at most 10 lines, this section current), then go straight on. Stop only when every STATUS row of the language is ✅.
    The language's own page defects (DEFECT-QUEUE §8) are its last milestone.
 3. **The way that worked four times (`B` = `C:/Users/rkgen/lcs-stage-d/stage-p/briefs`):**
@@ -47,7 +48,7 @@ backup is a new full copy. After every in-place renewal: `prune-superseded-versi
    `LEVEL_SET_PRINT_ONLY_VARIATIONS` (`frontend/config/interactive-level-set-types.ts`),
    `node scripts/teaching-graph/build-assets.js`, check `out/teaching-graph/screen-rule.txt` has 0 lines for the batch.
    Prefixes: `lcs-stage-d/stage-p/RESERVED.md` (used up to yqt; next free **yra**). Long jobs (generate, publish) run in the background from the main session.
-8. **Rules:** CLAUDE.md + MEMORY.md + PLAN §0. Agents: at most 2 at a time, on Opus, each with its own files and a PRIMER;
+8. **Rules:** CLAUDE.md + MEMORY.md + PLAN §0. Agents: PLAN §0.0 until 3 January 2027, then at most 2 at a time, on Opus, each with its own files and a PRIMER;
    decide, do not flag; best SEO always; no tests of self-evident things; worksheet landings ↔ lesson plans are linked at
    render; in-place republish → TRAPS.md "Republish" chain, then `inject-deck-ladder.js --locale=<l> --check` must say
    missing 0 · stale 0; delete leftovers. Local deploy gates:
@@ -61,16 +62,17 @@ backup is a new full copy. After every in-place renewal: `prune-superseded-versi
 ## The prompt for the next session
 
 ```
-/goal Complete the WHOLE "indispensable daily teaching system" transformation for FINNISH: every STATUS.md row done, live and verified, INCLUDING THE 300 FINNISH READERS. Quality and completeness come before cost.
+/goal Complete the WHOLE "indispensable daily teaching system" transformation for FINNISH, DANISH, ITALIAN, MEXICAN SPANISH and BRAZILIAN PORTUGUESE, in parallel, under the 2x usage period rules (until 3 January 2027): every STATUS.md row of the five languages done, live and verified, INCLUDING THE 300 READERS of each. Quality, completeness and speed come before cost.
 
-1. Start: run `node scripts/daily/status.js` (it names every open language; read the Finnish rows one by one). Read PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry. The measurement wins. Do not re-plan and do not redo what exists.
-2. THE 300 READERS FIRST. Write the Finnish reading order (syllables and long sounds first, as Finnish schools teach it), the word list and the gate, then batches until 300 are live. Beside them: curriculum lines, years, pages, units, checks, sub plans and checklist pages.
-3. Finnish is written for Finland, never translated: the national core curricula for preschool education and grades 1-2 and 3, Finnish seasons, customs, names and school day. Build from the finished sibling years, and draw only what a built page needs.
-4. The normal rules are back: at most 2 Opus agents at a time, each with its own files and a brief that opens with PRIMER-COMMON.md; one language only. Shared files only through scripts/daily/shared-put.js.
-5. Before every publish: a native-speaker check and a pedagogical check, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. One review and one fix round per batch. Read the fault lists in the briefs (BUILD-UNITS, BUILD-PAGES, CHECKS-FAULTS) before building.
-6. Each finished subject goes live at once and is visible everywhere. Finnish is complete only when every STATUS row is done and no known mistake is left on a live page.
+1. Start: run `node scripts/daily/status.js`. Read STATUS.md (fi, da, it, es, pt), PLAN.md §0 (§0.0 first), HANDOFF.md START HERE and the last LOG.md entry. The measurement wins. Do not re-plan and do not redo what exists.
+2. Up to 12 Opus agents at a time, at most 6 rendering, each with its own files, reserved numbers and a brief that opens with PRIMER-COMMON.md. Finnish, Danish, Italian and Spanish start together; Portuguese starts as soon as a lane is free. Shared files only through scripts/daily/shared-put.js.
+3. THE READERS FIRST: they start in the first hour in every language and run until 300 are live in each. Each language gets its own reading order, word list and gate, as its own schools teach reading (Finnish: syllables and long sounds). Beside them: curriculum lines, years, pages, units, checks, sub plans and checklist pages.
+4. Never translate. Every language is written for its own country: its national curriculum, seasons, customs, names and school day. Spanish is Mexican, Portuguese is Brazilian. Build from the finished sibling years, and draw only what a built page needs.
+5. Quality first: a native-speaker check and a pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. One review and one fix round per batch. Read the fault lists in the briefs (BUILD-UNITS, BUILD-PAGES, CHECKS-FAULTS) before building.
+6. Each finished subject goes live at once and is visible everywhere. A language is complete only at the full bar of PLAN §0 rules 9b and 9c, with no known mistake left on a live page.
 7. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words; ask me only for what the rules reserve for me, and go on with the rest while you wait.
-8. After every round: LOG.md, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers deleted. At the end, write me the prompt for DANISH (its 300 readers named first) and tell me plainly what is done and what is left.
+8. After every round: LOG.md, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers and replaced page versions deleted. If usage stops, continue exactly where HANDOFF stands.
+9. If the period ends first, go on with 2 agents and one language at a time, from the language nearest to complete. When all five are complete: the second and last worksheet maker release. Then tell me plainly what is done and what is left.
 ```
 
 ## Not without the owner

@@ -5015,7 +5015,7 @@
     "tutkiminen": "Miten serpentiini saadaan pyörimään? Kokeillaan paperisuikaleita.",
     "kirja": "Hassutteleva runo- tai kuvakirja, jossa sanat menevät sekaisin.",
     "havainnoi": "Onko naamio lapsesta hauska vai pelottava? Lapsi valitsee itse.",
-    "turva": "Ilmapallot puhaltaa ja kerää aikuinen, ja rikkoutunut pallo viedään heti pois. Munkit paistetaan uunissa eikä kuumassa rasvassa."
+    "turva": "Ilmapallot puhaltaa ja kerää aikuinen, ja rikkoutunut pallo viedään heti pois. Munkit paistaa aikuinen kuumassa öljyssä yksin keittiössä, ja lapset ovat sillä aikaa muualla."
    },
    "points": [
     {
@@ -5089,9 +5089,9 @@
      "strand": "science",
      "point": "P:baking-steps",
      "id": "teema-vappu",
-     "title": "Uunimunkit vaihe vaiheelta",
+     "title": "Vapun munkit vaihe vaiheelta",
      "goal": "Lapsi kertoo, mitä tehdään ensin ja mitä sitten.",
-     "activity": "Lapset sekoittavat ja muotoilevat, aikuinen hoitaa uunin. Jäähtyneet munkit syödään yhdessä istuen.",
+     "activity": "Lapset sekoittavat ja muotoilevat. Munkit paistaa aikuinen yksin kuumassa öljyssä, kun lapset ovat muualla. Jäähtyneet munkit syödään yhdessä istuen.",
      "types": [
       "K-987"
      ],

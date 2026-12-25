@@ -12967,6 +12967,13 @@
    "strand": "Social Studies",
    "code": "READINESS:two-national-languages",
    "skill": "Know that Finland has two national languages and find both in signs and words"
+  },
+  {
+   "tp": "K:sleep-and-move-week",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:sleep-and-move-week",
+   "skill": "Keep a picture diary of sleep, moving and how the day felt for a week, and find one thing that does you good"
   }
  ]
 }

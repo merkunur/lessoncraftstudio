@@ -7573,5 +7573,272 @@
   "K-995": {
     "title": "Munien kuviot",
     "instruction": "Mikä kuvio tulee seuraavaksi? Piirrä."
+  },
+  "K-001": {
+    "title": "Missä kehoni taipuu? Nivelet",
+    "instruction": "Taivuta ensin itse. Väritä sitten kuvan ympyrä oikealla värillä.",
+    "printTitle": "Missä kehoni taipuu? Nivelet"
+  },
+  "K-054": {
+    "title": "Näkyykö läpi? Lasi, kangas ja pahvi",
+    "instruction": "Näkyykö siitä läpi vai ei? Väritä ympyrä. Ympyröi sitten sopiva tavara.",
+    "printTitle": "Näkyykö läpi? Lasi, kangas ja pahvi"
+  },
+  "K-094": {
+    "title": "Lehmästä lasiin: mistä maito tulee?",
+    "instruction": "Kirjoita 1, 2, 3 ja 4. Ympyröi kolme ruokaa, jotka on tehty maidosta.",
+    "printTitle": "Lehmästä lasiin: mistä maito tulee?"
+  },
+  "K-096": {
+    "title": "Sydän, keuhkot ja lihakset töissä",
+    "instruction": "Vedä viivat. Kuuntele sitten ja ympyröi yksi kuva joka riviltä.",
+    "printTitle": "Sydän, keuhkot ja lihakset töissä"
+  },
+  "K-097": {
+    "title": "Aurinko, maapallo, kuu ja tähdet",
+    "instruction": "Kuuntele arvoitukset ja ympyröi kuvat. Piirrä alas taivas päivällä ja yöllä.",
+    "printTitle": "Aurinko, maapallo, kuu ja tähdet"
+  },
+  "K-098": {
+    "title": "Kuupäiväkirja: miltä kuu näyttää tänä iltana?",
+    "instruction": "Ympyröi oikea kuu. Piirrä sitten kuu neljänä iltana.",
+    "printTitle": "Kuupäiväkirja: miltä kuu näyttää tänä iltana?"
+  },
+  "K-099": {
+    "title": "Liukas vai karhea?",
+    "instruction": "Liukuuko palikka pitkälle? Väritä ensin arvauksesi ja sitten se, mitä näit.",
+    "printTitle": "Liukas vai karhea?"
+  },
+  "K-101": {
+    "title": "Ulkona liikun kaikilla säillä",
+    "instruction": "Tehkää nämä ulkona, kun sää sopii. Väritä ympyrä jokaisen jälkeen."
+  },
+  "K-102": {
+    "title": "Jos eksyn metsään: jään puun luo",
+    "instruction": "Mitkä neljä tavaraa auttavat metsäretkellä? Ympyröi ne.",
+    "printTitle": "Jos eksyn metsään: jään puun luo"
+  },
+  "K-145": {
+    "title": "Sieni: katson ja näytän aikuiselle",
+    "instruction": "Kuuntele. Mikä sieni se on? Ympyröi se.",
+    "printTitle": "Sieni: katson ja näytän aikuiselle"
+  },
+  "K-158": {
+    "title": "Talitiainen jää, kurki lähtee",
+    "instruction": "Kuuntele, mitä lintu syö. Jääkö se vai lähteekö se? Väritä ympyrä."
+  },
+  "K-159": {
+    "title": "Jäälle ja laiturille vain aikuisen kanssa",
+    "instruction": "Laituri, vene ja jää: kuka on valmis? Ympyröi yksi kuva joka riviltä.",
+    "printTitle": "Jäälle ja laiturille vain aikuisen kanssa"
+  },
+  "K-172": {
+    "title": "Uni- ja liikuntaviikkoni: millainen olo on?",
+    "instruction": "Aamulla väritä kuu, iltapäivällä kenkä. Väritä kasvojen ympyrä.",
+    "printTitle": "Uni- ja liikuntaviikkoni: millainen olo on?"
+  },
+  "K-690": {
+    "title": "Mitä puen tänään?",
+    "instruction": "Katso säätä. Mikä vaate jää tänään kotiin? Ympyröi se."
+  },
+  "K-691": {
+    "title": "Mitä eläimet syövät?",
+    "instruction": "Mitä kukin eläin syö? Vedä viiva pisteestä pisteeseen."
+  },
+  "K-694": {
+    "title": "Työnnänkö vai vedänkö?",
+    "instruction": "Työntääkö vai vetääkö? Väritä oikea ympyrä.",
+    "printTitle": "Työnnänkö vai vedänkö?"
+  },
+  "K-697": {
+    "title": "Auto alas ramppia",
+    "instruction": "Arvaa ja kokeile: montako palikkaa pitkälle pallo tai auto vierii? Väritä ruudut."
+  },
+  "K-702": {
+    "title": "Siemenpäiväkirja",
+    "instruction": "Piirrä kasvi neljänä päivänä. Onko se kasvanut? Väritä ympyrä."
+  },
+  "K-706": {
+    "title": "Uni ja liike antavat voimia",
+    "instruction": "Liikkuuko keho paljon, vai lepääkö se? Väritä oikea ympyrä.",
+    "printTitle": "Uni ja liike antavat voimia"
+  },
+  "K-707": {
+    "title": "Aikuiset, joihin luotan",
+    "instruction": "Piirrä sormiin aikuiset, joihin luotat. Väritä alhaalta yksi ympyrä."
+  },
+  "K-745": {
+    "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat",
+    "instruction": "Lehti, käpy vai marja? Väritä oikea ympyrä.",
+    "printTitle": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat"
+  },
+  "K-746": {
+    "title": "Saanko tehdä näin metsässä?",
+    "instruction": "Saako niin tehdä? Ympyröi peukalo. Ympyröi sitten kolme roskaa, jotka viedään kotiin."
+  },
+  "K-747": {
+    "title": "Missä lumi ja jää sulavat nopeimmin?",
+    "instruction": "Sulaako se vai eikö se sula? Väritä oikea ympyrä.",
+    "printTitle": "Missä lumi ja jää sulavat nopeimmin?"
+  },
+  "K-748": {
+    "title": "Mihin tätä käytetään?",
+    "instruction": "Mitkä kaksi kuuluvat yhteen? Vedä viiva pisteestä pisteeseen."
+  },
+  "K-749": {
+    "title": "Torni ja silta",
+    "instruction": "Laske palikat. Missä laatikossa on juuri tarpeeksi? Ympyröi laatikko.",
+    "printTitle": "Torni ja silta"
+  },
+  "K-778": {
+    "title": "Hyvä luonnolle: mitä me voimme tehdä?",
+    "instruction": "Kumpi on parempi luonnolle? Ympyröi yksi kuva joka riviltä.",
+    "printTitle": "Hyvä luonnolle: mitä me voimme tehdä?"
+  },
+  "K-784": {
+    "title": "Rakennamme soittimia",
+    "instruction": "Mitä mihinkin soittimeen tarvitaan? Vedä viiva pisteestä pisteeseen."
+  },
+  "K-801": {
+    "title": "Juon vettä ja kuuntelen vatsaani",
+    "instruction": "Kuuntele. Onko se hyvä tapa? Ympyröi peukalo.",
+    "printTitle": "Juon vettä ja kuuntelen vatsaani"
+  },
+  "K-802": {
+    "title": "Ruoka-allergia: pidän kaverista huolta",
+    "instruction": "Mitä tämä lapsi ei voi syödä? Ympyröi se.",
+    "printTitle": "Ruoka-allergia: pidän kaverista huolta"
+  },
+  "K-803": {
+    "title": "Kypärä päähän ja vyö kiinni",
+    "instruction": "Katso tarkasti. Onko se turvallista? Ympyröi peukalo.",
+    "printTitle": "Kypärä päähän ja vyö kiinni"
+  },
+  "K-804": {
+    "title": "Hyvä paikka leikkiä",
+    "instruction": "Katso kuvat ja kuuntele lauseet. Onko se turvallista? Ympyröi peukalo."
+  },
+  "K-806": {
+    "title": "En koske: lääkkeet ja pesuaineet",
+    "instruction": "Mihin en koske? Ympyröi yksi kuva joka riviltä.",
+    "printTitle": "En koske: lääkkeet ja pesuaineet"
+  },
+  "K-829": {
+    "title": "Kivi suurennuslasin alla",
+    "instruction": "Kuuntele vihje. Mikä kolmesta kivestä se on? Ympyröi se."
+  },
+  "K-896": {
+    "title": "Suurennuslasi, vaaka ja viivain",
+    "instruction": "Millä otamme siitä selvää? Väritä ympyrä. Ympyröi alhaalta, mitä tutkija käytti.",
+    "printTitle": "Suurennuslasi, vaaka ja viivain"
+  },
+  "K-897": {
+    "title": "Magneetti: mitä se vetää?",
+    "instruction": "Mitkä neljä tavaraa tarttuvat magneettiin? Ympyröi ne.",
+    "printTitle": "Magneetti: mitä se vetää?"
+  },
+  "K-898": {
+    "title": "Valoisa, hämärä ja pimeä",
+    "instruction": "Tuleeko siitä valoa? Väritä oikea ympyrä.",
+    "printTitle": "Valoisa, hämärä ja pimeä"
+  },
+  "K-901": {
+    "title": "Flunssa: miten se tarttuu?",
+    "instruction": "Miten pesemme kädet? Kuva 1 on valmiina. Kirjoita 2, 3 ja 4.",
+    "printTitle": "Flunssa: miten se tarttuu?"
+  },
+  "K-902": {
+    "title": "Terävä tai kuuma",
+    "instruction": "Käytänkö sitä itse vai aikuisen kanssa? Väritä oikea ympyrä.",
+    "printTitle": "Terävä tai kuuma"
+  },
+  "K-962": {
+    "title": "Oma puumme koko vuoden",
+    "instruction": "Yhdessä kuvassa on jo numero 1. Mitä sitten tulee? Kirjoita 2, 3 ja 4.",
+    "printTitle": "Oma puumme koko vuoden"
+  },
+  "K-963": {
+    "title": "Miten eläimet valmistautuvat talveen?",
+    "instruction": "Nukkuuko eläin, muuttaako se vai onko se hereillä? Väritä ympyrä."
+  },
+  "K-964": {
+    "title": "Sadonkorjuu: maasta, puusta ja pellolta",
+    "instruction": "Maan alla, maan päällä vai puussa? Väritä oikea ympyrä.",
+    "printTitle": "Sadonkorjuu: maasta, puusta ja pellolta"
+  },
+  "K-967": {
+    "title": "Varjoteatteri taskulampulla",
+    "instruction": "Onko varjo oikealla puolella? Ympyröi peukalo."
+  },
+  "K-968": {
+    "title": "Harjaan hampaat aamulla ja illalla",
+    "instruction": "Mitä tarvitsemme, kun harjaamme hampaat? Ympyröi neljä kuvaa.",
+    "printTitle": "Harjaan hampaat aamulla ja illalla"
+  },
+  "K-969": {
+    "title": "Katan pöydän ja syömme yhdessä",
+    "instruction": "Mitä tarvitset? Ympyröi yksi kuva joka riviltä.",
+    "printTitle": "Katan pöydän ja syömme yhdessä"
+  },
+  "K-970": {
+    "title": "Soitan 112: hätä vai pieni harmi?",
+    "instruction": "Soitetaanko 112 vai riittääkö, että kerron aikuiselle? Väritä oikea ympyrä.",
+    "printTitle": "Soitan 112: hätä vai pieni harmi?"
+  },
+  "K-971": {
+    "title": "Hoidan eläintä hellästi",
+    "instruction": "Mitä eläin tarvitsee? Ympyröi yksi kuva joka riviltä."
+  },
+  "K-972": {
+    "title": "Kylvämme kasvimaalle",
+    "instruction": "Numeroi kumpikin rivi: 1, 2, 3 ja 4. Piirrä alas, mitä haluat syödä kasvimaalta."
+  },
+  "K-973": {
+    "title": "Pihan pikkueläimet",
+    "instruction": "Montako jalkaa? Väritä oikea ympyrä."
+  },
+  "K-974": {
+    "title": "Kumpi vene kantaa enemmän?",
+    "instruction": "Vähiten kuulia on veneessä numero 1. Kirjoita 1, 2, 3 ja 4."
+  },
+  "K-975": {
+    "title": "Mikä tarvitsee sähköä?",
+    "instruction": "Pistorasia, paristo vai ei sähköä? Väritä oikea ympyrä."
+  },
+  "K-976": {
+    "title": "Korjaan, en heitä pois",
+    "instruction": "Etsi sama tavara korjattuna. Vedä viiva pisteestä pisteeseen.",
+    "printTitle": "Korjaan, en heitä pois"
+  },
+  "K-983": {
+    "title": "Osaan oman osoitteeni",
+    "instruction": "Missä talossa on pienin numero? Kirjoita sen alle 1. Jatka: 2, 3 ja 4."
+  },
+  "K-987": {
+    "title": "Leivomme yhdessä",
+    "instruction": "Kirjoita 1, 2, 3 ja 4. Ympyröi kolme ainesta, joita tarvitsemme."
+  },
+  "K-990": {
+    "title": "Kuka on kävellyt hangella?",
+    "instruction": "Katso jälkiä ja vedä viivat. Kuuntele sitten kysymys ja ympyröi yksi kuva.",
+    "printTitle": "Kuka on kävellyt hangella?"
+  },
+  "K-994": {
+    "title": "Palokunnan varusteet",
+    "instruction": "Mitä palokunta tarvitsee nyt? Ympyröi yksi kuva joka riviltä."
+  },
+  "K-996": {
+    "title": "Toukasta perhoseksi",
+    "instruction": "Miten munasta tulee perhonen? Kirjoita 1, 2, 3 ja 4. Ympyröi sitten vastaukset."
+  },
+  "K-997": {
+    "title": "Näyn pimeässä: heijastin",
+    "instruction": "Mikä auttaa muita näkemään sinut pimeässä? Ympyröi kolme kuvaa.",
+    "printTitle": "Näyn pimeässä: heijastin"
+  },
+  "K-998": {
+    "title": "Metsäretki: katson, kuuntelen ja etsin",
+    "instruction": "Katso, kuuntele ja tunnustele. Väritä ympyrä, kun löydät.",
+    "printTitle": "Metsäretki: katson, kuuntelen ja etsin"
   }
 }

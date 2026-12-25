@@ -5667,7 +5667,7 @@
       "sv": "Läs varje ordgrupp. Ringa in bocken om det är en hel mening. Ringa in krysset om det inte är det. Om det inte är en mening, skriv en hel mening av den på linjen.",
       "da": "Læs hver ordgruppe. Sæt ring om fluebenet, hvis det er en hel sætning. Sæt ring om krydset, hvis det ikke er det. Hvis det ikke er en sætning, så skriv en hel sætning på linjen.",
       "no": "Les hver ordgruppe. Sett ring rundt haken hvis det er en hel setning. Sett ring rundt krysset hvis det ikke er det. Hvis det ikke er en setning, skriv en hel setning på linjen.",
-      "fi": "Lue jokainen sanaryhmä. Ympyröi väkänen, jos se on kokonainen lause. Ympyröi risti, jos se ei ole. Jos se ei ole lause, täydennä se viivalle."
+      "fi": "Lue jokainen sanaryhmä. Onko se kokonainen lause? Ympyröi O (oikein), jos on, tai V (väärin), jos ei ole. Jos se ei ole lause, täydennä se viivalle."
     }
   },
   "G1-506": {
@@ -7584,20 +7584,23 @@
       "sv": "Läs meningarna. Ringa in bindeordet som passar.",
       "fr": "Entoure « et » ou « mais », puis finis les phrases.",
       "nl": "Welk woord plakt de twee zinnen aan elkaar? Kies uit twee woorden.",
-      "no": "Velg bindeordet som passer."
+      "no": "Velg bindeordet som passer.",
+      "fi": "Mikä sana sopii virkkeeseen? Ympyröi se."
     },
     "2": {
       "sv": "Läs meningarna. Skriv men, för eller så på raden.",
       "fr": "Entoure « mais » ou « parce que ».",
       "nl": "Welk woord past tussen de twee zinnen? Kies uit drie woorden.",
-      "no": "Skriv bindeordet, og bind setningene sammen."
+      "no": "Skriv bindeordet, og bind setningene sammen.",
+      "fi": "Kirjoita virkkeeseen sopiva sana."
     },
     "3": {
       "en": "A joining word puts two sentences together. Circle the one that fits best in each sentence. Then write a sentence of your own that tells why.",
       "sv": "För eller så? Läs varje par och skriv rätt ord. Skriv sedan klart egna meningar.",
       "fr": "Relie deux phrases en une seule.",
       "nl": "Kies het woord dat past en maak daarna zelf zinnen af.",
-      "no": "Velg bindeord selv, og skriv lengre setninger."
+      "no": "Velg bindeord selv, og skriv lengre setninger.",
+      "fi": "Yhdistä kaksi virkettä sopivalla sanalla."
     }
   },
   "G1-595": {
@@ -12711,21 +12714,24 @@
       "de": "Schreibe jedes Wort in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jedes Wort ab, das ohne Fehler ist. Zähle zum Schluss.",
       "fr": "Copie groupe par groupe sous le modèle.",
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk woord.",
-      "no": "Les ordene, dekk til, skriv og sammenlign."
+      "no": "Les ordene, dekk til, skriv og sammenlign.",
+      "fi": "Lue, muista, peitä ja kirjoita."
     },
     "2": {
       "en": "Copy each word group in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every group without a mistake. Count at the end.",
       "de": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss.",
       "fr": "Copie tout le texte et compte tes regards.",
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elk groepje woorden.",
-      "no": "Husk hele linja, og skriv den på én gang."
+      "no": "Husk hele linja, og skriv den på én gang.",
+      "fi": "Mikä on jäljennetty oikein?"
     },
     "3": {
       "en": "Copy each sentence in joined handwriting in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every sentence without a mistake. Count at the end.",
       "de": "Schreibe jeden Satz in fünf Schritten in Schreibschrift ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jeden Satz ab, der ohne Fehler ist. Zähle zum Schluss.",
       "fr": "Fais tes groupes de mots et copie de mémoire.",
       "nl": "Lees, onthoud, dek af, schrijf en kijk na. Doe dat bij elke zin.",
-      "no": "Husk setningen, og skriv den av uten feil."
+      "no": "Husk setningen, og skriv den av uten feil.",
+      "fi": "Etsi jäljennöksestä kolme virhettä."
     }
   },
   "G2-643": {
@@ -12918,21 +12924,24 @@
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Die bunten Silben helfen beim Lesen. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat.",
       "fr": "Lis pendant une minute et compte tes mots.",
       "nl": "Lees de tekst met je maatje. De een leest, de ander wijst mee en helpt.",
-      "no": "Les to linjer hver, og bytt."
+      "no": "Les to linjer hver, og bytt.",
+      "fi": "Lukekaa kaksi riviä kumpikin ja vaihtakaa."
     },
     "2": {
       "en": "Read the text as a reading tandem by the four rules. After each round, write down how many words the reader read in one minute and circle a face.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat, und kreist ein Gesicht ein.",
       "fr": "Lis trois fois. Ton camarade écoute et coche.",
       "nl": "Lees de tekst om de beurt en help elkaar met de tips. Vertel wat goed ging.",
-      "no": "Les med en venn, og finn ord dere må øve på."
+      "no": "Les med en venn, og finn ord dere må øve på.",
+      "fi": "Lukekaa vuorotellen ja vastatkaa yhdessä."
     },
     "3": {
       "en": "Read the text as a reading tandem by the four rules. The reader reads with expression, as if telling it to someone. After each round, write down the words and circle two faces.",
       "de": "Lest den Text im Lesetandem nach den vier Regeln. Das Lesekind liest mit Betonung, so als ob es jemandem etwas erzählt. Tragt nach jedem Durchgang die Wörter ein und kreist zwei Gesichter ein.",
       "fr": "Lis tout le texte et reçois un conseil.",
       "nl": "Lees om de beurt met een mooie stem. Wat deed je maatje goed?",
-      "no": "Del teksten, lytt til vennen din, og snakk om den."
+      "no": "Del teksten, lytt til vennen din, og snakk om den.",
+      "fi": "Jakakaa teksti kahtia, kuunnelkaa ja miettikää."
     }
   },
   "K-735": {
@@ -13605,19 +13614,22 @@
       "en": "First read the listening task. Then listen carefully while your teacher reads about the hedgehog. Circle what the hedgehog eats and where it sleeps in winter. Listen a second time and check your circles.",
       "de": "Lies zuerst den Hörauftrag. Hör dann gut zu, wenn deine Lehrerin oder dein Lehrer vom Igel vorliest. Kreise ein, was der Igel frisst und wo er im Winter schläft. Hör ein zweites Mal zu und prüfe deine Kreise.",
       "fr": "Écoute deux fois, puis entoure ce que tu as entendu.",
-      "nl": "Lees eerst de vraag. Luister dan goed en omcirkel de goede plaatjes."
+      "nl": "Lees eerst de vraag. Luister dan goed en omcirkel de goede plaatjes.",
+      "fi": "Kuuntele tarina ja ympyröi vastaukset."
     },
     "2": {
       "en": "First read the listening task. Listen carefully and circle the right pictures the first time. The second time you write down a keyword.",
       "de": "Lies zuerst den Hörauftrag. Hör gut zu und kreise beim ersten Hören die richtigen Bilder ein. Beim zweiten Hören schreibst du ein Stichwort auf.",
       "fr": "Écoute, réponds, puis note quelques mots.",
-      "nl": "Omcirkel de goede plaatjes. Schrijf bij de tweede keer één woord op."
+      "nl": "Omcirkel de goede plaatjes. Schrijf bij de tweede keer één woord op.",
+      "fi": "Kuuntele. Onko väite oikein vai väärin?"
     },
     "3": {
       "en": "First read the listening task. Circle the right pictures the first time. The second time, write down three keywords. At the end, write your own question about the text.",
       "de": "Lies zuerst den Hörauftrag. Kreise beim ersten Hören die richtigen Bilder ein. Beim zweiten Hören schreibst du drei Stichwörter auf. Schreibe zum Schluss eine eigene Frage an den Text.",
       "fr": "Écoute, prends des notes et raconte.",
-      "nl": "Omcirkel, schrijf drie woorden op en bedenk zelf een vraag over de tekst."
+      "nl": "Omcirkel, schrijf drie woorden op en bedenk zelf een vraag over de tekst.",
+      "fi": "Kirjoita kuunnellessa tukisanoja."
     }
   },
   "G2-657": {
@@ -13625,33 +13637,39 @@
       "en": "Cut out the three role cards. In the talk circle, three children have a role and say the sentences on their card. The rule keeper makes a mark on the sheet when a child keeps a rule.",
       "de": "Schneide die drei Rollenkarten aus. In der Gesprächsrunde haben drei Kinder eine Rolle und sagen die Sätze von ihrer Karte. Wer Regelwächter ist, macht auf dem Bogen einen Strich, wenn ein Kind eine Regel einhält.",
       "fr": "Relie chaque phrase à son rôle.",
-      "nl": "Lees de rolkaarten. Wie zegt dit? Omcirkel de rol en speel het na."
+      "nl": "Lees de rolkaarten. Wie zegt dit? Omcirkel de rol en speel het na.",
+      "fi": "Lukekaa roolikortit. Kuka sanoo näin?"
     },
     "2": {
       "en": "Cut out the four role cards. In the talk circle, four children have a role and say the sentences on their card. The rule keeper makes a mark on the sheet when a child keeps a rule.",
       "de": "Schneide die vier Rollenkarten aus. In der Gesprächsrunde haben vier Kinder eine Rolle und sagen die Sätze von ihrer Karte. Wer Regelwächter ist, macht auf dem Bogen einen Strich, wenn ein Kind eine Regel einhält.",
       "fr": "Trouve ce qui aide le débat et donne ton avis.",
-      "nl": "Lees de vier rolkaarten. Omcirkel wie het zegt en praat daarna in je groepje."
+      "nl": "Lees de vier rolkaarten. Omcirkel wie het zegt en praat daarna in je groepje.",
+      "fi": "Kuka auttaa? Ympyröi rooli."
     },
     "3": {
       "en": "Cut out the four role cards and take on the roles. After the round, write which role you had and what went well.",
       "de": "Schneidet die vier Rollenkarten aus und übernehmt die Rollen. Schreibe nach der Runde auf, welche Rolle du hattest und was dir gut gelungen ist.",
       "fr": "Prépare et fais un petit débat en groupe.",
-      "nl": "Welke rol helpt hier? Praat in je groepje en schrijf op hoe jouw rol ging."
+      "nl": "Welke rol helpt hier? Praat in je groepje en schrijf op hoe jouw rol ging.",
+      "fi": "Kuka sanoo näin? Keksi myös uusi rooli."
     }
   },
   "G2-658": {
     "1": {
       "en": "Read each sentence. How do you say it: loud or quiet? Circle the right sign. Then say the sentence that way to another child.",
-      "de": "Lies jeden Satz. Wie sprichst du ihn: laut oder leise? Kreise das passende Zeichen ein. Sprich den Satz dann so einem anderen Kind vor."
+      "de": "Lies jeden Satz. Wie sprichst du ihn: laut oder leise? Kreise das passende Zeichen ein. Sprich den Satz dann so einem anderen Kind vor.",
+      "fi": "Kovaa, hiljaa, nopeasti vai hitaasti?"
     },
     "2": {
       "en": "Read each sentence. How do you say it? Circle the right signs for each sentence. Then say the sentence that way.",
-      "de": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor."
+      "de": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor.",
+      "fi": "Mikä sana sanotaan vahvimmin?"
     },
     "3": {
       "en": "Circle the right signs for each sentence and say it that way. At the bottom, write your own sentence and draw how you say it.",
-      "de": "Kreise bei jedem Satz die passenden Zeichen ein und sprich den Satz so vor. Schreibe unten einen eigenen Satz und male dazu, wie du ihn sprichst."
+      "de": "Kreise bei jedem Satz die passenden Zeichen ein und sprich den Satz so vor. Schreibe unten einen eigenen Satz und male dazu, wie du ihn sprichst.",
+      "fi": "Valitse ääni tilanteen mukaan."
     }
   },
   "G2-659": {
@@ -13660,21 +13678,24 @@
       "de": "Lies beide Sätze zu jedem Bild. Welcher Satz ist eine höfliche Bitte? Male in den Kreis daneben ein freundliches Gesicht. Male neben den Befehl ein ärgerliches Gesicht.",
       "nl": "Lees de twee zinnen hardop. Omcirkel de vriendelijke vraag.",
       "no": "Hvilken setning er vennlig og tydelig?",
-      "fr": "Quel mot poli dit-on ? Lis la situation et coche."
+      "fr": "Quel mot poli dit-on ? Lis la situation et coche.",
+      "fi": "Mikä pyyntö on ystävällinen ja selvä?"
     },
     "2": {
       "en": "Read both sentences for each picture. Draw a friendly face next to the polite request and an angry face next to the order. Copy one request at the bottom.",
       "de": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab.",
       "nl": "Omcirkel de vriendelijke vraag. Kies daarna alsjeblieft of alstublieft.",
       "no": "Velg den beste setningen, og si det vennlig selv.",
-      "fr": "On dit tu ou vous ? Lis et complète les phrases."
+      "fr": "On dit tu ou vous ? Lis et complète les phrases.",
+      "fi": "Muuta käsky ystävälliseksi pyynnöksi."
     },
     "3": {
       "en": "Draw a friendly face next to the polite request and an angry face next to the order. At the bottom, turn each order into a polite request. The building blocks help you.",
       "de": "Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Mach unten aus jedem Befehl eine höfliche Bitte. Die Bausteine helfen dir.",
       "nl": "Kies de vriendelijke zin en maak van een bevel zelf een vriendelijke vraag.",
       "no": "Si det samme vennlig, og spill en samtale.",
-      "fr": "Transforme les demandes brusques en demandes polies."
+      "fr": "Transforme les demandes brusques en demandes polies.",
+      "fi": "Kirjoita pyyntö eri ihmisille."
     }
   },
   "G2-660": {
@@ -13701,17 +13722,20 @@
     "1": {
       "en": "Plan your poster: write a big heading at the top. Draw the animal in the middle and label it. Write each word from the word list in the right field. Check your poster with the checklist at the end.",
       "de": "Plane dein Plakat: Schreibe oben eine große Überschrift. Male in die Mitte das Tier und beschrifte es. Schreibe jedes Wort aus der Wortliste in das passende Feld. Prüfe dein Plakat zum Schluss mit der Checkliste.",
-      "no": "Finn delene på plakaten, og velg beste overskrift."
+      "no": "Finn delene på plakaten, og velg beste overskrift.",
+      "fi": "Mitä julisteeseen kuuluu?"
     },
     "2": {
       "en": "Plan a poster about your animal: heading, picture with label and two keywords in every field. Check your poster with the checklist at the end.",
       "de": "Plane ein Plakat zu deinem Tier: Überschrift, Bild mit Beschriftung und in jedes Feld zwei Stichwörter. Prüfe dein Plakat zum Schluss mit der Checkliste.",
-      "no": "Skriv stikkordene der de hører til, og tegn dyret."
+      "no": "Skriv stikkordene der de hører til, og tegn dyret.",
+      "fi": "Lyhennä virkkeet ja tee juliste."
     },
     "3": {
       "en": "Plan a poster about your animal: heading, labeled picture and keywords in every field. Under \"Did you know?\", write a sentence that will amaze the others. Check your poster with the checklist.",
       "de": "Plane ein Plakat zu deinem Tier: Überschrift, Bild mit Beschriftung und Stichwörter in jedem Feld. Schreibe unter «Wusstest du schon?» einen Satz, über den die anderen staunen. Prüfe dein Plakat mit der Checkliste.",
-      "no": "Planlegg en plakat om et dyr du velger."
+      "no": "Planlegg en plakat om et dyr du velger.",
+      "fi": "Valitse tukisanat ja esittele juliste."
     }
   },
   "G2-662": {
@@ -13740,21 +13764,24 @@
       "de": "Schau dir den Plan der Bücherei an. Jedes Regal hat ein Schild. Lies jede Aufgabe, suche das passende Regal und schreibe seine Nummer in das Kästchen.",
       "fr": "Trouve le bon rayon pour chaque enfant.",
       "nl": "Bij welke kast moet je zijn? Schrijf het cijfer van de kast op.",
-      "no": "Hvilken hylle hører boka til?"
+      "no": "Hvilken hylle hører boka til?",
+      "fi": "Mitä hyllyssä on? Etsi pari."
     },
     "2": {
       "en": "Read each task, find the right shelf on the plan and write its number in the box. You do the tasks at the bottom in the library.",
       "de": "Lies jede Aufgabe, suche auf dem Plan das passende Regal und schreibe seine Nummer in das Kästchen. Die Aufgaben unten löst du in der Bücherei.",
       "fr": "Lis les titres et trouve leur rayon.",
       "nl": "Bij welke kast moet je zijn? Schrijf het cijfer op en kies hoe je je gedraagt.",
-      "no": "Ordne bøkene, og finn riktig hylle."
+      "no": "Ordne bøkene, og finn riktig hylle.",
+      "fi": "Mistä hyllystä etsit? Järjestä kirjailijat."
     },
     "3": {
       "en": "Write the number of the right shelf for each task. Do the tasks in the library. Read the rules and answer the two questions.",
       "de": "Schreibe zu jeder Aufgabe die Nummer des passenden Regals in das Kästchen. Löse die Aufgaben in der Bücherei. Lies die Regeln und beantworte die zwei Fragen.",
       "fr": "Trouve le rayon, puis range les noms des auteurs.",
       "nl": "Zoek de goede kast, kies wat je doet en plan je eigen bezoek.",
-      "no": "Gå på jakt etter bøker, og anbefal en av dem."
+      "no": "Gå på jakt etter bøker, og anbefal en av dem.",
+      "fi": "Järjestä nimet ja kysy apua kirjastossa."
     }
   },
   "G2-664": {
@@ -13780,21 +13807,24 @@
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf, die du heute gelesen hast. Male den passenden Daumen an. Male ein Bild zu dem, was du gelesen hast.",
       "fr": "Lis une fiche de lecture, puis remplis la tienne.",
       "nl": "Bekijk het voorbeeld. Vul daarna in wat jij hebt gelezen.",
-      "no": "Les en leselogg, og skriv i din egen."
+      "no": "Les en leselogg, og skriv i din egen.",
+      "fi": "Lue malli ja täytä oma sivusi."
     },
     "2": {
       "en": "Write the date, the book title and the pages. Color in the thumb that fits. Write what happened and draw a picture.",
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf. Male den passenden Daumen an. Schreibe auf, was passiert ist, und male ein Bild dazu.",
       "fr": "Lis une fiche, puis écris pourquoi tu as aimé ton livre.",
       "nl": "Lees het voorbeeld. Vul je eigen logboek in en schrijf wat er gebeurde.",
-      "no": "Skriv i leseloggen din tre dager."
+      "no": "Skriv i leseloggen din tre dager.",
+      "fi": "Täytä sivu ja kirjoita yksi virke."
     },
     "3": {
       "en": "Write the date, the book title and the pages. Color in the thumb that fits. Finish each sentence start and draw a small picture.",
       "de": "Schreibe das Datum, den Buchtitel und die Seiten auf. Male den passenden Daumen an. Schreibe zu jedem Satzanfang einen Satz und male ein kleines Bild.",
       "fr": "Lis une fiche, puis résume ton livre et donne ton avis.",
       "nl": "Vul je logboek in en maak de zinnen af.",
-      "no": "Skriv om boka, og fortell hvem som bør lese den."
+      "no": "Skriv om boka, og fortell hvem som bør lese den.",
+      "fi": "Mielipide vai tosiasia? Täytä sivu."
     }
   },
   "G2-666": {
@@ -13802,19 +13832,22 @@
       "en": "Read the fairy tale on the next page. What happens in it? Tick in the table. Copy the fairy-tale beginning and ending.",
       "de": "Lies das Märchen auf der nächsten Seite. Was kommt darin vor? Kreuze in der Tabelle an. Schreibe den Märchenanfang und das Märchenende ab.",
       "fr": "Lis le conte et cherche ses marques.",
-      "nl": "Lees het sprookje. Wat klopt? Kies ja of nee. Schrijf daarna het begin over."
+      "nl": "Lees het sprookje. Wat klopt? Kies ja of nee. Schrijf daarna het begin over.",
+      "fi": "Lue satu. Löytyvätkö sadun tuntomerkit?"
     },
     "2": {
       "en": "Read the two fairy tales on the next pages. What happens in each one? Tick in the table. Copy the fairy-tale beginning and ending.",
       "de": "Lies die zwei Märchen auf den nächsten Seiten. Was kommt in jedem Märchen vor? Kreuze in der Tabelle an. Schreibe den Märchenanfang und das Märchenende ab.",
       "fr": "Trouve le héros, le méchant et la magie.",
-      "nl": "Lees de twee sprookjes. Wat klopt bij welk sprookje? Kies ja of nee."
+      "nl": "Lees de twee sprookjes. Wat klopt bij welk sprookje? Kies ja of nee.",
+      "fi": "Alleviivaa tuntomerkit. Onko virke sadusta?"
     },
     "3": {
       "en": "Read the two fairy tales and tick in the table what happens in them. At the top, write the name of a fairy tale you know and tick for it in the last column too. Draw a picture of it.",
       "de": "Lies die zwei Märchen und kreuze in der Tabelle an, was darin vorkommt. Schreibe oben auf, wie ein Märchen heißt, das du kennst, und kreuze in der letzten Spalte auch dafür an. Male ein Bild dazu.",
       "fr": "Choisis tes idées et écris ton conte.",
-      "nl": "Lees twee sprookjes, kies ja of nee en vertel over een sprookje dat jij kent."
+      "nl": "Lees twee sprookjes, kies ja of nee en vertel over een sprookje dat jij kent.",
+      "fi": "Kirjoita, mistä tunnistat sadun."
     }
   },
   "G2-667": {
@@ -13907,19 +13940,22 @@
       "en": "Read the sample invitation. Then finish the invitation at the bottom: the signs at the gaps show you what goes there from the note.",
       "de": "Lies die Muster-Einladung. Schreibe dann die Einladung unten fertig: Die Zeichen an den Lücken zeigen dir, was vom Notizzettel dorthin gehört.",
       "nl": "Lees de uitnodiging. Schrijf daarna zelf een uitnodiging.",
-      "no": "Les invitasjonen, og finn svarene."
+      "no": "Les invitasjonen, og finn svarene.",
+      "fi": "Lue kutsu ja vastaa siihen."
     },
     "2": {
       "en": "Read the sample invitation. Then plan your own invitation: write the greeting, the five facts and the closing.",
       "de": "Lies die Muster-Einladung. Plane dann deine eigene Einladung: Schreibe die Anrede, die fünf Angaben und den Gruß auf.",
       "nl": "Zoek op wat er in de uitnodiging staat. Schrijf er dan zelf een.",
-      "no": "Planlegg og skriv din egen invitasjon."
+      "no": "Planlegg og skriv din egen invitasjon.",
+      "fi": "Mitkä tiedot kutsuun kuuluvat?"
     },
     "3": {
       "en": "Compare the two birthday invitations and tick what is missing in the second one. Then plan your own invitation with greeting, the five facts and closing.",
       "de": "Vergleiche die zwei Geburtstagseinladungen und kreuze an, was in der zweiten fehlt. Plane dann deine eigene Einladung mit Anrede, den fünf Angaben und Gruß.",
       "nl": "Wat ontbreekt er in de uitnodiging? Schrijf daarna zelf een goede.",
-      "no": "Finn det som mangler, og skriv en hel invitasjon."
+      "no": "Finn det som mangler, og skriv en hel invitasjon.",
+      "fi": "Mikä puuttuu? Kirjoita koko kutsu."
     }
   },
   "G2-673": {
@@ -13928,21 +13964,24 @@
       "de": "Lies den Brief. Wie heißen seine Teile? Schreibe den passenden Buchstaben in das Kästchen. Schreibe dann selbst eine Anrede, einen Gruß und eine Unterschrift.",
       "fr": "Lis la lettre et trouve ses cinq parties.",
       "nl": "Lees de brief. Hoe heten de delen? Schrijf daarna zelf een brief.",
-      "no": "Les brevet, og skriv adressen på konvolutten."
+      "no": "Les brevet, og skriv adressen på konvolutten.",
+      "fi": "Lue kirje ja vastaa siihen."
     },
     "2": {
       "en": "Read the sample letter. On the second page, write your own letter: the sentence starts help you. Write the address on the envelope.",
       "de": "Lies den Musterbrief. Schreibe auf der zweiten Seite einen eigenen Brief: Die Satzanfänge helfen dir. Schreibe die Adresse auf den Umschlag.",
       "fr": "Range la lettre et écris l’adresse.",
       "nl": "Lees de brief en kijk naar de envelop. Schrijf daarna zelf een korte brief.",
-      "no": "Skriv et svar på brevet, og skriv adressen."
+      "no": "Skriv et svar på brevet, og skriv adressen.",
+      "fi": "Kirjoita kirje ja osoite kuoreen."
     },
     "3": {
       "en": "Read the sample letter. On the second page, write your own letter with all its parts and ask a question in it. Write the address on the envelope.",
       "de": "Lies den Musterbrief. Schreibe auf der zweiten Seite einen eigenen Brief mit allen Teilen und stelle darin eine Frage. Schreibe die Adresse auf den Umschlag.",
       "fr": "Écris ta lettre avec ses cinq parties.",
       "nl": "Schrijf een brief met een vraag erin. Vul ook de envelop in.",
-      "no": "Skriv et brev til en du kjenner."
+      "no": "Skriv et brev til en du kjenner.",
+      "fi": "Järjestä osoite ja kirjoita kirje."
     }
   },
   "G2-674": {
@@ -13951,21 +13990,24 @@
       "de": "Lies die Strophe. Schreibe vor jeden Vers seine Nummer. Male die Reimwörter in der gleichen Farbe an. Beantworte die Fragen und male ein Bild.",
       "fr": "Lis le poème, compte les vers et trouve les rimes.",
       "nl": "Lees de strofe. Nummer de regels en kleur de rijmwoorden.",
-      "no": "Tell linjer og vers, og finn ordene som rimer."
+      "no": "Tell linjer og vers, og finn ordene som rimer.",
+      "fi": "Lue runo. Montako säettä ja säkeistöä?"
     },
     "2": {
       "en": "Read the poem. Write its number in front of each line. Color the rhyming words in the same color. Answer the questions.",
       "de": "Lies das Gedicht. Schreibe vor jeden Vers seine Nummer. Male die Reimwörter in der gleichen Farbe an. Beantworte die Fragen.",
       "fr": "Écris les mots qui riment.",
       "nl": "Nummer de regels, kleur de rijmwoorden en beantwoord de vragen.",
-      "no": "Skriv rimordene, og svar på spørsmålene."
+      "no": "Skriv rimordene, og svar på spørsmålene.",
+      "fi": "Etsi runosta sanat, jotka rimmaavat."
     },
     "3": {
       "en": "Number the lines, color the rhyming words and answer the questions. Then write a third stanza: the rhyming words are already at the ends of the lines.",
       "de": "Nummeriere die Verse, male die Reimwörter an und beantworte die Fragen. Schreibe dann eine dritte Strophe: Die Reimwörter stehen schon am Ende der Zeilen.",
       "fr": "Récite une strophe, puis écris deux vers.",
       "nl": "Lees het gedicht, zoek de rijmwoorden en schrijf zelf een nieuwe strofe.",
-      "no": "Finn rimene, og dikt fire linjer til."
+      "no": "Finn rimene, og dikt fire linjer til.",
+      "fi": "Kirjoita oma säkeistö, jossa on riimi."
     }
   },
   "G2-675": {
@@ -13973,19 +14015,22 @@
       "en": "Learn the stanza step by step: read it, say it with the pictures, then with the first words and finally by heart. Tick each step on the learning stairs.",
       "de": "Lerne die Strophe Stufe für Stufe: Lies sie, sprich sie mit den Bildern, dann mit den Anfangswörtern und zum Schluss ganz frei. Kreuze jede Stufe auf der Lern-Treppe an.",
       "nl": "Leer de strofe stap voor stap. Schrijf ook de rijmwoorden op.",
-      "no": "Lær fire linjer med bilder til hjelp."
+      "no": "Lær fire linjer med bilder til hjelp.",
+      "fi": "Lue runo monta kertaa ja piirrä se."
     },
     "2": {
       "en": "Learn the poem step by step: read, say it with pictures, say it with first words, say it by heart. Tick each step on the learning stairs.",
       "de": "Lerne das Gedicht Stufe für Stufe: lesen, mit Bildern sprechen, mit Anfangswörtern sprechen, ganz frei sprechen. Kreuze jede Stufe auf der Lern-Treppe an.",
       "nl": "Leer het gedicht stap voor stap. Schrijf ook de rijmwoorden op.",
-      "no": "Lær seks linjer, og skriv ordene du husker."
+      "no": "Lær seks linjer, og skriv ordene du husker.",
+      "fi": "Peitä runo ja kirjoita puuttuvat sanat."
     },
     "3": {
       "en": "Learn the poem step by step and tick each step on the learning stairs. Then recite the poem and stress the underlined words. Your partner ticks what you paid attention to.",
       "de": "Lerne das Gedicht Stufe für Stufe und kreuze jede Stufe auf der Lern-Treppe an. Trage das Gedicht dann vor und betone die unterstrichenen Wörter. Dein Partnerkind kreuzt an, worauf du geachtet hast.",
       "nl": "Leer het gedicht uit je hoofd en draag het voor. Je maatje kijkt en luistert.",
-      "no": "Skriv diktet uten å se, og planlegg framføringen."
+      "no": "Skriv diktet uten å se, og planlegg framføringen.",
+      "fi": "Numeroi säkeet ja suunnittele esitys."
     }
   },
   "G3-653": {
@@ -16686,17 +16731,20 @@
     "1": {
       "en": "Read the sentence for the picture. If it tells something, write a full stop in the box. If it asks something, write a question mark.",
       "sv": "Läs meningen till bilden. Berättar den något, skriver du en punkt i rutan. Frågar den något, skriver du ett frågetecken.",
-      "no": "Les setningen, og velg riktig tegn."
+      "no": "Les setningen, og velg riktig tegn.",
+      "fi": "Mikä merkki kuuluu virkkeen loppuun?"
     },
     "2": {
       "en": "Read the sentence for the picture. Write a full stop, a question mark or an exclamation mark in the box. Then read the sentence aloud with the right voice.",
       "sv": "Läs meningen till bilden. Skriv punkt, frågetecken eller utropstecken i rutan. Läs sedan meningen högt med rätt röst.",
-      "no": "Skriv tegnet som mangler."
+      "no": "Skriv tegnet som mangler.",
+      "fi": "Kirjoita puuttuva merkki ja tee kysymys."
     },
     "3": {
       "en": "Write the right mark in the box after each sentence. Last, write three sentences of your own about the picture: one that tells, one that asks and one that calls out.",
       "sv": "Skriv rätt tecken i rutan efter varje mening. Skriv till sist tre egna meningar om bilden: en som berättar, en som frågar och en som ropar.",
-      "no": "Skriv setninger med hvert av de tre tegnene."
+      "no": "Skriv setninger med hvert av de tre tegnene.",
+      "fi": "Kirjoita tekstiin puuttuvat lopetusmerkit."
     }
   },
   "G2-726": {
@@ -16704,36 +16752,42 @@
       "en": "Ring the words that are names of people. Write the names with a capital letter. Then correct the names in the sentences.",
       "sv": "Ringa in orden som är namn på personer. Skriv namnen med stor bokstav. Rätta sedan namnen i meningarna.",
       "fr": "Range les noms et mets les majuscules.",
-      "no": "Finn navnene, og skriv dem med stor bokstav."
+      "no": "Finn navnene, og skriv dem med stor bokstav.",
+      "fi": "Kumpi on oikein? Ympyröi se."
     },
     "2": {
       "en": "Ring the words that are names of people, animals or towns. Write the names with a capital letter. Then correct the names in the sentences.",
       "sv": "Ringa in orden som är namn på personer, djur eller städer. Skriv namnen med stor bokstav. Rätta sedan namnen i meningarna.",
       "fr": "Majuscule ou minuscule ? Entoure la bonne écriture.",
-      "no": "Hvilke ord skal ha stor bokstav? Finn og skriv."
+      "no": "Hvilke ord skal ha stor bokstav? Finn og skriv.",
+      "fi": "Kirjoita nimet isolla ja muut sanat pienellä."
     },
     "3": {
       "en": "Ring all the names and write them with a capital letter. Then correct the two names in each sentence and write the missing mark in the box.",
       "sv": "Ringa in alla namn och skriv dem med stor bokstav. Rätta sedan de två namnen i varje mening och skriv tecknet som fattas i rutan.",
       "fr": "Trouve les noms propres oubliés et corrige.",
-      "no": "Skriv setningene riktig, og skriv om deg selv."
+      "no": "Skriv setningene riktig, og skriv om deg selv.",
+      "fi": "Etsi ja korjaa puuttuvat isot kirjaimet."
     }
   },
   "G2-727": {
     "1": {
       "en": "Talk about the question in the middle. Use the two speech bubbles when you say something. Put a cross in a ring each time you have talked.",
       "sv": "Prata om frågan i mitten. Använd de två pratbubblorna när du säger något. Sätt ett kryss i en ring varje gång du har pratat.",
-      "no": "Hvilket svar bygger videre? Si hva du mener."
+      "no": "Hvilket svar bygger videre? Si hva du mener.",
+      "fi": "Mitä sanot keskustelussa? Etsi pari."
     },
     "2": {
       "en": "Talk about the question in the middle. Use all four speech bubbles. Put a cross in a ring each time you have talked and let everyone have a say.",
       "sv": "Prata om frågan i mitten. Använd alla fyra pratbubblorna. Sätt ett kryss i en ring varje gång du har pratat och låt alla få komma till tals.",
-      "no": "Les hva to barn mener, og si hvem du er enig med."
+      "no": "Les hva to barn mener, og si hvem du er enig med.",
+      "fi": "Jatkaako vastaus keskustelua? Ympyröi."
     },
     "3": {
       "en": "Talk about the question in the middle and use all four speech bubbles. Put a cross in a ring each time you talk. Last, write the group's most important thought in a sentence.",
       "sv": "Prata om frågan i mitten och använd alla fyra pratbubblorna. Sätt ett kryss i en ring varje gång du pratar. Skriv till sist gruppens viktigaste tanke i en mening.",
-      "no": "Skriv hva du mener, med to grunner."
+      "no": "Skriv hva du mener, med to grunner.",
+      "fi": "Kirjoita ajatuksia puolesta ja vastaan."
     }
   },
   "G2-728": {
@@ -16741,53 +16795,62 @@
       "en": "Think of something you have been part of. Draw when, where, who and what happened. Tell a friend using the words first, then and at last.",
       "sv": "Tänk på något du har varit med om. Rita när, var, vem och vad som hände. Berätta för en kompis med orden först, sedan och till sist.",
       "fr": "Hier ou demain ? Choisis, dessine et raconte.",
-      "no": "Finn svar på de fem spørsmålene i nyheten."
+      "no": "Finn svar på de fem spørsmålene i nyheten.",
+      "fi": "Lue. Kuka, missä, milloin ja miten kävi?"
     },
     "2": {
       "en": "Think of something you have been part of. Write key words in the boxes: when, where, who and what happened first, then and at last. Tell a friend. The friend ticks what they hear and then retells it briefly.",
       "sv": "Tänk på något du har varit med om. Skriv stödord i rutorna: när, var, vem och vad som hände först, sedan och till sist. Berätta för en kompis. Kompisen kryssar i det hen hör och berättar sedan kort vad hen hörde.",
       "fr": "Lis le plan d’un récit, puis prépare le tien.",
-      "no": "Skriv korte svar, og tenk ut din egen nyhet."
+      "no": "Skriv korte svar, og tenk ut din egen nyhet.",
+      "fi": "Järjestä tapahtumat ja suunnittele oma kertomus."
     },
     "3": {
       "en": "Write key words in the boxes and also tell how it felt. Tell a friend. The friend ticks what they hear and then retells it briefly.",
       "sv": "Skriv stödord i rutorna och berätta också hur det kändes. Berätta för en kompis. Kompisen kryssar i det hen hör och berättar sedan kort vad hen hörde.",
       "fr": "Prépare deux plans et raconte sans lire.",
-      "no": "Lag din egen nyhet, og fortell den."
+      "no": "Lag din egen nyhet, og fortell den.",
+      "fi": "Kirjoita oma kertomus aikasanoilla."
     }
   },
   "G2-729": {
     "1": {
       "en": "Read the speech bubble. We say one word one way and write it another way. Look in the box at the top and write the sentence the way it is written.",
       "sv": "Läs pratbubblan. Ett ord säger vi på ett sätt och skriver på ett annat. Titta i rutan överst och skriv meningen som den skrivs.",
-      "no": "Hvordan skriver vi ordet vi hører?"
+      "no": "Hvordan skriver vi ordet vi hører?",
+      "fi": "Miten sama asia kirjoitetaan?"
     },
     "2": {
       "en": "Read the speech bubble. We say two words one way and write them another way. Write the sentence the way it is written.",
       "sv": "Läs pratbubblan. Två ord säger vi på ett sätt och skriver på ett annat. Skriv meningen som den skrivs.",
-      "no": "Skriv setningene slik vi skriver dem."
+      "no": "Skriv setningene slik vi skriver dem.",
+      "fi": "Kirjoita puhe kirjakielellä."
     },
     "3": {
       "en": "Read the letter. Underline the words that are written the way we say them. Then write them in the table the way they are written.",
       "sv": "Läs brevet. Stryk under orden som är skrivna som man säger dem. Skriv dem sedan i tabellen som de skrivs.",
-      "no": "Skriv det Ada sier, og det en venn sier."
+      "no": "Skriv det Ada sier, og det en venn sier.",
+      "fi": "Lue juttelu ja kirjoita repliikit."
     }
   },
   "G2-730": {
     "1": {
       "en": "Draw your favourite animal and write its name. Choose words from the word bank and write where it lives, what it eats and what it looks like. Then practise telling about it.",
       "sv": "Rita ditt favoritdjur och skriv vad det heter. Välj ord i ordbanken och skriv var det bor, vad det äter och hur det ser ut. Öva sedan på att berätta.",
-      "no": "Hvilket kort hører setningen til?"
+      "no": "Hvilket kort hører setningen til?",
+      "fi": "Mihin korttiin tukisanat kuuluvat?"
     },
     "2": {
       "en": "Draw your favourite animal and write its name. Write your own key words about where it lives, what it eats and what it looks like. Then practise telling about it.",
       "sv": "Rita ditt favoritdjur och skriv vad det heter. Skriv egna stödord om var det bor, vad det äter och hur det ser ut. Öva sedan på att berätta.",
-      "no": "Skriv stikkord på fire kort, og fortell om dyret."
+      "no": "Skriv stikkord på fire kort, og fortell om dyret.",
+      "fi": "Kirjoita tukisanat ja valitse aloitus."
     },
     "3": {
       "en": "Write key words about your favourite animal. Also write how you begin and how you end your talk. Then practise telling about it.",
       "sv": "Skriv stödord om ditt favoritdjur. Skriv också hur du börjar och hur du slutar din presentation. Öva sedan på att berätta.",
-      "no": "Velg et dyr, lag kortene, og øv på framføringen."
+      "no": "Velg et dyr, lag kortene, og øv på framføringen.",
+      "fi": "Tee omat kortit ja pidä esitys."
     }
   },
   "G2-731": {
@@ -16795,53 +16858,62 @@
       "en": "Listen as a friend tells. Write the friend's name. Draw something good in the box by the star. By the question mark you write a question; your teacher helps you.",
       "sv": "Lyssna när en kompis berättar. Skriv kompisens namn. Rita något som var bra i rutan vid stjärnan. Vid frågetecknet skriver du en fråga. Din lärare hjälper dig.",
       "fr": "Écoute l’exposé, puis choisis les remarques qui aident.",
-      "no": "Finn kommentaren som hjelper mest."
+      "no": "Finn kommentaren som hjelper mest.",
+      "fi": "Auttaako palaute puhujaa? Ympyröi."
     },
     "2": {
       "en": "Listen as a friend tells. Write the friend's name, something that was good and a question you want to ask.",
       "sv": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra och en fråga du vill ställa.",
       "fr": "Écoute l’exposé et reconnais les sortes de remarques.",
-      "no": "Lytt, og skriv tre kommentarer til den som forteller."
+      "no": "Lytt, og skriv tre kommentarer til den som forteller.",
+      "fi": "Kirjoita palaute: pidin, opin, haluaisin tietää."
     },
     "3": {
       "en": "Listen as a friend tells. Write the friend's name, something that was good, a question and what you learned.",
       "sv": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra, en fråga och vad du lärde dig.",
       "fr": "Écoute l’exposé, puis écris trois remarques.",
-      "no": "Lytt til en i klassen, og skriv hva du likte og lærte."
+      "no": "Lytt til en i klassen, og skriv hva du likte og lærte.",
+      "fi": "Tee huonosta palautteesta parempi."
     }
   },
   "G2-732": {
     "1": {
       "en": "Cut the page apart. The one with the secret card tells what the picture looks like. The friend draws without looking. Then compare the pictures.",
       "sv": "Klipp isär sidan. Den som har det hemliga kortet berättar hur bilden ser ut. Kompisen ritar utan att titta. Jämför sedan bilderna.",
-      "no": "Lytt til læreren, og tegn det du hører."
+      "no": "Lytt til læreren, og tegn det du hører.",
+      "fi": "Kuuntele ohjeet ja piirrä."
     },
     "2": {
       "en": "Cut the page apart. Tell what the picture on the secret card looks like, shape by shape. Use the words in the box. The friend draws. Then compare the pictures.",
       "sv": "Klipp isär sidan. Berätta hur bilden på det hemliga kortet ser ut, form för form. Använd orden i rutan. Kompisen ritar. Jämför sedan bilderna.",
-      "no": "Les for en venn som tegner, og bytt etterpå."
+      "no": "Les for en venn som tegner, og bytt etterpå.",
+      "fi": "Kuuntele, piirrä ja anna itse ohjeita."
     },
     "3": {
       "en": "Cut the page apart. Tell shape by shape what the secret card shows, and which colour each shape has. The friend draws and colours. Then compare the pictures.",
       "sv": "Klipp isär sidan. Berätta form för form vad det hemliga kortet visar, och vilken färg varje form har. Kompisen ritar och färglägger. Jämför sedan bilderna.",
-      "no": "Tegn et bilde, og forklar det så en venn kan tegne det."
+      "no": "Tegn et bilde, og forklar det så en venn kan tegne det.",
+      "fi": "Kirjoita tarkat ohjeet. Kaveri piirtää."
     }
   },
   "G2-733": {
     "1": {
       "en": "Cut out the paragraphs on the next page. Read them and look at the pictures. Glue them in the right order on the stairs: beginning, event and ending. Write a title.",
       "sv": "Klipp ut styckena på nästa sida. Läs dem och titta på bilderna. Klistra in dem i rätt ordning på trappan: inledning, händelse och avslutning. Skriv en rubrik.",
-      "no": "Hvilken del av fortellingen er det?"
+      "no": "Hvilken del av fortellingen er det?",
+      "fi": "Lue tarina. Mihin osaan virke kuuluu?"
     },
     "2": {
       "en": "Cut out the paragraphs on the next page. Read them and glue them in the right order on the stairs: beginning, event and ending. Write a title.",
       "sv": "Klipp ut styckena på nästa sida. Läs dem och klistra in dem i rätt ordning på trappan: inledning, händelse och avslutning. Skriv en rubrik.",
-      "no": "Les begynnelsen, og skriv en slutt som passer."
+      "no": "Les begynnelsen, og skriv en slutt som passer.",
+      "fi": "Järjestä tarinan osat ja keksi uusi loppu."
     },
     "3": {
       "en": "Cut out the four paragraphs on the next page. Find the beginning, the problem, the solution and the ending. Glue them in the right order on the stairs and write a title.",
       "sv": "Klipp ut de fyra styckena på nästa sida. Hitta inledningen, problemet, lösningen och avslutningen. Klistra in dem i rätt ordning på trappan och skriv en rubrik.",
-      "no": "Planlegg de tre delene, og skriv fortellingen."
+      "no": "Planlegg de tre delene, og skriv fortellingen.",
+      "fi": "Kirjoita tarinalle loppu."
     }
   },
   "G2-734": {
@@ -16849,19 +16921,22 @@
       "en": "Look at the picture and read the text. Write words from the word bank about what the person looks like and what they are like. Last, write what the person does that shows what they are like.",
       "sv": "Titta på bilden och läs texten. Skriv ord ur ordbanken om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.",
       "fr": "Trouve le physique et le caractère.",
-      "no": "Hvordan ser de ut, og hvordan er de?"
+      "no": "Hvordan ser de ut, og hvordan er de?",
+      "fi": "Mikä näkyy päältä, mikä on luonnetta?"
     },
     "2": {
       "en": "Look at the picture and read the text. Write your own words about what the person looks like and what they are like. Last, write what the person does that shows what they are like.",
       "sv": "Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är.",
       "fr": "Trouve le caractère dans les actions.",
-      "no": "Finn ordet som passer, og beskriv en person."
+      "no": "Finn ordet som passer, og beskriv en person.",
+      "fi": "Millainen hän on? Keksi oma henkilö."
     },
     "3": {
       "en": "Look at the picture and read the text. Write key words about what the person looks like and what they are like. Then write a description of three sentences.",
       "sv": "Titta på bilden och läs texten. Skriv stödord om hur personen ser ut och hur hen är. Skriv sedan en beskrivning med tre meningar.",
       "fr": "Prépare et écris le portrait d’un personnage.",
-      "no": "Lag en figur, og vis hvordan den er."
+      "no": "Lag en figur, og vis hvordan den er.",
+      "fi": "Kirjoita arvoitus henkilöstä."
     }
   },
   "G2-735": {
@@ -16869,19 +16944,22 @@
       "en": "Plan a story of your own. Draw in each box: who it is about, where it happens, what the problem is, how it is solved and how it ends.",
       "sv": "Planera en egen berättelse. Rita i varje ruta: vem den handlar om, var den händer, vad problemet är, hur det löses och hur den slutar.",
       "fr": "Trouve les quatre parties du plan.",
-      "no": "Les fortellingen, og finn delene i planen."
+      "no": "Les fortellingen, og finn delene i planen.",
+      "fi": "Lue tarinakartta. Mihin ruutuun tämä kuuluu?"
     },
     "2": {
       "en": "Plan a story of your own. Draw and write key words in each box: who, where, what the problem is, how it is solved and how it ends.",
       "sv": "Planera en egen berättelse. Rita och skriv stödord i varje ruta: vem, var, vad problemet är, hur det löses och hur den slutar.",
       "fr": "Trouve la solution, puis prépare ton plan.",
-      "no": "Velg hvem og hvor, og tenk ut et problem."
+      "no": "Velg hvem og hvor, og tenk ut et problem.",
+      "fi": "Täytä oma tarinakartta tukisanoilla."
     },
     "3": {
       "en": "Plan a story of your own with key words in each box. Write two different endings and tick the ending you choose.",
       "sv": "Planera en egen berättelse med stödord i varje ruta. Skriv två olika slut och kryssa i det slut du väljer.",
       "fr": "Choisis tes idées et remplis ton plan.",
-      "no": "Lag planen din, og skriv de første setningene."
+      "no": "Lag planen din, og skriv de første setningene.",
+      "fi": "Keksi ratkaisuja ja täytä oma kartta."
     }
   },
   "G2-736": {
@@ -16889,70 +16967,82 @@
       "en": "Write a title and a story with a beginning, an event and an ending. Go on with the sentence at the start of each part. The words in the margin help you.",
       "sv": "Skriv en rubrik och en berättelse med inledning, händelse och avslutning. Fortsätt meningen i början av varje del. Orden i kanten hjälper dig.",
       "fr": "Remets le récit dans l’ordre.",
-      "no": "Velg starten på setningen, og fortell hva som skjer."
+      "no": "Velg starten på setningen, og fortell hva som skjer.",
+      "fi": "Lue aloitus, piirrä ja kirjoita loppu."
     },
     "2": {
       "en": "Write a title and a story with a beginning, an event and an ending. The words in the margin help you tie the text together.",
       "sv": "Skriv en rubrik och en berättelse med inledning, händelse och avslutning. Orden i kanten hjälper dig att binda ihop texten.",
       "fr": "Écris les mots qui relient les phrases.",
-      "no": "Skriv ferdig setningene til bildet."
+      "no": "Skriv ferdig setningene til bildet.",
+      "fi": "Kirjoita tarina kolmella aloituksella."
     },
     "3": {
       "en": "Write a title and a story. Then mark the beginning, the event and the ending, each in its own colour. Colour the boxes below in the same colours.",
       "sv": "Skriv en rubrik och en berättelse. Markera sedan inledningen, händelsen och avslutningen med varsin färg. Färglägg rutorna nedanför i samma färg.",
       "fr": "Écris ton histoire en six phrases.",
-      "no": "Skriv en hel fortelling til bildet, og sjekk den."
+      "no": "Skriv en hel fortelling til bildet, og sjekk den.",
+      "fi": "Kirjoita tarina ja tarkista se listasta."
     }
   },
   "G2-737": {
     "1": {
       "en": "Read your story to a friend. Tick what is in the text. Improve the text and tick again. The friend draws the best part of the story.",
       "sv": "Läs din berättelse för en kompis. Kryssa i det som finns i texten. Förbättra texten och kryssa igen. Kompisen ritar det bästa i berättelsen.",
-      "no": "Finn feilene, og skriv setningene riktig."
+      "no": "Finn feilene, og skriv setningene riktig.",
+      "fi": "Kumpi on oikein? Lue tekstisi kaverille."
     },
     "2": {
       "en": "Read your story to a friend. Tick what is in the text. The friend writes two stars and a wish. Improve the text and tick again.",
       "sv": "Läs din berättelse för en kompis. Kryssa i det som finns i texten. Kompisen skriver två stjärnor och en önskan. Förbättra texten och kryssa igen.",
-      "no": "Rett teksten, og sjekk din egen."
+      "no": "Rett teksten, og sjekk din egen.",
+      "fi": "Etsi virhe ja kirjoita virke oikein."
     },
     "3": {
       "en": "Read your story to a friend and get two stars and a wish. Copy one paragraph and write what you add in another colour.",
       "sv": "Läs din berättelse för en kompis och få två stjärnor och en önskan. Skriv av ett stycke och skriv det du lägger till med en annan färg.",
-      "no": "Skriv, rett en ting om gangen, og bytt med en venn."
+      "no": "Skriv, rett en ting om gangen, og bytt med en venn.",
+      "fi": "Kerro enemmän ja paranna tekstiäsi."
     }
   },
   "G2-738": {
     "1": {
       "en": "Read the question. Look in the contents and write which page to look on. Read the page in the fact book and write the answer.",
       "sv": "Läs en fråga i taget. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret.",
-      "no": "Finn siden i innholdet, og svar på spørsmålet."
+      "no": "Finn siden i innholdet, og svar på spørsmålet.",
+      "fi": "Mille sivulle menet?"
     },
     "2": {
       "en": "Read the questions. Look in the contents and write which page to look on. Read the page in the fact book and write the answer.",
       "sv": "Läs frågorna. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret.",
-      "no": "Bruk innholdet, les siden, og skriv svarene."
+      "no": "Bruk innholdet, les siden, og skriv svarene.",
+      "fi": "Sisällysluettelo vai hakemisto?"
     },
     "3": {
       "en": "Find the answers in the fact book and write the page and the answer. Last, write two questions of your own and the page the answer is on.",
       "sv": "Hitta svaren i faktaboken och skriv sidan och svaret. Skriv till sist två egna frågor och på vilken sida svaret finns.",
-      "no": "Bruk registeret, og skriv svarene."
+      "no": "Bruk registeret, og skriv svarene.",
+      "fi": "Tee hakemisto ja suunnittele kirja."
     }
   },
   "G2-739": {
     "1": {
       "en": "Write a fact text about the animal. Write a title and go on with the sentence in each paragraph. Draw the animal and write a caption. Tick the remember list.",
       "sv": "Skriv en faktatext om djuret. Skriv en rubrik och fortsätt meningen i varje stycke. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan.",
-      "no": "Finn overskriften som passer til hvert avsnitt."
+      "no": "Finn overskriften som passer til hvert avsnitt.",
+      "fi": "Minkä väliotsikon alle virke kuuluu?"
     },
     "2": {
       "en": "Write a fact text about the animal with a title and a paragraph under each subheading. Draw the animal and write a caption. Tick the remember list.",
       "sv": "Skriv en faktatext om djuret med en rubrik och ett stycke under varje underrubrik. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan.",
-      "no": "Skriv avsnitt om dyret. Stikkordene hjelper deg."
+      "no": "Skriv avsnitt om dyret. Stikkordene hjelper deg.",
+      "fi": "Kirjoita teksti väliotsikoiden alle."
     },
     "3": {
       "en": "Write a fact text about the animal. Write your own subheadings and a fourth paragraph about something exciting. Draw the animal and write a caption. Tick the remember list.",
       "sv": "Skriv en faktatext om djuret. Skriv egna underrubriker och ett fjärde stycke om något spännande. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan.",
-      "no": "Velg et dyr, og skriv tre avsnitt med overskrift."
+      "no": "Velg et dyr, og skriv tre avsnitt med overskrift.",
+      "fi": "Valitse väliotsikot ja kirjoita itse."
     }
   },
   "G2-740": {
@@ -16960,19 +17050,22 @@
       "en": "Read the instruction and look at the pictures. Do one step at a time and tick the box when you are done. Last, draw what you have folded.",
       "sv": "Läs instruktionen och titta på bilderna. Gör ett steg i taget och kryssa i rutan när du är klar. Rita till sist det du har vikt.",
       "fr": "Trouve le matériel et numérote les étapes.",
-      "no": "Les oppskriften, og sett bildene i rekkefølge."
+      "no": "Les oppskriften, og sett bildene i rekkefølge.",
+      "fi": "Lue ohje ja tee työ."
     },
     "2": {
       "en": "Read the instruction. The pictures are in the wrong order. Write the right number under each picture. Then do one step at a time and tick the box.",
       "sv": "Läs instruktionen. Bilderna är i fel ordning. Skriv rätt nummer under varje bild. Gör sedan ett steg i taget och kryssa i rutan.",
       "fr": "Trouve l’étape qui manque.",
-      "no": "Se på bildene, og sett setningene i rekkefølge."
+      "no": "Se på bildene, og sett setningene i rekkefølge.",
+      "fi": "Kirjoita vaiheet järjestykseen."
     },
     "3": {
       "en": "Read the instruction. One step has no text. Look at the picture and write what to do. Then follow the instruction and tick the box for each step.",
       "sv": "Läs instruktionen. Ett steg saknar text. Titta på bilden och skriv vad du ska göra. Följ sedan instruktionen och kryssa i rutan för varje steg.",
       "fr": "Lis, fais et coche chaque étape.",
-      "no": "Finn steget som mangler, og skriv det."
+      "no": "Finn steget som mangler, og skriv det.",
+      "fi": "Mikä vaihe puuttuu ohjeesta?"
     }
   },
   "G2-741": {
@@ -16981,55 +17074,64 @@
       "sv": "Skriv en rubrik och vad man behöver. Skriv tre steg i rätt ordning och rita en bild till varje steg. Orden i rutan hjälper dig.",
       "fr": "Choisis le bon mot pour chaque étape.",
       "nl": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met drie stappen.",
-      "no": "Velg ordet som sier hva du skal gjøre."
+      "no": "Velg ordet som sier hva du skal gjøre.",
+      "fi": "Mikä sana käskee? Järjestä vaiheet."
     },
     "2": {
       "en": "Write a title and what you need. Write five steps in the right order and draw a picture for each step.",
       "sv": "Skriv en rubrik och vad man behöver. Skriv fem steg i rätt ordning och rita en bild till varje steg.",
       "fr": "Trouve les parties et range les étapes.",
       "nl": "Welke zin is een stap? Omcirkel. Schrijf dan een plan met vijf stappen.",
-      "no": "Skriv oppskriften til bildene."
+      "no": "Skriv oppskriften til bildene.",
+      "fi": "Kirjoita käskyt ja lyhyt ohje."
     },
     "3": {
       "en": "Write an instruction with five steps and a picture for each step. Also write a tip and draw what it looks like when it is done.",
       "sv": "Skriv en instruktion med fem steg och en bild till varje steg. Skriv också ett tips och rita hur det ser ut när det är klart.",
       "fr": "Écris ta recette.",
       "nl": "Schrijf een plan met vijf stappen en geef de lezer een tip.",
-      "no": "Skriv din egen oppskrift steg for steg."
+      "no": "Skriv din egen oppskrift steg for steg.",
+      "fi": "Kirjoita kaverille oma ohje."
     }
   },
   "G2-703": {
     "1": {
       "en": "Say the word for the picture. Put a stroke under the vowel if it is long and a dot under it if it is short. Then write the word in the right box.",
       "sv": "Säg vad bilden föreställer. Sätt ett streck under vokalen om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta.",
-      "no": "Si ordet. Er vokalen lang eller kort?"
+      "no": "Si ordet. Er vokalen lang eller kort?",
+      "fi": "Sano kuvan nimi. Ympyröi viiva tai piste."
     },
     "2": {
       "en": "Say the word for the picture. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box.",
       "sv": "Säg vad bilden föreställer. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta.",
-      "no": "Si ordene, og skriv dem under strek eller prikk."
+      "no": "Si ordene, og skriv dem under strek eller prikk.",
+      "fi": "Väritä tavu, jossa kuulet pitkän vokaalin."
     },
     "3": {
       "en": "Read the word aloud. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box.",
       "sv": "Läs ordet högt. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta.",
-      "no": "Les ordene, og finn det som har en annen vokallengde."
+      "no": "Les ordene, og finn det som har en annen vokallengde.",
+      "fi": "Kirjoita vokaali yhdellä tai kahdella kirjaimella."
     }
   },
   "G2-704": {
     "1": {
       "en": "Say the word for the picture. If the vowel before the gap is short, write two t or two s. If it is long, write one. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
       "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två t eller två s. Är den lång, skriver du ett. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-      "no": "Hør vokalen, og velg riktig skrivemåte."
+      "no": "Hør vokalen, og velg riktig skrivemåte.",
+      "fi": "Kuinka monta kirjainta puuttuu? Ympyröi."
     },
     "2": {
       "en": "Say the word for the picture. If the vowel before the gap is short, write two of the same consonant. If it is long, write one. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
       "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-      "no": "Én konsonant eller to? Skriv det som mangler."
+      "no": "Én konsonant eller to? Skriv det som mangler.",
+      "fi": "Kirjoita, mitä sanasta puuttuu."
     },
     "3": {
       "en": "Listen as your teacher reads the words. Write each word on its line. Think about whether the vowel is long or short. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
       "sv": "Lyssna när din lärare läser orden. Skriv varje ord på sin rad. Tänk på om vokalen är lång eller kort. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal.",
-      "no": "Skriv ordene, og rett det som er feil."
+      "no": "Skriv ordene, og rett det som er feil.",
+      "fi": "Täydennä, kirjoita ja korjaa sanat."
     }
   },
   "G2-705": {
@@ -17053,17 +17155,20 @@
     "1": {
       "en": "Look at the picture and ring the word that goes with it. Then read the word pairs and put a stroke under a long vowel and a dot under a short vowel.",
       "sv": "Titta på bilden och ringa in ordet som hör till den. Läs sedan ordparen och sätt ett streck under lång vokal och en prick under kort vokal.",
-      "no": "Les parene, og velg ordet som passer."
+      "no": "Les parene, og velg ordet som passer.",
+      "fi": "Lue parit. Kumpi sana sopii virkkeeseen?"
     },
     "2": {
       "en": "Read the sentence with both words. Ring the word that fits. Then read the sentence aloud.",
       "sv": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt.",
-      "no": "Skriv ordet som passer, og lytt til læreren."
+      "no": "Skriv ordet som passer, og lytt til læreren.",
+      "fi": "Kirjoita virkkeeseen sopiva sana parista."
     },
     "3": {
       "en": "Read the sentence with both words and ring the word that fits. Last, write a sentence of your own with each word of the two word pairs.",
       "sv": "Läs meningen med båda orden och ringa in ordet som passar. Skriv till sist en egen mening med vart och ett av orden i de två ordparen.",
-      "no": "Skriv setninger med begge ordene i paret."
+      "no": "Skriv setninger med begge ordene i paret.",
+      "fi": "Kirjoita puuttuva sana ja keksi oma pari."
     }
   },
   "G2-707": {
@@ -17104,34 +17209,40 @@
     "1": {
       "en": "Listen to the word. Put a stroke in the small box if the vowel is long and a dot if it is short. Then write the word. Write the sentences at the bottom. Check with a colour pen.",
       "sv": "Lyssna på ordet. Sätt ett streck i den lilla rutan om vokalen är lång och en prick om den är kort. Skriv sedan ordet. Skriv meningarna längst ner. Rätta med färgpenna.",
-      "no": "Lytt, og skriv bokstavene som mangler."
+      "no": "Lytt, og skriv bokstavene som mangler.",
+      "fi": "Kuuntele ja kirjoita sanat ja virke."
     },
     "2": {
       "en": "Listen to the word. Put a stroke in the small box if the first vowel is long and a dot if it is short. Then write the word. Write the sentences at the bottom. Check with a colour pen.",
       "sv": "Lyssna på ordet. Sätt ett streck i den lilla rutan om den första vokalen är lång och en prick om den är kort. Skriv sedan ordet. Skriv meningarna längst ner. Rätta med färgpenna.",
-      "no": "Lytt, og skriv ordene og setningen."
+      "no": "Lytt, og skriv ordene og setningen.",
+      "fi": "Kuuntele ja kirjoita kymmenen sanaa ja kaksi virkettä."
     },
     "3": {
       "en": "Listen to the word, put a stroke or a dot in the small box and write the word. Then write the four sentences. Check with a colour pen.",
       "sv": "Lyssna på ordet, sätt ett streck eller en prick i den lilla rutan och skriv ordet. Skriv sedan de fyra meningarna. Rätta med färgpenna.",
-      "no": "Lytt, skriv ordene på riktig plass, og rett selv."
+      "no": "Lytt, skriv ordene på riktig plass, og rett selv.",
+      "fi": "Kirjoita sanelu ja etsi sanoista pitkät äänteet."
     }
   },
   "G2-710": {
     "1": {
       "en": "Read the text. The arcs show which words you read together. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
       "sv": "Läs texten. Bågarna visar vilka ord du läser ihop. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna.",
-      "no": "Les en bue om gangen, og finn svaret i teksten."
+      "no": "Les en bue om gangen, og finn svaret i teksten.",
+      "fi": "Lue yksi kaari kerrallaan ja etsi vastaus tekstistä."
     },
     "2": {
       "en": "Read the text. The arcs under the first half show which words you read together. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
       "sv": "Läs texten. Bågarna under första halvan visar vilka ord du läser ihop. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna.",
-      "no": "Les, og tegn buer under de siste linjene."
+      "no": "Les, og tegn buer under de siste linjene.",
+      "fi": "Lue ja piirrä kaaret viimeisten rivien alle."
     },
     "3": {
       "en": "Draw your own arcs under the text before you read. Then read the words in each arc without stopping. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
       "sv": "Rita egna bågar under texten innan du läser. Läs sedan orden i varje båge utan att stanna. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna.",
-      "no": "Les, tegn buene selv, og skriv en setning til."
+      "no": "Les, tegn buene selv, og skriv en setning til.",
+      "fi": "Lue, piirrä kaaret itse ja valitse paras jako."
     }
   },
   "G2-711": {
@@ -17139,19 +17250,22 @@
       "en": "Look at the title and the picture. In the first crystal ball, draw what you think the text is about. Read one part at a time and draw your next guess. Tick whether your guess was right.",
       "sv": "Titta på rubriken och bilden. Rita i den första spåkulan vad du tror att texten handlar om. Läs en del i taget och rita din nästa gissning. Kryssa i om gissningen stämde.",
       "fr": "Cache la suite, coche ton idée, puis lis.",
-      "no": "Les begynnelsen. Hva tror du skjer?"
+      "no": "Les begynnelsen. Hva tror du skjer?",
+      "fi": "Lue alku. Mitä luulet, että tapahtuu?"
     },
     "2": {
       "en": "Look at the title and the picture. In the first crystal ball, write what you think the text is about. Read one part at a time and write your next guess. Tick whether your guess was right.",
       "sv": "Titta på rubriken och bilden. Skriv i den första spåkulan vad du tror att texten handlar om. Läs en del i taget och skriv din nästa gissning. Kryssa i om gissningen stämde.",
       "fr": "Cache la suite, écris ton idée, puis lis.",
-      "no": "Finn spor i begynnelsen, og skriv hva du tror."
+      "no": "Finn spor i begynnelsen, og skriv hva du tror.",
+      "fi": "Etsi alusta vihje ja kirjoita, mitä luulet."
     },
     "3": {
       "en": "Write your guess in the crystal ball and what made you guess so. Read one part at a time and guess again. Tick whether your guess was right.",
       "sv": "Skriv din gissning i spåkulan och vad som fick dig att gissa så. Läs en del i taget och gissa igen. Kryssa i om gissningen stämde.",
       "fr": "Cache la suite et donne un indice du texte.",
-      "no": "Skriv hva du tror skjer, og lag slutten selv."
+      "no": "Skriv hva du tror skjer, og lag slutten selv.",
+      "fi": "Etsi vihjeet ja kirjoita tarinalle oma loppu."
     }
   },
   "G2-712": {
@@ -17159,19 +17273,22 @@
       "en": "Read the text. Look at the marked words and at the pictures. Ring clues in the text and tick the explanation that fits. Write a new word in your word list.",
       "sv": "Läs texten. Titta på de markerade orden och på bilderna. Ringa in ledtrådar i texten och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista.",
       "fr": "Cherche ce qui t’aide et entoure le bon sens.",
-      "no": "Les, og finn ut hva ordene med strek under betyr."
+      "no": "Les, og finn ut hva ordene med strek under betyr.",
+      "fi": "Lue ja päättele, mitä alleviivatut sanat tarkoittavat."
     },
     "2": {
       "en": "Read the text. Ring clues around the marked words and tick the explanation that fits. Write a new word in your word list.",
       "sv": "Läs texten. Ringa in ledtrådar runt de markerade orden och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista.",
       "fr": "Trouve l’aide : un mot de la famille ou la phrase.",
-      "no": "Les, og finn setningen som forklarer ordet."
+      "no": "Les, og finn setningen som forklarer ordet.",
+      "fi": "Lue ja etsi kohta, joka selittää sanan."
     },
     "3": {
       "en": "Read the text. Ring clues around the marked words and tick the explanation that fits. Then choose a word, explain it in your own words and write a sentence with it.",
       "sv": "Läs texten. Ringa in ledtrådar runt de markerade orden och kryssa i den förklaring som passar. Välj sedan ett ord, förklara det med egna ord och skriv en mening med det.",
       "fr": "Explique les mots, puis vérifie dans le dictionnaire.",
-      "no": "Les, og forklar ordene med det som står rundt."
+      "no": "Les, og forklar ordene med det som står rundt.",
+      "fi": "Lue ja käytä vaikeita sanoja uusissa virkkeissä."
     }
   },
   "G2-713": {
@@ -17179,19 +17296,22 @@
       "en": "Read the four sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
       "sv": "Läs de fyra meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis.",
       "nl": "Zet strepen onder kleur, grootte en plek. Teken wat je leest.",
-      "no": "Les, og tegn bildet du ser i hodet."
+      "no": "Les, og tegn bildet du ser i hodet.",
+      "fi": "Lue ja piirrä kuva, jonka näet mielessäsi."
     },
     "2": {
       "en": "Read the six sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
       "sv": "Läs de sex meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis.",
       "nl": "Lees de zes zinnen, zet de strepen en teken precies wat er staat.",
-      "no": "Finn ord for farge, størrelse og sted, og tegn."
+      "no": "Finn ord for farge, størrelse og sted, og tegn.",
+      "fi": "Alleviivaa kuvailevat sanat ja piirrä kuva."
     },
     "3": {
       "en": "Read the sentences and underline colour, size and place. Draw what you have read. Last, write two sentences of your own about something more that a friend can draw.",
       "sv": "Läs meningarna och stryk under färg, storlek och plats. Rita det du har läst. Skriv till sist två egna meningar om något mer som en kompis kan rita.",
       "nl": "Lees, zet strepen en teken. Schrijf daarna zelf twee zinnen.",
-      "no": "Les, og lag en beskrivelse som andre kan tegne."
+      "no": "Les, og lag en beskrivelse som andre kan tegne.",
+      "fi": "Lue, tarkista piirros ja kuvaile toinen paikka."
     }
   },
   "G2-714": {
@@ -17200,21 +17320,24 @@
       "sv": "Läs berättelsen på nästa sida. Läs frågan. Står svaret i texten? Kryssa i förstoringsglaset. Måste du tänka själv? Kryssa i tankebubblan. Skriv sedan svaret.",
       "fr": "Lis l’histoire : la réponse est-elle écrite ou à deviner ?",
       "nl": "Lees het verhaal. Zoek het antwoord in de tekst of denk zelf na.",
-      "no": "Les teksten. Finn svarene på linja og mellom linjene."
+      "no": "Les teksten. Finn svarene på linja og mellom linjene.",
+      "fi": "Lue teksti. Etsi vastaus riviltä tai päättele se."
     },
     "2": {
       "en": "Read the story on the next page. Tick the magnifying glass if the answer is in the text and the thought bubble if you must think for yourself. Then write the answer.",
       "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset om svaret står i texten och tankebubblan om du måste tänka själv. Skriv sedan svaret.",
       "fr": "Trouve ce qui est écrit, puis devine le reste.",
       "nl": "In de tekst of zelf nadenken? Kies en schrijf het antwoord op.",
-      "no": "Svar, og vis hvor du fant svaret."
+      "no": "Svar, og vis hvor du fant svaret.",
+      "fi": "Vastaa ja näytä, mistä löysit vastauksen."
     },
     "3": {
       "en": "Read the story on the next page. Tick the magnifying glass or the thought bubble and answer the questions. Last, write a question of each kind of your own for a friend.",
       "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset eller tankebubblan och svara på frågorna. Skriv till sist en egen fråga av varje sort till en kompis.",
       "fr": "Réponds avec un indice, puis invente des questions.",
       "nl": "Beantwoord de vragen en bedenk zelf een zoekvraag en een denkvraag.",
-      "no": "Skriv svarene som ikke står rett ut."
+      "no": "Skriv svarene som ikke står rett ut.",
+      "fi": "Päättele vastaukset, jotka eivät lue tekstissä."
     }
   },
   "G2-715": {
@@ -17222,36 +17345,42 @@
       "en": "Read the story on the next page. In each lasso, ring the answer that is true: who, where, what happened and how it ended.",
       "sv": "Läs berättelsen på nästa sida. Ringa in det svar som stämmer i varje lasso: vem, var, vad som hände och hur det slutade.",
       "nl": "Lees het verhaal. Wie, waar, wat en hoe loopt het af? Zet een vinkje.",
-      "no": "Les, og finn hva som skjer først, så og til slutt."
+      "no": "Les, og finn hva som skjer først, så og til slutt.",
+      "fi": "Lue ja päätä, mihin kysymykseen virke vastaa."
     },
     "2": {
       "en": "Read the story on the next page. Write key words in each lasso: who, where, what happened and how it ended. Then write a summary in three sentences.",
       "sv": "Läs berättelsen på nästa sida. Skriv stödord i varje lasso: vem, var, vad som hände och hur det slutade. Skriv sedan en sammanfattning med tre meningar.",
       "nl": "Schrijf steekwoorden op en vertel het verhaal in drie zinnen.",
-      "no": "Sett setningene i rekkefølge, og finn den viktigste."
+      "no": "Sett setningene i rekkefølge, og finn den viktigste.",
+      "fi": "Järjestä virkkeet ja valitse tärkein."
     },
     "3": {
       "en": "Read the story on the next page and write key words in each lasso. Then write a summary of at most thirty words. Fill in a ring for each word.",
       "sv": "Läs berättelsen på nästa sida och skriv stödord i varje lasso. Skriv sedan en sammanfattning med högst trettio ord. Fyll i en ring för varje ord.",
       "nl": "Lees het verhaal en vertel het in hooguit dertig woorden.",
-      "no": "Skriv det viktigste med dine egne ord."
+      "no": "Skriv det viktigste med dine egne ord.",
+      "fi": "Erota tärkeä pienestä ja kerro tarina lyhyesti."
     }
   },
   "G2-716": {
     "1": {
       "en": "Listen as your teacher reads from a book. Tick whether the person writes, draws or does both. Write books you have read and draw a figure from the books. Last, tick yes or no at the statements.",
       "sv": "Lyssna när din lärare läser ur en bok. Kryssa i om personen skriver, ritar eller gör både och. Skriv böcker du har läst och rita en figur ur böckerna. Kryssa till sist ja eller nej vid påståendena.",
-      "no": "Hvem skriver, og hvem tegner? Finn navnene."
+      "no": "Hvem skriver, og hvem tegner? Finn navnene.",
+      "fi": "Tutki kantta. Kuka kirjoitti, kuka piirsi?"
     },
     "2": {
       "en": "Choose an author or illustrator you have read. Write the name and books you have read, tick what the person does and draw a figure from the books. Last, tick yes or no at the statements.",
       "sv": "Välj en författare eller illustratör som du har läst. Skriv namnet och böcker du har läst, kryssa i vad personen gör och rita en figur ur böckerna. Kryssa till sist ja eller nej vid påståendena.",
-      "no": "Finn navnene på en bok du har lånt."
+      "no": "Finn navnene på en bok du har lånt.",
+      "fi": "Kuka sanoo näin? Ympyröi tekijä."
     },
     "3": {
       "en": "Fill in a card for two authors or illustrators. Then compare the two and write something that is alike and something that is different.",
       "sv": "Fyll i ett kort för två författare eller illustratörer. Jämför sedan de två och skriv något som är lika och något som är olika.",
-      "no": "Fyll ut et kort om en bok du har lånt."
+      "no": "Fyll ut et kort om en bok du har lånt.",
+      "fi": "Lue kirjan tiedot ja suunnittele kansi."
     }
   },
   "G2-717": {
@@ -17378,19 +17507,22 @@
       "en": "Look at the words and their two pictures. Read the sentence and tick the picture that fits.",
       "sv": "Titta på orden och deras två bilder. Läs meningen och kryssa i den bild som passar.",
       "fr": "Lis la phrase et choisis le sens du mot.",
-      "no": "Hva betyr ordet i akkurat denne setningen?"
+      "no": "Hva betyr ordet i akkurat denne setningen?",
+      "fi": "Mitä sana tarkoittaa? Ympyröi vastaus."
     },
     "2": {
       "en": "Read the sentence. What does the word mean here? Tick the picture that fits.",
       "sv": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar.",
       "fr": "Écris le numéro du bon sens.",
-      "no": "Finn ordet som passer i begge setningene."
+      "no": "Finn ordet som passer i begge setningene.",
+      "fi": "Mikä sana sopii molempiin?"
     },
     "3": {
       "en": "Read the sentence and tick the picture that fits. Last, choose a word and write two sentences where it means two different things.",
       "sv": "Läs meningen och kryssa i den bild som passar. Välj till sist ett ord och skriv två meningar där det betyder två olika saker.",
       "fr": "Trouve le mot qui va dans les deux phrases.",
-      "no": "Skriv to setninger til hvert ord, og lag en vits."
+      "no": "Skriv to setninger til hvert ord, og lag en vits.",
+      "fi": "Kuusta vai kuutta? Tutki sanoja."
     }
   },
   "G3-737": {
@@ -19933,13 +20065,16 @@
   },
   "G2-763": {
     "1": {
-      "en": "Read the text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard."
+      "en": "Read the text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard.",
+      "fi": "Lue lyhyt teksti kolme kertaa."
     },
     "2": {
-      "en": "Read the text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard."
+      "en": "Read the text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard.",
+      "fi": "Lue kolmesti ja arvaa jatko."
     },
     "3": {
-      "en": "Read the longer text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard."
+      "en": "Read the longer text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard.",
+      "fi": "Lue pitkä teksti kolme kertaa."
     }
   },
   "G2-764": {
@@ -19990,17 +20125,20 @@
     "1": {
       "en": "Read the poem aloud and clap the beat. Find the rhyming words and the line that comes back again and again.",
       "sv": "Läs dikten högt. Vilka ord rimmar? Vilken rad kommer tillbaka?",
-      "no": "Les diktet høyt, klapp takten, og finn rimene."
+      "no": "Les diktet høyt, klapp takten, og finn rimene.",
+      "fi": "Etsi säe, joka palaa. Taputa rytmi."
     },
     "2": {
       "en": "Read the poem aloud and clap the beat. Find the rhymes, the repeated line, and the words that start with the same sound.",
       "sv": "Läs dikten högt och klappa takten. Skriv rimorden och hitta på egna rim.",
-      "no": "Skriv rimordene, og finn linja som kommer igjen."
+      "no": "Skriv rimordene, og finn linja som kommer igjen.",
+      "fi": "Etsi riimit ja sanan vahvin tavu."
     },
     "3": {
       "en": "Read the poem aloud. Find the rhymes, the repeated line, and the same first sounds. Then check what the repeated line adds.",
       "sv": "Läs dikten högt. Skriv sedan en egen dikt med en rad som kommer tillbaka.",
-      "no": "Finn rimparene, og lag et nytt vers."
+      "no": "Finn rimparene, og lag et nytt vers.",
+      "fi": "Kirjoita runo, jossa yksi säe palaa."
     }
   },
   "G2-769": {
@@ -23186,17 +23324,20 @@
     "1": {
       "en": "Read the box. Circle three answers about digital texts.",
       "sv": "Titta på webbsidan. Vad heter delarna? Skriv rätt bokstav.",
-      "no": "Finn delene på nettsiden, og velg hva du trykker på."
+      "no": "Finn delene på nettsiden, og velg hva du trykker på.",
+      "fi": "Etsi sivulta otsikko, linkki ja video."
     },
     "2": {
       "en": "Circle three answers. Then check what three parts are for.",
       "sv": "Titta på webbsidan. Vart går du för att få veta mer? Skriv rätt bokstav.",
-      "no": "Skriv navnet på delene, og finn svarene."
+      "no": "Skriv navnet på delene, og finn svarene.",
+      "fi": "Mitä osaa käytät? Valitse hakusanat."
     },
     "3": {
       "en": "Circle three answers. Then check what four parts are for.",
       "sv": "Läs webbsidan och svara på frågorna. Planera sedan en egen webbsida.",
-      "no": "Finn svarene, og lag din egen nettside."
+      "no": "Finn svarene, og lag din egen nettside.",
+      "fi": "Mikä on viisasta verkossa?"
     }
   },
   "G1-891": {
@@ -23353,13 +23494,16 @@
   },
   "G2-874": {
     "1": {
-      "en": "Write why you will read and your prediction. Read the text. Check two answers."
+      "en": "Write why you will read and your prediction. Read the text. Check two answers.",
+      "fi": "Arvaa, pysähdy ja kerro."
     },
     "2": {
-      "en": "Fill in the top of your plan before you read. Read and check two answers. Then finish the plan."
+      "en": "Fill in the top of your plan before you read. Read and check two answers. Then finish the plan.",
+      "fi": "Milloin käytät mitäkin keinoa?"
     },
     "3": {
-      "en": "Fill in the top of your plan before you read. Read and check one answer. Then finish the whole plan."
+      "en": "Fill in the top of your plan before you read. Read and check one answer. Then finish the whole plan.",
+      "fi": "Oliko arvauksesi oikea?"
     }
   },
   "G2-875": {
@@ -23411,13 +23555,16 @@
   },
   "G2-879": {
     "1": {
-      "en": "Check the best audience four times. Then check off your final copy."
+      "en": "Check the best audience four times. Then check off your final copy.",
+      "fi": "Tee kirjalle kansi ja merkitse tekijät."
     },
     "2": {
-      "en": "Check the best audience three times and your final copy. Then write what your readers said."
+      "en": "Check the best audience three times and your final copy. Then write what your readers said.",
+      "fi": "Viimeistele teksti ja tee kyltti."
     },
     "3": {
-      "en": "Check the best audience twice and your final copy. Then write what your readers said and what you will try next."
+      "en": "Check the best audience twice and your final copy. Then write what your readers said and what you will try next.",
+      "fi": "Tee kirjoittajaluettelo ja anna palautetta."
     }
   },
   "G2-880": {
@@ -27581,21 +27728,24 @@
       "de": "Lies beide Fassungen. Kreuze an: Steht das bei Grimm oder bei Perrault?",
       "fr": "Lis les deux versions : qu’est-ce qui change ?",
       "nl": "Lees de twee verhalen. Waar hoort de zin bij: verhaal 1 of verhaal 2?",
-      "no": "Les begge utgavene. Hva er likt?"
+      "no": "Les begge utgavene. Hva er likt?",
+      "fi": "Lue kaksi satua. Kummassa näin on: A vai B?"
     },
     "2": {
       "en": "Read both versions. Tick: Grimm, Perrault or both?",
       "de": "Lies beide Fassungen. Kreuze an: Grimm, Perrault oder beide?",
       "fr": "Compare les deux « Cendrillon ».",
       "nl": "Lees de twee verhalen. Hoort de zin bij verhaal 1, bij verhaal 2 of bij allebei?",
-      "no": "Les begge utgavene. Hva er ulikt, og hva er likt?"
+      "no": "Les begge utgavene. Hva er ulikt, og hva er likt?",
+      "fi": "Kirjoita taulukkoon, mikä on erilaista."
     },
     "3": {
       "en": "Compare: Grimm, Perrault or both? Write two differences and which ending you like better.",
       "de": "Vergleiche: Grimm, Perrault oder beide? Schreibe zwei Unterschiede und welches Ende dir besser gefällt.",
       "fr": "Note les différences et donne ton avis.",
       "nl": "Vergelijk de twee verhalen. Welk einde vind jij het best?",
-      "no": "Les begge, velg den du liker best, og si hvorfor."
+      "no": "Les begge, velg den du liker best, og si hvorfor.",
+      "fi": "A, B vai molemmat? Kerro sitten itse."
     }
   },
   "G2-890": {
@@ -27635,21 +27785,24 @@
       "de": "Kreise das Wort oder die Wortgruppe ein, die auf die Frage antwortet. Schreibe zwei Sätze länger.",
       "sv": "Läs meningen och frågan. Ringa in det som svarar på frågan. Skriv sedan två längre meningar.",
       "fr": "Trouve la question à laquelle le groupe répond.",
-      "no": "Se hvordan setningen vokser. Skriv en lengre selv."
+      "no": "Se hvordan setningen vokser. Skriv en lengre selv.",
+      "fi": "Lue kortit ja kirjoita pitkä virke."
     },
     "2": {
       "en": "Tick: does the word group answer where, when or how? Make the sentence more exact.",
       "de": "Kreuze an: Antwortet die Wortgruppe auf wo, wann oder wie? Schreibe den Satz genauer.",
       "sv": "Svarar orden på var, när eller hur? Kryssa i och bygg sedan längre meningar.",
       "fr": "Enrichis les phrases avec des compléments.",
-      "no": "Svar på spørsmålene, og gjør setningen lengre."
+      "no": "Svar på spørsmålene, og gjør setningen lengre.",
+      "fi": "Tee virkkeestä tarkempi. Aloita ajalla."
     },
     "3": {
       "en": "Find your own word groups. In the long sentence circle what answers where, when, how.",
       "de": "Finde eigene Wortgruppen. Kreise im langen Satz ein, was auf wo, wann, wie antwortet.",
       "sv": "Skriv om meningarna så att de börjar med när eller var. Tänk på var verbet står.",
       "fr": "Retrouve tous les compléments de la phrase.",
-      "no": "Flytt på ordene, og bygg egne setninger."
+      "no": "Flytt på ordene, og bygg egne setninger.",
+      "fi": "Kirjoita sama virke kahdella tavalla."
     }
   },
   "G3-970": {
@@ -30454,17 +30607,20 @@
     "1": {
       "en": "Read what the person does. Circle what they want to say.",
       "de": "Lies, was die Person tut. Kreise ein, was sie sagen will.",
-      "no": "Er det en grunn? Kryss av. Hører du på den andre? Kryss av. Skriv."
+      "no": "Er det en grunn? Kryss av. Hører du på den andre? Kryss av. Skriv.",
+      "fi": "Mitä ele kertoo? Ympyröi vastaus."
     },
     "2": {
       "en": "Circle what the gesture says. Tick: opinion with or without a reason?",
       "de": "Kreise ein, was die Geste sagt. Kreuze an: Meinung mit Grund oder ohne Grund?",
-      "no": "Hvilken grunn passer? Trekk strek. Hører de etter? Kryss av. Skriv."
+      "no": "Hvilken grunn passer? Trekk strek. Hører de etter? Kryss av. Skriv.",
+      "fi": "Mitä tunnetta keho näyttää?"
     },
     "3": {
       "en": "Tick what the child really means. Tick: opinion with or without a reason?",
       "de": "Kreuze an, was das Kind wirklich meint. Kreuze an: Meinung mit oder ohne Grund?",
-      "no": "Les samtalen. Kryss av. Skriv hva du mener, og gi to grunner."
+      "no": "Les samtalen. Kryss av. Skriv hva du mener, og gi to grunner.",
+      "fi": "Kun sanat ja keho ovat eri mieltä"
     }
   },
   "G2-980": {
@@ -30499,34 +30655,40 @@
     "1": {
       "en": "Circle how the character speaks and moves.",
       "de": "Kreise ein, wie die Figur spricht und wie sie sich bewegt.",
-      "no": "Hvem sier replikken? Spill figuren."
+      "no": "Hvem sier replikken? Spill figuren.",
+      "fi": "Kuka sanoo näin? Lue eri äänillä."
     },
     "2": {
       "en": "Circle how you say the line and how the character speaks.",
       "de": "Kreise ein, wie du den Satz sagst und wie die Figur spricht.",
-      "no": "Hvordan er stemmen, og hva gjør kroppen?"
+      "no": "Hvordan er stemmen, og hva gjør kroppen?",
+      "fi": "Kuka liikkuu näin? Suunnittele hahmo."
     },
     "3": {
       "en": "Circle how you say the line. Write your role card.",
       "de": "Kreise ein, wie du den Satz sagst. Schreib deine Rollenkarte.",
-      "no": "Skriv replikker, og vis scenen for noen."
+      "no": "Skriv replikker, og vis scenen for noen.",
+      "fi": "Lukekaa kohtaus ja miettikää, miten sen sanoo."
     }
   },
   "G2-983": {
     "1": {
       "en": "Read three riddles carefully. Tick the matching shape.",
       "de": "Lies drei Rätsel genau. Kreuze die passende Form an.",
-      "fr": "Entoure les adjectifs et choisis le bon accord."
+      "fr": "Entoure les adjectifs et choisis le bon accord.",
+      "fi": "Lue kuvaus. Mikä se on?"
     },
     "2": {
       "en": "Read two riddles. Tick the shape. Circle the adjective with the right ending.",
       "de": "Lies zwei Rätsel. Kreuze die Form an. Kreise das Adjektiv mit der richtigen Endung ein.",
-      "fr": "Remets les mots dans l’ordre, puis accorde."
+      "fr": "Remets les mots dans l’ordre, puis accorde.",
+      "fi": "Valitse oikea pääte. Tee arvoitus."
     },
     "3": {
       "en": "Read the riddles. Tick which sentence is more precise. Write your own riddle.",
       "de": "Lies die Rätsel. Kreuze an, welcher Satz genauer beschreibt. Schreib ein eigenes Rätsel.",
-      "fr": "Rends la phrase plus précise."
+      "fr": "Rends la phrase plus précise.",
+      "fi": "Taivuta sana ja kuvaile esine."
     }
   },
   "G2-984": {
@@ -30898,17 +31060,20 @@
     "1": {
       "en": "Build compound nouns. Circle the right article.",
       "de": "Bilde zusammengesetzte Nomen. Kreise den passenden Artikel ein.",
-      "nl": "Plak twee woorden aan elkaar en kies de of het."
+      "nl": "Plak twee woorden aan elkaar en kies de of het.",
+      "fi": "Mikä se on? Ympyröi viimeinen osa."
     },
     "2": {
       "en": "Build nouns, circle the article and split two words.",
       "de": "Bilde Nomen, kreise den Artikel ein und zerlege zwei Wörter.",
-      "nl": "Kijk naar het laatste deel van het woord. Omcirkel de of het."
+      "nl": "Kijk naar het laatste deel van het woord. Omcirkel de of het.",
+      "fi": "Lautapeli vai pelilauta? Selvitä sanat."
     },
     "3": {
       "en": "Split nouns. Circle the article and the word class of the first part.",
       "de": "Zerlege Nomen. Kreise Artikel und die Wortart des Bestimmungsworts ein.",
-      "nl": "Knip lange woorden in delen en leg uit wat ze betekenen."
+      "nl": "Knip lange woorden in delen en leg uit wat ze betekenen.",
+      "fi": "Valitse ja rakenna oikea yhdyssana."
     }
   },
   "G3-448": {
@@ -30962,15 +31127,18 @@
   "G3-445": {
     "1": {
       "en": "Clap the syllables and write the word split. Circle the right split.",
-      "de": "Schwing die Silben und schreib das Wort getrennt. Kreise die richtige Trennung ein."
+      "de": "Schwing die Silben und schreib das Wort getrennt. Kreise die richtige Trennung ein.",
+      "fi": "Mikä sana on jaettu oikein? Ympyröi se."
     },
     "2": {
       "en": "Split words with ck and st. Circle the right split.",
-      "de": "Trenne Wörter mit ck und st. Kreise die richtige Trennung ein."
+      "de": "Trenne Wörter mit ck und st. Kreise die richtige Trennung ein.",
+      "fi": "Kirjoita sanan alku ja tavuviiva ruutuihin."
     },
     "3": {
       "en": "Split long words. Circle the right split.",
-      "de": "Trenne lange Wörter. Kreise die richtige Trennung ein."
+      "de": "Trenne lange Wörter. Kreise die richtige Trennung ein.",
+      "fi": "Etsi väärin jaetut sanat ja jaa ne oikein."
     }
   },
   "G3-444": {
@@ -31250,17 +31418,20 @@
     "1": {
       "en": "Read the practice plan and answer the questions. Write your own goal.",
       "de": "Lies den Übeplan und beantworte die Fragen. Schreib dein eigenes Ziel auf.",
-      "fr": "Quel conseil aide à apprendre ? Relie et coche."
+      "fr": "Quel conseil aide à apprendre ? Relie et coche.",
+      "fi": "Valitse yksi asia, jonka haluat oppia."
     },
     "2": {
       "en": "Read the plan, circle how to practise and fill in your own practice plan.",
       "de": "Lies den Plan, kreise ein, womit man übt, und füll deinen eigenen Übeplan aus.",
-      "fr": "Relire ou se tester ? Lis l’expérience et conclus."
+      "fr": "Relire ou se tester ? Lis l’expérience et conclus.",
+      "fi": "Kirjoita tavoite, keino ja merkki."
     },
     "3": {
       "en": "Read the plan, compare two copies of the same words and fill in your practice plan.",
       "de": "Lies den Plan, vergleiche zwei Abschriften derselben Wörter und füll deinen Übeplan aus.",
-      "fr": "Prépare tes révisions sur une semaine."
+      "fr": "Prépare tes révisions sur une semaine.",
+      "fi": "Mitä opit? Suunnittele kesän lukeminen."
     }
   },
   "G2-918": {
@@ -31281,17 +31452,20 @@
     "1": {
       "en": "Tick how the corrected sentence looks as a fair copy. Copy one sentence.",
       "de": "Kreuze an, wie der verbesserte Satz sauber aussieht. Schreib einen Satz ab.",
-      "fr": "Trouve la page bien présentée, puis recopie trois phrases."
+      "fr": "Trouve la page bien présentée, puis recopie trois phrases.",
+      "fi": "Mikä sivu on siisti? Kirjoita puhtaaksi."
     },
     "2": {
       "en": "Tick the right fair copy and copy two corrected sentences neatly.",
       "de": "Kreuze die richtige Reinschrift an und schreib zwei verbesserte Sätze sauber ab.",
-      "fr": "Recopie cinq phrases avec la date et le titre."
+      "fr": "Recopie cinq phrases avec la date et le titre.",
+      "fi": "Kirjoita korjattu teksti puhtaaksi."
     },
     "3": {
       "en": "Tick and write the three corrected sentences as a fair copy with a heading and a picture.",
       "de": "Kreuze an und schreib die drei verbesserten Sätze als Reinschrift mit Überschrift und Bild.",
-      "fr": "Recopie tout le texte, puis relis."
+      "fr": "Recopie tout le texte, puis relis.",
+      "fi": "Korjaa neljä sanaa ja kirjoita puhtaaksi."
     }
   },
   "G2-920": {
@@ -31299,19 +31473,22 @@
       "en": "Put the copying steps in order. Circle the right copy.",
       "de": "Bring die Schritte beim Abschreiben in die richtige Reihenfolge. Kreise die richtige Abschrift ein.",
       "fr": "Cherche le piège de chaque mot et range les mots.",
-      "nl": "Zet de stappen op volgorde. Welk woord is goed geschreven? Omcirkel het."
+      "nl": "Zet de stappen op volgorde. Welk woord is goed geschreven? Omcirkel het.",
+      "fi": "Mikä sana on oikein? Kirjoita sanat."
     },
     "2": {
       "en": "Sort learning words by strategy and tick how partner dictation works.",
       "de": "Sortiere Lernwörter nach Strategien und kreuze an, wie das Partnerdiktat geht.",
       "fr": "Copie, cache, écris et vérifie.",
-      "nl": "Zet elk woord in het goede vak. Doe daarna het maatjesdictee."
+      "nl": "Zet elk woord in het goede vak. Doe daarna het maatjesdictee.",
+      "fi": "Mikä sanassa on vaikeaa? Lajittele."
     },
     "3": {
       "en": "Circle the right spelling of your mistake words, sort by strategy and write a word card.",
       "de": "Kreise die richtige Schreibung deiner Fehlerwörter ein, sortiere nach Strategien und schreib eine Karteikarte.",
       "fr": "Écris les mots et la phrase sous la dictée.",
-      "nl": "Welk woord is goed geschreven? Sorteer de woorden en maak een woordkaart."
+      "nl": "Welk woord is goed geschreven? Sorteer de woorden en maak een woordkaart.",
+      "fi": "Valitse kahdeksan omaa harjoitussanaa."
     }
   },
   "G2-921": {
@@ -31371,32 +31548,38 @@
   "G2-924": {
     "1": {
       "en": "Read what Tom already knows and the text. Tick what is new for Tom.",
-      "de": "Lies, was Tom schon weiß, und den Text. Kreuze an, was für Tom neu ist."
+      "de": "Lies, was Tom schon weiß, und den Text. Kreuze an, was für Tom neu ist.",
+      "fi": "Lue norpasta ja piirrä sen talvi."
     },
     "2": {
       "en": "Tick what is new for Tom and what is really in the text.",
-      "de": "Kreuze an, was für Tom neu ist und was wirklich im Text steht."
+      "de": "Kreuze an, was für Tom neu ist und was wirklich im Text steht.",
+      "fi": "Mitä tiedät jo? Tarkista tekstistä."
     },
     "3": {
       "en": "Tick what is new for Tom and what helped you, and write what you know and want to know.",
-      "de": "Kreuze an, was für Tom neu ist und was dir geholfen hat, und schreib, was du schon weißt und wissen willst."
+      "de": "Kreuze an, was für Tom neu ist und was dir geholfen hat, und schreib, was du schon weißt und wissen willst.",
+      "fi": "Tee norpasta tietokortti."
     }
   },
   "G2-925": {
     "1": {
       "en": "Circle where you find the answer to each question.",
       "de": "Kreise ein, wo du die Antwort auf jede Frage findest.",
-      "nl": "Lees de vraag. Waar vind je het antwoord? Schrijf het cijfer op."
+      "nl": "Lees de vraag. Waar vind je het antwoord? Schrijf het cijfer op.",
+      "fi": "Tietokirja, tietosivu, juliste vai asiantuntija?"
     },
     "2": {
       "en": "Circle where you look and find the answer in the source.",
       "de": "Kreise ein, wo du nachschaust, und finde die Antwort in der Quelle.",
-      "nl": "Kies waar je gaat zoeken. Zoek daarna het antwoord in de tekst."
+      "nl": "Kies waar je gaat zoeken. Zoek daarna het antwoord in de tekst.",
+      "fi": "Etsi vastaus oikeasta lähteestä."
     },
     "3": {
       "en": "Circle, find the answer in the source and write a question of your own with its source.",
       "de": "Kreise ein, finde die Antwort in der Quelle und schreib eine eigene Frage mit ihrer Quelle auf.",
-      "nl": "Kies de goede plek om te zoeken, vind het antwoord en bedenk zelf een vraag."
+      "nl": "Kies de goede plek om te zoeken, vind het antwoord en bedenk zelf een vraag.",
+      "fi": "Mihin lähteeseen luotat? Merkitse lähde."
     }
   },
   "G2-926": {
@@ -31448,17 +31631,20 @@
     "1": {
       "en": "Write the swing row with four pens. Circle which pen fits which job.",
       "de": "Schreib die Schwungreihe mit vier Stiften. Kreise ein, welcher Stift wozu passt.",
-      "nl": "Probeer vier dingen om mee te schrijven. Wat past bij de klus?"
+      "nl": "Probeer vier dingen om mee te schrijven. Wat past bij de klus?",
+      "fi": "Kumpi on siisti? Kokeile kolmea kynää."
     },
     "2": {
       "en": "Write the swing row with two pens and tick what is wrong with the handwriting.",
       "de": "Schreib die Schwungreihe mit zwei Stiften und kreuze an, was an der Schrift nicht stimmt.",
-      "nl": "Schrijf de rijen. Kijk daarna goed: wat kan beter aan dit schrift?"
+      "nl": "Schrijf de rijen. Kijk daarna goed: wat kan beter aan dit schrift?",
+      "fi": "Koko, viiva vai väli: mitä pitää korjata?"
     },
     "3": {
       "en": "Check a handwriting sample, write a sentence in your school handwriting, check it and write your handwriting goal.",
       "de": "Prüfe eine Schriftprobe, schreib einen Satz in deiner Schulschrift, prüfe ihn und schreib dein Schriftziel.",
-      "nl": "Bekijk het schrift, schrijf zelf een zin en kijk hem na op vier punten."
+      "nl": "Bekijk het schrift, schrijf zelf een zin en kijk hem na op vier punten.",
+      "fi": "Kirjoita siististi ja vertaa kyniä."
     }
   },
   "G2-930": {
@@ -31466,19 +31652,22 @@
       "en": "Tick the sound words in the poem. Circle the syllable you clap on.",
       "de": "Kreuze die Klangwörter im Gedicht an. Kreise die Silbe ein, auf der du klatschst.",
       "fr": "Lis la scène avec le ton indiqué.",
-      "nl": "Kleur de geluidswoorden. Hoe lees je de zin voor: hard of zacht?"
+      "nl": "Kleur de geluidswoorden. Hoe lees je de zin voor: hard of zacht?",
+      "fi": "Miten repliikki sanotaan?"
     },
     "2": {
       "en": "Tick the sound words and circle how you read each sentence: loud, soft or asking.",
       "de": "Kreuze die Klangwörter an und kreise ein, wie du jeden Satz vorliest: laut, leise oder fragend.",
       "fr": "Choisis le ton de chaque réplique, puis joue.",
-      "nl": "Kleur de geluidswoorden en kies hoe je elke zin voorleest."
+      "nl": "Kleur de geluidswoorden en kies hoe je elke zin voorleest.",
+      "fi": "Merkitse tauot ja vahvat sanat."
     },
     "3": {
       "en": "Circle stressed syllables, circle how you read each sentence and write a sentence of your own to read aloud.",
       "de": "Kreise betonte Silben ein, kreise ein, wie du jeden Satz vorliest, und schreib einen eigenen Satz zum Vorlesen.",
       "fr": "Joue la scène et écris la suite.",
-      "nl": "Kies hoe je elke zin voorleest, zet pauzestrepen en schrijf zelf een zin."
+      "nl": "Kies hoe je elke zin voorleest, zet pauzestrepen en schrijf zelf een zin.",
+      "fi": "Valitse ääni ja esitä tarina."
     }
   },
   "G2-931": {
@@ -33551,17 +33740,20 @@
     "1": {
       "sv": "Säg ordet högt. Skrivs det ihop eller isär? Kryssa i rätt ruta.",
       "en": "Say the word aloud. Is it one word or two? Check the box.",
-      "no": "Hva betyr det? Sett ordene sammen til ett."
+      "no": "Hva betyr det? Sett ordene sammen til ett.",
+      "fi": "Kumpi on oikein? Piirrä molemmat."
     },
     "2": {
       "sv": "Läs meningen högt. Ringa in ordet som är rätt skrivet.",
       "en": "Read the sentence aloud. Circle the word that is spelled correctly.",
-      "no": "Sett sammen, velg riktig, og rett lappene."
+      "no": "Sett sammen, velg riktig, og rett lappene.",
+      "fi": "Kumpi sopii: yksi sana vai kaksi?"
     },
     "3": {
       "sv": "Vad betyder orden? Kryssa i en ruta för varje ord. Rätta sedan lappen: skriv de särskrivna orden rätt.",
       "en": "What do the words mean? Check. Then correct the note.",
-      "no": "Finn feilene på lappene, og lag nye ord."
+      "no": "Finn feilene på lappene, og lag nye ord.",
+      "fi": "Etsi virheet: yhteen vai erikseen?"
     }
   },
   "G3-001": {
@@ -37630,43 +37822,52 @@
   "G2-180": {
     "1": {
       "en": "Listen to the sentence and write the missing word.",
-      "no": "Hør på setningen, og skriv ordet som mangler."
+      "no": "Hør på setningen, og skriv ordet som mangler.",
+      "fi": "Kuuntele ja kirjoita puuttuva sana."
     },
     "2": {
       "en": "Listen and write the whole sentence.",
-      "no": "Hør, og skriv hele setningen."
+      "no": "Hør, og skriv hele setningen.",
+      "fi": "Kuuntele ja kirjoita neljä virkettä."
     },
     "3": {
       "en": "Listen, write the sentences and correct them.",
-      "no": "Hør, skriv setningene, og rett dem selv."
+      "no": "Hør, skriv setningene, og rett dem selv.",
+      "fi": "Kirjoita virkkeet. Mikä virhe tuli?"
     }
   },
   "G2-181": {
     "1": {
       "en": "Is the listener glad or sad?",
-      "no": "Blir den som hører det, glad eller lei seg?"
+      "no": "Blir den som hører det, glad eller lei seg?",
+      "fi": "Etsi sama asia ystävällisemmin sanottuna."
     },
     "2": {
       "en": "Find the sentence that says it in a better way.",
-      "no": "Finn setningen som sier det på en bedre måte."
+      "no": "Finn setningen som sier det på en bedre måte.",
+      "fi": "Kirjoita sama asia ystävällisemmin."
     },
     "3": {
       "en": "Say the same thing in a better way.",
-      "no": "Si det samme på en bedre måte."
+      "no": "Si det samme på en bedre måte.",
+      "fi": "Tarkoittaako puhuja, mitä sanoo?"
     }
   },
   "G2-182": {
     "1": {
       "en": "Find the word for not in the bubbles and copy it.",
-      "no": "Finn ordet for ikke i boblene, og skriv det av."
+      "no": "Finn ordet for ikke i boblene, og skriv det av.",
+      "fi": "Miten sanotaan minä? Ympyröi sana."
     },
     "2": {
       "en": "Find the word for not in all four bubbles.",
-      "no": "Finn ordet for ikke hos alle fire."
+      "no": "Finn ordet for ikke hos alle fire.",
+      "fi": "Mie ja sie, mää ja sää: etsi parit."
     },
     "3": {
       "en": "Ask three people and write what you hear.",
-      "no": "Spør tre personer, og skriv det du hører."
+      "no": "Spør tre personer, og skriv det du hører.",
+      "fi": "Tutki, miten ihmiset puhuvat."
     }
   },
   "G2-183": {
@@ -42364,6 +42565,174 @@
       "sv": "Läs orden i bokstavsordning. Säg vad varje bild heter.",
       "da": "Læs ordene i alfabetisk rækkefølge. Sig, hvad hvert billede hedder.",
       "no": "Les ordene i alfabetisk rekkefølge. Si hva hvert bilde heter."
+    }
+  },
+  "G2-003": {
+    "1": {
+      "en": "Read the rule. Draw a line at every syllable border.",
+      "fi": "Lue sääntö ja piirrä viivat tavurajoihin."
+    },
+    "2": {
+      "en": "Read the rule. Draw a line at every syllable border.",
+      "fi": "Käytä kahta sääntöä ja laske tavut."
+    },
+    "3": {
+      "en": "Read the rule. Draw a line at every syllable border.",
+      "fi": "Käytä kolmea sääntöä ja korjaa virheet."
+    }
+  },
+  "G2-004": {
+    "1": {
+      "en": "Find the parts of the long word and read it.",
+      "fi": "Etsi sanan kaksi osaa ja lue sana."
+    },
+    "2": {
+      "en": "Find the parts of the long word and read it.",
+      "fi": "Etsi pitkän sanan kolme osaa."
+    },
+    "3": {
+      "en": "Find the parts of the long word and read it.",
+      "fi": "Pura hirviösana ja rakenna oma."
+    }
+  },
+  "G2-005": {
+    "1": {
+      "en": "Which letters are missing? Circle nk or ng.",
+      "fi": "Kumpi puuttuu? Ympyröi nk tai ng."
+    },
+    "2": {
+      "en": "Which letters are missing? Circle nk or ng.",
+      "fi": "Kirjoita puuttuvat kirjaimet: yksi ja monta."
+    },
+    "3": {
+      "en": "Which letters are missing? Circle nk or ng.",
+      "fi": "Kirjoita nk tai ng virkkeisiin."
+    }
+  },
+  "G2-006": {
+    "1": {
+      "en": "Which ending is right? Circle it.",
+      "fi": "Lue sääntö. Kumpi pääte on oikein?"
+    },
+    "2": {
+      "en": "Which ending is right? Circle it.",
+      "fi": "Kirjoita sanoihin oikea pääte."
+    },
+    "3": {
+      "en": "Which ending is right? Circle it.",
+      "fi": "Kirjoita ja korjaa päätteet, myös yhdyssanoissa."
+    }
+  },
+  "G2-007": {
+    "1": {
+      "en": "Choose cards and write a fairy tale.",
+      "fi": "Valitse kortit. Piirrä ja kirjoita satu."
+    },
+    "2": {
+      "en": "Choose cards and write a fairy tale.",
+      "fi": "Valitse kortit ja kirjoita satu alkujen avulla."
+    },
+    "3": {
+      "en": "Choose cards and write a fairy tale.",
+      "fi": "Suunnittele ja kirjoita satu, jossa puhutaan."
+    }
+  },
+  "G2-008": {
+    "1": {
+      "en": "Read the tongue twister and find the sound that returns.",
+      "fi": "Mikä kirjain palaa usein? Lue ja sano."
+    },
+    "2": {
+      "en": "Read the tongue twister and find the sound that returns.",
+      "fi": "Montako kertaa kirjain on? Laske."
+    },
+    "3": {
+      "en": "Read the tongue twister and find the sound that returns.",
+      "fi": "Laske ja keksi oma kiusankappale."
+    }
+  },
+  "G2-009": {
+    "1": {
+      "en": "What is missing? Write the message.",
+      "fi": "Mikä viestistä puuttuu?"
+    },
+    "2": {
+      "en": "What is missing? Write the message.",
+      "fi": "Kirjoita puuttuva asia viestiin."
+    },
+    "3": {
+      "en": "What is missing? Write the message.",
+      "fi": "Kirjoita kolme viestiä."
+    }
+  },
+  "G2-010": {
+    "1": {
+      "en": "Find the keys and type the lines.",
+      "fi": "Väritä näppäimet ja naputa rivit."
+    },
+    "2": {
+      "en": "Find the keys and type the lines.",
+      "fi": "Mistä löydät merkit? Kirjoita viesti."
+    },
+    "3": {
+      "en": "Find the keys and type the lines.",
+      "fi": "Mitä kirjoittaja unohti painaa?"
+    }
+  },
+  "G2-011": {
+    "1": {
+      "en": "Which languages can you find?",
+      "fi": "Mikä teksti on suomea?"
+    },
+    "2": {
+      "en": "Which languages can you find?",
+      "fi": "Yhdistä kyltit ja tervehdykset."
+    },
+    "3": {
+      "en": "Which languages can you find?",
+      "fi": "Lue teksti ja tee kielikysely."
+    }
+  },
+  "G2-012": {
+    "1": {
+      "en": "Plan the pictures and the sounds.",
+      "fi": "Mikä ääni sopii? Tee kolmen kuvan tarina."
+    },
+    "2": {
+      "en": "Plan the pictures and the sounds.",
+      "fi": "Suunnittele neljä kuvaa ja äänet."
+    },
+    "3": {
+      "en": "Plan the pictures and the sounds.",
+      "fi": "Suunnittele kuuden kuvan tarina."
+    }
+  },
+  "G2-013": {
+    "1": {
+      "en": "Talk about the film.",
+      "fi": "Piirrä päähenkilö ja hänen ilmeensä."
+    },
+    "2": {
+      "en": "Talk about the film.",
+      "fi": "Kerro elokuvasta ja mielipiteesi."
+    },
+    "3": {
+      "en": "Talk about the film.",
+      "fi": "Vertaa elokuvaa ja kirjaa."
+    }
+  },
+  "G2-014": {
+    "1": {
+      "en": "Read the rules and play.",
+      "fi": "Järjestä pelin säännöt ja pelaa."
+    },
+    "2": {
+      "en": "Read the rules and play.",
+      "fi": "Mihin pääset? Mikä sääntö puuttuu?"
+    },
+    "3": {
+      "en": "Read the rules and play.",
+      "fi": "Tee oma peli ja kirjoita säännöt."
     }
   }
 }

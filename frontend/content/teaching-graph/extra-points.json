@@ -12708,6 +12708,90 @@
    "strand": "Speaking and Listening",
    "code": "READINESS:is-it-true-in-media",
    "skill": "Decide whether a picture, a video or an advertisement shows something true or made up, and know whom to ask"
+  },
+  {
+   "tp": "2:syllable-rules",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:syllable-rules",
+   "skill": "Divide Finnish words into syllables with three rules and write long words in syllables"
+  },
+  {
+   "tp": "2:word-monsters",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:word-monsters",
+   "skill": "Read and build very long Finnish words part by part and draw what they mean"
+  },
+  {
+   "tp": "2:nk-to-ng",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:nk-to-ng",
+   "skill": "Write nk and ng when the form of a Finnish word changes: kenkä, kengät"
+  },
+  {
+   "tp": "2:vowel-harmony",
+   "grade": "2",
+   "strand": "Foundational Skills",
+   "code": "READINESS:vowel-harmony",
+   "skill": "Choose the ending with a or ä by the vowels of the Finnish word: talossa, kylässä"
+  },
+  {
+   "tp": "2:write-short-fairy-tale",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:write-short-fairy-tale",
+   "skill": "Plan and write a short fairy tale with a hero, a problem, a helper and an ending"
+  },
+  {
+   "tp": "2:tongue-twisters",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:tongue-twisters",
+   "skill": "Read tongue twisters slowly and faster, find the sound that repeats and make a new one"
+  },
+  {
+   "tp": "2:short-message",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:short-message",
+   "skill": "Write a short, polite message that tells who, where and when"
+  },
+  {
+   "tp": "2:typing-fluency",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:typing-fluency",
+   "skill": "Use both hands, capital letters and marks on the Finnish keyboard and correct what was typed"
+  },
+  {
+   "tp": "2:languages-around-us",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:languages-around-us",
+   "skill": "Notice the languages of the neighbourhood, greet in some of them and make a small survey"
+  },
+  {
+   "tp": "2:digital-story",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:digital-story",
+   "skill": "Plan the pictures, lines and sounds of a small digital story and ask for permission to film"
+  },
+  {
+   "tp": "2:talk-about-a-film",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:talk-about-a-film",
+   "skill": "Talk about a film before and after watching, give an opinion with a reason and compare it with a book"
+  },
+  {
+   "tp": "2:game-rules",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:game-rules",
+   "skill": "Read and follow the rules of a board game and write clear rules for a game of your own"
   }
  ]
 }

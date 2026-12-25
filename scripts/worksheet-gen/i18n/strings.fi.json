@@ -4216,7 +4216,7 @@
   },
   "G1-501": {
     "title": "Lause vai ei?",
-    "instruction": "Lue jokainen sanaryhmä. Ympyröi väkänen, jos se on kokonainen lause. Ympyröi risti, jos se ei ole."
+    "instruction": "Lue jokainen sanaryhmä. Onko se kokonainen lause? Ympyröi O (oikein), jos on, tai V (väärin), jos ei ole."
   },
   "G1-502": {
     "title": "Lauseen puolikkaat",
@@ -4232,7 +4232,7 @@
   },
   "G1-505": {
     "title": "Oikein vai väärin?",
-    "instruction": "Lue kertomus. Lue sitten jokainen kysymys ja sen vastaus. Ympyröi väkänen, jos vastaus on oikein. Ympyröi risti, jos se on väärin."
+    "instruction": "Lue kertomus. Lue sitten jokainen kysymys ja sen vastaus. Onko vastaus oikein vai väärin? Ympyröi O (oikein) tai V (väärin)."
   },
   "G2-488": {
     "title": "Mikä otsikko sopii?",
@@ -5819,5 +5819,376 @@
   "K-951": {
     "title": "Valitsen kirjan kirjastosta",
     "instruction": "Onko tämä hyvä tapa kirjastossa? Väritä kyllä tai ei."
+  },
+  "G1-594": {
+    "title": "Ja, mutta, koska, joten: yhdistä virkkeet",
+    "instruction": "Mikä sana sopii virkkeeseen? Ympyröi se.",
+    "printTitle": "Ja, mutta, koska, joten: yhdistä virkkeet"
+  },
+  "G1-890": {
+    "title": "Opi etsimään tietosivulta",
+    "instruction": "Etsi sivulta otsikko, linkki ja video."
+  },
+  "G2-001": {
+    "title": "Yhteen vai erikseen: isoäiti vai iso äiti",
+    "instruction": "Kumpi on oikein? Piirrä molemmat.",
+    "printTitle": "Yhteen vai erikseen: isoäiti vai iso äiti"
+  },
+  "G2-003": {
+    "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+    "instruction": "Lue sääntö ja piirrä viivat tavurajoihin.",
+    "printTitle": "Tavutuksen säännöt: mistä sana jaetaan?"
+  },
+  "G2-004": {
+    "title": "Sanahirviö: lue pitkä sana osissa",
+    "instruction": "Etsi sanan kaksi osaa ja lue sana.",
+    "printTitle": "Sanahirviö: lue pitkä sana osissa"
+  },
+  "G2-005": {
+    "title": "Kenkä ja kengät: nk vai ng?",
+    "instruction": "Kumpi puuttuu? Ympyröi nk tai ng."
+  },
+  "G2-006": {
+    "title": "Talossa ja kylässä: a vai ä päätteessä?",
+    "instruction": "Lue sääntö. Kumpi pääte on oikein?",
+    "printTitle": "Talossa ja kylässä: a vai ä päätteessä?"
+  },
+  "G2-007": {
+    "title": "Kirjoitan oman sadun",
+    "instruction": "Valitse kortit. Piirrä ja kirjoita satu."
+  },
+  "G2-008": {
+    "title": "Vesihiisi sihisi hississä: kiusankappaleet",
+    "instruction": "Mikä kirjain palaa usein? Lue ja sano.",
+    "printTitle": "Vesihiisi sihisi hississä: kiusankappaleet"
+  },
+  "G2-009": {
+    "title": "Viesti: kuka, missä ja milloin?",
+    "instruction": "Mikä viestistä puuttuu?",
+    "printTitle": "Viesti: kuka, missä ja milloin?"
+  },
+  "G2-010": {
+    "title": "Kymmenen sormea: isot kirjaimet ja merkit",
+    "instruction": "Väritä näppäimet ja naputa rivit.",
+    "printTitle": "Kymmenen sormea: isot kirjaimet ja merkit"
+  },
+  "G2-011": {
+    "title": "Kieliä ympärilläni",
+    "instruction": "Mikä teksti on suomea?"
+  },
+  "G2-012": {
+    "title": "Digitarina: suunnittele kuvat ja äänet",
+    "instruction": "Mikä ääni sopii? Tee kolmen kuvan tarina.",
+    "printTitle": "Digitarina: suunnittele kuvat ja äänet"
+  },
+  "G2-013": {
+    "title": "Elokuva: ennen ja jälkeen",
+    "instruction": "Piirrä päähenkilö ja hänen ilmeensä."
+  },
+  "G2-014": {
+    "title": "Pelin säännöt: lue, pelaa ja kirjoita",
+    "instruction": "Järjestä pelin säännöt ja pelaa.",
+    "printTitle": "Pelin säännöt: lue, pelaa ja kirjoita"
+  },
+  "G2-180": {
+    "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+    "instruction": "Kuuntele ja kirjoita puuttuva sana.",
+    "printTitle": "Virkesanelu: kuuntele, kirjoita ja tarkista"
+  },
+  "G2-181": {
+    "title": "Sama asia, eri sanat: mitä sanat tekevät?",
+    "instruction": "Etsi sama asia ystävällisemmin sanottuna.",
+    "printTitle": "Sama asia, eri sanat: mitä sanat tekevät?"
+  },
+  "G2-182": {
+    "title": "Sama asia eri murteilla",
+    "instruction": "Miten sanotaan minä? Ympyröi sana."
+  },
+  "G2-642": {
+    "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+    "instruction": "Lue, muista, peitä ja kirjoita.",
+    "printTitle": "Jäljennä virheettä: lue, muista, peitä, kirjoita"
+  },
+  "G2-654": {
+    "title": "Lukupari: luemme yhdessä",
+    "instruction": "Lukekaa kaksi riviä kumpikin ja vaihtakaa."
+  },
+  "G2-656": {
+    "title": "Kuuntelutehtävä: kuuntele tarkasti",
+    "instruction": "Kuuntele tarina ja ympyröi vastaukset.",
+    "printTitle": "Kuuntelutehtävä: kuuntele tarkasti"
+  },
+  "G2-657": {
+    "title": "Ryhmän roolit: kuka tekee mitä?",
+    "instruction": "Lukekaa roolikortit. Kuka sanoo näin?",
+    "printTitle": "Ryhmän roolit: kuka tekee mitä?"
+  },
+  "G2-658": {
+    "title": "Sama lause, eri ääni",
+    "instruction": "Kovaa, hiljaa, nopeasti vai hitaasti?"
+  },
+  "G2-659": {
+    "title": "Pyydän ystävällisesti ja selvästi",
+    "instruction": "Mikä pyyntö on ystävällinen ja selvä?",
+    "printTitle": "Pyydän ystävällisesti ja selvästi"
+  },
+  "G2-661": {
+    "title": "Tee juliste eläimestä",
+    "instruction": "Mitä julisteeseen kuuluu?"
+  },
+  "G2-663": {
+    "title": "Käymme kirjastossa",
+    "instruction": "Mitä hyllyssä on? Etsi pari."
+  },
+  "G2-665": {
+    "title": "Lukupäiväkirja: mitä luin ja ajattelin",
+    "instruction": "Lue malli ja täytä oma sivusi.",
+    "printTitle": "Lukupäiväkirja: mitä luin ja ajattelin"
+  },
+  "G2-666": {
+    "title": "Olipa kerran: mistä tunnistan sadun?",
+    "instruction": "Lue satu. Löytyvätkö sadun tuntomerkit?",
+    "printTitle": "Olipa kerran: mistä tunnistan sadun?"
+  },
+  "G2-672": {
+    "title": "Kirjoita kutsu: mitä, missä ja milloin",
+    "instruction": "Lue kutsu ja vastaa siihen.",
+    "printTitle": "Kirjoita kutsu: mitä, missä ja milloin"
+  },
+  "G2-673": {
+    "title": "Kirje ja kirjekuori",
+    "instruction": "Lue kirje ja vastaa siihen."
+  },
+  "G2-674": {
+    "title": "Runo, säe, säkeistö ja riimi",
+    "instruction": "Lue runo. Montako säettä ja säkeistöä?",
+    "printTitle": "Runo, säe, säkeistö ja riimi"
+  },
+  "G2-675": {
+    "title": "Lausun runon ulkoa",
+    "instruction": "Lue runo monta kertaa ja piirrä se."
+  },
+  "G2-703": {
+    "title": "Kuuletko pitkän vokaalin?",
+    "instruction": "Sano kuvan nimi. Ympyröi viiva tai piste."
+  },
+  "G2-704": {
+    "title": "M, n, r ja s: yksi vai kaksi?",
+    "instruction": "Kuinka monta kirjainta puuttuu? Ympyröi.",
+    "printTitle": "M, n, r ja s: yksi vai kaksi?"
+  },
+  "G2-706": {
+    "title": "Tili vai tilli? Kesto muuttaa sanan",
+    "instruction": "Lue parit. Kumpi sana sopii virkkeeseen?",
+    "printTitle": "Tili vai tilli? Kesto muuttaa sanan"
+  },
+  "G2-709": {
+    "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
+    "instruction": "Kuuntele ja kirjoita sanat ja virke.",
+    "printTitle": "Sanelu: lyhyitä ja pitkiä äänteitä"
+  },
+  "G2-710": {
+    "title": "Lukukaaret: lue sanat ryhminä",
+    "instruction": "Lue yksi kaari kerrallaan ja etsi vastaus tekstistä.",
+    "printTitle": "Lukukaaret: lue sanat ryhminä"
+  },
+  "G2-711": {
+    "title": "Ennen lukemista: mitä luulen, että tapahtuu?",
+    "instruction": "Lue alku. Mitä luulet, että tapahtuu?",
+    "printTitle": "Ennen lukemista: mitä luulen, että tapahtuu?"
+  },
+  "G2-712": {
+    "title": "Kun sana on vaikea",
+    "instruction": "Lue ja päättele, mitä alleviivatut sanat tarkoittavat."
+  },
+  "G2-713": {
+    "title": "Näen kuvia mielessäni: lue ja piirrä",
+    "instruction": "Lue ja piirrä kuva, jonka näet mielessäsi.",
+    "printTitle": "Näen kuvia mielessäni: lue ja piirrä"
+  },
+  "G2-714": {
+    "title": "Vastaus on tekstissä tai rivien välissä",
+    "instruction": "Lue teksti. Etsi vastaus riviltä tai päättele se.",
+    "printTitle": "Vastaus on tekstissä tai rivien välissä"
+  },
+  "G2-715": {
+    "title": "Kerro tärkein: kolme virkettä riittää",
+    "instruction": "Lue ja päätä, mihin kysymykseen virke vastaa.",
+    "printTitle": "Kerro tärkein: kolme virkettä riittää"
+  },
+  "G2-716": {
+    "title": "Kirjailija ja kuvittaja: kuka teki kirjan?",
+    "instruction": "Tutki kantta. Kuka kirjoitti, kuka piirsi?",
+    "printTitle": "Kirjailija ja kuvittaja: kuka teki kirjan?"
+  },
+  "G2-724": {
+    "title": "Yksi sana, kaksi merkitystä",
+    "instruction": "Mitä sana tarkoittaa? Ympyröi vastaus."
+  },
+  "G2-725": {
+    "title": "Piste, kysymysmerkki vai huutomerkki?",
+    "instruction": "Mikä merkki kuuluu virkkeen loppuun?",
+    "printTitle": "Piste, kysymysmerkki vai huutomerkki?"
+  },
+  "G2-726": {
+    "title": "Omar, Musti ja Tampere: nimet isolla",
+    "instruction": "Kumpi on oikein? Ympyröi se.",
+    "printTitle": "Omar, Musti ja Tampere: nimet isolla"
+  },
+  "G2-727": {
+    "title": "Ryhmäkeskustelu: jatka ja kysy lisää",
+    "instruction": "Mitä sanot keskustelussa? Etsi pari.",
+    "printTitle": "Ryhmäkeskustelu: jatka ja kysy lisää"
+  },
+  "G2-728": {
+    "title": "Kerron, mitä tapahtui",
+    "instruction": "Lue. Kuka, missä, milloin ja miten kävi?"
+  },
+  "G2-729": {
+    "title": "Puhekieli ja kirjakieli: mä oon, minä olen",
+    "instruction": "Miten sama asia kirjoitetaan?",
+    "printTitle": "Puhekieli ja kirjakieli: mä oon, minä olen"
+  },
+  "G2-730": {
+    "title": "Pidä esitys tukisanakorttien avulla",
+    "instruction": "Mihin korttiin tukisanat kuuluvat?",
+    "printTitle": "Pidä esitys tukisanakorttien avulla"
+  },
+  "G2-731": {
+    "title": "Kuuntele ja anna palaute",
+    "instruction": "Auttaako palaute puhujaa? Ympyröi."
+  },
+  "G2-732": {
+    "title": "Piirrä, mitä sanon",
+    "instruction": "Kuuntele ohjeet ja piirrä."
+  },
+  "G2-733": {
+    "title": "Tarinan alku, tapahtuma ja loppu",
+    "instruction": "Lue tarina. Mihin osaan virke kuuluu?",
+    "printTitle": "Tarinan alku, tapahtuma ja loppu"
+  },
+  "G2-734": {
+    "title": "Kuvaile henkilö",
+    "instruction": "Mikä näkyy päältä, mikä on luonnetta?"
+  },
+  "G2-735": {
+    "title": "Suunnittele tarina tarinakartalla",
+    "instruction": "Lue tarinakartta. Mihin ruutuun tämä kuuluu?",
+    "printTitle": "Suunnittele tarina tarinakartalla"
+  },
+  "G2-736": {
+    "title": "Kirjoita tarina kolmessa osassa",
+    "instruction": "Lue aloitus, piirrä ja kirjoita loppu.",
+    "printTitle": "Kirjoita tarina kolmessa osassa"
+  },
+  "G2-737": {
+    "title": "Lue ystävälle ja paranna tekstiä",
+    "instruction": "Kumpi on oikein? Lue tekstisi kaverille.",
+    "printTitle": "Lue ystävälle ja paranna tekstiä"
+  },
+  "G2-738": {
+    "title": "Sisällysluettelo ja hakemisto tietokirjassa",
+    "instruction": "Mille sivulle menet?",
+    "printTitle": "Sisällysluettelo ja hakemisto tietokirjassa"
+  },
+  "G2-739": {
+    "title": "Kirjoita tietoteksti eläimestä",
+    "instruction": "Minkä väliotsikon alle virke kuuluu?",
+    "printTitle": "Kirjoita tietoteksti eläimestä"
+  },
+  "G2-740": {
+    "title": "Lue ohje ja toimi sen mukaan",
+    "instruction": "Lue ohje ja tee työ."
+  },
+  "G2-741": {
+    "title": "Kirjoita ohje: ensin, sitten, lopuksi",
+    "instruction": "Mikä sana käskee? Järjestä vaiheet.",
+    "printTitle": "Kirjoita ohje: ensin, sitten, lopuksi"
+  },
+  "G2-763": {
+    "title": "Lue sama teksti kolme kertaa",
+    "instruction": "Lue lyhyt teksti kolme kertaa."
+  },
+  "G2-768": {
+    "title": "Runo soi: riimi, rytmi ja toisto",
+    "instruction": "Etsi säe, joka palaa. Taputa rytmi.",
+    "printTitle": "Runo soi: riimi, rytmi ja toisto"
+  },
+  "G2-874": {
+    "title": "Lukemisen keinot: ennen, aikana, jälkeen",
+    "instruction": "Arvaa, pysähdy ja kerro.",
+    "printTitle": "Lukemisen keinot: ennen, aikana, jälkeen"
+  },
+  "G2-879": {
+    "title": "Oma teksti esille: kirjoittaja ja kuvittaja",
+    "instruction": "Tee kirjalle kansi ja merkitse tekijät.",
+    "printTitle": "Oma teksti esille: kirjoittaja ja kuvittaja"
+  },
+  "G2-889": {
+    "title": "Sama satu kahdella tavalla",
+    "instruction": "Lue kaksi satua. Kummassa näin on: A vai B?"
+  },
+  "G2-892": {
+    "title": "Laajenna virkettä: missä, milloin, miten?",
+    "instruction": "Lue kortit ja kirjoita pitkä virke.",
+    "printTitle": "Laajenna virkettä: missä, milloin, miten?"
+  },
+  "G2-917": {
+    "title": "Oma tavoite: mitä opin seuraavaksi?",
+    "instruction": "Valitse yksi asia, jonka haluat oppia.",
+    "printTitle": "Oma tavoite: mitä opin seuraavaksi?"
+  },
+  "G2-919": {
+    "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti",
+    "instruction": "Mikä sivu on siisti? Kirjoita puhtaaksi.",
+    "printTitle": "Puhtaaksikirjoitus: siisti ja selkeä teksti"
+  },
+  "G2-920": {
+    "title": "Harjoitussanat ja parisanelu",
+    "instruction": "Mikä sana on oikein? Kirjoita sanat."
+  },
+  "G2-924": {
+    "title": "Saimaannorppa: lue, kirjoita, kerro",
+    "instruction": "Lue norpasta ja piirrä sen talvi.",
+    "printTitle": "Saimaannorppa: lue, kirjoita, kerro"
+  },
+  "G2-925": {
+    "title": "Mistä tieto löytyy? Neljä tietolähdettä",
+    "instruction": "Tietokirja, tietosivu, juliste vai asiantuntija?",
+    "printTitle": "Mistä tieto löytyy? Neljä tietolähdettä"
+  },
+  "G2-929": {
+    "title": "Kokeile kyniä ja tarkista käsialasi",
+    "instruction": "Kumpi on siisti? Kokeile kolmea kynää.",
+    "printTitle": "Kokeile kyniä ja tarkista käsialasi"
+  },
+  "G2-930": {
+    "title": "Lue eläytyen: tauko, vahva sana ja ääni",
+    "instruction": "Miten repliikki sanotaan?",
+    "printTitle": "Lue eläytyen: tauko, vahva sana ja ääni"
+  },
+  "G2-979": {
+    "title": "Eleet ja ilmeet kertovat",
+    "instruction": "Mitä ele kertoo? Ympyröi vastaus."
+  },
+  "G2-982": {
+    "title": "Näyttele hahmoa: ääni ja liike",
+    "instruction": "Kuka sanoo näin? Lue eri äänillä.",
+    "printTitle": "Näyttele hahmoa: ääni ja liike"
+  },
+  "G2-983": {
+    "title": "Millainen se on? Kuvaile tarkasti",
+    "instruction": "Lue kuvaus. Mikä se on?",
+    "printTitle": "Millainen se on? Kuvaile tarkasti"
+  },
+  "G3-445": {
+    "title": "Sana ei mahdu riville: tavuviiva",
+    "instruction": "Mikä sana on jaettu oikein? Ympyröi se.",
+    "printTitle": "Sana ei mahdu riville: tavuviiva"
+  },
+  "G3-449": {
+    "title": "Yhdyssanan viimeinen osa kertoo, mikä se on",
+    "instruction": "Mikä se on? Ympyröi viimeinen osa.",
+    "printTitle": "Yhdyssanan viimeinen osa kertoo, mikä se on"
   }
 }

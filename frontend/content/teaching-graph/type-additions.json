@@ -2509,6 +2509,18 @@
   "G3-197": "3:block-program-repeat",
   "K-169": "K:type-my-name",
   "K-170": "K:finger-rhymes",
-  "K-171": "K:is-it-true-in-media"
+  "K-171": "K:is-it-true-in-media",
+  "G2-003": "2:syllable-rules",
+  "G2-004": "2:word-monsters",
+  "G2-005": "2:nk-to-ng",
+  "G2-006": "2:vowel-harmony",
+  "G2-007": "2:write-short-fairy-tale",
+  "G2-008": "2:tongue-twisters",
+  "G2-009": "2:short-message",
+  "G2-010": "2:typing-fluency",
+  "G2-011": "2:languages-around-us",
+  "G2-012": "2:digital-story",
+  "G2-013": "2:talk-about-a-film",
+  "G2-014": "2:game-rules"
  }
 }

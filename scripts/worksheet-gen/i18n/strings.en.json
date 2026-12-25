@@ -14105,5 +14105,53 @@
   "K-171": {
     "title": "Is It True? Picture, Video and Advert (Finnish)",
     "instruction": "Is it true, made up or an advert? Colour the ring."
+  },
+  "G2-003": {
+    "title": "Finnish Syllable Rules: Where Does the Word Divide?",
+    "instruction": "Read the rule. Draw a line at every syllable border."
+  },
+  "G2-004": {
+    "title": "Word Monsters: Read a Long Word in Parts",
+    "instruction": "Find the parts of the long word and read it."
+  },
+  "G2-005": {
+    "title": "Finnish nk or ng: kenkä and kengät",
+    "instruction": "Which letters are missing? Circle nk or ng."
+  },
+  "G2-006": {
+    "title": "Finnish Vowel Harmony: -ssa or -ssä?",
+    "instruction": "Which ending is right? Circle it."
+  },
+  "G2-007": {
+    "title": "I Write My Own Fairy Tale (Finnish)",
+    "instruction": "Choose cards and write a fairy tale."
+  },
+  "G2-008": {
+    "title": "Finnish Tongue Twisters",
+    "instruction": "Read the tongue twister and find the sound that returns."
+  },
+  "G2-009": {
+    "title": "A Short Message: Who, Where and When? (Finnish)",
+    "instruction": "What is missing? Write the message."
+  },
+  "G2-010": {
+    "title": "Ten Fingers: Capitals and Signs on the Keyboard (Finnish)",
+    "instruction": "Find the keys and type the lines."
+  },
+  "G2-011": {
+    "title": "Languages Around Me (Finnish)",
+    "instruction": "Which languages can you find?"
+  },
+  "G2-012": {
+    "title": "A Digital Story: Plan Pictures and Sound (Finnish)",
+    "instruction": "Plan the pictures and the sounds."
+  },
+  "G2-013": {
+    "title": "A Film: Before and After Watching (Finnish)",
+    "instruction": "Talk about the film."
+  },
+  "G2-014": {
+    "title": "The Rules of a Game: Read, Play and Write (Finnish)",
+    "instruction": "Read the rules and play."
   }
 }

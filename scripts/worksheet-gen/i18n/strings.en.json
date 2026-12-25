@@ -14237,5 +14237,21 @@
   "G2-047": {
     "title": "Perch, Pike and Vendace: Fish from Lake to Plate (Finnish)",
     "instruction": "Which fish is it? Match. Write the letters. Number the way of the fish."
+  },
+  "G2-124": {
+    "title": "A good question: how can we know? (Finnish)",
+    "instruction": "Do I measure, ask or think it over? Tick. Write two answers."
+  },
+  "G2-125": {
+    "title": "Promise and trust (Finnish)",
+    "instruction": "What can you do? Tick. Which promise is not good? Circle. Write."
+  },
+  "G2-126": {
+    "title": "Christening, confirmation, wedding and funeral (Finnish)",
+    "instruction": "Which feast? Match. With or without the church? Tick."
+  },
+  "G2-127": {
+    "title": "Finnish and Swedish: two national languages (Finnish)",
+    "instruction": "Which language? Tick. Write the word in Finnish."
   }
 }

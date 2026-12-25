@@ -7313,5 +7313,171 @@
     "title": "Banaani, peruna ja ruis: mistä ruokani tulee?",
     "instruction": "Missä se kasvaa? Rastita. Mikä on oikein? Rastita.",
     "printTitle": "Banaani, peruna ja ruis: mistä ruokani tulee?"
+  },
+  "G1-025": {
+    "title": "Mooses ja pesah",
+    "instruction": "Lue kertomus. Numeroi virkkeet. Mistä se muistuttaa? Yhdistä."
+  },
+  "G2-027": {
+    "title": "Kun joku on kuollut: suru ja muistot",
+    "instruction": "Lue ja rastita. Mitä voi sanoa surevalle? Rastita. Kirjoita.",
+    "printTitle": "Kun joku on kuollut: suru ja muistot"
+  },
+  "G2-028": {
+    "title": "Pohjoismaat: liput ja pääkaupungit",
+    "instruction": "Kirjoita maa oikeaan kohtaan. Yhdistä maa ja pääkaupunki.",
+    "printTitle": "Pohjoismaat: liput ja pääkaupungit"
+  },
+  "G2-030": {
+    "title": "Abraham: yksi kertomus, kolme uskontoa",
+    "instruction": "Lue kertomus. Numeroi virkkeet. Sopiiko se kolmeen uskontoon? Ympyröi."
+  },
+  "G2-032": {
+    "title": "Kultainen sääntö",
+    "instruction": "Täydennä lauseet. Mitä teet, jos noudatat sääntöä? Rastita ja kirjoita."
+  },
+  "G2-033": {
+    "title": "Kansakoulu sata vuotta sitten",
+    "instruction": "Vain ennen, vain nyt vai molemmat? Rastita. Mieti ja rastita."
+  },
+  "G2-082": {
+    "title": "Toisen asemassa",
+    "instruction": "Katso samaa asiaa kahdesta suunnasta. Rastita. Kirjoita."
+  },
+  "G2-086": {
+    "title": "Saa uskoa ja saa olla uskomatta",
+    "instruction": "Onko se tietoa vai uskoa? Rastita. Mieti ja rastita."
+  },
+  "G2-124": {
+    "title": "Hyvä kysymys: mistä sen voi tietää?",
+    "instruction": "Mittaanko, kysynkö vai pohdinko? Rastita. Kirjoita kaksi vastausta.",
+    "printTitle": "Hyvä kysymys: mistä sen voi tietää?"
+  },
+  "G2-125": {
+    "title": "Lupaus ja luottamus",
+    "instruction": "Voiko niin luvata? Ympyröi. Mitä voi tehdä? Rastita. Kirjoita lupaus."
+  },
+  "G2-126": {
+    "title": "Kaste, rippijuhla, häät ja hautajaiset",
+    "instruction": "Mikä juhla on kyseessä? Rastita. Kirkossa vai ilman kirkkoa? Rastita."
+  },
+  "G2-127": {
+    "title": "Suomi ja ruotsi: kaksi kansalliskieltä",
+    "instruction": "Kumpaa kieltä sana on? Rastita. Kirjoita sana suomeksi.",
+    "printTitle": "Suomi ja ruotsi: kaksi kansalliskieltä"
+  },
+  "G2-138": {
+    "title": "Kun oikeuttani rikotaan: kenelle kerron?",
+    "instruction": "Mitä oikeutta rikotaan? Rastita. Kuka auttaa? Yhdistä.",
+    "printTitle": "Kun oikeuttani rikotaan: kenelle kerron?"
+  },
+  "G2-139": {
+    "title": "Koti 1960-luvulla",
+    "instruction": "Vain silloin, vain nyt vai silloin ja nyt? Rastita. Yhdistä esine ja virke."
+  },
+  "G2-142": {
+    "title": "Hindutemppeli ja buddhalainen temppeli",
+    "instruction": "Kumpaan temppeliin se kuuluu? Rastita. Mieti ja rastita."
+  },
+  "G2-143": {
+    "title": "Kuvioita moskeijassa ja puukirkossa",
+    "instruction": "Täydennä kuvion toinen puoli. Mikä kuviossa toistuu? Rastita."
+  },
+  "G2-144": {
+    "title": "Diwali: Rama ja Sita",
+    "instruction": "Lue kertomus. Numeroi virkkeet. Rastita."
+  },
+  "G2-413": {
+    "title": "Vapaa-aikani viikossa",
+    "instruction": "Lue ohjelma ja kellonajat. Laske ja rastita."
+  },
+  "G2-614": {
+    "title": "Minun mielipiteeni, sinun mielipiteesi: teemme luokkasopimuksen",
+    "instruction": "Onko se mielipide vai sääntö? Mikä auttaa? Rastita ja kirjoita."
+  },
+  "G2-615": {
+    "title": "Lait, jotka koskevat kaikkia",
+    "instruction": "Koskeeko se kaikkia vai vain omaa koulua? Rastita. Miksi? Rastita."
+  },
+  "G2-618": {
+    "title": "Miltä täällä näytti ennen?",
+    "instruction": "Vertaa kuvia. Mikä on muuttunut, mikä ei? Rastita ja kirjoita."
+  },
+  "G2-620": {
+    "title": "Valoa pimeään: syksyn ja talven juhlia",
+    "instruction": "Lue juhlista ja täydennä taulukko. Mieti ja rastita.",
+    "printTitle": "Valoa pimeään: syksyn ja talven juhlia"
+  },
+  "G2-625": {
+    "title": "Vanha valokuva kertoo",
+    "instruction": "Näkyykö se kuvasta? Ympyröi. Kirjoita kuvalle kysymys."
+  },
+  "G2-676": {
+    "title": "Viikkoraha: riittävätkö rahat?",
+    "instruction": "Laske, montako euroa puuttuu tai jää. Mieti ja rastita.",
+    "printTitle": "Viikkoraha: riittävätkö rahat?"
+  },
+  "G2-677": {
+    "title": "Mainosetsivät",
+    "instruction": "Lue mainos. Kertooko lause tietoa vai houkutteleeko se? Rastita."
+  },
+  "G2-747": {
+    "title": "Enemmistö päättää, entä muut?",
+    "instruction": "Laske äänet ja vertaa. Kirjoita. Mieti ja rastita."
+  },
+  "G2-748": {
+    "title": "Kaikki ovat yhtä arvokkaita",
+    "instruction": "Saavatko kaikki saman, vai saako joku apua? Rastita. Mitä teet? Rastita."
+  },
+  "G2-749": {
+    "title": "Suomen kartta: kotipaikkani ja naapurimaat",
+    "instruction": "Mikä kirjain kartalla on? Kirjoita. Mikä ilmansuunta? Rastita."
+  },
+  "G2-751": {
+    "title": "Kirkko, moskeija ja synagoga",
+    "instruction": "Täydennä taulukko. Mistä rakennuksesta kerrotaan? Rastita."
+  },
+  "G2-752": {
+    "title": "Kirkko vanhaan aikaan",
+    "instruction": "Lue kirkkomatkasta. Kirjoita puuttuvat sanat. Mieti ja rastita."
+  },
+  "G2-753": {
+    "title": "Luonnonmaisema ja kulttuurimaisema",
+    "instruction": "Mikä kohta kuvassa on? Kirjoita. Luonto vai ihminen? Rastita."
+  },
+  "G2-754": {
+    "title": "Markasta euroon: raha ennen ja nyt",
+    "instruction": "Lue rahan historiaa. Yhdistä ja rastita.",
+    "printTitle": "Markasta euroon: raha ennen ja nyt"
+  },
+  "G2-757": {
+    "title": "Kylätalkoot: kuka tekee mitäkin?",
+    "instruction": "Lue työlista ja vastaa. Mieti ja rastita.",
+    "printTitle": "Kylätalkoot: kuka tekee mitäkin?"
+  },
+  "G2-777": {
+    "title": "Lapsia eri puolilta maailmaa",
+    "instruction": "Lue teksti. Täydennä taulukko."
+  },
+  "G2-830": {
+    "title": "Laitteet ennen ja nyt",
+    "instruction": "Mikä on vanhin, mikä uusin? Numeroi. Mitä hyötyä siitä on? Rastita ja kirjoita."
+  },
+  "G2-835": {
+    "title": "Teen, myyn ja ostan",
+    "instruction": "Seuraa tuotteen matkaa. Numeroi. Tavara vai palvelu? Rastita. Kirjoita."
+  },
+  "G2-906": {
+    "title": "Luokan kirpputori",
+    "instruction": "Numeroi, mitä tehdään ensin. Laske, paljonko rahaa tulee. Rastita."
+  },
+  "G2-911": {
+    "title": "Ennen, nyt ja tulevaisuudessa",
+    "instruction": "Mistä ajasta virke kertoo? Rastita. Kirjoita aikasana."
+  },
+  "G2-912": {
+    "title": "Teemme aikajanan: yhden ihmisen elämä",
+    "instruction": "Katso aikajanaa. Laske iät ja välit. Kumpi väli on pidempi? Rastita.",
+    "printTitle": "Teemme aikajanan: yhden ihmisen elämä"
   }
 }

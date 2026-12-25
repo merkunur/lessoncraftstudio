@@ -188,6 +188,14 @@
      "line": "US.1-2.T4 US.1-2.S2 ET.1-2.T7"
     },
     {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "title": "Abraham: yksi kertomus, kolme uskontoa",
+     "line": "US.1-2.T4 US.1-2.S2"
+    },
+    {
      "point": "2:moses-and-pesach",
      "types": [
       "G1-025"
@@ -202,14 +210,6 @@
      ],
      "title": "Kuvioita moskeijassa ja puukirkossa",
      "line": "ET.1-2.T7"
-    },
-    {
-     "point": "2:abraham-three-religions",
-     "types": [
-      "G2-030"
-     ],
-     "title": "Abraham: yksi kertomus, kolme uskontoa",
-     "line": "US.1-2.T4 US.1-2.S2"
     },
     {
      "point": "2:local-church-long-ago",

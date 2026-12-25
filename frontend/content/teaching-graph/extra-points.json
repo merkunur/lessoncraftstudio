@@ -12939,6 +12939,34 @@
    "strand": "Science",
    "code": "READINESS:fish-of-the-lake",
    "skill": "Know three lake fish by their marks, name the parts of a fish and order its way to the plate"
+  },
+  {
+   "tp": "2:good-question",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:good-question",
+   "skill": "Tell questions that can be checked from questions to think about together, and give reasons"
+  },
+  {
+   "tp": "2:promise-and-trust",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:promise-and-trust",
+   "skill": "Explain what a promise is, what happens when it is kept or broken, and when a promise does not bind"
+  },
+  {
+   "tp": "2:feasts-of-life",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:feasts-of-life",
+   "skill": "Put the feasts of a human life in order and know a church and a non-church way to celebrate each"
+  },
+  {
+   "tp": "2:two-national-languages",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:two-national-languages",
+   "skill": "Know that Finland has two national languages and find both in signs and words"
   }
  ]
 }

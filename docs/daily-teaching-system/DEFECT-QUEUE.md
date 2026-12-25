@@ -73,3 +73,4 @@ One line per defect: language · page or picture · what is wrong · the correct
   - activity names in English capitals (2026-12-25; fi, 8 names, repaired at the source): fr about 16, es 14, it 12, da 12, nl 5, pt 43 names in `mini tools/*-activities.json` page_title, each in the session of its language (de = nouns, right).
   - all · G1-209, 219, 220, 221, 222 (fact family houses): a two-digit part touches the roof line; repair `roof()` in types/g1/G1-209-fact-families.js, pages in the end batch.
   - all except fi · G1-155 "Two Are Missing!": the instruction says "from each picture", but four pictures are offered and two are needed; say "from the right picture to each empty box; not all pictures are needed" (fi repaired 2026-12-25).
+  - fi (look in de, fr, nl, no, sv too) · G2-472 (money): the label "1 € 20 snt" is wider than its frame and touches the edge (rahalaskut-g2472, task 4); wider frame or smaller type for euro-and-cent labels.

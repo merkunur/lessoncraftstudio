@@ -2,15 +2,13 @@
 
 ## START HERE (2026-12-24, after round 23: ENGLISH, GERMAN, SWEDISH, FRENCH, NORWEGIAN and DUTCH are complete; FINNISH is next) — replace this section at the end of every step; never stack notes
 
-**PAUSE (since 25 December 2026, ~04:55; state of 07:20). The operator: "my weekly limit is about to end. Let the active agents complete their tasks but don't launch any new agent until I tell you." So: NO new agent and no finished agent woken up until the operator says so.** Running log with every id and open point: `lcs-stage-d/stage-p/publish/AGENTS-FI.md` (read its last 25 lines first).
-- LIVE: readers 300; maths and language pages of all bands; nature pages of esiopetus, 2. and 3. luokka; social pages of 2. and 3. luokka; theme pages of varhaiskasvatus.
-- BUILT, NOT REVIEWED, not live: pages fi-world-1 (yrf, 93 types), fi-world-ky (yrn, 49 types); lesson plans fi-units-math-2, fi-units-lit-1 (their UNITS-DUMP.md + PLACE.txt).
-- Still working at 07:20: fi-units-math-1, fi-units-math-3 (first version, then review), fi-defects (building the renewal, LEAD.md has the order).
-- Publishing by itself: `publish/ren/cntpub.sh` (counting pages; en, it done; nl de sv fr da es no pt follow). Afterwards per language: server `chain.sh "2026-12-25 04:09:50" <loc>` twice (second pass 0), stale.js, prune-superseded-versions.js, `after-lang.sh`.
-- NEXT WITHOUT AGENTS: a site release (print-only marks in interactive-level-set-types.ts, points, order, crosswalks, assets; about 150 new pages are offered as screen exercises until then), when no publishing runs.
-- NEXT WITH AGENTS: one reviewer + one fix round each for world-1, world-ky and the four unit batches; PLACE order: units-math-1 first, then math-2, math-3, lit-1; then the lanes units-math-k, units-lit-2, -3, -k, ymparistooppi/social of all bands, varhaiskasvatus themes (`stage-p/briefs/FI-UNITS.md`).
-- Main folder holds uncommitted work (crosswalks, order, points, print-only marks, fi-defects sources): do not reset it.
-- Finnish batches yra, yrb, yrc, yrd, yrg, yri, yrl, yrm and the readers say "Made with" in English at the foot: DEFECT-QUEUE, renewed at the end.
+**ONE AGENT AT A TIME (since 25 December 2026). The operator: "you can launch one agent at a time until I write my weekly limit has been reset." A new agent or one woken up with SendMessage counts; only the operator's own message lifts it (then up to 12 until 3 January).** Running log with every id and open point: `lcs-stage-d/stage-p/publish/AGENTS-FI.md` (read its last 25 lines first).
+- LIVE: readers 300; maths and language pages of all bands; nature pages of esiopetus, 2. and 3. luokka; social pages of 2. and 3. luokka; theme pages of varhaiskasvatus. Every Finnish page of the defect list renewed (5,181), Finnish credit line on 8,353 pages, 9,556 titles and descriptions.
+- LESSON PLANS: maths 1. luokka in release 5deecea5f (13 units, checks, 41 substitute packs); maths 2. luokka placed in the main folder (15 units, checks building with `publish/place-rest2.sh`), goes out with the release after; maths 3. luokka in its fix round; then fi-units-lit-1 (review, fix, place).
+- How a unit batch is placed: its PLACE.txt; `publish/place-checks.sh`, `place-subs.sh` (weeks need `--reuse=5 --fresh`; page-pictures.js again AFTER assemble), `checks-live.js fi`, `clash-all.js fi` = 0, guides, year plan, screen forms, `screen-pictures.js --pack`, then after the release `upload-teacher-files.sh fi`, `upload-check-screens.sh fi`, `build-looks.js --loc=fi` + `upload-looks.sh fi`.
+- BUILT, NOT REVIEWED, not live: pages fi-world-1 (yrf, 93 types), fi-world-ky (yrn, 49 types). Their ten new teaching points and types are in the main folder only; `publish/strip-held.js` takes them out of a release copy.
+- THEN: units-math-k, units-lit-2, -3, -k, ymparistooppi/social of all bands, varhaiskasvatus themes (`stage-p/briefs/FI-UNITS.md`), owed objectives (`stage-p/fi/crosswalk/OWED.md` B), 11.8 texts, checklist pages.
+- Main folder holds uncommitted work (held points in order, points, crosswalks; the two unreviewed page batches): do not reset it.
 
 **First, every session: `ssh root@65.108.5.250 cat /var/lib/lcs-seo/latest.txt`. An open SEO fault is repaired before other work (it blocks releases after two days).**
 

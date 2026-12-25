@@ -3209,6 +3209,13 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: a half-written word bank stopped every lane from loading Finnish pages: a missing picture may only fail when its page is built. Agents share one scratchpad and clear it: tools of the lead live in `stage-p/publish/`.
 - One batch into a release: `stage-p/publish/mkbatch.js` (own files whole, of the shared files only the entries of its types), then `loadtest.js`.
 
+## 2026-12-25 (4): Finnish live pages renewed; first Finnish lesson plans
+
+- **Live pages:** 5,181 Finnish pages with a corrected source and 8,353 pages with the Finnish credit line renewed in place, 0 failures; 9,556 titles and descriptions corrected; 2,118 counting pages in 11 languages; 87 more Finnish pages (fact family roof, two picture faults). Replaced versions deleted (Finnish: 13.6 GB on the server, 13 GB on the PC).
+- **Lesson plans maths 1. luokka:** 13 units, 78 lessons, 13 checks, 3 checks of the year, 2 placement checks, 41 substitute packs, guides, year plan, screen forms (146 of 154 parts). One review (13 must, 44 should), one fix round. **2. luokka:** 15 units, 77 lessons, reviewed (22 must, 53 should), fixed, placed.
+- **Found by the reviews, again and again:** notes that name something THIS copy does not show; version A and B not equally hard (an exchange, a passed full hour in one form only); board examples that are the sheet's own first task; a substitute text that announces a harder sheet the pack does not hold.
+- **Traps:** `restore-update-identity.js` puts the old head back on renewed pages: run the head list after it, never before; a head list older than a renewal must not run again (`/root/heads-old`). `notes/apply.js` rewrites the points of ALL languages from the note files: a correction made only in the points file is lost (English "gray"). `page-pictures.js` reads the packs, so it runs after `assemble.js`. A long word for "total" was cut in the class overview of the year checks. `prune-superseded-versions.js` now reads file names with a copy key.
+
 ## 2026-12-25 (3): Finnish pages of all subjects but 1. luokka nature/society and esiopetus society; pause
 
 - Live since the entry below: language 1. and 3. luokka (1,125 + 1,635), nature 2. luokka (1,020), 3. luokka (1,335), esiopetus (870), social 2. luokka (585), 3. luokka (705), themes for ages 3 to 5 (315). Each read by one native reviewer, one fix round, samples read by the lead.

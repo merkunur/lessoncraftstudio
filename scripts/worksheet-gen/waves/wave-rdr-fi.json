@@ -1,0 +1,3384 @@
+{
+ "id": "wave-rdr-fi",
+ "_note": "Minikirjat (Daily Teaching System, Part 8): the Finnish series, all 300 books, batches 1 to 5 of 2026-12-24 and 25: tavutetut minikirjat (vaihe 2 to 14) and kuvalliset minikirjat (taso A to C), their versions to colour (where every picture has its line-art twin), and the Lue ja juttele page of every book. Lesson pages: not for search engines. The books a child reads carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "fi"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "iso-susi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ali-ja-lelu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lila-osaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumi-sulaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "oma-nimi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elsan-uni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aino-ui",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mato-ja-lintu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "raisa-maalaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kani-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aki-ja-keksi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aiti-katso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paavo-ja-pipo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vauva-nauraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulu-alkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juho-hiihtaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiiri-ja-juusto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maija-ja-sieni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyry-ja-lyhty",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kylma-loyly",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vaino-loytaa-koyden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummon-pulla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-ja-hissi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hassu-kello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-ja-pallo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soi-kakun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hattu-lentaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "orava-ja-omena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lapanen-hukassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sateella-metsassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haluan-koiran",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vihrea-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pimea-metsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyhja-rengas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kengat-hukassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuningas-nukkuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kilpikonna-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muurahaisen-matka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "perunoita-maasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "susi-ja-aasi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "iso-lasi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elo-ja-iso-sali",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "limu-ja-lima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "selma-meloo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mila-ei-ole-elsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tomi-ei-saa-unta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "musta-muta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "omar-ja-oma-rata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-on-marka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-se-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesa-ja-keinu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "veera-ei-pelkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pilvi-ja-vene",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "musti-ja-sauva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juna-lahtee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tuomo-tuo-puita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hilja-ja-pieni-hai",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvaa-yota-eevi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "taysi-syli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "poyta-on-tyhja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emma-ja-pollo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tallin-uusi-varsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nallen-korva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kukko-ja-kettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ukki-ja-auto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mikko-hyppaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nelli-ja-hevonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "samira-luistelee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "makkara-ja-lokki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "korkea-torni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "olen-kipea",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "etana-haluaa-kotiin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hanki-kantaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aurinko-heraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lanka-ja-kangas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mansikoita-kaikille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sammakoiden-laulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "avaimia-etsimassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussi-ei-tule",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "robotti-ei-tottele",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sofian-farkut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gorilla-ja-banaani",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pizza-palaa-uunissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "daniel-ja-fagotti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tontun-lahja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "traktori-jumissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kolme-porkkanaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "prinssi-ja-sammakko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lamppu-sammuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kynttilat-poydalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumiukon-nena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "polkupyora-lainassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jaakaapin-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "makuupussi-metsassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sadetakki-ja-saappaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesamokin-salaisuus",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "metsan-elaimet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "otan-omenan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nalle-on-rakas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ulos-lumeen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aamupala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naen-linnun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rannalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jarvella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "marjat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-kaikki-ovat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-menee-lujaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "olen-iloinen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaikki-reppuun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "iltapesu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eeva-kalassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "joulu-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siilin-talvi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siemen-ja-kukka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-valvoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paasiainen-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saunailta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "silma-suu-ja-mina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-on-iso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-olen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ruusu-ja-muut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-ruoka-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nyt-uidaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-koulurepussa-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soittaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-saa-olla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suu-auki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-tulee-syomaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-ukki-neuloo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-puussa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenelle-kakku-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sataa-sataa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussilla-kouluun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auto-nakee-minut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenella-on-kylma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lentava-lettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-sen-nimi-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "raitiovaunulla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "torilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "parturissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lehtia-kasaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "voikukka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matonpesu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luistelemaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naapurin-koira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ruisleipa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vintilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sateenkaari",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "perhonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hamahakki-ammeessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pieni-teltta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyora-on-rikki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maalaamme-metsan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahtitaivas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soitamme-yhdessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vappumunkit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laskiainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soi-rairuohon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "virpojat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mehilainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kasvaa-lammessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piparit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "terveydenhoitajalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-tama-menee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kalastajan-vene",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lasken-lampaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siskon-laksyt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eid-mubarak",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "heiluva-hammas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "palohalytys",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-latakossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ukkonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nuotiolla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvasti-peruna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paketti-saapuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muutto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummola-kaupungissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "oravan-varasto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumilinna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-pelkaa-dinoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvaa-vappua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksi-kynttilaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yo-ilman-pimeaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-sarvet-katosivat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kulki-pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "merella-kouluun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valo-merella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiihtopaiva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mista-reiat-tulivat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "millainen-saa-tanaan-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiljaa-kaislikossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kolme-tuttua-puuta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "apua-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koira-toissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopiva-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kun-vuori-heraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-sammutti-kuun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-rasti-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "varattu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yksi-paaskynen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kirja-minusta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vaarin-sata-lehmaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mie-olen-eero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "punainen-kuori",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksi-elamaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "karhun-vuosi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yo-teltassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jyvasta-leivaksi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "meren-jattilaiset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nosturi-ikkunan-takana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenen-poro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kettu-ja-karhu-kalassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rouva-nokka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lapasen-arvoitus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummin-uusi-pyora",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piikikas-vieras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minuutti-aikaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tulikettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kastelee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yokoulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puu-taynna-omenia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaupunki-neulasista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uusi-tulokas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "milloin-kone-laskeutuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "norpan-lumipesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-kuusesta-tuli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-jaalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pimea-talo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viela-monta-yota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-kylpyvesi-menee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yksi-mutteri-yli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuiskaaja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huu-huhuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yojuna-pohjoiseen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saunavuoro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "susi-suomessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puuroa-tuulesta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-lomalle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussi-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nelja-poikasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesa-keskella-talvea",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dinosaurus-koulun-pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unohdettu-kirkko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muhkun-vanha-takki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tanssi-nayttaa-tien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lainattu-maalivahti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "avain-vailla-lukkoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suksi-suossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sumussa-soi-trumpetti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulu-tulee-taloon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ilmapallo-joka-mittaa-saan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "joki-lahtee-merelle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-huutaa-pimeassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koodi-taululla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kala-roskista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nalle-vaarassa-repussa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-soittimessa-varisee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luu-autotallissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyora-ilman-polkimia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "herra-kolinen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-joka-kuunteli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aura-taivaalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "virhe-sivulla-yhdeksan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "savua-pellon-ylla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suo-nappaa-saappaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummin-salainen-paikka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kevat-kavelee-pohjoiseen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-antoi-jarvelle-nimen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "linna-jossa-asutaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tohtori-joka-kuunteli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yhdeksan-lukkoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valo-ilman-tulta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuusitoista-aamua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valaan-uusi-laulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vino-pikku-astia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "passi-muurilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unikeko-lentaa-mereen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulumatka-kasvaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahti-polven-korkeudella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viidakko-pakkasen-keskella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puoliksi-suolainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hissi-maan-sisaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuva-nurinpain",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "posti-yli-jaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juoksija-ja-kello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valot-pois",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matto-muistaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pulla-maailmalta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koysi-pitaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "keisarinnan-laiva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yovahdin-kauhu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kirje-amerikasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-seurasi-keta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bubi-tulee-peliin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lohen-portaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahti-joka-liikkuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksitoista-vastaan-yksitoista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laiva-kiipeaa-jaalle",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "metsan-elaimet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "otan-omenan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nalle-on-rakas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ulos-lumeen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-kaikki-ovat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "joulu-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "silma-suu-ja-mina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-on-iso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-olen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ruusu-ja-muut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-ruoka-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-koulurepussa-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soittaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-saa-olla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suu-auki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-ukki-neuloo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-puussa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenella-on-kylma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lentava-lettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-sen-nimi-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "torilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lehtia-kasaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matonpesu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vintilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sateenkaari",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "perhonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hamahakki-ammeessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pieni-teltta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyora-on-rikki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahtitaivas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soitamme-yhdessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laskiainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soi-rairuohon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "terveydenhoitajalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-tama-menee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siskon-laksyt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eid-mubarak",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "heiluva-hammas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "palohalytys",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ukkonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nuotiolla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvasti-peruna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paketti-saapuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muutto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummola-kaupungissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumilinna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-pelkaa-dinoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksi-kynttilaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yo-ilman-pimeaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kulki-pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "merella-kouluun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valo-merella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiihtopaiva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "millainen-saa-tanaan-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "apua-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koira-toissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopiva-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kun-vuori-heraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-sammutti-kuun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-rasti-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yksi-paaskynen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kirja-minusta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vaarin-sata-lehmaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kettu-ja-karhu-kalassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tulikettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yokoulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uusi-tulokas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "susi-suomessa",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "iso-susi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ali-ja-lelu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lila-osaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumi-sulaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "oma-nimi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elsan-uni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aino-ui",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mato-ja-lintu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "raisa-maalaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kani-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aki-ja-keksi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aiti-katso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paavo-ja-pipo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vauva-nauraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulu-alkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juho-hiihtaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiiri-ja-juusto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maija-ja-sieni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyry-ja-lyhty",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kylma-loyly",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vaino-loytaa-koyden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummon-pulla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-ja-hissi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hassu-kello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-ja-pallo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soi-kakun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hattu-lentaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "orava-ja-omena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lapanen-hukassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sateella-metsassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haluan-koiran",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vihrea-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pimea-metsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tyhja-rengas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kengat-hukassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuningas-nukkuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kilpikonna-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muurahaisen-matka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "perunoita-maasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "metsan-elaimet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "otan-omenan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nalle-on-rakas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ulos-lumeen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aamupala",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naen-linnun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rannalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jarvella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "marjat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-kaikki-ovat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-menee-lujaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "olen-iloinen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaikki-reppuun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "iltapesu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eeva-kalassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "joulu-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siilin-talvi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siemen-ja-kukka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-valvoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paasiainen-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saunailta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "susi-ja-aasi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "iso-lasi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "elo-ja-iso-sali",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "limu-ja-lima",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "selma-meloo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mila-ei-ole-elsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tomi-ei-saa-unta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "musta-muta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "omar-ja-oma-rata",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-on-marka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-se-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesa-ja-keinu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "veera-ei-pelkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pilvi-ja-vene",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "musti-ja-sauva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juna-lahtee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tuomo-tuo-puita",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hilja-ja-pieni-hai",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvaa-yota-eevi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "taysi-syli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "poyta-on-tyhja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "emma-ja-pollo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tallin-uusi-varsa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nallen-korva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kukko-ja-kettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ukki-ja-auto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mikko-hyppaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nelli-ja-hevonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "samira-luistelee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "makkara-ja-lokki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "korkea-torni",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "olen-kipea",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "etana-haluaa-kotiin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hanki-kantaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aurinko-heraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lanka-ja-kangas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mansikoita-kaikille",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sammakoiden-laulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "avaimia-etsimassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "silma-suu-ja-mina",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-on-iso",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-olen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ruusu-ja-muut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-ruoka-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nyt-uidaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-koulurepussa-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soittaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-saa-olla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suu-auki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-tulee-syomaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-ukki-neuloo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-puussa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenelle-kakku-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sataa-sataa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussilla-kouluun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auto-nakee-minut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenella-on-kylma",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lentava-lettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-sen-nimi-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussi-ei-tule",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "robotti-ei-tottele",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sofian-farkut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gorilla-ja-banaani",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pizza-palaa-uunissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "daniel-ja-fagotti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tontun-lahja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "traktori-jumissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kolme-porkkanaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "prinssi-ja-sammakko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lamppu-sammuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kynttilat-poydalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumiukon-nena",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "polkupyora-lainassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jaakaapin-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "makuupussi-metsassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sadetakki-ja-saappaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesamokin-salaisuus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "raitiovaunulla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "torilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "parturissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lehtia-kasaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "voikukka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matonpesu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luistelemaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "naapurin-koira",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ruisleipa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vintilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sateenkaari",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "perhonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hamahakki-ammeessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pieni-teltta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyora-on-rikki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "maalaamme-metsan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahtitaivas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soitamme-yhdessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vappumunkit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laskiainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-soi-rairuohon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "virpojat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mehilainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kasvaa-lammessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piparit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "terveydenhoitajalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-tama-menee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kalastajan-vene",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lasken-lampaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "siskon-laksyt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "haat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "eid-mubarak",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "heiluva-hammas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "palohalytys",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-latakossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ukkonen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nuotiolla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvasti-peruna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "paketti-saapuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muutto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummola-kaupungissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "oravan-varasto",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lumilinna",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-pelkaa-dinoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hyvaa-vappua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksi-kynttilaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yo-ilman-pimeaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-sarvet-katosivat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kulki-pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "merella-kouluun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valo-merella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiihtopaiva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mista-reiat-tulivat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "millainen-saa-tanaan-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hiljaa-kaislikossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kolme-tuttua-puuta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "apua-tulee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koira-toissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sopiva-ovi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kun-vuori-heraa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-sammutti-kuun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "missa-rasti-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "varattu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yksi-paaskynen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kirja-minusta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vaarin-sata-lehmaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mie-olen-eero",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "punainen-kuori",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksi-elamaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "karhun-vuosi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yo-teltassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jyvasta-leivaksi",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "meren-jattilaiset",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nosturi-ikkunan-takana",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kenen-poro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kettu-ja-karhu-kalassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rouva-nokka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lapasen-arvoitus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummin-uusi-pyora",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "piikikas-vieras",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minuutti-aikaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tulikettu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-kastelee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yokoulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puu-taynna-omenia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaupunki-neulasista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "uusi-tulokas",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "milloin-kone-laskeutuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "norpan-lumipesa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mita-kuusesta-tuli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pallo-jaalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pimea-talo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viela-monta-yota",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-kylpyvesi-menee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yksi-mutteri-yli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuiskaaja",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "huu-huhuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yojuna-pohjoiseen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "saunavuoro",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "susi-suomessa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puuroa-tuulesta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "minne-lomalle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bussi-karkaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nelja-poikasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kesa-keskella-talvea",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dinosaurus-koulun-pihalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unohdettu-kirkko",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "muhkun-vanha-takki",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tanssi-nayttaa-tien",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lainattu-maalivahti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "avain-vailla-lukkoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suksi-suossa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sumussa-soi-trumpetti",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulu-tulee-taloon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ilmapallo-joka-mittaa-saan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "joki-lahtee-merelle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-huutaa-pimeassa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koodi-taululla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kala-roskista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nalle-vaarassa-repussa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mika-soittimessa-varisee",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "luu-autotallissa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pyora-ilman-polkimia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "herra-kolinen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kissa-joka-kuunteli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "aura-taivaalla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "virhe-sivulla-yhdeksan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "savua-pellon-ylla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "suo-nappaa-saappaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mummin-salainen-paikka",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kevat-kavelee-pohjoiseen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-antoi-jarvelle-nimen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "linna-jossa-asutaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tohtori-joka-kuunteli",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yhdeksan-lukkoa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valo-ilman-tulta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuusitoista-aamua",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valaan-uusi-laulu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vino-pikku-astia",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "passi-muurilla",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "unikeko-lentaa-mereen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koulumatka-kasvaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahti-polven-korkeudella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "viidakko-pakkasen-keskella",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "puoliksi-suolainen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hissi-maan-sisaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuva-nurinpain",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "posti-yli-jaan",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "juoksija-ja-kello",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "valot-pois",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "matto-muistaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "pulla-maailmalta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "koysi-pitaa",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "keisarinnan-laiva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "yovahdin-kauhu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kirje-amerikasta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kuka-seurasi-keta",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bubi-tulee-peliin",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lohen-portaat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "tahti-joka-liikkuu",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kaksitoista-vastaan-yksitoista",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "laiva-kiipeaa-jaalle",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

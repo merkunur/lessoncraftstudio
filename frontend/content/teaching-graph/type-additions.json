@@ -2506,6 +2506,9 @@
   "G2-147": "2:litre-and-decilitre",
   "G3-195": "3:tenths-and-decimals",
   "G3-196": "3:temperatures-below-zero",
-  "G3-197": "3:block-program-repeat"
+  "G3-197": "3:block-program-repeat",
+  "K-169": "K:type-my-name",
+  "K-170": "K:finger-rhymes",
+  "K-171": "K:is-it-true-in-media"
  }
 }

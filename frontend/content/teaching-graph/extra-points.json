@@ -12687,6 +12687,27 @@
    "strand": "Logical Reasoning",
    "code": "READINESS:coding",
    "skill": "Run a block program with a repeat block, find a block that is not needed, and write a shorter program with a repeat"
+  },
+  {
+   "tp": "K:type-my-name",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:type-my-name",
+   "skill": "Find the letters of one's own name on a keyboard and type the name"
+  },
+  {
+   "tp": "K:finger-rhymes",
+   "grade": "K",
+   "strand": "Foundational Skills",
+   "code": "READINESS:finger-rhymes",
+   "skill": "Say a finger rhyme, move one finger at a time and name the five fingers"
+  },
+  {
+   "tp": "K:is-it-true-in-media",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:is-it-true-in-media",
+   "skill": "Decide whether a picture, a video or an advertisement shows something true or made up, and know whom to ask"
   }
  ]
 }

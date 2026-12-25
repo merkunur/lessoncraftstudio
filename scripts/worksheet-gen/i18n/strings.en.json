@@ -14093,5 +14093,17 @@
   "G3-197": {
     "title": "Block Programs with Repeat (Finnish)",
     "instruction": "Run the programs with a repeat block and find the block that is not needed."
+  },
+  "K-169": {
+    "title": "My Name on the Keyboard (Finnish)",
+    "instruction": "Write your name on the keys. Colour the same letters on the keyboard."
+  },
+  "K-170": {
+    "title": "Finger Rhyme: From Thumb to Little Finger (Finnish)",
+    "instruction": "Listen. Which finger comes first? Write 1, 2, 3, 4 and 5 in the boxes."
+  },
+  "K-171": {
+    "title": "Is It True? Picture, Video and Advert (Finnish)",
+    "instruction": "Is it true, made up or an advert? Colour the ring."
   }
 }

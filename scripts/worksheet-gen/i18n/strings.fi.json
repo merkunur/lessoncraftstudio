@@ -4104,7 +4104,7 @@
   },
   "K-535": {
     "title": "Sama alkuäänne?",
-    "instruction": "Sano kahden kuvan nimet. Jos ne alkavat samalla äänteellä, ympyröi väkänen. Jos eivät, ympyröi ruksi."
+    "instruction": "Sano kahden kuvan nimet. Alkavatko sanat samalla äänteellä? Ympyröi O (oikein), jos alkavat, tai V (väärin), jos eivät."
   },
   "K-536": {
     "title": "Pyykkipoikakortit: alkuäänne",
@@ -4116,7 +4116,7 @@
   },
   "K-537": {
     "title": "Riimimuistipeli",
-    "instruction": "Leikkaa kortit irti ja käännä ne kuvapuoli alaspäin. Käännä kaksi korttia. Jos kuvat rimmaavat, saat pitää ne!"
+    "instruction": "Leikkaa kortit irti ja käännä ne kuvapuoli alaspäin. Käännä kaksi korttia. Jos sanat rimmaavat, saat pitää kortit!"
   },
   "K-538": {
     "title": "Mikä ei rimmaa?",
@@ -5480,5 +5480,344 @@
     "title": "Kertolasku allekkain",
     "instruction": "Laske allekkain, myös kolminumeroisilla luvuilla.",
     "printTitle": "Kertolasku allekkain"
+  },
+  "G1-696": {
+    "title": "Kuvakirjan kuva, teksti ja ääni",
+    "instruction": "Mikä ääni sopii kuvaan? Ympyröi numero.",
+    "printTitle": "Kuvakirjan kuva, teksti ja ääni"
+  },
+  "K-081": {
+    "title": "Sanat ilahduttavat, sanat satuttavat",
+    "instruction": "Mitä voit sanoa, jotta toiselle tulee parempi mieli? Ympyröi numero.",
+    "printTitle": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+  },
+  "K-083": {
+    "title": "Mitä kuva kertoo? Näen sen siitä, että …",
+    "instruction": "Katso kuvaa. Pitääkö lause paikkansa? Väritä ympyrä.",
+    "printTitle": "Mitä kuva kertoo? Näen sen siitä, että …"
+  },
+  "K-084": {
+    "title": "Äänisatu: tarina ja äänet",
+    "instruction": "Missä järjestyksessä äänet kuuluvat? Kirjoita 1, 2, 3 ja 4.",
+    "printTitle": "Äänisatu: tarina ja äänet"
+  },
+  "K-085": {
+    "title": "Oma elokuva kuva kuvalta",
+    "instruction": "Kuusi kuvaa! Numeroi ne järjestykseen 1:stä 6:een.",
+    "printTitle": "Oma elokuva kuva kuvalta"
+  },
+  "K-086": {
+    "title": "Opetan leikin kaverille",
+    "instruction": "Mikä ohje sopii leikkiin? Ympyröi numero."
+  },
+  "K-169": {
+    "title": "Nimeni näppäimistöllä",
+    "instruction": "Kirjoita nimesi näppäimiin. Väritä samat kirjaimet näppäimistöltä."
+  },
+  "K-170": {
+    "title": "Sormiloru: peukalosta pikkurilliin",
+    "instruction": "Kuuntele. Mikä sormi tulee ensin? Kirjoita ruutuihin 1–5.",
+    "printTitle": "Sormiloru: peukalosta pikkurilliin"
+  },
+  "K-171": {
+    "title": "Onko tämä totta? Kuva, video ja mainos",
+    "instruction": "Onko se totta, keksittyä vai mainos? Väritä ympyrä.",
+    "printTitle": "Onko tämä totta? Kuva, video ja mainos"
+  },
+  "K-187": {
+    "title": "Täydennä riimi: mikä sana sopii?",
+    "instruction": "Kuuntele tarkasti. Mikä sana rimmaa ja sopii? Ympyröi.",
+    "printTitle": "Täydennä riimi: mikä sana sopii?"
+  },
+  "K-199": {
+    "title": "Missä kissa on? Päällä, alla, edessä ja takana",
+    "instruction": "Kuuntele tarkasti. Mikä kolmesta kuvasta on oikea? Ympyröi.",
+    "printTitle": "Missä kissa on? Päällä, alla, edessä ja takana"
+  },
+  "K-735": {
+    "title": "Keskustelun sääntömme: yksi kerrallaan",
+    "instruction": "Onko tämä hyvä sääntö? Väritä peukalon alta ympyrä.",
+    "printTitle": "Keskustelun sääntömme: yksi kerrallaan"
+  },
+  "K-736": {
+    "title": "Minun nimeni: kirjaimet ja taputukset",
+    "instruction": "Taputa nimi. Montako taputusta? Väritä ympyrä.",
+    "printTitle": "Minun nimeni: kirjaimet ja taputukset"
+  },
+  "K-737": {
+    "title": "Kertova käsi: viisi sormea, viisi kysymystä",
+    "instruction": "Kuuntele tarina. Viisi kysymystä! Ympyröi vastaukset.",
+    "printTitle": "Kertova käsi: viisi sormea, viisi kysymystä"
+  },
+  "K-738": {
+    "title": "Yksi sana, yksi ruutu: pienetkin sanat",
+    "instruction": "Sano lause itse. Väritä ruutu jokaisesta sanasta.",
+    "printTitle": "Yksi sana, yksi ruutu: pienetkin sanat"
+  },
+  "K-739": {
+    "title": "Miten viesti kulkee? Kirje, puhelu vai lappu?",
+    "instruction": "Mistä viestistä toinen ymmärtää asian? Ympyröi numero.",
+    "printTitle": "Miten viesti kulkee? Kirje, puhelu vai lappu?"
+  },
+  "K-740": {
+    "title": "Mitä voimme näyttää? Kysy ensin!",
+    "instruction": "Mitä on hyvä sanoa? Ympyröi numero.",
+    "printTitle": "Mitä voimme näyttää? Kysy ensin!"
+  },
+  "K-741": {
+    "title": "Kirjan kansi: nimi, kirjailija ja kuvittaja",
+    "instruction": "Kuka tekee näin, kirjailija vai kuvittaja? Väritä ympyrä.",
+    "printTitle": "Kirjan kansi: nimi, kirjailija ja kuvittaja"
+  },
+  "K-742": {
+    "title": "Kuka, missä ja mitä tapahtui?",
+    "instruction": "Kuuntele tarina. Etsi vastaus kolmesta kuvasta. Ympyröi.",
+    "printTitle": "Kuka, missä ja mitä tapahtui?"
+  },
+  "K-743": {
+    "title": "Kultakutri ja kolme karhua: pienin, keskikokoinen ja suurin",
+    "instruction": "Kuuntele satu. Numeroi kuvat järjestykseen 1:stä 6:een.",
+    "printTitle": "Kultakutri ja kolme karhua: pienin, keskikokoinen ja suurin"
+  },
+  "K-744": {
+    "title": "Satukirja vai tietokirja? Mikä on keksittyä?",
+    "instruction": "Kuuntele tarkasti. Keksittyä vai tietoa? Väritä ympyrä.",
+    "printTitle": "Satukirja vai tietokirja? Mikä on keksittyä?"
+  },
+  "K-832": {
+    "title": "Tästä kirjasta tulee mieleeni …",
+    "instruction": "Kenen muisto sopii kirjaan? Ympyröi numero."
+  },
+  "K-856": {
+    "title": "Minä, mä vai mie? Puhumme eri tavoin",
+    "instruction": "Kuuntele: minä, mä vai mie? Kuka puhuu? Väritä ympyrä.",
+    "printTitle": "Minä, mä vai mie? Puhumme eri tavoin"
+  },
+  "K-857": {
+    "title": "Salainen viesti: kuvista kirjaimiksi",
+    "instruction": "Ratkaise koodi. Kirjoita kirjaimet ja piirrä sanat.",
+    "printTitle": "Salainen viesti: kuvista kirjaimiksi"
+  },
+  "K-875": {
+    "title": "Yksi auto, monta autoa: näin sanomme",
+    "instruction": "Katso kuvaa. Mikä kuulostaa oikealta? Ympyröi numero.",
+    "printTitle": "Yksi auto, monta autoa: näin sanomme"
+  },
+  "K-879": {
+    "title": "Kirjoitan omalla tavallani: lappu ja lista",
+    "instruction": "Kuuntele, mitä tarvitaan. Tee siitä lista omalla tavallasi.",
+    "printTitle": "Kirjoitan omalla tavallani: lappu ja lista"
+  },
+  "K-880": {
+    "title": "Kiitoskortti auttajalle",
+    "instruction": "Mikä osa kortista puuttuu? Ympyröi numero."
+  },
+  "K-881": {
+    "title": "Esittelemme eskarikirjamme",
+    "instruction": "Mitä teemme, kun esittelemme kirjan? Ympyröi numero."
+  },
+  "K-883": {
+    "title": "Nimilappuja: kirjoita alkuäänne",
+    "instruction": "Sano sana. Minkä äänteen kuulet ensin? Kirjoita se lappuun.",
+    "printTitle": "Nimilappuja: kirjoita alkuäänne"
+  },
+  "K-903": {
+    "title": "Mikä pitää ääntä? Kuuntele ja etsi kuva",
+    "instruction": "Kuuntele ääntä. Mikä sen tekee? Ympyröi.",
+    "printTitle": "Mikä pitää ääntä? Kuuntele ja etsi kuva"
+  },
+  "K-904": {
+    "title": "Pitkä sana, lyhyt sana: taputa ja kuuntele",
+    "instruction": "Taputa sana. Montako taputusta kuulet? Väritä ympyrä.",
+    "printTitle": "Pitkä sana, lyhyt sana: taputa ja kuuntele"
+  },
+  "K-905": {
+    "title": "Kyltit ja merkit ympärillämme",
+    "instruction": "Kuuntele. Mikä kolmesta kyltistä sopii? Ympyröi.",
+    "printTitle": "Kyltit ja merkit ympärillämme"
+  },
+  "K-906": {
+    "title": "Yksi asia, monta kieltä: kuule, mikä on samaa",
+    "instruction": "Kuuntele vieraat sanat. Mikä kuva se on? Ympyröi.",
+    "printTitle": "Yksi asia, monta kieltä: kuule, mikä on samaa"
+  },
+  "K-907": {
+    "title": "Sadutus: minä kerron, sinä kirjoitat",
+    "instruction": "Mitä lapsi sanoi, sana sanalta? Ympyröi numero."
+  },
+  "K-908": {
+    "title": "Robotin kieli: mikä sana se on?",
+    "instruction": "Kuuntele robottia. Se sanoo ensin yhden äänteen. Ympyröi.",
+    "printTitle": "Robotin kieli: mikä sana se on?"
+  },
+  "K-909": {
+    "title": "Yksi sana, kaksi kuvaa: kurkku, kuusi ja kieli",
+    "instruction": "Kuuntele lause. Mikä kuva sopii siihen? Ympyröi.",
+    "printTitle": "Yksi sana, kaksi kuvaa: kurkku, kuusi ja kieli"
+  },
+  "K-910": {
+    "title": "Lorut: taputa rytmi ja löydä riimi",
+    "instruction": "Taputa rytmi. Väritä ympyrä jokaisesta taputuksesta.",
+    "printTitle": "Lorut: taputa rytmi ja löydä riimi"
+  },
+  "K-911": {
+    "title": "Montako sanaa kuulet? Laske ja väritä",
+    "instruction": "Kuuntele lause. Montako sanaa siinä on? Väritä ympyrä.",
+    "printTitle": "Montako sanaa kuulet? Laske ja väritä"
+  },
+  "K-912": {
+    "title": "Tavuleikki: yhdistä, ota pois ja vaihda",
+    "instruction": "Ota sanasta alku pois. Mitä jää jäljelle? Ympyröi.",
+    "printTitle": "Tavuleikki: yhdistä, ota pois ja vaihda"
+  },
+  "K-914": {
+    "title": "Sama vai eri? Kuuntele tarkasti",
+    "instruction": "Kuuntele sanojen alkua. Ovatko sanat samat vai eri? Väritä ympyrä.",
+    "printTitle": "Sama vai eri? Kuuntele tarkasti"
+  },
+  "K-915": {
+    "title": "Kahdesta sanasta uusi sana: lumi ja ukko",
+    "instruction": "Kuuntele kaksi sanaa. Mikä uusi sana niistä tulee? Ympyröi.",
+    "printTitle": "Kahdesta sanasta uusi sana: lumi ja ukko"
+  },
+  "K-916": {
+    "title": "Palikka jokaisesta äänteestä: venytä sana",
+    "instruction": "Venytä sana. Montako äännettä kuulet? Väritä ruudut.",
+    "printTitle": "Palikka jokaisesta äänteestä: venytä sana"
+  },
+  "K-917": {
+    "title": "Mistä alamme lukea? Kirja ja rivit",
+    "instruction": "Kummasta reunasta alamme lukea? Väritä sen kuvan ympyrä.",
+    "printTitle": "Mistä alamme lukea? Kirja ja rivit"
+  },
+  "K-919": {
+    "title": "Lempikirjani, koska …",
+    "instruction": "Kuka kertoo, miksi hän pitää kirjasta? Ympyröi numero."
+  },
+  "K-920": {
+    "title": "Piirrän ja kerron, mitä tein",
+    "instruction": "Kuuntele kertomus. Numeroi kuvat järjestykseen 1:stä 4:ään.",
+    "printTitle": "Piirrän ja kerron, mitä tein"
+  },
+  "K-922": {
+    "title": "Hei, minä olen …: tervehdi, kysy ja kerro",
+    "instruction": "Mitä silloin voi sanoa? Ympyröi oikea numero.",
+    "printTitle": "Hei, minä olen …: tervehdi, kysy ja kerro"
+  },
+  "K-924": {
+    "title": "Korvat, silmät ja keho: näin kuuntelemme",
+    "instruction": "Kuuntele ja tee keholla. Etsi sitten kuva ja ympyröi.",
+    "printTitle": "Korvat, silmät ja keho: näin kuuntelemme"
+  },
+  "K-926": {
+    "title": "Uusi sana kirjasta",
+    "instruction": "Onko tämä totta? Väritä kyllä tai ei."
+  },
+  "K-928": {
+    "title": "Näytän ja kerron: arvaa, mikä se on",
+    "instruction": "Kuuntele kolme vihjettä. Mikä tavara se on? Ympyröi.",
+    "printTitle": "Näytän ja kerron: arvaa, mikä se on"
+  },
+  "K-929": {
+    "title": "Kysy lisää: mikä kysymys sopii?",
+    "instruction": "Mitä voit kysyä nyt? Ympyröi numero.",
+    "printTitle": "Kysy lisää: mikä kysymys sopii?"
+  },
+  "K-930": {
+    "title": "Sisä-ääni ja ulkoääni: kumpi sopii tänne?",
+    "instruction": "Kuiskaa, puhu vai huuda? Väritä sopivan äänen ympyrä.",
+    "printTitle": "Sisä-ääni ja ulkoääni: kumpi sopii tänne?"
+  },
+  "K-931": {
+    "title": "Olen iloinen, koska …: tunteet ja syyt",
+    "instruction": "Miksi lapsesta tuntuu siltä? Ympyröi numero.",
+    "printTitle": "Olen iloinen, koska …: tunteet ja syyt"
+  },
+  "K-932": {
+    "title": "Kuka voi auttaa? Sanon, mitä tarvitsen",
+    "instruction": "Miten pyydät apua? Ympyröi numero.",
+    "printTitle": "Kuka voi auttaa? Sanon, mitä tarvitsen"
+  },
+  "K-933": {
+    "title": "Kuuntele tarkasti ja väritä vaatteet",
+    "instruction": "Kuuntele kaksi asiaa kerralla. Väritä molemmat vaatteet.",
+    "printTitle": "Kuuntele tarkasti ja väritä vaatteet"
+  },
+  "K-934": {
+    "title": "Kuuntele ja tee: kolme asiaa peräkkäin",
+    "instruction": "Kuuntele kolme asiaa. Tee ne. Kirjoita 1, 2 ja 3.",
+    "printTitle": "Kuuntele ja tee: kolme asiaa peräkkäin"
+  },
+  "K-935": {
+    "title": "Hiipiä, hyppiä, taapertaa: näytä keholla",
+    "instruction": "Miten sinä liikkuisit? Ympyröi numero.",
+    "printTitle": "Hiipiä, hyppiä, taapertaa: näytä keholla"
+  },
+  "K-936": {
+    "title": "Hiljainen vai äänekäs? Lajittele ja vertaa",
+    "instruction": "Kuuntele kaksi sanaa. Mihin kuvaan molemmat sopivat? Ympyröi.",
+    "printTitle": "Hiljainen vai äänekäs? Lajittele ja vertaa"
+  },
+  "K-937": {
+    "title": "Kerro lisää: lause kasvaa",
+    "instruction": "Kuuntele lause. Mikä kuva sopii loppuun? Ympyröi.",
+    "printTitle": "Kerro lisää: lause kasvaa"
+  },
+  "K-939": {
+    "title": "Satu, eläinsatu vai loru?",
+    "instruction": "Taikasatu, loru vai eläinsatu? Väritä ympyrä.",
+    "printTitle": "Satu, eläinsatu vai loru?"
+  },
+  "K-940": {
+    "title": "Mitä tapahtuu seuraavaksi? Etsi vihje",
+    "instruction": "Kuuntele alku. Mikä jatko sopii siihen? Ympyröi numero.",
+    "printTitle": "Mitä tapahtuu seuraavaksi? Etsi vihje"
+  },
+  "K-941": {
+    "title": "Kerron sadun: kettu ja karhu pellolla",
+    "instruction": "Kuuntele satu. Numeroi kuvat järjestykseen 1:stä 6:een.",
+    "printTitle": "Kerron sadun: kettu ja karhu pellolla"
+  },
+  "K-942": {
+    "title": "Mikä on pulma, ja miten se ratkeaa?",
+    "instruction": "Mikä ratkaisu on hyvä? Ympyröi numero.",
+    "printTitle": "Mikä on pulma, ja miten se ratkeaa?"
+  },
+  "K-943": {
+    "title": "Kaksi satua: samaa vai erilaista?",
+    "instruction": "Kettu ja karhu, Kolme pukkia vai molemmat? Väritä ympyrä.",
+    "printTitle": "Kaksi satua: samaa vai erilaista?"
+  },
+  "K-944": {
+    "title": "Nukketeatteri: kuka sanoo mitä?",
+    "instruction": "Kuka sanoo näin? Väritä oikean hahmon ympyrä.",
+    "printTitle": "Nukketeatteri: kuka sanoo mitä?"
+  },
+  "K-945": {
+    "title": "Mitä opimme tietokirjasta?",
+    "instruction": "Kuuntele teksti. Pitääkö lause paikkansa? Väritä ympyrä: kyllä tai ei."
+  },
+  "K-946": {
+    "title": "Kuva, joka selittää: seuraa viivaa",
+    "instruction": "Kuuntele kysymys. Mikä osa se on? Ympyröi numero.",
+    "printTitle": "Kuva, joka selittää: seuraa viivaa"
+  },
+  "K-947": {
+    "title": "Askel askeleelta: kuvaohje",
+    "instruction": "Kuuntele ohje. Kirjoita 1, 2, 3 ja 4 oikeaan järjestykseen.",
+    "printTitle": "Askel askeleelta: kuvaohje"
+  },
+  "K-948": {
+    "title": "Kirja, elokuva vai äänikirja?",
+    "instruction": "Kirja, elokuva vai äänikirja? Väritä ympyrä.",
+    "printTitle": "Kirja, elokuva vai äänikirja?"
+  },
+  "K-949": {
+    "title": "Mitä juliste haluaa meidän tekevän?",
+    "instruction": "Katso julistetta. Mitä se haluaa meidän tekevän? Ympyröi numero."
+  },
+  "K-951": {
+    "title": "Valitsen kirjan kirjastosta",
+    "instruction": "Onko tämä hyvä tapa kirjastossa? Väritä kyllä tai ei."
   }
 }

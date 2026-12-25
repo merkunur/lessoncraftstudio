@@ -5827,6 +5827,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -6411,6 +6422,17 @@
    "by": "authored"
   },
   "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "SBP.2.3.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:true-tale-or-ad": {
    "rows": [
     {
      "id": "SBP.2.3.3.3",
@@ -15064,6 +15086,16 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "SU.3.5.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
   },
   "K:free-time": {
    "rows": [

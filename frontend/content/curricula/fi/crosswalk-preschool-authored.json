@@ -7992,6 +7992,77 @@
     }
    ],
    "why": "Things are tried, sorted and named as clear or not clear."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "ESI.2.5.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.2.7.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A library, museum, market or workplace near the child is visited (2.5.2.5); how one behaves there is practised (2.5.2.3); interest in the near community (4.3.3.1)."
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "ESI.4.3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "VASU.4.5.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "What has happened near the children is talked about (4.3.3.4, VASU 4.5.3.11) and each makes one piece of news."
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "ESI.4.3.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The truth of what the media offer is thought about (4.3.3.6) and advertising aimed at children is looked at (4.3.5.14)."
   }
  }
 }

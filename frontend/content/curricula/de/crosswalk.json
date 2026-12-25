@@ -5393,6 +5393,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -5985,6 +5996,17 @@
    "by": "authored"
   },
   "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:true-tale-or-ad": {
    "rows": [
     {
      "id": "GR.3.2.4.3",
@@ -12873,6 +12895,10 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-nearby": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a visit to a place in the neighbourhood",
    "by": "authored"
   },
   "K:free-time": {

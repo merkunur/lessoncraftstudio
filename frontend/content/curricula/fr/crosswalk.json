@@ -6838,6 +6838,22 @@
    ],
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -7924,6 +7940,10 @@
   },
   "K:is-it-true-in-media": {
    "none": "no goal of the French programmes registered here asks for what is true in pictures, videos and advertisements",
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
+   "none": "no goal of the French programmes registered here asks for advertisements or the truth of pictures",
    "by": "authored"
   },
   "K:fact-text-main-topic": {
@@ -18186,6 +18206,17 @@
     }
    ],
    "by": "authored"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:free-time": {
    "rows": [

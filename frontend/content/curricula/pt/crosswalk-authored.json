@@ -14776,8 +14776,32 @@
    "none": "no skill of the BNCC registered here asks for what is true in pictures, videos and advertisements",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "none": "no skill of the BNCC registered here asks for advertisements or the truth of pictures",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "none": "no skill of the BNCC registered here asks for sleep and movement as habits before school",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "EF01GE07",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child gets ready for a visit to a library, a museum, a market or a workplace, knows how one behaves there and tells afterwards what it saw. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt.",
    "review": "fi-crosswalk 2026-12-25"
   }
  }

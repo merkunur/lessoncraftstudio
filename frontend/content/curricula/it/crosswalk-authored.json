@@ -14241,8 +14241,26 @@
    "none": "no goal of the Italian Indicazioni registered here asks for what is true in pictures, videos and advertisements",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "none": "no goal of the Italian Indicazioni registered here asks for advertisements or the truth of pictures",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "none": "no goal of the Italian Indicazioni registered here asks for sleep and movement as habits before school",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "none": "no goal of the Italian Indicazioni registered here asks for a visit to a place in the neighbourhood",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "ITA.3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt. A goal marked as prepared comes later or asks for more than this page.",
    "review": "fi-crosswalk 2026-12-25"
   }
  }

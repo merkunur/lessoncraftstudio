@@ -20600,6 +20600,18 @@
   "1:laskiainen-shrovetide": {
    "none": "its goals stand in elämänkatsomustieto and uskonto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it",
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "none": "its goals stand in the esiopetus and varhaiskasvatus documents, mapped in a file of their own (crosswalk-preschool); no goal of POPS 2014 grades 1-6 is claimed for the preschool page",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
+   "none": "its goals stand in the esiopetus document, mapped in a file of its own (crosswalk-preschool); no goal of POPS 2014 grades 1-6 is claimed for the preschool page",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:true-tale-or-ad": {
+   "none": "its goals stand in the esiopetus and varhaiskasvatus documents, mapped in a file of their own (crosswalk-preschool); the media goals of grades 1-6 ask for reading, which this page does not",
+   "review": "fi-crosswalk 2026-12-25"
   }
  }
 }

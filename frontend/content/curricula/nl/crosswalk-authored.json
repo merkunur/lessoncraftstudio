@@ -19623,6 +19623,16 @@
    "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask. A goal marked as prepared comes later or asks for more than this page.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A true picture, a made-up one and an advertisement are told apart, and what in an advertisement makes one want the thing is found. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "rows": [
     {
@@ -19638,6 +19648,14 @@
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:finger-rhymes": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "fi-crosswalk 2026-12-25"
   }

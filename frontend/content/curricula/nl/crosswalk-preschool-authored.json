@@ -6863,6 +6863,19 @@
    ],
    "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask. A goal marked as prepared comes later or asks for more than this page."
   },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.8.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A true picture, a made-up one and an advertisement are told apart, and what in an advertisement makes one want the thing is found. A goal marked as prepared comes later or asks for more than this page."
+  },
   "K:sleep-and-move-week": {
    "rows": [
     {
@@ -6871,6 +6884,32 @@
     }
    ],
    "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child gets ready for a visit to a library, a museum, a market or a workplace, knows how one behaves there and tells afterwards what it saw."
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "JK.K.TAAL.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt."
   }
  }
 }

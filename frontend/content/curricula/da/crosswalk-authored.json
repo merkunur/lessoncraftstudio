@@ -14369,6 +14369,10 @@
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for what is true in pictures, videos and advertisements",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for advertisements or the truth of pictures",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "rows": [
     {
@@ -14377,6 +14381,24 @@
     }
    ],
    "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for a visit to a place in the neighbourhood",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt.",
    "review": "fi-crosswalk 2026-12-25"
   }
  }

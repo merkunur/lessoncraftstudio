@@ -2639,6 +2639,28 @@
     }
    ],
    "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child gets ready for a visit to a library, a museum, a market or a workplace, knows how one behaves there and tells afterwards what it saw. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "C1.5.1.M5.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.5.1.M5.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

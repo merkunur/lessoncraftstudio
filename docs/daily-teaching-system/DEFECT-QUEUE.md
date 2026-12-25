@@ -77,3 +77,4 @@ One line per defect: language · page or picture · what is wrong · the correct
   - fi · G3-376 easy and hard ("Onni piirtää 3 ryhmää", "Oliver näkee 4 ryhmää … rannekelloa"): stories nobody lives; better "Pöydällä on 4 rasiaa. Jokaisessa rasiassa on … rannekelloa." · G3-374 easy: "tiaraa" → "pipoa" (an everyday word).
   - fi · "rengasta" (circle) where the sister pages say "ympyröi": kuvasarjat-g1402, kuvasarjat-g1003-6, five copies of G1-397 · g1166: column label "monta" → "useita".
   - fi · the library picture snail (with a shell) is called "etana" on live pages; an etana has no shell, the animal with one is a kotilo. Right the picture word at the source and renew the pages that print it.
+  - all languages · the library picture winter/walrus is painted bright red (a walrus is grey-brown or cinnamon); forest creatures/bear looks like a teddy where a page asks for the grown animal. Redraw at the source, then renew the pages.

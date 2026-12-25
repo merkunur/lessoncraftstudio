@@ -6709,6 +6709,22 @@
    ],
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.4.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -8080,6 +8096,26 @@
    "by": "authored"
   },
   "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.8.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.8.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
    "rows": [
     {
      "id": "K2.C",
@@ -18818,6 +18854,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "JK.K.OJW.6.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:free-time": {
    "rows": [

@@ -19770,6 +19770,16 @@
    "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A true picture, a made-up one and an advertisement are told apart, and what in an advertisement makes one want the thing is found.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "rows": [
     {
@@ -19778,6 +19788,30 @@
     }
    ],
    "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "F.4.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "SO.1-3.2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child gets ready for a visit to a library, a museum, a market or a workplace, knows how one behaves there and tells afterwards what it saw. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child tells and draws one piece of news of the week: what happened, where, and how it felt.",
    "review": "fi-crosswalk 2026-12-25"
   }
  }

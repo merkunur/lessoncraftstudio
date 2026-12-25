@@ -5276,6 +5276,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "BG.4.5.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -5660,6 +5671,17 @@
    "by": "authored"
   },
   "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "BG.10.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
+  "K:true-tale-or-ad": {
    "rows": [
     {
      "id": "BG.10.2.1",
@@ -14033,6 +14055,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "BG.9.4.1",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:free-time": {
    "rows": [

@@ -4141,6 +4141,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -4472,6 +4487,21 @@
   },
   "K:is-it-true-in-media": {
    "rows": [
+    {
+     "id": "F3.LEN.18.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "F3.LEN.10.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    },
     {
      "id": "F3.LEN.18.G1.2",
      "rel": "prepares",
@@ -10267,6 +10297,16 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "F2.ENS.5.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:free-time": {

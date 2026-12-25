@@ -19239,6 +19239,10 @@
    "none": "no goal of the French programmes registered here asks for what is true in pictures, videos and advertisements",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "K:true-tale-or-ad": {
+   "none": "no goal of the French programmes registered here asks for advertisements or the truth of pictures",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:sleep-and-move-week": {
    "rows": [
     {
@@ -19262,6 +19266,14 @@
    "review": "fi-crosswalk 2026-12-25"
   },
   "1:rights-of-the-child-week": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:visit-nearby": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:news-of-the-week": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "fi-crosswalk 2026-12-25"
   }

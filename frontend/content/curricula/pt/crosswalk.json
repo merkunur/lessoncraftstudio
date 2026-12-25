@@ -4191,6 +4191,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "EI03EF01",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -4509,6 +4519,10 @@
   },
   "K:is-it-true-in-media": {
    "none": "no skill of the BNCC registered here asks for what is true in pictures, videos and advertisements",
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
+   "none": "no skill of the BNCC registered here asks for advertisements or the truth of pictures",
    "by": "authored"
   },
   "K:fact-text-main-topic": {
@@ -10352,6 +10366,16 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "EF01GE07",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "K:free-time": {

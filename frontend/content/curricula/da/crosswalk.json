@@ -3897,6 +3897,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    },
+    {
+     "id": "BH.0.K4",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -4234,6 +4249,10 @@
   },
   "K:is-it-true-in-media": {
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for what is true in pictures, videos and advertisements",
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for advertisements or the truth of pictures",
    "by": "authored"
   },
   "K:fact-text-main-topic": {
@@ -9970,6 +9989,10 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:visit-nearby": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for a visit to a place in the neighbourhood",
    "by": "authored"
   },
   "K:free-time": {

@@ -6936,6 +6936,37 @@
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "ESI.4.3.3.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.2.5.4.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.3.5",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.7",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the esiopetus document, mapped in a file of its own (crosswalk-preschool); no goal of POPS 2014 grades 1-6 is claimed for the preschool page"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -7852,6 +7883,37 @@
     },
     {
      "id": "ESI.4.3.2.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.17",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the esiopetus and varhaiskasvatus documents, mapped in a file of their own (crosswalk-preschool); the media goals of grades 1-6 ask for reading, which this page does not"
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "ESI.4.3.3.6",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.5.14",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.2.5.4.3",
      "rel": "teaches",
      "grade": "K"
     },
@@ -21099,6 +21161,32 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "ESI.2.5.2.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.2.5.2.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.3.1",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.2.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the esiopetus and varhaiskasvatus documents, mapped in a file of their own (crosswalk-preschool); no goal of POPS 2014 grades 1-6 is claimed for the preschool page"
   },
   "K:free-time": {
    "rows": [

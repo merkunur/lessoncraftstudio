@@ -5731,6 +5731,26 @@
    ],
    "by": "authored"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "ELAR.K.1.C",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.11.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -6395,6 +6415,16 @@
      "id": "PK4.X.A.5",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:true-tale-or-ad": {
+   "rows": [
+    {
+     "id": "ELAR.K.8.E",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -18492,6 +18522,26 @@
      "id": "SS.2.3.A",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "SS.K.6.A",
+     "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "PK4.VII.B.3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"

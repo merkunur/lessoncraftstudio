@@ -4720,6 +4720,26 @@
    "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
    "by": "code"
   },
+  "K:news-of-the-week": {
+   "rows": [
+    {
+     "id": "W.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:stay-on-topic": {
    "rows": [
     {
@@ -5284,6 +5304,16 @@
    "by": "code"
   },
   "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:true-tale-or-ad": {
    "rows": [
     {
      "id": "RI.K.8",
@@ -13625,6 +13655,21 @@
      "id": "D2.Geo.1.K-2",
      "rel": "prepares",
      "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:visit-nearby": {
+   "rows": [
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "W.K.8",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "review"

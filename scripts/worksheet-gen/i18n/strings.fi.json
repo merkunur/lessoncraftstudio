@@ -7479,5 +7479,99 @@
     "title": "Teemme aikajanan: yhden ihmisen elämä",
     "instruction": "Katso aikajanaa. Laske iät ja välit. Kumpi väli on pidempi? Rastita.",
     "printTitle": "Teemme aikajanan: yhden ihmisen elämä"
+  },
+  "K-141": {
+    "title": "Pullot ja tölkit palautukseen",
+    "instruction": "Mihin tavara kuuluu? Vedä viiva.",
+    "printTitle": "Pullot ja tölkit palautukseen"
+  },
+  "K-143": {
+    "title": "Lucian kulkue: montako kulkijaa?",
+    "instruction": "Laske vain ne, jotka pieni kuva näyttää. Väritä renkaat.",
+    "printTitle": "Lucian kulkue: montako kulkijaa?"
+  },
+  "K-144": {
+    "title": "Joulukuusi riisutaan",
+    "instruction": "Vedä viiva niiden yli, jotka ovat laatikossa. Montako jäi? Väritä."
+  },
+  "K-146": {
+    "title": "Juhannuskokko: köyden ulkopuolella",
+    "instruction": "Yksi tavara on köyden sisäpuolella. Ympyröi se.",
+    "printTitle": "Juhannuskokko: köyden ulkopuolella"
+  },
+  "K-147": {
+    "title": "Kukkaseppele: mitä puuttuu?",
+    "instruction": "Sano kukat nuolen suuntaan. Piirrä puuttuvat kukat.",
+    "printTitle": "Kukkaseppele: mitä puuttuu?"
+  },
+  "K-149": {
+    "title": "Oma naulakko, oma kuva",
+    "instruction": "Kuuntele, mihin tavarat laitetaan. Vedä viivat.",
+    "printTitle": "Oma naulakko, oma kuva"
+  },
+  "K-150": {
+    "title": "Montako lintua ruokinnalla?",
+    "instruction": "Laske linnut. Väritä yhtä monta rengasta."
+  },
+  "K-151": {
+    "title": "Mitä mullassa tapahtuu?",
+    "instruction": "Liimaa kolme kuvaa järjestykseen. Mikä jää yli?"
+  },
+  "K-152": {
+    "title": "Suunnittele oma rata",
+    "instruction": "Valitse kolme kuvaa. Liimaa oma ratasi.",
+    "printTitle": "Suunnittele oma rata"
+  },
+  "K-155": {
+    "title": "Leikki kuvina",
+    "instruction": "Liimaa kuvat siinä järjestyksessä, jossa leikitte."
+  },
+  "K-770": {
+    "title": "Mitä muodosta voi tulla?",
+    "instruction": "Tässä on kaksi muotoa. Mitä niistä voi tulla? Piirrä.",
+    "printTitle": "Mitä muodosta voi tulla?"
+  },
+  "K-782": {
+    "title": "Liiku kuvien järjestyksessä",
+    "instruction": "Kuuntele liikkeet. Ympyröi rivi, jossa ne ovat samassa järjestyksessä."
+  },
+  "K-796": {
+    "title": "Kuvaohje keittiöön: tehdään yhdessä ruokaa",
+    "instruction": "Etsi ohjeen kolme ainesta. Ympyröi ne.",
+    "printTitle": "Kuvaohje keittiöön: tehdään yhdessä ruokaa"
+  },
+  "K-885": {
+    "title": "Mihin mahtuu enemmän?",
+    "instruction": "Mihin kolmesta mahtuu eniten? Ympyröi. Kokeile sitten."
+  },
+  "K-984": {
+    "title": "Satopöytä: montako on?",
+    "instruction": "Laske. Piirrä yhtä monta pistettä.",
+    "printTitle": "Satopöytä: montako on?"
+  },
+  "K-986": {
+    "title": "Lyhtyjen rivi",
+    "instruction": "Sano värit ääneen. Väritä valkoiset lyhdyt."
+  },
+  "K-988": {
+    "title": "Montako kynttilää palaa?",
+    "instruction": "Laske pisteet. Piirrä kynttilöihin yhtä monta liekkiä."
+  },
+  "K-989": {
+    "title": "Etsi parit: saappaat, lapaset ja sukat",
+    "instruction": "Katso väriä ja kuviota. Vedä viiva parien välille.",
+    "printTitle": "Etsi parit: saappaat, lapaset ja sukat"
+  },
+  "K-991": {
+    "title": "Mitä puen ensin?",
+    "instruction": "Mitä puet ensin, mitä sitten? Liimaa järjestykseen."
+  },
+  "K-992": {
+    "title": "Naamion toinen puoli",
+    "instruction": "Piirrä samat muodot toiselle puolelle."
+  },
+  "K-995": {
+    "title": "Munien kuviot",
+    "instruction": "Mikä kuvio tulee seuraavaksi? Piirrä."
   }
 }

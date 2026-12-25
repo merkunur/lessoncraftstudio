@@ -17,7 +17,7 @@ const ROOT = '/var/www/lcs-media/decks';
 const byLoc = {};
 for (const [zip, slug] of Object.entries(map)) {
   // "<…>-<loc>-v<N>.zip" (variant > 1) or "<…>-<loc>.zip" (variant 1, e.g. wsg-wb2varen-k295-nothm-d2-en.zip)
-  const m = zip.match(/-([a-z]{2})(?:-v\d+)?\.zip$/);
+  const m = zip.match(/-([a-z]{2})(?:-v\d+)?(?:-u[a-z0-9]+)?\.zip$/);   // "-u<copy key>": rebuilt single copies (2026-12-25)
   if (!m) { console.error(`cannot read the locale from "${zip}" — nothing deleted`); process.exit(1); }
   (byLoc[m[1]] = byLoc[m[1]] || []).push(slug);
 }

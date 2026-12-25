@@ -14225,5 +14225,17 @@
   "G3-047": {
     "title": "True or Not? Check the Claim",
     "instruction": "Read the text and check the claims against it."
+  },
+  "G2-045": {
+    "title": "The Year of the Moose (Finnish)",
+    "instruction": "Put the year of the moose in order. True or false? Moose or reindeer?"
+  },
+  "G2-046": {
+    "title": "The Bog: A Wet and Quiet Home (Finnish)",
+    "instruction": "Write the letters. Match the living things. Which rule is safe?"
+  },
+  "G2-047": {
+    "title": "Perch, Pike and Vendace: Fish from Lake to Plate (Finnish)",
+    "instruction": "Which fish is it? Match. Write the letters. Number the way of the fish."
   }
 }

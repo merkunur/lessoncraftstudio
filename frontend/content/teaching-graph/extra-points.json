@@ -12918,6 +12918,27 @@
    "strand": "Reading: Informational Text",
    "code": "READINESS:check-a-claim",
    "skill": "Check a claim against a text, notice when the text does not say, and put sources in order by how far they can be trusted"
+  },
+  {
+   "tp": "2:moose-year",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:moose-year",
+   "skill": "Tell the year of a moose in order and compare a moose with a reindeer"
+  },
+  {
+   "tp": "2:bog-life",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:bog-life",
+   "skill": "Read a bog cut open, name plants and animals of the bog and know the safe way across it"
+  },
+  {
+   "tp": "2:fish-of-the-lake",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:fish-of-the-lake",
+   "skill": "Know three lake fish by their marks, name the parts of a fish and order its way to the plate"
   }
  ]
 }

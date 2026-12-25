@@ -7018,5 +7018,300 @@
   "G3-986": {
     "title": "Sama sana monella kielellä",
     "instruction": "Vertaa sanoja ja lisää yksi kieli itse."
+  },
+  "G1-635": {
+    "title": "Kuupäiväkirja: miltä kuu näyttää tänään?",
+    "instruction": "Lue ja yhdistä. Piirrä kuu kahdeksan kertaa ja lisää päivä.",
+    "printTitle": "Kuupäiväkirja: miltä kuu näyttää tänään?"
+  },
+  "G2-016": {
+    "title": "Metsän marjat: syötävä vai myrkyllinen?",
+    "instruction": "Lue, missä marja kasvaa. Yhdistä. Rastita kaksi myrkyllistä.",
+    "printTitle": "Metsän marjat: syötävä vai myrkyllinen?"
+  },
+  "G2-017": {
+    "title": "Kuka täällä on käynyt? Syödyt kävyt ja jäljet",
+    "instruction": "Lue ja yhdistä jälki ja eläin. Etsi jälkiä ulkona ja rastita.",
+    "printTitle": "Kuka täällä on käynyt? Syödyt kävyt ja jäljet"
+  },
+  "G2-018": {
+    "title": "Aivot, sydän, keuhkot ja vatsa: missä ne ovat?",
+    "instruction": "Lue, mitä elin tekee. Etsi se kuvasta ja kirjoita kirjain."
+  },
+  "G2-019": {
+    "title": "Miksi nukumme? Univiikkoni",
+    "instruction": "Täytä unipäiväkirja viikon ajan. Kirjoita O (oikein) tai V (väärin).",
+    "printTitle": "Miksi nukumme? Univiikkoni"
+  },
+  "G2-020": {
+    "title": "Kuva, joka liikkuu: vipu ja haaraniitti",
+    "instruction": "Numeroi viisi virkettä. Piirrä korttisi. Kirjoita O (oikein) tai V (väärin).",
+    "printTitle": "Kuva, joka liikkuu: vipu ja haaraniitti"
+  },
+  "G2-023": {
+    "title": "Mikä maatuu? Kaivamme maahan ja kaivamme ylös",
+    "instruction": "Mitä arvaat? Rastita. Kuka auttaa maassa? Yhdistä."
+  },
+  "G2-025": {
+    "title": "Vedessä: kastaudun, kellun, liu’un ja uin",
+    "instruction": "Lue teksti ja numeroi kuvat. Onko se järkevää? Ympyröi."
+  },
+  "G2-034": {
+    "title": "Kartta päässäni",
+    "instruction": "Numeroi koulumatka. Piirrä oma karttasi muistista ja kirjoita."
+  },
+  "G2-045": {
+    "title": "Hirven vuosi",
+    "instruction": "Numeroi vuosi. Kirjoita O (oikein) tai V (väärin). Hirvi vai poro? Rastita."
+  },
+  "G2-046": {
+    "title": "Suo: märkä ja hiljainen elinympäristö",
+    "instruction": "Kirjoita kirjaimet. Yhdistä suon asukkaat. Rastita, miten kuljet."
+  },
+  "G2-047": {
+    "title": "Ahven, hauki ja muikku: kala järvestä lautaselle",
+    "instruction": "Mikä kala se on? Yhdistä. Kirjoita kirjaimet. Numeroi kalan matka.",
+    "printTitle": "Ahven, hauki ja muikku: kala järvestä lautaselle"
+  },
+  "G2-063": {
+    "title": "Kasvan: pituus, jalka ja käsi",
+    "instruction": "Laske kasvu. Mittaa ja kirjoita. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-064": {
+    "title": "Maitohampaat ja pysyvät hampaat",
+    "instruction": "Kirjoita hampaan kirjain. Mitä hammas tekee? Yhdistä."
+  },
+  "G2-071": {
+    "title": "Tuuliviiri: mistä tuulee?",
+    "instruction": "Lue tuuliviirit ja kirjoita. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-117": {
+    "title": "Pyörä kuntoon ja kypärä päähän",
+    "instruction": "Mihin tarvitset osaa? Yhdistä. Numeroi, miten lähdet matkaan."
+  },
+  "G2-118": {
+    "title": "Uimarannalla ja laiturilla",
+    "instruction": "Mitä teet, jos joku on hädässä vedessä? Numeroi. Rastita."
+  },
+  "G2-123": {
+    "title": "Maidosta juustoksi, jogurtiksi ja voiksi",
+    "instruction": "Yhdistä. Numeroi juuston vaiheet. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-133": {
+    "title": "Flunssa, vatsatauti vai vesirokko?",
+    "instruction": "Mikä tauti se on? Rastita. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-134": {
+    "title": "Kesäkeitto: luen ohjeen ja keitän",
+    "instruction": "Lue ohje. Kirjoita määrät. Numeroi työvaiheet.",
+    "printTitle": "Kesäkeitto: luen ohjeen ja keitän"
+  },
+  "G2-584": {
+    "title": "Millaista se on? Tutkimme materiaaleja",
+    "instruction": "Miksi juuri tätä materiaalia? Yhdistä. Mikä sana sopii? Rastita.",
+    "printTitle": "Millaista se on? Tutkimme materiaaleja"
+  },
+  "G2-585": {
+    "title": "Mikä kangas pitää sateen?",
+    "instruction": "Lue 2B:n kokeen tulokset ja laske. Mieti ja rastita."
+  },
+  "G2-586": {
+    "title": "Puran ja rakennan uutta",
+    "instruction": "Mitä osa tekee? Yhdistä. Mieti ja rastita."
+  },
+  "G2-588": {
+    "title": "Teemme maiseman hiekkalaatikkoon",
+    "instruction": "Mikä kirjain? Kirjoita. Mistä voit rakentaa sen? Yhdistä."
+  },
+  "G2-596": {
+    "title": "Sulaa ja jähmettyy: pääseekö takaisin?",
+    "instruction": "Voiko se muuttua takaisin? Ympyröi. Mieti ja rastita.",
+    "printTitle": "Sulaa ja jähmettyy: pääseekö takaisin?"
+  },
+  "G2-600": {
+    "title": "Siemenet matkustavat",
+    "instruction": "Miten siemen matkustaa? Yhdistä. Mieti ja rastita."
+  },
+  "G2-601": {
+    "title": "Kimalainen kukassa: pölytys",
+    "instruction": "Numeroi, miten kukasta tulee mustikka. Kirjoita O (oikein) tai V (väärin).",
+    "printTitle": "Kimalainen kukassa: pölytys"
+  },
+  "G2-602": {
+    "title": "Montako lajia löydämme koulun pihalta?",
+    "instruction": "Lue taulukko ja laske. Laske sitten oman ruutusi lajeja.",
+    "printTitle": "Montako lajia löydämme koulun pihalta?"
+  },
+  "G2-611": {
+    "title": "Pysähdy, mieti, valitse",
+    "instruction": "Mikä on viisas valinta? Yhdistä. Mitä valitset? Rastita."
+  },
+  "G2-612": {
+    "title": "Aurinko, helle ja ukkonen",
+    "instruction": "Mitä teet? Rastita. Yhdistä pulma ja neuvo."
+  },
+  "G2-680": {
+    "title": "Turvallisesti koulukyydissä ja bussissa",
+    "instruction": "Kirjoita O (oikein) tai V (väärin). Mitä teet bussimatkalla? Rastita."
+  },
+  "G2-681": {
+    "title": "Potkulautarata: jarruta, väistä, katso taakse",
+    "instruction": "Tutki rataa ja kirjoita kirjaimet. Onko se turvallista? Ympyröi."
+  },
+  "G2-682": {
+    "title": "Ilma ei ole tyhjää",
+    "instruction": "Tutki lasia vedessä. Numeroi kokeen vaiheet. Mieti ja rastita."
+  },
+  "G2-684": {
+    "title": "Tuli: hyödyllinen ja vaarallinen",
+    "instruction": "Mitä sitten tapahtuu? Yhdistä. Mikä on oikein? Rastita."
+  },
+  "G2-685": {
+    "title": "Poistumisharjoitus: kun hälytys soi",
+    "instruction": "Numeroi viisi virkettä. Mitä kyltti tarkoittaa? Yhdistä. Kirjoita.",
+    "printTitle": "Poistumisharjoitus: kun hälytys soi"
+  },
+  "G2-686": {
+    "title": "Hätäpuhelu 112: mitä kerron?",
+    "instruction": "Mitä vastaat puhelussa? Yhdistä. Numeroi hätäpuhelun vaiheet.",
+    "printTitle": "Hätäpuhelu 112: mitä kerron?"
+  },
+  "G2-691": {
+    "title": "Mikä liukenee veteen?",
+    "instruction": "Mitä lasissa näkyy? Yhdistä. Mieti ja rastita."
+  },
+  "G2-693": {
+    "title": "Eväsretki ilman roskia",
+    "instruction": "Lue taulukko ja laske. Mihin roska kuuluu kotona? Yhdistä."
+  },
+  "G2-694": {
+    "title": "Säästän sähköä ja vettä",
+    "instruction": "Numeroi sähkön matka lamppuun. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-696": {
+    "title": "Niityn ja pientareen kukkia",
+    "instruction": "Katso kasveja. Mikä kasvi se on? Lue ja rastita."
+  },
+  "G2-698": {
+    "title": "Kuka syö kenet? Metsän ravintoketju",
+    "instruction": "Kirjoita ketjun sanat. Kuka syö kenet? Mieti ja rastita.",
+    "printTitle": "Kuka syö kenet? Metsän ravintoketju"
+  },
+  "G2-699": {
+    "title": "Vasara, saha ja puukko: näin käytän työkaluja",
+    "instruction": "Minkä työkalun valitset? Rastita. Kirjoita O (oikein) tai V (väärin).",
+    "printTitle": "Vasara, saha ja puukko: näin käytän työkaluja"
+  },
+  "G2-700": {
+    "title": "Torni, joka pysyy pystyssä",
+    "instruction": "Lue mitat ja laske. Mikä tekee tornista vakaan? Rastita."
+  },
+  "G2-701": {
+    "title": "Rakennamme auton, joka rullaa",
+    "instruction": "Lue kokeen tulokset ja laske. Mieti ja rastita."
+  },
+  "G2-742": {
+    "title": "Lajibongaus metsäretkellä",
+    "instruction": "Montako teidän ryhmänne löysi? Rastita. Lue vihje ja rastita kuva."
+  },
+  "G2-743": {
+    "title": "Pikkueläimiä ruohikossa: haavi ja luuppi",
+    "instruction": "Kirjoita O (oikein) tai V (väärin). Kuka se on? Yhdistä.",
+    "printTitle": "Pikkueläimiä ruohikossa: haavi ja luuppi"
+  },
+  "G2-744": {
+    "title": "Mihin vesi katoaa? Haihtumispäiväkirja",
+    "instruction": "Lue mittauspäiväkirja ja laske. Mieti ja rastita.",
+    "printTitle": "Mihin vesi katoaa? Haihtumispäiväkirja"
+  },
+  "G2-745": {
+    "title": "Suodatamme likaista vettä",
+    "instruction": "Kirjoita kirjain. Kirjoita O (oikein) tai V (väärin). Mieti ja rastita."
+  },
+  "G2-746": {
+    "title": "Vipu, pyörä ja kalteva taso",
+    "instruction": "Mikä yksinkertainen kone se on? Rastita. Mieti ja rastita."
+  },
+  "G2-800": {
+    "title": "Bakteerit, virukset ja rokote",
+    "instruction": "Miten tauti tarttuu? Yhdistä. Mitä tiedät rokotteesta? Rastita."
+  },
+  "G2-803": {
+    "title": "Mitä ruoka antaa minulle?",
+    "instruction": "Lue laatikko. Mitä ruoka antaa? Rastita. Mieti ja rastita."
+  },
+  "G2-808": {
+    "title": "Minäviesti: kerron, mitä tarvitsen",
+    "instruction": "Mikä virke jatkaa minäviestiä? Yhdistä. Kirjoita kaksi minäviestiä.",
+    "printTitle": "Minäviesti: kerron, mitä tarvitsen"
+  },
+  "G2-809": {
+    "title": "Miltä toisesta tuntuu?",
+    "instruction": "Lue vihjeet ja päättele tunne. Rastita. Mitä voit tehdä? Rastita."
+  },
+  "G2-810": {
+    "title": "Hyvä kaveri ja riidan sopiminen",
+    "instruction": "Numeroi viisi virkettä. Mikä ratkaisu on reilu? Rastita."
+  },
+  "G2-815": {
+    "title": "Kaksi aikuista, joille voin puhua",
+    "instruction": "Ympyröi kyllä tai ei. Kirjoita kaksi turvallista aikuista. Rastita."
+  },
+  "G2-816": {
+    "title": "Netissä: mitä vastaan?",
+    "instruction": "Lue viesti. Mitä teet? Rastita. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G2-817": {
+    "title": "Kantelua vai kertomista?",
+    "instruction": "Kerrotko aikuiselle, vai voitteko sopia itse? Rastita."
+  },
+  "G2-833": {
+    "title": "Suunnistus: luen karttaa ja löydän rastit",
+    "instruction": "Etsi rastit kartalta. Kirjoita numerot. Kirjoita O (oikein) tai V (väärin).",
+    "printTitle": "Suunnistus: luen karttaa ja löydän rastit"
+  },
+  "G2-858": {
+    "title": "Työnnän, vedän, törmään: miten liike muuttuu?",
+    "instruction": "Mitä liikkeelle tapahtuu? Yhdistä. Mieti ja rastita.",
+    "printTitle": "Työnnän, vedän, törmään: miten liike muuttuu?"
+  },
+  "G2-884": {
+    "title": "Suojelen aistejani",
+    "instruction": "Kirjoita O (oikein) tai V (väärin). Mitä teet? Rastita."
+  },
+  "G2-885": {
+    "title": "Vähennän, käytän uudelleen, kierrätän",
+    "instruction": "Vähennän, käytän uudelleen vai kierrätän? Rastita. Laske pantit."
+  },
+  "G2-902": {
+    "title": "Lämpömittari: plussaa ja pakkasta",
+    "instruction": "Kirjoita lämpötila. Onko lämmintä vai pakkasta? Rastita.",
+    "printTitle": "Lämpömittari: plussaa ja pakkasta"
+  },
+  "G2-903": {
+    "title": "Krassikoe: tarvitseeko kasvi valoa ja vettä?",
+    "instruction": "Mitä krassi on saanut? Yhdistä. Mieti ja rastita."
+  },
+  "G2-904": {
+    "title": "Terveydenhoitaja, lääkäri vai hammaslääkäri?",
+    "instruction": "Lue, mitä on tapahtunut. Kuka auttaa? Rastita. Kirjoita vastaus."
+  },
+  "G3-026": {
+    "title": "Kaamos ja yötön yö: Utsjoki ja Helsinki",
+    "instruction": "Tutki kaaviota. Kirjoita O (oikein) tai V (väärin). Laske. Rastita.",
+    "printTitle": "Kaamos ja yötön yö: Utsjoki ja Helsinki"
+  },
+  "G3-067": {
+    "title": "Mistä hanavesi tulee?",
+    "instruction": "Kirjoita kirjain. Yhdistä. Kirjoita O (oikein) tai V (väärin)."
+  },
+  "G3-712": {
+    "title": "Metsän kerrokset maasta latvaan",
+    "instruction": "Kirjoita kerrosten kirjaimet. Missä eläin puuhaa? Yhdistä."
+  },
+  "G3-718": {
+    "title": "Banaani, peruna ja ruis: mistä ruokani tulee?",
+    "instruction": "Missä se kasvaa? Rastita. Mikä on oikein? Rastita.",
+    "printTitle": "Banaani, peruna ja ruis: mistä ruokani tulee?"
   }
 }

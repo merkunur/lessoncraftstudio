@@ -2539,6 +2539,9 @@
   "G3-019": "3:write-a-spell",
   "G3-020": "3:ask-permission-and-name-the-maker",
   "G3-045": "3:finnish-and-its-relatives",
-  "G3-047": "3:check-a-claim"
+  "G3-047": "3:check-a-claim",
+  "G2-045": "2:moose-year",
+  "G2-046": "2:bog-life",
+  "G2-047": "2:fish-of-the-lake"
  }
 }

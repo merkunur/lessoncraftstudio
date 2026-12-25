@@ -37,7 +37,9 @@
     },
     {
      "point": "3:finnish-rock-paintings",
-     "needs": "fi-social-10",
+     "types": [
+      "G3-188"
+     ],
      "title": "Kalliomaalaus: hirvi, vene ja ihminen",
      "line": "YM.3-6.S6 YM.3-6.T14 YM.3-6.T13"
     },
@@ -79,7 +81,9 @@
    "points": [
     {
      "point": "3:finland-becomes-independent",
-     "needs": "fi-social-11",
+     "types": [
+      "G3-189"
+     ],
      "title": "Suomen tie itsenäiseksi: 1809, 1906 ja 1917",
      "line": "YM.3-6.S6 YM.3-6.T14 ET.3-6.S2"
     },
@@ -145,13 +149,17 @@
    "points": [
     {
      "point": "3:mikael-agricola",
-     "needs": "fi-social-12",
+     "types": [
+      "G3-190"
+     ],
      "title": "Mikael Agricola: suomen kirjakielen isä",
      "line": "US.3-6.T5 US.3-6.S2 ET.3-6.T5 YM.3-6.S6"
     },
     {
      "point": "3:three-religions-together",
-     "needs": "fi-social-13",
+     "types": [
+      "G3-191"
+     ],
      "title": "Juutalaisuus, kristinusko ja islam: mitä yhteistä?",
      "line": "US.3-6.T6 US.3-6.T7 US.3-6.S2 ET.3-6.T5"
     },
@@ -225,17 +233,11 @@
    "points": [
     {
      "point": "3:claim-and-reason",
-     "needs": "fi-social-14",
+     "types": [
+      "G3-192"
+     ],
      "title": "Väite ja perustelu: mikä vakuuttaa?",
      "line": "ET.3-6.T2 ET.3-6.T3 ET.3-6.S1 YM.3-6.T14"
-    },
-    {
-     "point": "3:dilemma-cards",
-     "types": [
-      "G3-044"
-     ],
-     "title": "Pulmakortit: mitä sinä tekisit?",
-     "line": "ET.3-6.T1 ET.3-6.S1 US.3-6.T10 US.3-6.T11"
     },
     {
      "point": "3:civic-virtues",
@@ -244,6 +246,14 @@
      ],
      "title": "Rehellinen, rohkea, oikeudenmukainen",
      "line": "US.3-6.T12 ET.3-6.T1 ET.3-6.T4 ET.3-6.S3 US.3-6.T10"
+    },
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "title": "Pulmakortit: mitä sinä tekisit?",
+     "line": "ET.3-6.T1 ET.3-6.S1 US.3-6.T10 US.3-6.T11"
     },
     {
      "point": "3:good-samaritan",
@@ -279,7 +289,9 @@
     },
     {
      "point": "3:make-an-agreement",
-     "needs": "fi-social-15",
+     "types": [
+      "G3-193"
+     ],
      "title": "Sopimus: kirjoitamme sen yhdessä",
      "line": "ET.3-6.S3 ET.3-6.T7 ET.3-6.T10"
     }

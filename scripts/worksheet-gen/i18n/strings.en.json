@@ -14285,5 +14285,29 @@
   "G3-166": {
     "title": "Weather or climate? What has already changed in Finland",
     "instruction": "Sort weather and climate. Read the graph."
+  },
+  "G3-188": {
+    "title": "Rock Painting: Elk, Boat and Human",
+    "instruction": "Find six pictures. Do you see it or suppose it? Tick."
+  },
+  "G3-189": {
+    "title": "Finland on Its Way to Independence: 1809, 1906 and 1917",
+    "instruction": "Match the years and the events. Count the years. Write O or V."
+  },
+  "G3-190": {
+    "title": "Mikael Agricola: Father of Written Finnish",
+    "instruction": "Fill in the table, number the events and tick."
+  },
+  "G3-191": {
+    "title": "Judaism, Christianity and Islam: What Do They Share?",
+    "instruction": "One religion or all three? Tick. Write O or V."
+  },
+  "G3-192": {
+    "title": "Claim and Reason: What Convinces?",
+    "instruction": "Is the reason good? Tick. Write a better one. Find the claim."
+  },
+  "G3-193": {
+    "title": "An Agreement: We Write It Together",
+    "instruction": "Which part of the agreement is missing? Tick and write it."
   }
 }

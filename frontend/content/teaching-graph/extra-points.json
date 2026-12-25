@@ -13023,6 +13023,48 @@
    "strand": "Earth Science",
    "code": "READINESS:climate-is-changing",
    "skill": "Tell weather from climate, read a graph of mean temperatures in Finland and choose what each of us can do."
+  },
+  {
+   "tp": "3:finnish-rock-paintings",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:finnish-rock-paintings",
+   "skill": "Describe a prehistoric rock painting and tell what is seen from what is supposed."
+  },
+  {
+   "tp": "3:finland-becomes-independent",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:finland-becomes-independent",
+   "skill": "Order the main steps of Finland towards independence and count the years between them."
+  },
+  {
+   "tp": "3:mikael-agricola",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:mikael-agricola",
+   "skill": "Tell who Mikael Agricola was and compare his spelling of Finnish with the spelling of today."
+  },
+  {
+   "tp": "3:three-religions-together",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:three-religions-together",
+   "skill": "Sort what belongs to Judaism, Christianity and Islam and tell what the three have in common."
+  },
+  {
+   "tp": "3:claim-and-reason",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:claim-and-reason",
+   "skill": "Tell a claim from a reason and judge whether a reason is good, weak or missing."
+  },
+  {
+   "tp": "3:make-an-agreement",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:make-an-agreement",
+   "skill": "Read and write a simple agreement and tell an agreement from a rule and a promise."
   }
  ]
 }

@@ -3208,3 +3208,10 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - What the page reviewers found again and again stands as 22 lessons at the end of `stage-p/briefs/FI-PAGES.md`: O and V for right and wrong (never a tick), letter shapes of 1 August 2016, the comma before a clause, the species on the picture, keys with a pattern.
 - Traps: a half-written word bank stopped every lane from loading Finnish pages: a missing picture may only fail when its page is built. Agents share one scratchpad and clear it: tools of the lead live in `stage-p/publish/`.
 - One batch into a release: `stage-p/publish/mkbatch.js` (own files whole, of the shared files only the entries of its types), then `loadtest.js`.
+
+## 2026-12-25 (2): FINNISH pages of maths and language
+- Live: matematiikka and ajattelutaidot of all bands (92 page types, 1,380 copies), äidinkieli of esiopetus (83 types, 1,204 copies). Committed and publishing: 2. luokka (88 types, 1,320), 1. luokka (75 types, 1,125), 3. luokka (109 types, 1,635).
+- Every batch: one native and pedagogical reviewer, one fix round, a gate with a poison for each check, samples read by the lead.
+- Lessons for page builders are now 39 (`stage-p/briefs/FI-PAGES.md`). 100 curriculum rows of maths entered, each read against the goal's own wording.
+- Found: the toy pictures "crayons" (three on one picture) and "cards" (a fan) make keys of counting pages false in ALL 11 languages; list and shared fix in work, renewal of the live pages follows at once.
+- Trap: a type with a picture theme stops a Finnish wave; `levelSetThemeless` in the batch's fi file.

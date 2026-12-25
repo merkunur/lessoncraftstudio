@@ -9,7 +9,7 @@ One line per defect: language · page or picture · what is wrong · the correct
 
 ## 1. Small things in the closed languages (nothing here teaches something false)
 - sv · 13 pages of the retired apps say « Sfär » for « klot » (shapes theme); app pages are never regenerated.
-- all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December).
+- all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December). Finnish wording in page/shell.js only since 25 December 04:34: the Finnish batches yra, yrb, yrc, yrd, yrg, yri, yrl, yrm and the 300 readers built before have the English line in the PDF and the page picture; build them again in the Finnish renewal (machine time only). da, it, es, pt still have no wording in ATTRIBUTION_BY_LOC: add it at the start of each of these languages.
 - Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`). Operator 2026-12-24: sv, fr, no and nl count as COMPLETE without them; they stay offline until read.
 
 ## 3. German session
@@ -58,3 +58,11 @@ One line per defect: language · page or picture · what is wrong · the correct
   - nl · K-129 level 3 (red cross on red things), K-180 level 1 (gaps between the hands). de · K-180 level 1 (gaps; a table four hands long).
   - fr · K-886 level 1 (the meal can be breakfast: second right order), G1-909 level 1 (ladder and tent can be measured in centimetres).
   - toys/cards: the ace of hearts had a diamond in the middle; corrected at the source, pages show it when they are built again.
+  - no (most), nl, fr, de, sv · grade 3 language pages: right/wrong, sorting and matching rows whose answers run A-B-B-A or the same way in several copies (the shared shuffle `unpat`, `koble`, `orden`): take `_shared/native/_fi-lit-3a-jarjestys.js`; measure with `qa/fi-lit-3b-keys.js`. Types: G3-162, 262, 269, 441, 442, 654, 657, 670, 672, 676, 683, 738, 742, 743, 744, 754, 756, 759, 761, 773, 778, 837, 973, 979.
+  - no, nl · grade 1 language pages: copies 4 and 5 ask the items of copies 1 to 3 again (G1-731, 732, 733, 734, 743, 749, 795, 803, 886, 964, 969; nl G1-166, 741, 964); answer in the same place in all copies (no G1-702, 714, 719, 724, 806; nl G1-495, 749; de G1-970; en G1-882, 888).
+  - sv, nl, en (and camping/beach themes everywhere) · the stone is a grey mountain with a flower: draw `sachunterricht/kivi` (G1-495, 702, 714, 716, 718, 719, 736, K-542, 544).
+  - all · card and scissor types with a theme (K-481, 541, 542, 544, 569, 574): an owl among the farm animals (must), a rain umbrella at the beach and in summer, a croissant in syllable pages; K-537 says "if the pictures rhyme"; sv, no: white and red ambulance.
+  - sv, no, da · K-535: tick and cross for same / not the same; use the words.
+  - fr, no, sv, nl · scenes of the preschool language batches: faces of 4 mm where the child must read the feeling.
+  - grade 2 language pages (languages in `fi/lit-2/OTHER-LANGUAGES.tsv`): order tasks with two right orders (G2-741), a table of contents in the order of the alphabet (G2-879), "be quiet" without a finger on the lips (G2-979), handwriting samples cut off (G2-929), vests put on after rowing out (G2-712), a second word that fits the gap (G2-005, G2-706).
+  - G1-581 de, no, sv, nl: the cricket is drawn as a beetle. G3-294 de, fr: a child's body weight is school work. sv preschool: an American cinnamon roll for the kanelbulle. de: rhyme bank classes eis, at, ier, opf have one member.

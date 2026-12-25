@@ -127,21 +127,21 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Finnish (fi)
 
-**Not complete. Open: Readers (0 of 300 books online — no reading scope yet) · Units · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage · 11.8 product-page strings**
+**Not complete. Open: Readers (0 of 300 books online (240 written)) · Units · Breadth like English · Curriculum lines · Unit checks · Checks of the year · Placement checks · Sub plans · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
-| Readers (Part 8): 300 books | 0 of 300 books online — no reading scope yet | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books online (240 written) | ❌ |
 | Units (live, by subject) | 0 | ❌ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 203 units, 0 of 1327 lessons; short (lessons, band subject): 1-3 math 0/186, K literacy 0/96, K math 0/64, 1-3 literacy 0/282, K world 0/100, 1-3 world 0/375, P theme 0/204, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 0 of 118 objectives taught or ruled out in 3 frameworks; no units: ops2014-matematiikka, ops2014-aidinkieli, ops2014-ymparistooppi | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 8 of 385 objectives taught or ruled out in 7 frameworks; no units: ops2014-matematiikka, ops2014-aidinkieli, ops2014-ymparistooppi, ops2014-uskonto, ops2014-elamankatsomustieto, vasu2022, esiopetus2014 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fi.md) | ❌ |
-| 11.8 product-page strings (ui files) | none | ❌ |
+| 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
 
@@ -260,7 +260,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.kita-themen.md`, `ADAPT-BRIEF.de.literacy-vorschule.md`, `ADAPT-BRIEF.de.sachunterricht.md`, `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 
-**Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.de.kita-themen.md`, `YEAR-ADAPT.de.literacy.md`, `YEAR-ADAPT.de.sachunterricht.md`, `YEAR-ADAPT.de.vorschule-math.md`, `YEAR-ADAPT.fr.literacy.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.fr.science.md`, `YEAR-ADAPT.fr.social.md`, `YEAR-ADAPT.nl.literacy.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.nl.science.md`, `YEAR-ADAPT.nl.social.md`, `YEAR-ADAPT.no.literacy.md`, `YEAR-ADAPT.no.math.md`, `YEAR-ADAPT.no.science.md`, `YEAR-ADAPT.no.social.md`, `YEAR-ADAPT.sv.literacy.md`, `YEAR-ADAPT.sv.math-k.md`, `YEAR-ADAPT.sv.science.md`, `YEAR-ADAPT.sv.social.md`, `YEAR-ADAPT.sv.themes.md`, `YEAR-ADAPT.sv.thinking.md`, `YEAR-MAP.en.md`
+**Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.de.kita-themen.md`, `YEAR-ADAPT.de.literacy.md`, `YEAR-ADAPT.de.sachunterricht.md`, `YEAR-ADAPT.de.vorschule-math.md`, `YEAR-ADAPT.fi.literacy.md`, `YEAR-ADAPT.fi.math.md`, `YEAR-ADAPT.fi.science.md`, `YEAR-ADAPT.fi.social.md`, `YEAR-ADAPT.fi.themes.md`, `YEAR-ADAPT.fr.literacy.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.fr.science.md`, `YEAR-ADAPT.fr.social.md`, `YEAR-ADAPT.nl.literacy.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.nl.science.md`, `YEAR-ADAPT.nl.social.md`, `YEAR-ADAPT.no.literacy.md`, `YEAR-ADAPT.no.math.md`, `YEAR-ADAPT.no.science.md`, `YEAR-ADAPT.no.social.md`, `YEAR-ADAPT.sv.literacy.md`, `YEAR-ADAPT.sv.math-k.md`, `YEAR-ADAPT.sv.science.md`, `YEAR-ADAPT.sv.social.md`, `YEAR-ADAPT.sv.themes.md`, `YEAR-ADAPT.sv.thinking.md`, `YEAR-MAP.en.md`
 
 **Year designs (per language and subject: read before building that language/subject):** `YEAR-DESIGN.de.literacy.md`, `YEAR-DESIGN.de.math.md`, `YEAR-DESIGN.de.sachunterricht.md`, `YEAR-DESIGN.en.health.md`, `YEAR-DESIGN.en.literacy.md`, `YEAR-DESIGN.en.math.md`, `YEAR-DESIGN.en.science.md`, `YEAR-DESIGN.en.social.md`, `YEAR-DESIGN.sv.literacy.md`, `YEAR-DESIGN.sv.math.md`, `YEAR-DESIGN.sv.noso.md`
 

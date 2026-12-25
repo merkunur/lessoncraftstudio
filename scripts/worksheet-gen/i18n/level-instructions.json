@@ -8982,7 +8982,7 @@
       "fr": "Est-ce que cela aide à se calmer ? Entoure le pouce.",
       "nl": "Je bent heel boos. Wat helpt? Omcirkel alles wat helpt.",
       "no": "Du er kjempesint. Hva hjelper? Sett ring rundt alt som hjelper.",
-      "fi": "Olet tosi vihainen. Mikä auttaa sinua? Ympyröi neljä kuvaa."
+      "fi": "Joku on tosi vihainen. Mikä auttaa häntä rauhoittumaan? Ympyröi neljä kuvaa."
     },
     "2": {
       "sv": "Hur känner sig barnet? Ringa in ansiktet. Ringa in det som hjälper dig och rita.",
@@ -9052,7 +9052,7 @@
       "fr": "Que peux-tu dire ? Entoure le bon numéro. Dessine-toi dans ta bulle.",
       "nl": "Klopt het? Kleur een duim. Teken hoe jij graag gegroet wordt.",
       "no": "Er det riktig? Sett ring rundt tommelen. Tegn hvordan du liker å hilse.",
-      "fi": "Kuuntele. Onko se oikein? Ympyröi peukalo. Piirrä alas, miten haluat tervehtiä."
+      "fi": "Kuuntele. Onko näin hyvä? Ympyröi peukalo. Piirrä alas, miten haluat tervehtiä."
     }
   },
   "K-711": {
@@ -10381,7 +10381,7 @@
       "fr": "Est-ce juste pour tous ? Entoure le pouce.",
       "nl": "Delen ze of wachten ze op hun beurt? Kleur een duim.",
       "no": "Kan begge ha det gøy nå? Sett ring rundt tommel opp eller tommel ned.",
-      "fi": "Onko kummallakin mukavaa? Ympyröi peukalo."
+      "fi": "Onko kaikilla mukavaa? Ympyröi peukalo."
     },
     "2": {
       "fr": "Regarde la file. Qui passera à son tour ? Entoure.",
@@ -10414,7 +10414,7 @@
       "fr": "Écoute bien. Entoure la famille. Il y a trois images !",
       "nl": "Hoeveel mensen wonen hier? Tel ze en omcirkel het getal.",
       "no": "Hvor mange bor her? Tell, og sett ring rundt tallet.",
-      "fi": "Montako täällä asuu? Laske ja ympyröi oikea luku."
+      "fi": "Montako ihmistä täällä asuu? Laske ja ympyröi oikea luku."
     },
     "3": {
       "en": "Look at the families. Every one is a family. Draw everyone in your home in the big box and one thing your family does together in the other box. Your teacher writes the names you say.",
@@ -10423,7 +10423,7 @@
       "fr": "Est-ce vrai ? Entoure le pouce. Dessine des personnes que tu aimes.",
       "nl": "Teken wie bij jou horen. Wat doen jullie graag samen? Kleur het.",
       "no": "Tegn de som hører til hos deg. Fargelegg ringen under det dere liker å gjøre sammen.",
-      "fi": "Piirrä perheesi. Väritä ympyrä sen kuvan alta, mitä teette mielellänne yhdessä."
+      "fi": "Piirrä perheesi. Mitä olisi mukava tehdä yhdessä? Väritä sen kuvan ympyrä."
     }
   },
   "K-715": {
@@ -10529,7 +10529,7 @@
       "fr": "Regarde le plan. Écoute : où va-t-on ? Entoure.",
       "nl": "Kijk naar de straat. Wat staat ertussen? Omcirkel het.",
       "no": "Se på gata. Hva er i midten? Sett ring rundt det.",
-      "fi": "Katso tietä ja kuuntele. Mikä on kahden rakennuksen välissä? Ympyröi se."
+      "fi": "Katso tietä ja kuuntele. Mikä on kahden paikan välissä? Ympyröi se."
     },
     "2": {
       "sv": "Lyssna. Vilket av de sex ställena är det? Skriv 1, 2 och 3. Rita något nära er.",
@@ -10577,7 +10577,7 @@
     },
     "2": {
       "no": "Hvem bruker hva på jobben? Tegn en strek.",
-      "fi": "Kuka tarvitsee mitäkin työssään? Vedä viiva oikeaan kuvaan."
+      "fi": "Kuuntele, kuka rivillä on. Mitä hän tarvitsee työssään? Vedä viiva oikeaan kuvaan."
     },
     "3": {
       "en": "Draw a line from each problem to the school helper who can help. Then draw a helper you met on our school walk.",
@@ -21686,7 +21686,7 @@
       "fr": "Est-ce une bonne façon de jouer avec les autres ? Entoure le pouce.",
       "nl": "Kijken, hoi zeggen, vragen, spelen: schrijf 1 tot en met 4.",
       "no": "Se, si hei, spørre og leke: Skriv 1, 2, 3 og 4 i riktig rekkefølge.",
-      "fi": "Katso, sano hei, kysy ja leiki. Kirjoita kuviin 1, 2, 3 ja 4."
+      "fi": "Miten lapset pääsevät leikkimään yhdessä? Kirjoita kuviin 1, 2, 3 ja 4."
     },
     "3": {
       "en": "Number the steps, circle a face for each card, and draw.",
@@ -21695,7 +21695,7 @@
       "fr": "Que peux-tu dire ? Entoure le bon numéro. Dessine un jeu à plusieurs.",
       "nl": "Wat kun je zeggen of doen? Omcirkel 1, 2 of 3. Teken met wie jij wilt spelen.",
       "no": "Hva kan du si eller gjøre? Sett ring rundt 1, 2 eller 3. Tegn en venn.",
-      "fi": "Kuuntele. Mitä sanot? Ympyröi 1, 2 tai 3. Piirrä alas teidän leikkinne."
+      "fi": "Kuuntele. Mitä sanot tai teet? Ympyröi 1, 2 tai 3. Piirrä alas teidän leikkinne."
     }
   },
   "K-808": {
@@ -21706,7 +21706,7 @@
       "fr": "Est-ce que cela aide ? Entoure le pouce.",
       "nl": "Wie helpt er? Kleur een duim omhoog of omlaag.",
       "no": "Hjelper det barna gjør her? Sett ring rundt tommel opp eller tommel ned.",
-      "fi": "Kuka auttaa? Katso kuvaa ja ympyröi peukalo."
+      "fi": "Auttaako joku? Katso kuvaa ja ympyröi peukalo."
     },
     "2": {
       "en": "Number the steps. Then circle a face for each card.",
@@ -25102,7 +25102,7 @@
       "sv": "Skriv 1 till 4. Lyssna och ringa in tummen. Rita klassens regel.",
       "nl": "Schrijf 1 tot en met 4. Klopt het? Kleur een duim. Teken wie je helpt.",
       "no": "Skriv 1, 2, 3 og 4. Er det riktig? Sett ring rundt tommelen. Tegn en som hjelper deg.",
-      "fi": "Kirjoita 1, 2, 3 ja 4. Pitääkö se paikkansa? Ympyröi peukalo. Piirrä auttaja."
+      "fi": "Kirjoita 1, 2, 3 ja 4. Kuuntele. Onko näin hyvä? Ympyröi peukalo. Piirrä auttaja."
     }
   },
   "G1-895": {
@@ -25318,7 +25318,7 @@
       "sv": "Rita när det inte gick. Rita hur du provar igen.",
       "fr": "Que peut-on se dire ? Coche. Raconte une chose que tu as apprise en essayant encore.",
       "nl": "Wat zeg je tegen jezelf als iets niet lukt? Kleur een duim. Teken wat jij oefent.",
-      "fi": "Kuuntele. Auttaako se sinua yrittämään? Ympyröi peukalo. Piirrä, mitä harjoittelet."
+      "fi": "Joku sanoo itselleen näin. Auttaako se? Ympyröi peukalo. Piirrä, mitä itse harjoittelet."
     }
   },
   "K-871": {
@@ -25341,7 +25341,7 @@
       "de": "Verbinde die Dinge mit ihren Kisten. Kreise das Ding in der falschen Kiste ein und wie man eine Schere richtig trägt.",
       "sv": "Vad ligger på fel hylla? Ringa in det.",
       "fr": "Est-ce une bonne idée ? Entoure le pouce. Dessine l’étiquette d’un bac.",
-      "fi": "Kuuntele. Onko se hyvä ajatus? Ympyröi peukalo. Piirrä alas laatikon kyltti."
+      "fi": "Kuuntele. Onko näin hyvä? Ympyröi peukalo. Piirrä alas laatikon kyltti."
     }
   },
   "K-872": {
@@ -25379,7 +25379,7 @@
       "sv": "Var är det bra för båda? Ringa in en bild i varje rad.",
       "fr": "Comment ont-ils fait ? Remets les images dans l’ordre. Puis entoure.",
       "nl": "Ze willen allebei hetzelfde. Wat helpt? Omcirkel alles wat helpt.",
-      "fi": "Kumpikin haluaa saman lelun. Mikä auttaa? Ympyröi neljä kuvaa."
+      "fi": "Kaksi lasta haluaa samaa. Mikä auttaa? Ympyröi neljä kuvaa."
     },
     "3": {
       "en": "Circle every fair way to share. Then draw your own fair way.",
@@ -25679,7 +25679,7 @@
       "fr": "À deux : coloriez votre rond si c’est oui. Dessinez ce que vous aimez tous les deux.",
       "nl": "Wat is bij jullie hetzelfde? Wat is anders? Teken het.",
       "no": "Fargelegg én ring hver nederst. Tegn noe som er likt hos dere, og noe som er ulikt.",
-      "fi": "Mitä teette yhdessä? Värittäkää ympyrät. Piirtäkää jotain samaa ja jotain eri."
+      "fi": "Mitä teette yhdessä? Värittäkää ympyrät. Piirtäkää jotain samanlaista ja erilaista."
     }
   },
   "K-888": {
@@ -25712,7 +25712,7 @@
     "1": {
       "en": "Draw a line from each tool to what it does. Color a star for each step.",
       "de": "Verbinde jedes Gerät mit dem, wobei es hilft. Male für jeden Schritt einen Stern aus.",
-      "fi": "Mitä laitteella tehdään? Vedä viiva laitteesta oikeaan kuvaan."
+      "fi": "Mitä laitteella tehdään? Vedä viivat: jokainen laite saa oman kuvan."
     },
     "2": {
       "en": "Match four tools to what they do. Color a star for each step.",
@@ -25722,7 +25722,7 @@
     "3": {
       "en": "Match four tools. Then number the tablet steps 1 to 4.",
       "de": "Verbinde vier Geräte. Schreibe dann die Zahlen 1 bis 4 zu den Tablet-Schritten.",
-      "fi": "Kolme valokuvaa päivästä: kirjoita 1, 2 ja 3. Piirrä oma kuvasi samasta päivästä."
+      "fi": "Kolme valokuvaa: mitä tapahtui ensin? Kirjoita 1, 2 ja 3. Piirrä neljäs kuva."
     }
   },
   "K-890": {
@@ -26840,7 +26840,7 @@
       "sv": "Lyssna. Vilken bild passar? Skriv 1 till 4. Rita två saker ni gör hemma.",
       "nl": "Kies drie groepen waar jij bij hoort. Kleur ze en teken wie erbij is.",
       "no": "Lytt. Hvilket bilde passer? Sett ring rundt det. Tegn noe dere pleier å gjøre.",
-      "fi": "Kuuntele arvoitus. Mitä perhe tekee? Ympyröi kuva. Piirrä, mitä teillä tehdään."
+      "fi": "Kuuntele arvoitus. Mitä perhe tekee? Ympyröi kuva. Piirrä tapa, josta sinä pidät."
     },
     "3": {
       "en": "Draw a line from each thing to the family picture where it belongs. Then draw a tradition your family keeps in the empty box.",
@@ -26848,7 +26848,7 @@
       "sv": "Lyssna och skriv 1 till 4. Rita vad ni gör och vad en kompis gör.",
       "nl": "Wie helpt de groep? Trek een lijn. Teken daarna jouw groepen.",
       "no": "Fargelegg ringen under det dere gjør, og under det du vil prøve. Tegn to ting dere gjør.",
-      "fi": "Väritä ympyrä: mitä teillä tehdään ja mitä haluat kokeilla? Piirrä arki ja juhla."
+      "fi": "Mistä tavasta pidät? Mitä haluat kokeilla? Väritä ympyrät. Piirrä arki ja juhla."
     }
   },
   "K-979": {
@@ -27113,7 +27113,7 @@
       "sv": "Lyssna och ringa in bilden. Rita vad du firar och vad en kompis firar.",
       "nl": "Wat doen mensen op bijna elk feest? Omcirkel. Teken jouw feest.",
       "no": "Hva gjør folk ofte på fest? Sett ring rundt fire ting. Tegn en fest.",
-      "fi": "Mitä juhlissa usein tehdään? Ympyröi neljä kuvaa. Piirrä juhla."
+      "fi": "Mihin juhlaan tämä kuuluu? Väritä oikea ympyrä. Piirrä juhla."
     }
   },
   "K-966": {
@@ -27124,7 +27124,7 @@
       "fr": "Chaque point est une voix. Quel choix a le plus de points ? Entoure-le.",
       "nl": "Waar stemden de meeste kinderen voor? Omcirkel het.",
       "no": "Hver røde prikk er én stemme. Hva fikk flest? Sett ring rundt det.",
-      "fi": "Punainen piste on yksi ääni. Mikä sai eniten ääniä? Ympyröi se."
+      "fi": "Punainen piste on yksi ääni. Kumpi sai enemmän ääniä? Ympyröi se."
     },
     "2": {
       "en": "Count the dots of three choices. For each question, check the choice with the most dots.",
@@ -27443,7 +27443,7 @@
       "fr": "Est-ce prudent ? Entoure le pouce.",
       "nl": "Wat kom jij onderweg tegen? Kleur de rondjes. Teken het mooiste.",
       "no": "Fargelegg ringen under det du ser på skoleveien. Tegn det fineste.",
-      "fi": "Mitä näet matkalla? Väritä joka riviltä yksi ympyrä. Piirrä hienoin asia."
+      "fi": "Mitä näet matkalla? Väritä niiden kuvien ympyrät. Piirrä hienoin asia."
     },
     "2": {
       "en": "Do you cross the street here? Check yes or no. Color the way green and circle the crosswalk.",
@@ -27461,7 +27461,7 @@
       "fr": "Trace le chemin le plus sûr et entoure son signe.",
       "nl": "Teken jouw weg van huis naar school. Zet een stip waar je goed moet opletten.",
       "no": "Tegn veien fra hjemmet ditt til skolen. Sett en rød prikk der du må se deg godt for.",
-      "fi": "Piirrä tie kodista kouluun. Piirrä punainen piste sinne, missä pysähdyt ja katsot."
+      "fi": "Piirrä reitti kodista kouluun. Piirrä punainen piste sinne, missä pysähdyt ja katsot."
     }
   },
   "K-921": {
@@ -31524,7 +31524,7 @@
       "sv": "I staden, på landsbygden eller på båda ställena? Färglägg ringen.",
       "nl": "In de stad, op het platteland of allebei? Kleur het rondje.",
       "no": "Mest i byen, mest på bygda, eller begge steder? Fargelegg ringen.",
-      "fi": "Kaupungissa, maalla vai kummassakin? Väritä oikea ympyrä."
+      "fi": "Missä tätä näkee eniten? Vai onko se tuttu kummassakin? Väritä oikea ympyrä."
     },
     "3": {
       "en": "Look at the six pictures. Tick: town or country? Draw what you like doing in town and in the country.",
@@ -31722,7 +31722,7 @@
       "sv": "Välj en fråga och ringa in bilden. Rita två tankar och en egen stor fråga.",
       "fr": "Grandir, c’est quoi ? Dessine-toi avant, maintenant et plus tard.",
       "no": "Lytt til spørsmålet. Tegn det du tenker. Tegn et spørsmål du lurer på.",
-      "fi": "Kuuntele kysymys. Piirrä, mitä ajattelet. Piirrä sitten, mitä itse ihmettelet."
+      "fi": "Kuuntele. Mitä ajattelet ja miksi? Piirrä se. Piirrä sitten, mitä itse ihmettelet."
     }
   },
   "K-786": {
@@ -31742,7 +31742,7 @@
       "fr": "Qui a besoin de quoi ? Relie.",
       "nl": "Wat heeft deze persoon nodig? Trek een lijn.",
       "no": "Hvem trenger hva? Tegn en strek.",
-      "fi": "Kuka tarvitsee mitä? Vedä viiva apuun."
+      "fi": "Mitä kukin tarvitsee? Vedä viiva oikeaan apuun."
     },
     "3": {
       "en": "Listen. Tick what helps, count two tallies and draw how you help a little child.",
@@ -32516,7 +32516,7 @@
       "fr": "Chante. Colorie le rond après chaque chanson.",
       "nl": "Luister naar het lied. Wat hoor je? Wat doe je erbij? Kleur het.",
       "no": "Lytt til sangen. Fargelegg ringen under det du hører, og under det du vil gjøre.",
-      "fi": "Tervehdi ja kuuntele laulu. Väritä joka riviltä yksi ympyrä."
+      "fi": "Kuuntele tervehdykset ja laulu. Väritä joka riviltä yksi ympyrä."
     },
     "2": {
       "en": "Listen to the song. Tick the missing picture and what comes next in the song.",
@@ -32525,7 +32525,7 @@
       "fr": "Chante et bouge. Entoure ce que ton corps a fait.",
       "nl": "Klap en stamp mee. Wat komt er nu? Omcirkel. Vul de liedkaart in.",
       "no": "Hva kommer nå? Sett ring rundt det. Fargelegg ringen under det du hører og vil gjøre.",
-      "fi": "Mitä tulee seuraavaksi? Ympyröi se. Kuuntele laulu ja väritä ympyrät."
+      "fi": "Mitä tulee seuraavaksi? Ympyröi se. Kuuntele. Väritä riveiltä 3 ja 4 yksi ympyrä."
     },
     "3": {
       "en": "Tick the missing picture and what comes next. Draw a song card for a song from your family.",
@@ -32534,7 +32534,7 @@
       "fr": "Dessine ta carte de chanson.",
       "nl": "Langer ritme: wat komt er nu? Omcirkel het. Teken waar het lied over gaat.",
       "no": "En lengre rytme: Hva kommer nå? Sett ring rundt det. Tegn sangen.",
-      "fi": "Pitkä rytmi: mitä tulee seuraavaksi? Ympyröi se. Piirrä, mistä laulu kertoo."
+      "fi": "Mitä tulee seuraavaksi? Ympyröi se. Väritä tervehdyksesi ympyrä. Piirrä laulun aihe."
     }
   },
   "K-792": {
@@ -35658,7 +35658,7 @@
       "sv": "Lyssna. Är det rättvist att säga så? Ringa in tummen upp eller tummen ner.",
       "fr": "Regarde l’image. Est-ce vrai ? Écoute et entoure le pouce.",
       "nl": "Hoe doe jij het? Kleur het rondje.",
-      "fi": "Mikä on sinun valintasi? Väritä joka riviltä yksi ympyrä."
+      "fi": "Mitä sinä valitset? Väritä joka riviltä yksi ympyrä."
     },
     "2": {
       "en": "Listen. Is it fair to everyone? Look, listen and circle the thumb.",
@@ -35706,7 +35706,7 @@
       "en": "Compare the pictures. Circle five new things. Draw something old where you live.",
       "sv": "Jämför bilderna. Ringa in fem nya saker. Rita något gammalt där ni bor.",
       "no": "Hva finnes fortsatt? Sett ring rundt tre ting. Tegn noe som var her før.",
-      "fi": "Mitkä ovat tallella? Ympyröi kolme kuvaa. Piirrä jotain, mitä täällä oli ennen."
+      "fi": "Mikä on yhä paikallaan? Ympyröi kolme kuvaa. Piirrä jotain, mitä täällä oli ennen."
     }
   },
   "G1-011": {
@@ -37563,7 +37563,7 @@
       "en": "Which picture do you want to talk about? Colour the heart.",
       "sv": "Vilken bild vill du prata om? Färglägg hjärtat.",
       "no": "Hvilket bilde vil du snakke om? Fargelegg hjertet.",
-      "fi": "Mistä kuvasta haluat jutella? Väritä joka riviltä yksi ympyrä."
+      "fi": "Kumpi kuva kiinnostaa sinua? Väritä joka riviltä yksi ympyrä."
     },
     "2": {
       "en": "What do you think is most important? Colour the hearts.",
@@ -43447,17 +43447,17 @@
     "1": {
       "en": "Draw a line from the mother to her baby.",
       "nl": "Wie wordt er geboren? Trek een lijn van moeder naar jong.",
-      "fi": "Kuka syntyy? Vedä viiva emosta poikaseen."
+      "fi": "Kuka syntyy? Vedä viiva oikeaan kuvaan."
     },
     "2": {
       "en": "Draw a line from each mother to her baby.",
       "nl": "Welk jong hoort bij welke moeder? Trek een lijn.",
-      "fi": "Kuka on kenenkin poikanen? Vedä viiva emosta poikaseen."
+      "fi": "Kuka syntyy kenelle? Vedä viiva isosta pieneen."
     },
     "3": {
       "en": "Draw lines. Then number how a child grows.",
       "nl": "Trek een lijn. Schrijf daarna 1, 2, 3 en 4: zo groeit een kindje.",
-      "fi": "Vedä viiva emosta poikaseen. Kirjoita sitten alakuviin 1, 2, 3 ja 4."
+      "fi": "Kuka syntyy kenelle? Vedä viiva isosta pieneen. Kirjoita alakuviin 1, 2, 3 ja 4."
     }
   },
   "K-217": {
@@ -43949,7 +43949,7 @@
     "2": {
       "en": "Write 1 to 6, from youngest to oldest. Circle the one who is like you.",
       "no": "Skriv 1 til 6, fra yngst til eldst. Sett ring rundt den som er like gammel som deg.",
-      "fi": "Kirjoita 1, 2, 3, 4, 5 ja 6 nuorimmasta vanhimpaan. Ympyröi se, joka on kuin sinä."
+      "fi": "Numeroi viisi kuvaa nuorimmasta vanhimpaan. Joku puuttuu. Piirrä hänet ruutuun."
     },
     "3": {
       "en": "Who says it? Listen and circle. Draw yourself as a grown-up: what do you do?",
@@ -44020,17 +44020,17 @@
     "1": {
       "en": "Listen to what to draw in each frame. The picture in the corner helps.",
       "no": "Lytt til hva du skal tegne i hver ramme. Bildet i hjørnet hjelper deg.",
-      "fi": "Kuuntele ja piirrä kumpaankin ruutuun muisto. Kulman kuva auttaa."
+      "fi": "Kuuntele. Piirrä muisto ja joku, jota haluat kiittää. Kulman kuva auttaa."
     },
     "2": {
       "en": "Three memories: listen, and draw in each frame.",
       "no": "Tre minner: Lytt, og tegn i hver ramme. Bildet i hjørnet hjelper deg.",
-      "fi": "Kuuntele ja piirrä kolme muistoa, yksi joka ruutuun. Kulman kuva auttaa."
+      "fi": "Kuuntele. Piirrä kaksi muistoa ja joku, jota haluat kiittää. Kulman kuva auttaa."
     },
     "3": {
       "en": "Listen, and draw in three frames. Put your handprint in the last one.",
       "no": "Lytt, og tegn i tre rammer. Lag et avtrykk av hånden i den siste.",
-      "fi": "Kuuntele ja piirrä kolme muistoa. Viimeiseen ruutuun painetaan kätesi kuva."
+      "fi": "Kuuntele ja piirrä kolmeen ruutuun. Viimeiseen ruutuun painetaan kädenjälkesi."
     }
   },
   "G1-292": {

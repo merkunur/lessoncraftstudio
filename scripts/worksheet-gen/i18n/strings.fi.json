@@ -8766,7 +8766,7 @@
   },
   "K-807": {
     "title": "Saanko tulla mukaan leikkiin?",
-    "instruction": "Katso, sano hei, kysy ja leiki. Kirjoita kuviin 1, 2, 3 ja 4."
+    "instruction": "Miten lapset pääsevät leikkimään yhdessä? Kirjoita kuviin 1, 2, 3 ja 4."
   },
   "K-960": {
     "title": "Teemme ryhmän säännöt yhdessä",
@@ -8798,7 +8798,7 @@
   },
   "K-873": {
     "title": "Kaksi kaveria ja yksi lelu",
-    "instruction": "Kumpikin haluaa saman lelun. Mikä auttaa? Ympyröi neljä kuvaa.",
+    "instruction": "Kaksi lasta haluaa samaa. Mikä auttaa? Ympyröi neljä kuvaa.",
     "printTitle": "Kaksi kaveria ja yksi lelu"
   },
   "K-301": {
@@ -8823,7 +8823,7 @@
   },
   "K-714": {
     "title": "Perheitä on monenlaisia",
-    "instruction": "Montako täällä asuu? Laske ja ympyröi oikea luku.",
+    "instruction": "Montako ihmistä täällä asuu? Laske ja ympyröi oikea luku.",
     "printTitle": "Perheitä on monenlaisia"
   },
   "K-716": {
@@ -8838,12 +8838,12 @@
   },
   "K-471": {
     "title": "Vauvasta vanhukseksi: ihmisen elämä",
-    "instruction": "Kirjoita 1, 2, 3, 4, 5 ja 6 nuorimmasta vanhimpaan. Ympyröi se, joka on kuin sinä.",
+    "instruction": "Numeroi viisi kuvaa nuorimmasta vanhimpaan. Joku puuttuu. Piirrä hänet ruutuun.",
     "printTitle": "Vauvasta vanhukseksi: ihmisen elämä"
   },
   "K-216": {
     "title": "Vauva vatsassa: kuka syntyy kenelle?",
-    "instruction": "Kuka on kenenkin poikanen? Vedä viiva emosta poikaseen.",
+    "instruction": "Kuka syntyy kenelle? Vedä viiva isosta pieneen.",
     "printTitle": "Vauva vatsassa: kuka syntyy kenelle?"
   },
   "K-751": {
@@ -8877,7 +8877,7 @@
   },
   "K-786": {
     "title": "Kuka tarvitsee apua? Kysyn ensin",
-    "instruction": "Kuka tarvitsee mitä? Vedä viiva apuun.",
+    "instruction": "Mitä kukin tarvitsee? Vedä viiva oikeaan apuun.",
     "printTitle": "Kuka tarvitsee apua? Kysyn ensin"
   },
   "K-156": {
@@ -8886,8 +8886,8 @@
     "printTitle": "Suomen lippu ja 6. joulukuuta"
   },
   "K-978": {
-    "title": "Meidän ryhmämme perheet juhlivat",
-    "instruction": "Kuuntele arvoitus. Mitä perhe tekee? Ympyröi kuva. Piirrä, mitä teillä tehdään."
+    "title": "Meidän ryhmämme perheiden tavat",
+    "instruction": "Kuuntele arvoitus. Mitä perhe tekee? Ympyröi kuva. Piirrä tapa, josta sinä pidät."
   },
   "K-965": {
     "title": "Kenen juhla? Mikä kuuluu mihin?",
@@ -8910,13 +8910,13 @@
   },
   "K-791": {
     "title": "Lauluja ja tervehdyksiä ryhmämme kielillä",
-    "instruction": "Mitä tulee seuraavaksi? Ympyröi se. Kuuntele laulu ja väritä ympyrät.",
+    "instruction": "Mitä tulee seuraavaksi? Ympyröi se. Kuuntele. Väritä riveiltä 3 ja 4 yksi ympyrä.",
     "printTitle": "Lauluja ja tervehdyksiä ryhmämme kielillä"
   },
   "K-779": {
-    "title": "Millä meillä syödään? Haarukka, puikot ja kädet",
+    "title": "Millä syödään? Lusikka, puikot ja kädet",
     "instruction": "Lusikalla, puikoilla vai käsin? Väritä oikea ympyrä.",
-    "printTitle": "Millä meillä syödään? Haarukka, puikot ja kädet"
+    "printTitle": "Millä syödään? Lusikka, puikot ja kädet"
   },
   "K-723": {
     "title": "Kartta meidän tiestämme",
@@ -8924,7 +8924,7 @@
   },
   "K-777": {
     "title": "Kaupungissa ja maalla",
-    "instruction": "Kaupungissa, maalla vai kummassakin? Väritä oikea ympyrä.",
+    "instruction": "Missä tätä näkee eniten? Vai onko se tuttu kummassakin? Väritä oikea ympyrä.",
     "printTitle": "Kaupungissa ja maalla"
   },
   "K-724": {
@@ -8953,7 +8953,7 @@
   },
   "K-725": {
     "title": "Koulun aikuiset: kuka auttaa missäkin?",
-    "instruction": "Kuka tarvitsee mitäkin työssään? Vedä viiva oikeaan kuvaan.",
+    "instruction": "Kuuntele, kuka rivillä on. Mitä hän tarvitsee työssään? Vedä viiva oikeaan kuvaan.",
     "printTitle": "Koulun aikuiset: kuka auttaa missäkin?"
   },
   "K-812": {
@@ -8971,7 +8971,7 @@
   },
   "K-590": {
     "title": "Kiitos, esikouluvuosi!",
-    "instruction": "Kuuntele ja piirrä kolme muistoa, yksi joka ruutuun. Kulman kuva auttaa."
+    "instruction": "Kuuntele. Piirrä kaksi muistoa ja joku, jota haluat kiittää. Kulman kuva auttaa."
   },
   "K-173": {
     "title": "Lähdemme lähelle: kirjasto, tori ja teatteri",

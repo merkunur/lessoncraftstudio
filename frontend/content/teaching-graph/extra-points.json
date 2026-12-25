@@ -13115,6 +13115,27 @@
    "strand": "Social Studies",
    "code": "READINESS:laskiainen-shrovetide",
    "skill": "Read about Shrovetide, compare lengths and follow the rules of the sledding hill."
+  },
+  {
+   "tp": "K:visit-nearby",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:visit-nearby",
+   "skill": "Get ready for a visit to a library, a museum, a market or a workplace nearby, know how one behaves there and tell afterwards what one saw"
+  },
+  {
+   "tp": "K:news-of-the-week",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:news-of-the-week",
+   "skill": "Tell and draw one piece of news of the week: what happened, where, and how it made one feel"
+  },
+  {
+   "tp": "K:true-tale-or-ad",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:true-tale-or-ad",
+   "skill": "Tell a true picture, a made-up one and an advertisement apart, find what in an advertisement makes one want the thing, and ask an adult when unsure"
   }
  ]
 }

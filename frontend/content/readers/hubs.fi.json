@@ -6854,6 +6854,1396 @@
       "theme": "space",
       "noun": "sun"
      }
+    },
+    {
+     "id": "bussi-karkaa",
+     "title": "Bussi karkaa!",
+     "pictureWords": [
+      "bussi",
+      "jalkojen",
+      "nenän",
+      "sydän",
+      "kasvot",
+      "vettä",
+      "juoksija"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-bussikarkaa",
+      "color": null,
+      "talk": "minikirjat-k631-bussikarkaa"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "nelja-poikasta",
+     "title": "Neljä poikasta",
+     "pictureWords": [
+      "merikotka",
+      "männyn",
+      "kaloissa",
+      "munien",
+      "talvella",
+      "köyden",
+      "rannalla"
+     ],
+     "newWords": [
+      "1975"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-neljapoikasta",
+      "color": null,
+      "talk": "minikirjat-k631-neljapoikasta"
+     },
+     "cover": null
+    },
+    {
+     "id": "kesa-keskella-talvea",
+     "title": "Kesä keskellä talvea",
+     "pictureWords": [
+      "karttapallo",
+      "Suomella",
+      "aurinko",
+      "aurinkolasitkin",
+      "pingviinit",
+      "lämpömittaria",
+      "laatikoihin"
+     ],
+     "newWords": [
+      "Etelämanner",
+      "Aboa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kesakeskellatalvea",
+      "color": null,
+      "talk": "minikirjat-k631-kesakeskellatalvea"
+     },
+     "cover": {
+      "theme": "birds",
+      "noun": "penguin"
+     }
+    },
+    {
+     "id": "dinosaurus-koulun-pihalla",
+     "title": "Dinosaurus koulun pihalla",
+     "pictureWords": [
+      "köyttä",
+      "velociraptor",
+      "tyrannosaurus",
+      "argentinosaurus",
+      "kaulahuivinsa",
+      "auton",
+      "varpunen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-dinosauruskoulunpihalla",
+      "color": null,
+      "talk": "minikirjat-k631-dinosauruskoulunpihalla"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "tyrannosaurus_rex"
+     }
+    },
+    {
+     "id": "unohdettu-kirkko",
+     "title": "Unohdettu kirkko",
+     "pictureWords": [
+      "veneellä",
+      "kirveeseen",
+      "mänty",
+      "tornin",
+      "ovi",
+      "hämmästyi",
+      "maailman"
+     ],
+     "newWords": [
+      "1763",
+      "Leppänen"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-unohdettukirkko",
+      "color": null,
+      "talk": "minikirjat-k631-unohdettukirkko"
+     },
+     "cover": null
+    },
+    {
+     "id": "muhkun-vanha-takki",
+     "title": "Muhkun vanha takki",
+     "pictureWords": [
+      "lammas",
+      "sakset",
+      "ämpäriin",
+      "lankaa",
+      "puikot",
+      "villapaita",
+      "karitsan"
+     ],
+     "newWords": [
+      "keritsin"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-muhkunvanhatakki",
+      "color": null,
+      "talk": "minikirjat-k631-muhkunvanhatakki"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "sheep"
+     }
+    },
+    {
+     "id": "tanssi-nayttaa-tien",
+     "title": "Tanssi näyttää tien",
+     "pictureWords": [
+      "mehiläinen",
+      "pesässä",
+      "kynällä",
+      "aurinkoon",
+      "apilat",
+      "palkinnon",
+      "hunajaa"
+     ],
+     "newWords": [
+      "Frisch"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-tanssinayttaatien",
+      "color": null,
+      "talk": "minikirjat-k631-tanssinayttaatien"
+     },
+     "cover": null
+    },
+    {
+     "id": "lainattu-maalivahti",
+     "title": "Lainattu maalivahti",
+     "pictureWords": [
+      "kiekkoa",
+      "kuumetta",
+      "kypärä",
+      "ihmettelee",
+      "pilli",
+      "hanskaan",
+      "kaakaota"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-lainattumaalivahti",
+      "color": null,
+      "talk": "minikirjat-k631-lainattumaalivahti"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "hockey"
+     }
+    },
+    {
+     "id": "avain-vailla-lukkoa",
+     "title": "Avain vailla lukkoa",
+     "pictureWords": [
+      "avain",
+      "portaita",
+      "lukkoon",
+      "mummi",
+      "huivin",
+      "ovella",
+      "kirjasi"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-avainvaillalukkoa",
+      "color": null,
+      "talk": "minikirjat-k631-avainvaillalukkoa"
+     },
+     "cover": {
+      "theme": "around the house",
+      "noun": "key"
+     }
+    },
+    {
+     "id": "suksi-suossa",
+     "title": "Suksi suossa",
+     "pictureWords": [
+      "lapio",
+      "suksi",
+      "sammalen",
+      "Kartalle",
+      "hirven",
+      "lahja",
+      "hiihtäjä"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-suksisuossa",
+      "color": null,
+      "talk": "minikirjat-k631-suksisuossa"
+     },
+     "cover": null
+    },
+    {
+     "id": "sumussa-soi-trumpetti",
+     "title": "Sumussa soi trumpetti",
+     "pictureWords": [
+      "trumpetti",
+      "veneensä",
+      "sumu",
+      "kompassi",
+      "sävel",
+      "korvansa",
+      "kala"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-sumussasoitrumpetti",
+      "color": null,
+      "talk": "minikirjat-k631-sumussasoitrumpetti"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "trumpet"
+     }
+    },
+    {
+     "id": "koulu-tulee-taloon",
+     "title": "Koulu tulee taloon",
+     "pictureWords": [
+      "hevonen",
+      "pöydän",
+      "kirja",
+      "puuroa",
+      "viikot",
+      "kylästä",
+      "opettajan"
+     ],
+     "newWords": [
+      "kiertokoulu",
+      "Puumalassa",
+      "1951"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-koulutuleetaloon",
+      "color": null,
+      "talk": "minikirjat-k631-koulutuleetaloon"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "horse"
+     }
+    },
+    {
+     "id": "ilmapallo-joka-mittaa-saan",
+     "title": "Pallo tutkii säätä",
+     "pictureWords": [
+      "ilmapallo",
+      "omena",
+      "lämpömittari",
+      "lentokoneet",
+      "pakkanen",
+      "kuumailmapallo",
+      "sateenvarjon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-ilmapallojokamittaasaan",
+      "color": null,
+      "talk": "minikirjat-k631-ilmapallojokamittaasaan"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "balloon"
+     }
+    },
+    {
+     "id": "joki-lahtee-merelle",
+     "title": "Joki lähtee merelle",
+     "pictureWords": [
+      "järvestä",
+      "pohjoiseen",
+      "siltojen",
+      "mutkia",
+      "taimen",
+      "autoja",
+      "meri"
+     ],
+     "newWords": [
+      "Vantaanjoki"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-jokilahteemerelle",
+      "color": null,
+      "talk": "minikirjat-k631-jokilahteemerelle"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "river"
+     }
+    },
+    {
+     "id": "kuka-huutaa-pimeassa",
+     "title": "Kuka huutaa pimeässä?",
+     "pictureWords": [
+      "kuu",
+      "pohjanlepakko",
+      "korva",
+      "hyttyseen",
+      "koivu",
+      "jääpuikko",
+      "ikkuna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kukahuutaapimeassa",
+      "color": null,
+      "talk": "minikirjat-k631-kukahuutaapimeassa"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "koodi-taululla",
+     "title": "Koodi taululla",
+     "pictureWords": [
+      "taululla",
+      "laskimella",
+      "kynän",
+      "kauhistuu",
+      "tulivuoren",
+      "lusikalla",
+      "iloinen"
+     ],
+     "newWords": [
+      "11",
+      "15",
+      "5"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kooditaululla",
+      "color": null,
+      "talk": "minikirjat-k631-kooditaululla"
+     },
+     "cover": null
+    },
+    {
+     "id": "kala-roskista",
+     "title": "Kala roskista",
+     "pictureWords": [
+      "rannalle",
+      "juomapullo",
+      "ämpäri",
+      "köydestä",
+      "pensseli",
+      "lokki",
+      "roskiksen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kalaroskista",
+      "color": null,
+      "talk": "minikirjat-k631-kalaroskista"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "bucket"
+     }
+    },
+    {
+     "id": "nalle-vaarassa-repussa",
+     "title": "Nalle väärässä repussa",
+     "pictureWords": [
+      "reppunsa",
+      "nalle",
+      "junassa",
+      "puhelimesta",
+      "hiihtämässä",
+      "puuroa",
+      "kellon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-nallevaarassarepussa",
+      "color": null,
+      "talk": "minikirjat-k631-nallevaarassarepussa"
+     },
+     "cover": null
+    },
+    {
+     "id": "mika-soittimessa-varisee",
+     "title": "Mikä soittimessa värisee?",
+     "pictureWords": [
+      "kuminauha",
+      "kitarassa",
+      "harpussa",
+      "huilussa",
+      "rummun",
+      "haitari",
+      "suu"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-mikasoittimessavarisee",
+      "color": null,
+      "talk": "minikirjat-k631-mikasoittimessavarisee"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "accordion"
+     }
+    },
+    {
+     "id": "luu-autotallissa",
+     "title": "Luu autotallissa",
+     "pictureWords": [
+      "lapio",
+      "luu",
+      "ihmetteli",
+      "autotalliin",
+      "painoi",
+      "norsun",
+      "jäälautta"
+     ],
+     "newWords": [
+      "Suomusjärvellä"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-luuautotallissa",
+      "color": null,
+      "talk": "minikirjat-k631-luuautotallissa"
+     },
+     "cover": null
+    },
+    {
+     "id": "pyora-ilman-polkimia",
+     "title": "Pyörä ilman polkimia",
+     "pictureWords": [
+      "pyörässä",
+      "etupyörään",
+      "hevonen",
+      "sana",
+      "renkaat",
+      "poliisi",
+      "pyörääsi"
+     ],
+     "newWords": [
+      "1869",
+      "velosipedi"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-pyorailmanpolkimia",
+      "color": null,
+      "talk": "minikirjat-k631-pyorailmanpolkimia"
+     },
+     "cover": null
+    },
+    {
+     "id": "herra-kolinen",
+     "title": "Herra Kolinen",
+     "pictureWords": [
+      "luuranko",
+      "kämmentään",
+      "kuppi",
+      "vahtimestari",
+      "oven",
+      "nojatuolissa",
+      "paketin"
+     ],
+     "newWords": [
+      "Kolinen"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-herrakolinen",
+      "color": null,
+      "talk": "minikirjat-k631-herrakolinen"
+     },
+     "cover": null
+    },
+    {
+     "id": "kissa-joka-kuunteli",
+     "title": "Kissa kuuntelee",
+     "pictureWords": [
+      "kirjastossa",
+      "kissa",
+      "kirjaa",
+      "tuoli",
+      "puhelimeen",
+      "Topi",
+      "hyllyn"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kissajokakuunteli",
+      "color": null,
+      "talk": "minikirjat-k631-kissajokakuunteli"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "cat"
+     }
+    },
+    {
+     "id": "aura-taivaalla",
+     "title": "Aura taivaalla",
+     "pictureWords": [
+      "kurkia",
+      "jyviä",
+      "pohjoisesta",
+      "trumpetti",
+      "lentokone",
+      "karttapallosta",
+      "karpalot"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-aurataivaalla",
+      "color": null,
+      "talk": "minikirjat-k631-aurataivaalla"
+     },
+     "cover": null
+    },
+    {
+     "id": "virhe-sivulla-yhdeksan",
+     "title": "Virhe sivulla yhdeksän",
+     "pictureWords": [
+      "kirjailija",
+      "siveltimen",
+      "jänis",
+      "paperia",
+      "ketun",
+      "kello",
+      "kirja"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-virhesivullayhdeksan",
+      "color": null,
+      "talk": "minikirjat-k631-virhesivullayhdeksan"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "savua-pellon-ylla",
+     "title": "Savua pellon yllä",
+     "pictureWords": [
+      "hevosella",
+      "lapioilla",
+      "juna",
+      "pannu",
+      "Hämmästyi",
+      "kelloa"
+     ],
+     "newWords": [
+      "1862",
+      "Hämeenlinnaan"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-savuapellonylla",
+      "color": null,
+      "talk": "minikirjat-k631-savuapellonylla"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "train"
+     }
+    },
+    {
+     "id": "suo-nappaa-saappaan",
+     "title": "Suo nappaa saappaan",
+     "pictureWords": [
+      "saapas",
+      "pesusieni",
+      "lapiolla",
+      "kihokki",
+      "kurki",
+      "karpalo",
+      "polkua"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-suonappaasaappaan",
+      "color": null,
+      "talk": "minikirjat-k631-suonappaasaappaan"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "rain_boots"
+     }
+    },
+    {
+     "id": "mummin-salainen-paikka",
+     "title": "Mummin salainen paikka",
+     "pictureWords": [
+      "kanttarelleja",
+      "polku",
+      "kiven",
+      "tatti",
+      "koivun",
+      "paperille",
+      "pannulla"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-mumminsalainenpaikka",
+      "color": null,
+      "talk": "minikirjat-k631-mumminsalainenpaikka"
+     },
+     "cover": null
+    }
+   ]
+  },
+  {
+   "level": "I",
+   "slug": "taso-i",
+   "hasPage": true,
+   "grades": [
+    2,
+    3
+   ],
+   "metaTitle": "Kuvalliset minikirjat 2. ja 3. luokalle, taso I",
+   "metaDescription": "Tulostettavia kuvallisia minikirjoja, taso I: seitsemän sivun kirjoja, pidempiä tekstejä ja enemmän uusia sanoja. Lukemisen harjoitteluun 2. ja 3. luokalle.",
+   "books": [
+    {
+     "id": "kevat-kavelee-pohjoiseen",
+     "title": "Kevät kävelee pohjoiseen",
+     "pictureWords": [
+      "leskenlehti",
+      "pohjoiseen",
+      "pajunkissat",
+      "lehti",
+      "jään",
+      "aurinko",
+      "vihkoon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kevatkaveleepohjoiseen",
+      "color": null,
+      "talk": "minikirjat-k631-kevatkaveleepohjoiseen"
+     },
+     "cover": null
+    },
+    {
+     "id": "kuka-antoi-jarvelle-nimen",
+     "title": "Kuka antoi järvelle nimen?",
+     "pictureWords": [
+      "järviä",
+      "jäätä",
+      "suli",
+      "Haukilampi",
+      "ämpäriin",
+      "kartassa",
+      "kynä"
+     ],
+     "newWords": [
+      "Mustalampi"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kukaantoijarvellenimen",
+      "color": null,
+      "talk": "minikirjat-k631-kukaantoijarvellenimen"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "lake"
+     }
+    },
+    {
+     "id": "linna-jossa-asutaan",
+     "title": "Linna, jossa asutaan",
+     "pictureWords": [
+      "lautta",
+      "kiviä",
+      "kuningas",
+      "sukellusvene",
+      "taskulamppu",
+      "reppunsa",
+      "majakka"
+     ],
+     "newWords": [
+      "Vesikko",
+      "1748"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-linnajossaasutaan",
+      "color": null,
+      "talk": "minikirjat-k631-linnajossaasutaan"
+     },
+     "cover": null
+    },
+    {
+     "id": "tohtori-joka-kuunteli",
+     "title": "Tohtori, joka kuunteli",
+     "pictureWords": [
+      "kengät",
+      "laulettiin",
+      "päivää",
+      "paperia",
+      "kantele",
+      "kirja",
+      "liput"
+     ],
+     "newWords": [
+      "Lönnrot",
+      "Perttunen",
+      "1835"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-tohtorijokakuunteli",
+      "color": null,
+      "talk": "minikirjat-k631-tohtorijokakuunteli"
+     },
+     "cover": null
+    },
+    {
+     "id": "yhdeksan-lukkoa",
+     "title": "Yhdeksän lukkoa",
+     "pictureWords": [
+      "veneellä",
+      "kantelettaan",
+      "voita",
+      "härkä",
+      "kurki",
+      "kotkaksi",
+      "aallot"
+     ],
+     "newWords": [
+      "Sampo",
+      "Pohjola",
+      "Louhi"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-yhdeksanlukkoa",
+      "color": null,
+      "talk": "minikirjat-k631-yhdeksanlukkoa"
+     },
+     "cover": null
+    },
+    {
+     "id": "valo-ilman-tulta",
+     "title": "Valo ilman tulta",
+     "pictureWords": [
+      "koski",
+      "lyhty",
+      "paitoihin",
+      "lamppu",
+      "karttapallosta",
+      "voimalaitos",
+      "lampun"
+     ],
+     "newWords": [
+      "Finlayson",
+      "1882"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-valoilmantulta",
+      "color": null,
+      "talk": "minikirjat-k631-valoilmantulta"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "lantern"
+     }
+    },
+    {
+     "id": "kuusitoista-aamua",
+     "title": "Kuusitoista aamua",
+     "pictureWords": [
+      "astronautti",
+      "makuupussi",
+      "maapallon",
+      "hammastahnaa",
+      "pyörällä",
+      "muistiin",
+      "puhelimen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kuusitoistaaamua",
+      "color": null,
+      "talk": "minikirjat-k631-kuusitoistaaamua"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "astronaut"
+     }
+    },
+    {
+     "id": "valaan-uusi-laulu",
+     "title": "Valaan uusi laulu",
+     "pictureWords": [
+      "ryhävalas",
+      "minuuttia",
+      "säveliä",
+      "karttapallosta",
+      "aaltojen",
+      "valas",
+      "suusta"
+     ],
+     "newWords": [
+      "Australiassa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-valaanuusilaulu",
+      "color": null,
+      "talk": "minikirjat-k631-valaanuusilaulu"
+     },
+     "cover": null
+    },
+    {
+     "id": "vino-pikku-astia",
+     "title": "Vino pikku astia",
+     "pictureWords": [
+      "järven",
+      "sormella",
+      "kammalla",
+      "nuotiossa",
+      "kalakeitto",
+      "lapion",
+      "kämmenelle"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-vinopikkuastia",
+      "color": null,
+      "talk": "minikirjat-k631-vinopikkuastia"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "hand"
+     }
+    },
+    {
+     "id": "passi-muurilla",
+     "title": "Pässi muurilla",
+     "pictureWords": [
+      "linna",
+      "lampaita",
+      "ukkonen",
+      "pässi",
+      "kauhistuivat",
+      "iloisia",
+      "kirjoissa"
+     ],
+     "newWords": [
+      "1475"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-passimuurilla",
+      "color": null,
+      "talk": "minikirjat-k631-passimuurilla"
+     },
+     "cover": null
+    },
+    {
+     "id": "unikeko-lentaa-mereen",
+     "title": "Unikeko lentää mereen",
+     "pictureWords": [
+      "sängyssä",
+      "lukon",
+      "trumpetti",
+      "yöpuku",
+      "mereen",
+      "kunnia",
+      "herätyskello"
+     ],
+     "newWords": [
+      "Naantalissa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-unikekolentaamereen",
+      "color": null,
+      "talk": "minikirjat-k631-unikekolentaamereen"
+     },
+     "cover": null
+    },
+    {
+     "id": "koulumatka-kasvaa",
+     "title": "Koulumatka kasvaa",
+     "pictureWords": [
+      "ukki",
+      "pakkasta",
+      "halko",
+      "hirvi",
+      "kartan",
+      "mummi",
+      "sydän"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-koulumatkakasvaa",
+      "color": null,
+      "talk": "minikirjat-k631-koulumatkakasvaa"
+     },
+     "cover": null
+    },
+    {
+     "id": "tahti-polven-korkeudella",
+     "title": "Tähti polven korkeudella",
+     "pictureWords": [
+      "auto",
+      "hevonen",
+      "taskulamppu",
+      "kävelijä",
+      "lumihiutale",
+      "heijastimen",
+      "heijastin"
+     ],
+     "newWords": [
+      "Lehti"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-tahtipolvenkorkeudella",
+      "color": null,
+      "talk": "minikirjat-k631-tahtipolvenkorkeudella"
+     },
+     "cover": null
+    },
+    {
+     "id": "viidakko-pakkasen-keskella",
+     "title": "Viidakko pakkasessa",
+     "pictureWords": [
+      "pakkanen",
+      "palmu",
+      "jättilumme",
+      "valkoinen",
+      "vaaleanpunainen",
+      "ikkunat",
+      "jään"
+     ],
+     "newWords": [
+      "jättilumme",
+      "Kaisaniemen"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-viidakkopakkasenkeskella",
+      "color": null,
+      "talk": "minikirjat-k631-viidakkopakkasenkeskella"
+     },
+     "cover": {
+      "theme": "tree",
+      "noun": "palm"
+     }
+    },
+    {
+     "id": "puoliksi-suolainen",
+     "title": "Vähän suolainen meri",
+     "pictureWords": [
+      "suolaa",
+      "hauki",
+      "silakka",
+      "sinisimpukka",
+      "rakkolevä",
+      "hylje",
+      "viemäriin"
+     ],
+     "newWords": [
+      "Itämeri"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-puoliksisuolainen",
+      "color": null,
+      "talk": "minikirjat-k631-puoliksisuolainen"
+     },
+     "cover": null
+    },
+    {
+     "id": "hissi-maan-sisaan",
+     "title": "Hissi maan sisään",
+     "pictureWords": [
+      "hissi",
+      "metro",
+      "kiveä",
+      "lämpömittari",
+      "lautanen",
+      "nenääsi",
+      "maapallon"
+     ],
+     "newWords": [
+      "Outokummussa"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-hissimaansisaan",
+      "color": null,
+      "talk": "minikirjat-k631-hissimaansisaan"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "subway"
+     }
+    },
+    {
+     "id": "kuva-nurinpain",
+     "title": "Kuva ylösalaisin",
+     "pictureWords": [
+      "silmäsi",
+      "lamppu",
+      "männyn",
+      "kuva",
+      "aivot",
+      "lasit",
+      "lusikka"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kuvanurinpain",
+      "color": null,
+      "talk": "minikirjat-k631-kuvanurinpain"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "eye"
+     }
+    },
+    {
+     "id": "posti-yli-jaan",
+     "title": "Posti jään yli",
+     "pictureWords": [
+      "kirje",
+      "veneen",
+      "kompassi",
+      "jäätä",
+      "torveen",
+      "hevonen",
+      "postinkantaja"
+     ],
+     "newWords": [
+      "1638",
+      "Ahvenanmaan"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-postiylijaan",
+      "color": null,
+      "talk": "minikirjat-k631-postiylijaan"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "ice"
+     }
+    },
+    {
+     "id": "juoksija-ja-kello",
+     "title": "Juoksija ja kello",
+     "pictureWords": [
+      "leipurin",
+      "vihkoon",
+      "kello",
+      "kultamitalin",
+      "laiva",
+      "tulen"
+     ],
+     "newWords": [
+      "1924"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-juoksijajakello",
+      "color": null,
+      "talk": "minikirjat-k631-juoksijajakello"
+     },
+     "cover": null
+    },
+    {
+     "id": "valot-pois",
+     "title": "Valot pois!",
+     "pictureWords": [
+      "yöpuku",
+      "taskulamppu",
+      "kuu",
+      "pisteitä",
+      "sormi",
+      "lohikäärme",
+      "sängystä"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-valotpois",
+      "color": null,
+      "talk": "minikirjat-k631-valotpois"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "dragon"
+     }
+    },
+    {
+     "id": "matto-muistaa",
+     "title": "Matto muistaa",
+     "pictureWords": [
+      "räsymatto",
+      "mekostani",
+      "paidasta",
+      "farkuista",
+      "surulliseksi",
+      "sakset",
+      "yöpuvustasi"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-mattomuistaa",
+      "color": null,
+      "talk": "minikirjat-k631-mattomuistaa"
+     },
+     "cover": null
+    },
+    {
+     "id": "pulla-maailmalta",
+     "title": "Pulla maailmalta",
+     "pictureWords": [
+      "pulla",
+      "vehnä",
+      "voi",
+      "karttapallon",
+      "laiva",
+      "korvapuusti",
+      "lokakuuta"
+     ],
+     "newWords": [
+      "kaneli",
+      "kardemumma"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-pullamaailmalta",
+      "color": null,
+      "talk": "minikirjat-k631-pullamaailmalta"
+     },
+     "cover": null
+    },
+    {
+     "id": "koysi-pitaa",
+     "title": "Köysi pitää",
+     "pictureWords": [
+      "tikkaita",
+      "ohjaaja",
+      "pelottaa",
+      "kädet",
+      "köysi",
+      "hämähäkki",
+      "kello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-koysipitaa",
+      "color": null,
+      "talk": "minikirjat-k631-koysipitaa"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "rope"
+     }
+    },
+    {
+     "id": "keisarinnan-laiva",
+     "title": "Keisarinnan laiva",
+     "pictureWords": [
+      "laiva",
+      "keisarinna",
+      "myrsky",
+      "veneen",
+      "lamppu",
+      "simpukoita",
+      "tauluja"
+     ],
+     "newWords": [
+      "Vrouw",
+      "Maria",
+      "1771"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-keisarinnanlaiva",
+      "color": null,
+      "talk": "minikirjat-k631-keisarinnanlaiva"
+     },
+     "cover": null
+    },
+    {
+     "id": "yovahdin-kauhu",
+     "title": "Yövahdin kauhu",
+     "pictureWords": [
+      "vartija",
+      "korvaan",
+      "hopearahat",
+      "taskulampun",
+      "poliisi",
+      "robotti",
+      "herätyskello"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-yovahdinkauhu",
+      "color": null,
+      "talk": "minikirjat-k631-yovahdinkauhu"
+     },
+     "cover": null
+    },
+    {
+     "id": "kirje-amerikasta",
+     "title": "Kirje Amerikasta",
+     "pictureWords": [
+      "hevonen",
+      "lunta",
+      "kirje",
+      "paperia",
+      "nuken",
+      "laiva",
+      "hattua"
+     ],
+     "newWords": [
+      "Amerikkaan",
+      "1900"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kirjeamerikasta",
+      "color": null,
+      "talk": "minikirjat-k631-kirjeamerikasta"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "kuka-seurasi-keta",
+     "title": "Kuka seurasi ketä?",
+     "pictureWords": [
+      "ilves",
+      "jälki",
+      "jäniksen",
+      "lumessa",
+      "auto",
+      "silmät"
+     ],
+     "newWords": [
+      "ilves",
+      "Annika"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-kukaseurasiketa",
+      "color": null,
+      "talk": "minikirjat-k631-kukaseurasiketa"
+     },
+     "cover": null
+    },
+    {
+     "id": "bubi-tulee-peliin",
+     "title": "Bubi tulee peliin",
+     "pictureWords": [
+      "Jalkapallo",
+      "huuhkaja",
+      "hämmästyivät",
+      "pilliin",
+      "kello",
+      "palkinnon",
+      "Suomen"
+     ],
+     "newWords": [
+      "Bubi",
+      "Belgian",
+      "2007"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-bubituleepeliin",
+      "color": null,
+      "talk": "minikirjat-k631-bubituleepeliin"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "owl"
+     }
+    },
+    {
+     "id": "lohen-portaat",
+     "title": "Lohen portaat",
+     "pictureWords": [
+      "herne",
+      "mereen",
+      "kompassia",
+      "voimalaitos",
+      "portaat",
+      "lohi",
+      "lohta"
+     ],
+     "newWords": [
+      "64",
+      "2003",
+      "245"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-lohenportaat",
+      "color": null,
+      "talk": "minikirjat-k631-lohenportaat"
+     },
+     "cover": null
+    },
+    {
+     "id": "tahti-joka-liikkuu",
+     "title": "Tähti, joka liikkuu",
+     "pictureWords": [
+      "tähtiä",
+      "lentokone",
+      "satelliitti",
+      "astronautit",
+      "taskulampulla",
+      "maapallon",
+      "pipo"
+     ],
+     "newWords": [
+      "Joel"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-tahtijokaliikkuu",
+      "color": null,
+      "talk": "minikirjat-k631-tahtijokaliikkuu"
+     },
+     "cover": null
+    },
+    {
+     "id": "kaksitoista-vastaan-yksitoista",
+     "title": "Yhden äänen voitto",
+     "pictureWords": [
+      "viittaa",
+      "lapun",
+      "kynä",
+      "taululle",
+      "suuttuu",
+      "karttaa",
+      "kalliomaalaus"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "minikirjat-k629-kaksitoistavastaanyksitoista",
+      "color": null,
+      "talk": "minikirjat-k631-kaksitoistavastaanyksitoista"
+     },
+     "cover": null
+    },
+    {
+     "id": "laiva-kiipeaa-jaalle",
+     "title": "Laiva kiipeää jäälle",
+     "pictureWords": [
+      "jää",
+      "laiva",
+      "jäänmurtaja",
+      "ramppi",
+      "jäälautoista",
+      "ankanpoikaset",
+      "appelsiini"
+     ],
+     "newWords": [
+      "Perämeri"
+     ],
+     "pages": {
+      "book": "minikirjat-k629-laivakiipeaajaalle",
+      "color": null,
+      "talk": "minikirjat-k631-laivakiipeaajaalle"
+     },
+     "cover": null
     }
    ]
   }

@@ -91,6 +91,9 @@ const isFr = (locale) => String(locale || '').slice(0, 2) === 'fr';
  *  broke inside the book's title. When the heading needs two lines and the title fits on one, it breaks between them. */
 const COMPANION = /^(.{1,26}?[:?!…]) (Läs och prata|Lees en praat|Les og snakk|Lue ja juttele)$/u;
 const companionBreak = (html) => { const m = [...html].length > 28 && COMPANION.exec(html); return m ? m[1].replace(/ /g, '\u00A0') + ' ' + m[2].replace(/ /g, '\u00A0') : html; };
+/** Finnish (review 2026-12-25): a book name of 26 signs with its mark is a few pixels wider than the heading, and the mark fell to
+ *  the next line («Kuka antoi järvelle nimen / ? Lue ja juttele»). Such a heading prints a little smaller; every other page as before. */
+const companionSize = (title, locale) => { const m = String(locale || '').slice(0, 2) === 'fi' && COMPANION.exec(esc(title)); return m && m[2] === 'Lue ja juttele' && [...m[1]].length >= 26 ? ' style="font-size:27px"' : ''; };
 /** French names the task first, "Lire et en parler : Le loup dort": the lines broke after the article (review, 2026-12-22). */
 const COMPANION_FR = /^(Lire et en parler\s*:) (.{1,26})$/u;
 const companionFr = (html) => { const m = [...html].length > 28 && COMPANION_FR.exec(html); return m ? m[1].replace(/ /g, '\u00A0') + ' ' + m[2].replace(/ /g, '\u00A0') : html; };
@@ -137,7 +140,7 @@ ${css().page}
 <body>
 <div class="ws-page" data-lcs-page>
   <header class="ws-head">
-    <h1 class="ws-title" data-lcs-title>${chromeText(title, locale)}</h1>
+    <h1 class="ws-title" data-lcs-title${companionSize(title, locale)}>${chromeText(title, locale)}</h1>
     <div class="ws-namedate"${keyLabel ? ' style="position:relative"' : ''}>
       <span${hid}>${esc(chrome.name)}${isFr(locale) ? ' ' : ''}: <span class="ws-blank"></span></span>
       <span${hid}>${esc(chrome.date)}${isFr(locale) ? ' ' : ''}: <span class="ws-blank ws-blank--short"></span></span>${label}

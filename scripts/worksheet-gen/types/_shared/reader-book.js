@@ -68,6 +68,15 @@ const NO_SYLLABLES = { text: (t) => t, chip: (w) => w };
 
 const ownArt = (theme, noun) => { const t = manifest().themes[theme]; if (t && t.nouns[noun]) return false; try { return !!colourArt.pageArtUri(theme, noun); } catch (e) { return false; } };
 const uriOf = (pic) => (ownArt(pic.theme, pic.noun) ? colourArt.pageArtUri(pic.theme, pic.noun) : fileUri(pic.theme, pic.noun));
+/** 0 to 9 999 in Finnish words as a teacher writes them: a year in its groups («tuhat yhdeksänsataa viisikymmentäyksi»), a number under a thousand in one word */
+const FI_ONES = ['nolla', 'yksi', 'kaksi', 'kolme', 'neljä', 'viisi', 'kuusi', 'seitsemän', 'kahdeksan', 'yhdeksän', 'kymmenen'];
+const fiNumber = (n) => {
+  if (!Number.isInteger(n) || n < 0 || n > 9999) throw new Error('reader-book: no Finnish reading for the number ' + n);
+  const small = (k) => (k <= 10 ? FI_ONES[k] : k < 20 ? FI_ONES[k - 10] + 'toista' : FI_ONES[Math.floor(k / 10)] + 'kymmentä' + (k % 10 ? FI_ONES[k % 10] : ''));
+  if (n === 0) return FI_ONES[0];
+  const t = Math.floor(n / 1000), h = Math.floor((n % 1000) / 100), r = n % 100;
+  return [t ? (t === 1 ? 'tuhat' : FI_ONES[t] + 'tuhatta') : '', h ? (h === 1 ? 'sata' : FI_ONES[h] + 'sataa') : '', r ? small(r) : ''].filter(Boolean).join(t ? ' ' : '');
+};
 /** the heading of a second sheet: «Vem snarkar? Blad 2 (…)», never «Vem snarkar?: blad 2» (2026-12-21) */
 const sheetTitle = (t, title) => (/[?!.…]$/.test(title) ? title + ' ' + t.replace(/^\{T\}\s*:\s*/, '').replace(/^./u, (c) => c.toUpperCase()) : t.replace('{T}', title));
 /** the picture a page prints: the colour drawing, or its line-art twin (theme "<name> bw") for the version to colour */
@@ -281,6 +290,13 @@ function makeReaderBook(cfg) {
 
       if (cfg.mode === 'talk') {
         const w = gate.wordsOf(b, lex);
+        // Finnish (native review, 2026-12-25): a number is no word to read by syllables; it stands in a group of its own
+        // with its reading in words. A name of several words (`newNames`: Vrouw Maria) is one chip. A lone letter keeps its capital.
+        const numbers = loc === 'fi' && w.new ? w.new.filter((x) => /^\d+$/.test(x)) : [];
+        if (loc === 'fi' && w.new) {
+          w.new = w.new.filter((x) => !numbers.includes(x));
+          for (const n of b.newNames || []) { const parts = n.split(' '); const at = w.new.indexOf(parts[0]); if (at >= 0 && parts.every((x) => w.new.includes(x))) { w.new = w.new.filter((x) => !parts.includes(x)); w.new.splice(at, 0, n); } }
+        }
         // (a set that names its skill in words, below, shows four warm-up words: its words are long)
         const st = b.series === 'first' && gate.SCOPE ? gate.SCOPE.stages.find((s) => s.n === b.stage) : null;
         const wordy = !!(st && (st.endings || st.syllables || st.contractions || st.prefixes || st.suffixes));
@@ -303,6 +319,7 @@ function makeReaderBook(cfg) {
           (loc === 'fi' && (b.series === 'first' ? b.stage >= 11 : !['A', 'B', 'C'].includes(b.level)));
         const fiFirst = loc === 'fi' && b.series === 'first';   // Finnish names the letters AND the new kind of syllable, a line each
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', svNew ? 'Hjärtord' : S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
+        if (numbers.length) { w.number = numbers; if (!w.new.length) kinds.splice(0, 1, ['number', S(numbers.length === 1 ? 'wNumber1' : 'wNumber')]); }   // beside new words the numbers stand under them, in the same cell
         // French niveau F (three pages of five lines, some forty different words on one sheet): the smallest chips
         const tight = loc === 'fr' && b.level === 'F';
         const chip = (x, kind) => `<span style="display:inline-block;padding:${tight ? '0 7px' : dense ? '1px 9px' : '2px 11px'};margin:${tight ? '1px 2px' : dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${tight ? 15 : dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${grey(syl.chip(x))}</span>`;
@@ -318,9 +335,10 @@ function makeReaderBook(cfg) {
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
             `<div>${head(svNamed ? 'Nytt i steg ' + b.stage : S('wNewSounds'))}<div style="${fiFirst ? `font:800 22px/1.2 ${BODY};max-width:210px` : wordy || svNamed ?`font:800 22px/1.15 ${BODY};max-width:190px` :`font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense && !fiFirst ?gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>').replace(/-/g, '\u2011') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
+        const numberLine = (x) => `<div style="display:flex;align-items:baseline;gap:4px">${chip(x, 'number')}<span style="font:700 16px/1.25 ${BODY};color:${INK}" data-lcs-number-words>${esc(fiNumber(Number(x)))}</span></div>`;
         const present = kinds.filter(([k]) => w[k].length);
         const story = `<div class="ws-card" style="padding:12px 22px" data-lcs-story><div style="display:flex;justify-content:space-between;align-items:baseline">${head(b.title)}<span style="font:700 13px ${BODY};color:${SOFT}">${esc(tag)}</span></div>${lines}</div>`;
-        const words = `<div class="ws-card" style="padding:12px 22px;${present.length > 2 ? 'display:grid;grid-template-columns:1fr 1fr;gap:4px 20px' : ''}" data-lcs-words>${present.map(([k, label]) => `<div style="margin:3px 0">${head(label)}<div>${w[k].map((x) => chip(x, k)).join('')}</div></div>`).join('')}</div>`;
+        const words = `<div class="ws-card" style="padding:12px 22px;${present.length > 2 ? 'display:grid;grid-template-columns:1fr 1fr;gap:4px 20px' : ''}" data-lcs-words>${present.map(([k, label]) => `<div style="margin:3px 0">${head(label)}<div>${k === 'number' ? w[k].map(numberLine).join('') : w[k].map((x) => chip(x, k)).join('')}</div>${k === 'new' && numbers.length ? `<div style="margin-top:8px">${head(S(numbers.length === 1 ? 'wNumber1' : 'wNumber'))}${numbers.map(numberLine).join('')}</div>` : ''}</div>`).join('')}</div>`;
         const talk = `<div class="ws-card" style="padding:12px 22px;flex:1" data-lcs-talk><div style="display:flex;justify-content:space-between;align-items:center">${head(S('talk'))}${boxes}</div>${b.talk.map((q, i) => `<div style="display:flex;gap:10px;margin:${long ? 5 : 8}px 0;font:700 ${long ? 17 : 18}px/1.25 ${BODY};color:${INK}"><span style="color:${CORAL}">${i + 1}.</span><span data-lcs-question>${esc(q)}</span></div>`).join('')}</div>`;
         const note = `<div style="font:600 ${b.note.length > 190 ? 12.5 : 13.5}px/1.3 ${BODY};color:${SOFT};padding:0 6px" data-lcs-teacher-note><b>${esc(S('teacher'))}</b> ${esc(b.note)}</div>`;
         const meta = { book: b.id, series: b.series, stage: b.stage || null, level: b.level || null };

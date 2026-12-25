@@ -3698,7 +3698,8 @@
  "marja": {
   "syl": "mar-ja",
   "stage": 7,
-  "why": "j"
+  "why": "j",
+  "name": "Marja"
  },
  "marjat": {
   "syl": "mar-jat",
@@ -4849,7 +4850,8 @@
  "nalle": {
   "syl": "nal-le",
   "stage": 9,
-  "why": "double"
+  "why": "double",
+  "name": "Nalle"
  },
  "nallen": {
   "syl": "nal-len",
@@ -14407,8 +14409,9 @@
  },
  "maailman": {
   "syl": "maa-il-man",
-  "stage": 12,
-  "why": "hiatus"
+  "stage": 17,
+  "why": "compound",
+  "parts": "maa|ilman"
  },
  "makeaa": {
   "syl": "ma-ke-aa",
@@ -15445,6 +15448,6545 @@
   "why": "compound",
   "parts": "yö|koulu"
  },
+ "alin": {
+  "syl": "a-lin",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "ensi": {
+  "syl": "en-si",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "luun": {
+  "syl": "luun",
+  "stage": 3,
+  "why": "n, closed"
+ },
+ "omaa": {
+  "syl": "o-maa",
+  "stage": 3,
+  "why": "m"
+ },
+ "omaan": {
+  "syl": "o-maan",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "oman": {
+  "syl": "o-man",
+  "stage": 3,
+  "why": "m, n, closed"
+ },
+ "samaa": {
+  "syl": "sa-maa",
+  "stage": 3,
+  "why": "m"
+ },
+ "sanaa": {
+  "syl": "sa-naa",
+  "stage": 3,
+  "why": "n"
+ },
+ "solmii": {
+  "syl": "sol-mii",
+  "stage": 3,
+  "why": "closed, m"
+ },
+ "sumu": {
+  "syl": "su-mu",
+  "stage": 3,
+  "why": "m"
+ },
+ "soimaan": {
+  "syl": "soi-maan",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "aineet": {
+  "syl": "ai-neet",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "altaan": {
+  "syl": "al-taan",
+  "stage": 4,
+  "why": "t"
+ },
+ "antoi": {
+  "syl": "an-toi",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "asuin": {
+  "syl": "a-suin",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "isot": {
+  "syl": "i-sot",
+  "stage": 4,
+  "why": "t"
+ },
+ "lainaat": {
+  "syl": "lai-naat",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "lasit": {
+  "syl": "la-sit",
+  "stage": 4,
+  "why": "t"
+ },
+ "lasta": {
+  "syl": "las-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "liiti": {
+  "syl": "lii-ti",
+  "stage": 4,
+  "why": "t"
+ },
+ "lintuun": {
+  "syl": "lin-tuun",
+  "stage": 4,
+  "why": "t"
+ },
+ "loisti": {
+  "syl": "lois-ti",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "luista": {
+  "syl": "luis-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "luita": {
+  "syl": "lui-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "luuta": {
+  "syl": "luu-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "maista": {
+  "syl": "mais-ta",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "mastoon": {
+  "syl": "mas-toon",
+  "stage": 4,
+  "why": "t"
+ },
+ "mentiin": {
+  "syl": "men-tiin",
+  "stage": 4,
+  "why": "t"
+ },
+ "merta": {
+  "syl": "mer-ta",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "miten": {
+  "syl": "mi-ten",
+  "stage": 4,
+  "why": "t"
+ },
+ "muistiin": {
+  "syl": "muis-tiin",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "murtuu": {
+  "syl": "mur-tuu",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "muuten": {
+  "syl": "muu-ten",
+  "stage": 4,
+  "why": "t"
+ },
+ "nimet": {
+  "syl": "ni-met",
+  "stage": 4,
+  "why": "t"
+ },
+ "olit": {
+  "syl": "o-lit",
+  "stage": 4,
+  "why": "t"
+ },
+ "oltiin": {
+  "syl": "ol-tiin",
+  "stage": 4,
+  "why": "t"
+ },
+ "osui": {
+  "syl": "o-sui",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "ote": {
+  "syl": "o-te",
+  "stage": 4,
+  "why": "t"
+ },
+ "otsaa": {
+  "syl": "ot-saa",
+  "stage": 4,
+  "why": "t"
+ },
+ "runon": {
+  "syl": "ru-non",
+  "stage": 4,
+  "why": "r"
+ },
+ "runot": {
+  "syl": "ru-not",
+  "stage": 4,
+  "why": "r, t"
+ },
+ "saisit": {
+  "syl": "sai-sit",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "seisoi": {
+  "syl": "sei-soi",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "soisi": {
+  "syl": "soi-si",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "soitin": {
+  "syl": "soi-tin",
+  "stage": 4,
+  "why": "dip-i, t"
+ },
+ "suunta": {
+  "syl": "suun-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "suuntaan": {
+  "syl": "suun-taan",
+  "stage": 4,
+  "why": "t"
+ },
+ "suusta": {
+  "syl": "suus-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "suustaan": {
+  "syl": "suus-taan",
+  "stage": 4,
+  "why": "t"
+ },
+ "taimen": {
+  "syl": "tai-men",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "taloon": {
+  "syl": "ta-loon",
+  "stage": 4,
+  "why": "t"
+ },
+ "te": {
+  "syl": "te",
+  "stage": 4,
+  "why": "t"
+ },
+ "teen": {
+  "syl": "teen",
+  "stage": 4,
+  "why": "t"
+ },
+ "toimi": {
+  "syl": "toi-mi",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "toiseen": {
+  "syl": "toi-seen",
+  "stage": 4,
+  "why": "t, dip-i"
+ },
+ "tulta": {
+  "syl": "tul-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "tunsi": {
+  "syl": "tun-si",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuntee": {
+  "syl": "tun-tee",
+  "stage": 4,
+  "why": "t"
+ },
+ "tuulta": {
+  "syl": "tuul-ta",
+  "stage": 4,
+  "why": "t"
+ },
+ "usein": {
+  "syl": "u-sein",
+  "stage": 4,
+  "why": "dip-i"
+ },
+ "eräs": {
+  "syl": "e-räs",
+  "stage": 5,
+  "why": "ä"
+ },
+ "iski": {
+  "syl": "is-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaaren": {
+  "syl": "kaa-ren",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaasu": {
+  "syl": "kaa-su",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaiken": {
+  "syl": "kai-ken",
+  "stage": 5,
+  "why": "k"
+ },
+ "kaiku": {
+  "syl": "kai-ku",
+  "stage": 5,
+  "why": "k"
+ },
+ "kastu": {
+  "syl": "kas-tu",
+  "stage": 5,
+  "why": "k"
+ },
+ "katsoi": {
+  "syl": "kat-soi",
+  "stage": 5,
+  "why": "k"
+ },
+ "kentän": {
+  "syl": "ken-tän",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "kertoi": {
+  "syl": "ker-toi",
+  "stage": 5,
+  "why": "k"
+ },
+ "kerän": {
+  "syl": "ke-rän",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "kesken": {
+  "syl": "kes-ken",
+  "stage": 5,
+  "why": "k"
+ },
+ "ketä": {
+  "syl": "ke-tä",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "kiire": {
+  "syl": "kii-re",
+  "stage": 5,
+  "why": "k"
+ },
+ "kilin": {
+  "syl": "ki-lin",
+  "stage": 5,
+  "why": "k"
+ },
+ "kirii": {
+  "syl": "ki-rii",
+  "stage": 5,
+  "why": "k"
+ },
+ "kirkon": {
+  "syl": "kir-kon",
+  "stage": 5,
+  "why": "k"
+ },
+ "kokeen": {
+  "syl": "ko-keen",
+  "stage": 5,
+  "why": "k"
+ },
+ "kolin": {
+  "syl": "ko-lin",
+  "stage": 5,
+  "why": "k"
+ },
+ "koski": {
+  "syl": "kos-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "kotka": {
+  "syl": "kot-ka",
+  "stage": 5,
+  "why": "k"
+ },
+ "kulman": {
+  "syl": "kul-man",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuten": {
+  "syl": "ku-ten",
+  "stage": 5,
+  "why": "k"
+ },
+ "kutsui": {
+  "syl": "kut-sui",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuule": {
+  "syl": "kuu-le",
+  "stage": 5,
+  "why": "k"
+ },
+ "kuului": {
+  "syl": "kuu-lui",
+  "stage": 5,
+  "why": "k"
+ },
+ "kärki": {
+  "syl": "kär-ki",
+  "stage": 5,
+  "why": "k, ä"
+ },
+ "laske": {
+  "syl": "las-ke",
+  "stage": 5,
+  "why": "k"
+ },
+ "liitää": {
+  "syl": "lii-tää",
+  "stage": 5,
+  "why": "ä"
+ },
+ "lukon": {
+  "syl": "lu-kon",
+  "stage": 5,
+  "why": "k"
+ },
+ "märkään": {
+  "syl": "mär-kään",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "nukut": {
+  "syl": "nu-kut",
+  "stage": 5,
+  "why": "k"
+ },
+ "näki": {
+  "syl": "nä-ki",
+  "stage": 5,
+  "why": "ä, k"
+ },
+ "reki": {
+  "syl": "re-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "riitä": {
+  "syl": "rii-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "seinä": {
+  "syl": "sei-nä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "silmään": {
+  "syl": "sil-mään",
+  "stage": 5,
+  "why": "ä"
+ },
+ "siltä": {
+  "syl": "sil-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "sukuun": {
+  "syl": "su-kuun",
+  "stage": 5,
+  "why": "k"
+ },
+ "säätä": {
+  "syl": "sää-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "taakseen": {
+  "syl": "taak-seen",
+  "stage": 5,
+  "why": "k"
+ },
+ "takaa": {
+  "syl": "ta-kaa",
+  "stage": 5,
+  "why": "k"
+ },
+ "teetä": {
+  "syl": "tee-tä",
+  "stage": 5,
+  "why": "ä"
+ },
+ "teki": {
+  "syl": "te-ki",
+  "stage": 5,
+  "why": "k"
+ },
+ "tutkii": {
+  "syl": "tut-kii",
+  "stage": 5,
+  "why": "k"
+ },
+ "äänen": {
+  "syl": "ää-nen",
+  "stage": 5,
+  "why": "ä"
+ },
+ "äänet": {
+  "syl": "ää-net",
+  "stage": 5,
+  "why": "ä"
+ },
+ "ääreen": {
+  "syl": "ää-reen",
+  "stage": 5,
+  "why": "ä"
+ },
+ "aivot": {
+  "syl": "ai-vot",
+  "stage": 6,
+  "why": "v"
+ },
+ "apuun": {
+  "syl": "a-puun",
+  "stage": 6,
+  "why": "p"
+ },
+ "aukon": {
+  "syl": "au-kon",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "aura": {
+  "syl": "au-ra",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "avaat": {
+  "syl": "a-vaat",
+  "stage": 6,
+  "why": "v"
+ },
+ "kaivat": {
+  "syl": "kai-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "kalvo": {
+  "syl": "kal-vo",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvan": {
+  "syl": "kas-van",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvit": {
+  "syl": "kas-vit",
+  "stage": 6,
+  "why": "v"
+ },
+ "kasvot": {
+  "syl": "kas-vot",
+  "stage": 6,
+  "why": "v"
+ },
+ "kauniin": {
+  "syl": "kau-niin",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "keula": {
+  "syl": "keu-la",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "kevät": {
+  "syl": "ke-vät",
+  "stage": 6,
+  "why": "v"
+ },
+ "kiveen": {
+  "syl": "ki-veen",
+  "stage": 6,
+  "why": "v"
+ },
+ "koivut": {
+  "syl": "koi-vut",
+  "stage": 6,
+  "why": "v"
+ },
+ "korvaan": {
+  "syl": "kor-vaan",
+  "stage": 6,
+  "why": "v"
+ },
+ "kovaan": {
+  "syl": "ko-vaan",
+  "stage": 6,
+  "why": "v"
+ },
+ "kovin": {
+  "syl": "ko-vin",
+  "stage": 6,
+  "why": "v"
+ },
+ "kuvaan": {
+  "syl": "ku-vaan",
+  "stage": 6,
+  "why": "v"
+ },
+ "kävi": {
+  "syl": "kä-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "laivat": {
+  "syl": "lai-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "lapset": {
+  "syl": "lap-set",
+  "stage": 6,
+  "why": "p"
+ },
+ "lapsi": {
+  "syl": "lap-si",
+  "stage": 6,
+  "why": "p"
+ },
+ "latva": {
+  "syl": "lat-va",
+  "stage": 6,
+  "why": "v"
+ },
+ "laukoo": {
+  "syl": "lau-koo",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "laula": {
+  "syl": "lau-la",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "laulut": {
+  "syl": "lau-lut",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "lepään": {
+  "syl": "le-pään",
+  "stage": 6,
+  "why": "p"
+ },
+ "liput": {
+  "syl": "li-put",
+  "stage": 6,
+  "why": "p"
+ },
+ "luvun": {
+  "syl": "lu-vun",
+  "stage": 6,
+  "why": "v"
+ },
+ "luvut": {
+  "syl": "lu-vut",
+  "stage": 6,
+  "why": "v"
+ },
+ "neulon": {
+  "syl": "neu-lon",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "paina": {
+  "syl": "pai-na",
+  "stage": 6,
+  "why": "p"
+ },
+ "painoi": {
+  "syl": "pai-noi",
+  "stage": 6,
+  "why": "p"
+ },
+ "paista": {
+  "syl": "pais-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "paistoi": {
+  "syl": "pais-toi",
+  "stage": 6,
+  "why": "p"
+ },
+ "paksu": {
+  "syl": "pak-su",
+  "stage": 6,
+  "why": "p"
+ },
+ "palmu": {
+  "syl": "pal-mu",
+  "stage": 6,
+  "why": "p"
+ },
+ "pam": {
+  "syl": "pam",
+  "stage": 6,
+  "why": "p"
+ },
+ "paras": {
+  "syl": "pa-ras",
+  "stage": 6,
+  "why": "p"
+ },
+ "pato": {
+  "syl": "pa-to",
+  "stage": 6,
+  "why": "p"
+ },
+ "patsas": {
+  "syl": "pat-sas",
+  "stage": 6,
+  "why": "p"
+ },
+ "pelaat": {
+  "syl": "pe-laat",
+  "stage": 6,
+  "why": "p"
+ },
+ "peliin": {
+  "syl": "pe-liin",
+  "stage": 6,
+  "why": "p"
+ },
+ "pestään": {
+  "syl": "pes-tään",
+  "stage": 6,
+  "why": "p"
+ },
+ "piste": {
+  "syl": "pis-te",
+  "stage": 6,
+  "why": "p"
+ },
+ "pisteet": {
+  "syl": "pis-teet",
+  "stage": 6,
+  "why": "p"
+ },
+ "polku": {
+  "syl": "pol-ku",
+  "stage": 6,
+  "why": "p"
+ },
+ "puinen": {
+  "syl": "pui-nen",
+  "stage": 6,
+  "why": "p"
+ },
+ "purot": {
+  "syl": "pu-rot",
+  "stage": 6,
+  "why": "p"
+ },
+ "put": {
+  "syl": "put",
+  "stage": 6,
+  "why": "p"
+ },
+ "puusta": {
+  "syl": "puus-ta",
+  "stage": 6,
+  "why": "p"
+ },
+ "pääsi": {
+  "syl": "pää-si",
+  "stage": 6,
+  "why": "p"
+ },
+ "raapi": {
+  "syl": "raa-pi",
+  "stage": 6,
+  "why": "p"
+ },
+ "raapii": {
+  "syl": "raa-pii",
+  "stage": 6,
+  "why": "p"
+ },
+ "reput": {
+  "syl": "re-put",
+  "stage": 6,
+  "why": "p"
+ },
+ "reunat": {
+  "syl": "reu-nat",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "rivit": {
+  "syl": "ri-vit",
+  "stage": 6,
+  "why": "v"
+ },
+ "saivat": {
+  "syl": "sai-vat",
+  "stage": 6,
+  "why": "v"
+ },
+ "sampo": {
+  "syl": "sam-po",
+  "stage": 6,
+  "why": "p"
+ },
+ "saveen": {
+  "syl": "sa-veen",
+  "stage": 6,
+  "why": "v"
+ },
+ "sopii": {
+  "syl": "so-pii",
+  "stage": 6,
+  "why": "p"
+ },
+ "sovi": {
+  "syl": "so-vi",
+  "stage": 6,
+  "why": "v"
+ },
+ "sävel": {
+  "syl": "sä-vel",
+  "stage": 6,
+  "why": "v"
+ },
+ "tarpeen": {
+  "syl": "tar-peen",
+  "stage": 6,
+  "why": "p"
+ },
+ "tauko": {
+  "syl": "tau-ko",
+  "stage": 6,
+  "why": "dip-u"
+ },
+ "torveen": {
+  "syl": "tor-veen",
+  "stage": 6,
+  "why": "v"
+ },
+ "tupa": {
+  "syl": "tu-pa",
+  "stage": 6,
+  "why": "p"
+ },
+ "tupsut": {
+  "syl": "tup-sut",
+  "stage": 6,
+  "why": "p"
+ },
+ "vaan": {
+  "syl": "vaan",
+  "stage": 6,
+  "why": "v"
+ },
+ "vaatii": {
+  "syl": "vaa-tii",
+  "stage": 6,
+  "why": "v"
+ },
+ "vaiti": {
+  "syl": "vai-ti",
+  "stage": 6,
+  "why": "v"
+ },
+ "valaan": {
+  "syl": "va-laan",
+  "stage": 6,
+  "why": "v"
+ },
+ "valaat": {
+  "syl": "va-laat",
+  "stage": 6,
+  "why": "v"
+ },
+ "valmiin": {
+  "syl": "val-miin",
+  "stage": 6,
+  "why": "v"
+ },
+ "varas": {
+  "syl": "va-ras",
+  "stage": 6,
+  "why": "v"
+ },
+ "vasten": {
+  "syl": "vas-ten",
+  "stage": 6,
+  "why": "v"
+ },
+ "veisi": {
+  "syl": "vei-si",
+  "stage": 6,
+  "why": "v"
+ },
+ "veivät": {
+  "syl": "vei-vät",
+  "stage": 6,
+  "why": "v"
+ },
+ "vereen": {
+  "syl": "ve-reen",
+  "stage": 6,
+  "why": "v"
+ },
+ "verta": {
+  "syl": "ver-ta",
+  "stage": 6,
+  "why": "v"
+ },
+ "vertaa": {
+  "syl": "ver-taa",
+  "stage": 6,
+  "why": "v"
+ },
+ "veteen": {
+  "syl": "ve-teen",
+  "stage": 6,
+  "why": "v"
+ },
+ "viikot": {
+  "syl": "vii-kot",
+  "stage": 6,
+  "why": "v"
+ },
+ "viime": {
+  "syl": "vii-me",
+  "stage": 6,
+  "why": "v"
+ },
+ "viimein": {
+  "syl": "vii-mein",
+  "stage": 6,
+  "why": "v"
+ },
+ "vino": {
+  "syl": "vi-no",
+  "stage": 6,
+  "why": "v"
+ },
+ "vinoon": {
+  "syl": "vi-noon",
+  "stage": 6,
+  "why": "v"
+ },
+ "vintin": {
+  "syl": "vin-tin",
+  "stage": 6,
+  "why": "v"
+ },
+ "virtaan": {
+  "syl": "vir-taan",
+  "stage": 6,
+  "why": "v"
+ },
+ "voimaa": {
+  "syl": "voi-maa",
+  "stage": 6,
+  "why": "v"
+ },
+ "väli": {
+  "syl": "vä-li",
+  "stage": 6,
+  "why": "v"
+ },
+ "väärää": {
+  "syl": "vää-rää",
+  "stage": 6,
+  "why": "v"
+ },
+ "ajan": {
+  "syl": "a-jan",
+  "stage": 7,
+  "why": "j"
+ },
+ "ajoi": {
+  "syl": "a-joi",
+  "stage": 7,
+  "why": "j"
+ },
+ "ehti": {
+  "syl": "eh-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "eihän": {
+  "syl": "ei-hän",
+  "stage": 7,
+  "why": "h"
+ },
+ "haisee": {
+  "syl": "hai-see",
+  "stage": 7,
+  "why": "h"
+ },
+ "halko": {
+  "syl": "hal-ko",
+  "stage": 7,
+  "why": "h"
+ },
+ "harmi": {
+  "syl": "har-mi",
+  "stage": 7,
+  "why": "h"
+ },
+ "harvoin": {
+  "syl": "har-voin",
+  "stage": 7,
+  "why": "h"
+ },
+ "hauskaa": {
+  "syl": "haus-kaa",
+  "stage": 7,
+  "why": "h"
+ },
+ "hautoi": {
+  "syl": "hau-toi",
+  "stage": 7,
+  "why": "h"
+ },
+ "he": {
+  "syl": "he",
+  "stage": 7,
+  "why": "h"
+ },
+ "heistä": {
+  "syl": "heis-tä",
+  "stage": 7,
+  "why": "h"
+ },
+ "herne": {
+  "syl": "her-ne",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiipii": {
+  "syl": "hii-pii",
+  "stage": 7,
+  "why": "h"
+ },
+ "hiki": {
+  "syl": "hi-ki",
+  "stage": 7,
+  "why": "h"
+ },
+ "huolta": {
+  "syl": "huol-ta",
+  "stage": 7,
+  "why": "h, dip-ie"
+ },
+ "huuto": {
+  "syl": "huu-to",
+  "stage": 7,
+  "why": "h"
+ },
+ "härkä": {
+  "syl": "här-kä",
+  "stage": 7,
+  "why": "h"
+ },
+ "iho": {
+  "syl": "i-ho",
+  "stage": 7,
+  "why": "h"
+ },
+ "jatkan": {
+  "syl": "jat-kan",
+  "stage": 7,
+  "why": "j"
+ },
+ "jauhot": {
+  "syl": "jau-hot",
+  "stage": 7,
+  "why": "j, h"
+ },
+ "jokeen": {
+  "syl": "jo-keen",
+  "stage": 7,
+  "why": "j"
+ },
+ "joten": {
+  "syl": "jo-ten",
+  "stage": 7,
+  "why": "j"
+ },
+ "jotka": {
+  "syl": "jot-ka",
+  "stage": 7,
+  "why": "j"
+ },
+ "joutui": {
+  "syl": "jou-tui",
+  "stage": 7,
+  "why": "j"
+ },
+ "joutuu": {
+  "syl": "jou-tuu",
+  "stage": 7,
+  "why": "j"
+ },
+ "juoksut": {
+  "syl": "juok-sut",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juosta": {
+  "syl": "juos-ta",
+  "stage": 7,
+  "why": "j, dip-ie"
+ },
+ "juuret": {
+  "syl": "juu-ret",
+  "stage": 7,
+  "why": "j"
+ },
+ "jäi": {
+  "syl": "jäi",
+  "stage": 7,
+  "why": "j"
+ },
+ "jäljet": {
+  "syl": "jäl-jet",
+  "stage": 7,
+  "why": "j"
+ },
+ "jälkiin": {
+  "syl": "jäl-kiin",
+  "stage": 7,
+  "why": "j"
+ },
+ "kauhu": {
+  "syl": "kau-hu",
+  "stage": 7,
+  "why": "h"
+ },
+ "keho": {
+  "syl": "ke-ho",
+  "stage": 7,
+  "why": "h"
+ },
+ "kiehui": {
+  "syl": "kie-hui",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "kieltä": {
+  "syl": "kiel-tä",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kiersin": {
+  "syl": "kier-sin",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kiertää": {
+  "syl": "kier-tää",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kirjaan": {
+  "syl": "kir-jaan",
+  "stage": 7,
+  "why": "j"
+ },
+ "kohti": {
+  "syl": "koh-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "korjaa": {
+  "syl": "kor-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "kuohuu": {
+  "syl": "kuo-huu",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "kuopan": {
+  "syl": "kuo-pan",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kuorsaa": {
+  "syl": "kuor-saa",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "kuorta": {
+  "syl": "kuor-ta",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "lehteen": {
+  "syl": "leh-teen",
+  "stage": 7,
+  "why": "h"
+ },
+ "lohta": {
+  "syl": "loh-ta",
+  "stage": 7,
+  "why": "h"
+ },
+ "luokseen": {
+  "syl": "luok-seen",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "mahtui": {
+  "syl": "mah-tui",
+  "stage": 7,
+  "why": "h"
+ },
+ "marjaa": {
+  "syl": "mar-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "miehet": {
+  "syl": "mie-het",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "miestä": {
+  "syl": "mies-tä",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "nauha": {
+  "syl": "nau-ha",
+  "stage": 7,
+  "why": "h"
+ },
+ "nähneet": {
+  "syl": "näh-neet",
+  "stage": 7,
+  "why": "h"
+ },
+ "nähtiin": {
+  "syl": "näh-tiin",
+  "stage": 7,
+  "why": "h"
+ },
+ "ojaa": {
+  "syl": "o-jaa",
+  "stage": 7,
+  "why": "j"
+ },
+ "ojaan": {
+  "syl": "o-jaan",
+  "stage": 7,
+  "why": "j"
+ },
+ "pahin": {
+  "syl": "pa-hin",
+  "stage": 7,
+  "why": "h"
+ },
+ "paljaat": {
+  "syl": "pal-jaat",
+  "stage": 7,
+  "why": "j"
+ },
+ "pohjaan": {
+  "syl": "poh-jaan",
+  "stage": 7,
+  "why": "h, j"
+ },
+ "puolta": {
+  "syl": "puol-ta",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "rahaa": {
+  "syl": "ra-haa",
+  "stage": 7,
+  "why": "h"
+ },
+ "ruoki": {
+  "syl": "ruo-ki",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "sehän": {
+  "syl": "se-hän",
+  "stage": 7,
+  "why": "h"
+ },
+ "suohon": {
+  "syl": "suo-hon",
+  "stage": 7,
+  "why": "dip-ie, h"
+ },
+ "suolaa": {
+  "syl": "suo-laa",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "suomut": {
+  "syl": "suo-mut",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "suuhun": {
+  "syl": "suu-hun",
+  "stage": 7,
+  "why": "h"
+ },
+ "tehkää": {
+  "syl": "teh-kää",
+  "stage": 7,
+  "why": "h"
+ },
+ "tietää": {
+  "syl": "tie-tää",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "torjuu": {
+  "syl": "tor-juu",
+  "stage": 7,
+  "why": "j"
+ },
+ "tuhat": {
+  "syl": "tu-hat",
+  "stage": 7,
+  "why": "h"
+ },
+ "tuoksui": {
+  "syl": "tuok-sui",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "tuovat": {
+  "syl": "tuo-vat",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "turhaan": {
+  "syl": "tur-haan",
+  "stage": 7,
+  "why": "h"
+ },
+ "vahtii": {
+  "syl": "vah-tii",
+  "stage": 7,
+  "why": "h"
+ },
+ "vahva": {
+  "syl": "vah-va",
+  "stage": 7,
+  "why": "h"
+ },
+ "vaihtoi": {
+  "syl": "vaih-toi",
+  "stage": 7,
+  "why": "h"
+ },
+ "vaihtuu": {
+  "syl": "vaih-tuu",
+  "stage": 7,
+  "why": "h"
+ },
+ "vanhaa": {
+  "syl": "van-haa",
+  "stage": 7,
+  "why": "h"
+ },
+ "varjo": {
+  "syl": "var-jo",
+  "stage": 7,
+  "why": "j"
+ },
+ "vauhti": {
+  "syl": "vauh-ti",
+  "stage": 7,
+  "why": "h"
+ },
+ "vehnä": {
+  "syl": "veh-nä",
+  "stage": 7,
+  "why": "h"
+ },
+ "verhot": {
+  "syl": "ver-hot",
+  "stage": 7,
+  "why": "h"
+ },
+ "viejä": {
+  "syl": "vie-jä",
+  "stage": 7,
+  "why": "dip-ie, j"
+ },
+ "viesti": {
+  "syl": "vies-ti",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "virhe": {
+  "syl": "vir-he",
+  "stage": 7,
+  "why": "h"
+ },
+ "vuoroin": {
+  "syl": "vuo-roin",
+  "stage": 7,
+  "why": "dip-ie"
+ },
+ "edes": {
+  "syl": "e-des",
+  "stage": 8,
+  "why": "d"
+ },
+ "ehdit": {
+  "syl": "eh-dit",
+  "stage": 8,
+  "why": "d"
+ },
+ "eksyy": {
+  "syl": "ek-syy",
+  "stage": 8,
+  "why": "y"
+ },
+ "hiihdin": {
+  "syl": "hiih-din",
+  "stage": 8,
+  "why": "d"
+ },
+ "hylje": {
+  "syl": "hyl-je",
+  "stage": 8,
+  "why": "y"
+ },
+ "hypin": {
+  "syl": "hy-pin",
+  "stage": 8,
+  "why": "y"
+ },
+ "höyry": {
+  "syl": "höy-ry",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "jäänyt": {
+  "syl": "jää-nyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "jäätyy": {
+  "syl": "jää-tyy",
+  "stage": 8,
+  "why": "y"
+ },
+ "kohdan": {
+  "syl": "koh-dan",
+  "stage": 8,
+  "why": "d"
+ },
+ "koodi": {
+  "syl": "koo-di",
+  "stage": 8,
+  "why": "d"
+ },
+ "kylään": {
+  "syl": "ky-lään",
+  "stage": 8,
+  "why": "y"
+ },
+ "köyhän": {
+  "syl": "köy-hän",
+  "stage": 8,
+  "why": "ö, y, dip-y"
+ },
+ "lähden": {
+  "syl": "läh-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "läksy": {
+  "syl": "läk-sy",
+  "stage": 8,
+  "why": "y"
+ },
+ "löydät": {
+  "syl": "löy-dät",
+  "stage": 8,
+  "why": "ö, y, dip-y, d"
+ },
+ "niiden": {
+  "syl": "nii-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "näkyi": {
+  "syl": "nä-kyi",
+  "stage": 8,
+  "why": "y"
+ },
+ "näkyy": {
+  "syl": "nä-kyy",
+  "stage": 8,
+  "why": "y"
+ },
+ "pidä": {
+  "syl": "pi-dä",
+  "stage": 8,
+  "why": "d"
+ },
+ "puiden": {
+  "syl": "pui-den",
+  "stage": 8,
+  "why": "d"
+ },
+ "pysty": {
+  "syl": "pys-ty",
+  "stage": 8,
+  "why": "y"
+ },
+ "pystyyn": {
+  "syl": "pys-tyyn",
+  "stage": 8,
+  "why": "y"
+ },
+ "pysyy": {
+  "syl": "py-syy",
+  "stage": 8,
+  "why": "y"
+ },
+ "pyöri": {
+  "syl": "pyö-ri",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "pöly": {
+  "syl": "pö-ly",
+  "stage": 8,
+  "why": "ö, y"
+ },
+ "sodan": {
+  "syl": "so-dan",
+  "stage": 8,
+  "why": "d"
+ },
+ "soodaa": {
+  "syl": "soo-daa",
+  "stage": 8,
+  "why": "d"
+ },
+ "syvä": {
+  "syl": "sy-vä",
+  "stage": 8,
+  "why": "y"
+ },
+ "syy": {
+  "syl": "syy",
+  "stage": 8,
+  "why": "y"
+ },
+ "syöt": {
+  "syl": "syöt",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "syövää": {
+  "syl": "syö-vää",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "säilyi": {
+  "syl": "säi-lyi",
+  "stage": 8,
+  "why": "y"
+ },
+ "säilyy": {
+  "syl": "säi-lyy",
+  "stage": 8,
+  "why": "y"
+ },
+ "tehdä": {
+  "syl": "teh-dä",
+  "stage": 8,
+  "why": "d"
+ },
+ "tehnyt": {
+  "syl": "teh-nyt",
+  "stage": 8,
+  "why": "y"
+ },
+ "tehty": {
+  "syl": "teh-ty",
+  "stage": 8,
+  "why": "y"
+ },
+ "teidän": {
+  "syl": "tei-dän",
+  "stage": 8,
+  "why": "d"
+ },
+ "tiedot": {
+  "syl": "tie-dot",
+  "stage": 8,
+  "why": "d"
+ },
+ "tiedä": {
+  "syl": "tie-dä",
+  "stage": 8,
+  "why": "d"
+ },
+ "täytyi": {
+  "syl": "täy-tyi",
+  "stage": 8,
+  "why": "y, dip-y"
+ },
+ "töihin": {
+  "syl": "töi-hin",
+  "stage": 8,
+  "why": "ö"
+ },
+ "vedet": {
+  "syl": "ve-det",
+  "stage": 8,
+  "why": "d"
+ },
+ "viedään": {
+  "syl": "vie-dään",
+  "stage": 8,
+  "why": "d"
+ },
+ "vääntyy": {
+  "syl": "vään-tyy",
+  "stage": 8,
+  "why": "y"
+ },
+ "yöhön": {
+  "syl": "yö-hön",
+  "stage": 8,
+  "why": "y, ö, dip-y"
+ },
+ "hirret": {
+  "syl": "hir-ret",
+  "stage": 9,
+  "why": "double"
+ },
+ "hyllyn": {
+  "syl": "hyl-lyn",
+  "stage": 9,
+  "why": "double"
+ },
+ "jarrut": {
+  "syl": "jar-rut",
+  "stage": 9,
+  "why": "double"
+ },
+ "jännä": {
+  "syl": "jän-nä",
+  "stage": 9,
+  "why": "double"
+ },
+ "jännän": {
+  "syl": "jän-nän",
+  "stage": 9,
+  "why": "double"
+ },
+ "kyllä": {
+  "syl": "kyl-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "kärry": {
+  "syl": "kär-ry",
+  "stage": 9,
+  "why": "double"
+ },
+ "kärryyn": {
+  "syl": "kär-ryyn",
+  "stage": 9,
+  "why": "double"
+ },
+ "käännyn": {
+  "syl": "kään-nyn",
+  "stage": 9,
+  "why": "double"
+ },
+ "linnaa": {
+  "syl": "lin-naa",
+  "stage": 9,
+  "why": "double"
+ },
+ "niille": {
+  "syl": "niil-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "niissä": {
+  "syl": "niis-sä",
+  "stage": 9,
+  "why": "double"
+ },
+ "ollaan": {
+  "syl": "ol-laan",
+  "stage": 9,
+  "why": "double"
+ },
+ "olleet": {
+  "syl": "ol-leet",
+  "stage": 9,
+  "why": "double"
+ },
+ "piirrä": {
+  "syl": "piir-rä",
+  "stage": 9,
+  "why": "double"
+ },
+ "pilliin": {
+  "syl": "pil-liin",
+  "stage": 9,
+  "why": "double"
+ },
+ "pässi": {
+  "syl": "päs-si",
+  "stage": 9,
+  "why": "double"
+ },
+ "reessä": {
+  "syl": "rees-sä",
+  "stage": 9,
+  "why": "double"
+ },
+ "rummun": {
+  "syl": "rum-mun",
+  "stage": 9,
+  "why": "double"
+ },
+ "silli": {
+  "syl": "sil-li",
+  "stage": 9,
+  "why": "double"
+ },
+ "suolle": {
+  "syl": "suol-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "suossa": {
+  "syl": "suos-sa",
+  "stage": 9,
+  "why": "double"
+ },
+ "suunnan": {
+  "syl": "suun-nan",
+  "stage": 9,
+  "why": "double"
+ },
+ "teillä": {
+  "syl": "teil-lä",
+  "stage": 9,
+  "why": "double"
+ },
+ "vailla": {
+  "syl": "vail-la",
+  "stage": 9,
+  "why": "double"
+ },
+ "vallin": {
+  "syl": "val-lin",
+  "stage": 9,
+  "why": "double"
+ },
+ "virran": {
+  "syl": "vir-ran",
+  "stage": 9,
+  "why": "double"
+ },
+ "vuonna": {
+  "syl": "vuon-na",
+  "stage": 9,
+  "why": "double"
+ },
+ "ylle": {
+  "syl": "yl-le",
+  "stage": 9,
+  "why": "double"
+ },
+ "aukko": {
+  "syl": "auk-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "auttoi": {
+  "syl": "aut-toi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "ettei": {
+  "syl": "et-tei",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "ettet": {
+  "syl": "et-tet",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "hakkaa": {
+  "syl": "hak-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "happi": {
+  "syl": "hap-pi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "haukkaa": {
+  "syl": "hauk-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "joukko": {
+  "syl": "jouk-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kautta": {
+  "syl": "kaut-ta",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "keitti": {
+  "syl": "keit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kiekko": {
+  "syl": "kiek-ko",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "koppa": {
+  "syl": "kop-pa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kukkii": {
+  "syl": "kuk-kii",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kuoppiin": {
+  "syl": "kuop-piin",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "kuppiin": {
+  "syl": "kup-piin",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "köyttä": {
+  "syl": "köyt-tä",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lappuun": {
+  "syl": "lap-puun",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "liikkui": {
+  "syl": "liik-kui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "loikkaa": {
+  "syl": "loik-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "lukkoon": {
+  "syl": "luk-koon",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "mietti": {
+  "syl": "miet-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "muutti": {
+  "syl": "muut-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "paikkaa": {
+  "syl": "paik-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "paikkaan": {
+  "syl": "paik-kaan",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "pakkaa": {
+  "syl": "pak-kaa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "pikku": {
+  "syl": "pik-ku",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "puuttui": {
+  "syl": "puut-tui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "päättyi": {
+  "syl": "päät-tyi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "päättyy": {
+  "syl": "päät-tyy",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "reitti": {
+  "syl": "reit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "saappaan": {
+  "syl": "saap-paan",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "suuttuu": {
+  "syl": "suut-tuu",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "syttyi": {
+  "syl": "syt-tyi",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "taittaa": {
+  "syl": "tait-taa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tatti": {
+  "syl": "tat-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "teetti": {
+  "syl": "teet-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "totta": {
+  "syl": "tot-ta",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "tottui": {
+  "syl": "tot-tui",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "viettää": {
+  "syl": "viet-tää",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "viittaa": {
+  "syl": "viit-taa",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "voitti": {
+  "syl": "voit-ti",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "voitto": {
+  "syl": "voit-to",
+  "stage": 10,
+  "why": "double-stop"
+ },
+ "juoksemaan": {
+  "syl": "juok-se-maan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kotkaksi": {
+  "syl": "kot-kak-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "painavaan": {
+  "syl": "pai-na-vaan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "satamaan": {
+  "syl": "sa-ta-maan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "seuraavaan": {
+  "syl": "seu-raa-vaan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taivasta": {
+  "syl": "tai-vas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aakkoset": {
+  "syl": "aak-ko-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aaltoja": {
+  "syl": "aal-to-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aaltojen": {
+  "syl": "aal-to-jen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aarteista": {
+  "syl": "aar-teis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ahdasta": {
+  "syl": "ah-das-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aikuisen": {
+  "syl": "ai-kui-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ajaja": {
+  "syl": "a-ja-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ajetaan": {
+  "syl": "a-je-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "alettiin": {
+  "syl": "a-let-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aloitat": {
+  "syl": "a-loi-tat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "altaasta": {
+  "syl": "al-taas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "antoivat": {
+  "syl": "an-toi-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "apilat": {
+  "syl": "a-pi-lat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "arkussa": {
+  "syl": "ar-kus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "arvata": {
+  "syl": "ar-va-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "astuvat": {
+  "syl": "as-tu-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "asutaan": {
+  "syl": "a-su-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aukosta": {
+  "syl": "au-kos-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aurassa": {
+  "syl": "au-ras-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "autoja": {
+  "syl": "au-to-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "autollaan": {
+  "syl": "au-tol-laan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "avulla": {
+  "syl": "a-vul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ehjänä": {
+  "syl": "eh-jä-nä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ehtivät": {
+  "syl": "eh-ti-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "eläimen": {
+  "syl": "e-läi-men",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "elämä": {
+  "syl": "e-lä-mä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "elävät": {
+  "syl": "e-lä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "emäntä": {
+  "syl": "e-män-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ennallaan": {
+  "syl": "en-nal-laan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "eteiseen": {
+  "syl": "e-tei-seen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etelän": {
+  "syl": "e-te-län",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etelään": {
+  "syl": "e-te-lään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etikkaa": {
+  "syl": "e-tik-kaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etsitte": {
+  "syl": "et-sit-te",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "etteivät": {
+  "syl": "et-tei-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "haisevaa": {
+  "syl": "hai-se-vaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "haitari": {
+  "syl": "hai-ta-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hakevat": {
+  "syl": "ha-ke-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "halkesi": {
+  "syl": "hal-ke-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "harmittaa": {
+  "syl": "har-mit-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "harpussa": {
+  "syl": "har-pus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "heijastin": {
+  "syl": "hei-jas-tin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "heikkene": {
+  "syl": "heik-ke-ne",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "heiluttaa": {
+  "syl": "hei-lut-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "helposti": {
+  "syl": "hel-pos-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "herättää": {
+  "syl": "he-rät-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hiihdetään": {
+  "syl": "hiih-de-tään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hikoilee": {
+  "syl": "hi-koi-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hitaammin": {
+  "syl": "hi-taam-min",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huilussa": {
+  "syl": "hui-lus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hunajaa": {
+  "syl": "hu-na-jaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huokaise": {
+  "syl": "huo-kai-se",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huonetta": {
+  "syl": "huo-net-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huuhkaja": {
+  "syl": "huuh-ka-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huuhkajat": {
+  "syl": "huuh-ka-jat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huurtuvat": {
+  "syl": "huur-tu-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "huutavat": {
+  "syl": "huu-ta-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hyttyseen": {
+  "syl": "hyt-ty-seen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "häikäisee": {
+  "syl": "häi-käi-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hämmästyi": {
+  "syl": "häm-mäs-tyi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hämärtyy": {
+  "syl": "hä-mär-tyy",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "hävinnyt": {
+  "syl": "hä-vin-nyt",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "höristää": {
+  "syl": "hö-ris-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ihanat": {
+  "syl": "i-ha-nat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ihmeessä": {
+  "syl": "ih-mees-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ihmisen": {
+  "syl": "ih-mi-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ikkunat": {
+  "syl": "ik-ku-nat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ilmassa": {
+  "syl": "il-mas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ilmasta": {
+  "syl": "il-mas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ilmestyi": {
+  "syl": "il-mes-tyi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "iloksi": {
+  "syl": "i-lok-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ilvekset": {
+  "syl": "il-vek-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ilvesten": {
+  "syl": "il-ves-ten",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "irrota": {
+  "syl": "ir-ro-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "isoksi": {
+  "syl": "i-sok-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "istahti": {
+  "syl": "is-tah-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "istuttaa": {
+  "syl": "is-tut-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "istuttiin": {
+  "syl": "is-tut-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "istuvat": {
+  "syl": "is-tu-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jaksoivat": {
+  "syl": "jak-soi-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jalalle": {
+  "syl": "ja-lal-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jalkojen": {
+  "syl": "jal-ko-jen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jatkoksi": {
+  "syl": "jat-kok-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "johtaja": {
+  "syl": "joh-ta-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jokeensa": {
+  "syl": "jo-keen-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jotakin": {
+  "syl": "jo-ta-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "juoksija": {
+  "syl": "juok-si-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "juostessa": {
+  "syl": "juos-tes-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "jäljellä": {
+  "syl": "jäl-jel-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "järvelle": {
+  "syl": "jär-vel-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaikesta": {
+  "syl": "kai-kes-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaivetaan": {
+  "syl": "kai-ve-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaivettiin": {
+  "syl": "kai-vet-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kalatkin": {
+  "syl": "ka-lat-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaloissa": {
+  "syl": "ka-lois-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kammalla": {
+  "syl": "kam-mal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kantele": {
+  "syl": "kan-te-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "karhulta": {
+  "syl": "kar-hul-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "karille": {
+  "syl": "ka-ril-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "karitsan": {
+  "syl": "ka-rit-san",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "karpalo": {
+  "syl": "kar-pa-lo",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "karpalot": {
+  "syl": "kar-pa-lot",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kartalle": {
+  "syl": "kar-tal-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kartassa": {
+  "syl": "kar-tas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kasvakaa": {
+  "syl": "kas-va-kaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katseli": {
+  "syl": "kat-se-li",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katsoja": {
+  "syl": "kat-so-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katsokaa": {
+  "syl": "kat-so-kaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katsomo": {
+  "syl": "kat-so-mo",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "katsottiin": {
+  "syl": "kat-sot-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kauhistuu": {
+  "syl": "kau-his-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kaukana": {
+  "syl": "kau-ka-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kauttani": {
+  "syl": "kaut-ta-ni",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kehosi": {
+  "syl": "ke-ho-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keinuihin": {
+  "syl": "kei-nui-hin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keskelle": {
+  "syl": "kes-kel-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keskeltä": {
+  "syl": "kes-kel-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keuhkoihin": {
+  "syl": "keuh-koi-hin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "keväänä": {
+  "syl": "ke-vää-nä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kiellettiin": {
+  "syl": "kiel-let-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kihokki": {
+  "syl": "ki-hok-ki",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kiiltävä": {
+  "syl": "kiil-tä-vä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjasi": {
+  "syl": "kir-ja-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjeitä": {
+  "syl": "kir-jei-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjoissa": {
+  "syl": "kir-jois-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjoittaa": {
+  "syl": "kir-joit-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjoitti": {
+  "syl": "kir-joit-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirjoja": {
+  "syl": "kir-jo-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kirveeseen": {
+  "syl": "kir-vee-seen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kohisen": {
+  "syl": "ko-hi-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kohisi": {
+  "syl": "ko-hi-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kohtasi": {
+  "syl": "koh-ta-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koivuissa": {
+  "syl": "koi-vuis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kokeilee": {
+  "syl": "ko-kei-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kolisee": {
+  "syl": "ko-li-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koneita": {
+  "syl": "ko-nei-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "korkeista": {
+  "syl": "kor-keis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "korvansa": {
+  "syl": "kor-van-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "korvissa": {
+  "syl": "kor-vis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koskessa": {
+  "syl": "kos-kes-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koskesta": {
+  "syl": "kos-kes-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "koskissa": {
+  "syl": "kos-kis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kotisi": {
+  "syl": "ko-ti-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kotkille": {
+  "syl": "kot-kil-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kovilla": {
+  "syl": "ko-vil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuivasta": {
+  "syl": "kui-vas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuluvat": {
+  "syl": "ku-lu-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kunnolla": {
+  "syl": "kun-nol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuolivat": {
+  "syl": "kuo-li-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuoressa": {
+  "syl": "kuo-res-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuoresta": {
+  "syl": "kuo-res-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kurisee": {
+  "syl": "ku-ri-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kurjista": {
+  "syl": "kur-jis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kurkistaa": {
+  "syl": "kur-kis-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kurkita": {
+  "syl": "kur-ki-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kutisi": {
+  "syl": "ku-ti-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kutistuu": {
+  "syl": "ku-tis-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kutsuvat": {
+  "syl": "kut-su-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuukauden": {
+  "syl": "kuu-kau-den",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuumetta": {
+  "syl": "kuu-met-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kuunteli": {
+  "syl": "kuun-te-li",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kylästä": {
+  "syl": "ky-läs-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kymmenes": {
+  "syl": "kym-me-nes",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kyntävät": {
+  "syl": "kyn-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kynällä": {
+  "syl": "ky-näl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kädessään": {
+  "syl": "kä-des-sään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kämmentään": {
+  "syl": "käm-men-tään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "kättäkö": {
+  "syl": "kät-tä-kö",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "käveli": {
+  "syl": "kä-ve-li",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "käänsivät": {
+  "syl": "kään-si-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "köydestä": {
+  "syl": "köy-des-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laastari": {
+  "syl": "laas-ta-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ladottiin": {
+  "syl": "la-dot-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ladulla": {
+  "syl": "la-dul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lahjaksi": {
+  "syl": "lah-jak-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lahonnut": {
+  "syl": "la-hon-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laidalla": {
+  "syl": "lai-dal-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lainasin": {
+  "syl": "lai-na-sin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lainattu": {
+  "syl": "lai-nat-tu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laituriin": {
+  "syl": "lai-tu-riin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lammilla": {
+  "syl": "lam-mil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lampaalta": {
+  "syl": "lam-paal-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lampaita": {
+  "syl": "lam-pai-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laskuri": {
+  "syl": "las-ku-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laukovat": {
+  "syl": "lau-ko-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laulajat": {
+  "syl": "lau-la-jat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "laulettiin": {
+  "syl": "lau-let-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "leipurin": {
+  "syl": "lei-pu-rin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lihakset": {
+  "syl": "li-hak-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lihaksiin": {
+  "syl": "li-hak-siin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lomalta": {
+  "syl": "lo-mal-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lukenut": {
+  "syl": "lu-ke-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lukkoja": {
+  "syl": "luk-ko-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luodolla": {
+  "syl": "luo-dol-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luolassa": {
+  "syl": "luo-las-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "luvuista": {
+  "syl": "lu-vuis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lähettää": {
+  "syl": "lä-het-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lähimpään": {
+  "syl": "lä-him-pään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "lääkäri": {
+  "syl": "lää-kä-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "löysitte": {
+  "syl": "löy-sit-te",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "löytynyt": {
+  "syl": "löy-ty-nyt",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "löytänyt": {
+  "syl": "löy-tä-nyt",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "maidosta": {
+  "syl": "mai-dos-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mammutti": {
+  "syl": "mam-mut-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "matossa": {
+  "syl": "ma-tos-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "menivät": {
+  "syl": "me-ni-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "merestä": {
+  "syl": "me-res-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "merkitse": {
+  "syl": "mer-kit-se",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mitataan": {
+  "syl": "mi-ta-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mittari": {
+  "syl": "mit-ta-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "moottori": {
+  "syl": "moot-to-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "munilleen": {
+  "syl": "mu-nil-leen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "murtajaa": {
+  "syl": "mur-ta-jaa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "muruiksi": {
+  "syl": "mu-ruik-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mustasta": {
+  "syl": "mus-tas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "muureihin": {
+  "syl": "muu-rei-hin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "muurilla": {
+  "syl": "muu-ril-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "muurille": {
+  "syl": "muu-ril-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "muutaman": {
+  "syl": "muu-ta-man",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "myöhemmin": {
+  "syl": "myö-hem-min",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "mökillä": {
+  "syl": "mö-kil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "naapurit": {
+  "syl": "naa-pu-rit",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "naaraita": {
+  "syl": "naa-rai-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "narahda": {
+  "syl": "na-rah-da",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nauretaan": {
+  "syl": "nau-re-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nenääsi": {
+  "syl": "ne-nää-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nimeltä": {
+  "syl": "ni-mel-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nokkaisee": {
+  "syl": "nok-kai-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nostavat": {
+  "syl": "nos-ta-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nostetaan": {
+  "syl": "nos-te-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nousevat": {
+  "syl": "nou-se-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nukahtaa": {
+  "syl": "nu-kah-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nukkuja": {
+  "syl": "nuk-ku-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "numero": {
+  "syl": "nu-me-ro",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "numeroi": {
+  "syl": "nu-me-roi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "numeron": {
+  "syl": "nu-me-ron",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nuorena": {
+  "syl": "nuo-re-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nurkassa": {
+  "syl": "nur-kas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "nyrpistä": {
+  "syl": "nyr-pis-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "näpäytä": {
+  "syl": "nä-päy-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "odota": {
+  "syl": "o-do-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "odotti": {
+  "syl": "o-dot-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ohjaaja": {
+  "syl": "oh-jaa-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oikeita": {
+  "syl": "oi-kei-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ojassa": {
+  "syl": "o-jas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oksilla": {
+  "syl": "ok-sil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oliko": {
+  "syl": "o-li-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "olisi": {
+  "syl": "o-li-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "omani": {
+  "syl": "o-ma-ni",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ommellut": {
+  "syl": "om-mel-lut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "oppivat": {
+  "syl": "op-pi-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "osaatko": {
+  "syl": "o-saat-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "otetaan": {
+  "syl": "o-te-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ottavat": {
+  "syl": "ot-ta-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ovatko": {
+  "syl": "o-vat-ko",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ovissa": {
+  "syl": "o-vis-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paidasta": {
+  "syl": "pai-das-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paikallaan": {
+  "syl": "pai-kal-laan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "painettiin": {
+  "syl": "pai-net-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paitoihin": {
+  "syl": "pai-toi-hin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pakataan": {
+  "syl": "pa-ka-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pakkanen": {
+  "syl": "pak-ka-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pakkasta": {
+  "syl": "pak-kas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palanen": {
+  "syl": "pa-la-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palasi": {
+  "syl": "pa-la-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palata": {
+  "syl": "pa-la-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palele": {
+  "syl": "pa-le-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "palkinnon": {
+  "syl": "pal-kin-non",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paloja": {
+  "syl": "pa-lo-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pareja": {
+  "syl": "pa-re-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "paukkuvat": {
+  "syl": "pauk-ku-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "peittäisi": {
+  "syl": "peit-täi-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pelaajat": {
+  "syl": "pe-laa-jat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pelataan": {
+  "syl": "pe-la-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pellolle": {
+  "syl": "pel-lol-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "perille": {
+  "syl": "pe-ril-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "peräänsä": {
+  "syl": "pe-rään-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pesemme": {
+  "syl": "pe-sem-me",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pesussa": {
+  "syl": "pe-sus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pesänsä": {
+  "syl": "pe-sän-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pidettiin": {
+  "syl": "pi-det-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pieneksi": {
+  "syl": "pie-nek-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pienempi": {
+  "syl": "pie-nem-pi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pienenee": {
+  "syl": "pie-ne-nee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pienillä": {
+  "syl": "pie-nil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "piilottaa": {
+  "syl": "pii-lot-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pimeitä": {
+  "syl": "pi-mei-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pisteitä": {
+  "syl": "pis-tei-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pistettä": {
+  "syl": "pis-tet-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pitempään": {
+  "syl": "pi-tem-pään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pitäisi": {
+  "syl": "pi-täi-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pitävät": {
+  "syl": "pi-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pohjassa": {
+  "syl": "poh-jas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "poikasta": {
+  "syl": "poi-kas-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "poksahtaa": {
+  "syl": "pok-sah-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "poliisi": {
+  "syl": "po-lii-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "polkimet": {
+  "syl": "pol-ki-met",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "poltettiin": {
+  "syl": "pol-tet-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "porattiin": {
+  "syl": "po-rat-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "porrasta": {
+  "syl": "por-ras-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "portilla": {
+  "syl": "por-til-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "portista": {
+  "syl": "por-tis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "potkittiin": {
+  "syl": "pot-kit-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puhalsi": {
+  "syl": "pu-hal-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puhdasta": {
+  "syl": "puh-das-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puhtaaksi": {
+  "syl": "puh-taak-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puhunut": {
+  "syl": "pu-hu-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pulkassa": {
+  "syl": "pul-kas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pulloista": {
+  "syl": "pul-lois-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punaista": {
+  "syl": "pu-nais-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punaisten": {
+  "syl": "pu-nais-ten",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punastuu": {
+  "syl": "pu-nas-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "punoittaa": {
+  "syl": "pu-noit-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puolelta": {
+  "syl": "puo-lel-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puroja": {
+  "syl": "pu-ro-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "putosi": {
+  "syl": "pu-to-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "puutarha": {
+  "syl": "puu-tar-ha",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyörittää": {
+  "syl": "pyö-rit-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyörässä": {
+  "syl": "pyö-räs-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pyörääsi": {
+  "syl": "pyö-rää-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "päivänä": {
+  "syl": "päi-vä-nä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "pässillä": {
+  "syl": "päs-sil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "päälleni": {
+  "syl": "pääl-le-ni",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "päästetään": {
+  "syl": "pääs-te-tään",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "raitoja": {
+  "syl": "rai-to-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rakensi": {
+  "syl": "ra-ken-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rakentaa": {
+  "syl": "ra-ken-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rannalle": {
+  "syl": "ran-nal-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rannassa": {
+  "syl": "ran-nas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "raskainta": {
+  "syl": "ras-kain-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rauhoittuu": {
+  "syl": "rau-hoit-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rehtori": {
+  "syl": "reh-to-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rehtorin": {
+  "syl": "reh-to-rin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "reppunsa": {
+  "syl": "rep-pun-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "retkelle": {
+  "syl": "ret-kel-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ripusta": {
+  "syl": "ri-pus-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "rivejä": {
+  "syl": "ri-ve-jä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "roskatkin": {
+  "syl": "ros-kat-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "roskiksen": {
+  "syl": "ros-kik-sen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "roskilla": {
+  "syl": "ros-kil-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "roskista": {
+  "syl": "ros-kis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "runoja": {
+  "syl": "ru-no-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ruohonsa": {
+  "syl": "ruo-hon-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ruudulle": {
+  "syl": "ruu-dul-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ruukussa": {
+  "syl": "ruu-kus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ruutuinen": {
+  "syl": "ruu-tui-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ruuvataan": {
+  "syl": "ruu-va-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "saapaskin": {
+  "syl": "saa-pas-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "saarilla": {
+  "syl": "saa-ril-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "salainen": {
+  "syl": "sa-lai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "salassa": {
+  "syl": "sa-las-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "samana": {
+  "syl": "sa-ma-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "samassa": {
+  "syl": "sa-mas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sammalen": {
+  "syl": "sam-ma-len",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sammuta": {
+  "syl": "sam-mu-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "samoihin": {
+  "syl": "sa-moi-hin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sanaakaan": {
+  "syl": "sa-naa-kaan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sanonut": {
+  "syl": "sa-no-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "satoja": {
+  "syl": "sa-to-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "satula": {
+  "syl": "sa-tu-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "savessa": {
+  "syl": "sa-ves-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "savunnut": {
+  "syl": "sa-vun-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "selkäänsä": {
+  "syl": "sel-kään-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sellaista": {
+  "syl": "sel-lais-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "seuraavat": {
+  "syl": "seu-raa-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "seurasi": {
+  "syl": "seu-ra-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sielläkin": {
+  "syl": "siel-lä-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siitäkin": {
+  "syl": "sii-tä-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siivilöi": {
+  "syl": "sii-vi-löi",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siivotaan": {
+  "syl": "sii-vo-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "silakka": {
+  "syl": "si-lak-ka",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "silmissä": {
+  "syl": "sil-mis-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "silmänsä": {
+  "syl": "sil-män-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "silmäsi": {
+  "syl": "sil-mä-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siltojen": {
+  "syl": "sil-to-jen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "siniset": {
+  "syl": "si-ni-set",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sivelee": {
+  "syl": "si-ve-lee",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sivuja": {
+  "syl": "si-vu-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "soitetaan": {
+  "syl": "soi-te-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "solista": {
+  "syl": "so-lis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "solmivat": {
+  "syl": "sol-mi-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sopinut": {
+  "syl": "so-pi-nut",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sormella": {
+  "syl": "sor-mel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "soudetaan": {
+  "syl": "sou-de-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "soudettiin": {
+  "syl": "sou-det-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "soutivat": {
+  "syl": "sou-ti-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sumussa": {
+  "syl": "su-mus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "suolainen": {
+  "syl": "suo-lai-nen",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sylkevät": {
+  "syl": "syl-ke-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sytytät": {
+  "syl": "sy-ty-tät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "syövätkö": {
+  "syl": "syö-vät-kö",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sähköllä": {
+  "syl": "säh-köl-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "sähkösi": {
+  "syl": "säh-kö-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "särkyivät": {
+  "syl": "sär-kyi-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tahansa": {
+  "syl": "ta-han-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taidamme": {
+  "syl": "tai-dam-me",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taivuttaa": {
+  "syl": "tai-vut-taa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tallella": {
+  "syl": "tal-lel-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taloja": {
+  "syl": "ta-lo-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "talosta": {
+  "syl": "ta-los-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taputti": {
+  "syl": "ta-put-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tarkasti": {
+  "syl": "tar-kas-ti",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tarvitsee": {
+  "syl": "tar-vit-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tarvittiin": {
+  "syl": "tar-vit-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tauluja": {
+  "syl": "tau-lu-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taulujaan": {
+  "syl": "tau-lu-jaan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taululla": {
+  "syl": "tau-lul-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "taululle": {
+  "syl": "tau-lul-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tavaraa": {
+  "syl": "ta-va-raa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tehtaassa": {
+  "syl": "teh-taas-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tikkaita": {
+  "syl": "tik-kai-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tiskillä": {
+  "syl": "tis-kil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tohtori": {
+  "syl": "toh-to-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "toiselle": {
+  "syl": "toi-sel-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "toiselta": {
+  "syl": "toi-sel-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "toisesta": {
+  "syl": "toi-ses-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tottuneet": {
+  "syl": "tot-tu-neet",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tulisi": {
+  "syl": "tu-li-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tunteja": {
+  "syl": "tun-te-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tuomari": {
+  "syl": "tuo-ma-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "turussa": {
+  "syl": "tu-rus-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "turvetta": {
+  "syl": "tur-vet-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tutkija": {
+  "syl": "tut-ki-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tutkijat": {
+  "syl": "tut-ki-jat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tutkitaan": {
+  "syl": "tut-ki-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "työnnettiin": {
+  "syl": "työn-net-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "työnsivät": {
+  "syl": "työn-si-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "työntävät": {
+  "syl": "työn-tä-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "tädillä": {
+  "syl": "tä-dil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ulottuu": {
+  "syl": "u-lot-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "unohtui": {
+  "syl": "u-noh-tui",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "urheillaan": {
+  "syl": "ur-heil-laan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uskalsi": {
+  "syl": "us-kal-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uudestaan": {
+  "syl": "uu-des-taan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "uunista": {
+  "syl": "uu-nis-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vaatteita": {
+  "syl": "vaat-tei-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vahvistuu": {
+  "syl": "vah-vis-tuu",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vaihtuivat": {
+  "syl": "vaih-tui-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vajosi": {
+  "syl": "va-jo-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valittiin": {
+  "syl": "va-lit-tiin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valmiita": {
+  "syl": "val-mii-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valoja": {
+  "syl": "va-lo-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "valtava": {
+  "syl": "val-ta-va",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vanhempaa": {
+  "syl": "van-hem-paa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vanhoissa": {
+  "syl": "van-hois-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vanhoja": {
+  "syl": "van-ho-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "varalla": {
+  "syl": "va-ral-la",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vartija": {
+  "syl": "var-ti-ja",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vartijan": {
+  "syl": "var-ti-jan",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "veneensä": {
+  "syl": "ve-neen-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "venytä": {
+  "syl": "ve-ny-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vesille": {
+  "syl": "ve-sil-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "veturi": {
+  "syl": "ve-tu-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "viemäriin": {
+  "syl": "vie-mä-riin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vierasta": {
+  "syl": "vie-ras-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "viihtyvät": {
+  "syl": "viih-ty-vät",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "viikossa": {
+  "syl": "vii-kos-sa",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "viilentää": {
+  "syl": "vii-len-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vikana": {
+  "syl": "vi-ka-na",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "villasta": {
+  "syl": "vil-las-ta",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vintille": {
+  "syl": "vin-til-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "voimakas": {
+  "syl": "voi-ma-kas",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "voittavat": {
+  "syl": "voit-ta-vat",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vuosiksi": {
+  "syl": "vuo-sik-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "vähemmän": {
+  "syl": "vä-hem-män",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "välillä": {
+  "syl": "vä-lil-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "värisee": {
+  "syl": "vä-ri-see",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "värjätä": {
+  "syl": "vär-jä-tä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "väärässä": {
+  "syl": "vää-räs-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yhdelle": {
+  "syl": "yh-del-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yhdellä": {
+  "syl": "yh-del-lä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yleensä": {
+  "syl": "y-leen-sä",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ymmärsi": {
+  "syl": "ym-mär-si",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ymmärtää": {
+  "syl": "ym-mär-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ympäri": {
+  "syl": "ym-pä-ri",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yrittää": {
+  "syl": "y-rit-tää",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "yölläkin": {
+  "syl": "yöl-lä-kin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "äidille": {
+  "syl": "äi-dil-le",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "ämpäriin": {
+  "syl": "äm-pä-riin",
+  "stage": 11,
+  "why": "3 syllables"
+ },
+ "aamua": {
+  "syl": "aa-mu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "asian": {
+  "syl": "a-si-an",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "astia": {
+  "syl": "as-ti-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "astiaan": {
+  "syl": "as-ti-aan",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "astiat": {
+  "syl": "as-ti-at",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hajoaa": {
+  "syl": "ha-jo-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "happea": {
+  "syl": "hap-pe-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hattua": {
+  "syl": "hat-tu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hirviö": {
+  "syl": "hir-vi-ö",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "hyppiä": {
+  "syl": "hyp-pi-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "idean": {
+  "syl": "i-de-an",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "järviä": {
+  "syl": "jär-vi-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kaikkia": {
+  "syl": "kaik-ki-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "keittiön": {
+  "syl": "keit-ti-ön",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kiekkoa": {
+  "syl": "kiek-ko-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kieliä": {
+  "syl": "kie-li-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kivien": {
+  "syl": "ki-vi-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "koe": {
+  "syl": "ko-e",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kosteaa": {
+  "syl": "kos-te-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kotoa": {
+  "syl": "ko-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kunnia": {
+  "syl": "kun-ni-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kuoppia": {
+  "syl": "kuop-pi-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kurkia": {
+  "syl": "kur-ki-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "kynsiä": {
+  "syl": "kyn-si-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lattia": {
+  "syl": "lat-ti-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "laulua": {
+  "syl": "lau-lu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "luetaan": {
+  "syl": "lu-e-taan",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "luette": {
+  "syl": "lu-et-te",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "luettu": {
+  "syl": "lu-et-tu",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lukkoa": {
+  "syl": "luk-ko-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lukua": {
+  "syl": "lu-ku-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "luuria": {
+  "syl": "luu-ri-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "lähteä": {
+  "syl": "läh-te-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "matoa": {
+  "syl": "ma-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "mattoa": {
+  "syl": "mat-to-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "metriä": {
+  "syl": "met-ri-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "munien": {
+  "syl": "mu-ni-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "museoon": {
+  "syl": "mu-se-oon",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "mutkia": {
+  "syl": "mut-ki-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "muurien": {
+  "syl": "muu-ri-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "narua": {
+  "syl": "na-ru-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nimiä": {
+  "syl": "ni-mi-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nopeaa": {
+  "syl": "no-pe-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "nuottia": {
+  "syl": "nuot-ti-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "näet": {
+  "syl": "nä-et",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ohuen": {
+  "syl": "o-hu-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "pimeään": {
+  "syl": "pi-me-ään",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "raosta": {
+  "syl": "ra-os-ta",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "rasia": {
+  "syl": "ra-si-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "reittiä": {
+  "syl": "reit-ti-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "ruukkua": {
+  "syl": "ruuk-ku-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sarvea": {
+  "syl": "sar-ve-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "seassa": {
+  "syl": "se-as-sa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "siipien": {
+  "syl": "sii-pi-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "siivoaa": {
+  "syl": "sii-vo-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "silmiään": {
+  "syl": "sil-mi-ään",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sivua": {
+  "syl": "si-vu-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "suksia": {
+  "syl": "suk-si-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "sukua": {
+  "syl": "su-ku-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "talvea": {
+  "syl": "tal-ve-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "turpoaa": {
+  "syl": "tur-po-aa",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "uppoa": {
+  "syl": "up-po-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "uusia": {
+  "syl": "uu-si-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "vauhtia": {
+  "syl": "vauh-ti-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "vuosia": {
+  "syl": "vuo-si-a",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "väen": {
+  "syl": "vä-en",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "väriä": {
+  "syl": "vä-ri-ä",
+  "stage": 12,
+  "why": "hiatus"
+ },
+ "toisenkin": {
+  "syl": "toi-sen-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "aurinkoon": {
+  "syl": "au-rin-koon",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hangessa": {
+  "syl": "han-ges-sa",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hankeen": {
+  "syl": "han-keen",
+  "stage": 13,
+  "why": "nk"
+ },
+ "helsinkiin": {
+  "syl": "hel-sin-kiin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hengität": {
+  "syl": "hen-gi-tät",
+  "stage": 13,
+  "why": "nk"
+ },
+ "hänkin": {
+  "syl": "hän-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "johonkin": {
+  "syl": "jo-hon-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "jonkin": {
+  "syl": "jon-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "mennäänkö": {
+  "syl": "men-nään-kö",
+  "stage": 13,
+  "why": "nk"
+ },
+ "ollenkaan": {
+  "syl": "ol-len-kaan",
+  "stage": 13,
+  "why": "nk"
+ },
+ "piirränkö": {
+  "syl": "piir-rän-kö",
+  "stage": 13,
+  "why": "nk"
+ },
+ "senkin": {
+  "syl": "sen-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "sängystä": {
+  "syl": "sän-gys-tä",
+  "stage": 13,
+  "why": "nk"
+ },
+ "tietenkin": {
+  "syl": "tie-ten-kin",
+  "stage": 13,
+  "why": "nk"
+ },
+ "yhteenkään": {
+  "syl": "yh-teen-kään",
+  "stage": 13,
+  "why": "nk"
+ },
+ "amerikkaan": {
+  "syl": "a-me-rik-kaan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "apiloille": {
+  "syl": "a-pi-loil-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "asemalle": {
+  "syl": "a-se-mal-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "asioilla": {
+  "syl": "a-si-oil-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ensimmäinen": {
+  "syl": "en-sim-mäi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "etelässä": {
+  "syl": "e-te-läs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "etelästä": {
+  "syl": "e-te-läs-tä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "harjoitella": {
+  "syl": "har-joi-tel-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "harjoittelee": {
+  "syl": "har-joit-te-lee",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "heijastinta": {
+  "syl": "hei-jas-tin-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "herätettiin": {
+  "syl": "he-rä-tet-tiin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hevosella": {
+  "syl": "he-vo-sel-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hiihtämässä": {
+  "syl": "hiih-tä-mäs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hirveästi": {
+  "syl": "hir-ve-äs-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hyttysiä": {
+  "syl": "hyt-ty-si-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hyönteisiä": {
+  "syl": "hyön-tei-si-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hämmästyivät": {
+  "syl": "häm-mäs-tyi-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "hänestäkin": {
+  "syl": "hä-nes-tä-kin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ihmettelee": {
+  "syl": "ih-met-te-lee",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ihmetteli": {
+  "syl": "ih-met-te-li",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "iloisia": {
+  "syl": "i-loi-si-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ilveksiä": {
+  "syl": "il-vek-si-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "joukkueella": {
+  "syl": "jouk-ku-eel-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "jyrisevät": {
+  "syl": "jy-ri-se-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "jäniksellä": {
+  "syl": "jä-nik-sel-lä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "jättiläinen": {
+  "syl": "jät-ti-läi-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kadoksissa": {
+  "syl": "ka-dok-sis-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kahdeksikko": {
+  "syl": "kah-dek-sik-ko",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kalliossa": {
+  "syl": "kal-li-os-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kantelettaan": {
+  "syl": "kan-te-let-taan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kasvattanut": {
+  "syl": "kas-vat-ta-nut",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "katselevat": {
+  "syl": "kat-se-le-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kauempana": {
+  "syl": "kau-em-pa-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kauhistuivat": {
+  "syl": "kau-his-tui-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kaveria": {
+  "syl": "ka-ve-ri-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "keisarinna": {
+  "syl": "kei-sa-rin-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "keisarinnan": {
+  "syl": "kei-sa-rin-nan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kesälläkin": {
+  "syl": "ke-säl-lä-kin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kilisevät": {
+  "syl": "ki-li-se-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kirjailija": {
+  "syl": "kir-jai-li-ja",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kirjastossa": {
+  "syl": "kir-jas-tos-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kitarassa": {
+  "syl": "ki-ta-ras-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kivettynyt": {
+  "syl": "ki-vet-ty-nyt",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kolisevat": {
+  "syl": "ko-li-se-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kompassia": {
+  "syl": "kom-pas-si-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "korkealta": {
+  "syl": "kor-ke-al-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "korkeudella": {
+  "syl": "kor-keu-del-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "korkeudelle": {
+  "syl": "kor-keu-del-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "koulussakin": {
+  "syl": "kou-lus-sa-kin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kuljettaja": {
+  "syl": "kul-jet-ta-ja",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kurkistavat": {
+  "syl": "kur-kis-ta-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kurkullesi": {
+  "syl": "kur-kul-le-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kuvittaja": {
+  "syl": "ku-vit-ta-ja",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kuvittele": {
+  "syl": "ku-vit-te-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kämmenelle": {
+  "syl": "käm-me-nel-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "kävelijä": {
+  "syl": "kä-ve-li-jä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "käytäviä": {
+  "syl": "käy-tä-vi-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "laatikoihin": {
+  "syl": "laa-ti-koi-hin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "laatikossa": {
+  "syl": "laa-ti-kos-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "laiturilla": {
+  "syl": "lai-tu-ril-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lapioilla": {
+  "syl": "la-pi-oil-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lapiolla": {
+  "syl": "la-pi-ol-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "laskeutuisi": {
+  "syl": "las-keu-tui-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "laskimella": {
+  "syl": "las-ki-mel-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lattialta": {
+  "syl": "lat-ti-al-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lentäessään": {
+  "syl": "len-tä-es-sään",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "leviävät": {
+  "syl": "le-vi-ä-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lusikalla": {
+  "syl": "lu-si-kal-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "lyhyempi": {
+  "syl": "ly-hy-em-pi",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "matalalta": {
+  "syl": "ma-ta-lal-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "matkustaneet": {
+  "syl": "mat-kus-ta-neet",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mekostani": {
+  "syl": "me-kos-ta-ni",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "merkittyä": {
+  "syl": "mer-kit-ty-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "metelillä": {
+  "syl": "me-te-lil-lä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "miljoonia": {
+  "syl": "mil-joo-ni-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "minuuttia": {
+  "syl": "mi-nuut-ti-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "mukanasi": {
+  "syl": "mu-ka-na-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "museossa": {
+  "syl": "mu-se-os-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "nukkuvalta": {
+  "syl": "nuk-ku-val-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "nuotiossa": {
+  "syl": "nuo-ti-os-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "nystyröitä": {
+  "syl": "nys-ty-röi-tä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "näkyisivät": {
+  "syl": "nä-kyi-si-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "odotetaan": {
+  "syl": "o-do-te-taan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "odottanut": {
+  "syl": "o-dot-ta-nut",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "oikealle": {
+  "syl": "oi-ke-al-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "olivatko": {
+  "syl": "o-li-vat-ko",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "opetteli": {
+  "syl": "o-pet-te-li",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "osasivat": {
+  "syl": "o-sa-si-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pakkasessa": {
+  "syl": "pak-ka-ses-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "palautetaan": {
+  "syl": "pa-lau-te-taan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pelastuivat": {
+  "syl": "pe-las-tui-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pienemmäksi": {
+  "syl": "pie-nem-mäk-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pimeällä": {
+  "syl": "pi-me-äl-lä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pitemmälle": {
+  "syl": "pi-tem-mäl-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pohjoisesta": {
+  "syl": "poh-joi-ses-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "polkimia": {
+  "syl": "pol-ki-mi-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "puhelimeen": {
+  "syl": "pu-he-li-meen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "puhelimen": {
+  "syl": "pu-he-li-men",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "puhelinta": {
+  "syl": "pu-he-lin-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "punaiseksi": {
+  "syl": "pu-nai-sek-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "punaisilla": {
+  "syl": "pu-nai-sil-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "punoittavat": {
+  "syl": "pu-noit-ta-vat",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pysähtyä": {
+  "syl": "py-säh-ty-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "pysäkillä": {
+  "syl": "py-sä-kil-lä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "päivälläkään": {
+  "syl": "päi-väl-lä-kään",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "radiolla": {
+  "syl": "ra-di-ol-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "rakennettiin": {
+  "syl": "ra-ken-net-tiin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "rasiassa": {
+  "syl": "ra-si-as-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ripottele": {
+  "syl": "ri-pot-te-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "räpäyttää": {
+  "syl": "rä-pä-yt-tää",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "satamissa": {
+  "syl": "sa-ta-mis-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "satelliitti": {
+  "syl": "sa-tel-liit-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sekunnissa": {
+  "syl": "se-kun-nis-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "seuraavana": {
+  "syl": "seu-raa-va-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "simpukoita": {
+  "syl": "sim-pu-koi-ta",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "siveltimen": {
+  "syl": "si-vel-ti-men",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "soittimessa": {
+  "syl": "soit-ti-mes-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sukeltajan": {
+  "syl": "su-kel-ta-jan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "suksiasi": {
+  "syl": "suk-si-a-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "sukulainen": {
+  "syl": "su-ku-lai-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "suurimpia": {
+  "syl": "suu-rim-pi-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "syvemmälle": {
+  "syl": "sy-vem-mäl-le",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "säveliä": {
+  "syl": "sä-ve-li-ä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "talvellakaan": {
+  "syl": "tal-vel-la-kaan",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tarinassa": {
+  "syl": "ta-ri-nas-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tasaisesti": {
+  "syl": "ta-sai-ses-ti",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tavallinen": {
+  "syl": "ta-val-li-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tavallisin": {
+  "syl": "ta-val-li-sin",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tirisevät": {
+  "syl": "ti-ri-se-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tuhansia": {
+  "syl": "tu-han-si-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tuhansien": {
+  "syl": "tu-han-si-en",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tuhansilla": {
+  "syl": "tu-han-sil-la",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tuomaria": {
+  "syl": "tuo-ma-ri-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "tärisevät": {
+  "syl": "tä-ri-se-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "unohdettu": {
+  "syl": "u-noh-det-tu",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "uroksia": {
+  "syl": "u-rok-si-a",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "useampi": {
+  "syl": "u-se-am-pi",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "vaarallinen": {
+  "syl": "vaa-ral-li-nen",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "vahingossa": {
+  "syl": "va-hin-gos-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "vartioisi": {
+  "syl": "var-ti-oi-si",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "verrattuna": {
+  "syl": "ver-rat-tu-na",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "viholliset": {
+  "syl": "vi-hol-li-set",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "viidakossa": {
+  "syl": "vii-da-kos-sa",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "värikkäitä": {
+  "syl": "vä-rik-käi-tä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "värisevät": {
+  "syl": "vä-ri-se-vät",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "yökylässä": {
+  "syl": "yö-ky-läs-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "ämpärissä": {
+  "syl": "äm-pä-ris-sä",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "äänestetään": {
+  "syl": "ää-nes-te-tään",
+  "stage": 14,
+  "why": "4 syllables"
+ },
+ "fiksut": {
+  "syl": "fik-sut",
+  "stage": 15,
+  "why": "f"
+ },
+ "mikrobeja": {
+  "syl": "mik-ro-be-ja",
+  "stage": 15,
+  "why": "b"
+ },
+ "arkku": {
+  "syl": "ark-ku",
+  "stage": 16,
+  "why": "coda"
+ },
+ "astronautit": {
+  "syl": "ast-ro-nau-tit",
+  "stage": 16,
+  "why": "coda"
+ },
+ "hanskaan": {
+  "syl": "hans-kaan",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kimppuun": {
+  "syl": "kimp-puun",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kirkkoon": {
+  "syl": "kirk-koon",
+  "stage": 16,
+  "why": "coda"
+ },
+ "kops": {
+  "syl": "kops",
+  "stage": 16,
+  "why": "coda"
+ },
+ "linssi": {
+  "syl": "lins-si",
+  "stage": 16,
+  "why": "coda"
+ },
+ "lits": {
+  "syl": "lits",
+  "stage": 16,
+  "why": "coda"
+ },
+ "lurps": {
+  "syl": "lurps",
+  "stage": 16,
+  "why": "coda"
+ },
+ "läts": {
+  "syl": "läts",
+  "stage": 16,
+  "why": "coda"
+ },
+ "myrkky": {
+  "syl": "myrk-ky",
+  "stage": 16,
+  "why": "coda"
+ },
+ "myrkkyä": {
+  "syl": "myrk-ky-ä",
+  "stage": 16,
+  "why": "coda"
+ },
+ "pingviinit": {
+  "syl": "ping-vii-nit",
+  "stage": 16,
+  "why": "coda"
+ },
+ "poks": {
+  "syl": "poks",
+  "stage": 16,
+  "why": "coda"
+ },
+ "pumppaa": {
+  "syl": "pump-paa",
+  "stage": 16,
+  "why": "coda"
+ },
+ "pyrstö": {
+  "syl": "pyrs-tö",
+  "stage": 16,
+  "why": "coda"
+ },
+ "raaps": {
+  "syl": "raaps",
+  "stage": 16,
+  "why": "coda"
+ },
+ "ramppi": {
+  "syl": "ramp-pi",
+  "stage": 16,
+  "why": "coda"
+ },
+ "surr": {
+  "syl": "surr",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssija": {
+  "syl": "tans-si-ja",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssilla": {
+  "syl": "tans-sil-la",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tanssin": {
+  "syl": "tans-sin",
+  "stage": 16,
+  "why": "coda"
+ },
+ "tarttui": {
+  "syl": "tart-tui",
+  "stage": 16,
+  "why": "coda"
+ },
+ "trumpetti": {
+  "syl": "trum-pet-ti",
+  "stage": 16,
+  "why": "onset"
+ },
+ "vilkkuu": {
+  "syl": "vilk-kuu",
+  "stage": 16,
+  "why": "coda"
+ },
+ "keskiviikkoisin": {
+  "syl": "kes-ki-viik-koi-sin",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "olympialaiset": {
+  "syl": "o-lym-pi-a-lai-set",
+  "stage": 17,
+  "why": "6 syllables"
+ },
+ "tyrannosaurus": {
+  "syl": "ty-ran-no-sau-rus",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "ajelehtisi": {
+  "syl": "a-je-leh-ti-si",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "alaspäin": {
+  "syl": "a-las-päin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "alas|päin"
+ },
+ "amerikasta": {
+  "syl": "a-me-ri-kas-ta",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "ankanpoikaset": {
+  "syl": "an-kan-poi-ka-set",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "ankan|poikaset"
+ },
+ "argentinosaurus": {
+  "syl": "ar-gen-ti-no-sau-rus",
+  "stage": 17,
+  "why": "6 syllables"
+ },
+ "astronautti": {
+  "syl": "ast-ro-na-ut-ti",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "aurinkolasitkin": {
+  "syl": "au-rin-ko-la-sit-kin",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "aurinko|lasitkin"
+ },
+ "autotalliin": {
+  "syl": "au-to-tal-liin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "auto|talliin"
+ },
+ "autotallissa": {
+  "syl": "au-to-tal-lis-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "auto|tallissa"
+ },
+ "avaruusasema": {
+  "syl": "a-va-ruus-a-se-ma",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "avaruus|asema"
+ },
+ "dinosaurukset": {
+  "syl": "di-no-sau-ruk-set",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "ensimmäisenä": {
+  "syl": "en-sim-mäi-se-nä",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "ensimmäisessä": {
+  "syl": "en-sim-mäi-ses-sä",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "epäreilua": {
+  "syl": "e-pä-rei-lu-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "epä|reilua"
+ },
+ "eteenpäin": {
+  "syl": "e-teen-päin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "eteen|päin"
+ },
+ "etupyörään": {
+  "syl": "e-tu-pyö-rään",
+  "stage": 17,
+  "why": "compound",
+  "parts": "etu|pyörään"
+ },
+ "hammastahnaa": {
+  "syl": "ham-mas-tah-naa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "hammas|tahnaa"
+ },
+ "haukilampi": {
+  "syl": "hau-ki-lam-pi",
+  "stage": 17,
+  "why": "compound",
+  "parts": "hauki|lampi"
+ },
+ "hehkulamppu": {
+  "syl": "heh-ku-lamp-pu",
+  "stage": 17,
+  "why": "compound",
+  "parts": "hehku|lamppu"
+ },
+ "heinäkuun": {
+  "syl": "hei-nä-kuun",
+  "stage": 17,
+  "why": "compound",
+  "parts": "heinä|kuun"
+ },
+ "helmikuun": {
+  "syl": "hel-mi-kuun",
+  "stage": 17,
+  "why": "compound",
+  "parts": "helmi|kuun"
+ },
+ "herätyskello": {
+  "syl": "he-rä-tys-kel-lo",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "herätys|kello"
+ },
+ "hopearahat": {
+  "syl": "ho-pe-a-ra-hat",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "hopea|rahat"
+ },
+ "ikivanha": {
+  "syl": "i-ki-van-ha",
+  "stage": 17,
+  "why": "compound",
+  "parts": "iki|vanha"
+ },
+ "ilmapallo": {
+  "syl": "il-ma-pal-lo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "ilma|pallo"
+ },
+ "ilmarakkoja": {
+  "syl": "il-ma-rak-ko-ja",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "ilma|rakkoja"
+ },
+ "iltapala": {
+  "syl": "il-ta-pa-la",
+  "stage": 17,
+  "why": "compound",
+  "parts": "ilta|pala"
+ },
+ "iltapalaa": {
+  "syl": "il-ta-pa-laa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "ilta|palaa"
+ },
+ "itsepäinen": {
+  "syl": "it-se-päi-nen",
+  "stage": 17,
+  "why": "compound",
+  "parts": "itse|päinen"
+ },
+ "juomapullo": {
+  "syl": "juo-ma-pul-lo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "juoma|pullo"
+ },
+ "jäälautoista": {
+  "syl": "jää-lau-tois-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jää|lautoista"
+ },
+ "jäälautta": {
+  "syl": "jää-laut-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jää|lautta"
+ },
+ "jääpuikko": {
+  "syl": "jää-puik-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jää|puikko"
+ },
+ "jäänmurtaja": {
+  "syl": "jään-mur-ta-ja",
+  "stage": 17,
+  "why": "compound",
+  "parts": "jään|murtaja"
+ },
+ "kaksikymmentä": {
+  "syl": "kak-si-kym-men-tä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kaksi|kymmentä"
+ },
+ "kaksisataa": {
+  "syl": "kak-si-sa-taa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kaksi|sataa"
+ },
+ "kaksitoista": {
+  "syl": "kak-si-tois-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kaksi|toista"
+ },
+ "kalakeitto": {
+  "syl": "ka-la-keit-to",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kala|keitto"
+ },
+ "kalliomaalaus": {
+  "syl": "kal-li-o-maa-la-us",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "kallio|maalaus"
+ },
+ "kangaspuut": {
+  "syl": "kan-gas-puut",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kangas|puut"
+ },
+ "kangastehdas": {
+  "syl": "kan-gas-teh-das",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kangas|tehdas"
+ },
+ "kanttarelleja": {
+  "syl": "kant-ta-rel-le-ja",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "karttapallo": {
+  "syl": "kart-ta-pal-lo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kartta|pallo"
+ },
+ "karttapallon": {
+  "syl": "kart-ta-pal-lon",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kartta|pallon"
+ },
+ "karttapallosta": {
+  "syl": "kart-ta-pal-los-ta",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kartta|pallosta"
+ },
+ "kaulahuivinsa": {
+  "syl": "kau-la-hui-vin-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kaula|huivinsa"
+ },
+ "kaupunkilainen": {
+  "syl": "kau-pun-ki-lai-nen",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "keskiviikkona": {
+  "syl": "kes-ki-viik-ko-na",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "kesäilta": {
+  "syl": "ke-sä-il-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kesä|ilta"
+ },
+ "kesäkuussa": {
+  "syl": "ke-sä-kuus-sa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kesä|kuussa"
+ },
+ "kiipeilyseinällä": {
+  "syl": "kii-pei-ly-sei-näl-lä",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "kiipeily|seinällä"
+ },
+ "kilometrejä": {
+  "syl": "ki-lo-met-re-jä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kilo|metrejä"
+ },
+ "kilometriä": {
+  "syl": "ki-lo-met-ri-ä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kilo|metriä"
+ },
+ "kilometrien": {
+  "syl": "ki-lo-met-ri-en",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "kirjapainossa": {
+  "syl": "kir-ja-pai-nos-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kirja|painossa"
+ },
+ "kissaeläin": {
+  "syl": "kis-sa-e-läin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kissa|eläin"
+ },
+ "kolmekymmentä": {
+  "syl": "kol-me-kym-men-tä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "kolme|kymmentä"
+ },
+ "kolmekymmentäyksi": {
+  "syl": "kol-me-kym-men-tä-yk-si",
+  "stage": 17,
+  "why": "compound, 7 syllables",
+  "parts": "kolme|kymmentä|yksi"
+ },
+ "kolmetoista": {
+  "syl": "kol-me-tois-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kolme|toista"
+ },
+ "korkeammalle": {
+  "syl": "kor-ke-am-mal-le",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "korvapuusti": {
+  "syl": "kor-va-puus-ti",
+  "stage": 17,
+  "why": "compound",
+  "parts": "korva|puusti"
+ },
+ "koulumatka": {
+  "syl": "kou-lu-mat-ka",
+  "stage": 17,
+  "why": "compound",
+  "parts": "koulu|matka"
+ },
+ "kukkapaikan": {
+  "syl": "kuk-ka-pai-kan",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kukka|paikan"
+ },
+ "kultamitalin": {
+  "syl": "kul-ta-mi-ta-lin",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "kuminauha": {
+  "syl": "ku-mi-nau-ha",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kumi|nauha"
+ },
+ "kuumailmapallo": {
+  "syl": "kuu-ma-il-ma-pal-lo",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "kuuma|ilma|pallo"
+ },
+ "kuusitoista": {
+  "syl": "kuu-si-tois-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kuusi|toista"
+ },
+ "käsiala": {
+  "syl": "kä-si-a-la",
+  "stage": 17,
+  "why": "compound",
+  "parts": "käsi|ala"
+ },
+ "laivalippua": {
+  "syl": "lai-va-lip-pu-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "laiva|lippua"
+ },
+ "laskuvarjo": {
+  "syl": "las-ku-var-jo",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lasku|varjo"
+ },
+ "lempinimi": {
+  "syl": "lem-pi-ni-mi",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lempi|nimi"
+ },
+ "lentokoneet": {
+  "syl": "len-to-ko-neet",
+  "stage": 17,
+  "why": "compound",
+  "parts": "lento|koneet"
+ },
+ "lokakuuta": {
+  "syl": "lo-ka-kuu-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "loka|kuuta"
+ },
+ "loukkaantuneena": {
+  "syl": "louk-kaan-tu-nee-na",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "lumihiutale": {
+  "syl": "lu-mi-hiu-ta-le",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "lumi|hiutale"
+ },
+ "luukädellä": {
+  "syl": "luu-kä-del-lä",
+  "stage": 17,
+  "why": "compound",
+  "parts": "luu|kädellä"
+ },
+ "luuranko": {
+  "syl": "luu-ran-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "luu|ranko"
+ },
+ "lämpömittari": {
+  "syl": "läm-pö-mit-ta-ri",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "lämpö|mittari"
+ },
+ "lämpömittaria": {
+  "syl": "läm-pö-mit-ta-ri-a",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "lämpö|mittaria"
+ },
+ "maailmaa": {
+  "syl": "maa-il-maa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "maa|ilmaa"
+ },
+ "maailmalta": {
+  "syl": "maa-il-mal-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "maa|ilmalta"
+ },
+ "maapallon": {
+  "syl": "maa-pal-lon",
+  "stage": 17,
+  "why": "compound",
+  "parts": "maa|pallon"
+ },
+ "maalivahti": {
+  "syl": "maa-li-vah-ti",
+  "stage": 17,
+  "why": "compound",
+  "parts": "maali|vahti"
+ },
+ "mehiläistanssi": {
+  "syl": "me-hi-läis-tans-si",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "mehiläis|tanssi"
+ },
+ "mehiläisiä": {
+  "syl": "me-hi-läi-si-ä",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "metallikielet": {
+  "syl": "me-tal-li-kie-let",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "metalli|kielet"
+ },
+ "mätimuna": {
+  "syl": "mä-ti-mu-na",
+  "stage": 17,
+  "why": "compound",
+  "parts": "mäti|muna"
+ },
+ "neljääkymmentä": {
+  "syl": "nel-jää-kym-men-tä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "neljää|kymmentä"
+ },
+ "nojatuolissa": {
+  "syl": "no-ja-tuo-lis-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "noja|tuolissa"
+ },
+ "palapelin": {
+  "syl": "pa-la-pe-lin",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pala|pelin"
+ },
+ "pesusieni": {
+  "syl": "pe-su-sie-ni",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pesu|sieni"
+ },
+ "pikaratas": {
+  "syl": "pi-ka-ra-tas",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pika|ratas"
+ },
+ "pikkuveljelle": {
+  "syl": "pik-ku-vel-jel-le",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "pikku|veljelle"
+ },
+ "pohjanlepakko": {
+  "syl": "poh-jan-le-pak-ko",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "pohjan|lepakko"
+ },
+ "pojanpoika": {
+  "syl": "po-jan-poi-ka",
+  "stage": 17,
+  "why": "compound",
+  "parts": "pojan|poika"
+ },
+ "postinkantaja": {
+  "syl": "pos-tin-kan-ta-ja",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "postin|kantaja"
+ },
+ "puhelimesta": {
+  "syl": "pu-he-li-mes-ta",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "punaruskea": {
+  "syl": "pu-na-rus-ke-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "puna|ruskea"
+ },
+ "puolivälissä": {
+  "syl": "puo-li-vä-lis-sä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "puoli|välissä"
+ },
+ "rakkolevä": {
+  "syl": "rak-ko-le-vä",
+  "stage": 17,
+  "why": "compound",
+  "parts": "rakko|levä"
+ },
+ "rautatie": {
+  "syl": "rau-ta-tie",
+  "stage": 17,
+  "why": "compound",
+  "parts": "rauta|tie"
+ },
+ "ryhävalas": {
+  "syl": "ry-hä-va-las",
+  "stage": 17,
+  "why": "compound",
+  "parts": "ryhä|valas"
+ },
+ "räsymatto": {
+  "syl": "rä-sy-mat-to",
+  "stage": 17,
+  "why": "compound",
+  "parts": "räsy|matto"
+ },
+ "savipalloon": {
+  "syl": "sa-vi-pal-loon",
+  "stage": 17,
+  "why": "compound",
+  "parts": "savi|palloon"
+ },
+ "silmälasit": {
+  "syl": "sil-mä-la-sit",
+  "stage": 17,
+  "why": "compound",
+  "parts": "silmä|lasit"
+ },
+ "sinisimpukka": {
+  "syl": "si-ni-sim-puk-ka",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "sini|simpukka"
+ },
+ "sormenjälki": {
+  "syl": "sor-men-jäl-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "sormen|jälki"
+ },
+ "stadionille": {
+  "syl": "sta-di-o-nil-le",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "sukellusvene": {
+  "syl": "su-kel-lus-ve-ne",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "sukellus|vene"
+ },
+ "suomenkielinen": {
+  "syl": "suo-men-kie-li-nen",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "suomen|kielinen"
+ },
+ "surulliseksi": {
+  "syl": "su-rul-li-sek-si",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "takaseinällä": {
+  "syl": "ta-ka-sei-näl-lä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "taka|seinällä"
+ },
+ "taskulampulla": {
+  "syl": "tas-ku-lam-pul-la",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "tasku|lampulla"
+ },
+ "tervetuloa": {
+  "syl": "ter-ve-tu-lo-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "terve|tuloa"
+ },
+ "toppatakki": {
+  "syl": "top-pa-tak-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "toppa|takki"
+ },
+ "tulivuoren": {
+  "syl": "tu-li-vuo-ren",
+  "stage": 17,
+  "why": "compound",
+  "parts": "tuli|vuoren"
+ },
+ "tutkimusasema": {
+  "syl": "tut-ki-mus-a-se-ma",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "tutkimus|asema"
+ },
+ "unikeko": {
+  "syl": "u-ni-ke-ko",
+  "stage": 17,
+  "why": "compound",
+  "parts": "uni|keko"
+ },
+ "vaaleanpunainen": {
+  "syl": "vaa-le-an-pu-nai-nen",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "vaalean|punainen"
+ },
+ "vahtimestarin": {
+  "syl": "vah-ti-mes-ta-rin",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "vahti|mestarin"
+ },
+ "valtameren": {
+  "syl": "val-ta-me-ren",
+  "stage": 17,
+  "why": "compound",
+  "parts": "valta|meren"
+ },
+ "valtameressä": {
+  "syl": "val-ta-me-res-sä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "valta|meressä"
+ },
+ "velociraptor": {
+  "syl": "ve-lo-ci-rap-tor",
+  "stage": 17,
+  "why": "5 syllables"
+ },
+ "villakoiria": {
+  "syl": "vil-la-koi-ri-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "villa|koiria"
+ },
+ "voimalaitos": {
+  "syl": "voi-ma-lai-tos",
+  "stage": 17,
+  "why": "compound",
+  "parts": "voima|laitos"
+ },
+ "vuorokaudessa": {
+  "syl": "vuo-ro-kau-des-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "vuoro|kaudessa"
+ },
+ "vuosikausia": {
+  "syl": "vuo-si-kau-si-a",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "vuosi|kausia"
+ },
+ "yksitoista": {
+  "syl": "yk-si-tois-ta",
+  "stage": 17,
+  "why": "compound",
+  "parts": "yksi|toista"
+ },
+ "yläpuolellasi": {
+  "syl": "y-lä-puo-lel-la-si",
+  "stage": 17,
+  "why": "compound, 6 syllables",
+  "parts": "ylä|puolellasi"
+ },
+ "ylösalaisin": {
+  "syl": "y-lös-a-lai-sin",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "ylös|alaisin"
+ },
+ "yöpuku": {
+  "syl": "yö-pu-ku",
+  "stage": 17,
+  "why": "compound",
+  "parts": "yö|puku"
+ },
+ "yöpuvustasi": {
+  "syl": "yö-pu-vus-ta-si",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "yö|puvustasi"
+ },
+ "yövahdin": {
+  "syl": "yö-vah-din",
+  "stage": 17,
+  "why": "compound",
+  "parts": "yö|vahdin"
+ },
  "ali": {
   "syl": "a-li",
   "stage": 2,
@@ -16140,5 +22682,598 @@
   "stage": 15,
   "why": "z",
   "name": "Zahra"
+ },
+ "veikka": {
+  "syl": "veik-ka",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Veikka"
+ },
+ "jaakko": {
+  "syl": "jaak-ko",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Jaakko"
+ },
+ "jaakon": {
+  "syl": "jaa-kon",
+  "stage": 7,
+  "why": "j",
+  "name": "Jaakon"
+ },
+ "muhku": {
+  "syl": "muh-ku",
+  "stage": 7,
+  "why": "h",
+  "name": "Muhku"
+ },
+ "muhkun": {
+  "syl": "muh-kun",
+  "stage": 7,
+  "why": "h",
+  "name": "Muhkun"
+ },
+ "samppa": {
+  "syl": "samp-pa",
+  "stage": 16,
+  "why": "coda",
+  "name": "Samppa"
+ },
+ "sampalla": {
+  "syl": "sam-pal-la",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Sampalla"
+ },
+ "ronja": {
+  "syl": "ron-ja",
+  "stage": 7,
+  "why": "j",
+  "name": "Ronja"
+ },
+ "bea": {
+  "syl": "be-a",
+  "stage": 15,
+  "why": "b",
+  "name": "Bea"
+ },
+ "bean": {
+  "syl": "be-an",
+  "stage": 15,
+  "why": "b",
+  "name": "Bean"
+ },
+ "aarne": {
+  "syl": "aar-ne",
+  "stage": 4,
+  "why": "r",
+  "name": "Aarne"
+ },
+ "veikko": {
+  "syl": "veik-ko",
+  "stage": 10,
+  "why": "double-stop",
+  "name": "Veikko"
+ },
+ "veikon": {
+  "syl": "vei-kon",
+  "stage": 6,
+  "why": "v",
+  "name": "Veikon"
+ },
+ "veikolta": {
+  "syl": "vei-kol-ta",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Veikolta"
+ },
+ "salo": {
+  "syl": "sa-lo",
+  "stage": 2,
+  "why": "l, o",
+  "name": "Salo"
+ },
+ "elli": {
+  "syl": "el-li",
+  "stage": 9,
+  "why": "double",
+  "name": "Elli"
+ },
+ "anni": {
+  "syl": "an-ni",
+  "stage": 9,
+  "why": "double",
+  "name": "Anni"
+ },
+ "hämäläinen": {
+  "syl": "hä-mä-läi-nen",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Hämäläinen"
+ },
+ "vantaanjoki": {
+  "syl": "van-taan-jo-ki",
+  "stage": 17,
+  "why": "compound",
+  "parts": "vantaan|joki",
+  "name": "Vantaanjoki"
+ },
+ "yusuf": {
+  "syl": "y-u-suf",
+  "stage": 15,
+  "why": "f",
+  "name": "Yusuf"
+ },
+ "minh": {
+  "syl": "minh",
+  "stage": 16,
+  "why": "coda",
+  "name": "Minh"
+ },
+ "zara": {
+  "syl": "za-ra",
+  "stage": 15,
+  "why": "z",
+  "name": "Zara"
+ },
+ "eelis": {
+  "syl": "ee-lis",
+  "stage": 3,
+  "why": "closed",
+  "name": "Eelis"
+ },
+ "hilma": {
+  "syl": "hil-ma",
+  "stage": 7,
+  "why": "h",
+  "name": "Hilma"
+ },
+ "onni": {
+  "syl": "on-ni",
+  "stage": 9,
+  "why": "double",
+  "name": "Onni"
+ },
+ "saga": {
+  "syl": "sa-ga",
+  "stage": 15,
+  "why": "g",
+  "name": "Saga"
+ },
+ "tuomas": {
+  "syl": "tuo-mas",
+  "stage": 7,
+  "why": "dip-ie",
+  "name": "Tuomas"
+ },
+ "topi": {
+  "syl": "to-pi",
+  "stage": 6,
+  "why": "p",
+  "name": "Topi"
+ },
+ "topin": {
+  "syl": "to-pin",
+  "stage": 6,
+  "why": "p",
+  "name": "Topin"
+ },
+ "espanja": {
+  "syl": "es-pan-ja",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Espanja"
+ },
+ "afrikka": {
+  "syl": "af-rik-ka",
+  "stage": 15,
+  "why": "f",
+  "name": "Afrikka"
+ },
+ "senja": {
+  "syl": "sen-ja",
+  "stage": 7,
+  "why": "j",
+  "name": "Senja"
+ },
+ "senjan": {
+  "syl": "sen-jan",
+  "stage": 7,
+  "why": "j",
+  "name": "Senjan"
+ },
+ "elias": {
+  "syl": "e-li-as",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Elias"
+ },
+ "arhippa": {
+  "syl": "ar-hip-pa",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Arhippa"
+ },
+ "sampoa": {
+  "syl": "sam-po-a",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Sampoa"
+ },
+ "sampoon": {
+  "syl": "sam-poon",
+  "stage": 6,
+  "why": "p",
+  "name": "Sampoon"
+ },
+ "kalevala": {
+  "syl": "ka-le-va-la",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Kalevala"
+ },
+ "kalevalan": {
+  "syl": "ka-le-va-lan",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Kalevalan"
+ },
+ "louhen": {
+  "syl": "lou-hen",
+  "stage": 7,
+  "why": "h",
+  "name": "Louhen"
+ },
+ "louhikin": {
+  "syl": "lou-hi-kin",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Louhikin"
+ },
+ "lemminkäinen": {
+  "syl": "lem-min-käi-nen",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Lemminkäinen"
+ },
+ "ilmarinen": {
+  "syl": "il-ma-ri-nen",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Ilmarinen"
+ },
+ "väinämöinen": {
+  "syl": "väi-nä-möi-nen",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Väinämöinen"
+ },
+ "norja": {
+  "syl": "nor-ja",
+  "stage": 7,
+  "why": "j",
+  "name": "Norja"
+ },
+ "tanska": {
+  "syl": "tans-ka",
+  "stage": 16,
+  "why": "coda",
+  "name": "Tanska"
+ },
+ "ruotsi": {
+  "syl": "ruot-si",
+  "stage": 7,
+  "why": "dip-ie",
+  "name": "Ruotsi"
+ },
+ "ruotsiin": {
+  "syl": "ruot-siin",
+  "stage": 7,
+  "why": "dip-ie",
+  "name": "Ruotsiin"
+ },
+ "ruotsista": {
+  "syl": "ruot-sis-ta",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Ruotsista"
+ },
+ "arvi": {
+  "syl": "ar-vi",
+  "stage": 6,
+  "why": "v",
+  "name": "Arvi"
+ },
+ "arvin": {
+  "syl": "ar-vin",
+  "stage": 6,
+  "why": "v",
+  "name": "Arvin"
+ },
+ "kaisaniemen": {
+  "syl": "kai-sa-nie-men",
+  "stage": 17,
+  "why": "compound",
+  "parts": "kaisa|niemen",
+  "name": "Kaisaniemen"
+ },
+ "kerttuli": {
+  "syl": "kert-tu-li",
+  "stage": 16,
+  "why": "coda",
+  "name": "Kerttuli"
+ },
+ "tatu": {
+  "syl": "ta-tu",
+  "stage": 4,
+  "why": "t",
+  "name": "Tatu"
+ },
+ "tatun": {
+  "syl": "ta-tun",
+  "stage": 4,
+  "why": "t",
+  "name": "Tatun"
+ },
+ "tatua": {
+  "syl": "ta-tu-a",
+  "stage": 12,
+  "why": "hiatus",
+  "name": "Tatua"
+ },
+ "tilda": {
+  "syl": "til-da",
+  "stage": 8,
+  "why": "d",
+  "name": "Tilda"
+ },
+ "tildan": {
+  "syl": "til-dan",
+  "stage": 8,
+  "why": "d",
+  "name": "Tildan"
+ },
+ "inkeri": {
+  "syl": "in-ke-ri",
+  "stage": 13,
+  "why": "nk",
+  "name": "Inkeri"
+ },
+ "inkerin": {
+  "syl": "in-ke-rin",
+  "stage": 13,
+  "why": "nk",
+  "name": "Inkerin"
+ },
+ "senni": {
+  "syl": "sen-ni",
+  "stage": 9,
+  "why": "double",
+  "name": "Senni"
+ },
+ "sennin": {
+  "syl": "sen-nin",
+  "stage": 9,
+  "why": "double",
+  "name": "Sennin"
+ },
+ "santeri": {
+  "syl": "san-te-ri",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Santeri"
+ },
+ "santerin": {
+  "syl": "san-te-rin",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Santerin"
+ },
+ "leila": {
+  "syl": "lei-la",
+  "stage": 4,
+  "why": "dip-i",
+  "name": "Leila"
+ },
+ "katariina": {
+  "syl": "ka-ta-rii-na",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Katariina"
+ },
+ "alma": {
+  "syl": "al-ma",
+  "stage": 3,
+  "why": "closed, m",
+  "name": "Alma"
+ },
+ "almalle": {
+  "syl": "al-mal-le",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Almalle"
+ },
+ "annika": {
+  "syl": "an-ni-ka",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Annika"
+ },
+ "annikan": {
+  "syl": "an-ni-kan",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Annikan"
+ },
+ "luka": {
+  "syl": "lu-ka",
+  "stage": 5,
+  "why": "k",
+  "name": "Luka"
+ },
+ "itämeri": {
+  "syl": "i-tä-me-ri",
+  "stage": 17,
+  "why": "compound",
+  "parts": "itä|meri",
+  "name": "Itämeri"
+ },
+ "itämeren": {
+  "syl": "i-tä-me-ren",
+  "stage": 17,
+  "why": "compound",
+  "parts": "itä|meren",
+  "name": "Itämeren"
+ },
+ "itämeressä": {
+  "syl": "i-tä-me-res-sä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "itä|meressä",
+  "name": "Itämeressä"
+ },
+ "petäjävesi": {
+  "syl": "pe-tä-jä-ve-si",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "petäjä|vesi",
+  "name": "Petäjävesi"
+ },
+ "sodankylässä": {
+  "syl": "so-dan-ky-läs-sä",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "sodan|kylässä",
+  "name": "Sodankylässä"
+ },
+ "savonlinnassa": {
+  "syl": "sa-von-lin-nas-sa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "savon|linnassa",
+  "name": "Savonlinnassa"
+ },
+ "naantalissa": {
+  "syl": "naan-ta-lis-sa",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Naantalissa"
+ },
+ "viljami": {
+  "syl": "vil-ja-mi",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Viljami"
+ },
+ "guatemalasta": {
+  "syl": "gu-a-te-ma-las-ta",
+  "stage": 17,
+  "why": "6 syllables",
+  "name": "Guatemalasta"
+ },
+ "etelämanner": {
+  "syl": "e-te-lä-man-ner",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "etelä|manner",
+  "name": "Etelämanner"
+ },
+ "helsingissä": {
+  "syl": "hel-sin-gis-sä",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Helsingissä"
+ },
+ "helsingistä": {
+  "syl": "hel-sin-gis-tä",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Helsingistä"
+ },
+ "suomenlinnaa": {
+  "syl": "suo-men-lin-naa",
+  "stage": 17,
+  "why": "compound",
+  "parts": "suomen|linnaa",
+  "name": "Suomenlinnaa"
+ },
+ "suomella": {
+  "syl": "suo-mel-la",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Suomella"
+ },
+ "suomesta": {
+  "syl": "suo-mes-ta",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Suomesta"
+ },
+ "oulussa": {
+  "syl": "ou-lus-sa",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Oulussa"
+ },
+ "lapissa": {
+  "syl": "la-pis-sa",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Lapissa"
+ },
+ "tampereella": {
+  "syl": "tam-pe-reel-la",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Tampereella"
+ },
+ "olavinlinnaa": {
+  "syl": "o-la-vin-lin-naa",
+  "stage": 17,
+  "why": "compound, 5 syllables",
+  "parts": "olavin|linnaa",
+  "name": "Olavinlinnaa"
+ },
+ "venäjällä": {
+  "syl": "ve-nä-jäl-lä",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Venäjällä"
+ },
+ "aboalta": {
+  "syl": "a-bo-al-ta",
+  "stage": 15,
+  "why": "b",
+  "name": "Aboalta"
+ },
+ "nurmi": {
+  "syl": "nur-mi",
+  "stage": 4,
+  "why": "r",
+  "name": "Nurmi"
+ },
+ "naantalin": {
+  "syl": "naan-ta-lin",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Naantalin"
+ },
+ "a": {
+  "syl": "a",
+  "stage": 1,
+  "why": "a, 1 syllables",
+  "name": "A"
+ },
+ "paavolla": {
+  "syl": "paa-vol-la",
+  "stage": 11,
+  "why": "3 syllables",
+  "name": "Paavolla"
+ },
+ "pariisissa": {
+  "syl": "pa-rii-sis-sa",
+  "stage": 14,
+  "why": "4 syllables",
+  "name": "Pariisissa"
  }
 }

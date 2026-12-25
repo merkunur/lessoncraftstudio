@@ -24,8 +24,8 @@ function roof({ whole, a, b, w = 240, h = 92, keep = false }) {
       fill: tokens.color.cream, stroke: tokens.color.teal, 'stroke-width': 3, 'stroke-linejoin': 'round',
     }),
     label({ x: w / 2, y: h * 0.42, text: whole, size: 26, color: tokens.color.ink, fontFamily: tokens.font.display, weight: 700, data: { 'data-lcs-whole': whole } }),
-    label({ x: w * 0.28, y: h - 24, text: a, size: 21, color: tokens.color.ink, fontFamily: tokens.font.display, weight: 700, data: { 'data-lcs-parta': a } }),
-    label({ x: w * 0.72, y: h - 24, text: b, size: 21, color: tokens.color.ink, fontFamily: tokens.font.display, weight: 700, data: { 'data-lcs-partb': b } }),
+    label({ x: w * 0.31, y: h - 17, text: a, size: 21, color: tokens.color.ink, fontFamily: tokens.font.display, weight: 700, data: { 'data-lcs-parta': a } }),
+    label({ x: w * 0.69, y: h - 17, text: b, size: 21, color: tokens.color.ink, fontFamily: tokens.font.display, weight: 700, data: { 'data-lcs-partb': b } }),
   ];
   return svgRoot({ width: w, height: h, label: `fact family ${a}, ${b}, ${whole}` }, parts.join(''), { 'data-lcs-prim': 'fact-roof', ...(keep ? { style: 'flex-shrink:0' } : {}) });
 }

@@ -290,7 +290,9 @@ const showAnswers = () => {
   const SVG = 'http://www.w3.org/2000/svg';
   let shown = 0;
   document.querySelectorAll('[data-lcs-answer]').forEach((el) => {
-    const answer = el.dataset.lcsAnswer;
+    // (fi, 2026-12-25) a time is written the way the language writes it: 3.00 in Finnish, 3 h in French, never the 3:00 a program reads
+    const lang = document.documentElement.lang.slice(0, 2);
+    const answer = el.dataset.lcsAnswer.replace(/^(\d{1,2}):(\d{2})$/, (m, h, x) => (lang === 'fi' ? h + '.' + x : lang === 'fr' ? +h + '\u00a0h' + (x === '00' ? '' : '\u00a0' + x) : m));
     if (answer === '') return;                                             // a box without an answer of its own (the type's key card fills it)
     if (el.namespaceURI === SVG) {
       // an answer that sits in a drawing (the empty circle of a number bond, the empty brick of a number wall): the

@@ -48,7 +48,7 @@ const HOST = 'https://www.lessoncraftstudio.com';
 // French: no line ends after « or begins with » ; ? ! : (2026-12-22, a closing » stood alone on a line)
 const { frText } = require('./assemble.js');
 const { frSpaces } = require('../daily/fr-spaces.js');
-const glue = (s) => (loc === 'fr' ? frText(frSpaces(loc, s)) : s);
+const glue = (s) => (loc === 'fr' ? frText(frSpaces(loc, s)) : loc === 'fi' ? frSpaces(loc, s) : s);
 const esc = (s) => glue(String(s)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 const thumb = (slug) => HOST + '/' + loc + '/decks/' + slug + '/thumbnail.png';

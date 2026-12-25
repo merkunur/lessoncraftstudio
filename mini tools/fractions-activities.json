@@ -88,7 +88,7 @@
       "sv": "Dela in en rektangel i lika stora rutor",
       "da": "Del Rektanglet I Lige Store Kvadrater",
       "no": "Del opp rektangelet i kvadrater og tell",
-      "fi": "Neliöiden Rivit Ja Sarakkeet"
+      "fi": "Neliöiden rivit ja sarakkeet"
     },
     "page_intro": {
       "en": "Partition a rectangle into rows and columns of same-size squares, then count to find the total. Tap the dotted lines to make the grid — like 3 rows and 4 columns — and type how many squares there are in all. Aligned to Common Core 2.G.A.2 — partition a rectangle into rows and columns of same-size squares and count to find the total number of them.",

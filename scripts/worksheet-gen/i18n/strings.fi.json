@@ -4389,8 +4389,8 @@
     "instruction": "Jokainen esine on piirretty sivulta. Yhdistä se samaan esineeseen ylhäältä katsotussa huoneessa."
   },
   "G1-530": {
-    "title": "Piirrä oma kartta",
-    "instruction": "Piirrä kartta. Piirrä selitykseen jokainen käyttämäsi karttamerkki ja kirjoita, mitä se tarkoittaa."
+    "title": "Piirrän pihakartan",
+    "instruction": "Katso karttaa ja rastita. Piirrä kartta. Käytä karttamerkkejä."
   },
   "G2-493": {
     "title": "Laivanupotus",
@@ -8371,7 +8371,7 @@
   },
   "G1-014": {
     "title": "Maatilan eläinperheet: emo, isä ja poikanen",
-    "instruction": "Mikä poikasen nimi on? Kirjoita. Kuka minä olen? Rastita.",
+    "instruction": "Kuka eläinperheestä puuttuu? Kirjoita. Kuka minä olen? Rastita.",
     "printTitle": "Maatilan eläinperheet: emo, isä ja poikanen"
   },
   "G1-018": {
@@ -8406,7 +8406,7 @@
   },
   "G1-028": {
     "title": "Suomen lippu ja kansalliset tunnukset",
-    "instruction": "Väritä lippu. Onko se Suomen tunnus? Ympyröi. Lue ja rastita."
+    "instruction": "Tee lippu valmiiksi. Onko se Suomen tunnus? Ympyröi. Lue ja rastita."
   },
   "G1-065": {
     "title": "Nivelet ja luut: missä keho taipuu?",
@@ -8419,7 +8419,7 @@
   },
   "G1-162": {
     "title": "Sää eri vuodenaikoina",
-    "instruction": "Mikä sää sopii? Yhdistä viivalla. Lue lämpötilat ja rastita."
+    "instruction": "Mikä sopii vuodenaikaan? Yhdistä viivalla. Lue lämpötilat ja rastita."
   },
   "G1-626": {
     "title": "Äänipisteet: tunnetko värähtelyn?",
@@ -8462,9 +8462,9 @@
     "instruction": "Mitä teet? Rastita. Piirrä tai kirjoita turvallinen aikuinen sormille."
   },
   "G1-653": {
-    "title": "Säännöt eri paikoissa: miksi ne ovat?",
+    "title": "Säännöt eri paikoissa: miksi niitä tarvitaan?",
     "instruction": "Mikä sääntö sopii? Yhdistä viivalla. Missä lapset ovat? Rastita.",
-    "printTitle": "Säännöt eri paikoissa: miksi ne ovat?"
+    "printTitle": "Säännöt eri paikoissa: miksi niitä tarvitaan?"
   },
   "G1-654": {
     "title": "Reilu, rehellinen ja auttavainen",
@@ -8480,7 +8480,7 @@
     "instruction": "Ennen vai nyt? Rastita. Mitä käytämme nyt? Yhdistä viivalla."
   },
   "G1-661": {
-    "title": "Pidämme huolta lähipaikastamme",
+    "title": "Pidämme huolta lähiympäristöstämme",
     "instruction": "Etsi seitsemän roskaa. Pidetäänkö paikasta huolta? Ympyröi. Piirrä."
   },
   "G1-666": {
@@ -8497,7 +8497,7 @@
   },
   "G1-751": {
     "title": "Mitä saamme eläimiltä?",
-    "instruction": "Mitä saamme eläimeltä? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin)."
+    "instruction": "Mikä kuuluu yhteen? Yhdistä viivalla. Kirjoita O (oikein) tai V (väärin)."
   },
   "G1-753": {
     "title": "Miten metsän eläimet valmistautuvat talveen?",
@@ -8518,7 +8518,7 @@
   },
   "G1-758": {
     "title": "Heijastin: näynkö pimeässä?",
-    "instruction": "Kuka näkyy? Rastita. Kirjoita O (oikein) tai V (väärin). Piirrä heijastimet.",
+    "instruction": "Kirjoita O (oikein) tai V (väärin). Piirrä sitten heijastimet.",
     "printTitle": "Heijastin: näynkö pimeässä?"
   },
   "G1-761": {
@@ -8531,7 +8531,7 @@
   },
   "G1-765": {
     "title": "Kevään merkkejä: leskenlehti, sinivuokko ja valkovuokko",
-    "instruction": "Mikä kasvi se on? Yhdistä viivalla. Onko se kevään merkki? Ympyröi."
+    "instruction": "Mikä kevään merkki se on? Yhdistä viivalla. Onko se kevään merkki? Ympyröi."
   },
   "G1-766": {
     "title": "Vuoden juhlat järjestyksessä",
@@ -8543,7 +8543,7 @@
   },
   "G1-768": {
     "title": "Mitä koira ja kissa kertovat eleillään?",
-    "instruction": "Onko eläimellä hyvä olla, vai haluaako se rauhaa? Rastita. Miksi? Rastita."
+    "instruction": "Onko eläimellä hyvä olla vai haluaako se rauhaa? Rastita. Miksi? Rastita."
   },
   "G1-769": {
     "title": "Sienet: mitä saat tehdä?",
@@ -8582,7 +8582,7 @@
   },
   "G1-778": {
     "title": "Löytöretki lähiympäristöön",
-    "instruction": "Rastita, mitä näet. Luonnon vai ihmisen tekemä? Rastita. Piirrä."
+    "instruction": "Rastita, mitä näet. Onko ihminen tehnyt sen? Rastita. Piirrä."
   },
   "G1-834": {
     "title": "Ruoka-allergia: pidämme huolta",
@@ -8591,7 +8591,7 @@
   },
   "G1-835": {
     "title": "Vatsassa kutittaa: kun jännittää",
-    "instruction": "Voiko se auttaa? Ympyröi. Hengitä käden avulla. Piirrä, mikä auttaa sinua.",
+    "instruction": "Voiko se auttaa? Ympyröi. Hengitä käden avulla. Vastaa ja piirrä.",
     "printTitle": "Vatsassa kutittaa: kun jännittää"
   },
   "G1-836": {
@@ -8643,7 +8643,7 @@
   },
   "G1-951": {
     "title": "Kuusi, mänty ja kataja",
-    "instruction": "Yhdistä oksa puuhun. Yhdistä sitten käpy tai marja puuhun. Rastita."
+    "instruction": "Yhdistä viivalla kahdessa tehtävässä. Mikä minä olen? Rastita."
   },
   "G1-952": {
     "title": "Muuttolinnut ja talvehtivat linnut",
@@ -8689,7 +8689,7 @@
   },
   "G1-979": {
     "title": "Mikä on oikein? Mietin loppuratkaisun",
-    "instruction": "Kuuntele kertomukset. Mitä voit tehdä? Rastita. Piirrä yksi loppu.",
+    "instruction": "Kuuntele kertomukset. Mitä voit tehdä? Rastita. Valitse kertomus ja piirrä.",
     "printTitle": "Mikä on oikein? Mietin loppuratkaisun"
   },
   "G1-980": {
@@ -8719,7 +8719,7 @@
   },
   "G2-910": {
     "title": "Kaksi perhettä, kaksi uuttavuotta",
-    "instruction": "Kuka tekee niin, toinen vai molemmat? Rastita. Piirrä, mikä on samaa."
+    "instruction": "Kuka tekee niin kertomuksessa, toinen vai molemmat? Rastita. Piirrä."
   },
   "G1-041": {
     "title": "Avain mukana: kun tulen kotiin yksin",

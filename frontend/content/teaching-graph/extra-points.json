@@ -13066,6 +13066,55 @@
    "strand": "Social Studies",
    "code": "READINESS:make-an-agreement",
    "skill": "Read and write a simple agreement and tell an agreement from a rule and a promise."
+  },
+  {
+   "tp": "1:home-after-school",
+   "grade": "1",
+   "strand": "Health",
+   "code": "READINESS:home-after-school",
+   "skill": "Say what a child who comes home from school alone does first, does alone and leaves for a grown-up."
+  },
+  {
+   "tp": "1:dress-in-layers",
+   "grade": "1",
+   "strand": "Science — Weather",
+   "code": "READINESS:dress-in-layers",
+   "skill": "Read a thermometer and choose clothes in three layers for frost."
+  },
+  {
+   "tp": "1:rights-of-the-child-week",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:rights-of-the-child-week",
+   "skill": "Match rights of the child to pictures and tell a right from a wish."
+  },
+  {
+   "tp": "1:independence-day-finland",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:independence-day-finland",
+   "skill": "Name the day Finland became independent and put pictures of the day in order."
+  },
+  {
+   "tp": "1:who-am-i",
+   "grade": "1",
+   "strand": "Social-Emotional Learning",
+   "code": "READINESS:who-am-i",
+   "skill": "Say who I am and find one thing the same and one different in a partner."
+  },
+  {
+   "tp": "1:church-in-our-place",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:church-in-our-place",
+   "skill": "Name the parts of a church and say what they are used for."
+  },
+  {
+   "tp": "1:laskiainen-shrovetide",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:laskiainen-shrovetide",
+   "skill": "Read about Shrovetide, compare lengths and follow the rules of the sledding hill."
   }
  ]
 }

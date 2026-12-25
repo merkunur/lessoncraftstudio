@@ -75,3 +75,4 @@ One line per defect: language · page or picture · what is wrong · the correct
   - all except fi · G1-155 "Two Are Missing!": the instruction says "from each picture", but four pictures are offered and two are needed; say "from the right picture to each empty box; not all pictures are needed" (fi repaired 2026-12-25).
   - fi (look in de, fr, nl, no, sv too) · G2-472 (money): the label "1 € 20 snt" is wider than its frame and touches the edge (rahalaskut-g2472, task 4); wider frame or smaller type for euro-and-cent labels.
   - fi · G3-376 easy and hard ("Onni piirtää 3 ryhmää", "Oliver näkee 4 ryhmää … rannekelloa"): stories nobody lives; better "Pöydällä on 4 rasiaa. Jokaisessa rasiassa on … rannekelloa." · G3-374 easy: "tiaraa" → "pipoa" (an everyday word).
+  - fi · "rengasta" (circle) where the sister pages say "ympyröi": kuvasarjat-g1402, kuvasarjat-g1003-6, five copies of G1-397 · g1166: column label "monta" → "useita".

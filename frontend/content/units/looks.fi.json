@@ -20,7 +20,7 @@
    "plan": {
     "slug": "vuosisuunnitelma-matematiikka-1-luokka",
     "title": "Matematiikka, 1. luokka: vuosisuunnitelma 38 kouluviikolle",
-    "src": "/teaching-looks/fi/g1-plan.17b5dd65.webp",
+    "src": "/teaching-looks/fi/g1-plan.a2e71aa1.webp",
     "width": 640,
     "height": 906
    },
@@ -28,6 +28,36 @@
     "slug": "luvut-0-10-ja-hajotelmat-1-luokka",
     "title": "Luvut 0–10 ja hajotelmat",
     "src": "/teaching-looks/fi/g1-check.14570686.webp",
+    "width": 640,
+    "height": 906
+   }
+  },
+  "2": {
+   "unit": {
+    "slug": "kertaus-ja-luvut-0-100-2-luokka",
+    "title": "Kertaus ja luvut 0–100",
+    "src": "/teaching-looks/fi/g2-unit.fdc2671d.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "sijaistunti-matematiikka-2-luokka-syksy",
+    "title": "Matematiikan sijaistunti, 2. luokka: syksy",
+    "src": "/teaching-looks/fi/g2-pack.4edf2050.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "vuosisuunnitelma-matematiikka-2-luokka",
+    "title": "Matematiikka, 2. luokka: vuosisuunnitelma 38 kouluviikolle",
+    "src": "/teaching-looks/fi/g2-plan.78fa6960.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "kertaus-ja-luvut-0-100-2-luokka",
+    "title": "Kertaus ja luvut 0–100",
+    "src": "/teaching-looks/fi/g2-check.5fe5084d.webp",
     "width": 640,
     "height": 906
    }

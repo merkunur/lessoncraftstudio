@@ -1008,6 +1008,1042 @@
     }
    ],
    "weeks": 3
+  },
+  {
+   "id": "fi2-ma-kertaus-ja-luvut-0-100",
+   "slug": "kertaus-ja-luvut-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertaus ja luvut 0–100",
+   "metaTitle": "Kertaus ja luvut 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Toisen luokan aloitus: päässälaskut 0–20, kymmenet ja ykköset, satataulu, lukusuora sekä parilliset ja parittomat luvut. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#paassalaskut-0-20",
+     "types": [
+      "G1-208",
+      "G1-217"
+     ],
+     "tool": "rekenrek",
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 1
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#tuplaa-ja-puolita-tuplakone",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-267",
+      "G1-268"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560"
+     ],
+     "tool": "counting-cups",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 1
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#lukusanat-sataan-asti",
+     "types": [
+      "G1-224",
+      "G1-210"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "tool": "number-hotel",
+     "activity": "choice-board.ten-more-less.1-nbt-c-5",
+     "planDays": 2,
+     "noHard": [
+      "G2-321",
+      "G2-322"
+     ]
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-395"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G2-395"
+     ],
+     "prefer": [
+      "lukusuora-g2395-2"
+     ]
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-352",
+      "G2-218"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 1,
+     "noHard": [
+      "G2-218"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-paassalasku-0-100",
+   "slug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Yhteen- ja vähennyslasku 0–100",
+   "metaTitle": "Yhteen- ja vähennyslasku 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Päässälaskua lukualueella 0–100: täydet kymmenet, parit sataan, kymmenylitys, tyhjä lukusuora ja kymmenen rikkominen. {L} oppituntia, 2. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-565"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-558": 3
+     }
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+     "types": [
+      "G1-557"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500",
+      "G2-501"
+     ],
+     "tool": "open-number-line",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#kymmenet-ja-ykkoset-erikseen",
+     "types": [
+      "G2-504"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573",
+      "G2-203"
+     ],
+     "tool": null,
+     "activity": "place-value-regroup.add-compose-ten.1-nbt-c-4",
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2"
+     ],
+     "standardsRel": {
+      "MA.1-2.S2": "teaches"
+     }
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2"
+     ],
+     "standardsRel": {
+      "MA.1-2.S2": "teaches"
+     }
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-sanalliset-tehtavat",
+   "slug": "sanalliset-tehtavat-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Sanalliset tehtävät 0–100",
+   "metaTitle": "Sanalliset tehtävät 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Sanallisia tehtäviä lukualueella 0–100: palkkimalli, vertailu, kaksi vaihetta ja kokonainen vastaus. {L} oppituntia ja tulostettavat tehtävät 2. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#vertaa-kuinka-paljon-enemman",
+     "types": [
+      "G2-512"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#kaksi-vaihetta",
+     "types": [
+      "G2-511"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#kysymys-lasku-ja-vastaus",
+     "types": [
+      "G2-506"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-kappaleet-ja-kuviot",
+   "slug": "kappaleet-ja-tasokuviot-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kappaleet ja tasokuviot",
+   "metaTitle": "Kappaleet ja tasokuviot: matematiikka, 2. luokka",
+   "metaDescription": "Kappaleiden tahkot, särmät ja kärjet, rakennussuunnitelma kuutioista ja kuvioiden piirtäminen ruutupaperille. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243"
+     ],
+     "tool": null,
+     "activity": "choice-board.flat-solid.k-g-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-246"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-kertolasku-alkaa",
+   "slug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertolasku: kertotaulut 2, 5 ja 10",
+   "metaTitle": "Kertolasku: kertotaulut 2, 5 ja 10: matematiikka, 2. luokka",
+   "metaDescription": "Kertolaskun alku: yhteenlaskusta kertolaskuun, rivit ja sarakkeet, vaihdannaisuus sekä kertotaulut 2, 5 ja 10. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-210"
+     ],
+     "tool": null,
+     "activity": "array.equal-groups.2-oa-c-4",
+     "planDays": 2
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "tool": "baking-tray",
+     "activity": "array.build-array.2-oa-c-4",
+     "planDays": 1
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T7"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T8"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#kymmenen-ja-viiden-kertotaulu",
+     "types": [
+      "G3-366",
+      "G3-365"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T8"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-taulukot-ja-diagrammit",
+   "slug": "taulukot-ja-pylvasdiagrammit-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Taulukot ja pylväsdiagrammit",
+   "metaTitle": "Taulukot ja pylväsdiagrammit: matematiikka, 2. luokka",
+   "metaDescription": "Kerää tietoa, merkitse tukkimiehen kirjanpidolla, tee taulukko ja pylväsdiagrammi ja kerro, mitä diagrammi näyttää. {L} oppituntia, 2. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:bar-graphs",
+     "id": "2:bar-graphs#tukkimiehen-kirjanpidosta-pylvasdiagrammiin",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ],
+     "tool": "class-graph",
+     "activity": "graph-it.bar-graph.2-md-d-10",
+     "planDays": 1
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-ohjelmointi",
+   "slug": "ohjelmointi-reitti-ja-virheen-etsinta-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Ohjelmointi: reitti ja virheen etsintä",
+   "metaTitle": "Ohjelmointi: reitti ja virheen etsintä | 2. luokka",
+   "metaDescription": "Ohjelmoinnin alkeita 2. luokalla: kuvaa reitti, ohjaa robotti, etsi ohjelman virhe ja lue ruutukoordinaatit. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "id": "1:map-key#etsi-virhe-ohjelmasta",
+     "types": [
+      "G2-505"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "MA.1-2.T12",
+      "MA.1-2.S3"
+     ],
+     "standardsRel": {
+      "MA.1-2.T12": "teaches"
+     }
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-302"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-kertotaulut-3-ja-4",
+   "slug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertotaulut 3 ja 4 sekä 1–5 ja 10",
+   "metaTitle": "Kertotaulut 3 ja 4 sekä 1–5 ja 10: matematiikka, 2. luokka",
+   "metaDescription": "Kertotaulut 3 ja 4, helpot laskut vaikeiden apuna, nolla ja yksi kertojana sekä kaikki taulut 1–5 ja 10 sekaisin. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G2-207",
+      "G2-208"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#kolmen-kertotaulu",
+     "types": [
+      "G3-367"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T8"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#neljan-kertotaulu",
+     "types": [
+      "G3-368"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T8"
+     ]
+    },
+    {
+     "point": "2:math-vocabulary",
+     "types": [
+      "G2-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tables-1-to-5-and-10-mixed",
+     "types": [
+      "G2-145"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T4"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-jakolasku",
+   "slug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Jakolasku: jaa tasan ja tee ryhmiä",
+   "metaTitle": "Jakolasku: jaa tasan ja tee ryhmiä: matematiikka, 2. luokka",
+   "metaDescription": "Jakolaskun alku: jaa tasan, tee yhtä suuria ryhmiä, kerto- ja jakolaskun yhteys sekä oikean laskutoimituksen valinta. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216"
+     ],
+     "tool": null,
+     "activity": "winter-piles.draw-partition.2-oa-c-4",
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T7"
+     ]
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#montako-ryhmaa-tulee",
+     "types": [
+      "G2-217"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T7"
+     ]
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311",
+      "G3-312"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T7"
+     ]
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#sanallisia-jakolaskuja",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "MA.1-2.S2",
+      "MA.1-2.T4"
+     ]
+    },
+    {
+     "point": "2:choose-the-operation",
+     "types": [
+      "G2-146"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-murto-osat",
+   "slug": "puolikas-kolmasosa-ja-neljasosa-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Puolikas, kolmasosa ja neljäsosa",
+   "metaTitle": "Puolikas, kolmasosa ja neljäsosa: matematiikka, 2. luokka",
+   "metaDescription": "Murtoluvun pohja 2. luokalla: yhtä suuret osat, puolikas, kolmasosa, neljäsosa ja osa joukosta. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:equal-shares-shapes",
+     "types": [
+      "G2-232",
+      "G2-228"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": "fractions.partition-equal-shares.1-g-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "2:equal-shares-shapes#kolmasosat-ja-neljasosat",
+     "types": [
+      "G2-229",
+      "G2-231"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": "fractions.partition-thirds.2-g-a-3",
+     "planDays": 2
+    },
+    {
+     "point": "2:more-parts-smaller-parts",
+     "types": [
+      "G2-841"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fraction-of-a-set",
+     "types": [
+      "G2-233"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-kello-ja-aika",
+   "slug": "kello-ja-ajan-kuluminen-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kello ja ajan kuluminen",
+   "metaTitle": "Kello ja ajan kuluminen: matematiikka, 2. luokka",
+   "metaDescription": "Kello 2. luokalla: varttia vaille, vartti yli, viiden minuutin välit, kellonajat 0–24, kalenteri ja ajan kesto. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#viisarit-vartit-ja-viiden-minuutin-valit",
+     "types": [
+      "G1-235",
+      "G1-236"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250",
+      "G2-249"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-quarter-hour.2-md-c-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "tool": null,
+     "activity": "clock-convert.12-24.2-md-c-7",
+     "planDays": 1
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-298"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G2-633"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-luvut-0-1000",
+   "slug": "luvut-0-1000-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Luvut 0–1 000",
+   "metaTitle": "Luvut 0–1 000: jaksosuunnitelma, matematiikka 2. luokka",
+   "metaDescription": "Kurkistus isoihin lukuihin: sadat, kymmenet ja ykköset, lukujen hajotelmat, vertailu ja sata enemmän tai vähemmän. {L} oppituntia, 2. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-224"
+     ],
+     "tool": "place-value-lab",
+     "activity": "place-value.hundreds-tens-and-ones.2-nbt-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "tool": null,
+     "activity": "match-pairs.three-ways-to-show-a-number.2-nbt-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "tool": null,
+     "activity": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
+     "planDays": 1
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "tool": null,
+     "activity": "comet-kangaroo.tens-hundreds.2-nbt-b-8",
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ma-pituus-massa-tilavuus",
+   "slug": "pituus-massa-ja-tilavuus-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Pituus, massa ja tilavuus",
+   "metaTitle": "Pituus, massa ja tilavuus: matematiikka, 2. luokka",
+   "metaDescription": "Mittaaminen 2. luokalla: metri ja senttimetri, gramma ja kilogramma, litra ja desilitra sekä sopivan yksikön valinta. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-518"
+     ],
+     "tool": null,
+     "activity": "span-length-gap.how-much-longer.2-md-a-4",
+     "planDays": 1
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#gramma-lue-vaaka",
+     "types": [
+      "G2-261"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-503"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:litre-and-decilitre",
+     "types": [
+      "G2-147"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ma-raha",
+   "slug": "eurot-sentit-ja-vaihtoraha-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Eurot, sentit ja vaihtoraha",
+   "metaTitle": "Eurot, sentit ja vaihtoraha: matematiikka, 2. luokka",
+   "metaDescription": "Rahalaskuja kaupassa: maksa tasarahalla, laske ostokset ja vaihtoraha, käytä seteleitä ja muunna eurot senteiksi. {L} oppituntia, 2. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#maksa-tasarahalla-ja-laske-ostokset",
+     "types": [
+      "G2-472",
+      "G2-291"
+     ],
+     "tool": "money-mat",
+     "activity": "money.count-out.2-md-c-8",
+     "planDays": 1
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#riittaako-raha-paljonko-saa-takaisin",
+     "types": [
+      "G2-293",
+      "G2-294"
+     ],
+     "tool": "money-mat",
+     "activity": "money.make-change.2-md-c-8",
+     "planDays": 1
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#setelit-ja-vaihtoraha",
+     "types": [
+      "G2-631"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:convert-money-time-units",
+     "types": [
+      "G2-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-aj-paattely",
+   "slug": "paattele-kokeile-ja-kerro-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Päättele, kokeile ja kerro",
+   "metaTitle": "Päättele, kokeile ja kerro: ongelmanratkaisu, 2. luokka",
+   "metaDescription": "Ongelmanratkaisua 2. luokalle: päättelyruudukko, arvaa ja kokeile, kaikki vaihtoehdot järjestyksessä ja omat laskukysymykset. {L} oppituntia.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "2:logic-grid#kylla-ei-vai-jompikumpi",
+     "types": [
+      "G2-344",
+      "G2-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
   }
  ],
  "plans": [
@@ -1032,6 +2068,49 @@
     "fi1-ma-luvut-0-100",
     "fi1-ma-mittaaminen-ja-raha",
     "fi1-ma-ohjelmointi"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ]
+  },
+  {
+   "id": "plan-2-math",
+   "slug": "vuosisuunnitelma-matematiikka-2-luokka",
+   "grade": "2",
+   "subject": "math",
+   "title": "Matematiikka, 2. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Matematiikan vuosisuunnitelma, 2. luokka",
+   "metaDescription": "Matematiikan vuosisuunnitelma 2. luokalle: {units} jaksoa järjestyksessä syksystä kevääseen, noin {weeks} kouluviikkoa, kertotaulut, jakolasku, kello ja raha.",
+   "units": [
+    "fi2-ma-kertaus-ja-luvut-0-100",
+    "fi2-ma-paassalasku-0-100",
+    "fi2-ma-sanalliset-tehtavat",
+    "fi2-ma-kappaleet-ja-kuviot",
+    "fi2-ma-kertolasku-alkaa",
+    "fi2-ma-taulukot-ja-diagrammit",
+    "fi2-ma-ohjelmointi",
+    "fi2-ma-kertotaulut-3-ja-4",
+    "fi2-ma-jakolasku",
+    "fi2-ma-murto-osat",
+    "fi2-ma-kello-ja-aika",
+    "fi2-ma-luvut-0-1000",
+    "fi2-ma-pituus-massa-tilavuus",
+    "fi2-ma-raha"
    ],
    "free": [
     {

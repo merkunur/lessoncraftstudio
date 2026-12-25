@@ -3222,6 +3222,3297 @@
      ]
     }
    }
+  },
+  {
+   "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+   "slug": "kertaus-ja-luvut-0-100-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Päässälaskut 0–20",
+     "type": "G1-208",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tuplaa ja puolita: tuplakone",
+     "type": "G1-271",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lukupyramidit",
+     "type": "G1-267",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Niputa kymmeniksi",
+     "type": "G1-560",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lukusanat sataan asti",
+     "type": "G1-224",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Hypyt satataulussa",
+     "type": "G2-321",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Lukusuora, joka ei ala nollasta",
+     "type": "G2-305",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Parilliset ja parittomat luvut sataan asti",
+     "type": "G2-352",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "e9e05d64a332a719",
+       "a011a07a61d5af53"
+      ],
+      [
+       "1175a6550d585ba1",
+       "78ee3d32ce0d6edc"
+      ],
+      [
+       "f11d31d0675126b3",
+       "215838a5edd87141"
+      ],
+      [
+       "88d723e04f782e56"
+      ],
+      [
+       "2104e173893a85a7",
+       "59bb577a1770277d"
+      ],
+      [
+       "4285ccaeb48b6072",
+       "9d79fd460e04f4bf"
+      ],
+      [
+       "65c5a6f4a40786e1"
+      ],
+      [
+       "8164635977d0d5f4",
+       "f4620c9f7caab26e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
+      ],
+      [
+       "w w + w = ?",
+       "w w = ? + ?"
+      ],
+      [
+       "w w w w ? ? ? ? ? ?",
+       "w w w w ? ? ? ? ? ?"
+      ],
+      [
+       "? ?"
+      ],
+      [
+       "w w w w",
+       "w w w w"
+      ],
+      [
+       "−w +w −w +w ? w ?",
+       "−w +w −w +w ? w ?"
+      ],
+      [
+       "w w w w w ? ?"
+      ],
+      [
+       "·parillinen",
+       "·pariton"
+      ]
+     ],
+     "sizes": [
+      [
+       15,
+       14
+      ],
+      [
+       18,
+       14
+      ],
+      [
+       18,
+       14
+      ],
+      [
+       7
+      ],
+      [
+       80,
+       60
+      ],
+      [
+       85,
+       53
+      ],
+      [
+       60
+      ],
+      [
+       92,
+       80
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "1cf028c43b99b722",
+       "8b4749dd290524f3"
+      ],
+      [
+       "2c61e99c5109c341",
+       "4f5f910cd323bc3e"
+      ],
+      [
+       "46c0dcc3d214c742",
+       "9938b6b67baaf5b8"
+      ],
+      [
+       "c9cda3e85c960ae3"
+      ],
+      [
+       "7217d073e5a29e82",
+       "929f585797ff265f"
+      ],
+      [
+       "2333c2a18ef789ce",
+       "d21ffa06685c65b9"
+      ],
+      [
+       "72793b555a7e58d7"
+      ],
+      [
+       "af6c7d405bc4481c",
+       "9209396c3a965381"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
+      ],
+      [
+       "w w + w = ?",
+       "w w = ? + ?"
+      ],
+      [
+       "w w w w ? ? ? ? ? ?",
+       "w w w w ? ? ? ? ? ?"
+      ],
+      [
+       "? ?"
+      ],
+      [
+       "w w w w",
+       "w w w w"
+      ],
+      [
+       "−w +w −w +w ? w ?",
+       "−w +w −w +w ? w ?"
+      ],
+      [
+       "w w w w w ? ?"
+      ],
+      [
+       "·parillinen",
+       "·pariton"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       13
+      ],
+      [
+       16,
+       12
+      ],
+      [
+       19,
+       13
+      ],
+      [
+       7
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       88,
+       48
+      ],
+      [
+       60
+      ],
+      [
+       93,
+       72
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-paassalasku-0-100",
+   "slug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Täysien kymmenten lisääminen ja vähentäminen",
+     "type": "G1-558",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Parit sataan",
+     "type": "G1-440",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Yhteenlasku seuraavan kymmenen yli",
+     "type": "G1-557",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Laske tyhjällä lukusuoralla",
+     "type": "G2-500",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kymmenet ja ykköset erikseen",
+     "type": "G2-504",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Kymmenylitys: vaihda kymmenen ykköstä kymmeneksi",
+     "type": "G1-573",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Vähennyslasku: riko yksi kymmenen",
+     "type": "G2-513",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "99d0688ea05937d0",
+       "cfeef0bbce34a2c8"
+      ],
+      [
+       "ebfdff7649dbdfd4"
+      ],
+      [
+       "4365edd22b7e6c42"
+      ],
+      [
+       "54695379235adc57"
+      ],
+      [
+       "3722326ea30bf85f",
+       "ace5564e345dc739"
+      ],
+      [
+       "563f9bb19ebc2fc1",
+       "e7d6e382e36195db"
+      ],
+      [
+       "ca23b3db3a6506c9",
+       "84a0d54e94ab4c16"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w + w = ?"
+      ],
+      [
+       "w + w w + w = ? w + w = ? ? + ? = ?",
+       "w + w w + w = ? w + w = ? ? + ? = ?"
+      ],
+      [
+       "w + w = w w w w w",
+       "w + w = w w w w w"
+      ],
+      [
+       "·vaihda",
+       "·eiriita"
+      ]
+     ],
+     "sizes": [
+      [
+       82,
+       56
+      ],
+      [
+       100
+      ],
+      [
+       80
+      ],
+      [
+       74
+      ],
+      [
+       84,
+       64
+      ],
+      [
+       55,
+       45
+      ],
+      [
+       63,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d741adb387392c64",
+       "9a558b9bca369450"
+      ],
+      [
+       "82425ba62e3d5a35"
+      ],
+      [
+       "4e06653edf75adfe"
+      ],
+      [
+       "e9cb347f78c03056"
+      ],
+      [
+       "82d752dc6a67817c",
+       "f2eb9a245a0ac1d9"
+      ],
+      [
+       "9cfc59046cdda613",
+       "7ea5090d9836b9eb"
+      ],
+      [
+       "d4c07465631cb398",
+       "8d2c854d1201ffff"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
+      ],
+      [
+       "w ? w"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w + w = ?"
+      ],
+      [
+       "w + w w + w = ? w + w = ? ? + ? = ?",
+       "w + w w + w = ? w + w = ? ? + ? = ?"
+      ],
+      [
+       "w + w = w w w w w",
+       "w + w = w w w w w"
+      ],
+      [
+       "·vaihda",
+       "·eiriita"
+      ]
+     ],
+     "sizes": [
+      [
+       83,
+       53
+      ],
+      [
+       100
+      ],
+      [
+       80
+      ],
+      [
+       75
+      ],
+      [
+       83,
+       73
+      ],
+      [
+       57,
+       48
+      ],
+      [
+       52,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-sanalliset-tehtavat",
+   "slug": "sanalliset-tehtavat-0-100-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Palkkimalli auttaa",
+     "type": "G2-509",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vertaa: kuinka paljon enemmän?",
+     "type": "G2-512",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kaksi vaihetta",
+     "type": "G2-511",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kysymys, lasku ja vastaus",
+     "type": "G2-506",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ec472b09872769bb"
+      ],
+      [
+       "00ac1d1e2023ed4c"
+      ],
+      [
+       "803668dfc645fe17",
+       "512ec29ee1b51ba5"
+      ],
+      [
+       "675496df12b3f142"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w. w w w w. w w w w w. w w w w w w? = ?"
+      ],
+      [
+       "w w w w w. w w w w w w w w. w w w w w w? = ?"
+      ],
+      [
+       "·kolme",
+       "·jaa"
+      ],
+      [
+       "w w w w w w w w w w. w: w w w w w w w, w w w w w w w w? w: w: ?"
+      ]
+     ],
+     "sizes": [
+      [
+       75
+      ],
+      [
+       72
+      ],
+      [
+       28,
+       33
+      ],
+      [
+       63
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5ff44ecfc3804ec3"
+      ],
+      [
+       "3209c4cc57e1381b"
+      ],
+      [
+       "ef27542c72632711",
+       "5cfcaa1059ad6d78"
+      ],
+      [
+       "59222b6dc0d9c065"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w. w w w w. w w w w w. w w w w w w? = ?"
+      ],
+      [
+       "w w w w w. w w w w w w w w. w w w w w w? = ?"
+      ],
+      [
+       "·kolme",
+       "·jaa"
+      ],
+      [
+       "w w w w w w w w w w. w: w w w w w w w, w w w w w w w w? w: w: ?"
+      ]
+     ],
+     "sizes": [
+      [
+       80
+      ],
+      [
+       71
+      ],
+      [
+       28,
+       26
+      ],
+      [
+       75
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-kappaleet-ja-kuviot",
+   "slug": "kappaleet-ja-tasokuviot-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kappaleet ympärillämme",
+     "type": "G2-243",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tahkot, särmät ja kärjet",
+     "type": "G2-242",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rakennussuunnitelma kuutioista",
+     "type": "G2-967",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Piirrä kuviot ruutupaperille",
+     "type": "G2-964",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "91c14b8ad01d6771",
+       "aaeeb694b62cd8c5"
+      ],
+      [
+       "adba58237d196500"
+      ],
+      [
+       "2c256facb177b334",
+       "ca8441093b5eee91"
+      ],
+      [
+       "9c962ec07b0909ec",
+       "1e33f9397f341581"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·esine",
+       "·muoto"
+      ],
+      [
+       "?"
+      ],
+      [
+       "·luku",
+       "·sopii"
+      ],
+      [
+       "·mitta",
+       "·ohje"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       6
+      ],
+      [
+       9,
+       4
+      ],
+      [
+       7,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "476532cd0e2b7159",
+       "540bb15b30a0e36b"
+      ],
+      [
+       "1127896a84728f55"
+      ],
+      [
+       "82f82a31ac32cf46",
+       "1b92f4cb873601c1"
+      ],
+      [
+       "16d9b18f5319c808",
+       "caaa3fd68baf10f7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·esine",
+       "·muoto"
+      ],
+      [
+       "?"
+      ],
+      [
+       "·luku",
+       "·sopii"
+      ],
+      [
+       "·mitta",
+       "·ohje"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       5
+      ],
+      [
+       10,
+       4
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-kertolasku-alkaa",
+   "slug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Yhteenlaskusta kertolaskuun",
+     "type": "G2-210",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Rivit ja sarakkeet",
+     "type": "G2-212",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vaihdannaisuus: 3 · 5 ja 5 · 3",
+     "type": "G3-314",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kahden kertotaulu",
+     "type": "G3-364",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kymmenen ja viiden kertotaulu",
+     "type": "G3-366",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "aeb514081cd61c0c",
+       "54c96ecf2dfcee0a"
+      ],
+      [
+       "24073d2914851e84"
+      ],
+      [
+       "1e24a3be768fb736"
+      ],
+      [
+       "e15d4870d353744a",
+       "3b6594b37ff3f8b1"
+      ],
+      [
+       "a5c6bf443356def2",
+       "a21c2f348ca7d2fc"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w"
+      ],
+      [
+       "w · w = ? w · w = ?"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w = ? ·0",
+       "w · w = ? ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       18,
+       10
+      ],
+      [
+       5
+      ],
+      [
+       15
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       90,
+       35
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3239388b8830a001",
+       "7a5902320e237034"
+      ],
+      [
+       "86e6279de90db42b"
+      ],
+      [
+       "48741ff7ac0dbe85"
+      ],
+      [
+       "729bec29d8c5b3b1",
+       "5561204943ea9c82"
+      ],
+      [
+       "da4a5ae61a765fcc",
+       "052d6a886cad0a44"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w"
+      ],
+      [
+       "w · w = ? w · w = ?"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w = ? ·0",
+       "w · w = ? ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       20,
+       9
+      ],
+      [
+       6
+      ],
+      [
+       12
+      ],
+      [
+       18,
+       6
+      ],
+      [
+       80,
+       30
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-taulukot-ja-diagrammit",
+   "slug": "taulukot-ja-pylvasdiagrammit-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tukkimiehen kirjanpidosta pylväsdiagrammiin",
+     "type": "G2-239",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Taulukko: rivi, sarake ja oma kysymys",
+     "type": "G2-940",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Oma kysely: mitä diagrammi kertoo?",
+     "type": "G2-971",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kuvadiagrammi: yksi kuva on kaksi",
+     "type": "G2-238",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9a53874e393a9e4a"
+      ],
+      [
+       "93554b687cddadeb",
+       "47d4df99fd236b01"
+      ],
+      [
+       "4659ea29cdf5ddcb",
+       "6c4125ab0b0e403d"
+      ],
+      [
+       "6cd9e66cb627f1aa"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w w w w w ? ?"
+      ],
+      [
+       "·ruutu",
+       "·vertaa"
+      ],
+      [
+       "·lue",
+       "·kertoo"
+      ],
+      [
+       "= w = ? = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       14
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "717c401f917611d1"
+      ],
+      [
+       "a0bc1c4aebd636f2",
+       "a2f93ddf2e860acb"
+      ],
+      [
+       "a3157089683043dc",
+       "7e18c9d3e648415e"
+      ],
+      [
+       "7427123781cd1ecb"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w w w w w ? ?"
+      ],
+      [
+       "·ruutu",
+       "·vertaa"
+      ],
+      [
+       "·lue",
+       "·kertoo"
+      ],
+      [
+       "= w = ? = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       16
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-ohjelmointi",
+   "slug": "ohjelmointi-reitti-ja-virheen-etsinta-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Reitti kartalla: kulje ja kerro",
+     "type": "G2-962",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kirjoita robotille ohjelma",
+     "type": "G2-167",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Etsi virhe ohjelmasta",
+     "type": "G2-505",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ruudukon kieli: kirjain ja numero",
+     "type": "G2-279",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "8d99e2f7132b5f81"
+      ],
+      [
+       "f9d0b37fdd964d07",
+       "a1b56393e5273658"
+      ],
+      [
+       "8234e366e64e3ac1",
+       "7fad6da94b3c663f"
+      ],
+      [
+       "ef5b1f669d8426cf"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "·komento",
+       "·ajo"
+      ],
+      [
+       "·puuttuva",
+       "·virhe"
+      ],
+      [
+       "write 4"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "db6aefe45eb19c85"
+      ],
+      [
+       "b7daa9eb88f6f9ea",
+       "215be41d0dca01eb"
+      ],
+      [
+       "5942f62d333906cc",
+       "39ecff859ab83d4e"
+      ],
+      [
+       "a50023d5ccdeb056"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "·komento",
+       "·ajo"
+      ],
+      [
+       "·puuttuva",
+       "·virhe"
+      ],
+      [
+       "write 4"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-kertotaulut-3-ja-4",
+   "slug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lukujonot kolmen ja neljän välein",
+     "type": "G2-207",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kolmen kertotaulu",
+     "type": "G3-367",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Neljän kertotaulu",
+     "type": "G3-368",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kertoja, kerrottava ja tulo: laskujen sanat",
+     "type": "G2-973",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kertotaulut 1–5 ja 10 sekaisin",
+     "type": "G2-145",
+     "tasks": 3
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Sanallisia kertolaskuja",
+     "type": "G3-371",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "157a923872d62cbe",
+       "98ea701b17e436e7"
+      ],
+      [
+       "3f63d9dc06e4e7b0",
+       "aeb514081cd61c0c"
+      ],
+      [
+       "54aa475ee1a54e03",
+       "3239388b8830a001"
+      ],
+      [
+       "722705424da18294",
+       "ce988fbb847e9343"
+      ],
+      [
+       "1b48042f2d7409f9",
+       "02f8ec50a6f03cef",
+       "b9ab4f2a10c413e0"
+      ],
+      [
+       "e08327d6c6eb3732",
+       "d2e87ac5e0dfc83e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w ? ? ? ·0",
+       "w w w w w ? ? ? ·1"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "·nimi",
+       "·laske"
+      ],
+      [
+       "·kerto",
+       "·puuttuu",
+       "·nolla"
+      ],
+      [
+       "w w w w. w w w w w. w w w w w w? ?",
+       "w w w w. w w w w w. w w w w w w? ?"
+      ]
+     ],
+     "sizes": [
+      [
+       30,
+       40
+      ],
+      [
+       24,
+       18
+      ],
+      [
+       32,
+       20
+      ],
+      [
+       24,
+       15
+      ],
+      [
+       40,
+       25,
+       4
+      ],
+      [
+       15,
+       20
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "68fb88ab53c26214",
+       "dc44b83f6d643d81"
+      ],
+      [
+       "25bb2976b235b00e",
+       "c58b5a0130fc53b0"
+      ],
+      [
+       "945910417aa43488",
+       "68d54ab016fb787c"
+      ],
+      [
+       "8e3eef7e31f66614",
+       "8b3ae5f0ff4f060d"
+      ],
+      [
+       "50d45eaa0beeb5bf",
+       "df94da6f0b9a3a3e",
+       "681e341e76c9ec1d"
+      ],
+      [
+       "da57a86f792d17f8",
+       "d77bd893f203a756"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w w ? ? ? ·0",
+       "w w w w w ? ? ? ·1"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "w · w = ?",
+       "w · w = ?"
+      ],
+      [
+       "·nimi",
+       "·laske"
+      ],
+      [
+       "·kerto",
+       "·puuttuu",
+       "·nolla"
+      ],
+      [
+       "w w w w. w w w w w. w w w w w w? ?",
+       "w w w w. w w w w w. w w w w w w? ?"
+      ]
+     ],
+     "sizes": [
+      [
+       33,
+       36
+      ],
+      [
+       27,
+       21
+      ],
+      [
+       36,
+       16
+      ],
+      [
+       20,
+       14
+      ],
+      [
+       45,
+       30,
+       3
+      ],
+      [
+       12,
+       16
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-jakolasku",
+   "slug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Jaa tasan: montako kukin saa?",
+     "type": "G2-216",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Montako ryhmää tulee?",
+     "type": "G2-217",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kerto- ja jakolasku kuuluvat yhteen",
+     "type": "G3-311",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sanallisia jakolaskuja",
+     "type": "G3-372",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Plus, miinus, kerto vai jako?",
+     "type": "G2-146",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "40295a3465935bfb",
+       "8451f3965c8ae87a"
+      ],
+      [
+       "54c96ecf2dfcee0a"
+      ],
+      [
+       "eb4a3cba909d5d5f",
+       "bb3e192444ce1381"
+      ],
+      [
+       "7928afdf42fa35f0",
+       "539f5185754c0e76"
+      ],
+      [
+       "e5b66d9a0737aae2",
+       "70c565fa2fff7f14"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "w : w = ?"
+      ],
+      [
+       "·tekija",
+       "·jako"
+      ],
+      [
+       "·tasan",
+       "·ryhmiin"
+      ],
+      [
+       "·muutos",
+       "·ryhmat"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       14
+      ],
+      [
+       10
+      ],
+      [
+       20,
+       18
+      ],
+      [
+       20,
+       18
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1e9949ef1a7bf488",
+       "b6ff187963f92d79"
+      ],
+      [
+       "91a5321796fda9da"
+      ],
+      [
+       "ab1ef4c74682d9eb",
+       "3f93cb3dadb7fc46"
+      ],
+      [
+       "387fba910509259b",
+       "a63999a9434737c4"
+      ],
+      [
+       "8ac5157f9fc361e5",
+       "7cb5240dc3d88df8"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "w : w = ?"
+      ],
+      [
+       "·tekija",
+       "·jako"
+      ],
+      [
+       "·tasan",
+       "·ryhmiin"
+      ],
+      [
+       "·muutos",
+       "·ryhmat"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       15
+      ],
+      [
+       12
+      ],
+      [
+       21,
+       18
+      ],
+      [
+       18,
+       20
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-murto-osat",
+   "slug": "puolikas-kolmasosa-ja-neljasosa-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Yhtä suuret osat ja puolikas",
+     "type": "G2-232",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kolmasosat ja neljäsosat",
+     "type": "G2-231",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Enemmän osia, pienemmät osat",
+     "type": "G2-841",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Osa joukosta",
+     "type": "G2-233",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "300c95cbb71c76fc"
+      ],
+      [
+       "ccd7a369b3338738"
+      ],
+      [
+       "e88383e5c219a60b",
+       "9986c015eac1baaa"
+      ],
+      [
+       "4b0398e694c04490"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       ""
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "·luku",
+       "·pala"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       4
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0d5535a2f9f59c34"
+      ],
+      [
+       "79e73438b5c3e745"
+      ],
+      [
+       "495e4bbf5195e464",
+       "5b0b8419b9435496"
+      ],
+      [
+       "2763cc0dd652cb6f"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       ""
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "·luku",
+       "·pala"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-kello-ja-aika",
+   "slug": "kello-ja-ajan-kuluminen-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Viisarit: vartit ja viiden minuutin välit",
+     "type": "G1-236",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Varttia vaille, vartti yli ja muut ajat",
+     "type": "G2-250",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kello 8 vai 20? Aamun ja illan ajat",
+     "type": "G3-355",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kalenterin lukeminen",
+     "type": "G2-277",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kuinka kauan se kestää?",
+     "type": "G2-633",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "132f6640d30b73fb",
+       "edd31ccba8de2a90"
+      ],
+      [
+       "634df5b47d476341"
+      ],
+      [
+       "9dd549b627d85048"
+      ],
+      [
+       "cbe3f146fddee4ed",
+       "734eb00e0fc3191f"
+      ],
+      [
+       "d9ac0bf4ab7f9f39",
+       "f728383a6c121791"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "w w w w w w w w w w w w w.w w.w w.w"
+      ],
+      [
+       "w w w.w w.w w.w"
+      ],
+      [
+       "·paivays",
+       "·viikonpaiva"
+      ],
+      [
+       "·kesto",
+       "·loppu"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       35
+      ],
+      [
+       21
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       50,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "3f3f199268601390",
+       "89edd7b64a3c643e"
+      ],
+      [
+       "2b373be940050134"
+      ],
+      [
+       "dac52d1f79931966"
+      ],
+      [
+       "39af329d92fb36fd",
+       "b7fb5f156c29edfb"
+      ],
+      [
+       "855224ec4fa3f884",
+       "84a8c095e8ab05bf"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "w w w w w w w w w w w w w.w w.w w.w"
+      ],
+      [
+       "w w w.w w.w w.w"
+      ],
+      [
+       "·paivays",
+       "·viikonpaiva"
+      ],
+      [
+       "·kesto",
+       "·loppu"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       30
+      ],
+      [
+       17
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       55,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-luvut-0-1000",
+   "slug": "luvut-0-1000-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sadat, kymmenet ja ykköset",
+     "type": "G2-222",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hajota ja kokoa luku",
+     "type": "G2-401",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vertaa ja järjestä lukuja tuhanteen asti",
+     "type": "G2-219",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sata enemmän, sata vähemmän",
+     "type": "G2-226",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "54bd46e6e5b6d705"
+      ],
+      [
+       "abc504bfdebef17f",
+       "fc882b0d56e4e4cf"
+      ],
+      [
+       "deb7f68718050e9f",
+       "2fd7ba225f877b56"
+      ],
+      [
+       "e07f07d351c308d9",
+       "6ec83600c3024cf7"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "?"
+      ],
+      [
+       "w + w + w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w < = > w",
+       "w < = > w"
+      ],
+      [
+       "? −w w +w ?",
+       "? −w w +w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       265
+      ],
+      [
+       497,
+       608
+      ],
+      [
+       897,
+       729
+      ],
+      [
+       719,
+       487
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "92503d935bf3be00"
+      ],
+      [
+       "d5d08ca06141778f",
+       "cbd8d3e3bbac88c5"
+      ],
+      [
+       "d1aa119bd6d35c24",
+       "450d73ddd80162ab"
+      ],
+      [
+       "154f8b9f3b03ee6d",
+       "9f93da7dcd4f4545"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "?"
+      ],
+      [
+       "w + w + w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w < = > w",
+       "w < = > w"
+      ],
+      [
+       "? −w w +w ?",
+       "? −w w +w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       314
+      ],
+      [
+       587,
+       705
+      ],
+      [
+       959,
+       680
+      ],
+      [
+       659,
+       526
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-pituus-massa-tilavuus",
+   "slug": "pituus-massa-ja-tilavuus-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Metri ja senttimetri: arvioi ja mittaa",
+     "type": "G2-637",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sanallisia tehtäviä pituuksista",
+     "type": "G2-518",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kilogramma: punnitse ja vertaa",
+     "type": "G2-632",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Gramma: lue vaaka",
+     "type": "G2-261",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Desilitra: lue mitta-astia",
+     "type": "G2-503",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Litra ja desilitra keittiössä",
+     "type": "G2-147",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Mikä yksikkö sopii?",
+     "type": "G2-477",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e6b9946759c96280",
+       "05c9026809784bc9"
+      ],
+      [
+       "be9d0efe0d9722b1"
+      ],
+      [
+       "7f866365df4413bf",
+       "77d1ba29815020bd"
+      ],
+      [
+       "b9569f86f0fbd5dc"
+      ],
+      [
+       "f5cc3957d754752d",
+       "b51f3837252f7e7f"
+      ],
+      [
+       "3fe2fc6d7923fb42",
+       "77ae46615252f7d5"
+      ],
+      [
+       "44950c51d8764585",
+       "2f524efb0f8ad056"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·muunna",
+       "·mittaa"
+      ],
+      [
+       "? = ? w ·apart-new"
+      ],
+      [
+       "·vaaka",
+       "·kilo"
+      ],
+      [
+       "w w w w ? w"
+      ],
+      [
+       "·luku",
+       "·vali"
+      ],
+      [
+       "·muunna",
+       "·vertaa"
+      ],
+      [
+       "·pituus",
+       "·tilavuus"
+      ]
+     ],
+     "sizes": [
+      [
+       210,
+       7
+      ],
+      [
+       57
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       450
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       38,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a1678449561fc2c1",
+       "5aa4392ca7d58d46"
+      ],
+      [
+       "2af96c508497fe5c"
+      ],
+      [
+       "d2ea443f87bd935c",
+       "e33324bb02b99212"
+      ],
+      [
+       "374a8cd324e04c70"
+      ],
+      [
+       "48a26ff5a16777e0",
+       "4f0884d92bae71fb"
+      ],
+      [
+       "cb67025d4471fbb4",
+       "c6a984b0be5221cf"
+      ],
+      [
+       "a318f991df47f5a0",
+       "4df80676d7ef3008"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·muunna",
+       "·mittaa"
+      ],
+      [
+       "? = ? w ·apart-new"
+      ],
+      [
+       "·vaaka",
+       "·kilo"
+      ],
+      [
+       "w w w w ? w"
+      ],
+      [
+       "·luku",
+       "·vali"
+      ],
+      [
+       "·muunna",
+       "·vertaa"
+      ],
+      [
+       "·pituus",
+       "·tilavuus"
+      ]
+     ],
+     "sizes": [
+      [
+       195,
+       7
+      ],
+      [
+       56
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       500
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       45,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ma-raha",
+   "slug": "eurot-sentit-ja-vaihtoraha-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Maksa tasarahalla ja laske ostokset",
+     "type": "G2-472",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Riittääkö raha? Paljonko saa takaisin?",
+     "type": "G2-293",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Setelit ja vaihtoraha",
+     "type": "G2-631",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Eurot ja sentit, tunnit ja minuutit",
+     "type": "G2-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5f7363d297ab4a4e"
+      ],
+      [
+       "02eeb32dcd924eca",
+       "42caef925974f445"
+      ],
+      [
+       "7423fadb18df5aab",
+       "41e1875a48ff9752"
+      ],
+      [
+       "fd45a9708ec6db81",
+       "43a122356b1a87fa"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 4"
+      ],
+      [
+       "·takaisin",
+       "·riittaa"
+      ],
+      [
+       "·summa",
+       "·vaihto"
+      ],
+      [
+       "·raha",
+       "·aika"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       80,
+       0
+      ],
+      [
+       51,
+       20
+      ],
+      [
+       280,
+       140
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c5fa16faed1896bc"
+      ],
+      [
+       "c074a60df2acb3ce",
+       "1e0ea8ccd5fc703f"
+      ],
+      [
+       "87876fdf6393ca38",
+       "f25d2418f35f97bb"
+      ],
+      [
+       "905c35cb231497ec",
+       "aee7c30cfd305763"
+      ]
+     ],
+     "pos": [
+      [
+       3
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 4"
+      ],
+      [
+       "·takaisin",
+       "·riittaa"
+      ],
+      [
+       "·summa",
+       "·vaihto"
+      ],
+      [
+       "·raha",
+       "·aika"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       85,
+       0
+      ],
+      [
+       45,
+       20
+      ],
+      [
+       315,
+       135
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-aj-paattely",
+   "slug": "paattele-kokeile-ja-kerro-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Etsi virheet ja kerro, mikä on erilaista",
+     "type": "G2-388",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kolme vihjettä, yksi vastaus",
+     "type": "G2-319",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kyllä, ei vai jompikumpi?",
+     "type": "G2-344",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Pipot ja kintaat: löydä kaikki tavat",
+     "type": "G2-943",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Arvaa, kokeile ja korjaa",
+     "type": "G2-002",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Mitä voit laskea? Keksi oma tehtävä",
+     "type": "G2-961",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "89385838ff0e585d",
+       "3b5910b57e830f02"
+      ],
+      [
+       "e82eaa39d12854c7",
+       "d3983fabd83e76ec"
+      ],
+      [
+       "0fa8bccda1199d89",
+       "d92da33623cdafb1"
+      ],
+      [
+       "98a839377984a35c",
+       "6f7ceff1720984cd"
+      ],
+      [
+       "52617c062ab5b81e",
+       "284e5fdb6081e7d2"
+      ],
+      [
+       "9e9958bbd75317a9",
+       "b704803731a09370"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "·pois",
+       "·jompi"
+      ],
+      [
+       "·montako",
+       "·pari"
+      ],
+      [
+       "·kaksi",
+       "·jalat"
+      ],
+      [
+       "·tarina",
+       "·voi"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       18,
+       14
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "6cf0eb82ee14e3fc",
+       "5d179cadc896bb40"
+      ],
+      [
+       "b5f01380d62fade7",
+       "a3004069c7654cdb"
+      ],
+      [
+       "0a43b351f30e5179",
+       "42656a189687104e"
+      ],
+      [
+       "8148cbff7bc7c0b9",
+       "eeb5b37dab72957a"
+      ],
+      [
+       "ea31ac2604e11042",
+       "b76129ac9a85f658"
+      ],
+      [
+       "a2a8c12a47ca7374",
+       "c80282930d22ebfe"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "·pois",
+       "·jompi"
+      ],
+      [
+       "·montako",
+       "·pari"
+      ],
+      [
+       "·kaksi",
+       "·jalat"
+      ],
+      [
+       "·tarina",
+       "·voi"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       20,
+       16
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

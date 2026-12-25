@@ -73,3 +73,7 @@ module.exports = {
 // (fi-units-math-1) matematiikka, 1. luokka: 38 weeks from 64 page types, so a type may return four times
 module.exports.LESSONS[1] = { ...(module.exports.LESSONS[1] || {}), math: require('./sub-lessons.fi-math-1.js') };
 module.exports.typeCap = ((was) => (g, s) => (g === '1' && s === 'math' ? 4 : was ? was(g, s) : 0))(module.exports.typeCap);
+
+// (fi-units-math-2) matematiikka, 2. luokka: a type may return three times
+module.exports.LESSONS[2] = { ...(module.exports.LESSONS[2] || {}), math: require('./sub-lessons.fi-math-2.js') };
+module.exports.typeCap = ((was) => (g, s) => (g === '2' && s === 'math' ? 3 : was ? was(g, s) : 0))(module.exports.typeCap);

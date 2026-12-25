@@ -13,7 +13,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-luvut-ja-laskeminen",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -40,6 +41,30 @@
      "title": "Laske kymmenittäin ja kaksittain",
      "type": "G1-123",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 6,
+     "title": "Hypyt satataulussa",
+     "type": "G2-321",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 7,
+     "title": "Lukusuora, joka ei ala nollasta",
+     "type": "G2-305",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-luvut-0-1000",
+     "lesson": "2:hundred-more-less",
+     "n": 4,
+     "title": "Sata enemmän, sata vähemmän",
+     "type": "G2-226",
+     "grade": "2"
     }
    ]
   },
@@ -49,7 +74,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-yhteen-ja-vahennyslasku",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -100,6 +126,36 @@
      "title": "Kymmenalitus: ensin takaisin kymmeneen",
      "type": "G1-556",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lesson": "1:fluency-within-20#paassalaskut-0-20",
+     "n": 1,
+     "title": "Päässälaskut 0–20",
+     "type": "G1-208",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-paassalasku-0-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 1,
+     "title": "Täysien kymmenten lisääminen ja vähentäminen",
+     "type": "G1-558",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+       "n": 3,
+       "title": "Yhteenlasku seuraavan kymmenen yli",
+       "type": "G1-557"
+      },
+      {
+       "lesson": "1:mental-math-to-100#kymmenet-ja-ykkoset-erikseen",
+       "n": 5,
+       "title": "Kymmenet ja ykköset erikseen",
+       "type": "G2-504"
+      }
+     ]
     }
    ]
   },
@@ -109,7 +165,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-ykkoset-kymmenet-sadat",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -136,6 +193,90 @@
        "type": "G1-563"
       }
      ]
+    },
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lesson": "2:bundle-ten-ones",
+     "n": 4,
+     "title": "Niputa kymmeniksi",
+     "type": "G1-560",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-luvut-0-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 1,
+     "title": "Sadat, kymmenet ja ykköset",
+     "type": "G2-222",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-luvut-0-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 2,
+     "title": "Hajota ja kokoa luku",
+     "type": "G2-401",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-luvut-0-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 3,
+     "title": "Vertaa ja järjestä lukuja tuhanteen asti",
+     "type": "G2-219",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "lahtotasokartoitus-kertotaulut",
+   "grades": [
+    "2"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "fi2-ma-kertolasku-alkaa",
+     "lesson": "2:arrays",
+     "n": 2,
+     "title": "Rivit ja sarakkeet",
+     "type": "G2-212",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "lesson": "2:skip-count-3-4",
+     "n": 1,
+     "title": "Lukujonot kolmen ja neljän välein",
+     "type": "G2-207",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "lesson": "3:times-tables#neljan-kertotaulu",
+     "n": 3,
+     "title": "Neljän kertotaulu",
+     "type": "G3-368",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "3:times-tables#kolmen-kertotaulu",
+       "n": 2,
+       "title": "Kolmen kertotaulu",
+       "type": "G3-367"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-jakolasku",
+     "lesson": "3:mult-div-relationship",
+     "n": 3,
+     "title": "Kerto- ja jakolasku kuuluvat yhteen",
+     "type": "G3-311",
+     "grade": "2"
     }
    ]
   }

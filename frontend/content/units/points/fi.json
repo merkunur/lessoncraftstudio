@@ -781,6 +781,776 @@
     "watch": "Oma viesti onnistui, jos kaveri sai sen auki ilman apua. Jos ei saanut, etsitään virhe yhdessä avaimesta tai viestistä. Lyhytkin viesti riittää, kun avain on yksiselitteinen."
    },
    "routine": "Piirrä taululle kissa, ankka, lumiukko ja apina. Mikä sana niistä syntyy, jos jokaisesta otetaan vain ensimmäinen äänne? K-A-L-A! Oppilaat ehdottavat kuvia seuraavaan sanaan. Sitten pari sopii oman avaimen kahdeksalle kirjaimelle ja lähettää toiselle parille lyhyen viestin."
+  },
+  "1:fluency-within-20#paassalaskut-0-20": {
+   "title": "Päässälaskut 0–20",
+   "objective": "Oppilas laskee yhteen- ja vähennyslaskuja lukualueella 0–20 päässään ja käyttää kymmentä apuna.",
+   "note": {
+    "mistake": "Kesän jälkeen moni palaa sormiin ja laskee lähtöluvun mukaan: 7 + 5 on ”seitsemän, kahdeksan…”, jolloin vastaus jää yhden liian pieneksi. Laskussa 17 − 12 vähennetään pelkkä kaksi.",
+    "words": "Pyydä kuvaamaan matka: ”Missä kohdassa ohitit kymmenen? Montako askelta jäi vielä?” Jos lukusuora on edessä, oppilas näyttää pysähdyksen siitä.",
+    "watch": "Tee itsellesi lista laskuista, jotka tulevat heti, ja niistä, joissa oppilas alkaa laskea. Haastavammalla arkilla puuttuu usein laskun keskimmäinen tai ensimmäinen luku: siellä harjoitellaan päättelyä, ei nopeutta."
+   },
+   "routine": "Aloittakaa vuosi liikkuen: piirrä pihalle tai teippaa käytävään lukusuora 0–20. Oppilas seisoo luvussa 8 ja saa laskun + 5. Hän pysähtyy kymmenessä, sanoo ”vielä kolme” ja jatkaa. Muut seuraavat samaa laskua sormella paperilta. Lopuksi pari antaa toiselle kaksi laskua, toisen eteenpäin ja toisen taaksepäin."
+  },
+  "1:doubles-halves#tuplaa-ja-puolita-tuplakone": {
+   "title": "Tuplaa ja puolita: tuplakone",
+   "objective": "Oppilas osaa tuplat ja puolikkaat 20:een asti ja päättelee, mikä luku koneeseen meni.",
+   "note": {
+    "mistake": "Jos tyhjä ruutu on koneen alkupäässä, oppilas tuplaa silti näkyvän luvun ja kirjoittaa siihen 12, kun ulos tuli kuusi. Puolikas ja tupla vaihtavat paikkaa.",
+    "words": "Lukekaa nuoli lauseena: ”Jokin luku meni sisään, tuplaantui, ja ulos tuli kuusi. Mikä se oli?” Käsi nuolen alkupäähän ennen kirjoittamista.",
+    "watch": "Tupla tarkistaa puolikkaan: pyydä oppilasta kokeilemaan vastaustaan toisin päin. Haastavammalla arkilla luvut nousevat 96:een, ja siellä tuplataan kymmenet ja ykköset erikseen. Se ei ole vielä kaikkien tavoite."
+   },
+   "routine": "Rakenna kone pahvilaatikosta: toisesta päästä menee sisään lappu, toisesta tulee ulos vastaus. Koneen sisällä istuva oppilas tuplaa jokaisen luvun. Kun kaikki tietävät, mitä kone tekee, näytä vain ulos tullut lappu 14. Mikä luku meni sisään? Vaihtakaa konetta ja puolittakaa."
+  },
+  "1:number-walls": {
+   "title": "Lukupyramidit",
+   "objective": "Oppilas laskee lukupyramidin alhaalta ylös ja selvittää puuttuvan tiilen vähentämällä tai täydentämällä.",
+   "note": {
+    "mistake": "Oppilas laskee yhteen kaikki rivin luvut tai ottaa vierekkäisten tiilien sijasta reunimmaiset. Kun alarivistä puuttuu luku, hän lisää yläpuolella olevan luvun eikä vähennä.",
+    "words": "Näytä kolme tiiltä, joilla on yhteinen kulma: ”Nämä kaksi kannattelevat tätä.” Puuttuvasta luvusta: ”Kolme ja kuinka monta tekee seitsemän?”",
+    "watch": "Yksi virhe alhaalla siirtyy ylös asti. Älä pyyhi koko pyramidia, vaan pyydä etsimään tiili, jossa lasku menee ensimmäisen kerran vikaan. Etsiminen on tässä parasta harjoitusta."
+   },
+   "routine": "Rakentakaa pyramidi mukeista: alariviin neljä, päälle kolme, sitten kaksi ja yksi. Jokaisen mukin kylkeen tulee lappu, ja ylempi luku on aina kahden alemman summa. Pyydä luokkaa sulkemaan silmät ja käännä yksi alarivin lappu nurin. Kuka keksii luvun ja osaa kertoa, mistä tiesi?"
+  },
+  "2:bundle-ten-ones": {
+   "title": "Niputa kymmeniksi",
+   "objective": "Oppilas ryhmittelee esineitä kymmenen nippuihin ja kertoo määrän kymmeninä ja ykkösinä.",
+   "note": {
+    "mistake": "Arkilla ympyröidään suurin piirtein kymmenen, ja nippuun jää yhdeksän tai yksitoista. Osa kirjoittaa nippujen määrän ykkösten paikalle: 3 nippua ja 4 irrallista on ”43”.",
+    "words": "Anna laskea nippu ääneen ja merkitä jokainen piste kynällä. Kirjoittamisesta: ”Kummat sanot ensin, kun luet luvun, niput vai irtotikut?”",
+    "watch": "Laskeeko oppilas valmiit niput kymmenen välein vai jokaisen tikun uudestaan yhdestä alkaen? Jälkimmäinen kertoo, ettei nippu ole vielä hänelle yksi kymmenen."
+   },
+   "routine": "Kaada ryhmän eteen kasa jäätelötikkuja. Ryhmä arvioi määrän, niputtaa tikut kuminauhalla kymmeniksi ja kirjoittaa, montako nippua ja montako irtotikkua tuli. Yhdistäkää sitten kahden ryhmän tikut: syntyykö irtotikuista uusi nippu? Näin kymmenylitys on käynyt kädessä jo ennen kuin sitä lasketaan."
+  },
+  "1:number-words#lukusanat-sataan-asti": {
+   "title": "Lukusanat sataan asti",
+   "objective": "Oppilas yhdistää luvun ja lukusanan sataan asti ja lukee pitkän lukusanan osissa.",
+   "note": {
+    "mistake": "Neljätoista ja neljäkymmentä sekoittuvat, samoin 74 ja 47. Pitkästä sanasta luetaan alku ja arvataan loppu, jolloin seitsemänkymmentäkaksi kelpaa luvuksi 78.",
+    "words": "Jaa sana kynällä: ”Seitsemän-kymmentä-kaksi. Montako kymmentä? Mitä on lopussa?” Toista-luvuista: ”Toista tarkoittaa, että ollaan toisella kymmenellä.”",
+    "watch": "Lukusanat kirjoitetaan yhteen, vaikka ne ovat pitkiä. Tällä tunnilla riittää, että oppilas tunnistaa ne. Pyydä häntä lukemaan ympyröimänsä sana ääneen eikä vain osoittamaan sitä."
+   },
+   "routine": "Leikkaa lukusanoista paloja: neljä, kymmentä, seitsemän, toista. Pari saa luvun 47 ja rakentaa sen paloista yhteen kirjoitetuksi sanaksi pöydälle. Vaihtakaa yksi pala: mikä luku tuli nyt? Lopuksi opettaja sanoo luvun ja kaikki kirjoittavat sen numeroin lapulle."
+  },
+  "2:hundreds-chart-moves": {
+   "title": "Hypyt satataulussa",
+   "objective": "Oppilas liikkuu satataulussa nuolten mukaan ja tietää, että alas on kymmenen enemmän ja oikealle yksi enemmän.",
+   "note": {
+    "mistake": "Nuoli alas ymmärretään vähentämiseksi, koska ”alas” tuntuu pienenevän. Rivin reunalla oppilas jatkaa seinän läpi: 40:stä oikealle on hänestä 50.",
+    "words": "Sano suunta ja lukujen muutos yhdessä: ”Alas, kymmenen lisää. Mikä luku on 34:n alapuolella?” Jos taulu on esillä, sormi pysyy siinä koko ajan.",
+    "watch": "Lukuarvoituksessa kaksi nuolta vie samaan ruutuun. Riittääkö oppilaalle yksi, ja käyttääkö hän toista tarkistukseen? Anna peiteltyä taulua vasta sitten, kun liikkuminen näkyvällä taululla sujuu."
+   },
+   "routine": "Heijasta satataulu ja peitä siitä kaikki paitsi luku 34. Oppilaat seuraavat mielessään opettajan ohjetta: alas, alas, oikealle. Missä olemme? Paljasta ruutu. Toisella tunnilla parit piirtävät ruutupaperille oman nuolireitin, kirjoittavat vain lähtöluvun ja antavat arvoituksen toiselle parille."
+  },
+  "2:number-line-not-from-zero": {
+   "title": "Lukusuora, joka ei ala nollasta",
+   "objective": "Oppilas sijoittaa luvun lukusuoralle, joka alkaa muusta luvusta kuin nollasta, ja päättelee välien koon.",
+   "note": {
+    "mistake": "Oppilas alkaa laskea vasemmasta reunasta yhdestä eikä katso, mikä luku siinä lukee. Täydennettävässä suorassa hän olettaa, että jokainen väli on yksi tai kymmenen.",
+    "words": "Ennen kynää: ”Mistä luvusta suora alkaa ja mihin se päättyy? Montako hyppyä on kahden merkityn luvun välissä?”",
+    "watch": "Käyttääkö oppilas lähintä merkittyä lukua? Luku 59 löytyy nopeimmin 60:stä taaksepäin. Puuttuvien lukujen arkilla väli on joka suorassa eri: pyydä kertomaan se ennen täyttämistä."
+   },
+   "routine": "Vedä naru luokan poikki ja ripusta päihin kortit 40 ja 60. Anna oppilaille luvut 50, 45, 58 ja 41, ja jokainen kiinnittää omansa pyykkipojalla. Mistä tiedät paikan? Vaihda sitten päihin 0 ja 100: mitkä kortit pitää siirtää, ja mihin suuntaan ne liikkuvat?"
+  },
+  "2:odd-even": {
+   "title": "Parilliset ja parittomat luvut sataan asti",
+   "objective": "Oppilas päättelee luvun viimeisestä numerosta, onko luku parillinen vai pariton, ja osaa perustella sen pareilla.",
+   "note": {
+    "mistake": "Oppilas katsoo ensimmäistä numeroa: 36 on hänestä pariton, koska siinä on kolmonen. Nollaan päättyvät luvut 40 ja 70 jäävät arvailun varaan.",
+    "words": "Kysy parien kautta: ”Jos 36 oppilasta menee parijonoon, jääkö joku ilman paria?” Kymmenestä: ”Montako paria on yhdessä kymmenessä?”",
+    "watch": "Sääntö on helppo oppia ulkoa. Pyydä muutama perustelemaan se napeilla tai piirtämällä. Jahtiarkilla sana PARITON on isolla: tarkista, etsiikö oppilas oikeita lukuja ennen kuin hän aloittaa."
+   },
+   "routine": "Jaa ryhmille 12, 15, 20 ja 27 nappia. Jokainen ryhmä asettaa napit pareittain riviin ja kertoo, jäikö yksi yksin. Kirjatkaa luvut taululle kahteen sarakkeeseen. Lisätkää jokaiseen kasaan kymmenen nappia: vaihtoiko mikään luku saraketta? Siitä syntyy sääntö, että riittää katsoa ykkösiä."
+  },
+  "1:mental-math-to-100": {
+   "title": "Täysien kymmenten lisääminen ja vähentäminen",
+   "objective": "Oppilas lisää ja vähentää täysiä kymmeniä ja huomaa, että ykköset pysyvät samoina.",
+   "note": {
+    "mistake": "Kymmenet lisätään ykkösiin: 24 + 30 = 27 tai 57. Laskussa 80 − 30 oppilas sanoo 5, koska hän laski sauvat ja unohti, että ne ovat kymppejä.",
+    "words": "Lue lasku kymmeninä: ”Kaksi kymppiä ja kolme kymppiä. Entä ne neljä ykköstä, lähtivätkö ne minnekään?”",
+    "watch": "Helpompi arkki harjoittelee pelkkää vähentämistä. Tehkää sen kanssa muutama yhteenlasku sauvoilla, niin molemmat laskutavat tulevat tutuiksi. Osaako oppilas kertoa omin sanoin, miksi ykköset eivät muutu?"
+   },
+   "routine": "Rakenna kymppisauvoista ja ykköskuutioista luku 24. Oppilas lisää kaksi sauvaa, muut kirjoittavat luvun: 44. Sitten vielä yksi: 54. Mikä numeroista ei muuttunut koko aikana? Jatkakaa parin kanssa niin, että toinen lisää tai ottaa sauvoja ja toinen sanoo uuden luvun ennen kuin näkee sen."
+  },
+  "1:bonds-to-100": {
+   "title": "Parit sataan",
+   "objective": "Oppilas täydentää luvun sataan täysillä kymmenillä ja nollaan tai viiteen päättyvillä luvuilla.",
+   "note": {
+    "mistake": "Luvun 35 pariksi tulee 75: kymmenet täydennetään sataan ja ykköset vielä erikseen kymmeneen, jolloin kokonaisuus on 110. Virhe toistuu lähes joka luokassa.",
+    "words": "Ohjaa kaksi askelta: ”Paljonko puuttuu seuraavaan kymmeneen? Entä siitä sataan?” Tarkistus: ”Laske parisi yhteen. Tuliko tasan sata?”",
+    "watch": "Vertaa kymppipareihin: 3 ja 7 auttaa lukuihin 30 ja 70. Jos sama virhe toistuu viitosluvuissa, palaa ruudukkoon, sillä siinä ylimääräinen kymmenen näkyy heti."
+   },
+   "routine": "Pari ottaa sadan ruudun ruudukon, jossa on kymmenen riviä. Toinen värittää 25 ruutua, toinen laskee valkoiset: ensin vajaan rivin loppuun, sitten täydet rivit. Kirjoittakaa pari 25 ja 75. Kokeilkaa omia lukuja ja kerätkää kaikki parit taululle: huomaatteko, mitä ykkösille käy?"
+  },
+  "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli": {
+   "title": "Yhteenlasku seuraavan kymmenen yli",
+   "objective": "Oppilas laskee laskun 47 + 6 hyppäämällä ensin seuraavaan täyteen kymmeneen ja sitten loput.",
+   "note": {
+    "mistake": "Oppilas hyppää kymmeneen oikein mutta lisää sen jälkeen vielä koko luvun: 28 + 2 + 6. Tai toinen hyppy arvataan, koska kuuden hajotelma ei tule mieleen.",
+    "words": "Peitä loput laskusta kädellä: ”28 ja mitä on 30? Sinulla oli kuusi. Käytit kaksi. Paljonko on vielä taskussa?”",
+    "watch": "Taito nojaa kahteen vanhaan asiaan, kymmenen täydentämiseen ja luvun hajottamiseen. Kun lasku takkuaa, katso kumpi niistä pettää. Yhdeksän kohdalla joku voi lisätä kymmenen ja ottaa yhden pois: hyvä keino."
+   },
+   "routine": "Teippaa lattiaan lukusuora 20–40. Oppilas seisoo luvussa 28 ja saa laskettavaksi + 6. Ensimmäinen hyppy vie kolmeenkymmeneen, toinen on se, mitä jäi. Luokka kirjoittaa molemmat hypyt vihkoon. Tehkää kolme laskua niin, että hyppyjen pituudet vaihtuvat, ja antakaa sitten parille oma lasku."
+  },
+  "1:open-number-line": {
+   "title": "Laske tyhjällä lukusuoralla",
+   "objective": "Oppilas piirtää tyhjälle lukusuoralle omat hyppynsä ja laskee niiden avulla yhteen- ja vähennyslaskuja.",
+   "note": {
+    "mistake": "Vähennyslaskussa hypyt lähtevät oikealle. Osa yrittää piirtää kaikki välit yhden kokoisina, ja viiva loppuu kesken.",
+    "words": "Muistuta, ettei viiva ole viivain: ”Hyppyjen ei tarvitse olla oikean mittaisia. Kirjoita kaaren päälle, montako hyppäsit, ja alle, mihin tulit.”",
+    "watch": "Kerää kolme erilaista ratkaisua samasta laskusta ja aseta ne vierekkäin. Tyhjä lukusuora paljastaa ajattelun: jos oppilas hyppää ykkönen kerrallaan, auta häntä yhdistämään hypyt kymmeneksi."
+   },
+   "routine": "Piirrä taululle viiva ilman lukuja ja kirjoita laskuksi 38 + 25. Kolme oppilasta näyttää omat hyppynsä: joku lisää ensin kymmenen, joku yhden täyteen kymmeneen. Kaikki päätyvät samaan lukuun. Mikä reitti oli lyhin? Laskekaa sitten 52 − 27 toiseen suuntaan ja verratkaa hyppyjä parin kanssa."
+  },
+  "1:mental-math-to-100#kymmenet-ja-ykkoset-erikseen": {
+   "title": "Kymmenet ja ykköset erikseen",
+   "objective": "Oppilas laskee kaksinumeroiset luvut yhteen niin, että kymmenet ja ykköset lasketaan ensin erikseen.",
+   "note": {
+    "mistake": "Kun ykkösistä tulee yli kymmenen, ne kirjoitetaan sellaisenaan perään: 39 + 19 = 418. Toinen virhe on, että viimeinen yhteenlasku jää tekemättä ja vastaukseksi kelpaa kymmenten summa.",
+    "words": "Lue osat ääneen: ”Neljäkymmentä ja kahdeksantoista. Paljonko se on yhteensä?” Järkevyydestä: ”Voiko 39 ja 19 olla yli neljäsataa?”",
+    "watch": "Tämä tapa sopii yhteenlaskuun mutta johtaa vähennyslaskussa helposti harhaan, sillä ykkösistä ei aina voi ottaa. Siihen palataan jakson lopussa, joten älä vielä neuvo sitä vähennyslaskuun."
+   },
+   "routine": "Jokainen saa lapun, jossa on kaksinumeroinen luku, ja rakentaa sen kympeistä ja ykkösistä. Kaksi oppilasta yhdistää kasansa: toinen siirtää kaikki kympit yhteen, toinen ykköset. Kirjoittakaa kolme riviä: kymmenet, ykköset ja molemmat yhteensä. Vaihtakaa paria ja laskekaa uusi pari lukuja."
+  },
+  "2:add-with-blocks": {
+   "title": "Kymmenylitys: vaihda kymmenen ykköstä kymmeneksi",
+   "objective": "Oppilas laskee yhteen kaksinumeroisia lukuja ja vaihtaa kymmenen ykköstä yhdeksi kymmeneksi.",
+   "note": {
+    "mistake": "Uusi viiva piirretään, mutta ympyröidyt kymmenen pistettä lasketaan silti mukaan. Toinen oppilas ympyröi pisteet ja unohtaa piirtää viivan, jolloin summa on kymmenen liian pieni.",
+    "words": "Vaihto on reilu kauppa: ”Annoit kymmenen ykköstä. Mitä sait tilalle? Ovatko ne ykköset vielä sinulla?”",
+    "watch": "Palikka-arkin laskuissa ei tule vaihtoa lainkaan, joten se sopii ensimmäisen tunnin alkuun. Piirtoarkilla vaihto tulee joka laskussa. Haastavammalla arkilla kahdessa laskussa ei vaihdeta: huomaako oppilas sen itse?"
+   },
+   "routine": "Pelatkaa pankkia: parilla on kymppisauvoja ja ykköskuutioita, ja kahdella nopalla heitetään lisää ykkösiä. Heti kun ykkösiä on kymmenen, ne viedään pankkiin ja tilalle saa yhden sauvan. Toisella tunnilla sama piirretään: viiva on kymppi, piste on ykkönen. Kymmenen pistettä ympyröidään ja viereen piirretään uusi viiva."
+  },
+  "2:subtract-with-blocks": {
+   "title": "Vähennyslasku: riko yksi kymmenen",
+   "objective": "Oppilas vähentää kaksinumeroisia lukuja ja vaihtaa yhden kymmenen ykkösiksi, kun ykköset eivät riitä.",
+   "note": {
+    "mistake": "Pienempi numero vähennetään aina suuremmasta: 32 − 15 = 23, koska 5 − 2 on 3. Oppilas kiertää ongelman, eikä vastaus tunnu hänestä oudolta.",
+    "words": "Palaa tikkuihin: ”Sinulla on kaksi irtotikkua. Voitko antaa niistä viisi? Mitä teet?” Vaihdon jälkeen: ”Montako nippua on nyt, montako irtotikkua?”",
+    "watch": "Arkin kysymys ”Riittävätkö ykköset?” on tunnin ydin, ja vastaus voi olla myös kyllä. Palikka-arkin laskuissa mitään ei tarvitse rikkoa, joten se sopii ensimmäisen tunnin alkuun lämmittelyksi."
+   },
+   "routine": "Rakentakaa 32 tikuista: kolme nippua ja kaksi irtotikkua. Kaveri pyytää viisi tikkua. Mistä ne saadaan? Avatkaa yksi nippu ja laskekaa irtotikut uudelleen. Toisella tunnilla kirjoita taululle kuusi laskua, ja luokka päättää käsimerkillä ennen laskemista, pitääkö nippu avata vai riittävätkö ykköset."
+  },
+  "2:two-step-word-problems": {
+   "title": "Palkkimalli auttaa",
+   "objective": "Oppilas merkitsee palkkimalliin tehtävän luvut ja kysymysmerkin ja valitsee mallin avulla laskun.",
+   "note": {
+    "mistake": "Oppilas etsii tarinasta sanan ”lisää” ja laskee 32 + 57, vaikka lisätty määrä on juuri se, mitä kysytään. Suurin luku päätyy palkissa osan paikalle.",
+    "words": "Ennen laskua: ”Kerro tarina omin sanoin ilman lukuja. Mitä emme vielä tiedä?” Palkista: ”Mihin tulee kaikki yhteensä?”",
+    "watch": "Pyydä näyttämään kysymysmerkin paikka ennen kuin mitään lasketaan. Kun se on oikein, laskutapa löytyy yleensä itsestään. Malli kannattaa täyttää myös silloin, kun oppilas sanoo tietävänsä vastauksen jo."
+   },
+   "routine": "Leikkaa paperisuikaleesta pitkä palkki ja taita se kahteen osaan. Kerro tarina: korissa on 32 omenaa, joku tuo lisää, ja nyt niitä on 57. Oppilaat laittavat lukulaput ja kysymysmerkin palkin päälle: mikä on kokonaisuus, mitkä ovat osat? Kertokaa sitten uusi tarina samaan palkkiin."
+  },
+  "2:two-step-word-problems#vertaa-kuinka-paljon-enemman": {
+   "title": "Vertaa: kuinka paljon enemmän?",
+   "objective": "Oppilas vertaa kahta määrää kahden palkin avulla ja laskee niiden eron.",
+   "note": {
+    "mistake": "Sana ”enemmän” saa oppilaan laskemaan luvut yhteen. Haastavammalla arkilla lause on käännetty: jos punaisessa on 48 vähemmän kuin sinisessä, sinisessä on enemmän, eikä silloin vähennetä.",
+    "words": "Kysy aina ensin: ”Kummassa on enemmän?” Vasta sitten: ”Paljonko pitää lisätä pienempään, jotta määrät ovat samat?”",
+    "watch": "Kaksi oikeaa kysymystä elää rinnakkain, ”kuinka paljon enemmän” ja ”kuinka paljon vähemmän”, ja ero on sama luku. Huomaako oppilas sen? Pyydä piirtämään pidempi palkki sille, jolla on enemmän."
+   },
+   "routine": "Kaksi oppilasta rakentaa tornit: toisessa on 14 palikkaa, toisessa 9. Asettakaa tornit kyljelleen vierekkäin niin, että päät ovat tasan. Mitkä palikat ovat ylimääräisiä? Ne ovat ero. Piirtäkää torneista kaksi palkkia vihkoon ja merkitkää ero katkoviivalla. Keksikää parille uusi vertailu omista tavaroista."
+  },
+  "2:two-step-word-problems#kaksi-vaihetta": {
+   "title": "Kaksi vaihetta",
+   "objective": "Oppilas ratkaisee sanallisen tehtävän kahdessa vaiheessa ja käyttää ensimmäistä vastausta seuraavassa laskussa.",
+   "note": {
+    "mistake": "Laskeminen loppuu ensimmäiseen vastaukseen, koska paperilla on jo jokin luku. Toinen tapa eksyä on aloittaa jälkimmäinen lasku uudestaan tarinan alkuluvusta.",
+    "words": "Jaa tarina kahteen: ”Mitä tapahtuu ensin? Montako niitä on sen jälkeen? Mitä tapahtuu sitten?” Lopuksi: ”Lue kysymys uudelleen. Vastaako lukusi siihen?”",
+    "watch": "Helpommalla ja perusarkilla vaiheet a ja b ovat valmiina, haastavammalla oppilas jakaa tarinan itse. Jos kaksi samansuuntaista muutosta yhdistetään yhdeksi laskuksi, se on oikein. Pyydä silloin perustelu."
+   },
+   "routine": "Näytelkää tarina bussista: kyydissä on 25 matkustajaa, pysäkillä kyytiin nousee 12 ja seuraavalla jää pois 8. Joka pysäkillä kuljettaja kirjoittaa taululle uuden luvun. Miksi ensimmäinen vastaus tarvitaan toiseen laskuun? Toisella tunnilla parit kirjoittavat oman kahden pysäkin tarinan ja vaihtavat sen toisen parin kanssa."
+  },
+  "2:two-step-word-problems#kysymys-lasku-ja-vastaus": {
+   "title": "Kysymys, lasku ja vastaus",
+   "objective": "Oppilas keksii puuttuvan kysymyksen, kirjoittaa laskun ja vastaa kokonaisella lauseella tai yksikön kanssa.",
+   "note": {
+    "mistake": "Puuttuvan kysymyksen tilalle kirjoitetaan vastaus tai lasku. Jotkut keksivät kysymyksen, johon tilanteessa ei ole tietoa, esimerkiksi paljonko porkkanat maksoivat.",
+    "words": "Anna alku: ”Kuinka monta…” Sitten: ”Löytyykö vastaus näistä luvuista?” Vastauksesta: ”Kuusikymmentäkahdeksan mitä?”",
+    "watch": "Pelkkä luku ei vielä vastaa kysymykseen: 68 porkkanaa on vastaus, 68 ei ole. Helpommalla arkilla kysymykset ovat valmiina. Samaan tilanteeseen sopii monta kysymystä, joten lue oppilaan oma kysymys ennen kuin tarkistat laskun."
+   },
+   "routine": "Kirjoita taululle vain tilanne: ”Laatikossa on 43 porkkanaa. Toivo tuo vielä 25.” Mitä tästä voi kysyä? Kerää ainakin kolme kysymystä ja merkitkää, mihin niistä tarina antaa vastauksen. Sitten jokainen pari kirjoittaa ruutupaperille kolme otsikkoa: kysymys, lasku ja vastaus, ja täyttää ne omasta tilanteestaan."
+  },
+  "2:solids-in-real-life": {
+   "title": "Kappaleet ympärillämme",
+   "objective": "Oppilas tunnistaa kuution, suorakulmaisen särmiön, lieriön, kartion, pallon ja pyramidin arjen esineistä.",
+   "note": {
+    "mistake": "Kappaleesta käytetään tasokuvion nimeä: pallo on ”ympyrä” ja noppa ”neliö”. Kartio ja pyramidi menevät sekaisin, koska molemmissa on huippu.",
+    "words": "Anna kappale käteen: ”Voiko tämän nostaa pöydältä? Silloin se on kappale. Millainen pohja sillä on, pyöreä vai kulmikas?”",
+    "watch": "Arkilla ovat särmiö, pallo, kuutio ja lieriö; kartiota ja pyramidia harjoitellaan vain kappalejahdissa, joten etsikää niistä kunnon esimerkit. Jäätelötötterö on kartio, vaikka se on kärjellään. Hyväksy löydöt, joissa muoto on lähellä oikeaa, ja keskustelkaa, mikä kohta esineessä poikkeaa kappaleesta."
+   },
+   "routine": "Lähtekää kappalejahtiin: jokaisella ryhmällä on lista kuudesta kappaleesta, ja luokasta, käytävältä ja pihalta etsitään jokaiselle esimerkki. Pakkaukset voi tuoda pöydälle, muut piirretään. Kootkaa löydöt taululle. Mitä kappaletta löytyi eniten, ja miksi maitopurkin muoto on kaupassa kätevä?"
+  },
+  "2:3d-faces-edges-vertices": {
+   "title": "Tahkot, särmät ja kärjet",
+   "objective": "Oppilas laskee kappaleen tasaiset pinnat, särmät ja kärjet ja käyttää niistä oikeita nimiä.",
+   "note": {
+    "mistake": "Kuvasta lasketaan vain se, mikä näkyy, ja kuutioon tulee kolme pintaa. Käsissä pyörivästä kappaleesta sama kärki tulee lasketuksi kahteen kertaan.",
+    "words": "Sovi merkintä: ”Laita tarra siihen, minkä olet jo laskenut.” Sanoista: ”Särmässä kaksi tahkoa kohtaa. Kärjessä kohtaavat särmät. Näytä molemmat sormella.”",
+    "watch": "Arkeilla lasketaan tasaiset pinnat ja kärjet, särmät vain rakentamalla. Lieriössä on kaksi tasaista pintaa, pallossa ei yhtään, ja nolla on oikea vastaus. Pyramidin pohja unohtuu helposti: kääntäkää se ympäri."
+   },
+   "routine": "Rakentakaa kuutio tikuista ja muovailuvahapalloista: pallot ovat kärkiä, tikut särmiä. Laskekaa ne ennen kuin luettelette pinnat. Toisella tunnilla otetaan pahvilaatikko: merkitkää jokaiseen tahkoon numero, teipatkaa särmät värillisellä teipillä ja liimatkaa kärkiin tarrat. Täyttäkää taulukko kuutiosta, särmiöstä ja pyramidista."
+  },
+  "2:cube-buildings-plans": {
+   "title": "Rakennussuunnitelma kuutioista",
+   "objective": "Oppilas lukee suunnitelmaa, jossa luku kertoo päällekkäisten kuutioiden määrän, ja piirtää suunnitelman rakennuksesta.",
+   "note": {
+    "mistake": "Suunnitelman luvut luetaan rakennuksen kuvana edestä, jolloin ylin rivi nousee ylimmäksi kerrokseksi. Takimmaisten kuutioiden alla olevat kuutiot jäävät laskematta.",
+    "words": "Seiso kuutioiden yläpuolella: ”Nyt olet lintu. Mitä ruutuja näet, ja montako kuutiota kussakin on päällekkäin?” Edestä-sana osoittaa, mistä suunnasta rakennusta katsotaan.",
+    "watch": "Laskeeko oppilas luvut yhteen saadakseen kuutioiden määrän vai rakentaako hän kaiken ensin? Molemmat ovat hyviä. Tyhjään ruutuun kuuluu nolla, ja sen kirjoittaminen on helppo unohtaa."
+   },
+   "routine": "Pari istuu selät vastakkain. Toinen rakentaa ruudukkopaperin päälle talon enintään kymmenestä kuutiosta ja kirjoittaa siitä suunnitelman lukuina. Toinen saa vain lapun ja rakentaa saman. Asettakaa talot vierekkäin: ovatko ne samanlaiset? Jos eivät, kumpi pitää korjata, suunnitelma vai talo?"
+  },
+  "2:draw-shapes-on-grid": {
+   "title": "Piirrä kuviot ruutupaperille",
+   "objective": "Oppilas piirtää suorakulmion, neliön ja kolmion ruutupaperille annettujen mittojen mukaan ja nimeää ne tarkasti.",
+   "note": {
+    "mistake": "Laskeminen alkaa ruudukon viivoista eikä ruuduista, ja sivu jää yhden ruudun liian lyhyeksi. Neliö nimetään suorakulmioksi, vaikka arkki pyytää tarkinta nimeä.",
+    "words": "Kuljettakaa sormea sivua pitkin: ”Yksi ruutu, kaksi ruutua.” Nimestä: ”Ovatko kaikki sivut yhtä pitkät? Silloin sillä on oma, tarkempi nimi.”",
+    "watch": "Neliö on suorakulmio, jonka sivut ovat yhtä pitkät, joten molemmat nimet pitävät paikkansa. Käyttääkö oppilas viivainta niin, että se pysyy paikallaan? Anna aikaa: siisti piirtäminen on tässä osa taitoa."
+   },
+   "routine": "Jokainen tarvitsee ruutuvihon, viivaimen ja terävän kynän. Opettaja sanelee: ”Suorakulmio, leveys yhdeksän ruutua ja korkeus neljä.” Merkitkää ensin neljä kärkeä pisteinä, vasta sitten sivut viivaimella. Vertailkaa parin kanssa päällekkäin ikkunaa vasten: osuvatko sivut kohdakkain? Lopuksi pari sanelee toiselle oman kuvion."
+  },
+  "2:equal-groups-times": {
+   "title": "Yhteenlaskusta kertolaskuun",
+   "objective": "Oppilas näkee yhtä suuret ryhmät, laskee ne toistuvana yhteenlaskuna ja kirjoittaa niistä kertolaskun.",
+   "note": {
+    "mistake": "Kertolasku 2 · 4 lasketaan 2 + 4 = 6. Toinen oppilas laskee ryhmät mutta ei sitä, mitä niissä on, ja vastaa kaksi.",
+    "words": "Lue piste sanoilla: ”Kaksi kertaa neljä, kaksi nelosta.” Osoita samalla renkaat: ”Montako ryhmää on? Montako on yhdessä?”",
+    "watch": "Ensimmäinen luku kertoo ryhmien määrän, toinen ryhmän koon. Pidä kiinni samasta lukutavasta koko jakson ajan. Jos ryhmät ovat erisuuret, kertolasku ei sovi: osaako oppilas sanoa sen itse?"
+   },
+   "routine": "Pyydä viisi oppilasta eteen: kuinka monta kättä? Kirjoita 2 + 2 + 2 + 2 + 2 ja sen alle 5 · 2, viisi kertaa kaksi. Jatkakaa sormilla ja tuolinjaloilla. Toisella tunnilla ryhmä asettaa lautasille palikoita niin, että joka lautasella on yhtä monta. Muut lukevat lautaset laskuna. Lopuksi yhdeltä lautaselta otetaan palikka pois: voiko tästä vielä kirjoittaa kertolaskun? Jokainen kirjoittaa yhden ryhmittelyn laskuna vihkoon."
+  },
+  "2:arrays": {
+   "title": "Rivit ja sarakkeet",
+   "objective": "Oppilas lukee ruudukosta rivien määrän ja rivin pituuden ja kirjoittaa siitä kertolaskun.",
+   "note": {
+    "mistake": "Oppilas laskee kulmanapin kahteen kertaan ja saa riviin yhden liian vähän tai liikaa. Ruudukkoa valitessa hän ottaa ensimmäisen kuvan, jossa näkyy jompikumpi luvuista.",
+    "words": "Vedä käsi riviä pitkin: ”Tämä on yksi rivi. Montako riviä on?” Sitten: ”Montako on yhdessä rivissä?” Kirjoittakaa luvut tässä järjestyksessä.",
+    "watch": "Näillä arkeilla 3 · 5 on kolme riviä, joissa on viisi. Jos joku sanoo, että 5 · 3 on yhtä paljon, hän on oikeassa: siihen palataan heti seuraavalla tunnilla."
+   },
+   "routine": "Etsikää luokasta rivejä ja sarakkeita: ikkunan ruudut, munakenno, värikynärasia. Sitten jokainen latoo napeista viisi riviä, joissa on kaksi nappia, ja sanoo laskun. Opettaja nostaa kortin 3 · 7, ja kaikki rakentavat sen. Kävelkää kierros: ovatko kaikkien ruudukot samassa asennossa? Lopuksi jokainen kirjoittaa yhden ruudukon laskuna vihkoon."
+  },
+  "3:commutative": {
+   "title": "Vaihdannaisuus: 3 · 5 ja 5 · 3",
+   "objective": "Oppilas huomaa, että kertolaskun lukujen paikan voi vaihtaa eikä tulo muutu.",
+   "note": {
+    "mistake": "Oppilas laskee käännetyn ruudukon alusta asti uudelleen ja ihmettelee, että vastaus on sama. Jotkut yleistävät säännön myös vähennyslaskuun.",
+    "words": "Käännä paperia edestakaisin: ”Mikä muuttui? Mikä pysyi?” Laskusta: ”Jos tiedät, että 3 · 5 on 15, mitä tiedät jo toisesta?”",
+    "watch": "Kolme laatikkoa, joissa on neljä omenaa, on eri tilanne kuin neljä laatikkoa, joissa on kolme, vaikka omenoita on yhtä monta. Haastavammalla arkilla on isoja ruudukoita: niissä saa laskea rivin kerrallaan."
+   },
+   "routine": "Jokainen värittää ruutupaperille kolme riviä, joissa on viisi ruutua, ja leikkaa kuvion irti. Kirjoittakaa sen taakse 3 · 5. Kääntäkää paperi kyljelleen: nyt rivejä on viisi ja jokaisessa kolme ruutua. Lisättiinkö ruutuja, otettiinko niitä pois? Kokeilkaa parin kanssa kahta omaa suorakulmiota."
+  },
+  "3:times-tables": {
+   "title": "Kahden kertotaulu",
+   "objective": "Oppilas osaa kahden kertotaulun ja käyttää siihen tuplia.",
+   "note": {
+    "mistake": "Taulu osataan luetella alusta mutta yksittäistä laskua ei: 8 · 2 löytyy vain aloittamalla ykkösestä. Kertomisen tilalla näkyy vielä yhteenlasku, 9 · 2 = 11.",
+    "words": "Muistuta tuplista: ”Kaksi kertaa seitsemän on tupla-seitsemän. Tiedät sen jo.” Jos laskut 7 · 2 ja 2 · 7 ovat vierekkäin, kysy, kumpi auttaa.",
+    "watch": "Haastavammalla arkilla on myös laskuja, joissa kakkonen on edessä. Ne ratkeavat, kun lukujen paikkaa vaihtaa. Merkitse, mitkä laskut vievät vielä aikaa: usein ne ovat 6 · 2, 7 · 2, 8 · 2 ja 9 · 2."
+   },
+   "routine": "Seisokaa ringissä ja luetelkaa kahden välein: joka toinen luku kuiskataan, joka toinen sanotaan ääneen. Sitten yksi oppilas pyytää kuusi muuta eteen. Montako jalkaa? Toisella tunnilla tehdään laskukortit: etupuolella 7 · 2, takana 14. Pari harjoittelee ne läpi ja panee syrjään ne, jotka tulevat jo heti."
+  },
+  "3:times-tables#kymmenen-ja-viiden-kertotaulu": {
+   "title": "Kymmenen ja viiden kertotaulu",
+   "objective": "Oppilas osaa kymmenen ja viiden kertotaulut ja huomaa, että 6 · 5 on puolet laskusta 6 · 10.",
+   "note": {
+    "mistake": "Kymmenen taulu opitaan temppuna ”lisää nolla”, eikä oppilas osaa kertoa, mitä 6 · 10 tarkoittaa. Viiden taulussa hypätään yhden luvun yli ja jatketaan siitä.",
+    "words": "Kysy merkitystä: ”Kuusi kymppiä. Paljonko se on?” Viitosista: ”Tiedät, että 6 · 10 on 60. Puolet siitä on 6 · 5.”",
+    "watch": "Kaikki viiden taulun tulot päättyvät nollaan tai viiteen. Huomaako oppilas, milloin tulee viitonen? Tehkää kymmenen taulu ensimmäisellä ja viiden taulu toisella tunnilla, älkää molempia samaan aikaan."
+   },
+   "routine": "Laskekaa ensin kymmenen sentin kolikoita ääneen: 10, 20, 30. Vaihtakaa tilalle viiden sentin kolikot. Montako viitosta tarvitaan, jotta rahaa on yhtä paljon kuin neljässä kympissä? Toisella tunnilla luetaan kellotaulua: minuuttiviisari hyppää viisi minuuttia numerosta toiseen, ja luokka sanoo kertolaskun jokaisesta hypystä."
+  },
+  "2:bar-graphs#tukkimiehen-kirjanpidosta-pylvasdiagrammiin": {
+   "title": "Tukkimiehen kirjanpidosta pylväsdiagrammiin",
+   "objective": "Oppilas lukee tukkimiehen kirjanpitoa, piirtää siitä pylväät ja vastaa kysymyksiin diagrammin avulla.",
+   "note": {
+    "mistake": "Viiden viivan nippuun lasketaan vain neljä pystyviivaa. Pylväs väritetään yhden ruudun liian korkeaksi, koska laskeminen alkaa nollaviivasta.",
+    "words": "Lue nippu yhtenä: ”Tässä on viisi. Jatka siitä: kuusi, seitsemän.” Pylväästä: ”Mille viivalle sen yläreunan pitää osua?”",
+    "watch": "Diagrammiarkilla kysytään kahden pylvään summaa ja erotusta kuvilla. Tarkista, lukeeko oppilas korkeuden asteikolta vai arvioiko hän sen silmällä. Viivain vaakasuoraan pylvään päälle auttaa lukemaan."
+   },
+   "routine": "Avatkaa verhot ja laskekaa viiden minuutin ajan, mitä ikkunasta tai pihalta näkyy: autoja, pyöriä, lintuja, kävelijöitä. Yksi ryhmä merkitsee kutakin viivoilla, ja joka viides viiva vedetään edellisten neljän yli. Rakentakaa tuloksesta pylväät palikoista pöydälle. Mitä nähtiin eniten? Montako yhteensä?"
+  },
+  "2:chart-words-and-own-questions": {
+   "title": "Taulukko: rivi, sarake ja oma kysymys",
+   "objective": "Oppilas etsii taulukosta tiedon rivin ja sarakkeen avulla ja keksii kysymyksen, johon taulukko vastaa.",
+   "note": {
+    "mistake": "Rivi ja sarake vaihtuvat keskenään, tai katse putoaa viereiselle riville. Oma kysymys on usein sellainen, johon taulukko ei vastaa: kuka söi omenat?",
+    "words": "Kaksi sormea liikkuu yhtä aikaa: ”Toinen kulkee riviä vasemmalta oikealle, toinen saraketta ylhäältä alas. Missä ne kohtaavat?”",
+    "watch": "Taulukko on helpommalla ja haastavammalla arkilla; perusarkilla ja lopetusarkilla luetaan pylväsdiagrammia ja keksitään siitä kysymys. Haastavammalla arkilla annetaan vastaus, ja oppilas keksii siihen sopivan kysymyksen: sopivia on monta. Paperin reuna rivin alla estää katsetta hyppimästä."
+   },
+   "routine": "Teippaa lattialle taulukko: riveillä omena, banaani ja päärynä, sarakkeissa 2A, 2B ja 2C. Kirjoita ruutuihin luvut lapuilla. Oppilas kuulee ohjeen ”banaanit, 2C”, kävelee rivin alusta ja sarakkeen yläreunasta ruutuun ja lukee luvun. Sen jälkeen jokainen keksii yhden kysymyksen, ja joku muu käy seisomaan vastauksen kohdalle. Tehkää sitten helpompi arkki kaikki yhdessä: siinä on samanlainen taulukko."
+  },
+  "2:what-the-graph-tells": {
+   "title": "Oma kysely: mitä diagrammi kertoo?",
+   "objective": "Oppilas tekee pienen kyselyn, piirtää siitä diagrammin ja erottaa, mitä diagrammi kertoo ja mitä se ei kerro.",
+   "note": {
+    "mistake": "Oppilas lukee diagrammiin omaa tietoaan: ”Omena sai eniten ääniä, koska se on halvin.” Diagrammi kertoo vain, montako vastausta tuli. Kyselyssä sama kaveri vastaa helposti kahteen kertaan.",
+    "words": "Kysy joka väitteestä: ”Mistä kohdasta sen näkee? Näytä.” Jos kohtaa ei löydy, sano: ”Se voi olla totta, mutta tämä kuva ei kerro sitä.”",
+    "watch": "Vastausten määrän pitää täsmätä: jos kysyit kymmeneltä, viivoja on kymmenen. Valitkaa aiheita, joista kenenkään ei tarvitse kertoa kotinsa asioita. Haastavampi arkki on pohja omalle kyselylle."
+   },
+   "routine": "Ensimmäisellä tunnilla jokainen pari valitsee kysymyksen ja neljä vastausvaihtoehtoa: mikä välipala, mikä leikki, miten kuljet kouluun. Kiertäkää luokassa niin, että jokainen vastaa kerran, ja merkitkää viivat. Toisella tunnilla vastauksista piirretään pylväät, ja pari kertoo luokalle kaksi asiaa, jotka kuvasta näkee, ja yhden, jota siitä ei näe."
+  },
+  "2:scaled-pictograph": {
+   "title": "Kuvadiagrammi: yksi kuva on kaksi",
+   "objective": "Oppilas lukee kuvadiagrammia, jossa yksi kuva tarkoittaa kahta, ja kertoo todellisen määrän.",
+   "note": {
+    "mistake": "Kuvat lasketaan yksitellen, ja viisi kuvaa on viisi. Toisinaan ensimmäinen rivi tuplataan oikein, ja seuraavat unohtuvat.",
+    "words": "Osoita selitystä rivin alla ennen laskemista: ”Mitä yksi kuva tarkoittaa tässä? Laske siis kahden välein.”",
+    "watch": "Kahden kertotaulu on juuri opittu: käyttääkö oppilas sitä vai hyppiikö hän kuvia kahden välein? Rivin alussa oleva kuva on otsikko, eikä sitä lasketa mukaan. Näytä se yhdessä ensimmäiseltä riviltä."
+   },
+   "routine": "Tehkää seinälle diagrammi kenkäpareista: jokaista kahta kenkää kohti piirretään yksi kuva. Montako kenkää on, jos rivillä on viisi kuvaa? Vaihda sitten sopimusta: nyt sama kuva tarkoittaa kahta omenaa. Pohtikaa, miksi kuka tahansa ei ymmärtäisi seinää, jos selitys puuttuisi sen alta."
+  },
+  "2:routes-on-a-plan": {
+   "title": "Reitti kartalla: kulje ja kerro",
+   "objective": "Oppilas kulkee kartalla ohjeen mukaan ja kertoo reitin ruutuina ja käännöksinä oikealle ja vasemmalle.",
+   "note": {
+    "mistake": "Oikea ja vasen päätellään oppilaan omasta kehosta eikä kulkijan katseesta. Kun nuoli osoittaa alaspäin, vastaus menee silloin ristiin. Lähtöruutu lasketaan mukaan askeliin.",
+    "words": "Anna paperin kääntyä kulkijan mukana: ”Olet nuoli ja katsot tähän suuntaan. Kumpi kätesi on kirjaston puolella?”",
+    "watch": "Laskeeko oppilas siirtymät vai ruudut, joissa hän seisoo? Yhden ruudun ero tulee juuri siitä. Haastavammalla arkilla lyhyimpiä reittejä on useita, joten vertailkaa ruutujen määrää, ei reitin muotoa."
+   },
+   "routine": "Tehkää luokan lattialle ruudukko teipistä ja merkitkää siihen koulu, kirjasto ja uimahalli. Yksi oppilas on kulkija ja seisoo ruudussa katse eteenpäin. Muut antavat ohjeita: kulje kaksi ruutua, käänny oikealle. Käännös tehdään paikallaan. Lopuksi kaksi ryhmää keksii saman reitin takaisin: mitkä käännökset vaihtuvat?"
+  },
+  "2:program-a-path": {
+   "title": "Kirjoita robotille ohjelma",
+   "objective": "Oppilas kirjoittaa robotille komennot, ajaa ohjelman askel kerrallaan ja korjaa sen, jos robotti eksyy.",
+   "note": {
+    "mistake": "Käännöksen ajatellaan vievän robottia samalla yhden ruudun eteenpäin. Oppilas myös ajaa ohjelmaa niin kuin tarkoitti sen eikä niin kuin se on kirjoitettu.",
+    "words": "Esittäkää robottia yhdessä: ”Robotti ei arvaa. Se tekee vain sen, mitä tässä lukee. Mihin sen nokka osoittaa tämän rivin jälkeen?”",
+    "watch": "Samaan ruutuun pääsee monella ohjelmalla. Älä vertaa vastausta malliin, vaan aja se. Rivejä on viisi, mutta lyhyempikin ohjelma kelpaa, jos robotti löytää perille."
+   },
+   "routine": "Kirjoittakaa komentokortteja: liiku 1 ruutu, liiku 2 ruutua, käänny oikealle, käänny vasemmalle. Pari latoo kortit jonoon ja kuljettaa pelinappulaa ruudukolla täsmälleen niin kuin kortit sanovat. Toisella tunnilla ohjelma annetaan toiselle parille ajettavaksi ilman selityksiä. Jos nappula päätyy väärään ruutuun, korjataan kortteja, ei nappulaa."
+  },
+  "1:map-key#etsi-virhe-ohjelmasta": {
+   "title": "Etsi virhe ohjelmasta",
+   "objective": "Oppilas seuraa nuoliohjelmaa askel kerrallaan, löytää väärän nuolen ja vaihtaa sen oikeaan.",
+   "note": {
+    "mistake": "Oppilas korjaa sen nuolen, jonka kohdalla hän huomaa eksyneensä, yleensä viimeisen. Virhe on kuitenkin voinut tapahtua jo aiemmin. Osa kirjoittaa koko ohjelman uusiksi.",
+    "words": "Vertaa maaliin: ”Tähti on kaksi ruutua alempana kuin sinä. Mikä nuoli vei toiseen suuntaan?” Muistuta säännöstä: vain yksi nuoli on väärin.",
+    "watch": "Nuolet kertovat tässä suunnan paperilla: ylös, alas, vasemmalle, oikealle. Kulkija ei käänny niin kuin robotti edellisellä tunnilla. Sano ero ääneen ennen aloittamista. Korjattu ohjelma ajetaan aina alusta loppuun."
+   },
+   "routine": "Piirrä taululle ruudukko, lippu ja tähti sekä nuolijono, jossa yksi nuoli on tahallaan väärin. Luokka ajaa ohjelman yhdessä: jokaisesta nuolesta piirretään pieni viiva. Mihin päädyttiin, ja mihin piti päästä? Kokeilkaa korjausta ja ajakaa alusta. Sitten parit piilottavat virheen omaan ohjelmaansa ja antavat sen naapurille."
+  },
+  "2:grid-coordinates": {
+   "title": "Ruudukon kieli: kirjain ja numero",
+   "objective": "Oppilas löytää ruudun kirjaimen ja numeron avulla ja nimeää sen samalla tavalla.",
+   "note": {
+    "mistake": "Kirjain etsitään riviltä ja numero sarakkeesta, tai vain toinen niistä luetaan. Ruutu B2 löytyy silti oikein, ja virhe huomataan vasta ruudussa B5.",
+    "words": "Sormet liikkeelle: ”Etsi ensin kirjain ylhäältä ja tule alas. Etsi sitten numero sivulta ja kulje oikealle. Pysähdy, kun ne kohtaavat.”",
+    "watch": "Väritettävästä ruudukosta paljastuu kuva, ja se kertoo itse, osuivatko ruudut kohdalleen. Pyydä vetämään viiva jo väritetyn tunnuksen yli. Seuraava paikka löytyy silloin helposti, vaikka ruutuja on paljon."
+   },
+   "routine": "Pelatkaa aarteenetsintää: pari piirtää kaksi ruudukkoa, joiden yläreunassa ovat kirjaimet A–F ja sivulla numerot 1–6. Kumpikin piilottaa omaansa kolme timanttia. Vuorollaan kysytään: ”Onko aarre ruudussa C4?” Tyhjään ruutuun merkitään piste, löytöön rasti. Miksi kannattaa sopia, kumpi sanotaan ensin?"
+  },
+  "2:skip-count-3-4": {
+   "title": "Lukujonot kolmen ja neljän välein",
+   "objective": "Oppilas jatkaa lukujonoa kolmen tai neljän välein ja löytää puuttuvat luvut.",
+   "note": {
+    "mistake": "Väli kasvaa tai kutistuu kesken jonon, usein kymmenen kohdalla: 24, 27, 31. Tyhjä ruutu täytetään edellisen luvun jälkeisellä luvulla.",
+    "words": "Käytä kahta naapuria: ”Mitä 9:n ja 12:n väliin jää? Paljonko pitää lisätä?” Korjaa niin, että oppilas laskee välin ääneen askel kerrallaan.",
+    "watch": "Jonot eivät ala aina alusta, ja osa jatkuu yli kolmenkymmenen. Se on hyvää harjoitusta, mutta kertotaulun ulkoa oppimiseen tarvitaan luvut 3–30 ja 4–40. Luetelkaa ne joka päivä muutaman kerran."
+   },
+   "routine": "Kävelkää lukujono: kaksi askelta kuiskaten, kolmas ääneen ja kädet yhteen. Yksi, kaksi, KOLME, neljä, viisi, KUUSI. Merkitkää ääneen sanotut luvut satatauluun rastilla ja tehkää sama neljän rytmissä toisella värillä. Millainen kuvio tauluun syntyy? Mitkä luvut saivat molemmat merkit?"
+  },
+  "3:times-tables#kolmen-kertotaulu": {
+   "title": "Kolmen kertotaulu",
+   "objective": "Oppilas osaa kolmen kertotaulun ja johtaa vaikean laskun kahden taulusta lisäämällä yhden kerran.",
+   "note": {
+    "mistake": "Laskut 7 · 3, 8 · 3 ja 9 · 3 sekoittuvat keskenään: vastaukset 21, 24 ja 27 ovat tuttuja, mutta ne menevät vääriin paikkoihin. Joskus vastaus heittää yhdellä kolmosella.",
+    "words": "Tuo tuttu lasku viereen: ”Kaksi kertaa kahdeksan on kuusitoista. Entä vielä yksi kahdeksan?” Näytä se rivinä, joka lisätään.",
+    "watch": "Onko oppilaalla keino, kun muisti ei auta? Se on tärkeämpää kuin nopeus. Kokeile kolmella laskulla päivässä ja pidä lappua laskuista, jotka jo sujuvat: lista kasvaa, ja sen näkeminen innostaa."
+   },
+   "routine": "Rakentakaa pöydälle kaksi riviä, joissa on seitsemän nappia. Paljonko? Lisätkää kolmas rivi: 14 ja 7 on 21. Siis 3 · 7. Kokeilkaa samaa kahdeksalla. Toisella tunnilla pelataan parin kanssa: heitä noppaa, kerro silmäluku kolmella ja väritä vastaus ruudukosta. Kummalla on ensin kolme vierekkäistä ruutua?"
+  },
+  "3:times-tables#neljan-kertotaulu": {
+   "title": "Neljän kertotaulu",
+   "objective": "Oppilas osaa neljän kertotaulun ja laskee sen tuplaamalla kahden taulun tuloksen.",
+   "note": {
+    "mistake": "Oppilas tuplaa vain kerran ja tarjoaa kahden taulun vastausta: 4 · 7 = 14. Tai hän tuplaa kolmesti, koska neljä tuntuu isolta luvulta.",
+    "words": "Jaa matka kahteen: ”Tupla-seitsemän on neljätoista. Se oli kaksi kertaa. Tarvitset neljä kertaa. Mitä teet vielä?”",
+    "watch": "Tuplaaminen voi kompastua yhteenlaskuun: 14 + 14 tai 18 + 18 on monelle vielä työläs. Silloin harjoitellaan sitä. Mitkä neljän taulun laskut oppilas tietää jo toisin päin, kahden ja kolmen tauluista?"
+   },
+   "routine": "Ota arkki, jossa on kaksi riviä ja kuusi pistettä kummassakin: 2 · 6 on 12. Taita paperi auki, ja alla on samanlainen puolisko: nyt rivejä on neljä, ja pisteitä 24. Tehkää oma taitettava kortti yhdestä laskusta. Toisella tunnilla kortit kiertävät, ja jokainen sanoo ensin puolikkaan, sitten koko tulon."
+  },
+  "2:math-vocabulary": {
+   "title": "Kertoja, kerrottava ja tulo: laskujen sanat",
+   "objective": "Oppilas käyttää laskujen luvuista nimiä: summa, erotus, tulo, kertoja ja kerrottava.",
+   "note": {
+    "mistake": "Summa tarkoittaa oppilaalle mitä tahansa vastausta. Tulon hän yhdistää rahaan tai tulemiseen, ja kertoja on hänestä se, joka kertoo tarinan.",
+    "words": "Kertokaa sanoista toisilleen: ”Kertoja kertoo, montako kertaa otetaan.” Käytä sanoja itse joka päivä: ”Mikä on lukujen 5 ja 2 tulo?”",
+    "watch": "Sanat ovat työkaluja, eivät lukuläksy. Oppilas saa ensin osoittaa oikean luvun ja sanoa nimen vasta sitten. Yhteenlaskussa molemmat luvut ovat yhteenlaskettavia, joten niiden järjestys taulukossa on vapaa."
+   },
+   "routine": "Kolme oppilasta seisoo rivissä ja pitää lukukortteja 3, 5 ja 15. Heidän väliinsä tulevat merkit. Muut antavat jokaiselle nimilapun: kertoja, kerrottava, tulo. Vaihda laskuksi 17 − 6 = 11: kuka tarvitsee uuden lapun, ja mikä siinä nyt lukee? Pelatkaa lopuksi muistipeliä, jossa pari on lasku ja sana."
+  },
+  "2:tables-1-to-5-and-10-mixed": {
+   "title": "Kertotaulut 1–5 ja 10 sekaisin",
+   "objective": "Oppilas laskee sekaisin kertotaulujen 1–5 ja 10 laskuja ja päättelee vaikean laskun helposta.",
+   "note": {
+    "mistake": "Nollalla ja yhdellä kertominen menee sekaisin: 0 · 3 on ”kolme” ja 8 · 1 on ”yhdeksän”. Kun taulut ovat sekaisin, oppilas käyttää myös edellisen laskun taulua.",
+    "words": "Nollasta tarina: ”Nolla laatikkoa, joissa on kolme palloa. Montako palloa sinulla on?” Muista: ”Mikä tätä lähellä oleva lasku sinulla on varmasti muistissa?”",
+    "watch": "Kertotaulut 1–5 ja 10 ovat toisen luokan tavoite, mutta kaikki eivät ole siellä samaan aikaan. Älä ota aikaa kellolla. Kirjaa, mitkä laskut jäivät ”en vielä” -pinoon, ja harjoittele niitä muutama kerrallaan."
+   },
+   "routine": "Lajitelkaa laskukortit kolmeen pinoon: tiedän heti, päättelen, en vielä. Pari valitsee keskimmäisestä pinosta kortin ja kertoo, mikä helppo lasku auttaa: 7 · 4 on 5 · 4 ja vielä 2 · 4. Toisella tunnilla pelataan kertotaulubingoa: jokainen valitsee yhdeksän tuloa, opettaja lukee laskun. Millä luvulla on eniten mahdollisuuksia tulla?"
+  },
+  "3:muldiv-word-problems": {
+   "title": "Sanallisia kertolaskuja",
+   "objective": "Oppilas löytää tarinasta yhtä suuret ryhmät, kirjoittaa kertolaskun ja vastaa kysymykseen.",
+   "note": {
+    "mistake": "Tarinan kaksi lukua lasketaan yhteen, koska niitä on kaksi. Myös luvut voivat vaihtaa tehtävää: ryhmiä on kaksi ja kaloja kolme kussakin, vaikka tarina sanoo toisin.",
+    "words": "Etsikää avainsanat yhdessä: ”Missä kohdassa sanotaan, että jokaisessa on yhtä monta? Alleviivaa sana jokaisessa.”",
+    "watch": "Kuva näyttää ryhmät valmiina, joten vastaus löytyy myös laskemalla. Peitä kuva niiltä, jotka osaavat jo, ja anna muiden käyttää sitä. Pyydä vastaukseen sana: 6 kalaa, ei pelkkä 6."
+   },
+   "routine": "Lue tarina ääneen, ja oppilaat rakentavat sen pöydälle: kolme pussia, joka pussissa viisi rusinaa. Napit käyvät rusinoista, paperinpalat pusseista. Kirjoittakaa lasku vasta, kun rakennelma on valmis. Kerro sitten tarina, jossa ryhmät ovat erisuuret: kolme pussia, joissa on kaksi, viisi ja yksi rusina. Sopiiko kertolasku?"
+  },
+  "2:share-and-group": {
+   "title": "Jaa tasan: montako kukin saa?",
+   "objective": "Oppilas jakaa esineet tasan annettuun määrään osia ja kirjoittaa siitä jakolaskun.",
+   "note": {
+    "mistake": "Kasat eivät ole yhtä suuria, koska esineitä kahmaistaan kourallinen kerrallaan. Laskussa 12 : 3 vastaukseksi kirjoitetaan kolme, sillä laatikoita on kolme.",
+    "words": "Korosta sanaa kukin: ”Montako tuli yhteen laatikkoon? Entä tähän toiseen? Pitääkö niiden olla yhtä monta?”",
+    "watch": "Piirtääkö oppilas yhden pisteen laatikkoon vuorotellen vai osaako hän jo antaa kaksi tai kolme kerralla? Jälkimmäinen on askel kohti kertotaulun käyttöä. Arkilla kaikki jaot menevät tasan."
+   },
+   "routine": "Anna ryhmälle 18 nappia ja kolme lautasta. Napit jaetaan yksi kerrallaan kiertäen, kunnes kaikki on jaettu. Montako kukin sai? Lukekaa lasku: 18 jaettuna kolmella on kuusi. Jakakaa sama määrä kahdelle ja kuudelle. Toisella tunnilla jakajia on neljä ja nappeja 13: mitä tehdään sille, joka jää yli? Lopuksi jokainen kirjoittaa yhden tasajaon laskuna vihkoon."
+  },
+  "2:share-and-group#montako-ryhmaa-tulee": {
+   "title": "Montako ryhmää tulee?",
+   "objective": "Oppilas tekee annetun kokoisia ryhmiä ja kirjoittaa jakolaskun, jonka vastaus on ryhmien määrä.",
+   "note": {
+    "mistake": "Oppilas vastaa ryhmän koolla eikä ryhmien määrällä: 12 : 4 on hänestä neljä. Hän ei erota tätä tunnin aiemmasta jakamisesta, koska lasku näyttää samalta.",
+    "words": "Lue lasku toisin: ”Montako kertaa nelonen mahtuu kahteentoista?” Osoita renkaita: ”Laske nämä. Älä sitä, mitä niissä on.”",
+    "watch": "Samalla laskulla on kaksi tarinaa. Pyydä muutamalta tarina laskuun 6 : 2: saako kaksi lasta kolme karkkia kumpikin, vai tuleeko kolme kahden karkin pussia? Molemmat ovat oikein."
+   },
+   "routine": "Luokka tekee itsestään ryhmiä: opettaja sanoo luvun kolme, ja kaikki etsivät kaksi kaveria. Montako ryhmää syntyi? Entä jos luku on neljä? Jatkakaa pöydällä: 15 nappia ryhmitellään viiden kasoihin. Verratkaa edelliseen tuntiin: silloin tiedettiin kasojen määrä, nyt tiedetään, montako kasassa on. Lopuksi jokainen kirjoittaa yhden ryhmittelyn laskuna vihkoon."
+  },
+  "3:mult-div-relationship": {
+   "title": "Kerto- ja jakolasku kuuluvat yhteen",
+   "objective": "Oppilas kirjoittaa yhdestä ruudukosta kaksi kertolaskua ja kaksi jakolaskua ja löytää puuttuvan luvun.",
+   "note": {
+    "mistake": "Perheeseen eksyy lasku 4 : 20 tai 5 : 20, koska luvut vaihtavat paikkaa kertolaskussakin. Puuttuva luku lasketaan vähentämällä: kun jokin luku kertaa 5 on 10, ruutuun tulee 5.",
+    "words": "Kysy jakolasku kertolaskuna: ”20 jaettuna viidellä. Mikä luku kertaa viisi on kaksikymmentä?” Ruudukosta: ”Mikä on kaikkien määrä? Se tulee jakolaskun alkuun.”",
+    "watch": "Haastavammalla arkilla on tuloja, jotka eivät kuulu vielä opittuihin tauluihin, kuten 63 ja 42. Niissä oppilas saa laskea ruudukon rivit. Käytä perheitä, kun opittu taulu tarvitsee kertausta."
+   },
+   "routine": "Piirrä kolmio, jonka huipussa on 24 ja alhaalla 4 ja 6. Peitä kädellä yksi kulma kerrallaan: mikä lasku kertoo puuttuvan luvun? Oppilaat tekevät itselleen viisi kolmiokorttia omista kertotauluistaan. Toisella tunnilla kortteja vaihdetaan: toinen peittää kulman, toinen sanoo luvun ja laskun, josta sen tiesi."
+  },
+  "3:muldiv-word-problems#sanallisia-jakolaskuja": {
+   "title": "Sanallisia jakolaskuja",
+   "objective": "Oppilas päättelee tarinasta, jaetaanko tasan vai tehdäänkö ryhmiä, ja ratkaisee tehtävän jakolaskulla.",
+   "note": {
+    "mistake": "Oppilas jakaa aina laatikkoihin, vaikka tarina kertoo, montako yhteen pussiin mahtuu. Vastauksen yksikkö menee silloin väärin: neljä keksiä, vaikka kysyttiin pusseja.",
+    "words": "Pyydä kertomaan, mitä kysytään: ”Haluammeko tietää, montako kukin saa, vai montako pussia tulee?” Vastaus luetaan kysymyksen sanoilla.",
+    "watch": "Ensimmäisellä arkilla on valmiit laatikot, toisella ryhmät ympyröidään itse. Tee arkit tässä järjestyksessä. Tarkistakaa vastaus kertolaskulla: neljä pussia ja kaksi helikopteria kussakin on kahdeksan."
+   },
+   "routine": "Kerro kaksi tarinaa samoista 14 keksistä. Ensimmäisessä kaksi kaveria jakaa ne tasan, toisessa joka pussiin tulee kaksi keksiä. Puoli luokkaa rakentaa ensimmäisen, puoli toisen, kaikki samoilla napeilla. Laskut ovat samat: 14 : 2. Mutta mitä seitsemän tarkoittaa kummassakin? Kävelkää katsomaan toisten pöytiä."
+  },
+  "2:choose-the-operation": {
+   "title": "Plus, miinus, kerto vai jako?",
+   "objective": "Oppilas valitsee tarinaan sopivan laskutoimituksen ja perustelee valinnan.",
+   "note": {
+    "mistake": "Merkki valitaan yhden sanan perusteella: ”joka” tarkoittaa kertomista, ”yhteensä” plussaa. Kuitenkin myös kertolaskun tarina kysyy usein, montako on yhteensä.",
+    "words": "Älä kysy merkkiä heti. Kysy ensin: ”Mitä tarinassa tapahtuu? Tuleeko lisää, lähteekö pois, onko yhtä suuria ryhmiä vai jaetaanko?”",
+    "watch": "Kertolaskun voi laskea myös yhteenlaskuna. Se on oikein, ja silloin kysytään, kumpi on lyhyempi. Haastavammalla arkilla yksi tarina vaatii kaksi laskua: huomaako oppilas sen itse, vai jääkö ensimmäinen luku vastaukseksi?"
+   },
+   "routine": "Merkitse luokan neljään nurkkaan merkit +, −, · ja :. Lue tarina, ja jokainen kävelee sen merkin luo, jolla itse laskisi. Nurkat perustelevat valintansa, ja saa vaihtaa. Toisella tunnilla parit kirjoittavat jokaiseen merkkiin yhden lyhyen tarinan, lukevat ne toiselle parille ja katsovat, valitseeko tämä saman merkin."
+  },
+  "2:equal-shares-shapes": {
+   "title": "Yhtä suuret osat ja puolikas",
+   "objective": "Oppilas erottaa yhtä suuret osat erisuurista ja värittää kuviosta puolikkaan.",
+   "note": {
+    "mistake": "Kaksi osaa riittää oppilaalle puolikkaaksi, vaikka toinen on suurempi. Arkin ympyröissä kaikki viivat lähtevät keskeltä, ja silti osat voivat olla erisuuria.",
+    "words": "Sovita osat päällekkäin: ”Peittääkö toinen toisen kokonaan?” Kun kuviota ei voi leikata, kysy: ”Kumman palan ottaisit, jos tämä olisi pitsa? Onko väliä?”",
+    "watch": "Samalla rivillä voi olla useita oikeita kuvioita. Tarkista, jatkaako oppilas etsimistä ensimmäisen jälkeen. Puolikas on puolikas myös silloin, kun väritetty puoli on oikealla tai alhaalla."
+   },
+   "routine": "Jokainen saa kolme samanlaista paperia ja taittaa ne kahtia, joka kerta eri tavalla: pitkittäin, poikittain ja kulmasta kulmaan. Leikatkaa yksi osa irti jokaisesta. Ovatko nämä kaikki puolikkaita, vaikka ne ovat erinäköisiä? Taittakaa sitten yksi paperi vinoon niin, että osat ovat erisuuret: miksi tämä ei kelpaa?"
+  },
+  "2:equal-shares-shapes#kolmasosat-ja-neljasosat": {
+   "title": "Kolmasosat ja neljäsosat",
+   "objective": "Oppilas värittää kuviosta kolmasosia ja neljäsosia ja yhdistää kuvan murtolukuun.",
+   "note": {
+    "mistake": "Murtoluku luetaan väritettyinä ja värittämättöminä osina: kun kolme osaa neljästä on väritetty, oppilas kirjoittaa 3/1. Kolmasosaksi kelpaa hänelle mikä tahansa yksi pala.",
+    "words": "Lue alhaalta ylös: ”Alempi luku kertoo, moneenko osaan kokonainen on jaettu. Ylempi luku kertoo, montako osaa on väritetty.”",
+    "watch": "Laskeeko oppilas kaikki osat vai vain valkoiset? Kun kaksi neljästä on väritetty, joku sanoo, että se on puolet. Se on hieno huomio: anna hänen näyttää se muille taitetulla nauhalla."
+   },
+   "routine": "Taittakaa paperinauha neljään yhtä suureen osaan: ensin kahtia, sitten vielä kerran. Kirjoittakaa jokaiseen osaan 1/4. Kolmasosan taittaminen on vaikeampaa: rullatkaa nauha löyhästi ja litistäkää. Toisella tunnilla nauhoista tehdään arvoituksia: pari värittää kolme neljästä osasta, ja toinen kirjoittaa murtoluvun."
+  },
+  "2:more-parts-smaller-parts": {
+   "title": "Enemmän osia, pienemmät osat",
+   "objective": "Oppilas vertaa murto-osia, kun ylempi luku on yksi, ja selittää, miksi kahdeksasosa on pienempi kuin neljäsosa.",
+   "note": {
+    "mistake": "Kahdeksasosa tuntuu suuremmalta, koska kahdeksan on enemmän kuin neljä. Juuri tätä virhettä haastavampi arkki pyytää selittämään, eikä pelkkä oikea merkki siis vielä riitä.",
+    "words": "Vie lukujen maailmasta piirakkaan: ”Mitä useampi syö, sitä pienempi pala. Onko kahdeksalla syöjällä suuremmat palat kuin neljällä?”",
+    "watch": "Vertailu toimii vain, kun kokonaiset ovat yhtä suuret. Kokeile kysyä, voiko pienen pitsan puolikas olla pienempi kuin ison neljäsosa. Kaikki eivät ole valmiita tähän, mutta moni haluaa väitellä siitä."
+   },
+   "routine": "Leikatkaa neljä yhtä pitkää nauhaa. Yksi jää kokonaiseksi, muut taitetaan kahteen, neljään ja kahdeksaan osaan. Asettakaa ne allekkain ja etsikää yhden osan pituus jokaisesta. Kerro sitten: ”Saat yhden palan samaa mustikkapiirakkaa. Otatko kahdeksasosan vai neljäsosan?” Jokainen näyttää valintansa nauhasta."
+  },
+  "2:fraction-of-a-set": {
+   "title": "Osa joukosta",
+   "objective": "Oppilas jakaa joukon yhtä suuriin osiin ja kertoo, montako on puolet, kolmasosa tai neljäsosa.",
+   "note": {
+    "mistake": "Neljäsosa ymmärretään neljäksi: kahdeksasta kuvasta ympyröidään neljä. Jotkut ympyröivät aina yhden kuvan, koska murtoluvun ylempi luku on yksi.",
+    "words": "Muuta se jakamiseksi: ”Jaa kahdeksan kuvaa neljälle. Montako yksi saa? Se on neljäsosa.” Kynä piirtää rajat ryhmien väliin.",
+    "watch": "Kuka huomaa itse, että neljäsosa kahdestatoista on 12 : 4? Haastavammalla arkilla ylempi luku on myös kaksi tai kolme: jaa ensin ryhmiin, ota sitten niin monta ryhmää. Oikeat ympyröinnit voivat näyttää erilaisilta, kunhan määrä täsmää."
+   },
+   "routine": "Kaksitoista oppilasta tulee eteen. Pyydä heistä puolet istumaan: montako jäi? Kokeilkaa samaa neljäsosalla: rivi jakautuu neljään yhtä suureen ryhmään, ja yksi ryhmä nostaa kätensä. Jatkakaa pöydillä napeilla: ota kolmasosa kuudesta, yhdeksästä ja viidestätoista."
+  },
+  "1:time-set-hands#viisarit-vartit-ja-viiden-minuutin-valit": {
+   "title": "Viisarit: vartit ja viiden minuutin välit",
+   "objective": "Oppilas piirtää kellotauluun tunti- ja minuuttiviisarin viiden minuutin tarkkuudella.",
+   "note": {
+    "mistake": "Tuntiviisari piirretään täsmälleen numeron kohdalle, vaikka kello on varttia vaille. Viisarit vaihtavat pituutta, ja 8.15 muuttuu aivan toiseksi ajaksi.",
+    "words": "Kuljeta minuuttiviisaria hitaasti opetuskellossa: ”Seuraa samalla tuntiviisaria. Liikkuuko se? Onko se 45 minuutin kohdalla jo lähellä seuraavaa numeroa?”",
+    "watch": "Kellonaika kirjoitetaan suomeksi pisteellä, 7.45. Digitaalisessa kellossa samassa kohdassa on kaksoispiste: kerro, että aika on sama. Viiden minuutin arkin haastavammasta versiosta puuttuvat kellotaulun numerot, joten aloittakaa kahdestatoista ja kolmesta."
+   },
+   "routine": "Asettukaa pihalla kellotauluksi: kaksitoista oppilasta seisoo ringissä ja pitää numerokortteja. Pitkä hyppynaru on minuuttiviisari, lyhyt tuntiviisari. Opettaja sanoo ajan, ja kaksi oppilasta vie narut paikoilleen. Kiertäkää koko rinki minuuttiviisarin perässä ja laskekaa viiden välein. Missä tuntiviisari on, kun kello on 2.45?"
+  },
+  "2:time-5-min-quarter": {
+   "title": "Varttia vaille, vartti yli ja muut ajat",
+   "objective": "Oppilas lukee kellotaululta ajan viiden minuutin tarkkuudella ja sanoo sen myös sanoilla vartti yli ja varttia vaille.",
+   "note": {
+    "mistake": "Varttia vaille yhdeksän luetaan ajaksi 9.45, koska yhdeksän kuuluu lauseeseen. Numero, jota minuuttiviisari osoittaa, luetaan minuutteina: neljän kohdalla on hänestä neljä yli.",
+    "words": "Kysy, mitä kohti ollaan menossa: ”Onko kello jo yhdeksän? Paljonko siihen puuttuu?” Minuuteista: ”Laske viiden välein kahdestatoista tähän asti.”",
+    "watch": "Suomessa puoli kolme on 2.30, ei 3.30. Pyydä oppilasta sanomaan arkin ajat myös puhekielellä. Arkin ”Paljonko kello on?” haastavammalla kellotaululla ei ole numeroita, ja silloin näkyy, lukeeko oppilas viisarien asentoa vai pelkkiä numeroita."
+   },
+   "routine": "Taita paperilautanen neljään osaan ja leikkaa se kelloksi. Jokainen neljännes on vartti. Sanokaa aikoja kahdella tavalla: 4.45 ja varttia vaille viisi. Toisella tunnilla tehdään aikaparit korteista: toisessa on kellotaulu, toisessa lause ”kymmentä yli viisi”. Parit etsivät toisensa liikkumalla ja asettuvat riviin aamusta iltaan."
+  },
+  "3:time-12-24": {
+   "title": "Kello 8 vai 20? Aamun ja illan ajat",
+   "objective": "Oppilas muuttaa iltapäivän ja illan kellonajat 24 tunnin muotoon ja takaisin.",
+   "note": {
+    "mistake": "Oppilas lisää kaksitoista myös aamun aikoihin, tai hän vähentää kymmenen: 16.30 on hänestä puoli seitsemän illalla. Kello 7.30 illalla jää muotoon 7.30.",
+    "words": "Aloita vuorokaudenajasta: ”Onko se ennen puoltapäivää vai sen jälkeen? Jos jälkeen, mitä tapahtuu kellolle kahdentoista jälkeen: kolmetoista, neljätoista…”",
+    "watch": "Osa ajoista voi olla oppilaille vieraita, sillä arjessa puhutaan kolmesta eikä viidestätoista. Kysy, missä he näkevät ajan 15.00. Merkitkää omaan lukujärjestykseen koulupäivän päättyminen molemmilla tavoilla."
+   },
+   "routine": "Piirtäkää taululle vuorokausi pitkänä janana, jossa on luvut 0–24. Jokainen kiinnittää siihen lapun: herään, syön koulussa, harrastan, menen nukkumaan. Mitä kaikkea tapahtuu kello 8 ja mitä kello 20? Etsikää sitten bussiaikataulusta kolme aikaa ja sanokaa ne niin kuin arjessa puhutaan. Muuttakaa yhdessä vielä kolme aikaa: 3 iltapäivällä, 6 illalla ja puoli yhdeksän illalla."
+  },
+  "2:calendar": {
+   "title": "Kalenterin lukeminen",
+   "objective": "Oppilas etsii kalenterista viikonpäivän ja päivämäärän ja laskee, mikä päivä on viikon päästä.",
+   "note": {
+    "mistake": "Viikon päästä oleva päivä haetaan seitsemän ruutua oikealle, ja laskeminen katkeaa rivin loppuun. Lähtöpäivä lasketaan mukaan, jolloin tulos on päivän pielessä.",
+    "words": "Näytä sarake: ”Kaikki nämä ovat torstaita. Mitä tapahtuu, kun menet yhden rivin alaspäin?” Lukekaa päivämäärät ääneen: 8, 15, 22.",
+    "watch": "Ensimmäisellä perusarkilla kuukausi alkaa maanantaina, toisella vasta lauantaina. Useimmat kuukaudet alkavat kesken viikon, ja silloin tyhjät ruudut alussa hämmentävät. Käyttääkö oppilas sarakkeita vai laskeeko hän päiviä yksitellen? Sarakkeessa luku kasvaa aina seitsemällä."
+   },
+   "routine": "Ottakaa esiin luokan oikea kalenteri ja tämä kuukausi. Merkitkää syntymäpäivät, retki ja kirjastopäivä. Kysy: montako yötä retkeen on, mikä viikonpäivä on kuukauden viimeinen päivä? Pari kirjoittaa kaksi omaa kysymystä lapuille, ja laput kiertävät luokassa kalenterin kanssa."
+  },
+  "3:elapsed-duration": {
+   "title": "Kuinka kauan se kestää?",
+   "objective": "Oppilas laskee ajan kulumisen kahden kellonajan välillä hyppäämällä ensin seuraavaan tasatuntiin.",
+   "note": {
+    "mistake": "Kellonajat vähennetään toisistaan niin kuin tavalliset luvut: 9.40–10.25 on ”85”. Oppilas unohtaa, että tunnissa on kuusikymmentä minuuttia eikä sata.",
+    "words": "Pysähdy tasatuntiin: ”Paljonko on 9.40:stä kymmeneen? Entä kymmenestä eteenpäin?” Kirjoita minuutit hyppyjen päälle ja laske ne yhteen.",
+    "watch": "Helpommalla arkilla lasketaan minuuttiviisarin hyppyjä kellotaululta. Haastavammalla kuljetaan taaksepäin ja yli tunnin. Se sopii oppilaalle, jolle eteenpäin laskeminen on jo helppoa. Anna oman jananpiirtämisen jatkua."
+   },
+   "routine": "Mitatkaa päivän aikana kolme asiaa: välitunti, ruokailu ja yksi oppitunti. Kirjoittakaa taululle alkamisaika ja päättymisaika. Piirtäkää jokaisesta jana ja kaksi hyppyä: ensin tasatuntiin, sitten loppuun. Mikä kesti pisimpään, ja vastasiko se sitä, miltä tuntui?"
+  },
+  "2:read-build-3-digit": {
+   "title": "Sadat, kymmenet ja ykköset",
+   "objective": "Oppilas rakentaa ja lukee kolminumeroisen luvun satoina, kymmeninä ja ykkösinä.",
+   "note": {
+    "mistake": "Luku kirjoitetaan niin kuin se kuullaan: kaksisataakolmekymmentäviisi on 200305. Tyhjä paikka jätetään pois, jolloin 407 on 47.",
+    "words": "Paikka kerrallaan: ”Montako sataa? Montako kymmentä niiden lisäksi? Montako ykköstä?” Tyhjästä: ”Mitä kirjoitat, jos kymmeniä ei ole yhtään?”",
+    "watch": "Kaikki saavat saman arkin, koska tämä on ensimmäinen kurkistus sataa suurempiin lukuihin. Kuka tarvitsee palikat, rakentaa ensin. Lukua luettaessa sadat, kymmenet ja ykköset sanotaan yhteen: kaksisataakolmekymmentäviisi."
+   },
+   "routine": "Tehkää sata yhdessä: kymmenen kymmenen tikun nippua sidotaan yhdeksi isoksi. Montako tikkua se on? Rakentakaa sadan ruudun levyistä, sauvoista ja kuutioista luku 235. Toisella tunnilla parit heittävät noppaa kolme kertaa ja sijoittavat numerot satojen, kymmenten ja ykkösten paikalle. Kumpi saa suuremman luvun, ja mihin kuutonen kannatti panna?"
+  },
+  "2:expanded-form-digit-value": {
+   "title": "Hajota ja kokoa luku",
+   "objective": "Oppilas hajottaa luvun satoihin, kymmeniin ja ykkösiin ja kokoaa sen takaisin.",
+   "note": {
+    "mistake": "Numeron arvo jää huomaamatta: 672 on oppilaasta 6 + 7 + 2. Haastavammalla arkilla osat ovat sekaisin, ja 7 + 500 + 80 kirjoitetaan 758.",
+    "words": "Osoita numeroa: ”Onko tämä seitsemän vai seitsemänkymmentä?” Kokoamisesta: ”Mikä osa kertoo sadat? Kirjoita se ensin paikalleen.”",
+    "watch": "Helpompi arkki tekee saman kaksinumeroisilla luvuilla, ja se on hyvä paikka tarkistaa perusta. Jos jokin osa puuttuu, kuten haastavamman arkin laskussa 50 + 600, kirjoittaako oppilas ykkösten paikalle nollan?"
+   },
+   "routine": "Tee paperista kolmen levyisiä kortteja: 600, 70 ja 2. Kun ne asetetaan päällekkäin oikeat reunat tasan, näkyy 672. Vetäkää kortit erilleen: missä nollat olivat piilossa? Parit rakentavat luvun kaverin sanelemista osista, myös silloin, kun osat sanotaan väärässä järjestyksessä."
+  },
+  "2:compare-order-3-digit": {
+   "title": "Vertaa ja järjestä lukuja tuhanteen asti",
+   "objective": "Oppilas vertaa kolminumeroisia lukuja satojen, kymmenten ja ykkösten mukaan ja järjestää neljä lukua.",
+   "note": {
+    "mistake": "Vertailu alkaa väärästä päästä: 269 on oppilaasta suurempi kuin 371, koska lopussa on yhdeksän. Järjestettäessä unohtuu, että ykkönen tarkoittaa pienintä.",
+    "words": "Ohjaa vasemmalta oikealle: ”Vertaa ensin satoja. Ovatko ne yhtä suuret? Silloin katsotaan kymmeniä.” Merkistä: ”Kärki osoittaa pienempään.”",
+    "watch": "Yhdessä parissa luvut ovat samat, ja oikea merkki on =. Moni valitsee sen vasta viimeisenä. Parit 157 ja 188 sekä 880 ja 854 vaativat jo kymmenten vertailua: pyydä perustelu juuri niistä."
+   },
+   "routine": "Neljä oppilasta saa luvut 386, 652, 217 ja 843 ja asettuu riviin pienimmästä suurimpaan puhumatta. Luokka tarkistaa. Vaihda sitten lukuihin 450, 405, 540 ja 504: nyt sadat eivät riitä. Mitä katsotaan seuraavaksi? Lopuksi jokainen keksii luvun, joka mahtuu kahden kaverin väliin."
+  },
+  "2:hundred-more-less": {
+   "title": "Sata enemmän, sata vähemmän",
+   "objective": "Oppilas sanoo luvun, joka on sata enemmän tai sata vähemmän, ja huomaa, mikä numero muuttuu.",
+   "note": {
+    "mistake": "Sadan sijasta lisätään kymmenen: 358 + 100 on 368. Haastavammalla arkilla vaikeimpia ovat luvut 107 ja 198, koska sadan vähentäminen vie sadat kokonaan pois.",
+    "words": "Peitä kymmenet ja ykköset kahdella sormella: ”Montako sataa tässä on? Montako niitä on, kun saat yhden lisää? Nosta sormet pois ja lue luku.”",
+    "watch": "Kun haastavammalla arkilla 107:stä otetaan sata, jäljelle jää 7, ei 007. Miettikää yhdessä, miksi nollat jäävät kirjoittamatta. Lopuksi voi kysyä luvusta 900: mikä on sata enemmän? Siitä tulee tuhat."
+   },
+   "routine": "Rakentakaa satalevyistä, sauvoista ja kuutioista luku 358. Yksi oppilas lisää levyn, toinen ottaa kaksi pois, ja muut kirjoittavat joka kerta uuden luvun allekkain vihkoon. Ympyröikää numero, joka vaihtui. Ennustakaa: mitä tapahtuu, jos levyn sijasta lisätään sauva? Kokeilkaa ja verratkaa."
+  },
+  "2:estimate-lengths": {
+   "title": "Metri ja senttimetri: arvioi ja mittaa",
+   "objective": "Oppilas arvioi pituuden ennen mittaamista, mittaa sen senttimetreinä ja tietää, että metri on sata senttimetriä.",
+   "note": {
+    "mistake": "Mittaaminen aloitetaan viivaimen reunasta tai ykkösestä eikä nollasta. Muunnoksessa 1 m 5 cm kirjoitetaan 15 cm, koska luvut liitetään peräkkäin.",
+    "words": "Ennen mittaamista: ”Mihin kohtaan esineen alku tulee? Näytä nolla.” Muunnoksesta: ”Yksi metri on sata senttiä. Sata ja viisi, paljonko se on?”",
+    "watch": "Arvio saa mennä pieleen, eikä sitä korjata jälkikäteen. Tulosta arkki täydessä koossa, muuten nauhojen mitat eivät täsmää. Viivaimessa voi olla tyhjää ennen nollaa: tarkistakaa omat viivaimet."
+   },
+   "routine": "Leikatkaa narusta metrin pätkä jokaiselle parille. Etsikää luokasta kolme asiaa, jotka ovat naruun verrattuna yhtä pitkiä, lyhyempiä ja pidempiä. Toisella tunnilla tehdään mittaustaulukko: esine, arvio, mitta. Aloittakaa pulpetin leveydestä ja omasta kyynärvarresta. Osuivatko viimeiset arviot lähemmäs kuin ensimmäiset?"
+  },
+  "2:compare-lengths": {
+   "title": "Sanallisia tehtäviä pituuksista",
+   "objective": "Oppilas ratkaisee pituuksiin liittyviä sanallisia tehtäviä palkkimallin avulla ja merkitsee vastaukseen yksikön.",
+   "note": {
+    "mistake": "Pidemmän pituus ja ero vaihtuvat. Haastavammalla arkilla ”13 cm pidempi” luetaan huivin koko pituudeksi. Vastauksesta jää yksikkö pois, vaikka tehtävissä on sekä metrejä että senttimetrejä.",
+    "words": "Piirtäkää ennen laskua: ”Kumpi on pidempi, vihreä vai keltainen? Mihin kohtaan mallia kysymysmerkki tulee?” Lopuksi: ”30 mitä?”",
+    "watch": "Järki mukaan: voiko kaulahuivi olla 99 metriä? Pyydä oppilasta sanomaan vastaus kokonaisena lauseena, jolloin mahdottomat pituudet paljastuvat hänelle itselleen."
+   },
+   "routine": "Pari ottaa kaksi kaulahuivia tai narua ja levittää ne vierekkäin lattialle, päät tasan. Mitatkaa molemmat ja laskekaa ero, sitten mitatkaa ero suoraan. Saatteko saman? Piirtäkää sama kahtena palkkina ja kirjoittakaa mitat niihin. Mikä muuttuu, jos narut solmitaan peräkkäin?"
+  },
+  "2:mass-grams": {
+   "title": "Kilogramma: punnitse ja vertaa",
+   "objective": "Oppilas vertaa esineiden painoa, lukee vaa’asta kilogrammat ja arvioi, painaako esine alle vai yli kilon.",
+   "note": {
+    "mistake": "Iso esine arvioidaan aina painavammaksi: ilmapallo voittaa kiven. Helpomman arkin vaakakuvassa ylempi kuppi näyttää oppilaasta voittajalta, koska se on korkealla.",
+    "words": "Anna käsien olla vaaka: ”Kumpi käsi painuu alas? Siinä on painavampi.” Punnuksista: ”Molemmilla puolilla on yhtä paljon. Laske tämän puolen punnukset.”",
+    "watch": "Arjessa puhutaan painosta, ja kilogrammasta sanotaan kilo. Mainitse molemmat sanat. Haastavamman arkin päättelytehtävässä koiran ja kanin paino lasketaan kissasta: lukeeko oppilas vihjeen loppuun asti?"
+   },
+   "routine": "Tuo luokkaan litran maitotölkki tai kilon sokeripaketti: siinä on noin yksi kilo. Jokainen pitää sitä toisessa kädessä ja reppuaan, kirjaa tai kenkää toisessa. Kumpi on painavampi? Lajitelkaa esineet kolmeen kasaan: alle kilon, noin kilon, yli kilon. Tarkistakaa vaa’alla ne, joista ette olleet yhtä mieltä."
+  },
+  "2:mass-grams#gramma-lue-vaaka": {
+   "title": "Gramma: lue vaaka",
+   "objective": "Oppilas laskee punnuksista, montako grammaa esine painaa, ja tietää, että kilo on tuhat grammaa.",
+   "note": {
+    "mistake": "Punnuksista lasketaan kappaleet: kaksi punnusta on ”2 g”. Kun mukana on 50, summa 200 + 50 muuttuu luvuksi 700, koska viitonen lisätään satoihin.",
+    "words": "Aloita suurimmasta: ”Kaksisataa. Entä tämä mukaan? Ja vielä viisikymmentä?” Merkitse laskettu punnus viivalla.",
+    "watch": "Haastavammalla arkilla punnuksia on useita, ja summa nousee yli kahdeksansadan. Kuvien painot ovat keksittyjä: jos joku huomaa, ettei päärynä oikeasti paina niin paljon, punnitkaa oikea."
+   },
+   "routine": "Kokeilkaa keittiövaakaa. Mikä painaa noin 10 grammaa, mikä 100, mikä 500? Ryhmä punnitsee kynän, omenan ja penaalin ja kirjoittaa ensin arvionsa. Laskekaa sadan gramman punnuksia: 100, 200, 300… Kymmenen niitä on tuhat grammaa eli yksi kilo. Rakentakaa sitten muovailuvahasta pallo, jonka pitäisi painaa tasan 100 grammaa, ja korjatkaa sitä, kunnes vaaka on samaa mieltä."
+  },
+  "2:read-jugs": {
+   "title": "Desilitra: lue mitta-astia",
+   "objective": "Oppilas lukee mitta-astiasta desilitrat, myös silloin, kun kaikkia lukuja ei ole merkitty.",
+   "note": {
+    "mistake": "Merkitsemätön viiva luetaan lähimmäksi luvuksi: vesi on 6:n ja 8:n välissä, ja oppilas vastaa kuusi. Hän olettaa myös, että jokainen viiva on yksi, vaikka asteikko vaihtuu.",
+    "words": "Tutkikaa asteikko ennen vettä: ”Tästä tähän on kaksi desilitraa. Välissä on yksi viiva. Mikä luku siinä on?”",
+    "watch": "Haastavammalla arkilla asteikko on 5, 10, 15 ja 20: välejä on enemmän, ja ne pitää laskea. Pyydä näyttämään sormella veden pinta ja vasta sitten luku. Lukusuoran taito siirtyy tässä pystyasentoon."
+   },
+   "routine": "Ottakaa läpinäkyvä litran mitta, desilitran mitta ja vettä. Kaadetaan desilitra kerrallaan, ja luokka lukee joka kerta, mihin vesi yltää. Kokeilkaa myös niin, että silmä on veden pinnan yläpuolella: näyttääkö luku samalta? Yksi pari kaataa piilossa jonkin määrän, ja muut lukevat sen."
+  },
+  "2:litre-and-decilitre": {
+   "title": "Litra ja desilitra keittiössä",
+   "objective": "Oppilas tietää, että litrassa on kymmenen desilitraa, ja muuntaa, vertaa ja laskee määriä.",
+   "note": {
+    "mistake": "Muunnoksessa 38 dl oppilas kirjoittaa 38 litraa tai jakaa numerot väärin päin, 8 l 3 dl. Vertailussa hän katsoo vain lukua: 13 dl on enemmän kuin 1 l, siis 4 dl on enemmän kuin 3 l.",
+    "words": "Kaada ajatuksissa: ”Kymmenen desilitraa täyttää yhden litran. Montako täyttä litraa saat 38 desilitrasta? Mitä jää yli?”",
+    "watch": "Muunnos on tuttua kymmeniin jakamista: 38 on kolme kymmentä ja kahdeksan. Yhdistääkö oppilas nämä? Haastavamman arkin pannukakkulista on lyhennetty laskutehtävää varten, eikä sillä vielä leivota."
+   },
+   "routine": "Leikkikää keittiötä: resepti sanoo 6 dl maitoa ja 3 dl jauhoja, ja mittana on vain desilitran mitta. Käyttäkää vettä ja riisiä. Kuinka monta kertaa kaadetaan? Toisella tunnilla ryhmä tekee reseptin kaksinkertaisena paperilla ja miettii, riittääkö yksi litran tölkki. Pyyhi pöydät, vesi on liukasta."
+  },
+  "2:choose-units": {
+   "title": "Mikä yksikkö sopii?",
+   "objective": "Oppilas valitsee mitattavaan asiaan järkevän yksikön: cm tai m, g tai kg, dl tai l.",
+   "note": {
+    "mistake": "Valinta tehdään sanan eikä asian mukaan: hiiri on eläin, joten kilo kelpaa. Oppilas ei myöskään huomaa, mitataanko pituutta vai painoa, vaan ympyröi tutumman lyhenteen.",
+    "words": "Lue vaihtoehdot ensin: ”Mitataanko tässä pituutta, painoa vai sitä, paljonko mahtuu?” Sitten vertailu: ”Onko se raskaampi kuin maitolitra?”",
+    "watch": "Yksiköt opitaan tutuista malleista: pikkusormi on noin sentin levyinen, ovi noin kaksi metriä korkea, maitolitra noin kilon. Kysy, mihin malliin oppilas vertasi. Perustelu ratkaisee enemmän kuin ympyrä. Desilitra ja litra ovat vain haastavammalla arkilla; helpommalla valitaan senttimetrin ja metrin väliltä."
+   },
+   "routine": "Teippaa lattialle kuusi ympyrää ja merkitse ne lapuilla: cm, m, g, kg, dl ja l. Opettaja näyttää tai nimeää asian, kuten oven korkeuden, appelsiinin painon tai lusikan pituuden, ja oppilaat kävelevät sopivaan ympyrään. Aina ei ole yhtä mieltä: kumpi puoli keksii paremman perustelun? Lopuksi jokainen keksii ympyräänsä yhden asian lisää."
+  },
+  "2:shopping-money#maksa-tasarahalla-ja-laske-ostokset": {
+   "title": "Maksa tasarahalla ja laske ostokset",
+   "objective": "Oppilas maksaa hinnan tasan kolikoilla ja laskee kahden ostoksen yhteishinnan.",
+   "note": {
+    "mistake": "Kolikot lasketaan kappaleina: neljä kolikkoa on neljä senttiä. Koko hämää, sillä oppilas pitää suurempaa kolikkoa arvokkaampana. Osa ympyröi kaikki kolikot, vaikka hinta tuli jo täyteen.",
+    "words": "Aloittakaa suurimmasta: ”Viisikymmentä. Mitä tarvitset vielä?” Kun summa on koossa, sano: ”Pysähdy. Mitkä kolikot jäävät kukkaroon?”",
+    "watch": "Oikeita tapoja on monta, joten laske oppilaan omat kolikot äläkä vertaa malliin. Euro ja viisi senttiä on 105 senttiä: huomaako hän, että kaksi viidenkymmenen sentin kolikkoa on tasan euro?"
+   },
+   "routine": "Perustakaa pöydälle kirpputori: hintalaput 15, 20, 25 ja 45 senttiä. Leikkirahassa on 5, 10, 20 ja 50 sentin kolikoita. Ostaja valitsee kaksi tavaraa, laskee hinnan ja maksaa tasan. Voiko saman maksaa toisella tavalla? Kirjatkaa vihkoon kaikki tavat, joilla 35 senttiä saa kokoon."
+  },
+  "2:shopping-money#riittaako-raha-paljonko-saa-takaisin": {
+   "title": "Riittääkö raha? Paljonko saa takaisin?",
+   "objective": "Oppilas päättää, riittääkö raha ostoksiin, ja laskee, paljonko rahaa saa takaisin.",
+   "note": {
+    "mistake": "Vaihtoraha ja hinta sekoittuvat: tavara maksaa 40, joten oppilas vastaa, että takaisin saa 40. Kysymykseen riittääkö raha vastataan arvaamalla, ja yhteishinta jää laskematta.",
+    "words": "Käy kauppa läpi: ”Annoit viisikymmentä. Tavara maksoi kaksikymmentäviisi. Saako kassa pitää loput?” Riittämisestä: ”Laske ensin, mitä nämä maksavat yhdessä.”",
+    "watch": "Laskeeko oppilas eteenpäin hinnasta maksettuun rahaan vai vähentääkö hän? Molemmat vievät perille. Hinnat ovat leikkiä: jos joku huomaa, ettei kukaan myy hevosta kahdellakymmenellä sentillä, hän on oikeassa."
+   },
+   "routine": "Jatkakaa kirpputoria, mutta nyt jokaisella on vain yksi 50 sentin kolikko. Ennen kassaa pitää sanoa ääneen, riittääkö raha. Myyjä antaa vaihtorahan laskemalla hinnasta eteenpäin: ”kaksikymmentäviisi, kolmekymmentä, viisikymmentä”. Vaihtakaa osia, kun kolme asiakasta on palveltu."
+  },
+  "2:shopping-money#setelit-ja-vaihtoraha": {
+   "title": "Setelit ja vaihtoraha",
+   "objective": "Oppilas laskee seteleiden ja kolikoiden summan ja vaihtorahan kokonaisilla euroilla 50 euroon asti.",
+   "note": {
+    "mistake": "Laskussa 50 − 38 saadaan 22, koska kymmenet täydennetään viiteenkymmeneen ja ykköset vielä erikseen kymmeneen. Kahden tavaran tehtävässä vähennetään vain toinen hinta.",
+    "words": "Kulje hinnasta ylöspäin: ”Kolmekymmentäkahdeksan ja kaksi on neljäkymmentä. Paljonko vielä viiteenkymmeneen?” Tarkistus: ”Hinta ja vaihtoraha yhteensä. Paljonko?”",
+    "watch": "Tuttu taito kahdessa paikassa: täydentäminen kymmeneen ja kymmenestä eteenpäin. Haastavammalla arkilla maksetaan mahdollisimman harvalla setelillä. Useampi seteli ei ole virhe summassa, joten kysy, voiko niitä vaihtaa isompaan."
+   },
+   "routine": "Tehkää paperista setelit 5, 10, 20 ja 50 euroa. Myyjällä on kuva potkulaudasta, hinta 25 €. Ostaja maksaa viidelläkymmenellä, ja vaihtoraha lasketaan pöytään ääneen: ”viisi tekee kolmekymmentä, kaksikymmentä tekee viisikymmentä”. Toisella tunnilla ostetaan kaksi tavaraa samalla setelillä. Mitä kannattaa laskea ensin?"
+  },
+  "2:convert-money-time-units": {
+   "title": "Eurot ja sentit, tunnit ja minuutit",
+   "objective": "Oppilas muuntaa eurot senteiksi ja tunnit minuuteiksi ja muistaa, että vaihtoluvut ovat sata ja kuusikymmentä.",
+   "note": {
+    "mistake": "Sata tulee myös aikaan: 3 h 20 min on oppilaasta 320 minuuttia. Rahassa puuttuva nolla katoaa, ja 3 € 5 snt muuttuu 35 sentiksi.",
+    "words": "Kysy joka tehtävän alussa: ”Onko tämä rahaa vai aikaa? Montako pientä on yhdessä isossa?” Tunneista: ”60, ja toinen tunti lisää, 120.”",
+    "watch": "Tehkää raha ja aika erikseen, ja vasta lopuksi sekaisin. Kertokaa ennen arkkia, että vuorokaudessa on 24 tuntia: arkeilla on myös vuorokausi. Neljä tuntia minuutteina vaatii jo laskua 60 + 60 + 60 + 60: anna käyttää paperia."
+   },
+   "routine": "Tee kaksi purkkia: toiseen kerätään sata senttiä, toiseen kuusikymmentä minuuttia merkkaavaa helmeä. Kun purkki on täynnä, siitä saa yhden euron tai yhden tunnin lapun. Vetäkää kortteja, kuten 360 snt ja 100 min: montako täyttä purkkia, paljonko jää yli? Miettikää, kumpi muunnos muistuttaa metrejä ja senttimetrejä."
+  },
+  "2:find-differences": {
+   "title": "Etsi virheet ja kerro, mikä on erilaista",
+   "objective": "Oppilas vertaa kahta kuvaa järjestelmällisesti ja kirjoittaa eroista selviä lauseita.",
+   "note": {
+    "mistake": "Katse hyppii kuvasta toiseen, ja kolmen löydön jälkeen etsiminen lopahtaa. Lauseeksi kirjoitetaan pelkkä sana aurinko, eikä lukija tiedä, mitä sille tapahtui.",
+    "words": "Anna katseelle reitti: ”Tutki ensin taivas vasemmalta oikealle, sitten maa.” Lauseesta: ”Mikä? Mitä sille on tapahtunut?”",
+    "watch": "Arkilla on kaksi kuvaparia, ja kummassakin on viisi eroa. Onko oppilaalla tapa pitää kirjaa löydöistä? Kirjoitusarkilla sanat ovat valmiina laatikoissa: verbi ja substantiivi yhdistetään lauseeksi kuvasta 2."
+   },
+   "routine": "Laita tarjottimelle kymmenen esinettä. Luokka katsoo sitä puoli minuuttia, sulkee silmänsä, ja sinä siirrät, käännät tai poistat kolme. Mikä muuttui? Kertokaa se niin tarkasti, ettei kukaan voi erehtyä: ei ”sakset”, vaan ”sakset ovat kääntyneet”. Seuraavaksi pari järjestää tarjottimen toiselle parille."
+  },
+  "2:logic-grid": {
+   "title": "Kolme vihjettä, yksi vastaus",
+   "objective": "Oppilas merkitsee vihjeet ruudukkoon ja päättelee poissulkemalla, kenellä on mikäkin.",
+   "note": {
+    "mistake": "Kun oppilas on löytänyt varman parin, hän ei merkitse V:tä saman rivin ja sarakkeen muihin ruutuihin. Hän jää odottamaan lisää vihjeitä, vaikka vastaus on jo näkyvissä.",
+    "words": "Jokaisen O:n jälkeen: ”Voiko kenelläkään muulla olla koira? Voiko Eelillä olla vielä jokin toinen eläin? Merkitse niihin V.”",
+    "watch": "Arkilla O tarkoittaa oikein ja V väärin. Kerro se oppilaille ja käytä samoja kirjaimia myös taululla. Pyydä vastaukseen perustelu, joka alkaa sanalla koska."
+   },
+   "routine": "Kolme oppilasta seisoo edessä, ja jokaisella on selän takana eri esine: pallo, kirja tai kynä. Anna vihjeitä: ”Leolla ei ole palloa. Sofialla on kynä.” Luokka täyttää taululle ruudukon: V siihen, mikä ei käy, ja O siihen, mikä on varmaa. Milloin viimeinen vastaus selviää ilman vihjettä?"
+  },
+  "2:logic-grid#kylla-ei-vai-jompikumpi": {
+   "title": "Kyllä, ei vai jompikumpi?",
+   "objective": "Oppilas tulkitsee kyllä-, ei- ja jompikumpi-vihjeitä ja tarkistaa väitteitä valmiista ruudukosta.",
+   "note": {
+    "mistake": "Vihje ”omena tai kiivi” luetaan niin, että molemmat ovat totta. Oppilas merkitsee kaksi O:ta, vaikka vihjeen hyöty on siinä, että kolmas vaihtoehto karsiutuu.",
+    "words": "Kysy, mitä vihje poistaa: ”Jos Leolla on omena tai kiivi, mitä hänellä ei varmasti ole? Merkitse siihen V.”",
+    "watch": "Totta vai tarua -arkilla ruudukko on jo ratkaistu, ja sitä vain luetaan. Kieltolauseet ovat vaikeimpia: ”Onnilla ei ole norsua” on totta, kun ruudussa on V. Lukekaa yksi sellainen yhdessä."
+   },
+   "routine": "Piilota nappi yhteen kolmesta mukista: punaiseen, siniseen tai keltaiseen. Anna vihje: ”Se on punaisessa tai sinisessä.” Minkä mukin voi heti kääntää nurin? Harjoitelkaa kolmella vihjeellä ja pyytäkää sitten oppilaita keksimään omia. Lopuksi luette väitteen, ja luokka vastaa peukalolla: totta vai tarua?"
+  },
+  "2:find-all-combinations": {
+   "title": "Pipot ja kintaat: löydä kaikki tavat",
+   "objective": "Oppilas etsii kaikki yhdistelmät järjestyksessä ja perustelee, ettei yhtään puutu.",
+   "note": {
+    "mistake": "Yhdistelmiä keksitään sieltä täältä, ja sama asu tulee kahteen kertaan. Jäätelöissä päärynä ja omena lasketaan eri vaihtoehdoksi kuin omena ja päärynä.",
+    "words": "Pidä yksi paikallaan: ”Ota ruskea pipo ja käytä kaikki kintaat sen kanssa. Vasta sitten vaihda pipo.” Lopuksi: ”Mistä tiedät, että kaikki ovat tässä?”",
+    "watch": "Tyhjäksi jäävä ruutu ei ole vihje siitä, että jotain puuttuu, ja se kannattaa sanoa etukäteen. Haastavammalla arkilla on kolme vaatetta, ja määrä kirjoitetaan myös kertolaskuna."
+   },
+   "routine": "Hae naulakosta kolme pipoa ja kahdet kintaat. Montako erilaista asua niistä saa? Asetelkaa ne pöydälle pareiksi ja piirtäkää jokainen asu taululle. Ensin satunnaisesti, sitten niin, että pipo pysyy samana ja kintaat vaihtuvat. Kummalla tavalla on helpompi olla varma, että kaikki löytyivät?"
+  },
+  "2:guess-and-check": {
+   "title": "Arvaa, kokeile ja korjaa",
+   "objective": "Oppilas tekee arvauksen, tarkistaa sen tehtävän tiedoilla ja päättää, mihin suuntaan arvausta korjataan.",
+   "note": {
+    "mistake": "Väärä arvaus pyyhitään pois, ja sen mukana katoaa tieto. Toinen oppilas sovittaa vain toisen ehdon: eläimiä on oikea määrä, mutta jalat jäävät laskematta.",
+    "words": "Pidä arvaus näkyvissä: ”Jalkoja tuli liikaa. Pitääkö lehmiä olla enemmän vai vähemmän? Muuta yhtä asiaa kerrallaan.”",
+    "watch": "Neljä riviä on varattu kokeiluille, eikä kaikkia tarvita. Se, joka osuu heti oikeaan, tarkistaa silti molemmat tiedot. Kehu perustellusta korjauksesta, ei onnenkantamoisesta."
+   },
+   "routine": "Ajattele lukua sadan alapuolelta. Luokka arvaa, ja vastaat vain ”liian suuri” tai ”liian pieni”. Kirjoittakaa jokainen arvaus taululle: miten seuraava valitaan? Ratkaiskaa sitten napeilla: pihalla on viisi eläintä, kanoja ja lehmiä, ja jalkoja on neljätoista. Montako kumpaakin on?"
+  },
+  "2:ask-and-write-story-problems": {
+   "title": "Mitä voit laskea? Keksi oma tehtävä",
+   "objective": "Oppilas erottaa, mihin kysymyksiin tilanne antaa vastauksen, ja keksii itse sanallisen tehtävän.",
+   "note": {
+    "mistake": "Oppilas vastaa kaikkeen, vaikka tieto puuttuu: marjojen paino ”lasketaan” niiden määrästä. Omasta tehtävästä unohtuu kysymys, ja jäljelle jää pelkkä tarina.",
+    "words": "Pyydä näyttämään: ”Missä kohdassa tekstiä se kerrotaan?” Omasta tehtävästä: ”Mitä haluat kaverin selvittävän? Kirjoita se kysymyksenä.”",
+    "watch": "Annetaan tehtävä parin ratkaistavaksi: silloin kirjoittaja huomaa itse, puuttuiko jotain. Oikeinkirjoitus voi odottaa. Tarkista ensin, että luvuilla voi laskea ja että vastaus on järkevä."
+   },
+   "routine": "Näytä luokalle kuva torista tai pihasta ja kirjoita alle kaksi lukua, joista voi laskea jotain. Parit keksivät kysymyksiä kahteen pinoon: tähän voi vastata, tähän ei voi. Lukekaa ne ääneen ja miettikää, mikä tieto puuttuu toisen pinon kysymyksistä. Parhaat kirjoitetaan luokan omaan tehtäväkirjaan."
   }
  }
 }

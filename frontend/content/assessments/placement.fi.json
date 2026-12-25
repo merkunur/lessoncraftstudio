@@ -8,7 +8,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-luvut-ja-laskeminen",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "status": "live",
    "steps": [
@@ -47,11 +48,47 @@
      "type": "G1-123",
      "grade": "1",
      "tasks": 2
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "unitSlug": "kertaus-ja-luvut-0-100-2-luokka",
+     "lesson": 6,
+     "key": "2:hundreds-chart-moves",
+     "title": "Hypyt satataulussa",
+     "type": "G2-321",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "unitSlug": "kertaus-ja-luvut-0-100-2-luokka",
+     "lesson": 7,
+     "key": "2:number-line-not-from-zero",
+     "title": "Lukusuora, joka ei ala nollasta",
+     "type": "G2-305",
+     "grade": "2",
+     "tasks": 1
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "fi2-ma-luvut-0-1000",
+     "unitSlug": "luvut-0-1000-2-luokka",
+     "lesson": 4,
+     "key": "2:hundred-more-less",
+     "title": "Sata enemmän, sata vähemmän",
+     "type": "G2-226",
+     "grade": "2",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 1,
+     "pages": 3,
      "cards": [
       [
        "292b65b034cda063"
@@ -62,6 +99,17 @@
       [
        "907208e06fa2d470",
        "da8836cce071a5d8"
+      ],
+      [
+       "55951043ecfb7750",
+       "8b0e5d24eaa75751"
+      ],
+      [
+       "2b43d1559978d640"
+      ],
+      [
+       "1d5b5c5a18257832",
+       "8515e2835b8a355e"
       ]
      ],
      "tasks": [
@@ -74,6 +122,17 @@
       [
        "fec5ddc633e6d548",
        "2a98b733db35c896"
+      ],
+      [
+       "a1fb5212e9d5467b",
+       "3cf8fad028b4907b"
+      ],
+      [
+       "f1acf3d68e75d8cc"
+      ],
+      [
+       "4364fcc21ddef12b",
+       "d8215a1c35980025"
       ]
      ],
      "more": [
@@ -90,10 +149,40 @@
        [
         "tk:1f4d0a4babe175f1"
        ]
+      ],
+      [
+       [
+        "tk:54602f008311df79"
+       ],
+       [
+        "tk:42d1f8c423538456"
+       ]
+      ],
+      [
+       []
+      ],
+      [
+       [
+        "tk:c103fc3f825f9ca0"
+       ],
+       [
+        "tk:47164a273296044e"
+       ]
       ]
      ],
      "pos": [
       [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -114,6 +203,17 @@
       [
        "w w w w w ? ? ? ·0",
        "w w w w w ? ? ? ·1"
+      ],
+      [
+       "−w +w −w +w ? w ?",
+       "−w +w −w +w ? w ?"
+      ],
+      [
+       "w w w w w ? ?"
+      ],
+      [
+       "? −w w +w ?",
+       "? −w w +w ?"
       ]
      ],
      "sizes": [
@@ -126,11 +226,22 @@
       [
        100,
        26
+      ],
+      [
+       99,
+       66
+      ],
+      [
+       60
+      ],
+      [
+       781,
+       639
       ]
      ]
     },
     "B": {
-     "pages": 1,
+     "pages": 3,
      "cards": [
       [
        "d72eb60ab204f648"
@@ -141,6 +252,17 @@
       [
        "01bf78dd0ca4c12d",
        "79bbc55c840fe69c"
+      ],
+      [
+       "7f67d0a44528263d",
+       "95aecff6ddcf1889"
+      ],
+      [
+       "aa560f75c70efd1a"
+      ],
+      [
+       "76802b10d71bbae2",
+       "53548fdd7a8a946d"
       ]
      ],
      "tasks": [
@@ -153,6 +275,17 @@
       [
        "8c4c99b52de67a12",
        "489507e5db3b56c6"
+      ],
+      [
+       "711a8ca78f1f3c12",
+       "92f403388e0ae15a"
+      ],
+      [
+       "3ac5809c63526d7e"
+      ],
+      [
+       "5bd3e7a9aacad0ac",
+       "1ff3f81c46d5dd2d"
       ]
      ],
      "more": [
@@ -169,10 +302,40 @@
        [
         "tk:d3fd36a585704d2e"
        ]
+      ],
+      [
+       [
+        "tk:3ff8dc04d9faa5dc"
+       ],
+       [
+        "tk:1645f92b7ee12630"
+       ]
+      ],
+      [
+       []
+      ],
+      [
+       [
+        "tk:d1680ca143ff9690"
+       ],
+       [
+        "tk:e95e50b5471a6fe4"
+       ]
       ]
      ],
      "pos": [
       [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -193,6 +356,17 @@
       [
        "w w w w w ? ? ? ·0",
        "w w w w w ? ? ? ·1"
+      ],
+      [
+       "−w +w −w +w ? w ?",
+       "−w +w −w +w ? w ?"
+      ],
+      [
+       "w w w w w ? ?"
+      ],
+      [
+       "? −w w +w ?",
+       "? −w w +w ?"
       ]
      ],
      "sizes": [
@@ -205,6 +379,17 @@
       [
        80,
        22
+      ],
+      [
+       92,
+       59
+      ],
+      [
+       60
+      ],
+      [
+       827,
+       578
       ]
      ]
     }
@@ -216,7 +401,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-yhteen-ja-vahennyslasku",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "status": "live",
    "steps": [
@@ -267,6 +453,30 @@
      "type": "G1-556",
      "grade": "1",
      "tasks": 1
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "unitSlug": "kertaus-ja-luvut-0-100-2-luokka",
+     "lesson": 1,
+     "key": "1:fluency-within-20#paassalaskut-0-20",
+     "title": "Päässälaskut 0–20",
+     "type": "G1-208",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "fi2-ma-paassalasku-0-100",
+     "unitSlug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+     "lesson": 1,
+     "key": "1:mental-math-to-100",
+     "title": "Täysien kymmenten lisääminen ja vähentäminen",
+     "type": "G1-558",
+     "grade": "2",
+     "tasks": 2
     }
    ],
    "forms": {
@@ -286,6 +496,14 @@
       ],
       [
        "7bc518c849eb17c3"
+      ],
+      [
+       "a04c58a065a1b649",
+       "f488bcfb201d993a"
+      ],
+      [
+       "112cd4ce8a2e34e9",
+       "2e10dc68807a84ef"
       ]
      ],
      "tasks": [
@@ -302,6 +520,14 @@
       ],
       [
        "5d89114f7966a720"
+      ],
+      [
+       "3a503f4247314df6",
+       "1dac5dbac86a14e2"
+      ],
+      [
+       "610790d667125fb6",
+       "76dace9aafa51126"
       ]
      ],
      "more": [
@@ -330,6 +556,22 @@
        [
         "tk:939b3013b86f6073"
        ]
+      ],
+      [
+       [
+        "tk:466f4a2d02161525"
+       ],
+       [
+        "tk:6761786c0cb929cc"
+       ]
+      ],
+      [
+       [
+        "tk:cc2f6b6b0aa981e6"
+       ],
+       [
+        "tk:5cb2d97406cdda31"
+       ]
       ]
      ],
      "pos": [
@@ -345,6 +587,14 @@
        null
       ],
       [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ]
      ],
@@ -362,6 +612,14 @@
       ],
       [
        "w − w = w − ? − ? = ? w w w w w"
+      ],
+      [
+       "w − w = ? ·1",
+       "w + w = ? ·0"
+      ],
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
       ]
      ],
      "sizes": [
@@ -378,6 +636,14 @@
       ],
       [
        20
+      ],
+      [
+       11,
+       13
+      ],
+      [
+       84,
+       58
       ]
      ]
     },
@@ -397,6 +663,14 @@
       ],
       [
        "fdb5fe17d2d6739b"
+      ],
+      [
+       "09bf8de9583d360f",
+       "b4f5c02b0f3cfe9a"
+      ],
+      [
+       "21d62fe9354b5ffb",
+       "c38f5ce5631f7a21"
       ]
      ],
      "tasks": [
@@ -413,6 +687,14 @@
       ],
       [
        "3b423551fe69365c"
+      ],
+      [
+       "a32b500187979940",
+       "eca6079c363775db"
+      ],
+      [
+       "1a8d526cff378c9c",
+       "35636b25193789a8"
       ]
      ],
      "more": [
@@ -441,6 +723,22 @@
        [
         "tk:12c72a94a4b6877e"
        ]
+      ],
+      [
+       [
+        "tk:c0496a83c7c79cd4"
+       ],
+       [
+        "tk:9908e927e649c3c2"
+       ]
+      ],
+      [
+       [
+        "tk:912e01a81392ee71"
+       ],
+       [
+        "tk:4855bcbaf5a20836"
+       ]
       ]
      ],
      "pos": [
@@ -456,6 +754,14 @@
        null
       ],
       [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
        null
       ]
      ],
@@ -473,6 +779,14 @@
       ],
       [
        "w − w = w − ? − ? = ? w w w w w"
+      ],
+      [
+       "w − w = ? ·1",
+       "w + w = ? ·0"
+      ],
+      [
+       "w + w = ? ·0",
+       "w − w = ? ·1"
       ]
      ],
      "sizes": [
@@ -489,6 +803,707 @@
       ],
       [
        20
+      ],
+      [
+       12,
+       14
+      ],
+      [
+       85,
+       59
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "lahtotasokartoitus-ykkoset-kymmenet-sadat",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "fi1-ma-luvut-0-20",
+     "unitSlug": "luvut-0-20-1-luokka",
+     "lesson": 1,
+     "key": "1:tens-and-ones",
+     "title": "Luvut 11–19: kymmenen ja ykköset",
+     "type": "G1-564",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "fi1-ma-luvut-0-100",
+     "unitSlug": "luvut-0-100-1-luokka",
+     "lesson": 4,
+     "key": "1:tens-and-ones#kymmenet-ja-ykkoset",
+     "title": "Kymmenet ja ykköset",
+     "type": "G1-120",
+     "grade": "1",
+     "tasks": 2
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "unitSlug": "kertaus-ja-luvut-0-100-2-luokka",
+     "lesson": 4,
+     "key": "2:bundle-ten-ones",
+     "title": "Niputa kymmeniksi",
+     "type": "G1-560",
+     "grade": "2",
+     "tasks": 1
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "fi2-ma-luvut-0-1000",
+     "unitSlug": "luvut-0-1000-2-luokka",
+     "lesson": 1,
+     "key": "2:read-build-3-digit",
+     "title": "Sadat, kymmenet ja ykköset",
+     "type": "G2-222",
+     "grade": "2",
+     "tasks": 1
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "fi2-ma-luvut-0-1000",
+     "unitSlug": "luvut-0-1000-2-luokka",
+     "lesson": 2,
+     "key": "2:expanded-form-digit-value",
+     "title": "Hajota ja kokoa luku",
+     "type": "G2-401",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "fi2-ma-luvut-0-1000",
+     "unitSlug": "luvut-0-1000-2-luokka",
+     "lesson": 3,
+     "key": "2:compare-order-3-digit",
+     "title": "Vertaa ja järjestä lukuja tuhanteen asti",
+     "type": "G2-219",
+     "grade": "2",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9c6a5cdc5836f095",
+       "36b6a8edafd05fd4"
+      ],
+      [
+       "b9f7d30379658c57",
+       "706a675eabd03931"
+      ],
+      [
+       "826e0d1d0f963e83"
+      ],
+      [
+       "e18e68c1ecf92cc0"
+      ],
+      [
+       "64fdffe988628766",
+       "544e34ec65dc2e2e"
+      ],
+      [
+       "82e661d24d7eefe1",
+       "312943877cd162d5"
+      ]
+     ],
+     "tasks": [
+      [
+       "09b5c0a6d36e0b5c",
+       "5d0116c0e0b72e5d"
+      ],
+      [
+       "6fed261d404d7825",
+       "118f0e7d338df127"
+      ],
+      [
+       "b3d4f5d7410d1d73"
+      ],
+      [
+       "dcd2d92253d4d5be"
+      ],
+      [
+       "84117cbefdbcacb7",
+       "f5713c6afc5a2780"
+      ],
+      [
+       "54c9b2757d67acc3",
+       "6b6e1b260f7db939"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:b3613e8f6a8781a6"
+       ],
+       [
+        "tk:3de2c0fe36905ec6"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       []
+      ],
+      [
+       []
+      ],
+      [
+       [
+        "tk:a4973872c35b4e79"
+       ],
+       [
+        "tk:e7b83f9960b4936b"
+       ]
+      ],
+      [
+       [
+        "tk:3caae7c5d0b8192e"
+       ],
+       [
+        "tk:2e2c8fa0e239d18e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? = ?",
+       "w ? = ?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "? ?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "w + w + w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w < = > w",
+       "w < = > w"
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       15
+      ],
+      [
+       85,
+       36
+      ],
+      [
+       6
+      ],
+      [
+       253
+      ],
+      [
+       948,
+       803
+      ],
+      [
+       638,
+       670
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d01f570c18ec7823",
+       "7e1ebc7149ba2f59"
+      ],
+      [
+       "419bb4d708bc216a",
+       "58e245e85bb1cd7d"
+      ],
+      [
+       "86e6279de90db42b"
+      ],
+      [
+       "1c509391bdfd3197"
+      ],
+      [
+       "131ae5a5e334b254",
+       "eaec3677ede46398"
+      ],
+      [
+       "95264276b695de90",
+       "a5f6b0e680e477f5"
+      ]
+     ],
+     "tasks": [
+      [
+       "2680dc24d63faa4c",
+       "0f031df4a587e278"
+      ],
+      [
+       "ede0be01c5a6b599",
+       "b2c8d1e50777f268"
+      ],
+      [
+       "b503add32408035f"
+      ],
+      [
+       "348cd0e1e298df13"
+      ],
+      [
+       "cb47188625e7388e",
+       "916527ba10b3ee3c"
+      ],
+      [
+       "ccc458d5e7b80148",
+       "8ea958f55699696f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:241cfc14580d02aa"
+       ],
+       [
+        "tk:510d0de09aabd16c"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       []
+      ],
+      [
+       []
+      ],
+      [
+       [
+        "tk:a7b02ad65c51f650"
+       ],
+       [
+        "tk:66edc9b15bccc570"
+       ]
+      ],
+      [
+       [
+        "tk:036fe7cbc6d8143a"
+       ],
+       [
+        "tk:4bc7d87d4d3dbe07"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? = ?",
+       "w ? = ?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "? ?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "w + w + w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w < = > w",
+       "w < = > w"
+      ]
+     ],
+     "sizes": [
+      [
+       19,
+       12
+      ],
+      [
+       92,
+       32
+      ],
+      [
+       6
+      ],
+      [
+       239
+      ],
+      [
+       835,
+       908
+      ],
+      [
+       732,
+       704
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "lahtotasokartoitus-kertotaulut",
+   "grades": [
+    "2"
+   ],
+   "status": "live",
+   "steps": [
+    {
+     "step": 1,
+     "slot": 1,
+     "unit": "fi2-ma-kertolasku-alkaa",
+     "unitSlug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+     "lesson": 2,
+     "key": "2:arrays",
+     "title": "Rivit ja sarakkeet",
+     "type": "G2-212",
+     "grade": "2",
+     "tasks": 1
+    },
+    {
+     "step": 2,
+     "slot": 2,
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "unitSlug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+     "lesson": 1,
+     "key": "2:skip-count-3-4",
+     "title": "Lukujonot kolmen ja neljän välein",
+     "type": "G2-207",
+     "grade": "2",
+     "tasks": 2
+    },
+    {
+     "step": 3,
+     "slot": 3,
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "unitSlug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+     "lesson": 3,
+     "key": "3:times-tables#neljan-kertotaulu",
+     "title": "Neljän kertotaulu",
+     "type": "G3-368",
+     "grade": "2",
+     "tasks": 1
+    },
+    {
+     "step": 4,
+     "slot": 4,
+     "unit": "fi2-ma-jakolasku",
+     "unitSlug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+     "lesson": 3,
+     "key": "3:mult-div-relationship",
+     "title": "Kerto- ja jakolasku kuuluvat yhteen",
+     "type": "G3-311",
+     "grade": "2",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "574cd0961994a110"
+      ],
+      [
+       "ff2e8fc65a9cd79c",
+       "55db0916d300c573"
+      ],
+      [
+       "810d45829ad731e6"
+      ],
+      [
+       "f77514312cd70d05",
+       "edb22ff7cb875082"
+      ]
+     ],
+     "tasks": [
+      [
+       "8782305171d32a86"
+      ],
+      [
+       "68a45405bc3f74dd",
+       "4d641335d0912c27"
+      ],
+      [
+       "03eab3abd767208b"
+      ],
+      [
+       "11a62901775c24fa",
+       "83ae86ce30675f82"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:d91545dfaecd0ae9",
+        "pa:42aa2ffbdc8fe160",
+        "pf:39fa9af183855ad8"
+       ]
+      ],
+      [
+       [
+        "tk:0aa6b0f49ecf0e04"
+       ],
+       [
+        "tk:7a1b896d336e9c95"
+       ]
+      ],
+      [
+       [
+        "tk:9427cd83947dd398"
+       ]
+      ],
+      [
+       [
+        "tk:68151297ad1ed1e3"
+       ],
+       [
+        "tk:5158d9062d47231e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w"
+      ],
+      [
+       "w w w w w ? ? ? ·0",
+       "w w w w w ? ? ? ·1"
+      ],
+      [
+       "w · w = ?"
+      ],
+      [
+       "·jako",
+       "·tekija"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       51,
+       48
+      ],
+      [
+       24
+      ],
+      [
+       21,
+       16
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "957c46f0f5d3e4b4"
+      ],
+      [
+       "80f01bdcbccdfef1",
+       "2a17336a307daa9b"
+      ],
+      [
+       "23de8cf336f45098"
+      ],
+      [
+       "e4954c424667436b",
+       "7c1d326d195ddc9a"
+      ]
+     ],
+     "tasks": [
+      [
+       "fe16e4e4e6988ca9"
+      ],
+      [
+       "ffaf83fef2c955c9",
+       "813ec1cdc78d81d1"
+      ],
+      [
+       "9c2d1edcd2cc14be"
+      ],
+      [
+       "ea6b22161ee1a41c",
+       "eeb1e52396356af3"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:349600d775a18bbc",
+        "pa:f572be46bc5dac9d",
+        "pf:63d5b0515b0cbc16"
+       ]
+      ],
+      [
+       [
+        "tk:0be8c5f61cd8cdd4"
+       ],
+       [
+        "tk:0290d92b003afc97"
+       ]
+      ],
+      [
+       [
+        "tk:7587f567ef9931e8"
+       ]
+      ],
+      [
+       [
+        "tk:b578f4e3db442438"
+       ],
+       [
+        "tk:928c6baa5275fc36"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w"
+      ],
+      [
+       "w w w w w ? ? ? ·0",
+       "w w w w w ? ? ? ·1"
+      ],
+      [
+       "w · w = ?"
+      ],
+      [
+       "·jako",
+       "·tekija"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       60,
+       40
+      ],
+      [
+       28
+      ],
+      [
+       24,
+       15
       ]
      ]
     }

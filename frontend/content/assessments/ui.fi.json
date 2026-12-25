@@ -191,10 +191,10 @@
   "tpPlaceNote_addition-subtraction-facts": "Esiopetusikäisen lapsen kanssa: istu kahden kesken enintään kymmenen minuuttia. Sano: ”Katsotaan muutamaa kuvaa ja mietitään yhdessä.” Lopeta johonkin, minkä lapsi osaa.",
   "placePath_counting-number-sense": "luvut ja laskeminen",
   "placeMetaTitle_counting-number-sense": "Matematiikan lähtötasokartoitus: luvut ja laskeminen",
-  "placeMeta_counting-number-sense": "Tulostettava matematiikan lähtötasokartoitus 1. ja 2. luokalle: laske lukumääriä, vertaa niitä ja aseta luvut järjestykseen aivan ensimmäisistä luvuista alkaen.",
+  "placeMeta_counting-number-sense": "Tulostettava matematiikan lähtötasokartoitus 1. ja 2. luokalle: lukusuora, satataulu, laskeminen kymmenittäin, hypyt satataulussa sekä sata enemmän ja vähemmän.",
   "placePath_addition-subtraction-facts": "yhteen- ja vähennyslasku",
   "placeMetaTitle_addition-subtraction-facts": "Lähtötasokartoitus: yhteen- ja vähennyslasku, 1.–2. luokka",
-  "placeMeta_addition-subtraction-facts": "Tulostettava matematiikan lähtötasokartoitus 1. ja 2. luokalle: yhteenlasku, vähennyslasku, kymppiparit, puuttuva luku ja kymmenylitys askel askeleelta.",
+  "placeMeta_addition-subtraction-facts": "Tulostettava matematiikan lähtötasokartoitus 1. ja 2. luokalle: yhteenlasku kuvista, puuttuva luku, kymmenylitys ja kymmenalitus sekä päässälaskut sataan asti.",
   "placePath_place-value": "ykköset, kymmenet ja sadat",
   "placeMetaTitle_place-value": "Lähtötasokartoitus: ykköset, kymmenet ja sadat",
   "placeMeta_place-value": "Tulostettava matematiikan lähtötasokartoitus 1.–3. luokalle: ykköset, kymmenet ja sadat, lukujen vertaaminen ja pyöristäminen porras portaalta.",
@@ -432,5 +432,7 @@
   "yearHubLink_K_literacy": "Kielen havainnointi syksyllä, talvella ja keväällä, esiopetus",
   "yearHubLink_K_science": "Ympäristö ja luonto: havainnointi syksyllä, talvella ja keväällä, esiopetus",
   "yearHubLink_K_social": "Minä ja yhteisö: havainnointi syksyllä, talvella ja keväällä, esiopetus",
-  "yearLead_end_1_math": "Koko lukuvuosi: yksi osa jokaisesta jaksosta. Jaa osat kolmelle päivälle, neljä osaa kerrallaan."
+  "yearLead_end_1_math": "Koko lukuvuosi: yksi osa jokaisesta jaksosta. Jaa osat kolmelle päivälle, neljä osaa kerrallaan.",
+  "tpHow1_2_math": "Pidä kartoitus A ennen jaksoa ja kartoitus B sen jälkeen. Tehtävät ovat samantyyppisiä, mutta luvut, sanat ja kuvat vaihtuvat. Kerro oppilaille ennen kartoitusta A, että suurinta osaa näistä asioista ei ole vielä opeteltu ja että tehtävän saa jättää väliin, jos sitä ei osaa. Jos osia on enemmän kuin viisi, jaa kartoitus kahdelle tunnille: tee osat 1–4 ensimmäisellä ja loput toisella tunnilla.",
+  "tpHow1_2_thinking": "Pidä kartoitus A ennen jaksoa ja kartoitus B sen jälkeen. Tehtävät ovat samantyyppisiä, mutta luvut, sanat ja kuvat vaihtuvat. Kerro oppilaille ennen kartoitusta A, että suurinta osaa näistä asioista ei ole vielä opeteltu ja että tehtävän saa jättää väliin, jos sitä ei osaa. Jos osia on enemmän kuin viisi, jaa kartoitus kahdelle tunnille: tee osat 1–4 ensimmäisellä ja loput toisella tunnilla."
 }

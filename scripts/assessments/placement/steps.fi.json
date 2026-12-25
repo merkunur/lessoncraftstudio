@@ -12,6 +12,18 @@
   [
    "fi1-ma-luvut-0-100",
    "1:skip-counting"
+  ],
+  [
+   "fi2-ma-kertaus-ja-luvut-0-100",
+   "2:hundreds-chart-moves"
+  ],
+  [
+   "fi2-ma-kertaus-ja-luvut-0-100",
+   "2:number-line-not-from-zero"
+  ],
+  [
+   "fi2-ma-luvut-0-1000",
+   "2:hundred-more-less"
   ]
  ],
  "addition-subtraction-facts": [
@@ -30,6 +42,14 @@
   [
    "fi1-ma-kymmenalitus",
    "1:fluency-within-20#kymmenalitus-ensin-takaisin-kymmeneen"
+  ],
+  [
+   "fi2-ma-kertaus-ja-luvut-0-100",
+   "1:fluency-within-20#paassalaskut-0-20"
+  ],
+  [
+   "fi2-ma-paassalasku-0-100",
+   "1:mental-math-to-100"
   ]
  ],
  "place-value": [
@@ -40,6 +60,40 @@
   [
    "fi1-ma-luvut-0-100",
    "1:tens-and-ones#kymmenet-ja-ykkoset"
+  ],
+  [
+   "fi2-ma-kertaus-ja-luvut-0-100",
+   "2:bundle-ten-ones"
+  ],
+  [
+   "fi2-ma-luvut-0-1000",
+   "2:read-build-3-digit"
+  ],
+  [
+   "fi2-ma-luvut-0-1000",
+   "2:expanded-form-digit-value"
+  ],
+  [
+   "fi2-ma-luvut-0-1000",
+   "2:compare-order-3-digit"
+  ]
+ ],
+ "multiplication-facts": [
+  [
+   "fi2-ma-kertolasku-alkaa",
+   "2:arrays"
+  ],
+  [
+   "fi2-ma-kertotaulut-3-ja-4",
+   "2:skip-count-3-4"
+  ],
+  [
+   "fi2-ma-kertotaulut-3-ja-4",
+   "3:times-tables#neljan-kertotaulu"
+  ],
+  [
+   "fi2-ma-jakolasku",
+   "3:mult-div-relationship"
   ]
  ]
 }

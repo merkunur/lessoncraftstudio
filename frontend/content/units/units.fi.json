@@ -67,6 +67,12 @@
        "framework": "OPS 2014",
        "code": "S2",
        "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T2",
+       "title": "Matematiikka, vuosiluokat 1–2"
       }
      ],
      "paper": [
@@ -4382,6 +4388,4250 @@
      "days": 1
     }
    ]
+  },
+  {
+   "id": "fi2-ma-kertaus-ja-luvut-0-100",
+   "slug": "kertaus-ja-luvut-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertaus ja luvut 0–100",
+   "metaTitle": "Kertaus ja luvut 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Toisen luokan aloitus: päässälaskut 0–20, kymmenet ja ykköset, satataulu, lukusuora sekä parilliset ja parittomat luvut. 8 oppituntia ja tulostettavat tehtävät.",
+   "days": 11,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "1:fluency-within-20",
+     "title": "Päässälaskut 0–20",
+     "objective": "Oppilas laskee yhteen- ja vähennyslaskuja lukualueella 0–20 päässään ja käyttää kymmentä apuna.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-208",
+       "title": "Päässälaskut 0–20",
+       "core": "paassalaskut-g1208",
+       "easy": "paassalaskut-helppo-g1208-7",
+       "hard": "paassalaskut-vaikea-g1208-12",
+       "landing": "paassalaskut-0-20"
+      },
+      {
+       "type": "G1-217",
+       "title": "Päässälaskut: vähennyslasku 0–20",
+       "core": "paassalaskut-g1217",
+       "easy": "paassalaskut-helppo-g1217-7",
+       "hard": "paassalaskut-vaikea-g1217-12",
+       "landing": "vahennyslaskut-0-20-paassa"
+      }
+     ],
+     "id": "1:fluency-within-20#paassalaskut-0-20",
+     "routine": "Aloittakaa vuosi liikkuen: piirrä pihalle tai teippaa käytävään lukusuora 0–20. Oppilas seisoo luvussa 8 ja saa laskun + 5. Hän pysähtyy kymmenessä, sanoo ”vielä kolme” ja jatkaa. Muut seuraavat samaa laskua sormella paperilta. Lopuksi pari antaa toiselle kaksi laskua, toisen eteenpäin ja toisen taaksepäin.",
+     "tool": {
+      "key": "rekenrek",
+      "slug": "helmitaulu",
+      "name": "Helmitaulu"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "ten-stones.add-sub-within-20.1-oa-c-6",
+      "slug": "kympin-ylitys-lukusuoralla",
+      "title": "Kympin ylitys lukusuoralla – yhteen- ja vähennyslasku 20:een asti"
+     },
+     "exit": {
+      "slug": "paassalaskut-g1208-2",
+      "title": "Päässälaskut 0–20"
+     },
+     "maker": {
+      "id": "addition-subtraction",
+      "name": "Yhteen- ja vähennyslasku",
+      "slug": "yhteen-ja-vahennyslasku-tee-omat-tehtavat",
+      "template": "G1-208"
+     },
+     "note": {
+      "mistake": "Kesän jälkeen moni palaa sormiin ja laskee lähtöluvun mukaan: 7 + 5 on ”seitsemän, kahdeksan…”, jolloin vastaus jää yhden liian pieneksi. Laskussa 17 − 12 vähennetään pelkkä kaksi.",
+      "words": "Pyydä kuvaamaan matka: ”Missä kohdassa ohitit kymmenen? Montako askelta jäi vielä?” Jos lukusuora on edessä, oppilas näyttää pysähdyksen siitä.",
+      "watch": "Tee itsellesi lista laskuista, jotka tulevat heti, ja niistä, joissa oppilas alkaa laskea. Haastavammalla arkilla puuttuu usein laskun keskimmäinen tai ensimmäinen luku: siellä harjoitellaan päättelyä, ei nopeutta."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "1:doubles-halves",
+     "title": "Tuplaa ja puolita: tuplakone",
+     "objective": "Oppilas osaa tuplat ja puolikkaat 20:een asti ja päättelee, mikä luku koneeseen meni.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-271",
+       "title": "Tuplaa ja puolita 20:een",
+       "core": "kaksinkertainen-ja-puolet-ajoneuvot-g1271",
+       "easy": "kaksinkertainen-ja-puolet-helppo-g1271-7",
+       "hard": "kaksinkertainen-ja-puolet-vaikea-g1271-12",
+       "landing": "tuplaa-ja-puolita-20-asti"
+      },
+      {
+       "type": "G1-451",
+       "title": "Tuplakone ja puolituskone",
+       "core": "kaksinkertainen-ja-puolet-g1451",
+       "easy": "kaksinkertainen-ja-puolet-helppo-g1451-6",
+       "hard": "kaksinkertainen-ja-puolet-vaikea-g1451-11"
+      }
+     ],
+     "id": "1:doubles-halves#tuplaa-ja-puolita-tuplakone",
+     "routine": "Rakenna kone pahvilaatikosta: toisesta päästä menee sisään lappu, toisesta tulee ulos vastaus. Koneen sisällä istuva oppilas tuplaa jokaisen luvun. Kun kaikki tietävät, mitä kone tekee, näytä vain ulos tullut lappu 14. Mikä luku meni sisään? Vaihtakaa konetta ja puolittakaa.",
+     "tool": {
+      "key": "doubling-mirror",
+      "slug": "kaksinkertaistaminen-ja-puolittaminen-nappuloilla-alkuopetus",
+      "name": "Sarana"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kaksinkertainen-ja-puolet-g1271-3",
+      "title": "Tuplaa ja puolita 20:een"
+     },
+     "exit": {
+      "slug": "kaksinkertainen-ja-puolet-g1271-2",
+      "title": "Tuplaa ja puolita 20:een"
+     },
+     "maker": {
+      "id": "doubles-halves",
+      "name": "Tuplaa ja puolita",
+      "slug": "tuplaa-ja-puolita-tee-omat-tehtavat",
+      "template": "G1-271"
+     },
+     "note": {
+      "mistake": "Jos tyhjä ruutu on koneen alkupäässä, oppilas tuplaa silti näkyvän luvun ja kirjoittaa siihen 12, kun ulos tuli kuusi. Puolikas ja tupla vaihtavat paikkaa.",
+      "words": "Lukekaa nuoli lauseena: ”Jokin luku meni sisään, tuplaantui, ja ulos tuli kuusi. Mikä se oli?” Käsi nuolen alkupäähän ennen kirjoittamista.",
+      "watch": "Tupla tarkistaa puolikkaan: pyydä oppilasta kokeilemaan vastaustaan toisin päin. Haastavammalla arkilla luvut nousevat 96:een, ja siellä tuplataan kymmenet ja ykköset erikseen. Se ei ole vielä kaikkien tavoite."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "1:number-walls",
+     "title": "Lukupyramidit",
+     "objective": "Oppilas laskee lukupyramidin alhaalta ylös ja selvittää puuttuvan tiilen vähentämällä tai täydentämällä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-267",
+       "title": "Lukupyramidi: neljä kerrosta",
+       "core": "lukupyramidit-g1267",
+       "easy": "lukupyramidit-helppo-g1267-7",
+       "hard": "lukupyramidit-vaikea-g1267-12",
+       "landing": "lukupyramidi-nelja-kerrosta"
+      },
+      {
+       "type": "G1-268",
+       "title": "Lukupyramidi: puuttuva tiili",
+       "core": "lukupyramidit-g1268",
+       "easy": "lukupyramidit-helppo-g1268-7",
+       "hard": "lukupyramidit-vaikea-g1268-12",
+       "landing": "lukupyramidi-puuttuva-tiili"
+      }
+     ],
+     "routine": "Rakentakaa pyramidi mukeista: alariviin neljä, päälle kolme, sitten kaksi ja yksi. Jokaisen mukin kylkeen tulee lappu, ja ylempi luku on aina kahden alemman summa. Pyydä luokkaa sulkemaan silmät ja käännä yksi alarivin lappu nurin. Kuka keksii luvun ja osaa kertoa, mistä tiesi?",
+     "screen": {
+      "kind": "page",
+      "slug": "lukupyramidit-g1267-3",
+      "title": "Lukupyramidi: neljä kerrosta"
+     },
+     "exit": {
+      "slug": "lukupyramidit-g1267-2",
+      "title": "Lukupyramidi: neljä kerrosta"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Logiikkatehtävät",
+      "slug": "logiikkatehtavat-tee-omat-tehtavat",
+      "template": "G1-267"
+     },
+     "note": {
+      "mistake": "Oppilas laskee yhteen kaikki rivin luvut tai ottaa vierekkäisten tiilien sijasta reunimmaiset. Kun alarivistä puuttuu luku, hän lisää yläpuolella olevan luvun eikä vähennä.",
+      "words": "Näytä kolme tiiltä, joilla on yhteinen kulma: ”Nämä kaksi kannattelevat tätä.” Puuttuvasta luvusta: ”Kolme ja kuinka monta tekee seitsemän?”",
+      "watch": "Yksi virhe alhaalla siirtyy ylös asti. Älä pyyhi koko pyramidia, vaan pyydä etsimään tiili, jossa lasku menee ensimmäisen kerran vikaan. Etsiminen on tässä parasta harjoitusta."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:bundle-ten-ones",
+     "title": "Niputa kymmeniksi",
+     "objective": "Oppilas ryhmittelee esineitä kymmenen nippuihin ja kertoo määrän kymmeninä ja ykkösinä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T6",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-560",
+       "title": "Niputa kymmeniksi",
+       "core": "paikka-arvo-g1560",
+       "easy": "paikka-arvo-helppo-g1560-6",
+       "hard": "paikka-arvo-vaikea-g1560-11"
+      }
+     ],
+     "routine": "Kaada ryhmän eteen kasa jäätelötikkuja. Ryhmä arvioi määrän, niputtaa tikut kuminauhalla kymmeniksi ja kirjoittaa, montako nippua ja montako irtotikkua tuli. Yhdistäkää sitten kahden ryhmän tikut: syntyykö irtotikuista uusi nippu? Näin kymmenylitys on käynyt kädessä jo ennen kuin sitä lasketaan.",
+     "tool": {
+      "key": "counting-cups",
+      "slug": "kymmenjarjestelma-paikka-arvo-kymppirasiat-alkuopetus",
+      "name": "Kymppirasiat"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+      "slug": "boltin-nippukone-kymmenen-ykkosta-on-kymppi-1-lk",
+      "title": "Boltin nippukone – kymmenen ykköstä on yksi kymppi"
+     },
+     "exit": {
+      "slug": "paikka-arvo-g1560-2",
+      "title": "Niputa kymmeniksi"
+     },
+     "note": {
+      "mistake": "Arkilla ympyröidään suurin piirtein kymmenen, ja nippuun jää yhdeksän tai yksitoista. Osa kirjoittaa nippujen määrän ykkösten paikalle: 3 nippua ja 4 irrallista on ”43”.",
+      "words": "Anna laskea nippu ääneen ja merkitä jokainen piste kynällä. Kirjoittamisesta: ”Kummat sanot ensin, kun luet luvun, niput vai irtotikut?”",
+      "watch": "Laskeeko oppilas valmiit niput kymmenen välein vai jokaisen tikun uudestaan yhdestä alkaen? Jälkimmäinen kertoo, ettei nippu ole vielä hänelle yksi kymmenen."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "1:number-words",
+     "title": "Lukusanat sataan asti",
+     "objective": "Oppilas yhdistää luvun ja lukusanan sataan asti ja lukee pitkän lukusanan osissa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-224",
+       "title": "Lukusanat: tasakymmenet 10–100",
+       "core": "lukusanat-g1224",
+       "easy": "lukusanat-helppo-g1224-7",
+       "hard": "lukusanat-vaikea-g1224-12",
+       "landing": "lukusanat-tasakymmenet"
+      },
+      {
+       "type": "G1-210",
+       "title": "Lukusanat",
+       "core": "lukusanat-g1210",
+       "easy": "lukusanat-helppo-g1210-7",
+       "hard": "lukusanat-vaikea-g1210-12",
+       "landing": "lukusanat-tehtavat"
+      }
+     ],
+     "id": "1:number-words#lukusanat-sataan-asti",
+     "routine": "Leikkaa lukusanoista paloja: neljä, kymmentä, seitsemän, toista. Pari saa luvun 47 ja rakentaa sen paloista yhteen kirjoitetuksi sanaksi pöydälle. Vaihtakaa yksi pala: mikä luku tuli nyt? Lopuksi opettaja sanoo luvun ja kaikki kirjoittavat sen numeroin lapulle.",
+     "tool": {
+      "key": "place-value-lab",
+      "slug": "kymmenpaja",
+      "name": "Kymmenpaja"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "lukusanat-g1224-3",
+      "title": "Lukusanat: tasakymmenet 10–100"
+     },
+     "exit": {
+      "slug": "lukusanat-g1224-2",
+      "title": "Lukusanat: tasakymmenet 10–100"
+     },
+     "maker": {
+      "id": "number-of-the-day",
+      "name": "Päivän luku ja lukusanat",
+      "slug": "paivan-luku-ja-lukusanat-tee-omat-tehtavat",
+      "template": "G1-224"
+     },
+     "note": {
+      "mistake": "Neljätoista ja neljäkymmentä sekoittuvat, samoin 74 ja 47. Pitkästä sanasta luetaan alku ja arvataan loppu, jolloin seitsemänkymmentäkaksi kelpaa luvuksi 78.",
+      "words": "Jaa sana kynällä: ”Seitsemän-kymmentä-kaksi. Montako kymmentä? Mitä on lopussa?” Toista-luvuista: ”Toista tarkoittaa, että ollaan toisella kymmenellä.”",
+      "watch": "Lukusanat kirjoitetaan yhteen, vaikka ne ovat pitkiä. Tällä tunnilla riittää, että oppilas tunnistaa ne. Pyydä häntä lukemaan ympyröimänsä sana ääneen eikä vain osoittamaan sitä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "2:hundreds-chart-moves",
+     "title": "Hypyt satataulussa",
+     "objective": "Oppilas liikkuu satataulussa nuolten mukaan ja tietää, että alas on kymmenen enemmän ja oikealle yksi enemmän.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T6",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-321",
+       "title": "Hypyt satataulussa: seuraa nuolia",
+       "core": "satataulun-palat-g2321",
+       "easy": "satataulun-palat-helppo-g2321-7",
+       "landing": "hypyt-satataulussa-seuraa-nuolia"
+      },
+      {
+       "type": "G2-322",
+       "title": "Lukuarvoitus: kaksi nuolta, yksi ruutu",
+       "core": "satataulun-palat-g2322",
+       "easy": "satataulun-palat-helppo-g2322-7",
+       "landing": "lukuarvoitus-kaksi-nuolta-yksi-ruutu"
+      }
+     ],
+     "routine": "Heijasta satataulu ja peitä siitä kaikki paitsi luku 34. Oppilaat seuraavat mielessään opettajan ohjetta: alas, alas, oikealle. Missä olemme? Paljasta ruutu. Toisella tunnilla parit piirtävät ruutupaperille oman nuolireitin, kirjoittavat vain lähtöluvun ja antavat arvoituksen toiselle parille.",
+     "tool": {
+      "key": "number-hotel",
+      "slug": "lukuhotelli-kymmenet-ja-ykkoset-sataan-asti-alkuopetus",
+      "name": "Lukuhotelli"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "choice-board.ten-more-less.1-nbt-c-5",
+      "slug": "kymmenen-enemman-kymmenen-vahemman",
+      "title": "Kymmenen enemmän, kymmenen vähemmän"
+     },
+     "exit": {
+      "slug": "satataulun-palat-g2321-2",
+      "title": "Hypyt satataulussa: seuraa nuolia"
+     },
+     "maker": {
+      "id": "number-sequences",
+      "name": "Lukutaulut ja lukujonot",
+      "slug": "lukujonot-ja-satataulu-tee-omat-tehtavat",
+      "template": "G2-321"
+     },
+     "note": {
+      "mistake": "Nuoli alas ymmärretään vähentämiseksi, koska ”alas” tuntuu pienenevän. Rivin reunalla oppilas jatkaa seinän läpi: 40:stä oikealle on hänestä 50.",
+      "words": "Sano suunta ja lukujen muutos yhdessä: ”Alas, kymmenen lisää. Mikä luku on 34:n alapuolella?” Jos taulu on esillä, sormi pysyy siinä koko ajan.",
+      "watch": "Lukuarvoituksessa kaksi nuolta vie samaan ruutuun. Riittääkö oppilaalle yksi, ja käyttääkö hän toista tarkistukseen? Anna peiteltyä taulua vasta sitten, kun liikkuminen näkyvällä taululla sujuu."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "2:number-line-not-from-zero",
+     "title": "Lukusuora, joka ei ala nollasta",
+     "objective": "Oppilas sijoittaa luvun lukusuoralle, joka alkaa muusta luvusta kuin nollasta, ja päättelee välien koon.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-305",
+       "title": "Lukusuora 40–60",
+       "core": "lukusuora-g2305",
+       "easy": "lukusuora-helppo-g2305-7",
+       "hard": "lukusuora-vaikea-g2305-12",
+       "landing": "lukusuora-40-60"
+      },
+      {
+       "type": "G2-395",
+       "title": "Täydennä lukusuora",
+       "core": "lukusuora-g2395-2",
+       "easy": "lukusuora-helppo-g2395-6"
+      }
+     ],
+     "routine": "Vedä naru luokan poikki ja ripusta päihin kortit 40 ja 60. Anna oppilaille luvut 50, 45, 58 ja 41, ja jokainen kiinnittää omansa pyykkipojalla. Mistä tiedät paikan? Vaihda sitten päihin 0 ja 100: mitkä kortit pitää siirtää, ja mihin suuntaan ne liikkuvat?",
+     "tool": {
+      "key": "landing-strip",
+      "slug": "lukujen-arviointi-lahempana-nollaa-viittakymmenta-vai-sataa-alkuopetus",
+      "name": "Kolme tolppaa"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "lukusuora-g2305-3",
+      "title": "Lukusuora 40–60"
+     },
+     "exit": {
+      "slug": "lukusuora-g2305-2",
+      "title": "Lukusuora 40–60"
+     },
+     "maker": {
+      "id": "number-lines",
+      "name": "Lukusuorat",
+      "slug": "lukusuora-tee-omat-tehtavat",
+      "template": "G2-305"
+     },
+     "note": {
+      "mistake": "Oppilas alkaa laskea vasemmasta reunasta yhdestä eikä katso, mikä luku siinä lukee. Täydennettävässä suorassa hän olettaa, että jokainen väli on yksi tai kymmenen.",
+      "words": "Ennen kynää: ”Mistä luvusta suora alkaa ja mihin se päättyy? Montako hyppyä on kahden merkityn luvun välissä?”",
+      "watch": "Käyttääkö oppilas lähintä merkittyä lukua? Luku 59 löytyy nopeimmin 60:stä taaksepäin. Puuttuvien lukujen arkilla väli on joka suorassa eri: pyydä kertomaan se ennen täyttämistä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 8,
+     "point": "2:odd-even",
+     "title": "Parilliset ja parittomat luvut sataan asti",
+     "objective": "Oppilas päättelee luvun viimeisestä numerosta, onko luku parillinen vai pariton, ja osaa perustella sen pareilla.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-352",
+       "title": "Parilliset ja parittomat luvut sataan asti",
+       "core": "parilliset-ja-parittomat-luvut-g2352",
+       "easy": "parilliset-ja-parittomat-luvut-helppo-g2352-7",
+       "hard": "parilliset-ja-parittomat-luvut-vaikea-g2352-12",
+       "landing": "parilliset-ja-parittomat-luvut-sataan-asti"
+      },
+      {
+       "type": "G2-218",
+       "title": "Parittomien lukujen jahti",
+       "core": "lukutaulu-g2218",
+       "easy": "lukutaulu-helppo-g2218-7",
+       "landing": "lukujonot-2-luokka"
+      }
+     ],
+     "routine": "Jaa ryhmille 12, 15, 20 ja 27 nappia. Jokainen ryhmä asettaa napit pareittain riviin ja kertoo, jäikö yksi yksin. Kirjatkaa luvut taululle kahteen sarakkeeseen. Lisätkää jokaiseen kasaan kymmenen nappia: vaihtoiko mikään luku saraketta? Siitä syntyy sääntö, että riittää katsoa ykkösiä.",
+     "tool": {
+      "key": "pair-gate",
+      "slug": "parilliset-ja-parittomat-luvut-parittamalla-alkuopetus",
+      "name": "Holvi"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "choice-board.even-odd.2-oa-c-3",
+      "slug": "parillinen-vai-pariton",
+      "title": "Parillinen vai pariton?"
+     },
+     "exit": {
+      "slug": "parilliset-ja-parittomat-luvut-g2352-2",
+      "title": "Parilliset ja parittomat luvut sataan asti"
+     },
+     "maker": {
+      "id": "odd-even",
+      "name": "Parilliset ja parittomat luvut",
+      "slug": "parilliset-ja-parittomat-luvut-tee-omat-tehtavat",
+      "template": "G2-352"
+     },
+     "note": {
+      "mistake": "Oppilas katsoo ensimmäistä numeroa: 36 on hänestä pariton, koska siinä on kolmonen. Nollaan päättyvät luvut 40 ja 70 jäävät arvailun varaan.",
+      "words": "Kysy parien kautta: ”Jos 36 oppilasta menee parijonoon, jääkö joku ilman paria?” Kymmenestä: ”Montako paria on yhdessä kymmenessä?”",
+      "watch": "Sääntö on helppo oppia ulkoa. Pyydä muutama perustelemaan se napeilla tai piirtämällä. Jahtiarkilla sana PARITON on isolla: tarkista, etsiikö oppilas oikeita lukuja ennen kuin hän aloittaa."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-paassalasku-0-100",
+   "slug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Yhteen- ja vähennyslasku 0–100",
+   "metaTitle": "Yhteen- ja vähennyslasku 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Päässälaskua lukualueella 0–100: täydet kymmenet, parit sataan, kymmenylitys, tyhjä lukusuora ja kymmenen rikkominen. 7 oppituntia, 2. luokka.",
+   "days": 11,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "1:mental-math-to-100",
+     "title": "Täysien kymmenten lisääminen ja vähentäminen",
+     "objective": "Oppilas lisää ja vähentää täysiä kymmeniä ja huomaa, että ykköset pysyvät samoina.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-558",
+       "title": "Lisää ja vähennä kymmeniä",
+       "core": "paassalaskut-vaikea-g1558-11",
+       "level": 3,
+       "easy": "paassalaskut-g1558"
+      },
+      {
+       "type": "G1-565",
+       "title": "Vähennä kymppejä kympeistä",
+       "core": "paikka-arvo-g1565",
+       "easy": "paikka-arvo-helppo-g1565-6",
+       "hard": "paikka-arvo-vaikea-g1565-11"
+      }
+     ],
+     "routine": "Rakenna kymppisauvoista ja ykköskuutioista luku 24. Oppilas lisää kaksi sauvaa, muut kirjoittavat luvun: 44. Sitten vielä yksi: 54. Mikä numeroista ei muuttunut koko aikana? Jatkakaa parin kanssa niin, että toinen lisää tai ottaa sauvoja ja toinen sanoo uuden luvun ennen kuin näkee sen.",
+     "tool": {
+      "key": "place-value-lab",
+      "slug": "kymmenpaja",
+      "name": "Kymmenpaja"
+     },
+     "exit": {
+      "slug": "paassalaskut-vaikea-g1558-12",
+      "title": "Lisää ja vähennä kymmeniä"
+     },
+     "note": {
+      "mistake": "Kymmenet lisätään ykkösiin: 24 + 30 = 27 tai 57. Laskussa 80 − 30 oppilas sanoo 5, koska hän laski sauvat ja unohti, että ne ovat kymppejä.",
+      "words": "Lue lasku kymmeninä: ”Kaksi kymppiä ja kolme kymppiä. Entä ne neljä ykköstä, lähtivätkö ne minnekään?”",
+      "watch": "Helpompi arkki harjoittelee pelkkää vähentämistä. Tehkää sen kanssa muutama yhteenlasku sauvoilla, niin molemmat laskutavat tulevat tutuiksi. Osaako oppilas kertoa omin sanoin, miksi ykköset eivät muutu?"
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "1:bonds-to-100",
+     "title": "Parit sataan",
+     "objective": "Oppilas täydentää luvun sataan täysillä kymmenillä ja nollaan tai viiteen päättyvillä luvuilla.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-440",
+       "title": "Luvun 100 hajotelmat",
+       "core": "lukujen-hajotelmat-g1440",
+       "easy": "lukujen-hajotelmat-helppo-g1440-6",
+       "hard": "lukujen-hajotelmat-vaikea-g1440-11"
+      }
+     ],
+     "routine": "Pari ottaa sadan ruudun ruudukon, jossa on kymmenen riviä. Toinen värittää 25 ruutua, toinen laskee valkoiset: ensin vajaan rivin loppuun, sitten täydet rivit. Kirjoittakaa pari 25 ja 75. Kokeilkaa omia lukuja ja kerätkää kaikki parit taululle: huomaatteko, mitä ykkösille käy?",
+     "exit": {
+      "slug": "lukujen-hajotelmat-g1440-2",
+      "title": "Luvun 100 hajotelmat"
+     },
+     "maker": {
+      "id": "number-bonds",
+      "name": "Lukujen hajotelmat ja laskuperheet",
+      "slug": "lukujen-hajotelmat-ja-laskuperheet-tee-omat-tehtavat",
+      "template": "G1-440"
+     },
+     "note": {
+      "mistake": "Luvun 35 pariksi tulee 75: kymmenet täydennetään sataan ja ykköset vielä erikseen kymmeneen, jolloin kokonaisuus on 110. Virhe toistuu lähes joka luokassa.",
+      "words": "Ohjaa kaksi askelta: ”Paljonko puuttuu seuraavaan kymmeneen? Entä siitä sataan?” Tarkistus: ”Laske parisi yhteen. Tuliko tasan sata?”",
+      "watch": "Vertaa kymppipareihin: 3 ja 7 auttaa lukuihin 30 ja 70. Jos sama virhe toistuu viitosluvuissa, palaa ruudukkoon, sillä siinä ylimääräinen kymmenen näkyy heti."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "1:mental-math-to-100",
+     "title": "Yhteenlasku seuraavan kymmenen yli",
+     "objective": "Oppilas laskee laskun 47 + 6 hyppäämällä ensin seuraavaan täyteen kymmeneen ja sitten loput.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-557",
+       "title": "Yhteenlasku seuraavan tasakymmenen yli",
+       "core": "lukusuora-g1557",
+       "easy": "lukusuora-helppo-g1557-6",
+       "hard": "lukusuora-vaikea-g1557-11"
+      }
+     ],
+     "id": "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+     "routine": "Teippaa lattiaan lukusuora 20–40. Oppilas seisoo luvussa 28 ja saa laskettavaksi + 6. Ensimmäinen hyppy vie kolmeenkymmeneen, toinen on se, mitä jäi. Luokka kirjoittaa molemmat hypyt vihkoon. Tehkää kolme laskua niin, että hyppyjen pituudet vaihtuvat, ja antakaa sitten parille oma lasku.",
+     "tool": {
+      "key": "open-number-line",
+      "slug": "piirra-hypyt",
+      "name": "Piirrä hypyt"
+     },
+     "exit": {
+      "slug": "lukusuora-g1557-2",
+      "title": "Yhteenlasku seuraavan tasakymmenen yli"
+     },
+     "note": {
+      "mistake": "Oppilas hyppää kymmeneen oikein mutta lisää sen jälkeen vielä koko luvun: 28 + 2 + 6. Tai toinen hyppy arvataan, koska kuuden hajotelma ei tule mieleen.",
+      "words": "Peitä loput laskusta kädellä: ”28 ja mitä on 30? Sinulla oli kuusi. Käytit kaksi. Paljonko on vielä taskussa?”",
+      "watch": "Taito nojaa kahteen vanhaan asiaan, kymmenen täydentämiseen ja luvun hajottamiseen. Kun lasku takkuaa, katso kumpi niistä pettää. Yhdeksän kohdalla joku voi lisätä kymmenen ja ottaa yhden pois: hyvä keino."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "1:open-number-line",
+     "title": "Laske tyhjällä lukusuoralla",
+     "objective": "Oppilas piirtää tyhjälle lukusuoralle omat hyppynsä ja laskee niiden avulla yhteen- ja vähennyslaskuja.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-500",
+       "title": "Yhteenlasku tyhjällä lukusuoralla",
+       "core": "lukusuora-g2500",
+       "easy": "lukusuora-helppo-g2500-6",
+       "hard": "lukusuora-vaikea-g2500-11"
+      },
+      {
+       "type": "G2-501",
+       "title": "Vähennyslasku tyhjällä lukusuoralla",
+       "core": "lukusuora-g2501",
+       "easy": "lukusuora-helppo-g2501-6",
+       "hard": "lukusuora-vaikea-g2501-11"
+      }
+     ],
+     "routine": "Piirrä taululle viiva ilman lukuja ja kirjoita laskuksi 38 + 25. Kolme oppilasta näyttää omat hyppynsä: joku lisää ensin kymmenen, joku yhden täyteen kymmeneen. Kaikki päätyvät samaan lukuun. Mikä reitti oli lyhin? Laskekaa sitten 52 − 27 toiseen suuntaan ja verratkaa hyppyjä parin kanssa.",
+     "tool": {
+      "key": "open-number-line",
+      "slug": "piirra-hypyt",
+      "name": "Piirrä hypyt"
+     },
+     "exit": {
+      "slug": "lukusuora-g2500-2",
+      "title": "Yhteenlasku tyhjällä lukusuoralla"
+     },
+     "note": {
+      "mistake": "Vähennyslaskussa hypyt lähtevät oikealle. Osa yrittää piirtää kaikki välit yhden kokoisina, ja viiva loppuu kesken.",
+      "words": "Muistuta, ettei viiva ole viivain: ”Hyppyjen ei tarvitse olla oikean mittaisia. Kirjoita kaaren päälle, montako hyppäsit, ja alle, mihin tulit.”",
+      "watch": "Kerää kolme erilaista ratkaisua samasta laskusta ja aseta ne vierekkäin. Tyhjä lukusuora paljastaa ajattelun: jos oppilas hyppää ykkönen kerrallaan, auta häntä yhdistämään hypyt kymmeneksi."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "1:mental-math-to-100",
+     "title": "Kymmenet ja ykköset erikseen",
+     "objective": "Oppilas laskee kaksinumeroiset luvut yhteen niin, että kymmenet ja ykköset lasketaan ensin erikseen.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-504",
+       "title": "Laske kymmenet ja ykköset erikseen",
+       "core": "paassalaskut-g2504",
+       "easy": "paassalaskut-helppo-g2504-6",
+       "hard": "paassalaskut-vaikea-g2504-11"
+      }
+     ],
+     "id": "1:mental-math-to-100#kymmenet-ja-ykkoset-erikseen",
+     "routine": "Jokainen saa lapun, jossa on kaksinumeroinen luku, ja rakentaa sen kympeistä ja ykkösistä. Kaksi oppilasta yhdistää kasansa: toinen siirtää kaikki kympit yhteen, toinen ykköset. Kirjoittakaa kolme riviä: kymmenet, ykköset ja molemmat yhteensä. Vaihtakaa paria ja laskekaa uusi pari lukuja.",
+     "tool": {
+      "key": "place-value-lab",
+      "slug": "kymmenpaja",
+      "name": "Kymmenpaja"
+     },
+     "exit": {
+      "slug": "paassalaskut-g2504-2",
+      "title": "Laske kymmenet ja ykköset erikseen"
+     },
+     "note": {
+      "mistake": "Kun ykkösistä tulee yli kymmenen, ne kirjoitetaan sellaisenaan perään: 39 + 19 = 418. Toinen virhe on, että viimeinen yhteenlasku jää tekemättä ja vastaukseksi kelpaa kymmenten summa.",
+      "words": "Lue osat ääneen: ”Neljäkymmentä ja kahdeksantoista. Paljonko se on yhteensä?” Järkevyydestä: ”Voiko 39 ja 19 olla yli neljäsataa?”",
+      "watch": "Tämä tapa sopii yhteenlaskuun mutta johtaa vähennyslaskussa helposti harhaan, sillä ykkösistä ei aina voi ottaa. Siihen palataan jakson lopussa, joten älä vielä neuvo sitä vähennyslaskuun."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "2:add-with-blocks",
+     "title": "Kymmenylitys: vaihda kymmenen ykköstä kymmeneksi",
+     "objective": "Oppilas laskee yhteen kaksinumeroisia lukuja ja vaihtaa kymmenen ykköstä yhdeksi kymmeneksi.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-573",
+       "title": "Yhteenlasku kymmenylityksellä: piirrä kympit ja ykköset",
+       "core": "paikka-arvo-g1573",
+       "easy": "paikka-arvo-helppo-g1573-6",
+       "hard": "paikka-arvo-vaikea-g1573-11"
+      },
+      {
+       "type": "G2-203",
+       "title": "Laske palikat yhteen",
+       "core": "paikka-arvo-g2203"
+      }
+     ],
+     "routine": "Pelatkaa pankkia: parilla on kymppisauvoja ja ykköskuutioita, ja kahdella nopalla heitetään lisää ykkösiä. Heti kun ykkösiä on kymmenen, ne viedään pankkiin ja tilalle saa yhden sauvan. Toisella tunnilla sama piirretään: viiva on kymppi, piste on ykkönen. Kymmenen pistettä ympyröidään ja viereen piirretään uusi viiva.",
+     "screen": {
+      "kind": "activity",
+      "id": "place-value-regroup.add-compose-ten.1-nbt-c-4",
+      "slug": "yhteenlasku-kymppiylityksella-kaari-kymppi-2-luokka",
+      "title": "Yhteenlasku kymppiylityksellä – kääri kymppi"
+     },
+     "exit": {
+      "slug": "paikka-arvo-g1573-2",
+      "title": "Yhteenlasku kymmenylityksellä: piirrä kympit ja ykköset"
+     },
+     "note": {
+      "mistake": "Uusi viiva piirretään, mutta ympyröidyt kymmenen pistettä lasketaan silti mukaan. Toinen oppilas ympyröi pisteet ja unohtaa piirtää viivan, jolloin summa on kymmenen liian pieni.",
+      "words": "Vaihto on reilu kauppa: ”Annoit kymmenen ykköstä. Mitä sait tilalle? Ovatko ne ykköset vielä sinulla?”",
+      "watch": "Palikka-arkin laskuissa ei tule vaihtoa lainkaan, joten se sopii ensimmäisen tunnin alkuun. Piirtoarkilla vaihto tulee joka laskussa. Haastavammalla arkilla kahdessa laskussa ei vaihdeta: huomaako oppilas sen itse?"
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "2:subtract-with-blocks",
+     "title": "Vähennyslasku: riko yksi kymmenen",
+     "objective": "Oppilas vähentää kaksinumeroisia lukuja ja vaihtaa yhden kymmenen ykkösiksi, kun ykköset eivät riitä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-513",
+       "title": "Vähennyslasku lainaamalla: pura yksi kymppi",
+       "core": "paikka-arvo-g2513",
+       "easy": "paikka-arvo-helppo-g2513-6",
+       "hard": "paikka-arvo-vaikea-g2513-11"
+      },
+      {
+       "type": "G2-205",
+       "title": "Ota palikat pois",
+       "core": "paikka-arvo-g2205"
+      }
+     ],
+     "routine": "Rakentakaa 32 tikuista: kolme nippua ja kaksi irtotikkua. Kaveri pyytää viisi tikkua. Mistä ne saadaan? Avatkaa yksi nippu ja laskekaa irtotikut uudelleen. Toisella tunnilla kirjoita taululle kuusi laskua, ja luokka päättää käsimerkillä ennen laskemista, pitääkö nippu avata vai riittävätkö ykköset.",
+     "tool": {
+      "key": "exchange-machine",
+      "slug": "vaihtokone",
+      "name": "Vaihtokone"
+     },
+     "exit": {
+      "slug": "paikka-arvo-g2513-2",
+      "title": "Vähennyslasku lainaamalla: pura yksi kymppi"
+     },
+     "note": {
+      "mistake": "Pienempi numero vähennetään aina suuremmasta: 32 − 15 = 23, koska 5 − 2 on 3. Oppilas kiertää ongelman, eikä vastaus tunnu hänestä oudolta.",
+      "words": "Palaa tikkuihin: ”Sinulla on kaksi irtotikkua. Voitko antaa niistä viisi? Mitä teet?” Vaihdon jälkeen: ”Montako nippua on nyt, montako irtotikkua?”",
+      "watch": "Arkin kysymys ”Riittävätkö ykköset?” on tunnin ydin, ja vastaus voi olla myös kyllä. Palikka-arkin laskuissa mitään ei tarvitse rikkoa, joten se sopii ensimmäisen tunnin alkuun lämmittelyksi."
+     },
+     "planDays": 2,
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-sanalliset-tehtavat",
+   "slug": "sanalliset-tehtavat-0-100-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Sanalliset tehtävät 0–100",
+   "metaTitle": "Sanalliset tehtävät 0–100: matematiikka, 2. luokka",
+   "metaDescription": "Sanallisia tehtäviä lukualueella 0–100: palkkimalli, vertailu, kaksi vaihetta ja kokonainen vastaus. 4 oppituntia ja tulostettavat tehtävät 2. luokalle.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:two-step-word-problems",
+     "title": "Palkkimalli auttaa",
+     "objective": "Oppilas merkitsee palkkimalliin tehtävän luvut ja kysymysmerkin ja valitsee mallin avulla laskun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-509",
+       "title": "Palkkimalli: sanalliset tehtävät 0–100",
+       "core": "sanalliset-tehtavat-ruoka-mv-2-g2509",
+       "easy": "sanalliset-tehtavat-helppo-vihannekset-mv-g2509-2",
+       "hard": "sanalliset-tehtavat-vaikea-lelut-g2509"
+      }
+     ],
+     "routine": "Leikkaa paperisuikaleesta pitkä palkki ja taita se kahteen osaan. Kerro tarina: korissa on 32 omenaa, joku tuo lisää, ja nyt niitä on 57. Oppilaat laittavat lukulaput ja kysymysmerkin palkin päälle: mikä on kokonaisuus, mitkä ovat osat? Kertokaa sitten uusi tarina samaan palkkiin.",
+     "tool": {
+      "key": "missing-question",
+      "slug": "lukujen-hajottaminen-ja-kysymyksen-keksiminen-alkuopetus",
+      "name": "Kolme paikkaa"
+     },
+     "exit": {
+      "slug": "sanalliset-tehtavat-leipomo-g2509-2",
+      "title": "Palkkimalli: sanalliset tehtävät 0–100"
+     },
+     "note": {
+      "mistake": "Oppilas etsii tarinasta sanan ”lisää” ja laskee 32 + 57, vaikka lisätty määrä on juuri se, mitä kysytään. Suurin luku päätyy palkissa osan paikalle.",
+      "words": "Ennen laskua: ”Kerro tarina omin sanoin ilman lukuja. Mitä emme vielä tiedä?” Palkista: ”Mihin tulee kaikki yhteensä?”",
+      "watch": "Pyydä näyttämään kysymysmerkin paikka ennen kuin mitään lasketaan. Kun se on oikein, laskutapa löytyy yleensä itsestään. Malli kannattaa täyttää myös silloin, kun oppilas sanoo tietävänsä vastauksen jo."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:two-step-word-problems",
+     "title": "Vertaa: kuinka paljon enemmän?",
+     "objective": "Oppilas vertaa kahta määrää kahden palkin avulla ja laskee niiden eron.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-512",
+       "title": "Vertailutehtävät kahdella palkilla 0–100",
+       "core": "sanalliset-tehtavat-ruoka-mv-2-g2512",
+       "easy": "sanalliset-tehtavat-helppo-vihannekset-mv-g2512-2",
+       "hard": "sanalliset-tehtavat-vaikea-asusteet-g2512"
+      }
+     ],
+     "id": "2:two-step-word-problems#vertaa-kuinka-paljon-enemman",
+     "routine": "Kaksi oppilasta rakentaa tornit: toisessa on 14 palikkaa, toisessa 9. Asettakaa tornit kyljelleen vierekkäin niin, että päät ovat tasan. Mitkä palikat ovat ylimääräisiä? Ne ovat ero. Piirtäkää torneista kaksi palkkia vihkoon ja merkitkää ero katkoviivalla. Keksikää parille uusi vertailu omista tavaroista.",
+     "tool": {
+      "key": "comparison-planks",
+      "slug": "pituuksien-vertailu-lankuilla-alkuopetus",
+      "name": "Lankut"
+     },
+     "exit": {
+      "slug": "sanalliset-tehtavat-luokkahuone-g2512-2",
+      "title": "Vertailutehtävät kahdella palkilla 0–100"
+     },
+     "note": {
+      "mistake": "Sana ”enemmän” saa oppilaan laskemaan luvut yhteen. Haastavammalla arkilla lause on käännetty: jos punaisessa on 48 vähemmän kuin sinisessä, sinisessä on enemmän, eikä silloin vähennetä.",
+      "words": "Kysy aina ensin: ”Kummassa on enemmän?” Vasta sitten: ”Paljonko pitää lisätä pienempään, jotta määrät ovat samat?”",
+      "watch": "Kaksi oikeaa kysymystä elää rinnakkain, ”kuinka paljon enemmän” ja ”kuinka paljon vähemmän”, ja ero on sama luku. Huomaako oppilas sen? Pyydä piirtämään pidempi palkki sille, jolla on enemmän."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:two-step-word-problems",
+     "title": "Kaksi vaihetta",
+     "objective": "Oppilas ratkaisee sanallisen tehtävän kahdessa vaiheessa ja käyttää ensimmäistä vastausta seuraavassa laskussa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-511",
+       "title": "Kaksivaiheiset sanalliset tehtävät 0–100",
+       "core": "sanalliset-tehtavat-lelut-g2511",
+       "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g2511",
+       "hard": "sanalliset-tehtavat-vaikea-leipomo-g2511"
+      }
+     ],
+     "id": "2:two-step-word-problems#kaksi-vaihetta",
+     "routine": "Näytelkää tarina bussista: kyydissä on 25 matkustajaa, pysäkillä kyytiin nousee 12 ja seuraavalla jää pois 8. Joka pysäkillä kuljettaja kirjoittaa taululle uuden luvun. Miksi ensimmäinen vastaus tarvitaan toiseen laskuun? Toisella tunnilla parit kirjoittavat oman kahden pysäkin tarinan ja vaihtavat sen toisen parin kanssa.",
+     "exit": {
+      "slug": "sanalliset-tehtavat-hedelmat-g2511-2",
+      "title": "Kaksivaiheiset sanalliset tehtävät 0–100"
+     },
+     "note": {
+      "mistake": "Laskeminen loppuu ensimmäiseen vastaukseen, koska paperilla on jo jokin luku. Toinen tapa eksyä on aloittaa jälkimmäinen lasku uudestaan tarinan alkuluvusta.",
+      "words": "Jaa tarina kahteen: ”Mitä tapahtuu ensin? Montako niitä on sen jälkeen? Mitä tapahtuu sitten?” Lopuksi: ”Lue kysymys uudelleen. Vastaako lukusi siihen?”",
+      "watch": "Helpommalla ja perusarkilla vaiheet a ja b ovat valmiina, haastavammalla oppilas jakaa tarinan itse. Jos kaksi samansuuntaista muutosta yhdistetään yhdeksi laskuksi, se on oikein. Pyydä silloin perustelu."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "2:two-step-word-problems",
+     "title": "Kysymys, lasku ja vastaus",
+     "objective": "Oppilas keksii puuttuvan kysymyksen, kirjoittaa laskun ja vastaa kokonaisella lauseella tai yksikön kanssa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-506",
+       "title": "Sanalliset tehtävät 0–100: kysymys, lasku, vastaus",
+       "core": "sanalliset-tehtavat-vihannekset-mv-g2506",
+       "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g2506",
+       "hard": "sanalliset-tehtavat-vaikea-leipomo-g2506"
+      }
+     ],
+     "id": "2:two-step-word-problems#kysymys-lasku-ja-vastaus",
+     "routine": "Kirjoita taululle vain tilanne: ”Laatikossa on 43 porkkanaa. Toivo tuo vielä 25.” Mitä tästä voi kysyä? Kerää ainakin kolme kysymystä ja merkitkää, mihin niistä tarina antaa vastauksen. Sitten jokainen pari kirjoittaa ruutupaperille kolme otsikkoa: kysymys, lasku ja vastaus, ja täyttää ne omasta tilanteestaan.",
+     "exit": {
+      "slug": "sanalliset-tehtavat-hedelmat-g2506-2",
+      "title": "Sanalliset tehtävät 0–100: kysymys, lasku, vastaus"
+     },
+     "note": {
+      "mistake": "Puuttuvan kysymyksen tilalle kirjoitetaan vastaus tai lasku. Jotkut keksivät kysymyksen, johon tilanteessa ei ole tietoa, esimerkiksi paljonko porkkanat maksoivat.",
+      "words": "Anna alku: ”Kuinka monta…” Sitten: ”Löytyykö vastaus näistä luvuista?” Vastauksesta: ”Kuusikymmentäkahdeksan mitä?”",
+      "watch": "Pelkkä luku ei vielä vastaa kysymykseen: 68 porkkanaa on vastaus, 68 ei ole. Helpommalla arkilla kysymykset ovat valmiina. Samaan tilanteeseen sopii monta kysymystä, joten lue oppilaan oma kysymys ennen kuin tarkistat laskun."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-kappaleet-ja-kuviot",
+   "slug": "kappaleet-ja-tasokuviot-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kappaleet ja tasokuviot",
+   "metaTitle": "Kappaleet ja tasokuviot: matematiikka, 2. luokka",
+   "metaDescription": "Kappaleiden tahkot, särmät ja kärjet, rakennussuunnitelma kuutioista ja kuvioiden piirtäminen ruutupaperille. 4 oppituntia ja tulostettavat tehtävät.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:solids-in-real-life",
+     "title": "Kappaleet ympärillämme",
+     "objective": "Oppilas tunnistaa kuution, suorakulmaisen särmiön, lieriön, kartion, pallon ja pyramidin arjen esineistä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Esiopetuksen opetussuunnitelman perusteet",
+       "code": null,
+       "title": "Tutkin ja toimin ympäristössäni"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-243",
+       "title": "Kappaleet ympärillämme",
+       "core": "geometria-g2243",
+       "easy": "geometria-helppo-g2243-7",
+       "hard": "geometria-vaikea-g2243-12"
+      }
+     ],
+     "routine": "Lähtekää kappalejahtiin: jokaisella ryhmällä on lista kuudesta kappaleesta, ja luokasta, käytävältä ja pihalta etsitään jokaiselle esimerkki. Pakkaukset voi tuoda pöydälle, muut piirretään. Kootkaa löydöt taululle. Mitä kappaletta löytyi eniten, ja miksi maitopurkin muoto on kaupassa kätevä?",
+     "screen": {
+      "kind": "activity",
+      "id": "choice-board.flat-solid.k-g-a-3",
+      "slug": "littea-vai-kappale",
+      "title": "Litteä vai kappale?"
+     },
+     "exit": {
+      "slug": "geometria-g2243-2",
+      "title": "Kappaleet ympärillämme"
+     },
+     "maker": {
+      "id": "shapes-geometry",
+      "name": "Muodot ja geometria",
+      "slug": "muodot-ja-geometria-tee-omat-tehtavat",
+      "template": "G2-243"
+     },
+     "note": {
+      "mistake": "Kappaleesta käytetään tasokuvion nimeä: pallo on ”ympyrä” ja noppa ”neliö”. Kartio ja pyramidi menevät sekaisin, koska molemmissa on huippu.",
+      "words": "Anna kappale käteen: ”Voiko tämän nostaa pöydältä? Silloin se on kappale. Millainen pohja sillä on, pyöreä vai kulmikas?”",
+      "watch": "Arkilla ovat särmiö, pallo, kuutio ja lieriö; kartiota ja pyramidia harjoitellaan vain kappalejahdissa, joten etsikää niistä kunnon esimerkit. Jäätelötötterö on kartio, vaikka se on kärjellään. Hyväksy löydöt, joissa muoto on lähellä oikeaa, ja keskustelkaa, mikä kohta esineessä poikkeaa kappaleesta."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:3d-faces-edges-vertices",
+     "title": "Tahkot, särmät ja kärjet",
+     "objective": "Oppilas laskee kappaleen tasaiset pinnat, särmät ja kärjet ja käyttää niistä oikeita nimiä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T9",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 3–6"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-242",
+       "title": "Laske tasaiset pinnat",
+       "core": "geometria-g2242",
+       "easy": "geometria-helppo-g2242",
+       "hard": "geometria-vaikea-g2242"
+      },
+      {
+       "type": "G2-246",
+       "title": "Laske kärjet",
+       "core": "geometria-g2246",
+       "easy": "geometria-helppo-g2246-3",
+       "hard": "geometria-vaikea-g2246-4"
+      }
+     ],
+     "routine": "Rakentakaa kuutio tikuista ja muovailuvahapalloista: pallot ovat kärkiä, tikut särmiä. Laskekaa ne ennen kuin luettelette pinnat. Toisella tunnilla otetaan pahvilaatikko: merkitkää jokaiseen tahkoon numero, teipatkaa särmät värillisellä teipillä ja liimatkaa kärkiin tarrat. Täyttäkää taulukko kuutiosta, särmiöstä ja pyramidista.",
+     "screen": {
+      "kind": "page",
+      "slug": "geometria-g2246-2",
+      "title": "Laske kärjet"
+     },
+     "exit": {
+      "slug": "geometria-g2242-2",
+      "title": "Laske tasaiset pinnat"
+     },
+     "maker": {
+      "id": "shapes-geometry",
+      "name": "Muodot ja geometria",
+      "slug": "muodot-ja-geometria-tee-omat-tehtavat",
+      "template": "G2-242"
+     },
+     "note": {
+      "mistake": "Kuvasta lasketaan vain se, mikä näkyy, ja kuutioon tulee kolme pintaa. Käsissä pyörivästä kappaleesta sama kärki tulee lasketuksi kahteen kertaan.",
+      "words": "Sovi merkintä: ”Laita tarra siihen, minkä olet jo laskenut.” Sanoista: ”Särmässä kaksi tahkoa kohtaa. Kärjessä kohtaavat särmät. Näytä molemmat sormella.”",
+      "watch": "Arkeilla lasketaan tasaiset pinnat ja kärjet, särmät vain rakentamalla. Lieriössä on kaksi tasaista pintaa, pallossa ei yhtään, ja nolla on oikea vastaus. Pyramidin pohja unohtuu helposti: kääntäkää se ympäri."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "2:cube-buildings-plans",
+     "title": "Rakennussuunnitelma kuutioista",
+     "objective": "Oppilas lukee suunnitelmaa, jossa luku kertoo päällekkäisten kuutioiden määrän, ja piirtää suunnitelman rakennuksesta.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "T9",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-967",
+       "title": "Rakennussuunnitelma kuutioista",
+       "core": "geometria-g2967",
+       "easy": "geometria-helppo-g2967-6",
+       "hard": "geometria-vaikea-g2967-11"
+      }
+     ],
+     "routine": "Pari istuu selät vastakkain. Toinen rakentaa ruudukkopaperin päälle talon enintään kymmenestä kuutiosta ja kirjoittaa siitä suunnitelman lukuina. Toinen saa vain lapun ja rakentaa saman. Asettakaa talot vierekkäin: ovatko ne samanlaiset? Jos eivät, kumpi pitää korjata, suunnitelma vai talo?",
+     "exit": {
+      "slug": "geometria-g2967-2",
+      "title": "Rakennussuunnitelma kuutioista"
+     },
+     "note": {
+      "mistake": "Suunnitelman luvut luetaan rakennuksen kuvana edestä, jolloin ylin rivi nousee ylimmäksi kerrokseksi. Takimmaisten kuutioiden alla olevat kuutiot jäävät laskematta.",
+      "words": "Seiso kuutioiden yläpuolella: ”Nyt olet lintu. Mitä ruutuja näet, ja montako kuutiota kussakin on päällekkäin?” Edestä-sana osoittaa, mistä suunnasta rakennusta katsotaan.",
+      "watch": "Laskeeko oppilas luvut yhteen saadakseen kuutioiden määrän vai rakentaako hän kaiken ensin? Molemmat ovat hyviä. Tyhjään ruutuun kuuluu nolla, ja sen kirjoittaminen on helppo unohtaa."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:draw-shapes-on-grid",
+     "title": "Piirrä kuviot ruutupaperille",
+     "objective": "Oppilas piirtää suorakulmion, neliön ja kolmion ruutupaperille annettujen mittojen mukaan ja nimeää ne tarkasti.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T9",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-964",
+       "title": "Piirrä kuviot ruutupaperille",
+       "core": "geometria-g2964",
+       "easy": "geometria-helppo-g2964-6",
+       "hard": "geometria-vaikea-g2964-11"
+      }
+     ],
+     "routine": "Jokainen tarvitsee ruutuvihon, viivaimen ja terävän kynän. Opettaja sanelee: ”Suorakulmio, leveys yhdeksän ruutua ja korkeus neljä.” Merkitkää ensin neljä kärkeä pisteinä, vasta sitten sivut viivaimella. Vertailkaa parin kanssa päällekkäin ikkunaa vasten: osuvatko sivut kohdakkain? Lopuksi pari sanelee toiselle oman kuvion.",
+     "exit": {
+      "slug": "geometria-g2964-2",
+      "title": "Piirrä kuviot ruutupaperille"
+     },
+     "note": {
+      "mistake": "Laskeminen alkaa ruudukon viivoista eikä ruuduista, ja sivu jää yhden ruudun liian lyhyeksi. Neliö nimetään suorakulmioksi, vaikka arkki pyytää tarkinta nimeä.",
+      "words": "Kuljettakaa sormea sivua pitkin: ”Yksi ruutu, kaksi ruutua.” Nimestä: ”Ovatko kaikki sivut yhtä pitkät? Silloin sillä on oma, tarkempi nimi.”",
+      "watch": "Neliö on suorakulmio, jonka sivut ovat yhtä pitkät, joten molemmat nimet pitävät paikkansa. Käyttääkö oppilas viivainta niin, että se pysyy paikallaan? Anna aikaa: siisti piirtäminen on tässä osa taitoa."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-kertolasku-alkaa",
+   "slug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertolasku: kertotaulut 2, 5 ja 10",
+   "metaTitle": "Kertolasku: kertotaulut 2, 5 ja 10: matematiikka, 2. luokka",
+   "metaDescription": "Kertolaskun alku: yhteenlaskusta kertolaskuun, rivit ja sarakkeet, vaihdannaisuus sekä kertotaulut 2, 5 ja 10. 5 oppituntia ja tulostettavat tehtävät.",
+   "days": 10,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:equal-groups-times",
+     "title": "Yhteenlaskusta kertolaskuun",
+     "objective": "Oppilas näkee yhtä suuret ryhmät, laskee ne toistuvana yhteenlaskuna ja kirjoittaa niistä kertolaskun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-209",
+       "title": "Toistuva yhteenlasku",
+       "core": "kertolaskun-alkeet-elaimet-g2209",
+       "easy": "kertolaskun-alkeet-helppo-huonekalut-mv-g2209-2",
+       "hard": "kertolaskun-alkeet-vaikea-hedelmat-g2209"
+      },
+      {
+       "type": "G2-210",
+       "title": "Yhteenlaskusta kertolaskuun",
+       "core": "kertolaskun-alkeet-elaimet-g2210",
+       "easy": "kertolaskun-alkeet-helppo-matelijat-ja-sammakkoelaimet-g2210",
+       "hard": "kertolaskun-alkeet-vaikea-leirielama-g2210"
+      }
+     ],
+     "routine": "Pyydä viisi oppilasta eteen: kuinka monta kättä? Kirjoita 2 + 2 + 2 + 2 + 2 ja sen alle 5 · 2, viisi kertaa kaksi. Jatkakaa sormilla ja tuolinjaloilla. Toisella tunnilla ryhmä asettaa lautasille palikoita niin, että joka lautasella on yhtä monta. Muut lukevat lautaset laskuna. Lopuksi yhdeltä lautaselta otetaan palikka pois: voiko tästä vielä kirjoittaa kertolaskun? Jokainen kirjoittaa yhden ryhmittelyn laskuna vihkoon.",
+     "screen": {
+      "kind": "activity",
+      "id": "array.equal-groups.2-oa-c-4",
+      "slug": "tee-yhta-suuret-ryhmat",
+      "title": "Yhtä suuret ryhmät – toistuva yhteenlasku"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-muodot-g2209",
+      "title": "Toistuva yhteenlasku"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G2-209"
+     },
+     "note": {
+      "mistake": "Kertolasku 2 · 4 lasketaan 2 + 4 = 6. Toinen oppilas laskee ryhmät mutta ei sitä, mitä niissä on, ja vastaa kaksi.",
+      "words": "Lue piste sanoilla: ”Kaksi kertaa neljä, kaksi nelosta.” Osoita samalla renkaat: ”Montako ryhmää on? Montako on yhdessä?”",
+      "watch": "Ensimmäinen luku kertoo ryhmien määrän, toinen ryhmän koon. Pidä kiinni samasta lukutavasta koko jakson ajan. Jos ryhmät ovat erisuuret, kertolasku ei sovi: osaako oppilas sanoa sen itse?"
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "2:arrays",
+     "title": "Rivit ja sarakkeet",
+     "objective": "Oppilas lukee ruudukosta rivien määrän ja rivin pituuden ja kirjoittaa siitä kertolaskun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-211",
+       "title": "Rivit ja sarakkeet",
+       "core": "kertolaskun-alkeet-ajoneuvot-g2211",
+       "easy": "kertolaskun-alkeet-helppo-ruokakaupassa-g2211-2",
+       "hard": "kertolaskun-alkeet-vaikea-ruokakaupassa-g2211-104"
+      },
+      {
+       "type": "G2-212",
+       "title": "Valitse ruudukko",
+       "core": "kertolaskun-alkeet-ajoneuvot-g2212",
+       "easy": "kertolaskun-alkeet-helppo-metsan-elaimet-g2212",
+       "hard": "kertolaskun-alkeet-vaikea-lentavat-asiat-g2212",
+       "landing": "rivit-ja-sarakkeet-2-luokka"
+      }
+     ],
+     "routine": "Etsikää luokasta rivejä ja sarakkeita: ikkunan ruudut, munakenno, värikynärasia. Sitten jokainen latoo napeista viisi riviä, joissa on kaksi nappia, ja sanoo laskun. Opettaja nostaa kortin 3 · 7, ja kaikki rakentavat sen. Kävelkää kierros: ovatko kaikkien ruudukot samassa asennossa? Lopuksi jokainen kirjoittaa yhden ruudukon laskuna vihkoon.",
+     "tool": {
+      "key": "baking-tray",
+      "slug": "kertolasku-kertotaulu-pullapelti-alkuopetus",
+      "name": "Pullapelti"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "array.build-array.2-oa-c-4",
+      "slug": "rakenna-suorakulmainen-taulukko",
+      "title": "Rakenna suorakulmainen taulukko – yhteismäärä toistuvalla yhteenlaskulla"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-hedelmat-g2211",
+      "title": "Rivit ja sarakkeet"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G2-211"
+     },
+     "note": {
+      "mistake": "Oppilas laskee kulmanapin kahteen kertaan ja saa riviin yhden liian vähän tai liikaa. Ruudukkoa valitessa hän ottaa ensimmäisen kuvan, jossa näkyy jompikumpi luvuista.",
+      "words": "Vedä käsi riviä pitkin: ”Tämä on yksi rivi. Montako riviä on?” Sitten: ”Montako on yhdessä rivissä?” Kirjoittakaa luvut tässä järjestyksessä.",
+      "watch": "Näillä arkeilla 3 · 5 on kolme riviä, joissa on viisi. Jos joku sanoo, että 5 · 3 on yhtä paljon, hän on oikeassa: siihen palataan heti seuraavalla tunnilla."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "3:commutative",
+     "title": "Vaihdannaisuus: 3 · 5 ja 5 · 3",
+     "objective": "Oppilas huomaa, että kertolaskun lukujen paikan voi vaihtaa eikä tulo muutu.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-314",
+       "title": "Vaihda tekijöiden järjestystä",
+       "core": "kertolaskun-alkeet-ajoneuvot-g3314",
+       "easy": "kertolaskun-alkeet-helppo-jalkiruoat-ja-makeiset-g3314",
+       "hard": "kertolaskun-alkeet-vaikea-maatilan-elaimet-g3314"
+      }
+     ],
+     "routine": "Jokainen värittää ruutupaperille kolme riviä, joissa on viisi ruutua, ja leikkaa kuvion irti. Kirjoittakaa sen taakse 3 · 5. Kääntäkää paperi kyljelleen: nyt rivejä on viisi ja jokaisessa kolme ruutua. Lisättiinkö ruutuja, otettiinko niitä pois? Kokeilkaa parin kanssa kahta omaa suorakulmiota.",
+     "screen": {
+      "kind": "page",
+      "slug": "kertolaskun-alkeet-leipomo-g3314-2",
+      "title": "Vaihda tekijöiden järjestystä"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-hedelmat-g3314",
+      "title": "Vaihda tekijöiden järjestystä"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-314"
+     },
+     "note": {
+      "mistake": "Oppilas laskee käännetyn ruudukon alusta asti uudelleen ja ihmettelee, että vastaus on sama. Jotkut yleistävät säännön myös vähennyslaskuun.",
+      "words": "Käännä paperia edestakaisin: ”Mikä muuttui? Mikä pysyi?” Laskusta: ”Jos tiedät, että 3 · 5 on 15, mitä tiedät jo toisesta?”",
+      "watch": "Kolme laatikkoa, joissa on neljä omenaa, on eri tilanne kuin neljä laatikkoa, joissa on kolme, vaikka omenoita on yhtä monta. Haastavammalla arkilla on isoja ruudukoita: niissä saa laskea rivin kerrallaan."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "3:times-tables",
+     "title": "Kahden kertotaulu",
+     "objective": "Oppilas osaa kahden kertotaulun ja käyttää siihen tuplia.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-364",
+       "title": "2:n kertotaulu",
+       "core": "kertotaulut-g3364",
+       "easy": "kertotaulut-helppo-g3364-4",
+       "hard": "kertotaulut-vaikea-g3364-6",
+       "landing": "2n-kertotaulu"
+      }
+     ],
+     "routine": "Seisokaa ringissä ja luetelkaa kahden välein: joka toinen luku kuiskataan, joka toinen sanotaan ääneen. Sitten yksi oppilas pyytää kuusi muuta eteen. Montako jalkaa? Toisella tunnilla tehdään laskukortit: etupuolella 7 · 2, takana 14. Pari harjoittelee ne läpi ja panee syrjään ne, jotka tulevat jo heti.",
+     "tool": {
+      "key": "baking-tray",
+      "slug": "kertolasku-kertotaulu-pullapelti-alkuopetus",
+      "name": "Pullapelti"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kertotaulut-g3364-3",
+      "title": "2:n kertotaulu"
+     },
+     "exit": {
+      "slug": "kertotaulut-g3364-2",
+      "title": "2:n kertotaulu"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-364"
+     },
+     "note": {
+      "mistake": "Taulu osataan luetella alusta mutta yksittäistä laskua ei: 8 · 2 löytyy vain aloittamalla ykkösestä. Kertomisen tilalla näkyy vielä yhteenlasku, 9 · 2 = 11.",
+      "words": "Muistuta tuplista: ”Kaksi kertaa seitsemän on tupla-seitsemän. Tiedät sen jo.” Jos laskut 7 · 2 ja 2 · 7 ovat vierekkäin, kysy, kumpi auttaa.",
+      "watch": "Haastavammalla arkilla on myös laskuja, joissa kakkonen on edessä. Ne ratkeavat, kun lukujen paikkaa vaihtaa. Merkitse, mitkä laskut vievät vielä aikaa: usein ne ovat 6 · 2, 7 · 2, 8 · 2 ja 9 · 2."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:times-tables",
+     "title": "Kymmenen ja viiden kertotaulu",
+     "objective": "Oppilas osaa kymmenen ja viiden kertotaulut ja huomaa, että 6 · 5 on puolet laskusta 6 · 10.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-366",
+       "title": "10:n kertotaulu",
+       "core": "kertotaulut-g3366",
+       "easy": "kertotaulut-helppo-g3366-4",
+       "hard": "kertotaulut-vaikea-g3366-6",
+       "landing": "10n-kertotaulu"
+      },
+      {
+       "type": "G3-365",
+       "title": "5:n kertotaulu",
+       "core": "kertotaulut-g3365",
+       "easy": "kertotaulut-helppo-g3365-4",
+       "hard": "kertotaulut-vaikea-g3365-6",
+       "landing": "5n-kertotaulu"
+      }
+     ],
+     "id": "3:times-tables#kymmenen-ja-viiden-kertotaulu",
+     "routine": "Laskekaa ensin kymmenen sentin kolikoita ääneen: 10, 20, 30. Vaihtakaa tilalle viiden sentin kolikot. Montako viitosta tarvitaan, jotta rahaa on yhtä paljon kuin neljässä kympissä? Toisella tunnilla luetaan kellotaulua: minuuttiviisari hyppää viisi minuuttia numerosta toiseen, ja luokka sanoo kertolaskun jokaisesta hypystä.",
+     "tool": {
+      "key": "baking-tray",
+      "slug": "kertolasku-kertotaulu-pullapelti-alkuopetus",
+      "name": "Pullapelti"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kertotaulut-g3366-3",
+      "title": "10:n kertotaulu"
+     },
+     "exit": {
+      "slug": "kertotaulut-g3366-2",
+      "title": "10:n kertotaulu"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-366"
+     },
+     "note": {
+      "mistake": "Kymmenen taulu opitaan temppuna ”lisää nolla”, eikä oppilas osaa kertoa, mitä 6 · 10 tarkoittaa. Viiden taulussa hypätään yhden luvun yli ja jatketaan siitä.",
+      "words": "Kysy merkitystä: ”Kuusi kymppiä. Paljonko se on?” Viitosista: ”Tiedät, että 6 · 10 on 60. Puolet siitä on 6 · 5.”",
+      "watch": "Kaikki viiden taulun tulot päättyvät nollaan tai viiteen. Huomaako oppilas, milloin tulee viitonen? Tehkää kymmenen taulu ensimmäisellä ja viiden taulu toisella tunnilla, älkää molempia samaan aikaan."
+     },
+     "planDays": 2,
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-taulukot-ja-diagrammit",
+   "slug": "taulukot-ja-pylvasdiagrammit-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Taulukot ja pylväsdiagrammit",
+   "metaTitle": "Taulukot ja pylväsdiagrammit: matematiikka, 2. luokka",
+   "metaDescription": "Kerää tietoa, merkitse tukkimiehen kirjanpidolla, tee taulukko ja pylväsdiagrammi ja kerro, mitä diagrammi näyttää. 4 oppituntia, 2. luokka.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:bar-graphs",
+     "title": "Tukkimiehen kirjanpidosta pylväsdiagrammiin",
+     "objective": "Oppilas lukee tukkimiehen kirjanpitoa, piirtää siitä pylväät ja vastaa kysymyksiin diagrammin avulla.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T11",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-239",
+       "title": "Tukkimiehen kirjanpidosta pylväsdiagrammiksi",
+       "core": "kaaviot-ajoneuvot-g2239",
+       "easy": "kaaviot-helppo-maatilan-elaimet-g2239",
+       "hard": "kaaviot-vaikea-muodot-g2239",
+       "landing": "diagrammit-tehtavat-2-luokka"
+      },
+      {
+       "type": "G2-237",
+       "title": "Diagrammietsivä",
+       "core": "kaaviot-elaimet-g2237",
+       "easy": "kaaviot-helppo-muodot-g2237",
+       "hard": "kaaviot-vaikea-lentavat-asiat-g2237"
+      }
+     ],
+     "id": "2:bar-graphs#tukkimiehen-kirjanpidosta-pylvasdiagrammiin",
+     "routine": "Avatkaa verhot ja laskekaa viiden minuutin ajan, mitä ikkunasta tai pihalta näkyy: autoja, pyöriä, lintuja, kävelijöitä. Yksi ryhmä merkitsee kutakin viivoilla, ja joka viides viiva vedetään edellisten neljän yli. Rakentakaa tuloksesta pylväät palikoista pöydälle. Mitä nähtiin eniten? Montako yhteensä?",
+     "tool": {
+      "key": "class-graph",
+      "slug": "luokan-diagrammi",
+      "name": "Luokan diagrammi"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "graph-it.bar-graph.2-md-d-10",
+      "slug": "pylvasdiagrammi-rakenna-ja-lue-2-luokka",
+      "title": "Pipin pinoaita – rakenna ja lue pylväsdiagrammi"
+     },
+     "exit": {
+      "slug": "kaaviot-lelut-g2239",
+      "title": "Tukkimiehen kirjanpidosta pylväsdiagrammiksi"
+     },
+     "maker": {
+      "id": "graphs-data",
+      "name": "Kaaviot ja tiedot",
+      "slug": "kaaviot-ja-tiedot-tee-omat-tehtavat",
+      "template": "G2-239"
+     },
+     "note": {
+      "mistake": "Viiden viivan nippuun lasketaan vain neljä pystyviivaa. Pylväs väritetään yhden ruudun liian korkeaksi, koska laskeminen alkaa nollaviivasta.",
+      "words": "Lue nippu yhtenä: ”Tässä on viisi. Jatka siitä: kuusi, seitsemän.” Pylväästä: ”Mille viivalle sen yläreunan pitää osua?”",
+      "watch": "Diagrammiarkilla kysytään kahden pylvään summaa ja erotusta kuvilla. Tarkista, lukeeko oppilas korkeuden asteikolta vai arvioiko hän sen silmällä. Viivain vaakasuoraan pylvään päälle auttaa lukemaan."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:chart-words-and-own-questions",
+     "title": "Taulukko: rivi, sarake ja oma kysymys",
+     "objective": "Oppilas etsii taulukosta tiedon rivin ja sarakkeen avulla ja keksii kysymyksen, johon taulukko vastaa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T11",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-940",
+       "title": "Taulukko: rivi, sarake ja oma kysymys",
+       "core": "kaaviot-g2940",
+       "easy": "kaaviot-helppo-g2940-6",
+       "hard": "kaaviot-vaikea-g2940-11"
+      }
+     ],
+     "routine": "Teippaa lattialle taulukko: riveillä omena, banaani ja päärynä, sarakkeissa 2A, 2B ja 2C. Kirjoita ruutuihin luvut lapuilla. Oppilas kuulee ohjeen ”banaanit, 2C”, kävelee rivin alusta ja sarakkeen yläreunasta ruutuun ja lukee luvun. Sen jälkeen jokainen keksii yhden kysymyksen, ja joku muu käy seisomaan vastauksen kohdalle. Tehkää sitten helpompi arkki kaikki yhdessä: siinä on samanlainen taulukko.",
+     "exit": {
+      "slug": "kaaviot-g2940-2",
+      "title": "Taulukko: rivi, sarake ja oma kysymys"
+     },
+     "note": {
+      "mistake": "Rivi ja sarake vaihtuvat keskenään, tai katse putoaa viereiselle riville. Oma kysymys on usein sellainen, johon taulukko ei vastaa: kuka söi omenat?",
+      "words": "Kaksi sormea liikkuu yhtä aikaa: ”Toinen kulkee riviä vasemmalta oikealle, toinen saraketta ylhäältä alas. Missä ne kohtaavat?”",
+      "watch": "Taulukko on helpommalla ja haastavammalla arkilla; perusarkilla ja lopetusarkilla luetaan pylväsdiagrammia ja keksitään siitä kysymys. Haastavammalla arkilla annetaan vastaus, ja oppilas keksii siihen sopivan kysymyksen: sopivia on monta. Paperin reuna rivin alla estää katsetta hyppimästä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:what-the-graph-tells",
+     "title": "Oma kysely: mitä diagrammi kertoo?",
+     "objective": "Oppilas tekee pienen kyselyn, piirtää siitä diagrammin ja erottaa, mitä diagrammi kertoo ja mitä se ei kerro.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T11",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-971",
+       "title": "Oma kysely: mitä diagrammi kertoo?",
+       "core": "kaaviot-g2971",
+       "easy": "kaaviot-helppo-g2971-6",
+       "hard": "kaaviot-vaikea-g2971-11"
+      }
+     ],
+     "routine": "Ensimmäisellä tunnilla jokainen pari valitsee kysymyksen ja neljä vastausvaihtoehtoa: mikä välipala, mikä leikki, miten kuljet kouluun. Kiertäkää luokassa niin, että jokainen vastaa kerran, ja merkitkää viivat. Toisella tunnilla vastauksista piirretään pylväät, ja pari kertoo luokalle kaksi asiaa, jotka kuvasta näkee, ja yhden, jota siitä ei näe.",
+     "exit": {
+      "slug": "kaaviot-g2971-2",
+      "title": "Oma kysely: mitä diagrammi kertoo?"
+     },
+     "note": {
+      "mistake": "Oppilas lukee diagrammiin omaa tietoaan: ”Omena sai eniten ääniä, koska se on halvin.” Diagrammi kertoo vain, montako vastausta tuli. Kyselyssä sama kaveri vastaa helposti kahteen kertaan.",
+      "words": "Kysy joka väitteestä: ”Mistä kohdasta sen näkee? Näytä.” Jos kohtaa ei löydy, sano: ”Se voi olla totta, mutta tämä kuva ei kerro sitä.”",
+      "watch": "Vastausten määrän pitää täsmätä: jos kysyit kymmeneltä, viivoja on kymmenen. Valitkaa aiheita, joista kenenkään ei tarvitse kertoa kotinsa asioita. Haastavampi arkki on pohja omalle kyselylle."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "2:scaled-pictograph",
+     "title": "Kuvadiagrammi: yksi kuva on kaksi",
+     "objective": "Oppilas lukee kuvadiagrammia, jossa yksi kuva tarkoittaa kahta, ja kertoo todellisen määrän.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T11",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-238",
+       "title": "Joka kuva on kaksi",
+       "core": "kaaviot-ajoneuvot-g2238",
+       "easy": "kaaviot-helppo-musiikki-g2238",
+       "hard": "kaaviot-vaikea-vihannekset-g2238"
+      }
+     ],
+     "routine": "Tehkää seinälle diagrammi kenkäpareista: jokaista kahta kenkää kohti piirretään yksi kuva. Montako kenkää on, jos rivillä on viisi kuvaa? Vaihda sitten sopimusta: nyt sama kuva tarkoittaa kahta omenaa. Pohtikaa, miksi kuka tahansa ei ymmärtäisi seinää, jos selitys puuttuisi sen alta.",
+     "screen": {
+      "kind": "page",
+      "slug": "kaaviot-lemmikit-g2238-2",
+      "title": "Joka kuva on kaksi"
+     },
+     "exit": {
+      "slug": "kaaviot-hedelmat-g2238",
+      "title": "Joka kuva on kaksi"
+     },
+     "maker": {
+      "id": "graphs-data",
+      "name": "Kaaviot ja tiedot",
+      "slug": "kaaviot-ja-tiedot-tee-omat-tehtavat",
+      "template": "G2-238"
+     },
+     "note": {
+      "mistake": "Kuvat lasketaan yksitellen, ja viisi kuvaa on viisi. Toisinaan ensimmäinen rivi tuplataan oikein, ja seuraavat unohtuvat.",
+      "words": "Osoita selitystä rivin alla ennen laskemista: ”Mitä yksi kuva tarkoittaa tässä? Laske siis kahden välein.”",
+      "watch": "Kahden kertotaulu on juuri opittu: käyttääkö oppilas sitä vai hyppiikö hän kuvia kahden välein? Rivin alussa oleva kuva on otsikko, eikä sitä lasketa mukaan. Näytä se yhdessä ensimmäiseltä riviltä."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-ohjelmointi",
+   "slug": "ohjelmointi-reitti-ja-virheen-etsinta-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Ohjelmointi: reitti ja virheen etsintä",
+   "metaTitle": "Ohjelmointi: reitti ja virheen etsintä | 2. luokka",
+   "metaDescription": "Ohjelmoinnin alkeita 2. luokalla: kuvaa reitti, ohjaa robotti, etsi ohjelman virhe ja lue ruutukoordinaatit. 4 oppituntia ja tulostettavat tehtävät.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:routes-on-a-plan",
+     "title": "Reitti kartalla: kulje ja kerro",
+     "objective": "Oppilas kulkee kartalla ohjeen mukaan ja kertoo reitin ruutuina ja käännöksinä oikealle ja vasemmalle.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T12",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-962",
+       "title": "Reitti kartalla: kulje ja kerro",
+       "core": "kartat-ja-ilmansuunnat-g2962",
+       "easy": "kartat-ja-ilmansuunnat-helppo-g2962-6",
+       "hard": "kartat-ja-ilmansuunnat-vaikea-g2962-11"
+      }
+     ],
+     "routine": "Tehkää luokan lattialle ruudukko teipistä ja merkitkää siihen koulu, kirjasto ja uimahalli. Yksi oppilas on kulkija ja seisoo ruudussa katse eteenpäin. Muut antavat ohjeita: kulje kaksi ruutua, käänny oikealle. Käännös tehdään paikallaan. Lopuksi kaksi ryhmää keksii saman reitin takaisin: mitkä käännökset vaihtuvat?",
+     "exit": {
+      "slug": "kartat-ja-ilmansuunnat-g2962-2",
+      "title": "Reitti kartalla: kulje ja kerro"
+     },
+     "note": {
+      "mistake": "Oikea ja vasen päätellään oppilaan omasta kehosta eikä kulkijan katseesta. Kun nuoli osoittaa alaspäin, vastaus menee silloin ristiin. Lähtöruutu lasketaan mukaan askeliin.",
+      "words": "Anna paperin kääntyä kulkijan mukana: ”Olet nuoli ja katsot tähän suuntaan. Kumpi kätesi on kirjaston puolella?”",
+      "watch": "Laskeeko oppilas siirtymät vai ruudut, joissa hän seisoo? Yhden ruudun ero tulee juuri siitä. Haastavammalla arkilla lyhyimpiä reittejä on useita, joten vertailkaa ruutujen määrää, ei reitin muotoa."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:program-a-path",
+     "title": "Kirjoita robotille ohjelma",
+     "objective": "Oppilas kirjoittaa robotille komennot, ajaa ohjelman askel kerrallaan ja korjaa sen, jos robotti eksyy.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T12",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S1",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-167",
+       "title": "Kirjoita robotille ohjelma",
+       "core": "koordinaatit-g2167",
+       "easy": "koordinaatit-helppo-g2167-6",
+       "hard": "koordinaatit-vaikea-g2167-11"
+      }
+     ],
+     "routine": "Kirjoittakaa komentokortteja: liiku 1 ruutu, liiku 2 ruutua, käänny oikealle, käänny vasemmalle. Pari latoo kortit jonoon ja kuljettaa pelinappulaa ruudukolla täsmälleen niin kuin kortit sanovat. Toisella tunnilla ohjelma annetaan toiselle parille ajettavaksi ilman selityksiä. Jos nappula päätyy väärään ruutuun, korjataan kortteja, ei nappulaa.",
+     "exit": {
+      "slug": "koordinaatit-g2167-2",
+      "title": "Kirjoita robotille ohjelma"
+     },
+     "note": {
+      "mistake": "Käännöksen ajatellaan vievän robottia samalla yhden ruudun eteenpäin. Oppilas myös ajaa ohjelmaa niin kuin tarkoitti sen eikä niin kuin se on kirjoitettu.",
+      "words": "Esittäkää robottia yhdessä: ”Robotti ei arvaa. Se tekee vain sen, mitä tässä lukee. Mihin sen nokka osoittaa tämän rivin jälkeen?”",
+      "watch": "Samaan ruutuun pääsee monella ohjelmalla. Älä vertaa vastausta malliin, vaan aja se. Rivejä on viisi, mutta lyhyempikin ohjelma kelpaa, jos robotti löytää perille."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "1:map-key",
+     "title": "Etsi virhe ohjelmasta",
+     "objective": "Oppilas seuraa nuoliohjelmaa askel kerrallaan, löytää väärän nuolen ja vaihtaa sen oikeaan.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T12",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-505",
+       "title": "Etsi virhe ohjelmasta",
+       "core": "kartat-ja-ilmansuunnat-g2505",
+       "easy": "kartat-ja-ilmansuunnat-helppo-g2505-6",
+       "hard": "kartat-ja-ilmansuunnat-vaikea-g2505-11"
+      }
+     ],
+     "id": "1:map-key#etsi-virhe-ohjelmasta",
+     "routine": "Piirrä taululle ruudukko, lippu ja tähti sekä nuolijono, jossa yksi nuoli on tahallaan väärin. Luokka ajaa ohjelman yhdessä: jokaisesta nuolesta piirretään pieni viiva. Mihin päädyttiin, ja mihin piti päästä? Kokeilkaa korjausta ja ajakaa alusta. Sitten parit piilottavat virheen omaan ohjelmaansa ja antavat sen naapurille.",
+     "tool": {
+      "key": "arrow-strip",
+      "slug": "ohjelmoinnin-alkeet-alkuopetus-kuoriaisrata",
+      "name": "Kuoriaisrata"
+     },
+     "exit": {
+      "slug": "kartat-ja-ilmansuunnat-g2505-2",
+      "title": "Etsi virhe ohjelmasta"
+     },
+     "note": {
+      "mistake": "Oppilas korjaa sen nuolen, jonka kohdalla hän huomaa eksyneensä, yleensä viimeisen. Virhe on kuitenkin voinut tapahtua jo aiemmin. Osa kirjoittaa koko ohjelman uusiksi.",
+      "words": "Vertaa maaliin: ”Tähti on kaksi ruutua alempana kuin sinä. Mikä nuoli vei toiseen suuntaan?” Muistuta säännöstä: vain yksi nuoli on väärin.",
+      "watch": "Nuolet kertovat tässä suunnan paperilla: ylös, alas, vasemmalle, oikealle. Kulkija ei käänny niin kuin robotti edellisellä tunnilla. Sano ero ääneen ennen aloittamista. Korjattu ohjelma ajetaan aina alusta loppuun."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:grid-coordinates",
+     "title": "Ruudukon kieli: kirjain ja numero",
+     "objective": "Oppilas löytää ruudun kirjaimen ja numeron avulla ja nimeää sen samalla tavalla.",
+     "standards": [
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 3–6"
+      },
+      {
+       "rel": "extends",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-279",
+       "title": "Koordinaatit ruudukossa",
+       "core": "koordinaatit-g2279",
+       "easy": "koordinaatit-helppo-g2279-7",
+       "hard": "koordinaatit-vaikea-g2279-12",
+       "landing": "koordinaatit-ruudukossa"
+      },
+      {
+       "type": "G2-302",
+       "title": "Koordinaatit 6×6-ruudukossa",
+       "core": "koordinaatit-g2302",
+       "easy": "koordinaatit-helppo-g2302-7",
+       "hard": "koordinaatit-vaikea-g2302-12",
+       "landing": "koordinaatit-6x6-ruudukossa"
+      }
+     ],
+     "routine": "Pelatkaa aarteenetsintää: pari piirtää kaksi ruudukkoa, joiden yläreunassa ovat kirjaimet A–F ja sivulla numerot 1–6. Kumpikin piilottaa omaansa kolme timanttia. Vuorollaan kysytään: ”Onko aarre ruudussa C4?” Tyhjään ruutuun merkitään piste, löytöön rasti. Miksi kannattaa sopia, kumpi sanotaan ensin?",
+     "exit": {
+      "slug": "koordinaatit-g2279-2",
+      "title": "Koordinaatit ruudukossa"
+     },
+     "maker": {
+      "id": "maps-grids",
+      "name": "Kartat ja koordinaatit",
+      "slug": "kartat-ja-koordinaatit-tee-omat-tehtavat",
+      "template": "G2-279"
+     },
+     "note": {
+      "mistake": "Kirjain etsitään riviltä ja numero sarakkeesta, tai vain toinen niistä luetaan. Ruutu B2 löytyy silti oikein, ja virhe huomataan vasta ruudussa B5.",
+      "words": "Sormet liikkeelle: ”Etsi ensin kirjain ylhäältä ja tule alas. Etsi sitten numero sivulta ja kulje oikealle. Pysähdy, kun ne kohtaavat.”",
+      "watch": "Väritettävästä ruudukosta paljastuu kuva, ja se kertoo itse, osuivatko ruudut kohdalleen. Pyydä vetämään viiva jo väritetyn tunnuksen yli. Seuraava paikka löytyy silloin helposti, vaikka ruutuja on paljon."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-kertotaulut-3-ja-4",
+   "slug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kertotaulut 3 ja 4 sekä 1–5 ja 10",
+   "metaTitle": "Kertotaulut 3 ja 4 sekä 1–5 ja 10: matematiikka, 2. luokka",
+   "metaDescription": "Kertotaulut 3 ja 4, helpot laskut vaikeiden apuna, nolla ja yksi kertojana sekä kaikki taulut 1–5 ja 10 sekaisin. 6 oppituntia ja tulostettavat tehtävät.",
+   "days": 11,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:skip-count-3-4",
+     "title": "Lukujonot kolmen ja neljän välein",
+     "objective": "Oppilas jatkaa lukujonoa kolmen tai neljän välein ja löytää puuttuvat luvut.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-207",
+       "title": "Laske kolmittain",
+       "core": "lukutaulu-ajoneuvot-g2207",
+       "easy": "lukutaulu-helppo-hedelmat-g2207"
+      },
+      {
+       "type": "G2-208",
+       "title": "Laske neljittäin",
+       "core": "lukutaulu-lelut-g2208",
+       "easy": "lukutaulu-helppo-leirielama-g2208"
+      }
+     ],
+     "routine": "Kävelkää lukujono: kaksi askelta kuiskaten, kolmas ääneen ja kädet yhteen. Yksi, kaksi, KOLME, neljä, viisi, KUUSI. Merkitkää ääneen sanotut luvut satatauluun rastilla ja tehkää sama neljän rytmissä toisella värillä. Millainen kuvio tauluun syntyy? Mitkä luvut saivat molemmat merkit?",
+     "tool": {
+      "key": "choral-counting",
+      "slug": "lasketaan-yhdessa",
+      "name": "Lasketaan yhdessä"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "lukutaulu-ranta-mv-g2207-2",
+      "title": "Laske kolmittain"
+     },
+     "exit": {
+      "slug": "lukutaulu-lelut-g2207",
+      "title": "Laske kolmittain"
+     },
+     "maker": {
+      "id": "number-sequences",
+      "name": "Lukutaulut ja lukujonot",
+      "slug": "lukujonot-ja-satataulu-tee-omat-tehtavat",
+      "template": "G2-207"
+     },
+     "note": {
+      "mistake": "Väli kasvaa tai kutistuu kesken jonon, usein kymmenen kohdalla: 24, 27, 31. Tyhjä ruutu täytetään edellisen luvun jälkeisellä luvulla.",
+      "words": "Käytä kahta naapuria: ”Mitä 9:n ja 12:n väliin jää? Paljonko pitää lisätä?” Korjaa niin, että oppilas laskee välin ääneen askel kerrallaan.",
+      "watch": "Jonot eivät ala aina alusta, ja osa jatkuu yli kolmenkymmenen. Se on hyvää harjoitusta, mutta kertotaulun ulkoa oppimiseen tarvitaan luvut 3–30 ja 4–40. Luetelkaa ne joka päivä muutaman kerran."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "3:times-tables",
+     "title": "Kolmen kertotaulu",
+     "objective": "Oppilas osaa kolmen kertotaulun ja johtaa vaikean laskun kahden taulusta lisäämällä yhden kerran.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-367",
+       "title": "3:n kertotaulu",
+       "core": "kertotaulut-g3367",
+       "easy": "kertotaulut-helppo-g3367-4",
+       "hard": "kertotaulut-vaikea-g3367-6",
+       "landing": "3n-kertotaulu"
+      }
+     ],
+     "id": "3:times-tables#kolmen-kertotaulu",
+     "routine": "Rakentakaa pöydälle kaksi riviä, joissa on seitsemän nappia. Paljonko? Lisätkää kolmas rivi: 14 ja 7 on 21. Siis 3 · 7. Kokeilkaa samaa kahdeksalla. Toisella tunnilla pelataan parin kanssa: heitä noppaa, kerro silmäluku kolmella ja väritä vastaus ruudukosta. Kummalla on ensin kolme vierekkäistä ruutua?",
+     "tool": {
+      "key": "baking-tray",
+      "slug": "kertolasku-kertotaulu-pullapelti-alkuopetus",
+      "name": "Pullapelti"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kertotaulut-g3367-3",
+      "title": "3:n kertotaulu"
+     },
+     "exit": {
+      "slug": "kertotaulut-g3367-2",
+      "title": "3:n kertotaulu"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-367"
+     },
+     "note": {
+      "mistake": "Laskut 7 · 3, 8 · 3 ja 9 · 3 sekoittuvat keskenään: vastaukset 21, 24 ja 27 ovat tuttuja, mutta ne menevät vääriin paikkoihin. Joskus vastaus heittää yhdellä kolmosella.",
+      "words": "Tuo tuttu lasku viereen: ”Kaksi kertaa kahdeksan on kuusitoista. Entä vielä yksi kahdeksan?” Näytä se rivinä, joka lisätään.",
+      "watch": "Onko oppilaalla keino, kun muisti ei auta? Se on tärkeämpää kuin nopeus. Kokeile kolmella laskulla päivässä ja pidä lappua laskuista, jotka jo sujuvat: lista kasvaa, ja sen näkeminen innostaa."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "3:times-tables",
+     "title": "Neljän kertotaulu",
+     "objective": "Oppilas osaa neljän kertotaulun ja laskee sen tuplaamalla kahden taulun tuloksen.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-368",
+       "title": "4:n kertotaulu",
+       "core": "kertotaulut-g3368",
+       "easy": "kertotaulut-helppo-g3368-4",
+       "hard": "kertotaulut-vaikea-g3368-6",
+       "landing": "4n-kertotaulu"
+      }
+     ],
+     "id": "3:times-tables#neljan-kertotaulu",
+     "routine": "Ota arkki, jossa on kaksi riviä ja kuusi pistettä kummassakin: 2 · 6 on 12. Taita paperi auki, ja alla on samanlainen puolisko: nyt rivejä on neljä, ja pisteitä 24. Tehkää oma taitettava kortti yhdestä laskusta. Toisella tunnilla kortit kiertävät, ja jokainen sanoo ensin puolikkaan, sitten koko tulon.",
+     "tool": {
+      "key": "folding-wall",
+      "slug": "kertotaulun-opettelu-sermi",
+      "name": "Kertotaulusermi"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kertotaulut-g3368-3",
+      "title": "4:n kertotaulu"
+     },
+     "exit": {
+      "slug": "kertotaulut-g3368-2",
+      "title": "4:n kertotaulu"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-368"
+     },
+     "note": {
+      "mistake": "Oppilas tuplaa vain kerran ja tarjoaa kahden taulun vastausta: 4 · 7 = 14. Tai hän tuplaa kolmesti, koska neljä tuntuu isolta luvulta.",
+      "words": "Jaa matka kahteen: ”Tupla-seitsemän on neljätoista. Se oli kaksi kertaa. Tarvitset neljä kertaa. Mitä teet vielä?”",
+      "watch": "Tuplaaminen voi kompastua yhteenlaskuun: 14 + 14 tai 18 + 18 on monelle vielä työläs. Silloin harjoitellaan sitä. Mitkä neljän taulun laskut oppilas tietää jo toisin päin, kahden ja kolmen tauluista?"
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "2:math-vocabulary",
+     "title": "Kertoja, kerrottava ja tulo: laskujen sanat",
+     "objective": "Oppilas käyttää laskujen luvuista nimiä: summa, erotus, tulo, kertoja ja kerrottava.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T5",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-973",
+       "title": "Kertoja, kerrottava ja tulo: laskujen sanat",
+       "core": "paassalaskut-g2973",
+       "easy": "paassalaskut-helppo-g2973-6",
+       "hard": "paassalaskut-vaikea-g2973-11"
+      }
+     ],
+     "routine": "Kolme oppilasta seisoo rivissä ja pitää lukukortteja 3, 5 ja 15. Heidän väliinsä tulevat merkit. Muut antavat jokaiselle nimilapun: kertoja, kerrottava, tulo. Vaihda laskuksi 17 − 6 = 11: kuka tarvitsee uuden lapun, ja mikä siinä nyt lukee? Pelatkaa lopuksi muistipeliä, jossa pari on lasku ja sana.",
+     "exit": {
+      "slug": "paassalaskut-g2973-2",
+      "title": "Kertoja, kerrottava ja tulo: laskujen sanat"
+     },
+     "note": {
+      "mistake": "Summa tarkoittaa oppilaalle mitä tahansa vastausta. Tulon hän yhdistää rahaan tai tulemiseen, ja kertoja on hänestä se, joka kertoo tarinan.",
+      "words": "Kertokaa sanoista toisilleen: ”Kertoja kertoo, montako kertaa otetaan.” Käytä sanoja itse joka päivä: ”Mikä on lukujen 5 ja 2 tulo?”",
+      "watch": "Sanat ovat työkaluja, eivät lukuläksy. Oppilas saa ensin osoittaa oikean luvun ja sanoa nimen vasta sitten. Yhteenlaskussa molemmat luvut ovat yhteenlaskettavia, joten niiden järjestys taulukossa on vapaa."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "2:tables-1-to-5-and-10-mixed",
+     "title": "Kertotaulut 1–5 ja 10 sekaisin",
+     "objective": "Oppilas laskee sekaisin kertotaulujen 1–5 ja 10 laskuja ja päättelee vaikean laskun helposta.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T8",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-145",
+       "title": "Kertotaulut 1–5 ja 10 sekaisin",
+       "core": "kertotaulut-g2145",
+       "easy": "kertotaulut-helppo-g2145-6",
+       "hard": "kertotaulut-vaikea-g2145-11"
+      }
+     ],
+     "routine": "Lajitelkaa laskukortit kolmeen pinoon: tiedän heti, päättelen, en vielä. Pari valitsee keskimmäisestä pinosta kortin ja kertoo, mikä helppo lasku auttaa: 7 · 4 on 5 · 4 ja vielä 2 · 4. Toisella tunnilla pelataan kertotaulubingoa: jokainen valitsee yhdeksän tuloa, opettaja lukee laskun. Millä luvulla on eniten mahdollisuuksia tulla?",
+     "exit": {
+      "slug": "kertotaulut-g2145-2",
+      "title": "Kertotaulut 1–5 ja 10 sekaisin"
+     },
+     "note": {
+      "mistake": "Nollalla ja yhdellä kertominen menee sekaisin: 0 · 3 on ”kolme” ja 8 · 1 on ”yhdeksän”. Kun taulut ovat sekaisin, oppilas käyttää myös edellisen laskun taulua.",
+      "words": "Nollasta tarina: ”Nolla laatikkoa, joissa on kolme palloa. Montako palloa sinulla on?” Muista: ”Mikä tätä lähellä oleva lasku sinulla on varmasti muistissa?”",
+      "watch": "Kertotaulut 1–5 ja 10 ovat toisen luokan tavoite, mutta kaikki eivät ole siellä samaan aikaan. Älä ota aikaa kellolla. Kirjaa, mitkä laskut jäivät ”en vielä” -pinoon, ja harjoittele niitä muutama kerrallaan."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "3:muldiv-word-problems",
+     "title": "Sanallisia kertolaskuja",
+     "objective": "Oppilas löytää tarinasta yhtä suuret ryhmät, kirjoittaa kertolaskun ja vastaa kysymykseen.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-371",
+       "title": "Sanalliset kertolaskut",
+       "core": "sanalliset-tehtavat-elaimet-g3371",
+       "easy": "sanalliset-tehtavat-helppo-vihannekset-g3371",
+       "hard": "sanalliset-tehtavat-vaikea-luokkahuone-m-v-g3371-2",
+       "landing": "sanalliset-kertolaskut"
+      }
+     ],
+     "routine": "Lue tarina ääneen, ja oppilaat rakentavat sen pöydälle: kolme pussia, joka pussissa viisi rusinaa. Napit käyvät rusinoista, paperinpalat pusseista. Kirjoittakaa lasku vasta, kun rakennelma on valmis. Kerro sitten tarina, jossa ryhmät ovat erisuuret: kolme pussia, joissa on kaksi, viisi ja yksi rusina. Sopiiko kertolasku?",
+     "screen": {
+      "kind": "page",
+      "slug": "sanalliset-tehtavat-asusteet-g3371-3",
+      "title": "Sanalliset kertolaskut"
+     },
+     "exit": {
+      "slug": "sanalliset-tehtavat-lelut-mv-2-g3371-2",
+      "title": "Sanalliset kertolaskut"
+     },
+     "maker": {
+      "id": "word-problems",
+      "name": "Sanalliset tehtävät",
+      "slug": "sanalliset-tehtavat-tee-omat-tehtavat",
+      "template": "G3-371"
+     },
+     "note": {
+      "mistake": "Tarinan kaksi lukua lasketaan yhteen, koska niitä on kaksi. Myös luvut voivat vaihtaa tehtävää: ryhmiä on kaksi ja kaloja kolme kussakin, vaikka tarina sanoo toisin.",
+      "words": "Etsikää avainsanat yhdessä: ”Missä kohdassa sanotaan, että jokaisessa on yhtä monta? Alleviivaa sana jokaisessa.”",
+      "watch": "Kuva näyttää ryhmät valmiina, joten vastaus löytyy myös laskemalla. Peitä kuva niiltä, jotka osaavat jo, ja anna muiden käyttää sitä. Pyydä vastaukseen sana: 6 kalaa, ei pelkkä 6."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-jakolasku",
+   "slug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Jakolasku: jaa tasan ja tee ryhmiä",
+   "metaTitle": "Jakolasku: jaa tasan ja tee ryhmiä: matematiikka, 2. luokka",
+   "metaDescription": "Jakolaskun alku: jaa tasan, tee yhtä suuria ryhmiä, kerto- ja jakolaskun yhteys sekä oikean laskutoimituksen valinta. 5 oppituntia ja tulostettavat tehtävät.",
+   "days": 10,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:share-and-group",
+     "title": "Jaa tasan: montako kukin saa?",
+     "objective": "Oppilas jakaa esineet tasan annettuun määrään osia ja kirjoittaa siitä jakolaskun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-216",
+       "title": "Jaa reilusti",
+       "core": "kertolaskun-alkeet-elaimet-g2216",
+       "easy": "kertolaskun-alkeet-helppo-asusteet-g2216",
+       "hard": "kertolaskun-alkeet-vaikea-sairaala-g2216"
+      }
+     ],
+     "routine": "Anna ryhmälle 18 nappia ja kolme lautasta. Napit jaetaan yksi kerrallaan kiertäen, kunnes kaikki on jaettu. Montako kukin sai? Lukekaa lasku: 18 jaettuna kolmella on kuusi. Jakakaa sama määrä kahdelle ja kuudelle. Toisella tunnilla jakajia on neljä ja nappeja 13: mitä tehdään sille, joka jää yli? Lopuksi jokainen kirjoittaa yhden tasajaon laskuna vihkoon.",
+     "screen": {
+      "kind": "activity",
+      "id": "winter-piles.draw-partition.2-oa-c-4",
+      "slug": "oravan-yhta-suuret-talvikasat",
+      "title": "Oravan yhtä suuret talvikasat – toistuva yhteenlasku ja jakaminen"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-muodot-g2216",
+      "title": "Jaa reilusti"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G2-216"
+     },
+     "note": {
+      "mistake": "Kasat eivät ole yhtä suuria, koska esineitä kahmaistaan kourallinen kerrallaan. Laskussa 12 : 3 vastaukseksi kirjoitetaan kolme, sillä laatikoita on kolme.",
+      "words": "Korosta sanaa kukin: ”Montako tuli yhteen laatikkoon? Entä tähän toiseen? Pitääkö niiden olla yhtä monta?”",
+      "watch": "Piirtääkö oppilas yhden pisteen laatikkoon vuorotellen vai osaako hän jo antaa kaksi tai kolme kerralla? Jälkimmäinen on askel kohti kertotaulun käyttöä. Arkilla kaikki jaot menevät tasan."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "2:share-and-group",
+     "title": "Montako ryhmää tulee?",
+     "objective": "Oppilas tekee annetun kokoisia ryhmiä ja kirjoittaa jakolaskun, jonka vastaus on ryhmien määrä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-217",
+       "title": "Montako ryhmää?",
+       "core": "kertolaskun-alkeet-elaimet-g2217",
+       "easy": "kertolaskun-alkeet-helppo-muodot-g2217",
+       "hard": "kertolaskun-alkeet-vaikea-varit-g2217"
+      }
+     ],
+     "id": "2:share-and-group#montako-ryhmaa-tulee",
+     "routine": "Luokka tekee itsestään ryhmiä: opettaja sanoo luvun kolme, ja kaikki etsivät kaksi kaveria. Montako ryhmää syntyi? Entä jos luku on neljä? Jatkakaa pöydällä: 15 nappia ryhmitellään viiden kasoihin. Verratkaa edelliseen tuntiin: silloin tiedettiin kasojen määrä, nyt tiedetään, montako kasassa on. Lopuksi jokainen kirjoittaa yhden ryhmittelyn laskuna vihkoon.",
+     "tool": {
+      "key": "lids",
+      "slug": "tasan-jakaminen-jakojaannos-jakolasku-alkuopetus",
+      "name": "Kannen alla"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kertolaskun-alkeet-esineet-mv-g2217-2",
+      "title": "Montako ryhmää?"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-hedelmat-g2217",
+      "title": "Montako ryhmää?"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G2-217"
+     },
+     "note": {
+      "mistake": "Oppilas vastaa ryhmän koolla eikä ryhmien määrällä: 12 : 4 on hänestä neljä. Hän ei erota tätä tunnin aiemmasta jakamisesta, koska lasku näyttää samalta.",
+      "words": "Lue lasku toisin: ”Montako kertaa nelonen mahtuu kahteentoista?” Osoita renkaita: ”Laske nämä. Älä sitä, mitä niissä on.”",
+      "watch": "Samalla laskulla on kaksi tarinaa. Pyydä muutamalta tarina laskuun 6 : 2: saako kaksi lasta kolme karkkia kumpikin, vai tuleeko kolme kahden karkin pussia? Molemmat ovat oikein."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "3:mult-div-relationship",
+     "title": "Kerto- ja jakolasku kuuluvat yhteen",
+     "objective": "Oppilas kirjoittaa yhdestä ruudukosta kaksi kertolaskua ja kaksi jakolaskua ja löytää puuttuvan luvun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T7",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-311",
+       "title": "Kertolaskuperheet",
+       "core": "kertolaskun-alkeet-lelut-g3311",
+       "easy": "kertolaskun-alkeet-helppo-kevat-g3311",
+       "hard": "kertolaskun-alkeet-vaikea-vaatteet-g3311"
+      },
+      {
+       "type": "G3-312",
+       "title": "Puuttuva tekijä",
+       "core": "kertolaskun-alkeet-elaimet-g3312",
+       "easy": "kertolaskun-alkeet-helppo-kesa-g3312",
+       "hard": "kertolaskun-alkeet-vaikea-linnut-2-g3312"
+      }
+     ],
+     "routine": "Piirrä kolmio, jonka huipussa on 24 ja alhaalla 4 ja 6. Peitä kädellä yksi kulma kerrallaan: mikä lasku kertoo puuttuvan luvun? Oppilaat tekevät itselleen viisi kolmiokorttia omista kertotauluistaan. Toisella tunnilla kortteja vaihdetaan: toinen peittää kulman, toinen sanoo luvun ja laskun, josta sen tiesi.",
+     "screen": {
+      "kind": "page",
+      "slug": "kertolaskun-alkeet-maatilan-elaimet-mv-g3311-2",
+      "title": "Kertolaskuperheet"
+     },
+     "exit": {
+      "slug": "kertolaskun-alkeet-muodot-g3311",
+      "title": "Kertolaskuperheet"
+     },
+     "maker": {
+      "id": "multiplication-division",
+      "name": "Kerto- ja jakolasku",
+      "slug": "kerto-ja-jakolasku-tee-omat-tehtavat",
+      "template": "G3-311"
+     },
+     "note": {
+      "mistake": "Perheeseen eksyy lasku 4 : 20 tai 5 : 20, koska luvut vaihtavat paikkaa kertolaskussakin. Puuttuva luku lasketaan vähentämällä: kun jokin luku kertaa 5 on 10, ruutuun tulee 5.",
+      "words": "Kysy jakolasku kertolaskuna: ”20 jaettuna viidellä. Mikä luku kertaa viisi on kaksikymmentä?” Ruudukosta: ”Mikä on kaikkien määrä? Se tulee jakolaskun alkuun.”",
+      "watch": "Haastavammalla arkilla on tuloja, jotka eivät kuulu vielä opittuihin tauluihin, kuten 63 ja 42. Niissä oppilas saa laskea ruudukon rivit. Käytä perheitä, kun opittu taulu tarvitsee kertausta."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "3:muldiv-word-problems",
+     "title": "Sanallisia jakolaskuja",
+     "objective": "Oppilas päättelee tarinasta, jaetaanko tasan vai tehdäänkö ryhmiä, ja ratkaisee tehtävän jakolaskulla.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-372",
+       "title": "Sanalliset jakolaskut: jaa tasan",
+       "core": "sanalliset-tehtavat-hedelmat-g3372",
+       "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g3372",
+       "hard": "sanalliset-tehtavat-vaikea-ruoka-mv-2-g3372-2",
+       "landing": "sanalliset-jakolaskut-jaa-tasan"
+      },
+      {
+       "type": "G3-373",
+       "title": "Sanalliset jakolaskut: tee ryhmiä",
+       "core": "sanalliset-tehtavat-lelut-g3373",
+       "easy": "sanalliset-tehtavat-helppo-luokkahuone-g3373",
+       "hard": "sanalliset-tehtavat-vaikea-vihannekset-g3373",
+       "landing": "sanalliset-jakolaskut-tee-ryhmia"
+      }
+     ],
+     "id": "3:muldiv-word-problems#sanallisia-jakolaskuja",
+     "routine": "Kerro kaksi tarinaa samoista 14 keksistä. Ensimmäisessä kaksi kaveria jakaa ne tasan, toisessa joka pussiin tulee kaksi keksiä. Puoli luokkaa rakentaa ensimmäisen, puoli toisen, kaikki samoilla napeilla. Laskut ovat samat: 14 : 2. Mutta mitä seitsemän tarkoittaa kummassakin? Kävelkää katsomaan toisten pöytiä.",
+     "screen": {
+      "kind": "page",
+      "slug": "sanalliset-tehtavat-keittiovalineet-g3372-3",
+      "title": "Sanalliset jakolaskut: jaa tasan"
+     },
+     "exit": {
+      "slug": "sanalliset-tehtavat-vihannekset-mv-g3372-2",
+      "title": "Sanalliset jakolaskut: jaa tasan"
+     },
+     "maker": {
+      "id": "word-problems",
+      "name": "Sanalliset tehtävät",
+      "slug": "sanalliset-tehtavat-tee-omat-tehtavat",
+      "template": "G3-372"
+     },
+     "note": {
+      "mistake": "Oppilas jakaa aina laatikkoihin, vaikka tarina kertoo, montako yhteen pussiin mahtuu. Vastauksen yksikkö menee silloin väärin: neljä keksiä, vaikka kysyttiin pusseja.",
+      "words": "Pyydä kertomaan, mitä kysytään: ”Haluammeko tietää, montako kukin saa, vai montako pussia tulee?” Vastaus luetaan kysymyksen sanoilla.",
+      "watch": "Ensimmäisellä arkilla on valmiit laatikot, toisella ryhmät ympyröidään itse. Tee arkit tässä järjestyksessä. Tarkistakaa vastaus kertolaskulla: neljä pussia ja kaksi helikopteria kussakin on kahdeksan."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "2:choose-the-operation",
+     "title": "Plus, miinus, kerto vai jako?",
+     "objective": "Oppilas valitsee tarinaan sopivan laskutoimituksen ja perustelee valinnan.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "T5",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-146",
+       "title": "Sanalliset tehtävät: plus, miinus, kerto vai jako?",
+       "core": "sanalliset-tehtavat-g2146",
+       "easy": "sanalliset-tehtavat-helppo-g2146-6",
+       "hard": "sanalliset-tehtavat-vaikea-g2146-11"
+      }
+     ],
+     "routine": "Merkitse luokan neljään nurkkaan merkit +, −, · ja :. Lue tarina, ja jokainen kävelee sen merkin luo, jolla itse laskisi. Nurkat perustelevat valintansa, ja saa vaihtaa. Toisella tunnilla parit kirjoittavat jokaiseen merkkiin yhden lyhyen tarinan, lukevat ne toiselle parille ja katsovat, valitseeko tämä saman merkin.",
+     "exit": {
+      "slug": "sanalliset-tehtavat-g2146-2",
+      "title": "Sanalliset tehtävät: plus, miinus, kerto vai jako?"
+     },
+     "note": {
+      "mistake": "Merkki valitaan yhden sanan perusteella: ”joka” tarkoittaa kertomista, ”yhteensä” plussaa. Kuitenkin myös kertolaskun tarina kysyy usein, montako on yhteensä.",
+      "words": "Älä kysy merkkiä heti. Kysy ensin: ”Mitä tarinassa tapahtuu? Tuleeko lisää, lähteekö pois, onko yhtä suuria ryhmiä vai jaetaanko?”",
+      "watch": "Kertolaskun voi laskea myös yhteenlaskuna. Se on oikein, ja silloin kysytään, kumpi on lyhyempi. Haastavammalla arkilla yksi tarina vaatii kaksi laskua: huomaako oppilas sen itse, vai jääkö ensimmäinen luku vastaukseksi?"
+     },
+     "planDays": 2,
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-murto-osat",
+   "slug": "puolikas-kolmasosa-ja-neljasosa-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Puolikas, kolmasosa ja neljäsosa",
+   "metaTitle": "Puolikas, kolmasosa ja neljäsosa: matematiikka, 2. luokka",
+   "metaDescription": "Murtoluvun pohja 2. luokalla: yhtä suuret osat, puolikas, kolmasosa, neljäsosa ja osa joukosta. 4 oppituntia ja tulostettavat tehtävät.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:equal-shares-shapes",
+     "title": "Yhtä suuret osat ja puolikas",
+     "objective": "Oppilas erottaa yhtä suuret osat erisuurista ja värittää kuviosta puolikkaan.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-232",
+       "title": "Reilut osat?",
+       "core": "murtoluvut-g2232",
+       "easy": "murtoluvut-helppo-g2232",
+       "hard": "murtoluvut-vaikea-g2232"
+      },
+      {
+       "type": "G2-228",
+       "title": "Puoli ja puoli",
+       "core": "murtoluvut-g2228",
+       "easy": "murtoluvut-helppo-g2228",
+       "hard": "murtoluvut-vaikea-g2228",
+       "landing": "murtoluvut-yhta-suuret-osat-2-luokka"
+      }
+     ],
+     "routine": "Jokainen saa kolme samanlaista paperia ja taittaa ne kahtia, joka kerta eri tavalla: pitkittäin, poikittain ja kulmasta kulmaan. Leikatkaa yksi osa irti jokaisesta. Ovatko nämä kaikki puolikkaita, vaikka ne ovat erinäköisiä? Taittakaa sitten yksi paperi vinoon niin, että osat ovat erisuuret: miksi tämä ei kelpaa?",
+     "tool": {
+      "key": "fraction-kitchen",
+      "slug": "murtolukukeittio",
+      "name": "Murtolukukeittiö"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "fractions.partition-equal-shares.1-g-a-3",
+      "slug": "tee-yhta-suuret-osat",
+      "title": "Tee yhtä suuret osat – puolikkaat ja neljäsosat"
+     },
+     "exit": {
+      "slug": "murtoluvut-g2232-2",
+      "title": "Reilut osat?"
+     },
+     "maker": {
+      "id": "fractions",
+      "name": "Murtoluvut",
+      "slug": "murtoluvut-tee-omat-tehtavat",
+      "template": "G2-232"
+     },
+     "note": {
+      "mistake": "Kaksi osaa riittää oppilaalle puolikkaaksi, vaikka toinen on suurempi. Arkin ympyröissä kaikki viivat lähtevät keskeltä, ja silti osat voivat olla erisuuria.",
+      "words": "Sovita osat päällekkäin: ”Peittääkö toinen toisen kokonaan?” Kun kuviota ei voi leikata, kysy: ”Kumman palan ottaisit, jos tämä olisi pitsa? Onko väliä?”",
+      "watch": "Samalla rivillä voi olla useita oikeita kuvioita. Tarkista, jatkaako oppilas etsimistä ensimmäisen jälkeen. Puolikas on puolikas myös silloin, kun väritetty puoli on oikealla tai alhaalla."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:equal-shares-shapes",
+     "title": "Kolmasosat ja neljäsosat",
+     "objective": "Oppilas värittää kuviosta kolmasosia ja neljäsosia ja yhdistää kuvan murtolukuun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-229",
+       "title": "Kolmas- ja neljäsosat",
+       "core": "murtoluvut-g2229",
+       "easy": "murtoluvut-helppo-g2229",
+       "hard": "murtoluvut-vaikea-g2229"
+      },
+      {
+       "type": "G2-231",
+       "title": "Murtolukukaverit",
+       "core": "murtoluvut-g2231",
+       "easy": "murtoluvut-helppo-g2231",
+       "hard": "murtoluvut-vaikea-g2231"
+      }
+     ],
+     "id": "2:equal-shares-shapes#kolmasosat-ja-neljasosat",
+     "routine": "Taittakaa paperinauha neljään yhtä suureen osaan: ensin kahtia, sitten vielä kerran. Kirjoittakaa jokaiseen osaan 1/4. Kolmasosan taittaminen on vaikeampaa: rullatkaa nauha löyhästi ja litistäkää. Toisella tunnilla nauhoista tehdään arvoituksia: pari värittää kolme neljästä osasta, ja toinen kirjoittaa murtoluvun.",
+     "tool": {
+      "key": "fraction-kitchen",
+      "slug": "murtolukukeittio",
+      "name": "Murtolukukeittiö"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "fractions.partition-thirds.2-g-a-3",
+      "slug": "jaa-kolmeen-yhta-suureen-osaan",
+      "title": "Jaa kolmeen yhtä suureen osaan – kolmasosat"
+     },
+     "exit": {
+      "slug": "murtoluvut-g2229-2",
+      "title": "Kolmas- ja neljäsosat"
+     },
+     "maker": {
+      "id": "fractions",
+      "name": "Murtoluvut",
+      "slug": "murtoluvut-tee-omat-tehtavat",
+      "template": "G2-229"
+     },
+     "note": {
+      "mistake": "Murtoluku luetaan väritettyinä ja värittämättöminä osina: kun kolme osaa neljästä on väritetty, oppilas kirjoittaa 3/1. Kolmasosaksi kelpaa hänelle mikä tahansa yksi pala.",
+      "words": "Lue alhaalta ylös: ”Alempi luku kertoo, moneenko osaan kokonainen on jaettu. Ylempi luku kertoo, montako osaa on väritetty.”",
+      "watch": "Laskeeko oppilas kaikki osat vai vain valkoiset? Kun kaksi neljästä on väritetty, joku sanoo, että se on puolet. Se on hieno huomio: anna hänen näyttää se muille taitetulla nauhalla."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "2:more-parts-smaller-parts",
+     "title": "Enemmän osia, pienemmät osat",
+     "objective": "Oppilas vertaa murto-osia, kun ylempi luku on yksi, ja selittää, miksi kahdeksasosa on pienempi kuin neljäsosa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-841",
+       "title": "Murtoluvut: enemmän osia, pienemmät osat",
+       "core": "murtoluvut-g2841",
+       "easy": "murtoluvut-helppo-g2841-6",
+       "hard": "murtoluvut-vaikea-g2841-11"
+      }
+     ],
+     "routine": "Leikatkaa neljä yhtä pitkää nauhaa. Yksi jää kokonaiseksi, muut taitetaan kahteen, neljään ja kahdeksaan osaan. Asettakaa ne allekkain ja etsikää yhden osan pituus jokaisesta. Kerro sitten: ”Saat yhden palan samaa mustikkapiirakkaa. Otatko kahdeksasosan vai neljäsosan?” Jokainen näyttää valintansa nauhasta.",
+     "exit": {
+      "slug": "murtoluvut-g2841-2",
+      "title": "Murtoluvut: enemmän osia, pienemmät osat"
+     },
+     "note": {
+      "mistake": "Kahdeksasosa tuntuu suuremmalta, koska kahdeksan on enemmän kuin neljä. Juuri tätä virhettä haastavampi arkki pyytää selittämään, eikä pelkkä oikea merkki siis vielä riitä.",
+      "words": "Vie lukujen maailmasta piirakkaan: ”Mitä useampi syö, sitä pienempi pala. Onko kahdeksalla syöjällä suuremmat palat kuin neljällä?”",
+      "watch": "Vertailu toimii vain, kun kokonaiset ovat yhtä suuret. Kokeile kysyä, voiko pienen pitsan puolikas olla pienempi kuin ison neljäsosa. Kaikki eivät ole valmiita tähän, mutta moni haluaa väitellä siitä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:fraction-of-a-set",
+     "title": "Osa joukosta",
+     "objective": "Oppilas jakaa joukon yhtä suuriin osiin ja kertoo, montako on puolet, kolmasosa tai neljäsosa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-233",
+       "title": "Murto-osa joukosta",
+       "core": "murtoluvut-ajoneuvot-g2233",
+       "easy": "murtoluvut-helppo-ajoneuvot-g2233",
+       "hard": "murtoluvut-vaikea-ajoneuvot-g2233"
+      }
+     ],
+     "routine": "Kaksitoista oppilasta tulee eteen. Pyydä heistä puolet istumaan: montako jäi? Kokeilkaa samaa neljäsosalla: rivi jakautuu neljään yhtä suureen ryhmään, ja yksi ryhmä nostaa kätensä. Jatkakaa pöydillä napeilla: ota kolmasosa kuudesta, yhdeksästä ja viidestätoista.",
+     "screen": {
+      "kind": "page",
+      "slug": "murtoluvut-luokkahuone-m-v-g2233-2",
+      "title": "Murto-osa joukosta"
+     },
+     "exit": {
+      "slug": "murtoluvut-hedelmat-g2233",
+      "title": "Murto-osa joukosta"
+     },
+     "maker": {
+      "id": "fractions",
+      "name": "Murtoluvut",
+      "slug": "murtoluvut-tee-omat-tehtavat",
+      "template": "G2-233"
+     },
+     "note": {
+      "mistake": "Neljäsosa ymmärretään neljäksi: kahdeksasta kuvasta ympyröidään neljä. Jotkut ympyröivät aina yhden kuvan, koska murtoluvun ylempi luku on yksi.",
+      "words": "Muuta se jakamiseksi: ”Jaa kahdeksan kuvaa neljälle. Montako yksi saa? Se on neljäsosa.” Kynä piirtää rajat ryhmien väliin.",
+      "watch": "Kuka huomaa itse, että neljäsosa kahdestatoista on 12 : 4? Haastavammalla arkilla ylempi luku on myös kaksi tai kolme: jaa ensin ryhmiin, ota sitten niin monta ryhmää. Oikeat ympyröinnit voivat näyttää erilaisilta, kunhan määrä täsmää."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-kello-ja-aika",
+   "slug": "kello-ja-ajan-kuluminen-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Kello ja ajan kuluminen",
+   "metaTitle": "Kello ja ajan kuluminen: matematiikka, 2. luokka",
+   "metaDescription": "Kello 2. luokalla: varttia vaille, vartti yli, viiden minuutin välit, kellonajat 0–24, kalenteri ja ajan kesto. 5 oppituntia ja tulostettavat tehtävät.",
+   "days": 8,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "1:time-set-hands",
+     "title": "Viisarit: vartit ja viiden minuutin välit",
+     "objective": "Oppilas piirtää kellotauluun tunti- ja minuuttiviisarin viiden minuutin tarkkuudella.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-235",
+       "title": "Piirrä viisarit: vartit",
+       "core": "kellonajat-g1235",
+       "easy": "kellonajat-helppo-g1235-7",
+       "landing": "piirra-viisarit-vartit"
+      },
+      {
+       "type": "G1-236",
+       "title": "Piirrä viisarit: viiden minuutin välein",
+       "core": "kellonajat-g1236",
+       "easy": "kellonajat-helppo-g1236-7",
+       "hard": "kellonajat-vaikea-g1236-12",
+       "landing": "piirra-viisarit-viiden-minuutin-tarkkuus"
+      }
+     ],
+     "id": "1:time-set-hands#viisarit-vartit-ja-viiden-minuutin-valit",
+     "routine": "Asettukaa pihalla kellotauluksi: kaksitoista oppilasta seisoo ringissä ja pitää numerokortteja. Pitkä hyppynaru on minuuttiviisari, lyhyt tuntiviisari. Opettaja sanoo ajan, ja kaksi oppilasta vie narut paikoilleen. Kiertäkää koko rinki minuuttiviisarin perässä ja laskekaa viiden välein. Missä tuntiviisari on, kun kello on 2.45?",
+     "tool": {
+      "key": "learning-clock",
+      "slug": "opettelukello",
+      "name": "Opettelukello"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kellonajat-g1235-3",
+      "title": "Piirrä viisarit: vartit"
+     },
+     "exit": {
+      "slug": "kellonajat-g1235-2",
+      "title": "Piirrä viisarit: vartit"
+     },
+     "maker": {
+      "id": "telling-time",
+      "name": "Kello",
+      "slug": "kello-tee-omat-tehtavat",
+      "template": "G1-235"
+     },
+     "note": {
+      "mistake": "Tuntiviisari piirretään täsmälleen numeron kohdalle, vaikka kello on varttia vaille. Viisarit vaihtavat pituutta, ja 8.15 muuttuu aivan toiseksi ajaksi.",
+      "words": "Kuljeta minuuttiviisaria hitaasti opetuskellossa: ”Seuraa samalla tuntiviisaria. Liikkuuko se? Onko se 45 minuutin kohdalla jo lähellä seuraavaa numeroa?”",
+      "watch": "Kellonaika kirjoitetaan suomeksi pisteellä, 7.45. Digitaalisessa kellossa samassa kohdassa on kaksoispiste: kerro, että aika on sama. Viiden minuutin arkin haastavammasta versiosta puuttuvat kellotaulun numerot, joten aloittakaa kahdestatoista ja kolmesta."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:time-5-min-quarter",
+     "title": "Varttia vaille, vartti yli ja muut ajat",
+     "objective": "Oppilas lukee kellotaululta ajan viiden minuutin tarkkuudella ja sanoo sen myös sanoilla vartti yli ja varttia vaille.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-250",
+       "title": "Vartit",
+       "core": "kellonajat-g2250",
+       "easy": "kellonajat-helppo-g2250-2",
+       "hard": "kellonajat-vaikea-g2250-7"
+      },
+      {
+       "type": "G2-249",
+       "title": "Paljonko kello on?",
+       "core": "kellonajat-g2249",
+       "easy": "kellonajat-helppo-g2249-2",
+       "hard": "kellonajat-vaikea-g2249-7",
+       "landing": "kellonajat-viisi-minuuttia-2-luokka"
+      }
+     ],
+     "routine": "Taita paperilautanen neljään osaan ja leikkaa se kelloksi. Jokainen neljännes on vartti. Sanokaa aikoja kahdella tavalla: 4.45 ja varttia vaille viisi. Toisella tunnilla tehdään aikaparit korteista: toisessa on kellotaulu, toisessa lause ”kymmentä yli viisi”. Parit etsivät toisensa liikkumalla ja asettuvat riviin aamusta iltaan.",
+     "tool": {
+      "key": "learning-clock",
+      "slug": "opettelukello",
+      "name": "Opettelukello"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "clock-digital.read-quarter-hour.2-md-c-7",
+      "slug": "kellonaika-vartti-yli-ja-varttia-vaille-2-luokka",
+      "title": "Sprocketin kello – vartti yli ja varttia vaille"
+     },
+     "exit": {
+      "slug": "kellonajat-g2250-2",
+      "title": "Vartit"
+     },
+     "maker": {
+      "id": "telling-time",
+      "name": "Kello",
+      "slug": "kello-tee-omat-tehtavat",
+      "template": "G2-250"
+     },
+     "note": {
+      "mistake": "Varttia vaille yhdeksän luetaan ajaksi 9.45, koska yhdeksän kuuluu lauseeseen. Numero, jota minuuttiviisari osoittaa, luetaan minuutteina: neljän kohdalla on hänestä neljä yli.",
+      "words": "Kysy, mitä kohti ollaan menossa: ”Onko kello jo yhdeksän? Paljonko siihen puuttuu?” Minuuteista: ”Laske viiden välein kahdestatoista tähän asti.”",
+      "watch": "Suomessa puoli kolme on 2.30, ei 3.30. Pyydä oppilasta sanomaan arkin ajat myös puhekielellä. Arkin ”Paljonko kello on?” haastavammalla kellotaululla ei ole numeroita, ja silloin näkyy, lukeeko oppilas viisarien asentoa vai pelkkiä numeroita."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "3:time-12-24",
+     "title": "Kello 8 vai 20? Aamun ja illan ajat",
+     "objective": "Oppilas muuttaa iltapäivän ja illan kellonajat 24 tunnin muotoon ja takaisin.",
+     "standards": [
+      {
+       "rel": "extends",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-355",
+       "title": "12- ja 24-tuntinen aika",
+       "core": "kellonajat-g3355",
+       "easy": "kellonajat-helppo-g3355-2",
+       "hard": "kellonajat-vaikea-g3355-7"
+      }
+     ],
+     "routine": "Piirtäkää taululle vuorokausi pitkänä janana, jossa on luvut 0–24. Jokainen kiinnittää siihen lapun: herään, syön koulussa, harrastan, menen nukkumaan. Mitä kaikkea tapahtuu kello 8 ja mitä kello 20? Etsikää sitten bussiaikataulusta kolme aikaa ja sanokaa ne niin kuin arjessa puhutaan. Muuttakaa yhdessä vielä kolme aikaa: 3 iltapäivällä, 6 illalla ja puoli yhdeksän illalla.",
+     "screen": {
+      "kind": "activity",
+      "id": "clock-convert.12-24.2-md-c-7",
+      "slug": "24-tunnin-kello-ajan-muuntaminen-3-luokka",
+      "title": "24 tunnin kello – ajan muuntaminen"
+     },
+     "exit": {
+      "slug": "kellonajat-g3355-2",
+      "title": "12- ja 24-tuntinen aika"
+     },
+     "maker": {
+      "id": "telling-time",
+      "name": "Kello",
+      "slug": "kello-tee-omat-tehtavat",
+      "template": "G3-355"
+     },
+     "note": {
+      "mistake": "Oppilas lisää kaksitoista myös aamun aikoihin, tai hän vähentää kymmenen: 16.30 on hänestä puoli seitsemän illalla. Kello 7.30 illalla jää muotoon 7.30.",
+      "words": "Aloita vuorokaudenajasta: ”Onko se ennen puoltapäivää vai sen jälkeen? Jos jälkeen, mitä tapahtuu kellolle kahdentoista jälkeen: kolmetoista, neljätoista…”",
+      "watch": "Osa ajoista voi olla oppilaille vieraita, sillä arjessa puhutaan kolmesta eikä viidestätoista. Kysy, missä he näkevät ajan 15.00. Merkitkää omaan lukujärjestykseen koulupäivän päättyminen molemmilla tavoilla."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:calendar",
+     "title": "Kalenterin lukeminen",
+     "objective": "Oppilas etsii kalenterista viikonpäivän ja päivämäärän ja laskee, mikä päivä on viikon päästä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-277",
+       "title": "Kalenterin lukeminen",
+       "core": "kalenteri-g2277",
+       "easy": "kalenteri-helppo-g2277-7",
+       "hard": "kalenteri-vaikea-g2277-12",
+       "landing": "kalenterin-lukeminen"
+      },
+      {
+       "type": "G2-298",
+       "title": "Kalenteri ja viikonpäivät",
+       "core": "kalenteri-g2298",
+       "easy": "kalenteri-helppo-g2298-7",
+       "hard": "kalenteri-vaikea-g2298-12",
+       "landing": "kalenteri-ja-viikonpaivat"
+      }
+     ],
+     "routine": "Ottakaa esiin luokan oikea kalenteri ja tämä kuukausi. Merkitkää syntymäpäivät, retki ja kirjastopäivä. Kysy: montako yötä retkeen on, mikä viikonpäivä on kuukauden viimeinen päivä? Pari kirjoittaa kaksi omaa kysymystä lapuille, ja laput kiertävät luokassa kalenterin kanssa.",
+     "tool": {
+      "key": "calendar-wall",
+      "slug": "kalenteriseina",
+      "name": "Kalenteriseinä"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "kalenteri-g2277-3",
+      "title": "Kalenterin lukeminen"
+     },
+     "exit": {
+      "slug": "kalenteri-g2277-2",
+      "title": "Kalenterin lukeminen"
+     },
+     "maker": {
+      "id": "calendar",
+      "name": "Kalenteri, viikonpäivät ja kuukaudet",
+      "slug": "kalenteri-viikonpaivat-ja-kuukaudet-tee-omat-tehtavat",
+      "template": "G2-277"
+     },
+     "note": {
+      "mistake": "Viikon päästä oleva päivä haetaan seitsemän ruutua oikealle, ja laskeminen katkeaa rivin loppuun. Lähtöpäivä lasketaan mukaan, jolloin tulos on päivän pielessä.",
+      "words": "Näytä sarake: ”Kaikki nämä ovat torstaita. Mitä tapahtuu, kun menet yhden rivin alaspäin?” Lukekaa päivämäärät ääneen: 8, 15, 22.",
+      "watch": "Ensimmäisellä perusarkilla kuukausi alkaa maanantaina, toisella vasta lauantaina. Useimmat kuukaudet alkavat kesken viikon, ja silloin tyhjät ruudut alussa hämmentävät. Käyttääkö oppilas sarakkeita vai laskeeko hän päiviä yksitellen? Sarakkeessa luku kasvaa aina seitsemällä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "3:elapsed-duration",
+     "title": "Kuinka kauan se kestää?",
+     "objective": "Oppilas laskee ajan kulumisen kahden kellonajan välillä hyppäämällä ensin seuraavaan tasatuntiin.",
+     "standards": [
+      {
+       "rel": "ahead",
+       "framework": "OPS 2014",
+       "code": "S4",
+       "title": "Matematiikka, vuosiluokat 3–6"
+      },
+      {
+       "rel": "extends",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-633",
+       "title": "Kellonajat: kuinka kauan se kestää?",
+       "core": "kellonajat-g2633",
+       "easy": "kellonajat-helppo-g2633-6",
+       "hard": "kellonajat-vaikea-g2633-11"
+      }
+     ],
+     "routine": "Mitatkaa päivän aikana kolme asiaa: välitunti, ruokailu ja yksi oppitunti. Kirjoittakaa taululle alkamisaika ja päättymisaika. Piirtäkää jokaisesta jana ja kaksi hyppyä: ensin tasatuntiin, sitten loppuun. Mikä kesti pisimpään, ja vastasiko se sitä, miltä tuntui?",
+     "exit": {
+      "slug": "kellonajat-g2633-2",
+      "title": "Kellonajat: kuinka kauan se kestää?"
+     },
+     "note": {
+      "mistake": "Kellonajat vähennetään toisistaan niin kuin tavalliset luvut: 9.40–10.25 on ”85”. Oppilas unohtaa, että tunnissa on kuusikymmentä minuuttia eikä sata.",
+      "words": "Pysähdy tasatuntiin: ”Paljonko on 9.40:stä kymmeneen? Entä kymmenestä eteenpäin?” Kirjoita minuutit hyppyjen päälle ja laske ne yhteen.",
+      "watch": "Helpommalla arkilla lasketaan minuuttiviisarin hyppyjä kellotaululta. Haastavammalla kuljetaan taaksepäin ja yli tunnin. Se sopii oppilaalle, jolle eteenpäin laskeminen on jo helppoa. Anna oman jananpiirtämisen jatkua."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-luvut-0-1000",
+   "slug": "luvut-0-1000-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Luvut 0–1 000",
+   "metaTitle": "Luvut 0–1 000: jaksosuunnitelma, matematiikka 2. luokka",
+   "metaDescription": "Kurkistus isoihin lukuihin: sadat, kymmenet ja ykköset, lukujen hajotelmat, vertailu ja sata enemmän tai vähemmän. 4 oppituntia, 2. luokka.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:read-build-3-digit",
+     "title": "Sadat, kymmenet ja ykköset",
+     "objective": "Oppilas rakentaa ja lukee kolminumeroisen luvun satoina, kymmeninä ja ykkösinä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T6",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-222",
+       "title": "Lue palikat",
+       "core": "paikka-arvo-g2222"
+      },
+      {
+       "type": "G2-224",
+       "title": "Täytä paikka-arvotaulukko",
+       "core": "paikka-arvo-g2224"
+      }
+     ],
+     "routine": "Tehkää sata yhdessä: kymmenen kymmenen tikun nippua sidotaan yhdeksi isoksi. Montako tikkua se on? Rakentakaa sadan ruudun levyistä, sauvoista ja kuutioista luku 235. Toisella tunnilla parit heittävät noppaa kolme kertaa ja sijoittavat numerot satojen, kymmenten ja ykkösten paikalle. Kumpi saa suuremman luvun, ja mihin kuutonen kannatti panna?",
+     "tool": {
+      "key": "place-value-lab",
+      "slug": "kymmenpaja",
+      "name": "Kymmenpaja"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "place-value.hundreds-tens-and-ones.2-nbt-a-1",
+      "slug": "sadat-kymmenet-ja-ykkoset",
+      "title": "Sadat, kymmenet ja ykköset"
+     },
+     "maker": {
+      "id": "place-value",
+      "name": "Paikka-arvo ja pyöristäminen",
+      "slug": "paikka-arvo-ja-pyoristaminen-tee-omat-tehtavat",
+      "template": "G2-222"
+     },
+     "note": {
+      "mistake": "Luku kirjoitetaan niin kuin se kuullaan: kaksisataakolmekymmentäviisi on 200305. Tyhjä paikka jätetään pois, jolloin 407 on 47.",
+      "words": "Paikka kerrallaan: ”Montako sataa? Montako kymmentä niiden lisäksi? Montako ykköstä?” Tyhjästä: ”Mitä kirjoitat, jos kymmeniä ei ole yhtään?”",
+      "watch": "Kaikki saavat saman arkin, koska tämä on ensimmäinen kurkistus sataa suurempiin lukuihin. Kuka tarvitsee palikat, rakentaa ensin. Lukua luettaessa sadat, kymmenet ja ykköset sanotaan yhteen: kaksisataakolmekymmentäviisi."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "2:expanded-form-digit-value",
+     "title": "Hajota ja kokoa luku",
+     "objective": "Oppilas hajottaa luvun satoihin, kymmeniin ja ykkösiin ja kokoaa sen takaisin.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T6",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-223",
+       "title": "Sadat, kymmenet, ykköset",
+       "core": "paikka-arvo-g2223"
+      },
+      {
+       "type": "G2-401",
+       "title": "Jaa ja kokoa luvut",
+       "core": "paikka-arvo-g2401",
+       "easy": "paikka-arvo-helppo-g2401-6",
+       "hard": "paikka-arvo-vaikea-g2401-11"
+      }
+     ],
+     "routine": "Tee paperista kolmen levyisiä kortteja: 600, 70 ja 2. Kun ne asetetaan päällekkäin oikeat reunat tasan, näkyy 672. Vetäkää kortit erilleen: missä nollat olivat piilossa? Parit rakentavat luvun kaverin sanelemista osista, myös silloin, kun osat sanotaan väärässä järjestyksessä.",
+     "screen": {
+      "kind": "activity",
+      "id": "match-pairs.three-ways-to-show-a-number.2-nbt-a-3",
+      "slug": "kolme-tapaa-esittaa-luku",
+      "title": "Kolme tapaa esittää luku"
+     },
+     "maker": {
+      "id": "place-value",
+      "name": "Paikka-arvo ja pyöristäminen",
+      "slug": "paikka-arvo-ja-pyoristaminen-tee-omat-tehtavat",
+      "template": "G2-223"
+     },
+     "note": {
+      "mistake": "Numeron arvo jää huomaamatta: 672 on oppilaasta 6 + 7 + 2. Haastavammalla arkilla osat ovat sekaisin, ja 7 + 500 + 80 kirjoitetaan 758.",
+      "words": "Osoita numeroa: ”Onko tämä seitsemän vai seitsemänkymmentä?” Kokoamisesta: ”Mikä osa kertoo sadat? Kirjoita se ensin paikalleen.”",
+      "watch": "Helpompi arkki tekee saman kaksinumeroisilla luvuilla, ja se on hyvä paikka tarkistaa perusta. Jos jokin osa puuttuu, kuten haastavamman arkin laskussa 50 + 600, kirjoittaako oppilas ykkösten paikalle nollan?"
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:compare-order-3-digit",
+     "title": "Vertaa ja järjestä lukuja tuhanteen asti",
+     "objective": "Oppilas vertaa kolminumeroisia lukuja satojen, kymmenten ja ykkösten mukaan ja järjestää neljä lukua.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-219",
+       "title": "Suurten lukujen taisto",
+       "core": "lukujen-vertailu-g2219"
+      },
+      {
+       "type": "G2-220",
+       "title": "Laita järjestykseen",
+       "core": "lukujen-vertailu-g2220"
+      }
+     ],
+     "routine": "Neljä oppilasta saa luvut 386, 652, 217 ja 843 ja asettuu riviin pienimmästä suurimpaan puhumatta. Luokka tarkistaa. Vaihda sitten lukuihin 450, 405, 540 ja 504: nyt sadat eivät riitä. Mitä katsotaan seuraavaksi? Lopuksi jokainen keksii luvun, joka mahtuu kahden kaverin väliin.",
+     "screen": {
+      "kind": "activity",
+      "id": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
+      "slug": "vertaa-kolminumeroisia-lukuja",
+      "title": "Vertaa kolminumeroisia lukuja"
+     },
+     "maker": {
+      "id": "compare-numbers",
+      "name": "Lukujen ja määrien vertailu",
+      "slug": "lukujen-vertailu-tee-omat-tehtavat",
+      "template": "G2-219"
+     },
+     "note": {
+      "mistake": "Vertailu alkaa väärästä päästä: 269 on oppilaasta suurempi kuin 371, koska lopussa on yhdeksän. Järjestettäessä unohtuu, että ykkönen tarkoittaa pienintä.",
+      "words": "Ohjaa vasemmalta oikealle: ”Vertaa ensin satoja. Ovatko ne yhtä suuret? Silloin katsotaan kymmeniä.” Merkistä: ”Kärki osoittaa pienempään.”",
+      "watch": "Yhdessä parissa luvut ovat samat, ja oikea merkki on =. Moni valitsee sen vasta viimeisenä. Parit 157 ja 188 sekä 880 ja 854 vaativat jo kymmenten vertailua: pyydä perustelu juuri niistä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:hundred-more-less",
+     "title": "Sata enemmän, sata vähemmän",
+     "objective": "Oppilas sanoo luvun, joka on sata enemmän tai sata vähemmän, ja huomaa, mikä numero muuttuu.",
+     "standards": [
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 3–6"
+      },
+      {
+       "rel": "extends",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-226",
+       "title": "100 enemmän, 100 vähemmän",
+       "core": "lukutaulu-g2226",
+       "easy": "lukutaulu-helppo-g2226-7",
+       "hard": "lukutaulu-vaikea-g2226-12"
+      }
+     ],
+     "routine": "Rakentakaa satalevyistä, sauvoista ja kuutioista luku 358. Yksi oppilas lisää levyn, toinen ottaa kaksi pois, ja muut kirjoittavat joka kerta uuden luvun allekkain vihkoon. Ympyröikää numero, joka vaihtui. Ennustakaa: mitä tapahtuu, jos levyn sijasta lisätään sauva? Kokeilkaa ja verratkaa.",
+     "screen": {
+      "kind": "activity",
+      "id": "comet-kangaroo.tens-hundreds.2-nbt-b-8",
+      "slug": "komeetan-isot-loikat-10-ja-100-enemman-tai-vahemman-2-luokka",
+      "title": "Komeetan isot loikat – 10 ja 100 enemmän tai vähemmän"
+     },
+     "exit": {
+      "slug": "lukutaulu-g2226-2",
+      "title": "100 enemmän, 100 vähemmän"
+     },
+     "maker": {
+      "id": "number-sequences",
+      "name": "Lukutaulut ja lukujonot",
+      "slug": "lukujonot-ja-satataulu-tee-omat-tehtavat",
+      "template": "G2-226"
+     },
+     "note": {
+      "mistake": "Sadan sijasta lisätään kymmenen: 358 + 100 on 368. Haastavammalla arkilla vaikeimpia ovat luvut 107 ja 198, koska sadan vähentäminen vie sadat kokonaan pois.",
+      "words": "Peitä kymmenet ja ykköset kahdella sormella: ”Montako sataa tässä on? Montako niitä on, kun saat yhden lisää? Nosta sormet pois ja lue luku.”",
+      "watch": "Kun haastavammalla arkilla 107:stä otetaan sata, jäljelle jää 7, ei 007. Miettikää yhdessä, miksi nollat jäävät kirjoittamatta. Lopuksi voi kysyä luvusta 900: mikä on sata enemmän? Siitä tulee tuhat."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-pituus-massa-tilavuus",
+   "slug": "pituus-massa-ja-tilavuus-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Pituus, massa ja tilavuus",
+   "metaTitle": "Pituus, massa ja tilavuus: matematiikka, 2. luokka",
+   "metaDescription": "Mittaaminen 2. luokalla: metri ja senttimetri, gramma ja kilogramma, litra ja desilitra sekä sopivan yksikön valinta. 7 oppituntia ja tulostettavat tehtävät.",
+   "days": 11,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:estimate-lengths",
+     "title": "Metri ja senttimetri: arvioi ja mittaa",
+     "objective": "Oppilas arvioi pituuden ennen mittaamista, mittaa sen senttimetreinä ja tietää, että metri on sata senttimetriä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-637",
+       "title": "Metri ja senttimetri: arvioi ja mittaa",
+       "core": "mittaaminen-g2637",
+       "easy": "mittaaminen-helppo-g2637-6",
+       "hard": "mittaaminen-vaikea-g2637-11"
+      }
+     ],
+     "routine": "Leikatkaa narusta metrin pätkä jokaiselle parille. Etsikää luokasta kolme asiaa, jotka ovat naruun verrattuna yhtä pitkiä, lyhyempiä ja pidempiä. Toisella tunnilla tehdään mittaustaulukko: esine, arvio, mitta. Aloittakaa pulpetin leveydestä ja omasta kyynärvarresta. Osuivatko viimeiset arviot lähemmäs kuin ensimmäiset?",
+     "tool": {
+      "key": "ruler",
+      "slug": "viivain",
+      "name": "Viivain"
+     },
+     "exit": {
+      "slug": "mittaaminen-g2637-2",
+      "title": "Metri ja senttimetri: arvioi ja mittaa"
+     },
+     "note": {
+      "mistake": "Mittaaminen aloitetaan viivaimen reunasta tai ykkösestä eikä nollasta. Muunnoksessa 1 m 5 cm kirjoitetaan 15 cm, koska luvut liitetään peräkkäin.",
+      "words": "Ennen mittaamista: ”Mihin kohtaan esineen alku tulee? Näytä nolla.” Muunnoksesta: ”Yksi metri on sata senttiä. Sata ja viisi, paljonko se on?”",
+      "watch": "Arvio saa mennä pieleen, eikä sitä korjata jälkikäteen. Tulosta arkki täydessä koossa, muuten nauhojen mitat eivät täsmää. Viivaimessa voi olla tyhjää ennen nollaa: tarkistakaa omat viivaimet."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "2:compare-lengths",
+     "title": "Sanallisia tehtäviä pituuksista",
+     "objective": "Oppilas ratkaisee pituuksiin liittyviä sanallisia tehtäviä palkkimallin avulla ja merkitsee vastaukseen yksikön.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-518",
+       "title": "Sanallisia tehtäviä pituuksista",
+       "core": "sanalliset-tehtavat-g2518",
+       "easy": "sanalliset-tehtavat-helppo-g2518-6",
+       "hard": "sanalliset-tehtavat-vaikea-g2518-11"
+      }
+     ],
+     "routine": "Pari ottaa kaksi kaulahuivia tai narua ja levittää ne vierekkäin lattialle, päät tasan. Mitatkaa molemmat ja laskekaa ero, sitten mitatkaa ero suoraan. Saatteko saman? Piirtäkää sama kahtena palkkina ja kirjoittakaa mitat niihin. Mikä muuttuu, jos narut solmitaan peräkkäin?",
+     "screen": {
+      "kind": "activity",
+      "id": "span-length-gap.how-much-longer.2-md-a-4",
+      "slug": "pituusero-kuinka-paljon-pidempi-cm-2-luokka",
+      "title": "Kuinka paljon pidempi? Pituusero senttimetreinä"
+     },
+     "exit": {
+      "slug": "sanalliset-tehtavat-g2518-2",
+      "title": "Sanallisia tehtäviä pituuksista"
+     },
+     "note": {
+      "mistake": "Pidemmän pituus ja ero vaihtuvat. Haastavammalla arkilla ”13 cm pidempi” luetaan huivin koko pituudeksi. Vastauksesta jää yksikkö pois, vaikka tehtävissä on sekä metrejä että senttimetrejä.",
+      "words": "Piirtäkää ennen laskua: ”Kumpi on pidempi, vihreä vai keltainen? Mihin kohtaan mallia kysymysmerkki tulee?” Lopuksi: ”30 mitä?”",
+      "watch": "Järki mukaan: voiko kaulahuivi olla 99 metriä? Pyydä oppilasta sanomaan vastaus kokonaisena lauseena, jolloin mahdottomat pituudet paljastuvat hänelle itselleen."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:mass-grams",
+     "title": "Kilogramma: punnitse ja vertaa",
+     "objective": "Oppilas vertaa esineiden painoa, lukee vaa’asta kilogrammat ja arvioi, painaako esine alle vai yli kilon.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-632",
+       "title": "Kilogramma: punnitse ja vertaa",
+       "core": "mittaaminen-g2632",
+       "easy": "mittaaminen-helppo-g2632-6",
+       "hard": "mittaaminen-vaikea-g2632-11"
+      }
+     ],
+     "routine": "Tuo luokkaan litran maitotölkki tai kilon sokeripaketti: siinä on noin yksi kilo. Jokainen pitää sitä toisessa kädessä ja reppuaan, kirjaa tai kenkää toisessa. Kumpi on painavampi? Lajitelkaa esineet kolmeen kasaan: alle kilon, noin kilon, yli kilon. Tarkistakaa vaa’alla ne, joista ette olleet yhtä mieltä.",
+     "tool": {
+      "key": "measurement-bench",
+      "slug": "mittauspaja",
+      "name": "Mittauspaja"
+     },
+     "exit": {
+      "slug": "mittaaminen-g2632-2",
+      "title": "Kilogramma: punnitse ja vertaa"
+     },
+     "note": {
+      "mistake": "Iso esine arvioidaan aina painavammaksi: ilmapallo voittaa kiven. Helpomman arkin vaakakuvassa ylempi kuppi näyttää oppilaasta voittajalta, koska se on korkealla.",
+      "words": "Anna käsien olla vaaka: ”Kumpi käsi painuu alas? Siinä on painavampi.” Punnuksista: ”Molemmilla puolilla on yhtä paljon. Laske tämän puolen punnukset.”",
+      "watch": "Arjessa puhutaan painosta, ja kilogrammasta sanotaan kilo. Mainitse molemmat sanat. Haastavamman arkin päättelytehtävässä koiran ja kanin paino lasketaan kissasta: lukeeko oppilas vihjeen loppuun asti?"
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:mass-grams",
+     "title": "Gramma: lue vaaka",
+     "objective": "Oppilas laskee punnuksista, montako grammaa esine painaa, ja tietää, että kilo on tuhat grammaa.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-261",
+       "title": "Lue vaaka: grammat",
+       "core": "mittaaminen-ajoneuvot-g2261",
+       "easy": "mittaaminen-helppo-leipomo-g2261",
+       "hard": "mittaaminen-vaikea-vihannekset-g2261",
+       "landing": "lue-vaaka-grammat"
+      }
+     ],
+     "id": "2:mass-grams#gramma-lue-vaaka",
+     "routine": "Kokeilkaa keittiövaakaa. Mikä painaa noin 10 grammaa, mikä 100, mikä 500? Ryhmä punnitsee kynän, omenan ja penaalin ja kirjoittaa ensin arvionsa. Laskekaa sadan gramman punnuksia: 100, 200, 300… Kymmenen niitä on tuhat grammaa eli yksi kilo. Rakentakaa sitten muovailuvahasta pallo, jonka pitäisi painaa tasan 100 grammaa, ja korjatkaa sitä, kunnes vaaka on samaa mieltä.",
+     "screen": {
+      "kind": "page",
+      "slug": "mittaaminen-vihannekset-g2261-3",
+      "title": "Lue vaaka: grammat"
+     },
+     "exit": {
+      "slug": "mittaaminen-luokkahuone-g2261-2",
+      "title": "Lue vaaka: grammat"
+     },
+     "maker": {
+      "id": "measurement",
+      "name": "Mittaaminen ja koko",
+      "slug": "mittaaminen-tee-omat-tehtavat",
+      "template": "G2-261"
+     },
+     "note": {
+      "mistake": "Punnuksista lasketaan kappaleet: kaksi punnusta on ”2 g”. Kun mukana on 50, summa 200 + 50 muuttuu luvuksi 700, koska viitonen lisätään satoihin.",
+      "words": "Aloita suurimmasta: ”Kaksisataa. Entä tämä mukaan? Ja vielä viisikymmentä?” Merkitse laskettu punnus viivalla.",
+      "watch": "Haastavammalla arkilla punnuksia on useita, ja summa nousee yli kahdeksansadan. Kuvien painot ovat keksittyjä: jos joku huomaa, ettei päärynä oikeasti paina niin paljon, punnitkaa oikea."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "2:read-jugs",
+     "title": "Desilitra: lue mitta-astia",
+     "objective": "Oppilas lukee mitta-astiasta desilitrat, myös silloin, kun kaikkia lukuja ei ole merkitty.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-503",
+       "title": "Lue mitta-astian desilitrat",
+       "core": "mittaaminen-g2503",
+       "easy": "mittaaminen-helppo-g2503-5",
+       "hard": "mittaaminen-vaikea-g2503-8"
+      }
+     ],
+     "routine": "Ottakaa läpinäkyvä litran mitta, desilitran mitta ja vettä. Kaadetaan desilitra kerrallaan, ja luokka lukee joka kerta, mihin vesi yltää. Kokeilkaa myös niin, että silmä on veden pinnan yläpuolella: näyttääkö luku samalta? Yksi pari kaataa piilossa jonkin määrän, ja muut lukevat sen.",
+     "tool": {
+      "key": "measurement-bench",
+      "slug": "mittauspaja",
+      "name": "Mittauspaja"
+     },
+     "exit": {
+      "slug": "mittaaminen-g2503-2",
+      "title": "Lue mitta-astian desilitrat"
+     },
+     "note": {
+      "mistake": "Merkitsemätön viiva luetaan lähimmäksi luvuksi: vesi on 6:n ja 8:n välissä, ja oppilas vastaa kuusi. Hän olettaa myös, että jokainen viiva on yksi, vaikka asteikko vaihtuu.",
+      "words": "Tutkikaa asteikko ennen vettä: ”Tästä tähän on kaksi desilitraa. Välissä on yksi viiva. Mikä luku siinä on?”",
+      "watch": "Haastavammalla arkilla asteikko on 5, 10, 15 ja 20: välejä on enemmän, ja ne pitää laskea. Pyydä näyttämään sormella veden pinta ja vasta sitten luku. Lukusuoran taito siirtyy tässä pystyasentoon."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "2:litre-and-decilitre",
+     "title": "Litra ja desilitra keittiössä",
+     "objective": "Oppilas tietää, että litrassa on kymmenen desilitraa, ja muuntaa, vertaa ja laskee määriä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T10",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-147",
+       "title": "Litra ja desilitra keittiössä",
+       "core": "mittaaminen-g2147",
+       "easy": "mittaaminen-helppo-g2147-6",
+       "hard": "mittaaminen-vaikea-g2147-11"
+      }
+     ],
+     "routine": "Leikkikää keittiötä: resepti sanoo 6 dl maitoa ja 3 dl jauhoja, ja mittana on vain desilitran mitta. Käyttäkää vettä ja riisiä. Kuinka monta kertaa kaadetaan? Toisella tunnilla ryhmä tekee reseptin kaksinkertaisena paperilla ja miettii, riittääkö yksi litran tölkki. Pyyhi pöydät, vesi on liukasta.",
+     "exit": {
+      "slug": "mittaaminen-g2147-2",
+      "title": "Litra ja desilitra keittiössä"
+     },
+     "note": {
+      "mistake": "Muunnoksessa 38 dl oppilas kirjoittaa 38 litraa tai jakaa numerot väärin päin, 8 l 3 dl. Vertailussa hän katsoo vain lukua: 13 dl on enemmän kuin 1 l, siis 4 dl on enemmän kuin 3 l.",
+      "words": "Kaada ajatuksissa: ”Kymmenen desilitraa täyttää yhden litran. Montako täyttä litraa saat 38 desilitrasta? Mitä jää yli?”",
+      "watch": "Muunnos on tuttua kymmeniin jakamista: 38 on kolme kymmentä ja kahdeksan. Yhdistääkö oppilas nämä? Haastavamman arkin pannukakkulista on lyhennetty laskutehtävää varten, eikä sillä vielä leivota."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 7,
+     "point": "2:choose-units",
+     "title": "Mikä yksikkö sopii?",
+     "objective": "Oppilas valitsee mitattavaan asiaan järkevän yksikön: cm tai m, g tai kg, dl tai l.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "T12",
+       "title": "Matematiikka, vuosiluokat 3–6"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-477",
+       "title": "Mikä yksikkö?",
+       "core": "mittaaminen-g2477",
+       "easy": "mittaaminen-helppo-g2477-6",
+       "hard": "mittaaminen-vaikea-g2477-11"
+      }
+     ],
+     "routine": "Teippaa lattialle kuusi ympyrää ja merkitse ne lapuilla: cm, m, g, kg, dl ja l. Opettaja näyttää tai nimeää asian, kuten oven korkeuden, appelsiinin painon tai lusikan pituuden, ja oppilaat kävelevät sopivaan ympyrään. Aina ei ole yhtä mieltä: kumpi puoli keksii paremman perustelun? Lopuksi jokainen keksii ympyräänsä yhden asian lisää.",
+     "exit": {
+      "slug": "mittaaminen-g2477-2",
+      "title": "Mikä yksikkö?"
+     },
+     "maker": {
+      "id": "measurement",
+      "name": "Mittaaminen ja koko",
+      "slug": "mittaaminen-tee-omat-tehtavat",
+      "template": "G2-477"
+     },
+     "note": {
+      "mistake": "Valinta tehdään sanan eikä asian mukaan: hiiri on eläin, joten kilo kelpaa. Oppilas ei myöskään huomaa, mitataanko pituutta vai painoa, vaan ympyröi tutumman lyhenteen.",
+      "words": "Lue vaihtoehdot ensin: ”Mitataanko tässä pituutta, painoa vai sitä, paljonko mahtuu?” Sitten vertailu: ”Onko se raskaampi kuin maitolitra?”",
+      "watch": "Yksiköt opitaan tutuista malleista: pikkusormi on noin sentin levyinen, ovi noin kaksi metriä korkea, maitolitra noin kilon. Kysy, mihin malliin oppilas vertasi. Perustelu ratkaisee enemmän kuin ympyrä. Desilitra ja litra ovat vain haastavammalla arkilla; helpommalla valitaan senttimetrin ja metrin väliltä."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-ma-raha",
+   "slug": "eurot-sentit-ja-vaihtoraha-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Eurot, sentit ja vaihtoraha",
+   "metaTitle": "Eurot, sentit ja vaihtoraha: matematiikka, 2. luokka",
+   "metaDescription": "Rahalaskuja kaupassa: maksa tasarahalla, laske ostokset ja vaihtoraha, käytä seteleitä ja muunna eurot senteiksi. 4 oppituntia, 2. luokka.",
+   "days": 7,
+   "weeks": 2,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:shopping-money",
+     "title": "Maksa tasarahalla ja laske ostokset",
+     "objective": "Oppilas maksaa hinnan tasan kolikoilla ja laskee kahden ostoksen yhteishinnan.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-472",
+       "title": "Maksa tasarahalla",
+       "core": "rahalaskut-g2472",
+       "easy": "rahalaskut-helppo-g2472-6",
+       "hard": "rahalaskut-vaikea-g2472-11"
+      },
+      {
+       "type": "G2-291",
+       "title": "Rahalaskut: laske ostokset yhteen",
+       "core": "rahalaskut-lelut-g2291",
+       "easy": "rahalaskut-helppo-hedelmat-g2291",
+       "hard": "rahalaskut-vaikea-ruokakaupassa-g2291",
+       "landing": "rahalaskut-kahden-tavaran-yhteishinta"
+      }
+     ],
+     "id": "2:shopping-money#maksa-tasarahalla-ja-laske-ostokset",
+     "routine": "Perustakaa pöydälle kirpputori: hintalaput 15, 20, 25 ja 45 senttiä. Leikkirahassa on 5, 10, 20 ja 50 sentin kolikoita. Ostaja valitsee kaksi tavaraa, laskee hinnan ja maksaa tasan. Voiko saman maksaa toisella tavalla? Kirjatkaa vihkoon kaikki tavat, joilla 35 senttiä saa kokoon.",
+     "tool": {
+      "key": "money-mat",
+      "slug": "rahamatto",
+      "name": "Rahamatto"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "money.count-out.2-md-c-8",
+      "slug": "laske-rahat-eurot",
+      "title": "Laske rahat – eurokolikot"
+     },
+     "exit": {
+      "slug": "rahalaskut-g2472-2",
+      "title": "Maksa tasarahalla"
+     },
+     "maker": {
+      "id": "money",
+      "name": "Raha",
+      "slug": "raha-tee-omat-tehtavat",
+      "template": "G2-472"
+     },
+     "note": {
+      "mistake": "Kolikot lasketaan kappaleina: neljä kolikkoa on neljä senttiä. Koko hämää, sillä oppilas pitää suurempaa kolikkoa arvokkaampana. Osa ympyröi kaikki kolikot, vaikka hinta tuli jo täyteen.",
+      "words": "Aloittakaa suurimmasta: ”Viisikymmentä. Mitä tarvitset vielä?” Kun summa on koossa, sano: ”Pysähdy. Mitkä kolikot jäävät kukkaroon?”",
+      "watch": "Oikeita tapoja on monta, joten laske oppilaan omat kolikot äläkä vertaa malliin. Euro ja viisi senttiä on 105 senttiä: huomaako hän, että kaksi viidenkymmenen sentin kolikkoa on tasan euro?"
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:shopping-money",
+     "title": "Riittääkö raha? Paljonko saa takaisin?",
+     "objective": "Oppilas päättää, riittääkö raha ostoksiin, ja laskee, paljonko rahaa saa takaisin.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-293",
+       "title": "Rahalaskut: paljonko takaisin?",
+       "core": "rahalaskut-elaimet-g2293",
+       "easy": "rahalaskut-helppo-luokkahuone-g2293",
+       "hard": "rahalaskut-vaikea-musiikki-g2293",
+       "landing": "rahalaskut-paljonko-takaisin"
+      },
+      {
+       "type": "G2-294",
+       "title": "Rahalaskut: riittääkö raha?",
+       "core": "rahalaskut-ajoneuvot-g2294",
+       "easy": "rahalaskut-helppo-musiikki-g2294",
+       "hard": "rahalaskut-vaikea-asusteet-g2294",
+       "landing": "rahalaskut-riittaako-raha"
+      }
+     ],
+     "id": "2:shopping-money#riittaako-raha-paljonko-saa-takaisin",
+     "routine": "Jatkakaa kirpputoria, mutta nyt jokaisella on vain yksi 50 sentin kolikko. Ennen kassaa pitää sanoa ääneen, riittääkö raha. Myyjä antaa vaihtorahan laskemalla hinnasta eteenpäin: ”kaksikymmentäviisi, kolmekymmentä, viisikymmentä”. Vaihtakaa osia, kun kolme asiakasta on palveltu.",
+     "tool": {
+      "key": "money-mat",
+      "slug": "rahamatto",
+      "name": "Rahamatto"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "money.make-change.2-md-c-8",
+      "slug": "anna-vaihtorahat-eurot",
+      "title": "Anna vaihtorahat – rahalasku"
+     },
+     "exit": {
+      "slug": "rahalaskut-leipomo-g2293-2",
+      "title": "Rahalaskut: paljonko takaisin?"
+     },
+     "maker": {
+      "id": "money",
+      "name": "Raha",
+      "slug": "raha-tee-omat-tehtavat",
+      "template": "G2-293"
+     },
+     "note": {
+      "mistake": "Vaihtoraha ja hinta sekoittuvat: tavara maksaa 40, joten oppilas vastaa, että takaisin saa 40. Kysymykseen riittääkö raha vastataan arvaamalla, ja yhteishinta jää laskematta.",
+      "words": "Käy kauppa läpi: ”Annoit viisikymmentä. Tavara maksoi kaksikymmentäviisi. Saako kassa pitää loput?” Riittämisestä: ”Laske ensin, mitä nämä maksavat yhdessä.”",
+      "watch": "Laskeeko oppilas eteenpäin hinnasta maksettuun rahaan vai vähentääkö hän? Molemmat vievät perille. Hinnat ovat leikkiä: jos joku huomaa, ettei kukaan myy hevosta kahdellakymmenellä sentillä, hän on oikeassa."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:shopping-money",
+     "title": "Setelit ja vaihtoraha",
+     "objective": "Oppilas laskee seteleiden ja kolikoiden summan ja vaihtorahan kokonaisilla euroilla 50 euroon asti.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-631",
+       "title": "Setelit ja vaihtoraha",
+       "core": "rahalaskut-g2631",
+       "easy": "rahalaskut-helppo-g2631-6",
+       "hard": "rahalaskut-vaikea-g2631-11"
+      }
+     ],
+     "id": "2:shopping-money#setelit-ja-vaihtoraha",
+     "routine": "Tehkää paperista setelit 5, 10, 20 ja 50 euroa. Myyjällä on kuva potkulaudasta, hinta 25 €. Ostaja maksaa viidelläkymmenellä, ja vaihtoraha lasketaan pöytään ääneen: ”viisi tekee kolmekymmentä, kaksikymmentä tekee viisikymmentä”. Toisella tunnilla ostetaan kaksi tavaraa samalla setelillä. Mitä kannattaa laskea ensin?",
+     "tool": {
+      "key": "money-mat",
+      "slug": "rahamatto",
+      "name": "Rahamatto"
+     },
+     "exit": {
+      "slug": "rahalaskut-g2631-2",
+      "title": "Setelit ja vaihtoraha"
+     },
+     "note": {
+      "mistake": "Laskussa 50 − 38 saadaan 22, koska kymmenet täydennetään viiteenkymmeneen ja ykköset vielä erikseen kymmeneen. Kahden tavaran tehtävässä vähennetään vain toinen hinta.",
+      "words": "Kulje hinnasta ylöspäin: ”Kolmekymmentäkahdeksan ja kaksi on neljäkymmentä. Paljonko vielä viiteenkymmeneen?” Tarkistus: ”Hinta ja vaihtoraha yhteensä. Paljonko?”",
+      "watch": "Tuttu taito kahdessa paikassa: täydentäminen kymmeneen ja kymmenestä eteenpäin. Haastavammalla arkilla maksetaan mahdollisimman harvalla setelillä. Useampi seteli ei ole virhe summassa, joten kysy, voiko niitä vaihtaa isompaan."
+     },
+     "planDays": 2,
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "2:convert-money-time-units",
+     "title": "Eurot ja sentit, tunnit ja minuutit",
+     "objective": "Oppilas muuntaa eurot senteiksi ja tunnit minuuteiksi ja muistaa, että vaihtoluvut ovat sata ja kuusikymmentä.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "S2",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-970",
+       "title": "Eurot ja sentit, tunnit ja minuutit",
+       "core": "mittaaminen-g2970",
+       "easy": "mittaaminen-helppo-g2970-6",
+       "hard": "mittaaminen-vaikea-g2970-11"
+      }
+     ],
+     "routine": "Tee kaksi purkkia: toiseen kerätään sata senttiä, toiseen kuusikymmentä minuuttia merkkaavaa helmeä. Kun purkki on täynnä, siitä saa yhden euron tai yhden tunnin lapun. Vetäkää kortteja, kuten 360 snt ja 100 min: montako täyttä purkkia, paljonko jää yli? Miettikää, kumpi muunnos muistuttaa metrejä ja senttimetrejä.",
+     "exit": {
+      "slug": "mittaaminen-g2970-2",
+      "title": "Eurot ja sentit, tunnit ja minuutit"
+     },
+     "note": {
+      "mistake": "Sata tulee myös aikaan: 3 h 20 min on oppilaasta 320 minuuttia. Rahassa puuttuva nolla katoaa, ja 3 € 5 snt muuttuu 35 sentiksi.",
+      "words": "Kysy joka tehtävän alussa: ”Onko tämä rahaa vai aikaa? Montako pientä on yhdessä isossa?” Tunneista: ”60, ja toinen tunti lisää, 120.”",
+      "watch": "Tehkää raha ja aika erikseen, ja vasta lopuksi sekaisin. Kertokaa ennen arkkia, että vuorokaudessa on 24 tuntia: arkeilla on myös vuorokausi. Neljä tuntia minuutteina vaatii jo laskua 60 + 60 + 60 + 60: anna käyttää paperia."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
+  },
+  {
+   "id": "fi2-aj-paattely",
+   "slug": "paattele-kokeile-ja-kerro-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Päättele, kokeile ja kerro",
+   "metaTitle": "Päättele, kokeile ja kerro: ongelmanratkaisu, 2. luokka",
+   "metaDescription": "Ongelmanratkaisua 2. luokalle: päättelyruudukko, arvaa ja kokeile, kaikki vaihtoehdot järjestyksessä ja omat laskukysymykset. 6 oppituntia.",
+   "days": 8,
+   "weeks": 3,
+   "endDays": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:find-differences",
+     "title": "Etsi virheet ja kerro, mikä on erilaista",
+     "objective": "Oppilas vertaa kahta kuvaa järjestelmällisesti ja kirjoittaa eroista selviä lauseita.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S1",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S3",
+       "title": "Suomen kieli ja kirjallisuus, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-388",
+       "title": "Etsi kymmenen virhettä puutarhassa: vaikea",
+       "core": "etsi-viisi-virhetta-g2388",
+       "easy": "etsi-viisi-virhetta-helppo-g2388-2",
+       "hard": "etsi-viisi-virhetta-vaikea-g2388-7",
+       "screen": 1,
+       "landing": "etsi-kymmenen-virhetta-puutarhassa-vaikea"
+      },
+      {
+       "type": "G2-389",
+       "title": "Kirjoita, mikä on erilaista",
+       "core": "etsi-viisi-virhetta-g2389",
+       "easy": "etsi-viisi-virhetta-helppo-g2389-2",
+       "hard": "etsi-viisi-virhetta-vaikea-g2389-15",
+       "screen": 1,
+       "landing": "kirjoita-mika-on-erilaista-lause-joka-virheesta"
+      }
+     ],
+     "routine": "Laita tarjottimelle kymmenen esinettä. Luokka katsoo sitä puoli minuuttia, sulkee silmänsä, ja sinä siirrät, käännät tai poistat kolme. Mikä muuttui? Kertokaa se niin tarkasti, ettei kukaan voi erehtyä: ei ”sakset”, vaan ”sakset ovat kääntyneet”. Seuraavaksi pari järjestää tarjottimen toiselle parille.",
+     "screen": {
+      "kind": "page",
+      "slug": "etsi-viisi-virhetta-g2388-5",
+      "title": "Etsi kymmenen virhettä puutarhassa: vaikea"
+     },
+     "exit": {
+      "slug": "etsi-viisi-virhetta-g2388-4",
+      "title": "Etsi kymmenen virhettä puutarhassa: vaikea"
+     },
+     "maker": {
+      "id": "find-the-differences",
+      "name": "Etsi virheet",
+      "slug": "etsi-virheet-tee-omat-tehtavat",
+      "template": "G2-388"
+     },
+     "note": {
+      "mistake": "Katse hyppii kuvasta toiseen, ja kolmen löydön jälkeen etsiminen lopahtaa. Lauseeksi kirjoitetaan pelkkä sana aurinko, eikä lukija tiedä, mitä sille tapahtui.",
+      "words": "Anna katseelle reitti: ”Tutki ensin taivas vasemmalta oikealle, sitten maa.” Lauseesta: ”Mikä? Mitä sille on tapahtunut?”",
+      "watch": "Arkilla on kaksi kuvaparia, ja kummassakin on viisi eroa. Onko oppilaalla tapa pitää kirjaa löydöistä? Kirjoitusarkilla sanat ovat valmiina laatikoissa: verbi ja substantiivi yhdistetään lauseeksi kuvasta 2."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 2,
+     "point": "2:logic-grid",
+     "title": "Kolme vihjettä, yksi vastaus",
+     "objective": "Oppilas merkitsee vihjeet ruudukkoon ja päättelee poissulkemalla, kenellä on mikäkin.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S1",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-319",
+       "title": "Päättelypulmat: kolme vihjettä, yksi vastaus",
+       "core": "paattelypulmat-lemmikit-g2319",
+       "easy": "paattelypulmat-helppo-maatilan-elaimet-g2319",
+       "hard": "paattelypulmat-vaikea-maatilan-elaimet-g2319-12",
+       "landing": "paattelypulmat"
+      }
+     ],
+     "routine": "Kolme oppilasta seisoo edessä, ja jokaisella on selän takana eri esine: pallo, kirja tai kynä. Anna vihjeitä: ”Leolla ei ole palloa. Sofialla on kynä.” Luokka täyttää taululle ruudukon: V siihen, mikä ei käy, ja O siihen, mikä on varmaa. Milloin viimeinen vastaus selviää ilman vihjettä?",
+     "screen": {
+      "kind": "page",
+      "slug": "paattelypulmat-hedelmat-g2319-8",
+      "title": "Päättelypulmat: kolme vihjettä, yksi vastaus"
+     },
+     "exit": {
+      "slug": "paattelypulmat-maatilan-elaimet-g2319-7",
+      "title": "Päättelypulmat: kolme vihjettä, yksi vastaus"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Logiikkatehtävät",
+      "slug": "logiikkatehtavat-tee-omat-tehtavat",
+      "template": "G2-319"
+     },
+     "note": {
+      "mistake": "Kun oppilas on löytänyt varman parin, hän ei merkitse V:tä saman rivin ja sarakkeen muihin ruutuihin. Hän jää odottamaan lisää vihjeitä, vaikka vastaus on jo näkyvissä.",
+      "words": "Jokaisen O:n jälkeen: ”Voiko kenelläkään muulla olla koira? Voiko Eelillä olla vielä jokin toinen eläin? Merkitse niihin V.”",
+      "watch": "Arkilla O tarkoittaa oikein ja V väärin. Kerro se oppilaille ja käytä samoja kirjaimia myös taululla. Pyydä vastaukseen perustelu, joka alkaa sanalla koska."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 3,
+     "point": "2:logic-grid",
+     "title": "Kyllä, ei vai jompikumpi?",
+     "objective": "Oppilas tulkitsee kyllä-, ei- ja jompikumpi-vihjeitä ja tarkistaa väitteitä valmiista ruudukosta.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "S1",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-344",
+       "title": "Päättelypulmat: kyllä, ei tai jompikumpi",
+       "core": "paattelypulmat-hedelmat-g2344",
+       "easy": "paattelypulmat-helppo-maatilan-elaimet-g2344",
+       "hard": "paattelypulmat-vaikea-lelut-g2344",
+       "landing": "paattelypulmat-kylla-ei-tai-jompikumpi"
+      },
+      {
+       "type": "G2-345",
+       "title": "Lue päättelyruudukko: totta vai tarua?",
+       "core": "paattelypulmat-elaintarhan-elaimet-g2345",
+       "easy": "paattelypulmat-helppo-maatilan-elaimet-g2345",
+       "hard": "paattelypulmat-vaikea-ajoneuvot-g2345",
+       "landing": "lue-paattelyruudukko-totta-vai-tarua"
+      }
+     ],
+     "id": "2:logic-grid#kylla-ei-vai-jompikumpi",
+     "routine": "Piilota nappi yhteen kolmesta mukista: punaiseen, siniseen tai keltaiseen. Anna vihje: ”Se on punaisessa tai sinisessä.” Minkä mukin voi heti kääntää nurin? Harjoitelkaa kolmella vihjeellä ja pyytäkää sitten oppilaita keksimään omia. Lopuksi luette väitteen, ja luokka vastaa peukalolla: totta vai tarua?",
+     "screen": {
+      "kind": "page",
+      "slug": "paattelypulmat-lelut-g2344-3",
+      "title": "Päättelypulmat: kyllä, ei tai jompikumpi"
+     },
+     "exit": {
+      "slug": "paattelypulmat-maatilan-elaimet-g2344-2",
+      "title": "Päättelypulmat: kyllä, ei tai jompikumpi"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Logiikkatehtävät",
+      "slug": "logiikkatehtavat-tee-omat-tehtavat",
+      "template": "G2-344"
+     },
+     "note": {
+      "mistake": "Vihje ”omena tai kiivi” luetaan niin, että molemmat ovat totta. Oppilas merkitsee kaksi O:ta, vaikka vihjeen hyöty on siinä, että kolmas vaihtoehto karsiutuu.",
+      "words": "Kysy, mitä vihje poistaa: ”Jos Leolla on omena tai kiivi, mitä hänellä ei varmasti ole? Merkitse siihen V.”",
+      "watch": "Totta vai tarua -arkilla ruudukko on jo ratkaistu, ja sitä vain luetaan. Kieltolauseet ovat vaikeimpia: ”Onnilla ei ole norsua” on totta, kun ruudussa on V. Lukekaa yksi sellainen yhdessä."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 4,
+     "point": "2:find-all-combinations",
+     "title": "Pipot ja kintaat: löydä kaikki tavat",
+     "objective": "Oppilas etsii kaikki yhdistelmät järjestyksessä ja perustelee, ettei yhtään puutu.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "S1",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-943",
+       "title": "Pipot ja kintaat: löydä kaikki tavat",
+       "core": "paattelypulmat-g2943",
+       "easy": "paattelypulmat-helppo-g2943-6",
+       "hard": "paattelypulmat-vaikea-g2943-11"
+      }
+     ],
+     "routine": "Hae naulakosta kolme pipoa ja kahdet kintaat. Montako erilaista asua niistä saa? Asetelkaa ne pöydälle pareiksi ja piirtäkää jokainen asu taululle. Ensin satunnaisesti, sitten niin, että pipo pysyy samana ja kintaat vaihtuvat. Kummalla tavalla on helpompi olla varma, että kaikki löytyivät?",
+     "exit": {
+      "slug": "paattelypulmat-g2943-2",
+      "title": "Pipot ja kintaat: löydä kaikki tavat"
+     },
+     "note": {
+      "mistake": "Yhdistelmiä keksitään sieltä täältä, ja sama asu tulee kahteen kertaan. Jäätelöissä päärynä ja omena lasketaan eri vaihtoehdoksi kuin omena ja päärynä.",
+      "words": "Pidä yksi paikallaan: ”Ota ruskea pipo ja käytä kaikki kintaat sen kanssa. Vasta sitten vaihda pipo.” Lopuksi: ”Mistä tiedät, että kaikki ovat tässä?”",
+      "watch": "Tyhjäksi jäävä ruutu ei ole vihje siitä, että jotain puuttuu, ja se kannattaa sanoa etukäteen. Haastavammalla arkilla on kolme vaatetta, ja määrä kirjoitetaan myös kertolaskuna."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 5,
+     "point": "2:guess-and-check",
+     "title": "Arvaa, kokeile ja korjaa",
+     "objective": "Oppilas tekee arvauksen, tarkistaa sen tehtävän tiedoilla ja päättää, mihin suuntaan arvausta korjataan.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-002",
+       "title": "Sanallinen tehtävä: arvaa, kokeile ja korjaa",
+       "core": "sanalliset-tehtavat-g2002",
+       "easy": "sanalliset-tehtavat-helppo-g2002-6",
+       "hard": "sanalliset-tehtavat-vaikea-g2002-11"
+      }
+     ],
+     "routine": "Ajattele lukua sadan alapuolelta. Luokka arvaa, ja vastaat vain ”liian suuri” tai ”liian pieni”. Kirjoittakaa jokainen arvaus taululle: miten seuraava valitaan? Ratkaiskaa sitten napeilla: pihalla on viisi eläintä, kanoja ja lehmiä, ja jalkoja on neljätoista. Montako kumpaakin on?",
+     "exit": {
+      "slug": "sanalliset-tehtavat-g2002-2",
+      "title": "Sanallinen tehtävä: arvaa, kokeile ja korjaa"
+     },
+     "note": {
+      "mistake": "Väärä arvaus pyyhitään pois, ja sen mukana katoaa tieto. Toinen oppilas sovittaa vain toisen ehdon: eläimiä on oikea määrä, mutta jalat jäävät laskematta.",
+      "words": "Pidä arvaus näkyvissä: ”Jalkoja tuli liikaa. Pitääkö lehmiä olla enemmän vai vähemmän? Muuta yhtä asiaa kerrallaan.”",
+      "watch": "Neljä riviä on varattu kokeiluille, eikä kaikkia tarvita. Se, joka osuu heti oikeaan, tarkistaa silti molemmat tiedot. Kehu perustellusta korjauksesta, ei onnenkantamoisesta."
+     },
+     "planDays": 1,
+     "days": 1
+    },
+    {
+     "n": 6,
+     "point": "2:ask-and-write-story-problems",
+     "title": "Mitä voit laskea? Keksi oma tehtävä",
+     "objective": "Oppilas erottaa, mihin kysymyksiin tilanne antaa vastauksen, ja keksii itse sanallisen tehtävän.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "OPS 2014",
+       "code": "T4",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      },
+      {
+       "rel": "prepares",
+       "framework": "OPS 2014",
+       "code": "T3",
+       "title": "Matematiikka, vuosiluokat 1–2"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-961",
+       "title": "Mitä voit laskea? Keksi oma sanallinen tehtävä",
+       "core": "sanalliset-tehtavat-g2961",
+       "easy": "sanalliset-tehtavat-helppo-g2961-6",
+       "hard": "sanalliset-tehtavat-vaikea-g2961-11"
+      }
+     ],
+     "routine": "Näytä luokalle kuva torista tai pihasta ja kirjoita alle kaksi lukua, joista voi laskea jotain. Parit keksivät kysymyksiä kahteen pinoon: tähän voi vastata, tähän ei voi. Lukekaa ne ääneen ja miettikää, mikä tieto puuttuu toisen pinon kysymyksistä. Parhaat kirjoitetaan luokan omaan tehtäväkirjaan.",
+     "exit": {
+      "slug": "sanalliset-tehtavat-g2961-2",
+      "title": "Mitä voit laskea? Keksi oma sanallinen tehtävä"
+     },
+     "note": {
+      "mistake": "Oppilas vastaa kaikkeen, vaikka tieto puuttuu: marjojen paino ”lasketaan” niiden määrästä. Omasta tehtävästä unohtuu kysymys, ja jäljelle jää pelkkä tarina.",
+      "words": "Pyydä näyttämään: ”Missä kohdassa tekstiä se kerrotaan?” Omasta tehtävästä: ”Mitä haluat kaverin selvittävän? Kirjoita se kysymyksenä.”",
+      "watch": "Annetaan tehtävä parin ratkaistavaksi: silloin kirjoittaja huomaa itse, puuttuiko jotain. Oikeinkirjoitus voi odottaa. Tarkista ensin, että luvuilla voi laskea ja että vastaus on järkevä."
+     },
+     "planDays": 1,
+     "days": 1
+    }
+   ]
   }
  ],
  "plans": [
@@ -4433,6 +8683,7 @@
      ],
      "standards": [
       "S2",
+      "T2",
       "T5"
      ]
     },
@@ -4667,6 +8918,314 @@
       "T12",
       "YM S3",
       "YM T13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plan-2-math",
+   "slug": "vuosisuunnitelma-matematiikka-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Matematiikka, 2. luokka: vuosisuunnitelma 38 kouluviikolle",
+   "metaTitle": "Matematiikan vuosisuunnitelma, 2. luokka",
+   "metaDescription": "Matematiikan vuosisuunnitelma 2. luokalle: 14 jaksoa järjestyksessä syksystä kevääseen, noin 38 kouluviikkoa, kertotaulut, jakolasku, kello ja raha.",
+   "weeks": 38,
+   "framework": "OPS 2014",
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ],
+   "units": [
+    {
+     "id": "fi2-ma-kertaus-ja-luvut-0-100",
+     "slug": "kertaus-ja-luvut-0-100-2-luokka",
+     "title": "Kertaus ja luvut 0–100",
+     "weeks": 3,
+     "from": 2,
+     "to": 4,
+     "lessons": [
+      "Päässälaskut 0–20",
+      "Tuplaa ja puolita: tuplakone",
+      "Lukupyramidit",
+      "Niputa kymmeniksi",
+      "Lukusanat sataan asti",
+      "Hypyt satataulussa",
+      "Lukusuora, joka ei ala nollasta",
+      "Parilliset ja parittomat luvut sataan asti"
+     ],
+     "standards": [
+      "S2",
+      "T4",
+      "T6",
+      "T8"
+     ]
+    },
+    {
+     "id": "fi2-ma-paassalasku-0-100",
+     "slug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+     "title": "Yhteen- ja vähennyslasku 0–100",
+     "weeks": 3,
+     "from": 5,
+     "to": 7,
+     "lessons": [
+      "Täysien kymmenten lisääminen ja vähentäminen",
+      "Parit sataan",
+      "Yhteenlasku seuraavan kymmenen yli",
+      "Laske tyhjällä lukusuoralla",
+      "Kymmenet ja ykköset erikseen",
+      "Kymmenylitys: vaihda kymmenen ykköstä kymmeneksi",
+      "Vähennyslasku: riko yksi kymmenen"
+     ],
+     "standards": [
+      "S2",
+      "T3",
+      "T8"
+     ]
+    },
+    {
+     "id": "fi2-ma-sanalliset-tehtavat",
+     "slug": "sanalliset-tehtavat-0-100-2-luokka",
+     "title": "Sanalliset tehtävät 0–100",
+     "weeks": 2,
+     "from": 8,
+     "to": 9,
+     "lessons": [
+      "Palkkimalli auttaa",
+      "Vertaa: kuinka paljon enemmän?",
+      "Kaksi vaihetta",
+      "Kysymys, lasku ja vastaus"
+     ],
+     "standards": [
+      "S2",
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "id": "fi2-ma-kappaleet-ja-kuviot",
+     "slug": "kappaleet-ja-tasokuviot-2-luokka",
+     "title": "Kappaleet ja tasokuviot",
+     "weeks": 2,
+     "from": 10,
+     "to": 11,
+     "lessons": [
+      "Kappaleet ympärillämme",
+      "Tahkot, särmät ja kärjet",
+      "Rakennussuunnitelma kuutioista",
+      "Piirrä kuviot ruutupaperille"
+     ],
+     "standards": [
+      "S3",
+      "T2",
+      "T9"
+     ]
+    },
+    {
+     "id": "fi2-ma-kertolasku-alkaa",
+     "slug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+     "title": "Kertolasku: kertotaulut 2, 5 ja 10",
+     "weeks": 3,
+     "from": 12,
+     "to": 14,
+     "lessons": [
+      "Yhteenlaskusta kertolaskuun",
+      "Rivit ja sarakkeet",
+      "Vaihdannaisuus: 3 · 5 ja 5 · 3",
+      "Kahden kertotaulu",
+      "Kymmenen ja viiden kertotaulu"
+     ],
+     "standards": [
+      "S2",
+      "T7",
+      "T8"
+     ]
+    },
+    {
+     "id": "fi2-ma-taulukot-ja-diagrammit",
+     "slug": "taulukot-ja-pylvasdiagrammit-2-luokka",
+     "title": "Taulukot ja pylväsdiagrammit",
+     "weeks": 2,
+     "from": 15,
+     "to": 16,
+     "lessons": [
+      "Tukkimiehen kirjanpidosta pylväsdiagrammiin",
+      "Taulukko: rivi, sarake ja oma kysymys",
+      "Oma kysely: mitä diagrammi kertoo?",
+      "Kuvadiagrammi: yksi kuva on kaksi"
+     ],
+     "standards": [
+      "S4",
+      "T11"
+     ]
+    },
+    {
+     "id": "fi2-ma-ohjelmointi",
+     "slug": "ohjelmointi-reitti-ja-virheen-etsinta-2-luokka",
+     "title": "Ohjelmointi: reitti ja virheen etsintä",
+     "weeks": 2,
+     "from": 17,
+     "to": 18,
+     "lessons": [
+      "Reitti kartalla: kulje ja kerro",
+      "Kirjoita robotille ohjelma",
+      "Etsi virhe ohjelmasta",
+      "Ruudukon kieli: kirjain ja numero"
+     ],
+     "standards": [
+      "S1",
+      "S3",
+      "T12"
+     ]
+    },
+    {
+     "id": "fi2-ma-kertotaulut-3-ja-4",
+     "slug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+     "title": "Kertotaulut 3 ja 4 sekä 1–5 ja 10",
+     "weeks": 3,
+     "from": 20,
+     "to": 22,
+     "lessons": [
+      "Lukujonot kolmen ja neljän välein",
+      "Kolmen kertotaulu",
+      "Neljän kertotaulu",
+      "Kertoja, kerrottava ja tulo: laskujen sanat",
+      "Kertotaulut 1–5 ja 10 sekaisin",
+      "Sanallisia kertolaskuja"
+     ],
+     "standards": [
+      "S2",
+      "T4",
+      "T5",
+      "T8"
+     ]
+    },
+    {
+     "id": "fi2-ma-jakolasku",
+     "slug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+     "title": "Jakolasku: jaa tasan ja tee ryhmiä",
+     "weeks": 3,
+     "from": 23,
+     "to": 25,
+     "lessons": [
+      "Jaa tasan: montako kukin saa?",
+      "Montako ryhmää tulee?",
+      "Kerto- ja jakolasku kuuluvat yhteen",
+      "Sanallisia jakolaskuja",
+      "Plus, miinus, kerto vai jako?"
+     ],
+     "standards": [
+      "S2",
+      "T4",
+      "T7"
+     ]
+    },
+    {
+     "id": "fi2-ma-murto-osat",
+     "slug": "puolikas-kolmasosa-ja-neljasosa-2-luokka",
+     "title": "Puolikas, kolmasosa ja neljäsosa",
+     "weeks": 2,
+     "from": 26,
+     "to": 27,
+     "lessons": [
+      "Yhtä suuret osat ja puolikas",
+      "Kolmasosat ja neljäsosat",
+      "Enemmän osia, pienemmät osat",
+      "Osa joukosta"
+     ],
+     "standards": [
+      "S2"
+     ]
+    },
+    {
+     "id": "fi2-ma-kello-ja-aika",
+     "slug": "kello-ja-ajan-kuluminen-2-luokka",
+     "title": "Kello ja ajan kuluminen",
+     "weeks": 2,
+     "from": 28,
+     "to": 29,
+     "lessons": [
+      "Viisarit: vartit ja viiden minuutin välit",
+      "Varttia vaille, vartti yli ja muut ajat",
+      "Kello 8 vai 20? Aamun ja illan ajat",
+      "Kalenterin lukeminen",
+      "Kuinka kauan se kestää?"
+     ],
+     "standards": [
+      "S3"
+     ]
+    },
+    {
+     "id": "fi2-ma-luvut-0-1000",
+     "slug": "luvut-0-1000-2-luokka",
+     "title": "Luvut 0–1 000",
+     "weeks": 2,
+     "from": 30,
+     "to": 31,
+     "lessons": [
+      "Sadat, kymmenet ja ykköset",
+      "Hajota ja kokoa luku",
+      "Vertaa ja järjestä lukuja tuhanteen asti",
+      "Sata enemmän, sata vähemmän"
+     ],
+     "standards": [
+      "S2",
+      "T6"
+     ]
+    },
+    {
+     "id": "fi2-ma-pituus-massa-tilavuus",
+     "slug": "pituus-massa-ja-tilavuus-2-luokka",
+     "title": "Pituus, massa ja tilavuus",
+     "weeks": 3,
+     "from": 32,
+     "to": 34,
+     "lessons": [
+      "Metri ja senttimetri: arvioi ja mittaa",
+      "Sanallisia tehtäviä pituuksista",
+      "Kilogramma: punnitse ja vertaa",
+      "Gramma: lue vaaka",
+      "Desilitra: lue mitta-astia",
+      "Litra ja desilitra keittiössä",
+      "Mikä yksikkö sopii?"
+     ],
+     "standards": [
+      "S3",
+      "T10"
+     ]
+    },
+    {
+     "id": "fi2-ma-raha",
+     "slug": "eurot-sentit-ja-vaihtoraha-2-luokka",
+     "title": "Eurot, sentit ja vaihtoraha",
+     "weeks": 2,
+     "from": 35,
+     "to": 36,
+     "lessons": [
+      "Maksa tasarahalla ja laske ostokset",
+      "Riittääkö raha? Paljonko saa takaisin?",
+      "Setelit ja vaihtoraha",
+      "Eurot ja sentit, tunnit ja minuutit"
+     ],
+     "standards": [
+      "S2",
+      "S3",
+      "T4"
      ]
     }
    ]

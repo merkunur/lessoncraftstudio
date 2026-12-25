@@ -1,0 +1,1154 @@
+{
+ "avoid": {
+  "G2-242": [
+   0
+  ]
+ },
+ "avoidAns": {
+  "G2-223": "^[6789]00",
+  "G2-242": "^0$",
+  "G2-249": "^\\d+:(00|30|05|10|25|50)$",
+  "G3-355": "^0\\d:",
+  "G3-368": "^([1-3]|10)$"
+ },
+ "mixKinds": [
+  "G2-249",
+  "G2-242",
+  "G2-291",
+  "G1-271",
+  "G1-208",
+  "G1-558",
+  "G2-250",
+  "G2-233",
+  "G3-371",
+  "G2-513",
+  "G2-352",
+  "G2-967",
+  "G2-964",
+  "G2-940",
+  "G2-971",
+  "G2-167",
+  "G2-505",
+  "G2-973",
+  "G2-145",
+  "G2-146",
+  "G2-841",
+  "G2-633",
+  "G2-637",
+  "G2-632",
+  "G2-503",
+  "G2-147",
+  "G2-477",
+  "G2-631",
+  "G2-970",
+  "G2-943",
+  "G2-002",
+  "G2-961",
+  "G3-372",
+  "G3-311",
+  "G2-277",
+  "G2-293",
+  "G2-344",
+  "G2-243",
+  "G2-511"
+ ],
+ "avoidPicturesOf": {
+  "G2-209": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-210": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-211": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-212": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-216": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-217": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-311": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-312": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G2-509": [
+   "pomegranate",
+   "persimmon",
+   "fig",
+   "papaya",
+   "mango",
+   "guava",
+   "lychee",
+   "dragon_fruit",
+   "dragonfruit",
+   "star_fruit",
+   "starfruit",
+   "passion_fruit",
+   "passionfruit",
+   "cranberry",
+   "nectarine",
+   "apricot",
+   "lime",
+   "grapefruit",
+   "coconut",
+   "blackberry",
+   "date",
+   "kumquat",
+   "quince",
+   "olive",
+   "avocado",
+   "raspberry",
+   "blueberry"
+  ],
+  "G2-511": [
+   "pomegranate",
+   "persimmon",
+   "fig",
+   "papaya",
+   "mango",
+   "guava",
+   "lychee",
+   "dragon_fruit",
+   "dragonfruit",
+   "star_fruit",
+   "starfruit",
+   "passion_fruit",
+   "passionfruit",
+   "cranberry",
+   "nectarine",
+   "apricot",
+   "lime",
+   "grapefruit",
+   "coconut",
+   "blackberry",
+   "date",
+   "kumquat",
+   "quince",
+   "olive",
+   "avocado",
+   "raspberry",
+   "blueberry"
+  ],
+  "G2-512": [
+   "pomegranate",
+   "persimmon",
+   "fig",
+   "papaya",
+   "mango",
+   "guava",
+   "lychee",
+   "dragon_fruit",
+   "dragonfruit",
+   "star_fruit",
+   "starfruit",
+   "passion_fruit",
+   "passionfruit",
+   "cranberry",
+   "nectarine",
+   "apricot",
+   "lime",
+   "grapefruit",
+   "coconut",
+   "blackberry",
+   "date",
+   "kumquat",
+   "quince",
+   "olive",
+   "avocado",
+   "raspberry",
+   "blueberry"
+  ],
+  "G3-372": [
+   "pomegranate",
+   "persimmon",
+   "fig",
+   "papaya",
+   "mango",
+   "guava",
+   "lychee",
+   "dragon_fruit",
+   "dragonfruit",
+   "star_fruit",
+   "starfruit",
+   "passion_fruit",
+   "passionfruit",
+   "cranberry",
+   "nectarine",
+   "apricot",
+   "lime",
+   "grapefruit",
+   "coconut",
+   "blackberry",
+   "date",
+   "kumquat",
+   "quince",
+   "olive",
+   "avocado",
+   "raspberry",
+   "blueberry"
+  ],
+  "G3-371": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "pomegranate",
+   "guava",
+   "persimmon",
+   "lychee",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ]
+ },
+ "avoidNums": {
+  "G3-367": [
+   1,
+   2,
+   5,
+   10
+  ]
+ },
+ "avoidEcho": [
+  "G3-312",
+  "G2-261"
+ ],
+ "take": {
+  "G2-233": 2,
+  "G2-319": 2,
+  "G2-344": 2,
+  "G2-261": 1,
+  "G2-242": 2,
+  "G2-388": 2,
+  "G2-211": 1,
+  "G2-216": 2,
+  "G2-217": 1,
+  "G2-291": 1,
+  "G2-250": 2,
+  "G2-209": 1,
+  "G2-352": 2,
+  "G3-371": 2,
+  "G2-513": 2,
+  "G2-967": 2,
+  "G2-964": 2,
+  "G2-940": 2,
+  "G2-971": 2,
+  "G2-167": 2,
+  "G2-505": 2,
+  "G2-973": 2,
+  "G2-145": 3,
+  "G2-146": 2,
+  "G2-841": 2,
+  "G2-633": 2,
+  "G2-637": 2,
+  "G2-632": 2,
+  "G2-503": 2,
+  "G2-147": 2,
+  "G2-477": 2,
+  "G2-631": 2,
+  "G2-970": 2,
+  "G2-943": 2,
+  "G2-002": 2,
+  "G2-961": 2,
+  "G3-372": 2,
+  "G3-311": 2,
+  "G2-277": 2,
+  "G2-293": 2,
+  "G2-243": 2,
+  "G2-511": 2,
+  "G2-962": 2,
+  "G2-207": 2,
+  "G1-236": 2
+ },
+ "onlyText": {
+  "G2-223": "([1-9]00 \\+.*){2}"
+ },
+ "otherFirst": [
+  "G2-511"
+ ],
+ "kindAttr": {
+  "G2-518": "regroup",
+  "G2-291": "regroup"
+ },
+ "otherTask": [
+  "G2-291"
+ ],
+ "avoidHtml": {
+  "G2-250": ">\\d+\\.00<"
+ },
+ "otherNums": [
+  "G2-249",
+  "G2-207"
+ ],
+ "kindOnly": {
+  "G2-388": "*",
+  "G2-319": "*",
+  "G2-344": "nckind",
+  "G2-233": "nckind",
+  "G2-250": "nckind",
+  "G3-371": "nckind",
+  "G2-513": "nckind",
+  "G2-352": "nckind",
+  "G2-967": "nckind",
+  "G2-964": "nckind",
+  "G2-940": "nckind",
+  "G2-971": "nckind",
+  "G2-167": "nckind",
+  "G2-505": "nckind",
+  "G2-973": "nckind",
+  "G2-145": "nckind",
+  "G2-146": "nckind",
+  "G2-841": "nckind",
+  "G2-633": "nckind",
+  "G2-637": "nckind",
+  "G2-632": "nckind",
+  "G2-503": "nckind",
+  "G2-147": "nckind",
+  "G2-477": "nckind",
+  "G2-631": "nckind",
+  "G2-970": "nckind",
+  "G2-943": "nckind",
+  "G2-002": "nckind",
+  "G2-961": "nckind",
+  "G3-372": "nckind",
+  "G3-311": "nckind",
+  "G2-277": "nckind",
+  "G2-293": "nckind",
+  "G2-243": "nckind",
+  "G2-511": "nckind",
+  "G2-962": "*",
+  "G2-216": "*"
+ },
+ "sharesOk": [
+  "G2-261",
+  "G2-207",
+  "G2-208",
+  "G2-291",
+  "G2-401",
+  "G1-557",
+  "G2-504",
+  "G2-518",
+  "G2-209",
+  "G2-210",
+  "G3-371",
+  "G2-216",
+  "G2-352",
+  "G2-233",
+  "G2-250",
+  "G1-208",
+  "G1-236",
+  "G3-366",
+  "G3-367",
+  "G3-368",
+  "G2-513",
+  "G2-967",
+  "G2-964",
+  "G2-940",
+  "G2-971",
+  "G2-167",
+  "G2-505",
+  "G2-973",
+  "G2-145",
+  "G2-146",
+  "G2-841",
+  "G2-633",
+  "G2-637",
+  "G2-632",
+  "G2-503",
+  "G2-147",
+  "G2-477",
+  "G2-631",
+  "G2-970",
+  "G2-943",
+  "G2-002",
+  "G2-961",
+  "G3-372",
+  "G3-311",
+  "G2-277",
+  "G2-293",
+  "G2-344",
+  "G2-243",
+  "G2-511",
+  "G2-962",
+  "G2-388",
+  "G2-319"
+ ],
+ "keyAttr": {
+  "G2-250": "h",
+  "G2-513": "item",
+  "G2-352": "item",
+  "G2-967": "item",
+  "G2-964": "item",
+  "G2-940": "item",
+  "G2-971": "item",
+  "G2-167": "item",
+  "G2-505": "item",
+  "G2-973": "item",
+  "G2-145": "item",
+  "G2-146": "item",
+  "G2-841": "item",
+  "G2-633": "item",
+  "G2-637": "item",
+  "G2-632": "item",
+  "G2-503": "item",
+  "G2-147": "item",
+  "G2-477": "item",
+  "G2-631": "item",
+  "G2-970": "item",
+  "G2-943": "item",
+  "G2-002": "item",
+  "G2-961": "item",
+  "G3-372": "item",
+  "G3-311": "item",
+  "G2-277": "item",
+  "G2-293": "item",
+  "G2-344": "item",
+  "G2-243": "item",
+  "G2-511": "item",
+  "G2-962": "item",
+  "G2-216": "item",
+  "G2-388": "item",
+  "G2-319": "item"
+ },
+ "theme": {
+  "G2-291": "toys"
+ },
+ "onlyPictures": {},
+ "level": {
+  "G1-558": 3,
+  "G1-217": 3
+ },
+ "needRegroup": [
+  "G1-208"
+ ],
+ "takeYear": {
+  "G3-366": 1,
+  "G3-368": 1
+ },
+ "$comment": "fi-units-math-2 (2026-12-25): matematiikka ja ajattelutaidot, 2. luokka. Rulings about numbers and pictures come from lists/nl.json; the directions are Finnish and say what the CUT card asks.",
+ "units": {
+  "fi2-ma-luvut-0-1000": {
+   "level": {
+    "G2-401": 3
+   }
+  }
+ },
+ "blend": {
+  "G3-366": [
+   "G3-365"
+  ],
+  "G2-207": [
+   "G2-208"
+  ]
+ },
+ "seeds": {
+  "G1-236": 6,
+  "G2-518": 24,
+  "G2-512": 24,
+  "G2-506": 24,
+  "G2-509": 24,
+  "G2-504": 24,
+  "G1-573": 24,
+  "G2-212": 24,
+  "G2-208": 24,
+  "G3-371": 24,
+  "G2-232": 24,
+  "G2-231": 24,
+  "G2-250": 24,
+  "G3-355": 24,
+  "G2-222": 24,
+  "G2-401": 24,
+  "G1-556": 24
+ },
+ "pickCards": {
+  "fi2-ma-sanalliset-tehtavat|G2-511": {
+   "A": [
+    "Pihalla\\s*on\\s*26\\s*lasta",
+    "Mummo\\s*leipoo\\s*26\\s*pullaa"
+   ],
+   "B": [
+    "Oonalla\\s*on\\s*28\\s*tarraa",
+    "Aada\\s*poimii\\s*17\\s*marjaa"
+   ]
+  },
+  "fi2-ma-taulukot-ja-diagrammit|G2-940": {
+   "A": [
+    "Montako\\s*tietokirjaa\\s*lainattiin\\s*tiistaina\\?",
+    "Millä\\s*tilalla\\s*on\\s*vähiten\\s*lehmiä\\?"
+   ],
+   "B": [
+    "Montako\\s*hevosta\\s*Kosken\\s*tilalla\\s*on\\?.*lehmät\\s*7\\s*3\\s*9",
+    "Minä\\s*päivänä\\s*lainattiin\\s*vähiten\\s*satuja\\?.*sadut\\s*4\\s*9\\s*6"
+   ]
+  },
+  "fi2-ma-kertotaulut-3-ja-4|G2-145": {
+   "A": [
+    "Laske\\.\\s*5\\s*·\\s*8",
+    "puuttuu\\?\\s*5\\s*·\\s*=\\s*25",
+    "Laske\\.\\s*0\\s*·\\s*4"
+   ],
+   "B": [
+    "Laske\\.\\s*5\\s*·\\s*9",
+    "puuttuu\\?\\s*5\\s*·\\s*=\\s*30",
+    "Laske\\.\\s*0\\s*·\\s*3"
+   ]
+  },
+  "fi2-ma-jakolasku|G3-372": {
+   "A": [
+    "20\\s*kynää\\s*jaetaan\\s*tasan",
+    "18\\s*sämpylää\\s*pakataan"
+   ],
+   "B": [
+    "18\\s*korttia\\s*jaetaan\\s*tasan",
+    "20\\s*kananmunaa\\s*pakataan"
+   ]
+  },
+  "fi2-ma-kello-ja-aika|G2-633": {
+   "A": [
+    "Bussimatka\\s*alkaa",
+    "Leikki\\s*alkaa"
+   ],
+   "B": [
+    "Kävely\\s*alkaa",
+    "Kerho\\s*alkaa"
+   ]
+  },
+  "fi2-ma-pituus-massa-tilavuus|G2-632": {
+   "A": [
+    "Montako\\s*kilogrammaa.*→\\s*3",
+    "paketti\\s*sokeria"
+   ],
+   "B": [
+    "Montako\\s*kilogrammaa.*→\\s*9",
+    "litra\\s*maitoa"
+   ]
+  },
+  "fi2-ma-raha|G2-970": {
+   "A": [
+    "2\\s*€\\s*80\\s*snt",
+    "2\\s*h\\s*20\\s*min"
+   ],
+   "B": [
+    "3\\s*€\\s*15\\s*snt",
+    "2\\s*h\\s*15\\s*min"
+   ]
+  },
+  "year-2-math-end|G2-511": {
+   "A": [
+    "Pihassa\\s*on\\s*32\\s*autoa",
+    "Luokassa\\s*on\\s*19\\s*kynää"
+   ],
+   "B": [
+    "Bussissa\\s*on\\s*24\\s*matkustajaa",
+    "Leolla\\s*on\\s*18\\s*euroa"
+   ]
+  },
+  "year-2-math-end|G2-145": {
+   "A": [
+    "puuttuu\\?\\s*5\\s*·\\s*=\\s*35",
+    "Laske\\.\\s*3\\s*·\\s*7"
+   ],
+   "B": [
+    "puuttuu\\?\\s*4\\s*·\\s*=\\s*28",
+    "Laske\\.\\s*3\\s*·\\s*8"
+   ]
+  },
+  "fi2-ma-paassalasku-0-100|G2-504": {
+   "A": [
+    "25\\s*\\+\\s*59",
+    "18\\s*\\+\\s*46"
+   ],
+   "B": [
+    "54\\s*\\+\\s*29",
+    "37\\s*\\+\\s*36"
+   ]
+  },
+  "fi2-ma-paassalasku-0-100|G1-573": {
+   "A": [
+    "38\\s*\\+\\s*55",
+    "17\\s*\\+\\s*45"
+   ],
+   "B": [
+    "57\\s*\\+\\s*27",
+    "26\\s*\\+\\s*48"
+   ]
+  },
+  "fi2-ma-sanalliset-tehtavat|G2-509": {
+   "A": [
+    "75\\s*omenaa\\.\\s*Toivo\\s*vie"
+   ],
+   "B": [
+    "67\\s*mansikkaa\\.\\s*Lilja\\s*laittaa"
+   ]
+  },
+  "fi2-ma-sanalliset-tehtavat|G2-512": {
+   "A": [
+    "on\\s*72\\s*mansikkaa\\..*on\\s*16\\s*vähemmän"
+   ],
+   "B": [
+    "on\\s*71\\s*sitruunaa\\..*on\\s*12\\s*vähemmän"
+   ]
+  },
+  "fi2-ma-sanalliset-tehtavat|G2-506": {
+   "A": [
+    "on\\s*63\\s*appelsiinia.*27\\s*appelsiinia\\..*pitää\\s*lisätä"
+   ],
+   "B": [
+    "on\\s*75\\s*mansikkaa.*49\\s*mansikkaa\\..*pitää\\s*lisätä"
+   ]
+  },
+  "fi2-ma-kertolasku-alkaa|G2-212": {
+   "A": [
+    "4\\s*·\\s*5"
+   ],
+   "B": [
+    "4\\s*·\\s*6"
+   ]
+  },
+  "fi2-ma-kertotaulut-3-ja-4|G3-371": {
+   "A": [
+    "Aada\\s*ostaa\\s*3\\s*pakettia\\..*paketissa\\s*on\\s*5",
+    "Hyllyllä\\s*on\\s*4\\s*koria\\..*korissa\\s*on\\s*5\\s*banaania"
+   ],
+   "B": [
+    "ostaa\\s*3\\s*pakettia\\..*paketissa\\s*on\\s*4\\s*appelsiinia",
+    "Hyllyllä\\s*on\\s*4\\s*koria\\..*korissa\\s*on\\s*4\\s*omenaa"
+   ]
+  },
+  "fi2-ma-kertotaulut-3-ja-4|G2-207": {
+   "A": [
+    "^9 15 18 27 30 →",
+    "^1[26]( (16|20|24|28|32|36|40)){4} →"
+   ],
+   "B": [
+    "^12 18 24 27 33 →",
+    "^(8|20)( (12|16|20|24|28|32|36|40|44|48)){4} →"
+   ]
+  },
+  "fi2-ma-murto-osat|G2-232": {
+   "A": [
+    "→\\s*option\\s*0\\|option\\s*2"
+   ],
+   "B": [
+    "→\\s*option\\s*1\\|option\\s*2"
+   ]
+  },
+  "fi2-ma-murto-osat|G2-231": {
+   "A": [
+    "→\\s*1/2\\|1/4\\|2/3"
+   ],
+   "B": [
+    "→\\s*2/3\\|1/3\\|1/2"
+   ]
+  },
+  "fi2-ma-kello-ja-aika|G2-250": {
+   "A": [
+    "3\\.35\\s*7\\.15\\s*7\\.30"
+   ],
+   "B": [
+    "4\\.30\\s*4\\.15\\s*3\\.20"
+   ]
+  },
+  "fi2-ma-kello-ja-aika|G3-355": {
+   "A": [
+    "8\\s*illalla.*→\\s*20\\.00"
+   ],
+   "B": [
+    "4\\s*iltapäivällä.*→\\s*16\\.00"
+   ]
+  },
+  "fi2-ma-kello-ja-aika|G1-236": {
+   "A": [
+    "\\b10[.:]40",
+    "12[.:]45"
+   ],
+   "B": [
+    "\\b7[.:]20",
+    "10[.:]45"
+   ]
+  },
+  "fi2-ma-luvut-0-1000|G2-222": {
+   "A": [
+    "→\\s*265"
+   ],
+   "B": [
+    "→\\s*314"
+   ]
+  },
+  "year-2-math-middle|G2-509": {
+   "A": [
+    "Hyllyllä\\s*on\\s*48\\s*sitruunaa"
+   ],
+   "B": [
+    "28\\s*mansikkaa\\.\\s*Oliver\\s*tuo\\s*laatikkoon\\s*vielä\\s*39"
+   ]
+  },
+  "year-2-math-middle|G2-212": {
+   "A": [
+    "3\\s*·\\s*6"
+   ],
+   "B": [
+    "3\\s*·\\s*4"
+   ]
+  },
+  "placement-addition-subtraction-facts|G1-556": {
+   "A": [
+    "^1[234]\\s*−\\s*9"
+   ],
+   "B": [
+    "^1[456]\\s*−\\s*9"
+   ]
+  },
+  "placement-addition-subtraction-facts|G1-208": {
+   "A": [
+    "11\\s*−\\s*4\\s*=",
+    "9\\s*\\+\\s*4\\s*="
+   ],
+   "B": [
+    "12\\s*−\\s*9\\s*=",
+    "5\\s*\\+\\s*9\\s*="
+   ]
+  },
+  "placement-counting-number-sense|G2-321": {
+   "A": [
+    "\\+1\\s*99\\s*→\\s*78\\|78",
+    "\\+1\\s*54\\s*→\\s*66\\|66"
+   ],
+   "B": [
+    "\\+1\\s*92\\s*→\\s*71\\|71",
+    "\\+1\\s*47\\s*→\\s*59\\|59"
+   ]
+  },
+  "placement-place-value|G2-401": {
+   "A": [
+    "900\\s*\\+\\s*40\\s*\\+\\s*8",
+    "800\\s*\\+\\s*3\\s*="
+   ],
+   "B": [
+    "800\\s*\\+\\s*30\\s*\\+\\s*5",
+    "900\\s*\\+\\s*8\\s*="
+   ]
+  },
+  "placement-multiplication-facts|G2-212": {
+   "A": [
+    "2\\s*·\\s*5"
+   ],
+   "B": [
+    "3\\s*·\\s*5"
+   ]
+  },
+  "fi2-ma-paassalasku-0-100|G2-513": {
+   "A": [
+    "63\\s*−\\s*37\\s*=",
+    "riitä\\?.*→\\s*52\\s*−\\s*36"
+   ],
+   "B": [
+    "52\\s*−\\s*35\\s*=",
+    "riitä\\?.*→\\s*71\\s*−\\s*24"
+   ]
+  },
+  "year-2-math-end|G2-513": {
+   "A": [
+    "64\\s*−\\s*28\\s*=",
+    "riitä\\?.*→\\s*45\\s*−\\s*27"
+   ],
+   "B": [
+    "61\\s*−\\s*34\\s*=",
+    "riitä\\?.*→\\s*54\\s*−\\s*18"
+   ]
+  },
+  "fi2-ma-luvut-0-1000|G2-401": {
+   "A": [
+    "400\\s*\\+\\s*90\\s*\\+\\s*7\\s*=",
+    "600\\s*\\+\\s*8\\s*="
+   ],
+   "B": [
+    "500\\s*\\+\\s*80\\s*\\+\\s*7\\s*=",
+    "700\\s*\\+\\s*5\\s*="
+   ]
+  },
+  "fi2-ma-pituus-massa-tilavuus|G2-147": {
+   "A": [
+    "3 l 8 dl =",
+    "enemmän\\? (40 dl 5 l|5 l 40 dl)"
+   ],
+   "B": [
+    "4 l 5 dl =",
+    "enemmän\\? (1 l 6 dl|6 dl 1 l)"
+   ]
+  },
+  "year-2-math-end|G1-208": {
+   "A": [
+    "12\\s*−\\s*5\\s*=",
+    "9\\s*\\+\\s*6\\s*="
+   ],
+   "B": [
+    "11\\s*−\\s*5\\s*=",
+    "5\\s*\\+\\s*8\\s*="
+   ]
+  },
+  "year-2-math-end|G2-250": {
+   "A": [
+    "5\\.15\\s*5\\.30\\s*3\\.25"
+   ],
+   "B": [
+    "1\\.30\\s*1\\.15\\s*3\\.05"
+   ]
+  },
+  "year-2-math-end|G2-231": {
+   "A": [
+    "→\\s*1/3\\|1/2\\|3/4"
+   ],
+   "B": [
+    "→\\s*2/3\\|1/2\\|1/4"
+   ]
+  },
+  "year-2-math-end|G2-637": {
+   "A": [
+    "2\\s*m\\s*35\\s*cm\\s*=",
+    "nauha\\s*on\\?.*→\\s*4"
+   ],
+   "B": [
+    "2\\s*m\\s*60\\s*cm\\s*=",
+    "nauha\\s*on\\?.*→\\s*5"
+   ]
+  },
+  "year-2-math-end|G2-401": {
+   "A": [
+    "700\\s*\\+\\s*2\\s*=",
+    "500\\s*\\+\\s*90\\s*\\+\\s*1\\s*="
+   ],
+   "B": [
+    "600\\s*\\+\\s*6\\s*=",
+    "400\\s*\\+\\s*70\\s*\\+\\s*8\\s*="
+   ]
+  },
+  "year-2-math-beginning|G1-439": {
+   "A": [
+    "8\\s*\\+\\s*5\\s*="
+   ],
+   "B": [
+    "7\\s*\\+\\s*5\\s*="
+   ]
+  },
+  "year-2-math-beginning|G1-556": {
+   "A": [
+    "13\\s*−\\s*8\\s*="
+   ],
+   "B": [
+    "12\\s*−\\s*7\\s*="
+   ]
+  }
+ },
+ "distinctAnswers": [
+  "G2-962"
+ ],
+ "instruction": {
+  "G2-277": "Lue kalenteria. Ympyröi oikea viikonpäivä tai kirjoita päivä.",
+  "G2-352": "Katso ykkösiä. Ympyröi oikea luku.",
+  "G2-967": "Lue suunnitelma ruutu ruudulta. Kirjoita luku tai ympyröi oikea suunnitelma.",
+  "G2-964": "Laske ruudut. Kirjoita luku tai ympyröi oikea kuvio.",
+  "G2-940": "Etsi vastaus taulukon rivin ja sarakkeen avulla. Kirjoita luku tai ympyröi vastaus.",
+  "G2-971": "Lue pylväsdiagrammia. Kirjoita luku tai ympyröi lause, jonka diagrammi kertoo.",
+  "G2-962": "Punainen nokka näyttää, mihin suuntaan robotti katsoo. Kulje reitti ja ympyröi oikea kirjain.",
+  "G2-167": "Aja ohjelma askel kerrallaan. Punainen nokka näyttää, mihin robotti katsoo. Ympyröi oikea vastaus.",
+  "G2-505": "Seuraa reittiä pallosta tähteen nuoli kerrallaan. Ympyröi oikea vastaus.",
+  "G2-973": "Mieti, mitä sana tarkoittaa. Ympyröi oikea luku tai kirjoita vastaus.",
+  "G2-145": "Laske kertolasku tai etsi puuttuva luku.",
+  "G2-146": "Lue tehtävä. Sinun ei tarvitse laskea sitä. Ympyröi sopiva lasku.",
+  "G2-841": "Mieti, kuinka suuri yksi pala on. Ympyröi oikea vastaus.",
+  "G2-633": "Mieti, paljonko aikaa kuluu. Kirjoita minuutit tai ympyröi oikea aika.",
+  "G2-637": "Lue pituus viivaimesta tai muunna se senttimetreiksi. Kirjoita luku.",
+  "G2-632": "Lue vaaka tai mieti, mitä painat käsissäsi. Kirjoita luku tai ympyröi vastaus.",
+  "G2-503": "Lue asteikko veden pinnan kohdalta. Kirjoita luku.",
+  "G2-147": "Muista: 1 l = 10 dl. Kirjoita luku tai ympyröi suurempi määrä.",
+  "G2-477": "Mieti, mitä mitataan. Ympyröi sopiva mitta.",
+  "G2-631": "Laske rahat. Kirjoita vastaus euroina.",
+  "G2-970": "Muunna. Muista: 1 € = 100 snt ja 1 h = 60 min.",
+  "G2-943": "Etsi kaikki tavat järjestyksessä. Kirjoita luku tai ympyröi puuttuva pari.",
+  "G2-002": "Arvaa, kokeile ja korjaa. Kirjoita vastaus. Voit piirtää tyhjään tilaan.",
+  "G2-961": "Lue tarkasti. Ympyröi oikea vastaus.",
+  "G1-224": "Lue luku. Ympyröi sitä tarkoittava sana.",
+  "G1-217": "Laske. Kirjoita vastaus ruutuun.",
+  "G1-208": "Laske. Kirjoita vastaus ruutuun.",
+  "G1-271": "Tuplaa tai puolita luku sen mukaan, mitä sana sanoo.",
+  "G1-267": "Jokainen tiili on kahden alemman tiilen summa. Täydennä pyramidi.",
+  "G1-268": "Jokainen tiili on kahden alemman tiilen summa. Täytä tyhjät tiilet.",
+  "G1-557": "Hyppää ensin seuraavaan täyteen kymmeneen ja sitten loput. Täytä ruudut.",
+  "G1-235": "Lue aika kellon alta. Piirrä lyhyt tuntiviisari ja pitkä minuuttiviisari.",
+  "G1-236": "Lue aika kellon alta. Piirrä lyhyt tuntiviisari ja pitkä minuuttiviisari.",
+  "G1-451": "Katso, tuplaako kone vai puolittaako se. Täytä tyhjät ruudut.",
+  "G1-560": "Ympyröi aina 10 ykköstä. Kirjoita, montako kymmentä tuli ja montako ykköstä jäi yli.",
+  "G1-440": "Paljonko puuttuu sadasta? Kirjoita luku.",
+  "G2-321": "Aloita luvusta ja seuraa nuolia satataulussa. Ylös on 10 vähemmän ja alas 10 enemmän, vasemmalle on 1 vähemmän ja oikealle 1 enemmän. Kirjoita, mihin lukuun päädyt.",
+  "G2-322": "Kaksi nuolta näyttää samaa satataulun ruutua. Kirjoita salainen luku.",
+  "G2-305": "Lukusuora alkaa luvusta 40. Kirjoita jokaisen nuolen luku.",
+  "G2-395": "Päättele, kuinka suurin hypyin lukusuora etenee. Kirjoita puuttuvat luvut.",
+  "G1-558": "Laske. Vain kymmenet muuttuvat. Kirjoita vastaus ruutuun.",
+  "G1-565": "Vedä viiva pois otettavien kymppisauvojen yli. Kirjoita, paljonko jää.",
+  "G2-504": "Laske ensin kymmenet, sitten ykköset. Laske lopuksi vastaukset yhteen.",
+  "G2-203": "Laske palikkaryhmät yhteen. Kirjoita, paljonko niissä on yhteensä.",
+  "G2-205": "Ota toinen palikkaryhmä pois ensimmäisestä. Kirjoita, paljonko jää.",
+  "G1-573": "Piirrä viiva jokaisesta kymmenestä ja piste jokaisesta ykkösestä. Kymmenen pistettä vaihtuu viivaksi. Kirjoita vastaus.",
+  "G2-513": "Laske. Jos ykköset eivät riitä, vaihda yksi viiva kymmeneksi pisteeksi. Kirjoita tai ympyröi vastaus.",
+  "G2-500": "Piirrä hypyt tyhjälle lukusuoralle. Kirjoita vastaus.",
+  "G2-501": "Piirrä hypyt taaksepäin tyhjälle lukusuoralle. Kirjoita vastaus.",
+  "G2-509": "Lue tehtävä. Kirjoita palkkiin luvut, jotka tiedät, ja kysymysmerkki siihen, mitä etsit. Kirjoita lasku ja vastaus.",
+  "G2-512": "Lue tehtävä. Vertaa kahta palkkia: kirjoita luvut, jotka tiedät, ja kysymysmerkki siihen, mitä etsit. Kirjoita lasku ja vastaus.",
+  "G2-518": "Lue tehtävä. Kirjoita palkkiin pituudet, jotka tiedät, ja kysymysmerkki siihen, mitä etsit. Kirjoita lasku ja vastaus.",
+  "G2-511": "Lue tehtävä. Laske ensin ensimmäinen vaihe ja sitten toinen. Kirjoita vastaus.",
+  "G2-506": "Lue tehtävä. Täydennä se, mikä puuttuu.",
+  "G2-243": "Mieti, minkä kappaleen muotoinen esine on. Ympyröi oikea vastaus.",
+  "G2-242": "Montako tasaista pintaa kappaleella on? Kirjoita luku.",
+  "G2-246": "Montako kärkeä kappaleella on? Kirjoita luku.",
+  "G2-209": "Joka renkaassa on yhtä monta. Täydennä yhteenlasku.",
+  "G2-210": "Joka renkaassa on yhtä monta. Täydennä kertolasku.",
+  "G2-211": "Laske rivit ja sarakkeet. Täydennä kertolasku.",
+  "G2-212": "Lue kertolasku. Ympyröi siihen sopiva ruudukko.",
+  "G2-207": "Ensimmäisessä jonossa laske kolmen välein, toisessa neljän välein. Kirjoita puuttuvat luvut.",
+  "G2-208": "Laske neljän välein. Kirjoita puuttuvat luvut.",
+  "G3-314": "Kahdessa ruudukossa on yhtä monta kuvaa. Täydennä molemmat laskut.",
+  "G3-364": "Laske. Kirjoita vastaus ruutuun.",
+  "G3-365": "Laske. Kirjoita vastaus ruutuun.",
+  "G3-366": "Laske. Kirjoita vastaus ruutuun.",
+  "G3-367": "Laske. Kirjoita vastaus ruutuun.",
+  "G3-368": "Laske. Kirjoita vastaus ruutuun.",
+  "G2-216": "Jaa pallot tasan laatikoihin. Kirjoita, montako tulee yhteen laatikkoon.",
+  "G2-217": "Joka renkaassa on yhtä monta. Kirjoita, montako ryhmää on.",
+  "G2-228": "Väritä kuviosta puolikas.",
+  "G2-232": "Ympyröi jokainen kuvio, joka on jaettu yhtä suuriin osiin.",
+  "G2-229": "Väritä kuviosta murtoluvun kertoma osa.",
+  "G2-231": "Katso, mikä osa on väritetty. Vedä viiva oikeaan murtolukuun.",
+  "G2-233": "Ympyröi kuvista murtoluvun kertoma osa. Kirjoita, montako niitä on.",
+  "G2-250": "Lue kello. Ympyröi oikea aika.",
+  "G2-249": "Lue kello. Ympyröi oikea aika.",
+  "G2-472": "Ympyröi kolikot, joista tulee tasan hinnan verran rahaa.",
+  "G2-291": "Laske hinnat yhteen. Kirjoita, paljonko maksat yhteensä.",
+  "G2-294": "Riittääkö raha? Ympyröi kyllä tai ei. Kirjoita sitten, paljonko rahaa on yhteensä.",
+  "G2-293": "Laske kolikot. Ympyröi kyllä tai ei, tai kirjoita, montako senttiä saat takaisin.",
+  "G2-239": "Lue tukkimiehen kirjanpito. Väritä jokaisesta määrästä pylväs.",
+  "G2-279": "Etsi jokainen ruutu kirjaimen ja numeron avulla. Väritä se annetulla värillä.",
+  "G2-302": "Etsi jokainen ruutu kirjaimen ja numeron avulla. Väritä se annetulla värillä.",
+  "G2-238": "Yksi kuva tarkoittaa kahta. Kirjoita jokaisen rivin todellinen määrä.",
+  "G2-222": "Laske sadat, kymmenet ja ykköset. Kirjoita luku.",
+  "G2-223": "Katso palikoita. Ympyröi niihin sopiva hajotelma.",
+  "G2-401": "Kokoa luku. Kirjoita se ruutuun.",
+  "G2-219": "Vertaa kahta lukua. Ympyröi oikea merkki.",
+  "G2-220": "Järjestä luvut: kirjoita 1 pienimmän ja 4 suurimman kohdalle.",
+  "G2-226": "Kirjoita luku, joka on 100 vähemmän, ja luku, joka on 100 enemmän.",
+  "G3-312": "Katso ruudukkoa. Kirjoita kertolaskun puuttuva luku.",
+  "G3-311": "Katso rivejä ja sarakkeita. Kirjoita puuttuva luku.",
+  "G3-371": "Lue tehtävä ja katso kuvaa. Laske ja kirjoita vastaus.",
+  "G3-372": "Lue tehtävä. Mieti jakolasku. Kirjoita vastaus.",
+  "G3-373": "Lue tehtävä. Ympyröi ryhmät. Kirjoita vastaus.",
+  "G3-355": "Saman ajan voi sanoa kahdella tavalla. Ympyröi se, joka tarkoittaa samaa aikaa.",
+  "G2-261": "Laske vaa’an punnukset yhteen. Kirjoita, montako grammaa niissä on.",
+  "G2-298": "Lue kalenteria. Kirjoita vastaus.",
+  "G2-388": "Vertaa ylä- ja alariviä. Ympyröi lause, joka kertoo, mitä alarivissä on muuttunut.",
+  "G2-319": "Lue vihjeet. Päättele, mikä ei käy. Ympyröi oikea vastaus.",
+  "G2-344": "Lue vihje. Huomaa sana ”tai”. Ympyröi oikea vastaus."
+ },
+ "kindText": {
+  "G2-249": ":(3[5-9]|[45]\\d)$",
+  "G1-208": "[−-] \\d+ =",
+  "G1-558": "[−-] \\d+ ="
+ },
+ "keyNote": {
+  "G2-509": "Myös muu tarinaan sopiva lasku on oikein, esimerkiksi yhteenlasku osa + osa = kokonaisuus.",
+  "G2-512": "Myös muu tarinaan sopiva lasku on oikein, esimerkiksi yhteenlasku osa + osa = kokonaisuus.",
+  "G2-518": "Myös muu tarinaan sopiva lasku on oikein, esimerkiksi yhteenlasku osa + osa = kokonaisuus.",
+  "G2-500": "Myös muut hypyt ovat oikein, kunhan ne vievät samaan lukuun ja vastaus on oikea.",
+  "G2-501": "Myös muut hypyt ovat oikein, kunhan ne vievät samaan lukuun ja vastaus on oikea.",
+  "G2-511": "Myös toinen laskujärjestys on oikein, jos molemmat laskut ja vastaus ovat oikein.",
+  "G2-472": "Myös muut kolikot ovat oikein, kunhan niistä tulee tasan hinta."
+ }
+}

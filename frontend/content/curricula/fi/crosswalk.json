@@ -2035,6 +2035,11 @@
      "id": "MA.1-2.S2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T2",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -2768,6 +2773,11 @@
      "id": "MA.1-2.S2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T3",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -3013,6 +3023,11 @@
     },
     {
      "id": "MA.1-2.T4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T3",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -3268,6 +3283,11 @@
      "grade": "3-6"
     },
     {
+     "id": "MA.1-2.T2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
      "id": "VASU.4.5.4.3",
      "rel": "teaches",
      "grade": "P"
@@ -3517,7 +3537,12 @@
    "rows": [
     {
      "id": "MA.1-2.S3",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T10",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],
@@ -3703,6 +3728,11 @@
    "rows": [
     {
      "id": "MA.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "MA.1-2.T7",
      "rel": "teaches",
      "grade": "1-2"
     },

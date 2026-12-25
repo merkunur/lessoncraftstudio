@@ -1864,7 +1864,9 @@
   },
   "arrays-multiplication-fruits-g2211": {
    "pictures": [
+    "banana",
     "kiwi",
+    "lemon",
     "strawberry"
    ],
    "words": []
@@ -1872,6 +1874,7 @@
   "arrays-multiplication-fruits-g3309": {
    "pictures": [
     "nectarine",
+    "raspberry",
     "strawberry",
     "watermelon"
    ],
@@ -1907,6 +1910,7 @@
   },
   "arrays-multiplication-toys-g3301": {
    "pictures": [
+    "baby",
     "boat",
     "bucket"
    ],
@@ -4625,7 +4629,9 @@
   },
   "bilder-zaehlen-fruchte-k013": {
    "pictures": [
-    "kiwi"
+    "blackberry",
+    "kiwi",
+    "persimmon"
    ],
    "words": []
   },
@@ -4680,8 +4686,8 @@
   },
   "bilder-zaehlen-klassenzimmer-s-w-k443-5": {
    "pictures": [
+    "marker",
     "notebook",
-    "puzzle",
     "table",
     "telescope"
    ],
@@ -6213,6 +6219,8 @@
   "calcul-illustre-fruits-g1104": {
    "pictures": [
     "blackberry",
+    "nectarine",
+    "persimmon",
     "watermelon"
    ],
    "words": []
@@ -7101,9 +7109,9 @@
   },
   "complements-a-10-espace-nb-k457-5": {
    "pictures": [
+    "earth",
     "planet",
     "rocket",
-    "sky",
     "telescope",
     "ufo"
    ],
@@ -7162,10 +7170,10 @@
   },
   "complements-a-10-objets-nb-k457-3": {
    "pictures": [
+    "bone",
     "bottle",
     "hoodie",
     "shorts",
-    "sneakers",
     "toothpaste"
    ],
    "words": [
@@ -8266,8 +8274,10 @@
   },
   "counting-pictures-fruits-k002": {
    "pictures": [
+    "blackberry",
     "coconut",
-    "lemon"
+    "lemon",
+    "nectarine"
    ],
    "words": []
   },
@@ -8290,8 +8300,8 @@
   "counting-pictures-nature-bw-k444": {
    "pictures": [
     "bird",
-    "flower",
     "leaf",
+    "moon",
     "umbrella"
    ],
    "words": []
@@ -8324,7 +8334,9 @@
   },
   "counting-pictures-vegetables-k443-4": {
    "pictures": [
+    "cauliflower",
     "parsnip",
+    "pumpkin",
     "squash"
    ],
    "words": []
@@ -8733,10 +8745,10 @@
     "dress",
     "house",
     "leaf",
-    "nest",
     "plant",
     "plate",
-    "saucepan"
+    "saucepan",
+    "teacup"
    ],
    "words": []
   },
@@ -8864,7 +8876,8 @@
     "rainbow",
     "scarf",
     "snowflake",
-    "sunglasses"
+    "sunglasses",
+    "thermometer"
    ],
    "words": []
   },
@@ -10858,6 +10871,7 @@
   "diagram-frukter-g1141": {
    "pictures": [
     "kiwi",
+    "persimmon",
     "pineapple"
    ],
    "words": []
@@ -11085,8 +11099,8 @@
   "diagram-og-data-strand-g2237-3": {
    "pictures": [
     "chair",
+    "cooler",
     "pelican",
-    "sandals",
     "whale"
    ],
    "words": []
@@ -11152,6 +11166,8 @@
   },
   "diagramme-fruchte-g2238": {
    "pictures": [
+    "apple",
+    "avocado",
     "lemon",
     "pineapple"
    ],
@@ -14491,6 +14507,7 @@
   "einmaleins-fruchte-g2210": {
    "pictures": [
     "apricot",
+    "banana",
     "blackberry",
     "cranberry"
    ],
@@ -14507,7 +14524,7 @@
   "einmaleins-fruchte-sw-k027-2": {
    "pictures": [
     "apple",
-    "cherry",
+    "lemon",
     "orange",
     "pear"
    ],
@@ -14570,7 +14587,6 @@
   "einmaleins-korperteile-g3302-3": {
    "pictures": [
     "chin",
-    "eyelashes",
     "leg"
    ],
    "words": []
@@ -14613,10 +14629,10 @@
   },
   "einmaleins-spielzeug-g3311": {
    "pictures": [
+    "boat",
     "bucket",
     "car",
-    "crayons",
-    "dice"
+    "skateboard"
    ],
    "words": []
   },
@@ -14984,11 +15000,41 @@
    "pictures": [],
    "words": []
   },
+  "etsi-viisi-virhetta-g1412-12": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-g1412-13": {
+   "pictures": [],
+   "words": [
+    "joen",
+    "rannalla"
+   ]
+  },
+  "etsi-viisi-virhetta-g1412-14": {
+   "pictures": [],
+   "words": [
+    "järven",
+    "rannalla"
+   ]
+  },
+  "etsi-viisi-virhetta-g1413-11": {
+   "pictures": [],
+   "words": []
+  },
   "etsi-viisi-virhetta-g1413-13": {
    "pictures": [],
    "words": []
   },
   "etsi-viisi-virhetta-g1413-14": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-g1413-15": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-g1413-16": {
    "pictures": [],
    "words": []
   },
@@ -14999,6 +15045,20 @@
   "etsi-viisi-virhetta-g1415-12": {
    "pictures": [],
    "words": []
+  },
+  "etsi-viisi-virhetta-g1415-14": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-g1415-15": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-g2388-6": {
+   "pictures": [],
+   "words": [
+    "puutarhassa"
+   ]
   },
   "etsi-viisi-virhetta-k398": {
    "pictures": [],
@@ -15043,8 +15103,8 @@
   "even-en-oneven-getallen-speelgoed-g1370-6": {
    "pictures": [
     "bucket",
-    "dice",
     "doll",
+    "helicopter",
     "robot",
     "skateboard"
    ],
@@ -18588,9 +18648,8 @@
   "fractions-fruits-g2233": {
    "pictures": [
     "apple",
-    "banana",
-    "lemon",
-    "pomegranate"
+    "apricot",
+    "kiwi"
    ],
    "words": []
   },
@@ -19033,7 +19092,8 @@
    "pictures": [
     "belt",
     "shorts",
-    "skirt"
+    "skirt",
+    "underpants"
    ],
    "words": []
   },
@@ -19049,9 +19109,9 @@
   "ganging-med-rader-leker-g2212": {
    "pictures": [
     "bucket",
-    "chess",
     "kite",
-    "sandbox"
+    "sandbox",
+    "slide"
    ],
    "words": []
   },
@@ -19120,8 +19180,8 @@
    "pictures": [
     "earth",
     "meteor",
-    "moon",
-    "planet"
+    "planet",
+    "rocket"
    ],
    "words": []
   },
@@ -19936,6 +19996,59 @@
     "shoe",
     "shorts",
     "underpants"
+   ],
+   "words": []
+  },
+  "geometria-g2243-3": {
+   "pictures": [
+    "blocks",
+    "can",
+    "cylinder",
+    "refrigerator",
+    "sphere"
+   ],
+   "words": []
+  },
+  "geometria-g2243-4": {
+   "pictures": [
+    "blocks",
+    "candle",
+    "cylinder",
+    "fridge",
+    "sphere"
+   ],
+   "words": []
+  },
+  "geometria-g2243-5": {
+   "pictures": [
+    "candle",
+    "cylinder",
+    "dice",
+    "refrigerator",
+    "sphere"
+   ],
+   "words": []
+  },
+  "geometria-g2244-2": {
+   "pictures": [
+    "cylinder",
+    "heptagon",
+    "hexagon",
+    "oval",
+    "pyramid",
+    "square"
+   ],
+   "words": []
+  },
+  "geometria-g2244-3": {
+   "pictures": [
+    "circle",
+    "cylinder",
+    "hexagon",
+    "parallelogram",
+    "pyramid",
+    "square",
+    "trapezoid"
    ],
    "words": []
   },
@@ -21653,6 +21766,7 @@
   "grafieken-lezen-groenten-g1142-4": {
    "pictures": [
     "cauliflower",
+    "onion",
     "potato",
     "spinach"
    ],
@@ -22297,12 +22411,12 @@
   },
   "groepen-vergelijken-huis-en-natuur-zw-k641-5": {
    "pictures": [
+    "boombox",
     "cloud",
     "dress",
     "fan",
     "leaf",
     "moon",
-    "nest",
     "plate",
     "saucepan",
     "sofa",
@@ -27975,13 +28089,13 @@
     "bathtub",
     "blender",
     "bucket",
-    "curtain",
     "hanger",
     "light",
     "sofa",
     "spray",
     "telephone",
-    "umbrella"
+    "umbrella",
+    "window"
    ],
    "words": []
   },
@@ -29734,6 +29848,24 @@
    ],
    "words": []
   },
+  "kaaviot-hedelmat-g2237": {
+   "pictures": [
+    "apricot",
+    "avocado",
+    "pear",
+    "pomegranate"
+   ],
+   "words": []
+  },
+  "kaaviot-lelut-g2237-2": {
+   "pictures": [
+    "baby",
+    "bucket",
+    "helicopter",
+    "rocket"
+   ],
+   "words": []
+  },
   "kaaviot-lentavat-asiat-g1146-4": {
    "pictures": [
     "bat",
@@ -29756,6 +29888,23 @@
    ],
    "words": []
   },
+  "kaaviot-musiikki-g2238-4": {
+   "pictures": [
+    "drum",
+    "harp",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "kaaviot-ranta-g2238-3": {
+   "pictures": [
+    "bucket",
+    "crab",
+    "dolphin",
+    "lifeguard"
+   ],
+   "words": []
+  },
   "kaaviot-vihannekset-g1143-3": {
    "pictures": [
     "radish"
@@ -29766,6 +29915,26 @@
    "pictures": [
     "smoothie"
    ],
+   "words": []
+  },
+  "kaksinkertainen-ja-puolet-g1298": {
+   "pictures": [],
+   "words": []
+  },
+  "kaksinkertainen-ja-puolet-g1299": {
+   "pictures": [],
+   "words": []
+  },
+  "kaksinkertainen-ja-puolet-g1451-2": {
+   "pictures": [],
+   "words": []
+  },
+  "kaksinkertainen-ja-puolet-g1451-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kaksinkertainen-ja-puolet-g1451-4": {
+   "pictures": [],
    "words": []
   },
   "kaksinkertainen-ja-puolet-kevat-g1287-5": {
@@ -30103,6 +30272,27 @@
     "scooter"
    ],
    "words": []
+  },
+  "kalenteri-g2296-2": {
+   "pictures": [
+    "dice",
+    "rocket"
+   ],
+   "words": [
+    "kalenterin",
+    "kalenterissa",
+    "kuussa"
+   ]
+  },
+  "kalenteri-g2296-3": {
+   "pictures": [
+    "dice"
+   ],
+   "words": [
+    "kalenterin",
+    "kalenterissa",
+    "kuussa"
+   ]
   },
   "kallsortering-g1364": {
    "pictures": [
@@ -31561,6 +31751,7 @@
   "keersommen-groenten-g2212-5": {
    "pictures": [
     "cucumber",
+    "lettuce",
     "squash",
     "tomato"
    ],
@@ -31679,6 +31870,24 @@
     "kello"
    ]
   },
+  "kellonajat-g1149-3": {
+   "pictures": [],
+   "words": [
+    "kello"
+   ]
+  },
+  "kellonajat-g1149-4": {
+   "pictures": [],
+   "words": [
+    "kello"
+   ]
+  },
+  "kellonajat-g1149-5": {
+   "pictures": [],
+   "words": [
+    "kello"
+   ]
+  },
   "kellonajat-g1233-4": {
    "pictures": [],
    "words": [
@@ -31700,7 +31909,102 @@
     "kelloon"
    ]
   },
+  "kellonajat-g2249-2": {
+   "pictures": [],
+   "words": [
+    "kello"
+   ]
+  },
+  "kellonajat-g3355-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kertolaskun-alkeet-asusteet-g2211-56": {
+   "pictures": [
+    "backpack",
+    "handbag",
+    "necklace",
+    "wallet"
+   ],
+   "words": []
+  },
   "kertolaskun-alkeet-g1110-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kertolaskun-alkeet-keittiovalineet-g3312-2": {
+   "pictures": [
+    "cup",
+    "saucepan"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-kukat-g2216-3": {
+   "pictures": [
+    "cornflower",
+    "petunia",
+    "rose"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-lelut-mv-g2209-2": {
+   "pictures": [
+    "airplane",
+    "motorcycle",
+    "rocket",
+    "train"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-lentavat-asiat-g2211-55": {
+   "pictures": [
+    "bee",
+    "eagle",
+    "swan"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-muodot-g3312": {
+   "pictures": [
+    "cylinder",
+    "parallelogram",
+    "rectangle",
+    "star"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-sekalaista-g2209-5": {
+   "pictures": [
+    "ghost",
+    "house",
+    "leaf",
+    "pinecone"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-tunteet-g2209-3": {
+   "pictures": [
+    "angry",
+    "happy",
+    "merry",
+    "scared"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-urheilu-mv-g2216-2": {
+   "pictures": [
+    "basketball",
+    "cap",
+    "flag",
+    "scooter"
+   ],
+   "words": []
+  },
+  "kertotaulut-g3365-2": {
+   "pictures": [],
+   "words": []
+  },
+  "kertotaulut-g3365-3": {
    "pictures": [],
    "words": []
   },
@@ -32385,6 +32689,30 @@
    "words": [
     "klok"
    ]
+  },
+  "koordinaatit-g2279-3": {
+   "pictures": [],
+   "words": []
+  },
+  "koordinaatit-g2279-4": {
+   "pictures": [],
+   "words": []
+  },
+  "koordinaatit-g2279-5": {
+   "pictures": [],
+   "words": []
+  },
+  "koordinaatit-g2302-2": {
+   "pictures": [],
+   "words": []
+  },
+  "koordinaatit-g2302-3": {
+   "pictures": [],
+   "words": []
+  },
+  "koordinaatit-g2302-4": {
+   "pictures": [],
+   "words": []
   },
   "koordinaten-im-gitter-g2279": {
    "pictures": [],
@@ -35102,6 +35430,30 @@
     "reki"
    ]
   },
+  "labyrinttitehtavat-g1420-8": {
+   "pictures": [
+    "tortoise",
+    "watermelon"
+   ],
+   "words": [
+    "kilpikonnaa",
+    "kilpikonnan",
+    "vesimeloni",
+    "vesimelonin"
+   ]
+  },
+  "labyrinttitehtavat-g1420-9": {
+   "pictures": [
+    "seagull",
+    "starfish"
+   ],
+   "words": [
+    "lokin",
+    "lokkia",
+    "vene",
+    "veneen"
+   ]
+  },
   "labyrinttitehtavat-g1421": {
    "pictures": [
     "ant",
@@ -35149,6 +35501,35 @@
     "mustikan"
    ]
   },
+  "labyrinttitehtavat-g1421-7": {
+   "pictures": [
+    "acorn",
+    "beetle",
+    "chipmunk",
+    "leaf",
+    "millipede",
+    "mushroom",
+    "pumpkin",
+    "spider"
+   ],
+   "words": [
+    "maaoravaa",
+    "tammenterhon"
+   ]
+  },
+  "labyrinttitehtavat-g1422": {
+   "pictures": [
+    "bicycle",
+    "car",
+    "fence",
+    "garage",
+    "mailbox"
+   ],
+   "words": [
+    "auton",
+    "hinausautolle"
+   ]
+  },
   "labyrinttitehtavat-g1422-7": {
    "pictures": [
     "bicycle",
@@ -35161,6 +35542,146 @@
     "mekaanikon"
    ]
   },
+  "labyrinttitehtavat-g1423-5": {
+   "pictures": [
+    "balloon",
+    "cloud",
+    "crab",
+    "kite",
+    "seagull",
+    "seal",
+    "seashell",
+    "sun",
+    "turtle"
+   ],
+   "words": [
+    "ilmapallo",
+    "ilmapallolle",
+    "leija",
+    "leijalle"
+   ]
+  },
+  "labyrinttitehtavat-g1423-6": {
+   "pictures": [
+    "balloon",
+    "butterfly",
+    "cat",
+    "cloud",
+    "dog",
+    "hamster",
+    "kite",
+    "rabbit"
+   ],
+   "words": [
+    "ilmapallo",
+    "ilmapallolle",
+    "leija",
+    "leijalle"
+   ]
+  },
+  "labyrinttitehtavat-g1423-7": {
+   "pictures": [
+    "balloon",
+    "doll",
+    "kite",
+    "sunny",
+    "tulip"
+   ],
+   "words": [
+    "ilmapallo",
+    "ilmapallolle",
+    "leija",
+    "leijalle"
+   ]
+  },
+  "labyrinttitehtavat-g1424": {
+   "pictures": [
+    "bucket",
+    "carrot",
+    "caterpillar",
+    "lettuce",
+    "pumpkin",
+    "rabbit"
+   ],
+   "words": [
+    "kania",
+    "porkkana",
+    "porkkanasta",
+    "porkkanat",
+    "ämpärin"
+   ]
+  },
+  "labyrinttitehtavat-g1424-6": {
+   "pictures": [
+    "bee",
+    "butterfly",
+    "ladybug",
+    "sunflower",
+    "tulip"
+   ],
+   "words": [
+    "auringonkukasta",
+    "auringonkukat",
+    "auringonkukka"
+   ]
+  },
+  "labyrinttitehtavat-g1424-7": {
+   "pictures": [
+    "crab",
+    "sandcastle",
+    "seagull",
+    "seashell",
+    "starfish"
+   ],
+   "words": [
+    "hiekkalinnan",
+    "rapua"
+   ]
+  },
+  "labyrinttitehtavat-g1425": {
+   "pictures": [
+    "icicle",
+    "igloo",
+    "seal",
+    "snowflake",
+    "walrus"
+   ],
+   "words": [
+    "igluun",
+    "jääkarhu",
+    "jääkarhua",
+    "mursu"
+   ]
+  },
+  "labyrinttitehtavat-g1425-6": {
+   "pictures": [
+    "coral",
+    "fish",
+    "jellyfish",
+    "shark",
+    "starfish"
+   ],
+   "words": [
+    "hai",
+    "kala",
+    "kalaa",
+    "meduusa"
+   ]
+  },
+  "labyrinttitehtavat-g1425-7": {
+   "pictures": [
+    "aster",
+    "butterfly",
+    "rose",
+    "spider"
+   ],
+   "words": [
+    "ampiainen",
+    "hämähäkki",
+    "perhonen",
+    "ruusun"
+   ]
+  },
   "labyrinttitehtavat-g1427-7": {
    "pictures": [
     "brachiosaurus",
@@ -35169,6 +35690,62 @@
    ],
    "words": [
     "dinosaurusta"
+   ]
+  },
+  "labyrinttitehtavat-g2392": {
+   "pictures": [
+    "rainbow"
+   ],
+   "words": [
+    "kuumailmapalloa",
+    "pilvelle",
+    "pilveltä",
+    "sateenkaarelle"
+   ]
+  },
+  "labyrinttitehtavat-g2392-4": {
+   "pictures": [
+    "eagle",
+    "moose"
+   ],
+   "words": [
+    "kotkaa",
+    "vuoren"
+   ]
+  },
+  "labyrinttitehtavat-g2393": {
+   "pictures": [
+    "construction-crane",
+    "excavator",
+    "forklift",
+    "log"
+   ],
+   "words": [
+    "kuorma auton",
+    "nosturille",
+    "nosturin"
+   ]
+  },
+  "labyrinttitehtavat-g2393-4": {
+   "pictures": [
+    "cow",
+    "goat",
+    "pumpkin",
+    "truck"
+   ],
+   "words": [
+    "auton"
+   ]
+  },
+  "labyrinttitehtavat-g2393-5": {
+   "pictures": [
+    "backpack",
+    "bicycle",
+    "pigeon",
+    "subway"
+   ],
+   "words": [
+    "repun"
    ]
   },
   "labyrinttitehtavat-k413": {
@@ -36028,6 +36605,14 @@
    "pictures": [],
    "words": []
   },
+  "laskuperheet-g1220-5": {
+   "pictures": [],
+   "words": []
+  },
+  "laskuperheet-g1220-6": {
+   "pictures": [],
+   "words": []
+  },
   "laute-hoeren-und-schreiben-korperteile-g1312-4": {
    "pictures": [
     "arm",
@@ -36374,10 +36959,9 @@
   },
   "le-ou-la-fleurs-k306-5": {
    "pictures": [
-    "begonia",
-    "cornflower",
-    "tulip",
-    "wisteria"
+    "lavender",
+    "rose",
+    "sunflower"
    ],
    "words": []
   },
@@ -45439,6 +46023,26 @@
    "pictures": [],
    "words": []
   },
+  "lukusanat-g1225": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusanat-g1225-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusanat-g1226": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusanat-g1226-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusanat-g1226-3": {
+   "pictures": [],
+   "words": []
+  },
   "lukusuora-g1274": {
    "pictures": [],
    "words": []
@@ -45463,6 +46067,34 @@
    "pictures": [],
    "words": []
   },
+  "lukusuora-g1438-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g1438-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g1439": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g1439-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g2305-4": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g2305-5": {
+   "pictures": [],
+   "words": []
+  },
+  "lukusuora-g2305-6": {
+   "pictures": [],
+   "words": []
+  },
   "lukutaulu-ajoneuvot-k020": {
    "pictures": [],
    "words": []
@@ -45473,9 +46105,53 @@
    ],
    "words": []
   },
+  "lukutaulu-elaintarhan-elaimet-mv-g2208-2": {
+   "pictures": [
+    "snake"
+   ],
+   "words": []
+  },
   "lukutaulu-g1130": {
    "pictures": [],
    "words": []
+  },
+  "lukutaulu-g1131": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-g1131-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-g1131-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-g1132-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-g1132-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-g2218-2": {
+   "pictures": [],
+   "words": [
+    "jahti"
+   ]
+  },
+  "lukutaulu-g2218-3": {
+   "pictures": [],
+   "words": [
+    "jahti"
+   ]
+  },
+  "lukutaulu-g2218-4": {
+   "pictures": [],
+   "words": [
+    "jahti"
+   ]
   },
   "lukutaulu-hedelmat-k023": {
    "pictures": [
@@ -45499,6 +46175,18 @@
    "pictures": [],
    "words": []
   },
+  "lukutaulu-kasvot-mv-g2207-4": {
+   "pictures": [
+    "zebra"
+   ],
+   "words": []
+  },
+  "lukutaulu-leipomo-g2207-5": {
+   "pictures": [
+    "cake"
+   ],
+   "words": []
+  },
   "lukutaulu-linnut-2-g1129-3": {
    "pictures": [
     "kingfisher",
@@ -45515,6 +46203,22 @@
   "lukutaulu-muodot-g1125": {
    "pictures": [
     "cone"
+   ],
+   "words": []
+  },
+  "lukutaulu-muodot-g2208": {
+   "pictures": [
+    "moon"
+   ],
+   "words": []
+  },
+  "lukutaulu-postitoimisto-g2208-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-talvi-g2207-3": {
+   "pictures": [
+    "mittens"
    ],
    "words": []
   },
@@ -47913,7 +48617,8 @@
   "mengen-vergleichen-fruchte-k008": {
    "pictures": [
     "lemon",
-    "persimmon"
+    "persimmon",
+    "watermelon"
    ],
    "words": []
   },
@@ -49018,6 +49723,16 @@
     "tuolin",
     "viivain"
    ]
+  },
+  "mittaaminen-hedelmat-g2261-4": {
+   "pictures": [
+    "avocado",
+    "coconut",
+    "orange",
+    "pineapple",
+    "pomegranate"
+   ],
+   "words": []
   },
   "mittaaminen-vaatteet-mv-g1139-4": {
    "pictures": [
@@ -50248,6 +50963,7 @@
   },
   "multiplication-en-reseaux-jouets-g3301": {
    "pictures": [
+    "baby",
     "boat",
     "bucket"
    ],
@@ -50392,6 +51108,7 @@
   "multiplikation-bilder-frukter-g2210": {
    "pictures": [
     "apricot",
+    "banana",
     "blackberry",
     "cranberry"
    ],
@@ -50553,6 +51270,31 @@
    "pictures": [],
    "words": []
   },
+  "murtoluvut-g2228-2": {
+   "pictures": [],
+   "words": []
+  },
+  "murtoluvut-g2228-3": {
+   "pictures": [],
+   "words": []
+  },
+  "murtoluvut-g2228-4": {
+   "pictures": [],
+   "words": []
+  },
+  "murtoluvut-g2229-3": {
+   "pictures": [],
+   "words": []
+  },
+  "murtoluvut-kodin-ymparilla-g2233-3": {
+   "pictures": [
+    "armchair",
+    "bookshelf",
+    "broom",
+    "refrigerator"
+   ],
+   "words": []
+  },
   "muster-fortsetzen-fahrzeuge-k047": {
    "pictures": [
     "airplane",
@@ -50629,6 +51371,7 @@
   },
   "muster-fortsetzen-fruchte-k053": {
    "pictures": [
+    "avocado",
     "pear"
    ],
    "words": []
@@ -55930,7 +56673,11 @@
    "pictures": [],
    "words": []
   },
-  "paassalaskut-g1217": {
+  "paassalaskut-g1216-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1217-2": {
    "pictures": [],
    "words": []
   },
@@ -55950,6 +56697,50 @@
    "pictures": [],
    "words": []
   },
+  "paassalaskut-g1446-2": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1446-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1558-2": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1558-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1558-4": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1559": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1559-2": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1559-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paassalaskut-g1561-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g1560-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g1560-4": {
+   "pictures": [],
+   "words": []
+  },
   "paikka-arvo-g1563-3": {
    "pictures": [],
    "words": []
@@ -55959,6 +56750,30 @@
    "words": []
   },
   "paikka-arvo-g1564-4": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g1573-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g1573-4": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g1573-5": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g2513-3": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g2513-4": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-g2513-5": {
    "pictures": [],
    "words": []
   },
@@ -57417,6 +58232,14 @@
     "tær"
    ]
   },
+  "parilliset-ja-parittomat-luvut-g2352-3": {
+   "pictures": [],
+   "words": []
+  },
+  "parilliset-ja-parittomat-luvut-g2352-4": {
+   "pictures": [],
+   "words": []
+  },
   "parilliset-ja-parittomat-luvut-hedelmat-g1370-5": {
    "pictures": [
     "apple",
@@ -57906,6 +58729,7 @@
   },
   "patronen-fruit-k053": {
    "pictures": [
+    "avocado",
     "pear"
    ],
    "words": []
@@ -58043,6 +58867,7 @@
   },
   "patterns-fruits-k053": {
    "pictures": [
+    "avocado",
     "pear"
    ],
    "words": []
@@ -58804,6 +59629,8 @@
   "picture-arithmetic-fruits-g1104": {
    "pictures": [
     "blackberry",
+    "nectarine",
+    "persimmon",
     "watermelon"
    ],
    "words": []
@@ -59036,6 +59863,10 @@
    "pictures": [],
    "words": []
   },
+  "pisteesta-pisteeseen-g1285-2": {
+   "pictures": [],
+   "words": []
+  },
   "pisteesta-pisteeseen-g1294": {
    "pictures": [],
    "words": []
@@ -59045,6 +59876,26 @@
    "words": []
   },
   "pisteesta-pisteeseen-g1294-3": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-g2304-2": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-g2304-3": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-g2314": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-g2314-2": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-g2314-3": {
    "pictures": [],
    "words": []
   },
@@ -59119,6 +59970,8 @@
   "plaatjes-rekenen-fruit-g1104": {
    "pictures": [
     "blackberry",
+    "nectarine",
+    "persimmon",
     "watermelon"
    ],
    "words": []
@@ -61170,6 +62023,7 @@
   },
   "rakna-bilder-frukter-k060": {
    "pictures": [
+    "kiwi",
     "nectarine",
     "pineapple",
     "watermelon"
@@ -61179,6 +62033,7 @@
   "rakna-bilder-gronsaker-k444-2": {
    "pictures": [
     "broccoli",
+    "radish",
     "tomato"
    ],
    "words": []
@@ -61230,6 +62085,8 @@
   "rakna-med-bilder-frukter-g1104": {
    "pictures": [
     "blackberry",
+    "nectarine",
+    "persimmon",
     "watermelon"
    ],
    "words": []
@@ -61397,11 +62254,12 @@
   },
   "raknehandelser-frukter-g1238": {
    "pictures": [
-    "avocado"
+    "avocado",
+    "banana"
    ],
    "words": [
     "avokador",
-    "grapefrukter"
+    "bananer"
    ]
   },
   "raknehandelser-frukter-g3370": {
@@ -63284,6 +64142,8 @@
   "regne-med-bilder-frukter-g1104": {
    "pictures": [
     "blackberry",
+    "nectarine",
+    "persimmon",
     "watermelon"
    ],
    "words": []
@@ -63551,12 +64411,13 @@
   "regnefortellinger-frukter-g1570-4": {
    "pictures": [
     "banana",
+    "blackberry",
     "lemon"
    ],
    "words": [
     "bananer",
+    "bjørnebær",
     "kurv",
-    "mangoer",
     "sitroner"
    ]
   },
@@ -66855,11 +67716,12 @@
   },
   "sachaufgaben-fruchte-g1213": {
    "pictures": [
-    "coconut"
+    "coconut",
+    "lemon"
    ],
    "words": [
-    "grapefruits",
-    "kokosnüsse"
+    "kokosnüsse",
+    "zitronen"
    ]
   },
   "sachaufgaben-fruchte-sw-g2506-5": {
@@ -66889,12 +67751,13 @@
   "sachaufgaben-gemuse-g1567-2": {
    "pictures": [
     "carrot",
-    "cauliflower"
+    "cauliflower",
+    "parsnip"
    ],
    "words": [
     "blumenkohle",
     "karotten",
-    "rote beten",
+    "pastinaken",
     "trage"
    ]
   },
@@ -68877,7 +69740,8 @@
   "sammenligne-mengder-frukter-k008": {
    "pictures": [
     "lemon",
-    "persimmon"
+    "persimmon",
+    "watermelon"
    ],
    "words": []
   },
@@ -68895,6 +69759,7 @@
     "avocado",
     "coconut",
     "kiwi",
+    "nectarine",
     "persimmon",
     "pomegranate",
     "strawberry",
@@ -69018,11 +69883,11 @@
   },
   "sammenligne-mengder-verdensrommet-sh-k641-5": {
    "pictures": [
+    "boat",
     "earth",
     "meteor",
     "planet",
     "rocket",
-    "sky",
     "telescope",
     "ufo"
    ],
@@ -69312,6 +70177,33 @@
     "øye"
    ]
   },
+  "sanalliset-tehtavat-asusteet-g2510-4": {
+   "pictures": [
+    "medal",
+    "ring",
+    "sock"
+   ],
+   "words": [
+    "lilja",
+    "mitalia",
+    "pöydälle",
+    "pöydällä",
+    "sormusta",
+    "sukkaa"
+   ]
+  },
+  "sanalliset-tehtavat-g2518-3": {
+   "pictures": [
+    "fence",
+    "hose"
+   ],
+   "words": [
+    "aita",
+    "letku",
+    "nauha",
+    "puutarhan"
+   ]
+  },
   "sanalliset-tehtavat-hedelmat-g1213": {
    "pictures": [
     "coconut",
@@ -69320,6 +70212,47 @@
    "words": [
     "kookospähkinää",
     "sitruunaa"
+   ]
+  },
+  "sanalliset-tehtavat-hedelmat-mv-g2509-3": {
+   "pictures": [
+    "blackberry",
+    "lemon",
+    "strawberry"
+   ],
+   "words": [
+    "karhunvatukkaa",
+    "korissa",
+    "mansikkaa",
+    "pöydälle",
+    "pöydällä",
+    "sitruunaa"
+   ]
+  },
+  "sanalliset-tehtavat-keittiovalineet-g2512-4": {
+   "pictures": [
+    "cup",
+    "fork",
+    "spoon"
+   ],
+   "words": [
+    "haarukkaa",
+    "kuppia",
+    "lusikkaa"
+   ]
+  },
+  "sanalliset-tehtavat-lelut-g2510-2": {
+   "pictures": [
+    "balloon",
+    "car",
+    "dinosaur"
+   ],
+   "words": [
+    "autoa",
+    "dinosaurusta",
+    "ilmapalloa",
+    "pöydälle",
+    "pöydällä"
    ]
   },
   "sanalliset-tehtavat-lelut-mv-g1213-2": {
@@ -69356,6 +70289,19 @@
     "reppua"
    ]
   },
+  "sanalliset-tehtavat-luokkahuone-m-v-g3371-4": {
+   "pictures": [
+    "marker",
+    "notebook"
+   ],
+   "words": [
+    "koreissa",
+    "koria",
+    "korissa",
+    "tussia",
+    "vihkoa"
+   ]
+  },
   "sanalliset-tehtavat-ruoka-mv-2-g1570": {
    "pictures": [
     "hamburger",
@@ -69369,6 +70315,18 @@
     "tikkaria"
    ]
   },
+  "sanalliset-tehtavat-vihannekset-g3371-5": {
+   "pictures": [
+    "onion",
+    "tomato"
+   ],
+   "words": [
+    "paketissa",
+    "pakettia",
+    "sipulia",
+    "tomaattia"
+   ]
+  },
   "sanalliset-tehtavat-vihannekset-mv-g1240-6": {
    "pictures": [
     "pumpkin",
@@ -69376,6 +70334,43 @@
    ],
    "words": [
     "kurpitsaa",
+    "tomaattia"
+   ]
+  },
+  "sanalliset-tehtavat-vihannekset-mv-g2509-5": {
+   "pictures": [
+    "carrot",
+    "onion",
+    "tomato"
+   ],
+   "words": [
+    "porkkanaa",
+    "pöydällä",
+    "sipulia",
+    "tomaattia"
+   ]
+  },
+  "sanalliset-tehtavat-vihannekset-mv-g2510": {
+   "pictures": [
+    "carrot",
+    "onion",
+    "potato"
+   ],
+   "words": [
+    "perunaa",
+    "porkkanaa",
+    "sipulia"
+   ]
+  },
+  "sanalliset-tehtavat-vihannekset-mv-g2512-3": {
+   "pictures": [
+    "onion",
+    "potato",
+    "tomato"
+   ],
+   "words": [
+    "perunaa",
+    "sipulia",
     "tomaattia"
    ]
   },
@@ -69750,6 +70745,18 @@
     "ører",
     "øyne"
    ]
+  },
+  "satataulun-palat-g2321-3": {
+   "pictures": [],
+   "words": []
+  },
+  "satataulun-palat-g2321-4": {
+   "pictures": [],
+   "words": []
+  },
+  "satataulun-palat-g2321-5": {
+   "pictures": [],
+   "words": []
   },
   "satzanfang-und-satzzeichen-accessoires-g2282-5": {
    "pictures": [
@@ -72348,6 +73355,7 @@
   },
   "singular-plural-fruits-k287": {
    "pictures": [
+    "kiwi",
     "nectarine",
     "pear"
    ],
@@ -81553,6 +82561,30 @@
    "pictures": [],
    "words": []
   },
+  "tasokuviot-g1382-2": {
+   "pictures": [],
+   "words": []
+  },
+  "tasokuviot-g1382-3": {
+   "pictures": [],
+   "words": []
+  },
+  "tasokuviot-g1382-4": {
+   "pictures": [],
+   "words": []
+  },
+  "tasokuviot-g1383-3": {
+   "pictures": [],
+   "words": [
+    "kirjan"
+   ]
+  },
+  "tasokuviot-g1383-4": {
+   "pictures": [],
+   "words": [
+    "kirjan"
+   ]
+  },
   "tasokuviot-k372": {
    "pictures": [],
    "words": []
@@ -82487,6 +83519,7 @@
   "teilen-mit-rest-fruchte-g3380": {
    "pictures": [
     "avocado",
+    "lemon",
     "nectarine",
     "pear"
    ],
@@ -82871,8 +83904,10 @@
   },
   "telle-bilder-frukter-k002": {
    "pictures": [
+    "blackberry",
     "coconut",
-    "lemon"
+    "lemon",
+    "nectarine"
    ],
    "words": []
   },
@@ -83071,6 +84106,7 @@
   },
   "tellen-met-plaatjes-fruit-k060": {
    "pictures": [
+    "kiwi",
     "nectarine",
     "pineapple",
     "watermelon"
@@ -83421,6 +84457,7 @@
   },
   "tiokompisar-mobler-k457-2": {
    "pictures": [
+    "bed",
     "chair",
     "crib",
     "shelf",
@@ -86237,6 +87274,7 @@
     "asparagus",
     "cucumber",
     "leek",
+    "parsnip",
     "pumpkin",
     "squash"
    ],
@@ -93540,11 +94578,12 @@
   },
   "word-problems-fruits-g1213": {
    "pictures": [
-    "coconut"
+    "coconut",
+    "lemon"
    ],
    "words": [
     "coconuts",
-    "grapefruits"
+    "lemons"
    ]
   },
   "word-problems-fruits-g1238": {
@@ -93559,22 +94598,24 @@
   },
   "word-problems-fruits-g1239": {
    "pictures": [
-    "lemon"
+    "lemon",
+    "pear"
    ],
    "words": [
     "lemons",
-    "mangoes",
+    "pears",
     "table"
    ]
   },
   "word-problems-fruits-g3370": {
    "pictures": [
-    "avocado"
+    "avocado",
+    "pineapple"
    ],
    "words": [
     "avocados",
     "lily",
-    "mangoes"
+    "pineapples"
    ]
   },
   "word-problems-fruits-g3374": {
@@ -94674,11 +95715,10 @@
   },
   "zahlen-schreiben-lernen-wetter-k467-2": {
    "pictures": [
-    "cold",
-    "raincoat",
-    "stormy",
-    "sunglasses",
-    "sunny"
+    "hot",
+    "sunny",
+    "thermometer",
+    "umbrella"
    ],
    "words": []
   },
@@ -94883,6 +95923,7 @@
    "pictures": [
     "apple",
     "banana",
+    "pineapple",
     "watermelon"
    ],
    "words": []

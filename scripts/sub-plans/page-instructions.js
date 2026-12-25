@@ -78,7 +78,7 @@ for (const b of plan) {
   if (text.includes(own)) continue;
   // the sentences after the name and date lines, or after the title: from a capital to the last full stop before the first exercise
   let best = null;
-  for (const part of [text.split(/(?:Datum|Dato|Date|Fecha|Data): ?/)[1], text.split(/(?:Naam|Navn|Namn|Name|Prénom|Nombre|Nome|Nimi) ?: ?/)[1], text.split(/(?:Naam|Navn|Namn|Name|Prénom|Nombre|Nome|Nimi) ?: ?/)[0]]) {
+  for (const part of [text.split(/(?:Datum|Dato|Date|Fecha|Data|Päivämäärä): ?/)[1], text.split(/(?:Naam|Navn|Namn|Name|Prénom|Nombre|Nome|Nimi) ?: ?/)[1], text.split(/(?:Naam|Navn|Namn|Name|Prénom|Nombre|Nome|Nimi) ?: ?/)[0]]) {
     if (!part) continue;
     const m = part.match(/(?:\p{Lu}[^.!?]*[.!?]\s*)+/u);
     if (m && flat(m[0]).split(' ').length >= 4) { best = flat(m[0]); break; }

@@ -922,9 +922,13 @@
     {
      "id": "MA.1-2.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.T3",
+     "rel": "teaches"
     }
    ],
-   "why": "S2 add and subtract 'sitten lukualueella 0 – 100' with 'erilaisia päässälaskustrategioita'; the drawn jumps are T3-style notes of the strategy.",
+   "why": "S2 add and subtract 'sitten lukualueella 0 – 100' with 'erilaisia päässälaskustrategioita'; the drawn jumps are T3-style notes of the strategy. T3: the child draws the own jumps and shows and compares solutions (fi-units-math-2, 2026-12-25).",
    "review": "author-all"
   },
   "1:mental-math-to-100": {
@@ -1040,9 +1044,13 @@
     {
      "id": "MA.1-2.T4",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.T3",
+     "rel": "teaches"
     }
    ],
-   "why": "S2 'konkretisoidaan erilaisissa sovellustilanteissa' within 0–100; T4 problem solving.",
+   "why": "S2 'konkretisoidaan erilaisissa sovellustilanteissa' within 0–100; T4 problem solving. T3: bar, calculation and written answer present the solution in a drawing and in writing (fi-units-math-2, 2026-12-25).",
    "review": "author-all"
   },
   "2:measure-with-ruler": {
@@ -1200,9 +1208,13 @@
     {
      "id": "MA.3-6.S4",
      "rel": "prepares"
+    },
+    {
+     "id": "MA.1-2.T2",
+     "rel": "teaches"
     }
    ],
-   "why": "S3 'hahmottaa kolmiulotteista ympäristöä'; the names prepare 3–6 S4 'suorakulmaiseen särmiöön, ympyrälieriöön, ympyräpohjaiseen kartioon ja pyramidiin'.",
+   "why": "S3 'hahmottaa kolmiulotteista ympäristöä'; the names prepare 3–6 S4 'suorakulmaiseen särmiöön, ympyrälieriöön, ympyräpohjaiseen kartioon ja pyramidiin'. T2: the child looks for solids in the room, the corridor and the yard, records them and reasons why the shape is practical (fi-units-math-2, 2026-12-25).",
    "review": "author-all"
   },
   "2:3d-faces-edges-vertices": {
@@ -1335,10 +1347,14 @@
    "rows": [
     {
      "id": "MA.1-2.S3",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.T10",
+     "rel": "teaches"
     }
    ],
-   "why": "S3 treats 'tilavuus' but names 'litra ja desilitra' as the central units; millilitres go beyond the 1–2 wording (Finnish sheets should read dl).",
+   "why": "S3 'tilavuus ... litra ja desilitra': the Finnish sheets read decilitres off a measuring jug, also between the numbers; pouring and reading the scale is the measuring practice of T10.",
    "review": "author-all"
   },
   "2:choose-units": {
@@ -1408,9 +1424,13 @@
     {
      "id": "MA.1-2.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.T7",
+     "rel": "teaches"
     }
    ],
-   "why": "S2 'Luodaan pohja ymmärtää jakolasku sekä kerto- ja jakolaskun yhteys': sharing and grouping with objects.",
+   "why": "S2 'Luodaan pohja ymmärtää jakolasku sekä kerto- ja jakolaskun yhteys': sharing and grouping with objects. T7: sharing and grouping are the principle of division (fi-units-math-2, 2026-12-25).",
    "review": "author-all"
   },
   "2:equal-shares-shapes": {
@@ -19535,9 +19555,13 @@
     {
      "id": "MA.1-2.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "MA.1-2.T2",
+     "rel": "teaches"
     }
    ],
-   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things.",
+   "why": "The child finds and counts numbers in things of nature, games, handicraft, instruments, rhythms and tales and finds the same number in different things. T2: numbers observed and told in different situations (fi-units-math-2, 2026-12-25).",
    "review": "gaps-nl-no, 2026-12-23"
   },
   "2:peoples-of-norway-research": {

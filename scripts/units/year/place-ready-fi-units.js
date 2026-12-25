@@ -3,7 +3,7 @@
  * Daily Teaching System, Finnish (2026-12-25): puts the units of ONE batch from frontend/content/units/lists/fi-*.json into defs/fi.json.
  * One program for every Finnish batch; what a batch decides stands in place-ready-fi-<batch>.options.js beside it:
  *   lists   the list files (without .json); grade: only the units of this school year are taken
- *   UNITS   { <unit id>: { title, metaTitle, metaDescription, slug, endDays } }   words that differ from the list ({L} lessons, {W} weeks: counted)
+ *   UNITS   { <unit id>: { title, metaTitle, metaDescription, slug, endDays, order } }   words that differ from the list ({L} lessons, {W} weeks: counted)
  *   PLANS   the year plans, `units` in teaching order, `free` = the weeks of a planned school year that hold no unit (pacing.js)
  *   OPT     { <lesson key: the id's part after #, or the point>: { types, core, noEasy, noHard, prefer, avoid, tool, activity, planDays, titles, standards … } }
  *
@@ -56,6 +56,8 @@ const made = listed.map((lu) => {
   const m = UNITS[lu.id] || {};
   const u = { id: lu.id, slug: m.slug || lu.slug, status: 'live', grade: String(lu.grade), subject: lu.subject, title: m.title || lu.title, metaTitle: m.metaTitle || lu.metaTitle, metaDescription: m.metaDescription || lu.metaDescription, endDays: m.endDays || 2, lessons: lu.points.map(lessonOf) };
   if (slugs.has(u.slug)) throw new Error(u.id + ': the address exists'); slugs.add(u.slug);
+  // order: [lesson keys] teaching order inside the unit, where it differs from the list
+  if (m.order) { const k = (l) => (l.id ? l.id.split('#')[1] : l.point), at = (l) => m.order.indexOf(k(l)); if (m.order.length !== u.lessons.length || u.lessons.some((l) => at(l) < 0)) throw new Error(u.id + ': order does not name every lesson once'); u.lessons.sort((x, y) => at(x) - at(y)); }
   for (const l of u.lessons) { const k = l.id || l.point; if (seen.has(k)) throw new Error(k + ' is a lesson already'); seen.add(k); }
   return u;
 }).sort((a, b) => (rank.has(a.id) ? rank.get(a.id) : 999) - (rank.has(b.id) ? rank.get(b.id) : 999));

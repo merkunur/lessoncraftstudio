@@ -155,7 +155,7 @@ function yesNoChips({ px = 56, gap = 14 } = {}) {
     svgRoot({ width: glyph, height: glyph, viewBox: '0 0 52 52', label: kind },
       el('path', { d, fill: 'none', stroke: T.teal, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }), { 'aria-hidden': 'true' }) +
     '</span>';
-  return `<div class="ws-choices" style="gap:${gap}px;padding-top:8px" data-lcs-yesno="1">${chip('yes', 'M14 27 l9 9 l17 -18')}${chip('no', 'M16 16 l20 20 M36 16 l-20 20')}</div>`;
+  return `<div class="ws-choices" style="gap:${gap}px;padding-top:8px" data-lcs-yesno="1">${chip('yes', require('../../lib/yes-mark.js').yesMark('M14 27 l9 9 l17 -18', 52))}${chip('no', require('../../lib/yes-mark.js').noMark('M16 16 l20 20 M36 16 l-20 20', 52))}</div>`;
 }
 
 function pairCardRhyme({ a, b, px = 72, rhyme, chipPx = 56, markPx = 24 }) {

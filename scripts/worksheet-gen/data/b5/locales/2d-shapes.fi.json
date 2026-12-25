@@ -113,11 +113,11 @@
   "strings": {
     "base": {
       "title": "Tasokuviot: tunnista ja nimeä",
-      "instruction": "Katso jokaista kuviota, myös käännettyjä ja kapeita, ja rengasta kuvion nimi."
+      "instruction": "Katso jokaista kuviota, myös käännettyjä ja kapeita, ja ympyröi kuvion nimi."
     },
     "real-or-not": {
       "title": "Tasokuviot: onko se oikea kuvio?",
-      "instruction": "Lue rivin yläpuolella oleva nimi ja rengasta rivistä jokainen kuvio, joka todella on sen niminen."
+      "instruction": "Lue rivin yläpuolella oleva nimi ja ympyröi rivistä jokainen kuvio, joka todella on sen niminen."
     },
     "around-us": {
       "title": "Tasokuviot ympärillämme",
@@ -129,7 +129,7 @@
     },
     "riddles": {
       "title": "Tasokuvioiden arvoitukset",
-      "instruction": "Lue jokainen arvoitus ja rengasta kuvion nimi."
+      "instruction": "Lue jokainen arvoitus ja ympyröi kuvion nimi."
     },
     "dot-draw": {
       "title": "Piirrä tasokuviot pisteisiin",

@@ -223,6 +223,8 @@ function eligible(loc, ruleId, opts) {
     .filter((it) => !require('../../lib/picture-rules-r4.js').namedPic(it.theme, it.noun, l, it.vocabKey))
     // (live fix round 8, REVIEW-11 R11-2: and a letter-page must refused where the name is asked — the finger drawn as a hand)
     .filter((it) => !noHelpAsked(it.theme, it.noun, l))
+    // (fi-defects, 2026-12-24) fi: a word whose picture the library refuses is never drawn (it stopped the whole page: cherry, blueberry)
+    .filter((it) => l !== 'fi' || !it.theme || !!it.pictureOk || candidates(it.vocabKey, l).some((c) => c.theme === it.theme && c.noun === it.noun))
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
     // body-parts skeleton is refused as "a whole body for a body part", and is exactly a Skelett (de tt, 2026-11-15)
     .filter((it) => !o.fresh || !refusedPicture(it.theme, it.noun) || !!it.pictureOk)
@@ -252,7 +254,7 @@ function modelsOf(rule, loc) {
   const used = new Set(ms.filter((m) => !bad(m)).map((m) => m.word));
   return ms.map((m) => {
     if (!bad(m)) return m;
-    const r = (rule.items || []).find((it) => it.g === m.g && !bad(it) && !used.has(it.word) && it.theme);
+    const r = (rule.items || []).find((it) => it.g === m.g && !bad(it) && !used.has(it.word) && it.theme && (L !== 'fi' || candidates(it.vocabKey, L).some((c) => c.theme === it.theme && c.noun === it.noun)));
     // (live fix round 8: a plural rule's model carries its plural — the plural face prints «baby → babies»; the swap dropped it, so
     // en y-ies-f-ves refused every plural page once REVIEW-10 retired the cherry model)
     if (r) { used.add(r.word); return { theme: r.theme, noun: r.noun, vocabKey: r.vocabKey, word: r.word, gaps: r.gaps, g: r.g, ...(r.plural ? { plural: r.plural } : {}) }; }
@@ -360,6 +362,7 @@ function eligiblePlural(loc, ruleId, opts) {
   const pool = itemsFor(rule, !!o.published)
     .filter((it) => !(Array.isArray(it.not) && it.not.includes('plural')))
     .filter((it) => it.plural)
+    .filter((it) => l !== 'fi' || !it.theme || !!it.pictureOk || candidates(it.vocabKey, l).some((c) => c.theme === it.theme && c.noun === it.noun))
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
     // body-parts skeleton is refused as "a whole body for a body part", and is exactly a Skelett (de tt, 2026-11-15)
     .filter((it) => !o.fresh || !refusedPicture(it.theme, it.noun) || !!it.pictureOk)

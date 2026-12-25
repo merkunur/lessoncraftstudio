@@ -108,7 +108,7 @@
     },
     "continents": {
       "title": "Maanosat: kirjoita nimet",
-      "instruction": "Kirjoita jokaisen numeroidun maanosan nimi sen viivalle ja ota nimet laatikosta."
+      "instruction": "Kirjoita jokaisen numeroidun maanosan nimi viivalle. Ota nimet laatikosta."
     },
     "continents-oceans": {
       "title": "Maanosat ja valtameret",
@@ -116,7 +116,7 @@
     },
     "directions-on-map": {
       "title": "Ilmansuunnat kartalla",
-      "instruction": "Etsi kartalta ensimmäinen kuva, katso siihen suuntaan, jonka sana kertoo, ja rengasta kolmesta kuvasta se, joka on siellä."
+      "instruction": "Etsi kartalta ensimmäinen kuva. Katso siihen suuntaan, jonka sana kertoo. Ympyröi kolmesta kuvasta se, joka on siellä."
     }
   }
 }

@@ -6019,26 +6019,27 @@
     },
     {
       "key": "cookie-cutter",
-      "word": "keksileikkuri",
+      "word": "piparkakkumuotti",
       "split": [
-        "kek",
-        "si",
-        "leik",
+        "pi",
+        "par",
+        "kak",
         "ku",
-        "ri"
+        "muot",
+        "ti"
       ],
-      "count": 5,
+      "count": 6,
       "chunks": [
-        "kek",
-        "si",
-        "leik",
+        "pi",
+        "par",
+        "kak",
         "ku",
-        "ri"
+        "muot",
+        "ti"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
@@ -10093,28 +10094,23 @@
     },
     {
       "key": "gopher",
-      "word": "pussirottasuku",
+      "word": "taskurotta",
       "split": [
-        "pus",
-        "si",
+        "tas",
+        "ku",
         "rot",
-        "ta",
-        "su",
-        "ku"
+        "ta"
       ],
-      "count": 6,
+      "count": 4,
       "chunks": [
-        "pus",
-        "si",
+        "tas",
+        "ku",
         "rot",
-        "ta",
-        "su",
-        "ku"
+        "ta"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
@@ -11386,26 +11382,27 @@
     },
     {
       "key": "hospital-bracelet",
-      "word": "sairaalapanta",
+      "word": "potilasranneke",
       "split": [
-        "sai",
-        "raa",
-        "la",
-        "pan",
-        "ta"
+        "po",
+        "ti",
+        "las",
+        "ran",
+        "ne",
+        "ke"
       ],
-      "count": 5,
+      "count": 6,
       "chunks": [
-        "sai",
-        "raa",
-        "la",
-        "pan",
-        "ta"
+        "po",
+        "ti",
+        "las",
+        "ran",
+        "ne",
+        "ke"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
@@ -21165,22 +21162,21 @@
     },
     {
       "key": "sneaker",
-      "word": "lenkkarit",
+      "word": "lenkkari",
       "split": [
         "lenk",
         "ka",
-        "rit"
+        "ri"
       ],
       "count": 3,
       "chunks": [
         "lenk",
         "ka",
-        "rit"
+        "ri"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
@@ -21231,98 +21227,100 @@
     },
     {
       "key": "snorkeling-mask",
-      "word": "snorkkelihuva",
+      "word": "sukellusmaski",
       "split": [
-        "snork",
-        "ke",
-        "li",
-        "hu",
-        "va"
+        "su",
+        "kel",
+        "lus",
+        "mas",
+        "ki"
       ],
       "count": 5,
       "chunks": [
-        "snork",
-        "ke",
-        "li",
-        "hu",
-        "va"
+        "su",
+        "kel",
+        "lus",
+        "mas",
+        "ki"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
     },
     {
       "key": "snow-boots",
-      "word": "lumikengät",
+      "word": "talvisaappaat",
       "split": [
-        "lu",
-        "mi",
-        "ken",
-        "gät"
+        "tal",
+        "vi",
+        "saap",
+        "paat"
       ],
       "count": 4,
       "chunks": [
-        "lu",
-        "mi",
-        "ken",
-        "gät"
+        "tal",
+        "vi",
+        "saap",
+        "paat"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
     },
     {
       "key": "snow-globe",
-      "word": "lumipallo",
+      "word": "lumisadepallo",
       "split": [
         "lu",
         "mi",
+        "sa",
+        "de",
         "pal",
         "lo"
       ],
-      "count": 4,
+      "count": 6,
       "chunks": [
         "lu",
         "mi",
+        "sa",
+        "de",
         "pal",
         "lo"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true
     },
     {
       "key": "snow-shovel",
-      "word": "lumikola",
+      "word": "lumilapio",
       "split": [
         "lu",
         "mi",
-        "ko",
-        "la"
+        "la",
+        "pi",
+        "o"
       ],
-      "count": 4,
+      "count": 5,
       "chunks": [
         "lu",
         "mi",
-        "ko",
-        "la"
+        "la",
+        "pi",
+        "o"
       ],
       "sources_agreed": [
-        "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "hand-2026-12-24"
       ],
       "total_agreed": 3,
       "rule_authoritative": true

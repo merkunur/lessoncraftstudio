@@ -27,27 +27,27 @@
   "strings": {
     "K-355": {
       "title": "Viisi aistia",
-      "instruction": "Piirrä viiva jokaisesta kuvasta siihen kehon osaan, jolla sen huomaat."
+      "instruction": "Millä aistilla tutkit asiaa parhaiten? Piirrä viiva kuvasta siihen kehon osaan."
     },
     "G1-357": {
       "title": "Viisi aistia: lajittele aistin mukaan",
-      "instruction": "Katso jokaista kuvaa ja piirrä viiva sen pisteestä sen aistin laatikkoon, jolla huomaat asian."
+      "instruction": "Millä aistilla tutkit asiaa parhaiten? Piirrä viiva kuvan pisteestä aistin laatikkoon."
     },
     "G1-358": {
       "title": "Viisi aistia: millä aistilla?",
-      "instruction": "Millä aistilla huomaat kunkin kuvan? Ympyröi se kehon osa, jota käytät."
+      "instruction": "Millä aistilla tutkit asiaa parhaiten? Ympyröi kehon osa, jota käytät."
     },
     "G1-359": {
       "title": "Viisi aistia: mikä ei kuulu joukkoon?",
-      "instruction": "Jokaisella rivillä kolme kuvaa kuuluu samaan aistiin. Vedä yli se, joka ei kuulu."
+      "instruction": "Jokaisella rivillä kolme kuvaa kuuluu samaan aistiin. Yliviivaa se, joka ei kuulu joukkoon."
     },
     "G1-360": {
       "title": "Aistielimet: kirjoita aistin sana",
-      "instruction": "Kopioi jokainen aistisana pankista viivalle sen kehon osan viereen, joka sen tekee."
+      "instruction": "Kirjoita jokaisen kehon osan viereen, mitä sillä teet. Ota sanat sanapankista."
     },
     "G1-361": {
-      "title": "Viisi aistia: kuulen ...",
-      "instruction": "Täydennä jokainen lause. Kirjoita, mitä kuulet, näet, haistat, maistat ja tunnet."
+      "title": "Viisi aistia: täydennä lauseet",
+      "instruction": "Kirjoita jokainen virke loppuun: mitä kuulet, näet, haistat, maistat ja tunnet."
     }
   },
   "strand": "Ympäristöoppi"

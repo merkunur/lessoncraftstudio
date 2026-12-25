@@ -14,7 +14,7 @@
   "relation": "approx",
   "strings": {
     "base": {
-      "title": "Pyöristäminen kymmenien tarkkuuteen",
+      "title": "Pyöristäminen kymmenten tarkkuuteen",
       "instruction": "Pyöristä jokainen luku lähimpään kymmeneen ja kirjoita se ruutuun. Jos ykkösnumero on 5 tai enemmän, pyöristä ylöspäin."
     },
     "sort": {
@@ -34,7 +34,7 @@
       "instruction": "Ympyröi jokainen luku, joka pyöristyy ylhäällä näkyvään lukuun. Katso kunkin luvun ykkösnumeroa."
     },
     "both": {
-      "title": "Pyöristäminen kymmenien ja satojen tarkkuuteen",
+      "title": "Pyöristäminen kymmenten ja satojen tarkkuuteen",
       "instruction": "Pyöristä jokainen luku kahdesti: ensimmäiseen ruutuun lähimpään kymmeneen ja toiseen lähimpään sataan."
     }
   },

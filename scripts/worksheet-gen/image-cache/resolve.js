@@ -104,20 +104,24 @@ const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/
 // print no word beside them. The types with words leave them out through OFF_THEME in lib/b2-common.js. The makers follow with their next release
 // (parity: the browser build draws what Node draws).
 const NOT_ON_A_FARM = new Set(['antelope', 'camel', 'crab', 'fish', 'unicorn', 'yak']);
-const FARM_LOCALES = new Set(['sv', 'fr', 'de', 'en', 'no', 'nl']);   // (no and nl: closing, 2026-12-23)
+const FARM_LOCALES = new Set(['sv', 'fr', 'de', 'en', 'no', 'nl', 'fi']);   // (no and nl: closing, 2026-12-23)
+const FAITH_FI = new Set(['cross', 'bible']);   // (fi, 2026-12-24: a sign of faith is no thing to count)
 function labelSafeNouns(theme) {
   const t = themeEntry(theme);
   const C = require('../lib/colour-art.js');
   const farm = theme === 'farm animals bw' && FARM_LOCALES.has((C.ctxNow() || {}).loc);
-  return Object.entries(t.nouns)
+  const list = Object.entries(t.nouns)
     .filter(([noun]) => !(farm && NOT_ON_A_FARM.has(noun)))
+    .filter(([noun]) => !(FAITH_FI.has(noun) && /^easter( bw)?$/i.test(theme) && (C.ctxNow() || {}).loc === 'fi'))
     .filter(([noun, v]) => v.vocabKey && !retiredPicture(theme, noun) && !(v.overlay && C.unread(theme, noun)))
     .map(([noun, v]) => ({ noun, vocabKey: v.vocabKey, px: v.px }));
+  return require('../lib/counted-pictures.js').pool(theme, list);   // (while a counting page is built again: another picture in the place of a listed one)
 }
 
 /** the @3x source file of a picture on this machine (Node: an overlay drawing's overlay render) — for the pixel readers */
 function sourceFile(theme, noun) {
-  const entry = themeEntry(theme).nouns[noun];
+  const entry = themeEntry(theme).nouns[noun], nb = entry ? null : require('../lib/counted-pictures.js').borrowed(theme, noun);
+  if (nb) return sourceFile(nb.theme, nb.noun);
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   const lp = require('../lib/colour-art.js').localPicture(theme, noun);   // (a language's own picture, lib/colour-art.js LOC_PICTURES)
   if (lp && lp.page && platform.kind !== 'node') return overlayPath(lp.theme, lp.noun, lp.file);
@@ -142,7 +146,8 @@ function overlayPath(theme, noun, file) {
 
 function fileUri(theme, noun, variantIndex, opts) {
   const t = themeEntry(theme);
-  const entry = t.nouns[noun];
+  const entry = t.nouns[noun], nb = entry ? null : require('../lib/counted-pictures.js').borrowed(theme, noun);
+  if (nb) return fileUri(nb.theme, nb.noun, 0, opts);   // (a counting page's picture from the neighbour of its theme)
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   const C = require('../lib/colour-art.js'), lp = C.localPicture(theme, noun);
   if (lp) return lp.page ? C.pageArtUri(lp.theme, lp.noun, !!(opts && opts.full)) : fileUri(lp.theme, lp.noun, 0, opts);

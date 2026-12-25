@@ -183,7 +183,7 @@ module.exports = {
         }
         const price = items[refs[0]].price;
         let payOpts = coinVals.filter((v) => v > price + 4);
-        if (!payOpts.length && (loc === 'no' || loc === 'sv')) payOpts = coinVals.filter((v) => v > price); // 16 kr is paid with ONE twenty, not two (no, sv 2026-12-23)
+        if (!payOpts.length && (loc === 'no' || loc === 'sv' || loc === 'fi')) payOpts = coinVals.filter((v) => v > price); // 16 kr is paid with ONE twenty, not two (no, sv 2026-12-23)
         let paid, coins;
         if (payOpts.length && !d.payMulti) {
           // a NEW page pays with the smallest coin that leaves at least two coin steps of change when one exists

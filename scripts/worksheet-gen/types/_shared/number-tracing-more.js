@@ -28,7 +28,8 @@ const { refusedPicture } = require('../../lib/picture-refusals.js');
 
 // a counted picture is ONE thing: no picture of several things (lib/picture-refusals.js: a bunch, a pair) and none that
 // shows dots or numbers of its own (a domino in a row of 9 is counted as its dots — read on the level-3 key, 2026-11-02)
-const NOT_COUNTED = new Set(['dice', 'domino', 'cards', 'crayons', 'blocks', 'lego', 'chess']);
+// (2026-12-25: the whole list, picture by picture, is lib/counted-pictures.js; these words left this family's pools before it was made)
+const { NOT_COUNTED_WORDS: NOT_COUNTED } = require('../../lib/counted-pictures.js');
 // one drawing per word: a theme with two tiger drawings ("tiger", "tiger 2") would put tigers on two rows (review 2026-11-02)
 const countable = (theme) => {
   const seen = new Set();

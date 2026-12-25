@@ -490,7 +490,7 @@
           "pluralGap": null
         },
         {
-          "theme": "colors",
+          "theme": "fruits",
           "noun": "peach",
           "vocabKey": "peach",
           "word": "persikka",
@@ -5199,7 +5199,7 @@
           "side": "rule"
         },
         {
-          "theme": "colors",
+          "theme": "fruits",
           "noun": "peach",
           "vocabKey": "peach",
           "word": "persikka",

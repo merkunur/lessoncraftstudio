@@ -7951,9 +7951,9 @@
     "expected": "epäjärjestys"
    },
    {
-    "base": "kiitollinen",
+    "base": "onni",
     "prefix": "epä",
-    "expected": "epäkiitollinen"
+    "expected": "epäonni"
    },
    {
     "base": "säännöllinen",

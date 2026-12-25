@@ -7,6 +7,11 @@
       "ocean"
     ]
   },
+  "notWithWindow": {
+    "beaver": ["forest"],
+    "seal-grey": ["pond"]
+  },
+  "animalsMax": 7,
   "tileLabel": {
     "ocean": "Meri",
     "pond": "Järvi",

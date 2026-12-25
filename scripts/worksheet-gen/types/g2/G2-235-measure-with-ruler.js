@@ -55,7 +55,7 @@ module.exports = {
   },
   levelSetWords(m) { return (m.asks || []).map(String); },
 
-  _build({ theme, difficulty }, ctx, S) {
+  _build({ theme, difficulty, locale }, ctx, S) {
     const d = this.difficulty[difficulty];
     const rng = ctx.rng;
     const pool = labelSafeNouns(theme);
@@ -77,12 +77,13 @@ module.exports = {
     // maker (2026-11-02): each row's object is a picture slot (pool: the pictures that can be that long); none → the same items
     const rowItems = pickRows(ctx, pick.map((p) => ({ ...p, pool: wide })), theme);
 
-    const pxPerCm = 44;
+    // fi (2026-12-24): a ruler page of 2. luokka measures real centimetres: one unit is a true centimetre in print (96 px to the inch)
+    const pxPerCm = String(locale || '').slice(0, 2) === 'fi' ? 96 / 2.54 : 44;
     const cards = [];
     for (let i = 0; i < d.rows; i++) {
       const { len: lengthCm } = pick[i];
       const item = rowItems[i];
-      const r = rulerPrim({ cm: d.cmMax, pxPerCm });
+      const r = rulerPrim({ cm: pxPerCm < 44 ? Math.max(12, d.cmMax) : d.cmMax, pxPerCm });   // (fi: a true-centimetre ruler of 12 cm fills the card)
       // box sized so the ART spans lengthCm horizontally; the wrapper crops
       // away the image's transparent top/bottom so the page shows only the
       // art band, registered to start at the ruler's zero.

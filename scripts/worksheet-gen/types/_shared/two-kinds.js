@@ -25,8 +25,8 @@
  * each frame needs, agreeing with the noun's gender where the language asks it; Dutch posture verbs per thing). Nouns: the
  * plural from image-vocabulary.js (fi: the partitive after a numeral, from the story bank's tables or the frame file),
  * except where the frame file names the word children use. Pictures: black-and-white themes only (the child colors
- * them), and only things that come in any color. A butterfly is only ever in a garden, a flower never in a box, and a
- * flower is never green. PDF only.
+ * them), and only things that come in any color. A butterfly is only ever in a garden, a flower never in a
+ * box, and a flower or a star is never green. PDF only.
  */
 'use strict';
 const tokens = require('../../primitives/_tokens.js');
@@ -48,7 +48,8 @@ const COLORS = Object.keys(HEX);
  *  which a row would miscount — a bunch of balloons, two hearts, a cake with candles; refused too: the Christmas stocking,
  *  a custom of few of the eleven countries). No two themes share more than one thing, so the copies of a level show
  *  different things (dropped: "home and nature", whose bowl, plate and teacup are the kitchen's, and "food", whose
- *  cupcake and donut are dessert's; Easter gives its bell to Christmas). */
+ *  cupcake and donut are dessert's; Easter gives its bell to Christmas; the flower of nature is one stem with three flowers,
+ *  lib/counted-pictures.js: a star took its place, 2026-12-25). */
 const THINGS = {
   'apparel bw': 'cap hat shirt sock t-shirt',
   'kitchen bw': 'bottle bowl plate teacup',
@@ -56,15 +57,17 @@ const THINGS = {
   'toys bw 2': 'bucket kite pinwheel rocket',
   'Easter bw 2': 'candle egg gift',
   'household bw': 'bowl bucket cup umbrella',
-  'nature bw': 'butterfly flower umbrella',
+  'nature bw': 'butterfly star umbrella',
   'dessert bw': 'cupcake donut muffin',
 };
+/** the hard sheet prints no picture (the child draws): there the flower of nature stays a flower */
+const WORDS_ONLY = { 'nature bw': 'butterfly flower umbrella' };
 const THEMES = Object.keys(THINGS);
-/** where a thing may be: a butterfly flies in a garden, a flower is never put in a box */
+/** where a thing may be: a butterfly flies in a garden */
 const PLACES = { butterfly: ['garden'], flower: ['shelf', 'table', 'people', 'garden'] };
 const PLACES_DEFAULT = ['shelf', 'box', 'table', 'people'];
-/** the colors a thing may have: a green flower reads as a leaf */
-const THING_COLORS = { flower: ['red', 'blue', 'yellow'] };
+/** the colors a thing may have */
+const THING_COLORS = { star: ['red', 'blue', 'yellow'], flower: ['red', 'blue', 'yellow'] };
 /** a holiday keeps its capital when the plural is lower-cased */
 const PROPER = { pt: ['Natal', 'Páscoa'], fr: ['Noël', 'Pâques'], it: ['Natale', 'Befana', 'Pasqua'], es: ['Navidad', 'Pascua'] };
 
@@ -75,8 +78,8 @@ const LEVELS = {
 };
 
 /** the things this theme offers in this language: [{noun, vocabKey, text, gender}] */
-function thingsFor(theme, L) {
-  const want = THINGS[theme];
+function thingsFor(theme, L, wordsOnly) {
+  const want = (wordsOnly && WORDS_ONLY[theme]) || THINGS[theme];
   if (!want) throw new Error(`two-kinds: theme "${theme}" has no things to color`);
   const set = new Set(want.split(' '));
   const F = KF[L] || {};
@@ -138,7 +141,7 @@ function makeTwoKindsType({ id, slug, gradeBand, i18n }) {
       const F = KF[L];
       if (!F) throw new Error(`two-kinds: no frames for ${L}`);
       const mark = !!(ctx && ctx.answerKey);
-      const things = thingsFor(theme, L);
+      const things = thingsFor(theme, L, d.draw);
       if (things.length < d.problems) throw new Error(`two-kinds: ${theme} has ${things.length} things in ${L}, ${d.problems} needed`);
       const picked = shuffle(things, rng).slice(0, d.problems);
 
@@ -240,7 +243,7 @@ function makeTwoKindsType({ id, slug, gradeBand, i18n }) {
           if (c1 === c2) fails.push(`${P}: one color twice`);
           if (noun === 'butterfly' && place !== 'garden') fails.push(`${P}: a butterfly in the ${place}`);
           if (noun !== 'butterfly' && noun !== 'flower' && place === 'garden') fails.push(`${P}: ${noun} in the garden`);
-          if (noun === 'flower' && (place === 'box' || c1 === 'green' || c2 === 'green')) fails.push(`${P}: a flower in a box or a green flower`);
+          if (/^(star|flower)$/.test(noun) && (place === 'box' && noun === 'flower' || c1 === 'green' || c2 === 'green')) fails.push(`${P}: a flower in a box, or a green ${noun}`);
           const story = c.querySelector('[data-lcs-story]');
           const txt = story.textContent;
           if (/[{}\u0001\u0002]/.test(txt)) fails.push(`${P}: a slot is left in the story`);

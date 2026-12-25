@@ -58,10 +58,10 @@ function classify(d) {
 const lengthOf = (d) => { const p = ptsOf(d); let l = 0; for (let i = 1; i < p.length; i++) l += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); return l; };
 /** the families of the letter model: the letters made with each (ranked by how much of the letter's ink is that stroke:
  *  i is nearly all stem, b only half — a quarter at least, five at most) + the lead letter's strokes of that family */
-let FAM = null;
+const FAMS = {};   // by letter form (the Finnish l ends in a hook)
 function families() {
-  if (FAM) return FAM;
-  FAM = {};
+  if (FAMS[LS.form()]) return FAMS[LS.form()];
+  const FAM = {};
   const share = {};
   for (const ch of 'abcdefghijklmnopqrstuvwxyz') {
     const g = LS.glyphFor(ch), all = g.strokes.reduce((a, st) => a + lengthOf(st.d), 0);
@@ -70,7 +70,7 @@ function families() {
   for (const [f, by] of Object.entries(share)) FAM[f] = { letters: Object.entries(by).filter(([, v]) => v >= 0.25).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 5).map(([ch]) => ch), strokes: [] };
   for (const f of Object.keys(FAM)) FAM[f].strokes = LS.glyphFor(LEAD[f]).strokes.filter((st) => !st.mark && classify(st.d) === f);
   for (const f of FAMILY_ORDER) if (!FAM[f] || !FAM[f].strokes.length) throw new Error(`K-483: the letter model yields no ${f} stroke`);
-  return FAM;
+  return (FAMS[LS.form()] = FAM);
 }
 
 /** a model path (M / C pairs only) scaled by k about (ox, oy) and moved to (dx, dy) */

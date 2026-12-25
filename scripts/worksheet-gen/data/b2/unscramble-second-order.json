@@ -8935,8 +8935,8 @@
    ]
   },
   "s7": {
-   "animal": "pandaa pesee aino / pandaa aino pesee",
-   "thing": "palloa pesee aino / palloa aino pesee",
+   "animal": "pandaa osoittaa aino / pandaa aino osoittaa",
+   "thing": "palloa osoittaa aino / palloa aino osoittaa",
    "animalTypes": [
     "S",
     "S"
@@ -8973,8 +8973,8 @@
    ]
   },
   "s8": {
-   "animal": "pandaa kantaa aino / pandaa aino kantaa",
-   "thing": "palloa kantaa aino / palloa aino kantaa",
+   "animal": "pandaa valokuvaa aino / pandaa aino valokuvaa",
+   "thing": "palloa valokuvaa aino / palloa aino valokuvaa",
    "animalTypes": [
     "S",
     "S"

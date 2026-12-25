@@ -38,7 +38,7 @@ const WORDS = {
   sv: { area: 'Area', perim: 'Omkrets', sq: 'rutor', letter: 'x', units: METRIC },
   da: { area: 'Areal', perim: 'Omkreds', sq: 'tern', letter: 'x', units: METRIC },
   no: { area: 'Areal', perim: 'Omkrets', sq: 'ruter', letter: 'x', units: METRIC },
-  fi: { area: 'Pinta-ala', perim: 'Piiri', sq: 'ruutua', letter: 'x', units: METRIC },
+  fi: { area: 'Pinta-ala', perim: 'Piiri', sq: 'ruutua', letter: '□', units: METRIC },
 };
 
 const LEVELS = {
@@ -77,6 +77,7 @@ const pointIn = (pt, Q) => { let r = false; for (let i = 0, j = Q.length - 1; i 
  *  at an inner corner (the notch of an L-shape) carry their labels outside too, in the notch, but toward their OUTER
  *  ends: at the middle the two labels met in the notch, and inside the figure a notch length read as a repeat of the
  *  side above it (US teacher-reviewer, 2026-11-14). */
+const { emptyBox } = require('../../lib/empty-box.js');
 function edgeLabels(P, texts, attrs) {
   const n = P.length, cross = (i) => { const a = P[(i + n - 1) % n], b = P[i], c = P[(i + 1) % n]; return (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]); };
   const turn = Math.sign(P.reduce((t, _, i) => t + cross(i), 0)), inner = P.map((_, i) => n > 4 && Math.sign(cross(i)) === -turn);
@@ -90,6 +91,8 @@ function edgeLabels(P, texts, attrs) {
     if (pointIn([mx + nx * 2, my + ny * 2], P)) { nx = -nx; ny = -ny; }
     // (the label is centred on its point: beside an upright edge it needs half its own width)
     const off = 11 + Math.abs(nx) * 4.8 * String(texts[i]).length + Math.abs(ny) * 3;
+    // (fi: the unknown side is an empty box, drawn: the letters x and y come in 5.-6. luokka)
+    if (texts[i] === '□') return `<rect x="${f1(mx + nx * 16 - 9)}" y="${f1(my + ny * 16 - 9)}" width="18" height="18" rx="3" data-lcs-side="${i}"${(attrs ? attrs(i) : '').replace(/ fill="([^"]*)"/, ' fill="#FFFFFF" stroke="$1"').replace(/ font-style="[^"]*"/, '')} stroke-width="2.4"/>`;
     return svgText(mx + nx * off, my + ny * off, texts[i], ` data-lcs-side="${i}"${attrs ? attrs(i) : ''}`);
   }).join('');
 }
@@ -255,7 +258,7 @@ function makeAreaPerimeterType({ id, slug, mode, i18n }) {
         });
         items = figs.map((f) => `${f.kind}:${f.sides.join('-')}:${f.unknown.join('')}`);
       }
-      return { bodyHtml: `<div data-ws-content style="flex:1 1 auto;display:flex;flex-direction:column;min-height:0" data-lcs-ap="${mode}|${lv}">${cardGrid({ cards, cols: d.cols, rows: Math.ceil(cards.length / d.cols) })}</div>`, meta: { items } };
+      return { bodyHtml: emptyBox(`<div data-ws-content style="flex:1 1 auto;display:flex;flex-direction:column;min-height:0" data-lcs-ap="${mode}|${lv}">${cardGrid({ cards, cols: d.cols, rows: Math.ceil(cards.length / d.cols) })}</div>`), meta: { items } };
     },
 
     async verify(page) {

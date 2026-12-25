@@ -92,7 +92,7 @@
     },
     "needs": {
       "title": "Mitä kasvi tarvitsee kasvaakseen?",
-      "instruction": "Katso, mitä kukin kasvi saa, ja rengasta jokaiselta riviltä kasvi, joka saa molemmat asiat, joita se tarvitsee kasvaakseen."
+      "instruction": "Kumpi kasvi saa vettä ja valoa? Ympyröi se joka riviltä."
     },
     "cycle": {
       "title": "Siemenestä kasviksi",
@@ -100,7 +100,7 @@
     },
     "eat": {
       "title": "Mitä kasvin osaa syömme?",
-      "instruction": "Katso jokaista ruokaa ja rengasta se kasvin osa, jota syömme."
+      "instruction": "Katso jokaista ruokaa ja ympyröi se kasvin osa, jota syömme."
     },
     "jobs": {
       "title": "Kasvin osat ja mitä ne tekevät",
@@ -108,7 +108,7 @@
     },
     "flower": {
       "title": "Kukan osat",
-      "instruction": "Kirjoita jokaisen numeroidun kukan osan nimi sen viivalle ja vedä yli se sanapankin sana, joka ei ole kukan osa."
+      "instruction": "Kirjoita jokaisen numeroidun kukan osan nimi viivalle. Yliviivaa sanapankista sana, joka ei ole kukan osa."
     }
   }
 }

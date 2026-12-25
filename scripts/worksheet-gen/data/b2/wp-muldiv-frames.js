@@ -505,20 +505,20 @@ const WP_MULDIV = {
     ],
     "frames": {
       "mul": [
-        "{name} tekee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} laittaa ryhmiin yhteensä?",
-        "{name} näkee pöydällä {n1} riviä. Jokaisessa rivissä on {n2} {noun}. Kuinka monta {noun} {name} laskee yhteensä?",
-        "{name} avaa {n1} laatikkoa. Jokaisessa laatikossa on {n2} {noun}. Kuinka monta {noun} laatikoissa on kaikkiaan?",
-        "{name} näkee {n1} riviä. Joka rivissä on {n2} {noun}. Kuinka monta {noun} {name} näkee?"
+        "{name} tekee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} ryhmissä on yhteensä?",
+        "{name} piirtää {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} piirtää yhteensä?",
+        "{name} avaa {n1} laatikkoa. Jokaisessa laatikossa on {n2} {noun}. Kuinka monta {noun} laatikoissa on yhteensä?",
+        "{name} näkee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} näkee yhteensä?"
       ],
       "share": [
         "{name} jakaa {n1} {noun} tasan {n2} kaverille. Kuinka monta {noun} jokainen kaveri saa?",
         "{name} lajittelee {n1} {noun} tasan {n2} laatikkoon. Kuinka monta {noun} jokaiseen laatikkoon tulee?",
-        "{name} asettaa {n1} {noun} {n2} yhtä pitkään riviin. Kuinka monta {noun} jokaisessa rivissä on?"
+        "{name} jakaa {n1} {noun} tasan {n2} ryhmään. Kuinka monta {noun} jokaiseen ryhmään tulee?"
       ],
       "group": [
         "{name} saa {n1} {noun}. {name} laittaa {n2} {noun} jokaiseen pussiin. Kuinka monta pussia {name} tarvitsee?",
-        "Korissa on {n1} {noun}. {name} tekee niistä ryhmiä, joissa on {n2} {noun}. Kuinka monta ryhmää syntyy?",
-        "{name} järjestää {n1} {noun} riveihin. Jokaiseen riviin tulee {n2} {noun}. Kuinka monta riviä {name} saa?"
+        "Pöydällä on {n1} {noun}. {name} tekee niistä ryhmiä. Jokaiseen ryhmään tulee {n2} {noun}. Kuinka monta ryhmää syntyy?",
+        "{name} järjestää {n1} {noun} ryhmiin. Jokaiseen ryhmään tulee {n2} {noun}. Kuinka monta ryhmää {name} saa?"
       ]
     }
   }

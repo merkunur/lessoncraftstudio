@@ -1788,7 +1788,7 @@
   "strings": {
     "base": {
       "title": "Pitkä vokaali aa, uu vai ää: mikä kuuluu sanassa?",
-      "instruction": "Sano jokaisen kuvan nimi ja rengasta se pitkä vokaali, jonka kuulet."
+      "instruction": "Sano jokaisen kuvan nimi. Ympyröi pitkä vokaali, jonka kuulet."
     },
     "sort-two": {
       "title": "Pitkä vokaali: lajittele kuvat, aa vai uu?",
@@ -1808,7 +1808,7 @@
     },
     "text": {
       "title": "Pitkät vokaalit lauseissa: etsi ja laske aa",
-      "instruction": "Lue lauseet, rengasta jokainen aa ja kirjoita ruutuun, montako niitä on kussakin lauseessa."
+      "instruction": "Lue lauseet. Ympyröi jokainen aa. Kirjoita ruutuun, montako niitä on lauseessa."
     }
   }
 }

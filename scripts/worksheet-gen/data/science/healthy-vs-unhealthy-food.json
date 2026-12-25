@@ -14,7 +14,7 @@
         "sv": "Mat vi äter ofta",
         "da": "Sund",
         "no": "Ofte",
-        "fi": "Terveellinen"
+        "fi": "Joka päivä"
       }
     },
     {
@@ -30,7 +30,7 @@
         "sv": "Mat till fest",
         "da": "Usund",
         "no": "Av og til",
-        "fi": "Epäterveellinen"
+        "fi": "Silloin tällöin"
       }
     }
   ],
@@ -59,13 +59,13 @@
       "theme": "At the Supermarket",
       "noun": "milk",
       "bin": "healthy",
-      "retired": ["no"]
+      "retired": ["no", "fi"]
     },
     {
       "theme": "At the Supermarket",
       "noun": "water",
       "bin": "healthy",
-      "retired": ["no"],
+      "retired": ["no", "fi"],
       "picFor": { "sv": ["kitchen tools", "pitcher"] }
     },
     {
@@ -97,7 +97,7 @@
       "theme": "At the Supermarket",
       "noun": "soda",
       "bin": "unhealthy",
-      "retired": ["no"]
+      "retired": ["no", "fi"]
     },
     {
       "theme": "desserts and sweets",

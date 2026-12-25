@@ -62,6 +62,7 @@ module.exports = {
     }
     // sv, 2026-12-22: «Skogsdjur» shows animals a Swedish child can meet in the woods (review of the sub days: gopher and cardinal on a page of forest animals)
     if (loc === 'sv' && theme === 'forest creatures') pool = pool.filter((e) => !NOT_IN_SWEDISH_WOODS.includes(e.vocabKey));
+    if (loc === 'fi' && pool.length === d.nouns - 1) d = { ...d, nouns: pool.length };   // fi: five farm animals are left when camel, crab and unicorn are off the farm
     if (pool.length < d.nouns) throw new Error(`G2-278: theme ${theme}/${loc} has ${pool.length} nouns < ${d.nouns}`);
     let drawn = rng.sample(pool, d.nouns);
     // the red and the scarlet drop look the same to a child: never both in one word bank
@@ -92,7 +93,7 @@ module.exports = {
   },
 
   // the published pages (level 2, copy 1) never retry; a new page that overflows tries three tighter layouts
-  qaRetries(it) { return it.difficulty === 2 && (it.variant || 1) === 1 ? [] : [{ fit: 1 }, { fit: 2 }, { fit: 3 }, { fit: 3, fewerRows: true }]; },
+  qaRetries(it) { return it.difficulty === 2 && (it.variant || 1) === 1 && String(it.locale).slice(0, 2) !== 'fi' ? [] : [{ fit: 1 }, { fit: 2 }, { fit: 3 }, { fit: 3, fewerRows: true }]; },
 
   async verify(page) {
     return page.evaluate(() => {

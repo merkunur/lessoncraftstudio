@@ -133,7 +133,7 @@ module.exports = {
    *  the pillow as a bag of chips; onion, garlic, lemon and popcorn have two senses on the one-sense faces). It is never
    *  drawn: the pool and its shuffle are unchanged and a retired item is SKIPPED (or drawn again), so a page that never
    *  held one keeps every draw it shipped with, and the faces that do not name it keep theirs. */
-  _retiredHere(it) { return Array.isArray(it.retiredIn) && it.retiredIn.includes(this.id); },
+  _retiredHere(it, loc) { return Array.isArray(it.retiredIn) && (it.retiredIn.includes(this.id) || it.retiredIn.includes(this.id + ":" + loc)); },   // "TYPE" = every language, "TYPE:loc" = one (as K-357)
   /** The most items of one sense a face page takes: `d.senseMax` (a face config, e.g. G1-357 / G1-358 `{smell:1}` —
    *  2026-11-23, onion + garlic retired leave smell the flower family alone, one a page), else none. A config, never
    *  inferred from the pool, so a pool that cannot fill what the config asks still REFUSES. */
@@ -179,8 +179,8 @@ module.exports = {
       if (!pool.length) throw new Error(`K-355 ${loc} ${s}: no admitted item left after the family fence (pool ${d.pool}; refuse)`);
       if ((perSense[s] || 0) + 1 > d.maxPerSense) throw new Error(`K-355: more than maxPerSense ${d.maxPerSense} items of ${s}`);
       let it = rng.pick(pool);
-      for (let g = 0; g < 200 && this._retiredHere(it); g++) it = rng.pick(pool);
-      if (this._retiredHere(it)) { const live = pool.filter((x) => !this._retiredHere(x)); if (!live.length) throw new Error(`K-355 ${loc} ${s}: no unretired item left (refuse)`); it = rng.pick(live); }
+      for (let g = 0; g < 200 && this._retiredHere(it, loc); g++) it = rng.pick(pool);
+      if (this._retiredHere(it, loc)) { const live = pool.filter((x) => !this._retiredHere(x, loc)); if (!live.length) throw new Error(`K-355 ${loc} ${s}: no unretired item left (refuse)`); it = rng.pick(live); }
       usedNouns.add(it.noun);
       const f = this._familyOf(global, it.noun);
       if (f !== null) usedFamilies.add(f);
@@ -247,7 +247,7 @@ module.exports = {
     const out = [];
     for (const it of cands) {
       if (out.length === n) break;
-      if (this._retiredHere(it)) continue;
+      if (this._retiredHere(it, loc)) continue;
       const f = this._familyOf(global, it.noun);
       if (f !== null && state.families.has(f)) continue;
       out.push(it);
@@ -364,7 +364,7 @@ module.exports = {
     // an intruder never starves a sense still to come as a majority row (2026-11-23 D-2 round 2: lemon + popcorn retired
     // leave taste 7 items, two taste rows need 6); a sense that can spare one is tried as shipped, so a page this never
     // touched keeps every draw
-    const left = (x) => { const keys = new Set(); for (const it of this._itemsFor(global, block, x, d.pool, loc)) { if (this._retiredHere(it) || state.nouns.has(it.noun)) continue; const f = this._familyOf(global, it.noun); if (f !== null && state.families.has(f)) continue; keys.add(f === null ? 'n:' + it.noun : 'f:' + f); } return keys.size; };
+    const left = (x) => { const keys = new Set(); for (const it of this._itemsFor(global, block, x, d.pool, loc)) { if (this._retiredHere(it, loc) || state.nouns.has(it.noun)) continue; const f = this._familyOf(global, it.noun); if (f !== null && state.families.has(f)) continue; keys.add(f === null ? 'n:' + it.noun : 'f:' + f); } return keys.size; };
     rowSenses.forEach((s, ri) => {
       const majority = this._sampleSense(global, block, s, d.items - 1, d.pool, loc, rng, state, 'odd majority');
       const others = rng.shuffle(SENSES.filter((x) => x !== s && (oddPer[x] || 0) < d.maxPerSense));

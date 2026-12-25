@@ -95,7 +95,7 @@ const { bank: b4Bank } = require('../../lib/b4-common.js');
 // a portrait that a teacher could not tell from a man (the librarian: short hair, glasses, jacket) stands beside a girl's name:
 // Norwegian pages show the girl with pigtails there (2026-12-23); the other languages keep the bank's portrait
 const GIRL_FACE = { librarian: { theme: 'toys', noun: 'baby_girl' } };
-const LOCAL_FACES = { no: GIRL_FACE, sv: GIRL_FACE, fr: GIRL_FACE, de: GIRL_FACE, en: GIRL_FACE };
+const LOCAL_FACES = { no: GIRL_FACE, sv: GIRL_FACE, fr: GIRL_FACE, de: GIRL_FACE, en: GIRL_FACE, fi: GIRL_FACE };
 const loadBank = (key, loc) => {
   const b = b4Bank(key, loc), swap = LOCAL_FACES[loc];
   return swap ? { ...b, people: b.people.map((p) => (swap[p.key] ? { ...p, pic: swap[p.key] } : p)) } : b;

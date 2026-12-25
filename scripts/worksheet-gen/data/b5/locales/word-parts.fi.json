@@ -366,7 +366,7 @@
           "slot": "noun-person"
         },
         {
-          "word": "pölyimuri",
+          "word": "pölynimuri",
           "kind": "compound",
           "slot": "noun-thing"
         }
@@ -1130,7 +1130,7 @@
   },
   "strings": {
     "base": {
-      "title": "Kantasana: lajittele sanat vartalon mukaan",
+      "title": "Kantasana: lajittele sanat kantasanan mukaan",
       "instruction": "Lue jokainen ylhäällä oleva sana ja kirjoita se sen muurin riville, jonka kivessä on sanan kantasana."
     },
     "picture-family": {
@@ -1139,7 +1139,7 @@
     },
     "root-word": {
       "title": "Etsi kantasana",
-      "instruction": "Rengasta osa, joka on kaikissa kolmessa sanassa, ja kirjoita kantasana tyhjään kiveen."
+      "instruction": "Ympyröi osa, joka on kaikissa kolmessa sanassa. Kirjoita kantasana tyhjään kiveen."
     },
     "who-does-it": {
       "title": "Kuka tekee? Tekijää tarkoittava sana",

@@ -1,7 +1,7 @@
 {
   "strings": {
     "base": {
-      "title": "Jäljennä kuvat esikoulussa: puutarhan polku ovelle asti",
+      "title": "Jäljennä kuva: puutarhan polku ovelle asti",
       "printTitle": "Polku ovelle",
       "instruction": "Jäljennä kaikki katkoviivat, niin puutarha valmistuu: aurinko, pilvi, talo, puu, perhonen, tulppaanit, pupu ja polku."
     },
@@ -41,7 +41,7 @@
       "instruction": "Jäljennä koko piknikkuva. Väritä se sitten haluamillasi väreillä."
     },
     "where-to-start": {
-      "title": "Hienomotoriikka esikouluun: mistä aloitan? Kuvat portailla",
+      "title": "Hienomotoriikka esiopetukseen: mistä aloitan? Kuvat portailla",
       "printTitle": "Mistä aloitan?",
       "instruction": "Aloita jokaisesta pisteestä ja seuraa nuolta. Kulje portaita alas kuva kerrallaan."
     },

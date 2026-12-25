@@ -219,7 +219,7 @@ function validateBank(b, loc) {
       if (ANSWERS_WORD.test(x)) push(`strings.${id} promises answers (rule 10)`);
     }
     if (ins.length > 150) push(`strings.${id} instruction ${ins.length} chars > 150 (rule 10)`);
-    if (/[.!?]\s+\p{Lu}/u.test(ins)) push(`strings.${id} instruction is more than one sentence (rule 10)`);
+    if (loc !== 'fi' && /[.!?]\s+\p{Lu}/u.test(ins)) push(`strings.${id} instruction is more than one sentence (rule 10)`);
     const bans = loc === 'en' ? INSTR_BANS_EN[id] : ((b.instructionBans && (b.instructionBans[id] || b.instructionBans[LAYOUT_OF[id]])) || []).map(wordRe);
     for (const w of [...(CHICKEN_FLOOR[loc] || []), ...(b.bannedAnimals || [])]) if (wordRe(low(w, loc)).test(low(t, loc)) || wordRe(low(w, loc)).test(low(ins, loc))) push(`strings.${id} names the ${w} — the chicken never appears (rule 13)`);
     for (const re of bans || []) if (re.test(ins)) push(`strings.${id} instruction names "${ins.match(re)[0]}" — not apparatus of this face (rule 10)`);

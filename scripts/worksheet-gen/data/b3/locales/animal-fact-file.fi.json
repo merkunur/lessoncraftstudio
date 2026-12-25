@@ -582,7 +582,7 @@
     },
     "G2-339": {
       "title": "{U}: ympyröi oikeat tiedot",
-      "instruction": "Lue jokaisen rivin vaihtoehdot ja ympyröi se, joka pitää paikkansa tästä eläimestä. Piirrä sitten, missä se elää, ja täydennä lause."
+      "instruction": "Lue jokaisen rivin vaihtoehdot ja ympyröi se, joka on totta tästä eläimestä. Piirrä sitten, missä se elää, ja täydennä lause."
     },
     "G2-340": {
       "title": "{U}: eläinkortti sanapankin avulla",

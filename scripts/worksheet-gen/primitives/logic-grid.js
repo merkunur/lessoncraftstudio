@@ -65,7 +65,7 @@ function mark(kind, x, y, size, extra) {
   const s = size / 32;
   const off = -30 * s;
   return el('g', { transform: `translate(${(x + off).toFixed(2)} ${(y + off).toFixed(2)}) scale(${s.toFixed(4)})`, ...(extra || {}) },
-    el('path', { d: kind === 'yes' ? TICK : CROSS, fill: 'none', stroke: kind === 'yes' ? T.teal : T.coral, 'stroke-width': 4 / s, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+    el('path', { d: kind === 'yes' ? require('../lib/yes-mark.js').yesMark(TICK, 60) : require('../lib/yes-mark.js').noMark(CROSS, 60), fill: 'none', stroke: kind === 'yes' ? T.teal : T.coral, 'stroke-width': 4 / s, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
 }
 
 function logicGrid({ rows, cols, cell = 60, headW = 124, hdrH = 64, namePx = 22, picPx = 56, mode = 'blank', solved = null, puzzle = 0 }) {

@@ -300,6 +300,7 @@ const TYPE = {
       if (meet[0] !== a.lives[0]) continue;   // primary habitat only (see pageOracle)
       if (a.coastal && tiles.includes('ocean')) continue;
       if (a.notWithWindow.some((t) => tiles.includes(t))) continue;
+      if (((bankLoc.notWithWindow || {})[a.key] || []).some((t) => tiles.includes(t))) continue;   // a locale's own second home (fi: the Saimaa ringed seal lives in a lake)
       if (pole === 'arctic' && a.lives.includes('polar-antarctic')) continue;
       if (pole === 'antarctic' && a.lives.includes('polar-arctic')) continue;
       if (bankLoc.rainforestRegion && meet[0] === 'rainforest' && a.region !== bankLoc.rainforestRegion) continue;
@@ -314,6 +315,8 @@ const TYPE = {
     const set = this._setOf(bankLoc, loc);
     const nWin = Math.min(d.windows, set.length);
     if (nWin < 2) throw new Error(`${ID}: ${loc} set holds ${set.length} window(s) (< 2; refuse)`);
+    // a locale that leaves out an animal with two homes prints one animal fewer (fi: the beaver beside lake AND forest)
+    if (bankLoc.animalsMax && d.animals > bankLoc.animalsMax && nWin === set.length) d = { ...d, animals: bankLoc.animalsMax };
     const [lo, hi] = d.perWindow;
     for (let t = 0; t < TRIES; t++) {
       // (1) windows

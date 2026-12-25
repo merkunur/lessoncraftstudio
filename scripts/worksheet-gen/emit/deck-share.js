@@ -43,7 +43,7 @@ function buildShareRow({ locale, title }) {
   }
   return [
     '<div class="lcs-deck-share" style="display:flex;justify-content:flex-end;gap:8px;max-width:880px;margin:0 auto;padding:10px 16px 0">',
-    X.buildShareAffordance({ locale, title }),
+    X.buildShareAffordance({ locale, title }).replace('<span>Email</span>', locale === 'fi' ? '<span>Sähköposti</span>' : '<span>Email</span>'),   // (2026-12-25) the only English word of a Finnish page
     X.buildEmbedAffordance({ locale, title }),
     '</div>',
   ].join('\n');

@@ -108,7 +108,7 @@
       "id": "giraffe-neck",
       "noun": "giraffe",
       "form": "sg",
-      "text": "Pitkällä kaulallaan {gap} syö lehtiä.",
+      "text": "Pitkällä kaulallaan {gap} yltää puun lehtiin.",
       "fits": [
         "giraffe"
       ],
@@ -798,16 +798,16 @@
   ],
   "strings": {
     "base": {
-      "title": "Täydennä lauseet",
-      "instruction": "Katso kuvaa. Etsi lauseeseen sopiva sana sanapankista ja kirjoita se laatikkoon."
+      "title": "Täydennä virkkeet",
+      "instruction": "Katso kuvaa. Etsi virkkeeseen sopiva sana sanapankista ja kirjoita se laatikkoon."
     },
     "letters": {
-      "title": "Täydennä lause kirjainruutuihin",
+      "title": "Täydennä virke kirjainruutuihin",
       "instruction": "Katso kuvaa. Kirjoita puuttuva sana ruutuihin: yksi kirjain ruutuun."
     },
     "choice": {
-      "title": "Valitse oikea sana lauseeseen",
-      "instruction": "Katso kuvaa ja lue lause. Ympyröi sopiva sana ja kirjoita se laatikkoon."
+      "title": "Valitse oikea sana virkkeeseen",
+      "instruction": "Katso kuvaa ja lue virke. Ympyröi sopiva sana ja kirjoita se laatikkoon."
     },
     "plural": {
       "title": "Täydennä lause monikossa",
@@ -818,8 +818,8 @@
       "instruction": "Lue koko tarina. Kolme kuvaa näyttää puuttuvat sanat. Kirjoita jokainen sana sanapankista omaan laatikkoonsa."
     },
     "match": {
-      "title": "Yhdistä lause kuvaan",
-      "instruction": "Lue jokainen lause. Mikä kuva täydentää aukon? Piirrä viiva lauseesta siihen kuvaan."
+      "title": "Yhdistä virke kuvaan",
+      "instruction": "Lue jokainen virke. Mikä kuva sopii aukkoon? Piirrä viiva virkkeestä siihen kuvaan."
     }
   },
   "refuse": {

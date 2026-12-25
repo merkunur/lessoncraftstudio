@@ -803,19 +803,19 @@
  "fi": {
   "K-388": {
    "title": "Päivän sana: {UNIT}",
-   "instruction": "Lue sana. Jäljennä se, kirjoita se ja käytä sitä lauseissa."
+   "instruction": "Lue sana. Jäljennä se, kirjoita se ja käytä sitä virkkeissä."
   },
   "K-389": {
-   "title": "Tuttu sana lauseissa: {UNIT}",
-   "instruction": "Lue jokainen lause. Kirjoita sana ”{UNIT}” viivalle."
+   "title": "Tuttu sana virkkeissä: {UNIT}",
+   "instruction": "Lue jokainen virke. Kirjoita sana ”{UNIT}” viivalle."
   },
   "K-390": {
-   "title": "Lause, jossa on sana {UNIT}",
-   "instruction": "Harjoittele yhtä lausetta vaihe vaiheelta."
+   "title": "Virke, jossa on sana {UNIT}",
+   "instruction": "Harjoittele yhtä virkettä vaihe vaiheelta."
   },
   "K-391": {
-   "title": "Jäljennä lauseet: {UNIT}",
-   "instruction": "Jäljennä jokainen lause. Kirjoita se sitten alla olevalle viivalle."
+   "title": "Jäljennä virkkeet: {UNIT}",
+   "instruction": "Jäljennä jokainen virke. Kirjoita se sitten alla olevalle viivalle."
   },
   "K-392": {
    "title": "Etsi sana: {UNIT}",
@@ -825,19 +825,19 @@
    "read": "Lue sana",
    "trace": "Jäljennä sana",
    "write": "Kirjoita sana",
-   "complete": "Kirjoita sana jokaiseen lauseeseen",
-   "own": "Kirjoita oma lause",
-   "readSentence": "Lue lause",
-   "completeSentence": "Täydennä lause",
-   "traceSentence": "Jäljennä lause",
+   "complete": "Kirjoita sana jokaiseen virkkeeseen",
+   "own": "Kirjoita oma virke",
+   "readSentence": "Lue virke",
+   "completeSentence": "Täydennä virke",
+   "traceSentence": "Jäljennä virke",
    "circle": "Ympyröi sana",
-   "writeSentence": "Kirjoita lause",
+   "writeSentence": "Kirjoita virke",
    "count": "Montako?",
-   "capital": "Lause alkaa isolla alkukirjaimella.",
+   "capital": "Virke alkaa isolla alkukirjaimella.",
    "colRead": "Lue",
    "colTrace": "Jäljennä",
    "colWrite": "Kirjoita",
-   "draw": "Piirrä, mitä lauseessa sanotaan",
+   "draw": "Piirrä, mitä virkkeessä sanotaan",
    "glue": "Liimaa kirjaimet oikeaan järjestykseen",
    "cut": "Leikkaa kirjaimet irti",
    "rainbow": "Jäljennä jokainen sana kolme kertaa, kerran kullakin värillä",
@@ -845,15 +845,15 @@
   },
   "K-433": {
    "title": "Lue, jäljennä, kirjoita: {UNIT}",
-   "instruction": "Lue sana. Jäljennä se. Kirjoita se. Kirjoita se sitten jokaiseen lauseeseen."
+   "instruction": "Lue sana. Jäljennä se. Kirjoita se. Kirjoita se sitten jokaiseen virkkeeseen."
   },
   "K-434": {
-   "title": "Jäljennä sana ja lause: {UNIT}",
-   "instruction": "Jäljennä sana. Jäljennä sitten lause jokaisella rivillä."
+   "title": "Jäljennä sana ja virke: {UNIT}",
+   "instruction": "Jäljennä sana. Jäljennä sitten virke jokaisella rivillä."
   },
   "K-435": {
    "title": "Lue ja piirrä: {UNIT}",
-   "instruction": "Lue lause. Jäljennä se. Piirrä sitten, mitä lauseessa sanotaan."
+   "instruction": "Lue virke. Jäljennä se. Piirrä sitten, mitä virkkeessä sanotaan."
   },
   "K-436": {
    "title": "Etsi ja laske: {UNIT}",

@@ -90,7 +90,7 @@ module.exports = {
     const img = (e, t) => `<img class="ws-icon" src="${fileUri(e.theme, e.noun)}" alt=""${t || ''} style="width:${d.px}px;height:${d.px}px;flex:0 0 auto">`;
     const html = order.map((c, ci) => `<div class="ws-card-stage" style="flex-direction:column;justify-content:center;align-items:center;padding:0;gap:0;min-width:0" data-ws-content data-lcs-first="1" data-lcs-same="${c.same ? 1 : 0}" data-lcs-letter-a="${c.a.letter}" data-lcs-letter-b="${c.b.letter}" data-lcs-word-a="${c.a.word}" data-lcs-word-b="${c.b.word}">` +
       `<div style="display:flex;align-items:center;gap:${Math.round(d.px * 0.35)}px;flex:0 0 auto">${img(c.a, KS.tap(2 * ci))}${img(c.b, KS.tap(2 * ci + 1))}</div>` +
-      `<div class="ws-choices" style="gap:14px;padding-top:8px">${chip('yes', c.same, 'M14 27 l9 9 l17 -18')}${chip('no', !c.same, 'M16 16 l20 20 M36 16 l-20 20')}</div></div>`);
+      `<div class="ws-choices" style="gap:14px;padding-top:8px">${chip('yes', c.same, require('../../lib/yes-mark.js').yesMark('M14 27 l9 9 l17 -18', 52))}${chip('no', !c.same, require('../../lib/yes-mark.js').noMark('M16 16 l20 20 M36 16 l-20 20', 52))}</div></div>`);
     return {
       bodyHtml: cardGrid({ cards: html, cols: 2, rows: Math.ceil(html.length / 2), numbered: true }),
       meta: { pairs: order.map((c) => `${c.a.word}/${c.b.word} ${c.same ? 'same' : 'different'}`), answers: order.map((c) => (c.same ? 'yes' : 'no')) },

@@ -26,7 +26,7 @@ function group(theme, noun, n, rng, opts) {
 
 /** n icons in rows; the LAST k get a coral cross-out X overlay. */
 /** the coral cross can hardly be seen on the yellow and orange faces: a dark one there (nl no sv fr en de, 2026-12-23; every other language keeps its pages until its own round) */
-const crossInkFor = (theme, loc) => (theme === 'emotions' && ['nl', 'no', 'sv', 'fr', 'en', 'de'].includes(String(loc).slice(0, 2)) ? '#3A3530' : undefined);
+const crossInkFor = (theme, loc) => (theme === 'emotions' && ['nl', 'no', 'sv', 'fr', 'en', 'de', 'fi'].includes(String(loc).slice(0, 2)) ? '#3A3530' : undefined);
 function crossoutGroup(theme, noun, n, k, rng, opts) {
   const o = opts || {};   // additive (2026-11-01, addsub-more.js): a shorter stage; the defaults are the published size
   const fit = fitIcons({ n, stageW: o.w || 360, stageH: o.h || 110, maxPx: o.maxPx || 50, gapX: 6, gapY: 5 });

@@ -117,6 +117,9 @@ function unheardMap() {
 /** the letter L is not heard in item's word where the page looks: at the start ('initial') or inside ('inner') */
 function deafListed(item, L, where) {
   if (_uRead || !item || !item.word) return false;
+  // fi (2026-12-24): nk and ng are the sound [ŋ] (äng-äänne): sänky, penkki, enkeli hold no n-sound a child hears; for N, K and G
+  // such a word stands only where it begins with the letter itself (two words joined, sateen + kaari, keep their n)
+  if (_uLoc === 'fi' && 'nkg'.includes(L) && /n[kg]/i.test(item.word) && !/^(sateenkaari|kanankoipi|riikinkukko|sudenkorento|kaivinkone)$/i.test(item.word) && !beginsWithLetter(item, L)) return true;
   const m = ((unheardMap()[_uLoc] || {})[L] || {})[item.word];
   return m === 'all' || (m === 'initial' && where === 'initial');
 }

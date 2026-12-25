@@ -8094,9 +8094,9 @@
       "lc": 13
     },
     "fi": {
-      "syl": 4,
-      "pat": "CVCVCVCCVV",
-      "lc": 11
+      "syl": 2,
+      "pat": "CVVCV",
+      "lc": 5
     }
   },
   "box": {
@@ -17038,9 +17038,9 @@
       "lc": 13
     },
     "fi": {
-      "syl": 5,
-      "pat": "CVCCVCVCCVCV",
-      "lc": 13
+      "syl": 6,
+      "pat": "CVCVCCVCCVCVVCCV",
+      "lc": 16
     }
   },
   "cookie-sheet": {
@@ -29292,9 +29292,9 @@
       "lc": 9
     },
     "fi": {
-      "syl": 6,
-      "pat": "CVCCVCVCCVCVCV",
-      "lc": 14
+      "syl": 4,
+      "pat": "CVCCVCVCCV",
+      "lc": 10
     }
   },
   "gorilla": {
@@ -29412,8 +29412,8 @@
     },
     "fi": {
       "syl": 6,
-      "pat": "VCVVCCVCVCCVCCV",
-      "lc": 15
+      "pat": "CVCCVCCVCVVCCVCCV",
+      "lc": 17
     }
   },
   "grapefruit": {
@@ -32995,9 +32995,9 @@
       "lc": 14
     },
     "fi": {
-      "syl": 5,
-      "pat": "CVCVVCVCVCCV",
-      "lc": 13
+      "syl": 6,
+      "pat": "CVCVCVCCVCCVCV",
+      "lc": 14
     }
   },
   "hospital-gown": {
@@ -61803,8 +61803,8 @@
     },
     "fi": {
       "syl": 3,
-      "pat": "CVCCVCVC",
-      "lc": 9
+      "pat": "CVCCVCV",
+      "lc": 8
     }
   },
   "sneakers": {
@@ -61989,7 +61989,7 @@
     },
     "fi": {
       "syl": 5,
-      "pat": "CCVCCCVCVCVCV",
+      "pat": "CVCVCCVCCVCCV",
       "lc": 13
     }
   },
@@ -62055,8 +62055,8 @@
     },
     "fi": {
       "syl": 4,
-      "pat": "CVCVCVCVC",
-      "lc": 10
+      "pat": "CVCCVCVVCCVVC",
+      "lc": 13
     }
   },
   "snow-globe": {
@@ -62119,9 +62119,9 @@
       "lc": 7
     },
     "fi": {
-      "syl": 4,
-      "pat": "CVCVCVCCV",
-      "lc": 9
+      "syl": 6,
+      "pat": "CVCVCVCVCVCCV",
+      "lc": 13
     }
   },
   "snow-shovel": {
@@ -62184,9 +62184,9 @@
       "lc": 8
     },
     "fi": {
-      "syl": 4,
-      "pat": "CVCVCVCV",
-      "lc": 8
+      "syl": 5,
+      "pat": "CVCVCVCVV",
+      "lc": 9
     }
   },
   "snowboarding": {
@@ -75766,9 +75766,9 @@
       "lc": 6
     },
     "fi": {
-      "syl": 2,
-      "pat": "CVCCVV",
-      "lc": 6
+      "syl": 3,
+      "pat": "CCVCCVV",
+      "lc": 7
     }
   },
   "mother": {

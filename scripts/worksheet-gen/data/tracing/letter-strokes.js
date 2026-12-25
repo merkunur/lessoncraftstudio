@@ -287,7 +287,35 @@ const NEW_GLYPHS = {
  * ------------------------------------------------------------------ */
 const _cache = new Map();
 
+/**
+ * Finnish letters (fi-defects, 2026-12-24): the national model in force since 1 August 2016 (Opetushallitus, drawn by Jarno
+ * Lukkarila; the whole alphabet is shown in Yle 7-959939): l ends in a hook that tells it from the digit 1, q and z / Z carry
+ * a crossbar, y is a u with the tail of the g, I is one stroke and J has no bar on top. Every other letter as in the table.
+ * The language is that of the page being built (lib/colour-art.js); outside a page the table's own letters answer.
+ * The tail of g, j, p, q and y goes 20 units below the line (12 in the table): on a small writing line the tail of y ran
+ * into its bowl (fi-lit-1's measure, for every Finnish page since 2026-12-25).
+ */
+const FI_DEEP = 1.7, FI_TAILS = 'gjpqy';
+const deep = (strokes) => strokes.map((pts) => pts.map((p) => ({ ...p, y: p.y > METRICS.base ? Math.round((METRICS.base + (p.y - METRICS.base) * FI_DEEP) * 100) / 100 : p.y })));
+/** the lowest unit a lane must hold for this text: the table's descender line, or the deeper Finnish tail */
+const lowestOf = (text) => (form() === 'fi' && [...String(text)].some((c) => FI_TAILS.includes(c)) ? METRICS.base + (METRICS.desc - METRICS.base) * FI_DEEP : METRICS.desc);
+const FI_GLYPHS = {
+  g: deep(CORE.GLYPHS.g),
+  j: deep(CORE.GLYPHS.j),
+  p: deep(CORE.GLYPHS.p),
+  l: [pl(46, 14, 46, 24, 46, 34, 46, 44, 46, 54, 46, 64, 46, 74, 46.6, 77.6, 48.4, 81, 52, 83.4, 56, 84, 59.6, 83, 63, 81)],
+  q: deep(CORE.GLYPHS.q.concat([line(60, 90, 77, 90, 2)])),
+  y: deep([CORE.GLYPHS.u[0], CORE.GLYPHS.g[1].map((p) => ({ x: p.x + 2, y: p.y }))]),
+  z: CORE.GLYPHS.z.concat([line(40, 64, 60, 64, 2)]),
+  Z: CORE.GLYPHS.Z.concat([line(39, 50, 61, 50, 2)]),
+  I: [CORE.GLYPHS.I[1]],
+  J: [CORE.GLYPHS.J[1]],
+};
+/** 'fi' while a Finnish page is built, else '' */
+const form = () => (String((require('../../lib/colour-art.js').ctxNow() || {}).loc || '') === 'fi' ? 'fi' : '');
+
 function rawStrokes(ch) {
+  if (FI_GLYPHS[ch] && form() === 'fi') return FI_GLYPHS[ch];
   if (NEW_GLYPHS[ch]) return NEW_GLYPHS[ch];
   if (CORE.GLYPHS[ch]) return CORE.GLYPHS[ch];
   const comp = COMPOSED[ch];
@@ -318,7 +346,8 @@ function rawStrokes(ch) {
  * @returns {{ ch, strokes: Array<{d, angle}>, ink: {x0,x1,y0,y1}, adv: number }}
  */
 function glyphFor(ch) {
-  if (_cache.has(ch)) return _cache.get(ch);
+  const key = FI_GLYPHS[ch] ? ch + form() : ch;
+  if (_cache.has(key)) return _cache.get(key);
   const raw = rawStrokes(ch);
   // a stroke-less glyph (space) is a pure advance: 34 units, no ink
   const ink = raw.length ? inkBBox(raw) : { x0: 0, x1: 20, y0: METRICS.base, y1: METRICS.base };
@@ -332,7 +361,7 @@ function glyphFor(ch) {
     // the ink below the baseline: a descender that hooks LEFT of the letter's body (j) is laid out by its body (textGlyphs)
     hook: hookOf(raw),
   };
-  _cache.set(ch, g);
+  _cache.set(key, g);
   return g;
 }
 
@@ -387,17 +416,18 @@ function textGlyphs(text) {
 /** the right edge of a glyph's ink below the baseline (any descender), for the next letter's hook */
 const _low = new Map();
 function lowOf(g) {
-  if (_low.has(g.ch)) return _low.get(g.ch);
+  const key = FI_GLYPHS[g.ch] ? g.ch + form() : g.ch;
+  if (_low.has(key)) return _low.get(key);
   const pts = [];
   for (const s of rawStrokes(g.ch)) for (const p of s) if (p.y > METRICS.base + 1) pts.push(p);
   const r = pts.length ? { lowX1: bboxOf(pts).x1 } : null;
-  _low.set(g.ch, r);
+  _low.set(key, r);
   return r;
 }
 
 module.exports = {
   METRICS, BOX, SIDEBEARING, MIN_INK,
-  COMPOSED, NEW_GLYPHS,
+  COMPOSED, NEW_GLYPHS, FI_GLYPHS, form, lowestOf,
   glyphFor, textGlyphs, splinePath, angleOf, inkBBox, bboxOf, isTittle,
   CORE_GLYPHS: CORE.GLYPHS,
 };

@@ -986,10 +986,6 @@
       "at": "2026-11-30",
       "why": "a plain box: «laatikko» breaks paketti–raketti (REVIEW-1)"
     },
-    "body parts/thumb": {
-      "at": "2026-11-30",
-      "why": "a thumbs-up hand: «käsi» breaks peukalo–talo (picture refusals)"
-    },
     "kitchen tools/colander": {
       "at": "2026-11-30",
       "why": "the colander is a «lävikkö»: kynttilä–siivilä breaks (REVIEW-2)"
@@ -1030,21 +1026,9 @@
       "at": "2026-11-30",
       "why": "«gekko»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
     },
-    "zoo animals/cheetah": {
-      "at": "2026-11-30",
-      "why": "«gepardi»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
-    },
-    "pets/goldfish": {
-      "at": "2026-11-30",
-      "why": "«kultakala»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
-    },
     "breakfast/juice": {
       "at": "2026-11-30",
       "why": "«mehu» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
-    },
-    "body parts/nail": {
-      "at": "2026-11-30",
-      "why": "«kynsi» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
     },
     "At the Supermarket/peas": {
       "at": "2026-11-30",
@@ -1065,6 +1049,10 @@
     "flowers/clover": {
       "at": "2026-11-30",
       "why": "«apila» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "farm animals/calf": {
+      "at": "2026-12-25",
+      "why": "the calf reads as a cow («lehmä»): it is never on a rhyming card"
     }
   }
 }

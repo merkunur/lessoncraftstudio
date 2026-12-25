@@ -240,7 +240,7 @@ const HABITATS = {
     rabbit: { theme: 'animals', noun: 'rabbit' }, ant: { theme: 'forest creatures', noun: 'ant' }, beaver: { theme: 'forest creatures', noun: 'beaver' },
   },
   // the bird of the homes and needs pages where the shared drawing (a blue bird) is no bird of the country: sv the robin (rödhake)
-  HOME_PICS_BY_LOCALE: { sv: { bird: { theme: 'spring', noun: 'robin' } }, nl: { bird: { theme: 'spring', noun: 'robin' } }, no: { bird: { theme: 'spring', noun: 'robin' } }, fr: { bird: { theme: 'spring', noun: 'robin' } }, de: { bird: { theme: 'spring', noun: 'robin' } } },
+  HOME_PICS_BY_LOCALE: { sv: { bird: { theme: 'spring', noun: 'robin' } }, nl: { bird: { theme: 'spring', noun: 'robin' } }, no: { bird: { theme: 'spring', noun: 'robin' } }, fr: { bird: { theme: 'spring', noun: 'robin' } }, de: { bird: { theme: 'spring', noun: 'robin' } }, fi: { bird: { theme: 'spring', noun: 'robin' } } },
   HOMES_REFUSED: ['cave', 'tree-hole', 'birdhouse', 'igloo', 'kennel', 'hutch', 'den'],
   ADAPT: [
     { key: 'camel-hump', trueOf: ['camel'] }, { key: 'giraffe-neck', trueOf: ['giraffe'], answers: [], why: 'both giraffe pictures are CALVES with a short neck' }, { key: 'elephant-trunk', trueOf: ['elephant'] },

@@ -49,7 +49,7 @@ module.exports = {
       `<div style="font:600 ${d.n > 3 ? 19 : 22}px/1.5 'Nunito',sans-serif;color:${T.ink}">${esc(p.text)}</div></div>`;
     const rows = items.map((it, i) => `<div data-lcs-tf-item="${i + 1}" data-lcs-right="${it.right ? 1 : 0}" style="display:flex;align-items:center;gap:14px;padding:6px 14px;border-radius:14px;background:${T.cream}">` +
       `<div style="flex:1;min-width:0"><div style="font:700 19px/1.3 'Nunito',sans-serif;color:${T.ink}">${i + 1}. ${esc(it.q)}</div><div style="font:700 21px/1.3 'Baloo 2',cursive;color:${T.teal};margin-left:22px">${esc(it.a)}</div></div>` +
-      `<span class="ws-choices" style="display:inline-flex;gap:10px;flex:0 0 auto">${chip(TICK, it.right)}${chip(CROSS, !it.right)}</span></div>`);
+      `<span class="ws-choices" style="display:inline-flex;gap:10px;flex:0 0 auto">${chip(require('../../lib/yes-mark.js').yesMark(TICK, 24), it.right)}${chip(require('../../lib/yes-mark.js').noMark(CROSS, 24), !it.right)}</span></div>`);
     return {
       bodyHtml: `<div data-ws-content data-lcs-true-false style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:10px;min-height:0">${passage}${rows.join('')}</div>`,
       meta: { passage: p.id, items: items.map((it) => `${it.q} → ${it.a} ${it.right ? '✓' : '✗'}`) },

@@ -244,6 +244,8 @@ const RHYME_WORD_OK = {
 };
 
 /* ------------------------------------------------------------------ bank */
+// i and o stand in two syllables after a consonant (Kielitoimisto: kol-mi-o, sol-mi-o); the word list leaves such words out
+const FI_HAND = { kolmio: { split: ['kol', 'mi', 'o'] }, solmio: { split: ['sol', 'mi', 'o'] } };
 function validateBank(bank, loc, opts = {}) {
   const f = [];
   const notes = [];
@@ -292,11 +294,11 @@ function validateBank(bank, loc, opts = {}) {
     if (!c.id || byId.has(c.id)) push(tag('missing or duplicate id')); byId.set(c.id, c);
     if (typeof c.rime !== 'string' || !c.rime.startsWith('-') || c.rime.length < 2) push(tag(`rime "${c.rime}" must be "-<letters>"`));
     if (typeof c.sound !== 'string' || !c.sound) push(tag('sound (IPA) missing'));
-    const rs = `${c.rime}|${c.sound}`;
+    const rs = `${c.rime}|${c.sound}` + (loc === 'fi' && c.syl ? `|${c.syl}` : '');   // fi: kukka / sukka and haarukka / simpukka are two classes (the number of syllables)
     if (rimeSound.has(rs)) push(tag(`shares rime + sound with class ${rimeSound.get(rs)}`)); rimeSound.set(rs, c.id);          // rule 3
     if (!(c.cap >= 3)) push(tag(`cap ${c.cap} < 3`));                                                                          // rule 4
     const members = Array.isArray(c.members) ? c.members : [];
-    if (members.length < 2) push(tag(`${members.length} members < 2`));                                                     // rule 4
+    if (members.length < 2 && !(loc === 'fi' && c.solo === true && members.length === 1 && (c.extra || []).length)) push(tag(`${members.length} members < 2`));                                                     // rule 4
     if (members.length > c.cap) push(tag(`${members.length} members > cap ${c.cap}`));
     const wordsInClass = new Set();
     for (const m of members) {
@@ -317,12 +319,13 @@ function validateBank(bank, loc, opts = {}) {
       if (typeof m.productive !== 'boolean') push(tag(`"${m.word}" productive missing`));
       // rule 6 — fi split boundary / other-locale spelling cross-check
       if (loc === 'fi') {
-        const a = approved && approved.get(m.vocabKey);
+        const a = approved && (approved.get(m.vocabKey) || FI_HAND[lower(m.word)]);
         if (!a) push(tag(`fi member "${m.vocabKey}" is absent from approved-words-fi.json`));
         else {
           const split = Array.isArray(a.split) ? a.split : [];
           const tails = [split.slice(-1).join(''), split.slice(-2).join('')].map(lower);
           const rime = lower(String(c.rime).slice(1));
+          if (FI_HAND[lower(m.word)]) tails.push(lower(m.word).replace(/^[^aeiouyäö]+/, ''));   // the same from the first vowel on = a full rhyme
           if (!tails.includes(rime)) push(tag(`fi rime "${c.rime}" is not the last 1-2 syllables of "${m.word}" (${split.join('-')})`));
         }
       } else if (approved) {

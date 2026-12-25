@@ -22,7 +22,9 @@ function postcard(level, { sun = [110, 100, 44], seaItems = [], beach = [], beac
   const motifs = [{ m: 'sun', a: [...sun, 10] }, { m: 'line', a: [[[30, S.horizon], [645, S.horizon]]] }, ...S.waves.map(([y, wl, a]) => ({ m: 'waves', a: [30, 645, y, wl, a] })), { m: 'ground', a: [30, 645, S.beach, 8, 3] }, ...extra];
   return { ...BAND[level], decor: FRAME, motifs, items: [stamp(stampSrc), ...seaItems.map((it) => ({ halo: 8, ...it })), ...(beach.length ? row(beachY, beach, 44, 631, level === 3 ? 14 : 18) : []), ...items] };
 }
-const copy = (id, level, name, spec) => ({ id: 'ptx-K-431-' + id, face: 'K-431', level, name: { en: name }, skin: () => postcard(level, spec) });
+/** (fi 2026-12-24) no drink with alcohol on a child's page: the Finnish lagoon shows a bucket in place of the cocktail */
+const drink = () => ((require('../../lib/colour-art.js').ctxNow() || {}).loc === 'fi' ? { src: 'beach bw 2/bucket', h: 150 } : { src: 'beach bw 2/cocktail', h: 140 });
+const copy = (id, level, name, spec) => ({ id: 'ptx-K-431-' + id, face: 'K-431', level, name: { en: name }, skin: () => postcard(level, typeof spec === 'function' ? spec() : spec) });
 const SCENES = [
   // ── L1 — the horizon, one big wave, three big pictures ──────────────────────────────────────────────────────────────
   copy('lighthouse-bay', 1, 'Lighthouse Bay', { stampSrc: 'beach bw 2/seashell', seaItems: [{ src: 'travel and holiday bw/yacht', x: 420, y: 322, w: 250 }], beach: [{ src: 'beach bw/lighthouse', h: 225 }, { src: 'sea life bw/starfish', w: 200 }] }),
@@ -41,7 +43,7 @@ const SCENES = [
   copy('beach-games', 3, 'Beach Games', { stampSrc: 'sports bw/beach_ball', seaItems: [{ src: 'sports bw/beach_ball', x: 470, y: 430, h: 110 }], items: [{ src: 'sports bw/volleyball', x: 330, y: 190, h: 100, halo: 8 }], beach: [{ src: 'beach bw 2/deck_chair', h: 165 }, { src: 'beach bw 2/tote_bag', h: 140 }, { src: 'beach bw/sunscreen', h: 130 }, { src: 'beach bw 2/shorts', w: 140 }] }),
   copy('coral-reef', 3, 'The Coral Reef', { stampSrc: 'sea life bw/turtle', sun: [100, 70, 30], sea: { horizon: 130, waves: [[166, 40, 6], [200, 40, 6], [234, 40, 6]], beach: 690 },
     items: [{ src: 'sea life bw/fish_3', x: 160, y: 380, w: 150 }, { src: 'sea life bw/pufferfish', x: 360, y: 360, w: 130 }, { src: 'sea life bw 2/stingray', x: 540, y: 400, w: 150 }, { src: 'sea life bw/squid', x: 250, y: 560, h: 150 }, { src: 'animals bw 3/dolphin_2', x: 470, y: 560, w: 160 }, { src: 'sea life bw/crab', x: 160, y: 680, w: 140 }, { src: 'sea life bw/turtle', x: 560, y: 680, h: 120 }] }),
-  copy('lagoon', 3, 'The Lagoon', { stampSrc: 'birds bw 2/flamingo', seaItems: [{ src: 'beach bw 2/island', x: 470, y: 440, h: 96 }, { src: 'vehicles bw 3/boat', x: 170, y: 318, h: 96, halo: 6 }], beach: [{ src: 'birds bw 2/toucan', h: 150 }, { src: 'beach bw 2/cocktail', h: 140 }, { src: 'beach bw 2/bag', h: 130 }, { src: 'birds bw 2/flamingo', h: 160 }] }),
+  copy('lagoon', 3, 'The Lagoon', () => ({ stampSrc: 'birds bw 2/flamingo', seaItems: [{ src: 'beach bw 2/island', x: 470, y: 440, h: 96 }, { src: 'vehicles bw 3/boat', x: 170, y: 318, h: 96, halo: 6 }], beach: [{ src: 'birds bw 2/toucan', h: 150 }, drink(), { src: 'beach bw 2/bag', h: 130 }, { src: 'birds bw 2/flamingo', h: 160 }] })),
   copy('dunes', 3, 'Camping by the Sea', { stampSrc: 'nature bw/campfire', extra: [{ m: 'ground', a: [30, 645, 560, 10, 2] }], items: [{ src: 'toys bw 2/kite', x: 330, y: 200, h: 150, halo: 8 }],
     beach: [{ src: 'travel and holiday bw/camper', w: 165 }, { src: 'nature bw/campfire', w: 95 }, { src: 'sports bw/bicycle', w: 140 }], beachY: 550, extraRow: true }),
 ];

@@ -18,8 +18,8 @@
   "cycleLabels": {
     "evaporation": "haihtuminen",
     "condensation": "tiivistyminen",
-    "precipitation": "sadanta",
-    "collection": "kerääntyminen",
+    "precipitation": "sade",
+    "collection": "kertyminen",
     "runoff": "valunta"
   },
   "bandWords": {
@@ -57,7 +57,7 @@
     },
     "G1-362": {
       "title": "Säätilat: kirjoita sana",
-      "instruction": "Etsi jokaisen säämerkin sana pankista ja kirjoita se, yksi kirjain ruutuun."
+      "instruction": "Etsi jokaisen säämerkin sana sanapankista ja kirjoita se, yksi kirjain ruutuun."
     },
     "K-364": {
       "title": "Säätilat: minun viikkoni",
@@ -69,7 +69,7 @@
     },
     "G3-385": {
       "title": "Veden kiertokulku: nimeä vaiheet",
-      "instruction": "Lue pankin neljä sanaa ja kirjoita jokainen sille viivalle, jolla on sama numero kuin kuvassa."
+      "instruction": "Lue sanapankin neljä sanaa ja kirjoita jokainen sille viivalle, jolla on sama numero kuin kuvassa."
     },
     "G1-363": {
       "title": "Säätilat: lue sääennuste",

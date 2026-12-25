@@ -2370,7 +2370,7 @@ const SENTENCES = {
       {
         "id": "s7",
         "kind": "simple",
-        "text": "{name} pesee {noun}.",
+        "text": "{name} osoittaa {noun}.",
         "noun": "partitive",
         "uses": [
           "unscramble",
@@ -2380,7 +2380,7 @@ const SENTENCES = {
       {
         "id": "s8",
         "kind": "simple",
-        "text": "{name} kantaa {noun}.",
+        "text": "{name} valokuvaa {noun}.",
         "noun": "partitive",
         "uses": [
           "unscramble",
@@ -2438,7 +2438,7 @@ const SENTENCES = {
       {
         "id": "s14",
         "kind": "simple",
-        "text": "Onko {noun} laatikossa?",
+        "text": "Onko {noun} kuvassa?",
         "noun": "sg",
         "uses": [
           "fix"

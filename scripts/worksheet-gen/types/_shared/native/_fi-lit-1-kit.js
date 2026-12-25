@@ -210,10 +210,8 @@ function vuoro(list, k, v, salt = '') {
 }
 
 /* ------------------------------------------------------------------ writing: tekstaus on school lines */
-/** The tail of g, j, p, q and y goes clearly below the line (12 units in the shared glyphs, here 20): at the size of a writing line the bowl and the tail of y ran together */
-const deepD = (d) => { let i = 0; return d.replace(/-?\d+(?:\.\d+)?/g, (n) => (i++ % 2 && +n > 84 ? (84 + (+n - 84) * 1.7).toFixed(2) : n)); };
-const tails = () => new Set([...'gjpqy'].flatMap((c) => LETTER.glyphFor(c).strokes.map((s) => s.d)).filter((d) => deepD(d) !== d));
-const deep = (svg) => { const t = tails(); return svg.replace(/<path d="([^"]*)"/g, (m, d) => (t.has(d) ? `<path d="${deepD(d)}"` : m)); };
+/** The deep tail of g, j, p, q and y is in the Finnish letters themselves since 2026-12-25 (data/tracing/letter-strokes.js FI_GLYPHS): nothing is deepened here any more */
+const deepD = (d) => d, deep = (svg) => svg;
 const lane = (svg, w, h, attrs = '') => `<div data-dk-box data-lc-open="1"${attrs} style="line-height:0;flex-shrink:0;width:${w}px;height:${h}px;overflow:hidden">${deep(svg)}</div>`;
 const gH = (h) => Math.round(h * 0.6);
 /** Finnish tekstaus writes J without the bar on top: the bar is taken out of the drawn letter */

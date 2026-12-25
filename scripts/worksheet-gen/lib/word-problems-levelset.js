@@ -140,7 +140,9 @@ const CONTAINER = {
 // (2026-12-23, no-defects) only fruit, baking and dishes lie on plates ("12 hatter på 3 tallerkener", "12 tallerkner på 2 tallerkener"): on any other
 // theme the plate frames speak of shelves. One row per language; a language without a row keeps its frames.
 const PLATE_THEMES = /^(fruits|bakery|desserts and sweets|food)\b/i;
-const SHELF = { no: [[/tallerkenene/g, 'hyllene'], [/tallerkener/g, 'hyller'], [/tallerken/g, 'hylle']] };
+const SHELF = { no: [[/tallerkenene/g, 'hyllene'], [/tallerkener/g, 'hyller'], [/tallerken/g, 'hylle']],
+  // Finnish: boxes ("Pöydällä on 3 hyllyä" is none); a box is entered, so the case changes with the word
+  fi: [[/jokaiselle lautaselle/g, 'jokaiseen laatikkoon'], [/lautaselle/g, 'laatikkoon'], [/lautasille/g, 'laatikoihin'], [/lautasilla/g, 'laatikoissa'], [/lautasta/g, 'laatikkoa']] };
 /** the frame of a NEW page as its theme needs it: plates for things eaten from one, shelves for everything else */
 function plateOrShelf(tpl, theme, loc) { return !SHELF[loc] || PLATE_THEMES.test(theme) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); }
 /** true when a frame suits the noun (a NEW page): no big thing in a bag or a basket */

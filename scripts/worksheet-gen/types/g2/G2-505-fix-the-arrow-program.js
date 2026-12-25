@@ -73,6 +73,8 @@ module.exports = {
   gradeBand: 'G2',
   assetClass: 'numeral-charts',
   exerciseType: 'maps',
+  // (fi, 2026-12-25) the sentence of the family (kartat) is not true of this page
+  skillSentence: { fi: { short: 'Ohjelman lukeminen ja virheen etsiminen.', full: 'Ohjelman lukeminen nuoli nuolelta ja virheen etsiminen harjoittaa ohjelmoinnillista ajattelua.' } },
   themeAxis: { applicable: false },
   difficulty: D,
   i18n: { en: { title: 'Fix the Arrow Program', instruction: 'Follow the arrows from the flag. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the right arrow in the box under it.' } },

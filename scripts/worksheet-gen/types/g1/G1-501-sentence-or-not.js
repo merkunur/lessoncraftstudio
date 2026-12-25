@@ -88,7 +88,7 @@ module.exports = {
       const line = d.finish ? `<div>${key && !it.whole ? seatOnRow(row, it.full + '.', { fill: T.teal }) : row}</div>` : '';
       return `<div data-lcs-sentence-item="${i + 1}"${slot.attr(ctx, 'sent', items.indexOf(it))} data-lcs-whole="${it.whole ? 1 : 0}" style="display:flex;flex-direction:column;gap:2px;padding:${d.finish ? 4 : 6}px 14px;border-radius:14px;background:${T.cream}">` +
         `<div style="display:flex;align-items:center;gap:16px"><span style="flex:1;font:700 ${d.finish ? 23 : 26}px/1.25 'Baloo 2',cursive;color:${T.ink}">${esc(cap(it.shown))}.</span>` +
-        `<span class="ws-choices" style="display:inline-flex;gap:12px">${chip(TICK, it.whole)}${chip(CROSS, !it.whole)}</span></div>${line}</div>`;
+        `<span class="ws-choices" style="display:inline-flex;gap:12px">${chip(require('../../lib/yes-mark.js').yesMark(TICK, 24), it.whole)}${chip(require('../../lib/yes-mark.js').noMark(CROSS, 24), !it.whole)}</span></div>${line}</div>`;
     });
     return {
       bodyHtml: `<div data-ws-content data-lcs-sentence-or-not style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:8px;min-height:0">${rows.join('')}</div>`,

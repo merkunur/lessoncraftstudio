@@ -71,4 +71,6 @@ function markGridItems(items, ctx, inPage, round) {
   return items.map((it) => ({ label: it.label || '', meta: it.meta }));
 }
 
-module.exports = { JS_MARK_GRID, CSS_MARK_GRID, markGridItems };
+/** the runtime in the page's own marks: fi draws O and V where the others draw the tick and the cross (lib/yes-mark.js) */
+const markGridJs = (locale) => JS_MARK_GRID.replace(JSON.stringify(TICK), () => JSON.stringify(require('../lib/yes-mark.js').yesMark(TICK, 60, locale || 'en'))).replace(JSON.stringify(CROSS), () => JSON.stringify(require('../lib/yes-mark.js').noMark(CROSS, 60, locale || 'en')));
+module.exports = { JS_MARK_GRID, markGridJs, CSS_MARK_GRID, markGridItems };

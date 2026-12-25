@@ -572,10 +572,13 @@ module.exports = {
     // (live fix round 8, R11-1: `distinctSounds` — the classes of one page never rhyme or near-rhyme BY SOUND with each other; the
     // first draw is kept when it is clean, otherwise the non-fixed classes are drawn again; no clean draw refuses)
     const soundsMeet = (ids) => ids.some((x, i) => ids.some((y, j) => j > i && !!RS.clash(byId.get(x).sound, byId.get(y).sound, loc)));
+    // (fi 2026-12-24: a unit that steers the copy but cannot carry the face with pictures a child names without a doubt — -ikka: mansikka,
+    // lusikka — steers it no longer; the copy draws its classes freely. No Finnish page names its unit to the child.)
+    const freeUnit = (eligible) => loc === 'fi' && !!unit && !eligible.some((c) => c.id === unit);
     const chooseClasses = (eligible, n, distinctSounds = false) => {
       if (distinctSounds) {
         let ids = chooseClasses(eligible, n);
-        const keep = unit ? 1 : ex.filter((id) => eligible.some((c) => c.id === id)).slice(0, n).length;
+        const keep = freeUnit(eligible) ? 0 : unit ? 1 : ex.filter((id) => eligible.some((c) => c.id === id)).slice(0, n).length;
         // the fixed classes that meet an earlier fixed one leave the fixed set (never a unit)
         const fixedClean = [];
         for (const id of ids.slice(0, keep)) if (unit === id || !fixedClean.some((x) => soundsMeet([x, id]))) fixedClean.push(id);
@@ -585,6 +588,7 @@ module.exports = {
       }
       const elig = new Set(eligible.map((c) => c.id));
       if (eligible.length < n) throw new Error(`${who}: ${loc} has ${eligible.length} classes that qualify for this face, need ${n} (refuse)`);
+      if (freeUnit(eligible)) return rng.sample(eligible.map((c) => c.id), n);
       if (unit) {
         if (!byId.has(unit)) throw new Error(`${who}: unit "${unit}" is not a ${loc} class`);
         if (!elig.has(unit)) throw new Error(`${who}: unit "${unit}" cannot carry this face (refuse)`);
@@ -642,7 +646,15 @@ module.exports = {
       if (!(d.yes >= 2 && d.yes <= d.cards - 2)) throw new Error(`${who}: yes ${d.yes} must leave >= 2 non-rhyming cards`);
       if (d.picPx < floor) throw new Error(`${who}: picture ${d.picPx} px below the ${B} floor ${floor}`);
       if (!(d.chipPx >= 56)) throw new Error(`${who}: chip ${d.chipPx} px below the 56 px K tap floor`);
-      const eligible = classes.filter((c) => (c.members || []).length >= 2);
+      // fi (2026-12-24): only words that sound alike from the stressed (first) syllable on rhyme without a doubt (kukka / sukka,
+      // lammas / hammas); mansikka / lusikka is never judged: both answers could be defended
+      const fiPair = loc === 'fi' && !!this.judgeRetired ? (c) => {
+        const JF = this.judgeRetired.fi || {}, M = (c.members || []).filter((m) => { const e = m.pic && JF[m.pic.theme + '/' + m.pic.noun]; return !e || !!e.noFoilOf; });
+        const tail = (w) => String(w).toLowerCase().replace(/^[^aeiouyäö]+/, ''), P = [];
+        M.forEach((x, i) => M.slice(i + 1).forEach((y) => { if (x.word !== y.word && tail(x.word) === tail(y.word)) P.push([x, y]); }));
+        return P;
+      } : null;
+      const eligible = classes.filter((c) => (c.members || []).length >= 2 && (!fiPair || fiPair(c).length > 0));
       const pairIds = chooseClasses(eligible, d.yes);
       const used = new Set();
       // a RHYMING card never shows a picture a child names with another word that breaks the rhyme (K-352 `judgeRetired`,
@@ -656,7 +668,7 @@ module.exports = {
       const pairs = [];
       for (let k = 0; k < pairIds.length; k++) {
         let id = pairIds[k], c = byId.get(id);
-        let [a, b] = rng.sample(c.members, 2);
+        let [a, b] = fiPair ? rng.shuffle(rng.pick(fiPair(c))) : rng.sample(c.members, 2);
         if (jr(a) || jr(b)) {
           if (liveOf(c).length < 2) {
             if (unit && id === unit) throw new Error(`${who}: unit "${unit}" has fewer than two pictures a child names as the bank does (refuse)`);
@@ -955,7 +967,8 @@ module.exports = {
       const eligible = classes.filter((c) => writable(c, bank, d, loc).length >= d.per && anchorable(c).length >= d.per + 1);
       // Level Set L3 (`useExtras`): the child COPIES words from the printed bank, so an answer needs no picture — the
       // class's native `extra` rhyme words join its members as bank words (three rhymes per picture needs a deep class)
-      if (d.useExtras) {
+      // (fi 2026-12-24: a unit whose words with a picture are fewer than the row needs — haarukka, simpukka — borrows the class's extra words)
+      if (d.useExtras || (loc === 'fi' && unit && !eligible.some((c) => c.id === unit))) {
         const lc = (w) => String(w).toLocaleLowerCase(loc);
         const poolOf = (c) => [...writable(c, bank, d, loc).map((m) => ({ m, x: false })),
           ...(c.extra || []).filter((w) => WORD_RE.test(w) && glyphs(w) <= d.maxLetters && !c.members.some((m) => lc(m.word) === lc(w))).map((w) => ({ m: { vocabKey: `x:${c.id}:${w}`, word: w }, x: true }))];
@@ -1036,7 +1049,8 @@ module.exports = {
       if (d.glyphH < 26) throw new Error(`${who}: glyphH ${d.glyphH} below the G1 handwriting floor`);
       const wordMax = OPEN_CARD_INNER - 20 - d.picPx - 10;
       const productive = (c) => (c.members || []).filter((m) => m.productive === true && (!d.sameSpellingOnly || bank.orthographyTrusted || m.sameSpelling === true) && WORD_RE.test(m.word) && wordEstimate(m.word, d.wordPx) <= wordMax);
-      const eligible = classes.filter((c) => (c.members || []).length >= 2 && productive(c).length >= 1);
+      // (fi 2026-12-24: the class must hold as many other words as the card has lines, else the child is asked for rhymes the language lacks)
+      const eligible = classes.filter((c) => (loc === 'fi' ? (c.members || []).length + (c.extra || []).length > Math.max(1, d.lines) : (c.members || []).length >= 2) && productive(c).length >= 1);
       const ids = chooseClasses(eligible, d.cards);
       const cards = rng.shuffle(ids).map((id) => {
         const c = byId.get(id);

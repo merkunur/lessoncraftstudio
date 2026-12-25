@@ -284,15 +284,15 @@ const SHOP_FRAMES = {
       "total": [
         "{name} on kaupassa. Korissa on {item1} ja {item2}. Paljonko {name} maksaa yhteensä?",
         "{name} vie kassalle nämä: {item1} ja {item2}. Paljonko ostokset maksavat yhteensä?",
-        "{name} haluaa nämä: {item1} ja {item2}. Paljonko ne maksavat yhdessä?"
+        "{name} haluaa nämä: {item1} ja {item2}. Paljonko ne maksavat yhteensä?"
       ],
       "total3": [
         "{name} on kaupassa. Korissa on {item1}, {item2} ja {item3}. Paljonko {name} maksaa yhteensä?",
         "{name} vie kassalle nämä: {item1}, {item2} ja {item3}. Paljonko ostokset maksavat yhteensä?"
       ],
       "change": [
-        "Kassalla on {item1}. {name} maksaa näillä kolikoilla: {coins} Paljonko rahaa {name} saa takaisin?",
-        "{name} ostaa tämän: {item1}. {name} antaa kassalle nämä kolikot: {coins} Paljonko {name} saa takaisin?"
+        "Kassalla on {item1}. {name} maksaa tällä rahalla: {coins} Paljonko rahaa {name} saa takaisin?",
+        "{name} ostaa tämän: {item1}. {name} antaa kassalle tämän rahan: {coins} Paljonko {name} saa takaisin?"
       ],
       "canBuy": [
         "{name} saa {money}. Riittääkö raha näihin: {item1} ja {item2}? Ympyröi kyllä tai ei ja kirjoita yhteishinta.",

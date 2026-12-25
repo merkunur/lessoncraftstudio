@@ -19,7 +19,7 @@
 'use strict';
 const { JS_TYPE_PLUS } = require('./interactive-type-plus.js');
 const { JS_SET_CLOCK, CSS_SET_CLOCK } = require('./interactive-set-clock.js');
-const { JS_MARK_GRID, CSS_MARK_GRID, markGridItems } = require('./interactive-mark-grid.js');
+const { markGridJs, CSS_MARK_GRID, markGridItems } = require('./interactive-mark-grid.js');
 const KINDS = new Set(['tap-order', 'tap-choice', 'tap-edit', 'tap-select', 'tap-spell', 'tap-paint', 'trace-path', 'type-number', 'type-word', 'set-clock', 'mark-grid', 'tap-pair', 'tap-place', 'marks']);
 /** the kinds served by the composite runtime JS_MARKS (2026-11-01) */
 const MARKS_KINDS = new Set(['tap-pair', 'tap-place', 'marks']);
@@ -941,7 +941,7 @@ function buildInteractive(o) {
       '</div></div>',
     ].join('\n'),
     // `<` escaped inside the JSON so no string can close the script element
-    script: '<script>window.DECK_BUNDLE=' + JSON.stringify(bundle).replace(/</g, '\\u003c') + ';</script>\n<script>' + (o.kind === 'type-number' ? ((o.ctx && (o.ctx.sortSets || o.ctx.picks)) ? JS_TYPE_PLUS : JS_TYPE) : o.kind === 'type-word' ? JS_WORD : o.kind === 'tap-choice' ? JS_CHOICE : o.kind === 'tap-edit' ? JS_EDIT : o.kind === 'tap-select' ? JS_SELECT : o.kind === 'tap-spell' ? JS_SPELL : o.kind === 'tap-paint' ? JS_PAINT : o.kind === 'trace-path' ? JS_TRACE : o.kind === 'set-clock' ? JS_SET_CLOCK : o.kind === 'mark-grid' ? JS_MARK_GRID : MARKS_KINDS.has(o.kind) ? JS_MARKS : JS) + '</script>',
+    script: '<script>window.DECK_BUNDLE=' + JSON.stringify(bundle).replace(/</g, '\\u003c') + ';</script>\n<script>' + (o.kind === 'type-number' ? ((o.ctx && (o.ctx.sortSets || o.ctx.picks)) ? JS_TYPE_PLUS : JS_TYPE) : o.kind === 'type-word' ? JS_WORD : o.kind === 'tap-choice' ? JS_CHOICE : o.kind === 'tap-edit' ? JS_EDIT : o.kind === 'tap-select' ? JS_SELECT : o.kind === 'tap-spell' ? JS_SPELL : o.kind === 'tap-paint' ? JS_PAINT : o.kind === 'trace-path' ? JS_TRACE : o.kind === 'set-clock' ? JS_SET_CLOCK : o.kind === 'mark-grid' ? markGridJs(o.locale) : MARKS_KINDS.has(o.kind) ? JS_MARKS : JS) + '</script>',
   };
 }
 

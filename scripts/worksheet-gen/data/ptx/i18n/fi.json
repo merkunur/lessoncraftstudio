@@ -2,7 +2,7 @@
   "locale": "fi",
   "ls": {
     "base": {
-      "title": "Jäljennä kuvat esikoulussa: {NAME}",
+      "title": "Jäljennä kuva: {NAME}",
       "printTitle": "{NAME}",
       "instruction": "Jäljennä kaikki katkoviivat, niin kuva valmistuu."
     },
@@ -38,7 +38,7 @@
       "instruction": "Jäljennä koko kuva. Väritä se sitten haluamillasi väreillä."
     },
     "where-to-start": {
-      "title": "Hienomotoriikka esikouluun: {NAME}",
+      "title": "Hienomotoriikka esiopetukseen: {NAME}",
       "instruction": "Aloita jokaisesta pisteestä ja seuraa nuolta. Kulje portaita alas kuva kerrallaan."
     },
     "trace-and-count": {
@@ -423,7 +423,7 @@
     "ptx-K-428-garden-shed": "Täydennä kuvat: jäljennä nokka, terä, ruohonleikkurin kahva, pää, varsi ja maalitelan kahva.",
     "ptx-K-428-clothes-shop": "Täydennä kuvat: jäljennä lippa, hiha, korko, huppu, kahva ja resorit.",
     "ptx-K-428-bird-house": "Täydennä kuvat: jäljennä nokka, siipi, papukaijan pyrstö, heltta, jalat, korvatupsut, kyyhkysen pyrstö ja kaula.",
-    "ptx-K-428-toy-cupboard": "Täydennä kuvat: jäljennä korvat, jalas, antenni, pyrstöroottori, savupiippu, keppi, rumpukapulat ja trumpetin kello.",
+    "ptx-K-428-toy-cupboard": "Täydennä kuvat: jäljennä korvat, jalas, antenni, pyrstöroottori, savupiippu, keppi, rumpukapulat ja trumpetin suppilo.",
     "ptx-K-428-bathroom": "Täydennä kuvat: jäljennä harjan varsi, kupin korva, ämpärin sanka, jalat, tanko, kansi, peili ja piikit.",
     "ptx-K-428-market-stall": "Täydennä kuvat: jäljennä lehti, varret, kurpitsan varsi, naatit, sienen jalka, vihreä kanta, melonin varsi ja päärynän varsi.",
     "ptx-K-428-zoo-shop": "Täydennä kuvat: jäljennä kärsä, sarvet, leopardin häntä, korva, apinan häntä, kaula, korvat ja pää.",

@@ -3,11 +3,11 @@
   "orthographyTrusted": true,
   "exemplar": [
     "una",
-    "ana",
-    "ukka",
-    "ika",
-    "okki",
-    "alo"
+    "ara",
+    "akko",
+    "eli",
+    "aani",
+    "ava"
   ],
   "classes": [
     {
@@ -50,11 +50,22 @@
           "picOpened": true
         },
         {
-          "vocabKey": "woodpecker",
-          "word": "tikka",
+          "vocabKey": "calf",
+          "word": "vasikka",
           "pic": {
-            "theme": "animals",
-            "noun": "woodpecker"
+            "theme": "farm animals",
+            "noun": "calf"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        },
+        {
+          "vocabKey": "peach",
+          "word": "persikka",
+          "pic": {
+            "theme": "fruits",
+            "noun": "peach"
           },
           "sameSpelling": true,
           "productive": true,
@@ -62,11 +73,10 @@
         }
       ],
       "extra": [
-        "kirsikka",
-        "vasikka",
-        "persikka"
+        "kirsikka"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "akka",
@@ -84,7 +94,23 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
+        }
+      ],
+      "extra": [
+        "lakka",
+        "pakka",
+        "vakka"
+      ],
+      "nearMiss": [],
+      "solo": true,
+      "syl": 2
+    },
+    {
+      "id": "akka3",
+      "rime": "-ka",
+      "sound": "akka",
+      "cap": 8,
+      "members": [
         {
           "vocabKey": "lighthouse",
           "word": "majakka",
@@ -110,13 +136,49 @@
       ],
       "extra": [
         "harakka",
-        "lakka",
-        "pakka"
+        "tanakka"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ukka",
+      "rime": "-ka",
+      "sound": "ukka",
+      "cap": 8,
+      "members": [
+        {
+          "vocabKey": "fork",
+          "word": "haarukka",
+          "pic": {
+            "theme": "around the house",
+            "noun": "fork"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        },
+        {
+          "vocabKey": "seashell",
+          "word": "simpukka",
+          "pic": {
+            "theme": "beach",
+            "noun": "seashell"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        }
+      ],
+      "extra": [
+        "voikukka",
+        "puolukka"
+      ],
+      "nearMiss": [],
+      "syl": 3
+    },
+    {
+      "id": "ukka2",
       "rime": "-ka",
       "sound": "ukka",
       "cap": 8,
@@ -142,36 +204,15 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "fork",
-          "word": "haarukka",
-          "pic": {
-            "theme": "around the house",
-            "noun": "fork"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
-          "vocabKey": "seashell",
-          "word": "simpukka",
-          "pic": {
-            "theme": "beach",
-            "noun": "seashell"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
+        "tukka",
         "nukka",
-        "voikukka",
-        "joulusukka"
+        "hukka"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "ara",
@@ -236,10 +277,10 @@
         }
       ],
       "extra": [
-        "sara",
         "kamara"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "una",
@@ -247,28 +288,6 @@
       "sound": "una",
       "cap": 8,
       "members": [
-        {
-          "vocabKey": "egg",
-          "word": "muna",
-          "pic": {
-            "theme": "easter",
-            "noun": "egg"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
-          "vocabKey": "train",
-          "word": "juna",
-          "pic": {
-            "theme": "toys",
-            "noun": "train"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
         {
           "vocabKey": "potato",
           "word": "peruna",
@@ -304,10 +323,45 @@
         }
       ],
       "extra": [
-        "puna",
         "viikuna"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
+    },
+    {
+      "id": "una2",
+      "rime": "-na",
+      "sound": "una",
+      "cap": 8,
+      "members": [
+        {
+          "vocabKey": "egg",
+          "word": "muna",
+          "pic": {
+            "theme": "easter",
+            "noun": "egg"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        },
+        {
+          "vocabKey": "train",
+          "word": "juna",
+          "pic": {
+            "theme": "toys",
+            "noun": "train"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        }
+      ],
+      "extra": [
+        "puna"
+      ],
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "ana",
@@ -315,17 +369,6 @@
       "sound": "ana",
       "cap": 8,
       "members": [
-        {
-          "vocabKey": "carrot",
-          "word": "porkkana",
-          "pic": {
-            "theme": "At the Supermarket",
-            "noun": "carrot"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
         {
           "vocabKey": "chicken",
           "word": "kana",
@@ -347,6 +390,31 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
+        }
+      ],
+      "extra": [
+        "sana",
+        "vana"
+      ],
+      "nearMiss": [],
+      "syl": 2
+    },
+    {
+      "id": "ana3",
+      "rime": "-na",
+      "sound": "ana",
+      "cap": 8,
+      "members": [
+        {
+          "vocabKey": "carrot",
+          "word": "porkkana",
+          "pic": {
+            "theme": "At the Supermarket",
+            "noun": "carrot"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
         },
         {
           "vocabKey": "slug",
@@ -360,11 +428,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "sana",
-        "vana"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "eli",
@@ -415,24 +481,13 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "puzzle",
-          "word": "palapeli",
-          "pic": {
-            "theme": "activities",
-            "noun": "puzzle"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
-        "peli",
-        "keli"
+        "kaneli"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "eri",
@@ -485,11 +540,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "veri",
-        "meri"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ari",
@@ -554,10 +607,10 @@
         }
       ],
       "extra": [
-        "kari",
         "kalmari"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ori",
@@ -575,24 +628,14 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "tractor",
-          "word": "traktori",
-          "pic": {
-            "theme": "vehicles",
-            "noun": "tractor"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
-        "tori",
-        "moottori"
+        "tori"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "solo": true,
+      "syl": 2
     },
     {
       "id": "oni",
@@ -624,11 +667,11 @@
         }
       ],
       "extra": [
-        "poni",
         "biisoni",
         "pioni"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "akko",
@@ -681,11 +724,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "lakko",
-        "rakko"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ukko",
@@ -714,24 +755,14 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "snowman",
-          "word": "lumiukko",
-          "pic": {
-            "theme": "christmas",
-            "noun": "snowman"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
         "ukko",
         "tukko"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "aani",
@@ -773,10 +804,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "iguaani"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ava",
@@ -818,11 +848,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "lava",
-        "maaorava"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "ilä",
@@ -865,7 +893,8 @@
         }
       ],
       "extra": [],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "iini",
@@ -885,17 +914,6 @@
           "picOpened": true
         },
         {
-          "vocabKey": "orange",
-          "word": "appelsiini",
-          "pic": {
-            "theme": "At the Supermarket",
-            "noun": "orange"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
           "vocabKey": "penguin",
           "word": "pingviini",
           "pic": {
@@ -908,11 +926,10 @@
         }
       ],
       "extra": [
-        "tiini",
-        "rusiini",
-        "mandariini"
+        "rusiini"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "etti",
@@ -956,9 +973,12 @@
       ],
       "extra": [
         "spagetti",
-        "baletti"
+        "baletti",
+        "kasetti",
+        "tabletti"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 3
     },
     {
       "id": "okki",
@@ -993,7 +1013,8 @@
         "sokki",
         "rokki"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "ekko",
@@ -1024,10 +1045,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "kesämekko"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "aita",
@@ -1059,10 +1079,11 @@
         }
       ],
       "extra": [
-        "laita",
-        "villapaita"
+        "raita",
+        "laita"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "ika",
@@ -1070,17 +1091,6 @@
       "sound": "ika",
       "cap": 8,
       "members": [
-        {
-          "vocabKey": "pepper",
-          "word": "paprika",
-          "pic": {
-            "theme": "At the Supermarket",
-            "noun": "pepper"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
         {
           "vocabKey": "pig",
           "word": "sika",
@@ -1095,10 +1105,11 @@
       ],
       "extra": [
         "vika",
-        "harmonika",
-        "tunika"
+        "lika"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "solo": true,
+      "syl": 2
     },
     {
       "id": "ammas",
@@ -1129,10 +1140,9 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "maitohammas"
-      ],
-      "nearMiss": []
+      "extra": [],
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "alo",
@@ -1150,17 +1160,6 @@
           "sameSpelling": true,
           "productive": true,
           "picOpened": true
-        },
-        {
-          "vocabKey": "thumb",
-          "word": "peukalo",
-          "pic": {
-            "theme": "body parts",
-            "noun": "thumb"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
         }
       ],
       "extra": [
@@ -1168,41 +1167,9 @@
         "palo",
         "salo"
       ],
-      "nearMiss": []
-    },
-    {
-      "id": "ynä",
-      "rime": "-nä",
-      "sound": "ynä",
-      "cap": 8,
-      "members": [
-        {
-          "vocabKey": "pear",
-          "word": "päärynä",
-          "pic": {
-            "theme": "At the Supermarket",
-            "noun": "pear"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
-          "vocabKey": "pen",
-          "word": "kynä",
-          "pic": {
-            "theme": "around the house",
-            "noun": "pen"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        }
-      ],
-      "extra": [
-        "kärynä"
-      ],
-      "nearMiss": []
+      "nearMiss": [],
+      "solo": true,
+      "syl": 2
     },
     {
       "id": "ussi",
@@ -1234,10 +1201,10 @@
         }
       ],
       "extra": [
-        "pussi",
-        "karkkipussi"
+        "pussi"
       ],
-      "nearMiss": []
+      "nearMiss": [],
+      "syl": 2
     },
     {
       "id": "onen",
@@ -1268,10 +1235,78 @@
           "picOpened": true
         }
       ],
-      "extra": [
-        "keinuhevonen"
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
+    },
+    {
+      "id": "illi",
+      "rime": "-li",
+      "sound": "illi",
+      "cap": 8,
+      "members": [
+        {
+          "vocabKey": "grill",
+          "word": "grilli",
+          "pic": {
+            "theme": "camping",
+            "noun": "grill"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        },
+        {
+          "vocabKey": "whistle",
+          "word": "pilli",
+          "pic": {
+            "theme": "accessories",
+            "noun": "whistle"
+          },
+          "sameSpelling": true,
+          "productive": true,
+          "picOpened": true
+        }
       ],
-      "nearMiss": []
+      "extra": [
+        "tilli",
+        "silli"
+      ],
+      "nearMiss": [],
+      "syl": 2
+    },
+    {
+      "id": "olmio",
+      "rime": "-mio",
+      "sound": "olmio",
+      "cap": 8,
+      "members": [
+        {
+          "vocabKey": "triangle",
+          "word": "kolmio",
+          "pic": {
+            "theme": "shapes",
+            "noun": "triangle"
+          },
+          "sameSpelling": true,
+          "productive": false,
+          "picOpened": true
+        },
+        {
+          "vocabKey": "tie",
+          "word": "solmio",
+          "pic": {
+            "theme": "clothing",
+            "noun": "tie"
+          },
+          "sameSpelling": true,
+          "productive": false,
+          "picOpened": true
+        }
+      ],
+      "extra": [],
+      "nearMiss": [],
+      "syl": 3
     }
   ],
   "couplets": [
@@ -1285,18 +1320,6 @@
         "vocabKey": "house"
       },
       "rhymeWith": "valo",
-      "cueFree": false
-    },
-    {
-      "id": "etana-kana",
-      "lines": [
-        "Pihalla matelee pieni hidas etana,",
-        "sen perässä tepastelee ruskea ___."
-      ],
-      "answer": {
-        "vocabKey": "chicken"
-      },
-      "rhymeWith": "etana",
       "cueFree": false
     },
     {
@@ -1396,15 +1419,27 @@
       "cueFree": false
     },
     {
-      "id": "kyna-paaryna",
+      "id": "hana-kana",
       "lines": [
-        "Kirjoitan tarinan, kädessä on kynä,",
-        "välipalaksi maistuu makea ___."
+        "Keittiön altaassa tippuu hana,",
+        "pihalla tepastelee ruskea ___."
       ],
       "answer": {
-        "vocabKey": "pear"
+        "vocabKey": "chicken"
       },
-      "rhymeWith": "kynä",
+      "rhymeWith": "hana",
+      "cueFree": false
+    },
+    {
+      "id": "raketti-paketti",
+      "lines": [
+        "Avaruuteen lentää nopea raketti,",
+        "postissa odottaa ruskea ___."
+      ],
+      "answer": {
+        "vocabKey": "package"
+      },
+      "rhymeWith": "raketti",
       "cueFree": false
     }
   ],
@@ -1498,7 +1533,12 @@
     "vehicles/bus": "bus",
     "classroom/marker": "marker",
     "Things That Fly/butterfly": "butterfly",
-    "animals/horse": "horse"
+    "animals/horse": "horse",
+    "fruits/peach": "peach",
+    "camping/grill": "grill",
+    "accessories/whistle": "whistle",
+    "shapes/triangle": "triangle",
+    "clothing/tie": "tie"
   },
   "strings": {
     "G1-309": {
@@ -1507,7 +1547,7 @@
     },
     "K-352": {
       "title": "Rimmaako vai ei?",
-      "instruction": "Sano molempien kuvien nimet ääneen. Jos sanat rimmaavat, ympyröi väkänen. Jos ne eivät rimmaa, ympyröi ruksi."
+      "instruction": "Sano molempien kuvien nimet ääneen. Rimmaavatko sanat? Ympyröi O (oikein), jos ne rimmaavat, tai V (väärin), jos eivät."
     },
     "G1-343": {
       "title": "Lajittele riimisanat",

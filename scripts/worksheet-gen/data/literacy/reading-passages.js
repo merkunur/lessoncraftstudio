@@ -2954,8 +2954,8 @@ const READING_PASSAGES = {
     },
     {
       "id": "fi-maatilaretki",
-      "title": "Maatilan retki",
-      "text": "Lumin luokka lähtee keväällä retkelle maatilalle. Bussissa lapset laulavat, ja perillä isäntä esittelee heille navetan. Lumi saa silittää vasikkaa, jonka turkki tuntuu pehmeältä. Kanalassa jokainen lapsi saa etsiä yhden munan, ja Lumi löytää omansa oljen alta. Lopuksi kaikki juovat mehua ja syövät eväsleivät pitkän pöydän ääressä. Bussissa kotimatkalla Lumi päättää, että hänestä tulee isona eläinlääkäri.",
+      "title": "Retki maatilalle",
+      "text": "Lumin luokka lähtee keväällä retkelle maatilalle. Bussissa lapset laulavat, ja perillä isäntä esittelee heille navetan. Lumi saa silittää vasikkaa, jonka turkki tuntuu pehmeältä. Kanalassa jokainen lapsi saa etsiä yhden munan, ja Lumi löytää omansa olkien alta. Lopuksi kaikki juovat mehua ja syövät eväsleivät pitkän pöydän ääressä. Bussissa kotimatkalla Lumi päättää, että hänestä tulee isona eläinlääkäri.",
       "questions": [
         {
           "q": "Mitä eläintä Lumi saa silittää?",
@@ -2970,7 +2970,7 @@ const READING_PASSAGES = {
           "q": "Mistä Lumi löytää munan?",
           "choices": [
             "pesäkopista",
-            "oljen alta",
+            "olkien alta",
             "pöydän alta"
           ],
           "correct": 1

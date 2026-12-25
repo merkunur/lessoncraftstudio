@@ -129,7 +129,7 @@ function lsStarters(unit, loc) {
     case 'sv': return g === 't' ? [`Mitt ${low} är`, 'Det kan', 'Det tycker om'] : [`Min ${low} är`, 'Den kan', 'Den tycker om'];
     case 'da': return g === 't' ? [`Mit ${low} er`, 'Det kan', 'Det kan lide'] : [`Min ${low} er`, 'Den kan', 'Den kan lide'];
     case 'no': return g === 'n' ? [`Mitt ${low} er`, 'Det kan', 'Det liker'] : [`Min ${low} er`, 'Den kan', 'Den liker'];
-    case 'fi': return [`${up} on`, 'Se osaa', 'Se tykkää'];
+    case 'fi': return [`${up} on`, 'Se osaa', 'Se syö'];
     default: throw new Error('how-to-draw: no Level Set starters for ' + l);
   }
 }

@@ -10386,21 +10386,21 @@
       "reviewed": true
     },
     "zinnia": {
-      "unique": "zinnia",
-      "all": "kaikki zinniat",
-      "allDef": "kaikki zinniat",
-      "pl": "zinniat",
+      "unique": "tsinnia",
+      "all": "kaikki tsinniat",
+      "allDef": "kaikki tsinniat",
+      "pl": "tsinniat",
       "ord": {
-        "2": "toinen zinnia",
-        "3": "kolmas zinnia",
-        "4": "neljäs zinnia",
-        "5": "viides zinnia"
+        "2": "toinen tsinnia",
+        "3": "kolmas tsinnia",
+        "4": "neljäs tsinnia",
+        "5": "viides tsinnia"
       },
       "dat": null,
       "def": null,
       "defPl": null,
-      "part": "zinniaa",
-      "gen": "zinnian",
+      "part": "tsinniaa",
+      "gen": "tsinnian",
       "a2": null,
       "reviewed": true
     }
@@ -10505,7 +10505,7 @@
     },
     "F2": {
       "title": "Lue ja tee: kaksi ohjetta yhdessä",
-      "instruction": "Jokainen lause kertoo kaksi tehtävää. Lue lause loppuun ennen kuin aloitat. Tee sitten molemmat tehtävät kuvariviin."
+      "instruction": "Jokainen lause kertoo kaksi tehtävää. Lue lause loppuun, ennen kuin aloitat. Tee sitten molemmat tehtävät kuvariviin."
     },
     "F3": {
       "title": "Lue ja tee: ensimmäinen, toinen, välissä",

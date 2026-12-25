@@ -143,9 +143,10 @@ function glyphUnits(glyph, ink) {
 }
 
 /* ---------------------------------------------------------------- the sign */
-/** official (sv): the code of the authority's own drawing (road-sign-sv.js). That drawing is what the child sees; the generic
+/** bar: the colour of the no-entry bar (fi: yellow, C17 Kielletty ajosuunta).
+ *  official (sv): the code of the authority's own drawing (road-sign-sv.js). That drawing is what the child sees; the generic
  *  parts stay in the markup, invisible, because the page checks read shape, field and glyph from them. */
-function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = false, text = '', s = 76, post = null, role = '', official = null } = {}) {
+function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = false, text = '', s = 76, post = null, role = '', official = null, bar = 'white' } = {}) {
   if (!SHAPES.includes(shape)) throw new Error(`road-sign: shape "${shape}" is not one of ${SHAPES.join(' | ')}`);
   if (!GLYPHS.includes(glyph)) throw new Error(`road-sign: glyph "${glyph}" is not in the closed set (${GLYPHS.join(' | ')})`);
   if (!FIELDS[field]) throw new Error(`road-sign: field "${field}" is not one of ${Object.keys(FIELDS).join(' | ')}`);
@@ -196,7 +197,7 @@ function roadSign({ shape, rim = null, field = 'white', glyph = 'none', slash = 
     } else if (field === 'red') {
       if (rim) throw new Error('road-sign: the no-entry disc has no rim');
       P.push(el('circle', { cx, cy, r: fmt(R), fill: C.codeRed, ...edge, 'data-lcs-sign-part': 'field' }));
-      P.push(el('rect', { x: fmt(cx - 0.32 * s), y: fmt(cy - 0.08 * s), width: fmt(0.64 * s), height: fmt(0.16 * s), fill: T.white, 'data-lcs-sign-part': 'glyph', 'data-lcs-glyph-kind': 'bar' }));
+      P.push(el('rect', { x: fmt(cx - 0.32 * s), y: fmt(cy - 0.08 * s), width: fmt(0.64 * s), height: fmt(0.16 * s), fill: FIELDS[bar], 'data-lcs-sign-part': 'glyph', 'data-lcs-glyph-kind': 'bar' }));
       if (text) {
         const [top, bottom] = String(text).split('|');
         const size = Math.min(0.14 * s, 0.62 * s / (EM_PER_CHAR * Math.max(top.length, (bottom || '').length)));

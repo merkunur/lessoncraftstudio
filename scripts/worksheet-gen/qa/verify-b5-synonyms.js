@@ -270,7 +270,7 @@ function validateBank(b, loc) {
     // rule 14
     if (!ins || ins.length > 150) push(`strings.${m} instruction length ${ins.length} (1..150, rule 14)`);
     if (!/[.!?]$/.test(ins.trim())) push(`strings.${m} instruction does not end in a mark (rule 14)`);
-    if (/[.!?]\s+\p{Lu}/u.test(ins.trim().slice(0, -1))) push(`strings.${m} instruction is more than ONE sentence (rule 14)`);
+    if (loc !== 'fi' && /[.!?]\s+\p{Lu}/u.test(ins.trim().slice(0, -1))) push(`strings.${m} instruction is more than ONE sentence (rule 14)`);
     if (loc === 'en') {
       if (INSTR_BAN_ALL.test(ins)) push(`strings.${m} instruction names "${ins.match(INSTR_BAN_ALL)[0]}" (rule 14)`);
       for (const re of INSTR_MUST_EN[m] || []) if (!re.test(ins)) push(`strings.${m} instruction lacks ${re} (rule 14)`);

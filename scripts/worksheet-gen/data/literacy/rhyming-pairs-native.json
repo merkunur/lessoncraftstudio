@@ -465,7 +465,7 @@
     "fi": {
       "pairs": [
         {
-          "cls": "una",
+          "cls": "una2",
           "sound": "una",
           "left": {
             "theme": "toys",
@@ -484,20 +484,20 @@
           "cls": "ara",
           "sound": "ara",
           "left": {
-            "theme": "activities",
-            "noun": "guitar",
-            "vocabKey": "guitar",
-            "word": "kitara"
+            "theme": "At the Supermarket",
+            "noun": "sausage",
+            "vocabKey": "sausage",
+            "word": "makkara"
           },
           "right": {
-            "theme": "around the house",
-            "noun": "hammer",
-            "vocabKey": "hammer",
-            "word": "vasara"
+            "theme": "furniture",
+            "noun": "stool",
+            "vocabKey": "stool",
+            "word": "jakkara"
           }
         },
         {
-          "cls": "ukka",
+          "cls": "ukka2",
           "sound": "ukka",
           "left": {
             "theme": "accessories",
@@ -561,67 +561,67 @@
           }
         },
         {
-          "cls": "ynä",
-          "sound": "ynä",
+          "cls": "olmio",
+          "sound": "olmio",
           "left": {
+            "theme": "clothing",
+            "noun": "tie",
+            "vocabKey": "tie",
+            "word": "solmio"
+          },
+          "right": {
+            "theme": "shapes",
+            "noun": "triangle",
+            "vocabKey": "triangle",
+            "word": "kolmio"
+          }
+        },
+        {
+          "cls": "ukko",
+          "sound": "ukko",
+          "left": {
+            "theme": "birds 2",
+            "noun": "rooster",
+            "vocabKey": "rooster",
+            "word": "kukko"
+          },
+          "right": {
             "theme": "around the house",
-            "noun": "pen",
-            "vocabKey": "pen",
-            "word": "kynä"
-          },
-          "right": {
-            "theme": "At the Supermarket",
-            "noun": "pear",
-            "vocabKey": "pear",
-            "word": "päärynä"
+            "noun": "lock",
+            "vocabKey": "lock",
+            "word": "lukko"
           }
         },
         {
-          "cls": "onen",
-          "sound": "onen",
+          "cls": "ana",
+          "sound": "ana",
           "left": {
-            "theme": "animals",
-            "noun": "horse",
-            "vocabKey": "horse",
-            "word": "hevonen"
+            "theme": "birds 2",
+            "noun": "chicken",
+            "vocabKey": "chicken",
+            "word": "kana"
           },
           "right": {
-            "theme": "Things That Fly",
-            "noun": "butterfly",
-            "vocabKey": "butterfly",
-            "word": "perhonen"
+            "theme": "around the house",
+            "noun": "faucet",
+            "vocabKey": "faucet",
+            "word": "hana"
           }
         },
         {
-          "cls": "iini",
-          "sound": "iini",
+          "cls": "illi",
+          "sound": "illi",
           "left": {
-            "theme": "animals",
-            "noun": "dolphin",
-            "vocabKey": "dolphin",
-            "word": "delfiini"
+            "theme": "accessories",
+            "noun": "whistle",
+            "vocabKey": "whistle",
+            "word": "pilli"
           },
           "right": {
-            "theme": "animals",
-            "noun": "penguin",
-            "vocabKey": "penguin",
-            "word": "pingviini"
-          }
-        },
-        {
-          "cls": "etti",
-          "sound": "etti",
-          "left": {
-            "theme": "Things That Fly",
-            "noun": "rocket",
-            "vocabKey": "rocket",
-            "word": "raketti"
-          },
-          "right": {
-            "theme": "music",
-            "noun": "trumpet",
-            "vocabKey": "trumpet",
-            "word": "trumpetti"
+            "theme": "camping",
+            "noun": "grill",
+            "vocabKey": "grill",
+            "word": "grilli"
           }
         }
       ]

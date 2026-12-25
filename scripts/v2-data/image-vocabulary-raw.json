@@ -3418,7 +3418,7 @@
     "sv": "Bowlingkägla",
     "da": "Bowlingkegle",
     "no": "Bowlingkjegle",
-    "fi": "Keilakartiö",
+    "fi": "Keila",
     "_themes": [
       "sports_bw_2"
     ],
@@ -7224,7 +7224,7 @@
     "sv": "Pepparkaksform",
     "da": "Kageforme",
     "no": "Kakeutstikker",
-    "fi": "Keksileikkuri",
+    "fi": "Piparkakkumuotti",
     "_themes": [
       "kitchen_tools"
     ],
@@ -12447,7 +12447,7 @@
     "sv": "Kindpåsråtta",
     "da": "Jordegern",
     "no": "Jordekorn",
-    "fi": "Pussirottasuku",
+    "fi": "Taskurotta",
     "_themes": [
       "forest_creatures"
     ],
@@ -12498,7 +12498,7 @@
     "sv": "Studentmössa",
     "da": "Studenterhue",
     "no": "Studentlue",
-    "fi": "Ylioppilaslakki",
+    "fi": "Valmistujaislakki",
     "_themes": [
       "classroom_bw"
     ],
@@ -13980,7 +13980,7 @@
     "sv": "Sjukhusarmband",
     "da": "Hospitalsarmbånd",
     "no": "Sykehusarmbånd",
-    "fi": "Sairaalapanta",
+    "fi": "Potilasranneke",
     "_themes": [
       "hospital"
     ],
@@ -26113,7 +26113,7 @@
     "sv": "Sneaker",
     "da": "Sneaker",
     "no": "Joggesko",
-    "fi": "Lenkkarit",
+    "fi": "Lenkkari",
     "_themes": [
       "objects_bw",
       "sports_bw_2"
@@ -26187,7 +26187,7 @@
     "sv": "Snorkelmask",
     "da": "Snorkelmaske",
     "no": "Snorkelmaske",
-    "fi": "Snorkkelihuva",
+    "fi": "Sukellusmaski",
     "_themes": [
       "beach_bw"
     ],
@@ -26211,7 +26211,7 @@
     "sv": "Snökängor",
     "da": "Snestøvler",
     "no": "Snøstøvler",
-    "fi": "Lumikengät",
+    "fi": "Talvisaappaat",
     "_themes": [
       "clothing"
     ],
@@ -26235,7 +26235,7 @@
     "sv": "Snöglob",
     "da": "Snekugle",
     "no": "Snøkule",
-    "fi": "Lumipallo",
+    "fi": "Lumisadepallo",
     "_themes": [
       "christmas_bw",
       "christmas_bw_2"
@@ -26260,7 +26260,7 @@
     "sv": "Snöskyffel",
     "da": "Sneskovl",
     "no": "Snøspade",
-    "fi": "Lumikola",
+    "fi": "Lumilapio",
     "_themes": [
       "winter"
     ],
@@ -32005,7 +32005,7 @@
     "sv": "Zinnia",
     "da": "Zinnia",
     "no": "Zinnia",
-    "fi": "Zinnia",
+    "fi": "Tsinnia",
     "_themes": [
       "flowers"
     ],

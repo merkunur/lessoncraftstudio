@@ -56,14 +56,17 @@ const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
 // pictures that do not belong to their theme in a language. sv, 2026-12-22 (defect queue): a farm page never shows a crab or a camel; the
 // pocket gopher lives in no Swedish wood. The other languages carry the same farm theme: they follow with their own batch (add the
 // locale here, then rebuild its pages). offTheme() is for the types that take a theme without entriesFor (K-236)
-const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr', 'nl', 'no', 'en', 'de']])), 'forest creatures/gopher': ['sv', 'fr', 'nl', 'no', 'de'], 'forest creatures/raccoon': ['sv', 'fr', 'nl', 'no'], 'forest creatures/eagle': ['sv', 'fr', 'nl', 'no', 'de'],// (the eagle is the American bald eagle)
+const OFF_THEME = { ...Object.fromEntries(['antelope', 'camel', 'crab', 'fish', 'swan', 'unicorn', 'yak'].map((n) => ['farm animals bw/' + n, n === 'swan' ? ['sv'] : ['sv', 'fr', 'nl', 'no', 'en', 'de', 'fi']])), 'forest creatures/gopher': ['sv', 'fr', 'nl', 'no', 'de', 'fi'], 'forest creatures/raccoon': ['sv', 'fr', 'nl', 'no', 'fi'], 'forest creatures/eagle': ['sv', 'fr', 'nl', 'no', 'de', 'fi'],// (the eagle is the American bald eagle)
   // the drawing is another animal: a smooth green frog called «padda», an alpine chough with a red beak called «kråka» (art/WISHES.md)
   'forest creatures/toad': ['sv', 'fr'], 'birds 2/crow': ['sv'], 'miscellaneous/crow': ['sv'],   // (misc: a blackbird; fr shows its own black crow, lib/colour-art.js LOC_PICTURES)
-  'colors/orange': ['sv', 'fr', 'nl', 'no', 'de'], 'colors/peach': ['sv', 'fr', 'nl', 'no', 'de'],   // (a drop of paint called «apelsin», «persika» …
+  'colors/orange': ['sv', 'fr', 'nl', 'no', 'de', 'fi'], 'colors/peach': ['sv', 'fr', 'nl', 'no', 'de', 'fi'],   // (a drop of paint called «apelsin», «persika» …
   // … and, 2026-12-23, «viol» / «violette» / «Veilchen», «korall» / «corail», «lime» / «citron vert» / «Limette»: words for a flower, a sea
   //  animal and a fruit, not for a colour, in these languages; en keeps the names, its sentence pages leave them out: G2-274)
-  ...Object.fromEntries(['violet', 'coral', 'lime'].map((n) => ['colors/' + n, ['sv', 'fr', 'nl', 'no', 'de']])),
-  'colors/scarlet': ['no', 'fr'] };   // beside the red drop a child of the age sees two red ones
+  ...Object.fromEntries(['violet', 'coral', 'lime'].map((n) => ['colors/' + n, ['sv', 'fr', 'nl', 'no', 'de', 'fi']])),
+  'kitchen tools/kettle': ['fi'], 'camping/kettle': ['fi'], 'objects bw/kettle': ['fi'],   // (fi: a coffee pot, a stove kettle and a teapot, the word is vedenkeitin)
+  'easter/cross': ['fi'], 'easter bw/cross': ['fi'], 'easter bw/bible': ['fi'],   // (fi: a sign of faith is no thing to count or to colour in a maths or word page)
+  'birds 2/crane': ['fi'],   // (fi: the drawing is a white stork, the word is kurki)
+  'colors/scarlet': ['no', 'fr', 'fi'] };   // beside the red drop a child of the age sees two red ones
 const offTheme = (theme, noun, loc) => (OFF_THEME[(String(theme) + '/' + String(noun)).toLowerCase()] || []).includes(loc);
 const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER, ...OFF_THEME };
 // 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat
@@ -139,9 +142,11 @@ function entriesFor(theme, loc) {
   const own = safeNouns(theme, loc);
   const add = addedNouns(theme, loc).filter((n) => !own.some((o) => o.noun === n.noun));
   return [...own, ...add].map((n) => {
-    const e = v[n.vocabKey] && v[n.vocabKey][loc];
+    // (fi 2026-12-24: the spotted deer of the theme animals is a peura; poro is the grey one of the zoo and Christmas themes)
+    const k = loc === 'fi' && theme === 'animals' && n.noun === 'reindeer' ? 'deer' : n.vocabKey;
+    const e = v[k] && v[k][loc];
     if (!e || !e[0]) return null;
-    return { noun: n.noun, vocabKey: n.vocabKey, px: n.px, singular: e[0], plural: e[1] || '', gender: e[2] || null };
+    return { noun: n.noun, vocabKey: k, px: n.px, singular: e[0], plural: e[1] || '', gender: e[2] || null };
   }).filter(Boolean);
 }
 /** fileUri, with a `poolAdd` noun of the page building now read from its own theme */

@@ -164,7 +164,7 @@ const noBar = (svg) => svg.replace(/<path d="([^"]*)"[^>]*\/>(?=<path d="([^"]*)
  */
 const sample = (d) => { const n = (d.match(/-?[\d.]+/g) || []).map(Number), r = [[n[0], n[1]]]; if (/L/.test(d)) { for (let i = 2; i + 1 < n.length; i += 2) r.push([n[i], n[i + 1]]); return r; } let [px, py] = r[0]; for (let i = 2; i + 5 < n.length; i += 6) { const [a, b, c, e, x, y] = n.slice(i, i + 6); for (const q of [0.25, 0.5, 0.75, 1]) { const u = 1 - q; r.push([u * u * u * px + 3 * u * u * q * a + 3 * u * q * q * c + q * q * q * x, u * u * u * py + 3 * u * u * q * b + 3 * u * q * q * e + q * q * q * y]); } px = x; py = y; } return r; };
 function strokeModel(text, w, h) {
-  const it = LETTER.textGlyphs(text).items[0], st = text === 'J' ? it.strokes.slice(1) : it.strokes, all = st.flatMap((s) => sample(s.d)), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
+  const it = LETTER.textGlyphs(text).items[0], st = text === 'J' && it.strokes.length > 1 ? it.strokes.slice(1) : it.strokes, all = st.flatMap((s) => sample(s.d)), xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), many = st.length > 1, k = Math.min((h - (many ? 17 : 12)) / (y1 - y0), (w - (many ? 24 : 14)) / (x1 - x0), 0.66);
   const X0 = w / 2 - (x0 + x1) / 2 * k, Y0 = h / 2 + (many ? 2 : 0) - (y0 + y1) / 2 * k, at = ([x, y]) => [X0 + x * k, Y0 + y * k], f1 = (n) => n.toFixed(1), C = T.coral, used = [];
   const pale = st.map((s) => `<path d="${s.d}" transform="translate(${X0.toFixed(2)} ${Y0.toFixed(2)}) scale(${k.toFixed(4)})" fill="none" stroke="${T.grid}" stroke-width="${(6 / k).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');

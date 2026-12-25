@@ -73,7 +73,7 @@
       { "t": "garden", "s": "In de tuin {verb} {n1} {c1} {noun} en {n2} {c2} {noun}. Hoeveel {noun} {verb} er in de tuin?" }
     ],
     "verbs": {
-      "liggen": "cap hat shirt sock t-shirt bow ornament stocking kite egg gift umbrella donut lollipop bell rocket pinwheel",
+      "liggen": "cap hat shirt sock t-shirt bow ornament stocking kite egg gift umbrella donut lollipop bell rocket pinwheel star",
       "staan": "bottle bowl plate teacup cup candle bucket flower cupcake muffin",
       "zitten": "butterfly"
     },

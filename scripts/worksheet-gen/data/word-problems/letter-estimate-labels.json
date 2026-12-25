@@ -101,8 +101,8 @@
   "no": "nei"
  },
  "fi": {
-  "letter": "x",
-  "eq": "Yhtälö",
+  "letter": "□",
+  "eq": "Lasku",
   "est": "Arvio",
   "ans": "Vastaus",
   "says": "{name} sanoo: {eq}",

@@ -103,7 +103,7 @@ const ownCapital = (e, loc) => loc !== 'de' && [e.singular, e.plural].some((w) =
 /** Two sentences run together: a sentence that begins with a time, a place or a clause («i morgon ska liam …», «demain lina …») can
  *  be read as the end of the sentence before it, so the pair has two right splits. Such a sentence is only ever the FIRST of its
  *  pair, and never two of them share a pair (review of 2026-12-23). */
-const ADVERB_START = { sv: /^(I|På|När) /, no: /^(I|På|Når) /, nl: /^(Op|In) /, de: /^(Auf|Im|Am) /, fr: /^(Ce matin|Demain|Comme) / };
+const ADVERB_START = { sv: /^(I|På|När) /, no: /^(I|På|Når) /, nl: /^(Op|In) /, de: /^(Auf|Im|Am) /, fr: /^(Ce matin|Demain|Comme) /, fi: /^(Kirjan sivulla|Kuvassa|Tarinassa|Kirjassa|Julisteessa|Taululla) / };
 function adverbsFirst(frames, loc, pool) {
   const re = ADVERB_START[loc];
   if (!re) return frames;
@@ -285,15 +285,17 @@ module.exports = {
     const drawn = rng.sample(entries, Math.min(d.lanes, entries.length));
     // … and a theme with too few clean nouns of its own (colors: orange, lime, peach, violet — 2026-11-15, live Level Set
     // copies es/fi/sv) borrows one from the fruits theme, its picture drawn from ITS theme's folder (e._theme)
+    // (fi-defects, 2026-12-25: a black-and-white sheet borrows a black-and-white fruit; a red apple stood among line drawings. Finnish pages only)
+    const FROM = loc === 'fi' && / bw/i.test(theme || '') ? 'fruits bw' : 'fruits';
     let borrow = null;
     const borrowPool = () => {
       if (borrow) return borrow;
       const words = new Set(entries.map((x) => String(x.singular).toLocaleLowerCase()));
-      borrow = theme === 'fruits' ? [] : entriesFor('fruits', loc).filter(countable)
+      borrow = theme === 'fruits' ? [] : entriesFor(FROM, loc).filter(countable)
         .filter((x) => published || tables.every((t) => t[x.vocabKey]))
         .filter((x) => !odd(x) && !words.has(String(x.singular).toLocaleLowerCase()))
         .filter((x) => !require('../../lib/picture-name-risk.js').nameRisky(loc, x.vocabKey))   // a borrowed picture is one no review refused
-        .map((x) => ({ ...x, _theme: 'fruits' }));
+        .map((x) => ({ ...x, _theme: FROM }));
       return borrow;
     };
     drawn.forEach((e, i) => {

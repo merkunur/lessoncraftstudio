@@ -877,7 +877,7 @@
     },
     "pictures": {
       "title": "Synonyymit kuvien avulla: kaksi sanaa, yksi kuva",
-      "instruction": "Katso jokaista kuvaa ja rengasta sen alta kaksi sanaa, jotka tarkoittavat samaa ja sopivat kuvaan."
+      "instruction": "Katso jokaista kuvaa. Ympyröi sen alta kaksi sanaa, jotka tarkoittavat samaa ja sopivat kuvaan."
     },
     "pairs": {
       "title": "Synonyymiparit: yhdistä samaa tarkoittavat sanat",

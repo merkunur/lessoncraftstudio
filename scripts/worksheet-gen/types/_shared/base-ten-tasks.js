@@ -57,6 +57,7 @@ function makeBaseTenType(cfg) {
     i18n,
 
     build({ difficulty, locale }, ctx) {
+      const FI = String(locale || '').slice(0, 2) === 'fi';   // (2026-12-24: 1. luokka has no times sign: drawn rods and cubes stand for the words)
       const MUL = mulGlyph(locale);   // 2026-10-31: '× 10' printed '×' in de/sv/da/no/fi (schools write ·)
       const d = this.difficulty[difficulty];
       const rng = ctx.rng;
@@ -133,7 +134,7 @@ function makeBaseTenType(cfg) {
             draw(0, t, 0) +
             `<span style="display:inline-flex;align-items:center;gap:10px">` +
             (L.minus ? NUM(t * 10, 34) + OP('−') + NUM(k * 10, 34) + OP('=') + answerBox({ w: 84, h: 54, answer: (t - k) * 10 })
-              : L.frame === 'icons' ? answerBox({ w: 64, h: 54, answer: t }) + TEN_ICON + OP('=') + answerBox({ w: 84, h: 54, answer: t * 10 })
+              : L.frame === 'icons' || FI ? answerBox({ w: 64, h: 54, answer: t }) + TEN_ICON + OP('=') + answerBox({ w: 84, h: 54, answer: t * 10 })
               : answerBox({ w: 64, h: 54, answer: t }) + OP(MUL) + NUM(10) + OP('=') + answerBox({ w: 84, h: 54, answer: t * 10 })) + `</span></div>`;
         } else if (mode === 'add' || mode === 'sub') {
           // no-regrouping pairs
@@ -167,7 +168,7 @@ function makeBaseTenType(cfg) {
           // the frame of a face: Kindergarten (K.NBT.A.1) writes 10 + □ = □; Grade 1 writes how many under a drawn ten
           // rod and a drawn unit cube (no word and no times sign: language-free, and Grade 1 has no times sign)
           const frame = L.frame === 'teen' ? NUM(10) + OP('+') + answerBox({ w: 54, h: 50, answer: o - 10 }) + OP('=') + answerBox({ w: 64, h: 50, answer: o })
-            : L.frame === 'icons' ? answerBox({ w: 54, h: 50, answer: bundles }) + TEN_ICON + answerBox({ w: 54, h: 50, answer: o - bundles * 10 }) + ONE_ICON : null;
+            : L.frame === 'icons' || FI ? answerBox({ w: 54, h: 50, answer: bundles }) + TEN_ICON + answerBox({ w: 54, h: 50, answer: o - bundles * 10 }) + ONE_ICON : null;
           if (frame) stage = `<div class="ws-card-stage" style="gap:18px;justify-content:space-between;padding:8px 14px" data-lcs-ones="${o}"${L.frame === 'teen' ? ' data-lcs-teen="1"' : ''}${range}>` +
             pile(o) + `<span style="display:inline-flex;align-items:center;gap:8px">` + frame + `</span></div>`;
           else

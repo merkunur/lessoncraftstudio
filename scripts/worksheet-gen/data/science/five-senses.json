@@ -50,7 +50,7 @@
     { "theme": "summer", "noun": "sand", "sense": "touch", "confidence": "strong", "picOpened": true, "opener": "pdeb", "note": "a pile" },
     { "theme": "kitchen tools", "noun": "sponge", "sense": "touch", "confidence": "strong", "picOpened": true, "opener": "eb", "note": "a yellow rectangular slab with holes; the cheese wedge it resembles is fenced OUT of the type", "retiredIn": ["K-355","G1-357","G1-358","G1-359"], "retiredWhy": "2026-11-23 D-2 teacher review: the yellow slab with holes reads as cheese (a taste thing): two right senses" },
     { "theme": "around the house", "noun": "pillow", "sense": "touch", "confidence": "strong", "picOpened": true, "opener": "pdeb", "retiredIn": ["K-355","G1-357","G1-358","G1-359"], "retiredWhy": "2026-11-23 D-2 teacher review: the small white pillow with red ends reads as a bag of chips (a taste thing): two right senses" },
-    { "theme": "camping", "noun": "rock", "sense": "touch", "confidence": "strong", "picOpened": true, "opener": "pdeb", "note": "a grey stone; NOT beach/rock (a purple crystal)" }
+    { "theme": "camping", "noun": "rock", "sense": "touch", "confidence": "strong", "picOpened": true, "opener": "pdeb", "note": "a grey stone; NOT beach/rock (a purple crystal)", "retiredIn": ["K-355:fi","G1-357:fi","G1-358:fi","G1-359:fi"], "retiredWhy": "fi 2026-12-25: with grass and a flower at its foot it is a whole rock face (kallio), nothing a hand explores" }
   ],
   "families": [["flower", "rose", "lavender", "lilac", "jasmine"]],
   "pageRules": { "maxPerSense": 2, "majorityRows": { "hear": 2, "taste": 2, "see": 1 } },

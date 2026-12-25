@@ -1,0 +1,48 @@
+{
+ "id": "wave-msrbal-fi",
+ "_note": "Reconstructed 2026-12-24 (fi-defects) from wave-msrbal-sv.json: same id and seedEpoch as the wave that published the live fi balance pages (G2-252 clothing + toys, G2-262 toys; operator ruling 2026-10-09: light objects with real weights). The republish compares every regenerated page with the live PDF, so a page this file draws differently is never published.",
+ "seedEpoch": 1,
+ "locales": [
+  "fi"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G2-252",
+  "G2-261",
+  "G2-262"
+ ],
+ "levels": {
+  "G2-252": {
+   "2": [
+    {
+     "copy": 1,
+     "theme": "clothing"
+    },
+    {
+     "copy": 1,
+     "theme": "toys"
+    }
+   ]
+  },
+  "G2-261": {
+   "2": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    }
+   ]
+  },
+  "G2-262": {
+   "2": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    }
+   ]
+  }
+ }
+}

@@ -26,8 +26,8 @@
       "signedBy": "fi native panel (nt10-E, 2026-09-23): record compared with the Finnish sign named in regRef (Tieliikennelaki 729/2018 + Valtioneuvoston asetus liikenteen ohjauslaitteista 379/2020, liikennemerkkien kuvat Traficom / Väylävirasto); shape, rim and field as in the annex (Finnish warning and prohibition signs have a YELLOW field); operator review pending"
     },
     "children": {
-      "code": "A16",
-      "regRef": "Valtioneuvoston asetus liikenteen ohjauslaitteista 379/2020 (tieliikennelaki 729/2018), A16 Lapsia (keltainen kolmio, punainen reuna) (numero epävarma / unsure)",
+      "code": "A17",
+      "regRef": "Valtioneuvoston asetus liikenteen ohjauslaitteista 379/2020 (tieliikennelaki 729/2018), A17 Lapsia (keltainen kolmio, punainen reuna)",
       "shape": "triUp",
       "rim": "red",
       "field": "yellow",
@@ -75,11 +75,12 @@
     },
     "no-entry": {
       "code": "C17",
-      "regRef": "Valtioneuvoston asetus liikenteen ohjauslaitteista 379/2020 (tieliikennelaki 729/2018), C17 Kielletty ajosuunta (punainen ympyrä, valkoinen poikkiviiva) (numero epävarma / unsure)",
+      "regRef": "Valtioneuvoston asetus liikenteen ohjauslaitteista 379/2020 (tieliikennelaki 729/2018), C17 Kielletty ajosuunta (punainen ympyrä, keltainen poikkipalkki)",
       "shape": "circle",
       "rim": null,
       "field": "red",
       "glyph": "bar",
+      "bar": "yellow",
       "text": "",
       "slash": false,
       "class": "prohibition",
@@ -201,7 +202,7 @@
   },
   "meanings": {
     "stop": "Jokaisen auton täytyy pysähtyä kokonaan ennen risteystä.",
-    "crossing": "Tässä on suojatie, jota pitkin voit ylittää kadun.",
+    "crossing": "Tässä on suojatie. Katso molempiin suuntiin, ennen kuin ylität kadun.",
     "children": "Varo, tässä lähellä voi olla lapsia.",
     "no-entry": "Tähän suuntaan ei saa ajaa.",
     "footpath": "Tämä tie on vain kävelijöille.",
@@ -213,7 +214,7 @@
       "Autoilijan pitää pysähtyä ja katsoa, että tie on vapaa."
     ],
     "crossing": [
-      "Tästä voit kävellä turvallisesti kadun yli valkoisia raitoja pitkin.",
+      "Tässä on suojatie: katso molempiin suuntiin, ennen kuin ylität kadun.",
       "Autojen pitää päästää jalankulkijat kadun yli juuri tästä kohdasta."
     ],
     "children": [
@@ -277,15 +278,15 @@
   "strings": {
     "base": {
       "title": "Liikenneturvallisuus: mitä liikennevalo näyttää?",
-      "instruction": "Katso palavaa valoa ja rengasta se, mitä valo käskee tehdä."
+      "instruction": "Ympyröi, mitä palava valo käskee tehdä."
     },
     "colour-lights": {
       "title": "Väritä liikennevalot oikein",
       "instruction": "Etsi jokaisesta liikennevalosta lamppu, jonka ympärillä on säteitä, ja väritä se sillä värillä, jolla se palaa."
     },
     "crossing-steps": {
-      "title": "Kadun ylitys turvallisesti: vaihe vaiheelta",
-      "instruction": "Kirjoita ruutuihin numerot 1–4 siinä järjestyksessä, jossa ylität kadun turvallisesti."
+      "title": "Kadun ylitys vaihe vaiheelta",
+      "instruction": "Kirjoita ruutuihin numerot 1–4 siinä järjestyksessä, jossa ylität kadun."
     },
     "sign-meaning": {
       "title": "Liikennemerkit lapsille ja niiden merkitys",
@@ -297,7 +298,7 @@
     },
     "sign-quiz": {
       "title": "Liikennemerkkivisa lapsille: mikä merkki sopii?",
-      "instruction": "Lue jokainen lause ja rengasta se ainoa liikennemerkki, joka sopii siihen."
+      "instruction": "Ympyröi jokaisen lauseen kohdalta siihen sopiva liikennemerkki."
     }
   }
 }

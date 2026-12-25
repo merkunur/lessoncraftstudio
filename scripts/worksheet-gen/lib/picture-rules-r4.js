@@ -315,6 +315,7 @@ const ASK_PIC = {
 // child names with a word of another gender (the curtains drawn in a window: «ett fönster»; the black-and-white
 // pomegranate outline: an orange or an apple) or, es-MX, the beach chair («la silla» / «el camastro»)
 const ARTICLE_PIC = {
+  'activities/basketball': { locales: ['fi'], named: true },   // (2026-12-25) a boy who plays: three of him are not «koripallot»
   '4th of july/balloon': { always: true, why: 'three balloons on a singular-article page' },
   'valentine bw/balloon': { always: true, why: 'two balloons on a singular-article page' },
   'valentine bw 2/balloon': { always: true, why: 'two balloons on a singular-article page' },

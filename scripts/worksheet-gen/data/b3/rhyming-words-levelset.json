@@ -16553,51 +16553,6 @@
  "fi": {
   "classes": [
    {
-    "id": "ls-illi",
-    "rime": "-illi",
-    "sound": "illi",
-    "cap": 8,
-    "members": [
-     {
-      "vocabKey": "grill",
-      "word": "grilli",
-      "pic": {
-       "theme": "camping",
-       "noun": "grill"
-      },
-      "sameSpelling": true,
-      "productive": true,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "whistle",
-      "word": "pilli",
-      "pic": {
-       "theme": "accessories",
-       "noun": "whistle"
-      },
-      "sameSpelling": true,
-      "productive": true,
-      "picOpened": true
-     }
-    ],
-    "extra": [
-     "tilli",
-     "silli"
-    ],
-    "nearMiss": [
-     {
-      "vocabKey": "cloud",
-      "word": "pilvi",
-      "pic": {
-       "theme": "weather",
-       "noun": "cloud"
-      },
-      "picOpened": true
-     }
-    ]
-   },
-   {
     "id": "ls-assi",
     "rime": "-assi",
     "sound": "ɑssi",
@@ -16613,23 +16568,12 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "compass",
-      "word": "kompassi",
-      "pic": {
-       "theme": "camping",
-       "noun": "compass"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
      "passi",
-     "koulukassi",
-     "ostoskassi"
+     "tassi",
+     "lassi"
     ],
     "nearMiss": [
      {
@@ -16641,7 +16585,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-uu",
@@ -16675,7 +16620,7 @@
     "extra": [
      "puu",
      "luu",
-     "kesäkuu"
+     "muu"
     ],
     "nearMiss": [
      {
@@ -16719,9 +16664,7 @@
      }
     ],
     "extra": [
-     "pinaatti",
-     "automaatti",
-     "akrobaatti"
+     "pinaatti"
     ],
     "nearMiss": [
      {
@@ -16751,23 +16694,12 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "kayak",
-      "word": "kajakki",
-      "pic": {
-       "theme": "camping",
-       "noun": "kayak"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
      "lakki",
-     "shakki",
-     "sadetakki"
+     "pakki",
+     "nakki"
     ],
     "nearMiss": [
      {
@@ -16779,7 +16711,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-aekki",
@@ -16797,22 +16730,10 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "spider",
-      "word": "hämähäkki",
-      "pic": {
-       "theme": "insects and bugs",
-       "noun": "spider"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
-     "häkki",
-     "läkki"
+     "häkki"
     ],
     "nearMiss": [
      {
@@ -16824,7 +16745,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-uoli",
@@ -16841,28 +16763,6 @@
       },
       "sameSpelling": true,
       "productive": true,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "armchair",
-      "word": "nojatuoli",
-      "pic": {
-       "theme": "furniture",
-       "noun": "armchair"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "wheelchair",
-      "word": "pyörätuoli",
-      "pic": {
-       "theme": "hospital",
-       "noun": "wheelchair"
-      },
-      "sameSpelling": true,
-      "productive": false,
       "picOpened": true
      }
     ],
@@ -16881,7 +16781,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-allo",
@@ -16899,34 +16800,10 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "globe",
-      "word": "maapallo",
-      "pic": {
-       "theme": "classroom",
-       "noun": "globe"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "balloon",
-      "word": "ilmapallo",
-      "pic": {
-       "theme": "toys",
-       "noun": "balloon"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
-     "kallo",
-     "lumipallo",
-     "jalkapallo"
+     "kallo"
     ],
     "nearMiss": [
      {
@@ -16938,52 +16815,8 @@
       },
       "picOpened": true
      }
-    ]
-   },
-   {
-    "id": "ls-ardi",
-    "rime": "-ardi",
-    "sound": "ɑrdi",
-    "cap": 8,
-    "members": [
-     {
-      "vocabKey": "leopard",
-      "word": "leopardi",
-      "pic": {
-       "theme": "animals",
-       "noun": "leopard"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "cheetah",
-      "word": "gepardi",
-      "pic": {
-       "theme": "zoo animals",
-       "noun": "cheetah"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     }
     ],
-    "extra": [
-     "biljardi",
-     "miljardi"
-    ],
-    "nearMiss": [
-     {
-      "vocabKey": "kite",
-      "word": "leija",
-      "pic": {
-       "theme": "toys",
-       "noun": "kite"
-      },
-      "picOpened": true
-     }
-    ]
+    "solo": true
    },
    {
     "id": "ls-ala",
@@ -17001,34 +16834,12 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "octopus",
-      "word": "mustekala",
-      "pic": {
-       "theme": "ocean life",
-       "noun": "octopus"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
-     },
-     {
-      "vocabKey": "goldfish",
-      "word": "kultakala",
-      "pic": {
-       "theme": "pets",
-       "noun": "goldfish"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
      "pala",
-     "vala",
-     "tonnikala"
+     "sala",
+     "vala"
     ],
     "nearMiss": [
      {
@@ -17040,7 +16851,8 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
     "id": "ls-annu",
@@ -17069,23 +16881,9 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "teapot",
-      "word": "teekannu",
-      "pic": {
-       "theme": "kitchen tools",
-       "noun": "teapot"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
-    "extra": [
-     "kahvipannu",
-     "kastelukannu"
-    ],
+    "extra": [],
     "nearMiss": [
      {
       "vocabKey": "pot",
@@ -17114,24 +16912,12 @@
       "sameSpelling": true,
       "productive": true,
       "picOpened": true
-     },
-     {
-      "vocabKey": "ballerina",
-      "word": "ballerina",
-      "pic": {
-       "theme": "occupations",
-       "noun": "ballerina"
-      },
-      "sameSpelling": true,
-      "productive": false,
-      "picOpened": true
      }
     ],
     "extra": [
      "surina",
      "humina",
-     "kohina",
-     "tina"
+     "kohina"
     ],
     "nearMiss": [
      {
@@ -17143,114 +16929,75 @@
       },
       "picOpened": true
      }
-    ]
+    ],
+    "solo": true
    },
    {
-    "id": "ls-itsa",
-    "rime": "-itsa",
-    "sound": "itsɑ",
+    "id": "ls-eippi",
+    "rime": "-eippi",
+    "sound": "eippi",
     "cap": 8,
     "members": [
      {
-      "vocabKey": "pumpkin",
-      "word": "kurpitsa",
+      "vocabKey": "tape",
+      "word": "teippi",
       "pic": {
-       "theme": "vegetables",
-       "noun": "pumpkin"
+       "theme": "classroom",
+       "noun": "tape"
       },
       "sameSpelling": true,
-      "productive": false,
+      "productive": true,
       "picOpened": true
      },
      {
-      "vocabKey": "pizza",
-      "word": "pitsa",
+      "vocabKey": "grapefruit",
+      "word": "greippi",
       "pic": {
-       "theme": "At the Supermarket",
-       "noun": "pizza"
+       "theme": "fruits",
+       "noun": "grapefruit"
       },
       "sameSpelling": true,
-      "productive": false,
+      "productive": true,
       "picOpened": true
      }
     ],
-    "extra": [
-     "karitsa",
-     "kesäkurpitsa"
-    ],
-    "nearMiss": [
-     {
-      "vocabKey": "cucumber",
-      "word": "kurkku",
-      "pic": {
-       "theme": "vegetables",
-       "noun": "cucumber"
-      },
-      "picOpened": true
-     }
-    ]
+    "extra": [],
+    "nearMiss": []
    },
    {
-    "id": "ls-olmio",
-    "rime": "-olmio",
-    "sound": "olmio",
+    "id": "ls-iivi",
+    "rime": "-iivi",
+    "sound": "iːvi",
     "cap": 8,
     "members": [
      {
-      "vocabKey": "triangle",
-      "word": "kolmio",
+      "vocabKey": "kiwi",
+      "word": "kiivi",
       "pic": {
-       "theme": "shapes",
-       "noun": "triangle"
+       "theme": "fruits",
+       "noun": "kiwi"
       },
       "sameSpelling": true,
-      "productive": false,
+      "productive": true,
       "picOpened": true
      },
      {
-      "vocabKey": "tie",
-      "word": "solmio",
+      "vocabKey": "vest",
+      "word": "liivi",
       "pic": {
-       "theme": "clothing",
-       "noun": "tie"
+       "theme": "camping",
+       "noun": "vest"
       },
       "sameSpelling": true,
-      "productive": false,
+      "productive": true,
       "picOpened": true
      }
     ],
-    "extra": [
-     "varoituskolmio",
-     "juhlasolmio"
-    ],
-    "nearMiss": [
-     {
-      "vocabKey": "eagle",
-      "word": "kotka",
-      "pic": {
-       "theme": "birds 2",
-       "noun": "eagle"
-      },
-      "picOpened": true
-     }
-    ]
+    "extra": [],
+    "nearMiss": []
    }
   ],
-  "addMembers": {
-   "oni": [
-    {
-     "vocabKey": "xylophone",
-     "word": "ksylofoni",
-     "pic": {
-      "theme": "music",
-      "noun": "xylophone"
-     },
-     "sameSpelling": true,
-     "productive": false,
-     "picOpened": true
-    }
-   ]
-  },
+  "addMembers": {},
   "nearMissFor": {
    "ikka": [
     {
@@ -17540,17 +17287,6 @@
      "picOpened": true
     }
    ],
-   "atto": [
-    {
-     "vocabKey": "worm",
-     "word": "mato",
-     "pic": {
-      "theme": "insects and bugs",
-      "noun": "worm"
-     },
-     "picOpened": true
-    }
-   ],
    "okki": [
     {
      "vocabKey": "triangle",
@@ -17635,17 +17371,6 @@
      "picOpened": true
     }
    ],
-   "ynä": [
-    {
-     "vocabKey": "nail",
-     "word": "kynsi",
-     "pic": {
-      "theme": "body parts",
-      "noun": "nail"
-     },
-     "picOpened": true
-    }
-   ],
    "ussi": [
     {
      "vocabKey": "wolf",
@@ -17673,6 +17398,28 @@
      "pic": {
       "theme": "At the Supermarket",
       "noun": "peas"
+     },
+     "picOpened": true
+    }
+   ],
+   "illi": [
+    {
+     "vocabKey": "cloud",
+     "word": "pilvi",
+     "pic": {
+      "theme": "weather",
+      "noun": "cloud"
+     },
+     "picOpened": true
+    }
+   ],
+   "olmio": [
+    {
+     "vocabKey": "eagle",
+     "word": "kotka",
+     "pic": {
+      "theme": "birds 2",
+      "noun": "eagle"
      },
      "picOpened": true
     }
@@ -17752,18 +17499,6 @@
     "cueFree": false
    },
    {
-    "id": "ls-shakki-kajakki",
-    "lines": [
-     "Mummon lempipeli on shakki,",
-     "järvellä liukuu kapea ___."
-    ],
-    "answer": {
-     "vocabKey": "kayak"
-    },
-    "rhymeWith": "shakki",
-    "cueFree": false
-   },
-   {
     "id": "ls-hakki-sakki",
     "lines": [
      "Papukaijan koti on pieni häkki,",
@@ -17836,18 +17571,6 @@
     "cueFree": false
    },
    {
-    "id": "ls-karitsa-pitsa",
-    "lines": [
-     "Niityllä hyppii pieni karitsa,",
-     "uunista tulee kuuma ___."
-    ],
-    "answer": {
-     "vocabKey": "pizza"
-    },
-    "rhymeWith": "karitsa",
-    "cueFree": false
-   },
-   {
     "id": "ls-solmio-kolmio",
     "lines": [
      "Isällä on juhlissa sininen solmio,",
@@ -17869,18 +17592,6 @@
      "vocabKey": "rooster"
     },
     "rhymeWith": "ukko",
-    "cueFree": false
-   },
-   {
-    "id": "ls-lumiukko-lukko",
-    "lines": [
-     "Mäellä seisoo iso lumiukko,",
-     "oven kiinni pitää vahva ___."
-    ],
-    "answer": {
-     "vocabKey": "lock"
-    },
-    "rhymeWith": "lumiukko",
     "cueFree": false
    },
    {
@@ -17944,18 +17655,6 @@
     "cueFree": false
    },
    {
-    "id": "ls-lava-orava",
-    "lines": [
-     "Näytelmä alkaa, valaistuu lava,",
-     "kuusessa hyppii ruskea ___."
-    ],
-    "answer": {
-     "vocabKey": "squirrel"
-    },
-    "rhymeWith": "lava",
-    "cueFree": false
-   },
-   {
     "id": "ls-ikkuna-peruna",
     "lines": [
      "Sade ropisee, märkä on ikkuna,",
@@ -17965,30 +17664,6 @@
      "vocabKey": "potato"
     },
     "rhymeWith": "ikkuna",
-    "cueFree": false
-   },
-   {
-    "id": "ls-poni-meloni",
-    "lines": [
-     "Tallissa hirnuu pieni poni,",
-     "kesäpäivän herkku on makea ___."
-    ],
-    "answer": {
-     "vocabKey": "melon"
-    },
-    "rhymeWith": "poni",
-    "cueFree": false
-   },
-   {
-    "id": "ls-peli-kameli",
-    "lines": [
-     "Illalla pelataan hauska peli,",
-     "aavikolla kulkee kyttyräinen ___."
-    ],
-    "answer": {
-     "vocabKey": "camel"
-    },
-    "rhymeWith": "peli",
     "cueFree": false
    },
    {
@@ -18004,18 +17679,6 @@
     "cueFree": false
    },
    {
-    "id": "ls-meri-tiikeri",
-    "lines": [
-     "Rannalla kohisee sininen meri,",
-     "viidakossa hiipii raidallinen ___."
-    ],
-    "answer": {
-     "vocabKey": "tiger"
-    },
-    "rhymeWith": "meri",
-    "cueFree": false
-   },
-   {
     "id": "ls-mansikka-lusikka",
     "lines": [
      "Kesällä maistuu punainen mansikka,",
@@ -18025,6 +17688,66 @@
      "vocabKey": "spoon"
     },
     "rhymeWith": "mansikka",
+    "cueFree": false
+   },
+   {
+    "id": "ls-harava-orava",
+    "lines": [
+     "Lehtikasan vieressä on harava,",
+     "kuusessa hyppii ruskea ___."
+    ],
+    "answer": {
+     "vocabKey": "squirrel"
+    },
+    "rhymeWith": "harava",
+    "cueFree": false
+   },
+   {
+    "id": "ls-pioni-meloni",
+    "lines": [
+     "Puutarhassa kukkii punainen pioni,",
+     "kesäpäivän herkku on makea ___."
+    ],
+    "answer": {
+     "vocabKey": "melon"
+    },
+    "rhymeWith": "pioni",
+    "cueFree": false
+   },
+   {
+    "id": "ls-hamsteri-tiikeri",
+    "lines": [
+     "Häkissä juoksee pieni hamsteri,",
+     "viidakossa hiipii raidallinen ___."
+    ],
+    "answer": {
+     "vocabKey": "tiger"
+    },
+    "rhymeWith": "hamsteri",
+    "cueFree": false
+   },
+   {
+    "id": "ls-teippi-greippi",
+    "lines": [
+     "Paketin sulkee vahva teippi,",
+     "aamupalalla maistuu kirpeä ___."
+    ],
+    "answer": {
+     "vocabKey": "grapefruit"
+    },
+    "rhymeWith": "teippi",
+    "cueFree": false
+   },
+   {
+    "id": "ls-kiivi-liivi",
+    "lines": [
+     "Välipalaksi on vihreä kiivi,",
+     "retkellä lämmittää pehmeä ___."
+    ],
+    "answer": {
+     "vocabKey": "vest"
+    },
+    "rhymeWith": "kiivi",
     "cueFree": false
    }
   ]

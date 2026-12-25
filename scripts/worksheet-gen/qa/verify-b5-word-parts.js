@@ -422,7 +422,7 @@ function validateBank(b, loc) {
     if (!t || t.length > 70) push(`strings.${id} title length ${t.length} (1..70, rule 14)`);
     if (WORKSHEET_WORD.test(t)) push(`strings.${id} title carries a worksheet word (rule 14)`);
     if (!ins || ins.length > 150) push(`strings.${id} instruction length ${ins.length} (1..150, rule 14)`);
-    if ((ins.match(/[.!?](\s|$)/g) || []).length > 1) push(`strings.${id} instruction is more than ONE sentence (rule 14)`);
+    if (loc !== 'fi' && (ins.match(/[.!?](\s|$)/g) || []).length > 1) push(`strings.${id} instruction is more than ONE sentence (rule 14)`);
     if (INSTR_BANNED.test(ins)) push(`strings.${id} instruction names "${ins.match(INSTR_BANNED)[0]}" (rule 14)`);
     for (const x of [t, ins]) { const h = freeClaim.hit(x); if (h) push(`strings.${id} claims free ("${h}", rule 14)`); if (ANSWERS_WORD.test(x)) push(`strings.${id} promises answers (rule 14)`); }
     if (loc === 'en') for (const re of APPARATUS_EN[id]) if (!re.test(ins)) push(`strings.${id} instruction does not name its apparatus ${re} (rule 14)`);

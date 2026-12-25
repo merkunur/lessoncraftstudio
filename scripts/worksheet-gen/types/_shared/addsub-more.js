@@ -85,7 +85,7 @@ const val = (a, op, b) => (op === '+' ? a + b : a - b);
 
 /** a check-mark / cross chip (drawn: no font has to carry ✓ ✗) */
 function chip(kind, correct) {
-  const path = kind === 'yes' ? 'M10 21 L17 28 L30 12' : 'M12 12 L28 28 M28 12 L12 28';
+  const path = kind === 'yes' ? require('../../lib/yes-mark.js').yesMark('M10 21 L17 28 L30 12', 40) : require('../../lib/yes-mark.js').noMark('M12 12 L28 28 M28 12 L12 28', 40);
   return `<span data-lcs-chip="${kind}"${correct ? ' data-lcs-correct="1"' : ''} style="flex:0 0 auto;display:inline-flex;width:46px;height:46px;border-radius:50%;border:2.5px solid ${GRID};background:#FFFFFF;align-items:center;justify-content:center">` +
     `<svg width="34" height="34" viewBox="0 0 40 40"><path d="${path}" fill="none" stroke="${kind === 'yes' ? TEAL : CORAL}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
 }
@@ -372,7 +372,7 @@ function makeAddSubMoreType(cfg) {
         const scr = !!(ctx && ctx.screen);
         const cards = ps.map((p) => {
           const box = `<span data-lcs-markbox="1"${scr ? ' data-lcs-pick="1"' + (p.isWrong ? ' data-lcs-key-ring="1"' : '') : ''} style="position:relative;flex:0 0 auto;width:34px;height:34px;border:2.5px solid ${INK};border-radius:6px;background:#FFFFFF;display:inline-block">` +
-            (key && p.isWrong ? `<svg data-lcs-key-sample="1" style="position:absolute;inset:3px" width="25" height="25" viewBox="0 0 40 40"><path d="M8 8 L32 32 M32 8 L8 32" stroke="${CORAL}" stroke-width="6" stroke-linecap="round"/></svg>` : '') + `</span>`;
+            (key && p.isWrong ? `<svg data-lcs-key-sample="1" style="position:absolute;inset:3px" width="25" height="25" viewBox="0 0 40 40"><path d="${require('../../lib/yes-mark.js').noMark('M8 8 L32 32 M32 8 L8 32', 40)}" stroke="${CORAL}" stroke-width="6" stroke-linecap="round"${require('../../lib/yes-mark.js').noMark('x', 40) === 'x' ? '' : ' fill="none"'}/></svg>` : '') + `</span>`;
           return `<div class="ws-card-stage" data-lcs-err="${p.a}${p.op}${p.b}=${p.shown}" data-lcs-wrong="${p.isWrong ? 1 : 0}" style="justify-content:space-between;align-items:center;gap:8px;padding:0 18px 0 46px">` +
             `<span style="display:flex;align-items:center;gap:7px">${NUM(p.a, 29)}${SIGN(p.op, 27)}${NUM(p.b, 29)}${SIGN('=', 27)}${NUM(p.shown, 29)}</span>` +
             `<span style="display:flex;align-items:center;gap:10px">${box}${scr ? answerBox({ w: 70, h: 40, answer: p.isWrong ? p.r : '' }).replace('class="ws-answerbox"', 'class="ws-answerbox" data-lcs-optional="1"') : answerBox({ w: 70, h: 40, answer: p.isWrong ? p.r : '' })}</span></div>`;

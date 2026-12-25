@@ -83,7 +83,22 @@ const TALLERKEN = {
   ],
 };
 const tallerken = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: TALLERKEN, i18n: spec.i18n });
+// fi, 2026-12-24 (fi-defects): the Finnish school teaches the lautasmalli (Ruokavirasto): half of the plate vegetables, a quarter potatoes, pasta or
+// rice, a quarter fish, meat, egg or beans; the slice of bread belongs to the meal. No bagel, muffin or bacon.
+const LAUTANEN = {
+  bins: [
+    { key: 'green', label: { en: 'Vegetables, fruit and berries', fi: 'Kasvikset, hedelmät ja marjat' } },
+    { key: 'carbs', label: { en: 'Potatoes, pasta, bread and porridge', fi: 'Peruna, pasta, leipä ja puuro' } },
+    { key: 'protein', label: { en: 'Fish, meat and eggs', fi: 'Kala, liha ja kananmuna' } },
+  ],
+  items: [
+    ...PLATE.items.filter((it) => it.bin === 'green'),
+    ...PLATE.items.filter((it) => it.bin === 'carbs' && it.noun !== 'baguette'),
+    ...['egg', 'fish', 'ham'].map((noun) => ({ theme: 'At the Supermarket', noun, bin: 'protein' })),
+  ],
+};
+const lautanen = makeScienceCategorySort({ id: 'G1-207', slug: 'food-groups', gradeBand: 'G1', exerciseType: 'science-sort', difficulty: spec.difficulty, data: LAUTANEN, i18n: spec.i18n });
 const fourGroups = spec.build;
-const OWN = { sv: plate, fr: familles, nl: schijf, no: tallerken };
+const OWN = { sv: plate, fr: familles, nl: schijf, no: tallerken, fi: lautanen };
 spec.build = function (coord, ctx) { const own = OWN[String(coord.locale || 'en').slice(0, 2)]; return own ? own.build(coord, ctx) : fourGroups.call(this, coord, ctx); };
 module.exports = spec;

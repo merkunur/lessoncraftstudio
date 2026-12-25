@@ -81,7 +81,7 @@
       "sv": "Hitta var den första meningen slutar. Sätt rätt skiljetecken där och i slutet. Tryck på Aa och ge meningarna stor bokstav.",
       "da": "Find ud af, hvor den første sætning slutter. Sæt det rigtige tegn der og til sidst. Tryk på Aa, og giv sætningerne stort bogstav.",
       "no": "Finn ut hvor den første setningen slutter. Sett riktig skilletegn der og på slutten. Trykk på Aa og gi setningene stor bokstav.",
-      "fi": "Etsi, mihin ensimmäinen lause loppuu. Laita oikea lopetusmerkki siihen ja loppuun. Napauta Aa ja korjaa isot kirjaimet."
+      "fi": "Etsi, mihin ensimmäinen virke loppuu. Laita oikea lopetusmerkki siihen ja loppuun. Napauta Aa ja korjaa isot kirjaimet."
     }
   },
   "compound-words": {
@@ -109,7 +109,7 @@
       "sv": "Ordet står tre gånger med ett streck. Tryck på det där strecket står där det andra ordet börjar.",
       "da": "Ordet står tre gange med en streg. Tryk på det, hvor stregen står dér, hvor det andet ord begynder.",
       "no": "Ordet står tre ganger med en strek. Trykk på det der streken står der det andre ordet begynner.",
-      "fi": "Sana on kolme kertaa, ja jokaisessa on viiva. Napauta sitä, jossa viiva on toisen sanan alussa."
+      "fi": "Sana on kirjoitettu kolme kertaa, ja jokaisessa on viiva. Napauta sitä, jossa viiva on toisen sanan alussa."
     },
     "match": {
       "en": "Look at the first picture. Tap the picture that finishes the word.",
@@ -266,7 +266,7 @@
       "sv": "Läs varje mening. Tryck på ordet som passar i rutan.",
       "da": "Læs hver sætning. Tryk på det ord, der passer i feltet.",
       "no": "Les hver setning. Trykk på ordet som passer i ruta.",
-      "fi": "Lue jokainen lause. Napauta sanaa, joka sopii laatikkoon."
+      "fi": "Lue jokainen virke. Napauta sanaa, joka sopii laatikkoon."
     },
     "choice": {
       "en": "Read each sentence. Tap the word that fits.",
@@ -279,7 +279,7 @@
       "sv": "Läs varje mening. Tryck på ordet som passar.",
       "da": "Læs hver sætning. Tryk på det ord, der passer.",
       "no": "Les hver setning. Trykk på ordet som passer.",
-      "fi": "Lue jokainen lause. Napauta sopivaa sanaa."
+      "fi": "Lue jokainen virke. Napauta sopivaa sanaa."
     },
     "match": {
       "en": "Read each sentence. Tap the picture that fills the gap.",
@@ -292,7 +292,7 @@
       "sv": "Läs varje mening. Tryck på bilden som passar i luckan.",
       "da": "Læs hver sætning. Tryk på det billede, der passer i det tomme felt.",
       "no": "Les hver setning. Trykk på bildet som passer i luka.",
-      "fi": "Lue jokainen lause. Napauta kuvaa, joka täydentää aukon."
+      "fi": "Lue jokainen virke. Napauta kuvaa, joka sopii aukkoon."
     },
     "story": {
       "en": "Read the story. Tap the word that fits each gap.",
@@ -359,7 +359,7 @@
       "sv": "Tryck på den bild och det ord som visar motsatsen.",
       "da": "Tryk på det billede og ord, der viser det modsatte.",
       "no": "Trykk på bildet og ordet som viser det motsatte.",
-      "fi": "Napauta kuvaa ja sanaa, jotka ovat vastakohta."
+      "fi": "Napauta kuvaa ja sanaa, jotka ovat vastakohtia."
     },
     "choice": {
       "en": "Tap the word that means the opposite.",
@@ -372,7 +372,7 @@
       "sv": "Läs ordet. Tryck på det ord som betyder motsatsen.",
       "da": "Læs ordet. Tryk på det ord, der betyder det modsatte.",
       "no": "Les ordet. Trykk på ordet som betyr det motsatte.",
-      "fi": "Lue sana. Napauta sanaa, joka tarkoittaa vastakohtaa."
+      "fi": "Lue sana. Napauta sen vastakohtaa."
     },
     "prefix": {
       "en": "Tap the word that is the opposite.",
@@ -621,7 +621,7 @@
       "sv": "Läs varje mening. Tryck på bilden som meningen handlar om, eller på rätt tal.",
       "da": "Læs hver sætning. Tryk på det billede, sætningen handler om, eller på det tal, der passer.",
       "no": "Les hver setning. Trykk på bildet setningen handler om, eller på riktig tall.",
-      "fi": "Lue jokainen lause. Napauta kuvaa tai numeroa, joka sopii lauseeseen."
+      "fi": "Lue jokainen virke. Napauta kuvaa tai numeroa, joka sopii virkkeeseen."
     },
     "steps": {
       "en": "Read the whole sentence. Look at the colored part. Tap the picture or number it is about.",
@@ -634,7 +634,7 @@
       "sv": "Läs hela meningen. Tryck på bilden som den markerade delen handlar om, eller på rätt tal.",
       "da": "Læs hele sætningen. Tryk på det billede, den markerede del handler om, eller på det tal, der passer.",
       "no": "Les hele setningen. Trykk på bildet den markerte delen handler om, eller på riktig tall.",
-      "fi": "Lue koko lause. Napauta kuvaa tai numeroa, joka sopii korostettuun osaan."
+      "fi": "Lue koko virke. Napauta kuvaa tai numeroa, joka sopii korostettuun osaan."
     },
     "truth": {
       "en": "Read each sentence and look at the row. Is it true or false? Tap your answer.",
@@ -647,7 +647,7 @@
       "sv": "Läs varje mening och titta på raden. Är meningen sann eller falsk? Tryck på ditt svar.",
       "da": "Læs hver sætning, og se på rækken. Er sætningen rigtig eller forkert? Tryk på dit svar.",
       "no": "Les hver setning og se på bilderekka. Er setningen sann eller usann? Trykk på svaret ditt.",
-      "fi": "Lue jokainen lause ja katso kuvariviä. Onko se totta vai tarua? Napauta vastaustasi."
+      "fi": "Lue jokainen virke ja katso kuvariviä. Onko se totta vai tarua? Napauta vastaustasi."
     }
   },
   "reading-comprehension": {
@@ -677,7 +677,7 @@
       "sv": "Tryck på bilden som rimmar på den första bilden.",
       "no": "Trykk på bildet som rimer på det første bildet.",
       "da": "Tryk på det billede, der rimer på det første billede.",
-      "fi": "Napauta kuvaa, joka rimmaa ensimmäisen kuvan kanssa."
+      "fi": "Napauta kuvaa, jonka nimi rimmaa ensimmäisen kuvan nimen kanssa."
     },
     "judge": {
       "en": "Do the two words rhyme? Tap the check mark or the X.",
@@ -690,7 +690,7 @@
       "sv": "Rimmar de två orden? Tryck på bocken eller krysset.",
       "no": "Rimer de to ordene? Trykk på haken eller krysset.",
       "da": "Rimer de to ord? Tryk på fluebenet eller krydset.",
-      "fi": "Rimmaavatko sanat? Napauta väkästä tai ruksia."
+      "fi": "Rimmaavatko sanat? Napauta O (oikein), jos ne rimmaavat, tai V (väärin), jos eivät."
     },
     "sort": {
       "en": "Tap the big picture that rhymes with this picture.",
@@ -703,7 +703,7 @@
       "sv": "Tryck på den stora bilden som rimmar på den här bilden.",
       "no": "Trykk på det store bildet som rimer på dette bildet.",
       "da": "Tryk på det store billede, der rimer på dette billede.",
-      "fi": "Napauta isoa kuvaa, joka rimmaa tämän kuvan kanssa."
+      "fi": "Napauta isoa kuvaa, jonka nimi rimmaa tämän kuvan nimen kanssa."
     },
     "verse": {
       "en": "Tap the word that rhymes and finishes the verse.",
@@ -729,7 +729,7 @@
       "sv": "Tryck på bilden som ordet rimmar på. Rimmar det inte på någon, tryck på krysset.",
       "no": "Trykk på bildet som dette ordet rimer på. Rimer det ikke på noen, trykker du på krysset.",
       "da": "Tryk på det billede, ordet rimer på. Rimer det ikke på nogen af dem, så tryk på krydset.",
-      "fi": "Napauta kuvaa, jonka kanssa sana rimmaa. Jos se ei rimmaa minkään kanssa, napauta ruksia."
+      "fi": "Napauta kuvaa, jonka kanssa sana rimmaa. Jos se ei rimmaa minkään kanssa, napauta rastia."
     },
     "sortNone": {
       "en": "Tap the big picture that rhymes with this picture. Tap the X if it does not rhyme with any of them.",
@@ -742,7 +742,7 @@
       "sv": "Tryck på den stora bilden som rimmar på den här bilden. Tryck på krysset om den inte rimmar på någon av dem.",
       "no": "Trykk på det store bildet som rimer på dette bildet. Trykk på krysset hvis det ikke rimer på noen av dem.",
       "da": "Tryk på det store billede, der rimer på dette billede. Tryk på krydset, hvis det ikke rimer på nogen af dem.",
-      "fi": "Napauta isoa kuvaa, joka rimmaa tämän kuvan kanssa. Napauta ruksia, jos kuva ei rimmaa minkään kanssa."
+      "fi": "Napauta isoa kuvaa, jonka nimi rimmaa tämän kuvan nimen kanssa. Napauta rastia, jos mikään nimi ei rimmaa."
     },
     "stringPlain": {
       "en": "Tap the picture this word rhymes with.",
@@ -770,7 +770,7 @@
       "sv": "Tryck på orden i rätt ordning så att det blir en mening.",
       "da": "Tryk på ordene i den rigtige rækkefølge, så de danner en sætning.",
       "no": "Trykk på ordene i riktig rekkefølge, slik at de danner en setning.",
-      "fi": "Napauta sanoja oikeassa järjestyksessä niin, että niistä tulee lause."
+      "fi": "Napauta sanoja oikeassa järjestyksessä niin, että niistä tulee virke."
     }
   },
   "singular-plural": {
@@ -865,7 +865,7 @@
       "sv": "Läs ljuden i rutorna ett i taget. Ljuda ihop dem till ett ord och tryck på bilden som passar.",
       "da": "Læs lydene i kasserne, og lyd dem sammen til et ord. Tryk på det billede, der passer.",
       "no": "Les lydene i rutene og trekk dem sammen til et ord. Trykk på bildet som passer til ordet.",
-      "fi": "Lue laatikoiden äänteet ja liu’uta ne yhteen sanaksi. Napauta kuvaa, joka sopii sanaan."
+      "fi": "Lue laatikoiden äänteet ja yhdistä ne sanaksi. Napauta kuvaa, joka sopii sanaan."
     }
   },
   "spelling-rules": {
@@ -1027,7 +1027,7 @@
       "sv": "Klappa ordet. Tryck där det är rätt skrivet med ett streck mellan stavelserna.",
       "da": "Klap ordet. Tryk der, hvor det er skrevet rigtigt med en streg mellem stavelserne.",
       "no": "Klapp ordet. Trykk der det er skrevet riktig med en strek mellom stavelsene.",
-      "fi": "Taputa sana. Napauta kohtaa, jossa sana on kirjoitettu oikein viiva tavujen välissä."
+      "fi": "Taputa sanan tavut. Napauta sanaa, jossa tavuviivat ovat oikeissa paikoissa."
     },
     "missing": {
       "en": "Say the picture word. One syllable is missing. Tap the missing syllable.",
@@ -1852,7 +1852,7 @@
       "sv": "Tryck på omkretsen: sträckan hela vägen runt.",
       "da": "Tryk på omkredsen: afstanden hele vejen rundt.",
       "no": "Trykk på omkretsen: avstanden hele veien rundt.",
-      "fi": "Napauta piiriä: matka koko kierroksen ympäri."
+      "fi": "Laske kuvion piiri eli matka reunaa pitkin koko kuvion ympäri. Napauta oikeaa lukua."
     },
     "object": {
       "en": "Tap the object with the same shape.",
@@ -2023,7 +2023,7 @@
       "sv": "Se upp — skalan går i steg om 5! Tryck på värdet för varje stapel.",
       "da": "Pas på — skalaen går i spring på 5! Tryk på værdien af hver søjle.",
       "no": "Pass på — skalaen går i steg på 5! Trykk på verdien til hver søyle.",
-      "fi": "Varo — asteikko etenee viiden välein! Napauta jokaisen pylvään arvoa."
+      "fi": "Huomaa: asteikko etenee viiden välein! Napauta jokaisen pylvään arvoa."
     },
     "most": {
       "en": "Look at the graph. Tap the one with the MOST.",
@@ -2036,7 +2036,7 @@
       "sv": "Titta på diagrammet. Tryck på den med FLEST.",
       "da": "Se på diagrammet. Tryk på den med FLEST.",
       "no": "Se på diagrammet. Trykk på den med FLEST.",
-      "fi": "Katso kuvaajaa. Napauta sitä, jota on ENITEN."
+      "fi": "Katso diagrammia. Napauta sitä, jota on ENITEN."
     },
     "tallest": {
       "en": "Look at the bars. Tap the one with the most.",
@@ -2062,7 +2062,7 @@
       "sv": "Använd diagrammet. Tryck på svaret på varje bildfråga.",
       "da": "Brug diagrammet. Tryk på svaret på hvert billedspørgsmål.",
       "no": "Bruk diagrammet. Trykk på svaret på hvert bildespørsmål.",
-      "fi": "Käytä kuvaajaa. Napauta jokaisen kuvakysymyksen vastausta."
+      "fi": "Käytä diagrammia. Napauta jokaisen kuvakysymyksen vastausta."
     },
     "plot": {
       "en": "Count the X marks above each number. Tap how many.",
@@ -2140,7 +2140,7 @@
       "sv": "Räkna bilderna av varje sort. Tryck på en ruta för varje bild du räknar.",
       "da": "Tæl billederne af hver slags. Tryk på et felt for hvert billede, du tæller.",
       "no": "Tell bildene av hver sort. Trykk på en rute for hvert bilde du teller.",
-      "fi": "Laske, montako kuvaa kutakin lajia on. Napauta kaaviosta yhtä ruutua jokaista laskemaasi kuvaa kohti."
+      "fi": "Laske, montako kuvaa kutakin lajia on. Napauta diagrammista yhtä ruutua jokaista laskemaasi kuvaa kohti."
     }
   },
   "hundreds-chart-puzzles": {
@@ -2235,7 +2235,7 @@
       "sv": "Varje sak ligger på rutor. Räkna dem och tryck på längden.",
       "da": "Hver ting står på felter. Tæl dem, og tryk på længden.",
       "no": "Hver ting står på enhetsruter. Tell dem og trykk på lengden.",
-      "fi": "Jokainen esine on ruuduilla. Laske ne ja napauta pituutta."
+      "fi": "Laske, montako ruutua pitkä jokainen esine on. Napauta lukua."
     },
     "order": {
       "en": "Measure each object with its squares. Tap 1 for the shortest, 2 for the middle one and 3 for the longest.",
@@ -2261,7 +2261,7 @@
       "sv": "Mät båda sakerna. Tryck på hur många enheter längre den ena är.",
       "da": "Mål begge ting. Tryk på, hvor mange enheder længere den ene er.",
       "no": "Mål begge tingene. Trykk på hvor mange enheter lengre den ene er.",
-      "fi": "Mittaa molemmat esineet. Napauta lukua, joka kertoo, montako yksikköä toinen on pidempi."
+      "fi": "Laske, montako ruutua pitkiä esineet ovat. Napauta lukua, joka kertoo, montako ruutua pidempi toinen on."
     },
     "ruler": {
       "en": "Each object starts at 0. Read the ruler and tap how many units long it is.",
@@ -2274,7 +2274,7 @@
       "sv": "Varje sak börjar vid 0. Läs linjalen och tryck på hur många enheter lång den är.",
       "da": "Hver ting starter ved 0. Læs linealen, og tryk på, hvor mange enheder lang den er.",
       "no": "Hver ting starter på 0. Les linjalen og trykk på hvor mange enheter lang den er.",
-      "fi": "Jokainen esine alkaa 0:sta. Lue viivain ja napauta pituutta yksikköinä."
+      "fi": "Jokainen esine alkaa nollasta. Lue viivain ja napauta pituutta senttimetreinä."
     },
     "thermometer": {
       "en": "Read each thermometer. Tap the temperature it shows.",
@@ -2326,7 +2326,7 @@
       "sv": "Läs av varje mätkanna och våg. Tryck på svaret.",
       "da": "Aflæs hvert målebæger og hver vægt. Tryk på svaret.",
       "no": "Les av hvert litermål og hver skålvekt. Trykk på svaret.",
-      "fi": "Lue mitta-astian ja vaa'an lukema. Napauta vastausta."
+      "fi": "Lue mitta-astian ja vaa’an lukema. Napauta vastausta."
     },
     "jugs": {
       "en": "Read the scale on each jug. Tap how many milliliters are inside.",
@@ -2352,7 +2352,7 @@
       "sv": "Titta på vikterna på varje våg. Tryck på hur många gram saken väger.",
       "da": "Se på lodderne på hver vægt. Tryk på, hvor mange gram tingen vejer.",
       "no": "Se på loddene på hver skålvekt. Trykk på hvor mange gram tingen veier.",
-      "fi": "Katso vaa'an punnuksia. Napauta lukua, joka kertoo, montako grammaa esine painaa."
+      "fi": "Katso vaa’an punnuksia. Napauta lukua, joka kertoo, montako grammaa esine painaa."
     }
   },
   "mental-math": {
@@ -2886,7 +2886,7 @@
       "sv": "Följ hoppen från pricken. Tryck på talet där du landar.",
       "da": "Følg hoppene fra prikken. Tryk på det tal, du lander på.",
       "no": "Følg hoppene fra prikken. Trykk på tallet du lander på.",
-      "fi": "Seuraa hyppyjä pisteestä. Napauta lukua, johon osut."
+      "fi": "Seuraa hyppyjä pisteestä. Napauta lukua, johon päädyt."
     },
     "sum": {
       "en": "Count the hops on the line. Tap the answer.",
@@ -3424,7 +3424,7 @@
       "sv": "Tryck på en ruta en gång för en bock, två gånger för ett kryss och en tredje gång för att sudda ut den. Ge varje barn en bock.",
       "da": "Tryk på et felt én gang for et flueben, to gange for et kryds og en tredje gang for at slette det. Giv hvert barn ét flueben.",
       "no": "Trykk på en rute én gang for en hake, to ganger for et kryss og en tredje gang for å fjerne merket. Gi hvert barn én hake.",
-      "fi": "Napauta ruutua kerran, niin siihen tulee väkänen, kahdesti, niin tulee ruksi, ja kolmannen kerran, niin se tyhjenee. Anna jokaiselle lapselle yksi väkänen."
+      "fi": "Napauta ruutua kerran, niin siihen tulee O (oikein), kahdesti, niin tulee V (väärin), ja kolmannen kerran, niin se tyhjenee. Anna jokaiselle lapselle yksi O."
     },
     "grid-two": {
       "en": "Tap a box once for a check mark, twice for an X, a third time to clear it. Give each child one check mark in each of the two top grids.",
@@ -3437,7 +3437,7 @@
       "sv": "Tryck på en ruta en gång för en bock, två gånger för ett kryss och en tredje gång för att sudda ut den. Ge varje barn en bock i vart och ett av de två översta rutnäten.",
       "da": "Tryk på et felt én gang for et flueben, to gange for et kryds og en tredje gang for at slette det. Giv hvert barn ét flueben i hvert af de to øverste skemaer.",
       "no": "Trykk på en rute én gang for en hake, to ganger for et kryss og en tredje gang for å fjerne merket. Gi hvert barn én hake i hver av de to øverste tabellene.",
-      "fi": "Napauta ruutua kerran, niin siihen tulee väkänen, kahdesti, niin tulee ruksi, ja kolmannen kerran, niin se tyhjenee. Anna jokaiselle lapselle yksi väkänen kumpaankin ylempään ruudukkoon."
+      "fi": "Napauta ruutua kerran, niin siihen tulee O (oikein), kahdesti, niin tulee V (väärin), ja kolmannen kerran, niin se tyhjenee. Anna jokaiselle lapselle yksi O kumpaankin ylempään ruudukkoon."
     },
     "read": {
       "en": "Tap the check mark if the sentence is true, or the X if it is false.",
@@ -3450,7 +3450,7 @@
       "sv": "Tryck på bocken om meningen stämmer, eller på krysset om den inte stämmer.",
       "da": "Tryk på fluebenet, hvis sætningen er rigtig, eller på krydset, hvis den er forkert.",
       "no": "Trykk på haken hvis setningen er sann, eller på krysset hvis den er usann.",
-      "fi": "Napauta väkästä, jos lause on totta, tai ruksia, jos se ei ole totta."
+      "fi": "Ruudukossa O tarkoittaa kyllä ja V ei. Napauta O (oikein), jos lause on totta, tai V (väärin), jos se ei ole totta."
     }
   },
   "patterns": {

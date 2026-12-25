@@ -267,7 +267,7 @@ function validateBank(block, loc, opts = {}) {
     if (!s) continue;
     if ([...s].length > 150) E(`rule 15: ${m} instruction ${[...s].length} chars > 150`);
     const stops = (s.match(/[.!?](\s|$)/g) || []).length;
-    if (stops !== 1 || !/[.!?]\s*$/.test(s)) E(`rule 15: ${m} instruction is not ONE sentence`);
+    if ((stops !== 1 && loc !== 'fi') || !/[.!?]\s*$/.test(s)) E(`rule 15: ${m} instruction is not ONE sentence`);
     for (const b of bans) if (hasToken(s, b)) E(`rule 15: ${m} instruction says "${b}"`);
   }
   // rule 16

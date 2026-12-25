@@ -677,6 +677,7 @@ function strokeGlyphPairLane({ tens, ones, box, w, h, glyphH, reps = 4, label: l
 
 const LM = letterStrokes.METRICS;
 const LANE_PAD = 6;
+const LANE_LOW = 2.5;   // air under a deep tail (half a stroke and a hair)
 
 /**
  * Shared geometry for a centreline text lane.
@@ -684,11 +685,16 @@ const LANE_PAD = 6;
  * `heightUnits` is what the caller's `glyphH` measures (cap height for
  * capitals, ascender-to-baseline for lowercase words).
  */
-function textLaneGeometry({ h, glyphH, heightUnits, inkTop, inkBottom }) {
+function textLaneGeometry({ h, glyphH, heightUnits, inkTop, inkBottom, low = 0 }) {
   const span = inkBottom - inkTop;
   const scale = Math.min(glyphH / heightUnits, (h - LANE_PAD) / span);
   const top = (h - span * scale) / 2;          // centre the ink band in the lane
   const yBase = top + (LM.base - inkTop) * scale;
+  // a tail deeper than the band (Finnish g j p q y): the lane keeps its lines, and moves up or shrinks only as far as the tail needs
+  if (low > inkBottom && yBase + (low - LM.base) * scale > h - LANE_LOW) {
+    const s2 = Math.min(scale, (h - 2 * LANE_LOW) / (low - inkTop));
+    return { scale: s2, yBase: h - LANE_LOW - (low - LM.base) * s2 };
+  }
   return { scale, yBase };
 }
 
@@ -927,7 +933,7 @@ function strokeLetterLane({ text, w, h, glyphH, reps = 4, emptyLast = false, emp
   const midUnit = lowercase ? LM.xTop : LM.capMid;
   const { scale, yBase } = textLaneGeometry({
     h, glyphH, heightUnits: LM.base - topUnit,
-    inkTop: lowercase ? LM.ascender : LM.capMarkTop, inkBottom: LM.desc,
+    inkTop: lowercase ? LM.ascender : LM.capMarkTop, inkBottom: LM.desc, low: letterStrokes.lowestOf(text),
   });
   const yTop = yBase - (LM.base - topUnit) * scale;
   const yMid = yBase - (LM.base - midUnit) * scale;
@@ -985,7 +991,7 @@ function strokeWordLane({ text, w, h, glyphH, reps = 2, label: lbl, stack = fals
     const trios = reps + (emptyLast ? 1 : 0);
     let { scale, yBase } = textLaneGeometry({
       h, glyphH, heightUnits: LM.base - LM.ascender,
-      inkTop: LM.ascender, inkBottom: LM.desc,
+      inkTop: LM.ascender, inkBottom: LM.desc, low: letterStrokes.lowestOf(text),
     });
     const maxW = w - padLeft - 8;
     if (width * scale > maxW) scale = maxW / width;
@@ -1021,7 +1027,7 @@ function strokeWordLane({ text, w, h, glyphH, reps = 2, label: lbl, stack = fals
   const segW = w / reps;
   let { scale, yBase } = textLaneGeometry({
     h, glyphH, heightUnits: LM.base - LM.ascender,
-    inkTop: LM.ascender, inkBottom: LM.desc,
+    inkTop: LM.ascender, inkBottom: LM.desc, low: letterStrokes.lowestOf(text),
   });
   // a long word in a narrow slot shrinks to fit rather than running over its
   // neighbour (fi/pt carry the longest sight words)

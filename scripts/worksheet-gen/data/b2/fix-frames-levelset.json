@@ -1870,7 +1870,7 @@
   {
    "id": "ls-L5",
    "kind": "simple",
-   "text": "Tehtävässä on viisi {noun}.",
+   "text": "Kirjassa on viisi {noun}.",
    "noun": "partitive",
    "uses": [
     "fix"

@@ -4,16 +4,16 @@
     "short": "Vahvistaa laskutaitoa ja lukukäsitettä."
   },
   "counting-frames": {
-    "full": "Kymmenkehys antaa lapselle selkeän rakenteen laskemiseen sekä viiden ja kymmenen muodostamiseen lukukäsitteen ytimessä.",
-    "short": "Vahvistaa lukukäsitettä kymmenkehyksellä."
+    "full": "Kymppiruudukko antaa lapselle selkeän rakenteen laskemiseen sekä viiden ja kymmenen muodostamiseen lukukäsitteen ytimessä.",
+    "short": "Vahvistaa lukukäsitettä kymppiruudukolla."
   },
   "tally-counting": {
     "full": "Lukumäärien merkitseminen tukkimiehen kirjanpidolla opettaa jäsentämään tietoa ja laskemaan tehokkaasti viiden ryhmissä.",
     "short": "Harjoittaa laskemista tukkimiehen merkeillä."
   },
   "number-charts": {
-    "full": "Lukutaulun käyttö vahvistaa lukujen järjestystä, hyppylaskun kuvioita ja varhaista paikka-arvon ymmärtämistä.",
-    "short": "Vahvistaa lukujen järjestystä ja kuvioita."
+    "full": "Lukutaulun käyttö vahvistaa lukujen järjestystä, lukujonotaitoja ja paikka-arvon ymmärtämistä.",
+    "short": "Vahvistaa lukujen järjestyksen ja lukujonojen hallintaa."
   },
   "comparing-numbers": {
     "full": "Lukujen vertailu suuremmaksi, pienemmäksi ja yhtä suureksi rakentaa suuruusajattelua kaiken myöhemmän laskennan pohjaksi.",
@@ -32,20 +32,20 @@
     "short": "Tekee laskemisesta näkyvää lukusuoralla."
   },
   "base-ten": {
-    "full": "Kymppi- ja ykköspalikat muuttavat abstraktin paikka-arvon näkyväksi: sadat, kymmenet ja ykköset yhdellä silmäyksellä.",
-    "short": "Konkretisoi paikka-arvon kymppipalikoilla."
+    "full": "Kymppien ja ykkösten erottaminen toisistaan tekee paikka-arvosta näkyvän ja ymmärrettävän.",
+    "short": "Vahvistaa paikka-arvon ymmärtämistä."
   },
   "telling-time": {
-    "full": "Viisarikellon lukeminen tasatunnein, puolin tunnein ja viiden minuutin tarkkuudella rakentaa arjessa tarvittavan elämäntaidon.",
-    "short": "Harjoittaa viisarikellon lukemista tunnein."
+    "full": "Viisarikellon lukeminen tasatunneista ja puolista tunneista viiden minuutin tarkkuuteen on arjessa tarvittava taito.",
+    "short": "Harjoittaa viisarikellon lukemista."
   },
   "fractions": {
-    "full": "Puolikkaiden, kolmas- ja neljäsosien värittäminen, nimeäminen ja vertailu antaa konkreettisen ensikosketuksen murtolukuihin.",
-    "short": "Konkreettinen ensikosketus murtolukuihin."
+    "full": "Murto-osien värittäminen, nimeäminen ja vertailu tekee murtoluvuista konkreettisia.",
+    "short": "Vahvistaa murtolukujen ymmärtämistä."
   },
   "graphing-data": {
-    "full": "Pylväs- ja kuvakaavioiden lukeminen opettaa jäsentämään tietoa ja vastaamaan sitä koskeviin kysymyksiin.",
-    "short": "Vahvistaa varhaisia tilastotaitoja kaavioilla."
+    "full": "Pylväs- ja kuvadiagrammien lukeminen opettaa jäsentämään tietoa ja vastaamaan sitä koskeviin kysymyksiin.",
+    "short": "Vahvistaa varhaisia tilastotaitoja diagrammeilla."
   },
   "arrays-multiplication": {
     "full": "Riveistä ja sarakkeista koostuvat kuvarivistöt muuttavat toistuvan yhteenlaskun kertolaskuajattelun pohjaksi.",
@@ -53,15 +53,15 @@
   },
   "geometry": {
     "full": "Muotojen nimeäminen, sivujen ja kulmien laskeminen sekä symmetrian tutkiminen rakentaa geometrian tilakäsitteistöä.",
-    "short": "Vahvistaa muotoja ja geometria-ajattelua."
+    "short": "Vahvistaa muotojen tuntemusta ja geometrista ajattelua."
   },
   "measurement": {
-    "full": "Viivoittimella ja yksikkökuutioilla mittaaminen sekä pituuksien vertailu rakentaa käytännön mittaustajua askel askeleelta.",
-    "short": "Vahvistaa käytännön mittaustajua viivoittimella."
+    "full": "Mittaaminen ja mittojen vertailu rakentavat käytännön mittaustaitoa askel askeleelta.",
+    "short": "Vahvistaa mittaamisen taitoja."
   },
   "visual-logic": {
-    "full": "Kuvasudoku ja päättelyruudukot haastavat päättelytaitoja: jokaisella pulmalla on täsmälleen yksi oikea ratkaisu.",
-    "short": "Haastaa loogista päättelyä kuvapulmilla."
+    "full": "Pulmien ratkaiseminen haastaa päättelytaitoja: jokaisella pulmalla on täsmälleen yksi oikea ratkaisu.",
+    "short": "Haastaa loogista päättelyä."
   },
   "visual-discrimination": {
     "full": "Varjojen, peilikuvien ja joukosta eroavan etsiminen kehittää hahmottamista, joka on sujuvan lukemisen taustalla.",
@@ -73,7 +73,7 @@
   },
   "patterns": {
     "full": "Kuviojonojen jatkaminen ja täydentäminen rakentaa algebrallista ajattelua, joka alkaa kauan ennen algebraa.",
-    "short": "Vahvistaa kuvioita ja varhaista algebraa."
+    "short": "Vahvistaa kuviojonojen jatkamista ja varhaista algebraa."
   },
   "position-words": {
     "full": "Ylä, ala, vasen ja oikea heräävät eloon kuvatilanteissa, jotka rakentavat sijaintisanastoa ja suuntatajua.",
@@ -128,8 +128,8 @@
     "short": "Opettaa numeroiden oikean kirjoitustavan."
   },
   "letter-tracing": {
-    "full": "Isojen kirjainten jäljentäminen viivastolle vahvistaa kirjainmuotojen muistamista ja varmoja kynänvetoja kirjoittamisen pohjaksi.",
-    "short": "Vahvistaa isojen kirjainten kirjoittamista."
+    "full": "Kirjainten jäljentäminen viivastolle vahvistaa kirjainmuotojen muistamista ja varmoja kynänvetoja kirjoittamisen pohjaksi.",
+    "short": "Vahvistaa kirjainten kirjoittamista."
   },
   "sight-words": {
     "full": "Yleisten sanojen lukeminen, jäljentäminen ja kirjoittaminen sujuvoittaa lukemista, jolloin huomio riittää tekstin merkitykseen.",
@@ -140,8 +140,8 @@
     "short": "Harjoittaa saksien käyttöä ja luokittelua."
   },
   "color-by-number": {
-    "full": "Koodin ja värin yhdistäminen muuttaa tarkan katsomisen ja pienet laskut kuvaksi, jonka lapsi haluaa saada valmiiksi.",
-    "short": "Vahvistaa laskusujuvuutta värittämällä."
+    "full": "Koodin ja värin yhdistäminen harjoittaa tarkkaa katsomista, ja työn tuloksena syntyy kuva.",
+    "short": "Harjoittaa ohjeen mukaan värittämistä."
   },
   "mazes": {
     "full": "Ainoan oikean reitin etsiminen labyrintista kehittää hahmottamista, kynänhallintaa ja kärsivällistä ongelmanratkaisua.",
@@ -149,11 +149,11 @@
   },
   "number-bonds": {
     "full": "Hajotelmien täydentäminen näyttää, miten luku jakautuu osiin, ja rakentaa perustan sujuvalle päässälaskulle.",
-    "short": "Vahvistaa lukujen hajottamista kymmeneen."
+    "short": "Vahvistaa lukujen hajotelmien osaamista."
   },
   "mental-math": {
-    "full": "Yhteen- ja vähennyslaskut päässä lukualueella 0–20 rakentavat laskusujuvuuden, jonka varaan kirjalliset laskutavat perustuvat.",
-    "short": "Vahvistaa laskusujuvuutta lukualueella 0–20."
+    "full": "Päässä laskeminen rakentaa laskusujuvuutta, jonka varaan kirjalliset laskutavat perustuvat.",
+    "short": "Vahvistaa laskusujuvuutta."
   },
   "fact-families": {
     "full": "Saman lukukolmikon neljän laskun täydentäminen näyttää, miten yhteen- ja vähennyslasku ovat toistensa käänteisiä toimituksia.",
@@ -216,8 +216,8 @@
     "short": "Harjoittaa luetun ymmärtämistä värittämällä."
   },
   "number-of-the-day": {
-    "full": "Yhden luvun esittäminen lukusanana, kymppeinä ja ykkösinä, naapurilukuina ja lukusuoralla rakentaa vahvan lukukäsityksen.",
-    "short": "Rakentaa lukukäsitystä monella esitystavalla."
+    "full": "Yhden luvun esittäminen lukusanana, kymppeinä ja ykkösinä, naapurilukuina ja lukusuoralla rakentaa vahvan lukukäsitteen.",
+    "short": "Rakentaa lukukäsitettä monella esitystavalla."
   },
   "write-the-word": {
     "full": "Kuvan nimen kirjoittaminen viivalle sanapankin avulla tai ilman harjoittaa kirjoittamista äänteistä kirjaimiin.",
@@ -260,35 +260,35 @@
     "short": "Harjoittaa koordinaattien lukemista."
   },
   "letter-of-the-week": {
-    "full": "Viikon kirjain -tehtävät esikouluun ja 1. luokalle: jäljennä iso ja pieni kirjain, ympyröi kuvat, jotka alkavat kirjaimella, ja etsi äänne sanan sisältä. Tulostettava PDF.",
+    "full": "Viikon kirjain -tehtävät esiopetukseen ja 1. luokalle: jäljennä iso ja pieni kirjain, ympyröi kuvat, jotka alkavat kirjaimella, ja etsi äänne sanan sisältä. Tulostettava PDF.",
     "short": "Viikon kirjain: jäljennä, etsi ja kirjoita"
   },
   "sound-boxes": {
-    "full": "Äännelaatikot esikouluun ja 1. luokalle: sano sana hitaasti ja kirjoita yksi äänne jokaiseen laatikkoon, laske äänteet ja yhdistä ne sanaksi. Tulostettava PDF.",
+    "full": "Äännelaatikot esiopetukseen ja 1. luokalle: sano sana hitaasti ja kirjoita yksi äänne jokaiseen laatikkoon, laske äänteet ja yhdistä ne sanaksi. Tulostettava PDF.",
     "short": "Äännelaatikot: yksi äänne, yksi laatikko"
   },
   "feelings": {
-    "full": "Tunnetaidot esikouluun: tunnista tunneilmeet, yhdistä ilme ja tunnesana, lajittele mukavat ja ikävät tunteet ja kerro, miltä tänään tuntuu. Tulostettava PDF.",
+    "full": "Tunnetaidot esiopetukseen: tunnista tunneilmeet, yhdistä ilme ja tunnesana, lajittele mukavat ja ikävät tunteet ja kerro, miltä tänään tuntuu. Tulostettava PDF.",
     "short": "Tunnetaidot: tunnista ja nimeä tunteet"
   },
   "ordinal-numbers": {
-    "full": "Järjestysluvut esikouluun ja 1. luokalle: ensimmäinen, toinen, kolmas — etsi paikka jonossa, kirjoita järjestysluvut ja kerro, kuka voittaa kilpailun. Tulostettava PDF.",
+    "full": "Järjestysluvut esiopetukseen ja 1. luokalle: ensimmäinen, toinen, kolmas — etsi paikka jonossa, kirjoita järjestysluvut ja kerro, kuka voittaa kilpailun. Tulostettava PDF.",
     "short": "Järjestysluvut: ensimmäinen, toinen, kolmas"
   },
   "days-and-months": {
-    "full": "Viikonpäivät ja kuukaudet esikouluun ja 1. luokalle: viikonpäivät järjestykseen, eilen ja huomenna, kuukaudet järjestykseen ja viikonpäivien lyhenteet. Tulostettava PDF.",
+    "full": "Viikonpäivät ja kuukaudet esiopetukseen ja 1. luokalle: viikonpäivät järjestykseen, eilen ja huomenna, kuukaudet järjestykseen ja viikonpäivien lyhenteet. Tulostettava PDF.",
     "short": "Viikonpäivät ja kuukaudet järjestykseen"
   },
   "seasons": {
-    "full": "Vuodenajat esikouluun ja 1. luokalle: lajittele kuvat vuodenaikoihin, vuodenaikakello, mikä ei kuulu joukkoon, kuukaudet ja vuodenajat, puu neljänä vuodenaikana. PDF.",
+    "full": "Vuodenajat esiopetukseen ja 1. luokalle: lajittele kuvat vuodenaikoihin, vuodenaikakello, mikä ei kuulu joukkoon, kuukaudet ja vuodenajat, puu neljänä vuodenaikana. PDF.",
     "short": "Vuodenajat: talvi, kevät, kesä ja syksy"
   },
   "all-about-me": {
-    "full": "Minä itse -tehtävät esikouluun: kirjoita nimi ja ikä, piirrä itsesi ja perheesi, lempiasiat, kasvojen osat ja mitä osaan. Tulostettava PDF.",
+    "full": "Minä itse -tehtävät esiopetukseen: kirjoita nimi ja ikä, piirrä itsesi ja perheesi, lempiasiat, kasvojen osat ja mitä osaan. Tulostettava PDF.",
     "short": "Minä itse: nimi, ikä, perhe ja lempiasiat"
   },
   "picture-word-cards": {
-    "full": "Kuvakortit esikouluun: leikattavat kuva- ja sanakortit, parit, yksikkö ja monikko, kaksikieliset kortit sekä tavukortit sanaseinälle ja muistipeliin. Tulostettava PDF.",
+    "full": "Kuvakortit esiopetukseen: leikattavat kuva- ja sanakortit, parit, yksikkö ja monikko, kaksikieliset kortit sekä tavukortit sanaseinälle ja muistipeliin. Tulostettava PDF.",
     "short": "Kuvakortit: leikkaa, nimeä ja lue"
   },
   "syllable-split": {
@@ -297,7 +297,7 @@
   },
   "syllable-reading": {
     "full": "Tavutaulukko 1. luokalle: lue tavut rivi kerrallaan, etsi kuvan sanan ensimmäinen tavu ja kirjoita se, umpitavut ja tavutetut sanat mukaan lukien. Tulostettava PDF.",
-    "short": "Tavutaulukko: lue tavut ja kirjoita"
+    "short": "Vahvistaa tavujen lukemista ja kirjoittamista."
   },
   "opposites": {
     "full": "Vastakohdat 1. luokalle: kirjoita vastakohta, yhdistä kuvaparit, täydennä lause, erota vastakohta samaa tarkoittavasta sanasta ja muodosta epä-sanoja. Tulostettava PDF.",
@@ -308,8 +308,8 @@
     "short": "Lue ja tee: ohjeen lukeminen ja toteutus"
   },
   "rhyming-words": {
-    "full": "Riimisanat esikouluun ja 1. luokalle: kuuntele loppusointu, ympyröi rimmaava kuva, lajittele riimisanat, täydennä loru ja keksi omia riimejä. Tulostettava PDF.",
-    "short": "Riimisanat: kuuntele ja kirjoita loppusointu"
+    "full": "Riimisanat esiopetukseen ja 1. luokalle: kuuntele loppusointu, ympyröi rimmaava kuva, lajittele riimisanat, täydennä loru ja keksi omia riimejä. Tulostettava PDF.",
+    "short": "Harjoittaa riimien kuuntelemista."
   },
   "hundreds-chart-puzzles": {
     "full": "Satataulun palat 1. ja 2. luokalle: täydennä luvut palaan, etsi palan paikka, seuraa nuolia, etsi virhe ja laske hypyt satataulussa. Tulostettava PDF.",
@@ -356,7 +356,7 @@
     "short": "Säämerkit, säätaulukko ja veden kiertokulku"
   },
   "recycling": {
-    "full": "Lapsi päättelee, mitä materiaalia esine on, ja lajittelee sen oikeaan astiaan: biojäte, paperi ja kartonki, lasi, metalli tai muovipakkaus.",
+    "full": "Lapsi päättelee, mitä materiaalia esine on, ja lajittelee sen oikeaan astiaan: biojäte, kartonkipakkaus, lasipakkaus, metalli tai muovipakkaus.",
     "short": "Jätteiden lajittelu materiaalin mukaan"
   },
   "cloze": {
@@ -384,7 +384,7 @@
     "short": "Ympyrä, neliö, kolmio ja suorakulmio"
   },
   "road-safety": {
-    "full": "Liikenneturvallisuus: liikennevalojen lukeminen, kadun turvallinen ylittäminen, liikennemerkit ja niiden merkitys sekä varoitus-, kielto- ja määräysmerkit.",
+    "full": "Liikenneturvallisuus: liikennevalojen lukeminen, kadun ylittäminen vaihe vaiheelta, liikennemerkit ja niiden merkitys sekä varoitus-, kielto- ja määräysmerkit.",
     "short": "Liikennevalot ja liikennemerkit"
   },
   "family": {

@@ -38,9 +38,9 @@ function wrap(spec) {
     // (round 10, lib/colour-art.js: a redrawn or new drawing whose native read passed in this role is read like any other tile)
     const CA = require('./colour-art.js');
     if (CA.on()) for (const r of page.r) for (const k of CA.readKeys(L, D.roles[r])) _allowed.add(k);
-    // (2026-12-23, nl-defects) a Dutch page that cannot be built from the drawings read in round 8 is built from the whole library: every such page is
+    // (2026-12-23, nl-defects; fi 2026-12-24, fi-defects) a Dutch or Finnish page that cannot be built from the drawings read in round 8 is built from the whole library: every such page is
     // looked at before it goes live. A page that can be built keeps its drawings. (The seed again: the first try used up the draws.)
-    if (L === 'nl' && ctx && ctx.rng && typeof ctx.rng.seed === 'string') {
+    if ((L === 'nl' || L === 'fi') && ctx && ctx.rng && typeof ctx.rng.seed === 'string') {
       try { return build0.call(this, params, ctx); } catch (e) { _allowed = null; return build0.call(this, params, { ...ctx, rng: require('./rng.js').makeRng(ctx.rng.seed) }); } finally { _allowed = null; }
     }
     try { return build0.call(this, params, ctx); } finally { _allowed = null; }
@@ -50,6 +50,6 @@ function wrap(spec) {
   return spec;
 }
 /** false when a listed page is building and theme/noun is neither read in its role nor on its live page */
-const allows = (theme, noun) => !_allowed || _allowed.has((String(theme) + '/' + String(noun)).toLowerCase());
+const allows = (theme, noun) => !_allowed || _allowed.has((String(theme) + '/' + String(noun)).toLowerCase()) || !!require('./counted-pictures.js').borrowed(theme, noun);   // (2026-12-25: a single thing in the place of a picture of several, on a page that counts)
 const active = () => !!_allowed;
 module.exports = { wrap, allows, active, data };

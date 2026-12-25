@@ -301,6 +301,15 @@ const LOC_PICTURES = {
     'animals bw 5/camel': 'fr-images/chameau-trait', 'farm animals bw/camel': 'fr-images/chameau-trait',
     'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
   },
+  fi: {
+    ...SHARED_PICTURES,
+    'around the house/glass': 'kitchen tools/glass', 'beach bw 2/cocktail': 'food bw 3/glass',   // (2026-12-25: a glass of red wine, a cocktail: no alcohol on a child's page)
+    'shapes/cone': 'fr-images/cone', 'shapes/cube': 'fr-images/cube', 'animals/jaguar': 'zoo animals/jaguar',
+    'birds 2/crow': 'sachunterricht/krake', 'miscellaneous/crow': 'sachunterricht/krake',
+    'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',
+    'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
+    'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+  },
 };
 /** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */
 function localPicture(theme, noun) {

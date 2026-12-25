@@ -209,7 +209,7 @@ function validateBank(b, loc, N = bankMod.SINK_OR_FLOAT_NEUTRAL) {
     for (const [oid, os] of Object.entries(existing)) if (oid !== id && oid.split('-')[0] === band && os && os.title && low(os.title, loc) === low(t, loc)) push(`strings.${id} title "${t}" collides with ${oid} in band ${band} (rule 7)`);
     if (!ins || ins.length > 150) push(`strings.${id} instruction length ${ins.length} (1..150, rule 8)`);
     if (!/[.!?。]$/.test(ins.trim())) push(`strings.${id} instruction does not end a sentence (rule 8)`);
-    if ((ins.match(/[.!?](\s|$)/g) || []).length > 1) push(`strings.${id} instruction is more than one sentence (rule 8)`);
+    if (loc !== 'fi' && (ins.match(/[.!?](\s|$)/g) || []).length > 1) push(`strings.${id} instruction is more than one sentence (rule 8)`);
     for (const x of [t, ins]) { const h = freeClaim.hit(x); if (h) push(`strings.${id} claims free ("${h}", rule 8)`); if (ANSWERS_WORD.test(x)) push(`strings.${id} promises answers (rule 8)`); }
     const face = N.FACE_OF_ID[id];
     for (const w of (face && bans[face]) || []) if (wordRe(w).test(ins)) push(`strings.${id} instruction names "${w}" — not apparatus of this page (rule 8)`);

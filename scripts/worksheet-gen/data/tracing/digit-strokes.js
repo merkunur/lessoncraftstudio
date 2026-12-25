@@ -51,6 +51,16 @@ const FORMS = {
     1: [{ d: 'M 38 32 L 55 12 L 55 130', angle: -50 }],
     7: [{ d: 'M 20 14 L 82 14 L 46 130', angle: 0 }],
   },
+  // fi (fi-defects, 2026-12-24): the national model of 1 August 2016 (Opetushallitus, drawn by Jarno Lukkarila): the 7 has its
+  // crossbar back; Yle 3-8594767, Kaleva 1834479. The 1 keeps its short flag.
+  finnish: {
+    ...SHARED,
+    1: [{ d: 'M 38 32 L 55 12 L 55 130', angle: -50 }],
+    7: [
+      { d: 'M 20 14 L 82 14 L 46 130', angle: 0 },
+      { d: 'M 34 72 L 72 72', angle: 0 },
+    ],
+  },
   continental: {
     ...SHARED,
     1: [{ d: 'M 28 46 L 55 12 L 55 130', angle: -52 }],
@@ -71,10 +81,10 @@ const FORM_BY_LOCALE = {
   // pt-BR = PLAIN per the native panel ruling (2026-09-01): Brazilian school
   // caligraphy models use the simple 1 and uncrossed 7.
   pt: 'plain',
-  // nl/sv/no/da/fi panels all ruled the same school pair: short-flag 1 +
+  // nl/sv/no/da panels all ruled the same school pair: short-flag 1 +
   // UNCROSSED 7 (the crossed 7 is adult handwriting there, not the model).
   // Continental crossed-7 survives only where its panels confirmed it.
-  nl: 'dutch', sv: 'dutch', no: 'dutch', da: 'dutch', fi: 'dutch',
+  nl: 'dutch', sv: 'dutch', no: 'dutch', da: 'dutch', fi: 'finnish',
   de: 'continental', fr: 'continental', it: 'continental',
 };
 

@@ -1,5 +1,5 @@
 /**
- * locale-head.js: the French, Dutch and Norwegian browser title and description of a worksheet page (2026-12-22, after a French
+ * locale-head.js: the French, Dutch, Norwegian and (2026-12-24) Finnish browser title and description of a worksheet page (2026-12-22, after a French
  * teacher's review of the template; the same points hold for Dutch and Norwegian).
  * The shared composer glues parts together that are no sentence in these languages ("Fiche imprimable gratuite : X Facile Fiche
  * d'exercices pour CE1.", "Gratis printbaar X Werkblad voor Kleuters.", "Gratis utskrivbart X Arbeidsark for 1. trinn."). Here:
@@ -37,9 +37,19 @@ const L = {
     free: () => 'Arbeidsark til utskrift', plain: 'Arbeidsark',
     aim: 'Mål: ', aimable: /^[^:]+$/, key: 'Med fasit.', pdf: 'Last ned som PDF.', print: 'Last ned som PDF, klar til kopiering.', open: 'Til bruk på skolen og hjemme.',
   },
+  // (2026-12-24) Finnish inflects: the grade stands in a case of its own (1. luokalle, esiopetukseen), a theme name only after "teema: " in its
+  // basic form. A goal that begins with a verb ("Vahvistaa laskutaitoa.") is a sentence about the sheet and stays one; a noun phrase follows "Tavoite: "
+  fi: {
+    bw: /\s*\(?M\s*[&/]?\s*V\)?(?=\s|$)/, inBw: ' mustavalkoisena', theme: 'teema: ', keep: /^(Yhdysvaltain|Thanksgiving)/,
+    level: { helppo: 'helppo taso', normaali: 'perustaso', vaikea: 'vaikea taso' }, sheet: 'arkki ',
+    short: (g) => g, inTitle: (g) => (/^\d/.test(g) ? new RegExp(g.charAt(0) + '\\.\\s*luok', 'i') : g === 'Esiopetus' ? /esiopetu|esikoulu|eskari/i : /varhaiskasvatu/i),
+    who: (g) => (/^\d/.test(g) ? g.replace(/luokka$/, 'luokalle') : g === 'Esiopetus' ? 'esiopetukseen' : 'varhaiskasvatukseen'),
+    free: () => 'Tulostettava tehtäväarkki', plain: 'Tehtäväarkki',
+    aim: 'Tavoite: ', aimable: /^(?!\p{Lu}\p{Ll}*(?:aa|ää|ee|soi)(?!\p{L})|(?:Lue|Opi|Minä|Lapsi|Oppilas|Kun|Pieni)(?!\p{L}))[^:]+$/u, key: 'Mukana vastaukset.', pdf: 'Lataa PDF.', print: 'Lataa PDF, valmis kopioitavaksi.', open: 'Kouluun ja kotiin.',
+  },
 };
 /** the words with which the teacher page of a file calls its answers: the description may promise them only when one is there */
-const KEY_WORD = { fr: />\s*(?:Le )?Corrigé/i, nl: />\s*(?:De )?(?:Antwoorden|Oplossing)/i, no: />\s*(?:Fasit|Svar)\b/i };
+const KEY_WORD = { fr: />\s*(?:Le )?Corrigé/i, nl: />\s*(?:De )?(?:Antwoorden|Oplossing)/i, no: />\s*(?:Fasit|Svar)\b/i, fi: />\s*(?:Vastaukset|Vastausavain|Ratkaisut)\b/i };
 const hasKey = (locale, html) => !!(KEY_WORD[locale] && html && KEY_WORD[locale].test(html));
 const lc = (s) => (/^\p{Lu}(?:\p{Lu}|\d)/u.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1));   // CP, CE1 keep their capitals
 const len = (s) => [...s].length;
@@ -48,7 +58,10 @@ const curly = (s) => String(s || '').replace(/(\p{L}|\d)'(?=\p{L}|\d|\s|$)/gu, '
 /** a black-and-white picture folder says so in words, never with the mark of the folder (NB, ZW, S/H) */
 function themeName(locale, key, raw) {
   if (locale === 'nl' && key === 'birds_2' && raw) return 'Meer vogels';   // the number of a picture folder says nothing to a teacher
+  if (locale === 'fi' && raw && key === 'around_the_house') return 'Kotona';   // "Kodin ympärillä" is around the outside of a house
+  if (locale === 'fi' && raw && key === 'birds_2') return 'Linnut (2)';
   if (locale === 'fr' && raw) raw = raw.replace(/ et (Nature|Vacances)(?=\s|$)/, (m, w) => ' et ' + w.toLowerCase());   // « voyages et vacances »: no capital inside a French name
+  if (locale === 'fi' && raw) raw = raw.replace(/ ja (Luonto|Loma)(?=\s|$)/, (m, w) => ' ja ' + w.toLowerCase());   // "Koti ja luonto": no capital inside a Finnish name
   if (!raw || !key || !L[locale] || !/_bw(_\d+)?$/.test(key)) return raw || null;
   const n = (/_bw_(\d+)$/.exec(key) || [])[1];
   return raw.replace(L[locale].bw, '').replace(/\s+\d+$/, '').trim() + L[locale].inBw + (n ? ' (' + n + ')' : '');
@@ -80,7 +93,7 @@ function localeHead(o) {
   const long = list([W.level[m] || m, sheet]), brief = list([m, sheet]);
   // too long: first the word "niveau" goes, then the level (the sheet number still tells the pages apart), then the last part of the
   // page name (behind its colon, comma or first question mark); the class stays
-  const cuts = []; for (let i = T.length - 1; i > 12; i--) if (/[:,?!(]/.test(T[i]) || (T[i] === '–')) { const c = cutAt(T, i); if (!/-$/.test(c) && only(o.locale, c)) cuts.push(c); }
+  const cuts = []; for (let i = T.length - 1; i > 12; i--) if ((/[:,?!(]/.test(T[i]) || (T[i] === '–')) && !(o.locale === 'fi' && /[:,–]/.test(T[i]) && /\S/.test(T[i + 1] || ''))) { const c = cutAt(T, i); if (!/-$/.test(c) && only(o.locale, c)) cuts.push(c); }
   const tries = [[T, long], [T, brief], ...(sheet ? [[T, sheet]] : []), ...cuts.flatMap((c) => [[c, brief], ...(sheet ? [[c, sheet]] : [])])];
   // (2026-12-22, G2-250 fr) the easy and the hard ladder of a page can carry the same sheet numbers as the middle one: the level stays while the title is at most 80
   const all70 = tries.map(([t, x]) => join([t, theme, grade, x])); const withLevel = join([T, theme, grade, brief]);

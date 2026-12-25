@@ -59,7 +59,7 @@
   },
   "questions": {
     "orange": "Kelluuko appelsiini kuorineen? Kelluuko se ilman kuorta?",
-    "cargo": "Montako kuutiota muovailuvahavene jaksaa kantaa ennen kuin se uppoaa?"
+    "cargo": "Montako kuutiota muovailuvahavene jaksaa kantaa, ennen kuin se uppoaa?"
   },
   "forbidden": [
     "painavat esineet uppoavat",
@@ -140,8 +140,8 @@
       "instruction": "Vaaka näyttää, kumpi on painavampi: ympyröi se, joka kelluu vedessä."
     },
     "G2-382": {
-      "title": "Muovailuvaha kellumaan: muodon muuttamisen kokeilu",
-      "instruction": "Väritä ympyrä sieltä, mihin kukin muovailuvahan muoto päätyy, ympyröi esine, joka kelluu, ja piirrä isoon astiaan oma muovailuvahaveneesi."
+      "title": "Kelluuko muovailuvaha? Kokeilu eri muodoilla",
+      "instruction": "Kelluuko muoto vai uppoaako se? Väritä oikea ympyrä. Ympyröi esine, joka kelluu. Piirrä isoon astiaan oma muovailuvahaveneesi."
     },
     "G2-383": {
       "title": "Totta vai tarua? Kelluminen ja uppoaminen",

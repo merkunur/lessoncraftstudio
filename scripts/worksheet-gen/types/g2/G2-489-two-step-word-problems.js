@@ -269,7 +269,7 @@ module.exports = {
       (d.place && !d.lines ? `<div style="flex:1 1 auto;display:flex;gap:14px;align-items:stretch;min-height:40px"><div data-lcs-dots style="flex:1;min-width:0;background-color:${T.white};background-image:radial-gradient(circle,#C8BFAE 1.6px,transparent 1.8px);background-size:26px 24px;background-position:2px 2px;border:2px solid ${T.creamDeep};border-radius:12px"></div>${d.steps ? '' : `<div style="display:flex;align-items:center">${box(it.s2)}</div>`}</div>` : '') + '</div>');
     if (checkRows) return { rows, meta: {} };
     return {
-      bodyHtml: `<div data-ws-content data-lcs-two-steps${d.lines ? ` data-lcs-lines="${d.eqGiven ? 1 : 0}|${d.check ? 1 : 0}|${lab.letter}"` : ''}${d.place ? ` data-lcs-place="${d.max}|${d.tens ? 1 : 0}|${d.muldiv ? 2 : d.store ? 100 : 10}|${d.muldiv ? 1 : 0}"` : ''} style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:12px;min-height:0">${rows.join('')}</div>`,
+      bodyHtml: `<div data-ws-content data-lcs-two-steps${d.lines ? ` data-lcs-lines="${d.eqGiven ? 1 : 0}|${d.check ? 1 : 0}|${lab.letter}"` : ''}${d.place ? ` data-lcs-place="${d.max}|${d.tens ? 1 : 0}|${d.muldiv ? 2 : d.store ? 100 : 10}|${d.muldiv ? 1 : 0}"` : ''} style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;gap:12px;min-height:0">${require('../../lib/empty-box.js').emptyBox(rows.join(''))}</div>`,
       meta: { stories: items.map((it) => `${it.story} → ${it.n1}${it.o1}${it.n2}=${it.s1}, ${it.s1}${it.o2}${it.n3}=${it.s2}`) },
     };
   },

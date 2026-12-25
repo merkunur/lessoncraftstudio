@@ -47,7 +47,7 @@ const CHROME = {
 
 const ATTRIBUTION = 'Made with LessonCraftStudio.com';
 // (2026-12-22) the footer speaks the language of the page: it was the only English line of a page
-const ATTRIBUTION_BY_LOC = { fr: 'Créé avec LessonCraftStudio.com', sv: 'Skapat med LessonCraftStudio.com', no: 'Laget med LessonCraftStudio.com', nl: 'Gemaakt met LessonCraftStudio.com', de: 'Erstellt mit LessonCraftStudio.com' };
+const ATTRIBUTION_BY_LOC = { fr: 'Créé avec LessonCraftStudio.com', sv: 'Skapat med LessonCraftStudio.com', no: 'Laget med LessonCraftStudio.com', nl: 'Gemaakt met LessonCraftStudio.com', de: 'Erstellt mit LessonCraftStudio.com', fi: 'Tehty palvelussa LessonCraftStudio.com' };
 const attribution = (locale) => ATTRIBUTION_BY_LOC[String(locale || '').slice(0, 2)] || ATTRIBUTION;
 
 // Small white star inside the coral instruction badge (a friendly "look here").

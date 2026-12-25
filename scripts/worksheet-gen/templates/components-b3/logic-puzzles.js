@@ -104,7 +104,7 @@ function glyphChip({ kind, px = 40, attrs = '', on = false }) {
 function statementRow({ n, html, glyph = 40, truth = null, mode = null, px }) {
   // Level Set (2026-10-15): mode 'screen' stamps the true glyph data-lcs-correct (the tap-choice answer) + a label on both;
   // mode 'key' circles the true glyph. Absent = byte-identical.
-  const ga = (k) => (mode === 'screen' ? `data-lcs-label="${k === 'yes' ? '✓' : '✗'}"${(truth ? 'yes' : 'no') === k ? ' data-lcs-correct' : ''}` : '');
+  const ga = (k) => (mode === 'screen' ? `data-lcs-label="${k === 'yes' ? require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✓' : 'O' : require('../../lib/yes-mark.js').yesMark('✓', 24) === '✓' ? '✗' : 'V'}"${(truth ? 'yes' : 'no') === k ? ' data-lcs-correct' : ''}` : '');
   const gon = (k) => mode === 'key' && (truth ? 'yes' : 'no') === k;
   if (!(n >= 1)) throw new Error('statementRow: n must be >= 1');
   if (typeof html !== 'string' || !html.trim()) throw new Error('statementRow: html must be a non-empty string');

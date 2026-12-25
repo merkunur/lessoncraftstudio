@@ -82,7 +82,7 @@
     },
     "moon-phases-in-order": {
       "title": "Kuun vaiheet oikeassa järjestyksessä",
-      "instruction": "Katso rivin kiilasta, kasvaako vai pieneneekö kuu, ja kirjoita kuiden alle numerot 1–5 siinä järjestyksessä."
+      "instruction": "Rivin merkki kertoo, kasvaako vai pieneneekö kuu. Kirjoita kuiden alle numerot 1–5 siinä järjestyksessä."
     },
     "moon-phase-names": {
       "title": "Kuun vaiheiden nimet",
@@ -90,11 +90,11 @@
     },
     "day-and-night-model": {
       "title": "Miksi on päivä ja yö?",
-      "instruction": "Katso, missä Aurinko on, ja rengasta taulukosta jokaisen numeroidun nastan kohdalta päivä tai yö."
+      "instruction": "Katso, missä Aurinko on. Ympyröi taulukosta jokaisen numeron kohdalta päivä tai yö."
     },
     "planets-in-order": {
       "title": "Planeetat järjestyksessä Auringosta",
-      "instruction": "Kirjoita jokaisen planeetan nimi sen viivalle alkaen Aurinkoa lähimmästä, ja käytä jokaisen kortin nimeä kerran."
+      "instruction": "Kirjoita planeetat järjestykseen viivoille. Aloita planeetasta, joka on lähimpänä Aurinkoa."
     },
     "planet-sizes": {
       "title": "Jättiläisplaneetat ja kiviplaneetat",

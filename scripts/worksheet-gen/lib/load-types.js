@@ -16,6 +16,8 @@ const { wrap: wrapCard } = require('./card-context.js');
 // (REVIEW-10 ruling 6) a page fix round 8 republishes draws a replacement only from read drawings or its live page's (lib/converge.js)
 const { wrap: wrapConverge } = require('./converge.js');
 const { wrap: wrapColourArt } = require('./colour-art.js');
+// (2026-12-25) a page that counts pictures never counts a picture of several things (lib/counted-pictures.js); every other page is byte for byte as before
+const { wrap: wrapCounted } = require('./counted-pictures.js');
 // a language's own page of an existing type, one file per batch (types/_shared/native/<loc>.<batch>.js; lib/native-pages.js)
 const { apply: applyNative } = require('./native-pages.js');
 // The chain is put on a spec ONCE: each wrapper only sees its own flag on the OUTERMOST function, so a spec wrapped a second time
@@ -26,7 +28,7 @@ const wrapInPlace = (spec) => {
   if (!spec || spec[CHAINED]) return spec;
   applyNative(spec);
   // (round 10: the outermost layer says which page builds — lib/colour-art.js lifts a passed redraw only in its language and role)
-  const s = wrapColourArt(wrapShould(wrapCard(wrapConverge(wrapInPlace0(spec)))));
+  const s = wrapColourArt(wrapCounted(wrapShould(wrapCard(wrapConverge(wrapInPlace0(spec))))));
   Object.defineProperty(s, CHAINED, { value: true });
   return s;
 };

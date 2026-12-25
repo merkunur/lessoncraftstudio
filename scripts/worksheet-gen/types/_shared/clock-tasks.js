@@ -781,7 +781,7 @@ function makeClockType(cfg) {
             const chip = card.querySelector('[data-lcs-target]');
             const want = `${svg.dataset.lcsH}:${String(svg.dataset.lcsM).padStart(2, '0')}`;
             if (!chip || chip.dataset.lcsTarget !== want) fails.push(`card ${i + 1}: chip != clock target ${want}`);
-            if (chip && chip.textContent.trim().replace(/^(\d+)\u00a0h(?:\u00a0(\d\d))?$/, (z, a, b) => a + ':' + (b || '00')) !== (chip.dataset.lcsShown || chip.dataset.lcsTarget)) fails.push(`card ${i + 1}: chip text != target`);
+            if (chip && chip.textContent.trim().replace(/^(\d+)\u00a0h(?:\u00a0(\d\d))?$/, (z, a, b) => a + ':' + (b || '00')).replace(/^(\d+)\.(\d\d)$/, '$1:$2') !== (chip.dataset.lcsShown || chip.dataset.lcsTarget)) fails.push(`card ${i + 1}: chip text != target`);
             if (chip && chip.dataset.lcsShown) { const [sh, sm] = chip.dataset.lcsShown.split(':').map(Number), [th, tm] = chip.dataset.lcsTarget.split(':').map(Number); if (sh % 12 !== th % 12 || sm !== tm || sh < 13) fails.push(`card ${i + 1}: the 24-hour time is not the face's time`); }
           } else if (mode === 'read-circle') {
             const svg = card.querySelector('[data-lcs-prim="clock"]');
@@ -875,8 +875,11 @@ function pickOption(it, want) {
  *  digital-clock drawing: these pages have none) is written so; the marks a gate or the screen reads keep h:mm. */
 const FR_TIME = /(?<![\d:])(\d{1,2}):(\d{2})(?![\d:])/g;
 const frTime = (s) => String(s).replace(FR_TIME, (m, h, x) => `${+h}\u00a0h${x === '00' ? '' : '\u00a0' + x}`);
+/** (fi-defects, 2026-12-24) Finnish writes 8.30 in running text and answers; the colon belongs to a digital clock */
+const fiTime = (s) => String(s).replace(FR_TIME, '$1.$2');
+const fiTimes = (html) => String(html).replace(/>([^<>]+)</g, (m, t) => '>' + fiTime(t) + '<').replace(/ data-lcs-label="([^"]*)"/g, (m, t) => ` data-lcs-label="${fiTime(t)}"`);
 const frTimes = (html) => String(html).replace(/>([^<>]+)</g, (m, t) => '>' + frTime(t) + '<').replace(/ data-lcs-label="([^"]*)"/g, (m, t) => ` data-lcs-label="${frTime(t)}"`);
-const plainTime = (s) => String(s).replace(/^(\d{1,2})[ \u00a0]h(?:[ \u00a0](\d{2}))?$/, (m, h, x) => `${h}:${x || '00'}`);
+const plainTime = (s) => String(s).replace(/^(\d{1,2})[ \u00a0]h(?:[ \u00a0](\d{2}))?$/, (m, h, x) => `${h}:${x || '00'}`).replace(/^(\d{1,2})\.(\d{2})$/, '$1:$2');
 /** the spec with its French pages (and unit-check pages) printing their times the French way */
 function withFrTimes(spec) {
   for (const k of ['build', 'checkPage']) {
@@ -884,6 +887,7 @@ function withFrTimes(spec) {
     const own = spec[k];
     spec[k] = function (args, ctx) {
       const r = own.call(this, args, ctx);
+      if (r && r.bodyHtml && String((args && args.locale) || '').slice(0, 2) === 'fi') return { ...r, bodyHtml: fiTimes(r.bodyHtml) };
       return r && r.bodyHtml && String((args && args.locale) || '').slice(0, 2) === 'fr' ? { ...r, bodyHtml: frTimes(r.bodyHtml) } : r;
     };
   }

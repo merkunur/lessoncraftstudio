@@ -4179,12 +4179,13 @@
     "instruction": "Lue jokainen lause. Ympyröi jokainen sana, joka kirjoitetaan isolla alkukirjaimella."
   },
   "G2-485": {
-    "title": "Verbien taivutus",
+    "title": "Taivuta verbi: me, te ja he",
     "instruction": "Taivuta verbi: kirjoita jokaiseen ruutuun muoto, joka sopii rivin alussa olevaan sanaan."
   },
   "G2-486": {
-    "title": "Adjektiivin taipuminen",
-    "instruction": "Valitse adjektiivin oikea muoto."
+    "title": "Punainen pallo, punaisen pallon: adjektiivi taipuu mukana",
+    "instruction": "Yhdistä sanat ja valitse oikea muoto.",
+    "printTitle": "Adjektiivi taipuu mukana"
   },
   "K-550": {
     "title": "Mikä on yläkäsite?",
@@ -6512,5 +6513,510 @@
     "title": "Pidin tästä kirjasta, koska …",
     "instruction": "Kerro mielipiteesi ja yksi syy.",
     "printTitle": "Pidin tästä kirjasta, koska …"
+  },
+  "G1-063": {
+    "title": "En, et, ei: kielteinen lause",
+    "instruction": "Valitse kieltosana ja yhdistä lauseet."
+  },
+  "G3-003": {
+    "title": "Miellekartta: kokoa, mitä luit",
+    "instruction": "Lue ja sijoita sanat miellekartan haaroihin.",
+    "printTitle": "Miellekartta: kokoa, mitä luit"
+  },
+  "G3-004": {
+    "title": "Jaa teksti kappaleisiin",
+    "instruction": "Kokoa virkkeistä kappaleita."
+  },
+  "G3-013": {
+    "title": "Yleisnimi vai erisnimi?",
+    "instruction": "Lajittele sanat yleisnimiin ja erisnimiin."
+  },
+  "G3-014": {
+    "title": "Talossa, talosta, taloon: mitä pääte kertoo?",
+    "instruction": "Etsi kuvaan sopiva virke ja sanaan sopiva kysymys.",
+    "printTitle": "Talossa, talosta, taloon: mitä pääte kertoo?"
+  },
+  "G3-015": {
+    "title": "Numeraali: kolme, kolmas ja kolme kissaa",
+    "instruction": "Päättele, kertooko sana, kuinka monta vai monesko.",
+    "printTitle": "Numeraali: kolme, kolmas ja kolme kissaa"
+  },
+  "G3-016": {
+    "title": "Lukija vai lattia: -ija vai -ia?",
+    "instruction": "Katso kuvaa ja valitse oikein kirjoitettu sana.",
+    "printTitle": "Tarvitaanko j: -ija vai -ia?"
+  },
+  "G3-017": {
+    "title": "Linja-auto ja ilta-aurinko: yhdysmerkki",
+    "instruction": "Etsi yhdysmerkki ja vokaalit sen molemmin puolin.",
+    "printTitle": "Yhdysmerkki yhdyssanassa"
+  },
+  "G3-060": {
+    "title": "Siirrä tarina eiliseen",
+    "instruction": "Vaihda verbit imperfektiin."
+  },
+  "G3-103": {
+    "title": "Kuuntele virke, kirjoita ja tarkista itse",
+    "instruction": "Kuuntele ja kirjoita puuttuva sana.",
+    "printTitle": "Kuuntele virke, kirjoita ja tarkista itse"
+  },
+  "G3-151": {
+    "title": "Yksikkö ja monikko: kissa, kissat, kissan, kissojen",
+    "instruction": "Kirjoita puuttuva muoto ja erota yksikkö monikosta.",
+    "printTitle": "Yksikkö ja monikko"
+  },
+  "G3-154": {
+    "title": "Kukka ja kukan, pöytä ja pöydän: astevaihtelu",
+    "instruction": "Taivuta sana ja katso, mikä muuttuu keskellä.",
+    "printTitle": "Sana muuttuu keskeltä: astevaihtelu"
+  },
+  "G3-269": {
+    "title": "Löydä kirja kirjaston hyllystä",
+    "instruction": "Katso kirjan tarraa ja etsi oikea hylly.",
+    "printTitle": "Löydä kirja kirjaston hyllystä"
+  },
+  "G3-441": {
+    "title": "Kirjahylly ja koulunpiha: yhdyssanan ensimmäinen osa",
+    "instruction": "Jaa yhdyssanat osiin ja lajittele ne.",
+    "printTitle": "Yhdyssanan ensimmäinen osa"
+  },
+  "G3-442": {
+    "title": "Yläkäsite ja alakäsitteet: eläin, lintu, varis",
+    "instruction": "Etsi joukkoon kuulumaton sana ja ryhmän yläkäsite.",
+    "printTitle": "Yläkäsite ja alakäsitteet"
+  },
+  "G3-454": {
+    "title": "Hassut sanat: mihin sanaluokkaan ne kuuluvat?",
+    "instruction": "Päättele keksityn sanan sanaluokka.",
+    "printTitle": "Hassut sanat ja sanaluokat"
+  },
+  "G3-501": {
+    "title": "Syy ja seuraus tietotekstissä",
+    "instruction": "Lue ja valitse, miksi jotakin tapahtuu.",
+    "printTitle": "Syy ja seuraus tietotekstissä"
+  },
+  "G3-548": {
+    "title": "Fakta vai mielipide?",
+    "instruction": "Lue virke ja päätä, onko se fakta vai mielipide."
+  },
+  "G3-654": {
+    "title": "Nyt ja eilen: preesens ja imperfekti",
+    "instruction": "Päättele, tapahtuuko se nyt vai tapahtuiko se eilen.",
+    "printTitle": "Nyt ja eilen: preesens ja imperfekti"
+  },
+  "G3-657": {
+    "title": "Iso, isompi, isoin: vertailumuodot",
+    "instruction": "Vertaa kuvia ja valitse sopiva muoto.",
+    "printTitle": "Vertaa: adjektiivin vertailumuodot"
+  },
+  "G3-668": {
+    "title": "Virhe-etsivä: tarkistan oman tekstini",
+    "instruction": "Tee neljä kierrosta ja valitse oikea virke.",
+    "printTitle": "Virhe-etsivä: tarkistan oman tekstini"
+  },
+  "G3-670": {
+    "title": "Ennen lukemista: mitä jo tiedän?",
+    "instruction": "Arvaa ensin ja tarkista sitten tekstistä.",
+    "printTitle": "Ennen lukemista: mitä jo tiedän?"
+  },
+  "G3-671": {
+    "title": "Lukiessa: alleviivaa avainsanat",
+    "instruction": "Lue ja valitse jokaisen kappaleen avainsanat.",
+    "printTitle": "Lukiessa: alleviivaa avainsanat"
+  },
+  "G3-672": {
+    "title": "Mikä on kappaleen ydinasia?",
+    "instruction": "Lue ja valitse jokaisen kappaleen ydinasia."
+  },
+  "G3-676": {
+    "title": "Valitse kirja, josta pidät",
+    "instruction": "Lue takakannet ja päättele, millaisia kirjat ovat."
+  },
+  "G3-678": {
+    "title": "Kirjakeskustelu: kerro, mitä ajattelet",
+    "instruction": "Lue kertomus ja mieti, mitä sanoisit siitä.",
+    "printTitle": "Kirjakeskustelu: kerro, mitä ajattelet"
+  },
+  "G3-684": {
+    "title": "Kertomus, runo vai näytelmä?",
+    "instruction": "Tunnista kolme tekstilajia ja niiden osat."
+  },
+  "G3-737": {
+    "title": "Lue sujuvasti ja eläytyen",
+    "instruction": "Lue ääneen ja pidä tauot merkkien kohdalla."
+  },
+  "G3-738": {
+    "title": "Vastaus tekstistä tai rivien välistä",
+    "instruction": "Lue kertomus. Etsi osa vastauksista, päättele loput.",
+    "printTitle": "Vastaus tekstistä tai rivien välistä"
+  },
+  "G3-739": {
+    "title": "Miltä päähenkilöstä tuntuu?",
+    "instruction": "Lue ja päättele, miltä päähenkilöstä tuntuu."
+  },
+  "G3-740": {
+    "title": "Aihe ja teema: mitä tarina haluaa sanoa?",
+    "instruction": "Lue ja valitse kertomukselle aihe ja teema.",
+    "printTitle": "Aihe ja teema: mitä tarina haluaa sanoa?"
+  },
+  "G3-741": {
+    "title": "Luen kokonaisen kirjan: lukupäiväkirja",
+    "instruction": "Pidä lukupäiväkirjaa omasta kirjastasi.",
+    "printTitle": "Luen kokonaisen kirjan: lukupäiväkirja"
+  },
+  "G3-743": {
+    "title": "Sanaluokat tekstissä: viisi väriä",
+    "instruction": "Lajittele sanat viiteen sanaluokkaan.",
+    "printTitle": "Sanaluokat tekstissä: viisi väriä"
+  },
+  "G3-744": {
+    "title": "Aloitus, joka saa jatkamaan lukemista",
+    "instruction": "Tutki aloituksia ja paranna tylsää aloitusta.",
+    "printTitle": "Aloitus, joka saa jatkamaan lukemista"
+  },
+  "G3-745": {
+    "title": "Missä olemme? Kuvaa kaikilla aisteilla",
+    "instruction": "Päättele, mikä aisti huomaa asian, ja kuvaile paikkaa.",
+    "printTitle": "Missä olemme? Kuvaa kaikilla aisteilla"
+  },
+  "G3-746": {
+    "title": "Äkkiä, samaan aikaan, lopulta: sanat vievät tarinaa",
+    "instruction": "Valitse sana, joka kertoo ajasta, ja jatka virkkeitä.",
+    "printTitle": "Äkkiä ja lopulta: sanat vievät tarinaa"
+  },
+  "G3-748": {
+    "title": "Suunnitelmasta tarinaksi",
+    "instruction": "Lue valmis suunnitelma ja kirjoita tarina."
+  },
+  "G3-749": {
+    "title": "Muokkaa tekstiä: lisää, poista ja vaihda",
+    "instruction": "Vaihda, poista ja lisää sanoja.",
+    "printTitle": "Muokkaa tekstiä: lisää, poista ja vaihda"
+  },
+  "G3-750": {
+    "title": "Kaksi tähteä ja toive: rakentava palaute",
+    "instruction": "Päättele, onko palaute tähti, toive vai ei kumpikaan.",
+    "printTitle": "Kaksi tähteä ja toive: rakentava palaute"
+  },
+  "G3-751": {
+    "title": "Mistä tunnistan kansansadun?",
+    "instruction": "Lue satu ja etsi siitä kansansadun piirteitä."
+  },
+  "G3-752": {
+    "title": "Satuja eri maista",
+    "instruction": "Lue satu ja päättele, mitä se haluaa sanoa."
+  },
+  "G3-753": {
+    "title": "Kirjoitan sadun, jossa kaikki on toisin",
+    "instruction": "Yhdistä sadut ja kirjoita käänteisen sadun alku.",
+    "printTitle": "Kirjoitan sadun, jossa kaikki on toisin"
+  },
+  "G3-757": {
+    "title": "Kirjailijoita, jotka kirjoittivat lapsille",
+    "instruction": "Vertaa kahta kirjailijaa tietokorttien avulla.",
+    "printTitle": "Kirjailijoita, jotka kirjoittivat lapsille"
+  },
+  "G3-769": {
+    "title": "Iso vai pieni alkukirjain?",
+    "instruction": "Valitse iso tai pieni alkukirjain."
+  },
+  "G3-770": {
+    "title": "Tutut sanat oikein: enää, tervetuloa, sitä paitsi",
+    "instruction": "Valitse oikein kirjoitettu sana.",
+    "printTitle": "Tutut sanat oikein"
+  },
+  "G3-837": {
+    "title": "Lopetus, joka sitoo langat yhteen",
+    "instruction": "Valitse lopetus, joka liittyy tarinan pulmaan.",
+    "printTitle": "Lopetus, joka sitoo langat yhteen"
+  },
+  "G3-973": {
+    "title": "Vieras sana: päättele merkitys",
+    "instruction": "Lue ja päättele, mitä alleviivattu sana tarkoittaa.",
+    "printTitle": "Vieras sana: päättele merkitys"
+  },
+  "G3-979": {
+    "title": "Satu, eläinsatu vai paikallistarina?",
+    "instruction": "Lue tarinat ja päättele niiden laji.",
+    "printTitle": "Satu, eläinsatu vai paikallistarina?"
+  },
+  "G3-984": {
+    "title": "Pilvinen ja pilvetön: adjektiiveja johtimilla",
+    "instruction": "Valitse selitykseen sopiva adjektiivi.",
+    "printTitle": "Adjektiiveja johtimilla"
+  },
+  "G3-005": {
+    "title": "Ryhmäkeskustelu: kysy, kommentoi ja jatka",
+    "instruction": "Lue puheenvuorot ja kerro, mitä puhuja tekee.",
+    "printTitle": "Ryhmäkeskustelu: kysy, kommentoi ja jatka"
+  },
+  "G3-018": {
+    "title": "Kalevalan tarinoita: Sampo ja kantele",
+    "instruction": "Lue tarina ja laita tapahtumat järjestykseen.",
+    "printTitle": "Kalevalan tarinoita: Sampo ja kantele"
+  },
+  "G3-019": {
+    "title": "Loitsu: alkusointu, toisto ja poljento",
+    "instruction": "Lue loitsu, etsi alkusoinnut ja kirjoita oma loitsu.",
+    "printTitle": "Loitsu: alkusointu, toisto ja poljento"
+  },
+  "G3-020": {
+    "title": "Kenen kuva, kenen teksti? Kysy lupa",
+    "instruction": "Lue tilanteet ja päätä, tarvitsetko luvan.",
+    "printTitle": "Kenen kuva, kenen teksti? Kysy lupa"
+  },
+  "G3-045": {
+    "title": "Suomi ja viro: kielet, jotka ovat sukua",
+    "instruction": "Etsi viron sanoille parit suomesta.",
+    "printTitle": "Suomi ja viro: kielet, jotka ovat sukua"
+  },
+  "G3-047": {
+    "title": "Totta vai ei? Tarkista väite",
+    "instruction": "Lue teksti ja tarkista väitteet siitä."
+  },
+  "G3-113": {
+    "title": "Vanhoja ja uusia sanoja",
+    "instruction": "Yhdistä vanhat sanat selityksiin."
+  },
+  "G3-156": {
+    "title": "Pilkku ennen sanoja että, koska, jos ja kun",
+    "instruction": "Etsi yhdistävä sana ja lisää pilkku sen eteen.",
+    "printTitle": "Pilkku ennen sanoja että, koska, jos ja kun"
+  },
+  "G3-157": {
+    "title": "Arvoituksia ja sanaleikkejä",
+    "instruction": "Ratkaise arvoitukset ja leiki sanojen kirjaimilla."
+  },
+  "G3-158": {
+    "title": "Kansanlaulu on myös runo",
+    "instruction": "Lue laulu ja tutki sen säkeitä ja säkeistöjä."
+  },
+  "G3-262": {
+    "title": "Suomen murteita: vasta vai vihta?",
+    "instruction": "Yhdistä murresanat niiden merkityksiin.",
+    "printTitle": "Suomen murteita: vasta vai vihta?"
+  },
+  "G3-266": {
+    "title": "Eläinsadusta sarjakuvaksi",
+    "instruction": "Lue satu, laita hetket järjestykseen ja piirrä."
+  },
+  "G3-450": {
+    "title": "Sanan osat: vartalo, johdin ja pääte",
+    "instruction": "Lisää sanaan johdin ja selitä uusi sana.",
+    "printTitle": "Sanan osat: vartalo, johdin ja pääte"
+  },
+  "G3-459": {
+    "title": "Käsialatarkistus: koko, väli ja viiva",
+    "instruction": "Kirjoita sanat ja virke ja tarkista rivisi.",
+    "printTitle": "Käsialatarkistus: koko, väli ja viiva"
+  },
+  "G3-664": {
+    "title": "Johtolause alussa tai lopussa",
+    "instruction": "Etsi johtolause ja valitse oikeat merkit.",
+    "printTitle": "Johtolause alussa tai lopussa"
+  },
+  "G3-683": {
+    "title": "Haastattelu: hyviä kysymyksiä",
+    "instruction": "Etsi avoimet kysymykset ja järjestä haastattelu.",
+    "printTitle": "Haastattelu: hyviä kysymyksiä"
+  },
+  "G3-687": {
+    "title": "Luen lempitekstini yleisölle",
+    "instruction": "Harjoittele tekstiä taukojen avulla ja valitse oma teksti."
+  },
+  "G3-688": {
+    "title": "Pysäytyskuvat: näytä kohtaus keholla",
+    "instruction": "Näytä tunne ja tarinan kohta liikkumatta.",
+    "printTitle": "Pysäytyskuvat: näytä kohtaus keholla"
+  },
+  "G3-689": {
+    "title": "Luemme ja esitämme pienen näytelmän",
+    "instruction": "Jakakaa roolit, lukekaa näytelmä ja vastatkaa.",
+    "printTitle": "Luemme ja esitämme pienen näytelmän"
+  },
+  "G3-690": {
+    "title": "Oppimiskarttani: mitä osaan 3. luokan jälkeen",
+    "instruction": "Väritä taitojen saaret ja etsi oikea saari.",
+    "printTitle": "Oppimiskarttani: mitä osaan 3. luokan jälkeen"
+  },
+  "G3-694": {
+    "title": "Mielipidekirjoitus: minun mielestäni…",
+    "instruction": "Tunnista kirjoituksen osat ja täydennä oma.",
+    "printTitle": "Mielipidekirjoitus: minun mielestäni…"
+  },
+  "G3-703": {
+    "title": "Uutinen koulusta: mitä, missä, milloin?",
+    "instruction": "Lue uutinen, etsi vastaukset ja valitse otsikko.",
+    "printTitle": "Uutinen koulusta: mitä, missä, milloin?"
+  },
+  "G3-704": {
+    "title": "Rehtorille vai ystävälle? Sama asia, eri lukija",
+    "instruction": "Päättele, kenelle lauseet ovat, ja kirjoita viestit.",
+    "printTitle": "Rehtorille vai ystävälle? Sama asia, eri lukija"
+  },
+  "G3-705": {
+    "title": "Löytötavarat: kuvaile esine tarkasti",
+    "instruction": "Valitse tarkka kuvaus ja kuvaile oma esineesi.",
+    "printTitle": "Löytötavarat: kuvaile esine tarkasti"
+  },
+  "G3-706": {
+    "title": "Kirjoitan ohjeen, jota voi noudattaa",
+    "instruction": "Järjestä ohjeen vaiheet ja kirjoita käskyjä.",
+    "printTitle": "Kirjoitan ohjeen, jota voi noudattaa"
+  },
+  "G3-707": {
+    "title": "Puhekieli ja kirjakieli: mennään vai menemme?",
+    "instruction": "Lue lauseet ja päätä, ovatko ne puhekieltä.",
+    "printTitle": "Puhekieli ja kirjakieli: mennään vai menemme?"
+  },
+  "G3-747": {
+    "title": "Vuorosanat: kun henkilöt puhuvat",
+    "instruction": "Muuta puhekuplat vuorosanoiksi.",
+    "printTitle": "Vuorosanat: kun henkilöt puhuvat"
+  },
+  "G3-755": {
+    "title": "Runon kieli: riimi, toisto ja vertaus",
+    "instruction": "Lue runo ja etsi riimit, toisto ja vertaus.",
+    "printTitle": "Runon kieli: riimi, toisto ja vertaus"
+  },
+  "G3-756": {
+    "title": "Kirjoitan runon",
+    "instruction": "Kerää aistihavaintoja ja kirjoita niistä runo."
+  },
+  "G3-758": {
+    "title": "Sarjakuvan keinot: ruutu, puhekupla ja äänitehoste",
+    "instruction": "Lue sarjakuva ja tunnista kuplat ja tehosteet.",
+    "printTitle": "Sarjakuvan keinot: ruutu, kupla ja äänitehoste"
+  },
+  "G3-760": {
+    "title": "Lue ja ymmärrä tietoteksti",
+    "instruction": "Lue tietoteksti ja valitse oikeat vastaukset."
+  },
+  "G3-761": {
+    "title": "Sisällysluettelo ja hakemisto",
+    "instruction": "Etsi sisällysluettelosta oikea luku ja sivu.",
+    "printTitle": "Sisällysluettelo ja hakemisto"
+  },
+  "G3-762": {
+    "title": "Haen verkosta hyvillä hakusanoilla",
+    "instruction": "Valitse paras haku ja kirjoita sanat perusmuodossa.",
+    "printTitle": "Haen verkosta hyvillä hakusanoilla"
+  },
+  "G3-763": {
+    "title": "Kuka tekstin on tehnyt, ja miksi?",
+    "instruction": "Lue tekstit ja päättele, mitä kukin haluaa.",
+    "printTitle": "Kuka tekstin on tehnyt, ja miksi?"
+  },
+  "G3-764": {
+    "title": "Muistiinpanot: kirjoita vain tärkein",
+    "instruction": "Lue teksti ja poimi siitä avainsanat.",
+    "printTitle": "Muistiinpanot: kirjoita vain tärkein"
+  },
+  "G3-765": {
+    "title": "Taulukot ja kaaviot tietotekstissä",
+    "instruction": "Lue pylväsdiagrammi ja vastaa.",
+    "printTitle": "Taulukot ja kaaviot tietotekstissä"
+  },
+  "G3-766": {
+    "title": "Kirjoitan tietotekstin omin sanoin",
+    "instruction": "Lue muistiinpanot ja kirjoita niistä lyhyt teksti.",
+    "printTitle": "Kirjoitan tietotekstin omin sanoin"
+  },
+  "G3-767": {
+    "title": "Lopetusmerkit omassa tekstissä",
+    "instruction": "Lue virkkeet ja valitse jokaisen loppuun merkki.",
+    "printTitle": "Lopetusmerkit omassa tekstissä"
+  },
+  "G3-768": {
+    "title": "Pilkku luettelossa",
+    "instruction": "Lue virkkeet ja lisää luetteloihin pilkut."
+  },
+  "G3-772": {
+    "title": "Etsi sana sanakirjasta",
+    "instruction": "Tutki sanakirjan sivua ja etsi vastaukset."
+  },
+  "G3-773": {
+    "title": "Mielipide ja perustelu",
+    "instruction": "Lue perustelut ja kirjoita oma mielipiteesi."
+  },
+  "G3-774": {
+    "title": "Aktiivinen kuuntelu: toista omin sanoin",
+    "instruction": "Valitse vastaus, joka osoittaa kuuntelemista.",
+    "printTitle": "Aktiivinen kuuntelu: toista omin sanoin"
+  },
+  "G3-775": {
+    "title": "Neuvo tie ja seuraa ohjetta",
+    "instruction": "Seuraa reittiohjetta kartalla."
+  },
+  "G3-776": {
+    "title": "Valmistelen esitelmän: avainsanat ja kuva",
+    "instruction": "Valitse avainsanat ja järjestä esitelmän osat.",
+    "printTitle": "Valmistelen esitelmän: avainsanat ja kuva"
+  },
+  "G3-777": {
+    "title": "Pidän esitelmän: ääni, katse ja asento",
+    "instruction": "Valitse hyvät keinot ja harjoittele esitelmää.",
+    "printTitle": "Pidän esitelmän: ääni, katse ja asento"
+  },
+  "G3-778": {
+    "title": "Sama lause eri tavoin",
+    "instruction": "Lue lause ja päättele, miltä puhujasta tuntuu."
+  },
+  "G3-779": {
+    "title": "Kirjoitan kirjeen aikuiselle, jota en tunne",
+    "instruction": "Järjestä kirjeen osat ja kirjoita oma kirje.",
+    "printTitle": "Kirjoitan kirjeen aikuiselle, jota en tunne"
+  },
+  "G3-780": {
+    "title": "Kirja-arvostelu: suosittele kirjaa",
+    "instruction": "Lue arvostelun lauseita ja suosittele kirjaa.",
+    "printTitle": "Kirja-arvostelu: suosittele kirjaa"
+  },
+  "G3-781": {
+    "title": "Kirjoitan ja muokkaan tekstiä koneella",
+    "instruction": "Tutustu näppäimiin ja kirjoita teksti koneella.",
+    "printTitle": "Kirjoitan ja muokkaan tekstiä koneella"
+  },
+  "G3-782": {
+    "title": "Selkeä käsiala: kirjoitan puhtaaksi",
+    "instruction": "Kirjoita virkkeet mallin alle selkeästi.",
+    "printTitle": "Selkeä käsiala: kirjoitan puhtaaksi"
+  },
+  "G3-783": {
+    "title": "Teen julisteen esityksestä",
+    "instruction": "Etsi julisteesta tiedot ja tee oma juliste."
+  },
+  "G3-784": {
+    "title": "Kuka viestini lukee? Kirjoitan verkkoon",
+    "instruction": "Päätä, mitä verkossa voi kertoa ja kenelle.",
+    "printTitle": "Kuka viestini lukee? Kirjoitan verkkoon"
+  },
+  "G3-816": {
+    "title": "Viesti ilman kasvoja: miten se ymmärretään?",
+    "instruction": "Lue viesti kahdella tavalla ja valitse vastaus.",
+    "printTitle": "Viesti ilman kasvoja: miten se ymmärretään?"
+  },
+  "G3-970": {
+    "title": "Sananlaskut ja sanonnat: mitä ne oikeasti tarkoittavat?",
+    "instruction": "Lue sanonnat ja päättele, mitä ne tarkoittavat.",
+    "printTitle": "Sananlaskut ja sanonnat: mitä ne tarkoittavat?"
+  },
+  "G3-971": {
+    "title": "Yhdistä virkkeet: koska, mutta, joten ja vaikka",
+    "instruction": "Lue lauseet ja valitse niiden väliin sopiva sana.",
+    "printTitle": "Yhdistä virkkeet: koska, mutta, joten ja vaikka"
+  },
+  "G3-972": {
+    "title": "Aakkosjärjestys: kolmas kirjain ratkaisee",
+    "instruction": "Vertaa kolmatta kirjainta ja numeroi sanat.",
+    "printTitle": "Aakkosjärjestys: kolmas kirjain ratkaisee"
+  },
+  "G3-976": {
+    "title": "Kuuntele ja poimi ydinasia",
+    "instruction": "Kuuntele teksti ja valitse sen ydinasia."
+  },
+  "G3-986": {
+    "title": "Sama sana monella kielellä",
+    "instruction": "Vertaa sanoja ja lisää yksi kieli itse."
   }
 }

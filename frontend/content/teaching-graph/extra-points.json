@@ -12848,6 +12848,76 @@
    "strand": "Foundational Skills",
    "code": "READINESS:vowels-in-two-syllables",
    "skill": "Find the syllable border that runs between two vowels (lu-ke-a) and tell it from two vowels in one syllable (koi-ra)"
+  },
+  {
+   "tp": "3:common-and-proper-nouns",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:common-and-proper-nouns",
+   "skill": "Tell common nouns from proper nouns and write the proper noun with a capital letter"
+  },
+  {
+   "tp": "3:what-the-ending-tells",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:what-the-ending-tells",
+   "skill": "See that the ending of a Finnish word tells where, from where or where to and choose the right form"
+  },
+  {
+   "tp": "3:numerals",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:numerals",
+   "skill": "Find number words, write numbers in words and use the right form of the noun after a number"
+  },
+  {
+   "tp": "3:ia-or-ija",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:ia-or-ija",
+   "skill": "Choose -ija or -ia by the meaning: a doer has the letter j (lukija), other words do not (lattia)"
+  },
+  {
+   "tp": "3:hyphen-in-compounds",
+   "grade": "3",
+   "strand": "Foundational Skills",
+   "code": "READINESS:hyphen-in-compounds",
+   "skill": "Write a hyphen in a compound word when the same vowel ends the first part and begins the second: linja-auto"
+  },
+  {
+   "tp": "3:kalevala-tales",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:kalevala-tales",
+   "skill": "Know who the main persons of the Kalevala are and tell in order how the Sampo and the kantele were made and lost"
+  },
+  {
+   "tp": "3:write-a-spell",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-spell",
+   "skill": "Find alliteration and repetition in an old Finnish spell and write a friendly spell of four lines with the same means"
+  },
+  {
+   "tp": "3:ask-permission-and-name-the-maker",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:ask-permission-and-name-the-maker",
+   "skill": "Decide when to ask for permission to use a picture or a text made by someone else, and name the maker"
+  },
+  {
+   "tp": "3:finnish-and-its-relatives",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:finnish-and-its-relatives",
+   "skill": "Compare Finnish words with Estonian and other related languages: the same, almost the same or quite different, and find a rule"
+  },
+  {
+   "tp": "3:check-a-claim",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:check-a-claim",
+   "skill": "Check a claim against a text, notice when the text does not say, and put sources in order by how far they can be trusted"
   }
  ]
 }

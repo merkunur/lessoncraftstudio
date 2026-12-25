@@ -14185,5 +14185,45 @@
   "G1-008": {
     "title": "Lu-ke-a: A Syllable Border Between Vowels (Finnish)",
     "instruction": "Draw the syllable lines and count the syllables."
+  },
+  "G3-013": {
+    "title": "Common noun or proper noun? (Finnish)",
+    "instruction": "Sort common nouns and proper nouns and use the capital letter."
+  },
+  "G3-014": {
+    "title": "What does the ending tell? (Finnish)",
+    "instruction": "Find out what the ending of a word tells: where, from where or where to."
+  },
+  "G3-015": {
+    "title": "Number words: three, third and three cats (Finnish)",
+    "instruction": "Find the number words and write them out."
+  },
+  "G3-016": {
+    "title": "With j or without: lukija or lattia? (Finnish)",
+    "instruction": "Decide if the word needs the letter j. Is it somebody who does something?"
+  },
+  "G3-017": {
+    "title": "The hyphen in compound words (Finnish)",
+    "instruction": "Join the words. Do you need a hyphen?"
+  },
+  "G3-018": {
+    "title": "Tales from the Kalevala: the Sampo and the Kantele",
+    "instruction": "Read the tale and answer the questions."
+  },
+  "G3-019": {
+    "title": "Write a Spell: Alliteration, Repetition and Beat",
+    "instruction": "Read the old spell and write your own."
+  },
+  "G3-020": {
+    "title": "Whose Picture, Whose Text? Ask First",
+    "instruction": "Read the situations and decide what you have to do."
+  },
+  "G3-045": {
+    "title": "Finnish and Estonian: Related Languages",
+    "instruction": "Compare the Estonian and Finnish words."
+  },
+  "G3-047": {
+    "title": "True or Not? Check the Claim",
+    "instruction": "Read the text and check the claims against it."
   }
 }

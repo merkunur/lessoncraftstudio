@@ -14297,6 +14297,10 @@
    "none": "no content of the Mexican programme for these grades asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "no content of the Mexican programme for these grades asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -14695,6 +14699,30 @@
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thermometer is read and clothes in three layers are chosen for frost. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "F3.ENS.14.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.14.G1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A child who comes home alone knows what to do first, what to do alone and what to leave for a grown-up. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:good-question": {
    "rows": [
     {
@@ -14755,6 +14783,40 @@
     }
    ],
    "why": "A simple agreement is read and written, and an agreement is told from a rule and a promise. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "F3.ENS.6.G1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rights of the child are matched to pictures and a right is told from a wish. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "F3.HC.6.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "no content of the Mexican programme for these grades asks for a church building and its parts",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads how Shrovetide is kept with sledding and buns, compares lengths and follows the rules of the hill. A goal marked as prepared comes later or asks for more than this page.",
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:type-my-name": {

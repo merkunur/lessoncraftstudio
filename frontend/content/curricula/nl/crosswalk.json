@@ -15763,6 +15763,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "KD43",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -20446,6 +20456,16 @@
    ],
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -20755,8 +20775,22 @@
    "none": "no Dutch core goal or preschool goal registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -20809,6 +20843,16 @@
    "by": "authored"
   },
   "1:good-citizen": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
    "rows": [
     {
      "id": "KD37",
@@ -24821,6 +24865,16 @@
    ],
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -27592,6 +27646,16 @@
      "id": "JK.K.OJW.1.1",
      "rel": "teaches",
      "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
     }
    ],
    "by": "authored"

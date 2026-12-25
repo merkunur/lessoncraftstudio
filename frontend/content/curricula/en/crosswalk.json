@@ -11238,6 +11238,16 @@
    ],
    "by": "review"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "K-ESS3-2",
+     "rel": "extends",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -14456,6 +14466,10 @@
    "none": "the point names no standard of these documents (\"DE:our-town-places\")",
    "by": "code"
   },
+  "1:church-in-our-place": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a church building and its parts",
+   "by": "review"
+  },
   "1:fourth-of-july": {
    "rows": [
     {
@@ -14660,9 +14674,17 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "review"
   },
+  "1:independence-day-finland": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "review"
+  },
   "1:advent-lucia-christmas": {
    "none": "the point names no standard of these documents (\"READINESS:advent-lucia-christmas\")",
    "by": "code"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
+   "by": "review"
   },
   "1:advent-nikolaus": {
    "none": "the point names no standard of these documents (\"DE:advent-nikolaus\")",
@@ -14716,6 +14738,10 @@
      "grade": "K-2"
     }
    ],
+   "by": "review"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the rights of the child in the first class",
    "by": "review"
   },
   "1:people-made-fairer": {
@@ -17915,6 +17941,21 @@
    ],
    "by": "review"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "NHES.5.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -20000,6 +20041,21 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "SL.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "W.1.2",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "review"

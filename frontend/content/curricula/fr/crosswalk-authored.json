@@ -18747,6 +18747,10 @@
    "none": "no goal of the French programmes registered here asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "no goal of the French programmes registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -19139,6 +19143,20 @@
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as extended is already passed: the page goes further.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thermometer is read and clothes in three layers are chosen for frost.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:good-question": {
    "none": "no goal of the French programmes registered here asks for questions to think about together",
    "review": "fi-crosswalk 2026-12-25"
@@ -19173,6 +19191,24 @@
   },
   "3:make-an-agreement": {
    "none": "no goal of the French programmes registered here asks for a written agreement",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "F.CP.36",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "no goal of the French programmes registered here asks for a church building and its parts",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "no goal of the French programmes registered here asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:type-my-name": {
@@ -19222,6 +19258,10 @@
    "review": "fi-crosswalk 2026-12-25"
   },
   "3:three-religions-together": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
    "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
    "review": "fi-crosswalk 2026-12-25"
   }

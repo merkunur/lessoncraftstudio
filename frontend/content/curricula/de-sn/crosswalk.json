@@ -12902,6 +12902,21 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "SU.1-2.4.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.1-2.4.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -15870,6 +15885,10 @@
    ],
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "none": "no goal of the Saxon plans registered here asks for a church building and its parts",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -16078,8 +16097,16 @@
    "none": "no goal of the Saxon plans registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no goal of the Saxon plans registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "no goal of the Saxon plans registered here asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -16118,6 +16145,10 @@
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "no goal of the Saxon plans registered here asks for the rights of the child in the first class",
    "by": "authored"
   },
   "1:people-made-fairer": {
@@ -18371,6 +18402,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:home-after-school": {
+   "none": "no goal of the Saxon plans registered here asks for what a child does when it is at home alone",
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -20019,6 +20054,16 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "DE.1-2.2.11.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
   },
   "1:what-is-right": {
    "none": "no goal of the Saxon plans registered here asks for a talk about what is right to do",

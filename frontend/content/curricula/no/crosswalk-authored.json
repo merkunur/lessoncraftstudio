@@ -17463,6 +17463,10 @@
    "none": "no Norwegian competence goal registered here asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "no Norwegian competence goal registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -17899,6 +17903,20 @@
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as extended is already passed: the page goes further.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "KM13812",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thermometer is read and clothes in three layers are chosen for frost. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "none": "no Norwegian competence goal registered here asks for what a child does when it is at home alone",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:promise-and-trust": {
    "rows": [
     {
@@ -17937,6 +17955,30 @@
    "why": "A simple agreement is read and written, and an agreement is told from a rule and a promise. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "KM14724",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rights of the child are matched to pictures and a right is told from a wish.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14152",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "K:type-my-name": {
    "rows": [
     {
@@ -17968,6 +18010,14 @@
    "review": "fi-crosswalk 2026-12-25"
   },
   "3:three-religions-together": {
+   "none": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
    "none": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it",
    "review": "fi-crosswalk 2026-12-25"
   }

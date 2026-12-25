@@ -1146,6 +1146,28 @@
     }
    ],
    "why": "Signs, buildings and books of Judaism, Christianity and Islam are sorted and what the three have in common is told. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14596",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parts of a church are named and it is said what they are used for."
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads how Shrovetide is kept with sledding and buns, compares lengths and follows the rules of the hill. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

@@ -8524,6 +8524,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -10863,6 +10873,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "none": "no content of the Mexican programme for these grades asks for a church building and its parts",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11024,8 +11038,22 @@
    "none": "no content of the Mexican programme for these grades asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no content of the Mexican programme for these grades asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "F3.ENS.16.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -11068,6 +11096,16 @@
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "F3.ENS.6.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:people-made-fairer": {
@@ -12982,6 +13020,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "F3.ENS.14.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.HC.14.G1.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14301,6 +14354,16 @@
      "id": "F2.HC.4.GP3.2",
      "rel": "prepares",
      "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "F3.HC.6.G1.1",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"

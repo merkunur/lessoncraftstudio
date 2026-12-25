@@ -14104,6 +14104,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "KM13812",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -18375,6 +18385,22 @@
    ],
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14596",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -18639,6 +18665,10 @@
    "none": "no Norwegian competence goal registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no Norwegian competence goal registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "rows": [
     {
@@ -18649,6 +18679,17 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in the plan for KRLE, whose rows are in a file of their own (crosswalk-krle-authored.json)"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
   },
   "1:advent-nikolaus": {
    "rows": [
@@ -18707,6 +18748,16 @@
      "id": "KM14591",
      "rel": "prepares",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "KM14724",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -22369,6 +22420,10 @@
    ],
    "by": "authored"
   },
+  "1:home-after-school": {
+   "none": "no Norwegian competence goal registered here asks for what a child does when it is at home alone",
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -24621,6 +24676,21 @@
      "id": "RP.9.2.5",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14152",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"

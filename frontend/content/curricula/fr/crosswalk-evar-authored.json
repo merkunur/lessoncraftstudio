@@ -1472,6 +1472,15 @@
     }
    ],
    "why": "The class explains what a promise is, what happens when it is kept or broken, and when a promise does not bind. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "EV.CP.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner."
   }
  }
 }

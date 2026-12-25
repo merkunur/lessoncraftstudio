@@ -20249,6 +20249,34 @@
    "why": "S4: Finnish is compared with the features of another language, Estonian.",
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: acting safely at home; what I do myself and when I wait for an adult.",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S2 names dressing for the weather.",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
   "2:moose-year": {
    "rows": [
     {
@@ -20433,6 +20461,26 @@
    "why": "S6 names climate change; T12 weather and climate told apart as exact concepts.",
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "rows": [
+    {
+     "id": "YM.1-2.S6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The flag and the day of independence belong to the child's cultural background.",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "ET S2 names the question who am I; T5 and ET T2 own thoughts are expressed.",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
   "2:good-question": {
    "rows": [
     {
@@ -20539,6 +20587,18 @@
   },
   "3:make-an-agreement": {
    "none": "its goals stand in elämänkatsomustieto, mapped in a file of its own (crosswalk-katsomus); no goal of the other subjects asks for it",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "its goals stand in uskonto and elämänkatsomustieto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "its goals stand in uskonto and elämänkatsomustieto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it",
+   "review": "fi-crosswalk, read against the goal texts 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "its goals stand in elämänkatsomustieto and uskonto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it",
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
   }
  }

@@ -13763,6 +13763,10 @@
    "none": "no goal of the Italian Indicazioni registered here asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -14137,6 +14141,20 @@
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as prepared comes later or asks for more than this page.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thermometer is read and clothes in three layers are chosen for frost.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "none": "no goal of the Italian Indicazioni registered here asks for what a child does when it is at home alone",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:good-question": {
    "rows": [
     {
@@ -14181,6 +14199,28 @@
   },
   "3:make-an-agreement": {
    "none": "no goal of the Italian Indicazioni registered here asks for a written agreement",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "no goal of the Italian Indicazioni registered here asks for the rights of the child in the first class",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "no goal of the Italian Indicazioni registered here asks for a church building and its parts",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "no goal of the Italian Indicazioni registered here asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:type-my-name": {

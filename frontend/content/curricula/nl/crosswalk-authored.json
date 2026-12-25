@@ -19029,6 +19029,10 @@
    "none": "no Dutch core goal or preschool goal registered here asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -19475,6 +19479,26 @@
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do.",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "KD43",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A thermometer is read and clothes in three layers are chosen for frost.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "KD35",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A child who comes home alone knows what to do first, what to do alone and what to leave for a grown-up.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:good-question": {
    "rows": [
     {
@@ -19547,6 +19571,46 @@
     }
    ],
    "why": "A simple agreement is read and written, and an agreement is told from a rule and a promise.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Rights of the child are matched to pictures and a right is told from a wish. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The parts of a church are named and it is said what they are used for.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads how Shrovetide is kept with sledding and buns, compares lengths and follows the rules of the hill. A goal marked as prepared comes later or asks for more than this page.",
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:is-it-true-in-media": {

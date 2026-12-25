@@ -14935,6 +14935,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -19293,6 +19303,10 @@
    ],
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "none": "no goal of the French programmes registered here asks for a church building and its parts",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19568,8 +19582,16 @@
    ],
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no goal of the French programmes registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "no goal of the French programmes registered here asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -19659,6 +19681,17 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "1:people-made-fairer": {
    "none": "not yet read against this curriculum",
@@ -23119,6 +23152,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -25935,6 +25979,21 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "F.CP.36",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EV.CP.1.5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
   },
   "1:what-is-right": {
    "rows": [

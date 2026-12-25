@@ -14678,6 +14678,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "SCI.1.10.D",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -19619,6 +19629,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "SS.1.14.A",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "rows": [
     {
@@ -19964,6 +19984,10 @@
    "none": "no Texas standard or prekindergarten guideline registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "rows": [
     {
@@ -19975,6 +19999,16 @@
      "id": "SS.2.12.A",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "SS.1.1.B",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -20041,6 +20075,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "no Texas standard or prekindergarten guideline registered here asks for the rights of the child in the first class",
    "by": "authored"
   },
   "1:people-made-fairer": {
@@ -23872,6 +23910,16 @@
    ],
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "HE.1.10.C",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -26345,6 +26393,21 @@
      "id": "PK4.I.B.2.b",
      "rel": "teaches",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "ELAR.1.1.E",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.12.A",
+     "rel": "prepares",
+     "grade": "1"
     }
    ],
    "by": "authored"

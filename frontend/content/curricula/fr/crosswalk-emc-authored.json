@@ -1224,6 +1224,15 @@
    ],
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as extended is already passed: the page goes further."
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A child who comes home alone knows what to do first, what to do alone and what to leave for a grown-up."
+  },
   "3:three-religions-together": {
    "rows": [
     {
@@ -1232,6 +1241,15 @@
     }
    ],
    "why": "Signs, buildings and books of Judaism, Christianity and Islam are sorted and what the three have in common is told. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "EMC.CP.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Rights of the child are matched to pictures and a right is told from a wish."
   }
  }
 }

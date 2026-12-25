@@ -8622,6 +8622,16 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "EF01GE11",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -10875,6 +10885,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "none": "no skill of the BNCC registered here asks for a church building and its parts",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11036,8 +11050,22 @@
    "none": "no skill of the BNCC registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no skill of the BNCC registered here asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "EF01HI08",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -11069,6 +11097,10 @@
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "no skill of the BNCC registered here asks for the rights of the child in the first class",
    "by": "authored"
   },
   "1:people-made-fairer": {
@@ -12920,6 +12952,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "EF02CI03",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14241,6 +14283,16 @@
      "id": "EI03EO01",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "EF01CI04",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"

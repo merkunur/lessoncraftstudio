@@ -13640,6 +13640,10 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for Finnish and Swedish as the two national languages of Finland",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:independence-day-finland": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:tables-1-to-5-and-10-mixed": {
    "rows": [
     {
@@ -13968,6 +13972,14 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for climate change; weather is measured only from day to day",
    "review": "fi-crosswalk 2026-12-25"
   },
+  "1:dress-in-layers": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for clothes chosen by the weather",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:home-after-school": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what a child does when it is at home alone",
+   "review": "fi-crosswalk 2026-12-25"
+  },
   "2:good-question": {
    "rows": [
     {
@@ -14000,6 +14012,28 @@
   },
   "3:make-an-agreement": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a written agreement",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:rights-of-the-child-week": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the rights of the child in the first class",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child says who it is and finds one thing that is the same and one that is different in a partner.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:church-in-our-place": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a church building and its parts",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:laskiainen-shrovetide": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for Shrovetide as it is kept in Finland, or the rules of a sledding hill",
    "review": "fi-crosswalk 2026-12-25"
   },
   "K:type-my-name": {

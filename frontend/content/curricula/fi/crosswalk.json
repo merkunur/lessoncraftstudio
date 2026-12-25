@@ -17433,6 +17433,21 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -22765,6 +22780,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in uskonto and elämänkatsomustieto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -23115,6 +23151,26 @@
    "none": "no goal of the Finnish environmental studies, language or art syllabus registered here asks for the French days of remembrance; where this curriculum names such things, it names those of its own country",
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "rows": [
+    {
+     "id": "YM.1-2.S6",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "rows": [
     {
@@ -23130,6 +23186,22 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in elämänkatsomustieto and uskonto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it"
   },
   "1:advent-nikolaus": {
    "none": "not yet read against this curriculum",
@@ -23214,6 +23286,27 @@
     }
    ],
    "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in uskonto and elämänkatsomustieto, mapped in a file of their own (crosswalk-katsomus); no goal of the other subjects asks for it"
   },
   "1:people-made-fairer": {
    "none": "not yet read against this curriculum",
@@ -27517,6 +27610,21 @@
    ],
    "by": "authored"
   },
+  "1:home-after-school": {
+   "rows": [
+    {
+     "id": "YM.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "YM.1-2.T8",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -30670,6 +30778,31 @@
      "id": "VASU.2.7.2.4",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "YM.1-2.S1",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"

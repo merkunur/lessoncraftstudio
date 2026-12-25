@@ -10872,6 +10872,21 @@
    ],
    "by": "authored"
   },
+  "1:dress-in-layers": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "HSU1/2.3.3.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:same-spot-four-seasons": {
    "rows": [
     {
@@ -14100,6 +14115,10 @@
    ],
    "by": "authored"
   },
+  "1:church-in-our-place": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for a church building and its parts",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14386,8 +14405,22 @@
    ],
    "by": "authored"
   },
+  "1:independence-day-finland": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for the Independence Day of Finland; the national days named in this curriculum are its own",
+   "by": "authored"
+  },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:advent-nikolaus": {
@@ -14441,6 +14474,16 @@
      "id": "HSU1/2.1.1.i1",
      "rel": "teaches",
      "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.6",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -17311,6 +17354,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:home-after-school": {
+   "none": "no expectation of the Bavarian plan for classes 1 to 4 asks for what a child does when it is at home alone",
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -19038,6 +19085,21 @@
     {
      "id": "HSU1/2.2.2.1",
      "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "D1/2.3.2.1",
+     "rel": "teaches",
      "grade": "1-2"
     }
    ],

@@ -796,6 +796,23 @@
    ],
    "why": "ET S3 names honesty and fairness; T6 what a good deed is."
   },
+  "1:rights-of-the-child-week": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "US S3 and ET S3 name the rights of the child; right and wish are told apart."
+  },
   "1:how-families-meet-needs": {
    "rows": [
     {
@@ -855,6 +872,19 @@
     }
    ],
    "why": "The festivals of the year are named and put in order. T4: getting to know the feasts kept in the class, the school and the surroundings; the families' other feasts are asked for."
+  },
+  "1:independence-day-finland": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The flag and the day of independence belong to the child's cultural background. ET T7: the customs of the day in one's surroundings: the flag, two candles, the evening."
   },
   "1:flag-and-national-symbols": {
    "rows": [
@@ -925,6 +955,23 @@
     }
    ],
    "why": "Saving belongs to acting at home; a wish and the weeks it takes are counted."
+  },
+  "1:who-am-i": {
+   "rows": [
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S2 names the question who am I; T5 and ET T2 own thoughts are expressed."
   },
   "1:philosophical-circle": {
    "rows": [
@@ -1009,6 +1056,36 @@
     }
    ],
    "why": "ET S4 names the stories of how the world began."
+  },
+  "1:church-in-our-place": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: the customs and places of the religions near the child."
+  },
+  "1:laskiainen-shrovetide": {
+   "rows": [
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET T7: a custom of one's surroundings."
   },
   "1:easter-story-and-customs": {
    "rows": [

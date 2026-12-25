@@ -12640,13 +12640,6 @@
    "skill": "Find out how people eat together in different cultures and talk about why it is good to share a meal"
   },
   {
-   "tp": "1:step-by-step-instructions",
-   "grade": "1",
-   "strand": "Logical Reasoning",
-   "code": "READINESS:coding",
-   "skill": "Put the steps of a task in order, follow a step-by-step drawing instruction exactly, and write and correct an instruction that a friend tests"
-  },
-  {
    "tp": "2:tables-1-to-5-and-10-mixed",
    "grade": "2",
    "strand": "Operations & Algebraic Thinking",
@@ -12689,6 +12682,13 @@
    "skill": "Run a block program with a repeat block, find a block that is not needed, and write a shorter program with a repeat"
   },
   {
+   "tp": "1:step-by-step-instructions",
+   "grade": "1",
+   "strand": "Logical Reasoning",
+   "code": "READINESS:coding",
+   "skill": "Put the steps of a task in order, follow a step-by-step drawing instruction exactly, and write and correct an instruction that a friend tests"
+  },
+  {
    "tp": "K:type-my-name",
    "grade": "K",
    "strand": "Writing",
@@ -12708,6 +12708,62 @@
    "strand": "Speaking and Listening",
    "code": "READINESS:is-it-true-in-media",
    "skill": "Decide whether a picture, a video or an advertisement shows something true or made up, and know whom to ask"
+  },
+  {
+   "tp": "1:front-or-back-vowel",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:front-or-back-vowel",
+   "skill": "Hear and write the right vowel of the Finnish pairs a and ä, o and ö, u and y"
+  },
+  {
+   "tp": "1:counting-out-rhymes",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:counting-out-rhymes",
+   "skill": "Say a counting-out rhyme in an even beat, find who is out and collect an old rhyme"
+  },
+  {
+   "tp": "1:riddles",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:riddles",
+   "skill": "Solve a riddle from its clues and make up a riddle"
+  },
+  {
+   "tp": "1:reading-bingo",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:reading-bingo",
+   "skill": "Read a little every day in different places and with different people and keep a record"
+  },
+  {
+   "tp": "1:tuli-tuuli-tulli",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:tuli-tuuli-tulli",
+   "skill": "Hear whether a sound is short or long, since its length makes another Finnish word (tuli, tuuli, tulli)"
+  },
+  {
+   "tp": "1:greeting-card",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:greeting-card",
+   "skill": "Write a card with a greeting that fits the occasion, a message and a name"
+  },
+  {
+   "tp": "1:spring-party-programme",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:spring-party-programme",
+   "skill": "Plan a short performance together: put the steps in order, choose a job and write an invitation"
+  },
+  {
+   "tp": "1:vowels-in-two-syllables",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:vowels-in-two-syllables",
+   "skill": "Find the syllable border that runs between two vowels (lu-ke-a) and tell it from two vowels in one syllable (koi-ra)"
   },
   {
    "tp": "2:syllable-rules",
@@ -12792,62 +12848,6 @@
    "strand": "Reading: Informational Text",
    "code": "READINESS:game-rules",
    "skill": "Read and follow the rules of a board game and write clear rules for a game of your own"
-  },
-  {
-   "tp": "1:front-or-back-vowel",
-   "grade": "1",
-   "strand": "Foundational Skills",
-   "code": "READINESS:front-or-back-vowel",
-   "skill": "Hear and write the right vowel of the Finnish pairs a and ä, o and ö, u and y"
-  },
-  {
-   "tp": "1:counting-out-rhymes",
-   "grade": "1",
-   "strand": "Speaking and Listening",
-   "code": "READINESS:counting-out-rhymes",
-   "skill": "Say a counting-out rhyme in an even beat, find who is out and collect an old rhyme"
-  },
-  {
-   "tp": "1:riddles",
-   "grade": "1",
-   "strand": "Reading: Literature",
-   "code": "READINESS:riddles",
-   "skill": "Solve a riddle from its clues and make up a riddle"
-  },
-  {
-   "tp": "1:reading-bingo",
-   "grade": "1",
-   "strand": "Reading: Literature",
-   "code": "READINESS:reading-bingo",
-   "skill": "Read a little every day in different places and with different people and keep a record"
-  },
-  {
-   "tp": "1:tuli-tuuli-tulli",
-   "grade": "1",
-   "strand": "Foundational Skills",
-   "code": "READINESS:tuli-tuuli-tulli",
-   "skill": "Hear whether a sound is short or long, since its length makes another Finnish word (tuli, tuuli, tulli)"
-  },
-  {
-   "tp": "1:greeting-card",
-   "grade": "1",
-   "strand": "Writing",
-   "code": "READINESS:greeting-card",
-   "skill": "Write a card with a greeting that fits the occasion, a message and a name"
-  },
-  {
-   "tp": "1:spring-party-programme",
-   "grade": "1",
-   "strand": "Speaking and Listening",
-   "code": "READINESS:spring-party-programme",
-   "skill": "Plan a short performance together: put the steps in order, choose a job and write an invitation"
-  },
-  {
-   "tp": "1:vowels-in-two-syllables",
-   "grade": "1",
-   "strand": "Foundational Skills",
-   "code": "READINESS:vowels-in-two-syllables",
-   "skill": "Find the syllable border that runs between two vowels (lu-ke-a) and tell it from two vowels in one syllable (koi-ra)"
   },
   {
    "tp": "3:common-and-proper-nouns",
@@ -12941,41 +12941,6 @@
    "skill": "Know three lake fish by their marks, name the parts of a fish and order its way to the plate"
   },
   {
-   "tp": "2:good-question",
-   "grade": "2",
-   "strand": "Social Studies",
-   "code": "READINESS:good-question",
-   "skill": "Tell questions that can be checked from questions to think about together, and give reasons"
-  },
-  {
-   "tp": "2:promise-and-trust",
-   "grade": "2",
-   "strand": "Social Studies",
-   "code": "READINESS:promise-and-trust",
-   "skill": "Explain what a promise is, what happens when it is kept or broken, and when a promise does not bind"
-  },
-  {
-   "tp": "2:feasts-of-life",
-   "grade": "2",
-   "strand": "Social Studies",
-   "code": "READINESS:feasts-of-life",
-   "skill": "Put the feasts of a human life in order and know a church and a non-church way to celebrate each"
-  },
-  {
-   "tp": "2:two-national-languages",
-   "grade": "2",
-   "strand": "Social Studies",
-   "code": "READINESS:two-national-languages",
-   "skill": "Know that Finland has two national languages and find both in signs and words"
-  },
-  {
-   "tp": "K:sleep-and-move-week",
-   "grade": "K",
-   "strand": "Health",
-   "code": "READINESS:sleep-and-move-week",
-   "skill": "Keep a picture diary of sleep, moving and how the day felt for a week, and find one thing that does you good"
-  },
-  {
    "tp": "3:herbarium",
    "grade": "3",
    "strand": "Life Science",
@@ -13023,6 +12988,41 @@
    "strand": "Earth Science",
    "code": "READINESS:climate-is-changing",
    "skill": "Tell weather from climate, read a graph of mean temperatures in Finland and choose what each of us can do."
+  },
+  {
+   "tp": "K:sleep-and-move-week",
+   "grade": "K",
+   "strand": "Health",
+   "code": "READINESS:sleep-and-move-week",
+   "skill": "Keep a picture diary of sleep, moving and how the day felt for a week, and find one thing that does you good"
+  },
+  {
+   "tp": "2:good-question",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:good-question",
+   "skill": "Tell questions that can be checked from questions to think about together, and give reasons"
+  },
+  {
+   "tp": "2:promise-and-trust",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:promise-and-trust",
+   "skill": "Explain what a promise is, what happens when it is kept or broken, and when a promise does not bind"
+  },
+  {
+   "tp": "2:feasts-of-life",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:feasts-of-life",
+   "skill": "Put the feasts of a human life in order and know a church and a non-church way to celebrate each"
+  },
+  {
+   "tp": "2:two-national-languages",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:two-national-languages",
+   "skill": "Know that Finland has two national languages and find both in signs and words"
   },
   {
    "tp": "3:finnish-rock-paintings",

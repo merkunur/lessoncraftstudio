@@ -24,7 +24,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Hearing which words rhyme is play with language; the ear for the form of a word comes before words, syllables and sounds."
+   "why": "Hearing which words rhyme is play with language; the ear for the form of a word comes before words, syllables and sounds. The child hears that words end alike; the word is not yet split into parts."
   },
   "K:how-many-words": {
    "rows": [
@@ -65,9 +65,13 @@
     {
      "id": "ESI.4.3.2.9",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Putting syllables together, leaving one out and changing one is work with the syllables of spoken words."
+   "why": "Putting syllables together, leaving one out and changing one is work with the syllables of spoken words. Playing with words: a syllable is taken away or changed and a new word comes."
   },
   "K:onset-rime-blend": {
    "rows": [
@@ -77,10 +81,10 @@
     },
     {
      "id": "ESI.4.3.2.9",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Melting a first sound with the rest of a word prepares hearing single sounds; Finnish works with syllables and sounds, not with onset and rime."
+   "why": "Melting a first sound with the rest of a word prepares hearing single sounds; Finnish works with syllables and sounds, not with onset and rime. A word is put together from syllables and sounds."
   },
   "K:beginning-sounds": {
    "rows": [
@@ -91,9 +95,13 @@
     {
      "id": "ESI.4.3.2.9",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
     }
    ],
-   "why": "Hearing with which sound a word begins turns the ear from the meaning of a word to its sounds."
+   "why": "Hearing with which sound a word begins turns the ear from the meaning of a word to its sounds. S2 names the concept of a sound and S3 exercises of phonological awareness; in the letter hunt the child also finds the letter of the first sound."
   },
   "K:sound-position": {
    "rows": [
@@ -121,9 +129,13 @@
     {
      "id": "VASU.4.5.1.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "prepares"
     }
    ],
-   "why": "One box for each sound splits a word into its sounds, the step before writing what one hears."
+   "why": "One box for each sound splits a word into its sounds, the step before writing what one hears. Sounds are counted; writing the letters belongs to the hardest page."
   },
   "1:phoneme-boxes": {
    "rows": [
@@ -164,9 +176,13 @@
     {
      "id": "ESI.4.3.2.9",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Hearing whether two words are the same or differ in one sound is attention to the form of words."
+   "why": "Hearing whether two words are the same or differ in one sound is attention to the form of words. Careful listening: one sound makes another word."
   },
   "K:two-words-make-one": {
    "rows": [
@@ -181,9 +197,13 @@
     {
      "id": "VASU.4.5.1.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.9",
+     "rel": "prepares"
     }
    ],
-   "why": "Making one word out of two with pictures and gestures is play with words and their meanings; compounds are everywhere in Finnish."
+   "why": "Making one word out of two with pictures and gestures is play with words and their meanings; compounds are everywhere in Finnish. The word is put together from two words; the parts are given by the adult."
   },
   "K:long-and-short-words": {
    "rows": [
@@ -219,9 +239,13 @@
     {
      "id": "ESI.4.3.1.6",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Listening closely to everyday noises is observing the world of sounds; it comes before listening to the sounds of words."
+   "why": "Listening closely to everyday noises is observing the world of sounds; it comes before listening to the sounds of words. The child listens and recognises who or what makes the sound."
   },
   "K:finish-the-rhyme": {
    "rows": [
@@ -236,9 +260,13 @@
     {
      "id": "ESI.4.3.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Ending a two-line rhyme and making up one's own is play with rhymes that also trains the memory for language."
+   "why": "Ending a two-line rhyme and making up one's own is play with rhymes that also trains the memory for language. Playing with words: a word that rhymes and fits is found and one of its own made up."
   },
   "K:rhyme-and-beat-in-poems": {
    "rows": [
@@ -253,9 +281,13 @@
     {
      "id": "ESI.4.3.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.17",
+     "rel": "teaches"
     }
    ],
-   "why": "Clapping the beat of a rhyme and finding its rhyming words gives experience with word rhythm and with rhymes."
+   "why": "Clapping the beat of a rhyme and finding its rhyming words gives experience with word rhythm and with rhymes. 4.3.1.17 playing with language and body: rhymes are spoken and clapped and the group makes one of its own."
   },
   "K:one-rhyme-two-ways": {
    "rows": [
@@ -282,10 +314,14 @@
     },
     {
      "id": "ESI.4.3.2.16",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Noticing that people say the same word in different ways prepares looking at the dialects and languages around the child; this page is about Norwegian."
+   "why": "Noticing that people say the same word in different ways prepares looking at the dialects and languages around the child; this page is about Norwegian. The child hears different ways of speaking Finnish and finds them interesting."
   },
   "K:position-words": {
    "rows": [
@@ -313,9 +349,17 @@
     {
      "id": "ESI.4.3.4.16",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "In, under, between, behind and in front of tell where a thing is: position words used in speech."
+   "why": "In, under, between, behind and in front of tell where a thing is: position words used in speech. S2: ways to express place; the child reads the sentence and draws the picture in the right place. 4.3.2.13 grasping space and directions and 4.3.2.4 the meanings of words: on, under, beside, between."
   },
   "K:what-is-in-the-wrong-place": {
    "rows": [
@@ -1122,9 +1166,17 @@
     {
      "id": "ESI.4.3.4.13",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "prepares"
     }
    ],
-   "why": "The child tells how it found the answer: a mathematical observation put into words."
+   "why": "The child tells how it found the answer: a mathematical observation put into words. The child shows a solution with pictures and things."
   },
   "K:number-bonds-k": {
    "rows": [
@@ -1236,9 +1288,13 @@
     {
      "id": "ESI.4.3.4.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.9",
+     "rel": "prepares"
     }
    ],
-   "why": "Finding two equal halves prepares; neither plan names halves before school."
+   "why": "Finding two equal halves prepares; neither plan names halves before school. Comparing a whole and its half; no goal of the preschool criteria names halving."
   },
   "K:recipe-for-two": {
    "rows": [
@@ -1382,9 +1438,13 @@
     {
      "id": "VASU.4.5.4.10",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.17",
+     "rel": "teaches"
     }
    ],
-   "why": "Laying a figure from pieces plays with shapes and sees how they fill a surface."
+   "why": "Laying a figure from pieces plays with shapes and sees how they fill a surface. Building figures from tangram pieces."
   },
   "K:fold-and-cut-shapes": {
    "rows": [
@@ -1483,7 +1543,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Seeing how a thing looks from above joins space and plane."
+   "why": "Seeing how a thing looks from above joins space and plane. Things are seen from above, as on a map."
   },
   "K:matrix-logic": {
    "rows": [
@@ -1548,9 +1608,17 @@
     {
      "id": "ESI.4.3.5.11",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.11",
+     "rel": "teaches"
     }
    ],
-   "why": "Looking for the way and trying another at a dead end asks for directions, persistence and a steady hand."
+   "why": "Looking for the way and trying another at a dead end asks for directions, persistence and a steady hand. Finding the way on a plane; looking for a solution."
   },
   "K:build-by-steps": {
    "rows": [
@@ -1607,9 +1675,25 @@
     {
      "id": "ESI.4.3.4.32",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.4",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.4.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Children build a tower and a bridge, test what makes them stand and tell how they did it."
+   "why": "Children build a tower and a bridge, test what makes them stand and tell how they did it. A problem is solved by building: what keeps the tower up; own solutions are tried. A problem of building is thought about and solved: what keeps the tower up."
   },
   "K:spot-the-difference": {
    "rows": [
@@ -1692,9 +1776,13 @@
     {
      "id": "ESI.4.3.2.8",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
     }
    ],
-   "why": "A picture stands for a letter and a secret word appears: a puzzle that plays with writing."
+   "why": "A picture stands for a letter and a secret word appears: a puzzle that plays with writing. Letters are recognised and written in a playful setting."
   },
   "P:harvest-table-count": {
    "rows": [
@@ -1819,14 +1907,18 @@
     },
     {
      "id": "ESI.4.3.4.21",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.2",
+     "rel": "prepares"
     }
    ],
-   "why": "Putting the steps of baking in order prepares knowing how food is made and what only an adult does."
+   "why": "Putting the steps of baking in order prepares knowing how food is made and what only an adult does. The order of the work is thought about: first, then, last."
   },
   "K:days-of-week": {
    "rows": [
@@ -2016,10 +2108,10 @@
    "rows": [
     {
      "id": "ESI.4.3.2.11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Filling the gaps of the alphabet supposes that the letters are known."
+   "why": "Filling the gaps of the alphabet supposes that the letters are known. The alphabet in order is a tool for looking things up later (T7); in preschool the child recognises and writes the letters."
   },
   "K:word-sentence-tracing": {
    "rows": [
@@ -2033,10 +2125,10 @@
     },
     {
      "id": "ESI.4.3.2.14",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Tracing whole words produces words with the hand."
+   "why": "Tracing whole words produces words with the hand. Writing words and sentences by hand on the lines."
   },
   "K:write-my-name": {
    "rows": [
@@ -2047,9 +2139,13 @@
     {
      "id": "VASU.4.5.1.16",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Writing one's own name is the first writing most children care about."
+   "why": "Writing one's own name is the first writing most children care about. The name is clapped in syllables."
   },
   "K:label-first-sounds": {
    "rows": [
@@ -2064,9 +2160,13 @@
     {
      "id": "VASU.4.5.1.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Writing the first sound of a word beside its picture turns speech into writing."
+   "why": "Writing the first sound of a word beside its picture turns speech into writing. The first sound of the word is heard and written on the label."
   },
   "K:write-for-a-reason": {
    "rows": [
@@ -2091,7 +2191,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "A card, a sign or a list with marks or letters is playful writing that says something to somebody."
+   "why": "A card, a sign or a list with marks or letters is playful writing that says something to somebody. Playful writing is done; no device is used."
   },
   "K:make-a-list": {
    "rows": [
@@ -2172,14 +2272,18 @@
     },
     {
      "id": "ESI.4.3.2.11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.2.12",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Children find writing on signs and packages and write a shopping list in their own way."
+   "why": "Children find writing on signs and packages and write a shopping list in their own way. Signs of daily life are read as texts and a sign of its own is made."
   },
   "K:book-parts": {
    "rows": [
@@ -2194,9 +2298,17 @@
     {
      "id": "ESI.4.3.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.8",
+     "rel": "prepares"
     }
    ],
-   "why": "Finding the cover, the title and the author wakens interest in books and written language."
+   "why": "Finding the cover, the title and the author wakens interest in books and written language. The cover is studied and talked about before the book is read."
   },
   "K:left-to-right": {
    "rows": [
@@ -2211,9 +2323,13 @@
     {
      "id": "ESI.4.3.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.13",
+     "rel": "prepares"
     }
    ],
-   "why": "Following print with a finger while it is read shows how writing becomes speech."
+   "why": "Following print with a finger while it is read shows how writing becomes speech. The direction of lines is followed; space itself is not the matter."
   },
   "K:letter-or-word": {
    "rows": [
@@ -2241,9 +2357,13 @@
     {
      "id": "VASU.4.5.1.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.9",
+     "rel": "teaches"
     }
    ],
-   "why": "One written word for each spoken word shows how speech becomes writing."
+   "why": "One written word for each spoken word shows how speech becomes writing. S2 names letter, syllable, word and sentence as concepts; the child tells them apart and counts them."
   },
   "K:spaces-between-words": {
    "rows": [
@@ -2275,9 +2395,17 @@
     {
      "id": "VASU.2.7.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.12",
+     "rel": "prepares"
     }
    ],
-   "why": "Telling paper, sound and moving pictures apart gets to know different media."
+   "why": "Telling paper, sound and moving pictures apart gets to know different media. Media literacy: what is special in a book, a film and an audio book."
   },
   "K:word-picture-match": {
    "rows": [
@@ -2322,9 +2450,13 @@
     {
      "id": "VASU.4.5.1.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading along in a first book with a repeating sentence is reading as far as one's skill goes."
+   "why": "Reading along in a first book with a repeating sentence is reading as far as one's skill goes. A first small book is read and talked about."
   },
   "K:choose-a-book-and-read": {
    "rows": [
@@ -2339,9 +2471,13 @@
     {
      "id": "VASU.4.5.1.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "prepares"
     }
    ],
-   "why": "Choosing a book by its cover or topic and looking at it alone explores books and texts."
+   "why": "Choosing a book by its cover or topic and looking at it alone explores books and texts. A book is chosen to be read aloud later."
   },
   "K:author-illustrator-story": {
    "rows": [
@@ -2425,9 +2561,17 @@
     {
      "id": "VASU.4.5.1.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling a fact book from a story book meets different kinds of texts and what they are for."
+   "why": "Telling a fact book from a story book meets different kinds of texts and what they are for. The child works out from what it hears which kind of book it is."
   },
   "K:fairy-tale-fable-rhyme": {
    "rows": [
@@ -2442,9 +2586,13 @@
     {
      "id": "VASU.4.5.1.9",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.1",
+     "rel": "prepares"
     }
    ],
-   "why": "Hearing how a fairy tale, a fable and a nursery rhyme begin meets the variety of children's literature."
+   "why": "Hearing how a fairy tale, a fable and a nursery rhyme begin meets the variety of children's literature. The child hears a rhyme beside tales; the kinds of text are the matter."
   },
   "K:numbered-steps-how-to": {
    "rows": [
@@ -2455,9 +2603,17 @@
     {
      "id": "ESI.4.3.2.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Seeing why a how-to has numbered steps meets a different kind of text."
+   "why": "Seeing why a how-to has numbered steps meets a different kind of text. A text that instructs is studied and the child tells its own in pictures."
   },
   "K:category-sort": {
    "rows": [
@@ -2472,9 +2628,13 @@
     {
      "id": "ESI.4.3.4.9",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "prepares"
     }
    ],
-   "why": "Sorting pictures under a common name builds concepts and is sorting."
+   "why": "Sorting pictures under a common name builds concepts and is sorting. Things are sorted; the word for the group is said along the way."
   },
   "K:category-odd-one-out": {
    "rows": [
@@ -2488,14 +2648,18 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.5",
+     "rel": "prepares"
     }
    ],
-   "why": "Finding the one that does not belong and saying why sharpens a concept."
+   "why": "Finding the one that does not belong and saying why sharpens a concept. The child tells which one does not belong and why; it works from pictures. Things are classified: what belongs together and what does not."
   },
   "K:opposites": {
    "rows": [
@@ -2544,9 +2708,13 @@
     {
      "id": "ESI.4.3.1.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.1.16",
+     "rel": "teaches"
     }
    ],
-   "why": "Acting out tiptoe, march and stomp plays with fine differences of meaning through the body."
+   "why": "Acting out tiptoe, march and stomp plays with fine differences of meaning through the body. 4.3.1.16 bodily expression: the child shows with the whole body how someone creeps, hops or toddles."
   },
   "K:real-life-word-connections": {
    "rows": [
@@ -2574,9 +2742,13 @@
     {
      "id": "VASU.2.7.1.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Describing a thing and adding one more detail uses describing words in telling."
+   "why": "Describing a thing and adding one more detail uses describing words in telling. A riddle: the meaning of the clues is thought about and an own riddle is made."
   },
   "K:new-word-in-a-story": {
    "rows": [
@@ -2587,9 +2759,13 @@
     {
      "id": "ESI.4.3.2.4",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "teaches"
     }
    ],
-   "why": "Asking what a new word means and finding its picture learns a word inside a story."
+   "why": "Asking what a new word means and finding its picture learns a word inside a story. A word from a book read aloud is explained and talked about."
   },
   "K:new-word-in-a-fact-text": {
    "rows": [
@@ -2647,9 +2823,17 @@
     {
      "id": "VASU.4.5.1.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.1.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.5",
+     "rel": "prepares"
     }
    ],
-   "why": "Telling who, where and when from what a picture shows is reading a picture and talking about it."
+   "why": "Telling who, where and when from what a picture shows is reading a picture and talking about it. The child looks closely at a picture and tells what it sees and why it thinks so."
   },
   "K:bilingual-cards": {
    "rows": [
@@ -2672,9 +2856,13 @@
     {
      "id": "ESI.2.5.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.16",
+     "rel": "teaches"
     }
    ],
-   "why": "One picture with its word in two languages brings the languages of the group's homes side by side."
+   "why": "One picture with its word in two languages brings the languages of the group's homes side by side. The child notices how many languages there are around it."
   },
   "K:naming-and-action-words": {
    "rows": [
@@ -2706,10 +2894,14 @@
     },
     {
      "id": "ESI.4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
      "rel": "prepares"
     }
    ],
-   "why": "Saying the forms of words aloud gives models for speech; the English forms themselves do not carry over."
+   "why": "Saying the forms of words aloud gives models for speech; the English forms themselves do not carry over. The child listens to the form of the word: one or many."
   },
   "K:make-the-sounds": {
    "rows": [
@@ -2728,10 +2920,14 @@
     },
     {
      "id": "ESI.4.3.2.3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Adding where and when to a sentence about a picture practises telling."
+   "why": "Adding where and when to a sentence about a picture practises telling. The child tells more: who, what, where, with what."
   },
   "K:story-sequencing": {
    "rows": [
@@ -2746,9 +2942,13 @@
     {
      "id": "ESI.4.3.4.21",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "teaches"
     }
    ],
-   "why": "Putting story pictures in order shows that a story heard was understood and remembered."
+   "why": "Putting story pictures in order shows that a story heard was understood and remembered. A tale is read to the child, put in order and talked about."
   },
   "K:story-who-where": {
    "rows": [
@@ -2775,14 +2975,14 @@
     },
     {
      "id": "ESI.4.3.1.16",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.1.17",
      "rel": "prepares"
     }
    ],
-   "why": "Children listen to a puppet play and tell who says what; acting oneself comes after it."
+   "why": "Children listen to a puppet play and tell who says what; acting oneself comes after it. Oral and bodily expression: the child speaks in the voices of the tale and acts it as a puppet theatre."
   },
   "K:retell-beginning-middle-end": {
    "rows": [
@@ -2810,9 +3010,13 @@
     {
      "id": "ESI.4.3.2.3",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Talking about the problem of a story and how it was solved is talk about what was read."
+   "why": "Talking about the problem of a story and how it was solved is talk about what was read. The child judges what would help and says why."
   },
   "1:retell-and-lesson": {
    "rows": [
@@ -2857,9 +3061,13 @@
     {
      "id": "ESI.4.3.2.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Guessing from the cover and checking with clues in the story is drawing conclusions from what one hears."
+   "why": "Guessing from the cover and checking with clues in the story is drawing conclusions from what one hears. The child lives with the story, remembers the clue and tells what it thinks will happen."
   },
   "K:fix-up-tools": {
    "rows": [
@@ -2883,9 +3091,17 @@
     {
      "id": "ESI.4.3.2.3",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.7",
+     "rel": "teaches"
     }
    ],
-   "why": "Matching the parts of a story heard aloud to pictures shows that it was understood."
+   "why": "Matching the parts of a story heard aloud to pictures shows that it was understood. Picture, text and sound are read together as in a picture book."
   },
   "1:feeling-and-sense-words": {
    "rows": [
@@ -2912,10 +3128,10 @@
     },
     {
      "id": "ESI.4.3.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Children hear two stories and talk about what happened in both."
+   "why": "Children hear two stories and talk about what happened in both. The child works out from two tales it has heard what is the same and what differs."
   },
   "K:fact-text-key-details": {
    "rows": [
@@ -2948,9 +3164,13 @@
     {
      "id": "VASU.4.5.2.13",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.4.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling which picture belongs to a sentence heard shows that it was understood."
+   "why": "Telling which picture belongs to a sentence heard shows that it was understood. The skill of reading pictures: a picture with numbered parts explains a thing."
   },
   "K:first-then": {
    "rows": [
@@ -3003,14 +3223,22 @@
     },
     {
      "id": "ESI.4.3.3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.3.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.4.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling what a poster wants us to do and for whom is the first step towards talking about advertising."
+   "why": "Telling what a poster wants us to do and for whom is the first step towards talking about advertising. The purpose of a media text is thought about: what does the poster want us to do; an own poster is made."
   },
   "K:real-or-made-up": {
    "rows": [
@@ -3062,10 +3290,10 @@
     },
     {
      "id": "ESI.4.3.2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Telling what in one's own life a story reminds one of is talk about what was read."
+   "why": "Telling what in one's own life a story reminds one of is talk about what was read. The child tells its own memory that a book calls up."
   },
   "K:tell-an-experience": {
    "rows": [
@@ -3097,9 +3325,13 @@
     {
      "id": "ESI.4.3.2.11",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.8",
+     "rel": "prepares"
     }
    ],
-   "why": "Children tell and draw one small moment in its order and how they felt."
+   "why": "Children tell and draw one small moment in its order and how they felt. The child tells and draws; the adult may write the words down."
   },
   "K:dictate-a-story": {
    "rows": [
@@ -3153,7 +3385,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "A film of four frames, planned and filmed with a tablet in the group, is media made in a playful way."
+   "why": "A film of four frames, planned and filmed with a tablet in the group, is media made in a playful way. A film is planned in pictures; the filming is left to the group."
   },
   "K:sound-story": {
    "rows": [
@@ -3172,9 +3404,25 @@
     {
      "id": "VASU.4.5.2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.18",
+     "rel": "teaches"
     }
    ],
-   "why": "A story played with voice and body sounds, loud and soft, fast and slow, explores what sounds can do."
+   "why": "A story played with voice and body sounds, loud and soft, fast and slow, explores what sounds can do. The group makes a story of its own with sounds and has to remember them in order (2.5.1.1 memory and imagination)."
   },
   "K:fact-draw-label-write": {
    "rows": [
@@ -3219,9 +3467,17 @@
     {
      "id": "VASU.4.5.2.12",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Children show their page and say what they like in a friend's and why: encouraging others."
+   "why": "Children show their page and say what they like in a friend's and why: encouraging others. The child tells about its book and sees what it has learnt."
   },
   "K:class-thank-you-note": {
    "rows": [
@@ -3231,14 +3487,22 @@
     },
     {
      "id": "ESI.2.5.2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.1",
+     "rel": "teaches"
     }
    ],
-   "why": "The group gives the ideas and sees a real thank-you note written and made better."
+   "why": "The group gives the ideas and sees a real thank-you note written and made better. The child makes a message of its own with pictures, letters and words and thanks someone."
   },
   "K:ways-to-send-a-message": {
    "rows": [
@@ -3253,9 +3517,17 @@
     {
      "id": "ESI.4.3.3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.12",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.5.1",
+     "rel": "prepares"
     }
    ],
-   "why": "How a message reaches somebody and sending one's own explores and makes messages."
+   "why": "How a message reaches somebody and sending one's own explores and makes messages. Ways of sending a message are studied in pictures; no device is used. A message is made and sent in one of several ways."
   },
   "K:my-favourite-media": {
    "rows": [
@@ -3287,9 +3559,17 @@
     {
      "id": "VASU.4.5.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.9",
+     "rel": "prepares"
     }
    ],
-   "why": "The group agrees on listening, waiting and taking turns and keeps to it in the circle."
+   "why": "The group agrees on listening, waiting and taking turns and keeps to it in the circle. The group thinks of rules for talking together and makes one of its own."
   },
   "K:keep-a-conversation-going": {
    "rows": [
@@ -3304,9 +3584,13 @@
     {
      "id": "ESI.4.3.2.5",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Asking, answering and asking again for three turns is turn-taking in talk."
+   "why": "Asking, answering and asking again for three turns is turn-taking in talk. Listening and asking on."
   },
   "K:stay-on-topic": {
    "rows": [
@@ -3415,9 +3699,21 @@
     {
      "id": "VASU.4.5.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.10",
+     "rel": "prepares"
     }
    ],
-   "why": "Greeting, telling one's name and asking politely are good manners and a way to other people."
+   "why": "Greeting, telling one's name and asking politely are good manners and a way to other people. Speaking and listening in different situations: greeting, telling one's name, asking to join."
   },
   "K:follow-steps-in-order": {
    "rows": [
@@ -3432,9 +3728,13 @@
     {
      "id": "ESI.4.3.4.10",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Doing two or three spoken steps in order understands and remembers what was heard."
+   "why": "Doing two or three spoken steps in order understands and remembers what was heard. The child listens to an instruction of several parts and does it in order."
   },
   "K:listen-and-follow-directions": {
    "rows": [
@@ -3444,14 +3744,18 @@
     },
     {
      "id": "VASU.4.5.1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.9",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Carrying out spoken directions with colour, size and place shows understanding of what was heard."
+   "why": "Carrying out spoken directions with colour, size and place shows understanding of what was heard. The child listens to an instruction, remembers it and does it. Understanding language: the child listens and does what it heard."
   },
   "K:whole-body-listening": {
    "rows": [
@@ -3461,10 +3765,10 @@
     },
     {
      "id": "ESI.4.3.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Eyes, ears and quiet hands at story time are directed attention."
+   "why": "Eyes, ears and quiet hands at story time are directed attention. The skill of listening is practised and used to remember a small story."
   },
   "K:voice-that-fits": {
    "rows": [
@@ -3478,10 +3782,10 @@
     },
     {
      "id": "ESI.4.3.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "A whisper beside a sleeping baby and a calling voice outdoors fit the voice to the place."
+   "why": "A whisper beside a sleeping baby and a calling voice outdoors fit the voice to the place. Speaking is practised for different places and listeners."
   },
   "K:speak-clearly": {
    "rows": [
@@ -3496,9 +3800,17 @@
     {
      "id": "VASU.2.7.3.6",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.10",
+     "rel": "prepares"
     }
    ],
-   "why": "Speaking so that everybody hears and looking at the listeners practises talking to a group."
+   "why": "Speaking so that everybody hears and looking at the listeners practises talking to a group. The child tells a feeling and its reason."
   },
   "K:ask-for-help": {
    "rows": [
@@ -3513,9 +3825,13 @@
     {
      "id": "ESI.2.5.6.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing whom to ask and what to say when something is hard is asking for help."
+   "why": "Choosing whom to ask and what to say when something is hard is asking for help. Speaking in different situations: the child says what it needs."
   },
   "K:teach-a-game": {
    "rows": [
@@ -3530,9 +3846,17 @@
     {
      "id": "ESI.2.4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Explaining a game step by step so that others can play it is explaining itself."
+   "why": "Explaining a game step by step so that others can play it is explaining itself. The child explains a game so that others can join."
   },
   "K:opinion-favorite-why": {
    "rows": [
@@ -3543,9 +3867,13 @@
     {
      "id": "VASU.4.5.1.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.12",
+     "rel": "teaches"
     }
    ],
-   "why": "Saying what one likes best and why gives a reason for an opinion."
+   "why": "Saying what one likes best and why gives a reason for an opinion. The child expresses what it thinks of a text it has heard."
   },
   "K:class-research-plan": {
    "rows": [
@@ -3609,7 +3937,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Naming the parts of the body belongs to knowing one's body; the plans want it felt in movement."
+   "why": "Naming the parts of the body belongs to knowing one's body; the plans want it felt in movement. Parts of the body are found in a picture; body control is not practised."
   },
   "K:what-my-body-does": {
    "rows": [
@@ -3620,9 +3948,13 @@
     {
      "id": "ESI.4.3.5.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.1",
+     "rel": "teaches"
     }
    ],
-   "why": "What heart, lungs and muscles do and what goes faster after running prepares seeing why movement is healthy."
+   "why": "What heart, lungs and muscles do and what goes faster after running prepares seeing why movement is healthy. The link of moving and health: what the body does before and after movement."
   },
   "K:people-and-animal-bodies": {
    "rows": [
@@ -3658,14 +3990,14 @@
     },
     {
      "id": "ESI.4.3.4.23",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.5.9",
      "rel": "prepares"
     }
    ],
-   "why": "Knowing what one sees, hears, smells, tastes and feels with is exploring with different senses."
+   "why": "Knowing what one sees, hears, smells, tastes and feels with is exploring with different senses. The senses are named from pictures. The surroundings are observed with all senses on a walk, as in VASU 4.5.4.15."
   },
   "K:light-helps-us-see": {
    "rows": [
@@ -3679,10 +4011,14 @@
     },
     {
      "id": "ESI.4.3.4.25",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Trying what one can see in bright, dim and no light explores a natural phenomenon."
+   "why": "Trying what one can see in bright, dim and no light explores a natural phenomenon. A phenomenon is studied with a torch and the words light, dim and dark are learnt."
   },
   "K:safe-scientists": {
    "rows": [
@@ -3710,9 +4046,13 @@
     {
      "id": "ESI.4.3.4.25",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "teaches"
     }
    ],
-   "why": "Living and non-living are concepts for talking about nature, and pictures are sorted by them."
+   "why": "Living and non-living are concepts for talking about nature, and pictures are sorted by them. Observations are sorted: living or not living."
   },
   "K:weather-temperature": {
    "rows": [
@@ -3726,14 +4066,14 @@
     },
     {
      "id": "ESI.4.3.4.23",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.4.6",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Keeping the week's weather and reading a thermometer observes a natural phenomenon."
+   "why": "Keeping the week's weather and reading a thermometer observes a natural phenomenon. The weather is observed and drawn day by day (documenting)."
   },
   "K:wind-watch": {
    "rows": [
@@ -3789,10 +4129,18 @@
     },
     {
      "id": "ESI.4.3.4.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.21",
+     "rel": "teaches"
     }
    ],
-   "why": "The four seasons in order open time and give words for what changes in nature."
+   "why": "The four seasons in order open time and give words for what changes in nature. S3: nature in all seasons; how the animals of the forest live through winter. The order of time is thought about with the seasons."
   },
   "K:weather-ready": {
    "rows": [
@@ -3807,9 +4155,13 @@
     {
      "id": "VASU.4.5.5.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "prepares"
     }
    ],
-   "why": "Choosing clothes for the weather is dressing sensibly, needed to be outdoors all year."
+   "why": "Choosing clothes for the weather is dressing sensibly, needed to be outdoors all year. The child concludes from the weather what to wear."
   },
   "P:dressing-order": {
    "rows": [
@@ -3837,9 +4189,13 @@
     {
      "id": "ESI.4.3.4.22",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
     }
    ],
-   "why": "Pets, farm animals and wild animals and where they live is getting to know animals."
+   "why": "Pets, farm animals and wild animals and where they live is getting to know animals. Animals are joined to their homes from pictures."
   },
   "K:animal-food": {
    "rows": [
@@ -3850,9 +4206,13 @@
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "prepares"
     }
    ],
-   "why": "Telling what animals eat is getting to know animals."
+   "why": "Telling what animals eat is getting to know animals. What animals eat: concepts of nature."
   },
   "K:animal-home": {
    "rows": [
@@ -3921,10 +4281,10 @@
     },
     {
      "id": "ESI.4.3.4.25",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Push and pull are concepts for what makes things move."
+   "why": "Push and pull are concepts for what makes things move. Concepts and causes: pushing and pulling need force."
   },
   "K:push-strength": {
    "rows": [
@@ -4007,9 +4367,13 @@
     {
      "id": "ESI.4.3.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Guessing and testing how far a block slides finds out what makes the difference."
+   "why": "Guessing and testing how far a block slides finds out what makes the difference. Trials are compared and put in order."
   },
   "K:magnets-push-and-pull": {
    "rows": [
@@ -4028,9 +4392,13 @@
     {
      "id": "ESI.4.3.4.24",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.3",
+     "rel": "prepares"
     }
    ],
-   "why": "Children guess, test and sort what a magnet pulls."
+   "why": "Children guess, test and sort what a magnet pulls. A trial shows what a magnet pulls."
   },
   "K:good-science-listeners": {
    "rows": [
@@ -4066,9 +4434,13 @@
     {
      "id": "ESI.4.3.4.5",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.3",
+     "rel": "prepares"
     }
    ],
-   "why": "Trying what floats and what sinks and sorting the things tests a guess."
+   "why": "Trying what floats and what sinks and sorting the things tests a guess. A trial shows what floats."
   },
   "K:boat-plan": {
    "rows": [
@@ -4121,9 +4493,21 @@
     {
      "id": "VASU.4.5.4.24",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.31",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.32",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Counting how many coins each boat holds compares how well two constructions work."
+   "why": "Counting how many coins each boat holds compares how well two constructions work. The child makes two boats, tries them and tells which carries more."
   },
   "K:boat-problem": {
    "rows": [
@@ -4155,9 +4539,13 @@
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "teaches"
     }
    ],
-   "why": "Plants need water and light: getting to know plants comes before looking after them."
+   "why": "Plants need water and light: getting to know plants comes before looking after them. A conclusion on what a plant needs to grow."
   },
   "K:seed-journal": {
    "rows": [
@@ -4176,9 +4564,13 @@
     {
      "id": "ESI.4.3.4.25",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Children watch a bean grow and record what changes from day to day."
+   "why": "Children watch a bean grow and record what changes from day to day. Observations of two weeks are put in order."
   },
   "K:predict-and-observe": {
    "rows": [
@@ -4218,9 +4610,17 @@
     {
      "id": "VASU.4.5.4.19",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.6.1",
+     "rel": "prepares"
     }
    ],
-   "why": "Children sow, water and look after a bed and see plants grow."
+   "why": "Children sow, water and look after a bed and see plants grow. The child looks after plants of the shared garden."
   },
   "K:caring-for-animals": {
    "rows": [
@@ -4231,9 +4631,17 @@
     {
      "id": "ESI.4.3.4.22",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "The gentle way with small animals and looking after one respects living things."
+   "why": "The gentle way with small animals and looking after one respects living things. Acting safely in daily life: asking before touching someone's dog."
   },
   "K:garden-minibeasts": {
    "rows": [
@@ -4248,9 +4656,17 @@
     {
      "id": "ESI.4.3.4.23",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Children look at small animals through a magnifier, name them and count their legs."
+   "why": "Children look at small animals through a magnifier, name them and count their legs. Small animals are watched, their legs counted and compared."
   },
   "K:fruit-vegetable": {
    "rows": [
@@ -4264,10 +4680,10 @@
     },
     {
      "id": "ESI.4.3.5.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Which part of a plant we eat tells where fruit and vegetables come from and gives words for food."
+   "why": "Which part of a plant we eat tells where fruit and vegetables come from and gives words for food. Healthy food is met and sorted."
   },
   "K:harvest-festival": {
    "rows": [
@@ -4282,9 +4698,21 @@
     {
      "id": "VASU.2.7.2.6",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.22",
+     "rel": "teaches"
     }
    ],
-   "why": "Children learn whether potato, apple and grain grew in the ground, on a tree or in a field."
+   "why": "Children learn whether potato, apple and grain grew in the ground, on a tree or in a field. Plants that give food and where they grow."
   },
   "K:from-the-farm-not-the-factory": {
    "rows": [
@@ -4295,9 +4723,13 @@
     {
      "id": "VASU.4.5.5.10",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.2",
+     "rel": "prepares"
     }
    ],
-   "why": "The way of milk and bread from the cow and the field to the table is the origin of food."
+   "why": "The way of milk and bread from the cow and the field to the table is the origin of food. Where milk comes from; what makes food healthy is not asked."
   },
   "K:fish-to-table": {
    "rows": [
@@ -4329,9 +4761,13 @@
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
     }
    ],
-   "why": "Matching young animals and parents gives names and knowledge of animals."
+   "why": "Matching young animals and parents gives names and knowledge of animals. Young and adult animals are joined from pictures."
   },
   "P:caterpillar-to-butterfly": {
    "rows": [
@@ -4341,14 +4777,18 @@
     },
     {
      "id": "ESI.4.3.4.22",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.21",
+     "rel": "prepares"
     }
    ],
-   "why": "The life of a butterfly from egg to wings is a natural phenomenon followed in order."
+   "why": "The life of a butterfly from egg to wings is a natural phenomenon followed in order. A butterfly is studied from egg to adult."
   },
   "K:from-egg-to-chick": {
    "rows": [
@@ -4371,14 +4811,14 @@
    "rows": [
     {
      "id": "VASU.4.5.3.7",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.3.16",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Knowing that a baby grows in its mother's belly prepares the children's own questions about birth."
+   "why": "Knowing that a baby grows in its mother's belly prepares the children's own questions about birth. Questions on birth are talked about. A question of life, birth, is thought about together, as in VASU 4.5.3.7."
   },
   "K:human-life-cycle": {
    "rows": [
@@ -4393,9 +4833,13 @@
     {
      "id": "ESI.4.3.3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.21",
+     "rel": "teaches"
     }
    ],
-   "why": "The stages of a life from baby to old age prepare talk about birth, growing old and death."
+   "why": "The stages of a life from baby to old age prepare talk about birth, growing old and death. The order of time: from a baby to an old person."
   },
   "K:day-night": {
    "rows": [
@@ -4410,9 +4854,13 @@
     {
      "id": "VASU.4.5.4.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.20",
+     "rel": "prepares"
     }
    ],
-   "why": "What belongs to the day and what to the night opens the times of the day."
+   "why": "What belongs to the day and what to the night opens the times of the day. Things of day and night are sorted (4.3.4.21)."
   },
   "K:sun-day-night-seasons": {
    "rows": [
@@ -4443,14 +4891,14 @@
     },
     {
      "id": "ESI.4.3.4.22",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.13",
      "rel": "prepares"
     }
    ],
-   "why": "Sun, moon, earth and stars are concepts for the sky by day and by night."
+   "why": "Sun, moon, earth and stars are concepts for the sky by day and by night. Phenomena of nature: what is seen in the sky by day and by night."
   },
   "K:moon-watch": {
    "rows": [
@@ -4465,9 +4913,13 @@
     {
      "id": "VASU.4.5.4.15",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
     }
    ],
-   "why": "Looking at the moon on several evenings and drawing it with the date records a natural phenomenon."
+   "why": "Looking at the moon on several evenings and drawing it with the date records a natural phenomenon. The moon is observed and drawn on several evenings (4.3.4.6, 4.3.4.22)."
   },
   "K:sun-warms": {
    "rows": [
@@ -4520,9 +4972,17 @@
     {
      "id": "ESI.4.3.4.22",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.3",
+     "rel": "prepares"
     }
    ],
-   "why": "Children guess where snow melts fastest, look after a while and find the reason."
+   "why": "Children guess where snow melts fastest, look after a while and find the reason. A guess, a trial and a conclusion on where snow melts fastest."
   },
   "K:flashlight-shadows": {
    "rows": [
@@ -4537,9 +4997,21 @@
     {
      "id": "ESI.4.3.4.22",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.3",
+     "rel": "prepares"
     }
    ],
-   "why": "Moving a toy towards a torch and watching its shadow grow finds cause and effect."
+   "why": "Moving a toy towards a torch and watching its shadow grow finds cause and effect. Conclusions on where the shadow falls and when it grows."
   },
   "K:natural-made": {
    "rows": [
@@ -4554,9 +5026,13 @@
     {
      "id": "VASU.4.5.4.16",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
     }
    ],
-   "why": "Telling natural things from things people made shows what human beings have brought about."
+   "why": "Telling natural things from things people made shows what human beings have brought about. Things are sorted into made by nature and made by people (4.3.4.30)."
   },
   "K:observe-rocks": {
    "rows": [
@@ -4575,9 +5051,13 @@
     {
      "id": "VASU.4.5.1.11",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Describing stones by size, shape and surface and sorting them observes nature."
+   "why": "Describing stones by size, shape and surface and sorting them observes nature. A stone is observed with a magnifying glass and fingers."
   },
   "K:uses-of-rocks-soil-water": {
    "rows": [
@@ -4622,9 +5102,13 @@
     {
      "id": "ESI.2.5.3.6",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.19",
+     "rel": "teaches"
     }
    ],
-   "why": "Children use a hand lens, a balance and a measuring cup to find things out."
+   "why": "Children use a hand lens, a balance and a measuring cup to find things out. Measuring is tried with tools: magnifying glass, scales and ruler."
   },
   "K:nature-with-all-senses": {
    "rows": [
@@ -4664,9 +5148,21 @@
     {
      "id": "ESI.4.3.4.24",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Children collect leaves and cones on a walk and sort them by the tree they come from."
+   "why": "Children collect leaves and cones on a walk and sort them by the tree they come from. Finds of autumn are gathered, compared and sorted."
   },
   "K:our-tree-through-the-year": {
    "rows": [
@@ -4685,9 +5181,17 @@
     {
      "id": "ESI.4.3.4.6",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.21",
+     "rel": "prepares"
     }
    ],
-   "why": "The group goes out to the same tree in every season and draws what it sees."
+   "why": "The group goes out to the same tree in every season and draws what it sees. One tree is studied through the year."
   },
   "K:animals-prepare-for-winter": {
    "rows": [
@@ -4698,9 +5202,13 @@
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "teaches"
     }
    ],
-   "why": "How squirrel, hedgehog and swallow get through the winter is getting to know animals near home."
+   "why": "How squirrel, hedgehog and swallow get through the winter is getting to know animals near home. Concepts of nature and causes: why some animals sleep and some leave."
   },
   "P:birds-that-leave": {
    "rows": [
@@ -4710,14 +5218,18 @@
     },
     {
      "id": "ESI.4.3.4.22",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.15",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "teaches"
     }
    ],
-   "why": "Which birds fly south and which stay at the bird table practises knowing species."
+   "why": "Which birds fly south and which stay at the bird table practises knowing species. Birds are met and sorted into those that leave and those that stay."
   },
   "P:snow-tracks": {
    "rows": [
@@ -4727,14 +5239,18 @@
     },
     {
      "id": "ESI.4.3.4.22",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "teaches"
     }
    ],
-   "why": "Hare, fox and bird are told by their tracks in the snow."
+   "why": "Hare, fox and bird are told by their tracks in the snow. Tracks are studied and a conclusion drawn on who has walked there."
   },
   "P:forest-bingo": {
    "rows": [
@@ -4748,10 +5264,18 @@
     },
     {
      "id": "ESI.4.3.4.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.23",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "teaches"
     }
    ],
-   "why": "Children look for cone, moss and beetle on a day in the forest and tick what they find."
+   "why": "Children look for cone, moss and beetle on a day in the forest and tick what they find. The forest is explored with all senses and the finds are talked about."
   },
   "P:mushroom-show-an-adult": {
    "rows": [
@@ -4766,9 +5290,17 @@
     {
      "id": "VASU.4.5.4.17",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.22",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Look, show an adult, never taste, wash your hands: safe behaviour in nature."
+   "why": "Look, show an adult, never taste, wash your hands: safe behaviour in nature. A plant of the forest is studied and a rule for safety learnt."
   },
   "P:reindeer-year": {
    "rows": [
@@ -4813,9 +5345,13 @@
     {
      "id": "ESI.4.3.5.3",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.28",
+     "rel": "teaches"
     }
    ],
-   "why": "Putting each finished thing into the right bin is the recycling the plan names."
+   "why": "Putting each finished thing into the right bin is the recycling the plan names. Taking care of the surroundings: where waste belongs."
   },
   "K:good-for-tomorrow": {
    "rows": [
@@ -4833,14 +5369,18 @@
     },
     {
      "id": "ESI.4.3.4.27",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.3.14",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.28",
+     "rel": "teaches"
     }
    ],
-   "why": "Children tell what helps the earth and what harms it: saving water and energy, no litter."
+   "why": "Children tell what helps the earth and what harms it: saving water and energy, no litter. A foundation for a sustainable way of life: small daily deeds and what they change tomorrow."
   },
   "K:repair-not-throw-away": {
    "rows": [
@@ -4855,9 +5395,13 @@
     {
      "id": "ESI.4.3.5.14",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Mending a thing and making something new from something old is repair and reuse, named in the plan."
+   "why": "Mending a thing and making something new from something old is repair and reuse, named in the plan. Solutions to a problem of daily life: how a broken thing is mended."
   },
   "K:right-of-public-access": {
    "rows": [
@@ -4872,9 +5416,13 @@
     {
      "id": "ESI.4.3.4.27",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.28",
+     "rel": "teaches"
     }
    ],
-   "why": "What one may do in nature: do not disturb, do not destroy, leave no litter. The Finnish page says jokaisenoikeudet."
+   "why": "What one may do in nature: do not disturb, do not destroy, leave no litter. The Finnish page says jokaisenoikeudet. The child is guided to take care of the forest: trees, nests and its own rubbish."
   },
   "K:what-things-are-for": {
    "rows": [
@@ -4889,9 +5437,21 @@
     {
      "id": "VASU.2.7.4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.3.6",
+     "rel": "prepares"
     }
    ],
-   "why": "Telling what scissors, a tap or a lamp is for looks at technical solutions of daily life."
+   "why": "Telling what scissors, a tap or a lamp is for looks at technical solutions of daily life. The child thinks what a tool is for and invents what else would do the job."
   },
   "K:crane-and-hinge": {
    "rows": [
@@ -4931,9 +5491,17 @@
     {
      "id": "VASU.4.5.4.20",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Children find what runs on a socket or a battery and how to stay safe near sockets."
+   "why": "Children find what runs on a socket or a battery and how to stay safe near sockets. The child looks for technology around it and learns to use devices safely."
   },
   "K:what-travels": {
    "rows": [
@@ -4969,9 +5537,21 @@
     {
      "id": "ESI.4.3.1.5",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "VASU.4.5.4.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Children build a drum or a shaker from household things and hear what it can do."
+   "why": "Children build a drum or a shaker from household things and hear what it can do. The child tries out and invents an instrument of its own. The child invents a solution of its own: an instrument that makes the sound it wants."
   },
   "K:digital-tools-safely": {
    "rows": [
@@ -4993,14 +5573,18 @@
     },
     {
      "id": "ESI.2.5.5.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.6",
+     "rel": "teaches"
     }
    ],
-   "why": "Children name digital tools, what they help us do and how one uses a tablet with an adult."
+   "why": "Children name digital tools, what they help us do and how one uses a tablet with an adult. Devices are met and used in a safe way."
   },
   "K:what-to-share-online": {
    "rows": [
@@ -5015,9 +5599,17 @@
     {
      "id": "ESI.4.3.5.25",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.10",
+     "rel": "prepares"
     }
    ],
-   "why": "What is fine to share and when to ask an adult first is safe behaviour in digital places."
+   "why": "What is fine to share and when to ask an adult first is safe behaviour in digital places. Asking permission before showing a picture of someone else."
   },
   "K:screen-feels-bad-get-help": {
    "rows": [
@@ -5035,10 +5627,10 @@
     },
     {
      "id": "VASU.4.5.3.18",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Stop, do not answer, tell an adult: what a child does when a screen shows something bad."
+   "why": "Stop, do not answer, tell an adult: what a child does when a screen shows something bad. A child who sees something unpleasant tells an adult."
   },
   "K:feelings": {
    "rows": [
@@ -5055,7 +5647,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children recognise feelings in faces and name their own."
+   "why": "Children recognise feelings in faces and name their own. Feelings are recognised and named."
   },
   "K:feelings-and-what-helps": {
    "rows": [
@@ -5125,9 +5717,17 @@
     {
      "id": "ESI.4.3.5.18",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.3",
+     "rel": "prepares"
     }
    ],
-   "why": "Breathing out slowly or counting to five is a way to handle a strong feeling."
+   "why": "Breathing out slowly or counting to five is a way to handle a strong feeling. The child learns what helps when a feeling grows big."
   },
   "K:stop-think-do": {
    "rows": [
@@ -5170,7 +5770,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "\"Not yet\" and \"I can try another way\" are persistence after something went wrong."
+   "why": "\"Not yet\" and \"I can try another way\" are persistence after something went wrong. Not giving up when something fails."
   },
   "K:i-can": {
    "rows": [
@@ -5183,7 +5783,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Naming what one is good at and what one is learning recognises one's strengths and progress."
+   "why": "Naming what one is good at and what one is learning recognises one's strengths and progress. The child notices what it can do and what it is practising."
   },
   "1:habit-to-grow": {
    "rows": [
@@ -5217,7 +5817,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Kind words and kind hands are the friendliness both plans want children guided to."
+   "why": "Kind words and kind hands are the friendliness both plans want children guided to. Kind words and hands are told from unkind ones."
   },
   "K:words-affect-others": {
    "rows": [
@@ -5231,14 +5831,26 @@
     },
     {
      "id": "ESI.4.3.3.10",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.2.5.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.11",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.4.2",
+     "rel": "teaches"
     }
    ],
-   "why": "How somebody feels on hearing certain words asks the child to step into another's place."
+   "why": "How somebody feels on hearing certain words asks the child to step into another's place. The child thinks what words do to others and chooses kind words to make up a quarrel. What words do to another; kind words are chosen."
   },
   "K:compliments": {
    "rows": [
@@ -5272,7 +5884,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Children wait for, include and help a child who learns in another way: different and of equal worth."
+   "why": "Children wait for, include and help a child who learns in another way: different and of equal worth. Everybody is different and of equal worth."
   },
   "K:me-and-a-friend": {
    "rows": [
@@ -5286,10 +5898,10 @@
     },
     {
      "id": "ESI.4.3.3.11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Finding what one shares with a friend and what is different values both."
+   "why": "Finding what one shares with a friend and what is different values both. What I like and what my friend likes: own uniqueness and respect for the other."
   },
   "K:everyone-does-it-differently": {
    "rows": [
@@ -5357,7 +5969,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "\"Only boys may …\" is judged: assumptions about being a girl or a boy, named in the plan."
+   "why": "\"Only boys may …\" is judged: assumptions about being a girl or a boy, named in the plan. Assumptions about boys and girls are talked about."
   },
   "K:making-a-new-friend": {
    "rows": [
@@ -5372,9 +5984,17 @@
     {
      "id": "VASU.2.7.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.17",
+     "rel": "prepares"
     }
    ],
-   "why": "Children practise the words that make a new friend."
+   "why": "Children practise the words that make a new friend. The child is encouraged to meet others; how to say hello and ask to join."
   },
   "K:staying-friends": {
    "rows": [
@@ -5434,7 +6054,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Asking before touching and stopping at \"stop\" respects one's own and others' bodies."
+   "why": "Asking before touching and stopping at \"stop\" respects one's own and others' bodies. The child practises asking first: respecting its own and others' bodies."
   },
   "1:say-no-go-tell": {
    "rows": [
@@ -5490,10 +6110,22 @@
     },
     {
      "id": "ESI.4.3.5.23",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.21",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.6.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding the adults who can help shows that a child may ask for help and protection."
+   "why": "Finding the adults who can help shows that a child may ask for help and protection. The child names adults it can tell its worries to."
   },
   "K:bullying-say-stop-help-tell": {
    "rows": [
@@ -5508,9 +6140,17 @@
     {
      "id": "VASU.2.7.2.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.6.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.2.7.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Saying \"Stop!\", not joining in and telling an adult is what to do when somebody is bullied."
+   "why": "Saying \"Stop!\", not joining in and telling an adult is what to do when somebody is bullied. The child practises telling an adult and helping the other."
   },
   "K:take-turns-share": {
    "rows": [
@@ -5524,14 +6164,14 @@
     },
     {
      "id": "VASU.2.7.2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.5.18",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Taking turns, sharing and helping are friendly acts told from unkind ones."
+   "why": "Taking turns, sharing and helping are friendly acts told from unkind ones. A quarrel is solved by taking turns."
   },
   "K:solve-a-toy-problem": {
    "rows": [
@@ -5544,7 +6184,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Two friends want one toy and find a fair way by talking: a conflict solved constructively."
+   "why": "Two friends want one toy and find a fair way by talking: a conflict solved constructively. A quarrel over a toy is solved so that it is good for both."
   },
   "K:solve-it-in-six-steps": {
    "rows": [
@@ -5582,7 +6222,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Whether something was done on purpose and how one makes it good again is a first ethical question."
+   "why": "Whether something was done on purpose and how one makes it good again is a first ethical question. Telling right from wrong: on purpose or by accident, and making it good."
   },
   "K:if-i-choose-this": {
    "rows": [
@@ -5616,7 +6256,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Children judge which moment is fair and show how to make the other one fair."
+   "why": "Children judge which moment is fair and show how to make the other one fair. What is fair: ethical questions of daily life."
   },
   "K:helping-others": {
    "rows": [
@@ -5633,7 +6273,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Children see who needs help and help a younger child or an animal shelter."
+   "why": "Children see who needs help and help a younger child or an animal shelter. The child is encouraged to help others."
   },
   "K:class-rules": {
    "rows": [
@@ -5669,9 +6309,13 @@
     {
      "id": "ESI.2.5.6.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Children tell the rules of their day and agree on a new one together."
+   "why": "Children tell the rules of their day and agree on a new one together. The group makes its own rules and learns that people agree on them."
   },
   "K:rules-at-home-school-street": {
    "rows": [
@@ -5722,7 +6366,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children decide something in their own day and keep to what was agreed."
+   "why": "Children decide something in their own day and keep to what was agreed. The children decide together by a vote."
   },
   "K:plan-do-review": {
    "rows": [
@@ -5774,14 +6418,14 @@
     },
     {
      "id": "ESI.2.5.6.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.5.21",
      "rel": "prepares"
     }
    ],
-   "why": "Children match pictures to the rights every child has under the UN convention, named in the plan."
+   "why": "Children match pictures to the rights every child has under the UN convention, named in the plan. The rights of the child; the right to help and protection."
   },
   "K:my-groups": {
    "rows": [
@@ -5800,14 +6444,18 @@
    "rows": [
     {
      "id": "ESI.4.3.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.6.2",
+     "rel": "prepares"
     }
    ],
-   "why": "Knowing who helps in the house prepares interest in how a community works."
+   "why": "Knowing who helps in the house prepares interest in how a community works. The people of the school and their work."
   },
   "K:community-helpers": {
    "rows": [
@@ -5820,7 +6468,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Children meet the people who work in their neighbourhood and what each one does."
+   "why": "Children meet the people who work in their neighbourhood and what each one does. The work of people near the child and their tools."
   },
   "K:helpers-who-keep-rules": {
    "rows": [
@@ -5839,14 +6487,18 @@
    "rows": [
     {
      "id": "ESI.4.3.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.5.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "What the fire brigade needs prepares knowing who comes when one calls for help."
+   "why": "What the fire brigade needs prepares knowing who comes when one calls for help. Interest in the work of the community near the child; what to do in a fire."
   },
   "K:visit-the-doctor": {
    "rows": [
@@ -5904,14 +6556,14 @@
     },
     {
      "id": "ESI.4.3.5.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.20",
      "rel": "prepares"
     }
    ],
-   "why": "Telling what one needs from what one wants is the core of consuming in moderation."
+   "why": "Telling what one needs from what one wants is the core of consuming in moderation. Need and wish are told apart."
   },
   "K:how-needs-and-wants-are-met": {
    "rows": [
@@ -5959,14 +6611,18 @@
     },
     {
      "id": "VASU.2.7.2.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.2.5.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.1",
      "rel": "prepares"
     }
    ],
-   "why": "Children take the roles of baker and shopper and talk to each other in play."
+   "why": "Children take the roles of baker and shopper and talk to each other in play. A play with roles: seller and customer. Working together: the children practise speaking and behaving as seller and customer."
   },
   "K:family": {
    "rows": [
@@ -5977,9 +6633,13 @@
     {
      "id": "ESI.4.3.3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.3.15",
+     "rel": "prepares"
     }
    ],
-   "why": "The family words on a family tree prepare talk about how different families are."
+   "why": "The family words on a family tree prepare talk about how different families are. The names of the members of a family are learnt."
   },
   "K:many-kinds-of-families": {
    "rows": [
@@ -5994,9 +6654,13 @@
     {
      "id": "ESI.2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.11",
+     "rel": "prepares"
     }
    ],
-   "why": "Families come in many kinds and every one is a family."
+   "why": "Families come in many kinds and every one is a family. Families are different and of equal worth."
   },
   "K:family-traditions": {
    "rows": [
@@ -6014,10 +6678,18 @@
     },
     {
      "id": "VASU.2.7.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Children tell about the traditions of their family and listen to those of others."
+   "why": "Children tell about the traditions of their family and listen to those of others. The families of the group and their festivals and customs."
   },
   "K:food-from-around-the-world": {
    "rows": [
@@ -6030,7 +6702,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "People eat with spoon, chopsticks or hands: a table custom of others is met with respect."
+   "why": "People eat with spoon, chopsticks or hands: a table custom of others is met with respect. Different customs of eating are met."
   },
   "K:festivals-of-the-world": {
    "rows": [
@@ -6052,10 +6724,10 @@
     },
     {
      "id": "ESI.4.3.3.17",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Children match symbols to the feasts of different religions; which are present in the group the staff knows."
+   "why": "Children match symbols to the feasts of different religions; which are present in the group the staff knows. Festivals of religions, their things and words."
   },
   "K:special-places-of-faith": {
    "rows": [
@@ -6080,7 +6752,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Church, mosque and synagogue are words and places of different religions, spoken of with respect."
+   "why": "Church, mosque and synagogue are words and places of different religions, spoken of with respect. The words church, mosque, synagogue and temple and their signs."
   },
   "K:many-answers-to-big-questions": {
    "rows": [
@@ -6109,7 +6781,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Families of different faiths and of none answer the same question, and the child draws its own thought."
+   "why": "Families of different faiths and of none answer the same question, and the child draws its own thought. One question, answers with and without religion, all respected."
   },
   "K:big-questions": {
    "rows": [
@@ -6124,9 +6796,17 @@
     {
      "id": "ESI.4.3.2.5",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.2.7.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Children wonder about friendship, fear and the wind, share a thought and listen to others."
+   "why": "Children wonder about friendship, fear and the wind, share a thought and listen to others. The child wonders aloud and thinks about questions of life with others."
   },
   "P:pictures-of-the-great": {
    "rows": [
@@ -6178,14 +6858,22 @@
     },
     {
      "id": "ESI.4.3.2.16",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.2.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.2.5",
      "rel": "prepares"
     }
    ],
-   "why": "Children sing a song from another country and follow it on picture cards."
+   "why": "Children sing a song from another country and follow it on picture cards. Languages of the group are heard and noticed in songs and greetings. Awareness of languages; the child expresses itself with song and movement."
   },
   "P:song-in-pictures": {
    "rows": [
@@ -6234,9 +6922,13 @@
     {
      "id": "VASU.2.7.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.3.4",
+     "rel": "prepares"
     }
    ],
-   "why": "Colouring a flag and drawing one that matters to oneself prepares; the Finnish page needs the Finnish flag."
+   "why": "Colouring a flag and drawing one that matters to oneself prepares; the Finnish page needs the Finnish flag. The flag and the day it is flown on."
   },
   "K:our-country-on-the-map": {
    "rows": [
@@ -6266,7 +6958,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Comparing old and new things that do the same job looks at life in past times."
+   "why": "Comparing old and new things that do the same job looks at life in past times. Things from long ago and from now are compared."
   },
   "K:our-place-long-ago": {
    "rows": [
@@ -6283,7 +6975,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children compare one square long ago and now and look for something old in their own place."
+   "why": "Children compare one square long ago and now and look for something old in their own place. One's own place is met from the side of history."
   },
   "1:ask-someone-older": {
    "rows": [
@@ -6355,20 +7047,24 @@
      "rel": "prepares"
     }
    ],
-   "why": "What belongs to the town and to the country and where one lives shows that children grow up in different places."
+   "why": "What belongs to the town and to the country and where one lives shows that children grow up in different places. Different places to grow up in are compared."
   },
   "K:hot-cold-places": {
    "rows": [
     {
      "id": "VASU.4.5.3.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.4.25",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.26",
+     "rel": "prepares"
     }
    ],
-   "why": "How people live in a hot and in a cold place prepares seeing that surroundings differ."
+   "why": "How people live in a hot and in a cold place prepares seeing that surroundings differ. Children live in different places; what one wears there."
   },
   "K:transport-flying": {
    "rows": [
@@ -6383,9 +7079,17 @@
     {
      "id": "VASU.4.5.4.25",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting what drives, sails and flies gives concepts and sorts by them."
+   "why": "Sorting what drives, sails and flies gives concepts and sorts by them. Vehicles are named and sorted by where they move. Vehicles are classified by where they move."
   },
   "K:neighborhood-map": {
    "rows": [
@@ -6395,14 +7099,18 @@
     },
     {
      "id": "VASU.4.5.4.10",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.2.5.2.5",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.16",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding a way on a map seen from above joins space and plane."
+   "why": "Finding a way on a map seen from above joins space and plane. A map of the near surroundings is read and made."
   },
   "K:places-on-the-school-map": {
    "rows": [
@@ -6415,7 +7123,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Finding a room on a plan with next to and across from uses position words on the plane."
+   "why": "Finding a room on a plan with next to and across from uses position words on the plane. A map of the school is read."
   },
   "K:treasure-map-for-a-friend": {
    "rows": [
@@ -6473,9 +7181,13 @@
     {
      "id": "ESI.4.3.5.20",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.16",
+     "rel": "prepares"
     }
    ],
-   "why": "Washing hands in order and using soap, comb and toothbrush are the basic skills of hygiene."
+   "why": "Washing hands in order and using soap, comb and toothbrush are the basic skills of hygiene. Hands are washed (4.3.5.20); the reason is told by the adult."
   },
   "K:germ-busters": {
    "rows": [
@@ -6529,9 +7241,13 @@
     {
      "id": "ESI.4.3.5.20",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.16",
+     "rel": "prepares"
     }
    ],
-   "why": "Brushing morning and evening for a week builds the habit itself."
+   "why": "Brushing morning and evening for a week builds the habit itself. Teeth are brushed (4.3.5.20); the reason is told by the adult."
   },
   "K:healthy-food": {
    "rows": [
@@ -6542,9 +7258,13 @@
     {
      "id": "ESI.4.3.5.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Everyday foods and sometimes foods show which food keeps us well."
+   "why": "Everyday foods and sometimes foods show which food keeps us well. The meaning of eating in daily life."
   },
   "K:foods-that-help-me-grow": {
    "rows": [
@@ -6568,9 +7288,17 @@
     {
      "id": "ESI.4.3.5.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.3.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Drinking water and taking a portion that is enough is eating well and sufficiently."
+   "why": "Drinking water and taking a portion that is enough is eating well and sufficiently. Moderation: the child takes as much as its stomach asks for."
   },
   "K:shared-meal": {
    "rows": [
@@ -6585,9 +7313,13 @@
     {
      "id": "ESI.4.3.5.12",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.2.4",
+     "rel": "teaches"
     }
    ],
-   "why": "Children make a sandwich in steps and lay the table for a meal together."
+   "why": "Children make a sandwich in steps and lay the table for a meal together. Good manners at the table."
   },
   "K:sleep-play": {
    "rows": [
@@ -6609,10 +7341,10 @@
     },
     {
      "id": "ESI.4.3.5.19",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Children learn that the body needs sleep and active play."
+   "why": "Children learn that the body needs sleep and active play. How sleep and moving belong to being awake and well is thought about."
   },
   "K:food-allergies-keep-friends-safe": {
    "rows": [
@@ -6622,14 +7354,14 @@
     },
     {
      "id": "ESI.4.3.5.22",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.5.18",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Never sharing food with a friend who has an allergy is safety in a daily situation."
+   "why": "Never sharing food with a friend who has an allergy is safety in a daily situation. Taking a friend into account and thinking of dangers of daily life."
   },
   "K:keep-away-from-harmful-things": {
    "rows": [
@@ -6644,9 +7376,13 @@
     {
      "id": "VASU.4.5.5.14",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Smoke, pills and vapes are dangers a child walks away from and tells an adult about."
+   "why": "Smoke, pills and vapes are dangers a child walks away from and tells an adult about. Acting safely in daily life and telling an adult."
   },
   "K:sharp-and-dangerous-things": {
    "rows": [
@@ -6660,14 +7396,14 @@
     },
     {
      "id": "ESI.2.5.3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.26",
      "rel": "prepares"
     }
    ],
-   "why": "Knife, saw and hot iron are named with how they hurt and what one does: leave it and tell."
+   "why": "Knife, saw and hot iron are named with how they hurt and what one does: leave it and tell. Tools are used safely: what I use myself and what with an adult."
   },
   "K:road-safety": {
    "rows": [
@@ -6703,9 +7439,13 @@
     {
      "id": "VASU.4.5.5.15",
      "rel": "teaches"
+    },
+    {
+     "id": "VASU.2.7.3.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Practising the way to school with its safe crossings moves in real traffic near home."
+   "why": "Practising the way to school with its safe crossings moves in real traffic near home. The way to school is practised in traffic."
   },
   "P:be-seen": {
    "rows": [
@@ -6719,10 +7459,14 @@
     },
     {
      "id": "ESI.4.3.5.25",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "teaches"
     }
    ],
-   "why": "A reflector and light clothes make a child visible in the dark season, a Finnish winter matter."
+   "why": "A reflector and light clothes make a child visible in the dark season, a Finnish winter matter. Safe moving near home: why and where a reflector is worn."
   },
   "K:safety-gear": {
    "rows": [
@@ -6732,14 +7476,18 @@
     },
     {
      "id": "ESI.4.3.5.25",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.5.22",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Belt, car seat and helmet every time are habits for moving safely."
+   "why": "Belt, car seat and helmet every time are habits for moving safely. Safe moving near home and why the gear is worn."
   },
   "K:safe-places-to-play": {
    "rows": [
@@ -6750,9 +7498,13 @@
     {
      "id": "ESI.4.3.5.22",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling a safe place to play from an unsafe one looks for danger in daily surroundings."
+   "why": "Telling a safe place to play from an unsafe one looks for danger in daily surroundings. Acting safely in daily life."
   },
   "P:bonfire-distance": {
    "rows": [
@@ -6779,10 +7531,14 @@
     },
     {
      "id": "ESI.4.3.5.22",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.23",
+     "rel": "teaches"
     }
    ],
-   "why": "An adult within reach, a life jacket and never alone on the ice is acting safely at the water."
+   "why": "An adult within reach, a life jacket and never alone on the ice is acting safely at the water. Dangers of water and ice are thought about and the safe way practised."
   },
   "K:lost-in-the-forest": {
    "rows": [
@@ -6797,9 +7553,13 @@
     {
      "id": "VASU.2.7.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.3.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Stay by a tree, keep warm and call: what a child does when lost."
+   "why": "Stay by a tree, keep warm and call: what a child does when lost. The child practises getting help when lost."
   },
   "K:emergency-112": {
    "rows": [
@@ -6814,22 +7574,30 @@
     {
      "id": "ESI.2.5.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.22",
+     "rel": "teaches"
     }
    ],
-   "why": "Children tell an emergency from a small problem and practise the call to 112, the Finnish number too."
+   "why": "Children tell an emergency from a small problem and practise the call to 112, the Finnish number too. Danger is told from a small trouble."
   },
   "K:my-home-address": {
    "rows": [
     {
      "id": "ESI.4.3.5.23",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.5.16",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.3.5",
+     "rel": "teaches"
     }
    ],
-   "why": "Knowing one's address and whom to tell it prepares getting help."
+   "why": "Knowing one's address and whom to tell it prepares getting help. Getting help: the child can say its name and address."
   },
   "K:put-materials-back": {
    "rows": [
@@ -6843,10 +7611,10 @@
     },
     {
      "id": "VASU.2.7.3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Putting each thing back where it lives takes care of common things and the room."
+   "why": "Putting each thing back where it lives takes care of common things and the room. Taking care of one's own and shared things."
   },
   "K:picture-signs-for-order": {
    "rows": [
@@ -6891,9 +7659,17 @@
     {
      "id": "ESI.2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
     }
    ],
-   "why": "Drawing oneself and one's favourite things prepares seeing oneself as somebody of one's own kind."
+   "why": "Drawing oneself and one's favourite things prepares seeing oneself as somebody of one's own kind. The child writes its name in its own way and tells the group who it is."
   },
   "K:looking-forward-to-school": {
    "rows": [
@@ -6904,9 +7680,21 @@
     {
      "id": "VASU.2.7.3.6",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.2.5.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.10",
+     "rel": "prepares"
+    },
+    {
+     "id": "VASU.2.7.1.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling what one looks forward to and asking a question about school prepares; no goal names the change to school."
+   "why": "Telling what one looks forward to and asking a question about school prepares; no goal names the change to school. The child asks what it wants to know about school."
   },
   "K:goodbye-kindergarten": {
    "rows": [
@@ -6917,9 +7705,13 @@
     {
      "id": "VASU.2.7.1.7",
      "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.4.21",
+     "rel": "prepares"
     }
    ],
-   "why": "Remembering the time in the group prepares seeing how much one has learned."
+   "why": "Remembering the time in the group prepares seeing how much one has learned. Memories of the year are drawn."
   },
   "K:how-to-draw": {
    "rows": [
@@ -6989,9 +7781,21 @@
     {
      "id": "ESI.4.3.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.7",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.9",
+     "rel": "prepares"
     }
    ],
-   "why": "Running, jumping and balancing outdoors in all weather and feeling the heart beat joins movement and well-being."
+   "why": "Running, jumping and balancing outdoors in all weather and feeling the heart beat joins movement and well-being. Moving in many ways with joy."
   },
   "K:invent-a-game": {
    "rows": [
@@ -7009,10 +7813,14 @@
     },
     {
      "id": "ESI.2.4.1",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Children invent a moving game with one rule, try it and teach it to another group."
+   "why": "Children invent a moving game with one rule, try it and teach it to another group. The children invent a game with its rule and play it together."
   },
   "P:carnival-word-cards": {
    "rows": [
@@ -7026,6 +7834,164 @@
     }
    ],
    "why": "Naming the things of a feast on cards widens the vocabulary; the cards teach German articles and a German feast."
+  },
+  "K:find-the-change": {
+   "rows": [
+    {
+     "id": "ESI.4.3.4.13",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The change of an amount before and after is examined."
+  },
+  "K:moves-on-a-track": {
+   "rows": [
+    {
+     "id": "ESI.4.3.4.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.13",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps forward and back on the number track."
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "ESI.4.3.2.14",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "4.3.2.14 names the use of keyboards; 4.3.2.10 writing with technology: the names of the child and a friend are typed on a device."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "ESI.4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.1.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "VASU.4.5.2.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "ESI.4.3.5.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Playing with rhymes and moving one finger at a time (4.3.2.13 fine motor skills, 4.3.1.17 playing with language and body). Skill of the fingers is practised in a finger play."
+  },
+  "K:digraphs-k": {
+   "rows": [
+    {
+     "id": "ESI.4.3.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child hears the long vowel in the word."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "ESI.4.3.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.3.16",
+     "rel": "teaches"
+    },
+    {
+     "id": "VASU.4.5.3.17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child thinks whether what the screen shows is true, made up or an advertisement, and says how it knows. The truth of what the media offer is thought about together."
+  },
+  "K:articles": {
+   "rows": [
+    {
+     "id": "ESI.4.3.2.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.2.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child recognises the word for one or for many and reads it."
+  },
+  "K:joints-where-i-bend": {
+   "rows": [
+    {
+     "id": "ESI.4.3.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child bends and stretches and grasps the parts of its own body."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "ESI.4.3.5.19",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.5.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "4.3.5.19: the amount of sleep and movement is noted for a week and joined to how the child feels (2.5.3.3)."
+  },
+  "K:see-through-or-not": {
+   "rows": [
+    {
+     "id": "ESI.4.3.4.24",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.25",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Things are tried, sorted and named as clear or not clear."
   }
  }
 }

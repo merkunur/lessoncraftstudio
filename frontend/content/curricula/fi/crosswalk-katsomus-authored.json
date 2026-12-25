@@ -712,6 +712,1216 @@
     }
    ],
    "why": "Naming what one is good at and what one is learning prepares seeing oneself as one of a kind."
+  },
+  "2:avoid-waste": {
+   "rows": [
+    {
+     "id": "ET.1-2.T9",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S6: less waste through one's own action; E S4 the effects of one's own choices."
+  },
+  "3:class-environment-plan": {
+   "rows": [
+    {
+     "id": "ET.3-6.T10",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S6 names a shared project of influence; T10 tasks and roles in a group; E T10 acting with initiative."
+  },
+  "1:rules-in-places": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T8: following rules and grasping why they were made; ET S3 examines the meaning of a rule."
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "ET.1-2.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T10: practising to join a game and to settle a quarrel."
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "ET.1-2.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T10: valuing oneself and others; what helps me and what helps others."
+  },
+  "1:class-meeting": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T14: a proposal with a reason; T8 how people decide together."
+  },
+  "1:good-citizen": {
+   "rows": [
+    {
+     "id": "ET.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S3 names honesty and fairness; T6 what a good deed is."
+  },
+  "1:how-families-meet-needs": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "US S1 names different families; ET S2 different ways of living."
+  },
+  "1:family-generations": {
+   "rows": [
+    {
+     "id": "US.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "US S1 names the child's own kin; generations are put in order."
+  },
+  "1:ask-someone-older": {
+   "rows": [
+    {
+     "id": "US.1-2.T1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S6: one's own home area; T5 the child's questions are the start of the interview."
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The festivals of the year are named and put in order. T4: getting to know the feasts kept in the class, the school and the surroundings; the families' other feasts are asked for."
+  },
+  "1:flag-and-national-symbols": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The flag and the national symbols are recognised."
+  },
+  "1:advent-lucia-christmas": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4 and ET T7: customs of December in one's surroundings and where they come from."
+  },
+  "1:christmas-story": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S2: the religions of the surroundings and their festivals; the story behind Christmas is retold."
+  },
+  "1:family-celebrations-traditions": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: two families' festivals are compared."
+  },
+  "1:fact-or-fiction": {
+   "rows": [
+    {
+     "id": "ET.1-2.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET T4: a claim and how one knows it."
+  },
+  "1:saving-goal": {
+   "rows": [
+    {
+     "id": "ET.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Saving belongs to acting at home; a wish and the weeks it takes are counted."
+  },
+  "1:philosophical-circle": {
+   "rows": [
+    {
+     "id": "US.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S1 names friendship; T1 listening and T4 a reason for one's own view. T3: valuing one's own and others' thinking: each says what it thinks before and after the talk."
+  },
+  "1:what-is-right": {
+   "rows": [
+    {
+     "id": "ET.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T6: what is right; T7 ethical thinking on the end of a story."
+  },
+  "1:everyone-can": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "ET S3: fairness; games and hobbies are for everybody."
+  },
+  "1:how-the-world-began": {
+   "rows": [
+    {
+     "id": "ET.1-2.S4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S4 names the stories of how the world began."
+  },
+  "1:easter-story-and-customs": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: the story and the customs of a festival near the child are told apart."
+  },
+  "1:ramadan-and-eid": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: the festival customs of Muslim families."
+  },
+  "1:the-crying-camel": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S2: a story from a religion of the surroundings; taking good care of an animal."
+  },
+  "1:siddhartha-and-the-swan": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S2: a story from a religion of the surroundings; T8 the child says its own opinion."
+  },
+  "1:valborg-to-midsummer": {
+   "rows": [
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "ET T7: customs of spring and summer in one's surroundings."
+  },
+  "2:class-agreement": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T14: own opinion; ET T8 and S3: how rules are agreed."
+  },
+  "2:majority-decides-vote": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "ET T8: the foundations of living together; what the majority owes the others."
+  },
+  "2:community-laws": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T8: grasping the reasons for rules."
+  },
+  "2:equal-worth": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "US T6: acting justly; ET S3 fairness."
+  },
+  "2:when-a-right-is-broken": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3: rights of the child; S2 safety skills: whom to tell."
+  },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "ET.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S6: taking part for the good of one's surroundings; ET T8 why everybody is needed."
+  },
+  "2:family-relationships": {
+   "rows": [
+    {
+     "id": "US.1-2.S1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S1 names the kin of the child's family."
+  },
+  "2:winter-traditions": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: festivals of the surroundings where light matters."
+  },
+  "2:religions-symbols-places": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: religions of the surroundings, their buildings and customs."
+  },
+  "2:temples-hindu-buddhist": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: religions of the surroundings; how one behaves in a temple."
+  },
+  "2:diwali-rama-sita": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T4: a festival and the story behind it."
+  },
+  "2:moses-and-pesach": {
+   "rows": [
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T4: a festival and the story behind it."
+  },
+  "2:patterns-in-holy-buildings": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The patterns of a mosque and a wooden church are looked at; the task is the pattern."
+  },
+  "2:abraham-three-religions": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: a story that three religions share."
+  },
+  "2:local-church-long-ago": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S6: one's own home area; what was done at the church long ago."
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "ET.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET T4: making questions and giving reasons; T5 a question is the start of a study."
+  },
+  "2:body-language-and-views": {
+   "rows": [
+    {
+     "id": "ET.1-2.T1",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T4: gestures and posture as a means of expression."
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "ET.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T8",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S3 names trust and honesty; T5 what follows from a broken promise."
+  },
+  "2:in-your-shoes": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "US T6: putting oneself in another's place."
+  },
+  "2:golden-rule": {
+   "rows": [
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T7: ethical thinking; T6 acting justly by the golden rule."
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.T7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3: birth and death; T4 the feasts of the surroundings, in church and without it."
+  },
+  "2:freedom-of-conscience": {
+   "rows": [
+    {
+     "id": "US.1-2.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2 names having no religion; T6 respecting another's belief."
+  },
+  "2:when-someone-has-died": {
+   "rows": [
+    {
+     "id": "US.1-2.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.1-2.S4",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S3 names death; ET S4 the finiteness of life; how to comfort."
+  },
+  "2:ad-detective": {
+   "rows": [
+    {
+     "id": "ET.1-2.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A fact and a tempting word are told apart in an advertisement."
+  },
+  "2:two-national-languages": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S4 names the languages of the surroundings; signs in Finnish and Swedish are read."
+  },
+  "2:places-and-ways-of-life": {
+   "rows": [
+    {
+     "id": "ET.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S2: different ways of living; children of three towns are compared."
+  },
+  "3:stone-age": {
+   "rows": [
+    {
+     "id": "ET.3-6.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S6: the cultural heritage; T6 a conclusion from finds."
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T14: observation and guess are told apart; T4 the child asks more; ET T5 the Finnish heritage."
+  },
+  "3:timeline-thousands-of-years": {
+   "rows": [
+    {
+     "id": "ET.3-6.S4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S4: different ways of seeing time; T13 a time line as a model."
+  },
+  "3:norse-and-greek-gods": {
+   "rows": [
+    {
+     "id": "US.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T5: the religious roots of Finland; ET S4 ways of explaining the world."
+  },
+  "3:museum-and-archive": {
+   "rows": [
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S6: caring for one's cultural heritage; an exhibition is planned."
+  },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "ET.3-6.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET S2 names Finnish culture; the events that led to independence."
+  },
+  "3:mayor-and-council": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S3 names democracy; T3 a proposal to the municipality."
+  },
+  "3:riksdag-government-king": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3 names democracy: what the parliament, the government and the president do."
+  },
+  "3:ways-to-decide": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3 names democracy; T10 acting in a group in different roles."
+  },
+  "3:taxes-pay-together": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S3: rights and duties; what is paid for together."
+  },
+  "3:nonprofits-civic-groups": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T10: planning together; S3 how people work together."
+  },
+  "3:mikael-agricola": {
+   "rows": [
+    {
+     "id": "US.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T5: the religious roots of Finland; ET T5 the Finnish heritage."
+  },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "US.3-6.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T6: Judaism, Christianity and Islam."
+  },
+  "3:muhammad-and-the-quran": {
+   "rows": [
+    {
+     "id": "US.3-6.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T6: Islam, its story and its pillars, compared with Christianity."
+  },
+  "3:words-of-religions": {
+   "rows": [
+    {
+     "id": "US.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.T3",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.3-6.T6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: the world of religions; the meanings of words are explained."
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "US.3-6.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T6: Judaism, Christianity and Islam; three festivals are compared."
+  },
+  "3:birth-and-name": {
+   "rows": [
+    {
+     "id": "US.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2: religions and having none in Finnish daily life; how a child gets its name."
+  },
+  "3:siddhartha-four-sights": {
+   "rows": [
+    {
+     "id": "ET.3-6.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.S2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T6: general knowledge of the views of life; the story of Siddhartha."
+  },
+  "3:art-in-religions": {
+   "rows": [
+    {
+     "id": "US.3-6.S2",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T5: the cultural heritage of the world; art of four religions."
+  },
+  "3:research-customs-and-food": {
+   "rows": [
+    {
+     "id": "US.3-6.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T4: finding, judging and using information from two sources; T14 trustworthy information; the group forms its own question. The children plan how to study a festival; judging their own learning is not asked."
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "ET.3-6.T2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T2: recognising and judging claims and their reasons."
+  },
+  "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "US.3-6.T10",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.T11",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T10: weighing choices; T11 giving reasons for one's own view."
+  },
+  "3:civic-virtues": {
+   "rows": [
+    {
+     "id": "ET.3-6.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.T10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T1: ethical principles in daily life; S1 the concept of a value."
+  },
+  "3:good-samaritan": {
+   "rows": [
+    {
+     "id": "US.3-6.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T8: ethical principles that unite religions; ET T4 responsibility for other people."
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "ET.3-6.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S1 names valuing different points of view."
+  },
+  "3:humanism": {
+   "rows": [
+    {
+     "id": "ET.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T6",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2 names different views of life; US S2 having no religion."
+  },
+  "3:freedom-of-opinion": {
+   "rows": [
+    {
+     "id": "ET.3-6.S1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T8",
+     "rel": "prepares"
+    },
+    {
+     "id": "ET.3-6.S3",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.3-6.T11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S1: freedom and responsibility; T11 expressing thoughts constructively."
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3 names the agreement and the promise."
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "US.3-6.T9",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T9: the Convention on the Rights of the Child."
+  },
+  "3:human-rights-why": {
+   "rows": [
+    {
+     "id": "ET.3-6.T9",
+     "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.T9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "T9: the Universal Declaration of Human Rights."
+  },
+  "3:human-dignity": {
+   "rows": [
+    {
+     "id": "US.3-6.S3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.S1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S3 names human dignity; S1 equality."
+  },
+  "3:being-left-out": {
+   "rows": [
+    {
+     "id": "ET.3-6.T4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2 names preventing bullying; T10 feelings and roles; the end is written anew."
+  },
+  "3:solve-a-conflict": {
+   "rows": [
+    {
+     "id": "ET.3-6.S3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T10: practising to speak and listen; T10 also names feelings."
+  },
+  "2:five-national-minorities": {
+   "rows": [
+    {
+     "id": "ET.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2 names the cultural minorities of Finland."
+  },
+  "3:sami-indigenous-status-research": {
+   "rows": [
+    {
+     "id": "ET.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S2 names cultural minorities; T4 the child forms research questions; T14 a good source."
+  },
+  "3:landmarks-nature-and-technique": {
+   "rows": [
+    {
+     "id": "ET.3-6.T5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "S6: caring for the cultural heritage; three old places."
+  },
+  "3:check-sources": {
+   "rows": [
+    {
+     "id": "ET.3-6.T2",
+     "rel": "prepares"
+    },
+    {
+     "id": "US.3-6.T4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "T14: judging sources critically."
+  },
+  "3:beauty-ideals": {
+   "rows": [
+    {
+     "id": "ET.3-6.S1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "S1: one's own thoughts and needs; T14 judging pictures of the media critically."
   }
  }
 }

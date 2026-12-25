@@ -14249,6 +14249,484 @@
    ],
    "why": "The class compares a Norwegian, a Sami and another meal from three sources and agrees on two reasons why it is good to eat together. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-9, 2026-12-23"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no skill of the BNCC registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no skill of the BNCC registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no skill of the BNCC registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:syllable-rules": {
+   "none": "no skill of the BNCC registered here asks for the three rules by which Finnish words are divided into syllables",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:word-monsters": {
+   "none": "no skill of the BNCC registered here asks for very long Finnish compound words read and built part by part",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:nk-to-ng": {
+   "none": "no skill of the BNCC registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:vowel-harmony": {
+   "none": "no skill of the BNCC registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no skill of the BNCC registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ia-or-ija": {
+   "none": "no skill of the BNCC registered here asks for the Finnish spelling of -ija and -ia",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no skill of the BNCC registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no skill of the BNCC registered here asks for the comparison of Finnish with Estonian and its other related languages",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:mikael-agricola": {
+   "none": "no skill of the BNCC registered here asks for Mikael Agricola and the first books in Finnish",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:two-national-languages": {
+   "none": "no skill of the BNCC registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "EF03MA03",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The tables of 1 to 5 and 10 are recalled in any order, with a missing factor. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "EF02MA06",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02MA07",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a short story, decides which of the four operations fits, writes the calculation and solves it.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "EF02MA17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A measuring jug is read in decilitres and amounts are changed between litres and decilitres, compared and added.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "EF04MA10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tenths are written as a fraction and as a decimal, found on the number line, compared and put in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "EF04MA23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thermometer is read above and below zero, temperatures are ordered and the change in degrees is worked out. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:block-program-repeat": {
+   "none": "no skill of the BNCC registered here asks for programs with a repeat; programming is not part of the documents registered here for these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01LP20",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Steps are put in order, a drawing instruction is followed exactly, and the child writes an instruction and corrects it after a friend has tested it.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "EF01LP19",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF12LP07",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A counting-out rhyme is said in an even beat, the one who is out is found, and an old rhyme is collected. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:riddles": {
+   "none": "no skill of the BNCC registered here asks for riddles",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "EF12LP02",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a little every day in different places and keeps a record of it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A card is written with a greeting that fits the occasion, a message and a name.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF01HI08",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Pairs or groups plan a short performance: they order the steps, choose a job and write an invitation. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "EF02LP28",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02LP27",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short fairy tale with a hero, a problem, a helper and an ending is planned and written. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "EF12LP07",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tongue twisters are read slowly and faster, the sound that repeats is found and a new one is made.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "EF02LP13",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF02LP16",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short, polite message is written that tells who, where and when.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:typing-fluency": {
+   "none": "no skill of the BNCC registered here asks for typing on a keyboard in these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "EF02GE02",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The languages of the neighbourhood are noticed, greetings are said in some of them and a small survey is made. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:digital-story": {
+   "none": "no skill of the BNCC registered here asks for a story told with film, pictures and sound",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "EF15LP09",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class talks about a film before and after watching; each child gives an opinion with a reason and compares the film with a book.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "EF12LP04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rules of a board game are read and followed, and clear rules are written for a game of one’s own.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "EF03LP08",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Common nouns are told from proper nouns and the proper noun is written with a capital letter. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "EF03MA01",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Number words are found and written, and the right form of the noun after a number is used (in Finnish: kolme autoa).",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "EF35LP21",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The main persons of the Finnish epic Kalevala are known and the story of the Sampo and the kantele is told in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "EF35LP27",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Alliteration and repetition are found in an old spell and the child writes a friendly spell of four lines with the same means. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "no skill of the BNCC registered here asks for permission to use the work of other people",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "EF35LP04",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim is checked against a text, the child notices when the text does not say, and sources are put in order of trust. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "EF35LP15",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim is told from a reason and the child judges whether a reason is good, weak or missing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The year of a moose is put in order and the moose is compared with a reindeer.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bog is read as a drawing cut open; its plants and animals are named and the safe way across is known.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three lake fish are known by their marks, the parts of a fish are named and its way to the plate is put in order.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "EF02CI06",
+     "rel": "extends"
+    }
+   ],
+   "why": "A common plant is collected, pressed and labelled, and its parts are named. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Wood is followed from the forest to paper, house and heat, and the child sees that the forest has many users.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The life of the Saimaa ringed seal is described and the growth of its numbers is read from a graph. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:why-the-seasons-change": {
+   "none": "no skill of the BNCC registered here asks for the cause of the seasons",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rocks": {
+   "none": "no skill of the BNCC registered here asks for rocks and their minerals",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "EF03GE11",
+     "rel": "prepares"
+    },
+    {
+     "id": "EF03GE08",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The causes and effects of too many nutrients in the Baltic Sea are put in order and actions that help are chosen. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "EF03GE08",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "EF15LP10",
+     "rel": "teaches"
+    },
+    {
+     "id": "EF15LP09",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Questions that can be checked are told from questions to think about together, and reasons are given. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:promise-and-trust": {
+   "none": "no skill of the BNCC registered here asks for promises and trust",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:feasts-of-life": {
+   "none": "no skill of the BNCC registered here asks for the feasts of a human life in the second class",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rock-paintings": {
+   "none": "no skill of the BNCC registered here asks for finds from prehistory",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finland-becomes-independent": {
+   "none": "no skill of the BNCC registered here asks for the independence of Finland or the order of dated events in these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:three-religions-together": {
+   "none": "no skill of the BNCC registered here asks for Judaism, Christianity and Islam",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:make-an-agreement": {
+   "none": "no skill of the BNCC registered here asks for a written agreement",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "EI03EF09",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters of one’s own name are found on a keyboard and the name is typed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "EI03CG03",
+     "rel": "prepares"
+    },
+    {
+     "id": "EI03EF02",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:is-it-true-in-media": {
+   "none": "no skill of the BNCC registered here asks for what is true in pictures, videos and advertisements",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:sleep-and-move-week": {
+   "none": "no skill of the BNCC registered here asks for sleep and movement as habits before school",
+   "review": "fi-crosswalk 2026-12-25"
   }
  }
 }

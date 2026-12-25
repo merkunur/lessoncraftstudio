@@ -2754,6 +2754,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "KM13234",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3018,6 +3028,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "KM13248",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -3119,6 +3139,16 @@
      "id": "KM13621",
      "rel": "prepares",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "KM13264",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -3633,6 +3663,16 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "KM13823",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3677,6 +3717,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "none": "no Norwegian competence goal registered here asks for decimal numbers in the first classes",
    "by": "authored"
   },
   "3:comma-notation-money-length": {
@@ -4642,6 +4686,22 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "RP.9.1.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.1.9",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -4857,6 +4917,21 @@
      "rel": "teaches",
      "grade": "P",
      "theme": true
+    }
+   ],
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "KM14147",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "RP.9.1.7",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -6868,6 +6943,17 @@
    ],
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "RP.3.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7302,6 +7388,31 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "KM14145",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "KM14148",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14145",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7324,6 +7435,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no Norwegian competence goal registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -7461,6 +7576,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no Norwegian competence goal registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -7886,6 +8005,21 @@
    ],
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "KM14151",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14139",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "rows": [
     {
@@ -8084,6 +8218,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no Norwegian competence goal registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -8358,6 +8496,36 @@
    "rows": [
     {
      "id": "KM14147",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14152",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "KM14142",
      "rel": "teaches",
      "grade": "1-2"
     },
@@ -9050,6 +9218,22 @@
    ],
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no Norwegian competence goal registered here asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no Norwegian competence goal registered here asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no Norwegian competence goal registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no Norwegian competence goal registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9064,6 +9248,26 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "KM14147",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14144",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14156",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "2:dictation": {
@@ -9529,6 +9733,46 @@
    ],
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "KM13522",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "KM14142",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14139",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "KM13239",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "rows": [
     {
@@ -9604,6 +9848,21 @@
     {
      "id": "KM14150",
      "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14165",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "KM14728",
+     "rel": "prepares",
      "grade": "1-2"
     },
     {
@@ -9717,6 +9976,21 @@
    ],
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14147",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -9800,6 +10074,16 @@
     },
     {
      "id": "KM14139",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "KM14145",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -9930,6 +10214,21 @@
    ],
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "KM14143",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14147",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "rows": [
     {
@@ -10016,6 +10315,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no Norwegian competence goal registered here asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -10124,6 +10427,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no Norwegian competence goal registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -10320,6 +10627,16 @@
    "by": "authored"
   },
   "3:kinds-of-traditional-tales": {
+   "rows": [
+    {
+     "id": "KM14153",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:kalevala-tales": {
    "rows": [
     {
      "id": "KM14153",
@@ -10545,6 +10862,10 @@
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no Norwegian competence goal registered here asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -10775,6 +11096,21 @@
    ],
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "KM14673",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14163",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10829,6 +11165,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "KM13241",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "rows": [
     {
@@ -10857,6 +11203,21 @@
    ],
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "KM14144",
+     "rel": "extends",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14159",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "rows": [
     {
@@ -10865,6 +11226,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no Norwegian competence goal registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -11383,6 +11748,16 @@
    ],
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "KM14675",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "rows": [
     {
@@ -11570,6 +11945,16 @@
     },
     {
      "id": "KM14158",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "KM14162",
      "rel": "teaches",
      "grade": "3-4"
     }
@@ -14471,6 +14856,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "KM13617",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -14842,6 +15237,26 @@
    "by": "authored"
   },
   "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "KM13810",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
    "rows": [
     {
      "id": "KM13810",
@@ -15299,6 +15714,16 @@
    ],
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "KM14679",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15427,6 +15852,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "KM14679",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14723",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15499,6 +15939,16 @@
     },
     {
      "id": "KM13825",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "KM13819",
      "rel": "prepares",
      "grade": "3-4"
     }
@@ -15657,6 +16107,16 @@
     {
      "id": "KM13825",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "KM13825",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -16127,8 +16587,28 @@
    ],
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "KM13818",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "rows": [
+    {
+     "id": "KM13809",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -16156,6 +16636,21 @@
      "id": "KM14593",
      "rel": "prepares",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "KM13819",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM13827",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -18619,6 +19114,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no Norwegian competence goal registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "rows": [
     {
@@ -19051,6 +19550,32 @@
    ],
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "KM14722",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14591",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "rows": [
     {
@@ -19263,6 +19788,22 @@
    ],
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
   },
   "2:when-someone-has-died": {
    "rows": [
@@ -19866,8 +20407,27 @@
    ],
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "none": "no Norwegian competence goal registered here asks for the independence of Finland or the order of dated events in these classes",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "KM14674",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14725",
+     "rel": "extends",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -20321,6 +20881,10 @@
    "none": "no Norwegian competence goal registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no Norwegian competence goal registered here asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "rows": [
     {
@@ -20331,6 +20895,16 @@
     {
      "id": "KM14673",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "KM14669",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -20694,6 +21268,27 @@
    "by": "authored",
    "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14596",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in the KRLE plan of this registry, mapped in a file of its own; no goal of the other subjects of the first classes asks for it"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -20848,6 +21443,21 @@
      "id": "KM14591",
      "rel": "teaches",
      "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "KM14162",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "KM14163",
+     "rel": "prepares",
+     "grade": "3-4"
     }
    ],
    "by": "authored"
@@ -21076,6 +21686,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "RP.9.2.2",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "RP.9.2.5",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:move-in-all-weathers": {
    "rows": [
@@ -23429,6 +24055,21 @@
    ],
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "KM13239",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "KM14140",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "rows": [
     {
@@ -23502,6 +24143,21 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "rows": [
+    {
+     "id": "KM13252",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "KM13263",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
    "by": "authored"
   },
   "K:if-i-choose-this": {

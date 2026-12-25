@@ -2626,6 +2626,19 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "C1.3.2.M3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "C1.3.1.M4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

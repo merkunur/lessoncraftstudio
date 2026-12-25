@@ -37,7 +37,7 @@ const { insertShareRow } = require('./deck-share.js');
 const svHead = require('../lib/sv-head.js');
 // (2026-12-24) the credit line of the web page in the language of the page (the live pages: publish-cli/localize-deck-footer.js)
 const MADE_WITH = { sv: 'Skapat med', fr: 'Créé avec', no: 'Laget med', nl: 'Gemaakt met', de: 'Erstellt mit', da: 'Lavet med', it: 'Creato con', es: 'Hecho con', pt: 'Feito com', fi: 'Tehty palvelussa' };
-const locHead = require('../lib/locale-head.js');   // fr, nl, no
+const locHead = require('../lib/locale-head.js');   // fr, nl, no, fi
 const deHead = require('../lib/de-head.js');   // de: title and description
 
 // Per-family skill sentences (the printable analogue of publish-cli's
@@ -197,7 +197,9 @@ function buildDeckHtml(o) {
     : null;
   const de = locale !== 'de' ? null : { type: spec.id, title: (spec.seoName && spec.seoName(strings.title, locale)) || strings.title, theme: themeName, mode: modeName, grade: levelLocalized, set: variantN, instruction: strings.instruction,
     skill: (manifest.indexable === false && skill.levelSetShort) || skill.short || skill.full || '', own: !!(spec.skillSentence && spec.skillSentence[locale]), book: !!spec.noWorksheetWord };
+  const bookDesc = spec.bookDescription ? spec.bookDescription(manifest.unit, locale, levelLocalized) : null;   // a little book in a language with its own sentence (fi)
   const seoFor = (mode, wWord, omitWorksheetWord) => seoHead.buildSeoHead({
+    ...(bookDesc ? { descriptionText: bookDesc } : {}),
     ...(own ? { titleText: own.title, descriptionText: own.description } : {}),
     ...(de ? { titleText: deHead.deTitle(de), descriptionText: deHead.deDescription(de) } : {}),
     // a type may drop the worksheet word and name itself for the title (a reader is a book, no "worksheet"); absent = as before

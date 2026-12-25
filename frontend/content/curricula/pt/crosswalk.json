@@ -1936,6 +1936,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "EF02MA06",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02MA07",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2220,6 +2235,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "EF03MA03",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2332,6 +2357,16 @@
      "id": "EF03MA20",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "EF02MA17",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -2896,6 +2931,16 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "EF04MA23",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2953,6 +2998,16 @@
      "id": "EF03MA19",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "EF04MA10",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -3664,6 +3719,21 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "EI03CG03",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "EI03EF02",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -3737,6 +3807,16 @@
   },
   "K:write-my-name": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "EI03EF09",
+     "rel": "prepares",
+     "grade": "P"
+    }
+   ],
    "by": "authored"
   },
   "K:count-syllables": {
@@ -4427,6 +4507,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "none": "no skill of the BNCC registered here asks for what is true in pictures, videos and advertisements",
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4586,12 +4670,35 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "EF01LP19",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF12LP07",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "none": "no skill of the BNCC registered here asks for riddles",
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:letter-sound-intro": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no skill of the BNCC registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -4722,6 +4829,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no skill of the BNCC registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -5057,6 +5168,16 @@
    ],
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "EF12LP02",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5139,6 +5260,10 @@
   },
   "1:first-double-consonants": {
    "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no skill of the BNCC registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -5378,6 +5503,31 @@
   },
   "1:list-and-note": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01HI08",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:keyboard-writing": {
@@ -5827,6 +5977,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no skill of the BNCC registered here asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no skill of the BNCC registered here asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no skill of the BNCC registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no skill of the BNCC registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5841,6 +6007,10 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "none": "no skill of the BNCC registered here asks for typing on a keyboard in these classes",
    "by": "authored"
   },
   "2:dictation": {
@@ -6275,6 +6445,30 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:digital-story": {
+   "none": "no skill of the BNCC registered here asks for a story told with film, pictures and sound",
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "EF15LP09",
+     "rel": "teaches",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "EF12LP04",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6297,6 +6491,16 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "EF02GE02",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -6357,6 +6561,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "EF02LP28",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02LP27",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6383,6 +6602,16 @@
   },
   "2:rhyme-repeat-and-beat": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "EF12LP07",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -6449,6 +6678,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "EF02LP13",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "EF02LP16",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6507,6 +6751,10 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no skill of the BNCC registered here asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -6587,6 +6835,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no skill of the BNCC registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -6750,6 +7002,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "EF35LP21",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6862,6 +7124,10 @@
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no skill of the BNCC registered here asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -6987,6 +7253,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "EF35LP04",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7019,6 +7295,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "EF03MA01",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7035,8 +7321,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "EF03LP08",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "no skill of the BNCC registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no skill of the BNCC registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -7333,6 +7633,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "no skill of the BNCC registered here asks for permission to use the work of other people",
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7425,6 +7729,16 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "EF35LP27",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
@@ -8838,6 +9152,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -9039,6 +9363,26 @@
      "id": "EF03CI04",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "EF02CI04",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9350,6 +9694,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "EF03GE11",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "EF03GE08",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9438,6 +9797,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "EF03GE08",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9498,6 +9867,16 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "EF02CI06",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-types": {
@@ -9582,6 +9961,16 @@
   },
   "3:five-large-predators": {
    "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "EF03CI04",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:species-that-came-back": {
@@ -9822,8 +10211,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "none": "no skill of the BNCC registered here asks for the cause of the seasons",
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "none": "no skill of the BNCC registered here asks for rocks and their minerals",
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -9835,6 +10232,16 @@
     {
      "id": "EF03GE05",
      "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "EF03GE05",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -10908,6 +11315,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no skill of the BNCC registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "none": "the Nordic countries: no goal of this curriculum for these grades asks for the countries of another part of the world",
    "by": "authored"
@@ -11131,6 +11542,25 @@
    "none": "no skill of the BNCC registered here asks for the freedom to believe or not to believe",
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "EF15LP10",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "EF15LP09",
+     "rel": "prepares",
+     "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "none": "no skill of the BNCC registered here asks for promises and trust",
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "authored"
@@ -11228,6 +11658,10 @@
   },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "none": "no skill of the BNCC registered here asks for the feasts of a human life in the second class",
    "by": "authored"
   },
   "2:when-someone-has-died": {
@@ -11632,8 +12066,16 @@
    "none": "no skill of the BNCC registered here asks for the Norwegian constitution of 1814",
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "none": "no skill of the BNCC registered here asks for the independence of Finland or the order of dated events in these classes",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "none": "no skill of the BNCC registered here asks for a written agreement",
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -11887,8 +12329,16 @@
    "none": "no skill of the BNCC registered here asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no skill of the BNCC registered here asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "none": "no skill of the BNCC registered here asks for finds from prehistory",
    "by": "authored"
   },
   "3:runes-younger-futhark": {
@@ -12037,6 +12487,10 @@
    "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "none": "no skill of the BNCC registered here asks for Judaism, Christianity and Islam",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -12094,6 +12548,16 @@
      "id": "EF15LP10",
      "rel": "prepares",
      "grade": "1-5"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "EF35LP15",
+     "rel": "prepares",
+     "grade": "3-5"
     }
    ],
    "by": "authored"
@@ -12184,6 +12648,10 @@
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "none": "no skill of the BNCC registered here asks for sleep and movement as habits before school",
    "by": "authored"
   },
   "K:move-in-all-weathers": {
@@ -13483,6 +13951,21 @@
    ],
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "EF01LP17",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "EF01LP20",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "none": "No objective names sudoku or this kind of deduction.",
    "by": "authored"
@@ -13554,6 +14037,10 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "none": "no skill of the BNCC registered here asks for programs with a repeat; programming is not part of the documents registered here for these classes",
    "by": "authored"
   },
   "K:if-i-choose-this": {

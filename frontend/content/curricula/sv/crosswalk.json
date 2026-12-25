@@ -2889,6 +2889,21 @@
    ],
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "MA.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MA.1-3.6.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3175,6 +3190,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "MA.1-3.1.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -3272,6 +3297,16 @@
    "by": "authored"
   },
   "2:read-jugs": {
+   "rows": [
+    {
+     "id": "MA.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
    "rows": [
     {
      "id": "MA.1-3.3.3",
@@ -3834,6 +3869,21 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MA.4-6.1.1",
+     "rel": "prepares",
+     "grade": "4-6"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3876,6 +3926,16 @@
      "id": "MA.1-3.3.3",
      "rel": "teaches",
      "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "MA.4-6.1.2",
+     "rel": "prepares",
+     "grade": "4-6"
     }
    ],
    "by": "authored"
@@ -4836,6 +4896,21 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -5014,6 +5089,26 @@
      "id": "LPFO.2.2.1",
      "rel": "prepares",
      "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "F.1.4",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "F.1.6",
+     "rel": "prepares",
+     "grade": "F"
+    },
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "prepares",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -6757,6 +6852,21 @@
    ],
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.10",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "rows": [
     {
@@ -7209,6 +7319,31 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7221,6 +7356,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no content of the Swedish syllabuses registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -7357,6 +7496,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no content of the Swedish syllabuses registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -7791,6 +7934,16 @@
    "none": "no goal of this curriculum for these grades names the library",
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7913,6 +8066,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no content of the Swedish syllabuses registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -8160,6 +8317,31 @@
    "rows": [
     {
      "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.2.1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -8755,6 +8937,22 @@
    ],
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no content of the Swedish syllabuses registered here asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no content of the Swedish syllabuses registered here asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no content of the Swedish syllabuses registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no content of the Swedish syllabuses registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8769,6 +8967,16 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:dictation": {
@@ -9245,6 +9453,51 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "BL.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "rows": [
     {
@@ -9291,6 +9544,16 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -9391,6 +9654,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9422,6 +9695,16 @@
    "by": "authored"
   },
   "2:rhyme-repeat-and-beat": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
    "rows": [
     {
      "id": "SV.1-3.3.1",
@@ -9507,6 +9790,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9577,6 +9870,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no content of the Swedish syllabuses registered here asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -9657,6 +9954,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no content of the Swedish syllabuses registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -9892,6 +10193,21 @@
    ],
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "rows": [
     {
@@ -10074,6 +10390,10 @@
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no content of the Swedish syllabuses registered here asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -10300,6 +10620,21 @@
    ],
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.5.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -10348,6 +10683,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "rows": [
     {
@@ -10375,8 +10720,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "no content of the Swedish syllabuses registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no content of the Swedish syllabuses registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -10845,6 +11204,21 @@
    ],
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "BL.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "rows": [
     {
@@ -10954,6 +11328,21 @@
     {
      "id": "SV.1-3.1.3",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -14201,6 +14590,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -14594,6 +14993,26 @@
     },
     {
      "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -15067,6 +15486,16 @@
    ],
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "rows": [
     {
@@ -15216,6 +15645,16 @@
    ],
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -15329,6 +15768,21 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-types": {
@@ -15465,6 +15919,16 @@
     },
     {
      "id": "NO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.1",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -15963,8 +16427,33 @@
    ],
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "NO.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "NO.1-3.1.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "rows": [
+    {
+     "id": "NO.1-3.4.1",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -15985,6 +16474,16 @@
     },
     {
      "id": "NO.1-3.1.2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.2",
      "rel": "prepares",
      "grade": "1-3"
     }
@@ -18519,6 +19018,10 @@
    ],
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no content of the Swedish syllabuses registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "rows": [
     {
@@ -18945,6 +19448,31 @@
    ],
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "rows": [
     {
@@ -19121,6 +19649,16 @@
      "rel": "teaches",
      "grade": "1-3"
     },
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "rows": [
     {
      "id": "SO.1-3.3.7",
      "rel": "prepares",
@@ -19712,8 +20250,28 @@
    ],
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "SO.1-3.1.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -20163,11 +20721,30 @@
    ],
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no content of the Swedish syllabuses registered here asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "rows": [
     {
      "id": "SO.1-3.3.5",
      "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "prepares",
      "grade": "1-3"
     }
    ],
@@ -20450,6 +21027,16 @@
    ],
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -20551,6 +21138,16 @@
      "id": "SV.K3.1",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
     }
    ],
    "by": "authored"
@@ -20815,6 +21412,21 @@
     {
      "id": "LPFO.1.8.4",
      "rel": "prepares",
+     "grade": "P"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "F.5.4",
+     "rel": "teaches",
+     "grade": "F"
+    },
+    {
+     "id": "LPFO.2.2.7",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -23358,6 +23970,21 @@
    ],
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "MA.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "rows": [
     {
@@ -23444,6 +24071,21 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "rows": [
+    {
+     "id": "MA.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "TK.1-3.3.3",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "K:if-i-choose-this": {

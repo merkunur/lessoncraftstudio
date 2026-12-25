@@ -1098,6 +1098,54 @@
     }
    ],
    "why": "In Norway the field sheet looks for traces of religions and world views where the class lives: map, two questions of its own, a walk or the web pages of the municipality, the finds on the map."
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "KM14590",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions that can be checked are told from questions to think about together, and reasons are given."
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "KM14591",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class explains what a promise is, what happens when it is kept or broken, and when a promise does not bind. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "KM14587",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The feasts of a human life are put in order, and a church and a non-church way to celebrate each is known. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "KM14586",
+     "rel": "prepares"
+    },
+    {
+     "id": "KM14596",
+     "rel": "teaches"
+    },
+    {
+     "id": "KM14598",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Signs, buildings and books of Judaism, Christianity and Islam are sorted and what the three have in common is told. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

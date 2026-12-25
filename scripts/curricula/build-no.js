@@ -41,6 +41,8 @@ const SUBJECTS = [
   { key: 'lk20-krle', letter: 'KRL', code: 'RLE01-04', subject: 'social', accessed: '2026-12-21' },   // a world subject, as the social frameworks (values, traditions, living together)
 ];
 const MAX_YEAR = 4;
+// the subject stands in the heading: several subjects have a set of aims after the same year
+const IN_NAME = { 'lk20-matematikk': 'matematikk', 'lk20-norsk': 'norsk', 'lk20-naturfag': 'naturfag', 'lk20-samfunnsfag': 'samfunnsfag', 'lk20-mat-og-helse': 'mat og helse', 'lk20-kunst-og-handverk': 'kunst og håndverk', 'lk20-krle': 'KRLE' };
 const bokmaal = (t) => { const x = (t.tekst || []).find((v) => v.spraak === 'nob') || (t.tekst || []).find((v) => v.spraak === 'default'); return x ? x.verdi.replace(/\s+/g, ' ').trim() : null; };
 const hasBokmaal = (t) => (t.tekst || []).some((v) => v.spraak === 'nob');
 const status = (o) => String(o.status || '').split('/').pop();
@@ -69,7 +71,7 @@ const get = async (name, url) => { const buf = await fetchRaw(REG, name, url); r
       const after = [year];
       const band = year - before > 1 ? (before + 1) + '-' + year : String(year);
       before = year;
-      const area = { id: s.letter + '.' + after[0], f: s.key, kind: 'area', grade: band, label: set.kode, text: 'Kompetansemål etter ' + after[0] + '. trinn' };
+      const area = { id: s.letter + '.' + after[0], f: s.key, kind: 'area', grade: band, label: set.kode, text: 'Kompetansemål i ' + IN_NAME[s.key] + ' etter ' + after[0] + '. trinn' };
       nodes.push(area); sets++;
       const list = (set.kompetansemaal || []).slice();
       if (!list.length) problems.push(s.key + ': the set ' + set.kode + ' (after year ' + after[0] + ') holds no aim');

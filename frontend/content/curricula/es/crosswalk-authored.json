@@ -14244,6 +14244,570 @@
    ],
    "why": "The class compares a Norwegian, a Sami and another meal from three sources and agrees on two reasons why it is good to eat together. A goal marked as prepared comes later or asks for more than this page.",
    "review": "crosswalk-new-9, 2026-12-23"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no content of the Mexican programme for these grades asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no content of the Mexican programme for these grades asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no content of the Mexican programme for these grades asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:syllable-rules": {
+   "none": "no content of the Mexican programme for these grades asks for the three rules by which Finnish words are divided into syllables",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:word-monsters": {
+   "none": "no content of the Mexican programme for these grades asks for very long Finnish compound words read and built part by part",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:nk-to-ng": {
+   "none": "no content of the Mexican programme for these grades asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:vowel-harmony": {
+   "none": "no content of the Mexican programme for these grades asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no content of the Mexican programme for these grades asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ia-or-ija": {
+   "none": "no content of the Mexican programme for these grades asks for the Finnish spelling of -ija and -ia",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no content of the Mexican programme for these grades asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no content of the Mexican programme for these grades asks for the comparison of Finnish with Estonian and its other related languages",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:mikael-agricola": {
+   "none": "no content of the Mexican programme for these grades asks for Mikael Agricola and the first books in Finnish",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:two-national-languages": {
+   "none": "no content of the Mexican programme for these grades asks for Finnish and Swedish as the two national languages of Finland",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The tables of 1 to 5 and 10 are recalled in any order, with a missing factor. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a short story, decides which of the four operations fits, writes the calculation and solves it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A measuring jug is read in decilitres and amounts are changed between litres and decilitres, compared and added. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "F4.SPC.11.G4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tenths are written as a fraction and as a decimal, found on the number line, compared and put in order. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "F3.SPC.5.G2.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "A thermometer is read above and below zero, temperatures are ordered and the change in degrees is worked out. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:block-program-repeat": {
+   "none": "no content of the Mexican programme for these grades asks for programs with a repeat; programming is not part of the documents registered here for these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.9.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Steps are put in order, a drawing instruction is followed exactly, and the child writes an instruction and corrects it after a friend has tested it.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.22.G1.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A counting-out rhyme is said in an even beat, the one who is out is found, and an old rhyme is collected. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A riddle is solved from its clues and the child makes up one.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "F3.LEN.2.G1.6",
+     "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.13.G1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a little every day in different places and keeps a record of it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "F3.LEN.14.G1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A card is written with a greeting that fits the occasion, a message and a name. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "F3.LEN.10.G1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pairs or groups plan a short performance: they order the steps, choose a job and write an invitation.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "F3.LEN.4.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short fairy tale with a hero, a problem, a helper and an ending is planned and written.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.23.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tongue twisters are read slowly and faster, the sound that repeats is found and a new one is made.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "F3.LEN.14.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short, polite message is written that tells who, where and when. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:typing-fluency": {
+   "none": "no content of the Mexican programme for these grades asks for typing on a keyboard in these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "F3.LEN.16.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.HC.18.G1.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The languages of the neighbourhood are noticed, greetings are said in some of them and a small survey is made. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "F3.LEN.19.G2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pictures, lines and sounds of a small digital story are planned, and permission to film is asked for.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "F3.LEN.18.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class talks about a film before and after watching; each child gives an opinion with a reason and compares the film with a book.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.9.G2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rules of a board game are read and followed, and clear rules are written for a game of one’s own.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.6.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Common nouns are told from proper nouns and the proper noun is written with a capital letter.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "extends"
+    }
+   ],
+   "why": "Number words are found and written, and the right form of the noun after a number is used (in Finnish: kolme autoa). A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The main persons of the Finnish epic Kalevala are known and the story of the Sampo and the kantele is told in order.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.19.G3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Alliteration and repetition are found in an old spell and the child writes a friendly spell of four lines with the same means. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "no content of the Mexican programme for these grades asks for permission to use the work of other people",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "F4.LEN.12.G3.3",
+     "rel": "prepares"
+    },
+    {
+     "id": "F4.LEN.5.G3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim is checked against a text, the child notices when the text does not say, and sources are put in order of trust. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "F4.LEN.3.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A claim is told from a reason and the child judges whether a reason is good, weak or missing.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The year of a moose is put in order and the moose is compared with a reindeer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A bog is read as a drawing cut open; its plants and animals are named and the safe way across is known. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three lake fish are known by their marks, the parts of a fish are named and its way to the plate is put in order.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "extends"
+    },
+    {
+     "id": "F4.LEN.6.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A common plant is collected, pressed and labelled, and its parts are named. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "F4.ENS.2.G3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "extends"
+    }
+   ],
+   "why": "Wood is followed from the forest to paper, house and heat, and the child sees that the forest has many users. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The life of the Saimaa ringed seal is described and the growth of its numbers is read from a graph. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "The seasons are explained with the tilt of the Earth and its way round the Sun. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rocks": {
+   "none": "no content of the Mexican programme for these grades asks for rocks and their minerals",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.ENS.4.G3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The causes and effects of too many nutrients in the Baltic Sea are put in order and actions that help are chosen.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "F3.LEN.15.G2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Questions that can be checked are told from questions to think about together, and reasons are given.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "F3.ENS.12.G2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class explains what a promise is, what happens when it is kept or broken, and when a promise does not bind. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "F4.ENS.7.G3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The feasts of a human life are put in order, and a church and a non-church way to celebrate each is known. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A prehistoric rock painting is described, and what is seen is told from what is supposed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finland-becomes-independent": {
+   "none": "no content of the Mexican programme for these grades asks for the independence of Finland or the order of dated events in these classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:three-religions-together": {
+   "none": "no content of the Mexican programme for these grades asks for Judaism, Christianity and Islam",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "F4.HC.3.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.3.G3.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A simple agreement is read and written, and an agreement is told from a rule and a promise. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters of one’s own name are found on a keyboard and the name is typed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "F2.HC.3.GP3.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "F3.LEN.18.G1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.HC.6.GP3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
   }
  }
 }

@@ -4356,7 +4356,7 @@
      "paper": [
       {
        "type": "G1-539",
-       "title": "Kuvasalakieli",
+       "title": "Salakirjoitus: kuvista kirjaimiksi",
        "core": "salakirjoitus-g1539",
        "easy": "salakirjoitus-helppo-g1539-6",
        "hard": "salakirjoitus-vaikea-g1539-11"
@@ -4365,7 +4365,7 @@
      "routine": "Piirrä taululle kissa, ankka, lumiukko ja apina. Mikä sana niistä syntyy, jos jokaisesta otetaan vain ensimmäinen äänne? K-A-L-A! Oppilaat ehdottavat kuvia seuraavaan sanaan. Sitten pari sopii oman avaimen kahdeksalle kirjaimelle ja lähettää toiselle parille lyhyen viestin.",
      "exit": {
       "slug": "salakirjoitus-g1539-2",
-      "title": "Kuvasalakieli"
+      "title": "Salakirjoitus: kuvista kirjaimiksi"
      },
      "maker": {
       "id": "secret-code",

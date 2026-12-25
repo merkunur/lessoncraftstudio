@@ -3066,6 +3066,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3315,6 +3325,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -3412,6 +3432,21 @@
    "by": "authored"
   },
   "2:read-jugs": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K16.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
    "rows": [
     {
      "id": "K11.A",
@@ -3903,6 +3938,26 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K16.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD43",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3943,6 +3998,21 @@
    "rows": [
     {
      "id": "K11.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "K10.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K10.B",
      "rel": "teaches",
      "grade": "1-8"
     }
@@ -5058,6 +5128,17 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "JK.K.TAAL.8.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -5274,6 +5355,22 @@
     }
    ],
    "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "JK.P.TAAL.8.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "JK.K.TAAL.10.2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:count-syllables": {
    "rows": [
@@ -7982,6 +8079,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "JK.K.TAAL.8.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "JK.K.TAAL.8.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "rows": [
     {
@@ -8453,6 +8570,31 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K9.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -8475,6 +8617,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -8662,6 +8808,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -9175,6 +9325,16 @@
    ],
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "K8.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9335,6 +9495,10 @@
   },
   "1:first-double-consonants": {
    "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no Dutch core goal or preschool goal registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -9631,6 +9795,31 @@
   },
   "1:list-and-note": {
    "rows": [
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "K4.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
     {
      "id": "K3.A",
      "rel": "teaches",
@@ -10264,6 +10453,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no Dutch core goal or preschool goal registered here asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "rows": [
     {
@@ -10298,6 +10503,16 @@
     {
      "id": "K6.B",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -10755,6 +10970,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "K4.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K9.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "rows": [
     {
@@ -10794,6 +11049,21 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "K7.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K7.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -10882,6 +11152,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "K9.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -10959,6 +11244,21 @@
   },
   "2:rhyme-repeat-and-beat": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K6.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -11065,6 +11365,16 @@
    ],
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "rows": [
     {
@@ -11141,6 +11451,10 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -11256,6 +11570,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -11510,6 +11828,21 @@
    ],
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K9.A",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -11736,6 +12069,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -11981,6 +12318,16 @@
    ],
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12041,6 +12388,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "rows": [
     {
@@ -12069,8 +12426,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "K6.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "no Dutch core goal or preschool goal registered here asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no Dutch core goal or preschool goal registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -12665,6 +13036,16 @@
    ],
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "K2.C",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "rows": [
     {
@@ -12831,6 +13212,21 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "K3.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K9.B",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
@@ -16231,6 +16627,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -16585,6 +16996,26 @@
    "by": "authored"
   },
   "2:animal-signs-in-the-forest": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
    "rows": [
     {
      "id": "KD40",
@@ -17098,6 +17529,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "rows": [
     {
@@ -17302,6 +17743,21 @@
    ],
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "KD43",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD39",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -17395,6 +17851,21 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-types": {
@@ -17567,6 +18038,21 @@
   },
   "3:five-large-predators": {
    "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD39",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:species-that-came-back": {
@@ -18002,8 +18488,28 @@
    ],
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "KD46",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "rows": [
+    {
+     "id": "KD42",
+     "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -18015,6 +18521,21 @@
     {
      "id": "KD39",
      "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "KD47",
+     "rel": "prepares",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD39",
+     "rel": "prepares",
      "grade": "1-8"
     }
    ],
@@ -20749,6 +21270,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no Dutch core goal or preschool goal registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "rows": [
     {
@@ -21195,6 +21720,26 @@
    ],
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "K4.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "authored"
@@ -21407,6 +21952,16 @@
     {
      "id": "KD37",
      "rel": "prepares",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -22103,8 +22658,28 @@
    "none": "no Dutch core goal or preschool goal registered here asks for the Norwegian constitution of 1814",
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "KD37",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -22638,8 +23213,27 @@
    ],
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no Dutch core goal or preschool goal registered here asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "KD51",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD56",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "3:runes-younger-futhark": {
@@ -22907,6 +23501,16 @@
    ],
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "rows": [
+    {
+     "id": "KD38",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -23015,6 +23619,16 @@
    "by": "authored"
   },
   "3:dilemma-cards": {
+   "rows": [
+    {
+     "id": "K4.B",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
    "rows": [
     {
      "id": "K4.B",
@@ -23290,6 +23904,21 @@
      "id": "JK.P.OJW.18.1",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "JK.K.OJW.19.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "KD34",
+     "rel": "prepares",
+     "grade": "1-8"
     },
     {
      "id": "JK.K.OJW.19.4",
@@ -26073,6 +26702,21 @@
    "none": "Decoding with a key fits no wording in PART 2.",
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "K2.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "K3.A",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "rows": [
     {
@@ -26159,6 +26803,16 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "rows": [
+    {
+     "id": "K15.C",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
    "by": "authored"
   },
   "K:if-i-choose-this": {

@@ -18694,6 +18694,536 @@
   "3:meal-customs-research": {
    "none": "no goal of the French programmes registered here asks for meal customs of different cultures and the worth of eating together",
    "review": "crosswalk-new-9, 2026-12-23"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no goal of the French programmes registered here asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no goal of the French programmes registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no goal of the French programmes registered here asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:syllable-rules": {
+   "none": "no goal of the French programmes registered here asks for the three rules by which Finnish words are divided into syllables",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:word-monsters": {
+   "none": "no goal of the French programmes registered here asks for very long Finnish compound words read and built part by part",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:nk-to-ng": {
+   "none": "no goal of the French programmes registered here asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:vowel-harmony": {
+   "none": "no goal of the French programmes registered here asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no goal of the French programmes registered here asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ia-or-ija": {
+   "none": "no goal of the French programmes registered here asks for the Finnish spelling of -ija and -ia",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no goal of the French programmes registered here asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no goal of the French programmes registered here asks for the comparison of Finnish with Estonian and its other related languages",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:mikael-agricola": {
+   "none": "no goal of the French programmes registered here asks for Mikael Agricola and the first books in Finnish",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:two-national-languages": {
+   "none": "no goal of the French programmes registered here asks for Finnish and Swedish as the two national languages of Finland",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "M.CE1.27",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.28",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The tables of 1 to 5 and 10 are recalled in any order, with a missing factor.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "M.CE1.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.39",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child reads a short story, decides which of the four operations fits, writes the calculation and solves it.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "M.CE2.52",
+     "rel": "prepares"
+    },
+    {
+     "id": "M.CE2.53",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A measuring jug is read in decilitres and amounts are changed between litres and decilitres, compared and added. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:tenths-and-decimals": {
+   "none": "no goal of the French programmes registered here asks for decimal numbers in the first classes",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "ST.CP.M3",
+     "rel": "extends"
+    },
+    {
+     "id": "QM.1.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A thermometer is read above and below zero, temperatures are ordered and the change in degrees is worked out. A goal marked as prepared comes later or asks for more than this page. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:block-program-repeat": {
+   "rows": [
+    {
+     "id": "QM.3.A3",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CE1.80",
+     "rel": "extends"
+    }
+   ],
+   "why": "A block program with a repeat is run, a block too many is found and a shorter program is written. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "F.CP.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "M.CP.66",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Steps are put in order, a drawing instruction is followed exactly, and the child writes an instruction and corrects it after a friend has tested it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "F.CP.44",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A counting-out rhyme is said in an even beat, the one who is out is found, and an old rhyme is collected.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "F.CP.37",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A riddle is solved from its clues and the child makes up one. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "F.CP.22",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child reads a little every day in different places and keeps a record of it. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "F.CP.36",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.38",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A card is written with a greeting that fits the occasion, a message and a name.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "F.CP.45",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CP.36",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Pairs or groups plan a short performance: they order the steps, choose a job and write an invitation.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "F.CE1.33",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.30",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A short fairy tale with a hero, a problem, a helper and an ending is planned and written.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:tongue-twisters": {
+   "none": "no goal of the French programmes registered here asks for play with the sounds of words as in tongue twisters in the second class",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "F.CE1.33",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.CE1.38",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A short, polite message is written that tells who, where and when. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "QM.3.A3",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE2.O2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child types with both hands, uses capital letters and marks on the keyboard and corrects the text. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:languages-around-us": {
+   "none": "no goal of the French programmes registered here asks for the other languages spoken in the neighbourhood",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:digital-story": {
+   "none": "no goal of the French programmes registered here asks for a story told with film, pictures and sound",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "F.CE1.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The class talks about a film before and after watching; each child gives an opinion with a reason and compares the film with a book. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "F.CE1.33",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The rules of a board game are read and followed, and clear rules are written for a game of one’s own.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "F.CE2.47",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Common nouns are told from proper nouns and the proper noun is written with a capital letter.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "M.CE2.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Number words are found and written, and the right form of the noun after a number is used (in Finnish: kolme autoa). A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "F.CE2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The main persons of the Finnish epic Kalevala are known and the story of the Sampo and the kantele is told in order.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "F.CE2.21",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Alliteration and repetition are found in an old spell and the child writes a friendly spell of four lines with the same means.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "QM.3.A3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The child decides when permission is needed to use the picture or text of someone else, and names the maker. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "F.CE2.8",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim is checked against a text, the child notices when the text does not say, and sources are put in order of trust. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "F.CE2.23",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A claim is told from a reason and the child judges whether a reason is good, weak or missing. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "QM.2.A1",
+     "rel": "teaches"
+    },
+    {
+     "id": "QM.2.C2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The year of a moose is put in order and the moose is compared with a reindeer. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "QM.2.C7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A bog is read as a drawing cut open; its plants and animals are named and the safe way across is known.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "QM.2.A1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Three lake fish are known by their marks, the parts of a fish are named and its way to the plate is put in order.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "QM.2.A1",
+     "rel": "teaches"
+    },
+    {
+     "id": "ST.CE1.V2",
+     "rel": "extends"
+    }
+   ],
+   "why": "A common plant is collected, pressed and labelled, and its parts are named. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:uses-of-the-forest": {
+   "none": "no goal of the French programmes registered here asks for what a forest is used for and by whom",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "ST.CE2.V10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The life of the Saimaa ringed seal is described and the growth of its numbers is read from a graph.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "HG.CP.H1.3",
+     "rel": "extends"
+    }
+   ],
+   "why": "The seasons are explained with the tilt of the Earth and its way round the Sun. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rocks": {
+   "rows": [
+    {
+     "id": "QM.2.C1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The three minerals of granite are named and a rock is described by its look and feel. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "ST.CE2.V10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The causes and effects of too many nutrients in the Baltic Sea are put in order and actions that help are chosen.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "HG.CE1.G2.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:good-question": {
+   "none": "no goal of the French programmes registered here asks for questions to think about together",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:feasts-of-life": {
+   "none": "no goal of the French programmes registered here asks for the feasts of a human life in the second class",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "HG.CE1.H3.1",
+     "rel": "extends"
+    },
+    {
+     "id": "HG.CE2.H1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A prehistoric rock painting is described, and what is seen is told from what is supposed. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "HG.CE1.H1.3",
+     "rel": "extends"
+    }
+   ],
+   "why": "Dated events are put in order on a time line and the years between them are counted; that they are Finnish events is asked for nowhere. A goal marked as extended is already passed: the page goes further.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:make-an-agreement": {
+   "none": "no goal of the French programmes registered here asks for a written agreement",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "ML.M4.17",
+     "rel": "teaches"
+    },
+    {
+     "id": "ML.M5.17",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters of one’s own name are found on a keyboard and the name is typed. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "ML.M3.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:is-it-true-in-media": {
+   "none": "no goal of the French programmes registered here asks for what is true in pictures, videos and advertisements",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "QM.2.C15",
+     "rel": "prepares"
+    },
+    {
+     "id": "QM.2.C20",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found. A goal marked as prepared comes later or asks for more than this page.",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "2:promise-and-trust": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
+  },
+  "3:three-religions-together": {
+   "none": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it",
+   "review": "fi-crosswalk 2026-12-25"
   }
  }
 }

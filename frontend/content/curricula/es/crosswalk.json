@@ -1997,6 +1997,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "F3.SPC.10.G2.3",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2271,6 +2281,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "F4.SPC.13.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2383,6 +2403,16 @@
      "id": "F3.SPC.14.G2.2",
      "rel": "extends",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "F4.SPC.16.G3.1",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2868,6 +2898,16 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "F3.SPC.5.G2.1",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2915,6 +2955,16 @@
      "id": "F4.SPC.16.G3.1",
      "rel": "teaches",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "F4.SPC.11.G4.4",
+     "rel": "prepares",
+     "grade": "4"
     }
    ],
    "by": "authored"
@@ -3605,6 +3655,21 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.3.GP3.1",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
+   "by": "authored"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -3698,6 +3763,21 @@
   },
   "K:write-my-name": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.LEN.7.GP3.3",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:count-syllables": {
@@ -4390,6 +4470,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "F3.LEN.18.G1.2",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4533,12 +4623,41 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G1.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.22.G1.3",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:letter-sound-intro": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no content of the Mexican programme for these grades asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -4654,6 +4773,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no content of the Mexican programme for these grades asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -4974,6 +5097,21 @@
    "none": "no goal of this curriculum for these grades names the library",
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "F3.LEN.2.G1.6",
+     "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.13.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5056,6 +5194,10 @@
   },
   "1:first-double-consonants": {
    "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no content of the Mexican programme for these grades asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -5261,6 +5403,26 @@
   },
   "1:list-and-note": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "F3.LEN.14.G1.1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "F3.LEN.10.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:keyboard-writing": {
@@ -5714,6 +5876,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no content of the Mexican programme for these grades asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no content of the Mexican programme for these grades asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no content of the Mexican programme for these grades asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no content of the Mexican programme for these grades asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5728,6 +5906,10 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "none": "no content of the Mexican programme for these grades asks for typing on a keyboard in these classes",
    "by": "authored"
   },
   "2:dictation": {
@@ -6088,6 +6270,41 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "F3.LEN.19.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "F3.LEN.18.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.9.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6110,6 +6327,21 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "F3.LEN.16.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.HC.18.G1.1",
+     "rel": "extends",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -6164,6 +6396,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "F3.LEN.4.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6190,6 +6432,21 @@
   },
   "2:rhyme-repeat-and-beat": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "F3.LEN.23.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "F3.LEN.23.G2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -6256,6 +6513,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "F3.LEN.14.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6314,6 +6581,10 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no content of the Mexican programme for these grades asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -6382,6 +6653,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no content of the Mexican programme for these grades asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -6512,6 +6787,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6618,6 +6903,10 @@
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no content of the Mexican programme for these grades asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -6743,6 +7032,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "F4.LEN.12.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.5.G3.2",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6775,6 +7079,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "F3.SPC.9.G2.2",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6797,8 +7111,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.6.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "no content of the Mexican programme for these grades asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no content of the Mexican programme for these grades asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -7100,6 +7433,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "no content of the Mexican programme for these grades asks for permission to use the work of other people",
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -7197,6 +7534,21 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.19.G3.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
@@ -8737,6 +9089,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -8917,6 +9279,26 @@
   },
   "2:animal-signs-in-the-forest": {
    "none": "no goal of this curriculum for these grades names the signs that animals leave",
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:small-animals-in-the-grass": {
@@ -9209,6 +9591,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.4.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9292,6 +9689,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "F4.SPC.6.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9357,6 +9764,21 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "F3.SPC.3.G2.2",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "F4.LEN.6.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-types": {
@@ -9447,6 +9869,21 @@
   },
   "3:five-large-predators": {
    "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "F4.ENS.1.G3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.ENS.1.G3.5",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:species-that-came-back": {
@@ -9677,8 +10114,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "F3.SPC.8.G2.1",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "none": "no content of the Mexican programme for these grades asks for rocks and their minerals",
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -9696,6 +10147,21 @@
      "id": "F4.ENS.2.G3.4",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "F4.ENS.2.G3.3",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F3.SPC.3.G2.3",
+     "rel": "extends",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -10836,6 +11302,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no content of the Mexican programme for these grades asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "none": "the Nordic countries: no goal of this curriculum for these grades asks for the countries of another part of the world",
    "by": "authored"
@@ -11074,6 +11544,26 @@
    ],
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "F3.LEN.15.G2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "F3.ENS.12.G2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "rows": [
     {
@@ -11182,6 +11672,16 @@
      "id": "F3.HC.13.G2.1",
      "rel": "prepares",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "rows": [
+    {
+     "id": "F4.ENS.7.G3.2",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -11515,8 +12015,27 @@
    "none": "no content of the Mexican programme for these grades asks for the Norwegian constitution of 1814",
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "none": "no content of the Mexican programme for these grades asks for the independence of Finland or the order of dated events in these classes",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "F4.HC.3.G3.1",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "F4.LEN.3.G3.4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -11766,8 +12285,22 @@
    "none": "no content of the Mexican programme for these grades asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no content of the Mexican programme for these grades asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "F4.ENS.8.G3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:runes-younger-futhark": {
@@ -11937,6 +12470,10 @@
    "none": "no content of the Mexican programme for these grades asks for the holy buildings, books and leaders of the religions",
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "none": "no content of the Mexican programme for these grades asks for Judaism, Christianity and Islam",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "none": "no goal of the documents registered here names religions or festivals",
    "by": "authored"
@@ -11981,6 +12518,16 @@
    "rows": [
     {
      "id": "F4.ENS.17.G3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "F4.LEN.3.G3.3",
      "rel": "teaches",
      "grade": "3"
     }
@@ -12095,6 +12642,21 @@
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "F2.HC.6.GP3.1",
+     "rel": "teaches",
+     "grade": "P3"
+    },
+    {
+     "id": "F2.HC.6.GP3.2",
+     "rel": "prepares",
+     "grade": "P3"
+    }
+   ],
    "by": "authored"
   },
   "K:move-in-all-weathers": {
@@ -13439,6 +14001,21 @@
    "none": "Decoding with a key is not an objective of this campo.",
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "F3.LEN.9.G1.1",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "F3.LEN.9.G1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "none": "Logic puzzles are not named in Fase 3.",
    "by": "authored"
@@ -13495,6 +14072,10 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "none": "no content of the Mexican programme for these grades asks for programs with a repeat; programming is not part of the documents registered here for these classes",
    "by": "authored"
   },
   "K:if-i-choose-this": {

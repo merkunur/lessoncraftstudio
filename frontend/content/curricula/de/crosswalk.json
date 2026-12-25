@@ -2375,6 +2375,21 @@
    ],
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "M.P.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.1.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2719,6 +2734,16 @@
    ],
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "M.1.2.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2837,6 +2862,21 @@
    "by": "authored"
   },
   "2:read-jugs": {
+   "rows": [
+    {
+     "id": "M.2.2.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "M.2.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
    "rows": [
     {
      "id": "M.2.2.2",
@@ -3451,6 +3491,10 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for temperatures below zero or negative numbers in these classes",
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3521,6 +3565,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for decimal numbers in the first classes",
    "by": "authored"
   },
   "3:comma-notation-money-length": {
@@ -4492,6 +4540,17 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -4632,6 +4691,10 @@
   },
   "K:write-my-name": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for letters on a keyboard before school",
    "by": "authored"
   },
   "K:count-syllables": {
@@ -5921,6 +5984,17 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
+  },
   "K:fact-text-main-topic": {
    "rows": [
     {
@@ -6201,6 +6275,26 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "rows": [
+    {
+     "id": "D.4.5.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "D.5.4.6",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "rows": [
     {
@@ -6219,6 +6313,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -6350,6 +6448,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -6703,6 +6805,16 @@
    ],
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "D.4.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6814,6 +6926,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -7085,6 +7201,31 @@
   },
   "1:list-and-note": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "D.2.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "D.1.4.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "1:keyboard-writing": {
@@ -7575,6 +7716,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "rows": [
     {
@@ -7607,6 +7764,16 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "D.2.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:dictation": {
@@ -8093,6 +8260,46 @@
    ],
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "D.1.4.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "D.4.3.10",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.4.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "D.4.1.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "rows": [
     {
@@ -8121,6 +8328,16 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "rows": [
+    {
+     "id": "D.5.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -8198,6 +8415,26 @@
    ],
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.4.1.4",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -8260,6 +8497,16 @@
   },
   "2:rhyme-repeat-and-beat": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "D.5.4.6",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -8394,6 +8641,21 @@
    ],
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "D.2.4.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "rows": [
     {
@@ -8481,6 +8743,10 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -8599,6 +8865,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -8851,6 +9121,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "D.4.3.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9038,6 +9318,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -9271,6 +9555,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "D.4.2.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9331,6 +9625,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for number words as a word class, or for the form a noun takes after a number",
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9353,8 +9651,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.5.4.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -9830,6 +10147,10 @@
    ],
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for permission to use the work of other people",
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9958,6 +10279,21 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "D.5.5.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.5.4.6",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
@@ -11629,6 +11965,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for fish and where they come from",
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the animals of the rocky shore",
    "by": "authored"
@@ -11773,6 +12113,14 @@
   },
   "2:animal-signs-in-the-forest": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for wild animals of the forest",
+   "by": "authored"
+  },
+  "2:bog-life": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for plants and animals of a wetland",
    "by": "authored"
   },
   "2:small-animals-in-the-grass": {
@@ -11957,6 +12305,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the pollution of the sea",
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -12035,6 +12387,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for climate change; weather is measured only from day to day",
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -12089,6 +12445,10 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a plant collection, or the parts of a plant in the third class",
    "by": "authored"
   },
   "3:grain-types": {
@@ -12161,6 +12521,10 @@
   },
   "3:five-large-predators": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for an endangered animal",
    "by": "authored"
   },
   "3:species-that-came-back": {
@@ -12374,8 +12738,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the cause of the seasons",
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for rocks and their minerals",
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -12384,6 +12756,10 @@
   },
   "3:sustainable-harvest": {
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for harvesting from nature so that enough is left",
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for what a forest is used for and by whom",
    "by": "authored"
   },
   "3:weigh-food-waste": {
@@ -13576,6 +13952,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
@@ -13769,6 +14149,20 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the freedom to believe or not to believe",
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "D.1.3.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for promises and trust",
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
    "by": "authored"
@@ -13866,6 +14260,10 @@
   },
   "2:golden-rule": {
    "none": "the KMK Bildungsstandards cover German and mathematics only",
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the feasts of a human life in the second class",
    "by": "authored"
   },
   "2:when-someone-has-died": {
@@ -14162,8 +14560,16 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Norwegian constitution of 1814",
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the independence of Finland or the order of dated events in these classes",
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for a written agreement",
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -14366,8 +14772,16 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for finds from prehistory",
    "by": "authored"
   },
   "3:runes-younger-futhark": {
@@ -14513,6 +14927,10 @@
    "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for the holy buildings, books and leaders of the religions",
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for Judaism, Christianity and Islam",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -14574,6 +14992,21 @@
     {
      "id": "D.1.3.1",
      "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.1.2.2",
+     "rel": "prepares",
      "grade": "1-4"
     }
    ],
@@ -14739,6 +15172,17 @@
    ],
    "by": "authored",
    "noneSchool": "not yet read against this curriculum"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "authored",
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal of the first classes asks for it"
   },
   "K:move-in-all-weathers": {
    "rows": [
@@ -16164,6 +16608,21 @@
    ],
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "D.4.1.3",
+     "rel": "prepares",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "rows": [
     {
@@ -16295,6 +16754,10 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "none": "the German standards registered here are for preschool, German and mathematics; none of them asks for programs with a repeat; programming is not part of the documents registered here for these classes",
    "by": "authored"
   },
   "K:if-i-choose-this": {

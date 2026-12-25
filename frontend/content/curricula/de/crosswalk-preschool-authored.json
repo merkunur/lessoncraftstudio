@@ -4355,6 +4355,33 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "GR.3.2.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "GR.3.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "GR.3.2.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found."
   }
  }
 }

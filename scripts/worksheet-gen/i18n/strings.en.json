@@ -14066,10 +14066,6 @@
     "title": "Meal Customs: We Ask and Compare (Norwegian)",
     "instruction": "Fill in the table about three meals. Write why we eat together."
   },
-  "G1-185": {
-    "title": "Step-by-Step Instructions",
-    "instruction": "Draw what the instruction says. Then find the line that is wrong."
-  },
   "G2-145": {
     "title": "Times Tables 1 to 5 and 10, Mixed (Finnish)",
     "instruction": "Recall the products and solve the short stories."
@@ -14094,6 +14090,10 @@
     "title": "Block Programs with Repeat (Finnish)",
     "instruction": "Run the programs with a repeat block and find the block that is not needed."
   },
+  "G1-185": {
+    "title": "Step-by-Step Instructions",
+    "instruction": "Draw what the instruction says. Then find the line that is wrong."
+  },
   "K-169": {
     "title": "My Name on the Keyboard (Finnish)",
     "instruction": "Write your name on the keys. Colour the same letters on the keyboard."
@@ -14105,6 +14105,38 @@
   "K-171": {
     "title": "Is It True? Picture, Video and Advert (Finnish)",
     "instruction": "Is it true, made up or an advert? Colour the ring."
+  },
+  "G1-001": {
+    "title": "A or Ä, O or Ö, U or Y? (Finnish)",
+    "instruction": "Listen to the vowel and write the letter that is missing."
+  },
+  "G1-004": {
+    "title": "Reading Bingo: Here and There (Finnish)",
+    "instruction": "Play reading bingo and write what you read."
+  },
+  "G1-002": {
+    "title": "Counting-Out Rhymes: Entten Tentten (Finnish)",
+    "instruction": "Say the rhyme and point: who does it end on?"
+  },
+  "G1-003": {
+    "title": "What Is It? Riddles (Finnish)",
+    "instruction": "Read the riddle and find its picture."
+  },
+  "G1-005": {
+    "title": "Tuli, Tuuli, Tulli: Listen for the Length (Finnish)",
+    "instruction": "Choose the word that fits the picture and write it."
+  },
+  "G1-008": {
+    "title": "Lu-ke-a: A Syllable Border Between Vowels (Finnish)",
+    "instruction": "Draw the syllable lines and count the syllables."
+  },
+  "G1-006": {
+    "title": "A Card for a Friend and for a Feast (Finnish)",
+    "instruction": "Choose a greeting and finish the card."
+  },
+  "G1-007": {
+    "title": "The Spring Party: We Plan a Performance (Finnish)",
+    "instruction": "Put the steps in order and think what you need."
   },
   "G2-003": {
     "title": "Finnish Syllable Rules: Where Does the Word Divide?",
@@ -14130,13 +14162,13 @@
     "title": "Finnish Tongue Twisters",
     "instruction": "Read the tongue twister and find the sound that returns."
   },
-  "G2-009": {
-    "title": "A Short Message: Who, Where and When? (Finnish)",
-    "instruction": "What is missing? Write the message."
-  },
   "G2-010": {
     "title": "Ten Fingers: Capitals and Signs on the Keyboard (Finnish)",
     "instruction": "Find the keys and type the lines."
+  },
+  "G2-009": {
+    "title": "A Short Message: Who, Where and When? (Finnish)",
+    "instruction": "What is missing? Write the message."
   },
   "G2-011": {
     "title": "Languages Around Me (Finnish)",
@@ -14153,38 +14185,6 @@
   "G2-014": {
     "title": "The Rules of a Game: Read, Play and Write (Finnish)",
     "instruction": "Read the rules and play."
-  },
-  "G1-001": {
-    "title": "A or Ä, O or Ö, U or Y? (Finnish)",
-    "instruction": "Listen to the vowel and write the letter that is missing."
-  },
-  "G1-002": {
-    "title": "Counting-Out Rhymes: Entten Tentten (Finnish)",
-    "instruction": "Say the rhyme and point: who does it end on?"
-  },
-  "G1-003": {
-    "title": "What Is It? Riddles (Finnish)",
-    "instruction": "Read the riddle and find its picture."
-  },
-  "G1-004": {
-    "title": "Reading Bingo: Here and There (Finnish)",
-    "instruction": "Play reading bingo and write what you read."
-  },
-  "G1-005": {
-    "title": "Tuli, Tuuli, Tulli: Listen for the Length (Finnish)",
-    "instruction": "Choose the word that fits the picture and write it."
-  },
-  "G1-006": {
-    "title": "A Card for a Friend and for a Feast (Finnish)",
-    "instruction": "Choose a greeting and finish the card."
-  },
-  "G1-007": {
-    "title": "The Spring Party: We Plan a Performance (Finnish)",
-    "instruction": "Put the steps in order and think what you need."
-  },
-  "G1-008": {
-    "title": "Lu-ke-a: A Syllable Border Between Vowels (Finnish)",
-    "instruction": "Draw the syllable lines and count the syllables."
   },
   "G3-013": {
     "title": "Common noun or proper noun? (Finnish)",
@@ -14214,6 +14214,10 @@
     "title": "Write a Spell: Alliteration, Repetition and Beat",
     "instruction": "Read the old spell and write your own."
   },
+  "G3-047": {
+    "title": "True or Not? Check the Claim",
+    "instruction": "Read the text and check the claims against it."
+  },
   "G3-020": {
     "title": "Whose Picture, Whose Text? Ask First",
     "instruction": "Read the situations and decide what you have to do."
@@ -14221,10 +14225,6 @@
   "G3-045": {
     "title": "Finnish and Estonian: Related Languages",
     "instruction": "Compare the Estonian and Finnish words."
-  },
-  "G3-047": {
-    "title": "True or Not? Check the Claim",
-    "instruction": "Read the text and check the claims against it."
   },
   "G2-045": {
     "title": "The Year of the Moose (Finnish)",
@@ -14237,26 +14237,6 @@
   "G2-047": {
     "title": "Perch, Pike and Vendace: Fish from Lake to Plate (Finnish)",
     "instruction": "Which fish is it? Match. Write the letters. Number the way of the fish."
-  },
-  "G2-124": {
-    "title": "A good question: how can we know? (Finnish)",
-    "instruction": "Do I measure, ask or think it over? Tick. Write two answers."
-  },
-  "G2-125": {
-    "title": "Promise and trust (Finnish)",
-    "instruction": "What can you do? Tick. Which promise is not good? Circle. Write."
-  },
-  "G2-126": {
-    "title": "Christening, confirmation, wedding and funeral (Finnish)",
-    "instruction": "Which feast? Match. With or without the church? Tick."
-  },
-  "G2-127": {
-    "title": "Finnish and Swedish: two national languages (Finnish)",
-    "instruction": "Which language? Tick. Write the word in Finnish."
-  },
-  "K-172": {
-    "title": "My Sleep and Move Week (Finnish)",
-    "instruction": "Colour the moon in the morning and the shoe in the afternoon. Colour the circle under a face."
   },
   "G3-048": {
     "title": "My Herbarium: Collect, Press and Name",
@@ -14286,6 +14266,26 @@
     "title": "Weather or climate? What has already changed in Finland",
     "instruction": "Sort weather and climate. Read the graph."
   },
+  "K-172": {
+    "title": "My Sleep and Move Week (Finnish)",
+    "instruction": "Colour the moon in the morning and the shoe in the afternoon. Colour the circle under a face."
+  },
+  "G2-124": {
+    "title": "A good question: how can we know? (Finnish)",
+    "instruction": "Do I measure, ask or think it over? Tick. Write two answers."
+  },
+  "G2-125": {
+    "title": "Promise and trust (Finnish)",
+    "instruction": "What can you do? Tick. Which promise is not good? Circle. Write."
+  },
+  "G2-126": {
+    "title": "Christening, confirmation, wedding and funeral (Finnish)",
+    "instruction": "Which feast? Match. With or without the church? Tick."
+  },
+  "G2-127": {
+    "title": "Finnish and Swedish: two national languages (Finnish)",
+    "instruction": "Which language? Tick. Write the word in Finnish."
+  },
   "G3-188": {
     "title": "Rock Painting: Elk, Boat and Human",
     "instruction": "Find six pictures. Do you see it or suppose it? Tick."
@@ -14309,5 +14309,45 @@
   "G3-193": {
     "title": "An Agreement: We Write It Together",
     "instruction": "Which part of the agreement is missing? Tick and write it."
+  },
+  "G1-041": {
+    "title": "Key With Me: When I Come Home Alone (Finnish)",
+    "instruction": "Write 1 to 5. By yourself or with a grown-up? Check. Write the name of a grown-up."
+  },
+  "G1-042": {
+    "title": "A Frosty Day: I Dress in Layers (Finnish)",
+    "instruction": "Who wears it? Check. Which layer is it? Check."
+  },
+  "G1-043": {
+    "title": "Rights of the Child: What Belongs to Everyone? (Finnish)",
+    "instruction": "Which right is it? Draw a line. Is it a right or a wish? Check."
+  },
+  "G1-044": {
+    "title": "Independence Day, December 6: Finland Has a Birthday (Finnish)",
+    "instruction": "What happens first? Write 1 to 4. Read and check the box."
+  },
+  "G1-045": {
+    "title": "Who Am I? (Finnish)",
+    "instruction": "Write about yourself. What is the same for your partner? Draw."
+  },
+  "G1-046": {
+    "title": "Church, Bell Tower and Churchyard (Finnish)",
+    "instruction": "Find six things. Write the letter. What is it for? Draw a line."
+  },
+  "G1-047": {
+    "title": "Laskiainen: To the Hill and Back for a Bun (Finnish)",
+    "instruction": "Read. Draw a line. Count the paper clips. Check the rules."
+  },
+  "K-173": {
+    "title": "A Visit Close By (Finnish)",
+    "instruction": "Draw a line: how do we behave there? Color a circle on your walk when you see the thing."
+  },
+  "K-174": {
+    "title": "The News of the Week (Finnish)",
+    "instruction": "Color one circle. Draw the news. Tell an adult what happened and where."
+  },
+  "K-175": {
+    "title": "True, a Tale, or an Ad? (Finnish)",
+    "instruction": "True, a tale, or an ad? Color the right circle."
   }
 }

@@ -3544,6 +3544,46 @@
     }
    ],
    "why": "The child draws what it remembers of kindergarten, leaves its handprint and tells an adult, who writes down its words. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "BG.10.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The letters of one’s own name are found on a keyboard and the name is typed. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "BG.6.6.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A finger rhyme is said, one finger at a time is moved and the five fingers are named. A goal marked as prepared comes later or asks for more than this page."
+  },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "BG.10.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child decides whether a picture, a video or an advertisement shows something true or made up, and knows whom to ask."
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "BG.3.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "BG.2.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A picture diary of sleep, moving and how the day felt is kept for a week and one thing that does good is found. A goal marked as prepared comes later or asks for more than this page."
   }
  }
 }

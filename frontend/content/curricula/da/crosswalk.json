@@ -1941,6 +1941,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:missing-number-anywhere": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2180,6 +2190,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "MAT.3.K2",
+     "rel": "prepares",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2261,6 +2281,16 @@
    "by": "authored"
   },
   "2:read-jugs": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:litre-and-decilitre": {
    "rows": [
     {
      "id": "MAT.3.K3",
@@ -2708,6 +2738,16 @@
    ],
    "by": "authored"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "MAT.3.K3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:liquid-volume-or-weight": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2762,6 +2802,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "3:tenths-and-decimals": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for decimal numbers in the first classes",
    "by": "authored"
   },
   "3:comma-notation-money-length": {
@@ -3397,6 +3441,16 @@
    ],
    "by": "authored"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "BH.0.K1",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
+   "by": "authored"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -3481,6 +3535,16 @@
   },
   "K:write-my-name": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "BH.0.O1",
+     "rel": "prepares",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:count-syllables": {
@@ -4168,6 +4232,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:is-it-true-in-media": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for what is true in pictures, videos and advertisements",
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4311,12 +4379,24 @@
    ],
    "by": "authored"
   },
+  "1:counting-out-rhymes": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for counting-out rhymes said by heart",
+   "by": "authored"
+  },
+  "1:riddles": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for riddles",
+   "by": "authored"
+  },
   "1:pictures-numbers-letters": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:letter-sound-intro": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
    "by": "authored"
   },
   "1:sit-and-hold-the-pencil": {
@@ -4426,6 +4506,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "authored"
   },
   "1:syllable-vowel": {
@@ -4740,6 +4824,16 @@
    "none": "no goal of this curriculum for these grades names the library",
    "by": "authored"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:my-reading-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4827,6 +4921,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "authored"
   },
   "1:long-a-ai-ay": {
@@ -5028,6 +5126,31 @@
   },
   "1:list-and-note": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:greeting-card": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:keyboard-writing": {
@@ -5446,6 +5569,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:syllable-rules": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the three rules by which Finnish words are divided into syllables",
+   "by": "authored"
+  },
+  "2:word-monsters": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for very long Finnish compound words read and built part by part",
+   "by": "authored"
+  },
+  "2:nk-to-ng": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "authored"
+  },
+  "2:vowel-harmony": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5460,6 +5599,10 @@
   },
   "2:practise-learning-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:typing-fluency": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for typing on a keyboard in these classes",
    "by": "authored"
   },
   "2:dictation": {
@@ -5863,6 +6006,46 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "BIL.3.K1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "DAN.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "DAN.2.K1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:present-with-cue-cards": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5885,6 +6068,10 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "authored"
+  },
+  "2:languages-around-us": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the other languages spoken in the neighbourhood",
    "by": "authored"
   },
   "2:everyday-and-school-language": {
@@ -5939,6 +6126,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DAN.2.O2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:two-versions-of-a-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5965,6 +6167,10 @@
   },
   "2:rhyme-repeat-and-beat": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tongue-twisters": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for play with the sounds of words as in tongue twisters in the second class",
    "by": "authored"
   },
   "2:how-poems-look": {
@@ -6031,6 +6237,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:short-message": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:write-an-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6089,6 +6305,10 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ia-or-ija": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the Finnish spelling of -ija and -ia",
    "by": "authored"
   },
   "3:frequent-words-by-heart": {
@@ -6169,6 +6389,10 @@
   },
   "3:compound-nouns-and-linking-letters": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
    "by": "authored"
   },
   "3:words-that-sound-alike": {
@@ -6332,6 +6556,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "DAN.4.K3",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:folk-tale-features": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6434,6 +6668,10 @@
   },
   "3:du-or-sie": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the comparison of Finnish with Estonian and its other related languages",
    "by": "authored"
   },
   "3:compare-languages": {
@@ -6554,6 +6792,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "DAN.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:author-view-and-my-view": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6586,6 +6834,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:numerals": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for number words as a word class, or for the form a noun takes after a number",
+   "by": "authored"
+  },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6602,8 +6854,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:common-and-proper-nouns": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the two kinds of noun",
+   "by": "authored"
+  },
   "3:noun-four-forms": {
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "authored"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "authored"
   },
   "3:diminutives-etje-pje-kje": {
@@ -6888,6 +7148,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for permission to use the work of other people",
+   "by": "authored"
+  },
   "3:write-a-letter-or-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6964,6 +7228,16 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
@@ -8401,6 +8675,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -8641,6 +8925,26 @@
      "rel": "teaches",
      "grade": "1-2"
     },
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "NT.2.K3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:bog-life": {
+   "rows": [
     {
      "id": "NT.2.K3",
      "rel": "teaches",
@@ -8960,6 +9264,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "NT.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9049,6 +9363,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "NT.4.K4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:weather-problem": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -9119,6 +9443,16 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:herbarium": {
+   "rows": [
+    {
+     "id": "NT.4.K1",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-types": {
@@ -9209,6 +9543,16 @@
   },
   "3:five-large-predators": {
    "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "authored"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "NT.4.K4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:species-that-came-back": {
@@ -9473,8 +9817,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "NT.4.K2",
+     "rel": "prepares",
+     "grade": "3-4"
+    },
+    {
+     "id": "NT.4.K4",
+     "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rocks": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for rocks and their minerals",
    "by": "authored"
   },
   "3:use-save-resources": {
@@ -9486,6 +9849,16 @@
     {
      "id": "NT.4.K3",
      "rel": "prepares",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "NT.4.K3",
+     "rel": "teaches",
      "grade": "3-4"
     }
    ],
@@ -10457,6 +10830,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:two-national-languages": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "authored"
+  },
   "2:nordic-neighbours": {
    "rows": [
     {
@@ -10692,6 +11069,20 @@
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the freedom to believe or not to believe",
    "by": "authored"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "DAN.2.K4",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:promise-and-trust": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for promises and trust",
+   "by": "authored"
+  },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "authored"
@@ -10784,6 +11175,10 @@
   },
   "2:golden-rule": {
    "none": "religion is a subject of its own and is not among the documents registered here",
+   "by": "authored"
+  },
+  "2:feasts-of-life": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the feasts of a human life in the second class",
    "by": "authored"
   },
   "2:when-someone-has-died": {
@@ -11149,8 +11544,22 @@
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art, traffic) asks for the Norwegian constitution of 1814",
    "by": "authored"
   },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "HIS.4.K1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:deciding-together": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-an-agreement": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for a written agreement",
    "by": "authored"
   },
   "3:workers-specialize": {
@@ -11472,8 +11881,22 @@
    "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the Capetian and Valois kings, a part of the history of the kings of France; where this curriculum names such things, it names those of its own country or region",
    "by": "authored"
   },
+  "3:mikael-agricola": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for Mikael Agricola and the first books in Finnish",
+   "by": "authored"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "HIS.4.K2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "3:runes-younger-futhark": {
@@ -11626,6 +12049,10 @@
    "none": "religion is a subject of its own with a plan of its own, and that plan is not among the documents registered here",
    "by": "authored"
   },
+  "3:three-religions-together": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for Judaism, Christianity and Islam",
+   "by": "authored"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -11680,6 +12107,10 @@
      "grade": "3-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:claim-and-reason": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for the difference between a claim and its reason",
    "by": "authored"
   },
   "3:grain-to-bread": {
@@ -11784,6 +12215,16 @@
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "BH.0.K5",
+     "rel": "teaches",
+     "grade": "0"
+    }
+   ],
    "by": "authored"
   },
   "K:move-in-all-weathers": {
@@ -13031,6 +13472,16 @@
    "none": "Decoding with a key is a puzzle with no goal.",
    "by": "authored"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "DAN.2.K2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:picture-sudoku": {
    "none": "Picture sudoku is a logic puzzle with no goal.",
    "by": "authored"
@@ -13087,6 +13538,10 @@
   },
   "3:program-a-sequence": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:block-program-repeat": {
+   "none": "no Danish Common Goal registered here (Danish, mathematics, nature and technology, history, health, art) asks for programs with a repeat; programming is not part of the documents registered here for these classes",
    "by": "authored"
   },
   "K:if-i-choose-this": {

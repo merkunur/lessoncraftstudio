@@ -2106,6 +2106,21 @@
    "none": "the point names no standard of these documents (\"DE MA.1-2.2.8.1\")",
    "by": "code"
   },
+  "2:choose-the-operation": {
+   "rows": [
+    {
+     "id": "2.OA.A.1",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "3.OA.A.3",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:missing-number-anywhere": {
    "rows": [
     {
@@ -2395,6 +2410,16 @@
    "none": "the point names no standard of these documents (\"DE M.1.2.s1\")",
    "by": "code"
   },
+  "2:tables-1-to-5-and-10-mixed": {
+   "rows": [
+    {
+     "id": "3.OA.C.7",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "2:shopping-money": {
    "rows": [
     {
@@ -2509,6 +2534,16 @@
      "id": "4.MD.A.1",
      "rel": "prepares",
      "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "2:litre-and-decilitre": {
+   "rows": [
+    {
+     "id": "3.MD.A.2",
+     "rel": "prepares",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -3043,6 +3078,16 @@
    ],
    "by": "review"
   },
+  "3:temperatures-below-zero": {
+   "rows": [
+    {
+     "id": "3-ESS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:liquid-volume-or-weight": {
    "rows": [
     {
@@ -3110,6 +3155,21 @@
     },
     {
      "id": "4.MD.A.1",
+     "rel": "prepares",
+     "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:tenths-and-decimals": {
+   "rows": [
+    {
+     "id": "4.NF.C.6",
+     "rel": "prepares",
+     "grade": "4"
+    },
+    {
+     "id": "4.NF.C.7",
      "rel": "prepares",
      "grade": "4"
     }
@@ -3904,6 +3964,16 @@
    ],
    "by": "review"
   },
+  "K:finger-rhymes": {
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches",
+     "grade": "P"
+    }
+   ],
+   "by": "review"
+  },
   "K:one-rhyme-two-ways": {
    "rows": [
     {
@@ -4020,6 +4090,21 @@
    ],
    "by": "review",
    "noneSchool": "Writing one's own name is a goal of the Head Start ELOF (P-LIT 6); the Common Core names no standard for it (L.K.1.a prints letters)."
+  },
+  "K:type-my-name": {
+   "rows": [
+    {
+     "id": "P-LIT 3",
+     "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "W.K.6",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:count-syllables": {
    "rows": [
@@ -5198,6 +5283,16 @@
    "none": "the point names no standard of these documents (\"READINESS:fact-book-or-story-book\")",
    "by": "code"
   },
+  "K:is-it-true-in-media": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "prepares",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:fact-text-main-topic": {
    "rows": [
     {
@@ -5473,6 +5568,20 @@
    ],
    "by": "code"
   },
+  "1:counting-out-rhymes": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for counting-out rhymes said by heart",
+   "by": "review"
+  },
+  "1:riddles": {
+   "rows": [
+    {
+     "id": "L.1.5.b",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:pictures-numbers-letters": {
    "none": "the point names no standard of these documents (\"DE DE.1-2.3.1.2\")",
    "by": "code"
@@ -5486,6 +5595,10 @@
     }
    ],
    "by": "code"
+  },
+  "1:front-or-back-vowel": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the pairs a/ä, o/ö and u/y of Finnish: which vowel is heard and written there is a rule of the Finnish language",
+   "by": "review"
   },
   "1:sit-and-hold-the-pencil": {
    "none": "the point names no standard of these documents (\"DE D1/2.3.1.5 / D.2.1.s1 / DE.1-2.2.1.2\")",
@@ -5646,6 +5759,10 @@
      "grade": "K"
     }
    ],
+   "by": "review"
+  },
+  "1:vowels-in-two-syllables": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the syllable border between two vowels of a Finnish word (lu-ke-a, koi-ra)",
    "by": "review"
   },
   "1:syllable-vowel": {
@@ -6059,6 +6176,16 @@
    "none": "no goal of this curriculum for these grades names the library",
    "by": "review"
   },
+  "1:reading-bingo": {
+   "rows": [
+    {
+     "id": "RL.1.10",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:my-reading-story": {
    "none": "the point names no standard of these documents (\"DE D1/2.2.1.1\")",
    "by": "code"
@@ -6193,6 +6320,10 @@
   },
   "1:first-double-consonants": {
    "none": "a point of Norwegian spelling: the double consonant after a short vowel",
+   "by": "review"
+  },
+  "1:tuli-tuuli-tulli": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli",
    "by": "review"
   },
   "1:long-a-ai-ay": {
@@ -6572,6 +6703,20 @@
   "1:list-and-note": {
    "none": "the point names no standard of these documents (\"READINESS:list-and-note\")",
    "by": "code"
+  },
+  "1:greeting-card": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for cards or letters in first grade; its writing standards are opinions, explanations and stories",
+   "by": "review"
+  },
+  "1:spring-party-programme": {
+   "rows": [
+    {
+     "id": "SL.1.1",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:keyboard-writing": {
    "none": "the point names no standard of these documents (\"READINESS:keyboard-writing\")",
@@ -7168,6 +7313,22 @@
    "none": "the point names no standard of these documents (\"READINESS:dictation-vowel-length\")",
    "by": "code"
   },
+  "2:syllable-rules": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the three rules by which Finnish words are divided into syllables",
+   "by": "review"
+  },
+  "2:word-monsters": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for very long Finnish compound words read and built part by part",
+   "by": "review"
+  },
+  "2:nk-to-ng": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the change of nk to ng when a Finnish word is inflected (kenkä, kengät)",
+   "by": "review"
+  },
+  "2:vowel-harmony": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the vowel harmony of Finnish endings (talossa, kylässä)",
+   "by": "review"
+  },
   "2:lengthen-to-spell": {
    "none": "the point names no standard of these documents (\"READINESS:lengthen-to-spell\")",
    "by": "code"
@@ -7183,6 +7344,16 @@
   "2:practise-learning-words": {
    "none": "the point names no standard of these documents (\"DE D1/2.4.4.1 / DE.1-2.2.6.1 / DE.1-2.2.6.2\")",
    "by": "code"
+  },
+  "2:typing-fluency": {
+   "rows": [
+    {
+     "id": "W.2.6",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:dictation": {
    "rows": [
@@ -7777,6 +7948,46 @@
    "none": "the point names no standard of these documents (\"READINESS:animal-poster\")",
    "by": "code"
   },
+  "2:digital-story": {
+   "rows": [
+    {
+     "id": "W.2.6",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SL.2.5",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:talk-about-a-film": {
+   "rows": [
+    {
+     "id": "SL.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "RL.2.9",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:game-rules": {
+   "rows": [
+    {
+     "id": "W.2.2",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:present-with-cue-cards": {
    "none": "the point names no standard of these documents (\"READINESS:present-with-cue-cards\")",
    "by": "code"
@@ -7805,6 +8016,10 @@
   },
   "2:dialects-ikke": {
    "none": "about the dialects of Norway and the two written forms of Norwegian; no other language is met",
+   "by": "review"
+  },
+  "2:languages-around-us": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the other languages spoken in the neighbourhood",
    "by": "review"
   },
   "2:everyday-and-school-language": {
@@ -7912,6 +8127,21 @@
    "none": "the point names no standard of these documents (\"DE D1/2.1.5.1 / .2 / .4\")",
    "by": "code"
   },
+  "2:write-short-fairy-tale": {
+   "rows": [
+    {
+     "id": "W.2.3",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "RL.2.5",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:two-versions-of-a-tale": {
    "rows": [
     {
@@ -7947,6 +8177,16 @@
     {
      "id": "RL.2.4",
      "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:tongue-twisters": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "prepares",
      "grade": "2"
     }
    ],
@@ -8080,6 +8320,10 @@
    ],
    "by": "code"
   },
+  "2:short-message": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for messages or letters in second grade; its writing standards are opinions, explanations and stories",
+   "by": "review"
+  },
   "2:write-an-invitation": {
    "none": "the point names no standard of these documents (\"READINESS:write-an-invitation\")",
    "by": "code"
@@ -8191,6 +8435,10 @@
   "3:spell-common-words": {
    "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
    "by": "code"
+  },
+  "3:ia-or-ija": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the Finnish spelling of -ija and -ia",
+   "by": "review"
   },
   "3:frequent-words-by-heart": {
    "none": "the point names no standard of these documents (\"DE DE.3.2.6\")",
@@ -8304,6 +8552,10 @@
   "3:compound-nouns-and-linking-letters": {
    "none": "the point names no standard of these documents (\"DE D3/4.4.3.4 / DE.3.5.6.1 / D3/4.4.4.d.1\")",
    "by": "code"
+  },
+  "3:hyphen-in-compounds": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the hyphen between two equal vowels in a Finnish compound word (linja-auto)",
+   "by": "review"
   },
   "3:words-that-sound-alike": {
    "none": "the point names no standard of these documents (\"READINESS:words-that-sound-alike\")",
@@ -8548,6 +8800,16 @@
    ],
    "by": "review"
   },
+  "3:kalevala-tales": {
+   "rows": [
+    {
+     "id": "RL.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:folk-tale-features": {
    "none": "the point names no standard of these documents (\"READINESS:folk-tale-features\")",
    "by": "code"
@@ -8692,6 +8954,10 @@
   "3:du-or-sie": {
    "none": "the point names no standard of these documents (\"READINESS:du-or-sie\")",
    "by": "code"
+  },
+  "3:finnish-and-its-relatives": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the comparison of Finnish with Estonian and its other related languages",
+   "by": "review"
   },
   "3:compare-languages": {
    "none": "the point names no standard of these documents (\"DE:compare-languages\")",
@@ -8882,6 +9148,16 @@
    "none": "the point names no standard of these documents (\"READINESS:who-wrote-it-and-why\")",
    "by": "code"
   },
+  "3:check-a-claim": {
+   "rows": [
+    {
+     "id": "RI.3.1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:author-view-and-my-view": {
    "rows": [
     {
@@ -8955,6 +9231,16 @@
    ],
    "by": "code"
   },
+  "3:numerals": {
+   "rows": [
+    {
+     "id": "2.NBT.A.3",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "3:parts-of-speech": {
    "rows": [
     {
@@ -8995,8 +9281,27 @@
    ],
    "by": "code"
   },
+  "3:common-and-proper-nouns": {
+   "rows": [
+    {
+     "id": "L.1.1.b",
+     "rel": "extends",
+     "grade": "1"
+    },
+    {
+     "id": "L.2.2.a",
+     "rel": "extends",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "3:noun-four-forms": {
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the four forms of the Norwegian noun, a point of Norwegian grammar",
+   "by": "review"
+  },
+  "3:what-the-ending-tells": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the Finnish case endings that tell where, from where and where to; other languages here say it with prepositions",
    "by": "review"
   },
   "3:diminutives-etje-pje-kje": {
@@ -9496,6 +9801,16 @@
    ],
    "by": "review"
   },
+  "3:ask-permission-and-name-the-maker": {
+   "rows": [
+    {
+     "id": "W.3.8",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:write-a-letter-or-invitation": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-letter-or-invitation\")",
    "by": "code"
@@ -9618,6 +9933,21 @@
   "3:write-a-poem": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-poem\")",
    "by": "code"
+  },
+  "3:write-a-spell": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "extends",
+     "grade": "2"
+    },
+    {
+     "id": "RL.3.5",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:prepare-reading-aloud": {
    "rows": [
@@ -11642,6 +11972,16 @@
    ],
    "by": "code"
   },
+  "2:fish-of-the-lake": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:rocky-shore": {
    "rows": [
     {
@@ -11929,6 +12269,26 @@
     {
      "id": "2-LS4-1",
      "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:moose-year": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "prepares",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:bog-life": {
+   "rows": [
+    {
+     "id": "2-LS4-1",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -12302,6 +12662,16 @@
    "none": "the point names no standard of these documents (\"READINESS:life-by-the-sea\")",
    "by": "code"
   },
+  "3:baltic-sea-care": {
+   "rows": [
+    {
+     "id": "5-ESS3-1",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
   "3:the-eye": {
    "none": "the point names no standard of these documents (\"READINESS:the-eye\")",
    "by": "code"
@@ -12415,6 +12785,21 @@
    ],
    "by": "code"
   },
+  "3:climate-is-changing": {
+   "rows": [
+    {
+     "id": "3-ESS2-2",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "3-ESS2-1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:weather-problem": {
    "rows": [
     {
@@ -12499,6 +12884,10 @@
   "3:identify-meadow-plants": {
    "none": "the point names no standard of these documents (\"DE SU.3.3.3.2\")",
    "by": "code"
+  },
+  "3:herbarium": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for a plant collection, or the parts of a plant in the third class",
+   "by": "review"
   },
   "3:grain-types": {
    "none": "the point names no standard of these documents (\"READINESS:grain-types\")",
@@ -12647,6 +13036,16 @@
   },
   "3:five-large-predators": {
    "none": "the five large predators of Sweden: no goal of this curriculum for these grades asks for the animals of another country",
+   "by": "review"
+  },
+  "3:saimaa-ringed-seal": {
+   "rows": [
+    {
+     "id": "3-LS4-4",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
    "by": "review"
   },
   "3:species-that-came-back": {
@@ -12988,6 +13387,16 @@
    "none": "NGSS sets the Earth-Sun-Moon orbit model in middle school (MS-ESS1-1).",
    "by": "review"
   },
+  "3:why-the-seasons-change": {
+   "rows": [
+    {
+     "id": "5-ESS1-2",
+     "rel": "prepares",
+     "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
   "3:slow-fast-earth-changes": {
    "rows": [
     {
@@ -12999,6 +13408,16 @@
      "id": "4-ESS2-1",
      "rel": "teaches",
      "grade": "4"
+    }
+   ],
+   "by": "review"
+  },
+  "3:finnish-rocks": {
+   "rows": [
+    {
+     "id": "2-PS1-1",
+     "rel": "extends",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -13019,6 +13438,16 @@
      "id": "5-ESS3-1",
      "rel": "prepares",
      "grade": "5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:uses-of-the-forest": {
+   "rows": [
+    {
+     "id": "D2.Eco.3.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
     }
    ],
    "by": "review"
@@ -14701,6 +15130,10 @@
    "none": "the point names no standard of these documents (\"READINESS:sweden-nordic-map\")",
    "by": "code"
   },
+  "2:two-national-languages": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Finnish and Swedish as the two national languages of Finland",
+   "by": "review"
+  },
   "2:nordic-neighbours": {
    "rows": [
     {
@@ -15089,6 +15522,31 @@
    ],
    "by": "review"
   },
+  "2:good-question": {
+   "rows": [
+    {
+     "id": "SL.2.1.b",
+     "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "D2.Civ.10.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:promise-and-trust": {
+   "rows": [
+    {
+     "id": "D2.Civ.7.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:five-national-minorities": {
    "none": "the national minorities of Sweden: no goal of the documents registered here names national minorities",
    "by": "review"
@@ -15258,6 +15716,10 @@
      "grade": "P-2"
     }
    ],
+   "by": "review"
+  },
+  "2:feasts-of-life": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the feasts of a human life in the second class",
    "by": "review"
   },
   "2:when-someone-has-died": {
@@ -15908,11 +16370,31 @@
    ],
    "by": "review"
   },
+  "3:finland-becomes-independent": {
+   "rows": [
+    {
+     "id": "D2.His.1.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:deciding-together": {
    "rows": [
     {
      "id": "D2.Civ.9.3-5",
      "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:make-an-agreement": {
+   "rows": [
+    {
+     "id": "D2.Civ.9.3-5",
+     "rel": "prepares",
      "grade": "3-5"
     }
    ],
@@ -16417,9 +16899,28 @@
    ],
    "by": "review"
   },
+  "3:mikael-agricola": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Mikael Agricola and the first books in Finnish",
+   "by": "review"
+  },
   "3:bronze-age-rock-carvings": {
    "none": "the point names no standard of these documents (\"READINESS:bronze-age-rock-carvings\")",
    "by": "code"
+  },
+  "3:finnish-rock-paintings": {
+   "rows": [
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    },
+    {
+     "id": "D2.His.9.3-5",
+     "rel": "prepares",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:runes-younger-futhark": {
    "none": "the point names no standard of these documents (\"READINESS:runes-younger-futhark\")",
@@ -16612,6 +17113,10 @@
    "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for the holy buildings, books and leaders of the religions",
    "by": "review"
   },
+  "3:three-religions-together": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for Judaism, Christianity and Islam",
+   "by": "review"
+  },
   "3:good-samaritan": {
    "rows": [
     {
@@ -16679,6 +17184,21 @@
     },
     {
      "id": "SL.3.1",
+     "rel": "prepares",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:claim-and-reason": {
+   "rows": [
+    {
+     "id": "RI.3.8",
+     "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "W.3.1.b",
      "rel": "prepares",
      "grade": "3"
     }
@@ -16841,6 +17361,21 @@
     },
     {
      "id": "NHES.7.2.1",
+     "rel": "prepares",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:sleep-and-move-week": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    },
+    {
+     "id": "NHES.1.2.5",
      "rel": "prepares",
      "grade": "P-2"
     }
@@ -19061,6 +19596,16 @@
    "none": "the point names no standard of these documents (\"READINESS:logic\")",
    "by": "code"
   },
+  "1:step-by-step-instructions": {
+   "rows": [
+    {
+     "id": "W.1.7",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:picture-sudoku": {
    "none": "the point names no standard of these documents (\"READINESS:logic\")",
    "by": "code"
@@ -19111,6 +19656,10 @@
   "3:program-a-sequence": {
    "none": "the point names no standard of these documents (\"DE SU.5.1.k4\")",
    "by": "code"
+  },
+  "3:block-program-repeat": {
+   "none": "no standard of the Common Core, the NGSS, the C3 framework, the health standards or Head Start asks for programs with a repeat; programming is not part of the documents registered here for these classes",
+   "by": "review"
   },
   "K:if-i-choose-this": {
    "rows": [

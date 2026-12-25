@@ -5030,5 +5030,230 @@
   "K-631": {
     "title": "{U}: Lue ja juttele",
     "instruction": "Lue kirja uudelleen. Juttele siitä sitten aikuisen kanssa."
+  },
+  "G1-185": {
+    "title": "Anna tarkka ohje, testaa ja korjaa",
+    "instruction": "Piirrä ohjeen mukaan. Etsi sitten ohje, joka on väärin.",
+    "printTitle": "Anna tarkka ohje, testaa ja korjaa"
+  },
+  "G1-671": {
+    "title": "Kaupassa: maksa ja laske vaihtoraha 20 euroon asti",
+    "instruction": "Osta kaksi tavaraa. Laske hinta ja vaihtoraha.",
+    "printTitle": "Kaupassa: maksa ja laske vaihtoraha 20 euroon asti"
+  },
+  "G1-673": {
+    "title": "Nolla laskussa",
+    "instruction": "Kirjoita puuttuva luku ja valitse tarinaan sopiva lasku.",
+    "printTitle": "Nolla laskussa"
+  },
+  "G1-674": {
+    "title": "Miten sinä laskit 7 + 8? Vertaa tapoja",
+    "instruction": "Laske sama lasku kahdella tavalla ja valitse kätevin.",
+    "printTitle": "Miten sinä laskit 7 + 8? Vertaa tapoja"
+  },
+  "G1-677": {
+    "title": "Erotus: laske eteenpäin",
+    "instruction": "Hyppää ensin kymmeneen ja siitä perille.",
+    "printTitle": "Erotus: laske eteenpäin"
+  },
+  "G1-909": {
+    "title": "Metri ja senttimetri",
+    "instruction": "Mikä mitta voi olla totta? Arvioi ja mittaa sitten itse.",
+    "printTitle": "Metri ja senttimetri"
+  },
+  "G1-910": {
+    "title": "Senttimetri: mittaa ja piirrä viivaimella",
+    "instruction": "Mittaa janat omalla viivaimella. Piirrä sitten uusia.",
+    "printTitle": "Senttimetri: mittaa ja piirrä viivaimella"
+  },
+  "G1-911": {
+    "title": "Painavampi, kevyempi vai yhtä painava?",
+    "instruction": "Katso kaksi vaakaa. Päättele kolmen esineen järjestys.",
+    "printTitle": "Painavampi, kevyempi vai yhtä painava?"
+  },
+  "G1-912": {
+    "title": "Eurot: kolikot ja setelit",
+    "instruction": "Näytä sama summa kahdella tavalla ja vertaa kukkaroita.",
+    "printTitle": "Eurot: kolikot ja setelit"
+  },
+  "G1-914": {
+    "title": "Kuutio, suorakulmainen särmiö, pallo, lieriö ja kartio",
+    "instruction": "Vieriikö kappale? Voiko sen päälle rakentaa? Kokeile.",
+    "printTitle": "Kuutio, suorakulmainen särmiö, pallo, lieriö ja kartio"
+  },
+  "G1-916": {
+    "title": "Rakenna kuutioista mallin mukaan",
+    "instruction": "Rakenna pohjapiirroksen mukaan. Kirjoita kuutioiden määrä.",
+    "printTitle": "Rakenna kuutioista mallin mukaan"
+  },
+  "G1-920": {
+    "title": "Ohjaa robotti: eteen, käänny oikealle, käänny vasemmalle",
+    "instruction": "Yksi komento puuttuu. Ympyröi oikea komento.",
+    "printTitle": "Ohjaa robotti: eteen, käänny oikealle, käänny vasemmalle"
+  },
+  "G1-988": {
+    "title": "Numerot 0–9 ruutuvihkoon",
+    "instruction": "Täydennä numerot, kopioi laskut ja laske kuvat.",
+    "printTitle": "Numerot 0–9 ruutuvihkoon"
+  },
+  "G1-989": {
+    "title": "Missä se on? Edessä, takana, vasemmalla, oikealla",
+    "instruction": "Katso hyllyä. Ympyröi oikeat sanat ja kirjoita tavaran nimi.",
+    "printTitle": "Missä se on? Edessä, takana, vasemmalla, oikealla"
+  },
+  "G2-002": {
+    "title": "Sanallinen tehtävä: arvaa, kokeile ja korjaa",
+    "instruction": "Arvaa, kokeile ja korjaa, kunnes se sopii. Rivejä voi jäädä tyhjäksi.",
+    "printTitle": "Sanallinen tehtävä: arvaa, kokeile ja korjaa"
+  },
+  "G2-943": {
+    "title": "Pipot ja kintaat: löydä kaikki tavat",
+    "instruction": "Täydennä taulukko. Etsi kaikki parit ja se, joka puuttuu.",
+    "printTitle": "Pipot ja kintaat: löydä kaikki tavat"
+  },
+  "G2-961": {
+    "title": "Mitä voit laskea? Keksi oma sanallinen tehtävä",
+    "instruction": "Lue tilanne. Keksi kysymys, laske ja vastaa.",
+    "printTitle": "Mitä voit laskea? Keksi oma sanallinen tehtävä"
+  },
+  "G3-006": {
+    "title": "Sanalliset tehtävät: valitse sopiva strategia",
+    "instruction": "Valitse itse sopiva strategia ja ratkaise tehtävä.",
+    "printTitle": "Sanalliset tehtävät: valitse sopiva strategia"
+  },
+  "G3-007": {
+    "title": "Aina, joskus vai ei koskaan?",
+    "instruction": "Kirjoita esimerkki, joka sopii, ja esimerkki, joka ei sovi.",
+    "printTitle": "Aina, joskus vai ei koskaan?"
+  },
+  "G3-290": {
+    "title": "Keksi laskusta oma sanallinen tehtävä",
+    "instruction": "Kirjoita laskuun oma tarina ja vastaa kokonaisella lauseella.",
+    "printTitle": "Keksi laskusta oma sanallinen tehtävä"
+  },
+  "G3-646": {
+    "title": "Kaikki vaihtoehdot: taulukko ja puukaavio",
+    "instruction": "Tee kolmesta kortista kaikki kaksinumeroiset luvut.",
+    "printTitle": "Kaikki vaihtoehdot: taulukko ja puukaavio"
+  },
+  "K-087": {
+    "title": "Kokonainen ja puolikas",
+    "instruction": "Ympyröi puoliksi jaetut muodot. Väritä niistä toinen puolikas.",
+    "printTitle": "Kokonainen ja puolikas"
+  },
+  "K-088": {
+    "title": "Liiku ja laske",
+    "instruction": "Heitä noppaa. Tee liike ja kirjoita, montako kertaa.",
+    "printTitle": "Liiku ja laske"
+  },
+  "K-129": {
+    "title": "Nolla: ei yhtään",
+    "instruction": "Montako lautasella on? Ympyröi luku.",
+    "printTitle": "Nolla: ei yhtään"
+  },
+  "K-135": {
+    "title": "Tasapainovaaka",
+    "instruction": "Miten vaaka asettuu? Mieti ja ympyröi oikea vaaka.",
+    "printTitle": "Tasapainovaaka"
+  },
+  "K-137": {
+    "title": "Kalenteri: montako yötä vielä?",
+    "instruction": "Montako yötä vielä? Laske hypyt ja ympyröi luku.",
+    "printTitle": "Kalenteri: montako yötä vielä?"
+  },
+  "K-138": {
+    "title": "Kumpi kestää kauemmin?",
+    "instruction": "Katso kolmea kuvaa. Kuuntele kysymys ja ympyröi.",
+    "printTitle": "Kumpi kestää kauemmin?"
+  },
+  "K-139": {
+    "title": "Kauppaleikki: maksa tasan",
+    "instruction": "Laske kolikot ja setelit. Millä maksat tasan? Ympyröi.",
+    "printTitle": "Kauppaleikki: maksa tasan"
+  },
+  "K-153": {
+    "title": "Rakenna kuvan mukaan",
+    "instruction": "Rakenna samanlainen. Montako palikkaa tarvitset? Ympyröi luku.",
+    "printTitle": "Rakenna kuvan mukaan"
+  },
+  "K-154": {
+    "title": "Säännönmukainen jono luonnon tavaroista",
+    "instruction": "Etsi, mistä jono alkaa alusta. Jatka jonoa.",
+    "printTitle": "Säännönmukainen jono luonnon tavaroista"
+  },
+  "K-157": {
+    "title": "Montako meitä on tänään?",
+    "instruction": "Montako on poissa? Ympyröi luku. Väritä sitten oma ryhmä.",
+    "printTitle": "Montako meitä on tänään?"
+  },
+  "K-160": {
+    "title": "Pelilauta: eteenpäin ja taaksepäin",
+    "instruction": "Siirry eteenpäin tai taaksepäin. Ympyröi oikea ruutu.",
+    "printTitle": "Pelilauta: eteenpäin ja taaksepäin"
+  },
+  "K-161": {
+    "title": "Mikä muuttui? Ennen ja jälkeen",
+    "instruction": "Tuliko lisää vai otettiinko pois? Ympyröi, montako.",
+    "printTitle": "Mikä muuttui? Ennen ja jälkeen"
+  },
+  "K-168": {
+    "title": "Luvut ympärillämme: leikki, luonto, musiikki ja sadut",
+    "instruction": "Kuuntele kysymys. Laske kuvasta ja kirjoita luku.",
+    "printTitle": "Luvut ympärillämme: leikki, luonto, musiikki ja sadut"
+  },
+  "K-180": {
+    "title": "Montako jalanjälkeä? Arvioi ja mittaa",
+    "instruction": "Arvioi, montako mahtuu. Mittaa sitten itse.",
+    "printTitle": "Montako jalanjälkeä? Arvioi ja mittaa"
+  },
+  "K-181": {
+    "title": "Noppa ja viivat: mikä luku tuli useimmin?",
+    "instruction": "Vedä joka heitosta yksi viiva. Kuuntele sitten ja ympyröi.",
+    "printTitle": "Noppa ja viivat: mikä luku tuli useimmin?"
+  },
+  "K-727": {
+    "title": "Mihin mahtuu eniten?",
+    "instruction": "Laske mukit. Kuuntele kysymys ja ympyröi oikea astia.",
+    "printTitle": "Mihin mahtuu eniten?"
+  },
+  "K-768": {
+    "title": "Mikä katosi? Muistileikki",
+    "instruction": "Tavarat vaihtoivat paikkaa. Mikä katosi? Ympyröi se.",
+    "printTitle": "Mikä katosi? Muistileikki"
+  },
+  "K-821": {
+    "title": "Näytä ja kerro, miten ratkaisit",
+    "instruction": "Kuuntele tarina. Käytä nappeja tai piirrä palloja. Kirjoita luku.",
+    "printTitle": "Näytä ja kerro, miten ratkaisit"
+  },
+  "K-822": {
+    "title": "Leimaa kappaleella: mikä muoto tulee?",
+    "instruction": "Minkä esineen pohja jätti jäljen? Ympyröi esine.",
+    "printTitle": "Leimaa kappaleella: mikä muoto tulee?"
+  },
+  "K-823": {
+    "title": "Mitä löysimme eniten? Kuvadiagrammi",
+    "instruction": "Väritä yhtä monta ruutua kuin löytöjä. Kuuntele ja ympyröi.",
+    "printTitle": "Mitä löysimme eniten? Kuvadiagrammi"
+  },
+  "K-886": {
+    "title": "Aamu, päivä, ilta ja yö",
+    "instruction": "Aloita aamusta. Mitä tapahtuu ensin? Kirjoita 1, 2 ja 3.",
+    "printTitle": "Aamu, päivä, ilta ja yö"
+  },
+  "K-955": {
+    "title": "Missä numeroita on?",
+    "instruction": "Mitä numero kertoo? Kuuntele ja ympyröi oikea kuva.",
+    "printTitle": "Missä numeroita on?"
+  },
+  "K-956": {
+    "title": "Mittaa oikein palikoilla",
+    "instruction": "Montako palikkaa pitkä se on? Ympyröi luku.",
+    "printTitle": "Mittaa oikein palikoilla"
+  },
+  "K-958": {
+    "title": "Nuolireitti: anna ohje ja testaa se",
+    "instruction": "Yksi nuoli puuttuu. Ympyröi oikea nuoli.",
+    "printTitle": "Nuolireitti: anna ohje ja testaa se"
   }
 }

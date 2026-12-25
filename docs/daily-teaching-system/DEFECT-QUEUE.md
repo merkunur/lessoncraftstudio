@@ -52,3 +52,9 @@ One line per defect: language · page or picture · what is wrong · the correct
   in black and white: add the language to the tables in `lib/colour-art.js` and `FARM_LOCALES` in `image-cache/resolve.js`; the turtle under scales (G1-205,
   the bank is corrected); the weak pictures of the old list (all have new drawings): renew the pages that show the old one.
 - all five · `lib/locale-head.js`: no own head yet, the descriptions still say "free".
+- **Found by the Finnish session (25 December 2026), for the other languages** (exact rows: `lcs-stage-d/stage-p/fi/<batch>/OTHER-LANGUAGES.tsv` and `fi/defects/OTHER-LANGUAGES.tsv`):
+  - all ten · a glass of red wine called "glass" (theme around the house) and a cocktail (beach bw 2, scene lagoon): draw `kitchen tools/glass` and `food bw 3/glass` instead, one line per language in `lib/colour-art.js`, then renew K-231, G1-129, K-244, G2-211, K-236, K-431.
+  - nl (must), de · K-956: the overlapping blocks look correctly laid; take the drawing of `_fi-math-1-k-*`.
+  - nl · K-129 level 3 (red cross on red things), K-180 level 1 (gaps between the hands). de · K-180 level 1 (gaps; a table four hands long).
+  - fr · K-886 level 1 (the meal can be breakfast: second right order), G1-909 level 1 (ladder and tent can be measured in centimetres).
+  - toys/cards: the ace of hearts had a diamond in the middle; corrected at the source, pages show it when they are built again.

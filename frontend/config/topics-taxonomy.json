@@ -4914,14 +4914,16 @@
           "sv": "hemlig-kod",
           "fr": "code-secret",
           "nl": "geheimschrift",
-          "no": "hemmelig-kode"
+          "no": "hemmelig-kode",
+          "fi": "salakirjoitus"
         },
         "name": {
           "en": "Secret Code",
           "sv": "Hemlig kod",
           "fr": "Code secret",
           "nl": "Geheimschrift",
-          "no": "Hemmelig kode"
+          "no": "Hemmelig kode",
+          "fi": "Salakirjoitus"
         }
       }
     },

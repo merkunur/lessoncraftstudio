@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 893,
+ "count": 1146,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1491,6 +1491,13 @@
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/accordion-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/ackerbau": {
    "kind": "new",
    "vocabKey": null,
@@ -1568,6 +1575,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/alypuhelin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/alypuhelin-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/ambulans-norden": {
    "kind": "new",
    "vocabKey": null,
@@ -1624,12 +1645,33 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/badge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/balise-orientation": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/balise-orientation-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ball-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/ballon-col-de-cygne": {
    "kind": "new",
@@ -1686,6 +1728,20 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/beanie-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/bench-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/bettler-warm": {
    "kind": "new",
@@ -1848,12 +1904,26 @@
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/blahval-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/blames-holk": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/blames-holk-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/blamussla": {
    "kind": "new",
@@ -1868,6 +1938,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/blasippa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/blastang": {
    "kind": "new",
@@ -1910,6 +1987,13 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/brannbil-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/brannslange": {
    "kind": "new",
@@ -2058,6 +2142,13 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/calender-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/camera-manivelle": {
    "kind": "new",
    "vocabKey": null,
@@ -2107,12 +2198,26 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/cinnamon-roll-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/cle-laiton-anneau": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/cocoa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/comic-heldin": {
    "kind": "new",
@@ -2121,12 +2226,33 @@
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/cookie-cutter-kukka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/cookie-cutter-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/couronne-carton": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/daffodil-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/daggmask": {
    "kind": "new",
@@ -2211,6 +2337,13 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/edderkoppnett-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/eibe": {
    "kind": "new",
@@ -2303,6 +2436,34 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/esirippu-kiinni": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/esirippu-kiinni-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/evergreen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/eye-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/familj": {
    "kind": "new",
    "vocabKey": null,
@@ -2338,12 +2499,33 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/fastelavnsbolle-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/faucet-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/faustkeil": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/feather-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/fee": {
    "kind": "new",
@@ -2373,6 +2555,13 @@
    "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/finger-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/fingerhut": {
    "kind": "new",
    "vocabKey": null,
@@ -2401,6 +2590,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/flashlight-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/flaskpost": {
    "kind": "new",
    "vocabKey": null,
@@ -2414,6 +2610,27 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/flyttblock-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/foot-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/forest-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/foto-verschicken": {
    "kind": "new",
@@ -2435,6 +2652,13 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/framtand-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/frau-kraeftig": {
    "kind": "new",
@@ -2597,12 +2821,26 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gewitter-drinnen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/gewone-pad": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/gingerbread-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/gips-arm": {
    "kind": "new",
@@ -2737,6 +2975,20 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/halko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/halko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/hallristning": {
    "kind": "new",
    "vocabKey": null,
@@ -2758,12 +3010,33 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/hamahakki-kylpyammeessa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/hamahakki-kylpyammeessa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/handzeichen": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/harakka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/hare": {
    "kind": "new",
@@ -2786,6 +3059,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/hav-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/havsorn": {
    "kind": "new",
    "vocabKey": null,
@@ -2793,12 +3073,54 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/hehkulamppu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/hehkulamppu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/heratyskello-seitseman": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/heratyskello-seitseman-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/herbstzeitlose": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hissi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/hissi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/hjartvaffla": {
    "kind": "new",
@@ -2813,6 +3135,13 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/hochhaus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/hochrad": {
    "kind": "new",
@@ -2912,12 +3241,33 @@
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/ilveksen-jalki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ilveksen-jalki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/im-bus-festhalten": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/im-bus-festhalten-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/isbit-hand": {
    "kind": "new",
@@ -2996,6 +3346,20 @@
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/jattilumme": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/jattilumme-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/juhannuskokko": {
    "kind": "new",
    "vocabKey": null,
@@ -3045,6 +3409,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/junan-ikkuna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/junan-ikkuna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/junge-brille": {
    "kind": "new",
    "vocabKey": null,
@@ -3071,6 +3449,20 @@
    "vocabKey": null,
    "page": true,
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kanelitanko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kanelitanko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
    "accepted": "2026-12-24"
   },
   "sachunterricht/kantarell": {
@@ -3100,6 +3492,34 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/karhu-pitka-hanta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/karhu-pitka-hanta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/karhunpentu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/karhunpentu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/karljohan": {
    "kind": "new",
@@ -3136,6 +3556,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/kattunge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/katze-faucht": {
    "kind": "new",
    "vocabKey": null,
@@ -3157,12 +3584,54 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kenkalaatikko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kenkalaatikko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/kerze-am-vorhang": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/ketun-jaljet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ketun-jaljet-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kihokki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kihokki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/kikkerdril": {
    "kind": "new",
@@ -3206,12 +3675,40 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kirkkovene": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kirkkovene-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/kiruna-kyrka": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/kirves": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kirves-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/kiuas": {
    "kind": "new",
@@ -3227,6 +3724,34 @@
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
    "accepted": "2026-12-24"
   },
+  "sachunterricht/kivettynyt-luu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kivettynyt-luu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/kivi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/kivi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/klesmoll-larve": {
    "kind": "new",
    "vocabKey": null,
@@ -3240,6 +3765,20 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/knee-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/knitting-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/koerper-badekleidung": {
    "kind": "new",
@@ -3261,6 +3800,13 @@
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/kompass-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/kon-tiki-flate": {
    "kind": "new",
@@ -3290,6 +3836,20 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/korvapuusti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/korvapuusti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/koto": {
    "kind": "new",
    "vocabKey": null,
@@ -3310,6 +3870,20 @@
    "page": true,
    "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/krilli": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/krilli-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/krokus": {
    "kind": "new",
@@ -3346,6 +3920,20 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kurahousut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/kurahousut-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/kurve": {
    "kind": "new",
    "vocabKey": null,
@@ -3359,6 +3947,20 @@
    "page": true,
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/laavakivi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/laavakivi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/laavedor": {
    "kind": "new",
@@ -3381,6 +3983,13 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/lake-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/laks-hopper": {
    "kind": "new",
    "vocabKey": null,
@@ -3394,6 +4003,13 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/lamb-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/lampion": {
    "kind": "new",
@@ -3416,6 +4032,118 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lapsi-altaassa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-altaassa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-altaassa-pinkki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-altaassa-pinkki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee-ilta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee-ilta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee-kasi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, twins (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee-kasi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, twins (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-haukottelee-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-kurottaa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-kurottaa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-pyjamassa-ilta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lapsi-pyjamassa-ilta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/laskin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/laskin-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/laufmaschine": {
    "kind": "new",
    "vocabKey": null,
@@ -3429,6 +4157,27 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/laulujoutsen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/laulujoutsen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/laundry-basket-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/lautsprecher-nah": {
    "kind": "new",
@@ -3451,12 +4200,40 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/lelutori": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lelutori-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/lerigelkott": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/lettu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lettu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/lewis-dronning": {
    "kind": "new",
@@ -3471,6 +4248,13 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/life-jacket-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/lindenblatt": {
    "kind": "new",
@@ -3493,12 +4277,40 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lintulauta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lintulauta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/loewenzahn": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/lohi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/lohi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/lonn": {
    "kind": "new",
@@ -3514,12 +4326,26 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/los-tand-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/lovhog": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/lovhog-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/loylykiulu": {
    "kind": "new",
@@ -3556,6 +4382,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/luuranko-ilman-katta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/luuranko-ilman-katta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/maan-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -3584,6 +4424,13 @@
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/mansikkakakku-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/martin-reitet": {
    "kind": "new",
    "vocabKey": null,
@@ -3611,6 +4458,20 @@
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/mattoharja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/mattoharja-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/medikamente-apotheke": {
    "kind": "new",
@@ -3661,6 +4522,13 @@
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/midnattssol-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/midsommarstang": {
    "kind": "new",
    "vocabKey": null,
@@ -3675,6 +4543,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/mirror-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/mjolkpaket": {
    "kind": "new",
    "vocabKey": null,
@@ -3688,6 +4563,13 @@
    "page": true,
    "row": "art-4: beside the library picture for Swedish and other preschool pages (WISHES.md)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/mjolkpaket-ensam-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/modepuppe": {
    "kind": "new",
@@ -3723,6 +4605,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/mouth-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/muehle": {
    "kind": "new",
@@ -3822,6 +4711,20 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/nokkosperhonen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/nokkosperhonen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/nordisk-strand": {
    "kind": "new",
    "vocabKey": null,
@@ -3850,12 +4753,26 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/norrsken-stuga-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/norsk-flagg": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/nose-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/notter": {
    "kind": "new",
@@ -3892,6 +4809,48 @@
    "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/olavinlinna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/olavinlinna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/olympiasoihtu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers (olympic torch)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/olympiasoihtu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers (olympic torch)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/omenankukka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/omenankukka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/ooievaar-linje": {
    "kind": "new",
    "vocabKey": null,
@@ -3912,6 +4871,20 @@
    "page": true,
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/opettaja-lukee-bussissa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/opettaja-lukee-bussissa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/ora": {
    "kind": "new",
@@ -3948,12 +4921,68 @@
    "row": "art-4 part 3: corrected after the source check; frog for zestig-kikkers",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/package-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/paddenscherm": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/pajunkissa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, twins (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/palapeli-iso": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/palapeli-iso-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pallo-puussa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pallo-puussa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/palokarki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/palokarki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/paludier-las": {
    "kind": "new",
@@ -3976,6 +5005,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/pannkaka-hoppar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/pannkaka-rullande": {
    "kind": "new",
    "vocabKey": null,
@@ -3989,6 +5025,13 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/paper-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/parapluie-retourne": {
    "kind": "new",
@@ -4004,6 +5047,34 @@
    "row": "art-3 part 1: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/passi-muurilla": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/passi-muurilla-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pelikortit": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pelikortit-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/peniche-habitee": {
    "kind": "new",
    "vocabKey": null,
@@ -4018,12 +5089,40 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/peruna-ampari": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/peruna-ampari-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/pessach": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/petajaveden-kirkko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/petajaveden-kirkko-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/pflanze-gaensebluemchen": {
    "kind": "new",
@@ -4081,6 +5180,13 @@
    "row": "K-184 Echte Körper, gemalte Körper + G3-213 Wiesenpflanzen bestimmen (German G6)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/pflanze-weissklee-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/pflanze-wiesenglockenblume": {
    "kind": "new",
    "vocabKey": null,
@@ -4108,6 +5214,20 @@
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/pistekirjoitus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pistekirjoitus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/plakat-opp-ned": {
    "kind": "new",
@@ -4151,6 +5271,13 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/pleine-lune-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/poisson-aquarium": {
    "kind": "new",
    "vocabKey": null,
@@ -4172,12 +5299,47 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/porkkanan-siemenet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/porkkanan-siemenet-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/porridge-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/postfiliale": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "G1-955..959 Spaten, Nikolausstiefel, Sonnenblumenkerne, Radio, Kinderzeitschrift, Post (German Sachunterricht Klasse 1, SUB-2)",
    "accepted": "2026-12-16"
+  },
+  "sachunterricht/postitorvi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/postitorvi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/predikstol": {
    "kind": "new",
@@ -4186,12 +5348,26 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/puddle-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/pulka-hjalm": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/pulka-hjalm-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/punktert-sykkel": {
    "kind": "new",
@@ -4207,6 +5383,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/purse-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
@@ -4220,6 +5403,20 @@
    "page": true,
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/pyoriainen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/pyoriainen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/radiergummi": {
    "kind": "new",
@@ -4242,6 +5439,13 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2b",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rainy-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/rairuoho": {
    "kind": "new",
    "vocabKey": null,
@@ -4254,6 +5458,13 @@
    "vocabKey": null,
    "page": true,
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/rake-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
   },
   "sachunterricht/ramp": {
@@ -4269,6 +5480,20 @@
    "page": true,
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
+  },
+  "sachunterricht/rasymatto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/rasymatto-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/rathaus": {
    "kind": "new",
@@ -4354,6 +5579,27 @@
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/rekka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/rekka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/river-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/roggen": {
    "kind": "new",
    "vocabKey": null,
@@ -4403,6 +5649,27 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/rug-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ruisleipa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ruisleipa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/rullator": {
    "kind": "new",
    "vocabKey": null,
@@ -4423,6 +5690,20 @@
    "page": true,
    "row": "Swedish NO grade 3 (NOSO-3): lake and sea species",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/ryhavalas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ryhavalas-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/saeen": {
    "kind": "new",
@@ -4458,6 +5739,20 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sammakonkutu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sammakonkutu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/sauebjelle": {
    "kind": "new",
@@ -4529,6 +5824,41 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sekuntikello": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sekuntikello-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi maths review and readers (round 4)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/ship-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/silakka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/silakka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/silvermynt": {
    "kind": "new",
    "vocabKey": null,
@@ -4536,12 +5866,40 @@
    "row": "Swedish NO/SO åk 2 (NOSO-2), art batch 2a",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/sima": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sima-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/simle-med-kalv": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sinettikirje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sinettikirje-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/situation-ball-weg": {
    "kind": "new",
@@ -4599,6 +5957,20 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/sivellin": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sivellin-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/sjark": {
    "kind": "new",
    "vocabKey": null,
@@ -4619,6 +5991,20 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/skargardsfarja-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/skiing-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/skjorta-linje": {
    "kind": "new",
@@ -4647,6 +6033,13 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/skolskoterska-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/skraddare": {
    "kind": "new",
@@ -4697,6 +6090,20 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/sleeping-bag-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/slippers-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/sluis": {
    "kind": "new",
    "vocabKey": null,
@@ -4724,6 +6131,13 @@
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/snoskuffe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/sockerkaka": {
    "kind": "new",
@@ -4759,6 +6173,41 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/sormi-huulilla": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/sormi-huulilla-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/sormus-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/soutuvene": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/soutuvene-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/spaghetti": {
    "kind": "new",
@@ -4837,6 +6286,13 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/stairs-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/stavkirke": {
    "kind": "new",
    "vocabKey": null,
@@ -4893,6 +6349,13 @@
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/stjernehimmel-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/storkbo": {
    "kind": "new",
    "vocabKey": null,
@@ -4928,6 +6391,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/subway-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/suchbild-strom": {
    "kind": "new",
    "vocabKey": null,
@@ -4941,6 +6411,55 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/suklaamuna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suklaamuna-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suksi-suossa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suksi-suossa-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sumuinen-ranta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sumuinen-ranta-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/sunny-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/suomen-lippu": {
    "kind": "new",
@@ -4963,12 +6482,61 @@
    "row": "LIT-ART-1 German Deutsch/Kita C2 + G2-746 Einfache Maschinen (24 page drawings)",
    "accepted": "2026-12-17"
   },
+  "sachunterricht/suppe-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/surprised-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suu-auki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/suu-auki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/svaneogle": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/swallow-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/swimming-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/swimsuit-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/synagoge": {
    "kind": "new",
@@ -4990,6 +6558,20 @@
    "page": true,
    "row": "art-3 part 3: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/taimen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/taimen-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/talgoxe-holk": {
    "kind": "new",
@@ -5040,6 +6622,20 @@
    "row": "G1-951/952/953/955 Nadelbäume, Zugvögel, Mein Körper gehört mir, Gartengeräte (German Sachunterricht Klasse 1, SUB-1)",
    "accepted": "2026-12-16"
   },
+  "sachunterricht/taulu-koodi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/taulu-koodi-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/taxi-europa": {
    "kind": "new",
    "vocabKey": null,
@@ -5061,6 +6657,20 @@
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
   },
+  "sachunterricht/teraslusikka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/teraslusikka-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/terrier": {
    "kind": "new",
    "vocabKey": null,
@@ -5075,12 +6685,33 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/thunderstorm-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/tjock-is": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/tjock-is-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/tooth-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/torarulle": {
    "kind": "new",
@@ -5187,12 +6818,40 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/uimalasit-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/utsikt-by": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-2 part 3: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/utsikt-by-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/uusi-kuu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/uusi-kuu-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/vaffla-sonder": {
    "kind": "new",
@@ -5207,6 +6866,34 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/vanha-purjelaiva": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/vanha-purjelaiva-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/vappumunkki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/vappumunkki-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/vasalejonet": {
    "kind": "new",
@@ -5236,6 +6923,20 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/vesikulho": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/vesikulho-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/veulen-staat": {
    "kind": "new",
    "vocabKey": null,
@@ -5249,6 +6950,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/videkissar-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/vikingskip": {
    "kind": "new",
@@ -5278,12 +6986,26 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/volcan-lave-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/vuurtoren-lamp": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
+  },
+  "sachunterricht/vuurtoren-lamp-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/waddenveer": {
    "kind": "new",
@@ -5340,6 +7062,20 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/wasserkraftwerk-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/wave-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/weizen": {
    "kind": "new",
@@ -5404,12 +7140,40 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/wolvenspoor-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
+   "accepted": "2026-12-24"
+  },
   "sachunterricht/wormenpot": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "art-3 part 4: French, Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/yksi-ilmapallo-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi readers, review 2c (round 3)",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/yojunan-hytti": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
+  },
+  "sachunterricht/yojunan-hytti-linje": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-art-1 round 2: pictures the Finnish readers need",
+   "accepted": "2026-12-24"
   },
   "sachunterricht/ziegel": {
    "kind": "new",
@@ -5674,6 +7438,12 @@
    "vocabKey": "ball",
    "row": "#30 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "toys/cards": {
+   "kind": "redraw",
+   "vocabKey": "cards",
+   "row": "#fi-art-1 (REVIEW-2b, ace of hearts with a diamond) drawings-needed-10b.json",
+   "accepted": "2026-12-24"
   },
   "toys/domino": {
    "kind": "redraw",

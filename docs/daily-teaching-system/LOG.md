@@ -3200,3 +3200,11 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: a word may stand only in the list of a LATER batch: test each batch with `RDR_SKIP_PARTS`. The server's own copy of `topics-taxonomy.json` decides the address: pull there before a trial. Live looks need the QA header (`~/.lcs-secrets/cf-qa-header.txt`, header x-lcs-qa, own host only).
 - First page review (maths, 46 types): no wrong key, 5 types with a second right answer; its 12 lessons stand at the end of `stage-p/briefs/FI-PAGES.md`.
 - Held until a member of the group has read them: `nimi-kasilla` (sign names), the Sámi pages and `3:languages-of-finland`.
+
+## 2026-12-25: all 300 FINNISH minikirjat live (96 by syllables, 204 picture readers, taso A to I; 669 pages)
+
+- Four releases in one night; every batch read by a fresh native reviewer, one fix round each; 1,157 Finnish and shared drawings on the server.
+- Pages written and with their reviewer or in their fix round: matematiikka and ajattelutaidot 2 batches, äidinkieli 5 batches (all bands), ympäristöoppi of 1., 2. and 3. luokka and esiopetus in work; 1 batch (690 maths pages) ready.
+- What the page reviewers found again and again stands as 22 lessons at the end of `stage-p/briefs/FI-PAGES.md`: O and V for right and wrong (never a tick), letter shapes of 1 August 2016, the comma before a clause, the species on the picture, keys with a pattern.
+- Traps: a half-written word bank stopped every lane from loading Finnish pages: a missing picture may only fail when its page is built. Agents share one scratchpad and clear it: tools of the lead live in `stage-p/publish/`.
+- One batch into a release: `stage-p/publish/mkbatch.js` (own files whole, of the shared files only the entries of its types), then `loadtest.js`.

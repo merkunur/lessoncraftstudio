@@ -12638,6 +12638,13 @@
    "strand": "Health",
    "code": "READINESS:meal-customs-research",
    "skill": "Find out how people eat together in different cultures and talk about why it is good to share a meal"
+  },
+  {
+   "tp": "1:step-by-step-instructions",
+   "grade": "1",
+   "strand": "Logical Reasoning",
+   "code": "READINESS:coding",
+   "skill": "Put the steps of a task in order, follow a step-by-step drawing instruction exactly, and write and correct an instruction that a friend tests"
   }
  ]
 }

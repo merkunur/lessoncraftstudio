@@ -28,3 +28,6 @@ module.exports[3] = { ...(module.exports[3] || {}), math: require('./sub-pool.fi
 
 // (fi-units-lit-1)
 module.exports[1] = { ...(module.exports[1] || {}), literacy: require('./sub-pool.fi-lit-1.js') };
+
+// (fi-units-lit-2)
+module.exports[2] = { ...(module.exports[2] || {}), literacy: require('./sub-pool.fi-lit-2.js') };

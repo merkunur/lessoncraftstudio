@@ -930,10 +930,11 @@
      ]
     }
    ],
-   "left": [
+   "ruledOut": [
     {
      "unit": "fi1-ai-juhla",
-     "reason": "the unit has no unit check with a part"
+     "lesson": "1:spring-party-programme",
+     "reason": "The unit is the last one of May: its own check stands beside the check of the year in the same days; the live check of the year keeps its parts."
     }
    ]
   },
@@ -2000,6 +2001,675 @@
      "unit": "fi1-ma-luvut-0-20",
      "lesson": "1:tens-and-ones",
      "reason": "Tens and ones to 100, the last thing Grade 1 teaches about numbers, holds the numbers 11-19 too."
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartoitus-aidinkieli-2-luokka",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 6,
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "type": "G2-714",
+     "rank": null,
+     "placed": "The answer stands in the text or has to be worked out: the reading goal of 2. luokka.",
+     "alts": [
+      {
+       "lesson": "2:tell-the-most-important",
+       "n": 7,
+       "title": "Kerro tärkein",
+       "type": "G2-715"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:vowel-length-word-pairs",
+     "n": 8,
+     "title": "Kesto muuttaa merkityksen: tili ja tilli",
+     "type": "G2-706",
+     "rank": null,
+     "placed": "Which of two words fits the sentence: tuli, tuuli or tulli in use.",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules",
+       "n": 4,
+       "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:short-or-long-vowel",
+       "n": 1,
+       "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+       "type": "G2-703"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:nk-to-ng",
+     "n": 6,
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "type": "G2-005",
+     "rank": null,
+     "placed": "nk or ng: a mistake that stays into 3. luokka, so the teacher wants to see it.",
+     "alts": [
+      {
+       "lesson": "2:vowel-harmony",
+       "n": 7,
+       "title": "Talossa ja kylässä: -ssa vai -ssä?",
+       "type": "G2-006"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "2:sentence-types",
+     "n": 2,
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "type": "G2-725",
+     "rank": null,
+     "placed": "The mark at the end of a sentence.",
+     "alts": [
+      {
+       "lesson": "1:joining-words",
+       "n": 8,
+       "title": "Ja, mutta, koska: yhdistä virkkeet",
+       "type": "G1-594"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-puhe",
+     "lesson": "2:words-do-something",
+     "n": 9,
+     "title": "Sama asia, eri sanat: mitä sanat tekevät?",
+     "type": "G2-181",
+     "rank": null,
+     "placed": "Saying the same thing in a friendly way.",
+     "alts": [
+      {
+       "lesson": "2:discussion-roles",
+       "n": 2,
+       "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja aikavahti",
+       "type": "G2-657"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lesson": "2:read-and-answer",
+     "n": 1,
+     "title": "Lue ja vastaa: Ensilumi",
+     "type": "G2-254",
+     "rank": null,
+     "placed": "Finding the reason in a short text.",
+     "alts": [
+      {
+       "lesson": "2:two-versions-of-a-tale",
+       "n": 6,
+       "title": "Sama satu kahdella tavalla",
+       "type": "G2-889"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lesson": "2:poem-parts",
+     "n": 6,
+     "title": "Runo, säe, säkeistö ja riimi",
+     "type": "G2-674",
+     "rank": null,
+     "placed": "Verse and stanza are counted.",
+     "alts": [
+      {
+       "lesson": "2:rhyme-repeat-and-beat",
+       "n": 7,
+       "title": "Runo soi: riimi, rytmi ja toisto",
+       "type": "G2-768"
+      },
+      {
+       "lesson": "2:fairy-tale-features",
+       "n": 1,
+       "title": "Olipa kerran: mistä tunnistan sadun?",
+       "type": "G2-666"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lesson": "2:compound-or-two-words",
+     "n": 5,
+     "title": "Yhteen vai erikseen?",
+     "type": "G2-001",
+     "rank": null,
+     "placed": "One word or two: the spelling question of the spring.",
+     "alts": [
+      {
+       "lesson": "1:alphabetical-order",
+       "n": 6,
+       "title": "Aakkosjärjestykseen",
+       "type": "G1-262"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-tarina",
+     "lesson": "2:story-beginning-ending",
+     "n": 4,
+     "title": "Tarinan alku, tapahtuma ja loppu",
+     "type": "G2-733",
+     "rank": null,
+     "placed": "The beginning and the end of a story.",
+     "alts": [
+      {
+       "lesson": "2:plan-story-map",
+       "n": 7,
+       "title": "Suunnittele tarina tarinakartalla",
+       "type": "G2-735"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-sanat",
+     "lesson": "2:root-words",
+     "n": 5,
+     "title": "Etsi kantasana",
+     "type": "G2-359",
+     "rank": null,
+     "placed": "The root of a word.",
+     "alts": [
+      {
+       "lesson": "2:synonyms",
+       "n": 1,
+       "title": "Synonyymit: sama merkitys, eri sana",
+       "type": "G2-358"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-tieto",
+     "lesson": "2:text-features",
+     "n": 7,
+     "title": "Etsi tietoa tietokirjasta",
+     "type": "G2-738",
+     "rank": null,
+     "placed": "Using the list of contents and the index.",
+     "alts": [
+      {
+       "lesson": "2:research-questions-and-sources",
+       "n": 6,
+       "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste",
+       "type": "G2-925"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-ohje-kirje",
+     "lesson": "2:short-message",
+     "n": 7,
+     "title": "Viesti: kuka, missä ja milloin?",
+     "type": "G2-009",
+     "rank": null,
+     "placed": "What a short message says.",
+     "alts": [
+      {
+       "lesson": "2:steps-in-order",
+       "n": 1,
+       "title": "Lue ohje ja tee",
+       "type": "G2-740"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kasiala",
+     "lesson": "2:sentence-dictation",
+     "n": 6,
+     "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+     "type": "G2-180",
+     "rank": null,
+     "placed": "A sentence by dictation, with its capital letter and full stop.",
+     "alts": [
+      {
+       "lesson": "2:copy-correctly",
+       "n": 2,
+       "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+       "type": "G2-642"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kieli",
+     "lesson": "2:spoken-and-written-language",
+     "n": 1,
+     "title": "Näin puhumme, näin kirjoitamme",
+     "type": "G2-729",
+     "rank": null,
+     "placed": "Spoken language written in standard Finnish.",
+     "alts": [
+      {
+       "lesson": "2:body-language-and-views",
+       "n": 5,
+       "title": "Ilmeet ja eleet kertovat",
+       "type": "G2-979"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-media",
+     "lesson": "2:digital-story",
+     "n": 2,
+     "title": "Digitarina: kuva, ääni ja teksti",
+     "type": "G2-012",
+     "rank": null,
+     "placed": "Permission and picture in a film of the class.",
+     "alts": [
+      {
+       "lesson": "2:game-rules",
+       "n": 5,
+       "title": "Pelin säännöt: lue ja selitä",
+       "type": "G2-014"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-oppiminen",
+     "lesson": "2:before-during-after-reading",
+     "n": 6,
+     "title": "Ennen, aikana ja jälkeen: kaikki keinot yhdessä",
+     "type": "G2-874",
+     "rank": null,
+     "placed": "Title, text and question: reading alone.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer#lue-ja-vastaa-oikein-vai-vaarin",
+       "n": 5,
+       "title": "Lue ja vastaa: oikein vai väärin?",
+       "type": "G1-505"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartoitus-aidinkieli-2-luokka",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lesson": "2:hard-words-detective",
+     "n": 4,
+     "title": "Kun sana on vaikea",
+     "type": "G2-712",
+     "rank": null,
+     "placed": "What a strange word means is worked out from the text: the reading of the autumn.",
+     "alts": [
+      {
+       "lesson": "2:tell-the-most-important",
+       "n": 7,
+       "title": "Kerro tärkein",
+       "type": "G2-715"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:dictation-vowel-length",
+     "n": 10,
+     "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
+     "type": "G2-709",
+     "rank": null,
+     "placed": "Two words by dictation: hearing the length and writing it.",
+     "alts": [
+      {
+       "lesson": "2:short-or-long-vowel",
+       "n": 1,
+       "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+       "type": "G2-703"
+      },
+      {
+       "lesson": "2:spelling-rules",
+       "n": 4,
+       "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+       "type": "G2-315"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:syllable-rules",
+     "n": 1,
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "type": "G2-003",
+     "rank": null,
+     "placed": "Where a word is split.",
+     "alts": [
+      {
+       "lesson": "2:word-monsters",
+       "n": 5,
+       "title": "Sanahirviö: lue pitkä sana osissa",
+       "type": "G2-004"
+      },
+      {
+       "lesson": "2:vowel-harmony",
+       "n": 7,
+       "title": "Talossa ja kylässä: -ssa vai -ssä?",
+       "type": "G2-006"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "2:capitals-special-names",
+     "n": 4,
+     "title": "Tutut erisnimet alkavat isolla",
+     "type": "G2-726",
+     "rank": null,
+     "placed": "Names with a capital letter.",
+     "alts": [
+      {
+       "lesson": "1:joining-words",
+       "n": 8,
+       "title": "Ja, mutta, koska: yhdistä virkkeet",
+       "type": "G1-594"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-puhe",
+     "lesson": "2:listen-with-a-purpose",
+     "n": 4,
+     "title": "Kuuntelutehtävä: kuuntele tarkasti",
+     "type": "G2-656",
+     "rank": null,
+     "placed": "Listening to a short text and a question.",
+     "alts": [
+      {
+       "lesson": "2:discussion-roles",
+       "n": 2,
+       "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja aikavahti",
+       "type": "G2-657"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lesson": "2:read-and-answer#lue-ja-vastaa-kirjastoauto-ja-uimahallissa",
+     "n": 2,
+     "title": "Lue ja vastaa: Kirjastoauto ja Uimahallissa",
+     "type": "G2-270",
+     "rank": null,
+     "placed": "Finding the answer in a short text.",
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 1,
+       "title": "Lue ja vastaa: Ensilumi",
+       "type": "G2-254"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lesson": "2:fairy-tale-features",
+     "n": 1,
+     "title": "Olipa kerran: mistä tunnistan sadun?",
+     "type": "G2-666",
+     "rank": null,
+     "placed": "Knowing a fairy tale by its marks.",
+     "alts": [
+      {
+       "lesson": "2:poem-parts",
+       "n": 6,
+       "title": "Runo, säe, säkeistö ja riimi",
+       "type": "G2-674"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lesson": "2:compound-words",
+     "n": 1,
+     "title": "Kaksi sanaa, yksi yhdyssana",
+     "type": "G2-331",
+     "rank": null,
+     "placed": "Making a compound word in the right order.",
+     "alts": [
+      {
+       "lesson": "2:compound-words#viimeinen-osa-kertoo-mika-se-on",
+       "n": 3,
+       "title": "Viimeinen osa kertoo, mikä se on",
+       "type": "G3-449"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 18,
+    "of": 36,
+    "units": [
+     {
+      "unit": "fi2-ai-lukeminen",
+      "lastDay": 3
+     },
+     {
+      "unit": "fi2-ai-kesto",
+      "lastDay": 6
+     },
+     {
+      "unit": "fi2-ai-tavutus",
+      "lastDay": 8
+     },
+     {
+      "unit": "fi2-ai-virke",
+      "lastDay": 10
+     },
+     {
+      "unit": "fi2-ai-puhe",
+      "lastDay": 12
+     },
+     {
+      "unit": "fi2-ai-kirjat",
+      "lastDay": 14
+     },
+     {
+      "unit": "fi2-ai-sadut-runot",
+      "lastDay": 16
+     },
+     {
+      "unit": "fi2-ai-yhdyssanat",
+      "lastDay": 18
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartoitus-aidinkieli-2-luokka",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lesson": "1:front-or-back-vowel",
+     "n": 7,
+     "title": "A vai ä, o vai ö, u vai y?",
+     "type": "G1-001",
+     "rank": null,
+     "placed": "a or ä, o or ö, u or y: the mistake that stays over the summer.",
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 9,
+       "title": "Äännelaatikot: montako äännettä?",
+       "type": "G1-312"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:add-change-take-away-a-sound",
+     "n": 10,
+     "title": "Vaihda yksi äänne: kala ja kana",
+     "type": "G1-882",
+     "rank": null,
+     "placed": "One sound changes and the child reads the new word: exact reading.",
+     "alts": [
+      {
+       "lesson": "1:syllables-split",
+       "n": 3,
+       "title": "Tavutan sanoja: taputa ja merkitse tavut",
+       "type": "G1-305"
+      },
+      {
+       "lesson": "1:syllables-split#puuttuva-tavu-ja-tavusekoitus",
+       "n": 6,
+       "title": "Puuttuva tavu ja tavusekoitus",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lesson": "1:first-double-consonants",
+     "n": 4,
+     "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+     "type": "G1-806",
+     "rank": null,
+     "placed": "The first weeks of 2. luokka go on with one letter or two.",
+     "alts": [
+      {
+       "lesson": "1:tuli-tuuli-tulli",
+       "n": 7,
+       "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
+       "type": "G1-005"
+      },
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 1,
+       "title": "Pitkä vai lyhyt vokaali?",
+       "type": "G1-495"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "n": 10,
+     "title": "Sanelu: kirjoitan sanoja kuulemani mukaan",
+     "type": "G1-723",
+     "rank": null,
+     "ruled": "A short dictation of words shows most of what is left after the summer."
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "n": 5,
+     "title": "Totta vai tarua? Lue ja tarkista",
+     "type": "G1-341",
+     "rank": null,
+     "ruled": "Reading a sentence and testing whether it is true."
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "type": "G1-739",
+     "rank": null,
+     "ruled": "Finding the answer in a text the child reads alone."
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 7,
+     "title": "Luen ääneen ja parannan",
+     "type": "G1-742",
+     "rank": null,
+     "ruled": "The capital letter and the full stop."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "K:word-picture-match#yhdista-sana-ja-kuva",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:question-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lesson": "1:letter-sound-intro#b-f-ja-g-seka-vieraat",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lesson": "1:story-sequencing#mita-tapahtuu-seuraavaksi",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lesson": "1:list-and-note",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-tieto",
+     "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-merkitykset",
+     "lesson": "1:opposites",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ai-juhla",
+     "lesson": "1:spring-party-programme",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-puhe",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "K:sound-position#kuuluuko-n-sanassa",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lesson": "1:purpose-and-prediction",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
     }
    ]
   },
@@ -3479,6 +4149,296 @@
       "1:story-or-fact-text"
      ],
      "reason": "Finding a fact in a text."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi1-ai-juhla",
+     "lesson": "1:spring-party-programme",
+     "reason": "The unit is the last one of May: its own check stands beside the check of the year in the same days; the live check of the year keeps its parts."
+    }
+   ]
+  },
+  "year-2-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "1:letter-sound-intro",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-puhe",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "K:sound-position#kuuluuko-n-sanassa",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lesson": "1:purpose-and-prediction",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    },
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "reason": "Learned for good in the first half of 1. luokka: in August of 2. luokka the check asks what the summer loosens."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lessons": [
+      "1:front-or-back-vowel",
+      "1:phoneme-boxes"
+     ],
+     "reason": "a or ä, o or ö, u or y: the mistake that stays over the summer."
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lessons": [
+      "1:add-change-take-away-a-sound",
+      "1:syllables-split",
+      "1:syllables-split#puuttuva-tavu-ja-tavusekoitus"
+     ],
+     "reason": "One sound changes and the child reads the new word: exact reading."
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lessons": [
+      "1:first-double-consonants",
+      "1:tuli-tuuli-tulli",
+      "1:long-or-short-vowel"
+     ],
+     "reason": "The first weeks of 2. luokka go on with one letter or two."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "reason": "A short dictation of words shows most of what is left after the summer."
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "reason": "Reading a sentence and testing whether it is true."
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lesson": "1:story-key-details",
+     "reason": "Finding the answer in a text the child reads alone."
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lesson": "1:revise-and-edit-checklist",
+     "reason": "The capital letter and the full stop."
+    }
+   ]
+  },
+  "year-2-literacy-middle": {
+   "place": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lessons": [
+      "2:hard-words-detective",
+      "2:tell-the-most-important"
+     ],
+     "reason": "What a strange word means is worked out from the text: the reading of the autumn."
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lessons": [
+      "2:dictation-vowel-length",
+      "2:short-or-long-vowel",
+      "2:spelling-rules"
+     ],
+     "reason": "Two words by dictation: hearing the length and writing it."
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lessons": [
+      "2:syllable-rules",
+      "2:word-monsters",
+      "2:vowel-harmony"
+     ],
+     "reason": "Where a word is split."
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lessons": [
+      "2:capitals-special-names",
+      "1:joining-words"
+     ],
+     "reason": "Names with a capital letter."
+    },
+    {
+     "unit": "fi2-ai-puhe",
+     "lessons": [
+      "2:listen-with-a-purpose",
+      "2:discussion-roles"
+     ],
+     "reason": "Listening to a short text and a question."
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lessons": [
+      "2:read-and-answer#lue-ja-vastaa-kirjastoauto-ja-uimahallissa",
+      "2:read-and-answer"
+     ],
+     "reason": "Finding the answer in a short text."
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lessons": [
+      "2:fairy-tale-features",
+      "2:poem-parts"
+     ],
+     "reason": "Knowing a fairy tale by its marks."
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lessons": [
+      "2:compound-words",
+      "2:compound-words#viimeinen-osa-kertoo-mika-se-on"
+     ],
+     "reason": "Making a compound word in the right order."
+    }
+   ]
+  },
+  "year-2-literacy-end": {
+   "place": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lessons": [
+      "2:questions-on-and-between-lines",
+      "2:tell-the-most-important"
+     ],
+     "reason": "The answer stands in the text or has to be worked out: the reading goal of 2. luokka."
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lessons": [
+      "2:vowel-length-word-pairs",
+      "2:spelling-rules",
+      "2:short-or-long-vowel"
+     ],
+     "reason": "Which of two words fits the sentence: tuli, tuuli or tulli in use."
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lessons": [
+      "2:nk-to-ng",
+      "2:vowel-harmony"
+     ],
+     "reason": "nk or ng: a mistake that stays into 3. luokka, so the teacher wants to see it."
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lessons": [
+      "2:sentence-types",
+      "1:joining-words"
+     ],
+     "reason": "The mark at the end of a sentence."
+    },
+    {
+     "unit": "fi2-ai-puhe",
+     "lessons": [
+      "2:words-do-something",
+      "2:discussion-roles"
+     ],
+     "reason": "Saying the same thing in a friendly way."
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lessons": [
+      "2:read-and-answer",
+      "2:two-versions-of-a-tale"
+     ],
+     "reason": "Finding the reason in a short text."
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lessons": [
+      "2:poem-parts",
+      "2:rhyme-repeat-and-beat",
+      "2:fairy-tale-features"
+     ],
+     "reason": "Verse and stanza are counted."
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lessons": [
+      "2:compound-or-two-words",
+      "1:alphabetical-order"
+     ],
+     "reason": "One word or two: the spelling question of the spring."
+    },
+    {
+     "unit": "fi2-ai-tarina",
+     "lessons": [
+      "2:story-beginning-ending",
+      "2:plan-story-map"
+     ],
+     "reason": "The beginning and the end of a story."
+    },
+    {
+     "unit": "fi2-ai-sanat",
+     "lessons": [
+      "2:root-words",
+      "2:synonyms"
+     ],
+     "reason": "The root of a word."
+    },
+    {
+     "unit": "fi2-ai-tieto",
+     "lessons": [
+      "2:text-features",
+      "2:research-questions-and-sources"
+     ],
+     "reason": "Using the list of contents and the index."
+    },
+    {
+     "unit": "fi2-ai-ohje-kirje",
+     "lessons": [
+      "2:short-message",
+      "2:steps-in-order"
+     ],
+     "reason": "What a short message says."
+    },
+    {
+     "unit": "fi2-ai-kasiala",
+     "lessons": [
+      "2:sentence-dictation",
+      "2:copy-correctly"
+     ],
+     "reason": "A sentence by dictation, with its capital letter and full stop."
+    },
+    {
+     "unit": "fi2-ai-kieli",
+     "lessons": [
+      "2:spoken-and-written-language",
+      "2:body-language-and-views"
+     ],
+     "reason": "Spoken language written in standard Finnish."
+    },
+    {
+     "unit": "fi2-ai-media",
+     "lessons": [
+      "2:digital-story",
+      "2:game-rules"
+     ],
+     "reason": "Permission and picture in a film of the class."
+    },
+    {
+     "unit": "fi2-ai-oppiminen",
+     "lessons": [
+      "2:before-during-after-reading",
+      "2:read-and-answer#lue-ja-vastaa-oikein-vai-vaarin"
+     ],
+     "reason": "Title, text and question: reading alone."
     }
    ]
   }

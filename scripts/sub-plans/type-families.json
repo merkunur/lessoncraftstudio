@@ -967,6 +967,17 @@
   "G1-495": {
    "family": "phonological-awareness"
   },
+  "G1-504": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-505": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G1-508": {
+   "family": "picture-writing"
+  },
   "G1-511": {
    "family": "word-problems"
   },
@@ -978,6 +989,12 @@
   },
   "G1-529": {
    "family": "maps"
+  },
+  "G1-535": {
+   "family": "crossword"
+  },
+  "G1-537": {
+   "family": "crossword"
   },
   "G1-552": {
    "family": "word-building"
@@ -1294,6 +1311,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G1-750": {
+   "family": "story-sequencing"
+  },
   "G1-751": {
    "family": "science-match"
   },
@@ -1550,6 +1570,21 @@
   },
   "G2-001": {
    "family": "spelling-rules"
+  },
+  "G2-003": {
+   "family": "syllable-split"
+  },
+  "G2-004": {
+   "family": "syllable-split"
+  },
+  "G2-005": {
+   "family": "spelling-rules"
+  },
+  "G2-006": {
+   "family": "spelling-rules"
+  },
+  "G2-009": {
+   "family": "picture-writing"
   },
   "G2-023": {
    "family": "science-sort"
@@ -2051,6 +2086,9 @@
   "G2-314": {
    "family": "dot-to-dot"
   },
+  "G2-315": {
+   "family": "spelling-rules"
+  },
   "G2-317": {
    "family": "verb-forms"
   },
@@ -2070,6 +2108,9 @@
    "family": "spelling-rules"
   },
   "G2-326": {
+   "family": "spelling-rules"
+  },
+  "G2-327": {
    "family": "spelling-rules"
   },
   "G2-330": {
@@ -2714,12 +2755,18 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-735": {
+   "family": "story-sequencing"
+  },
   "G2-736": {
    "family": "story-sequencing"
   },
   "G2-738": {
    "family": "reading-comprehension",
    "kind": "lesson"
+  },
+  "G2-739": {
+   "family": "animal-fact-file"
   },
   "G2-740": {
    "family": "reading-comprehension",

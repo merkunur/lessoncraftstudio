@@ -119,9 +119,7 @@
    "1:root-words": "[fi-units-lit-1] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa."
   }
  },
- "noCheck": {
-  "fi1-ai-juhla": "Vuoden viimeinen viikko: kortti, oma lukupolku, kesän kirjat ja kevätjuhlan ohjelma. Kaikki on oppilaan omaa, eikä siihen ole oikeaa vastausta. Vuoden taidot näkyvät loppukartoituksessa."
- },
+ "noCheck": {},
  "takeYear": {
   "G1-710": 2,
   "K-535": 2,

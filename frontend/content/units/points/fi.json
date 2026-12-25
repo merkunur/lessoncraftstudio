@@ -3690,7 +3690,7 @@
     "words": "Laita sanat janalle: ”Vahva on tässä päässä. Mikä on ihan toisessa päässä? Entä voimakas, kummalla puolella?”",
     "watch": "Älä hyväksy vastakohdaksi kieltoa ”ei-märkä”, vaan pyydä omaa sanaa. Monella sanalla on useita vastakohtia: kevyt voi olla painava tai raskas. Molemmat käyvät. Toisena päivänä etsitään vastakohtia luetusta kirjasta."
    },
-   "routine": "Leikkikää vastakohtapeiliä: sinä kävelet hitaasti, luokka nopeasti. Sinä kuiskaat, luokka puhuu kuuluvasti. Kysykää joka kerralla, mitkä sanat ne olivat. Sitten jaa sanakortit edessä, takana, ulkona, sisällä, makea ja hapan: oppilas etsii vastakohtansa sanoja lukemalla ja asettuu selät vastakkain."
+   "routine": "Leikkikää vastakohtapeiliä: sinä kävelet hitaasti, luokka nopeasti. Sinä kuiskaat, luokka puhuu kuuluvasti. Kysykää joka kerta, mitkä sanat ne olivat. Sitten jaa sanakortit edessä, takana, ulkona, sisällä, makea ja hapan: oppilas etsii vastakohtansa sanoja lukemalla ja asettuu selät vastakkain."
   },
   "1:synonyms": {
    "title": "Kaksi sanaa, sama merkitys",
@@ -3811,6 +3811,1416 @@
     "watch": "Kenenkään ei tarvitse esiintyä. Ohjelman kirjoittaminen, kutsut ja lavasteet ovat äidinkieltä nekin. Pitäkää esitys lyhyenä. Suunnitelmasta tulee samalla vuoden viimeinen yhteinen teksti, joka jää luokan seinälle."
    },
    "routine": "Kerätkää taululle, mitä luokka osaa: laulu, loru, näytelmä Kadonnut porkkana, oman tarinan lukeminen. Äänestäkää kolme ohjelmanumeroa. Mitä pitää tehdä ennen juhlaa ja mitä sen jälkeen? Jokainen valitsee tehtävän, ja kuuluttajat harjoittelevat ensimmäisen virkkeen seisten luokan edessä."
+  },
+  "2:reading-in-phrases": {
+   "title": "Lukukaaret: lue sanat ryhminä",
+   "objective": "Oppilas lukee yhteen kuuluvat sanat yhdellä kertaa ja piirtää niiden alle lukukaaren.",
+   "note": {
+    "mistake": "Kaari piirretään tasaisesti kahden sanan välein, ja yhteen kuuluvat sanat joutuvat eri ryhmiin: ”Mummo keitti / kahvia keittiössä”.",
+    "words": "Kysy joka kaaren kohdalla: ”Mihin kysymykseen tämä ryhmä vastaa: kuka, mitä tekee vai missä?” Jos ryhmä ei vastaa mihinkään, siirretään reunaa.",
+    "watch": "Oikeita jakoja on usein monta. Kesän jälkeen moni lukee hitaammin kuin toukokuussa, ja se menee ohi parissa viikossa. Vielä tavu kerrallaan lukeva käyttää helpompaa arkkia, jossa kaaret ovat valmiina."
+   },
+   "routine": "Lue luokalle sama virke kahdella tavalla: ensin sana kerrallaan kuin robotti, sitten ryhminä. Mummo / keitti kahvia / keittiössä. Kummasta näkee kuvan mielessään? Piirrä taululle kaaret ja anna oppilaan vetää kädellä niiden mukana. Lukukaaret-työkalulla kokeillaan, missä jako tuntuu luonnolliselta. Toisella tunnilla luetaan arkin tarina uinnista: kerran kaarien avulla, kerran ystävälle, kerran koko luokalle."
+  },
+  "K:read-decodable-text#minikirjat-vaiheet-15-ja-16": {
+   "title": "Minikirjat syksyn alkuun: vaiheet 15 ja 16",
+   "objective": "Oppilas palauttaa mieleen kirjaimet b, f ja g sekä sanat, joissa on monta konsonanttia peräkkäin, ja lukee niillä kokonaisen kirjan.",
+   "note": {
+    "mistake": "G luetaan k:na ja b p:nä: ”korilla” ja ”panaani”. Suomenkielinen korva kuulee äänteet lähes samoina.",
+    "words": "Pane käsi kurkulle ja sano vuorotellen kaa ja gaa. ”Kummassa kurkku surisee?” Sama kokeillaan äänteillä p ja b.",
+    "watch": "Tämä on samalla syksyn ensimmäinen kuuntelu. Merkitse itsellesi, lukeeko oppilas kirjan sujuvasti, tavuttaen vai pysähdellen, ja valitse sen mukaan, millä kirjoilla hän jatkaa. Oppilas ei saa siitä numeroa eikä merkkiä."
+   },
+   "routine": "Harjoitelkaa ensin sanaa gorilla. Yksi osoittaa kirjaimia, muut sanovat äänteen, ja sitten sana luetaan kolmessa tavussa. Mikä muu sana alkaa samalla äänteellä: geeli, grilli? Jokainen taittelee kirjan Gorilla ja banaani ja lukee sen kahdesti, toisen kerran kaverille. Prinssi ja sammakko jää sille, joka lukee kolme konsonanttia peräkkäin pysähtymättä."
+  },
+  "2:predict-and-check": {
+   "title": "Ennen lukemista: mitä luulen, että tapahtuu?",
+   "objective": "Oppilas arvaa tarinan jatkon, näyttää tekstistä vihjeen ja tarkistaa arvauksen lukemalla loppuun.",
+   "note": {
+    "mistake": "Arvaus tulee omasta toiveesta eikä tekstistä: ”Paketissa on koiranpentu, koska haluan koiran.” Toinen siirtää paperia ja lukee lopun etukäteen.",
+    "words": "Anna alku: ”Luulen, että…, koska tekstissä lukee…” Lopuksi: ”Arvasin oikein” tai ”Kävikin toisin”. Molemmat ovat hyviä uutisia.",
+    "watch": "Väärä arvaus voi olla taitava, jos vihje löytyy tekstistä. Kehu siksi vihjeen löytäjää, älä oikeaan osunutta. Kaikille tarina ei riitä: nopea lukija kirjoittaa haastavamman arkin loppuun oman lopun."
+   },
+   "routine": "Tuo luokkaan laukku ja vedä siitä esiin yksi esine kerrallaan: uimalakki, eväsrasia, bussikortti. Minne laukun omistaja on menossa? Joka esineen jälkeen arvausta saa muuttaa. Näin lukijakin tekee. Oppilas peittää arkista tarinan lopun paperilla, lukee alun ja miettii, mikä virkkeistä antoi parhaan vihjeen."
+  },
+  "2:hard-words-detective": {
+   "title": "Kun sana on vaikea",
+   "objective": "Oppilas selvittää vieraan sanan lukemalla virkkeen ympäriltä ja käyttää sanaa itse.",
+   "note": {
+    "mistake": "Oppilas hyppää sanan yli ja jatkaa, tai kysyy heti aikuiselta. Selitykseksi etsitään mitä tahansa sanaa, joka muistuttaa outoa: usva on ”uusi”.",
+    "words": "Ennen kuin autat, kysy: ”Mitä seuraava virke kertoo?” Kun merkitys löytyy: ”Miten sanoisit sen pikkuveljelle?”",
+    "watch": "Aitta, usva ja talkoot voivat olla outoja kaikille, myös suomea kotona puhuville. S2-oppilas saa sanan ensin kuvana. Jätä seinälle tilaa: sanoja kerätään koko syksy."
+   },
+   "routine": "Kirjoita taululle virke: ”Pappa sitoi veneen köydellä poijuun, kelluvaan palloon keskellä lahtea.” Kuka tietää, mikä on poiju? Peitä sana kädellä ja kysy, mitkä muut sanat paljastavat sen. Kootkaa seinälle kolme neuvoa: lue ympäriltä, katso tuttua osaa, kysy. Toisella tunnilla parit etsivät kirjoista yhden oudon sanan ja selittävät sen muille piirroksella."
+  },
+  "2:pictures-in-the-head": {
+   "title": "Näen kuvia mielessäni",
+   "objective": "Oppilas etsii tekstistä sanat, jotka kertovat, millainen ja missä, ja piirtää niiden mukaan kuvan.",
+   "note": {
+    "mistake": "Piirretään, millaisia saunat yleensä ovat, eikä sitä, mitä tekstissä sanotaan. Laituri ja kuu unohtuvat, mutta savupiipun viereen ilmestyy lentokone.",
+    "words": "Pyydä: ”Näytä sana, joka kertoo, minne tämä piirretään.” Lisättyä asiaa ei pyyhitä: ”Se on sinun oma lisäyksesi. Puuttuuko tekstistä vielä jotakin?”",
+    "watch": "Piirustustaidolla ei ole väliä. Kaksi erilaista kuvaa voi olla yhtä oikein, kunhan tekstin asiat ovat paikoillaan. Oppilas, jolle kuvia ei synny, saa lukea virkkeen ja piirtää heti sen, sitten seuraavan."
+   },
+   "routine": "Sulkekaa silmät. Lue hitaasti: ”Ladon oven edessä seisoo valkoinen hevonen. Sen harjassa on punainen nauha. Oven yläpuolella on pääskysen pesä.” Silmät auki: minkä värinen nauha oli, missä pesä? Jokainen näki hevosen, mutta eri hevosen. Arkin kuvaus luetaan kahdesti ennen kuin kynä koskee paperiin."
+  },
+  "2:questions-on-and-between-lines": {
+   "title": "Vastaus on tekstissä tai rivien välissä",
+   "objective": "Oppilas erottaa vastauksen, joka lukee tekstissä, vastauksesta, joka päätellään, ja näyttää rivin, joka auttoi.",
+   "note": {
+    "mistake": "Jos vastaus ei lue tekstissä sanasta sanaan, oppilas jättää tehtävän tyhjäksi tai arvaa. Toinen pitää kaikkea päättelynä ja unohtaa katsoa riviltä.",
+    "words": "Kysy aina samassa järjestyksessä: ”Lukeeko se jossakin? Pane sormi rivin kohdalle. Jos ei, mistä sen voi arvata?”",
+    "watch": "Rivien välistä lukeminen vaatii tietoa maailmasta. Jos päättely ei onnistu, syy voi olla siinä, ettei lapsi ole koskaan maistanut hapanta mehua, eikä lukutaidossa. Juttele ensin aiheesta."
+   },
+   "routine": "Astu ulos ja tule takaisin hengästyneenä, takki vinossa ja kello kädessä. Mitä näette? Mitä päättelette? Kirjoita havainnot ja päätelmät eri palstoille. Lue sitten: ”Leo potkaisi kengät jalastaan ja kaatui sohvalle.” Onko Leo väsynyt? Missä niin lukee? Arkin merkit otetaan käyttöön vasta, kun ero on kaikille selvä. Toisella tunnilla ryhmät keksivät saman tekstin pohjalta yhden kysymyksen kumpaakin lajia."
+  },
+  "2:tell-the-most-important": {
+   "title": "Kerro tärkein",
+   "objective": "Oppilas kertoo tarinan kolmella virkkeellä: kuka, mitä tapahtuu ja miten käy.",
+   "note": {
+    "mistake": "Kerrotaan hauskin kohta tai se, mikä luettiin viimeksi. Joku kertoo koko tarinan uudestaan ”ja sitten” -virkkeinä.",
+    "words": "Kokeilkaa poistaa: ”Jos jätän tämän pois, ymmärtääkö tarinan yhä?” Jos ymmärtää, kohta oli yksityiskohta.",
+    "watch": "Kolmen virkkeen raja tuntuu alussa ahtaalta. Sama keino toimii ruokapöydässä, kun kotona kysytään koulupäivästä. Siitä voi antaa läksyn: kerro päiväsi kolmella virkkeellä."
+   },
+   "routine": "Kerro oma aamusi liian pitkästi: herätyskellon väri, leivän päälliset, sukkien etsiminen, myöhästynyt bussi. Pyydä luokkaa typistämään se kolmeen sormeen: peukalo on kuka, etusormi mitä tapahtui, keskisormi miten kävi. Arkin tarinassa rakennetaan reitti puron yli. Lopuksi parit kertovat jonkin tutun kirjan kolmella sormella, ja toiset arvaavat, mistä kirjasta on kyse."
+  },
+  "2:partner-reading": {
+   "title": "Lukupari: luemme yhdessä",
+   "objective": "Oppilas lukee parin kanssa vuorotellen, odottaa ennen kuin auttaa ja kertoo, mikä kaverin lukemisessa onnistui.",
+   "note": {
+    "mistake": "Kuuntelija korjaa jokaisen sanan ennen kuin lukija ehtii yrittää. Hiljainen lukija alkaa kuiskata, ja pari menettää paikan tekstissä.",
+    "words": "Opeta auttamisen järjestys: ”Odota. Sano ensimmäinen tavu. Sano sana.” Palautteeksi: ”Minusta oli hyvä, kun…”",
+    "watch": "Muodosta parit itse. Kaksi melkein samantasoista lukijaa viihtyy yhdessä paremmin kuin nopein ja hitain. Sama pari pysyy muutaman viikon, jotta työtapa ehtii tulla tutuksi. Kello jätetään pois."
+   },
+   "routine": "Näytä yhden oppilaan kanssa kaksi esitystä: huono lukupari, joka katselee ikkunasta ja huutaa sanan heti, ja hyvä lukupari, joka laskee mielessään kolmeen. Luokka luettelee, mitä eroa niissä oli. Kirjoita ohjeet näkyviin: istu vieressä, seuraa sormella, odota, kiitä. Parit lukevat arkin ja vaihtavat osat."
+  },
+  "K:read-picture-book#kuvalliset-minikirjat-lukuparin-kanssa": {
+   "title": "Kuvallinen minikirja lukuparin kanssa",
+   "objective": "Oppilas lukee minikirjan lukuparin kanssa kahteen kertaan ja kertoo, mitä toisella kerralla huomasi.",
+   "note": {
+    "mistake": "Kirja luetaan kerran niin nopeasti kuin ehditään ja suljetaan. Toinen lukukerta tuntuu turhalta.",
+    "words": "Anna toiselle kerralle uusi tehtävä: ”Lue nyt niin, että mummo kuulostaa voittajalta.” Tai: ”Etsi sana, jota et huomannut.”",
+    "watch": "Kenelläkään ei tarvitse olla mummoa. Kirjan voi yhdistää kehen tahansa aikuiseen, jonka luona on hauska käydä. Minne tämä menee? kertoo lajittelusta ja Pallo lätäkössä jalkapallosta: ne sopivat seuraavaan lukuhetkeen."
+   },
+   "routine": "Edellisen tunnin parit jatkavat. Kummallakin on oma Mummola kaupungissa. Ensimmäisellä kerralla sivut vuorotellaan, toisella kerralla toinen lukee kaiken ja toinen katselee kuvia. Mitä kuvissa on, mitä tekstissä ei sanota? Jutelkaa sitten, missä luokan lasten isovanhemmat tai muut tärkeät aikuiset asuvat: maalla, kaupungissa vai toisessa maassa."
+  },
+  "2:short-or-long-vowel": {
+   "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+   "objective": "Oppilas kuulee sanasta pitkän vokaalin, kertoo, missä tavussa se on, ja kirjoittaa sen kahdella kirjaimella.",
+   "note": {
+    "mistake": "Pitkä vokaali kuullaan sanan alusta, mutta kauempaa se karkaa: ”banani”, ”vapa”. Kaksi eri vokaalia, kuten sanassa leijona, lasketaan pitkäksi vokaaliksi.",
+    "words": "Pyydä: ”Taputa tavut. Missä tavussa ääni jää soimaan? Mikä sama kirjain tulee siihen kahdesti?”",
+    "watch": "Monessa kielessä vokaalin pituus ei muuta merkitystä, joten ero voi olla uusi asia korvalle. Silloin auttaa kuvapari: tuli ja tuuli. Kuuntelu ennen kirjoittamista on tämän jakson tärkein tapa, joten älä kiirehdi kynään."
+   },
+   "routine": "Kiinnitä taululle kuminauha. Sano nimiä, ruokia ja eläimiä, ja venytä kuminauhaa juuri siinä kohdassa, jossa vokaali on pitkä: Leena, vapaa, piirakka. Sano väliin myös hillo ja papukaija: niissä kuminauha ei veny. Yksi oppilas kerrallaan pääsee venyttäjäksi. Toisella tunnilla jokainen etsii luokasta kolme esinettä, joiden nimessä on pitkä vokaali, ja kirjoittaa nimet pieniin lappuihin."
+  },
+  "2:digraphs": {
+   "title": "Pitkät vokaalit lauseissa",
+   "objective": "Oppilas etsii lauseista samat kaksi vokaalia peräkkäin ja lukee sanat niin, että pituus kuuluu.",
+   "note": {
+    "mistake": "Silmä pysähtyy ensimmäiseen löytöön, ja saman sanan toinen pitkä vokaali jää laskematta. Myös kaksi konsonanttia ympyröidään.",
+    "words": "Neuvo tarkistamaan sana kerrallaan: ”Lue sana. Onko siinä etsimämme? Voiko niitä olla kaksi?”",
+    "watch": "Vuorossa on yksi vokaali kerrallaan, joten kopioita voi jakaa eri pöytiin: yhdessä etsitään aa, toisessa ii, kolmannessa ee. Ryhmät lukevat toisilleen omat lauseensa."
+   },
+   "routine": "Kirjoita taululle kolme lausetta ilman pitkiä vokaaleja: ”Lena syö puroa.” Mitä tässä kuuluisi lukea? Luokka lisää puuttuvat kirjaimet. Arkin lauseet luetaan ensin ääneen, vasta sitten ympyröidään ja lasketaan. Lopuksi pari vertaa lukuja: jos ne eroavat, lause luetaan uudestaan yhdessä sormella seuraten."
+  },
+  "K:read-picture-book#minikirjat-perunamaa-ja-nuotio": {
+   "title": "Minikirjat: perunamaa, nuotio ja ukkonen",
+   "objective": "Oppilas lukee kirjan syksystä ja löytää siitä sanoja, joissa on kaksi samaa kirjainta peräkkäin.",
+   "note": {
+    "mistake": "Kevät ja syksy sekoittuvat, ja lapsi luulee, että peruna kasvoi samana päivänä.",
+    "words": "Palaa sivuille: ”Mikä vuodenaika tällä sivulla on? Mikä sana sen kertoo? Montako kuukautta väliin mahtuu?”",
+    "watch": "Nuotiolla ja Ukkonen ovat samalla tasolla. Ukkonen neuvoo laskemaan salaman ja jyrinän välin. Jos joku lapsista pelkää ukkosta, valitkaa hänen kanssaan jompikumpi muu kirja."
+   },
+   "routine": "Tuo luokkaan itänyt peruna ja multaa ruukussa. Miksi joku sanoisi perunalle hyvästi? Kun arvaukset on kuultu, luetaan Hyvästi, peruna! Toisella lukukerralla oppilas alleviivaa kolme sanaa, joissa on kaksi samaa kirjainta peräkkäin, ja lukee ne parille. Perunan voi istuttaa ruukkuun ikkunalle ja katsoa, mitä tapahtuu."
+  },
+  "2:spelling-rules": {
+   "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+   "objective": "Oppilas kuulee, onko konsonantti sanassa lyhyt vai pitkä, ja kirjoittaa yhden tai kaksi kirjainta.",
+   "note": {
+    "mistake": "K, t ja p eivät soi, joten niiden pituutta on vaikea kuulla. ”Hämähäki” ja ”paketi” ovat tavallisia, samoin varmuuden vuoksi lisätty ylimääräinen kirjain: ”haikkara”.",
+    "words": "Kysy: ”Jäikö suu hetkeksi kiinni?” ja ”Mihin tavuun ensimmäinen k kuuluu, mihin toinen?”",
+    "watch": "Älä opeta sääntöä, jonka mukaan lyhyen vokaalin jälkeen tulee kaksi konsonanttia. Se pitää paikkansa joissakin kielissä mutta ei suomessa: tuli, tulli ja tuuli ovat kaikki oikeita sanoja. Suomessa kirjoitetaan niin kuin kuuluu."
+   },
+   "routine": "Pitkä k on hiljainen hetki. Sanokaa sana ”lak-ki” ja pysäyttäkää suu ennen toista tavua: lak… ki. Verratkaa sanaan ”laki”, jossa ei tarvitse odottaa. Kun hiljaisuus tuntuu suussa, kirjoitetaan kaksi kirjainta. Kokeilkaa samaa sanoilla mato ja matto. Toisella tunnilla täytetään ruudukko, ja kerran viikossa joku saa pitää ”pysähdysvahdin” tehtävää: hän nostaa käden joka pitkästä konsonantista, jonka opettaja sanoo."
+  },
+  "2:spelling-rules#m-n-r-ja-s-yksi": {
+   "title": "M, n, r ja s: yksi vai kaksi?",
+   "objective": "Oppilas päättelee tavujen avulla, kirjoitetaanko m, n, r tai s yhdellä vai kahdella kirjaimella.",
+   "note": {
+    "mistake": "Oppilas kirjoittaa kaksi kirjainta joka paikkaan, koska edellisillä tunneilla etsittiin pitkiä äänteitä: ”ommena”, ”vassara”.",
+    "words": "Anna taputuksen ratkaista: ”Ka-ne-li. Onko n:ää ensimmäisessä tavussa? Ei. Montako siis?”",
+    "watch": "Sanat, joissa on sekä pitkä vokaali että yksinäinen konsonantti, ovat hankalimpia: hiiri, saari. Kirjaa muistiin, kumpi oppilaalta jää kuulematta, vokaali vai konsonantti. Siitä näet, mihin tuntiin palataan."
+   },
+   "routine": "Nämä äänteet voi laulaa. Laulakaa ”kannnnu” ja tarkistakaa sitten, missä tavut vaihtuvat: kan-nu. Toinen n jää toisen tavun alkuun. Levitä lattialle kaksi hulavannetta. Oppilas hyppää ensimmäiseen, kun sanoo ensimmäisen tavun, ja toiseen, kun sanoo toisen. Jos sama äänne kuuluu kummassakin vanteessa, kirjoitetaan kaksi kirjainta. Hyppyjen jälkeen sanat kirjoitetaan vihkoon."
+  },
+  "2:spelling-rules#kumpi-on-oikein-lajittele-sanat": {
+   "title": "Kumpi on oikein? Lajittele sanat",
+   "objective": "Oppilas lajittelee sanat sen mukaan, onko niissä lyhyt vai pitkä konsonantti, ja perustelee valintansa.",
+   "note": {
+    "mistake": "Lajitellaan kirjoitusasun muistikuvan perusteella ja jätetään sana sanomatta ääneen. Kun kuva on vieras, nimeksi keksitään jotakin muuta kuin arkin tekijä tarkoitti.",
+    "words": "Nimetkää kuvat ennen alkua yhdessä. Kysy sitten: ”Sano se vielä. Pysähtyikö suusi?”",
+    "watch": "Perustelu on tärkeämpi kuin nopeus. Oppilas, joka vaihtaa korin kuunneltuaan sanan uudestaan, tekee juuri sitä, mitä sanelussakin tarvitaan."
+   },
+   "routine": "Pane luokan etuosaan kaksi koria, toiseen lappu ”yksi”, toiseen ”kaksi”. Jokainen saa esineen tai kuvan: mitta, nappi, kello, sakset, avain, pallo. Oppilas sanoo nimen, tekee sen kohdalla kädellä joko napin tai venytyksen ja pudottaa esineen koriin. Saako siirtää? Saa, jos osaa selittää. Toisella tunnilla ryhmät tekevät omat korit äänteille t ja p."
+  },
+  "K:read-picture-book#minikirjat-koulupaivasta": {
+   "title": "Minikirjat koulupäivästä",
+   "objective": "Oppilas lukee tekstin, joka kertoo tutusta koulutilanteesta, ja kertoo, miten hänen koulussaan toimitaan.",
+   "note": {
+    "mistake": "Lapsi jättää loppusivun yllätyksen huomaamatta, koska uskoo jo tietävänsä, miten harjoitus päättyy.",
+    "words": "Pyydä kertomaan omin sanoin: ”Mikä oli harjoitusta, mikä oikeaa?”",
+    "watch": "Muut kirjat ovat Terveydenhoitajalla ja Siskon läksyt. Ensimmäinen sopii viikolle, jolla luokassa on terveystarkastuksia. Kerro ennen hälytysharjoitusta lapsille, jotka säikähtävät kovaa ääntä."
+   },
+   "routine": "Kävelkää ensin luokan poistumisreitti ulos asti, rauhallisesti ja jonossa. Vasta sen jälkeen luetaan Palohälytys. Missä kohdassa kirja ja oma harjoituksenne olivat samanlaisia? Toinen lukukerta on lukuteatteri: yksi on opettaja, muut ovat luokka, ja viimeisellä sivulla kaikki kääntyvät katsomaan paloautoa."
+  },
+  "2:vowel-length-word-pairs": {
+   "title": "Kesto muuttaa merkityksen: tili ja tilli",
+   "objective": "Oppilas valitsee virkkeeseen sen sanaparin sanan, joka sopii merkitykseltään, ja kirjoittaa sen oikein.",
+   "note": {
+    "mistake": "Oppilas valitsee parista sanan, joka on tutumpi, eikä lue virkettä loppuun: ”Maljakossa on punainen kuka.”",
+    "words": "Lue virke ääneen oppilaan sanalla ja kysy: ”Voiko näin olla?” Useimmiten hän kuulee virheen itse.",
+    "watch": "Puuroa ohuempi velli ja vanha varastorakennus aitta ovat monelle outoja, joten kerro ne ensin. Hyvässä parissa muuttuu vain äänteen pituus. Jos oppilas keksii parin pallo ja palli, kerro, että niissä vaihtui kokonainen äänne."
+   },
+   "routine": "Lue tärkeä ilmoitus: ”Liikuntasalin lattialle on tuotu uusi, pehmeä mato!” Miksi kaikki nauravat? Mikä kirjain unohtui? Etsikää lisää sanoja, joista yksi kirjain tekee toisen sanan: tapan ja tapaan, muta ja mutta. Parit piirtävät yhden parin samalle paperille vierekkäin. Toisella tunnilla kuvat kiertävät, ja muut kirjoittavat niistä virkkeen."
+  },
+  "2:spelling-rules#kukka-ja-kukat-kaksoiskonsonantti-lyhenee": {
+   "title": "Kukka ja kukat: kaksoiskonsonantti lyhenee",
+   "objective": "Oppilas huomaa, että kk, pp ja tt lyhenevät monikossa, ja kirjoittaa molemmat muodot oikein.",
+   "note": {
+    "mistake": "Monikkoon jätetään molemmat kirjaimet: ”lakkit”. Toisaalta ”lakkeja” kirjoitetaan yhdellä k:lla, vaikka siinä niitä on kaksi.",
+    "words": "Sano molemmat ääneen ja pysähdy: ”Lak-ki. La-kit. Kuuluiko tauko kummassakin?”",
+    "watch": "Suomea äidinkielenään puhuva osaa tämän puheessa jo valmiiksi, ja tehtävä on huomata se. S2-oppilas tarvitsee parit mallina seinälle. Nimeä astevaihtelu ei tarvitse opetella, vaikka se lukee arkin otsikossa."
+   },
+   "routine": "Rakenna kioski: yksi lakki, kaksi lakkia, monta… Mitä lapussa lukee, kun hyllyssä on kaikki lakit? Asiakkaat ostavat ensin yhden, sitten kaikki: ”Ostan tuon lakin. Ostan nuo lakit.” Mihin toinen k katosi? Toisella tunnilla myydään purkkeja, sukkia ja nappeja ja kirjoitetaan hintalaput pareittain. Sen jälkeen sääntökirjaimet etsitään arkin sanoista."
+  },
+  "2:dictation-vowel-length": {
+   "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
+   "objective": "Oppilas kirjoittaa kuulemansa sanat ja virkkeet ja tarkistaa itse, onko kirjaimia yksi vai kaksi.",
+   "note": {
+    "mistake": "Kiire näkyy: kirjoitetaan ensimmäinen ääni ja loppu unohtuu. Tarkistaessa katsotaan vain, näyttääkö sana oikealta.",
+    "words": "Muistuta ennen korjaamista: ”Lue se, mitä kirjoitit, älä sitä, mitä tarkoitit.”",
+    "watch": "Sanele tavallisella puheäänellä. Jos venytät äänteitä, mittaat omaa ääntäsi etkä lapsen kuuntelua. Kokoa itsellesi luokan kolme yleisintä virhettä: ne ovat seuraavan viikon aamutehtäviä."
+   },
+   "routine": "Ensimmäinen tunti on juoksusanelu. Kiinnitä käytävän seinälle kuusi sanaa: maali, sukka, sade, lippu, viinirypäle, porras. Toinen parista käy lukemassa sanan ja palaa sanelemaan sen, toinen kirjoittaa, ja puolivälissä vaihdetaan. Toisella tunnilla sanelet arkin sanat rauhallisesti: ensin sana, sitten virke, sitten sana uudestaan. Lopuksi jokainen lukee oman paperinsa puoliääneen ja korjaa toisella värillä."
+  },
+  "K:read-picture-book#valitsen-minikirjan-ja-perustelen": {
+   "title": "Valitsen minikirjan ja kerron, miksi",
+   "objective": "Oppilas valitsee kolmesta kirjasta yhden, lukee sen ja kertoo valintansa syyn.",
+   "note": {
+    "mistake": "Syy on ”koska se on kiva” tai ”koska kaverikin otti”, eikä kuulija saa tietää kirjasta mitään.",
+    "words": "Jatka kysymällä: ”Mikä siinä kiinnosti: aihe, kuva, pituus vai jännitys?”",
+    "watch": "Kirjat ovat Kuka kulki pihalla?, Koira töissä ja Apua tulee!, kaikki tasoa F. Virkkeet ovat vähän pitempiä kuin tasolla E. Jos kirja osoittautuu liian raskaaksi, sen saa vaihtaa ilman selityksiä."
+   },
+   "routine": "Pidä kirjakauppaa. Esittele kolme kirjaa yhdellä virkkeellä: hiekassa kulkee outo jälkijono, koira ei leiki, koska on töissä, tuuli yltyy eikä vene pääse rantaan. Ostaja kertoo syyn ennen kuin saa kirjansa: ”Otan tämän, koska…” Lukemisen jälkeen hän palaa kauppaan ja kertoo, pitikö mainos paikkansa."
+  },
+  "2:syllable-rules": {
+   "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+   "objective": "Oppilas jakaa sanan tavuihin kahden säännön avulla ja laskee tavut.",
+   "note": {
+    "mistake": "Vokaalipari halkaistaan aina tai ei koskaan: ”ko-ira”, mutta ”kor-kea”. Sanasta, jossa on kolme konsonanttia peräkkäin, siirtyy liikaa seuraavaan tavuun: ”po-rkka-na”.",
+    "words": "Opettele kysymään näin: ”Etsi vokaali. Mikä konsonantti on juuri sen edessä? Viiva siihen eteen.”",
+    "watch": "Vokaalien kohdalla luota puheeseen: kor-ke-a, koi-ra. Yhdyssana jaetaan ensin osien välistä. Tavutuksesta on hyötyä heti seuraavassa tunnissa, kun sana ei mahdu riville."
+   },
+   "routine": "Tavuta väärin ja anna luokan suuttua: ”ki-ssa, ku-kka, lu-kea, ko-ira”. Miksi nämä kuulostavat oudoilta? Kirjoittakaa oikeat jaot viereen ja etsikää niistä säännöt itse, ennen kuin kukaan lukee ne arkista. Ensimmäinen sääntö: tavu alkaa konsonantista, jonka jäljessä on vokaali. Toinen: vokaalit erotetaan, jos ne eivät kuulu samaan tavuun. Toisella tunnilla kirjoitetaan tavuina itse valittuja nimiä."
+  },
+  "3:hyphenate-at-line-end": {
+   "title": "Sana ei mahdu riville: tavuviiva",
+   "objective": "Oppilas jakaa sanan rivin lopussa tavurajasta ja kirjoittaa tavuviivan ylemmälle riville.",
+   "note": {
+    "mistake": "Viiva tulee vasta seuraavan rivin alkuun tai unohtuu kokonaan. Sana katkeaa siitä, missä paperi loppuu: ”opett-aja”.",
+    "words": "Neuvo: ”Taputa ensin sana, katso sitten, montako tavua mahtuu.” Yksi vokaali ei jää yksin riville, joten omena jaetaan ome-na.",
+    "watch": "Sanan saa aina kirjoittaa kokonaan seuraavalle riville. Moni tekee niin koko vuoden, ja se on oikein. Näppäimistöllä kone hoitaa asian itse."
+   },
+   "routine": "Teippaa taululle kapea paperi ja kirjoita sille suurin kirjaimin niin pitkä sana, että tila loppuu. Mitä nyt? Kuunnelkaa ehdotukset: pienempi teksti, reunaan ylöspäin, kokonaan seuraavalle riville. Näytä sitten, miten kirjoissa tehdään, ja etsikää sanomalehden palstalta viisi tavuviivaa. Arkin ruudukossa yksi kirjain vie yhden ruudun, ja viivakin tarvitsee omansa."
+  },
+  "1:syllables-split#tavupalapeli-kokoa-sanat": {
+   "title": "Tavupalapeli: kokoa sanat",
+   "objective": "Oppilas kokoaa sekaisin olevista tavuista sanan ja kirjoittaa sen yhteen.",
+   "note": {
+    "mistake": "Oppilas yhdistää kaksi tavua, joista syntyy jokin sana, eikä huomaa, että pala jäi yli.",
+    "words": "Kysy: ”Käytitkö kaikki palat? Lue sana. Onko sinulla tällainen kotona tai oletko nähnyt sen?”",
+    "watch": "Pala kerrallaan ääneen sanominen auttaa enemmän kuin palojen siirtely hiljaa. Kun leikkaat omia paloja, tarkista, ettei samoista tavuista saa kahta eri sanaa."
+   },
+   "routine": "Kirjoita kirjekuoriin tavut paperisuikaleille: yhdessä kuoressa hä-mä-häk-ki, toisessa man-sik-ka, kolmannessa pe-ru-na. Ryhmä saa kuoren ja kokoaa sanan pöydälle. Kun sana on valmis, joku vetää yhden palan pois, ja seuraava ryhmä keksii, mikä puuttuu. Taputa tavut -työkalulla voi tarkistaa jaon. Haastavammassa arkissa jokainen tekee oman palapelin kaverille."
+  },
+  "K:read-decodable-text#minikirjat-vaihe-17-pitkat-sanat": {
+   "title": "Minikirjat, vaihe 17: pitkät sanat",
+   "objective": "Oppilas lukee pitkän sanan osissa ja sanoo sen sitten kokonaisena osana virkettä.",
+   "note": {
+    "mistake": "Pitkän sanan loppu arvataan: ”taskulampun” luetaan ”taskulamppu”, vaikka virke jää silloin kesken.",
+    "words": "Peitä sanan loppu kortilla. ”Lue tämä osa. Nyt seuraava. Sano ne yhteen ja lue virke alusta.”",
+    "watch": "Kirjat Sadetakki ja saappaat ja Pizza palaa uunissa ovat lyhyempiä. Näiden jälkeen kaikki suomen kirjaimet ja pituudet on luettu, joten lapsi voi avata minkä tahansa kirjaston helppolukuisen kirjan."
+   },
+   "routine": "Ota mukaan makuupussi ja kysy, montako sanaa sen nimessä on. Maku ja pussi? Ei, vaan makuu ja pussi. Kirjassa Makuupussi metsässä on lisää tällaisia: etsikää taskulamppu ja villasukka, ja vetäkää sormella raja osien väliin. Lukekaa sitten laavulla, siis pöytien alla, pimennetyssä luokassa."
+  },
+  "2:word-monsters": {
+   "title": "Sanahirviö: lue pitkä sana osissa",
+   "objective": "Oppilas jakaa monesta sanasta kootun yhdyssanan osiin ja päättelee viimeisestä osasta, mitä sana tarkoittaa.",
+   "note": {
+    "mistake": "Selitys tehdään ensimmäisestä osasta: joulukuusenkynttilä on ”joulu”. Kun sana on pitkä, lapsi lukee alun ja keksii lopun.",
+    "words": "Aloita lopusta: ”Mikä se on? Entä millainen?” Sitten vielä: ”Mihin sitä käytetään?”",
+    "watch": "Naurua saa tulla. Pitkät sanat pelottavat vähemmän, kun niitä on itse rakennettu. Poikkeuksia löytyy: pesukarhu ei ole karhu. Jos joku keksii tällaisen, kirjoittakaa se omalle listalleen."
+   },
+   "routine": "Kirjoita taululle ”syntymäpäiväkakkukynttilä” ja peitä se. Paljasta osa kerrallaan ja anna luokan lukea ääneen: syntymä, päivä, kakku, kynttilä. Mikä se lopulta on? Kynttilä. Toisella tunnilla ryhmä saa viisi sanakorttia ja rakentaa niistä mahdollisimman pitkän hirviön, piirtää sen ja selittää, mihin sitä tarvitaan. Hirviöt asuvat luokan ovessa."
+  },
+  "2:nk-to-ng": {
+   "title": "Kenkä ja kengät: nk vai ng?",
+   "objective": "Oppilas kirjoittaa sanan nk:lla tai ng:llä sen mukaan, onko äng-äänne lyhyt vai pitkä.",
+   "note": {
+    "mistake": "Monikkoon kopioidaan yksikön kirjaimet, ”kenkät”. Toinen jättää g:n pois: ”kenät”.",
+    "words": "Kysy: ”Kuuluuko siinä k?” Jos kuuluu, kirjoita nk. Jos ei kuulu, kirjoita ng.",
+    "watch": "Kuningas ja rengas toimivat toisin päin: monikossa ng vaihtuu nk:ksi. Jätä ne haastavampaan arkkiin. Muille riittää tänään, että pari kenkä – kengät on seinällä mallina."
+   },
+   "routine": "Pane käsi nenän viereen ja sano kenkä, sitten kengät. Missä ääni syntyy? Äng-äänteellä ei ole omaa kirjainta, joten se lainaa kaksi. Lyhyt ennen k:ta kirjoitetaan nk, pitkä vokaalien välissä ng. Pelatkaa ”yksi vai monta”: heität pallon ja sanot ”vanki”, kiinni ottaja vastaa ”vangit”. Toisella tunnilla täytetään arkin sanat ja kerätään luokan oma ng-seinä."
+  },
+  "2:vowel-harmony": {
+   "title": "Talossa ja kylässä: -ssa vai -ssä?",
+   "objective": "Oppilas valitsee sanan vokaalien perusteella päätteen, jossa on a, tai päätteen, jossa on ä.",
+   "note": {
+    "mistake": "Kun sanassa on vain e tai i, pääte arvataan: ”tiella”. Yhdyssanassa katsotaan alkuosaa, vaikka loppuosa ratkaisee.",
+    "words": "Neuvo: ”Etsi ensin a, o ja u. Löytyikö? Silloin a. Jos ei löytynyt yhtään, ä.”",
+    "watch": "Suomea lapsesta asti puhunut kuulee oikean muodon ja tarvitsee sääntöä vain tarkistamiseen. S2-oppilaalle sääntö on arjen työkalu: teippaa vokaalitalot hänen pulpettiinsa."
+   },
+   "routine": "Piirrä taululle kaksi taloa. Toisessa asuvat a, o ja u, toisessa ä, ö ja y. E ja i kulkevat vapaasti kummassakin. Jaa sanoja: pallo, pöllö, tuoli, tyyny. Kumpaan taloon sana kuuluu, ja kumman päätteen se saa mukaansa? Toisella tunnilla piilotetaan nalle, ja muut kysyvät: ”Onko se kaapissa? Onko se hyllyllä?” Jokainen kysymys kirjoitetaan ylös."
+  },
+  "K:read-picture-book#minikirjat-syysmetsasta": {
+   "title": "Minikirjat syysmetsästä",
+   "objective": "Oppilas lukee tietoa metsästä ja tunnistaa lukemansa avulla kolme puuta.",
+   "note": {
+    "mistake": "Kuusi ja mänty menevät sekaisin, koska molemmissa on neulasia, tai lapsi lukee puun nimen kuvasta eikä tekstistä.",
+    "words": "Pyydä todiste kirjasta: ”Mikä virke kertoo, että tämä on mänty? Lue se puulle.”",
+    "watch": "Missä rasti on? käy yhteen liikunnan suunnistuksen kanssa. Minne sarvet katosivat? kertoo hirvestä. Jos piha on kaukana metsästä, riittää yksi oksa kutakin puuta luokan pöydällä."
+   },
+   "routine": "Pane kassiin kuusen oksa, männyn oksa ja koivun oksa. Oppilas tunnustelee, muut kuuntelevat hänen kuvailuaan. Avatkaa sitten Kolme tuttua puuta: mitä kukin puu antaa ihmiselle tai eläimelle? Lukemisen jälkeen lähdetään pihalle etsimään samat puut. Mukana on kirja, ja puun vieressä luetaan juuri se sivu."
+  },
+  "2:sentence-boundaries": {
+   "title": "Iso alkukirjain ja piste",
+   "objective": "Oppilas kirjoittaa virkkeen alkuun ison kirjaimen ja loppuun pisteen ja erottaa kaksi yhteen kirjoitettua virkettä.",
+   "note": {
+    "mistake": "Piste tulee jokaisen rivin loppuun, vaikka virke jatkuisi seuraavalla rivillä. Iso kirjain ilmestyy keskelle sanaa, jos kirjain on oppilaan suosikki.",
+    "words": "Kysy: ”Mistä kerrotaan ensin? Mitä sitten sanotaan uutta?” Uuden ajatuksen kohdalla: ”Hengitä, laita piste, aloita isolla.”",
+    "watch": "Oman tekstin pisteet ovat vaikeampia kuin arkin. Kun luet oppilaan tarinaa, lue se ääneen täsmälleen niin kuin se on merkitty. Pitkä hengästynyt jono naurattaa ja opettaa."
+   },
+   "routine": "Lue yhteen hengenvetoon: ”mummo tuli kylään hänellä oli kassi kassissa oli kissa”. Missä olisit halunnut hengittää? Luokka lukee mukana ja läimäyttää kädet yhteen siinä, missä yksi ajatus päättyy. Toisella tunnilla kaksi yhteen kirjoitettua virkettä leikataan saksilla erilleen, ja kumpikin puolikas saa oman ison kirjaimen ja oman pisteen."
+  },
+  "2:sentence-types": {
+   "title": "Piste, kysymysmerkki vai huutomerkki?",
+   "objective": "Oppilas valitsee virkkeelle lopetusmerkin sen mukaan, kerrotaanko, kysytäänkö vai huudahdetaanko.",
+   "note": {
+    "mistake": "Oppilas laittaa kysymysmerkin kaikkeen, mikä on epävarmaa, ja huutomerkkejä monta peräkkäin. Kysymys ilman kysymyssanaa jää tunnistamatta.",
+    "words": "Ohjaa silmä oikeaan paikkaan: ”Katso ensimmäistä sanaa. Onko se kysymyssana, vai onko sen lopussa -ko tai -kö?”",
+    "watch": "Kirjoitetussa suomessa kysymys ei synny äänensävystä. Toisesta kielestä tuttu tapa nostaa ääntä ei siis riitä. Yksi huutomerkki on tarpeeksi, ja tavallinen virke pärjää pisteellä."
+   },
+   "routine": "Kirjoita taululle ”Mummo tulee”. Sano se kolmella äänellä: tavallisesti, ihmetellen ja riemuiten. Luokka näyttää merkin kehollaan: nyrkki on piste, koukistettu käsi kysymysmerkki, suora käsi huutomerkki. Etsi sitten, mistä kysymyksen tunnistaa ilman ääntä. Toisella tunnilla väitteistä tehdään kysymyksiä: ”Koira haukkuu.” ”Haukkuuko koira?”"
+  },
+  "2:sentence-boundaries#mika-merkki-sopii-loppuun": {
+   "title": "Mikä merkki sopii loppuun?",
+   "objective": "Oppilas päättää itse, mihin virke loppuu ja kumpi merkki siihen kuuluu, piste vai kysymysmerkki.",
+   "note": {
+    "mistake": "Molemmat virkkeet saavat saman merkin, tai koko rivi luetaan yhdeksi pitkäksi virkkeeksi.",
+    "words": "Jaa työ kolmeen vaiheeseen: ”Missä on raja? Kysyykö ensimmäinen jotakin? Entä toinen?”",
+    "watch": "Jos raja löytyy mutta merkki ei, palatkaa edellisen tunnin kädenliikkeisiin. Jos raja ei löydy, tarvitaan lisää ääneen lukemista, ei lisää täytettävää."
+   },
+   "routine": "Aloittakaa leikillä: kaksi oppilasta juttelee puhelimessa, ja sinä kirjoitat keskustelun taululle ilman ainoatakaan merkkiä. Kun sen lukee, ei tiedä, kumpi kysyi. Luokka korjaa sen yhdessä. Arkilla samalla rivillä on kaksi virkettä, ja toinen niistä voi olla kysymys. Raja etsitään ensin, merkki vasta sen jälkeen."
+  },
+  "2:capitals-special-names": {
+   "title": "Tutut erisnimet alkavat isolla",
+   "objective": "Oppilas erottaa ihmisen, eläimen ja paikan nimen muista sanoista ja kirjoittaa nimen isolla alkukirjaimella.",
+   "note": {
+    "mistake": "Kaikki tärkeältä tuntuva kirjoitetaan isolla: ”Maanantaina”, ”Joulu”, ”Koira”. Oma nimi kirjoitetaan oikein, mutta kaverin nimi pienellä.",
+    "words": "Kysy: ”Onko tämä juuri yhden oma nimi vai sana, joka sopii moneen?”",
+    "watch": "Englannissa ja joissakin muissa kielissä viikonpäivät ja kielet alkavat isolla, suomessa eivät. Maan nimi on Suomi, mutta kieli on suomi. Tästä voi puhua, vaikka sitä ei vielä harjoitella."
+   },
+   "routine": "Kävele luokassa ja kiinnitä keltaisia lappuja: tuoli, ovi, Sanna, taulu, Jyväskylä. Missä on iso kirjain, ja miksi? Tuoleja on paljon, mutta tämä Sanna on juuri tämä Sanna. Pyydä jokaista kirjoittamaan kolme lappua: ihmisen, eläimen ja paikan nimi. Suomen kartalle kiinnitetään paikat, joissa luokan lapset ovat käyneet."
+  },
+  "2:question-words": {
+   "title": "Tee kysymyksiä kuvasta",
+   "objective": "Oppilas tekee kysymyksen, johon annettu sana tai kuva vastaa, ja valitsee siihen sopivan kysymyssanan.",
+   "note": {
+    "mistake": "Kysymys tehdään koko virkkeestä eikä siitä kohdasta, joka on korostettu. Samalla sanalla, yleensä kuka tai mitä, kysytään kaikkea.",
+    "words": "Osoita korostettua kohtaa: ”Kertooko tämä ajan, paikan vai ihmisen? Mikä kysymyssana etsii sitä?”",
+    "watch": "Miksi ja miten ovat hankalimmat, koska niihin ei löydy vastausta yhdestä sanasta. Kuvasta kysyttäessä jokainen kysymys kelpaa, kunhan siihen voi vastata katsomalla tai päättelemällä."
+   },
+   "routine": "Tänään opettaja on se, joka vastaa. Pidä kädessäsi suljettua laatikkoa ja sano: ”Eilen illalla.” Mikä oli kysymys? ”Siskoni.” Entä nyt? Kun luokka on keksinyt muutaman, parit jatkavat: toinen antaa vastauksen, toinen kysymyksen. Kaikki kuusi kysymyssanaa ovat taululla ja saavat viivan, kun niitä on käytetty."
+  },
+  "K:read-picture-book#minikirjan-kysymykset": {
+   "title": "Teen kysymyksiä minikirjasta",
+   "objective": "Oppilas lukee kirjan ja tekee siitä kaksi kysymystä, joihin kirjasta löytyy vastaus.",
+   "note": {
+    "mistake": "Kysymykseen ei löydy vastausta kirjasta: ”Minkä värinen raketti on?” Tai siihen voi vastata vain kyllä tai ei.",
+    "words": "Testaa yhdessä: ”Lue kysymyksesi ja etsi vastaus sormella. Löytyikö?” Jos ei, vaihda kysymyssana.",
+    "watch": "Kysymysten tekeminen kertoo ymmärtämisestä enemmän kuin niihin vastaaminen. Valo merellä kertoo majakasta ja Vaarin sata lehmää käpylehmistä. Käpylehmiä voi rakentaa välitunnilla."
+   },
+   "routine": "Kuka sammutti kuun? on kysymys jo nimessä. Luetaan ja etsitään vastaus. Sitten jokainen kirjoittaa kaksi omaa kysymystä samasta kirjasta ja muistaa ison kirjaimen ja kysymysmerkin. Laput kootaan lakkiin. Nosta yksi, lue se, ja luokka hakee sivun, jolla vastaus on. Illalla voi katsoa taivaalle: näkyykö kuu tänään?"
+  },
+  "1:unscramble-sentence#onko-tama-virke-yhdista-puolikkaat": {
+   "title": "Onko tämä virke? Yhdistä puolikkaat",
+   "objective": "Oppilas tunnistaa, milloin ajatus on kokonainen, ja yhdistää puolikkaat järkeväksi virkkeeksi.",
+   "note": {
+    "mistake": "Oppilas pitää lyhyttä virkettä keskeneräisenä ja pitkää sanajonoa valmiina: ”pieni siili lehtikasassa” näyttää kokonaiselta.",
+    "words": "Kysy: ”Mitä siili tekee? Lukeeko se tässä?” ja ”Jäitkö odottamaan jotakin?”",
+    "watch": "Pilkku on puolikkaissa valmiina, eikä sen sääntöä opeteta vielä. Riittää, että lapsi huomaa: pilkun kohdalla voi hengittää, ja jatkoa tulee."
+   },
+   "routine": "Aloita ja jätä kesken: ”Kun avasin jääkaapin…” Hiljaisuus. Mitä luokka odottaa? Sano sitten: ”Kissa nukahti.” Se on lyhyt, mutta valmis. Leikkaa kymmenen virkettä kahtia ja jaa puolikkaat. Jokainen etsii parin, ja parit lukevat virkkeensä ääneen. Hassutkin saavat jäädä, jos niissä on järkeä alusta loppuun."
+  },
+  "1:joining-words": {
+   "title": "Ja, mutta, koska: yhdistä virkkeet",
+   "objective": "Oppilas yhdistää kaksi ajatusta sanalla ja, mutta, koska tai joten niin, että merkitys säilyy.",
+   "note": {
+    "mistake": "Koska ja joten vaihtuvat, ja syy muuttuu seuraukseksi: ”Olin kipeä, koska jäin kotiin.” Kirjoitelmissa kaikki yhdistetään sanoilla ”ja sitten”.",
+    "words": "Kysy järjestystä: ”Kumpi tapahtui ensin? Kumpi on syy?” Koska-sanan jälkeen tulee syy, joten-sanan jälkeen seuraus.",
+    "watch": "Jos virke on järkevä myös toisella sanalla, anna oppilaan perustella se. Seuraavassa omassa tekstissä pyydetään jokaiselta yksi mutta tai koska. Se näkyy heti rikkaampana kielenä."
+   },
+   "routine": "Neljä oppilasta saa kyltin: ja, mutta, koska, joten. Kaksi muuta asettuu heidän molemmille puolilleen ja sanoo virkkeensä: ”Jää on ohutta.” ”Emme luistele.” Kuka kylteistä astuu väliin? Entä jos virkkeet vaihtavat paikkaa? Silloin tarvitaan toinen kyltti. Kun järjestys on tuntunut omissa jaloissa, tehdään arkki."
+  },
+  "2:expansion-test": {
+   "title": "Laajenna virkettä: missä, milloin, miten?",
+   "objective": "Oppilas lisää virkkeeseen paikan, ajan ja tavan ja kokeilee, mistä sanasta virkkeen voi aloittaa.",
+   "note": {
+    "mistake": "Lisätään samaa lajia monta kertaa: ”metsässä, puussa, oksalla”, mutta aika puuttuu. Iso alkukirjain jää sanaan, joka oli alussa ennen siirtoa.",
+    "words": "Käy kysymykset läpi sormilla: ”Missä? Milloin? Miten? Kumpaan se ei vielä vastaa?”",
+    "watch": "Suomessa sanojen järjestys on vapaa, mutta paino siirtyy. Yön voi korostaa panemalla sen alkuun. Kaikkia kolmea tietoa ei tarvita jokaiseen virkkeeseen: kirjoittaja päättää, mikä lukijaa auttaa."
+   },
+   "routine": "Kirjoita leveälle paperiliuskalle ”Siili tuhisee.” Kaksi oppilasta pitää sitä. Lisää liuskoja: yöllä, pensaassa, vihaisesti. Uudet pitelijät etsivät paikkansa riviin, ja luokka lukee koko virkkeen. Nyt vaihdetaan: aika menee ensimmäiseksi. Kuulostaako yhä hyvältä? Toisella tunnilla parit laajentavat virkettä, jonka he poimivat omasta aikaisemmasta tekstistään."
+  },
+  "2:build-on-others-talk": {
+   "title": "Ryhmäkeskustelu: jatka ja kysy lisää",
+   "objective": "Oppilas jatkaa kaverin ajatusta, kysyy siitä lisää tai on kohteliaasti eri mieltä ja kertoo syyn.",
+   "note": {
+    "mistake": "Jokainen odottaa omaa vuoroaan ja sanoo sen, minkä oli jo valmiiksi miettinyt. Edellinen ajatus jää ilmaan. ”Ei käy” lopettaa keskustelun ilman syytä.",
+    "words": "Anna alkuja, joista valita: ”Olen samaa mieltä, koska…”, ”Olen eri mieltä, koska…”, ”Voisitko kertoa lisää…?”",
+    "watch": "Kerran päivässä yksi hyvä kysymys riittää, vaikka vain viisi minuuttia ennen ruokailua. Hiljainen oppilas saa ensin kertoa ajatuksensa parille, ja pari vie sen ryhmään."
+   },
+   "routine": "Heitä luokalle kysymys, johon ei ole yhtä vastausta: ”Pitäisikö välitunnilla saada kiivetä puuhun?” Kirjoita puheenvuorot taululle peräkkäin ja vedä niiden välille lanka, kun toinen liittyy edelliseen. Irrallinen vuoro jää ilman lankaa. Toisella tunnilla neljän hengen ryhmät keskustelevat itse, ja yksi langanvetäjä tarkkailee."
+  },
+  "2:discussion-roles": {
+   "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja aikavahti",
+   "objective": "Oppilas toimii ryhmässä sovitussa roolissa ja kertoo, miten rooli auttoi ryhmää.",
+   "note": {
+    "mistake": "Puheenjohtaja luulee saavansa päättää. Kirjuri jää kirjoittamaan omia ajatuksiaan, ja kannustaja sanoo kaikesta ”hyvä”.",
+    "words": "Anna jokaiselle repliikki: ”Nyt on sinun vuorosi.” ”Kirjoitanko näin?” ”Meillä on kaksi minuuttia.” ”Hyvä, että keksit…”",
+    "watch": "Vaihda roolit joka kerta ja merkitse, kuka on ollut mitäkin. Oppilas, jonka on vaikea odottaa, onnistuu usein aikavahtina: hänellä on lupa seurata kelloa."
+   },
+   "routine": "Anna ensin neljän hengen ryhmille kolmen minuutin tehtävä ilman rooleja: keksikää nimi koulun uudelle portaikolle. Mitä tapahtui? Kuka puhui, kuka kirjoitti, huomasiko kukaan kelloa? Sen jälkeen jaetaan roolikortit ja annetaan uusi tehtävä. Neljäs rooli on kannustaja: hän sanoo ääneen yhden asian, joka onnistui."
+  },
+  "2:tell-an-event-orally": {
+   "title": "Kerron, mitä tapahtui",
+   "objective": "Oppilas kertoo jotakin itselleen sattunutta niin, että kuulija saa tietää, kuka, missä, milloin, mitä tapahtui ja miten kävi.",
+   "note": {
+    "mistake": "Kertoja unohtaa, ettei kuulija ollut paikalla: ”Ja sitten se sanoi sille.” Paras kohta kerrotaan heti ensimmäisenä, ja loppu lässähtää.",
+    "words": "Auta kysymällä: ”Kuka se on?” ja ”Missä te silloin olitte?” Jännitystä saa sanoilla yhtäkkiä ja lopulta.",
+    "watch": "Kaikkea ei tarvitse kertoa. Sano se ääneen: voit valita pienen ja hauskan asian. Oppilas, joka jännittää luokan edessä, kertoo vain parille, ja se on aivan yhtä arvokasta."
+   },
+   "routine": "Kerro sattumus, josta puuttuu puolet: ”Se putosi, ja kaikki nauroivat.” Anna luokan kysellä, kunnes tarina on kokonainen. Mitä kuulijan täytyy tietää? Kysymyssanat jäävät taululle. Tarinanaru auttaa panemaan kohdat järjestykseen. Toisella tunnilla kerrotaan parille ilman paperia, ja kuulija saa esittää kaksi kysymystä."
+  },
+  "2:listen-with-a-purpose": {
+   "title": "Kuuntelutehtävä: kuuntele tarkasti",
+   "objective": "Oppilas lukee tehtävän ennen kuuntelua ja löytää kuulemastaan tekstistä vastaukset.",
+   "note": {
+    "mistake": "Oppilas kirjoittaa ensimmäiseen kysymykseen vastausta niin keskittyneesti, että loppu tarinasta menee ohi.",
+    "words": "Sano ennen toista kertaa: ”Minkä kohdan haluat tällä kerralla tarkistaa?” Lopuksi: ”Mikä auttoi sinua kuuntelemaan?”",
+    "watch": "Puhu niin kuin puhut muutenkin, äläkä hidasta. Oppilas, joka kuulee huonosti tai oppii vielä suomea, istuu lähellä ja näkee kasvosi. Kolmaskin kuuntelukerta on sallittu."
+   },
+   "routine": "Hiljentykää minuutiksi ja kuunnelkaa vain luokkaa: patteri, käytävän askeleet, jonkun vatsa. Kun tiedät, mitä etsit, kuulet enemmän. Siksi kysymykset luetaan ennen tarinaa. Lue teksti opettajan sivulta rauhallisesti kahteen kertaan. Ensimmäisellä kerralla kynät ovat pöydällä, toisella merkitään."
+  },
+  "2:give-oral-instructions": {
+   "title": "Piirrä, mitä sanon",
+   "objective": "Oppilas piirtää suullisen ohjeen mukaan ja antaa itse ohjeita, joista selviää, mitä, millainen ja missä.",
+   "note": {
+    "mistake": "Ohjaaja näyttää kädellä ilmassa tai sanoo ”tohon”. Piirtäjä aloittaa ennen kuin ohje on loppunut.",
+    "words": "Pyydä täydentämään: ”Mitä? Millainen? Missä?” Piirtäjä saa kysyä: ”Kummalle puolelle?”",
+    "watch": "Kahden kuvan ero ei ole kummankaan virhe. Kysykää yhdessä, mikä sana olisi auttanut. Samaa taitoa tarvitaan, kun selitetään tie kotiin tai hätäkeskukselle, missä ollaan."
+   },
+   "routine": "Pyydä yhtä oppilasta ohjaamaan sinua taululla: ”Piirrä talo.” Piirrä se tahallasi nurkkaan, ylösalaisin ja pikkuruisena. Mitä ohjeesta puuttui? Kootkaa apusanat: vasemmalla, yläpuolella, takana, vieressä. Arkin piirroksen ohjaat sinä. Toisella tunnilla parit istuvat selät vastakkain, ja toinen kuvailee piirtämänsä pienen kuvan viidellä ohjeella."
+  },
+  "2:listen-and-comment": {
+   "title": "Kuuntele ja anna palaute",
+   "objective": "Oppilas kuuntelee esityksen loppuun ja kertoo puhujalle tarkasti yhden asian, joka onnistui, tai kysyy lisää.",
+   "note": {
+    "mistake": "Palaute koskee puhujaa eikä esitystä: ääntä, vaatteita, jännitystä. Kysymys onkin oma kertomus: ”Minullakin on hamsteri, ja se…”",
+    "words": "Kolme alkua riittää: ”Pidin siitä, että…”, ”Opin, että…”, ”Haluaisin tietää…”",
+    "watch": "Puhuja valitsee kaksi, joilta hän haluaa palautteen. Silloin sen vastaanottaminen ei pelota. Kun palaute on tarkkaa, myös jännittäjä uskaltaa seuraavalla viikolla."
+   },
+   "routine": "Pidä itse kahden minuutin esitys lempikupistasi, ja pyydä palautetta. Kirjoita kaikki kommentit ylös. Mistä niistä sinulle on apua seuraavalla kerralla? ”Kiva” ei kerro mitään, mutta ”Näin kupin särön, koska näytit sen läheltä” kertoo. Harjoitelkaa sen jälkeen arkin esityksellä, ennen kuin kukaan oppilas asettuu puhujaksi."
+  },
+  "K:read-picture-book#minikirja-aaneen-ryhmalle": {
+   "title": "Luen minikirjan ryhmälle",
+   "objective": "Oppilas harjoittelee lyhyen kirjan ja lukee sen kolmelle kuulijalle niin, että he ymmärtävät sen.",
+   "note": {
+    "mistake": "Lukija pitää kirjan kasvojensa edessä ja puhuu paperille. Toinen kiirehtii, jotta vuoro olisi ohi.",
+    "words": "Neuvo: ”Lue virke, katso kuulijoihin, käännä sivu.” Kuulijalle: ”Kerro, minkä kuvan näit mielessäsi.”",
+    "watch": "Kirjat ovat Merellä kouluun, Millainen sää tänään on? ja Mistä reiät tulivat? Ryhmälle lukeminen on helpompaa kuin luokalle. Kenenkään lukemista ei arvostella, eikä virheitä lasketa."
+   },
+   "routine": "Ryhmässä on kolme eri kirjaa, eikä kukaan tiedä, mitä muut saivat. Linnea lähtee kouluun, mutta ei autolla: millä sitten? Ensin luetaan oma kirja kaksi kertaa itsekseen. Sitten jokainen lukee vuorollaan ja näyttää kuvat vasta sivun lopussa. Kuulijat kertovat, mikä kohta jäi mieleen."
+  },
+  "2:polite-requests": {
+   "title": "Miten pyydän? Ystävällisesti ja selvästi",
+   "objective": "Oppilas muuttaa käskyn ystävälliseksi pyynnöksi ja valitsee sanat sen mukaan, kenelle puhuu.",
+   "note": {
+    "mistake": "Käskyn perään lisätään kiitos, mutta ääni pysyy vihaisena. Pyyntö on niin epäselvä, ettei toinen tiedä, mitä pitäisi tehdä: ”Täällä on kylmä.”",
+    "words": "Mallit seinälle: ”Voisitko…? Antaisitko…? Saisinko…?” Kun toinen ei suostu: ”Selvä, kysyn joltakulta muulta.”",
+    "watch": "Kaikissa kielissä kohteliaisuus ei näy samassa kohdassa. Joku on oppinut kotona, että pyynnössä on oltava erillinen kohtelias sana. Suomessa se asuu verbissä, ja siitä kannattaa jutella."
+   },
+   "routine": "Kolme oppilasta pyytää sinulta samaa viivainta: yksi komentaa, toinen mutisee, kolmas kysyy ”Antaisitko minulle viivaimen?”. Kenelle annat sen mieluiten? Etsikää, missä ystävällisyys asuu: sanan lopussa (-isitko), äänessä vai ilmeessä. Sanokaa ”Maito, kiitos” kolmella tavalla ja huomatkaa, että lyhytkin voi olla kohtelias."
+  },
+  "2:words-do-something": {
+   "title": "Sama asia, eri sanat: mitä sanat tekevät?",
+   "objective": "Oppilas huomaa, että samaa asiaa voi sanoa loukaten tai auttaen, ja muotoilee tylyn lauseen uudelleen.",
+   "note": {
+    "mistake": "Ystävälliseksi versioksi kirjoitetaan jotakin aivan muuta, niin että pyyntö katoaa: ”Olet kiva” ei kerro, että tarvitsen rauhaa.",
+    "words": "Vaihda sinä minäksi: ”Sinä aina…” muuttuu muotoon ”Minä haluaisin…”. Kysy: ”Tietääkö toinen nyt, mitä toivot?”",
+    "watch": "Puhukaa hahmoista, älkää luokan omista riidoista. Haastavammassa arkissa puhuja tarkoittaa päinvastaista kuin sanoo. Kaikki eivät huomaa sitä, eikä se ole heidän vikansa: asian saa aina sanoa suoraan."
+   },
+   "routine": "Rutista paperi, jossa on ihmisen hahmo, joka kerta, kun luet tylyn repliikin sadun hahmolle. Suorista se, kun luokka keksii ystävällisen version. Rypyt jäävät. Sitten parit saavat sarjakuvan tilanteen: kaksi hahmoa, yksi keinu. Sama toive kirjoitetaan kahteen puhekuplaan. Toisella tunnilla luetaan ne ääneen ja mietitään, miten tarina jatkuu kummankin jälkeen."
+  },
+  "2:read-and-answer": {
+   "title": "Lue ja vastaa: Ensilumi",
+   "objective": "Oppilas lukee lyhyen tarinan itse ja valitsee oikean vastauksen tekstin perusteella.",
+   "note": {
+    "mistake": "Oppilas valitsee vaihtoehdon, jossa on tuttu sana, tai sen, mitä itse tekisi. Kysymykseen miksi vastataan ensimmäisellä asialla, joka tekstistä muistuu.",
+    "words": "Pyydä: ”Näytä, missä se lukee.” Jos lapsi muisti oikein, hän löytää kohdan nopeasti. Jos arvasi, hän huomaa sen itse.",
+    "watch": "Helpommassa arkissa kysymyksen perässä on virkkeen numero, jolloin etsiminen vie vähemmän voimia. Haastavammassa kirjoitetaan omia perusteluja. Vaihda tasoa saman tarinan sisällä, niin kaikki voivat jutella samasta kertomuksesta."
+   },
+   "routine": "Lue tarinasta vain kysymykset ja anna luokan arvata, mistä tarina kertoo. Sen jälkeen jokainen lukee tekstin kerran kokonaan, kynä pöydällä. Vastatessa sormi on aina tekstissä: vastausvaihtoehtoa ei ympyröidä ennen kuin kohta on löytynyt. Lopuksi verrataan parin kanssa. Jos vastaukset eroavat, luetaan sama virke yhdessä."
+  },
+  "2:read-and-answer#lue-ja-vastaa-kirjastoauto-ja-uimahallissa": {
+   "title": "Lue ja vastaa: Kirjastoauto ja Uimahallissa",
+   "objective": "Oppilas lukee kaksi tarinaa ja vastaa kysymykseen, jonka vastaus pitää päätellä.",
+   "note": {
+    "mistake": "Tunteesta kysyttäessä lapsi etsii tekstistä sanaa iloinen ja luovuttaa, kun sitä ei löydy.",
+    "words": "Kysy: ”Mitä hän tekee? Milloin sinä teet niin?” Sitten: ”Miltä sinusta silloin tuntuu?”",
+    "watch": "Kaikki eivät ole käyneet uimahallissa tai kirjastoautossa. Kerro niistä muutama sana ennen lukemista. Jos kunnassa liikkuu kirjastoauto, katsokaa yhdessä, missä sen lähin pysäkki on."
+   },
+   "routine": "Jaa luokka kahtia. Toiset lukevat kirjastoautosta, toiset uimahallista. Kun kysymyksiin on vastattu, parit kootaan niin, että kummallakin on eri tarina: kerro omasi kolmella virkkeellä, ja kaveri esittää siitä yhden kysymyksen. Kolmas kysymys on arkissa aina päättelyä. Kerro se etukäteen, niin sitä osaa odottaa."
+  },
+  "2:read-and-answer#lue-ja-vastaa-maatilan-retki-ja": {
+   "title": "Lue ja vastaa: Retki maatilalle ja Yö mökillä",
+   "objective": "Oppilas lukee pitemmän tarinan pysähtyen välillä ja pitää mielessään, mitä on jo tapahtunut.",
+   "note": {
+    "mistake": "Voimat loppuvat puolivälissä, ja viimeiset virkkeet luetaan silmillä mutta ei mielessä. Vastaukset löytyvät vain alusta.",
+    "words": "Sano ennen jatkamista: ”Kerro yksi asia, jonka tiedät nyt mutta et tiennyt äsken.”",
+    "watch": "Pituus väsyttää enemmän kuin vaikeus. Kun tarina on jaettu kahteen istumaan, moni ymmärtää sen kokonaan. Merkitse, kuka lukee jo ilman pysähdyksiä: hänelle sopivat pitemmät kirjat, joissa on lukuja."
+   },
+   "routine": "Nämä tarinat ovat tähän mennessä vuoden pisimpiä. Näytä, miten sinä luet sellaisen: kaksi virkettä, pysähdys, ”mitä nyt tiedän?” Oppilaat vetävät tekstiin ohuen viivan kohtiin, joissa aikovat pysähtyä. Taukopaikoilla kuiskataan parille, mitä juuri tapahtui. Kysymyksiin siirrytään vasta, kun koko tarina on kerrottu."
+  },
+  "2:cloze-context": {
+   "title": "Täydennä tarina",
+   "objective": "Oppilas päättelee virkkeen muista sanoista, mikä sana aukosta puuttuu, ja kirjoittaa sen.",
+   "note": {
+    "mistake": "Aukkoon tulee ensimmäinen sana, joka tuntuu mahdolliselta, eikä virkkeen loppuosaa lueta. Sanapankin sana jää käyttämättä, ja se huomataan vasta lopussa.",
+    "words": "Neuvo lukemaan ohi: ”Sano aukon kohdalla ’hmm’ ja lue loppuun asti. Mitä nyt ajattelet?”",
+    "watch": "Sama keino toimii vieraaseen sanaan missä tahansa kirjassa. Haastavammassa arkissa sanoja on enemmän kuin aukkoja, joten poissulkeminen ei yksin riitä."
+   },
+   "routine": "Lue tuttua satua ja rykäise yhden sanan kohdalla: ”Kolme pukkia halusi sillan yli, mutta sillan alla asui…” Kaikki tiesivät. Miten? Etsikää sanat, jotka paljastivat sen. Arkin kuvat antavat vihjeen, ja sanapankista yliviivataan käytetyt. Kun aukot on täytetty, koko tarina luetaan vielä kerran alusta loppuun ääneen."
+  },
+  "K:read-picture-book#minikirjat-jannittava-ilta": {
+   "title": "Pitempi minikirja: pimeä talo",
+   "objective": "Oppilas lukee seitsemän sivun kirjan alusta loppuun ja kertoo, miksi lopussa sanotaan ”Voi, joko nyt?”.",
+   "note": {
+    "mistake": "Uteliaisuus vie loppuun, ja keskimmäiset sivut hypitään yli. Viimeinen repliikki jää silloin hämäräksi.",
+    "words": "Johdattele kohti tunnelmaa: ”Mitä he tekivät pimeässä? Mitä he tekisivät nyt, kun valot palavat?”",
+    "watch": "Samalta tasolta ovat Nosturi ikkunan takana ja Minuutti aikaa. Jos pituus säikäyttää, kirja luetaan kahdessa osassa. Tason E kirja on yhä oikea valinta sille, jonka lukeminen vielä takkuaa."
+   },
+   "routine": "Taso G on uusi: sivuja on seitsemän ja virkkeitä enemmän. Sammuttakaa valot, ottakaa taskulamput ja lukekaa Pimeä talo pareittain valokeilassa. Sivun jälkeen lamppu siirtyy parille. Kun valot palaavat, kysy, miksi kukaan ei kirjassa ilahtunut, kun sähköt tulivat takaisin. Vastausta ei lue missään."
+  },
+  "2:two-versions-of-a-tale": {
+   "title": "Sama satu kahdella tavalla",
+   "objective": "Oppilas vertaa kahta versiota samasta sadusta ja kertoo, mikä niissä on samaa ja mikä erilaista.",
+   "note": {
+    "mistake": "Eroiksi luetellaan sanoja, ei asioita: ”tässä lukee ja, tuossa ei”. Samaa ei löydy, koska etsitään vain eroja.",
+    "words": "Kysy järjestyksessä: ”Kuka? Mitä he haluavat? Mitä he tekevät? Miten käy?” Joka kohdassa: ”Sama vai eri?”",
+    "watch": "Hölmöläiset ovat satuhahmoja, eivät oikeita ihmisiä, ja heille nauretaan lempeästi. Luokassa voi olla lapsi, joka tuntee samanlaisia tarinoita omalta kieleltään. Pyydä häntä kertomaan, jos hän haluaa."
+   },
+   "routine": "Kerro Punahilkka niin kuin se yleensä kerrotaan, mutta muuta kolme asiaa: korissa on pannukakkuja, susi on kettu, mummo onkin naapuri. Luokka huutaa ”seis”, kun kuulee muutoksen. Sen jälkeen luetaan arkin hölmöläistarinat, joissa ideana on kantaa valoa sisään pimeään tupaan. Toisella tunnilla ryhmät kertovat tarinan kolmannella tavalla."
+  },
+  "2:library-visit": {
+   "title": "Käymme kirjastossa",
+   "objective": "Oppilas löytää kirjastosta haluamansa kirjan hyllyjen ja kirjailijan sukunimen avulla ja osaa pyytää apua.",
+   "note": {
+    "mistake": "Kirjaa etsitään kannen värin perusteella tai etunimestä: Aino Vuori etsitään A:n kohdalta.",
+    "words": "Harjoitelkaa kysymys valmiiksi: ”Anteeksi, mistä löydän kirjoja, joissa on…?”",
+    "watch": "Kortin saaminen alaikäiselle vaatii huoltajan suostumuksen, joten lähetä viesti kotiin ajoissa. Kysy kirjastosta kirjoja lasten kotikielillä, selkokirjoja ja äänikirjoja. Kaikki ne ovat lukemista."
+   },
+   "routine": "Ennen käyntiä rakennetaan luokan hyllyyn pieni kirjasto: sadut ja romaanit sukunimen mukaan, tietokirjat aiheen mukaan, sarjakuvat ja muunkieliset omiin paikkoihinsa. Jokainen piilottaa sinne yhden kirjan ja toinen etsii sen. Varatkaa oikea käynti toiselle tunnille ja ottakaa kirjastokortit mukaan. Jokainen esittää kirjastossa yhden kysymyksen."
+  },
+  "2:reading-journal": {
+   "title": "Lukupäiväkirjani",
+   "objective": "Oppilas merkitsee muistiin, mitä luki, ja kirjoittaa siitä yhden oman ajatuksen.",
+   "note": {
+    "mistake": "Virkkeeksi tulee joka kerta ”Se oli kiva”, tai sivulle kopioidaan kohta kirjasta.",
+    "words": "Anna kolme alkua: ”Pidin siitä, kun…”, ”Opin, että…”, ”En ymmärtänyt…” Viimeinen on aivan yhtä hyvä kuin muut.",
+    "watch": "Päiväkirjaa ei korjata eikä siitä anneta tarroja sivumäärän mukaan. Vastaa joskus kirjoittamalla itse yksi rivi alle. Kirjan voi myös kuunnella tai lukea toisella kielellä."
+   },
+   "routine": "Näytä omaa kirjaasi, jossa on kirjanmerkki, ja kerro, mille sivulle eilen nukahdit. Täytä taululla oma rivi: päivä, kirja, sivut ja yksi virke. Kuvitteellisen Saran sivu arkissa on toinen malli. Sitten kaikki lukevat kymmenen minuuttia omaa kirjaansa ja täyttävät ensimmäisen rivinsä. Paikat saa valita: ikkunalauta, matto, pöydän alunen."
+  },
+  "2:book-profile": {
+   "title": "Kirjailija ja kuvittaja: kuka teki kirjan?",
+   "objective": "Oppilas löytää kirjasta tekijöiden nimet ja kertoo, mitä kirjailija, kuvittaja ja kääntäjä tekevät.",
+   "note": {
+    "mistake": "Kirjailijaksi luullaan päähenkilöä tai kustantajaa, jonka nimi on painettu isolla.",
+    "words": "Aseta kysymys tekijälle: ”Kuka keksi, mitä tapahtuu? Kuka päätti, miltä se näyttää? Kuka kirjoitti sen suomeksi?”",
+    "watch": "Kun lapset tietävät, että joku on tehnyt kirjan, he alkavat puhua omistakin teksteistään tekijöinä. Pyydä heitä merkitsemään tarinoihinsa: kirjoittanut ja kuvittanut."
+   },
+   "routine": "Avaa suosikkikirjanne nimiösivu, se jonka kaikki aina ohittavat. Ketkä kaikki siinä mainitaan? Ryhmille kolme lainakirjaa: etsikää kirjailija, kuvittaja ja, jos kirja on käännetty, myös kääntäjä. Joskus sama ihminen on tehnyt kaiken. Toisella tunnilla jokainen kirjoittaa itselleen kirjan etukannen: nimi, tekijä ja kuvittaja, vaikka kirjaa ei olisi vielä olemassa."
+  },
+  "K:read-picture-book#minikirjat-pihan-elaimista-talven-tullen": {
+   "title": "Minikirjat eläimistä talven tullen",
+   "objective": "Oppilas lukee kirjan siilistä ja kertoo, mitä ihminen voi tehdä siilin hyväksi ja mitä ei.",
+   "note": {
+    "mistake": "Lapsi pitää äidin repliikkiä kirjan omana äänenä tai ei huomaa, kuka puhuu.",
+    "words": "Kysy lainausmerkkien kohdalla: ”Kuka tämän sanoo? Mistä sen näet?”",
+    "watch": "Karhun vuosi ja Kaupunki neulasista kertovat samasta asiasta: mitä eläin tekee, kun talvi tulee. Kolme ryhmää voi lukea eri kirjat ja koota taululle yhteisen talvilistan."
+   },
+   "routine": "Piirrä taululle kaksi kulhoa: maitoa ja vettä. Kumman veisit siilille? Äänestäkää, mutta älä vielä kerro vastausta. Piikikäs vieras vastaa. Lukemisen jälkeen äänestetään uudestaan ja näytetään kohta, joka muutti mielen. Kerätkää pihan nurkkaan lehtikasa, jos koulun talonmies antaa luvan."
+  },
+  "2:fairy-tale-features": {
+   "title": "Olipa kerran: mistä tunnistan sadun?",
+   "objective": "Oppilas löytää sadusta sen tuntomerkkejä: aloituksen, puhuvan eläimen, taian, luvun kolme tai loppusanat.",
+   "note": {
+    "mistake": "Kaikki keksitty on lapsesta satua, myös tavallinen kertomus koulupäivästä. Toinen luulee, että jokaisessa sadussa täytyy olla prinsessa.",
+    "words": "Kysy: ”Voisiko tämä tapahtua naapurissa huomenna? Mikä kohta ei voisi?”",
+    "watch": "Yhdestäkään sadusta ei löydy kaikkia tuntomerkkejä, ja se kuuluu asiaan. Pelottavat kohdat ovat osa perinnettä, mutta lue tarina itse ennen tuntia. Ujo oppilas voi näyttää aloituksensa kirjoitettuna."
+   },
+   "routine": "Lue kaksi alkua: ”Olipa kerran kattila, joka keitti puuroa pyytämättä” ja ”Puuro keitetään kattilassa miedolla lämmöllä”. Kumpi on satu, ja mistä sen kuulee? Kootkaa tuntomerkkejä taululle ja käykää niiden kanssa läpi satuja, jotka kaikki tuntevat. Toisella tunnilla jokainen kysyy kotoa etukäteen, millä sanoilla sadut alkavat perheen kielillä, ja aloitukset luetaan ääneen."
+  },
+  "K:read-picture-book#minikirjat-vanhoja-tarinoita-uudelleen": {
+   "title": "Kettu, karhu ja tulikettu",
+   "objective": "Oppilas lukee vanhan tarinan ja kertoo, mitä asiaa luonnossa sillä on selitetty.",
+   "note": {
+    "mistake": "Tarina otetaan täydestä: karhulta on oikeasti katkennut häntä. Tai päinvastoin, koko kirja hylätään, koska se ei ole totta.",
+    "words": "Anna molemmille tilaa: ”Näin ennen kerrottiin. Mitä me tiedämme nyt?”",
+    "watch": "Vanhoissa tarinoissa kettu huijaa. Kysy, miltä karhusta tuntui, ja olisiko se voinut kysyä joltakulta muulta. Rouva Nokka on samalla tasolla ja kertoo kadonneesta kanasta."
+   },
+   "routine": "Miksi karhun häntä on lyhyt? Pyydä kolme omaa selitystä ennen kuin kirja avataan. Kettu ja karhu kalassa antaa yhden, ja siitä nauretaan yhdessä. Lue sitten itse ääneen Tulikettu: siinä ukki kertoo tarinan, ja sisko kertoo, mitä tiedetään. Kumpi on tosi, kumpi kauniimpi?"
+  },
+  "2:play-a-character": {
+   "title": "Näyttele hahmoa: ääni ja liike",
+   "objective": "Oppilas esittää sadun hahmon äänellä, vauhdilla ja liikkeellä niin, että muut tunnistavat sen.",
+   "note": {
+    "mistake": "Hahmo syntyy vain kovasta äänestä. Kaikki ovat hirviöitä, ja repliikit katoavat karjuntaan.",
+    "words": "Ohjaa kolmella kysymyksellä: ”Onko sen ääni matala vai korkea? Liikkuuko se hitaasti vai nopeasti? Mitä se haluaa?”",
+    "watch": "Mikään rooli ei ole tyttöjen tai poikien. Kukaan ei esiinny yksin, ellei itse halua: varjoteatteri lakanan takana tai käsinuket antavat arallekin mahdollisuuden."
+   },
+   "routine": "Raivatkaa lattia. Kaikki kävelevät tavallisesti, ja kun sanot ”karhu”, askel muuttuu raskaaksi ja vatsa kulkee edellä. ”Etana.” ”Kuningatar, jolla on kiire.” Pysähdys, ja katsotaan ympärille: mistä tunnistit? Repliikki tulee vasta liikkeen jälkeen. Toisella tunnilla parit valmistavat puolen minuutin kohtauksen kahdelle hahmolle, ja sen saa esittää vaikka selkä yleisöön päin."
+  },
+  "K:read-picture-book#minikirjat-esirippu-aukeaa": {
+   "title": "Kuiskaaja: minikirja näytelmästä",
+   "objective": "Oppilas lukee kirjan, erottaa kertojan ja hahmojen repliikit toisistaan ja lukee ne eri äänillä.",
+   "note": {
+    "mistake": "Kaikki luetaan samalla äänellä, tai oppilas lukee ääneen myös sanan ”kuiskaan”, kun hänen pitäisi kuiskata.",
+    "words": "Pyydä etsimään lainausmerkit: ”Kenen suusta nämä sanat tulevat? Miten hän ne sanoo?”",
+    "watch": "Yökoulu kertoo illasta koulussa ja Kaksi kynttilää itsenäisyyspäivästä, joten jälkimmäinen kannattaa säästää joulukuun ensimmäiselle viikolle. Ilman esiintymistä voi osallistua myös valaisijana, jolla on taskulamppu."
+   },
+   "routine": "Kuka on teatterissa tärkein? Se, joka loistaa valoissa, vai se, joka kuiskaa pimeässä? Lukekaa Kuiskaaja ensin hiljaa. Jakakaa sitten osat: kertoja, kuningas, lohikäärme ja kuiskaaja, joka todella kuiskaa. Joka ryhmä esittää yhden aukeaman. Lopuksi taputetaan niille, joita kukaan ei nähnyt."
+  },
+  "2:write-short-fairy-tale": {
+   "title": "Kirjoitan oman sadun",
+   "objective": "Oppilas valitsee päähenkilön, paikan, taikaesineen ja pulman ja kirjoittaa niistä sadun, jolla on alku ja loppu.",
+   "note": {
+    "mistake": "Satu alkaa loistavasti ja loppuu kesken, koska uusia hahmoja tulee joka riville. Pulma unohtuu.",
+    "words": "Palauta pulman ääreen: ”Mitä hän haluaa? Kuka auttaa? Mitä taikaesine tekee?” Lopuksi: ”Sen pituinen se.”",
+    "watch": "Ensimmäistä versiota ei korjata, siitä kysytään. Oppilas, jolle kirjoittaminen on työlästä, piirtää kolme kuvaa ja sanelee virkkeet sinulle tai puhelimeen. Kuka tahansa voi olla sankari, myös se, jota pelottaa."
+   },
+   "routine": "Pane neljään pussiin kortteja: kuka, missä, taikaesine, pulma. Nosta yksi kustakin ja keksikää yhdessä, mitä siitä seuraa. Lohikäärme uimahallissa, taikakampa, kaikilta on nauru hukassa. Jokainen kertoo oman satunsa ensin parille, vasta sitten kirjoitetaan. Toinen tunti on kirjoittamista varten, ja viimeiset viisi minuuttia luetaan toisille."
+  },
+  "2:poem-parts": {
+   "title": "Runo, säe, säkeistö ja riimi",
+   "objective": "Oppilas näyttää runosta säkeen ja säkeistön ja löytää sanat, jotka rimmaavat.",
+   "note": {
+    "mistake": "Säe ja virke sekoittuvat: oppilas etsii pistettä eikä rivin loppua. Riimiksi kelpuutetaan sanat, joilla on sama alku: tuuli – tukka.",
+    "words": "Korjaa korvalla: ”Sano sanat peräkkäin. Kuulostavatko ne lopusta samalta?”",
+    "watch": "Sanoja säe ja säkeistö tarvitaan, jotta runosta voi puhua, mutta niitä ei kysellä kokeessa. Runo ilman riimiä on yhtä lailla runo. Näytä yksi sellainen."
+   },
+   "routine": "Kirjoita sama teksti kahdella tavalla: ensin yhteen pötköön, sitten säkeinä. Mitä silmä huomaa, ennen kuin sanaakaan on luettu? Leikkaa jokin tuttu lastenruno säkeiksi ja anna ryhmien rakentaa se uudelleen riimien avulla. Joka säe on yksi paperisuikale, ja tyhjä väli lattialla erottaa säkeistöt."
+  },
+  "2:rhyme-repeat-and-beat": {
+   "title": "Runo soi: riimi, rytmi ja toisto",
+   "objective": "Oppilas taputtaa runon rytmin ja löytää säkeen, joka palaa yhä uudelleen.",
+   "note": {
+    "mistake": "Taputus osuu jokaiselle tavulle yhtä kovana, jolloin rytmi katoaa. Joku painottaa viimeistä tavua, kuten omassa kielessään on tottunut.",
+    "words": "Neuvo: ”Vahva tavu polviin, heikko sormenpäillä.” Kokeile oppilaan nimeä: ”Missä nimesi painaa?”",
+    "watch": "Rytmi auttaa myös lukemaan: sanan alku saa voiman, loppu kevenee. Säe, joka palaa, on hyvä tehtävä sille, jolla lukeminen on hidasta. Hän osaa sen jo kolmannella kerralla ulkoa."
+   },
+   "routine": "Kävelkää ympyrässä ja sanokaa samalla sanoja: KOI-ra, PÖY-tä, SA-teen-VAR-jo. Mikä tavu osuu jalan kohdalle? Suomessa se on aina ensimmäinen, ja pitkässä sanassa on toinenkin, vähän heikompi paino. Sen jälkeen jalat saavat jatkaa ja sinä luet runon niiden päälle. Palaavan säkeen sanoo koko luokka, muut säkeet yksi kerrallaan."
+  },
+  "1:recite-poem#lausun-runon": {
+   "title": "Lausun runon",
+   "objective": "Oppilas opettelee lyhyen runon ulkoa pala kerrallaan ja lausuu sen valitsemallaan tavalla.",
+   "note": {
+    "mistake": "Runo muistetaan, mutta se lasketellaan yhdellä hengityksellä ja niin hiljaa, ettei takarivi kuule.",
+    "words": "Anna yksi ohje kerrallaan: ”Pysähdy ennen kuin kerrot, mitä ikkunasta näkyi.”",
+    "watch": "Ulkoa oppiminen on helpompaa liikkeen kanssa: joka säkeelle yksi ele. Lausua saa luokalle, parille, nallelle tai äänitteelle. Koko luokan kuoro on aina varalla."
+   },
+   "routine": "Katoava runo: kirjoita taululle neljä säettä jostakin tutusta runosta. Luetaan yhdessä. Pyyhi yksi sana, luetaan taas. Vielä kaksi pois. Lopulta taulu on tyhjä ja kaikki osaavat runon, vaikka kukaan ei opetellut. Arkin talviruno opetellaan samalla tavalla peittämällä. Toisella tunnilla mietitään, missä on tauko ja mikä sana saa loistaa."
+  },
+  "2:tongue-twisters": {
+   "title": "Vesihiisi sihisi hississä: kiusankappaleet",
+   "objective": "Oppilas lukee kiusankappaleen tarkasti, löytää äänteen, joka palaa, ja keksii oman samalla äänteellä alkavan rivin.",
+   "note": {
+    "mistake": "Vauhti kiihtyy heti ensimmäisellä kerralla, ja sanojen loput sulavat yhteen. Äännettä laskiessa saman sanan toinen kirjain unohtuu.",
+    "words": "Rauhoita: ”Ensin niin hitaasti, että se kuulostaa tylsältä. Vasta kolmas kerta saa olla nopea.”",
+    "watch": "Virheistä nauretaan, ihmisistä ei. Joillekin s tai r on vielä työn alla: anna heille rivi, jossa kiusaa p tai k. Kysykää kotona, mitä kiusankappaleita eri kielillä tunnetaan."
+   },
+   "routine": "Sanokaa hitaasti kuin täi tervassa: ”Vesihiisi sihisi hississä.” Sitten hieman nopeammin. Kuka sotkeutui? Hienoa, juuri sitä varten nämä on tehty. Miksi suu eksyy? Löytäkää syyllinen äänne. Oma rivi rakennetaan nimestä: Vilman vanha vene vuotaa vettä. Rivit ripustetaan oven viereen, ja jonossa niitä voi harjoitella."
+  },
+  "2:compound-words": {
+   "title": "Kaksi sanaa, yksi yhdyssana",
+   "objective": "Oppilas muodostaa kahdesta sanasta yhdyssanan ja näyttää valmiista sanasta, missä osat liittyvät yhteen.",
+   "note": {
+    "mistake": "Viiva piirretään tavurajan kohdalle eikä sanojen väliin: ome|napuu. Kirjoittaessa osien väliin jää tyhjä.",
+    "words": "Tarkista kysymällä: ”Onko kumpikin osa oikea sana? Mitä se tarkoittaa yksin?”",
+    "watch": "Pitkä sana pelottaa lukijaa, kunnes hän näkee siinä kaksi tuttua. Tämä on siis lukemisen oppitunti yhtä paljon kuin kirjoittamisen. Pyydä etsimään omasta kirjasta kolme yli kymmenen kirjaimen sanaa."
+   },
+   "routine": "Kaksi oppilasta seisoo luokan päissä, toisella lapussa OMENA, toisella PUU. He kävelevät toisiaan kohti, ja kun olkapäät koskettavat, luokka lukee sanan yhteen hengitykseen. Vaihtakaa pareja: aamu ja pala, vesi ja pullo, hammas ja harja. Arkilla sana leikataan taas kahtia yhdellä viivalla."
+  },
+  "2:compound-words#yhdyssanaetsiva": {
+   "title": "Yhdyssanaetsivä",
+   "objective": "Oppilas erottaa yhdyssanat muista pitkistä sanoista ja keksii samaan sanaan monta paria.",
+   "note": {
+    "mistake": "Pelkkä pituus hämää: tietysti ja mustikka näyttävät yhdyssanoilta. Toinen löytää alusta tutun sanan ja unohtaa tarkistaa lopun.",
+    "words": "Ohjaa leikkaamaan: ”Ota ensimmäinen sana pois. Jäikö jäljelle sana vai pelkkä pätkä?”",
+    "watch": "Osat saa sanoa ääneen ja kirjoittaa vasta sitten. Suomea opettelevalle anna kuvat osista. Yhdyssana on hänelle ilo: kahdesta opitusta sanasta tulee kolmas kaupan päälle."
+   },
+   "routine": "Kävelkää käytävä päästä päähän vihko kädessä. Etsivä kirjoittaa ylös jokaisen yhdyssanan, jonka näkee tai jonka esineelle voi antaa: naulakko ei kelpaa, mutta ilmoitustaulu kelpaa. Kuka löysi pisimmän? Luokassa valitaan yksi sana keskelle, esimerkiksi LUMI, ja sen ympärille kasvaa tähti: jokainen sakara on uusi sana."
+  },
+  "2:compound-words#viimeinen-osa-kertoo-mika-se-on": {
+   "title": "Viimeinen osa kertoo, mikä se on",
+   "objective": "Oppilas selittää yhdyssanan aloittamalla sen viimeisestä osasta ja huomaa, että osien järjestys muuttaa merkityksen.",
+   "note": {
+    "mistake": "Selitys lähtee sanan alusta: kahvikuppi on kahvia. Tai osat toistetaan selittämättä: ”kuppi, jossa on kahvikuppi”.",
+    "words": "Kaksi kysymystä aina samassa järjestyksessä: ”Mikä se on? Millainen tai mitä varten?”",
+    "watch": "Kieli tekee myös kepposia. Pesukarhu ei ole karhu eikä lentokala lennä niin kuin lintu. Jos joku löytää poikkeuksen, ripusta se seinälle kehyksiin."
+   },
+   "routine": "Piirrä kaksi kuvaa, talo ja koira, ja kysy, mikä on koiratalo ja mikä talokoira. Luokka nauraa, ja sääntö on löytynyt. Antakaa lisää käännettäviä: kukkamaljakko ja maljakkokukka. Mikä niistä on oikeasti olemassa? Omasta sanasta piirretään kuva, ja muut arvaavat sen aloittamalla: ”Se on jonkinlainen…”"
+  },
+  "K:read-picture-book#minikirjat-lumesta": {
+   "title": "Lumipesä, lumilinna, hiihtopäivä",
+   "objective": "Oppilas etsii kirjasta yhdyssanoja ja lukee ne sujuvasti yhtenä sanana.",
+   "note": {
+    "mistake": "Pitkän sanan alku luetaan oikein, ja loppu arvataan kuvan mukaan. Lumipesä muuttuu lumilinnaksi.",
+    "words": "Peitä loppu sormella: ”Lue tämä. Nyt loput. Ja sitten kaikki yhdessä.”",
+    "watch": "Norppa elää Saimaalla, ja se on uhanalainen. Moni kysyy, saako kuuttia mennä katsomaan. Ei saa, talvella sen pesä jätetään rauhaan. Jos lunta ei ole tänä vuonna vielä näkynyt, juuri siitä kirjassa puhutaan."
+   },
+   "routine": "Kirjoita taululle vain LUMI ja kysy, mitä kaikkea siitä voi rakentaa. Lue ryhmän kanssa Norpan lumipesä. Miksi norpalle täytyy joskus kolata lunta? Kaksi muuta kirjaa kertovat koululaisten talvesta. Lukemisen jälkeen jokainen valitsee kirjastaan yhden yhdyssanan, kirjoittaa sen lumihiutaleeseen ja ripustaa ikkunaan."
+  },
+  "2:compound-or-two-words": {
+   "title": "Yhteen vai erikseen?",
+   "objective": "Oppilas päättää painon ja merkityksen avulla, kirjoitetaanko sanat yhteen vai erikseen.",
+   "note": {
+    "mistake": "Tyhjä väli tulee joka toiseen yhdyssanaan, koska puhelin ja mainokset opettavat niin. Joskus käy päinvastoin: uusipyörä.",
+    "words": "Kysy merkitystä, älä sääntöä: ”Onko se tietty esine vai mikä tahansa, joka on vanha?”",
+    "watch": "Tätä harjoitellaan vielä vuosia, eikä 2. luokan tarvitse osata kaikkea. Anna punaisen kynän levätä: pane omiin teksteihin viivan alle vain ne yhdyssanat, joita on jo harjoiteltu."
+   },
+   "routine": "Sano kahdesti: ”vanhapoika” ja ”vanha poika”. Kuka kuuli eron? Taputtakaa vahva kohta: yhdessä sanassa niitä on yksi, kahdessa sanassa kaksi. Kerää sanapareja korttiin: pikkuauto ja pikku auto, mustarastas ja musta rastas. Luokan toinen puoli piirtää yhteen kirjoitetun, toinen erikseen kirjoitetun, ja kuvat ripustetaan pareittain."
+  },
+  "1:alphabetical-order": {
+   "title": "Aakkosjärjestykseen",
+   "objective": "Oppilas järjestää sanat aakkosten mukaan ja katsoo toista kirjainta, jos ensimmäinen on sama.",
+   "note": {
+    "mistake": "Å, ä ja ö pannaan a:n ja o:n viereen. Kun alkukirjaimet ovat samat, järjestys arvotaan.",
+    "words": "Muistuta: ”Laula siitä kohdasta, ei aina alusta.” Jos alku on sama: ”Mitä seuraavat kirjaimet sanovat?”",
+    "watch": "Pane pöydälle aakkosnauha. Tarkoitus on oppia etsimään, ei kiduttaa muistia. Oppilas, jonka oma kieli kirjoitetaan toisilla kirjaimilla, voi näyttää luokalle, missä järjestyksessä ne tulevat."
+   },
+   "routine": "Koko luokka järjestäytyy etunimen mukaan jonoon ilman puhetta: vain kirjaimia saa näyttää sormella. Mihin menevät Sara ja Sami? Yhteinen alku pakottaa katsomaan seuraavaa kirjainta, ja tarvittaessa vielä yhtä. Lopuksi jono luettelee nimensä ja aakkoset laulaen. Milla ja Minttu seisovat nyt vierekkäin syystä."
+  },
+  "1:alphabetical-order#etsi-jarjesta-ja-kirjoita-aakkoset": {
+   "title": "Etsi, järjestä ja kirjoita: aakkoset",
+   "objective": "Oppilas numeroi sanat aakkosjärjestykseen, kirjoittaa ne järjestyksessä ja löytää sanan hakemistosta.",
+   "note": {
+    "mistake": "Sanat kirjoitetaan viivoille siinä järjestyksessä kuin kuvat ovat, vaikka numerot olivat oikein.",
+    "words": "Pyydä näyttämään: ”Missä on numero yksi? Kirjoita se. Missä on kaksi?”",
+    "watch": "Hakemistoa tarvitaan jo keväällä, kun etsitään tietoa eläimistä. Hidas etsijä saa nauhan, jossa aakkoset on jaettu neljään osaan. Silloin hän tietää heti, avaako kirjan alusta, keskeltä vai lopusta."
+   },
+   "routine": "Missä aakkosia oikeasti tarvitaan? Tuo luokkaan sanakirja, tietokirjan hakemisto ja luokan nimilista. Kisa ilman kelloa: etsi parin kanssa hakemistosta sana kettu ja sen sivu. Tehkää sen jälkeen arkin numerointi, ja kirjoittakaa sanat vasta, kun kaikki numerot on tarkistettu ääneen laulamalla."
+  },
+  "K:read-picture-book#minikirjat-ennen-joulua": {
+   "title": "Joulunajan minikirjat",
+   "objective": "Oppilas lukee joulukuuhun sopivan kirjan itse ja kertoo, mikä oli kirjan yllätys.",
+   "note": {
+    "mistake": "Yllätys kerrotaan parille ennen aikojaan. Joku lukee johtolangan ohi ja ihmettelee, miten arvoitus ratkesi.",
+    "words": "Pysäytä kesken: ”Mitä luulet nyt? Mikä kohta kirjassa sai sinut luulemaan niin?”",
+    "watch": "Kaikissa kodeissa ei vietetä joulua. Kysy, mitä kukin tekee lomalla, älä mitä hän toivoo lahjaksi. Piparit on lyhyt ja hyvä sille, jonka voimat ovat joulukuussa lopussa."
+   },
+   "routine": "Tee paperiketju, jossa on yhtä monta rengasta kuin koulupäiviä ennen lomaa. Mitä tapahtuu, jos joku leikkaa liikaa? Vielä monta yötä kertoo juuri siitä. Lapasen arvoitus sopii sille, joka ei halua lukea joulusta: siinä seurataan keltaista lankaa. Kirjan loppu pidetään salassa, kunnes kaikki ovat lukeneet sen."
+  },
+  "2:describe-a-picture": {
+   "title": "Kirjoita kuvasta",
+   "objective": "Oppilas kirjoittaa kuvasta kokonaisia virkkeitä ja kertoo muutakin kuin esineiden nimet.",
+   "note": {
+    "mistake": "Syntyy luettelo: ”Näen kanin. Näen kalan. Näen pandan.” Kirjoittaja jää kiinni aloitukseen eikä uskalla vaihtaa sitä.",
+    "words": "Kysy joka virkkeen jälkeen yksi asia: ”Missä? Mitä se tekee? Millainen se on?” Vastaus menee samaan virkkeeseen.",
+    "watch": "Kolme kunnon virkettä voittaa kahdeksan samanlaista. Hidas kirjoittaja sanelee yhden, kirjoittaa toisen ja alleviivaa siitä sanan, josta on ylpeä."
+   },
+   "routine": "Näytä jokin luokan kuva kymmenen sekuntia ja käännä se pois. Mitä näit? Ensimmäinen kierros tuottaa nimiä, toinen kierros tekoja ja paikkoja: ”Kissa nukkuu tuolin alla.” Verratkaa. Kummasta kuulija näkee kuvan? Arkilla aloitukset auttavat alkuun, mutta toinen arkki on ilman aloituksia. Sanapankista otetaan ne sanat, joita tarvitaan."
+  },
+  "2:retell-with-starters": {
+   "title": "Kirjoita kuvasarjasta tarina",
+   "objective": "Oppilas kertoo kuvasarjan tapahtumat järjestyksessä ja käyttää sanoja ensin, sitten, seuraavaksi ja lopuksi.",
+   "note": {
+    "mistake": "Joka rivi alkaa: ”Ja sitten.” Toinen hyppää yhden kuvan yli, koska siinä ei hänestä tapahdu mitään.",
+    "words": "Auta: ”Mikä muuttui edellisestä kuvasta?” Se muutos kirjoitetaan.",
+    "watch": "Oppilas, joka kertoo hyvin mutta kirjoittaa vaivalla, kertoo ensin sinulle ja kirjoittaa kustakin kuvasta vain tärkeimmän. Vaihtelua aikasanoihin tarvitaan vasta, kun järjestys on hallussa."
+   },
+   "routine": "Tee jokin asia luokan edessä neljässä vaiheessa ja vaiti: kuori mandariini, jaa se, tarjoa, syö. Lapset selostavat kuin urheilutoimittajat, yksi vaihe kullekin. Sen jälkeen sama Tarinanarulla: neljä pyykkipoikaa, neljä lappua. Arkissa kuvasarja on valmiina ja aloitussanat rivien edessä. Pari lukee toisen tekstin kuvat peitettyinä. Näkyvätkö ne silti?"
+  },
+  "1:story-writing#noppatarina-noppa-keksii-aiheen": {
+   "title": "Noppatarina: noppa keksii aiheen",
+   "objective": "Oppilas keksii tarinan, jossa ovat nopan antamat henkilö, paikka ja tapahtuma.",
+   "note": {
+    "mistake": "Kolme asiaa mainitaan ensimmäisessä virkkeessä, ja siihen tarina loppuu.",
+    "words": "Työnnä eteenpäin: ”Miten hän sinne joutui?” ja ”Entä sitten, kuka auttoi?”",
+    "watch": "Kun aihe tulee nopasta, kenenkään ei tarvitse tuijottaa tyhjää paperia. Säilyttäkää arkit. Muutaman päivän päästä samasta tarinasta etsitään alku, tapahtuma ja loppu."
+   },
+   "routine": "Heittäkää yhdessä kolme kertaa ja rakentakaa niistä hassuin mahdollinen tarina ääneen, virke oppilasta kohti. Uutta heittoa ei pyydetä: juuri mahdoton yhdistelmä tekee tarinasta hyvän. Omassa ryhmässä jokainen heittää vuorollaan ja kertoo tuloksensa vierustoverille kerran, ennen kuin tarttuu kynään."
+  },
+  "2:story-beginning-ending": {
+   "title": "Tarinan alku, tapahtuma ja loppu",
+   "objective": "Oppilas erottaa tarinasta alun, tapahtuman ja lopun ja keksii tarinalle toisen lopun.",
+   "note": {
+    "mistake": "Ongelma ratkeaa yhdellä virkkeellä ilman syytä: ”Sitten kaikki oli hyvin.” Tai tarina päättyy siihen, että se olikin unta.",
+    "words": "Kolme kysymystä riittää: ”Kuka ja missä? Mitä yllättävää tapahtui? Miten siitä selvittiin?”",
+    "watch": "Loput saavat olla erilaisia, eikä niitä panna paremmuusjärjestykseen. Jos tarinan juoni tuntuu vaikealta, pyydä numeroimaan osat kuvien avulla ennen lukemista."
+   },
+   "routine": "Kerro sattumus ja lopeta se kesken: ”…ja silloin sytytin eteisen valon.” Hiljaisuus. Mitä puuttuu, ja miksi se ärsyttää? Leikkaa jokin tuttu tarina kolmeen osaan ja anna ryhmän koota se. Toisella tunnilla samalle tarinalle kirjoitetaan kaksi loppua, onnellinen ja kummallinen, ja luokka kuuntelee molemmat."
+  },
+  "K:read-picture-book#minikirjan-alku-ja-loppu": {
+   "title": "Minikirjan alku ja loppu",
+   "objective": "Oppilas näyttää kirjasta, missä tarina kääntyy, ja kertoo, miten lopun olisi voinut arvata.",
+   "note": {
+    "mistake": "Käännekohdaksi valitaan hauskin kuva. Kaikki kohdat kuulostavat lapsesta yhtä tärkeiltä.",
+    "words": "Kokeilkaa poistaa sivu: ”Ymmärtäisikö tarinaa ilman tätä?”",
+    "watch": "Uusi vauva, odotettu mummo, sähköpyörä mäessä: kirjat ovat lähellä lasten omaa elämää. Niistä syntyy aiheita omaan tarinaan. Kerro ennen lukemista, ettei kaikissa perheissä ole pikkusisaruksia eikä tarvitsekaan olla."
+   },
+   "routine": "Lukekaa kirjasta vain ensimmäinen ja viimeinen aukeama. Mitä välissä on täytynyt tapahtua? Kirjoittakaa arvaus lapulle ja lukekaa sitten koko kirja. Uusi tulokas kertoo yöstä, jolloin kotiin jää täti. Kirjanmerkki pannaan siihen kohtaan, jossa asia muuttuu, ja paria vaihdetaan: onko merkki samassa paikassa?"
+  },
+  "2:describe-a-character": {
+   "title": "Kuvaile henkilö",
+   "objective": "Oppilas kuvailee keksityn henkilön ulkonäköä ja kertoo teolla, millainen hän on.",
+   "note": {
+    "mistake": "Kuvailu pysähtyy hiuksiin ja silmiin. Luonne sanotaan yhdellä sanalla: ”Hän on kiltti.”",
+    "words": "Houkuttele teko esiin: ”Mistä sen huomaa? Mitä hän tekee, kun bussi on myöhässä?”",
+    "watch": "Kuvaillaan vain keksittyjä ihmisiä, ei koskaan luokkakaveria eikä kenenkään kokoa. Kun arvoitus luetaan ääneen, kuulijat piirtävät, ja kirjoittaja näkee, mikä jäi sanomatta."
+   },
+   "routine": "Ota pussista hattu, silmälasit ja iso villasukka ja pane ne tuolille. Kuka istuu tässä? Luokka antaa hänelle nimen, ammatin ja pahimman pelon. Jaa taulu kahtia: vasemmalle se, minkä näkee heti, oikealle se, minkä huomaa vasta, kun hän tekee jotakin. Omaa henkilöä kuvaillessa molemmat puolet täytetään."
+  },
+  "2:plan-story-map": {
+   "title": "Suunnittele tarina tarinakartalla",
+   "objective": "Oppilas suunnittelee tarinansa muutamalla tukisanalla: kuka, missä, milloin, pulma ja ratkaisu.",
+   "note": {
+    "mistake": "Kartalle kirjoitetaan jo koko tarina, ja seuraavalla kerralla ei jaksa enää mitään. Pulma onkin mukava asia, jota kukaan ei joudu ratkaisemaan.",
+    "words": "Testaa pulma: ”Mitä käy, jos kukaan ei tee mitään?” Ellei käy mitään, etsi uusi.",
+    "watch": "Kartan saa myös piirtää. Ja sitä saa pettää: parhaat tarinat karkaavat suunnitelmasta. Tärkeää on, että kirjoittaja tietää, minne on menossa, kun kynä lähtee liikkeelle."
+   },
+   "routine": "Piirrä taululle kartta, jossa on viisi saarta ja niiden välillä vene. Joka saarella on kysymys. Täyttäkää yhteinen kartta aiheesta ”välipala katosi” ja pitäkää kiinni säännöstä: yhdelle saarelle enintään neljä sanaa. Oma kartta kerrotaan parille, ja pari kysyy vain yhden kysymyksen: ”Miksi?” Kartta säästetään seuraavaan kirjoitustuntiin."
+  },
+  "K:read-picture-book#minikirjat-matkalla-talvella": {
+   "title": "Minikirjat matkalta ja saunasta",
+   "objective": "Oppilas lukee kirjan ja poimii siitä keinon, jolla kirjailija saa lukijan jännittämään tai nauramaan.",
+   "note": {
+    "mistake": "Lapsi kertoo, että kirja oli hauska, mutta ei osaa näyttää, missä kohdassa.",
+    "words": "Rajaa: ”Näytä se virke, joka sai sinut nauramaan. Mikä sana sen teki?”",
+    "watch": "Yöjunassa herätään Lapissa, ja kirja Kenen poro? kertoo porosta tiellä. Poro on aina jonkun oma, ja korvamerkki kertoo kenen. Saunavuoro on tuttu kerrostalossa asuvalle, ja se on kirjoista lyhin."
+   },
+   "routine": "Tuolit kahteen riviin, valot himmeiksi, ja luokka on yöjuna. Kuka tarkastaa liput? Lue ääneen Yöjuna pohjoiseen ja pysäytä juna siihen, missä se kirjassakin pysähtyy. Mitä radalla voi olla? Ryhmät jatkavat itse kirjoillaan. Jokainen kirjoittaa tarralapulle yhden kohdan, jonka haluaisi lainata omaan tarinaansa."
+  },
+  "2:write-story-three-parts": {
+   "title": "Kirjoita tarina kolmessa osassa",
+   "objective": "Oppilas kirjoittaa suunnitelmansa pohjalta tarinan, jossa on alku, tapahtuma ja loppu.",
+   "note": {
+    "mistake": "Alkuun kuluu koko voima: henkilö herää, pukee ja syö aamupalaa kymmenen rivin verran. Kukaan ei pääse pulmaan asti.",
+    "words": "Kuiskaa ohi kulkiessasi: ”Hyppää suoraan siihen kohtaan, jossa jokin menee pieleen.”",
+    "watch": "Kirjoitusvirheisiin ei tänään puututa, vaikka niitä näkisi. Joku saa valmiiksi kolme virkettä, joku kaksi sivua. Käyttäkää sanelua, tietokonetta tai kirjuriparia, jos käsi väsyy ennen ajatusta."
+   },
+   "routine": "Ensimmäinen tunti kuuluu kynälle. Kolme minuuttia kartan katselua, sitten luokka on hiljaa, ja kirjoitat itsekin. Kun olet juuttunut, näytä sekin: ”En keksi, joten piirrän kohdan reunaan ja jatkan.” Toisella tunnilla kirjoitetaan loppu ja annetaan tarinalle nimi. Nimi keksitään viimeisenä, koska vasta silloin tietää, mistä tarina kertoo."
+  },
+  "2:revise-edit-story": {
+   "title": "Lue ystävälle ja paranna tekstiä",
+   "objective": "Oppilas lukee tekstinsä kaverille, vastaa yhteen kysymykseen ja korjaa sitten ison alkukirjaimen, lopetusmerkin ja sanavälit.",
+   "note": {
+    "mistake": "Kaveri tarttuu kynään ja korjaa toisen tekstin puolesta. Tai molemmat sanovat ”hyvä” ja palaavat paikalleen.",
+    "words": "Kaverille: ”Kerro, mitä jäit miettimään.” Kirjoittajalle: ”Sinä päätät, muutatko sen.”",
+    "watch": "Lista on sama koko vuoden, jotta siitä tulee tapa. Valitse kullekin yksi kohta. Pienen joukon kannattaa vaihtaa pareja, sillä uusi kuulija huomaa, minkä vanha jo tietää."
+   },
+   "routine": "Heijasta taululle oma huono tekstisi: puuttuva piste, kaksi samaa alkua, yksi epäselvä kohta. Luokka saa auttaa, mutta ensin on sanottava, mistä piti. Vasta sitten kysytään. Oikeinkirjoitus on toisen tunnin asia: silloin luetaan teksti hitaasti lopusta alkuun, virke kerrallaan, ja etsitään yksi asia kerrallaan."
+  },
+  "2:synonyms": {
+   "title": "Synonyymit: sama merkitys, eri sana",
+   "objective": "Oppilas löytää sanalle toisen, joka tarkoittaa melkein samaa, ja kertoo, sopiiko se samaan virkkeeseen.",
+   "note": {
+    "mistake": "Pariksi valitaan sana, joka liittyy asiaan mutta ei tarkoita samaa: lumi – kylmä. Vastakohta kelpaa sekin joillekin.",
+    "words": "Koetus on aina sama: ”Voinko vaihtaa sanan niin, että virke kertoo yhä samasta asiasta?”",
+    "watch": "Rengastaa ja ympyröidä ovat jo synonyymeja: arkin ohjeessa ne tarkoittavat samaa. Kahta täsmälleen samanlaista sanaa on harvassa, ja juuri pienistä eroista syntyvät hyvät keskustelut. Pankaa sanaseinä oven viereen."
+   },
+   "routine": "Kirjoita taululle KÄVELLÄ ja pyydä kaikkia kävelemään ovelle. Seuraava hiipii, kolmas tallustaa, neljäs harppoo. Kaikki pääsivät perille, mutta samaltako se näytti? Kerätkää sanat rappusille hitaimmasta nopeimpaan. Arkin sanapareissa merkitys on lähes sama, joten kokeilkaa niitä aina kokonaisessa virkkeessä."
+  },
+  "K:read-picture-book#minikirjat-ystavanpaivasta-ja-laskiaisesta": {
+   "title": "Minikirjat ystävänpäivästä ja laskiaisesta",
+   "objective": "Oppilas lukee lyhyen kirjan ja päättelee kuvasta ja tekstistä asian, jota siinä ei sanota suoraan.",
+   "note": {
+    "mistake": "Oppilas arvaa oikein mutta ei osaa sanoa, miksi. Kuva jää katsomatta, koska teksti loppui.",
+    "words": "Kysy: ”Mitä sellaista näit, mitä kirja ei sanonut?”",
+    "watch": "Ystävänpäivä on Suomessa kaikkien ystävien päivä. Pidä huoli, että jokainen saa kortin: arpokaa nimet tai kirjoittakaa koko luokalle. Pitkiä pellavia huudettiin ennen mäessä, jotta pellava kasvaisi pitkäksi."
+   },
+   "routine": "Pane jonkun pulpetille punainen kuori ilman nimeä. Kuka sen toi? Mistä sen voi päätellä? Punainen kuori on pieni arvoitus, ja vastaus on kirjassa, vaikkei sitä sanota. Laskiaisena luetaan toinen kirja lakki päässä mäen laidalla tai pullan ääressä. Häät-kirja sopii mihin päivään tahansa."
+  },
+  "2:synonyms~doing-stage": {
+   "title": "Mitä voi sanoa sanan sanoi tilalla?",
+   "objective": "Oppilas valitsee sanan sanoi tilalle sellaisen, joka kertoo, miten repliikki sanotaan.",
+   "note": {
+    "mistake": "Huusi valitaan aina, kun repliikissä on huutomerkki. Joku vaihtaa jokaisen sanoi-sanan, ja tarinaa on raskas lukea.",
+    "words": "Pyydä lukemaan juuri niin kuin siinä lukee: ”Jos hän aneli, miltä se kuulostaa?”",
+    "watch": "Tavallinen sanoi on hyvä sana, eikä sitä tarvitse hävetä. Neuvo: yksi tarkempi sana sivua kohti riittää. Lapsi, jolla sanavarasto on vielä pieni, saa valita kolmen kuvitetun kortin joukosta."
+   },
+   "routine": "Sano samat neljä sanaa, ”Nyt se on täällä”, kuiskaten, haukotellen, riemuiten ja vapisten. Luokka nimeää joka kerta, mitä teit. Nyt sama toisin päin: annat lapulla sanan, ja oppilas esittää. Vasta sen jälkeen arkki. Puhekuplan sanat kokeillaan ensin ääneen, sitten kirjoitetaan."
+  },
+  "2:two-meanings-in-sentences": {
+   "title": "Yksi sana, kaksi merkitystä",
+   "objective": "Oppilas päättelee virkkeen muista sanoista, kumpaa merkitystä sana tarkoittaa.",
+   "note": {
+    "mistake": "Tutumpi merkitys voittaa aina, vaikka virke ei siihen sovi. Suomea toisena kielenä puhuva tuntee usein vain yhden.",
+    "words": "Neuvo: ”Lue virke loppuun. Mitkä muut sanat auttavat?”",
+    "watch": "Haastavammassa arkissa kuusi taipuu kahdella tavalla: metsässä on viisi kuusta, mutta luvusta sanotaan kuutta. Älä vaadi sääntöä, korva tietää sen jo. Vitsikirja saa olla luokassa koko viikon."
+   },
+   "routine": "Kerro vitsi: ”Mikä hiiri ei syö juustoa?” Miksi se naurattaa? Yksi sana, kaksi kuvaa päässä. Kerätkää lisää kuvapareja: tietokoneen hiiri ja metsän hiiri, kamman hammas ja oma hammas, kupin korva ja koiran korva. Oppilaat piirtävät kortin kummallekin puolelle oman merkityksen, ja pari sanoo virkkeen, jossa on vain toinen niistä."
+  },
+  "2:root-words": {
+   "title": "Etsi kantasana",
+   "objective": "Oppilas löytää sanasta tutun alun, josta muut sanat on tehty, ja kokoaa niistä sanaperheen.",
+   "note": {
+    "mistake": "Pelkkä samanlainen alku riittää joillekin: kala ja kalenteri päätyvät samaan perheeseen.",
+    "words": "Kysy merkitystä: ”Liittyykö tämäkin lauluun? Miten?” Jos ei liity, se on vieras.",
+    "watch": "Kantasana auttaa kirjoittamaan. Kun lapsi tietää, että rahaton tulee rahasta, hän tietää myös h:n. Osan sanoista voi antaa valmiiksi leikattuina, niin yhteinen alku näkyy silmälle."
+   },
+   "routine": "Piirrä puu, jonka juurella lukee LAULU. Oksille ripustetaan laulaja, laulukirja, laulella, laulaa, lauluääni. Kuka keksii vielä yhden? Entä laukku: kuuluuko se puuhun? Miksi ei? Jokainen ryhmä kasvattaa oman puunsa sanasta, jonka nostaa pussista, ja lopuksi metsää katsellaan yhdessä."
+  },
+  "2:prefixes": {
+   "title": "Reilu ja epäreilu",
+   "objective": "Oppilas muodostaa sanan vastakohdan lisäämällä alkuun epä- ja käyttää uutta sanaa virkkeessä.",
+   "note": {
+    "mistake": "Epä- pannaan joka sanan eteen: epäiso, epäkylmä. Yhdysmerkki jää keskelle: epä-siisti.",
+    "words": "Anna korvan päättää: ”Oletko kuullut kenenkään sanovan niin?” Sitten: ”Kirjoita yhteen.”",
+    "watch": "Sanat epäonnistunut ja epäsuosittu eivät kerro ihmisestä, vaan tilanteesta tai asiasta. Sano se ääneen, jos sanat alkavat tarttua luokkakavereihin. Oppilas voi piirtää sanaparista kaksi ruutua tekstin sijasta."
+   },
+   "routine": "Jaa yhdelle oppilaalle kymmenen liitua, toiselle yksi, ja kysy, miltä se tuntuu. Sana tulee kuorossa: epäreilua! Mitä epä- tekee reilulle? Kokeillaan taikaa muihin: toimiiko se sanaan nopea? Entä iso? Aina ei toimi, ja sekin on löytö. Lopuksi jokainen kirjoittaa kaksi virkettä, joissa on sanapari."
+  },
+  "2:plural-nouns": {
+   "title": "Yksi ja monta: täydennä monikko",
+   "objective": "Oppilas kirjoittaa sanan monikkomuodon ja huomaa, kun sanan vartalo muuttuu.",
+   "note": {
+    "mistake": "Loppu-t katoaa, koska sitä ei kuule: ”Hevose juoksevat.” Tai t lisätään suoraan perusmuotoon: lammast, sadet.",
+    "words": "Pyydä venyttämään viimeistä äännettä ja sano: ”Montako niitä on? Kuuluuko se sanassa?”",
+    "watch": "Sanat, joiden sisus muuttuu (susi, käsi, lapsi), opitaan yksitellen lukemalla. Tähän ei tarvita sääntöä eikä termiä. Merkitse muistiin, kenen teksteistä t puuttuu, ja harjoitelkaa lyhyesti joka aamu."
+   },
+   "routine": "Yksi oppilas nousee: ”oppilas seisoo”. Nyt koko rivi: ”oppilaat seisovat”. Kaksi asiaa vaihtui, mitkä? Jatkakaa kissoilla, lehmillä ja käsillä. Sana käsi on veijari, sillä siitä ei tule käsit. Arkin aukot luetaan ensin ääneen kuvan avulla: korva löytää muodon, ja käsi kirjoittaa sen perään."
+  },
+  "2:describe-precisely-with-adjectives": {
+   "title": "Millainen se on? Kuvaile tarkasti",
+   "objective": "Oppilas valitsee kuvailevan sanan, josta lukija näkee asian mielessään, ja taivuttaa sen samaan muotoon kuin kuvailtavan sanan.",
+   "note": {
+    "mistake": "Kuvailevan sanan pääte jää pois: ”Löysin sen vanha laatikosta.” Suomea opettelevalla tämä on aivan tavallinen vaihe.",
+    "words": "Sano pari ääneen yhdessä: ”vanhasta laatikosta, isosta laatikosta”. Kysy: ”Kuuletko, että loput ovat kaverukset?”",
+    "watch": "Kerätkää sanoja aisteittain: miltä näyttää, tuntuu, kuulostaa, tuoksuu. Kaksi hyvin valittua kuvailevaa sanaa riittää yhteen virkkeeseen. Kolmas tekee siitä jo raskaan."
+   },
+   "routine": "Pane pussiin kolme esinettä. Yksi tunnustelee eikä kerro nimeä: ”Se on karhea, kevyt ja kippura.” Muut arvaavat. Sanat kiva ja hieno pannaan tänään lepäämään: niistä kukaan ei arvaa mitään. Toisella tunnilla arvoitukset kirjoitetaan, luetaan ääneen ja ripustetaan. Vastaus löytyy, kun paperin kääntää."
+  },
+  "K:read-picture-book#minikirjat-kirjojen-maailmasta": {
+   "title": "Kirja, kissa ja vanha luu",
+   "objective": "Oppilas lukee kirjan, joka kertoo tosiasioita tarinan muodossa, ja löytää siitä uuden sanan.",
+   "note": {
+    "mistake": "Vaikea sana hypätään yli äänettömästi. Lukija ei kerro, ettei ymmärtänyt.",
+    "words": "Tee kysymisestä tavallista: ”Mikä sana oli sinulle uusi? Minulle oli…”",
+    "watch": "Kissa kuuntelee on kirja lukemisen pelosta. Anna se oppilaalle, joka lukee ääneen vastahakoisesti, ja kysy myöhemmin, kenelle hän lukisi. Luu autotallissa kiinnostaa sitä, joka tahtoo vain tosiasioita."
+   },
+   "routine": "Avatkaa mikä tahansa kirja sivulta yhdeksän ja tarkastakaa kuva. Virhe sivulla yhdeksän kertoo päivästä, jolloin painokone pysäytettiin ketun hännän takia. Kun ryhmät lukevat omiaan, jokainen etsii yhden sanan, jota ei ole ennen käyttänyt, ja yrittää saada sen mukaan puheeseen ennen päivän loppua."
+  },
+  "1:spell-picture-words#sanaristikko": {
+   "title": "Sanaristikko",
+   "objective": "Oppilas ratkaisee ristikon vihjeistä ja kirjoittaa sanat niin, että jokaisessa ruudussa on yksi kirjain.",
+   "note": {
+    "mistake": "Kaksoiskirjain puristetaan yhteen ruutuun, ja sana loppuu liian aikaisin.",
+    "words": "Laskekaa yhdessä: ”Montako ruutua? Montako kirjainta sinulla on? Kuuntele kohta, jossa ääni venyy.”",
+    "watch": "Helpommassa arkissa vihjeet ovat kuvia. Nopea ratkaisija tekee ruutupaperille oman ristikon viidestä sanasta ja antaa sen parille. Samalla hän huomaa, miten vaikeaa hyvän vihjeen keksiminen on."
+   },
+   "routine": "Piirrä taululle kaksi sanaa, jotka risteävät: KURPITSA ja sen läpi PÖLLÖ. Mikä kirjain kuuluu molemmille? Tehkää sitten vihje kolmannelle sanalle yhdessä. Arkkia täytetään lyijykynällä ja aloitetaan varmasta sanasta. Jos risteys ei täsmää, jompikumpi sana on väärin, ja juuri siitä ristikko on niin hyvä opettaja."
+  },
+  "2:mystery-animal": {
+   "title": "Kuka minä olen? Arvaa eläin",
+   "objective": "Oppilas yhdistää useita vihjeitä ja päättelee, mikä eläin on kyseessä.",
+   "note": {
+    "mistake": "Vastaus huudetaan ensimmäisestä vihjeestä, eikä mieltä muuteta, vaikka toinen vihje sanoo muuta.",
+    "words": "Opeta poissulkemaan: ”Mikä eläin tästä putoaa pois? Miksi?”",
+    "watch": "Eläinsanat kannattaa nimetä ensin kuvapankista ääneen, sillä majava ja lisko voivat olla uusia. Kerro samalla ero: vihje on tosiasia, ei mielipide. ”Olen söpö” ei auta ketään."
+   },
+   "routine": "Mieti eläin ja anna vihjeitä yksi kerrallaan, epämääräisin ensin: ”Minulla on kaksi jalkaa.” Joka vihjeen jälkeen luokka pyyhkii pois ne, jotka eivät enää sovi. Kuinka monta jäi? Arkin kortit luetaan samalla tavalla. Kun kaikki on ratkaistu, jokainen kirjoittaa oman viiden vihjeen arvoituksen."
+  },
+  "2:animal-fact-file": {
+   "title": "Eläinkortti: etsi tiedot",
+   "objective": "Oppilas etsii eläimestä tiedot ja merkitsee ne eläinkortin oikealle riville.",
+   "note": {
+    "mistake": "Kortti täytetään muistin mukaan: siili kantaa omenoita selässään. Satu ja tieto menevät sekaisin.",
+    "words": "Kysy joka riviltä: ”Mistä tiedät sen? Näytä kohta.”",
+    "watch": "Kehon peite on uusi sana: kerro, että se on se, mitä silität. Oppilas, joka lukee vasta lyhyitä sanoja, saa parin ja tehtävän etsiä kuvista. Hän voi silti olla luokan paras eläintuntija."
+   },
+   "routine": "Mitä tiedämme siilistä jo nyt? Kirjoita kaikki ylös, myös epävarmat, ja pane perään kysymysmerkki. Lainatkaa kirjastosta muutama eläinkirja ja tarkistakaa väitteet. Ensimmäisessä arkissa valitaan kolmesta, toisessa tieto noudetaan sanapankista. Tieto, josta riidellään, etsitään kirjasta eikä äänestetä."
+  },
+  "2:animal-fact-file#elainkortista-omiksi-virkkeiksi": {
+   "title": "Eläinkortista omiksi virkkeiksi",
+   "objective": "Oppilas muuttaa kortin lyhyet tiedot kokonaisiksi virkkeiksi ja lisää yhden tiedon, jonka on itse löytänyt.",
+   "note": {
+    "mistake": "Virkkeestä puuttuu tekeminen: ”Siili neljä jalkaa.” Kirjasta kopioidaan kokonainen kappale, jota kukaan ei ymmärrä.",
+    "words": "Sulje kirja: ”Kerro se minulle niin kuin kertoisit ruokapöydässä.” Tuo kelpaa.",
+    "watch": "Kirjasta otetaan tieto, ei virkettä. Näin tekijänoikeus alkaa toisella luokalla. Merkitkää arkin alareunaan sen kirjan nimi, josta tieto löytyi."
+   },
+   "routine": "Lue kortti ääneen kuin robotti: ”Varis. Jalat. Kaksi. Kehon peite. Höyhenet.” Näinkö ihminen puhuu? Muuttakaa rivi kerrallaan puheeksi. Sitten sama hauesta: jalat, ei yhtään. Miten se sanotaan? Toisessa arkissa kortti on tyhjä, ja jokainen etsii tietonsa itse kirjasta ennen kuin kirjoittaa."
+  },
+  "2:compare-two-animals": {
+   "title": "Kaksi eläintä: samaa ja erilaista",
+   "objective": "Oppilas vertaa kahta eläintä samasta näkökulmasta ja kirjoittaa, mikä niissä on samaa ja mikä erilaista.",
+   "note": {
+    "mistake": "Yhdestä kerrotaan ruoka, toisesta väri. Silloin eroa ei voi nähdä.",
+    "words": "Anna virkkeen runko: ”Molemmat…, mutta vain…”",
+    "watch": "Eroja löytyy helpommin kuin samaa. Aloita siis samoista. Haastetta kaipaava oppilas saa itse valita kaksi eläintä, jotka eivät näytä yhtään samanlaisilta, ja löytää niistä kolme yhteistä asiaa."
+   },
+   "routine": "Kaksi vannetta lattialle, osittain päällekkäin. Toinen on hauen, toinen saukon. Lapuilla lukee tietoja: osaa uida, imettää poikasiaan, syö kalaa, sillä on suomut. Minne kukin menee? Keskelle jäävät ne, jotka kuuluvat molemmille. Vertailu sujuu vain, kun kysymys on kummallekin sama."
+  },
+  "K:read-picture-book#minikirjat-suomen-villielaimista": {
+   "title": "Tietoa minikirjasta: merikotka, susi ja lepakko",
+   "objective": "Oppilas lukee tietokirjan ja kirjoittaa siitä kaksi tosiasiaa, joita ei tiennyt ennen.",
+   "note": {
+    "mistake": "Lapsi muistaa sadun suden ja lukee kirjasta vain sen, mikä sopii siihen.",
+    "words": "Aseta vastakkain: ”Mitä satu sanoo sudesta? Mitä tämä kirja sanoo?”",
+    "watch": "Susista ollaan Suomessa montaa mieltä, ja jonkun kotona on ehkä menetetty lammas tai koira. Pysykää siinä, mitä kirja kertoo. Neljä poikasta näyttää, että ihminen voi myös korjata tekemänsä vahingon."
+   },
+   "routine": "Ennen lukemista jokainen kirjoittaa, minkä luulee tietävänsä sudesta. Susi Suomessa luetaan parin kanssa, ja reunaan tulee merkki: tiesin, uutta, ihan toisin kuin luulin. Ihan toisin -merkeistä syntyy tunnin paras keskustelu. Kirjaa Kuka huutaa pimeässä? varten kannattaa kaivaa esiin kirje ja vaaka: painaako pohjanlepakko todella niin vähän?"
+  },
+  "2:research-questions-and-sources": {
+   "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste",
+   "objective": "Oppilas muotoilee kysymyksen, etsii vastauksen sopivasta lähteestä ja kertoo, mistä tieto on.",
+   "note": {
+    "mistake": "Lähteeksi merkitään ”netti” tai ”kirjasto”. Ensimmäinen löydetty vastaus kelpaa kysymättä, kuka sen on kirjoittanut.",
+    "words": "Tarkenna: ”Mikä kirja? Kuka sen teki? Miten joku toinen löytäisi saman kohdan?”",
+    "watch": "Tekoälyltä kysytty vastaus ei ole lähde: se ei kerro, kuka tiedon on tarkistanut. Yksi hyvä kysymys kannattaa enemmän kuin viisi nopeaa. Heikon lukijan lähde voi olla asiantuntija, jota haastatellaan."
+   },
+   "routine": "Kysymys taululle: ”Kuinka vanhaksi varis elää?” Keneltä tai mistä kysymme? Lähetä neljä ryhmää matkaan: yksi kirjaan, yksi verkkosivulle, yksi julisteen luo ja yksi haastattelemaan aikuista. Palatessa verrataan. Saivatko kaikki saman vastauksen? Jokainen kirjoittaa vastauksen omin sanoin ja lähteen perään."
+  },
+  "2:text-features": {
+   "title": "Etsi tietoa tietokirjasta",
+   "objective": "Oppilas löytää tiedon sisällysluettelon, hakemiston, väliotsikon tai kuvatekstin avulla.",
+   "note": {
+    "mistake": "Hakemistosta etsitään lukua ja sisällysluettelosta yksittäistä sanaa. Sivunumero löytyy, mutta sivulta ei löydy kohtaa.",
+    "words": "Neuvo: ”Koko aihe: katso alkuun. Yksi sana: katso loppuun.” Sivulla: ”Lue ensin väliotsikot.”",
+    "watch": "Kaikissa lastenkirjoissa hakemistoa ei ole. Valitse kirjat etukäteen, ainakin yksi paria kohti. Aakkoset palaavat nyt käyttöön, joten nauha saa olla esillä."
+   },
+   "routine": "Kilpailu, jossa hitaampi voittaa: yksi pari etsii tietoa selaamalla sivu sivulta, toinen saa käyttää alkua ja loppua. Kumpi löysi, ja paljonko jäi lukematta? Tutkikaa omaa kirjaa: missä on sisällysluettelo, missä hakemisto, kuka selittää kuvat? Osat merkitään tarralapuilla."
+  },
+  "1:parts-of-digital-texts": {
+   "title": "Luen verkkosivua: linkki, kuva ja video",
+   "objective": "Oppilas nimeää tietosivun osat, valitsee kaksi hyvää hakusanaa ja pysähtyy, jos sivu pyytää hänen tietojaan.",
+   "note": {
+    "mistake": "Ensimmäistä tulosta napautetaan lukematta. Sininen teksti vie toiseen paikkaan, eikä lapsi osaa takaisin.",
+    "words": "Pysäytä: ”Mitä luulet, että tämän takana on?” Vasta sitten napautetaan.",
+    "watch": "Sopikaa luokassa lause, jonka jokainen osaa ulkoa: ”Jos sivu kysyy nimeäni tai osoitettani, kutsun aikuisen.” Etsi sivut valmiiksi, sillä vapaa haku vie helposti harhaan."
+   },
+   "routine": "Heijasta jokin luotettava lasten tietosivu ja lukekaa sitä kuin karttaa: missä on otsikko, missä linkki, mikä liikkuu, mikä on mainos? Hakekaa yhdessä kahdella eri tavalla, ensin koko kysymyksellä, sitten kahdella sanalla. Laitteita tarvitaan toisella tunnilla yksi paria kohti. Hiirtä pitelee kumpikin vuorollaan."
+  },
+  "K:read-picture-book#minikirjat-planeetoista-ja-tuulesta": {
+   "title": "Tietoa minikirjasta: planeetat, tuuli ja joki",
+   "objective": "Oppilas erottaa tietokirjasta, mikä on totta ja missä kirjoittaja leikittelee.",
+   "note": {
+    "mistake": "Leikki otetaan todesta: Maassa on ilmaa ja jäätelöä, joten jäätelö on luonnonilmiö. Joku hylkää koko kirjan, koska joki puhuu.",
+    "words": "Kysy: ”Voiko tämän mitata tai nähdä? Vai sanoiko kirjailija sen hauskuuttaakseen?”",
+    "watch": "Vantaanjoki lähtee Hausjärveltä ja laskee mereen Helsingissä. Etsikää se kartalta ja seuratkaa sormella. Mikä joki tai puro virtaa lähimpänä teidän kouluanne, ja minne se on menossa?"
+   },
+   "routine": "Jokihan ei voi puhua. Silti kirja Joki lähtee merelle on tietokirja: miten se on mahdollista? Etsikää siitä tosiasiat keltaisella ja leikki sinisellä. Kaksi muuta ryhmää tekevät samoin avaruudesta ja tuulesta. Lopuksi ryhmä kertoo luokalle tosiasian ja vitsin, ja muut arvaavat, kumpi on kumpi."
+  },
+  "2:draft-facts-closing": {
+   "title": "Kirjoitan tietotekstin väliotsikoilla",
+   "objective": "Oppilas kirjoittaa eläimestä tietotekstin, jossa virkkeet ovat oikean väliotsikon alla.",
+   "note": {
+    "mistake": "Alkuun livahtaa satu: ”Olipa kerran pieni kettu, joka…” Ruoka ja talvi sekoittuvat saman otsikon alle.",
+    "words": "Koeta virkettä: ”Pitääkö tämä paikkansa kaikista ketuista vai vain yhdestä?”",
+    "watch": "Kirjoittaja, jonka teksti jää lyhyeksi, saa tehdä yhden väliotsikon kunnolla. Kootkaa sivut luokan eläinkirjaksi ja tehkää siihen sisällysluettelo. Nyt kaikki tietävät, mitä varten se on."
+   },
+   "routine": "Sekoita kymmenen lappua, joilla on tietoja ketusta, ja pyydä luokkaa siivoamaan. Kasoille annetaan nimet, ja nimistä tuli juuri väliotsikot. Omaa eläintä varten jokainen kerää ensin tukisanat kasoihin ja kirjoittaa vasta sitten. Toinen tunti alkaa lukemisella: joka virkkeen kohdalla kysytään, onko se kotonaan."
+  },
+  "2:steps-in-order": {
+   "title": "Lue ohje ja tee",
+   "objective": "Oppilas lukee ohjeen kokonaan, tekee työn vaihe kerrallaan ja kertoo, missä järjestyksessä se tehtiin.",
+   "note": {
+    "mistake": "Kädet ovat jo mullassa, kun silmät ovat vasta tarvikkeissa. Vaihe jää väliin, koska kaveri teki niin.",
+    "words": "Ohjaa takaisin paperiin: ”Millä rivillä olet? Mitä siinä sanotaan? Näyttääkö työ siltä?”",
+    "watch": "Peitä muut rivit paperilla, niin yksi vaihe kerrallaan riittää. Rairuoho on valmista kahdessa viikossa. Laskekaa kalenterista, milloin siemenet pitää kylvää, että se vihertää pääsiäisenä."
+   },
+   "routine": "Anna jokaiselle lappu, jonka ensimmäinen rivi kuuluu ”Lue kaikki rivit ennen kuin teet mitään” ja viimeinen ”Jätä muut tekemättä ja hymyile”. Naurun jälkeen kaikki uskovat, miksi ohje luetaan loppuun. Kylväkää rairuohoa ryhmissä arkin ohjeen mukaan. Kun vaihe on valmis, se kuitataan rastilla."
+  },
+  "2:write-an-instruction": {
+   "title": "Kirjoitan ohjeen: tee näin",
+   "objective": "Oppilas kirjoittaa lyhyen ohjeen käskyillä ja sanoilla ensin, sitten ja lopuksi.",
+   "note": {
+    "mistake": "Vaiheet kirjoitetaan kertomukseksi: ”Minä otin leivän.” Käsky puuttuu, samoin määrät.",
+    "words": "Muuta yhdessä: otin – ota, puristin – purista. Kysy: ”Kuinka paljon? Mihin kohtaan?”",
+    "watch": "Kaverin sekaannus on parasta palautetta: kirjoittaja itse korjaa yhden kohdan. Tarkista allergiat, jos teette voileipiä oikeasti. Ohjeen voi antaa myös kuvina, joiden alla on yksi käskysana."
+   },
+   "routine": "Tee täsmälleen niin kuin luokka käskee: ”Pane tahnaa hammasharjaan.” Puristat koko tuubin tyhjäksi. Protesti on oppitunnin tärkein hetki. Mitä ohjeesta puuttui? Kirjoittakaa se uudestaan. Toisella tunnilla ohjeet vaihdetaan, ja kaveri toimii kuin kone, joka ei arvaa mitään."
+  },
+  "K:read-picture-book#minikirjat-paasiaisen-ajasta": {
+   "title": "Minikirjat pääsiäisen ajasta",
+   "objective": "Oppilas lukee keväästä kertovan kirjan ja löytää kuvasta vastauksen, jota teksti ei anna.",
+   "note": {
+    "mistake": "Vastaus on oikea, mutta lapsi viittaa siihen, mitä kissat yleensä tekevät, eikä siihen, mitä kuvassa näkyy.",
+    "words": "Pyydä todiste: ”Näytä se sormella.”",
+    "watch": "Pääsiäistä vietetään eri kodeissa eri tavoin tai ei lainkaan. Joku virpoo palmusunnuntaina, joku lankalauantaina. Kysykää naapurilta lupa ennen virpomista. Huu, huhuu! on kolmesta pisin eikä kerro pääsiäisestä."
+   },
+   "routine": "Kuka söi rairuohon? Kulho on tyhjä, ja kissa ei sano mitään. Lapset ratkaisevat rikoksen kahdessa minuutissa, mutta miten he todistavat sen? Kerro ennen Virpojia, mitä virpominen on ja miksi oksassa on höyheniä. Pöllökirja luetaan hämärässä luokassa, ja lopuksi huhuillaan kaikki yhdessä."
+  },
+  "2:write-an-invitation": {
+   "title": "Kirjoitan kutsun",
+   "objective": "Oppilas kirjoittaa kutsun, josta selviää, mitä, kenelle, milloin ja missä sekä mihin mennessä vastataan.",
+   "note": {
+    "mistake": "Päivämäärästä puuttuu piste tai kuukausi. Viikonpäivä ja päivä eivät täsmää.",
+    "words": "Pyydä tarkistamaan kalenterista: ”Mikä päivä se on? Mihin aikaan pitää tulla?”",
+    "watch": "Kutsua ei jaeta luokassa niin, että osa jää ilman. Puhukaa siitä suoraan. Kun kutsu koskee luokan juhlaa, kutsutaan jokainen, ja kohteliaaseen kieltävään vastaukseen kuuluu kiitos."
+   },
+   "routine": "Lue kutsu, jota kukaan ei voi noudattaa: ”Tervetuloa juhliin! Meillä on hauskaa!” Minne menisit ja milloin? Laskekaa puuttuvat tiedot sormilla, viisi sormea. Suunnitelkaa oikea tilaisuus, vaikkapa lukuhetki eskareille tai runovartti toiselle luokalle. Silloin kutsulla on lukija, ja vastauksia tulee."
+  },
+  "2:friendly-letter": {
+   "title": "Kirjoitan kirjeen",
+   "objective": "Oppilas kirjoittaa oikealle ihmiselle kirjeen, jossa on tervehdys, asia, kysymys ja oma nimi, ja kirjoittaa kuoreen osoitteen.",
+   "note": {
+    "mistake": "Kirje on luettelo: ”Minulla on koira. Minulla on pyörä.” Lukijalta ei kysytä mitään. Postinumero kirjoitetaan nimen perään.",
+    "words": "Muistuta lukijasta: ”Mitä hän haluaisi tietää sinusta? Mitä sinä haluaisit tietää hänestä?”",
+    "watch": "Lapsi, jolla ei ole osoitetta kenellekään, voi kirjoittaa koulun keittäjälle, kirjastoon tai naapuriluokkaan. Kirjeen saa kirjoittaa omalla kotikielellä, kun saajakin lukee sitä. Osoitteita ei ripusteta seinälle."
+   },
+   "routine": "Milloin viimeksi sait kirjeen, jossa ei ollut laskua? Näytä yksi, avaa kuori ja lue. Kenelle kukin haluaisi kirjoittaa? Pyydä osoitteet kotoa hyvissä ajoin. Ensimmäisellä tunnilla kirjoitetaan, toisella osoitetaan kuori, liimataan merkki ja kävellään yhdessä postilaatikolle. Vastaukset luetaan luokassa, jos saaja antaa luvan."
+  },
+  "K:read-picture-book#minikirjat-kirje-ja-posti": {
+   "title": "Kirje Amerikasta",
+   "objective": "Oppilas lukee kirjan menneestä ajasta ja kertoo, miksi kirjeen odottaminen kesti niin kauan.",
+   "note": {
+    "mistake": "Vuosiluku ohitetaan, ja lapsi ihmettelee, miksei Alma soittanut isälle.",
+    "words": "Pankaa kirja aikajanalle: ”Oliko mummon mummo silloin jo syntynyt?”",
+    "watch": "Luokassa voi olla lapsi, jonka isä tai äiti on nyt kaukana. Tunnet luokkasi: kerro perheelle kirjasta etukäteen tai valitse hänelle Yksi mutteri yli, jossa rakennetaan robottia ja luetaan ohjetta."
+   },
+   "routine": "Hiljainen minuutti: odotatte viestiä. Miltä se tuntui? Alma odottaa isän kirjettä kesästä talveen. Lue kirja ryhmälle ja pysähdy aamuun, jona kirje on pöydällä ja äiti on hiljaa. Mitä kirjeessä voi olla? Posti jään yli kertoo, miksi matka kesti. Mittaa sen jälkeen, kuinka nopeasti viesti kulkee nyt puhelimesta toiseen."
+  },
+  "2:short-message": {
+   "title": "Viesti: kuka, missä ja milloin?",
+   "objective": "Oppilas kirjoittaa lyhyen viestin, josta lukija saa tietää, kuka kirjoittaa, missä hän on ja milloin jotakin tapahtuu.",
+   "note": {
+    "mistake": "Kirjoittaja tietää, missä on, ja unohtaa ettei lukija tiedä. Nimi jää pois, koska puhelin yleensä näyttää sen.",
+    "words": "Lue viesti ääneen vieraan silmin: ”Mitä minun pitää vielä arvata?”",
+    "watch": "Kaikilla kakkosilla ei ole puhelinta, eikä sellaista tarvita: lappu on yhtä hyvä viesti. Puhukaa siitäkin, mitä ei lähetetä: kuvaa toisesta ilman lupaa, eikä mitään, mitä ei sanoisi päin kasvoja."
+   },
+   "routine": "Lue viesti, jonka löysit keittiön pöydältä: ”Menin sinne. Tulen kohta.” Kuka? Minne? Kuinka monta minuuttia on kohta? Jokainen tekee viestin tilanteesta, jonka vedät hatusta, ja pari esittää kotiväkeä: hän saa kysyä vain, jos jokin puuttuu. Hiljainen lukija on täydellisen viestin merkki."
+  },
+  "2:animal-poster": {
+   "title": "Teen julisteen: kuva ja teksti",
+   "objective": "Oppilas tiivistää tiedot tukisanoiksi ja sommittelee julisteen, jossa otsikko ja kuva näkyvät kauas.",
+   "note": {
+    "mistake": "Otsikko aloitetaan niin isona, että viimeiset kirjaimet eivät mahdu. Koko tietoteksti kopioidaan julisteeseen.",
+    "words": "Leikatkaa virkettä: ”Mitkä kaksi sanaa jäisivät, jos muste loppuisi?”",
+    "watch": "Otsikko kirjoitetaan ensin lyijykynällä kevyesti. Loput oppilas kertoo suullisesti, joten juliste harjoittaa myös puhumista. Muistakaa tekijän nimi ja lähde alareunaan."
+   },
+   "routine": "Ripusta kaksi julistetta: toisessa on kaksikymmentä riviä pientä tekstiä, toisessa iso eläin ja viisi sanaa. Luokka peruuttaa takaseinälle. Kummasta vielä näkee jotain? Luonnostelkaa ensin pienelle paperille, sitten isolle. Toisella tunnilla puolet seisoo julisteensa vieressä ja puolet kulkee kysymässä."
+  },
+  "2:writing-tools-and-legible-script": {
+   "title": "Kokeile kyniä ja tarkista käsialasi",
+   "objective": "Oppilas kokeilee eri kyniä, arvioi omaa tekstaustaan ja kertoo, korjaako hän kirjainten kokoa, viivalla pysymistä vai sanavälejä.",
+   "note": {
+    "mistake": "Kaikki kirjaimet ovat yhtä korkeita, joten ”pallo” näyttää rivitalolta. Kynää puristetaan niin, että paperi repeää.",
+    "words": "Yksi ohje kerrallaan: ”Tällä viikolla katsot vain sanavälejä. Mahtuuko väliin pikkusormi?”",
+    "watch": "Opetetaan tekstausta, eikä kirjaimia tarvitse sitoa toisiinsa. Vasenkätinen kallistaa paperia oikealle ja istuu niin, ettei kyynärpää osu naapuriin. Pahasti väsyvä käsi: kysy neuvoa erityisopettajalta tai terveydenhoitajalta."
+   },
+   "routine": "Kynäbaari: viisi purkkia, viisi kynää ja yksi lappu, johon jokainen kirjoittaa saman sanan kaikilla. Millä käsi väsyi vähiten? Kirjoita sen jälkeen taululle yksi virke tahallasi huonosti kolmella eri tavalla ja anna luokan olla lääkäri. Mikä vaivaa tätä virkettä? Omasta sivusta jokainen ympyröi ensin parhaan sanansa."
+  },
+  "2:copy-correctly": {
+   "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+   "objective": "Oppilas painaa mieleensä kokonaisen sanaryhmän, kirjoittaa sen mallia katsomatta ja tarkistaa sitten itse.",
+   "note": {
+    "mistake": "Oppilas kurkkii joka kirjaimen jälkeen ja kirjoittaa niin kuin piirtäisi. Tarkistaessa hän näkee sen, mitä aikoi, eikä sitä, mitä kirjoitti.",
+    "words": "Sano: ”Kuiskaa se kolme kertaa. Peitä. Nyt kirjoita kaikki ja vasta sitten katso.”",
+    "watch": "Aloita kahdesta sanasta ja pidennä vasta, kun se onnistuu. Taitoa tarvitaan aina, kun läksyt kopioidaan taululta. Jos taululta kopiointi on yhä tuskaa, anna malli pulpetille ja pyydä terveydenhoitajaa tarkistamaan näkö."
+   },
+   "routine": "Kiinnitä teksti käytävän seinälle. Yksi parista käy lukemassa, palaa ja sanelee, toinen kirjoittaa. Montako kertaa juostiin? Kuka muisti kolme sanaa kerralla? Vaihtakaa osia. Arkilla sama tehdään paikallaan, käsi mallin päällä. Tarkistus tehdään sormella sana sanalta, ei silmäyksellä."
+  },
+  "2:practise-learning-words": {
+   "title": "Harjoitussanat ja parisanelu",
+   "objective": "Oppilas huomaa, mikä kohta sanassa on vaikea, harjoittelee sen ja kirjoittaa sanan parin sanelusta oikein.",
+   "note": {
+    "mistake": "H katoaa sanoista lehti ja vihko, koska se jää muiden äänteiden puristuksiin. N sanan lopusta jää pois, koska sitä ei moni sano.",
+    "words": "Pyydä sanomaan sana liioitellen kuin näyttelijä, tavu kerrallaan. Kysy: ”Mikä kohta oli piilossa?”",
+    "watch": "Viisi omaa sanaa on parempi kuin kaksikymmentä yhteistä. Vaihda sana vasta, kun se on mennyt oikein kolmena eri päivänä. Läksyksi riittää, että joku kotona lukee sanat keittiössä."
+   },
+   "routine": "Jokainen poimii omista teksteistään kolme sanaa, jotka ovat menneet väärin. Niistä tulee hänen sanansa: kirjoita, maalaa vaikea kohta värillä, peitä, kirjoita taas. Loppuviikosta parit sanelevat. Sanelija saa sanoa sanan niin monta kertaa kuin pyydetään, mutta tavata sitä ei saa."
+  },
+  "K:read-picture-book#minikirjat-koodi-ja-lihakset": {
+   "title": "Minikirjat: koodi, juoksu ja luuranko",
+   "objective": "Oppilas lukee kirjan, ratkaisee siinä olevan pulman ja kirjoittaa ratkaisun yhdellä virkkeellä.",
+   "note": {
+    "mistake": "Koodi lasketaan yhteen niin kuin Yusufkin tekee, eikä lukija palaa takaisin kohtaan, jossa Minh numeroi aakkoset.",
+    "words": "Vihjaa vain: ”Kuka kirjassa keksi sen? Mitä hän teki ensin?”",
+    "watch": "Aakkoset ovat nyt käytössä kolmannella tavalla. Bussi karkaa! kertoo, mitä keho tekee juostessa: ottakaa sen kanssa pulssi ennen ja jälkeen. Herra Kolinen on luokan luuranko, ja sen käsi on kateissa."
+   },
+   "routine": "Taululla on tunnin alussa vain kolme lukua: 11, 15, 5. Älä selitä. Kun joku on lukenut Koodi taululla -kirjan, hän ei saa paljastaa. Pikkuhiljaa huoneessa syttyy valoja. Lopuksi kaikki kirjoittavat parille oman koodin yhdestä sanasta. Kun ratkaisu löytyy, se kirjoitetaan siististi tekstaten."
+  },
+  "2:typing-fluency": {
+   "title": "Kymmenen sormea: isot kirjaimet ja merkit",
+   "objective": "Oppilas kirjoittaa laitteella lyhyen viestin, jossa ovat isot alkukirjaimet, sanavälit ja lopetusmerkit.",
+   "note": {
+    "mistake": "Iso kirjain tehdään lukitsemalla kaikki isoiksi, ja sitten HUUDETAAN koko viesti. Sanaväli unohtuu, koska peukalolla ei ole tekemistä.",
+    "words": "Muistuta: ”Yksi käsi pitää vaihtoa, toinen painaa kirjaimen.” Peukalolle: ”Sinä olet sanaväli.”",
+    "watch": "Kelloa ei oteta. Näppäintaitoja harjoitellaan mieluummin kymmenen minuuttia kolmesti viikossa kuin tunti kerralla. Jos laitteita on puolelle luokalle, toiset jatkavat paperista näppäimistöä ja vaihtavat puolivälissä."
+   },
+   "routine": "Silmät kiinni, etusormet etsivät kaksi pientä kohoumaa. Siinä on koti. Naputelkaa ensin pulpetin kanteen: vasen pikkurilli, oikea peukalo, vaihto ja kirjain yhtä aikaa. Laitteilla kirjoitetaan yksi rivi kerrallaan, ja kädet palaavat joka rivin jälkeen kotiin. Viimeiset viisi minuuttia jokainen kirjoittaa kaverille oikean viestin."
+  },
+  "2:sentence-dictation": {
+   "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+   "objective": "Oppilas kirjoittaa kuulemansa virkkeen ja korjaa sen itse tarkistuslistan avulla.",
+   "note": {
+    "mistake": "Kirjoittaminen alkaa jo ensimmäisestä sanasta, ja loput virkkeestä jää kuulematta. Kysymyksen perään tulee piste.",
+    "words": "Ennen kirjoittamista: ”Sano virke itsellesi. Montako sanaa siinä oli?”",
+    "watch": "Laske oikein kirjoitetut sanat, älä virheitä. Kun saa itse löytää virheensä, sitä ei hävetä. Joku kirjoittaa neljän virkkeen sijasta kaksi, ja aukkoarkki on niille, joille kokonainen virke on vielä liikaa."
+   },
+   "routine": "Lue virke kerran niin kuin kertoisit uutisen, ja kaikki toistavat sen ääneen. Vasta sitten kynä. Lue se uudestaan kahdessa osassa ja lopuksi kokonaan. Neljän virkkeen jälkeen kynä vaihtuu vihreään, ja jokainen käy listan läpi: alku, loppu, kaksoiskirjaimet. Malli näytetään vasta viimeisenä."
+  },
+  "2:fair-copy": {
+   "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti",
+   "objective": "Oppilas kirjoittaa korjatun tekstinsä puhtaaksi niin, että toinen lukee sen vaivatta.",
+   "note": {
+    "mistake": "Korjatut kohdat kopioidaan vanhoine virheineen. Rivin loppuun ahdetaan sana, joka ei mahdu.",
+    "words": "Pyydä lukemaan ennen seuraavaa riviä: ”Mitä korjaus sanoi? Kirjoititko sen uuden sanan?”",
+    "watch": "Kaikkea ei kirjoiteta kahdesti. Puhtaaksi tehdään vain teksti, jonka joku lukee. Yksi siisti yliviivaus sallitaan, eikä koko sivua aloiteta alusta. Kirjoitusohjelma ja tulostin ovat käyvä vaihtoehto."
+   },
+   "routine": "Näytä kaksi versiota samasta kirjeestä: sutattu ja puhdas. Kumman lähettäisit mummolle, kumpi riittää sinulle itsellesi? Valitkaa kukin yksi oma teksti, jolla on oikea lukija. Otsikko, marginaali, sitten rivi kerrallaan viivaimen kanssa. Valmiin sivun viereen laitetaan alkuperäinen, ja kirjoittaja saa ihmetellä matkaa."
+  },
+  "2:spoken-and-written-language": {
+   "title": "Näin puhumme, näin kirjoitamme",
+   "objective": "Oppilas muuttaa puhutun lauseen kirjakielelle ja kertoo, milloin kumpaakin käytetään.",
+   "note": {
+    "mistake": "Kirjoitettuun tekstiin jää ”kato” tai ”noi”. Osa luulee, että puhekieli on huonoa suomea, ja häpeää omaa puhettaan.",
+    "words": "Kysy aina samaa: ”Kuka tätä lukee? Istuuko hän vieressäsi?”",
+    "watch": "Molemmat ovat oikeaa suomea, eri tilanteissa. Tarinan repliikki saa olla puhekieltä. Lapsi, joka on oppinut suomen koulussa, voi puhua kirjakielisemmin kuin muut. Hän on tämän tunnin asiantuntija."
+   },
+   "routine": "Nauhoita luvan kanssa puoli minuuttia välituntipuhetta, ja kirjoittakaa se taululle täsmälleen niin kuin kuulette. ”Mennääks tonne?” Miltä se näyttää? Ymmärtäisikö sen serkku Ruotsissa, joka opettelee suomea? Kirjoittakaa viereen kirjakielinen versio. Draamassa sama asia sanotaan kaverille ja sitten uutislähetyksessä."
+  },
+  "2:dialects-ikke": {
+   "title": "Minä, mä, mie ja mää: Suomen murteita",
+   "objective": "Oppilas tunnistaa, että sama lause sanotaan eri puolilla Suomea eri tavoin, ja kirjoittaa sen kirjakielellä.",
+   "note": {
+    "mistake": "Joku luulee murretta kirjoitusvirheeksi tai vieraaksi kieleksi. Toinen alkaa esittää murretta liioitellen.",
+    "words": "Pidä uteliaisuus yllä: ”Mitä hän sanoi? Mitä se tarkoittaa meidän murteellamme?”",
+    "watch": "Samassakin kaupungissa puhutaan monin tavoin, joten älä päättele kenestäkään mitään puheen perusteella. Murre voi olla lapselle rakas, koska se on mummon ääni. Soittakaa jollekulle, jos luokassa uskalletaan."
+   },
+   "routine": "Ripusta Suomen kartta. Kuuntele Kotuksen murrenäytteistä pari minuuttia ja arvatkaa, missä puhuja asuu. Sen jälkeen jokainen tutkii: miten kolme aikuista koulussa sanoo sanat minä ja sinä? Vastaukset merkitään nuppineuloilla kartalle. Kukaan ei matki ketään pilkaten, ja siitä sovitaan heti aluksi."
+  },
+  "K:read-picture-book#minikirjat-mie-olen-eero": {
+   "title": "Mie olen Eero",
+   "objective": "Oppilas lukee lyhyen kirjan sujuvasti ja sanoo, mikä muuttui sen alusta loppuun.",
+   "note": {
+    "mistake": "Mie luetaan sanaksi ”mies” tai korjataan ääneen sanaksi minä. Silloin koko loppu katoaa.",
+    "words": "Kysy viimeisen sivun jälkeen: ”Miksi Ennikin sanoi mie?”",
+    "watch": "Jos luokkaan on juuri tullut joku uusi, lue tarina itse ensin ja mieti, haluaako hän olla sen aiheena. Vappukirja sopii viikolle, jolla munkit paistetaan, ja pääskynen silloin, kun sen oikeasti näkee."
+   },
+   "routine": "Lue ensimmäinen aukeama ja pysähdy: Ennin suu jäi auki. Mitä hän ajattelee? Entä mitä uusi poika ajattelee? Loppu kääntyy yhden sanan varassa, ja sen takia koko kirja kannattaa lukea. Muut saavat valita vapun ja pääskysen väliltä. Lyhyet kirjat luetaan kolmesti: itselle, parille ja äänitteelle."
+  },
+  "2:languages-around-us": {
+   "title": "Kieliä ympärilläni",
+   "objective": "Oppilas huomaa ympäristöstään eri kieliä ja osaa tervehtiä muutamalla niistä.",
+   "note": {
+    "mistake": "Lapsi luulee, että Suomessa puhutaan vain suomea ja englantia. Ruotsinkielinen kyltti luetaan kirjoitusvirheenä.",
+    "words": "Kysy yleisesti: ”Missä olet kuullut jotakin muuta kieltä kuin suomea?” Älä osoita ketään.",
+    "watch": "Kukaan ei ole velvollinen kertomaan kotikielestään eikä edustamaan kansaa. Ne, jotka haluavat, saavat näyttää kirjaimiaan. Muista viittomakielet: niilläkin tervehditään, ja koko luokka oppii sen minuutissa."
+   },
+   "routine": "Kieliretki: kerätkää kymmenessä minuutissa pakkauksia, kylttejä, kirjoja ja vaatteiden pesulappuja. Montako kieltä luokassa jo on? Kiinnittäkää taululle tervehdyksiä, joita oppilaat, siistijä ja keittiön väki käyttävät. Harjoitelkaa kolmea niin, että puhuja itse opettaa ääntämisen. Seuraavana aamuna luokkaan tullaan vieraalla tervehdyksellä."
+  },
+  "2:body-language-and-views": {
+   "title": "Ilmeet ja eleet kertovat",
+   "objective": "Oppilas tulkitsee ilmeitä ja eleitä ja tietää, että varmasti tunteen saa selville vain kysymällä.",
+   "note": {
+    "mistake": "Yhdestä merkistä tehdään varma johtopäätös: joka katsoo maahan, on syyllinen.",
+    "words": "Erota kaksi asiaa: ”Mitä näit? Mitä päättelit? Miten voisit tarkistaa?” Kysyä saa: ”Näytät mietteliäältä. Onko kaikki hyvin?”",
+    "watch": "Katsekontakti ei ole kaikille helppoa eikä kaikissa kulttuureissa kohteliasta. Jotkut lapset lukevat kasvoja vaivalla, ja heille kannattaa sanoa tunteet suoraan. Eleen merkityskin vaihtuu maasta toiseen: peukalo ei ole joka paikassa ystävällinen."
+   },
+   "routine": "Mykkä minuutti: annat ohjeet pelkin elein, ja luokka toimii. Tulkaa tänne. Istukaa. Odottakaa. Avatkaa ikkuna. Mistä he ymmärsivät? Lapuissa on tunteita, jotka parit esittävät ilman sanoja, ja muut kertovat ensin, mitä näkivät (kulmat kurtussa), vasta sitten, mitä arvelevat."
+  },
+  "K:read-picture-book#minikirjat-laulusta-ja-sormilla-lukemisesta": {
+   "title": "Runoja, valaan laulu ja sormilla lukeminen",
+   "objective": "Oppilas lukee kirjan, jossa ollaan tekemisissä äänen tai kosketuksen kanssa, ja kertoo, miten tarina voi kulkea ilman kirjaimia.",
+   "note": {
+    "mistake": "Lukija luulee, että Inkeri vain muistaa kirjan ulkoa, ja kirjan viimeinen vitsi menee ohi.",
+    "words": "Kysy: ”Kummalle pimeä oli hankalampi? Miksi?”",
+    "watch": "Inkeri on sokea, eikä häntä kirjassa sääliä kukaan: hän osaa jotakin, mitä muut eivät. Kalevalan runoja laulettiin, ennen kuin niitä luettiin. Taputtakaa pari säettä, niin rytmi löytyy itsestään."
+   },
+   "routine": "Valot pois! Kädet pussiin: kuka tunnistaa esineen sormillaan? Näin lukee myös Inkeri kirjassa Valot pois! Lukekaa se hämärässä. Etsikää apteekin pakkauksesta pistekirjoitusta. Toinen ryhmä kuuntelee ryhävalaan laulun ja lukee, miten laulu matkustaa. Lönnrotin mukaan pääsee ryhmä, jota vanha aika kiinnostaa."
+  },
+  "2:voice-and-effect": {
+   "title": "Miltä ääneni kuulostaa?",
+   "objective": "Oppilas muuttaa lauseen merkitystä äänenvoimakkuudella, vauhdilla ja sillä, minkä sanan sanoo vahvimmin.",
+   "note": {
+    "mistake": "Vahva ja kova menevät sekaisin, ja lapsi huutaa. Oma ääni nauhalta nolottaa, ja kuuntelu loppuu alkuunsa.",
+    "words": "Ohjaa näkemään: ”Vedä kädellä viiva ylös juuri siinä sanassa.” Ja: ”Jokaisesta oma ääni kuulostaa oudolta, minustakin.”",
+    "watch": "Monessa kielessä sävel tekee saman, minkä suomessa vahva sana. Suomea opettelevalle anna aikaa kuunnella ennen kuin hän kokeilee. Ääneen lukemisessa tämä taito tulee heti käyttöön."
+   },
+   "routine": "Sano: ”Minä en vienyt sinun kynääsi.” Sano se neljästi, aina eri sana vahvana. Kuka sen sitten vei? Oppilaat kuulevat, miten syy siirtyy sanasta toiseen. Harjoitelkaa parin kanssa kysymyksiä, joiden vastaus on aina sama lause mutta eri paikasta vahva. Viimeiseksi äänitetään ja kuunnellaan oma ääni."
+  },
+  "1:story-writing#teen-sarjakuvan": {
+   "title": "Teen sarjakuvan",
+   "objective": "Oppilas lukee sarjakuvan kuvat ja kuplat oikeassa järjestyksessä ja kertoo oman tarinansa kuvin ja puhekuplin.",
+   "note": {
+    "mistake": "Kupla piirretään pieneksi, ja teksti ryömii reunan yli. Kaikki tapahtuu ensimmäisessä ruudussa.",
+    "words": "Kysy: ”Mitä näkyy kuvasta? Sitä et siis tarvitse kirjoittaa.”",
+    "watch": "Piirtämisen taitoa ei arvostella: viivahahmolla on ilme, kun sillä on kulmakarvat. Tämä on usein se lukutunti, jolla vastahakoinen lukija avaa kirjan. Kirjastosta saa sarjakuvia laatikollisen."
+   },
+   "routine": "Tuokaa omat suosikit ja lukekaa puoli tuntia, se on työtä. Mitä kuplan muoto kertoo? Mistä tietää, että joku juoksee? Leikkaa yksi strippi osiin ja anna parin panna se järjestykseen. Omassa sarjakuvassa on kolme ruutua, tikku-ukkoja ja yksi yllätys. Teksti kirjoitetaan ensin, kupla piirretään sen ympärille."
+  },
+  "2:digital-story": {
+   "title": "Digitarina: kuva, ääni ja teksti",
+   "objective": "Oppilas suunnittelee ryhmässä muutaman kuvan tarinan, johon kuuluu puhetta ja ääniä, ja kysyy luvan kuvaamiseen.",
+   "note": {
+    "mistake": "Laite avataan heti, ja tunti kuluu kuvien ottamiseen. Kaikki kuvat ovat samalta etäisyydeltä.",
+    "words": "Vaadi suunnitelma: ”Kerro tarina minulle kuvatta.” Sitten: ”Mikä kuvista on lähellä?”",
+    "watch": "Kaveria ei kuvata kysymättä, ja luvan saa myös perua. Julkaisemisesta verkossa päättävät huoltajat. Ilman laitteita tarina toimii kamishibaina: neljä piirrosta ja äänien tekijät verhon takana."
+   },
+   "routine": "Tehkää äänet ensin: sateen saa riisistä pellillä, hevosen kookoksen kuorista. Silmät kiinni, mitä kuulette? Kolmen hengen ryhmät suunnittelevat neljä kuvaa paperille ja vasta sitten avaavat laitteen. Kuvat otetaan esineistä, leluista tai omista piirroksista. Toisella tunnilla äänitetään ja katsotaan kaikkien tarinat yhdessä."
+  },
+  "2:talk-about-a-film": {
+   "title": "Katsomme elokuvan: ennen ja jälkeen",
+   "objective": "Oppilas kertoo elokuvan tapahtumista ja mielipiteensä niin, että siinä on syy.",
+   "note": {
+    "mistake": "Juoni kerrotaan kohtaus kohtaukselta loputtomiin. Mielipiteen syyksi annetaan mielipide: ”Se oli hyvä, koska se oli kiva.”",
+    "words": "Lyhennä: ”Kerro se viidellä sormella.” Pyydä syytä: ”Mikä kohta sai sinut pitämään siitä?”",
+    "watch": "Katso elokuva itse alusta loppuun ja tarkista ikäraja sekä koulun esityslupa. Lyhytelokuva riittää hyvin. Joku pelästyy musiikkia ennen kuin mitään on tapahtunut, joten sovi merkistä, jolla saa siirtyä viereesi."
+   },
+   "routine": "Katsokaa pelkkä juliste. Kuka on pääosassa, mitä hän haluaa? Kirjoittakaa arvaukset. Elokuva pysäytetään kerran, juuri ennen käännettä. Lopun jälkeen ollaan hetki hiljaa. Sitten kulmat: takaseinään ne, jotka pitivät, ikkunalle ne, jotka eivät, ja jokainen sanoo syyn. Paikkaa saa vaihtaa, jos joku saa ajattelemaan toisin."
+  },
+  "K:read-picture-book#minikirjat-jannitysta-ja-pelia": {
+   "title": "Minikirjat, joista tulisi elokuva",
+   "objective": "Oppilas valitsee kirjasta kohdan, josta saisi elokuvakohtauksen, ja kertoo, mitä siinä kuuluu ja näkyy.",
+   "note": {
+    "mistake": "Elokuvaksi halutaan koko kirja. Valinta on vaikeaa, ja aikaa kuluu.",
+    "words": "Rajaa: ”Saat vain kymmenen sekuntia. Mitkä ne ovat?”",
+    "watch": "Bubi oli oikea huuhkaja, joka todella keskeytti maaottelun Helsingissä. Etsikää siitä video. Köysi pitää kertoo pelosta kiipeilyseinällä ja sopii ennen liikuntatuntia, jolla kokeillaan jotakin uutta."
+   },
+   "routine": "Kaksi kättä, peukalot ja etusormet: siinä on kamera. Oppilas katsoo kirjansa läpi sormiruudun ja valitsee yhden kohdan. Yövahdin kauhu alkaa oudosta surinasta. Mikä kuva näytettäisiin ensin? Lähikuva korvasta vai koko museo? Ryhmä esittää kohtauksen puolessa minuutissa, yksi tekee äänet."
+  },
+  "2:game-rules": {
+   "title": "Pelin säännöt: lue ja selitä",
+   "objective": "Oppilas lukee pelin säännöt, selittää ne kavereille omin sanoin ja noudattaa niitä.",
+   "note": {
+    "mistake": "Selittäjä aloittaa poikkeuksista ja unohtaa kertoa, miten voitetaan. Ruudun ohjetta ei lueta, kun nappula siihen osuu.",
+    "words": "Anna selittäjälle neljä kohtaa: ”Mitä tarvitaan, miten aloitetaan, mitä vuorolla tehdään, milloin peli päättyy.”",
+    "watch": "Häviäminen kuuluu peliin, ja sitä on lupa harjoitella: ennen aloitusta sovitaan, mitä voittajalle ja muille sanotaan. Monikielinen ryhmä oppii säännöt nopeasti, kun yksi kierros pelataan avoimesti malliksi."
+   },
+   "routine": "Pelatkaa hetki noppapeliä, jossa vain sinä tunnet säännöt ja muutat niitä matkan varrella. Kiukku kasvaa nopeasti. Mitä puuttui? Sen jälkeen joka ryhmästä yksi lukee säännöt, panee paperin pois ja selittää. Muut kysyvät, kunnes tietävät, kuka aloittaa ja milloin peli loppuu. Vasta sitten pelataan."
+  },
+  "2:present-with-cue-cards": {
+   "title": "Ensimmäinen esitelmäni: lempieläin",
+   "objective": "Oppilas pitää lyhyen esitelmän tukisanakorttien varassa ja puhuu kuulijoille omin sanoin.",
+   "note": {
+    "mistake": "Kortissa lukee kokonainen virke, ja silmät pysyvät siinä kiinni. Alkuun tulee anteeksipyyntö: ”Tästä tuli nyt aika huono.”",
+    "words": "Karsi: ”Yliviivaa kaikki, minkä muistat ilman korttia.” Aloitukseksi kysymys tai ihme, ei anteeksipyyntö.",
+    "watch": "Kahden minuutin esitelmä on pitkä. Jännittäjä saa puhua istualtaan, pienelle ryhmälle tai äänitteelle, ja sitä on lupa vaihtaa viime hetkellä. Kuulijoillakin on tehtävä: yksi kysymys jokaisesta aiheesta."
+   },
+   "routine": "Pidä kaksi versiota esitelmästä kissasta: ensin luet paperista monotonisesti, sitten puhut kolmen kortin kanssa. Kummasta jäi jotakin mieleen? Ensimmäisellä tunnilla tehdään kortit, toisella harjoitellaan kolmasti: seinälle, parille, neljälle. Kolmannella kuullaan kolme tai neljä esitelmää, loput seuraavina päivinä."
+  },
+  "K:read-picture-book#minikirjasta-esitelmaksi": {
+   "title": "Minikirjasta pieneksi esitelmäksi",
+   "objective": "Oppilas poimii tietokirjasta kolme tukisanaa ja kertoo niiden avulla kirjan aiheesta ryhmälle.",
+   "note": {
+    "mistake": "Tukisanoiksi valitaan kolme ensimmäistä sanaa, joista ei saa kiinni mistään.",
+    "words": "Koe: ”Näytä sanat parille. Arvaako hän, mistä aiot puhua?”",
+    "watch": "Luvut kannattaa kirjoittaa kortille, sillä 245 lohta tai kuusitoista auringonnousua eivät pysy mielessä jännittäessä. Tästä on hyvä jatkaa sellaisen oppilaan kanssa, jonka oma aihe ei vielä löytynyt."
+   },
+   "routine": "Lue ääneen Kuka seurasi ketä?, ja kirjoita samalla taululle kolme sanaa, ei enempää. Sulje kirja ja kerro sen sisältö uudestaan noiden kolmen avulla. Näin helppoa se on. Parit tekevät saman lohesta tai avaruusasemasta. Kun ryhmä kuuntelee, kirja kiertää kuvia varten."
+  },
+  "2:publish-and-share": {
+   "title": "Julkaisemme tekstimme",
+   "objective": "Oppilas viimeistelee tekstinsä, valitsee sille paikan ja lukijat ja merkitsee tekijät.",
+   "note": {
+    "mistake": "Oppilas valitsee pisimmän tekstin, vaikka pitää eniten toisesta. Kuvittajan nimi unohtuu.",
+    "words": "Kysy: ”Minkä tekstin haluaisit jonkun lukevan, kun et itse ole paikalla?”",
+    "watch": "Verkkoon ei viedä lapsen nimeä eikä tekstiä ilman huoltajan suostumusta. Jos joku ei halua mitään esille, hän voi olla näyttelyn opas tai kirjoittaa kutsun. Säilytä kopio yhdestä tekstistä: siitä näkee vuoden kuluttua, mitä on opittu."
+   },
+   "routine": "Kaivakaa esiin kaikki kevään tekstit ja levittäkää ne lattialle. Jokainen valitsee yhden, josta on ylpeä. Kuka sen saa nähdä: luokka, koko koulu, isovanhemmat, ei kukaan? Kaikki vastaukset ovat hyviä. Toisella tunnilla avataan näyttely, jossa on kyltit, avajaispuhe ja mehua. Kirjoittaja seisoo tekstinsä vieressä."
+  },
+  "2:read-aloud-with-marks": {
+   "title": "Lue ääneen: tauot, painot ja sävy",
+   "objective": "Oppilas merkitsee tekstiin tauot ja vahvat sanat ja lukee sen niin, että kuulija eläytyy.",
+   "note": {
+    "mistake": "Merkkejä on joka sanan alla. Hiljainen repliikki luetaan kovaa, koska kova kuulostaa taitavalta.",
+    "words": "Rajoita: ”Yksi vahva sana virkkeessä. Mikä se on?”",
+    "watch": "Eläytyminen vaatii, että sanat ovat jo tuttuja. Oppilas, joka vielä kamppailee sanojen kanssa, saa merkitä ja harjoitella yhden ainoan virkkeen, ja sen hän lukee piirissä parhaiten kaikista."
+   },
+   "routine": "Lue tuttu sadunkohta kahdesti: ensin kuin bussin pysäkkikuulutus, sitten täydellä sydämellä. Mitä teit toisin? Pyydä oppilaita antamaan sille merkki: viiva taukoon, alleviivaus vahvaan sanaan. Omaan tekstiin tehdään merkinnät lyijykynällä, sillä mieli muuttuu. Toisella tunnilla pidetään lukupiirit kynttilän (paristolla) valossa."
+  },
+  "2:repeated-reading": {
+   "title": "Lue kolme kertaa ja huomaa ero",
+   "objective": "Oppilas lukee saman tekstin kolmesti ja kertoo, mikä muuttui: sujuvuus, ymmärtäminen vai äänen sävy.",
+   "note": {
+    "mistake": "Kolmas kerta muuttuu pikajuoksuksi. Lapsi luulee, että harjoitellaan nopeutta.",
+    "words": "Sano ennen viimeistä: ”Lue nyt niin, että kaverisi pystyy näkemään sen.”",
+    "watch": "Sekuntikelloa ei tarvita, eikä sanoja minuutissa lasketa. Valitse kullekin teksti, josta hän selviää ensimmäiselläkin kerralla melko hyvin. Sama tapa sopii kotiin: yksi sivu kolmena iltana."
+   },
+   "routine": "Kysy soittajilta ja jalkapalloilijoilta, montako kertaa he ovat harjoitelleet samaa asiaa. Sitten teksti: ensimmäisellä kerralla tutustutaan, toisella pysähdytään hankaliin sanoihin, kolmannella luetaan kuulijalle. Pari ei anna arvosanaa vaan kertoo yhden eron. Halukkaat äänittävät ensimmäisen ja viimeisen ja kuuntelevat ne peräkkäin."
+  },
+  "K:read-picture-book#minikirjat-kahden-sukupolven-tarinat": {
+   "title": "Lukunäyte: valitsen parhaan sivuni",
+   "objective": "Oppilas lukee kirjasta valitsemansa sivun ääneen ja kertoo, mitä hän osaa lukijana nyt.",
+   "note": {
+    "mistake": "Oppilas valitsee lyhimmän sivun, koska pelkää kompastuvansa. Tai hän pyytää anteeksi jokaista virhettä.",
+    "words": "Kerro, mitä kuulit: ”Korjasit itse sanan, kun se ei sopinut. Niin tekee hyvä lukija.”",
+    "watch": "Kirjoita muistiin yksi vahvuus ja yksi seuraava askel, ja näytä ne lapselle. Kuunnelkaa halutessanne syksyn äänite: se ilahduttaa enemmän kuin mikään todistus. Kirja, jossa räsymatto muistaa kaiken, kestää useamman lukukerran."
+   },
+   "routine": "Kolme kirjaa, joissa mummi tai ukki muistaa jotakin. Jokainen lukee omansa rauhassa ja etsii sivun, jonka haluaa lukea sinulle. Sillä välin kun luokka jatkaa omia kirjojaan, istut käytävän penkillä ja kuuntelet yhden kerrallaan. Kaksi minuuttia riittää. Lopuksi kysyt vain: ”Miksi juuri tämä sivu?”"
+  },
+  "2:what-i-knew-what-i-learned": {
+   "title": "Mitä tiesin, mitä opin?",
+   "objective": "Oppilas kertoo, mitä jo tietää aiheesta, tarkistaa sen tekstistä ja kirjoittaa, mitä uutta oppi.",
+   "note": {
+    "mistake": "Omaa tietoa ei haluta muuttaa, vaikka teksti sanoo toisin. Uudeksi merkitään asia, jonka joku jo sanoi.",
+    "words": "Tee erehtymisestä arvokasta: ”Kuka oli väärässä ja tietää nyt? Onnittelut.”",
+    "watch": "Talvella luettu kirja norpan lumipesästä auttaa monta alkuun. Anna sen kirjan lukeneiden puhua viimeisinä. Sama kolmen palstan taulukko sopii ympäristöoppiin ilman mitään muutoksia."
+   },
+   "routine": "Kirjoita taululle Saimaannorppa ja pyydä jokaista nostamaan sormia: kuinka monta asiaa tiedät siitä? Kerätkää väitteet, myös hassut. Kun teksti on luettu, väitteiden eteen tulee rasti tai viiva. Kolmannelle palstalle kirjoitetaan se, mitä kukaan ei maininnut. Mitä jäi vielä auki, ja mistä sen saisi selville?"
+  },
+  "2:read-and-answer#lue-ja-vastaa-oikein-vai-vaarin": {
+   "title": "Lue ja vastaa: oikein vai väärin?",
+   "objective": "Oppilas näyttää tekstistä virkkeen, joka todistaa väitteen oikeaksi tai vääräksi.",
+   "note": {
+    "mistake": "Väärin merkitään sekin, mistä teksti ei sano mitään. Yhdestä väitteen sanasta puolet on totta, ja se riittää lapselle.",
+    "words": "Kolme vaihtoehtoa: ”Teksti sanoo niin. Teksti sanoo toisin. Teksti ei sano mitään.”",
+    "watch": "Kokonaisella virkkeellä vastaaminen on erikseen harjoiteltava asia, joten hyväksy ensin sana ja rakenna virke yhdessä. Vuoden lopussa tämä kertoo sinulle nopeasti, kuka lukee tarkasti ja kuka muistelee."
+   },
+   "routine": "Oikeudenkäynti: väität, että eilen satoi lunta luokan sisällä. Kuka todistaa sen vääräksi, ja millä? Tekstin virkkeillä on numerot, joten todisteen voi sanoa yhdellä luvulla. Parit vuorottelevat: toinen on tuomari, toinen todistaja. Väärä väite korjataan lopuksi oikeaksi kokonaisena virkkeenä."
+  },
+  "2:before-during-after-reading": {
+   "title": "Ennen, aikana ja jälkeen: kaikki keinot yhdessä",
+   "objective": "Oppilas valitsee lukemisen keinon ennen lukemista, sen aikana ja sen jälkeen ja kertoo, mistä oli apua.",
+   "note": {
+    "mistake": "Keinot luetellaan hienosti, mutta lukiessa niitä ei muisteta. Tekstin pääasiaksi nostetaan hauska sivuseikka.",
+    "words": "Keskeytä kerran: ”Mitä teet juuri nyt päässäsi? Millä nimellä sitä kutsuttiin?”",
+    "watch": "Väärä arvaus ennen lukemista ei ole virhe. Se saa lukijan valpastumaan. Kirjoita korien sisältö pieneksi kirjanmerkiksi, jonka jokainen vie mukanaan kolmannelle luokalle."
+   },
+   "routine": "Mitä kokki tekee ennen ruoanlaittoa, sen aikana ja sen jälkeen? Entä lukija? Kerätkää vuoden mittaan opitut keinot kolmeen koriin: kuvittelin, arvasin, luin uudestaan, kysyin, kerroin lyhyesti. Jokainen ottaa mukaansa kolme, yhden kustakin korista. Tekstin jälkeen kerrotaan, mikä niistä jäi käyttämättä."
+  },
+  "2:my-practice-plan": {
+   "title": "Oma tavoitteeni lukijana ja kirjoittajana",
+   "objective": "Oppilas asettaa itselleen pienen tavoitteen, keksii keinon harjoitella ja tietää, mistä huomaa onnistuneensa.",
+   "note": {
+    "mistake": "Tavoitteena on ”lukea paremmin” tai olla parempi kuin naapuri. Mistään ei huomaa, että se toteutui.",
+    "words": "Kysy: ”Näkisinkö sen valokuvasta? Mitä siinä tapahtuu?”",
+    "watch": "Yksi tavoite riittää, ja se saa olla hauska: opetan pikkusiskolle runon. Jos lukeminen on yhä kovin raskasta, puhu perheen ja erityisopettajan kanssa ennen lomaa. Lappu ei silloin ole oikea apu."
+   },
+   "routine": "Kerro oma tavoitteesi, joka meni pieleen, koska se oli liian suuri: ”Luen kesällä kaikki kirjat.” Pienentäkää sitä yhdessä, kunnes se mahtuu kalenteriin. Lapsi miettii ensin, mitä hän osaa nyt mutta ei vielä syksyllä. Sitten tavoite, keino ja merkki. Keskustele jokaisen kanssa hetki kahden kesken."
+  },
+  "K:read-picture-book#kesan-lukupino-2-luokka": {
+   "title": "Kesän lukupino",
+   "objective": "Oppilas valitsee kesäksi kirjoja, jotka kiinnostavat häntä, ja suunnittelee, missä ja kenelle lukee.",
+   "note": {
+    "mistake": "Pinoon ahdetaan kymmenen vaikeinta. Kesäkuussa ensimmäinen jää kesken, ja loput jäävät avaamatta.",
+    "words": "Anna viiden sormen neuvo: ”Avaa sivu. Jos viisi sanaa on vaikeita, ota tämä vasta elokuussa.”",
+    "watch": "Kesän aikana lukutaito hiipuu niiltä, jotka eivät lue lainkaan. Pari sivua viikossa ehkäisee sen, eikä kieli ole tärkein. Kaikki eivät matkusta eikä kaikilla ole mökkiä, joten kysy lukupaikkaa, älä lomaa."
+   },
+   "routine": "Kirjatori: vuoden parhaat minikirjat pulpeteilla, ja jokainen mainostaa yhtä lauseen verran. Lukekaa yhdessä Unikeko lentää mereen ja jutelkaa heinäkuun aamusta. Kukin kokoaa pinon ja kirjoittaa kanteen, missä mikin luetaan: laiturilla, junassa, vaarin tuvassa, sateella. Muistuta, että kirjastot ovat auki koko kesän."
   }
  }
 }

@@ -1,0 +1,857 @@
+{
+ "$comment": "fi-units-lit-2 (2026-12-25): äidinkieli ja kirjallisuus, 2. luokka, ja 1. luokan viimeinen jakso (fi1-ai-juhla). Kartoitusten omat kortit: worksheet-gen/types/_shared/native/fi.units-lit-2-checks.js. onlyHtmlLesson: the cards of the lesson; otherKinds, otherOrder: form B asks the kinds, and has the answers, in another order than form A.",
+ "drop": {
+  "fi2-ai-lukeminen": {
+   "2:reading-in-phrases": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "K:read-decodable-text#minikirjat-vaiheet-15-ja-16": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:predict-and-check": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:pictures-in-the-head": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "2:partner-reading": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "K:read-picture-book#kuvalliset-minikirjat-lukuparin-kanssa": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-kesto": {
+   "2:digraphs": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-perunamaa-ja-nuotio": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:spelling-rules#m-n-r-ja-s-yksi": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:spelling-rules#kumpi-on-oikein-lajittele-sanat": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-koulupaivasta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:spelling-rules#kukka-ja-kukat-kaksoiskonsonantti-lyhenee": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#valitsen-minikirjan-ja-perustelen": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-tavutus": {
+   "3:hyphenate-at-line-end": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "1:syllables-split#tavupalapeli-kokoa-sanat": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-decodable-text#minikirjat-vaihe-17-pitkat-sanat": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "K:read-picture-book#minikirjat-syysmetsasta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-virke": {
+   "2:sentence-boundaries": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:sentence-boundaries#mika-merkki-sopii-loppuun": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:question-words": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjan-kysymykset": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:expansion-test": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa."
+  },
+  "fi2-ai-puhe": {
+   "2:build-on-others-talk": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "2:tell-an-event-orally": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "2:give-oral-instructions": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "2:listen-and-comment": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "K:read-picture-book#minikirja-aaneen-ryhmalle": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:polite-requests": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa."
+  },
+  "fi2-ai-kirjat": {
+   "2:read-and-answer#lue-ja-vastaa-maatilan-retki-ja": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:cloze-context": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-jannittava-ilta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:reading-journal": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "2:book-profile": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-pihan-elaimista-talven-tullen": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-sadut-runot": {
+   "K:read-picture-book#minikirjat-vanhoja-tarinoita-uudelleen": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:play-a-character": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "K:read-picture-book#minikirjat-esirippu-aukeaa": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:write-short-fairy-tale": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "1:recite-poem#lausun-runon": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "2:tongue-twisters": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista."
+  },
+  "fi2-ai-yhdyssanat": {
+   "2:compound-words#yhdyssanaetsiva": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-lumesta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "1:alphabetical-order#etsi-jarjesta-ja-kirjoita-aakkoset": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-ennen-joulua": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-tarina": {
+   "2:describe-a-picture": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "2:retell-with-starters": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "1:story-writing#noppatarina-noppa-keksii-aiheen": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "K:read-picture-book#minikirjan-alku-ja-loppu": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "K:read-picture-book#minikirjat-matkalla-talvella": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:write-story-three-parts": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "2:revise-edit-story": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista."
+  },
+  "fi2-ai-sanat": {
+   "K:read-picture-book#minikirjat-ystavanpaivasta-ja-laskiaisesta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:synonyms~doing-stage": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:prefixes": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:describe-precisely-with-adjectives": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-kirjojen-maailmasta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "1:spell-picture-words#sanaristikko": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa."
+  },
+  "fi2-ai-tieto": {
+   "2:animal-fact-file": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "2:animal-fact-file#elainkortista-omiksi-virkkeiksi": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "2:compare-two-animals": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-suomen-villielaimista": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "1:parts-of-digital-texts": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-planeetoista-ja-tuulesta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi2-ai-ohje-kirje": {
+   "2:write-an-instruction": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "K:read-picture-book#minikirjat-paasiaisen-ajasta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:friendly-letter": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "K:read-picture-book#minikirjat-kirje-ja-posti": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:animal-poster": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole."
+  },
+  "fi2-ai-kasiala": {
+   "2:writing-tools-and-legible-script": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "2:practise-learning-words": "[fi-units-lit-2] Kartoituksessa on neljä lyhyttä osaa. Tämä oppitunti harjoittelee samaa kuin jokin osa tai ei ole neljän tärkeimmän joukossa.",
+   "K:read-picture-book#minikirjat-koodi-ja-lihakset": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:fair-copy": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa."
+  },
+  "fi2-ai-kieli": {
+   "K:read-picture-book#minikirjat-mie-olen-eero": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "K:read-picture-book#minikirjat-laulusta-ja-sormilla-lukemisesta": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:voice-and-effect": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista."
+  },
+  "fi2-ai-media": {
+   "2:talk-about-a-film": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "K:read-picture-book#minikirjat-jannitysta-ja-pelia": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:present-with-cue-cards": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "K:read-picture-book#minikirjasta-esitelmaksi": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista.",
+   "2:publish-and-share": "[fi-units-lit-2] Tämä nähdään tekemisestä, ei paperista."
+  },
+  "fi2-ai-oppiminen": {
+   "2:repeated-reading": "[fi-units-lit-2] Tämän tunnin taito näkyy kartoituksen viimeisessä osassa.",
+   "K:read-picture-book#minikirjat-kahden-sukupolven-tarinat": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä.",
+   "2:what-i-knew-what-i-learned": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "2:my-practice-plan": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "K:read-picture-book#kesan-lukupino-2-luokka": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  },
+  "fi1-ai-juhla": {
+   "1:language-portrait": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "1:my-reading-story": "[fi-units-lit-2] Oppilaan oma teos: oikeaa vastausta ei ole.",
+   "K:read-picture-book#kesan-lukupino": "[fi-units-lit-2] Ääneen lukeminen kuullaan, sitä ei ympyröidä."
+  }
+ },
+ "takeYear": {
+  "G2-710": 2,
+  "G2-712": 2,
+  "G2-714": 2,
+  "G2-715": 2,
+  "G2-703": 2,
+  "G2-315": 2,
+  "G2-706": 2,
+  "G2-709": 2,
+  "G2-003": 2,
+  "G2-004": 2,
+  "G2-005": 2,
+  "G2-006": 2,
+  "G2-725": 2,
+  "G2-726": 2,
+  "G1-501": 2,
+  "G1-594": 2,
+  "G2-656": 2,
+  "G2-657": 2,
+  "G2-181": 2,
+  "G2-254": 2,
+  "G2-270": 2,
+  "G2-889": 2,
+  "G2-663": 2,
+  "G2-666": 2,
+  "G2-674": 2,
+  "G2-768": 2,
+  "G2-331": 2,
+  "G3-449": 2,
+  "G2-001": 2,
+  "G1-262": 2,
+  "G2-733": 2,
+  "G2-734": 2,
+  "G2-735": 2,
+  "G2-358": 2,
+  "G2-724": 2,
+  "G2-359": 2,
+  "G2-349": 2,
+  "G2-343": 2,
+  "G2-925": 2,
+  "G2-738": 2,
+  "G2-739": 2,
+  "G2-740": 2,
+  "G2-672": 2,
+  "G2-009": 2,
+  "G2-642": 2,
+  "G2-010": 2,
+  "G2-180": 2,
+  "G2-729": 2,
+  "G2-182": 2,
+  "G2-011": 2,
+  "G2-979": 2,
+  "G1-507": 2,
+  "G2-012": 2,
+  "G2-014": 2,
+  "G2-930": 2,
+  "G1-505": 2,
+  "G2-874": 2,
+  "G1-006": 2,
+  "G1-007": 2
+ },
+ "pickCards": {
+  "placement-blending-decoding|K-225": {
+   "A": [
+    "→ piano",
+    "→ vasara"
+   ],
+   "B": [
+    "→ tikka",
+    "→ ikkuna"
+   ]
+  },
+  "placement-letters-sounds|G2-005": {
+   "A": [
+    "Auton re",
+    "Auri on"
+   ],
+   "B": [
+    "Puiston pe",
+    "Lattialla"
+   ]
+  },
+  "year-2-literacy-beginning|G1-723": {
+   "A": [
+    "→ saari",
+    "→ veli"
+   ],
+   "B": [
+    "→ kesä",
+    "→ tuuli"
+   ]
+  },
+  "fi2-ai-virke|G2-725": {
+   "A": [
+    "Onko sinulla",
+    "Kissa nukkuu",
+    "Auts"
+   ],
+   "B": [
+    "Leivän",
+    "Mitä koira",
+    "Apua"
+   ]
+  },
+  "year-2-literacy-end|G2-725": {
+   "A": [
+    "Hurraa",
+    "Paljonko"
+   ],
+   "B": [
+    "Mihin",
+    "Jee"
+   ]
+  },
+  "placement-spelling-patterns|G2-315": {
+   "A": [
+    "^lusi a",
+    "^a ina"
+   ],
+   "B": [
+    "^haaru a",
+    "^ky ärä"
+   ]
+  },
+  "placement-sentence-writing|G2-725": {
+   "A": [
+    "Mummo kutoo",
+    "Kuka piirsi"
+   ],
+   "B": [
+    "Bussi pysähtyy",
+    "Milloin peli"
+   ]
+  },
+  "fi2-ai-sadut-runot|G2-674": {
+   "A": [
+    "Kello käy",
+    "Tuli tuuli"
+   ],
+   "B": [
+    "Hiiri kaivoi",
+    "Vene keinui"
+   ]
+  },
+  "fi2-ai-media|G2-014": {
+   "A": [
+    "Nuorin",
+    "vasemmalle"
+   ],
+   "B": [
+    "vähiten",
+    "piilossa"
+   ]
+  },
+  "fi2-ai-kesto|G2-703": {
+   "A": [
+    "tom tti",
+    "j sto",
+    "kam li"
+   ],
+   "B": [
+    "h rukka",
+    "per na",
+    "sitr na"
+   ]
+  },
+  "fi2-ai-kesto|G2-315": {
+   "A": [
+    "^su a",
+    "^si uli",
+    "^pö ö"
+   ],
+   "B": [
+    "^la io",
+    "^pu o",
+    "^lu o"
+   ]
+  },
+  "fi2-ai-tavutus|G2-005": {
+   "A": [
+    "^ke ä",
+    "solmuun",
+    "linnassa"
+   ],
+   "B": [
+    "vierekkäin",
+    "tyhjä",
+    "^pe ki"
+   ]
+  },
+  "fi2-ai-tavutus|G2-006": {
+   "A": [
+    "paistuu",
+    "Kala ui",
+    "Kuva on"
+   ],
+   "B": [
+    "Hiihdämme",
+    "Pappa",
+    "Muki on"
+   ]
+  },
+  "fi2-ai-puhe|G2-657": {
+   "A": [
+    "yhtä aikaa",
+    "eniten",
+    "näkee kellon"
+   ],
+   "B": [
+    "jäljellä",
+    "paikoillaan",
+    "muistiinpanoista"
+   ]
+  },
+  "fi2-ai-yhdyssanat|G1-262": {
+   "A": [
+    "hiiri",
+    "kissa",
+    "öljy"
+   ],
+   "B": [
+    "dino",
+    "saha",
+    "veli"
+   ]
+  }
+ },
+ "onlyHtmlLesson": {
+  "G2-712@2:hard-words-detective": "data-fi=\"sana\"",
+  "G2-714@2:questions-on-and-between-lines": "data-fi=\"rivit\"",
+  "G2-715@2:tell-the-most-important": "data-fi=\"tarkein\"",
+  "G2-703@2:short-or-long-vowel": "data-fi=\"vokaali\"",
+  "G2-315@2:spelling-rules": "data-fi=\"konsonantti\"",
+  "G2-706@2:vowel-length-word-pairs": "data-fi=\"pari\"",
+  "G2-709@2:dictation-vowel-length": "data-fi=\"sanelu\"",
+  "G2-003@2:syllable-rules": "data-fi=\"raja\"",
+  "G2-004@2:word-monsters": "data-fi=\"pitka\"",
+  "G2-005@2:nk-to-ng": "data-fi=\"ang\"",
+  "G2-006@2:vowel-harmony": "data-fi=\"paate\"",
+  "G2-725@2:sentence-types": "data-fi=\"merkki\"",
+  "G2-726@2:capitals-special-names": "data-fi=\"isot\"",
+  "G1-501@1:unscramble-sentence#onko-tama-virke-yhdista-puolikkaat": "data-fi=\"virke\"",
+  "G1-594@1:joining-words": "data-fi=\"sidesana\"",
+  "G2-657@2:discussion-roles": "data-fi=\"rooli\"",
+  "G2-656@2:listen-with-a-purpose": "data-fi=\"kuuntelu\"",
+  "G2-181@2:words-do-something": "data-fi=\"sanat\"",
+  "G2-254@2:read-and-answer": "data-fi=\"haku\"",
+  "G2-270@2:read-and-answer#lue-ja-vastaa-kirjastoauto-ja-uimahallissa": "data-fi=\"miksi\"",
+  "G2-889@2:two-versions-of-a-tale": "data-fi=\"satu\"",
+  "G2-663@2:library-visit": "data-fi=\"hylly\"",
+  "G2-666@2:fairy-tale-features": "data-fi=\"satu\"",
+  "G2-674@2:poem-parts": "data-fi=\"runo\"",
+  "G2-768@2:rhyme-repeat-and-beat": "data-fi=\"riimi\"",
+  "G2-331@2:compound-words": "data-fi=\"kuvat\"",
+  "G3-449@2:compound-words#viimeinen-osa-kertoo-mika-se-on": "data-fi=\"viimeinen\"",
+  "G2-001@2:compound-or-two-words": "data-fi=\"yhteen\"",
+  "G1-262@1:alphabetical-order": "data-fi=\"aakkoset\"",
+  "G2-733@2:story-beginning-ending": "data-fi=\"osat\"",
+  "G2-734@2:describe-a-character": "data-fi=\"luonne\"",
+  "G2-735@2:plan-story-map": "data-fi=\"kartta\"",
+  "G2-358@2:synonyms": "data-fi=\"synonyymi\"",
+  "G2-724@2:two-meanings-in-sentences": "data-fi=\"merkitys\"",
+  "G2-359@2:root-words": "data-fi=\"kanta\"",
+  "G2-349@2:plural-nouns": "data-fi=\"monikko\"",
+  "G2-343@2:mystery-animal": "data-fi=\"arvaa\"",
+  "G2-925@2:research-questions-and-sources": "data-fi=\"lahde\"",
+  "G2-738@2:text-features": "data-fi=\"sivu\"",
+  "G2-739@2:draft-facts-closing": "data-fi=\"otsikko\"",
+  "G2-740@2:steps-in-order": "data-fi=\"vaiheet\"",
+  "G2-672@2:write-an-invitation": "data-fi=\"kutsu\"",
+  "G2-009@2:short-message": "data-fi=\"viesti\"",
+  "G2-642@2:copy-correctly": "data-fi=\"jaljenna\"",
+  "G2-010@2:typing-fluency": "data-fi=\"nappain\"",
+  "G2-180@2:sentence-dictation": "data-fi=\"virkesanelu\"",
+  "G2-729@2:spoken-and-written-language": "data-fi=\"kirjakieli\"",
+  "G2-182@2:dialects-ikke": "data-fi=\"murre\"",
+  "G2-011@2:languages-around-us": "data-fi=\"kieli\"",
+  "G2-979@2:body-language-and-views": "data-fi=\"ele\"",
+  "G1-507@1:story-writing#teen-sarjakuvan": "data-fi=\"sarjakuva\"",
+  "G2-012@2:digital-story": "data-fi=\"kuva\"",
+  "G2-014@2:game-rules": "data-fi=\"pelisaanto\"",
+  "G2-930@2:read-aloud-with-marks": "data-fi=\"merkit\"",
+  "G1-505@2:read-and-answer#lue-ja-vastaa-oikein-vai-vaarin": "data-fi=\"vaite\"",
+  "G2-874@2:before-during-after-reading": "data-fi=\"keinot\"",
+  "G1-006@1:greeting-card": "data-fi=\"tervehdys\"",
+  "G1-007@1:spring-party-programme": "data-fi=\"ohjelma\""
+ },
+ "instructionLesson": {
+  "G2-712@2:hard-words-detective": "Lue teksti. Mitä outo sana tarkoittaa? Päättele ja ympyröi.",
+  "G2-714@2:questions-on-and-between-lines": "Lue teksti ja kysymys. Vastaus lukee tekstissä, tai sen voi päätellä. Ympyröi se.",
+  "G2-715@2:tell-the-most-important": "Lue teksti. Mikä virke kertoo tärkeimmän? Ympyröi se.",
+  "G2-703@2:short-or-long-vowel": "Sano kuvan nimi. Tuleeko tyhjään kohtaan yksi vai kaksi vokaalia? Ympyröi.",
+  "G2-315@2:spelling-rules": "Sano kuvan nimi. Tuleeko tyhjään kohtaan yksi vai kaksi konsonanttia? Ympyröi.",
+  "G2-706@2:vowel-length-word-pairs": "Lue virke. Mikä sana siihen sopii? Ympyröi se.",
+  "G2-709@2:dictation-vowel-length": "Kuuntele kaksi sanaa ja kirjoita ne.",
+  "G2-003@2:syllable-rules": "Missä sana on jaettu tavuihin oikein? Ympyröi se.",
+  "G2-004@2:word-monsters": "Lue pitkä sana osissa. Mikä se on? Ympyröi vastaus.",
+  "G2-005@2:nk-to-ng": "Sano sana ääneen. Puuttuuko siitä nk vai ng? Ympyröi.",
+  "G2-006@2:vowel-harmony": "Lue virke. Kumpi pääte sopii? Ympyröi se.",
+  "G2-725@2:sentence-types": "Lue virke. Mikä merkki sopii loppuun parhaiten? Ympyröi se.",
+  "G2-726@2:capitals-special-names": "Missä virkkeessä isot ja pienet alkukirjaimet ovat oikein? Ympyröi se.",
+  "G1-501@1:unscramble-sentence#onko-tama-virke-yhdista-puolikkaat": "Millä sanoilla syntyy kokonainen virke? Ympyröi ne.",
+  "G1-594@1:joining-words": "Lue virke. Mikä sana yhdistää osat parhaiten? Ympyröi se.",
+  "G2-657@2:discussion-roles": "Ryhmässä on kolme roolia. Kenen tehtävä tämä on? Ympyröi se.",
+  "G2-656@2:listen-with-a-purpose": "Kuuntele teksti ja kysymys. Ympyröi vastaus.",
+  "G2-181@2:words-do-something": "Joku sanoo asian tylysti. Miten saman asian voi sanoa ystävällisesti? Ympyröi se.",
+  "G2-254@2:read-and-answer": "Lue teksti ja kysymys. Etsi vastaus tekstistä ja ympyröi se.",
+  "G2-270@2:read-and-answer#lue-ja-vastaa-kirjastoauto-ja-uimahallissa": "Lue teksti ja kysymys. Vastaus ei lue tekstissä. Päättele se ja ympyröi.",
+  "G2-889@2:two-versions-of-a-tale": "Lue sama satu kahdella tavalla. Mikä on muuttunut? Ympyröi se.",
+  "G2-663@2:library-visit": "Mistä kirjaston hyllystä lapsi etsii? Ympyröi se.",
+  "G2-666@2:fairy-tale-features": "Mikä virke on sadusta? Ympyröi se.",
+  "G2-674@2:poem-parts": "Lue runo ja kysymys. Laske ja ympyröi luku.",
+  "G2-768@2:rhyme-repeat-and-beat": "Lue runo. Mikä sana rimmaa ja päättää runon? Ympyröi se.",
+  "G2-331@2:compound-words": "Sano kuvien nimet. Minkä yhdyssanan ne tekevät tässä järjestyksessä? Ympyröi se.",
+  "G3-449@2:compound-words#viimeinen-osa-kertoo-mika-se-on": "Lue selitys. Kumpi yhdyssana sopii siihen? Ympyröi se.",
+  "G2-001@2:compound-or-two-words": "Yhteen vai erikseen? Ympyröi sanat, jotka on kirjoitettu oikein.",
+  "G1-262@1:alphabetical-order": "Lue kysymys. Käytä aakkosia apuna ja ympyröi oikea sana.",
+  "G2-733@2:story-beginning-ending": "Tarinasta puuttuu alku tai loppu. Lue teksti ja ympyröi se osa, joka siihen sopii.",
+  "G2-734@2:describe-a-character": "Lue, mitä lapsi tekee. Millainen hän on? Ympyröi sana.",
+  "G2-735@2:plan-story-map": "Lue tarina ja kysymys. Ympyröi vastaus.",
+  "G2-358@2:synonyms": "Lue ruudun sana. Ympyröi sana, joka tarkoittaa melkein samaa.",
+  "G2-724@2:two-meanings-in-sentences": "Lue virke. Mitä sana tarkoittaa juuri tässä? Ympyröi se.",
+  "G2-359@2:root-words": "Mistä sanasta ruudun sana on tehty? Ympyröi kantasana.",
+  "G2-349@2:plural-nouns": "Katso kuvaa. Niitä on monta. Kirjoita puuttuva sana.",
+  "G2-343@2:mystery-animal": "Lue vihjeet. Mikä eläin puhuu? Ympyröi se.",
+  "G2-925@2:research-questions-and-sources": "Lue kysymys. Mistä vastaus löytyy parhaiten? Ympyröi se.",
+  "G2-738@2:text-features": "Tutki luetteloa. Lue kysymys ja ympyröi sivun numero.",
+  "G2-739@2:draft-facts-closing": "Lue virke. Minkä väliotsikon alle se kuuluu? Ympyröi se.",
+  "G2-740@2:steps-in-order": "Ohjeen vaiheet ovat sekaisin. Lue kysymys ja ympyröi oikea vaihe.",
+  "G2-672@2:write-an-invitation": "Lue kutsu. Yksi tieto puuttuu. Ympyröi se.",
+  "G2-009@2:short-message": "Lue viesti ja kysymys. Ympyröi vastaus.",
+  "G2-642@2:copy-correctly": "Lue malli. Mikä rivi on jäljennetty siitä virheettä? Ympyröi se.",
+  "G2-010@2:typing-fluency": "Kirjoitat laitteella. Lue kysymys ja ympyröi vastaus.",
+  "G2-180@2:sentence-dictation": "Kuuntele virke ja kirjoita se. Muista iso alkukirjain ja piste.",
+  "G2-729@2:spoken-and-written-language": "Näin sanotaan puhuessa. Miten se kirjoitetaan kirjakielellä? Ympyröi.",
+  "G2-182@2:dialects-ikke": "Lue, mitä lapsi sanoo murteella tai puhekielellä. Ympyröi oikea sana.",
+  "G2-011@2:languages-around-us": "Mitä kieltä tervehdys on? Ympyröi se.",
+  "G2-979@2:body-language-and-views": "Lue tilanne. Mitä eleellä kerrotaan ilman sanoja? Ympyröi se.",
+  "G1-507@1:story-writing#teen-sarjakuvan": "Tunnetko sarjakuvan osat? Lue kysymys ja ympyröi vastaus.",
+  "G2-012@2:digital-story": "Teet digitarinaa. Lue tilanne ja kysymys. Ympyröi paras vastaus.",
+  "G2-014@2:game-rules": "Lue pelin sääntö ja kysymys. Ympyröi vastaus.",
+  "G2-930@2:read-aloud-with-marks": "Millä äänellä puhe luetaan? Etsi vihje tekstistä ja ympyröi vastaus.",
+  "G1-505@2:read-and-answer#lue-ja-vastaa-oikein-vai-vaarin": "Lue teksti ja sen alla oleva väite. Onko väite oikein vai väärin? Ympyröi.",
+  "G2-874@2:before-during-after-reading": "Lue ensin otsikko, sitten teksti ja kysymys. Ympyröi vastaus.",
+  "G1-006@1:greeting-card": "Lue, mitä tapahtuu. Mitä kirjoitat korttiin? Ympyröi se.",
+  "G1-007@1:spring-party-programme": "Lue, mitä kevätjuhlaa varten tehdään. Milloin se tehdään? Ympyröi."
+ },
+ "seeds": {
+  "G2-712": 1,
+  "G2-714": 1,
+  "G2-715": 1,
+  "G2-703": 1,
+  "G2-315": 1,
+  "G2-706": 1,
+  "G2-709": 1,
+  "G2-003": 1,
+  "G2-004": 1,
+  "G2-005": 1,
+  "G2-006": 1,
+  "G2-725": 1,
+  "G2-726": 1,
+  "G1-501": 1,
+  "G1-594": 1,
+  "G2-657": 1,
+  "G2-656": 1,
+  "G2-181": 1,
+  "G2-254": 1,
+  "G2-270": 1,
+  "G2-889": 1,
+  "G2-663": 1,
+  "G2-666": 1,
+  "G2-674": 1,
+  "G2-768": 1,
+  "G2-331": 1,
+  "G3-449": 1,
+  "G2-001": 1,
+  "G1-262": 1,
+  "G2-733": 1,
+  "G2-734": 1,
+  "G2-735": 1,
+  "G2-358": 1,
+  "G2-724": 1,
+  "G2-359": 1,
+  "G2-349": 1,
+  "G2-343": 1,
+  "G2-925": 1,
+  "G2-738": 1,
+  "G2-739": 1,
+  "G2-740": 1,
+  "G2-672": 1,
+  "G2-009": 1,
+  "G2-642": 1,
+  "G2-010": 1,
+  "G2-180": 1,
+  "G2-729": 1,
+  "G2-182": 1,
+  "G2-011": 1,
+  "G2-979": 1,
+  "G1-507": 1,
+  "G2-012": 1,
+  "G2-014": 1,
+  "G2-930": 1,
+  "G1-505": 1,
+  "G2-874": 1,
+  "G1-006": 1,
+  "G1-007": 1
+ },
+ "kindOnly": {
+  "G2-712": "nk",
+  "G2-714": "nk",
+  "G2-715": "nk",
+  "G2-703": "nk",
+  "G2-315": "nk",
+  "G2-706": "nk",
+  "G2-709": "nk",
+  "G2-003": "nk",
+  "G2-004": "nk",
+  "G2-005": "nk",
+  "G2-006": "nk",
+  "G2-725": "nk",
+  "G2-726": "nk",
+  "G1-501": "nk",
+  "G1-594": "nk",
+  "G2-657": "nk",
+  "G2-656": "nk",
+  "G2-181": "nk",
+  "G2-254": "nk",
+  "G2-270": "nk",
+  "G2-889": "nk",
+  "G2-663": "nk",
+  "G2-666": "nk",
+  "G2-674": "nk",
+  "G2-768": "nk",
+  "G2-331": "nk",
+  "G3-449": "nk",
+  "G2-001": "nk",
+  "G1-262": "nk",
+  "G2-733": "nk",
+  "G2-734": "nk",
+  "G2-735": "nk",
+  "G2-358": "nk",
+  "G2-724": "nk",
+  "G2-359": "nk",
+  "G2-349": "nk",
+  "G2-343": "nk",
+  "G2-925": "nk",
+  "G2-738": "nk",
+  "G2-739": "nk",
+  "G2-740": "nk",
+  "G2-672": "nk",
+  "G2-009": "nk",
+  "G2-642": "nk",
+  "G2-010": "nk",
+  "G2-180": "nk",
+  "G2-729": "nk",
+  "G2-182": "nk",
+  "G2-011": "nk",
+  "G2-979": "nk",
+  "G1-507": "nk",
+  "G2-012": "nk",
+  "G2-014": "nk",
+  "G2-930": "nk",
+  "G1-505": "nk",
+  "G2-874": "nk",
+  "G1-006": "nk",
+  "G1-007": "nk"
+ },
+ "take": {
+  "G2-712": 2,
+  "G2-714": 2,
+  "G2-715": 2,
+  "G2-703": 3,
+  "G2-315": 3,
+  "G2-706": 2,
+  "G2-709": 3,
+  "G2-003": 2,
+  "G2-004": 2,
+  "G2-005": 3,
+  "G2-006": 3,
+  "G2-725": 3,
+  "G2-726": 2,
+  "G1-501": 2,
+  "G1-594": 3,
+  "G2-657": 3,
+  "G2-656": 2,
+  "G2-181": 2,
+  "G2-254": 2,
+  "G2-270": 2,
+  "G2-889": 2,
+  "G2-663": 2,
+  "G2-666": 2,
+  "G2-674": 2,
+  "G2-768": 2,
+  "G2-331": 2,
+  "G3-449": 2,
+  "G2-001": 2,
+  "G1-262": 3,
+  "G2-733": 2,
+  "G2-734": 2,
+  "G2-735": 2,
+  "G2-358": 3,
+  "G2-724": 2,
+  "G2-359": 3,
+  "G2-349": 2,
+  "G2-343": 2,
+  "G2-925": 2,
+  "G2-738": 2,
+  "G2-739": 3,
+  "G2-740": 2,
+  "G2-672": 2,
+  "G2-009": 2,
+  "G2-642": 2,
+  "G2-010": 2,
+  "G2-180": 2,
+  "G2-729": 2,
+  "G2-182": 2,
+  "G2-011": 2,
+  "G2-979": 2,
+  "G1-507": 2,
+  "G2-012": 2,
+  "G2-014": 2,
+  "G2-930": 2,
+  "G1-505": 2,
+  "G2-874": 2,
+  "G1-006": 3,
+  "G1-007": 3
+ },
+ "mixKinds": [
+  "G2-714",
+  "G2-703",
+  "G2-315",
+  "G2-709",
+  "G2-003",
+  "G2-005",
+  "G2-006",
+  "G2-725",
+  "G2-726",
+  "G1-594",
+  "G2-657",
+  "G2-656",
+  "G2-254",
+  "G2-674",
+  "G2-001",
+  "G1-262",
+  "G2-733",
+  "G2-735",
+  "G2-349",
+  "G2-738",
+  "G2-739",
+  "G2-740",
+  "G2-672",
+  "G2-180",
+  "G2-182",
+  "G2-011",
+  "G2-012",
+  "G1-505",
+  "G1-007"
+ ],
+ "shapesOk": [
+  "G2-712",
+  "G2-714",
+  "G2-715",
+  "G2-703",
+  "G2-315",
+  "G2-706",
+  "G2-709",
+  "G2-003",
+  "G2-004",
+  "G2-005",
+  "G2-006",
+  "G2-725",
+  "G2-726",
+  "G1-501",
+  "G1-594",
+  "G2-657",
+  "G2-656",
+  "G2-181",
+  "G2-254",
+  "G2-270",
+  "G2-889",
+  "G2-663",
+  "G2-666",
+  "G2-674",
+  "G2-768",
+  "G2-331",
+  "G3-449",
+  "G2-001",
+  "G1-262",
+  "G2-733",
+  "G2-734",
+  "G2-735",
+  "G2-358",
+  "G2-724",
+  "G2-359",
+  "G2-349",
+  "G2-343",
+  "G2-925",
+  "G2-738",
+  "G2-739",
+  "G2-740",
+  "G2-672",
+  "G2-009",
+  "G2-642",
+  "G2-010",
+  "G2-180",
+  "G2-729",
+  "G2-182",
+  "G2-011",
+  "G2-979",
+  "G1-507",
+  "G2-012",
+  "G2-014",
+  "G2-930",
+  "G1-505",
+  "G2-874",
+  "G1-006",
+  "G1-007"
+ ],
+ "spreadPos": [
+  "G2-712",
+  "G2-714",
+  "G2-715",
+  "G2-703",
+  "G2-315",
+  "G2-706",
+  "G2-709",
+  "G2-003",
+  "G2-004",
+  "G2-005",
+  "G2-006",
+  "G2-725",
+  "G2-726",
+  "G1-501",
+  "G1-594",
+  "G2-657",
+  "G2-656",
+  "G2-181",
+  "G2-254",
+  "G2-270",
+  "G2-889",
+  "G2-663",
+  "G2-666",
+  "G2-674",
+  "G2-768",
+  "G2-331",
+  "G3-449",
+  "G2-001",
+  "G1-262",
+  "G2-733",
+  "G2-734",
+  "G2-735",
+  "G2-358",
+  "G2-724",
+  "G2-359",
+  "G2-349",
+  "G2-343",
+  "G2-925",
+  "G2-738",
+  "G2-739",
+  "G2-740",
+  "G2-672",
+  "G2-009",
+  "G2-642",
+  "G2-010",
+  "G2-180",
+  "G2-729",
+  "G2-182",
+  "G2-011",
+  "G2-979",
+  "G1-507",
+  "G2-012",
+  "G2-014",
+  "G2-930",
+  "G1-505",
+  "G2-874",
+  "G1-006",
+  "G1-007"
+ ],
+ "units": {
+  "fi2-ai-kesto": {
+   "dropType": {
+    "G2-327": "Kartoituksen kortit ovat arkilta G2-315."
+   }
+  },
+  "fi2-ai-virke": {
+   "dropType": {
+    "G1-502": "Kartoituksen kortit ovat arkilta G1-501."
+   }
+  },
+  "fi2-ai-kirjat": {
+   "dropType": {
+    "G2-269": "Kartoituksen kortit ovat arkilta G2-254.",
+    "G2-271": "Kartoituksen kortit ovat arkilta G2-270."
+   }
+  },
+  "fi2-ai-yhdyssanat": {
+   "dropType": {
+    "G2-330": "Kartoituksen kortit ovat arkilta G2-331.",
+    "G1-264": "Kartoituksen kortit ovat arkilta G1-262."
+   }
+  },
+  "fi2-ai-sanat": {
+   "dropType": {
+    "G2-373": "Kartoituksen kortit ovat arkilta G2-358.",
+    "G2-375": "Kartoituksen kortit ovat arkilta G2-359."
+   }
+  },
+  "fi2-ai-oppiminen": {
+   "dropType": {
+    "G1-504": "Kartoituksen kortit ovat arkilta G1-505."
+   }
+  }
+ },
+ "listenMark": "^(fi2-ai-|fi1-ai-juhla|year-2-literacy)",
+ "otherKinds": "^(fi2-ai-|fi1-ai-juhla|year-2-literacy)",
+ "otherOrder": "^(fi2-ai-|fi1-ai-juhla|year-2-literacy)",
+ "balancePages": "^(fi2-ai-|fi1-ai-juhla|year-2-literacy)",
+ "keyNote": {
+  "G2-709": "Sano sanat kaksi kertaa niin kuin puheessa. Älä venytä lyhyttä äännettä äläkä luettele kirjaimia.",
+  "G2-180": "Lue virke kaksi kertaa tavallisella nopeudella. Älä sano, mihin iso alkukirjain ja piste tulevat.",
+  "G2-656": "Lue teksti ja kysymys kaksi kertaa. Oppilas saa vastata vasta toisen kerran jälkeen.",
+  "G2-714": "Jos oppilas löytää vastauksen, joka lukee tekstissä, mutta ei sitä, joka pitää päätellä, palatkaa oppituntiin 6.",
+  "G2-725": "Huudahduksen loppuun huutomerkki on paras. Jos oppilas valitsee pisteen, pyydä häntä lukemaan virke ääneen niin kuin sen sanoisi.",
+  "G2-729": "Puhekieli ei ole virhe. Oppilas saa puhua niin kuin puhuu; tässä etsitään kirjoitettua muotoa.",
+  "G2-349": "Hyväksy jokainen kuvaan sopiva monikko, esimerkiksi kukat tai tulppaanit, tytöt tai lapset.",
+  "G2-010": "Pois-näppäin on sama kuin askelpalautin. Kerro sana, jos luokassa käytetään sitä.",
+  "G2-011": "Jos luokassa puhutaan kieltä, jota kortissa ei ole, pyydä oppilasta kertomaan, miten sillä tervehditään.",
+  "G2-710": "Lue virke ääneen vinoviivojen mukaan, jos oppilas pyytää. Oikea jako kuulostaa puheelta."
+ },
+ "checks": {}
+}

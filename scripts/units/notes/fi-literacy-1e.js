@@ -275,7 +275,7 @@ module.exports = {
     '1:opposites': {
       title: 'Vastakohdat',
       objective: 'Oppilas löytää sanalle vastakohdan ja erottaa sen samaa tarkoittavasta sanasta.',
-      routine: 'Leikkikää vastakohtapeiliä: sinä kävelet hitaasti, luokka nopeasti. Sinä kuiskaat, luokka puhuu kuuluvasti. Kysykää joka kerralla, mitkä sanat ne olivat. Sitten jaa sanakortit edessä, takana, ulkona, sisällä, makea ja hapan: oppilas etsii vastakohtansa sanoja lukemalla ja asettuu selät vastakkain.',
+      routine: 'Leikkikää vastakohtapeiliä: sinä kävelet hitaasti, luokka nopeasti. Sinä kuiskaat, luokka puhuu kuuluvasti. Kysykää joka kerta, mitkä sanat ne olivat. Sitten jaa sanakortit edessä, takana, ulkona, sisällä, makea ja hapan: oppilas etsii vastakohtansa sanoja lukemalla ja asettuu selät vastakkain.',
       note: {
         mistake: 'Oppilas valitsee samaa tarkoittavan sanan: vahva saa parikseen sanan voimakas, koska ne kuuluvat yhteen.',
         words: 'Laita sanat janalle: ”Vahva on tässä päässä. Mikä on ihan toisessa päässä? Entä voimakas, kummalla puolella?”',

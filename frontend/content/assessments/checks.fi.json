@@ -6026,6 +6026,152 @@
    }
   },
   {
+   "unit": "fi1-ai-juhla",
+   "slug": "kevatjuhla-ja-lastenkulttuuri-1-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Kortti ystävälle ja juhlaan",
+     "type": "G1-006",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Kevätjuhlan ohjelma",
+     "type": "G1-007",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e384c29989a6553e",
+       "1da6d45d9cbe53ac"
+      ],
+      [
+       "7e81a03a37a99c60",
+       "e031f310bd03e410",
+       "90e7576aeb1eae23"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·t",
+       "·t"
+      ],
+      [
+       "·jälkeen",
+       "·ennen",
+       "·aikana"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0c00a2ea31c74216",
+       "b3fdb9249441c404"
+      ],
+      [
+       "121a15805101b1f9",
+       "ea2682af594d741c",
+       "2b563ed17aa58b4f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·t",
+       "·t"
+      ],
+      [
+       "·ennen",
+       "·jälkeen",
+       "·aikana"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-006",
+    "level": 2,
+    "taskA": "kortti:onnittelu",
+    "taskB": "kortti:kiitos",
+    "points": [
+     {
+      "id": "viesti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "lukee",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "osat",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
    "unit": "fi2-ma-kertaus-ja-luvut-0-100",
    "slug": "kertaus-ja-luvut-0-100-2-luokka",
    "status": "live",
@@ -9314,6 +9460,3095 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "fi2-ai-lukeminen",
+   "slug": "lukemisen-keinot-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Kun sana on vaikea",
+     "type": "G2-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "type": "G2-714",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Kerro tärkein",
+     "type": "G2-715",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "986c05a78d09c394",
+       "3e0e7098f615e5bb"
+      ],
+      [
+       "f13b42e97c01354c",
+       "9d01da2dd162c38d"
+      ],
+      [
+       "763d81314f447532",
+       "d3c84650dc39a15f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·rivien",
+       "·tekstissa"
+      ],
+      [
+       "·t",
+       "·t"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7681fce85ada3b11",
+       "5f9a13df0f28ede8"
+      ],
+      [
+       "6b54b8c8f7f29080",
+       "903c436d341bf474"
+      ],
+      [
+       "dc21c1fb9237e838",
+       "67d0d5ba6b90099e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·tekstissa",
+       "·rivien"
+      ],
+      [
+       "·t",
+       "·t"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-654",
+    "level": 2,
+    "taskA": "luen:lokki",
+    "taskB": "luen:pipo",
+    "points": [
+     {
+      "id": "ymmartaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "ryhmat",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "korjaa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fi2-ai-kesto",
+   "slug": "yksi-vai-kaksi-kirjainta-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+     "type": "G2-703",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+     "type": "G2-315",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Kesto muuttaa merkityksen: tili ja tilli",
+     "type": "G2-706",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 10,
+     "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
+     "type": "G2-709",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bc191ae9a2ac77ae",
+       "8d2a3b4b70fe4346",
+       "f5c8805672121259"
+      ],
+      [
+       "4c511f59b983570a",
+       "db1bd90aa877d593",
+       "c9f89fa581e00436"
+      ],
+      [
+       "1411565b4abfd2c6",
+       "487680911c649985"
+      ],
+      [
+       "f6c1b3dc47e9aa7a",
+       "0424b4fb92ad0517",
+       "416cde1885f19fdb"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·muu",
+       "·ensi",
+       "·lyhyt"
+      ],
+      [
+       "·kt",
+       "·p",
+       "·l"
+      ],
+      [
+       "·p",
+       "·p"
+      ],
+      [
+       "·v",
+       "·k",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1c7a869bcaa04631",
+       "932c526f6fd31138",
+       "4dee8ecd8f1c21be"
+      ],
+      [
+       "5aa1d97d4a5e0224",
+       "3b59ce19ca2be11b",
+       "c4ae0829b8953737"
+      ],
+      [
+       "cdb1e095ebfb2da6",
+       "c758f695112f4380"
+      ],
+      [
+       "3061077fdf173a36",
+       "5cce3a25ac7af5ed",
+       "5b5f465abe6a4b17"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·ensi",
+       "·lyhyt",
+       "·muu"
+      ],
+      [
+       "·p",
+       "·l",
+       "·kt"
+      ],
+      [
+       "·p",
+       "·p"
+      ],
+      [
+       "·v",
+       "·m",
+       "·k"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-tavutus",
+   "slug": "tavutus-ja-ang-aanne-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "type": "G2-003",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "type": "G2-004",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "type": "G2-005",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Talossa ja kylässä: -ssa vai -ssä?",
+     "type": "G2-006",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8c9528cd2cdc3dc5",
+       "7bddee9c55d2ef45"
+      ],
+      [
+       "540ac59e66f50684",
+       "cace8fefdb3b9f77"
+      ],
+      [
+       "9263802a06b82f9d",
+       "dc303c1b4e5e0ec0",
+       "9ee03bfa3d56a8f4"
+      ],
+      [
+       "af7a72cd081adc3e",
+       "77a6639210bf6de1",
+       "c896b8caeec5430c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·ko",
+       "·vo"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·yksi",
+       "·monta",
+       "·ng"
+      ],
+      [
+       "·a",
+       "·ä",
+       "·e"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1757cc74686fae71",
+       "3441eb0fa9f999d6"
+      ],
+      [
+       "d10f1ab49ec6aff9",
+       "2d646099c01bec74"
+      ],
+      [
+       "f61199c36865c419",
+       "954f259330e65a13",
+       "89916e4add257bfd"
+      ],
+      [
+       "585278f17f3601aa",
+       "3423e150acdd7a4b",
+       "f9095bdf58a50271"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·vo",
+       "·ko"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·monta",
+       "·ng",
+       "·yksi"
+      ],
+      [
+       "·ä",
+       "·e",
+       "·a"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-virke",
+   "slug": "virke-ja-lopetusmerkit-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "type": "G2-725",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Tutut erisnimet alkavat isolla",
+     "type": "G2-726",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Onko tämä virke? Yhdistä puolikkaat",
+     "type": "G1-501",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 8,
+     "title": "Ja, mutta, koska: yhdistä virkkeet",
+     "type": "G1-594",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "55f129759033b889",
+       "c425f92ef83a674a",
+       "d7e432dcf87e7bf6"
+      ],
+      [
+       "89d92fe452e50a34",
+       "36db407a450935ec"
+      ],
+      [
+       "91368efa79799004",
+       "46cb65651053d7fa"
+      ],
+      [
+       "32544b46ed2316f5",
+       "e91f67d7e88c0a58",
+       "a4ba17389b9b984d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·kysymys",
+       "·piste",
+       "·huuto"
+      ],
+      [
+       "·elava",
+       "·paikka"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·ja",
+       "·mutta",
+       "·koska"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1e815f9378f88161",
+       "6d28df2a062f804c",
+       "7d185d055e31767d"
+      ],
+      [
+       "2849e2b9a5966cad",
+       "d32ef28718e86270"
+      ],
+      [
+       "6c5b7a187b85aabd",
+       "d2a14ddf40642237"
+      ],
+      [
+       "82478c9afdbe34e1",
+       "7b48fa4180b9e276",
+       "1042ad3e1d73202e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·piste",
+       "·kysymys",
+       "·huuto"
+      ],
+      [
+       "·paikka",
+       "·elava"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·mutta",
+       "·ja",
+       "·koska"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-puhe",
+   "slug": "keskustelu-ja-kuuntelu-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja aikavahti",
+     "type": "G2-657",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Kuuntelutehtävä: kuuntele tarkasti",
+     "type": "G2-656",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 9,
+     "title": "Sama asia, eri sanat: mitä sanat tekevät?",
+     "type": "G2-181",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8d074d56632832b2",
+       "b282d9122c8add7f",
+       "bb23c734908ca01b"
+      ],
+      [
+       "45c3bd2d2cf6cc01",
+       "4bd3f70a45fcebe3"
+      ],
+      [
+       "62a3d66645d04ec4",
+       "51911fb70217f78a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·puheenjohtaja",
+       "·kirjuri",
+       "·aikavahti"
+      ],
+      [
+       "·luku",
+       "·asia"
+      ],
+      [
+       "·s",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       17,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0e5913cb07ed2d70",
+       "0c2101f12c9cc9b7",
+       "d854a63cf6d7250d"
+      ],
+      [
+       "63c6a9c5c04cd442",
+       "342d4b90a7419bf7"
+      ],
+      [
+       "c29db0ca1bfb182a",
+       "b42fd001408e80b1"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·aikavahti",
+       "·puheenjohtaja",
+       "·kirjuri"
+      ],
+      [
+       "·asia",
+       "·luku"
+      ],
+      [
+       "·s",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       20
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-728",
+    "level": 2,
+    "taskA": "kerron:hauska",
+    "taskB": "kerron:onnistui",
+    "points": [
+     {
+      "id": "jarjestys",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kuulija",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "aani",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fi2-ai-kirjat",
+   "slug": "luetun-ymmartaminen-2-luokka-tarinat",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lue ja vastaa: Ensilumi",
+     "type": "G2-254",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lue ja vastaa: Kirjastoauto ja Uimahallissa",
+     "type": "G2-270",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Sama satu kahdella tavalla",
+     "type": "G2-889",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Käymme kirjastossa",
+     "type": "G2-663",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ba72c87c75769ca9",
+       "b919bc1c20751286"
+      ],
+      [
+       "0f8cedb0de3476fa",
+       "b9c45097c0fbf305"
+      ],
+      [
+       "1785ddc29ab6e03e",
+       "f4053aaf60c9c814"
+      ],
+      [
+       "f13ba123b739e19c",
+       "3d0b59571018cc25"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·missa",
+       "·mika"
+      ],
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·e",
+       "·e"
+      ],
+      [
+       "·h",
+       "·h"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9364e9f613b3e227",
+       "f2242f45193e9470"
+      ],
+      [
+       "1007ee31a4d4cff2",
+       "c903d462860f3377"
+      ],
+      [
+       "1c6f5e327ffe3119",
+       "b85523f36e0d3243"
+      ],
+      [
+       "ac6c7e49127851eb",
+       "b02d55be15d10c10"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·mika",
+       "·missa"
+      ],
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·e",
+       "·e"
+      ],
+      [
+       "·h",
+       "·h"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-sadut-runot",
+   "slug": "satuja-ja-runoja-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Olipa kerran: mistä tunnistan sadun?",
+     "type": "G2-666",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Runo, säe, säkeistö ja riimi",
+     "type": "G2-674",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Runo soi: riimi, rytmi ja toisto",
+     "type": "G2-768",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c6e9eec850d9f94b",
+       "f3cfea100076dae2"
+      ],
+      [
+       "814205907cfeec3c",
+       "da848d148715dfe3"
+      ],
+      [
+       "0c3666396dad8419",
+       "57333e11dc84fd4c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·sakeisto",
+       "·sae"
+      ],
+      [
+       "·r",
+       "·r"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "795abae2a28e575b",
+       "faa5dd8999e7a269"
+      ],
+      [
+       "ca80e7869fd61a92",
+       "7aac8ca000e314fc"
+      ],
+      [
+       "32aa059200313c0f",
+       "d487c5c23bb5b14f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·sakeisto",
+       "·sae"
+      ],
+      [
+       "·r",
+       "·r"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-007",
+    "level": 2,
+    "taskA": "satu:esine",
+    "taskB": "satu:toive",
+    "points": [
+     {
+      "id": "satumainen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "loppu",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "virkkeet",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fi2-ai-yhdyssanat",
+   "slug": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kaksi sanaa, yksi yhdyssana",
+     "type": "G2-331",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Viimeinen osa kertoo, mikä se on",
+     "type": "G3-449",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Yhteen vai erikseen?",
+     "type": "G2-001",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Aakkosjärjestykseen",
+     "type": "G1-262",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0a095feb741ad22b",
+       "2e70e0fd9d4ca6bb"
+      ],
+      [
+       "fc20dcad0d7e7f0e",
+       "948ba9c5fc776e00"
+      ],
+      [
+       "48cabd39bc35cf86",
+       "0f563cebc5513779"
+      ],
+      [
+       "91b30d9f6012771c",
+       "e787965a6c0eeaea",
+       "27d37dbbf4f98c80"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·yhteen",
+       "·erikseen"
+      ],
+      [
+       "·eri",
+       "·sama",
+       "·vika"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e4e8460d8c8a4296",
+       "98c810c42629eada"
+      ],
+      [
+       "e68a5a99799465c0",
+       "b96c91b0935c6acd"
+      ],
+      [
+       "f45035fedec107f0",
+       "249414601a5e007d"
+      ],
+      [
+       "7577ff227690a9ad",
+       "a6ab00424d336a08",
+       "037b586032ffb075"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·erikseen",
+       "·yhteen"
+      ],
+      [
+       "·eri",
+       "·sama",
+       "·vika"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-tarina",
+   "slug": "tarinan-kirjoittaminen-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Tarinan alku, tapahtuma ja loppu",
+     "type": "G2-733",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Kuvaile henkilö",
+     "type": "G2-734",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Suunnittele tarina tarinakartalla",
+     "type": "G2-735",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "988598255e45a844",
+       "fb33d93d5ee3036c"
+      ],
+      [
+       "00d2c7d827063b87",
+       "db2c89891bed86f2"
+      ],
+      [
+       "7c0f8959c32f7f7f",
+       "382dc396f35745fe"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·loppu",
+       "·alku"
+      ],
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·pulma",
+       "·ratkaisu"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "873b21d83fbea266",
+       "8ca8379c7f3f84bc"
+      ],
+      [
+       "cb2df20f7a316739",
+       "2a73480b852fb476"
+      ],
+      [
+       "6c3fe8ed4d0f43f9",
+       "975cb027736e05fb"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·alku",
+       "·loppu"
+      ],
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·ratkaisu",
+       "·pulma"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-736",
+    "level": 2,
+    "taskA": "tarina:jalki",
+    "taskB": "tarina:paketti",
+    "points": [
+     {
+      "id": "kolme-osaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tarkkuus",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "oikein",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fi2-ai-sanat",
+   "slug": "sanojen-merkityksia-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Synonyymit: sama merkitys, eri sana",
+     "type": "G2-358",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Yksi sana, kaksi merkitystä",
+     "type": "G2-724",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Etsi kantasana",
+     "type": "G2-359",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Yksi ja monta: täydennä monikko",
+     "type": "G2-349",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "56a8efd140876eb0",
+       "035ad623b03fc395",
+       "b3ecefc6917faaca"
+      ],
+      [
+       "5f7162a5e03b9e54",
+       "10bebe3ed42706ac"
+      ],
+      [
+       "48812c8d8df5b860",
+       "ef464fda81a46511",
+       "3bede369a54c6dba"
+      ],
+      [
+       "26e2da13ea26ff45",
+       "045942655f7f9b42"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s",
+       "·s"
+      ],
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·k",
+       "·k",
+       "·k"
+      ],
+      [
+       "·muuttuu",
+       "·sama"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d1cfb78ab68966e3",
+       "2cca033b96616177",
+       "3507534926f32240"
+      ],
+      [
+       "615913bcbe75e505",
+       "4bc74d2410267314"
+      ],
+      [
+       "e9f2cd26a25e701e",
+       "b30f32b68d996d49",
+       "5f4b3738f6345f1b"
+      ],
+      [
+       "a81c4d257f2db6be",
+       "64825b54dde2ee54"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s",
+       "·s"
+      ],
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·k",
+       "·k",
+       "·k"
+      ],
+      [
+       "·sama",
+       "·muuttuu"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-tieto",
+   "slug": "tietotekstit-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kuka minä olen? Arvaa eläin",
+     "type": "G2-343",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 6,
+     "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste",
+     "type": "G2-925",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Etsi tietoa tietokirjasta",
+     "type": "G2-738",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 10,
+     "title": "Kirjoitan tietotekstin väliotsikoilla",
+     "type": "G2-739",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0255cb62e3ecb36c",
+       "a1a8dce7cad7212e"
+      ],
+      [
+       "2a10146a83e8cae0",
+       "745828066e1cf671"
+      ],
+      [
+       "9382bef8329cac83",
+       "f755d84033f9b759"
+      ],
+      [
+       "a2ca7de829c9f412",
+       "58d1ad2e0c5e55ab",
+       "9c3a69a8d26ab984"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·a",
+       "·a"
+      ],
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·hakemisto",
+       "·sisallys"
+      ],
+      [
+       "·pes",
+       "·ulk",
+       "·ruo"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       27,
+       23
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d154d116e490150c",
+       "eefcba6a04b7a900"
+      ],
+      [
+       "32a18a9d17a53d3e",
+       "4cd9ceb39de684fd"
+      ],
+      [
+       "ebd5831daa630042",
+       "d28eac3022d4e2d4"
+      ],
+      [
+       "1b2ce0e0c6f43703",
+       "a83490e5099a4f8f",
+       "b7f28e0501fa8581"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·a",
+       "·a"
+      ],
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·sisallys",
+       "·hakemisto"
+      ],
+      [
+       "·ulk",
+       "·pes",
+       "·ruo"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       25,
+       29
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-ohje-kirje",
+   "slug": "ohje-kirje-ja-kutsu-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lue ohje ja tee",
+     "type": "G2-740",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Kirjoitan kutsun",
+     "type": "G2-672",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 7,
+     "title": "Viesti: kuka, missä ja milloin?",
+     "type": "G2-009",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a2aa0ca3ab2c24e2",
+       "21a292e0a52ab17f"
+      ],
+      [
+       "00a62501a134c24c",
+       "b8c210777c213812"
+      ],
+      [
+       "3d0274306fb7bc60",
+       "2eba178d145a4edd"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·ensin",
+       "·lopuksi"
+      ],
+      [
+       "·miss",
+       "·kuka"
+      ],
+      [
+       "·v",
+       "·v"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "0a1f231a1cbbb273",
+       "08f1b984f4625a52"
+      ],
+      [
+       "21b2c2fd12684ba3",
+       "742508ec21115264"
+      ],
+      [
+       "74982e31b9ba542f",
+       "9c06244d5963b540"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·lopuksi",
+       "·ensin"
+      ],
+      [
+       "·kuka",
+       "·miss"
+      ],
+      [
+       "·v",
+       "·v"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-673",
+    "level": 2,
+    "taskA": "kirje:sukulainen",
+    "taskB": "kirje:kaveri",
+    "points": [
+     {
+      "id": "asia",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "osat",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "nimet",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fi2-ai-kasiala",
+   "slug": "kasiala-ja-nappaintaidot-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+     "type": "G2-642",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Kymmenen sormea: isot kirjaimet ja merkit",
+     "type": "G2-010",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+     "type": "G2-180",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a5bb523e731c7823",
+       "8486771a34a3c0cb"
+      ],
+      [
+       "b16303e10581880a",
+       "1ca650cb9a27a5b0"
+      ],
+      [
+       "f8a7edd755d3f93f",
+       "fc30783dfa357911"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·j",
+       "·j"
+      ],
+      [
+       "·n",
+       "·n"
+      ],
+      [
+       "·b",
+       "·a"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "579c5f828a0c2ed0",
+       "ffb2971e98ce8e81"
+      ],
+      [
+       "f4049fff32a046e4",
+       "01fd4be38d74f0d1"
+      ],
+      [
+       "da05c8231f68af92",
+       "da01f2f978e74714"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·j",
+       "·j"
+      ],
+      [
+       "·n",
+       "·n"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-919",
+    "level": 2,
+    "taskA": "puhtaaksi:piha",
+    "taskB": "puhtaaksi:ranta",
+    "points": [
+     {
+      "id": "sama",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "luettava",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "asettelu",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fi2-ai-kieli",
+   "slug": "puhuttu-kieli-ja-murteet-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Näin puhumme, näin kirjoitamme",
+     "type": "G2-729",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Minä, mä, mie ja mää: Suomen murteita",
+     "type": "G2-182",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Kieliä ympärilläni",
+     "type": "G2-011",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Ilmeet ja eleet kertovat",
+     "type": "G2-979",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7ab0942950392052",
+       "d71e98786a5d236d"
+      ],
+      [
+       "fd99d2ef73f6a188",
+       "d39faf465232c783"
+      ],
+      [
+       "7f53f5e0d3519d4a",
+       "3a8f72cfc298d004"
+      ],
+      [
+       "ea358b86dddb0561",
+       "5aab61eec5e00978"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·p"
+      ],
+      [
+       "·minä",
+       "·sinä"
+      ],
+      [
+       "·sana",
+       "·merkit"
+      ],
+      [
+       "·e",
+       "·e"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d5cd599e95103f6f",
+       "baffc48f299f8038"
+      ],
+      [
+       "539e40e7907f452f",
+       "81b2c179943b52a0"
+      ],
+      [
+       "ced6aaf09b393135",
+       "1d7e6babe17ad30a"
+      ],
+      [
+       "ecc04d034941ad85",
+       "224c56cd59b5304e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·p",
+       "·p"
+      ],
+      [
+       "·sinä",
+       "·minä"
+      ],
+      [
+       "·merkit",
+       "·sana"
+      ],
+      [
+       "·e",
+       "·e"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ai-media",
+   "slug": "sarjakuva-elokuva-ja-peli-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Teen sarjakuvan",
+     "type": "G1-507",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Digitarina: kuva, ääni ja teksti",
+     "type": "G2-012",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Pelin säännöt: lue ja selitä",
+     "type": "G2-014",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "44416728f8dac884",
+       "bc89911a474d96c8"
+      ],
+      [
+       "e60cdf9f12e4f5a4",
+       "806abcecaf4d5b6a"
+      ],
+      [
+       "605ed4355a9ba7f0",
+       "c40f5c7a06715123"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·lupa",
+       "·etaisyys"
+      ],
+      [
+       "·p",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2c3b85ce5672dbd5",
+       "7df24b02f411634a"
+      ],
+      [
+       "bb949370adb32aff",
+       "68c39b94b42d75a1"
+      ],
+      [
+       "1ecbc779d953e60d",
+       "394774cb9b2336df"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·etaisyys",
+       "·lupa"
+      ],
+      [
+       "·p",
+       "·p"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-730",
+    "level": 2,
+    "taskA": "esitys:suomi",
+    "taskB": "esitys:muualla",
+    "points": [
+     {
+      "id": "tieto",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "tukisanat",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "aloitus",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "fi2-ai-oppiminen",
+   "slug": "sujuva-lukeminen-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lue ääneen: tauot, painot ja sävy",
+     "type": "G2-930",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Lue ja vastaa: oikein vai väärin?",
+     "type": "G1-505",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Ennen, aikana ja jälkeen: kaikki keinot yhdessä",
+     "type": "G2-874",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "029141430d11339f",
+       "ec0fa91bc40ebbc9"
+      ],
+      [
+       "8851d22de63d2032",
+       "52e36aae8b424b9a"
+      ],
+      [
+       "82de35925bad332e",
+       "47b699bfa05d7ab1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·oikein",
+       "·väärin"
+      ],
+      [
+       "·k",
+       "·k"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f421a0c294692ade",
+       "bbac1166cf496163"
+      ],
+      [
+       "3a50878bc60c24f5",
+       "2915c5c5eb7c9e37"
+      ],
+      [
+       "cee2254861f6d827",
+       "061637dd386aa5d7"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·l",
+       "·l"
+      ],
+      [
+       "·väärin",
+       "·oikein"
+      ],
+      [
+       "·k",
+       "·k"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-763",
+    "level": 2,
+    "taskA": "luen:naapuri",
+    "taskB": "luen:sade",
+    "points": [
+     {
+      "id": "ymmartaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sujuvuus",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "savy",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
    }
   },
   {

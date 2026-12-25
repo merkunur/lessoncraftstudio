@@ -11159,7 +11159,7 @@
      "easy": "kielellinen-tietoisuus-helppo-g1001-7",
      "script": {
       "say": "”Tänään tarkkaillaan, kuuluuko sanassa a vai ä, o vai ö, u vai y. Sano sana ensin ääneen ja kirjoita vasta sitten.”",
-      "first": "Sano parit talli – tälli ja suu – syy. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
+      "first": "Sano parit talli – tälli ja vaara – väärä. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
       "stuck": "Kirjoita kaksi vokaalia oppilaan eteen. Hän sanoo sanan kummallakin ja kuuntelee, kumpi on oikea sana."
      }
     },
@@ -11301,7 +11301,7 @@
      "easy": "kielellinen-tietoisuus-helppo-g1001-8",
      "script": {
       "say": "”Tänään tarkkaillaan, kuuluuko sanassa a vai ä, o vai ö, u vai y. Sano sana ensin ääneen ja kirjoita vasta sitten.”",
-      "first": "Sano parit talli – tälli ja suu – syy. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
+      "first": "Sano parit talli – tälli ja vaara – väärä. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
       "stuck": "Kirjoita kaksi vokaalia oppilaan eteen. Hän sanoo sanan kummallakin ja kuuntelee, kumpi on oikea sana."
      }
     },
@@ -12242,8 +12242,8 @@
      "easy": "kysymyssanat-helppo-g1353-7",
      "script": {
       "say": "”Kuka kysyy ihmistä, mitä kysyy asiaa, missä kysyy paikkaa. Lue lause ja ympyröi kysymyssana, jolla korostettua kohtaa kysytään.”",
-      "first": "Kirjoita taululle ”Oona leikkii ulkona.” Alleviivaa ulkona. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.",
-      "stuck": "Oppilas sanoo lauseen kysymyksenä: ”Missä Oona leikkii?” Jos vastaus on korostettu kohta, kysymyssana on oikea."
+      "first": "Kirjoita taululle ”Oona laulaa bussissa.” Alleviivaa bussissa. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.",
+      "stuck": "Oppilas sanoo lauseen kysymyksenä: ”Missä Oona laulaa?” Jos vastaus on korostettu kohta, kysymyssana on oikea."
      }
     },
     {
@@ -12265,17 +12265,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:alphabetical-order",
-     "type": "G1-426",
-     "title": "Hypi hunajakennon läpi aakkosjärjestyksessä",
-     "instruction": "Aloita ruudusta, johon nuoli osoittaa. Väritä aina aakkosten seuraava kirjain viereisessä ruudussa, kirjaimeen Ö asti.",
-     "core": "labyrinttitehtavat-g1426",
-     "hard": "labyrinttitehtavat-vaikea-g1426-6",
-     "easy": "labyrinttitehtavat-helppo-g1426-2",
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Ui kotiin a:sta ö:hön",
+     "instruction": "Auta vuokkokalaa uimaan korallin luo. Mene jokaisessa risteyksessä kuplalle, jossa on seuraava pieni kirjain.",
+     "core": "labyrinttitehtavat-k410",
+     "hard": "labyrinttitehtavat-vaikea-k410-8",
+     "easy": "labyrinttitehtavat-helppo-k410-2",
      "script": {
-      "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
-      "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
-      "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+      "say": "”Kulje perille aakkosten järjestyksessä. Valitse jokaisessa risteyksessä kivi, jossa on seuraava kirjain.”",
+      "first": "Lue otsikko ja kysy, mihin eläin on menossa. Sanokaa aakkoset ääneen ja etsikää kolme ensimmäistä kiveä yhdessä.",
+      "stuck": "Oppilas katsoo aakkostaulua ja vetää viivan yli niistä kirjaimista, joissa on jo käyty."
      }
     }
    ]
@@ -12343,17 +12343,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410",
-     "title": "Ui kotiin a:sta ö:hön",
-     "instruction": "Auta vuokkokalaa uimaan korallin luo. Mene jokaisessa risteyksessä kuplalle, jossa on seuraava pieni kirjain.",
-     "core": "labyrinttitehtavat-k410",
-     "hard": "labyrinttitehtavat-vaikea-k410-8",
-     "easy": "labyrinttitehtavat-helppo-k410-2",
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "title": "Kuvat ja sanat",
+     "instruction": "Jäljennä kuva. Sano, mikä se on. Jäljennä sana kuvan alla.",
+     "core": "jaljenna-kuvat-g1430-7",
+     "hard": "jaljenna-kuvat-vaikea-g1430-13",
+     "easy": "jaljenna-kuvat-helppo-g1430-3",
      "script": {
-      "say": "”Kulje perille aakkosten järjestyksessä. Valitse jokaisessa risteyksessä kivi, jossa on seuraava kirjain.”",
-      "first": "Lue otsikko ja kysy, mihin eläin on menossa. Sanokaa aakkoset ääneen ja etsikää kolme ensimmäistä kiveä yhdessä.",
-      "stuck": "Oppilas katsoo aakkostaulua ja vetää viivan yli niistä kirjaimista, joissa on jo käyty."
+      "say": "”Piirrä kuva viivoja pitkin, sano, mikä se on, ja kirjoita sana kuvan alle viivoja pitkin.”",
+      "first": "Lukekaa arkin sanat yhdessä ja etsikää niiden kuvat. Näytä, miten kynä pysyy viivalla, kun käsi liikkuu rauhassa.",
+      "stuck": "Oppilas valitsee kolme kuvaa ja tekee ne huolella. Hän lukee sanan ääneen joka kerta, kun se on valmis."
      }
     }
    ]
@@ -12399,7 +12399,7 @@
      "hard": "luetun-ymmartaminen-vaikea-g1786-12",
      "easy": "luetun-ymmartaminen-helppo-g1786-7",
      "script": {
-      "say": "”Luemme saman tekstin kolme kertaa. Joka kerralla se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”",
+      "say": "”Luemme saman tekstin kolme kertaa. Joka kerta se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”",
       "first": "Lue teksti ensin itse ääneen eläytyen. Toisella kerralla luokka lukee mukana. Kolmannella kerralla parit lukevat toisilleen.",
       "stuck": "Oppilas lukee yhden virkkeen sinun jälkeesi, sitten saman itse. Kolme virkettä riittää."
      }
@@ -12503,17 +12503,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:word-sentence-tracing",
-     "type": "G1-430",
-     "title": "Kuvat ja sanat",
-     "instruction": "Jäljennä kuva. Sano, mikä se on. Jäljennä sana kuvan alla.",
-     "core": "jaljenna-kuvat-g1430-7",
-     "hard": "jaljenna-kuvat-vaikea-g1430-13",
-     "easy": "jaljenna-kuvat-helppo-g1430-3",
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "title": "Lue ja väritä: kaksi lausetta",
+     "instruction": "Jokaisessa ruudussa on kaksi lausetta. Lue molemmat. Väritä vain ne kuvat, jotka kumpikin lause käskee värittää.",
+     "core": "lue-ja-varita-koti-mv-g1409-2",
+     "hard": "lue-ja-varita-vaikea-lelut-mv-g1409-2",
+     "easy": "lue-ja-varita-helppo-luokkahuone-m-v-g1409-2",
      "script": {
-      "say": "”Piirrä kuva viivoja pitkin, sano, mikä se on, ja kirjoita sana kuvan alle viivoja pitkin.”",
-      "first": "Lukekaa arkin sanat yhdessä ja etsikää niiden kuvat. Näytä, miten kynä pysyy viivalla, kun käsi liikkuu rauhassa.",
-      "stuck": "Oppilas valitsee kolme kuvaa ja tekee ne huolella. Hän lukee sanan ääneen joka kerta, kun se on valmis."
+      "say": "”Jokaisessa ruudussa on kaksi lausetta. Lue molemmat ennen kuin tartut kynään. Väritä vain se, mitä lauseissa pyydetään.”",
+      "first": "Lukekaa yläreunan värien nimet. Lukekaa ensimmäinen ruutu yhdessä ja kysykää: ”Kuinka monta? Mitä? Minkä väriseksi?”",
+      "stuck": "Oppilas laittaa pienen merkin kuviin, jotka pitää värittää, ja tarkistaa määrän lauseesta. Vasta sitten hän värittää."
      }
     }
    ]
@@ -12583,17 +12583,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-409",
-     "title": "Lue ja väritä: kaksi lausetta",
-     "instruction": "Jokaisessa ruudussa on kaksi lausetta. Lue molemmat. Väritä vain ne kuvat, jotka kumpikin lause käskee värittää.",
-     "core": "lue-ja-varita-koti-mv-g1409-2",
-     "hard": "lue-ja-varita-vaikea-lelut-mv-g1409-2",
-     "easy": "lue-ja-varita-helppo-luokkahuone-m-v-g1409-2",
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "title": "Yhdistä pisteet aakkosjärjestyksessä a–t",
+     "instruction": "Aloita oranssista pisteestä ja etene a:sta t:hen.",
+     "core": "pisteesta-pisteeseen-k309-3",
+     "hard": "pisteesta-pisteeseen-vaikea-k309-13",
+     "easy": "pisteesta-pisteeseen-helppo-k309-8",
      "script": {
-      "say": "”Jokaisessa ruudussa on kaksi lausetta. Lue molemmat ennen kuin tartut kynään. Väritä vain se, mitä lauseissa pyydetään.”",
-      "first": "Lukekaa yläreunan värien nimet. Lukekaa ensimmäinen ruutu yhdessä ja kysykää: ”Kuinka monta? Mitä? Minkä väriseksi?”",
-      "stuck": "Oppilas laittaa pienen merkin kuviin, jotka pitää värittää, ja tarkistaa määrän lauseesta. Vasta sitten hän värittää."
+      "say": "”Yhdistä pisteet aakkosjärjestyksessä. Aloita oranssista pisteestä. Kun olet valmis, näet, mikä kuva syntyi.”",
+      "first": "Sanokaa aakkoset yhdessä ääneen luokan aakkostaulusta osoittaen. Pysähdy kerran ja kysy, mikä kirjain tulee seuraavaksi.",
+      "stuck": "Oppilas pitää sormea aakkosrivillä ja siirtää sitä yhden kirjaimen joka viivan jälkeen."
      }
     }
    ]
@@ -12663,17 +12663,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-309",
-     "title": "Yhdistä pisteet aakkosjärjestyksessä a–t",
-     "instruction": "Aloita oranssista pisteestä ja etene a:sta t:hen.",
-     "core": "pisteesta-pisteeseen-k309-3",
-     "hard": "pisteesta-pisteeseen-vaikea-k309-13",
-     "easy": "pisteesta-pisteeseen-helppo-k309-8",
+     "point": "K:pre-writing-strokes",
+     "type": "K-430",
+     "title": "Muotoraketti",
+     "instruction": "Jäljennä raketin ja taivaan kaikki muodot. Väritä sitten jokainen ympyrä.",
+     "core": "jaljenna-kuvat-k430",
+     "hard": "jaljenna-kuvat-vaikea-k430-12",
+     "easy": "jaljenna-kuvat-helppo-k430-2",
      "script": {
-      "say": "”Yhdistä pisteet aakkosjärjestyksessä. Aloita oranssista pisteestä. Kun olet valmis, näet, mikä kuva syntyi.”",
-      "first": "Sanokaa aakkoset yhdessä ääneen luokan aakkostaulusta osoittaen. Pysähdy kerran ja kysy, mikä kirjain tulee seuraavaksi.",
-      "stuck": "Oppilas pitää sormea aakkosrivillä ja siirtää sitä yhden kirjaimen joka viivan jälkeen."
+      "say": "”Kuva on tehty muodoista. Piirrä jokainen muoto katkoviivaa pitkin ja väritä lopuksi kaikki ympyrät.”",
+      "first": "Etsikää yhdessä kuvasta ympyrä ja jokin muoto, jossa on kulmia. Näytä taululla, miten viiva kulkee kulmaan asti ja pysähtyy siihen.",
+      "stuck": "Oppilas kulkee muodon ensin sormella. Kulmassa kynä pysähtyy ja lähtee sitten uuteen suuntaan."
      }
     }
    ]
@@ -12743,17 +12743,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-430",
-     "title": "Muotoraketti",
-     "instruction": "Jäljennä raketin ja taivaan kaikki muodot. Väritä sitten jokainen ympyrä.",
-     "core": "jaljenna-kuvat-k430",
-     "hard": "jaljenna-kuvat-vaikea-k430-12",
-     "easy": "jaljenna-kuvat-helppo-k430-2",
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Vie etana salaatin luo a:sta ö:hön",
+     "instruction": "Auta etanaa pääsemään salaatin luo. Mene jokaisessa risteyksessä kivelle, jossa on seuraava pieni kirjain.",
+     "core": "labyrinttitehtavat-k410-5",
+     "hard": "labyrinttitehtavat-vaikea-k410-9",
+     "easy": "labyrinttitehtavat-helppo-k410-3",
      "script": {
-      "say": "”Kuva on tehty muodoista. Piirrä jokainen muoto katkoviivaa pitkin ja väritä lopuksi kaikki ympyrät.”",
-      "first": "Etsikää yhdessä kuvasta ympyrä ja jokin muoto, jossa on kulmia. Näytä taululla, miten viiva kulkee kulmaan asti ja pysähtyy siihen.",
-      "stuck": "Oppilas kulkee muodon ensin sormella. Kulmassa kynä pysähtyy ja lähtee sitten uuteen suuntaan."
+      "say": "”Kulje perille aakkosten järjestyksessä. Valitse jokaisessa risteyksessä kivi, jossa on seuraava kirjain.”",
+      "first": "Lue otsikko ja kysy, mihin eläin on menossa. Sanokaa aakkoset ääneen ja etsikää kolme ensimmäistä kiveä yhdessä.",
+      "stuck": "Oppilas katsoo aakkostaulua ja vetää viivan yli niistä kirjaimista, joissa on jo käyty."
      }
     }
    ]
@@ -12799,8 +12799,8 @@
      "hard": "synonyymit-vaikea-g1395-11",
      "easy": "synonyymit-helppo-g1395-6",
      "script": {
-      "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin iso ja suuri. Etsi kuvaan sopivat kaksi sanaa.”",
-      "first": "Kerää luokalta sanoja, joilla voi sanoa iloinen toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
+      "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin hauska ja mukava. Etsi kuvaan sopivat kaksi sanaa.”",
+      "first": "Kerää luokalta sanoja, joilla voi sanoa hyvä toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
       "stuck": "Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät."
      }
     },
@@ -12823,17 +12823,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:alphabetical-order",
-     "type": "G1-426",
-     "title": "Hypi jäälauttojen yli aakkosjärjestyksessä",
-     "instruction": "Aloita ruudusta, johon nuoli osoittaa. Väritä aina aakkosten seuraava kirjain viereisessä ruudussa, kirjaimeen Ö asti.",
-     "core": "labyrinttitehtavat-g1426-4",
-     "hard": "labyrinttitehtavat-vaikea-g1426-7",
-     "easy": "labyrinttitehtavat-helppo-g1426-3",
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430",
+     "title": "Kuvat ja sanat",
+     "instruction": "Jäljennä kuva. Sano, mikä se on. Jäljennä sana kuvan alla.",
+     "core": "jaljenna-kuvat-g1430-8",
+     "hard": "jaljenna-kuvat-vaikea-g1430-14",
+     "easy": "jaljenna-kuvat-helppo-g1430-4",
      "script": {
-      "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
-      "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
-      "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+      "say": "”Piirrä kuva viivoja pitkin, sano, mikä se on, ja kirjoita sana kuvan alle viivoja pitkin.”",
+      "first": "Lukekaa arkin sanat yhdessä ja etsikää niiden kuvat. Näytä, miten kynä pysyy viivalla, kun käsi liikkuu rauhassa.",
+      "stuck": "Oppilas valitsee kolme kuvaa ja tekee ne huolella. Hän lukee sanan ääneen joka kerta, kun se on valmis."
      }
     }
    ]
@@ -12879,8 +12879,8 @@
      "hard": "kuvasanasto-vaikea-g2651-12",
      "easy": "kuvasanasto-helppo-g2651-7",
      "script": {
-      "say": "”Monella asialla voi olla yhteinen nimi: omena ja päärynä ovat hedelmiä. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
-      "first": "Sano kissa, hevonen ja kana. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+      "say": "”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+      "first": "Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
       "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
      }
     },
@@ -12903,17 +12903,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410",
-     "title": "Vie etana salaatin luo a:sta ö:hön",
-     "instruction": "Auta etanaa pääsemään salaatin luo. Mene jokaisessa risteyksessä kivelle, jossa on seuraava pieni kirjain.",
-     "core": "labyrinttitehtavat-k410-5",
-     "hard": "labyrinttitehtavat-vaikea-k410-9",
-     "easy": "labyrinttitehtavat-helppo-k410-3",
+     "point": "1:read-and-follow",
+     "type": "G1-409",
+     "title": "Lue ja väritä: kaksi lausetta",
+     "instruction": "Jokaisessa ruudussa on kaksi lausetta. Lue molemmat. Väritä vain ne kuvat, jotka kumpikin lause käskee värittää.",
+     "core": "lue-ja-varita-luokkahuone-m-v-g1409-3",
+     "hard": "lue-ja-varita-vaikea-koulutus-mv-g1409-3",
+     "easy": "lue-ja-varita-helppo-vihannekset-mv-g1409-3",
      "script": {
-      "say": "”Kulje perille aakkosten järjestyksessä. Valitse jokaisessa risteyksessä kivi, jossa on seuraava kirjain.”",
-      "first": "Lue otsikko ja kysy, mihin eläin on menossa. Sanokaa aakkoset ääneen ja etsikää kolme ensimmäistä kiveä yhdessä.",
-      "stuck": "Oppilas katsoo aakkostaulua ja vetää viivan yli niistä kirjaimista, joissa on jo käyty."
+      "say": "”Jokaisessa ruudussa on kaksi lausetta. Lue molemmat ennen kuin tartut kynään. Väritä vain se, mitä lauseissa pyydetään.”",
+      "first": "Lukekaa yläreunan värien nimet. Lukekaa ensimmäinen ruutu yhdessä ja kysykää: ”Kuinka monta? Mitä? Minkä väriseksi?”",
+      "stuck": "Oppilas laittaa pienen merkin kuviin, jotka pitää värittää, ja tarkistaa määrän lauseesta. Vasta sitten hän värittää."
      }
     }
    ]
@@ -12983,17 +12983,3286 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:word-sentence-tracing",
-     "type": "G1-430",
-     "title": "Kuvat ja sanat",
-     "instruction": "Jäljennä kuva. Sano, mikä se on. Jäljennä sana kuvan alla.",
-     "core": "jaljenna-kuvat-g1430-8",
-     "hard": "jaljenna-kuvat-vaikea-g1430-14",
-     "easy": "jaljenna-kuvat-helppo-g1430-4",
+     "point": "K:alphabet-order",
+     "type": "K-309",
+     "title": "Yhdistä pisteet aakkosjärjestyksessä a–t",
+     "instruction": "Aloita oranssista pisteestä ja etene a:sta t:hen.",
+     "core": "pisteesta-pisteeseen-k309-4",
+     "hard": "pisteesta-pisteeseen-vaikea-k309-14",
+     "easy": "pisteesta-pisteeseen-helppo-k309-9",
      "script": {
-      "say": "”Piirrä kuva viivoja pitkin, sano, mikä se on, ja kirjoita sana kuvan alle viivoja pitkin.”",
-      "first": "Lukekaa arkin sanat yhdessä ja etsikää niiden kuvat. Näytä, miten kynä pysyy viivalla, kun käsi liikkuu rauhassa.",
-      "stuck": "Oppilas valitsee kolme kuvaa ja tekee ne huolella. Hän lukee sanan ääneen joka kerta, kun se on valmis."
+      "say": "”Yhdistä pisteet aakkosjärjestyksessä. Aloita oranssista pisteestä. Kun olet valmis, näet, mikä kuva syntyi.”",
+      "first": "Sanokaa aakkoset yhdessä ääneen luokan aakkostaulusta osoittaen. Pysähdy kerran ja kysy, mikä kirjain tulee seuraavaksi.",
+      "stuck": "Oppilas pitää sormea aakkosrivillä ja siirtää sitä yhden kirjaimen joka viivan jälkeen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-early",
+   "slug": "sijaistunti-aidinkieli-2-luokka-syksy",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: syksy",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, syksy",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-353",
+     "title": "Kysymyssanat: kuka, mitä, missä",
+     "instruction": "Lue lause. Katso korostettuja sanoja. Ympyröi kysymyssana, jolla niitä kysytään.",
+     "core": "kysymyssanat-g1353-4",
+     "hard": "kysymyssanat-vaikea-g1353-14",
+     "easy": "kysymyssanat-helppo-g1353-8",
+     "script": {
+      "say": "”Kuka kysyy ihmistä, mitä kysyy asiaa, missä kysyy paikkaa. Lue lause ja ympyröi kysymyssana, jolla korostettua kohtaa kysytään.”",
+      "first": "Kirjoita taululle ”Oona laulaa bussissa.” Alleviivaa bussissa. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.",
+      "stuck": "Oppilas sanoo lauseen kysymyksenä: ”Missä Oona laulaa?” Jos vastaus on korostettu kohta, kysymyssana on oikea."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "instruction": "Lue tarina, etsi vastaukset ja kirjoita yksi.",
+     "core": "luetun-ymmartaminen-g1739-5",
+     "hard": "luetun-ymmartaminen-vaikea-g1739-14",
+     "easy": "luetun-ymmartaminen-helppo-g1739-9",
+     "script": {
+      "say": "”Lue tarina rauhassa. Vastaus löytyy aina tekstistä, joten palaa katsomaan, jos et muista.”",
+      "first": "Lue tarinan otsikko, ja luokka arvaa, mitä tapahtuu. Lue tarina kerran ääneen. Oppilaat seuraavat sormella ja lukevat sen sitten itse.",
+      "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä virkkeen, jossa samasta asiasta puhutaan. Hän alleviivaa sen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708",
+     "title": "Kirjoita virke kuvasta",
+     "instruction": "Valitse, mitä eläin tekee ja missä. Kirjoita virke.",
+     "core": "kuvasta-kirjoittaminen-g1708-4",
+     "hard": "kuvasta-kirjoittaminen-vaikea-g1708-13",
+     "easy": "kuvasta-kirjoittaminen-helppo-g1708-8",
+     "script": {
+      "say": "”Katso kuvaa ja kerro ensin ääneen, kuka siinä on ja mitä hän tekee. Kirjoita sitten virke.”",
+      "first": "Lue tehtävien ohjeet ääneen. Sanokaa yhdessä yksi virke arkin kuvasta ja kirjoita se taululle: iso alkukirjain, välit, piste.",
+      "stuck": "Oppilas sanoo virkkeen sinulle, laskee sen sanat sormilla ja kirjoittaa yhden sanan kerrallaan."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "title": "Lue ja väritä: täysi sivu",
+     "instruction": "Kuusi lausetta ja kuusi väriä. Lue jokainen lause tarkasti ja väritä se, mitä lause pyytää.",
+     "core": "lue-ja-varita-lelut-mv-g1252",
+     "hard": "lue-ja-varita-vaikea-hedelmat-mv-g1252",
+     "easy": "lue-ja-varita-helppo-elaintarhan-elaimet-mv-g1252",
+     "script": {
+      "say": "”Lue lause loppuun asti ennen kuin otat kynän. Se kertoo, mitä väritetään, minkä väriseksi ja kuinka monta.”",
+      "first": "Lue ensimmäinen lause ääneen. Luokka sanoo kolme asiaa: mikä kuva, mikä väri, montako. Kuvat väritetään juuri sillä värillä, jonka lause sanoo.",
+      "stuck": "Oppilas alleviivaa luvun ja värin. Hän merkitsee ensin pisteellä kuvat, jotka hän aikoo värittää, ja laskee ne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-middle",
+   "slug": "sijaistunti-aidinkieli-2-luokka-talvi",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: talvi",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, talvi",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "title": "Synonyymit kuvien avulla: kaksi sanaa, yksi kuva",
+     "instruction": "Katso jokaista kuvaa. Ympyröi sen alta kaksi sanaa, jotka tarkoittavat samaa ja sopivat kuvaan.",
+     "core": "synonyymit-g1395-3",
+     "hard": "synonyymit-vaikea-g1395-12",
+     "easy": "synonyymit-helppo-g1395-7",
+     "script": {
+      "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin hauska ja mukava. Etsi kuvaan sopivat kaksi sanaa.”",
+      "first": "Kerää luokalta sanoja, joilla voi sanoa hyvä toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
+      "stuck": "Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706",
+     "title": "Tili vai tilli? Kesto muuttaa sanan",
+     "instruction": "Kirjoita virkkeeseen sopiva sana parista.",
+     "core": "oikeinkirjoitus-g2706-3",
+     "hard": "oikeinkirjoitus-vaikea-g2706-12",
+     "easy": "oikeinkirjoitus-helppo-g2706-7",
+     "script": {
+      "say": "”Yksi kirjain voi vaihtaa koko merkityksen. Lue molemmat sanat ääneen ja mieti, kumpi virkkeeseen sopii.”",
+      "first": "Kirjoita taululle sima ja siima. Lukekaa sanat hitaasti yhteen ääneen ja kysy, kumman voi juoda. Lue sitten arkin ohjeet. Jos arkissa on kohta, jossa opettaja sanoo sanat, sano ne tavallisella äänellä kaksi kertaa.",
+      "stuck": "Oppilas lukee virkkeen kaksi kertaa, kerran kummallakin sanalla. Kysy: ”Kummassa on järkeä?”"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311",
+     "title": "Kaksi virkettä: piste vai kysymysmerkki?",
+     "instruction": "Erota virkkeet ja valitse lopetusmerkki.",
+     "core": "iso-alkukirjain-ja-valimerkit-maatila-mv-g2311-2",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-urheilu-mv-g2311-2",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-elaintarhan-elaimet-mv-g2311-2",
+     "script": {
+      "say": "”Kaksi virkettä on kirjoitettu peräkkäin ilman isoa kirjainta ja pistettä. Lue ne ääneen ja kuuntele, mihin ensimmäinen loppuu.”",
+      "first": "Lue ensimmäinen rivi ääneen yhteen menoon ja sitten uudelleen niin, että pidät tauon virkkeiden välissä. ”Kysyykö tämä jotakin?” Kirjoittakaa ensimmäinen kohta oikein yhdessä. Myös nimet alkavat isolla.",
+      "stuck": "Oppilas lukee rivin ääneen ja piirtää kynällä viivan kohtaan, jossa uusi asia alkaa. Vasta sitten hän korjaa kirjaimet ja merkit."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535",
+     "title": "Sanaristikko kuvista ja vihjeistä",
+     "instruction": "Ratkaise ristikko kuvista ja vihjeistä.",
+     "core": "ristikko-g1535-3",
+     "hard": "ristikko-vaikea-g1535-12",
+     "easy": "ristikko-helppo-g1535-7",
+     "script": {
+      "say": "”Ratkaise ristikko. Kirjoita jokaiseen ruutuun yksi kirjain. Nuoli tai sana kertoo, mihin suuntaan kirjoitat.”",
+      "first": "Näytä taululla, mitä tarkoittavat vaakaan ja alas. Etsikää yhdessä ruutu, jossa on numero 1, ja ratkaiskaa se.",
+      "stuck": "Oppilas laskee ruudut: sanassa on yhtä monta kirjainta. Kirjain, joka tulee toisesta sanasta, on hyvä vihje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-late",
+   "slug": "sijaistunti-aidinkieli-2-luokka-kevat",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kevät",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kevät",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005",
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "instruction": "Kirjoita puuttuvat kirjaimet: yksi ja monta.",
+     "core": "oikeinkirjoitus-g2005-3",
+     "hard": "oikeinkirjoitus-vaikea-g2005-12",
+     "easy": "oikeinkirjoitus-helppo-g2005-7",
+     "script": {
+      "say": "”Kenkä, mutta kengät. Sanat ovat samaa perhettä, mutta kirjoitamme ne eri tavalla. Tänään mietitään, tuleeko sanaan nk vai ng.”",
+      "first": "Lukekaa arkin mallisanat ääneen kuorossa. Kysy: ”Kuuletko k:n?” Kun k kuuluu, kirjoitetaan nk. Tehkää ensimmäinen tehtävä yhdessä taululla.",
+      "stuck": "Pyydä oppilasta sanomaan sana hitaasti ja kuuntelemaan, kuuluuko äng-äänteen jälkeen k. Hän voi verrata sitä sanoihin kenkä ja kengät."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714",
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "instruction": "Vastaa ja näytä, mistä löysit vastauksen.",
+     "core": "luetun-ymmartaminen-g2714-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2714-12",
+     "easy": "luetun-ymmartaminen-helppo-g2714-7",
+     "script": {
+      "say": "”Joskus vastaus lukee tekstissä. Joskus tekstissä on vain vihje, ja sinä päättelet loput. Lue teksti kaksi kertaa ennen kuin vastaat.”",
+      "first": "Lue teksti luokalle ääneen, kun oppilaat seuraavat omasta arkistaan. Sitten he lukevat sen itse. Kysy ensimmäisestä kysymyksestä: ”Voitko näyttää vastauksen sormella?”",
+      "stuck": "Pyydä oppilasta näyttämään rivi, josta vihje löytyy. Kysy: ”Mitä sinä tekisit samassa paikassa? Miltä sinusta tuntuisi?”"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "title": "Kirjoita kuvasta",
+     "instruction": "Katso kuvaa. Kirjoita, mitä kuvassa näkyy ja tapahtuu. Käytä sanapankin sanoja apuna.",
+     "core": "kuvasta-kirjoittaminen-ajoneuvot-g2278",
+     "hard": "kuvasta-kirjoittaminen-vaikea-ruokakaupassa-g2278-199",
+     "easy": "kuvasta-kirjoittaminen-helppo-ruokakaupassa-g2278-2",
+     "script": {
+      "say": "”Katso kuvaa ensin minuutti hiljaa. Kirjoita sitten, mitä siinä on ja mitä siinä tapahtuu. Voit myös keksiä, mitä tapahtuu seuraavaksi.”",
+      "first": "Pyydä kolmea oppilasta sanomaan yksi virke kuvasta. Kirjoita yksi niistä taululle malliksi. Lukekaa sanapankin sanat yhdessä. Kaikkia sanoja ei tarvitse käyttää, ja niitä saa taivuttaa.",
+      "stuck": "Kysy: ”Kuka siinä on? Missä? Mitä hän tekee?” Oppilas sanoo vastauksen ääneen ja kirjoittaa juuri sen, minkä sanoi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Kirjoita, mikä on erilaista",
+     "instruction": "Ympyröi 3 virhettä (jotain voi puuttua) ja kirjoita sitten jokaisesta virheestä yksi lause viivoille; käytä kahden sanalaatikon sanoja.",
+     "core": "etsi-viisi-virhetta-g2389-8",
+     "hard": "etsi-viisi-virhetta-vaikea-g2389-16",
+     "easy": "etsi-viisi-virhetta-helppo-g2389-3",
+     "script": {
+      "say": "”Etsi kuvista kolme eroa. Kerro sitten jokaisesta erosta yhdellä virkkeellä. Sanat löydät arkin sanalaatikoista.”",
+      "first": "Lukekaa sanalaatikot yhdessä. Etsikää yksi ero ja muodostakaa siitä virke suullisesti: ”Kuvassa 2 pilvi on isompi.” Kirjoita virke taululle malliksi.",
+      "stuck": "Oppilas sanoo ensin, mikä asia muuttui, ja sitten, mitä sille tapahtui. Hän yhdistää sanat laatikoista ja lisää pisteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-1",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 1",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 1",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-353",
+     "title": "Kysymyssanat: kuka, mitä, missä",
+     "instruction": "Lue lause. Katso korostettuja sanoja. Ympyröi kysymyssana, jolla niitä kysytään.",
+     "core": "kysymyssanat-g1353-5",
+     "hard": "kysymyssanat-vaikea-g1353-15",
+     "easy": "kysymyssanat-helppo-g1353-10",
+     "script": {
+      "say": "”Kuka kysyy ihmistä, mitä kysyy asiaa, missä kysyy paikkaa. Lue lause ja ympyröi kysymyssana, jolla korostettua kohtaa kysytään.”",
+      "first": "Kirjoita taululle ”Oona laulaa bussissa.” Alleviivaa bussissa. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.",
+      "stuck": "Oppilas sanoo lauseen kysymyksenä: ”Missä Oona laulaa?” Jos vastaus on korostettu kohta, kysymyssana on oikea."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:tuli-tuuli-tulli",
+     "type": "G1-005",
+     "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
+     "instruction": "Valitse kuvaan sopiva sana ja kirjoita se.",
+     "core": "kielellinen-tietoisuus-g1005-4",
+     "hard": "kielellinen-tietoisuus-vaikea-g1005-13",
+     "easy": "kielellinen-tietoisuus-helppo-g1005-8",
+     "script": {
+      "say": "”Yksi pitkä äänne voi muuttaa koko sanan: tuli, tuuli, tulli. Kuuntele tarkasti, mikä sana sopii.”",
+      "first": "Näyttäkää yhdessä eleillä: tuli lämmittää, tuuli puhaltaa, tulli tutkii laukun. Sano sanat sekaisin, ja luokka näyttää oikean eleen. Kuunneltavat vihjeet löydät arkin opettajan sivulta.",
+      "stuck": "Oppilas lukee kumpaakin sanaa ääneen ja näyttää, mitä se tarkoittaa. Merkitys kertoo, kumpi sopii."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "instruction": "Lue tarina, etsi vastaukset ja kirjoita yksi.",
+     "core": "luetun-ymmartaminen-g1739-4",
+     "hard": "luetun-ymmartaminen-vaikea-g1739-15",
+     "easy": "luetun-ymmartaminen-helppo-g1739-10",
+     "script": {
+      "say": "”Lue tarina rauhassa. Vastaus löytyy aina tekstistä, joten palaa katsomaan, jos et muista.”",
+      "first": "Lue tarinan otsikko, ja luokka arvaa, mitä tapahtuu. Lue tarina kerran ääneen. Oppilaat seuraavat sormella ja lukevat sen sitten itse.",
+      "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä virkkeen, jossa samasta asiasta puhutaan. Hän alleviivaa sen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "title": "Lue ja väritä: täysi sivu",
+     "instruction": "Kuusi lausetta ja kuusi väriä. Lue jokainen lause tarkasti ja väritä se, mitä lause pyytää.",
+     "core": "lue-ja-varita-matkailu-ja-loma-mv-g1252-2",
+     "hard": "lue-ja-varita-vaikea-keittio-mv-g1252-3",
+     "easy": "lue-ja-varita-helppo-koti-mv-g1252-2",
+     "script": {
+      "say": "”Lue lause loppuun asti ennen kuin otat kynän. Se kertoo, mitä väritetään, minkä väriseksi ja kuinka monta.”",
+      "first": "Lue ensimmäinen lause ääneen. Luokka sanoo kolme asiaa: mikä kuva, mikä väri, montako. Kuvat väritetään juuri sillä värillä, jonka lause sanoo.",
+      "stuck": "Oppilas alleviivaa luvun ja värin. Hän merkitsee ensin pisteellä kuvat, jotka hän aikoo värittää, ja laskee ne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-2",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 2",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 2",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-326",
+     "title": "Puuttuva tavu",
+     "instruction": "Sano kuvan sana. Yksi tavu puuttuu. Kirjoita puuttuva tavu laatikkoon.",
+     "core": "tavutus-lelut-g1326-2",
+     "hard": "tavutus-vaikea-hedelmat-g1326",
+     "easy": "tavutus-helppo-ranta-g1326-3",
+     "script": {
+      "say": "”Sanasta puuttuu yksi tavu. Sano kuvan sana, kuuntele, mikä tavu puuttuu, ja kirjoita se.”",
+      "first": "Kirjoita taululle ki__ ja piirrä viereen kivi. ”Sano sana kahdessa osassa. Mikä osa puuttuu?” Nimetkää arkin kuvat ja lue ohje ääneen.",
+      "stuck": "Oppilas taputtaa sanan ja etsii tavun, jonka kohdalla on tyhjä laatikko."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710",
+     "title": "Lukukaaret: lue sanat ryhminä",
+     "instruction": "Lue ja piirrä kaaret viimeisten rivien alle.",
+     "core": "luetun-ymmartaminen-g2710-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2710-12",
+     "easy": "luetun-ymmartaminen-helppo-g2710-7",
+     "script": {
+      "say": "”Kaari kerää yhteen sanat, jotka kuuluvat yhteen. Lue yksi kaari yhdellä hengityksellä.”",
+      "first": "Kirjoita taululle virke ”Pieni koira juoksi pihan poikki” ja piirrä kaaret: pieni koira, juoksi, pihan poikki. Lukekaa virke kaaria seuraten. Lue sitten arkin ohje; joissakin arkeissa oppilas piirtää kaaria itse.",
+      "stuck": "Oppilas lukee ensin yksittäiset sanat ja sitten koko ryhmän. Lue tarvittaessa kaari hänelle malliksi, ja hän toistaa sen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:front-or-back-vowel",
+     "type": "G1-001",
+     "title": "A vai ä, o vai ö, u vai y?",
+     "instruction": "Kirjoita puuttuva vokaali ja kuuntele tarkasti.",
+     "core": "kielellinen-tietoisuus-g1001-2",
+     "hard": "kielellinen-tietoisuus-vaikea-g1001-14",
+     "easy": "kielellinen-tietoisuus-helppo-g1001-9",
+     "script": {
+      "say": "”Tänään tarkkaillaan, kuuluuko sanassa a vai ä, o vai ö, u vai y. Sano sana ensin ääneen ja kirjoita vasta sitten.”",
+      "first": "Sano parit talli – tälli ja vaara – väärä. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
+      "stuck": "Kirjoita kaksi vokaalia oppilaan eteen. Hän sanoo sanan kummallakin ja kuuntelee, kumpi on oikea sana."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Kirjoita, mikä on erilaista",
+     "instruction": "Ympyröi 3 virhettä (jotain voi puuttua) ja kirjoita sitten jokaisesta virheestä yksi lause viivoille; käytä kahden sanalaatikon sanoja.",
+     "core": "etsi-viisi-virhetta-g2389-9",
+     "hard": "etsi-viisi-virhetta-vaikea-g2389-17",
+     "easy": "etsi-viisi-virhetta-helppo-g2389-4",
+     "script": {
+      "say": "”Etsi kuvista kolme eroa. Kerro sitten jokaisesta erosta yhdellä virkkeellä. Sanat löydät arkin sanalaatikoista.”",
+      "first": "Lukekaa sanalaatikot yhdessä. Etsikää yksi ero ja muodostakaa siitä virke suullisesti: ”Kuvassa 2 pilvi on isompi.” Kirjoita virke taululle malliksi.",
+      "stuck": "Oppilas sanoo ensin, mikä asia muuttui, ja sitten, mitä sille tapahtui. Hän yhdistää sanat laatikoista ja lisää pisteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-3",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 3",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 3",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-368",
+     "title": "Yhdistä virke kuvaan",
+     "instruction": "Lue jokainen virke. Mikä kuva sopii aukkoon? Piirrä viiva virkkeestä siihen kuvaan.",
+     "core": "taydenna-lauseet-g1368-6",
+     "hard": "taydenna-lauseet-vaikea-g1368-15",
+     "easy": "taydenna-lauseet-helppo-g1368-11",
+     "script": {
+      "say": "”Jokaisesta virkkeestä puuttuu yksi sana, ja sen kuva on arkilla. Lue virke ja yhdistä se oikeaan kuvaan.”",
+      "first": "Nimetkää kuvat yhdessä. Lue ensimmäinen virke ääneen niin, että tyhjän kohdalla napautat pöytää. Luokka sanoo, mikä kuva siihen sopii.",
+      "stuck": "Oppilas lukee virkkeen ja kysyy itseltään: ”Kuka tai mikä tekee niin?” Sitten hän etsii vastauksen kuvista."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714",
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "instruction": "Vastaa ja näytä, mistä löysit vastauksen.",
+     "core": "luetun-ymmartaminen-g2714-4",
+     "hard": "luetun-ymmartaminen-vaikea-g2714-13",
+     "easy": "luetun-ymmartaminen-helppo-g2714-8",
+     "script": {
+      "say": "”Joskus vastaus lukee tekstissä. Joskus tekstissä on vain vihje, ja sinä päättelet loput. Lue teksti kaksi kertaa ennen kuin vastaat.”",
+      "first": "Lue teksti luokalle ääneen, kun oppilaat seuraavat omasta arkistaan. Sitten he lukevat sen itse. Kysy ensimmäisestä kysymyksestä: ”Voitko näyttää vastauksen sormella?”",
+      "stuck": "Pyydä oppilasta näyttämään rivi, josta vihje löytyy. Kysy: ”Mitä sinä tekisit samassa paikassa? Miltä sinusta tuntuisi?”"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowels-in-two-syllables",
+     "type": "G1-008",
+     "title": "Lu-ke-a: tavuraja vokaalien välissä",
+     "instruction": "Vedä tavuviivat ja laske tavut.",
+     "core": "tavutus-g1008-5",
+     "hard": "tavutus-vaikea-g1008-14",
+     "easy": "tavutus-helppo-g1008-9",
+     "script": {
+      "say": "”Joskus kaksi vokaalia on vierekkäin, mutta ne kuuluvat eri tavuihin, niin kuin sanassa lu-ke-a. Taputa sana ja kuuntele, mistä se katkeaa.”",
+      "first": "Taputtakaa sanat lei-pä ja lu-ke-a. ”Kummassa vokaalit pysyvät yhdessä? Kummassa ne eroavat?” Lue tehtävien ohjeet ääneen yksi kerrallaan.",
+      "stuck": "Oppilas sanoo sanan hyvin hitaasti ja kuuntelee, tuleeko vokaalien väliin tauko. Jos tulee, siihen kuuluu tavuviiva."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535",
+     "title": "Sanaristikko kuvista ja vihjeistä",
+     "instruction": "Ratkaise ristikko kuvista ja vihjeistä.",
+     "core": "ristikko-g1535-4",
+     "hard": "ristikko-vaikea-g1535-13",
+     "easy": "ristikko-helppo-g1535-8",
+     "script": {
+      "say": "”Ratkaise ristikko. Kirjoita jokaiseen ruutuun yksi kirjain. Nuoli tai sana kertoo, mihin suuntaan kirjoitat.”",
+      "first": "Näytä taululla, mitä tarkoittavat vaakaan ja alas. Etsikää yhdessä ruutu, jossa on numero 1, ja ratkaiskaa se.",
+      "stuck": "Oppilas laskee ruudut: sanassa on yhtä monta kirjainta. Kirjain, joka tulee toisesta sanasta, on hyvä vihje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-4",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 4",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 4",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "title": "Etsi vastakohtaparit",
+     "instruction": "Etsi sanoista kaksi, jotka ovat toistensa vastakohtia. Kirjoita jokainen pari viivalle nuolen molemmin puolin.",
+     "core": "vastakohdat-g1336-3",
+     "hard": "vastakohdat-vaikea-g1336-14",
+     "easy": "vastakohdat-helppo-g1336-9",
+     "script": {
+      "say": "”Sanat ovat sekaisin. Etsi kaksi sanaa, jotka ovat toistensa vastakohtia, ja kirjoita ne pariksi.”",
+      "first": "Lukekaa kaikki sanat yhdessä. Sano yksi niistä lauseessa ja pyydä luokkaa sanomaan lause päinvastoin.",
+      "stuck": "Oppilas valitsee yhden sanan, sanoo sen lauseessa ja etsii sanan, joka tekee lauseesta päinvastaisen. Käytetyt sanat hän vetää yli."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ii",
+     "instruction": "Lue lauseet. Ympyröi jokainen ii. Kirjoita ruutuun, montako niitä on lauseessa.",
+     "core": "pitka-vokaali-g2372-4",
+     "easy": "pitka-vokaali-helppo-g2372-9",
+     "script": {
+      "say": "”Lue lauseet ja etsi pitkä vokaali, joka on kirjoitettu arkin yläreunaan. Ympyröi se joka kerta ja kirjoita ruutuun, montako löysit.”",
+      "first": "Kirjoita taululle tuli ja tuuli, vapa ja vapaa. Oppilaat venyttävät käsiään, kun sinä sanot pitkän vokaalin. Lukekaa sitten arkin ensimmäinen lause yhdessä ja laskekaa sormilla.",
+      "stuck": "Oppilas liu’uttaa sormea lauseen alla ja pysähtyy joka vokaaliin. Hän ympyröi heti eikä vasta lauseen lopussa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581",
+     "title": "Eläinsatu: mitä se opettaa?",
+     "instruction": "Kuuntele satu, piirrä se ja mieti, mitä se opettaa.",
+     "core": "luetun-ymmartaminen-g1581-4",
+     "hard": "luetun-ymmartaminen-vaikea-g1581-13",
+     "easy": "luetun-ymmartaminen-helppo-g1581-8",
+     "script": {
+      "say": "”Kuuntele satu eläimistä. Satu myös opettaa jotakin. Mieti, mitä.”",
+      "first": "Lue arkin opettajan sivulla oleva satu ääneen kaksi kertaa. Ensimmäisellä kerralla vain kuunnellaan. Kysy sitten: ”Mitä tapahtui ensin? Mitä lopuksi?”",
+      "stuck": "Kertokaa satu yhdessä kolmella virkkeellä: alussa, keskellä, lopussa. Kysy: ”Mitä sinä olisit tehnyt?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä sinä maalaat?",
+     "instruction": "Jäljennä koko kuva. Piirrä sitten taulu tyhjään kehykseen.",
+     "core": "jaljenna-kuvat-g1431-9",
+     "hard": "jaljenna-kuvat-vaikea-g1431-15",
+     "easy": "jaljenna-kuvat-helppo-g1431-5",
+     "script": {
+      "say": "”Vahvista ensin koko kuvan viivat. Lue tai kuuntele sitten kysymys ja piirrä vastaus kuvaan. Saat itse keksiä, mitä piirrät.”",
+      "first": "Lue arkin kysymys ääneen kahteen kertaan. Kerää luokalta kolme erilaista vastausta. Kaikki käyvät, kunhan ne sopivat paikkaan.",
+      "stuck": "Kysy: ”Mitä kertoisit tästä kuvasta kaverille?” Oppilas piirtää sen, minkä sanoi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-5",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 5",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 5",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+     "instruction": "Lue sanat ja kirjoita ne oikean nimen alle.",
+     "core": "kuvasanasto-g2651-4",
+     "hard": "kuvasanasto-vaikea-g2651-13",
+     "easy": "kuvasanasto-helppo-g2651-8",
+     "script": {
+      "say": "”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+      "first": "Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+      "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-rules",
+     "type": "G2-315",
+     "title": "Oikeinkirjoitus: tt vai t",
+     "instruction": "Lue sääntö laatikosta. Katso kuvaa ja sano sana. Kirjoita aukkoon puuttuvat kirjaimet: yksi vai kaksi?",
+     "core": "oikeinkirjoitus-g2315-6-tt",
+     "hard": "oikeinkirjoitus-vaikea-g2315-16-kk",
+     "easy": "oikeinkirjoitus-helppo-g2315-11-tt",
+     "script": {
+      "say": "”Sanasta puuttuu kohta. Katso kuvaa, sano sana ja kuuntele, onko äänne lyhyt vai pitkä. Kirjoita yksi kirjain tai kaksi.”",
+      "first": "Kirjoita taululle kukka ja kuva. Taputtakaa ne: kuk-ka, ku-va. ”Kummassa sanassa sama äänne kuuluu molemmissa tavuissa?” Nimetkää sitten arkin kuvat yhdessä.",
+      "stuck": "Oppilas taputtaa sanan tavuina. Jos äänne sulkee edellisen tavun ja aloittaa seuraavan, kirjaimia on kaksi."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786",
+     "title": "Lue kolme kertaa: sujuvasti ja eläytyen",
+     "instruction": "Lue teksti kolme kertaa ja mieti, miten henkilö puhuu.",
+     "core": "luetun-ymmartaminen-g1786-4",
+     "hard": "luetun-ymmartaminen-vaikea-g1786-13",
+     "easy": "luetun-ymmartaminen-helppo-g1786-8",
+     "script": {
+      "say": "”Luemme saman tekstin kolme kertaa. Joka kerta se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”",
+      "first": "Lue teksti ensin itse ääneen eläytyen. Toisella kerralla luokka lukee mukana. Kolmannella kerralla parit lukevat toisilleen.",
+      "stuck": "Oppilas lukee yhden virkkeen sinun jälkeesi, sitten saman itse. Kolme virkettä riittää."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Mikä muuttui? Rastita sanat",
+     "instruction": "Ympyröi alemmasta kuvasta 3 virhettä ja rastita sitten niiden asioiden sanat, jotka ovat muuttuneet.",
+     "core": "etsi-viisi-virhetta-g1414",
+     "hard": "etsi-viisi-virhetta-vaikea-g1414-16",
+     "easy": "etsi-viisi-virhetta-helppo-g1414-2",
+     "script": {
+      "say": "”Vertaa kuvia ja ympyröi erot alempaan kuvaan. Rastita sitten sanat, jotka kertovat, mikä muuttui.”",
+      "first": "Lukekaa sanat ääneen ja etsikää jokainen yläkuvasta. Etsikää ensimmäinen ero yhdessä. Jotakin voi myös puuttua.",
+      "stuck": "Oppilas osoittaa sormella yhtä kohtaa ylemmästä kuvasta ja sitten samaa kohtaa alemmasta. Hän aloittaa vasemmasta reunasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-6",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 6",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 6",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282",
+     "title": "Järjestä virke: vihjeet mukana",
+     "instruction": "Järjestä sanat virkkeeksi ja kirjoita virke viivalle. Iso alkukirjain ja piste näyttävät, mistä virke alkaa ja mihin se loppuu.",
+     "core": "lauseen-rakentaminen-lelut-g1282-3",
+     "hard": "lauseen-rakentaminen-vaikea-maatilan-elaimet-g1282-2",
+     "easy": "lauseen-rakentaminen-helppo-elaimet-mv-g1282-2",
+     "script": {
+      "say": "”Virkkeen sanat ovat sekaisin. Iso alkukirjain näyttää alun ja piste lopun. Kirjoita virke oikeassa järjestyksessä.”",
+      "first": "Kirjoita taululle sanat pallon. – Leo – heittää. ”Mikä on ensin? Mistä tiedät? Mikä on viimeinen?” Lukekaa valmis virke.",
+      "stuck": "Oppilas ympyröi ison alkukirjaimen ja pisteen. Keskelle jäävät sanat hän kokeilee paikoilleen ääneen lukien."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706",
+     "title": "Tili vai tilli? Kesto muuttaa sanan",
+     "instruction": "Kirjoita virkkeeseen sopiva sana parista.",
+     "core": "oikeinkirjoitus-g2706-4",
+     "hard": "oikeinkirjoitus-vaikea-g2706-13",
+     "easy": "oikeinkirjoitus-helppo-g2706-8",
+     "script": {
+      "say": "”Yksi kirjain voi vaihtaa koko merkityksen. Lue molemmat sanat ääneen ja mieti, kumpi virkkeeseen sopii.”",
+      "first": "Kirjoita taululle sima ja siima. Lukekaa sanat hitaasti yhteen ääneen ja kysy, kumman voi juoda. Lue sitten arkin ohjeet. Jos arkissa on kohta, jossa opettaja sanoo sanat, sano ne tavallisella äänellä kaksi kertaa.",
+      "stuck": "Oppilas lukee virkkeen kaksi kertaa, kerran kummallakin sanalla. Kysy: ”Kummassa on järkeä?”"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:info-text-key-details",
+     "type": "G1-745",
+     "title": "Lue tietoteksti eläimestä",
+     "instruction": "Etsi virke, jossa vastaus on. Kirjoita sitten vastaus.",
+     "core": "luetun-ymmartaminen-g1745-4",
+     "hard": "luetun-ymmartaminen-vaikea-g1745-13",
+     "easy": "luetun-ymmartaminen-helppo-g1745-8",
+     "script": {
+      "say": "”Tämä on tietoteksti. Siinä kerrotaan, millainen eläin oikeasti on. Lue teksti ja etsi vastaukset siitä.”",
+      "first": "Lue eläimen nimi ja kysy, mitä luokka jo tietää siitä. Jos arkin alussa on pitkiä sanoja tavutettuna, lukekaa ne yhdessä. Lue sitten teksti kerran ääneen.",
+      "stuck": "Oppilas lukee yhden virkkeen ja kertoo sen omin sanoin. Sitten hän katsoo, vastaako virke kysymykseen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "title": "Lue ja väritä: täysi sivu",
+     "instruction": "Kuusi lausetta ja kuusi väriä. Lue jokainen lause tarkasti ja väritä se, mitä lause pyytää.",
+     "core": "lue-ja-varita-kasvot-mv-g1252-3",
+     "hard": "lue-ja-varita-vaikea-ranta-mv-g1252-4",
+     "easy": "lue-ja-varita-helppo-ranta-mv-g1252-3",
+     "script": {
+      "say": "”Lue lause loppuun asti ennen kuin otat kynän. Se kertoo, mitä väritetään, minkä väriseksi ja kuinka monta.”",
+      "first": "Lue ensimmäinen lause ääneen. Luokka sanoo kolme asiaa: mikä kuva, mikä väri, montako. Kuvat väritetään juuri sillä värillä, jonka lause sanoo.",
+      "stuck": "Oppilas alleviivaa luvun ja värin. Hän merkitsee ensin pisteellä kuvat, jotka hän aikoo värittää, ja laskee ne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-7",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 7",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 7",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "title": "Synonyymit kuvien avulla: kaksi sanaa, yksi kuva",
+     "instruction": "Katso jokaista kuvaa. Ympyröi sen alta kaksi sanaa, jotka tarkoittavat samaa ja sopivat kuvaan.",
+     "core": "synonyymit-g1395-4",
+     "hard": "synonyymit-vaikea-g1395-13",
+     "easy": "synonyymit-helppo-g1395-8",
+     "script": {
+      "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin hauska ja mukava. Etsi kuvaan sopivat kaksi sanaa.”",
+      "first": "Kerää luokalta sanoja, joilla voi sanoa hyvä toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
+      "stuck": "Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:syllable-rules",
+     "type": "G2-003",
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "instruction": "Käytä kahta sääntöä ja laske tavut.",
+     "core": "tavutus-g2003-3",
+     "hard": "tavutus-vaikea-g2003-12",
+     "easy": "tavutus-helppo-g2003-7",
+     "script": {
+      "say": "”Lue sääntö arkin yläreunasta. Taputa sana ja piirrä viiva sinne, missä uusi tavu alkaa.”",
+      "first": "Taputtakaa sanat koulu ja lukea. Kirjoita ne taululle ja piirrä viivat: kou-lu, lu-ke-a. Kysy, millä kirjaimella toinen tavu alkaa. Jätä sanat näkyviin.",
+      "stuck": "Oppilas etsii sanasta ensin vokaalit ja katsoo sitten, mikä konsonantti on juuri ennen vokaalia. Siitä tavu alkaa. Vaikean sanan saa taputtaa kaverin kanssa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "title": "Otsikko, kuva ja kuvateksti",
+     "instruction": "Mikä otsikko sopii? Kirjoita myös kuvateksti.",
+     "core": "luetun-ymmartaminen-g1746-4",
+     "hard": "luetun-ymmartaminen-vaikea-g1746-13",
+     "easy": "luetun-ymmartaminen-helppo-g1746-8",
+     "script": {
+      "say": "”Tietokirjan sivulla on otsikko, teksti, kuva ja kuvateksti. Otsikko kertoo, mistä teksti kertoo, ja kuvateksti, mitä kuvassa on.”",
+      "first": "Ota luokasta tietokirja ja etsikää siitä yhdessä otsikko ja kuvateksti. Lue arkin tehtävien ohjeet ääneen.",
+      "stuck": "Kysy: ”Jos kertoisit tästä tekstistä yhdellä tai kahdella sanalla, mitä sanoisit?” Mikä kolmesta otsikosta on lähinnä sitä?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "title": "Kirjoita, mikä on erilaista",
+     "instruction": "Ympyröi 3 virhettä (jotain voi puuttua) ja kirjoita sitten jokaisesta virheestä yksi lause viivoille; käytä kahden sanalaatikon sanoja.",
+     "core": "etsi-viisi-virhetta-g2389-10",
+     "hard": "etsi-viisi-virhetta-vaikea-g2389-18",
+     "easy": "etsi-viisi-virhetta-helppo-g2389-5",
+     "script": {
+      "say": "”Etsi kuvista kolme eroa. Kerro sitten jokaisesta erosta yhdellä virkkeellä. Sanat löydät arkin sanalaatikoista.”",
+      "first": "Lukekaa sanalaatikot yhdessä. Etsikää yksi ero ja muodostakaa siitä virke suullisesti: ”Kuvassa 2 pilvi on isompi.” Kirjoita virke taululle malliksi.",
+      "stuck": "Oppilas sanoo ensin, mikä asia muuttui, ja sitten, mitä sille tapahtui. Hän yhdistää sanat laatikoista ja lisää pisteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-8",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 8",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 8",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005",
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "instruction": "Kirjoita puuttuvat kirjaimet: yksi ja monta.",
+     "core": "oikeinkirjoitus-g2005-4",
+     "hard": "oikeinkirjoitus-vaikea-g2005-13",
+     "easy": "oikeinkirjoitus-helppo-g2005-8",
+     "script": {
+      "say": "”Kenkä, mutta kengät. Sanat ovat samaa perhettä, mutta kirjoitamme ne eri tavalla. Tänään mietitään, tuleeko sanaan nk vai ng.”",
+      "first": "Lukekaa arkin mallisanat ääneen kuorossa. Kysy: ”Kuuletko k:n?” Kun k kuuluu, kirjoitetaan nk. Tehkää ensimmäinen tehtävä yhdessä taululla.",
+      "stuck": "Pyydä oppilasta sanomaan sana hitaasti ja kuuntelemaan, kuuluuko äng-äänteen jälkeen k. Hän voi verrata sitä sanoihin kenkä ja kengät."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:word-monsters",
+     "type": "G2-004",
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "instruction": "Etsi pitkän sanan kolme osaa.",
+     "core": "tavutus-g2004-3",
+     "hard": "tavutus-vaikea-g2004-12",
+     "easy": "tavutus-helppo-g2004-7",
+     "script": {
+      "say": "”Tänään luetaan sanahirviöitä. Pitkä sana ei ole vaikea, kun sen pilkkoo: etsi ensin sanat, jotka piiloutuvat sen sisään.”",
+      "first": "Kirjoita taululle talviloma-aamu ja kissanhoitaja. Oppilaat etsivät sanat, joista ne on tehty. Pilkkokaa arkin ensimmäinen sana yhdessä, ja lue se lopuksi yhteen menoon.",
+      "stuck": "Peitä pitkän sanan loppu paperilla ja siirrä paperia osa kerrallaan. Viimeinen osa kertoo, mikä esine tai paikka on kyseessä."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708",
+     "title": "Kirjoita virke kuvasta",
+     "instruction": "Valitse, mitä eläin tekee ja missä. Kirjoita virke.",
+     "core": "kuvasta-kirjoittaminen-g1708-5",
+     "hard": "kuvasta-kirjoittaminen-vaikea-g1708-14",
+     "easy": "kuvasta-kirjoittaminen-helppo-g1708-9",
+     "script": {
+      "say": "”Katso kuvaa ja kerro ensin ääneen, kuka siinä on ja mitä hän tekee. Kirjoita sitten virke.”",
+      "first": "Lue tehtävien ohjeet ääneen. Sanokaa yhdessä yksi virke arkin kuvasta ja kirjoita se taululle: iso alkukirjain, välit, piste.",
+      "stuck": "Oppilas sanoo virkkeen sinulle, laskee sen sanat sormilla ja kirjoittaa yhden sanan kerrallaan."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535",
+     "title": "Sanaristikko kuvista ja vihjeistä",
+     "instruction": "Ratkaise ristikko kuvista ja vihjeistä.",
+     "core": "ristikko-g1535-5",
+     "hard": "ristikko-vaikea-g1535-14",
+     "easy": "ristikko-helppo-g1535-9",
+     "script": {
+      "say": "”Ratkaise ristikko. Kirjoita jokaiseen ruutuun yksi kirjain. Nuoli tai sana kertoo, mihin suuntaan kirjoitat.”",
+      "first": "Näytä taululla, mitä tarkoittavat vaakaan ja alas. Etsikää yhdessä ruutu, jossa on numero 1, ja ratkaiskaa se.",
+      "stuck": "Oppilas laskee ruudut: sanassa on yhtä monta kirjainta. Kirjain, joka tulee toisesta sanasta, on hyvä vihje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-9",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 9",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 9",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:first-double-consonants",
+     "type": "G1-806",
+     "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+     "instruction": "Valitse oikein kirjoitettu sana ja kirjoita se.",
+     "core": "oikeinkirjoitus-g1806-5",
+     "hard": "oikeinkirjoitus-vaikea-g1806-14",
+     "easy": "oikeinkirjoitus-helppo-g1806-9",
+     "script": {
+      "say": "”Joskus sanan keskellä on kaksi samaa konsonanttia, niin kuin sanassa mutta. Suu odottaa siinä hetken. Kuuntele, missä sanoissa niin käy.”",
+      "first": "Sano muta ja mutta. Taputtakaa mut-ta: ensimmäinen t päättää tavun, toinen aloittaa seuraavan. Lue tehtävien ohjeet ääneen. Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+      "stuck": "Oppilas taputtaa sanan ja sanoo jokaisen tavun lopun selvästi. Jos sama äänne kuuluu lopussa ja alussa, kirjaimia on kaksi."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311",
+     "title": "Kaksi virkettä: piste vai kysymysmerkki?",
+     "instruction": "Erota virkkeet ja valitse lopetusmerkki.",
+     "core": "iso-alkukirjain-ja-valimerkit-lentavat-asiat-g2311-3",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-musiikki-g2311-3",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-kevat-g2311-3",
+     "script": {
+      "say": "”Kaksi virkettä on kirjoitettu peräkkäin ilman isoa kirjainta ja pistettä. Lue ne ääneen ja kuuntele, mihin ensimmäinen loppuu.”",
+      "first": "Lue ensimmäinen rivi ääneen yhteen menoon ja sitten uudelleen niin, että pidät tauon virkkeiden välissä. ”Kysyykö tämä jotakin?” Kirjoittakaa ensimmäinen kohta oikein yhdessä. Myös nimet alkavat isolla.",
+      "stuck": "Oppilas lukee rivin ääneen ja piirtää kynällä viivan kohtaan, jossa uusi asia alkaa. Vasta sitten hän korjaa kirjaimet ja merkit."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-309",
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "instruction": "Sano ensimmäisen kuvan nimi ääneen. Ympyröi kuva, jonka nimi rimmaa sen kanssa, ja kirjoita sitten sen nimi viivalle.",
+     "core": "riimisanat-g1309-3-ikka",
+     "hard": "riimisanat-vaikea-g1309-13-ikka",
+     "easy": "riimisanat-helppo-g1309-11-ikka",
+     "script": {
+      "say": "”Rivin ensimmäinen kuva kertoo sanan. Etsi kuva, jonka nimi rimmaa sen kanssa, ja kirjoita sana viivalle.”",
+      "first": "Nimetkää kaikki kuvat yhdessä. Sano yksi sana ja kysy, mikä muu sana loppuu samalla tavalla. Kirjoita pari taululle allekkain ja ympyröi yhteinen loppu. Jos sanassa on kaksoiskonsonantti, kirjoita se taululle malliksi.",
+      "stuck": "Oppilas sanoo ensimmäisen sanan jokaisen kuvan sanan vieressä: rimmaako? Kirjoittaessaan hän sanoo sanan tavu kerrallaan."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä kojussa myydään?",
+     "instruction": "Jäljennä koko kuva. Piirrä sitten kojuun, mitä siellä myydään.",
+     "core": "jaljenna-kuvat-g1431-10",
+     "hard": "jaljenna-kuvat-vaikea-g1431-16",
+     "easy": "jaljenna-kuvat-helppo-g1431-6",
+     "script": {
+      "say": "”Vahvista ensin koko kuvan viivat. Lue tai kuuntele sitten kysymys ja piirrä vastaus kuvaan. Saat itse keksiä, mitä piirrät.”",
+      "first": "Lue arkin kysymys ääneen kahteen kertaan. Kerää luokalta kolme erilaista vastausta. Kaikki käyvät, kunhan ne sopivat paikkaan.",
+      "stuck": "Kysy: ”Mitä kertoisit tästä kuvasta kaverille?” Oppilas piirtää sen, minkä sanoi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-10",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 10",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 10",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-495",
+     "title": "Pitkä vai lyhyt vokaali?",
+     "instruction": "Sano jokainen sana. Onko värillinen vokaali pitkä vai lyhyt? Ympyröi viiva, jos se on pitkä, ja piste, jos se on lyhyt.",
+     "core": "kielellinen-tietoisuus-g1495-5",
+     "hard": "kielellinen-tietoisuus-vaikea-g1495-14",
+     "easy": "kielellinen-tietoisuus-helppo-g1495-9",
+     "script": {
+      "say": "”Kuuntele, onko sanan vokaali pitkä vai lyhyt. Pitkä vokaali kirjoitetaan kahdella kirjaimella ja lyhyt yhdellä.”",
+      "first": "Sano tuli ja tuuli. Oppilaat vetävät kädellä ilmaan pitkän viivan, kun vokaali on pitkä, ja näpäyttävät sormella, kun se on lyhyt. Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+      "stuck": "Oppilas sanoo sanan kahdella tavalla, lyhyesti ja venyttäen. Kumpi kuulostaa oikealta sanalta?"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:joining-words",
+     "type": "G1-594",
+     "title": "Ja, mutta, koska, joten: yhdistä virkkeet",
+     "instruction": "Kirjoita virkkeeseen sopiva sana.",
+     "core": "lauseen-rakentaminen-g1594-3",
+     "hard": "lauseen-rakentaminen-vaikea-g1594-13",
+     "easy": "lauseen-rakentaminen-helppo-g1594-8",
+     "script": {
+      "say": "”Ja, mutta, koska ja joten yhdistävät asioita. Lue koko virke ja valitse sana, joka tekee siitä järkevän.”",
+      "first": "Sano: ”Otin sateenvarjon, koska…” ja ”Otin sateenvarjon, mutta…” Oppilaat jatkavat. ”Miten jatko muuttui?” Lue arkin ohjeet ja tehkää ensimmäinen virke yhdessä.",
+      "stuck": "Kysy: ”Kertooko loppu syyn, seurauksen vai yllätyksen?” Syy on koska, seuraus joten ja yllätys mutta. Jos asiat vain lisätään toisiinsa, sana on ja."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "title": "Kuvasudoku",
+     "instruction": "Jokaiseen riviin, sarakkeeseen ja laatikkoon tulee kaikki neljä kuvaa. Piirrä puuttuvat kuvat tyhjiin ruutuihin tai kirjoita niiden nimet.",
+     "core": "looginen-paattely-elaimet-mv-2-g1158-6",
+     "hard": "looginen-paattely-vaikea-huonekalut-g1158",
+     "easy": "looginen-paattely-helppo-ruoka-mv-3-g1158-2",
+     "script": {
+      "say": "”Jokaisella rivillä, jokaisessa sarakkeessa ja jokaisessa neljän ruudun laatikossa on kaikki neljä kuvaa, kukin vain kerran. Etsi kohta, josta puuttuu vain yksi.”",
+      "first": "Piirrä taululle rivi, jossa on ympyrä, neliö ja kolmio ja yksi tyhjä. Kuvia on neljä, neljäs on tähti. ”Mikä puuttuu? Mistä tiedät?” Etsikää arkilta yhdessä ensimmäinen varma ruutu.",
+      "stuck": "Oppilas valitsee rivin, jossa on eniten kuvia, ja luettelee ne. Kuva, jota hän ei sano, puuttuu."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Mikä muuttui? Rastita sanat",
+     "instruction": "Ympyröi alemmasta kuvasta 3 virhettä ja rastita sitten niiden asioiden sanat, jotka ovat muuttuneet.",
+     "core": "etsi-viisi-virhetta-g1414-9",
+     "hard": "etsi-viisi-virhetta-vaikea-g1414-17",
+     "easy": "etsi-viisi-virhetta-helppo-g1414-3",
+     "script": {
+      "say": "”Vertaa kuvia ja ympyröi erot alempaan kuvaan. Rastita sitten sanat, jotka kertovat, mikä muuttui.”",
+      "first": "Lukekaa sanat ääneen ja etsikää jokainen yläkuvasta. Etsikää ensimmäinen ero yhdessä. Jotakin voi myös puuttua.",
+      "stuck": "Oppilas osoittaa sormella yhtä kohtaa ylemmästä kuvasta ja sitten samaa kohtaa alemmasta. Hän aloittaa vasemmasta reunasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-11",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 11",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 11",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725",
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "instruction": "Kirjoita puuttuva merkki ja tee kysymys.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2725-3",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2725-12",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2725-7",
+     "script": {
+      "say": "”Virke voi kertoa, kysyä tai huudahtaa. Lue virke ääneen niin kuin sanoisit sen oikeasti. Silloin kuulet, mikä merkki loppuun tulee.”",
+      "first": "Sano sama asia kolmella tavalla: Se on valmis. Onko se valmis? Se on valmis! Oppilaat piirtävät ilmaan pisteen, kysymysmerkin tai huutomerkin. Tehkää arkin kaksi ensimmäistä yhdessä.",
+      "stuck": "Kysy: ”Odottaako virke vastausta?” Jos odottaa, merkki on kysymysmerkki. Kysymykseen pääsee, kun teon kertova sana tulee ensin ja saa päätteen -ko tai -kö."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:question-words",
+     "type": "G2-356",
+     "title": "Tee kysymys",
+     "instruction": "Lue vastaus. Katso korostettuja sanoja. Kirjoita viivalle kysymys, jolla niitä kysytään.",
+     "core": "kysymyssanat-g2356-4",
+     "hard": "kysymyssanat-vaikea-g2356-13",
+     "easy": "kysymyssanat-helppo-g2356-8",
+     "script": {
+      "say": "”Vastaus on annettu, mutta kysymys on hukassa. Katso, mitkä sanat on korostettu, ja tee kysymys juuri niistä.”",
+      "first": "Kirjoita taululle vastaus: ”Bussi lähtee kello neljä.” Kysy, mitä lapsi oli kysynyt. Mikä muuttuu, jos kysytään, mikä lähtee kello neljä? Tehkää arkin ensimmäinen kysymys yhdessä.",
+      "stuck": "Oppilas peittää korostetut sanat sormella ja sanoo tilalle kuka, mitä, missä tai milloin. Sitten hän siirtää kysymyssanan alkuun ja lisää kysymysmerkin."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:tuli-tuuli-tulli",
+     "type": "G1-005",
+     "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
+     "instruction": "Valitse kuvaan sopiva sana ja kirjoita se.",
+     "core": "kielellinen-tietoisuus-g1005-5",
+     "hard": "kielellinen-tietoisuus-vaikea-g1005-14",
+     "easy": "kielellinen-tietoisuus-helppo-g1005-9",
+     "script": {
+      "say": "”Yksi pitkä äänne voi muuttaa koko sanan: tuli, tuuli, tulli. Kuuntele tarkasti, mikä sana sopii.”",
+      "first": "Näyttäkää yhdessä eleillä: tuli lämmittää, tuuli puhaltaa, tulli tutkii laukun. Sano sanat sekaisin, ja luokka näyttää oikean eleen. Kuunneltavat vihjeet löydät arkin opettajan sivulta.",
+      "stuck": "Oppilas lukee kumpaakin sanaa ääneen ja näyttää, mitä se tarkoittaa. Merkitys kertoo, kumpi sopii."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä näyteikkunassa on?",
+     "instruction": "Jäljennä koko kuva. Piirrä sitten näyteikkunaan, mitä siellä on.",
+     "core": "jaljenna-kuvat-g1431-11",
+     "hard": "jaljenna-kuvat-vaikea-g1431-12",
+     "easy": "jaljenna-kuvat-helppo-g1431-2",
+     "script": {
+      "say": "”Vahvista ensin koko kuvan viivat. Lue tai kuuntele sitten kysymys ja piirrä vastaus kuvaan. Saat itse keksiä, mitä piirrät.”",
+      "first": "Lue arkin kysymys ääneen kahteen kertaan. Kerää luokalta kolme erilaista vastausta. Kaikki käyvät, kunhan ne sopivat paikkaan.",
+      "stuck": "Kysy: ”Mitä kertoisit tästä kuvasta kaverille?” Oppilas piirtää sen, minkä sanoi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-12",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 12",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 12",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726",
+     "title": "Omar, Musti ja Tampere: nimet isolla",
+     "instruction": "Kirjoita nimet isolla ja muut sanat pienellä.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2726-3",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2726-12",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2726-7",
+     "script": {
+      "say": "”Kaikki sanat on nyt kirjoitettu isoilla kirjaimilla. Sinä päätät, mitkä ovat nimiä. Vain nimi saa ison alkukirjaimen, muut sanat alkavat pienellä.”",
+      "first": "Pyydä yksi ihmisen nimi, yksi paikan nimi ja yksi lemmikin nimi luokalta ja kirjoita ne taululle. Kirjoita viereen poika, kaupunki ja koira. ”Miksi nämä alkavat pienellä?”",
+      "stuck": "Kysy: ”Onko tämä jonkun oma nimi vai kutsutaanko näin kaikkia samanlaisia?” Poikia on monta, mutta Leevi on yhden pojan oma nimi."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:expansion-test",
+     "type": "G2-892",
+     "title": "Laajenna virkettä: missä, milloin, miten?",
+     "instruction": "Tee virkkeestä tarkempi. Aloita ajalla.",
+     "core": "kysymyssanat-g2892-3",
+     "hard": "kysymyssanat-vaikea-g2892-12",
+     "easy": "kysymyssanat-helppo-g2892-7",
+     "script": {
+      "say": "”Lyhyestä virkkeestä tulee tarkka, kun kerrot, milloin, missä ja miten. Tänään rakennat pitkän virkkeen pala palalta.”",
+      "first": "Kirjoita taululle Poro juoksee. Kysy vuorotellen milloin, missä ja miten, ja kirjoita oppilaiden vastaukset samaan virkkeeseen. Lue lopuksi koko virke ääneen.",
+      "stuck": "Oppilas asettaa kolme sormea pöydälle: milloin, missä, miten. Hän sanoo jokaiselle sormelle yhden sanan ja vasta sitten kirjoittaa virkkeen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "instruction": "Lue tarina, etsi vastaukset ja kirjoita yksi.",
+     "core": "luetun-ymmartaminen-g1739",
+     "hard": "luetun-ymmartaminen-vaikea-g1739-13",
+     "easy": "luetun-ymmartaminen-helppo-g1739-8",
+     "script": {
+      "say": "”Lue tarina rauhassa. Vastaus löytyy aina tekstistä, joten palaa katsomaan, jos et muista.”",
+      "first": "Lue tarinan otsikko, ja luokka arvaa, mitä tapahtuu. Lue tarina kerran ääneen. Oppilaat seuraavat sormella ja lukevat sen sitten itse.",
+      "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä virkkeen, jossa samasta asiasta puhutaan. Hän alleviivaa sen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "title": "Lue ja väritä",
+     "instruction": "Lue jokainen lause tarkasti. Väritä vain ne kuvat, jotka lause käskee värittää.",
+     "core": "lue-ja-varita-hedelmat-mv-g1242",
+     "hard": "lue-ja-varita-vaikea-elaimet-mv-g1242-87",
+     "easy": "lue-ja-varita-helppo-elaimet-mv-g1242-5",
+     "script": {
+      "say": "”Jokainen lause on pieni ohje. Lue se tarkasti ja väritä vain ne kuvat, joista se puhuu.”",
+      "first": "Ota esille arkin värit. Lukekaa ensimmäinen lause yhdessä ja etsikää sen kuvat. ”Jäikö jokin kuva värittämättä? Se kuuluu asiaan.”",
+      "stuck": "Lue lause oppilaalle, ja hän toistaa sen omin sanoin. Jos hän on jo värittänyt liikaa, hän vetää rastin ylimääräisen kuvan yli."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-13",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 13",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 13",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375",
+     "title": "Kuka, mikä vai missä? Lajittele vastaukset",
+     "instruction": "Lue jokainen sanalappu. Kirjoita se sen kysymyksen laatikkoon, johon se vastaa.",
+     "core": "kysymyssanat-g1375-5",
+     "hard": "kysymyssanat-vaikea-g1375-16",
+     "easy": "kysymyssanat-helppo-g1375-11",
+     "script": {
+      "say": "”Lue sanalapun sana. Mihin kysymykseen se vastaa? Kirjoita sana sen kysymyksen laatikkoon.”",
+      "first": "Lukekaa laatikoiden kysymyssanat. Sano sanoja, ja luokka huutaa kysymyssanan: Leo – kuka, kivi – mikä, koulussa – missä.",
+      "stuck": "Oppilas lukee sanan ja kysyy jokaisella kysymyssanalla: ”Kuka? Mikä? Missä?” Hän kirjoittaa sanan siihen, mihin se vastaa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G1-504",
+     "title": "Lue teksti ja vastaa virkkeellä",
+     "instruction": "Mikä virke kertoo sen?",
+     "core": "luetun-ymmartaminen-g1504-2",
+     "hard": "luetun-ymmartaminen-vaikea-g1504-11",
+     "easy": "luetun-ymmartaminen-helppo-g1504-7",
+     "script": {
+      "say": "”Lue lyhyt teksti rauhassa. Etsi vastaukset tekstistä ja vastaa niin kuin ohjeessa pyydetään.”",
+      "first": "Lue otsikko ja kysy: ”Mistä tämä voisi kertoa?” Oppilaat lukevat tekstin ensin itse. Lukekaa se sitten yhdessä ääneen, virke kerrallaan. Etsikää ensimmäinen vastaus yhdessä.",
+      "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä saman sanan. Vastaus on usein sen lähellä. Jos sitä ei lue tekstissä, kysy: ”Mistä voit päätellä sen?”"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:list-and-note",
+     "type": "G1-741",
+     "title": "Kirjoitan listan ja lapun",
+     "instruction": "Kirjoita lista ja lappu mallin avulla.",
+     "core": "kirjoita-kuvan-sana-g1741-4",
+     "hard": "kirjoita-kuvan-sana-vaikea-g1741-13",
+     "easy": "kirjoita-kuvan-sana-helppo-g1741-8",
+     "script": {
+      "say": "”Lista auttaa muistamaan, ja lappu kertoo toiselle jotakin tärkeää. Tänään kirjoitat molemmat.”",
+      "first": "Lukekaa arkin alussa olevat pitkät sanat yhdessä. Tehkää taululle lyhyt lista: mitä luokka tarvitsee retkelle? Yksi asia riviä kohti.",
+      "stuck": "Oppilas sanoo ääneen, mitä haluaa kirjoittaa. Hän kirjoittaa sanat tavu kerrallaan, eikä pieni kirjoitusvirhe haittaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Mikä muuttui? Rastita sanat",
+     "instruction": "Ympyröi alemmasta kuvasta 3 virhettä ja rastita sitten niiden asioiden sanat, jotka ovat muuttuneet.",
+     "core": "etsi-viisi-virhetta-g1414-10",
+     "hard": "etsi-viisi-virhetta-vaikea-g1414-18",
+     "easy": "etsi-viisi-virhetta-helppo-g1414-4",
+     "script": {
+      "say": "”Vertaa kuvia ja ympyröi erot alempaan kuvaan. Rastita sitten sanat, jotka kertovat, mikä muuttui.”",
+      "first": "Lukekaa sanat ääneen ja etsikää jokainen yläkuvasta. Etsikää ensimmäinen ero yhdessä. Jotakin voi myös puuttua.",
+      "stuck": "Oppilas osoittaa sormella yhtä kohtaa ylemmästä kuvasta ja sitten samaa kohtaa alemmasta. Hän aloittaa vasemmasta reunasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-14",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 14",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 14",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336",
+     "title": "Etsi vastakohtaparit",
+     "instruction": "Etsi sanoista kaksi, jotka ovat toistensa vastakohtia. Kirjoita jokainen pari viivalle nuolen molemmin puolin.",
+     "core": "vastakohdat-g1336-4",
+     "hard": "vastakohdat-vaikea-g1336-15",
+     "easy": "vastakohdat-helppo-g1336-10",
+     "script": {
+      "say": "”Sanat ovat sekaisin. Etsi kaksi sanaa, jotka ovat toistensa vastakohtia, ja kirjoita ne pariksi.”",
+      "first": "Lukekaa kaikki sanat yhdessä. Sano yksi niistä lauseessa ja pyydä luokkaa sanomaan lause päinvastoin.",
+      "stuck": "Oppilas valitsee yhden sanan, sanoo sen lauseessa ja etsii sanan, joka tekee lauseesta päinvastaisen. Käytetyt sanat hän vetää yli."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:two-versions-of-a-tale",
+     "type": "G2-889",
+     "title": "Sama satu kahdella tavalla",
+     "instruction": "Kirjoita taulukkoon, mikä on erilaista.",
+     "core": "luetun-ymmartaminen-g2889-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2889-12",
+     "easy": "luetun-ymmartaminen-helppo-g2889-7",
+     "script": {
+      "say": "”Tällä arkilla sama satu on kerrottu kahdella tavalla. Lue molemmat ja etsi kohdat, joissa ne eroavat.”",
+      "first": "Lue satu A ääneen ja sitten satu B. Pyydä oppilaita nostamaan käsi, kun he huomaavat eron. Älkää merkitkö eroja vielä: jokainen etsii ne itse tekstistä.",
+      "stuck": "Oppilas lukee yhden rivin sadusta A ja saman rivin sadusta B. Hän alleviivaa sanan, joka on vaihtunut."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:revise-and-edit-checklist",
+     "type": "G1-742",
+     "title": "Lue ääneen ja lisää",
+     "instruction": "Lue teksti ääneen, korjaa se ja lisää kaksi virkettä.",
+     "core": "iso-alkukirjain-ja-valimerkit-g1742-4",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g1742-13",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g1742-8",
+     "script": {
+      "say": "”Hyväkin kirjoittaja lukee tekstinsä uudelleen ja korjaa sitä. Lue teksti ääneen ja etsi, mitä puuttuu.”",
+      "first": "Kirjoita taululle virke, josta puuttuu piste ja yksi sanaväli. Luokka korjaa sen. Lue tehtävien ohjeet ääneen.",
+      "stuck": "Oppilas tarkistaa yhden asian kerrallaan: ensin isot alkukirjaimet, sitten välit, viimeiseksi pisteet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista",
+     "instruction": "Lue vihje ja valitse sana listasta.",
+     "core": "ristikko-g1537-2",
+     "hard": "ristikko-vaikea-g1537-12",
+     "easy": "ristikko-helppo-g1537-7",
+     "script": {
+      "say": "”Ristikon sanat löytyvät listasta. Lue vihje, valitse sana ja kirjoita se ruutuihin.”",
+      "first": "Lukekaa sanalista kuorossa. Ratkaiskaa numero 1 yhdessä ja vetäkää sana listasta yli. Sano, että listan jokainen sana tarvitaan.",
+      "stuck": "Oppilas laskee, montako ruutua sanalle on, ja etsii listasta yhtä pitkän sanan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-15",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 15",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 15",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+     "instruction": "Lue sanat ja kirjoita ne oikean nimen alle.",
+     "core": "kuvasanasto-g2651-5",
+     "hard": "kuvasanasto-vaikea-g2651-14",
+     "easy": "kuvasanasto-helppo-g2651-9",
+     "script": {
+      "say": "”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+      "first": "Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+      "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:fairy-tale-features",
+     "type": "G2-666",
+     "title": "Olipa kerran: mistä tunnistan sadun?",
+     "instruction": "Alleviivaa tuntomerkit. Onko virke sadusta?",
+     "core": "luetun-ymmartaminen-g2666-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2666-12",
+     "easy": "luetun-ymmartaminen-helppo-g2666-7",
+     "script": {
+      "say": "”Luemme sadun. Ole tarkkana: mistä huomaat, että tämä on satu eikä uutinen? Alleviivaa ne kohdat.”",
+      "first": "Lue satu ääneen ja pyydä luokkaa nostamaan peukalo, kun jokin voi tapahtua vain sadussa. Kirjoita taululle kolme tuntomerkkiä: sadun alku, taika tai puhuva eläin, luku kolme. Kaikissa saduissa ei ole niitä kaikkia.",
+      "stuck": "Oppilas lukee yhden virkkeen kerrallaan ja kysyy: ”Voisiko tämä tapahtua meidän koulussa?” Jos ei voisi, kohta alleviivataan."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowels-in-two-syllables",
+     "type": "G1-008",
+     "title": "Lu-ke-a: tavuraja vokaalien välissä",
+     "instruction": "Vedä tavuviivat ja laske tavut.",
+     "core": "tavutus-g1008-3",
+     "hard": "tavutus-vaikea-g1008-15",
+     "easy": "tavutus-helppo-g1008-10",
+     "script": {
+      "say": "”Joskus kaksi vokaalia on vierekkäin, mutta ne kuuluvat eri tavuihin, niin kuin sanassa lu-ke-a. Taputa sana ja kuuntele, mistä se katkeaa.”",
+      "first": "Taputtakaa sanat lei-pä ja lu-ke-a. ”Kummassa vokaalit pysyvät yhdessä? Kummassa ne eroavat?” Lue tehtävien ohjeet ääneen yksi kerrallaan.",
+      "stuck": "Oppilas sanoo sanan hyvin hitaasti ja kuuntelee, tuleeko vokaalien väliin tauko. Jos tulee, siihen kuuluu tavuviiva."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "title": "Lue ja väritä",
+     "instruction": "Lue jokainen lause tarkasti. Väritä vain ne kuvat, jotka lause käskee värittää.",
+     "core": "lue-ja-varita-elaimet-mv-g1242-49",
+     "hard": "lue-ja-varita-vaikea-elaimet-mv-2-g1242-88",
+     "easy": "lue-ja-varita-helppo-elaimet-mv-2-g1242-6",
+     "script": {
+      "say": "”Jokainen lause on pieni ohje. Lue se tarkasti ja väritä vain ne kuvat, joista se puhuu.”",
+      "first": "Ota esille arkin värit. Lukekaa ensimmäinen lause yhdessä ja etsikää sen kuvat. ”Jäikö jokin kuva värittämättä? Se kuuluu asiaan.”",
+      "stuck": "Lue lause oppilaalle, ja hän toistaa sen omin sanoin. Jos hän on jo värittänyt liikaa, hän vetää rastin ylimääräisen kuvan yli."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-16",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 16",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 16",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282",
+     "title": "Järjestä virke: vihjeet mukana",
+     "instruction": "Järjestä sanat virkkeeksi ja kirjoita virke viivalle. Iso alkukirjain ja piste näyttävät, mistä virke alkaa ja mihin se loppuu.",
+     "core": "lauseen-rakentaminen-metsan-elaimet-g1282-4",
+     "hard": "lauseen-rakentaminen-vaikea-lelut-mv-g1282",
+     "easy": "lauseen-rakentaminen-helppo-lelut-g1282",
+     "script": {
+      "say": "”Virkkeen sanat ovat sekaisin. Iso alkukirjain näyttää alun ja piste lopun. Kirjoita virke oikeassa järjestyksessä.”",
+      "first": "Kirjoita taululle sanat pallon. – Leo – heittää. ”Mikä on ensin? Mistä tiedät? Mikä on viimeinen?” Lukekaa valmis virke.",
+      "stuck": "Oppilas ympyröi ison alkukirjaimen ja pisteen. Keskelle jäävät sanat hän kokeilee paikoilleen ääneen lukien."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:poem-parts",
+     "type": "G2-674",
+     "title": "Runo, säe, säkeistö ja riimi",
+     "instruction": "Etsi runosta sanat, jotka rimmaavat.",
+     "core": "riimisanat-g2674-3",
+     "hard": "riimisanat-vaikea-g2674-12",
+     "easy": "riimisanat-helppo-g2674-7",
+     "script": {
+      "say": "”Runossa rivi on säe, ja säkeet muodostavat säkeistön. Kun kaksi sanaa loppuu samalla tavalla, ne rimmaavat.”",
+      "first": "Lue runo kerran rauhassa. Lue se uudelleen ja jätä säkeen viimeinen sana sanomatta: luokka täydentää. Etsikää ensimmäinen riimipari yhdessä.",
+      "stuck": "Oppilas lukee vain säkeiden viimeiset sanat peräkkäin ja kuuntelee loppuja. Lopun pitää kuulostaa samalta, ei alun."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ee",
+     "instruction": "Lue lauseet. Ympyröi jokainen ee. Kirjoita ruutuun, montako niitä on lauseessa.",
+     "core": "pitka-vokaali-g2372-5",
+     "easy": "pitka-vokaali-helppo-g2372-10",
+     "script": {
+      "say": "”Lue lauseet ja etsi pitkä vokaali, joka on kirjoitettu arkin yläreunaan. Ympyröi se joka kerta ja kirjoita ruutuun, montako löysit.”",
+      "first": "Kirjoita taululle tuli ja tuuli, vapa ja vapaa. Oppilaat venyttävät käsiään, kun sinä sanot pitkän vokaalin. Lukekaa sitten arkin ensimmäinen lause yhdessä ja laskekaa sormilla.",
+      "stuck": "Oppilas liu’uttaa sormea lauseen alla ja pysähtyy joka vokaaliin. Hän ympyröi heti eikä vasta lauseen lopussa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista",
+     "instruction": "Lue vihje ja valitse sana listasta.",
+     "core": "ristikko-g1537-3",
+     "hard": "ristikko-vaikea-g1537-13",
+     "easy": "ristikko-helppo-g1537-8",
+     "script": {
+      "say": "”Ristikon sanat löytyvät listasta. Lue vihje, valitse sana ja kirjoita se ruutuihin.”",
+      "first": "Lukekaa sanalista kuorossa. Ratkaiskaa numero 1 yhdessä ja vetäkää sana listasta yli. Sano, että listan jokainen sana tarvitaan.",
+      "stuck": "Oppilas laskee, montako ruutua sanalle on, ja etsii listasta yhtä pitkän sanan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-17",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 17",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 17",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-367",
+     "title": "Valitse oikea sana virkkeeseen",
+     "instruction": "Katso kuvaa ja lue virke. Ympyröi sopiva sana ja kirjoita se laatikkoon.",
+     "core": "taydenna-lauseet-g1367",
+     "easy": "taydenna-lauseet-helppo-g1367-6",
+     "script": {
+      "say": "”Katso kuvaa ja lue virke. Kahdesta sanasta vain toinen sopii. Ympyröi se ja kirjoita se laatikkoon.”",
+      "first": "Lue ensimmäinen virke kahdesti, kummallakin sanalla kerran. ”Kumpi pitää paikkansa? Mistä kuvassa sen näkee?” Kirjoittakaa sana yhdessä.",
+      "stuck": "Peitä vastaussanat hetkeksi. Oppilas lukee virkkeen ja sanoo itse, kenestä siinä puhutaan. Sitten hän katsoo, löytyykö sama sana vaihtoehdoista."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "title": "Jaa yhdyssana osiin",
+     "instruction": "Koko sana on kirjoitettu kuvan viereen kirjain kirjaimelta. Piirrä yksi viiva siihen kohtaan, josta toinen sana alkaa.",
+     "core": "yhdyssanat-g2330-3",
+     "hard": "yhdyssanat-vaikea-g2330-9",
+     "script": {
+      "say": "”Jokaisessa sanassa on kaksi sanaa kiinni toisissaan. Piirrä yksi viiva siihen, mistä toinen sana alkaa.”",
+      "first": "Kirjoita taululle välitunti ilman väliä ja kysy, mitkä kaksi sanaa siinä ovat. Joku tulee piirtämään viivan. Sana jaetaan vain kahteen osaan, ei tavuihin.",
+      "stuck": "Oppilas peittää sanan paperilla ja paljastaa kirjaimia yksi kerrallaan. Kun esiin tulee kokonainen sana, hän pysähtyy ja katsoo, onko loppukin sana."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710",
+     "title": "Lukukaaret: lue sanat ryhminä",
+     "instruction": "Lue ja piirrä kaaret viimeisten rivien alle.",
+     "core": "luetun-ymmartaminen-g2710-4",
+     "hard": "luetun-ymmartaminen-vaikea-g2710-13",
+     "easy": "luetun-ymmartaminen-helppo-g2710-8",
+     "script": {
+      "say": "”Kaari kerää yhteen sanat, jotka kuuluvat yhteen. Lue yksi kaari yhdellä hengityksellä.”",
+      "first": "Kirjoita taululle virke ”Pieni koira juoksi pihan poikki” ja piirrä kaaret: pieni koira, juoksi, pihan poikki. Lukekaa virke kaaria seuraten. Lue sitten arkin ohje; joissakin arkeissa oppilas piirtää kaaria itse.",
+      "stuck": "Oppilas lukee ensin yksittäiset sanat ja sitten koko ryhmän. Lue tarvittaessa kaari hänelle malliksi, ja hän toistaa sen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242",
+     "title": "Lue ja väritä",
+     "instruction": "Lue jokainen lause tarkasti. Väritä vain ne kuvat, jotka lause käskee värittää.",
+     "core": "lue-ja-varita-elaimet-mv-2-g1242-50",
+     "hard": "lue-ja-varita-vaikea-elaimet-mv-3-g1242-89",
+     "easy": "lue-ja-varita-helppo-elaimet-mv-3-g1242-7",
+     "script": {
+      "say": "”Jokainen lause on pieni ohje. Lue se tarkasti ja väritä vain ne kuvat, joista se puhuu.”",
+      "first": "Ota esille arkin värit. Lukekaa ensimmäinen lause yhdessä ja etsikää sen kuvat. ”Jäikö jokin kuva värittämättä? Se kuuluu asiaan.”",
+      "stuck": "Lue lause oppilaalle, ja hän toistaa sen omin sanoin. Jos hän on jo värittänyt liikaa, hän vetää rastin ylimääräisen kuvan yli."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-18",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 18",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 18",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262",
+     "title": "Aakkosjärjestys: numeroi kortit",
+     "instruction": "Numeroi neljä korttia aakkosjärjestykseen.",
+     "core": "aakkosjarjestys-avaruus-g1262-5",
+     "hard": "aakkosjarjestys-vaikea-luokkahuone-m-v-g1262-2",
+     "easy": "aakkosjarjestys-helppo-lelut-mv-g1262-2",
+     "script": {
+      "say": "”Laita sanat aakkosjärjestykseen. Katso jokaisen sanan ensimmäistä kirjainta ja etsi se arkin yläreunan aakkosista.”",
+      "first": "Pyydä neljä oppilasta eteen ja laittakaa heidän etunimensä aakkosjärjestykseen. ”Kenen alkukirjain tulee ensin?”",
+      "stuck": "Oppilas ympyröi aakkosriviltä kaikkien neljän sanan alkukirjaimet. Järjestys näkyy silloin suoraan rivistä."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Yhteen vai erikseen: isoäiti vai iso äiti",
+     "instruction": "Kumpi sopii: yksi sana vai kaksi?",
+     "core": "oikeinkirjoitus-g2001-3",
+     "hard": "oikeinkirjoitus-vaikea-g2001-12",
+     "easy": "oikeinkirjoitus-helppo-g2001-7",
+     "script": {
+      "say": "”Kissankello ja kissan kello ovat aivan eri asioita. Mieti, mitä sanat tarkoittavat, ja päätä sitten: yhteen vai erikseen?”",
+      "first": "Piirrä taululle isoisä ja iso isä. ”Kumpi on isän tai äidin isä?” Lue arkin ensimmäinen kohta ääneen ja ratkaiskaa se yhdessä.",
+      "stuck": "Oppilas selittää sanan omin sanoin tai piirtää sen nopeasti. Merkitys ratkaisee, ja paino auttaa: yhdessä sanassa on yksi vahva kohta, kahdessa sanassa kaksi."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581",
+     "title": "Eläinsatu: mitä se opettaa?",
+     "instruction": "Kuuntele satu, piirrä se ja mieti, mitä se opettaa.",
+     "core": "luetun-ymmartaminen-g1581-5",
+     "hard": "luetun-ymmartaminen-vaikea-g1581-14",
+     "easy": "luetun-ymmartaminen-helppo-g1581-9",
+     "script": {
+      "say": "”Kuuntele satu eläimistä. Satu myös opettaa jotakin. Mieti, mitä.”",
+      "first": "Lue arkin opettajan sivulla oleva satu ääneen kaksi kertaa. Ensimmäisellä kerralla vain kuunnellaan. Kysy sitten: ”Mitä tapahtui ensin? Mitä lopuksi?”",
+      "stuck": "Kertokaa satu yhdessä kolmella virkkeellä: alussa, keskellä, lopussa. Kysy: ”Mitä sinä olisit tehnyt?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista",
+     "instruction": "Lue vihje ja valitse sana listasta.",
+     "core": "ristikko-g1537-4",
+     "hard": "ristikko-vaikea-g1537-14",
+     "easy": "ristikko-helppo-g1537-9",
+     "script": {
+      "say": "”Ristikon sanat löytyvät listasta. Lue vihje, valitse sana ja kirjoita se ruutuihin.”",
+      "first": "Lukekaa sanalista kuorossa. Ratkaiskaa numero 1 yhdessä ja vetäkää sana listasta yli. Sano, että listan jokainen sana tarvitaan.",
+      "stuck": "Oppilas laskee, montako ruutua sanalle on, ja etsii listasta yhtä pitkän sanan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-19",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 19",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 19",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "title": "Synonyymit kuvien avulla: kaksi sanaa, yksi kuva",
+     "instruction": "Katso jokaista kuvaa. Ympyröi sen alta kaksi sanaa, jotka tarkoittavat samaa ja sopivat kuvaan.",
+     "core": "synonyymit-g1395",
+     "hard": "synonyymit-vaikea-g1395-14",
+     "easy": "synonyymit-helppo-g1395-9",
+     "script": {
+      "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin hauska ja mukava. Etsi kuvaan sopivat kaksi sanaa.”",
+      "first": "Kerää luokalta sanoja, joilla voi sanoa hyvä toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
+      "stuck": "Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Runo soi: riimi, rytmi ja toisto",
+     "instruction": "Etsi riimit ja sanan vahvin tavu.",
+     "core": "luetun-ymmartaminen-g2768-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2768-12",
+     "easy": "luetun-ymmartaminen-helppo-g2768-7",
+     "script": {
+      "say": "”Tätä runoa ei lueta vain silmillä, vaan myös käsillä. Taputa polveen niin, että runo keinuu, ja kuuntele, mikä säe palaa.”",
+      "first": "Lue runo ja anna luokan sanoa toistuva säe yhdessä. Vaihtakaa osia: puolet lukee, puolet toistaa. Sanokaa sitten arkin ensimmäinen sana ja lyökää pöytään siinä tavussa, joka on vahvin.",
+      "stuck": "Huuda sana leikisti pihan toiselle puolelle, niin vahvin tavu paljastuu. Suomen sanassa se on alussa."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-315",
+     "title": "Oikeinkirjoitus: kk vai k",
+     "instruction": "Lue sääntö laatikosta. Katso kuvaa ja sano sana. Kirjoita aukkoon puuttuvat kirjaimet: yksi vai kaksi?",
+     "core": "oikeinkirjoitus-g2315-2",
+     "hard": "oikeinkirjoitus-vaikea-g2315-12",
+     "easy": "oikeinkirjoitus-helppo-g2315-9-kk",
+     "script": {
+      "say": "”Sanasta puuttuu kohta. Katso kuvaa, sano sana ja kuuntele, onko äänne lyhyt vai pitkä. Kirjoita yksi kirjain tai kaksi.”",
+      "first": "Kirjoita taululle kukka ja kuva. Taputtakaa ne: kuk-ka, ku-va. ”Kummassa sanassa sama äänne kuuluu molemmissa tavuissa?” Nimetkää sitten arkin kuvat yhdessä.",
+      "stuck": "Oppilas taputtaa sanan tavuina. Jos äänne sulkee edellisen tavun ja aloittaa seuraavan, kirjaimia on kaksi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "title": "Lue ja väritä: kaikki sekaisin",
+     "instruction": "Lue lauseet yksi kerrallaan. Etsi lauseen kuvat isosta ruudusta ja väritä vain niin monta kuin lause sanoo.",
+     "core": "lue-ja-varita-urheilu-mv-g1410",
+     "hard": "lue-ja-varita-vaikea-maatilan-elaimet-mv-g1410",
+     "easy": "lue-ja-varita-helppo-ruoka-mv-g1410",
+     "script": {
+      "say": "”Kaikki kuvat ovat isossa ruudussa sekaisin. Lue yksi lause, etsi sen kuvat ja väritä vain niin monta kuin lause sanoo.”",
+      "first": "Tutkikaa isoa ruutua hetki ja nimetkää, mitä kaikkea siellä on. Tehkää lause 1 yhdessä. Lauseen saa kuitata, kun se on valmis.",
+      "stuck": "Peitä puolet ruudusta paperilla. Oppilas etsii kuvat ensin toiselta puolelta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-20",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 20",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 20",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005",
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "instruction": "Kirjoita puuttuvat kirjaimet: yksi ja monta.",
+     "core": "oikeinkirjoitus-g2005-5",
+     "hard": "oikeinkirjoitus-vaikea-g2005-14",
+     "easy": "oikeinkirjoitus-helppo-g2005-9",
+     "script": {
+      "say": "”Kenkä, mutta kengät. Sanat ovat samaa perhettä, mutta kirjoitamme ne eri tavalla. Tänään mietitään, tuleeko sanaan nk vai ng.”",
+      "first": "Lukekaa arkin mallisanat ääneen kuorossa. Kysy: ”Kuuletko k:n?” Kun k kuuluu, kirjoitetaan nk. Tehkää ensimmäinen tehtävä yhdessä taululla.",
+      "stuck": "Pyydä oppilasta sanomaan sana hitaasti ja kuuntelemaan, kuuluuko äng-äänteen jälkeen k. Hän voi verrata sitä sanoihin kenkä ja kengät."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "title": "Kirjoita kuvasta",
+     "instruction": "Katso kuvaa. Kirjoita, mitä kuvassa näkyy ja tapahtuu. Käytä sanapankin sanoja apuna.",
+     "core": "kuvasta-kirjoittaminen-ruokakaupassa-g2278-101",
+     "hard": "kuvasta-kirjoittaminen-vaikea-lentavat-asiat-g2278-204",
+     "easy": "kuvasta-kirjoittaminen-helppo-lentavat-asiat-g2278-7",
+     "script": {
+      "say": "”Katso kuvaa ensin minuutti hiljaa. Kirjoita sitten, mitä siinä on ja mitä siinä tapahtuu. Voit myös keksiä, mitä tapahtuu seuraavaksi.”",
+      "first": "Pyydä kolmea oppilasta sanomaan yksi virke kuvasta. Kirjoita yksi niistä taululle malliksi. Lukekaa sanapankin sanat yhdessä. Kaikkia sanoja ei tarvitse käyttää, ja niitä saa taivuttaa.",
+      "stuck": "Kysy: ”Kuka siinä on? Missä? Mitä hän tekee?” Oppilas sanoo vastauksen ääneen ja kirjoittaa juuri sen, minkä sanoi."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:info-text-key-details",
+     "type": "G1-745",
+     "title": "Lue tietoteksti eläimestä",
+     "instruction": "Etsi virke, jossa vastaus on. Kirjoita sitten vastaus.",
+     "core": "luetun-ymmartaminen-g1745-5",
+     "hard": "luetun-ymmartaminen-vaikea-g1745-14",
+     "easy": "luetun-ymmartaminen-helppo-g1745-9",
+     "script": {
+      "say": "”Tämä on tietoteksti. Siinä kerrotaan, millainen eläin oikeasti on. Lue teksti ja etsi vastaukset siitä.”",
+      "first": "Lue eläimen nimi ja kysy, mitä luokka jo tietää siitä. Jos arkin alussa on pitkiä sanoja tavutettuna, lukekaa ne yhdessä. Lue sitten teksti kerran ääneen.",
+      "stuck": "Oppilas lukee yhden virkkeen ja kertoo sen omin sanoin. Sitten hän katsoo, vastaako virke kysymykseen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Hypi hunajakennon läpi aakkosjärjestyksessä",
+     "instruction": "Aloita ruudusta, johon nuoli osoittaa. Väritä aina aakkosten seuraava kirjain viereisessä ruudussa, kirjaimeen Ö asti.",
+     "core": "labyrinttitehtavat-g1426",
+     "hard": "labyrinttitehtavat-vaikea-g1426-6",
+     "easy": "labyrinttitehtavat-helppo-g1426-2",
+     "script": {
+      "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
+      "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
+      "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-21",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 21",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 21",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725",
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "instruction": "Kirjoita puuttuva merkki ja tee kysymys.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2725-4",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2725-13",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2725-8",
+     "script": {
+      "say": "”Virke voi kertoa, kysyä tai huudahtaa. Lue virke ääneen niin kuin sanoisit sen oikeasti. Silloin kuulet, mikä merkki loppuun tulee.”",
+      "first": "Sano sama asia kolmella tavalla: Se on valmis. Onko se valmis? Se on valmis! Oppilaat piirtävät ilmaan pisteen, kysymysmerkin tai huutomerkin. Tehkää arkin kaksi ensimmäistä yhdessä.",
+      "stuck": "Kysy: ”Odottaako virke vastausta?” Jos odottaa, merkki on kysymysmerkki. Kysymykseen pääsee, kun teon kertova sana tulee ensin ja saa päätteen -ko tai -kö."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "title": "Kuvasarja tarinan kirjoittamiseen aloitussanoilla",
+     "instruction": "Kirjoita kunkin kuvan viereisille viivoille, mitä kuvassa tapahtuu, ja aloita ensimmäisellä viivalla olevalla sanalla.",
+     "core": "kuvasarjat-g2378-3",
+     "hard": "kuvasarjat-vaikea-g2378-13",
+     "easy": "kuvasarjat-helppo-g2378-8",
+     "script": {
+      "say": "”Kuvat kertovat tarinan järjestyksessä. Jokaisen kuvan viereen on kirjoitettu ensimmäinen sana. Sinä jatkat siitä virkkeen.”",
+      "first": "Katsokaa kuvat läpi puhuen, ennen kuin kukaan kirjoittaa: mitä tapahtui ensin, mikä muuttui? Kirjoita taululle yksi malli, joka alkaa sanalla Ensin ja päättyy pisteeseen.",
+      "stuck": "Oppilas osoittaa kuvaa ja kertoo sen sinulle yhdellä virkkeellä. Hän kirjoittaa juuri sen, mitä sanoi. Arkin sanat auttavat kirjoittamisessa."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706",
+     "title": "Tili vai tilli? Kesto muuttaa sanan",
+     "instruction": "Kirjoita virkkeeseen sopiva sana parista.",
+     "core": "oikeinkirjoitus-g2706-5",
+     "hard": "oikeinkirjoitus-vaikea-g2706-14",
+     "easy": "oikeinkirjoitus-helppo-g2706-9",
+     "script": {
+      "say": "”Yksi kirjain voi vaihtaa koko merkityksen. Lue molemmat sanat ääneen ja mieti, kumpi virkkeeseen sopii.”",
+      "first": "Kirjoita taululle sima ja siima. Lukekaa sanat hitaasti yhteen ääneen ja kysy, kumman voi juoda. Lue sitten arkin ohjeet. Jos arkissa on kohta, jossa opettaja sanoo sanat, sano ne tavallisella äänellä kaksi kertaa.",
+      "stuck": "Oppilas lukee virkkeen kaksi kertaa, kerran kummallakin sanalla. Kysy: ”Kummassa on järkeä?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "title": "Lue ja väritä: kaikki sekaisin",
+     "instruction": "Lue lauseet yksi kerrallaan. Etsi lauseen kuvat isosta ruudusta ja väritä vain niin monta kuin lause sanoo.",
+     "core": "lue-ja-varita-luonto-mv-g1410-2",
+     "hard": "lue-ja-varita-vaikea-koti-mv-g1410-2",
+     "easy": "lue-ja-varita-helppo-hedelmat-mv-g1410-2",
+     "script": {
+      "say": "”Kaikki kuvat ovat isossa ruudussa sekaisin. Lue yksi lause, etsi sen kuvat ja väritä vain niin monta kuin lause sanoo.”",
+      "first": "Tutkikaa isoa ruutua hetki ja nimetkää, mitä kaikkea siellä on. Tehkää lause 1 yhdessä. Lauseen saa kuitata, kun se on valmis.",
+      "stuck": "Peitä puolet ruudusta paperilla. Oppilas etsii kuvat ensin toiselta puolelta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-22",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 22",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 22",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726",
+     "title": "Omar, Musti ja Tampere: nimet isolla",
+     "instruction": "Kirjoita nimet isolla ja muut sanat pienellä.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2726-4",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2726-13",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2726-8",
+     "script": {
+      "say": "”Kaikki sanat on nyt kirjoitettu isoilla kirjaimilla. Sinä päätät, mitkä ovat nimiä. Vain nimi saa ison alkukirjaimen, muut sanat alkavat pienellä.”",
+      "first": "Pyydä yksi ihmisen nimi, yksi paikan nimi ja yksi lemmikin nimi luokalta ja kirjoita ne taululle. Kirjoita viereen poika, kaupunki ja koira. ”Miksi nämä alkavat pienellä?”",
+      "stuck": "Kysy: ”Onko tämä jonkun oma nimi vai kutsutaanko näin kaikkia samanlaisia?” Poikia on monta, mutta Leevi on yhden pojan oma nimi."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:describe-a-character",
+     "type": "G2-734",
+     "title": "Kuvaile henkilö",
+     "instruction": "Millainen hän on? Keksi oma henkilö.",
+     "core": "luetun-ymmartaminen-g2734-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2734-12",
+     "easy": "luetun-ymmartaminen-helppo-g2734-7",
+     "script": {
+      "say": "”Millainen ihminen on, sen näkee siitä, mitä hän tekee. Lue ensin ja mieti sitten, mikä sana hänestä kertoo.”",
+      "first": "Kerro: ”Naapurini kantaa aina toisten kaupparepun ylös.” Kysy, millainen hän on. Kirjoita ehdotukset taululle. Lue arkin ensimmäinen tehtävä ääneen. Keksityn henkilön pitää olla keksitty, ei kukaan luokasta.",
+      "stuck": "Kysy: ”Mitä hän tekee? Mitä hyvä ystävä sanoisi hänestä?” Vaikean sanan voit selittää yhdellä esimerkillä."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:syllable-rules",
+     "type": "G2-003",
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "instruction": "Käytä kahta sääntöä ja laske tavut.",
+     "core": "tavutus-g2003-4",
+     "hard": "tavutus-vaikea-g2003-13",
+     "easy": "tavutus-helppo-g2003-8",
+     "script": {
+      "say": "”Lue sääntö arkin yläreunasta. Taputa sana ja piirrä viiva sinne, missä uusi tavu alkaa.”",
+      "first": "Taputtakaa sanat koulu ja lukea. Kirjoita ne taululle ja piirrä viivat: kou-lu, lu-ke-a. Kysy, millä kirjaimella toinen tavu alkaa. Jätä sanat näkyviin.",
+      "stuck": "Oppilas etsii sanasta ensin vokaalit ja katsoo sitten, mikä konsonantti on juuri ennen vokaalia. Siitä tavu alkaa. Vaikean sanan saa taputtaa kaverin kanssa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Paloasema",
+     "instruction": "Jäljennä pisteviivat huolellisesti, myös pienet yksityiskohdat.",
+     "core": "jaljenna-kuvat-g1429-9",
+     "hard": "jaljenna-kuvat-vaikea-g1429-15",
+     "easy": "jaljenna-kuvat-helppo-g1429-5",
+     "script": {
+      "say": "”Piirrä kuva pisteviivoja pitkin. Tee ensin isot muodot ja vasta sitten pienet yksityiskohdat.”",
+      "first": "Lue kuvan nimi ja kysykää yhdessä, mitä kaikkea kuvassa tapahtuu. Näytä, että paperia saa kääntää, jotta käsi ei peitä viivaa.",
+      "stuck": "Oppilas valitsee kuvasta yhden ison esineen ja tekee sen valmiiksi. Muut kohdat tulevat vuorollaan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-23",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 23",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 23",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "title": "Synonyymiparit: yhdistä samaa tarkoittavat sanat",
+     "instruction": "Yhdistä viivalla jokainen vasemman puolen sana siihen oikean puolen sanaan, joka tarkoittaa samaa.",
+     "core": "synonyymit-g2373-2",
+     "hard": "synonyymit-vaikea-g2373-13",
+     "easy": "synonyymit-helppo-g2373-8",
+     "script": {
+      "say": "”Eri sanat voivat tarkoittaa melkein samaa. Yhdistä jokainen vasemman puolen sana siihen oikean puolen sanaan, joka voisi tulla sen tilalle.”",
+      "first": "Sano: ”Pallo on suuri.” Mitä muuta voi sanoa kuin suuri? Lukekaa arkin molemmat puolet ääneen ja yhdistäkää yksi pari yhdessä. Vetäkää viiva hyvin kevyesti, jotta sen voi vielä muuttaa.",
+      "stuck": "Oppilas tekee sanasta lyhyen virkkeen ja vaihtaa sanan toiseen. Jos virke tarkoittaa yhä samaa, pari on löytynyt. Varmat parit tehdään ensin."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724",
+     "title": "Yksi sana, kaksi merkitystä",
+     "instruction": "Mikä sana sopii molempiin?",
+     "core": "kuvasanasto-g2724-3",
+     "hard": "kuvasanasto-vaikea-g2724-12",
+     "easy": "kuvasanasto-helppo-g2724-7",
+     "script": {
+      "say": "”Joillakin sanoilla on kaksi elämää. Kuusi on luku, mutta metsässä se on puu. Virkkeen muut sanat paljastavat, kumpaa tarkoitetaan.”",
+      "first": "Kirjoita taululle kuusi ja pyydä kaksi virkettä, joissa se tarkoittaa eri asiaa. Lukekaa arkin ensimmäiset virkkeet ja etsikää vihjesana, joka paljastaa merkityksen.",
+      "stuck": "Oppilas piirtää virkkeestä pienen kuvan. Jos kuvan voi piirtää kahdella tavalla, hän lukee virkkeen uudelleen ja etsii vihjeen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-344",
+     "title": "Täydennä loru: puuttuva riimisana",
+     "instruction": "Lue lorun kaksi riviä ääneen. Katso kuvaa, kuuntele riimi ja kirjoita puuttuva riimisana viivalle.",
+     "core": "riimisanat-g1344",
+     "hard": "riimisanat-vaikea-g1344-12",
+     "easy": "riimisanat-helppo-g1344-7",
+     "script": {
+      "say": "”Lue vihje. Vastaus on kuvassa ja se rimmaa vihjeen sanan kanssa. Kirjoita se.”",
+      "first": "Lue yksi vihje ääneen kahteen kertaan ja etsikää yhdessä sana, joka rimmaa. Nimetkää arkin kuvat.",
+      "stuck": "Oppilas ympyröi vihjeestä sanan, jonka kanssa pitää rimmata, ja sanoo sen jokaisen kuvan nimen vieressä."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Hypi jäälauttojen yli aakkosjärjestyksessä",
+     "instruction": "Aloita ruudusta, johon nuoli osoittaa. Väritä aina aakkosten seuraava kirjain viereisessä ruudussa, kirjaimeen Ö asti.",
+     "core": "labyrinttitehtavat-g1426-4",
+     "hard": "labyrinttitehtavat-vaikea-g1426-7",
+     "easy": "labyrinttitehtavat-helppo-g1426-3",
+     "script": {
+      "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
+      "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
+      "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-24",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 24",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 24",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "title": "Etsi kantasana",
+     "instruction": "Ympyröi osa, joka on kaikissa kolmessa sanassa. Kirjoita kantasana tyhjään kiveen.",
+     "core": "kantasana-ja-johdokset-g2375-2",
+     "hard": "kantasana-ja-johdokset-vaikea-g2375-13",
+     "easy": "kantasana-ja-johdokset-helppo-g2375-8",
+     "script": {
+      "say": "”Jokaisessa ryhmässä on kolme sukulaista allekkain. Etsi se osa, joka on niissä kaikissa sama. Siitä löytyy kantasana.”",
+      "first": "Kirjoita taululle leikkiä, leikkisä ja leikkikenttä allekkain. Ympyröikää yhteinen osa ja sanokaa, mitä kaikki tarkoittavat: jotakin, mikä liittyy leikkiin. Katsokaa arkin valmis esimerkki.",
+      "stuck": "Oppilas vie sormen kolmen sanan alle yhtä aikaa ja lukee niitä kirjain kerrallaan. Kohta, jossa sanat eroavat, on kantasanan loppu."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:plural-nouns",
+     "type": "G2-349",
+     "title": "Täydennä lause monikossa",
+     "instruction": "Katso kuvia. Niitä on useampi kuin yksi. Kirjoita monikkomuoto laatikkoon.",
+     "core": "taydenna-lauseet-g2349-3",
+     "hard": "taydenna-lauseet-vaikea-g2349-11",
+     "easy": "taydenna-lauseet-helppo-g2349-6",
+     "script": {
+      "say": "”Kuvassa on monta. Lue virke ja kirjoita aukkoon sana, joka kertoo, että niitä on enemmän kuin yksi.”",
+      "first": "Näytä yhtä kynää ja sitten montaa: ”Kynä on pöydällä. Kynät ovat pöydällä.” Tehkää ensimmäinen virke yhdessä. Virkkeessä voi olla sanoja myös aukon jälkeen, joten lukekaa se loppuun asti.",
+      "stuck": "Oppilas laskee kuvasta sormellaan: yksi, kaksi, monta, ja sanoo sanan heti perään. Kun sana tulee suusta, hän kirjoittaa sen ja tarkistaa viimeisen kirjaimen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "title": "Otsikko, kuva ja kuvateksti",
+     "instruction": "Mikä otsikko sopii? Kirjoita myös kuvateksti.",
+     "core": "luetun-ymmartaminen-g1746-5",
+     "hard": "luetun-ymmartaminen-vaikea-g1746-14",
+     "easy": "luetun-ymmartaminen-helppo-g1746-9",
+     "script": {
+      "say": "”Tietokirjan sivulla on otsikko, teksti, kuva ja kuvateksti. Otsikko kertoo, mistä teksti kertoo, ja kuvateksti, mitä kuvassa on.”",
+      "first": "Ota luokasta tietokirja ja etsikää siitä yhdessä otsikko ja kuvateksti. Lue arkin tehtävien ohjeet ääneen.",
+      "stuck": "Kysy: ”Jos kertoisit tästä tekstistä yhdellä tai kahdella sanalla, mitä sanoisit?” Mikä kolmesta otsikosta on lähinnä sitä?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410",
+     "title": "Lue ja väritä: kaikki sekaisin",
+     "instruction": "Lue lauseet yksi kerrallaan. Etsi lauseen kuvat isosta ruudusta ja väritä vain niin monta kuin lause sanoo.",
+     "core": "lue-ja-varita-vihannekset-mv-g1410-3",
+     "hard": "lue-ja-varita-vaikea-luonto-mv-g1410-3",
+     "easy": "lue-ja-varita-helppo-keittio-mv-g1410-3",
+     "script": {
+      "say": "”Kaikki kuvat ovat isossa ruudussa sekaisin. Lue yksi lause, etsi sen kuvat ja väritä vain niin monta kuin lause sanoo.”",
+      "first": "Tutkikaa isoa ruutua hetki ja nimetkää, mitä kaikkea siellä on. Tehkää lause 1 yhdessä. Lauseen saa kuitata, kun se on valmis.",
+      "stuck": "Peitä puolet ruudusta paperilla. Oppilas etsii kuvat ensin toiselta puolelta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-25",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 25",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 25",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282",
+     "title": "Korjaa virke: lopetusmerkki",
+     "instruction": "Korjaa alkukirjaimet ja nimet. Valitse lopetusmerkki.",
+     "core": "iso-alkukirjain-ja-valimerkit-hedelmat-g2282",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-kevat-g2282",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-lentavat-asiat-g2282",
+     "script": {
+      "say": "”Olet tänään opettaja, joka korjaa virkkeitä. Etsi, mistä iso kirjain puuttuu, ja päätä, mikä merkki tulee loppuun.”",
+      "first": "Kirjoita taululle ”missä leena on” ja korjatkaa se yhdessä. Luokka etsii kolme korjattavaa: alku, nimi ja loppu. Lue sitten arkin ohje.",
+      "stuck": "Oppilas tarkistaa yhden asian kerrallaan: ensin alkukirjaimet, sitten nimet, lopuksi merkin. Sanat kuka, missä ja miksi auttavat huomaamaan kysymyksen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:plan-story-map",
+     "type": "G2-735",
+     "title": "Suunnittele tarina tarinakartalla",
+     "instruction": "Täytä oma tarinakartta tukisanoilla.",
+     "core": "kuvasarjat-g2735-2",
+     "hard": "kuvasarjat-vaikea-g2735-12",
+     "easy": "kuvasarjat-helppo-g2735-7",
+     "script": {
+      "say": "”Tänään ei vielä kirjoiteta tarinaa, vaan piirretään sille kartta. Karttaan riittää muutama tukisana: kuka, missä, mikä pulma, mikä ratkaisu.”",
+      "first": "Kertokaa yhdessä tuttu satu neljällä vastauksella: Kuka? Missä? Mikä meni pieleen? Miten se korjattiin? Kirjoita taululle vain sanoja, ei virkkeitä. Lue sitten arkin aiheet ääneen.",
+      "stuck": "Aloita pulmasta: ”Mikä voisi mennä pieleen tuossa paikassa?” Kun pulma on keksitty, oppilas miettii, kuka siihen joutuu ja kuka auttaa."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-monsters",
+     "type": "G2-004",
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "instruction": "Etsi pitkän sanan kolme osaa.",
+     "core": "tavutus-g2004-4",
+     "hard": "tavutus-vaikea-g2004-13",
+     "easy": "tavutus-helppo-g2004-8",
+     "script": {
+      "say": "”Tänään luetaan sanahirviöitä. Pitkä sana ei ole vaikea, kun sen pilkkoo: etsi ensin sanat, jotka piiloutuvat sen sisään.”",
+      "first": "Kirjoita taululle talviloma-aamu ja kissanhoitaja. Oppilaat etsivät sanat, joista ne on tehty. Pilkkokaa arkin ensimmäinen sana yhdessä, ja lue se lopuksi yhteen menoon.",
+      "stuck": "Peitä pitkän sanan loppu paperilla ja siirrä paperia osa kerrallaan. Viimeinen osa kertoo, mikä esine tai paikka on kyseessä."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Aamu torilla",
+     "instruction": "Jäljennä pisteviivat huolellisesti, myös pienet yksityiskohdat.",
+     "core": "jaljenna-kuvat-g1429-10",
+     "hard": "jaljenna-kuvat-vaikea-g1429-16",
+     "easy": "jaljenna-kuvat-helppo-g1429-6",
+     "script": {
+      "say": "”Piirrä kuva pisteviivoja pitkin. Tee ensin isot muodot ja vasta sitten pienet yksityiskohdat.”",
+      "first": "Lue kuvan nimi ja kysykää yhdessä, mitä kaikkea kuvassa tapahtuu. Näytä, että paperia saa kääntää, jotta käsi ei peitä viivaa.",
+      "stuck": "Oppilas valitsee kuvasta yhden ison esineen ja tekee sen valmiiksi. Muut kohdat tulevat vuorollaan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-26",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 26",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 26",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+     "instruction": "Lue sanat ja kirjoita ne oikean nimen alle.",
+     "core": "kuvasanasto-g2651-3",
+     "hard": "kuvasanasto-vaikea-g2651-15",
+     "easy": "kuvasanasto-helppo-g2651-10",
+     "script": {
+      "say": "”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+      "first": "Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+      "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:text-features",
+     "type": "G2-738",
+     "title": "Sisällysluettelo ja hakemisto tietokirjassa",
+     "instruction": "Sisällysluettelo vai hakemisto?",
+     "core": "luetun-ymmartaminen-g2738-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2738-12",
+     "easy": "luetun-ymmartaminen-helppo-g2738-7",
+     "script": {
+      "say": "”Tietokirjaa ei tarvitse lukea alusta loppuun. Sisällysluettelo ja hakemisto kertovat, mistä oikea sivu löytyy.”",
+      "first": "Ota luokan hyllystä jokin tietokirja ja näytä sen sisällysluettelo. Jos kirjassa on hakemisto, katsokaa, missä järjestyksessä sen sanat ovat. Tutkikaa sitten arkin luetteloa ennen kysymyksiä.",
+      "stuck": "Oppilas etsii kysymyksestä tärkeimmän sanan ja kulkee luetteloa sormella. ”Mikä otsikko voisi kertoa siitä?”"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:joining-words",
+     "type": "G1-594",
+     "title": "Ja, mutta, koska, joten: yhdistä virkkeet",
+     "instruction": "Kirjoita virkkeeseen sopiva sana.",
+     "core": "lauseen-rakentaminen-g1594-4",
+     "hard": "lauseen-rakentaminen-vaikea-g1594-14",
+     "easy": "lauseen-rakentaminen-helppo-g1594-9",
+     "script": {
+      "say": "”Ja, mutta, koska ja joten yhdistävät asioita. Lue koko virke ja valitse sana, joka tekee siitä järkevän.”",
+      "first": "Sano: ”Otin sateenvarjon, koska…” ja ”Otin sateenvarjon, mutta…” Oppilaat jatkavat. ”Miten jatko muuttui?” Lue arkin ohjeet ja tehkää ensimmäinen virke yhdessä.",
+      "stuck": "Kysy: ”Kertooko loppu syyn, seurauksen vai yllätyksen?” Syy on koska, seuraus joten ja yllätys mutta. Jos asiat vain lisätään toisiinsa, sana on ja."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Hypi karkkiruutujen yli aakkosjärjestyksessä",
+     "instruction": "Aloita ruudusta, johon nuoli osoittaa. Väritä aina aakkosten seuraava kirjain viereisessä ruudussa, kirjaimeen Ö asti.",
+     "core": "labyrinttitehtavat-g1426-5",
+     "script": {
+      "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
+      "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
+      "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-27",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 27",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 27",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307",
+     "title": "Vastakohdat: kirjoita vastakohta",
+     "instruction": "Lue kortin sana. Etsi sen vastakohta sanapankista ja kirjoita se viivalle.",
+     "core": "vastakohdat-g1307-3",
+     "hard": "vastakohdat-vaikea-g1307-13",
+     "easy": "vastakohdat-helppo-g1307-8",
+     "script": {
+      "say": "”Lue kortin sana ja mieti sen vastakohtaa. Kirjoita vastakohta viivalle.”",
+      "first": "Leikkikää hetki: sinä sanot sanan, luokka vastaa vastakohdalla. Ylös – alas, märkä – kuiva, pitkä – lyhyt. Katsokaa sitten, onko arkissa sanapankki, josta sanoja voi etsiä.",
+      "stuck": "Pane sana virkkeeseen: ”Vesi ei ole syvää, vaan …” Oppilas jatkaa. Jos sanapankki on käytössä, hän vetää yli sanat, jotka hän on jo kirjoittanut."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:steps-in-order",
+     "type": "G2-740",
+     "title": "Lue ohje ja toimi sen mukaan",
+     "instruction": "Kirjoita vaiheet järjestykseen.",
+     "core": "luetun-ymmartaminen-g2740-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2740-12",
+     "easy": "luetun-ymmartaminen-helppo-g2740-7",
+     "script": {
+      "say": "”Ohje toimii vain, kun vaiheet ovat oikeassa järjestyksessä. Lue koko ohje, ennen kuin teet mitään.”",
+      "first": "Anna luokalle lyhyt ohje väärässä järjestyksessä: ”Pane kengät jalkaan. Pane sukat jalkaan.” Mikä meni vikaan? Lue sitten arkin ohje ääneen. Katso jo ennen tuntia, mitä tarvikkeita ohje mainitsee, ja varaa ylimääräistä paperia.",
+      "stuck": "Oppilas etsii ensin vaiheen, jota ilman muita ei voi tehdä. Hän näyttää työn käsillään ilmassa, vaihe kerrallaan."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356",
+     "title": "Tee kysymys",
+     "instruction": "Lue vastaus. Katso korostettuja sanoja. Kirjoita viivalle kysymys, jolla niitä kysytään.",
+     "core": "kysymyssanat-g2356-5",
+     "hard": "kysymyssanat-vaikea-g2356-14",
+     "easy": "kysymyssanat-helppo-g2356-9",
+     "script": {
+      "say": "”Vastaus on annettu, mutta kysymys on hukassa. Katso, mitkä sanat on korostettu, ja tee kysymys juuri niistä.”",
+      "first": "Kirjoita taululle vastaus: ”Bussi lähtee kello neljä.” Kysy, mitä lapsi oli kysynyt. Mikä muuttuu, jos kysytään, mikä lähtee kello neljä? Tehkää arkin ensimmäinen kysymys yhdessä.",
+      "stuck": "Oppilas peittää korostetut sanat sormella ja sanoo tilalle kuka, mitä, missä tai milloin. Sitten hän siirtää kysymyssanan alkuun ja lisää kysymysmerkin."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Rantakadulla",
+     "instruction": "Jäljennä pisteviivat huolellisesti, myös pienet yksityiskohdat.",
+     "core": "jaljenna-kuvat-g1429-11",
+     "hard": "jaljenna-kuvat-vaikea-g1429-12",
+     "easy": "jaljenna-kuvat-helppo-g1429-2",
+     "script": {
+      "say": "”Piirrä kuva pisteviivoja pitkin. Tee ensin isot muodot ja vasta sitten pienet yksityiskohdat.”",
+      "first": "Lue kuvan nimi ja kysykää yhdessä, mitä kaikkea kuvassa tapahtuu. Näytä, että paperia saa kääntää, jotta käsi ei peitä viivaa.",
+      "stuck": "Oppilas valitsee kuvasta yhden ison esineen ja tekee sen valmiiksi. Muut kohdat tulevat vuorollaan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-28",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 28",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 28",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "title": "Sanojen voimakkuus: heikoimmasta voimakkaimpaan",
+     "instruction": "Lue rivin kolme sanaa ja kirjoita ruutuihin 1, 2 ja 3 heikoimmasta sanasta voimakkaimpaan.",
+     "core": "synonyymit-g1396-3",
+     "hard": "synonyymit-vaikea-g1396-12",
+     "easy": "synonyymit-helppo-g1396-7",
+     "script": {
+      "say": "”Rivin kolme sanaa kertovat samasta asiasta, mutta yksi kertoo eniten. Aloita heikoimmasta ja kirjoita sanat voimakkuuden mukaan.”",
+      "first": "Sano vuorotellen sanat isohko, iso ja valtava, ja anna luokan näyttää käsillä, kuinka suurta kukin tarkoittaa. Tehkää samoin arkin ensimmäiselle riville, vaikkapa ilmeillä.",
+      "stuck": "Etsikää rivin voimakkain sana ensin. Kysy: ”Minkä sanan säästäisit siihen, kun tunne tai asia on kaikkein suurin?” Se menee viimeiseen ruutuun, ja kahden jäljellä olevan järjestys on helpompi päättää."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:research-questions-and-sources",
+     "type": "G2-925",
+     "title": "Mistä tieto löytyy? Neljä tietolähdettä",
+     "instruction": "Etsi vastaus oikeasta lähteestä.",
+     "core": "luetun-ymmartaminen-g2925-3",
+     "hard": "luetun-ymmartaminen-vaikea-g2925-12",
+     "easy": "luetun-ymmartaminen-helppo-g2925-7",
+     "script": {
+      "say": "”Tieto asuu eri paikoissa. Arkissa on neljä lähdettä samasta aiheesta. Lue ne kaikki ja ota selvää, mikä niistä vastaa mihinkin kysymykseen.”",
+      "first": "Kysy: ”Mistä saat tietää, milloin uimahalli aukeaa? Mistä, mitä siili syö?” Lue arkin neljä lähdettä ääneen, ja luokka näyttää sormilla, missä lähteessä ensimmäinen vastaus on.",
+      "stuck": "Oppilas etsii kysymyksestä tärkeimmän sanan ja katsoo, missä lähteessä puhutaan samasta asiasta. Lähteessä voi olla eri sana kuin kysymyksessä."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:expansion-test",
+     "type": "G2-892",
+     "title": "Laajenna virkettä: missä, milloin, miten?",
+     "instruction": "Tee virkkeestä tarkempi. Aloita ajalla.",
+     "core": "kysymyssanat-g2892-4",
+     "hard": "kysymyssanat-vaikea-g2892-13",
+     "easy": "kysymyssanat-helppo-g2892-8",
+     "script": {
+      "say": "”Lyhyestä virkkeestä tulee tarkka, kun kerrot, milloin, missä ja miten. Tänään rakennat pitkän virkkeen pala palalta.”",
+      "first": "Kirjoita taululle Poro juoksee. Kysy vuorotellen milloin, missä ja miten, ja kirjoita oppilaiden vastaukset samaan virkkeeseen. Lue lopuksi koko virke ääneen.",
+      "stuck": "Oppilas asettaa kolme sormea pöydälle: milloin, missä, miten. Hän sanoo jokaiselle sormelle yhden sanan ja vasta sitten kirjoittaa virkkeen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "title": "Lue ja väritä: vain oikea määrä",
+     "instruction": "Kuvia on liikaa. Lue luku ja väritä vain niin monta kuvaa kuin luku kertoo.",
+     "core": "lue-ja-varita-maatila-mv-g1411",
+     "hard": "lue-ja-varita-vaikea-ajoneuvot-mv-g1411",
+     "easy": "lue-ja-varita-helppo-esineet-mv-g1411",
+     "script": {
+      "say": "”Varo: kuvia on enemmän kuin tarvitset! Lue lauseen luku ja väritä vain niin monta.”",
+      "first": "Lue ensimmäinen lause ja laskekaa ruudun kuvat. ”Montako kuvaa on? Montako väritetään?” Oppilas saa itse valita, mitkä kuvat hän värittää.",
+      "stuck": "Oppilas kirjoittaa luvun lauseen viereen ja panee pisteen niin moneen kuvaan. Vasta sitten hän värittää."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-29",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 29",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 29",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:copy-correctly",
+     "type": "G2-642",
+     "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita",
+     "instruction": "Lue, muista, peitä ja kirjoita.",
+     "core": "sananrakennus-g2642-3",
+     "hard": "sananrakennus-vaikea-g2642-11",
+     "easy": "sananrakennus-helppo-g2642-7",
+     "script": {
+      "say": "”Jäljentäminen on tarkan silmän työtä. Lue, muista, peitä, kirjoita – ja tarkista lopuksi kirjain kirjaimelta.”",
+      "first": "Kirjoita taululle lyhyt virke, anna luokan katsoa sitä viisi sekuntia ja peitä se. Kaikki kirjoittavat. Paljasta virke ja verratkaa. Ympyröikää sitten arkin ensimmäinen oikea rivi yhdessä.",
+      "stuck": "Oppilas jakaa mallin osiin ja painaa mieleen kaksi sanaa kerrallaan. Tarkistaessa hän osoittaa mallia yhdellä sormella ja omaa tekstiä toisella."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:draft-facts-closing",
+     "type": "G2-739",
+     "title": "Kirjoita tietoteksti eläimestä",
+     "instruction": "Kirjoita teksti väliotsikoiden alle.",
+     "core": "elainkortit-g2739-3",
+     "hard": "elainkortit-vaikea-g2739-12",
+     "easy": "elainkortit-helppo-g2739-7",
+     "script": {
+      "say": "”Tietoteksti kertoo, miten asiat ovat. Väliotsikko kertoo, mistä kohta puhuu. Tänään sopivat yhteen väliotsikot ja virkkeet.”",
+      "first": "Kirjoita taululle väliotsikot Ruoka ja Koti. Sano: ”Orava syö käpyjen siemeniä.” Kumman alle virke kuuluu? Lue sitten arkin ohjeet ääneen, tehtävä kerrallaan.",
+      "stuck": "Kysy: ”Mistä virke kertoo: miltä eläin näyttää, mitä se syö vai missä se asuu?” Oppilas etsii väliotsikon, joka tarkoittaa samaa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714",
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "instruction": "Vastaa ja näytä, mistä löysit vastauksen.",
+     "core": "luetun-ymmartaminen-g2714-5",
+     "hard": "luetun-ymmartaminen-vaikea-g2714-14",
+     "easy": "luetun-ymmartaminen-helppo-g2714-10",
+     "script": {
+      "say": "”Joskus vastaus lukee tekstissä. Joskus tekstissä on vain vihje, ja sinä päättelet loput. Lue teksti kaksi kertaa ennen kuin vastaat.”",
+      "first": "Lue teksti luokalle ääneen, kun oppilaat seuraavat omasta arkistaan. Sitten he lukevat sen itse. Kysy ensimmäisestä kysymyksestä: ”Voitko näyttää vastauksen sormella?”",
+      "stuck": "Pyydä oppilasta näyttämään rivi, josta vihje löytyy. Kysy: ”Mitä sinä tekisit samassa paikassa? Miltä sinusta tuntuisi?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "title": "Aakkosjärjestys",
+     "instruction": "Käytä aakkosjanaa apuna. Numeroi kuvien sanat 1–6 aakkosjärjestykseen ja kirjoita ne sitten järjestyksessä viivoille.",
+     "core": "aakkosjarjestys-ruoka-mv-2-g1245-4",
+     "hard": "aakkosjarjestys-vaikea-koti-mv-g1245-2",
+     "easy": "aakkosjarjestys-helppo-vaatteet-mv-g1245-2",
+     "script": {
+      "say": "”Laitetaan sanat samaan järjestykseen kuin sanakirjassa. Etsi jokaisen sanan ensimmäinen kirjain aakkosista ja numeroi kuvat.”",
+      "first": "Lukekaa aakkoset yhdessä ääneen. Nimetkää arkin kuvat ja sanokaa jokaisesta alkukirjain. ”Mikä niistä tulee aakkosissa ensimmäisenä vastaan?”",
+      "stuck": "Oppilas ympyröi alkukirjaimet aakkosnauhasta. Sitten hän kulkee nauhaa vasemmalta oikealle ja antaa numeron aina, kun hän tulee ympyrän kohdalle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-30",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 30",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 30",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-283",
+     "title": "Järjestä virke ilman vihjeitä",
+     "instruction": "Ei vihjeitä. Järjestä sanat järkeväksi virkkeeksi.",
+     "core": "lauseen-rakentaminen-elaimet-g1283",
+     "hard": "lauseen-rakentaminen-vaikea-hedelmat-mv-g1283",
+     "easy": "lauseen-rakentaminen-helppo-hedelmat-g1283",
+     "script": {
+      "say": "”Sanat ovat menneet sekaisin. Järjestä ne virkkeeksi, joka kuulostaa järkevältä. Muista iso alkukirjain ja piste.”",
+      "first": "Kirjoita taululle kolme sanaa: lukee, kirjaa, Oskari. Järjestäkää ne yhdessä ja lukekaa virke ääneen. Kysy: ”Kuka tekee? Mitä hän tekee?”",
+      "stuck": "Oppilas kirjoittaa sanat pienille lapuille ja siirtelee niitä pöydällä. Hän aloittaa sanasta, joka kertoo, kuka tekee. Jos virke on järkevä eri järjestyksessä kuin sinulla, sekin käy."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:friendly-letter",
+     "type": "G2-673",
+     "title": "Kirje ja kirjekuori",
+     "instruction": "Kirjoita kirje ja osoite kuoreen.",
+     "core": "kirjoita-kuvan-sana-g2673-3",
+     "hard": "kirjoita-kuvan-sana-vaikea-g2673-12",
+     "easy": "kirjoita-kuvan-sana-helppo-g2673-7",
+     "script": {
+      "say": "”Kirjeessä on viisi osaa: tervehdys, asia, kysymys tai toive, lopputervehdys ja nimi. Tänään kirjoitat kaikki viisi ja lisäksi kuoren.”",
+      "first": "Kirjoita taululle Hei Aino! ja Terveisin. Luokka ehdottaa, mitä väliin voisi tulla. Lukekaa arkin kirjeen osat ja numeroikaa ensimmäinen yhdessä.",
+      "stuck": "Kysy: ”Mitä haluaisit kertoa hänelle, jos hän istuisi tässä?” Siitä tulee asia. Osoitteessa on kolme riviä: nimi, katu ja numero, postinumero ja paikka."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ii",
+     "instruction": "Lue lauseet. Ympyröi jokainen ii. Kirjoita ruutuun, montako niitä on lauseessa.",
+     "core": "pitka-vokaali-g2372-6",
+     "easy": "pitka-vokaali-helppo-g2372-11",
+     "script": {
+      "say": "”Lue lauseet ja etsi pitkä vokaali, joka on kirjoitettu arkin yläreunaan. Ympyröi se joka kerta ja kirjoita ruutuun, montako löysit.”",
+      "first": "Kirjoita taululle tuli ja tuuli, vapa ja vapaa. Oppilaat venyttävät käsiään, kun sinä sanot pitkän vokaalin. Lukekaa sitten arkin ensimmäinen lause yhdessä ja laskekaa sormilla.",
+      "stuck": "Oppilas liu’uttaa sormea lauseen alla ja pysähtyy joka vokaaliin. Hän ympyröi heti eikä vasta lauseen lopussa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "title": "Lue ja väritä: vain oikea määrä",
+     "instruction": "Kuvia on liikaa. Lue luku ja väritä vain niin monta kuvaa kuin luku kertoo.",
+     "core": "lue-ja-varita-elaintarhan-elaimet-mv-g1411-2",
+     "hard": "lue-ja-varita-vaikea-esineet-mv-g1411-2",
+     "easy": "lue-ja-varita-helppo-tyokalut-mv-g1411-2",
+     "script": {
+      "say": "”Varo: kuvia on enemmän kuin tarvitset! Lue lauseen luku ja väritä vain niin monta.”",
+      "first": "Lue ensimmäinen lause ja laskekaa ruudun kuvat. ”Montako kuvaa on? Montako väritetään?” Oppilas saa itse valita, mitkä kuvat hän värittää.",
+      "stuck": "Oppilas kirjoittaa luvun lauseen viereen ja panee pisteen niin moneen kuvaan. Vasta sitten hän värittää."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-31",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 31",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 31",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725",
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "instruction": "Kirjoita puuttuva merkki ja tee kysymys.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2725-5",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2725-14",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2725-9",
+     "script": {
+      "say": "”Virke voi kertoa, kysyä tai huudahtaa. Lue virke ääneen niin kuin sanoisit sen oikeasti. Silloin kuulet, mikä merkki loppuun tulee.”",
+      "first": "Sano sama asia kolmella tavalla: Se on valmis. Onko se valmis? Se on valmis! Oppilaat piirtävät ilmaan pisteen, kysymysmerkin tai huutomerkin. Tehkää arkin kaksi ensimmäistä yhdessä.",
+      "stuck": "Kysy: ”Odottaako virke vastausta?” Jos odottaa, merkki on kysymysmerkki. Kysymykseen pääsee, kun teon kertova sana tulee ensin ja saa päätteen -ko tai -kö."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729",
+     "title": "Puhekieli ja kirjakieli: mä oon, minä olen",
+     "instruction": "Kirjoita puhe kirjakielellä.",
+     "core": "lauseen-rakentaminen-g2729-3",
+     "hard": "lauseen-rakentaminen-vaikea-g2729-12",
+     "easy": "lauseen-rakentaminen-helppo-g2729-7",
+     "script": {
+      "say": "”Puhumme eri tavalla kuin kirjoitamme, ja kumpikin on oikein omassa paikassaan. Tänään muutetaan puhetta kirjakieleksi.”",
+      "first": "Sano: ”Mä meen kotiin.” Kysy, miten se kirjoitettaisiin kirjaan. Kirjoita vastaus taululle: Minä menen kotiin. Lukekaa arkin ensimmäiset puheet ääneen.",
+      "stuck": "Pyydä oppilasta sanomaan asia niin kuin uutistenlukija sanoisi sen. Hänen oma puhetapansa ei ole väärä, eikä sitä korjata."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "title": "Jaa yhdyssana osiin",
+     "instruction": "Koko sana on kirjoitettu kuvan viereen kirjain kirjaimelta. Piirrä yksi viiva siihen kohtaan, josta toinen sana alkaa.",
+     "core": "yhdyssanat-g2330-4",
+     "hard": "yhdyssanat-vaikea-g2330-10",
+     "script": {
+      "say": "”Jokaisessa sanassa on kaksi sanaa kiinni toisissaan. Piirrä yksi viiva siihen, mistä toinen sana alkaa.”",
+      "first": "Kirjoita taululle välitunti ilman väliä ja kysy, mitkä kaksi sanaa siinä ovat. Joku tulee piirtämään viivan. Sana jaetaan vain kahteen osaan, ei tavuihin.",
+      "stuck": "Oppilas peittää sanan paperilla ja paljastaa kirjaimia yksi kerrallaan. Kun esiin tulee kokonainen sana, hän pysähtyy ja katsoo, onko loppukin sana."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "title": "Aakkosjärjestys",
+     "instruction": "Käytä aakkosjanaa apuna. Numeroi kuvien sanat 1–6 aakkosjärjestykseen ja kirjoita ne sitten järjestyksessä viivoille.",
+     "core": "aakkosjarjestys-ruokakaupassa-g1245-5",
+     "hard": "aakkosjarjestys-vaikea-kodin-ymparilla-g1245-3",
+     "easy": "aakkosjarjestys-helppo-musiikki-g1245-3",
+     "script": {
+      "say": "”Laitetaan sanat samaan järjestykseen kuin sanakirjassa. Etsi jokaisen sanan ensimmäinen kirjain aakkosista ja numeroi kuvat.”",
+      "first": "Lukekaa aakkoset yhdessä ääneen. Nimetkää arkin kuvat ja sanokaa jokaisesta alkukirjain. ”Mikä niistä tulee aakkosissa ensimmäisenä vastaan?”",
+      "stuck": "Oppilas ympyröi alkukirjaimet aakkosnauhasta. Sitten hän kulkee nauhaa vasemmalta oikealle ja antaa numeron aina, kun hän tulee ympyrän kohdalle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-32",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 32",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 32",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726",
+     "title": "Omar, Musti ja Tampere: nimet isolla",
+     "instruction": "Kirjoita nimet isolla ja muut sanat pienellä.",
+     "core": "iso-alkukirjain-ja-valimerkit-g2726-5",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-g2726-14",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-g2726-9",
+     "script": {
+      "say": "”Kaikki sanat on nyt kirjoitettu isoilla kirjaimilla. Sinä päätät, mitkä ovat nimiä. Vain nimi saa ison alkukirjaimen, muut sanat alkavat pienellä.”",
+      "first": "Pyydä yksi ihmisen nimi, yksi paikan nimi ja yksi lemmikin nimi luokalta ja kirjoita ne taululle. Kirjoita viereen poika, kaupunki ja koira. ”Miksi nämä alkavat pienellä?”",
+      "stuck": "Kysy: ”Onko tämä jonkun oma nimi vai kutsutaanko näin kaikkia samanlaisia?” Poikia on monta, mutta Leevi on yhden pojan oma nimi."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:fair-copy",
+     "type": "G2-919",
+     "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti",
+     "instruction": "Kirjoita korjattu teksti puhtaaksi.",
+     "core": "kirjoita-kuvan-sana-g2919-2",
+     "hard": "kirjoita-kuvan-sana-vaikea-g2919-12",
+     "easy": "kirjoita-kuvan-sana-helppo-g2919-7",
+     "script": {
+      "say": "”Puhtaaksi kirjoitettu teksti on oikein kirjoitettu ja helppo lukea. Kirjoita rauhassa: tänään ei ole kiire.”",
+      "first": "Lue arkin teksti ääneen. Kysy, mitä siinä on korjattu tai mikä pitää korjata. Muistuta kolmesta asiasta: otsikko omalle riville, sanojen väliin tyhjää, kirjaimet viivalle.",
+      "stuck": "Oppilas lukee kaksi sanaa, sanoo ne hiljaa ja kirjoittaa ne vasta sitten. Yksi virhe ei pilaa sivua: sen saa pyyhkiä pois tai vetää siististi yli."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001",
+     "title": "Yhteen vai erikseen: isoäiti vai iso äiti",
+     "instruction": "Kumpi sopii: yksi sana vai kaksi?",
+     "core": "oikeinkirjoitus-g2001-4",
+     "hard": "oikeinkirjoitus-vaikea-g2001-13",
+     "easy": "oikeinkirjoitus-helppo-g2001-8",
+     "script": {
+      "say": "”Kissankello ja kissan kello ovat aivan eri asioita. Mieti, mitä sanat tarkoittavat, ja päätä sitten: yhteen vai erikseen?”",
+      "first": "Piirrä taululle isoisä ja iso isä. ”Kumpi on isän tai äidin isä?” Lue arkin ensimmäinen kohta ääneen ja ratkaiskaa se yhdessä.",
+      "stuck": "Oppilas selittää sanan omin sanoin tai piirtää sen nopeasti. Merkitys ratkaisee, ja paino auttaa: yhdessä sanassa on yksi vahva kohta, kahdessa sanassa kaksi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411",
+     "title": "Lue ja väritä: vain oikea määrä",
+     "instruction": "Kuvia on liikaa. Lue luku ja väritä vain niin monta kuvaa kuin luku kertoo.",
+     "core": "lue-ja-varita-kotitalous-mv-g1411-3",
+     "hard": "lue-ja-varita-vaikea-elaimet-mv-g1411-3",
+     "easy": "lue-ja-varita-helppo-jalkiruoka-m-v-g1411-3",
+     "script": {
+      "say": "”Varo: kuvia on enemmän kuin tarvitset! Lue lauseen luku ja väritä vain niin monta.”",
+      "first": "Lue ensimmäinen lause ja laskekaa ruudun kuvat. ”Montako kuvaa on? Montako väritetään?” Oppilas saa itse valita, mitkä kuvat hän värittää.",
+      "stuck": "Oppilas kirjoittaa luvun lauseen viereen ja panee pisteen niin moneen kuvaan. Vasta sitten hän värittää."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-33",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 33",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 33",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704",
+     "title": "M, n, r ja s: yksi vai kaksi?",
+     "instruction": "Kirjoita, mitä sanasta puuttuu.",
+     "core": "oikeinkirjoitus-g2704-3",
+     "hard": "oikeinkirjoitus-vaikea-g2704-12",
+     "easy": "oikeinkirjoitus-helppo-g2704-7",
+     "script": {
+      "say": "”Tänään kuunnellaan äänteitä m, n, r ja s. Kun äänne kestää pitkään, sille kirjoitetaan kaksi kirjainta.”",
+      "first": "Sano sanat varas ja varras. Oppilaat venyttävät käsiään, kun he kuulevat pitkän äänteen. Tehkää arkin ensimmäinen sana yhdessä.",
+      "stuck": "Oppilas pitää kättä leuan alla ja sanoo sanan hitaasti. ”Pysähtyykö puhe siihen kohtaan?” Sitten hän kirjoittaa sanan tavuina."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729",
+     "title": "Puhekieli ja kirjakieli: mä oon, minä olen",
+     "instruction": "Kirjoita puhe kirjakielellä.",
+     "core": "lauseen-rakentaminen-g2729-4",
+     "hard": "lauseen-rakentaminen-vaikea-g2729-13",
+     "easy": "lauseen-rakentaminen-helppo-g2729-8",
+     "script": {
+      "say": "”Puhumme eri tavalla kuin kirjoitamme, ja kumpikin on oikein omassa paikassaan. Tänään muutetaan puhetta kirjakieleksi.”",
+      "first": "Sano: ”Mä meen kotiin.” Kysy, miten se kirjoitettaisiin kirjaan. Kirjoita vastaus taululle: Minä menen kotiin. Lukekaa arkin ensimmäiset puheet ääneen.",
+      "stuck": "Pyydä oppilasta sanomaan asia niin kuin uutistenlukija sanoisi sen. Hänen oma puhetapansa ei ole väärä, eikä sitä korjata."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "title": "Kirjoita kuvasta",
+     "instruction": "Katso kuvaa. Kirjoita, mitä kuvassa näkyy ja tapahtuu. Käytä sanapankin sanoja apuna.",
+     "core": "kuvasta-kirjoittaminen-lentavat-asiat-g2278-106",
+     "hard": "kuvasta-kirjoittaminen-vaikea-asusteet-g2278-205",
+     "easy": "kuvasta-kirjoittaminen-helppo-asusteet-g2278-8",
+     "script": {
+      "say": "”Katso kuvaa ensin minuutti hiljaa. Kirjoita sitten, mitä siinä on ja mitä siinä tapahtuu. Voit myös keksiä, mitä tapahtuu seuraavaksi.”",
+      "first": "Pyydä kolmea oppilasta sanomaan yksi virke kuvasta. Kirjoita yksi niistä taululle malliksi. Lukekaa sanapankin sanat yhdessä. Kaikkia sanoja ei tarvitse käyttää, ja niitä saa taivuttaa.",
+      "stuck": "Kysy: ”Kuka siinä on? Missä? Mitä hän tekee?” Oppilas sanoo vastauksen ääneen ja kirjoittaa juuri sen, minkä sanoi."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245",
+     "title": "Aakkosjärjestys",
+     "instruction": "Käytä aakkosjanaa apuna. Numeroi kuvien sanat 1–6 aakkosjärjestykseen ja kirjoita ne sitten järjestyksessä viivoille.",
+     "core": "aakkosjarjestys-keittio-mv-g1245-6",
+     "hard": "aakkosjarjestys-vaikea-urheilu-mv-g1245-4",
+     "easy": "aakkosjarjestys-helppo-ranta-mv-g1245-4",
+     "script": {
+      "say": "”Laitetaan sanat samaan järjestykseen kuin sanakirjassa. Etsi jokaisen sanan ensimmäinen kirjain aakkosista ja numeroi kuvat.”",
+      "first": "Lukekaa aakkoset yhdessä ääneen. Nimetkää arkin kuvat ja sanokaa jokaisesta alkukirjain. ”Mikä niistä tulee aakkosissa ensimmäisenä vastaan?”",
+      "stuck": "Oppilas ympyröi alkukirjaimet aakkosnauhasta. Sitten hän kulkee nauhaa vasemmalta oikealle ja antaa numeron aina, kun hän tulee ympyrän kohdalle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-34",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 34",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 34",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "title": "Synonyymiparit: yhdistä samaa tarkoittavat sanat",
+     "instruction": "Yhdistä viivalla jokainen vasemman puolen sana siihen oikean puolen sanaan, joka tarkoittaa samaa.",
+     "core": "synonyymit-g2373-3",
+     "hard": "synonyymit-vaikea-g2373-14",
+     "easy": "synonyymit-helppo-g2373-9",
+     "script": {
+      "say": "”Eri sanat voivat tarkoittaa melkein samaa. Yhdistä jokainen vasemman puolen sana siihen oikean puolen sanaan, joka voisi tulla sen tilalle.”",
+      "first": "Sano: ”Pallo on suuri.” Mitä muuta voi sanoa kuin suuri? Lukekaa arkin molemmat puolet ääneen ja yhdistäkää yksi pari yhdessä. Vetäkää viiva hyvin kevyesti, jotta sen voi vielä muuttaa.",
+      "stuck": "Oppilas tekee sanasta lyhyen virkkeen ja vaihtaa sanan toiseen. Jos virke tarkoittaa yhä samaa, pari on löytynyt. Varmat parit tehdään ensin."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:fair-copy",
+     "type": "G2-919",
+     "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti",
+     "instruction": "Kirjoita korjattu teksti puhtaaksi.",
+     "core": "kirjoita-kuvan-sana-g2919-5",
+     "hard": "kirjoita-kuvan-sana-vaikea-g2919-14",
+     "easy": "kirjoita-kuvan-sana-helppo-g2919-9",
+     "script": {
+      "say": "”Puhtaaksi kirjoitettu teksti on oikein kirjoitettu ja helppo lukea. Kirjoita rauhassa: tänään ei ole kiire.”",
+      "first": "Lue arkin teksti ääneen. Kysy, mitä siinä on korjattu tai mikä pitää korjata. Muistuta kolmesta asiasta: otsikko omalle riville, sanojen väliin tyhjää, kirjaimet viivalle.",
+      "stuck": "Oppilas lukee kaksi sanaa, sanoo ne hiljaa ja kirjoittaa ne vasta sitten. Yksi virhe ei pilaa sivua: sen saa pyyhkiä pois tai vetää siististi yli."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G1-504",
+     "title": "Lue teksti ja vastaa virkkeellä",
+     "instruction": "Mikä virke kertoo sen?",
+     "core": "luetun-ymmartaminen-g1504-3",
+     "hard": "luetun-ymmartaminen-vaikea-g1504-13",
+     "easy": "luetun-ymmartaminen-helppo-g1504-8",
+     "script": {
+      "say": "”Lue lyhyt teksti rauhassa. Etsi vastaukset tekstistä ja vastaa niin kuin ohjeessa pyydetään.”",
+      "first": "Lue otsikko ja kysy: ”Mistä tämä voisi kertoa?” Oppilaat lukevat tekstin ensin itse. Lukekaa se sitten yhdessä ääneen, virke kerrallaan. Etsikää ensimmäinen vastaus yhdessä.",
+      "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä saman sanan. Vastaus on usein sen lähellä. Jos sitä ei lue tekstissä, kysy: ”Mistä voit päätellä sen?”"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "title": "Lue ja piirrä",
+     "instruction": "Lue jokainen virke tarkasti. Piirrä sitten laatikkoon juuri se, mitä virkkeessä sanotaan.",
+     "core": "lue-ja-tee-ajoneuvot-g1342",
+     "hard": "lue-ja-tee-vaikea-kevat-g1342",
+     "easy": "lue-ja-tee-helppo-aamiainen-g1342",
+     "script": {
+      "say": "”Tällä arkilla piirretään se, mitä luetaan. Lue virke kaksi kertaa. Montako? Millaisia? Missä?”",
+      "first": "Lue ensimmäinen virke ääneen ja piirrä taululle nopea malli. Tikku-ukkotyyli riittää: tärkeää on, että määrä ja paikka ovat oikein.",
+      "stuck": "Oppilas alleviivaa virkkeestä luvun ja sanan, joka kertoo paikan. Hän piirtää yhden asian kerrallaan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-35",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 35",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 35",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "title": "Etsi kantasana",
+     "instruction": "Ympyröi osa, joka on kaikissa kolmessa sanassa. Kirjoita kantasana tyhjään kiveen.",
+     "core": "kantasana-ja-johdokset-g2375-3",
+     "hard": "kantasana-ja-johdokset-vaikea-g2375-14",
+     "easy": "kantasana-ja-johdokset-helppo-g2375-9",
+     "script": {
+      "say": "”Jokaisessa ryhmässä on kolme sukulaista allekkain. Etsi se osa, joka on niissä kaikissa sama. Siitä löytyy kantasana.”",
+      "first": "Kirjoita taululle leikkiä, leikkisä ja leikkikenttä allekkain. Ympyröikää yhteinen osa ja sanokaa, mitä kaikki tarkoittavat: jotakin, mikä liittyy leikkiin. Katsokaa arkin valmis esimerkki.",
+      "stuck": "Oppilas vie sormen kolmen sanan alle yhtä aikaa ja lukee niitä kirjain kerrallaan. Kohta, jossa sanat eroavat, on kantasanan loppu."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:fairy-tale-features",
+     "type": "G2-666",
+     "title": "Olipa kerran: mistä tunnistan sadun?",
+     "instruction": "Alleviivaa tuntomerkit. Onko virke sadusta?",
+     "core": "luetun-ymmartaminen-g2666-4",
+     "hard": "luetun-ymmartaminen-vaikea-g2666-13",
+     "easy": "luetun-ymmartaminen-helppo-g2666-8",
+     "script": {
+      "say": "”Luemme sadun. Ole tarkkana: mistä huomaat, että tämä on satu eikä uutinen? Alleviivaa ne kohdat.”",
+      "first": "Lue satu ääneen ja pyydä luokkaa nostamaan peukalo, kun jokin voi tapahtua vain sadussa. Kirjoita taululle kolme tuntomerkkiä: sadun alku, taika tai puhuva eläin, luku kolme. Kaikissa saduissa ei ole niitä kaikkia.",
+      "stuck": "Oppilas lukee yhden virkkeen kerrallaan ja kysyy: ”Voisiko tämä tapahtua meidän koulussa?” Jos ei voisi, kohta alleviivataan."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "title": "Kuvasarja tarinan kirjoittamiseen aloitussanoilla",
+     "instruction": "Kirjoita kunkin kuvan viereisille viivoille, mitä kuvassa tapahtuu, ja aloita ensimmäisellä viivalla olevalla sanalla.",
+     "core": "kuvasarjat-g2378-4",
+     "hard": "kuvasarjat-vaikea-g2378-14",
+     "easy": "kuvasarjat-helppo-g2378-9",
+     "script": {
+      "say": "”Kuvat kertovat tarinan järjestyksessä. Jokaisen kuvan viereen on kirjoitettu ensimmäinen sana. Sinä jatkat siitä virkkeen.”",
+      "first": "Katsokaa kuvat läpi puhuen, ennen kuin kukaan kirjoittaa: mitä tapahtui ensin, mikä muuttui? Kirjoita taululle yksi malli, joka alkaa sanalla Ensin ja päättyy pisteeseen.",
+      "stuck": "Oppilas osoittaa kuvaa ja kertoo sen sinulle yhdellä virkkeellä. Hän kirjoittaa juuri sen, mitä sanoi. Arkin sanat auttavat kirjoittamisessa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "title": "Aakkosjärjestys: numeroi ja kirjoita",
+     "instruction": "Numeroi kortit ja kirjoita sanat viivoille.",
+     "core": "aakkosjarjestys-tyokalut-mv-g1263-2",
+     "hard": "aakkosjarjestys-vaikea-vaatteet-mv-g1263-2",
+     "easy": "aakkosjarjestys-helppo-kotitalous-mv-g1263-2",
+     "script": {
+      "say": "”Neljä korttia on sekaisin. Numeroi ne aakkosjärjestykseen ja kirjoita sanat viivoille samassa järjestyksessä.”",
+      "first": "Kutsu neljä oppilasta eteen. Luokka järjestää heidät etunimen mukaan aakkosjärjestykseen. Jos kaksi nimeä alkaa samalla kirjaimella, katsotaan toista kirjainta. Sama tehdään nyt korteilla.",
+      "stuck": "Muistuta, että å, ä ja ö ovat aakkosten lopussa. Oppilas etsii ensin vain sen kortin, joka tulee aakkosissa ensimmäisenä."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-36",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 36",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 36",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282",
+     "title": "Korjaa virke: lopetusmerkki",
+     "instruction": "Korjaa alkukirjaimet ja nimet. Valitse lopetusmerkki.",
+     "core": "iso-alkukirjain-ja-valimerkit-matkailu-ja-loma-mv-g2282-2",
+     "hard": "iso-alkukirjain-ja-valimerkit-vaikea-elaimet-mv-2-g2282-2",
+     "easy": "iso-alkukirjain-ja-valimerkit-helppo-lelut-mv-g2282-2",
+     "script": {
+      "say": "”Olet tänään opettaja, joka korjaa virkkeitä. Etsi, mistä iso kirjain puuttuu, ja päätä, mikä merkki tulee loppuun.”",
+      "first": "Kirjoita taululle ”missä leena on” ja korjatkaa se yhdessä. Luokka etsii kolme korjattavaa: alku, nimi ja loppu. Lue sitten arkin ohje.",
+      "stuck": "Oppilas tarkistaa yhden asian kerrallaan: ensin alkukirjaimet, sitten nimet, lopuksi merkin. Sanat kuka, missä ja miksi auttavat huomaamaan kysymyksen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:syllable-rules",
+     "type": "G2-003",
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "instruction": "Käytä kahta sääntöä ja laske tavut.",
+     "core": "tavutus-g2003-5",
+     "hard": "tavutus-vaikea-g2003-14",
+     "easy": "tavutus-helppo-g2003-9",
+     "script": {
+      "say": "”Lue sääntö arkin yläreunasta. Taputa sana ja piirrä viiva sinne, missä uusi tavu alkaa.”",
+      "first": "Taputtakaa sanat koulu ja lukea. Kirjoita ne taululle ja piirrä viivat: kou-lu, lu-ke-a. Kysy, millä kirjaimella toinen tavu alkaa. Jätä sanat näkyviin.",
+      "stuck": "Oppilas etsii sanasta ensin vokaalit ja katsoo sitten, mikä konsonantti on juuri ennen vokaalia. Siitä tavu alkaa. Vaikean sanan saa taputtaa kaverin kanssa."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:poem-parts",
+     "type": "G2-674",
+     "title": "Runo, säe, säkeistö ja riimi",
+     "instruction": "Etsi runosta sanat, jotka rimmaavat.",
+     "core": "riimisanat-g2674-4",
+     "hard": "riimisanat-vaikea-g2674-13",
+     "easy": "riimisanat-helppo-g2674-8",
+     "script": {
+      "say": "”Runossa rivi on säe, ja säkeet muodostavat säkeistön. Kun kaksi sanaa loppuu samalla tavalla, ne rimmaavat.”",
+      "first": "Lue runo kerran rauhassa. Lue se uudelleen ja jätä säkeen viimeinen sana sanomatta: luokka täydentää. Etsikää ensimmäinen riimipari yhdessä.",
+      "stuck": "Oppilas lukee vain säkeiden viimeiset sanat peräkkäin ja kuuntelee loppuja. Lopun pitää kuulostaa samalta, ei alun."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "title": "Lue ja piirrä",
+     "instruction": "Lue jokainen virke tarkasti. Piirrä sitten laatikkoon juuri se, mitä virkkeessä sanotaan.",
+     "core": "lue-ja-tee-elaimet-g1342-2",
+     "hard": "lue-ja-tee-vaikea-jalkiruoat-ja-makeiset-g1342-2",
+     "easy": "lue-ja-tee-helppo-vihannekset-g1342-2",
+     "script": {
+      "say": "”Tällä arkilla piirretään se, mitä luetaan. Lue virke kaksi kertaa. Montako? Millaisia? Missä?”",
+      "first": "Lue ensimmäinen virke ääneen ja piirrä taululle nopea malli. Tikku-ukkotyyli riittää: tärkeää on, että määrä ja paikka ovat oikein.",
+      "stuck": "Oppilas alleviivaa virkkeestä luvun ja sanan, joka kertoo paikan. Hän piirtää yhden asian kerrallaan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-37",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 37",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 37",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+     "instruction": "Lue sanat ja kirjoita ne oikean nimen alle.",
+     "core": "kuvasanasto-g2651",
+     "hard": "kuvasanasto-vaikea-g2651-12",
+     "easy": "kuvasanasto-helppo-g2651-7",
+     "script": {
+      "say": "”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+      "first": "Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+      "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-344",
+     "title": "Täydennä loru: puuttuva riimisana",
+     "instruction": "Lue lorun kaksi riviä ääneen. Katso kuvaa, kuuntele riimi ja kirjoita puuttuva riimisana viivalle.",
+     "core": "riimisanat-g1344-2",
+     "hard": "riimisanat-vaikea-g1344-13",
+     "easy": "riimisanat-helppo-g1344-8",
+     "script": {
+      "say": "”Lue vihje. Vastaus on kuvassa ja se rimmaa vihjeen sanan kanssa. Kirjoita se.”",
+      "first": "Lue yksi vihje ääneen kahteen kertaan ja etsikää yhdessä sana, joka rimmaa. Nimetkää arkin kuvat.",
+      "stuck": "Oppilas ympyröi vihjeestä sanan, jonka kanssa pitää rimmata, ja sanoo sen jokaisen kuvan nimen vieressä."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768",
+     "title": "Runo soi: riimi, rytmi ja toisto",
+     "instruction": "Etsi riimit ja sanan vahvin tavu.",
+     "core": "luetun-ymmartaminen-g2768-4",
+     "hard": "luetun-ymmartaminen-vaikea-g2768-13",
+     "easy": "luetun-ymmartaminen-helppo-g2768-8",
+     "script": {
+      "say": "”Tätä runoa ei lueta vain silmillä, vaan myös käsillä. Taputa polveen niin, että runo keinuu, ja kuuntele, mikä säe palaa.”",
+      "first": "Lue runo ja anna luokan sanoa toistuva säe yhdessä. Vaihtakaa osia: puolet lukee, puolet toistaa. Sanokaa sitten arkin ensimmäinen sana ja lyökää pöytään siinä tavussa, joka on vahvin.",
+      "stuck": "Huuda sana leikisti pihan toiselle puolelle, niin vahvin tavu paljastuu. Suomen sanassa se on alussa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "title": "Aakkosjärjestys: numeroi ja kirjoita",
+     "instruction": "Numeroi kortit ja kirjoita sanat viivoille.",
+     "core": "aakkosjarjestys-varit-g1263-3",
+     "hard": "aakkosjarjestys-vaikea-sekalaista-g1263-3",
+     "easy": "aakkosjarjestys-helppo-elaimet-g1263-3",
+     "script": {
+      "say": "”Neljä korttia on sekaisin. Numeroi ne aakkosjärjestykseen ja kirjoita sanat viivoille samassa järjestyksessä.”",
+      "first": "Kutsu neljä oppilasta eteen. Luokka järjestää heidät etunimen mukaan aakkosjärjestykseen. Jos kaksi nimeä alkaa samalla kirjaimella, katsotaan toista kirjainta. Sama tehdään nyt korteilla.",
+      "stuck": "Muistuta, että å, ä ja ö ovat aakkosten lopussa. Oppilas etsii ensin vain sen kortin, joka tulee aakkosissa ensimmäisenä."
+     }
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-38",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 38",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 38",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307",
+     "title": "Vastakohdat: kirjoita vastakohta",
+     "instruction": "Lue kortin sana. Etsi sen vastakohta sanapankista ja kirjoita se viivalle.",
+     "core": "vastakohdat-g1307-4",
+     "hard": "vastakohdat-vaikea-g1307-14",
+     "easy": "vastakohdat-helppo-g1307-9",
+     "script": {
+      "say": "”Lue kortin sana ja mieti sen vastakohtaa. Kirjoita vastakohta viivalle.”",
+      "first": "Leikkikää hetki: sinä sanot sanan, luokka vastaa vastakohdalla. Ylös – alas, märkä – kuiva, pitkä – lyhyt. Katsokaa sitten, onko arkissa sanapankki, josta sanoja voi etsiä.",
+      "stuck": "Pane sana virkkeeseen: ”Vesi ei ole syvää, vaan …” Oppilas jatkaa. Jos sanapankki on käytössä, hän vetää yli sanat, jotka hän on jo kirjoittanut."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "title": "Otsikko, kuva ja kuvateksti",
+     "instruction": "Mikä otsikko sopii? Kirjoita myös kuvateksti.",
+     "core": "luetun-ymmartaminen-g1746-3",
+     "hard": "luetun-ymmartaminen-vaikea-g1746-15",
+     "easy": "luetun-ymmartaminen-helppo-g1746-10",
+     "script": {
+      "say": "”Tietokirjan sivulla on otsikko, teksti, kuva ja kuvateksti. Otsikko kertoo, mistä teksti kertoo, ja kuvateksti, mitä kuvassa on.”",
+      "first": "Ota luokasta tietokirja ja etsikää siitä yhdessä otsikko ja kuvateksti. Lue arkin tehtävien ohjeet ääneen.",
+      "stuck": "Kysy: ”Jos kertoisit tästä tekstistä yhdellä tai kahdella sanalla, mitä sanoisit?” Mikä kolmesta otsikosta on lähinnä sitä?"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-monsters",
+     "type": "G2-004",
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "instruction": "Etsi pitkän sanan kolme osaa.",
+     "core": "tavutus-g2004-5",
+     "hard": "tavutus-vaikea-g2004-14",
+     "easy": "tavutus-helppo-g2004-9",
+     "script": {
+      "say": "”Tänään luetaan sanahirviöitä. Pitkä sana ei ole vaikea, kun sen pilkkoo: etsi ensin sanat, jotka piiloutuvat sen sisään.”",
+      "first": "Kirjoita taululle talviloma-aamu ja kissanhoitaja. Oppilaat etsivät sanat, joista ne on tehty. Pilkkokaa arkin ensimmäinen sana yhdessä, ja lue se lopuksi yhteen menoon.",
+      "stuck": "Peitä pitkän sanan loppu paperilla ja siirrä paperia osa kerrallaan. Viimeinen osa kertoo, mikä esine tai paikka on kyseessä."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "title": "Lue ja piirrä",
+     "instruction": "Lue jokainen virke tarkasti. Piirrä sitten laatikkoon juuri se, mitä virkkeessä sanotaan.",
+     "core": "lue-ja-tee-muodot-g1342-3",
+     "hard": "lue-ja-tee-vaikea-keittiovalineet-g1342-4",
+     "easy": "lue-ja-tee-helppo-maatilan-elaimet-g1342-3",
+     "script": {
+      "say": "”Tällä arkilla piirretään se, mitä luetaan. Lue virke kaksi kertaa. Montako? Millaisia? Missä?”",
+      "first": "Lue ensimmäinen virke ääneen ja piirrä taululle nopea malli. Tikku-ukkotyyli riittää: tärkeää on, että määrä ja paikka ovat oikein.",
+      "stuck": "Oppilas alleviivaa virkkeestä luvun ja sanan, joka kertoo paikan. Hän piirtää yhden asian kerrallaan."
      }
     }
    ]

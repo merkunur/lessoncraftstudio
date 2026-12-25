@@ -58,7 +58,7 @@ add('K:segment-phonemes', 'K-330',
   'Oppilas osoittaa ruutuja sormella ja sanoo jokaisen kohdalla yhden äänteen. Vasta sitten hän kirjoittaa.');
 add('1:front-or-back-vowel', 'G1-001',
   '”Tänään tarkkaillaan, kuuluuko sanassa a vai ä, o vai ö, u vai y. Sano sana ensin ääneen ja kirjoita vasta sitten.”',
-  'Sano parit talli – tälli ja suu – syy. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.',
+  'Sano parit talli – tälli ja vaara – väärä. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.',
   'Kirjoita kaksi vokaalia oppilaan eteen. Hän sanoo sanan kummallakin ja kuuntelee, kumpi on oikea sana.');
 add('1:rhyming', 'G1-309',
   '”Rivin ensimmäinen kuva kertoo sanan. Etsi kuva, jonka nimi rimmaa sen kanssa, ja kirjoita sana viivalle.”',
@@ -146,8 +146,8 @@ add('1:read-and-follow', 'G1-409',
   'Oppilas laittaa pienen merkin kuviin, jotka pitää värittää, ja tarkistaa määrän lauseesta. Vasta sitten hän värittää.');
 add('1:question-words', 'G1-353',
   '”Kuka kysyy ihmistä, mitä kysyy asiaa, missä kysyy paikkaa. Lue lause ja ympyröi kysymyssana, jolla korostettua kohtaa kysytään.”',
-  'Kirjoita taululle ”Oona leikkii ulkona.” Alleviivaa ulkona. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.',
-  'Oppilas sanoo lauseen kysymyksenä: ”Missä Oona leikkii?” Jos vastaus on korostettu kohta, kysymyssana on oikea.');
+  'Kirjoita taululle ”Oona laulaa bussissa.” Alleviivaa bussissa. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.',
+  'Oppilas sanoo lauseen kysymyksenä: ”Missä Oona laulaa?” Jos vastaus on korostettu kohta, kysymyssana on oikea.');
 add('1:question-words', 'G1-375',
   '”Lue sanalapun sana. Mihin kysymykseen se vastaa? Kirjoita sana sen kysymyksen laatikkoon.”',
   'Lukekaa laatikoiden kysymyssanat. Sano sanoja, ja luokka huutaa kysymyssanan: Leo – kuka, kivi – mikä, koulussa – missä.',
@@ -257,7 +257,7 @@ add('K:pre-writing-strokes', 'K-430',
   'Etsikää yhdessä kuvasta ympyrä ja jokin muoto, jossa on kulmia. Näytä taululla, miten viiva kulkee kulmaan asti ja pysähtyy siihen.',
   'Oppilas kulkee muodon ensin sormella. Kulmassa kynä pysähtyy ja lähtee sitten uuteen suuntaan.');
 add('1:repeated-reading', 'G1-786',
-  '”Luemme saman tekstin kolme kertaa. Joka kerralla se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”',
+  '”Luemme saman tekstin kolme kertaa. Joka kerta se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”',
   'Lue teksti ensin itse ääneen eläytyen. Toisella kerralla luokka lukee mukana. Kolmannella kerralla parit lukevat toisilleen.',
   'Oppilas lukee yhden virkkeen sinun jälkeesi, sitten saman itse. Kolme virkettä riittää.');
 add('1:story-key-details', 'G1-739',
@@ -301,16 +301,16 @@ add('1:opposites', 'G1-336',
   'Lukekaa kaikki sanat yhdessä. Sano yksi niistä lauseessa ja pyydä luokkaa sanomaan lause päinvastoin.',
   'Oppilas valitsee yhden sanan, sanoo sen lauseessa ja etsii sanan, joka tekee lauseesta päinvastaisen. Käytetyt sanat hän vetää yli.');
 add('1:synonyms', 'G1-395',
-  '”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin iso ja suuri. Etsi kuvaan sopivat kaksi sanaa.”',
-  'Kerää luokalta sanoja, joilla voi sanoa iloinen toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.',
+  '”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin hauska ja mukava. Etsi kuvaan sopivat kaksi sanaa.”',
+  'Kerää luokalta sanoja, joilla voi sanoa hyvä toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.',
   'Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät.');
 add('K:singular-plural', 'K-314',
   '”Yksi sana, monta sanaa: sanat. Kun niitä on monta, sanan loppuun tulee t. Kirjoita monikko viivalle.”',
   'Sano yksi, ja luokka sanoo monta: loma – lomat, melu – melut, tarina – tarinat. Nimetkää arkin kuvat.',
   'Oppilas sanoo ”yksi…” ja ”monta, ne ovat…” ja kuuntelee, mitä sanan loppuun tulee.');
 add('1:words-by-category', 'G2-651',
-  '”Monella asialla voi olla yhteinen nimi: omena ja päärynä ovat hedelmiä. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”',
-  'Sano kissa, hevonen ja kana. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.',
+  '”Monella asialla voi olla yhteinen nimi: ruusu ja tulppaani ovat kukkia. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”',
+  'Sano tammi, koivu ja kuusi. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.',
   'Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon.');
 
 add('K:spot-the-difference', 'K-399',

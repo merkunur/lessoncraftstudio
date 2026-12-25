@@ -162,5 +162,734 @@
     }
    }
   ]
+ },
+ "fi2-ai-lukeminen": {
+  "type": "G2-654",
+  "level": 2,
+  "taskA": "luen:lokki",
+  "taskB": "luen:pipo",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lue teksti ensin hiljaa. Lue se sitten ääneen opettajalle.",
+  "childNote": "Teksti on laatikossa. Aikaa ei oteta, ja saat aloittaa virkkeen alusta.",
+  "teacherNote": "Kuuntele muutama oppilas päivässä, kun muut lukevat lukuparin kanssa. Laske mielessäsi viiteen, ennen kuin autat, ja sano silloin vain sanan ensimmäinen tavu. Kysy lukemisen jälkeen: ”Mitä tapahtui?” Pane muistiinpanosi talteen: jakson lopussa sama oppilas lukee uuden tekstin, ja kuulette yhdessä, mikä on muuttunut.",
+  "points": [
+   {
+    "id": "ymmartaa",
+    "name": "Tietää, mitä luki",
+    "kind": "content",
+    "label": "Ymmärtäminen",
+    "notYet": {
+     "shows": "Oppilas pääsee loppuun mutta ei osaa kertoa tekstistä mitään.",
+     "example": "”Siinä oli sanoja.”"
+    },
+    "nearly": {
+     "shows": "Oppilas muistaa, kenestä teksti kertoo, mutta ei, miten kävi.",
+     "example": "”Joku poika söi.” / ”Pipo oli hukassa.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo omin sanoin, mitä tapahtui ja miten kävi.",
+     "example": "”Lokki vei leivän, vaikka se ei saanut.” / ”Pipo löytyi puusta.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: tavutettu minikirja. Pysähdytään joka sivun jälkeen: kuka ja mitä?",
+     "nearly": "Oppitunti 7, ”Kerro tärkein”: oppilas sanoo tekstistä yhden virkkeen.",
+     "secure": "Oppitunti 6, ”Vastaus on tekstissä tai rivien välissä”: kysy, miksi niin kävi."
+    }
+   },
+   {
+    "id": "ryhmat",
+    "name": "Sanat kulkevat yhdessä",
+    "kind": "conventions",
+    "label": "Sujuvuus",
+    "notYet": {
+     "shows": "Lähes jokainen sana luetaan tavu kerrallaan.",
+     "example": "”E-li-as … söi … lei-pää …”"
+    },
+    "nearly": {
+     "shows": "Tutut sanat luetaan kerralla, ja pitkän sanan kohdalla vauhti pysähtyy.",
+     "example": "”Iso lokki tuli … pöy-dän … vie-reen.”"
+    },
+    "secure": {
+     "shows": "Oppilas lukee muutaman sanan yhteen menoon ja hengittää niiden välissä.",
+     "example": "”Iso lokki / tuli pöydän viereen / ja katsoi häntä.”"
+    },
+    "next": {
+     "notYet": "Tavutettu minikirja, joka tuntuu helpolta, luetaan kolmena päivänä peräkkäin.",
+     "nearly": "Oppitunti 1, ”Lukukaaret”: piirretään kaaret tekstin alle ja luetaan kaari kerrallaan.",
+     "secure": "Oppitunti 9: oppilas lukee kuvallista minikirjaa parille, joka seuraa kuvista."
+    }
+   },
+   {
+    "id": "korjaa",
+    "name": "Huomaa, kun jokin ei sovi",
+    "kind": "conventions",
+    "label": "Tarkkuus",
+    "notYet": {
+     "shows": "Oppilas arvaa sanan alusta ja jatkaa, vaikka virke ei tarkoita mitään.",
+     "example": "”Iso lukko tuli pöydän viereen.”"
+    },
+    "nearly": {
+     "shows": "Oppilas pysähtyy ja katsoo opettajaa, mutta ei lue sanaa uudelleen itse.",
+     "example": "”Lukko … onko se lukko?”"
+    },
+    "secure": {
+     "shows": "Oppilas palaa itse sanan alkuun ja korjaa sen.",
+     "example": "”Iso lukko … eikun lokki tuli …”"
+    },
+    "next": {
+     "notYet": "Pysäytä virkkeen lopussa ja kysy: ”Voiko lukko tulla pöydän viereen?” Lukekaa sana yhdessä kirjain kirjaimelta.",
+     "nearly": "Oppitunti 4, ”Kun sana on vaikea”: harjoitellaan, mitä voi tehdä ennen avun pyytämistä.",
+     "secure": "Oppitunti 8, ”Lukupari”: oppilas opettelee odottamaan ja auttamaan kaveria."
+    }
+   }
+  ]
+ },
+ "fi2-ai-puhe": {
+  "type": "G2-728",
+  "level": 2,
+  "taskA": "kerron:hauska",
+  "taskB": "kerron:onnistui",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Mieti hetki ja kerro. Opettaja ja muutama kaveri kuuntelevat.",
+  "childNote": "Kerro niin, että ne, jotka eivät olleet mukana, ymmärtävät kaiken.",
+  "teacherNote": "Kuuntele kolme tai neljä oppilasta päivässä pienessä ryhmässä. Oppilas saa miettiä hetken ja piirtää tukikuvan. Jos kertominen katkeaa, kysy yksi tehtävän kysymyksistä uudelleen: se on tavallista apua. Tapahtuman ei tarvitse olla suuri, ja oppilas saa valita itse, mitä kertoo. Muun kielen sana kertomuksen keskellä ei haittaa.",
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Kertoo järjestyksessä",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Oppilas sanoo yhden asian eikä jatka, vaikka kysyt lisää.",
+     "example": "”Se oli hauska.”"
+    },
+    "nearly": {
+     "shows": "Tapahtumia on kaksi tai kolme, mutta kuulija joutuu arvaamaan, missä järjestyksessä.",
+     "example": "”Pappa kaatui lumeen. Me oltiin mäessä. Pipo lensi.”"
+    },
+    "secure": {
+     "shows": "Kuulija saa tietää, missä oltiin, mitä ensin tapahtui ja miten kävi.",
+     "example": "”Olimme mäessä. Ensin pappa laski, sitten hän kaatui, ja lopulta löysimme pipon puusta.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3, ”Kerron, mitä tapahtui”: oppilas piirtää kolme pientä kuvaa ja kertoo yhden kuvan kerrallaan.",
+     "nearly": "Oppitunti 3: anna sanat ensin, sitten ja lopuksi korteilla, ja oppilas kertoo uudelleen.",
+     "secure": "Oppitunti 1, ”Ryhmäkeskustelu: jatka ja kysy lisää”: oppilas liittää kertomuksensa siihen, mitä kaveri juuri sanoi."
+    }
+   },
+   {
+    "id": "kuulija",
+    "name": "Ajattelee kuulijaa",
+    "kind": "conventions",
+    "label": "Ilmaisu",
+    "notYet": {
+     "shows": "Kuulija ei tiedä, kenestä puhutaan.",
+     "example": "”Se vei sen, ja sitten ne nauroi.”"
+    },
+    "nearly": {
+     "shows": "Henkilöt mainitaan, mutta osa asioista jää selittämättä.",
+     "example": "”Mikko vei sen pois.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, keitä mukana oli, ja selittää sen, mitä kuulija ei voi tietää.",
+     "example": "”Mikko, serkkuni, vei minun kenkäni piiloon.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3: kaveri kysyy ”Kuka?” aina, kun hän ei ymmärrä.",
+     "nearly": "Oppitunti 3: oppilas kertoo saman asian kaverille, joka ei ole kuullut sitä.",
+     "secure": "Oppitunti 6, ”Kuuntele ja anna palaute”: oppilas huomaa, mitä kaverin kertomuksesta puuttuu."
+    }
+   },
+   {
+    "id": "aani",
+    "name": "Ääni kuuluu",
+    "kind": "conventions",
+    "label": "Ääni",
+    "notYet": {
+     "shows": "Puhe ei kuulu lähimmällekään kuulijalle.",
+     "example": "Puhe jää mutinaksi."
+    },
+    "nearly": {
+     "shows": "Puhe kuuluu alussa, mutta vaimenee tai kiihtyy.",
+     "example": "Viimeiset sanat häviävät."
+    },
+    "secure": {
+     "shows": "Kaikki kuulevat loppuun asti, ja puheessa on taukoja.",
+     "example": "Hän pitää pienen tauon ennen loppua."
+    },
+    "next": {
+     "notYet": "Oppitunti 5, ”Piirrä, mitä sanon”: puhuja ja kuulija istuvat selät vastakkain, ja ohjeen pitää kuulua.",
+     "nearly": "Oppitunti 7, ”Luen minikirjan ryhmälle”: oppilas harjoittelee ääntä valmiilla tekstillä.",
+     "secure": "Oppitunti 2, ”Ryhmän roolit”: oppilas toimii puheenjohtajana."
+    }
+   }
+  ]
+ },
+ "fi2-ai-sadut-runot": {
+  "type": "G2-007",
+  "level": 2,
+  "taskA": "satu:esine",
+  "taskB": "satu:toive",
+  "lines": 6,
+  "instruction": "Kirjoita oma satu. Voit aloittaa sanoilla Olipa kerran.",
+  "teacherNote": "Lue tehtävä ääneen. Oppilas saa ensin piirtää tai kertoa satunsa parille. Älä tavaa sanoja, mutta seinällä olevia sanoja saa käyttää. Jos viivat loppuvat, satu jatkuu paperin toisella puolella. Satu voi tulla myös siitä perinteestä, joka lapselle on tuttu kotoa.",
+  "points": [
+   {
+    "id": "satumainen",
+    "name": "Siinä on satua",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Tekstissä on arkinen asia tai yksi virke.",
+     "example": "”Kissa menee kotiin.”"
+    },
+    "nearly": {
+     "shows": "Yksi sadun tuntomerkki on mukana, mutta se ei vaikuta mihinkään.",
+     "example": "”Olipa kerran kettu. Kettu söi.”"
+    },
+    "secure": {
+     "shows": "Taikaesine, toive tai puhuva eläin muuttaa jotakin.",
+     "example": "”Kettu puhalsi pilliin, ja kaikki puut alkoivat tanssia.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Olipa kerran: mistä tunnistan sadun?”: etsitään yhdessä kolme sadun tuntomerkkiä.",
+     "nearly": "Oppitunti 5, ”Kirjoitan oman sadun”: kysy ”Mitä esine osaa tehdä?”",
+     "secure": "Oppitunti 5: oppilas lisää vuorosanan."
+    }
+   },
+   {
+    "id": "loppu",
+    "name": "Satu loppuu johonkin",
+    "kind": "content",
+    "label": "Rakenne",
+    "notYet": {
+     "shows": "Satu alkaa, mutta mitään ei tapahdu.",
+     "example": "”Olipa kerran hiiri, ja se asui kolossa.”"
+    },
+    "nearly": {
+     "shows": "Jotakin tapahtuu, mutta teksti katkeaa kesken.",
+     "example": "”Hiiri löysi avaimen ja avasi oven.”"
+    },
+    "secure": {
+     "shows": "Lukija saa tietää, miten kävi.",
+     "example": "”Oven takana oli juustoa koko talveksi. Sen pituinen se.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: kerrotaan tutusta sadusta alku, keskikohta ja loppu kolmella virkkeellä.",
+     "nearly": "Oppitunti 5: parin kanssa keksitään kaksi loppua, ja kirjoittaja valitsee toisen.",
+     "secure": "Oppitunti 3, ”Näyttele hahmoa”: oma satu muuttuu pieneksi näytelmäksi."
+    }
+   },
+   {
+    "id": "virkkeet",
+    "name": "Virkkeet erottuvat",
+    "kind": "conventions",
+    "label": "Välimerkit",
+    "notYet": {
+     "shows": "Isoja alkukirjaimia ja pisteitä ei juuri ole.",
+     "example": "”kettu löysi pillin se puhalsi”"
+    },
+    "nearly": {
+     "shows": "Osa virkkeistä alkaa isolla ja loppuu pisteeseen.",
+     "example": "”Kettu löysi pillin. se puhalsi”"
+    },
+    "secure": {
+     "shows": "Lähes kaikissa virkkeissä on iso alkukirjain ja lopetusmerkki.",
+     "example": "”Kettu löysi pillin. Se puhalsi.”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Virke ja lopetusmerkit”, oppitunti 1.",
+     "nearly": "Oppilas lukee satunsa ääneen ja lisää pisteen kohtaan, jossa ääni laskee.",
+     "secure": "Oppilas kokeilee kysymystä tai huutomerkkiä sadun henkilön puheessa."
+    }
+   }
+  ]
+ },
+ "fi2-ai-tarina": {
+  "type": "G2-736",
+  "level": 2,
+  "taskA": "tarina:jalki",
+  "taskB": "tarina:paketti",
+  "lines": 7,
+  "instruction": "Kirjoita tarina, jossa on alku, tapahtuma ja loppu.",
+  "teacherNote": "Lue tehtävä ääneen. Oppilas saa suunnitella viisi minuuttia tarinakartalla, joka on tuttu jakson arkeista. Kirjoittamiseen voi käyttää kaksi tuntia. Älä korjaa tekstiä kesken kirjoittamisen. Oppilas, joka kirjoittaa tavallisesti laitteella, tekee niin nytkin.",
+  "points": [
+   {
+    "id": "kolme-osaa",
+    "name": "Alku, tapahtuma ja loppu",
+    "kind": "content",
+    "label": "Rakenne",
+    "notYet": {
+     "shows": "Tekstissä on irrallisia asioita, tai se vain kuvaa tilanteen.",
+     "example": "”Pihalla on jälki. Jälki on iso.”"
+    },
+    "nearly": {
+     "shows": "Alku ja tapahtuma ovat mukana, mutta loppu puuttuu tai tulee tyhjästä.",
+     "example": "”Näin pihalla jäljen. Seurasin sitä. Sitten menin nukkumaan.”"
+    },
+    "secure": {
+     "shows": "Pulma syntyy ja ratkeaa, ja osat liittyvät toisiinsa.",
+     "example": "”Seurasin jälkiä vajaan. Siellä mummo sovitti isoisän vanhoja kumisaappaita.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 4, ”Tarinan alku, tapahtuma ja loppu”: oppilas järjestää valmiin tarinan osat ja kertoo sitten omansa.",
+     "nearly": "Oppitunti 7, ”Suunnittele tarina tarinakartalla”: täytetään ruutu ratkaisu ennen kirjoittamista.",
+     "secure": "Oppitunti 6, ”Kuvaile henkilö”: oppilas lisää tarinaan jotakin, mikä kertoo henkilöstä."
+    }
+   },
+   {
+    "id": "tarkkuus",
+    "name": "Lukija näkee sen mielessään",
+    "kind": "content",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Sanat ovat yleisiä, ja samat toistuvat.",
+     "example": "”Se oli kiva. Sitten oli kivaa.”"
+    },
+    "nearly": {
+     "shows": "Mukana on yksi tarkka kohta.",
+     "example": "”Paketti oli punainen.”"
+    },
+    "secure": {
+     "shows": "Useassa kohdassa kerrotaan, miltä jokin näytti, kuulosti tai tuntui.",
+     "example": "”Paketti rapisi, kun kosketin sitä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Kirjoita kuvasta”: nimetään kuvasta kolme pientä asiaa.",
+     "nearly": "Oppitunti 10, ”Lue ystävälle ja paranna tekstiä”: ystävä kysyy ”Miltä se kuulosti?”",
+     "secure": "Oppitunti 10: oppilas vaihtaa kaksi tavallista sanaa tarkempiin."
+    }
+   },
+   {
+    "id": "oikein",
+    "name": "Sanat ja virkkeet",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Lukija ei saa selvää kaikista sanoista.",
+     "example": "”näi piala jäle”"
+    },
+    "nearly": {
+     "shows": "Tekstin voi lukea, mutta kaksoiskirjaimia ja lopetusmerkkejä puuttuu paikoin.",
+     "example": "”Avasin paketin siellä oli kisa”"
+    },
+    "secure": {
+     "shows": "Useimmat sanat ja lopetusmerkit ovat oikein.",
+     "example": "”Avasin paketin. Siellä oli kissa!”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Yksi vai kaksi kirjainta” ja kirjoittakaa lyhyitä sanaparisaneluita.",
+     "nearly": "Oppitunti 10: oppilas tarkistaa yhden asian kerrallaan, ensin lopetusmerkit.",
+     "secure": "Oppitunti 10: oppilas auttaa kaveria tarkistamaan."
+    }
+   }
+  ]
+ },
+ "fi2-ai-ohje-kirje": {
+  "type": "G2-673",
+  "level": 2,
+  "taskA": "kirje:sukulainen",
+  "taskB": "kirje:kaveri",
+  "lines": 6,
+  "instruction": "Kirjoita kirje. Muista tervehdys, lopputervehdys ja nimesi.",
+  "teacherNote": "Lue tehtävä ääneen. Oppilas valitsee itse, kenelle kirjoittaa; saajan ei tarvitse asua Suomessa, ja nimen voi keksiä. Kirjeen osien malli saa olla seinällä. Jos kirje lähetetään oikeasti, kysykää osoite kotoa.",
+  "points": [
+   {
+    "id": "asia",
+    "name": "Kertoo ja kysyy",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Kirjeessä on vain tervehdys tai yksi lyhyt lause.",
+     "example": "”Hei mummo. Mitä kuuluu.”"
+    },
+    "nearly": {
+     "shows": "Kirje kertoo jotakin, mutta kysymys puuttuu, tai toisinpäin.",
+     "example": "”Me käytiin uimassa. Se oli kivaa.”"
+    },
+    "secure": {
+     "shows": "Saaja saa tietää jotakin uutta, ja häneltä kysytään jotakin.",
+     "example": "”Kasvatimme luokassa herneitä. Kasvaako teidän parvekkeella jo jotakin?”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5, ”Kirjoitan kirjeen”: oppilas kertoo ensin ääneen kaksi uutista.",
+     "nearly": "Oppitunti 5: katsotaan kirjeen osat ja etsitään, mikä niistä puuttuu.",
+     "secure": "Oppitunti 4, ”Kirjoitan kutsun”: oppilas liittää kirjeeseen kutsun."
+    }
+   },
+   {
+    "id": "osat",
+    "name": "Näyttää kirjeeltä",
+    "kind": "conventions",
+    "label": "Muoto",
+    "notYet": {
+     "shows": "Tervehdys ja nimi puuttuvat.",
+     "example": "”koulussa oli kivaa”"
+    },
+    "nearly": {
+     "shows": "Toinen niistä on mukana, tai kaikki on samalla rivillä.",
+     "example": "”Hei Leila koulussa oli kivaa”"
+    },
+    "secure": {
+     "shows": "Tervehdys, asia, lopputervehdys ja nimi ovat omilla riveillään.",
+     "example": "”Hei Leila! … Terveisin Ali”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5: leikataan mallikirje osiin ja kootaan se.",
+     "nearly": "Oppitunti 5: oppilas alleviivaa omasta kirjeestään tervehdyksen ja lopputervehdyksen eri väreillä.",
+     "secure": "Oppitunti 7, ”Viesti: kuka, missä ja milloin?”: verrataan kirjettä ja viestiä."
+    }
+   },
+   {
+    "id": "nimet",
+    "name": "Nimet ja lopetusmerkit",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Nimet alkavat pienellä, ja merkit puuttuvat.",
+     "example": "”hei omar mitä kuuluu”"
+    },
+    "nearly": {
+     "shows": "Nimet ovat oikein, mutta kysymysmerkki tai pisteitä puuttuu.",
+     "example": "”Hei Omar! Mitä sinulle kuuluu”"
+    },
+    "secure": {
+     "shows": "Nimet alkavat isolla, ja kysymyksen lopussa on kysymysmerkki.",
+     "example": "”Hei Omar! Mitä sinulle kuuluu?”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Virke ja lopetusmerkit”, oppitunti 4.",
+     "nearly": "Oppilas lukee kirjeensä ääneen ja kuuntelee, missä hän kysyy.",
+     "secure": "Oppilas kirjoittaa kirjekuoreen osoitteen: nimet, kadut ja paikat alkavat isolla."
+    }
+   }
+  ]
+ },
+ "fi2-ai-kasiala": {
+  "type": "G2-919",
+  "level": 2,
+  "taskA": "puhtaaksi:piha",
+  "taskB": "puhtaaksi:ranta",
+  "lines": 5,
+  "instruction": "Kirjoita teksti puhtaaksi omalla käsialallasi. Pane otsikko omalle rivilleen.",
+  "teacherNote": "Lue teksti kerran ääneen. Aikaa saa olla niin paljon kuin oppilas tarvitsee. Hän saa valita kynän ja asennon. Katso vain, onko teksti luettava ja sama kuin malli; käsialan ei tarvitse olla kaunis. Oppilas, jolla on lupa kirjoittaa laitteella, kirjoittaa tekstin sillä, ja jätät käsialan kohdan pois.",
+  "points": [
+   {
+    "id": "sama",
+    "name": "Sama teksti kuin mallissa",
+    "kind": "content",
+    "label": "Tarkkuus",
+    "notYet": {
+     "shows": "Tekstistä puuttuu virkkeitä.",
+     "example": "”Pihalla kasvaa.”"
+    },
+    "nearly": {
+     "shows": "Kaikki virkkeet ovat mukana, mutta sana tai kirjain on jäänyt pois.",
+     "example": "”Keväällä sinä on valkoiset kukat.”"
+    },
+    "secure": {
+     "shows": "Teksti on sama kuin malli, tai oppilas on itse korjannut virheensä.",
+     "example": "”Keväällä siinä on valkoiset kukat.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2, ”Jäljennä virheettä”: oppilas peittää mallin ja kirjoittaa kaksi sanaa kerrallaan.",
+     "nearly": "Oppitunti 2: oppilas vertaa omaa riviään malliin sormi kummallakin rivillä.",
+     "secure": "Oppitunti 7, ”Puhtaaksikirjoitus”: oppilas kirjoittaa puhtaaksi oman tekstinsä."
+    }
+   },
+   {
+    "id": "luettava",
+    "name": "Käsiala on luettavaa",
+    "kind": "conventions",
+    "label": "Käsiala",
+    "notYet": {
+     "shows": "Toinen ei saa kirjaimista selvää.",
+     "example": "Kirjaimet a ja o näyttävät samalta."
+    },
+    "nearly": {
+     "shows": "Tekstin voi lukea hitaasti: kirjainten koko vaihtelee tai sanat ovat kiinni toisissaan.",
+     "example": "”Pihallakasvaa omenapuu.”"
+    },
+    "secure": {
+     "shows": "Teksti on helppo lukea: kirjaimet istuvat viivalla ja sanojen välissä on tilaa.",
+     "example": "Kaveri lukee sen ääneen pysähtymättä."
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Kokeile kyniä ja tarkista käsialasi”: etsitään kynä ja asento, joissa käsi ei väsy.",
+     "nearly": "Oppitunti 1: oppilas valitsee yhden kirjaimen, jota hän harjoittelee viikon.",
+     "secure": "Oppitunti 5, ”Kymmenen sormea”: sama teksti kirjoitetaan laitteella."
+    }
+   },
+   {
+    "id": "asettelu",
+    "name": "Sivu on selkeä",
+    "kind": "conventions",
+    "label": "Asettelu",
+    "notYet": {
+     "shows": "Otsikko on kiinni tekstissä, tai rivit menevät päällekkäin.",
+     "example": "”Vanha omenapuu Pihalla kasvaa”"
+    },
+    "nearly": {
+     "shows": "Otsikko on omalla rivillään, mutta reunat ovat miten sattuu.",
+     "example": "Viimeiset sanat kipuavat ylöspäin."
+    },
+    "secure": {
+     "shows": "Otsikko erottuu, ja rivit alkavat samasta kohdasta.",
+     "example": "Vasemmassa reunassa on suora marginaali."
+    },
+    "next": {
+     "notYet": "Oppitunti 7: verrataan kahta sivua ja etsitään, kumpaa on helpompi lukea.",
+     "nearly": "Oppitunti 7: vedetään reunaan ohut marginaaliviiva.",
+     "secure": "Oppitunti 7: oppilas koristelee sivun niin, että teksti pysyy luettavana."
+    }
+   }
+  ]
+ },
+ "fi2-ai-media": {
+  "type": "G2-730",
+  "level": 2,
+  "taskA": "esitys:suomi",
+  "taskB": "esitys:muualla",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Pidä pieni esitys tukisanojen avulla. Muut kuuntelevat.",
+  "childNote": "Kirjoita paperiin vain tukisanoja, älä kokonaisia virkkeitä. Esitys kestää yhden tai kaksi minuuttia.",
+  "teacherNote": "Anna valmistautumiseen yksi tunti, ja käytä tietoa, joka on jo luettu jaksossa ”Luen ja kirjoitan tietotekstejä”. Kuuntele viisi esitystä päivässä. Oppilas saa esiintyä yksin tai niin, että kaveri seisoo vieressä. Pienelle ryhmälle tai äänitteelle puhuttu esitys on yhtä hyvä.",
+  "points": [
+   {
+    "id": "tieto",
+    "name": "Kertoo eläimestä",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Kuulija saa tietää vain eläimen nimen tai mielipiteen.",
+     "example": "”Karhu on kiva.”"
+    },
+    "nearly": {
+     "shows": "Yksi tai kaksi kysymystä saa vastauksen.",
+     "example": "”Ilves syö jäniksiä.”"
+    },
+    "secure": {
+     "shows": "Kaikki kolme kysymystä saavat vastauksen, ja tieto pitää paikkansa.",
+     "example": "”Ilveksellä on korvissa tupsut. Se syö jäniksiä. Se liikkuu enimmäkseen yöllä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6, ”Ensimmäinen esitelmäni”: täytetään ensin kolme korttia yhdessä.",
+     "nearly": "Oppitunti 6: oppilas etsii kirjasta vastauksen siihen kysymykseen, joka jäi auki.",
+     "secure": "Oppitunti 7, ”Minikirjasta pieneksi esitelmäksi”: oppilas kertoo myös, mistä tieto on peräisin."
+    }
+   },
+   {
+    "id": "tukisanat",
+    "name": "Puhuu tukisanojen avulla",
+    "kind": "conventions",
+    "label": "Esitystapa",
+    "notYet": {
+     "shows": "Oppilas lukee kaiken suoraan paperista.",
+     "example": "Kortissa on kokonaisia virkkeitä."
+    },
+    "nearly": {
+     "shows": "Osa tulee paperista luettuna, osa omin sanoin.",
+     "example": "Hän vilkaisee korttia ja kertoo yhden asian itse."
+    },
+    "secure": {
+     "shows": "Tukisana riittää: oppilas muodostaa virkkeen itse.",
+     "example": "Kortissa lukee ”tupsut”, ja hän sanoo kokonaisen virkkeen."
+    },
+    "next": {
+     "notYet": "Oppitunti 6: lyhennetään yhdessä yksi virke yhdeksi sanaksi.",
+     "nearly": "Oppitunti 6: oppilas harjoittelee parille, ja pari pitää korttia.",
+     "secure": "Oppitunti 2, ”Digitarina”: samat tukisanat toimivat äänityksen pohjana."
+    }
+   },
+   {
+    "id": "aloitus",
+    "name": "Aloittaa ja lopettaa",
+    "kind": "conventions",
+    "label": "Kuulijat",
+    "notYet": {
+     "shows": "Esitys alkaa ja loppuu huomaamatta.",
+     "example": "Oppilas istuutuu kesken virkkeen."
+    },
+    "nearly": {
+     "shows": "Alku tai loppu on selvä, toinen ei.",
+     "example": "”Kerron ilveksestä.” Lopuksi hän on hiljaa."
+    },
+    "secure": {
+     "shows": "Kuulijat tietävät, milloin esitys alkaa ja milloin saa kysyä.",
+     "example": "”Siinä oli kaikki. Onko kysyttävää?”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6: opetellaan yksi aloitusvirke ulkoa.",
+     "nearly": "Oppitunti 6: sovitaan viimeinen virke etukäteen.",
+     "secure": "Oppitunti 8, ”Julkaisemme tekstimme”: oppilas esittelee luokan näyttelyn vieraille."
+    }
+   }
+  ]
+ },
+ "fi2-ai-oppiminen": {
+  "type": "G2-763",
+  "level": 2,
+  "taskA": "luen:naapuri",
+  "taskB": "luen:sade",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lue teksti ensin hiljaa itseksesi. Lue se sitten ääneen opettajalle.",
+  "childNote": "Teksti on laatikossa. Saat lukea hankalan sanan uudelleen.",
+  "teacherNote": "Kuuntele yksi oppilas kerrallaan rauhallisessa paikassa. Aikaa ei oteta. Odota viisi sekuntia, ennen kuin autat hankalassa sanassa. Murre tai muu kieli, joka kuuluu lukemisessa, ei ole virhe. Kysy lopuksi: ”Mitä tekstissä tapahtui?” Vertaa oppilaan aiempaan lukemiseen, älä toisiin oppilaisiin.",
+  "points": [
+   {
+    "id": "ymmartaa",
+    "name": "Ymmärtää lukemansa",
+    "kind": "content",
+    "label": "Ymmärtäminen",
+    "notYet": {
+     "shows": "Oppilas ei osaa sanoa, mistä teksti kertoi.",
+     "example": "”En muista.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo yhden asian.",
+     "example": "”Siinä oli joku mummo.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo pääasian ja jonkin yksityiskohdan.",
+     "example": "”Kaikki luulivat, että siellä on karhu, mutta se oli pieni mummo.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6, ”Ennen, aikana ja jälkeen”: pysähdytään jokaisen virkkeen jälkeen.",
+     "nearly": "Oppitunti 5, ”Lue ja vastaa: oikein vai väärin?”: oppilas näyttää sormella, mistä hän sen tietää.",
+     "secure": "Oppitunti 8, ”Kesän lukupino”: oppilas valitsee pitemmän kirjan."
+    }
+   },
+   {
+    "id": "sujuvuus",
+    "name": "Lukee sanaryhminä",
+    "kind": "conventions",
+    "label": "Sujuvuus",
+    "notYet": {
+     "shows": "Lukeminen etenee kirjain tai tavu kerrallaan.",
+     "example": "”Y-lä-ker-taan … muut-ti …”"
+    },
+    "nearly": {
+     "shows": "Lyhyet sanat tulevat kerralla, pitkät tavu kerrallaan.",
+     "example": "”Portaissa seisoi pieni mummo … tans-si-ken-gät.”"
+    },
+    "secure": {
+     "shows": "Yhteen kuuluvat sanat luetaan yhdessä.",
+     "example": "”Yläkertaan muutti / uusi naapuri.”"
+    },
+    "next": {
+     "notYet": "Tavutetut minikirjat, joiden vaihe tuntuu helpolta: sama kirja luetaan kolmena päivänä.",
+     "nearly": "Oppitunti 2, ”Lue kolme kertaa ja huomaa ero”: samaa tekstiä luetaan, kunnes se soljuu.",
+     "secure": "Oppitunti 3, ”Lukunäyte”: oppilas valitsee sivun, jonka hän lukee muille."
+    }
+   },
+   {
+    "id": "savy",
+    "name": "Ääni kertoo tarinaa",
+    "kind": "conventions",
+    "label": "Eläytyminen",
+    "notYet": {
+     "shows": "Lopetusmerkit eivät kuulu.",
+     "example": "Virkkeet jatkuvat toisiinsa yhteen menoon."
+    },
+    "nearly": {
+     "shows": "Pisteen kohdalla on tauko, mutta kysymys ja puhe kuulostavat samalta kuin muu teksti.",
+     "example": "”Asuuko siellä karhu” luetaan tasaisesti."
+    },
+    "secure": {
+     "shows": "Kysymys kuuluu kysymyksenä ja puhe puheena.",
+     "example": "Ääni muuttuu, kun henkilö puhuu."
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Lue ääneen: tauot, painot ja sävy”: merkitään tauot vinoviivalla.",
+     "nearly": "Oppitunti 1: luetaan sama vuorosana iloisesti ja pelokkaasti.",
+     "secure": "Luetaan pareittain: toinen on kertoja, toinen henkilö."
+    }
+   }
+  ]
+ },
+ "fi1-ai-juhla": {
+  "type": "G1-006",
+  "level": 2,
+  "taskA": "kortti:onnittelu",
+  "taskB": "kortti:kiitos",
+  "lines": 4,
+  "grade": "1",
+  "instruction": "Kuuntele tehtävä. Kirjoita sitten kortti.",
+  "teacherNote": "Lue tehtävä ääneen kahdesti ja puhukaa hetki siitä, kenelle kortin voi antaa. Tervehdysten malli saa olla seinällä. Oppilas kirjoittaa itse, ja kuvan hän piirtää vasta tekstin jälkeen. Kortin voi antaa oikeasti. Kortin saa kirjoittaa myös kotikielellä; pyydä silloin oppilasta kertomaan, mitä siinä lukee.",
+  "points": [
+   {
+    "id": "viesti",
+    "name": "Kortti sopii tilanteeseen",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Kortissa on vain nimi tai sana, joka ei liity asiaan.",
+     "example": "”Ali.”"
+    },
+    "nearly": {
+     "shows": "Tervehdys sopii, mutta saaja ei saa tietää, mistä on kyse.",
+     "example": "”Kiitos!”"
+    },
+    "secure": {
+     "shows": "Tervehdys sopii, ja kortissa on jotakin juuri tälle ihmiselle.",
+     "example": "”Kiitos, että autoit minua. Oli hauska leipoa.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2, ”Kortti ystävälle ja juhlaan”: etsitään yhdessä, mikä tervehdys sopii mihinkin juhlaan.",
+     "nearly": "Oppitunti 2: kysy ”Mistä sinä kiität?” ja anna oppilaan lisätä yksi virke.",
+     "secure": "Kesällä: oppilas lähettää postikortin luokkatoverille."
+    }
+   },
+   {
+    "id": "lukee",
+    "name": "Saaja osaa lukea sen",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Sanoista puuttuu niin monta äännettä, ettei korttia voi lukea.",
+     "example": "”kts at”"
+    },
+    "nearly": {
+     "shows": "Kortin ymmärtää, mutta sanoja on kiinni toisissaan tai pitkä äänne on lyhyt.",
+     "example": "”Kitos kunautoit”"
+    },
+    "secure": {
+     "shows": "Sanat voi lukea heti. Yksi virhe ei haittaa.",
+     "example": "”Kiitos, kun autoit.”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Luen ja kirjoitan sanoja”, oppitunti 2.",
+     "nearly": "Oppilas lukee kortin ääneen ja näyttää sormella jokaisen sanavälin.",
+     "secure": "Oppilas kirjoittaa kuoreen saajan nimen."
+    }
+   },
+   {
+    "id": "osat",
+    "name": "Kortin osat",
+    "kind": "conventions",
+    "label": "Muoto",
+    "notYet": {
+     "shows": "Kirjoittajan nimi ja tervehdys puuttuvat.",
+     "example": "Kortissa on vain kuva."
+    },
+    "nearly": {
+     "shows": "Toinen niistä on mukana.",
+     "example": "”Paljon onnea!” ilman nimeä."
+    },
+    "secure": {
+     "shows": "Tervehdys on alussa ja oma nimi lopussa.",
+     "example": "”Paljon onnea! Toivoo Sara”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: katsotaan mallikorttia ja etsitään, kuka sen on kirjoittanut.",
+     "nearly": "Oppitunti 2: kaveri tarkistaa, tietääkö saaja, keneltä kortti on.",
+     "secure": "Oppitunti 5, ”Kevätjuhlan ohjelma”: oppilas kirjoittaa kutsun kevätjuhlaan."
+    }
+   }
+  ]
  }
 }

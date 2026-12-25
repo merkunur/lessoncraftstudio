@@ -4992,7 +4992,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-433"
+     "type": "G1-433",
+     "title": "Kuka piileskelee puistossa?"
     }
    ]
   },
@@ -5071,7 +5072,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-433"
+     "type": "G1-433",
+     "title": "Kuka piileskelee viidakossa?"
     }
    ]
   },
@@ -5149,7 +5151,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-431"
+     "type": "G1-431",
+     "title": "Mitä synttäripöydällä on?"
     }
    ]
   },
@@ -5228,7 +5231,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-431"
+     "type": "G1-431",
+     "title": "Mitä vene sai saaliiksi?"
     }
    ]
   },
@@ -5386,7 +5390,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-429"
+     "type": "G1-429",
+     "title": "Lentokentällä"
     }
    ]
   },
@@ -5582,7 +5587,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Laske norsun kanssa vesimelonin luo"
     }
    ]
   },
@@ -5621,7 +5627,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:pre-writing-strokes",
-     "type": "G1-429"
+     "type": "G1-429",
+     "title": "Rakennustyömaa"
     }
    ]
   },
@@ -5738,7 +5745,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "K:mazes",
-     "type": "K-411"
+     "type": "K-411",
+     "title": "Laske koiran kanssa pallon luo"
     }
    ]
   },
@@ -6089,8 +6097,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:alphabetical-order",
-     "type": "G1-426"
+     "point": "K:mazes",
+     "type": "K-410"
     }
    ]
   },
@@ -6128,8 +6136,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410"
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
     }
    ]
   },
@@ -6207,8 +6215,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:word-sentence-tracing",
-     "type": "G1-430"
+     "point": "1:read-and-follow",
+     "type": "G1-409"
     }
    ]
   },
@@ -6246,8 +6254,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:read-and-follow",
-     "type": "G1-409"
+     "point": "K:alphabet-order",
+     "type": "K-309"
     }
    ]
   },
@@ -6285,8 +6293,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:alphabet-order",
-     "type": "K-309"
+     "point": "K:pre-writing-strokes",
+     "type": "K-430"
     }
    ]
   },
@@ -6324,8 +6332,9 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:pre-writing-strokes",
-     "type": "K-430"
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Vie etana salaatin luo a:sta ö:hön"
     }
    ]
   },
@@ -6363,8 +6372,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:alphabetical-order",
-     "type": "G1-426"
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
     }
    ]
   },
@@ -6402,8 +6411,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:mazes",
-     "type": "K-410"
+     "point": "1:read-and-follow",
+     "type": "G1-409"
     }
    ]
   },
@@ -6441,8 +6450,1626 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "K:word-sentence-tracing",
-     "type": "G1-430"
+     "point": "K:alphabet-order",
+     "type": "K-309"
+    }
+   ]
+  },
+  {
+   "id": "aik2-early",
+   "slug": "sijaistunti-aidinkieli-2-luokka-syksy",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: syksy",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, syksy",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-353"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    }
+   ]
+  },
+  {
+   "id": "aik2-middle",
+   "slug": "sijaistunti-aidinkieli-2-luokka-talvi",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: talvi",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, talvi",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535"
+    }
+   ]
+  },
+  {
+   "id": "aik2-late",
+   "slug": "sijaistunti-aidinkieli-2-luokka-kevat",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kevät",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kevät",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-1",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 1",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 1",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-353"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:tuli-tuuli-tulli",
+     "type": "G1-005"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-2",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 2",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 2",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-326"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:front-or-back-vowel",
+     "type": "G1-001"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-3",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 3",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 3",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-368"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowels-in-two-syllables",
+     "type": "G1-008"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535",
+     "title": "Sanaristikko kuvista ja vihjeistä"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-4",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 4",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 4",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ii"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä sinä maalaat?"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-5",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 5",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 5",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-rules",
+     "type": "G2-315",
+     "pin": ".",
+     "title": "Oikeinkirjoitus: tt vai t"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-6",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 6",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 6",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:info-text-key-details",
+     "type": "G1-745"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-7",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 7",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 7",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:syllable-rules",
+     "type": "G2-003"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-8",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 8",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 8",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:word-monsters",
+     "type": "G2-004"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-535",
+     "title": "Sanaristikko kuvista ja vihjeistä"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-9",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 9",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 9",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:first-double-consonants",
+     "type": "G1-806"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-309"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä kojussa myydään?"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-10",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 10",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 10",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-495"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:joining-words",
+     "type": "G1-594"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-11",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 11",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 11",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:tuli-tuuli-tulli",
+     "type": "G1-005"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-431",
+     "title": "Mitä näyteikkunassa on?"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-12",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 12",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 12",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:expansion-test",
+     "type": "G2-892"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-key-details",
+     "type": "G1-739"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-13",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 13",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 13",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-375"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G1-504",
+     "title": "Lue teksti ja vastaa virkkeellä"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:list-and-note",
+     "type": "G1-741"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-14",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 14",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 14",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:two-versions-of-a-tale",
+     "type": "G2-889"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:revise-and-edit-checklist",
+     "type": "G1-742"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-15",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 15",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 15",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:fairy-tale-features",
+     "type": "G2-666"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowels-in-two-syllables",
+     "type": "G1-008"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-16",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 16",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 16",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:poem-parts",
+     "type": "G2-674"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ee"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-17",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 17",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 17",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-367"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-18",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 18",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 18",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:retell-and-lesson",
+     "type": "G1-581"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-537",
+     "title": "Sanaristikko ja sanalista"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-19",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 19",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 19",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:synonyms",
+     "type": "G1-395"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-315",
+     "pin": ".",
+     "title": "Oikeinkirjoitus: kk vai k"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-20",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 20",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 20",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:nk-to-ng",
+     "type": "G2-005"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:info-text-key-details",
+     "type": "G1-745"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-21",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 21",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 21",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-22",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 22",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 22",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:describe-a-character",
+     "type": "G2-734"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:syllable-rules",
+     "type": "G2-003"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Paloasema"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-23",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 23",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 23",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-344"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Hypi jäälauttojen yli aakkosjärjestyksessä"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-24",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 24",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 24",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:plural-nouns",
+     "type": "G2-349"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-410"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-25",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 25",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 25",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:plan-story-map",
+     "type": "G2-735"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-monsters",
+     "type": "G2-004"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Aamu torilla"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-26",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 26",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 26",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:text-features",
+     "type": "G2-738"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:joining-words",
+     "type": "G1-594"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-426",
+     "title": "Hypi karkkiruutujen yli aakkosjärjestyksessä"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-27",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 27",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 27",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:steps-in-order",
+     "type": "G2-740"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:question-words",
+     "type": "G2-356"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "G1-429",
+     "title": "Rantakadulla"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-28",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 28",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 28",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:research-questions-and-sources",
+     "type": "G2-925"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:expansion-test",
+     "type": "G2-892"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-29",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 29",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 29",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:draft-facts-closing",
+     "type": "G2-739"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:questions-on-and-between-lines",
+     "type": "G2-714"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-30",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 30",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 30",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-283"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:friendly-letter",
+     "type": "G2-673"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Pitkät vokaalit lauseissa: etsi ja laske ii"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-31",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 31",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 31",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-types",
+     "type": "G2-725"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-32",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 32",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 32",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:capitals-special-names",
+     "type": "G2-726"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:fair-copy",
+     "type": "G2-919"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:compound-or-two-words",
+     "type": "G2-001"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-411"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-33",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 33",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 33",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-245"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-34",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 34",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 34",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:fair-copy",
+     "type": "G2-919"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G1-504",
+     "title": "Lue teksti ja vastaa virkkeellä"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-35",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 35",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 35",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:fairy-tale-features",
+     "type": "G2-666"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-36",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 36",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 36",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-282"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:syllable-rules",
+     "type": "G2-003"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:poem-parts",
+     "type": "G2-674"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-37",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 37",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 37",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-344"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:rhyme-repeat-and-beat",
+     "type": "G2-768"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263"
+    }
+   ]
+  },
+  {
+   "id": "aik2-viikko-38",
+   "slug": "sijaistunti-aidinkieli-2-luokka-viikko-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Äidinkielen sijaistunti, 2. luokka: kouluviikko 38",
+   "metaTitle": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 38",
+   "metaDescription": "Äidinkielen sijaistunti 2. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:text-features",
+     "type": "G1-746"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-monsters",
+     "type": "G2-004"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
     }
    ]
   }

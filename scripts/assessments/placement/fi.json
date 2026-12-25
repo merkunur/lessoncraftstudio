@@ -385,7 +385,8 @@
    "subject": "literacy",
    "slug": "lahtotasokartoitus-kirjaimet-ja-aanteet",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -436,6 +437,22 @@
      "title": "B, d ja p menevät helposti sekaisin",
      "type": "G1-726",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:short-or-long-vowel",
+     "n": 1,
+     "title": "Kuuluuko vokaali lyhyenä vai pitkänä?",
+     "type": "G2-703",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:nk-to-ng",
+     "n": 6,
+     "title": "Kenkä ja kengät: nk vai ng?",
+     "type": "G2-005",
+     "grade": "2"
     }
    ]
   },
@@ -445,7 +462,8 @@
    "subject": "literacy",
    "slug": "lahtotasokartoitus-tavut-ja-sanat",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -512,6 +530,30 @@
      "title": "Lue lyhyt tarina ja etsi vastaus",
      "type": "G1-739",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lesson": "2:questions-on-and-between-lines",
+     "n": 6,
+     "title": "Vastaus on tekstissä tai rivien välissä",
+     "type": "G2-714",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:syllable-rules",
+     "n": 1,
+     "title": "Tavutuksen säännöt: mistä sana jaetaan?",
+     "type": "G2-003",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:word-monsters",
+     "n": 5,
+     "title": "Sanahirviö: lue pitkä sana osissa",
+     "type": "G2-004",
+     "grade": "2"
     }
    ]
   },
@@ -521,7 +563,8 @@
    "subject": "literacy",
    "slug": "lahtotasokartoitus-oikeinkirjoitus",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -564,6 +607,38 @@
      "title": "Sanelu: kirjoitan sanoja kuulemani mukaan",
      "type": "G1-723",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:spelling-rules",
+     "n": 4,
+     "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+     "type": "G2-315",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:vowel-length-word-pairs",
+     "n": 8,
+     "title": "Kesto muuttaa merkityksen: tili ja tilli",
+     "type": "G2-706",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:vowel-harmony",
+     "n": 7,
+     "title": "Talossa ja kylässä: -ssa vai -ssä?",
+     "type": "G2-006",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lesson": "2:compound-or-two-words",
+     "n": 5,
+     "title": "Yhteen vai erikseen?",
+     "type": "G2-001",
+     "grade": "2"
     }
    ]
   },
@@ -573,7 +648,8 @@
    "subject": "literacy",
    "slug": "lahtotasokartoitus-lauseiden-kirjoittaminen",
    "grades": [
-    "1"
+    "1",
+    "2"
    ],
    "grade": "1",
    "parts": [
@@ -608,6 +684,38 @@
      "title": "Luen ääneen ja parannan",
      "type": "G1-742",
      "grade": "1"
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "2:sentence-types",
+     "n": 2,
+     "title": "Piste, kysymysmerkki vai huutomerkki?",
+     "type": "G2-725",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "2:capitals-special-names",
+     "n": 4,
+     "title": "Tutut erisnimet alkavat isolla",
+     "type": "G2-726",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "1:joining-words",
+     "n": 8,
+     "title": "Ja, mutta, koska: yhdistä virkkeet",
+     "type": "G1-594",
+     "grade": "2"
+    },
+    {
+     "unit": "fi2-ai-kasiala",
+     "lesson": "2:sentence-dictation",
+     "n": 6,
+     "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
+     "type": "G2-180",
+     "grade": "2"
     }
    ]
   }

@@ -148,6 +148,14 @@
   [
    "fi1-ai-tekstaus",
    "1:letter-sound-intro#b-f-ja-g-seka-vieraat"
+  ],
+  [
+   "fi2-ai-kesto",
+   "2:short-or-long-vowel"
+  ],
+  [
+   "fi2-ai-tavutus",
+   "2:nk-to-ng"
   ]
  ],
  "blending-decoding": [
@@ -178,6 +186,18 @@
   [
    "fi1-ai-tarinat",
    "1:story-key-details"
+  ],
+  [
+   "fi2-ai-tavutus",
+   "2:syllable-rules"
+  ],
+  [
+   "fi2-ai-tavutus",
+   "2:word-monsters"
+  ],
+  [
+   "fi2-ai-lukeminen",
+   "2:questions-on-and-between-lines"
   ]
  ],
  "spelling-patterns": [
@@ -200,6 +220,22 @@
   [
    "fi1-ai-sanat",
    "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan"
+  ],
+  [
+   "fi2-ai-kesto",
+   "2:spelling-rules"
+  ],
+  [
+   "fi2-ai-kesto",
+   "2:vowel-length-word-pairs"
+  ],
+  [
+   "fi2-ai-tavutus",
+   "2:vowel-harmony"
+  ],
+  [
+   "fi2-ai-yhdyssanat",
+   "2:compound-or-two-words"
   ]
  ],
  "sentence-writing": [
@@ -218,6 +254,22 @@
   [
    "fi1-ai-kirjoitan",
    "1:revise-and-edit-checklist"
+  ],
+  [
+   "fi2-ai-virke",
+   "2:sentence-types"
+  ],
+  [
+   "fi2-ai-virke",
+   "2:capitals-special-names"
+  ],
+  [
+   "fi2-ai-virke",
+   "1:joining-words"
+  ],
+  [
+   "fi2-ai-kasiala",
+   "2:sentence-dictation"
   ]
  ]
 }

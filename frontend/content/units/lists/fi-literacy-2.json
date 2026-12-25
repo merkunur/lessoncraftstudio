@@ -20,6 +20,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaiheet-15-ja-16",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat syksyn alkuun: vaiheet 15 ja 16",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:predict-and-check",
      "types": [
       "G2-711"
@@ -66,13 +76,23 @@
      ],
      "title": "Lukupari: luemme yhdessä",
      "line": "AI.1-2.T5 AI.1-2.T2 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "kuvalliset-minikirjat-lukuparin-kanssa",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kuvallinen minikirja lukuparin kanssa",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
   {
    "id": "fi2-ai-kesto",
    "slug": "yksi-vai-kaksi-kirjainta-2-luokka",
-   "title": "Yksi vai kaksi kirjainta?",
+   "title": "Yksi vai kaksi kirjainta",
    "grade": "2",
    "subject": "literacy",
    "metaTitle": "Kaksoiskonsonantti ja pitkä vokaali 2. lk | Opetusjakso",
@@ -94,6 +114,16 @@
      ],
      "title": "Pitkät vokaalit lauseissa",
      "line": "AI.1-2.T11 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-perunamaa-ja-nuotio",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat: perunamaa, nuotio ja ukkonen",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:spelling-rules",
@@ -124,6 +154,16 @@
      "line": "AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-koulupaivasta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat koulupäivästä",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:vowel-length-word-pairs",
      "types": [
       "G2-706"
@@ -148,6 +188,16 @@
      ],
      "title": "Sanelu: lyhyitä ja pitkiä äänteitä",
      "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "valitsen-minikirjan-ja-perustelen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Valitsen minikirjan ja kerron, miksi",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
@@ -163,9 +213,11 @@
    "points": [
     {
      "point": "2:syllable-rules",
-     "needs": "fi-literacy-9",
      "title": "Tavutuksen säännöt: mistä sana jaetaan?",
-     "line": "AI.1-2.T11 AI.1-2.S3"
+     "line": "AI.1-2.T11 AI.1-2.S3",
+     "types": [
+      "G2-003"
+     ]
     },
     {
      "point": "3:hyphenate-at-line-end",
@@ -185,22 +237,48 @@
      "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-17-pitkat-sanat",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 17: pitkät sanat",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:word-monsters",
-     "needs": "fi-literacy-10",
      "title": "Sanahirviö: lue pitkä sana osissa",
-     "line": "AI.1-2.T5 AI.1-2.T12 AI.1-2.S2 AI.1-2.S4"
+     "line": "AI.1-2.T5 AI.1-2.T12 AI.1-2.S2 AI.1-2.S4",
+     "types": [
+      "G2-004"
+     ]
     },
     {
      "point": "2:nk-to-ng",
-     "needs": "fi-literacy-11",
      "title": "Kenkä ja kengät: nk vai ng?",
-     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3",
+     "types": [
+      "G2-005"
+     ]
     },
     {
      "point": "2:vowel-harmony",
-     "needs": "fi-literacy-12",
      "title": "Talossa ja kylässä: -ssa vai -ssä?",
-     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3 AI.1-2.S4"
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3 AI.1-2.S4",
+     "types": [
+      "G2-006"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-syysmetsasta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat syysmetsästä",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
@@ -257,6 +335,16 @@
      ],
      "title": "Tee kysymyksiä kuvasta",
      "line": "AI.1-2.T1 AI.1-2.T7 AI.1-2.S1 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjan-kysymykset",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Teen kysymyksiä minikirjasta",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:unscramble-sentence",
@@ -345,6 +433,16 @@
      "line": "AI.1-2.T1 AI.1-2.T4 AI.1-2.S1"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirja-aaneen-ryhmalle",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Luen minikirjan ryhmälle",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:polite-requests",
      "types": [
       "G2-659"
@@ -398,7 +496,7 @@
       "G2-272",
       "G2-273"
      ],
-     "title": "Lue ja vastaa: Maatilan retki ja Yö mökillä",
+     "title": "Lue ja vastaa: Retki maatilalle ja Yö mökillä",
      "line": "AI.1-2.T5 AI.1-2.T6 AI.1-2.S2"
     },
     {
@@ -408,6 +506,16 @@
      ],
      "title": "Täydennä tarina",
      "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-jannittava-ilta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Pitempi minikirja: pimeä talo",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:two-versions-of-a-tale",
@@ -440,6 +548,16 @@
      ],
      "title": "Kirjailija ja kuvittaja: kuka teki kirjan?",
      "line": "AI.1-2.T13 AI.1-2.T8 AI.1-2.S4"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-pihan-elaimista-talven-tullen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat eläimistä talven tullen",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
@@ -462,6 +580,16 @@
      "line": "AI.1-2.T6 AI.1-2.T8 AI.1-2.S2 AI.1-2.S4"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-vanhoja-tarinoita-uudelleen",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kettu, karhu ja tulikettu",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:play-a-character",
      "types": [
       "G2-982"
@@ -470,10 +598,22 @@
      "line": "AI.1-2.T3 AI.1-2.S1"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-esirippu-aukeaa",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kuiskaaja: minikirja näytelmästä",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:write-short-fairy-tale",
-     "needs": "fi-literacy-13",
      "title": "Kirjoitan oman sadun",
-     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3 AI.1-2.S4"
+     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3 AI.1-2.S4",
+     "types": [
+      "G2-007"
+     ]
     },
     {
      "point": "2:poem-parts",
@@ -502,9 +642,98 @@
     },
     {
      "point": "2:tongue-twisters",
-     "needs": "fi-literacy-14",
      "title": "Vesihiisi sihisi hississä: kiusankappaleet",
-     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4 AI.1-2.S3"
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4 AI.1-2.S3",
+     "types": [
+      "G2-008"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fi2-ai-yhdyssanat",
+   "slug": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
+   "title": "Yhdyssanat ja aakkosjärjestys",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Yhdyssanat ja aakkosjärjestys 2. lk | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: yhdistä ja jaa yhdyssanoja, päätä, yhteen vai erikseen, ja laita sanat aakkosjärjestykseen.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-331",
+      "G2-330"
+     ],
+     "title": "Kaksi sanaa, yksi yhdyssana",
+     "line": "AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "yhdyssanaetsiva",
+     "types": [
+      "G2-332",
+      "G2-333"
+     ],
+     "title": "Yhdyssanaetsivä",
+     "line": "AI.1-2.T12 AI.1-2.S2"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "viimeinen-osa-kertoo-mika-se-on",
+     "types": [
+      "G3-449"
+     ],
+     "title": "Viimeinen osa kertoo, mikä se on",
+     "line": "AI.1-2.T12 AI.1-2.S2 AI.1-2.S4"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-lumesta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Lumipesä, lumilinna, hiihtopäivä",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
+     "point": "2:compound-or-two-words",
+     "types": [
+      "G2-001"
+     ],
+     "title": "Yhteen vai erikseen?",
+     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-262",
+      "G1-264"
+     ],
+     "title": "Aakkosjärjestykseen",
+     "line": "AI.1-2.T7 AI.1-2.T11 AI.1-2.S2"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "id": "etsi-jarjesta-ja-kirjoita-aakkoset",
+     "types": [
+      "G1-245",
+      "G1-263"
+     ],
+     "title": "Etsi, järjestä ja kirjoita: aakkoset",
+     "line": "AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-ennen-joulua",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Joulunajan minikirjat",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
@@ -553,6 +782,16 @@
      "line": "AI.1-2.T6 AI.1-2.T10 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjan-alku-ja-loppu",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjan alku ja loppu",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:describe-a-character",
      "types": [
       "G2-734"
@@ -569,6 +808,16 @@
      "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-matkalla-talvella",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat matkalta ja saunasta",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:write-story-three-parts",
      "types": [
       "G2-736"
@@ -583,73 +832,6 @@
      ],
      "title": "Lue ystävälle ja paranna tekstiä",
      "line": "AI.1-2.T11 AI.1-2.T2 AI.1-2.S3"
-    }
-   ]
-  },
-  {
-   "id": "fi2-ai-yhdyssanat",
-   "slug": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
-   "title": "Yhdyssanat ja aakkosjärjestys",
-   "grade": "2",
-   "subject": "literacy",
-   "metaTitle": "Yhdyssanat ja aakkosjärjestys 2. lk | Tuntisuunnitelma",
-   "metaDescription": "Äidinkieli, 2. luokka, {L} tuntia, {W} viikkoa: yhdistä ja jaa yhdyssanoja, päätä, yhteen vai erikseen, ja laita sanat aakkosjärjestykseen.",
-   "weeks": 2,
-   "points": [
-    {
-     "point": "2:compound-words",
-     "types": [
-      "G2-331",
-      "G2-330"
-     ],
-     "title": "Kaksi sanaa, yksi yhdyssana",
-     "line": "AI.1-2.T12 AI.1-2.S2"
-    },
-    {
-     "point": "2:compound-words",
-     "id": "yhdyssanaetsiva",
-     "types": [
-      "G2-332",
-      "G2-333"
-     ],
-     "title": "Yhdyssanaetsivä",
-     "line": "AI.1-2.T12 AI.1-2.S2"
-    },
-    {
-     "point": "2:compound-words",
-     "id": "viimeinen-osa-kertoo-mika-se-on",
-     "types": [
-      "G3-449"
-     ],
-     "title": "Viimeinen osa kertoo, mikä se on",
-     "line": "AI.1-2.T12 AI.1-2.S2 AI.1-2.S4"
-    },
-    {
-     "point": "2:compound-or-two-words",
-     "types": [
-      "G2-001"
-     ],
-     "title": "Yhteen vai erikseen?",
-     "line": "AI.1-2.T11 AI.1-2.T12 AI.1-2.S3"
-    },
-    {
-     "point": "1:alphabetical-order",
-     "types": [
-      "G1-262",
-      "G1-264"
-     ],
-     "title": "Aakkosjärjestykseen",
-     "line": "AI.1-2.T7 AI.1-2.T11 AI.1-2.S2"
-    },
-    {
-     "point": "1:alphabetical-order",
-     "id": "etsi-jarjesta-ja-kirjoita-aakkoset",
-     "types": [
-      "G1-245",
-      "G1-263"
-     ],
-     "title": "Etsi, järjestä ja kirjoita: aakkoset",
-     "line": "AI.1-2.T7 AI.1-2.S2"
     }
    ]
   },
@@ -671,6 +853,16 @@
      ],
      "title": "Synonyymit: sama merkitys, eri sana",
      "line": "AI.1-2.T6 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-ystavanpaivasta-ja-laskiaisesta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat ystävänpäivästä ja laskiaisesta",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:synonyms~doing-stage",
@@ -720,6 +912,16 @@
      ],
      "title": "Millainen se on? Kuvaile tarkasti",
      "line": "AI.1-2.T6 AI.1-2.T10 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-kirjojen-maailmasta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kirja, kissa ja vanha luu",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:spell-picture-words",
@@ -779,6 +981,16 @@
      "line": "AI.1-2.T7 AI.1-2.S2"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-suomen-villielaimista",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Tietoa minikirjasta: merikotka, susi ja lepakko",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:research-questions-and-sources",
      "types": [
       "G2-925"
@@ -801,6 +1013,16 @@
      ],
      "title": "Luen verkkosivua: linkki, kuva ja video",
      "line": "AI.1-2.T6 AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-planeetoista-ja-tuulesta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Tietoa minikirjasta: planeetat, tuuli ja joki",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:draft-facts-closing",
@@ -839,6 +1061,16 @@
      "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-paasiaisen-ajasta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat pääsiäisen ajasta",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:write-an-invitation",
      "types": [
       "G2-672"
@@ -855,10 +1087,22 @@
      "line": "AI.1-2.T9 AI.1-2.T10 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-kirje-ja-posti",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kirje Amerikasta",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:short-message",
-     "needs": "fi-literacy-15",
      "title": "Viesti: kuka, missä ja milloin?",
-     "line": "AI.1-2.T10 AI.1-2.T1 AI.1-2.S3"
+     "line": "AI.1-2.T10 AI.1-2.T1 AI.1-2.S3",
+     "types": [
+      "G2-009"
+     ]
     },
     {
      "point": "2:animal-poster",
@@ -905,10 +1149,22 @@
      "line": "AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-koodi-ja-lihakset",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat: koodi, juoksu ja luuranko",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:typing-fluency",
-     "needs": "fi-literacy-16",
      "title": "Kymmenen sormea: isot kirjaimet ja merkit",
-     "line": "AI.1-2.T11 AI.1-2.S3"
+     "line": "AI.1-2.T11 AI.1-2.S3",
+     "types": [
+      "G2-010"
+     ]
     },
     {
      "point": "2:sentence-dictation",
@@ -955,10 +1211,22 @@
      "line": "AI.1-2.T12 AI.1-2.T4 AI.1-2.S4"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-mie-olen-eero",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Mie olen Eero",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:languages-around-us",
-     "needs": "fi-literacy-17",
      "title": "Kieliä ympärilläni",
-     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4"
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4",
+     "types": [
+      "G2-011"
+     ]
     },
     {
      "point": "2:body-language-and-views",
@@ -967,6 +1235,16 @@
      ],
      "title": "Ilmeet ja eleet kertovat",
      "line": "AI.1-2.T4 AI.1-2.S1"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-laulusta-ja-sormilla-lukemisesta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Runoja, valaan laulu ja sormilla lukeminen",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:voice-and-effect",
@@ -999,21 +1277,37 @@
     },
     {
      "point": "2:digital-story",
-     "needs": "fi-literacy-18",
      "title": "Digitarina: kuva, ääni ja teksti",
-     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3"
+     "line": "AI.1-2.T10 AI.1-2.T9 AI.1-2.S3",
+     "types": [
+      "G2-012"
+     ]
     },
     {
      "point": "2:talk-about-a-film",
-     "needs": "fi-literacy-19",
      "title": "Katsomme elokuvan: ennen ja jälkeen",
-     "line": "AI.1-2.T8 AI.1-2.T6 AI.1-2.S2 AI.1-2.S4"
+     "line": "AI.1-2.T8 AI.1-2.T6 AI.1-2.S2 AI.1-2.S4",
+     "types": [
+      "G2-013"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-jannitysta-ja-pelia",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat, joista tulisi elokuva",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:game-rules",
-     "needs": "fi-literacy-20",
      "title": "Pelin säännöt: lue ja selitä",
-     "line": "AI.1-2.T1 AI.1-2.T6 AI.1-2.S1 AI.1-2.S2"
+     "line": "AI.1-2.T1 AI.1-2.T6 AI.1-2.S1 AI.1-2.S2",
+     "types": [
+      "G2-014"
+     ]
     },
     {
      "point": "2:present-with-cue-cards",
@@ -1022,6 +1316,16 @@
      ],
      "title": "Ensimmäinen esitelmäni: lempieläin",
      "line": "AI.1-2.T1 AI.1-2.T3 AI.1-2.S1"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjasta-esitelmaksi",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjasta pieneksi esitelmäksi",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "2:publish-and-share",
@@ -1060,6 +1364,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-kahden-sukupolven-tarinat",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Lukunäyte: valitsen parhaan sivuni",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "2:what-i-knew-what-i-learned",
      "types": [
       "G2-924"
@@ -1092,6 +1406,16 @@
      ],
      "title": "Oma tavoitteeni lukijana ja kirjoittajana",
      "line": "AI.1-2.T5 AI.1-2.T13 AI.1-2.S4"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "kesan-lukupino-2-luokka",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kesän lukupino",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   }
@@ -1105,8 +1429,8 @@
    "fi2-ai-puhe",
    "fi2-ai-kirjat",
    "fi2-ai-sadut-runot",
-   "fi2-ai-tarina",
    "fi2-ai-yhdyssanat",
+   "fi2-ai-tarina",
    "fi2-ai-sanat",
    "fi2-ai-tieto",
    "fi2-ai-ohje-kirje",

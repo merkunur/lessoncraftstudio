@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 1146,
+ "count": 1159,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -3108,6 +3108,34 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/hirvi-kesa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-kevat": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-syksy": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-talvi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/hissi": {
    "kind": "new",
    "vocabKey": null,
@@ -3527,6 +3555,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/karpalo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/kas-tomaten": {
    "kind": "new",
@@ -3989,6 +4024,13 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/lakka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/laks-hopper": {
    "kind": "new",
@@ -4634,6 +4676,13 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/muikku": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/myra-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -5025,6 +5074,20 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/panttipullo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/panttitolkki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/paper-linje": {
    "kind": "new",
@@ -6174,6 +6237,13 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/sorkanjaljet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/sormi-huulilla": {
    "kind": "new",
    "vocabKey": null,
@@ -6405,6 +6475,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sudenmarja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/sufganiot": {
    "kind": "new",
    "vocabKey": null,
@@ -6474,6 +6551,13 @@
    "page": true,
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/suopursu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/suppe": {
    "kind": "new",
@@ -6866,6 +6950,13 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/valmentaja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/vanha-purjelaiva": {
    "kind": "new",

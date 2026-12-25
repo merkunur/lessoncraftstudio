@@ -14069,5 +14069,29 @@
   "G1-185": {
     "title": "Step-by-Step Instructions",
     "instruction": "Draw what the instruction says. Then find the line that is wrong."
+  },
+  "G2-145": {
+    "title": "Times Tables 1 to 5 and 10, Mixed (Finnish)",
+    "instruction": "Recall the products and solve the short stories."
+  },
+  "G2-146": {
+    "title": "Plus, Minus, Times or Divide? (Finnish)",
+    "instruction": "Choose the sign and write the whole calculation yourself."
+  },
+  "G2-147": {
+    "title": "Litres and Decilitres in the Kitchen (Finnish)",
+    "instruction": "Convert litres to decilitres, compare and calculate."
+  },
+  "G3-195": {
+    "title": "Tenths: 3/10 Is 0.3 (Finnish)",
+    "instruction": "Read the number line and compare decimals and fractions."
+  },
+  "G3-196": {
+    "title": "Freezing or Warm? Temperatures Below Zero (Finnish)",
+    "instruction": "Read and compare temperatures above and below zero."
+  },
+  "G3-197": {
+    "title": "Block Programs with Repeat (Finnish)",
+    "instruction": "Run the programs with a repeat block and find the block that is not needed."
   }
 }

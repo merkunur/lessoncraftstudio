@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1146,
+ "count": 1159,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -479,6 +479,10 @@
   "sachunterricht/heratyskello-seitseman": "7dbb6ded270eab70f00bd52b5dcd1e570ff3db3f",
   "sachunterricht/heratyskello-seitseman-linje": "6a1cd78db83392a7b22db8a2bb320f7b4dacf26e",
   "sachunterricht/herbstzeitlose": "29a75029087c67099ca37e8cb6ea736cfbd7a4a9",
+  "sachunterricht/hirvi-kesa": "2a0a32a917a2adfe323a20a679edca786f7cdc48",
+  "sachunterricht/hirvi-kevat": "c39115f0a692acfed731c0a0404e0e93b927a53a",
+  "sachunterricht/hirvi-syksy": "2807788f0507411e4a2b5e7fd28c1b36901637fc",
+  "sachunterricht/hirvi-talvi": "b81dc581a6adc50a9cb2bd6bc6fa1bfbbf24929b",
   "sachunterricht/hissi": "b9353eb6ba1aea12ed5825fd24ce7e81d928b431",
   "sachunterricht/hissi-linje": "a7317d62c36feba1848447dc9d5350116d49d310",
   "sachunterricht/hjartvaffla": "a77f4218ee07a76225da2db05a52e604912b2c0b",
@@ -539,6 +543,7 @@
   "sachunterricht/karhunpentu": "b2fbb15ab6d5ecfd1842cfe3ea7004e34c90edc3",
   "sachunterricht/karhunpentu-linje": "4fc433d7503c328cce8a0123af193fd0074a24e2",
   "sachunterricht/karljohan": "3f1f1133697b78482b46ab64ceac3be896cfdca4",
+  "sachunterricht/karpalo": "5edba548918a6bac082c086040c17fb309080e23",
   "sachunterricht/kas-tomaten": "3f912d2aff54a2b2ee5a6d32aaed518aa92ab5af",
   "sachunterricht/kastanie": "78d23da54b5b8d72ff84cdd70ca27d01ebe2680f",
   "sachunterricht/kastanienblatt": "a36d248468b8c326a316d79a2a6002bd66fba31e",
@@ -605,6 +610,7 @@
   "sachunterricht/laerm": "9aa91c3ee2446bfb4ba6b7f86e688e9fa0cf72ad",
   "sachunterricht/lakare-vuxen": "50eea69148337588a93e64d6bb5831e816178733",
   "sachunterricht/lake-linje": "dd48a79427cdeaea804bc6eb43ebd5abadc8feab",
+  "sachunterricht/lakka": "8ceb9f06c93d9c27b0f32c3a5a6e07236b932153",
   "sachunterricht/laks-hopper": "ea6318062b86cf1011da9666a73e90ab228beab9",
   "sachunterricht/laksetrapp": "078d89ee0cb7acbab28c6f375b3364d143b7d236",
   "sachunterricht/lamb-linje": "5b0a470127da5cb4ca7a3aae668a352603270d47",
@@ -697,6 +703,7 @@
   "sachunterricht/muehle": "b1054c4b0a42c49b040e116e3ac9afff950ce502",
   "sachunterricht/muell-am-bach": "6fd94ad734b80f6a2f703e907f2fc84550a18eab",
   "sachunterricht/mug-linje": "1ed965f9e9153f7f535dc15f3c7f5fc503469854",
+  "sachunterricht/muikku": "8b5f1e187888704c881ddc691a425cd15428a387",
   "sachunterricht/myra-ovan": "efb38ff2f843807512c85b87a911f059b7de2bfd",
   "sachunterricht/myrstack": "f8495d3bd2b5938976ca2331bfb4e897641f0241",
   "sachunterricht/nackros-vit": "4ce2c0186b486b2e8ab3b5510fc60dc67512667f",
@@ -753,6 +760,8 @@
   "sachunterricht/pannkaka-hoppar-linje": "4b14b2167877e177a405a6f57dd1548c75e0c05f",
   "sachunterricht/pannkaka-rullande": "324e65c72e825a893b247a4be068b35d7dabc8da",
   "sachunterricht/pantautomat": "6a2cdafbd892e86316001e07359e8e6a5686d799",
+  "sachunterricht/panttipullo": "fee0d1b9824ec1c1bd21e27b35c16a2733ff87bc",
+  "sachunterricht/panttitolkki": "07150edf8cf93b9239e2aa5495b376a1a522d114",
   "sachunterricht/paper-linje": "10dc5a9a89f92a2fe6b9222828c324bd64aa1f04",
   "sachunterricht/parapluie-retourne": "0710b96c01b177fbfb76bc0e0c0878c1ee3215bd",
   "sachunterricht/passage-pieton": "67b151f554cdddcf85498fa4fb666162fbf824db",
@@ -917,6 +926,7 @@
   "sachunterricht/solaranlage": "5271eef4b43c4f674fa1beef37965d48bc406a5c",
   "sachunterricht/sonnenblumenkerne": "7d8420de4d12f3e8b0c4d000fb1e483b9fc74d8d",
   "sachunterricht/sorciere": "009eb2f0a96e50c244da1721d4f260fa6c1908a7",
+  "sachunterricht/sorkanjaljet": "d2fc75048199cabe0e84d51f032ee6e1d45285e4",
   "sachunterricht/sormi-huulilla": "f6ea09edceded23c1e6a65430ed850f26be8e5bd",
   "sachunterricht/sormi-huulilla-linje": "4793060e927e53abebae8f709d8f37d23bd966c2",
   "sachunterricht/sormus-linje": "f15d089e4b6315b542c7a79a775da6966af1bd69",
@@ -950,6 +960,7 @@
   "sachunterricht/streichhoelzer": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
   "sachunterricht/subway-linje": "882d301190ebfc9917d5de230df61afc96bd6653",
   "sachunterricht/suchbild-strom": "ace8cc148dfa6d372f973ec5f3fd959af9d78aaa",
+  "sachunterricht/sudenmarja": "5518cd72a11ff1137fc5f61017985fcf04b3152b",
   "sachunterricht/sufganiot": "479c3db3a8ad3b641c4f3b1f4eec0bc4e5b9db73",
   "sachunterricht/suklaamuna": "8c16e2f2a8643d7c1ef9a5601da5e5b17eac0622",
   "sachunterricht/suklaamuna-linje": "b61c48abc374b3a14cf1cd796d8cda6e0c0dc05e",
@@ -960,6 +971,7 @@
   "sachunterricht/sunny-linje": "8aa947ab8011cd06b5a047f189267f509ceb4653",
   "sachunterricht/suomen-lippu": "39a514c23542c35fd8c8344b02cdf98780465a09",
   "sachunterricht/suomen-lippu-linje": "3d40a3239e87e7096681965326fbf0d127fab2ed",
+  "sachunterricht/suopursu": "97be340014ed1a06800efb9a2c8bc8ab8d7fd4ca",
   "sachunterricht/suppe": "c87953322ff42328e07ac173f2ec54d944620bb1",
   "sachunterricht/suppe-linje": "daadc1a746a3eb4fb649103deb265e414dbdfcdb",
   "sachunterricht/surprised-linje": "53f0e70ab29e4d176d030a99b7e767678b204814",
@@ -1016,6 +1028,7 @@
   "sachunterricht/uusi-kuu-linje": "d9224d0397111835b6373a2b8d52d274c863f21f",
   "sachunterricht/vaffla-sonder": "7331ebb1b06aa6fba81dfc1dca510ebe17bf4535",
   "sachunterricht/vaktmastare": "1042376b6d87fd9746a50272afff68dcb6e683a4",
+  "sachunterricht/valmentaja": "0b4b9b86bf41ffdca7d9d695f16ad53ed4ae770e",
   "sachunterricht/vanha-purjelaiva": "44f16d920d3fe54624c540ec050a7cc9c8117e8b",
   "sachunterricht/vanha-purjelaiva-linje": "042e89770b713dcc0d5fae1b3392a5a52218dfac",
   "sachunterricht/vappumunkki": "ab215ecd0735898f6c8e8cf0450c3b4d0df989e2",
@@ -4256,6 +4269,34 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/hirvi-kesa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-kevat": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-syksy": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/hirvi-talvi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/hissi": {
    "kind": "new",
    "vocabKey": null,
@@ -4675,6 +4716,13 @@
    "page": true,
    "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
    "accepted": "2026-12-10"
+  },
+  "sachunterricht/karpalo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/kas-tomaten": {
    "kind": "new",
@@ -5137,6 +5185,13 @@
    "page": true,
    "row": "fi-art-1 round 2: line-art twins for the Finnish readers",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/lakka": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/laks-hopper": {
    "kind": "new",
@@ -5782,6 +5837,13 @@
    "row": "art-4 part 2: reader pictures (WISHES.md ART-4, from step-los to camera-manivelle)",
    "accepted": "2026-12-23"
   },
+  "sachunterricht/muikku": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/myra-ovan": {
    "kind": "new",
    "vocabKey": null,
@@ -6173,6 +6235,20 @@
    "page": true,
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/panttipullo": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
+  "sachunterricht/panttitolkki": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/paper-linje": {
    "kind": "new",
@@ -7322,6 +7398,13 @@
    "row": "art-1: Swedish, Norwegian and French worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
   },
+  "sachunterricht/sorkanjaljet": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/sormi-huulilla": {
    "kind": "new",
    "vocabKey": null,
@@ -7553,6 +7636,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sudenmarja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
+  },
   "sachunterricht/sufganiot": {
    "kind": "new",
    "vocabKey": null,
@@ -7622,6 +7712,13 @@
    "page": true,
    "row": "fi-art-1 round 1: Finnish minikirjat (WISHES-RDR.md, PLAN-300 Pictures)",
    "accepted": "2026-12-24"
+  },
+  "sachunterricht/suopursu": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/suppe": {
    "kind": "new",
@@ -8014,6 +8111,13 @@
    "page": true,
    "row": "art-2 part 2: Swedish, Norwegian and Dutch worksheets and readers (WISHES.md)",
    "accepted": "2026-12-21"
+  },
+  "sachunterricht/valmentaja": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi page batches (round 5)",
+   "accepted": "2026-12-25"
   },
   "sachunterricht/vanha-purjelaiva": {
    "kind": "new",

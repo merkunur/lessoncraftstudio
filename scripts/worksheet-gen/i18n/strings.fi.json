@@ -5255,5 +5255,230 @@
     "title": "Nuolireitti: anna ohje ja testaa se",
     "instruction": "Yksi nuoli puuttuu. Ympyröi oikea nuoli.",
     "printTitle": "Nuolireitti: anna ohje ja testaa se"
+  },
+  "G2-145": {
+    "title": "Kertotaulut 1–5 ja 10 sekaisin",
+    "instruction": "Laske kertolaskuja ulkoa ja ratkaise pienet tarinat.",
+    "printTitle": "Kertotaulut 1–⁠5\nja 10 sekaisin"
+  },
+  "G2-146": {
+    "title": "Sanalliset tehtävät: plus, miinus, kerto vai jako?",
+    "instruction": "Valitse merkki ja kirjoita koko lasku itse.",
+    "printTitle": "Sanalliset tehtävät:\nplus, miinus, kerto\nvai jako?"
+  },
+  "G2-147": {
+    "title": "Litra ja desilitra keittiössä",
+    "instruction": "Muunna litrat desilitroiksi, vertaa ja laske.",
+    "printTitle": "Litra ja desilitra keittiössä"
+  },
+  "G2-154": {
+    "title": "Samannimisten murtolukujen yhteen- ja vähennyslasku",
+    "instruction": "Laske ilman palkkia ja täydennä kokonaiseksi.",
+    "printTitle": "Samannimisten murtolukujen yhteen- ja vähennyslasku"
+  },
+  "G2-167": {
+    "title": "Kirjoita robotille ohjelma",
+    "instruction": "Kirjoita ohjelma, joka vie robotin tavaran ruutuun. Nokka näyttää suunnan.",
+    "printTitle": "Kirjoita robotille ohjelma"
+  },
+  "G2-631": {
+    "title": "Setelit ja vaihtoraha",
+    "instruction": "Laske ostosten hinta ja vaihtoraha.",
+    "printTitle": "Setelit ja vaihtoraha"
+  },
+  "G2-632": {
+    "title": "Kilogramma: punnitse ja vertaa",
+    "instruction": "Laske painoja punnusten ja tarinoiden avulla.",
+    "printTitle": "Kilogramma: punnitse ja vertaa"
+  },
+  "G2-633": {
+    "title": "Kellonajat: kuinka kauan se kestää?",
+    "instruction": "Laske kesto alkamisajasta ja päättymisajasta.",
+    "printTitle": "Kellonajat: kuinka kauan se kestää?"
+  },
+  "G2-637": {
+    "title": "Metri ja senttimetri: arvioi ja mittaa",
+    "instruction": "Valitse yksikkö, muunna ja mittaa oikeita esineitä.",
+    "printTitle": "Metri ja senttimetri: arvioi ja mittaa"
+  },
+  "G2-841": {
+    "title": "Murtoluvut: enemmän osia, pienemmät osat",
+    "instruction": "Kirjoita osa murtolukuna ja vertaa osien kokoa.",
+    "printTitle": "Murtoluvut:\nenemmän osia,\npienemmät osat"
+  },
+  "G2-940": {
+    "title": "Taulukko: rivi, sarake ja oma kysymys",
+    "instruction": "Lue pylväsdiagrammi ja kirjoita siitä oma kysymys.",
+    "printTitle": "Taulukko: rivi, sarake\nja oma kysymys"
+  },
+  "G2-962": {
+    "title": "Reitti kartalla: kulje ja kerro",
+    "instruction": "Täydennä ohje, joka kertoo piirretyn reitin.",
+    "printTitle": "Reitti kartalla: kulje ja kerro"
+  },
+  "G2-963": {
+    "title": "Piste, jana ja suora",
+    "instruction": "Nimeä, mittaa ja piirrä janoja ja suoria.",
+    "printTitle": "Piste, jana ja suora"
+  },
+  "G2-964": {
+    "title": "Piirrä kuviot ruutupaperille",
+    "instruction": "Piirrä kuvio mittojen mukaan ja täydennä puuttuva sivu.",
+    "printTitle": "Piirrä kuviot ruutupaperille"
+  },
+  "G2-967": {
+    "title": "Rakennussuunnitelma kuutioista",
+    "instruction": "Tee suunnitelma rakennuksesta ja lue valmista suunnitelmaa.",
+    "printTitle": "Rakennussuunnitelma kuutioista"
+  },
+  "G2-970": {
+    "title": "Eurot ja sentit, tunnit ja minuutit",
+    "instruction": "Muunna eurot senteiksi ja tunnit minuuteiksi.",
+    "printTitle": "Eurot ja sentit, tunnit ja minuutit"
+  },
+  "G2-971": {
+    "title": "Oma kysely: mitä diagrammi kertoo?",
+    "instruction": "Lue diagrammi. Mitä se kertoo, ja mitä se ei kerro?",
+    "printTitle": "Oma kysely: mitä diagrammi kertoo?"
+  },
+  "G2-973": {
+    "title": "Kertoja, kerrottava ja tulo: laskujen sanat",
+    "instruction": "Kirjoita laskun luvut oikean sanan alle.",
+    "printTitle": "Kertoja, kerrottava\nja tulo: laskujen sanat"
+  },
+  "G3-008": {
+    "title": "Kertolasku neljällä tavalla: välineet, kuva, sanat ja lasku",
+    "instruction": "Yksi tapa on annettu. Näytä sama lasku muilla tavoilla.",
+    "printTitle": "Kertolasku neljällä tavalla:\nvälineet, kuva,\nsanat ja lasku"
+  },
+  "G3-171": {
+    "title": "Tuhannet, sadat, kymmenet ja ykköset",
+    "instruction": "Kirjoita luku ja sen osat ja vertaa lukuja.",
+    "printTitle": "Tuhannet, sadat, kymmenet ja ykköset"
+  },
+  "G3-176": {
+    "title": "Metri, desimetri, senttimetri ja millimetri",
+    "instruction": "Muunna ja vertaa pituuksia ja ratkaise tehtävät.",
+    "printTitle": "Metri, desimetri, senttimetri ja millimetri"
+  },
+  "G3-180": {
+    "title": "Litra ja desilitra",
+    "instruction": "Muunna, laske ja vertaa litroja ja desilitroja.",
+    "printTitle": "Litra ja desilitra"
+  },
+  "G3-181": {
+    "title": "Hinnat allekkain: pilkku pilkun alle",
+    "instruction": "Laske hintoja yhteen ja vähennä. Katso ensin merkki.",
+    "printTitle": "Hinnat allekkain: pilkku pilkun alle"
+  },
+  "G3-182": {
+    "title": "Piirrä ohjeen mukaan ja kirjoita oma ohje",
+    "instruction": "Piirrä viivaimella ohjeen mukaan ja järjestä ohjeen vaiheet.",
+    "printTitle": "Piirrä ohjeen mukaan ja kirjoita oma ohje"
+  },
+  "G3-183": {
+    "title": "Lue ja täydennä taulukko",
+    "instruction": "Täydennä taulukon puuttuvat luvut.",
+    "printTitle": "Lue ja täydennä taulukko"
+  },
+  "G3-195": {
+    "title": "Kymmenesosat: 3/10 on 0,3",
+    "instruction": "Lue lukusuoraa ja vertaa desimaalilukuja ja murtolukuja.",
+    "printTitle": "Kymmenesosat: 3/10 on 0,3"
+  },
+  "G3-196": {
+    "title": "Lämpömittari: pakkasta vai lämmintä?",
+    "instruction": "Lue ja vertaa lämpötiloja nollan ylä- ja alapuolella.",
+    "printTitle": "Lämpömittari:\npakkasta vai lämmintä?"
+  },
+  "G3-197": {
+    "title": "Lohko-ohjelma ja toisto",
+    "instruction": "Aja ohjelma, jossa on toisto, ja etsi turha lohko.",
+    "printTitle": "Lohko-ohjelma ja toisto"
+  },
+  "G3-210": {
+    "title": "Ohjelmoi robotti ruudukossa",
+    "instruction": "Kirjoita ohjelma, joka kiertää esteet. Nokka näyttää, mihin robotti katsoo.",
+    "printTitle": "Ohjelmoi robotti ruudukossa"
+  },
+  "G3-282": {
+    "title": "Tuhat: 10 sataa, 100 kymmentä",
+    "instruction": "Vaihda sadat kymmeniksi ja täydennä tuhanteen.",
+    "printTitle": "Tuhat: 10 sataa, 100 kymmentä"
+  },
+  "G3-283": {
+    "title": "Lue, kirjoita ja näytä lukuja tuhanteen asti",
+    "instruction": "Kirjoita luku numeroin, jaa se osiin ja lue lukusuoraa.",
+    "printTitle": "Lue, kirjoita ja näytä lukuja tuhanteen asti"
+  },
+  "G3-291": {
+    "title": "Yhteenlasku allekkain: selitä vaiheet ja etsi virhe",
+    "instruction": "Tarkista laskut ja valitse, mikä meni väärin.",
+    "printTitle": "Yhteenlasku allekkain:\nselitä vaiheet\nja etsi virhe"
+  },
+  "G3-292": {
+    "title": "Tarkista vastakkaisella laskutoimituksella",
+    "instruction": "Onko vastaus oikein? Tarkista vastakkaisella laskulla.",
+    "printTitle": "Tarkista vastakkaisella laskutoimituksella"
+  },
+  "G3-294": {
+    "title": "Gramma ja kilogramma: arvioi ja punnitse",
+    "instruction": "Muunna ja laske painoja vaa’an avulla.",
+    "printTitle": "Gramma ja kilogramma: arvioi ja punnitse"
+  },
+  "G3-297": {
+    "title": "Summa, erotus, tulo ja osamäärä",
+    "instruction": "Kirjoita laskun luvut oikean sanan alle.",
+    "printTitle": "Summa, erotus, tulo ja osamäärä"
+  },
+  "G3-632": {
+    "title": "Oma tutkimus: kysymyksestä pylväsdiagrammiin",
+    "instruction": "Valitse akselille sopiva väli ja piirrä pylväsdiagrammi.",
+    "printTitle": "Oma tutkimus:\nkysymyksestä\npylväsdiagrammiin"
+  },
+  "G3-633": {
+    "title": "Päässälaskua täysillä sadoilla ja kymmenillä",
+    "instruction": "Mieti, muuttuvatko sadat vai kymmenet. Laske sadan yli.",
+    "printTitle": "Päässälaskua täysillä\nsadoilla ja kymmenillä"
+  },
+  "G3-636": {
+    "title": "Kertolasku osissa: 4 · 37",
+    "instruction": "Jaa luku itse kymmeniin ja ykkösiin ja kerro osat.",
+    "printTitle": "Kertolasku osissa: 4 · 37"
+  },
+  "G3-638": {
+    "title": "Millimetri: mittaa ja piirrä tarkasti",
+    "instruction": "Mittaa ja piirrä janoja millimetrin tarkkuudella.",
+    "printTitle": "Millimetri: mittaa ja piirrä tarkasti"
+  },
+  "G3-639": {
+    "title": "Kuinka pitkä on kilometri?",
+    "instruction": "Muunna matkoja ja lue pituudet kartasta.",
+    "printTitle": "Kuinka pitkä on kilometri?"
+  },
+  "G3-640": {
+    "title": "Desimaalipilkku hinnoissa ja pituuksissa",
+    "instruction": "Kirjoita hinnat ja pituudet pilkun avulla ja ilman pilkkua.",
+    "printTitle": "Desimaalipilkku hinnoissa ja pituuksissa"
+  },
+  "G3-641": {
+    "title": "Pyöristäminen euroihin: riittääkö raha?",
+    "instruction": "Arvioi ostokset ja vastaa, riittääkö raha.",
+    "printTitle": "Pyöristäminen euroihin: riittääkö raha?"
+  },
+  "G3-850": {
+    "title": "Bussin aikataulu",
+    "instruction": "Laske aikataulusta, kuinka kauan matka kestää.",
+    "printTitle": "Bussin aikataulu"
+  },
+  "G3-853": {
+    "title": "Laskujärjestys: ensin kerto- ja jakolasku",
+    "instruction": "Laske oikeassa järjestyksessä ja korjaa virheet.",
+    "printTitle": "Laskujärjestys: ensin kerto- ja jakolasku"
+  },
+  "G3-989": {
+    "title": "Kertolasku allekkain",
+    "instruction": "Laske allekkain, myös kolminumeroisilla luvuilla.",
+    "printTitle": "Kertolasku allekkain"
   }
 }

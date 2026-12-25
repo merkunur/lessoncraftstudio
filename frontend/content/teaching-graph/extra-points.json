@@ -12645,6 +12645,48 @@
    "strand": "Logical Reasoning",
    "code": "READINESS:coding",
    "skill": "Put the steps of a task in order, follow a step-by-step drawing instruction exactly, and write and correct an instruction that a friend tests"
+  },
+  {
+   "tp": "2:tables-1-to-5-and-10-mixed",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "3.OA.C.7",
+   "skill": "Recall the times tables of 1 to 5 and 10 in any order, find a missing factor and compare products"
+  },
+  {
+   "tp": "2:choose-the-operation",
+   "grade": "2",
+   "strand": "Operations & Algebraic Thinking",
+   "code": "3.OA.A.3",
+   "skill": "Decide from a short story whether to add, subtract, multiply or divide, and write and solve the calculation"
+  },
+  {
+   "tp": "2:litre-and-decilitre",
+   "grade": "2",
+   "strand": "Measurement & Data",
+   "code": "3.MD.A.2",
+   "skill": "Read a measuring jug in decilitres, change litres to decilitres and back, and add and compare amounts of liquid"
+  },
+  {
+   "tp": "3:tenths-and-decimals",
+   "grade": "3",
+   "strand": "Fractions",
+   "code": "4.NF.C.6",
+   "skill": "Write tenths as a fraction and as a decimal, find them on the number line, and compare and order decimals with one decimal place"
+  },
+  {
+   "tp": "3:temperatures-below-zero",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "6.NS.C.5",
+   "skill": "Read a thermometer above and below zero, compare and order temperatures, and work out how many degrees the temperature changes"
+  },
+  {
+   "tp": "3:block-program-repeat",
+   "grade": "3",
+   "strand": "Logical Reasoning",
+   "code": "READINESS:coding",
+   "skill": "Run a block program with a repeat block, find a block that is not needed, and write a shorter program with a repeat"
   }
  ]
 }

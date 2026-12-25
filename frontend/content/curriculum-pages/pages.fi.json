@@ -25,7 +25,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 158,
+    "lessons": 161,
     "parts": 2,
     "partsTaught": 2
    },
@@ -312,6 +312,25 @@
           {
            "n": 6,
            "title": "Salakirjoitus"
+          }
+         ]
+        },
+        {
+         "unit": "lauseiden-lukeminen-1-luokka",
+         "unitTitle": "Luen lauseita ja toimin ohjeen mukaan",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lue ja väritä"
+          },
+          {
+           "n": 5,
+           "title": "Totta vai tarua? Lue ja tarkista"
+          },
+          {
+           "n": 6,
+           "title": "Lue ja tee: kaksi ohjetta"
           }
          ]
         },

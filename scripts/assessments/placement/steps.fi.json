@@ -123,5 +123,101 @@
    "fi3-ma-kertolasku-allekkain",
    "3:times-tables#kerro-taysilla-kymmenilla"
   ]
+ ],
+ "letters-sounds": [
+  [
+   "fi1-ai-kirjaimet-1",
+   "1:letter-sound-intro"
+  ],
+  [
+   "fi1-ai-kirjaimet-2",
+   "K:sound-position#kuuluuko-n-sanassa"
+  ],
+  [
+   "fi1-ai-kirjaimet-3",
+   "1:front-or-back-vowel"
+  ],
+  [
+   "fi1-ai-kirjaimet-3",
+   "1:phoneme-boxes"
+  ],
+  [
+   "fi1-ai-tekstaus",
+   "K:letter-identification"
+  ],
+  [
+   "fi1-ai-tekstaus",
+   "1:letter-sound-intro#b-f-ja-g-seka-vieraat"
+  ]
+ ],
+ "blending-decoding": [
+  [
+   "fi1-ai-kirjaimet-1",
+   "1:word-families-syllable-reading"
+  ],
+  [
+   "fi1-ai-kirjaimet-1",
+   "K:word-picture-match"
+  ],
+  [
+   "fi1-ai-kirjaimet-2",
+   "1:letter-sound-intro#kirjaimet-a-ja-k"
+  ],
+  [
+   "fi1-ai-tavut",
+   "1:word-families-syllable-reading#yhdista-tavut-sanaksi"
+  ],
+  [
+   "fi1-ai-sanat",
+   "K:word-picture-match#yhdista-sana-ja-kuva"
+  ],
+  [
+   "fi1-ai-lauseet",
+   "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista"
+  ],
+  [
+   "fi1-ai-tarinat",
+   "1:story-key-details"
+  ]
+ ],
+ "spelling-patterns": [
+  [
+   "fi1-ai-kirjaimet-2",
+   "1:sound-dictation"
+  ],
+  [
+   "fi1-ai-pitkat-aanteet",
+   "1:long-or-short-vowel"
+  ],
+  [
+   "fi1-ai-pitkat-aanteet",
+   "1:first-double-consonants"
+  ],
+  [
+   "fi1-ai-sanat",
+   "1:spell-picture-words"
+  ],
+  [
+   "fi1-ai-sanat",
+   "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan"
+  ]
+ ],
+ "sentence-writing": [
+  [
+   "fi1-ai-lauseet",
+   "1:cloze"
+  ],
+  [
+   "fi1-ai-lauseet",
+   "K:capital-letter"
+  ],
+  [
+   "fi1-ai-tekstaus",
+   "K:spaces-between-words"
+  ],
+  [
+   "fi1-ai-kirjoitan",
+   "1:revise-and-edit-checklist"
+  ]
  ]
 }

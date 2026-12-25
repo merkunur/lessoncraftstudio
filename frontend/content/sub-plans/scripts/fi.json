@@ -566,6 +566,21 @@
      "say": "”Etsi ensin tie sormella. Piirrä se sitten kynällä ja väritä tie. Kun olet valmis, väritä koko kuva.”",
      "first": "Kulkekaa arkin alkua yhdessä sormella. ”Mitä teen, kun tie loppuu? Palaan edelliseen risteykseen.”",
      "stuck": "Oppilas lähtee maalista ja kulkee tietä takaperin. Umpikujan hän merkitsee pienellä pisteellä."
+    },
+    "K-410": {
+     "say": "”Kulje perille aakkosten järjestyksessä. Valitse jokaisessa risteyksessä kivi, jossa on seuraava kirjain.”",
+     "first": "Lue otsikko ja kysy, mihin eläin on menossa. Sanokaa aakkoset ääneen ja etsikää kolme ensimmäistä kiveä yhdessä.",
+     "stuck": "Oppilas katsoo aakkostaulua ja vetää viivan yli niistä kirjaimista, joissa on jo käyty."
+    },
+    "K-409": {
+     "say": "”Kulje perille aakkosten järjestyksessä. Etsi risteyksessä aina se kirjain, joka tulee seuraavaksi.”",
+     "first": "Sanokaa aakkoset ääneen ja etsikää reitin alku yhdessä. Kysy: ”Mikä kirjain tulee tämän jälkeen?”",
+     "stuck": "Oppilas pitää sormea luokan aakkostaululla ja siirtää sitä yhden kirjaimen joka kivellä."
+    },
+    "K-411": {
+     "say": "”Kulje perille laskemalla yhdestä kahteenkymmeneen. Mene jokaisessa risteyksessä ympyrään, jossa on seuraava luku.”",
+     "first": "Laskekaa yhdessä ääneen yhdestä kahteenkymmeneen. Etsikää sitten arkilta sormella luvut 1, 2 ja 3.",
+     "stuck": "Oppilas sanoo luvun ääneen ja etsii sen vierestä seuraavan. Jos reitti katkeaa, hän palaa viimeiseen varmaan lukuun."
     }
    }
   },
@@ -575,6 +590,11 @@
      "say": "”Kuvat näyttävät samalta, mutta alemmassa on viisi virhettä. Ympyröi jokainen ja rastita yksi ruutu, kun löydät sen. Katso myös värejä.”",
      "first": "Seiso luokan edessä, pyydä oppilaita sulkemaan silmänsä ja muuta yksi asia, esimerkiksi kääri hiha. ”Mikä muuttui?” Samalla tavalla verrataan kuvia.",
      "stuck": "Oppilas jakaa kuvan mielessään neljään osaan ja vertaa yhtä osaa kerrallaan ylhäältä alkaen."
+    },
+    "K-399": {
+     "say": "”Kaksi kuvaa näyttää samalta, mutta alemmasta puuttuu jotakin. Etsi puuttuvat kohdat ja ympyröi ne. Rastita ruutu jokaisesta, jonka löydät.”",
+     "first": "Laita pöydälle neljä tavaraa. Oppilaat sulkevat silmänsä, ja otat yhden pois. ”Mikä puuttuu?” Katsokaa sitten arkin ylempi kuva ja kertokaa, mitä siinä on.",
+     "stuck": "Oppilas osoittaa ylemmästä kuvasta yhden asian kerrallaan ja etsii saman alemmasta. Jos sitä ei ole, puuttuva kohta on löytynyt."
     }
    }
   },
@@ -1279,6 +1299,570 @@
      "say": "”Arkilla on matkoja metreinä ja kilometreinä. Muista yksi asia: kilometri on tuhat metriä.”",
      "first": "Kirjoita taululle 1 km = 1 000 m ja sen alle 5 km 30 m. ”Viisi kilometriä on viisituhatta metriä. Kun siihen lisätään kolmekymmentä, tulee 5 030 metriä.” Kysy, miksi satojen paikalla on nolla.",
      "stuck": "Oppilas sanoo kilometrit ensin tuhansina: yksi kilometri on tuhat, kaksi kilometriä kaksituhatta. Metrit otetaan mukaan vasta sitten."
+    }
+   }
+  },
+  "K:pre-writing-strokes": {
+   "byType": {
+    "K-385": {
+     "say": "”Nyt lämmitellään käsi kirjoittamista varten. Aloita oranssista pisteestä, seuraa nuolta ja vedä viiva rauhassa loppuun asti.”",
+     "first": "Piirtäkää ensin samat viivat ilmaan isolla liikkeellä. Näytä taululla yksi viiva: kynä alas pisteeseen, veto nuolen suuntaan, kynä ylös.",
+     "stuck": "Oppilas kulkee viivan ensin sormella kaksi kertaa. Sitten hän vetää sen kynällä ja sanoo ääneen, milloin kynä pysähtyy."
+    },
+    "G1-433": {
+     "say": "”Kuvassa on viisi eläintä piilossa. Etsi ne ja vahvista jokaisen eläimen ääriviivat kynällä.”",
+     "first": "Lue otsikon kysymys ääneen ja kysy, mitä eläimiä sellaisesta paikasta voisi löytyä. Etsikää ensimmäinen eläin yhdessä. Oppilas näyttää, mihin kohtaan se on piiloutunut.",
+     "stuck": "Peitä puolet kuvasta paperilla. Oppilas etsii ensin yhdestä puoliskosta ja sitten toisesta."
+    },
+    "G1-431": {
+     "say": "”Vahvista ensin koko kuvan viivat. Lue tai kuuntele sitten kysymys ja piirrä vastaus kuvaan. Saat itse keksiä, mitä piirrät.”",
+     "first": "Lue arkin kysymys ääneen kahteen kertaan. Kerää luokalta kolme erilaista vastausta. Kaikki käyvät, kunhan ne sopivat paikkaan.",
+     "stuck": "Kysy: ”Mitä kertoisit tästä kuvasta kaverille?” Oppilas piirtää sen, minkä sanoi."
+    },
+    "G1-429": {
+     "say": "”Piirrä kuva pisteviivoja pitkin. Tee ensin isot muodot ja vasta sitten pienet yksityiskohdat.”",
+     "first": "Lue kuvan nimi ja kysykää yhdessä, mitä kaikkea kuvassa tapahtuu. Näytä, että paperia saa kääntää, jotta käsi ei peitä viivaa.",
+     "stuck": "Oppilas valitsee kuvasta yhden ison esineen ja tekee sen valmiiksi. Muut kohdat tulevat vuorollaan."
+    },
+    "K-430": {
+     "say": "”Kuva on tehty muodoista. Piirrä jokainen muoto katkoviivaa pitkin ja väritä lopuksi kaikki ympyrät.”",
+     "first": "Etsikää yhdessä kuvasta ympyrä ja jokin muoto, jossa on kulmia. Näytä taululla, miten viiva kulkee kulmaan asti ja pysähtyy siihen.",
+     "stuck": "Oppilas kulkee muodon ensin sormella. Kulmassa kynä pysähtyy ja lähtee sitten uuteen suuntaan."
+    },
+    "K-246": {
+     "say": "”Tässä viiva kiertää silmukoita ja spiraaleja. Aloita oranssista pisteestä ja anna kynän liukua pysähtymättä loppuun asti.”",
+     "first": "Piirtäkää ilmaan ensin iso silmukka ja sitten spiraali, joka kiertää sisään päin. Näytä taululla, että kynä ei nouse kesken matkan.",
+     "stuck": "Oppilas kulkee kuvion sormella ja sanoo ”ympäri, ympäri”. Sitten hän tekee saman kynällä, ensin isona paperin kääntöpuolelle."
+    },
+    "K-247": {
+     "say": "”Näillä riveillä käsi saa tehdä töitä: kulmia, kaaria ja kierteitä. Aloita aina oranssista pisteestä ja etene nuolen suuntaan.”",
+     "first": "Piirtäkää jokainen rivin kuvio ensin sormella ilmaan. Kysy: ”Missä kohdassa kynä kääntyy? Missä se liukuu?”",
+     "stuck": "Oppilas tekee rivistä vain alkuosan, mutta rauhassa ja tarkasti. Vaikeimman kuvion hän harjoittelee ensin isona paperin kääntöpuolelle."
+    }
+   }
+  },
+  "K:count-syllables": {
+   "byType": {
+    "K-541": {
+     "say": "”Sano kuvan sana ja taputa sen tavut. Väritä yksi ympyrä jokaista taputusta kohti ja kirjoita taputusten määrä.”",
+     "first": "Taputtakaa yhdessä omia nimiä: Ai-no, Mu-ham-mad, Leo. ”Montako taputusta?” Nimetkää sitten arkin kuvat ääneen ja tehkää ensimmäinen kohta yhdessä.",
+     "stuck": "Oppilas pitää kättä leuan alla ja sanoo sanan hitaasti. Leuka laskee jokaisella tavulla. Hän siirtää yhden napin jokaista tavua kohti."
+    }
+   }
+  },
+  "K:rhyme": {
+   "byType": {
+    "K-352": {
+     "say": "”Sano molempien kuvien nimet. Kuulostavatko sanojen loput samalta? Jos kuulostavat, ympyröi O, oikein. Jos eivät, ympyröi V, väärin.”",
+     "first": "Kirjoita taululle O ja V ja sano, mitä ne tarkoittavat. Sano sanaparit kivi – rivi ja kivi – melu. Oppilaat nostavat peukalon, kun sanat rimmaavat. Nimetkää arkin kuvat yhdessä ennen kuin kukaan aloittaa.",
+     "stuck": "Sano sanat oppilaalle venyttäen loppua: ”Kuuntele vain sanan loppu.” Hän toistaa sanat itse ja päättää sitten."
+    }
+   }
+  },
+  "K:beginning-sounds": {
+   "byType": {
+    "K-535": {
+     "say": "”Sano kahden kuvan nimet. Alkavatko sanat samalla äänteellä? Jos alkavat, ympyröi O, oikein. Jos eivät, ympyröi V, väärin.”",
+     "first": "Kirjoita taululle O ja V ja sano, mitä ne tarkoittavat. Venytä yhdessä sanoja: mmmato, mmmuna. ”Sama alku!” Sitten mmmato, sssilta. ”Eri alku.” Nimetkää arkin kuvat.",
+     "stuck": "Oppilas sanoo vain sanan ensimmäisen äänteen ja katsoo, missä asennossa suu on. Sitten hän tekee saman toiselle sanalle."
+    },
+    "K-221": {
+     "say": "”Sano kuvan nimi. Mikä äänne kuuluu ihan ensimmäisenä? Kirjoita sen kirjain.”",
+     "first": "Nimetkää kaikki kuvat yhdessä. Sano yksi sana venyttäen alkua ja pyydä luokkaa sanomaan pelkkä alkuäänne. Joku kirjoittaa sen kirjaimen taululle.",
+     "stuck": "Oppilas etsii kirjaimen luokan aakkostaululta. Kysy: ”Mikä muu sana alkaa samalla äänteellä?”"
+    },
+    "K-228": {
+     "say": "”Sano kuvan nimi. Mikä äänne kuuluu ensimmäisenä? Vedä viiva kuvasta sen kirjaimen laatikkoon.”",
+     "first": "Lukekaa laatikoiden kirjaimet ja sanokaa niiden äänteet. Sano sana, joka alkaa yhdellä niistä, ja luokka näyttää oikeaa laatikkoa. Nimetkää sitten arkin kuvat.",
+     "stuck": "Oppilas ottaa yhden kirjaimen kerrallaan ja etsii siihen kaikki sopivat kuvat. Sitten tulee seuraava kirjain."
+    }
+   }
+  },
+  "K:long-and-short-words": {
+   "byType": {
+    "K-904": {
+     "say": "”Osa sanoista on lyhyitä ja osa pitkiä. Taputa jokainen sana ja vertaa, montako taputusta tuli.”",
+     "first": "Sano sanat meri ja hiekanjyvä. ”Meri on suuri ja hiekanjyvä pieni, mutta kumpi sana on pidempi?” Taputtakaa molemmat. Lue arkin ohje ääneen ja tehkää ensimmäinen kohta yhdessä.",
+     "stuck": "Oppilas piirtää viivan jokaisesta taputuksesta. Pisin viivarivi on pisin sana. Kuvan koolla ei ole merkitystä."
+    }
+   }
+  },
+  "K:segment-phonemes": {
+   "byType": {
+    "K-329": {
+     "say": "”Sano sana hyvin hitaasti. Piirrä yksi piste jokaisesta äänteestä, jonka kuulet. Laske pisteet ja kirjoita määrä.”",
+     "first": "Venyttäkää yhdessä sana melu: m – e – l – u. Nosta yksi sormi jokaisesta äänteestä. ”Neljä sormea, neljä pistettä.” Nimetkää arkin kuvat.",
+     "stuck": "Oppilas siirtää napin jokaisesta äänteestä samalla, kun hän sanoo sanan. Pitkä äänne kuulostaa pitkältä, ja se saa kaksi pistettä."
+    },
+    "K-330": {
+     "say": "”Sanan ensimmäinen kirjain on jo paikallaan. Sano sana hitaasti ja kirjoita jokaiseen tyhjään ruutuun yksi kirjain.”",
+     "first": "Piirrä taululle neljä ruutua ja kirjoita ensimmäiseen t. ”Sana on talo. Mitä kuulet t:n jälkeen?” Täyttäkää ruudut yhdessä vasemmalta oikealle. Jos arkin sanassa on kaksoiskonsonantti, niin kuin sanassa mutta, sama kirjain tulee kahteen ruutuun peräkkäin: kirjoittakaa se sana yhdessä.",
+     "stuck": "Oppilas osoittaa ruutuja sormella ja sanoo jokaisen kohdalla yhden äänteen. Vasta sitten hän kirjoittaa."
+    }
+   }
+  },
+  "1:front-or-back-vowel": {
+   "byType": {
+    "G1-001": {
+     "say": "”Tänään tarkkaillaan, kuuluuko sanassa a vai ä, o vai ö, u vai y. Sano sana ensin ääneen ja kirjoita vasta sitten.”",
+     "first": "Sano parit talli – tälli ja suu – syy. Oppilaat kuuntelevat ja katsovat suun asentoa. Nimetkää arkin kuvat ja lue jokaisen tehtävän ohje ääneen. Lue sana itse ääneen, jos siinä on kaksoiskonsonantti: oppilas kirjoittaa vain vokaalin.",
+     "stuck": "Kirjoita kaksi vokaalia oppilaan eteen. Hän sanoo sanan kummallakin ja kuuntelee, kumpi on oikea sana."
+    }
+   }
+  },
+  "1:rhyming": {
+   "byType": {
+    "G1-309": {
+     "say": "”Rivin ensimmäinen kuva kertoo sanan. Etsi kuva, jonka nimi rimmaa sen kanssa, ja kirjoita sana viivalle.”",
+     "first": "Nimetkää kaikki kuvat yhdessä. Sano yksi sana ja kysy, mikä muu sana loppuu samalla tavalla. Kirjoita pari taululle allekkain ja ympyröi yhteinen loppu. Jos sanassa on kaksoiskonsonantti, kirjoita se taululle malliksi.",
+     "stuck": "Oppilas sanoo ensimmäisen sanan jokaisen kuvan sanan vieressä: rimmaako? Kirjoittaessaan hän sanoo sanan tavu kerrallaan."
+    },
+    "G1-343": {
+     "say": "”Isoilla kuvilla on riimiparinsa sanapankissa. Etsi, mitkä sanat rimmaavat keskenään, ja kirjoita ne ison kuvan alle.”",
+     "first": "Nimetkää isot kuvat ja sanapankin kuvat. Sanokaa iso kuva ja jokin sanapankin sana peräkkäin ja kuunnelkaa sanojen loput.",
+     "stuck": "Oppilas ottaa yhden ison kuvan kerrallaan ja kokeilee siihen jokaista sanapankin sanaa ääneen."
+    },
+    "G1-344": {
+     "say": "”Lue vihje. Vastaus on kuvassa ja se rimmaa vihjeen sanan kanssa. Kirjoita se.”",
+     "first": "Lue yksi vihje ääneen kahteen kertaan ja etsikää yhdessä sana, joka rimmaa. Nimetkää arkin kuvat.",
+     "stuck": "Oppilas ympyröi vihjeestä sanan, jonka kanssa pitää rimmata, ja sanoo sen jokaisen kuvan nimen vieressä."
+    }
+   }
+  },
+  "1:word-families-syllable-reading": {
+   "byType": {
+    "G1-330": {
+     "say": "”Lue ensin taulukon tavut ääneen. Sano sitten kuvan sana ja ympyröi se tavu, jolla sana alkaa.”",
+     "first": "Lukekaa taulukko yhdessä riveittäin. Hyppää sitten: osoita tavuja sekaisin ja luokka lukee. Sano yksi sana ja kysy sen ensimmäinen tavu.",
+     "stuck": "Oppilas taputtaa sanan ja sanoo vain ensimmäisen taputuksen. Sitten hän lukee kuvan alla olevat tavut ja etsii saman."
+    }
+   }
+  },
+  "1:syllable-vowel": {
+   "byType": {
+    "G1-329": {
+     "say": "”Jokaisessa tavussa on ainakin yksi vokaali. Lue sana ja piirrä piste jokaisen vokaalin kohdalle tavukaaren sisään.”",
+     "first": "Lukekaa vokaalit ääneen: a, e, i, o, u, y, ä, ö. Kirjoita taululle ka-la ja piirrä kummankin tavun alle kaari. ”Missä vokaali on?” Katsokaa myös arkin malli. Lue sanat ensin luokan kanssa ääneen, sillä kaksoiskonsonantteja ei ole vielä opetettu.",
+     "stuck": "Oppilas peittää sanan niin, että vain yksi tavu näkyy. Hän kysyy itseltään: ”Mikä kirjaimista on vokaali?”"
+    }
+   }
+  },
+  "1:syllables-split": {
+   "byType": {
+    "G1-326": {
+     "say": "”Sanasta puuttuu yksi tavu. Sano kuvan sana, kuuntele, mikä tavu puuttuu, ja kirjoita se.”",
+     "first": "Kirjoita taululle ki__ ja piirrä viereen kivi. ”Sano sana kahdessa osassa. Mikä osa puuttuu?” Nimetkää arkin kuvat ja lue ohje ääneen.",
+     "stuck": "Oppilas taputtaa sanan ja etsii tavun, jonka kohdalla on tyhjä laatikko."
+    },
+    "G1-325": {
+     "say": "”Lue sana kuvan vierestä. Kirjoita se viivalle ja laita jokaisen tavun väliin tavuviiva.”",
+     "first": "Kirjoita taululle tarina. Taputtakaa sana ja kirjoita sitten ta-ri-na. ”Tavuviiva tulee siihen, missä kädet ovat erillään.”",
+     "stuck": "Oppilas lukee sanan ääneen ja vetää kynällä kevyet kaaret tavujen alle. Sitten hän kirjoittaa sanan viivoineen."
+    }
+   }
+  },
+  "1:vowels-in-two-syllables": {
+   "byType": {
+    "G1-008": {
+     "say": "”Joskus kaksi vokaalia on vierekkäin, mutta ne kuuluvat eri tavuihin, niin kuin sanassa lu-ke-a. Taputa sana ja kuuntele, mistä se katkeaa.”",
+     "first": "Taputtakaa sanat lei-pä ja lu-ke-a. ”Kummassa vokaalit pysyvät yhdessä? Kummassa ne eroavat?” Lue tehtävien ohjeet ääneen yksi kerrallaan.",
+     "stuck": "Oppilas sanoo sanan hyvin hitaasti ja kuuntelee, tuleeko vokaalien väliin tauko. Jos tulee, siihen kuuluu tavuviiva."
+    }
+   }
+  },
+  "K:cvc-build": {
+   "byType": {
+    "K-231": {
+     "say": "”Kirjaimet ovat sekaisin. Sano kuvan sana, kuuntele äänteet järjestyksessä ja kirjoita sana oikein.”",
+     "first": "Nimetkää kuvat. Kirjoita taululle kirjaimet l, a, t, o sekaisin: o, t, a, l. Piirrä viereen talo. ”Mitä kuulet ensin? Mitä sitten?” Kirjoittakaa sana yhdessä äänne kerrallaan.",
+     "stuck": "Oppilas vetää viivan kirjaimen yli heti, kun on käyttänyt sen. Ensimmäinen kirjain löytyy sanomalla sanan alku venyttäen."
+    },
+    "K-224": {
+     "say": "”Jokaisesta sanasta puuttuu yksi kirjain. Sano kuvan sana ja kuuntele, mikä äänne on tyhjässä kohdassa.”",
+     "first": "Nimetkää kuvat. Kirjoita taululle k_vi, piirrä viereen kivi ja sano sana ääneen. ”Mitä kuuluu k:n jälkeen?” Lukekaa valmis sana yhdessä.",
+     "stuck": "Oppilas liu’uttaa sormea kirjainten alla ja sanoo sanaa samalla. Sormi pysähtyy tyhjään kohtaan, ja hän kuuntelee, mitä suu sanoo."
+    }
+   }
+  },
+  "1:long-or-short-vowel": {
+   "byType": {
+    "G1-495": {
+     "say": "”Kuuntele, onko sanan vokaali pitkä vai lyhyt. Pitkä vokaali kirjoitetaan kahdella kirjaimella ja lyhyt yhdellä.”",
+     "first": "Sano tuli ja tuuli. Oppilaat vetävät kädellä ilmaan pitkän viivan, kun vokaali on pitkä, ja näpäyttävät sormella, kun se on lyhyt. Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+     "stuck": "Oppilas sanoo sanan kahdella tavalla, lyhyesti ja venyttäen. Kumpi kuulostaa oikealta sanalta?"
+    }
+   }
+  },
+  "1:first-double-consonants": {
+   "byType": {
+    "G1-806": {
+     "say": "”Joskus sanan keskellä on kaksi samaa konsonanttia, niin kuin sanassa mutta. Suu odottaa siinä hetken. Kuuntele, missä sanoissa niin käy.”",
+     "first": "Sano muta ja mutta. Taputtakaa mut-ta: ensimmäinen t päättää tavun, toinen aloittaa seuraavan. Lue tehtävien ohjeet ääneen. Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+     "stuck": "Oppilas taputtaa sanan ja sanoo jokaisen tavun lopun selvästi. Jos sama äänne kuuluu lopussa ja alussa, kirjaimia on kaksi."
+    }
+   }
+  },
+  "1:tuli-tuuli-tulli": {
+   "byType": {
+    "G1-005": {
+     "say": "”Yksi pitkä äänne voi muuttaa koko sanan: tuli, tuuli, tulli. Kuuntele tarkasti, mikä sana sopii.”",
+     "first": "Näyttäkää yhdessä eleillä: tuli lämmittää, tuuli puhaltaa, tulli tutkii laukun. Sano sanat sekaisin, ja luokka näyttää oikean eleen. Kuunneltavat vihjeet löydät arkin opettajan sivulta.",
+     "stuck": "Oppilas lukee kumpaakin sanaa ääneen ja näyttää, mitä se tarkoittaa. Merkitys kertoo, kumpi sopii."
+    }
+   }
+  },
+  "1:letter-sound-intro": {
+   "byType": {
+    "G1-702": {
+     "say": "”Joissakin tavuissa on kaksi eri vokaalia vierekkäin, niin kuin sanoissa auto ja yö. Ne luetaan yhteen, samaan henkäykseen.”",
+     "first": "Lukekaa taululta au, oi, uo, yö. Liu’uta sormea kirjainten alla, ja luokka lukee yhtä aikaa. Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+     "stuck": "Oppilas sanoo sanan ja kuuntelee, kumpi vokaali tulee ensin. Hän kirjoittaa ne samassa järjestyksessä."
+    }
+   }
+  },
+  "1:digraphs": {
+   "byType": {
+    "G1-392": {
+     "say": "”Sanasta puuttuu pitkä vokaali. Sano kuvan sana ja valitse yläreunasta oikea vokaalipari.”",
+     "first": "Nimetkää kaikki kuvat ja lukekaa yläreunan vokaaliparit. Tehkää ensimmäinen kohta yhdessä ja lukekaa valmis sana ääneen.",
+     "stuck": "Oppilas kokeilee sanaan vuorotellen jokaista vokaaliparia ja kuuntelee, milloin siitä tulee kuvan sana."
+    }
+   }
+  },
+  "K:word-picture-match": {
+   "byType": {
+    "K-225": {
+     "say": "”Lue sana loppuun asti, tavu kerrallaan. Vedä sitten viiva kuvaan, joka on sama kuin sana.”",
+     "first": "Peitä kuvat ja lukekaa ensimmäinen sana yhdessä. Vasta sitten katsotaan kuvia. Muistuta, että pelkkä alkukirjain ei riitä.",
+     "stuck": "Kirjoita sana taululle tavuviivoin. Oppilas lukee tavut, sanoo koko sanan ja etsii kuvan."
+    }
+   }
+  },
+  "1:spell-picture-words": {
+   "byType": {
+    "G1-301": {
+     "say": "”Sanapankissa ovat kaikki sanat. Etsi kuvaan sopiva sana ja kirjoita se ruutuihin, yksi kirjain jokaiseen.”",
+     "first": "Lukekaa sanapankki yhdessä ääneen. Laskekaa yhden kuvan ruudut: ”Missä sanassa on yhtä monta kirjainta?”",
+     "stuck": "Oppilas vetää sanapankista yli sanat, jotka on jo käytetty. Jäljelle jäävistä on helpompi valita."
+    }
+   }
+  },
+  "1:read-and-follow": {
+   "byType": {
+    "G1-338": {
+     "say": "”Jokaisessa kohdassa on ohje. Lue se loppuun asti ja tee juuri niin kuin siinä pyydetään.”",
+     "first": "Kirjoita taululle ohje ”Nosta käsi.” ja odota hiljaa, kunnes kaikki ovat lukeneet sen ja tekevät niin. Huomatkaa ero: yksi vai kaikki?",
+     "stuck": "Oppilas alleviivaa ohjeesta sanan, joka kertoo, mitä etsitään, ja lukee sen tavuittain."
+    },
+    "G1-409": {
+     "say": "”Jokaisessa ruudussa on kaksi lausetta. Lue molemmat ennen kuin tartut kynään. Väritä vain se, mitä lauseissa pyydetään.”",
+     "first": "Lukekaa yläreunan värien nimet. Lukekaa ensimmäinen ruutu yhdessä ja kysykää: ”Kuinka monta? Mitä? Minkä väriseksi?”",
+     "stuck": "Oppilas laittaa pienen merkin kuviin, jotka pitää värittää, ja tarkistaa määrän lauseesta. Vasta sitten hän värittää."
+    },
+    "G1-308": {
+     "say": "”Kuvat ovat rivissä, ja laskeminen alkaa lipun kohdalta. Lue ohje, tee juuri niin ja rastita lopuksi pieni ruutu.”",
+     "first": "Laita eteen riviin neljä tavaraa ja sovi, kummasta päästä laskeminen alkaa. Sano: ”Osoita toista. Osoita viimeistä.” Kertaa taululla, mitä tarkoittavat alleviivaa, yliviivaa ja ympyröi.",
+     "stuck": "Oppilas lukee ohjeesta ensin tekosanan ja näyttää liikkeen ilmaan. Sitten hän lukee, mihin kuvaan se tehdään."
+    }
+   }
+  },
+  "1:question-words": {
+   "byType": {
+    "G1-353": {
+     "say": "”Kuka kysyy ihmistä, mitä kysyy asiaa, missä kysyy paikkaa. Lue lause ja ympyröi kysymyssana, jolla korostettua kohtaa kysytään.”",
+     "first": "Kirjoita taululle ”Oona leikkii ulkona.” Alleviivaa ulkona. ”Millä sanalla kysyn tätä?” Tehkää sama sanalle Oona.",
+     "stuck": "Oppilas sanoo lauseen kysymyksenä: ”Missä Oona leikkii?” Jos vastaus on korostettu kohta, kysymyssana on oikea."
+    },
+    "G1-375": {
+     "say": "”Lue sanalapun sana. Mihin kysymykseen se vastaa? Kirjoita sana sen kysymyksen laatikkoon.”",
+     "first": "Lukekaa laatikoiden kysymyssanat. Sano sanoja, ja luokka huutaa kysymyssanan: Leo – kuka, kivi – mikä, koulussa – missä.",
+     "stuck": "Oppilas lukee sanan ja kysyy jokaisella kysymyssanalla: ”Kuka? Mikä? Missä?” Hän kirjoittaa sanan siihen, mihin se vastaa."
+    }
+   }
+  },
+  "1:cloze": {
+   "byType": {
+    "G1-350": {
+     "say": "”Virkkeestä puuttuu sana. Katso kuvaa, lue virke ja etsi puuttuva sana sanapankista.”",
+     "first": "Lukekaa sanapankki yhdessä. Lue ensimmäinen virke niin, että tyhjän kohdalla napautat pöytää. Luokka ehdottaa sanaa.",
+     "stuck": "Oppilas lukee virkkeen ensin loppuun ilman puuttuvaa sanaa. Sitten hän kokeilee sanaa paikalleen ja kuuntelee, onko virkkeessä järkeä."
+    },
+    "G1-368": {
+     "say": "”Jokaisesta virkkeestä puuttuu yksi sana, ja sen kuva on arkilla. Lue virke ja yhdistä se oikeaan kuvaan.”",
+     "first": "Nimetkää kuvat yhdessä. Lue ensimmäinen virke ääneen niin, että tyhjän kohdalla napautat pöytää. Luokka sanoo, mikä kuva siihen sopii.",
+     "stuck": "Oppilas lukee virkkeen ja kysyy itseltään: ”Kuka tai mikä tekee niin?” Sitten hän etsii vastauksen kuvista."
+    }
+   }
+  },
+  "1:unscramble-sentence": {
+   "byType": {
+    "G1-282": {
+     "say": "”Virkkeen sanat ovat sekaisin. Iso alkukirjain näyttää alun ja piste lopun. Kirjoita virke oikeassa järjestyksessä.”",
+     "first": "Kirjoita taululle sanat pallon. – Leo – heittää. ”Mikä on ensin? Mistä tiedät? Mikä on viimeinen?” Lukekaa valmis virke.",
+     "stuck": "Oppilas ympyröi ison alkukirjaimen ja pisteen. Keskelle jäävät sanat hän kokeilee paikoilleen ääneen lukien."
+    },
+    "G1-302": {
+     "say": "”Sanat ovat sekaisin. Viimeisessä sanassa on piste. Etsi aloittava sana ja kirjoita koko virke isolla alkukirjaimella.”",
+     "first": "Kirjoita taululle kolme sanaa sekaisin, viimeinen pisteen kanssa. Kysy ensin, kuka virkkeessä tekee jotain: siitä virke usein alkaa.",
+     "stuck": "Oppilas kirjoittaa sanat pienille lapuille ja siirtelee niitä, kunnes virke kuulostaa oikealta."
+    }
+   }
+  },
+  "K:spaces-between-words": {
+   "byType": {
+    "G1-730": {
+     "say": "”Kun kirjoitamme, sanojen väliin jää tyhjää. Ilman välejä virkettä on vaikea lukea. Etsi sanat ja välit.”",
+     "first": "Kirjoita taululle Leosyöomenan. ja anna luokan yrittää lukea. Vetäkää yhdessä viivat sanojen väliin. Jos tehtävässä kuunnellaan virkettä, lue se arkin opettajan sivulta.",
+     "stuck": "Oppilas sanoo virkkeen ja nostaa yhden sormen jokaisesta sanasta. Sormien määrä kertoo, montako sanaa pitää löytyä."
+    }
+   }
+  },
+  "K:capital-letter": {
+   "byType": {
+    "G1-718": {
+     "say": "”Virke alkaa isolla alkukirjaimella ja loppuu pisteeseen tai kysymysmerkkiin. Tarkista jokaisesta virkkeestä alku ja loppu.”",
+     "first": "Kirjoita taululle ”vauva nukkuu” ilman isoa kirjainta ja pistettä. ”Mitä korjaan?” Lue tehtävien ohjeet ääneen. Jos tehtävässä kuunnellaan, lue virkkeet arkin opettajan sivulta.",
+     "stuck": "Oppilas osoittaa virkkeen ensimmäistä kirjainta ja viimeistä merkkiä ja kysyy: ”Iso? Piste?”"
+    }
+   }
+  },
+  "K:vowels-consonants": {
+   "byType": {
+    "K-230": {
+     "say": "”Vokaaleja voi laulaa pitkään: aaa, ooo. Muut kirjaimet ovat konsonantteja. Lajittele kirjaimet kahteen ryhmään.”",
+     "first": "Luetelkaa vokaalit yhdessä ja laulakaa ne: a, e, i, o, u, y, ä, ö ja å. Näytä yksi arkin kirjain ja kysy, kumpaan ryhmään se menee.",
+     "stuck": "Oppilas sanoo kirjaimen äänteen ja kokeilee, voiko sitä laulaa suu auki."
+    }
+   }
+  },
+  "K:alphabet-order": {
+   "byType": {
+    "K-309": {
+     "say": "”Yhdistä pisteet aakkosjärjestyksessä. Aloita oranssista pisteestä. Kun olet valmis, näet, mikä kuva syntyi.”",
+     "first": "Sanokaa aakkoset yhdessä ääneen luokan aakkostaulusta osoittaen. Pysähdy kerran ja kysy, mikä kirjain tulee seuraavaksi.",
+     "stuck": "Oppilas pitää sormea aakkosrivillä ja siirtää sitä yhden kirjaimen joka viivan jälkeen."
+    }
+   }
+  },
+  "1:alphabetical-order": {
+   "byType": {
+    "G1-426": {
+     "say": "”Aakkosilla on aina sama järjestys. Käytä sitä tässä tehtävässä apuna ja etene kirjain kerrallaan.”",
+     "first": "Lue arkin ohje ääneen. Sanokaa aakkoset yhdessä alusta loppuun ja katsokaa, mistä arkin tehtävä alkaa.",
+     "stuck": "Oppilas etsii luokan aakkostaululta edellisen kirjaimen ja lukee siitä eteenpäin."
+    },
+    "G1-262": {
+     "say": "”Laita sanat aakkosjärjestykseen. Katso jokaisen sanan ensimmäistä kirjainta ja etsi se arkin yläreunan aakkosista.”",
+     "first": "Pyydä neljä oppilasta eteen ja laittakaa heidän etunimensä aakkosjärjestykseen. ”Kenen alkukirjain tulee ensin?”",
+     "stuck": "Oppilas ympyröi aakkosriviltä kaikkien neljän sanan alkukirjaimet. Järjestys näkyy silloin suoraan rivistä."
+    }
+   }
+  },
+  "K:letter-identification": {
+   "byType": {
+    "G1-726": {
+     "say": "”B, d ja p näyttävät melkein samalta. Katso, mihin suuntaan kirjaimen maha osoittaa ja mihin viiva menee.”",
+     "first": "Kirjoita kirjaimet taululle isoina ja piirtäkää ne ilmaan. ”Mistä kynä aloittaa?” Jos tehtävässä kuunnellaan, lue sanat arkin opettajan sivulta.",
+     "stuck": "Kirjoita malliksi yksi b, d ja p oppilaan arkin reunaan. Hän vertaa jokaista kirjainta malliin ja sanoo äänteen ääneen."
+    }
+   }
+  },
+  "K:word-sentence-tracing": {
+   "byType": {
+    "K-289": {
+     "say": "”Lue sana, kirjoita se katkoviivoja pitkin ja lopuksi kokonaan itse. Lue sana vielä kerran, kun olet valmis.”",
+     "first": "Näytä taululla yhdestä arkin sanasta, mistä jokainen kirjain alkaa. Oppilaat kirjoittavat sanan sormella pulpettiin.",
+     "stuck": "Oppilas kirjoittaa yhden kirjaimen kerrallaan ja sanoo sen äänteen. Kolme siistiä sanaa riittää."
+    },
+    "G1-430": {
+     "say": "”Piirrä kuva viivoja pitkin, sano, mikä se on, ja kirjoita sana kuvan alle viivoja pitkin.”",
+     "first": "Lukekaa arkin sanat yhdessä ja etsikää niiden kuvat. Näytä, miten kynä pysyy viivalla, kun käsi liikkuu rauhassa.",
+     "stuck": "Oppilas valitsee kolme kuvaa ja tekee ne huolella. Hän lukee sanan ääneen joka kerta, kun se on valmis."
+    }
+   }
+  },
+  "K:story-sequencing": {
+   "byType": {
+    "K-379": {
+     "say": "”Kuvat kertovat tarinan, mutta ne ovat sekaisin. Katso, mikä muuttuu kuvasta kuvaan, ja numeroi kuvat oikeaan järjestykseen.”",
+     "first": "Kerro oma aamusi väärässä järjestyksessä: ”Lähdin kouluun, sitten heräsin.” Luokka korjaa. Katsokaa arkin ensimmäinen tarina ja kysykää, mitä tapahtuu aivan ensin.",
+     "stuck": "Oppilas kertoo tarinan ääneen sanoilla ensin, sitten ja lopuksi. Numerot tulevat vasta sen jälkeen."
+    }
+   }
+  },
+  "K:category-sort": {
+   "byType": {
+    "K-235": {
+     "say": "”Jokainen kuva kuuluu johonkin ryhmään. Sano, mikä kuvassa on, ja vedä viiva oikeaan ryhmään.”",
+     "first": "Lue ryhmien nimet ääneen ja nimetkää kuvat. Kysy yhdestä kuvasta: ”Mihin ryhmään se kuuluu? Miksi?”",
+     "stuck": "Oppilas käsittelee yhden ryhmän kerrallaan ja etsii siihen kaikki kuvat. Sitten tulee seuraava ryhmä."
+    }
+   }
+  },
+  "K:opposites": {
+   "byType": {
+    "K-351": {
+     "say": "”Etsi kuville vastakohdat. Vedä viiva kuvasta siihen kuvaan, joka on aivan päinvastainen.”",
+     "first": "Leikkikää vastakohtia: sano iso, ja luokka näyttää pientä; sano ylös, ja luokka menee kyykkyyn. Nimetkää arkin kuvat ja lue sanat ääneen.",
+     "stuck": "Kysy: ”Millainen tämä on? Millainen on ihan toisenlainen?” Oppilas sanoo lauseen: ”Kivi on painava, mutta höyhen on kevyt.”"
+    }
+   }
+  },
+  "K:shadow-closure": {
+   "byType": {
+    "K-057": {
+     "say": "”Jokaisella kuvalla on oma varjo. Katso muotoja tarkasti ja yhdistä kuva sen varjoon.”",
+     "first": "Kysy yhdestä varjosta: ”Mistä näet, kenen se on?” Oppilaat osoittavat kohdan, joka paljastaa sen.",
+     "stuck": "Oppilas kulkee kuvan reunaa sormella ja etsii varjosta saman mutkan tai kulman."
+    },
+    "K-069": {
+     "say": "”Näet kuvasta vain pienen osan. Päättele, mikä se on, ja ympyröi koko kuva.”",
+     "first": "Peitä jokin luokan esine kirjalla niin, että siitä näkyy vain kulma. ”Mikä tämä on? Mistä tiedät?” Tehkää arkin ensimmäinen kohta yhdessä.",
+     "stuck": "Oppilas katsoo osan väriä ja muotoa ja vie sormen jokaisen vaihtoehdon samaan kohtaan."
+    }
+   }
+  },
+  "K:same-different-visual": {
+   "byType": {
+    "K-058": {
+     "say": "”Jokaisella kuvalla on kaksonen. Etsi kaksi aivan samanlaista ja yhdistä ne viivalla.”",
+     "first": "Nosta esiin kaksi samanlaista kynää ja yksi erilainen. ”Mitkä ovat kaksoset?” Etsikää arkin ensimmäinen pari yhdessä.",
+     "stuck": "Oppilas pitää sormea yhden kuvan päällä ja käy muut läpi järjestyksessä. Valmiin parin hän merkitsee pienellä rastilla."
+    }
+   }
+  },
+  "K:category-odd-one-out": {
+   "byType": {
+    "K-043": {
+     "say": "”Joka rivillä on neljä samanlaista kuvaa ja yksi erilainen. Ympyröi se, joka ei kuulu joukkoon, ja kerro, mikä se on.”",
+     "first": "Nosta esiin neljä kynää ja yksi pyyhekumi. ”Mikä ei kuulu joukkoon? Mistä tiedät?” Nimetkää sitten arkin ensimmäisen rivin kuvat.",
+     "stuck": "Oppilas osoittaa rivin ensimmäistä kuvaa ja vertaa siihen muita yksi kerrallaan: ”Onko tämä samanlainen?”"
+    }
+   }
+  },
+  "K:matrix-logic": {
+   "byType": {
+    "K-068": {
+     "say": "”Ruudukosta puuttuu yksi pala. Joka rivillä on samanlaisia kuvia. Päättele, mikä pala sopii aukkoon.”",
+     "first": "Lukekaa ensimmäinen rivi yhdessä ääneen ja kysykää: ”Mikä täällä pysyy samana?” Tehkää sama toiselle riville.",
+     "stuck": "Oppilas peittää muut rivit ja katsoo vain sitä riviä, jossa aukko on."
+    }
+   }
+  },
+  "1:repeated-reading": {
+   "byType": {
+    "G1-786": {
+     "say": "”Luemme saman tekstin kolme kertaa. Joka kerralla se sujuu paremmin, ja voit miettiä, miltä henkilön ääni kuulostaa.”",
+     "first": "Lue teksti ensin itse ääneen eläytyen. Toisella kerralla luokka lukee mukana. Kolmannella kerralla parit lukevat toisilleen.",
+     "stuck": "Oppilas lukee yhden virkkeen sinun jälkeesi, sitten saman itse. Kolme virkettä riittää."
+    }
+   }
+  },
+  "1:story-key-details": {
+   "byType": {
+    "G1-739": {
+     "say": "”Lue tarina rauhassa. Vastaus löytyy aina tekstistä, joten palaa katsomaan, jos et muista.”",
+     "first": "Lue tarinan otsikko, ja luokka arvaa, mitä tapahtuu. Lue tarina kerran ääneen. Oppilaat seuraavat sormella ja lukevat sen sitten itse.",
+     "stuck": "Oppilas lukee kysymyksen ja etsii tekstistä virkkeen, jossa samasta asiasta puhutaan. Hän alleviivaa sen."
+    }
+   }
+  },
+  "1:retell-and-lesson": {
+   "byType": {
+    "G1-581": {
+     "say": "”Kuuntele satu eläimistä. Satu myös opettaa jotakin. Mieti, mitä.”",
+     "first": "Lue arkin opettajan sivulla oleva satu ääneen kaksi kertaa. Ensimmäisellä kerralla vain kuunnellaan. Kysy sitten: ”Mitä tapahtui ensin? Mitä lopuksi?”",
+     "stuck": "Kertokaa satu yhdessä kolmella virkkeellä: alussa, keskellä, lopussa. Kysy: ”Mitä sinä olisit tehnyt?”"
+    }
+   }
+  },
+  "1:story-sequencing": {
+   "byType": {
+    "G1-400": {
+     "say": "”Tarinasta puuttuu kuva kysymysmerkin kohdalta. Katso muut kuvat ja päättele, mikä kuva kuuluu siihen.”",
+     "first": "Kerro ensimmäinen tarina yhdessä luokan kanssa kuva kerrallaan. Pysähdy kysymysmerkkiin: ”Mitä nyt tapahtuu?”",
+     "stuck": "Oppilas kokeilee jokaista vaihtoehtoa ja kertoo tarinan sen kanssa. Vain yhdessä tarina jatkuu järkevästi."
+    }
+   }
+  },
+  "1:info-text-key-details": {
+   "byType": {
+    "G1-745": {
+     "say": "”Tämä on tietoteksti. Siinä kerrotaan, millainen eläin oikeasti on. Lue teksti ja etsi vastaukset siitä.”",
+     "first": "Lue eläimen nimi ja kysy, mitä luokka jo tietää siitä. Jos arkin alussa on pitkiä sanoja tavutettuna, lukekaa ne yhdessä. Lue sitten teksti kerran ääneen.",
+     "stuck": "Oppilas lukee yhden virkkeen ja kertoo sen omin sanoin. Sitten hän katsoo, vastaako virke kysymykseen."
+    }
+   }
+  },
+  "1:text-features": {
+   "byType": {
+    "G1-746": {
+     "say": "”Tietokirjan sivulla on otsikko, teksti, kuva ja kuvateksti. Otsikko kertoo, mistä teksti kertoo, ja kuvateksti, mitä kuvassa on.”",
+     "first": "Ota luokasta tietokirja ja etsikää siitä yhdessä otsikko ja kuvateksti. Lue arkin tehtävien ohjeet ääneen.",
+     "stuck": "Kysy: ”Jos kertoisit tästä tekstistä yhdellä tai kahdella sanalla, mitä sanoisit?” Mikä kolmesta otsikosta on lähinnä sitä?"
+    }
+   }
+  },
+  "1:write-a-sentence": {
+   "byType": {
+    "G1-708": {
+     "say": "”Katso kuvaa ja kerro ensin ääneen, kuka siinä on ja mitä hän tekee. Kirjoita sitten virke.”",
+     "first": "Lue tehtävien ohjeet ääneen. Sanokaa yhdessä yksi virke arkin kuvasta ja kirjoita se taululle: iso alkukirjain, välit, piste.",
+     "stuck": "Oppilas sanoo virkkeen sinulle, laskee sen sanat sormilla ja kirjoittaa yhden sanan kerrallaan."
+    }
+   }
+  },
+  "1:list-and-note": {
+   "byType": {
+    "G1-741": {
+     "say": "”Lista auttaa muistamaan, ja lappu kertoo toiselle jotakin tärkeää. Tänään kirjoitat molemmat.”",
+     "first": "Lukekaa arkin alussa olevat pitkät sanat yhdessä. Tehkää taululle lyhyt lista: mitä luokka tarvitsee retkelle? Yksi asia riviä kohti.",
+     "stuck": "Oppilas sanoo ääneen, mitä haluaa kirjoittaa. Hän kirjoittaa sanat tavu kerrallaan, eikä pieni kirjoitusvirhe haittaa."
+    }
+   }
+  },
+  "1:revise-and-edit-checklist": {
+   "byType": {
+    "G1-742": {
+     "say": "”Hyväkin kirjoittaja lukee tekstinsä uudelleen ja korjaa sitä. Lue teksti ääneen ja etsi, mitä puuttuu.”",
+     "first": "Kirjoita taululle virke, josta puuttuu piste ja yksi sanaväli. Luokka korjaa sen. Lue tehtävien ohjeet ääneen.",
+     "stuck": "Oppilas tarkistaa yhden asian kerrallaan: ensin isot alkukirjaimet, sitten välit, viimeiseksi pisteet."
+    }
+   }
+  },
+  "1:opposites": {
+   "byType": {
+    "G1-336": {
+     "say": "”Sanat ovat sekaisin. Etsi kaksi sanaa, jotka ovat toistensa vastakohtia, ja kirjoita ne pariksi.”",
+     "first": "Lukekaa kaikki sanat yhdessä. Sano yksi niistä lauseessa ja pyydä luokkaa sanomaan lause päinvastoin.",
+     "stuck": "Oppilas valitsee yhden sanan, sanoo sen lauseessa ja etsii sanan, joka tekee lauseesta päinvastaisen. Käytetyt sanat hän vetää yli."
+    }
+   }
+  },
+  "1:synonyms": {
+   "byType": {
+    "G1-395": {
+     "say": "”Kaksi eri sanaa voi tarkoittaa melkein samaa, niin kuin iso ja suuri. Etsi kuvaan sopivat kaksi sanaa.”",
+     "first": "Kerää luokalta sanoja, joilla voi sanoa iloinen toisella tavalla. Lukekaa ensimmäisen kuvan sanat yhdessä.",
+     "stuck": "Oppilas sanoo jokaisen sanan lauseessa kuvasta: ”Hän on…” Kaksi sopii, muut eivät."
+    }
+   }
+  },
+  "K:singular-plural": {
+   "byType": {
+    "K-314": {
+     "say": "”Yksi sana, monta sanaa: sanat. Kun niitä on monta, sanan loppuun tulee t. Kirjoita monikko viivalle.”",
+     "first": "Sano yksi, ja luokka sanoo monta: loma – lomat, melu – melut, tarina – tarinat. Nimetkää arkin kuvat.",
+     "stuck": "Oppilas sanoo ”yksi…” ja ”monta, ne ovat…” ja kuuntelee, mitä sanan loppuun tulee."
+    }
+   }
+  },
+  "1:words-by-category": {
+   "byType": {
+    "G2-651": {
+     "say": "”Monella asialla voi olla yhteinen nimi: omena ja päärynä ovat hedelmiä. Mieti, mitkä kuuluvat yhteen ja mikä on niiden yhteinen nimi.”",
+     "first": "Sano kissa, hevonen ja kana. ”Millä yhdellä sanalla voin kutsua niitä kaikkia?” Lue tehtävien ohjeet ääneen.",
+     "stuck": "Oppilas kysyy jokaisesta: ”Onko tämä eläin? Onko tämä huonekalu?” Se, mihin vastaus on eri, ei kuulu joukkoon."
     }
    }
   }

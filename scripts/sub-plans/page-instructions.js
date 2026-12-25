@@ -46,7 +46,7 @@ const bare = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}{}]/gu, '');
 /** the direction as the page prints it: after the name and date lines (the date line may stand in the middle of it), or between the title and
  *  the name line; up to the first numbered task */
 const readDirection = (type, title, text) => {
-  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ Made with .*$/, ''), parts = t.split(/(?:Navn|Namn|Name|Nimi): ?/);
+  const t = text.replace(/[\u2060\u200b\u00ad]/g, '').replace(/ \p{Lu}\p{L}+ \p{L}+ LessonCraftStudio.*$/u, ''), parts = t.split(/(?:Navn|Namn|Name|Nimi): ?/);
   const titles = [title, strings[type].printTitle, strings[type].title].filter(Boolean).map(flat);
   const head = titles.filter((x) => (parts[0] || '').startsWith(x)).sort((a, b) => b.length - a.length)[0];
   for (const part of [head ? parts[0].slice(head.length) : '', parts.slice(1).join(' ')]) {
@@ -72,7 +72,7 @@ for (const b of plan) {
   if (HAND[b.core]) { out[b.core] = HAND[b.core]; continue; }
   if (OLD.includes(b.type)) continue;
   if (out[b.core] || !fs.existsSync(f)) continue;
-  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/-[⁠​]?t[⁠​]? [⁠​]?u(?!\p{L})/gu, '-tu').replace(/ (?:Made with|Créé avec) .*$/, '');
+  const own = flat(strings[b.type].instruction), text = flat(fs.readFileSync(f, 'utf8')).replace(/-[⁠​]?t[⁠​]? [⁠​]?u(?!\p{L})/gu, '-tu').replace(/ \p{Lu}\p{L}+ \p{L}+ LessonCraftStudio.*$/u, '');
   if (READ && bare(text.replace(/[\u2060\u200b\u00ad]/g, '')).includes(bare(own))) continue;
   if (READ) { const d = readDirection(b.type, b.title, text); if (d) out[b.core] = levelOwn(b.type, d); else bad.push(b.type + ' ' + b.core + ': ' + text.slice(0, 160)); continue; }
   if (text.includes(own)) continue;

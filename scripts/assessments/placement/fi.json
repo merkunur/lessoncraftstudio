@@ -378,6 +378,238 @@
      "grade": "3"
     }
    ]
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "lahtotasokartoitus-kirjaimet-ja-aanteet",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 2,
+     "title": "Kirjaimet A, I, U ja S",
+     "type": "G1-710",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "K:sound-position#kuuluuko-n-sanassa",
+     "n": 4,
+     "title": "Kuuluuko n sanassa?",
+     "type": "K-325",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lesson": "1:front-or-back-vowel",
+     "n": 7,
+     "title": "A vai ä, o vai ö, u vai y?",
+     "type": "G1-001",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lesson": "1:phoneme-boxes",
+     "n": 9,
+     "title": "Äännelaatikot: montako äännettä?",
+     "type": "G1-312",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lesson": "1:letter-sound-intro#b-f-ja-g-seka-vieraat",
+     "n": 7,
+     "title": "B, F ja G sekä vieraat kirjaimet",
+     "type": "G1-727",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lesson": "K:letter-identification",
+     "n": 9,
+     "title": "B, d ja p menevät helposti sekaisin",
+     "type": "G1-726",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "lahtotasokartoitus-tavut-ja-sanat",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 5,
+     "title": "Äänteestä tavuksi: liu’uta yhteen",
+     "type": "G1-683",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "K:word-picture-match",
+     "n": 7,
+     "title": "Luen ensimmäiset sanani",
+     "type": "G1-713",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "1:letter-sound-intro#kirjaimet-a-ja-k",
+     "n": 9,
+     "title": "Kirjaimet Ä ja K",
+     "type": "G1-719",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#rakenna-sana-t-ja-r",
+       "n": 6,
+       "title": "Rakenna sana äänteistä: T ja R",
+       "type": "G1-716"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:word-families-syllable-reading#yhdista-tavut-sanaksi",
+     "n": 2,
+     "title": "Yhdistän tavut sanaksi",
+     "type": "G1-331",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "K:word-picture-match#yhdista-sana-ja-kuva",
+     "n": 1,
+     "title": "Yhdistä sana ja kuva",
+     "type": "K-225",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "n": 5,
+     "title": "Totta vai tarua? Lue ja tarkista",
+     "type": "G1-341",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "type": "G1-739",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "lahtotasokartoitus-oikeinkirjoitus",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "1:sound-dictation",
+     "n": 10,
+     "title": "Tavusanelu: kirjoita, mitä kuulet",
+     "type": "G1-163",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lesson": "1:long-or-short-vowel",
+     "n": 1,
+     "title": "Pitkä vai lyhyt vokaali?",
+     "type": "G1-495",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lesson": "1:first-double-consonants",
+     "n": 4,
+     "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+     "type": "G1-806",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "1:spell-picture-words",
+     "n": 2,
+     "title": "Kirjoita sana sanapankin ja kirjainruutujen avulla",
+     "type": "G1-301",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "n": 10,
+     "title": "Sanelu: kirjoitan sanoja kuulemani mukaan",
+     "type": "G1-723",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "lahtotasokartoitus-lauseiden-kirjoittaminen",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "K:capital-letter",
+     "n": 2,
+     "title": "Virke alkaa isolla ja loppuu pisteeseen",
+     "type": "G1-718",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:cloze",
+     "n": 7,
+     "title": "Mikä sana puuttuu?",
+     "type": "G1-350",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lesson": "K:spaces-between-words",
+     "n": 6,
+     "title": "Sanaväli: jätä tilaa sanojen väliin",
+     "type": "G1-730",
+     "grade": "1"
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 7,
+     "title": "Luen ääneen ja parannan",
+     "type": "G1-742",
+     "grade": "1"
+    }
+   ]
   }
  ],
  "rulings": {}

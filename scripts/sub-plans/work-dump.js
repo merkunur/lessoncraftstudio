@@ -21,7 +21,7 @@ const groups = new Map();
 for (const b of plan) { const k = b.point + ' ' + b.type + (b.level === 'hard' ? '+' : ''); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(b); }
 const byPoint = new Map();
 for (const [k, bs] of [...groups].sort()) { const p = k.split(' ')[0]; if (!byPoint.has(p)) byPoint.set(p, []); byPoint.get(p).push([k, bs]); }
-const clip = (t, n) => t.replace(/(?:Made with|Créé avec) LessonCraftStudio[.]com/g, '').replace(/\s+/g, ' ').trim().slice(0, n);
+const clip = (t, n) => t.replace(/\p{Lu}\p{L}+ \p{L}+ LessonCraftStudio[.]com/gu, '').replace(/\s+/g, ' ').trim().slice(0, n);
 let out = '';
 const sheetItems = [];
 for (const [point, list] of byPoint) {

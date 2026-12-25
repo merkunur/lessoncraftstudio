@@ -1543,6 +1543,2135 @@
    }
   },
   {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi1-ai-kirjaimet-1",
+     "unitSlug": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+     "lesson": 7,
+     "key": "K:word-picture-match",
+     "title": "Luen ensimmäiset sanani",
+     "type": "G1-713",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi1-ai-puhe",
+     "unitSlug": "puhuminen-ja-kuunteleminen-1-luokka",
+     "lesson": 3,
+     "key": "1:follow-oral-instructions",
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi1-ai-kirjaimet-2",
+     "unitSlug": "lisaa-kirjaimia-ja-sanoja-1-luokka",
+     "lesson": 6,
+     "key": "1:letter-sound-intro#rakenna-sana-t-ja-r",
+     "title": "Rakenna sana äänteistä: T ja R",
+     "type": "G1-716",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi1-ai-lukuhetki",
+     "unitSlug": "kirjat-ja-kirjasto-1-luokka",
+     "lesson": 3,
+     "key": "1:characters-setting-events",
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi1-ai-kirjaimet-3",
+     "unitSlug": "loput-kirjaimet-ja-aakkoset-1-luokka",
+     "lesson": 7,
+     "key": "1:front-or-back-vowel",
+     "title": "A vai ä, o vai ö, u vai y?",
+     "type": "G1-001",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi1-ai-tavut",
+     "unitSlug": "tavutus-1-luokka",
+     "lesson": 10,
+     "key": "1:add-change-take-away-a-sound",
+     "title": "Vaihda yksi äänne: kala ja kana",
+     "type": "G1-882",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fi1-ai-lorut",
+     "unitSlug": "riimit-lorut-ja-arvoitukset-1-luokka",
+     "lesson": 1,
+     "key": "1:rhyming",
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "fi1-ai-pitkat-aanteet",
+     "unitSlug": "lyhyt-ja-pitka-aanne-1-luokka",
+     "lesson": 4,
+     "key": "1:first-double-consonants",
+     "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+     "type": "G1-806",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "fi1-ai-sanat",
+     "unitSlug": "sanojen-lukeminen-ja-kirjoittaminen-1-luokka",
+     "lesson": 10,
+     "key": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "title": "Sanelu: kirjoitan sanoja kuulemani mukaan",
+     "type": "G1-723",
+     "tasks": 2
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "fi1-ai-lauseet",
+     "unitSlug": "lauseiden-lukeminen-1-luokka",
+     "lesson": 5,
+     "key": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "title": "Totta vai tarua? Lue ja tarkista",
+     "type": "G1-341",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "fi1-ai-tekstaus",
+     "unitSlug": "tekstauskirjaimet-1-luokka",
+     "lesson": 9,
+     "key": "K:letter-identification",
+     "title": "B, d ja p menevät helposti sekaisin",
+     "type": "G1-726",
+     "tasks": 2
+    },
+    {
+     "part": 12,
+     "slot": 12,
+     "unit": "fi1-ai-tarinat",
+     "unitSlug": "tarinoiden-lukeminen-1-luokka",
+     "lesson": 3,
+     "key": "1:story-key-details",
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 13,
+     "slot": 13,
+     "unit": "fi1-ai-kirjoitan",
+     "unitSlug": "omien-tekstien-kirjoittaminen-1-luokka",
+     "lesson": 7,
+     "key": "1:revise-and-edit-checklist",
+     "title": "Luen ääneen ja parannan",
+     "type": "G1-742",
+     "tasks": 2
+    },
+    {
+     "part": 14,
+     "slot": 14,
+     "unit": "fi1-ai-tieto",
+     "unitSlug": "tietotekstit-1-luokka",
+     "lesson": 2,
+     "key": "1:info-text-key-details",
+     "title": "Lue tietoteksti ja etsi vastaukset",
+     "type": "G1-745",
+     "tasks": 2
+    },
+    {
+     "part": 15,
+     "slot": 15,
+     "unit": "fi1-ai-merkitykset",
+     "unitSlug": "sanojen-merkitykset-1-luokka",
+     "lesson": 1,
+     "key": "1:opposites",
+     "title": "Vastakohdat",
+     "type": "G1-307",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "89c825f5fc673dbe",
+       "82e2817de89e927e"
+      ],
+      [
+       "2ed177b5325bee2a",
+       "689932755a92077c"
+      ],
+      [
+       "55fb1b693a4c4965",
+       "447277c6f0d30923"
+      ],
+      [
+       "971472d6568b3483",
+       "957f9be3dd6ac477"
+      ],
+      [
+       "a300fe18a4ca917a",
+       "e4820b1bca0789d4"
+      ],
+      [
+       "e4920072ba348a1d",
+       "f804be6a454e93e5"
+      ],
+      [
+       "ef036a8916a00224",
+       "9fced0ef31f98dc4"
+      ],
+      [
+       "1d6591851fb46d5e",
+       "c0926122a3eedbb0"
+      ],
+      [
+       "45336bf2462af45d",
+       "bf9358dcb0eec146"
+      ],
+      [
+       "363c56da70f86a0b",
+       "9a8f4c429534c7aa"
+      ],
+      [
+       "9c195fab4e7afea1",
+       "7fedd96af9700a16"
+      ],
+      [
+       "786612097b0a3aec",
+       "dce9cc63e38d8c77"
+      ],
+      [
+       "de81068b671b0685",
+       "6cc91a75914fe97e"
+      ],
+      [
+       "f9d1f847214ff13a",
+       "50734fd5d1cb33c0"
+      ],
+      [
+       "721ab3b81098b4ec",
+       "ebe32e27e7a52ce5"
+      ]
+     ],
+     "tasks": [
+      [
+       "da2e02c3f00d3621",
+       "48d44024d81cbc61"
+      ],
+      [
+       "799855142fc0db58",
+       "d64acc9a289f8ea9"
+      ],
+      [
+       "8c921c7d9d069485",
+       "fcac576298fb0d1c"
+      ],
+      [
+       "48f8d3030af6c0de",
+       "8df47fa7418c4fb6"
+      ],
+      [
+       "200d5a25c77e3263",
+       "c4d3b00d980364cc"
+      ],
+      [
+       "92e4672fd4805451",
+       "911b65431e721b9d"
+      ],
+      [
+       "79d4d1d171aa4875",
+       "8db90f6dadc4255d"
+      ],
+      [
+       "b353a594371c5b62",
+       "e475c9f5fa35f7d8"
+      ],
+      [
+       "153c0c823eb3e8e0",
+       "210eb188f408389a"
+      ],
+      [
+       "544fcafc1a68eb1f",
+       "d6da485863ff0eb2"
+      ],
+      [
+       "5903d3113222bea6",
+       "da9b93d28122bb24"
+      ],
+      [
+       "4dff54eb9de0ed42",
+       "9818d6919a539b7f"
+      ],
+      [
+       "81d7394d08ef999c",
+       "72348c1f7ff8ab37"
+      ],
+      [
+       "d6da68085ee15090",
+       "3f17bb3f12f0ca0b"
+      ],
+      [
+       "bb4792dff23d9ae6",
+       "91bb268d8400d9de"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:2d0ebe87d0fe578a"
+       ],
+       [
+        "tk:123d2c2f1c15b353"
+       ]
+      ],
+      [
+       [
+        "tk:ec70186d4641c201",
+        "pa:6cac94953f01f41a",
+        "pf:aaf325b04c2b7449"
+       ],
+       [
+        "tk:984fd44dfae2fab9",
+        "pa:e6165303d69bfc88",
+        "pf:526d1d87ecc4ff23"
+       ]
+      ],
+      [
+       [
+        "wa:08f0fe4a972dcc41",
+        "tk:bb35b30ac9bad86d",
+        "pa:8b93d30256e798d6"
+       ],
+       [
+        "wa:14c4c138208cd49f",
+        "tk:d0883076e2485746",
+        "pa:6c3c9e027475e559"
+       ]
+      ],
+      [
+       [
+        "tk:73d1d1254aee762c",
+        "pa:89b2468f35254900",
+        "pf:bd5321a68e9dc959"
+       ],
+       [
+        "tk:2014e3301b85bf6c",
+        "pa:d56ed29e4d52a1c2",
+        "pf:2ed9ef63932929ce"
+       ]
+      ],
+      [
+       [
+        "tk:2a43ac3412fd92c3"
+       ],
+       [
+        "tk:4237d8f349f2f3a6"
+       ]
+      ],
+      [
+       [
+        "wa:8028b95ed8001749",
+        "tk:e2fe059c5a36940d"
+       ],
+       [
+        "wa:8196834ad8b5351e",
+        "tk:df0acaedbd97e260"
+       ]
+      ],
+      [
+       [
+        "tk:cb9e980d9c9b2c96",
+        "pa:2d363c7f6c609f90",
+        "pf:94b64d07712bcce6"
+       ],
+       [
+        "tk:cca89d815d072716",
+        "pa:343e3afdeefcb6ed",
+        "pf:4979bc4f426477eb"
+       ]
+      ],
+      [
+       [
+        "tk:1c53a40323e70a17",
+        "pa:65d56c04395fd79d"
+       ],
+       [
+        "tk:8cc806af16925681"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "wa:db1f26c0b8dbf63a",
+        "tk:8c223926216be7f7",
+        "pa:58b28f0700491618",
+        "pf:62da4959b4339b48"
+       ],
+       [
+        "tk:8a6c1cb91582b968",
+        "pa:9f46effa2cc3cd09",
+        "pf:b8467c40192ade41"
+       ]
+      ],
+      [
+       [
+        "tk:3bff60399efc1983"
+       ],
+       [
+        "tk:f57606b75c70153d"
+       ]
+      ],
+      [
+       [
+        "wa:c4d1b8ea34814f3c",
+        "tk:2966829261538a16"
+       ],
+       [
+        "wa:029a64809df6a160",
+        "tk:6435266d93d65005"
+       ]
+      ],
+      [
+       [
+        "wa:55badfac59c8d122",
+        "tk:a8d7b306e1255a62"
+       ],
+       [
+        "wa:48d9c31c8f2bda08",
+        "tk:560612bbe82d2877"
+       ]
+      ],
+      [
+       [
+        "wa:bc10a3439a44f772",
+        "tk:146058dfb8b06ae4"
+       ],
+       [
+        "wa:368dc85fdb843572",
+        "tk:8993ec8b3ae4e601"
+       ]
+      ],
+      [
+       [
+        "wa:e02a0fe796009912",
+        "tk:367d1804ecb8c27d"
+       ],
+       [
+        "wa:1b70b00dbbee5a7e",
+        "tk:7fbf741c5869ecf0"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·neljä",
+       "·viisi"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·u",
+       "·o"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·pitkä",
+       "·lyhyt"
+      ],
+      [
+       "·lyhyt",
+       "·pitkä"
+      ],
+      [
+       "·kyllä",
+       "·ei"
+      ],
+      [
+       "·d",
+       "·p"
+      ],
+      [
+       "·mitä",
+       "·missä tai kuka"
+      ],
+      [
+       "·iso",
+       "·piste"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·v",
+       "·v"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "5c6614a74ae9382b",
+       "f3eb75546635f9b5"
+      ],
+      [
+       "0b6d21ab02cfc644",
+       "7cb5256bcff014cb"
+      ],
+      [
+       "a37e80118c6e43c1",
+       "b7d76421ba85579a"
+      ],
+      [
+       "e2a6029941d97a13",
+       "ce14664bb79eefca"
+      ],
+      [
+       "5bcdb23478ed70b6",
+       "20574b33892a1493"
+      ],
+      [
+       "0c905684291a4b5d",
+       "1006d44ae07b757a"
+      ],
+      [
+       "c34f0f151038b3f8",
+       "81605f455b788445"
+      ],
+      [
+       "2640d603749f1be9",
+       "db564e2549b19c58"
+      ],
+      [
+       "eb48fa3b082e7b49",
+       "088d22c203e6b85c"
+      ],
+      [
+       "196e0aa11a28309e",
+       "8aead082377256ec"
+      ],
+      [
+       "f552c6936d85ad84",
+       "30cc4aa64ee60a53"
+      ],
+      [
+       "ef48e04027a5746d",
+       "ce484247a09e3cff"
+      ],
+      [
+       "dbf89466d18bc97b",
+       "36add8c47e174a5e"
+      ],
+      [
+       "3305fb07ed6aedf5",
+       "d4474a1da104abb1"
+      ],
+      [
+       "5a68bc64e808b2b8",
+       "f3c23bfbe93b5d3b"
+      ]
+     ],
+     "tasks": [
+      [
+       "77bd910e68032884",
+       "a51fada3da0952bf"
+      ],
+      [
+       "6c27f807a92d3c5a",
+       "6539ff99ea10e134"
+      ],
+      [
+       "a51a709cb29f6bfe",
+       "267cd2aa9bb0ee5d"
+      ],
+      [
+       "b3f87ea6f6bd2209",
+       "5a8bceb02ad5fc03"
+      ],
+      [
+       "60707d5f026a3691",
+       "b87b76556cb3c88e"
+      ],
+      [
+       "b49bf1a0b45d24d8",
+       "b68d420fe71f735f"
+      ],
+      [
+       "2b1b5f47667f1ae1",
+       "f958d5d239745da1"
+      ],
+      [
+       "c374c0ec5498e495",
+       "6283c1dec2f94e34"
+      ],
+      [
+       "b548ec0a8ecfb196",
+       "e12de8beb829ba12"
+      ],
+      [
+       "a15dd8cd4e2927a4",
+       "10a403e6e33fa1e9"
+      ],
+      [
+       "fbfd1471ea18e068",
+       "12ef5ef5a967d89e"
+      ],
+      [
+       "44d3d97c27482ec4",
+       "79741e4a662784da"
+      ],
+      [
+       "9d0cff0cf0166622",
+       "a770a5b04fcde9ec"
+      ],
+      [
+       "8b01e327a8f4842c",
+       "b3b4324f9e365d2f"
+      ],
+      [
+       "059e262f8e35dd52",
+       "66ac71ff35e89235"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:460eb9b8a5cf33be"
+       ],
+       [
+        "tk:703a5a9c069f99f8"
+       ]
+      ],
+      [
+       [
+        "tk:4a8b2f68b4280e88",
+        "pa:ee80f879d7d9305c",
+        "pf:fbd72dc248c5065d"
+       ],
+       [
+        "tk:10962ee214889ee6",
+        "pa:96f856eb258a8bc6",
+        "pf:fb0b26d01b0349df"
+       ]
+      ],
+      [
+       [
+        "wa:b10edf460e03d9d3",
+        "tk:944828bcc8849c51",
+        "pa:2ef7b7a1441e7280"
+       ],
+       [
+        "wa:345997553c029539",
+        "tk:0e25398f9844eaf5",
+        "pa:ebe70d1f6f7045aa"
+       ]
+      ],
+      [
+       [
+        "tk:aa37043855cca079",
+        "pa:1e43db55fdb1e5dd",
+        "pf:a11cc6ccd5f75e78"
+       ],
+       [
+        "tk:23418c73dac913c9",
+        "pa:94aebcdf75a9e747",
+        "pf:006fc867d1217a14"
+       ]
+      ],
+      [
+       [
+        "tk:a207c552e2122b37"
+       ],
+       [
+        "tk:c187bfd111d8b5ac"
+       ]
+      ],
+      [
+       [
+        "wa:3d4c9bab54175938",
+        "tk:76c710ec4492d2d1"
+       ],
+       [
+        "wa:e91a919120467bfa",
+        "tk:126934fda429fd54"
+       ]
+      ],
+      [
+       [
+        "tk:d7e27ac4b7ebd71d",
+        "pa:30b6e615a7f747ca",
+        "pf:d2704a0be1b15f5d"
+       ],
+       [
+        "tk:97765826d935571d",
+        "pa:92a975c3cddc1cf0",
+        "pf:43e1f3d5766ff1f8"
+       ]
+      ],
+      [
+       [
+        "tk:760d204643f4604b"
+       ],
+       [
+        "tk:06c0587e13ff8cd0",
+        "pa:ae13a4d9bf535aa2"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:38c1673e465236df",
+        "pa:49eb3d65fb302c6c",
+        "pf:954e4be7b6ce6ea6"
+       ],
+       [
+        "wa:13dea93fbd61fe83",
+        "tk:dc4024a1ff0a4360",
+        "pa:d3068c70d295d878",
+        "pf:c55aee14ac1c66e6"
+       ]
+      ],
+      [
+       [
+        "tk:26378edcdaeb6124"
+       ],
+       [
+        "tk:eb6b95e1f0934a1f"
+       ]
+      ],
+      [
+       [
+        "wa:99a0f2f381f77b7f",
+        "tk:6bc4762f8c42ce29"
+       ],
+       [
+        "wa:7f7e23f02c753f05",
+        "tk:1c34c467c1637dd1"
+       ]
+      ],
+      [
+       [
+        "wa:d8d3ec0d33b008e3",
+        "tk:2bba27394070760b"
+       ],
+       [
+        "wa:8d8dff3885f29fec",
+        "tk:2c3a73cb1dd35a0d"
+       ]
+      ],
+      [
+       [
+        "wa:c2e2950fbfed78ae",
+        "tk:79a090fcd0ebabb3"
+       ],
+       [
+        "wa:0350586ced27c177",
+        "tk:c44c038ae9287aa4"
+       ]
+      ],
+      [
+       [
+        "wa:6360cc9bd83699d0",
+        "tk:8fca6412d314273c"
+       ],
+       [
+        "wa:d096868a42f1119d",
+        "tk:f51abfd60a6ec623"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·viisi",
+       "·neljä"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·o",
+       "·u"
+      ],
+      [
+       "·v",
+       "·v"
+      ],
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·lyhyt",
+       "·pitkä"
+      ],
+      [
+       "·pitkä",
+       "·lyhyt"
+      ],
+      [
+       "·ei",
+       "·kyllä"
+      ],
+      [
+       "·p",
+       "·d"
+      ],
+      [
+       "·missä tai kuka",
+       "·mitä"
+      ],
+      [
+       "·piste",
+       "·iso"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·v",
+       "·v"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi1-ai-kirjaimet-1",
+     "unitSlug": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+     "lesson": 7,
+     "key": "K:word-picture-match",
+     "title": "Luen ensimmäiset sanani",
+     "type": "G1-713",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi1-ai-puhe",
+     "unitSlug": "puhuminen-ja-kuunteleminen-1-luokka",
+     "lesson": 3,
+     "key": "1:follow-oral-instructions",
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi1-ai-kirjaimet-2",
+     "unitSlug": "lisaa-kirjaimia-ja-sanoja-1-luokka",
+     "lesson": 10,
+     "key": "1:sound-dictation",
+     "title": "Tavusanelu: kirjoita, mitä kuulet",
+     "type": "G1-163",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi1-ai-lukuhetki",
+     "unitSlug": "kirjat-ja-kirjasto-1-luokka",
+     "lesson": 3,
+     "key": "1:characters-setting-events",
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi1-ai-kirjaimet-3",
+     "unitSlug": "loput-kirjaimet-ja-aakkoset-1-luokka",
+     "lesson": 9,
+     "key": "1:phoneme-boxes",
+     "title": "Äännelaatikot: montako äännettä?",
+     "type": "G1-312",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi1-ai-tavut",
+     "unitSlug": "tavutus-1-luokka",
+     "lesson": 2,
+     "key": "1:word-families-syllable-reading#yhdista-tavut-sanaksi",
+     "title": "Yhdistän tavut sanaksi",
+     "type": "G1-331",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fi1-ai-lorut",
+     "unitSlug": "riimit-lorut-ja-arvoitukset-1-luokka",
+     "lesson": 1,
+     "key": "1:rhyming",
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3b4d3b84abd6a59a",
+       "da8f09c36d20f3a2"
+      ],
+      [
+       "957da9111c5ed5da",
+       "77902318a4212e9f"
+      ],
+      [
+       "497d54ab4e58fca5",
+       "4f394c830763f9c5"
+      ],
+      [
+       "225fde5b6eb3e902",
+       "c0cd023616649f43"
+      ],
+      [
+       "4b6bcdf35bd1244a",
+       "8443747a814273b1"
+      ],
+      [
+       "78de6d5093e72c4e",
+       "c1b204e1d79b01c7"
+      ],
+      [
+       "005fa9c5946574f8",
+       "87545abc12046b80"
+      ]
+     ],
+     "tasks": [
+      [
+       "3781d4f3cfbe993d",
+       "c34231b2b32da159"
+      ],
+      [
+       "57c9d0038d1621a0",
+       "c25f875135fa49e2"
+      ],
+      [
+       "dba4ad92cd17170b",
+       "de159c63e29c1b75"
+      ],
+      [
+       "ef3f50fa3f8319c4",
+       "794a92c7de399b2c"
+      ],
+      [
+       "4b43b7b6d9788a05",
+       "1529901261207739"
+      ],
+      [
+       "1de78d598421d850",
+       "9ab7cadf3830a41a"
+      ],
+      [
+       "b59f0106d142cb2a",
+       "f0c691ad586046b6"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:69b685124a47788a"
+       ],
+       [
+        "tk:6aec67842af765b7"
+       ]
+      ],
+      [
+       [
+        "tk:067976cbb1cc7930",
+        "pa:6e614b341d767c1b",
+        "pf:7e17df3181ab2f9e"
+       ],
+       [
+        "tk:3d2253f6ca0e1919",
+        "pa:60974bb311b8117e",
+        "pf:a16b9a48e16ec726"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:2e7ca0c94eda5346",
+        "pa:5be3b6f2efe4d518",
+        "pf:5c7189af46e52134"
+       ],
+       [
+        "tk:570a9e6e64764ea5",
+        "pa:fbe03c835de26684",
+        "pf:70fef1a44a071855"
+       ]
+      ],
+      [
+       [
+        "tk:7af4d025fb687bf6"
+       ],
+       [
+        "tk:6f1890ae365acc8f"
+       ]
+      ],
+      [
+       [
+        "wa:d13095fa5c0f7c3a",
+        "tk:304750586e3d594d",
+        "pa:ccd702842e764730",
+        "pf:d572d98d7d764856"
+       ],
+       [
+        "wa:98bac0dfdd1bdf95",
+        "tk:6e41e9b5752cb717",
+        "pa:b43b8fb6fa5a90f4",
+        "pf:85b8d9af2db49284"
+       ]
+      ],
+      [
+       [
+        "tk:f2f2c74945f84edd",
+        "pa:c19611777219d0bf",
+        "pf:4f94ffe06f92e9f6"
+       ],
+       [
+        "tk:c1f63d8e6bb5dd5d",
+        "pa:5cc71f5d535e5c32",
+        "pf:6420c7ee1a9b5718"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·kaksi",
+       "·pitkä"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·k5",
+       "·k4"
+      ],
+      [
+       "·avoin",
+       "·umpi"
+      ],
+      [
+       "·r",
+       "·r"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       5,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c3c3dd3dc41400c7",
+       "8aa173a3290653c3"
+      ],
+      [
+       "9f1ead1c14b6e48f",
+       "1191ab05f33e9420"
+      ],
+      [
+       "52614bef0ed8e87b",
+       "5c6abfed15f29c2f"
+      ],
+      [
+       "57d81633334446ad",
+       "e9f511672f527298"
+      ],
+      [
+       "a1965c0ef55fe46c",
+       "4f5e3536b8dc4f02"
+      ],
+      [
+       "5a4074b69392ab34",
+       "fb68e19ad5e7afa6"
+      ],
+      [
+       "55d3cef7e543d2bc",
+       "b906b6e69e9cfcd5"
+      ]
+     ],
+     "tasks": [
+      [
+       "4660a855087b8171",
+       "6580ba4f4984aead"
+      ],
+      [
+       "2116856b29b95f1c",
+       "ef5818ccdf7bd63b"
+      ],
+      [
+       "5560564ec279f3d1",
+       "412817e3c8321f9b"
+      ],
+      [
+       "d6887abbc7ac9c3d",
+       "ee0c778414dc99fc"
+      ],
+      [
+       "f67f37a38ca16a2a",
+       "54e0a2169f809fff"
+      ],
+      [
+       "86fd742ce4e33c5a",
+       "e1ce7ebf591380b7"
+      ],
+      [
+       "6ddb19a6515c5fb3",
+       "c440b850a9583fb1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:ee3ded8e54ebe931"
+       ],
+       [
+        "tk:ba30231e5125ba49"
+       ]
+      ],
+      [
+       [
+        "tk:2214dd89a4df6881",
+        "pa:fd24d17b04ad49c6",
+        "pf:e9b1286b848d33de"
+       ],
+       [
+        "tk:b651e6d3f4f57bfa",
+        "pa:1251e1cd3ffc3b3f",
+        "pf:0dc5b5ab32a393cb"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:23aa205b78575ed4",
+        "pa:49464b038999e2b1",
+        "pf:25189656155639ea"
+       ],
+       [
+        "tk:8f3e3e2dfb404fea",
+        "pa:e16b215866ca2c18",
+        "pf:6091f0ac96526c4c"
+       ]
+      ],
+      [
+       [
+        "tk:b0031c5f44ad66d9"
+       ],
+       [
+        "tk:e31ac500a4503547"
+       ]
+      ],
+      [
+       [
+        "wa:84c7c0e9f039ed0b",
+        "tk:1e0657d397a51bf9",
+        "pa:c6c4f82edb425bb1",
+        "pf:a09fb8efccf7e380"
+       ],
+       [
+        "wa:ee28d247b570854f",
+        "tk:8c47877981ec9c59",
+        "pa:f4d68cffe4712906",
+        "pf:02205bd53fbc99f7"
+       ]
+      ],
+      [
+       [
+        "tk:0eb07a4d72711d6a",
+        "pa:2eb05ae783ddd98c",
+        "pf:d7286a7ffb6aa3a2"
+       ],
+       [
+        "tk:4284ed450d70522c",
+        "pa:f70e2efe31be3f26",
+        "pf:d053217470c6eca2"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·pitkä",
+       "·kaksi"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·k4",
+       "·k5"
+      ],
+      [
+       "·umpi",
+       "·avoin"
+      ],
+      [
+       "·r",
+       "·r"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi1-ai-puhe",
+     "unitSlug": "puhuminen-ja-kuunteleminen-1-luokka",
+     "lesson": 3,
+     "key": "1:follow-oral-instructions",
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi1-ai-lukuhetki",
+     "unitSlug": "kirjat-ja-kirjasto-1-luokka",
+     "lesson": 3,
+     "key": "1:characters-setting-events",
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi1-ai-lorut",
+     "unitSlug": "riimit-lorut-ja-arvoitukset-1-luokka",
+     "lesson": 1,
+     "key": "1:rhyming",
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi1-ai-tavut",
+     "unitSlug": "tavutus-1-luokka",
+     "lesson": 3,
+     "key": "1:syllables-split",
+     "title": "Tavutan sanoja: taputa ja merkitse tavut",
+     "type": "G1-305",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi1-ai-kirjaimet-1",
+     "unitSlug": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+     "lesson": 3,
+     "key": "K:beginning-sounds",
+     "title": "Alkavatko sanat samalla äänteellä?",
+     "type": "K-535",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi1-ai-kirjaimet-1",
+     "unitSlug": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+     "lesson": 2,
+     "key": "1:letter-sound-intro",
+     "title": "Kirjaimet A, I, U ja S",
+     "type": "G1-710",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9ca2b7f2f022c6d5",
+       "a88d3d50d43e87f8"
+      ],
+      [
+       "2df6751357ba07b8",
+       "4444c25697678749"
+      ],
+      [
+       "6deff5ec7827e2bb",
+       "6e6d3ad47dc5c920"
+      ],
+      [
+       "cd56d04a179e23bb",
+       "edcafc032bdd1e76"
+      ],
+      [
+       "c332eb872ff23fc4",
+       "f1cfa68ecbac8807"
+      ],
+      [
+       "477974e3301594af",
+       "f77637b755c5abeb"
+      ]
+     ],
+     "tasks": [
+      [
+       "ea8e8b390b783eed",
+       "08877dc2367e5401"
+      ],
+      [
+       "cccbe5eab4fdf861",
+       "f6172cda2c9ec302"
+      ],
+      [
+       "11a289e0d991d611",
+       "a4a8504b9bfb5ba7"
+      ],
+      [
+       "ee940598b47fd9ac",
+       "fe6485594c006847"
+      ],
+      [
+       "b8b93c18ad84032b",
+       "0ef61b7d2e19e037"
+      ],
+      [
+       "d9d33df97a626c39",
+       "1ccc2c6ba7d86415"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:2fac1f3fff1f42ed",
+        "pa:ac93a332a6232906",
+        "pf:3516d5b9f7bb99c4"
+       ],
+       [
+        "tk:81e2f62cc5b58336",
+        "pa:1df7dea2906de717",
+        "pf:05c6879c29d00a43"
+       ]
+      ],
+      [
+       [
+        "tk:fade93b76c1cad32",
+        "pa:b92784e478f974b6",
+        "pf:f185e685e2ed7c9e"
+       ],
+       [
+        "tk:df69b062033b4fa4",
+        "pa:d1b3867653b80196",
+        "pf:3ac39b47c6cc3371"
+       ]
+      ],
+      [
+       [
+        "tk:b08ba41dc1c94c5e",
+        "pa:6ab8af2d00b6041a",
+        "pf:0b39adde3e9a1d34"
+       ],
+       [
+        "tk:7a4cb78dd2201233",
+        "pa:164e4562c6537bda",
+        "pf:05fd2f601f380e3f"
+       ]
+      ],
+      [
+       [
+        "tk:f49271f7fe493281"
+       ],
+       [
+        "tk:4caf1cd0ad7215a4"
+       ]
+      ],
+      [
+       [
+        "tk:9ff70b2eb9a58815",
+        "pa:1f976fff36ccce8d",
+        "pf:3fed482db0adb826"
+       ],
+       [
+        "tk:87bfaea82a077344",
+        "pa:f99846747b5d48b6",
+        "pf:624ee63ad90dfccf"
+       ]
+      ],
+      [
+       [
+        "tk:1744e40e6fcd55f8",
+        "pa:8d417b74cd747194",
+        "pf:581cd4690b547cd1"
+       ],
+       [
+        "tk:100d469d7c95be04",
+        "pa:0b681a7d33457cd8",
+        "pf:10e9d4f0262d706c"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·k4",
+       "·k3"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·s",
+       "·m"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c0302d63d748a164",
+       "19350bdb517f3eb8"
+      ],
+      [
+       "fc33ec7ea28be857",
+       "f55d10f119c7d0a5"
+      ],
+      [
+       "566c4346232df22b",
+       "cda9d002887105a5"
+      ],
+      [
+       "c1eebec9d6ef3865",
+       "ec16fc03f8c82004"
+      ],
+      [
+       "4103b534dcbefe6c",
+       "871277b5ca2159a9"
+      ],
+      [
+       "799eca604c3b2b74",
+       "99cc1b5be5801faa"
+      ]
+     ],
+     "tasks": [
+      [
+       "1c6bd787a5e6f261",
+       "fe99196984a8df9a"
+      ],
+      [
+       "78669dc7785c6579",
+       "7fd181c8bbfa1f42"
+      ],
+      [
+       "76a6d946a4ba8914",
+       "761101d33bb46e4a"
+      ],
+      [
+       "b0b2948ac1eb0fbf",
+       "82a827d93ed6fc88"
+      ],
+      [
+       "b1fe184de1f7d604",
+       "7b8a37817f45317b"
+      ],
+      [
+       "2b9e2319ccc4dc2f",
+       "0141a97e34a5e4b0"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:c1dab1e640d17853",
+        "pa:d9aa7c239eff2944",
+        "pf:d2f1029de8ba234d"
+       ],
+       [
+        "tk:9852ef0e9991c3de",
+        "pa:ee03791f9a362c8e",
+        "pf:4f560b0df256b2c4"
+       ]
+      ],
+      [
+       [
+        "tk:7dc1ca5c05e71ac5",
+        "pa:3187f121fe45a6fa",
+        "pf:0cdcf015b6c91bd7"
+       ],
+       [
+        "tk:23b0a7596f3d2be5",
+        "pa:6eb9ed62dfff5e71",
+        "pf:1e85cada2257bba5"
+       ]
+      ],
+      [
+       [
+        "tk:341a7fbec94bd28e",
+        "pa:2b2e4781d24f6ee8",
+        "pf:4f6b80b8900b84b4"
+       ],
+       [
+        "tk:0bbb7befae078341",
+        "pa:f623349f2fcee924",
+        "pf:c74ec586fd986f74"
+       ]
+      ],
+      [
+       [
+        "tk:f497e04b9f5c23fb"
+       ],
+       [
+        "tk:9107f7ce25f33c49"
+       ]
+      ],
+      [
+       [
+        "tk:640722df774fe917",
+        "pa:b150026916c0b8b3",
+        "pf:913175e6faf6714b"
+       ],
+       [
+        "tk:f4c27b811605804b",
+        "pa:2a7b974af4f7f541",
+        "pf:edc7d3c85ce11a9e"
+       ]
+      ],
+      [
+       [
+        "tk:7e36970018cbbfb9",
+        "pa:9f798be07490ddfa",
+        "pf:f69f8ae397dc5aa2"
+       ],
+       [
+        "tk:c57039b09725d418",
+        "pa:216b9daa10f281fa",
+        "pf:94f1c0907a0ba6d9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·k3",
+       "·k4"
+      ],
+      [
+       "·k",
+       "·k"
+      ],
+      [
+       "·m",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",

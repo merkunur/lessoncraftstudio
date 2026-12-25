@@ -9,6 +9,14 @@
     "1:add-within-10-models",
     "1:sort-three-groups",
     "1:position-words-in-pictures"
+   ],
+   "literacy": [
+    "1:syllables-split",
+    "1:rhyming",
+    "K:beginning-sounds",
+    "1:letter-sound-intro",
+    "1:follow-oral-instructions",
+    "1:characters-setting-events"
    ]
   }
  }

@@ -7740,7 +7740,23 @@
    "by": "authored"
   },
   "K:read-decodable-text": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "AI.1-2.T5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "AI.1-2.T8",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "AI.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:fact-text-key-details": {

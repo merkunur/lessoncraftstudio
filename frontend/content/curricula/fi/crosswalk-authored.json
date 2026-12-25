@@ -4286,9 +4286,22 @@
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
   },
   "K:read-decodable-text": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "rows": [
+    {
+     "id": "AI.1-2.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.1-2.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.1-2.S2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The pupil reads a book that holds only letters already taught, syllable by syllable, reads it again to a partner and talks about what happened: learning to read (T5), good reading moments that are shared (T8), learning to read with the notions sound, letter, syllable and word (S2).",
+   "review": "fi-units-lit-1 2026-12-25"
   },
   "2:chance-certain-possible": {
    "rows": [

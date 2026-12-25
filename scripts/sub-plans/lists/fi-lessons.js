@@ -82,3 +82,7 @@ module.exports.typeCap = ((was) => (g, s) => (g === '2' && s === 'math' ? 3 : wa
 module.exports.LESSONS[3] = { ...(module.exports.LESSONS[3] || {}), math: require('./sub-lessons.fi-math-3.js') };
 module.exports.typeCap = ((was) => (g, s) => (g === '3' && s === 'math' ? 6 : was ? was(g, s) : 0))(module.exports.typeCap);
 for (const k of ['capClosing', 'capLowerG3']) module.exports[k] = ((was) => (g, s, e) => (g === '3' && s === 'math' ? 6 : was ? was(g, s, e) : 0))(module.exports[k]);
+
+// (fi-units-lit-1) äidinkieli, 1. luokka: 38 weeks; the count holds the uses in matematiikka too, so a type may return six times in the school year
+module.exports.LESSONS[1] = { ...(module.exports.LESSONS[1] || {}), literacy: require('./sub-lessons.fi-lit-1.js') };
+module.exports.typeCap = ((was) => (g, s) => (g === '1' && s === 'literacy' ? 6 : was ? was(g, s) : 0))(module.exports.typeCap);

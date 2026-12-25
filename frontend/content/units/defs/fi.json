@@ -1010,6 +1010,2191 @@
    "weeks": 3
   },
   {
+   "id": "fi1-ai-kirjaimet-1",
+   "slug": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Ensimmäiset kirjaimet ja tavut",
+   "metaTitle": "Lukemaan oppiminen 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: ensimmäiset kirjaimet ja äänteet, kynäote, tekstauksen alku, tavujen liu’uttaminen ja ensimmäiset sanat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-535"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-683"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-o-l-ja-e",
+     "types": [
+      "G1-711"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "G1-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-2",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-isosusi",
+      "minikirjat-k628-alijalelu",
+      "minikirjat-k628-lilaosaa",
+      "minikirjat-k631-isosusi"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 2",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-329"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ai-puhe",
+   "slug": "puhuminen-ja-kuunteleminen-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Puhutaan ja kuunnellaan yhdessä",
+   "metaTitle": "Puhu ja kuuntele 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: lapsi odottaa vuoroaan, kertoo esineestään, toimii suullisen ohjeen mukaan, kysyy ja perustelee mielipiteensä.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-2-parin-kanssa",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-susijaaasi",
+      "minikirjat-k628-isolasi",
+      "minikirjat-k628-elojaisosali",
+      "minikirjat-k631-susijaaasi"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 2",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:opinion-and-reason",
+     "types": [
+      "G2-668"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:meet-tell-share-feelings",
+     "types": [
+      "G1-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-kirjaimet-2",
+   "slug": "lisaa-kirjaimia-ja-sanoja-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Lisää kirjaimia, tavuja ja sanoja",
+   "metaTitle": "Kirjaimet ja tavut 1. luokka: N, M, T, R, Ä, K | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: uusia kirjaimia, ensimmäisten sanojen kirjoittaminen ja tavusanelu: äänteestä tavuksi ja tavusta sanaksi.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-n-ja-m",
+     "types": [
+      "G1-714"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3,
+     "noHard": [
+      "G1-714"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjoitan-sanoja-n-ja-m",
+     "types": [
+      "G1-714"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-714": 3
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-3",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-lumisulaa",
+      "minikirjat-k628-omanimi",
+      "minikirjat-k628-elsanuni",
+      "minikirjat-k631-lumisulaa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 3",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#kuuluuko-n-sanassa",
+     "types": [
+      "K-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-325": "Äänne sanan sisällä"
+     },
+     "prefer": [
+      "viikon-kirjain-k325",
+      "viikon-kirjain-k325-13-m",
+      "viikon-kirjain-helppo-k325-23-n",
+      "viikon-kirjain-vaikea-k325-33-n"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-t-ja-r",
+     "types": [
+      "G1-716"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3,
+     "noHard": [
+      "G1-716"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#rakenna-sana-t-ja-r",
+     "types": [
+      "G1-716"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G1-716": 3
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-4",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-ainoui",
+      "minikirjat-k628-matojalintu",
+      "minikirjat-k628-raisamaalaa",
+      "minikirjat-k631-ainoui"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 4",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#kuuluuko-t-sanassa",
+     "types": [
+      "K-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "K-325": "Äänne sanan sisällä"
+     },
+     "prefer": [
+      "viikon-kirjain-k325-2-t",
+      "viikon-kirjain-k325-16-r",
+      "viikon-kirjain-helppo-k325-24-t",
+      "viikon-kirjain-vaikea-k325-34-t"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-a-ja-k",
+     "types": [
+      "G1-719"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:sound-dictation",
+     "types": [
+      "G1-163"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-5",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-kanikarkaa",
+      "minikirjat-k628-akijakeksi",
+      "minikirjat-k628-aitikatso",
+      "minikirjat-k631-kanikarkaa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 5",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ai-lukuhetki",
+   "slug": "kirjat-ja-kirjasto-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Kirjoja, kuuntelua ja kirjasto",
+   "metaTitle": "Kirja ja kirjasto 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: arvaa, mitä tapahtuu, kerro omin sanoin, lainaa kirja kirjastosta, esitä tarina omalla tavalla ja täytä lukubingo.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:purpose-and-prediction",
+     "types": [
+      "G1-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-735"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:borrow-a-library-book",
+     "types": [
+      "G1-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:show-a-story-your-way",
+     "types": [
+      "G1-804"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:reading-bingo",
+     "types": [
+      "G1-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaiheet-3-5",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-mikaseon",
+      "minikirjat-k628-kesajakeinu",
+      "minikirjat-k628-kukaonmarka",
+      "minikirjat-k631-mikaseon"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 5",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-kirjaimet-3",
+   "slug": "loput-kirjaimet-ja-aakkoset-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Loput kirjaimet ja aakkoset",
+   "metaTitle": "Aakkoset 1. luokka: Y, Ö ja D | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: kirjaimet p, v, h, j, y, ö ja d, a vai ä, vokaalit ja konsonantit sekä aakkoset Ö:hön asti.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-p-ja-v",
+     "types": [
+      "G1-720"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-6",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-paavojapipo",
+      "minikirjat-k628-vauvanauraa",
+      "minikirjat-k628-koulualkaa",
+      "minikirjat-k631-paavojapipo"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 6",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-h-ja-j",
+     "types": [
+      "G1-724"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-7",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-juhohiihtaa",
+      "minikirjat-k628-hiirijajuusto",
+      "minikirjat-k628-maijajasieni",
+      "minikirjat-k631-juhohiihtaa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 7",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kirjaimet-y-o-ja-d",
+     "types": [
+      "G1-725"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-8",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-pyryjalyhty",
+      "minikirjat-k628-kylmaloyly",
+      "minikirjat-k628-vainoloytaakoyden",
+      "minikirjat-k631-pyryjalyhty"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 8",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:front-or-back-vowel",
+     "types": [
+      "G1-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kielellinen-tietoisuus-g1001",
+      "kielellinen-tietoisuus-g1001-3"
+     ],
+     "avoid": [
+      "kielellinen-tietoisuus-g1001-2"
+     ]
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "sananrakennus-k231-3",
+      "sananrakennus-k224-4"
+     ]
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "types": [
+      "G1-312",
+      "G1-314"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "aannelaatikot-vaikea-kesa-g1312-5",
+      "aannelaatikot-talvi-g1314-5"
+     ]
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-230"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kirjaintuntemus-k230-2",
+      "kirjaintuntemus-k230-5"
+     ]
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-223",
+      "K-309"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ai-tavut",
+   "slug": "tavutus-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Tavut ja tavutus",
+   "metaTitle": "Tavutus 1. luokka: jaa sanat tavuihin | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: taputa tavut, vedä tavuviiva, etsi puuttuva tavu, löydä tavun vokaali ja lue umpitavuja.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#tavutaulukko-lue-tavuja",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "tool": "blending-board",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#yhdista-tavut-sanaksi",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "tavutaulukko-helppo-g1331-7",
+      "tavutaulukko-helppo-g1331-11",
+      "tavutaulukko-vaikea-g1331-15",
+      "tavutaulukko-g1334-2",
+      "tavutaulukko-g1334-4",
+      "tavutaulukko-g1334-5",
+      "tavutaulukko-g1334-6"
+     ]
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-305",
+      "G1-325"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "tavutus-vaatteet-g1305-2",
+      "tavutus-kevat-g1305-6"
+     ],
+     "avoid": [
+      "tavutus-helppo-aamiainen-g1305-4",
+      "tavutus-helppo-lelut-g1305-5",
+      "tavutus-elaimet-g1305",
+      "tavutus-hedelmat-g1305-4",
+      "tavutus-kodin-ymparilla-g1305-5",
+      "tavutus-vaikea-ruokakaupassa-g1305",
+      "tavutus-vaikea-linnut-g1305-3",
+      "tavutus-helppo-kesa-g1325-2",
+      "tavutus-lelut-g1325-5",
+      "tavutus-vaikea-ranta-g1325-5"
+     ]
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "tavutus-vaikea-jalkiruoat-ja-makeiset-g1329-2"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-tavuviivoin-ja-ilman",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-hyvaayotaeevi",
+      "minikirjat-k628-taysisyli",
+      "minikirjat-k628-poytaontyhja",
+      "minikirjat-k631-hyvaayotaeevi"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 8",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#puuttuva-tavu-ja-tavusekoitus",
+     "types": [
+      "G1-327",
+      "G1-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "tavutus-lelut-g1326-2",
+      "tavutus-ruokakaupassa-g1326-4",
+      "tavutus-musiikki-g1326-5",
+      "tavutus-linnut-2-g1326-6",
+      "tavutus-vaikea-hedelmat-g1326",
+      "tavutus-vaikea-lelut-g1326-5",
+      "tavutus-vaikea-musiikki-g1327-5"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#umpitavut-tavu-paattyy-konsonanttiin",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#kaksi-vai-kolme-tavua",
+     "types": [
+      "G1-313",
+      "G1-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "exitType": "G1-328",
+     "avoid": [
+      "tavutus-helppo-lelut-g1328-5",
+      "tavutus-elaintarhan-elaimet-g1328-3",
+      "tavutus-ranta-g1328-5",
+      "tavutus-lelut-g1328-6",
+      "tavutus-vaikea-kesa-g1328-2",
+      "tavutus-vaikea-elaintarhan-elaimet-g1328-4",
+      "aannelaatikot-kesa-g1313-2",
+      "aannelaatikot-leipomo-g1313-5",
+      "aannelaatikot-vaikea-aamiainen-g1313"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kuvalliset-minikirjat-taso-a",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-silmasuujamina",
+      "minikirjat-k629-kukaoniso",
+      "minikirjat-k629-missaruokaon",
+      "minikirjat-k631-silmasuujamina"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso A",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:add-change-take-away-a-sound",
+     "types": [
+      "G1-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-lorut",
+   "slug": "riimit-lorut-ja-arvoitukset-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Riimit, lorut ja arvoitukset",
+   "metaTitle": "Riimit, lorut ja arvoitukset 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: riimisanoja ja riimiketjuja, lorun rytmi, loru leikissä, arvoituksia, oma loru mallin mukaan ja runo ulkoa.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "riimisanat-helppo-g1309-11-ikka",
+      "riimisanat-vaikea-g1309-13-ikka",
+      "riimisanat-vaikea-g1309-14-ikka",
+      "riimisanat-g1343-2-ikka",
+      "riimisanat-vaikea-g1343-14-ikka",
+      "riimisanat-vaikea-g1343-15-ikka"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#riimiketjut-ja-lorun-viimeinen-sana",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "riimisanat-g1344-6",
+      "riimisanat-g1344-4"
+     ],
+     "avoid": [
+      "riimisanat-helppo-g1344-7",
+      "riimisanat-helppo-g1344-8",
+      "riimisanat-helppo-g1344-11",
+      "riimisanat-g1344-2",
+      "riimisanat-g1344-3",
+      "riimisanat-g1344-5",
+      "riimisanat-vaikea-g1344-12",
+      "riimisanat-vaikea-g1344-13",
+      "riimisanat-vaikea-g1344-16",
+      "riimisanat-helppo-g1345-11-ikka",
+      "riimisanat-helppo-g1345-8-ikka",
+      "riimisanat-helppo-g1345-9-ikka",
+      "riimisanat-g1345",
+      "riimisanat-g1345-3-ikka",
+      "riimisanat-g1345-4-ukka",
+      "riimisanat-g1345-6-una",
+      "riimisanat-vaikea-g1345-13-akka",
+      "riimisanat-vaikea-g1345-14-akka",
+      "riimisanat-vaikea-g1345-16-akka"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#loruja-ja-pienia-runoja",
+     "types": [
+      "G1-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:write-in-the-style-of",
+     "types": [
+      "G1-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirja-joulu-tulee",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-joulutulee",
+      "minikirjat-k629-uloslumeen",
+      "minikirjat-k629-siilintalvi",
+      "minikirjat-k631-joulutulee"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso C",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-pitkat-aanteet",
+   "slug": "lyhyt-ja-pitka-aanne-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Lyhyt ja pitkä äänne",
+   "metaTitle": "Pitkä vokaali ja kaksoiskonsonantti 1. lk | Opetusjakso",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: pitkä vokaali aa, uu ja ää, kaksoiskonsonantti, tuli, tuuli ja tulli, kaksi vokaalia samassa tavussa sekä nk ja ng.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-495"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-380",
+      "G1-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-380"
+     ],
+     "avoid": [
+      "pitka-vokaali-g1392",
+      "pitka-vokaali-g1392-4",
+      "pitka-vokaali-vaikea-g1392-16",
+      "pitka-vokaali-vaikea-g1392-19",
+      "pitka-vokaali-vaikea-g1392-20",
+      "pitka-vokaali-vaikea-g1392-21"
+     ]
+    },
+    {
+     "point": "1:digraphs",
+     "id": "1:digraphs#missa-kohdassa-pitka-vokaali-kuuluu",
+     "types": [
+      "G1-393",
+      "G1-394"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-394": 3
+     },
+     "noEasy": [
+      "G1-394"
+     ],
+     "avoid": [
+      "pitka-vokaali-helppo-g1393-13"
+     ]
+    },
+    {
+     "point": "1:first-double-consonants",
+     "types": [
+      "G1-806"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:digraphs",
+     "id": "1:digraphs#viikon-kaksoiskonsonantti",
+     "types": [
+      "G1-311"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "titles": {
+      "G1-311": "Viikon kaksoiskonsonantti"
+     }
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-9",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-mummonpulla",
+      "minikirjat-k628-kissajahissi",
+      "minikirjat-k628-hassukello",
+      "minikirjat-k631-mummonpulla"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 9",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:tuli-tuuli-tulli",
+     "types": [
+      "G1-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-10",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-kissajapallo",
+      "minikirjat-k628-kukasoikakun",
+      "minikirjat-k628-hattulentaa",
+      "minikirjat-k631-kissajapallo"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 10",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#kaksi-vokaalia-samassa-tavussa-ai-oi",
+     "types": [
+      "G1-702"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:ng-and-nk",
+     "types": [
+      "G1-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-sanat",
+   "slug": "sanojen-lukeminen-ja-kirjoittaminen-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Luen ja kirjoitan sanoja",
+   "metaTitle": "Sanojen kirjoittaminen 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: yhdistä sana ja kuva, kirjoita sana sanapankin avulla ja ilman, lue usein toistuvia sanoja ja tee sanelu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#yhdista-sana-ja-kuva",
+     "types": [
+      "K-225"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "kuvasanasto-k225-4"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "kirjoita-kuvan-sana-helppo-matkailu-ja-loma-mv-g1301-2",
+      "kirjoita-kuvan-sana-hedelmat-mv-g1301-6",
+      "kirjoita-kuvan-sana-vaikea-avaruus-g1301"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#kirjoita-kuvan-sana",
+     "types": [
+      "G1-258",
+      "G1-260"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kirjoita-kuvan-sana-huonekalut-mv-g1260-2"
+     ],
+     "avoid": [
+      "kirjoita-kuvan-sana-vaikea-luokkahuone-m-v-g1258-2",
+      "kirjoita-kuvan-sana-vaikea-talvi-g1258-3",
+      "kirjoita-kuvan-sana-vaikea-ruoka-mv-2-g1258-4"
+     ]
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-389",
+      "K-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "yleiset-sanat-helppo-k389-50-jo",
+      "yleiset-sanat-helppo-k389-96-tulee",
+      "yleiset-sanat-k389-150-jo",
+      "yleiset-sanat-k389-195-menee",
+      "yleiset-sanat-vaikea-k389-250-jo",
+      "yleiset-sanat-vaikea-k389-295-menee",
+      "yleiset-sanat-vaikea-k389-296-tulee"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-11",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-oravajaomena",
+      "minikirjat-k628-lapanenhukassa",
+      "minikirjat-k628-sateellametsassa",
+      "minikirjat-k631-oravajaomena"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 11",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:vowels-in-two-syllables",
+     "types": [
+      "G1-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-12",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-haluankoiran",
+      "minikirjat-k628-vihreaovi",
+      "minikirjat-k628-pimeametsa",
+      "minikirjat-k631-haluankoiran"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 12",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#katso-peita-kirjoita-ja-tarkista",
+     "types": [
+      "G1-519",
+      "G1-552"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "types": [
+      "G1-723"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-lauseet",
+   "slug": "lauseiden-lukeminen-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Luen lauseita ja toimin ohjeen mukaan",
+   "metaTitle": "Luetun ymmärtäminen 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: lue ja väritä, totta vai tarua, kaksi ohjetta yhdessä, puuttuva sana, sanojen järjestys ja kysymyssanat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "G1-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:capital-letter",
+     "types": [
+      "G1-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-13",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-tyhjarengas",
+      "minikirjat-k628-kengathukassa",
+      "minikirjat-k628-kuningasnukkuu",
+      "minikirjat-k631-tyhjarengas"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 13",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-251",
+      "G1-338"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "lue-ja-tee-merielama-g1338-3",
+      "lue-ja-tee-lelut-g1338-5"
+     ],
+     "avoid": [
+      "lue-ja-varita-vaikea-ruoka-mv-2-g1251-4",
+      "lue-ja-tee-elaintarhan-elaimet-g1338",
+      "lue-ja-tee-kodin-ymparilla-g1338-2",
+      "lue-ja-tee-leirielama-g1338-4"
+     ]
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "lue-ja-tee-saa-g1341-3",
+      "lue-ja-tee-huonekalut-g1341-4",
+      "lue-ja-tee-ranta-g1341-5"
+     ],
+     "avoid": [
+      "lue-ja-tee-helppo-merielama-g1341-3",
+      "lue-ja-tee-lelut-g1341",
+      "lue-ja-tee-jalkiruoat-ja-makeiset-g1341-2",
+      "lue-ja-tee-vaikea-ruokakaupassa-g1341",
+      "lue-ja-tee-helppo-aamiainen-g1308-4",
+      "lue-ja-tee-vaikea-linnut-g1308-3"
+     ]
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#lue-ja-tee-kaksi-ohjetta",
+     "types": [
+      "G1-339",
+      "G1-340"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "lue-ja-tee-linnut-g1340-3",
+      "lue-ja-tee-vaikea-lelut-g1340-2"
+     ]
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "taydenna-lauseet-helppo-g1350-7",
+      "taydenna-lauseet-g1350-4",
+      "taydenna-lauseet-vaikea-g1350-10",
+      "taydenna-lauseet-vaikea-g1350-12",
+      "taydenna-lauseet-vaikea-g1350-13"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kuvalliset-minikirjat-tasot-b-ja-c",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-marjat",
+      "minikirjat-k629-jarvella",
+      "minikirjat-k629-oleniloinen",
+      "minikirjat-k631-marjat"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso B",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-249": 1
+     },
+     "noHard": [
+      "G1-249"
+     ],
+     "avoid": [
+      "lauseen-rakentaminen-metsan-elaimet-g1282-4",
+      "lauseen-rakentaminen-helppo-hedelmat-g1249"
+     ]
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kysymyssanat-g1353",
+      "kysymyssanat-g1353-3",
+      "kysymyssanat-g1353-4"
+     ],
+     "avoid": [
+      "kysymyssanat-helppo-g1353-7",
+      "kysymyssanat-helppo-g1353-8",
+      "kysymyssanat-helppo-g1353-11",
+      "kysymyssanat-g1353-2",
+      "kysymyssanat-vaikea-g1353-14",
+      "kysymyssanat-vaikea-g1353-15",
+      "kysymyssanat-helppo-g1373-7",
+      "kysymyssanat-helppo-g1373-9",
+      "kysymyssanat-g1373"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-tekstaus",
+   "slug": "tekstauskirjaimet-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Tekstaus: isot ja pienet kirjaimet",
+   "metaTitle": "Tekstauskirjaimet 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: isot ja pienet tekstauskirjaimet viivastolla, b, d ja p, sanavälit sekä sanojen ja virkkeiden jäljentäminen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-278",
+      "K-279",
+      "K-280",
+      "K-281"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#isot-kirjaimet-viivastolla",
+     "types": [
+      "K-254",
+      "K-255",
+      "K-256"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#vokaalit-seka-a-o-ja-a",
+     "types": [
+      "K-257",
+      "K-282"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-311",
+      "K-290"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "sanojen-jaljentaminen-paasiainen-mv-k311-99",
+      "sanojen-jaljentaminen-maatilan-elaimet-k290-126",
+      "sanojen-jaljentaminen-vihannekset-k311-178"
+     ],
+     "noHard": [
+      "K-311"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-14",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-kilpikonnakarkaa",
+      "minikirjat-k628-muurahaisenmatka",
+      "minikirjat-k628-perunoitamaasta",
+      "minikirjat-k631-kilpikonnakarkaa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 14",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "iso-alkukirjain-ja-valimerkit-helppo-g1730-10"
+     ]
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#b-f-ja-g-seka-vieraat",
+     "types": [
+      "G1-727"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-15",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-bussieitule",
+      "minikirjat-k628-robottieitottele",
+      "minikirjat-k628-sofianfarkut",
+      "minikirjat-k631-bussieitule"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 15",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "G1-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#jaljenna-pitkia-sanoja-ja-virkkeita",
+     "types": [
+      "K-391",
+      "K-291"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-tarinat",
+   "slug": "tarinoiden-lukeminen-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Pieniä tarinoita",
+   "metaTitle": "Tarinoiden lukeminen 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: kuvasarjoja, tarinan alku ja loppu, lukeminen kolme kertaa, eläinsatu, tunnesanat ja pieni näytelmä.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#mita-tapahtuu-seuraavaksi",
+     "types": [
+      "G1-400",
+      "G1-402"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#tarinan-alku-keskikohta-ja-loppu",
+     "types": [
+      "G1-401"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-16",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-traktorijumissa",
+      "minikirjat-k628-kolmeporkkanaa",
+      "minikirjat-k628-lamppusammuu",
+      "minikirjat-k631-traktorijumissa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 16",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#pieni-kirja-ja-juttelu",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-lentavalettu",
+      "minikirjat-k629-pyoraonrikki",
+      "minikirjat-k629-naapurinkoira",
+      "minikirjat-k631-lentavalettu"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso D",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-kirjoitan",
+   "slug": "omien-tekstien-kirjoittaminen-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Kirjoitan omia tekstejä",
+   "metaTitle": "Kirjoittaminen 1. luokka: lause ja tarina | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: virke kuvasta, teksti itsestä, lista ja lappu, tarina kolmesta kuvasta, postikortti ja näppäintaidot.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirja-ja-oma-sivu",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-maalaammemetsan",
+      "minikirjat-k629-torilla",
+      "minikirjat-k629-soitammeyhdessa",
+      "minikirjat-k631-maalaammemetsan"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso D",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-writing",
+     "id": "1:story-writing#kirjoitan-postikortin",
+     "types": [
+      "G1-510"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:keyboard-writing",
+     "types": [
+      "G1-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:describe-with-a-drawing",
+     "types": [
+      "G1-798"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-tieto",
+   "slug": "tietotekstit-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Tietotekstejä ja tiedonhakua",
+   "metaTitle": "Tietoteksti 1. luokka: lue ja kirjoita | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: tarina vai tietoteksti, otsikko ja kuvateksti, vastaus kysymykseen, kuvallinen ohje sekä kyltit ja laput.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:story-or-fact-text",
+     "types": [
+      "G1-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-elaimista-ja-luonnosta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-mehilainen",
+      "minikirjat-k629-kukakasvaalammessa",
+      "minikirjat-k629-oravanvarasto",
+      "minikirjat-k631-mehilainen"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso E",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:text-features",
+     "types": [
+      "G1-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:research-card",
+     "types": [
+      "G1-801"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "types": [
+      "G1-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:writing-tells-something",
+     "types": [
+      "G1-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-merkitykset",
+   "slug": "sanojen-merkitykset-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Sanoilla on merkitys",
+   "metaTitle": "Vastakohdat ja synonyymit 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: vastakohtia, samaa tarkoittavia sanoja, yläkäsitteitä, paikan sanoja, yksi ja monta sekä sanaperheitä.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-337"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:shades-of-meaning",
+     "types": [
+      "G1-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "K:read-decodable-text#minikirjat-vaihe-17",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k628-polkupyoralainassa",
+      "minikirjat-k628-jaakaapinovi",
+      "minikirjat-k628-kesamokinsalaisuus",
+      "minikirjat-k631-polkupyoralainassa"
+     ],
+     "titles": {
+      "K-628": "Tavutettu minikirja, vaihe 17",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-628"
+    },
+    {
+     "point": "K:place-words",
+     "types": [
+      "K-546"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-314",
+      "K-316"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ai-juhla",
+   "slug": "kevatjuhla-ja-lastenkulttuuri-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Kielet, kortit ja kevätjuhla",
+   "metaTitle": "Kortti ja kevätjuhla 1. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikko: luokan kielet, kortti ystävälle, kirja, äänikirja ja elokuva sekä kevätjuhlan esityksen suunnittelu yhdessä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:greeting-card",
+     "types": [
+      "G1-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:my-reading-story",
+     "types": [
+      "G1-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#kesan-lukupino",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-heiluvahammas",
+      "minikirjat-k629-laskenlampaat",
+      "minikirjat-k629-kukapelkaadinoa",
+      "minikirjat-k631-heiluvahammas"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso E",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 1
+  },
+  {
    "id": "fi2-ma-kertaus-ja-luvut-0-100",
    "slug": "kertaus-ja-luvut-0-100-2-luokka",
    "status": "live",
@@ -3083,6 +5268,51 @@
     "fi1-ma-luvut-0-100",
     "fi1-ma-mittaaminen-ja-raha",
     "fi1-ma-ohjelmointi"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ]
+  },
+  {
+   "id": "plan-1-literacy",
+   "slug": "vuosisuunnitelma-aidinkieli-1-luokka",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Äidinkieli ja kirjallisuus, 1. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Äidinkielen vuosisuunnitelma, 1. luokka",
+   "metaDescription": "Äidinkielen vuosisuunnitelma 1. luokalle: {units} jaksoa ensimmäisistä kirjaimista kevätjuhlaan, noin {weeks} kouluviikkoa, oppitunnit ja minikirjat jaksoittain.",
+   "units": [
+    "fi1-ai-kirjaimet-1",
+    "fi1-ai-puhe",
+    "fi1-ai-kirjaimet-2",
+    "fi1-ai-lukuhetki",
+    "fi1-ai-kirjaimet-3",
+    "fi1-ai-tavut",
+    "fi1-ai-lorut",
+    "fi1-ai-pitkat-aanteet",
+    "fi1-ai-sanat",
+    "fi1-ai-lauseet",
+    "fi1-ai-tekstaus",
+    "fi1-ai-tarinat",
+    "fi1-ai-kirjoitan",
+    "fi1-ai-tieto",
+    "fi1-ai-merkitykset",
+    "fi1-ai-juhla"
    ],
    "free": [
     {

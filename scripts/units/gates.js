@@ -174,7 +174,7 @@ function run(d) {
         // a planned school year (pacing.js, Dutch rekenen 2026-12-22): one role a lesson, one to four days, a pair with a lesson that is taught
         for (const x of u.lessons) if ([x.planDays, x.withLesson, x.extra, x.start].filter((y) => y != null).length > 1 || (x.planDays != null && ![1, 2, 3, 4].includes(x.planDays))) fail('P9', w + ' lesson ' + x.n + ': more than one place in the year, or not one to four days');
         for (const x of u.lessons) if (x.withLesson && !u.lessons.some((y) => y.n === x.withLesson && y.days > 0)) fail('P9', w + ' lesson ' + x.n + ': is taught together with lesson ' + x.withLesson + ', which has no class days');
-        if (L.plans.some((p) => p.free && p.units.some((r) => r.id === u.id)) && u.days > 5 * u.weeks) fail('P9', w + ': ' + u.days + ' days do not fit its ' + u.weeks + ' weeks of a planned school year');
+        if (L.plans.some((p) => p.free && p.units.some((r) => r.id === u.id)) && u.days > Math.max(5, Math.ceil(PACE.sessionsAWeek(u.grade, { loc: l, subject: u.subject }))) * u.weeks) fail('P9', w + ': ' + u.days + ' days do not fit its ' + u.weeks + ' weeks of a planned school year');
         if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject, endDays: u.endDays })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
         const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject, id: u.id, endDays: u.endDays });
         if (u.weeks !== counted) fail('P9', w + ': says ' + u.weeks + ' weeks, counted ' + counted);
@@ -317,6 +317,7 @@ function run(d) {
         if (!s.first || s.first.length < 40) fail('P4', bw + ': the script does not say how to start together');
         if (!s.stuck || s.stuck.length < 40) fail('P4', bw + ': the script does not say what to do when a child is stuck');
         for (const t of [b.title, b.instruction, b.together, s.say, s.first, s.stuck]) if (/[{}]/.test(t || '')) fail('P4', bw + ': an unfilled place in "' + t.slice(0, 80) + '"');
+        if (/LessonCraftStudio/.test([b.title, b.instruction].join(' '))) fail('P4', bw + ': the foot line of the page stands in the direction');   // (2026-12-25: 8 fi, 10 nl)
         if (b.core && d.subProofs[l] && !d.subProofs[l].has(proofOf(l, b.core, b.instruction))) fail('P4', bw + ': the page ' + b.core + ' was not seen to print "' + String(b.instruction).slice(0, 80) + '" (scripts/sub-plans/page-directions.js --loc=' + l + ' says how to put it right)');
         for (const t of [s.say, s.first, s.stuck]) if (t && FREE[l].test(t)) fail('P5', bw + ': "' + t.slice(0, 60) + '" says free');
         if (L.uiS && !L.uiS['block_' + b.key]) fail('P6', bw + ': the ui file has no name for this kind of block');
@@ -481,6 +482,7 @@ const POISONS = [
   ['a direction that is not on the page', 'P4  sv', (d) => { const p = d.loc.sv.packs.find((x) => x.blocks.some((b) => b.core && /^Hjälp /.test(b.instruction))); const b = p.blocks.find((x) => x.core && /^Hjälp /.test(x.instruction)); b.instruction = 'Hjälp igelkotten till äppelträdet. Rita en linje längs vägen.'; }],
   ['another page under the direction of a block', 'P4  en', (d) => { const b = d.loc.en.packs.find((x) => x.week).blocks.find((x) => x.core); b.core += '-2'; }],
   ['a direction with an unfilled place', 'P4  de', (d) => { const b = d.loc.de.packs.find((x) => x.week).blocks.find((x) => x.core); b.instruction = b.instruction + ' {UNIT}'; }],
+  ['a direction with the foot line of the page', 'P4  nl', (d) => { d.loc.nl.packs[0].blocks[0].title += ' Gemaakt met LessonCraftStudio.'; }],
   ['a title with an unfilled place in a language without proofs', 'P4  nl', (d) => { d.loc.nl.packs[0].blocks[0].title += ' {LAST}'; }],
   ...WORD_POISONS,
 ];

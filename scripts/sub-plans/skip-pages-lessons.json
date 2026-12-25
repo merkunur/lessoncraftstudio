@@ -63805,6 +63805,572 @@
    {
     "slug": "looginen-paattely-elaimet-g3348",
     "why": "a lesson of 3. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g2392-5",
+    "why": "a Christmas or winter page in spring: the week lesson takes another copy"
+   },
+   {
+    "slug": "lukutaulu-helppo-talvi-g3327-3",
+    "why": "a Christmas or winter page in spring: the week lesson takes another copy"
+   }
+  ],
+  "1 literacy": [
+   {
+    "slug": "kirjaintuntemus-k222",
+    "why": "prints L  z: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k222-2",
+    "why": "prints B  x: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k222-3",
+    "why": "prints Z  x: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k222-4",
+    "why": "prints X  o: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k222-5",
+    "why": "prints W  m: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k229",
+    "why": "prints f j eofh: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k229-2",
+    "why": "prints q lwa f k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k229-3",
+    "why": "prints cmj hba: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k229-4",
+    "why": "prints otk iöå: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k229-5",
+    "why": "prints r l åhj v: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k223",
+    "why": "prints abcdefg: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k223-2",
+    "why": "prints abc: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k223-3",
+    "why": "prints abcdef: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k223-4",
+    "why": "prints a  c: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjaintuntemus-k223-5",
+    "why": "prints abcd: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-jalkiruoat-ja-makeiset-g1329-2",
+    "why": "prints mu f f i n i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-talvi-g1329-3",
+    "why": "prints p i ngv i i n: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-helppo-aamiainen-g1305-4",
+    "why": "prints mu f f i n i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-helppo-lelut-g1305-5",
+    "why": "prints robot t i p: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-elaimet-g1305",
+    "why": "prints de l f i i n i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-talvi-g1305-3",
+    "why": "prints p i ngv i i n: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-hedelmat-g1305-4",
+    "why": "prints banaan i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-kodin-ymparilla-g1305-5",
+    "why": "prints gr i l l: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-ruokakaupassa-g1305",
+    "why": "prints banaan i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-linnut-g1305-3",
+    "why": "prints f l ami n: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-lelut-g1326-2",
+    "why": "prints robot: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-ruokakaupassa-g1326-4",
+    "why": "prints mu f f i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-musiikki-g1326-5",
+    "why": "prints baa l i t: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-linnut-2-g1326-6",
+    "why": "prints mi ngo: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-hedelmat-g1326",
+    "why": "prints banaa: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-lelut-g1326-5",
+    "why": "prints bot t i: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-helppo-kesa-g1325-2",
+    "why": "prints grilli: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-lelut-g1325-5",
+    "why": "prints robotti: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-talvi-g1325-3",
+    "why": "prints pingviini: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-ranta-g1325-5",
+    "why": "prints delfiini: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-talvi-g1327-6",
+    "why": "prints vii ping: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-musiikki-g1327-5",
+    "why": "prints lit sym baa: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-helppo-g1331-7",
+    "why": "prints go: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-helppo-g1331-11",
+    "why": "prints go: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-vaikea-g1331-15",
+    "why": "prints go: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-g1334-2",
+    "why": "prints ba: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-g1334-4",
+    "why": "prints fla: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-g1334-5",
+    "why": "prints ba: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutaulukko-g1334-6",
+    "why": "prints go: a letter of weeks 26–27"
+   },
+   {
+    "slug": "sananrakennus-k231-3",
+    "why": "prints l eog: a letter of weeks 26–27"
+   },
+   {
+    "slug": "sananrakennus-k224-4",
+    "why": "prints l go: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kielellinen-tietoisuus-g1001-2",
+    "why": "prints r  b: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-helppo-g1309-11-ikka",
+    "why": "prints b: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-helppo-g1344-7",
+    "why": "prints ltainen banaani: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-helppo-g1344-8",
+    "why": "prints paita banaani k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-helppo-g1344-11",
+    "why": "prints enkeli bussi: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-g1344",
+    "why": "prints Kaupungin keske: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-g1344-2",
+    "why": "prints ltainen banaani: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-g1344-4",
+    "why": "prints Kaupungin keske: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-g1344-5",
+    "why": "prints ltainen banaani: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1344-12",
+    "why": "prints ko kala grilli ku: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1344-13",
+    "why": "prints okki    bussi  ka: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1344-16",
+    "why": "prints vihreä gekko: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kuvasanasto-k225-4",
+    "why": "prints lego: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-helppo-g1166-6",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-helppo-g1166-7",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-helppo-g1166-8",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-helppo-g1166-9",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-helppo-g1166-10",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-g1166",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-g1166-2",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-g1166-3",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-g1166-4",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-g1166-5",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-vaikea-g1166-11",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-vaikea-g1166-12",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-vaikea-g1166-13",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-vaikea-g1166-14",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "oikeinkirjoitus-vaikea-g1166-15",
+    "why": "prints ä ja kengät: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-helppo-matkailu-ja-loma-mv-g1301-2",
+    "why": "prints bussi hat: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-hedelmat-mv-g1301-6",
+    "why": "prints ananas banaani k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-avaruus-g1301",
+    "why": "prints onautti galaksi k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-elaimet-g1304",
+    "why": "prints delfiini koi: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-ammatit-g1304-3",
+    "why": "prints ballerina: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-ajoneuvot-mv-g1304-6",
+    "why": "prints auto bussi jun: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-sairaala-g1304",
+    "why": "prints oli röntgenkuva s: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-ajoneuvot-mv-g1304-2",
+    "why": "prints ambulanssi: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-luokkahuone-m-v-g1258-2",
+    "why": "prints mikrofoni: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-talvi-g1258-3",
+    "why": "prints hylje iglu kelkk: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-ruoka-mv-2-g1258-4",
+    "why": "prints croissant: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-ajoneuvot-g1259",
+    "why": "prints ambulanssi: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-elaintarhan-elaimet-mv-g1259-4",
+    "why": "prints alligaattori: a letter of weeks 26–27"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-vaikea-hedelmat-g1259",
+    "why": "prints elsiini banaani k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-helppo-elaimet-g1328-2",
+    "why": "prints issa pingviini pö: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-helppo-lelut-g1328-5",
+    "why": "prints ketti robotti tyt: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-elaintarhan-elaimet-g1328-3",
+    "why": "prints gepardi k: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-ranta-g1328-5",
+    "why": "prints inko delfiini hat: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-lelut-g1328-6",
+    "why": "prints ketti robotti tyt: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-kesa-g1328-2",
+    "why": "prints delfiini gri: a letter of weeks 26–27"
+   },
+   {
+    "slug": "tavutus-vaikea-elaintarhan-elaimet-g1328-4",
+    "why": "prints gorilla h: a letter of weeks 26–27"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1309-13-ikka",
+    "why": "the rhyme to write is delfiini: f"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1309-14-ikka",
+    "why": "the rhyme to write is banaani: b"
+   },
+   {
+    "slug": "sananrakennus-k231-5",
+    "why": "the glass is a glass of red wine: a defect of the page"
+   },
+   {
+    "slug": "labyrinttitehtavat-vaikea-g1424-12",
+    "why": "tonttu and presents: a page of December in an October week"
+   },
+   {
+    "slug": "tavutaulukko-g1331-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "aannelaatikot-kevat-k329-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "aannelaatikot-helppo-leirielama-k329",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-kevat-g1329-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "riimisanat-g1309-3-ikka",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sananrakennus-k231",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "synonyymit-g1395-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "yksikko-ja-monikko-saa-k314-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kuvasarjat-g1400-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "aannelaatikot-kodin-ymparilla-k329",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-lelut-g1329",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-ruokakaupassa-g1328",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kielellinen-tietoisuus-g1001",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lauseen-rakentaminen-lelut-g1282-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "taydenna-lauseet-g1350-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kuvasanasto-k225",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-vaatteet-g1305-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sananrakennus-k224",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kirjaintuntemus-g1726",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "riimisanat-g1309",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "riimisanat-helppo-g1309-10-ikka",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-kodin-ymparilla-g1326",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutus-vaikea-elaimet-g1326-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kysymyssanat-g1353-4",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "riimisanat-vaikea-g1309-15-ikka",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutaulukko-helppo-g1330-7",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tavutaulukko-vaikea-g1330-12",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kirjoita-kuvan-sana-ajoneuvot-g1301",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lauseen-rakentaminen-hedelmat-g1282",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lauseen-rakentaminen-helppo-lelut-g1282",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lauseen-rakentaminen-vaikea-lelut-mv-g1282",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-helppo-g1423-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-vaikea-g1423-8",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "looginen-paattely-ajoneuvot-g1158",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "looginen-paattely-helppo-ruoka-mv-3-g1158-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "looginen-paattely-vaikea-huonekalut-g1158",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g1422-6",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g1422",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-helppo-g1422-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-vaikea-g1422-8",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
    }
   ]
  }

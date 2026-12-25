@@ -69,6 +69,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-2",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Ensimmäinen minikirja: Iso susi",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "K:segment-phonemes",
      "types": [
       "K-329"
@@ -113,6 +123,16 @@
      "line": "AI.1-2.T1 AI.1-2.S1"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-2-parin-kanssa",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Luen minikirjan parille: vaihe 2",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:ask-to-clear-it-up",
      "types": [
       "G1-795"
@@ -144,7 +164,7 @@
    "title": "Lisää kirjaimia, tavuja ja sanoja",
    "grade": "1",
    "subject": "literacy",
-   "metaTitle": "Kirjaimet ja tavut 1. luokka: KÄTS | Tuntisuunnitelma",
+   "metaTitle": "Kirjaimet ja tavut 1. luokka: N, M, T, R, Ä, K | Tuntisuunnitelma",
    "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: uusia kirjaimia, ensimmäisten sanojen kirjoittaminen ja tavusanelu: äänteestä tavuksi ja tavusta sanaksi.",
    "weeks": 3,
    "points": [
@@ -167,6 +187,16 @@
      "hint": "level 3",
      "title": "Kirjoitan sanoja: N ja M",
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-3",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 3: n ja m",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "K:sound-position",
@@ -199,6 +229,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-4",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 4: t ja r",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "K:sound-position",
      "id": "kuuluuko-t-sanassa",
      "types": [
@@ -224,6 +264,16 @@
      ],
      "title": "Tavusanelu: kirjoita, mitä kuulet",
      "line": "AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-5",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 5: ä ja k",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     }
    ]
   },
@@ -287,9 +337,21 @@
     },
     {
      "point": "1:reading-bingo",
-     "needs": "fi-literacy-4",
      "title": "Lukubingo: luen siellä ja täällä",
-     "line": "AI.1-2.T8 AI.1-2.T13 AI.1-2.S4"
+     "line": "AI.1-2.T8 AI.1-2.T13 AI.1-2.S4",
+     "types": [
+      "G1-004"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaiheet-3-5",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Valitsen itse minikirjan",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:connections-and-comments",
@@ -309,7 +371,7 @@
    "subject": "literacy",
    "metaTitle": "Aakkoset 1. luokka: Y, Ö ja D | Tuntisuunnitelma",
    "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: kirjaimet p, v, h, j, y, ö ja d, a vai ä, vokaalit ja konsonantit sekä aakkoset Ö:hön asti.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "1:letter-sound-intro",
@@ -321,6 +383,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-6",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 6: p ja v",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:letter-sound-intro",
      "id": "kirjaimet-h-ja-j",
      "types": [
@@ -328,6 +400,16 @@
      ],
      "title": "Kirjaimet H ja J",
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-7",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 7: h ja j",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:letter-sound-intro",
@@ -339,10 +421,22 @@
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-8",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 8: y, ö ja d",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:front-or-back-vowel",
-     "needs": "fi-literacy-1",
      "title": "A vai ä, o vai ö, u vai y?",
-     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3",
+     "types": [
+      "G1-001"
+     ]
     },
     {
      "point": "K:cvc-build",
@@ -432,6 +526,16 @@
      "line": "AI.1-2.T5 AI.1-2.T12 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-tavuviivoin-ja-ilman",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Sama kirja tavuviivoin ja ilman",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:syllables-split",
      "id": "puuttuva-tavu-ja-tavusekoitus",
      "types": [
@@ -460,6 +564,16 @@
      ],
      "title": "Kaksi vai kolme tavua?",
      "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "kuvalliset-minikirjat-taso-a",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kuvallinen minikirja, taso A",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:add-change-take-away-a-sound",
@@ -511,15 +625,19 @@
     },
     {
      "point": "1:counting-out-rhymes",
-     "needs": "fi-literacy-2",
      "title": "Entten tentten: lorut leikissä",
-     "line": "AI.1-2.T14 AI.1-2.S4 AI.1-2.S1"
+     "line": "AI.1-2.T14 AI.1-2.S4 AI.1-2.S1",
+     "types": [
+      "G1-002"
+     ]
     },
     {
      "point": "1:riddles",
-     "needs": "fi-literacy-3",
      "title": "Mikä se on? Arvoituksia",
-     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4 AI.1-2.S2"
+     "line": "AI.1-2.T12 AI.1-2.T14 AI.1-2.S4 AI.1-2.S2",
+     "types": [
+      "G1-003"
+     ]
     },
     {
      "point": "1:write-in-the-style-of",
@@ -528,6 +646,16 @@
      ],
      "title": "Oma loru mallin mukaan",
      "line": "AI.1-2.T10 AI.1-2.T14 AI.1-2.S3 AI.1-2.S4"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirja-joulu-tulee",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Joulun minikirja: luemme kuorossa",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:recite-poem",
@@ -594,10 +722,32 @@
      "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-9",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 9: ll, mm, nn, rr ja ss",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:tuli-tuuli-tulli",
-     "needs": "fi-literacy-5",
      "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
-     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3",
+     "types": [
+      "G1-005"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-10",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 10: kk, pp ja tt",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:letter-sound-intro",
@@ -666,6 +816,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-11",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 11: kolme tavua",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:flash-words",
      "types": [
       "G1-967"
@@ -675,9 +835,21 @@
     },
     {
      "point": "1:vowels-in-two-syllables",
-     "needs": "fi-literacy-8",
      "title": "Lu-ke-a: tavuraja vokaalien välissä",
-     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3",
+     "types": [
+      "G1-008"
+     ]
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-12",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 12: lu-ke-a",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:spell-picture-words",
@@ -727,6 +899,16 @@
      "line": "AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-13",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 13: nk ja ng",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:read-and-follow",
      "types": [
       "G1-251",
@@ -765,6 +947,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "kuvalliset-minikirjat-tasot-b-ja-c",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kuvalliset minikirjat, tasot B ja C",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:unscramble-sentence",
      "types": [
       "G1-282",
@@ -797,6 +989,7 @@
     {
      "point": "K:letter-formation",
      "types": [
+      "K-278",
       "K-279",
       "K-280",
       "K-281"
@@ -835,6 +1028,16 @@
      "line": "AI.1-2.T11 AI.1-2.S3"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-14",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 14: neljä tavua",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "K:spaces-between-words",
      "types": [
       "G1-730"
@@ -850,6 +1053,16 @@
      ],
      "title": "B, F ja G sekä vieraat kirjaimet",
      "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-15",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 15: b, f ja g",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "K:letter-identification",
@@ -917,6 +1130,16 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-16",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 16: konsonantteja peräkkäin",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:retell-and-lesson",
      "types": [
       "G1-581"
@@ -947,7 +1170,8 @@
       "K-631"
      ],
      "title": "Lue pieni kirja ja puhu siitä",
-     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2 AI.1-2.S4"
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2 AI.1-2.S4",
+     "id": "pieni-kirja-ja-juttelu"
     }
    ]
   },
@@ -968,6 +1192,16 @@
      ],
      "title": "Kirjoita virke kuvasta",
      "line": "AI.1-2.T10 AI.1-2.T11 AI.1-2.S3"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirja-ja-oma-sivu",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Luen minikirjan ja teen siihen oman sivun",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:write-about-myself",
@@ -1053,6 +1287,16 @@
      ],
      "title": "Lue tietoteksti eläimestä",
      "line": "AI.1-2.T5 AI.1-2.T7 AI.1-2.S2"
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "minikirjat-elaimista-ja-luonnosta",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Minikirjat luonnosta: mitä opin?",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
     },
     {
      "point": "1:text-features",
@@ -1148,6 +1392,16 @@
      "line": "AI.1-2.T6 AI.1-2.S2"
     },
     {
+     "point": "K:read-decodable-text",
+     "id": "minikirjat-vaihe-17",
+     "types": [
+      "K-628",
+      "K-631"
+     ],
+     "title": "Minikirjat, vaihe 17: yhdyssanat",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "K:place-words",
      "types": [
       "K-546"
@@ -1181,8 +1435,8 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Kortti ja kevätjuhla 1. luokka | Tuntisuunnitelma",
-   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: luokan kielet, kortti ystävälle, kirja, äänikirja ja elokuva sekä kevätjuhlan esityksen suunnittelu yhdessä.",
-   "weeks": 2,
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikko: luokan kielet, kortti ystävälle, kirja, äänikirja ja elokuva sekä kevätjuhlan esityksen suunnittelu yhdessä.",
+   "weeks": 1,
    "points": [
     {
      "point": "1:language-portrait",
@@ -1194,9 +1448,11 @@
     },
     {
      "point": "1:greeting-card",
-     "needs": "fi-literacy-6",
      "title": "Kortti ystävälle ja juhlaan",
-     "line": "AI.1-2.T14 AI.1-2.T10 AI.1-2.S3 AI.1-2.S4"
+     "line": "AI.1-2.T14 AI.1-2.T10 AI.1-2.S3 AI.1-2.S4",
+     "types": [
+      "G1-006"
+     ]
     },
     {
      "point": "1:my-reading-story",
@@ -1207,10 +1463,22 @@
      "line": "AI.1-2.T8 AI.1-2.T13 AI.1-2.S4"
     },
     {
+     "point": "K:read-picture-book",
+     "id": "kesan-lukupino",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "title": "Kesän lukupino",
+     "line": "AI.1-2.T5 AI.1-2.T8 AI.1-2.S2"
+    },
+    {
      "point": "1:spring-party-programme",
-     "needs": "fi-literacy-7",
      "title": "Kevätjuhlan ohjelma: suunnittelemme esityksen",
-     "line": "AI.1-2.T14 AI.1-2.T3 AI.1-2.S4 AI.1-2.S1"
+     "line": "AI.1-2.T14 AI.1-2.T3 AI.1-2.S4 AI.1-2.S1",
+     "types": [
+      "G1-007"
+     ]
     }
    ]
   }

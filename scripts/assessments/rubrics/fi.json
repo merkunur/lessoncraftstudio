@@ -1,3 +1,166 @@
 {
- "$comment": "Finnish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check. Empty: no check has a writing part."
+ "$comment": "Finnish writing parts and observation parts of the unit checks, one entry per unit: shape as rubrics/sv.json. The entry \"placement-sentence-writing\" adds the writing part to that placement check.",
+ "fi1-ai-puhe": {
+  "type": "G1-737",
+  "level": 2,
+  "taskA": "nayta:rakas",
+  "taskB": "nayta:loyto",
+  "lines": 0,
+  "grade": "1",
+  "observe": true,
+  "instruction": "Näytä tavarasi ja kerro siitä. Opettaja kuuntelee.",
+  "childNote": "Pidä tavaraa niin, että kaikki näkevät sen. Kun olet valmis, toiset saavat kysyä.",
+  "teacherNote": "Kuuntele kaksi tai kolme oppilasta päivässä ja kerro hyvissä ajoin, milloin kenenkin vuoro on. Lue kysymykset ääneen. Jos kertominen pysähtyy, kysy yksi niistä uudelleen: se on tavallista apua eikä vähennä pisteitä. Oppilas, joka ei halua puhua kaikille, saa kertoa sinulle ja yhdelle kaverille. Jos tavara on jäänyt kotiin, oppilas valitsee esineen luokasta tai piirtää kuvan. Muut kielet kertomisen lomassa eivät vähennä pisteitä.",
+  "points": [
+   {
+    "id": "kertoo",
+    "name": "Kertoo tavarasta",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Oppilas sanoo vain tavaran nimen, myös kun kysyt lisää.",
+     "example": "”Auto.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo yhden asian lisää tai vastaa kysymykseen muutamalla sanalla.",
+     "example": "”Se on auto. Se on punainen.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, mikä tavara on, mistä se on ja miksi hän valitsi juuri sen.",
+     "example": "”Tämä on kivi rannalta. Valitsin sen, koska se kiiltää.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2, ”Näytä ja kerro”: oppilas kertoo ensin yhdelle kaverille ja katsoo apua suunnittelukortin kuvista.",
+     "nearly": "Oppitunti 2: kysy ”Miksi?” ja anna oppilaan aloittaa vastaus sanalla koska.",
+     "secure": "Oppitunti 7, ”Miltä minusta tuntuu tänään?”: oppilas kertoo asiasta, jota ei voi näyttää."
+    }
+   },
+   {
+    "id": "virkkeet",
+    "name": "Puhuu kokonaisilla virkkeillä",
+    "kind": "conventions",
+    "label": "Kieli",
+    "notYet": {
+     "shows": "Oppilas vastaa yhdellä sanalla tai osoittaa.",
+     "example": "Hän osoittaa pyöriä ja sanoo ”tuo”."
+    },
+    "nearly": {
+     "shows": "Oppilas käyttää joitakin virkkeitä, mutta ne jäävät kesken.",
+     "example": "”Se voi … se voi ajaa.”"
+    },
+    "secure": {
+     "shows": "Useimmat virkkeet ovat kokonaisia, ja nekin ymmärtävät, jotka eivät tunne tavaraa.",
+     "example": "”Kun vedän sitä taaksepäin, se lähtee itse liikkeelle.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: anna virkkeen alku, esimerkiksi ”Löysin tämän …”, ja pyydä oppilasta jatkamaan.",
+     "nearly": "Oppitunti 6, ”Pidin tästä kirjasta, koska…”: oppilas harjoittelee kaksiosaista virkettä.",
+     "secure": "Oppitunti 6: oppilas auttaa kaveria alkuun kysymällä."
+    }
+   },
+   {
+    "id": "kuulijat",
+    "name": "Puhuu kuulijoille",
+    "kind": "conventions",
+    "label": "Ääni",
+    "notYet": {
+     "shows": "Ääni on niin hiljainen, että toiset eivät kuule.",
+     "example": "Oppilas kuiskaa tavaralle, jota pitää kädessään."
+    },
+    "nearly": {
+     "shows": "Ääni kuuluu hetken, mutta ei koko ajan.",
+     "example": "Alku kuuluu selvästi, loppu hiljenee."
+    },
+    "secure": {
+     "shows": "Kaikki kuulevat. Oppilas kääntyy kuulijoihin päin ja vastaa, kun joku kysyy.",
+     "example": "Hän odottaa, että on hiljaista, ja näyttää tavaraa kaikille."
+    },
+    "next": {
+     "notYet": "Oppitunti 2: oppilas kertoo kolmen hengen ryhmässä, ennen kuin koko luokka kuuntelee.",
+     "nearly": "Oppitunti 2: sovi luokan takaseinältä paikka, jolle oppilas puhuu.",
+     "secure": "Oppitunti 1, ”Kuuntelen, odotan vuoroani ja jatkan toisen ajatusta”: oppilas johtaa keskustelua ja antaa puheenvuoron."
+    }
+   }
+  ]
+ },
+ "fi1-ai-kirjoitan": {
+  "type": "G1-708",
+  "level": 2,
+  "taskA": "virke:kissa",
+  "taskB": "virke:koira",
+  "lines": 4,
+  "instruction": "Kuuntele tarinan alku. Kirjoita, mitä sitten tapahtuu.",
+  "teacherNote": "Lue tehtävä ääneen kahdesti. Oppilas saa ensin kertoa jatkon hiljaa itselleen. Oppilas kirjoittaa itse: älä tavaa sanoja, mutta luokan seinällä olevat kirjaimet ja sanat saavat näkyä. Jos oppilas kirjoittaa tavallisesti laitteella, hän saa tehdä niin nytkin ilman oikolukua. Tekstin saa kirjoittaa valmiiksi myöhemmin samana päivänä.",
+  "points": [
+   {
+    "id": "jatko",
+    "name": "Jatkaa tarinaa",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Teksti toistaa tehtävän, tai siinä on yksittäisiä sanoja.",
+     "example": "”kisa pu”"
+    },
+    "nearly": {
+     "shows": "Yksi asia tapahtuu, mutta loppu jää auki.",
+     "example": "”Kissa on puussa.”"
+    },
+    "secure": {
+     "shows": "Vähintään kaksi virkettä kertoo, mitä tapahtuu ja miten käy.",
+     "example": "”Kissa ei pääse alas. Isä hakee tikkaat.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Kirjoita virke kuvasta”: oppilas sanoo virkkeen ääneen ja kirjoittaa sen sitten sana kerrallaan.",
+     "nearly": "Oppitunti 5, ”Kirjoitan tarinan”: kysy ”Miten sitten kävi?” ja anna oppilaan lisätä yksi virke.",
+     "secure": "Oppitunti 5: oppilas kirjoittaa tarinalle alun ja nimen."
+    }
+   },
+   {
+    "id": "luettava",
+    "name": "Sanat voi lukea",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Monesta sanasta puuttuu äänteitä niin, ettei sanaa voi lukea.",
+     "example": "”ksa mne pn”"
+    },
+    "nearly": {
+     "shows": "Useimmat sanat voi lukea, mutta pitkät äänteet on kirjoitettu yhdellä kirjaimella tai sanavälejä puuttuu.",
+     "example": "”kisa menepuuhun”"
+    },
+    "secure": {
+     "shows": "Jokaisella äänteellä on kirjaimensa ja sanojen välissä on tilaa. Yksittäinen virhe ei haittaa.",
+     "example": "”Kissa hyppää alas. Se on iloinen.”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Luen ja kirjoitan sanoja”, oppitunti 2: yksi kirjain jokaiseen ruutuun.",
+     "nearly": "Oppitunti 7, ”Luen ääneen ja parannan”: oppilas lukee tekstinsä tavuttain ja etsii yhden pitkän äänteen.",
+     "secure": "Oppitunti 7: oppilas etsii itse kaksi sanaa, joista on epävarma."
+    }
+   },
+   {
+    "id": "merkit",
+    "name": "Iso alkukirjain ja piste",
+    "kind": "conventions",
+    "label": "Välimerkit",
+    "notYet": {
+     "shows": "Isoa alkukirjainta ja pistettä ei ole, tai isoja kirjaimia on sanojen keskellä.",
+     "example": "”kiSSa oN puuSSa”"
+    },
+    "nearly": {
+     "shows": "Osassa virkkeistä on iso alkukirjain ja piste.",
+     "example": "”Kissa on puussa. se maukuu”"
+    },
+    "secure": {
+     "shows": "Lähes jokainen virke alkaa isolla kirjaimella ja päättyy pisteeseen.",
+     "example": "”Kissa maukuu. Isä kuulee sen.”"
+    },
+    "next": {
+     "notYet": "Palatkaa jaksoon ”Luen lauseita ja toimin ohjeen mukaan”, oppitunti 2, ”Virke alkaa isolla ja loppuu pisteeseen”.",
+     "nearly": "Oppitunti 7: oppilas panee pisteen siihen, missä ääni pysähtyy.",
+     "secure": "Oppitunti 6, ”Kirjoitan postikortin”: oppilas kokeilee myös kysymysmerkkiä."
+    }
+   }
+  ]
+ }
 }

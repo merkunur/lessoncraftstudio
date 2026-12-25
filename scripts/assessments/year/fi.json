@@ -586,6 +586,626 @@
    "firstWeeks": 13
   },
   {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "K:word-picture-match",
+     "n": 7,
+     "title": "Luen ensimmäiset sanani",
+     "type": "G1-713",
+     "rank": null,
+     "placed": "At the end of the year the child reads the word; single letters are long known.",
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds",
+       "n": 3,
+       "title": "Alkavatko sanat samalla äänteellä?",
+       "type": "K-535"
+      },
+      {
+       "lesson": "1:letter-sound-intro",
+       "n": 2,
+       "title": "Kirjaimet A, I, U ja S",
+       "type": "G1-710"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-puhe",
+     "lesson": "1:follow-oral-instructions",
+     "n": 3,
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:meet-tell-share-feelings",
+       "n": 7,
+       "title": "Miltä minusta tuntuu tänään?",
+       "type": "G1-969"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "1:letter-sound-intro#rakenna-sana-t-ja-r",
+     "n": 6,
+     "title": "Rakenna sana äänteistä: T ja R",
+     "type": "G1-716",
+     "rank": null,
+     "placed": "Building a word from its sounds, in writing.",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#kirjaimet-a-ja-k",
+       "n": 9,
+       "title": "Kirjaimet Ä ja K",
+       "type": "G1-719"
+      },
+      {
+       "lesson": "1:sound-dictation",
+       "n": 10,
+       "title": "Tavusanelu: kirjoita, mitä kuulet",
+       "type": "G1-163"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lesson": "1:characters-setting-events",
+     "n": 3,
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "rank": null,
+     "placed": "Understanding a story that is heard.",
+     "alts": [
+      {
+       "lesson": "1:story-sequencing",
+       "n": 4,
+       "title": "Kuuntele ja kerro omin sanoin",
+       "type": "G1-735"
+      },
+      {
+       "lesson": "1:purpose-and-prediction",
+       "n": 1,
+       "title": "Ennen kuin luen: mitä tarinassa tapahtuu?",
+       "type": "G1-884"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lesson": "1:front-or-back-vowel",
+     "n": 7,
+     "title": "A vai ä, o vai ö, u vai y?",
+     "type": "G1-001",
+     "rank": null,
+     "placed": "a or ä, o or ö, u or y: a mistake that stays into 2. luokka, so the teacher wants to see it.",
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 9,
+       "title": "Äännelaatikot: montako äännettä?",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:letter-sound-intro#kirjaimet-y-o-ja-d",
+       "n": 5,
+       "title": "Kirjaimet Y, Ö ja D",
+       "type": "G1-725"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:add-change-take-away-a-sound",
+     "n": 10,
+     "title": "Vaihda yksi äänne: kala ja kana",
+     "type": "G1-882",
+     "rank": null,
+     "placed": "Exchanging one sound and reading the new word: the strictest question of the unit.",
+     "alts": [
+      {
+       "lesson": "1:syllables-split",
+       "n": 3,
+       "title": "Tavutan sanoja: taputa ja merkitse tavut",
+       "type": "G1-305"
+      },
+      {
+       "lesson": "1:syllables-split#puuttuva-tavu-ja-tavusekoitus",
+       "n": 6,
+       "title": "Puuttuva tavu ja tavusekoitus",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rhyming#riimiketjut-ja-lorun-viimeinen-sana",
+       "n": 2,
+       "title": "Riimiketjut ja lorun viimeinen sana",
+       "type": "G1-344"
+      },
+      {
+       "lesson": "1:riddles",
+       "n": 5,
+       "title": "Mikä se on? Arvoituksia",
+       "type": "G1-003"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lesson": "1:first-double-consonants",
+     "n": 4,
+     "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+     "type": "G1-806",
+     "rank": null,
+     "placed": "One consonant or two: the hardest point of Finnish spelling in 1. luokka.",
+     "alts": [
+      {
+       "lesson": "1:tuli-tuuli-tulli",
+       "n": 7,
+       "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
+       "type": "G1-005"
+      },
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 1,
+       "title": "Pitkä vai lyhyt vokaali?",
+       "type": "G1-495"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lesson": "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+     "n": 10,
+     "title": "Sanelu: kirjoitan sanoja kuulemani mukaan",
+     "type": "G1-723",
+     "rank": null,
+     "placed": "The dictation of words is what every Finnish teacher does in May.",
+     "alts": [
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 2,
+       "title": "Kirjoita sana sanapankin ja kirjainruutujen avulla",
+       "type": "G1-301"
+      },
+      {
+       "lesson": "K:word-picture-match#yhdista-sana-ja-kuva",
+       "n": 1,
+       "title": "Yhdistä sana ja kuva",
+       "type": "K-225"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lesson": "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+     "n": 5,
+     "title": "Totta vai tarua? Lue ja tarkista",
+     "type": "G1-341",
+     "rank": null,
+     "placed": "Reading a sentence and testing whether it is true: understanding, not form; form is asked in the unit of writing.",
+     "alts": [
+      {
+       "lesson": "1:cloze",
+       "n": 7,
+       "title": "Mikä sana puuttuu?",
+       "type": "G1-350"
+      },
+      {
+       "lesson": "K:capital-letter",
+       "n": 2,
+       "title": "Virke alkaa isolla ja loppuu pisteeseen",
+       "type": "G1-718"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lesson": "K:letter-identification",
+     "n": 9,
+     "title": "B, d ja p menevät helposti sekaisin",
+     "type": "G1-726",
+     "rank": null,
+     "placed": "b, d and p: the letters that turn round.",
+     "alts": [
+      {
+       "lesson": "K:spaces-between-words",
+       "n": 6,
+       "title": "Sanaväli: jätä tilaa sanojen väliin",
+       "type": "G1-730"
+      },
+      {
+       "lesson": "1:letter-sound-intro#b-f-ja-g-seka-vieraat",
+       "n": 7,
+       "title": "B, F ja G sekä vieraat kirjaimet",
+       "type": "G1-727"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Lue lyhyt tarina ja etsi vastaus",
+     "type": "G1-739",
+     "rank": null,
+     "placed": "Finding the answer in a text the child reads alone: the goal of the year.",
+     "alts": [
+      {
+       "lesson": "1:story-sequencing#tarinan-alku-keskikohta-ja-loppu",
+       "n": 2,
+       "title": "Tarinan alku, keskikohta ja loppu",
+       "type": "G1-401"
+      },
+      {
+       "lesson": "1:story-sequencing#mita-tapahtuu-seuraavaksi",
+       "n": 1,
+       "title": "Mitä tapahtuu seuraavaksi?",
+       "type": "G1-400"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 7,
+     "title": "Luen ääneen ja parannan",
+     "type": "G1-742",
+     "rank": null,
+     "placed": "Writing a sentence with its capital letter and full stop.",
+     "alts": [
+      {
+       "lesson": "1:list-and-note",
+       "n": 4,
+       "title": "Kirjoitan listan ja lapun",
+       "type": "G1-741"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tieto",
+     "lesson": "1:info-text-key-details",
+     "n": 2,
+     "title": "Lue tietoteksti ja etsi vastaukset",
+     "type": "G1-745",
+     "rank": null,
+     "placed": "Finding a fact in a text.",
+     "alts": [
+      {
+       "lesson": "1:text-features",
+       "n": 4,
+       "title": "Otsikko, kuva ja kuvateksti",
+       "type": "G1-746"
+      },
+      {
+       "lesson": "1:story-or-fact-text",
+       "n": 1,
+       "title": "Tarina vai tietoteksti?",
+       "type": "G1-744"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-merkitykset",
+     "lesson": "1:opposites",
+     "n": 1,
+     "title": "Vastakohdat",
+     "type": "G1-307",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:synonyms",
+       "n": 2,
+       "title": "Kaksi sanaa, sama merkitys",
+       "type": "G1-395"
+      },
+      {
+       "lesson": "1:words-by-category",
+       "n": 4,
+       "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+       "type": "G2-651"
+      },
+      {
+       "lesson": "K:singular-plural",
+       "n": 7,
+       "title": "Yksi ja monta",
+       "type": "K-314"
+      }
+     ]
+    }
+   ],
+   "left": [
+    {
+     "unit": "fi1-ai-juhla",
+     "reason": "the unit has no unit check with a part"
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "K:word-picture-match",
+     "n": 7,
+     "title": "Luen ensimmäiset sanani",
+     "type": "G1-713",
+     "rank": null,
+     "placed": "In January the class reads words: the first sound of a word was the question of August.",
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds",
+       "n": 3,
+       "title": "Alkavatko sanat samalla äänteellä?",
+       "type": "K-535"
+      },
+      {
+       "lesson": "1:letter-sound-intro",
+       "n": 2,
+       "title": "Kirjaimet A, I, U ja S",
+       "type": "G1-710"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-puhe",
+     "lesson": "1:follow-oral-instructions",
+     "n": 3,
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:meet-tell-share-feelings",
+       "n": 7,
+       "title": "Miltä minusta tuntuu tänään?",
+       "type": "G1-969"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lesson": "1:sound-dictation",
+     "n": 10,
+     "title": "Tavusanelu: kirjoita, mitä kuulet",
+     "type": "G1-163",
+     "rank": null,
+     "placed": "The dictation of syllables shows what the ear hears and the hand writes: the core of the unit.",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#kirjaimet-a-ja-k",
+       "n": 9,
+       "title": "Kirjaimet Ä ja K",
+       "type": "G1-719"
+      },
+      {
+       "lesson": "1:letter-sound-intro#rakenna-sana-t-ja-r",
+       "n": 6,
+       "title": "Rakenna sana äänteistä: T ja R",
+       "type": "G1-716"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lesson": "1:characters-setting-events",
+     "n": 3,
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "rank": null,
+     "placed": "Who, where and what of a story that is heard: more than guessing from a title.",
+     "alts": [
+      {
+       "lesson": "1:story-sequencing",
+       "n": 4,
+       "title": "Kuuntele ja kerro omin sanoin",
+       "type": "G1-735"
+      },
+      {
+       "lesson": "1:purpose-and-prediction",
+       "n": 1,
+       "title": "Ennen kuin luen: mitä tarinassa tapahtuu?",
+       "type": "G1-884"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lesson": "1:phoneme-boxes",
+     "n": 9,
+     "title": "Äännelaatikot: montako äännettä?",
+     "type": "G1-312",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#kirjaimet-y-o-ja-d",
+       "n": 5,
+       "title": "Kirjaimet Y, Ö ja D",
+       "type": "G1-725"
+      },
+      {
+       "lesson": "1:front-or-back-vowel",
+       "n": 7,
+       "title": "A vai ä, o vai ö, u vai y?",
+       "type": "G1-001"
+      },
+      {
+       "lesson": "K:alphabet-order",
+       "n": 11,
+       "title": "Aakkoset järjestykseen",
+       "type": "K-223"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:word-families-syllable-reading#yhdista-tavut-sanaksi",
+     "n": 2,
+     "title": "Yhdistän tavut sanaksi",
+     "type": "G1-331",
+     "rank": null,
+     "placed": "Reading two syllables together to a word is the threshold of January; clapping was the question of August.",
+     "alts": [
+      {
+       "lesson": "1:syllables-split#puuttuva-tavu-ja-tavusekoitus",
+       "n": 6,
+       "title": "Puuttuva tavu ja tavusekoitus",
+       "type": "G1-326"
+      },
+      {
+       "lesson": "1:syllables-split",
+       "n": 3,
+       "title": "Tavutan sanoja: taputa ja merkitse tavut",
+       "type": "G1-305"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rhyming#riimiketjut-ja-lorun-viimeinen-sana",
+       "n": 2,
+       "title": "Riimiketjut ja lorun viimeinen sana",
+       "type": "G1-344"
+      },
+      {
+       "lesson": "1:riddles",
+       "n": 5,
+       "title": "Mikä se on? Arvoituksia",
+       "type": "G1-003"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 18,
+    "of": 36,
+    "units": [
+     {
+      "unit": "fi1-ai-kirjaimet-1",
+      "lastDay": 4
+     },
+     {
+      "unit": "fi1-ai-puhe",
+      "lastDay": 6
+     },
+     {
+      "unit": "fi1-ai-kirjaimet-2",
+      "lastDay": 9
+     },
+     {
+      "unit": "fi1-ai-lukuhetki",
+      "lastDay": 11
+     },
+     {
+      "unit": "fi1-ai-kirjaimet-3",
+      "lastDay": 14
+     },
+     {
+      "unit": "fi1-ai-tavut",
+      "lastDay": 16
+     },
+     {
+      "unit": "fi1-ai-lorut",
+      "lastDay": 18
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartoitus-aidinkieli-1-luokka",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "fi1-ai-puhe",
+     "lesson": "1:follow-oral-instructions",
+     "n": 3,
+     "title": "Tee, mitä pyydän: suulliset ohjeet",
+     "type": "G1-738",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lesson": "1:characters-setting-events",
+     "n": 3,
+     "title": "Tarinan henkilöt, paikka ja tapahtumat",
+     "type": "G1-734",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Riimisanat: rimmaa ja kirjoita",
+     "type": "G1-309",
+     "rank": null,
+     "ruled": "Rhyming is heard before any letter is taught; the unit stands later in the year, so the draft did not see it."
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:syllables-split",
+     "n": 3,
+     "title": "Tavutan sanoja: taputa ja merkitse tavut",
+     "type": "G1-305",
+     "rank": null,
+     "ruled": "Clapping syllables is the first skill of Finnish reading instruction and is played in esiopetus."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "K:beginning-sounds",
+     "n": 3,
+     "title": "Alkavatko sanat samalla äänteellä?",
+     "type": "K-535",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 2,
+     "title": "Kirjaimet A, I, U ja S",
+     "type": "G1-710",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -2683,6 +3303,182 @@
       "3:construction-program"
      ],
      "reason": "Following commands and finding the missing one can be answered on paper by a child alone."
+    }
+   ]
+  },
+  "year-1-literacy-beginning": {
+   "add": [
+    {
+     "unit": "fi1-ai-lorut",
+     "lesson": "1:rhyming",
+     "reason": "Rhyming is heard before any letter is taught; the unit stands later in the year, so the draft did not see it."
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lesson": "1:syllables-split",
+     "reason": "Clapping syllables is the first skill of Finnish reading instruction and is played in esiopetus."
+    }
+   ],
+   "order": {
+    "reason": "From what every child has met before school (listening, rhymes, syllables) to the sounds of words.",
+    "lessons": [
+     "1:follow-oral-instructions",
+     "1:characters-setting-events",
+     "1:rhyming",
+     "1:syllables-split",
+     "K:beginning-sounds",
+     "1:letter-sound-intro"
+    ]
+   }
+  },
+  "year-1-literacy-middle": {
+   "place": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lessons": [
+      "K:word-picture-match",
+      "K:beginning-sounds",
+      "1:letter-sound-intro"
+     ],
+     "reason": "In January the class reads words: the first sound of a word was the question of August."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lessons": [
+      "1:sound-dictation",
+      "1:letter-sound-intro#kirjaimet-a-ja-k",
+      "1:letter-sound-intro#rakenna-sana-t-ja-r"
+     ],
+     "reason": "The dictation of syllables shows what the ear hears and the hand writes: the core of the unit."
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lessons": [
+      "1:characters-setting-events",
+      "1:story-sequencing",
+      "1:purpose-and-prediction"
+     ],
+     "reason": "Who, where and what of a story that is heard: more than guessing from a title."
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lessons": [
+      "1:word-families-syllable-reading#yhdista-tavut-sanaksi",
+      "1:syllables-split#puuttuva-tavu-ja-tavusekoitus",
+      "1:syllables-split"
+     ],
+     "reason": "Reading two syllables together to a word is the threshold of January; clapping was the question of August."
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "place": [
+    {
+     "unit": "fi1-ai-kirjaimet-1",
+     "lessons": [
+      "K:word-picture-match",
+      "K:beginning-sounds",
+      "1:letter-sound-intro"
+     ],
+     "reason": "At the end of the year the child reads the word; single letters are long known."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-2",
+     "lessons": [
+      "1:letter-sound-intro#rakenna-sana-t-ja-r",
+      "1:letter-sound-intro#kirjaimet-a-ja-k",
+      "1:sound-dictation"
+     ],
+     "reason": "Building a word from its sounds, in writing."
+    },
+    {
+     "unit": "fi1-ai-lukuhetki",
+     "lessons": [
+      "1:characters-setting-events",
+      "1:story-sequencing",
+      "1:purpose-and-prediction"
+     ],
+     "reason": "Understanding a story that is heard."
+    },
+    {
+     "unit": "fi1-ai-kirjaimet-3",
+     "lessons": [
+      "1:front-or-back-vowel",
+      "1:phoneme-boxes",
+      "1:letter-sound-intro#kirjaimet-y-o-ja-d"
+     ],
+     "reason": "a or ä, o or ö, u or y: a mistake that stays into 2. luokka, so the teacher wants to see it."
+    },
+    {
+     "unit": "fi1-ai-tavut",
+     "lessons": [
+      "1:add-change-take-away-a-sound",
+      "1:syllables-split",
+      "1:syllables-split#puuttuva-tavu-ja-tavusekoitus"
+     ],
+     "reason": "Exchanging one sound and reading the new word: the strictest question of the unit."
+    },
+    {
+     "unit": "fi1-ai-pitkat-aanteet",
+     "lessons": [
+      "1:first-double-consonants",
+      "1:tuli-tuuli-tulli",
+      "1:long-or-short-vowel"
+     ],
+     "reason": "One consonant or two: the hardest point of Finnish spelling in 1. luokka."
+    },
+    {
+     "unit": "fi1-ai-sanat",
+     "lessons": [
+      "1:spell-picture-words#sanelu-kirjoitan-sanoja-kuulemani-mukaan",
+      "1:spell-picture-words",
+      "K:word-picture-match#yhdista-sana-ja-kuva"
+     ],
+     "reason": "The dictation of words is what every Finnish teacher does in May."
+    },
+    {
+     "unit": "fi1-ai-lauseet",
+     "lessons": [
+      "1:read-and-follow#totta-vai-tarua-lue-ja-tarkista",
+      "1:cloze",
+      "K:capital-letter"
+     ],
+     "reason": "Reading a sentence and testing whether it is true: understanding, not form; form is asked in the unit of writing."
+    },
+    {
+     "unit": "fi1-ai-tekstaus",
+     "lessons": [
+      "K:letter-identification",
+      "K:spaces-between-words",
+      "1:letter-sound-intro#b-f-ja-g-seka-vieraat"
+     ],
+     "reason": "b, d and p: the letters that turn round."
+    },
+    {
+     "unit": "fi1-ai-tarinat",
+     "lessons": [
+      "1:story-key-details",
+      "1:story-sequencing#tarinan-alku-keskikohta-ja-loppu",
+      "1:story-sequencing#mita-tapahtuu-seuraavaksi"
+     ],
+     "reason": "Finding the answer in a text the child reads alone: the goal of the year."
+    },
+    {
+     "unit": "fi1-ai-kirjoitan",
+     "lessons": [
+      "1:revise-and-edit-checklist",
+      "1:list-and-note"
+     ],
+     "reason": "Writing a sentence with its capital letter and full stop."
+    },
+    {
+     "unit": "fi1-ai-tieto",
+     "lessons": [
+      "1:info-text-key-details",
+      "1:text-features",
+      "1:story-or-fact-text"
+     ],
+     "reason": "Finding a fact in a text."
     }
    ]
   }

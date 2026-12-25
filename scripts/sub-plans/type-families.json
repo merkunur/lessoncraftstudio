@@ -1,6 +1,15 @@
 {
  "$comment": "The worksheet family of each type the English and German sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.",
  "types": {
+  "G1-001": {
+   "family": "phonological-awareness"
+  },
+  "G1-005": {
+   "family": "phonological-awareness"
+  },
+  "G1-008": {
+   "family": "syllable-split"
+  },
   "G1-021": {
    "family": "feelings"
   },
@@ -961,11 +970,17 @@
   "G1-511": {
    "family": "word-problems"
   },
+  "G1-519": {
+   "family": "word-building"
+  },
   "G1-528": {
    "family": "maps"
   },
   "G1-529": {
    "family": "maps"
+  },
+  "G1-552": {
+   "family": "word-building"
   },
   "G1-556": {
    "family": "number-lines"
@@ -1263,6 +1278,9 @@
   },
   "G1-741": {
    "family": "write-the-word"
+  },
+  "G1-742": {
+   "family": "capitals-punctuation"
   },
   "G1-745": {
    "family": "reading-comprehension",
@@ -5510,8 +5528,17 @@
   "K-502": {
    "family": "grid-copy"
   },
+  "K-530": {
+   "family": "letter-knowledge"
+  },
   "K-535": {
    "family": "beginning-sounds"
+  },
+  "K-538": {
+   "family": "rhyming-words"
+  },
+  "K-541": {
+   "family": "syllable-split"
   },
   "K-548": {
    "family": "position-words"

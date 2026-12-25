@@ -788,7 +788,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       return new Set(types).size === types.length ? types.indexOf(type) : i;
     };
     // (fr-units-world-k) list pickCards { "<check id>|<type>": { A: [patterns], B: [patterns] } } over "text → answer": the cards a review names
-    const named = (plan, form, pool) => { const p = (baseRules.pickCards || {})[u.id + '|' + plan.type]; if (!p) return null; const no = [], got = matching(pool, p[form], no); if (!got.length) throw new Error(u.id + ' ' + plan.type + ' ' + form + ': ' + no.join('; ')); return got; };
+    const named = (plan, form, pool) => { const p = (baseRules.pickCards || {})[u.id + '|' + plan.type]; if (!p) return null; const no = [], got = matching(pool, p[form], no); if (!got.length) throw new Error(u.id + ' ' + plan.type + ' ' + form + ': ' + no.join('; ') + ' · there are: ' + pool.map((x) => textOf(x) + ' → ' + x.ans).join(' | ').slice(0, 3000)); return got; };
     // (nl-units-world-2, 2026-12-23) the listing of the printed check (dump.json of its paper): the box of a part, or nothing where it is not on this disk
     let printed_ = null; if (PUB) { try { printed_ = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', loc, PLACEMENT ? 'placement' : YEAR ? 'year' : '', u.id, 'dump.json'), 'utf8')); } catch (e) { printed_ = null; } }
     const paperBox = (form, k, type, j) => { const p = printed_ && (printed_.parts || [])[k]; return (p && p.type === type && (p['form' + form] || [])[j]) || null; };

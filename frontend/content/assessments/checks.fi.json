@@ -6513,6 +6513,3533 @@
      ]
     }
    }
+  },
+  {
+   "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+   "slug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tuhat: 10 sataa, 100 kymmentä",
+     "type": "G3-282",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lue, kirjoita ja näytä lukuja tuhanteen asti",
+     "type": "G3-283",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sadat ja kymmenet päässä",
+     "type": "G3-633",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Pyöristä lähimpään kymmeneen",
+     "type": "G2-346",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Pyöristä lähimpään sataan",
+     "type": "G3-388",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "16b58eb289798acb",
+       "d0b950f315d177b2"
+      ],
+      [
+       "d639f5d5e6f6b2a7",
+       "b17491afce409f7f"
+      ],
+      [
+       "1c2b47bce4fc0f1b",
+       "2e8fe6cda5f4deb2"
+      ],
+      [
+       "830f54b199a04beb"
+      ],
+      [
+       "e6305ac470d191e2"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       0
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·tuhat",
+       "·kasat"
+      ],
+      [
+       "·sana",
+       "·osat"
+      ],
+      [
+       "·plus",
+       "·miinus"
+      ],
+      [
+       "w ? w ? w ?"
+      ],
+      [
+       "w ? w ? w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       710,
+       620
+      ],
+      [
+       650,
+       806
+      ],
+      [
+       730,
+       430
+      ],
+      [
+       790
+      ],
+      [
+       833
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a6b84d582df6ca95",
+       "89b1b88f4b7fdbf8"
+      ],
+      [
+       "bd973f1dd97fce95",
+       "ed8eb6a0a21ccbfc"
+      ],
+      [
+       "a51ad1e0be458727",
+       "17618063b10aaa7f"
+      ],
+      [
+       "2a486d78387566af"
+      ],
+      [
+       "38c8b0f980067e6e"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       0
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·tuhat",
+       "·kasat"
+      ],
+      [
+       "·sana",
+       "·osat"
+      ],
+      [
+       "·plus",
+       "·miinus"
+      ],
+      [
+       "w ? w ? w ?"
+      ],
+      [
+       "w ? w ? w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       640,
+       710
+      ],
+      [
+       592,
+       908
+      ],
+      [
+       820,
+       510
+      ],
+      [
+       841
+      ],
+      [
+       800
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-yhteenlasku-allekkain",
+   "slug": "yhteenlasku-allekkain-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Allekkain ilman muistinumeroa",
+     "type": "G2-255",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Muistinumero",
+     "type": "G3-359",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kolminumeroiset luvut allekkain",
+     "type": "G3-361",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Selitä vaiheet ja etsi virhe",
+     "type": "G3-291",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Arvioi summa pyöristämällä",
+     "type": "G3-389",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a2a00b0ed5956601"
+      ],
+      [
+       "7ddd7edface5ee45",
+       "8ac69fdbe7fcd7c0"
+      ],
+      [
+       "18cd28bea86317d3",
+       "c47b9c738f34c3e8"
+      ],
+      [
+       "5f54b29aab62f89e",
+       "3d19569e0ae96565"
+      ],
+      [
+       "99ec85ec48e1c2d5",
+       "36e22b0d34535c3a"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w + w w"
+      ],
+      [
+       "·kaksi muistia",
+       "·muisti"
+      ],
+      [
+       "w w w + w w w ? ? ? ·r1",
+       "w w w + w w w ? ? ? ·r2"
+      ],
+      [
+       "·virhe",
+       "·selita"
+      ],
+      [
+       "w + w ? + ? = ?",
+       "w + w ? + ? = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       6
+      ],
+      [
+       135,
+       94
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       80,
+       60
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a9a117ce842de56f"
+      ],
+      [
+       "3b370e1f84e2ceeb",
+       "058ed389ac1ab9ff"
+      ],
+      [
+       "daaf349b975da073",
+       "82b90f5c6d798cf9"
+      ],
+      [
+       "083b4411a8ed4061",
+       "1020fda0051ecfc5"
+      ],
+      [
+       "1228320163514026",
+       "3815ff0bf368877b"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w + w w"
+      ],
+      [
+       "·kaksi muistia",
+       "·muisti"
+      ],
+      [
+       "w w w + w w w ? ? ? ·r1",
+       "w w w + w w w ? ? ? ·r2"
+      ],
+      [
+       "·virhe",
+       "·selita"
+      ],
+      [
+       "w + w ? + ? = ?",
+       "w + w ? + ? = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       6
+      ],
+      [
+       142,
+       92
+      ],
+      [
+       8,
+       9
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       60
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-vahennyslasku-allekkain",
+   "slug": "vahennyslasku-allekkain-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Allekkain ilman lainaamista",
+     "type": "G2-256",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lainaaminen",
+     "type": "G3-360",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lainaaminen nollan yli",
+     "type": "G3-362",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Tarkista vastakkaisella laskutoimituksella",
+     "type": "G3-292",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kaksivaiheisia tehtäviä lukualueella 0–1 000",
+     "type": "G3-485",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "10d146ca2ddae746",
+       "ad9754026e918932"
+      ],
+      [
+       "56898afd41130b58",
+       "d1b08d74dc98edc8"
+      ],
+      [
+       "e4bef7aeae405c69"
+      ],
+      [
+       "d28078b2f2c05740",
+       "2888c769cbc41240"
+      ],
+      [
+       "34f2d0f1286169fb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "w w w − w w w ? ? ? ·r2"
+      ],
+      [
+       "·vastakkain",
+       "·tarkista"
+      ],
+      [
+       "·lisää ja pois"
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       8
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       9
+      ],
+      [
+       814,
+       0
+      ],
+      [
+       389
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9508e78f8e454e51",
+       "c70eebc4aa5df0a4"
+      ],
+      [
+       "0fdfd96b7684ef62",
+       "29cd69cd45cdb570"
+      ],
+      [
+       "394456d5551f9559"
+      ],
+      [
+       "bad936921606703f",
+       "c493213dc90f03d1"
+      ],
+      [
+       "5522641e4bdaf768"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "w w w − w w w ? ? ? ·r2"
+      ],
+      [
+       "·vastakkain",
+       "·tarkista"
+      ],
+      [
+       "·lisää ja pois"
+      ]
+     ],
+     "sizes": [
+      [
+       7,
+       8
+      ],
+      [
+       7,
+       9
+      ],
+      [
+       9
+      ],
+      [
+       771,
+       0
+      ],
+      [
+       362
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-kertotaulut-6-9",
+   "slug": "kertotaulut-6-9-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kuuden kertotaulu",
+     "type": "G3-402",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Seitsemän kertotaulu",
+     "type": "G3-403",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kahdeksan kertotaulu",
+     "type": "G3-404",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Yhdeksän kertotaulu",
+     "type": "G3-405",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kertotaulun kikkoja",
+     "type": "G3-410",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Pilko vaikea lasku ja täytä koko kertotaulu",
+     "type": "G3-483",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Kerro vai jaa? Sanallisia tehtäviä",
+     "type": "G3-375",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4d3fc4a708033b16",
+       "d2c29efde0ec1fee"
+      ],
+      [
+       "01d85b6915c922bc",
+       "83578fb8b7f107f0"
+      ],
+      [
+       "fc50a1672a44a709",
+       "0077036d5af2072b"
+      ],
+      [
+       "34b1dc97081e5b3c",
+       "7c21ffb3eaa20058"
+      ],
+      [
+       "2ffd0688e88cca0f",
+       "05defff2f2d6ea5d"
+      ],
+      [
+       "24624345112826e3",
+       "a49b49aa3ea68a37"
+      ],
+      [
+       "dacf282b536ba3a6",
+       "ca1fea84cbeed053"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·puuttuva",
+       "·kuusi"
+      ],
+      [
+       "·seitsemän",
+       "·puuttuva"
+      ],
+      [
+       "·kahdeksan",
+       "·puuttuva"
+      ],
+      [
+       "·kikka",
+       "·yhdeksän"
+      ],
+      [
+       "w · w = w · w − w = ? − w = ?",
+       "w · w = w · w · w = ? · w = ?"
+      ],
+      [
+       "·osa",
+       "·pilko"
+      ],
+      [
+       "·jaa",
+       "·kerro"
+      ]
+     ],
+     "sizes": [
+      [
+       42,
+       30
+      ],
+      [
+       56,
+       35
+      ],
+      [
+       64,
+       40
+      ],
+      [
+       80,
+       45
+      ],
+      [
+       70,
+       48
+      ],
+      [
+       63,
+       54
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "287ab9e1493714cf",
+       "4fce2e93202d017e"
+      ],
+      [
+       "ee4cc816ac28d955",
+       "f59ada52d94c64d4"
+      ],
+      [
+       "2c54e7135da45aeb",
+       "73961786a4930f24"
+      ],
+      [
+       "89ec6d1dc21ddacf",
+       "f040046556af1ef2"
+      ],
+      [
+       "a33747b364bacae9",
+       "f5a2ecfa941fccd3"
+      ],
+      [
+       "af38b8f0def9524c",
+       "b68ba528b6addc56"
+      ],
+      [
+       "5a8941a7838c741d",
+       "bd158c0de8078154"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·puuttuva",
+       "·kuusi"
+      ],
+      [
+       "·seitsemän",
+       "·puuttuva"
+      ],
+      [
+       "·kahdeksan",
+       "·puuttuva"
+      ],
+      [
+       "·kikka",
+       "·yhdeksän"
+      ],
+      [
+       "w · w = w · w − w = ? − w = ?",
+       "w · w = w · w · w = ? · w = ?"
+      ],
+      [
+       "·osa",
+       "·pilko"
+      ],
+      [
+       "·jaa",
+       "·kerro"
+      ]
+     ],
+     "sizes": [
+      [
+       36,
+       24
+      ],
+      [
+       49,
+       28
+      ],
+      [
+       72,
+       32
+      ],
+      [
+       90,
+       36
+      ],
+      [
+       80,
+       40
+      ],
+      [
+       56,
+       48
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-jakolasku",
+   "slug": "jakolasku-ja-jakojaannos-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Jaa tasan tai tee ryhmiä: kaksi tapaa",
+     "type": "G3-374",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kerto- ja jakolaskuperheet",
+     "type": "G3-369",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Jakojäännös: mitä jää yli?",
+     "type": "G3-380",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Meneekö jako tasan?",
+     "type": "G3-382",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Summa, erotus, tulo ja osamäärä",
+     "type": "G3-297",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b7ccb49f3f4e7665",
+       "036ece5f10b78ef1"
+      ],
+      [
+       "945910417aa43488",
+       "3239388b8830a001"
+      ],
+      [
+       "7ee40ec9d2cbfe6c"
+      ],
+      [
+       "58300e54056452a9",
+       "71feaf9661e5278b"
+      ],
+      [
+       "0796923641b9b36c",
+       "a39107ba01f0771d"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·jaa",
+       "·ryhmät"
+      ],
+      [
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?",
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?"
+      ],
+      [
+       "choose 2"
+      ],
+      [
+       "·yli",
+       "·tasan"
+      ],
+      [
+       "·nimi",
+       "·ohje"
+      ]
+     ],
+     "sizes": [
+      [
+       35,
+       27
+      ],
+      [
+       36,
+       20
+      ],
+      [
+       14
+      ],
+      [
+       34,
+       0
+      ],
+      [
+       80,
+       48
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cd6f0f3f9fdb6da8",
+       "92baa565e3082ec7"
+      ],
+      [
+       "d587c1473ab7d804",
+       "c58b5a0130fc53b0"
+      ],
+      [
+       "94c4f2305fce63a6"
+      ],
+      [
+       "5eff4dce9e6b2526",
+       "6d94cbd1033489a5"
+      ],
+      [
+       "c6c8c187b4111f3f",
+       "21812c3b35cb8756"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       2,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·jaa",
+       "·ryhmät"
+      ],
+      [
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?",
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?"
+      ],
+      [
+       "choose 2"
+      ],
+      [
+       "·yli",
+       "·tasan"
+      ],
+      [
+       "·nimi",
+       "·ohje"
+      ]
+     ],
+     "sizes": [
+      [
+       32,
+       30
+      ],
+      [
+       40,
+       21
+      ],
+      [
+       15
+      ],
+      [
+       38,
+       0
+      ],
+      [
+       71,
+       45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+   "slug": "taulukot-diagrammit-ja-todennakoisyys-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Pylväsdiagrammin asteikko",
+     "type": "G3-332",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Oma tutkimus: kysymyksestä diagrammiin",
+     "type": "G3-632",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lue ja täydennä taulukko",
+     "type": "G3-183",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Varmaa, mahdollista vai mahdotonta?",
+     "type": "G2-507",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "087c61b9ce4c88af",
+       "81476fb2f92cf390"
+      ],
+      [
+       "cd6b71615ea6c7eb",
+       "e4b97d0ecab409e8"
+      ],
+      [
+       "17bd3a12059b7b3d",
+       "730067f3ab8748f5"
+      ],
+      [
+       "04ca9bceb59b4a4a",
+       "01578e3381abd775"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·lue",
+       "·ero"
+      ],
+      [
+       "·vali",
+       "·vastaajat"
+      ],
+      [
+       "·puuttuu",
+       "·lue"
+      ],
+      [
+       "·noppa",
+       "·pussi"
+      ]
+     ],
+     "sizes": [
+      [
+       60,
+       30
+      ],
+      [
+       90,
+       23
+      ],
+      [
+       24,
+       21
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b273ebcf5dbe6129",
+       "795498cda4ddfaa9"
+      ],
+      [
+       "72b576db2b92ec4e",
+       "71283add6a6bc4c4"
+      ],
+      [
+       "bf57e304c6ed51cd",
+       "486f30993bc21adf"
+      ],
+      [
+       "aa7d63edd150c793",
+       "94c9d1eecbaf3c4a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·lue",
+       "·ero"
+      ],
+      [
+       "·vali",
+       "·vastaajat"
+      ],
+      [
+       "·puuttuu",
+       "·lue"
+      ],
+      [
+       "·noppa",
+       "·pussi"
+      ]
+     ],
+     "sizes": [
+      [
+       60,
+       30
+      ],
+      [
+       100,
+       24
+      ],
+      [
+       25,
+       19
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-aika-ja-lampotila",
+   "slug": "aika-ja-lampotila-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kello minuutin tarkkuudella",
+     "type": "G3-354",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lisää ja vähennä aikaa",
+     "type": "G3-356",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kuinka paljon aikaa kului?",
+     "type": "G3-344",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Bussin aikataulu",
+     "type": "G3-850",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Lue lämpömittari",
+     "type": "G3-345",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Pakkasta vai lämmintä? Nollan alapuolella",
+     "type": "G3-196",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "5ed5f4f33dee0760",
+       "d954ba84a0df7675"
+      ],
+      [
+       "6265d75253d77049",
+       "b04dfa8230ff2cc4"
+      ],
+      [
+       "51cc0e70b90a7947"
+      ],
+      [
+       "1a6e1c6194d4a2cd",
+       "32b1a80f1fab516f"
+      ],
+      [
+       "b712730b5b34dac1"
+      ],
+      [
+       "6ef1b9ba8942ad4b",
+       "ceb5bc007cb41e42"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·a",
+       "·b"
+      ],
+      [
+       "·vähennä",
+       "·lisää"
+      ],
+      [
+       "·puoli"
+      ],
+      [
+       "·matka",
+       "·vuoro"
+      ],
+      [
+       "°w w w w w w w w w w ? °w"
+      ],
+      [
+       "·mittari",
+       "·kylmin"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12
+      ],
+      [
+       56,
+       0
+      ],
+      [
+       40
+      ],
+      [
+       12,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d8be154f8e39142b",
+       "213565172fe96806"
+      ],
+      [
+       "131ede50d72e00ac",
+       "5be70615bd958ad9"
+      ],
+      [
+       "d7b02e8ee52ed956"
+      ],
+      [
+       "8f72aa7ee6eba56d",
+       "51c4ab1167f68ba2"
+      ],
+      [
+       "18f1230c4ddad9fd"
+      ],
+      [
+       "07367a695d4d9925",
+       "5dfb699f6bbb114b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·a",
+       "·b"
+      ],
+      [
+       "·vähennä",
+       "·lisää"
+      ],
+      [
+       "·puoli"
+      ],
+      [
+       "·matka",
+       "·vuoro"
+      ],
+      [
+       "°w w w w w w w w w w ? °w"
+      ],
+      [
+       "·mittari",
+       "·kylmin"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       12
+      ],
+      [
+       58,
+       0
+      ],
+      [
+       40
+      ],
+      [
+       14,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-kertolasku-allekkain",
+   "slug": "kertolasku-allekkain-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kerro täysillä kymmenillä",
+     "type": "G3-491",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kerro osissa: 4 · 37",
+     "type": "G3-636",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kertolasku allekkain",
+     "type": "G3-989",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Laskujärjestys: ensin kerto- ja jakolasku",
+     "type": "G3-853",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kaksivaiheisia tehtäviä: kerto- ja jakolasku",
+     "type": "G3-486",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "0ab263852118d9b9",
+       "9e9238e8c0762556"
+      ],
+      [
+       "8223b0d2b9f9fe6c",
+       "483caf85e743bf82"
+      ],
+      [
+       "76c7b82a857b5844",
+       "9bc814ce10b4907c"
+      ],
+      [
+       "2b2e9a335d061691",
+       "90a54f56be7664fa"
+      ],
+      [
+       "88bd207c23f94e42",
+       "394001212229fa77"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w = w · w w = w w · w =",
+       "w · w = w · w w = w w · w ="
+      ],
+      [
+       "·tulo",
+       "·osissa"
+      ],
+      [
+       "·kolme",
+       "·kaksi"
+      ],
+      [
+       "·sulut",
+       "·ilman"
+      ],
+      [
+       "·jako lopuksi",
+       "·kerto ensin"
+      ]
+     ],
+     "sizes": [
+      [
+       70,
+       50
+      ],
+      [
+       196,
+       144
+      ],
+      [
+       852,
+       342
+      ],
+      [
+       32,
+       26
+      ],
+      [
+       50,
+       30
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "66ae7361788f9133",
+       "14c2076b819626d0"
+      ],
+      [
+       "96bf4f73ae6d9993",
+       "baa772e956fbf190"
+      ],
+      [
+       "8a0da030ffd0a5f5",
+       "37011e34aea04a19"
+      ],
+      [
+       "e5ccf4efe700bdb2",
+       "27346e7b8a54541c"
+      ],
+      [
+       "8e8115a4521e880a",
+       "cc53fd78da5fd18b"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w · w = w · w w = w w · w =",
+       "w · w = w · w w = w w · w ="
+      ],
+      [
+       "·tulo",
+       "·osissa"
+      ],
+      [
+       "·kolme",
+       "·kaksi"
+      ],
+      [
+       "·sulut",
+       "·ilman"
+      ],
+      [
+       "·jako lopuksi",
+       "·kerto ensin"
+      ]
+     ],
+     "sizes": [
+      [
+       70,
+       50
+      ],
+      [
+       228,
+       128
+      ],
+      [
+       952,
+       324
+      ],
+      [
+       30,
+       24
+      ],
+      [
+       60,
+       27
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-murtoluvut",
+   "slug": "murtoluvut-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nimeä ja väritä murtoluku",
+     "type": "G3-315",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kumpi murtoluku on suurempi?",
+     "type": "G3-319",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Murtoluvut lukusuoralla",
+     "type": "G3-406",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Yhtä suuret murtoluvut",
+     "type": "G3-318",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Samannimisten murtolukujen yhteen- ja vähennyslasku",
+     "type": "G2-154",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Murto-osa joukosta",
+     "type": "G3-320",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e2c58791b56482a9"
+      ],
+      [
+       "5561204943ea9c82"
+      ],
+      [
+       "b3b2a8182a5379c5"
+      ],
+      [
+       "255b601eedc1209b"
+      ],
+      [
+       "c6e4833b01abfb7f",
+       "b4cc1dc15718c35c"
+      ],
+      [
+       "350b9503cc33a63e"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "? ?"
+      ],
+      [
+       "w w w w ·top"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "·yksi",
+       "·laske"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ],
+      [
+       6
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       13,
+       8
+      ],
+      [
+       3
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "826e0d1d0f963e83"
+      ],
+      [
+       "a9a117ce842de56f"
+      ],
+      [
+       "88b9cef865903383"
+      ],
+      [
+       "c3bdae7a14678ea8"
+      ],
+      [
+       "e3deb6fa07104ddb",
+       "93ba658c1a7baa42"
+      ],
+      [
+       "2c18e96bf860ffc9"
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "? ?"
+      ],
+      [
+       "w w w w ·top"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "write 3"
+      ],
+      [
+       "·yksi",
+       "·laske"
+      ],
+      [
+       "w w ?"
+      ]
+     ],
+     "sizes": [
+      [
+       6
+      ],
+      [
+       6
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       3
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-desimaaliluvut-ja-raha",
+   "slug": "kymmenesosat-desimaaliluvut-ja-raha-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kymmenesosat: 3/10 on 0,3",
+     "type": "G3-195",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Desimaalipilkku hinnoissa ja pituuksissa",
+     "type": "G3-640",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hinnat allekkain: pilkku pilkun alle",
+     "type": "G3-181",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Riittääkö raha? Arvioi ostokset",
+     "type": "G3-641",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bf38baf385c92187",
+       "109b1d865cb7f3d3"
+      ],
+      [
+       "958eaea1a877f653",
+       "9d5c54ec427281a4"
+      ],
+      [
+       "5ded5c2ed80a120f",
+       "e11383a057520c6c"
+      ],
+      [
+       "a02d5b946028019c",
+       "2a8beb6243bf8f11"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·suurin",
+       "·kymmenys"
+      ],
+      [
+       "·pituus",
+       "·hinta"
+      ],
+      [
+       "·plus",
+       "·miinus"
+      ],
+      [
+       "·noin",
+       "·riittaa"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       370,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9972bf4f4272899a",
+       "65a481d9f23300dd"
+      ],
+      [
+       "a6aad380c90696db",
+       "d1195f68888db8fd"
+      ],
+      [
+       "5bc2625a3966faac",
+       "9a473ac21f8ce4cc"
+      ],
+      [
+       "56f735f446f50722",
+       "1d53ce3347dd90be"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·suurin",
+       "·kymmenys"
+      ],
+      [
+       "·pituus",
+       "·hinta"
+      ],
+      [
+       "·plus",
+       "·miinus"
+      ],
+      [
+       "·noin",
+       "·riittaa"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       415,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-yksikonmuunnokset",
+   "slug": "mittayksikot-ja-yksikonmuunnokset-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Millimetri: mittaa ja piirrä tarkasti",
+     "type": "G3-638",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Metri, desimetri, senttimetri ja millimetri",
+     "type": "G3-176",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kuinka pitkä on kilometri?",
+     "type": "G3-639",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Gramma ja kilogramma: arvioi ja punnitse",
+     "type": "G3-294",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Litra ja desilitra",
+     "type": "G3-180",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "71972e13d7c93616",
+       "4d8b0dceb39c5943"
+      ],
+      [
+       "f9112b2af3f67fb6",
+       "05e89c6372791db9"
+      ],
+      [
+       "95cefd2f9ba24611",
+       "21459f87828f024e"
+      ],
+      [
+       "11feb7f8f55801ad",
+       "13523d0648596ba7"
+      ],
+      [
+       "3edc2d9cd33ab446",
+       "e582368af067baf0"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·viivain",
+       "·milli"
+      ],
+      [
+       "·muunna",
+       "·pisin"
+      ],
+      [
+       "·matka",
+       "·kilo"
+      ],
+      [
+       "·paino",
+       "·gramma"
+      ],
+      [
+       "·litra",
+       "·astia"
+      ]
+     ],
+     "sizes": [
+      [
+       64,
+       47
+      ],
+      [
+       58,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       46,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5193348cd824f462",
+       "7ba4d60aa4b69e21"
+      ],
+      [
+       "4fc63cef6644c8e9",
+       "3c272101667085e2"
+      ],
+      [
+       "a2771c621789bb4e",
+       "d5c6aeeb473e9e01"
+      ],
+      [
+       "9d2ee7d1f7a31c03",
+       "d6a6feabcc272a41"
+      ],
+      [
+       "49a348665b6fcb43",
+       "e71ac5b5fef81aed"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       1
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       null,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·viivain",
+       "·milli"
+      ],
+      [
+       "·muunna",
+       "·pisin"
+      ],
+      [
+       "·matka",
+       "·kilo"
+      ],
+      [
+       "·paino",
+       "·gramma"
+      ],
+      [
+       "·litra",
+       "·astia"
+      ]
+     ],
+     "sizes": [
+      [
+       57,
+       38
+      ],
+      [
+       69,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       37,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-geometria",
+   "slug": "geometria-jana-kulma-piiri-ja-pinta-ala-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Piste, jana ja suora",
+     "type": "G2-963",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Suora kulma",
+     "type": "G3-341",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Nelikulmiot: onko se suorakulmio?",
+     "type": "G3-340",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Piiri: kierrä kuvion ympäri",
+     "type": "G3-337",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Pinta-ala ruutuina",
+     "type": "G3-313",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Symmetria-akselit",
+     "type": "G3-342",
+     "tasks": 3
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Täydennä symmetrinen kuvio",
+     "type": "G2-253",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "fcb184cd5231db7d",
+       "08fb159ba1b1e3ab"
+      ],
+      [
+       "2cee637b2f5c9565",
+       "b31f038a838353d4"
+      ],
+      [
+       "3e357cb22aa4a2d8",
+       "204612efe81153ae"
+      ],
+      [
+       "85bbe9ae4fe11e0e",
+       "e6439d3beccb9bd9"
+      ],
+      [
+       "54aa475ee1a54e03"
+      ],
+      [
+       "d87e85c070a89799",
+       "21e3e426d3d72ef4",
+       "791c1a7ddbf7cdf5"
+      ],
+      [
+       "76506019b2f8d11c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       25
+      ]
+     ],
+     "kinds": [
+      [
+       "·jana",
+       "·nimi"
+      ],
+      [
+       "·pysty",
+       "·vino"
+      ],
+      [
+       "·onko",
+       "·kuvaus"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w · w = ?"
+      ],
+      [
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "w"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       24,
+       16
+      ],
+      [
+       32
+      ],
+      [
+       4,
+       6,
+       2
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "ef9f1950202a72a1",
+       "558f412ddc68ee22"
+      ],
+      [
+       "9ff1b92a8fcaef3e",
+       "ec53bb94b9ebf937"
+      ],
+      [
+       "dd6847e2036a5d57",
+       "de36d9ab895d9b34"
+      ],
+      [
+       "f8d55b0ae7e06af1",
+       "deb55bce1d619e9e"
+      ],
+      [
+       "052d6a886cad0a44"
+      ],
+      [
+       "8787d09cfcdf4e23",
+       "454d4683c50183a9",
+       "29787b30bd444559"
+      ],
+      [
+       "9750f1a63b1c64a7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       23
+      ]
+     ],
+     "kinds": [
+      [
+       "·jana",
+       "·nimi"
+      ],
+      [
+       "·pysty",
+       "·vino"
+      ],
+      [
+       "·onko",
+       "·kuvaus"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "w · w = ?"
+      ],
+      [
+       "?",
+       "?",
+       "?"
+      ],
+      [
+       "w"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       26,
+       14
+      ],
+      [
+       30
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-luvut-0-10000-ja-saannot",
+   "slug": "luvut-0-10000-ja-lukujonojen-saannot-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tuhannet, sadat, kymmenet ja ykköset",
+     "type": "G3-171",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vertaa nelinumeroisia lukuja",
+     "type": "G3-325",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lukujonon sääntö",
+     "type": "G3-326",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Lukukoneet",
+     "type": "G3-328",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Puuttuva luku: molemmat puolet yhtä suuret",
+     "type": "G3-350",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "78e5ed9cd6ed3bab",
+       "27d894049d17309d"
+      ],
+      [
+       "ed2df74df168176c",
+       "07cfb3efb8426fab"
+      ],
+      [
+       "c7eb23eb3e9ceb65",
+       "87028634bede2e72"
+      ],
+      [
+       "648c3f1e0b1d44fb",
+       "257440eacef78a3a"
+      ],
+      [
+       "1087910e6f111515",
+       "75929fbf4405ba7d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·arvo",
+       "·osat"
+      ],
+      [
+       "·järjestys",
+       "·merkki"
+      ],
+      [
+       "·ylös",
+       "·alas"
+      ],
+      [
+       "·takaisin",
+       "·eteen"
+      ],
+      [
+       "·kerto",
+       "·plus"
+      ]
+     ],
+     "sizes": [
+      [
+       600,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       96,
+       78
+      ],
+      [
+       54,
+       42
+      ],
+      [
+       40,
+       30
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "1887ab30169a3f12",
+       "25a1a999468758d3"
+      ],
+      [
+       "8ef5bdf2707238b3",
+       "35a9da69fadf4f21"
+      ],
+      [
+       "f492fff756b1e53a",
+       "92fe01bfe0111674"
+      ],
+      [
+       "52d661478cbc0105",
+       "04e62d6511b506f6"
+      ],
+      [
+       "b885898ac102d4a7",
+       "e270ec38e565d490"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·arvo",
+       "·osat"
+      ],
+      [
+       "·järjestys",
+       "·merkki"
+      ],
+      [
+       "·ylös",
+       "·alas"
+      ],
+      [
+       "·takaisin",
+       "·eteen"
+      ],
+      [
+       "·kerto",
+       "·plus"
+      ]
+     ],
+     "sizes": [
+      [
+       536,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       84,
+       92
+      ],
+      [
+       62,
+       36
+      ],
+      [
+       40,
+       30
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-ma-ohjelmointi",
+   "slug": "ohjelmointi-komennot-toisto-ja-virheet-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ohjelmoi robotti ruudukossa",
+     "type": "G3-210",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lohko-ohjelma ja toisto",
+     "type": "G3-197",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Piirrä ohjeen mukaan ja kirjoita oma ohje",
+     "type": "G3-182",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Näytä sama lasku neljällä tavalla",
+     "type": "G3-008",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "06e2cee3df601e1f",
+       "da85648e8094d9c1"
+      ],
+      [
+       "83877306e5d01f16",
+       "682cd1d3d7b3de0b"
+      ],
+      [
+       "a133fda24335ae6b",
+       "9b5d3b1125d79090"
+      ],
+      [
+       "8ec9ab20b95658e0",
+       "f3dddedeb6085792"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·puuttuu",
+       "·perille"
+      ],
+      [
+       "·ruutua",
+       "·jalki"
+      ],
+      [
+       "·tieto",
+       "·piirros"
+      ],
+      [
+       "·yhteen",
+       "·tarina"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       8,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "34609a398408c8a4",
+       "98b522a2e52c082a"
+      ],
+      [
+       "8d4e46675403c9f1",
+       "abf678336dfdbd19"
+      ],
+      [
+       "4850ca4fa6808db6",
+       "796925017f7f13dc"
+      ],
+      [
+       "66e33d76f5e35c60",
+       "16404b35738ebea5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·puuttuu",
+       "·perille"
+      ],
+      [
+       "·ruutua",
+       "·jalki"
+      ],
+      [
+       "·tieto",
+       "·piirros"
+      ],
+      [
+       "·yhteen",
+       "·tarina"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       9,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi3-aj-strategiat",
+   "slug": "paattely-ja-ratkaisustrategiat-3-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lajittele kahteen ympyrään",
+     "type": "G3-353",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Päättelypulma kuudella vihjeellä",
+     "type": "G3-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Iso kuvasudoku",
+     "type": "G3-348",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Taikaneliöt",
+     "type": "G3-349",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Valitse strategia: piirrä, kokeile, tee taulukko",
+     "type": "G3-006",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Kaikki vaihtoehdot taulukkona ja puuna",
+     "type": "G3-646",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Aina, joskus vai ei koskaan?",
+     "type": "G3-007",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "lesson": 8,
+     "title": "Keksi laskusta oma tehtävä",
+     "type": "G3-290",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "8fc81cc43b1babee",
+       "9b7bbec498b8f198"
+      ],
+      [
+       "5f91338e06cbde06",
+       "4c37c7a9fe04e7de"
+      ],
+      [
+       "b941d8a4d0537cbe",
+       "66e28279c7785fa7"
+      ],
+      [
+       "71957a0263a3b031",
+       "d7f22d2621e48053"
+      ],
+      [
+       "005ead6eabecbba6",
+       "392d4ebb27c385f4"
+      ],
+      [
+       "249bface623212a3",
+       "f4160a3cb7c6de95"
+      ],
+      [
+       "76ede6adf1fd4f5d",
+       "1ec37ff5689a433e"
+      ],
+      [
+       "8cb11eb77a553a78",
+       "bae7c6409f4cd1e0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·kuvio",
+       "·luku"
+      ],
+      [
+       "·kaksi",
+       "·yksi"
+      ],
+      [
+       "·rivi",
+       "·laatikko"
+      ],
+      [
+       "·taikaluku",
+       "·puuttuu"
+      ],
+      [
+       "·kokeile",
+       "·puut"
+      ],
+      [
+       "·lista",
+       "·yhdistelmat"
+      ],
+      [
+       "·kumoaa",
+       "·aina"
+      ],
+      [
+       "·kertomus",
+       "·kysymys"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       39,
+       27
+      ],
+      [
+       30,
+       24
+      ],
+      [
+       86,
+       15
+      ],
+      [
+       63,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "730bbe6b27ad9614",
+       "1f064ea20f29997a"
+      ],
+      [
+       "7807cb0f9d42327b",
+       "e4fb63c73fff0e39"
+      ],
+      [
+       "31dcdd6759ef3ad4",
+       "7e389828e7880c81"
+      ],
+      [
+       "8709e853857aa53e",
+       "c337595222a7211c"
+      ],
+      [
+       "e6afbdb7627f27ee",
+       "a3dcea345ece3117"
+      ],
+      [
+       "4a89db23f228ecd2",
+       "9d5e961732841c27"
+      ],
+      [
+       "44e5145eee747966",
+       "07000b38ac8032bc"
+      ],
+      [
+       "e8dd2e4819b16173",
+       "41399d769d63f529"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·kuvio",
+       "·luku"
+      ],
+      [
+       "·kaksi",
+       "·yksi"
+      ],
+      [
+       "·rivi",
+       "·laatikko"
+      ],
+      [
+       "·taikaluku",
+       "·puuttuu"
+      ],
+      [
+       "·kokeile",
+       "·puut"
+      ],
+      [
+       "·lista",
+       "·yhdistelmat"
+      ],
+      [
+       "·kumoaa",
+       "·aina"
+      ],
+      [
+       "·kertomus",
+       "·kysymys"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       45,
+       24
+      ],
+      [
+       33,
+       25
+      ],
+      [
+       88,
+       16
+      ],
+      [
+       54,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

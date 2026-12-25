@@ -1382,6 +1382,681 @@
      "reason": "Tens and ones to 100, the last thing Grade 1 teaches about numbers, holds the numbers 11-19 too."
     }
    ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lesson": "3:rounding",
+     "n": 5,
+     "title": "Pyöristä lähimpään sataan",
+     "type": "G3-388",
+     "rank": null,
+     "placed": "Rounding carries every estimate of the year.",
+     "alts": [
+      {
+       "lesson": "2:round-to-ten",
+       "n": 4,
+       "title": "Pyöristä lähimpään kymmeneen",
+       "type": "G2-346"
+      },
+      {
+       "lesson": "3:mental-math-hundreds-tens",
+       "n": 3,
+       "title": "Sadat ja kymmenet päässä",
+       "type": "G3-633"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "lesson": "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+     "n": 3,
+     "title": "Kolminumeroiset luvut allekkain",
+     "type": "G3-361",
+     "rank": null,
+     "placed": "Three digits with carrying: where Grade 3 ends.",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 2,
+       "title": "Muistinumero",
+       "type": "G3-359"
+      },
+      {
+       "lesson": "3:estimate-by-rounding",
+       "n": 5,
+       "title": "Arvioi summa pyöristämällä",
+       "type": "G3-389"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "lesson": "3:column-regrouping#lainaaminen-nollan-yli",
+     "n": 3,
+     "title": "Lainaaminen nollan yli",
+     "type": "G3-362",
+     "rank": null,
+     "placed": "Borrowing over a zero is the hardest step of the unit.",
+     "alts": [
+      {
+       "lesson": "3:two-step-word-problems",
+       "n": 5,
+       "title": "Kaksivaiheisia tehtäviä lukualueella 0–1 000",
+       "type": "G3-485"
+      },
+      {
+       "lesson": "3:column-regrouping#lainaaminen",
+       "n": 2,
+       "title": "Lainaaminen",
+       "type": "G3-360"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lesson": "3:times-tables#kahdeksan-kertotaulu",
+     "n": 3,
+     "title": "Kahdeksan kertotaulu",
+     "type": "G3-404",
+     "rank": null,
+     "placed": "The tables are the core of the year.",
+     "alts": [
+      {
+       "lesson": "3:times-tables#yhdeksan-kertotaulu",
+       "n": 4,
+       "title": "Yhdeksän kertotaulu",
+       "type": "G3-405"
+      },
+      {
+       "lesson": "3:times-tables#pilko-vaikea-lasku-ja-tayta-koko",
+       "n": 6,
+       "title": "Pilko vaikea lasku ja täytä koko kertotaulu",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-jakolasku",
+     "lesson": "3:division-remainder#meneeko-jako-tasan",
+     "n": 4,
+     "title": "Meneekö jako tasan?",
+     "type": "G3-382",
+     "rank": null,
+     "placed": "Division with a remainder is where the unit ends.",
+     "alts": [
+      {
+       "lesson": "3:division-remainder",
+       "n": 3,
+       "title": "Jakojäännös: mitä jää yli?",
+       "type": "G3-380"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "lesson": "3:scaled-graphs",
+     "n": 1,
+     "title": "Pylväsdiagrammin asteikko",
+     "type": "G3-332",
+     "rank": null,
+     "placed": "Reading a graph; the table was asked in January.",
+     "alts": [
+      {
+       "lesson": "3:scaled-graphs#oma-tutkimus-kysymyksesta-diagrammiin",
+       "n": 2,
+       "title": "Oma tutkimus: kysymyksestä diagrammiin",
+       "type": "G3-632"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "lesson": "3:add-subtract-time",
+     "n": 2,
+     "title": "Lisää ja vähennä aikaa",
+     "type": "G3-356",
+     "rank": null,
+     "placed": "Counting with time; reading the clock was asked in January.",
+     "alts": [
+      {
+       "lesson": "3:timetables",
+       "n": 4,
+       "title": "Bussin aikataulu",
+       "type": "G3-850"
+      },
+      {
+       "lesson": "3:temperatures-below-zero",
+       "n": 6,
+       "title": "Pakkasta vai lämmintä? Nollan alapuolella",
+       "type": "G3-196"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-kertolasku-allekkain",
+     "lesson": "3:written-multiplication",
+     "n": 3,
+     "title": "Kertolasku allekkain",
+     "type": "G3-989",
+     "rank": null,
+     "placed": "Multiplying in columns is the core of the unit.",
+     "alts": [
+      {
+       "lesson": "3:multiply-in-steps",
+       "n": 2,
+       "title": "Kerro osissa: 4 · 37",
+       "type": "G3-636"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-murtoluvut",
+     "lesson": "3:compare-fractions",
+     "n": 2,
+     "title": "Kumpi murtoluku on suurempi?",
+     "type": "G3-319",
+     "rank": null,
+     "placed": "Comparing fractions needs both numbers of a fraction.",
+     "alts": [
+      {
+       "lesson": "3:fraction-unit-build",
+       "n": 1,
+       "title": "Nimeä ja väritä murtoluku",
+       "type": "G3-315"
+      },
+      {
+       "lesson": "2:fractions-same-denominator",
+       "n": 5,
+       "title": "Samannimisten murtolukujen yhteen- ja vähennyslasku",
+       "type": "G2-154"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-desimaaliluvut-ja-raha",
+     "lesson": "3:tenths-and-decimals",
+     "n": 1,
+     "title": "Kymmenesosat: 3/10 on 0,3",
+     "type": "G3-195",
+     "rank": null,
+     "placed": "Tenths and the comma are the core of the unit.",
+     "alts": [
+      {
+       "lesson": "3:comma-notation-money-length",
+       "n": 2,
+       "title": "Desimaalipilkku hinnoissa ja pituuksissa",
+       "type": "G3-640"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-yksikonmuunnokset",
+     "lesson": "3:convert-and-order-quantities",
+     "n": 2,
+     "title": "Metri, desimetri, senttimetri ja millimetri",
+     "type": "G3-176",
+     "rank": null,
+     "placed": "Changing units is what the unit teaches.",
+     "alts": [
+      {
+       "lesson": "3:kilometres-and-metres",
+       "n": 3,
+       "title": "Kuinka pitkä on kilometri?",
+       "type": "G3-639"
+      },
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Millimetri: mittaa ja piirrä tarkasti",
+       "type": "G3-638"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-geometria",
+     "lesson": "3:perimeter",
+     "n": 4,
+     "title": "Piiri: kierrä kuvion ympäri",
+     "type": "G3-337",
+     "rank": null,
+     "placed": "Going round a shape and counting its squares: the measures of Grade 3 geometry.",
+     "alts": [
+      {
+       "lesson": "3:area-model",
+       "n": 5,
+       "title": "Pinta-ala ruutuina",
+       "type": "G3-313"
+      },
+      {
+       "lesson": "3:classify-quadrilaterals",
+       "n": 3,
+       "title": "Nelikulmiot: onko se suorakulmio?",
+       "type": "G3-340"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-luvut-0-10000-ja-saannot",
+     "lesson": "3:thousand-bundled#tuhannet-sadat-kymmenet-ja-ykkoset",
+     "n": 1,
+     "title": "Tuhannet, sadat, kymmenet ja ykköset",
+     "type": "G3-171",
+     "rank": null,
+     "placed": "Thousands, hundreds, tens and ones are the core of numbers to 10 000.",
+     "alts": [
+      {
+       "lesson": "3:compare-4-digit",
+       "n": 2,
+       "title": "Vertaa nelinumeroisia lukuja",
+       "type": "G3-325"
+      },
+      {
+       "lesson": "3:arithmetic-patterns",
+       "n": 3,
+       "title": "Lukujonon sääntö",
+       "type": "G3-326"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-ohjelmointi",
+     "lesson": "3:program-a-sequence",
+     "n": 1,
+     "title": "Ohjelmoi robotti ruudukossa",
+     "type": "G3-210",
+     "rank": null,
+     "placed": "Following commands and finding the missing one can be answered on paper by a child alone.",
+     "alts": [
+      {
+       "lesson": "3:block-program-repeat",
+       "n": 2,
+       "title": "Lohko-ohjelma ja toisto",
+       "type": "G3-197"
+      },
+      {
+       "lesson": "3:construction-program",
+       "n": 3,
+       "title": "Piirrä ohjeen mukaan ja kirjoita oma ohje",
+       "type": "G3-182"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lesson": "3:represent-numbers-to-1000",
+     "n": 2,
+     "title": "Lue, kirjoita ja näytä lukuja tuhanteen asti",
+     "type": "G3-283",
+     "rank": null,
+     "placed": "Reading and building numbers to 1 000 in January, rounding in May.",
+     "alts": [
+      {
+       "lesson": "3:mental-math-hundreds-tens",
+       "n": 3,
+       "title": "Sadat ja kymmenet päässä",
+       "type": "G3-633"
+      },
+      {
+       "lesson": "3:thousand-bundled",
+       "n": 1,
+       "title": "Tuhat: 10 sataa, 100 kymmentä",
+       "type": "G3-282"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "lesson": "3:column-regrouping",
+     "n": 2,
+     "title": "Muistinumero",
+     "type": "G3-359",
+     "rank": null,
+     "placed": "Adding in columns with a carried ten is what the unit teaches.",
+     "alts": [
+      {
+       "lesson": "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+       "n": 3,
+       "title": "Kolminumeroiset luvut allekkain",
+       "type": "G3-361"
+      },
+      {
+       "lesson": "2:column-method",
+       "n": 1,
+       "title": "Allekkain ilman muistinumeroa",
+       "type": "G2-255"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "lesson": "3:column-regrouping#lainaaminen",
+     "n": 2,
+     "title": "Lainaaminen",
+     "type": "G3-360",
+     "rank": null,
+     "placed": "Borrowing in January, borrowing over a zero in May.",
+     "alts": [
+      {
+       "lesson": "2:column-method#allekkain-ilman-lainaamista",
+       "n": 1,
+       "title": "Allekkain ilman lainaamista",
+       "type": "G2-256"
+      },
+      {
+       "lesson": "3:check-results",
+       "n": 4,
+       "title": "Tarkista vastakkaisella laskutoimituksella",
+       "type": "G3-292"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lesson": "3:times-tables#seitseman-kertotaulu",
+     "n": 2,
+     "title": "Seitsemän kertotaulu",
+     "type": "G3-403",
+     "rank": null,
+     "placed": "The tables of 6 and 7 in January, 8 and 9 in May.",
+     "alts": [
+      {
+       "lesson": "3:times-tables#kuuden-kertotaulu",
+       "n": 1,
+       "title": "Kuuden kertotaulu",
+       "type": "G3-402"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-jakolasku",
+     "lesson": "3:mult-div-relationship#kerto-ja-jakolaskuperheet",
+     "n": 2,
+     "title": "Kerto- ja jakolaskuperheet",
+     "type": "G3-369",
+     "rank": null,
+     "placed": "Division as the other side of multiplication; the remainder is asked in May.",
+     "alts": [
+      {
+       "lesson": "3:muldiv-word-problems#jaa-tasan-tai-tee-ryhmia-kaksi",
+       "n": 1,
+       "title": "Jaa tasan tai tee ryhmiä: kaksi tapaa",
+       "type": "G3-374"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "lesson": "3:two-way-table",
+     "n": 3,
+     "title": "Lue ja täydennä taulukko",
+     "type": "G3-183",
+     "rank": null,
+     "placed": "The table in January, the bar graph in May.",
+     "alts": [
+      {
+       "lesson": "3:scaled-graphs",
+       "n": 1,
+       "title": "Pylväsdiagrammin asteikko",
+       "type": "G3-332"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "lesson": "3:time-to-minute",
+     "n": 1,
+     "title": "Kello minuutin tarkkuudella",
+     "type": "G3-354",
+     "rank": null,
+     "placed": "Reading the clock in January, counting with time in May.",
+     "alts": [
+      {
+       "lesson": "3:add-subtract-time",
+       "n": 2,
+       "title": "Lisää ja vähennä aikaa",
+       "type": "G3-356"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 18,
+    "of": 36,
+    "units": [
+     {
+      "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+      "lastDay": 4
+     },
+     {
+      "unit": "fi3-ma-yhteenlasku-allekkain",
+      "lastDay": 6
+     },
+     {
+      "unit": "fi3-ma-vahennyslasku-allekkain",
+      "lastDay": 8
+     },
+     {
+      "unit": "fi3-ma-kertotaulut-6-9",
+      "lastDay": 11
+     },
+     {
+      "unit": "fi3-ma-jakolasku",
+      "lastDay": 13
+     },
+     {
+      "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+      "lastDay": 15
+     },
+     {
+      "unit": "fi3-ma-aika-ja-lampotila",
+      "lastDay": 18
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lesson": "2:bundle-ten-ones",
+     "n": 4,
+     "title": "Niputa kymmeniksi",
+     "type": "G1-560",
+     "rank": null,
+     "placed": "Tens and ones carry the numbers to 1 000.",
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 6,
+       "title": "Hypyt satataulussa",
+       "type": "G2-321"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-paassalasku-0-100",
+     "lesson": "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+     "n": 3,
+     "title": "Yhteenlasku seuraavan kymmenen yli",
+     "type": "G1-557",
+     "rank": null,
+     "placed": "Adding over the ten carries adding in columns.",
+     "alts": [
+      {
+       "lesson": "2:add-with-blocks",
+       "n": 6,
+       "title": "Kymmenylitys: vaihda kymmenen ykköstä kymmeneksi",
+       "type": "G1-573"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-sanalliset-tehtavat",
+     "lesson": "2:two-step-word-problems#kaksi-vaihetta",
+     "n": 3,
+     "title": "Kaksi vaihetta",
+     "type": "G2-511",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-step-word-problems",
+       "n": 1,
+       "title": "Palkkimalli auttaa",
+       "type": "G2-509"
+      },
+      {
+       "lesson": "2:two-step-word-problems#vertaa-kuinka-paljon-enemman",
+       "n": 2,
+       "title": "Vertaa: kuinka paljon enemmän?",
+       "type": "G2-512"
+      },
+      {
+       "lesson": "2:two-step-word-problems#kysymys-lasku-ja-vastaus",
+       "n": 4,
+       "title": "Kysymys, lasku ja vastaus",
+       "type": "G2-506"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-kertolasku-alkaa",
+     "lesson": "3:times-tables#kymmenen-ja-viiden-kertotaulu",
+     "n": 5,
+     "title": "Kymmenen ja viiden kertotaulu",
+     "type": "G3-366",
+     "rank": null,
+     "placed": "The tables of 10 and 5 carry the hard tables.",
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 4,
+       "title": "Kahden kertotaulu",
+       "type": "G3-364"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-taulukot-ja-diagrammit",
+     "lesson": "2:what-the-graph-tells",
+     "n": 3,
+     "title": "Oma kysely: mitä diagrammi kertoo?",
+     "type": "G2-971",
+     "rank": null,
+     "placed": "Reading a bar graph.",
+     "alts": [
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 4,
+       "title": "Kuvadiagrammi: yksi kuva on kaksi",
+       "type": "G2-238"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "lesson": "2:tables-1-to-5-and-10-mixed",
+     "n": 5,
+     "title": "Kertotaulut 1–5 ja 10 sekaisin",
+     "type": "G2-145",
+     "rank": null,
+     "placed": "The tables of Grade 2 mixed.",
+     "alts": [
+      {
+       "lesson": "3:times-tables#neljan-kertotaulu",
+       "n": 3,
+       "title": "Neljän kertotaulu",
+       "type": "G3-368"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ma-jakolasku",
+     "lesson": "3:muldiv-word-problems#sanallisia-jakolaskuja",
+     "n": 4,
+     "title": "Sanallisia jakolaskuja",
+     "type": "G3-372",
+     "rank": null,
+     "ruled": "Dividing in a small story: the unit of the tables and the unit of division build on it."
+    },
+    {
+     "unit": "fi2-ma-kello-ja-aika",
+     "lesson": "2:time-5-min-quarter",
+     "n": 2,
+     "title": "Varttia vaille, vartti yli ja muut ajat",
+     "type": "G2-250",
+     "rank": null,
+     "ruled": "Reading the clock to five minutes comes before the minutes."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fi2-ma-jakolasku",
+     "lesson": "2:share-and-group",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ma-murto-osat",
+     "lesson": "2:more-parts-smaller-parts",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ma-kello-ja-aika",
+     "lesson": "1:time-set-hands#viisarit-vartit-ja-viiden-minuutin-valit",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ma-luvut-0-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ma-pituus-massa-tilavuus",
+     "lesson": "2:estimate-lengths",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ma-raha",
+     "lesson": "2:shopping-money#riittaako-raha-paljonko-saa-takaisin",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi2-ma-kappaleet-ja-kuviot",
+     "lesson": "2:solids-in-real-life",
+     "reason": "Solids come back only in spring; division carries the tables of the autumn."
+    },
+    {
+     "unit": "fi2-ma-ohjelmointi",
+     "lesson": "2:program-a-path",
+     "reason": "Commands come back only in spring; the clock is needed every day."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -1751,6 +2426,263 @@
       "1:time-set-hands#viisarit-vartit-ja-viiden-minuutin-valit"
      ],
      "reason": "Reading the clock is what the check promises."
+    }
+   ]
+  },
+  "year-3-math-beginning": {
+   "drop": [
+    {
+     "unit": "fi2-ma-kappaleet-ja-kuviot",
+     "lesson": "2:solids-in-real-life",
+     "reason": "Solids come back only in spring; division carries the tables of the autumn."
+    },
+    {
+     "unit": "fi2-ma-ohjelmointi",
+     "lesson": "2:program-a-path",
+     "reason": "Commands come back only in spring; the clock is needed every day."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "lessons": [
+      "2:bundle-ten-ones",
+      "2:hundreds-chart-moves"
+     ],
+     "reason": "Tens and ones carry the numbers to 1 000."
+    },
+    {
+     "unit": "fi2-ma-paassalasku-0-100",
+     "lessons": [
+      "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+      "2:add-with-blocks"
+     ],
+     "reason": "Adding over the ten carries adding in columns."
+    },
+    {
+     "unit": "fi2-ma-kertolasku-alkaa",
+     "lessons": [
+      "3:times-tables#kymmenen-ja-viiden-kertotaulu",
+      "3:times-tables"
+     ],
+     "reason": "The tables of 10 and 5 carry the hard tables."
+    },
+    {
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "lessons": [
+      "2:tables-1-to-5-and-10-mixed",
+      "3:times-tables#neljan-kertotaulu"
+     ],
+     "reason": "The tables of Grade 2 mixed."
+    },
+    {
+     "unit": "fi2-ma-taulukot-ja-diagrammit",
+     "lessons": [
+      "2:what-the-graph-tells",
+      "2:scaled-pictograph"
+     ],
+     "reason": "Reading a bar graph."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-ma-jakolasku",
+     "lesson": "3:muldiv-word-problems#sanallisia-jakolaskuja",
+     "reason": "Dividing in a small story: the unit of the tables and the unit of division build on it."
+    },
+    {
+     "unit": "fi2-ma-kello-ja-aika",
+     "lesson": "2:time-5-min-quarter",
+     "reason": "Reading the clock to five minutes comes before the minutes."
+    }
+   ]
+  },
+  "year-3-math-middle": {
+   "place": [
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lessons": [
+      "3:represent-numbers-to-1000",
+      "3:mental-math-hundreds-tens",
+      "3:thousand-bundled"
+     ],
+     "reason": "Reading and building numbers to 1 000 in January, rounding in May."
+    },
+    {
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "lessons": [
+      "3:column-regrouping",
+      "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+      "2:column-method"
+     ],
+     "reason": "Adding in columns with a carried ten is what the unit teaches."
+    },
+    {
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "lessons": [
+      "3:column-regrouping#lainaaminen",
+      "2:column-method#allekkain-ilman-lainaamista",
+      "3:check-results"
+     ],
+     "reason": "Borrowing in January, borrowing over a zero in May."
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lessons": [
+      "3:times-tables#seitseman-kertotaulu",
+      "3:times-tables#kuuden-kertotaulu"
+     ],
+     "reason": "The tables of 6 and 7 in January, 8 and 9 in May."
+    },
+    {
+     "unit": "fi3-ma-jakolasku",
+     "lessons": [
+      "3:mult-div-relationship#kerto-ja-jakolaskuperheet",
+      "3:muldiv-word-problems#jaa-tasan-tai-tee-ryhmia-kaksi"
+     ],
+     "reason": "Division as the other side of multiplication; the remainder is asked in May."
+    },
+    {
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "lessons": [
+      "3:two-way-table",
+      "3:scaled-graphs"
+     ],
+     "reason": "The table in January, the bar graph in May."
+    },
+    {
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "lessons": [
+      "3:time-to-minute",
+      "3:add-subtract-time"
+     ],
+     "reason": "Reading the clock in January, counting with time in May."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "place": [
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lessons": [
+      "3:rounding",
+      "2:round-to-ten",
+      "3:mental-math-hundreds-tens"
+     ],
+     "reason": "Rounding carries every estimate of the year."
+    },
+    {
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "lessons": [
+      "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+      "3:column-regrouping",
+      "3:estimate-by-rounding"
+     ],
+     "reason": "Three digits with carrying: where Grade 3 ends."
+    },
+    {
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "lessons": [
+      "3:column-regrouping#lainaaminen-nollan-yli",
+      "3:two-step-word-problems",
+      "3:column-regrouping#lainaaminen"
+     ],
+     "reason": "Borrowing over a zero is the hardest step of the unit."
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lessons": [
+      "3:times-tables#kahdeksan-kertotaulu",
+      "3:times-tables#yhdeksan-kertotaulu",
+      "3:times-tables#pilko-vaikea-lasku-ja-tayta-koko"
+     ],
+     "reason": "The tables are the core of the year."
+    },
+    {
+     "unit": "fi3-ma-jakolasku",
+     "lessons": [
+      "3:division-remainder#meneeko-jako-tasan",
+      "3:division-remainder"
+     ],
+     "reason": "Division with a remainder is where the unit ends."
+    },
+    {
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "lessons": [
+      "3:scaled-graphs",
+      "3:scaled-graphs#oma-tutkimus-kysymyksesta-diagrammiin"
+     ],
+     "reason": "Reading a graph; the table was asked in January."
+    },
+    {
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "lessons": [
+      "3:add-subtract-time",
+      "3:timetables",
+      "3:temperatures-below-zero"
+     ],
+     "reason": "Counting with time; reading the clock was asked in January."
+    },
+    {
+     "unit": "fi3-ma-kertolasku-allekkain",
+     "lessons": [
+      "3:written-multiplication",
+      "3:multiply-in-steps"
+     ],
+     "reason": "Multiplying in columns is the core of the unit."
+    },
+    {
+     "unit": "fi3-ma-murtoluvut",
+     "lessons": [
+      "3:compare-fractions",
+      "3:fraction-unit-build",
+      "2:fractions-same-denominator"
+     ],
+     "reason": "Comparing fractions needs both numbers of a fraction."
+    },
+    {
+     "unit": "fi3-ma-desimaaliluvut-ja-raha",
+     "lessons": [
+      "3:tenths-and-decimals",
+      "3:comma-notation-money-length"
+     ],
+     "reason": "Tenths and the comma are the core of the unit."
+    },
+    {
+     "unit": "fi3-ma-yksikonmuunnokset",
+     "lessons": [
+      "3:convert-and-order-quantities",
+      "3:kilometres-and-metres",
+      "2:measure-with-ruler"
+     ],
+     "reason": "Changing units is what the unit teaches."
+    },
+    {
+     "unit": "fi3-ma-geometria",
+     "lessons": [
+      "3:perimeter",
+      "3:area-model",
+      "3:classify-quadrilaterals"
+     ],
+     "reason": "Going round a shape and counting its squares: the measures of Grade 3 geometry."
+    },
+    {
+     "unit": "fi3-ma-luvut-0-10000-ja-saannot",
+     "lessons": [
+      "3:thousand-bundled#tuhannet-sadat-kymmenet-ja-ykkoset",
+      "3:compare-4-digit",
+      "3:arithmetic-patterns"
+     ],
+     "reason": "Thousands, hundreds, tens and ones are the core of numbers to 10 000."
+    },
+    {
+     "unit": "fi3-ma-ohjelmointi",
+     "lessons": [
+      "3:program-a-sequence",
+      "3:block-program-repeat",
+      "3:construction-program"
+     ],
+     "reason": "Following commands and finding the missing one can be answered on paper by a child alone."
     }
    ]
   }

@@ -75,7 +75,8 @@
    "slug": "lahtotasokartoitus-yhteen-ja-vahennyslasku",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -156,6 +157,14 @@
        "type": "G2-504"
       }
      ]
+    },
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lesson": "3:mental-math-hundreds-tens",
+     "n": 3,
+     "title": "Sadat ja kymmenet päässä",
+     "type": "G3-633",
+     "grade": "3"
     }
    ]
   },
@@ -166,7 +175,8 @@
    "slug": "lahtotasokartoitus-ykkoset-kymmenet-sadat",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -225,6 +235,30 @@
      "title": "Vertaa ja järjestä lukuja tuhanteen asti",
      "type": "G2-219",
      "grade": "2"
+    },
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lesson": "3:represent-numbers-to-1000",
+     "n": 2,
+     "title": "Lue, kirjoita ja näytä lukuja tuhanteen asti",
+     "type": "G3-283",
+     "grade": "3"
+    },
+    {
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "lesson": "3:rounding",
+     "n": 5,
+     "title": "Pyöristä lähimpään sataan",
+     "type": "G3-388",
+     "grade": "3"
+    },
+    {
+     "unit": "fi3-ma-luvut-0-10000-ja-saannot",
+     "lesson": "3:compare-4-digit",
+     "n": 2,
+     "title": "Vertaa nelinumeroisia lukuja",
+     "type": "G3-325",
+     "grade": "3"
     }
    ]
   },
@@ -234,7 +268,8 @@
    "subject": "math",
    "slug": "lahtotasokartoitus-kertotaulut",
    "grades": [
-    "2"
+    "2",
+    "3"
    ],
    "grade": "2",
    "parts": [
@@ -277,6 +312,70 @@
      "title": "Kerto- ja jakolasku kuuluvat yhteen",
      "type": "G3-311",
      "grade": "2"
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lesson": "3:times-tables#kuuden-kertotaulu",
+     "n": 1,
+     "title": "Kuuden kertotaulu",
+     "type": "G3-402",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#seitseman-kertotaulu",
+       "n": 2,
+       "title": "Seitsemän kertotaulu",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#kahdeksan-kertotaulu",
+       "n": 3,
+       "title": "Kahdeksan kertotaulu",
+       "type": "G3-404"
+      },
+      {
+       "lesson": "3:times-tables#pilko-vaikea-lasku-ja-tayta-koko",
+       "n": 6,
+       "title": "Pilko vaikea lasku ja täytä koko kertotaulu",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "lesson": "3:times-tables#yhdeksan-kertotaulu",
+     "n": 4,
+     "title": "Yhdeksän kertotaulu",
+     "type": "G3-405",
+     "grade": "3",
+     "alts": [
+      {
+       "lesson": "3:times-tables#seitseman-kertotaulu",
+       "n": 2,
+       "title": "Seitsemän kertotaulu",
+       "type": "G3-403"
+      },
+      {
+       "lesson": "3:times-tables#kahdeksan-kertotaulu",
+       "n": 3,
+       "title": "Kahdeksan kertotaulu",
+       "type": "G3-404"
+      },
+      {
+       "lesson": "3:times-tables#pilko-vaikea-lasku-ja-tayta-koko",
+       "n": 6,
+       "title": "Pilko vaikea lasku ja täytä koko kertotaulu",
+       "type": "G3-483"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ma-kertolasku-allekkain",
+     "lesson": "3:times-tables#kerro-taysilla-kymmenilla",
+     "n": 1,
+     "title": "Kerro täysillä kymmenillä",
+     "type": "G3-491",
+     "grade": "3"
     }
    ]
   }

@@ -3458,6 +3458,1928 @@
      ]
     }
    }
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "unitSlug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+     "lesson": 5,
+     "key": "3:rounding",
+     "title": "Pyöristä lähimpään sataan",
+     "type": "G3-388",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "unitSlug": "yhteenlasku-allekkain-3-luokka",
+     "lesson": 3,
+     "key": "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+     "title": "Kolminumeroiset luvut allekkain",
+     "type": "G3-361",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "unitSlug": "vahennyslasku-allekkain-3-luokka",
+     "lesson": 3,
+     "key": "3:column-regrouping#lainaaminen-nollan-yli",
+     "title": "Lainaaminen nollan yli",
+     "type": "G3-362",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "unitSlug": "kertotaulut-6-9-3-luokka",
+     "lesson": 4,
+     "key": "3:times-tables#yhdeksan-kertotaulu",
+     "title": "Yhdeksän kertotaulu",
+     "type": "G3-405",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi3-ma-jakolasku",
+     "unitSlug": "jakolasku-ja-jakojaannos-3-luokka",
+     "lesson": 4,
+     "key": "3:division-remainder#meneeko-jako-tasan",
+     "title": "Meneekö jako tasan?",
+     "type": "G3-382",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "unitSlug": "taulukot-diagrammit-ja-todennakoisyys-3-luokka",
+     "lesson": 1,
+     "key": "3:scaled-graphs",
+     "title": "Pylväsdiagrammin asteikko",
+     "type": "G3-332",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "unitSlug": "aika-ja-lampotila-3-luokka",
+     "lesson": 2,
+     "key": "3:add-subtract-time",
+     "title": "Lisää ja vähennä aikaa",
+     "type": "G3-356",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "fi3-ma-kertolasku-allekkain",
+     "unitSlug": "kertolasku-allekkain-3-luokka",
+     "lesson": 3,
+     "key": "3:written-multiplication",
+     "title": "Kertolasku allekkain",
+     "type": "G3-989",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "fi3-ma-murtoluvut",
+     "unitSlug": "murtoluvut-3-luokka",
+     "lesson": 2,
+     "key": "3:compare-fractions",
+     "title": "Kumpi murtoluku on suurempi?",
+     "type": "G3-319",
+     "tasks": 1
+    },
+    {
+     "part": 10,
+     "slot": 10,
+     "unit": "fi3-ma-desimaaliluvut-ja-raha",
+     "unitSlug": "kymmenesosat-desimaaliluvut-ja-raha-3-luokka",
+     "lesson": 1,
+     "key": "3:tenths-and-decimals",
+     "title": "Kymmenesosat: 3/10 on 0,3",
+     "type": "G3-195",
+     "tasks": 2
+    },
+    {
+     "part": 11,
+     "slot": 11,
+     "unit": "fi3-ma-yksikonmuunnokset",
+     "unitSlug": "mittayksikot-ja-yksikonmuunnokset-3-luokka",
+     "lesson": 2,
+     "key": "3:convert-and-order-quantities",
+     "title": "Metri, desimetri, senttimetri ja millimetri",
+     "type": "G3-176",
+     "tasks": 2
+    },
+    {
+     "part": 12,
+     "slot": 12,
+     "unit": "fi3-ma-geometria",
+     "unitSlug": "geometria-jana-kulma-piiri-ja-pinta-ala-3-luokka",
+     "lesson": 4,
+     "key": "3:perimeter",
+     "title": "Piiri: kierrä kuvion ympäri",
+     "type": "G3-337",
+     "tasks": 2
+    },
+    {
+     "part": 13,
+     "slot": 13,
+     "unit": "fi3-ma-luvut-0-10000-ja-saannot",
+     "unitSlug": "luvut-0-10000-ja-lukujonojen-saannot-3-luokka",
+     "lesson": 1,
+     "key": "3:thousand-bundled#tuhannet-sadat-kymmenet-ja-ykkoset",
+     "title": "Tuhannet, sadat, kymmenet ja ykköset",
+     "type": "G3-171",
+     "tasks": 2
+    },
+    {
+     "part": 14,
+     "slot": 14,
+     "unit": "fi3-ma-ohjelmointi",
+     "unitSlug": "ohjelmointi-komennot-toisto-ja-virheet-3-luokka",
+     "lesson": 1,
+     "key": "3:program-a-sequence",
+     "title": "Ohjelmoi robotti ruudukossa",
+     "type": "G3-210",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "aeca5157073806c7"
+      ],
+      [
+       "f19e43057f182c5e",
+       "a5065b015b964efd"
+      ],
+      [
+       "e5e5611df8444ddc"
+      ],
+      [
+       "98a555e5d67cfbe7",
+       "b53729bb1d1d5416"
+      ],
+      [
+       "7c85b3858f9f8559",
+       "b666e4945b7b2d09"
+      ],
+      [
+       "fc1892c83d24d61c",
+       "32e9fd7f42eed5ed"
+      ],
+      [
+       "ad614b1587e4f67e",
+       "57f4441134d44256"
+      ],
+      [
+       "2cf721c9736da02a",
+       "1fa133a20a67ab4b"
+      ],
+      [
+       "12991ad8bf4b8278"
+      ],
+      [
+       "a8aa097e8acc7cd7",
+       "45bb78051068bf54"
+      ],
+      [
+       "c5b38c5de434ce74",
+       "537a57b3c4e04ecb"
+      ],
+      [
+       "e633d6f636e0663b",
+       "c151dcce309c7a1f"
+      ],
+      [
+       "bd0eafa895e1dd38",
+       "5c84f6b4afbdc8a2"
+      ],
+      [
+       "69f69d80c5f3d0ac",
+       "d92b22908f530ac2"
+      ]
+     ],
+     "tasks": [
+      [
+       "373fd59dd6982be3"
+      ],
+      [
+       "85d8981e37e70d3f",
+       "837a0d239253164b"
+      ],
+      [
+       "c2507bca46b59bc5"
+      ],
+      [
+       "b664954fb2d9add6",
+       "c5718cf2b9096059"
+      ],
+      [
+       "3ff485caa62ce40e",
+       "e60d0980e9498560"
+      ],
+      [
+       "be4d3c41a1110d61",
+       "e28c958e90a2bb40"
+      ],
+      [
+       "58859583bbbda8d6",
+       "4df9bad36fe7615e"
+      ],
+      [
+       "a1e762f301e0d951",
+       "42c3bdc06a4d03da"
+      ],
+      [
+       "c327c2bfb7f49bce"
+      ],
+      [
+       "614fbaeaae20fa15",
+       "43be2fae635bf6ee"
+      ],
+      [
+       "72e8424363a47a6e",
+       "77fbf58d2d7ed452"
+      ],
+      [
+       "d3536d94ffb0205a",
+       "24403b00399d6866"
+      ],
+      [
+       "38a37145fec6a2eb",
+       "36a4f80d321664ba"
+      ],
+      [
+       "87aa1d229b44a62f",
+       "39844903ddb2df80"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:68fda012eb27e84d"
+       ]
+      ],
+      [
+       [
+        "tk:1a30274b0eafa898"
+       ],
+       [
+        "tk:a86851d39c018ed1"
+       ]
+      ],
+      [
+       [
+        "tk:902dea97895db69a"
+       ]
+      ],
+      [
+       [
+        "tk:00c10511fa875805"
+       ],
+       [
+        "tk:68329da778371d6c"
+       ]
+      ],
+      [
+       [
+        "tk:52216704ab47610c"
+       ],
+       [
+        "tk:c7607f9fad9745a1"
+       ]
+      ],
+      [
+       [
+        "tk:c9cf6fd7863dbd40"
+       ],
+       [
+        "tk:204781e39cf4d872"
+       ]
+      ],
+      [
+       [
+        "tk:71015b1719cbbb65"
+       ],
+       [
+        "tk:c6140b82644f7192"
+       ]
+      ],
+      [
+       [
+        "tk:9ae6e968ee782648"
+       ],
+       [
+        "tk:5b3749ba2d803379"
+       ]
+      ],
+      [
+       [
+        "tk:679c171560eed85d"
+       ]
+      ],
+      [
+       [
+        "tk:131314df767dc5c0"
+       ],
+       [
+        "tk:2c551a6b4777ce89"
+       ]
+      ],
+      [
+       [
+        "tk:75ffd139e310caf7"
+       ],
+       [
+        "tk:aa0030dc896eb1fb"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:060163fbaf9253e5"
+       ],
+       [
+        "tk:b09cd78fad74b2f6"
+       ]
+      ],
+      [
+       [
+        "wa:cb33bda4f6cb3292",
+        "tk:823a2a0a78203d23"
+       ],
+       [
+        "tk:68d9ce6d42f93f40"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? w ? w ?"
+      ],
+      [
+       "w w w + w w w ? ? ? ·r2",
+       "w w w + w w w ? ? ? ·r1"
+      ],
+      [
+       "w w w − w w w ? ? ? ·r2"
+      ],
+      [
+       "·kikka",
+       "·yhdeksän"
+      ],
+      [
+       "·yli",
+       "·tasan"
+      ],
+      [
+       "·ero",
+       "·lue"
+      ],
+      [
+       "·lisää",
+       "·vähennä"
+      ],
+      [
+       "·kolme",
+       "·kaksi"
+      ],
+      [
+       "w w w w ·top"
+      ],
+      [
+       "·suurin",
+       "·kymmenys"
+      ],
+      [
+       "·muunna",
+       "·pisin"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "·arvo",
+       "·osat"
+      ],
+      [
+       "·puuttuu",
+       "·perille"
+      ]
+     ],
+     "sizes": [
+      [
+       817
+      ],
+      [
+       8,
+       7
+      ],
+      [
+       9
+      ],
+      [
+       70,
+       63
+      ],
+      [
+       30,
+       0
+      ],
+      [
+       60,
+       30
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       820,
+       340
+      ],
+      [
+       6
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       108,
+       0
+      ],
+      [
+       24,
+       16
+      ],
+      [
+       871,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "199d11951d2f712a"
+      ],
+      [
+       "ad83ab9652f98be6",
+       "0e76bf941710d99c"
+      ],
+      [
+       "6de10a538e2d6a90"
+      ],
+      [
+       "ef6c2beae7f1c480",
+       "cee43eef2bb12d07"
+      ],
+      [
+       "bef0145195ee7b0d",
+       "1e3c33b3dfdcf2a7"
+      ],
+      [
+       "14f3e505a5984d60",
+       "72609dcf41ec4a8c"
+      ],
+      [
+       "b230c74bc9b758c2",
+       "2efa071e46fed79b"
+      ],
+      [
+       "521a61cd863886eb",
+       "7cf09967c724ae8a"
+      ],
+      [
+       "2763cc0dd652cb6f"
+      ],
+      [
+       "6912568c77c5f89f",
+       "bfa06c9d33d875a5"
+      ],
+      [
+       "12f0ade2be5fd748",
+       "493ffd857f3b3774"
+      ],
+      [
+       "5e71c46daa0c5d12",
+       "1f1ab2f39918ac75"
+      ],
+      [
+       "6ea8b7d2ddfe5380",
+       "6bc1c03421fd3636"
+      ],
+      [
+       "38ee2fee27bea52c",
+       "89ef25f5e3c3a340"
+      ]
+     ],
+     "tasks": [
+      [
+       "fdef0179d8b70d32"
+      ],
+      [
+       "ed3e766a042fb735",
+       "ffe890eb436a6cc1"
+      ],
+      [
+       "d1940b9ac73d442c"
+      ],
+      [
+       "3e7c11f9fb31a247",
+       "5969b7071bf62ce5"
+      ],
+      [
+       "3ad0670af331a168",
+       "feaad7d5be82ae12"
+      ],
+      [
+       "613bcd1419a107cb",
+       "3fd6d309f1d23ee1"
+      ],
+      [
+       "2b24a8614501b936",
+       "10bae9592e1c5734"
+      ],
+      [
+       "6f8698e5bba08f46",
+       "84aee74b27bcd905"
+      ],
+      [
+       "9e4d68bd3631cd41"
+      ],
+      [
+       "089bd85f5ad54f72",
+       "136e11b41aba2ba2"
+      ],
+      [
+       "4062a44db2845b7f",
+       "dd5e6079eed6cf1b"
+      ],
+      [
+       "648c8c3395f8539c",
+       "8c92cb035668d61e"
+      ],
+      [
+       "280a7304972ca920",
+       "811c41282dbb01a7"
+      ],
+      [
+       "224048775376fa2d",
+       "018fc0b13ab51cdc"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:081a364c3dca0c38"
+       ]
+      ],
+      [
+       [
+        "tk:1aa8cb2b6472b734"
+       ],
+       [
+        "tk:b0c1cdbed10040d2"
+       ]
+      ],
+      [
+       [
+        "tk:1f2367510a6bd30b"
+       ]
+      ],
+      [
+       [
+        "tk:b7ff941fe52a972f"
+       ],
+       [
+        "tk:b63775aaae8bc45e"
+       ]
+      ],
+      [
+       [
+        "tk:8c90cf857c85b322"
+       ],
+       [
+        "tk:020b9e76b4410b0c"
+       ]
+      ],
+      [
+       [
+        "tk:b0760493f88ae7e3"
+       ],
+       [
+        "tk:a511ec40108bf308"
+       ]
+      ],
+      [
+       [
+        "tk:ff874d331029ba45"
+       ],
+       [
+        "tk:4ad12bc0d2c30ca8"
+       ]
+      ],
+      [
+       [
+        "tk:75d8caf3ed821bc4"
+       ],
+       [
+        "tk:d35021189bdf0cb3"
+       ]
+      ],
+      [
+       [
+        "tk:27096186af5e9b41"
+       ]
+      ],
+      [
+       [
+        "tk:9e66c1deba0ea5e7"
+       ],
+       [
+        "tk:7a7b92d38efc8269"
+       ]
+      ],
+      [
+       [
+        "tk:ae5a7f74a96b304b"
+       ],
+       [
+        "tk:a5fe9a7236f269e2"
+       ]
+      ],
+      [
+       [],
+       []
+      ],
+      [
+       [
+        "tk:ffc8cea21c0869ff"
+       ],
+       [
+        "tk:4a30e8a8b6439469"
+       ]
+      ],
+      [
+       [
+        "wa:2dee9e92cc03a7f3",
+        "tk:1dc8d7714582b5f2"
+       ],
+       [
+        "tk:2e03ba0e6103a090"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       null
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? w ? w ?"
+      ],
+      [
+       "w w w + w w w ? ? ? ·r2",
+       "w w w + w w w ? ? ? ·r1"
+      ],
+      [
+       "w w w − w w w ? ? ? ·r2"
+      ],
+      [
+       "·kikka",
+       "·yhdeksän"
+      ],
+      [
+       "·yli",
+       "·tasan"
+      ],
+      [
+       "·ero",
+       "·lue"
+      ],
+      [
+       "·lisää",
+       "·vähennä"
+      ],
+      [
+       "·kolme",
+       "·kaksi"
+      ],
+      [
+       "w w w w ·top"
+      ],
+      [
+       "·suurin",
+       "·kymmenys"
+      ],
+      [
+       "·muunna",
+       "·pisin"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "·arvo",
+       "·osat"
+      ],
+      [
+       "·puuttuu",
+       "·perille"
+      ]
+     ],
+     "sizes": [
+      [
+       900
+      ],
+      [
+       9,
+       7
+      ],
+      [
+       9
+      ],
+      [
+       60,
+       54
+      ],
+      [
+       29,
+       0
+      ],
+      [
+       60,
+       30
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       680,
+       365
+      ],
+      [
+       4
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       90,
+       0
+      ],
+      [
+       22,
+       14
+      ],
+      [
+       946,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi3-ma-luvut-0-1000-pyoristaminen",
+     "unitSlug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+     "lesson": 2,
+     "key": "3:represent-numbers-to-1000",
+     "title": "Lue, kirjoita ja näytä lukuja tuhanteen asti",
+     "type": "G3-283",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi3-ma-yhteenlasku-allekkain",
+     "unitSlug": "yhteenlasku-allekkain-3-luokka",
+     "lesson": 2,
+     "key": "3:column-regrouping",
+     "title": "Muistinumero",
+     "type": "G3-359",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi3-ma-vahennyslasku-allekkain",
+     "unitSlug": "vahennyslasku-allekkain-3-luokka",
+     "lesson": 2,
+     "key": "3:column-regrouping#lainaaminen",
+     "title": "Lainaaminen",
+     "type": "G3-360",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi3-ma-kertotaulut-6-9",
+     "unitSlug": "kertotaulut-6-9-3-luokka",
+     "lesson": 2,
+     "key": "3:times-tables#seitseman-kertotaulu",
+     "title": "Seitsemän kertotaulu",
+     "type": "G3-403",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi3-ma-jakolasku",
+     "unitSlug": "jakolasku-ja-jakojaannos-3-luokka",
+     "lesson": 2,
+     "key": "3:mult-div-relationship#kerto-ja-jakolaskuperheet",
+     "title": "Kerto- ja jakolaskuperheet",
+     "type": "G3-369",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi3-ma-tilastot-ja-todennakoisyys",
+     "unitSlug": "taulukot-diagrammit-ja-todennakoisyys-3-luokka",
+     "lesson": 3,
+     "key": "3:two-way-table",
+     "title": "Lue ja täydennä taulukko",
+     "type": "G3-183",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fi3-ma-aika-ja-lampotila",
+     "unitSlug": "aika-ja-lampotila-3-luokka",
+     "lesson": 1,
+     "key": "3:time-to-minute",
+     "title": "Kello minuutin tarkkuudella",
+     "type": "G3-354",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "61e2bfa709601dc0"
+      ],
+      [
+       "ed815c1464f446df",
+       "11373ce7d30aadc6"
+      ],
+      [
+       "55d41e6689f96135",
+       "b0ff73cdf7ca4e68"
+      ],
+      [
+       "376676d10dceb223",
+       "c7cb865ef376fdf4"
+      ],
+      [
+       "54aa475ee1a54e03",
+       "e15d4870d353744a"
+      ],
+      [
+       "f9bc7579b59ed665",
+       "569636cb74f1f24b"
+      ],
+      [
+       "32bba1246187b99d",
+       "2d7dacfad0b1236b"
+      ]
+     ],
+     "tasks": [
+      [
+       "3cf649571a4dc6c9"
+      ],
+      [
+       "9fffe67a12e9612b",
+       "7bd17e2d368eac7e"
+      ],
+      [
+       "f974c1f8889f448b",
+       "e70eb81b68c6fb9b"
+      ],
+      [
+       "756c70cf021635c7",
+       "323047db41884885"
+      ],
+      [
+       "007074b2d1fc247b",
+       "019832d0ea055b83"
+      ],
+      [
+       "9dce8cc43c374abb",
+       "2d3b92967af84fff"
+      ],
+      [
+       "faf7b00b25b57733",
+       "16f1ccf45f16d181"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:a2e275d4ebcdb468"
+       ]
+      ],
+      [
+       [
+        "tk:b5a05c595dfb71d3"
+       ],
+       [
+        "tk:674a498a1e072b45"
+       ]
+      ],
+      [
+       [
+        "tk:a81c5f7b369bbb55"
+       ],
+       [
+        "tk:12caf0a9f0e3d14c"
+       ]
+      ],
+      [
+       [
+        "tk:70397c0248d12818"
+       ],
+       [
+        "tk:33e698c489a5d5c3"
+       ]
+      ],
+      [
+       [
+        "tk:f995ef1091a74609"
+       ],
+       [
+        "tk:e00108e13bbeea0d"
+       ]
+      ],
+      [
+       [
+        "tk:88e5e63cd368c4de"
+       ],
+       [
+        "tk:4f5c8c97502de1a4"
+       ]
+      ],
+      [
+       [
+        "tk:d81ced177b0bd06b"
+       ],
+       [
+        "tk:e8719375bea470a8"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·osat"
+      ],
+      [
+       "·kaksi muistia",
+       "·muisti"
+      ],
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "·puuttuva",
+       "·seitsemän"
+      ],
+      [
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?",
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?"
+      ],
+      [
+       "·lue",
+       "·puuttuu"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       680
+      ],
+      [
+       132,
+       85
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       56,
+       35
+      ],
+      [
+       32,
+       16
+      ],
+      [
+       25,
+       21
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "af96a6fd0d62ebd0"
+      ],
+      [
+       "f23fd78f83eeac45",
+       "6f9898b512d42c5d"
+      ],
+      [
+       "96396766b6908d59",
+       "c4133d2604eef1d1"
+      ],
+      [
+       "e9e40759e9114d1b",
+       "4142c91a8ac44e04"
+      ],
+      [
+       "052d6a886cad0a44",
+       "1e24a3be768fb736"
+      ],
+      [
+       "b7ad39d2474e44df",
+       "cf66e44a9eab7f00"
+      ],
+      [
+       "17438c06b1d54c9c",
+       "3c2d4ce68614a023"
+      ]
+     ],
+     "tasks": [
+      [
+       "61a3b11196104c38"
+      ],
+      [
+       "521f8ce74cf049f7",
+       "8c67a356245fa717"
+      ],
+      [
+       "31ba8fd08a159dc5",
+       "c1a06d3ca980f360"
+      ],
+      [
+       "c3a0f456e90684c3",
+       "431c64ceed6d8698"
+      ],
+      [
+       "930b492495e39105",
+       "b9bcc13a359188e5"
+      ],
+      [
+       "b78c4a619f9356e4",
+       "a18217263800f5b5"
+      ],
+      [
+       "5b09b1951254abde",
+       "e1821b2dfeaadf2c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "tk:8377e89fa1630b77"
+       ]
+      ],
+      [
+       [
+        "tk:4eb809c6b9d9cad8"
+       ],
+       [
+        "tk:2ac423db8da9a54f"
+       ]
+      ],
+      [
+       [
+        "tk:56da88257ec6478d"
+       ],
+       [
+        "tk:e4b065926040974f"
+       ]
+      ],
+      [
+       [
+        "tk:a215b8731c3637ba"
+       ],
+       [
+        "tk:ea47b3832fb0c8e8"
+       ]
+      ],
+      [
+       [
+        "tk:7acbf1e267b10ffb"
+       ],
+       [
+        "tk:4c18417fd24b0fd7"
+       ]
+      ],
+      [
+       [
+        "tk:830d047f31970415"
+       ],
+       [
+        "tk:6d0575746cd24fcc"
+       ]
+      ],
+      [
+       [
+        "tk:060469fe406bd79c"
+       ],
+       [
+        "tk:5beae4c33227b4e8"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·osat"
+      ],
+      [
+       "·kaksi muistia",
+       "·muisti"
+      ],
+      [
+       "w w − w w",
+       "w w − w w"
+      ],
+      [
+       "·puuttuva",
+       "·seitsemän"
+      ],
+      [
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?",
+       "w w w w · w = ? w · w = ? w : w = ? w : w = ?"
+      ],
+      [
+       "·lue",
+       "·puuttuu"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       740
+      ],
+      [
+       124,
+       83
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       63,
+       28
+      ],
+      [
+       30,
+       15
+      ],
+      [
+       29,
+       21
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartoitus-matematiikka-3-luokka",
+   "plan": "plan-3-math",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "fi2-ma-kertaus-ja-luvut-0-100",
+     "unitSlug": "kertaus-ja-luvut-0-100-2-luokka",
+     "lesson": 4,
+     "key": "2:bundle-ten-ones",
+     "title": "Niputa kymmeniksi",
+     "type": "G1-560",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "fi2-ma-paassalasku-0-100",
+     "unitSlug": "yhteen-ja-vahennyslasku-0-100-2-luokka",
+     "lesson": 3,
+     "key": "1:mental-math-to-100#yhteenlasku-seuraavan-kymmenen-yli",
+     "title": "Yhteenlasku seuraavan kymmenen yli",
+     "type": "G1-557",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "fi2-ma-sanalliset-tehtavat",
+     "unitSlug": "sanalliset-tehtavat-0-100-2-luokka",
+     "lesson": 3,
+     "key": "2:two-step-word-problems#kaksi-vaihetta",
+     "title": "Kaksi vaihetta",
+     "type": "G2-511",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "fi2-ma-kertolasku-alkaa",
+     "unitSlug": "kertolasku-kertotaulut-2-5-ja-10-2-luokka",
+     "lesson": 5,
+     "key": "3:times-tables#kymmenen-ja-viiden-kertotaulu",
+     "title": "Kymmenen ja viiden kertotaulu",
+     "type": "G3-366",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "fi2-ma-taulukot-ja-diagrammit",
+     "unitSlug": "taulukot-ja-pylvasdiagrammit-2-luokka",
+     "lesson": 3,
+     "key": "2:what-the-graph-tells",
+     "title": "Oma kysely: mitä diagrammi kertoo?",
+     "type": "G2-971",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "fi2-ma-kertotaulut-3-ja-4",
+     "unitSlug": "kertotaulut-3-ja-4-seka-1-5-ja-10-2-luokka",
+     "lesson": 5,
+     "key": "2:tables-1-to-5-and-10-mixed",
+     "title": "Kertotaulut 1–5 ja 10 sekaisin",
+     "type": "G2-145",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "fi2-ma-jakolasku",
+     "unitSlug": "jakolasku-jaa-tasan-ja-tee-ryhmia-2-luokka",
+     "lesson": 4,
+     "key": "3:muldiv-word-problems#sanallisia-jakolaskuja",
+     "title": "Sanallisia jakolaskuja",
+     "type": "G3-372",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "fi2-ma-kello-ja-aika",
+     "unitSlug": "kello-ja-ajan-kuluminen-2-luokka",
+     "lesson": 2,
+     "key": "2:time-5-min-quarter",
+     "title": "Varttia vaille, vartti yli ja muut ajat",
+     "type": "G2-250",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0faa8f6ac30cc4b1"
+      ],
+      [
+       "83f78d763b68ff64"
+      ],
+      [
+       "be36e3d28576df9a"
+      ],
+      [
+       "d998ec81d5a62871"
+      ],
+      [
+       "7bc1e3e6d557eee3",
+       "de01e5a0dd415475"
+      ],
+      [
+       "76ba9879e16964ab",
+       "210d1fc5e6a0508b"
+      ],
+      [
+       "79e07d7a2e886ed9",
+       "6b1c468410fa0d65"
+      ],
+      [
+       "c52a1f62f8ba98c2"
+      ]
+     ],
+     "tasks": [
+      [
+       "b7777f7608b20520"
+      ],
+      [
+       "bdb7597fed304609"
+      ],
+      [
+       "b86835c052e14abd"
+      ],
+      [
+       "fe9ae9868fd20ef6"
+      ],
+      [
+       "1cf4e46bae994cb8",
+       "8c4e192383d779fc"
+      ],
+      [
+       "152ab2ccf55379fc",
+       "3447cb80641be3c5"
+      ],
+      [
+       "db54e069d787c757",
+       "5df1cefa1554623b"
+      ],
+      [
+       "206bc8e13aac6c8f"
+      ]
+     ],
+     "more": [
+      [
+       []
+      ],
+      [
+       [
+        "tk:207235c268edf232"
+       ]
+      ],
+      [
+       [
+        "tk:461f1b30e54d6f01"
+       ]
+      ],
+      [
+       [
+        "tk:3348d8f84458c7f6"
+       ]
+      ],
+      [
+       [
+        "tk:2eef603e31cc8584"
+       ],
+       [
+        "wa:3b5ac278a033e6c1",
+        "tk:6922e4efc913fceb",
+        "sa:2a9a9c965fae71d5"
+       ]
+      ],
+      [
+       [
+        "tk:2a8dafd90688485f"
+       ],
+       [
+        "tk:b37603c857857a7a"
+       ]
+      ],
+      [
+       [
+        "tk:0afeffe1a7b88e1b"
+       ],
+       [
+        "tk:b5e186a7ed3adc8c"
+       ]
+      ],
+      [
+       [
+        "tk:079a01282f575bae"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "? ?"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "·jaa"
+      ],
+      [
+       "w · w = ? ·0"
+      ],
+      [
+       "·lue",
+       "·kertoo"
+      ],
+      [
+       "·kerto",
+       "·puuttuu"
+      ],
+      [
+       "·tasan",
+       "·ryhmiin"
+      ],
+      [
+       "w w w w w w w w w w w w w.w w.w w.w"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       80
+      ],
+      [
+       27
+      ],
+      [
+       50
+      ],
+      [
+       6,
+       0
+      ],
+      [
+       27,
+       24
+      ],
+      [
+       16,
+       15
+      ],
+      [
+       30
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "574cd0961994a110"
+      ],
+      [
+       "cd837ef6f381c876"
+      ],
+      [
+       "d4431045274be65a"
+      ],
+      [
+       "2c22b3f8f0e075fc"
+      ],
+      [
+       "be2d3db1d5a2c185",
+       "dcee676a15deb110"
+      ],
+      [
+       "33190df781b7b5ff",
+       "b2f4618ceebcfae0"
+      ],
+      [
+       "ac9df52e3ed13301",
+       "7b576feab24d0e60"
+      ],
+      [
+       "c920c15096f4e00f"
+      ]
+     ],
+     "tasks": [
+      [
+       "f6b26ead24fa34b3"
+      ],
+      [
+       "307f41ac236a78d5"
+      ],
+      [
+       "85f2de55fb6425ab"
+      ],
+      [
+       "4c206ada7ae4b2b2"
+      ],
+      [
+       "596f04d55c4be4fd",
+       "c12b041fc9de2210"
+      ],
+      [
+       "4b43b6457c7b48ce",
+       "d9278374b3659df0"
+      ],
+      [
+       "a69766dfe56e57f2",
+       "26e6a4247841caa2"
+      ],
+      [
+       "ed293c92d3e590c1"
+      ]
+     ],
+     "more": [
+      [
+       []
+      ],
+      [
+       [
+        "tk:a17a824ae2e151f1"
+       ]
+      ],
+      [
+       [
+        "tk:3f84df5469a45c9f"
+       ]
+      ],
+      [
+       [
+        "tk:571c78fe283a3531"
+       ]
+      ],
+      [
+       [
+        "tk:a4259f17f8341f84"
+       ],
+       [
+        "wa:59a73f0e1d904423",
+        "tk:b4fae52d1e5fbe50",
+        "sa:43f9beca3d385bb4"
+       ]
+      ],
+      [
+       [
+        "tk:1dcb699ee1553d50"
+       ],
+       [
+        "tk:7a6c73d2d8ee3836"
+       ]
+      ],
+      [
+       [
+        "tk:620db5554337a05b"
+       ],
+       [
+        "tk:ebb965b6986919fe"
+       ]
+      ],
+      [
+       [
+        "tk:b4cd685315af66b0"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "? ?"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "·jaa"
+      ],
+      [
+       "w · w = ? ·0"
+      ],
+      [
+       "·lue",
+       "·kertoo"
+      ],
+      [
+       "·kerto",
+       "·puuttuu"
+      ],
+      [
+       "·tasan",
+       "·ryhmiin"
+      ],
+      [
+       "w w w w w w w w w w w w w.w w.w w.w"
+      ]
+     ],
+     "sizes": [
+      [
+       5
+      ],
+      [
+       80
+      ],
+      [
+       22
+      ],
+      [
+       40
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       32,
+       24
+      ],
+      [
+       15,
+       14
+      ],
+      [
+       30
+      ]
+     ]
+    }
+   }
   }
  ]
 }

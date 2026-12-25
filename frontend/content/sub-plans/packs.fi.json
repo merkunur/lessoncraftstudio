@@ -5452,7 +5452,7 @@
      "easy": "kertolaskun-alkeet-helppo-keittio-mv-g3312-2",
      "script": {
       "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
-      "first": "Piirrä taululle ruudukko, jossa on kaksi riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 10. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
       "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
      }
     },
@@ -6487,7 +6487,7 @@
      "easy": "kertolaskun-alkeet-helppo-lentavat-asiat-g3312-3",
      "script": {
       "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
-      "first": "Piirrä taululle ruudukko, jossa on kaksi riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 10. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
       "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
      }
     },
@@ -6521,6 +6521,3267 @@
       "say": "”Etsi turvallinen tie perille. Alareunassa näkyy, mitä pitää varoa. Jos sellainen on polulla, valitse toinen tie.”",
       "first": "Katsokaa yhdessä alareunan kieltomerkit ja etsikää ne kuvasta. Yksi oppilas kertoo, mikä polku on heti suljettu.",
       "stuck": "Oppilas vetää pienen viivan jokaisen vaarallisen polun poikki. Jäljelle jäävistä poluista reitti löytyy helpommin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-early",
+   "slug": "sijaistunti-matematiikka-3-luokka-syksy",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: syksy",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, syksy",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365",
+     "title": "5:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3365-2",
+     "hard": "kertotaulut-vaikea-g3365-9",
+     "easy": "kertotaulut-helppo-g3365-5",
+     "script": {
+      "say": "”Tänään on viiden kertotaulu. Laske kertolaskut ja kirjoita luvut, jotka puuttuvat. Vastaus päättyy aina nollaan tai viiteen.”",
+      "first": "Laskekaa kellotaululta viiden välein ykkösestä kymmeneen: 5, 10, 15 ja niin edelleen. ”Mikä luku on kuuden kohdalla? Siis kuusi kertaa viisi on kolmekymmentä.”",
+      "stuck": "Oppilas ottaa avuksi laskun, jonka osaa. 10 · 5 on viisikymmentä, joten 9 · 5 on viisi vähemmän."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "title": "Päässälaskut 100:aan asti",
+     "instruction": "Laske jokainen tehtävä päässäsi. Ajattele kymmeniä ja ykkösiä. Kirjoita vastaus laatikkoon.",
+     "core": "paassalaskut-g1446-4",
+     "hard": "paassalaskut-vaikea-g1446-14",
+     "easy": "paassalaskut-helppo-g1446-9",
+     "script": {
+      "say": "”Arkilla on kaikenlaisia laskuja sataan asti. Mieti jokaisessa, kumpi muuttuu: kymmenet, ykköset vai molemmat. Laske sitten päässä.”",
+      "first": "Kirjoita taululle 47 + 6. ”Montako puuttuu viidestäkymmenestä? Kolme. Sitten vielä kolme.” Pyydä toista laskutapaa joltakulta, joka ajatteli toisin.",
+      "stuck": "Anna satataulu. Kymmenet ovat hyppyjä alas tai ylös, ykköset askelia oikealle tai vasemmalle."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249",
+     "title": "Paljonko kello on?",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g2249-3",
+     "hard": "kellonajat-vaikea-g2249-9",
+     "easy": "kellonajat-helppo-g2249-4",
+     "script": {
+      "say": "”Lue ensin lyhyt viisari: mikä tunti on menossa? Lue sitten pitkä viisari viiden minuutin hypyin. Ympyröi oikea aika.”",
+      "first": "Laskekaa kellotaulun ympäri viiden minuutin hypyin viiteenkymmeneenviiteen. Kerro, että kello 7.45 on varttia vaille kahdeksan.",
+      "stuck": "Oppilas kirjoittaa minuutit kellon ulkopuolelle: ykkösen kohdalle 5, kakkosen kohdalle 10 ja niin edelleen. Lyhyestä viisarista hän ottaa luvun, jonka viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?",
+     "instruction": "Seuraa jokaista narua eläimeltä sen leijalle tai ilmapallolle. Kirjoita eläimen numero sen yläpuolella olevaan ruutuun.",
+     "core": "labyrinttitehtavat-g1423-5",
+     "hard": "labyrinttitehtavat-vaikea-g1423-9",
+     "easy": "labyrinttitehtavat-helppo-g1423-3",
+     "script": {
+      "say": "”Narut ovat menneet ristiin. Seuraa jokaista narua eläimestä ylös asti ja kirjoita eläimen numero ruutuun.”",
+      "first": "Näytä arkilta yksi risteys. ”Naru jatkaa suoraan, se ei käänny risteyksessä.” Kulkekaa ensimmäinen naru yhdessä sormella ilmassa.",
+      "stuck": "Oppilas piirtää jokaisen narun päälle eri värillä. Silloin risteys ei sekoita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-middle",
+   "slug": "sijaistunti-matematiikka-3-luokka-talvi",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: talvi",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, talvi",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368",
+     "title": "4:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3368-3",
+     "hard": "kertotaulut-vaikea-g3368-7",
+     "easy": "kertotaulut-helppo-g3368-5",
+     "script": {
+      "say": "”Arkilla on neljän kertotaulu. Jos et muista vastausta, tuplaa kaksi kertaa: ensin kaksi kertaa luku, sitten vielä se kahteen kertaan.”",
+      "first": "Kirjoita taululle 6 · 4. ”Kaksi kertaa kuusi on kaksitoista. Tuplataan se: kaksikymmentäneljä.” Ottakaa samalla tavalla 7 · 4.",
+      "stuck": "Oppilas laskee neljän välein sormilla: neljä, kahdeksan, kaksitoista. Jokainen sormi on yksi nelonen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380",
+     "title": "Jaa tasan: mitä jää yli?",
+     "instruction": "Jaa kasa laatikoihin yksi kerrallaan. Kirjoita, montako jokainen laatikko saa ja montako jää yli.",
+     "core": "jakojaannos-luokkahuone-g3380-2",
+     "hard": "jakojaannos-vaikea-keittiovalineet-g3380-2",
+     "easy": "jakojaannos-helppo-ammatit-g3380-3",
+     "script": {
+      "say": "”Jaa kuvat laatikoihin tasan: yksi kerrallaan jokaiseen, niin kauan kuin riittää kaikille. Kirjoita, montako yhteen laatikkoon tuli ja montako jäi yli.”",
+      "first": "Jaa yksitoista kynää kolmelle oppilaalle luokan edessä. ”Jokainen saa kolme, kaksi jää yli. Miksi niitä ei voi enää jakaa?” Kirjoita taululle 11 : 3 = 3, jää 2.",
+      "stuck": "Oppilas vetää kuvan yli ja piirtää laatikkoon pisteen. Kun kuvia on vähemmän kuin laatikoita, jakaminen loppuu."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388",
+     "title": "Pyöristäminen satojen tarkkuuteen",
+     "instruction": "Pyöristä jokainen luku lähimpään sataan ja kirjoita se ruutuun. Katso kymmenten numeroa.",
+     "core": "pyoristaminen-g3388-4",
+     "hard": "pyoristaminen-vaikea-g3388-13",
+     "easy": "pyoristaminen-helppo-g3388-8",
+     "script": {
+      "say": "”Tänään pyöristetään lähimpään sataan. Nyt katsotaan kymmenien numeroa, ei ykkösiä.”",
+      "first": "Kirjoita taululle 472 ja ympyröi seitsemän. ”Seitsemän kymmentä, siis ylöspäin: viisisataa.” Ottakaa vielä 438. Moni katsoo kahdeksaa, mutta ratkaiseva numero on kolme.",
+      "stuck": "Oppilas alleviivaa kymmenien numeron ja miettii vain sen. Sadat hän joko pitää ennallaan tai kasvattaa yhdellä. Loppuun tulee aina kaksi nollaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Peilikuva: etsi virheet",
+     "instruction": "Kuva 2 on peilikuva: ympyröi ne 4 asiaa tai tyhjää kohtaa, jotka ovat silti erilaisia, rastita ruutu jokaisesta ja tarkista taittamalla viivaa pitkin.",
+     "core": "etsi-viisi-virhetta-g1415-16",
+     "hard": "etsi-viisi-virhetta-vaikea-g1415-26",
+     "easy": "etsi-viisi-virhetta-helppo-g1415-8",
+     "script": {
+      "say": "”Toinen kuva on peilikuva: se, mikä on vasemmalla, on nyt oikealla. Neljä asiaa ei kuitenkaan täsmää. Ympyröi ne.”",
+      "first": "Nosta oikea kätesi ja pyydä oppilasta olemaan peilikuvasi. ”Kumpi käsi nousee?” Näytä sitten arkin keskiviiva, joka on peili.",
+      "stuck": "Oppilas mittaa sormillaan, kuinka kaukana asia on keskiviivasta, ja katsoo saman matkan toiselta puolelta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-late",
+   "slug": "sijaistunti-matematiikka-3-luokka-kevat",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kevät",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kevät",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "title": "Täytä kertotaulu",
+     "instruction": "Kerro rivin alussa oleva luku sarakkeen ylimmällä luvulla. Kirjoita tulo jokaiseen tyhjään ruutuun.",
+     "core": "kertotaulut-g3407-2",
+     "easy": "kertotaulut-helppo-g3407-7",
+     "script": {
+      "say": "”Taulukossa on koko kertotaulu, mutta osa vastauksista puuttuu. Katso rivin alussa oleva luku ja sarakkeen ylin luku, ja kerro ne keskenään.”",
+      "first": "Etsikää yhdessä yksi tyhjä ruutu. Vie toinen sormi riviä pitkin, toinen saraketta pitkin, kunnes ne kohtaavat. Kerro, että sama tulo löytyy usein kahdesta paikasta: 3 · 7 ja 7 · 3. Aloittakaa riveistä 2, 5 ja 10, ne ovat tutuimmat.",
+      "stuck": "Oppilas etsii samalta riviltä valmiin luvun ja jatkaa siitä. Jos rivillä 6 on jo 24, seuraava ruutu on kuusi enemmän."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337",
+     "title": "Suorakulmion piiri",
+     "instruction": "Laske ruutujen sivut jokaisen suorakulmion ympäri. Kirjoita piiri.",
+     "core": "geometria-g3337-4",
+     "hard": "geometria-vaikea-g3337-12",
+     "easy": "geometria-helppo-g3337-7",
+     "script": {
+      "say": "”Kulje suorakulmion ympäri reunaa pitkin ja laske matka yhteen. Se on suorakulmion piiri.”",
+      "first": "Kävele itse luokan reunaa pitkin ja laske askeleet ääneen, kunnes olet lähtöpaikassa. Piirrä taululle suorakulmio, jossa on kuusi ruutua yhdessä rivissä ja kaksi riviä, ja laskekaa ruutujen sivut: 6 + 2 + 6 + 2 = 16. Vastakkaiset sivut ovat yhtä pitkät.",
+      "stuck": "Oppilas merkitsee aloituskulmaan pisteen ja vetää kynällä jokaisen laskemansa sivun yli. Hän kirjoittaa joka sivun pituuden näkyviin ennen yhteenlaskua."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319",
+     "title": "Kumpi on suurempi?",
+     "instruction": "Katso molempia palkkeja. Ympyröi suurempi murtoluku.",
+     "core": "murtoluvut-g3319-4",
+     "hard": "murtoluvut-vaikea-g3319-12",
+     "easy": "murtoluvut-helppo-g3319-7",
+     "script": {
+      "say": "”Palkit ovat yhtä pitkiä. Katso, kummassa väritetty osa on pidempi, ja ympyröi suurempi murtoluku.”",
+      "first": "Taita yksi paperiarkki kahteen ja toinen kahdeksaan yhtä suureen osaan. ”Kummassa yksi osa on isompi?” Mitä useampaan osaan jaetaan, sitä pienempi yksi osa on. Katsokaa sitten ensimmäinen pari yhdessä.",
+      "stuck": "Oppilas laittaa kynän pystyyn ensimmäisen palkin väritetyn osan päähän ja vertaa sitä kohtaa toiseen palkkiin."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "title": "Iso kuvasudoku",
+     "instruction": "Jokaiseen riviin, sarakkeeseen ja laatikkoon tarvitaan kaikki kuusi kuvaa. Täytä tyhjät ruudut.",
+     "core": "looginen-paattely-huonekalut-mv-g3348-2",
+     "hard": "looginen-paattely-vaikea-ruumiinosat-g3348-3",
+     "easy": "looginen-paattely-helppo-urheilu-mv-g3348-2",
+     "script": {
+      "say": "”Joka rivillä, joka sarakkeessa ja joka laatikossa pitää olla kaikki kuusi kuvaa, kukin kerran. Päättele, mitä tyhjistä ruuduista puuttuu. Älä arvaa.”",
+      "first": "Etsikää yhdessä rivi tai sarake, jossa on vähiten tyhjiä. ”Mitkä kuvat ovat jo täällä? Mitkä puuttuvat?” Kuvat saa korvata kirjaimilla, niin piirtämiseen ei mene aikaa.",
+      "stuck": "Oppilas tarkistaa yhden ruudun kolmesta suunnasta: rivi, sarake, laatikko. Jos kaksi kuvaa sopii vielä, hän siirtyy toiseen ruutuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-1",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 1",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 1",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "title": "Päässälaskut 100:aan asti",
+     "instruction": "Laske jokainen tehtävä päässäsi. Ajattele kymmeniä ja ykkösiä. Kirjoita vastaus laatikkoon.",
+     "core": "paassalaskut-g1446-5",
+     "hard": "paassalaskut-vaikea-g1446-15",
+     "easy": "paassalaskut-helppo-g1446-10",
+     "script": {
+      "say": "”Arkilla on kaikenlaisia laskuja sataan asti. Mieti jokaisessa, kumpi muuttuu: kymmenet, ykköset vai molemmat. Laske sitten päässä.”",
+      "first": "Kirjoita taululle 47 + 6. ”Montako puuttuu viidestäkymmenestä? Kolme. Sitten vielä kolme.” Pyydä toista laskutapaa joltakulta, joka ajatteli toisin.",
+      "stuck": "Anna satataulu. Kymmenet ovat hyppyjä alas tai ylös, ykköset askelia oikealle tai vasemmalle."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G1-438",
+     "title": "Tyhjä lukusuora",
+     "instruction": "Piirrä hyppysi tyhjälle lukusuoralle. Kirjoita vastaus.",
+     "core": "lukusuora-g1438-4",
+     "hard": "lukusuora-vaikea-g1438-11",
+     "easy": "lukusuora-helppo-g1438-9",
+     "script": {
+      "say": "”Viivalla ei ole vielä yhtään lukua. Kirjoita siihen luku, josta aloitat, ja piirrä sitten omat hyppysi. Kirjoita lopuksi vastaus.”",
+      "first": "Laskekaa taululla 36 + 27: aloitusluku 36, kaksi kymmenen hyppyä ja vielä seitsemän. Kysy, kuka hyppäisi toisin. Eri hypyt ovat hyviä, kun ne vievät samaan lukuun.",
+      "stuck": "Oppilas hyppää kymmenen kerrallaan ja kirjoittaa luvun jokaisen hypyn jälkeen viivan alle. Ykköset hän hyppää viimeiseksi."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249",
+     "title": "Paljonko kello on?",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g2249-4",
+     "hard": "kellonajat-vaikea-g2249-10",
+     "easy": "kellonajat-helppo-g2249-5",
+     "script": {
+      "say": "”Lue ensin lyhyt viisari: mikä tunti on menossa? Lue sitten pitkä viisari viiden minuutin hypyin. Ympyröi oikea aika.”",
+      "first": "Laskekaa kellotaulun ympäri viiden minuutin hypyin viiteenkymmeneenviiteen. Kerro, että kello 7.45 on varttia vaille kahdeksan.",
+      "stuck": "Oppilas kirjoittaa minuutit kellon ulkopuolelle: ykkösen kohdalle 5, kakkosen kohdalle 10 ja niin edelleen. Lyhyestä viisarista hän ottaa luvun, jonka viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?",
+     "instruction": "Seuraa jokaista narua eläimeltä sen leijalle tai ilmapallolle. Kirjoita eläimen numero sen yläpuolella olevaan ruutuun.",
+     "core": "labyrinttitehtavat-g1423-6",
+     "hard": "labyrinttitehtavat-vaikea-g1423-10",
+     "easy": "labyrinttitehtavat-helppo-g1423-4",
+     "script": {
+      "say": "”Narut ovat menneet ristiin. Seuraa jokaista narua eläimestä ylös asti ja kirjoita eläimen numero ruutuun.”",
+      "first": "Näytä arkilta yksi risteys. ”Naru jatkaa suoraan, se ei käänny risteyksessä.” Kulkekaa ensimmäinen naru yhdessä sormella ilmassa.",
+      "stuck": "Oppilas piirtää jokaisen narun päälle eri värillä. Silloin risteys ei sekoita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-2",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 2",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 2",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207",
+     "title": "Laske kolmittain",
+     "instruction": "Laske kolmen välein. Kirjoita jokainen puuttuva luku.",
+     "core": "lukutaulu-ranta-mv-g2207-2",
+     "hard": "lukutaulu-vaikea-luonto-mv-g2207-4",
+     "easy": "lukutaulu-helppo-vihannekset-g2207-5",
+     "script": {
+      "say": "”Rivillä luvut kasvavat aina kolmella. Osa luvuista puuttuu. Kirjoita ne.”",
+      "first": "Laskekaa kolmen välein taputtaen: yksi, kaksi, KOLME, neljä, viisi, KUUSI. Sanokaa sitten vain joka kolmas luku. Arkin rivit eivät ala kolmesta, mutta hyppy on silti kolme.",
+      "stuck": "Oppilas lisää edelliseen lukuun kolme sormilla. Jos puuttuva luku on rivin alussa, hän kulkee taaksepäin ja ottaa kolme pois."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513",
+     "title": "Vähennyslasku lainaamalla: pura yksi kymppi",
+     "instruction": "Ensimmäinen luku on piirretty taulukkoon. Riittävätkö ykköset vähentämiseen? Merkitse kyllä tai ei. Jos eivät riitä, yliviivaa yksi viiva ja piirrä sen tilalle kymmenen pistettä. Yliviivaa se, mikä vähennetään, ja kirjoita, mitä jää jäljelle.",
+     "core": "paikka-arvo-g2513-3",
+     "hard": "paikka-arvo-vaikea-g2513-15",
+     "easy": "paikka-arvo-helppo-g2513-10",
+     "script": {
+      "say": "”Katso ensin ykkösiä. Riittävätkö ne? Rastita kyllä tai ei. Jos ne eivät riitä, vaihda yksi viiva kymmeneksi pisteeksi ja ota vasta sitten pois.”",
+      "first": "Piirrä taululle luku 42: neljä viivaa ja kaksi pistettä. Pitäisi ottaa pois 15. ”Voinko ottaa viisi pistettä? En, on vain kaksi.” Pyyhi yksi viiva, piirrä tilalle kymmenen pistettä ja ota sitten pois.",
+      "stuck": "Oppilas sanoo ääneen kaksi lukua: montako pistettä on ja montako pitää ottaa. Vasta sen jälkeen hän päättää, vaihdetaanko."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355",
+     "title": "12- ja 24-tuntinen aika",
+     "instruction": "Muunna jokainen aika toiseen muotoon. Ympyröi oikea vaihtoehto.",
+     "core": "kellonajat-g3355-4",
+     "hard": "kellonajat-vaikea-g3355-9",
+     "easy": "kellonajat-helppo-g3355-4",
+     "script": {
+      "say": "”Sama aika voidaan sanoa kahdella tavalla: kello kolme iltapäivällä on 15.00. Lue aika ja ympyröi toinen tapa sanoa se.”",
+      "first": "Kysy, mitä kello on, kun koulu päättyy. Kirjoittakaa se kahdella tavalla. Sopikaa sääntö: iltapäivällä ja illalla lisätään kaksitoista tuntia, aamulla ei lisätä mitään.",
+      "stuck": "Oppilas päättää ensin, onko aamu vai ilta. Jos luku on suurempi kuin 12, siitä vähennetään 12, ja aika on iltapäivää tai iltaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Peilikuva: etsi virheet",
+     "instruction": "Kuva 2 on peilikuva: ympyröi ne 4 asiaa tai tyhjää kohtaa, jotka ovat silti erilaisia, rastita ruutu jokaisesta ja tarkista taittamalla viivaa pitkin.",
+     "core": "etsi-viisi-virhetta-g1415-17",
+     "hard": "etsi-viisi-virhetta-vaikea-g1415-27",
+     "easy": "etsi-viisi-virhetta-helppo-g1415-9",
+     "script": {
+      "say": "”Toinen kuva on peilikuva: se, mikä on vasemmalla, on nyt oikealla. Neljä asiaa ei kuitenkaan täsmää. Ympyröi ne.”",
+      "first": "Nosta oikea kätesi ja pyydä oppilasta olemaan peilikuvasi. ”Kumpi käsi nousee?” Näytä sitten arkin keskiviiva, joka on peili.",
+      "stuck": "Oppilas mittaa sormillaan, kuinka kaukana asia on keskiviivasta, ja katsoo saman matkan toiselta puolelta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-3",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 3",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 3",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446",
+     "title": "Päässälaskut 100:aan asti",
+     "instruction": "Laske jokainen tehtävä päässäsi. Ajattele kymmeniä ja ykkösiä. Kirjoita vastaus laatikkoon.",
+     "core": "paassalaskut-g1446",
+     "hard": "paassalaskut-vaikea-g1446-11",
+     "easy": "paassalaskut-helppo-g1446-6",
+     "script": {
+      "say": "”Arkilla on kaikenlaisia laskuja sataan asti. Mieti jokaisessa, kumpi muuttuu: kymmenet, ykköset vai molemmat. Laske sitten päässä.”",
+      "first": "Kirjoita taululle 47 + 6. ”Montako puuttuu viidestäkymmenestä? Kolme. Sitten vielä kolme.” Pyydä toista laskutapaa joltakulta, joka ajatteli toisin.",
+      "stuck": "Anna satataulu. Kymmenet ovat hyppyjä alas tai ylös, ykköset askelia oikealle tai vasemmalle."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G1-438",
+     "title": "Tyhjä lukusuora",
+     "instruction": "Piirrä hyppysi tyhjälle lukusuoralle. Kirjoita vastaus.",
+     "core": "lukusuora-g1438-5",
+     "hard": "lukusuora-vaikea-g1438-12",
+     "easy": "lukusuora-helppo-g1438-10",
+     "script": {
+      "say": "”Viivalla ei ole vielä yhtään lukua. Kirjoita siihen luku, josta aloitat, ja piirrä sitten omat hyppysi. Kirjoita lopuksi vastaus.”",
+      "first": "Laskekaa taululla 36 + 27: aloitusluku 36, kaksi kymmenen hyppyä ja vielä seitsemän. Kysy, kuka hyppäisi toisin. Eri hypyt ovat hyviä, kun ne vievät samaan lukuun.",
+      "stuck": "Oppilas hyppää kymmenen kerrallaan ja kirjoittaa luvun jokaisen hypyn jälkeen viivan alle. Ykköset hän hyppää viimeiseksi."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-296",
+     "title": "Kalenterin lukeminen: neljä kysymystä",
+     "instruction": "Katso kuukautta. Vastaa neljään kysymykseen.",
+     "core": "kalenteri-g2296-4",
+     "hard": "kalenteri-vaikea-g2296-15",
+     "easy": "kalenteri-helppo-g2296-10",
+     "script": {
+      "say": "”Arkilla on yhden kuukauden kalenteri. Lue kysymys, etsi vastaus kalenterista ja kirjoita se.”",
+      "first": "Sanokaa viikonpäivät yhdessä ja näytä, että ma tarkoittaa maanantaita ja su sunnuntaita. Etsikää kalenterista yksi päivä ja kulkekaa siitä ylös viikonpäivän kohdalle.",
+      "stuck": "Oppilas laittaa viivaimen pystyyn sen viikonpäivän sarakkeen viereen, jota kysytään. Sarakkeessa on kaikki kuukauden samat päivät allekkain."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "title": "Iso kuvasudoku",
+     "instruction": "Jokaiseen riviin, sarakkeeseen ja laatikkoon tarvitaan kaikki kuusi kuvaa. Täytä tyhjät ruudut.",
+     "core": "looginen-paattely-muodot-g3348-3",
+     "hard": "looginen-paattely-vaikea-koti-ja-luonto-mv-g3348-4",
+     "easy": "looginen-paattely-helppo-huonekalut-g3348-3",
+     "script": {
+      "say": "”Joka rivillä, joka sarakkeessa ja joka laatikossa pitää olla kaikki kuusi kuvaa, kukin kerran. Päättele, mitä tyhjistä ruuduista puuttuu. Älä arvaa.”",
+      "first": "Etsikää yhdessä rivi tai sarake, jossa on vähiten tyhjiä. ”Mitkä kuvat ovat jo täällä? Mitkä puuttuvat?” Kuvat saa korvata kirjaimilla, niin piirtämiseen ei mene aikaa.",
+      "stuck": "Oppilas tarkistaa yhden ruudun kolmesta suunnasta: rivi, sarake, laatikko. Jos kaksi kuvaa sopii vielä, hän siirtyy toiseen ruutuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-4",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 4",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 4",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207",
+     "title": "Laske kolmittain",
+     "instruction": "Laske kolmen välein. Kirjoita jokainen puuttuva luku.",
+     "core": "lukutaulu-koti-ja-luonto-mv-g2207-6",
+     "hard": "lukutaulu-vaikea-lentavat-asiat-g2207",
+     "easy": "lukutaulu-helppo-elaintarhan-elaimet-mv-g2207-2",
+     "script": {
+      "say": "”Rivillä luvut kasvavat aina kolmella. Osa luvuista puuttuu. Kirjoita ne.”",
+      "first": "Laskekaa kolmen välein taputtaen: yksi, kaksi, KOLME, neljä, viisi, KUUSI. Sanokaa sitten vain joka kolmas luku. Arkin rivit eivät ala kolmesta, mutta hyppy on silti kolme.",
+      "stuck": "Oppilas lisää edelliseen lukuun kolme sormilla. Jos puuttuva luku on rivin alussa, hän kulkee taaksepäin ja ottaa kolme pois."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513",
+     "title": "Vähennyslasku lainaamalla: pura yksi kymppi",
+     "instruction": "Ensimmäinen luku on piirretty taulukkoon. Riittävätkö ykköset vähentämiseen? Merkitse kyllä tai ei. Jos eivät riitä, yliviivaa yksi viiva ja piirrä sen tilalle kymmenen pistettä. Yliviivaa se, mikä vähennetään, ja kirjoita, mitä jää jäljelle.",
+     "core": "paikka-arvo-g2513-4",
+     "hard": "paikka-arvo-vaikea-g2513-12",
+     "easy": "paikka-arvo-helppo-g2513-7",
+     "script": {
+      "say": "”Katso ensin ykkösiä. Riittävätkö ne? Rastita kyllä tai ei. Jos ne eivät riitä, vaihda yksi viiva kymmeneksi pisteeksi ja ota vasta sitten pois.”",
+      "first": "Piirrä taululle luku 42: neljä viivaa ja kaksi pistettä. Pitäisi ottaa pois 15. ”Voinko ottaa viisi pistettä? En, on vain kaksi.” Pyyhi yksi viiva, piirrä tilalle kymmenen pistettä ja ota sitten pois.",
+      "stuck": "Oppilas sanoo ääneen kaksi lukua: montako pistettä on ja montako pitää ottaa. Vasta sen jälkeen hän päättää, vaihdetaanko."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355",
+     "title": "12- ja 24-tuntinen aika",
+     "instruction": "Muunna jokainen aika toiseen muotoon. Ympyröi oikea vaihtoehto.",
+     "core": "kellonajat-g3355-5",
+     "hard": "kellonajat-vaikea-g3355-10",
+     "easy": "kellonajat-helppo-g3355-5",
+     "script": {
+      "say": "”Sama aika voidaan sanoa kahdella tavalla: kello kolme iltapäivällä on 15.00. Lue aika ja ympyröi toinen tapa sanoa se.”",
+      "first": "Kysy, mitä kello on, kun koulu päättyy. Kirjoittakaa se kahdella tavalla. Sopikaa sääntö: iltapäivällä ja illalla lisätään kaksitoista tuntia, aamulla ei lisätä mitään.",
+      "stuck": "Oppilas päättää ensin, onko aamu vai ilta. Jos luku on suurempi kuin 12, siitä vähennetään 12, ja aika on iltapäivää tai iltaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Auta muurahaista vadelman luo",
+     "instruction": "Auta muurahaista kulkemaan käytävissä alas ja ylös vadelman luo. Piirrä viiva tietä pitkin.",
+     "core": "labyrinttitehtavat-g1421",
+     "hard": "labyrinttitehtavat-vaikea-g1421-8",
+     "easy": "labyrinttitehtavat-helppo-g1421-2",
+     "script": {
+      "say": "”Tällä kertaa kuljetaan maan alla. Käytävät menevät ylös ja alas. Etsi reitti sormella ja piirrä se sitten.”",
+      "first": "Etsikää yhdessä lähtö ja maali. Sopikaa, että maan läpi ei voi mennä, vain käytäviä pitkin.",
+      "stuck": "Oppilas merkitsee umpikujan pienellä rastilla ja palaa edelliseen haaraan. Samaan käytävään ei tarvitse mennä toista kertaa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-5",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 5",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 5",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388",
+     "title": "Pyöristäminen satojen tarkkuuteen",
+     "instruction": "Pyöristä jokainen luku lähimpään sataan ja kirjoita se ruutuun. Katso kymmenten numeroa.",
+     "core": "pyoristaminen-g3388-5",
+     "hard": "pyoristaminen-vaikea-g3388-14",
+     "easy": "pyoristaminen-helppo-g3388-9",
+     "script": {
+      "say": "”Tänään pyöristetään lähimpään sataan. Nyt katsotaan kymmenien numeroa, ei ykkösiä.”",
+      "first": "Kirjoita taululle 472 ja ympyröi seitsemän. ”Seitsemän kymmentä, siis ylöspäin: viisisataa.” Ottakaa vielä 438. Moni katsoo kahdeksaa, mutta ratkaiseva numero on kolme.",
+      "stuck": "Oppilas alleviivaa kymmenien numeron ja miettii vain sen. Sadat hän joko pitää ennallaan tai kasvattaa yhdellä. Loppuun tulee aina kaksi nollaa."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "title": "Rivit ja sarakkeet",
+     "instruction": "Laske rivit ja sarakkeet. Täydennä kertolasku.",
+     "core": "kertolaskun-alkeet-aktiviteetit-g2211-57",
+     "hard": "kertolaskun-alkeet-vaikea-elaimet-g2211-108",
+     "easy": "kertolaskun-alkeet-helppo-elaimet-g2211-6",
+     "script": {
+      "say": "”Laske ensin, montako riviä on. Laske sitten, montako on yhdessä rivissä. Kirjoita tulo.”",
+      "first": "Piirrä taululle kolme riviä, joissa on neljä palloa. ”Rivejä on kolme, joka rivillä on neljä. Kolme kertaa neljä on kaksitoista.” Näytä kädellä, että rivi kulkee vaakasuoraan.",
+      "stuck": "Oppilas peittää kuvan paperilla ja paljastaa rivin kerrallaan. Joka rivin kohdalla hän sanoo, montako niitä on siihen mennessä."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-296",
+     "title": "Kalenterin lukeminen: neljä kysymystä",
+     "instruction": "Katso kuukautta. Vastaa neljään kysymykseen.",
+     "core": "kalenteri-g2296-5",
+     "hard": "kalenteri-vaikea-g2296-16",
+     "easy": "kalenteri-helppo-g2296-11",
+     "script": {
+      "say": "”Arkilla on yhden kuukauden kalenteri. Lue kysymys, etsi vastaus kalenterista ja kirjoita se.”",
+      "first": "Sanokaa viikonpäivät yhdessä ja näytä, että ma tarkoittaa maanantaita ja su sunnuntaita. Etsikää kalenterista yksi päivä ja kulkekaa siitä ylös viikonpäivän kohdalle.",
+      "stuck": "Oppilas laittaa viivaimen pystyyn sen viikonpäivän sarakkeen viereen, jota kysytään. Sarakkeessa on kaikki kuukauden samat päivät allekkain."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Etsi kymmenen virhettä: Metsässä",
+     "instruction": "Ympyröi 10 virhettä, 5 kummastakin kuvaparista, ja rastita parin alta yksi ruutu jokaisesta löytämästäsi virheestä.",
+     "core": "etsi-viisi-virhetta-g2388-5",
+     "hard": "etsi-viisi-virhetta-vaikea-g2388-8",
+     "easy": "etsi-viisi-virhetta-helppo-g2388-3",
+     "script": {
+      "say": "”Vertaa kuvaparin ylempää ja alempaa kuvaa. Kummassakin parissa on viisi virhettä. Ympyröi ne ja rastita ruutu jokaisesta.”",
+      "first": "Etsikää ensimmäinen virhe yhdessä. ”Mikä on muuttunut: määrä, koko, paikka vai jokin muu?” Sopikaa, että kuva käydään läpi vasemmalta oikealle ja ylhäältä alas.",
+      "stuck": "Oppilas peittää kuvista puolet paperilla ja vertaa vain sitä, mikä näkyy. Sitten hän siirtää paperia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-6",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 6",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 6",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä",
+     "instruction": "Vähennä kymmeniä päässälaskuna. Vain kymmenet muuttuvat. Kirjoita vastaus ruutuun.",
+     "core": "paassalaskut-g1558-5",
+     "hard": "paassalaskut-vaikea-g1558-13",
+     "easy": "paassalaskut-helppo-g1558-9",
+     "script": {
+      "say": "”Nyt vähennetään kokonaisia kymmeniä. Ykköset eivät muutu lainkaan. Laske päässä.”",
+      "first": "Pyydä neljä oppilasta näyttämään kaikki sormensa ja yksi näyttämään kolme sormea: 43. Kun kaksi kymmenen sormen oppilasta istuutuu, jää 23. Kirjoita lasku 43 − 20 taululle.",
+      "stuck": "Oppilas piirtää jokaisesta kymmenestä viivan ja jokaisesta ykkösestä pisteen. Viivoja hän pyyhkii pois, pisteet jäävät."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573",
+     "title": "Yhteenlasku kymmenylityksellä: piirrä kympit ja ykköset",
+     "instruction": "Piirrä molemmat luvut taulukkoon: viiva jokaisesta kympistä ja piste jokaisesta ykkösestä. Ympyröi kymmenen pistettä ja piirrä niiden tilalle uusi viiva. Kirjoita sitten kympit, ykköset ja summa.",
+     "core": "paikka-arvo-g1573-3",
+     "hard": "paikka-arvo-vaikea-g1573-15",
+     "easy": "paikka-arvo-helppo-g1573-10",
+     "script": {
+      "say": "”Viiva on kymmenen ja piste on yksi. Kun pisteitä on kymmenen, ne vaihdetaan yhdeksi viivaksi. Laske lopuksi viivat ja pisteet.”",
+      "first": "Piirrä taululle taulukko ja siihen 26 + 17: kaksi viivaa ja kuusi pistettä, yksi viiva ja seitsemän pistettä. Yksi oppilas ympyröi kymmenen pistettä ja piirtää niiden tilalle viivan. ”Montako kymmentä on nyt? Montako ykköstä jäi?”",
+      "stuck": "Oppilas piirtää pisteet viiden ryhmiin. Silloin kymmenen on helppo nähdä eikä mitään tarvitse laskea uudelleen."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355",
+     "title": "12- ja 24-tuntinen aika",
+     "instruction": "Muunna jokainen aika toiseen muotoon. Ympyröi oikea vaihtoehto.",
+     "core": "kellonajat-g3355-6",
+     "hard": "kellonajat-vaikea-g3355-11",
+     "easy": "kellonajat-helppo-g3355-6",
+     "script": {
+      "say": "”Sama aika voidaan sanoa kahdella tavalla: kello kolme iltapäivällä on 15.00. Lue aika ja ympyröi toinen tapa sanoa se.”",
+      "first": "Kysy, mitä kello on, kun koulu päättyy. Kirjoittakaa se kahdella tavalla. Sopikaa sääntö: iltapäivällä ja illalla lisätään kaksitoista tuntia, aamulla ei lisätä mitään.",
+      "stuck": "Oppilas päättää ensin, onko aamu vai ilta. Jos luku on suurempi kuin 12, siitä vähennetään 12, ja aika on iltapäivää tai iltaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Auta kastemato lehden luo",
+     "instruction": "Auta kastematoa kulkemaan käytävissä alas ja ylös lehden luo. Piirrä viiva tietä pitkin. Tehty palvelussa LessonCraftStudio.",
+     "core": "labyrinttitehtavat-g1421-5",
+     "hard": "labyrinttitehtavat-vaikea-g1421-9",
+     "easy": "labyrinttitehtavat-helppo-g1421-3",
+     "script": {
+      "say": "”Tällä kertaa kuljetaan maan alla. Käytävät menevät ylös ja alas. Etsi reitti sormella ja piirrä se sitten.”",
+      "first": "Etsikää yhdessä lähtö ja maali. Sopikaa, että maan läpi ei voi mennä, vain käytäviä pitkin.",
+      "stuck": "Oppilas merkitsee umpikujan pienellä rastilla ja palaa edelliseen haaraan. Samaan käytävään ei tarvitse mennä toista kertaa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-7",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 7",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 7",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388",
+     "title": "Pyöristäminen satojen tarkkuuteen",
+     "instruction": "Pyöristä jokainen luku lähimpään sataan ja kirjoita se ruutuun. Katso kymmenten numeroa.",
+     "core": "pyoristaminen-g3388-6",
+     "hard": "pyoristaminen-vaikea-g3388-15",
+     "easy": "pyoristaminen-helppo-g3388-10",
+     "script": {
+      "say": "”Tänään pyöristetään lähimpään sataan. Nyt katsotaan kymmenien numeroa, ei ykkösiä.”",
+      "first": "Kirjoita taululle 472 ja ympyröi seitsemän. ”Seitsemän kymmentä, siis ylöspäin: viisisataa.” Ottakaa vielä 438. Moni katsoo kahdeksaa, mutta ratkaiseva numero on kolme.",
+      "stuck": "Oppilas alleviivaa kymmenien numeron ja miettii vain sen. Sadat hän joko pitää ennallaan tai kasvattaa yhdellä. Loppuun tulee aina kaksi nollaa."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359",
+     "title": "Yhteenlasku kymmenylityksellä",
+     "instruction": "Laske yhteen allekkain. Merkitse muistinumero, kun kymmenen ylittyy.",
+     "core": "allekkain-laskeminen-g3359-4",
+     "hard": "allekkain-laskeminen-vaikea-g3359-13",
+     "easy": "allekkain-laskeminen-helppo-g3359-8",
+     "script": {
+      "say": "”Laske allekkain. Aloita ykkösistä. Jos summa on kymmenen tai enemmän, kirjoita ykköset alas ja muistinumero kymmenten ylle.”",
+      "first": "Laske taululla 48 + 35 niin, että luokka sanoo jokaisen vaiheen: kahdeksan ja viisi on kolmetoista, kolme alas, yksi muistiin, neljä ja kolme ja yksi on kahdeksan. Muistinumeroa ei tarvita ykkösistä joka laskussa. Silloin ruutu jää tyhjäksi. Jos kymmenistä tulee kymmenen tai enemmän, sata kirjoitetaan vastaukseen kymmenten eteen: laskekaa yhdessä 64 + 52 = 116.",
+      "stuck": "Oppilas peittää paperilla kaiken muun paitsi ykköset. Kun ne on laskettu, hän siirtää paperia yhden sarakkeen vasemmalle."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Joka kuva on kaksi",
+     "instruction": "Joka kuva tarkoittaa 2:ta! Kirjoita jokaisen rivin todellinen määrä.",
+     "core": "kaaviot-lemmikit-g2238-2",
+     "hard": "kaaviot-vaikea-lemmikit-g2238-5",
+     "easy": "kaaviot-helppo-elaintarhan-elaimet-g2238-4",
+     "script": {
+      "say": "”Huomaa: yksi kuva ei tarkoita yhtä vaan kahta! Laske rivin kuvat kahden välein ja kirjoita, montako niitä oikeasti on.”",
+      "first": "Piirrä taululle kolme tähteä ja kirjoita: tähti = 2. ”Montako tähdet tarkoittavat yhteensä?” Laskekaa osoittaen: kaksi, neljä, kuusi. Näytä arkilta, että rivin alussa kehyksessä oleva kuva on vain rivin nimi: sitä ei lasketa.",
+      "stuck": "Oppilas kirjoittaa jokaisen kuvan alle luvun 2 ja laskee kakkoset yhteen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Etsi seitsemän virhettä: Lumessa",
+     "instruction": "Ympyröi 7 virhettä, 4 vasemmasta kuvaparista ja 3 oikeasta, ja rastita parin alta yksi ruutu jokaisesta virheestä.",
+     "core": "etsi-viisi-virhetta-g1412-15",
+     "hard": "etsi-viisi-virhetta-vaikea-g1412-24",
+     "easy": "etsi-viisi-virhetta-helppo-g1412-8",
+     "script": {
+      "say": "”Arkilla on kaksi kuvaparia. Vertaa ylempää kuvaa alempaan ja etsi yhteensä seitsemän virhettä. Rastita ruutu jokaisesta löydöstä.”",
+      "first": "Näytä, että vasemmanpuoleisessa parissa on neljä virhettä ja oikeanpuoleisessa kolme. Etsikää yksi yhdessä ja sanokaa se kokonaisella lauseella: ”Ylhäällä on …, mutta alhaalla …”",
+      "stuck": "Oppilas vertaa yhtä asiaa kerrallaan: montako, minkä kokoinen, missä paikassa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-8",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 8",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 8",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä",
+     "instruction": "Vähennä kymmeniä päässälaskuna. Vain kymmenet muuttuvat. Kirjoita vastaus ruutuun.",
+     "core": "paassalaskut-g1558-2",
+     "hard": "paassalaskut-vaikea-g1558-14",
+     "easy": "paassalaskut-helppo-g1558-10",
+     "script": {
+      "say": "”Nyt vähennetään kokonaisia kymmeniä. Ykköset eivät muutu lainkaan. Laske päässä.”",
+      "first": "Pyydä neljä oppilasta näyttämään kaikki sormensa ja yksi näyttämään kolme sormea: 43. Kun kaksi kymmenen sormen oppilasta istuutuu, jää 23. Kirjoita lasku 43 − 20 taululle.",
+      "stuck": "Oppilas piirtää jokaisesta kymmenestä viivan ja jokaisesta ykkösestä pisteen. Viivoja hän pyyhkii pois, pisteet jäävät."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389",
+     "title": "Pyöristä ja arvioi summa",
+     "instruction": "Pyöristä molemmat luvut lähimpään kymmeneen ja kirjoita ne ruutuihin. Laske sitten pyöristetyt luvut yhteen.",
+     "core": "pyoristaminen-g3389-4",
+     "hard": "pyoristaminen-vaikea-g3389-13",
+     "easy": "pyoristaminen-helppo-g3389-8",
+     "script": {
+      "say": "”Laskun tarkkaa vastausta ei tarvita. Pyöristä molemmat luvut lähimpään kymmeneen ja laske pyöristetyt luvut yhteen. Näin saat arvion.”",
+      "first": "Laskekaa yhdessä 28 + 41: ”Kolmekymmentä ja neljäkymmentä, noin seitsemänkymmentä.” Kerro, että merkki ≈ luetaan ”on noin”.",
+      "stuck": "Oppilas tekee yhden asian kerrallaan: kirjoittaa ensin kaikki pyöristetyt luvut ja vasta sitten laskee ne yhteen."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355",
+     "title": "12- ja 24-tuntinen aika",
+     "instruction": "Muunna jokainen aika toiseen muotoon. Ympyröi oikea vaihtoehto.",
+     "core": "kellonajat-g3355-7",
+     "hard": "kellonajat-vaikea-g3355-8",
+     "easy": "kellonajat-helppo-g3355-3",
+     "script": {
+      "say": "”Sama aika voidaan sanoa kahdella tavalla: kello kolme iltapäivällä on 15.00. Lue aika ja ympyröi toinen tapa sanoa se.”",
+      "first": "Kysy, mitä kello on, kun koulu päättyy. Kirjoittakaa se kahdella tavalla. Sopikaa sääntö: iltapäivällä ja illalla lisätään kaksitoista tuntia, aamulla ei lisätä mitään.",
+      "stuck": "Oppilas päättää ensin, onko aamu vai ilta. Jos luku on suurempi kuin 12, siitä vähennetään 12, ja aika on iltapäivää tai iltaa."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Lyhin reitti paketin luo",
+     "instruction": "Monta katua vie paketin luo. Piirrä pakettiautolle lyhin reitti ja kirjoita, kuinka monta katupalaa siinä on.",
+     "core": "labyrinttitehtavat-g1422-6",
+     "hard": "labyrinttitehtavat-vaikea-g1422-9",
+     "easy": "labyrinttitehtavat-helppo-g1422-3",
+     "script": {
+      "say": "”Monta katua vie perille, mutta etsitään lyhin reitti. Laske katupalat ja kirjoita, montako niitä on.”",
+      "first": "Piirrä taululle pieni ruudukko katuja ja kaksi eri reittiä samaan paikkaan. Laskekaa kummankin palat. ”Kumpi on lyhyempi?” Näytä, että suljettua katua ei voi käyttää.",
+      "stuck": "Oppilas piirtää ensin yhden reitin kevyesti ja laskee sen. Sitten hän etsii toisen ja vertaa lukuja."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-9",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 9",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 9",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365",
+     "title": "5:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3365-3",
+     "hard": "kertotaulut-vaikea-g3365-10",
+     "easy": "kertotaulut-helppo-g3365-4",
+     "script": {
+      "say": "”Tänään on viiden kertotaulu. Laske kertolaskut ja kirjoita luvut, jotka puuttuvat. Vastaus päättyy aina nollaan tai viiteen.”",
+      "first": "Laskekaa kellotaululta viiden välein ykkösestä kymmeneen: 5, 10, 15 ja niin edelleen. ”Mikä luku on kuuden kohdalla? Siis kuusi kertaa viisi on kolmekymmentä.”",
+      "stuck": "Oppilas ottaa avuksi laskun, jonka osaa. 10 · 5 on viisikymmentä, joten 9 · 5 on viisi vähemmän."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "title": "Rivit ja sarakkeet",
+     "instruction": "Laske rivit ja sarakkeet. Täydennä kertolasku.",
+     "core": "kertolaskun-alkeet-elaimet-g2211-58",
+     "hard": "kertolaskun-alkeet-vaikea-kodin-ymparilla-g2211-109",
+     "easy": "kertolaskun-alkeet-helppo-kodin-ymparilla-g2211-7",
+     "script": {
+      "say": "”Laske ensin, montako riviä on. Laske sitten, montako on yhdessä rivissä. Kirjoita tulo.”",
+      "first": "Piirrä taululle kolme riviä, joissa on neljä palloa. ”Rivejä on kolme, joka rivillä on neljä. Kolme kertaa neljä on kaksitoista.” Näytä kädellä, että rivi kulkee vaakasuoraan.",
+      "stuck": "Oppilas peittää kuvan paperilla ja paljastaa rivin kerrallaan. Joka rivin kohdalla hän sanoo, montako niitä on siihen mennessä."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Joka kuva on kaksi",
+     "instruction": "Joka kuva tarkoittaa 2:ta! Kirjoita jokaisen rivin todellinen määrä.",
+     "core": "kaaviot-lentavat-asiat-g2238-5",
+     "hard": "kaaviot-vaikea-vaatteet-g2238-2",
+     "easy": "kaaviot-helppo-jalkiruoat-ja-makeiset-g2238-5",
+     "script": {
+      "say": "”Huomaa: yksi kuva ei tarkoita yhtä vaan kahta! Laske rivin kuvat kahden välein ja kirjoita, montako niitä oikeasti on.”",
+      "first": "Piirrä taululle kolme tähteä ja kirjoita: tähti = 2. ”Montako tähdet tarkoittavat yhteensä?” Laskekaa osoittaen: kaksi, neljä, kuusi. Näytä arkilta, että rivin alussa kehyksessä oleva kuva on vain rivin nimi: sitä ei lasketa.",
+      "stuck": "Oppilas kirjoittaa jokaisen kuvan alle luvun 2 ja laskee kakkoset yhteen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Etsi seitsemän virhettä: Eläintarhassa",
+     "instruction": "Ympyröi 7 virhettä, 4 vasemmasta kuvaparista ja 3 oikeasta, ja rastita parin alta yksi ruutu jokaisesta virheestä.",
+     "core": "etsi-viisi-virhetta-g1412-16",
+     "hard": "etsi-viisi-virhetta-vaikea-g1412-25",
+     "easy": "etsi-viisi-virhetta-helppo-g1412-9",
+     "script": {
+      "say": "”Arkilla on kaksi kuvaparia. Vertaa ylempää kuvaa alempaan ja etsi yhteensä seitsemän virhettä. Rastita ruutu jokaisesta löydöstä.”",
+      "first": "Näytä, että vasemmanpuoleisessa parissa on neljä virhettä ja oikeanpuoleisessa kolme. Etsikää yksi yhdessä ja sanokaa se kokonaisella lauseella: ”Ylhäällä on …, mutta alhaalla …”",
+      "stuck": "Oppilas vertaa yhtä asiaa kerrallaan: montako, minkä kokoinen, missä paikassa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-10",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 10",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 10",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208",
+     "title": "Laske neljittäin",
+     "instruction": "Laske neljän välein. Kirjoita jokainen puuttuva luku.",
+     "core": "lukutaulu-vaatteet-mv-g2208-4",
+     "hard": "lukutaulu-vaikea-maatilan-elaimet-mv-g2208-4",
+     "easy": "lukutaulu-helppo-merielama-mv-2-g2208-2",
+     "script": {
+      "say": "”Tänään hypätään neljän välein. Etsi rivistä kaksi peräkkäistä lukua ja tarkista, että väli on neljä. Kirjoita sitten puuttuvat.”",
+      "first": "Kysy, montako jalkaa on yhdellä pulpetilla, kahdella, kolmella. Kirjoita 4, 8, 12 taululle ja jatkakaa yhdessä kahteenkymmeneen.",
+      "stuck": "Neljä on kaksi kakkosta. Oppilas lisää ensin kaksi ja sitten vielä kaksi."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359",
+     "title": "Yhteenlasku kymmenylityksellä",
+     "instruction": "Laske yhteen allekkain. Merkitse muistinumero, kun kymmenen ylittyy.",
+     "core": "allekkain-laskeminen-g3359-5",
+     "hard": "allekkain-laskeminen-vaikea-g3359-14",
+     "easy": "allekkain-laskeminen-helppo-g3359-9",
+     "script": {
+      "say": "”Laske allekkain. Aloita ykkösistä. Jos summa on kymmenen tai enemmän, kirjoita ykköset alas ja muistinumero kymmenten ylle.”",
+      "first": "Laske taululla 48 + 35 niin, että luokka sanoo jokaisen vaiheen: kahdeksan ja viisi on kolmetoista, kolme alas, yksi muistiin, neljä ja kolme ja yksi on kahdeksan. Muistinumeroa ei tarvita ykkösistä joka laskussa. Silloin ruutu jää tyhjäksi. Jos kymmenistä tulee kymmenen tai enemmän, sata kirjoitetaan vastaukseen kymmenten eteen: laskekaa yhdessä 64 + 52 = 116.",
+      "stuck": "Oppilas peittää paperilla kaiken muun paitsi ykköset. Kun ne on laskettu, hän siirtää paperia yhden sarakkeen vasemmalle."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371",
+     "title": "Sanalliset kertolaskut",
+     "instruction": "Kuva näyttää yhtä suuret ryhmät. Kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-asusteet-g3371-3",
+     "hard": "sanalliset-tehtavat-vaikea-jalkiruoat-ja-makeiset-g3371-3",
+     "easy": "sanalliset-tehtavat-helppo-lelut-mv-2-g3371-4",
+     "script": {
+      "say": "”Lue tarina ja katso kuvaa. Montako ryhmää on? Montako on yhdessä ryhmässä? Laske, montako niitä on yhteensä.”",
+      "first": "Kerro oma tarina: neljällä pulpetilla on kullakin kolme kynää. Yksi oppilas piirtää sen taululle, toinen sanoo kertolaskun 4 · 3.",
+      "stuck": "Oppilas laskee kuvasta ryhmä kerrallaan ja sanoo, montako niitä on siihen mennessä. Sitten hän etsii tarinasta samat kaksi lukua."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Lyhin reitti mekaanikon luo",
+     "instruction": "Monta katua vie mekaanikon luo. Piirrä kilpa-autolle lyhin reitti ja kirjoita, kuinka monta katupalaa siinä on.",
+     "core": "labyrinttitehtavat-g1422-7",
+     "hard": "labyrinttitehtavat-vaikea-g1422-10",
+     "easy": "labyrinttitehtavat-helppo-g1422-4",
+     "script": {
+      "say": "”Monta katua vie perille, mutta etsitään lyhin reitti. Laske katupalat ja kirjoita, montako niitä on.”",
+      "first": "Piirrä taululle pieni ruudukko katuja ja kaksi eri reittiä samaan paikkaan. Laskekaa kummankin palat. ”Kumpi on lyhyempi?” Näytä, että suljettua katua ei voi käyttää.",
+      "stuck": "Oppilas piirtää ensin yhden reitin kevyesti ja laskee sen. Sitten hän etsii toisen ja vertaa lukuja."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-11",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 11",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 11",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365",
+     "title": "5:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3365",
+     "hard": "kertotaulut-vaikea-g3365-7",
+     "script": {
+      "say": "”Tänään on viiden kertotaulu. Laske kertolaskut ja kirjoita luvut, jotka puuttuvat. Vastaus päättyy aina nollaan tai viiteen.”",
+      "first": "Laskekaa kellotaululta viiden välein ykkösestä kymmeneen: 5, 10, 15 ja niin edelleen. ”Mikä luku on kuuden kohdalla? Siis kuusi kertaa viisi on kolmekymmentä.”",
+      "stuck": "Oppilas ottaa avuksi laskun, jonka osaa. 10 · 5 on viisikymmentä, joten 9 · 5 on viisi vähemmän."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389",
+     "title": "Pyöristä ja arvioi summa",
+     "instruction": "Pyöristä molemmat luvut lähimpään kymmeneen ja kirjoita ne ruutuihin. Laske sitten pyöristetyt luvut yhteen.",
+     "core": "pyoristaminen-g3389-5",
+     "hard": "pyoristaminen-vaikea-g3389-14",
+     "easy": "pyoristaminen-helppo-g3389-9",
+     "script": {
+      "say": "”Laskun tarkkaa vastausta ei tarvita. Pyöristä molemmat luvut lähimpään kymmeneen ja laske pyöristetyt luvut yhteen. Näin saat arvion.”",
+      "first": "Laskekaa yhdessä 28 + 41: ”Kolmekymmentä ja neljäkymmentä, noin seitsemänkymmentä.” Kerro, että merkki ≈ luetaan ”on noin”.",
+      "stuck": "Oppilas tekee yhden asian kerrallaan: kirjoittaa ensin kaikki pyöristetyt luvut ja vasta sitten laskee ne yhteen."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485",
+     "title": "Kaksivaiheiset sanalliset tehtävät 0–1000",
+     "instruction": "Lue jokainen tehtävä. Laske ensin ensimmäinen vaihe ja sitten toinen. Kirjoita luvut ruutuihin.",
+     "core": "sanalliset-tehtavat-leipomo-g3485-3",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-g3485-2",
+     "easy": "sanalliset-tehtavat-helppo-lelut-g3485-3",
+     "script": {
+      "say": "”Näissä tehtävissä tapahtuu kaksi asiaa peräkkäin. Laske ensin ensimmäinen, ja käytä sen vastausta toisessa laskussa.”",
+      "first": "Kerro tarina: ”Hyllyssä on 200 kirjaa. 50 lainataan, ja sitten 30 palautetaan.” Kirjoittakaa molemmat laskut taululle ja piirtäkää nuoli ensimmäisestä vastauksesta toisen laskun alkuun.",
+      "stuck": "Oppilas peittää tarinan lopun ja laskee vain ensimmäisen tapahtuman. Pisteruudukkoon mahtuu lasku allekkain."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Montako virhettä löydät?",
+     "instruction": "Ympyröi alemmasta kuvasta jokainen virhe (jotain voi myös puuttua) ja kirjoita ruutuun, montako virhettä löysit.",
+     "core": "etsi-viisi-virhetta-g1413-17",
+     "hard": "etsi-viisi-virhetta-vaikea-g1413-26",
+     "easy": "etsi-viisi-virhetta-helppo-g1413-9",
+     "script": {
+      "say": "”Tällä kertaa kukaan ei kerro, montako virhettä on. Etsi alemmasta kuvasta kaikki ja kirjoita, montako löysit.”",
+      "first": "Kysy: ”Mistä tiedän, että olen löytänyt kaikki?” Yksi hyvä tapa on käydä kuva läpi rivi riviltä. Etsikää ensimmäinen virhe yhdessä.",
+      "stuck": "Oppilas luettelee ylemmän kuvan asiat yksi kerrallaan ja etsii jokaisen alemmasta kuvasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-12",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 12",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 12",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208",
+     "title": "Laske neljittäin",
+     "instruction": "Laske neljän välein. Kirjoita jokainen puuttuva luku.",
+     "core": "lukutaulu-vihannekset-g2208-5",
+     "hard": "lukutaulu-vaikea-linnut-g2208-5",
+     "easy": "lukutaulu-helppo-maatilan-elaimet-g2208-3",
+     "script": {
+      "say": "”Tänään hypätään neljän välein. Etsi rivistä kaksi peräkkäistä lukua ja tarkista, että väli on neljä. Kirjoita sitten puuttuvat.”",
+      "first": "Kysy, montako jalkaa on yhdellä pulpetilla, kahdella, kolmella. Kirjoita 4, 8, 12 taululle ja jatkakaa yhdessä kahteenkymmeneen.",
+      "stuck": "Neljä on kaksi kakkosta. Oppilas lisää ensin kaksi ja sitten vielä kaksi."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312",
+     "title": "Puuttuva tekijä",
+     "instruction": "Katso ruudukkoa. Kirjoita puuttuva tekijä.",
+     "core": "kertolaskun-alkeet-ruokakaupassa-g3312-3",
+     "hard": "kertolaskun-alkeet-vaikea-keittio-mv-g3312-4",
+     "easy": "kertolaskun-alkeet-helppo-matkailu-ja-loma-mv-g3312-4",
+     "script": {
+      "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371",
+     "title": "Sanalliset kertolaskut",
+     "instruction": "Kuva näyttää yhtä suuret ryhmät. Kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-luokkahuone-m-v-g3371-4",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-mv-g3371-4",
+     "easy": "sanalliset-tehtavat-helppo-ruoka-mv-2-g3371-2",
+     "script": {
+      "say": "”Lue tarina ja katso kuvaa. Montako ryhmää on? Montako on yhdessä ryhmässä? Laske, montako niitä on yhteensä.”",
+      "first": "Kerro oma tarina: neljällä pulpetilla on kullakin kolme kynää. Yksi oppilas piirtää sen taululle, toinen sanoo kertolaskun 4 · 3.",
+      "stuck": "Oppilas laskee kuvasta ryhmä kerrallaan ja sanoo, montako niitä on siihen mennessä. Sitten hän etsii tarinasta samat kaksi lukua."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Auta lemuria keräämään kaikki banaanit",
+     "instruction": "Auta lemuria pääsemään palmun luo ja kerää jokainen banaani kulkematta samaa polkua kahdesti. Rastita ympyrä jokaisesta banaanista.",
+     "core": "labyrinttitehtavat-g1424-8",
+     "hard": "labyrinttitehtavat-vaikea-g1424-12",
+     "easy": "labyrinttitehtavat-helppo-g1424-5",
+     "script": {
+      "say": "”Tällä kertaa pelkkä perille pääsy ei riitä. Matkalla pitää kerätä kaikki eikä samaa polkua saa kulkea kahdesti. Rastita ympyrä jokaisesta, jonka keräsit.”",
+      "first": "Laskekaa yhdessä, montako kerättävää arkilla on. Kysy, miksi kannattaa suunnitella reitti silmillä ennen kuin kynä koskee paperiin.",
+      "stuck": "Oppilas etsii ensin, mistä pääsee maaliin, ja merkitsee sen viimeisen polun. Sitten hän miettii, missä järjestyksessä kerättävät osuvat reitille."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-13",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 13",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 13",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368",
+     "title": "4:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3368",
+     "hard": "kertotaulut-vaikea-g3368-8",
+     "easy": "kertotaulut-helppo-g3368-4",
+     "script": {
+      "say": "”Arkilla on neljän kertotaulu. Jos et muista vastausta, tuplaa kaksi kertaa: ensin kaksi kertaa luku, sitten vielä se kahteen kertaan.”",
+      "first": "Kirjoita taululle 6 · 4. ”Kaksi kertaa kuusi on kaksitoista. Tuplataan se: kaksikymmentäneljä.” Ottakaa samalla tavalla 7 · 4.",
+      "stuck": "Oppilas laskee neljän välein sormilla: neljä, kahdeksan, kaksitoista. Jokainen sormi on yksi nelonen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359",
+     "title": "Yhteenlasku kymmenylityksellä",
+     "instruction": "Laske yhteen allekkain. Merkitse muistinumero, kun kymmenen ylittyy.",
+     "core": "allekkain-laskeminen-g3359-6",
+     "hard": "allekkain-laskeminen-vaikea-g3359-15",
+     "easy": "allekkain-laskeminen-helppo-g3359-10",
+     "script": {
+      "say": "”Laske allekkain. Aloita ykkösistä. Jos summa on kymmenen tai enemmän, kirjoita ykköset alas ja muistinumero kymmenten ylle.”",
+      "first": "Laske taululla 48 + 35 niin, että luokka sanoo jokaisen vaiheen: kahdeksan ja viisi on kolmetoista, kolme alas, yksi muistiin, neljä ja kolme ja yksi on kahdeksan. Muistinumeroa ei tarvita ykkösistä joka laskussa. Silloin ruutu jää tyhjäksi. Jos kymmenistä tulee kymmenen tai enemmän, sata kirjoitetaan vastaukseen kymmenten eteen: laskekaa yhdessä 64 + 52 = 116.",
+      "stuck": "Oppilas peittää paperilla kaiken muun paitsi ykköset. Kun ne on laskettu, hän siirtää paperia yhden sarakkeen vasemmalle."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485",
+     "title": "Kaksivaiheiset sanalliset tehtävät 0–1000",
+     "instruction": "Lue jokainen tehtävä. Laske ensin ensimmäinen vaihe ja sitten toinen. Kirjoita luvut ruutuihin.",
+     "core": "sanalliset-tehtavat-vihannekset-g3485-4",
+     "hard": "sanalliset-tehtavat-vaikea-hedelmat-g3485-3",
+     "easy": "sanalliset-tehtavat-helppo-hedelmat-g3485-4",
+     "script": {
+      "say": "”Näissä tehtävissä tapahtuu kaksi asiaa peräkkäin. Laske ensin ensimmäinen, ja käytä sen vastausta toisessa laskussa.”",
+      "first": "Kerro tarina: ”Hyllyssä on 200 kirjaa. 50 lainataan, ja sitten 30 palautetaan.” Kirjoittakaa molemmat laskut taululle ja piirtäkää nuoli ensimmäisestä vastauksesta toisen laskun alkuun.",
+      "stuck": "Oppilas peittää tarinan lopun ja laskee vain ensimmäisen tapahtuman. Pisteruudukkoon mahtuu lasku allekkain."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Montako virhettä löydät?",
+     "instruction": "Ympyröi alemmasta kuvasta jokainen virhe (jotain voi myös puuttua) ja kirjoita ruutuun, montako virhettä löysit.",
+     "core": "etsi-viisi-virhetta-g1413-18",
+     "hard": "etsi-viisi-virhetta-vaikea-g1413-20",
+     "easy": "etsi-viisi-virhetta-helppo-g1413-3",
+     "script": {
+      "say": "”Tällä kertaa kukaan ei kerro, montako virhettä on. Etsi alemmasta kuvasta kaikki ja kirjoita, montako löysit.”",
+      "first": "Kysy: ”Mistä tiedän, että olen löytänyt kaikki?” Yksi hyvä tapa on käydä kuva läpi rivi riviltä. Etsikää ensimmäinen virhe yhdessä.",
+      "stuck": "Oppilas luettelee ylemmän kuvan asiat yksi kerrallaan ja etsii jokaisen alemmasta kuvasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-14",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 14",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 14",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-559",
+     "title": "Vähennä ykkösiä",
+     "instruction": "Vähennä ykkösiä päässälaskuna. Vain ykköset muuttuvat. Kirjoita vastaus ruutuun.",
+     "core": "paassalaskut-g1559-4",
+     "hard": "paassalaskut-vaikea-g1559-14",
+     "easy": "paassalaskut-helppo-g1559-9",
+     "script": {
+      "say": "”Arkilla on vain vähennyslaskuja. Vain ykköset muuttuvat, kymmenet pysyvät paikoillaan.”",
+      "first": "Kirjoita taululle 8 − 6, 28 − 6 ja 58 − 6 allekkain. ”Mitä huomaat vastauksista?”",
+      "stuck": "Oppilas alleviivaa laskusta ykköset ja laskee ne ensin. Kymmenet hän vain kirjoittaa vastauksen eteen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380",
+     "title": "Jaa tasan: mitä jää yli?",
+     "instruction": "Jaa kasa laatikoihin yksi kerrallaan. Kirjoita, montako jokainen laatikko saa ja montako jää yli.",
+     "core": "jakojaannos-hyonteiset-ja-otokat-g3380-4",
+     "hard": "jakojaannos-vaikea-linnut-2-g3380-3",
+     "script": {
+      "say": "”Jaa kuvat laatikoihin tasan: yksi kerrallaan jokaiseen, niin kauan kuin riittää kaikille. Kirjoita, montako yhteen laatikkoon tuli ja montako jäi yli.”",
+      "first": "Jaa yksitoista kynää kolmelle oppilaalle luokan edessä. ”Jokainen saa kolme, kaksi jää yli. Miksi niitä ei voi enää jakaa?” Kirjoita taululle 11 : 3 = 3, jää 2.",
+      "stuck": "Oppilas vetää kuvan yli ja piirtää laatikkoon pisteen. Kun kuvia on vähemmän kuin laatikoita, jakaminen loppuu."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371",
+     "title": "Sanalliset kertolaskut",
+     "instruction": "Kuva näyttää yhtä suuret ryhmät. Kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-vihannekset-g3371-5",
+     "hard": "sanalliset-tehtavat-vaikea-luokkahuone-m-v-g3371-2",
+     "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g3371-3",
+     "script": {
+      "say": "”Lue tarina ja katso kuvaa. Montako ryhmää on? Montako on yhdessä ryhmässä? Laske, montako niitä on yhteensä.”",
+      "first": "Kerro oma tarina: neljällä pulpetilla on kullakin kolme kynää. Yksi oppilas piirtää sen taululle, toinen sanoo kertolaskun 4 · 3.",
+      "stuck": "Oppilas laskee kuvasta ryhmä kerrallaan ja sanoo, montako niitä on siihen mennessä. Sitten hän etsii tarinasta samat kaksi lukua."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Auta varsaa keräämään kaikki omenat",
+     "instruction": "Auta varsaa pääsemään omenapuun luo ja kerää jokainen omena kulkematta samaa polkua kahdesti. Rastita ympyrä jokaisesta omenasta.",
+     "core": "labyrinttitehtavat-g1424-9",
+     "hard": "labyrinttitehtavat-vaikea-g1424-10",
+     "easy": "labyrinttitehtavat-helppo-g1424-2",
+     "script": {
+      "say": "”Tällä kertaa pelkkä perille pääsy ei riitä. Matkalla pitää kerätä kaikki eikä samaa polkua saa kulkea kahdesti. Rastita ympyrä jokaisesta, jonka keräsit.”",
+      "first": "Laskekaa yhdessä, montako kerättävää arkilla on. Kysy, miksi kannattaa suunnitella reitti silmillä ennen kuin kynä koskee paperiin.",
+      "stuck": "Oppilas etsii ensin, mistä pääsee maaliin, ja merkitsee sen viimeisen polun. Sitten hän miettii, missä järjestyksessä kerättävät osuvat reitille."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-15",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 15",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 15",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368",
+     "title": "4:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3368-2",
+     "hard": "kertotaulut-vaikea-g3368-9",
+     "script": {
+      "say": "”Arkilla on neljän kertotaulu. Jos et muista vastausta, tuplaa kaksi kertaa: ensin kaksi kertaa luku, sitten vielä se kahteen kertaan.”",
+      "first": "Kirjoita taululle 6 · 4. ”Kaksi kertaa kuusi on kaksitoista. Tuplataan se: kaksikymmentäneljä.” Ottakaa samalla tavalla 7 · 4.",
+      "stuck": "Oppilas laskee neljän välein sormilla: neljä, kahdeksan, kaksitoista. Jokainen sormi on yksi nelonen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312",
+     "title": "Puuttuva tekijä",
+     "instruction": "Katso ruudukkoa. Kirjoita puuttuva tekijä.",
+     "core": "kertolaskun-alkeet-matelijat-ja-sammakkoelaimet-g3312-4",
+     "hard": "kertolaskun-alkeet-vaikea-kevat-g3312-5",
+     "easy": "kertolaskun-alkeet-helppo-vaatteet-g3312-5",
+     "script": {
+      "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:mass-grams",
+     "type": "G2-261",
+     "title": "Lue vaaka: grammat",
+     "instruction": "Katso vaa’an punnuksia. Kirjoita, montako grammaa esine painaa.",
+     "core": "mittaaminen-vihannekset-g2261-3",
+     "hard": "mittaaminen-vaikea-luokkahuone-g2261-3",
+     "easy": "mittaaminen-helppo-hedelmat-g2261-3",
+     "script": {
+      "say": "”Vaa’alla on esine ja sen toisella puolella punnuksia. Laske punnukset yhteen. Niin monta grammaa esine painaa.”",
+      "first": "Kirjoita taululle 200 g, 200 g ja 50 g. Laskekaa suurimmasta alkaen: kaksisataa, neljäsataa, neljäsataaviisikymmentä. Kysy, miten vaa’asta näkee, että se on tasapainossa.",
+      "stuck": "Oppilas yliviivaa punnuksen heti, kun on laskenut sen mukaan, ja kirjoittaa välisumman viereen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Etsi kymmenen virhettä: Puutarhassa",
+     "instruction": "Ympyröi 10 virhettä, 5 kummastakin kuvaparista, ja rastita parin alta yksi ruutu jokaisesta löytämästäsi virheestä.",
+     "core": "etsi-viisi-virhetta-g2388-6",
+     "hard": "etsi-viisi-virhetta-vaikea-g2388-7",
+     "easy": "etsi-viisi-virhetta-helppo-g2388-2",
+     "script": {
+      "say": "”Vertaa kuvaparin ylempää ja alempaa kuvaa. Kummassakin parissa on viisi virhettä. Ympyröi ne ja rastita ruutu jokaisesta.”",
+      "first": "Etsikää ensimmäinen virhe yhdessä. ”Mikä on muuttunut: määrä, koko, paikka vai jokin muu?” Sopikaa, että kuva käydään läpi vasemmalta oikealle ja ylhäältä alas.",
+      "stuck": "Oppilas peittää kuvista puolet paperilla ja vertaa vain sitä, mikä näkyy. Sitten hän siirtää paperia."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-16",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 16",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 16",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346",
+     "title": "Pyöristäminen kymmenten tarkkuuteen",
+     "instruction": "Pyöristä jokainen luku lähimpään kymmeneen ja kirjoita se ruutuun. Jos ykkösnumero on 5 tai enemmän, pyöristä ylöspäin.",
+     "core": "pyoristaminen-g2346-4",
+     "hard": "pyoristaminen-vaikea-g2346-13",
+     "easy": "pyoristaminen-helppo-g2346-8",
+     "script": {
+      "say": "”Pyöristä jokainen luku lähimpään kymmeneen. Katso ykkösiä: 0–4 vie alaspäin, 5–9 ylöspäin.”",
+      "first": "Kirjoita taululle 47. ”Kumpi on lähempänä, neljäkymmentä vai viisikymmentä?” Ottakaa sitten kolminumeroinen luku, 263: vain kymmenet ja ykköset ratkaisevat. Jos kysytään viitosesta, sovitaan, että se pyöristetään ylös.",
+      "stuck": "Oppilas piirtää lyhyen viivan, kirjoittaa sen päihin edellisen ja seuraavan täyden kymmenen ja luvun niiden väliin. Kumpaan on lyhyempi matka?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332",
+     "title": "Pylväät viiden välein",
+     "instruction": "Huomaa: asteikko etenee viiden välein! Kirjoita jokaisen pylvään arvo.",
+     "core": "kaaviot-ranta-g3332-4",
+     "hard": "kaaviot-vaikea-vihannekset-g3332-2",
+     "easy": "kaaviot-helppo-musiikki-g3332-2",
+     "script": {
+      "say": "”Katso ensin diagrammin reunaa: luvut kasvavat viidellä. Etsi pylvään yläreuna ja lue sen kohdalta luku.”",
+      "first": "Laskekaa yhdessä viiden välein viiteenkymmeneen. Vie sitten viivain yhden pylvään päältä vaakasuoraan asteikolle. ”Mihin lukuun viiva osuu?”",
+      "stuck": "Oppilas laittaa viivaimen pylvään yläreunaan ja seuraa sitä vasemmalle lukuihin asti. Viivoja ei lasketa yksi kerrallaan, vaan viisi kerrallaan."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372",
+     "title": "Sanalliset jakolaskut: jaa tasan",
+     "instruction": "Jokaisessa tarinassa jaetaan tasan. Jaa tavarat laatikoihin ja kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-keittiovalineet-g3372-3",
+     "hard": "sanalliset-tehtavat-vaikea-asusteet-g3372-3",
+     "easy": "sanalliset-tehtavat-helppo-lelut-mv-g3372-2",
+     "script": {
+      "say": "”Jokaisessa tarinassa jaetaan tasan. Mieti, mitä jaetaan ja kuinka moneen osaan. Kirjoita lasku ja vastaus.”",
+      "first": "Kerro oma tarina: ”Kaksitoista korttia jaetaan tasan neljälle.” Yksi oppilas jakaa kortit neljälle luokan edessä. Kirjoittakaa lasku 12 : 4 = 3 ja sanokaa vastaus kokonaisena lauseena.",
+      "stuck": "Oppilas piirtää pisteen kerrallaan jokaiseen laatikkoon ja vetää samalla yhden kuvan yli, kunnes kuvat loppuvat."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Vie leluauto turvallisesti autotallin luo",
+     "instruction": "Auta leluautoa pääsemään autotallin luo. Älä valitse tietä, jolla on lätäkkö tai kivikasa.",
+     "core": "labyrinttitehtavat-g1425-8",
+     "hard": "labyrinttitehtavat-vaikea-g1425-13",
+     "easy": "labyrinttitehtavat-helppo-g1425-5",
+     "script": {
+      "say": "”Etsi turvallinen tie perille. Alareunassa näkyy, mitä pitää varoa. Jos sellainen on polulla, valitse toinen tie.”",
+      "first": "Katsokaa yhdessä alareunan kieltomerkit ja etsikää ne kuvasta. Yksi oppilas kertoo, mikä polku on heti suljettu.",
+      "stuck": "Oppilas vetää pienen viivan jokaisen vaarallisen polun poikki. Jäljelle jäävistä poluista reitti löytyy helpommin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-17",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 17",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 17",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367",
+     "title": "3:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3367-3",
+     "hard": "kertotaulut-vaikea-g3367-7",
+     "easy": "kertotaulut-helppo-g3367-5",
+     "script": {
+      "say": "”Tänään kerrataan kolmen kertotaulu. Laske ensin ne, jotka tulevat heti mieleen, ja palaa sitten muihin.”",
+      "first": "Laskekaa kolmen välein kolmeenkymmeneen niin, että puolet luokasta sanoo joka toisen luvun. Kysy sitten sekaisin: 4 · 3, 7 · 3, 9 · 3. Kysy lopuksi toisin päin: ”Montako kolmosta on kahdessakymmenessäneljässä?”",
+      "stuck": "Kymmenen kolmosta on kolmekymmentä. Yhdeksän kertaa kolme on yksi kolmonen vähemmän. Viisi kertaa kolme on hyvä paikka aloittaa keskeltä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389",
+     "title": "Pyöristä ja arvioi summa",
+     "instruction": "Pyöristä molemmat luvut lähimpään kymmeneen ja kirjoita ne ruutuihin. Laske sitten pyöristetyt luvut yhteen.",
+     "core": "pyoristaminen-g3389-6",
+     "hard": "pyoristaminen-vaikea-g3389-15",
+     "easy": "pyoristaminen-helppo-g3389-10",
+     "script": {
+      "say": "”Laskun tarkkaa vastausta ei tarvita. Pyöristä molemmat luvut lähimpään kymmeneen ja laske pyöristetyt luvut yhteen. Näin saat arvion.”",
+      "first": "Laskekaa yhdessä 28 + 41: ”Kolmekymmentä ja neljäkymmentä, noin seitsemänkymmentä.” Kerro, että merkki ≈ luetaan ”on noin”.",
+      "stuck": "Oppilas tekee yhden asian kerrallaan: kirjoittaa ensin kaikki pyöristetyt luvut ja vasta sitten laskee ne yhteen."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:mass-grams",
+     "type": "G2-261",
+     "title": "Lue vaaka: grammat",
+     "instruction": "Katso vaa’an punnuksia. Kirjoita, montako grammaa esine painaa.",
+     "core": "mittaaminen-leipomo-g2261-5",
+     "hard": "mittaaminen-vaikea-keittiovalineet-g2261-4",
+     "easy": "mittaaminen-helppo-luokkahuone-g2261-4",
+     "script": {
+      "say": "”Vaa’alla on esine ja sen toisella puolella punnuksia. Laske punnukset yhteen. Niin monta grammaa esine painaa.”",
+      "first": "Kirjoita taululle 200 g, 200 g ja 50 g. Laskekaa suurimmasta alkaen: kaksisataa, neljäsataa, neljäsataaviisikymmentä. Kysy, miten vaa’asta näkee, että se on tasapainossa.",
+      "stuck": "Oppilas yliviivaa punnuksen heti, kun on laskenut sen mukaan, ja kirjoittaa välisumman viereen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Joka kuva on kaksi",
+     "instruction": "Joka kuva tarkoittaa 2:ta! Kirjoita jokaisen rivin todellinen määrä.",
+     "core": "kaaviot-keittiovalineet-g2238-6",
+     "hard": "kaaviot-vaikea-avaruus-g2238-3",
+     "easy": "kaaviot-helppo-lentavat-asiat-g2238-2",
+     "script": {
+      "say": "”Huomaa: yksi kuva ei tarkoita yhtä vaan kahta! Laske rivin kuvat kahden välein ja kirjoita, montako niitä oikeasti on.”",
+      "first": "Piirrä taululle kolme tähteä ja kirjoita: tähti = 2. ”Montako tähdet tarkoittavat yhteensä?” Laskekaa osoittaen: kaksi, neljä, kuusi. Näytä arkilta, että rivin alussa kehyksessä oleva kuva on vain rivin nimi: sitä ei lasketa.",
+      "stuck": "Oppilas kirjoittaa jokaisen kuvan alle luvun 2 ja laskee kakkoset yhteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-18",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 18",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 18",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346",
+     "title": "Pyöristäminen kymmenten tarkkuuteen",
+     "instruction": "Pyöristä jokainen luku lähimpään kymmeneen ja kirjoita se ruutuun. Jos ykkösnumero on 5 tai enemmän, pyöristä ylöspäin.",
+     "core": "pyoristaminen-g2346-5",
+     "hard": "pyoristaminen-vaikea-g2346-14",
+     "easy": "pyoristaminen-helppo-g2346-9",
+     "script": {
+      "say": "”Pyöristä jokainen luku lähimpään kymmeneen. Katso ykkösiä: 0–4 vie alaspäin, 5–9 ylöspäin.”",
+      "first": "Kirjoita taululle 47. ”Kumpi on lähempänä, neljäkymmentä vai viisikymmentä?” Ottakaa sitten kolminumeroinen luku, 263: vain kymmenet ja ykköset ratkaisevat. Jos kysytään viitosesta, sovitaan, että se pyöristetään ylös.",
+      "stuck": "Oppilas piirtää lyhyen viivan, kirjoittaa sen päihin edellisen ja seuraavan täyden kymmenen ja luvun niiden väliin. Kumpaan on lyhyempi matka?"
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380",
+     "title": "Jaa tasan: mitä jää yli?",
+     "instruction": "Jaa kasa laatikoihin yksi kerrallaan. Kirjoita, montako jokainen laatikko saa ja montako jää yli.",
+     "core": "jakojaannos-linnut-g3380-5",
+     "hard": "jakojaannos-vaikea-metsan-elaimet-g3380-5",
+     "script": {
+      "say": "”Jaa kuvat laatikoihin tasan: yksi kerrallaan jokaiseen, niin kauan kuin riittää kaikille. Kirjoita, montako yhteen laatikkoon tuli ja montako jäi yli.”",
+      "first": "Jaa yksitoista kynää kolmelle oppilaalle luokan edessä. ”Jokainen saa kolme, kaksi jää yli. Miksi niitä ei voi enää jakaa?” Kirjoita taululle 11 : 3 = 3, jää 2.",
+      "stuck": "Oppilas vetää kuvan yli ja piirtää laatikkoon pisteen. Kun kuvia on vähemmän kuin laatikoita, jakaminen loppuu."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372",
+     "title": "Sanalliset jakolaskut: jaa tasan",
+     "instruction": "Jokaisessa tarinassa jaetaan tasan. Jaa tavarat laatikoihin ja kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-ruoka-mv-2-g3372-4",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-mv-2-g3372-4",
+     "easy": "sanalliset-tehtavat-helppo-jalkiruoat-ja-makeiset-g3372-3",
+     "script": {
+      "say": "”Jokaisessa tarinassa jaetaan tasan. Mieti, mitä jaetaan ja kuinka moneen osaan. Kirjoita lasku ja vastaus.”",
+      "first": "Kerro oma tarina: ”Kaksitoista korttia jaetaan tasan neljälle.” Yksi oppilas jakaa kortit neljälle luokan edessä. Kirjoittakaa lasku 12 : 4 = 3 ja sanokaa vastaus kokonaisena lauseena.",
+      "stuck": "Oppilas piirtää pisteen kerrallaan jokaiseen laatikkoon ja vetää samalla yhden kuvan yli, kunnes kuvat loppuvat."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484",
+     "title": "Todennäköisempää: kummasta pussista?",
+     "instruction": "Katso vasemmalla olevaa palaa. Nostat yhden palan pussista katsomatta. Kummasta pussista saat tämän palan todennäköisemmin? Rastita ruutu sen pussin vierestä.",
+     "core": "kaaviot-g3484",
+     "hard": "kaaviot-vaikea-g3484-11",
+     "easy": "kaaviot-helppo-g3484-6",
+     "script": {
+      "say": "”Kuvittele, että panet käden pussiin etkä katso. Kummasta pussista saat vasemmalla näkyvän palan todennäköisemmin? Rastita sen pussin ruutu.”",
+      "first": "Piirrä taululle kaksi pussia. Toisessa on yksi risti ja neljä viivaa, toisessa neljä ristiä ja yksi viiva. ”Haluan ristin. Kumpaan pussiin panisit käden? Miksi?”",
+      "stuck": "Oppilas laskee pussista kaksi asiaa: montako haettua palaa siinä on ja montako muuta. Mitä enemmän haettuja ja mitä vähemmän muita, sitä todennäköisemmin käteen osuu haettu pala."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-19",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 19",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 19",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367",
+     "title": "3:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3367",
+     "hard": "kertotaulut-vaikea-g3367-8",
+     "easy": "kertotaulut-helppo-g3367-4",
+     "script": {
+      "say": "”Tänään kerrataan kolmen kertotaulu. Laske ensin ne, jotka tulevat heti mieleen, ja palaa sitten muihin.”",
+      "first": "Laskekaa kolmen välein kolmeenkymmeneen niin, että puolet luokasta sanoo joka toisen luvun. Kysy sitten sekaisin: 4 · 3, 7 · 3, 9 · 3. Kysy lopuksi toisin päin: ”Montako kolmosta on kahdessakymmenessäneljässä?”",
+      "stuck": "Kymmenen kolmosta on kolmekymmentä. Yhdeksän kertaa kolme on yksi kolmonen vähemmän. Viisi kertaa kolme on hyvä paikka aloittaa keskeltä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356",
+     "title": "Lisää ja vähennä aikaa",
+     "instruction": "Aloita annetusta ajasta, lisää tai vähennä. Kirjoita uusi aika.",
+     "core": "kellonajat-g3356-3",
+     "hard": "kellonajat-vaikea-g3356-8",
+     "easy": "kellonajat-helppo-g3356-3",
+     "script": {
+      "say": "”Lue ensin kello. Lisää tai vähennä sitten aika, joka on kellon vieressä. Kirjoita uusi aika numeroin.”",
+      "first": "Kirjoita taululle klo 14.00 ja kysy, mitä kello on kahden ja puolen tunnin päästä. Mene ensin tunnit, sitten minuutit: 16.00, 16.30. Miinusmerkki tarkoittaa, että kello siirtyy taaksepäin.",
+      "stuck": "Oppilas liikuttaa sormea kellotaululla: kokonainen kierros on tunti, puoli kierrosta kolmekymmentä minuuttia. Tuntien vaihtuminen on helppo unohtaa, joten kysy siitä."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345",
+     "title": "Kuuma vai kylmä?",
+     "instruction": "Lue jokainen lämpömittari. Kirjoita lämpötila, jonka se näyttää.",
+     "core": "mittaaminen-g3345-4",
+     "hard": "mittaaminen-vaikea-g3345-12",
+     "easy": "mittaaminen-helppo-g3345-7",
+     "script": {
+      "say": "”Lue, montako astetta jokainen lämpömittari näyttää. Katso, mihin punainen loppuu.”",
+      "first": "Kysy, montako astetta ulkona on nyt ja mitä silloin puetaan. Lukekaa sitten mittarin asteikko alhaalta ylös viiden välein.",
+      "stuck": "Oppilas laittaa viivaimen punaisen pään kohdalle. Hän seuraa viivainta vasemmalle ja lukee luvun viivan vierestä."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Vie muurahainen turvallisesti keksin luo",
+     "instruction": "Auta muurahaista pääsemään keksin luo. Älä valitse tietä, jolla on lätäkkö tai hämähäkki.",
+     "core": "labyrinttitehtavat-g1425-9",
+     "hard": "labyrinttitehtavat-vaikea-g1425-10",
+     "easy": "labyrinttitehtavat-helppo-g1425-2",
+     "script": {
+      "say": "”Etsi turvallinen tie perille. Alareunassa näkyy, mitä pitää varoa. Jos sellainen on polulla, valitse toinen tie.”",
+      "first": "Katsokaa yhdessä alareunan kieltomerkit ja etsikää ne kuvasta. Yksi oppilas kertoo, mikä polku on heti suljettu.",
+      "stuck": "Oppilas vetää pienen viivan jokaisen vaarallisen polun poikki. Jäljelle jäävistä poluista reitti löytyy helpommin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-20",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 20",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 20",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369",
+     "title": "Kerto- ja jakolaskuperheet",
+     "instruction": "Katso katon kolmea lukua. Täydennä neljä laskua: kaksi kertolaskua ja kaksi jakolaskua.",
+     "core": "laskuperheet-g3369-4",
+     "hard": "laskuperheet-vaikea-g3369-13",
+     "easy": "laskuperheet-helppo-g3369-8",
+     "script": {
+      "say": "”Katolla on kolme lukua, jotka kuuluvat yhteen. Niistä saa neljä laskua, kaksi kertolaskua ja kaksi jakolaskua. Täydennä ne.”",
+      "first": "Piirrä taululle katto ja kirjoita siihen 24, 4 ja 6. Pyydä neljää oppilasta sanomaan yhden laskun. ”Missä suurin luku on kertolaskussa? Entä jakolaskussa?”",
+      "stuck": "Oppilas kirjoittaa ensin kertolaskun, jonka osaa, ja lukee sen takaperin: neljä kertaa kuusi on kaksikymmentäneljä, siis kaksikymmentäneljä jaettuna kuudella on neljä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332",
+     "title": "Pylväät viiden välein",
+     "instruction": "Huomaa: asteikko etenee viiden välein! Kirjoita jokaisen pylvään arvo.",
+     "core": "kaaviot-musiikki-g3332-5",
+     "hard": "kaaviot-vaikea-vaatteet-g3332-3",
+     "easy": "kaaviot-helppo-lentavat-asiat-g3332-3",
+     "script": {
+      "say": "”Katso ensin diagrammin reunaa: luvut kasvavat viidellä. Etsi pylvään yläreuna ja lue sen kohdalta luku.”",
+      "first": "Laskekaa yhdessä viiden välein viiteenkymmeneen. Vie sitten viivain yhden pylvään päältä vaakasuoraan asteikolle. ”Mihin lukuun viiva osuu?”",
+      "stuck": "Oppilas laittaa viivaimen pylvään yläreunaan ja seuraa sitä vasemmalle lukuihin asti. Viivoja ei lasketa yksi kerrallaan, vaan viisi kerrallaan."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372",
+     "title": "Sanalliset jakolaskut: jaa tasan",
+     "instruction": "Jokaisessa tarinassa jaetaan tasan. Jaa tavarat laatikoihin ja kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-lelut-mv-2-g3372-6",
+     "hard": "sanalliset-tehtavat-vaikea-vihannekset-g3372-5",
+     "easy": "sanalliset-tehtavat-helppo-vihannekset-mv-g3372-4",
+     "script": {
+      "say": "”Jokaisessa tarinassa jaetaan tasan. Mieti, mitä jaetaan ja kuinka moneen osaan. Kirjoita lasku ja vastaus.”",
+      "first": "Kerro oma tarina: ”Kaksitoista korttia jaetaan tasan neljälle.” Yksi oppilas jakaa kortit neljälle luokan edessä. Kirjoittakaa lasku 12 : 4 = 3 ja sanokaa vastaus kokonaisena lauseena.",
+      "stuck": "Oppilas piirtää pisteen kerrallaan jokaiseen laatikkoon ja vetää samalla yhden kuvan yli, kunnes kuvat loppuvat."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Vie nosturille sen luku",
+     "instruction": "Aloita kuorma-auton luvusta ja kirjoita uusi luku jokaisen kyltin ruutuun. Etsi tie, joka päättyy nosturin lukuun.",
+     "core": "labyrinttitehtavat-g2393",
+     "hard": "labyrinttitehtavat-vaikea-g2393-6",
+     "easy": "labyrinttitehtavat-helppo-g2393-2",
+     "script": {
+      "say": "”Aloita vihreän pallon luvusta. Joka ruudussa lisätään tai vähennetään, ja uusi luku kirjoitetaan ruutuun. Maalin luku on oranssissa pallossa. Mikä tie vie siihen?”",
+      "first": "Kirjoita taululle 30 ja nuolet +10, −1 ja +5. Laskekaa ketju yhdessä: 40, 39, 44. Kerro, että jos perillä on väärä luku, kokeillaan toista tietä. Se kuuluu tehtävään.",
+      "stuck": "Oppilas kokeilee yhtä tietä lyijykynällä kevyesti. Kun luku ei täsmää, hän palaa viimeiseen risteykseen eikä alkuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-21",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 21",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 21",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367",
+     "title": "3:n kertotaulu",
+     "instruction": "Laske kertolaskut ja kirjoita jokainen vastaus omaan laatikkoonsa.",
+     "core": "kertotaulut-g3367-2",
+     "hard": "kertotaulut-vaikea-g3367-9",
+     "script": {
+      "say": "”Tänään kerrataan kolmen kertotaulu. Laske ensin ne, jotka tulevat heti mieleen, ja palaa sitten muihin.”",
+      "first": "Laskekaa kolmen välein kolmeenkymmeneen niin, että puolet luokasta sanoo joka toisen luvun. Kysy sitten sekaisin: 4 · 3, 7 · 3, 9 · 3. Kysy lopuksi toisin päin: ”Montako kolmosta on kahdessakymmenessäneljässä?”",
+      "stuck": "Kymmenen kolmosta on kolmekymmentä. Yhdeksän kertaa kolme on yksi kolmonen vähemmän. Viisi kertaa kolme on hyvä paikka aloittaa keskeltä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380",
+     "title": "Jaa tasan: mitä jää yli?",
+     "instruction": "Jaa kasa laatikoihin yksi kerrallaan. Kirjoita, montako jokainen laatikko saa ja montako jää yli.",
+     "core": "jakojaannos-kesa-g3380-6",
+     "script": {
+      "say": "”Jaa kuvat laatikoihin tasan: yksi kerrallaan jokaiseen, niin kauan kuin riittää kaikille. Kirjoita, montako yhteen laatikkoon tuli ja montako jäi yli.”",
+      "first": "Jaa yksitoista kynää kolmelle oppilaalle luokan edessä. ”Jokainen saa kolme, kaksi jää yli. Miksi niitä ei voi enää jakaa?” Kirjoita taululle 11 : 3 = 3, jää 2.",
+      "stuck": "Oppilas vetää kuvan yli ja piirtää laatikkoon pisteen. Kun kuvia on vähemmän kuin laatikoita, jakaminen loppuu."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345",
+     "title": "Kuuma vai kylmä?",
+     "instruction": "Lue jokainen lämpömittari. Kirjoita lämpötila, jonka se näyttää.",
+     "core": "mittaaminen-g3345-5",
+     "hard": "mittaaminen-vaikea-g3345-13",
+     "easy": "mittaaminen-helppo-g3345-8",
+     "script": {
+      "say": "”Lue, montako astetta jokainen lämpömittari näyttää. Katso, mihin punainen loppuu.”",
+      "first": "Kysy, montako astetta ulkona on nyt ja mitä silloin puetaan. Lukekaa sitten mittarin asteikko alhaalta ylös viiden välein.",
+      "stuck": "Oppilas laittaa viivaimen punaisen pään kohdalle. Hän seuraa viivainta vasemmalle ja lukee luvun viivan vierestä."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238",
+     "title": "Joka kuva on kaksi",
+     "instruction": "Joka kuva tarkoittaa 2:ta! Kirjoita jokaisen rivin todellinen määrä.",
+     "core": "kaaviot-ranta-g2238-3",
+     "hard": "kaaviot-vaikea-vihannekset-g2238",
+     "easy": "kaaviot-helppo-keittiovalineet-g2238-3",
+     "script": {
+      "say": "”Huomaa: yksi kuva ei tarkoita yhtä vaan kahta! Laske rivin kuvat kahden välein ja kirjoita, montako niitä oikeasti on.”",
+      "first": "Piirrä taululle kolme tähteä ja kirjoita: tähti = 2. ”Montako tähdet tarkoittavat yhteensä?” Laskekaa osoittaen: kaksi, neljä, kuusi. Näytä arkilta, että rivin alussa kehyksessä oleva kuva on vain rivin nimi: sitä ei lasketa.",
+      "stuck": "Oppilas kirjoittaa jokaisen kuvan alle luvun 2 ja laskee kakkoset yhteen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-22",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 22",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 22",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369",
+     "title": "Kerto- ja jakolaskuperheet",
+     "instruction": "Katso katon kolmea lukua. Täydennä neljä laskua: kaksi kertolaskua ja kaksi jakolaskua.",
+     "core": "laskuperheet-g3369-5",
+     "hard": "laskuperheet-vaikea-g3369-14",
+     "easy": "laskuperheet-helppo-g3369-9",
+     "script": {
+      "say": "”Katolla on kolme lukua, jotka kuuluvat yhteen. Niistä saa neljä laskua, kaksi kertolaskua ja kaksi jakolaskua. Täydennä ne.”",
+      "first": "Piirrä taululle katto ja kirjoita siihen 24, 4 ja 6. Pyydä neljää oppilasta sanomaan yhden laskun. ”Missä suurin luku on kertolaskussa? Entä jakolaskussa?”",
+      "stuck": "Oppilas kirjoittaa ensin kertolaskun, jonka osaa, ja lukee sen takaperin: neljä kertaa kuusi on kaksikymmentäneljä, siis kaksikymmentäneljä jaettuna kuudella on neljä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356",
+     "title": "Lisää ja vähennä aikaa",
+     "instruction": "Aloita annetusta ajasta, lisää tai vähennä. Kirjoita uusi aika.",
+     "core": "kellonajat-g3356-4",
+     "hard": "kellonajat-vaikea-g3356-9",
+     "easy": "kellonajat-helppo-g3356-4",
+     "script": {
+      "say": "”Lue ensin kello. Lisää tai vähennä sitten aika, joka on kellon vieressä. Kirjoita uusi aika numeroin.”",
+      "first": "Kirjoita taululle klo 14.00 ja kysy, mitä kello on kahden ja puolen tunnin päästä. Mene ensin tunnit, sitten minuutit: 16.00, 16.30. Miinusmerkki tarkoittaa, että kello siirtyy taaksepäin.",
+      "stuck": "Oppilas liikuttaa sormea kellotaululla: kokonainen kierros on tunti, puoli kierrosta kolmekymmentä minuuttia. Tuntien vaihtuminen on helppo unohtaa, joten kysy siitä."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372",
+     "title": "Sanalliset jakolaskut: jaa tasan",
+     "instruction": "Jokaisessa tarinassa jaetaan tasan. Jaa tavarat laatikoihin ja kirjoita vastaus.",
+     "core": "sanalliset-tehtavat-hedelmat-g3372",
+     "hard": "sanalliset-tehtavat-vaikea-ruoka-mv-2-g3372-2",
+     "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g3372",
+     "script": {
+      "say": "”Jokaisessa tarinassa jaetaan tasan. Mieti, mitä jaetaan ja kuinka moneen osaan. Kirjoita lasku ja vastaus.”",
+      "first": "Kerro oma tarina: ”Kaksitoista korttia jaetaan tasan neljälle.” Yksi oppilas jakaa kortit neljälle luokan edessä. Kirjoittakaa lasku 12 : 4 = 3 ja sanokaa vastaus kokonaisena lauseena.",
+      "stuck": "Oppilas piirtää pisteen kerrallaan jokaiseen laatikkoon ja vetää samalla yhden kuvan yli, kunnes kuvat loppuvat."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Laske matkalla vehnän luo",
+     "instruction": "Aloita lelukuorma-auton luvusta ja kirjoita uusi luku jokaiseen ruutuun. Etsi tie, joka päättyy vehnän lukuun.",
+     "core": "labyrinttitehtavat-g2393-4",
+     "hard": "labyrinttitehtavat-vaikea-g2393-7",
+     "easy": "labyrinttitehtavat-helppo-g2393-3",
+     "script": {
+      "say": "”Aloita vihreän pallon luvusta. Joka ruudussa lisätään tai vähennetään, ja uusi luku kirjoitetaan ruutuun. Maalin luku on oranssissa pallossa. Mikä tie vie siihen?”",
+      "first": "Kirjoita taululle 30 ja nuolet +10, −1 ja +5. Laskekaa ketju yhdessä: 40, 39, 44. Kerro, että jos perillä on väärä luku, kokeillaan toista tietä. Se kuuluu tehtävään.",
+      "stuck": "Oppilas kokeilee yhtä tietä lyijykynällä kevyesti. Kun luku ei täsmää, hän palaa viimeiseen risteykseen eikä alkuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-23",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 23",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 23",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345",
+     "title": "Kuuma vai kylmä?",
+     "instruction": "Lue jokainen lämpömittari. Kirjoita lämpötila, jonka se näyttää.",
+     "core": "mittaaminen-g3345-6",
+     "hard": "mittaaminen-vaikea-g3345-14",
+     "easy": "mittaaminen-helppo-g3345-9",
+     "script": {
+      "say": "”Lue, montako astetta jokainen lämpömittari näyttää. Katso, mihin punainen loppuu.”",
+      "first": "Kysy, montako astetta ulkona on nyt ja mitä silloin puetaan. Lukekaa sitten mittarin asteikko alhaalta ylös viiden välein.",
+      "stuck": "Oppilas laittaa viivaimen punaisen pään kohdalle. Hän seuraa viivainta vasemmalle ja lukee luvun viivan vierestä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332",
+     "title": "Pylväät viiden välein",
+     "instruction": "Huomaa: asteikko etenee viiden välein! Kirjoita jokaisen pylvään arvo.",
+     "core": "kaaviot-lentavat-asiat-g3332-6",
+     "hard": "kaaviot-vaikea-avaruus-g3332-4",
+     "easy": "kaaviot-helppo-keittiovalineet-g3332-4",
+     "script": {
+      "say": "”Katso ensin diagrammin reunaa: luvut kasvavat viidellä. Etsi pylvään yläreuna ja lue sen kohdalta luku.”",
+      "first": "Laskekaa yhdessä viiden välein viiteenkymmeneen. Vie sitten viivain yhden pylvään päältä vaakasuoraan asteikolle. ”Mihin lukuun viiva osuu?”",
+      "stuck": "Oppilas laittaa viivaimen pylvään yläreunaan ja seuraa sitä vasemmalle lukuihin asti. Viivoja ei lasketa yksi kerrallaan, vaan viisi kerrallaan."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-486",
+     "title": "Kaksivaiheiset sanalliset tehtävät: kerto- ja jakolasku",
+     "instruction": "Lue jokainen tehtävä. Laske ensin ensimmäinen vaihe ja sitten toinen. Kirjoita luvut ruutuihin.",
+     "core": "sanalliset-tehtavat-asusteet-g3486-3",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-g3486-2",
+     "easy": "sanalliset-tehtavat-helppo-lelut-g3486-3",
+     "script": {
+      "say": "”Kaksi laskua peräkkäin. Nyt toinen niistä on kertolasku tai jakolasku. Mieti jokaisessa kohdassa, mitä tarinassa tapahtuu ensin.”",
+      "first": "Kerro tarina: ”Neljässä rasiassa on kussakin kuusi värikynää. Viisi kynää katoaa.” Mitä lasketaan ensin? Kirjoittakaa 4 · 6 = 24 ja 24 − 5 = 19.",
+      "stuck": "Oppilas kertoo ensin, mitä ensimmäisen laskun vastaus tarkoittaa: se on jokin määrä esineitä, ei vielä tehtävän vastaus."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302",
+     "title": "Koordinaatit 6×6-ruudukossa",
+     "instruction": "Etsi jokainen ruutu kirjaimen ja numeron avulla ja väritä se oikealla värillä.",
+     "core": "koordinaatit-g2302-5",
+     "hard": "koordinaatit-vaikea-g2302-16",
+     "easy": "koordinaatit-helppo-g2302-11",
+     "script": {
+      "say": "”Etsi ruutu osoitteen avulla: kirjain kertoo sarakkeen, numero rivin. Väritä jokainen ryhmä omalla värillään.”",
+      "first": "Leikkikää lyhyt laivanupotus taululla: piirrä ruudukko A–D ja 1–4 ja mieti yksi ruutu. Oppilaat arvaavat osoitteilla. Näin kaikki muistavat, että kirjain sanotaan ensin.",
+      "stuck": "Oppilas laittaa viivaimen numeron riville. Silloin hänen tarvitsee etsiä enää kirjain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-24",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 24",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 24",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369",
+     "title": "Kerto- ja jakolaskuperheet",
+     "instruction": "Katso katon kolmea lukua. Täydennä neljä laskua: kaksi kertolaskua ja kaksi jakolaskua.",
+     "core": "laskuperheet-g3369-6",
+     "easy": "laskuperheet-helppo-g3369-10",
+     "script": {
+      "say": "”Katolla on kolme lukua, jotka kuuluvat yhteen. Niistä saa neljä laskua, kaksi kertolaskua ja kaksi jakolaskua. Täydennä ne.”",
+      "first": "Piirrä taululle katto ja kirjoita siihen 24, 4 ja 6. Pyydä neljää oppilasta sanomaan yhden laskun. ”Missä suurin luku on kertolaskussa? Entä jakolaskussa?”",
+      "stuck": "Oppilas kirjoittaa ensin kertolaskun, jonka osaa, ja lukee sen takaperin: neljä kertaa kuusi on kaksikymmentäneljä, siis kaksikymmentäneljä jaettuna kuudella on neljä."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "title": "Täytä kertotaulu",
+     "instruction": "Kerro rivin alussa oleva luku sarakkeen ylimmällä luvulla. Kirjoita tulo jokaiseen tyhjään ruutuun.",
+     "core": "kertotaulut-g3407-3",
+     "easy": "kertotaulut-helppo-g3407-8",
+     "script": {
+      "say": "”Taulukossa on koko kertotaulu, mutta osa vastauksista puuttuu. Katso rivin alussa oleva luku ja sarakkeen ylin luku, ja kerro ne keskenään.”",
+      "first": "Etsikää yhdessä yksi tyhjä ruutu. Vie toinen sormi riviä pitkin, toinen saraketta pitkin, kunnes ne kohtaavat. Kerro, että sama tulo löytyy usein kahdesta paikasta: 3 · 7 ja 7 · 3. Aloittakaa riveistä 2, 5 ja 10, ne ovat tutuimmat.",
+      "stuck": "Oppilas etsii samalta riviltä valmiin luvun ja jatkaa siitä. Jos rivillä 6 on jo 24, seuraava ruutu on kuusi enemmän."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-374",
+     "title": "Jakolaskut kahdella tavalla",
+     "instruction": "Toisessa tarinassa jaetaan tasan, toisessa tehdään ryhmiä. Ratkaise molemmat jakolaskulla.",
+     "core": "sanalliset-tehtavat-vihannekset-g3374-5",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-mv-2-g3374-2",
+     "easy": "sanalliset-tehtavat-helppo-lelut-mv-g3374-2",
+     "script": {
+      "say": "”Molemmat tarinat ratkaistaan jakolaskulla, mutta niissä kysytään eri asiaa. Toisessa kysytään, montako yksi saa. Toisessa kysytään, montako ryhmää tai riviä tulee.”",
+      "first": "Pyydä kaksitoista oppilasta seisomaan. Jaa heidät ensin tasan kolmeen joukkueeseen, sitten kolmen hengen ryhmiin. Lasku on sama, 12 : 3 = 4. Mitä neljä tarkoittaa kummallakin kerralla?",
+      "stuck": "Oppilas alleviivaa kysymyksen ja sanoo omin sanoin, mitä vastaus on: esineitä vai ryhmiä. Sitten hän piirtää."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "title": "Iso kuvasudoku",
+     "instruction": "Jokaiseen riviin, sarakkeeseen ja laatikkoon tarvitaan kaikki kuusi kuvaa. Täytä tyhjät ruudut.",
+     "core": "looginen-paattely-koti-mv-g3348-4",
+     "hard": "looginen-paattely-vaikea-varit-g3348-5",
+     "easy": "looginen-paattely-helppo-postitoimisto-g3348-5",
+     "script": {
+      "say": "”Joka rivillä, joka sarakkeessa ja joka laatikossa pitää olla kaikki kuusi kuvaa, kukin kerran. Päättele, mitä tyhjistä ruuduista puuttuu. Älä arvaa.”",
+      "first": "Etsikää yhdessä rivi tai sarake, jossa on vähiten tyhjiä. ”Mitkä kuvat ovat jo täällä? Mitkä puuttuvat?” Kuvat saa korvata kirjaimilla, niin piirtämiseen ei mene aikaa.",
+      "stuck": "Oppilas tarkistaa yhden ruudun kolmesta suunnasta: rivi, sarake, laatikko. Jos kaksi kuvaa sopii vielä, hän siirtyy toiseen ruutuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-25",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 25",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 25",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319",
+     "title": "Kumpi on suurempi?",
+     "instruction": "Katso molempia palkkeja. Ympyröi suurempi murtoluku.",
+     "core": "murtoluvut-g3319-5",
+     "hard": "murtoluvut-vaikea-g3319-13",
+     "easy": "murtoluvut-helppo-g3319-8",
+     "script": {
+      "say": "”Palkit ovat yhtä pitkiä. Katso, kummassa väritetty osa on pidempi, ja ympyröi suurempi murtoluku.”",
+      "first": "Taita yksi paperiarkki kahteen ja toinen kahdeksaan yhtä suureen osaan. ”Kummassa yksi osa on isompi?” Mitä useampaan osaan jaetaan, sitä pienempi yksi osa on. Katsokaa sitten ensimmäinen pari yhdessä.",
+      "stuck": "Oppilas laittaa kynän pystyyn ensimmäisen palkin väritetyn osan päähän ja vertaa sitä kohtaa toiseen palkkiin."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356",
+     "title": "Lisää ja vähennä aikaa",
+     "instruction": "Aloita annetusta ajasta, lisää tai vähennä. Kirjoita uusi aika.",
+     "core": "kellonajat-g3356-5",
+     "hard": "kellonajat-vaikea-g3356-10",
+     "easy": "kellonajat-helppo-g3356-5",
+     "script": {
+      "say": "”Lue ensin kello. Lisää tai vähennä sitten aika, joka on kellon vieressä. Kirjoita uusi aika numeroin.”",
+      "first": "Kirjoita taululle klo 14.00 ja kysy, mitä kello on kahden ja puolen tunnin päästä. Mene ensin tunnit, sitten minuutit: 16.00, 16.30. Miinusmerkki tarkoittaa, että kello siirtyy taaksepäin.",
+      "stuck": "Oppilas liikuttaa sormea kellotaululla: kokonainen kierros on tunti, puoli kierrosta kolmekymmentä minuuttia. Tuntien vaihtuminen on helppo unohtaa, joten kysy siitä."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-486",
+     "title": "Kaksivaiheiset sanalliset tehtävät: kerto- ja jakolasku",
+     "instruction": "Lue jokainen tehtävä. Laske ensin ensimmäinen vaihe ja sitten toinen. Kirjoita luvut ruutuihin.",
+     "core": "sanalliset-tehtavat-vihannekset-g3486-4",
+     "hard": "sanalliset-tehtavat-vaikea-leipomo-g3486-4",
+     "easy": "sanalliset-tehtavat-helppo-vihannekset-g3486-5",
+     "script": {
+      "say": "”Kaksi laskua peräkkäin. Nyt toinen niistä on kertolasku tai jakolasku. Mieti jokaisessa kohdassa, mitä tarinassa tapahtuu ensin.”",
+      "first": "Kerro tarina: ”Neljässä rasiassa on kussakin kuusi värikynää. Viisi kynää katoaa.” Mitä lasketaan ensin? Kirjoittakaa 4 · 6 = 24 ja 24 − 5 = 19.",
+      "stuck": "Oppilas kertoo ensin, mitä ensimmäisen laskun vastaus tarkoittaa: se on jokin määrä esineitä, ei vielä tehtävän vastaus."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484",
+     "title": "Todennäköisempää: kummasta pussista?",
+     "instruction": "Katso vasemmalla olevaa palaa. Nostat yhden palan pussista katsomatta. Kummasta pussista saat tämän palan todennäköisemmin? Rastita ruutu sen pussin vierestä.",
+     "core": "kaaviot-g3484-2",
+     "hard": "kaaviot-vaikea-g3484-12",
+     "easy": "kaaviot-helppo-g3484-7",
+     "script": {
+      "say": "”Kuvittele, että panet käden pussiin etkä katso. Kummasta pussista saat vasemmalla näkyvän palan todennäköisemmin? Rastita sen pussin ruutu.”",
+      "first": "Piirrä taululle kaksi pussia. Toisessa on yksi risti ja neljä viivaa, toisessa neljä ristiä ja yksi viiva. ”Haluan ristin. Kumpaan pussiin panisit käden? Miksi?”",
+      "stuck": "Oppilas laskee pussista kaksi asiaa: montako haettua palaa siinä on ja montako muuta. Mitä enemmän haettuja ja mitä vähemmän muita, sitä todennäköisemmin käteen osuu haettu pala."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-26",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 26",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 26",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491",
+     "title": "Kertominen täysillä kymmenillä",
+     "instruction": "Laske ensin kertotaulun lasku. Ajattele sitten kymppejä: kirjoita, montako kymppiä tulee. Kirjoita lopuksi tulo.",
+     "core": "kertotaulut-g3491-3",
+     "hard": "kertotaulut-vaikea-g3491-12",
+     "easy": "kertotaulut-helppo-g3491-7",
+     "script": {
+      "say": "”Nyt toinen luku on täysi kymmen. Ajattele kymppejä: kolme kertaa seitsemän kymppiä on kaksikymmentäyksi kymppiä, siis kaksisataakymmenen.”",
+      "first": "Kirjoita taululle 3 · 7 ja sen alle 3 · 70. ”Mitä huomaat vastauksista?” Laskekaa toinen pari: 6 · 5 ja 6 · 50.",
+      "stuck": "Oppilas peittää nollan sormella, laskee tutun kertolaskun ja lisää sitten kymmenet: kaksikymmentäyksi kymppiä kirjoitetaan 210."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320",
+     "title": "Joukon murto-osa",
+     "instruction": "Ympyröi kuvista murtoluvun näyttämä osa. Kirjoita, montako kuvaa se on.",
+     "core": "murtoluvut-vaatteet-mv-g3320-4",
+     "hard": "murtoluvut-vaikea-hedelmat-g3320",
+     "easy": "murtoluvut-helppo-hedelmat-g3320",
+     "script": {
+      "say": "”Murtoluku kertoo, mikä osa kuvista otetaan. Jaa kuvat ensin yhtä suuriin ryhmiin, ympyröi yksi ryhmä ja kirjoita, montako siinä on.”",
+      "first": "Pyydä kymmenen oppilasta eteen. ”Mikä on viidesosa heistä?” Viisi yhtä suurta ryhmää, kussakin kaksi: viidesosa kymmenestä on kaksi.",
+      "stuck": "Murtoluvun alempi luku kertoo ryhmien määrän. Oppilas merkitsee kuvat vuorotellen numeroilla yksi, kaksi, kolme ja niin edelleen ja laskee sitten yhden ryhmän."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "title": "Kertolasku ja ryhmiin jako",
+     "instruction": "Toisessa tarinassa kootaan ryhmiä, toisessa puretaan niitä. Ratkaise molemmat tarinat.",
+     "core": "sanalliset-tehtavat-elaimet-g3375",
+     "hard": "sanalliset-tehtavat-vaikea-luokkahuone-g3375",
+     "easy": "sanalliset-tehtavat-helppo-keittiovalineet-g3375",
+     "script": {
+      "say": "”Yksi tarina on kertolasku ja yksi jakolasku. Lue ensin molemmat ja päätä, kumpi on kumpi. Laske vasta sitten.”",
+      "first": "Sano kaksi lausetta: ”Viidessä ryhmässä on kussakin neljä lasta” ja ”Kaksikymmentä lasta jaetaan neljän hengen ryhmiin”. Sopikaa merkit: yksi nyrkki on kertomerkki, kaksi nyrkkiä päällekkäin jakomerkki. Luokka näyttää, kumpi lasku tarinassa on. Mistä sen kuuli?",
+      "stuck": "Kysy, tietääkö oppilas jo kaikkien määrän. Jos tietää, hän jakaa. Jos ei tiedä, hän kertoo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "title": "Lajittele kahteen ympyrään",
+     "instruction": "Kirjoita kuvien numerot paikoilleen. Vasempaan ympyrään kuuluvat ne, jotka näkyvät sen yläpuolella, oikeaan isot kuvat, keskelle molempiin sopivat ja laatikkoon ne, jotka eivät sovi kumpaankaan.",
+     "core": "looginen-paattely-lelut-mv-2-g3353-2",
+     "hard": "looginen-paattely-vaikea-merielama-g3353",
+     "easy": "looginen-paattely-helppo-avaruus-g3353",
+     "script": {
+      "say": "”Kuvien alla on numerot. Kirjoita jokainen numero oikeaan paikkaan. Keskelle tulevat ne, jotka sopivat molempiin ympyröihin, ja ympyröiden ulkopuolelle ne, jotka eivät sovi kumpaankaan.”",
+      "first": "Lue ympyröiden nimet ääneen. Oikeanpuoleisessa ovat isot kuvat, siis kuvat, jotka on piirretty isoina. Käykää kaksi ensimmäistä kuvaa läpi yhdessä: ”Sopiiko se vasempaan? Onko kuva iso?”",
+      "stuck": "Oppilas vastaa kahteen kysymykseen kyllä tai ei ja vetää numeron yli, kun se on paikallaan. Kaksi kyllää vie keskelle, kaksi eitä ulkopuolelle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-27",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 27",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 27",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319",
+     "title": "Kumpi on suurempi?",
+     "instruction": "Katso molempia palkkeja. Ympyröi suurempi murtoluku.",
+     "core": "murtoluvut-g3319-6",
+     "hard": "murtoluvut-vaikea-g3319-14",
+     "easy": "murtoluvut-helppo-g3319-9",
+     "script": {
+      "say": "”Palkit ovat yhtä pitkiä. Katso, kummassa väritetty osa on pidempi, ja ympyröi suurempi murtoluku.”",
+      "first": "Taita yksi paperiarkki kahteen ja toinen kahdeksaan yhtä suureen osaan. ”Kummassa yksi osa on isompi?” Mitä useampaan osaan jaetaan, sitä pienempi yksi osa on. Katsokaa sitten ensimmäinen pari yhdessä.",
+      "stuck": "Oppilas laittaa kynän pystyyn ensimmäisen palkin väritetyn osan päähän ja vertaa sitä kohtaa toiseen palkkiin."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312",
+     "title": "Puuttuva tekijä",
+     "instruction": "Katso ruudukkoa. Kirjoita puuttuva tekijä.",
+     "core": "kertolaskun-alkeet-linnut-2-g3312-5",
+     "hard": "kertolaskun-alkeet-vaikea-koti-mv-g3312-2",
+     "easy": "kertolaskun-alkeet-helppo-keittio-mv-g3312-2",
+     "script": {
+      "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354",
+     "title": "Tarkka aika",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g3354-3",
+     "hard": "kellonajat-vaikea-g3354-8",
+     "easy": "kellonajat-helppo-g3354-3",
+     "script": {
+      "say": "”Lue kello minuutin tarkkuudella. Katso ensin lyhyttä viisaria: minkä tunnin se on ohittanut? Laske sitten minuutit pitkästä viisarista. Ympyröi oikea aika.”",
+      "first": "Piirrä taululle kello, jossa pitkä viisari on kaksi viivaa neljän jälkeen. Laskekaa viiden välein: viisi, kymmenen, viisitoista, kaksikymmentä, ja sitten yksitellen 21, 22.",
+      "stuck": "Oppilas laskee viiden välein suurten numeroiden kohdalla ja jatkaa pienistä viivoista yhden kerrallaan. Tunti on se luku, jonka lyhyt viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279",
+     "title": "Koordinaatit ruudukossa",
+     "instruction": "Etsi jokainen ruutu kirjaimen ja numeron avulla, esimerkiksi B2. Väritä ruutu ryhmänsä värillä, niin kuva paljastuu.",
+     "core": "koordinaatit-g2279-6",
+     "hard": "koordinaatit-vaikea-g2279-16",
+     "easy": "koordinaatit-helppo-g2279-11",
+     "script": {
+      "say": "”Jokaisella ruudulla on osoite: ensin kirjain, sitten numero. Etsi ruutu ja väritä se oikealla värillä. Lopuksi ruudukosta paljastuu kuva.”",
+      "first": "Piirrä taululle pieni ruudukko, jonka yläreunassa on A–C ja sivussa 1–3. Etsikää B3: toinen sormi B:stä alas, toinen kolmosesta oikealle. Ota esiin arkin värit ennen aloittamista.",
+      "stuck": "Oppilas liu’uttaa kahta sormea, kunnes ne kohtaavat, ja merkitsee ruudun ensin pisteellä. Valmiin osoitteen hän yliviivaa listasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-28",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 28",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 28",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491",
+     "title": "Kertominen täysillä kymmenillä",
+     "instruction": "Laske ensin kertotaulun lasku. Ajattele sitten kymppejä: kirjoita, montako kymppiä tulee. Kirjoita lopuksi tulo.",
+     "core": "kertotaulut-g3491-4",
+     "hard": "kertotaulut-vaikea-g3491-13",
+     "easy": "kertotaulut-helppo-g3491-8",
+     "script": {
+      "say": "”Nyt toinen luku on täysi kymmen. Ajattele kymppejä: kolme kertaa seitsemän kymppiä on kaksikymmentäyksi kymppiä, siis kaksisataakymmenen.”",
+      "first": "Kirjoita taululle 3 · 7 ja sen alle 3 · 70. ”Mitä huomaat vastauksista?” Laskekaa toinen pari: 6 · 5 ja 6 · 50.",
+      "stuck": "Oppilas peittää nollan sormella, laskee tutun kertolaskun ja lisää sitten kymmenet: kaksikymmentäyksi kymppiä kirjoitetaan 210."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356",
+     "title": "Lisää ja vähennä aikaa",
+     "instruction": "Aloita annetusta ajasta, lisää tai vähennä. Kirjoita uusi aika.",
+     "core": "kellonajat-g3356-6",
+     "hard": "kellonajat-vaikea-g3356-11",
+     "easy": "kellonajat-helppo-g3356-6",
+     "script": {
+      "say": "”Lue ensin kello. Lisää tai vähennä sitten aika, joka on kellon vieressä. Kirjoita uusi aika numeroin.”",
+      "first": "Kirjoita taululle klo 14.00 ja kysy, mitä kello on kahden ja puolen tunnin päästä. Mene ensin tunnit, sitten minuutit: 16.00, 16.30. Miinusmerkki tarkoittaa, että kello siirtyy taaksepäin.",
+      "stuck": "Oppilas liikuttaa sormea kellotaululla: kokonainen kierros on tunti, puoli kierrosta kolmekymmentä minuuttia. Tuntien vaihtuminen on helppo unohtaa, joten kysy siitä."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "title": "Kertolasku ja ryhmiin jako",
+     "instruction": "Toisessa tarinassa kootaan ryhmiä, toisessa puretaan niitä. Ratkaise molemmat tarinat.",
+     "core": "sanalliset-tehtavat-luokkahuone-m-v-g3375-2",
+     "hard": "sanalliset-tehtavat-vaikea-lelut-mv-g3375-2",
+     "easy": "sanalliset-tehtavat-helppo-lelut-mv-2-g3375-2",
+     "script": {
+      "say": "”Yksi tarina on kertolasku ja yksi jakolasku. Lue ensin molemmat ja päätä, kumpi on kumpi. Laske vasta sitten.”",
+      "first": "Sano kaksi lausetta: ”Viidessä ryhmässä on kussakin neljä lasta” ja ”Kaksikymmentä lasta jaetaan neljän hengen ryhmiin”. Sopikaa merkit: yksi nyrkki on kertomerkki, kaksi nyrkkiä päällekkäin jakomerkki. Luokka näyttää, kumpi lasku tarinassa on. Mistä sen kuuli?",
+      "stuck": "Kysy, tietääkö oppilas jo kaikkien määrän. Jos tietää, hän jakaa. Jos ei tiedä, hän kertoo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348",
+     "title": "Iso kuvasudoku",
+     "instruction": "Jokaiseen riviin, sarakkeeseen ja laatikkoon tarvitaan kaikki kuusi kuvaa. Täytä tyhjät ruudut.",
+     "core": "looginen-paattely-asusteet-g3348-5",
+     "script": {
+      "say": "”Joka rivillä, joka sarakkeessa ja joka laatikossa pitää olla kaikki kuusi kuvaa, kukin kerran. Päättele, mitä tyhjistä ruuduista puuttuu. Älä arvaa.”",
+      "first": "Etsikää yhdessä rivi tai sarake, jossa on vähiten tyhjiä. ”Mitkä kuvat ovat jo täällä? Mitkä puuttuvat?” Kuvat saa korvata kirjaimilla, niin piirtämiseen ei mene aikaa.",
+      "stuck": "Oppilas tarkistaa yhden ruudun kolmesta suunnasta: rivi, sarake, laatikko. Jos kaksi kuvaa sopii vielä, hän siirtyy toiseen ruutuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-29",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 29",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 29",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354",
+     "title": "Tarkka aika",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g3354-4",
+     "hard": "kellonajat-vaikea-g3354-9",
+     "easy": "kellonajat-helppo-g3354-4",
+     "script": {
+      "say": "”Lue kello minuutin tarkkuudella. Katso ensin lyhyttä viisaria: minkä tunnin se on ohittanut? Laske sitten minuutit pitkästä viisarista. Ympyröi oikea aika.”",
+      "first": "Piirrä taululle kello, jossa pitkä viisari on kaksi viivaa neljän jälkeen. Laskekaa viiden välein: viisi, kymmenen, viisitoista, kaksikymmentä, ja sitten yksitellen 21, 22.",
+      "stuck": "Oppilas laskee viiden välein suurten numeroiden kohdalla ja jatkaa pienistä viivoista yhden kerrallaan. Tunti on se luku, jonka lyhyt viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320",
+     "title": "Joukon murto-osa",
+     "instruction": "Ympyröi kuvista murtoluvun näyttämä osa. Kirjoita, montako kuvaa se on.",
+     "core": "murtoluvut-linnut-g3320-5",
+     "hard": "murtoluvut-vaikea-saa-g3320",
+     "easy": "murtoluvut-helppo-tyokalut-mv-g3320-2",
+     "script": {
+      "say": "”Murtoluku kertoo, mikä osa kuvista otetaan. Jaa kuvat ensin yhtä suuriin ryhmiin, ympyröi yksi ryhmä ja kirjoita, montako siinä on.”",
+      "first": "Pyydä kymmenen oppilasta eteen. ”Mikä on viidesosa heistä?” Viisi yhtä suurta ryhmää, kussakin kaksi: viidesosa kymmenestä on kaksi.",
+      "stuck": "Murtoluvun alempi luku kertoo ryhmien määrän. Oppilas merkitsee kuvat vuorotellen numeroilla yksi, kaksi, kolme ja niin edelleen ja laskee sitten yhden ryhmän."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639",
+     "title": "Kuinka pitkä on kilometri?",
+     "instruction": "Muunna matkoja ja lue pituudet kartasta.",
+     "core": "mittaaminen-g3639-3",
+     "hard": "mittaaminen-vaikea-g3639-12",
+     "easy": "mittaaminen-helppo-g3639-7",
+     "script": {
+      "say": "”Arkilla on matkoja metreinä ja kilometreinä. Muista yksi asia: kilometri on tuhat metriä.”",
+      "first": "Kirjoita taululle 1 km = 1 000 m ja sen alle 5 km 30 m. ”Viisi kilometriä on viisituhatta metriä. Kun siihen lisätään kolmekymmentä, tulee 5 030 metriä.” Kysy, miksi satojen paikalla on nolla.",
+      "stuck": "Oppilas sanoo kilometrit ensin tuhansina: yksi kilometri on tuhat, kaksi kilometriä kaksituhatta. Metrit otetaan mukaan vasta sitten."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386",
+     "title": "Parillinen vai pariton summa? Päättele ilman laskemista",
+     "instruction": "Älä laske. Katso kummankin luvun alleviivattua ykkösnumeroa, käytä taulukkoa ja rastita, millainen summa on.",
+     "core": "parilliset-ja-parittomat-luvut-g3386",
+     "hard": "parilliset-ja-parittomat-luvut-vaikea-g3386-12",
+     "easy": "parilliset-ja-parittomat-luvut-helppo-g3386-7",
+     "script": {
+      "say": "”Nyt ei lasketa ollenkaan. Katso kummankin luvun viimeistä numeroa ja päättele, onko summa parillinen vai pariton.”",
+      "first": "Kirjoita taululle 25 + 38. ”Viisi on pariton, kahdeksan parillinen. Parittomasta jää yksi ilman paria, joten summa on pariton.” Vaihda sitten 38:n tilalle 37: nyt kaksi yksinäistä saa toisistaan parin.",
+      "stuck": "Oppilas piirtää molempien lukujen viimeiset numerot pisteinä, aina kaksi vierekkäin. Jos yksi piste jää ilman paria, summa on pariton."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-30",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 30",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 30",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491",
+     "title": "Kertominen täysillä kymmenillä",
+     "instruction": "Laske ensin kertotaulun lasku. Ajattele sitten kymppejä: kirjoita, montako kymppiä tulee. Kirjoita lopuksi tulo.",
+     "core": "kertotaulut-g3491-5",
+     "hard": "kertotaulut-vaikea-g3491-14",
+     "easy": "kertotaulut-helppo-g3491-9",
+     "script": {
+      "say": "”Nyt toinen luku on täysi kymmen. Ajattele kymppejä: kolme kertaa seitsemän kymppiä on kaksikymmentäyksi kymppiä, siis kaksisataakymmenen.”",
+      "first": "Kirjoita taululle 3 · 7 ja sen alle 3 · 70. ”Mitä huomaat vastauksista?” Laskekaa toinen pari: 6 · 5 ja 6 · 50.",
+      "stuck": "Oppilas peittää nollan sormella, laskee tutun kertolaskun ja lisää sitten kymmenet: kaksikymmentäyksi kymppiä kirjoitetaan 210."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312",
+     "title": "Puuttuva tekijä",
+     "instruction": "Katso ruudukkoa. Kirjoita puuttuva tekijä.",
+     "core": "kertolaskun-alkeet-kevat-g3312-6",
+     "hard": "kertolaskun-alkeet-vaikea-jalkiruoat-ja-makeiset-g3312-3",
+     "easy": "kertolaskun-alkeet-helppo-lentavat-asiat-g3312-3",
+     "script": {
+      "say": "”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”",
+      "first": "Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”",
+      "stuck": "Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "title": "Kertolasku ja ryhmiin jako",
+     "instruction": "Toisessa tarinassa kootaan ryhmiä, toisessa puretaan niitä. Ratkaise molemmat tarinat.",
+     "core": "sanalliset-tehtavat-lelut-g3375-3",
+     "easy": "sanalliset-tehtavat-helppo-luokkahuone-m-v-g3375-4",
+     "script": {
+      "say": "”Yksi tarina on kertolasku ja yksi jakolasku. Lue ensin molemmat ja päätä, kumpi on kumpi. Laske vasta sitten.”",
+      "first": "Sano kaksi lausetta: ”Viidessä ryhmässä on kussakin neljä lasta” ja ”Kaksikymmentä lasta jaetaan neljän hengen ryhmiin”. Sopikaa merkit: yksi nyrkki on kertomerkki, kaksi nyrkkiä päällekkäin jakomerkki. Luokka näyttää, kumpi lasku tarinassa on. Mistä sen kuuli?",
+      "stuck": "Kysy, tietääkö oppilas jo kaikkien määrän. Jos tietää, hän jakaa. Jos ei tiedä, hän kertoo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "title": "Lajittele kahteen ympyrään",
+     "instruction": "Kirjoita kuvien numerot paikoilleen. Vasempaan ympyrään kuuluvat ne, jotka näkyvät sen yläpuolella, oikeaan isot kuvat, keskelle molempiin sopivat ja laatikkoon ne, jotka eivät sovi kumpaankaan.",
+     "core": "looginen-paattely-hedelmat-g3353-3",
+     "hard": "looginen-paattely-vaikea-lelut-mv-g3353-2",
+     "easy": "looginen-paattely-helppo-luokkahuone-m-v-g3353-2",
+     "script": {
+      "say": "”Kuvien alla on numerot. Kirjoita jokainen numero oikeaan paikkaan. Keskelle tulevat ne, jotka sopivat molempiin ympyröihin, ja ympyröiden ulkopuolelle ne, jotka eivät sovi kumpaankaan.”",
+      "first": "Lue ympyröiden nimet ääneen. Oikeanpuoleisessa ovat isot kuvat, siis kuvat, jotka on piirretty isoina. Käykää kaksi ensimmäistä kuvaa läpi yhdessä: ”Sopiiko se vasempaan? Onko kuva iso?”",
+      "stuck": "Oppilas vastaa kahteen kysymykseen kyllä tai ei ja vetää numeron yli, kun se on paikallaan. Kaksi kyllää vie keskelle, kaksi eitä ulkopuolelle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-31",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 31",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 31",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354",
+     "title": "Tarkka aika",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g3354-5",
+     "hard": "kellonajat-vaikea-g3354-10",
+     "easy": "kellonajat-helppo-g3354-5",
+     "script": {
+      "say": "”Lue kello minuutin tarkkuudella. Katso ensin lyhyttä viisaria: minkä tunnin se on ohittanut? Laske sitten minuutit pitkästä viisarista. Ympyröi oikea aika.”",
+      "first": "Piirrä taululle kello, jossa pitkä viisari on kaksi viivaa neljän jälkeen. Laskekaa viiden välein: viisi, kymmenen, viisitoista, kaksikymmentä, ja sitten yksitellen 21, 22.",
+      "stuck": "Oppilas laskee viiden välein suurten numeroiden kohdalla ja jatkaa pienistä viivoista yhden kerrallaan. Tunti on se luku, jonka lyhyt viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320",
+     "title": "Joukon murto-osa",
+     "instruction": "Ympyröi kuvista murtoluvun näyttämä osa. Kirjoita, montako kuvaa se on.",
+     "core": "murtoluvut-koulutus-mv-g3320-6",
+     "hard": "murtoluvut-vaikea-luokkahuone-m-v-g3320-2",
+     "easy": "murtoluvut-helppo-ammatit-g3320-3",
+     "script": {
+      "say": "”Murtoluku kertoo, mikä osa kuvista otetaan. Jaa kuvat ensin yhtä suuriin ryhmiin, ympyröi yksi ryhmä ja kirjoita, montako siinä on.”",
+      "first": "Pyydä kymmenen oppilasta eteen. ”Mikä on viidesosa heistä?” Viisi yhtä suurta ryhmää, kussakin kaksi: viidesosa kymmenestä on kaksi.",
+      "stuck": "Murtoluvun alempi luku kertoo ryhmien määrän. Oppilas merkitsee kuvat vuorotellen numeroilla yksi, kaksi, kolme ja niin edelleen ja laskee sitten yhden ryhmän."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639",
+     "title": "Kuinka pitkä on kilometri?",
+     "instruction": "Muunna matkoja ja lue pituudet kartasta.",
+     "core": "mittaaminen-g3639-4",
+     "hard": "mittaaminen-vaikea-g3639-13",
+     "easy": "mittaaminen-helppo-g3639-8",
+     "script": {
+      "say": "”Arkilla on matkoja metreinä ja kilometreinä. Muista yksi asia: kilometri on tuhat metriä.”",
+      "first": "Kirjoita taululle 1 km = 1 000 m ja sen alle 5 km 30 m. ”Viisi kilometriä on viisituhatta metriä. Kun siihen lisätään kolmekymmentä, tulee 5 030 metriä.” Kysy, miksi satojen paikalla on nolla.",
+      "stuck": "Oppilas sanoo kilometrit ensin tuhansina: yksi kilometri on tuhat, kaksi kilometriä kaksituhatta. Metrit otetaan mukaan vasta sitten."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:right-angles",
+     "type": "G3-341",
+     "title": "Suorien kulmien jahti",
+     "instruction": "Ympyröi jokainen suora kulma (kulma kuin neliössä).",
+     "core": "geometria-g3341-4",
+     "hard": "geometria-vaikea-g3341-12",
+     "easy": "geometria-helppo-g3341-7",
+     "script": {
+      "say": "”Suora kulma on samanlainen kuin vihon kulma. Osa arkin kulmista on kallellaan, joten käännä paperia, kun katsot niitä. Ympyröi jokainen suora kulma.”",
+      "first": "Pyydä jokaista viemään vihon kulma pulpetin kulmaan ja sitten auki olevien saksien väliin. ”Milloin vihon kulma sopii tarkasti? Silloin kulma on suora.”",
+      "stuck": "Paperin kulma viedään kuvan kulman päälle niin, että kärjet osuvat yhteen. Jos toinen viiva jää paperin alle tai erkanee sen reunasta, kulma ei ole suora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-32",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 32",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 32",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:symmetry",
+     "type": "G3-342",
+     "title": "Montako symmetria-akselia?",
+     "instruction": "Kirjoita, montako symmetria-akselia kullakin kuviolla on.",
+     "core": "geometria-g3342-4",
+     "hard": "geometria-vaikea-g3342-6",
+     "easy": "geometria-helppo-g3342-5",
+     "script": {
+      "say": "”Symmetria-akseli on viiva, jonka kohdalta kuvion voi taittaa niin, että puolet peittyvät täsmälleen. Montako sellaista kuviolla on?”",
+      "first": "Taita paperiarkki pystysuunnassa ja vaakasuunnassa: kaksi akselia. Taita sitten kulmasta kulmaan. Puolet eivät peity, joten lävistäjä ei ole suorakulmion akseli.",
+      "stuck": "Oppilas laittaa viivaimen kuvion päälle ja kääntää sitä: pystyyn, vaakaan, vinoon. Joka asennossa hän miettii, osuisivatko reunat päällekkäin."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313",
+     "title": "Laske neliöt",
+     "instruction": "Laske suorakulmion neliöt. Täydennä kertolasku.",
+     "core": "kertolaskun-alkeet-g3313-4",
+     "hard": "kertolaskun-alkeet-vaikea-g3313-13",
+     "easy": "kertolaskun-alkeet-helppo-g3313-8",
+     "script": {
+      "say": "”Laske, montako pientä ruutua suorakulmiossa on. Kertolasku auttaa: montako riviä, montako ruutua yhdessä rivissä.”",
+      "first": "Piirrä taululle neljä riviä, joissa on kuusi ruutua. ”Pitääkö laskea jokainen?” Luokka laskee rivi kerrallaan, kuusi, kaksitoista, kahdeksantoista, kaksikymmentäneljä, ja sanoo laskun 4 · 6.",
+      "stuck": "Oppilas kirjoittaa ensimmäisen rivin loppuun ruutujen määrän ja laskee sitten rivi riviltä lisää: viisi, kymmenen, viisitoista."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375",
+     "title": "Kertolasku ja ryhmiin jako",
+     "instruction": "Toisessa tarinassa kootaan ryhmiä, toisessa puretaan niitä. Ratkaise molemmat tarinat.",
+     "core": "sanalliset-tehtavat-vihannekset-mv-g3375-4",
+     "easy": "sanalliset-tehtavat-helppo-jalkiruoat-ja-makeiset-g3375-5",
+     "script": {
+      "say": "”Yksi tarina on kertolasku ja yksi jakolasku. Lue ensin molemmat ja päätä, kumpi on kumpi. Laske vasta sitten.”",
+      "first": "Sano kaksi lausetta: ”Viidessä ryhmässä on kussakin neljä lasta” ja ”Kaksikymmentä lasta jaetaan neljän hengen ryhmiin”. Sopikaa merkit: yksi nyrkki on kertomerkki, kaksi nyrkkiä päällekkäin jakomerkki. Luokka näyttää, kumpi lasku tarinassa on. Mistä sen kuuli?",
+      "stuck": "Kysy, tietääkö oppilas jo kaikkien määrän. Jos tietää, hän jakaa. Jos ei tiedä, hän kertoo."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Laske viiden välein joulukuusen luo",
+     "instruction": "Auta rekeä pääsemään joulukuusen luo. Laske viiden välein kiveltä kivelle aina sataan asti.",
+     "core": "labyrinttitehtavat-g2392-5",
+     "hard": "labyrinttitehtavat-vaikea-g2392-6",
+     "easy": "labyrinttitehtavat-helppo-g2392-2",
+     "script": {
+      "say": "”Reitti kulkee viiden välein: viisi, kymmenen, viisitoista ja niin sataan asti. Jos seuraava luku ei ole viisi suurempi, tie on väärä.”",
+      "first": "Laskekaa viiden välein sataan niin, että puolet luokasta sanoo joka toisen luvun. Etsikää arkilta luku 5 ja miettikää, mihin siitä pääsee.",
+      "stuck": "Oppilas sanoo seuraavan luvun ennen kuin katsoo paperia. Väärään haaraan hän vetää pienen viivan ja palaa edelliseen oikeaan lukuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-33",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 33",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 33",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354",
+     "title": "Tarkka aika",
+     "instruction": "Lue jokainen kello. Ympyröi sopiva aika.",
+     "core": "kellonajat-g3354-6",
+     "hard": "kellonajat-vaikea-g3354-11",
+     "easy": "kellonajat-helppo-g3354-6",
+     "script": {
+      "say": "”Lue kello minuutin tarkkuudella. Katso ensin lyhyttä viisaria: minkä tunnin se on ohittanut? Laske sitten minuutit pitkästä viisarista. Ympyröi oikea aika.”",
+      "first": "Piirrä taululle kello, jossa pitkä viisari on kaksi viivaa neljän jälkeen. Laskekaa viiden välein: viisi, kymmenen, viisitoista, kaksikymmentä, ja sitten yksitellen 21, 22.",
+      "stuck": "Oppilas laskee viiden välein suurten numeroiden kohdalla ja jatkaa pienistä viivoista yhden kerrallaan. Tunti on se luku, jonka lyhyt viisari on jo ohittanut."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337",
+     "title": "Suorakulmion piiri",
+     "instruction": "Laske ruutujen sivut jokaisen suorakulmion ympäri. Kirjoita piiri.",
+     "core": "geometria-g3337-5",
+     "hard": "geometria-vaikea-g3337-13",
+     "easy": "geometria-helppo-g3337-8",
+     "script": {
+      "say": "”Kulje suorakulmion ympäri reunaa pitkin ja laske matka yhteen. Se on suorakulmion piiri.”",
+      "first": "Kävele itse luokan reunaa pitkin ja laske askeleet ääneen, kunnes olet lähtöpaikassa. Piirrä taululle suorakulmio, jossa on kuusi ruutua yhdessä rivissä ja kaksi riviä, ja laskekaa ruutujen sivut: 6 + 2 + 6 + 2 = 16. Vastakkaiset sivut ovat yhtä pitkät.",
+      "stuck": "Oppilas merkitsee aloituskulmaan pisteen ja vetää kynällä jokaisen laskemansa sivun yli. Hän kirjoittaa joka sivun pituuden näkyviin ennen yhteenlaskua."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315",
+     "title": "Nimeä murtoluku",
+     "instruction": "Kirjoita murtoluku, jonka väritetyt osat näyttävät.",
+     "core": "murtoluvut-g3315-4",
+     "hard": "murtoluvut-vaikea-g3315-2",
+     "easy": "murtoluvut-helppo-g3315-2",
+     "script": {
+      "say": "”Kirjoita, mikä osa kuviosta on väritetty. Alas tulee, montako osaa kuviossa on kaikkiaan. Ylös tulee, montako niistä on väritetty.”",
+      "first": "Piirrä taululle suorakulmio, jossa on viisi yhtä suurta osaa, ja väritä kaksi. Laskekaa ensin kaikki osat, sitten väritetyt: kaksi viidesosaa.",
+      "stuck": "Oppilas laskee kaikki osat sormella koskettaen ja kirjoittaa luvun heti viivan alle. Vasta sitten hän laskee väritetyt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302",
+     "title": "Koordinaatit 6×6-ruudukossa",
+     "instruction": "Etsi jokainen ruutu kirjaimen ja numeron avulla ja väritä se oikealla värillä.",
+     "core": "koordinaatit-g2302-6",
+     "hard": "koordinaatit-vaikea-g2302-13",
+     "easy": "koordinaatit-helppo-g2302-8",
+     "script": {
+      "say": "”Etsi ruutu osoitteen avulla: kirjain kertoo sarakkeen, numero rivin. Väritä jokainen ryhmä omalla värillään.”",
+      "first": "Leikkikää lyhyt laivanupotus taululla: piirrä ruudukko A–D ja 1–4 ja mieti yksi ruutu. Oppilaat arvaavat osoitteilla. Näin kaikki muistavat, että kirjain sanotaan ensin.",
+      "stuck": "Oppilas laittaa viivaimen numeron riville. Silloin hänen tarvitsee etsiä enää kirjain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-34",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 34",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 34",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327",
+     "title": "Menossa alas!",
+     "instruction": "Luvut pienenevät saman verran. Kirjoita puuttuvat luvut.",
+     "core": "lukutaulu-lelut-g3327",
+     "hard": "lukutaulu-vaikea-luokkahuone-g3327",
+     "easy": "lukutaulu-helppo-avaruus-g3327",
+     "script": {
+      "say": "”Jokaisella rivillä luvut pienenevät aina yhtä paljon. Etsi kaksi lukua vierekkäin ja laske, paljonko niiden ero on. Täytä sitten tyhjät ruudut.”",
+      "first": "Kirjoita taululle 60, 52, _, 36. ”Kuudestakymmenestä viiteenkymmeneenkahteen on kahdeksan. Mikä tulee seuraavaksi?” Tarkistakaa, että 36 sopii jatkoksi.",
+      "stuck": "Jos vierekkäin ei ole kahta lukua, oppilas laskee aukon hypyt: montako hyppyä, paljonko kaikkiaan, paljonko yksi hyppy on."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "title": "Täytä kertotaulu",
+     "instruction": "Kerro rivin alussa oleva luku sarakkeen ylimmällä luvulla. Kirjoita tulo jokaiseen tyhjään ruutuun.",
+     "core": "kertotaulut-g3407-4",
+     "easy": "kertotaulut-helppo-g3407-9",
+     "script": {
+      "say": "”Taulukossa on koko kertotaulu, mutta osa vastauksista puuttuu. Katso rivin alussa oleva luku ja sarakkeen ylin luku, ja kerro ne keskenään.”",
+      "first": "Etsikää yhdessä yksi tyhjä ruutu. Vie toinen sormi riviä pitkin, toinen saraketta pitkin, kunnes ne kohtaavat. Kerro, että sama tulo löytyy usein kahdesta paikasta: 3 · 7 ja 7 · 3. Aloittakaa riveistä 2, 5 ja 10, ne ovat tutuimmat.",
+      "stuck": "Oppilas etsii samalta riviltä valmiin luvun ja jatkaa siitä. Jos rivillä 6 on jo 24, seuraava ruutu on kuusi enemmän."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376",
+     "title": "Sekalaiset kerto- ja jakolaskut",
+     "instruction": "Kolme tarinaa. Mieti ensin, mitä kussakin kysytään.",
+     "core": "sanalliset-tehtavat-lelut-g3376",
+     "hard": "sanalliset-tehtavat-vaikea-vihannekset-g3376-3",
+     "easy": "sanalliset-tehtavat-helppo-vihannekset-mv-g3376-2",
+     "script": {
+      "say": "”Tarinoita on kolme, ja jokaisessa kysytään eri asiaa. Mieti ennen laskemista: tuleeko tästä kertolasku vai jakolasku?”",
+      "first": "Lue ensimmäinen tarina ääneen ja pyydä luokkaa kertomaan se omin sanoin ilman lukuja. ”Mitä tapahtuu? Mitä halutaan tietää?” Vasta sen jälkeen luvut otetaan mukaan.",
+      "stuck": "Oppilas piirtää ryhmät ympyröinä ja merkitsee sisälle sen, mitä tietää. Kysymysmerkki tulee siihen kohtaan, jota kysytään."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Laske viiden välein sateenkaarelle",
+     "instruction": "Auta kuumailmapalloa pääsemään sateenkaarelle. Laske viiden välein pilveltä pilvelle aina sataan asti.",
+     "core": "labyrinttitehtavat-g2392",
+     "hard": "labyrinttitehtavat-vaikea-g2392-7",
+     "easy": "labyrinttitehtavat-helppo-g2392-3",
+     "script": {
+      "say": "”Reitti kulkee viiden välein: viisi, kymmenen, viisitoista ja niin sataan asti. Jos seuraava luku ei ole viisi suurempi, tie on väärä.”",
+      "first": "Laskekaa viiden välein sataan niin, että puolet luokasta sanoo joka toisen luvun. Etsikää arkilta luku 5 ja miettikää, mihin siitä pääsee.",
+      "stuck": "Oppilas sanoo seuraavan luvun ennen kuin katsoo paperia. Väärään haaraan hän vetää pienen viivan ja palaa edelliseen oikeaan lukuun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-35",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 35",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 35",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328",
+     "title": "Lukukoneet",
+     "instruction": "Joka kone käyttää sääntöään jokaiseen lukuun. Täytä puuttuvat.",
+     "core": "lukutaulu-g3328-4",
+     "hard": "lukutaulu-vaikea-g3328-13",
+     "easy": "lukutaulu-helppo-g3328-8",
+     "script": {
+      "say": "”Koneen sääntö lukee ylhäällä. Kone tekee saman jokaiselle luvulle. Täytä ruudut. Joskus puuttuu se luku, joka meni koneeseen.”",
+      "first": "Ole itse kone, joka lisää viisi. Oppilaat sanovat lukuja, sinä vastaat. Sano sitten: ”Koneesta tuli kaksikymmentä. Mitä sinne meni?” Taaksepäin lasketaan vastakkaisella laskulla.",
+      "stuck": "Oppilas piirtää nuolen toiseen suuntaan ja kirjoittaa sen päälle vastakkaisen laskun: lisäämisestä tulee vähentäminen, kertomisesta jakaminen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313",
+     "title": "Laske neliöt",
+     "instruction": "Laske suorakulmion neliöt. Täydennä kertolasku.",
+     "core": "kertolaskun-alkeet-g3313-5",
+     "hard": "kertolaskun-alkeet-vaikea-g3313-14",
+     "easy": "kertolaskun-alkeet-helppo-g3313-9",
+     "script": {
+      "say": "”Laske, montako pientä ruutua suorakulmiossa on. Kertolasku auttaa: montako riviä, montako ruutua yhdessä rivissä.”",
+      "first": "Piirrä taululle neljä riviä, joissa on kuusi ruutua. ”Pitääkö laskea jokainen?” Luokka laskee rivi kerrallaan, kuusi, kaksitoista, kahdeksantoista, kaksikymmentäneljä, ja sanoo laskun 4 · 6.",
+      "stuck": "Oppilas kirjoittaa ensimmäisen rivin loppuun ruutujen määrän ja laskee sitten rivi riviltä lisää: viisi, kymmenen, viisitoista."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315",
+     "title": "Nimeä murtoluku",
+     "instruction": "Kirjoita murtoluku, jonka väritetyt osat näyttävät.",
+     "core": "murtoluvut-g3315-5",
+     "hard": "murtoluvut-vaikea-g3315-12",
+     "easy": "murtoluvut-helppo-g3315-7",
+     "script": {
+      "say": "”Kirjoita, mikä osa kuviosta on väritetty. Alas tulee, montako osaa kuviossa on kaikkiaan. Ylös tulee, montako niistä on väritetty.”",
+      "first": "Piirrä taululle suorakulmio, jossa on viisi yhtä suurta osaa, ja väritä kaksi. Laskekaa ensin kaikki osat, sitten väritetyt: kaksi viidesosaa.",
+      "stuck": "Oppilas laskee kaikki osat sormella koskettaen ja kirjoittaa luvun heti viivan alle. Vasta sitten hän laskee väritetyt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:right-angles",
+     "type": "G3-341",
+     "title": "Suorien kulmien jahti",
+     "instruction": "Ympyröi jokainen suora kulma (kulma kuin neliössä).",
+     "core": "geometria-g3341-5",
+     "hard": "geometria-vaikea-g3341-13",
+     "easy": "geometria-helppo-g3341-8",
+     "script": {
+      "say": "”Suora kulma on samanlainen kuin vihon kulma. Osa arkin kulmista on kallellaan, joten käännä paperia, kun katsot niitä. Ympyröi jokainen suora kulma.”",
+      "first": "Pyydä jokaista viemään vihon kulma pulpetin kulmaan ja sitten auki olevien saksien väliin. ”Milloin vihon kulma sopii tarkasti? Silloin kulma on suora.”",
+      "stuck": "Paperin kulma viedään kuvan kulman päälle niin, että kärjet osuvat yhteen. Jos toinen viiva jää paperin alle tai erkanee sen reunasta, kulma ei ole suora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-36",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 36",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 36",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327",
+     "title": "Menossa alas!",
+     "instruction": "Luvut pienenevät saman verran. Kirjoita puuttuvat luvut.",
+     "core": "lukutaulu-muodot-g3327",
+     "hard": "lukutaulu-vaikea-merielama-mv-2-g3327-2",
+     "easy": "lukutaulu-helppo-elaimet-mv-5-g3327-2",
+     "script": {
+      "say": "”Jokaisella rivillä luvut pienenevät aina yhtä paljon. Etsi kaksi lukua vierekkäin ja laske, paljonko niiden ero on. Täytä sitten tyhjät ruudut.”",
+      "first": "Kirjoita taululle 60, 52, _, 36. ”Kuudestakymmenestä viiteenkymmeneenkahteen on kahdeksan. Mikä tulee seuraavaksi?” Tarkistakaa, että 36 sopii jatkoksi.",
+      "stuck": "Jos vierekkäin ei ole kahta lukua, oppilas laskee aukon hypyt: montako hyppyä, paljonko kaikkiaan, paljonko yksi hyppy on."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337",
+     "title": "Suorakulmion piiri",
+     "instruction": "Laske ruutujen sivut jokaisen suorakulmion ympäri. Kirjoita piiri.",
+     "core": "geometria-g3337-6",
+     "hard": "geometria-vaikea-g3337-14",
+     "easy": "geometria-helppo-g3337-9",
+     "script": {
+      "say": "”Kulje suorakulmion ympäri reunaa pitkin ja laske matka yhteen. Se on suorakulmion piiri.”",
+      "first": "Kävele itse luokan reunaa pitkin ja laske askeleet ääneen, kunnes olet lähtöpaikassa. Piirrä taululle suorakulmio, jossa on kuusi ruutua yhdessä rivissä ja kaksi riviä, ja laskekaa ruutujen sivut: 6 + 2 + 6 + 2 = 16. Vastakkaiset sivut ovat yhtä pitkät.",
+      "stuck": "Oppilas merkitsee aloituskulmaan pisteen ja vetää kynällä jokaisen laskemansa sivun yli. Hän kirjoittaa joka sivun pituuden näkyviin ennen yhteenlaskua."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376",
+     "title": "Sekalaiset kerto- ja jakolaskut",
+     "instruction": "Kolme tarinaa. Mieti ensin, mitä kussakin kysytään.",
+     "core": "sanalliset-tehtavat-ruoka-mv-2-g3376-2",
+     "hard": "sanalliset-tehtavat-vaikea-luokkahuone-m-v-g3376-4",
+     "easy": "sanalliset-tehtavat-helppo-ruoka-mv-2-g3376-4",
+     "script": {
+      "say": "”Tarinoita on kolme, ja jokaisessa kysytään eri asiaa. Mieti ennen laskemista: tuleeko tästä kertolasku vai jakolasku?”",
+      "first": "Lue ensimmäinen tarina ääneen ja pyydä luokkaa kertomaan se omin sanoin ilman lukuja. ”Mitä tapahtuu? Mitä halutaan tietää?” Vasta sen jälkeen luvut otetaan mukaan.",
+      "stuck": "Oppilas piirtää ryhmät ympyröinä ja merkitsee sisälle sen, mitä tietää. Kysymysmerkki tulee siihen kohtaan, jota kysytään."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386",
+     "title": "Parillinen vai pariton summa? Päättele ilman laskemista",
+     "instruction": "Älä laske. Katso kummankin luvun alleviivattua ykkösnumeroa, käytä taulukkoa ja rastita, millainen summa on.",
+     "core": "parilliset-ja-parittomat-luvut-g3386-2",
+     "hard": "parilliset-ja-parittomat-luvut-vaikea-g3386-13",
+     "easy": "parilliset-ja-parittomat-luvut-helppo-g3386-8",
+     "script": {
+      "say": "”Nyt ei lasketa ollenkaan. Katso kummankin luvun viimeistä numeroa ja päättele, onko summa parillinen vai pariton.”",
+      "first": "Kirjoita taululle 25 + 38. ”Viisi on pariton, kahdeksan parillinen. Parittomasta jää yksi ilman paria, joten summa on pariton.” Vaihda sitten 38:n tilalle 37: nyt kaksi yksinäistä saa toisistaan parin.",
+      "stuck": "Oppilas piirtää molempien lukujen viimeiset numerot pisteinä, aina kaksi vierekkäin. Jos yksi piste jää ilman paria, summa on pariton."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-37",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 37",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 37",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328",
+     "title": "Lukukoneet",
+     "instruction": "Joka kone käyttää sääntöään jokaiseen lukuun. Täytä puuttuvat.",
+     "core": "lukutaulu-g3328-5",
+     "hard": "lukutaulu-vaikea-g3328-14",
+     "easy": "lukutaulu-helppo-g3328-9",
+     "script": {
+      "say": "”Koneen sääntö lukee ylhäällä. Kone tekee saman jokaiselle luvulle. Täytä ruudut. Joskus puuttuu se luku, joka meni koneeseen.”",
+      "first": "Ole itse kone, joka lisää viisi. Oppilaat sanovat lukuja, sinä vastaat. Sano sitten: ”Koneesta tuli kaksikymmentä. Mitä sinne meni?” Taaksepäin lasketaan vastakkaisella laskulla.",
+      "stuck": "Oppilas piirtää nuolen toiseen suuntaan ja kirjoittaa sen päälle vastakkaisen laskun: lisäämisestä tulee vähentäminen, kertomisesta jakaminen."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407",
+     "title": "Täytä kertotaulu",
+     "instruction": "Kerro rivin alussa oleva luku sarakkeen ylimmällä luvulla. Kirjoita tulo jokaiseen tyhjään ruutuun.",
+     "core": "kertotaulut-g3407-5",
+     "easy": "kertotaulut-helppo-g3407-10",
+     "script": {
+      "say": "”Taulukossa on koko kertotaulu, mutta osa vastauksista puuttuu. Katso rivin alussa oleva luku ja sarakkeen ylin luku, ja kerro ne keskenään.”",
+      "first": "Etsikää yhdessä yksi tyhjä ruutu. Vie toinen sormi riviä pitkin, toinen saraketta pitkin, kunnes ne kohtaavat. Kerro, että sama tulo löytyy usein kahdesta paikasta: 3 · 7 ja 7 · 3. Aloittakaa riveistä 2, 5 ja 10, ne ovat tutuimmat.",
+      "stuck": "Oppilas etsii samalta riviltä valmiin luvun ja jatkaa siitä. Jos rivillä 6 on jo 24, seuraava ruutu on kuusi enemmän."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315",
+     "title": "Nimeä murtoluku",
+     "instruction": "Kirjoita murtoluku, jonka väritetyt osat näyttävät.",
+     "core": "murtoluvut-g3315-6",
+     "hard": "murtoluvut-vaikea-g3315-13",
+     "easy": "murtoluvut-helppo-g3315-8",
+     "script": {
+      "say": "”Kirjoita, mikä osa kuviosta on väritetty. Alas tulee, montako osaa kuviossa on kaikkiaan. Ylös tulee, montako niistä on väritetty.”",
+      "first": "Piirrä taululle suorakulmio, jossa on viisi yhtä suurta osaa, ja väritä kaksi. Laskekaa ensin kaikki osat, sitten väritetyt: kaksi viidesosaa.",
+      "stuck": "Oppilas laskee kaikki osat sormella koskettaen ja kirjoittaa luvun heti viivan alle. Vasta sitten hän laskee väritetyt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279",
+     "title": "Koordinaatit ruudukossa",
+     "instruction": "Etsi jokainen ruutu kirjaimen ja numeron avulla, esimerkiksi B2. Väritä ruutu ryhmänsä värillä, niin kuva paljastuu.",
+     "core": "koordinaatit-g2279-3",
+     "hard": "koordinaatit-vaikea-g2279-13",
+     "easy": "koordinaatit-helppo-g2279-8",
+     "script": {
+      "say": "”Jokaisella ruudulla on osoite: ensin kirjain, sitten numero. Etsi ruutu ja väritä se oikealla värillä. Lopuksi ruudukosta paljastuu kuva.”",
+      "first": "Piirrä taululle pieni ruudukko, jonka yläreunassa on A–C ja sivussa 1–3. Etsikää B3: toinen sormi B:stä alas, toinen kolmosesta oikealle. Ota esiin arkin värit ennen aloittamista.",
+      "stuck": "Oppilas liu’uttaa kahta sormea, kunnes ne kohtaavat, ja merkitsee ruudun ensin pisteellä. Valmiin osoitteen hän yliviivaa listasta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-38",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 38",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 38",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327",
+     "title": "Menossa alas!",
+     "instruction": "Luvut pienenevät saman verran. Kirjoita puuttuvat luvut.",
+     "core": "lukutaulu-ruoka-mv-g3327-2",
+     "hard": "lukutaulu-vaikea-metsan-elaimet-g3327-3",
+     "easy": "lukutaulu-helppo-talvi-g3327-3",
+     "script": {
+      "say": "”Jokaisella rivillä luvut pienenevät aina yhtä paljon. Etsi kaksi lukua vierekkäin ja laske, paljonko niiden ero on. Täytä sitten tyhjät ruudut.”",
+      "first": "Kirjoita taululle 60, 52, _, 36. ”Kuudestakymmenestä viiteenkymmeneenkahteen on kahdeksan. Mikä tulee seuraavaksi?” Tarkistakaa, että 36 sopii jatkoksi.",
+      "stuck": "Jos vierekkäin ei ole kahta lukua, oppilas laskee aukon hypyt: montako hyppyä, paljonko kaikkiaan, paljonko yksi hyppy on."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313",
+     "title": "Laske neliöt",
+     "instruction": "Laske suorakulmion neliöt. Täydennä kertolasku.",
+     "core": "kertolaskun-alkeet-g3313-6",
+     "hard": "kertolaskun-alkeet-vaikea-g3313-15",
+     "easy": "kertolaskun-alkeet-helppo-g3313-10",
+     "script": {
+      "say": "”Laske, montako pientä ruutua suorakulmiossa on. Kertolasku auttaa: montako riviä, montako ruutua yhdessä rivissä.”",
+      "first": "Piirrä taululle neljä riviä, joissa on kuusi ruutua. ”Pitääkö laskea jokainen?” Luokka laskee rivi kerrallaan, kuusi, kaksitoista, kahdeksantoista, kaksikymmentäneljä, ja sanoo laskun 4 · 6.",
+      "stuck": "Oppilas kirjoittaa ensimmäisen rivin loppuun ruutujen määrän ja laskee sitten rivi riviltä lisää: viisi, kymmenen, viisitoista."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376",
+     "title": "Sekalaiset kerto- ja jakolaskut",
+     "instruction": "Kolme tarinaa. Mieti ensin, mitä kussakin kysytään.",
+     "core": "sanalliset-tehtavat-luokkahuone-g3376-5",
+     "hard": "sanalliset-tehtavat-vaikea-hedelmat-g3376-5",
+     "easy": "sanalliset-tehtavat-helppo-asusteet-g3376-5",
+     "script": {
+      "say": "”Tarinoita on kolme, ja jokaisessa kysytään eri asiaa. Mieti ennen laskemista: tuleeko tästä kertolasku vai jakolasku?”",
+      "first": "Lue ensimmäinen tarina ääneen ja pyydä luokkaa kertomaan se omin sanoin ilman lukuja. ”Mitä tapahtuu? Mitä halutaan tietää?” Vasta sen jälkeen luvut otetaan mukaan.",
+      "stuck": "Oppilas piirtää ryhmät ympyröinä ja merkitsee sisälle sen, mitä tietää. Kysymysmerkki tulee siihen kohtaan, jota kysytään."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353",
+     "title": "Lajittele kahteen ympyrään",
+     "instruction": "Kirjoita kuvien numerot paikoilleen. Vasempaan ympyrään kuuluvat ne, jotka näkyvät sen yläpuolella, oikeaan isot kuvat, keskelle molempiin sopivat ja laatikkoon ne, jotka eivät sovi kumpaankaan.",
+     "core": "looginen-paattely-vaatteet-g3353-4",
+     "hard": "looginen-paattely-vaikea-aamiainen-g3353-3",
+     "easy": "looginen-paattely-helppo-musiikki-g3353-3",
+     "script": {
+      "say": "”Kuvien alla on numerot. Kirjoita jokainen numero oikeaan paikkaan. Keskelle tulevat ne, jotka sopivat molempiin ympyröihin, ja ympyröiden ulkopuolelle ne, jotka eivät sovi kumpaankaan.”",
+      "first": "Lue ympyröiden nimet ääneen. Oikeanpuoleisessa ovat isot kuvat, siis kuvat, jotka on piirretty isoina. Käykää kaksi ensimmäistä kuvaa läpi yhdessä: ”Sopiiko se vasempaan? Onko kuva iso?”",
+      "stuck": "Oppilas vastaa kahteen kysymykseen kyllä tai ei ja vetää numeron yli, kun se on paikallaan. Kaksi kyllää vie keskelle, kaksi eitä ulkopuolelle."
      }
     }
    ]

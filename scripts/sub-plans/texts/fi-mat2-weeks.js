@@ -121,7 +121,7 @@ add('2:share-and-group', 'G2-216',
   'Oppilas piirtää jokaiseen laatikkoon yhden viivan vuorotellen ja yliviivaa samalla yhden kuvan kasasta. Lopuksi hän laskee yhden laatikon viivat.');
 add('3:mult-div-relationship', 'G3-312',
   '”Ruudukko kuuluu laskuun. Toinen luku on jo näkyvissä. Kirjoita se luku, joka puuttuu.”',
-  'Piirrä taululle ruudukko, jossa on kaksi riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 10. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”',
+  'Piirrä taululle ruudukko, jossa on kolme riviä ja viisi ruutua rivillä. Kirjoita sen alle ? · 5 = 15. ”Mitä puuttuva luku kertoo? Se kertoo, montako riviä on.”',
   'Oppilas vetää sormella jokaisen rivin yli ja laskee rivit. Tarkistukseksi hän laskee ruudut rivi riviltä.');
 add('2:equal-shares-shapes', 'G2-229',
   '”Murtoluvun alempi numero kertoo, moneenko yhtä suureen osaan kuvio on jaettu. Ylempi kertoo, montako osaa väritetään.”',

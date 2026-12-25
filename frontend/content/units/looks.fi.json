@@ -61,6 +61,36 @@
     "width": 640,
     "height": 906
    }
+  },
+  "3": {
+   "unit": {
+    "slug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+    "title": "Luvut 0–1 000 ja pyöristäminen",
+    "src": "/teaching-looks/fi/g3-unit.eb971636.webp",
+    "width": 640,
+    "height": 906
+   },
+   "pack": {
+    "slug": "sijaistunti-matematiikka-3-luokka-syksy",
+    "title": "Matematiikan sijaistunti, 3. luokka: syksy",
+    "src": "/teaching-looks/fi/g3-pack.4f5fdd3f.webp",
+    "width": 640,
+    "height": 906
+   },
+   "plan": {
+    "slug": "vuosisuunnitelma-matematiikka-3-luokka",
+    "title": "Matematiikka, 3. luokka: vuosisuunnitelma 38 kouluviikolle",
+    "src": "/teaching-looks/fi/g3-plan.97bab507.webp",
+    "width": 640,
+    "height": 906
+   },
+   "check": {
+    "slug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+    "title": "Luvut 0–1 000 ja pyöristäminen",
+    "src": "/teaching-looks/fi/g3-check.f1ce8de5.webp",
+    "width": 640,
+    "height": 906
+   }
   }
  }
 }

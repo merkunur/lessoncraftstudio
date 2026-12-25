@@ -77,3 +77,8 @@ module.exports.typeCap = ((was) => (g, s) => (g === '1' && s === 'math' ? 4 : wa
 // (fi-units-math-2) matematiikka, 2. luokka: a type may return three times
 module.exports.LESSONS[2] = { ...(module.exports.LESSONS[2] || {}), math: require('./sub-lessons.fi-math-2.js') };
 module.exports.typeCap = ((was) => (g, s) => (g === '2' && s === 'math' ? 3 : was ? was(g, s) : 0))(module.exports.typeCap);
+
+// (fi-units-math-3) matematiikka, 3. luokka: 38 weeks from few page types that need no material, so a type may return six times, as the closing page too
+module.exports.LESSONS[3] = { ...(module.exports.LESSONS[3] || {}), math: require('./sub-lessons.fi-math-3.js') };
+module.exports.typeCap = ((was) => (g, s) => (g === '3' && s === 'math' ? 6 : was ? was(g, s) : 0))(module.exports.typeCap);
+for (const k of ['capClosing', 'capLowerG3']) module.exports[k] = ((was) => (g, s, e) => (g === '3' && s === 'math' ? 6 : was ? was(g, s, e) : 0))(module.exports[k]);

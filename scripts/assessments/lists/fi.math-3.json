@@ -1,0 +1,1190 @@
+{
+ "blend": {},
+ "sameGiven": [
+  "G3-320"
+ ],
+ "lowestTerms": [
+  "G3-315"
+ ],
+ "avoidAns": {
+  "G3-482": "^(10\\|12|25\\|30|50\\|60)$",
+  "G3-362": "^\\d(\\|\\d)?$",
+  "G2-256": "^\\d$",
+  "G3-360": "^\\d$"
+ },
+ "pairKind": [
+  "G3-319"
+ ],
+ "mixKinds": [
+  "G3-315",
+  "G3-344",
+  "G3-361",
+  "G3-402",
+  "G3-403",
+  "G3-485",
+  "G3-325",
+  "G3-350",
+  "G3-328",
+  "G3-326",
+  "G3-340",
+  "G3-486",
+  "G3-356",
+  "G3-354",
+  "G3-341",
+  "G3-374",
+  "G3-375",
+  "G3-483",
+  "G3-382",
+  "G3-332",
+  "G3-353",
+  "G3-378",
+  "G3-348",
+  "G3-349",
+  "G2-507",
+  "G3-282",
+  "G3-283",
+  "G3-633",
+  "G3-405",
+  "G3-404",
+  "G3-359",
+  "G3-291",
+  "G3-292",
+  "G3-297",
+  "G3-632",
+  "G3-183",
+  "G3-850",
+  "G3-196",
+  "G3-636",
+  "G3-989",
+  "G3-853",
+  "G2-154",
+  "G3-195",
+  "G3-640",
+  "G3-181",
+  "G3-641",
+  "G3-638",
+  "G3-176",
+  "G3-639",
+  "G3-294",
+  "G3-180",
+  "G2-963",
+  "G3-171",
+  "G3-210",
+  "G3-197",
+  "G3-182",
+  "G3-008",
+  "G3-006",
+  "G3-646",
+  "G3-007",
+  "G3-290"
+ ],
+ "avoidPicturesOf": {
+  "G3-342": [
+   "diamond",
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-315": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-377": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-380": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-313": [
+   "cherry",
+   "cherries",
+   "plum",
+   "fig",
+   "lime",
+   "grapefruit",
+   "papaya",
+   "grape",
+   "grapes",
+   "socks",
+   "shoes",
+   "boots",
+   "mittens",
+   "gloves",
+   "slippers",
+   "sandals",
+   "sneakers",
+   "blocks",
+   "dice",
+   "skis",
+   "chopsticks",
+   "earrings"
+  ],
+  "G3-376": [
+   "pomegranate",
+   "persimmon",
+   "fig",
+   "papaya",
+   "mango",
+   "guava",
+   "lychee",
+   "dragon_fruit",
+   "dragonfruit",
+   "star_fruit",
+   "starfruit",
+   "passion_fruit",
+   "passionfruit",
+   "cranberry",
+   "nectarine",
+   "apricot",
+   "lime",
+   "grapefruit",
+   "coconut",
+   "blackberry",
+   "date",
+   "kumquat",
+   "quince",
+   "olive",
+   "avocado",
+   "raspberry",
+   "blueberry"
+  ]
+ },
+ "avoidNums": {},
+ "otherRest": [
+  "G3-377"
+ ],
+ "avoidEcho": [],
+ "take": {
+  "G3-353": 2,
+  "G3-378": 2,
+  "G3-379": 2,
+  "G2-346": 1,
+  "G3-388": 1,
+  "G3-344": 1,
+  "G3-361": 2,
+  "G3-362": 1,
+  "G2-264": 1,
+  "G2-253": 1,
+  "G2-221": 2,
+  "G3-323": 2,
+  "G3-354": 2,
+  "G3-402": 2,
+  "G3-403": 2,
+  "G3-485": 2,
+  "G3-325": 2,
+  "G3-350": 2,
+  "G3-328": 2,
+  "G3-326": 2,
+  "G3-340": 2,
+  "G3-486": 2,
+  "G3-356": 2,
+  "G3-341": 2,
+  "G3-374": 2,
+  "G3-375": 2,
+  "G3-483": 2,
+  "G3-382": 2,
+  "G3-332": 2,
+  "G3-348": 2,
+  "G3-349": 2,
+  "G2-507": 2,
+  "G3-282": 2,
+  "G3-283": 2,
+  "G3-633": 2,
+  "G3-405": 2,
+  "G3-404": 2,
+  "G3-359": 2,
+  "G3-291": 2,
+  "G3-292": 2,
+  "G3-297": 2,
+  "G3-632": 2,
+  "G3-183": 2,
+  "G3-850": 2,
+  "G3-196": 2,
+  "G3-636": 2,
+  "G3-989": 2,
+  "G3-853": 2,
+  "G2-154": 2,
+  "G3-195": 2,
+  "G3-640": 2,
+  "G3-181": 2,
+  "G3-641": 2,
+  "G3-638": 2,
+  "G3-176": 2,
+  "G3-639": 2,
+  "G3-294": 2,
+  "G3-180": 2,
+  "G2-963": 2,
+  "G3-171": 2,
+  "G3-210": 2,
+  "G3-197": 2,
+  "G3-182": 2,
+  "G3-008": 2,
+  "G3-006": 2,
+  "G3-646": 2,
+  "G3-007": 2,
+  "G3-290": 2
+ },
+ "onlyText": {
+  "G3-377": "\\d+\\D+[3-9]\\s*=",
+  "G3-362": "^\\D*\\d 0 (0 − \\d \\d [1-9]|1 − \\d \\d [2-9]|2 − \\d \\d [3-9]|3 − \\d \\d [4-9]|4 − \\d \\d [5-9]|5 − \\d \\d [6-9]|6 − \\d \\d [7-9]|7 − \\d \\d [89]|8 − \\d \\d 9)"
+ },
+ "otherDrawings": [
+  "G3-318"
+ ],
+ "otherFirst": [],
+ "kindAttr": {
+  "G3-344": "dunit"
+ },
+ "avoidHtml": {
+  "G3-342": "data-lcs-shape=\"(pentagon|square|diamond|triangle)\""
+ },
+ "otherNums": [
+  "G3-389"
+ ],
+ "kindOnly": {
+  "G3-353": "nckind",
+  "G3-378": "nckind",
+  "G3-402": "nckind",
+  "G3-403": "nckind",
+  "G3-485": "nckind",
+  "G3-325": "nckind",
+  "G3-350": "nckind",
+  "G3-328": "nckind",
+  "G3-326": "nckind",
+  "G3-340": "nckind",
+  "G3-486": "nckind",
+  "G3-356": "nckind",
+  "G3-354": "nckind",
+  "G3-344": "nckind",
+  "G3-341": "nckind",
+  "G3-374": "nckind",
+  "G3-375": "nckind",
+  "G3-483": "nckind",
+  "G3-382": "nckind",
+  "G3-332": "nckind",
+  "G3-348": "nckind",
+  "G3-349": "nckind",
+  "G2-507": "nckind",
+  "G3-282": "nckind",
+  "G3-283": "nckind",
+  "G3-633": "nckind",
+  "G3-405": "nckind",
+  "G3-404": "nckind",
+  "G3-359": "nckind",
+  "G3-291": "nckind",
+  "G3-292": "nckind",
+  "G3-297": "nckind",
+  "G3-632": "nckind",
+  "G3-183": "nckind",
+  "G3-850": "nckind",
+  "G3-196": "nckind",
+  "G3-636": "nckind",
+  "G3-989": "nckind",
+  "G3-853": "nckind",
+  "G2-154": "nckind",
+  "G3-195": "nckind",
+  "G3-640": "nckind",
+  "G3-181": "nckind",
+  "G3-641": "nckind",
+  "G3-638": "nckind",
+  "G3-176": "nckind",
+  "G3-639": "nckind",
+  "G3-294": "nckind",
+  "G3-180": "nckind",
+  "G2-963": "nckind",
+  "G3-171": "nckind",
+  "G3-210": "nckind",
+  "G3-197": "nckind",
+  "G3-182": "nckind",
+  "G3-008": "nckind",
+  "G3-006": "nckind",
+  "G3-646": "nckind",
+  "G3-007": "nckind",
+  "G3-290": "nckind"
+ },
+ "kindRegroup": [
+  "G3-362",
+  "G3-361"
+ ],
+ "sharesOk": [
+  "G2-221",
+  "G3-323",
+  "G2-346",
+  "G3-388",
+  "G3-345",
+  "G3-326",
+  "G3-389",
+  "G3-403",
+  "G3-404",
+  "G3-405",
+  "G3-483",
+  "G3-491",
+  "G3-320",
+  "G3-340",
+  "G3-354",
+  "G3-402",
+  "G3-485",
+  "G3-325",
+  "G3-350",
+  "G3-328",
+  "G3-486",
+  "G3-356",
+  "G3-344",
+  "G3-341",
+  "G3-374",
+  "G3-375",
+  "G3-382",
+  "G3-332",
+  "G3-353",
+  "G3-378",
+  "G3-348",
+  "G3-349",
+  "G2-507",
+  "G3-282",
+  "G3-283",
+  "G3-633",
+  "G3-359",
+  "G3-291",
+  "G3-292",
+  "G3-297",
+  "G3-632",
+  "G3-183",
+  "G3-850",
+  "G3-196",
+  "G3-636",
+  "G3-989",
+  "G3-853",
+  "G2-154",
+  "G3-195",
+  "G3-640",
+  "G3-181",
+  "G3-641",
+  "G3-638",
+  "G3-176",
+  "G3-639",
+  "G3-294",
+  "G3-180",
+  "G2-963",
+  "G3-171",
+  "G3-210",
+  "G3-197",
+  "G3-182",
+  "G3-008",
+  "G3-006",
+  "G3-646",
+  "G3-007",
+  "G3-290"
+ ],
+ "keyAttr": {
+  "G3-362": "a",
+  "G3-402": "item",
+  "G3-403": "item",
+  "G3-485": "item",
+  "G3-325": "item",
+  "G3-350": "item",
+  "G3-328": "item",
+  "G3-326": "item",
+  "G3-340": "item",
+  "G3-486": "item",
+  "G3-356": "item",
+  "G3-354": "item",
+  "G3-344": "item",
+  "G3-341": "item",
+  "G3-374": "item",
+  "G3-375": "item",
+  "G3-483": "item",
+  "G3-382": "item",
+  "G3-332": "item",
+  "G3-353": "item",
+  "G3-378": "item",
+  "G3-348": "item",
+  "G3-349": "item",
+  "G2-507": "item",
+  "G3-282": "item",
+  "G3-283": "item",
+  "G3-633": "item",
+  "G3-405": "item",
+  "G3-404": "item",
+  "G3-359": "item",
+  "G3-291": "item",
+  "G3-292": "item",
+  "G3-297": "item",
+  "G3-632": "item",
+  "G3-183": "item",
+  "G3-850": "item",
+  "G3-196": "item",
+  "G3-636": "item",
+  "G3-989": "item",
+  "G3-853": "item",
+  "G2-154": "item",
+  "G3-195": "item",
+  "G3-640": "item",
+  "G3-181": "item",
+  "G3-641": "item",
+  "G3-638": "item",
+  "G3-176": "item",
+  "G3-639": "item",
+  "G3-294": "item",
+  "G3-180": "item",
+  "G2-963": "item",
+  "G3-171": "item",
+  "G3-210": "item",
+  "G3-197": "item",
+  "G3-182": "item",
+  "G3-008": "item",
+  "G3-006": "item",
+  "G3-646": "item",
+  "G3-007": "item",
+  "G3-290": "item"
+ },
+ "theme": {
+  "G3-376": "fruits"
+ },
+ "level": {
+  "G3-345": 3
+ },
+ "$comment": "fi-units-math-3 (2026-12-25): matematiikka ja ajattelutaidot, 3. luokka. Rulings about numbers and pictures come from lists/nl.json; the directions are Finnish and say what the CUT card asks.",
+ "pickCards": {
+  "fi3-ma-luvut-0-1000-pyoristaminen|G3-282": {
+   "A": [
+    "290\\s*\\+",
+    "5\\s*sataa\\s*ja\\s*12\\s*kymmentä"
+   ],
+   "B": [
+    "640\\s*\\+",
+    "6\\s*sataa\\s*ja\\s*11\\s*kymmentä"
+   ]
+  },
+  "fi3-ma-luvut-0-1000-pyoristaminen|G3-283": {
+   "A": [
+    "kuusisataaviisitoista",
+    "800\\s*\\+\\s*6\\s*="
+   ],
+   "B": [
+    "viisisataakaksikymmentäyhdeksän",
+    "900\\s*\\+\\s*8\\s*="
+   ]
+  },
+  "fi3-ma-luvut-0-1000-pyoristaminen|G3-633": {
+   "A": [
+    "640\\s*\\+\\s*90",
+    "430\\s*−\\s*60"
+   ],
+   "B": [
+    "750\\s*\\+\\s*70",
+    "510\\s*−\\s*40"
+   ]
+  },
+  "fi3-ma-yhteenlasku-allekkain|G3-359": {
+   "A": [
+    "96\\s*\\+\\s*39",
+    "76\\s*\\+\\s*18"
+   ],
+   "B": [
+    "68\\s*\\+\\s*74",
+    "67\\s*\\+\\s*25"
+   ]
+  },
+  "fi3-ma-yhteenlasku-allekkain|G3-291": {
+   "A": [
+    "Muistinumero\\s*unohtui\\.",
+    "9\\s*\\+\\s*4\\s*=\\s*13"
+   ],
+   "B": [
+    "→\\s*Ykköset\\s*laskettiin\\s*väärin\\.",
+    "60\\s*\\+\\s*70\\s*=\\s*130"
+   ]
+  },
+  "fi3-ma-vahennyslasku-allekkain|G3-292": {
+   "A": [
+    "814\\s*−\\s*429",
+    "532\\s*−\\s*218"
+   ],
+   "B": [
+    "771\\s*−\\s*319",
+    "840\\s*−\\s*325"
+   ]
+  },
+  "fi3-ma-vahennyslasku-allekkain|G3-485": {
+   "A": [
+    "Keräyksessä\\s*on\\s*256"
+   ],
+   "B": [
+    "Varastossa\\s*on\\s*362"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-402": {
+   "A": [
+    "·\\s*6\\s*=\\s*42",
+    "Laske\\.\\s*6\\s*·\\s*5"
+   ],
+   "B": [
+    "6\\s*·\\s*\\s*\\s*=\\s*36",
+    "Laske\\.\\s*6\\s*·\\s*4"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-403": {
+   "A": [
+    "Laske\\.\\s*8\\s*·\\s*7",
+    "7\\s*·\\s*\\s*\\s*=\\s*35"
+   ],
+   "B": [
+    "Laske\\.\\s*7\\s*·\\s*7",
+    "·\\s*7\\s*=\\s*28"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-404": {
+   "A": [
+    "Laske\\.\\s*8\\s*·\\s*8",
+    "8\\s*·\\s*\\s*\\s*=\\s*40"
+   ],
+   "B": [
+    "Laske\\.\\s*9\\s*·\\s*8",
+    "·\\s*8\\s*=\\s*32"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-405": {
+   "A": [
+    "8\\s*·\\s*9\\s*=\\s*\\s*\\s*−\\s*8",
+    "Laske\\.\\s*5\\s*·\\s*9"
+   ],
+   "B": [
+    "9\\s*·\\s*9\\s*=\\s*\\s*\\s*−\\s*9",
+    "Laske\\.\\s*4\\s*·\\s*9"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-483": {
+   "A": [
+    "9\\s*·\\s*7\\s*=\\s*5\\s*·\\s*7",
+    "6\\s*·\\s*9\\s*Lasku"
+   ],
+   "B": [
+    "7\\s*·\\s*8\\s*=\\s*5\\s*·\\s*8",
+    "6\\s*·\\s*8\\s*Lasku"
+   ]
+  },
+  "fi3-ma-kertotaulut-6-9|G3-375": {
+   "A": [
+    "36\\s*sämpylää",
+    "7\\s*polkupyörätelinettä"
+   ],
+   "B": [
+    "42\\s*kynää",
+    "8\\s*riviä"
+   ]
+  },
+  "fi3-ma-aika-ja-lampotila|G3-354": {
+   "A": [
+    "→\\s*1\\.47",
+    "→\\s*2\\.36"
+   ],
+   "B": [
+    "→\\s*4\\.44",
+    "→\\s*8\\.37"
+   ]
+  },
+  "fi3-ma-aika-ja-lampotila|G3-356": {
+   "A": [
+    "Kello\\s*on\\s*10\\.30\\..*45\\s*minuuttia\\s*aiemmin",
+    "Kello\\s*on\\s*11\\.45\\..*20\\s*minuutin"
+   ],
+   "B": [
+    "Kello\\s*on\\s*14\\.05\\..*20\\s*minuuttia\\s*aiemmin",
+    "Kello\\s*on\\s*10\\.50\\..*25\\s*minuutin"
+   ]
+  },
+  "fi3-ma-aika-ja-lampotila|G3-344": {
+   "A": [
+    "→\\s*2"
+   ],
+   "B": [
+    "→\\s*3"
+   ]
+  },
+  "fi3-ma-aika-ja-lampotila|G3-850": {
+   "A": [
+    "Asema\\s*–\\s*Satama",
+    "kylällä\\s*viimeistään"
+   ],
+   "B": [
+    "Ranta\\s*–\\s*Jäähalli",
+    "museolla\\s*viimeistään"
+   ]
+  },
+  "fi3-ma-aika-ja-lampotila|G3-196": {
+   "A": [
+    "pakkasta\\s*on\\?.*→\\s*12",
+    "→\\s*−9"
+   ],
+   "B": [
+    "pakkasta\\s*on\\?.*→\\s*14",
+    "→\\s*−12"
+   ]
+  },
+  "fi3-ma-kertolasku-allekkain|G3-636": {
+   "A": [
+    "4\\s*·\\s*49",
+    "4\\s*·\\s*36"
+   ],
+   "B": [
+    "3\\s*·\\s*76",
+    "8\\s*·\\s*16"
+   ]
+  },
+  "fi3-ma-kertolasku-allekkain|G3-989": {
+   "A": [
+    "142\\s*·\\s*6",
+    "57\\s*·\\s*6"
+   ],
+   "B": [
+    "238\\s*·\\s*4",
+    "36\\s*·\\s*9"
+   ]
+  },
+  "fi3-ma-kertolasku-allekkain|G3-853": {
+   "A": [
+    "4\\s*·\\s*\\(3\\s*\\+\\s*5\\)",
+    "5\\s*\\+\\s*3\\s*·\\s*7"
+   ],
+   "B": [
+    "5\\s*·\\s*\\(9\\s*−\\s*3\\)",
+    "16\\s*\\+\\s*24\\s*:\\s*8"
+   ]
+  },
+  "fi3-ma-kertolasku-allekkain|G3-486": {
+   "A": [
+    "Kassassa\\s*on\\s*50",
+    "Aino\\s*ostaa\\s*3\\s*kirjaa"
+   ],
+   "B": [
+    "Kirjassa\\s*on\\s*60\\s*sivua",
+    "Pihalla\\s*on\\s*5\\s*penkkiä"
+   ]
+  },
+  "fi3-ma-murtoluvut|G2-154": {
+   "A": [
+    "→\\s*712",
+    "5\\s*8\\s*−\\s*2\\s*8"
+   ],
+   "B": [
+    "→\\s*310",
+    "6\\s*7\\s*−\\s*1\\s*7"
+   ]
+  },
+  "fi3-ma-desimaaliluvut-ja-raha|G3-195": {
+   "A": [
+    "→\\s*4,0",
+    "→\\s*0,2"
+   ],
+   "B": [
+    "→\\s*3,2",
+    "→\\s*0,1"
+   ]
+  },
+  "fi3-ma-desimaaliluvut-ja-raha|G3-640": {
+   "A": [
+    "3,70\\s*m",
+    "5\\s*euroa\\s*6\\s*senttiä"
+   ],
+   "B": [
+    "4,15\\s*m",
+    "9\\s*euroa\\s*2\\s*senttiä"
+   ]
+  },
+  "fi3-ma-desimaaliluvut-ja-raha|G3-181": {
+   "A": [
+    "6,85\\s*\\+\\s*3,45",
+    "14,35\\s*−\\s*6,80"
+   ],
+   "B": [
+    "8,45\\s*\\+\\s*2,75",
+    "15,25\\s*−\\s*6,70"
+   ]
+  },
+  "fi3-ma-desimaaliluvut-ja-raha|G3-641": {
+   "A": [
+    "2,15",
+    "3,95"
+   ],
+   "B": [
+    "8,90",
+    "2,95"
+   ]
+  },
+  "fi3-ma-yksikonmuunnokset|G3-638": {
+   "A": [
+    "→\\s*64",
+    "4\\s*cm\\s*7\\s*mm"
+   ],
+   "B": [
+    "→\\s*57",
+    "3\\s*cm\\s*8\\s*mm"
+   ]
+  },
+  "fi3-ma-yksikonmuunnokset|G3-176": {
+   "A": [
+    "5\\s*dm\\s*8\\s*cm",
+    "→\\s*3\\s*dm"
+   ],
+   "B": [
+    "6\\s*dm\\s*9\\s*cm",
+    "→\\s*30\\s*cm"
+   ]
+  },
+  "fi3-ma-yksikonmuunnokset|G3-639": {
+   "A": [
+    "pikajuoksu",
+    "2\\s*km\\s*40\\s*m"
+   ],
+   "B": [
+    "luokan\\s*ovelta",
+    "3\\s*km\\s*10\\s*m"
+   ]
+  },
+  "fi3-ma-yksikonmuunnokset|G3-294": {
+   "A": [
+    "voipaketti",
+    "3\\s*kg\\s*5\\s*g"
+   ],
+   "B": [
+    "kananmuna",
+    "1\\s*kg\\s*75\\s*g"
+   ]
+  },
+  "fi3-ma-yksikonmuunnokset|G3-180": {
+   "A": [
+    "4\\s*l\\s*6\\s*dl",
+    "iso\\s*keittokattila"
+   ],
+   "B": [
+    "3\\s*l\\s*7\\s*dl",
+    "kylpyamme"
+   ]
+  },
+  "fi3-ma-luvut-0-10000-ja-saannot|G3-171": {
+   "A": [
+    "5\\s*263",
+    "8\\s*000\\s*\\+\\s*200\\s*\\+\\s*6"
+   ],
+   "B": [
+    "9\\s*536",
+    "9\\s*000\\s*\\+\\s*300\\s*\\+\\s*6"
+   ]
+  },
+  "fi3-ma-luvut-0-10000-ja-saannot|G3-325": {
+   "A": [
+    "→\\s*1\\s*607",
+    "7\\s*052\\s*…\\s*7\\s*025"
+   ],
+   "B": [
+    "→\\s*6\\s*415",
+    "4\\s*308\\s*…\\s*4\\s*380"
+   ]
+  },
+  "fi3-ma-luvut-0-10000-ja-saannot|G3-328": {
+   "A": [
+    "meni\\s*koneeseen\\?.*→\\s*38",
+    "tulee\\s*koneesta\\?.*→\\s*42"
+   ],
+   "B": [
+    "meni\\s*koneeseen\\?.*→\\s*35",
+    "tulee\\s*koneesta\\?.*→\\s*36"
+   ]
+  },
+  "fi3-ma-luvut-0-10000-ja-saannot|G3-350": {
+   "A": [
+    "7\\s*·\\s*5\\s*=\\s*40",
+    "27\\s*\\+\\s*15"
+   ],
+   "B": [
+    "8\\s*·\\s*4\\s*=\\s*40",
+    "28\\s*\\+\\s*17"
+   ]
+  },
+  "fi3-ma-ohjelmointi|G3-210": {
+   "A": [
+    "käänny\\s*oikealle\\s*3\\.\\s*….*→\\s*liiku\\s*4\\s*ruutua",
+    "1\\.\\s*liiku\\s*2\\s*ruutua\\s*2\\.\\s*käänny\\s*oikealle\\s*3\\.\\s*liiku\\s*2\\s*ruutua\\s*Mihin"
+   ],
+   "B": [
+    "käänny\\s*vasemmalle\\s*3\\.\\s*….*→\\s*liiku\\s*3\\s*ruutua",
+    "1\\.\\s*liiku\\s*1\\s*ruutu\\s*2\\.\\s*käänny\\s*vasemmalle\\s*3\\.\\s*liiku\\s*2\\s*ruutua\\s*Mihin"
+   ]
+  },
+  "fi3-ma-tilastot-ja-todennakoisyys|G3-632": {
+   "A": [
+    "10,\\s*40,\\s*70,\\s*90",
+    "Lukeminen"
+   ],
+   "B": [
+    "20,\\s*60,\\s*80,\\s*100",
+    "Koulumatka"
+   ]
+  },
+  "fi3-aj-strategiat|G3-290": {
+   "A": [
+    "32\\s*:\\s*8",
+    "6\\s*rasiassa"
+   ],
+   "B": [
+    "28\\s*:\\s*7",
+    "Yksi\\s*lippu"
+   ]
+  },
+  "year-3-math-middle|G3-283": {
+   "A": [
+    "600\\s*\\+\\s*80\\s*="
+   ],
+   "B": [
+    "700\\s*\\+\\s*40\\s*="
+   ]
+  },
+  "year-3-math-beginning|G2-511": {
+   "A": [
+    "Puutarhassa\\s*on\\s*21"
+   ],
+   "B": [
+    "Viljolla\\s*on\\s*16"
+   ]
+  },
+  "year-3-math-beginning|G2-145": {
+   "A": [
+    "Laske\\.\\s*3\\s*·\\s*9\\s*=",
+    "puuttuu\\?\\s*4\\s*·\\s*=\\s*24"
+   ],
+   "B": [
+    "Laske\\.\\s*8\\s*·\\s*4\\s*=",
+    "puuttuu\\?\\s*·\\s*3\\s*=\\s*24"
+   ]
+  },
+  "year-3-math-middle|G3-354": {
+   "A": [
+    "→\\s*3\\.54",
+    "→\\s*6\\.29"
+   ],
+   "B": [
+    "→\\s*8\\.57",
+    "→\\s*3\\.28"
+   ]
+  },
+  "year-3-math-end|G3-356": {
+   "A": [
+    "Kello\\s*on\\s*9\\.50\\.",
+    "Kello\\s*on\\s*10\\.15\\."
+   ],
+   "B": [
+    "Kello\\s*on\\s*8\\.55\\.",
+    "Kello\\s*on\\s*9\\.30\\."
+   ]
+  },
+  "year-3-math-end|G3-639": {
+   "A": [
+    "uimahallin",
+    "5\\s*km\\s*20\\s*m"
+   ],
+   "B": [
+    "kävely\\s*koulun",
+    "1\\s*km\\s*60\\s*m"
+   ]
+  },
+  "year-3-math-end|G3-171": {
+   "A": [
+    "3\\s*871",
+    "6\\s*000\\s*\\+\\s*400\\s*\\+\\s*2"
+   ],
+   "B": [
+    "2\\s*946",
+    "4\\s*000\\s*\\+\\s*70\\s*\\+\\s*1"
+   ]
+  },
+  "year-3-math-end|G3-210": {
+   "A": [
+    "3\\.\\s*liiku\\s*3\\s*ruutua.*→\\s*käänny\\s*vasemmalle",
+    "→\\s*B"
+   ],
+   "B": [
+    "3\\.\\s*liiku\\s*3\\s*ruutua.*→\\s*käänny\\s*oikealle",
+    "→\\s*A"
+   ]
+  },
+  "fi3-ma-luvut-0-1000-pyoristaminen|G3-388": {
+   "A": [
+    "^833 163 350"
+   ],
+   "B": [
+    "^596 135 750"
+   ]
+  },
+  "fi3-ma-luvut-0-10000-ja-saannot|G3-326": {
+   "A": [
+    "^60 66",
+    "^78 64"
+   ],
+   "B": [
+    "^42 56",
+    "^92 76"
+   ]
+  },
+  "fi3-ma-murtoluvut|G3-315": {
+   "A": [
+    "5\\|8$"
+   ],
+   "B": [
+    "5\\|6$"
+   ]
+  },
+  "fi3-ma-murtoluvut|G3-406": {
+   "A": [
+    "^4 6 "
+   ],
+   "B": [
+    "^3 4 "
+   ]
+  },
+  "fi3-ma-geometria|G3-341": {
+   "A": [
+    "→ kulma 3b",
+    "→ kulma 7b"
+   ],
+   "B": [
+    "→ kulma 8b",
+    "→ kulma 2b"
+   ]
+  },
+  "fi3-ma-geometria|G2-253": {
+   "A": [
+    "^sieni"
+   ],
+   "B": [
+    "^omena"
+   ]
+  },
+  "year-3-math-beginning|G2-250": {
+   "A": [
+    "^2\\.15 3\\.10 2\\.30"
+   ],
+   "B": [
+    "^3\\.30 4\\.15 3\\.15"
+   ]
+  },
+  "placement-place-value|G3-283": {
+   "A": [
+    "700 \\+ 5 ="
+   ],
+   "B": [
+    "800 \\+ 1 ="
+   ]
+  },
+  "placement-multiplication-facts|G3-402": {
+   "A": [
+    "Laske\\. 8 · 6 =",
+    "puuttuu\\? · 6 = 30"
+   ],
+   "B": [
+    "Laske\\. 7 · 6 =",
+    "puuttuu\\? · 6 = 24"
+   ]
+  },
+  "placement-multiplication-facts|G3-311": {
+   "A": [
+    "^3 · 7 = 21",
+    "puuttuu\\? 2 · = 16"
+   ],
+   "B": [
+    "^4 · 5 = 20",
+    "puuttuu\\? 3 · = 15"
+   ]
+  },
+  "placement-multiplication-facts|G3-491": {
+   "A": [
+    "5 · 7 = 5 · 7",
+    "9 · 5 = 9 · 5"
+   ],
+   "B": [
+    "4 · 7 = 4 · 7",
+    "9 · 4 = 9 · 4"
+   ]
+  }
+ },
+ "instruction": {
+  "G3-282": "Lue tarkasti. Kirjoita luku tai ympyröi oikea luku.",
+  "G3-283": "Kokoa luku osista tai ympyröi oikea luku.",
+  "G3-633": "Laske päässä. Kirjoita vastaus.",
+  "G3-291": "Mieti, miten allekkain lasketaan. Ympyröi oikea vastaus.",
+  "G3-292": "Käytä vastakkaista laskutoimitusta. Kirjoita luku tai ympyröi oikea lasku.",
+  "G3-297": "Mieti, mitä sana tarkoittaa. Kirjoita luku tai ympyröi oikea luku.",
+  "G3-632": "Lue tutkimuksen tulokset. Kirjoita luku tai ympyröi oikea väli.",
+  "G3-183": "Lue taulukkoa. Kirjoita luku.",
+  "G2-507": "Mieti, miten voi käydä. Ympyröi oikea sana.",
+  "G3-850": "Lue aikataulua. Kirjoita minuutit tai ympyröi oikea vuoro.",
+  "G3-196": "Lue lämpötilat. Kirjoita luku tai ympyröi kylmin.",
+  "G3-636": "Kerro osissa: ensin kymmenet, sitten ykköset. Kirjoita luku.",
+  "G3-989": "Laske allekkain. Kirjoita vastaus ruutuun.",
+  "G3-853": "Laske. Kirjoita vastaus ruutuun.",
+  "G2-154": "Laske murtoluvuilla. Ympyröi oikea vastaus.",
+  "G3-195": "Mieti kokonaisia ja kymmenesosia. Kirjoita desimaaliluku tai ympyröi suurin luku.",
+  "G3-640": "Mieti pilkun paikkaa. Kirjoita luku tai ympyröi oikea hinta.",
+  "G3-181": "Laske hinnat allekkain. Kirjoita vastaus ruutuun.",
+  "G3-641": "Pyöristä hinnat täysiin euroihin. Kirjoita summa tai ympyröi kyllä tai ei.",
+  "G3-638": "Lue pituus viivaimesta tai muunna se millimetreiksi. Kirjoita luku.",
+  "G3-176": "Muunna tai vertaa pituuksia. Kirjoita luku tai ympyröi pisin.",
+  "G3-639": "Muista: 1 km = 1 000 m. Kirjoita luku tai ympyröi sopiva matka.",
+  "G3-294": "Muista: 1 kg = 1 000 g. Kirjoita luku tai ympyröi sopiva paino.",
+  "G3-180": "Muista: 1 l = 10 dl. Kirjoita luku tai ympyröi sopiva määrä.",
+  "G2-963": "Katso, loppuuko viiva pisteisiin. Ympyröi oikea vastaus.",
+  "G3-171": "Kokoa luku osista tai mieti numeron arvoa. Kirjoita luku tai ympyröi oikea vastaus.",
+  "G3-210": "Robotti katsoo punaisen nokan suuntaan. Aja ohjelma ja ympyröi oikea vastaus.",
+  "G3-197": "Kaikki kehyksen lohkot toistuvat. Kirjoita luku tai ympyröi oikea vastaus.",
+  "G3-182": "Lue ohje. Ympyröi oikea vastaus.",
+  "G3-008": "Mieti, mitä kertolasku tarkoittaa. Kirjoita luku tai ympyröi sopiva tarina.",
+  "G3-353": "Ympyröissä on kaksi ehtoa. A: vain vasen sopii, B: molemmat sopivat, C: vain oikea sopii, D: kumpikaan ei sovi. Ympyröi oikea kirjain.",
+  "G3-378": "Lapsilla ei ole keskenään samaa. Lue vihjeet ja ympyröi oikea vastaus.",
+  "G3-348": "Jokainen kuva on kerran joka rivillä, sarakkeessa ja laatikossa. Ympyröi puuttuva kuva.",
+  "G3-349": "Jokaisen rivin ja sarakkeen summa on taikaluku. Kirjoita luku.",
+  "G3-006": "Valitse oma tapa: piirrä, kokeile tai tee taulukko. Kirjoita vastaus.",
+  "G3-646": "Etsi kaikki vaihtoehdot järjestyksessä. Kirjoita luku tai ympyröi puuttuva luku.",
+  "G3-007": "Kokeile väitettä esimerkeillä. Ympyröi oikea vastaus.",
+  "G3-290": "Mieti, mitä laskussa tapahtuu. Ympyröi oikea vastaus.",
+  "G2-346": "Pyöristä luku lähimpään kymmeneen. Kirjoita se ruutuun.",
+  "G2-221": "Katso pistettä lukusuoralla. Ympyröi se täysi kymmen, jota se on lähempänä.",
+  "G3-388": "Pyöristä luku lähimpään sataan. Kirjoita se ruutuun.",
+  "G3-323": "Katso pistettä lukusuoralla. Ympyröi se täysi sata, jota se on lähempänä.",
+  "G3-389": "Pyöristä molemmat luvut lähimpään kymmeneen. Laske pyöristetyt luvut yhteen.",
+  "G2-255": "Laske allekkain. Aloita ykkösistä.",
+  "G2-258": "Laske allekkain. Aloita ykkösistä.",
+  "G3-359": "Laske allekkain. Kirjoita vastaus ruutuun.",
+  "G3-361": "Laske allekkain. Merkitse muistinumero, jos tarvitset sitä.",
+  "G2-256": "Vähennä allekkain. Aloita ykkösistä.",
+  "G3-360": "Vähennä allekkain. Lainaa, jos ylempi numero ei riitä.",
+  "G3-362": "Vähennä allekkain. Lainaa, jos ylempi numero ei riitä.",
+  "G3-485": "Lue tehtävä. Laske kahdessa vaiheessa. Kirjoita vastaus ruutuun.",
+  "G3-486": "Lue tehtävä. Laske ensin yksi asia ja sitten toinen. Kirjoita vastaus.",
+  "G3-402": "Käytä kuuden kertotaulua. Kirjoita luku.",
+  "G3-403": "Käytä seitsemän kertotaulua. Kirjoita luku.",
+  "G3-404": "Käytä kahdeksan kertotaulua. Kirjoita luku.",
+  "G3-405": "Käytä yhdeksän kertotaulua. Kirjoita luku.",
+  "G3-482": "Käytä kikkaa. Täytä ruudut yksi kerrallaan.",
+  "G3-410": "Käytä kikkaa. Täytä ruudut yksi kerrallaan.",
+  "G3-483": "Pilko kertolasku kahteen helppoon osaan. Kirjoita luku.",
+  "G3-407": "Kerro rivin alussa oleva luku sarakkeen ylimmällä luvulla. Täytä tyhjät ruudut.",
+  "G3-375": "Lue tehtävä. Ympyröi lasku, jolla saat vastauksen.",
+  "G3-376": "Lue tehtävä. Mieti ensin, mitä siinä kysytään. Kirjoita vastaus.",
+  "G3-374": "Lue tehtävä. Kirjoita vastaus ruutuun.",
+  "G3-369": "Käytä katon kolmea lukua. Täydennä kaksi kertolaskua ja kaksi jakolaskua.",
+  "G3-380": "Jaa kuvat tasan laatikoihin. Kirjoita, montako yksi laatikko saa ja montako jää yli.",
+  "G3-377": "Ympyröi yhtä suuria ryhmiä niin kuin laskussa. Kirjoita, montako ryhmää tuli ja montako jäi yli.",
+  "G3-382": "Mieti, jääkö jaossa jotain yli. Kirjoita luku tai ympyröi oikea jako.",
+  "G3-383": "Jakolasku on laskettu väärin: jakojäännös on liian suuri. Kirjoita oikea vastaus ja oikea jakojäännös.",
+  "G3-332": "Katso ensin, kuinka suuri yksi väli on. Lue sitten pylväät ja kirjoita luku.",
+  "G3-334": "Lue taulukko. Väritä jokaisesta luvusta pylväs.",
+  "G3-354": "Lue kello minuutin tarkkuudella. Ympyröi oikea aika.",
+  "G3-356": "Lisää tai vähennä aikaa. Kirjoita uusi kellonaika.",
+  "G3-344": "Katso kahta kelloa. Kirjoita, montako tuntia kului.",
+  "G3-345": "Lue lämpömittari. Kirjoita lämpötila.",
+  "G3-491": "Laske ensin kertotaulun lasku. Kirjoita, montako kymppiä tulee. Kirjoita lopuksi tulo.",
+  "G3-315": "Mikä osa kuviosta on väritetty? Kirjoita murtoluku.",
+  "G3-316": "Väritä niin monta osaa kuin murtoluku näyttää.",
+  "G3-319": "Katso kahta palkkia. Ympyröi suurempi murtoluku.",
+  "G3-406": "Lukusuora on jaettu yhtä suuriin osiin. Piirrä piste murtoluvun kohdalle.",
+  "G3-481": "Lukusuora nollasta yhteen on jaettu yhtä suuriin osiin. Kirjoita murtoluku, jonka piste näyttää.",
+  "G3-318": "Vedä viiva kuvasta yhtä suureen murtolukuun.",
+  "G3-322": "Vedä viiva kuvasta yhtä suureen murtolukuun.",
+  "G3-320": "Ympyröi kuvista murtoluvun kertoma osa. Kirjoita, montako niitä on.",
+  "G3-341": "Ympyröi suora kulma. Tarkista paperin kulmalla.",
+  "G3-340": "Muista: suorakulmiossa on neljä suoraa kulmaa. Ympyröi oikea vastaus.",
+  "G3-337": "Laske ruutujen sivut suorakulmion ympäri. Kirjoita piiri.",
+  "G3-313": "Laske suorakulmion ruudut. Täydennä kertolasku.",
+  "G3-342": "Montako symmetria-akselia kuviolla on? Kirjoita luku.",
+  "G2-253": "Väritä ruudut viivan toiselle puolelle niin, että kuvasta tulee symmetrinen.",
+  "G2-264": "Väritä ruudut viivan toiselle puolelle niin, että kuvasta tulee symmetrinen.",
+  "G3-325": "Vertaa ensin tuhansia, sitten satoja. Ympyröi oikea vastaus.",
+  "G3-329": "Etsi sääntö. Kirjoita puuttuvat luvut.",
+  "G3-326": "Etsi sääntö. Kirjoita puuttuvat luvut.",
+  "G3-328": "Kone tekee luvulle sen, mitä koneessa lukee. Kirjoita puuttuva luku.",
+  "G3-350": "Yhtäsuuruusmerkin molemmilla puolilla on yhtä paljon. Kirjoita puuttuva luku."
+ },
+ "keyNote": {
+  "G3-006": "Mikä tahansa tapa kelpaa, jos vastaus on oikein."
+ }
+}

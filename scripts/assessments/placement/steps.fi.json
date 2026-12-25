@@ -50,6 +50,10 @@
   [
    "fi2-ma-paassalasku-0-100",
    "1:mental-math-to-100"
+  ],
+  [
+   "fi3-ma-luvut-0-1000-pyoristaminen",
+   "3:mental-math-hundreds-tens"
   ]
  ],
  "place-value": [
@@ -76,6 +80,18 @@
   [
    "fi2-ma-luvut-0-1000",
    "2:compare-order-3-digit"
+  ],
+  [
+   "fi3-ma-luvut-0-1000-pyoristaminen",
+   "3:represent-numbers-to-1000"
+  ],
+  [
+   "fi3-ma-luvut-0-1000-pyoristaminen",
+   "3:rounding"
+  ],
+  [
+   "fi3-ma-luvut-0-10000-ja-saannot",
+   "3:compare-4-digit"
   ]
  ],
  "multiplication-facts": [
@@ -94,6 +110,18 @@
   [
    "fi2-ma-jakolasku",
    "3:mult-div-relationship"
+  ],
+  [
+   "fi3-ma-kertotaulut-6-9",
+   "3:times-tables#kuuden-kertotaulu"
+  ],
+  [
+   "fi3-ma-kertotaulut-6-9",
+   "3:times-tables#yhdeksan-kertotaulu"
+  ],
+  [
+   "fi3-ma-kertolasku-allekkain",
+   "3:times-tables#kerro-taysilla-kymmenilla"
   ]
  ]
 }

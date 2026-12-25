@@ -2044,6 +2044,1021 @@
     }
    ],
    "weeks": 3
+  },
+  {
+   "id": "fi3-ma-luvut-0-1000-pyoristaminen",
+   "slug": "luvut-0-1000-ja-pyoristaminen-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Luvut 0–1 000 ja pyöristäminen",
+   "metaTitle": "Luvut 0–1 000 ja pyöristäminen: matematiikka, 3. luokka",
+   "metaDescription": "Kolmannen luokan aloitus: tuhat on kymmenen sataa, lukujen lukeminen, sadat ja kymmenet päässä sekä pyöristäminen kymmeneen ja sataan. {L} oppituntia.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "tool": "place-value-lab",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-346",
+      "G2-221"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-388",
+      "G3-323"
+     ],
+     "tool": "rounding-hill",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-yhteenlasku-allekkain",
+   "slug": "yhteenlasku-allekkain-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Yhteenlasku allekkain",
+   "metaTitle": "Yhteenlasku allekkain: matematiikka, 3. luokka",
+   "metaDescription": "Yhteenlasku allekkain: ykköset, kymmenet ja sadat omissa sarakkeissaan, muistinumero, vaiheiden selittäminen ja summan arviointi. {L} oppituntia, 3. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255",
+      "G2-258"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#kolminumeroiset-luvut-allekkain",
+     "types": [
+      "G3-361"
+     ],
+     "tool": null,
+     "activity": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
+     "planDays": 1
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-vahennyslasku-allekkain",
+   "slug": "vahennyslasku-allekkain-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Vähennyslasku allekkain",
+   "metaTitle": "Vähennyslasku allekkain: matematiikka, 3. luokka",
+   "metaDescription": "Vähennyslasku allekkain: lainaaminen, lainaaminen nollan yli, tarkistus yhteenlaskulla ja kaksivaiheiset tehtävät. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#allekkain-ilman-lainaamista",
+     "types": [
+      "G2-256"
+     ],
+     "tool": "exchange-machine",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#lainaaminen",
+     "types": [
+      "G3-360"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose.2-nbt-b-7",
+     "planDays": 1
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#lainaaminen-nollan-yli",
+     "types": [
+      "G3-362"
+     ],
+     "tool": "exchange-machine",
+     "activity": "place-value-regroup.subtract-decompose-hundred.2-nbt-b-7",
+     "planDays": 2
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-kertotaulut-6-9",
+   "slug": "kertotaulut-6-9-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Kertotaulut 6–9",
+   "metaTitle": "Kertotaulut 6–9: jaksosuunnitelma, matematiikka 3. luokka",
+   "metaDescription": "Kertotaulut 6, 7, 8 ja 9, laskuvinkkejä vaikeisiin laskuihin, koko kertotaulu ja sanallisia kertolaskuja. {L} oppituntia ja tulostettavat tehtävät 3. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#kuuden-kertotaulu",
+     "types": [
+      "G3-402",
+      "G3-482"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G3-482": 1
+     },
+     "noHard": [
+      "G3-482"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#seitseman-kertotaulu",
+     "types": [
+      "G3-403",
+      "G3-482"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G3-482": 3
+     },
+     "noEasy": [
+      "G3-482"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#kahdeksan-kertotaulu",
+     "types": [
+      "G3-404"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#yhdeksan-kertotaulu",
+     "types": [
+      "G3-405"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:commutative",
+     "id": "3:commutative#kertotaulun-kikkoja",
+     "types": [
+      "G3-410"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#pilko-vaikea-lasku-ja-tayta-koko",
+     "types": [
+      "G3-483",
+      "G3-407"
+     ],
+     "tool": "folding-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#kerro-vai-jaa-sanallisia-tehtavia",
+     "types": [
+      "G3-375",
+      "G3-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "G3-375": 3
+     },
+     "prefer": [
+      "sanalliset-tehtavat-vaikea-leipomo-g3375-3",
+      "sanalliset-tehtavat-hedelmat-g3375-5",
+      "sanalliset-tehtavat-vihannekset-mv-g3376-4",
+      "sanalliset-tehtavat-vaikea-vihannekset-g3375-5"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-jakolasku",
+   "slug": "jakolasku-ja-jakojaannos-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Jakolasku ja jakojäännös",
+   "metaTitle": "Jakolasku ja jakojäännös: matematiikka, 3. luokka",
+   "metaDescription": "Jakolasku kertotaulujen avulla: kaksi tapaa jakaa, laskuperheet, jakojäännös ja laskusanat summa, erotus, tulo ja osamäärä. {L} oppituntia, 3. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#jaa-tasan-tai-tee-ryhmia-kaksi",
+     "types": [
+      "G3-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "id": "3:mult-div-relationship#kerto-ja-jakolaskuperheet",
+     "types": [
+      "G3-369"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "tool": "lids",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "jakojaannos-helppo-vihannekset-g3380-5",
+      "jakojaannos-hedelmat-g3380",
+      "jakojaannos-ajoneuvot-g3380-3"
+     ],
+     "avoid": [
+      "jakojaannos-luokkahuone-g3380-2"
+     ]
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#meneeko-jako-tasan",
+     "types": [
+      "G3-382",
+      "G3-383"
+     ],
+     "tool": "pair-gate",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-tilastot-ja-todennakoisyys",
+   "slug": "taulukot-diagrammit-ja-todennakoisyys-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Taulukot, diagrammit ja todennäköisyys",
+   "metaTitle": "Taulukot, diagrammit ja todennäköisyys | 3. luokka",
+   "metaDescription": "Lue ja laadi pylväsdiagrammeja, tee oma pieni tutkimus, täydennä taulukko ja pohdi, onko tapahtuma varma, mahdollinen vai mahdoton. {L} oppituntia.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kaaviot-elaintarhan-elaimet-g3334-2"
+     ],
+     "avoid": [
+      "kaaviot-lelut-g3334"
+     ]
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#oma-tutkimus-kysymyksesta-diagrammiin",
+     "types": [
+      "G3-632"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-507",
+      "G2-508"
+     ],
+     "tool": "draw-bag",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-aika-ja-lampotila",
+   "slug": "aika-ja-lampotila-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Aika ja lämpötila",
+   "metaTitle": "Aika ja lämpötila: jaksosuunnitelma, matematiikka 3. luokka",
+   "metaDescription": "Kello minuutin tarkkuudella, ajan kesto, bussin aikataulu sekä lämpömittari plussan ja pakkasen puolella. {L} oppituntia ja tulostettavat tehtävät 3. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:elapsed-duration",
+     "id": "3:elapsed-duration#kuinka-paljon-aikaa-kului",
+     "types": [
+      "G3-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:temperatures-below-zero",
+     "types": [
+      "G3-196"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-kertolasku-allekkain",
+   "slug": "kertolasku-allekkain-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Kertolasku allekkain",
+   "metaTitle": "Kertolasku allekkain: matematiikka, 3. luokka",
+   "metaDescription": "Kertolasku isommilla luvuilla: täydet kymmenet, kertominen osissa, kertolasku allekkain ja laskujärjestys. {L} oppituntia ja tulostettavat tehtävät 3. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#kerro-taysilla-kymmenilla",
+     "types": [
+      "G3-491"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:written-multiplication",
+     "types": [
+      "G3-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:order-of-operations",
+     "types": [
+      "G3-853"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "3:two-step-word-problems#kaksivaiheisia-tehtavia-kerto-ja-jakolasku",
+     "types": [
+      "G3-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-murtoluvut",
+   "slug": "murtoluvut-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Murtoluvut",
+   "metaTitle": "Murtoluvut: jaksosuunnitelma, matematiikka 3. luokka",
+   "metaDescription": "Murtoluvut: nimeäminen, vertailu, lukusuora, yhtä suuret murtoluvut ja samannimisten murtolukujen yhteenlasku. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-406",
+      "G3-481"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:equivalent-fractions",
+     "types": [
+      "G3-318",
+      "G3-322"
+     ],
+     "tool": "fraction-kitchen",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:fractions-same-denominator",
+     "types": [
+      "G2-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-desimaaliluvut-ja-raha",
+   "slug": "kymmenesosat-desimaaliluvut-ja-raha-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Kymmenesosat, desimaaliluvut ja raha",
+   "metaTitle": "Kymmenesosat, desimaaliluvut ja raha | 3. luokka",
+   "metaDescription": "Kymmenesosat ja desimaalipilkku: 1/10 on 0,1, hinnat ja pituudet desimaalilukuina, hintojen laskeminen ja arviointi. {L} oppituntia, 3. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:tenths-and-decimals",
+     "types": [
+      "G3-195"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:comma-notation-money-length",
+     "types": [
+      "G3-640"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "id": "3:estimate-by-rounding#riittaako-raha-arvioi-ostokset",
+     "types": [
+      "G3-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-yksikonmuunnokset",
+   "slug": "mittayksikot-ja-yksikonmuunnokset-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Mittayksiköt ja yksikönmuunnokset",
+   "metaTitle": "Mittayksiköt ja yksikönmuunnokset: matematiikka, 3. luokka",
+   "metaDescription": "Pituus, massa ja tilavuus: mm, cm, dm, m ja km, g ja kg sekä l ja dl. Arvioi, mittaa ja muunna yksiköitä. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G3-638"
+     ],
+     "tool": "ruler",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "types": [
+      "G3-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ma-geometria",
+   "slug": "geometria-jana-kulma-piiri-ja-pinta-ala-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Geometria: jana, kulma, piiri ja pinta-ala",
+   "metaTitle": "Geometria: jana, kulma, piiri ja pinta-ala | 3. luokka",
+   "metaDescription": "Geometrian käsitteitä 3. luokalla: piste, jana, suora ja kulma, nelikulmiot, piiri, pinta-ala ja symmetria. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "types": [
+      "G2-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "tool": "shape-stretcher",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ],
+     "tool": "unroll-tape",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ],
+     "tool": "baking-tray",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G2-253",
+      "G2-264"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-luvut-0-10000-ja-saannot",
+   "slug": "luvut-0-10000-ja-lukujonojen-saannot-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Luvut 0–10 000 ja lukujonojen säännöt",
+   "metaTitle": "Luvut 0–10 000 ja lukujonojen säännöt | 3. luokka",
+   "metaDescription": "Luvut 10 000:een asti, vertailu ja järjestäminen, lukujonon sääntö, lukukoneet ja puuttuva luku yhtälössä. {L} oppituntia, 3. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:thousand-bundled",
+     "id": "3:thousand-bundled#tuhannet-sadat-kymmenet-ja-ykkoset",
+     "types": [
+      "G3-171"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-329",
+      "G3-326"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:input-output",
+     "types": [
+      "G3-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:balance-equations",
+     "types": [
+      "G3-350"
+     ],
+     "tool": "number-balance",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ma-ohjelmointi",
+   "slug": "ohjelmointi-komennot-toisto-ja-virheet-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Ohjelmointi: komennot, toisto ja virheet",
+   "metaTitle": "Ohjelmointi: komennot, toisto ja virheet | 3. luokka",
+   "metaDescription": "Ohjelmointi 3. luokalla: robotin komennot, toistolohko, virheen etsiminen, piirto-ohje ja oman ajattelun näyttäminen. {L} oppituntia, 3. luokka.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:program-a-sequence",
+     "types": [
+      "G3-210"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:block-program-repeat",
+     "types": [
+      "G3-197"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:construction-program",
+     "types": [
+      "G3-182"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-aj-strategiat",
+   "slug": "paattely-ja-ratkaisustrategiat-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Päättely ja ratkaisustrategiat",
+   "metaTitle": "Päättely ja ratkaisustrategiat: ongelmanratkaisu, 3. luokka",
+   "metaDescription": "Ongelmanratkaisua 3. luokalle: valitse strategia, päättele vihjeistä, etsi kaikki vaihtoehdot ja perustele: aina, joskus vai ei koskaan? {L} oppituntia.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "looginen-paattely-helppo-merielama-g3353-5",
+      "looginen-paattely-vaikea-keittiovalineet-g3353-4"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
   }
  ],
  "plans": [
@@ -2111,6 +3126,49 @@
     "fi2-ma-luvut-0-1000",
     "fi2-ma-pituus-massa-tilavuus",
     "fi2-ma-raha"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ]
+  },
+  {
+   "id": "plan-3-math",
+   "slug": "vuosisuunnitelma-matematiikka-3-luokka",
+   "grade": "3",
+   "subject": "math",
+   "title": "Matematiikka, 3. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Matematiikan vuosisuunnitelma, 3. luokka",
+   "metaDescription": "Matematiikan vuosisuunnitelma 3. luokalle: {units} jaksoa järjestyksessä syksystä kevääseen, noin {weeks} kouluviikkoa, allekkainlaskut, kertotaulut ja murtoluvut.",
+   "units": [
+    "fi3-ma-luvut-0-1000-pyoristaminen",
+    "fi3-ma-yhteenlasku-allekkain",
+    "fi3-ma-vahennyslasku-allekkain",
+    "fi3-ma-kertotaulut-6-9",
+    "fi3-ma-jakolasku",
+    "fi3-ma-tilastot-ja-todennakoisyys",
+    "fi3-ma-aika-ja-lampotila",
+    "fi3-ma-kertolasku-allekkain",
+    "fi3-ma-murtoluvut",
+    "fi3-ma-desimaaliluvut-ja-raha",
+    "fi3-ma-yksikonmuunnokset",
+    "fi3-ma-geometria",
+    "fi3-ma-luvut-0-10000-ja-saannot",
+    "fi3-ma-ohjelmointi"
    ],
    "free": [
     {

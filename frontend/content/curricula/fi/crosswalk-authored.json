@@ -19680,10 +19680,10 @@
     },
     {
      "id": "MA.3-6.T2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "S2: decimals as part of the place-value system and their link to fractions.",
+   "why": "S2: decimals as part of the place-value system and their link to fractions. T2: the class builds a map of connections around 0,3 (3/10, 3 dm, 30 cents, a place on the number line) and the child names what joins them and adds a branch (fi-units-math-3, 2026-12-25).",
    "review": "fi-math 2026-12-25"
   },
   "3:block-program-repeat": {

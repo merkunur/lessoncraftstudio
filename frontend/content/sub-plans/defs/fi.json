@@ -1915,7 +1915,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Auta kilpikonnaa löytämään vesimeloni"
     }
    ]
   },
@@ -1954,7 +1955,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-412"
+     "type": "G1-412",
+     "title": "Etsi seitsemän virhettä: Puistossa"
     }
    ]
   },
@@ -1975,7 +1977,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-559"
+     "type": "G1-559",
+     "title": "Vähennä ykkösiä"
     },
     {
      "key": "math",
@@ -1993,7 +1996,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-420"
+     "type": "G1-420",
+     "title": "Auta lokkia löytämään vene"
     }
    ]
   },
@@ -2032,7 +2036,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-412"
+     "type": "G1-412",
+     "title": "Etsi seitsemän virhettä: Joen rannalla"
     }
    ]
   },
@@ -2053,7 +2058,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-559"
+     "type": "G1-559",
+     "title": "Vähennä ykkösiä"
     },
     {
      "key": "math",
@@ -2110,7 +2116,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:find-the-differences",
-     "type": "G1-412"
+     "type": "G1-412",
+     "title": "Etsi seitsemän virhettä: Järven rannalla"
     }
    ]
   },
@@ -2131,7 +2138,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-559"
+     "type": "G1-559",
+     "title": "Vähennä ykkösiä"
     },
     {
      "key": "math",
@@ -2149,7 +2157,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-421"
+     "type": "G1-421",
+     "title": "Auta maaoravaa tammenterhon luo"
     }
    ]
   },
@@ -2405,7 +2414,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä"
     },
     {
      "key": "math",
@@ -2483,7 +2493,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä"
     },
     {
      "key": "math",
@@ -2561,7 +2572,8 @@
      "key": "morning",
      "minutes": 10,
      "point": "1:mental-math-to-100",
-     "type": "G1-558"
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä"
     },
     {
      "key": "math",
@@ -2579,7 +2591,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?"
     }
    ]
   },
@@ -2657,7 +2670,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?"
     }
    ]
   },
@@ -2696,7 +2710,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:skip-count-5-10-100",
-     "type": "G2-392"
+     "type": "G2-392",
+     "title": "Laske viiden välein vuoren luo"
     }
    ]
   },
@@ -2735,7 +2750,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-423"
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?"
     }
    ]
   },
@@ -2852,7 +2868,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Laske matkalla vehnän luo"
     }
    ]
   },
@@ -2891,7 +2908,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-424"
+     "type": "G1-424",
+     "title": "Auta mehiläistä keräämään kaikki auringonkukat"
     }
    ]
   },
@@ -2930,7 +2948,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:add-sub-within-100-practice",
-     "type": "G2-393"
+     "type": "G2-393",
+     "title": "Laske matkalla repun luo"
     }
    ]
   },
@@ -2969,7 +2988,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-424"
+     "type": "G1-424",
+     "title": "Auta rapua keräämään kaikki simpukankuoret"
     }
    ]
   },
@@ -3086,7 +3106,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "2:find-differences",
-     "type": "G2-388"
+     "type": "G2-388",
+     "title": "Etsi kymmenen virhettä: Puutarhassa"
     }
    ]
   },
@@ -3125,7 +3146,8 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
-     "type": "G1-425"
+     "type": "G1-425",
+     "title": "Vie kala turvallisesti korallin luo"
     }
    ]
   },
@@ -3203,7 +3225,1611 @@
      "key": "closing",
      "minutes": 10,
      "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Vie perhonen turvallisesti ruusun luo"
+    }
+   ]
+  },
+  {
+   "id": "mat3-early",
+   "slug": "sijaistunti-matematiikka-3-luokka-syksy",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: syksy",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, syksy",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "mat3-middle",
+   "slug": "sijaistunti-matematiikka-3-luokka-talvi",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: talvi",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, talvi",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "mat3-late",
+   "slug": "sijaistunti-matematiikka-3-luokka-kevat",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kevät",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kevät",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-1",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 1",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 1",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G1-438"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Kenen leija tai ilmapallo se on?"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-2",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 2",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 2",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-3",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 3",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 3",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-446"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G1-438"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-296"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-4",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 4",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 4",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:subtract-with-blocks",
+     "type": "G2-513"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-5",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 5",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 5",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:calendar",
+     "type": "G2-296"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-6",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 6",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 6",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-with-blocks",
+     "type": "G1-573"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Auta kastemato lehden luo"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-7",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 7",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 7",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-388"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-8",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 8",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 8",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-558",
+     "title": "Vähennä täysiä kymmeniä"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-12-24",
+     "type": "G3-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Lyhin reitti paketin luo"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-9",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 9",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 9",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-10",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 10",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 10",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Lyhin reitti mekaanikon luo"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-11",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 11",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 11",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-365"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-12",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 12",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 12",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-13",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 13",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 13",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-359"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-485"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-14",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 14",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 14",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:mental-math-to-100",
+     "type": "G1-559"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-371"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-15",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 15",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 15",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:mass-grams",
+     "type": "G2-261"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Etsi kymmenen virhettä: Puutarhassa"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-16",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 16",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 16",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
      "type": "G1-425"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-17",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 17",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 17",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "2:mass-grams",
+     "type": "G2-261"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-18",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 18",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 18",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:round-to-ten",
+     "type": "G2-346"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-19",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 19",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 19",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-20",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 20",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 20",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-21",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 21",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 21",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-367"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-22",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 22",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 22",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-372"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Laske matkalla vehnän luo"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-23",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 23",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 23",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-486"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-24",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 24",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 24",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mult-div-relationship",
+     "type": "G3-369"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-25",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 25",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 25",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:two-step-word-problems",
+     "type": "G3-486"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:chance-more-likely",
+     "type": "G3-484"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-26",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 26",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 26",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-27",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 27",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 27",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:compare-fractions",
+     "type": "G3-319"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-28",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 28",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 28",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:add-subtract-time",
+     "type": "G3-356"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-29",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 29",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 29",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-30",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 30",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 30",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-491"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-31",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 31",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 31",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:fraction-of-set",
+     "type": "G3-320"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-32",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-32",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 32",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 32",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:symmetry",
+     "type": "G3-342"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-33",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-33",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 33",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 33",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-34",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-34",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 34",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 34",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-35",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-35",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 35",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 35",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-36",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-36",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 36",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 36",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:parity-of-sums",
+     "type": "G3-386"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-37",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-37",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 37",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 37",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:input-output",
+     "type": "G3-328"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:fraction-unit-build",
+     "type": "G3-315"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279"
+    }
+   ]
+  },
+  {
+   "id": "mat3-viikko-38",
+   "slug": "sijaistunti-matematiikka-3-luokka-viikko-38",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Matematiikan sijaistunti, 3. luokka: kouluviikko 38",
+   "metaTitle": "Matematiikan sijaistunti 3. luokalle, kouluviikko 38",
+   "metaDescription": "Matematiikan sijaistunti 3. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "3:muldiv-word-problems",
+     "type": "G3-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
     }
    ]
   }

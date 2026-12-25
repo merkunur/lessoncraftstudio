@@ -22,3 +22,6 @@ module.exports[1] = { ...(module.exports[1] || {}), math: require('./sub-pool.fi
 
 // (fi-units-math-2)
 module.exports[2] = { ...(module.exports[2] || {}), math: require('./sub-pool.fi-math-2.js') };
+
+// (fi-units-math-3)
+module.exports[3] = { ...(module.exports[3] || {}), math: require('./sub-pool.fi-math-3.js') };

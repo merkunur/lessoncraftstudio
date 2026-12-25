@@ -148,7 +148,9 @@ export function layoutOf(f: CheckScreenForm): CheckLayout {
   return { parts: f.sections.map((s) => ({ part: s.part, n: s.answers ? s.answers.length : 0, paper: !!s.paper || !s.answers, ...(s.alt ? { alt: true } : {}) })) };
 }
 const CHECK_ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const norm = (s: string) => s.normalize('NFC').replace(/\s+/g, ' ').trim();
+/** the gap of the thousands is a way of printing, not part of the answer: 3010, 3 010, 3.010 and 3,010 are the same number */
+const ungroup = (s: string) => s.replace(/(^|[^\d.,])([1-9]\d{0,2}(?:[ .,]\d{3})+)(?![.,]?\d)/g, (_m, before: string, num: string) => before + num.replace(/\D/g, ''));
+const norm = (s: string) => ungroup(s.normalize('NFC').replace(/\s+/g, ' ').trim());
 /**
  * a write box: right when it holds the key's answer as printed; a capital FIRST letter where the key starts small is
  * also right ("Dog" for "dog": children capitalise a first word), a missing capital is not ("hund" for "Hund", "anna"

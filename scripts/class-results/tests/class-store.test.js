@@ -513,6 +513,8 @@ const SUB = { userId: 'sub', usable: true, names: true }, SUB2 = { userId: 'sub2
     ok(!S.gradeCard([W('Hund')], ['hund']) && !S.gradeCard([W('12')], ['1 2']) && !S.gradeCard([W('dog')], ['DOG']) && !S.gradeCard([W('dog')], ['dOg']), 'a write box: a missing capital, other letters in another case, or a space inside is another answer');
     ok(S.gradeCard([W('dog')], ['Dog']) && S.gradeCard([W('ört')], ['Ört']), 'a write box: a capital first letter where the key starts small is right (a child capitalises a first word)');
     ok(S.gradeCard([C(4, [0, 2])], [[2, 0]]) && !S.gradeCard([C(4, [0, 2])], [[0]]) && !S.gradeCard([C(4, [0, 2])], [[0, 1, 2]]), 'a choice: exactly the right options, in any order; one missing or one too many is wrong');
+    ok(['3010', '3 010', '3\u00a0010', '3.010', '3,010'].every((v) => ['3\u00a0010', '3010', '3.010', '3,010'].every((k) => S.gradeCard([W(k)], [v]))) && S.gradeCard([W('1\u00a0200 m')], ['1200 m']), 'the gap of the thousands is not part of the answer');
+    ok(!S.gradeCard([W('3\u00a0010')], ['3 01']) && !S.gradeCard([W('3\u00a0010')], ['3001']) && !S.gradeCard([W('3010')], ['30 10']) && !S.gradeCard([W('3,5')], ['35']) && !S.gradeCard([W('0,125')], ['125']) && !S.gradeCard([W('12.30')], ['1230']), 'another number, a decimal and a time stay what they are');
     ok(!S.gradeCard([W('5'), W('7')], ['5', '']), 'a card with two boxes is right only when both are');
     const AREA = [Object.assign(W('6'), { swap: 1 }), Object.assign(W('8'), { swap: 0 }), W('48')];
     ok(S.gradeCard(AREA, ['6', '8', '48']) && S.gradeCard(AREA, ['8', '6', '48']), 'the two factors of an area are right in both orders');

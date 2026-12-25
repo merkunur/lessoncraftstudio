@@ -14257,5 +14257,33 @@
   "K-172": {
     "title": "My Sleep and Move Week (Finnish)",
     "instruction": "Colour the moon in the morning and the shoe in the afternoon. Colour the circle under a face."
+  },
+  "G3-048": {
+    "title": "My Herbarium: Collect, Press and Name",
+    "instruction": "Order the steps. Fill in the label of your plant."
+  },
+  "G3-049": {
+    "title": "From the Forest: Paper, House and Heat",
+    "instruction": "What is made of the tree? Match and number."
+  },
+  "G3-050": {
+    "title": "The Saimaa Ringed Seal",
+    "instruction": "Read about the seal. Look at the chart and answer."
+  },
+  "G3-082": {
+    "title": "Why Do the Seasons Change?",
+    "instruction": "Which month is it? Write the letter. Check a box."
+  },
+  "G3-164": {
+    "title": "Granite and other rocks",
+    "instruction": "Color the three minerals of granite. What is the rock like?"
+  },
+  "G3-165": {
+    "title": "The Baltic Sea is not well: what can we do?",
+    "instruction": "Put three steps in order. Does the act help the sea?"
+  },
+  "G3-166": {
+    "title": "Weather or climate? What has already changed in Finland",
+    "instruction": "Sort weather and climate. Read the graph."
   }
 }

@@ -12974,6 +12974,55 @@
    "strand": "Health",
    "code": "READINESS:sleep-and-move-week",
    "skill": "Keep a picture diary of sleep, moving and how the day felt for a week, and find one thing that does you good"
+  },
+  {
+   "tp": "3:herbarium",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:herbarium",
+   "skill": "Collect, press and label a common plant and name its parts."
+  },
+  {
+   "tp": "3:uses-of-the-forest",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:uses-of-the-forest",
+   "skill": "Follow wood from the forest to paper, house and heat, and see that the forest has many users."
+  },
+  {
+   "tp": "3:saimaa-ringed-seal",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:saimaa-ringed-seal",
+   "skill": "Describe the life of the Saimaa ringed seal and read how its numbers have grown."
+  },
+  {
+   "tp": "3:why-the-seasons-change",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "READINESS:why-the-seasons-change",
+   "skill": "Explain the seasons with the tilt of the Earth and its way round the Sun."
+  },
+  {
+   "tp": "3:finnish-rocks",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "READINESS:finnish-rocks",
+   "skill": "Name the three minerals of granite and describe a rock by its look and feel."
+  },
+  {
+   "tp": "3:baltic-sea-care",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:baltic-sea-care",
+   "skill": "Put the causes and effects of eutrophication in order and choose actions that help the Baltic Sea."
+  },
+  {
+   "tp": "3:climate-is-changing",
+   "grade": "3",
+   "strand": "Earth Science",
+   "code": "READINESS:climate-is-changing",
+   "skill": "Tell weather from climate, read a graph of mean temperatures in Finland and choose what each of us can do."
   }
  ]
 }

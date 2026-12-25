@@ -20,6 +20,14 @@
      "line": "YM.3-6.S4 YM.3-6.T9 YM.3-6.T8"
     },
     {
+     "point": "3:tick-check",
+     "types": [
+      "G3-872"
+     ],
+     "title": "Punkkitarkastus retken jälkeen",
+     "line": "YM.3-6.S2 YM.3-6.T8"
+    },
+    {
      "point": "3:herbarium",
      "needs": "fi-science-6",
      "title": "Kasvio: kerään, prässään ja nimeän",
@@ -62,14 +70,6 @@
      ],
      "title": "Suojaväri: kuka katoaa taustaan?",
      "line": "YM.3-6.S5 YM.3-6.T15 YM.3-6.T6"
-    },
-    {
-     "point": "3:tick-check",
-     "types": [
-      "G3-872"
-     ],
-     "title": "Punkkitarkastus retken jälkeen",
-     "line": "YM.3-6.S2 YM.3-6.T8"
     }
    ]
   },
@@ -549,20 +549,20 @@
    "weeks": 2,
    "points": [
     {
-     "point": "3:weather-data",
-     "types": [
-      "G3-864"
-     ],
-     "title": "Luokan sääasema: taulukko ja pylväät",
-     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T6 YM.3-6.T11"
-    },
-    {
      "point": "3:thermometer",
      "types": [
       "G3-345"
      ],
      "title": "Lämpötilan mittaaminen: luen asteikon",
      "line": "YM.3-6.S5 YM.3-6.T5"
+    },
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "title": "Luokan sääasema: taulukko ja pylväät",
+     "line": "YM.3-6.S4 YM.3-6.T5 YM.3-6.T6 YM.3-6.T11"
     },
     {
      "point": "3:weather-forecast-online",

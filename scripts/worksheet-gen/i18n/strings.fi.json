@@ -7840,5 +7840,405 @@
     "title": "Metsäretki: katson, kuuntelen ja etsin",
     "instruction": "Katso, kuuntele ja tunnustele. Väritä ympyrä, kun löydät.",
     "printTitle": "Metsäretki: katson, kuuntelen ja etsin"
+  },
+  "G1-874": {
+    "title": "Maaperän tutkijat: hiekka, savi ja multa",
+    "instruction": "Lue vihje. Rastita oikea maalaji. Korjaa väärä lause.",
+    "printTitle": "Maaperän tutkijat: hiekka, savi ja multa"
+  },
+  "G2-029": {
+    "title": "Kuka elää missä? Eläimiä Lapista saaristoon",
+    "instruction": "Lue eläimestä. Kirjoita, missä se elää. Rastita.",
+    "printTitle": "Kuka elää missä? Eläimiä Lapista saaristoon"
+  },
+  "G3-021": {
+    "title": "Suomen suurpedot: karhu, susi, ilves ja ahma",
+    "instruction": "Lue taulukko. Kirjoita, mikä peto sopii vihjeeseen. Rastita.",
+    "printTitle": "Suomen suurpedot: karhu, susi, ilves ja ahma"
+  },
+  "G3-022": {
+    "title": "Laulujoutsen ja merikotka palasivat",
+    "instruction": "Mikä vaara, mikä apu? Yhdistä ja rastita."
+  },
+  "G3-023": {
+    "title": "Keuhkot: mitä tapahtuu, kun hengitän?",
+    "instruction": "Numeroi, täydennä teksti ja laske hengityksesi.",
+    "printTitle": "Keuhkot: mitä tapahtuu, kun hengitän?"
+  },
+  "G3-024": {
+    "title": "Sekoitamme neljä ainetta: mitä tapahtuu?",
+    "instruction": "Lue havainnot. Mikä aine se on? Kirjoita ja rastita.",
+    "printTitle": "Sekoitamme neljä ainetta: mitä tapahtuu?"
+  },
+  "G3-025": {
+    "title": "Erottelen seoksen: magneetti, vesi ja suodatin",
+    "instruction": "Numeroi työvaiheet. Mikä keino sopii? Rastita.",
+    "printTitle": "Erottelen seoksen: magneetti, vesi ja suodatin"
+  },
+  "G3-027": {
+    "title": "Parempi koulureppu",
+    "instruction": "Yhdistä ongelma ja ratkaisu. Piirrä oma suunnitelma. Rastita."
+  },
+  "G3-029": {
+    "title": "Suunnistus koulun pihalla: suuntaan kartan",
+    "instruction": "Etsi rastit kartalta. Missä rasti on? Kirjoita numero. Rastita.",
+    "printTitle": "Suunnistus koulun pihalla: suuntaan kartan"
+  },
+  "G3-030": {
+    "title": "Suunnittelemme luokkaretken",
+    "instruction": "Lue taulukkoa ja vastaa. Valitse kohde ja tee aikataulu."
+  },
+  "G3-031": {
+    "title": "Pelasta turvallisesti: ojenna pitkä apu",
+    "instruction": "Numeroi, miten autat. Rastita ja korjaa.",
+    "printTitle": "Pelasta turvallisesti: ojenna pitkä apu"
+  },
+  "G3-042": {
+    "title": "Tunturit, vaarat, järvet, pellot ja saaristo",
+    "instruction": "Etsi alueet kartalta. Mikä maisema se on? Vastaa."
+  },
+  "G3-048": {
+    "title": "Kasvio: kerään, prässään ja nimeän",
+    "instruction": "Nimeä kasvin osat ja numeroi työvaiheet. Täytä nimilappu.",
+    "printTitle": "Kasvio: kerään, prässään ja nimeän"
+  },
+  "G3-049": {
+    "title": "Puun matka: metsästä kirjaksi, taloksi ja lämmöksi",
+    "instruction": "Mitä puusta tehdään? Yhdistä ja numeroi. Kuka käyttää metsää? Kirjoita."
+  },
+  "G3-050": {
+    "title": "Saimaannorppa: koti vain yhdessä järvessä",
+    "instruction": "Lue kaaviota ja vastaa. Mikä auttaa missäkin vaarassa? Yhdistä. Rastita.",
+    "printTitle": "Saimaannorppa: koti vain yhdessä järvessä"
+  },
+  "G3-071": {
+    "title": "Suomen 19 maakuntaa",
+    "instruction": "Kirjoita maakuntien nimet. Käytä sanalistaa."
+  },
+  "G3-072": {
+    "title": "Suomen kaupunkeja, järviä ja jokia",
+    "instruction": "Etsi järvet, joet ja kaupungit. Kirjoita kirjain tai numero. Rastita."
+  },
+  "G3-073": {
+    "title": "Naapurit ja Euroopan maita",
+    "instruction": "Etsi maat ja pääkaupungit. Kirjoita ja rastita."
+  },
+  "G3-082": {
+    "title": "Miksi vuodenajat vaihtuvat?",
+    "instruction": "Kirjoita kirjaimet. Väritä Maan valoisa puoli."
+  },
+  "G3-083": {
+    "title": "Jokaisenoikeudet: mitä saan ja mitä en saa tehdä?",
+    "instruction": "Lue tilanne ja päätä, mitä teet. Rastita. Korjaa väärä lause."
+  },
+  "G3-084": {
+    "title": "Marjoja ja sieniä metsästä: jätän osan seuraavalle",
+    "instruction": "Lue satotaulukkoa. Vastaa ja rastita.",
+    "printTitle": "Marjoja ja sieniä metsästä: jätän osan seuraavalle"
+  },
+  "G3-085": {
+    "title": "Hyvä elämä: kana, lehmä, koira ja poro",
+    "instruction": "Mitä eläin tarvitsee? Lue vihje ja kirjoita eläin. Rastita ja korjaa.",
+    "printTitle": "Hyvä elämä: kana, lehmä, koira ja poro"
+  },
+  "G3-087": {
+    "title": "Uusi elämä: hedelmöityneestä munasolusta vauvaksi",
+    "instruction": "Numeroi, miten uusi elämä kasvaa. Täydennä teksti. Rastita."
+  },
+  "G3-089": {
+    "title": "Energiaketju: koskesta lampuksi",
+    "instruction": "Numeroi kaksi energiaketjua. Rastita.",
+    "printTitle": "Energiaketju: koskesta lampuksi"
+  },
+  "G3-127": {
+    "title": "Papu kasvaa: mittaan ja piirrän kuvaajan",
+    "instruction": "Lue mittaukset. Piirrä pylväät ja laske kasvu. Rastita.",
+    "printTitle": "Papu kasvaa: mittaan ja piirrän kuvaajan"
+  },
+  "G3-164": {
+    "title": "Graniitti ja muut kivet: kolme väriä yhdessä kivessä",
+    "instruction": "Väritä mineraalit ja kirjoita nimet. Lajittele kivet.",
+    "printTitle": "Graniitti ja muut kivet: kolme väriä yhdessä kivessä"
+  },
+  "G3-165": {
+    "title": "Itämeri voi huonosti: mitä voimme tehdä?",
+    "instruction": "Numeroi syyt ja seuraukset. Auttaako teko? Vastaa ja rastita.",
+    "printTitle": "Itämeri voi huonosti: mitä voimme tehdä?"
+  },
+  "G3-166": {
+    "title": "Sää vai ilmasto? Mitä Suomessa on jo muuttunut",
+    "instruction": "Lajittele. Lue kaaviota ja vastaa. Yhdistä, kuka tekee mitä."
+  },
+  "G3-202": {
+    "title": "T-paidan pitkä matka",
+    "instruction": "Numeroi, mitä paidalle tapahtuu. Yhdistä vaihe ja luonnonvara. Rastita."
+  },
+  "G3-209": {
+    "title": "Syöte, käsittely, tuloste: pullonpalautusautomaatti",
+    "instruction": "Täydennä taulukko. Numeroi laitteen vaiheet. Rastita.",
+    "printTitle": "Syöte, käsittely, tuloste: pullonpalautus­automaatti"
+  },
+  "G3-213": {
+    "title": "Mikä kasvi? Määrityskaava",
+    "instruction": "Kulje määrityskaavaa pitkin. Kirjoita kasvin nimi.",
+    "printTitle": "Mikä kasvi? Määrityskaava"
+  },
+  "G3-214": {
+    "title": "Pyöräilijän merkit ja säännöt",
+    "instruction": "Lue tilanne. Rastita, miten pyöräilijä toimii. Korjaa väärä lause."
+  },
+  "G3-215": {
+    "title": "Luuranko ja lihakset",
+    "instruction": "Nimeä käsivarren osat. Rastita ja korjaa väärä lause."
+  },
+  "G3-216": {
+    "title": "Sydän ja syke: mittaan pulssin",
+    "instruction": "Laske syke minuutissa. Piirrä pylväät. Rastita ja korjaa.",
+    "printTitle": "Sydän ja syke: mittaan pulssin"
+  },
+  "G3-217": {
+    "title": "Ruoan matka suusta suolistoon",
+    "instruction": "Numeroi ruoan matka. Missä se tapahtuu? Kirjoita ja rastita."
+  },
+  "G3-218": {
+    "title": "Painovoima vetää kaiken alas",
+    "instruction": "Mitä putoavalle esineelle tapahtuu? Rastita ja korjaa."
+  },
+  "G3-219": {
+    "title": "Ramppi: mikä rullaa pisimmälle?",
+    "instruction": "Lue kaaviota ja laske. Mikä pidetään samana? Rastita.",
+    "printTitle": "Ramppi: mikä rullaa pisimmälle?"
+  },
+  "G3-220": {
+    "title": "Ihminen avaruudessa: aikajana",
+    "instruction": "Yhdistä vuosi ja tapahtuma. Laske vuosien väli. Rastita ja korjaa.",
+    "printTitle": "Ihminen avaruudessa: aikajana"
+  },
+  "G3-222": {
+    "title": "Mitä ohjelma ohjaa? Laitteita arjessa",
+    "instruction": "Mihin laite reagoi? Yhdistä ja numeroi. Rastita.",
+    "printTitle": "Mitä ohjelma ohjaa? Laitteita arjessa"
+  },
+  "G3-224": {
+    "title": "Elämää järvessä",
+    "instruction": "Miten eläin on sopeutunut? Rastita. Lue ravintoketjua ja vastaa."
+  },
+  "G3-225": {
+    "title": "Elämää Itämeressä",
+    "instruction": "Järvestä, merestä vai molemmista? Rastita. Lue taulukkoa ja laske."
+  },
+  "G3-226": {
+    "title": "Haavimme rannassa: kenttätutkimus",
+    "instruction": "Lue kenttälomaketta. Vastaa ja rastita. Täytä oma lomake.",
+    "printTitle": "Haavimme rannassa: kenttätutkimus"
+  },
+  "G3-227": {
+    "title": "Ruokahävikki: punnitsemme koulun lautastähteet",
+    "instruction": "Lue taulukkoa ja laske. Ympyröi hyvät keinot. Rastita."
+  },
+  "G3-228": {
+    "title": "Luokan ympäristöprojekti",
+    "instruction": "Tee suunnitelma: kuka, mitä ja milloin? Kirjoita ja rastita."
+  },
+  "G3-240": {
+    "title": "Missä suomalaiset asuvat?",
+    "instruction": "Lue väkilukuja taulukosta. Vastaa ja rastita."
+  },
+  "G3-412": {
+    "title": "Hauki, sammakko ja sudenkorento: kuka hengittää kiduksilla?",
+    "instruction": "Mille eläimelle lause sopii? Rastita. Korjaa väärä lause."
+  },
+  "G3-421": {
+    "title": "Paperista vahva: taitan, rullaan, laskostan",
+    "instruction": "Lue kaaviota ja laske. Missä muoto auttaa? Yhdistä.",
+    "printTitle": "Paperista vahva: taitan, rullaan, laskostan"
+  },
+  "G3-422": {
+    "title": "Keinulauta ja tasapaino",
+    "instruction": "Mitä tapahtuu? Kirjoita: vasen, oikea tai tasapaino. Rastita ja korjaa."
+  },
+  "G3-423": {
+    "title": "Mitä tuli tarvitsee? Palamisen kolme ehtoa",
+    "instruction": "Mikä ehto poistetaan, kun tuli sammuu? Kirjoita, rastita ja korjaa.",
+    "printTitle": "Mitä tuli tarvitsee? Palamisen kolme ehtoa"
+  },
+  "G3-424": {
+    "title": "Miten tuli sammutetaan? Kansi, vesi vai sammutuspeite",
+    "instruction": "Lue tilanne. Rastita ja korjaa väärä lause."
+  },
+  "G3-428": {
+    "title": "Soittokello ja taskulamppu: näin ne toimivat",
+    "instruction": "Numeroi, miten soittokello toimii. Rastita ja korjaa.",
+    "printTitle": "Soittokello ja taskulamppu: näin ne toimivat"
+  },
+  "G3-430": {
+    "title": "Pyörä, bussi, juna vai auto?",
+    "instruction": "Lue taulukkoa matkasta. Vertaa ja vastaa. Korjaa väärä lause."
+  },
+  "G3-431": {
+    "title": "Lähiruokaa vai kaukaa?",
+    "instruction": "Milloin se on Suomessa parhaimmillaan? Lue ja vastaa."
+  },
+  "G3-432": {
+    "title": "Kompassi ja aurinko: missä on pohjoinen?",
+    "instruction": "Kulje reittiä ilmansuuntien mukaan. Täydennä lauseet.",
+    "printTitle": "Kompassi ja aurinko: missä on pohjoinen?"
+  },
+  "G3-583": {
+    "title": "Kitka: liukas vai pitävä?",
+    "instruction": "Kasvaako vai pieneneekö kitka? Rastita ja päättele.",
+    "printTitle": "Kitka: liukas vai pitävä?"
+  },
+  "G3-585": {
+    "title": "Mihin magneetti tarttuu?",
+    "instruction": "Lue kokeen tulos. Vastaa, rastita ja korjaa."
+  },
+  "G3-598": {
+    "title": "Suojaväri: kuka katoaa taustaan?",
+    "instruction": "Lue luokan koe. Vastaa kaavion avulla ja rastita.",
+    "printTitle": "Suojaväri: kuka katoaa taustaan?"
+  },
+  "G3-604": {
+    "title": "Uni, ruutu ja liike: vuorokauteni värein",
+    "instruction": "Lue vuorokausi ja laske. Mikä auttaa nukahtamaan? Ympyröi.",
+    "printTitle": "Uni, ruutu ja liike: vuorokauteni värein"
+  },
+  "G3-607": {
+    "title": "Kodin poistumissuunnitelma",
+    "instruction": "Lue, missä palaa. Jäätkö sisälle vai menetkö ulos? Rastita ja korjaa."
+  },
+  "G3-609": {
+    "title": "Suuri tunne: nimeän ja rauhoitan",
+    "instruction": "Lue tilanne. Kirjoita tunne. Anna tähtiä keinoille. Rastita.",
+    "printTitle": "Suuri tunne: nimeän ja rauhoitan"
+  },
+  "G3-713": {
+    "title": "Metsän ravintoverkko",
+    "instruction": "Lue, kuka syö mitä. Täydennä ravintoketjut ja vastaa."
+  },
+  "G3-719": {
+    "title": "Vesi vaihtaa olomuotoa",
+    "instruction": "Kirjoita oikea sana: sulaa, jäätyy, haihtuu, tiivistyy. Rastita ja korjaa."
+  },
+  "G3-722": {
+    "title": "Magneetin kohtiot: N ja S",
+    "instruction": "Täydennä teksti. Kirjoita puuttuvat kohtiot. Rastita ja korjaa.",
+    "printTitle": "Magneetin kohtiot: N ja S"
+  },
+  "G3-723": {
+    "title": "Suljettu virtapiiri: milloin lamppu syttyy?",
+    "instruction": "Johtaako aine sähköä? Ennusta ja ympyröi. Rastita.",
+    "printTitle": "Suljettu virtapiiri: milloin lamppu syttyy?"
+  },
+  "G3-724": {
+    "title": "Sähköturvallisuus kotona",
+    "instruction": "Mikä on turvallinen tapa? Yhdistä, rastita ja korjaa."
+  },
+  "G3-725": {
+    "title": "Mistä Suomen sähkö tulee?",
+    "instruction": "Lue kaaviota Suomen sähköstä. Vastaa, rastita ja korjaa."
+  },
+  "G3-728": {
+    "title": "Hyvä salaisuus, paha salaisuus",
+    "instruction": "Saako tämän pitää salassa? Rastita ja perustele."
+  },
+  "G3-729": {
+    "title": "Mittakaava: mallista kartaksi",
+    "instruction": "Lue luokan karttaa. Montako metriä? Vastaa.",
+    "printTitle": "Mittakaava: mallista kartaksi"
+  },
+  "G3-731": {
+    "title": "Pyörän katsastus: jarrut, valot ja heijastimet",
+    "instruction": "Mihin osaa tarvitaan? Yhdistä. Rastita ja korjaa.",
+    "printTitle": "Pyörän katsastus: jarrut, valot ja heijastimet"
+  },
+  "G3-732": {
+    "title": "Kuollut kulma: ennakoin liikenteessä",
+    "instruction": "Mitä voi tapahtua? Yhdistä ja rastita.",
+    "printTitle": "Kuollut kulma: ennakoin liikenteessä"
+  },
+  "G3-803": {
+    "title": "Mieli ja keho: mikä tekee hyvää?",
+    "instruction": "Mihin arki auttaa? Yhdistä ja täydennä oma käsi.",
+    "printTitle": "Mieli ja keho: mikä tekee hyvää?"
+  },
+  "G3-815": {
+    "title": "Minun rajani ja sinun rajasi",
+    "instruction": "Mitä sanot, jos se ei tunnu hyvältä? Yhdistä, rastita ja korjaa."
+  },
+  "G3-864": {
+    "title": "Luokan sääasema: taulukko ja pylväät",
+    "instruction": "Lue taulukkoa. Piirrä pylväät ja vastaa.",
+    "printTitle": "Luokan sääasema: taulukko ja pylväät"
+  },
+  "G3-865": {
+    "title": "Lämmin, kylmä, kuiva, sateinen: ilmasto maailmalla",
+    "instruction": "Lue taulukkoa. Mikä paikka ja ilmasto sopivat yhteen? Kirjoita ja rastita."
+  },
+  "G3-868": {
+    "title": "Parasta ennen: haistan, katson, maistan",
+    "instruction": "Lue tilanne. Saako ruoan syödä? Rastita ja korjaa.",
+    "printTitle": "Parasta ennen: haistan, katson, maistan"
+  },
+  "G3-872": {
+    "title": "Punkkitarkastus retken jälkeen",
+    "instruction": "Numeroi, mitä tehdään, kun punkki löytyy. Rastita."
+  },
+  "G3-876": {
+    "title": "Kaveri painostaa: osaan sanoa ei",
+    "instruction": "Mikä vastaus auttaa? Yhdistä, rastita ja korjaa.",
+    "printTitle": "Kaveri painostaa: osaan sanoa ei"
+  },
+  "G3-882": {
+    "title": "Turvallisesti netissä",
+    "instruction": "Mitä teet? Lue tilanne ja rastita. Korjaa väärä lause."
+  },
+  "G3-886": {
+    "title": "Mitä viemäriin ei saa laittaa?",
+    "instruction": "Mihin jäte viedään? Yhdistä, rastita ja korjaa."
+  },
+  "G3-887": {
+    "title": "Ensiapu: haava, nenäverenvuoto ja palovamma",
+    "instruction": "Numeroi, miten autat. Mikä apu on oikea? Rastita ja korjaa."
+  },
+  "G3-888": {
+    "title": "Mikä kartta auttaa minua?",
+    "instruction": "Etsi lyhin reitti retkikartalta. Vastaa ja rastita."
+  },
+  "G3-901": {
+    "title": "Ostan harkiten: kumpi on ympäristölle parempi?",
+    "instruction": "Lue tuotteista ja vastaa. Vertaa ja rastita."
+  },
+  "G3-904": {
+    "title": "Sääennuste: kuka sitä tarvitsee?",
+    "instruction": "Lue kolmen päivän ennuste. Vastaa ja rastita.",
+    "printTitle": "Sääennuste: kuka sitä tarvitsee?"
+  },
+  "G3-916": {
+    "title": "Mikä kiertää mitä? Aurinko, Maa ja Kuu mallina",
+    "instruction": "Kuinka kauan liike kestää? Rastita, täydennä ja korjaa.",
+    "printTitle": "Mikä kiertää mitä? Aurinko, Maa ja Kuu mallina"
+  },
+  "G3-919": {
+    "title": "Kiinteä, neste vai kaasu?",
+    "instruction": "Lue vihje. Kirjoita: kiinteä, neste tai kaasu. Rastita."
+  },
+  "G3-924": {
+    "title": "Muuttaa, nukkuu vai valvoo: kolme tapaa selvitä talvesta",
+    "instruction": "Lue vihjeet. Miten eläin talvehtii? Kirjoita, rastita ja korjaa.",
+    "printTitle": "Muuttaa, nukkuu vai valvoo: kolme tapaa selvitä talvesta"
+  },
+  "G3-928": {
+    "title": "Susi ja koira: sukua mutta erilaisia",
+    "instruction": "Vertaa sutta ja koiraa. Rastita ja kirjoita.",
+    "printTitle": "Susi ja koira: sukua mutta erilaisia"
+  },
+  "G3-953": {
+    "title": "Myrkytys: en koske, kysyn aikuiselta, soitan",
+    "instruction": "Mitä merkki kertoo? Yhdistä. Mitä teet? Rastita."
+  },
+  "G3-969": {
+    "title": "Kiusaaminen ja nettikiusaaminen: mitä teemme?",
+    "instruction": "Mitä sivusta katsova voi tehdä? Ympyröi, numeroi ja rastita."
   }
 }

@@ -9,6 +9,10 @@ One line per defect: language · page or picture · what is wrong · the correct
 
 ## 1. Small things in the closed languages (nothing here teaches something false)
 - sv · 13 pages of the retired apps say « Sfär » for « klot » (shapes theme); app pages are never regenerated.
+- fi · clock matching (types/_shared/clock-tasks.js, keyLab in the key): the answer key prints "11:30", the sheet and Finnish write "11.30" (G1-150 and every type with that key); check da, no, de too. Fix the source with the time formatter of the page, renew the keys in the Finnish renewal.
+- fi · K-231-5 shows a red wine glass for "lasi": use the plain drinking glass (in the Finnish renewal; also the homepage specimen).
+- nl de sv · the American crested woodpecker on forest pages; fr · wooden spoon: must rows of stage-p/fi/world-ks/OTHER-LANGUAGES.tsv.
+- nl · English level lines of G3-071, 072, 073 shifted by one level (level 1 empty).
 - all · older printables still carry the credit line "Made with LessonCraftStudio.com" in English (new ones carry it in the language, 22 December). Finnish wording in page/shell.js only since 25 December 04:34: the Finnish batches yra, yrb, yrc, yrd, yrg, yri, yrl, yrm and the 300 readers built before have the English line in the PDF and the page picture; build them again in the Finnish renewal (machine time only). da, it, es, pt still have no wording in ATTRIBUTION_BY_LOC: add it at the start of each of these languages.
 - Held until a member of the group has read them: 15 Norwegian pages about the Sami and the national minorities (`stage-p/HELD-MINORITIES.md`). Operator 2026-12-24: sv, fr, no and nl count as COMPLETE without them; they stay offline until read.
 

@@ -2,13 +2,15 @@
 
 ## START HERE (2026-12-24, after round 23: ENGLISH, GERMAN, SWEDISH, FRENCH, NORWEGIAN and DUTCH are complete; FINNISH is next) — replace this section at the end of every step; never stack notes
 
-**PAUSE (25 December 2026, ~04:55). The operator: "my weekly limit is about to end. Let the active agents complete their tasks but don't launch any new agent until I tell you." So: NO new agent and no finished agent woken up until the operator says so.** State at the pause (running log: `lcs-stage-d/stage-p/publish/AGENTS-FI.md`):
-- LIVE: readers 300; maths pages of all bands; language pages of all bands (esiopetus, 1., 2., 3. luokka).
-- Publishing by themselves: yrg (nature 2. luokka, 1,020), then `publish/ren/cntpub.sh` (counting pages of 10 languages + 15 Norwegian insect pages; builds: `ren/cntbuild.sh`, logs cntA.log, cntB.log). Afterwards still to do per language: server `chain.sh "<SINCE of the cntpub output>" <loc>` twice, stale.js, prune-superseded-versions.js, `after-lang.sh`.
-- The 12 agents active at the pause: fix rounds fi-world-ks (yre 870), fi-world-3s (yrh 1,335), fi-world-2y (yro 585), fi-world-3y (yrp 705, only READY-ids.txt), fi-p-pages (yrj 315), fi-defects; builders fi-world-1 (yrf 93 types) and fi-world-ky (yrn 49 types), both NOT YET REVIEWED; fi-units-math-1, -2, -3, fi-units-lit-1, NOT YET REVIEWED. A batch whose folder has FIXED + all ZIPs is published with the recipe (mkids, order-put, mkbatch, loadtest, commit, pubpages); a batch without a review is never published.
-- After the pause, new agents needed: one reviewer + one fix round each for world-1, world-ky and the four unit batches; then the lanes units-math-k, units-lit-2, -3, -k, ymparistooppi/social of all bands, varhaiskasvatus themes (`stage-p/briefs/FI-UNITS.md`).
-- Main folder holds uncommitted work (crosswalks, order, points, print-only marks, fi-defects sources): do not reset it; it goes out with the next release.
-- Finnish batches built before 04:34 say "Made with" in English at the foot: DEFECT-QUEUE first rows, renewed with RENEW.tsv at the end.
+**PAUSE (since 25 December 2026, ~04:55; state of 07:20). The operator: "my weekly limit is about to end. Let the active agents complete their tasks but don't launch any new agent until I tell you." So: NO new agent and no finished agent woken up until the operator says so.** Running log with every id and open point: `lcs-stage-d/stage-p/publish/AGENTS-FI.md` (read its last 25 lines first).
+- LIVE: readers 300; maths and language pages of all bands; nature pages of esiopetus, 2. and 3. luokka; social pages of 2. and 3. luokka; theme pages of varhaiskasvatus.
+- BUILT, NOT REVIEWED, not live: pages fi-world-1 (yrf, 93 types), fi-world-ky (yrn, 49 types); lesson plans fi-units-math-2, fi-units-lit-1 (their UNITS-DUMP.md + PLACE.txt).
+- Still working at 07:20: fi-units-math-1, fi-units-math-3 (first version, then review), fi-defects (building the renewal, LEAD.md has the order).
+- Publishing by itself: `publish/ren/cntpub.sh` (counting pages; en, it done; nl de sv fr da es no pt follow). Afterwards per language: server `chain.sh "2026-12-25 04:09:50" <loc>` twice (second pass 0), stale.js, prune-superseded-versions.js, `after-lang.sh`.
+- NEXT WITHOUT AGENTS: a site release (print-only marks in interactive-level-set-types.ts, points, order, crosswalks, assets; about 150 new pages are offered as screen exercises until then), when no publishing runs.
+- NEXT WITH AGENTS: one reviewer + one fix round each for world-1, world-ky and the four unit batches; PLACE order: units-math-1 first, then math-2, math-3, lit-1; then the lanes units-math-k, units-lit-2, -3, -k, ymparistooppi/social of all bands, varhaiskasvatus themes (`stage-p/briefs/FI-UNITS.md`).
+- Main folder holds uncommitted work (crosswalks, order, points, print-only marks, fi-defects sources): do not reset it.
+- Finnish batches yra, yrb, yrc, yrd, yrg, yri, yrl, yrm and the readers say "Made with" in English at the foot: DEFECT-QUEUE, renewed at the end.
 
 **First, every session: `ssh root@65.108.5.250 cat /var/lib/lcs-seo/latest.txt`. An open SEO fault is repaired before other work (it blocks releases after two days).**
 

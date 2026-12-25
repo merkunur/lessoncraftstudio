@@ -3209,6 +3209,14 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: a half-written word bank stopped every lane from loading Finnish pages: a missing picture may only fail when its page is built. Agents share one scratchpad and clear it: tools of the lead live in `stage-p/publish/`.
 - One batch into a release: `stage-p/publish/mkbatch.js` (own files whole, of the shared files only the entries of its types), then `loadtest.js`.
 
+## 2026-12-25 (3): Finnish pages of all subjects but 1. luokka nature/society and esiopetus society; pause
+
+- Live since the entry below: language 1. and 3. luokka (1,125 + 1,635), nature 2. luokka (1,020), 3. luokka (1,335), esiopetus (870), social 2. luokka (585), 3. luokka (705), themes for ages 3 to 5 (315). Each read by one native reviewer, one fix round, samples read by the lead.
+- Two pages about minorities (G3-040, G3-168) are mended but held until members of the groups have read them.
+- Counting pages: a picture of a pair, a bunch or a whole and a half fruit is no longer used where children count (all languages); 2,100 live pages rebuilt, going live language by language.
+- A trap: a rebuild that loads all page types dies while another lane saves a half-written file; `ren/cntbuild.sh` leaves lanes in work out (WSG_SKIP_NATIVE) and retries only what is missing.
+- The operator's weekly limit is near its end: no new agents until they say so.
+
 ## 2026-12-25 (2): FINNISH pages of maths and language
 - Live: matematiikka and ajattelutaidot of all bands (92 page types, 1,380 copies), äidinkieli of esiopetus (83 types, 1,204 copies). Committed and publishing: 2. luokka (88 types, 1,320), 1. luokka (75 types, 1,125), 3. luokka (109 types, 1,635).
 - Every batch: one native and pedagogical reviewer, one fix round, a gate with a poison for each check, samples read by the lead.

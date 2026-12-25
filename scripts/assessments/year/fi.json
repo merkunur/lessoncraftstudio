@@ -1,0 +1,734 @@
+{
+ "$comment": "The blueprint of the checks of the year (fi). DRAFTED by scripts/assessments/year/draft.js from the plans (units.fi.json) and the live unit checks (checks.fi.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "fi",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade 1: an entry check of  at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartoitus-matematiikka-1-luokka",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "fi1-ma-luvut-0-10-hajotelmat",
+     "lesson": "1:make-10",
+     "n": 7,
+     "title": "Kymppiparit",
+     "type": "G1-106",
+     "rank": null,
+     "placed": "The pairs of ten carry bridging ten: the core skill of the unit at the end of the year.",
+     "alts": [
+      {
+       "lesson": "K:number-bonds-k#luvun-9-hajotelmat-ja-lukutalot",
+       "n": 6,
+       "title": "Luvun 9 hajotelmat ja lukutalot",
+       "type": "K-417"
+      },
+      {
+       "lesson": "K:number-bonds-k#lukujen-7-ja-8-hajotelmat",
+       "n": 5,
+       "title": "Lukujen 7 ja 8 hajotelmat",
+       "type": "K-415"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-yhteen-vahennys-0-10",
+     "lesson": "1:fact-families",
+     "n": 6,
+     "title": "Laskuperheet 0–10",
+     "type": "G1-219",
+     "rank": null,
+     "placed": "Adding and taking away together; the draft took adding only.",
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Yliviivaa ja vähennä",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:write-the-equation",
+       "n": 3,
+       "title": "Kuvasta laskuksi",
+       "type": "G1-444"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+     "lesson": "1:bar-graphs",
+     "n": 4,
+     "title": "Lue ja tee pylväsdiagrammi",
+     "type": "G1-143",
+     "rank": null,
+     "placed": "Reading a diagram is the core of the unit.",
+     "alts": [
+      {
+       "lesson": "1:picture-graphs-sort-count",
+       "n": 3,
+       "title": "Lajittele, laske ja lue kuvadiagrammi",
+       "type": "G1-141"
+      },
+      {
+       "lesson": "1:sort-three-groups",
+       "n": 2,
+       "title": "Lajittele kolmeen ryhmään",
+       "type": "G1-160"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-luvut-0-20",
+     "lesson": "1:fluency-within-20",
+     "n": 4,
+     "title": "Pieni lasku, iso lasku",
+     "type": "G1-561",
+     "rank": null,
+     "placed": "Using a small fact for a big one is the core of the unit; the teen numbers (a small pool) stay for the placement ladder of place value.",
+     "alts": [
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 6,
+       "title": "Parillinen vai pariton?",
+       "type": "G1-369"
+      },
+      {
+       "lesson": "1:number-words",
+       "n": 2,
+       "title": "Lukusanat nollasta kahteenkymmeneen",
+       "type": "G1-223"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kuviot-ja-kappaleet",
+     "lesson": "1:shape-attributes",
+     "n": 2,
+     "title": "Onko se kolmio? Tasokuvioiden ominaisuudet",
+     "type": "G1-381",
+     "rank": null,
+     "placed": "The check promises shapes.",
+     "alts": [
+      {
+       "lesson": "1:solids-and-their-faces",
+       "n": 4,
+       "title": "Kappaleet: kuutio, pallo, lieriö, kartio",
+       "type": "G1-914"
+      },
+      {
+       "lesson": "1:build-from-a-model",
+       "n": 5,
+       "title": "Rakenna kuutioista mallin mukaan",
+       "type": "G1-916"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kello-ja-kalenteri",
+     "lesson": "1:time-read#puolitunnit-puoli-kolme-on-2-30",
+     "n": 4,
+     "title": "Puolitunnit: puoli kolme on 2.30",
+     "type": "G1-150",
+     "rank": null,
+     "placed": "The half hour is what Grade 1 reaches on the clock.",
+     "alts": [
+      {
+       "lesson": "1:time-read#kellonajat-sanoina",
+       "n": 6,
+       "title": "Kellonajat sanoina",
+       "type": "G1-477"
+      },
+      {
+       "lesson": "1:time-set-hands",
+       "n": 5,
+       "title": "Piirrä kellon viisarit",
+       "type": "G1-233"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kymmenylitys",
+     "lesson": "1:fluency-within-20#kymmenylitys-laske-ensin-kymmeneen",
+     "n": 3,
+     "title": "Kymmenylitys: ensin kymmeneen",
+     "type": "G1-439",
+     "rank": null,
+     "placed": "Bridging ten is the core of the unit; the draft took the doubles.",
+     "alts": [
+      {
+       "lesson": "1:near-doubles",
+       "n": 2,
+       "title": "Melkein tuplat",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:doubles-halves",
+       "n": 1,
+       "title": "Tuplat 20:een asti",
+       "type": "G1-287"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kymmenalitus",
+     "lesson": "1:fluency-within-20#kymmenalitus-ensin-takaisin-kymmeneen",
+     "n": 1,
+     "title": "Kymmenalitus: ensin takaisin kymmeneen",
+     "type": "G1-556",
+     "rank": null,
+     "placed": "Taking away through ten is the core of the unit.",
+     "alts": [
+      {
+       "lesson": "1:count-on-back-hops#erotus-laske-ylospain",
+       "n": 3,
+       "title": "Erotus: laske eteenpäin",
+       "type": "G1-677"
+      },
+      {
+       "lesson": "1:fact-families#laskuperheet-0-20",
+       "n": 5,
+       "title": "Laskuperheet 0–20",
+       "type": "G1-220"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-sanalliset-tehtavat",
+     "lesson": "1:word-problems#mita-valissa-tapahtui",
+     "n": 2,
+     "title": "Mitä välissä tapahtui?",
+     "type": "G1-568",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#kuinka-monta-enemman-kuinka-monta-vahemman",
+       "n": 3,
+       "title": "Kuinka monta enemmän, kuinka monta vähemmän?",
+       "type": "G1-511"
+      },
+      {
+       "lesson": "1:word-problems#keksi-kysymys-piirra-ja-laske",
+       "n": 4,
+       "title": "Keksi kysymys, piirrä ja laske",
+       "type": "G1-571"
+      },
+      {
+       "lesson": "1:check-answers",
+       "n": 5,
+       "title": "Etsi virheet: onko vastaus järkevä?",
+       "type": "G1-447"
+      },
+      {
+       "lesson": "1:word-problems#mika-osa-puuttuu",
+       "n": 1,
+       "title": "Palkkimalli: mikä osa puuttuu?",
+       "type": "G1-567"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-luvut-0-100",
+     "lesson": "1:tens-and-ones#kymmenet-ja-ykkoset",
+     "n": 4,
+     "title": "Kymmenet ja ykköset",
+     "type": "G1-120",
+     "rank": null,
+     "placed": "Tens and ones are the core of the numbers to 100; the draft took counting on.",
+     "alts": [
+      {
+       "lesson": "1:compare-order-two-digit#vertaa-ja-jarjesta-lukuja",
+       "n": 6,
+       "title": "Vertaa ja järjestä lukuja 0–100",
+       "type": "G1-135"
+      },
+      {
+       "lesson": "1:hundreds-chart",
+       "n": 2,
+       "title": "Satataulu",
+       "type": "G1-129"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-mittaaminen-ja-raha",
+     "lesson": "1:measure-length-units",
+     "n": 1,
+     "title": "Mittaa ilman rakoja ja päällekkäisyyksiä",
+     "type": "G1-139",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:metre-and-centimetre",
+       "n": 3,
+       "title": "Metri ja senttimetri",
+       "type": "G1-909"
+      },
+      {
+       "lesson": "1:compare-weights",
+       "n": 4,
+       "title": "Painavampi vai kevyempi?",
+       "type": "G1-911"
+      },
+      {
+       "lesson": "1:coins",
+       "n": 5,
+       "title": "Senttikolikot 5, 10, 20 ja 50",
+       "type": "G1-211"
+      },
+      {
+       "lesson": "1:change-money",
+       "n": 6,
+       "title": "Eurot: sama summa eri tavoilla",
+       "type": "G1-912"
+      },
+      {
+       "lesson": "2:shopping-money",
+       "n": 7,
+       "title": "Kaupassa: paljonko maksaa?",
+       "type": "G1-671"
+      },
+      {
+       "lesson": "1:measure-length-units#senttimetri-mittaa-ja-piirra-viivaimella",
+       "n": 2,
+       "title": "Senttimetri: mittaa ja piirrä viivaimella",
+       "type": "G1-910"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-ohjelmointi",
+     "lesson": "1:code-a-path",
+     "n": 2,
+     "title": "Ohjaa robotti perille",
+     "type": "G1-920",
+     "rank": null,
+     "placed": "Following and writing commands is the core of the unit and can be answered on paper by a child alone.",
+     "alts": [
+      {
+       "lesson": "1:map-key",
+       "n": 3,
+       "title": "Aarrejahti ruudukossa",
+       "type": "G1-528"
+      },
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Toistuva jono: mitkä puuttuvat?",
+       "type": "G1-155"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartoitus-matematiikka-1-luokka",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "fi1-ma-luvut-0-10-hajotelmat",
+     "lesson": "1:write-digits-clearly",
+     "n": 1,
+     "title": "Numerot 0–9 selvästi",
+     "type": "G1-988",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:numbers-in-play-nature-music",
+       "n": 2,
+       "title": "Lukuja luonnossa, leikissä ja musiikissa",
+       "type": "K-168"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 3,
+       "title": "Enemmän, vähemmän vai yhtä monta?",
+       "type": "G1-114"
+      },
+      {
+       "lesson": "K:number-bonds-k",
+       "n": 4,
+       "title": "Lukujen 5 ja 6 hajotelmat",
+       "type": "K-273"
+      },
+      {
+       "lesson": "K:number-bonds-k#lukujen-7-ja-8-hajotelmat",
+       "n": 5,
+       "title": "Lukujen 7 ja 8 hajotelmat",
+       "type": "K-415"
+      },
+      {
+       "lesson": "K:number-bonds-k#luvun-9-hajotelmat-ja-lukutalot",
+       "n": 6,
+       "title": "Luvun 9 hajotelmat ja lukutalot",
+       "type": "K-417"
+      },
+      {
+       "lesson": "1:make-10",
+       "n": 7,
+       "title": "Kymppiparit",
+       "type": "G1-106"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-yhteen-vahennys-0-10",
+     "lesson": "1:write-the-equation",
+     "n": 3,
+     "title": "Kuvasta laskuksi",
+     "type": "G1-444",
+     "rank": null,
+     "placed": "In January the check asks adding AND taking away within 10; the draft took adding only.",
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Yliviivaa ja vähennä",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Kaksi ryhmää yhteen",
+       "type": "G1-110"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+     "lesson": "1:picture-graphs-sort-count",
+     "n": 3,
+     "title": "Lajittele, laske ja lue kuvadiagrammi",
+     "type": "G1-141",
+     "rank": null,
+     "placed": "Reading a diagram is the core of the unit; sorting is its first step.",
+     "alts": [
+      {
+       "lesson": "1:bar-graphs",
+       "n": 4,
+       "title": "Lue ja tee pylväsdiagrammi",
+       "type": "G1-143"
+      },
+      {
+       "lesson": "1:sort-three-groups",
+       "n": 2,
+       "title": "Lajittele kolmeen ryhmään",
+       "type": "G1-160"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-luvut-0-20",
+     "lesson": "1:number-words",
+     "n": 2,
+     "title": "Lukusanat nollasta kahteenkymmeneen",
+     "type": "G1-223",
+     "rank": null,
+     "placed": "The teen numbers (a small pool) stay for the placement ladder of place value.",
+     "alts": [
+      {
+       "lesson": "1:number-line-placement",
+       "n": 3,
+       "title": "Lukusuora 0–20: vähän merkintöjä",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 6,
+       "title": "Parillinen vai pariton?",
+       "type": "G1-369"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kuviot-ja-kappaleet",
+     "lesson": "1:solids-and-their-faces",
+     "n": 4,
+     "title": "Kappaleet: kuutio, pallo, lieriö, kartio",
+     "type": "G1-914",
+     "rank": null,
+     "placed": "The check promises shapes: naming solids here, plane shapes at the end of the year.",
+     "alts": [
+      {
+       "lesson": "1:shape-attributes",
+       "n": 2,
+       "title": "Onko se kolmio? Tasokuvioiden ominaisuudet",
+       "type": "G1-381"
+      },
+      {
+       "lesson": "1:position-words-in-pictures",
+       "n": 1,
+       "title": "Missä se on? Edessä, takana, vasemmalla, oikealla",
+       "type": "G1-989"
+      }
+     ]
+    },
+    {
+     "unit": "fi1-ma-kello-ja-kalenteri",
+     "lesson": "1:time-read",
+     "n": 3,
+     "title": "Tasatunnit kellotaulusta",
+     "type": "G1-148",
+     "rank": null,
+     "placed": "The check promises the clock; the draft took the days of the week.",
+     "alts": [
+      {
+       "lesson": "1:time-set-hands",
+       "n": 5,
+       "title": "Piirrä kellon viisarit",
+       "type": "G1-233"
+      },
+      {
+       "lesson": "1:time-read#kellonajat-sanoina",
+       "n": 6,
+       "title": "Kellonajat sanoina",
+       "type": "G1-477"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 18,
+    "of": 36,
+    "units": [
+     {
+      "unit": "fi1-ma-luvut-0-10-hajotelmat",
+      "lastDay": 4
+     },
+     {
+      "unit": "fi1-ma-yhteen-vahennys-0-10",
+      "lastDay": 7
+     },
+     {
+      "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+      "lastDay": 9
+     },
+     {
+      "unit": "fi1-ma-luvut-0-20",
+      "lastDay": 12
+     },
+     {
+      "unit": "fi1-ma-kuviot-ja-kappaleet",
+      "lastDay": 15
+     },
+     {
+      "unit": "fi1-ma-kello-ja-kalenteri",
+      "lastDay": 18
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartoitus-matematiikka-1-luokka",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "fi1-ma-luvut-0-10-hajotelmat",
+     "lesson": "1:write-digits-clearly",
+     "n": 1,
+     "title": "Numerot 0–9 selvästi",
+     "type": "G1-988",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ma-luvut-0-10-hajotelmat",
+     "lesson": "1:numbers-in-play-nature-music",
+     "n": 2,
+     "title": "Lukuja luonnossa, leikissä ja musiikissa",
+     "type": "K-168",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ma-yhteen-vahennys-0-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Kaksi ryhmää yhteen",
+     "type": "G1-110",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+     "lesson": "1:sort-three-groups",
+     "n": 2,
+     "title": "Lajittele kolmeen ryhmään",
+     "type": "G1-160",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fi1-ma-kuviot-ja-kappaleet",
+     "lesson": "1:position-words-in-pictures",
+     "n": 1,
+     "title": "Missä se on? Edessä, takana, vasemmalla, oikealla",
+     "type": "G1-989",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  }
+ ],
+ "rulings": {
+  "year-1-math-middle": {
+   "place": [
+    {
+     "unit": "fi1-ma-luvut-0-20",
+     "lessons": [
+      "1:number-words",
+      "1:number-line-placement",
+      "1:odd-even-pairs"
+     ],
+     "reason": "The teen numbers (a small pool) stay for the placement ladder of place value."
+    },
+    {
+     "unit": "fi1-ma-yhteen-vahennys-0-10",
+     "lessons": [
+      "1:write-the-equation",
+      "1:subtract-cross-out",
+      "1:add-within-10-models"
+     ],
+     "reason": "In January the check asks adding AND taking away within 10; the draft took adding only."
+    },
+    {
+     "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+     "lessons": [
+      "1:picture-graphs-sort-count",
+      "1:bar-graphs",
+      "1:sort-three-groups"
+     ],
+     "reason": "Reading a diagram is the core of the unit; sorting is its first step."
+    },
+    {
+     "unit": "fi1-ma-kuviot-ja-kappaleet",
+     "lessons": [
+      "1:solids-and-their-faces",
+      "1:shape-attributes",
+      "1:position-words-in-pictures"
+     ],
+     "reason": "The check promises shapes: naming solids here, plane shapes at the end of the year."
+    },
+    {
+     "unit": "fi1-ma-kello-ja-kalenteri",
+     "lessons": [
+      "1:time-read",
+      "1:time-set-hands",
+      "1:time-read#kellonajat-sanoina"
+     ],
+     "reason": "The check promises the clock; the draft took the days of the week."
+    }
+   ]
+  },
+  "year-1-math-end": {
+   "place": [
+    {
+     "unit": "fi1-ma-luvut-0-20",
+     "lessons": [
+      "1:fluency-within-20",
+      "1:odd-even-pairs",
+      "1:number-words"
+     ],
+     "reason": "Using a small fact for a big one is the core of the unit; the teen numbers (a small pool) stay for the placement ladder of place value."
+    },
+    {
+     "unit": "fi1-ma-luvut-0-10-hajotelmat",
+     "lessons": [
+      "1:make-10",
+      "K:number-bonds-k#luvun-9-hajotelmat-ja-lukutalot",
+      "K:number-bonds-k#lukujen-7-ja-8-hajotelmat"
+     ],
+     "reason": "The pairs of ten carry bridging ten: the core skill of the unit at the end of the year."
+    },
+    {
+     "unit": "fi1-ma-yhteen-vahennys-0-10",
+     "lessons": [
+      "1:fact-families",
+      "1:subtract-cross-out",
+      "1:write-the-equation"
+     ],
+     "reason": "Adding and taking away together; the draft took adding only."
+    },
+    {
+     "unit": "fi1-ma-laskutarinat-ja-diagrammit",
+     "lessons": [
+      "1:bar-graphs",
+      "1:picture-graphs-sort-count",
+      "1:sort-three-groups"
+     ],
+     "reason": "Reading a diagram is the core of the unit."
+    },
+    {
+     "unit": "fi1-ma-kuviot-ja-kappaleet",
+     "lessons": [
+      "1:shape-attributes",
+      "1:solids-and-their-faces",
+      "1:build-from-a-model"
+     ],
+     "reason": "The check promises shapes."
+    },
+    {
+     "unit": "fi1-ma-kello-ja-kalenteri",
+     "lessons": [
+      "1:time-read#puolitunnit-puoli-kolme-on-2-30",
+      "1:time-read#kellonajat-sanoina",
+      "1:time-set-hands"
+     ],
+     "reason": "The half hour is what Grade 1 reaches on the clock."
+    },
+    {
+     "unit": "fi1-ma-kymmenylitys",
+     "lessons": [
+      "1:fluency-within-20#kymmenylitys-laske-ensin-kymmeneen",
+      "1:near-doubles",
+      "1:doubles-halves"
+     ],
+     "reason": "Bridging ten is the core of the unit; the draft took the doubles."
+    },
+    {
+     "unit": "fi1-ma-kymmenalitus",
+     "lessons": [
+      "1:fluency-within-20#kymmenalitus-ensin-takaisin-kymmeneen",
+      "1:count-on-back-hops#erotus-laske-ylospain",
+      "1:fact-families#laskuperheet-0-20"
+     ],
+     "reason": "Taking away through ten is the core of the unit."
+    },
+    {
+     "unit": "fi1-ma-luvut-0-100",
+     "lessons": [
+      "1:tens-and-ones#kymmenet-ja-ykkoset",
+      "1:compare-order-two-digit#vertaa-ja-jarjesta-lukuja",
+      "1:hundreds-chart"
+     ],
+     "reason": "Tens and ones are the core of the numbers to 100; the draft took counting on."
+    },
+    {
+     "unit": "fi1-ma-ohjelmointi",
+     "lessons": [
+      "1:code-a-path",
+      "1:map-key",
+      "1:patterns-missing"
+     ],
+     "reason": "Following and writing commands is the core of the unit and can be answered on paper by a child alone."
+    }
+   ]
+  }
+ }
+}

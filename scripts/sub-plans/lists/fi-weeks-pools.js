@@ -16,3 +16,6 @@
  */
 'use strict';
 module.exports = {};
+
+// (fi-units-math-1)
+module.exports[1] = { ...(module.exports[1] || {}), math: require('./sub-pool.fi-math-1.js') };

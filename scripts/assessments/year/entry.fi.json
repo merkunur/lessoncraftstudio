@@ -1,5 +1,15 @@
 {
  "$comment": "The lessons the Finnish entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
  "points": {},
- "byGrade": {}
+ "byGrade": {
+  "1": {
+   "math": [
+    "1:write-digits-clearly",
+    "1:numbers-in-play-nature-music",
+    "1:add-within-10-models",
+    "1:sort-three-groups",
+    "1:position-words-in-pictures"
+   ]
+  }
+ }
 }

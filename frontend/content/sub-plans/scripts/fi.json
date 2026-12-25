@@ -1,4 +1,593 @@
 {
  "$comment": "Guest teacher scripts of the sub packs, language fi: one per teaching point (say, first, stuck; byType for one worksheet type). Written by scripts/sub-plans/apply-texts.js from scripts/sub-plans/texts/fi-<grade>-weeks.js.",
- "points": {}
+ "points": {
+  "K:numeral-formation": {
+   "byType": {
+    "K-237": {
+     "say": "”Tällä arkilla harjoitellaan numeroiden kirjoittamista. Aloita oranssista pisteestä, seuraa nuolia ja kirjoita rauhassa.”",
+     "first": "Piirrä taululle yksi iso numero 2 ja näytä, mistä kynä lähtee ja mihin se pysähtyy. Oppilaat piirtävät saman ilmaan sormella, sitten pulpetin pintaan. Katso ennen aloittamista, että kynäote on rento.",
+     "stuck": "Kirjoita numero oppilaan viereen isona. Hän kulkee sen läpi sormella kaksi kertaa ja kirjoittaa vasta sitten arkille."
+    }
+   }
+  },
+  "K:subitize": {
+   "byType": {
+    "K-018": {
+     "say": "”Katso kuvia vain pieni hetki. Montako niitä on? Ympyröi oikea luku. Älä laske yksitellen, vaan katso, millaisissa ryhmissä kuvat ovat.”",
+     "first": "Näytä sormilla hetken aikaa 5 ja 2 ja vie kädet sitten selän taakse. ”Montako? Mistä tiesit?” Joku näki viisi ja kaksi. Tehkää arkin ensimmäinen kohta samalla tavalla yhdessä.",
+     "stuck": "Oppilas peittää kädellään osan kuvista, sanoo näkyvien määrän ja jatkaa siitä laskien."
+    }
+   }
+  },
+  "K:before-after-back": {
+   "byType": {
+    "K-023": {
+     "say": "”Nyt lasketaan taaksepäin niin kuin lähtölaskennassa. Lue rivi alusta ja kirjoita jokaiseen tyhjään ruutuun luku, joka puuttuu.”",
+     "first": "Laskekaa yhdessä ääneen kymmenestä yhteen ja nouskaa lopuksi seisomaan. Kirjoita taululle 10, 9, tyhjä, 7. ”Mikä luku tulee yhdeksän jälkeen, kun mennään taaksepäin?”",
+     "stuck": "Kirjoita paperin reunaan luvut 1–10. Oppilas kulkee lukuja sormella oikealta vasemmalle."
+    },
+    "K-021": {
+     "say": "”Keskellä on luku. Kirjoita sen vasemmalle puolelle luku, joka on yhtä pienempi, ja oikealle puolelle luku, joka on yhtä suurempi.”",
+     "first": "Kirjoita taululle 5 ja sen kummallekin puolelle tyhjä ruutu. ”Mikä luku tulee juuri ennen viittä? Mikä heti viiden jälkeen?” Lukekaa kolme lukua ääneen järjestyksessä.",
+     "stuck": "Oppilas laskee ääneen alusta keskellä olevaan lukuun asti ja vielä yhden eteenpäin. Kaksi vierekkäistä lukua kuulee silloin itse."
+    }
+   }
+  },
+  "K:number-bonds-k": {
+   "byType": {
+    "K-243": {
+     "say": "”Ylhäällä on aina luku kymmenen. Alhaalla on kaksi osaa, joista tulee yhteensä kymmenen. Toinen osa puuttuu. Kirjoita se.”",
+     "first": "Pyydä oppilaita nostamaan kaikki sormet ylös ja taittamaan kolme alas. ”Montako jäi? Kolme ja seitsemän on kymmenen.” Piirrä hajotelma taululle ja tehkää arkin ensimmäinen yhdessä.",
+     "stuck": "Oppilas näyttää tunnetun osan sormilla. Alas jääneet sormet ovat puuttuva osa."
+    },
+    "K-274": {
+     "say": "”Ylin luku on kokonaisuus. Sen alla on kaksi osaa. Yksi luku puuttuu: kirjoita se tyhjään ympyrään.”",
+     "first": "Ota käteen seitsemän kynää ja jaa ne kahteen käteen: kolme ja neljä. ”Seitsemän on kolme ja neljä.” Piilota toinen käsi ja kysy, montako siellä on.",
+     "stuck": "Oppilas laskee ylimmän luvun verran nappeja, siirtää tutun osan sivuun ja laskee loput. Jos ylin luku puuttuu, hän laskee molemmat osat yhteen."
+    }
+   }
+  },
+  "1:missing-number-equations": {
+   "byType": {
+    "G1-218": {
+     "say": "”Laskuista puuttuu yksi luku. Mieti, mikä luku tekee laskusta oikean, ja kirjoita se tyhjään ruutuun. Kaikki luvut ovat enintään kymmenen.”",
+     "first": "Kirjoita taululle 3 + ? = 5. ”Minulla on kolme. Montako tarvitsen lisää, että niitä on viisi?” Lukekaa valmis lasku ääneen. Tehkää arkin ensimmäinen lasku yhdessä.",
+     "stuck": "Anna laskunappeja tai kyniä. Oppilas tekee ryhmän ja lisää tai ottaa pois, kunnes määrä on sama kuin laskussa."
+    },
+    "G1-215": {
+     "say": "”Laskuista puuttuu yksi luku. Mieti, mikä luku sopii paikalle, ja kirjoita se. Luvut ovat nyt enintään kaksikymmentä.”",
+     "first": "Kirjoita taululle ? + 4 = 13. ”Mihin lukuun lisään neljä, että saan kolmetoista?” Tarkistakaa yhdessä laskemalla lasku alusta loppuun.",
+     "stuck": "Oppilas piirtää lukusuoran 0–20 ja merkitsee sille laskun tutut luvut. Puuttuva luku on hyppyjen määrä tai alkupaikka."
+    }
+   }
+  },
+  "1:fluency-within-20": {
+   "byType": {
+    "G1-214": {
+     "say": "”Näissä laskuissa kaikki luvut ovat enintään kymmenen. Laske päässä ja kirjoita vastaus. Tee ensin ne, jotka tiedät heti.”",
+     "first": "Sano kolme laskua ääneen: 2 + 2, 5 − 1, 4 + 3. Oppilaat näyttävät vastauksen sormilla yhtä aikaa. Muistuta merkistä: plus lisää, miinus ottaa pois.",
+     "stuck": "Oppilas piirtää laskun palloina. Miinuslaskussa hän vetää viivan niiden pallojen yli, jotka otetaan pois."
+    },
+    "G1-216": {
+     "say": "”Arkilla on vain yhteenlaskuja. Laske päässä. Suuremmasta luvusta on helpoin aloittaa.”",
+     "first": "Kirjoita taululle 2 + 13. ”Kummasta luvusta aloitan? Kolmestatoista. Neljätoista, viisitoista.” Tehkää arkin ensimmäinen lasku yhdessä ja kysy, kuka laski toisin.",
+     "stuck": "Oppilas kirjoittaa suuremman luvun ylös ja piirtää sen viereen niin monta viivaa kuin pitää lisätä. Sitten hän laskee viivat luvusta eteenpäin."
+    },
+    "G1-217": {
+     "say": "”Arkilla on vain vähennyslaskuja. Laske päässä ja kirjoita vastaus. Tee ensin ne, jotka tiedät heti.”",
+     "first": "Kirjoita taululle 13 − 5. ”Ensin kolme pois, niin olen kymmenessä. Vielä kaksi pois: kahdeksan.” Tehkää arkin ensimmäinen lasku yhdessä ja kysy, kuka laski toisin.",
+     "stuck": "Piirrä oppilaalle lukusuora 0–20. Hän hyppää ensin kymmeneen, jos lasku menee sen alle, ja sitten loput."
+    }
+   }
+  },
+  "1:number-words": {
+   "byType": {
+    "G1-223": {
+     "say": "”Katso lukua ja lue sen alla olevat sanat loppuun asti. Ympyröi se sana, joka tarkoittaa samaa lukua.”",
+     "first": "Kirjoita taululle kolme ja kolmetoista. ”Missä kohdassa sanat muuttuvat erilaisiksi?” Muistuta, että -toista kertoo yhden kympin.",
+     "stuck": "Oppilas sanoo luvun ääneen ja etsii sanasta alun, jonka kuulee. Viimeiseksi hän tarkistaa sanan lopun."
+    }
+   }
+  },
+  "1:doubles-halves": {
+   "byType": {
+    "G1-287": {
+     "say": "”Tässä harjoitellaan tuplia eli laskuja, joissa on kaksi samaa lukua. Molemmilla puolilla on yhtä monta kuvaa.”",
+     "first": "Nosta kummankin käden kolme sormea. ”Kolme ja kolme. Montako yhteensä?” Oppilaat keksivät muita tuplia sormilla: 1 + 1, 2 + 2, 4 + 4, 5 + 5.",
+     "stuck": "Oppilas laskee toisen puolen kuvat ja jatkaa siitä suoraan toisen puolen kuviin. Jos summa on jo annettu, hän jakaa sen verran nappeja kahteen yhtä suureen kasaan."
+    },
+    "G1-296": {
+     "say": "”Tuplissa on kaksi yhtä suurta ryhmää. Laske ne yhteen ja kirjoita summa.”",
+     "first": "Kerratkaa yhdessä tuplat ääneen ykkösestä kymppiin: yksi ja yksi on kaksi, kaksi ja kaksi on neljä. Kysy, mikä tupla on luokan mielestä helpoin muistaa ja miksi. Haastavammalla arkilla summa on valmiina: siinä mietitään, mikä luku tuplattiin.",
+     "stuck": "Oppilas laskee ensin viitoset: 7 + 7 on 5 + 5 ja vielä 2 + 2. Hän voi piirtää saman kahteen riviin."
+    }
+   }
+  },
+  "K:count-forward-missing": {
+   "byType": {
+    "K-020": {
+     "say": "”Luvut kulkevat järjestyksessä, mutta osa on piilossa. Laske rivi läpi ja kirjoita puuttuvat luvut.”",
+     "first": "Laskekaa yhdessä ääneen seitsemästä kuuteentoista. Kirjoita taululle 11, 12, tyhjä, 14 ja kysy, mikä puuttuu.",
+     "stuck": "Oppilas lukee riviä sormi luvun päällä ja sanoo tyhjän ruudun kohdalla seuraavan luvun ääneen."
+    }
+   }
+  },
+  "1:skip-counting": {
+   "byType": {
+    "G1-123": {
+     "say": "”Tässä lasketaan kymmenen hyppyjä: joka hypyllä luku kasvaa kymmenellä. Kirjoita puuttuvat luvut.”",
+     "first": "Laskekaa yhdessä 10, 20, 30 ja nostakaa joka luvulla kaikki sormet. ”Mikä luvussa muuttuu? Mikä pysyy samana?”",
+     "stuck": "Anna satataulu tai piirrä siitä yksi sarake. Oppilas kulkee sormella aina yhden ruudun alaspäin ja lukee luvun."
+    },
+    "G1-125": {
+     "say": "”Jokaisella rivillä luvut kasvavat aina kahdella. Kirjoita puuttuvat luvut ja lue rivi lopuksi alusta loppuun.”",
+     "first": "Laskekaa yhdessä kahdesta kahteenkymmeneen niin, että joka toinen luku kuiskataan ja joka toinen sanotaan ääneen. Kirjoita taululle 6, 8, tyhjä, 12. ”Mikä puuttuu? Miten tarkistat sen?”",
+     "stuck": "Oppilas kuiskaa väliin jäävän luvun ja sanoo seuraavan ääneen. Lukusuora tai viivain auttaa: aina kaksi askelta eteenpäin."
+    },
+    "G1-285": {
+     "say": "”Nyt yhdistetään pisteet kahden välein: kaksi, neljä, kuusi. Aloita oranssista pisteestä. Mikä kuva syntyy?”",
+     "first": "Laskekaa yhdessä ääneen kaksi, neljä, kuusi ja niin edelleen kahteenkymmeneen asti. Oppilaat vetävät viivan ilmaan jokaisella luvulla.",
+     "stuck": "Oppilas kirjoittaa luvut kahden välein paperin reunaan ja yliviivaa jokaisen, kun on päässyt siihen."
+    }
+   }
+  },
+  "K:compare-groups": {
+   "byType": {
+    "K-641": {
+     "say": "”Vedä viiva jokaisesta kuvasta toisen rivin kuvaan. Jos jommallekummalle riville jää kuvia ilman paria, siinä on enemmän: ympyröi se rivi. Jos kaikki saavat parin, väritä tähti.”",
+     "first": "Pyydä eteen neljä oppilasta ja tuo kolme tuolia. ”Onko oppilaita ja tuoleja yhtä monta? Mistä näet?” Yksi jää ilman paria: oppilaita on enemmän. Tehkää arkin ensimmäinen kohta yhdessä.",
+     "stuck": "Oppilas vetää viivat järjestyksessä vasemmalta alkaen ja sanoo joka viivalla ”pari”. Kuva, jolle ei löydy paria, ratkaisee."
+    },
+    "K-606": {
+     "say": "”Jokaisessa laatikossa on kaksi lukua. Kumpi on suurempi? Väritä se.”",
+     "first": "Kirjoita taululle 8 ja 12. ”Kumpi tulee myöhemmin, kun lasketaan ykkösestä eteenpäin?” Myöhempi on suurempi. Jätä pienempi luku valkoiseksi.",
+     "stuck": "Oppilas etsii molemmat luvut viivaimesta tai lukusuoralta. Oikeanpuoleinen on suurempi."
+    }
+   }
+  },
+  "K:one-more-one-less": {
+   "byType": {
+    "K-443": {
+     "say": "”Laske kuvat. Piirrä tyhjään ruutuun yksi lisää. Kirjoita, montako niitä on nyt.”",
+     "first": "Laita viisi kynää pöydälle. ”Lisään yhden. Montako nyt?” Tehkää sama vielä kahdella ja kuudella kynällä. Tehkää arkin ensimmäinen kohta yhdessä. Haastavammalla arkilla lukee välillä 1 vähemmän: silloin yksi kuva yliviivataan.",
+     "stuck": "Oppilas laittaa jokaisen kuvan päälle napin ja lisää yhden napin tyhjään ruutuun. Sitten hän laskee napit."
+    }
+   }
+  },
+  "K:conservation": {
+   "byType": {
+    "K-445": {
+     "say": "”Laske kummankin laatikon kuvat ja kirjoita luvut. Onko niissä yhtä monta? Ympyröi kyllä tai ei. Älä katso, kuinka pitkälle kuvat ulottuvat, vaan laske.”",
+     "first": "Laita kuusi kynää vierekkäin ja levitä ne sitten erilleen. ”Onko kyniä nyt enemmän?” Laskekaa uudelleen: määrä ei muuttunut, vain paikat. Kirjoita taululle kyllä ja ei ja lue sanat ääneen.",
+     "stuck": "Oppilas merkitsee jokaisen lasketun kuvan pienellä viivalla, niin mikään ei jää väliin eikä tule lasketuksi kahdesti."
+    }
+   }
+  },
+  "K:count-on": {
+   "byType": {
+    "K-444": {
+     "say": "”Laatikossa on piilossa niin monta kuin sen kyljessä lukee. Aloita siitä luvusta ja laske kuvat eteenpäin. Kirjoita, montako niitä on yhteensä.”",
+     "first": "Laita neljä kynää penaaliin ja kaksi pöydälle. ”Penaalissa on neljä: viisi, kuusi.” Kukaan ei avaa penaalia, koska neljä tiedetään jo.",
+     "stuck": "Oppilas koskettaa laatikkoa, sanoo sen luvun ja koskettaa sitten kuvia yksi kerrallaan: seuraava luku joka kuvalla."
+    }
+   }
+  },
+  "K:take-away": {
+   "byType": {
+    "K-451": {
+     "say": "”Kymppikehyksessä eli kymppiruudukossa on pisteitä. Yliviivatut otetaan pois. Kirjoita, montako jää.”",
+     "first": "Piirrä taululle kymppikehys, jossa on kuusi pistettä, ja vedä kahden yli viiva. ”Aluksi kuusi, pois kaksi, jäljelle jää neljä.” Kirjoita lasku 6 − 2 = 4 sen alle.",
+     "stuck": "Oppilas laskee ensin kaikki pisteet ja kirjoittaa luvun. Sitten hän laskee yliviivatut ja viimeiseksi ne, joiden yli ei ole vedetty viivaa."
+    }
+   }
+  },
+  "1:fact-families": {
+   "byType": {
+    "G1-219": {
+     "say": "”Katolla on kolme lukua. Niistä saa neljä laskua: kaksi pluslaskua ja kaksi miinuslaskua. Käytä vain näitä kolmea lukua.”",
+     "first": "Kirjoita taululle luvut 3, 4 ja 7. Kerätkää yhdessä neljä laskua: 3 + 4, 4 + 3, 7 − 3, 7 − 4. ”Mikä luku on miinuslaskussa aina ensimmäisenä?”",
+     "stuck": "Oppilas kirjoittaa kolme lukua paperilapuille ja siirtelee niitä laskun paikoille, kunnes lasku pitää paikkansa."
+    },
+    "G1-221": {
+     "say": "”Katon kolmesta luvusta syntyy neljä laskua. Täydennä jokainen niin, että siinä on samat kolme lukua.”",
+     "first": "Kirjoita taululle luvut 2, 4 ja 6. Kerätkää laskut: 2 + 4, 4 + 2, 6 − 2, 6 − 4. ”Mitä luvuille tapahtuu, kun plus vaihtuu miinukseksi?”",
+     "stuck": "Oppilas etsii laskun kaksi näkyvää lukua katolta ja koskettaa niitä. Se luku, johon hän ei koskenut, puuttuu."
+    },
+    "G1-220": {
+     "say": "”Katolla on kolme lukua. Niistä syntyy neljä laskua: kaksi pluslaskua ja kaksi miinuslaskua. Täydennä jokainen lasku. Luvut ovat enintään kaksikymmentä.”",
+     "first": "Kirjoita taululle luvut 5, 8 ja 13. Kerätkää yhdessä laskut 5 + 8, 8 + 5, 13 − 5 ja 13 − 8. ”Mikä luku on miinuslaskussa aina ensimmäisenä?”",
+     "stuck": "Oppilas etsii katolta suurimman luvun: se on pluslaskun vastaus ja miinuslaskun ensimmäinen luku. Kaksi muuta lukua ovat osat."
+    }
+   }
+  },
+  "1:write-the-equation": {
+   "byType": {
+    "G1-444": {
+     "say": "”Katso kuvaa. Yliviivatut kuvat ovat poissa. Kirjoita miinuslasku: montako oli alussa, montako lähti ja montako jäi.”",
+     "first": "Piirrä taululle viisi palloa ja vedä yhden yli viiva. ”Mitä tapahtui? Minkä laskun kirjoitan?” Kirjoittakaa yhdessä 5 − 1 = 4. Helpommalla arkilla kaksi kuvaryhmää lasketaan yhteen, ja haastavammalla oppilas päättelee merkin itse.",
+     "stuck": "Oppilas kertoo kuvan ensin tarinana: aluksi oli, sitten lähti, nyt on. Sen jälkeen hän kirjoittaa luvut samassa järjestyksessä."
+    }
+   }
+  },
+  "1:picture-graphs-sort-count": {
+   "byType": {
+    "G1-141": {
+     "say": "”Tämä on kuvadiagrammi. Jokaisella rivillä on yhtä lajia. Laske rivin kuvat ja kirjoita luku oikean kuvan viereen.”",
+     "first": "Kysy, kuka tuli aamulla kouluun kävellen ja kuka jollakin muulla tavalla. Piirrä taululle kaksi riviä, yksi pallo jokaiselle. ”Kummassa on enemmän? Mistä näet sen ilman laskemista?”",
+     "stuck": "Oppilas ei laske rivin alussa olevaa kuvaa, koska se kertoo vain rivin nimen. Hän laskee viivan jälkeen tulevat kuvat."
+    },
+    "G1-146": {
+     "say": "”Kuvat ovat sekaisin. Laske yksi laji kerrallaan ja kirjoita sen määrä taulukkoon oikean kuvan viereen.”",
+     "first": "Kaada pöydälle kyniä ja kumeja. ”Miten lasken, etten sekoa?” Yksi tapa on tehdä jokaiselle lasketulle merkki.",
+     "stuck": "Oppilas vetää jokaisen lasketun kuvan yli pienen viivan: ensin yksi laji kokonaan, sitten seuraava."
+    }
+   }
+  },
+  "1:bar-graphs": {
+   "byType": {
+    "G1-143": {
+     "say": "”Jokainen pylväs näyttää, montako jotakin on. Etsi pylvään yläreuna ja kulje siitä suoraan reunassa olevaan lukuun.”",
+     "first": "Piirrä taululle pieni pylväsdiagrammi, jossa on kolme pylvästä. Näytä sormella, miten pylvään yläreunasta mennään vasemmalle luvun kohdalle.",
+     "stuck": "Oppilas asettaa viivaimen pylvään yläreunaan vaakasuoraan ja lukee luvun, johon viivain osuu."
+    },
+    "G1-147": {
+     "say": "”Ylhäällä kerrotaan, montako mitäkin on. Väritä riville niin monta ruutua kuin kuvan luku kertoo. Aloita aina vasemmasta reunasta äläkä jätä väliin tyhjiä.”",
+     "first": "Piirrä taululle yksi rivi ruutuja ja kirjoita sen eteen 3. ”Väritän yhden, kaksi, kolme ja lopetan.” Kysy, miksi kaikkien rivien pitää alkaa samasta kohdasta.",
+     "stuck": "Oppilas merkitsee ensin pisteen jokaiseen ruutuun laskien ja värittää vasta sitten."
+    }
+   }
+  },
+  "1:tens-and-ones": {
+   "byType": {
+    "G1-564": {
+     "say": "”Pitkä sauva on yksi kymppi, siinä on kymmenen palaa. Pienet palat ovat ykkösiä. Kirjoita, montako ykköstä on ja mikä luku syntyy.”",
+     "first": "Piirrä taululle yksi sauva ja kolme pientä palaa. ”Kymmenen, yksitoista, kaksitoista, kolmetoista. Luvussa on yksi kymppi ja kolme ykköstä.”",
+     "stuck": "Oppilas laittaa sormen sauvan päälle, sanoo kymmenen ja laskee siitä eteenpäin jokaisen pienen palan."
+    },
+    "G1-563": {
+     "say": "”Jokainen sauva on yksi kymppi, siinä on kymmenen palaa. Laske, montako sauvaa on, ja kirjoita ensin kympit ja sitten koko luku.”",
+     "first": "Piirrä taululle kolme sauvaa. ”Kymmenen, kaksikymmentä, kolmekymmentä. Kolme kymppiä on kolmekymmentä.” Kirjoita viereen 3 ja 30 ja kysy, mitä kumpikin luku kertoo.",
+     "stuck": "Oppilas koskettaa jokaista sauvaa ja sanoo kymmenet ääneen: kymmenen, kaksikymmentä, kolmekymmentä."
+    }
+   }
+  },
+  "1:ordinal-numbers": {
+   "byType": {
+    "G1-317": {
+     "say": "”Kuvat ovat jonossa ja lippu näyttää, mistä jono alkaa. Etsi pieni kuva jonosta ja kirjoita, monesko se on. Muista piste luvun perään: 3. luetaan kolmas.”",
+     "first": "Pyydä viisi oppilasta jonoon. ”Monesko Aino on? Entä jos jono alkaa toisesta päästä?” Käytä luokan omia nimiä.",
+     "stuck": "Oppilas koskettaa kuvia lipusta alkaen ja sanoo: ensimmäinen, toinen, kolmas. Hän pysähtyy, kun oikea kuva tulee vastaan."
+    },
+    "G1-316": {
+     "say": "”Lue järjestysluku ja etsi jonosta kuva, joka on sillä paikalla. Vedä viiva sanasta kuvaan. Jono alkaa lipusta.”",
+     "first": "Kirjoita taululle ensimmäinen, toinen ja kolmas ja numerot 1., 2. ja 3. niiden alle. Huomatkaa, että sana ensimmäinen ei muistuta lukua yksi.",
+     "stuck": "Oppilas kirjoittaa kuvien yläpuolelle luvut lipusta alkaen. Sitten hän etsii sanasta tutun luvun: neljäs, viides, kuudes."
+    }
+   }
+  },
+  "1:shape-attributes": {
+   "byType": {
+    "G1-381": {
+     "say": "”Rivin yläpuolella on kuvion nimi. Osa kuvioista näyttää melkein oikealta, mutta ei ole. Ympyröi vain ne, jotka todella ovat sen nimisiä.”",
+     "first": "Piirrä taululle kolmio, josta yksi kulma jää auki. ”Onko tämä kolmio? Miksi ei?” Kerätkää yhdessä, mitä tarkistetaan: onko kuvio suljettu, ovatko sivut suoria, montako kulmaa on.",
+     "stuck": "Oppilas laskee kuvion sivut ja kulmat sormella. Hän saa kääntää arkkia: kuvio pysyy samana, vaikka se on vinossa."
+    },
+    "G1-382": {
+     "say": "”Katso kuviota ja valitse sen nimi laatikosta. Kirjoita nimi kuvion viereen viivalle.”",
+     "first": "Lukekaa yhdessä laatikon sanat ääneen. Jokaisella sanalla joku etsii luokasta saman muotoisen esineen.",
+     "stuck": "Oppilas laskee kulmat ja sivut ja vertaa sitten sivujen pituuksia. Sanan hän kirjoittaa mallista tavu kerrallaan."
+    }
+   }
+  },
+  "K:teen-numbers": {
+   "byType": {
+    "K-627": {
+     "say": "”Ympyröi ensin kymmenen ruutua. Laske sitten, montako jää ympyrän ulkopuolelle, ja kirjoita ne laskuun. Lopuksi kirjoita koko luku.”",
+     "first": "Piirrä taululle kaksitoista ruutua kahteen riviin ja ympyröi kymmenen. ”Kymmenen ja kaksi. Mikä luku siitä tulee?” Kirjoittakaa yhdessä 10 + 2 = 12.",
+     "stuck": "Oppilas numeroi ruudut kevyesti kymmeneen asti ja ympyröi ne vasta sitten."
+    }
+   }
+  },
+  "1:time-read": {
+   "byType": {
+    "G1-148": {
+     "say": "”Kun pitkä viisari on ylhäällä kahdentoista kohdalla, kello on tasan. Lyhyt viisari kertoo tunnin. Ympyröi oikea aika.”",
+     "first": "Piirrä taululle kello, joka on tasan neljä. ”Missä pitkä viisari on? Mihin lyhyt näyttää?” Katsokaa sitten luokan omaa kelloa: mitä se näyttää nyt?",
+     "stuck": "Oppilas etsii ensin lyhyen viisarin ja sanoo luvun, johon se osoittaa. Vasta sitten hän lukee vaihtoehdot."
+    }
+   }
+  },
+  "1:time-set-hands": {
+   "byType": {
+    "G1-233": {
+     "say": "”Kellon alla on aika. Piirrä viisarit niin, että kello näyttää sen ajan. Tunti näkyy lyhyestä viisarista.”",
+     "first": "Piirrä taululle tyhjä kello. ”Kello on yhdeksän. Pitkä viisari kahteentoista, lyhyt yhdeksään.” Näytä, että molemmat lähtevät keskipisteestä.",
+     "stuck": "Oppilas laittaa kynän kellotaululle viisariksi ja kääntää sen paikalleen ennen kuin piirtää."
+    },
+    "G1-234": {
+     "say": "”Näissä kelloissa aika on aina puoli jotakin. Pitkä viisari osoittaa silloin suoraan alas, kuutoseen. Lyhyt viisari on kahden luvun puolivälissä. 5.30 on puoli kuusi.”",
+     "first": "Piirrä taululle kello, joka on puoli neljä. ”Lyhyt viisari on lähtenyt kolmesta mutta ei ole vielä neljässä.” Kirjoita viereen 3.30. Digitaalisessa kellossa sama aika näkyy näin: 3:30.",
+     "stuck": "Oppilas etsii ajasta ensimmäisen luvun ja seuraavan luvun ja merkitsee niiden puoliväliin pisteen. Lyhyt viisari piirretään pisteeseen."
+    }
+   }
+  },
+  "1:days-months-seasons": {
+   "byType": {
+    "G1-321": {
+     "say": "”Kuukaudet tulevat aina samassa järjestyksessä. Kirjoita puuttuvat kuukaudet: mikä on juuri ennen, mikä heti sen jälkeen?”",
+     "first": "Sanokaa kaikki kaksitoista kuukautta yhdessä ääneen. Kysy: ”Mikä kuukausi nyt on? Mikä oli ennen sitä?” Muistuta, että joulukuun jälkeen alkaa taas tammikuu ja että kuukaudet kirjoitetaan pienellä kirjaimella.",
+     "stuck": "Kirjoita kuukaudet taululle ympyrään kuin kellotauluun. Oppilas katsoo siitä naapurit ja kirjoittaa sanan mallista."
+    }
+   }
+  },
+  "1:add-three-addends": {
+   "byType": {
+    "G1-445": {
+     "say": "”Laskussa on kolme lukua. Etsi ensin kaksi lukua, joista tulee kymmenen, ja lisää sitten kolmas. Jos kymppiä ei löydy, laske siinä järjestyksessä, joka on sinusta helpoin.”",
+     "first": "Kirjoita taululle 7 + 5 + 3. ”Mitkä kaksi ovat yhdessä kymmenen? Seitsemän ja kolme. Ja vielä viisi: viisitoista.” Piirrä kaari seitsemän ja kolmen väliin.",
+     "stuck": "Kirjoita taululle kymmenen hajotelmat: 9 ja 1, 8 ja 2, 7 ja 3, 6 ja 4, 5 ja 5. Oppilas etsii laskusta yhden niistä."
+    },
+    "G1-570": {
+     "say": "”Lue tarina ja piirrä se ruutuun. Kirjoita tarinan kolme lukua ja laske ne yhteen. Jos kahdesta luvusta tulee kymmenen, laske ne ensin.”",
+     "first": "Lue ensimmäinen tarina ääneen. ”Mitkä kolme lukua kuulit?” Kirjoita ne taululle ja kysy, missä järjestyksessä ne on helpointa laskea yhteen.",
+     "stuck": "Oppilas alleviivaa tarinasta luvut ja kirjoittaa ne laskuun samassa järjestyksessä. Sitten hän laskee ensin kaksi niistä ja lisää kolmannen."
+    }
+   }
+  },
+  "1:add-within-10-models": {
+   "byType": {
+    "G1-110": {
+     "say": "”Dominopalassa on pisteitä kummallakin puolella. Laske, montako pistettä on yhteensä, ja kirjoita summa.”",
+     "first": "Piirrä taululle dominopala, jossa on viisi ja kaksi pistettä. ”Viisi tunnen heti. Kuusi, seitsemän.” Näytä, että ensimmäistä puolta ei tarvitse laskea yksitellen.",
+     "stuck": "Oppilas kirjoittaa kummankin puolen luvun pisteiden alle ja laskee suuremmasta eteenpäin."
+    }
+   }
+  },
+  "1:count-on-back-hops": {
+   "byType": {
+    "G1-118": {
+     "say": "”Piste näyttää, mistä luvusta lähdetään. Jokainen kaari on yksi hyppy eteenpäin. Katso, mihin viimeinen hyppy osuu, ja kirjoita se laskun vastaukseksi.”",
+     "first": "Piirrä taululle lukusuora 0–20 ja sille piste kohtaan kahdeksan ja kolme hyppyä. ”Kahdeksan: yhdeksän, kymmenen, yksitoista.” Kirjoittakaa sen alle 8 + 3 = 11.",
+     "stuck": "Oppilas laskee vain hypyt, ei pistettä. Hän asettaa kynän pisteeseen ja liikuttaa sitä viivalta viivalle."
+    },
+    "G1-294": {
+     "say": "”Nyt yhdistetään pisteet takaperin: aloita kahdestakymmenestä ja jatka ykköseen asti. Mikä kuva syntyy?”",
+     "first": "Laskekaa yhdessä ääneen kahdestakymmenestä taaksepäin. Etsikää arkilta luku 20 ja sitten 19.",
+     "stuck": "Oppilas kirjoittaa luvut 20–1 paperin reunaan ja yliviivaa jokaisen, kun on päässyt siihen."
+    }
+   }
+  },
+  "1:hundreds-chart": {
+   "byType": {
+    "G1-130": {
+     "say": "”Kaksi lukua on väritetty valmiiksi. Mieti, montako niiden välissä on, ja jatka samalla hypyllä taulun loppuun. Väritä kevyesti, että luvut näkyvät.”",
+     "first": "Kysy: ”Kuinka pitkä hyppy on ensimmäisestä väritetystä toiseen?” Tehkää seuraavat kaksi hyppyä yhdessä. ”Millaista kuviota väritetyt ruudut alkavat muodostaa?”",
+     "stuck": "Oppilas laittaa kynän väritetyn luvun päälle ja laskee hypyn ruutu ruudulta. Rivin lopusta jatketaan seuraavan rivin alusta."
+    },
+    "G1-129": {
+     "say": "”Tämä on satataulu, mutta osa luvuista on piilossa. Katso, mitä luvun vieressä, yläpuolella ja alapuolella on. Kirjoita puuttuvat luvut.”",
+     "first": "Laskekaa yhdessä kymmenittäin kymmenestä sataan. Kirjoita taululle 34 ja jätä sen alle tyhjä ruutu. ”Mikä luku on satataulussa heti tämän alla?” Vastaus on 44: alaspäin mentäessä tulee kymmenen lisää.",
+     "stuck": "Oppilas lukee rivin alusta sormi luvun päällä ja sanoo tyhjän ruudun kohdalla seuraavan luvun. Sitten hän tarkistaa sen yläpuolella olevasta luvusta."
+    }
+   }
+  },
+  "1:measure-length-units": {
+   "byType": {
+    "G1-139": {
+     "say": "”Esineen alla on ruutuja. Laske, montako ruutua esine on pitkä, ja kirjoita luku. Laske vain ruudut, joiden kohdalla esine on.”",
+     "first": "Mittaa pulpetti kämmenillä: kämmenet vierekkäin ilman välejä. ”Mistä aloitan? Mihin lopetan?” Arkilla ruudut ovat valmiiksi vierekkäin.",
+     "stuck": "Oppilas piirtää esineen oikeasta reunasta viivan suoraan alas ruutuihin ja laskee ruudut viivaan asti."
+    },
+    "G1-140": {
+     "say": "”Esineiden alla on ruutuja. Laske, montako ruutua pitkä jokainen esine on. Kirjoita lyhimmälle 1, keskimmäiselle 2 ja pisimmälle 3.”",
+     "first": "Laita pöydälle kolme eripituista kynää niin, että ne alkavat samasta reunasta. ”Mikä on lyhin? Mikä on pisin?” Oppilaat näyttävät sormilla 1, 2 tai 3 jokaisen kynän kohdalla.",
+     "stuck": "Oppilas kirjoittaa ensin jokaisen esineen viereen, montako ruutua se on pitkä. Vasta sitten hän vertaa näitä kolmea lukua."
+    }
+   }
+  },
+  "1:coins": {
+   "byType": {
+    "G1-228": {
+     "say": "”Kukkarossa on senttikolikoita. Laske ne yhteen suurimmasta alkaen ja kirjoita, montako senttiä on. Lyhenne snt tarkoittaa senttiä.”",
+     "first": "Piirrä taululle kolikot 20, 10 ja 5. ”Kaksikymmentä, kolmekymmentä, kolmekymmentäviisi.” Näytä, että luku lausutaan ääneen joka kolikolla.",
+     "stuck": "Oppilas yliviivaa kolikon, kun se on laskettu, ja kirjoittaa sen viereen, montako senttiä on siihen asti."
+    },
+    "G1-232": {
+     "say": "”Laske molempien kukkaroiden rahat. Ympyröi kukkaro, jossa on enemmän rahaa. Älä laske kolikoiden määrää, vaan niiden arvo.”",
+     "first": "Piirrä taululle kaksi kukkaroa: toisessa on 50, toisessa 20, 10 ja 5. ”Kummassa on enemmän kolikoita? Kummassa on enemmän rahaa?” Laskekaa molemmat ääneen suurimmasta kolikosta alkaen.",
+     "stuck": "Oppilas kirjoittaa kummankin kukkaron alle, montako senttiä siinä on, ja vertaa lukuja: ensin kymmenet, sitten ykköset."
+    }
+   }
+  },
+  "K:count-sides": {
+   "byType": {
+    "K-075": {
+     "say": "”Laske, montako sivua kuviossa on, ja kirjoita luku. Merkitse sivu, josta aloitat, niin et laske sitä kahdesti.”",
+     "first": "Piirrä taululle suorakulmio ja tee yhteen sivuun pieni viiva. Laskekaa yhdessä kierros ympäri. ”Milloin lopetan? Kun tulen merkille.”",
+     "stuck": "Oppilas vahvistaa jokaisen sivun värikynällä samalla, kun laskee sen."
+    }
+   }
+  },
+  "K:draw-shapes": {
+   "byType": {
+    "K-372": {
+     "say": "”Kuuntele, kun luen kuvion nimen. Piirrä kuvio yhdistämällä pisteitä suorilla viivoilla. Jos ruudussa on paksu viiva, se on kuvion yksi sivu ja jatkat siitä.”",
+     "first": "Piirrä taululle pisteitä riveihin ja tee niihin neliö. ”Laskin joka sivulle yhtä monta väliä. Miksi?” Kysy vielä, millainen on suorakulmio ja montako sivua on kolmiolla. Lue kaikkien kuvioiden nimet ääneen ja piirrä jokainen nimen viereen taululle.",
+     "stuck": "Oppilas merkitsee ensin kulmat pisteiden päälle ja yhdistää ne vasta sitten viivaimella."
+    }
+   }
+  },
+  "K:ordinal-position": {
+   "byType": {
+    "K-320": {
+     "say": "”Jono alkaa lipusta. Nappulassa on järjestysluku ja merkki. Laske jonossa siihen paikkaan ja piirrä sama merkki sen kuvan kohdalle.”",
+     "first": "Pyydä kuusi oppilasta jonoon. ”Toinen nostaa käden, viides istuu.” Näytä sitten arkilta lippu ja yksi nappula: 2. tarkoittaa toista.",
+     "stuck": "Oppilas koskettaa kuvia lipusta alkaen ja sanoo: ensimmäinen, toinen, kolmas. Oikean paikan kohdalla hän tekee merkin heti."
+    }
+   }
+  },
+  "1:number-line-placement": {
+   "byType": {
+    "G1-274": {
+     "say": "”Lukusuoralla on viivoja nollasta kymmeneen, mutta vain osa luvuista on kirjoitettu. Mihin lukuun nuoli osoittaa? Kirjoita se.”",
+     "first": "Piirrä taululle lukusuora 0–10 ja merkitse 0, 5 ja 10. Osoita yhtä viivaa. ”Mikä luku tässä on? Kuka laski nollasta, kuka viidestä?”",
+     "stuck": "Oppilas hyppää kynällä viivalta viivalle nollasta alkaen ja sanoo luvut ääneen."
+    },
+    "G1-275": {
+     "say": "”Lukusuoralla näkyvät vain 0, 10 ja 20. Mieti, mihin lukuun nuoli osoittaa, ja kirjoita se.”",
+     "first": "Piirrä taululle lukusuora 0–20. Osoita viivaa, joka on juuri ennen kymmentä, ja sitten viivaa heti sen jälkeen. ”Mistä luvusta tähän on lyhin matka?”",
+     "stuck": "Oppilas etsii ensin lähimmän valmiin luvun ja laskee siitä viivat nuoleen asti, eteenpäin tai taaksepäin."
+    },
+    "G1-277": {
+     "say": "”Lukusuora on nollasta viiteenkymmeneen, mutta vain kymmenet on kirjoitettu. Mihin lukuun nuoli osoittaa? Kirjoita se ruutuun.”",
+     "first": "Piirrä taululle lukusuora, jolla ovat 20 ja 30 ja niiden välissä yhdeksän viivaa. Osoita viivaa 27. ”Aloitatteko kahdestakymmenestä vai kolmestakymmenestä? Kumpi matka on lyhyempi?”",
+     "stuck": "Oppilas etsii kymmenen, joka on juuri ennen nuolta, ja laskee siitä viiva viivalta eteenpäin nuoleen asti."
+    }
+   }
+  },
+  "1:odd-even-pairs": {
+   "byType": {
+    "G1-370": {
+     "say": "”Ympyröi kuvat pareittain, aina kaksi yhdessä. Jos kaikilla on pari, määrä on parillinen. Jos yksi jää yksin, se on pariton.”",
+     "first": "Pyydä seitsemän oppilasta eteen ja sano, että jokainen ottaa parin. ”Yksi jäi yksin: seitsemän on pariton.” Kokeilkaa sitten kahdeksalla.",
+     "stuck": "Oppilas yhdistää ylemmän ja alemman rivin kuvat viivalla. Se, jolla ei ole viivaa, on yksin."
+    }
+   }
+  },
+  "1:word-problems": {
+   "byType": {
+    "G1-240": {
+     "say": "”Kuuntele tarina ja seuraa tekstiä sormella. Lue se sitten itse tai kaverin kanssa. Mitä tapahtuu: tuleeko lisää vai lähteekö pois? Piirrä, laske ja kirjoita vastaus.”",
+     "first": "Lue arkin ensimmäinen tarina ääneen ja pyydä jotakuta kertomaan se omin sanoin. Kirjoittakaa yhdessä taululle, mikä lasku tarinasta syntyy.",
+     "stuck": "Lue tarina oppilaalle ääneen lause kerrallaan. Hän piirtää jokaisen lauseen jälkeen, mitä on nyt."
+    },
+    "G1-213": {
+     "say": "”Lue tarina kaksi kertaa ja katso sitten kuvarivi. Mitä tarinassa kysytään? Laske ja kirjoita vastaus ruutuun.”",
+     "first": "Lue ensimmäinen tarina ääneen ja anna yhden oppilaan kertoa, mitä siinä tapahtuu. Näyttäkää yhdessä kuvariviltä, mikä kohta kuuluu mihinkin lukuun.",
+     "stuck": "Oppilas peittää tarinan muut lauseet paperilla ja lukee yhden kerrallaan. Joka lauseen jälkeen hän osoittaa kuvista, mitä se tarkoittaa."
+    }
+   }
+  },
+  "K:grid-copy": {
+   "byType": {
+    "K-286": {
+     "say": "”Vasemmalla on malli. Väritä oikealle täsmälleen samat ruudut. Laske ruudut, älä arvaa.”",
+     "first": "Piirrä taululle pieni ruudukko, jossa on kolme väritettyä ruutua. ”Toinen rivi, kolmas ruutu.” Oppilaat neuvovat, mihin samat ruudut tulevat tyhjään ruudukkoon.",
+     "stuck": "Oppilas tekee yhden rivin kerrallaan ja peittää mallista muut rivit paperilla."
+    },
+    "K-502": {
+     "say": "”Piirrä sama kuva kaksi kertaa isompana. Mallin jokainen ruutu tulee isoon ruudukkoon samaan paikkaan, mutta kaksi kertaa niin leveänä ja korkeana.”",
+     "first": "Piirrä taululle pieni ruutu ja sen viereen ruutu, joka on kaksi kertaa niin leveä ja korkea. Lukekaa yhdessä arkin ohje ja etsikää mallin ylimmän rivin ensimmäinen väritetty ruutu.",
+     "stuck": "Oppilas tekee yhden rivin kerrallaan ja merkitsee mallista pisteellä ruudut, jotka hän on jo siirtänyt."
+    }
+   }
+  },
+  "1:picture-sudoku": {
+   "byType": {
+    "G1-158": {
+     "say": "”Jokaisella rivillä, jokaisessa sarakkeessa ja jokaisessa neljän ruudun laatikossa on kaikki neljä kuvaa, kukin vain kerran. Etsi kohta, josta puuttuu vain yksi.”",
+     "first": "Piirrä taululle rivi, jossa on ympyrä, neliö ja kolmio ja yksi tyhjä. Kuvia on neljä, neljäs on tähti. ”Mikä puuttuu? Mistä tiedät?” Etsikää arkilta yhdessä ensimmäinen varma ruutu.",
+     "stuck": "Oppilas valitsee rivin, jossa on eniten kuvia, ja luettelee ne. Kuva, jota hän ei sano, puuttuu."
+    }
+   }
+  },
+  "K:dot-to-dot-sequence": {
+   "byType": {
+    "K-294": {
+     "say": "”Aloita oranssista pisteestä, joka on luku yksi, ja vedä viiva luvusta seuraavaan kymmeneen asti. Mikä kuva syntyy?”",
+     "first": "Laskekaa ensin yhdessä ääneen yhdestä kymmeneen. Näytä, että viiva vedetään pisteestä pisteeseen eikä kynää nosteta kesken viivan.",
+     "stuck": "Oppilas sanoo seuraavan luvun ääneen ja etsii sen sormella ennen kuin vetää viivan."
+    },
+    "K-295": {
+     "say": "”Tämä kuva alkaa luvusta yksitoista. Yhdistä pisteet järjestyksessä kahteenkymmeneen asti.”",
+     "first": "Laskekaa yhdessä ääneen yhdestätoista kahteenkymmeneen. Etsikää arkilta oranssi piste, josta aloitetaan.",
+     "stuck": "Oppilas kirjoittaa luvut 11–20 paperin reunaan ja yliviivaa jokaisen, kun on päässyt siihen."
+    },
+    "K-285": {
+     "say": "”Yhdistä pisteet yhdestä kahteenkymmeneen. Aloita oranssista pisteestä. Lopuksi näet, mikä kuva siitä tuli.”",
+     "first": "Laskekaa yhdessä ääneen yhdestä kahteenkymmeneen. Kysy lopuksi, mikä luku tulee yhdeksäntoista jälkeen.",
+     "stuck": "Oppilas etsii aina seuraavan luvun sormella ja vetää viivan vasta sitten. Kymmenen jälkeen hän pysähtyy ja jatkaa yhdestätoista."
+    },
+    "K-296": {
+     "say": "”Aloita oranssista pisteestä, joka on luku yksitoista. Yhdistä pisteet järjestyksessä kolmeenkymmeneen asti. Mikä kuva syntyy?”",
+     "first": "Laskekaa yhdessä ääneen yhdestätoista kolmeenkymmeneen. Kysy: ”Mikä luku tulee yhdeksäntoista jälkeen? Entä kahdenkymmenenyhdeksän jälkeen?”",
+     "stuck": "Oppilas sanoo seuraavan luvun ääneen ja etsii sen sormella ennen kuin vetää viivan."
+    }
+   }
+  },
+  "K:mazes": {
+   "byType": {
+    "K-413": {
+     "say": "”Etsi ensin tie sormella. Piirrä se sitten kynällä ja väritä tie. Kun olet valmis, väritä koko kuva.”",
+     "first": "Kulkekaa arkin alkua yhdessä sormella. ”Mitä teen, kun tie loppuu? Palaan edelliseen risteykseen.”",
+     "stuck": "Oppilas lähtee maalista ja kulkee tietä takaperin. Umpikujan hän merkitsee pienellä pisteellä."
+    }
+   }
+  },
+  "K:spot-the-difference": {
+   "byType": {
+    "K-398": {
+     "say": "”Kuvat näyttävät samalta, mutta alemmassa on viisi virhettä. Ympyröi jokainen ja rastita yksi ruutu, kun löydät sen. Katso myös värejä.”",
+     "first": "Seiso luokan edessä, pyydä oppilaita sulkemaan silmänsä ja muuta yksi asia, esimerkiksi kääri hiha. ”Mikä muuttui?” Samalla tavalla verrataan kuvia.",
+     "stuck": "Oppilas jakaa kuvan mielessään neljään osaan ja vertaa yhtä osaa kerrallaan ylhäältä alkaen."
+    }
+   }
+  },
+  "1:make-10": {
+   "byType": {
+    "G1-427": {
+     "say": "”Polulla pääsee perille, kun astuu vain sellaisille kiville, joiden summa on kymmenen. Laske ennen kuin astut.”",
+     "first": "Kerätkää yhdessä taululle laskuja, joista tulee kymmenen: 5 + 5, 6 + 4, 7 + 3. Etsikää arkilta lähtöpaikka ja ensimmäinen oikea kivi.",
+     "stuck": "Oppilas näyttää kiven ensimmäisen luvun sormilla. Jos toinen luku on yhtä suuri kuin alas jääneet sormet, kivi kantaa."
+    }
+   }
+  },
+  "1:mazes": {
+   "byType": {
+    "G1-420": {
+     "say": "”Katso ensin koko labyrintti ja mieti reitti silmillä. Piirrä se vasta sitten kynällä.”",
+     "first": "Näytä arkilta lähtö ja maali. Yksi oppilas kertoo, mihin kannattaa kääntyä ensimmäisessä risteyksessä ja miksi.",
+     "stuck": "Oppilas kulkee reitin maalista lähtöön sormella. Takaperin reitti on usein helpompi nähdä."
+    },
+    "G1-421": {
+     "say": "”Tällä kertaa kuljetaan maan alla. Käytävät menevät ylös ja alas. Etsi reitti sormella ja piirrä se sitten.”",
+     "first": "Etsikää yhdessä lähtö ja maali. Sopikaa, että maan läpi ei voi mennä, vain käytäviä pitkin.",
+     "stuck": "Oppilas merkitsee umpikujan pienellä rastilla ja palaa edelliseen haaraan. Samaan käytävään ei tarvitse mennä toista kertaa."
+    },
+    "G1-422": {
+     "say": "”Monta katua vie perille, mutta etsitään lyhin reitti. Laske katupalat ja kirjoita, montako niitä on.”",
+     "first": "Piirrä taululle pieni ruudukko katuja ja kaksi eri reittiä samaan paikkaan. Laskekaa kummankin palat. ”Kumpi on lyhyempi?” Näytä, että suljettua katua ei voi käyttää.",
+     "stuck": "Oppilas piirtää ensin yhden reitin kevyesti ja laskee sen. Sitten hän etsii toisen ja vertaa lukuja."
+    }
+   }
+  },
+  "1:find-the-differences": {
+   "byType": {
+    "G1-412": {
+     "say": "”Arkilla on kaksi kuvaparia. Vertaa ylempää kuvaa alempaan ja etsi yhteensä seitsemän virhettä. Rastita ruutu jokaisesta löydöstä.”",
+     "first": "Näytä, että vasemmanpuoleisessa parissa on neljä virhettä ja oikeanpuoleisessa kolme. Etsikää yksi yhdessä ja sanokaa se kokonaisella lauseella: ”Ylhäällä on …, mutta alhaalla …”",
+     "stuck": "Oppilas vertaa yhtä asiaa kerrallaan: montako, minkä kokoinen, missä paikassa."
+    },
+    "G1-413": {
+     "say": "”Tällä kertaa kukaan ei kerro, montako virhettä on. Etsi alemmasta kuvasta kaikki ja kirjoita, montako löysit.”",
+     "first": "Kysy: ”Mistä tiedän, että olen löytänyt kaikki?” Yksi hyvä tapa on käydä kuva läpi rivi riviltä. Etsikää ensimmäinen virhe yhdessä.",
+     "stuck": "Oppilas luettelee ylemmän kuvan asiat yksi kerrallaan ja etsii jokaisen alemmasta kuvasta."
+    },
+    "G1-415": {
+     "say": "”Toinen kuva on peilikuva: se, mikä on vasemmalla, on nyt oikealla. Neljä asiaa ei kuitenkaan täsmää. Ympyröi ne.”",
+     "first": "Nosta oikea kätesi ja pyydä oppilasta olemaan peilikuvasi. ”Kumpi käsi nousee?” Näytä sitten arkin keskiviiva, joka on peili.",
+     "stuck": "Oppilas mittaa sormillaan, kuinka kaukana asia on keskiviivasta, ja katsoo saman matkan toiselta puolelta."
+    }
+   }
+  },
+  "1:metre-and-centimetre": {
+   "byType": {
+    "G1-909": {
+     "say": "”Tänään mietitään pituuksia. Lyhyet asiat mitataan senttimetreinä, pitkät metreinä. Yksi metri on sata senttimetriä. Lue tehtävä ja mieti, mikä mitta voi olla totta.”",
+     "first": "Näytä käsillä, kuinka pitkä on noin yksi metri, ja sormilla, kuinka pitkä on yksi senttimetri. ”Onko ovi kaksi metriä vai kaksi senttimetriä korkea?” Jaa mittanauhat tai viivaimet ennen kuin arkilla aletaan mitata.",
+     "stuck": "Oppilas näyttää mitan ensin käsillään. Jos se on lyhyempi kuin hänen oma askeleensa, senttimetri sopii paremmin kuin metri."
+    }
+   }
+  }
+ }
 }

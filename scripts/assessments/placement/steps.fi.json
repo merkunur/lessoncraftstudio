@@ -1,3 +1,45 @@
 {
- "$comment": "The ladders of the Finnish placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check."
+ "$comment": "The ladders of the Finnish placement checks, easiest step first: \"<path>\": [[\"<unit id>\", \"<lesson key>\", {\"startAt\": n, \"reason\": \"...\"}], ...]; the third part only where the child starts at another lesson than the step's. Paths and page addresses: lib/lang.js placementSlug. A path left out has no placement check.",
+ "counting-number-sense": [
+  [
+   "fi1-ma-luvut-0-20",
+   "1:number-line-placement"
+  ],
+  [
+   "fi1-ma-luvut-0-100",
+   "1:hundreds-chart"
+  ],
+  [
+   "fi1-ma-luvut-0-100",
+   "1:skip-counting"
+  ]
+ ],
+ "addition-subtraction-facts": [
+  [
+   "fi1-ma-yhteen-vahennys-0-10",
+   "1:add-within-10-models"
+  ],
+  [
+   "fi1-ma-yhteen-vahennys-0-10",
+   "1:missing-number-equations"
+  ],
+  [
+   "fi1-ma-kymmenylitys",
+   "1:fluency-within-20#kymmenylitys-laske-ensin-kymmeneen"
+  ],
+  [
+   "fi1-ma-kymmenalitus",
+   "1:fluency-within-20#kymmenalitus-ensin-takaisin-kymmeneen"
+  ]
+ ],
+ "place-value": [
+  [
+   "fi1-ma-luvut-0-20",
+   "1:tens-and-ones"
+  ],
+  [
+   "fi1-ma-luvut-0-100",
+   "1:tens-and-ones#kymmenet-ja-ykkoset"
+  ]
+ ]
 }

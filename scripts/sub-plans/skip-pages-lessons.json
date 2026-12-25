@@ -63259,5 +63259,193 @@
     "why": "(nl-sub-exit) lesson nl2-getallen-tot-100 hands it out"
    }
   ]
+ },
+ "fi": {
+  "1 math": [
+   {
+    "slug": "lukutaulu-vaikea-leirielama-g1123",
+    "why": "goes past 100 (101–105); 1. luokka works with 0–100"
+   },
+   {
+    "slug": "lukutaulu-vaikea-tyokalut-mv-g1123-2",
+    "why": "goes past 100 (101–105); 1. luokka works with 0–100"
+   },
+   {
+    "slug": "lukutaulu-vaikea-maatilan-elaimet-g1123-3",
+    "why": "goes past 100 (101–105); 1. luokka works with 0–100"
+   },
+   {
+    "slug": "laskuperheet-g1219-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukusuora-g1275-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "etsi-viisi-virhetta-g1413-11",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paassalaskut-g1218-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukusuora-g1118-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sanalliset-tehtavat-keittio-mv-g1240-4",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kaaviot-maatilan-elaimet-g1143-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paikka-arvo-helppo-g1564-6",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paikka-arvo-vaikea-g1564-7",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukusanat-g1223-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "parilliset-ja-parittomat-luvut-leipomo-g1370-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "tasokuviot-g1381-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g1427",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-helppo-g1427-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-vaikea-g1427-8",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kellonajat-g1233-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "viikonpaivat-ja-kuukaudet-g1321-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kaaviot-ranta-g1146-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kaksinkertainen-ja-puolet-sairaala-g1287-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "laskuperheet-helppo-g1219-7",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kertolaskun-alkeet-g1110",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kertolaskun-alkeet-vaikea-g1110-12",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukusanat-helppo-g1223-7",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sanalliset-tehtavat-hedelmat-g1240",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sanalliset-tehtavat-helppo-luokkahuone-g1240",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "sanalliset-tehtavat-vaikea-vihannekset-g1240",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paassalaskut-g1215-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "looginen-paattely-helppo-ruoka-mv-3-g1158-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "looginen-paattely-vaikea-huonekalut-g1158",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukutaulu-huonekalut-mv-g1123-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "jarjestysluvut-vaikea-kukat-g1316",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "mittaaminen-luokkahuone-g1139-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g1422-6",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paassalaskut-g1218",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukusanat-g1223",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kellonajat-g1233",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "laskuperheet-g1219",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "parilliset-ja-parittomat-luvut-ajoneuvot-g1370",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "kaksinkertainen-ja-puolet-hedelmat-g1287",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "lukutaulu-ruoka-mv-3-g1129-2",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "laskuperheet-g1220-3",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "paikka-arvo-helppo-g1563-6",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   },
+   {
+    "slug": "labyrinttitehtavat-g1422",
+    "why": "a lesson of 1. luokka uses this page: the substitute lesson takes another copy"
+   }
+  ]
  }
 }

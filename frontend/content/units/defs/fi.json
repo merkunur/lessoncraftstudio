@@ -1,5 +1,1057 @@
 {
- "units": [],
- "plans": [],
+ "units": [
+  {
+   "id": "fi1-ma-luvut-0-10-hajotelmat",
+   "slug": "luvut-0-10-ja-hajotelmat-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Luvut 0–10 ja hajotelmat",
+   "metaTitle": "Luvut 0–10 ja hajotelmat: matematiikka, 1. luokka",
+   "metaDescription": "Ensimmäisen luokan matematiikan alku: numerot, vertailu, lukujen 5–10 hajotelmat ja kymppiparit. {L} oppituntia, noin {W} viikkoa, tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ],
+     "tool": null,
+     "activity": "friendship-bridge.compare-balance.k-cc-c-6",
+     "planDays": 1
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "chuffer.rail-decompose.k-oa-a-3",
+     "planDays": 1,
+     "exitType": "K-414"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#lukujen-7-ja-8-hajotelmat",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "tool": "rekenrek",
+     "activity": "clunks-lost-lunch.make-total.k-oa-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#luvun-9-hajotelmat-ja-lukutalot",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "tool": null,
+     "activity": "match-pairs.make-the-number.k-oa-a-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "tool": "ten-frame",
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 2,
+     "exitType": "G1-427"
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-yhteen-vahennys-0-10",
+   "slug": "yhteen-ja-vahennyslasku-0-10-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Yhteen- ja vähennyslasku 0–10",
+   "metaTitle": "Yhteen- ja vähennyslasku 0–10: matematiikka, 1. luokka",
+   "metaDescription": "Yhteen- ja vähennyslasku 0–10: kuvat, lukusuora, nolla, laskuperheet ja puuttuva luku. {L} oppituntia ja tulostettavat tehtävät 1. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ],
+     "tool": null,
+     "activity": "numberbond.find-the-total.1-oa-a-1",
+     "planDays": 1,
+     "prefer": [
+      "kertolaskun-alkeet-g1110-2",
+      "kertolaskun-alkeet-g1110-4",
+      "kertolaskun-alkeet-g1110-6"
+     ],
+     "noHard": [
+      "G1-110"
+     ]
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "tool": null,
+     "activity": "ten-frame.show-the-operation.k-oa-a-1",
+     "planDays": 1
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:add-within-10-models",
+     "id": "1:add-within-10-models#nolla-laskussa",
+     "types": [
+      "G1-673"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-116": 1,
+      "G1-117": 1
+     },
+     "noHard": [
+      "G1-116",
+      "G1-117"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.addition-and-subtraction-pairs.1-oa-d-7",
+     "planDays": 2
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "tool": "lids",
+     "activity": "match-pairs.find-the-missing-number.1-oa-d-8",
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-laskutarinat-ja-diagrammit",
+   "slug": "laskutarinat-ja-pylvasdiagrammi-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Laskutarinat ja pylväsdiagrammi",
+   "metaTitle": "Laskutarinat ja pylväsdiagrammi: matematiikka, 1. luokka",
+   "metaDescription": "Laskutarinoita kuvista, luokittelua ja ensimmäinen pylväsdiagrammi: lajittele, laske, väritä ja kysy luokalta. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-240",
+      "G1-213"
+     ],
+     "tool": "part-whole-frame",
+     "activity": "ten-frame.solve-the-story.k-oa-a-2",
+     "planDays": 1,
+     "noHard": [
+      "G1-213"
+     ]
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "tool": null,
+     "activity": "mims-baskets.category-sort.l-k-5-a",
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G1-481"
+     ],
+     "tool": "class-graph",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ma-luvut-0-20",
+   "slug": "luvut-0-20-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Luvut 0–20",
+   "metaTitle": "Luvut 0–20: jaksosuunnitelma, matematiikka 1. luokka",
+   "metaDescription": "Luvut 11–20: kymmenen ja ykköset, lukusanat, lukusuora, parilliset luvut ja järjestysluvut. {L} oppituntia ja tulostettavat tehtävät 1. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "tool": "place-value-lab",
+     "activity": "bundle-bot.bundle-machine.1-nbt-b-2-a",
+     "planDays": 2
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-275"
+     ],
+     "tool": "landing-strip",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-561"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "1:count-on-back-hops#laske-lukusuoralla-0-20",
+     "types": [
+      "G1-118",
+      "G1-119"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "tool": "pair-gate",
+     "activity": "choice-board.even-odd.2-oa-c-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-316"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-kuviot-ja-kappaleet",
+   "slug": "kuviot-kappaleet-ja-sijainti-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Kuviot, kappaleet ja sijainti",
+   "metaTitle": "Kuviot, kappaleet ja sijainti: matematiikka, 1. luokka",
+   "metaDescription": "Geometrian alku 1. luokalla: missä se on, tasokuviot, tangram, kappaleet ja rakentelu kuutioista. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "tool": "shape-stretcher",
+     "activity": "sort-bins.defining-attributes.1-g-a-1",
+     "planDays": 2
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "tool": null,
+     "activity": "shapeforge.compose.1-g-a-2",
+     "planDays": 1
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-kello-ja-kalenteri",
+   "slug": "kello-ja-kalenteri-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Kello ja kalenteri",
+   "metaTitle": "Kello ja kalenteri: jaksosuunnitelma, matematiikka 1. luokka",
+   "metaDescription": "Kello ja kalenteri 1. luokalla: viikonpäivät, kuukaudet, tasatunnit, puolitunnit ja kellonajat sanoina. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 1,
+     "exitType": "G1-322",
+     "noHard": [
+      "G1-322"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#vuoden-kuukaudet",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-hour.1-md-b-3",
+     "planDays": 1
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#puolitunnit-puoli-kolme-on-2-30",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "tool": "learning-clock",
+     "activity": "clock-digital.read-half-hour.1-md-b-3",
+     "planDays": 2,
+     "noEasy": [
+      "G1-150"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ],
+     "tool": null,
+     "activity": "clock.set-clock.1-md-b-3",
+     "planDays": 2
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#kellonajat-sanoina",
+     "types": [
+      "G1-477"
+     ],
+     "tool": "learning-clock",
+     "activity": null,
+     "planDays": 1,
+     "core": {
+      "G1-477": 1
+     }
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-kymmenylitys",
+   "slug": "kymmenylitys-yhteenlasku-0-20-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Kymmenylitys: yhteenlasku 0–20",
+   "metaTitle": "Kymmenylitys yhteenlaskussa: matematiikka, 1. luokka",
+   "metaDescription": "Kymmenylitys yhteenlaskussa: tuplat ja melkein tuplat, ensin kymmeneen, kolme yhteenlaskettavaa ja omat laskutavat. {L} oppituntia ja tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#kymmenylitys-laske-ensin-kymmeneen",
+     "types": [
+      "G1-439"
+     ],
+     "tool": "open-number-line",
+     "activity": "numberbond.make-ten-to-add.1-oa-c-6",
+     "planDays": 2,
+     "core": {
+      "G1-439": 1
+     },
+     "noHard": [
+      "G1-439"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#miten-sina-laskit-7-8-vertaa",
+     "types": [
+      "G1-674"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#vaihda-lukujen-paikkaa-summa-pysyy-samana",
+     "types": [
+      "G1-562"
+     ],
+     "tool": "number-balance",
+     "activity": "match-pairs.add-it-both-ways.1-oa-b-3",
+     "planDays": 2,
+     "core": {
+      "G1-562": 3
+     }
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "tool": null,
+     "activity": "numberbond.add-three.1-oa-a-2",
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi1-ma-kymmenalitus",
+   "slug": "vahennyslasku-ja-kymmenalitus-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Vähennyslasku ja kymmenalitus",
+   "metaTitle": "Vähennyslasku ja kymmenalitus: matematiikka, 1. luokka",
+   "metaDescription": "Vähennyslasku 0–20: kymmenalitus, erotus, puolittaminen, laskuperheet ja yhtäsuuruusmerkki. {L} oppituntia ja tulostettavat tehtävät 1. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#kymmenalitus-ensin-takaisin-kymmeneen",
+     "types": [
+      "G1-556"
+     ],
+     "tool": "open-number-line",
+     "activity": "ten-stones.add-sub-within-20.1-oa-c-6",
+     "planDays": 2,
+     "noHard": [
+      "G1-556"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#vahenna-yhteenlaskun-avulla",
+     "types": [
+      "G1-566"
+     ],
+     "tool": null,
+     "activity": "numberbond.subtraction-unknown-addend.1-oa-b-4",
+     "planDays": 1
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "id": "1:count-on-back-hops#erotus-laske-ylospain",
+     "types": [
+      "G1-677"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#puolittaminen-20-een-asti",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "tool": "doubling-mirror",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#laskuperheet-0-20",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-443"
+     ],
+     "tool": "number-balance",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:missing-number-equations",
+     "id": "1:missing-number-equations#puuttuva-luku-0-20",
+     "types": [
+      "G1-215"
+     ],
+     "tool": "lids",
+     "activity": "fix-it-corner.missing-part.1-oa-d-8",
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-sanalliset-tehtavat",
+   "slug": "sanalliset-tehtavat-0-20-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Sanalliset tehtävät 0–20",
+   "metaTitle": "Sanalliset tehtävät 0–20: matematiikka, 1. luokka",
+   "metaDescription": "Sanallisia tehtäviä 0–20: mikä osa puuttuu, mitä tapahtui, kuinka monta enemmän, oma kysymys ja tarkistus. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#mika-osa-puuttuu",
+     "types": [
+      "G1-567"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-567"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#mita-valissa-tapahtui",
+     "types": [
+      "G1-568"
+     ],
+     "tool": "the-gap",
+     "activity": "vet-diagnosis.word-problems.1-oa-a-1",
+     "planDays": 1,
+     "noHard": [
+      "G1-568"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#kuinka-monta-enemman-kuinka-monta-vahemman",
+     "types": [
+      "G1-511"
+     ],
+     "tool": "comparison-planks",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#keksi-kysymys-piirra-ja-laske",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "tool": "missing-question",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:check-answers",
+     "types": [
+      "G1-447"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G1-447"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-ma-luvut-0-100",
+   "slug": "luvut-0-100-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Luvut 0–100",
+   "metaTitle": "Luvut 0–100: jaksosuunnitelma, matematiikka 1. luokka",
+   "metaDescription": "Lukujono 100:aan, satataulu, täydet kymmenet, kymmenet ja ykköset sekä vertailu. {L} oppituntia ja tulostettavat tehtävät 1. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-632"
+     ],
+     "tool": "choral-counting",
+     "activity": "star-stitcher.connect-sequence.k-cc-a-2",
+     "planDays": 1
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "G1-129",
+      "K-633"
+     ],
+     "tool": "number-hotel",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#taydet-kymmenet-10-90",
+     "types": [
+      "G1-563"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#kymmenet-ja-ykkoset",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "tool": "place-value-lab",
+     "activity": "bos-berry-pantry.slingshot-tens.1-nbt-b-2",
+     "planDays": 2
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-123",
+      "G1-125"
+     ],
+     "tool": "choral-counting",
+     "activity": "posy-egg-cartons.count-tens.k-cc-a-1",
+     "planDays": 1,
+     "avoid": [
+      "lukutaulu-vaikea-leirielama-g1123",
+      "lukutaulu-vaikea-tyokalut-mv-g1123-2",
+      "lukutaulu-vaikea-maatilan-elaimet-g1123-3",
+      "lukutaulu-vaikea-elaintarhan-elaimet-mv-g1123-4"
+     ]
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "1:compare-order-two-digit#vertaa-ja-jarjesta-lukuja",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-two-digit.1-nbt-b-3",
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-mittaaminen-ja-raha",
+   "slug": "mittaaminen-eurot-ja-sentit-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Mittaaminen, eurot ja sentit",
+   "metaTitle": "Mittaaminen, eurot ja sentit: matematiikka, 1. luokka",
+   "metaDescription": "Pituuden mittaaminen ruuduilla ja senttimetreillä, painavampi ja kevyempi sekä sentit ja eurot kaupassa. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "tool": "measurement-bench",
+     "activity": "lay-units.measure.1-md-a-2",
+     "planDays": 1
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#senttimetri-mittaa-ja-piirra-viivaimella",
+     "types": [
+      "G1-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-211",
+      "G1-232"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi1-ma-ohjelmointi",
+   "slug": "ohjelmoinnin-alkeet-tarkka-ohje-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Ohjelmoinnin alkeet: tarkka ohje",
+   "metaTitle": "Ohjelmoinnin alkeet: matematiikka, 1. luokka",
+   "metaDescription": "Ohjelmoinnin alkeet ilman laitteita: tarkka ohje, robotin komennot, aarrejahti ja toistuva jono. {L} oppituntia ja tulostettavat tehtävät 1. luokalle.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:step-by-step-instructions",
+     "types": [
+      "G1-185"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "tool": "arrow-strip",
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "kartat-ja-ilmansuunnat-leirielama-g1528"
+     ],
+     "noHard": [
+      "G1-528",
+      "G1-529"
+     ]
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi1-aj-pulmat",
+   "slug": "pulmia-ja-salakirjoitusta-1-luokka",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Pulmia ja salakirjoitusta",
+   "metaTitle": "Pulmia ja salakirjoitusta: ongelmanratkaisu, 1. luokka",
+   "metaDescription": "Ongelmanratkaisua 1. luokalle: etsi virheet, lyhin reitti, kuvasudoku, vihjepulma ja salakirjoitus. {L} oppituntia ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-analogies",
+     "types": [
+      "G1-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-539"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  }
+ ],
+ "plans": [
+  {
+   "id": "plan-1-math",
+   "slug": "vuosisuunnitelma-matematiikka-1-luokka",
+   "grade": "1",
+   "subject": "math",
+   "title": "Matematiikka, 1. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Matematiikan vuosisuunnitelma, 1. luokka",
+   "metaDescription": "Matematiikan vuosisuunnitelma 1. luokalle: {units} jaksoa järjestyksessä syksystä kevääseen, noin {weeks} kouluviikkoa, oppitunnit ja tehtävät jaksoittain.",
+   "units": [
+    "fi1-ma-luvut-0-10-hajotelmat",
+    "fi1-ma-yhteen-vahennys-0-10",
+    "fi1-ma-laskutarinat-ja-diagrammit",
+    "fi1-ma-luvut-0-20",
+    "fi1-ma-kuviot-ja-kappaleet",
+    "fi1-ma-kello-ja-kalenteri",
+    "fi1-ma-kymmenylitys",
+    "fi1-ma-kymmenalitus",
+    "fi1-ma-sanalliset-tehtavat",
+    "fi1-ma-luvut-0-100",
+    "fi1-ma-mittaaminen-ja-raha",
+    "fi1-ma-ohjelmointi"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ]
+  }
+ ],
  "$comment": "Opetusjaksot Suomeen (esiopetus, 1.–3. luokka, 3–5-vuotiaat). Written from lists/fi-*.json by the year planners."
 }

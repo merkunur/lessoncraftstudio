@@ -141,7 +141,7 @@ const LANG = {
     // KTLT, Lukiva, the assessments of Karvi and of the Niilo Mäki Institute) and the words of a screening (seula, seulonta,
     // diagnoosi, persentiili) never stand on a page of ours, nor "virallinen" or the name of Opetushallitus
     banned: new RegExp(FREE_FI.source + '|' + L('diagno\\p{L}*|persentiil\\p{L}*|prosenttipiste\\p{L}*|seulo\\p{L}*|seula\\p{L}*|allu|lukimat\\p{L}*|makeko\\p{L}*|ktlt\\p{L}*|lukiva\\p{L}*|niilo mäe\\p{L}*|niilo mäki\\p{L}*|karvi|karvin|valtakunnalli\\p{L}* (?:koe|kokee\\p{L}*|kokei\\p{L}*|testi\\p{L}*)|virallinen|viralli(?:se|si)\\p{L}*|opetushallitu\\p{L}*').source, 'iu'),
-    stopRule: [L('ensimmäisen portaan jälkeen'), L('kahdessa tehtävässä')],
+    stopRule: [L('siihen portaaseen'), L('kaksi virhettä')],
     entryWords: [L('mitä (?:oppilas|lapsi) jo osaa'), L('ei sitä, mitä on opetettu')],
     // 1. luokka: the goals of esiopetus bind the teaching and not the child, so the check of August asks the first lessons of
     // the year itself, as in Sweden and Norway

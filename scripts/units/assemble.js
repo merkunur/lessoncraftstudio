@@ -511,7 +511,10 @@ function assemble(loc, opt = {}) {
       if (u.grade !== p.grade || u.subject !== p.subject) bad(where + ': ' + id + ' is a unit of grade ' + u.grade + ' ' + u.subject);
       if (planned.has(id)) bad(where + ': ' + id + ' is in two plans');
       planned.add(id);
-      const standards = [...new Set(u.lessons.flatMap((l) => l.standards.filter((x) => x.rel === 'teaches' && x.code).map((x) => x.code)))];
+      // (fi-units-math-1, 2026-12-25) OPS 2014 numbers the goals of every subject from T1: a code of another subject carries its mark (a maths plan: YM T13)
+      const MARK = { 'Matematiikka': 'MA', 'Ympäristöoppi': 'YM', 'Suomen kieli ja kirjallisuus': 'AI', 'Kuvataide': 'KU', 'Käsityö': 'KS', 'Liikunta': 'LI', 'Musiikki': 'MU', 'Uskonto': 'UE', 'Elämänkatsomustieto': 'ET' };
+      const subjectMark = (x) => (loc === 'fi' && MARK[String(x.title).split(',')[0]]) || '', ownMark = { math: 'MA', thinking: 'MA', literacy: 'AI', science: 'YM', social: 'YM' }[u.subject];
+      const standards = [...new Set(u.lessons.flatMap((l) => l.standards.filter((x) => x.rel === 'teaches' && x.code).map((x) => (subjectMark(x) && ownMark && subjectMark(x) !== ownMark ? subjectMark(x) + ' ' : '') + x.code)))];
       const cal = CALENDAR[u.id];   // units that run side by side name their own weeks (pacing.js)
       const start = p.free ? startWeek(p.free, week, u.weeks) : null;   // a planned school year steps over its free weeks
       if (p.free && !start) bad(where + ': ' + id + ' (' + u.weeks + ' weeks from week ' + (week + 1) + ') runs over a free week');

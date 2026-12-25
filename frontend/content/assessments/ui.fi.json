@@ -162,13 +162,13 @@
   "placeEyebrow": "Lähtötasokartoitus",
   "placeHubTitle": "Lähtötasokartoitukset: mistä aloitetaan?",
   "placeHubLead": "Selvitä, mistä opetus kannattaa aloittaa. Jokainen lähtötasokartoitus on yhden taidon portaikko, jossa on lyhyitä portaita. Etene porras kerrallaan ja lopeta siihen, mihin oppilas pysähtyy. Porras kertoo, mistä jaksosta ja oppitunnista aloitatte.",
-  "placePageLead": "Portaikko, jonka jokaisella portaalla on tehtäviä siltä oppitunnilta, jolla taito opetellaan. Etene porras kerrallaan ja lopeta ensimmäiseen portaaseen, jolla oppilas vastaa väärin kahteen tehtävään. Jos portaalla on vain yksi tehtävä, anna ensin samanlainen tehtävä toisesta versiosta. Porras kertoo, mistä aloitatte.",
+  "placePageLead": "Portaikko, jonka jokaisella portaalla on tehtäviä siltä oppitunnilta, jolla taito opetellaan. Etene porras kerrallaan ja lopeta siihen portaaseen, jolla oppilas tekee kaksi virhettä. Jos portaassa on vain yksi tehtävä, anna ensin samanlainen tehtävä toisesta versiosta. Porras kertoo, mistä aloitatte.",
   "placeHonest": "Lähtötasokartoitus on tarkoitettu oman opetuksesi tueksi. Se ei ole standardoitu testi: oppilasta ei verrata muihin oppilaisiin, ja opetus voi alkaa siitä, mihin hän pysähtyy. Siitä ei anneta arvosanaa.",
   "placeStepLine": "Porras {step} ({grade}): {unit}, oppitunti {lesson}: {title}",
   "placeWritingLine": "Kirjoitustehtävä jokaiselle oppilaalle portaista riippumatta: arvioidaan opettajan sivujen arviointitaulukolla ({n} kohtaa, 0–2 pistettä kustakin)",
   "placeTeacherPages": "Opettajan sivut: milloin lopetat, mistä aloitatte ja luokan yhteenveto",
-  "placeStop": "Etene porras kerrallaan. Lopeta ensimmäiseen portaaseen, jolla oppilas vastaa väärin kahteen tehtävään.",
-  "placeStopOne": "Jos portaalla on vain yksi tehtävä ja oppilas vastaa siihen väärin, anna samanlainen tehtävä toisesta versiosta. Lopeta vain, jos oppilas vastaa väärin myös siihen.",
+  "placeStop": "Etene porras kerrallaan. Lopeta siihen portaaseen, jolla oppilas tekee kaksi virhettä. Jos portaassa on vain yksi tehtävä, lopeta, kun oppilas ei selviä siitä.",
+  "placeStopOne": "Anna silloin ensin samanlainen tehtävä toisesta versiosta ja lopeta vasta, jos sekään ei onnistu.",
   "tpPlaceEyebrow": "Lähtötasokartoitus · Opettajan sivut",
   "tpPlaceTitle": "{check}: opettajan sivut",
   "tpPlaceHowTitle": "Näin käytät lähtötasokartoitusta",
@@ -272,7 +272,7 @@
   "yearHubLink_3_literacy": "Äidinkielen alku-, väli- ja loppukartoitus, {grade}",
   "yearCheckTitle_3_science": "Ympäristöopin {time}, {grade}",
   "yearHubLink_3_science": "Ympäristöopin alku-, väli- ja loppukartoitus, {grade}",
-  "yearLeadEntry_math": "Alkukartoitus näyttää, mitä oppilas jo osaa, ei sitä, mitä on opetettu.",
+  "yearLeadEntry_math": "Alkukartoitus näyttää, mitä oppilas jo osaa, ei sitä, mitä on opetettu. Siinä tunnistetaan numeroita, lasketaan määriä ja pieniä yhteenlaskuja, lajitellaan kuvia ja kerrotaan, missä jokin on.",
   "yearLeadEntry_literacy": "Alkukartoitus näyttää, mitä oppilas jo osaa, ei sitä, mitä on opetettu.",
   "yearLeadEntry_science": "Alkukartoitus näyttää, mitä oppilas jo osaa, ei sitä, mitä on opetettu.",
   "yearLeadEntry_social": "Alkukartoitus näyttää, mitä oppilas jo osaa, ei sitä, mitä on opetettu.",
@@ -431,5 +431,6 @@
   "yearHubLink_K_math": "Matematiikan havainnointi syksyllä, talvella ja keväällä, esiopetus",
   "yearHubLink_K_literacy": "Kielen havainnointi syksyllä, talvella ja keväällä, esiopetus",
   "yearHubLink_K_science": "Ympäristö ja luonto: havainnointi syksyllä, talvella ja keväällä, esiopetus",
-  "yearHubLink_K_social": "Minä ja yhteisö: havainnointi syksyllä, talvella ja keväällä, esiopetus"
+  "yearHubLink_K_social": "Minä ja yhteisö: havainnointi syksyllä, talvella ja keväällä, esiopetus",
+  "yearLead_end_1_math": "Koko lukuvuosi: yksi osa jokaisesta jaksosta. Jaa osat kolmelle päivälle, neljä osaa kerrallaan."
 }

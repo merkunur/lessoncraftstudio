@@ -35,7 +35,7 @@ function yearHtml(c, h) {
     + (ui.tpNoTotal ? '' : '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>');
   const next = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td>' + from(s) + '</td><td>' + esc(fill(entry ? ui.tpYearTeach : ui.tpYearReteach, { unit: unitName(s), n: s.unitLesson, title: s.lessonTitle }).replace(loc === 'sv' ? /([?!])\.$/ : /$^/, '$1')) + '</td><td class="url">' + urlBreaks(esc(HOST + '/' + loc + '/units/' + s.unitSlug + '#lesson-' + s.unitLesson)) + '</td></tr>').join('');
   // the class record: the name, the form a child took, one column per part, the total
-  const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + (ui.tpGridPlain ? '' : '<small> /' + s.cards + '</small>') + '</th>').join('') + (ui.tpNoTotal ? '' : '<th>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>';
+  const head = '<tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th>' + c.sections.map((s) => '<th>' + s.part + (ui.tpGridPlain ? '' : '<small> /' + s.cards + '</small>') + '</th>').join('') + (ui.tpNoTotal ? '' : '<th' + (ui.tpTotal.length > 7 ? ' style="width:20mm"' : '') + '>' + esc(ui.tpTotal) + '<small> /' + total + '</small></th>') + '</tr>';
   const line = '<tr><td class="name"></td><td class="ab"></td>' + c.sections.map(() => '<td></td>').join('') + (ui.tpNoTotal ? '' : '<td class="b"></td>') + '</tr>';
   const title = fill(ui.tpYearTitle, { check: c.title });
   return '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><title>' + esc(title) + '</title>'

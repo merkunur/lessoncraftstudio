@@ -69,3 +69,7 @@ module.exports = {
   // LESSONS in lists/build-sv-defs.js
   LESSONS: {},
 };
+
+// (fi-units-math-1) matematiikka, 1. luokka: 38 weeks from 64 page types, so a type may return four times
+module.exports.LESSONS[1] = { ...(module.exports.LESSONS[1] || {}), math: require('./sub-lessons.fi-math-1.js') };
+module.exports.typeCap = ((was) => (g, s) => (g === '1' && s === 'math' ? 4 : was ? was(g, s) : 0))(module.exports.typeCap);

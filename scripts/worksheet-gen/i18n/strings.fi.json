@@ -4259,7 +4259,7 @@
     "instruction": "Katso kuvaa. Täydennä lauseet hahmostasi. Laatikon sanat auttavat sinua."
   },
   "G1-510": {
-    "title": "Kirjoita postikortti",
+    "title": "Kirjoita postikortti tai kirje",
     "instruction": "Kirjoita postikortti jollekulle, josta pidät. Kirjoita hänen nimensä tervehdyksen perään ja oma nimesi loppuun."
   },
   "K-555": {
@@ -6190,5 +6190,327 @@
     "title": "Yhdyssanan viimeinen osa kertoo, mikä se on",
     "instruction": "Mikä se on? Ympyröi viimeinen osa.",
     "printTitle": "Yhdyssanan viimeinen osa kertoo, mikä se on"
+  },
+  "G1-001": {
+    "title": "A vai ä, o vai ö, u vai y?",
+    "instruction": "Kirjoita puuttuva vokaali ja kuuntele tarkasti."
+  },
+  "G1-002": {
+    "title": "Entten tentten: lorut leikissä",
+    "instruction": "Sano loru ja osoita: kehen se päättyy?",
+    "printTitle": "Entten tentten: lorut leikissä"
+  },
+  "G1-003": {
+    "title": "Mikä se on? Arvoituksia",
+    "instruction": "Lue arvoitus ja etsi sen kuva."
+  },
+  "G1-004": {
+    "title": "Lukubingo: luen siellä ja täällä",
+    "instruction": "Pelaa lukubingoa ja kirjoita, mitä luit.",
+    "printTitle": "Lukubingo: luen siellä ja täällä"
+  },
+  "G1-005": {
+    "title": "Tuli, tuuli ja tulli: kuuntele kestoa",
+    "instruction": "Valitse kuvaan sopiva sana ja kirjoita se.",
+    "printTitle": "Tuli, tuuli ja tulli: kuuntele kestoa"
+  },
+  "G1-006": {
+    "title": "Kortti ystävälle ja juhlaan",
+    "instruction": "Valitse tervehdys ja kirjoita kortti valmiiksi."
+  },
+  "G1-007": {
+    "title": "Kevätjuhlan ohjelma: suunnitellaan esitys",
+    "instruction": "Laita vaiheet järjestykseen ja mieti, mitä tarvitset.",
+    "printTitle": "Kevätjuhlan ohjelma: suunnitellaan esitys"
+  },
+  "G1-008": {
+    "title": "Lu-ke-a: tavuraja vokaalien välissä",
+    "instruction": "Vedä tavuviivat ja laske tavut.",
+    "printTitle": "Lu-ke-a: tavuraja vokaalien välissä"
+  },
+  "G1-064": {
+    "title": "Oma loru mallin mukaan",
+    "instruction": "Etsi riimit ja kirjoita oma loru mallin mukaan."
+  },
+  "G1-163": {
+    "title": "Tavusanelu: kirjoita, mitä kuulet",
+    "instruction": "Kuuntele sanoja ja kirjoita ne tavu kerrallaan.",
+    "printTitle": "Tavusanelu: kirjoita, mitä kuulet"
+  },
+  "G1-166": {
+    "title": "Äng-äänne: kenkä ja kengät",
+    "instruction": "Yksi vai monta? Kirjoita nk tai ng."
+  },
+  "G1-581": {
+    "title": "Eläinsatu: mitä se opettaa?",
+    "instruction": "Kuuntele satu, piirrä se ja mieti, mitä se opettaa.",
+    "printTitle": "Eläinsatu: mitä se opettaa?"
+  },
+  "G1-582": {
+    "title": "Tunnesanat tarinassa",
+    "instruction": "Lue tarina ja kirjoita, miltä henkilöstä tuntuu."
+  },
+  "G1-680": {
+    "title": "Minun kieleni: kielimuotokuva",
+    "instruction": "Toista tervehdykset, valitse kielille värit ja väritä keho.",
+    "printTitle": "Minun kieleni: kielimuotokuva"
+  },
+  "G1-683": {
+    "title": "Äänteestä tavuksi: liu’uta yhteen",
+    "instruction": "Yhdistä tavut sanaksi ja kuuntele sanan alkua.",
+    "printTitle": "Äänteestä tavuksi: liu’uta yhteen"
+  },
+  "G1-685": {
+    "title": "Kirjain, tavu, sana ja virke",
+    "instruction": "Laske sanat ja tavut. Etsi virkkeestä osat."
+  },
+  "G1-692": {
+    "title": "Opettelen runon ulkoa",
+    "instruction": "Peitä runo ja muista, mihin sanaan rivi loppuu."
+  },
+  "G1-702": {
+    "title": "Kaksi vokaalia samassa tavussa: ai, uo, yö",
+    "instruction": "Kirjoita sanaan puuttuvat kaksi vokaalia.",
+    "printTitle": "Kaksi vokaalia samassa tavussa: ai, uo, yö"
+  },
+  "G1-708": {
+    "title": "Kirjoita virke kuvasta",
+    "instruction": "Valitse, mitä eläin tekee ja missä. Kirjoita virke."
+  },
+  "G1-710": {
+    "title": "Kirjaimet A, I, U ja S",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-711": {
+    "title": "Kirjaimet O, L ja E",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-713": {
+    "title": "Luen ensimmäiset sanani",
+    "instruction": "Lue ja kuuntele sanoja. Kirjoita ja piirrä."
+  },
+  "G1-714": {
+    "title": "Kirjaimet N ja M",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-716": {
+    "title": "Kirjaimet T ja R",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-718": {
+    "title": "Virke alkaa isolla ja loppuu pisteeseen",
+    "instruction": "Kirjoita virkkeet oikein: iso alkukirjain ja lopetusmerkki.",
+    "printTitle": "Virke alkaa isolla ja loppuu pisteeseen"
+  },
+  "G1-719": {
+    "title": "Kirjaimet Ä ja K",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-720": {
+    "title": "Kirjaimet P ja V",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-723": {
+    "title": "Sanelu: kirjoitan kuulemani sanat",
+    "instruction": "Kuuntele sana ja kirjoita se tavu kerrallaan.",
+    "printTitle": "Sanelu: kirjoitan kuulemani sanat"
+  },
+  "G1-724": {
+    "title": "Kirjaimet H ja J",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-725": {
+    "title": "Kirjaimet Y, Ö ja D",
+    "instruction": "Tutki, missä äänne kuuluu, ja lue tavuja ja sanoja."
+  },
+  "G1-726": {
+    "title": "B, d ja p menevät helposti sekaisin",
+    "instruction": "Valitse sanaan oikea kirjain: b, d vai p.",
+    "printTitle": "B, d ja p menevät helposti sekaisin"
+  },
+  "G1-727": {
+    "title": "B, F ja G sekä vieraat kirjaimet",
+    "instruction": "Etsi nimistä vieraat kirjaimet ja kirjoita ne.",
+    "printTitle": "B, F ja G sekä vieraat kirjaimet"
+  },
+  "G1-730": {
+    "title": "Sanaväli: jätä tilaa sanojen väliin",
+    "instruction": "Erota sanat toisistaan ja kirjoita virke oikein.",
+    "printTitle": "Sanaväli: jätä tilaa sanojen väliin"
+  },
+  "G1-731": {
+    "title": "Tekstaus: aloita oikeasta kohdasta ja seuraa viivaa",
+    "instruction": "Kirjoita kirjaimet ja sanat perusviivalle.",
+    "printTitle": "Tekstaus: aloita oikeasta kohdasta ja seuraa viivaa"
+  },
+  "G1-732": {
+    "title": "Kuuntelen ja jatkan toisen ajatusta",
+    "instruction": "Kuuntele, kysy ja jatka toisen ajatusta.",
+    "printTitle": "Kuuntelen ja jatkan toisen ajatusta"
+  },
+  "G1-733": {
+    "title": "Puhutaan kirjasta: ennen, aikana ja jälkeen",
+    "instruction": "Mitä kysyt ennen, aikana ja jälkeen?",
+    "printTitle": "Puhutaan kirjasta: ennen, aikana ja jälkeen"
+  },
+  "G1-734": {
+    "title": "Tarinan henkilöt, paikka ja tapahtumat",
+    "instruction": "Kuuntele tarina ja vastaa kolmeen kysymykseen.",
+    "printTitle": "Tarinan henkilöt, paikka ja tapahtumat"
+  },
+  "G1-735": {
+    "title": "Kuuntele ja kerro omin sanoin",
+    "instruction": "Kuuntele satu ja kerro alku, keskikohta ja loppu.",
+    "printTitle": "Kuuntele ja kerro omin sanoin"
+  },
+  "G1-736": {
+    "title": "Loruja ja pieniä runoja",
+    "instruction": "Lue loru ja etsi sanat, jotka loppuvat samoin."
+  },
+  "G1-737": {
+    "title": "Näytä ja kerro: suunnittelukortti",
+    "instruction": "Suunnittele kolme asiaa, jotka kerrot esineestäsi.",
+    "printTitle": "Näytä ja kerro: suunnittelukortti"
+  },
+  "G1-738": {
+    "title": "Tee, mitä pyydän: suulliset ohjeet",
+    "instruction": "Kuuntele kaksi ohjetta peräkkäin ja tee sitten.",
+    "printTitle": "Tee, mitä pyydän: suulliset ohjeet"
+  },
+  "G1-739": {
+    "title": "Lue lyhyt tarina ja etsi vastaus",
+    "instruction": "Lue tarina, etsi vastaukset ja kirjoita yksi.",
+    "printTitle": "Lue lyhyt tarina ja etsi vastaus"
+  },
+  "G1-740": {
+    "title": "Kirjoitan itsestäni",
+    "instruction": "Valitse oikea sana ja kirjoita itsestäsi."
+  },
+  "G1-741": {
+    "title": "Kirjoitan listan ja lapun",
+    "instruction": "Kirjoita lista ja lappu mallin avulla."
+  },
+  "G1-742": {
+    "title": "Lue ääneen ja lisää",
+    "instruction": "Lue teksti ääneen, korjaa se ja lisää kaksi virkettä."
+  },
+  "G1-743": {
+    "title": "Näppäintaidot: kirjoitan näppäimistöllä",
+    "instruction": "Missä ovat å, ä ja ö? Kirjoita sanoja ja virke.",
+    "printTitle": "Näppäintaidot: kirjoitan näppäimistöllä"
+  },
+  "G1-744": {
+    "title": "Tarina vai tietoteksti?",
+    "instruction": "Vertaa tarinaa ja tietotekstiä."
+  },
+  "G1-745": {
+    "title": "Lue tietoteksti eläimestä",
+    "instruction": "Etsi virke, jossa vastaus on. Kirjoita sitten vastaus."
+  },
+  "G1-746": {
+    "title": "Otsikko, kuva ja kuvateksti",
+    "instruction": "Mikä otsikko sopii? Kirjoita myös kuvateksti."
+  },
+  "G1-747": {
+    "title": "Kun lukeminen takkuaa: neljä keinoa",
+    "instruction": "Valitse keino, joka auttaa juuri tässä kohdassa.",
+    "printTitle": "Kun lukeminen takkuaa: neljä keinoa"
+  },
+  "G1-748": {
+    "title": "Kirjoitan tietoa eläimestä",
+    "instruction": "Valitse eläin ja kirjoita siitä neljä tosi asiaa."
+  },
+  "G1-749": {
+    "title": "Kuvallinen ohje: lue ja tee",
+    "instruction": "Yhdistä ohjeen virkkeet kuviin ja tee työ."
+  },
+  "G1-750": {
+    "title": "Tarinani kolmessa kuvassa",
+    "instruction": "Piirrä kolme kuvaa ja kirjoita jokaisesta virke."
+  },
+  "G1-786": {
+    "title": "Lue kolme kertaa: sujuvasti ja eläytyen",
+    "instruction": "Lue teksti kolme kertaa ja mieti, miten henkilö puhuu.",
+    "printTitle": "Lue kolme kertaa: sujuvasti ja eläytyen"
+  },
+  "G1-795": {
+    "title": "En ymmärtänyt: kysy tarkemmin",
+    "instruction": "Valitse kysymys, joka auttaa sinua eteenpäin.",
+    "printTitle": "En ymmärtänyt: kysy tarkemmin"
+  },
+  "G1-798": {
+    "title": "Piirrä, nimeä osat ja kerro",
+    "instruction": "Piirrä kuva, kirjoita nimilaput ja kaksi virkettä."
+  },
+  "G1-801": {
+    "title": "Etsi vastaus kysymykseen",
+    "instruction": "Etsi virke, joka vastaa kysymykseen, ja kirjoita vastaus."
+  },
+  "G1-803": {
+    "title": "Lainaan kirjan kirjastosta",
+    "instruction": "Laita lainaamisen vaiheet järjestykseen."
+  },
+  "G1-804": {
+    "title": "Näytä tarina: piirrä, näyttele, laula tai rakenna",
+    "instruction": "Valitse kohta ja päätä, miten näytät sen.",
+    "printTitle": "Näytä tarina: piirrä, näyttele, laula tai rakenna"
+  },
+  "G1-806": {
+    "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia",
+    "instruction": "Valitse oikein kirjoitettu sana ja kirjoita se.",
+    "printTitle": "Kukka, pallo ja kissa: kaksi samaa konsonanttia"
+  },
+  "G1-882": {
+    "title": "Vaihda yksi äänne: kala ja kana",
+    "instruction": "Vaihda yksi äänne ja kirjoita uusi sana.",
+    "printTitle": "Vaihda yksi äänne: kala ja kana"
+  },
+  "G1-884": {
+    "title": "Ennen kuin luen: mitä tarinassa tapahtuu?",
+    "instruction": "Arvaa, mitä tapahtuu, ja tarkista kuuntelemalla.",
+    "printTitle": "Ennen kuin luen: mitä tarinassa tapahtuu?"
+  },
+  "G1-886": {
+    "title": "Tästä tulee mieleeni …",
+    "instruction": "Liittyykö muisto tarinaan? Piirrä myös omasi."
+  },
+  "G1-888": {
+    "title": "Luemme pienen näytelmän",
+    "instruction": "Lukekaa näytelmä yhdessä. Vastaa sitten kysymyksiin."
+  },
+  "G1-964": {
+    "title": "Näin istun ja näin pidän kynää",
+    "instruction": "Valmistaudu kirjoittamaan ja piirrä viivoja.",
+    "printTitle": "Näin istun ja näin pidän kynää"
+  },
+  "G1-966": {
+    "title": "Minun lukupolkuni: luen, kuuntelen ja katson",
+    "instruction": "Piirrä oma lukupolkusi ja kerro, miten luit tarinat.",
+    "printTitle": "Minun lukupolkuni: luen, kuuntelen ja katson"
+  },
+  "G1-967": {
+    "title": "Välähdyssanat: lue ja etsi uudelleen",
+    "instruction": "Lue sanat ja valitse virkkeeseen sopiva.",
+    "printTitle": "Välähdyssanat: lue ja etsi uudelleen"
+  },
+  "G1-969": {
+    "title": "Miltä minusta tuntuu tänään ja miksi?",
+    "instruction": "Mikä tunne sopii tilanteeseen?",
+    "printTitle": "Miltä minusta tuntuu tänään ja miksi?"
+  },
+  "G1-970": {
+    "title": "Kylttejä ja lappuja: teksti kertoo jotain",
+    "instruction": "Yhdistä kyltti ja sen merkitys. Lue lappu ja vastaa.",
+    "printTitle": "Kylttejä ja lappuja: teksti kertoo jotain"
+  },
+  "G2-651": {
+    "title": "Yhteinen nimi: mitkä kuuluvat yhteen?",
+    "instruction": "Lue sanat ja kirjoita ne oikean nimen alle.",
+    "printTitle": "Yhteinen nimi: mitkä kuuluvat yhteen?"
+  },
+  "G2-668": {
+    "title": "Pidin tästä kirjasta, koska …",
+    "instruction": "Kerro mielipiteesi ja yksi syy.",
+    "printTitle": "Pidin tästä kirjasta, koska …"
   }
 }

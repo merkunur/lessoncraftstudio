@@ -30,9 +30,9 @@
     {
      "point": "K:beginning-sounds",
      "types": [
-      "K-221"
+      "K-535"
      ],
-     "title": "Millä äänteellä sana alkaa?",
+     "title": "Alkavatko sanat samalla äänteellä?",
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
@@ -69,11 +69,11 @@
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
-     "point": "K:sound-position",
+     "point": "K:segment-phonemes",
      "types": [
-      "K-325"
+      "K-329"
      ],
-     "title": "Kuuluuko äänne sanassa?",
+     "title": "Montako äännettä kuulet?",
      "line": "AI.1-2.T5 AI.1-2.S2"
     }
    ]
@@ -145,7 +145,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Kirjaimet ja tavut 1. luokka: KÄTS | Tuntisuunnitelma",
-   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: uusia kirjaimia, tavutaulukko, äännenauha, sanojen rakentaminen ja tavusanelu: äänteestä tavuksi ja tavusta sanaksi.",
+   "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: uusia kirjaimia, ensimmäisten sanojen kirjoittaminen ja tavusanelu: äänteestä tavuksi ja tavusta sanaksi.",
    "weeks": 3,
    "points": [
     {
@@ -155,26 +155,28 @@
       "G1-714"
      ],
      "title": "Kirjaimet N ja M",
+     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3",
+     "hint": "levels 1 and 2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "kirjoitan-sanoja-n-ja-m",
+     "types": [
+      "G1-714"
+     ],
+     "hint": "level 3",
+     "title": "Kirjoitan sanoja: N ja M",
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
-     "point": "1:word-families-syllable-reading",
-     "id": "tavutaulukko-lue-tavuja",
+     "point": "K:sound-position",
+     "id": "kuuluuko-n-sanassa",
      "types": [
-      "G1-306",
-      "G1-330"
+      "K-325"
      ],
-     "title": "Tavutaulukko: lue tavuja",
+     "hint": "the sheets for n",
+     "title": "Kuuluuko n sanassa?",
      "line": "AI.1-2.T5 AI.1-2.S2"
-    },
-    {
-     "point": "1:phoneme-boxes",
-     "types": [
-      "G1-312",
-      "G1-314"
-     ],
-     "title": "Äännenauha: montako äännettä?",
-     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
      "point": "1:letter-sound-intro",
@@ -183,25 +185,27 @@
       "G1-716"
      ],
      "title": "Kirjaimet T ja R",
+     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3",
+     "hint": "levels 1 and 2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "rakenna-sana-t-ja-r",
+     "types": [
+      "G1-716"
+     ],
+     "hint": "level 3",
+     "title": "Rakenna sana äänteistä: T ja R",
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
-     "point": "K:cvc-build",
+     "point": "K:sound-position",
+     "id": "kuuluuko-t-sanassa",
      "types": [
-      "K-231",
-      "K-224"
+      "K-325"
      ],
-     "title": "Rakenna sana äänteistä",
-     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "id": "yhdista-tavut-sanaksi",
-     "types": [
-      "G1-331",
-      "G1-334"
-     ],
-     "title": "Yhdistä tavut sanaksi",
+     "hint": "the sheets for t",
+     "title": "Kuuluuko t sanassa?",
      "line": "AI.1-2.T5 AI.1-2.S2"
     },
     {
@@ -317,12 +321,6 @@
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
     },
     {
-     "point": "1:front-or-back-vowel",
-     "needs": "fi-literacy-1",
-     "title": "A vai ä, o vai ö, u vai y?",
-     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
-    },
-    {
      "point": "1:letter-sound-intro",
      "id": "kirjaimet-h-ja-j",
      "types": [
@@ -339,6 +337,32 @@
      ],
      "title": "Kirjaimet Y, Ö ja D",
      "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "1:front-or-back-vowel",
+     "needs": "fi-literacy-1",
+     "title": "A vai ä, o vai ö, u vai y?",
+     "line": "AI.1-2.T5 AI.1-2.T11 AI.1-2.S2 AI.1-2.S3"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "title": "Rakenna sana äänteistä",
+     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3",
+     "hint": "without the sheets with the word lego (g comes in G1-727)"
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "types": [
+      "G1-312",
+      "G1-314"
+     ],
+     "title": "Äännenauha: montako äännettä?",
+     "line": "AI.1-2.T5 AI.1-2.S2 AI.1-2.S3",
+     "hint": "only the sheets without b, f and g (these letters come in G1-727)"
     },
     {
      "point": "K:vowels-consonants",
@@ -369,6 +393,27 @@
    "metaDescription": "Äidinkieli, 1. luokka, {L} tuntia, {W} viikkoa: taputa tavut, vedä tavuviiva, etsi puuttuva tavu, löydä tavun vokaali ja lue umpitavuja.",
    "weeks": 2,
    "points": [
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "tavutaulukko-lue-tavuja",
+     "types": [
+      "G1-306",
+      "G1-330"
+     ],
+     "title": "Tavutaulukko: lue tavuja",
+     "line": "AI.1-2.T5 AI.1-2.S2"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "yhdista-tavut-sanaksi",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "title": "Yhdistä tavut sanaksi",
+     "line": "AI.1-2.T5 AI.1-2.S2",
+     "hint": "only the sheets without b, f and g (these letters come in G1-727)"
+    },
     {
      "point": "1:syllables-split",
      "types": [

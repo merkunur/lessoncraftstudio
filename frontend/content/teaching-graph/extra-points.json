@@ -12792,6 +12792,62 @@
    "strand": "Reading: Informational Text",
    "code": "READINESS:game-rules",
    "skill": "Read and follow the rules of a board game and write clear rules for a game of your own"
+  },
+  {
+   "tp": "1:front-or-back-vowel",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:front-or-back-vowel",
+   "skill": "Hear and write the right vowel of the Finnish pairs a and ä, o and ö, u and y"
+  },
+  {
+   "tp": "1:counting-out-rhymes",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:counting-out-rhymes",
+   "skill": "Say a counting-out rhyme in an even beat, find who is out and collect an old rhyme"
+  },
+  {
+   "tp": "1:riddles",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:riddles",
+   "skill": "Solve a riddle from its clues and make up a riddle"
+  },
+  {
+   "tp": "1:reading-bingo",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "READINESS:reading-bingo",
+   "skill": "Read a little every day in different places and with different people and keep a record"
+  },
+  {
+   "tp": "1:tuli-tuuli-tulli",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:tuli-tuuli-tulli",
+   "skill": "Hear whether a sound is short or long, since its length makes another Finnish word (tuli, tuuli, tulli)"
+  },
+  {
+   "tp": "1:greeting-card",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:greeting-card",
+   "skill": "Write a card with a greeting that fits the occasion, a message and a name"
+  },
+  {
+   "tp": "1:spring-party-programme",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:spring-party-programme",
+   "skill": "Plan a short performance together: put the steps in order, choose a job and write an invitation"
+  },
+  {
+   "tp": "1:vowels-in-two-syllables",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:vowels-in-two-syllables",
+   "skill": "Find the syllable border that runs between two vowels (lu-ke-a) and tell it from two vowels in one syllable (koi-ra)"
   }
  ]
 }

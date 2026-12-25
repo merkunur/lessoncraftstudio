@@ -14153,5 +14153,37 @@
   "G2-014": {
     "title": "The Rules of a Game: Read, Play and Write (Finnish)",
     "instruction": "Read the rules and play."
+  },
+  "G1-001": {
+    "title": "A or Ä, O or Ö, U or Y? (Finnish)",
+    "instruction": "Listen to the vowel and write the letter that is missing."
+  },
+  "G1-002": {
+    "title": "Counting-Out Rhymes: Entten Tentten (Finnish)",
+    "instruction": "Say the rhyme and point: who does it end on?"
+  },
+  "G1-003": {
+    "title": "What Is It? Riddles (Finnish)",
+    "instruction": "Read the riddle and find its picture."
+  },
+  "G1-004": {
+    "title": "Reading Bingo: Here and There (Finnish)",
+    "instruction": "Play reading bingo and write what you read."
+  },
+  "G1-005": {
+    "title": "Tuli, Tuuli, Tulli: Listen for the Length (Finnish)",
+    "instruction": "Choose the word that fits the picture and write it."
+  },
+  "G1-006": {
+    "title": "A Card for a Friend and for a Feast (Finnish)",
+    "instruction": "Choose a greeting and finish the card."
+  },
+  "G1-007": {
+    "title": "The Spring Party: We Plan a Performance (Finnish)",
+    "instruction": "Put the steps in order and think what you need."
+  },
+  "G1-008": {
+    "title": "Lu-ke-a: A Syllable Border Between Vowels (Finnish)",
+    "instruction": "Draw the syllable lines and count the syllables."
   }
 }

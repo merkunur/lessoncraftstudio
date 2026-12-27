@@ -77,5 +77,19 @@
   "lead_esiopetus2014-yhteiso": "Esiopetuksen opetussuunnitelman perusteiden 2014 oppimiskokonaisuus ”Minä ja meidän yhteisömme” sekä tuokiomme ja tehtäväarkkimme. Perusteet kertovat, millaista opetusta esiopetuksessa annetaan. Ne eivät aseta tavoitteita sille, mitä yksittäisen lapsen pitää osata.",
   "howText_esiopetus2014-yhteiso": "Oppimiskokonaisuuden alla ovat tuokiomme jaksoittain. Luku kertoo, moneenko kohtaan meillä on ainakin yksi tuokio. Kohtien sanamuotoa ei ole toistettu tässä. Tuokiot kertovat uskonnoista ja muista katsomuksista tasavertaisesti, eikä kenenkään lapsen tarvitse vastata perheensä puolesta. Yhteinen arki, vierailut ja lasten omat päätökset opettavat vähintään yhtä paljon.",
   "lead_esiopetus2014-kasvu": "Esiopetuksen opetussuunnitelman perusteiden 2014 oppimiskokonaisuus ”Kasvan, liikun ja kehityn” sekä tuokiomme ja tehtäväarkkimme. Perusteet kertovat, millaista opetusta esiopetuksessa annetaan. Ne eivät aseta tavoitteita sille, mitä yksittäisen lapsen pitää osata.",
-  "howText_esiopetus2014-kasvu": "Oppimiskokonaisuuden alla ovat tuokiomme jaksoittain. Luku kertoo, moneenko kohtaan meillä on ainakin yksi tuokio. Kohtien sanamuotoa ei ole toistettu tässä. Liikkumista ei opita paperilla: arkit kuuluvat ruokaan, uneen, terveyteen, tunteisiin ja turvallisuuteen, ja liikunta tapahtuu salissa ja ulkona."
+  "howText_esiopetus2014-kasvu": "Oppimiskokonaisuuden alla ovat tuokiomme jaksoittain. Luku kertoo, moneenko kohtaan meillä on ainakin yksi tuokio. Kohtien sanamuotoa ei ole toistettu tässä. Liikkumista ei opita paperilla: arkit kuuluvat ruokaan, uneen, terveyteen, tunteisiin ja turvallisuuteen, ja liikunta tapahtuu salissa ja ulkona.",
+  "subject_vasu2022": "Varhaiskasvatus, 3–5 v.",
+  "lead_vasu2022": "Varhaiskasvatussuunnitelman perusteiden 2022 oppimisen alueet ja laaja-alaisen osaamisen osa-alueet sekä niihin sopivat teemamme 3–5-vuotiaille. Perusteet kertovat, mitä henkilöstö tekee lasten kanssa. Ne eivät aseta tavoitteita sille, mitä yksittäisen lapsen pitää osata.",
+  "howText_vasu2022": "Jokaisen alueen alla ovat teemamme ja niiden toimintatuokiot toimintavuoden järjestyksessä. Luku kertoo, moneenko alueen kohtaan meillä on ainakin yksi toimintatuokio. Kohtien sanamuotoa ei ole toistettu tässä. Teemat ovat vain pieni osa varhaiskasvatusta: vapaa leikki, ulkoilu, ruokailu, lepo ja arjen jutustelu antavat lapsille vähintään yhtä paljon.",
+  "officialLead_vasu2022": "Kohtien tarkka sanamuoto on varhaiskasvatussuunnitelman perusteissa:",
+  "groupsTitle_vasu2022": "Vasun alueet",
+  "factParts_vasu2022": "Toimintaa {n}/{m} alueelle",
+  "factObjectives_vasu2022": "Toimintaa {n}/{m} kohtaan",
+  "factOpen_vasu2022": "Vielä ilman toimintaa: {n}",
+  "factLessons_vasu2022": "{n} toimintatuokiota",
+  "partCount_vasu2022": "Toimintaa {taught}/{objectives} kohtaan tällä alueella",
+  "unitLine_vasu2022": "{unit}",
+  "lessonLink_vasu2022": "{title}",
+  "lessonsLabel_vasu2022": "Toimintatuokiot",
+  "printNote_vasu2022": "Tuloste on yhteenveto työkavereille, johtajalle tai huoltajille: Vasun alueet, teemamme ja se, moneenko kohtaan niistä löytyy toimintaa."
 }

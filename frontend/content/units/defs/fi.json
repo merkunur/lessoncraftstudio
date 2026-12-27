@@ -8602,6 +8602,4214 @@
     }
    ],
    "weeks": 3
+  },
+  {
+   "id": "fip-aloitus",
+   "slug": "tervetuloa-paivakotiin-aloitus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "title": "Tervetuloa päiväkotiin",
+   "metaTitle": "Tervetuloa päiväkotiin: aloitusviikon teema 3–5 v",
+   "metaDescription": "Aloitusviikko päiväkodissa: 6 valmista toimintaa tutustumiseen, omaan naulakkopaikkaan, nimiin, laskemiseen ja käsienpesuun. Tulostettavat sivut mukana.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-aloitus",
+     "pages": [
+      "minikirjat-k629-missakaikkiovat",
+      "minikirjat-k631-missakaikkiovat"
+     ],
+     "titles": {
+      "minikirjat-k629-missakaikkiovat": "Minikirja: Missä kaikki ovat?",
+      "minikirjat-k631-missakaikkiovat": "Lue ja juttele: Missä kaikki ovat?"
+     },
+     "standards": [
+      "VASU.4.5.1.17",
+      "VASU.4.5.1.12",
+      "VASU.4.5.2.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#teema-aloitus",
+     "pages": [
+      "mina-itse-helppo-k922-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.2",
+      "VASU.2.7.2.2",
+      "VASU.2.7.2.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "P:how-many-are-we#teema-aloitus",
+     "pages": [
+      "laske-kuvat-helppo-k157-6",
+      "laske-kuvat-k157"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k157-6": "Montako meitä on tänään? (3 v)",
+      "laske-kuvat-k157": "Montako meitä on tänään? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:my-coat-hook",
+     "id": "P:my-coat-hook#teema-aloitus",
+     "pages": [
+      "kuvaparit-helppo-k149-6",
+      "kuvaparit-k149"
+     ],
+     "titles": {
+      "kuvaparit-helppo-k149-6": "Oma naulakko, oma kuva (3 v)",
+      "kuvaparit-k149": "Oma naulakko, oma kuva (4 v)"
+     },
+     "standards": [
+      "VASU.2.7.3.2",
+      "VASU.4.5.2.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#teema-aloitus",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-k382"
+     ],
+     "standards": [
+      "VASU.2.7.3.2",
+      "VASU.4.5.5.12"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-aloitus",
+     "pages": [
+      "labyrinttitehtavat-helppo-k406-4"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k406-4": "Sokkelo: tie keinulle"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-mina",
+   "slug": "tallainen-mina-olen-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "August",
+   "title": "Tällainen minä olen",
+   "metaTitle": "Tällainen minä olen: teema 3–5-vuotiaille",
+   "metaDescription": "Minä itse -teema varhaiskasvatukseen: 6 toimintaa omasta nimestä, kasvoista, iästä ja lempiasioista. Lapsi kertoo itsestään kuvin, liikkein ja sanoin.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-mina",
+     "pages": [
+      "minikirjat-k629-silmasuujamina",
+      "minikirjat-k631-silmasuujamina"
+     ],
+     "titles": {
+      "minikirjat-k629-silmasuujamina": "Minikirja: Silmä, suu ja minä",
+      "minikirjat-k631-silmasuujamina": "Lue ja juttele: Silmä, suu ja minä"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.3.12",
+      "VASU.2.7.6.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#teema-mina",
+     "pages": [
+      "mina-itse-k323-2"
+     ],
+     "standards": [
+      "VASU.2.7.2.5",
+      "VASU.4.5.1.7",
+      "VASU.4.5.2.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:write-my-name",
+     "id": "K:write-my-name#teema-mina",
+     "pages": [
+      "mina-itse-helppo-k736-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.15",
+      "VASU.4.5.1.14"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#teema-mina",
+     "pages": [
+      "laske-kuvat-helppo-k088-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.8",
+      "VASU.4.5.4.4",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:human-body",
+     "id": "K:human-body#teema-mina",
+     "pages": [
+      "mina-itse-helppo-k344"
+     ],
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.2.7.1.2",
+      "VASU.2.7.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-mina",
+     "pages": [
+      "jaljenna-kuvat-helppo-k425-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k425-3": "Jäljennä: kakku ja ilmapallot"
+     },
+     "standards": [
+      "VASU.2.7.2.6",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kaverit",
+   "slug": "kaverit-ja-leikki-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Kaverit ja leikki",
+   "metaTitle": "Kaverit ja leikki: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Kaveritaidot varhaiskasvatuksessa: 6 toimintaa mukaan pääsemisestä, vuorottelusta, ystävällisistä sanoista ja leikin opettamisesta toisille lapsille.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kaverit",
+     "pages": [
+      "minikirjat-k629-maalaammemetsan",
+      "minikirjat-k631-maalaammemetsan"
+     ],
+     "titles": {
+      "minikirjat-k629-maalaammemetsan": "Minikirja: Maalaamme metsän",
+      "minikirjat-k631-maalaammemetsan": "Lue ja juttele: Maalaamme metsän"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.2.4",
+      "VASU.4.5.3.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:words-affect-others",
+     "id": "K:words-affect-others#teema-kaverit",
+     "pages": [
+      "tunnetaidot-helppo-k081-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.8",
+      "VASU.2.7.2.2",
+      "VASU.4.5.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#teema-kaverit",
+     "pages": [
+      "hahmottaminen-helppo-k768-6",
+      "hahmottaminen-k768"
+     ],
+     "titles": {
+      "hahmottaminen-helppo-k768-6": "Mikä katosi? Muistileikki (3 v)",
+      "hahmottaminen-k768": "Mikä katosi? Muistileikki (4 v)"
+     },
+     "standards": [
+      "VASU.2.7.1.6",
+      "VASU.4.5.4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "K:take-turns-share#teema-kaverit",
+     "pages": [
+      "tunnetaidot-helppo-k713-7"
+     ],
+     "standards": [
+      "VASU.2.7.6.2",
+      "VASU.4.5.3.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#teema-kaverit",
+     "pages": [
+      "lue-ja-tee-helppo-k086-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.7",
+      "VASU.4.5.5.4",
+      "VASU.2.7.1.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-kaverit",
+     "pages": [
+      "labyrinttitehtavat-k406"
+     ],
+     "titles": {
+      "labyrinttitehtavat-k406": "Sokkelo: koiranpentu etsii pallon"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-sato",
+   "slug": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Sato ja omenat",
+   "metaTitle": "Sadonkorjuu ja omenat: teema 3–5-vuotiaille",
+   "metaDescription": "Sadonkorjuun teemaviikko: 6 toimintaa omenoista, marjoista ja satopöydästä. Lapset maistavat, laskevat ja lajittelevat, ja yhdessä keitetään omenasosetta.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-sato",
+     "pages": [
+      "minikirjat-k629-puutaynnaomenia",
+      "minikirjat-k631-puutaynnaomenia"
+     ],
+     "titles": {
+      "minikirjat-k629-puutaynnaomenia": "Minikirja: Puu täynnä omenia",
+      "minikirjat-k631-puutaynnaomenia": "Lue ja juttele: Puu täynnä omenia"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.11",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-sato",
+     "pages": [
+      "kuvakortit-helppo-hedelmat-k324-49"
+     ],
+     "titles": {
+      "kuvakortit-helppo-hedelmat-k324-49": "Kuvakortit: hedelmiä maisteltavaksi"
+     },
+     "standards": [
+      "VASU.4.5.5.9",
+      "VASU.2.7.4.1",
+      "VASU.4.5.5.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:harvest-table-count",
+     "id": "P:harvest-table-count#teema-sato",
+     "pages": [
+      "laske-kuvat-helppo-k984-6",
+      "laske-kuvat-k984"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k984-6": "Satopöytä: montako on? (3 v)",
+      "laske-kuvat-k984": "Satopöytä: montako on? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#teema-sato",
+     "pages": [
+      "laske-kuvat-helppo-k796-6",
+      "laske-kuvat-k796"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k796-6": "Kuvaohje keittiöön: tehdään yhdessä ruokaa (3 v)",
+      "laske-kuvat-k796": "Kuvaohje keittiöön: tehdään yhdessä ruokaa (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.10",
+      "VASU.4.5.5.9",
+      "VASU.2.7.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:fruit-vegetable",
+     "id": "K:fruit-vegetable#teema-sato",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k202-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.5.9"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-sato",
+     "pages": [
+      "jaljenna-kuvat-helppo-k432-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k432-3": "Jäljennä: iso omena ja pieni omena"
+     },
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-syysmetsa",
+   "slug": "syysmetsa-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Syysmetsässä",
+   "metaTitle": "Syysmetsä: metsäretken teema 3–5-vuotiaille",
+   "metaDescription": "Syysmetsän teemaviikko päiväkotiin: 6 toimintaa retkelle ja sisälle. Lapset etsivät lehtiä ja käpyjä, tekevät kuvioita ja näyttävät sienen aikuiselle.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-syysmetsa",
+     "pages": [
+      "minikirjat-k629-metsanelaimet",
+      "minikirjat-k631-metsanelaimet"
+     ],
+     "titles": {
+      "minikirjat-k629-metsanelaimet": "Minikirja: Kuka asuu metsässä?",
+      "minikirjat-k631-metsanelaimet": "Lue ja juttele: Kuka asuu metsässä?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.16",
+      "VASU.4.5.4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "P:nature-pattern-mat#teema-syysmetsa",
+     "pages": [
+      "kuviojonot-helppo-k154-6",
+      "kuviojonot-k154"
+     ],
+     "titles": {
+      "kuviojonot-helppo-k154-6": "Säännönmukainen jono luonnon tavaroista (3 v)",
+      "kuviojonot-k154": "Säännönmukainen jono luonnon tavaroista (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:mushroom-show-an-adult",
+     "id": "P:mushroom-show-an-adult#teema-syysmetsa",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-helppo-k145-6",
+      "hygienia-ja-terveelliset-tavat-k145"
+     ],
+     "titles": {
+      "hygienia-ja-terveelliset-tavat-helppo-k145-6": "Sieni: katson ja näytän aikuiselle (3 v)",
+      "hygienia-ja-terveelliset-tavat-k145": "Sieni: katson ja näytän aikuiselle (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.14",
+      "VASU.2.7.3.3",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#teema-syysmetsa",
+     "pages": [
+      "bingo-helppo-k998-6",
+      "bingo-k998"
+     ],
+     "titles": {
+      "bingo-helppo-k998-6": "Metsäretki: katson, kuuntelen ja etsin (3 v)",
+      "bingo-k998": "Metsäretki: katson, kuuntelen ja etsin (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-syysmetsa",
+     "pages": [
+      "jaljenna-kuvat-helppo-k423-2"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k423-2": "Jäljennä: lehdet lentävät tuulessa"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-syysmetsa",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-4"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-4": "Sokkelo: orava löytää kävyn"
+     },
+     "standards": [
+      "VASU.2.7.1.6",
+      "VASU.4.5.4.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kielet",
+   "slug": "monta-kielta-yksi-paivakoti",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "September",
+   "title": "Monta kieltä, yksi päiväkoti",
+   "metaTitle": "Monta kieltä päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Kielten teemaviikko varhaiskasvatukseen: 6 toimintaa nimistä, ympäristön kylteistä, eläinten äänistä ja laskemisesta monella kielellä yhdessä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kielet",
+     "pages": [
+      "minikirjat-k629-mikasennimion",
+      "minikirjat-k631-mikasennimion"
+     ],
+     "titles": {
+      "minikirjat-k629-mikasennimion": "Minikirja: Mikä sen nimi on?",
+      "minikirjat-k631-mikasennimion": "Lue ja juttele: Mikä sen nimi on?"
+     },
+     "standards": [
+      "VASU.4.5.1.1",
+      "VASU.2.7.2.1",
+      "VASU.4.5.1.13"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#teema-kielet",
+     "pages": [
+      "kuvakortit-helppo-k906-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.13",
+      "VASU.4.5.1.11",
+      "VASU.2.7.2.5"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "K:print-around-us#teema-kielet",
+     "pages": [
+      "kirjaintuntemus-helppo-k905-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.14",
+      "VASU.4.5.1.9",
+      "VASU.4.5.2.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#teema-kielet",
+     "pages": [
+      "laske-kuvat-helppo-k088-8"
+     ],
+     "standards": [
+      "VASU.4.5.4.8",
+      "VASU.4.5.1.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-groups-homes",
+     "id": "K:animal-groups-homes#teema-kielet",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k209-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.1.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-kielet",
+     "pages": [
+      "jaljenna-kuvat-helppo-k428-6"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k428-6": "Jäljennä: leluhyllyn katu: talo, lamppu ja bussi"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-ruoka",
+   "slug": "ruoka-pellolta-poytaan-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Ruoka: pellolta pöytään",
+   "metaTitle": "Ruoka pellolta pöytään: teema 3–5-vuotiaille",
+   "metaDescription": "Ruokakasvatuksen teemaviikko: 6 toimintaa kasviksista, keiton keittämisestä ja yhteisestä pöydästä. Lapset tutkivat ruokaa kaikilla aisteilla kiireettä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-ruoka",
+     "pages": [
+      "minikirjat-k629-ruisleipa",
+      "minikirjat-k631-ruisleipa"
+     ],
+     "titles": {
+      "minikirjat-k629-ruisleipa": "Minikirja: Ruisleipä",
+      "minikirjat-k631-ruisleipa": "Lue ja juttele: Ruisleipä"
+     },
+     "standards": [
+      "VASU.4.5.5.10",
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.11"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-ruoka",
+     "pages": [
+      "kuvakortit-helppo-vihannekset-k324-88"
+     ],
+     "titles": {
+      "kuvakortit-helppo-vihannekset-k324-88": "Kuvakortit: vihannesten nimet"
+     },
+     "standards": [
+      "VASU.4.5.5.11",
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#teema-ruoka",
+     "pages": [
+      "maarien-vertailu-helppo-vihannekset-k641-5"
+     ],
+     "standards": [
+      "VASU.4.5.4.3",
+      "VASU.4.5.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "P:kitchen-lab#teema-ruoka",
+     "pages": [
+      "laske-kuvat-helppo-k796-7",
+      "laske-kuvat-k796-2"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k796-7": "Kuvaohje keittiöön: tehdään yhdessä ruokaa (3 v)",
+      "laske-kuvat-k796-2": "Kuvaohje keittiöön: tehdään yhdessä ruokaa (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.6",
+      "VASU.4.5.5.9",
+      "VASU.4.5.5.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:shared-meal",
+     "id": "K:shared-meal#teema-ruoka",
+     "pages": [
+      "sijaintisanat-helppo-k969-7"
+     ],
+     "standards": [
+      "VASU.4.5.5.6",
+      "VASU.4.5.5.7",
+      "VASU.4.5.5.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-ruoka",
+     "pages": [
+      "jaljenna-kuvat-k425-11"
+     ],
+     "titles": {
+      "jaljenna-kuvat-k425-11": "Jäljennä: kasvimaan kuva viivoja pitkin"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-sadut",
+   "slug": "satuviikko-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Satuja ja sadutusta",
+   "metaTitle": "Satuviikko päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Satuviikko varhaiskasvatukseen: 6 toimintaa kansansadusta, lapsen omista tarinoista, varjokuvista ja kysymyksistä. Aikuinen kirjaa sadun lapsen sanoin.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-sadut",
+     "pages": [
+      "minikirjat-k629-kettujakarhukalassa",
+      "minikirjat-k631-kettujakarhukalassa"
+     ],
+     "titles": {
+      "minikirjat-k629-kettujakarhukalassa": "Minikirja: Kettu ja karhu kalassa",
+      "minikirjat-k631-kettujakarhukalassa": "Lue ja juttele: Kettu ja karhu kalassa"
+     },
+     "standards": [
+      "VASU.4.5.1.17",
+      "VASU.4.5.1.18",
+      "VASU.4.5.2.1"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:retell-beginning-middle-end",
+     "id": "K:retell-beginning-middle-end#teema-sadut",
+     "pages": [
+      "kuvasarjat-helppo-k941-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.18",
+      "VASU.4.5.1.7",
+      "VASU.4.5.1.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:dictate-a-story",
+     "id": "K:dictate-a-story#teema-sadut",
+     "pages": [
+      "kuvasta-kirjoittaminen-helppo-k907-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.18",
+      "VASU.4.5.1.9",
+      "VASU.2.7.6.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#teema-sadut",
+     "pages": [
+      "kuvaparit-helppo-elaintarhan-elaimet-k057"
+     ],
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:big-questions",
+     "id": "K:big-questions#teema-sadut",
+     "pages": [
+      "mina-itse-helppo-k785-7"
+     ],
+     "standards": [
+      "VASU.2.7.1.3",
+      "VASU.4.5.4.24",
+      "VASU.4.5.3.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-sadut",
+     "pages": [
+      "jaljenna-kuvat-helppo-k423-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k423-3": "Jäljennä: sadun kruunu"
+     },
+     "standards": [
+      "VASU.4.5.2.11",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-sade",
+   "slug": "sade-ja-syyssaa-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Sade ja syyssää",
+   "metaTitle": "Sade ja syyssää: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Sateisen viikon teema päiväkotiin: 6 toimintaa pukeutumisesta, saappaista, pisaroista ja päivän säästä. Ulos mennään, ja vettä tutkitaan lätäkössä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-sade",
+     "pages": [
+      "minikirjat-k629-sataasataa",
+      "minikirjat-k631-sataasataa"
+     ],
+     "titles": {
+      "minikirjat-k629-sataasataa": "Minikirja: Sataa, sataa!",
+      "minikirjat-k631-sataasataa": "Lue ja juttele: Sataa, sataa!"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.15",
+      "VASU.4.5.5.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "K:listen-and-follow-directions#teema-sade",
+     "pages": [
+      "lue-ja-varita-helppo-k933-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.3",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "P:boot-pairs#teema-sade",
+     "pages": [
+      "kuvaparit-helppo-k989-6",
+      "kuvaparit-k989"
+     ],
+     "titles": {
+      "kuvaparit-helppo-k989-6": "Etsi parit: saappaat, lapaset ja sukat (3 v)",
+      "kuvaparit-k989": "Etsi parit: saappaat, lapaset ja sukat (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.2.7.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#teema-sade",
+     "pages": [
+      "saatilat-helppo-k356-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.16",
+      "VASU.4.5.4.18",
+      "VASU.2.7.4.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-sade",
+     "pages": [
+      "jaljenna-kuvat-helppo-k418-5"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k418-5": "Jäljennä: sateenvarjo ja lätäkkö"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-sade-pisara-pisara-montako",
+     "pages": [
+      "jaljenna-kuvat-helppo-k427-4"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k427-4": "Jäljennä: pisara, pisara, montako?"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-rakennus",
+   "slug": "rakennetaan-yhdessa-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "title": "Rakennetaan!",
+   "metaTitle": "Rakennetaan: rakenteluviikko 3–5-vuotiaille",
+   "metaDescription": "Rakenteluviikko varhaiskasvatukseen: 6 toimintaa talosta, tornista, sillasta ja työkaluista. Lapset suunnittelevat, kokeilevat ja kertovat ratkaisuistaan.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-rakennus",
+     "pages": [
+      "minikirjat-k629-nosturiikkunantakana",
+      "minikirjat-k631-nosturiikkunantakana"
+     ],
+     "titles": {
+      "minikirjat-k629-nosturiikkunantakana": "Minikirja: Nosturi ikkunan takana",
+      "minikirjat-k631-nosturiikkunantakana": "Lue ja juttele: Nosturi ikkunan takana"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.6.1",
+      "VASU.4.5.4.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-rakennus",
+     "pages": [
+      "kuvakortit-helppo-tyokalut-k324-80"
+     ],
+     "titles": {
+      "kuvakortit-helppo-tyokalut-k324-80": "Kuvakortit: työkalujen nimet"
+     },
+     "standards": [
+      "VASU.2.7.4.1",
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.26"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#teema-rakennus",
+     "pages": [
+      "geometria-helppo-k153-6",
+      "geometria-k153"
+     ],
+     "titles": {
+      "geometria-helppo-k153-6": "Rakenna kuvan mukaan (3 v)",
+      "geometria-k153": "Rakenna kuvan mukaan (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.11",
+      "VASU.4.5.4.12",
+      "VASU.4.5.4.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "K:build-towers-bridges#teema-rakennus",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k749-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.27",
+      "VASU.4.5.4.28",
+      "VASU.2.7.1.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "K:natural-made#teema-rakennus",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k214-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.29",
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-rakennus",
+     "pages": [
+      "kynaharjoitukset-helppo-tyokalut-k236-81"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-tyokalut-k236-81": "Kynäpolut: viivat työkaluille"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-koti",
+   "slug": "koti-ja-perheet-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Koti ja perheet",
+   "metaTitle": "Koti ja perheet: teema varhaiskasvatukseen 3–5 v",
+   "metaDescription": "Perheteema päiväkotiin isänpäivän aikaan: 6 toimintaa kodista, omasta perheestä ja kortista tärkeälle ihmiselle. Jokainen perhe mahtuu mukaan.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-koti",
+     "pages": [
+      "minikirjat-k629-muutto",
+      "minikirjat-k631-muutto"
+     ],
+     "titles": {
+      "minikirjat-k629-muutto": "Minikirja: Muutto",
+      "minikirjat-k631-muutto": "Lue ja juttele: Muutto"
+     },
+     "standards": [
+      "VASU.4.5.3.12",
+      "VASU.4.5.3.13",
+      "VASU.4.5.1.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:tell-an-experience",
+     "id": "K:tell-an-experience#teema-koti",
+     "pages": [
+      "kuvasarjat-helppo-k737-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.4",
+      "VASU.4.5.1.7",
+      "VASU.4.5.1.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#teema-koti",
+     "pages": [
+      "kuvasta-kirjoittaminen-helppo-k880-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.16",
+      "VASU.4.5.2.17",
+      "VASU.4.5.2.15"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#teema-koti",
+     "pages": [
+      "mina-itse-k343"
+     ],
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.3.12"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:many-kinds-of-families",
+     "id": "K:many-kinds-of-families#teema-koti",
+     "pages": [
+      "perhe-ja-sukulaiset-helppo-k714-7"
+     ],
+     "standards": [
+      "VASU.4.5.3.9",
+      "VASU.4.5.3.13",
+      "VASU.2.7.2.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-koti",
+     "pages": [
+      "jaljenna-kuvat-helppo-k428-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k428-3": "Jäljennä: nukkekodin viivat"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.2.7.1.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-pimeys",
+   "slug": "pimeys-ja-heijastin-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Pimeys ja heijastin",
+   "metaTitle": "Pimeys ja heijastin: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Pimeän ajan teema päiväkotiin: 6 toimintaa heijastimesta, varjoista, lyhdyistä ja yöeläimistä. Lapset kokeilevat taskulampulla, miten heijastin herää.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-pimeys",
+     "pages": [
+      "minikirjat-k629-autonakeeminut",
+      "minikirjat-k631-autonakeeminut"
+     ],
+     "titles": {
+      "minikirjat-k629-autonakeeminut": "Minikirja: Auto näkee minut",
+      "minikirjat-k631-autonakeeminut": "Lue ja juttele: Auto näkee minut"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.15",
+      "VASU.2.7.3.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "K:finish-the-rhyme#teema-pimeys",
+     "pages": [
+      "riimisanat-helppo-k187-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.4.5.1.15"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "P:lantern-patterns#teema-pimeys",
+     "pages": [
+      "kuviojonot-helppo-k986-6",
+      "kuviojonot-k986"
+     ],
+     "titles": {
+      "kuviojonot-helppo-k986-6": "Lyhtyjen rivi (3 v)",
+      "kuviojonot-k986": "Lyhtyjen rivi (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:be-seen",
+     "id": "P:be-seen#teema-pimeys",
+     "pages": [
+      "liikenneturvallisuus-helppo-k997-6",
+      "liikenneturvallisuus-k997"
+     ],
+     "titles": {
+      "liikenneturvallisuus-helppo-k997-6": "Näyn pimeässä: heijastin (3 v)",
+      "liikenneturvallisuus-k997": "Näyn pimeässä: heijastin (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.14",
+      "VASU.4.5.5.15",
+      "VASU.2.7.3.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:flashlight-shadows",
+     "id": "K:flashlight-shadows#teema-pimeys",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k967-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.24",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-pimeys",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-7"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-7": "Sokkelo: pöllö lentää tammelle"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-oikeudet",
+   "slug": "lapsen-oikeudet-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Lapsella on oikeus",
+   "metaTitle": "Lapsen oikeudet: teema varhaiskasvatukseen 3–5 v",
+   "metaDescription": "Lapsen oikeuksien teemaviikko: 6 toimintaa leikistä, levosta, kuulluksi tulemisesta ja yhteisistä päätöksistä. Ryhmä pitää oman kokouksen ja äänestää.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-oikeudet",
+     "pages": [
+      "minikirjat-k629-kirjaminusta",
+      "minikirjat-k631-kirjaminusta"
+     ],
+     "titles": {
+      "minikirjat-k629-kirjaminusta": "Minikirja: Kirja minusta",
+      "minikirjat-k631-kirjaminusta": "Lue ja juttele: Kirja minusta"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.3.11",
+      "VASU.2.7.6.3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#teema-oikeudet",
+     "pages": [
+      "tunnetaidot-helppo-k735-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.7",
+      "VASU.4.5.1.6",
+      "VASU.2.7.2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:make-a-picture-graph",
+     "id": "K:make-a-picture-graph#teema-oikeudet",
+     "pages": [
+      "kaaviot-helppo-k823-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.4",
+      "VASU.2.7.6.1",
+      "VASU.4.5.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:rights-of-every-child",
+     "id": "K:rights-of-every-child#teema-oikeudet",
+     "pages": [
+      "tunnetaidot-helppo-k142-6",
+      "tunnetaidot-k142"
+     ],
+     "titles": {
+      "tunnetaidot-helppo-k142-6": "Lapsen oikeuksien päivä 20. marraskuuta (3 v)",
+      "tunnetaidot-k142": "Lapsen oikeuksien päivä 20. marraskuuta (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.3.13",
+      "VASU.4.5.3.12",
+      "VASU.2.7.6.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:children-conference",
+     "id": "K:children-conference#teema-oikeudet",
+     "pages": [
+      "maarien-vertailu-helppo-k966-7"
+     ],
+     "standards": [
+      "VASU.2.7.6.1",
+      "VASU.2.7.6.2",
+      "VASU.4.5.1.4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#teema-oikeudet",
+     "pages": [
+      "kartat-ja-ilmansuunnat-helppo-k152-6",
+      "kartat-ja-ilmansuunnat-k152"
+     ],
+     "titles": {
+      "kartat-ja-ilmansuunnat-helppo-k152-6": "Suunnittele oma rata (3 v)",
+      "kartat-ja-ilmansuunnat-k152": "Suunnittele oma rata (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.1",
+      "VASU.4.5.5.3",
+      "VASU.4.5.3.13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-palo",
+   "slug": "paloturvallisuus-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "title": "Paloturvallisuus",
+   "metaTitle": "Paloturvallisuus päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Paloturvallisuuden teemaviikko: 6 toimintaa palovaroittimen äänestä, kokoontumispaikasta, pelastajan varusteista ja hätänumerosta 112 ilman pelottelua.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-palo",
+     "pages": [
+      "minikirjat-k629-palohalytys",
+      "minikirjat-k631-palohalytys"
+     ],
+     "titles": {
+      "minikirjat-k629-palohalytys": "Minikirja: Palohälytys",
+      "minikirjat-k631-palohalytys": "Lue ja juttele: Palohälytys"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.14",
+      "VASU.4.5.5.16"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ask-for-help",
+     "id": "K:ask-for-help#teema-palo",
+     "pages": [
+      "yhdistaminen-helppo-k932-7"
+     ],
+     "standards": [
+      "VASU.2.7.3.1",
+      "VASU.4.5.5.16",
+      "VASU.4.5.1.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:place-words",
+     "id": "K:place-words#teema-palo",
+     "pages": [
+      "sijaintisanat-helppo-k199-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.2.7.4.1"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:fire-brigade-kit",
+     "id": "P:fire-brigade-kit#teema-palo",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k994-6",
+      "luonnontieteen-lajittelu-k994"
+     ],
+     "titles": {
+      "luonnontieteen-lajittelu-helppo-k994-6": "Palokunnan varusteet (3 v)",
+      "luonnontieteen-lajittelu-k994": "Palokunnan varusteet (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.14",
+      "VASU.4.5.4.26",
+      "VASU.4.5.4.23"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:emergency-112",
+     "id": "K:emergency-112#teema-palo",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k970-7"
+     ],
+     "standards": [
+      "VASU.4.5.5.16",
+      "VASU.2.7.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-palo",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-8"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-8": "Sokkelo: pelastaja juoksee paloautolle"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-itsenaisyys",
+   "slug": "itsenaisyyspaiva-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Suomen itsenäisyyspäivä",
+   "metaTitle": "Itsenäisyyspäivä päiväkodissa: teema 3–5 v",
+   "metaDescription": "Itsenäisyyspäivän teema varhaiskasvatukseen: 6 toimintaa siniristilipusta, kahdesta kynttilästä ja yhteisistä asioista. Juhla kuuluu ryhmän jokaiselle lapselle.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-itsenaisyys",
+     "pages": [
+      "minikirjat-k629-kaksikynttilaa",
+      "minikirjat-k631-kaksikynttilaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kaksikynttilaa": "Minikirja: Kaksi kynttilää",
+      "minikirjat-k631-kaksikynttilaa": "Lue ja juttele: Kaksi kynttilää"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.3.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:picture-talk",
+     "id": "K:picture-talk#teema-itsenaisyys",
+     "pages": [
+      "kysymyssanat-helppo-k083-7"
+     ],
+     "standards": [
+      "VASU.4.5.2.13",
+      "VASU.4.5.2.12",
+      "VASU.4.5.1.12"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "K:scene-search#teema-itsenaisyys",
+     "pages": [
+      "tasokuviot-helppo-k371-4"
+     ],
+     "standards": [
+      "VASU.4.5.4.3",
+      "VASU.4.5.4.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:our-flag",
+     "id": "P:our-flag#teema-itsenaisyys",
+     "pages": [
+      "mina-itse-helppo-k156-6",
+      "mina-itse-k156"
+     ],
+     "titles": {
+      "mina-itse-helppo-k156-6": "Suomen lippu ja 6. joulukuuta (3 v)",
+      "mina-itse-k156": "Suomen lippu ja 6. joulukuuta (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.3.8",
+      "VASU.2.7.2.5",
+      "VASU.4.5.2.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:things-for-everyone",
+     "id": "K:things-for-everyone#teema-itsenaisyys",
+     "pages": [
+      "tunnetaidot-helppo-k103-7"
+     ],
+     "standards": [
+      "VASU.4.5.3.14",
+      "VASU.2.7.6.2",
+      "VASU.4.5.4.21"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-itsenaisyys",
+     "pages": [
+      "jaljenna-kuvat-helppo-k424-5"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k424-5": "Jäljennä: nauhatanssi"
+     },
+     "standards": [
+      "VASU.4.5.2.7",
+      "VASU.4.5.5.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-adventti",
+   "slug": "adventti-ja-lucia-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Adventti ja Lucia",
+   "metaTitle": "Adventti ja Lucia: joulukuun teema 3–5-vuotiaille",
+   "metaDescription": "Adventin ja Lucian teemaviikko päiväkotiin: 6 toimintaa neljästä kynttilästä, kulkueesta, pipareista ja joulupalloista. Valoa pimeään ilman kiirettä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-adventti",
+     "pages": [
+      "minikirjat-k629-vielamontayota",
+      "minikirjat-k631-vielamontayota"
+     ],
+     "titles": {
+      "minikirjat-k629-vielamontayota": "Minikirja: Vielä monta yötä",
+      "minikirjat-k631-vielamontayota": "Lue ja juttele: Vielä monta yötä"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.3.6",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:advent-wreath-count",
+     "id": "P:advent-wreath-count#teema-adventti",
+     "pages": [
+      "laske-kuvat-helppo-k988-6",
+      "laske-kuvat-k988"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k988-6": "Montako kynttilää palaa? (3 v)",
+      "laske-kuvat-k988": "Montako kynttilää palaa? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.2",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lucia-procession-count",
+     "id": "P:lucia-procession-count#teema-adventti",
+     "pages": [
+      "laske-kuvat-helppo-k143-6",
+      "laske-kuvat-k143"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k143-6": "Lucian kulkue: montako kulkijaa? (3 v)",
+      "laske-kuvat-k143": "Lucian kulkue: montako kulkijaa? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#teema-adventti",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k987-6",
+      "jarjestys-ja-elamankierto-k987"
+     ],
+     "titles": {
+      "jarjestys-ja-elamankierto-helppo-k987-6": "Leivomme yhdessä (3 v)",
+      "jarjestys-ja-elamankierto-k987": "Leivomme yhdessä (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.9",
+      "VASU.4.5.1.3",
+      "VASU.4.5.5.12"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-adventti",
+     "pages": [
+      "jaljenna-kuvat-helppo-k429-4"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k429-4": "Jäljennä: piparkakku-ukko ja kuusi"
+     },
+     "standards": [
+      "VASU.4.5.2.11",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-adventti-joulupallot-ympari-ja-ympari",
+     "pages": [
+      "jaljenna-kuvat-k421-11"
+     ],
+     "titles": {
+      "jaljenna-kuvat-k421-11": "Jäljennä: joulupallot ympäri ja ympäri"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-juhlat",
+   "slug": "joulu-ja-perheiden-juhlat",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "December",
+   "title": "Joulu ja perheiden juhlat",
+   "metaTitle": "Joulu ja perheiden juhlat: teema 3–5-vuotiaille",
+   "metaDescription": "Joulun ja muiden juhlien teema päiväkotiin: 6 toimintaa paketeista, kuusesta ja perheiden eri tavoista juhlia. Jokainen tapa, myös olla juhlimatta, sopii.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-juhlat",
+     "pages": [
+      "minikirjat-k629-joulutulee",
+      "minikirjat-k631-joulutulee"
+     ],
+     "titles": {
+      "minikirjat-k629-joulutulee": "Minikirja: Joulu tulee",
+      "minikirjat-k631-joulutulee": "Lue ja juttele: Joulu tulee"
+     },
+     "standards": [
+      "VASU.4.5.3.6",
+      "VASU.4.5.3.5",
+      "VASU.4.5.1.12"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-juhlat",
+     "pages": [
+      "kuvakortit-helppo-joulu-k324-29"
+     ],
+     "titles": {
+      "kuvakortit-helppo-joulu-k324-29": "Kuvakortit: joulun sanoja kuvina"
+     },
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.2.7.4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:spot-the-difference",
+     "id": "K:spot-the-difference#teema-juhlat",
+     "pages": [
+      "etsi-viisi-virhetta-helppo-k397-6"
+     ],
+     "standards": [
+      "VASU.2.7.1.6",
+      "VASU.4.5.4.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#teema-juhlat",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k965-7"
+     ],
+     "standards": [
+      "VASU.4.5.3.3",
+      "VASU.4.5.3.4",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-juhlat",
+     "pages": [
+      "jaljenna-kuvat-helppo-k429-2"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k429-2": "Jäljennä: kuusi ja kaakaokuppi"
+     },
+     "standards": [
+      "VASU.4.5.2.11",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-juhlat-kynapolut-jouluaskarteluun",
+     "pages": [
+      "kynaharjoitukset-helppo-joulu-k236-29"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-joulu-k236-29": "Kynäpolut: joulun viivat ja silmukat"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-talvi",
+   "slug": "talvi-ja-lumi-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Talvi ja lumi",
+   "metaTitle": "Talvi ja lumi: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Talviteema päiväkotiin: 6 toimintaa pukeutumisesta, lapaspareista, lumen sulamisesta ja pulkkamäestä. Lapset tutkivat lunta sisällä ja ulkona.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-talvi",
+     "pages": [
+      "minikirjat-k629-kenellaonkylma",
+      "minikirjat-k631-kenellaonkylma"
+     ],
+     "titles": {
+      "minikirjat-k629-kenellaonkylma": "Minikirja: Kenellä on kylmä?",
+      "minikirjat-k631-kenellaonkylma": "Lue ja juttele: Kenellä on kylmä?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.15",
+      "VASU.4.5.3.7"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:tree-coming-down",
+     "id": "P:tree-coming-down#teema-talvi",
+     "pages": [
+      "laske-kuvat-helppo-k144-6",
+      "laske-kuvat-k144"
+     ],
+     "titles": {
+      "laske-kuvat-helppo-k144-6": "Joulukuusi riisutaan (3 v)",
+      "laske-kuvat-k144": "Joulukuusi riisutaan (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.3",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:boot-pairs",
+     "id": "P:boot-pairs#teema-talvi",
+     "pages": [
+      "kuvaparit-helppo-k989-7",
+      "kuvaparit-k989-2"
+     ],
+     "titles": {
+      "kuvaparit-helppo-k989-7": "Etsi parit: saappaat, lapaset ja sukat (3 v)",
+      "kuvaparit-k989-2": "Etsi parit: saappaat, lapaset ja sukat (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.2.7.3.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:dressing-order",
+     "id": "P:dressing-order#teema-talvi",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k991-6",
+      "jarjestys-ja-elamankierto-k991"
+     ],
+     "titles": {
+      "jarjestys-ja-elamankierto-helppo-k991-6": "Mitä puen ensin? (3 v)",
+      "jarjestys-ja-elamankierto-k991": "Mitä puen ensin? (4 v)"
+     },
+     "standards": [
+      "VASU.2.7.3.2",
+      "VASU.4.5.5.5",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:snow-ice-melt",
+     "id": "K:snow-ice-melt#teema-talvi",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k747-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.24",
+      "VASU.2.7.1.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-talvi",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-6"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-6": "Sokkelo: pulkalla mökille"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.4.5.5.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-karhu",
+   "slug": "karhu-ja-talviuni-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Karhu nukkuu talviunta",
+   "metaTitle": "Karhun talviuni: teema 3–5-vuotiaille",
+   "metaDescription": "Karhu ja talviuni -teema päiväkotiin: 6 toimintaa metsän eläimistä talvella, lumijäljistä ja karhun pesästä. Leikitään, lauletaan ja tutkitaan jälkiä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-karhu",
+     "pages": [
+      "minikirjat-k629-karhunvuosi",
+      "minikirjat-k631-karhunvuosi"
+     ],
+     "titles": {
+      "minikirjat-k629-karhunvuosi": "Minikirja: Karhun vuosi",
+      "minikirjat-k631-karhunvuosi": "Lue ja juttele: Karhun vuosi"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.17",
+      "VASU.2.7.3.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#teema-karhu",
+     "pages": [
+      "kuvasarjat-helppo-k155-6",
+      "kuvasarjat-k155"
+     ],
+     "titles": {
+      "kuvasarjat-helppo-k155-6": "Leikki kuvina (3 v)",
+      "kuvasarjat-k155": "Leikki kuvina (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.1.10",
+      "VASU.4.5.2.5",
+      "VASU.4.5.2.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#teema-karhu",
+     "pages": [
+      "mittaaminen-helppo-metsan-elaimet-k038-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:snow-tracks",
+     "id": "P:snow-tracks#teema-karhu",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k990-6",
+      "luonnontieteen-yhdistaminen-k990"
+     ],
+     "titles": {
+      "luonnontieteen-yhdistaminen-helppo-k990-6": "Kuka on kävellyt hangella? (3 v)",
+      "luonnontieteen-yhdistaminen-k990": "Kuka on kävellyt hangella? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.18"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animals-prepare-for-winter",
+     "id": "K:animals-prepare-for-winter#teema-karhu",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k963-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-karhu",
+     "pages": [
+      "kynaharjoitukset-helppo-metsan-elaimet-k236-49"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-metsan-elaimet-k236-49": "Kynäpolut: polut metsän eläimille"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-linnut",
+   "slug": "linnut-ruokinnalla-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "January",
+   "title": "Linnut ruokinnalla",
+   "metaTitle": "Linnut ruokinnalla: talven teema 3–5-vuotiaille",
+   "metaDescription": "Talvilintujen teema päiväkotiin: 6 toimintaa ruokintapaikasta, talitiaisesta ja lintujen äänistä. Lapset tarkkailevat, laskevat ja oppivat nimiä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-linnut",
+     "pages": [
+      "minikirjat-k629-kukatuleesyomaan",
+      "minikirjat-k631-kukatuleesyomaan"
+     ],
+     "titles": {
+      "minikirjat-k629-kukatuleesyomaan": "Minikirja: Kuka tulee syömään?",
+      "minikirjat-k631-kukatuleesyomaan": "Lue ja juttele: Kuka tulee syömään?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listening-to-noises",
+     "id": "K:listening-to-noises#teema-linnut",
+     "pages": [
+      "viisi-aistia-helppo-k903-7"
+     ],
+     "standards": [
+      "VASU.4.5.2.3",
+      "VASU.4.5.1.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:bird-table-count",
+     "id": "P:bird-table-count#teema-linnut",
+     "pages": [
+      "maarien-vertailu-helppo-k150-6",
+      "maarien-vertailu-k150"
+     ],
+     "titles": {
+      "maarien-vertailu-helppo-k150-6": "Montako lintua ruokinnalla? (3 v)",
+      "maarien-vertailu-k150": "Montako lintua ruokinnalla? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.3",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "K:transport-flying#teema-linnut",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k206-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.2.7.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-food",
+     "id": "K:animal-food#teema-linnut",
+     "pages": [
+      "elainten-elinymparistot-helppo-k691-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.18",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#teema-linnut",
+     "pages": [
+      "kartat-ja-ilmansuunnat-helppo-k152-7",
+      "kartat-ja-ilmansuunnat-k152-2"
+     ],
+     "titles": {
+      "kartat-ja-ilmansuunnat-helppo-k152-7": "Suunnittele oma rata (3 v)",
+      "kartat-ja-ilmansuunnat-k152-2": "Suunnittele oma rata (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.1",
+      "VASU.4.5.5.3",
+      "VASU.4.5.5.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-hiihto",
+   "slug": "hiihto-ja-talviliikunta-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Hiihto ja talviliikunta",
+   "metaTitle": "Hiihto ja talviliikunta: teema 3–5-vuotiaille",
+   "metaDescription": "Talviliikunnan teemaviikko päiväkotiin: 6 toimintaa hiihdosta, pulkkailusta, talvivaatteista ja liukkaudesta. Ulkona liikutaan joka päivä omaan tahtiin.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-hiihto",
+     "pages": [
+      "minikirjat-k629-kukameneelujaa",
+      "minikirjat-k631-kukameneelujaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kukameneelujaa": "Minikirja: Kuka menee lujaa?",
+      "minikirjat-k631-kukameneelujaa": "Lue ja juttele: Kuka menee lujaa?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#teema-hiihto",
+     "pages": [
+      "jarjestysluvut-helppo-talvi-k320-49"
+     ],
+     "standards": [
+      "VASU.4.5.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:slippery-or-rough",
+     "id": "K:slippery-or-rough#teema-hiihto",
+     "pages": [
+      "kokojen-vertailu-helppo-k099-7",
+      "kokojen-vertailu-k099"
+     ],
+     "titles": {
+      "kokojen-vertailu-helppo-k099-7": "Liukas vai karhea? (3 v)",
+      "kokojen-vertailu-k099": "Liukas vai karhea? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.24"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seasons",
+     "id": "K:seasons#teema-hiihto",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k207-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.13",
+      "VASU.4.5.4.16",
+      "VASU.2.7.3.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:move-in-all-weathers",
+     "id": "K:move-in-all-weathers#teema-hiihto",
+     "pages": [
+      "saatilat-helppo-k101-8"
+     ],
+     "standards": [
+      "VASU.4.5.5.2",
+      "VASU.4.5.5.1",
+      "VASU.4.5.5.5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-hiihto",
+     "pages": [
+      "kynaharjoitukset-helppo-talvi-k236-97"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-talvi-k236-97": "Kynäpolut: ladut talven kuviin"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-viestit",
+   "slug": "viesteja-ystavalle-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Viestejä ystävälle",
+   "metaTitle": "Viestejä ystävälle: mediataidot 3–5-vuotiaille",
+   "metaDescription": "Viestien ja mediataitojen teemaviikko: 7 toimintaa kirjeestä, kuvaviestistä, viikon uutisesta ja tabletista yhdessä aikuisen kanssa. Lupa kysytään ensin.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-viestit",
+     "pages": [
+      "minikirjat-k629-pakettisaapuu",
+      "minikirjat-k631-pakettisaapuu"
+     ],
+     "titles": {
+      "minikirjat-k629-pakettisaapuu": "Minikirja: Paketti saapuu",
+      "minikirjat-k631-pakettisaapuu": "Lue ja juttele: Paketti saapuu"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.4.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:ways-to-send-a-message",
+     "id": "K:ways-to-send-a-message#teema-viestit",
+     "pages": [
+      "lajittelu-helppo-k739-7"
+     ],
+     "standards": [
+      "VASU.2.7.4.2",
+      "VASU.4.5.3.15"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:what-to-share-online",
+     "id": "K:what-to-share-online#teema-viestit",
+     "pages": [
+      "tunnetaidot-helppo-k740-7"
+     ],
+     "standards": [
+      "VASU.4.5.3.18",
+      "VASU.2.7.5.3",
+      "VASU.4.5.3.16"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:picture-signs-for-order",
+     "id": "K:picture-signs-for-order#teema-viestit",
+     "pages": [
+      "lajittelu-helppo-k782-6",
+      "lajittelu-k782"
+     ],
+     "titles": {
+      "lajittelu-helppo-k782-6": "Liiku kuvien järjestyksessä (3 v)",
+      "lajittelu-k782": "Liiku kuvien järjestyksessä (4 v)"
+     },
+     "standards": [
+      "VASU.2.7.4.2",
+      "VASU.4.5.4.6",
+      "VASU.4.5.4.23"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:digital-tools-safely",
+     "id": "K:digital-tools-safely#teema-viestit",
+     "pages": [
+      "yhdistaminen-helppo-k889-7"
+     ],
+     "standards": [
+      "VASU.2.7.5.1",
+      "VASU.2.7.5.2",
+      "VASU.2.7.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:news-of-the-week",
+     "id": "K:news-of-the-week#teema-viestit",
+     "pages": [
+      "kuvasta-kirjoittaminen-helppo-k174-8"
+     ],
+     "standards": [
+      "VASU.4.5.3.11",
+      "VASU.4.5.1.7",
+      "VASU.4.5.3.17"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-viestit",
+     "pages": [
+      "jaljenna-kuvat-k431"
+     ],
+     "titles": {
+      "jaljenna-kuvat-k431": "Jäljennä: postikortti mereltä"
+     },
+     "standards": [
+      "VASU.4.5.1.16",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-laskiainen",
+   "slug": "laskiainen-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Laskiainen",
+   "metaTitle": "Laskiainen päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Laskiaisen teemaviikko: 6 toimintaa pulkkamäestä, laskiaispullista ja lumen tilavuudesta. Lapset tutkivat, mikä liukuu ja mihin mahtuu enemmän lunta.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-laskiainen",
+     "pages": [
+      "minikirjat-k629-laskiainen",
+      "minikirjat-k631-laskiainen"
+     ],
+     "titles": {
+      "minikirjat-k629-laskiainen": "Minikirja: Laskiainen",
+      "minikirjat-k631-laskiainen": "Lue ja juttele: Laskiainen"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.3.10",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#teema-laskiainen",
+     "pages": [
+      "kuvasarjat-helppo-k381-9"
+     ],
+     "standards": [
+      "VASU.4.5.1.7",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#teema-laskiainen",
+     "pages": [
+      "mittaaminen-helppo-k885-6",
+      "mittaaminen-k885"
+     ],
+     "titles": {
+      "mittaaminen-helppo-k885-6": "Mihin mahtuu enemmän? (3 v)",
+      "mittaaminen-k885": "Mihin mahtuu enemmän? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#teema-laskiainen",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k987-7",
+      "jarjestys-ja-elamankierto-k987-2"
+     ],
+     "titles": {
+      "jarjestys-ja-elamankierto-helppo-k987-7": "Leivomme yhdessä (3 v)",
+      "jarjestys-ja-elamankierto-k987-2": "Leivomme yhdessä (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.9",
+      "VASU.4.5.5.11",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:ramp-to-target",
+     "id": "K:ramp-to-target#teema-laskiainen",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k697-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.27",
+      "VASU.4.5.4.24"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-laskiainen",
+     "pages": [
+      "jaljenna-kuvat-helppo-k423-6"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k423-6": "Jäljennä: lumisen vuoren huippu"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kalevala",
+   "slug": "kalevala-ja-perinteet-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "title": "Kalevala ja vanhat leikit",
+   "metaTitle": "Kalevalan päivä päiväkodissa: teema 3–5 v",
+   "metaDescription": "Kalevalan päivän teema varhaiskasvatukseen: 6 toimintaa kanteleesta, loruista, vanhoista pihaleikeistä ja entisajan tavaroista. Perinne on leikittävää.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kalevala",
+     "pages": [
+      "minikirjat-k629-vaarinsatalehmaa",
+      "minikirjat-k631-vaarinsatalehmaa"
+     ],
+     "titles": {
+      "minikirjat-k629-vaarinsatalehmaa": "Minikirja: Vaarin sata lehmää",
+      "minikirjat-k631-vaarinsatalehmaa": "Lue ja juttele: Vaarin sata lehmää"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.2.1",
+      "VASU.4.5.1.17"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "K:rhyme-and-beat-in-poems#teema-kalevala",
+     "pages": [
+      "riimisanat-helppo-k910-7"
+     ],
+     "standards": [
+      "VASU.4.5.2.6",
+      "VASU.4.5.1.10"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "P:song-in-pictures",
+     "id": "P:song-in-pictures#teema-kalevala",
+     "pages": [
+      "kuvasarjat-helppo-k155-7",
+      "kuvasarjat-k155-2"
+     ],
+     "titles": {
+      "kuvasarjat-helppo-k155-7": "Leikki kuvina (3 v)",
+      "kuvasarjat-k155-2": "Leikki kuvina (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.2.5",
+      "VASU.4.5.1.10",
+      "VASU.4.5.5.4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "P:build-like-the-picture#teema-kalevala",
+     "pages": [
+      "geometria-helppo-k153-7",
+      "geometria-k153-2"
+     ],
+     "titles": {
+      "geometria-helppo-k153-7": "Rakenna kuvan mukaan (3 v)",
+      "geometria-k153-2": "Rakenna kuvan mukaan (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.12",
+      "VASU.4.5.4.11",
+      "VASU.4.5.3.10"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:long-ago-today",
+     "id": "K:long-ago-today#teema-kalevala",
+     "pages": [
+      "perhe-ja-sukulaiset-helppo-k716-7"
+     ],
+     "standards": [
+      "VASU.4.5.3.10",
+      "VASU.4.5.3.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "K:teach-a-game#teema-kalevala",
+     "pages": [
+      "lue-ja-tee-helppo-k086-8"
+     ],
+     "standards": [
+      "VASU.4.5.5.4",
+      "VASU.2.7.2.3",
+      "VASU.4.5.3.8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-musiikki",
+   "slug": "musiikki-ja-teatteri-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Musiikki ja teatteri",
+   "metaTitle": "Musiikki ja teatteri: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Musiikin ja teatterin teemaviikko päiväkotiin: 6 toimintaa itse tehdyistä soittimista, äänitarinasta, rytmistä ja nukketeatterista. Yleisökin saa osan.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-musiikki",
+     "pages": [
+      "minikirjat-k629-kukasoittaa",
+      "minikirjat-k631-kukasoittaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kukasoittaa": "Minikirja: Kuka soittaa?",
+      "minikirjat-k631-kukasoittaa": "Lue ja juttele: Kuka soittaa?"
+     },
+     "standards": [
+      "VASU.4.5.2.3",
+      "VASU.4.5.2.4",
+      "VASU.4.5.2.2"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:characters-in-a-play",
+     "id": "K:characters-in-a-play#teema-musiikki",
+     "pages": [
+      "yhdistaminen-helppo-k944-7"
+     ],
+     "standards": [
+      "VASU.4.5.2.18",
+      "VASU.4.5.2.19",
+      "VASU.4.5.2.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:sound-story",
+     "id": "K:sound-story#teema-musiikki",
+     "pages": [
+      "viisi-aistia-helppo-k084-7"
+     ],
+     "standards": [
+      "VASU.4.5.2.3",
+      "VASU.4.5.2.4",
+      "VASU.4.5.2.20"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "K:move-and-count#teema-musiikki",
+     "pages": [
+      "laske-kuvat-helppo-k088-9"
+     ],
+     "standards": [
+      "VASU.4.5.2.6",
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.8"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-instruments",
+     "id": "K:build-instruments#teema-musiikki",
+     "pages": [
+      "yhdistaminen-helppo-k784-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.27",
+      "VASU.4.5.2.5",
+      "VASU.4.5.2.15"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-musiikki",
+     "pages": [
+      "kynaharjoitukset-helppo-musiikki-k236-63"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-musiikki-k236-63": "Kynäpolut: viivat soittimille"
+     },
+     "standards": [
+      "VASU.4.5.2.7",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-keho",
+   "slug": "keho-ja-aistit-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Keho ja aistit",
+   "metaTitle": "Keho ja aistit: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Keho ja aistit -teema päiväkotiin: 6 toimintaa viidestä aistista, kehon osista, iltatavoista ja liikkumisesta. Lapset haistavat, kuuntelevat ja hyppivät.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-keho",
+     "pages": [
+      "minikirjat-k629-iltapesu",
+      "minikirjat-k631-iltapesu"
+     ],
+     "titles": {
+      "minikirjat-k629-iltapesu": "Minikirja: Iltapesu",
+      "minikirjat-k631-iltapesu": "Lue ja juttele: Iltapesu"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.3.2",
+      "VASU.4.5.1.11"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "K:opposites#teema-keho",
+     "pages": [
+      "vastakohdat-helppo-k351-2"
+     ],
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.2.7.4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:human-body",
+     "id": "K:human-body#teema-keho",
+     "pages": [
+      "kehon-osat-k360"
+     ],
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.4.5.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#teema-keho",
+     "pages": [
+      "viisi-aistia-helppo-k355-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.2.7.1.2"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:hygiene-habits",
+     "id": "K:hygiene-habits#teema-keho",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-helppo-k380-5"
+     ],
+     "standards": [
+      "VASU.2.7.3.2",
+      "VASU.4.5.5.12",
+      "VASU.4.5.5.13"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "K:act-out-verbs#teema-keho",
+     "pages": [
+      "synonyymit-helppo-k935-7"
+     ],
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.4.5.2.18",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-tunteet",
+   "slug": "tunteet-ja-turvataidot-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Tunteet ja turvataidot",
+   "metaTitle": "Tunne- ja turvataidot: teema 3–5-vuotiaille",
+   "metaDescription": "Tunteiden ja turvataitojen teemaviikko: 6 toimintaa tunteiden nimistä, rauhoittumisesta, omasta kehosta ja turvallisista aikuisista. Lapsi saa sanoa ei.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-tunteet",
+     "pages": [
+      "minikirjat-k629-oleniloinen",
+      "minikirjat-k631-oleniloinen"
+     ],
+     "titles": {
+      "minikirjat-k629-oleniloinen": "Minikirja: Olen iloinen",
+      "minikirjat-k631-oleniloinen": "Lue ja juttele: Olen iloinen"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.3.6",
+      "VASU.2.7.3.5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "K:turn-a-shape-into-a-picture#teema-tunteet",
+     "pages": [
+      "mina-itse-helppo-k770-6",
+      "mina-itse-k770"
+     ],
+     "titles": {
+      "mina-itse-helppo-k770-6": "Mitä muodosta voi tulla? (3 v)",
+      "mina-itse-k770": "Mitä muodosta voi tulla? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.11",
+      "VASU.4.5.2.10",
+      "VASU.2.7.3.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:feelings",
+     "id": "K:feelings#teema-tunteet",
+     "pages": [
+      "tunnetaidot-helppo-k331-7"
+     ],
+     "standards": [
+      "VASU.2.7.3.6",
+      "VASU.2.7.2.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#teema-tunteet",
+     "pages": [
+      "tunnetaidot-helppo-k710-7"
+     ],
+     "standards": [
+      "VASU.2.7.3.7",
+      "VASU.4.5.3.1",
+      "VASU.4.5.5.16"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:trusted-adults",
+     "id": "K:trusted-adults#teema-tunteet",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-helppo-k707-7"
+     ],
+     "standards": [
+      "VASU.2.7.3.1",
+      "VASU.4.5.5.16"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:calm-down",
+     "id": "K:calm-down#teema-tunteet",
+     "pages": [
+      "tunnetaidot-helppo-k708-7"
+     ],
+     "standards": [
+      "VASU.2.7.3.5",
+      "VASU.4.5.5.13",
+      "VASU.2.7.3.4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-avaruus",
+   "slug": "avaruus-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Avaruus",
+   "metaTitle": "Avaruus: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Avaruusteema varhaiskasvatukseen: 6 toimintaa kuusta, tähdistä, raketista ja päivän ja yön vaihtelusta. Lapset kysyvät, rakentavat ja tarkkailevat taivasta.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-avaruus",
+     "pages": [
+      "minikirjat-k629-tahtitaivas",
+      "minikirjat-k631-tahtitaivas"
+     ],
+     "titles": {
+      "minikirjat-k629-tahtitaivas": "Minikirja: Tähtitaivas",
+      "minikirjat-k631-tahtitaivas": "Lue ja juttele: Tähtitaivas"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.1.3",
+      "VASU.4.5.4.18"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-avaruus",
+     "pages": [
+      "kuvakortit-helppo-avaruus-k324-73"
+     ],
+     "titles": {
+      "kuvakortit-helppo-avaruus-k324-73": "Kuvakortit: avaruuden sanoja"
+     },
+     "standards": [
+      "VASU.2.7.4.1",
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.16"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:colour-by-number",
+     "id": "K:colour-by-number#teema-avaruus",
+     "pages": [
+      "varityslaskut-helppo-k393-46-nighttelescope"
+     ],
+     "titles": {
+      "varityslaskut-helppo-k393-46-nighttelescope": "Väritä numeroiden mukaan: kaukoputki"
+     },
+     "standards": [
+      "VASU.4.5.4.7",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:day-night",
+     "id": "K:day-night#teema-avaruus",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k208-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.13",
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.24"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:moon-watch",
+     "id": "K:moon-watch#teema-avaruus",
+     "pages": [
+      "aurinkokunta-helppo-k098-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.3",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-avaruus",
+     "pages": [
+      "jaljenna-kuvat-helppo-k424-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k424-3": "Jäljennä: avaruuden kieppejä"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-paasiainen",
+   "slug": "paasiainen-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "title": "Pääsiäinen ja kevään odotus",
+   "metaTitle": "Pääsiäinen päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Pääsiäisen teemaviikko varhaiskasvatukseen: 6 toimintaa rairuohosta, munien kuvioista, virpomisesta ja erilaisista tavoista viettää kevään juhlaa.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-paasiainen",
+     "pages": [
+      "minikirjat-k629-kukasoirairuohon",
+      "minikirjat-k631-kukasoirairuohon"
+     ],
+     "titles": {
+      "minikirjat-k629-kukasoirairuohon": "Minikirja: Kuka söi rairuohon?",
+      "minikirjat-k631-kukasoirairuohon": "Lue ja juttele: Kuka söi rairuohon?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.13",
+      "VASU.4.5.4.24"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:easter-egg-patterns",
+     "id": "P:easter-egg-patterns#teema-paasiainen",
+     "pages": [
+      "kuviojonot-helppo-k995-6",
+      "kuviojonot-k995"
+     ],
+     "titles": {
+      "kuviojonot-helppo-k995-6": "Munien kuviot (3 v)",
+      "kuviojonot-k995": "Munien kuviot (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.2.10"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:same-different-visual",
+     "id": "K:same-different-visual#teema-paasiainen",
+     "pages": [
+      "hahmottaminen-helppo-paasiainen-k044-3"
+     ],
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plant-needs",
+     "id": "K:plant-needs#teema-paasiainen",
+     "pages": [
+      "kasvin-osat-k376"
+     ],
+     "standards": [
+      "VASU.4.5.4.24",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:festivals-of-the-world",
+     "id": "K:festivals-of-the-world#teema-paasiainen",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k965-8"
+     ],
+     "standards": [
+      "VASU.4.5.3.6",
+      "VASU.4.5.3.5",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-paasiainen",
+     "pages": [
+      "jaljenna-kuvat-helppo-k421-2"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k421-2": "Jäljennä: pyöreä tipu ja muna"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kevat",
+   "slug": "kevat-ja-muuttolinnut-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Kevät ja muuttolinnut",
+   "metaTitle": "Kevät ja muuttolinnut: teema 3–5-vuotiaille",
+   "metaDescription": "Kevään teemaviikko päiväkotiin: 6 toimintaa palaavista linnuista, kevään ensimmäisistä merkeistä ja metsäretkestä. Ryhmä pitää omaa kevätpäiväkirjaa.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kevat",
+     "pages": [
+      "minikirjat-k629-yksipaaskynen",
+      "minikirjat-k631-yksipaaskynen"
+     ],
+     "titles": {
+      "minikirjat-k629-yksipaaskynen": "Minikirja: Yksi pääskynen",
+      "minikirjat-k631-yksipaaskynen": "Lue ja juttele: Yksi pääskynen"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-kevat",
+     "pages": [
+      "kuvakortit-helppo-kevat-k324-77"
+     ],
+     "titles": {
+      "kuvakortit-helppo-kevat-k324-77": "Kuvakortit: kevään sanoja"
+     },
+     "standards": [
+      "VASU.4.5.4.16",
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:ordinal-position",
+     "id": "K:ordinal-position#teema-kevat",
+     "pages": [
+      "jarjestysluvut-helppo-kevat-k320-40"
+     ],
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.9"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:birds-that-leave",
+     "id": "P:birds-that-leave#teema-kevat",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k158-6",
+      "luonnontieteen-lajittelu-k158"
+     ],
+     "titles": {
+      "luonnontieteen-lajittelu-helppo-k158-6": "Talitiainen jää, kurki lähtee (3 v)",
+      "luonnontieteen-lajittelu-k158": "Talitiainen jää, kurki lähtee (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.13",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#teema-kevat",
+     "pages": [
+      "bingo-helppo-k998-7",
+      "bingo-k998-2"
+     ],
+     "titles": {
+      "bingo-helppo-k998-7": "Metsäretki: katson, kuuntelen ja etsin (3 v)",
+      "bingo-k998-2": "Metsäretki: katson, kuuntelen ja etsin (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.1",
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-kevat",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-12"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-12": "Sokkelo: joutsen etsii pesänsä"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-luonto",
+   "slug": "luontoa-hoitamassa-ja-kierratys",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Luontoa hoitamassa",
+   "metaTitle": "Kierrätys ja luonnon hoito: teema 3–5-vuotiaille",
+   "metaDescription": "Kierrätyksen ja luonnon hoidon teemaviikko: 6 toimintaa lajittelusta, pullonpalautuksesta, mullasta ja korjaamisesta. Pienikin teko näkyy pihalla.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-luonto",
+     "pages": [
+      "minikirjat-k629-minnetamamenee",
+      "minikirjat-k631-minnetamamenee"
+     ],
+     "titles": {
+      "minikirjat-k629-minnetamamenee": "Minikirja: Minne tämä menee?",
+      "minikirjat-k631-minnetamamenee": "Lue ja juttele: Minne tämä menee?"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.21"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:recycling",
+     "id": "K:recycling#teema-luonto",
+     "pages": [
+      "lajittelu-helppo-k141-6",
+      "lajittelu-k141"
+     ],
+     "titles": {
+      "lajittelu-helppo-k141-6": "Pullot ja tölkit palautukseen (3 v)",
+      "lajittelu-k141": "Pullot ja tölkit palautukseen (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.25"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:recycling",
+     "id": "K:recycling#teema-luonto-mihin-tama-kuuluu",
+     "pages": [
+      "kierratys-helppo-k357-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.21"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:peel-to-soil",
+     "id": "P:peel-to-soil#teema-luonto",
+     "pages": [
+      "kuvasarjat-helppo-k151-6",
+      "kuvasarjat-k151"
+     ],
+     "titles": {
+      "kuvasarjat-helppo-k151-6": "Mitä mullassa tapahtuu? (3 v)",
+      "kuvasarjat-k151": "Mitä mullassa tapahtuu? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.21",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:repair-not-throw-away",
+     "id": "K:repair-not-throw-away#teema-luonto",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k976-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.20",
+      "VASU.4.5.2.16"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-luonto",
+     "pages": [
+      "jaljenna-kuvat-helppo-k428-4"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k428-4": "Jäljennä: luontohylly"
+     },
+     "standards": [
+      "VASU.4.5.2.12",
+      "VASU.4.5.4.19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-siemen",
+   "slug": "siemenesta-taimeksi-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Siemenestä taimeksi",
+   "metaTitle": "Siemenestä taimeksi: kevään teema 3–5-vuotiaille",
+   "metaDescription": "Kylvämisen teemaviikko päiväkotiin: 6 toimintaa siemenestä, mullasta ja taimen kasvusta. Lapset kylvävät, kastelevat ja pitävät omaa siemenpäiväkirjaa.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-siemen",
+     "pages": [
+      "minikirjat-k629-siemenjakukka",
+      "minikirjat-k631-siemenjakukka"
+     ],
+     "titles": {
+      "minikirjat-k629-siemenjakukka": "Minikirja: Siemen ja kukka",
+      "minikirjat-k631-siemenjakukka": "Lue ja juttele: Siemen ja kukka"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.24",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#teema-siemen",
+     "pages": [
+      "kuvasarjat-helppo-k381-11"
+     ],
+     "standards": [
+      "VASU.4.5.1.7",
+      "VASU.4.5.4.13"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#teema-siemen",
+     "pages": [
+      "mittaaminen-helppo-k885-7",
+      "mittaaminen-k885-2"
+     ],
+     "titles": {
+      "mittaaminen-helppo-k885-7": "Mihin mahtuu enemmän? (3 v)",
+      "mittaaminen-k885-2": "Mihin mahtuu enemmän? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:plant-needs",
+     "id": "K:plant-needs#teema-siemen",
+     "pages": [
+      "kasvin-osat-k376-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.24",
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:seed-journal",
+     "id": "K:seed-journal#teema-siemen",
+     "pages": [
+      "kasvin-osat-helppo-k702-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.2.7.1.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-siemen",
+     "pages": [
+      "jaljenna-kuvat-helppo-k425-4"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k425-4": "Jäljennä: kukkaruukku ikkunalla"
+     },
+     "standards": [
+      "VASU.4.5.2.11",
+      "VASU.4.5.2.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-vappu",
+   "slug": "vappu-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "April",
+   "title": "Vappu",
+   "metaTitle": "Vappu päiväkodissa: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Vapun teemaviikko varhaiskasvatukseen: 6 toimintaa naamioista, hassuista loruista, munkeista ja eri ammateista. Vappu on kevään ja työn juhla.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-vappu",
+     "pages": [
+      "minikirjat-k629-vappumunkit",
+      "minikirjat-k631-vappumunkit"
+     ],
+     "titles": {
+      "minikirjat-k629-vappumunkit": "Minikirja: Vappumunkit",
+      "minikirjat-k631-vappumunkit": "Lue ja juttele: Vappumunkit"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.1.8"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "K:finish-the-rhyme#teema-vappu",
+     "pages": [
+      "riimisanat-helppo-k187-8"
+     ],
+     "standards": [
+      "VASU.4.5.1.10",
+      "VASU.4.5.1.11"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:carnival-mask-mirror",
+     "id": "P:carnival-mask-mirror#teema-vappu",
+     "pages": [
+      "symmetria-helppo-k992-6",
+      "symmetria-k992"
+     ],
+     "titles": {
+      "symmetria-helppo-k992-6": "Naamion toinen puoli (3 v)",
+      "symmetria-k992": "Naamion toinen puoli (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.4.5.4.5",
+      "VASU.4.5.2.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:baking-steps",
+     "id": "P:baking-steps#teema-vappu",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k987-8",
+      "jarjestys-ja-elamankierto-k987-3"
+     ],
+     "titles": {
+      "jarjestys-ja-elamankierto-helppo-k987-8": "Leivomme yhdessä (3 v)",
+      "jarjestys-ja-elamankierto-k987-3": "Leivomme yhdessä (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.9",
+      "VASU.4.5.1.3",
+      "VASU.4.5.5.11"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#teema-vappu",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k213-3"
+     ],
+     "standards": [
+      "VASU.4.5.1.2",
+      "VASU.4.5.4.23",
+      "VASU.4.5.3.8"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-vappu",
+     "pages": [
+      "jaljenna-kuvat-k423-8"
+     ],
+     "titles": {
+      "jaljenna-kuvat-k423-8": "Jäljennä: juhlahatut"
+     },
+     "standards": [
+      "VASU.4.5.2.14",
+      "VASU.4.5.2.17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kukat",
+   "slug": "aitienpaiva-ja-kevaan-kukat",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Äitienpäivä ja kevään kukat",
+   "metaTitle": "Äitienpäivä ja kevään kukat: teema 3–5 v",
+   "metaDescription": "Äitienpäivän aikaan sopiva teema: 5 toimintaa kevätkukista, kukkaseppeleestä ja kiitoskortista. Lapsi valitsee itse, ketä hän haluaa ilahduttaa.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kukat",
+     "pages": [
+      "minikirjat-k629-voikukka",
+      "minikirjat-k631-voikukka"
+     ],
+     "titles": {
+      "minikirjat-k629-voikukka": "Minikirja: Voikukka",
+      "minikirjat-k631-voikukka": "Lue ja juttele: Voikukka"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.2.2",
+      "VASU.4.5.4.16"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:class-thank-you-note",
+     "id": "K:class-thank-you-note#teema-kukat",
+     "pages": [
+      "kuvasta-kirjoittaminen-helppo-k880-8"
+     ],
+     "standards": [
+      "VASU.4.5.1.16",
+      "VASU.2.7.2.2",
+      "VASU.4.5.3.12"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "P:flower-wreath-pattern#teema-kukat",
+     "pages": [
+      "kuviojonot-helppo-k147-6",
+      "kuviojonot-k147"
+     ],
+     "titles": {
+      "kuviojonot-helppo-k147-6": "Kukkaseppele: mitä puuttuu? (3 v)",
+      "kuviojonot-k147": "Kukkaseppele: mitä puuttuu? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kita-garden",
+     "id": "K:kita-garden#teema-kukat",
+     "pages": [
+      "jarjestys-ja-elamankierto-helppo-k972-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.14",
+      "VASU.2.7.6.1",
+      "VASU.2.7.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-kukat",
+     "pages": [
+      "kynaharjoitukset-helppo-kukat-k236-45"
+     ],
+     "titles": {
+      "kynaharjoitukset-helppo-kukat-k236-45": "Kynäpolut: perhosen polku kukalle"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-liikenne",
+   "slug": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Kulkuneuvot ja liikenne",
+   "metaTitle": "Kulkuneuvot ja liikenne: teema 3–5-vuotiaille",
+   "metaDescription": "Liikenteen teemaviikko päiväkotiin: 7 toimintaa kulkuneuvoista, liikennevaloista ja suojatiestä. Rata pihalla ja turvallinen kävelyretki kuuluvat viikkoon.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-liikenne",
+     "pages": [
+      "minikirjat-k629-raitiovaunulla",
+      "minikirjat-k631-raitiovaunulla"
+     ],
+     "titles": {
+      "minikirjat-k629-raitiovaunulla": "Minikirja: Raitiovaunulla",
+      "minikirjat-k631-raitiovaunulla": "Lue ja juttele: Raitiovaunulla"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.3.3",
+      "VASU.4.5.1.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-liikenne",
+     "pages": [
+      "kuvakortit-helppo-ajoneuvot-k324-91"
+     ],
+     "titles": {
+      "kuvakortit-helppo-ajoneuvot-k324-91": "Kuvakortit: kulkuneuvojen nimiä"
+     },
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.2.7.4.1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "K:heavy-light#teema-liikenne",
+     "pages": [
+      "mittaaminen-helppo-ajoneuvot-k038"
+     ],
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.4.5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:transport-flying",
+     "id": "K:transport-flying#teema-liikenne",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k210-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.2.7.4.1",
+      "VASU.4.5.4.23"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#teema-liikenne",
+     "pages": [
+      "liikenneturvallisuus-helppo-k369-7"
+     ],
+     "standards": [
+      "VASU.4.5.5.15",
+      "VASU.2.7.3.3",
+      "VASU.4.5.5.14"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:road-safety",
+     "id": "K:road-safety#teema-liikenne-mika-valo-palaa",
+     "pages": [
+      "liikenneturvallisuus-k373-2"
+     ],
+     "standards": [
+      "VASU.4.5.5.15",
+      "VASU.4.5.4.25"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "P:movement-course#teema-liikenne",
+     "pages": [
+      "kartat-ja-ilmansuunnat-helppo-k152-8",
+      "kartat-ja-ilmansuunnat-k152-3"
+     ],
+     "titles": {
+      "kartat-ja-ilmansuunnat-helppo-k152-8": "Suunnittele oma rata (3 v)",
+      "kartat-ja-ilmansuunnat-k152-3": "Suunnittele oma rata (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.3",
+      "VASU.4.5.5.15",
+      "VASU.4.5.5.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-elaimet",
+   "slug": "elaimet-kotona-ja-maatilalla",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Eläimet kotona ja maatilalla",
+   "metaTitle": "Kotieläimet ja maatila: teema 3–5-vuotiaille",
+   "metaDescription": "Lemmikkien ja maatilan eläinten teemaviikko: 7 toimintaa poikasista, hoitamisesta ja eläinten kodeista. Eläintä kohdellaan lempeästi ja luvalla.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-elaimet",
+     "pages": [
+      "minikirjat-k629-laskenlampaat",
+      "minikirjat-k631-laskenlampaat"
+     ],
+     "titles": {
+      "minikirjat-k629-laskenlampaat": "Minikirja: Lasken lampaat",
+      "minikirjat-k631-laskenlampaat": "Lue ja juttele: Lasken lampaat"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.1.5",
+      "VASU.4.5.4.7"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-elaimet",
+     "pages": [
+      "kuvakortit-helppo-lemmikit-k324-67"
+     ],
+     "titles": {
+      "kuvakortit-helppo-lemmikit-k324-67": "Kuvakortit: lemmikkien nimiä"
+     },
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#teema-elaimet",
+     "pages": [
+      "pisteesta-pisteeseen-helppo-k294-6"
+     ],
+     "standards": [
+      "VASU.4.5.4.8",
+      "VASU.4.5.4.7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:animal-babies",
+     "id": "K:animal-babies#teema-elaimet",
+     "pages": [
+      "luonnontieteen-yhdistaminen-helppo-k205-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.16"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:caring-for-animals",
+     "id": "K:caring-for-animals#teema-elaimet",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k971-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.19",
+      "VASU.4.5.4.21",
+      "VASU.4.5.3.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-elaimet",
+     "pages": [
+      "labyrinttitehtavat-helppo-k405-2"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k405-2": "Sokkelo: karitsa löytää heinät"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-elaimet-poikanen-loytaa-emon-luo",
+     "pages": [
+      "labyrinttitehtavat-helppo-k408-2"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k408-2": "Sokkelo: poikanen löytää emon luo"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-otokat",
+   "slug": "otokat-ja-perhoset-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "title": "Ötökät ja perhoset",
+   "metaTitle": "Ötökät ja perhoset: teema 3–5-vuotiaille",
+   "metaDescription": "Ötököiden teemaviikko varhaiskasvatukseen: 6 toimintaa leppäkertuista, perhosen kasvusta ja kiven alta löytyvistä. Pientä eläintä katsotaan hellästi.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-otokat",
+     "pages": [
+      "minikirjat-k629-perhonen",
+      "minikirjat-k631-perhonen"
+     ],
+     "titles": {
+      "minikirjat-k629-perhonen": "Minikirja: Perhonen",
+      "minikirjat-k631-perhonen": "Lue ja juttele: Perhonen"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.19",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-otokat",
+     "pages": [
+      "kuvakortit-helppo-hyonteiset-ja-otokat-k324-58"
+     ],
+     "titles": {
+      "kuvakortit-helppo-hyonteiset-ja-otokat-k324-58": "Kuvakortit: ötököiden nimiä"
+     },
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shadow-closure",
+     "id": "K:shadow-closure#teema-otokat",
+     "pages": [
+      "kuvaparit-helppo-hyonteiset-ja-otokat-k057-2"
+     ],
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:caterpillar-to-butterfly",
+     "id": "P:caterpillar-to-butterfly#teema-otokat",
+     "pages": [
+      "perhosen-ja-sammakon-kehitysvaiheet-helppo-k996-6",
+      "perhosen-ja-sammakon-kehitysvaiheet-k996"
+     ],
+     "titles": {
+      "perhosen-ja-sammakon-kehitysvaiheet-helppo-k996-6": "Toukasta perhoseksi (3 v)",
+      "perhosen-ja-sammakon-kehitysvaiheet-k996": "Toukasta perhoseksi (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.13",
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.17"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:garden-minibeasts",
+     "id": "K:garden-minibeasts#teema-otokat",
+     "pages": [
+      "luonnontieteen-lajittelu-helppo-k973-7"
+     ],
+     "standards": [
+      "VASU.4.5.4.17",
+      "VASU.4.5.4.18",
+      "VASU.4.5.4.19"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-otokat",
+     "pages": [
+      "labyrinttitehtavat-helppo-k406-3"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k406-3": "Sokkelo: leppäkerttu lentää kukalle"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-vesi",
+   "slug": "vesi-ja-jarvi-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Vesi ja järvi",
+   "metaTitle": "Vesi ja järvi: kesän teema 3–5-vuotiaille",
+   "metaDescription": "Veden teemaviikko päiväkotiin: 6 toimintaa kelluvista esineistä, järven eläimistä ja turvallisesta rannasta. Aikuinen on aina käden mitan päässä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-vesi",
+     "pages": [
+      "minikirjat-k629-jarvella",
+      "minikirjat-k631-jarvella"
+     ],
+     "titles": {
+      "minikirjat-k629-jarvella": "Minikirja: Järvellä",
+      "minikirjat-k631-jarvella": "Lue ja juttele: Järvellä"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.5.16",
+      "VASU.4.5.4.15"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "K:which-holds-more#teema-vesi",
+     "pages": [
+      "mittaaminen-helppo-k885-8",
+      "mittaaminen-k885-3"
+     ],
+     "titles": {
+      "mittaaminen-helppo-k885-8": "Mihin mahtuu enemmän? (3 v)",
+      "mittaaminen-k885-3": "Mihin mahtuu enemmän? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.9",
+      "VASU.4.5.4.24"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:safe-at-the-water",
+     "id": "P:safe-at-the-water#teema-vesi",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-helppo-k159-6",
+      "hygienia-ja-terveelliset-tavat-k159"
+     ],
+     "titles": {
+      "hygienia-ja-terveelliset-tavat-helppo-k159-6": "Jäälle ja laiturille vain aikuisen kanssa (3 v)",
+      "hygienia-ja-terveelliset-tavat-k159": "Jäälle ja laiturille vain aikuisen kanssa (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.14",
+      "VASU.4.5.5.16",
+      "VASU.2.7.3.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "K:sink-float#teema-vesi",
+     "pages": [
+      "kelluminen-ja-uppoaminen-k384"
+     ],
+     "standards": [
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.24",
+      "VASU.4.5.1.7"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:mazes",
+     "id": "K:mazes#teema-vesi",
+     "pages": [
+      "labyrinttitehtavat-helppo-k407-3"
+     ],
+     "titles": {
+      "labyrinttitehtavat-helppo-k407-3": "Sokkelo: purjevene löytää saaren"
+     },
+     "standards": [
+      "VASU.4.5.4.10",
+      "VASU.2.7.1.6"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-vesi",
+     "pages": [
+      "jaljenna-kuvat-helppo-k427-3"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k427-3": "Jäljennä: järven kalat"
+     },
+     "standards": [
+      "VASU.4.5.2.10",
+      "VASU.4.5.4.7",
+      "VASU.4.5.5.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-juhannus",
+   "slug": "kesa-ja-juhannus-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "June",
+   "title": "Kesä ja juhannus",
+   "metaTitle": "Kesä ja juhannus: teemaviikko 3–5-vuotiaille",
+   "metaDescription": "Juhannuksen teemaviikko varhaiskasvatukseen: 6 toimintaa valoisasta yöstä, kukkaseppeleestä, kokosta ja kesäretkestä. Lapset etsivät kesän merkkejä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-juhannus",
+     "pages": [
+      "minikirjat-k629-yoilmanpimeaa",
+      "minikirjat-k631-yoilmanpimeaa"
+     ],
+     "titles": {
+      "minikirjat-k629-yoilmanpimeaa": "Minikirja: Yö ilman pimeää",
+      "minikirjat-k631-yoilmanpimeaa": "Lue ja juttele: Yö ilman pimeää"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.4.5.4.13",
+      "VASU.2.7.2.6"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#teema-juhannus",
+     "pages": [
+      "kuvakortit-helppo-kesa-k324-78"
+     ],
+     "titles": {
+      "kuvakortit-helppo-kesa-k324-78": "Kuvakortit: kesän sanoja"
+     },
+     "standards": [
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.16"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:flower-wreath-pattern",
+     "id": "P:flower-wreath-pattern#teema-juhannus",
+     "pages": [
+      "kuviojonot-helppo-k147-7",
+      "kuviojonot-k147-2"
+     ],
+     "titles": {
+      "kuviojonot-helppo-k147-7": "Kukkaseppele: mitä puuttuu? (3 v)",
+      "kuviojonot-k147-2": "Kukkaseppele: mitä puuttuu? (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.5",
+      "VASU.2.7.2.6",
+      "VASU.4.5.4.4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:bonfire-distance",
+     "id": "P:bonfire-distance#teema-juhannus",
+     "pages": [
+      "hygienia-ja-terveelliset-tavat-helppo-k146-6",
+      "hygienia-ja-terveelliset-tavat-k146"
+     ],
+     "titles": {
+      "hygienia-ja-terveelliset-tavat-helppo-k146-6": "Juhannuskokko: köyden ulkopuolella (3 v)",
+      "hygienia-ja-terveelliset-tavat-k146": "Juhannuskokko: köyden ulkopuolella (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.5.16",
+      "VASU.2.7.3.3",
+      "VASU.4.5.5.14"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:forest-bingo",
+     "id": "P:forest-bingo#teema-juhannus",
+     "pages": [
+      "bingo-helppo-k998-8",
+      "bingo-k998-3"
+     ],
+     "titles": {
+      "bingo-helppo-k998-8": "Metsäretki: katson, kuuntelen ja etsin (3 v)",
+      "bingo-k998-3": "Metsäretki: katson, kuuntelen ja etsin (4 v)"
+     },
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.1",
+      "VASU.4.5.4.20"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-juhannus",
+     "pages": [
+      "jaljenna-kuvat-k425"
+     ],
+     "titles": {
+      "jaljenna-kuvat-k425": "Jäljennä: eväsretki viltillä"
+     },
+     "standards": [
+      "VASU.4.5.2.11",
+      "VASU.4.5.5.3",
+      "VASU.4.5.5.9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fip-kesa",
+   "slug": "kesapaivystys-varhaiskasvatus",
+   "status": "live",
+   "grade": "P",
+   "subject": "theme",
+   "month": "July",
+   "title": "Kesäpäivystys",
+   "metaTitle": "Kesäpäivystys päiväkodissa: teema 3–5-vuotiaille",
+   "metaDescription": "Kesäpäivystyksen viikko varhaiskasvatukseen: 6 toimintaa uusiin kavereihin tutustumiseen, pihaleikkeihin ja aistiretkeen. Toimii sekaryhmässä.",
+   "weeks": 1,
+   "lessons": [
+    {
+     "strand": "literacy",
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#teema-kesa",
+     "pages": [
+      "minikirjat-k629-pieniteltta",
+      "minikirjat-k631-pieniteltta"
+     ],
+     "titles": {
+      "minikirjat-k629-pieniteltta": "Minikirja: Pieni teltta",
+      "minikirjat-k631-pieniteltta": "Lue ja juttele: Pieni teltta"
+     },
+     "standards": [
+      "VASU.4.5.1.12",
+      "VASU.2.7.2.1",
+      "VASU.2.7.2.4"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:greet-ask-and-tell",
+     "id": "K:greet-ask-and-tell#teema-kesa",
+     "pages": [
+      "mina-itse-helppo-k922-8"
+     ],
+     "standards": [
+      "VASU.4.5.1.2",
+      "VASU.4.5.1.4",
+      "VASU.2.7.2.3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#teema-kesa",
+     "pages": [
+      "hahmottaminen-helppo-k768-7",
+      "hahmottaminen-k768-2"
+     ],
+     "titles": {
+      "hahmottaminen-helppo-k768-7": "Mikä katosi? Muistileikki (3 v)",
+      "hahmottaminen-k768-2": "Mikä katosi? Muistileikki (4 v)"
+     },
+     "standards": [
+      "VASU.2.7.1.6",
+      "VASU.4.5.4.6"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:five-senses",
+     "id": "K:five-senses#teema-kesa",
+     "pages": [
+      "viisi-aistia-helppo-k355-8"
+     ],
+     "standards": [
+      "VASU.4.5.4.15",
+      "VASU.2.7.1.2",
+      "VASU.4.5.4.1"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "K:invent-a-game#teema-kesa",
+     "pages": [
+      "lue-ja-tee-helppo-k100-7"
+     ],
+     "standards": [
+      "VASU.4.5.5.1",
+      "VASU.4.5.5.4",
+      "VASU.2.7.6.2"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#teema-kesa",
+     "pages": [
+      "jaljenna-kuvat-helppo-k431-2"
+     ],
+     "titles": {
+      "jaljenna-kuvat-helppo-k431-2": "Jäljennä: terveisiä jäätelöpäivältä"
+     },
+     "standards": [
+      "VASU.4.5.1.16",
+      "VASU.4.5.2.11"
+     ]
+    }
+   ]
   }
  ],
  "plans": [
@@ -8860,6 +13068,57 @@
      "week": 38,
      "what": "spare"
     }
+   ]
+  },
+  {
+   "id": "plan-p-theme",
+   "slug": "vuosisuunnitelma-teemat-varhaiskasvatus-3-5-v",
+   "grade": "P",
+   "subject": "theme",
+   "title": "Teemavuosi varhaiskasvatuksessa",
+   "metaTitle": "Varhaiskasvatuksen vuosisuunnitelma: {units} teemaa viikoittain",
+   "metaDescription": "{units} valmista teemaa päiväkotiin 3–5-vuotiaille, elokuusta heinäkuuhun: leikkiä, loruja, ulkoilua ja tutkimista viikko viikolta, tulostettavat arkit mukana.",
+   "units": [
+    "fip-aloitus",
+    "fip-mina",
+    "fip-kaverit",
+    "fip-sato",
+    "fip-syysmetsa",
+    "fip-kielet",
+    "fip-ruoka",
+    "fip-sadut",
+    "fip-sade",
+    "fip-rakennus",
+    "fip-koti",
+    "fip-pimeys",
+    "fip-oikeudet",
+    "fip-palo",
+    "fip-itsenaisyys",
+    "fip-adventti",
+    "fip-juhlat",
+    "fip-talvi",
+    "fip-karhu",
+    "fip-linnut",
+    "fip-hiihto",
+    "fip-viestit",
+    "fip-laskiainen",
+    "fip-kalevala",
+    "fip-musiikki",
+    "fip-keho",
+    "fip-tunteet",
+    "fip-avaruus",
+    "fip-paasiainen",
+    "fip-kevat",
+    "fip-luonto",
+    "fip-siemen",
+    "fip-vappu",
+    "fip-kukat",
+    "fip-liikenne",
+    "fip-elaimet",
+    "fip-otokat",
+    "fip-vesi",
+    "fip-juhannus",
+    "fip-kesa"
    ]
   }
  ],

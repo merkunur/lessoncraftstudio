@@ -46,13 +46,18 @@
     },
     {
      "id": "VASU.4.5.4.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.18",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -293,10 +298,20 @@
      "id": "ESI.4.3.4.19",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:pour-and-compare": {
    "rows": [
@@ -421,6 +436,16 @@
      "id": "ESI.4.3.4.13",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -483,6 +508,11 @@
      "id": "ESI.4.3.4.12",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.12",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -503,6 +533,26 @@
      "id": "ESI.4.3.4.14",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -734,7 +784,12 @@
     },
     {
      "id": "VASU.4.5.4.7",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.6",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -789,12 +844,22 @@
     },
     {
      "id": "VASU.4.5.4.4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:income-or-gift": {
    "none": "not yet read against this curriculum",
@@ -899,7 +964,12 @@
     },
     {
      "id": "VASU.4.5.4.8",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.7",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -1009,13 +1079,18 @@
     },
     {
      "id": "VASU.4.5.4.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.16",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.9",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -1266,7 +1341,7 @@
     },
     {
      "id": "VASU.4.5.4.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -1747,6 +1822,11 @@
      "id": "ESI.4.3.4.12",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -1768,10 +1848,15 @@
      "id": "ESI.4.3.4.12",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:kitchen-lab": {
    "rows": [
@@ -1794,10 +1879,30 @@
      "id": "ESI.4.3.4.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:nature-pattern-mat": {
    "rows": [
@@ -1814,6 +1919,11 @@
     {
      "id": "VASU.4.5.4.1",
      "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.4",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -1836,6 +1946,21 @@
      "id": "ESI.4.3.4.17",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -1852,10 +1977,15 @@
      "id": "ESI.4.3.4.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:advent-wreath-count": {
    "rows": [
@@ -1868,10 +1998,20 @@
      "id": "ESI.4.3.4.13",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:lucia-procession-count": {
    "rows": [
@@ -1884,6 +2024,11 @@
      "id": "ESI.4.3.4.12",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.9",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -1905,6 +2050,16 @@
      "id": "ESI.4.3.4.13",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.17",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -1926,6 +2081,11 @@
      "id": "ESI.4.3.4.13",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -1942,10 +2102,15 @@
      "id": "ESI.4.3.4.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.3.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:carnival-mask-mirror": {
    "rows": [
@@ -1958,10 +2123,20 @@
      "id": "ESI.4.3.4.15",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.11",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:easter-egg-patterns": {
    "rows": [
@@ -1974,10 +2149,15 @@
      "id": "ESI.4.3.4.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.2.10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:flower-wreath-pattern": {
    "rows": [
@@ -1990,6 +2170,16 @@
      "id": "ESI.4.3.4.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -5069,7 +5259,87 @@
     },
     {
      "id": "VASU.4.5.1.16",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.17",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.9",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -5099,7 +5369,7 @@
     },
     {
      "id": "VASU.2.7.2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -5116,6 +5386,16 @@
      "id": "ESI.4.3.2.11",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.10",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -5244,6 +5524,16 @@
      "id": "ESI.2.5.4.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -5448,6 +5738,11 @@
      "id": "ESI.4.3.2.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -5519,6 +5814,11 @@
      "id": "ESI.4.3.2.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.15",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -5778,6 +6078,16 @@
      "id": "ESI.4.3.2.9",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.14",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6149,6 +6459,11 @@
      "id": "ESI.4.3.1.16",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6214,7 +6529,7 @@
     },
     {
      "id": "VASU.4.5.1.7",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -6226,6 +6541,11 @@
      "id": "ESI.4.3.2.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -6305,7 +6625,7 @@
     },
     {
      "id": "VASU.4.5.2.18",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -6316,6 +6636,16 @@
     {
      "id": "VASU.4.5.1.17",
      "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.19",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.8",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -6338,10 +6668,20 @@
      "id": "ESI.4.3.2.12",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.12",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:problem-and-solution": {
    "rows": [
@@ -6578,6 +6918,11 @@
      "id": "ESI.4.3.2.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.1.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6644,6 +6989,16 @@
      "id": "ESI.4.3.3.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6827,6 +7182,16 @@
      "id": "ESI.4.3.3.10",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6884,6 +7249,26 @@
      "id": "ESI.4.3.2.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.8",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6910,6 +7295,16 @@
      "id": "ESI.4.3.2.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -6929,12 +7324,17 @@
     },
     {
      "id": "VASU.4.5.1.4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.2",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:news-of-the-week": {
    "rows": [
@@ -6960,6 +7360,11 @@
     },
     {
      "id": "VASU.4.5.1.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.17",
      "rel": "teaches",
      "grade": "P"
     }
@@ -7024,12 +7429,17 @@
     },
     {
      "id": "VASU.4.5.1.9",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.3",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:describe-and-say-more": {
    "rows": [
@@ -7351,6 +7761,11 @@
      "id": "ESI.4.3.2.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.4.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -7481,6 +7896,16 @@
      "id": "ESI.4.3.2.16",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -7606,6 +8031,41 @@
      "id": "ESI.4.3.2.12",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.17",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.26",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.16",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -7766,6 +8226,276 @@
      "id": "ESI.4.3.2.7",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.17",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.17",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.4.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.10",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.20",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.21",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.7",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.7",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -8230,6 +8960,11 @@
      "id": "ESI.2.5.5.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.15",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -8291,6 +9026,11 @@
      "id": "ESI.4.3.3.10",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.16",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -8362,7 +9102,7 @@
     },
     {
      "id": "VASU.2.7.2.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -8374,6 +9114,26 @@
      "id": "ESI.2.5.4.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.17",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.12",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -8484,7 +9244,12 @@
     },
     {
      "id": "VASU.4.5.5.4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.2",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -14913,6 +15678,16 @@
      "id": "VASU.4.5.5.9",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15019,6 +15794,16 @@
      "id": "ESI.4.3.4.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15105,7 +15890,7 @@
     },
     {
      "id": "VASU.4.5.5.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -15116,6 +15901,21 @@
     {
      "id": "VASU.4.5.5.12",
      "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.4.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.7",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -15197,6 +15997,11 @@
      "id": "ESI.4.3.5.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15338,6 +16143,11 @@
      "id": "ESI.4.3.4.21",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.3.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15404,6 +16214,21 @@
      "id": "ESI.4.3.4.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.16",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.4.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15530,7 +16355,7 @@
     },
     {
      "id": "VASU.4.5.4.19",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -15542,6 +16367,16 @@
      "id": "ESI.4.3.4.25",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15572,6 +16407,11 @@
      "id": "ESI.4.3.4.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.1.7",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15608,6 +16448,21 @@
      "id": "ESI.2.5.6.1",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15681,6 +16536,11 @@
      "id": "ESI.4.3.4.24",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.8",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -15714,13 +16574,23 @@
     },
     {
      "id": "VASU.4.5.4.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.25",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15761,13 +16631,23 @@
     },
     {
      "id": "VASU.4.5.4.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.25",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15787,13 +16667,18 @@
     },
     {
      "id": "VASU.4.5.4.15",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.24",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15846,6 +16731,16 @@
      "id": "ESI.4.3.5.23",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.21",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15877,6 +16772,16 @@
      "id": "ESI.4.3.4.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.18",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -15990,6 +16895,16 @@
      "id": "ESI.4.3.4.20",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -16076,6 +16991,16 @@
      "id": "ESI.4.3.4.24",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -16111,6 +17036,16 @@
      "id": "ESI.4.3.4.24",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.22",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -16180,7 +17115,7 @@
     },
     {
      "id": "VASU.4.5.2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -16200,6 +17135,11 @@
     },
     {
      "id": "VASU.4.5.4.23",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.15",
      "rel": "teaches",
      "grade": "P"
     }
@@ -16420,6 +17360,11 @@
      "id": "ESI.4.3.4.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -16466,10 +17411,15 @@
      "id": "ESI.2.5.1.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.24",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:compare-ramps": {
    "rows": [
@@ -16635,7 +17585,7 @@
     },
     {
      "id": "VASU.4.5.4.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -16763,6 +17713,16 @@
      "id": "ESI.4.3.4.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.22",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -16837,6 +17797,11 @@
     },
     {
      "id": "VASU.4.5.4.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.1.5",
      "rel": "teaches",
      "grade": "P"
     }
@@ -16930,6 +17895,11 @@
      "id": "ESI.4.3.4.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.7",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -17063,6 +18033,21 @@
      "id": "ESI.4.3.4.28",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.25",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.21",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -17088,6 +18073,11 @@
      "id": "ESI.4.3.4.27",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -17155,6 +18145,31 @@
      "id": "ESI.4.3.5.2",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.11",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17181,6 +18196,16 @@
      "id": "ESI.4.3.4.25",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.18",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17202,10 +18227,20 @@
      "id": "VASU.4.5.5.2",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "P:fire-brigade-kit": {
    "rows": [
@@ -17223,6 +18258,21 @@
      "id": "ESI.4.3.5.23",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.26",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.23",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17242,13 +18292,18 @@
     },
     {
      "id": "VASU.4.5.4.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.4.3.4.21",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17275,6 +18330,16 @@
      "id": "ESI.4.3.4.25",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -17306,6 +18371,16 @@
      "id": "ESI.4.3.4.24",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.15",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.20",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -21397,6 +22472,16 @@
      "id": "ESI.4.3.3.11",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.9",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -21538,7 +22623,7 @@
     },
     {
      "id": "VASU.4.5.3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -21550,6 +22635,21 @@
      "id": "ESI.4.3.3.17",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.2.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -21821,6 +22921,16 @@
      "id": "ESI.4.3.5.18",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -21897,6 +23007,21 @@
      "id": "ESI.4.3.3.11",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.21",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -22015,6 +23140,16 @@
      "id": "ESI.4.3.3.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -22069,6 +23204,11 @@
     },
     {
      "id": "VASU.2.7.1.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.24",
      "rel": "teaches",
      "grade": "P"
     }
@@ -22199,6 +23339,16 @@
      "id": "ESI.4.3.4.9",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.23",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -22328,7 +23478,17 @@
     },
     {
      "id": "VASU.4.5.3.8",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.23",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -22494,6 +23654,11 @@
      "id": "ESI.4.3.4.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.2.16",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -22507,7 +23672,7 @@
    "rows": [
     {
      "id": "VASU.2.7.2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -22519,6 +23684,16 @@
      "id": "ESI.4.3.3.4",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.9",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -22608,6 +23783,21 @@
      "id": "ESI.4.3.5.21",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -26460,6 +27650,16 @@
      "id": "ESI.4.3.5.25",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.25",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -26563,6 +27763,11 @@
      "id": "ESI.4.3.5.23",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -26598,6 +27803,11 @@
      "id": "ESI.4.3.5.16",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.13",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -26757,6 +27967,11 @@
      "id": "ESI.4.3.5.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -26775,7 +27990,22 @@
     },
     {
      "id": "VASU.4.5.5.1",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.3.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.15",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -26818,6 +28048,11 @@
      "id": "ESI.2.5.6.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.16",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -26948,6 +28183,11 @@
      "id": "ESI.4.3.5.22",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.3.1",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -27010,6 +28250,16 @@
      "id": "ESI.4.3.5.23",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.19",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -27030,6 +28280,16 @@
      "id": "ESI.4.3.5.22",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.3.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.14",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -27128,6 +28388,16 @@
      "id": "ESI.2.5.3.3",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.13",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.3.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -27226,6 +28496,16 @@
      "id": "ESI.2.5.1.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.2.7.6.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -27278,6 +28558,16 @@
      "id": "ESI.4.3.5.21",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.3.1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.16",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -27369,13 +28659,18 @@
     },
     {
      "id": "VASU.2.7.5.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
      "id": "ESI.2.5.3.6",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.5.2",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -27474,6 +28769,11 @@
      "id": "ESI.2.5.2.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.5.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -29382,7 +30682,7 @@
     },
     {
      "id": "VASU.4.5.2.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P"
     },
     {
@@ -29404,6 +30704,11 @@
      "id": "ESI.4.3.1.18",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.2.20",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -29540,6 +30845,16 @@
      "id": "ESI.4.3.2.5",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.2.12",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.12",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -29565,10 +30880,15 @@
      "id": "ESI.4.3.1.12",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.3.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "1:how-to-draw": {
    "rows": [
@@ -29721,6 +31041,11 @@
      "id": "VASU.2.7.1.6",
      "rel": "prepares",
      "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.9",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -29735,6 +31060,11 @@
     {
      "id": "VASU.2.7.4.2",
      "rel": "prepares",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.2.12",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
@@ -29777,6 +31107,21 @@
      "id": "ESI.4.3.4.11",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.1.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.5.5",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored",
@@ -29798,6 +31143,11 @@
      "id": "ESI.4.3.4.15",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.1.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -29823,6 +31173,11 @@
      "id": "ESI.4.3.4.9",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.4.3",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -29841,12 +31196,17 @@
     },
     {
      "id": "VASU.2.7.1.6",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.6",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:matrix-logic": {
    "rows": [
@@ -29892,12 +31252,22 @@
     },
     {
      "id": "VASU.2.7.4.2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.6",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.4.23",
+     "rel": "teaches",
      "grade": "P"
     }
    ],
    "by": "authored",
-   "noneSchool": "not yet read against this curriculum"
+   "noneSchool": "its goals stand in a document of this registry (preschool, religion or civic education) that is mapped in a file of its own; no other goal asks for it"
   },
   "K:grid-copy": {
    "rows": [
@@ -30366,6 +31736,16 @@
      "id": "ESI.2.5.4.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.4.5.1.8",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "VASU.4.5.1.6",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"
@@ -30406,6 +31786,11 @@
      "id": "ESI.4.3.5.18",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "VASU.2.7.2.4",
+     "rel": "teaches",
+     "grade": "P"
     }
    ],
    "by": "authored"

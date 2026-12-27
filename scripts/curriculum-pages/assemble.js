@@ -155,7 +155,7 @@ function assemble(loc, opts = {}) {
     const grades = (d.grades || [d.grade]).map(String);
     // (no, 2026-12-22) `notGoals`: { id: why }: lines of the registry that are no goal of the document (a sentence of its introduction)
     for (const k of Object.keys(d.notGoals || {})) if (!R.byId.has(k) || !d.notGoals[k]) bad(where + ': notGoals names ' + k + ', which is not in the registry, or gives no reason');
-    const nodes = R.fw.nodes.filter((n) => n.f === d.framework && grades.includes(String(n.grade)) && !(d.notGoals || {})[n.id]);
+    const nodes = R.fw.nodes.filter((n) => (n.f === d.framework || (d.frameworks || []).includes(n.f)) && grades.includes(String(n.grade)) && !(d.notGoals || {})[n.id]);   // (fi-units-themes-a) `frameworks`: the further parts of the same document (Vasu: arts, movement)
     const up = (n) => (n.parent ? R.byId.get(n.parent) : null);
     const headOf = (n) => { for (let x = up(n), g = 0; x && g < 12; x = up(x), g++) if (HEADINGS.has(x.kind)) return x; return null; };
     const topOf = (n) => { let t = n; for (let g = 0; up(t) && g < 12; g++) t = up(t); return t; };
@@ -219,7 +219,7 @@ function assemble(loc, opts = {}) {
           const p = points.get(r.point);
           if (!p) { bad(where + ': ' + n.id + ' names the point ' + r.point + ', which the graph does not have'); continue; }
           // (nl, 2026-12-22) `unitGrades`: only the lessons of these school years stand on the page (a page for groep 1-2 shows no lesson of groep 4)
-          const ls = (lessonsOf.get(r.point) || []).filter((l) => !d.unitGrades || d.unitGrades.includes(String(l.unitGrade))).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id)).filter((l) => { const k = partKey(part.node.id) + '|' + l.unit + '#' + l.n; if (omitted.has(k)) usedOmits.add(k); return !omitted.has(k); });
+          const ls = ((d.themes ? themeLessonsOf : lessonsOf).get(r.point) || []).filter((l) => !d.unitGrades || d.unitGrades.includes(String(l.unitGrade))).filter((l) => !l.own || d.registry !== loc || l.own.includes(n.id)).filter((l) => { const k = partKey(part.node.id) + '|' + l.unit + '#' + l.n; if (omitted.has(k)) usedOmits.add(k); return !omitted.has(k); });
           const into = r.rel === 'teaches' ? found.teaches : found.near;
           for (const l of ls) into.set(l.unit + '#' + l.n, { unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title });
           if (r.rel !== 'teaches' && ls.length && !nearRel) nearRel = r.rel;

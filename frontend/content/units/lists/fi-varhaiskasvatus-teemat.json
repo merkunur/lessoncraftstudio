@@ -30,14 +30,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-aloitus",
-     "title": "Ensimmäinen päivä päiväkodissa",
-     "goal": "Lapsi kuuntelee lyhyen tarinan ja vertaa sitä omaan aamuunsa.",
-     "activity": "Aikuinen lukee kirjan kahteen kertaan. Toisella kerralla lapset näyttävät kuvista, mikä on samanlaista kuin meillä.",
+     "title": "Missä kaikki ovat?",
+     "goal": "Luemme pienen tarinan päiväkodin pihasta ja annamme jokaiselle aikaa etsiä siitä jotakin tuttua.",
+     "activity": "Luetaan kirja ja käydään katsomassa, missä meidän palikat ovat.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-missakaikkiovat",
+      "minikirjat-k631-missakaikkiovat"
+     ],
+     "titles": {
+      "minikirjat-k629-missakaikkiovat": "Minikirja: Missä kaikki ovat?",
+      "minikirjat-k631-missakaikkiovat": "Lue ja juttele: Missä kaikki ovat?"
+     },
      "lines": [
       "VASU.4.5.1.17",
       "VASU.4.5.1.12",
@@ -49,12 +56,11 @@
      "point": "K:greet-ask-and-tell",
      "id": "teema-aloitus",
      "title": "Hei, mikä sinun nimesi on?",
-     "goal": "Lapsi tervehtii ja kertoo tai näyttää nimensä.",
-     "activity": "Harjoitellaan ensin nukeilla. Tervehtiä voi puhumalla, vilkuttamalla, viittoen tai omalla kielellä.",
+     "goal": "Tervehdimme jokaista lasta hänen omalla tavallaan: sanoin, vilkuttaen, viittoen tai omalla kielellä.",
+     "activity": "Pallo vierii piirissä, ja nimet kuuluvat yksi kerrallaan.",
      "types": [
       "K-922"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -71,12 +77,11 @@
      "point": "P:how-many-are-we",
      "id": "teema-aloitus",
      "title": "Montako meitä on tänään?",
-     "goal": "Lapsi laskee aikuisen kanssa ryhmän lapset ja näyttää määrän esineillä.",
-     "activity": "Jokainen laittaa koriin yhden palikan. Palikat lasketaan yhdessä, ja lopuksi mietitään, kuka on tänään poissa.",
+     "goal": "Laskemme joka aamu yhdessä, keitä on paikalla, ja muistamme myös ne, jotka ovat poissa.",
+     "activity": "Ulkona: aikuinen laskee joukon ääneen, kun lähdetään ja kun palataan.",
      "types": [
       "K-157"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -97,12 +102,11 @@
      "point": "P:my-coat-hook",
      "id": "teema-aloitus",
      "title": "Oma naulakko, oma kuva",
-     "goal": "Lapsi löytää oman paikkansa ja tietää, mihin omat tavarat laitetaan.",
-     "activity": "Lapsi valitsee naulakkoonsa kuvan ja piirtää sen myös sivulle. Leikitään, että karhunukke etsii omaa koukkuaan.",
+     "goal": "Autamme jokaista löytämään oman paikkansa ja olemme lähellä, kun omia tavaroita etsitään.",
+     "activity": "Karhunukke etsii koukkuaan. Autetaan sitä.",
      "types": [
       "K-149"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -123,8 +127,8 @@
      "point": "K:hygiene-habits",
      "id": "teema-aloitus",
      "title": "Kädenpesu viidessä vaiheessa",
-     "goal": "Lapsi pesee kädet vaihe vaiheelta aikuisen vieressä.",
-     "activity": "Pestään ensin oikeasti hanalla. Sivun kuvat katsotaan sen jälkeen: lapsi näyttää, mikä tapahtuu seuraavaksi, ja aikuinen kirjoittaa numerot.",
+     "goal": "Pesemme kädet lasten vieressä rauhassa ja näytämme jokaisen vaiheen omilla käsillämme.",
+     "activity": "Pestään nuken kädet vadissa. Aikuinen on vieressä ja tyhjentää vadin heti.",
      "types": [
       "K-382"
      ],
@@ -141,8 +145,8 @@
      "point": "K:mazes",
      "id": "teema-aloitus",
      "title": "Tie keinulle",
-     "goal": "Lapsi seuraa reittiä sormella ja sitten kynällä.",
-     "activity": "Kuljetaan reitti ensin pihalla ovelta keinulle. Sivulla sormi kulkee edellä ja kynä vasta sen jälkeen.",
+     "goal": "Annamme lapsen kulkea tutun matkan ensin omin jaloin ja vasta sitten sormella tai kynällä.",
+     "activity": "Kuljetaan päiväkodin läpi: eteisessä hiipien, salissa tömistellen.",
      "types": [
       "K-406"
      ],
@@ -178,7 +182,7 @@
     "ulkoilu": "Piirretään hiekkaan tai asfalttiin omia ääriviivoja katuliidulla ja lisätään kivillä silmät ja suu.",
     "leikki": "Valokuvaamo: tuoli, tausta ja pahvinen kamera. Kuvattavalta kysytään aina ensin lupa.",
     "kadet": "Omakuva: kasvot maalataan peilin edessä, ja ihon sävy sekoitetaan itse useasta väristä.",
-    "tutkiminen": "Kenen kengänjälki on pisin? Asetetaan kengät jonoon lyhimmästä pisimpään.",
+    "tutkiminen": "Kenen jäljet lattialla ovat? Painetaan kengänpohja hiekkaan ja etsitään, mikä jälki sopii mihinkin kenkään.",
     "kirja": "Kuvakirja lapsista, jotka näyttävät erilaisilta ja pitävät eri asioista mutta leikkivät samassa pihassa.",
     "havainnoi": "Mistä lapsi kertoo mielellään? Kirjataan lapsen omia sanoja muistiin seinälle ja kasvun kansioon.",
     "turva": "Kenenkään ulkonäköä, kokoa tai puhetapaa ei vertailla paremmuuden mukaan."
@@ -188,14 +192,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-mina",
-     "title": "Tällainen minä olen",
-     "goal": "Lapsi tunnistaa kirjan lapsissa jotain samaa kuin itsessään.",
-     "activity": "Kirjassa jokainen aukeama kertoo yhdestä lapsesta. Lukemisen jälkeen lapset jatkavat lausetta: ”Minä pidän…”",
+     "title": "Silmä, suu ja minä",
+     "goal": "Luemme kirjan kasvoista ja annamme jokaisen katsoa peilistä, millainen on juuri nyt.",
+     "activity": "Peili kiertää. Millaisen ilmeen sinä teet?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-silmasuujamina",
+      "minikirjat-k631-silmasuujamina"
+     ],
+     "titles": {
+      "minikirjat-k629-silmasuujamina": "Minikirja: Silmä, suu ja minä",
+      "minikirjat-k631-silmasuujamina": "Lue ja juttele: Silmä, suu ja minä"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.3.12",
@@ -207,8 +218,8 @@
      "point": "K:all-about-me-personal",
      "id": "teema-mina",
      "title": "Minun lempiasiani",
-     "goal": "Lapsi kertoo piirtäen, mistä hän pitää.",
-     "activity": "Lapsi piirtää ja aikuinen kirjoittaa lapsen sanat kuvan viereen. Perheen paikalle saa piirtää juuri ne, jotka lapsi itse valitsee.",
+     "goal": "Kysymme lapselta, mistä hän pitää, ja kirjoitamme hänen sanansa muistiin juuri niin kuin hän ne sanoo.",
+     "activity": "Valitse korista tavara, josta pidät. Mitä sillä tehdään?",
      "types": [
       "K-323"
      ],
@@ -226,12 +237,11 @@
      "point": "K:write-my-name",
      "id": "teema-mina",
      "title": "Minun nimeni: taputa ja merkitse",
-     "goal": "Lapsi huomaa nimensä rytmin ja sen ensimmäisen kirjaimen.",
-     "activity": "Taputetaan jokaisen nimi tavuittain. Lapsi piirtää pisteen joka taputuksesta ja etsii sitten oman nimikorttinsa.",
+     "goal": "Leikimme nimillä: taputamme, venytämme ja kuiskaamme niitä ja kirjoitamme lapsen nimen hänen nähtensä.",
+     "activity": "Taputetaan nimiä: kuinka monta taputusta sinun nimessäsi on?",
      "types": [
       "K-736"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -247,12 +257,11 @@
      "point": "K:move-and-count",
      "id": "teema-mina",
      "title": "Näin monta vuotta: laske ja hypi",
-     "goal": "Lapsi liikkuu yhtä monta kertaa kuin luku sanoo.",
-     "activity": "Hypätään oman iän verran, sitten kaverin iän verran. Hypätä voi myös käsillä tai pyörätuolin renkaita taputtaen.",
+     "goal": "Liikumme ja laskemme yhtä aikaa ja etsimme liikkeen, joka sopii jokaiselle keholle.",
+     "activity": "Peilileikki: toinen liikkuu hitaasti, toinen tekee saman.",
      "types": [
       "K-088"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -269,8 +278,8 @@
      "point": "K:human-body",
      "id": "teema-mina",
      "title": "Kasvoni peilissä",
-     "goal": "Lapsi nimeää kasvojen osia ja piirtää omat kasvonsa.",
-     "activity": "Aikuinen sanoo osan nimen ja lapsi osoittaa sitä omista kasvoistaan. Sivulla lapsi piirtää kasvonsa; sanojen kirjoittaminen jää aikuiselle.",
+     "goal": "Tutkimme kasvoja peilistä ja annamme niistä sanoja niillä kielillä, joita ryhmässä on.",
+     "activity": "Missä on nenä, missä kulmakarva? Etsitään omista kasvoista.",
      "types": [
       "K-344"
      ],
@@ -288,8 +297,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-mina",
      "title": "Kakku ja ilmapallot",
-     "goal": "Lapsi piirtää viivaa pitkin rennolla otteella.",
-     "activity": "Jutellaan, miten eri perheissä vietetään syntymäpäivää ja että kaikki eivät vietä sitä. Sivun viivat piirretään ensin sormella.",
+     "goal": "Tarjoamme käsille leikkiä, jossa pyöreät ja aaltoilevat viivat syntyvät ensin isolla liikkeellä.",
+     "activity": "Ulkona: hiekkakakkuja, ja reunaan aaltoja kepillä.",
      "types": [
       "K-425"
      ],
@@ -335,14 +344,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kaverit",
-     "title": "Saanko tulla mukaan?",
-     "goal": "Lapsi miettii, miltä kirjan lapsesta tuntuu.",
-     "activity": "Pysähdytään kuvaan, jossa joku seisoo yksin. Lapset ehdottavat, mitä muut voisivat sanoa tai tehdä.",
+     "title": "Maalaamme metsän",
+     "goal": "Luemme, miten kaksi kaveria saa yhdessä aikaan jotakin, mihin kumpikaan ei yksin pystyisi.",
+     "activity": "Luetaan ja arvataan, mitä keltaisesta ja sinisestä tulee.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-maalaammemetsan",
+      "minikirjat-k631-maalaammemetsan"
+     ],
+     "titles": {
+      "minikirjat-k629-maalaammemetsan": "Minikirja: Maalaamme metsän",
+      "minikirjat-k631-maalaammemetsan": "Lue ja juttele: Maalaamme metsän"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.2.7.2.4",
@@ -354,12 +370,11 @@
      "point": "K:words-affect-others",
      "id": "teema-kaverit",
      "title": "Sanat, jotka lämmittävät",
-     "goal": "Lapsi löytää sanoja, jotka tuntuvat hyviltä.",
-     "activity": "Sanotaan kaverille yksi lämmin sana ja katsotaan, mitä kasvoille tapahtuu. Eleet ja kuvat käyvät sanojen sijasta.",
+     "goal": "Kuuntelemme, millaiset sanat ryhmässä kulkevat, ja etsimme lasten kanssa niitä, jotka tuntuvat hyviltä.",
+     "activity": "Pupu yrittää uudestaan: mitä se voisi sanoa nallelle?",
      "types": [
       "K-081"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -376,12 +391,11 @@
      "point": "K:what-is-missing",
      "id": "teema-kaverit",
      "title": "Mikä lelu puuttuu?",
-     "goal": "Lapsi painaa mieleen pienen joukon ja huomaa, mikä siitä puuttuu.",
-     "activity": "Liinan alla on kolme tai neljä lelua. Yksi otetaan pois, ja lapset arvaavat yhdessä.",
+     "goal": "Leikimme muistilla: katsomme, piilotamme ja arvaamme yhdessä, eikä kukaan jää arvaamaan yksin.",
+     "activity": "Ulkona: ämpäri, lapio ja muotti. Yksi katoaa. Mikä?",
      "types": [
       "K-768"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -402,12 +416,11 @@
      "point": "K:take-turns-share",
      "id": "teema-kaverit",
      "title": "Vuorotellen keinussa",
-     "goal": "Lapsi odottaa lyhyen vuoron ja tietää, milloin oma vuoro tulee.",
-     "activity": "Sovitaan, että vuoro kestää yhden lorun verran. Sivulla lapset miettivät, mikä kuvissa on reilua.",
+     "goal": "Sovimme lasten kanssa, miten vuorot kulkevat, ja olemme lähellä, kun odottaminen on vaikeaa.",
+     "activity": "Ulkona: keinuvuoro kestää viisi lorua. Muut lausuvat.",
      "types": [
       "K-713"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -423,12 +436,11 @@
      "point": "K:teach-a-game",
      "id": "teema-kaverit",
      "title": "Opetan leikin kaverille",
-     "goal": "Lapsi näyttää toiselle, miten leikki alkaa.",
-     "activity": "Lapsi valitsee tutun leikin ja opettaa sen parilleen näyttämällä. Aikuinen auttaa sanoilla ”ensin” ja ”sitten”.",
+     "goal": "Annamme lapselle mahdollisuuden opettaa muille leikin, jonka hän itse tuntee hyvin.",
+     "activity": "Mitä leikkiä sinä osaat? Näytä, miten se alkaa.",
      "types": [
       "K-086"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -445,8 +457,8 @@
      "point": "K:mazes",
      "id": "teema-kaverit",
      "title": "Koiranpentu etsii pallon",
-     "goal": "Lapsi etsii tien ja kokeilee uudestaan, jos reitti päättyy.",
-     "activity": "Kokeillaan reittiä ensin sormella. Harha-askel ei haittaa: käännytään ja etsitään toinen tie.",
+     "goal": "Tarjoamme reittejä, joilla saa eksyä, kääntyä takaisin ja kokeilla uudestaan yhdessä kaverin kanssa.",
+     "activity": "Koiranpentu konttaa tuolien välistä pallon luo.",
      "types": [
       "K-406"
      ],
@@ -471,12 +483,12 @@
    "subject": "theme",
    "month": "September",
    "metaTitle": "Sadonkorjuu ja omenat: teema 3–5-vuotiaille",
-   "metaDescription": "Sadonkorjuun teemaviikko: {L} toimintaa omenoista, marjoista ja satopöydästä. Lapset maistavat, laskevat ja lajittelevat, ja keitetään omenasosetta.",
+   "metaDescription": "Sadonkorjuun teemaviikko: {L} toimintaa omenoista, marjoista ja satopöydästä. Lapset maistavat, laskevat ja lajittelevat, ja yhdessä keitetään omenasosetta.",
    "weeks": 1,
    "why": "Omenat kypsyvät ja kasvimaat tyhjenevät syyskuussa.",
    "viikko": {
     "aamupiiri": "Korissa on liinan alla omena, porkkana ja peruna. Lapset tunnustelevat ja arvaavat.",
-    "loru": "Tuuli puuta tuuditti, / omena maahan putosi. / Yksi sulle, toinen mulle, / kolmas siilille.",
+    "loru": "Tuuli puuta tuuditti, / omena maahan putosi. / Yksi sulle, toinen mulle, / kolmas rastaalle.",
     "laulu": "Ryhmä keksii tuttuun säveleen oman säkeistön omenoista",
     "liikunta": "Omenapuuleikki: kurkotetaan ylös, kumarrutaan maahan ja viedään näkymätön omena koriin tasapainoillen.",
     "ulkoilu": "Etsitään lähipihojen syksyn satoa katsellen. Omenia poimitaan vain luvalla, ja jokainen omena pestään ennen maistamista.",
@@ -492,14 +504,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-sato",
-     "title": "Omenapuun alla",
-     "goal": "Lapsi seuraa, mitä omenapuulle tapahtuu vuoden aikana.",
-     "activity": "Lukiessa etsitään joka aukeamalta sama puu. Lopuksi lapset kertovat, mitä omenasta voi tehdä.",
+     "title": "Puu täynnä omenia",
+     "goal": "Luemme omenapuun vuodesta ja käymme katsomassa, mitä puille juuri nyt kuuluu.",
+     "activity": "Luetaan ja tehdään eleet: surina, kurttunaama, tömps!",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-puutaynnaomenia",
+      "minikirjat-k631-puutaynnaomenia"
+     ],
+     "titles": {
+      "minikirjat-k629-puutaynnaomenia": "Minikirja: Puu täynnä omenia",
+      "minikirjat-k631-puutaynnaomenia": "Lue ja juttele: Puu täynnä omenia"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.5.11",
@@ -511,8 +530,8 @@
      "point": "K:word-picture-match",
      "id": "teema-sato",
      "title": "Maista ja sano: hedelmät",
-     "goal": "Lapsi yhdistää maun, kuvan ja sanan.",
-     "activity": "Maistetaan kolmea hedelmää, joita kuvakorteissakin on. Lapsi etsii kortin ja sanoo hedelmän nimen millä kielellä haluaa.",
+     "goal": "Tutkimme hedelmiä nenällä, sormilla ja kielellä ja annamme maisteluun juuri niin paljon aikaa kuin tarvitaan.",
+     "activity": "Mitä liinan alla on? Tunnustellaan ja arvataan.",
      "types": [
       "K-324"
      ],
@@ -520,7 +539,7 @@
       "kuvakortit-helppo-hedelmat-k324-49"
      ],
      "titles": {
-      "kuvakortit-helppo-hedelmat-k324-49": "Kuvakortit: maista ja sano: hedelmät"
+      "kuvakortit-helppo-hedelmat-k324-49": "Kuvakortit: hedelmiä maisteltavaksi"
      },
      "lines": [
       "VASU.4.5.5.9",
@@ -533,12 +552,11 @@
      "point": "P:harvest-table-count",
      "id": "teema-sato",
      "title": "Satopöytä: montako on?",
-     "goal": "Lapsi laskee pöydältä samanlaiset asiat ja vertaa määriä.",
-     "activity": "Rakennetaan oikea satopöytä. Lasketaan yhdessä perunat ja omenat, ja sivulla lapsi piirtää määrän pisteinä.",
+     "goal": "Rakennamme oikean satopöydän ja laskemme siitä yhdessä sen, mikä lapsia kiinnostaa.",
+     "activity": "Nostetaan pöydälle perunoita, omenoita ja porkkanoita.",
      "types": [
       "K-984"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -559,12 +577,11 @@
      "point": "P:kitchen-lab",
      "id": "teema-sato",
      "title": "Keitetään omenasosetta",
-     "goal": "Lapsi huomaa, että omena muuttuu kuumentuessaan pehmeäksi.",
-     "activity": "Aikuinen kuorii, leikkaa ja on hellan ääressä. Lapset pesevät omenat, tuoksuttelevat ja vertaavat raakaa omenaa ja jäähtynyttä sosetta.",
+     "goal": "Keitämme omenasosetta ja kuljemme lasten kanssa koko matkan kovasta omenasta lämpimään lusikalliseen.",
+     "activity": "Kuvaohje: haetaan yhdessä neljä omenaa, vesi ja kaneli.",
      "types": [
       "K-796"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -586,8 +603,8 @@
      "point": "K:fruit-vegetable",
      "id": "teema-sato",
      "title": "Hedelmäkori ja vihanneskori",
-     "goal": "Lapsi lajittelee tuttuja ruokia kahteen ryhmään.",
-     "activity": "Lajitellaan ensin oikeita hedelmiä ja vihanneksia koreihin. Sivulla lapsi piirtää viivan, ja vaikeista tapauksista jutellaan.",
+     "goal": "Lajittelemme oikeita hedelmiä ja vihanneksia ja kuuntelemme, millä perusteella lapset ryhmittelevät.",
+     "activity": "Lajitellaan koreihin omalla tavalla. Mikä kuuluu yhteen?",
      "types": [
       "K-202"
      ],
@@ -604,8 +621,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-sato",
      "title": "Iso omena ja pieni omena",
-     "goal": "Lapsi piirtää samaa muotoa pienenä ja suurena.",
-     "activity": "Piirretään ensin iso omena ilmaan koko kädellä ja pieni omena yhdellä sormella. Sitten kynä käteen.",
+     "goal": "Annamme lapsen kokea ison ja pienen koko keholla, käsillä ja lopuksi kynällä.",
+     "activity": "Ulkona: piirretään hiekkaan jättiläisen omena ja hiiren omena.",
      "types": [
       "K-432"
      ],
@@ -651,14 +668,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-syysmetsa",
-     "title": "Eväsretki metsään",
-     "goal": "Lapsi kertoo kuvien avulla, mitä retkellä tapahtuu.",
-     "activity": "Luetaan kirja metsässä istuinalustoilla. Lapset vertaavat kirjan metsää omaansa.",
+     "title": "Kuka asuu metsässä?",
+     "goal": "Viemme kirjan metsään ja kuuntelemme, mitä lapset näkevät sen kuvissa ja omien puidensa alla.",
+     "activity": "Retkirepusta löytyy metsän esine. Kuka on voinut koskea siihen?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-metsanelaimet",
+      "minikirjat-k631-metsanelaimet"
+     ],
+     "titles": {
+      "minikirjat-k629-metsanelaimet": "Minikirja: Kuka asuu metsässä?",
+      "minikirjat-k631-metsanelaimet": "Lue ja juttele: Kuka asuu metsässä?"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.16",
@@ -670,12 +694,11 @@
      "point": "P:nature-pattern-mat",
      "id": "teema-syysmetsa",
      "title": "Käpy, lehti, käpy, lehti",
-     "goal": "Lapsi jatkaa kahden esineen vuorottelua.",
-     "activity": "Kuvio tehdään ensin metsän löydöistä valkoiselle liinalle. Lapset miettivät, mikä tulee seuraavaksi.",
+     "goal": "Annamme metsän löytöjen asettua jonoon ja kuuntelemme yhdessä, millainen rytmi niistä syntyy.",
+     "activity": "Ulkona: kerätään isoja käpyjä ja pudonneita lehtiä.",
      "types": [
       "K-154"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -696,12 +719,11 @@
      "point": "P:mushroom-show-an-adult",
      "id": "teema-syysmetsa",
      "title": "Sieni: katso ja näytä aikuiselle",
-     "goal": "Lapsi tietää, että sieneen ei kosketa eikä sitä maisteta ennen kuin aikuinen on katsonut.",
-     "activity": "Harjoitellaan metsässä: löydän, pysähdyn ja kutsun aikuisen. Sivu kertaa samat kolme asiaa kuvina.",
+     "goal": "Harjoittelemme metsässä samaa kolmea askelta niin monta kertaa, että niistä tulee tapa.",
+     "activity": "Näytellään: näen sienen, pysähdyn, kutsun aikuisen.",
      "types": [
       "K-145"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -723,12 +745,11 @@
      "point": "P:forest-bingo",
      "id": "teema-syysmetsa",
      "title": "Syysmetsän bingo",
-     "goal": "Lapsi etsii luonnosta tuttuja asioita eri aisteilla.",
-     "activity": "Sivu on retkellä mukana. Kun asia löytyy, pari rastittaa ruudun yhdessä. Mitään elävää ei revitä irti.",
+     "goal": "Tutkimme metsää silmin, korvin ja käsin ja annamme lasten päättää, mihin pysähdytään.",
+     "activity": "Kuunnellaan ensin sisällä: tuuli, orava, kurki. Miltä ne kuulostavat?",
      "types": [
       "K-998"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -750,8 +771,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-syysmetsa",
      "title": "Lehdet lentävät tuulessa",
-     "goal": "Lapsi seuraa kynällä kulmikasta viivaa.",
-     "activity": "Heitellään ensin lehtiä ilmaan ja katsotaan, miten ne putoavat. Lehtien reunat piirretään rauhassa.",
+     "goal": "Annamme lasten heittää, puhaltaa ja tanssia lehtiä, ennen kuin kukaan tarttuu kynään.",
+     "activity": "Ulkona: heitetään lehtiä ilmaan. Miten ne tulevat alas?",
      "types": [
       "K-423"
      ],
@@ -771,8 +792,8 @@
      "point": "K:mazes",
      "id": "teema-syysmetsa",
      "title": "Orava löytää kävyn",
-     "goal": "Lapsi kulkee sokkelon alusta loppuun.",
-     "activity": "Leikitään ensin oravaa: kävyn piilopaikka etsitään salista. Sitten sormi ja kynä kulkevat oravan reitin.",
+     "goal": "Leikimme oravaa, joka kätkee ruokansa, ja etsimme reittejä salista, metsästä ja paperilta.",
+     "activity": "Kätketään käpy saliin. Muistatko huomenna, missä se on?",
      "types": [
       "K-405"
      ],
@@ -797,7 +818,7 @@
    "subject": "theme",
    "month": "September",
    "metaTitle": "Monta kieltä päiväkodissa: teema 3–5-vuotiaille",
-   "metaDescription": "Kielten teemaviikko varhaiskasvatukseen: {L} toimintaa tervehdyksistä, ympäristön kylteistä, eläinten äänistä ja laskemisesta monella kielellä yhdessä.",
+   "metaDescription": "Kielten teemaviikko varhaiskasvatukseen: {L} toimintaa nimistä, ympäristön kylteistä, eläinten äänistä ja laskemisesta monella kielellä yhdessä.",
    "weeks": 1,
    "why": "Euroopan kielten päivää vietetään 26. syyskuuta, ja ryhmän omat kielet kuuluvat joka päivään.",
    "viikko": {
@@ -818,14 +839,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kielet",
-     "title": "Hei monella kielellä",
-     "goal": "Lapsi kuulee, että saman asian voi sanoa eri kielillä.",
-     "activity": "Kirjan lapset tervehtivät ovella. Lukija kokeilee tervehdyksiä lasten kanssa, ja virheille saa nauraa yhdessä.",
+     "title": "Mikä sen nimi on?",
+     "goal": "Luemme kissanpennusta, joka saa nimen, ja kuulostelemme, miltä nimet ja sanat eri kielillä kuulostavat.",
+     "activity": "Pyykkikori naukuu! Kuka siellä on?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-mikasennimion",
+      "minikirjat-k631-mikasennimion"
+     ],
+     "titles": {
+      "minikirjat-k629-mikasennimion": "Minikirja: Mikä sen nimi on?",
+      "minikirjat-k631-mikasennimion": "Lue ja juttele: Mikä sen nimi on?"
+     },
      "lines": [
       "VASU.4.5.1.1",
       "VASU.2.7.2.1",
@@ -836,13 +864,12 @@
      "strand": "literacy",
      "point": "K:bilingual-cards",
      "id": "teema-kielet",
-     "title": "Sama kuva, kaksi sanaa",
-     "goal": "Lapsi huomaa, että samalla kuvalla on eri kielissä eri nimi.",
-     "activity": "Aikuinen tarkistaa sanat etukäteen kielen osaajalta. Lapsi valitsee kortin ja kuuntelee molemmat sanat.",
+     "title": "Sama kuva, monta sanaa",
+     "goal": "Kuuntelemme samaa asiaa monella kielellä ja iloitsemme siitä, mikä sanoissa on tuttua.",
+     "activity": "Kassista nousee tomaatti. Miltä sen nimi kuulostaa muilla kielillä?",
      "types": [
       "K-906"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -859,12 +886,11 @@
      "point": "K:print-around-us",
      "id": "teema-kielet",
      "title": "Mitä kyltti kertoo?",
-     "goal": "Lapsi tietää, että merkeillä ja teksteillä on asiaa.",
-     "activity": "Etsitään kävelyllä kolme kylttiä. Sivulla lapsi yhdistää kyltin paikkaan ja kertoo, mitä se neuvoo.",
+     "goal": "Etsimme ympäristöstä merkkejä ja tekstejä ja pohdimme lasten kanssa, kenelle ne puhuvat.",
+     "activity": "Missä on vihreä juoksija? Etsitään se talosta.",
      "types": [
       "K-905"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -881,12 +907,11 @@
      "point": "K:move-and-count",
      "id": "teema-kielet",
      "title": "Hypi ja laske eri kielillä",
-     "goal": "Lapsi laskee pienen määrän liikkeen tahdissa.",
-     "activity": "Lasketaan kolmeen kahdella kielellä ja hypitään samalla. Se, joka osaa kielen, saa halutessaan johtaa.",
+     "goal": "Laskemme ja liikumme monella kielellä, jolloin keho auttaa muistamaan uudet sanat.",
+     "activity": "Hyppää, seis, juokse! Opetellaan sanat uudella kielellä.",
      "types": [
       "K-088"
      ],
-     "sibling": true,
      "copies": [
       [
        8
@@ -902,8 +927,8 @@
      "point": "K:animal-groups-homes",
      "id": "teema-kielet",
      "title": "Eläimen ääni eri kielillä",
-     "goal": "Lapsi lajittelee eläimet ja kuulee, miten niiden ääniä matkitaan.",
-     "activity": "Miten koira haukkuu suomeksi, entä muilla kielillä? Sen jälkeen jaetaan sivun eläimet maatilan ja luonnon eläimiin.",
+     "goal": "Matkimme eläimiä ja kuuntelemme, miten sama eläin puhuu eri kielten saduissa ja loruissa.",
+     "activity": "Kuka sanoo hau hau, kuka vov vov? Koirahan se!",
      "types": [
       "K-209"
      ],
@@ -920,8 +945,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-kielet",
      "title": "Leluhyllyn katu: talo, lamppu ja bussi",
-     "goal": "Lapsi yhdistää katkoviivat rauhallisesti.",
-     "activity": "Rakennetaan ensin katu leluista. Piirtäessä jutellaan, mitä ääniä kadulla kuuluu.",
+     "goal": "Tarjoamme pitkän rakenteluleikin, jossa kadulla kuuluu ääniä ja viivat yhdistävät paikkoja.",
+     "activity": "Ulkona: kuunnellaan kadun ääniä aidan takaa.",
      "types": [
       "K-428"
      ],
@@ -967,14 +992,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-ruoka",
-     "title": "Mistä keitto tulee?",
-     "goal": "Lapsi seuraa ruoan matkaa lautaselle.",
-     "activity": "Kirja alkaa pellolta ja päättyy pöytään. Lapset laittavat kuvat järjestykseen omin sanoin kertoen.",
+     "title": "Ruisleipä",
+     "goal": "Luemme ruisleivästä ja kuljemme jyvän matkan jauhoiksi, taikinaksi ja eväiksi asti.",
+     "activity": "Tähkä, jauho, leipä. Mikä oli ensin?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-ruisleipa",
+      "minikirjat-k631-ruisleipa"
+     ],
+     "titles": {
+      "minikirjat-k629-ruisleipa": "Minikirja: Ruisleipä",
+      "minikirjat-k631-ruisleipa": "Lue ja juttele: Ruisleipä"
+     },
      "lines": [
       "VASU.4.5.5.10",
       "VASU.4.5.1.12",
@@ -986,8 +1018,8 @@
      "point": "K:word-picture-match",
      "id": "teema-ruoka",
      "title": "Vihannesten nimet",
-     "goal": "Lapsi nimeää tuttuja vihanneksia ja oppii yhden uuden.",
-     "activity": "Kortteja verrataan oikeisiin vihanneksiin. Mikä kortin vihanneksista kasvaa maan alla?",
+     "goal": "Esittelemme joka päivä yhden vihanneksen kokonaisena, kuorittuna ja halkaistuna ja kysymme, mitä lapset huomaavat.",
+     "activity": "Punajuuri tulee kylään. Mitä sen sisällä on?",
      "types": [
       "K-324"
      ],
@@ -1008,8 +1040,8 @@
      "point": "K:compare-groups",
      "id": "teema-ruoka",
      "title": "Kummassa on enemmän?",
-     "goal": "Lapsi vertaa kahta pientä joukkoa.",
-     "activity": "Jaetaan ensin oikeita herneenpalkoja ja porkkanoita kahdelle lautaselle. Parit asetetaan vierekkäin, jolloin ero näkyy.",
+     "goal": "Vertaamme oikeita asioita pareittain ja autamme lapsia näkemään, missä on enemmän, ilman laskemisen kiirettä.",
+     "activity": "Ulkona: kävelemme parijonossa. Jääkö joku ilman paria?",
      "types": [
       "K-641"
      ],
@@ -1026,12 +1058,11 @@
      "point": "P:kitchen-lab",
      "id": "teema-ruoka",
      "title": "Keitetään kasviskeittoa",
-     "goal": "Lapsi näkee, miten kova vihannes pehmenee keitettäessä.",
-     "activity": "Lapset pesevät ja repivät yrttejä, aikuinen pilkkoo ja keittää. Jäähtynyttä keittoa maistaa se, joka haluaa.",
+     "goal": "Keitämme keiton, jossa on jokaisen lapsen käden jälki, ja huomaamme, miten kova muuttuu pehmeäksi.",
+     "activity": "Mitä kassissa on? Tunnustellaan ja arvataan.",
      "types": [
       "K-796"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -1053,12 +1084,11 @@
      "point": "K:shared-meal",
      "id": "teema-ruoka",
      "title": "Yhdessä ruokapöydässä",
-     "goal": "Lapsi ottaa itse sopivan annoksen ja osallistuu pöydän puheeseen.",
-     "activity": "Lapset kattavat pöydän pareittain. Sovitaan yhdessä, mitä ruokarauha meillä tarkoittaa.",
+     "goal": "Rakennamme ruokahetkestä yhteisen: katamme, tarjoamme, odotamme ja juttelemme.",
+     "activity": "Kotileikki on ravintola. Kuka kokkaa, kuka tarjoilee?",
      "types": [
       "K-969"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1075,8 +1105,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-ruoka",
      "title": "Kasvimaan kuva viivoja pitkin",
-     "goal": "Lapsi piirtää viivoja pitkin ja värittää valitsemillaan väreillä.",
-     "activity": "Sopii viisivuotiaille ja kärsivällisille neljävuotiaille. Pienemmät seuraavat viivoja sormella tai värittävät yhden kasviksen.",
+     "goal": "Tarjoamme pellon töistä isoja liikkeitä ja annamme niiden jatkua viivoiksi paperille.",
+     "activity": "Kylvetään, kitketään ja kannetaan musiikin tahdissa.",
      "types": [
       "K-425"
      ],
@@ -1122,14 +1152,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-sadut",
-     "title": "Miksi karhulla on lyhyt häntä?",
-     "goal": "Lapsi kuuntelee kansansadun ja kertoo, mitä karhulle kävi.",
-     "activity": "Sadussa kettu neuvoo karhua onkimaan hännällään avannosta. Lopuksi mietitään, oliko ketun neuvo reilu ja onko satu totta.",
+     "title": "Kettu ja karhu kalassa",
+     "goal": "Kerromme vanhan eläinsadun kirjasta ja ilman kirjaa ja annamme lasten ihmetellä ketun neuvoa.",
+     "activity": "Paperikala nousee laatikosta. Mistä kettu sai sen?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kettujakarhukalassa",
+      "minikirjat-k631-kettujakarhukalassa"
+     ],
+     "titles": {
+      "minikirjat-k629-kettujakarhukalassa": "Minikirja: Kettu ja karhu kalassa",
+      "minikirjat-k631-kettujakarhukalassa": "Lue ja juttele: Kettu ja karhu kalassa"
+     },
      "lines": [
       "VASU.4.5.1.17",
       "VASU.4.5.1.18",
@@ -1141,12 +1178,11 @@
      "point": "K:retell-beginning-middle-end",
      "id": "teema-sadut",
      "title": "Kerron sadun uudestaan",
-     "goal": "Lapsi kertoo tutun sadun kuvien tuella.",
-     "activity": "Kolme kuvaa auttaa alkuun: alku, keskikohta ja loppu. Karhun häntä saa olla vaikka kaulahuivi, jota ei solmita kaulaan.",
+     "goal": "Annamme tutulle sadulle aikaa muuttua lasten omaksi kertomukseksi.",
+     "activity": "Kerrotaan, miten kettu ja karhu jakoivat sadon.",
      "types": [
       "K-941"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1163,12 +1199,11 @@
      "point": "K:dictate-a-story",
      "id": "teema-sadut",
      "title": "Lapsi kertoo, aikuinen kirjoittaa",
-     "goal": "Lapsi kertoo oman tarinan ja kuulee sen luettuna.",
-     "activity": "”Kerro satu sellainen kuin itse haluat. Kirjaan sen juuri niin kuin kerrot. Lopuksi luen sen sinulle, ja voit muuttaa, jos haluat.”",
+     "goal": "Kirjoitamme lapsen kertoman sadun sana sanalta ja luemme sen hänelle takaisin.",
+     "activity": "Satulaatikosta nousee esine. Jatketaan tarinaa vuorotellen.",
      "types": [
       "K-907"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1185,8 +1220,8 @@
      "point": "K:shadow-closure",
      "id": "teema-sadut",
      "title": "Kenen varjo seinällä?",
-     "goal": "Lapsi tunnistaa hahmon pelkästä ääriviivasta.",
-     "activity": "Tehdään ensin käsillä ja leluilla varjoja lampun valossa. Sivulla lapsi yhdistää eläimen ja sen varjon.",
+     "goal": "Leikimme valolla ja varjolla ja tutkimme, mistä hahmon tunnistaa, kun näkyy vain sen reuna.",
+     "activity": "Ulkona: hypätään oman varjon päälle, jos aurinko paistaa.",
      "types": [
       "K-057"
      ],
@@ -1203,12 +1238,11 @@
      "point": "K:big-questions",
      "id": "teema-sadut",
      "title": "Mitä minä ihmettelen?",
-     "goal": "Lapsi kysyy oman kysymyksen.",
-     "activity": "Kysymykset kirjataan suurelle paperille. Aikuisen ei tarvitse tietää vastausta: etsitään, mitä voimme tutkia itse.",
+     "goal": "Otamme lasten kysymykset vakavasti ja pohdimme niitä yhdessä, vaikka valmista vastausta ei ole.",
+     "activity": "Mihin laulu menee, kun se loppuu? Mietitään yhdessä.",
      "types": [
       "K-785"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1225,8 +1259,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-sadut",
      "title": "Sadun kruunu",
-     "goal": "Lapsi piirtää terävät mutkat viivaa pitkin.",
-     "activity": "Kruunun saa jokainen, joka haluaa. Omasta kruunusta voi tehdä myös lumihatun tai karhun korvat.",
+     "goal": "Annamme sadun jatkua käsissä: leikkaamme, taitamme ja piirrämme teräviä huippuja.",
+     "activity": "Satujumppa: vuorelle ylös, joen yli, jättiläisen ohi.",
      "types": [
       "K-423"
      ],
@@ -1272,14 +1306,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-sade",
-     "title": "Lätäkkö",
-     "goal": "Lapsi kertoo, mitä sateella voi tehdä.",
-     "activity": "Lukemisen jälkeen lähdetään ulos kokeilemaan samaa kuin kirjan lapsi.",
+     "title": "Sataa, sataa!",
+     "goal": "Luemme sadepäivästä ja lähdemme sen jälkeen itse kokeilemaan, miltä lätäkkö tuntuu.",
+     "activity": "Sormisadetta: tihkua, ropinaa, kaatosadetta.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-sataasataa",
+      "minikirjat-k631-sataasataa"
+     ],
+     "titles": {
+      "minikirjat-k629-sataasataa": "Minikirja: Sataa, sataa!",
+      "minikirjat-k631-sataasataa": "Lue ja juttele: Sataa, sataa!"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.15",
@@ -1291,12 +1332,11 @@
      "point": "K:listen-and-follow-directions",
      "id": "teema-sade",
      "title": "Kuuntele ja väritä: sadevaatteet",
-     "goal": "Lapsi kuuntelee lyhyen ohjeen ja toimii sen mukaan.",
-     "activity": "Aikuinen sanoo yhden ohjeen kerrallaan ja näyttää vaatteen. Sama leikki toimii eteisessä oikeilla vaatteilla.",
+     "goal": "Leikimme kuuntelemista: annamme lyhyen ohjeen kerrallaan ja odotamme, että jokainen ehtii.",
+     "activity": "Mitä nalle pukee sateella? Neuvotaan sitä.",
      "types": [
       "K-933"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1312,12 +1352,11 @@
      "point": "P:boot-pairs",
      "id": "teema-sade",
      "title": "Saappaat pareiksi",
-     "goal": "Lapsi löytää kaksi samanlaista ja laskee parit.",
-     "activity": "Saappaat sekoitetaan eteisen lattialle. Parit etsitään yhdessä ja lasketaan. Sivu jatkaa samaa leikkiä.",
+     "goal": "Etsimme eteisessä pareja lasten kanssa ja teemme pukemisesta yhteisen leikin.",
+     "activity": "Saapaskasa eteisessä: kuka löytää parin?",
      "types": [
       "K-989"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -1338,8 +1377,8 @@
      "point": "K:weather-temperature",
      "id": "teema-sade",
      "title": "Millainen sää on tänään?",
-     "goal": "Lapsi yhdistää sään ja sen merkin.",
-     "activity": "Katsotaan ikkunasta ja sitten aikuisen kanssa sääkartalta, pitääkö ennuste paikkansa.",
+     "goal": "Seuraamme säätä joka päivä samasta ikkunasta ja annamme lapsille sanoja siihen, mitä he näkevät.",
+     "activity": "Ulkona: tuuli, sade vai pilvi? Tunnustellaan poskilla.",
      "types": [
       "K-356"
      ],
@@ -1357,8 +1396,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-sade",
      "title": "Sateenvarjo ja lätäkkö",
-     "goal": "Lapsi seuraa viivaa tutun kuvan ympäri.",
-     "activity": "Jutellaan kuvasta ensin: kuka on ulkona ja kuka pysyy kuivana? Piirretään vasta sitten.",
+     "goal": "Maalaamme sadetta yhdessä taivaan kanssa ja annamme viivojen syntyä pisaroista ja valumista.",
+     "activity": "Sateenvarjoleikki: auki, kiinni, auki, kiinni.",
      "types": [
       "K-418"
      ],
@@ -1378,8 +1417,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-sade-pisara-pisara-montako",
      "title": "Pisara, pisara, montako?",
-     "goal": "Lapsi piirtää pisarat ja laskee ne.",
-     "activity": "Lasketaan sormilla kosketellen. Pienimmille riittää, että jokaisen pisaran kohdalla sanotaan ”tip”.",
+     "goal": "Yhdistämme laskemisen ääneen ja kosketukseen, jolloin jokainen pisara saa oman hetkensä.",
+     "activity": "Kuunnellaan silmät kiinni: montako pisaraa tippui?",
      "types": [
       "K-427"
      ],
@@ -1404,13 +1443,13 @@
    "subject": "theme",
    "month": "October",
    "metaTitle": "Rakennetaan: rakenteluviikko 3–5-vuotiaille",
-   "metaDescription": "Rakenteluviikko varhaiskasvatukseen: {L} toimintaa majasta, tornista, sillasta ja työkaluista. Lapset suunnittelevat, kokeilevat ja kertovat ratkaisuistaan.",
+   "metaDescription": "Rakenteluviikko varhaiskasvatukseen: {L} toimintaa talosta, tornista, sillasta ja työkaluista. Lapset suunnittelevat, kokeilevat ja kertovat ratkaisuistaan.",
    "weeks": 1,
    "why": "Kun illat pimenevät, sisällä on aikaa isolle rakennustyölle, joka saa jäädä yön yli.",
    "viikko": {
     "aamupiiri": "Mitä kaikkea ihminen on rakentanut? Katsotaan ympäri huonetta ja nimetään.",
     "loru": "Palikka päälle, / toinen viereen, / huojuu, huojuu, / pum, ja uudelleen!",
-    "laulu": "Ryhmä keksii rakennusmiesten ja -naisten työlaulun: naputi nap, sahaa sahaa",
+    "laulu": "Ryhmä keksii rakentajien oman työlaulun: naputi nap, sahaa sahaa",
     "liikunta": "Kannetaan yhdessä isoa pahvilaatikkoa esteiden läpi. Miten käännytään?",
     "ulkoilu": "Rakennetaan pihalle maja lankuista, pressusta ja oksista aikuisen kanssa.",
     "leikki": "Rakennustyömaa: piirustukset, kypärät ja vuorotellen työnjohtaja.",
@@ -1425,14 +1464,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-rakennus",
-     "title": "Meidän maja",
-     "goal": "Lapsi kertoo, missä järjestyksessä maja syntyy.",
-     "activity": "Kirjan lapset suunnittelevat, kokeilevat ja korjaavat. Lapset piirtävät oman majansa ennen rakentamista.",
+     "title": "Nosturi ikkunan takana",
+     "goal": "Luemme talosta, joka nousee kuopasta katolle, ja rakennamme sen rinnalla omaamme.",
+     "activity": "Mikä mörisee? Tehdään koneiden ääniä ja liikkeitä.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-nosturiikkunantakana",
+      "minikirjat-k631-nosturiikkunantakana"
+     ],
+     "titles": {
+      "minikirjat-k629-nosturiikkunantakana": "Minikirja: Nosturi ikkunan takana",
+      "minikirjat-k631-nosturiikkunantakana": "Lue ja juttele: Nosturi ikkunan takana"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.2.7.6.1",
@@ -1444,8 +1490,8 @@
      "point": "K:word-picture-match",
      "id": "teema-rakennus",
      "title": "Työkalujen nimet",
-     "goal": "Lapsi nimeää työkaluja ja tietää, mihin niitä käytetään.",
-     "activity": "Katsotaan oikeita työkaluja aikuisen kädessä ja yhdistetään ne kortteihin. Mitä ei saa ottaa itse?",
+     "goal": "Tutustumme oikeisiin työkaluihin aikuisen vieressä ja annamme niille nimet, äänet ja tehtävät.",
+     "activity": "Työkalupakki aukeaa. Miltä mikäkin kuulostaa?",
      "types": [
       "K-324"
      ],
@@ -1466,12 +1512,11 @@
      "point": "P:build-like-the-picture",
      "id": "teema-rakennus",
      "title": "Rakenna kuvan mukaan",
-     "goal": "Lapsi rakentaa pienen mallin kuvasta.",
-     "activity": "Mallissa on kolmesta viiteen palikkaa. Lapsi rakentaa, kertoo mitä teki ja antaa sitten kaverille oman mallin.",
+     "goal": "Rakennamme malleja kaverin kanssa ja puhumme siitä, missä mikin palikka on.",
+     "activity": "Vilaus liinan alle: mitä siellä oli?",
      "types": [
       "K-153"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -1493,19 +1538,17 @@
      "point": "K:build-towers-bridges",
      "id": "teema-rakennus",
      "title": "Torni ja silta",
-     "goal": "Lapsi kokeilee, mikä pitää rakennelman pystyssä.",
-     "activity": "Torni kaatuu, ja se kuuluu asiaan. Kysytään: mitä muuttaisit? Tulokset kuvataan ryhmän tabletilla.",
+     "goal": "Kokeilemme, mikä pysyy pystyssä, ja annamme tornin kaatua niin monta kertaa kuin tarvitaan.",
+     "activity": "Torni kasvaa, kunnes se kaatuu. Mitä muuttaisit?",
      "types": [
       "K-749"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.2.14",
       "VASU.4.5.4.27",
       "VASU.4.5.4.28",
       "VASU.2.7.1.5"
@@ -1516,8 +1559,8 @@
      "point": "K:natural-made",
      "id": "teema-rakennus",
      "title": "Luonnosta vai ihmisen tekemä?",
-     "goal": "Lapsi erottaa luonnon asiat ihmisen tekemistä.",
-     "activity": "Kerätään pihalta kivi, keppi, muki ja lapio aikuisen kanssa. Lajitellaan ne ja jatketaan sivulla.",
+     "goal": "Tutkimme esineitä käsin ja mietimme lasten kanssa, kuka tai mikä ne on tehnyt.",
+     "activity": "Ulkona: kerätään kolme luonnon asiaa ja kolme ihmisen tekemää.",
      "types": [
       "K-214"
      ],
@@ -1535,8 +1578,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-rakennus",
      "title": "Viivat työkaluille",
-     "goal": "Lapsi piirtää suoran, mutkan, kaaren ja aallon.",
-     "activity": "Naputetaan ja sahataan ensin ilmassa. Jokaiseen viivaan keksitään työkalun ääni.",
+     "goal": "Annamme työn äänien ja liikkeiden muuttua viivoiksi, isolla kädellä ja omassa rytmissä.",
+     "activity": "Työlaulu: naputi nap, sahaa sahaa! Keksitään liikkeet.",
      "types": [
       "K-236"
      ],
@@ -1582,14 +1625,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-koti",
-     "title": "Kuka meillä asuu?",
-     "goal": "Lapsi näkee, että perheitä on monenlaisia.",
-     "activity": "Jokaisella aukeamalla on yksi koti. Lapset etsivät kuvista, mitä kaikissa kodeissa tehdään samalla tavalla.",
+     "title": "Muutto",
+     "goal": "Luemme muutosta uuteen kotiin ja juttelemme siitä, mikä tekee paikasta kodin.",
+     "activity": "Kannetaan tyynysohvaa yhdessä. Miten käännytään?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-muutto",
+      "minikirjat-k631-muutto"
+     ],
+     "titles": {
+      "minikirjat-k629-muutto": "Minikirja: Muutto",
+      "minikirjat-k631-muutto": "Lue ja juttele: Muutto"
+     },
      "lines": [
       "VASU.4.5.3.12",
       "VASU.4.5.3.13",
@@ -1601,12 +1651,11 @@
      "point": "K:tell-an-experience",
      "id": "teema-koti",
      "title": "Kerron jotain kotoa",
-     "goal": "Lapsi kertoo pienen tapahtuman, ja toiset kuuntelevat.",
-     "activity": "Kertoa saa piirtäen, puhuen tai esineen avulla. Aikuinen antaa aikaa eikä kysele yksityisistä asioista.",
+     "goal": "Kuuntelemme lasten omia tapahtumia ja annamme niiden kertomiseen aikaa, rauhaa ja apuvälineitä.",
+     "activity": "Aikuinen kertoo pienen tapahtuman. Mitä kysyisit?",
      "types": [
       "K-737"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1623,12 +1672,11 @@
      "point": "K:class-thank-you-note",
      "id": "teema-koti",
      "title": "Kortti tärkeälle ihmiselle",
-     "goal": "Lapsi tekee viestin jollekulle, josta hän pitää.",
-     "activity": "Lapsi valitsee itse, kenelle kortti lähtee: isälle, äidille, isoäidille, kummille, naapurille tai kaverille. Aikuinen kirjoittaa lapsen sanat.",
+     "goal": "Autamme lasta tekemään kortin juuri sille ihmiselle, jota hän ajattelee.",
+     "activity": "Kenelle kortti lähtee? Jokainen päättää itse.",
      "types": [
       "K-880"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1645,8 +1693,8 @@
      "point": "K:count-how-many",
      "id": "teema-koti",
      "title": "Piirrän perheeni ja lasken",
-     "goal": "Lapsi piirtää perheensä ja laskee kuvasta.",
-     "activity": "Lapsi päättää, ketkä kuuluvat kuvaan, ja lemmikinkin saa laskea. Tyhjä rivi on ihan yhtä hyvä kuin täysi.",
+     "goal": "Annamme jokaisen piirtää oman perheensä omalla tavallaan ja laskea kuvasta sen, mitä hän haluaa.",
+     "activity": "Ulkona: piirretään hiekkaan nalleperhe ja lasketaan se.",
      "types": [
       "K-343"
      ],
@@ -1663,12 +1711,11 @@
      "point": "K:many-kinds-of-families",
      "id": "teema-koti",
      "title": "Monenlaisia perheitä",
-     "goal": "Lapsi kertoo, että perheet ovat erilaisia ja samanarvoisia.",
-     "activity": "Katsotaan kuvia ja etsitään, mitä perheet tekevät yhdessä. Kuvat eivät arvota, eikä oikeaa perhettä etsitä.",
+     "goal": "Katsomme kuvia monenlaisista perheistä ja puhumme niistä kaikista yhtä luontevasti.",
+     "activity": "Kootaan nukeista perheitä. Ketkä asuvat yhdessä?",
      "types": [
       "K-714"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1685,8 +1732,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-koti",
      "title": "Nukkekodin viivat",
-     "goal": "Lapsi yhdistää katkoviivat ja keksii kuvalle tarinan.",
-     "activity": "Leikitään ensin nukkekodilla. Piirtäessä lapsi kertoo, kuka huoneessa asuu.",
+     "goal": "Annamme kodin rakentua leikin kautta: ensin huonekalut, sitten asukkaat ja viimeisenä viivat.",
+     "activity": "Kalustetaan nukkekoti. Mitä huoneesta puuttuu?",
      "types": [
       "K-428"
      ],
@@ -1716,12 +1763,12 @@
    "why": "Marraskuun aamut ovat pimeitä, ja heijastin tarvitaan joka päivä.",
    "viikko": {
     "aamupiiri": "Valot sammutetaan hetkeksi. Kuka uskaltaa sytyttää taskulampun? Etsitään huoneen heijastimet.",
-    "loru": "Pimeässä pikkuinen / heijastin se vilkkuu: / täällä kuljen, täällä näyn, / valo takaisin kilkkuu.",
+    "loru": "Pimeässä pikkuinen / heijastin se heiluu. / Täällä kuljen, täällä näyn, / valo siinä keinuu.",
     "laulu": "”Tuiki tuiki tähtönen” hiljaa taskulamppujen valossa",
     "liikunta": "Valon seuraaminen: aikuisen valotäplä liikkuu lattialla, ja lapset seuraavat sitä eri tavoin.",
     "ulkoilu": "Lyhtyretki pihalla aamuhämärässä. Lyhdyissä on paristokynttilät, ja jokaisella on heijastin.",
     "leikki": "Pimeä luola pöydän alla: taskulamppu, peitto ja unipupu.",
-    "kadet": "Lyhty lasipurkista ja silkkipaperista. Sisällä palaa paristokynttilä.",
+    "kadet": "Lyhty muovipurkista ja silkkipaperista. Sisällä palaa paristokynttilä, jonka kotelo on ruuvilla kiinni.",
     "tutkiminen": "Mikä loistaa lampun valossa: heijastin, sukka, lusikka vai paperi?",
     "kirja": "Kuvakirja yöstä, jossa pimeä muuttuu tutuksi, kun lapsi kuuntelee sen ääniä.",
     "havainnoi": "Pelottaako pimeä? Lapsi saa itse sytyttää ja sammuttaa valon.",
@@ -1732,14 +1779,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-pimeys",
-     "title": "Heijastin taskussa",
-     "goal": "Lapsi tietää, miksi heijastinta käytetään.",
-     "activity": "Kirjan lapsi unohtaa heijastimen naulakkoon ja huomaa eron. Lapset tarkistavat omat heijastimensa.",
+     "title": "Auto näkee minut",
+     "goal": "Luemme heijastimesta ja laitamme sen saman tien paikalleen jokaisen takkiin.",
+     "activity": "Nukke pimeässä: milloin sen huomaa lampun valossa?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-autonakeeminut",
+      "minikirjat-k631-autonakeeminut"
+     ],
+     "titles": {
+      "minikirjat-k629-autonakeeminut": "Minikirja: Auto näkee minut",
+      "minikirjat-k631-autonakeeminut": "Lue ja juttele: Auto näkee minut"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.5.15",
@@ -1751,12 +1805,11 @@
      "point": "K:finish-the-rhyme",
      "id": "teema-pimeys",
      "title": "Miten iltaloru päättyy?",
-     "goal": "Lapsi löytää sanan, joka soi samalla tavalla kuin edellinen.",
-     "activity": "Aikuinen lausuu: ”Taivaalla loistaa täysi kuu, pihalla humisee vanha…” Lapset täydentävät. Kaikki ehdotukset kuunnellaan ja verrataan, mikä niistä rimmaa.",
+     "goal": "Leikimme sanoilla, jotka soivat samalla tavalla, ja otamme vastaan hassutkin ehdotukset.",
+     "activity": "Peittoluolassa kuiskataan riimejä. Mikä sana puuttuu?",
      "types": [
       "K-187"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1772,12 +1825,11 @@
      "point": "P:lantern-patterns",
      "id": "teema-pimeys",
      "title": "Lyhtyjen rivi",
-     "goal": "Lapsi jatkaa kahden lyhdyn vuorottelua.",
-     "activity": "Asetetaan lyhdyt ikkunalle vuorotellen: korkea, matala, korkea, matala. Sivulla lapsi värittää seuraavan.",
+     "goal": "Rakennamme ikkunalle valojen jonon ja kuuntelemme lasten kanssa, miten se jatkuu.",
+     "activity": "Tehdään lyhty muovipurkista ja silkkipaperista. Aikuinen sytyttää paristokynttilän.",
      "types": [
       "K-986"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -1798,12 +1850,11 @@
      "point": "P:be-seen",
      "id": "teema-pimeys",
      "title": "Näyn pimeässä",
-     "goal": "Lapsi tietää, mihin heijastin kiinnitetään ja miltä se näyttää valossa.",
-     "activity": "Kokeillaan pimeässä huoneessa: nukke ilman heijastinta ja heijastimen kanssa. Lapset kertovat, kumpi näkyy ensin.",
+     "goal": "Annamme lasten kokeilla itse, mikä loistaa pimeässä ja mikä jää piiloon.",
+     "activity": "Mikä loistaa lampun valossa: sukka, lusikka vai heijastin?",
      "types": [
       "K-997"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -1825,12 +1876,11 @@
      "point": "K:flashlight-shadows",
      "id": "teema-pimeys",
      "title": "Varjo kasvaa ja kutistuu",
-     "goal": "Lapsi kokeilee, miten varjo muuttuu, kun lamppu siirtyy.",
-     "activity": "Lelu, lamppu ja seinä riittävät. Lapsi arvaa ennen kuin lamppua liikutetaan.",
+     "goal": "Tutkimme varjoa liikuttamalla lamppua ja lelua ja arvaamalla aina ennen kokeilua.",
+     "activity": "Ulkona: etsitään omia varjoja lampun tai auringon valossa.",
      "types": [
       "K-967"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1847,8 +1897,8 @@
      "point": "K:mazes",
      "id": "teema-pimeys",
      "title": "Pöllö lentää tammelle",
-     "goal": "Lapsi löytää pöllön reitin.",
-     "activity": "Lennetään ensin salissa pöllön siivin ilman ääntä. Sokkelo tehdään sen jälkeen rauhassa.",
+     "goal": "Liikumme hämärässä hiljaa kuin pöllöt ja annamme hiljaisuuden olla osa leikkiä.",
+     "activity": "Lennetään salin läpi ilman ääntä. Huomaako aikuinen?",
      "types": [
       "K-405"
      ],
@@ -1878,7 +1928,7 @@
    "why": "Lapsen oikeuksien päivä on 20. marraskuuta, ja silloin liputetaan.",
    "viikko": {
     "aamupiiri": "Puhekivi kiertää. Se, jolla kivi on, saa puhua tai olla hiljaa, ja muut kuuntelevat.",
-    "loru": "Oikeus leikkiin, / oikeus uneen, / oikeus sanoa, / mitä mieleen tulee.",
+    "loru": "Oikeus leikkiin, / oikeus uneen, / oikeus sanoa, / mitä ajattelee.",
     "laulu": "”Arvon mekin ansaitsemme” (vanha kansanlaulu)",
     "liikunta": "Jokainen johtaa vuorollaan yhden liikkeen, ja kaikki tekevät sen omalla tavallaan.",
     "ulkoilu": "Lapset päättävät äänestämällä, mihin tämän viikon retki suuntautuu.",
@@ -1887,21 +1937,28 @@
     "tutkiminen": "Mitkä asiat ryhmässä päättävät lapset, mitkä aikuiset ja mitkä yhdessä?",
     "kirja": "Kuvakirja lapsesta, jonka ehdotus muuttaa koko ryhmän päivää.",
     "havainnoi": "Kenen ääni ei kuulunut kokouksessa? Kysytään häneltä kahden kesken tai kuvilla.",
-    "turva": "Jos lapsi kertoo oikeuttaan loukattavan, aikuinen kuuntelee, kirjaa ja toimii yksikön ohjeen mukaan."
+    "turva": "Jos lapsi kertoo, että häntä on satutettu, aikuinen kuuntelee, ei johdattele eikä lupaa pitää asiaa salassa. Lastensuojeluilmoitus tehdään viipymättä, ja väkivallasta tai seksuaalirikoksesta ilmoitetaan myös poliisille."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-oikeudet",
-     "title": "Minulla on asiaa",
-     "goal": "Lapsi huomaa, että lapsen ajatus on tärkeä.",
-     "activity": "Kirjassa lapsi ehdottaa muutosta pihaan. Kysytään lapsilta, mitä he muuttaisivat meillä.",
+     "title": "Kirja minusta",
+     "goal": "Annamme jokaisen lapsen kertoa itsestään ja näytämme teoillamme, että hänen sanansa ovat tärkeitä.",
+     "activity": "Puhekivi kiertää. Se, jolla kivi on, puhuu tai on hiljaa.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kirjaminusta",
+      "minikirjat-k631-kirjaminusta"
+     ],
+     "titles": {
+      "minikirjat-k629-kirjaminusta": "Minikirja: Kirja minusta",
+      "minikirjat-k631-kirjaminusta": "Lue ja juttele: Kirja minusta"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.3.11",
@@ -1913,12 +1970,11 @@
      "point": "K:talk-rules",
      "id": "teema-oikeudet",
      "title": "Yksi puhuu, muut kuuntelevat",
-     "goal": "Lapsi odottaa puhevuoroa ja kuuntelee toista hetken.",
-     "activity": "Säännöt tehdään lasten sanoilla ja kuvilla. Samalla mietitään, miksi sääntöä tarvitaan.",
+     "goal": "Teemme keskustelun säännöt lasten sanoilla ja pidämme niistä kiinni itsekin.",
+     "activity": "Puhutaan kaikki yhtä aikaa. Kuuliko kukaan mitään?",
      "types": [
       "K-735"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1935,12 +1991,11 @@
      "point": "K:make-a-picture-graph",
      "id": "teema-oikeudet",
      "title": "Äänestetään kuvilla",
-     "goal": "Lapsi näkee, kumpi vaihtoehto sai enemmän ääniä.",
-     "activity": "Vaihtoehtoja on kaksi. Jokainen laittaa kuvansa toiseen jonoon, ja jonoja verrataan yhdessä.",
+     "goal": "Annamme lasten äänestää oikeista asioista ja toteutamme sen, mikä saa eniten ääniä.",
+     "activity": "Ulkona: äänestetään jaloilla. Kuka haluaa keinuille, kuka metsään päin?",
      "types": [
       "K-823"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -1957,12 +2012,11 @@
      "point": "K:rights-of-every-child",
      "id": "teema-oikeudet",
      "title": "Jokaisen lapsen oikeudet",
-     "goal": "Lapsi nimeää kuvista leikin, levon, avun ja kuulluksi tulemisen.",
-     "activity": "Näytellään jokainen oikeus pienenä kohtauksena. Lapsi värittää sen, joka on hänelle tänään tärkein.",
+     "goal": "Näytämme arjen teoilla, mitä lapsen oikeudet ovat: leikkiä, lepoa, apua ja kuulluksi tulemista.",
+     "activity": "Aikuinen väsyy, palelee ja kaipaa kaveria. Mitä hän tarvitsee?",
      "types": [
       "K-142"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -1984,12 +2038,11 @@
      "point": "K:children-conference",
      "id": "teema-oikeudet",
      "title": "Lasten kokous",
-     "goal": "Lapsi kertoo ehdotuksensa ja kuulee toisten ehdotuksia.",
-     "activity": "Kokous kestää kymmenen minuuttia, ja istumisen välissä liikutaan. Yksi päätös toteutetaan samalla viikolla, jotta lapset näkevät vaikuttaneensa.",
+     "goal": "Pidämme lasten kokouksen ja toteutamme siellä tehdyn päätöksen vielä samalla viikolla.",
+     "activity": "Rakennetaan kokoushuone. Kuka haluaa kopauttaa nuijalla?",
      "types": [
       "K-966"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2006,12 +2059,11 @@
      "point": "P:movement-course",
      "id": "teema-oikeudet",
      "title": "Jokaiselle sopiva temppurata",
-     "goal": "Lapsi valitsee radalla itselleen sopivan tavan kulkea.",
-     "activity": "Lapset suunnittelevat radan kuvakorteilla. Joka kohtaan mietitään kaksi tapaa, jotta kaikki pääsevät mukaan.",
+     "goal": "Rakennamme lasten kanssa radan, jonka jokaisessa kohdassa on ainakin kaksi tapaa edetä.",
+     "activity": "Jokainen keksii vuorollaan liikkeen, ja muut tekevät sen omalla tavallaan.",
      "types": [
       "K-152"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2047,7 +2099,7 @@
     "laulu": "Oma piip piip -laulu tuttuun säveleen",
     "liikunta": "Poistumisleikki: kun merkki kuuluu, mennään rauhassa jonossa ulos kokoontumispaikalle.",
     "ulkoilu": "Kävellään kokoontumispaikalle ja etsitään matkalta vihreät poistumiskyltit.",
-    "leikki": "Paloasema: letku köydestä, kypärät ja pehmokissa puussa.",
+    "leikki": "Paloasema: letku taitetusta kankaasta, kypärät ja pehmokissa tuolilla.",
     "kadet": "Paloauto isosta pahvilaatikosta punaisella maalilla.",
     "tutkiminen": "Missä meidän palovaroittimemme ovat? Lasketaan ne aikuisen kanssa.",
     "kirja": "Kuvakirja pelastajista, jossa savusukeltaja näyttää kasvonsa maskin alta.",
@@ -2059,14 +2111,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-palo",
-     "title": "Kun palovaroitin soi",
-     "goal": "Lapsi tietää, että äänen kuullessaan hän lähtee aikuisen kanssa ulos.",
-     "activity": "Luetaan rauhallisella äänellä. Kirjan lapset kävelevät ulos eivätkä piiloudu. Se näytellään lukemisen jälkeen.",
+     "title": "Palohälytys",
+     "goal": "Luemme palohälytyksestä rauhallisesti ja leikimme sen monta kertaa, ennen kuin oikeasti harjoitellaan.",
+     "activity": "Kuka painaa nappia? Kuunnellaan ääntä ensin hiljaa.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-palohalytys",
+      "minikirjat-k631-palohalytys"
+     ],
+     "titles": {
+      "minikirjat-k629-palohalytys": "Minikirja: Palohälytys",
+      "minikirjat-k631-palohalytys": "Lue ja juttele: Palohälytys"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.5.14",
@@ -2078,12 +2137,11 @@
      "point": "K:ask-for-help",
      "id": "teema-palo",
      "title": "Keneltä pyydän apua?",
-     "goal": "Lapsi pyytää apua sanoin, elein tai kuvalla.",
-     "activity": "Harjoitellaan lause ”Auta minua”. Sivun kuvista etsitään aikuisia, joilta apua voi pyytää.",
+     "goal": "Harjoittelemme avun pyytämistä sanoin, elein ja kuvin ja vastaamme siihen aina.",
+     "activity": "Nalle on pulassa. Miten se voi pyytää apua?",
      "types": [
       "K-932"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2100,12 +2158,11 @@
      "point": "K:place-words",
      "id": "teema-palo",
      "title": "Edessä, takana ja vieressä",
-     "goal": "Lapsi asettuu paikkaan, jonka aikuinen sanoo.",
-     "activity": "Leikitään paloauton kanssa: kuka seisoo auton edessä, kuka takana? Sivulla etsitään samat paikat.",
+     "goal": "Leikimme paikkoja ja suuntia koko keholla ja käytämme paikan sanoja monta kertaa päivässä.",
+     "activity": "Ulkona: pehmokissa on puun takana, alla vai vieressä?",
      "types": [
       "K-199"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2121,12 +2178,11 @@
      "point": "P:fire-brigade-kit",
      "id": "teema-palo",
      "title": "Mitä pelastajalla on mukana?",
-     "goal": "Lapsi nimeää varusteita ja kertoo, mihin niitä tarvitaan.",
-     "activity": "Katsotaan pelastajan kuva: kypärä, takki, letku ja maski. Mietitään, miksi maski kuulostaa oudolta mutta ei ole paha.",
+     "goal": "Tutustumme pelastajan varusteisiin niin, että outokin asu alkaa tuntua tutulta.",
+     "activity": "Aikuinen pukee kypärän ja maskin. Kuka siellä on?",
      "types": [
       "K-994"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2148,12 +2204,11 @@
      "point": "K:emergency-112",
      "id": "teema-palo",
      "title": "Hätänumero on 112",
-     "goal": "Lapsi tietää hätänumeron ja sen, milloin soitetaan.",
-     "activity": "Aikuinen soittaa hätätilanteessa. Jos aikuinen ei pysty, lapsi soittaa itse. Harjoitellaan leikkipuhelimella: kuka olen, mitä on tapahtunut, missä olen.",
+     "goal": "Leikimme hätäpuhelua niin, että numero 112 ja oma nimi tulevat tutuiksi ilman pelkoa.",
+     "activity": "Sormilla yksi, yksi, kaksi. Kenen numero se on?",
      "types": [
       "K-970"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2169,8 +2224,8 @@
      "point": "K:mazes",
      "id": "teema-palo",
      "title": "Pelastaja juoksee paloautolle",
-     "goal": "Lapsi löytää reitin paloautolle.",
-     "activity": "Ajetaan reitti ensin leluautolla teipistä tehdyllä tiellä. Sivulla kuljetaan sormi edellä.",
+     "goal": "Annamme lasten ajaa, kontata ja kulkea reittejä, joiden päässä joku odottaa apua.",
+     "activity": "Ajetaan leluautolla teippitietä. Mitä tehdään, kun este tulee?",
      "types": [
       "K-405"
      ],
@@ -2195,7 +2250,7 @@
    "subject": "theme",
    "month": "December",
    "metaTitle": "Itsenäisyyspäivä päiväkodissa: teema 3–5 v",
-   "metaDescription": "Itsenäisyyspäivän teema varhaiskasvatukseen: {L} toimintaa siniristilipusta, juhlapöydästä ja yhteisistä asioista. Juhla kuuluu jokaiselle ryhmän lapselle.",
+   "metaDescription": "Itsenäisyyspäivän teema varhaiskasvatukseen: {L} toimintaa siniristilipusta, kahdesta kynttilästä ja yhteisistä asioista. Juhla kuuluu ryhmän jokaiselle lapselle.",
    "weeks": 1,
    "why": "Itsenäisyyspäivä on 6. joulukuuta.",
    "viikko": {
@@ -2216,31 +2271,36 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-itsenaisyys",
-     "title": "Suomella on syntymäpäivä",
-     "goal": "Lapsi kertoo, mitä juhlapäivänä tehdään.",
-     "activity": "Kirjan ryhmä kattaa pöydän ja sytyttää kaksi paristokynttilää. Verrataan omiin juhliin.",
+     "title": "Kaksi kynttilää",
+     "goal": "Luemme siitä, miten joulukuun kuudentena juhlitaan, ja annamme lasten verrata sitä omiin juhliinsa.",
+     "activity": "Aikuinen sytyttää kaksi paristokynttilää. Ollaan hetki hiljaa.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kaksikynttilaa",
+      "minikirjat-k631-kaksikynttilaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kaksikynttilaa": "Minikirja: Kaksi kynttilää",
+      "minikirjat-k631-kaksikynttilaa": "Lue ja juttele: Kaksi kynttilää"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.3.8",
-      "VASU.4.5.2.9"
+      "VASU.4.5.3.8"
      ]
     },
     {
      "strand": "literacy",
      "point": "K:picture-talk",
      "id": "teema-itsenaisyys",
-     "title": "Mitä kuvassa juhlitaan?",
-     "goal": "Lapsi kertoo, mitä hän näkee ja mistä sen huomaa.",
-     "activity": "Katsotaan kuvaa hiljaa hetki. Sitten kysytään: mitä näet, ja mistä sen tiedät?",
+     "title": "Mitä kuva kertoo?",
+     "goal": "Katsomme kuvia kiireettä ja annamme lasten kertoa, mitä he näkevät ja mistä he sen huomaavat.",
+     "activity": "Kesäkuva ja talvikuva: mistä tunnet, kumpi on kumpi?",
      "types": [
       "K-083"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2257,8 +2317,8 @@
      "point": "K:scene-search",
      "id": "teema-itsenaisyys",
      "title": "Suorakulmio ja ympyrä ympärillämme",
-     "goal": "Lapsi löytää muotoja huoneesta ja kuvista.",
-     "activity": "Lippu on suorakulmio. Mikä muu on? Etsitään huoneesta ensin viisi ja jatketaan sivulla.",
+     "goal": "Etsimme muotoja huoneesta, pihalta ja vaatteista ja annamme niille lasten kanssa nimet.",
+     "activity": "Ulkona: muotojahti. Löytyykö pihalta ympyröitä?",
      "types": [
       "K-371"
      ],
@@ -2275,12 +2335,11 @@
      "point": "P:our-flag",
      "id": "teema-itsenaisyys",
      "title": "Siniristilippu ja minulle tärkeä lippu",
-     "goal": "Lapsi tunnistaa Suomen lipun ja saa kertoa toisestakin tärkeästä lipusta.",
-     "activity": "Väritetään risti siniseksi. Viereen lapsi saa piirtää jonkin toisen lipun tai keksiä ryhmälle oman.",
+     "goal": "Tutustumme Suomen lippuun ja annamme tilaa myös muille lipuille, jotka ovat lapsille tärkeitä.",
+     "activity": "Katsotaan oikeaa lippua. Mitä värejä siinä on?",
      "types": [
       "K-156"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2301,13 +2360,12 @@
      "strand": "science",
      "point": "K:things-for-everyone",
      "id": "teema-itsenaisyys",
-     "title": "Yhteinen kirjasto, yhteinen puisto",
-     "goal": "Lapsi tietää, että jotkin asiat kuuluvat kaikille.",
-     "activity": "Käydään kirjastossa tai puistossa. Miten pidämme huolta siitä, mikä on yhteistä?",
+     "title": "Kaikille yhteistä, jokaiselle omaa",
+     "goal": "Mietimme lasten kanssa, mikä on kaikille yhteistä ja mitä jokainen saa valita vapaasti itse.",
+     "activity": "Kenen on hame, kenen kypärä? Pukeudutaan kaikkeen.",
      "types": [
       "K-103"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2324,8 +2382,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-itsenaisyys",
      "title": "Nauhatanssi",
-     "goal": "Lapsi piirtää silmukoita ja kieppejä.",
-     "activity": "Tanssitaan ensin nauhojen kanssa musiikin tahtiin. Nauhat kerätään pois, ennen kuin istutaan piirtämään.",
+     "goal": "Tanssimme nauhojen kanssa ja annamme kiemurtelevan liikkeen siirtyä kädestä paperille.",
+     "activity": "Tanssitaan lyhyillä nauhoilla. Aikuinen kerää ne lopuksi.",
      "types": [
       "K-424"
      ],
@@ -2371,14 +2429,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-adventti",
-     "title": "Neljä kynttilää",
-     "goal": "Lapsi seuraa, miten odotus etenee viikko viikolta.",
-     "activity": "Joka aukeamalla syttyy yksi kynttilä lisää. Lapset näyttävät sormilla, montako valoa jo loistaa.",
+     "title": "Vielä monta yötä",
+     "goal": "Autamme odottamaan juhlaa niin, että jokaisessa päivässä on jotakin mukavaa jo nyt.",
+     "activity": "Paperiketju: montako yötä on jäljellä?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-vielamontayota",
+      "minikirjat-k631-vielamontayota"
+     ],
+     "titles": {
+      "minikirjat-k629-vielamontayota": "Minikirja: Vielä monta yötä",
+      "minikirjat-k631-vielamontayota": "Lue ja juttele: Vielä monta yötä"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.3.6",
@@ -2390,12 +2455,11 @@
      "point": "P:advent-wreath-count",
      "id": "teema-adventti",
      "title": "Montako kynttilää palaa?",
-     "goal": "Lapsi laskee kynttilät neljään asti.",
-     "activity": "Sytytetään ryhmän paristokynttilät yksi kerrallaan. Sivulla lapsi värittää yhtä monta liekkiä.",
+     "goal": "Sytytämme viikko viikolta yhden valon lisää ja annamme lasten laskea ne omaan tahtiinsa.",
+     "activity": "Aikuinen sytyttää paristokynttilän. Montako on vielä pimeänä?",
      "types": [
       "K-988"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2417,12 +2481,11 @@
      "point": "P:lucia-procession-count",
      "id": "teema-adventti",
      "title": "Lucian kulkue",
-     "goal": "Lapsi laskee kulkijat ja näyttää, kuka on ensimmäinen.",
-     "activity": "Luciaksi, tähtipojaksi tai piparkakuksi pääsee jokainen, joka haluaa. Kulkijat lasketaan ennen lähtöä ja perillä.",
+     "goal": "Kuljemme hiljaisessa kulkueessa ja annamme jokaisen valita, mitä hän siinä tekee vai katsooko.",
+     "activity": "Ulkona: kuljetaan jonossa hiljaa paristolyhtyjen välissä.",
      "types": [
       "K-143"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2443,12 +2506,11 @@
      "point": "P:baking-steps",
      "id": "teema-adventti",
      "title": "Piparit vaihe vaiheelta",
-     "goal": "Lapsi seuraa kuvallista ohjetta alusta loppuun.",
-     "activity": "Kädet pestään ensin. Lapset kaulitsevat ja painavat muotit, aikuinen hoitaa uunin. Aineet valitaan ryhmän allergioiden mukaan.",
+     "goal": "Leivomme kuvaohjeen mukaan ja annamme lapsille jokaisen työn, joka on heille turvallinen.",
+     "activity": "Haistellaan mausteita purkeista. Mikä tuoksuu piparilta?",
      "types": [
       "K-987"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2470,8 +2532,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-adventti",
      "title": "Piparkakku-ukko ja kuusi",
-     "goal": "Lapsi piirtää suoria ja kaaria kuvan ääriviivoja pitkin.",
-     "activity": "Piparkakku-ukolle piirretään omat napit ja ilme. Kuusen voi jättää kesken ja jatkaa huomenna.",
+     "goal": "Annamme lasten koristella: piirtää, painaa ja kiinnittää kuviin omia ideoita.",
+     "activity": "Muovaillaan ukko. Millaisella tuulella se on?",
      "types": [
       "K-429"
      ],
@@ -2491,8 +2553,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-adventti-joulupallot-ympari-ja-ympari",
      "title": "Joulupallot ympäri ja ympäri",
-     "goal": "Lapsi piirtää ympyröitä yhtenäisellä liikkeellä.",
-     "activity": "Piirretään isoja ympyröitä ensin ilmaan ja lattialle. Sivu sopii neljä- ja viisivuotiaille.",
+     "goal": "Teemme pyöreää liikettä isosti, pehmeästi ja yhdessä, ennen kuin kukaan tarttuu kynään.",
+     "activity": "Piirretään ilmaan pallo, johon koko ryhmä mahtuu.",
      "types": [
       "K-421"
      ],
@@ -2538,14 +2600,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-juhlat",
-     "title": "Talon juhlat",
-     "goal": "Lapsi kuulee, että juhlia on monenlaisia.",
-     "activity": "Kirjassa saman rapun asukkaat viettävät joulua, muita juhlia tai tavallista iltaa. Mikä kaikissa kodeissa tuntuu hyvältä?",
+     "title": "Joulu tulee",
+     "goal": "Luemme joulun odotuksesta ja kerromme samalla, että jokaisessa kodissa on oma tapansa viettää joulukuuta.",
+     "activity": "Paketti kolisee. Mitä sisällä voisi olla?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-joulutulee",
+      "minikirjat-k631-joulutulee"
+     ],
+     "titles": {
+      "minikirjat-k629-joulutulee": "Minikirja: Joulu tulee",
+      "minikirjat-k631-joulutulee": "Lue ja juttele: Joulu tulee"
+     },
      "lines": [
       "VASU.4.5.3.6",
       "VASU.4.5.3.5",
@@ -2557,8 +2626,8 @@
      "point": "K:word-picture-match",
      "id": "teema-juhlat",
      "title": "Joulun sanoja kuvina",
-     "goal": "Lapsi nimeää kuvia ja kertoo, minkä niistä tuntee.",
-     "activity": "Kortit levitetään lattialle. Lapsi valitsee yhden ja kertoo siitä. Sanan saa sanoa myös toisella kielellä.",
+     "goal": "Tuomme juhlasanat leikkiin kuvina ja annamme tilaa sanoille kaikilla ryhmän kielillä.",
+     "activity": "Kuva kurkistaa huivin alta. Mikä se on?",
      "types": [
       "K-324"
      ],
@@ -2578,8 +2647,8 @@
      "point": "K:spot-the-difference",
      "id": "teema-juhlat",
      "title": "Juhlalahjat: mikä muuttui?",
-     "goal": "Lapsi vertaa kahta kuvaa ja löytää erot.",
-     "activity": "Pöydällä on kolme pakettia. Yksi vaihdetaan toiseen, kun silmät ovat kiinni: mikä muuttui? Sivulla on kolme isoa eroa.",
+     "goal": "Leikimme katoamista ja vaihtumista, jotta lapset saavat huomata muutoksia omin silmin.",
+     "activity": "Silmät kiinni! Mikä paketeista vaihtui?",
      "types": [
       "K-397"
      ],
@@ -2596,12 +2665,11 @@
      "point": "K:festivals-of-the-world",
      "id": "teema-juhlat",
      "title": "Juhlia ryhmämme perheissä",
-     "goal": "Lapsi tietää, että perheet juhlivat eri asioita tai eivät juhli.",
-     "activity": "Kuvat valitaan sen mukaan, mitä huoltajat ovat halunneet kertoa. Mukana on aina myös perhe, joka viettää tavallista päivää.",
+     "goal": "Tuomme esiin eri perheiden juhlia tasavertaisina ja muistamme niidenkin arjen, jotka eivät juhli.",
+     "activity": "Ulkona: ilotulitus vartalolla. Kyykky, ponnistus ja sihinä!",
      "types": [
       "K-965"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2618,8 +2686,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-juhlat",
      "title": "Kuusi ja kaakaokuppi",
-     "goal": "Lapsi piirtää kuusen siksakin.",
-     "activity": "Se, joka ei halua piirtää kuusta, valitsee vain kupin. Viivat piirretään ensin sormella.",
+     "goal": "Annamme käden piirtää kulmia ja ympyröitä ensin isosti lattialle, vasta sitten paperille.",
+     "activity": "Kuljetaan siksakia pitkin. Jokainen kulma on hyppy.",
      "types": [
       "K-429"
      ],
@@ -2639,8 +2707,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-juhlat-kynapolut-jouluaskarteluun",
      "title": "Kynäpolut jouluaskarteluun",
-     "goal": "Lapsi seuraa viivaa pisteestä kuvaan.",
-     "activity": "Lyhyt tehtävä rauhalliseen hetkeen. Lapsi valitsee itse, montako polkua hän piirtää.",
+     "goal": "Tarjoamme rauhallista tekemistä käsille ja annamme lapsen päättää, kuinka kauan se kestää.",
+     "activity": "Mitä kaikkea aalto voi olla? Kuljetaan se läpi.",
      "types": [
       "K-236"
      ],
@@ -2648,7 +2716,7 @@
       "kynaharjoitukset-helppo-joulu-k236-29"
      ],
      "titles": {
-      "kynaharjoitukset-helppo-joulu-k236-29": "Kynäpolut: kynäpolut jouluaskarteluun"
+      "kynaharjoitukset-helppo-joulu-k236-29": "Kynäpolut: joulun viivat ja silmukat"
      },
      "lines": [
       "VASU.4.5.5.3",
@@ -2686,14 +2754,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-talvi",
-     "title": "Lumiukko sulaa",
-     "goal": "Lapsi kertoo, mitä lumiukolle tapahtui.",
-     "activity": "Sulaminen voi surettaa. Mietitään, mihin lumiukko meni ja voiko siitä tulla jotain uutta.",
+     "title": "Kenellä on kylmä?",
+     "goal": "Luemme, miksi lumiukko viihtyy pakkasessa ja minä en, ja annamme lasten perustella omin sanoin.",
+     "activity": "Ulkona: annetaan lumiukolle tai hiekkaukolle nenä, ei omaa huivia.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kenellaonkylma",
+      "minikirjat-k631-kenellaonkylma"
+     ],
+     "titles": {
+      "minikirjat-k629-kenellaonkylma": "Minikirja: Kenellä on kylmä?",
+      "minikirjat-k631-kenellaonkylma": "Lue ja juttele: Kenellä on kylmä?"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.15",
@@ -2705,12 +2780,11 @@
      "point": "P:tree-coming-down",
      "id": "teema-talvi",
      "title": "Kuusi riisutaan",
-     "goal": "Lapsi laskee koristeita, kun ne vähenevät.",
-     "activity": "Moni vie kuusen pois loppiaisen tai nuutinpäivän aikaan. Lasketaan, montako palloa on jäljellä, kun yksi otetaan pois.",
+     "goal": "Riisumme kuusen tai oksan yhdessä ja tuemme lapsia laskemaan, kun joukko vähenee.",
+     "activity": "Laulu soi, koriste lähtee. Montako jäi oksaan?",
      "types": [
       "K-144"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2731,12 +2805,11 @@
      "point": "P:boot-pairs",
      "id": "teema-talvi",
      "title": "Lapaset ja villasukat pareiksi",
-     "goal": "Lapsi löytää parit kuvion ja koon mukaan.",
-     "activity": "Kuivauskaapin lapaset levitetään lattialle. Lapset etsivät parit ja vievät ne oikeaan naulakkoon.",
+     "goal": "Teemme lapasista leikin, jossa vertaaminen, etsiminen ja kaverin auttaminen sujuvat yhtä aikaa.",
+     "activity": "Lapaset ovat sekaisin! Etsitään jokaiselle pari.",
      "types": [
       "K-989"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -2757,12 +2830,11 @@
      "point": "P:dressing-order",
      "id": "teema-talvi",
      "title": "Mitä puen ensin?",
-     "goal": "Lapsi pukee talvivaatteet toimivassa järjestyksessä.",
-     "activity": "Nukke yrittää laittaa haalarin kenkien päälle, ja lapset neuvovat. Sivun kuvat jäävät eteisen seinälle.",
+     "goal": "Järjestämme pukemisen niin, että jokainen lapsi ehtii yrittää itse ja saa apua ajoissa.",
+     "activity": "Nukke puki sukat kenkien päälle. Neuvotaan sitä!",
      "types": [
       "K-991"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2784,12 +2856,11 @@
      "point": "K:snow-ice-melt",
      "id": "teema-talvi",
      "title": "Missä jää sulaa nopeimmin?",
-     "goal": "Lapsi arvaa, kokeilee ja kertoo, mitä tapahtui.",
-     "activity": "Laitetaan jääpala kolmeen paikkaan. Käydään katsomassa kymmenen minuutin välein ja piirretään tulos.",
+     "goal": "Tutkimme jäätä ja annamme arvausten elää: vastauksen näyttää jää, ei aikuinen.",
+     "activity": "Kolme jäätä, kolme paikkaa. Mikä sulaa ensin?",
      "types": [
       "K-747"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2806,8 +2877,8 @@
      "point": "K:mazes",
      "id": "teema-talvi",
      "title": "Pulkalla mökille",
-     "goal": "Lapsi löytää reitin mäestä mökille.",
-     "activity": "Kysytään ensin: mitä päähän ennen mäkeä? Sitten sormi lähtee laskemaan.",
+     "goal": "Laskemme mäkeä turvallisesti ja annamme jokaisen löytää oman vauhtinsa.",
+     "activity": "Mattomäki sisällä: kypärä, jalat edellä, menoksi!",
      "types": [
       "K-405"
      ],
@@ -2853,14 +2924,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-karhu",
-     "title": "Karhun pitkä uni",
-     "goal": "Lapsi kertoo, miten karhu valmistautuu talveen.",
-     "activity": "Karhu syö syksyllä paljon ja nukkuu talven. Jutellaan myös siitä, miksi lapsi tarvitsee unta.",
+     "title": "Karhun vuosi",
+     "goal": "Luemme karhun vuodesta ja yhdistämme sen lapsen omaan uneen, ruokaan ja pesään.",
+     "activity": "Pehmokarhu nukkuu. Mitä voi tehdä ihan hiljaa?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-karhunvuosi",
+      "minikirjat-k631-karhunvuosi"
+     ],
+     "titles": {
+      "minikirjat-k629-karhunvuosi": "Minikirja: Karhun vuosi",
+      "minikirjat-k631-karhunvuosi": "Lue ja juttele: Karhun vuosi"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.17",
@@ -2872,12 +2950,11 @@
      "point": "P:song-in-pictures",
      "id": "teema-karhu",
      "title": "Karhulaulu kuvina",
-     "goal": "Lapsi laulaa ja seuraa laulua kuvista.",
-     "activity": "Lauletaan ensin leikkien. Kuvat laitetaan järjestykseen, ja lapsi osoittaa kohtaa, jossa ollaan.",
+     "goal": "Leikimme vanhaa laululeikkiä uudestaan ja uudestaan ja teemme siitä kuvia, joita voi seurata.",
+     "activity": "”Karhu nukkuu” hiljaa, hiljempaa, kuiskaten.",
      "types": [
       "K-155"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2899,8 +2976,8 @@
      "point": "K:heavy-light",
      "id": "teema-karhu",
      "title": "Kumpi on kevyempi?",
-     "goal": "Lapsi vertaa kahta eläintä ja perustelee.",
-     "activity": "Punnitaan ensin käsissä pehmoleluja ja kiviä. Sivulla etsitään eläin, joka on oikeassa elämässä kevyempi.",
+     "goal": "Annamme lasten punnita käsillään ja päätellä, kumpi eläin on oikeasti painavampi.",
+     "activity": "Kumpi kassi on painavampi? Nostetaan ja verrataan.",
      "types": [
       "K-038"
      ],
@@ -2917,12 +2994,11 @@
      "point": "P:snow-tracks",
      "id": "teema-karhu",
      "title": "Kuka kulki lumessa?",
-     "goal": "Lapsi yhdistää jäljen ja eläimen.",
-     "activity": "Käydään ensin ulkona katsomassa. Sivulla on muutama selvä jälki, ja lopuksi lapsi piirtää oman kengänjälkensä.",
+     "goal": "Lähdemme ulos jälkien perään ja annamme lasten päätellä, kuka tästä on kulkenut.",
+     "activity": "Ulkona: jäljet pihan poikki. Kenen ne ovat?",
      "types": [
       "K-990"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -2944,12 +3020,11 @@
      "point": "K:animals-prepare-for-winter",
      "id": "teema-karhu",
      "title": "Kuka nukkuu, kuka lähtee, kuka jää?",
-     "goal": "Lapsi tietää, että eläimet viettävät talven eri tavoin.",
-     "activity": "Leikitään kolmessa nurkassa: karhunpesä, muuttomatka ja talvimetsä. Kortit viedään oikeaan nurkkaan.",
+     "goal": "Leikimme eläinten kolmea talvea: nukkuvaa, matkustavaa ja sinnittelevää.",
+     "activity": "Talvi tulee! Nuku, lennä pois tai etsi ruokaa.",
      "types": [
       "K-963"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -2966,8 +3041,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-karhu",
      "title": "Polut metsän eläimille",
-     "goal": "Lapsi piirtää erilaisia viivoja eläimen luo.",
-     "activity": "Miten tämä eläin kulkisi: suoraan, hyppien vai mutkitellen? Kokeillaan liike ennen viivaa.",
+     "goal": "Tutkimme eläinten tapaa kulkea ja annamme liikkeen siirtyä lattialta sormeen ja kynään.",
+     "activity": "Pöllö liitää, mehiläinen poukkoilee. Näytä, miten!",
      "types": [
       "K-236"
      ],
@@ -3003,7 +3078,7 @@
     "ulkoilu": "Viedään ruokaa joka päivä ja pidetään paikka puhtaana aikuisen kanssa. Kun ruokinta on aloitettu, sitä jatketaan kevääseen asti.",
     "leikki": "Lintututkijan koju ja paperirullista tehdyt kiikarit ilman nauhaa kaulassa.",
     "kadet": "Lintu taputellen maalatuista kädenjäljistä tai kierrätyspaperista.",
-    "tutkiminen": "Mitä lintu ottaa ensin: pähkinän, siemenen vai rasvan? Aikuinen täyttää astiat.",
+    "tutkiminen": "Mitä lintu ottaa ensin: pähkinän, siemenen vai rasvan? Aikuinen täyttää astiat. Jos ryhmässä on pähkinäallergia, pähkinää ei käytetä.",
     "kirja": "Lintukirja, josta etsitään oman pihan vieras.",
     "havainnoi": "Mitä lapsi huomaa ennen aikuista? Lapsen havainnot kirjataan seinälle.",
     "turva": "Pähkinäallergia otetaan huomioon jo ruokintapaikalla. Kädet pestään aina lintujen ruokkimisen jälkeen, eikä kuolleeseen lintuun kosketa."
@@ -3013,14 +3088,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-linnut",
-     "title": "Tiainen ikkunan takana",
-     "goal": "Lapsi seuraa linnun talvipäivää.",
-     "activity": "Kirjan lintu etsii ruokaa ja lämmintä paikkaa. Lapset keksivät, miten ihminen voi auttaa.",
+     "title": "Kuka tulee syömään?",
+     "goal": "Luemme lintulaudan vieraista ja jätämme tilaa sille, mitä lapset ovat itse nähneet ikkunasta.",
+     "activity": "Minuutti ikkunalla ihan hiljaa. Kuka kävi?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kukatuleesyomaan",
+      "minikirjat-k631-kukatuleesyomaan"
+     ],
+     "titles": {
+      "minikirjat-k629-kukatuleesyomaan": "Minikirja: Kuka tulee syömään?",
+      "minikirjat-k631-kukatuleesyomaan": "Lue ja juttele: Kuka tulee syömään?"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.17",
@@ -3032,12 +3114,11 @@
      "point": "K:listening-to-noises",
      "id": "teema-linnut",
      "title": "Mikä pitää tätä ääntä?",
-     "goal": "Lapsi kuuntelee ja yhdistää äänen kuvaan.",
-     "activity": "Suljetaan silmät ja kuunnellaan pihaa. Aikuinen tekee sivun äänet itse tai soittaa äänitteen.",
+     "goal": "Harjoittelemme kuuntelemista leikkimällä ja teemme hiljaisuudesta jotakin jännittävää.",
+     "activity": "Ääni verhon takaa! Mikä eläin siellä on?",
      "types": [
       "K-903"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3053,12 +3134,11 @@
      "point": "P:bird-table-count",
      "id": "teema-linnut",
      "title": "Montako lintua ruokinnalla?",
-     "goal": "Lapsi laskee saman lajin linnut.",
-     "activity": "Lasketaan ikkunasta oikeita lintuja ja tehdään viiva jokaisesta. Sivulla on tuttuja lajeja, kuten talitiainen ja punatulkku.",
+     "goal": "Laskemme oikeita lintuja, vaikka ne eivät pysy paikallaan, ja näytämme keinon pitää lukua.",
+     "activity": "Piirretään viiva jokaisesta linnusta, joka käy laudalla.",
      "types": [
       "K-150"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -3080,8 +3160,8 @@
      "point": "K:transport-flying",
      "id": "teema-linnut",
      "title": "Kuka osaa lentää?",
-     "goal": "Lapsi lajittelee kuvat sen mukaan, lentääkö se.",
-     "activity": "Nostetaan kädet ylös, jos aikuisen nimeämä eläin osaa lentää. Vaikeista tapauksista neuvotellaan.",
+     "goal": "Pohdimme yhdessä, ketkä lentävät, ja otamme hankalatkin tapaukset tosissamme.",
+     "activity": "Kädet ylös, jos se lentää! Entä kana?",
      "types": [
       "K-206"
      ],
@@ -3098,12 +3178,11 @@
      "point": "K:animal-food",
      "id": "teema-linnut",
      "title": "Mitä kukin syö?",
-     "goal": "Lapsi yhdistää eläimen ja sen ruoan.",
-     "activity": "Mietitään, mitä lintu syö talvella, kun hyönteisiä ei ole. Omaa evästä ei anneta linnuille.",
+     "goal": "Otamme selvää, mitä eläimet syövät, ja haemme vastauksen yhdessä kirjasta tai laitteelta.",
+     "activity": "Eläinten ravintola: mitä ilves tilaa?",
      "types": [
       "K-691"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3111,6 +3190,7 @@
      ],
      "lines": [
       "VASU.4.5.4.17",
+      "VASU.4.5.4.18",
       "VASU.4.5.4.19"
      ]
     },
@@ -3119,12 +3199,11 @@
      "point": "P:movement-course",
      "id": "teema-linnut",
      "title": "Linnun lentorata",
-     "goal": "Lapsi hyppää, tasapainoilee ja laskeutuu pehmeästi.",
-     "activity": "Rata kulkee pesästä oksalle ja ruokintapaikalle. Lapset piirtävät radan sivulle ja muuttavat sitä.",
+     "goal": "Rakennamme lintujen radan lattian tasalle ja muutamme sitä lasten ehdotusten mukaan.",
+     "activity": "Ulkona: lennetään puulta puulle. Tuuli työntää.",
      "types": [
       "K-152"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -3151,9 +3230,9 @@
    "subject": "theme",
    "month": "February",
    "metaTitle": "Hiihto ja talviliikunta: teema 3–5-vuotiaille",
-   "metaDescription": "Talviliikunnan teemaviikko päiväkotiin: {L} toimintaa hiihdosta, pulkkailusta ja talvivaatteista. Mukana myös saamelaisten kansallispäivä 6. helmikuuta.",
+   "metaDescription": "Talviliikunnan teemaviikko päiväkotiin: {L} toimintaa hiihdosta, pulkkailusta, talvivaatteista ja liukkaudesta. Ulkona liikutaan joka päivä omaan tahtiin.",
    "weeks": 1,
-   "why": "Helmikuussa lunta on yleensä eniten. Saamelaisten kansallispäivä on 6. helmikuuta.",
+   "why": "Helmikuussa lunta on yleensä eniten, ja päivät pitenevät niin, että ulkona ehtii olla pitkään valossa.",
    "viikko": {
     "aamupiiri": "Mitä kaikkea voi tehdä lumella ja jäällä? Lapset näyttävät liikkeen, muut arvaavat.",
     "loru": "Suksi liukuu, sauva auttaa, / pyllähdys ei haittaa: / noustaan ylös, nauru soi, / uusi latu alkaa voi.",
@@ -3165,25 +3244,31 @@
     "tutkiminen": "Mikä luistaa parhaiten: pulkka, pahvi vai kangas? Kokeillaan loivassa mäessä.",
     "kirja": "Kuvakirja lapsesta, joka kaatuu monta kertaa ja oppii kaatumaan nauraen.",
     "havainnoi": "Mistä lapsi iloitsee liikkuessaan? Kirjataan ilo eikä tulosta.",
-    "turva": "Kypärä päähän pulkkamäessä ja luistellessa. Jäälle mennään vain, kun aikuinen on mitannut jään."
+    "turva": "Kypärä päähän pulkkamäessä ja luistellessa. Jäälle mennään vain, kun aikuinen on mitannut jään. Pakkasraja on oman päiväkodin: kovalla pakkasella ollaan ulkona vain hetki, ja tuuli lasketaan mukaan. Posket, nenä ja sormet katsotaan usein."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-hiihto",
-     "title": "Minun ensimmäiset sukseni",
-     "goal": "Lapsi kertoo, miten kirjan lapsi yrittää uudestaan.",
-     "activity": "Kirjassa kaadutaan, noustaan ja levätään mehutauolla. Mitä sinä olet opetellut pitkään?",
+     "title": "Kuka menee lujaa?",
+     "goal": "Kutsumme lapset pienen kirjan ja lumisen pihan ääreen ihmettelemään, kuka liikkuu nopeasti ja kuka seisoo aivan paikallaan.",
+     "activity": "Leikitään kirja: yksi on pulkka, yksi hiihtäjä ja yksi lumiukko.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kukameneelujaa",
+      "minikirjat-k631-kukameneelujaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kukameneelujaa": "Minikirja: Kuka menee lujaa?",
+      "minikirjat-k631-kukameneelujaa": "Lue ja juttele: Kuka menee lujaa?"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.5.2",
-      "VASU.2.7.1.5"
+      "VASU.4.5.5.2"
      ]
     },
     {
@@ -3191,8 +3276,8 @@
      "point": "K:ordinal-position",
      "id": "teema-hiihto",
      "title": "Monesko jonossa?",
-     "goal": "Lapsi löytää jonosta ensimmäisen ja seuraavan.",
-     "activity": "Seisotaan jonossa ladulla ja vaihdetaan paikkoja. Sivu sopii viisivuotiaille; pienemmät leikkivät jonon leluilla.",
+     "goal": "Leikimme jonoilla, joissa joku on ensimmäinen, joku toinen ja joku viimeinen, ja jokainen paikka on hyvä paikka.",
+     "activity": "Lelujen hiihtojono: siirretään kettu toiseksi ja jänis kolmanneksi.",
      "types": [
       "K-320"
      ],
@@ -3200,35 +3285,32 @@
       "jarjestysluvut-helppo-talvi-k320-49"
      ],
      "lines": [
-      "VASU.4.5.4.8",
-      "VASU.4.5.4.9"
+      "VASU.4.5.4.5"
      ]
     },
     {
      "strand": "science",
-     "point": "P:our-flag",
+     "point": "K:slippery-or-rough",
      "id": "teema-hiihto",
-     "title": "Saamelaisten kansallispäivä 6.2.",
-     "goal": "Lapsi tietää, että saamelaisilla on oma kansallispäivä ja oma lippu.",
-     "activity": "Katsotaan lipun neljää väriä ja ympyrää: punainen on aurinko, sininen kuu. Kerrotaan vain se, mitä Saamelaiskäräjät itse kertoo. Pukuja tai esineitä ei askarrella.",
+     "title": "Liukas vai karhea?",
+     "goal": "Tutkimme käsillä, jaloilla ja pulkalla, mikä luistaa ja mikä jarruttaa, ja annamme aikaa arvata ennen kuin kokeillaan.",
+     "activity": "Tunnustelupussi: mikä näistä luistaa, mikä rapisee ja raapii?",
      "types": [
-      "K-156"
+      "K-099"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
        "3 v"
       ],
       [
-       2,
+       1,
        "4 v"
       ]
      ],
      "lines": [
-      "VASU.4.5.3.6",
-      "VASU.4.5.3.13",
-      "VASU.4.5.3.8"
+      "VASU.4.5.4.22",
+      "VASU.4.5.4.24"
      ]
     },
     {
@@ -3236,8 +3318,8 @@
      "point": "K:seasons",
      "id": "teema-hiihto",
      "title": "Kesän vai talven vaatteet?",
-     "goal": "Lapsi lajittelee vaatteita vuodenajan mukaan.",
-     "activity": "Kaksi koria, joihin lajitellaan ensin oikeita vaatteita. Mikä vaate kelpaa molempiin?",
+     "goal": "Annamme lasten sovittaa, vertailla ja perustella, mitä puetaan pakkasella ja mitä helteellä.",
+     "activity": "Kaksi koria ja säkillinen vaatteita. Lajitellaan ja sovitetaan.",
      "types": [
       "K-207"
      ],
@@ -3246,7 +3328,7 @@
      ],
      "lines": [
       "VASU.4.5.4.13",
-      "VASU.4.5.4.5",
+      "VASU.4.5.4.16",
       "VASU.2.7.3.2"
      ]
     },
@@ -3255,21 +3337,20 @@
      "point": "K:move-in-all-weathers",
      "id": "teema-hiihto",
      "title": "Liikun talvella",
-     "goal": "Lapsi kokeilee talven eri tapoja liikkua.",
-     "activity": "Valitaan kuvista viikon liikkeet ja kokeillaan jokaista. Lapsi värittää sen, joka oli hauskin.",
+     "goal": "Kannustamme lapsia kokeilemaan talven liikkumisen tapoja omaan tahtiin ja iloitsemaan myös siitä, että pyllähti.",
+     "activity": "Ulkona: lasketaan mäkeä ja kiivetään ylös mäen toista reunaa.",
      "types": [
       "K-101"
      ],
-     "sibling": true,
      "copies": [
       [
-       7
+       8
       ]
      ],
      "lines": [
-      "VASU.4.5.5.5",
       "VASU.4.5.5.2",
-      "VASU.4.5.5.1"
+      "VASU.4.5.5.1",
+      "VASU.4.5.5.5"
      ]
     },
     {
@@ -3277,8 +3358,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-hiihto",
      "title": "Ladut talven kuviin",
-     "goal": "Lapsi seuraa viivaa kuin hiihtäjä latua.",
-     "activity": "Painetaan ensin jälkiä lumeen tai hiekkaan. Kynällä voi hiihtää saman ladun kahdesti eri väreillä.",
+     "goal": "Annamme lasten tehdä jälkiä ensin lumeen isolla liikkeellä ja sitten paperille, jos kynä houkuttelee.",
+     "activity": "Hiihdetään sormilla pöydän yli ja selän yli. Mikä latu kutittaa?",
      "types": [
       "K-236"
      ],
@@ -3290,7 +3371,7 @@
      },
      "lines": [
       "VASU.4.5.5.3",
-      "VASU.2.7.1.6"
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -3303,7 +3384,7 @@
    "subject": "theme",
    "month": "February",
    "metaTitle": "Viestejä ystävälle: mediataidot 3–5-vuotiaille",
-   "metaDescription": "Viestien ja mediataitojen teemaviikko: {L} toimintaa kirjeestä, kuvaviesteistä, luvan kysymisestä ja tabletista yhdessä aikuisen kanssa. Lapset tekevät itse.",
+   "metaDescription": "Viestien ja mediataitojen teemaviikko: {L} toimintaa kirjeestä, kuvaviestistä, viikon uutisesta ja tabletista yhdessä aikuisen kanssa. Lupa kysytään ensin.",
    "weeks": 1,
    "why": "Ystävänpäivä on 14. helmikuuta, ja mediataitoja harjoitellaan monessa ryhmässä helmikuussa.",
    "viikko": {
@@ -3316,7 +3397,7 @@
     "kadet": "Kortti kaverille. Aikuinen huolehtii, että jokainen lapsi saa kortin.",
     "tutkiminen": "Mitä laitteita päivän aikana näkyy? Puhelin, näyttö, pesukone, ovikello: mitä kukin tekee?",
     "kirja": "Kuvakirja viestistä, jonka matkalla kaikki ymmärtävät sen vähän eri tavalla.",
-    "havainnoi": "Kysyykö lapsi luvan ennen kuin ottaa kuvan? Kiitetään siitä ääneen.",
+    "havainnoi": "Miten lapsi näyttää, haluaako hän olla kuvassa? Kiitetään, kun joku kysyy ensin.",
     "turva": "Kuvia ja ääniä otetaan vain päiväkodin laitteilla ja huoltajan luvalla. Lapsi saa aina sanoa ei."
    },
    "points": [
@@ -3324,17 +3405,23 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-viestit",
-     "title": "Kirje kaverille",
-     "goal": "Lapsi seuraa kirjeen matkaa lähettäjältä saajalle.",
-     "activity": "Kirjassa kirje kulkee laatikosta autoon ja oveen asti. Lapset sanelevat oman kirjeen ryhmälle.",
+     "title": "Paketti saapuu",
+     "goal": "Kutsumme lapset odottamaan yhdessä: mitä paketissa on, kuka sen lähetti, ja mikä siinä onkaan parasta?",
+     "activity": "Avataan ryhmän paketti ja luetaan, keneltä terveiset tulivat.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-pakettisaapuu",
+      "minikirjat-k631-pakettisaapuu"
+     ],
+     "titles": {
+      "minikirjat-k629-pakettisaapuu": "Minikirja: Paketti saapuu",
+      "minikirjat-k631-pakettisaapuu": "Lue ja juttele: Paketti saapuu"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.1.9",
       "VASU.2.7.4.2"
      ]
     },
@@ -3343,12 +3430,11 @@
      "point": "K:ways-to-send-a-message",
      "id": "teema-viestit",
      "title": "Monta tapaa lähettää viesti",
-     "goal": "Lapsi nimeää erilaisia viestejä: kirje, puhelu, kuva, ele.",
-     "activity": "Kokeillaan samaa viestiä neljällä tavalla. Mikä oli nopein, mikä kestää kauimmin seinällä?",
+     "goal": "Kokeilemme, miten saman asian voi kertoa kirjeellä, puhelimessa, lapulla, eleellä tai vaikka laulaen.",
+     "activity": "Viestijuoksu ilman kisaa: viesti kulkee kädestä käteen koko piirin läpi.",
      "types": [
       "K-739"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3356,8 +3442,7 @@
      ],
      "lines": [
       "VASU.2.7.4.2",
-      "VASU.4.5.3.15",
-      "VASU.2.7.5.1"
+      "VASU.4.5.3.15"
      ]
     },
     {
@@ -3365,12 +3450,11 @@
      "point": "K:what-to-share-online",
      "id": "teema-viestit",
      "title": "Kysyn ensin luvan",
-     "goal": "Lapsi tietää, että kuvan ottamiseen ja jakamiseen kysytään lupa.",
-     "activity": "Leikitään valokuvaajaa: ”Saanko ottaa kuvan?” Katsotaan kuvaa yhdessä ja mietitään, onko se totta vai temppu.",
+     "goal": "Harjoittelemme leikissä, että toisesta otetaan kuva tai näytetään kuva vasta, kun hän on sanonut kyllä.",
+     "activity": "Tehdään pahvikamera ja harjoitellaan kysymystä nallen kanssa.",
      "types": [
       "K-740"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3379,8 +3463,7 @@
      "lines": [
       "VASU.4.5.3.18",
       "VASU.2.7.5.3",
-      "VASU.4.5.3.16",
-      "VASU.4.5.3.17"
+      "VASU.4.5.3.16"
      ]
     },
     {
@@ -3388,12 +3471,11 @@
      "point": "K:picture-signs-for-order",
      "id": "teema-viestit",
      "title": "Kuvaviesti: ensin, sitten",
-     "goal": "Lapsi lukee kahden kolmen kuvan ohjeen ja toimii sen mukaan.",
-     "activity": "Tehdään ohje robotille: askel, askel, hyppy. Kaveri on robotti, ja ohjetta korjataan, jos robotti eksyy.",
+     "goal": "Leikimme robottia, joka toimii kuvien mukaan, ja annamme lasten keksiä, järjestää ja korjata ohjeita.",
+     "activity": "Aikuinen on robotti, lapset antavat ohjeen kuvilla.",
      "types": [
       "K-782"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -3415,12 +3497,11 @@
      "point": "K:digital-tools-safely",
      "id": "teema-viestit",
      "title": "Tabletti yhdessä ja hetken",
-     "goal": "Lapsi käyttää laitetta aikuisen kanssa ja lopettaa sovittuna aikana.",
-     "activity": "Tehdään pareittain kolmen kuvan kuvasarja lelusta. Aikuinen on vieressä, ja lopuksi laite laitetaan yhdessä lepäämään.",
+     "goal": "Tutkimme yhdessä, missä kaikkialla laitteita on ja mitä ne tekevät, ja käytämme tablettia aikuisen vieressä sovitun ajan.",
+     "activity": "Laitejahti: etsitään kolme laitetta ja kysytään, mitä kukin tekee.",
      "types": [
       "K-889"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3429,29 +3510,49 @@
      "lines": [
       "VASU.2.7.5.1",
       "VASU.2.7.5.2",
-      "VASU.2.7.5.3",
-      "VASU.4.5.4.25"
+      "VASU.2.7.5.3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:news-of-the-week",
+     "id": "teema-viestit",
+     "title": "Viikon uutinen",
+     "goal": "Etsimme lähiseudulta uutisen, joka kiinnostaa lapsia, ja annamme heidän kertoa sen omin kuvin ja sanoin.",
+     "activity": "Ulkona: mitä uutta pihalla on tänään? Kerätään kolme pientä uutista.",
+     "types": [
+      "K-174"
+     ],
+     "copies": [
+      [
+       8
+      ]
+     ],
+     "lines": [
+      "VASU.4.5.3.11",
+      "VASU.4.5.1.7",
+      "VASU.4.5.3.17"
      ]
     },
     {
      "strand": "motor",
-     "point": "K:mazes",
+     "point": "K:pre-writing-strokes",
      "id": "teema-viestit",
-     "title": "Postinkantaja löytää laatikon",
-     "goal": "Lapsi löytää reitin postilaatikolle.",
-     "activity": "Kuljetetaan ensin oikeaa korttia huoneen halki. Sivu sopii neljä- ja viisivuotiaille.",
+     "title": "Postikortti mereltä",
+     "goal": "Annamme lasten kokeilla kortin tekemistä omalla tavallaan: viivoin, värein, leimaten tai liimaten.",
+     "activity": "Lauletaan ”Sinisiä punasia ruusunkukkia” ja valitaan kortin värit.",
      "types": [
-      "K-405"
+      "K-431"
      ],
      "pages": [
-      "labyrinttitehtavat-k405-18"
+      "jaljenna-kuvat-k431"
      ],
      "titles": {
-      "labyrinttitehtavat-k405-18": "Sokkelo: postinkantaja löytää laatikon"
+      "jaljenna-kuvat-k431": "Jäljennä: postikortti mereltä"
      },
      "lines": [
-      "VASU.4.5.4.10",
-      "VASU.2.7.1.6"
+      "VASU.4.5.1.16",
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -3477,22 +3578,29 @@
     "kadet": "Lumipallokuva: valkoista maalia, pumpulia ja sinistä paperia.",
     "tutkiminen": "Miksi yksi pulkka menee pidemmälle? Verrataan pintoja, ei lapsia.",
     "kirja": "Kuvakirja mäestä, johon mahtuvat kaikki koosta riippumatta.",
-    "havainnoi": "Kuka tarvitsee kaverin ensimmäiseen laskuun? Lasketaan yhdessä.",
-    "turva": "Kypärä päähän, jalat edellä, mäki vapaaksi ennen seuraavaa. Mantelimassa vaihdetaan hilloon, jos ryhmässä on pähkinä- tai manteliallergia."
+    "havainnoi": "Mikä tekee ensimmäisestä laskusta mukavan: kaveri, syli vai oma rauha?",
+    "turva": "Kypärä päähän, jalat edellä, mäki vapaaksi ennen seuraavaa. Pakkasella posket ja sormet katsotaan usein. Mantelimassa vaihdetaan hilloon, jos ryhmässä on pähkinä- tai manteliallergia."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-laskiainen",
-     "title": "Mäki odottaa",
-     "goal": "Lapsi kertoo, mitä laskiaisena tehdään nyt ja mitä tehtiin ennen.",
-     "activity": "Ennen huudettiin mäessä pitkiä pellavia. Kirjassa isoäidin ikäinen kertoo siitä, ja lapset keksivät oman huudon.",
+     "title": "Laskiainen",
+     "goal": "Annamme lasten kokeilla vanhaa mäkihuutoa ja keksiä omia, ja kerromme, miten laskiaista on moni ennen viettänyt.",
+     "activity": "Lasketaan sormilla mäkeä käsivarrella: ensin loivaa, sitten jyrkkää.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-laskiainen",
+      "minikirjat-k631-laskiainen"
+     ],
+     "titles": {
+      "minikirjat-k629-laskiainen": "Minikirja: Laskiainen",
+      "minikirjat-k631-laskiainen": "Lue ja juttele: Laskiainen"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.3.10",
@@ -3504,8 +3612,8 @@
      "point": "K:story-sequencing",
      "id": "teema-laskiainen",
      "title": "Lumiukko: ensin, sitten, lopuksi",
-     "goal": "Lapsi laittaa kolme kuvaa järjestykseen ja kertoo niistä.",
-     "activity": "Tehdään ensin oikea lumiukko tai muovailtu ukko. Aikuinen auttaa leikkaamisessa, lapsi liimaa ja kertoo.",
+     "goal": "Teemme yhdessä jotain, joka syntyy vaiheittain, ja annamme lapsen kertoa sen omassa järjestyksessään.",
+     "activity": "Ulkona: tehdään lumiukko, tai lumieläin, jos ukko on jo liian tuttu.",
      "types": [
       "K-381"
      ],
@@ -3522,12 +3630,11 @@
      "point": "K:which-holds-more",
      "id": "teema-laskiainen",
      "title": "Kumpaan mahtuu enemmän lunta?",
-     "goal": "Lapsi vertaa kahden astian vetoisuutta.",
-     "activity": "Täytetään ämpäri ja muki lumella ja lasketaan mukilliset. Arvataan aina ennen kokeilua.",
+     "goal": "Tutkimme lumella, mihin mahtuu paljon ja mihin vähän, ja nautimme täyttämisestä ja kaatamisesta.",
+     "activity": "Ulkona: lumileipomo. Täytetään, taputetaan ja kaadetaan kumoon.",
      "types": [
       "K-885"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -3540,20 +3647,19 @@
      ],
      "lines": [
       "VASU.4.5.4.9",
-      "VASU.4.5.4.3"
+      "VASU.4.5.4.5"
      ]
     },
     {
      "strand": "science",
      "point": "P:baking-steps",
      "id": "teema-laskiainen",
-     "title": "Laskiaispullat vaihe vaiheelta",
-     "goal": "Lapsi seuraa kuvallista ohjetta ja täyttää oman pullansa.",
-     "activity": "Lapset täyttävät pullan hillolla ja kermalla. Aikuinen leikkaa ja kysyy ensin, mitä kukin haluaa.",
+     "title": "Laskiaispulla vaihe vaiheelta",
+     "goal": "Lapsi saa täyttää oman pullansa niin kuin itse haluaa ja maistella, haistella ja kertoa, millaista se on.",
+     "activity": "Lauletaan ”Leipuri Hiiva” ja vatkataan ilmassa kermaa.",
      "types": [
       "K-987"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -3566,7 +3672,7 @@
      ],
      "lines": [
       "VASU.4.5.5.9",
-      "VASU.4.5.1.3",
+      "VASU.4.5.5.11",
       "VASU.2.7.2.6"
      ]
     },
@@ -3575,12 +3681,11 @@
      "point": "K:ramp-to-target",
      "id": "teema-laskiainen",
      "title": "Kuinka pitkälle se liukuu?",
-     "goal": "Lapsi kokeilee, miten mäen kaltevuus vaikuttaa.",
-     "activity": "Laudasta ja kirjoista tehdään pieni mäki leluille. Lapsi merkitsee teipillä, mihin auto pysähtyi.",
+     "goal": "Kutsumme lapset rakentamaan mäkiä leluille ja miettimään, mikä saa auton jatkamaan matkaa.",
+     "activity": "Rakennetaan ramppi. Mikä lelu vierii, mikä liukuu, mikä jää istumaan?",
      "types": [
       "K-697"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3588,8 +3693,8 @@
      ],
      "lines": [
       "VASU.4.5.4.22",
-      "VASU.4.5.4.24",
-      "VASU.4.5.4.9"
+      "VASU.4.5.4.27",
+      "VASU.4.5.4.24"
      ]
     },
     {
@@ -3597,8 +3702,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-laskiainen",
      "title": "Lumisen vuoren huippu",
-     "goal": "Lapsi piirtää jyrkkiä mutkia ylös ja alas.",
-     "activity": "Noustaan ja lasketaan ensin sormella ilmassa: ylös hitaasti, alas nopeasti.",
+     "goal": "Annamme lasten kiivetä ja laskeutua koko keholla ja siirtää liikkeen paperille maalilla, pumpulilla tai kynällä.",
+     "activity": "Kiipeillään patjavuorelle ja lasketaan alas jalat edellä.",
      "types": [
       "K-423"
      ],
@@ -3610,7 +3715,7 @@
      },
      "lines": [
       "VASU.4.5.2.10",
-      "VASU.4.5.5.3"
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -3623,7 +3728,7 @@
    "subject": "theme",
    "month": "February",
    "metaTitle": "Kalevalan päivä päiväkodissa: teema 3–5 v",
-   "metaDescription": "Kalevalan päivän teema varhaiskasvatukseen: {L} toimintaa kanteleesta, loruista, vanhoista pihaleikeistä ja hirsituvasta. Perinne on leikittävää.",
+   "metaDescription": "Kalevalan päivän teema varhaiskasvatukseen: {L} toimintaa kanteleesta, loruista, vanhoista pihaleikeistä ja entisajan tavaroista. Perinne on leikittävää.",
    "weeks": 1,
    "why": "Kalevalan päivä, suomalaisen kulttuurin päivä, on 28. helmikuuta.",
    "viikko": {
@@ -3644,18 +3749,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kalevala",
-     "title": "Kantele soi tuvassa",
-     "goal": "Lapsi kuulee, miten ennen kuunneltiin soittoa ja tarinoita.",
-     "activity": "Kirjassa perhe istuu tuvassa talvi-iltana. Lukemisen jälkeen lapset maalaavat, miltä soitto kuulosti.",
+     "title": "Vaarin sata lehmää",
+     "goal": "Kuuntelemme, mitä leikittiin silloin, kun leluja ei ostettu, ja annamme käpyjen ja tikkujen muuttua eläimiksi.",
+     "activity": "Kuunnellaan kannelta hiljaa: onko ääni vettä, lunta vai unta?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-vaarinsatalehmaa",
+      "minikirjat-k631-vaarinsatalehmaa"
+     ],
+     "titles": {
+      "minikirjat-k629-vaarinsatalehmaa": "Minikirja: Vaarin sata lehmää",
+      "minikirjat-k631-vaarinsatalehmaa": "Lue ja juttele: Vaarin sata lehmää"
+     },
      "lines": [
-      "VASU.4.5.1.17",
-      "VASU.4.5.2.9",
-      "VASU.4.5.2.7"
+      "VASU.4.5.1.12",
+      "VASU.4.5.2.1",
+      "VASU.4.5.1.17"
      ]
     },
     {
@@ -3663,12 +3775,11 @@
      "point": "K:rhyme-and-beat-in-poems",
      "id": "teema-kalevala",
      "title": "Lorun rytmi kämmenissä",
-     "goal": "Lapsi taputtaa lorun sykkeen.",
-     "activity": "Loru lausutaan ensin polvilla ratsastaen ja sitten kämmenet yhteen. Sivulla lapsi piirtää pisteen joka taputuksesta.",
+     "goal": "Keinumme, ratsastamme ja taputamme vanhojen lorujen tahtiin niin monta kertaa kuin lapset haluavat.",
+     "activity": "Ratsastetaan aikuisen polvilla. Milloin hevonen levähtää?",
      "types": [
       "K-910"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3684,12 +3795,11 @@
      "point": "P:song-in-pictures",
      "id": "teema-kalevala",
      "title": "Piirileikki kuvina",
-     "goal": "Lapsi muistaa piirileikin kulun kuvien avulla.",
-     "activity": "Leikitään ”Piiri pieni pyörii” kahdesti. Sivulla lapsi näyttää, missä järjestyksessä liikkeet tulevat.",
+     "goal": "Leikimme vanhaa piirileikkiä yhdessä ja annamme lasten viedä sitä eteenpäin omilla liikkeillään.",
+     "activity": "Leikitään ”Piiri pieni pyörii” kaksi kertaa, hitaasti ja nopeasti.",
      "types": [
       "K-155"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -3701,22 +3811,21 @@
       ]
      ],
      "lines": [
+      "VASU.4.5.2.5",
       "VASU.4.5.1.10",
-      "VASU.4.5.5.4",
-      "VASU.4.5.2.5"
+      "VASU.4.5.5.4"
      ]
     },
     {
      "strand": "math",
      "point": "P:build-like-the-picture",
      "id": "teema-kalevala",
-     "title": "Hirsitupa palikoista",
-     "goal": "Lapsi rakentaa mallin mukaan ja vertaa sitä kuvaan.",
-     "activity": "Ladotaan palikat ristiin nurkista kuin hirret. Kuka tuvassa asuu, ja missä nukutaan?",
+     "title": "Talo palikoista",
+     "goal": "Annamme lasten rakentaa taloja palikoista ja kepeistä ja pohtia, miten seinä pysyy pystyssä.",
+     "activity": "Ladotaan keppejä ristiin. Kuinka korkea tupa kestää?",
      "types": [
       "K-153"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -3738,21 +3847,19 @@
      "point": "K:long-ago-today",
      "id": "teema-kalevala",
      "title": "Ennen ja nyt",
-     "goal": "Lapsi vertaa vanhaa ja uutta esinettä.",
-     "activity": "Aikuinen tuo yhden vanhan esineen kosketeltavaksi. Arvataan, mitä sillä tehtiin ja mikä sen korvaa nyt.",
+     "goal": "Tutkimme käsillä yhtä vanhaa esinettä ja mietimme yhdessä, kuka sitä on käyttänyt ja mihin.",
+     "activity": "Mitä liinan alla on? Arvataan muodosta ja painosta.",
      "types": [
       "K-716"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.3.8",
       "VASU.4.5.3.10",
-      "VASU.4.5.3.14"
+      "VASU.4.5.3.8"
      ]
     },
     {
@@ -3760,12 +3867,11 @@
      "point": "K:teach-a-game",
      "id": "teema-kalevala",
      "title": "Vanha pihaleikki uusille leikkijöille",
-     "goal": "Lapsi oppii vanhan leikin ja opettaa sen toiselle.",
-     "activity": "Leikin säännöt kuvataan kolmella kuvalla. Säännöistä saa neuvotella, jotta kaikki pääsevät mukaan.",
+     "goal": "Leikimme peiliä ja muita vanhoja pihaleikkejä ja annamme lasten neuvotella säännöistä niin, että kaikki pääsevät mukaan.",
+     "activity": "Ulkona: opetellaan peili. Hiivitään ja jähmetytään.",
      "types": [
       "K-086"
      ],
-     "sibling": true,
      "copies": [
       [
        8
@@ -3800,7 +3906,7 @@
     "kadet": "Kepeistä, sukista tai paperipusseista tehdään näytelmän hahmot.",
     "tutkiminen": "Miten ääni muuttuu, kun purkissa on vettä vähän tai paljon?",
     "kirja": "Kuvakirja, jonka äänet lapset tekevät itse soittimilla.",
-    "havainnoi": "Haluaako lapsi näyttämölle, valomieheksi vai katsomoon? Kaikki tehtävät ovat tärkeitä.",
+    "havainnoi": "Haluaako lapsi näyttämölle, valoja hoitamaan vai katsomoon? Kaikki tehtävät ovat tärkeitä.",
     "turva": "Soitinten täytteet teipataan kiinni niin, etteivät jyvät tule ulos. Ääni ei saa sattua korviin."
    },
    "points": [
@@ -3808,18 +3914,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-musiikki",
-     "title": "Keittiön orkesteri",
-     "goal": "Lapsi matkii kirjan ääniä vahvasti ja hiljaa.",
-     "activity": "Kattila, vispilä ja lusikka soivat vuorotellen. Joka aukeamalla lapset tekevät äänen esineellä.",
+     "title": "Kuka soittaa?",
+     "goal": "Kuuntelemme kotoisten esineiden ääniä ja annamme jokaisen löytää oman tapansa soittaa.",
+     "activity": "Mikä ääni tuli peiton alta? Arvataan ja soitetaan itse.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kukasoittaa",
+      "minikirjat-k631-kukasoittaa"
+     ],
+     "titles": {
+      "minikirjat-k629-kukasoittaa": "Minikirja: Kuka soittaa?",
+      "minikirjat-k631-kukasoittaa": "Lue ja juttele: Kuka soittaa?"
+     },
      "lines": [
-      "VASU.4.5.1.12",
       "VASU.4.5.2.3",
-      "VASU.4.5.2.4"
+      "VASU.4.5.2.4",
+      "VASU.4.5.2.2"
      ]
     },
     {
@@ -3827,12 +3940,11 @@
      "point": "K:characters-in-a-play",
      "id": "teema-musiikki",
      "title": "Nukketeatteri",
-     "goal": "Lapsi antaa nukelle äänen ja liikkeen.",
-     "activity": "Näytelmässä on kaksi nukkea ja yksi pulma. Esitys tehdään toiselle ryhmälle, jos lapset haluavat.",
+     "goal": "Lapsi saa antaa nukelle äänen ja liikkeen, olla katsoja tai hoitaa valot, ja kaikki nämä tekevät esityksen.",
+     "activity": "Tehdään hahmoja sukista, kepeistä ja paperipusseista.",
      "types": [
       "K-944"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -3849,21 +3961,20 @@
      "point": "K:sound-story",
      "id": "teema-musiikki",
      "title": "Tarina äänillä",
-     "goal": "Lapsi tekee oman äänensä tarinan oikeassa kohdassa.",
-     "activity": "Aikuinen kertoo myrskystä, ja jokaisella on oma ääni. Lopuksi kysytään, mitä muutamme seuraavaan kertaan.",
+     "goal": "Teemme yhdessä äänitarinan, jossa jokaisella on oma ääni ja jossa hiljaisuuskin saa paikkansa.",
+     "activity": "Kuunnellaan huonetta hiljaa. Mitä ääniä se tekee itse?",
      "types": [
       "K-084"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.2.20",
       "VASU.4.5.2.3",
-      "VASU.4.5.2.8"
+      "VASU.4.5.2.4",
+      "VASU.4.5.2.20"
      ]
     },
     {
@@ -3871,12 +3982,11 @@
      "point": "K:move-and-count",
      "id": "teema-musiikki",
      "title": "Laske rytmi kehosoittimilla",
-     "goal": "Lapsi toistaa lyhyen rytmin ja laskee sen iskut.",
-     "activity": "Taputus, taputus, tömistys. Lapset keksivät itse seuraavan ja opettavat sen muille.",
+     "goal": "Soitamme koko keholla ja annamme lasten keksiä rytmejä, joita muut toistavat.",
+     "activity": "Ulkona: tömistellään lumeen tai soraan rytmi. Kaveri kopioi sen.",
      "types": [
       "K-088"
      ],
-     "sibling": true,
      "copies": [
       [
        9
@@ -3884,8 +3994,8 @@
      ],
      "lines": [
       "VASU.4.5.2.6",
-      "VASU.4.5.4.8",
-      "VASU.4.5.4.4"
+      "VASU.4.5.4.7",
+      "VASU.4.5.4.8"
      ]
     },
     {
@@ -3893,21 +4003,20 @@
      "point": "K:build-instruments",
      "id": "teema-musiikki",
      "title": "Oma soitin",
-     "goal": "Lapsi rakentaa soittimen ja kertoo, mistä ääni syntyy.",
-     "activity": "Rasia, keppi tai purkki riittää. Aikuinen täyttää ja sulkee marakassin. Lapsi koristelee ja kokeilee.",
+     "goal": "Annamme lasten rakentaa soittimen kierrätystavarasta ja tutkia, mistä ääni oikein lähtee.",
+     "activity": "Mikä näistä soi? Koputellaan, ravistellaan ja puhalletaan.",
      "types": [
       "K-784"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
+      "VASU.4.5.4.27",
       "VASU.4.5.2.5",
-      "VASU.4.5.2.16",
-      "VASU.4.5.2.17"
+      "VASU.4.5.2.15"
      ]
     },
     {
@@ -3915,8 +4024,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-musiikki",
      "title": "Viivat soittimille",
-     "goal": "Lapsi piirtää viivan niin kuin soitin soi.",
-     "activity": "Kuunnellaan pätkä musiikkia ja piirretään ilmaan. Mikä sivun viivoista kuulostaa tältä?",
+     "goal": "Kuuntelemme musiikkia ja annamme käden liikkua sen mukaan ilmassa, maalissa tai paperilla.",
+     "activity": "Musiikki loppuu, ja kaikki jähmettyvät patsaiksi.",
      "types": [
       "K-236"
      ],
@@ -3928,7 +4037,7 @@
      },
      "lines": [
       "VASU.4.5.2.7",
-      "VASU.4.5.5.3"
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -3946,7 +4055,7 @@
    "why": "Kevättalvella ulkona on taas uutta haisteltavaa, kuultavaa ja kosketeltavaa.",
    "viikko": {
     "aamupiiri": "Tunnustelupussi kiertää. Mitä käsi tietää ennen silmää?",
-    "loru": "Nenä haistaa, korva kuulee, / kieli maistaa marjaa. / Silmä näkee, käsi koskee / pehmoisinta harjaa.",
+    "loru": "Nenä haistaa, korva kuulee, / kieli tutkii marjaa. / Silmä näkee, käsi koskee / pehmoisinta harjaa.",
     "laulu": "Lauletaan kehon osista ja kosketetaan niitä vuorotellen",
     "liikunta": "Ryömitään, kontataan, hiivitään ja kieritään. Mikä kehon osa koskee lattiaa?",
     "ulkoilu": "Aistikävely: pysähdytään viidessä kohdassa ja käytetään joka kohdassa yhtä aistia.",
@@ -3962,17 +4071,24 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-keho",
-     "title": "Mitä nenä tietää?",
-     "goal": "Lapsi kertoo, mitä eri aisteilla huomaa.",
-     "activity": "Joka aukeamalla on yksi aisti ja yksi yllätys. Lapset keksivät sanoja tuoksuille ja tunnuille.",
+     "title": "Iltapesu",
+     "goal": "Kutsumme lapset nauramaan pyjamalle, joka ei pese mitään, ja puhumaan siitä, miltä vesi, vaahto ja pehmeä pyyhe tuntuvat.",
+     "activity": "Kassi kiertää: mitä käsi tietää, ennen kuin silmä näkee?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-iltapesu",
+      "minikirjat-k631-iltapesu"
+     ],
+     "titles": {
+      "minikirjat-k629-iltapesu": "Minikirja: Iltapesu",
+      "minikirjat-k631-iltapesu": "Lue ja juttele: Iltapesu"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.4.15",
+      "VASU.2.7.3.2",
       "VASU.4.5.1.11"
      ]
     },
@@ -3981,8 +4097,8 @@
      "point": "K:opposites",
      "id": "teema-keho",
      "title": "Iso ja pieni, kuuma ja kylmä",
-     "goal": "Lapsi löytää parin, joka on toisen vastakohta.",
-     "activity": "Näytetään vastakohdat ensin keholla. Aikuinen lukee sivun sanat, ja lapsi yhdistää kuvat.",
+     "goal": "Leikimme vastakohtia ääripäästä toiseen koko keholla, äänellä ja oikeilla esineillä.",
+     "activity": "Isona ja pienenä, ylhäällä ja alhaalla: liikutaan sanan mukaan.",
      "types": [
       "K-351"
      ],
@@ -3999,8 +4115,8 @@
      "point": "K:human-body",
      "id": "teema-keho",
      "title": "Montako nenää, montako kättä?",
-     "goal": "Lapsi laskee kehonsa osia.",
-     "activity": "Kosketaan ja lasketaan ääneen. Kehot ovat erilaisia: jokainen laskee omansa, ja aikuinen kirjoittaa luvun.",
+     "goal": "Laskemme leikkien, mitä kaikkea kehossa on, ja kunnioitamme sitä, että jokaisen keho on omanlaisensa.",
+     "activity": "Lauletaan laulu, jossa kosketaan omaa päätä, polvia ja varpaita.",
      "types": [
       "K-360"
      ],
@@ -4017,8 +4133,8 @@
      "point": "K:five-senses",
      "id": "teema-keho",
      "title": "Viisi aistia",
-     "goal": "Lapsi yhdistää aistin ja sen, mitä sillä huomaa.",
-     "activity": "Kierretään viisi pistettä: haista, maista, kuuntele, katso, kosketa. Sivu kokoaa pisteet lopuksi.",
+     "goal": "Annamme lasten tutkia samaa asiaa haistaen, kuunnellen, katsoen, koskettaen ja maistaen, omaan tahtiin.",
+     "activity": "Neljä tuoksupurkkia: mitkä kaksi ovat samat?",
      "types": [
       "K-355"
      ],
@@ -4035,8 +4151,8 @@
      "point": "K:hygiene-habits",
      "id": "teema-keho",
      "title": "Illalla ja aamulla",
-     "goal": "Lapsi kertoo, mitä esinettä tarvitaan pesuun, harjaukseen ja nukkumiseen.",
-     "activity": "Leikitään iltatoimet nallen kanssa. Mitä uni antaa keholle? Kotien tavat saavat olla erilaisia.",
+     "goal": "Leikimme nukkumaanmenoa ja heräämistä ja puhumme siitä, mitä uni ja lepo tekevät keholle.",
+     "activity": "Nallen ilta: mitä tehdään, ja missä järjestyksessä nalle sen haluaa?",
      "types": [
       "K-380"
      ],
@@ -4053,13 +4169,12 @@
      "strand": "motor",
      "point": "K:act-out-verbs",
      "id": "teema-keho",
-     "title": "Hypi, hiivi, ryömi!",
-     "goal": "Lapsi liikkuu sanan mukaan.",
-     "activity": "Lapsi vetää kortin ja näyttää liikkeen, ja muut arvaavat sanan. Kortteja voi yhdistää: hiivi ja hyppää.",
+     "title": "Hypi, hiivi, ryömi",
+     "goal": "Innostamme lapsia liikkumaan monella tavalla ja pyörittelemään suussa sanoja, jotka kertovat, miltä liike näyttää.",
+     "activity": "Ulkona: kuljetaan metsään kettuna ja takaisin karhuna.",
      "types": [
       "K-935"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -4067,8 +4182,8 @@
      ],
      "lines": [
       "VASU.4.5.1.11",
-      "VASU.4.5.5.3",
-      "VASU.4.5.2.18"
+      "VASU.4.5.2.18",
+      "VASU.4.5.5.3"
      ]
     }
    ]
@@ -4094,22 +4209,29 @@
     "kadet": "Tunteiden värit: maalataan suurella siveltimellä musiikin mukaan.",
     "tutkiminen": "Missä kohtaa kehoa ilo tuntuu? Entä jännitys? Väritetään kehokuvaan.",
     "kirja": "Kuvakirja lapsesta, joka suuttuu, rauhoittuu ja saa hyvitettyä.",
-    "havainnoi": "Mikä auttaa juuri tätä lasta rauhoittumaan? Kirjataan se koko tiimin käyttöön.",
-    "turva": "Jos lapsi kertoo satuttamisesta tai koskettelusta, aikuinen kuuntelee rauhassa, ei kuulustele ja toimii heti yksikön ohjeen mukaan."
+    "havainnoi": "Mikä ryhmässä auttaa rauhoittumaan: syli, liike vai oma rauha? Kerrotaan se koko tiimille.",
+    "turva": "Jos lapsi kertoo satuttamisesta tai koskettelusta, aikuinen kuuntelee heti, ei johdattele eikä lupaa pitää asiaa salassa. Hän kirjaa heti lapsen omat sanat, tekee itse lastensuojeluilmoituksen viipymättä ja ilmoittaa heti myös poliisille. Jos epäily koskee perhettä, huoltajille ei kerrota ennen kuin asiasta on puhuttu poliisin kanssa."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-tunteet",
-     "title": "Kun harmittaa",
-     "goal": "Lapsi nimeää kirjan lapsen tunteen.",
-     "activity": "Kirjan lapsi rikkoo tornin ja katuu. Mitä hän tarvitsee, ja miten asian voi hyvittää?",
+     "title": "Olen iloinen",
+     "goal": "Annamme tunteille nimiä ja tilaa ja näytämme, että kaikki kirjan kolme tunnetta ovat sallittuja.",
+     "activity": "Tunnesää: onko tänään aurinkoa, pilveä vai ukkosta? Kuvan voi näyttää.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-oleniloinen",
+      "minikirjat-k631-oleniloinen"
+     ],
+     "titles": {
+      "minikirjat-k629-oleniloinen": "Minikirja: Olen iloinen",
+      "minikirjat-k631-oleniloinen": "Lue ja juttele: Olen iloinen"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.2.7.3.6",
@@ -4121,12 +4243,11 @@
      "point": "K:turn-a-shape-into-a-picture",
      "id": "teema-tunteet",
      "title": "Ympyrästä tulee kasvot",
-     "goal": "Lapsi lisää muotoon silmät ja suun ja kertoo, miltä kuvasta tuntuu.",
-     "activity": "Tehdään ensin kasvoja lautaselle nauhoista ja papereista. Sivulla ympyrästä syntyy iloinen, surullinen tai jokin aivan muu.",
+     "goal": "Annamme lasten tehdä kasvoja monesta aineesta ja kertoa itse, keneltä ne näyttävät ja miltä siitä tuntuu.",
+     "activity": "Tehdään kasvot lautaselle. Mitä jos kulmakarvat vaihtavat asentoa?",
      "types": [
       "K-770"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -4148,8 +4269,8 @@
      "point": "K:feelings",
      "id": "teema-tunteet",
      "title": "Miltä sinusta tuntuisi?",
-     "goal": "Lapsi miettii, miltä jossakin tilanteessa tuntuu.",
-     "activity": "Tilanteet näytellään ensin nukeilla. Kaksi lasta voi tuntea eri tavalla, ja molemmat ovat oikeassa.",
+     "goal": "Mietimme nukkejen kanssa, miltä erilaiset hetket tuntuvat, ja huomaamme, että kaksi voi tuntea eri tavalla.",
+     "activity": "Ulkona: mikä pihalla jännittää sinua, mikä naurattaa?",
      "types": [
       "K-331"
      ],
@@ -4166,12 +4287,11 @@
      "point": "K:space-bubble",
      "id": "teema-tunteet",
      "title": "Minun kehoni on minun",
-     "goal": "Lapsi tietää, että hän saa sanoa ei kosketukselle ja että toisen ei on ei.",
-     "activity": "Harjoitellaan kysymään: ”Saanko halata?” Vastaus voi olla kyllä, ei tai vilkutus. Uimapuvun alle jäävä alue on lapsen oma.",
+     "goal": "Harjoittelemme kysymään ennen kosketusta ja kuulemaan vastauksen, ja lapsi saa sanoa ei myös aikuiselle.",
+     "activity": "Tervehditään viidellä tavalla ja kysytään ensin, mikä käy.",
      "types": [
       "K-710"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -4188,21 +4308,19 @@
      "point": "K:trusted-adults",
      "id": "teema-tunteet",
      "title": "Aikuinen, jolle voin kertoa",
-     "goal": "Lapsi nimeää aikuisia, joille voi kertoa mitä vain.",
-     "activity": "Lapsi piirtää yhden tai useamman turvallisen aikuisen. Sanotaan ääneen: salaisuuden, josta tulee paha olo, saa aina kertoa.",
+     "goal": "Etsimme jokaisen ympäriltä aikuisia, joille voi kertoa mitä vain, ja sanomme ääneen, että kertoa saa aina.",
+     "activity": "Iloinen yllätys vai salaisuus, joka painaa? Nuket kertovat esimerkit.",
      "types": [
       "K-707"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.5.16",
       "VASU.2.7.3.1",
-      "VASU.4.5.5.13"
+      "VASU.4.5.5.16"
      ]
     },
     {
@@ -4210,12 +4328,11 @@
      "point": "K:calm-down",
      "id": "teema-tunteet",
      "title": "Hengitän kuin kissa",
-     "goal": "Lapsi kokeilee tapaa, joka auttaa rauhoittumaan.",
-     "activity": "Kissa venyttelee, haukottelee ja hengittää hitaasti ulos. Lapsi valitsee kuvista oman keinonsa.",
+     "goal": "Kokeilemme rauhallisina hetkinä monta tapaa tyyntyä, jotta jokainen löytää jonkin, mikä toimii juuri hänelle.",
+     "activity": "Kissan aamu: venytetään, haukotellaan ja hengitetään hitaasti ulos.",
      "types": [
       "K-708"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -4258,14 +4375,21 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-avaruus",
-     "title": "Kuu seuraa meitä",
-     "goal": "Lapsi ihmettelee ja kysyy.",
-     "activity": "Kirjan lapsi katsoo kuuta auton ikkunasta. Mistä löydämme vastauksen siihen, miksi kuu näyttää seuraavan?",
+     "title": "Tähtitaivas",
+     "goal": "Annamme tilaa ihmettelylle ja kysymyksille, joihin kukaan aikuinenkaan ei heti tiedä vastausta.",
+     "activity": "Lähtölaskenta viidestä nollaan ja lentoon. Mitä ikkunasta näkyy?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-tahtitaivas",
+      "minikirjat-k631-tahtitaivas"
+     ],
+     "titles": {
+      "minikirjat-k629-tahtitaivas": "Minikirja: Tähtitaivas",
+      "minikirjat-k631-tahtitaivas": "Lue ja juttele: Tähtitaivas"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.2.7.1.3",
@@ -4277,8 +4401,8 @@
      "point": "K:word-picture-match",
      "id": "teema-avaruus",
      "title": "Avaruuden sanoja",
-     "goal": "Lapsi oppii muutaman uuden avaruuden sanan.",
-     "activity": "Valitaan neljä korttia kerrallaan. Kortti piilotetaan, ja lapsi antaa siitä vihjeen eleellä.",
+     "goal": "Tuomme leikkiin muutaman uuden sanan, joista lapset rakentavat matkoja, planeettoja ja tarinoita.",
+     "activity": "Kurkistuskortit: näytä vihje kädelläsi, muut arvaavat.",
      "types": [
       "K-324"
      ],
@@ -4290,7 +4414,8 @@
      },
      "lines": [
       "VASU.2.7.4.1",
-      "VASU.4.5.1.11"
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.16"
      ]
     },
     {
@@ -4298,14 +4423,17 @@
      "point": "K:colour-by-number",
      "id": "teema-avaruus",
      "title": "Kaukoputki ja tähdet",
-     "goal": "Lapsi yhdistää numeron ja värin ohjeen mukaan.",
-     "activity": "Sopii viisivuotiaille, jotka pitävät värittämisestä. Tehdään yksi väri päivässä ja katsotaan, miten kuva löytyy.",
+     "goal": "Annamme niille, jotka pitävät tarkasta puuhasta, rauhaa etsiä kuvaa väri kerrallaan, eikä kiirettä ole.",
+     "activity": "Tehdään kaukoputkia rullista ja kuvioidaan niihin tähtiä.",
      "types": [
       "K-393"
      ],
      "pages": [
       "varityslaskut-helppo-k393-46-nighttelescope"
      ],
+     "titles": {
+      "varityslaskut-helppo-k393-46-nighttelescope": "Väritä numeroiden mukaan: kaukoputki"
+     },
      "lines": [
       "VASU.4.5.4.7",
       "VASU.2.7.1.6"
@@ -4316,8 +4444,8 @@
      "point": "K:day-night",
      "id": "teema-avaruus",
      "title": "Päivä vai yö?",
-     "goal": "Lapsi lajittelee asioita päivään ja yöhön.",
-     "activity": "Sammutetaan ja sytytetään valo: mitä teet nyt? Joku tekee työtä yöllä, ja siitäkin jutellaan.",
+     "goal": "Tutkimme valoa ja pimeää lampulla ja leikillä ja mietimme, kuka on hereillä silloin, kun me nukumme.",
+     "activity": "Lamppu ja pallo: milloin ukolla on yö?",
      "types": [
       "K-208"
      ],
@@ -4326,7 +4454,8 @@
      ],
      "lines": [
       "VASU.4.5.4.13",
-      "VASU.4.5.4.5"
+      "VASU.4.5.4.5",
+      "VASU.4.5.4.24"
      ]
     },
     {
@@ -4334,20 +4463,19 @@
      "point": "K:moon-watch",
      "id": "teema-avaruus",
      "title": "Kuun muotoja",
-     "goal": "Lapsi huomaa, että kuun muoto taivaalla näyttää muuttuvan.",
-     "activity": "Piirretään kuu niinä päivinä, joina se näkyy. Kotiväkikin voi katsoa, jos haluaa.",
+     "goal": "Seuraamme kuuta pari viikkoa ja annamme lasten piirtää, mitä he taivaalla näkevät, pilvetkin.",
+     "activity": "Muovaillaan pyöreä kuu ja haukataan siitä palasia muotilla.",
      "types": [
       "K-098"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.4.3",
       "VASU.4.5.4.15",
+      "VASU.4.5.4.3",
       "VASU.4.5.4.13"
      ]
     },
@@ -4356,8 +4484,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-avaruus",
      "title": "Avaruuden kieppejä",
-     "goal": "Lapsi piirtää kierteitä sisältä ulos.",
-     "activity": "Pyöritään ensin hitaasti kädet levällään. Sitten kynä kiertää samaa rataa.",
+     "goal": "Pyörimme, kierimme ja kieputamme ja annamme liikkeen jatkua maalina, lankana tai kynän viivana.",
+     "activity": "Ulkona: kävellään lumeen tai hiekkaan iso kierre ja takaisin ulos.",
      "types": [
       "K-424"
      ],
@@ -4395,7 +4523,7 @@
     "kadet": "Oksa koristellaan silkkipaperilla. Virpoja saa olla noita, kissa tai ihan oma itsensä.",
     "tutkiminen": "Rairuoho kasvaa kolmessa purkissa: valossa, pimeässä ja ilman vettä. Mitä tapahtuu?",
     "kirja": "Kuvakirja, jossa joku virpoo, joku käy kirkossa ja joku nauttii vapaapäivästä.",
-    "havainnoi": "Mitä lapsi kertoo kodin tavoista omasta aloitteestaan?",
+    "havainnoi": "Mitä lapset haluavat lisätä ryhmän yhteiseen kevätjuhlaan?",
     "turva": "Oksat eivät osoita kasvoihin. Munat jäävät pois maistelusta, jos ryhmässä on muna-allergia. Kylvöjä käsitellään aikuisen kanssa ja kädet pestään."
    },
    "points": [
@@ -4403,18 +4531,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-paasiainen",
-     "title": "Rairuoho kasvaa",
-     "goal": "Lapsi seuraa kasvua päivä päivältä.",
-     "activity": "Kirjan lapset kylvävät, odottavat ja leikkaavat. Omaa ruohoa verrataan kuviin joka aamu.",
+     "title": "Kuka söi rairuohon?",
+     "goal": "Kylvämme, odotamme ja ihmettelemme, mitä kulhossa tapahtuu, ja jätämme tilaa jokaisen omalle arvaukselle.",
+     "activity": "Kylvetään rairuoho. Aikuinen antaa siemenet, lapsi kastelee.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-kukasoirairuohon",
+      "minikirjat-k631-kukasoirairuohon"
+     ],
+     "titles": {
+      "minikirjat-k629-kukasoirairuohon": "Minikirja: Kuka söi rairuohon?",
+      "minikirjat-k631-kukasoirairuohon": "Lue ja juttele: Kuka söi rairuohon?"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.13",
-      "VASU.4.5.4.16"
+      "VASU.4.5.4.24"
      ]
     },
     {
@@ -4422,12 +4557,11 @@
      "point": "P:easter-egg-patterns",
      "id": "teema-paasiainen",
      "title": "Munien kuviot",
-     "goal": "Lapsi jatkaa raitojen ja pisteiden kuviota.",
-     "activity": "Kuvioita painetaan ensin sormiväreillä. Sivulla lapsi täydentää rivin ja keksii viimeiseen munaan oman kuvion.",
+     "goal": "Painamme, maalaamme ja sommittelemme kuvioita, joissa jokin toistuu, ja lapsi saa päättää, milloin sääntö muuttuu.",
+     "activity": "Painetaan sormilla raitoja ja pisteitä. Luetaan kuvio ääneen.",
      "types": [
       "K-995"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -4447,9 +4581,9 @@
      "strand": "math",
      "point": "K:same-different-visual",
      "id": "teema-paasiainen",
-     "title": "Mikä on eri kokoinen?",
-     "goal": "Lapsi huomaa rivistä sen kuvan, joka on eri kokoinen.",
-     "activity": "Järjestetään ensin pehmotiput pienimmästä suurimpaan. Sivulla on narsisseja ja tipuja: lapsi rengastaa eri kokoisen ja kertoo, miksi.",
+     "title": "Mikä on erikokoinen?",
+     "goal": "Vertailemme isoja ja pieniä asioita leikissä ja annamme lapsen kertoa, mistä hän eron huomasi.",
+     "activity": "Ulkona: verrataan kenkien jälkiä lumessa, hiekassa tai kurassa. Kenen jälki tämä on?",
      "types": [
       "K-044"
      ],
@@ -4466,8 +4600,8 @@
      "point": "K:plant-needs",
      "id": "teema-paasiainen",
      "title": "Mitä rairuoho tarvitsee?",
-     "goal": "Lapsi tietää, että kasvi tarvitsee vettä ja valoa.",
-     "activity": "Käydään katsomassa omat purkit ja kerrotaan, mikä purkki voi parhaiten. Sivulla etsitään purkki, joka saa molemmat.",
+     "goal": "Teemme yhdessä kokeilun, seuraamme sitä päivästä toiseen ja mietimme, mitä vihreä kasvi pyytää meiltä.",
+     "activity": "Laitetaan purkit paikoilleen ja arvataan, miten kunkin käy.",
      "types": [
       "K-376"
      ],
@@ -4484,12 +4618,11 @@
      "point": "K:festivals-of-the-world",
      "id": "teema-paasiainen",
      "title": "Monta tapaa viettää kevään juhlaa",
-     "goal": "Lapsi tietää, että toiset viettävät pääsiäistä ja toiset eivät.",
-     "activity": "Virpominen kerrotaan tapana, johon jotkut osallistuvat. Rinnalle otetaan muita kevään juhlia, joita ryhmän perheet haluavat näyttää.",
+     "goal": "Tutustumme siihen, että toiset viettävät pääsiäistä ja toiset eivät, ja että keväällä on muitakin juhlia.",
+     "activity": "Kosketaan pajunkissoja. Miltä ne tuntuvat kämmenellä?",
      "types": [
       "K-965"
      ],
-     "sibling": true,
      "copies": [
       [
        8
@@ -4498,7 +4631,7 @@
      "lines": [
       "VASU.4.5.3.6",
       "VASU.4.5.3.5",
-      "VASU.4.5.3.3"
+      "VASU.2.7.2.6"
      ]
     },
     {
@@ -4506,8 +4639,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-paasiainen",
      "title": "Pyöreä tipu ja muna",
-     "goal": "Lapsi piirtää ympyrän ja soikion ympäri.",
-     "activity": "Muovaillaan ensin pallo ja soikio. Sitten kynä kiertää kuvaa kuin karuselli.",
+     "goal": "Annamme käsien pyöritellä, painaa ja piirtää pyöreää niin monella tavalla kuin lapset keksivät.",
+     "activity": "Muovaillaan pallo ja muna. Kumpi vierii suoraan?",
      "types": [
       "K-421"
      ],
@@ -4519,7 +4652,7 @@
      },
      "lines": [
       "VASU.4.5.2.10",
-      "VASU.4.5.5.3"
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -4532,7 +4665,7 @@
    "subject": "theme",
    "month": "April",
    "metaTitle": "Kevät ja muuttolinnut: teema 3–5-vuotiaille",
-   "metaDescription": "Kevään teemaviikko päiväkotiin: {L} toimintaa palaavista linnuista, ensimmäisistä kukista ja lammen elämästä. Ryhmä pitää kevätpäiväkirjaa ulkona.",
+   "metaDescription": "Kevään teemaviikko päiväkotiin: {L} toimintaa palaavista linnuista, kevään ensimmäisistä merkeistä ja metsäretkestä. Ryhmä pitää omaa kevätpäiväkirjaa.",
    "weeks": 1,
    "why": "Huhtikuussa lintuja palaa joka viikko lisää. Pohjoisessa kevät tulee myöhemmin.",
    "viikko": {
@@ -4545,7 +4678,7 @@
     "kadet": "Pesä muovaillaan savesta ja oljista. Kestääkö se pienen kiven?",
     "tutkiminen": "Silmuoksa maljakossa: mitä tapahtuu viikossa?",
     "kirja": "Tietokirja linnusta, joka lentää Afrikasta Suomeen.",
-    "havainnoi": "Mitä lintuja lapsi tunnistaa äänestä tai väristä?",
+    "havainnoi": "Mistä linnuista lapsi puhuu, ja miten hän niitä matkii?",
     "turva": "Jäälle ei mennä keväällä enää lainkaan. Pesiin ja poikasiin ei kosketa. Lätäköillä on aikuinen mukana."
    },
    "points": [
@@ -4553,18 +4686,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kevat",
-     "title": "Kurjet palaavat",
-     "goal": "Lapsi kertoo, miksi linnut lähtivät ja palasivat.",
-     "activity": "Luetaan kirja ulkona ja kuunnellaan välillä. Kartalta tai karttapallolta näytetään pitkä matka.",
+     "title": "Yksi pääskynen",
+     "goal": "Kutsumme lapset kuuntelemaan, miten pääskynen lensi pitkän matkan, ja odottamaan sen kanssa, että kesä tulee.",
+     "activity": "Sormi lentää karttapallolla Afrikasta tänne. Missä se lepää?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-yksipaaskynen",
+      "minikirjat-k631-yksipaaskynen"
+     ],
+     "titles": {
+      "minikirjat-k629-yksipaaskynen": "Minikirja: Yksi pääskynen",
+      "minikirjat-k631-yksipaaskynen": "Lue ja juttele: Yksi pääskynen"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.17",
-      "VASU.4.5.4.15"
+      "VASU.4.5.4.13"
      ]
     },
     {
@@ -4572,8 +4712,8 @@
      "point": "K:word-picture-match",
      "id": "teema-kevat",
      "title": "Kevään sanoja",
-     "goal": "Lapsi nimeää kevään merkkejä.",
-     "activity": "Kortit otetaan mukaan ulos. Mitkä niistä löytyvät pihalta jo tänään?",
+     "goal": "Viemme sanat ulos ja annamme lasten löytää pihalta asioita, joita kortti vain kuvaa.",
+     "activity": "Neljä korttia taskussa. Mikä niistä on ulkona jo nyt?",
      "types": [
       "K-324"
      ],
@@ -4585,7 +4725,8 @@
      },
      "lines": [
       "VASU.4.5.4.16",
-      "VASU.4.5.1.11"
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.17"
      ]
     },
     {
@@ -4593,8 +4734,8 @@
      "point": "K:ordinal-position",
      "id": "teema-kevat",
      "title": "Ensimmäinen, toinen, kolmas",
-     "goal": "Lapsi käyttää järjestyslukuja jonossa.",
-     "activity": "Jonotetaan liukumäkeen ja sanotaan, monesko kukin on. Sivu sopii viisivuotiaille.",
+     "goal": "Käytämme järjestystä siellä, missä sitä oikeasti tarvitaan: liukumäessä, lentokentällä ja muuttolintujen jonossa.",
+     "activity": "Ulkona: jono liukumäkeen. Kuka on kolmantena? Entä heti hänen jälkeensä?",
      "types": [
       "K-320"
      ],
@@ -4602,7 +4743,7 @@
       "jarjestysluvut-helppo-kevat-k320-40"
      ],
      "lines": [
-      "VASU.4.5.4.8",
+      "VASU.4.5.4.5",
       "VASU.4.5.4.9"
      ]
     },
@@ -4611,12 +4752,11 @@
      "point": "P:birds-that-leave",
      "id": "teema-kevat",
      "title": "Kuka jäi, kuka palasi?",
-     "goal": "Lapsi tietää, että osa linnuista muuttaa ja osa jää Suomeen talveksi.",
-     "activity": "Talitiainen ja harakka jäivät, kurki ja pääskynen palaavat. Lapset lentävät salissa etelään ja takaisin.",
+     "goal": "Tutkimme lintuja, jotka olivat täällä koko talven, ja niitä, jotka lensivät pois ja tulevat nyt takaisin.",
+     "activity": "Kuka jäi? Muistellaan, keitä lintulaudalla kävi talvella.",
      "types": [
       "K-158"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -4630,7 +4770,7 @@
      "lines": [
       "VASU.4.5.4.17",
       "VASU.4.5.4.13",
-      "VASU.4.5.4.18"
+      "VASU.4.5.4.15"
      ]
     },
     {
@@ -4638,12 +4778,11 @@
      "point": "P:forest-bingo",
      "id": "teema-kevat",
      "title": "Kevätbingo",
-     "goal": "Lapsi etsii kevään merkkejä eri aisteilla.",
-     "activity": "Lähdetään ulos pareittain. Jos jotakin ei vielä löydy, tullaan viikon päästä uudestaan.",
+     "goal": "Lähdemme samaan metsään tai puistoon kahdesti ja annamme lasten löytää kevättä silmillä, korvilla ja käsillä.",
+     "activity": "Puhutaan metsän tavoista: mihin saa koskea, mitä vain katsotaan?",
      "types": [
       "K-998"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -4655,9 +4794,9 @@
       ]
      ],
      "lines": [
-      "VASU.4.5.4.15",
+      "VASU.4.5.4.1",
       "VASU.4.5.4.17",
-      "VASU.2.7.1.2"
+      "VASU.4.5.4.15"
      ]
     },
     {
@@ -4665,8 +4804,8 @@
      "point": "K:mazes",
      "id": "teema-kevat",
      "title": "Joutsen etsii pesänsä",
-     "goal": "Lapsi kulkee reitin pesälle.",
-     "activity": "Liu’utaan ensin salissa kuin joutsen. Harhareitiltä käännytään takaisin ilman kiirettä.",
+     "goal": "Kuljemme reittejä lattialla, pihalla ja paperilla ja huomaamme, että eksyminen on osa matkaa.",
+     "activity": "Liu’utaan salissa tyynyjen välissä joutsenen kotiin.",
      "types": [
       "K-405"
      ],
@@ -4691,7 +4830,7 @@
    "subject": "theme",
    "month": "April",
    "metaTitle": "Kierrätys ja luonnon hoito: teema 3–5-vuotiaille",
-   "metaDescription": "Kierrätyksen ja luonnon hoidon teemaviikko: {L} toimintaa lajittelusta, pullonpalautuksesta, kompostista ja korjaamisesta. Pienikin teko näkyy.",
+   "metaDescription": "Kierrätyksen ja luonnon hoidon teemaviikko: {L} toimintaa lajittelusta, pullonpalautuksesta, mullasta ja korjaamisesta. Pienikin teko näkyy pihalla.",
    "weeks": 1,
    "why": "Lumen alta paljastuu, mitä sinne on jäänyt, ja pihat siivotaan keväällä.",
    "viikko": {
@@ -4704,7 +4843,7 @@
     "kadet": "Kierrätyspajassa syntyy uutta vanhasta. Suunnitelma piirretään ensin.",
     "tutkiminen": "Mitä tapahtuu mullassa omenankuorelle ja muoville kuukaudessa?",
     "kirja": "Kuvakirja tavarasta, joka saa uuden kodin.",
-    "havainnoi": "Muistuttaako lapsi muita valon sammuttamisesta tai hanan sulkemisesta?",
+    "havainnoi": "Mitä lapsi tekee, kun valo jää päälle tai hana tippuu?",
     "turva": "Lasiin, neuloihin, tupakantumppeihin ja akkuihin ei kosketa: pysähdyn ja kutsun aikuisen. Kädet pestään."
    },
    "points": [
@@ -4712,18 +4851,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-luonto",
-     "title": "Löytö polun varrella",
-     "goal": "Lapsi miettii, mitä roskalle pitäisi tehdä.",
-     "activity": "Kirjan lapset löytävät metsästä vanhan ämpärin. Kuka siitä huolehtii, ja mitä siitä tulee?",
+     "title": "Minne tämä menee?",
+     "goal": "Ihmettelemme tyhjien tavaroiden seuraavaa matkaa ja nauramme hatulle, joka melkein joutui roskiin.",
+     "activity": "Ulkona: löytyykö polulta jotain, mikä ei kuulu luontoon?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-minnetamamenee",
+      "minikirjat-k631-minnetamamenee"
+     ],
+     "titles": {
+      "minikirjat-k629-minnetamamenee": "Minikirja: Minne tämä menee?",
+      "minikirjat-k631-minnetamamenee": "Lue ja juttele: Minne tämä menee?"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.4.21",
-      "VASU.4.5.4.14"
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.21"
      ]
     },
     {
@@ -4731,12 +4877,11 @@
      "point": "K:recycling",
      "id": "teema-luonto",
      "title": "Pullot ja tölkit palautukseen",
-     "goal": "Lapsi lajittelee pullot ja tölkit ja laskee ne.",
-     "activity": "Leikitään palautusautomaattia pahvilaatikosta. Lasketaan, montako pulloa meni sisään ja mitä kone tekee.",
+     "goal": "Leikimme kauppaa ja palautusautomaattia ja tutkimme, mikä kelpaa koneelle ja mihin muu menee.",
+     "activity": "Rakennetaan kone. Millainen ääni siitä kuuluu, kun se on tyytyväinen?",
      "types": [
       "K-141"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -4748,8 +4893,8 @@
       ]
      ],
      "lines": [
-      "VASU.4.5.4.5",
       "VASU.4.5.4.20",
+      "VASU.4.5.4.5",
       "VASU.4.5.4.25"
      ]
     },
@@ -4758,8 +4903,8 @@
      "point": "K:recycling",
      "id": "teema-luonto-mihin-tama-kuuluu",
      "title": "Mihin tämä kuuluu?",
-     "goal": "Lapsi vie jätteen oikeaan astiaan.",
-     "activity": "Lajitellaan ensin ryhmän omat puhtaat jätteet. Sivulla on samat astiat kuvina, ja oman kunnan ohje ratkaisee.",
+     "goal": "Lajittelemme ryhmän omaa jätettä ja annamme lasten perehtyä siihen, missä astiat ovat ja mitä niissä tapahtuu.",
+     "activity": "Aikuinen koputtaa, muut kuuntelevat: metallia, lasia vai muovia?",
      "types": [
       "K-357"
      ],
@@ -4776,12 +4921,11 @@
      "point": "P:peel-to-soil",
      "id": "teema-luonto",
      "title": "Kuoresta multaa",
-     "goal": "Lapsi tietää, että kasvin kuori muuttuu mullaksi.",
-     "activity": "Haudataan kuoria multaan läpinäkyvään purkkiin. Kuva piirretään alussa ja uudestaan viikkojen päästä.",
+     "goal": "Hautaamme banaaninkuoren multaan ja seuraamme sitä viikkokausia kuin pientä mysteeriä.",
+     "activity": "Haudataan kuori ja muovinpala, kumpikin omaan purkkiinsa.",
      "types": [
       "K-151"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -4793,9 +4937,9 @@
       ]
      ],
      "lines": [
-      "VASU.4.5.4.14",
-      "VASU.4.5.4.15",
-      "VASU.4.5.4.20"
+      "VASU.4.5.4.20",
+      "VASU.4.5.4.21",
+      "VASU.4.5.4.15"
      ]
     },
     {
@@ -4803,19 +4947,17 @@
      "point": "K:repair-not-throw-away",
      "id": "teema-luonto",
      "title": "Korjataan, ei heitetä pois",
-     "goal": "Lapsi keksii, miten rikkinäisen voi korjata.",
-     "activity": "Tuodaan yksi repeytynyt kirja ja yksi leikkiauto ilman pyörää. Lapset ehdottavat, aikuinen auttaa kädestä pitäen.",
+     "goal": "Annamme lasten huomata, mikä on rikki, ehdottaa korjausta ja olla mukana, kun se tehdään.",
+     "activity": "Kiertokävely: mikä meillä on rikki tai löysällä?",
      "types": [
       "K-976"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.3.14",
       "VASU.4.5.4.20",
       "VASU.4.5.2.16"
      ]
@@ -4825,8 +4967,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-luonto",
      "title": "Luontohylly",
-     "goal": "Lapsi piirtää viivat ja kertoo, mitä hyllyllä on.",
-     "activity": "Ryhmällä voi olla oma luontohylly. Sinne tuodaan vain irtonaista, ja lopuksi kaikki viedään takaisin.",
+     "goal": "Perustamme oman luontohyllyn ja annamme lasten piirtää, asetella ja kertoa siitä, mitä he ovat löytäneet.",
+     "activity": "Suurennuslasi kiertää. Mitä silmä ei nähnyt ilman sitä?",
      "types": [
       "K-428"
      ],
@@ -4864,26 +5006,33 @@
     "kadet": "Omat ruukut maalataan tai koristellaan nimellä ja kuvalla.",
     "tutkiminen": "Herne kostealla paperilla aikuisen hoitamassa läpinäkyvässä pussissa: mistä juuri lähtee?",
     "kirja": "Tietokirja, jossa näkyy myös se, mitä mullan alla tapahtuu.",
-    "havainnoi": "Jaksaako lapsi odottaa? Merkitään päivät yhdessä kalenteriin.",
-    "turva": "Siemenet, herneet ja pavut ovat vain aikuisen kädessä ja luvalla, koska ne sopivat nenään ja henkeen. Raakoja papuja ei maistella. Kädet pestään."
+    "havainnoi": "Miten lapsi odottaa? Merkitään päivät yhdessä kalenteriin.",
+    "turva": "Siemenet, herneet ja pavut ovat vain aikuisen kädessä ja luvalla, koska ne mahtuvat nenään ja voivat joutua henkitorveen. Raakoja papuja ei maistella. Kädet pestään."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-siemen",
-     "title": "Pieni siemen",
-     "goal": "Lapsi kertoo, mitä siemenestä tuli.",
-     "activity": "Pysähdytään ennen jokaista kääntöä: mitä luulet, että tapahtuu?",
+     "title": "Siemen ja kukka",
+     "goal": "Kuuntelemme, mitä mullan alla tapahtuu, ja annamme lasten ihmetellä, miten niin pienestä tulee niin suurta.",
+     "activity": "Siemen aikuisen kämmenellä. Mitä luulet, että siellä nukkuu?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-siemenjakukka",
+      "minikirjat-k631-siemenjakukka"
+     ],
+     "titles": {
+      "minikirjat-k629-siemenjakukka": "Minikirja: Siemen ja kukka",
+      "minikirjat-k631-siemenjakukka": "Lue ja juttele: Siemen ja kukka"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.4.13",
-      "VASU.4.5.4.24"
+      "VASU.4.5.4.24",
+      "VASU.4.5.4.13"
      ]
     },
     {
@@ -4891,8 +5040,8 @@
      "point": "K:story-sequencing",
      "id": "teema-siemen",
      "title": "Omena syödään: ensin, sitten, lopuksi",
-     "goal": "Lapsi laittaa kolme kuvaa järjestykseen.",
-     "activity": "Syödään välipalalla omena, ja aikuinen näyttää siemenkodan. Sitten järjestetään kuvat ja kerrotaan tarina.",
+     "goal": "Teemme tarinan jostain aivan tavallisesta, välipalaomenasta, ja lapsi saa kertoa sen omalla tavallaan.",
+     "activity": "Syödään omenaviipaleita istuen ja etsitään tähti.",
      "types": [
       "K-381"
      ],
@@ -4909,12 +5058,11 @@
      "point": "K:which-holds-more",
      "id": "teema-siemen",
      "title": "Kumpaan ruukkuun mahtuu enemmän multaa?",
-     "goal": "Lapsi vertaa ruukkujen vetoisuutta mukilla mitaten.",
-     "activity": "Arvataan, täytetään ja lasketaan mukilliset. Korkea ruukku ei aina voita, ja se yllättää.",
+     "goal": "Lapioimme, arvaamme ja mittaamme mukilla, ja nautimme siitä, että arvaus voi yllättää.",
+     "activity": "Kaadetaan multaa ruukusta toiseen. Meneekö yli vai jääkö tilaa?",
      "types": [
       "K-885"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -4927,6 +5075,7 @@
      ],
      "lines": [
       "VASU.4.5.4.9",
+      "VASU.4.5.4.5",
       "VASU.4.5.4.6"
      ]
     },
@@ -4935,8 +5084,8 @@
      "point": "K:plant-needs",
      "id": "teema-siemen",
      "title": "Mitä taimi tarvitsee?",
-     "goal": "Lapsi valitsee taimelle veden ja valon.",
-     "activity": "Verrataan ikkunan taimea ja kaapissa ollutta taimea. Lapsi kertoo parilleen, miksi valitsi ruukun.",
+     "goal": "Hoidamme taimia ja annamme lasten huomata itse, milloin kasvi voi hyvin ja milloin se kaipaa jotain.",
+     "activity": "Ulkona: etsitään taimia, jotka kasvavat hankalassa paikassa.",
      "types": [
       "K-376"
      ],
@@ -4945,7 +5094,8 @@
      ],
      "lines": [
       "VASU.4.5.4.24",
-      "VASU.4.5.4.15"
+      "VASU.4.5.4.15",
+      "VASU.4.5.4.19"
      ]
     },
     {
@@ -4953,20 +5103,18 @@
      "point": "K:seed-journal",
      "id": "teema-siemen",
      "title": "Minun siemenpäiväkirjani",
-     "goal": "Lapsi piirtää, miltä taimi näyttää eri päivinä.",
-     "activity": "Piirretään kerran viikossa. Neljän viikon päästä katsotaan kuvia peräkkäin: mitä opin huomaamaan?",
+     "goal": "Annamme lapsen seurata omaa siementään piirtäen ja huomata samalla, miten oma katse tarkentuu.",
+     "activity": "Pannaan päiväkirjan kanteen oma kuva ja siemenen nimi.",
      "types": [
       "K-702"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
-      "VASU.4.5.4.24",
-      "VASU.4.5.4.4",
+      "VASU.4.5.4.15",
       "VASU.2.7.1.7"
      ]
     },
@@ -4975,8 +5123,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-siemen",
      "title": "Kukkaruukku ikkunalla",
-     "goal": "Lapsi piirtää varren, lehdet ja ruukun viivoja pitkin.",
-     "activity": "Katsotaan ensin oikeaa kasvia läheltä. Lapsi saa lisätä kuvaan oman kukkansa.",
+     "goal": "Katsomme kasvia läheltä ja annamme jokaisen kuvata sitä omalla tavallaan, maalilla, savella tai kynällä.",
+     "activity": "Seurataan sormella varren matkaa mullasta lehden kärkeen.",
      "types": [
       "K-425"
      ],
@@ -4988,7 +5136,7 @@
      },
      "lines": [
       "VASU.4.5.2.11",
-      "VASU.4.5.5.3"
+      "VASU.4.5.2.10"
      ]
     }
    ]
@@ -5014,26 +5162,32 @@
     "kadet": "Silmikko pahvista tikun nenään: naamiota pidetään kädessä eikä sidota päähän.",
     "tutkiminen": "Miten serpentiini saadaan pyörimään? Kokeillaan paperisuikaleita.",
     "kirja": "Hassutteleva runo- tai kuvakirja, jossa sanat menevät sekaisin.",
-    "havainnoi": "Onko naamio lapsesta hauska vai pelottava? Lapsi valitsee itse.",
-    "turva": "Ilmapallot puhaltaa ja kerää aikuinen, ja rikkoutunut pallo viedään heti pois. Munkit paistaa aikuinen kuumassa öljyssä yksin keittiössä, ja lapset ovat sillä aikaa muualla."
+    "havainnoi": "Missä naamio on lapselle mukavin: kasvoilla, kädessä vai pöydällä? Hän valitsee itse.",
+    "turva": "Ilmapallot täyttää ja kerää aikuinen. Tyhjät pallot eivät ole lasten ulottuvilla, ja rikkoutuneen pallon palat viedään heti pois: ne voivat tukehduttaa. Munkit paistaa aikuinen kuumassa öljyssä yksin keittiössä, ja lapset ovat sillä aikaa muualla."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-vappu",
-     "title": "Vappukulkue",
-     "goal": "Lapsi nauraa hassulle ja keksii lisää.",
-     "activity": "Kirjassa kulkue kasvaa sivu sivulta. Lapset ehdottavat, kuka tulee seuraavaksi.",
+     "title": "Vappumunkit",
+     "goal": "Heittäydymme hassuiksi yhdessä ja annamme lasten keksiä, kuka vei munkin keskeltä palan.",
+     "activity": "Hassu asia joukossa: mikä aikuisessa on tänään pielessä?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-vappumunkit",
+      "minikirjat-k631-vappumunkit"
+     ],
+     "titles": {
+      "minikirjat-k629-vappumunkit": "Minikirja: Vappumunkit",
+      "minikirjat-k631-vappumunkit": "Lue ja juttele: Vappumunkit"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.1.8",
-      "VASU.4.5.2.1"
+      "VASU.4.5.1.8"
      ]
     },
     {
@@ -5041,21 +5195,19 @@
      "point": "K:finish-the-rhyme",
      "id": "teema-vappu",
      "title": "Miten hassu loru päättyy?",
-     "goal": "Lapsi keksii tai löytää sanan, joka rimmaa.",
-     "activity": "Aikuinen jättää viimeisen sanan pois. Kaikki sanat käyvät ensin, ja sitten etsitään kuvista se, joka soi samalla tavalla.",
+     "goal": "Leikimme sanoilla, jotka kuulostavat samalta, ja kelpuutamme kaikki, myös ne, joita ei ole olemassa.",
+     "activity": "Ulkona: huudetaan pihan poikki sana, ja toinen vastaa riimillä.",
      "types": [
       "K-187"
      ],
-     "sibling": true,
      "copies": [
       [
        8
       ]
      ],
      "lines": [
-      "VASU.4.5.1.11",
       "VASU.4.5.1.10",
-      "VASU.4.5.1.15"
+      "VASU.4.5.1.11"
      ]
     },
     {
@@ -5063,12 +5215,11 @@
      "point": "P:carnival-mask-mirror",
      "id": "teema-vappu",
      "title": "Naamion toinen puoli",
-     "goal": "Lapsi täydentää kuvan niin, että puolet ovat samanlaiset.",
-     "activity": "Taitetaan maalattu paperi kahtia ja katsotaan, mitä syntyy. Sivulla lapsi piirtää naamion toisen puolen.",
+     "goal": "Tutkimme, miten kaksi samanlaista puolta syntyy taittamalla ja peilaamalla, ja teemme naamioita, joihin kukin itse haluaa.",
+     "activity": "Taitetaan ja avataan: mitä maalista syntyi?",
      "types": [
       "K-992"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -5090,12 +5241,11 @@
      "point": "P:baking-steps",
      "id": "teema-vappu",
      "title": "Vapun munkit vaihe vaiheelta",
-     "goal": "Lapsi kertoo, mitä tehdään ensin ja mitä sitten.",
-     "activity": "Lapset sekoittavat ja muotoilevat. Munkit paistaa aikuinen yksin kuumassa öljyssä, kun lapset ovat muualla. Jäähtyneet munkit syödään yhdessä istuen.",
+     "goal": "Lapset saavat vaivata, pyörittää ja muotoilla taikinaa ja odottaa yhdessä, että munkit ovat valmiit.",
+     "activity": "Leikitään muovailuvahasta munkkeja ja pidetään kahvilaa.",
      "types": [
       "K-987"
      ],
-     "sibling": true,
      "copies": [
       [
        8,
@@ -5117,8 +5267,8 @@
      "point": "K:community-helpers",
      "id": "teema-vappu",
      "title": "Kuka tekee mitäkin työtä?",
-     "goal": "Lapsi yhdistää työn ja työvälineen.",
-     "activity": "Vappu on myös työn juhla. Haastatellaan päiväkodin keittäjää tai siistijää: mitä työssäsi tarvitset?",
+     "goal": "Tutustumme niihin, joiden työ näkyy päiväkodin arjessa, ja kysymme heiltä, mitä he työssään tarvitsevat.",
+     "activity": "Mitä kysyisit keittäjältä? Piirretään kysymys paperille.",
      "types": [
       "K-213"
      ],
@@ -5126,8 +5276,9 @@
       "luonnontieteen-yhdistaminen-helppo-k213-3"
      ],
      "lines": [
-      "VASU.4.5.3.8",
-      "VASU.4.5.4.29"
+      "VASU.4.5.1.2",
+      "VASU.4.5.4.23",
+      "VASU.4.5.3.8"
      ]
     },
     {
@@ -5135,8 +5286,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-vappu",
      "title": "Juhlahatut",
-     "goal": "Lapsi piirtää kolmion muotoisia hattuja.",
-     "activity": "Jokainen hattu saa oman kuvion. Sivu sopii neljä- ja viisivuotiaille.",
+     "goal": "Annamme lasten suunnitella, taitella ja koristella hattuja niin villisti kuin he haluavat.",
+     "activity": "Hattukauppa: sovitetaan, ostetaan ja vaihdetaan.",
      "types": [
       "K-423"
      ],
@@ -5147,8 +5298,8 @@
       "jaljenna-kuvat-k423-8": "Jäljennä: juhlahatut"
      },
      "lines": [
-      "VASU.4.5.2.10",
-      "VASU.4.5.5.3"
+      "VASU.4.5.2.14",
+      "VASU.4.5.2.17"
      ]
     }
    ]
@@ -5174,26 +5325,33 @@
     "kadet": "Kukkakimppu kierrätyspaperista ihmiselle, jonka lapsi valitsee.",
     "tutkiminen": "Valkoinen kukka värjättyyn veteen: minne väri kulkee?",
     "kirja": "Kuvakirja kiitoksesta, joka kulkee ihmiseltä toiselle.",
-    "havainnoi": "Ketkä ovat tämän lapsen tärkeät ihmiset juuri nyt?",
-    "turva": "Kukkia ei laiteta suuhun. Esimerkiksi kielo on myrkyllinen. Myrkytystietokeskus 0800 147 111 vastaa ympäri vuorokauden."
+    "havainnoi": "Mistä lapsi haluaa kiittää, ja millä tavalla?",
+    "turva": "Kukkia ei laiteta suuhun. Esimerkiksi kielo on myrkyllinen. Myrkytystietokeskus 0800 147 111 vastaa ympäri vuorokauden. Iho katsotaan illalla punkkien varalta."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kukat",
-     "title": "Kukkia jollekulle",
-     "goal": "Lapsi miettii, kenelle itse antaisi kukan.",
-     "activity": "Kirjan lapsi kiertää rapun ja jakaa kukkia. Kuka ilahtui, ja mistä sen näki?",
+     "title": "Voikukka",
+     "goal": "Annamme aikaa yhden tutun kukan katsomiseen ja mietimme, kenelle kukan tai puhalluksen lahjoittaisi.",
+     "activity": "Kenelle sinä antaisit kukan? Puhalletaan siemenet leikisti matkaan.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-voikukka",
+      "minikirjat-k631-voikukka"
+     ],
+     "titles": {
+      "minikirjat-k629-voikukka": "Minikirja: Voikukka",
+      "minikirjat-k631-voikukka": "Lue ja juttele: Voikukka"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.3.12",
-      "VASU.2.7.2.2"
+      "VASU.2.7.2.2",
+      "VASU.4.5.4.16"
      ]
     },
     {
@@ -5201,12 +5359,11 @@
      "point": "K:class-thank-you-note",
      "id": "teema-kukat",
      "title": "Kiitos sinulle",
-     "goal": "Lapsi tekee kiitoksen kuvin, viivoin ja leikkikirjoituksin.",
-     "activity": "Lapsi kertoo, mistä kiittää, ja aikuinen kirjoittaa sen. Vastaanottaja voi olla äiti, isä, mummi, hoitaja tai kaveri.",
+     "goal": "Lapsi saa kiittää ihmistä, jonka hän itse valitsee, piirtäen, maalaten, sanellen tai leikkikirjoituksella.",
+     "activity": "Kiitos ääneen, kädellä tai halauksella. Miten sinä tykkäät?",
      "types": [
       "K-880"
      ],
-     "sibling": true,
      "copies": [
       [
        8
@@ -5215,7 +5372,7 @@
      "lines": [
       "VASU.4.5.1.16",
       "VASU.2.7.2.2",
-      "VASU.4.5.1.14"
+      "VASU.4.5.3.12"
      ]
     },
     {
@@ -5223,12 +5380,11 @@
      "point": "P:flower-wreath-pattern",
      "id": "teema-kukat",
      "title": "Kukkaseppeleen kuvio",
-     "goal": "Lapsi jatkaa värien vuorottelua.",
-     "activity": "Seppele ladotaan ensin lattialle paperikukista. Kun kuvio toimii ympyrässä, se piirretään sivulle.",
+     "goal": "Ladomme isoa seppelettä yhdessä ja huomaamme, että ympyrällä kuvio palaa aina alkuunsa.",
+     "activity": "Tehdään paperikukkia kahdesta väristä. Montako jo on?",
      "types": [
       "K-147"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -5249,12 +5405,11 @@
      "point": "K:kita-garden",
      "id": "teema-kukat",
      "title": "Istutetaan yhdessä",
-     "goal": "Lapsi istuttaa taimen ja sopii, kuka kastelee.",
-     "activity": "Taimet siirretään laatikkoon tai isoon ruukkuun. Kasteluvuorot merkitään kuvilla.",
+     "goal": "Kaivamme, istutamme ja sovimme yhdessä, kuka kastelee ja mitä tehdään, kun kukaan ei muista.",
+     "activity": "Kokous: mitä istutamme, ja mihin aurinko paistaa?",
      "types": [
       "K-972"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -5263,7 +5418,7 @@
      "lines": [
       "VASU.4.5.4.14",
       "VASU.2.7.6.1",
-      "VASU.4.5.2.15"
+      "VASU.2.7.6.2"
      ]
     },
     {
@@ -5271,8 +5426,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-kukat",
      "title": "Perhosen polku kukalle",
-     "goal": "Lapsi piirtää viivan kukalle asti.",
-     "activity": "Lennetään ensin perhosena. Suora lento, mutkalento ja hyppivä lento näkyvät viivoissa.",
+     "goal": "Lennämme koko keholla suoraan, mutkitellen ja hyppien ja annamme liikkeen jatkua viivana.",
+     "activity": "Lennetään kukalta kukalle: suoraan, mutkitellen ja hyppien.",
      "types": [
       "K-236"
      ],
@@ -5284,7 +5439,7 @@
      },
      "lines": [
       "VASU.4.5.5.3",
-      "VASU.4.5.4.16"
+      "VASU.4.5.2.11"
      ]
     }
    ]
@@ -5310,7 +5465,7 @@
     "kadet": "Kaupunkimatto isolle kankaalle: teitä, taloja ja suojateitä.",
     "tutkiminen": "Mikä vierii pisimmälle rampilta? Mikä tekee pyörästä hyvän?",
     "kirja": "Kuvakirja bussimatkasta läpi kaupungin ja maaseudun.",
-    "havainnoi": "Pysähtyykö lapsi itse reunakivelle? Kehutaan pysähtymistä.",
+    "havainnoi": "Mitä lapsi tekee, kun reunakivi tulee vastaan? Kehutaan pysähtymistä.",
     "turva": "Tie ylitetään aina aikuisen kanssa. Vihreä valo ei yksin riitä: katsotaan, että autot ovat pysähtyneet. Kypärä kuuluu aina pyörään ja potkulautaan."
    },
    "points": [
@@ -5318,18 +5473,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-liikenne",
-     "title": "Bussi tulee",
-     "goal": "Lapsi kertoo, mitä matkan aikana tapahtui.",
-     "activity": "Kirjassa bussiin nousee monenlaisia matkustajia. Lapset arvaavat, minne kukin on menossa.",
+     "title": "Raitiovaunulla",
+     "goal": "Kuuntelemme matkakertomusta ja annamme lasten kertoa omista matkoistaan, lyhyistäkin.",
+     "activity": "Vaunu tuoleista: kuljettaja, matkustajat, vaunu- ja pyörätuolipaikka.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-raitiovaunulla",
+      "minikirjat-k631-raitiovaunulla"
+     ],
+     "titles": {
+      "minikirjat-k629-raitiovaunulla": "Minikirja: Raitiovaunulla",
+      "minikirjat-k631-raitiovaunulla": "Lue ja juttele: Raitiovaunulla"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.3.11",
-      "VASU.2.7.3.3"
+      "VASU.2.7.3.3",
+      "VASU.4.5.1.7"
      ]
     },
     {
@@ -5337,8 +5499,8 @@
      "point": "K:word-picture-match",
      "id": "teema-liikenne",
      "title": "Kulkuneuvojen nimiä",
-     "goal": "Lapsi nimeää kulkuneuvoja ja matkii niiden ääniä.",
-     "activity": "Lapsi vetää kortin ja tekee äänen, ja muut arvaavat. Hiljainen kulkuneuvo on kaikkein vaikein.",
+     "goal": "Leikimme äänillä, liikkeillä ja nimillä ja otamme mukaan myös kulkuneuvot, joita lapset itse käyttävät.",
+     "activity": "Ääniarvoitus: mikä kulkuneuvo kulkee huoneen läpi?",
      "types": [
       "K-324"
      ],
@@ -5358,8 +5520,8 @@
      "point": "K:heavy-light",
      "id": "teema-liikenne",
      "title": "Kumpi on painavampi?",
-     "goal": "Lapsi vertaa kahta kulkuneuvoa.",
-     "activity": "Työnnetään ensin tyhjää ja täyttä kärryä. Sivulla mietitään, kumpi painaa oikeassa elämässä enemmän.",
+     "goal": "Työnnämme, vedämme ja nostamme ja annamme lihasten kertoa, mikä painaa paljon ja mikä vähän.",
+     "activity": "Ulkona: tyhjä ja täysi kärry. Kumpi tarvitsee kaverin?",
      "types": [
       "K-038"
      ],
@@ -5376,8 +5538,8 @@
      "point": "K:transport-flying",
      "id": "teema-liikenne",
      "title": "Maalla, vedessä vai ilmassa?",
-     "goal": "Lapsi lajittelee kulkuneuvot kulkupaikan mukaan.",
-     "activity": "Sininen, vihreä ja valkoinen kangas ovat vesi, maa ja ilma. Lelut viedään paikoilleen ennen sivua.",
+     "goal": "Annamme lasten rakentaa lattialle maailman, jossa on tietä, vettä ja taivasta, ja päättää, kuka kulkee missäkin.",
+     "activity": "Kolme kangasta ja laatikollinen kulkuneuvoja. Kuka menee minne?",
      "types": [
       "K-210"
      ],
@@ -5386,6 +5548,7 @@
      ],
      "lines": [
       "VASU.4.5.4.5",
+      "VASU.2.7.4.1",
       "VASU.4.5.4.23"
      ]
     },
@@ -5394,8 +5557,8 @@
      "point": "K:road-safety",
      "id": "teema-liikenne",
      "title": "Punainen vai vihreä?",
-     "goal": "Lapsi tietää, milloin seisotaan ja milloin saa lähteä aikuisen kanssa.",
-     "activity": "Harjoitellaan leikkivaloilla salissa ja sitten oikealla suojatiellä käsi kädessä.",
+     "goal": "Harjoittelemme pysähtymistä leikissä ja oikealla kadulla ja teemme siitä jotain, mistä iloitaan yhdessä.",
+     "activity": "Punainen, vihreä: seis ja liikkeelle. Kuka on valo?",
      "types": [
       "K-369"
      ],
@@ -5404,6 +5567,7 @@
      ],
      "lines": [
       "VASU.4.5.5.15",
+      "VASU.2.7.3.3",
       "VASU.4.5.5.14"
      ]
     },
@@ -5412,8 +5576,8 @@
      "point": "K:road-safety",
      "id": "teema-liikenne-mika-valo-palaa",
      "title": "Mikä valo palaa?",
-     "goal": "Lapsi värittää sen lampun, jolla on säteet.",
-     "activity": "Katsotaan oikeita liikennevaloja pidempään: mitä tapahtuu, ennen kuin valo vaihtuu? Sivu sopii neljä- ja viisivuotiaille.",
+     "goal": "Katsomme oikeita liikennevaloja pitkään ja tutkimme, miten ne toimivat ja kenelle ne puhuvat.",
+     "activity": "Tehdään valot: kolme pyöreää lautasta ja taskulamppu taakse.",
      "types": [
       "K-373"
      ],
@@ -5430,12 +5594,11 @@
      "point": "P:movement-course",
      "id": "teema-liikenne",
      "title": "Liikennerata pihalla",
-     "goal": "Lapsi pysähtyy, kiertää ja väistää.",
-     "activity": "Rata piirretään katuliiduilla: suojatie, ympyrä ja parkkipaikka. Lapset suunnittelevat merkit itse.",
+     "goal": "Annamme lasten piirtää, rakentaa ja ajaa omaa rataa ja sopia säännöistä, jotka sopivat kaikille.",
+     "activity": "Ulkona: piirretään rata yhdessä. Mitä siihen vielä tarvitaan?",
      "types": [
       "K-152"
      ],
-     "sibling": true,
      "copies": [
       [
        8,
@@ -5449,7 +5612,7 @@
      "lines": [
       "VASU.4.5.5.3",
       "VASU.4.5.5.15",
-      "VASU.4.5.4.9"
+      "VASU.4.5.5.1"
      ]
     }
    ]
@@ -5475,26 +5638,33 @@
     "kadet": "Lammas villasta ja pahvista, tai aidattu maatila laatikkoon.",
     "tutkiminen": "Mitä eläimestä saadaan? Tunnustellaan villaa ja katsotaan maidon matkaa.",
     "kirja": "Kuvakirja tilan päivästä aikaisesta aamusta iltaan.",
-    "havainnoi": "Kuka pelkää eläimiä, kenellä on allergia? Kukaan ei joudu lähelle.",
-    "turva": "Eläimeen kosketaan vain, kun omistaja ja aikuinen antavat luvan, eikä syövää eläintä häiritä. Kädet pestään eläinten jälkeen aina ennen evästä."
+    "havainnoi": "Miten lapsi lähestyy eläintä: heti, hitaasti vai kauempaa? Kukaan ei joudu lähelle.",
+    "turva": "Eläimeen kosketaan vain, kun omistaja ja aikuinen antavat luvan, eikä syövää eläintä häiritä. Allergiat tarkistetaan. Kädet pestään saippualla heti eläinten jälkeen ja aina ennen evästä, eväät syödään muualla kuin eläinten luona, eikä tilalla juoda raakamaitoa."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-elaimet",
-     "title": "Kuka huutaa määää?",
-     "goal": "Lapsi matkii ääniä ja muuttaa niiden sävyä.",
-     "activity": "Sama ”mää” voi olla iloinen, nälkäinen tai peloissaan. Kokeillaan kaikki kolme.",
+     "title": "Lasken lampaat",
+     "goal": "Kutsumme lapset laskemaan, eksymään laskuissa ja aloittamaan alusta, sillä juuri siitä kirja saa hauskuutensa.",
+     "activity": "Lampaat hyppäävät aidan yli. Kuka juoksee väärään aikaan?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-laskenlampaat",
+      "minikirjat-k631-laskenlampaat"
+     ],
+     "titles": {
+      "minikirjat-k629-laskenlampaat": "Minikirja: Lasken lampaat",
+      "minikirjat-k631-laskenlampaat": "Lue ja juttele: Lasken lampaat"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.1.5",
-      "VASU.4.5.4.17"
+      "VASU.4.5.4.7"
      ]
     },
     {
@@ -5502,8 +5672,8 @@
      "point": "K:word-picture-match",
      "id": "teema-elaimet",
      "title": "Lemmikkien nimiä",
-     "goal": "Lapsi nimeää tuttuja lemmikkejä.",
-     "activity": "Kaikilla ei ole lemmikkiä. Lapsi saa kertoa keksitystä lemmikistä, ja sekin saa nimen.",
+     "goal": "Annamme jokaiselle mahdollisuuden kertoa eläimestä, oikeasta tai keksitystä, ja antaa sille nimen.",
+     "activity": "Näkymätön lemmikki säkistä. Mikä sen nimi on?",
      "types": [
       "K-324"
      ],
@@ -5523,8 +5693,8 @@
      "point": "K:dot-to-dot-sequence",
      "id": "teema-elaimet",
      "title": "Pisteestä pisteeseen: kana",
-     "goal": "Lapsi seuraa lukuja yhdestä kymmeneen aikuisen tukemana.",
-     "activity": "Lasketaan ensin kananmunat kennoon. Sivu sopii viisivuotiaille, ja aikuinen sanoo luvut mukana.",
+     "goal": "Laskemme leikkikanalan munia ja annamme niiden, joita luvut kiehtovat, etsiä kuvan pisteiden takaa.",
+     "activity": "Ulkona: piirretään liidulla numeroita ja hypätään niiden luo.",
      "types": [
       "K-294"
      ],
@@ -5541,8 +5711,8 @@
      "point": "K:animal-babies",
      "id": "teema-elaimet",
      "title": "Kenen poikanen?",
-     "goal": "Lapsi yhdistää poikasen ja aikuisen eläimen.",
-     "activity": "Mikä on lampaan poikanen nimeltään? Perhosella poikanen näyttää aivan toiselta, ja sitä saa ihmetellä.",
+     "goal": "Ihmettelemme eläinten poikasia, joista toiset ovat emonsa näköisiä ja toiset aivan jotain muuta.",
+     "activity": "Pehmojen etsintä: kuka kuuluu kenelle?",
      "types": [
       "K-205"
      ],
@@ -5551,7 +5721,7 @@
      ],
      "lines": [
       "VASU.4.5.4.17",
-      "VASU.4.5.3.7"
+      "VASU.4.5.4.16"
      ]
     },
     {
@@ -5559,12 +5729,11 @@
      "point": "K:caring-for-animals",
      "id": "teema-elaimet",
      "title": "Eläin tarvitsee hoitoa",
-     "goal": "Lapsi tietää, että eläin tarvitsee ruokaa, vettä, lepoa ja ystävällisyyttä.",
-     "activity": "Hoidetaan pehmoeläimiä koko viikko vuorolistan mukaan. Mitä tapahtuu, jos hoitaja unohtaa?",
+     "goal": "Hoidamme eläimiä leikissä ja oikeasti ja opettelemme huomaamaan, milloin eläin haluaa olla rauhassa.",
+     "activity": "Pehmokoira muuttaa meille. Tehdään sille hoitolista.",
      "types": [
       "K-971"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -5581,8 +5750,8 @@
      "point": "K:mazes",
      "id": "teema-elaimet",
      "title": "Karitsa löytää heinät",
-     "goal": "Lapsi löytää karitsan reitin.",
-     "activity": "Kontataan ensin pöytien ali heinien luo. Sivulla sormi, sitten kynä.",
+     "goal": "Rakennamme reittejä, joilla ryömitään, kierretään ja palataan, ja annamme lasten rakentaa ne uusiksi.",
+     "activity": "Tunneli pöytien alle, heinät toiseen päähän.",
      "types": [
       "K-405"
      ],
@@ -5602,8 +5771,8 @@
      "point": "K:mazes",
      "id": "teema-elaimet-poikanen-loytaa-emon-luo",
      "title": "Poikanen löytää emon luo",
-     "goal": "Lapsi etsii reitin poikaselta emolle.",
-     "activity": "Yksi reitti kerrallaan. Kun poikanen pääsee perille, tehdään sen iloinen ääni.",
+     "goal": "Leikimme kadottamista ja löytämistä, joka on tässä iässä tärkeää, ja huolehdimme, että loppu on aina onnellinen.",
+     "activity": "Piip! Silmät kiinni etsitään tipu pelkän äänen avulla.",
      "types": [
       "K-408"
      ],
@@ -5649,18 +5818,25 @@
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-otokat",
-     "title": "Leppäkerttu kämmenellä",
-     "goal": "Lapsi kertoo, miten pientä eläintä kohdellaan.",
-     "activity": "Kirjan lapsi odottaa, että leppäkerttu tulee itse. Lopussa se lentää pois, ja niin saa tapahtua.",
+     "title": "Perhonen",
+     "goal": "Harjoittelemme lasten kanssa taitoa, joka on monelle uusi: olla niin hiljaa, että jotain uskaltaa tulla lähelle.",
+     "activity": "Kukka ja perhoset: istutaan hiljaa, lennetään hiljaa.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-perhonen",
+      "minikirjat-k631-perhonen"
+     ],
+     "titles": {
+      "minikirjat-k629-perhonen": "Minikirja: Perhonen",
+      "minikirjat-k631-perhonen": "Lue ja juttele: Perhonen"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.19",
-      "VASU.4.5.4.16"
+      "VASU.4.5.4.15"
      ]
     },
     {
@@ -5668,8 +5844,8 @@
      "point": "K:word-picture-match",
      "id": "teema-otokat",
      "title": "Ötököiden nimiä",
-     "goal": "Lapsi nimeää pieniä eläimiä.",
-     "activity": "Kortit otetaan mukaan pihalle. Mikä nähtiin, mikä kuultiin, mikä jäi piiloon?",
+     "goal": "Viemme kortit pihalle ja annamme lasten tutustua pieniin asukkaisiin nimeltä, myös niihin, jotka vähän inhottavat.",
+     "activity": "Kuunnellaan ininää, surinaa ja hiljaisuutta. Kuka se oli?",
      "types": [
       "K-324"
      ],
@@ -5689,8 +5865,8 @@
      "point": "K:shadow-closure",
      "id": "teema-otokat",
      "title": "Ötökän varjo",
-     "goal": "Lapsi tunnistaa ötökän ääriviivasta.",
-     "activity": "Tehdään sormista perhosen ja hämähäkin varjo auringossa. Sivulla yhdistetään kuva ja varjo.",
+     "goal": "Leikimme varjoilla auringossa ja lampun edessä ja annamme lasten hämmentyä siitä, mitä muoto kertoo.",
+     "activity": "Sormien ötökät seinällä. Kuka tunnistaa kaverin eläimen?",
      "types": [
       "K-057"
      ],
@@ -5707,12 +5883,11 @@
      "point": "P:caterpillar-to-butterfly",
      "id": "teema-otokat",
      "title": "Toukasta nokkosperhoseksi",
-     "goal": "Lapsi laittaa perhosen kasvun vaiheet järjestykseen.",
-     "activity": "Muna, toukka, kotelo ja perhonen leikitään peitossa. Nokkosta katsotaan mutta ei kosketa.",
+     "goal": "Eläydymme muutokseen, jossa sama eläin on ensin muna, sitten toukka, kotelo ja lopuksi perhonen.",
+     "activity": "Muna, toukka, kotelo, perhonen: leikitään koko matka.",
      "types": [
       "K-996"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -5726,7 +5901,7 @@
      "lines": [
       "VASU.4.5.4.13",
       "VASU.4.5.4.15",
-      "VASU.4.5.3.7"
+      "VASU.4.5.4.17"
      ]
     },
     {
@@ -5734,12 +5909,11 @@
      "point": "K:garden-minibeasts",
      "id": "teema-otokat",
      "title": "Kuka asuu kiven alla?",
-     "goal": "Lapsi löytää pieniä eläimiä ja etsii niistä tietoa.",
-     "activity": "Kivi nostetaan ja lasketaan varovasti takaisin. Löydetty eläin etsitään aikuisen kanssa kirjasta tai lajisovelluksesta.",
+     "goal": "Käymme pienten eläinten kotona vieraina: nostamme varovasti kattoa, katsomme ja suljemme sen taas.",
+     "activity": "Ulkona: koputetaan kiveen, kurkistetaan ja lasketaan se takaisin.",
      "types": [
       "K-973"
      ],
-     "sibling": true,
      "copies": [
       [
        7
@@ -5756,8 +5930,8 @@
      "point": "K:mazes",
      "id": "teema-otokat",
      "title": "Leppäkerttu lentää kukalle",
-     "goal": "Lapsi seuraa helppoa reittiä.",
-     "activity": "Ensin lentää sormi. Pienimmille sivun voi tulostaa isona ja kulkea leluautolla.",
+     "goal": "Annamme pienen matkan kasvaa isoksi: lapsi liikkuu reitillä ensin itse ja vie sen vasta sitten kynän kärjellä.",
+     "activity": "Lauletaan ”Hämä-hämä-häkki” uusilla ötököillä.",
      "types": [
       "K-406"
      ],
@@ -5789,31 +5963,38 @@
     "aamupiiri": "Vesiämpäri keskellä piiriä. Mitä vesi voi tehdä: tippua, virrata, olla hiljaa?",
     "loru": "Lirun, larun, loiskis vaan, / vesi kulkee kannustaan. / Kala katsoo pinnan alta: / kuka siellä nauraa?",
     "laulu": "”Ukko Nooa” hassuin säkein",
-    "liikunta": "Uidaan kuin sammakko, kelluen kuin lehti ja tanssien kuin kaisla.",
+    "liikunta": "Uidaan kuin sammakko, kellutaan kuin lehti ja tanssitaan kuin kaisla.",
     "ulkoilu": "Vesirata pihalle kouruista, purkeista ja ämpäreistä.",
     "leikki": "Satama ja kalastajat: magneettiongen koukkuna on iso magneetti, joka ei mahdu suuhun.",
     "kadet": "Maalataan pelkällä vedellä asfalttiin ja katsotaan, minne kuva katoaa.",
     "tutkiminen": "Miksi lätäkkö kutistui? Piirretään reuna liidulla aamulla ja iltapäivällä.",
     "kirja": "Kuvakirja järvestä pinnan alta katsottuna.",
-    "havainnoi": "Tuntuuko vesi lapsesta hauskalta vai jännittävältä? Edetään lapsen tahtiin.",
-    "turva": "Yksi aikuinen vain katsoo vettä, ja lapset ovat käden mitan päässä. Laiturilla on pelastusliivit. Vesiastiat tyhjennetään heti leikin jälkeen."
+    "havainnoi": "Mikä vedessä houkuttelee, mikä jännittää? Edetään lapsen tahtiin.",
+    "turva": "Yksi aikuinen vain katsoo vettä, ja lapset ovat käden mitan päässä. Laiturilla ja veneessä pelastusliivit ovat päällä. Vesiastiat tyhjennetään heti leikin jälkeen."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-vesi",
-     "title": "Järven rannalla",
-     "goal": "Lapsi kertoo, mitä rannalla näkee ja kuulee.",
-     "activity": "Kirja päättyy eväisiin pyyhkeellä. Etsitään joka aukeamalta se aikuinen, joka katsoo lapsia.",
+     "title": "Järvellä",
+     "goal": "Leikimme veneretkeä kuivalla maalla niin monta kertaa, että liivit, aikuinen ja istuminen tuntuvat osalta leikkiä.",
+     "activity": "Vene matolla: liivit ensin, istutaan, sitten soudetaan.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-jarvella",
+      "minikirjat-k631-jarvella"
+     ],
+     "titles": {
+      "minikirjat-k629-jarvella": "Minikirja: Järvellä",
+      "minikirjat-k631-jarvella": "Lue ja juttele: Järvellä"
+     },
      "lines": [
       "VASU.4.5.1.12",
-      "VASU.4.5.4.1",
+      "VASU.4.5.5.16",
       "VASU.4.5.4.15"
      ]
     },
@@ -5822,12 +6003,11 @@
      "point": "K:which-holds-more",
      "id": "teema-vesi",
      "title": "Vesileikki: kumpaan mahtuu enemmän?",
-     "goal": "Lapsi vertaa astioita kaatamalla vettä.",
-     "activity": "Kaadetaan täydestä tyhjään. Meneekö yli vai jääkö tilaa? Leikki sopii parhaiten pihalle.",
+     "goal": "Annamme lasten kaataa, valuttaa ja läikyttää pihalla niin kauan, että he alkavat itse vertailla.",
+     "activity": "Ulkona: vesirata kouruista, purkeista ja ämpäreistä.",
      "types": [
       "K-885"
      ],
-     "sibling": true,
      "copies": [
       [
        8,
@@ -5848,12 +6028,11 @@
      "point": "P:safe-at-the-water",
      "id": "teema-vesi",
      "title": "Turvassa rannalla",
-     "goal": "Lapsi tietää, että veteen mennään vain aikuisen kanssa.",
-     "activity": "Näytellään hiekkalaatikolla: pysähdyn, etsin aikuisen, odotan, menemme yhdessä. Uimataito ei korvaa aikuista.",
+     "goal": "Aikuiset pitävät huolen turvallisuudesta, ja leikin avulla rannan tavat tulevat lapsille tutuiksi.",
+     "activity": "Nalle rannalla: pysähdy, etsi aikuinen, menkää yhdessä.",
      "types": [
       "K-159"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -5875,8 +6054,8 @@
      "point": "K:sink-float",
      "id": "teema-vesi",
      "title": "Kelluuko vai uppoaako?",
-     "goal": "Lapsi arvaa, kokeilee ja kertoo tuloksen.",
-     "activity": "Aikuinen on saavin vieressä koko ajan. Kokeillaan kiveä, lehteä, lusikkaa ja keppiä ennen kuin piirretään tulos sivulle.",
+     "goal": "Annamme arvausten lentää, kokeilemme jokaisen ja iloitsemme eniten niistä, jotka menivät toisin kuin luulimme.",
+     "activity": "Arvataan omena. Kädet ylös, jos se kelluu.",
      "types": [
       "K-384"
      ],
@@ -5894,8 +6073,8 @@
      "point": "K:mazes",
      "id": "teema-vesi",
      "title": "Purjevene löytää saaren",
-     "goal": "Lapsi löytää veneelle reitin.",
-     "activity": "Puhalletaan ensin pahvivenettä saavissa. Sitten vene kulkee paperilla.",
+     "goal": "Puhallamme, leyhyttelemme ja luotsaamme veneitä ja annamme lasten keksiä, mitä saarella odottaa.",
+     "activity": "Rakennetaan veneitä kaarnasta ja lehdestä. Pysyykö purje?",
      "types": [
       "K-407"
      ],
@@ -5914,9 +6093,9 @@
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "teema-vesi",
-     "title": "Järven kalat: jäljennä ja laske",
-     "goal": "Lapsi piirtää kalat ja laskee ne.",
-     "activity": "Uidaan parvena samaan suuntaan. Jokainen kala saa sivulla oman värinsä.",
+     "title": "Järven kalat",
+     "goal": "Uimme, laulamme ja maalaamme kaloja ja annamme lasten luoda yhteisen järven, johon mahtuu kaikki.",
+     "activity": "Uidaan parvena. Kuka kääntää parven?",
      "types": [
       "K-427"
      ],
@@ -5924,9 +6103,10 @@
       "jaljenna-kuvat-helppo-k427-3"
      ],
      "titles": {
-      "jaljenna-kuvat-helppo-k427-3": "Jäljennä: järven kalat: jäljennä ja laske"
+      "jaljenna-kuvat-helppo-k427-3": "Jäljennä: järven kalat"
      },
      "lines": [
+      "VASU.4.5.2.10",
       "VASU.4.5.4.7",
       "VASU.4.5.5.3"
      ]
@@ -5948,28 +6128,35 @@
     "aamupiiri": "Nukuitko, vaikka oli valoisaa? Mistä tietää, että on yö?",
     "loru": "Koivu ovella, / lippu tangossa, / aurinko ei malttaisi / mennä nukkumaan.",
     "laulu": "”Kalliolle kukkulalle” (vanha kansanlaulu)",
-    "liikunta": "Juhannustanssit nurmikolla ja säkkijuoksu ilman voittajaa.",
+    "liikunta": "Juhannustanssit nurmikolla ja säkkijuoksu, jossa kaikki pääsevät maaliin.",
     "ulkoilu": "Eväsretki ja pihan vanhat leikit. Juodaan usein ja etsitään varjoa.",
     "leikki": "Kesämökki: sauna, laituri ja soutuvene laatikoista.",
     "kadet": "Seppele niistä kukista, joita saa poimia. Se ripustetaan oveen.",
     "tutkiminen": "Missä varjo on aamulla, missä iltapäivällä? Piirretään oma varjo asfalttiin.",
     "kirja": "Kuvakirja kesäyöstä, jolloin mikään ei malta nukkua.",
     "havainnoi": "Mitä lapsi muistaa vuodesta? Katsotaan kasvun kansiota yhdessä.",
-    "turva": "Kokolla on aina aikuinen, ja metsäpalovaroituksen aikana avotulta ei sytytetä. Aurinkorasvaa, hattu ja vettä. Punkit etsitään ulkoilun jälkeen."
+    "turva": "Kokolla on aina aikuinen, eikä avotulta sytytetä maastopalovaroituksen aikana. Ollaan varjossa, hattu päässä, ja muistetaan aurinkovoide ja vesi. Kieloa, leinikkiä ja lupiinia ei poimita: ne ovat myrkyllisiä. Iho katsotaan illalla punkkien varalta."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-juhannus",
-     "title": "Valoisa yö",
-     "goal": "Lapsi kertoo, miltä kesäyö näyttää.",
-     "activity": "Kirjan lapsi herää yöllä, ja ulkona on yhä valoisaa. Miten sinä nukahdat kesällä?",
+     "title": "Yö ilman pimeää",
+     "goal": "Annamme lasten ihmetellä yötä, jona aurinko tuskin nukkuu, ja kertoa, jos he haluavat, millaisia kesäillat ovat.",
+     "activity": "Hyvää yötä keskellä päivää. Mistä tietää, että on yö?",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-yoilmanpimeaa",
+      "minikirjat-k631-yoilmanpimeaa"
+     ],
+     "titles": {
+      "minikirjat-k629-yoilmanpimeaa": "Minikirja: Yö ilman pimeää",
+      "minikirjat-k631-yoilmanpimeaa": "Lue ja juttele: Yö ilman pimeää"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.4.5.4.13",
@@ -5981,8 +6168,8 @@
      "point": "K:word-picture-match",
      "id": "teema-juhannus",
      "title": "Kesän sanoja",
-     "goal": "Lapsi nimeää kesän asioita ja kertoo, mitä tekisi niillä.",
-     "activity": "Kortit piilotetaan pihalle. Kun kortti löytyy, siitä kerrotaan yksi asia.",
+     "goal": "Piilotamme sanoja pihalle ja annamme lasten keksiä niille käyttöä ja kertoa, mikä heille on kesää.",
+     "activity": "Ulkona: etsitään kadonnut kesä. Missä kortit ovat?",
      "types": [
       "K-324"
      ],
@@ -5993,8 +6180,8 @@
       "kuvakortit-helppo-kesa-k324-78": "Kuvakortit: kesän sanoja"
      },
      "lines": [
-      "VASU.4.5.4.16",
-      "VASU.4.5.1.11"
+      "VASU.4.5.1.11",
+      "VASU.4.5.4.16"
      ]
     },
     {
@@ -6002,12 +6189,11 @@
      "point": "P:flower-wreath-pattern",
      "id": "teema-juhannus",
      "title": "Juhannusseppele",
-     "goal": "Lapsi jatkaa kolmen kukan kuviota.",
-     "activity": "Tehdään ensin oikea seppele tai sen malli lattialle. Sivulla on kesän kukkia, jotka lapset tuntevat.",
+     "goal": "Keräämme ja sommittelemme kesän kukkia, sovimme, mitä saa poimia, ja annamme seppeleen kasvaa yhteisvoimin.",
+     "activity": "Ulkona: tutustutaan kukkiin. Mitkä saa poimia?",
      "types": [
       "K-147"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -6020,7 +6206,8 @@
      ],
      "lines": [
       "VASU.4.5.4.5",
-      "VASU.2.7.2.6"
+      "VASU.2.7.2.6",
+      "VASU.4.5.4.4"
      ]
     },
     {
@@ -6028,12 +6215,11 @@
      "point": "P:bonfire-distance",
      "id": "teema-juhannus",
      "title": "Kokko ja turvallinen matka",
-     "goal": "Lapsi tietää, että tulesta pysytään kaukana aikuisen vieressä.",
-     "activity": "Köysi maassa näyttää rajan. Leikitään kokolla, jonka liekit ovat kangasta. Kuka saa sytyttää? Vain aikuinen.",
+     "goal": "Tulesta huolehtii aina aikuinen, ja lapset saavat leikin kautta kokea, miltä köyden ulkopuolella istuminen tuntuu.",
+     "activity": "Kangaskokko: missä köysi kulkee, ja kuka istuu kenen vieressä?",
      "types": [
       "K-146"
      ],
-     "sibling": true,
      "copies": [
       [
        6,
@@ -6045,9 +6231,9 @@
       ]
      ],
      "lines": [
-      "VASU.4.5.5.14",
       "VASU.4.5.5.16",
-      "VASU.2.7.3.3"
+      "VASU.2.7.3.3",
+      "VASU.4.5.5.14"
      ]
     },
     {
@@ -6055,12 +6241,11 @@
      "point": "P:forest-bingo",
      "id": "teema-juhannus",
      "title": "Kesäbingo",
-     "goal": "Lapsi etsii kesän merkkejä ja jättää paikan siistiksi.",
-     "activity": "Bingossa on myös tehtävä: tuo oma roska takaisin. Tuntematonta marjaa ei syödä.",
+     "goal": "Lähdemme metsään tai puistoon ilman kiirettä ja annamme lasten päättää, minkä luona viivytään.",
+     "activity": "Mitä otetaan mukaan? Vettä, eväät ja tyhjä roskapussi.",
      "types": [
       "K-998"
      ],
-     "sibling": true,
      "copies": [
       [
        8,
@@ -6073,7 +6258,7 @@
      ],
      "lines": [
       "VASU.4.5.4.15",
-      "VASU.4.5.4.17",
+      "VASU.4.5.4.1",
       "VASU.4.5.4.20"
      ]
     },
@@ -6082,8 +6267,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-juhannus",
      "title": "Eväsretki viltillä",
-     "goal": "Lapsi piirtää kuvan viivat ja värittää.",
-     "activity": "Sivu sopii neljä- ja viisivuotiaille. Pienemmät värittävät eväistä yhden.",
+     "goal": "Suunnittelemme retken yhdessä, syömme ulkona ja annamme muistojen jatkua kuvina ja leikkinä.",
+     "activity": "Kokous: mitä koriin? Aikuinen piirtää listan.",
      "types": [
       "K-425"
      ],
@@ -6095,7 +6280,8 @@
      },
      "lines": [
       "VASU.4.5.2.11",
-      "VASU.4.5.5.3"
+      "VASU.4.5.5.3",
+      "VASU.4.5.5.9"
      ]
     }
    ]
@@ -6121,22 +6307,29 @@
     "kadet": "Yhteinen kesäkuva, johon jokainen lisää jotain sinä päivänä, jona on paikalla.",
     "tutkiminen": "Mitä uudella pihalla on, mitä omalla ei ole?",
     "kirja": "Lyhyitä kirjoja, joista ehtii lukea kokonaisen yhdellä istumalla.",
-    "havainnoi": "Miten lapsi etsii turvaa uudessa paikassa? Yksi aikuinen on lapsen oma aikuinen.",
-    "turva": "Allergiat, lääkkeet, hakijat ja unitavat kysytään etukäteen omasta päiväkodista. Lapset lasketaan usein. Helteellä ollaan varjossa ja juodaan."
+    "havainnoi": "Mikä uudessa paikassa auttaa lapsen leikkiin? Yksi aikuinen on hänen oma aikuisensa.",
+    "turva": "Allergiat, lääkkeet, hakijat ja unitavat kysytään etukäteen omasta päiväkodista. Lapset lasketaan usein. Helteellä ollaan varjossa ja juodaan usein, hattu on päässä ja aurinkovoide sovitaan huoltajien kanssa. Iho katsotaan illalla punkkien varalta."
    },
    "points": [
     {
      "strand": "literacy",
      "point": "K:read-picture-book",
      "id": "teema-kesa",
-     "title": "Uusi kaveri päivystyksessä",
-     "goal": "Lapsi miettii, mikä auttaa uudessa paikassa.",
-     "activity": "Kirjan lapsi tuo mukanaan yhden oman lelun. Mitä sinä ottaisit mukaan?",
+     "title": "Pieni teltta",
+     "goal": "Autamme lapsia löytämään uudesta paikasta oman pienen kolon ja tuntemaan, että mukaan mahtuu.",
+     "activity": "Rakennetaan pesä: lakana, tyynyt ja tuttu lelu mukaan.",
      "types": [
       "K-629",
       "K-631"
      ],
-     "sibling": true,
+     "pages": [
+      "minikirjat-k629-pieniteltta",
+      "minikirjat-k631-pieniteltta"
+     ],
+     "titles": {
+      "minikirjat-k629-pieniteltta": "Minikirja: Pieni teltta",
+      "minikirjat-k631-pieniteltta": "Lue ja juttele: Pieni teltta"
+     },
      "lines": [
       "VASU.4.5.1.12",
       "VASU.2.7.2.1",
@@ -6148,12 +6341,11 @@
      "point": "K:greet-ask-and-tell",
      "id": "teema-kesa",
      "title": "Uusi ryhmä, uudet nimet",
-     "goal": "Lapsi kysyy toisen nimeä ja kertoo omansa.",
-     "activity": "Lapset kiertävät pareittain ja kysyvät yhden asian: mikä on lempileikkisi? Aikuinen auttaa alkuun.",
+     "goal": "Annamme uusille kavereille monta tapaa tutustua, myös niille, joita puhuminen ei huvita vielä.",
+     "activity": "Pallo vierii: nimi, vilkutus tai molemmat.",
      "types": [
       "K-922"
      ],
-     "sibling": true,
      "copies": [
       [
        8
@@ -6169,13 +6361,12 @@
      "strand": "math",
      "point": "K:what-is-missing",
      "id": "teema-kesa",
-     "title": "Mitä eväskorista puuttuu?",
-     "goal": "Lapsi muistaa korin tavarat ja huomaa, mikä otettiin pois.",
-     "activity": "Pakataan oikea eväskori yhdessä. Yksi asia siirtyy selän taakse. Mikä se oli?",
+     "title": "Mitä hyllyltä puuttuu?",
+     "goal": "Leikimme muistilla vuorotellen niin, että välillä myös aikuinen erehtyy ja lapset saavat auttaa häntä.",
+     "activity": "Eväskori ja liina: mikä lähti selän taakse?",
      "types": [
       "K-768"
      ],
-     "sibling": true,
      "copies": [
       [
        7,
@@ -6196,8 +6387,8 @@
      "point": "K:five-senses",
      "id": "teema-kesa",
      "title": "Aistiretki uudella pihalla",
-     "goal": "Lapsi kertoo, mitä hän haistaa, kuulee ja tuntee.",
-     "activity": "Kuljetaan piha läpi paljain varpain, jos maa on turvallinen. Sivu täytetään varjossa retken jälkeen.",
+     "goal": "Tutkimme uutta pihaa muutenkin kuin juosten, jotta vieras paikka alkaa tuntua omalta.",
+     "activity": "Ulkona: kuljetaan paljain varpain siellä, missä maa on tarkistettu.",
      "types": [
       "K-355"
      ],
@@ -6215,21 +6406,20 @@
      "point": "K:invent-a-game",
      "id": "teema-kesa",
      "title": "Keksitään uusi pihaleikki",
-     "goal": "Lapsi keksii leikkiin yhden säännön.",
-     "activity": "Välineitä on kolme: naru, pallo ja ämpäri. Lapset sopivat, mitä niillä tehdään, ja kokeilevat.",
+     "goal": "Annamme vieraille lapsille yhteisen asian: leikin, jota ei ole vielä ollut kenelläkään missään.",
+     "activity": "Ulkona: naru, pallo ja ämpäri. Mitä syntyy?",
      "types": [
       "K-100"
      ],
-     "sibling": true,
      "copies": [
       [
        7
       ]
      ],
      "lines": [
+      "VASU.4.5.5.1",
       "VASU.4.5.5.4",
-      "VASU.2.7.6.2",
-      "VASU.2.7.1.1"
+      "VASU.2.7.6.2"
      ]
     },
     {
@@ -6237,8 +6427,8 @@
      "point": "K:pre-writing-strokes",
      "id": "teema-kesa",
      "title": "Terveisiä jäätelöpäivältä",
-     "goal": "Lapsi piirtää kortin kuvan ja lähettää terveiset.",
-     "activity": "Kortti lähtee omaan päiväkotiin tai jää muistoksi. Lapsi sanelee, mitä siihen kirjoitetaan.",
+     "goal": "Annamme lasten lähettää viestin jollekin omassa päiväkodissa tai kotona, jotta kesän palaset kuuluvat yhteen.",
+     "activity": "Jäätelökioski: keksitään makuja, joita kukaan ei ole maistanut.",
      "types": [
       "K-431"
      ],

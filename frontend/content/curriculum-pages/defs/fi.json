@@ -28,6 +28,27 @@
     "MA.3-6.S4": "a content area (sisältöalue), no goal",
     "MA.3-6.S5": "a content area (sisältöalue), no goal"
    }
+  },
+  {
+   "id": "vasu2022",
+   "status": "live",
+   "registry": "fi",
+   "framework": "vasu2022",
+   "frameworks": [
+    "vasu2022-arts",
+    "vasu2022-pe"
+   ],
+   "themes": true,
+   "partsTitle": "Vasun alueet",
+   "subject": "vasu2022",
+   "grades": [
+    "P"
+   ],
+   "gradeLabel": "varhaiskasvatus, 3–5 v.",
+   "slug": "varhaiskasvatussuunnitelman-perusteet-2022-teemat",
+   "title": "Varhaiskasvatussuunnitelman perusteet 2022 ja teemamme 3–5-vuotiaille",
+   "metaTitle": "Vasun perusteet 2022: alueet ja teemat 3–5-vuotiaille",
+   "metaDescription": "Varhaiskasvatussuunnitelman perusteet 2022 alue alueelta: mitkä teemamme ja toimintatuokiomme sopivat oppimisen alueisiin ja laaja-alaiseen osaamiseen."
   }
  ]
 }

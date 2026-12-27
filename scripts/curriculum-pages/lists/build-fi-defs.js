@@ -82,6 +82,15 @@ const PAGES = [
     metaTitle: 'Kasvan, liikun ja kehityn: esiopetuksen tuokiot',
     metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014, Kasvan, liikun ja kehityn: tuokiomme ruoasta, unesta, terveydestä, tunteista, turvallisuudesta ja liikkeestä.',
   },
+  // (fi-units-themes-a, 2026-12-27) the Vasu 2022 on ONE page: laaja-alainen osaaminen (2.7) and the five oppimisen alueet (4.5), with the
+  // lessons of the theme year only (`themes`); its arts and movement parts carry framework keys of their own in the registry
+  {
+    id: 'vasu2022', registry: 'fi', framework: 'vasu2022', frameworks: ['vasu2022-arts', 'vasu2022-pe'], themes: true, partsTitle: 'Vasun alueet', subject: 'vasu2022', grades: ['P'], gradeLabel: 'varhaiskasvatus, 3–5 v.',
+    slug: 'varhaiskasvatussuunnitelman-perusteet-2022-teemat',
+    title: 'Varhaiskasvatussuunnitelman perusteet 2022 ja teemamme 3–5-vuotiaille',
+    metaTitle: 'Vasun perusteet 2022: alueet ja teemat 3–5-vuotiaille',
+    metaDescription: 'Varhaiskasvatussuunnitelman perusteet 2022 alue alueelta: mitkä teemamme ja toimintatuokiomme sopivat oppimisen alueisiin ja laaja-alaiseen osaamiseen.',
+  },
 ];
 module.exports = PAGES;
 for (const p of PAGES) if (/^ops2014-/.test(p.framework)) p.notGoals = { ...CONTENTS(p.framework), ...p.notGoals };

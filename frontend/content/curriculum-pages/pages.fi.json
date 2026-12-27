@@ -1059,6 +1059,3593 @@
      ]
     }
    ]
+  },
+  {
+   "id": "vasu2022",
+   "slug": "varhaiskasvatussuunnitelman-perusteet-2022-teemat",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "vasu2022",
+   "frameworkShort": "Varhaiskasvatussuunnitelman perusteet",
+   "frameworkTitle": "Varhaiskasvatussuunnitelman perusteet 2022",
+   "publisher": "Opetushallitus",
+   "year": "2022",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/varhaiskasvatus/8265240/tiedot",
+   "grade": "P",
+   "gradeLabel": "varhaiskasvatus, 3–5 v.",
+   "subject": "vasu2022",
+   "title": "Varhaiskasvatussuunnitelman perusteet 2022 ja teemamme 3–5-vuotiaille",
+   "metaTitle": "Vasun perusteet 2022: alueet ja teemat 3–5-vuotiaille",
+   "metaDescription": "Varhaiskasvatussuunnitelman perusteet 2022 alue alueelta: mitkä teemamme ja toimintatuokiomme sopivat oppimisen alueisiin ja laaja-alaiseen osaamiseen.",
+   "counts": {
+    "objectives": 129,
+    "taught": 129,
+    "near": 0,
+    "open": 0,
+    "lessons": 242,
+    "parts": 11,
+    "partsTaught": 11
+   },
+   "groups": [
+    {
+     "title": "Vasun alueet",
+     "items": [
+      {
+       "code": "",
+       "title": "Ajattelu ja oppiminen",
+       "key": "part-vasu-2-7-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Tie keinulle"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kasvoni peilissä"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mikä lelu puuttuu?"
+          },
+          {
+           "n": 5,
+           "title": "Opetan leikin kaverille"
+          },
+          {
+           "n": 6,
+           "title": "Koiranpentu etsii pallon"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Keitetään omenasosetta"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Orava löytää kävyn"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kenen varjo seinällä?"
+          },
+          {
+           "n": 5,
+           "title": "Mitä minä ihmettelen?"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kuuntele ja väritä: sadevaatteet"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Torni ja silta"
+          },
+          {
+           "n": 6,
+           "title": "Viivat työkaluille"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nukkekodin viivat"
+          }
+         ]
+        },
+        {
+         "unit": "pimeys-ja-heijastin-varhaiskasvatus",
+         "unitTitle": "Pimeys ja heijastin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Pöllö lentää tammelle"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Juhlalahjat: mikä muuttui?"
+          },
+          {
+           "n": 6,
+           "title": "Kynäpolut jouluaskarteluun"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Missä jää sulaa nopeimmin?"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Polut metsän eläimille"
+          }
+         ]
+        },
+        {
+         "unit": "linnut-ruokinnalla-varhaiskasvatus",
+         "unitTitle": "Linnut ruokinnalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kuka osaa lentää?"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Viisi aistia"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tähtitaivas"
+          },
+          {
+           "n": 3,
+           "title": "Kaukoputki ja tähdet"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-ja-muuttolinnut-varhaiskasvatus",
+         "unitTitle": "Kevät ja muuttolinnut",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Joutsen etsii pesänsä"
+          }
+         ]
+        },
+        {
+         "unit": "siemenesta-taimeksi-varhaiskasvatus",
+         "unitTitle": "Siemenestä taimeksi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Minun siemenpäiväkirjani"
+          }
+         ]
+        },
+        {
+         "unit": "elaimet-kotona-ja-maatilalla",
+         "unitTitle": "Eläimet kotona ja maatilalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Karitsa löytää heinät"
+          },
+          {
+           "n": 7,
+           "title": "Poikanen löytää emon luo"
+          }
+         ]
+        },
+        {
+         "unit": "otokat-ja-perhoset-varhaiskasvatus",
+         "unitTitle": "Ötökät ja perhoset",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Ötökän varjo"
+          },
+          {
+           "n": 6,
+           "title": "Leppäkerttu lentää kukalle"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Purjevene löytää saaren"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mitä hyllyltä puuttuu?"
+          },
+          {
+           "n": 4,
+           "title": "Aistiretki uudella pihalla"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kulttuurinen osaaminen, vuorovaikutus ja ilmaisu",
+       "key": "part-vasu-2-7-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hei, mikä sinun nimesi on?"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Minun lempiasiani"
+          },
+          {
+           "n": 6,
+           "title": "Kakku ja ilmapallot"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Maalaamme metsän"
+          },
+          {
+           "n": 2,
+           "title": "Sanat, jotka lämmittävät"
+          }
+         ]
+        },
+        {
+         "unit": "monta-kielta-yksi-paivakoti",
+         "unitTitle": "Monta kieltä, yksi päiväkoti",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä sen nimi on?"
+          },
+          {
+           "n": 2,
+           "title": "Sama kuva, monta sanaa"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Monenlaisia perheitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Yksi puhuu, muut kuuntelevat"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Siniristilippu ja minulle tärkeä lippu"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Juhlia ryhmämme perheissä"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kuusi riisutaan"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laskiainen"
+          },
+          {
+           "n": 4,
+           "title": "Laskiaispulla vaihe vaiheelta"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Vanha pihaleikki uusille leikkijöille"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Miltä sinusta tuntuisi?"
+          }
+         ]
+        },
+        {
+         "unit": "paasiainen-varhaiskasvatus",
+         "unitTitle": "Pääsiäinen ja kevään odotus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Monta tapaa viettää kevään juhlaa"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Voikukka"
+          },
+          {
+           "n": 2,
+           "title": "Kiitos sinulle"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yö ilman pimeää"
+          },
+          {
+           "n": 3,
+           "title": "Juhannusseppele"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pieni teltta"
+          },
+          {
+           "n": 2,
+           "title": "Uusi ryhmä, uudet nimet"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Itsestä huolehtiminen ja arjen taidot",
+       "key": "part-vasu-2-7-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Oma naulakko, oma kuva"
+          },
+          {
+           "n": 5,
+           "title": "Kädenpesu viidessä vaiheessa"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Sieni: katso ja näytä aikuiselle"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Saappaat pareiksi"
+          }
+         ]
+        },
+        {
+         "unit": "pimeys-ja-heijastin-varhaiskasvatus",
+         "unitTitle": "Pimeys ja heijastin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Auto näkee minut"
+          },
+          {
+           "n": 4,
+           "title": "Näyn pimeässä"
+          }
+         ]
+        },
+        {
+         "unit": "paloturvallisuus-varhaiskasvatus",
+         "unitTitle": "Paloturvallisuus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Keneltä pyydän apua?"
+          },
+          {
+           "n": 5,
+           "title": "Hätänumero on 112"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lapaset ja villasukat pareiksi"
+          },
+          {
+           "n": 4,
+           "title": "Mitä puen ensin?"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Karhun vuosi"
+          }
+         ]
+        },
+        {
+         "unit": "hiihto-ja-talviliikunta-varhaiskasvatus",
+         "unitTitle": "Hiihto ja talviliikunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kesän vai talven vaatteet?"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Iltapesu"
+          },
+          {
+           "n": 5,
+           "title": "Illalla ja aamulla"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Olen iloinen"
+          },
+          {
+           "n": 2,
+           "title": "Ympyrästä tulee kasvot"
+          },
+          {
+           "n": 3,
+           "title": "Miltä sinusta tuntuisi?"
+          },
+          {
+           "n": 4,
+           "title": "Minun kehoni on minun"
+          },
+          {
+           "n": 5,
+           "title": "Aikuinen, jolle voin kertoa"
+          },
+          {
+           "n": 6,
+           "title": "Hengitän kuin kissa"
+          }
+         ]
+        },
+        {
+         "unit": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+         "unitTitle": "Kulkuneuvot ja liikenne",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Raitiovaunulla"
+          },
+          {
+           "n": 5,
+           "title": "Punainen vai vihreä?"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Turvassa rannalla"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kokko ja turvallinen matka"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Monilukutaito",
+       "key": "part-vasu-2-7-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kasvoni peilissä"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Maista ja sano: hedelmät"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Millainen sää on tänään?"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Työkalujen nimet"
+          }
+         ]
+        },
+        {
+         "unit": "paloturvallisuus-varhaiskasvatus",
+         "unitTitle": "Paloturvallisuus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Edessä, takana ja vieressä"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Joulun sanoja kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Paketti saapuu"
+          },
+          {
+           "n": 2,
+           "title": "Monta tapaa lähettää viesti"
+          },
+          {
+           "n": 4,
+           "title": "Kuvaviesti: ensin, sitten"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Iso ja pieni, kuuma ja kylmä"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Avaruuden sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+         "unitTitle": "Kulkuneuvot ja liikenne",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kulkuneuvojen nimiä"
+          },
+          {
+           "n": 4,
+           "title": "Maalla, vedessä vai ilmassa?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Digitaalinen osaaminen",
+       "key": "part-vasu-2-7-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kysyn ensin luvan"
+          },
+          {
+           "n": 5,
+           "title": "Tabletti yhdessä ja hetken"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Osallistuminen ja vaikuttaminen",
+       "key": "part-vasu-2-7-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Silmä, suu ja minä"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vuorotellen keinussa"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lapsi kertoo, aikuinen kirjoittaa"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nosturi ikkunan takana"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirja minusta"
+          },
+          {
+           "n": 3,
+           "title": "Äänestetään kuvilla"
+          },
+          {
+           "n": 4,
+           "title": "Jokaisen lapsen oikeudet"
+          },
+          {
+           "n": 5,
+           "title": "Lasten kokous"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kaikille yhteistä, jokaiselle omaa"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Istutetaan yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Keksitään uusi pihaleikki"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kielten rikas maailma",
+       "key": "part-vasu-4-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 18,
+        "taught": 18
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Missä kaikki ovat?"
+          },
+          {
+           "n": 2,
+           "title": "Hei, mikä sinun nimesi on?"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Silmä, suu ja minä"
+          },
+          {
+           "n": 2,
+           "title": "Minun lempiasiani"
+          },
+          {
+           "n": 3,
+           "title": "Minun nimeni: taputa ja merkitse"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Maalaamme metsän"
+          },
+          {
+           "n": 2,
+           "title": "Sanat, jotka lämmittävät"
+          },
+          {
+           "n": 5,
+           "title": "Opetan leikin kaverille"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Puu täynnä omenia"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka asuu metsässä?"
+          }
+         ]
+        },
+        {
+         "unit": "monta-kielta-yksi-paivakoti",
+         "unitTitle": "Monta kieltä, yksi päiväkoti",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä sen nimi on?"
+          },
+          {
+           "n": 2,
+           "title": "Sama kuva, monta sanaa"
+          },
+          {
+           "n": 3,
+           "title": "Mitä kyltti kertoo?"
+          },
+          {
+           "n": 4,
+           "title": "Hypi ja laske eri kielillä"
+          },
+          {
+           "n": 5,
+           "title": "Eläimen ääni eri kielillä"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-pellolta-poytaan-varhaiskasvatus",
+         "unitTitle": "Ruoka: pellolta pöytään",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ruisleipä"
+          },
+          {
+           "n": 2,
+           "title": "Vihannesten nimet"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kettu ja karhu kalassa"
+          },
+          {
+           "n": 2,
+           "title": "Kerron sadun uudestaan"
+          },
+          {
+           "n": 3,
+           "title": "Lapsi kertoo, aikuinen kirjoittaa"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sataa, sataa!"
+          },
+          {
+           "n": 2,
+           "title": "Kuuntele ja väritä: sadevaatteet"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nosturi ikkunan takana"
+          },
+          {
+           "n": 2,
+           "title": "Työkalujen nimet"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Muutto"
+          },
+          {
+           "n": 2,
+           "title": "Kerron jotain kotoa"
+          },
+          {
+           "n": 3,
+           "title": "Kortti tärkeälle ihmiselle"
+          }
+         ]
+        },
+        {
+         "unit": "pimeys-ja-heijastin-varhaiskasvatus",
+         "unitTitle": "Pimeys ja heijastin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Auto näkee minut"
+          },
+          {
+           "n": 2,
+           "title": "Miten iltaloru päättyy?"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirja minusta"
+          },
+          {
+           "n": 2,
+           "title": "Yksi puhuu, muut kuuntelevat"
+          },
+          {
+           "n": 5,
+           "title": "Lasten kokous"
+          }
+         ]
+        },
+        {
+         "unit": "paloturvallisuus-varhaiskasvatus",
+         "unitTitle": "Paloturvallisuus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Palohälytys"
+          },
+          {
+           "n": 2,
+           "title": "Keneltä pyydän apua?"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kaksi kynttilää"
+          },
+          {
+           "n": 2,
+           "title": "Mitä kuva kertoo?"
+          }
+         ]
+        },
+        {
+         "unit": "adventti-ja-lucia-varhaiskasvatus",
+         "unitTitle": "Adventti ja Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vielä monta yötä"
+          },
+          {
+           "n": 4,
+           "title": "Piparit vaihe vaiheelta"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Joulu tulee"
+          },
+          {
+           "n": 2,
+           "title": "Joulun sanoja kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kenellä on kylmä?"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Karhun vuosi"
+          },
+          {
+           "n": 2,
+           "title": "Karhulaulu kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "linnut-ruokinnalla-varhaiskasvatus",
+         "unitTitle": "Linnut ruokinnalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka tulee syömään?"
+          },
+          {
+           "n": 2,
+           "title": "Mikä pitää tätä ääntä?"
+          }
+         ]
+        },
+        {
+         "unit": "hiihto-ja-talviliikunta-varhaiskasvatus",
+         "unitTitle": "Hiihto ja talviliikunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka menee lujaa?"
+          }
+         ]
+        },
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Paketti saapuu"
+          },
+          {
+           "n": 6,
+           "title": "Viikon uutinen"
+          },
+          {
+           "n": 7,
+           "title": "Postikortti mereltä"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laskiainen"
+          },
+          {
+           "n": 2,
+           "title": "Lumiukko: ensin, sitten, lopuksi"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vaarin sata lehmää"
+          },
+          {
+           "n": 2,
+           "title": "Lorun rytmi kämmenissä"
+          },
+          {
+           "n": 3,
+           "title": "Piirileikki kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Iltapesu"
+          },
+          {
+           "n": 2,
+           "title": "Iso ja pieni, kuuma ja kylmä"
+          },
+          {
+           "n": 6,
+           "title": "Hypi, hiivi, ryömi"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Olen iloinen"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tähtitaivas"
+          },
+          {
+           "n": 2,
+           "title": "Avaruuden sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "paasiainen-varhaiskasvatus",
+         "unitTitle": "Pääsiäinen ja kevään odotus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka söi rairuohon?"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-ja-muuttolinnut-varhaiskasvatus",
+         "unitTitle": "Kevät ja muuttolinnut",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yksi pääskynen"
+          },
+          {
+           "n": 2,
+           "title": "Kevään sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "luontoa-hoitamassa-ja-kierratys",
+         "unitTitle": "Luontoa hoitamassa",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minne tämä menee?"
+          }
+         ]
+        },
+        {
+         "unit": "siemenesta-taimeksi-varhaiskasvatus",
+         "unitTitle": "Siemenestä taimeksi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Siemen ja kukka"
+          },
+          {
+           "n": 2,
+           "title": "Omena syödään: ensin, sitten, lopuksi"
+          }
+         ]
+        },
+        {
+         "unit": "vappu-varhaiskasvatus",
+         "unitTitle": "Vappu",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vappumunkit"
+          },
+          {
+           "n": 2,
+           "title": "Miten hassu loru päättyy?"
+          },
+          {
+           "n": 4,
+           "title": "Vapun munkit vaihe vaiheelta"
+          },
+          {
+           "n": 5,
+           "title": "Kuka tekee mitäkin työtä?"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Voikukka"
+          },
+          {
+           "n": 2,
+           "title": "Kiitos sinulle"
+          }
+         ]
+        },
+        {
+         "unit": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+         "unitTitle": "Kulkuneuvot ja liikenne",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Raitiovaunulla"
+          },
+          {
+           "n": 2,
+           "title": "Kulkuneuvojen nimiä"
+          }
+         ]
+        },
+        {
+         "unit": "elaimet-kotona-ja-maatilalla",
+         "unitTitle": "Eläimet kotona ja maatilalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lasken lampaat"
+          },
+          {
+           "n": 2,
+           "title": "Lemmikkien nimiä"
+          }
+         ]
+        },
+        {
+         "unit": "otokat-ja-perhoset-varhaiskasvatus",
+         "unitTitle": "Ötökät ja perhoset",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Perhonen"
+          },
+          {
+           "n": 2,
+           "title": "Ötököiden nimiä"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Järvellä"
+          },
+          {
+           "n": 4,
+           "title": "Kelluuko vai uppoaako?"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yö ilman pimeää"
+          },
+          {
+           "n": 2,
+           "title": "Kesän sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pieni teltta"
+          },
+          {
+           "n": 2,
+           "title": "Uusi ryhmä, uudet nimet"
+          },
+          {
+           "n": 6,
+           "title": "Terveisiä jäätelöpäivältä"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Ilmaisun monet muodot",
+       "key": "part-vasu-4-5-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 20,
+        "taught": 20
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Missä kaikki ovat?"
+          },
+          {
+           "n": 4,
+           "title": "Oma naulakko, oma kuva"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Minun lempiasiani"
+          },
+          {
+           "n": 6,
+           "title": "Kakku ja ilmapallot"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Iso omena ja pieni omena"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Lehdet lentävät tuulessa"
+          }
+         ]
+        },
+        {
+         "unit": "monta-kielta-yksi-paivakoti",
+         "unitTitle": "Monta kieltä, yksi päiväkoti",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mitä kyltti kertoo?"
+          },
+          {
+           "n": 6,
+           "title": "Leluhyllyn katu: talo, lamppu ja bussi"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-pellolta-poytaan-varhaiskasvatus",
+         "unitTitle": "Ruoka: pellolta pöytään",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kasvimaan kuva viivoja pitkin"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kettu ja karhu kalassa"
+          },
+          {
+           "n": 6,
+           "title": "Sadun kruunu"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Sateenvarjo ja lätäkkö"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kortti tärkeälle ihmiselle"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mitä kuva kertoo?"
+          },
+          {
+           "n": 4,
+           "title": "Siniristilippu ja minulle tärkeä lippu"
+          },
+          {
+           "n": 6,
+           "title": "Nauhatanssi"
+          }
+         ]
+        },
+        {
+         "unit": "adventti-ja-lucia-varhaiskasvatus",
+         "unitTitle": "Adventti ja Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Piparkakku-ukko ja kuusi"
+          },
+          {
+           "n": 6,
+           "title": "Joulupallot ympäri ja ympäri"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kuusi ja kaakaokuppi"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Karhulaulu kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "linnut-ruokinnalla-varhaiskasvatus",
+         "unitTitle": "Linnut ruokinnalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mikä pitää tätä ääntä?"
+          }
+         ]
+        },
+        {
+         "unit": "hiihto-ja-talviliikunta-varhaiskasvatus",
+         "unitTitle": "Hiihto ja talviliikunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Ladut talven kuviin"
+          }
+         ]
+        },
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Postikortti mereltä"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Lumisen vuoren huippu"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vaarin sata lehmää"
+          },
+          {
+           "n": 2,
+           "title": "Lorun rytmi kämmenissä"
+          },
+          {
+           "n": 3,
+           "title": "Piirileikki kuvina"
+          }
+         ]
+        },
+        {
+         "unit": "musiikki-ja-teatteri-varhaiskasvatus",
+         "unitTitle": "Musiikki ja teatteri",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka soittaa?"
+          },
+          {
+           "n": 2,
+           "title": "Nukketeatteri"
+          },
+          {
+           "n": 3,
+           "title": "Tarina äänillä"
+          },
+          {
+           "n": 4,
+           "title": "Laske rytmi kehosoittimilla"
+          },
+          {
+           "n": 5,
+           "title": "Oma soitin"
+          },
+          {
+           "n": 6,
+           "title": "Viivat soittimille"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Hypi, hiivi, ryömi"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ympyrästä tulee kasvot"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Avaruuden kieppejä"
+          }
+         ]
+        },
+        {
+         "unit": "paasiainen-varhaiskasvatus",
+         "unitTitle": "Pääsiäinen ja kevään odotus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Munien kuviot"
+          },
+          {
+           "n": 6,
+           "title": "Pyöreä tipu ja muna"
+          }
+         ]
+        },
+        {
+         "unit": "luontoa-hoitamassa-ja-kierratys",
+         "unitTitle": "Luontoa hoitamassa",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Korjataan, ei heitetä pois"
+          },
+          {
+           "n": 6,
+           "title": "Luontohylly"
+          }
+         ]
+        },
+        {
+         "unit": "siemenesta-taimeksi-varhaiskasvatus",
+         "unitTitle": "Siemenestä taimeksi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kukkaruukku ikkunalla"
+          }
+         ]
+        },
+        {
+         "unit": "vappu-varhaiskasvatus",
+         "unitTitle": "Vappu",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Naamion toinen puoli"
+          },
+          {
+           "n": 6,
+           "title": "Juhlahatut"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Perhosen polku kukalle"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Järven kalat"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Eväsretki viltillä"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Terveisiä jäätelöpäivältä"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Minä ja meidän yhteisömme",
+       "key": "part-vasu-4-5-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 18,
+        "taught": 18
+       },
+       "units": [
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Silmä, suu ja minä"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Maalaamme metsän"
+          },
+          {
+           "n": 4,
+           "title": "Vuorotellen keinussa"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Mitä minä ihmettelen?"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Muutto"
+          },
+          {
+           "n": 4,
+           "title": "Piirrän perheeni ja lasken"
+          },
+          {
+           "n": 5,
+           "title": "Monenlaisia perheitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirja minusta"
+          },
+          {
+           "n": 4,
+           "title": "Jokaisen lapsen oikeudet"
+          },
+          {
+           "n": 6,
+           "title": "Jokaiselle sopiva temppurata"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kaksi kynttilää"
+          },
+          {
+           "n": 4,
+           "title": "Siniristilippu ja minulle tärkeä lippu"
+          },
+          {
+           "n": 5,
+           "title": "Kaikille yhteistä, jokaiselle omaa"
+          }
+         ]
+        },
+        {
+         "unit": "adventti-ja-lucia-varhaiskasvatus",
+         "unitTitle": "Adventti ja Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vielä monta yötä"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Joulu tulee"
+          },
+          {
+           "n": 4,
+           "title": "Juhlia ryhmämme perheissä"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kenellä on kylmä?"
+          }
+         ]
+        },
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Monta tapaa lähettää viesti"
+          },
+          {
+           "n": 3,
+           "title": "Kysyn ensin luvan"
+          },
+          {
+           "n": 6,
+           "title": "Viikon uutinen"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laskiainen"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Talo palikoista"
+          },
+          {
+           "n": 5,
+           "title": "Ennen ja nyt"
+          },
+          {
+           "n": 6,
+           "title": "Vanha pihaleikki uusille leikkijöille"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minun kehoni on minun"
+          }
+         ]
+        },
+        {
+         "unit": "paasiainen-varhaiskasvatus",
+         "unitTitle": "Pääsiäinen ja kevään odotus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Monta tapaa viettää kevään juhlaa"
+          }
+         ]
+        },
+        {
+         "unit": "vappu-varhaiskasvatus",
+         "unitTitle": "Vappu",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kuka tekee mitäkin työtä?"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kiitos sinulle"
+          }
+         ]
+        },
+        {
+         "unit": "elaimet-kotona-ja-maatilalla",
+         "unitTitle": "Eläimet kotona ja maatilalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Eläin tarvitsee hoitoa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Tutkin ja toimin ympäristössäni",
+       "key": "part-vasu-4-5-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 29,
+        "taught": 29
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Montako meitä on tänään?"
+          },
+          {
+           "n": 6,
+           "title": "Tie keinulle"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Näin monta vuotta: laske ja hypi"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mikä lelu puuttuu?"
+          },
+          {
+           "n": 6,
+           "title": "Koiranpentu etsii pallon"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Puu täynnä omenia"
+          },
+          {
+           "n": 3,
+           "title": "Satopöytä: montako on?"
+          },
+          {
+           "n": 5,
+           "title": "Hedelmäkori ja vihanneskori"
+          },
+          {
+           "n": 6,
+           "title": "Iso omena ja pieni omena"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka asuu metsässä?"
+          },
+          {
+           "n": 2,
+           "title": "Käpy, lehti, käpy, lehti"
+          },
+          {
+           "n": 3,
+           "title": "Sieni: katso ja näytä aikuiselle"
+          },
+          {
+           "n": 4,
+           "title": "Syysmetsän bingo"
+          },
+          {
+           "n": 6,
+           "title": "Orava löytää kävyn"
+          }
+         ]
+        },
+        {
+         "unit": "monta-kielta-yksi-paivakoti",
+         "unitTitle": "Monta kieltä, yksi päiväkoti",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Hypi ja laske eri kielillä"
+          },
+          {
+           "n": 5,
+           "title": "Eläimen ääni eri kielillä"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-pellolta-poytaan-varhaiskasvatus",
+         "unitTitle": "Ruoka: pellolta pöytään",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vihannesten nimet"
+          },
+          {
+           "n": 3,
+           "title": "Kummassa on enemmän?"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kenen varjo seinällä?"
+          },
+          {
+           "n": 5,
+           "title": "Mitä minä ihmettelen?"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sataa, sataa!"
+          },
+          {
+           "n": 3,
+           "title": "Saappaat pareiksi"
+          },
+          {
+           "n": 4,
+           "title": "Millainen sää on tänään?"
+          },
+          {
+           "n": 6,
+           "title": "Pisara, pisara, montako?"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nosturi ikkunan takana"
+          },
+          {
+           "n": 2,
+           "title": "Työkalujen nimet"
+          },
+          {
+           "n": 3,
+           "title": "Rakenna kuvan mukaan"
+          },
+          {
+           "n": 4,
+           "title": "Torni ja silta"
+          },
+          {
+           "n": 5,
+           "title": "Luonnosta vai ihmisen tekemä?"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Piirrän perheeni ja lasken"
+          }
+         ]
+        },
+        {
+         "unit": "pimeys-ja-heijastin-varhaiskasvatus",
+         "unitTitle": "Pimeys ja heijastin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lyhtyjen rivi"
+          },
+          {
+           "n": 5,
+           "title": "Varjo kasvaa ja kutistuu"
+          },
+          {
+           "n": 6,
+           "title": "Pöllö lentää tammelle"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Äänestetään kuvilla"
+          }
+         ]
+        },
+        {
+         "unit": "paloturvallisuus-varhaiskasvatus",
+         "unitTitle": "Paloturvallisuus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Edessä, takana ja vieressä"
+          },
+          {
+           "n": 4,
+           "title": "Mitä pelastajalla on mukana?"
+          },
+          {
+           "n": 6,
+           "title": "Pelastaja juoksee paloautolle"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Suorakulmio ja ympyrä ympärillämme"
+          },
+          {
+           "n": 5,
+           "title": "Kaikille yhteistä, jokaiselle omaa"
+          }
+         ]
+        },
+        {
+         "unit": "adventti-ja-lucia-varhaiskasvatus",
+         "unitTitle": "Adventti ja Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vielä monta yötä"
+          },
+          {
+           "n": 2,
+           "title": "Montako kynttilää palaa?"
+          },
+          {
+           "n": 3,
+           "title": "Lucian kulkue"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Juhlalahjat: mikä muuttui?"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kenellä on kylmä?"
+          },
+          {
+           "n": 2,
+           "title": "Kuusi riisutaan"
+          },
+          {
+           "n": 3,
+           "title": "Lapaset ja villasukat pareiksi"
+          },
+          {
+           "n": 4,
+           "title": "Mitä puen ensin?"
+          },
+          {
+           "n": 5,
+           "title": "Missä jää sulaa nopeimmin?"
+          },
+          {
+           "n": 6,
+           "title": "Pulkalla mökille"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Karhun vuosi"
+          },
+          {
+           "n": 3,
+           "title": "Kumpi on kevyempi?"
+          },
+          {
+           "n": 4,
+           "title": "Kuka kulki lumessa?"
+          },
+          {
+           "n": 5,
+           "title": "Kuka nukkuu, kuka lähtee, kuka jää?"
+          }
+         ]
+        },
+        {
+         "unit": "linnut-ruokinnalla-varhaiskasvatus",
+         "unitTitle": "Linnut ruokinnalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka tulee syömään?"
+          },
+          {
+           "n": 3,
+           "title": "Montako lintua ruokinnalla?"
+          },
+          {
+           "n": 4,
+           "title": "Kuka osaa lentää?"
+          },
+          {
+           "n": 5,
+           "title": "Mitä kukin syö?"
+          }
+         ]
+        },
+        {
+         "unit": "hiihto-ja-talviliikunta-varhaiskasvatus",
+         "unitTitle": "Hiihto ja talviliikunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Monesko jonossa?"
+          },
+          {
+           "n": 3,
+           "title": "Liukas vai karhea?"
+          },
+          {
+           "n": 4,
+           "title": "Kesän vai talven vaatteet?"
+          }
+         ]
+        },
+        {
+         "unit": "viesteja-ystavalle-varhaiskasvatus",
+         "unitTitle": "Viestejä ystävälle",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kuvaviesti: ensin, sitten"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Lumiukko: ensin, sitten, lopuksi"
+          },
+          {
+           "n": 3,
+           "title": "Kumpaan mahtuu enemmän lunta?"
+          },
+          {
+           "n": 5,
+           "title": "Kuinka pitkälle se liukuu?"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Talo palikoista"
+          }
+         ]
+        },
+        {
+         "unit": "musiikki-ja-teatteri-varhaiskasvatus",
+         "unitTitle": "Musiikki ja teatteri",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Laske rytmi kehosoittimilla"
+          },
+          {
+           "n": 5,
+           "title": "Oma soitin"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Montako nenää, montako kättä?"
+          },
+          {
+           "n": 4,
+           "title": "Viisi aistia"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ympyrästä tulee kasvot"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tähtitaivas"
+          },
+          {
+           "n": 2,
+           "title": "Avaruuden sanoja"
+          },
+          {
+           "n": 3,
+           "title": "Kaukoputki ja tähdet"
+          },
+          {
+           "n": 4,
+           "title": "Päivä vai yö?"
+          },
+          {
+           "n": 5,
+           "title": "Kuun muotoja"
+          }
+         ]
+        },
+        {
+         "unit": "paasiainen-varhaiskasvatus",
+         "unitTitle": "Pääsiäinen ja kevään odotus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka söi rairuohon?"
+          },
+          {
+           "n": 2,
+           "title": "Munien kuviot"
+          },
+          {
+           "n": 3,
+           "title": "Mikä on erikokoinen?"
+          },
+          {
+           "n": 4,
+           "title": "Mitä rairuoho tarvitsee?"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-ja-muuttolinnut-varhaiskasvatus",
+         "unitTitle": "Kevät ja muuttolinnut",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yksi pääskynen"
+          },
+          {
+           "n": 2,
+           "title": "Kevään sanoja"
+          },
+          {
+           "n": 3,
+           "title": "Ensimmäinen, toinen, kolmas"
+          },
+          {
+           "n": 4,
+           "title": "Kuka jäi, kuka palasi?"
+          },
+          {
+           "n": 5,
+           "title": "Kevätbingo"
+          },
+          {
+           "n": 6,
+           "title": "Joutsen etsii pesänsä"
+          }
+         ]
+        },
+        {
+         "unit": "luontoa-hoitamassa-ja-kierratys",
+         "unitTitle": "Luontoa hoitamassa",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minne tämä menee?"
+          },
+          {
+           "n": 2,
+           "title": "Pullot ja tölkit palautukseen"
+          },
+          {
+           "n": 3,
+           "title": "Mihin tämä kuuluu?"
+          },
+          {
+           "n": 4,
+           "title": "Kuoresta multaa"
+          },
+          {
+           "n": 5,
+           "title": "Korjataan, ei heitetä pois"
+          },
+          {
+           "n": 6,
+           "title": "Luontohylly"
+          }
+         ]
+        },
+        {
+         "unit": "siemenesta-taimeksi-varhaiskasvatus",
+         "unitTitle": "Siemenestä taimeksi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Siemen ja kukka"
+          },
+          {
+           "n": 2,
+           "title": "Omena syödään: ensin, sitten, lopuksi"
+          },
+          {
+           "n": 3,
+           "title": "Kumpaan ruukkuun mahtuu enemmän multaa?"
+          },
+          {
+           "n": 4,
+           "title": "Mitä taimi tarvitsee?"
+          },
+          {
+           "n": 5,
+           "title": "Minun siemenpäiväkirjani"
+          }
+         ]
+        },
+        {
+         "unit": "vappu-varhaiskasvatus",
+         "unitTitle": "Vappu",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Naamion toinen puoli"
+          },
+          {
+           "n": 5,
+           "title": "Kuka tekee mitäkin työtä?"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Voikukka"
+          },
+          {
+           "n": 3,
+           "title": "Kukkaseppeleen kuvio"
+          },
+          {
+           "n": 4,
+           "title": "Istutetaan yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+         "unitTitle": "Kulkuneuvot ja liikenne",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kumpi on painavampi?"
+          },
+          {
+           "n": 4,
+           "title": "Maalla, vedessä vai ilmassa?"
+          },
+          {
+           "n": 6,
+           "title": "Mikä valo palaa?"
+          }
+         ]
+        },
+        {
+         "unit": "elaimet-kotona-ja-maatilalla",
+         "unitTitle": "Eläimet kotona ja maatilalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lasken lampaat"
+          },
+          {
+           "n": 2,
+           "title": "Lemmikkien nimiä"
+          },
+          {
+           "n": 3,
+           "title": "Pisteestä pisteeseen: kana"
+          },
+          {
+           "n": 4,
+           "title": "Kenen poikanen?"
+          },
+          {
+           "n": 5,
+           "title": "Eläin tarvitsee hoitoa"
+          },
+          {
+           "n": 6,
+           "title": "Karitsa löytää heinät"
+          },
+          {
+           "n": 7,
+           "title": "Poikanen löytää emon luo"
+          }
+         ]
+        },
+        {
+         "unit": "otokat-ja-perhoset-varhaiskasvatus",
+         "unitTitle": "Ötökät ja perhoset",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Perhonen"
+          },
+          {
+           "n": 2,
+           "title": "Ötököiden nimiä"
+          },
+          {
+           "n": 3,
+           "title": "Ötökän varjo"
+          },
+          {
+           "n": 4,
+           "title": "Toukasta nokkosperhoseksi"
+          },
+          {
+           "n": 5,
+           "title": "Kuka asuu kiven alla?"
+          },
+          {
+           "n": 6,
+           "title": "Leppäkerttu lentää kukalle"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Järvellä"
+          },
+          {
+           "n": 2,
+           "title": "Vesileikki: kumpaan mahtuu enemmän?"
+          },
+          {
+           "n": 4,
+           "title": "Kelluuko vai uppoaako?"
+          },
+          {
+           "n": 5,
+           "title": "Purjevene löytää saaren"
+          },
+          {
+           "n": 6,
+           "title": "Järven kalat"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yö ilman pimeää"
+          },
+          {
+           "n": 2,
+           "title": "Kesän sanoja"
+          },
+          {
+           "n": 3,
+           "title": "Juhannusseppele"
+          },
+          {
+           "n": 5,
+           "title": "Kesäbingo"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mitä hyllyltä puuttuu?"
+          },
+          {
+           "n": 4,
+           "title": "Aistiretki uudella pihalla"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kasvan, liikun ja kehityn",
+       "key": "part-vasu-4-5-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 16,
+        "taught": 16
+       },
+       "units": [
+        {
+         "unit": "tervetuloa-paivakotiin-aloitus",
+         "unitTitle": "Tervetuloa päiväkotiin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kädenpesu viidessä vaiheessa"
+          }
+         ]
+        },
+        {
+         "unit": "tallainen-mina-olen-varhaiskasvatus",
+         "unitTitle": "Tällainen minä olen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Näin monta vuotta: laske ja hypi"
+          },
+          {
+           "n": 5,
+           "title": "Kasvoni peilissä"
+          }
+         ]
+        },
+        {
+         "unit": "kaverit-ja-leikki-varhaiskasvatus",
+         "unitTitle": "Kaverit ja leikki",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Opetan leikin kaverille"
+          }
+         ]
+        },
+        {
+         "unit": "sadonkorjuu-ja-omenat-varhaiskasvatus",
+         "unitTitle": "Sato ja omenat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Puu täynnä omenia"
+          },
+          {
+           "n": 2,
+           "title": "Maista ja sano: hedelmät"
+          },
+          {
+           "n": 4,
+           "title": "Keitetään omenasosetta"
+          },
+          {
+           "n": 5,
+           "title": "Hedelmäkori ja vihanneskori"
+          }
+         ]
+        },
+        {
+         "unit": "syysmetsa-varhaiskasvatus",
+         "unitTitle": "Syysmetsässä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Sieni: katso ja näytä aikuiselle"
+          },
+          {
+           "n": 5,
+           "title": "Lehdet lentävät tuulessa"
+          }
+         ]
+        },
+        {
+         "unit": "monta-kielta-yksi-paivakoti",
+         "unitTitle": "Monta kieltä, yksi päiväkoti",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Leluhyllyn katu: talo, lamppu ja bussi"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-pellolta-poytaan-varhaiskasvatus",
+         "unitTitle": "Ruoka: pellolta pöytään",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ruisleipä"
+          },
+          {
+           "n": 2,
+           "title": "Vihannesten nimet"
+          },
+          {
+           "n": 4,
+           "title": "Keitetään kasviskeittoa"
+          },
+          {
+           "n": 5,
+           "title": "Yhdessä ruokapöydässä"
+          },
+          {
+           "n": 6,
+           "title": "Kasvimaan kuva viivoja pitkin"
+          }
+         ]
+        },
+        {
+         "unit": "satuviikko-varhaiskasvatus",
+         "unitTitle": "Satuja ja sadutusta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Sadun kruunu"
+          }
+         ]
+        },
+        {
+         "unit": "sade-ja-syyssaa-varhaiskasvatus",
+         "unitTitle": "Sade ja syyssää",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sataa, sataa!"
+          },
+          {
+           "n": 5,
+           "title": "Sateenvarjo ja lätäkkö"
+          }
+         ]
+        },
+        {
+         "unit": "rakennetaan-yhdessa-varhaiskasvatus",
+         "unitTitle": "Rakennetaan!",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Viivat työkaluille"
+          }
+         ]
+        },
+        {
+         "unit": "koti-ja-perheet-varhaiskasvatus",
+         "unitTitle": "Koti ja perheet",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nukkekodin viivat"
+          }
+         ]
+        },
+        {
+         "unit": "pimeys-ja-heijastin-varhaiskasvatus",
+         "unitTitle": "Pimeys ja heijastin",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Auto näkee minut"
+          },
+          {
+           "n": 4,
+           "title": "Näyn pimeässä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-varhaiskasvatus",
+         "unitTitle": "Lapsella on oikeus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Jokaiselle sopiva temppurata"
+          }
+         ]
+        },
+        {
+         "unit": "paloturvallisuus-varhaiskasvatus",
+         "unitTitle": "Paloturvallisuus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Palohälytys"
+          },
+          {
+           "n": 2,
+           "title": "Keneltä pyydän apua?"
+          },
+          {
+           "n": 4,
+           "title": "Mitä pelastajalla on mukana?"
+          },
+          {
+           "n": 5,
+           "title": "Hätänumero on 112"
+          },
+          {
+           "n": 6,
+           "title": "Pelastaja juoksee paloautolle"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-varhaiskasvatus",
+         "unitTitle": "Suomen itsenäisyyspäivä",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nauhatanssi"
+          }
+         ]
+        },
+        {
+         "unit": "adventti-ja-lucia-varhaiskasvatus",
+         "unitTitle": "Adventti ja Lucia",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Piparit vaihe vaiheelta"
+          },
+          {
+           "n": 5,
+           "title": "Piparkakku-ukko ja kuusi"
+          },
+          {
+           "n": 6,
+           "title": "Joulupallot ympäri ja ympäri"
+          }
+         ]
+        },
+        {
+         "unit": "joulu-ja-perheiden-juhlat",
+         "unitTitle": "Joulu ja perheiden juhlat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Kuusi ja kaakaokuppi"
+          },
+          {
+           "n": 6,
+           "title": "Kynäpolut jouluaskarteluun"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-ja-lumi-varhaiskasvatus",
+         "unitTitle": "Talvi ja lumi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mitä puen ensin?"
+          },
+          {
+           "n": 6,
+           "title": "Pulkalla mökille"
+          }
+         ]
+        },
+        {
+         "unit": "karhu-ja-talviuni-varhaiskasvatus",
+         "unitTitle": "Karhu nukkuu talviunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Polut metsän eläimille"
+          }
+         ]
+        },
+        {
+         "unit": "linnut-ruokinnalla-varhaiskasvatus",
+         "unitTitle": "Linnut ruokinnalla",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Linnun lentorata"
+          }
+         ]
+        },
+        {
+         "unit": "hiihto-ja-talviliikunta-varhaiskasvatus",
+         "unitTitle": "Hiihto ja talviliikunta",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka menee lujaa?"
+          },
+          {
+           "n": 5,
+           "title": "Liikun talvella"
+          },
+          {
+           "n": 6,
+           "title": "Ladut talven kuviin"
+          }
+         ]
+        },
+        {
+         "unit": "laskiainen-varhaiskasvatus",
+         "unitTitle": "Laskiainen",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Laskiaispulla vaihe vaiheelta"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-ja-perinteet-varhaiskasvatus",
+         "unitTitle": "Kalevala ja vanhat leikit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Piirileikki kuvina"
+          },
+          {
+           "n": 6,
+           "title": "Vanha pihaleikki uusille leikkijöille"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-aistit-varhaiskasvatus",
+         "unitTitle": "Keho ja aistit",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Montako nenää, montako kättä?"
+          },
+          {
+           "n": 5,
+           "title": "Illalla ja aamulla"
+          },
+          {
+           "n": 6,
+           "title": "Hypi, hiivi, ryömi"
+          }
+         ]
+        },
+        {
+         "unit": "tunteet-ja-turvataidot-varhaiskasvatus",
+         "unitTitle": "Tunteet ja turvataidot",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minun kehoni on minun"
+          },
+          {
+           "n": 5,
+           "title": "Aikuinen, jolle voin kertoa"
+          },
+          {
+           "n": 6,
+           "title": "Hengitän kuin kissa"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-varhaiskasvatus",
+         "unitTitle": "Avaruus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Avaruuden kieppejä"
+          }
+         ]
+        },
+        {
+         "unit": "vappu-varhaiskasvatus",
+         "unitTitle": "Vappu",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vapun munkit vaihe vaiheelta"
+          }
+         ]
+        },
+        {
+         "unit": "aitienpaiva-ja-kevaan-kukat",
+         "unitTitle": "Äitienpäivä ja kevään kukat",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Perhosen polku kukalle"
+          }
+         ]
+        },
+        {
+         "unit": "kulkuneuvot-ja-liikenne-varhaiskasvatus",
+         "unitTitle": "Kulkuneuvot ja liikenne",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Punainen vai vihreä?"
+          },
+          {
+           "n": 6,
+           "title": "Mikä valo palaa?"
+          },
+          {
+           "n": 7,
+           "title": "Liikennerata pihalla"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-jarvi-varhaiskasvatus",
+         "unitTitle": "Vesi ja järvi",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Järvellä"
+          },
+          {
+           "n": 3,
+           "title": "Turvassa rannalla"
+          },
+          {
+           "n": 6,
+           "title": "Järven kalat"
+          }
+         ]
+        },
+        {
+         "unit": "kesa-ja-juhannus-varhaiskasvatus",
+         "unitTitle": "Kesä ja juhannus",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kokko ja turvallinen matka"
+          },
+          {
+           "n": 6,
+           "title": "Eväsretki viltillä"
+          }
+         ]
+        },
+        {
+         "unit": "kesapaivystys-varhaiskasvatus",
+         "unitTitle": "Kesäpäivystys",
+         "unitGrade": "P",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Keksitään uusi pihaleikki"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

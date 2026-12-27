@@ -4,7 +4,9 @@
  *
  * Reads ~/.claude/projects/<this project>/<session>.jsonl and <session>/subagents/*.jsonl and prints, for the main
  * session and every agent: turns, median context, and cost in UNITS, where 1 unit = the price of 1 M uncached input
- * tokens (cache read ×0.1, cache write ×1.25, output ×5, plain input ×1). The unit makes steps comparable with the
+ * tokens (cache read ×0.1, cache write ×1.25, output ×5, plain input ×1). A transcript writes one answer on several lines
+ * (one per part), each with the same usage: every answer is counted ONCE, by its id. Until 2026-12-28 each line was counted, so
+ * older figures are too high (Finnish session: 2,215 instead of 764). The unit makes steps comparable with the
  * budgets in PLAN.md §0.3 whatever the price list is.
  *
  * Usage:
@@ -30,6 +32,7 @@ const unitsOf = (u) => ((u.input_tokens || 0) + (u.cache_read_input_tokens || 0)
 async function scan(file) {
   const r = { turns: 0, units: 0, ctx: [], first: null, last: null };
   if (!fs.existsSync(file)) return r;
+  const answers = new Map();
   const rl = readline.createInterface({ input: fs.createReadStream(file), crlfDelay: Infinity });
   for await (const line of rl) {
     if (line.indexOf('"usage"') < 0) continue;
@@ -38,10 +41,13 @@ async function scan(file) {
     if (!u) continue;
     const t = o.timestamp ? Date.parse(o.timestamp) : null;
     if (sinceMs && t && t < sinceMs) continue;
+    answers.set(o.message.id || o.requestId || o.uuid || answers.size, u);   // the last line of an answer has its final usage
+    if (o.timestamp) { if (!r.first) r.first = o.timestamp; r.last = o.timestamp; }
+  }
+  for (const u of answers.values()) {
     r.turns++;
     r.units += unitsOf(u);
     r.ctx.push((u.input_tokens || 0) + (u.cache_read_input_tokens || 0) + (u.cache_creation_input_tokens || 0));
-    if (o.timestamp) { if (!r.first) r.first = o.timestamp; r.last = o.timestamp; }
   }
   return r;
 }

@@ -57,7 +57,7 @@
   `ps aux | grep "[b]ash x"`, matches the ssh command's own text.
 
 - **Before a deploy that carries a new or changed page type, run `node scripts/worksheet-gen/tools/check-types-load-without-cache.js`** (and `--poison`). The server has no picture cache. A type that looks a picture up while its module loads crashes deploy.sh's content-graph gate, and the deploy stops. It did so on 2026-11-15 and on 2026-11-24 (the first run of deploy 56). **Wait for a deploy by watching the process** (`pgrep -f "[b]ash deploy.sh"`), never by grepping the log for "complete" or "FAILED": the first wait of deploy 56 sat 57 minutes on a deploy that had already stopped.
-- No Fable agents. Agents: `model: opus`, `subagent_type: general-purpose`, at most 2 at a time (operator 2026-11-18; the session itself runs on Opus 5.5), each with its own
+- No Fable agents. Agents: `model: opus`, `subagent_type: general-purpose`, at most 2 at a time (until 4 January 2027 the numbers of HOLIDAY-RUN.md; operator 2026-11-18; the session itself runs on Opus 5.5), each with its own
   files; use them for as much of the work as possible; I brief, check and publish.
 - en = American, pt = Brazilian, es = Mexican. One reviewer over a compact dump plus my own reading, in every content
   task.

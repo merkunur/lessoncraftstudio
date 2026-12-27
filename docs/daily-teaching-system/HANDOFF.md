@@ -4,9 +4,10 @@
 
 **First, every session: `ssh root@65.108.5.250 cat /var/lib/lcs-seo/latest.txt`. An open SEO fault is repaired before other work (it blocks releases after two days).**
 
-0. **NEXT: DANISH, one whole language, its 300 readers first.** Then it, es-MX, pt-BR, one per session. Until 3 January 2027 (2x usage) up to 12
-   Opus agents work on that one language, at most 6 rendering: PLAN §0.0; from 4 January 2. After pt-BR the second and last maker release.
-   `node scripts/daily/status.js` names every open row; the measurement wins over any prose.
+0. **NEXT: THE HOLIDAY RUN, `HOLIDAY-RUN.md` (read it first).** Until Sunday 3 January 15:00: DANISH complete, its 300 readers first, and Italian, Spanish, Portuguese prepared,
+   up to 3 Opus agents, one rehearsal with about 20. Sunday 15:00 to Monday 01:00: it, es, pt written side by side by 20 to 24 agents. Then at most 2 agents; what is not
+   complete is finished one language at a time (it, es-MX, pt-BR). After pt-BR the second and last maker release.
+   `node scripts/daily/status.js` names every open row, `usage-pace.js` the limit that is left; the measurement wins over any prose.
 1. **Read** PLAN.md §0, the Danish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
 2. **Quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG entry, this section current), then go
    straight on. Stop only when every STATUS row of the language is ✅.
@@ -46,18 +47,19 @@
 ## The prompt for the next session
 
 ```
-/goal Complete the WHOLE "indispensable daily teaching system" transformation for DANISH: every STATUS.md row done, live and verified, INCLUDING THE 300 DANISH READERS. Quality, completeness and speed come before cost (2x usage period until 3 January 2027).
+/goal HOLIDAY RUN of the "indispensable daily teaching system": complete DANISH, prepare ITALIAN, SPANISH (Mexico) and PORTUGUESE (Brazil), then write these three side by side in the ten half-price hours. Quality first, always.
 
-1. Start: run `node scripts/daily/status.js` and read the Danish rows one by one. Read PLAN.md §0 (§0.0 first), HANDOFF.md START HERE and the last LOG.md entry. The measurement wins. Do not re-plan and do not redo what exists.
-2. One language only: Danish. Until 3 January up to 12 Opus agents at a time work on it, at most 6 rendering, each with its own files, reserved numbers and a brief that opens with PRIMER-COMMON.md; from 4 January at most 2. Shared files only through scripts/daily/shared-put.js.
-3. THE 300 READERS FIRST, from the first hour until 300 are live: the Danish reading order (letter sounds first, then soft d, silent letters and the frequent words, as Danish schools teach it), the word list, the gate, then batches. Beside them: curriculum lines, years, pages, units, checks, sub plans and checklist pages.
-4. Danish is written for Denmark, never translated: Fælles Mål for børnehaveklassen and 1.-3. klasse as they are in force now, the pædagogiske læreplan for ages 3 to 5, Danish seasons, customs, names, numbers, money and school day. New fagplaner replace Fælles Mål on 1 August 2027: look at the latest draft, but build on what is in force. Build from the finished sibling years, and draw only what a built page needs.
-5. Quality first: a native-speaker check and a pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you. One review and one fix round per batch. Read the fault lists in the briefs (FI-PAGES, FI-UNITS, BUILD-PAGES, CHECKS-FAULTS) before building.
-6. Each finished subject goes live at once and is visible everywhere, and its pages are measured for text that runs out of its box (scripts/audit-text-fit.js). Danish is complete only at the full bar of PLAN §0 rules 9b and 9c, with no known mistake left on a live page.
-7. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply. Decide technical things yourself and report in plain words; ask me only for what the rules reserve for me, and go on with the rest while you wait.
-8. After every round: LOG.md, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers and replaced page versions deleted. If usage stops, continue exactly where HANDOFF stands.
-9. Google visibility is part of the goal: follow the standing rule in CLAUDE.md (one search = one page, copies closed to Google, strengthen before adding) and end with the crawl report, its figures in LOG.md.
-10. At the end, write me the prompt for ITALIAN (its 300 readers named first) and tell me plainly what is done and what is left.
+1. Start: read docs/daily-teaching-system/HOLIDAY-RUN.md (timetable, work packages, brakes), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry. Run status.js and usage-pace.js in scripts/daily. The measurement wins. All times are Swedish; check the clock and the usage often.
+2. Until Sunday 3 January 15:00, up to 3 Opus agents: complete DANISH, every STATUS row done, live and verified, THE 300 DANISH READERS FIRST. Beside it prepare the other three languages until every line of the ready list in HOLIDAY-RUN.md is done, with one small subject each tried all the way to live. Their readers stand first in their packages too.
+3. On Wednesday or Thursday: a rehearsal of one to two hours with about 20 agents on real Danish writing. Measure speed, waiting and faults, and set Sunday's number of agents by it.
+4. Use this week's limit completely by Sunday 15:00, but not much before: about 5 % left on Saturday evening. I will tell you when 50 % and 10 % are left.
+5. Sunday 15:00 to Monday 01:00: 20 to 24 agents that write and review Italian, Spanish and Portuguese from ready packages, at most 6 jobs with a browser. No agent without its own package. Aim at about 85 % of the new weekly limit; then start nothing new. If faults rise, repair the brief before adding agents.
+6. From Monday 01:00 at most 2 agents: build, check and publish what was written, with the last 15 %.
+7. Every language is written for its own country and the curriculum in force there, never translated. Native-speaker check and pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you, text measured inside its box. One review and one fix round per batch.
+8. No waste and no double work: reuse the finished languages, one owner per file, shared files only through shared-put.js, numbers from RESERVED.md.
+9. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply, Google visibility included; HOLIDAY-RUN.md names the only exceptions. Decide technical things yourself and report in plain words; ask me only what the rules reserve for me, and go on meanwhile.
+10. After every round: LOG, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers deleted. If usage stops, continue where HANDOFF stands.
+11. The goal is reached when Danish is complete and everything written in the ten hours is reviewed, built and live, or named in HANDOFF with its exact state. Then set the rules back as HOLIDAY-RUN.md lists, tell me plainly what is done and what is left, and write me the prompt for the next language.
 ```
 
 ## Not without the owner

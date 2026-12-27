@@ -1,0 +1,88 @@
+# The holiday run: Danish complete, then Italian, Spanish and Portuguese in ten half-price hours
+
+**Valid until Monday 4 January 2027, 01:00 Swedish time, plus the finishing work after it.** Decided by the operator on 27 December 2026. Where this page
+and another rule about languages or agent numbers differ, this page wins until then; every other rule stays. All times are Swedish.
+
+**Why.** Usage counts half until 4 January 01:00. The weekly limit is renewed on Sunday 3 January at 15:00. Whatever is written in those ten hours costs half.
+What is not used of the new week is not lost (it lasts until 10 January 15:00, at the full rate). **So quality is never traded for usage.**
+
+## Timetable
+
+| When | Work | Opus agents | Weekly limit left |
+|---|---|---|---|
+| until Sat 2 Jan, evening | DANISH complete, its 300 readers first. Beside it the ready list below for it, es, pt | up to 3 | 90 % → about 5 % (Wed 15:00 ≈ 54, Thu 15:00 ≈ 40) |
+| 1 to 2 hours on Wed 30 or Thu 31 Dec | rehearsal: about 20 agents on real Danish writing and reviewing | about 20 | inside the line above |
+| Sun 3 Jan until 15:00 | last checks of the packages, Danish; this week's limit is used up, what is left at 15:00 is lost | up to 3 | 5 → 0 |
+| Sun 15:00 to Mon 01:00 | writing and reviewing it, es, pt | 20 to 24, set by the rehearsal | 100 → about 15 |
+| from Mon 01:00 | page pictures, builds, checks, publishing | at most 2 | the last 15 % |
+
+- `node scripts/daily/usage-pace.js` says what is left and whether that fits the timetable. Its best source is Claude Code's own number (status line,
+  `scripts/daily/statusline-usage.js`); the operator also says when 50 % and 10 % are left (`--left=50`). Look every two hours, on Sunday evening every half hour.
+- If the limit runs out more than 24 hours before 15:00 on Sunday, the session does NOT go on by itself. That is why the 5 % are kept until Sunday morning.
+- **If Danish is late:** the ready list goes first; the last parts of Danish move into the ten hours as packages like all others.
+
+## What was measured (27 December, units of session-cost.js, each answer counted once)
+
+A full week at the holiday rate ≈ 1,550 units. The best ten hours so far: 587 (21 to 24 agents seen per hour). One language ≈ 550 to 750. Writers used 3.4 units an
+hour and waited 40 % of their time, for page pictures, builds, checks and logs; without waiting 6 to 8. **So the ten hours are for writing and reviewing; whatever waits for the PC is
+done before or after.** At most 6 jobs with a browser (`render-slot.js`); more agents that render only wait longer.
+
+## A work package
+
+One agent, 40 to 60 minutes, no question open. `lcs-stage-d/stage-p/packages/<loc>/<nr>-<name>.md` names:
+1. the exact piece (which books, pages, units, checks) and the curriculum lines it serves;
+2. the files to read (few, with line ranges) and the finished sibling to adapt; words, names and facts of the country already decided;
+3. its own output file and its reserved numbers (`RESERVED.md`); shared files only through `shared-put.js`;
+4. **the text check: one command, under a minute, no browser**;
+5. "done when", and the line it writes in `stage-p/progress/`.
+
+Cut more packages than ten hours can use, the most important first: **readers, then pages, then units with their notes, then checks and substitute lessons.** A package that needs
+the result of another says so and is not given out before that result exists. A finished writer is followed by a reviewer who did not write it (one reviewer for about four packages),
+then one fix round. Reviewing also runs without a browser; the pictures are looked at when the pages are built.
+
+## Ready list, per language (it, es, pt), complete before Sunday 12:00
+
+- [ ] curriculum: every framework checked at its source and registered; crosswalk; every objective P-3 given to a unit or ruled out
+- [ ] readers: reading order of that country, word list by rule, gate, plan of the 300 books, the first books written and reviewed
+- [ ] names, seasons, customs, money, school day, the words teachers use: one decided page
+- [ ] lists of pages and units per subject and band, from the closest finished sibling; numbers and prefixes reserved
+- [ ] product texts, types and programs know the language (`B/PLATFORM.md`); credit line under the pages in that language
+- [ ] drawings that the lists need: made and in the library
+- [ ] every text check runs for the language and catches a fault planted on purpose
+- [ ] briefs with the fault lists of Finnish and of Danish
+- [ ] **one small subject written, reviewed, built and LIVE**, as the trial of the whole way
+- [ ] packages cut
+
+**Go or no-go on Sunday at 12:00, per language:** trial subject live with no open fault, checks catch planted faults, packages cut. A language that is not ready gets fewer agents
+or none; its share goes to the others.
+
+**Known before starting**
+- **Italian: the lists in the repository are the Indicazioni nazionali of 2012. New ones (decreto 221 of 9 December 2025) hold from the school year 2026/27 for the scuola dell'infanzia and for
+  class 1; classes 2 and 3 still follow 2012 this year** (orizzontescuola.it, tecnicadellascuola.it; read the decree in the Gazzetta Ufficiale and the note of the ministry of 12 March 2026 first,
+  also for history in class 3 from 2027/28). Register the new text before any Italian page names a goal.
+- Danish: Fælles Mål hold until the new fagplaner of 1 August 2027 (HANDOFF item 3).
+- es = Mexico (Nueva Escuela Mexicana, fases 2 to 4), pt = Brazil (BNCC). Check at the source that nothing newer holds.
+- Pages about minorities: held until members of the group have read them (`stage-p/HELD-MINORITIES.md`).
+
+## The rehearsal
+
+Real Danish work, cut into packages exactly as for Sunday. Write down in LOG.md: units per hour, share of waiting, faults per package at the review, what the lead could not keep up with.
+Set Sunday's number of agents by it. If 20 agents bring more faults per package than 3 did, the packages are repaired and Sunday starts with fewer.
+
+## Brakes
+
+- Faults rise → no new agents; repair the brief or the check first, then go on.
+- An agent without a package of its own is not started. Nothing is made twice, no extra review rounds.
+- One wave generation, one publish and one deploy at a time; only the lead commits, publishes, deploys.
+- About 15 % left → no new package; the running ones finish.
+- **Nothing goes live without its native-speaker check, its pedagogical check, its built page looked at, and every gate.** Unfinished writing stays on the PC and is named in HANDOFF with its state.
+- Every agent writes its progress file: when the limit is reached, running agents simply stop.
+
+## At the end (Monday), set back
+
+1. CLAUDE.md: remove the exception in rule #1 and its mention in "One session = one whole language".
+2. PLAN.md §0.0, HANDOFF START HERE item 0, `stage-p/PRIMER-COMMON.md` (title, number of agents): the normal rules (one language at a time, at most 2 agents).
+3. Memory: the first line of MEMORY.md, `feedback_double_usage_parallel_2026_12.md`, and the notes in `feedback_one_session_one_language.md`, `feedback_daily_system_language_order.md`, `feedback_agent_budget.md`.
+4. This page: a line at the top with what was reached, and "history".
+5. The status line may stay. `usage-pace.js` can go.
+6. The languages that are not complete are then finished one after the other: it, es-MX, pt-BR, the unfinished parts first.

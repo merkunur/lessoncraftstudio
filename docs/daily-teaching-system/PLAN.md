@@ -16,16 +16,15 @@ lowering quality.* This section is the answer. **Fable's plan below still define
 this section defines HOW the remaining languages are built.** Where a line below says "made natively per language",
 "its own year map", "rebuilt per locale", read it through these rules. Progress log: `LOG.md` (moved out of this file).
 
-### 0.0 THE 2x USAGE PERIOD (until 3 January 2027) — while it lasts it overrides the agent limits below, NOT the order
+### 0.0 THE HOLIDAY RUN (until Monday 4 January 2027, 01:00) — while it lasts it overrides the agent limits AND the order below
 
-Operator 2026-12-24, verbatim: *"I still have 2x usage gift until 3rd of January. So, the next session should have the same rules as this session."* And, when I planned
-several languages side by side: *"No, we will continue one language at a session."* **One session = one whole language, Danish next** (Finnish complete 27 December), then it, es-MX,
-pt-BR. From 4 January 2027 the agent limits below hold again (2 agents).
+Operator 2026-12-27, after a discussion of how to use the last ten half-price hours: Danish first, then Italian, Spanish and Portuguese side by side. **Timetable, work packages,
+ready list and brakes: `HOLIDAY-RUN.md`. Read it first.** It replaces the operator's word of 24 December (*"No, we will continue one language at a session"*) for this run only.
+Afterwards: one language at a time, at most 2 agents.
 
-1. **All agents work on the session's one language**, side by side in lanes: readers (from the first hour until 300 are live), curriculum lines,
-   one builder per subject AND band, checks and substitute lessons as units finish, reviews. Nothing of the next language is started.
-2. **Up to 12 Opus agents, at most 6 of them rendering** (measured 2026-12-22). Start with 8; go to 12 after an hour without browser
-   timeouts. No agent without a separate piece of work of its own. One wave generation, one publish, one deploy at a time.
+1. **Until Sunday 3 January 15:00:** up to 3 Opus agents, Danish complete (300 readers from the first hour), and the ready list of it, es, pt. One rehearsal with about 20.
+2. **Sunday 15:00 to Monday 01:00:** 20 to 24 agents that write and review from ready packages, **at most 6 jobs with a browser** (measured 2026-12-22 and 24).
+   One wave generation, one publish, one deploy at a time.
 3. **Nobody overwrites anybody.** Shared JSON only through `scripts/daily/shared-put.js`; type numbers, Level Set prefixes and batch names from
    `lcs-stage-d/stage-p/RESERVED.md`; pages rendered through `scripts/daily/render-slot.js`. Every brief starts with `stage-p/PRIMER-COMMON.md` and
    names the fault lists in `stage-p/briefs/`. Only the main session rebuilds generated files, edits `interactive-level-set-types.ts`,
@@ -39,7 +38,8 @@ pt-BR. From 4 January 2027 the agent limits below hold again (2 agents).
 ### 0.1 What the work so far cost, measured from the session transcripts
 
 Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1.25, output ×5). Measured with
-`node scripts/daily/session-cost.js` (2026-12-13).
+`node scripts/daily/session-cost.js` (2026-12-13). **These figures are too high:** until 2026-12-28 the script counted an answer once per line of the
+transcript (Finnish session: 2,215 instead of 764). Compare them with each other and with the budgets of §0.3, not with newer figures.
 
 | Session | Dates | Units | Delivered |
 |---|---|---|---|

@@ -1611,14 +1611,29 @@
   "G2-009": {
    "family": "picture-writing"
   },
+  "G2-016": {
+   "family": "plants"
+  },
   "G2-023": {
    "family": "science-sort"
   },
   "G2-028": {
    "family": "maps"
   },
+  "G2-033": {
+   "family": "science-sort"
+  },
   "G2-036": {
    "family": "science-match"
+  },
+  "G2-045": {
+   "family": "science-sequence"
+  },
+  "G2-046": {
+   "family": "science-sequence"
+  },
+  "G2-047": {
+   "family": "science-sequence"
   },
   "G2-051": {
    "family": "spelling-rules"
@@ -1760,6 +1775,10 @@
   },
   "G2-123": {
    "family": "story-sequencing"
+  },
+  "G2-124": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G2-133": {
    "family": "healthy-habits"
@@ -2334,6 +2353,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G2-413": {
+   "family": "healthy-habits"
+  },
   "G2-414": {
    "family": "habitats"
   },
@@ -2468,6 +2490,9 @@
    "family": "science-sort"
   },
   "G2-585": {
+   "family": "science-sort"
+  },
+  "G2-586": {
    "family": "science-sort"
   },
   "G2-588": {
@@ -2899,6 +2924,9 @@
   },
   "G2-857": {
    "family": "habitats"
+  },
+  "G2-858": {
+   "family": "science-sequence"
   },
   "G2-859": {
    "family": "science-sort"

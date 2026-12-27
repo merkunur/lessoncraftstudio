@@ -20420,6 +20420,4869 @@
      ]
     }
    }
+  },
+  {
+   "unit": "fi2-ymp-metsa",
+   "slug": "metsa-ja-suo-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Metsän kerrokset maasta latvaan",
+     "type": "G3-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Metsän marjat: mustikka, puolukka, vadelma ja ne, joihin ei kosketa",
+     "type": "G2-016",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Kuka täällä on käynyt? Syödyt kävyt ja muut merkit",
+     "type": "G2-017",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Sopiva kotiinsa: eläinten sopeutuminen",
+     "type": "G2-380",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Kuka syö kenet? Metsän ravintoketju",
+     "type": "G2-698",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Hirven vuosi",
+     "type": "G2-045",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
+     "title": "Suo: märkä ja hiljainen elinympäristö",
+     "type": "G2-046",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0e1d6317d3c40b54",
+       "336d3dae5aca4878"
+      ],
+      [
+       "4ba2b016978d60b0",
+       "9e9fc372d72433bb"
+      ],
+      [
+       "f3ae622f3c785e36",
+       "36b6856580a4cb76"
+      ],
+      [
+       "63e129b738c12d70",
+       "f66933cffe8c6386"
+      ],
+      [
+       "803154be9507d68b",
+       "5b49b148d8edbd6e"
+      ],
+      [
+       "f49e372ac70ac4f3",
+       "bda3b15280f064bf"
+      ],
+      [
+       "373ef376bda4cf2e",
+       "055c90e73643d0b2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ac36e07be8611c99",
+       "e5b483ea20e153ce"
+      ],
+      [
+       "2190498a0e43c0be",
+       "8984ef36e6ef0b07"
+      ],
+      [
+       "70be73df573e1b89",
+       "feba1af44e9e057e"
+      ],
+      [
+       "458dda6c397b3107",
+       "146fca8acd6b9ff7"
+      ],
+      [
+       "41a8a670eebe8b4e",
+       "337904a73ce86c8c"
+      ],
+      [
+       "c5ca1b45dac26f6d",
+       "85107fd59f0b76f7"
+      ],
+      [
+       "49a071600daa7650",
+       "8267e68f179ae2f8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 8,
+    "type": "G2-742",
+    "level": 2,
+    "taskA": "maa",
+    "taskB": "puu",
+    "points": [
+     {
+      "id": "loytaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kuvailee",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "paattelee",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: löytöjä metsässä. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-keho",
+   "slug": "keho-ja-terveys-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Aivot, sydän, keuhkot ja vatsa: missä ne ovat?",
+     "type": "G2-018",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Maitohampaat ja pysyvät hampaat",
+     "type": "G2-064",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Bakteerit, virukset ja rokote",
+     "type": "G2-800",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Flunssa, vatsatauti vai vesirokko?",
+     "type": "G2-133",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Suojelen aistejani",
+     "type": "G2-884",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Miksi nukumme? Univiikkoni",
+     "type": "G2-019",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
+     "title": "Terveydenhoitaja, lääkäri vai hammaslääkäri?",
+     "type": "G2-904",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a162c061dfbd78d1",
+       "e8423493cf99867a"
+      ],
+      [
+       "fc6f2f217eb3fd28",
+       "50dbf0414629ecd4"
+      ],
+      [
+       "cc0e83c18333fdb6",
+       "1f375d088fa16603"
+      ],
+      [
+       "598b6a06b2590a47",
+       "a6482531587270e5"
+      ],
+      [
+       "5209fd1bfd8b41f3",
+       "5d6244f8f7686427"
+      ],
+      [
+       "75bc317962596437",
+       "2c76a6e61dd66acb"
+      ],
+      [
+       "6e114c72e6eb3596",
+       "5d878af3f7f879e2"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e4aaf06303fcea31",
+       "71f94d8c7601f459"
+      ],
+      [
+       "7d2a5225955401e0",
+       "d4e0006fa87b2b1a"
+      ],
+      [
+       "9c5565cb25d30448",
+       "bc49f9aceba282ce"
+      ],
+      [
+       "e74b9a55d1194930",
+       "66c2ba6cc6fd5e07"
+      ],
+      [
+       "94a9f45df5b873e1",
+       "97f097295b12ac32"
+      ],
+      [
+       "80fca8fdd6e16311",
+       "5cc39f0fc58fc056"
+      ],
+      [
+       "6aae53b61df6f5b5",
+       "7db4c4ecf503d40b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-turvallisuus",
+   "slug": "liikenne-ja-paloturvallisuus-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Liikennemerkit ryhmittäin: varoitus, kielto ja määräys",
+     "type": "G2-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Turvallisesti koulukyydissä ja bussissa",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Tuli: hyödyllinen ja vaarallinen",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Poistumisharjoitus: kun hälytys soi",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Hätäpuhelu 112: mitä kerron?",
+     "type": "G2-686",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Pysähdy, mieti, valitse",
+     "type": "G2-611",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a161305f0978fec5",
+       "084f4987b4f2b8cb"
+      ],
+      [
+       "c2d4147b6aa2437e",
+       "3f0e344099307db7"
+      ],
+      [
+       "e165f297ac1233af",
+       "1382c0bea60b7c5e"
+      ],
+      [
+       "03f655596a9812f7",
+       "d212838a2edd8b92"
+      ],
+      [
+       "5f39868884044bc1",
+       "2febc1e7c7cc0ed0"
+      ],
+      [
+       "f3f0f77dad31e735",
+       "51f1582e426cf106"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e7c275a34c011761",
+       "caef1857c4644c95"
+      ],
+      [
+       "6e45dfdc14253bed",
+       "ba46ecd6767b6d35"
+      ],
+      [
+       "772a345c76a13c0c",
+       "82580ba1bfec0180"
+      ],
+      [
+       "a60d908ba55c808b",
+       "a362bc984c07617e"
+      ],
+      [
+       "0d3897c482ac9636",
+       "4c27cd8f82e0fc4c"
+      ],
+      [
+       "ea167cf7bb375abe",
+       "b59e2a7a6bdbe329"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-tunnetaidot",
+   "slug": "tunnetaidot-ja-kaveritaidot-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Minäviesti: kerron, mitä tarvitsen",
+     "type": "G2-808",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Kantelua vai kertomista?",
+     "type": "G2-817",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Kaksi aikuista, joille voin puhua",
+     "type": "G2-815",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Netissä: mitä vastaan?",
+     "type": "G2-816",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "ca0ca1425c3856d1",
+       "a48eb4e4c48b7d42"
+      ],
+      [
+       "ddbac810ca887eca",
+       "fc2e24f9f16255c0"
+      ],
+      [
+       "dab5649d3bd6e1a0",
+       "9f286c883d611000"
+      ],
+      [
+       "45a0813c0da73060",
+       "2d73007d19d0a59a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "239dc7c142dd1808",
+       "b9a89b90f1060dea"
+      ],
+      [
+       "5038f3638d4664c8",
+       "33ed50fad9cdde2d"
+      ],
+      [
+       "a820977788182d4c",
+       "78144e16682173ca"
+      ],
+      [
+       "83eb621fc90fe26b",
+       "22a35e41da5bf205"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-taivas",
+   "slug": "kaamos-ja-yoton-yo-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Miksi on päivä ja yö?",
+     "type": "G2-368",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Aurinko, Maa ja Kuu",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Kaamos ja yötön yö: Utsjoki ja Helsinki",
+     "type": "G3-026",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kuun vaiheiden nimet",
+     "type": "G2-367",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Lämpömittari: plussaa ja pakkasta",
+     "type": "G2-902",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b694fb1d050dad71",
+       "20a81b23bf82d58c"
+      ],
+      [
+       "d5e30857c01da9c4",
+       "1d39722e5ae49ae1"
+      ],
+      [
+       "286317600aaa06ff",
+       "9c6ed65ed69556ad"
+      ],
+      [
+       "dbbf74c45f296711",
+       "abf6e255e0e19787"
+      ],
+      [
+       "8b7d01adf8fc1b13",
+       "3ac219827872270f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "21485f424e63bc34",
+       "3357788c8ced13e3"
+      ],
+      [
+       "81419e0df5085c6a",
+       "9d032f46dcb868c1"
+      ],
+      [
+       "26958203d67162a7",
+       "e4adb4d45b3585bf"
+      ],
+      [
+       "017a4b75b0b45f4e",
+       "1dccabf2046ac186"
+      ],
+      [
+       "ab2ca381c1ac8e52",
+       "8e5ac8dcba78307c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-vesi-ja-ilma",
+   "slug": "vesi-ja-ilma-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sulaa ja jähmettyy: pääseekö takaisin?",
+     "type": "G2-596",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mihin vesi katoaa? Haihtumispäiväkirja",
+     "type": "G2-744",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Suodatamme likaista vettä",
+     "type": "G2-745",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Mistä hanavesi tulee?",
+     "type": "G3-067",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Ilma ei ole tyhjää",
+     "type": "G2-682",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Tuuliviiri: mistä tuulee?",
+     "type": "G2-071",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Kelluuko muovailuvaha? Muodon salaisuus",
+     "type": "G2-382",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c0820044218bee49",
+       "3c58678e37abbdeb"
+      ],
+      [
+       "8d143f40e729527a",
+       "b32dfee0e579af96"
+      ],
+      [
+       "692a0d4cd0b40911",
+       "f3c09078775a7fe5"
+      ],
+      [
+       "75554126fa811b69",
+       "530a3487c273689e"
+      ],
+      [
+       "8c83ecce2ac17b34",
+       "b7cb177cf42fb7a0"
+      ],
+      [
+       "0268191ddb4df294",
+       "8b26fbde9f8db8f4"
+      ],
+      [
+       "190a5883fee00670",
+       "271cdad208450ffd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0e4e780e6ac34677",
+       "af9ec55744203aac"
+      ],
+      [
+       "35b52ee6649c7fa5",
+       "7ff057b799e7f0cf"
+      ],
+      [
+       "3020a136dbac36d8",
+       "821810056bc436a0"
+      ],
+      [
+       "baef773c01541475",
+       "7b513753609e382f"
+      ],
+      [
+       "6e6fc045b49907ba",
+       "dfe347c64969e4a7"
+      ],
+      [
+       "a8748775e4d32ecb",
+       "2ab0933460d6c095"
+      ],
+      [
+       "2f74005ec0f26b79",
+       "031068df4c9bff7a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 8,
+    "type": "G2-691",
+    "level": 2,
+    "taskA": "suola",
+    "taskB": "jauho",
+    "points": [
+     {
+      "id": "arvaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kokeilee",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kertoo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: liukenemisen kokeilu. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-rakentaminen",
+   "slug": "liike-ja-rakentaminen-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Työnnän, vedän, törmään: miten liike muuttuu?",
+     "type": "G2-858",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Millaista se on? Tutkimme materiaaleja",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mikä kangas pitää sateen?",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vasara, saha ja puukko: näin käytän työkaluja",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vipu, pyörä ja kalteva taso",
+     "type": "G2-746",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Rakennamme auton, joka rullaa",
+     "type": "G2-701",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
+     "title": "Puran ja rakennan uutta",
+     "type": "G2-586",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "f3e92974b6b66b4f",
+       "1fa7e8a3bcb9948e"
+      ],
+      [
+       "04c48455c83cdf8e",
+       "d1f37411c38822fd"
+      ],
+      [
+       "55e49f5e4fe9324c",
+       "8fe2f7f3004c8d82"
+      ],
+      [
+       "d7225786225ee50b",
+       "77d2706ebd75f234"
+      ],
+      [
+       "6f92d21161f92af0",
+       "98a55281af660a1f"
+      ],
+      [
+       "8d871eee247062a7",
+       "44c6e564f2003742"
+      ],
+      [
+       "0eba70480b4e6207",
+       "c59025373334a27d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2486ebf8282a314a",
+       "bcb055418fb9b441"
+      ],
+      [
+       "198fbc061cbb401f",
+       "1bb544df29dd7fe6"
+      ],
+      [
+       "d2b57b1a05827ea2",
+       "ac9ecbbf0c638342"
+      ],
+      [
+       "a41bfd962e3fac3a",
+       "119c401eb16996d1"
+      ],
+      [
+       "a1d230f7741d33fa",
+       "659a85f2ad5700f1"
+      ],
+      [
+       "0c24b5a7addffd8d",
+       "1f5256a0bba7e86e"
+      ],
+      [
+       "0a61606e9be47e48",
+       "2bb8909e71f0219e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 8,
+    "type": "G2-700",
+    "level": 2,
+    "taskA": "mukit",
+    "taskB": "palikat",
+    "points": [
+     {
+      "id": "pohja",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "muuttaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "selittaa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: tornin rakentaminen. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-ruoka",
+   "slug": "mista-ruoka-tulee-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Banaani, peruna ja ruis: mistä ruokani tulee?",
+     "type": "G3-718",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mitä kasvin osaa syömme?",
+     "type": "G2-363",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Maidosta juustoksi, jogurtiksi ja voiksi",
+     "type": "G2-123",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ahven, hauki ja muikku: kala järvestä lautaselle",
+     "type": "G2-047",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Mitä ruoka antaa minulle?",
+     "type": "G2-803",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "75a4ed9b145fb13e",
+       "3da5083035502df3"
+      ],
+      [
+       "1fdaec7e1e6d87b6",
+       "5a0c709438cab430"
+      ],
+      [
+       "0cda890078d57524",
+       "86eab8794bf9805d"
+      ],
+      [
+       "9cdb9e4e14119cf6",
+       "95a70660b24e308e"
+      ],
+      [
+       "8c2c266a5569ec13",
+       "620cfe4948649b27"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9df2cbc53766d48f",
+       "65e7faf89a0e7b90"
+      ],
+      [
+       "825d787da45b2bad",
+       "d747c9139cb2b704"
+      ],
+      [
+       "7d28425bc25ad39f",
+       "6a3d5b1af94cd180"
+      ],
+      [
+       "a3b13306188efa49",
+       "e79a376a125928e4"
+      ],
+      [
+       "63c63ece3660764b",
+       "c163002b86d67fcb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-134",
+    "level": 2,
+    "taskA": "porkkana",
+    "taskB": "kurkku",
+    "points": [
+     {
+      "id": "jarjestys",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "turvallisesti",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sanat",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: keittiötyö ohjeen mukaan. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-kestava",
+   "slug": "vahennan-jatetta-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kierrätys: mikä ei kuulu joukkoon?",
+     "type": "G2-348",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eväsretki ilman roskia",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Vähennän, käytän uudelleen, kierrätän",
+     "type": "G2-885",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Mikä maatuu? Kaivamme maahan ja kaivamme ylös",
+     "type": "G2-023",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Säästän sähköä ja vettä",
+     "type": "G2-694",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a0241c529e73abbf",
+       "948a8385f8b24349"
+      ],
+      [
+       "5d8f3941a365e8a1",
+       "bbb8149cf8d28ac7"
+      ],
+      [
+       "18cd2ed8fcf34b5c",
+       "daf86d54781edcf6"
+      ],
+      [
+       "13bc7b43f931ad35",
+       "a2120b0d12ecac29"
+      ],
+      [
+       "db7a60349b5fca3f",
+       "29412f0ce5739133"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eacc458924120d58",
+       "1259b404588a1655"
+      ],
+      [
+       "3c96e0aaea0eb8b5",
+       "028109dad7c81379"
+      ],
+      [
+       "ca9332cd6543467e",
+       "d27ebb8de8c1adbb"
+      ],
+      [
+       "ca4f1b32828e346e",
+       "b861802c631a3472"
+      ],
+      [
+       "f9ebb0379f8d88aa",
+       "92ded8096cd2bec8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-kevat",
+   "slug": "kasvit-ja-pikkuelaimet-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Krassikoe: tarvitseeko kasvi valoa ja vettä?",
+     "type": "G2-903",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Mitä juuri, varsi, lehti, kukka ja siemen tekevät?",
+     "type": "G2-364",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Perhonen ja sammakko: miksi eläimeksi se kasvaa?",
+     "type": "G2-365",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kimalainen kukassa: pölytys",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Pikkueläimiä ruohikossa: haavi ja luuppi",
+     "type": "G2-743",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Niityn ja pientareen kukkia",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "Siemenet matkustavat",
+     "type": "G2-600",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "524b33289f82666a",
+       "b212f59712f54ea1"
+      ],
+      [
+       "955abf84174405f9",
+       "c4e2351ba8fcdf71"
+      ],
+      [
+       "6c90c4fd813126a2",
+       "7ef890f7bf88e33b"
+      ],
+      [
+       "f3b773c1ae20d8ef",
+       "8394faaa12b43632"
+      ],
+      [
+       "ae181c77dc9f6f4e",
+       "ced668a03cb10068"
+      ],
+      [
+       "89b4cff40503e976",
+       "9735b786e3c0d2e9"
+      ],
+      [
+       "e0eed1f5ee53993c",
+       "0f87a11be3ed6507"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "06da2563758cae2c",
+       "fe1f0ae2d05c5086"
+      ],
+      [
+       "08dce0e4f00e1fdb",
+       "807b5885e9220a37"
+      ],
+      [
+       "59e31b2267e1826e",
+       "f6928391cd7c7a90"
+      ],
+      [
+       "0533476cae5f0aa0",
+       "a271ac2123b0916c"
+      ],
+      [
+       "c8d8165956d95a0c",
+       "05df17070dd0ec98"
+      ],
+      [
+       "17c889b9b70d88db",
+       "dd5e17c508603971"
+      ],
+      [
+       "c42e215d3d8aa1c8",
+       "9c8093300fac226c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-kartta",
+   "slug": "kartta-ja-suunnistus-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ilmansuunnat: pohjoinen, itä, etelä ja länsi",
+     "type": "G2-369",
+     "tasks": 4
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Teemme maiseman hiekkalaatikkoon",
+     "type": "G2-588",
+     "tasks": 4
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Kartta päässäni",
+     "type": "G2-034",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3f0dad6ac853493b",
+       "ea53dfbcb459b94e",
+       "9bf76ce082fd8051",
+       "da343c521fb68b56"
+      ],
+      [
+       "353190c4359e5fdb",
+       "b6e45579e1fe5e2f",
+       "1e5baa515b59fe81",
+       "61cf8a602e5c6443"
+      ],
+      [
+       "4aa3504df53d82d3",
+       "2acf3f540e46f34f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf",
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf",
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "b102835f56647c44",
+       "ff852a3ef35271ce",
+       "a753d57a8a66ed0b",
+       "d511321149af409f"
+      ],
+      [
+       "031563aa0c066d47",
+       "a00e7bdd7a9b4713",
+       "d67e20e2b6fa5d5a",
+       "0b6b84b287e8660d"
+      ],
+      [
+       "578164bed9dfd2d7",
+       "29dc78b94909f4d4"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf",
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf",
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-833",
+    "level": 2,
+    "taskA": "kolme",
+    "taskB": "paluu",
+    "points": [
+     {
+      "id": "suuntaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "merkit",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "kertoo",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: suunnistus koulun pihalla. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-ymp-kesa",
+   "slug": "turvallinen-kesa-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Uimarannalla ja laiturilla",
+     "type": "G2-118",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vedessä: kastaudun, kellun, liu’un ja uin",
+     "type": "G2-025",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Pyörä kuntoon ja kypärä päähän",
+     "type": "G2-117",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Potkulautarata: jarruta, väistä, katso taakse",
+     "type": "G2-681",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Aurinko, helle ja ukkonen",
+     "type": "G2-612",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "dca53b0aa789ffb1",
+       "251caf2ae0244374"
+      ],
+      [
+       "e3b59a0438104bc7",
+       "02d012bba9644b43"
+      ],
+      [
+       "85dd9ee966077961",
+       "05762914d9a90298"
+      ],
+      [
+       "14cb98083dc5266d",
+       "41a522ed9e95ac44"
+      ],
+      [
+       "2481b9a239f98aa4",
+       "ab8bb373149ce490"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e7f7c54bcbf463a4",
+       "b118ba3aa1b84d43"
+      ],
+      [
+       "de9af7edcd277484",
+       "f8a46361ef3fdfd0"
+      ],
+      [
+       "b10bf87e72f0fea8",
+       "fa7ed9c9f0440efe"
+      ],
+      [
+       "3324246314a4a32a",
+       "95e216c89c09489d"
+      ],
+      [
+       "fa71d8ad9bd2b868",
+       "3e5241b960441a46"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-yht-paatamme",
+   "slug": "paatamme-yhdessa-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Minun mielipiteeni, sinun mielipiteesi: teemme luokkasopimuksen",
+     "type": "G2-614",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Enemmistö päättää, entä muut?",
+     "type": "G2-747",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lait, jotka koskevat kaikkia",
+     "type": "G2-615",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kaikki ovat yhtä arvokkaita",
+     "type": "G2-748",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Kun oikeuttani rikotaan: kenelle kerron?",
+     "type": "G2-138",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Kylätalkoot: kuka tekee mitäkin?",
+     "type": "G2-757",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "99b18c976da939ac",
+       "e81f1910cb6ea52f"
+      ],
+      [
+       "cf2b02cb1c547276",
+       "b75d0a1fc9b13c2f"
+      ],
+      [
+       "c7e9fdb31e566204",
+       "6b11b24a26bafbc1"
+      ],
+      [
+       "69361d8df08542eb",
+       "3674e60ab2289dc9"
+      ],
+      [
+       "60fb151a13cecdc4",
+       "8fccf3924fc6b9af"
+      ],
+      [
+       "8aacf56f180cc04a",
+       "06486ba78fd19860"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2ee3629acdb2dfc9",
+       "6f33a2b1270f4b2d"
+      ],
+      [
+       "126adda1b16ad470",
+       "8af6ccd9c8b80471"
+      ],
+      [
+       "983ab2fe8c525bd0",
+       "bcc25c96e9b13196"
+      ],
+      [
+       "cfa34ceb9d9b8dbb",
+       "da5661725a854554"
+      ],
+      [
+       "f947452f26462b21",
+       "3287e582f48795f8"
+      ],
+      [
+       "2715e8b68e02f2ce",
+       "fb3edafd11c0ea2c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-yht-vanha-aika",
+   "slug": "vanha-aika-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ennen, nyt ja tulevaisuudessa",
+     "type": "G2-911",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Teemme aikajanan: yhden ihmisen elämä",
+     "type": "G2-912",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sukulaisarvoitukset: kuka sukulainen on kyseessä?",
+     "type": "G2-362",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vanha valokuva kertoo",
+     "type": "G2-625",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Koti 1960-luvulla",
+     "type": "G2-139",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Kansakoulu sata vuotta sitten",
+     "type": "G2-033",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 9,
+     "title": "Markasta euroon: raha ennen ja nyt",
+     "type": "G2-754",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ce7b47b2900b31fc",
+       "7eb73a27bf49eef3"
+      ],
+      [
+       "c11722d2247c0c2f",
+       "acfffd6612d13ba5"
+      ],
+      [
+       "bd96458d6fe2e5b3",
+       "013f965e8d7fa536"
+      ],
+      [
+       "a2b6d4d5a2cf92b9",
+       "c397ac28fd494301"
+      ],
+      [
+       "cc4a0841f7e3dbf2",
+       "a79ce7a063c47d35"
+      ],
+      [
+       "4e193956e11f033c",
+       "4ba203a0bc586843"
+      ],
+      [
+       "71c3760ae3920929",
+       "5621ebf944161417"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0757d92247d471e5",
+       "5ae0716dbaa21c94"
+      ],
+      [
+       "b524d0b45054ee69",
+       "b3563b0b56a3d269"
+      ],
+      [
+       "d2a44458724a5480",
+       "8e6fd1a766210b56"
+      ],
+      [
+       "7fa031c89efd26f4",
+       "7383251ad488a7ff"
+      ],
+      [
+       "909c0a89d9dfd8e1",
+       "ac2e12823869bb82"
+      ],
+      [
+       "f315ae9fc7abe294",
+       "aad601ce7fc4fbf8"
+      ],
+      [
+       "af60596a7f21c830",
+       "0926c8dcd4fdeef8"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-kat-juhlat-ja-paikat",
+   "slug": "juhlat-ja-pyhat-paikat-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Valoa pimeään: syksyn ja talven juhlia",
+     "type": "G2-620",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kirkko, moskeija ja synagoga",
+     "type": "G2-751",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Hindutemppeli ja buddhalainen temppeli",
+     "type": "G2-142",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Diwali: Rama ja Sita",
+     "type": "G2-144",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Abraham: yksi kertomus, kolme uskontoa",
+     "type": "G2-030",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Mooses ja pesah",
+     "type": "G1-025",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Kirkko vanhaan aikaan",
+     "type": "G2-752",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "400326b8dbccaa6c",
+       "cdf52e232e389d9a"
+      ],
+      [
+       "e4a3fee534bf3ce5",
+       "e3333ab58ef1d633"
+      ],
+      [
+       "ac0871349f023420",
+       "c053f126be6d1a2c"
+      ],
+      [
+       "251a87c43e71269b",
+       "34a21dbc07d30a97"
+      ],
+      [
+       "18248bb98242411c",
+       "94a4f01cdab6274c"
+      ],
+      [
+       "fb30aa209323b8f9",
+       "9f5027a066eb20fc"
+      ],
+      [
+       "6ecb4fdbcda54d35",
+       "81e678063ef8097c"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "fa0d709abde7b0c5",
+       "8b7dc1b03fe7277e"
+      ],
+      [
+       "a89492ef0043e7ad",
+       "3dd2b9f83fe76063"
+      ],
+      [
+       "b87dbf915682e0c8",
+       "233b3f1a2ff413b4"
+      ],
+      [
+       "b10e5ad069eae81b",
+       "9ff02ec5de7f7f9b"
+      ],
+      [
+       "731663db363e21ff",
+       "274f9bbe0a213564"
+      ],
+      [
+       "d6225837108290a8",
+       "57255d30e157bdc8"
+      ],
+      [
+       "19a8a74cc63a0275",
+       "3347548712df2bcc"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-kat-pohdimme",
+   "slug": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hyvä kysymys: mistä sen voi tietää?",
+     "type": "G2-124",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lupaus ja luottamus",
+     "type": "G2-125",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Kultainen sääntö",
+     "type": "G2-032",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Kaste, rippijuhla, häät ja hautajaiset",
+     "type": "G2-126",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Saa uskoa ja saa olla uskomatta",
+     "type": "G2-086",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a64fd3257f57cef2",
+       "8ae24e035b1a7d47"
+      ],
+      [
+       "78add4000eab2cd0",
+       "92e4bfe05034a210"
+      ],
+      [
+       "b5920a7291350ce6",
+       "f4fb70687efb613b"
+      ],
+      [
+       "4384e2e4dd7d02bb",
+       "11811b35e56ca1a6"
+      ],
+      [
+       "02d79694cf5dc190",
+       "954ec00bc9255c56"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "a8d6007b01938386",
+       "3292aedf3289a9ac"
+      ],
+      [
+       "91bc65fee94a7d60",
+       "cb249467136b4c5d"
+      ],
+      [
+       "3b7bdea3e34fe26f",
+       "14faf709bf53d789"
+      ],
+      [
+       "229b1ac880363625",
+       "b7414a10b9ecde40"
+      ],
+      [
+       "8d34cb956d8fa557",
+       "7efc1ff0259d0688"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G2-979",
+    "level": 2,
+    "taskA": "lemmikki",
+    "taskB": "kengat",
+    "points": [
+     {
+      "id": "perustelee",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "toistaa",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vastaa",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Osa {part}: mielipide ja kuunteleminen. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin)."
+    }
+   }
+  },
+  {
+   "unit": "fi2-yht-raha",
+   "slug": "raha-ja-mainokset-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Viikkoraha: riittävätkö rahat?",
+     "type": "G2-676",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Teen, myyn ja ostan",
+     "type": "G2-835",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mainosetsivät",
+     "type": "G2-677",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Luokan kirpputori",
+     "type": "G2-906",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Vapaa-aikani viikossa",
+     "type": "G2-413",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6774aea5e2383ccd",
+       "daede82e348bfabc"
+      ],
+      [
+       "56ccc945a25bfe12",
+       "470f33d5c33a775b"
+      ],
+      [
+       "f949ee23a718a3f8",
+       "53cbf805193e13d2"
+      ],
+      [
+       "066d49f1cb91d84b",
+       "3edcffc9db16057e"
+      ],
+      [
+       "4242bb8ee44618c4",
+       "84065002e6bceb5b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "f284098a78149fba",
+       "6a7b219162b03927"
+      ],
+      [
+       "a41e1388c5f1ac07",
+       "d8f57f59a58e2fe3"
+      ],
+      [
+       "4403c4f55f76ef76",
+       "83699a038c406767"
+      ],
+      [
+       "cb5e1011a317d4a0",
+       "9af8001b5cb097ab"
+      ],
+      [
+       "1ddd2b1cb182c9cb",
+       "1e91ca6ff392e2bf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "fi2-yht-suomi-ja-maailma",
+   "slug": "suomi-pohjoismaat-ja-maailma-2-luokka",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Suomen kartta: kotipaikkani ja naapurimaat",
+     "type": "G2-749",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Suomi ja ruotsi: kaksi kansalliskieltä",
+     "type": "G2-127",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Pohjoismaat: liput ja pääkaupungit",
+     "type": "G2-028",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Luonnonmaisema ja kulttuurimaisema",
+     "type": "G2-753",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Maanosat: kirjoita nimet",
+     "type": "G2-370",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Lapsia eri puolilta maailmaa",
+     "type": "G2-777",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "80c780e4bd4178ad",
+       "6fba302f6fdca8a0"
+      ],
+      [
+       "074017e3c7682f2c",
+       "75362ea1a3f8f680"
+      ],
+      [
+       "51abe0d3f14e8c98",
+       "71f5a84ce7aa7315"
+      ],
+      [
+       "3158c87dfb813c02",
+       "f55452105be34866"
+      ],
+      [
+       "53ebeee4fe6027e3",
+       "5b19624d0435d872"
+      ],
+      [
+       "e402ec91cab1bb89",
+       "fd6ba659ed3cde24"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cbfcb3c5f23b8c32",
+       "869a3495edd0ab0b"
+      ],
+      [
+       "51c4fddea271d46d",
+       "3f3a6d8d750101a0"
+      ],
+      [
+       "7f6566f3d9f0ed0f",
+       "423a613001227d81"
+      ],
+      [
+       "673d7a317944a76d",
+       "6655700ca942f649"
+      ],
+      [
+       "5bd0faac0ec9824f",
+       "9078489f4b938dda"
+      ],
+      [
+       "a0a3fb969c0b85fa",
+       "cca7db28ad4ad6e2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ],
+      [
+       "·q",
+       "·vf"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

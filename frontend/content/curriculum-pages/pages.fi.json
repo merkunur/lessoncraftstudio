@@ -25,7 +25,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 161,
+    "lessons": 162,
     "parts": 2,
     "partsTaught": 2
    },
@@ -708,6 +708,17 @@
            "title": "Millimetri: mittaa ja piirrä tarkasti"
           }
          ]
+        },
+        {
+         "unit": "kaamos-ja-yoton-yo-2-luokka",
+         "unitTitle": "Taivas, lämpötila ja kaamos",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kaamos ja yötön yö: Utsjoki ja Helsinki"
+          }
+         ]
         }
        ]
       },
@@ -1051,6 +1062,1056 @@
           {
            "n": 8,
            "title": "Keksi laskusta oma tehtävä"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ops2014-ymparistooppi",
+   "slug": "ops-2014-ymparistooppi-1-3-luokka",
+   "status": "pilot",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "ops2014-ymparistooppi",
+   "frameworkShort": "OPS 2014",
+   "frameworkTitle": "Perusopetuksen opetussuunnitelman perusteet 2014: Ympäristöoppi",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "grade": "1-2,3-6",
+   "gradeLabel": "1.–3. luokka",
+   "subject": "science",
+   "title": "Ympäristöopin tavoitteet (OPS 2014) ja oppituntimme 1.–3. luokalle",
+   "metaTitle": "OPS 2014: ympäristöopin tavoitteet ja oppitunnit, 1.–3. lk",
+   "metaDescription": "Opetussuunnitelman perusteiden 2014 ympäristöopin tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit ja tehtäväarkit 1.–3. luokalle.",
+   "counts": {
+    "objectives": 34,
+    "taught": 16,
+    "near": 0,
+    "open": 0,
+    "lessons": 183,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Ympäristöoppi",
+     "items": [
+      {
+       "code": "",
+       "title": "Ympäristöoppi, vuosiluokat 1–2",
+       "key": "part-ym-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 15,
+        "taught": 15
+       },
+       "units": [
+        {
+         "unit": "ohjelmoinnin-alkeet-tarkka-ohje-1-luokka",
+         "unitTitle": "Ohjelmoinnin alkeet: tarkka ohje",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Aarrejahti ruudukossa"
+          }
+         ]
+        },
+        {
+         "unit": "puhuminen-ja-kuunteleminen-1-luokka",
+         "unitTitle": "Puhutaan ja kuunnellaan yhdessä",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Miltä minusta tuntuu tänään?"
+          }
+         ]
+        },
+        {
+         "unit": "turvallinen-koulutie-1-luokka",
+         "unitTitle": "Turvallinen koulutie",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Koulutieni kartalla"
+          },
+          {
+           "n": 2,
+           "title": "Mistä ylitän kadun turvallisesti?"
+          },
+          {
+           "n": 3,
+           "title": "Liikennemerkkejä koulutiellä"
+          },
+          {
+           "n": 4,
+           "title": "Hätäkorttini: 112 ja aikuisen numero"
+          }
+         ]
+        },
+        {
+         "unit": "syksy-luonnossa-1-luokka",
+         "unitTitle": "Syksy metsässä ja pihalla",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Retkireppu: mitä puen ja mitä pakkaan?"
+          },
+          {
+           "n": 2,
+           "title": "Oma tutkimusruutu: sama paikka neljä kertaa vuodessa"
+          },
+          {
+           "n": 3,
+           "title": "Puun osat: lehtipuu ja havupuu"
+          },
+          {
+           "n": 4,
+           "title": "Mikä puu? Koivu, pihlaja, vaahtera ja haapa"
+          },
+          {
+           "n": 5,
+           "title": "Kuusi, mänty ja kataja"
+          },
+          {
+           "n": 6,
+           "title": "Sienet: katson, en maista"
+          },
+          {
+           "n": 7,
+           "title": "Muuttolinnut ja talvehtivat linnut"
+          },
+          {
+           "n": 8,
+           "title": "Miten metsän eläimet valmistautuvat talveen?"
+          }
+         ]
+        },
+        {
+         "unit": "keho-aistit-ja-hyvat-tavat-1-luokka",
+         "unitTitle": "Keho, aistit ja hyvät tavat",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kehon osat: kirjoita sana"
+          },
+          {
+           "n": 2,
+           "title": "Viisi aistia: millä aistin tämän?"
+          },
+          {
+           "n": 3,
+           "title": "Aistielimet ja mitä ne kertovat"
+          },
+          {
+           "n": 4,
+           "title": "Aistirata: haista, maista, tunnustele ja kuuntele"
+          },
+          {
+           "n": 6,
+           "title": "Puhtaat hampaat ja puhtaat kädet"
+          },
+          {
+           "n": 7,
+           "title": "Hyvien tapojen viikko"
+          },
+          {
+           "n": 8,
+           "title": "Päiväni rytmi: liikun, opin, syön ja nukun"
+          }
+         ]
+        },
+        {
+         "unit": "pimea-ja-valo-1-luokka",
+         "unitTitle": "Pimeä ja valo",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Heijastin: näynkö pimeässä?"
+          },
+          {
+           "n": 2,
+           "title": "Näkeekö pimeässä? Kurkistuslaatikko"
+          },
+          {
+           "n": 3,
+           "title": "Pääseekö valo läpi?"
+          },
+          {
+           "n": 4,
+           "title": "Näin syntyy varjo"
+          },
+          {
+           "n": 5,
+           "title": "Taivas päivällä ja yöllä"
+          },
+          {
+           "n": 6,
+           "title": "Kuinka pitkä on päivä? Helsinki ja Utsjoki"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-ja-turvataidot-1-luokka",
+         "unitTitle": "Tunnetaidot ja turvataidot",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Monta tunnetta samaan aikaan"
+          },
+          {
+           "n": 2,
+           "title": "Vatsassa kutittaa: kun jännittää"
+          },
+          {
+           "n": 3,
+           "title": "Leikkiä, kiusoittelua vai kiusaamista?"
+          },
+          {
+           "n": 4,
+           "title": "Kehoni on minun: oikeat sanat ja uimapukusääntö"
+          },
+          {
+           "n": 5,
+           "title": "Sano ei, lähde pois, kerro aikuiselle"
+          },
+          {
+           "n": 6,
+           "title": "Avain mukana: kun tulen kotiin yksin"
+          },
+          {
+           "n": 7,
+           "title": "Lääkkeen antaa aina aikuinen"
+          },
+          {
+           "n": 8,
+           "title": "Outoa näytöllä? Näytä aikuiselle"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-ja-kouluruokailu-1-luokka",
+         "unitTitle": "Ruoka ja kouluruokailu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lautasmalli: puolet kasviksia"
+          },
+          {
+           "n": 2,
+           "title": "Kouluruokala: mikä tekee ruokahetkestä mukavan?"
+          },
+          {
+           "n": 3,
+           "title": "Makea, suolainen, hapan vai kitkerä? Maistellaan yhdessä"
+          },
+          {
+           "n": 6,
+           "title": "Hyvä välipala iltapäiväksi"
+          },
+          {
+           "n": 7,
+           "title": "Ruoka-allergia: huolehdimme toisistamme"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-saa-ja-jaa-1-luokka",
+         "unitTitle": "Talvi, sää ja jää",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Säätilat ja viikon sääennuste"
+          },
+          {
+           "n": 3,
+           "title": "Jäälle vain aikuisen kanssa"
+          },
+          {
+           "n": 4,
+           "title": "Missä jääpala sulaa nopeimmin?"
+          },
+          {
+           "n": 5,
+           "title": "Lumijäljet: kuka tästä meni?"
+          },
+          {
+           "n": 6,
+           "title": "Talvilintuja ruokintapaikalla"
+          },
+          {
+           "n": 7,
+           "title": "Sää eri vuodenaikoina"
+          }
+         ]
+        },
+        {
+         "unit": "arjen-tekniikka-ja-keksinnot-1-luokka",
+         "unitTitle": "Arjen tekniikka ja keksinnöt",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Miten se aukeaa? Sarana, lukko ja vetoketju"
+          },
+          {
+           "n": 2,
+           "title": "Lajittelen ominaisuuden mukaan: kova, pehmeä, sileä, karhea"
+          },
+          {
+           "n": 3,
+           "title": "Mistä se on tehty? Lajittelen jätteet"
+          },
+          {
+           "n": 5,
+           "title": "Äänipisteet: tunnetko värähtelyn?"
+          },
+          {
+           "n": 6,
+           "title": "Purkkipuhelin: kuuletko minut?"
+          },
+          {
+           "n": 7,
+           "title": "Oma keksintöni"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-kelluu-ja-uppoaa-1-luokka",
+         "unitTitle": "Vesi: kelluminen ja uppoaminen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lätäköstä mereen: puro, joki, järvi ja meri"
+          },
+          {
+           "n": 2,
+           "title": "Kelluuko vai uppoaako? Arvaan ja kokeilen"
+          },
+          {
+           "n": 3,
+           "title": "Painava vai kevyt: uppoaako painava aina?"
+          },
+          {
+           "n": 4,
+           "title": "Rakennamme lautan"
+          }
+         ]
+        },
+        {
+         "unit": "lemmikit-ja-kotielaimet-1-luokka",
+         "unitTitle": "Lemmikit ja maatilan eläimet",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Karvaa, höyheniä vai suomuja?"
+          },
+          {
+           "n": 3,
+           "title": "Mitä koira ja kissa kertovat eleillään?"
+          },
+          {
+           "n": 4,
+           "title": "Lehmä, sonni ja vasikka: maatilan eläinperheet"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-kasvit-ja-elaimet-1-luokka",
+         "unitTitle": "Kevät: kasvit ja eläimet heräävät",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kevään merkkejä: leskenlehti, sinivuokko ja valkovuokko"
+          },
+          {
+           "n": 2,
+           "title": "Kasvin osat"
+          },
+          {
+           "n": 4,
+           "title": "Siemenestä kasviksi: kasvun vaiheet"
+          },
+          {
+           "n": 5,
+           "title": "Munasta tipuksi"
+          },
+          {
+           "n": 6,
+           "title": "Munasta perhoseksi"
+          },
+          {
+           "n": 7,
+           "title": "Kudusta sammakoksi"
+          },
+          {
+           "n": 8,
+           "title": "Poikanen on melkein kuin emonsa"
+          },
+          {
+           "n": 9,
+           "title": "Missä eläin elää ja mitä se syö?"
+          }
+         ]
+        },
+        {
+         "unit": "pihakartta-ja-lahiymparisto-1-luokka",
+         "unitTitle": "Pihakartta ja lähiympäristö",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luokan kartta: vasemmalla, oikealla, vieressä"
+          },
+          {
+           "n": 2,
+           "title": "Karttamerkit: etsin ja lasken"
+          },
+          {
+           "n": 3,
+           "title": "Kerro reitti ja löydä aarre"
+          },
+          {
+           "n": 4,
+           "title": "Piirrän pihakartan"
+          },
+          {
+           "n": 5,
+           "title": "Löytöretki lähiympäristöön"
+          },
+          {
+           "n": 7,
+           "title": "Pidämme huolta lähipaikastamme"
+          }
+         ]
+        },
+        {
+         "unit": "meidan-luokka-1-luokka",
+         "unitTitle": "Meidän luokka",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Säännöt eri paikoissa: miksi ne ovat?"
+          },
+          {
+           "n": 2,
+           "title": "Uusi kaveri ja sovinnon taito"
+          },
+          {
+           "n": 3,
+           "title": "Opimme eri tavoin"
+          },
+          {
+           "n": 4,
+           "title": "Luokkakokous ja oppilaskunta"
+          }
+         ]
+        },
+        {
+         "unit": "perhe-suku-ja-vanha-aika-1-luokka",
+         "unitTitle": "Perhe, suku ja vanha aika",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Haastattelen: millaista oli, kun olit lapsi?"
+          },
+          {
+           "n": 6,
+           "title": "Koulu ja leikit ennen vanhaan"
+          },
+          {
+           "n": 7,
+           "title": "Tupa sata vuotta sitten"
+          }
+         ]
+        },
+        {
+         "unit": "media-ja-raha-1-luokka",
+         "unitTitle": "Media, raha ja omat valinnat",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Tavara vai palvelu?"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
+         "unitTitle": "Ihmettelemme yhdessä: minä ja maailma",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mikä on oikein? Keksin lopun"
+          }
+         ]
+        },
+        {
+         "unit": "tietotekstit-2-luokka",
+         "unitTitle": "Luen ja kirjoitan tietotekstejä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eläinkortti: etsi tiedot"
+          },
+          {
+           "n": 3,
+           "title": "Eläinkortista omiksi virkkeiksi"
+          },
+          {
+           "n": 4,
+           "title": "Kaksi eläintä: samaa ja erilaista"
+          }
+         ]
+        },
+        {
+         "unit": "metsa-ja-suo-2-luokka",
+         "unitTitle": "Metsä ja suo",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Metsän kerrokset maasta latvaan"
+          },
+          {
+           "n": 2,
+           "title": "Metsän marjat: mustikka, puolukka, vadelma ja ne, joihin ei kosketa"
+          },
+          {
+           "n": 3,
+           "title": "Lajibongaus metsäretkellä"
+          },
+          {
+           "n": 4,
+           "title": "Kuka täällä on käynyt? Syödyt kävyt ja muut merkit"
+          },
+          {
+           "n": 5,
+           "title": "Sopiva kotiinsa: eläinten sopeutuminen"
+          },
+          {
+           "n": 6,
+           "title": "Metsä, niitty, järvi ja meri: kuka ei asu täällä?"
+          },
+          {
+           "n": 7,
+           "title": "Kuka syö kenet? Metsän ravintoketju"
+          },
+          {
+           "n": 8,
+           "title": "Hirven vuosi"
+          },
+          {
+           "n": 9,
+           "title": "Suo: märkä ja hiljainen elinympäristö"
+          }
+         ]
+        },
+        {
+         "unit": "keho-ja-terveys-2-luokka",
+         "unitTitle": "Kehon sisällä ja terveenä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Aivot, sydän, keuhkot ja vatsa: missä ne ovat?"
+          },
+          {
+           "n": 3,
+           "title": "Kasvan: pituus, jalka ja käsi"
+          },
+          {
+           "n": 4,
+           "title": "Terveelliset tavat: miksi teemme niin?"
+          },
+          {
+           "n": 5,
+           "title": "Bakteerit, virukset ja rokote"
+          },
+          {
+           "n": 6,
+           "title": "Flunssa, vatsatauti vai vesirokko?"
+          },
+          {
+           "n": 7,
+           "title": "Suojelen aistejani"
+          },
+          {
+           "n": 8,
+           "title": "Miksi nukumme? Univiikkoni"
+          }
+         ]
+        },
+        {
+         "unit": "liikenne-ja-paloturvallisuus-2-luokka",
+         "unitTitle": "Liikenne, tuli ja 112",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Liikennemerkit ryhmittäin: varoitus, kielto ja määräys"
+          },
+          {
+           "n": 2,
+           "title": "Turvallisesti koulukyydissä ja bussissa"
+          },
+          {
+           "n": 3,
+           "title": "Tuli: hyödyllinen ja vaarallinen"
+          },
+          {
+           "n": 4,
+           "title": "Poistumisharjoitus: kun hälytys soi"
+          },
+          {
+           "n": 5,
+           "title": "Hätäpuhelu 112: mitä kerron?"
+          },
+          {
+           "n": 6,
+           "title": "Pysähdy, mieti, valitse"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-ja-kaveritaidot-2-luokka",
+         "unitTitle": "Tunnetaidot, kaverit ja netti",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minäviesti: kerron, mitä tarvitsen"
+          },
+          {
+           "n": 2,
+           "title": "Miltä toisesta tuntuu?"
+          },
+          {
+           "n": 3,
+           "title": "Hyvä kaveri ja riidan sopiminen"
+          },
+          {
+           "n": 4,
+           "title": "Kantelua vai kertomista?"
+          },
+          {
+           "n": 5,
+           "title": "Kaksi aikuista, joille voin puhua"
+          },
+          {
+           "n": 6,
+           "title": "Netissä: mitä vastaan?"
+          }
+         ]
+        },
+        {
+         "unit": "kaamos-ja-yoton-yo-2-luokka",
+         "unitTitle": "Taivas, lämpötila ja kaamos",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Miksi on päivä ja yö?"
+          },
+          {
+           "n": 2,
+           "title": "Aurinko, Maa ja Kuu"
+          },
+          {
+           "n": 3,
+           "title": "Kaamos ja yötön yö: Utsjoki ja Helsinki"
+          },
+          {
+           "n": 4,
+           "title": "Kuun vaiheiden nimet"
+          },
+          {
+           "n": 5,
+           "title": "Kuupäiväkirja: miltä kuu näyttää tänään?"
+          },
+          {
+           "n": 6,
+           "title": "Lämpömittari: plussaa ja pakkasta"
+          }
+         ]
+        },
+        {
+         "unit": "vesi-ja-ilma-2-luokka",
+         "unitTitle": "Vesi ja ilma: pieniä tutkimuksia",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sulaa ja jähmettyy: pääseekö takaisin?"
+          },
+          {
+           "n": 2,
+           "title": "Mihin vesi katoaa? Haihtumispäiväkirja"
+          },
+          {
+           "n": 3,
+           "title": "Mikä liukenee veteen?"
+          },
+          {
+           "n": 4,
+           "title": "Suodatamme likaista vettä"
+          },
+          {
+           "n": 5,
+           "title": "Mistä hanavesi tulee?"
+          },
+          {
+           "n": 6,
+           "title": "Ilma ei ole tyhjää"
+          },
+          {
+           "n": 7,
+           "title": "Tuuliviiri: mistä tuulee?"
+          },
+          {
+           "n": 8,
+           "title": "Kelluuko muovailuvaha? Muodon salaisuus"
+          }
+         ]
+        },
+        {
+         "unit": "liike-ja-rakentaminen-2-luokka",
+         "unitTitle": "Liike, rakentaminen ja koneet",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Työnnän, vedän, törmään: miten liike muuttuu?"
+          },
+          {
+           "n": 2,
+           "title": "Millaista se on? Tutkimme materiaaleja"
+          },
+          {
+           "n": 3,
+           "title": "Mikä kangas pitää sateen?"
+          },
+          {
+           "n": 4,
+           "title": "Vasara, saha ja puukko: näin käytän työkaluja"
+          },
+          {
+           "n": 5,
+           "title": "Vipu, pyörä ja kalteva taso"
+          },
+          {
+           "n": 6,
+           "title": "Rakennamme auton, joka rullaa"
+          },
+          {
+           "n": 7,
+           "title": "Torni, joka pysyy pystyssä"
+          },
+          {
+           "n": 8,
+           "title": "Kuva, joka liikkuu: vipu ja haaraniitti"
+          },
+          {
+           "n": 9,
+           "title": "Puran ja rakennan uutta"
+          }
+         ]
+        },
+        {
+         "unit": "mista-ruoka-tulee-2-luokka",
+         "unitTitle": "Ruoka pellolta pöytään",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mitä kasvin osaa syömme?"
+          },
+          {
+           "n": 4,
+           "title": "Ahven, hauki ja muikku: kala järvestä lautaselle"
+          },
+          {
+           "n": 5,
+           "title": "Mitä ruoka antaa minulle?"
+          },
+          {
+           "n": 6,
+           "title": "Kesäkeitto: luen ohjeen ja keitän"
+          }
+         ]
+        },
+        {
+         "unit": "vahennan-jatetta-2-luokka",
+         "unitTitle": "Vähemmän jätettä, puhtaampi ilma",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kierrätys: mikä ei kuulu joukkoon?"
+          },
+          {
+           "n": 2,
+           "title": "Eväsretki ilman roskia"
+          },
+          {
+           "n": 3,
+           "title": "Vähennän, käytän uudelleen, kierrätän"
+          },
+          {
+           "n": 4,
+           "title": "Mikä maatuu? Kaivamme maahan ja kaivamme ylös"
+          },
+          {
+           "n": 5,
+           "title": "Säästän sähköä ja vettä"
+          }
+         ]
+        },
+        {
+         "unit": "kasvit-ja-pikkuelaimet-2-luokka",
+         "unitTitle": "Kasvit ja pikkueläimet keväällä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Krassikoe: tarvitseeko kasvi valoa ja vettä?"
+          },
+          {
+           "n": 2,
+           "title": "Mitä juuri, varsi, lehti, kukka ja siemen tekevät?"
+          },
+          {
+           "n": 3,
+           "title": "Perhonen ja sammakko: miksi eläimeksi se kasvaa?"
+          },
+          {
+           "n": 5,
+           "title": "Pikkueläimiä ruohikossa: haavi ja luuppi"
+          },
+          {
+           "n": 6,
+           "title": "Niityn ja pientareen kukkia"
+          },
+          {
+           "n": 7,
+           "title": "Siemenet matkustavat"
+          },
+          {
+           "n": 8,
+           "title": "Montako lajia löydämme koulun pihalta?"
+          }
+         ]
+        },
+        {
+         "unit": "kartta-ja-suunnistus-2-luokka",
+         "unitTitle": "Kartta, ilmansuunnat ja retki",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ilmansuunnat: pohjoinen, itä, etelä ja länsi"
+          },
+          {
+           "n": 2,
+           "title": "Suunnistus: luen karttaa ja löydän rastit"
+          },
+          {
+           "n": 3,
+           "title": "Teemme maiseman hiekkalaatikkoon"
+          },
+          {
+           "n": 4,
+           "title": "Kartta päässäni"
+          }
+         ]
+        },
+        {
+         "unit": "turvallinen-kesa-2-luokka",
+         "unitTitle": "Turvallinen kesä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Uimarannalla ja laiturilla"
+          },
+          {
+           "n": 2,
+           "title": "Vedessä: kastaudun, kellun, liu’un ja uin"
+          },
+          {
+           "n": 3,
+           "title": "Pyörä kuntoon ja kypärä päähän"
+          },
+          {
+           "n": 4,
+           "title": "Potkulautarata: jarruta, väistä, katso taakse"
+          },
+          {
+           "n": 5,
+           "title": "Aurinko, helle ja ukkonen"
+          }
+         ]
+        },
+        {
+         "unit": "paatamme-yhdessa-2-luokka",
+         "unitTitle": "Päätämme yhdessä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minun mielipiteeni, sinun mielipiteesi: teemme luokkasopimuksen"
+          },
+          {
+           "n": 2,
+           "title": "Enemmistö päättää, entä muut?"
+          },
+          {
+           "n": 3,
+           "title": "Lait, jotka koskevat kaikkia"
+          },
+          {
+           "n": 4,
+           "title": "Kaikki ovat yhtä arvokkaita"
+          }
+         ]
+        },
+        {
+         "unit": "vanha-aika-2-luokka",
+         "unitTitle": "Kun isovanhemmat olivat lapsia",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ennen, nyt ja tulevaisuudessa"
+          },
+          {
+           "n": 2,
+           "title": "Teemme aikajanan: yhden ihmisen elämä"
+          },
+          {
+           "n": 4,
+           "title": "Vanha valokuva kertoo"
+          },
+          {
+           "n": 5,
+           "title": "Miltä täällä näytti ennen?"
+          },
+          {
+           "n": 6,
+           "title": "Koti 1960-luvulla"
+          },
+          {
+           "n": 7,
+           "title": "Kansakoulu sata vuotta sitten"
+          },
+          {
+           "n": 8,
+           "title": "Laitteet ennen ja nyt"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+         "unitTitle": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hyvä kysymys: mistä sen voi tietää?"
+          },
+          {
+           "n": 4,
+           "title": "Toisen asemassa"
+          }
+         ]
+        },
+        {
+         "unit": "raha-ja-mainokset-2-luokka",
+         "unitTitle": "Raha, työ ja mainokset",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Teen, myyn ja ostan"
+          },
+          {
+           "n": 4,
+           "title": "Luokan kirpputori"
+          },
+          {
+           "n": 5,
+           "title": "Vapaa-aikani viikossa"
+          }
+         ]
+        },
+        {
+         "unit": "suomi-pohjoismaat-ja-maailma-2-luokka",
+         "unitTitle": "Suomi, Pohjoismaat ja maailma",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Suomen kartta: kotipaikkani ja naapurimaat"
+          },
+          {
+           "n": 3,
+           "title": "Pohjoismaat: liput ja pääkaupungit"
+          },
+          {
+           "n": 4,
+           "title": "Luonnonmaisema ja kulttuurimaisema"
+          },
+          {
+           "n": 5,
+           "title": "Maanosat: kirjoita nimet"
+          },
+          {
+           "n": 6,
+           "title": "Lapsia eri puolilta maailmaa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Ympäristöoppi, vuosiluokat 3–6",
+       "key": "part-ym-3-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 19,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "aika-ja-lampotila-3-luokka",
+         "unitTitle": "Aika ja lämpötila",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Lue lämpömittari"
           }
          ]
         }

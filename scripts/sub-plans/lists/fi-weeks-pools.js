@@ -34,3 +34,6 @@ module.exports[2] = { ...(module.exports[2] || {}), literacy: require('./sub-poo
 
 // (fi-units-world-1)
 module.exports[1] = { ...(module.exports[1] || {}), ...require('./sub-pool.fi-world-1.js') };
+
+// (fi-units-world-2)
+module.exports[2] = { ...(module.exports[2] || {}), ...require('./sub-pool.fi-world-2.js') };

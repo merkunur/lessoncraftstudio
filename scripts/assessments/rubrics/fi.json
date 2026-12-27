@@ -1346,5 +1346,551 @@
     }
    }
   ]
+ },
+ "fi2-ymp-metsa": {
+  "type": "G2-742",
+  "level": 2,
+  "taskA": "maa",
+  "taskB": "puu",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Etsi kaksi löytöä. Näytä ne ja kerro, mitä huomaat.",
+  "childNote": "Löytöjä ei tarvitse poimia. Voit näyttää sormella.",
+  "teacherNote": "Tee tämä metsäretkellä tai lähipuistossa, neljä oppilasta kerrallaan, noin viisi minuuttia. Versiossa A etsitään maasta, versiossa B puun rungolta ja oksilta. Rajaa jokaiselle ryhmälle ympyrä narulla. Lajin nimeä ei tarvitse tietää: tarkka huomio riittää. Mitään ei maisteta, eläimet jätetään rauhaan, ja retken jälkeen koteihin lähtee viesti punkeista. Jos oppilas ei pääse maastoon, tuo pöydälle keppejä, käpyjä, sammalta ja kaarnaa.",
+  "ui": {
+   "observeLine": "Osa {part}: löytöjä metsässä. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: löytöjä metsässä",
+   "tpObsPart": "Löytöjä metsässä",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas etsii metsästä kaksi löytöä ja kertoo, mitä hän huomaa. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "loytaa",
+    "name": "Löytää kaksi erilaista asiaa",
+    "kind": "content",
+    "label": "Löydöt",
+    "notYet": {
+     "shows": "Oppilas kävelee ympyrän läpi eikä pysähdy.",
+     "example": "”Täällä ei ole mitään.”"
+    },
+    "nearly": {
+     "shows": "Oppilas löytää yhden asian tai kaksi samanlaista.",
+     "example": "Hän näyttää kaksi samanlaista käpyä."
+    },
+    "secure": {
+     "shows": "Oppilas löytää kaksi erilaista asiaa.",
+     "example": "”Tässä on sammalta, ja tuolla menee muurahainen.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3, ”Lajibongaus metsäretkellä”: kyykistykää yhdessä ja katsokaa yhtä kohtaa minuutin ajan.",
+     "nearly": "Oppitunti 3: ota arkki mukaan ja pyydä jotakin, mikä puuttuu vielä.",
+     "secure": "Oppilas etsii kolme löytöä, jotka kertovat, että eläin on käynyt paikalla."
+    }
+   },
+   {
+    "id": "kuvailee",
+    "name": "Kuvailee löydön tarkasti",
+    "kind": "content",
+    "label": "Kuvailu",
+    "notYet": {
+     "shows": "Oppilas näyttää löydön mutta ei kerro siitä.",
+     "example": "”Tuo.”"
+    },
+    "nearly": {
+     "shows": "Oppilas sanoo löydöstä yhden asian.",
+     "example": "”Se on vihreä.”"
+    },
+    "secure": {
+     "shows": "Oppilas sanoo vähintään kaksi asiaa, jotka toinen voi tarkistaa.",
+     "example": "”Lehti on pyöreä, ja reunassa on pieniä hampaita.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3: anna sanat ”pehmeä vai kova, sileä vai karhea” ja anna oppilaan koskea.",
+     "nearly": "Oppitunti 3: kysy ”Mistä toinen löytäisi juuri tämän?”",
+     "secure": "Oppilas kuvailee löydön, ja kaveri arvaa sen näkemättä."
+    }
+   },
+   {
+    "id": "paattelee",
+    "name": "Päättelee jotakin löydöstä",
+    "kind": "conventions",
+    "label": "Päättely",
+    "notYet": {
+     "shows": "Oppilas ei keksi, mistä löytö on tullut tai kenelle se kuuluu.",
+     "example": "”En tiedä.”"
+    },
+    "nearly": {
+     "shows": "Oppilas arvaa, kun kysyt.",
+     "example": "”Ehkä orava.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, mistä hän sen päättelee.",
+     "example": "”Orava on syönyt tämän, koska suomut on revitty.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 4, ”Kuka täällä on käynyt?”: verratkaa yhdessä kahta syötyä käpyä.",
+     "nearly": "Oppitunti 4: anna alku ”Luulen, että …, koska …”.",
+     "secure": "Oppilas piirtää merkin, jonka jokin metsän eläin jättää."
+    }
+   }
+  ]
+ },
+ "fi2-ymp-vesi-ja-ilma": {
+  "type": "G2-691",
+  "level": 2,
+  "taskA": "suola",
+  "taskB": "jauho",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Arvaa ensin. Kokeile sitten ja kerro, mitä näit.",
+  "childNote": "Arvaus saa mennä väärin. Tärkeintä on katsoa tarkasti.",
+  "teacherNote": "Varaa jokaiselle oppilaalle kirkas lasi haaleaa vettä ja lusikka. Versiossa A veteen pannaan teelusikallinen suolaa, versiossa B teelusikallinen vehnäjauhoa. Jos joku ei voi koskea vehnään, ota perunajauhoa. Neljä oppilasta kerrallaan, noin viisi minuuttia. Kokeita ei maisteta. Väärä arvaus ei vähennä pisteitä: arvioit sitä, miten oppilas kokeilee ja mitä hän kertoo nähneensä.",
+  "ui": {
+   "observeLine": "Osa {part}: liukenemisen kokeilu. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: liukenemisen kokeilu",
+   "tpObsPart": "Liukenemisen kokeilu",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas arvaa, kokeilee ja kertoo, mitä näki. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "arvaa",
+    "name": "Arvaa ennen koetta",
+    "kind": "content",
+    "label": "Arvaus",
+    "notYet": {
+     "shows": "Oppilas kaataa aineen veteen heti.",
+     "example": "”Nyt se on siellä.”"
+    },
+    "nearly": {
+     "shows": "Oppilas arvaa mutta ei kerro syytä.",
+     "example": "”Liukenee.”"
+    },
+    "secure": {
+     "shows": "Oppilas arvaa ja kertoo syyn tai muistaa aiemman kokeen.",
+     "example": "”Luulen, että liukenee, koska sokerikin katosi.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3, ”Mikä liukenee veteen?”: oppilas näyttää arvauksen peukalolla ennen koetta.",
+     "nearly": "Oppitunti 3: kysy ”Mitä samanlaista olemme jo kokeilleet?”",
+     "secure": "Oppilas arvaa, liukeneeko aine nopeammin kylmään vai lämpimään veteen."
+    }
+   },
+   {
+    "id": "kokeilee",
+    "name": "Sekoittaa ja odottaa",
+    "kind": "content",
+    "label": "Kokeilu",
+    "notYet": {
+     "shows": "Oppilas katsoo muualle tai lopettaa heti.",
+     "example": "Lusikka jää lasiin, ja aine on kasana pohjalla."
+    },
+    "nearly": {
+     "shows": "Oppilas sekoittaa mutta ei odota.",
+     "example": "”Valmis!” Vesi pyörii vielä."
+    },
+    "secure": {
+     "shows": "Oppilas sekoittaa, odottaa ja katsoo sekä pintaa että pohjaa.",
+     "example": "Hän nostaa lasin ja katsoo sitä valoa vasten."
+    },
+    "next": {
+     "notYet": "Oppitunti 3: laskekaa sekoittaessa yhdessä kahteenkymmeneen.",
+     "nearly": "Oppitunti 3: pankaa valkoinen ja musta paperi lasin taakse ja odottakaa minuutti.",
+     "secure": "Oppilas jättää lasin ikkunalle ja katsoo sitä seuraavana päivänä."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo, mitä näki",
+    "kind": "conventions",
+    "label": "Havainto",
+    "notYet": {
+     "shows": "Oppilas sanoo saman kuin arvatessa, vaikka lasissa tapahtui muuta.",
+     "example": "”Se liukeni.” Pohjalla on paksu kerros."
+    },
+    "nearly": {
+     "shows": "Oppilas sanoo, liukeniko aine.",
+     "example": "”Ei liuennut.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, mistä hän sen näkee.",
+     "example": "”Ei liuennut, koska vesi on valkoista ja pohjalla on jauhoa.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 3: verratkaa lasia toiseen, jossa on pelkkää vettä.",
+     "nearly": "Oppitunti 3: anna alku ”Näen, että …”.",
+     "secure": "Oppilas selittää, missä suola on, vaikka sitä ei näe."
+    }
+   }
+  ]
+ },
+ "fi2-ymp-rakentaminen": {
+  "type": "G2-700",
+  "level": 2,
+  "taskA": "mukit",
+  "taskB": "palikat",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Rakenna torni, joka pysyy pystyssä. Kokeile ja kerro, mitä muutit.",
+  "childNote": "Tornin ei tarvitse olla korkea. Se saa kaatua, ja sitten kokeilet uudestaan.",
+  "teacherNote": "Varaa versioon A viisitoista paperimukia ja versioon B viisitoista erikokoista palikkaa. Kaksi oppilasta kerrallaan, kumpikin omalla pöydällään, noin viisi minuuttia. Kokeile tornia puhaltamalla tai tönäisemällä pöytää kevyesti. Kaatunut torni ei vähennä pisteitä: katso, mitä oppilas tekee sen jälkeen. Oppilas voi myös neuvoa, minne aikuinen panee palikat.",
+  "ui": {
+   "observeLine": "Osa {part}: tornin rakentaminen. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: tornin rakentaminen",
+   "tpObsPart": "Tornin rakentaminen",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas rakentaa, kokeilee ja kertoo, mitä muutti. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "pohja",
+    "name": "Tekee tornille hyvän pohjan",
+    "kind": "content",
+    "label": "Pohja",
+    "notYet": {
+     "shows": "Oppilas pinoaa kaiken yhteen kapeaan jonoon.",
+     "example": "Neljäs muki kaataa tornin."
+    },
+    "nearly": {
+     "shows": "Pohja on leveä, mutta ylhäällä on painavaa.",
+     "example": "Suurin palikka on huipulla."
+    },
+    "secure": {
+     "shows": "Pohja on leveä, ja painavin tai levein osa on alhaalla.",
+     "example": "”Isot alas, pienet ylös.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 7, ”Torni, joka pysyy pystyssä”: verratkaa kahta tornia ja töniskää pöytää.",
+     "nearly": "Oppitunti 7: kysy ”Mikä palikka on painavin? Missä sen pitäisi olla?”",
+     "secure": "Oppilas rakentaa tornin, joka kestää kirjan painon."
+    }
+   },
+   {
+    "id": "muuttaa",
+    "name": "Kokeilee ja muuttaa",
+    "kind": "content",
+    "label": "Muutos",
+    "notYet": {
+     "shows": "Oppilas lopettaa, kun torni kaatuu.",
+     "example": "”En tee enää.”"
+    },
+    "nearly": {
+     "shows": "Oppilas rakentaa uudestaan mutta samalla tavalla.",
+     "example": "Torni kaatuu samasta kohdasta."
+    },
+    "secure": {
+     "shows": "Oppilas muuttaa yhtä asiaa ja kokeilee taas.",
+     "example": "”Laitan tähän kaksi lisää.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 7: osoita kohtaa, joka horjuu, ja kysy ”Mikä auttaisi tässä?”",
+     "nearly": "Oppitunti 7: oppilas sanoo ennen koetta, mitä hän muuttaa.",
+     "secure": "Oppilas rakentaa tornin viidellä mukilla ja sitten samanlaisen kolmella."
+    }
+   },
+   {
+    "id": "selittaa",
+    "name": "Kertoo, miksi torni pysyy",
+    "kind": "conventions",
+    "label": "Selitys",
+    "notYet": {
+     "shows": "Oppilas ei kerro syytä.",
+     "example": "”Se vaan pysyy.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo, mitä hän teki.",
+     "example": "”Laitoin nämä alas.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, mitä hän teki ja mitä siitä seurasi.",
+     "example": "”Kun alhaalla on leveä, se ei kaadu, vaikka puhallan.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 7: oppilas osoittaa, ja sinä annat sanat leveä, kapea, painava.",
+     "nearly": "Oppitunti 7: anna alku ”Se pysyy, koska …”.",
+     "secure": "Oppilas etsii koulun läheltä jotakin, mikä on alhaalta leveä, ja kertoo, miksi."
+    }
+   }
+  ]
+ },
+ "fi2-ymp-ruoka": {
+  "type": "G2-134",
+  "level": 2,
+  "taskA": "porkkana",
+  "taskB": "kurkku",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Lue ohje. Tee työ ja kerro, mitä teet.",
+  "childNote": "Ei ole kiire. Turvallinen työ on hyvä työ.",
+  "teacherNote": "Tee tämä samalla, kun luokka tekee keittoa tai välipalaa. Kirjoita ohje kortille: versiossa A ”Pese porkkana. Kuori se. Paloittele se.” ja versiossa B ”Pese kurkku. Leikkaa päät pois. Viipaloi se.” Varaa leikkuulauta, joka ei liu’u, pieni veitsi ja versioon A kuorimaveitsi. Kaksi oppilasta kerrallaan, aikuinen vieressä koko ajan. Lue ohje ääneen, jos lukeminen on vielä vaikeaa. Kysy allergioista etukäteen ja vaihda kasvis, jos joku ei voi koskea siihen. Jos oppilas ei voi pitää veistä, hän neuvoo aikuista vaihe vaiheelta.",
+  "ui": {
+   "observeLine": "Osa {part}: keittiötyö ohjeen mukaan. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: keittiötyö ohjeen mukaan",
+   "tpObsPart": "Keittiötyö ohjeen mukaan",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas lukee ohjeen, tekee työn ja kertoo, mitä tekee. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Tekee vaiheet järjestyksessä",
+    "kind": "content",
+    "label": "Järjestys",
+    "notYet": {
+     "shows": "Oppilas alkaa leikata ennen kuin on lukenut ohjeen.",
+     "example": "Porkkanassa on vielä multaa."
+    },
+    "nearly": {
+     "shows": "Oppilas tekee vaiheet, kun kysyt, mitä ohjeessa lukee.",
+     "example": "”Ai niin, ensin pestään.”"
+    },
+    "secure": {
+     "shows": "Oppilas lukee ohjeen ja tekee vaiheet järjestyksessä.",
+     "example": "”Pesty. Nyt minä kuorin.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6, ”Kesäkeitto: luen ohjeen ja keitän”: pankaa ohjeen kuvat järjestykseen ennen työtä.",
+     "nearly": "Oppitunti 6: oppilas panee napin ohjeen sen kohdan päälle, jota hän tekee.",
+     "secure": "Oppilas kirjoittaa kaverille ohjeen voileivästä."
+    }
+   },
+   {
+    "id": "turvallisesti",
+    "name": "Käsittelee veistä turvallisesti",
+    "kind": "content",
+    "label": "Turvallisuus",
+    "notYet": {
+     "shows": "Sormet ovat terän alla, tai veitsi heiluu puheen mukana.",
+     "example": "Aikuinen ottaa veitsen hetkeksi pois."
+    },
+    "nearly": {
+     "shows": "Oppilas muistaa otteen, kun aikuinen sanoo.",
+     "example": "Sormet suoristuvat taas kolmannella viipaleella."
+    },
+    "secure": {
+     "shows": "Sormenpäät ovat koukussa, ja veitsi on laudalla, kun sitä ei tarvita.",
+     "example": "”Karhunkäpälä”, hän sanoo itsekseen."
+    },
+    "next": {
+     "notYet": "Oppitunti 6: harjoitelkaa otetta ensin voiveitsellä ja banaanilla.",
+     "nearly": "Oppitunti 6: halkaise kasvis, niin se pysyy laudalla tasainen puoli alaspäin.",
+     "secure": "Oppilas näyttää otteen toiselle, ja aikuinen on vieressä."
+    }
+   },
+   {
+    "id": "sanat",
+    "name": "Kertoo työstään keittiön sanoilla",
+    "kind": "conventions",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Oppilas työskentelee mutta ei kerro.",
+     "example": "”Teen tätä.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo työstä yleisillä sanoilla.",
+     "example": "”Laitan pieneksi.”"
+    },
+    "secure": {
+     "shows": "Oppilas käyttää ohjeen sanoja.",
+     "example": "”Kuorin porkkanan ja paloittelen sen.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6: sanokaa sana ja tehkää liike: pese, kuori, paloittele.",
+     "nearly": "Oppitunti 6: kysy ”Millä sanalla ohje sanoo sen?”",
+     "secure": "Oppilas kertoo koko keiton ohjeen ulkoa."
+    }
+   }
+  ]
+ },
+ "fi2-ymp-kartta": {
+  "type": "G2-833",
+  "level": 2,
+  "taskA": "kolme",
+  "taskB": "paluu",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Kulje kartan mukaan rasteille. Kerro, mistä tiedät, minne mennä.",
+  "childNote": "Tämä ei ole kilpailu. Saat pysähtyä ja miettiä.",
+  "teacherNote": "Piirrä koulun pihasta yksinkertainen kartta ja merkitse siihen lähtö ja kolme rastia. Vie jokaiselle rastille lappu, jossa on kirjain. Versiossa A käydään kolmella rastilla, versiossa B kahdella rastilla ja palataan lähtöön. Yksi oppilas kulkee kerrallaan, ja aikuinen kävelee muutaman askeleen perässä. Aikaa ei mitata. Sovi raja, jonka yli ei mennä. Pyörätuolilla kulkevalle rastit ovat kovalla alustalla, ja oppilas, joka näkee huonosti, saa ison kartan tai kohokartan.",
+  "ui": {
+   "observeLine": "Osa {part}: suunnistus koulun pihalla. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: suunnistus koulun pihalla",
+   "tpObsPart": "Suunnistus koulun pihalla",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas kulkee kartan mukaan rastilta rastille ja kertoo, miten hän valitsi reitin. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "suuntaa",
+    "name": "Kääntää kartan oikein päin",
+    "kind": "content",
+    "label": "Kartan suunta",
+    "notYet": {
+     "shows": "Oppilas lähtee katsomatta karttaa.",
+     "example": "Hän juoksee sinne, minne edellinen meni."
+    },
+    "nearly": {
+     "shows": "Oppilas katsoo karttaa mutta pitää sitä väärin päin, kunnes aikuinen kysyy.",
+     "example": "”Ai, koulu onkin tuolla.”"
+    },
+    "secure": {
+     "shows": "Oppilas kääntää kartan niin, että se on samoin päin kuin piha.",
+     "example": "”Koulu on tässä ja tuossa. Nyt se täsmää.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2, ”Suunnistus: luen karttaa ja löydän rastit”: pankaa kartta maahan ja kääntäkää sitä yhdessä.",
+     "nearly": "Oppitunti 2: kysy ennen jokaista rastia ”Missä koulu on kartalla?”",
+     "secure": "Oppilas kulkee saman reitin takaperin ja kääntää karttaa mutkissa."
+    }
+   },
+   {
+    "id": "merkit",
+    "name": "Lukee kartan merkkejä",
+    "kind": "content",
+    "label": "Merkit",
+    "notYet": {
+     "shows": "Oppilas ei löydä pihalta sitä, mitä kartassa on.",
+     "example": "Hän osoittaa puun merkkiä ja sanoo: ”Tuo on lampi.”"
+    },
+    "nearly": {
+     "shows": "Oppilas tuntee osan merkeistä ja katsoo muut selityksestä aikuisen avulla.",
+     "example": "”Mikä tämä viiva oli?”"
+    },
+    "secure": {
+     "shows": "Oppilas löytää merkin sekä kartalta että pihalta.",
+     "example": "”Rasti on keinun ja ison puun välissä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: pelatkaa muistipeliä, jossa on merkkejä ja niiden sanoja.",
+     "nearly": "Oppitunti 2: kiertäkää piha ja etsikää jokainen merkki kerran.",
+     "secure": "Oppilas piirtää karttaan uuden merkin ja lisää sen selitykseen."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo, miten valitsi reitin",
+    "kind": "conventions",
+    "label": "Reitti",
+    "notYet": {
+     "shows": "Oppilas ei osaa kertoa, miksi meni juuri sinne.",
+     "example": "”Menin vaan.”"
+    },
+    "nearly": {
+     "shows": "Oppilas osoittaa reittiä mutta sanoo vain ”tuonne”.",
+     "example": "”Ensin tuonne ja sitten tuonne.”"
+    },
+    "secure": {
+     "shows": "Oppilas käyttää suuntia tai paikkojen nimiä.",
+     "example": "”Polkua suoraan ja sitten oikealle kiven luona.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: sanokaa reitti ensin yhdessä ja kävelkää se sitten.",
+     "nearly": "Oppitunti 1, ”Ilmansuunnat”: käyttäkää sanoja pohjoinen, itä, etelä ja länsi pihalla.",
+     "secure": "Oppilas neuvoo kaverin rastille näyttämättä karttaa."
+    }
+   }
+  ]
+ },
+ "fi2-kat-pohdimme": {
+  "type": "G2-979",
+  "level": 2,
+  "taskA": "lemmikki",
+  "taskB": "kengat",
+  "lines": 0,
+  "grade": "2",
+  "observe": true,
+  "instruction": "Kerro mielipiteesi ja perustele se. Kuuntele sitten kaveria.",
+  "childNote": "Oikeaa mielipidettä ei ole. Mieltään saa muuttaa.",
+  "teacherNote": "Kaksi oppilasta istuu vastakkain, muut lukevat tai piirtävät. Lue kysymys ääneen. Versiossa A kysymys on luokan akvaariosta, versiossa B sukkasillaan olemisesta. Jokainen pari tarvitsee noin neljä minuuttia. Arvioit sitä, miten oppilas perustelee ja vastaa kaverille, et koskaan sitä, mitä mieltä hän on. Sitä, mihin oppilas katsoo tai miten hän istuu, ei arvioida. Hän voi vastata myös kirjoittamalla, piirtämällä, kuvakortilla tai toisella kielellä. Jos oppilas ei halua puhua parin kanssa, juttele hänen kanssaan kahden.",
+  "ui": {
+   "observeLine": "Osa {part}: mielipide ja kuunteleminen. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: mielipide ja kuunteleminen",
+   "tpObsPart": "Mielipide ja kuunteleminen",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas kertoo mielipiteensä ja vastaa kaverin ajatukseen. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "perustelee",
+    "name": "Perustelee mielipiteensä",
+    "kind": "content",
+    "label": "Perustelu",
+    "notYet": {
+     "shows": "Oppilas sanoo mielipiteensä mutta ei syytä, vaikka kysyt.",
+     "example": "”Joo. En tiedä miksi.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo syyn, kun kysyt.",
+     "example": "”No, koska kalat on kivoja.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo syyn kysymättä.",
+     "example": "”Ei pitäisi, koska kesälomalla kukaan ei ruokkisi kaloja.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2, ”Olen eri mieltä ja kuuntelen silti”: anna alku ”Minusta …, koska …”.",
+     "nearly": "Oppitunti 1, ”Hyvä kysymys”: etsikää samalle mielipiteelle kaksi syytä.",
+     "secure": "Oppilas keksii syyn myös sille, mitä hän itse ei kannata."
+    }
+   },
+   {
+    "id": "toistaa",
+    "name": "Kertoo, mitä kaveri sanoi",
+    "kind": "content",
+    "label": "Kuunteleminen",
+    "notYet": {
+     "shows": "Oppilas ei muista, mitä kaveri sanoi.",
+     "example": "”En kuullut.”"
+    },
+    "nearly": {
+     "shows": "Oppilas muistaa mielipiteen mutta ei syytä.",
+     "example": "”Se sanoi, että joo.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo kaverin mielipiteen ja syyn.",
+     "example": "”Aada haluaa kalat, koska niitä on rauhallista katsella.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: puhuja pitää kiveä kädessään, ja kuuntelija toistaa lauseen.",
+     "nearly": "Oppitunti 2: kysy ”Miksi hän ajattelee niin?”",
+     "secure": "Oppilas kuuntelee kahta kaveria ja kertoo, mistä he ovat samaa mieltä."
+    }
+   },
+   {
+    "id": "vastaa",
+    "name": "Vastaa ystävällisesti eri mieltä olevalle",
+    "kind": "conventions",
+    "label": "Vastaaminen",
+    "notYet": {
+     "shows": "Oppilas arvostelee kaveria eikä ajatusta.",
+     "example": "”Sinä et ymmärrä mitään.”"
+    },
+    "nearly": {
+     "shows": "Oppilas toistaa oman mielipiteensä.",
+     "example": "”Mutta minusta ei.”"
+    },
+    "secure": {
+     "shows": "Oppilas tarttuu kaverin ajatukseen ja jatkaa siitä.",
+     "example": "”Se on totta, mutta kuka vaihtaisi veden?”"
+    },
+    "next": {
+     "notYet": "Oppitunti 2: harjoitelkaa lausetta ”Olen eri mieltä, koska …”.",
+     "nearly": "Oppitunti 2: anna alku ”Ymmärrän, että …, mutta …”.",
+     "secure": "Oppilas etsii parin kanssa ratkaisun, joka sopii molemmille."
+    }
+   }
+  ]
  }
 }

@@ -11731,7 +11731,7 @@
       "labyrinttitehtavat-helppo-k405-12"
      ],
      "titles": {
-      "labyrinttitehtavat-helppo-k405-12": "Sokkelo: joutsen etsii pesänsä"
+      "labyrinttitehtavat-helppo-k405-12": "Auta joutsen pesän luo"
      },
      "standards": [
       "VASU.4.5.4.10",
@@ -12137,7 +12137,7 @@
       "kynaharjoitukset-helppo-kukat-k236-45"
      ],
      "titles": {
-      "kynaharjoitukset-helppo-kukat-k236-45": "Kynäpolut: perhosen polku kukalle"
+      "kynaharjoitukset-helppo-kukat-k236-45": "Kynäharjoitukset: viivat ja silmukat"
      },
      "standards": [
       "VASU.4.5.5.3",
@@ -12810,6 +12810,1381 @@
      ]
     }
    ]
+  },
+  {
+   "id": "fi2-ymp-metsa",
+   "slug": "metsa-ja-suo-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Metsä ja suo",
+   "metaTitle": "Ympäristöoppi 2. luokka: Metsä ja suo | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat metsän kerroksia, marjoja, eläinten jälkiä ja suota ja rakentavat ravintoketjun.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:forest-berries",
+     "types": [
+      "G2-016"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:forest-species-hunt",
+     "types": [
+      "G2-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:animal-signs-in-the-forest",
+     "types": [
+      "G2-017"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "id": "2:habitats-adaptations#sopiva-kotiinsa-elainten-sopeutuminen",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:habitats-needs",
+     "id": "1:habitats-needs#metsa-niitty-jarvi-ja-meri-kuka",
+     "types": [
+      "G1-398",
+      "G1-406"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:moose-year",
+     "types": [
+      "G2-045"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:bog-life",
+     "types": [
+      "G2-046"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi2-ymp-keho",
+   "slug": "keho-ja-terveys-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Kehon sisällä ja terveenä",
+   "metaTitle": "Ympäristöoppi 2. luokka: Keho ja terveys | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat löytävät sydämen ja keuhkot, laskevat hampaita, seuraavat untaan ja estävät tautien tarttumista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:organs-in-my-body",
+     "types": [
+      "G2-018"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:milk-teeth-and-adult-teeth",
+     "types": [
+      "G2-064"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:measure-my-growth",
+     "types": [
+      "G2-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:common-illnesses",
+     "types": [
+      "G2-133"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:why-we-sleep",
+     "types": [
+      "G2-019"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi2-ymp-turvallisuus",
+   "slug": "liikenne-ja-paloturvallisuus-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Liikenne, tuli ja 112",
+   "metaTitle": "Ympäristöoppi 2. luokka: Paloturvallisuus ja 112",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat harjoittelevat hätäpuhelua, poistumisharjoitusta, tulen käsittelyä ja bussilla kulkemista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:road-signs",
+     "types": [
+      "G2-360",
+      "G2-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stop-think-choose",
+     "types": [
+      "G2-611"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ymp-tunnetaidot",
+   "slug": "tunnetaidot-ja-kaveritaidot-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Tunnetaidot, kaverit ja netti",
+   "metaTitle": "Tunnetaidot ja kaveritaidot 2. luokka | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat käyttävät minäviestiä, sopivat riidan, erottavat kantelun ja kertomisen ja toimivat netissä oikein.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ymp-taivas",
+   "slug": "kaamos-ja-yoton-yo-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Taivas, lämpötila ja kaamos",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kaamos ja yötön yö",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat selvittävät, miksi on päivä ja yö, lukevat pakkasmittaria ja vertaavat kaamosta ja yötöntä yötä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:polar-night-midnight-sun",
+     "types": [
+      "G3-026"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:moon-phases",
+     "types": [
+      "G2-367"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:moon-journal",
+     "types": [
+      "G1-635"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ymp-vesi-ja-ilma",
+   "slug": "vesi-ja-ilma-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Vesi ja ilma: pieniä tutkimuksia",
+   "metaTitle": "Ympäristöoppi 2. luokka: Vesi ja ilma | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat jäädyttävät, liuottavat ja suodattavat vettä, tutkivat ilmaa ja ottavat selvää, mistä hanavesi tulee.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:melt-freeze-back",
+     "types": [
+      "G2-596"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:filter-water",
+     "types": [
+      "G2-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:drinking-water",
+     "types": [
+      "G3-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:wind-is-moving-air",
+     "types": [
+      "G2-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:sink-float",
+     "types": [
+      "G2-382",
+      "G2-383"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi2-ymp-rakentaminen",
+   "slug": "liike-ja-rakentaminen-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Liike, rakentaminen ja koneet",
+   "metaTitle": "Ympäristöoppi 2. luokka: Liike ja rakentaminen",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat liikettä, vertaavat materiaaleja ja rakentavat tornin, auton ja liikkuvan kortin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:pushes-change-shape-motion",
+     "types": [
+      "G2-858"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:simple-machines",
+     "types": [
+      "G2-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:moving-picture-card",
+     "types": [
+      "G2-020"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi2-ymp-ruoka",
+   "slug": "mista-ruoka-tulee-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Ruoka pellolta pöytään",
+   "metaTitle": "Ympäristöoppi 2. luokka: Ruoka pellolta pöytään",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat seuraavat ruoan matkaa, tutkivat kasvin syötäviä osia, juustoa ja kalaa ja lukevat keiton ohjeen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:from-milk-to-cheese",
+     "types": [
+      "G2-123"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:fish-of-the-lake",
+     "types": [
+      "G2-047"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:vegetable-soup",
+     "types": [
+      "G2-134"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi2-ymp-kestava",
+   "slug": "vahennan-jatetta-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Vähemmän jätettä, puhtaampi ilma",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kierrätys ja jäte",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat lajittelevat jätteet, tutkivat maatuvaa ja säästävät sähköä ja vettä kotona ja koulussa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:what-rots",
+     "types": [
+      "G2-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ymp-kevat",
+   "slug": "kasvit-ja-pikkuelaimet-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Kasvit ja pikkueläimet keväällä",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kasvit ja hyönteiset",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat kasvattavat krassia, tutkivat pölytystä, haavivat pikkueläimiä ja tunnistavat niityn kukkia.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:plant-parts",
+     "id": "2:plant-parts#mita-juuri-varsi-ja-lehti-tekevat",
+     "types": [
+      "G2-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fi2-ymp-kartta",
+   "slug": "kartta-ja-suunnistus-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Kartta, ilmansuunnat ja retki",
+   "metaTitle": "Ympäristöoppi 2. luokka: Kartta ja ilmansuunnat",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat oppivat ilmansuunnat, lukevat karttaa, tekevät maiseman hiekkalaatikkoon ja suunnistavat.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-ymp-kesa",
+   "slug": "turvallinen-kesa-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "science",
+   "title": "Turvallinen kesä",
+   "metaTitle": "Ympäristöoppi 2. luokka: Turvallinen kesä | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Vesiturvallisuus, pyöräilykypärä, potkulaudan hallinta, auringolta suojautuminen ja muut kesän turvataidot.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:safe-near-water",
+     "types": [
+      "G2-118"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:water-skills",
+     "types": [
+      "G2-025"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi2-yht-paatamme",
+   "slug": "paatamme-yhdessa-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Päätämme yhdessä",
+   "metaTitle": "Päätämme yhdessä 2. luokka: säännöt ja äänestys",
+   "metaDescription": "Yhteiset säännöt 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät luokkasopimuksen, äänestävät, tutkivat lakeja ja järjestävät talkoot.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:class-agreement",
+     "types": [
+      "G2-614"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:majority-decides-vote",
+     "types": [
+      "G2-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:community-laws",
+     "types": [
+      "G2-615"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:when-a-right-is-broken",
+     "types": [
+      "G2-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fi2-yht-vanha-aika",
+   "slug": "vanha-aika-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Kun isovanhemmat olivat lapsia",
+   "metaTitle": "Vanha aika 2. luokka: Kun isovanhemmat olivat lapsia",
+   "metaDescription": "Vanha aika 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan, tutkivat vanhoja valokuvia ja vertaavat kotia, koulua ja rahaa ennen ja nyt.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:home-in-the-1960s",
+     "types": [
+      "G2-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:school-hundred-years-ago",
+     "types": [
+      "G2-033"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:money-then-now",
+     "types": [
+      "G2-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "fi2-kat-juhlat-ja-paikat",
+   "slug": "juhlat-ja-pyhat-paikat-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Juhlat, pyhät paikat ja kertomukset",
+   "metaTitle": "Uskontojen juhlat ja pyhät paikat 2. luokka",
+   "metaDescription": "Juhlat ja pyhät paikat 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat vertaavat valon juhlia ja tutustuvat kirkkoon, moskeijaan, synagogaan ja temppeliin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:temples-hindu-buddhist",
+     "types": [
+      "G2-142"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:diwali-rama-sita",
+     "types": [
+      "G2-144"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:abraham-three-religions",
+     "types": [
+      "G2-030"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:moses-and-pesach",
+     "types": [
+      "G1-025"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:patterns-in-holy-buildings",
+     "types": [
+      "G2-143"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:local-church-long-ago",
+     "types": [
+      "G2-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "fi2-kat-pohdimme",
+   "slug": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+   "metaTitle": "Katsomusaineet 2. luokka: pohdimme yhdessä",
+   "metaDescription": "Uskonto ja elämänkatsomustieto 2. luokka: {L} yhteistä oppituntia {W} viikoksi. Kultainen sääntö, hyvä kysymys, lupaus, toisen asema, elämän juhlat ja suru.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:good-question",
+     "types": [
+      "G2-124"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:body-language-and-views",
+     "id": "2:body-language-and-views#olen-eri-mielta-ja-kuuntelen-silti",
+     "types": [
+      "G2-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g2979-3",
+      "tunnetaidot-g2979-4",
+      "tunnetaidot-helppo-g2979-7",
+      "tunnetaidot-vaikea-g2979-12"
+     ]
+    },
+    {
+     "point": "2:promise-and-trust",
+     "types": [
+      "G2-125"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:in-your-shoes",
+     "types": [
+      "G2-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:golden-rule",
+     "types": [
+      "G2-032"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:feasts-of-life",
+     "types": [
+      "G2-126"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:freedom-of-conscience",
+     "types": [
+      "G2-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:when-someone-has-died",
+     "types": [
+      "G2-027"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "fi2-yht-raha",
+   "slug": "raha-ja-mainokset-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Raha, työ ja mainokset",
+   "metaTitle": "Raha ja mainokset 2. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Raha ja mainokset 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat suunnittelevat viikkorahan käyttöä, tutkivat mainoksia ja pitävät luokan kirpputorin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:producers-consumers",
+     "types": [
+      "G2-835"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:class-flea-market",
+     "types": [
+      "G2-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:my-free-time-week",
+     "types": [
+      "G2-413"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fi2-yht-suomi-ja-maailma",
+   "slug": "suomi-pohjoismaat-ja-maailma-2-luokka",
+   "status": "live",
+   "grade": "2",
+   "subject": "social",
+   "title": "Suomi, Pohjoismaat ja maailma",
+   "metaTitle": "Suomen kartta ja Pohjoismaat 2. luokka | Jaksosuunnitelma",
+   "metaDescription": "Suomi, Pohjoismaat ja maailma 2. luokalla: {L} oppituntia {W} viikoksi. Oppilaat löytävät kotipaikkansa kartalta, tuntevat Pohjoismaat ja kaksi kansalliskieltä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "2:sweden-nordic-map",
+     "types": [
+      "G2-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:two-national-languages",
+     "types": [
+      "G2-127"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:nordic-neighbours",
+     "types": [
+      "G2-028"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:continents",
+     "types": [
+      "G2-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
   }
  ],
  "plans": [
@@ -13119,6 +14494,46 @@
     "fip-vesi",
     "fip-juhannus",
     "fip-kesa"
+   ]
+  },
+  {
+   "id": "plan-2-science",
+   "slug": "vuosisuunnitelma-ymparistooppi-2-luokka",
+   "grade": "2",
+   "subject": "science",
+   "title": "Ympäristöoppi, 2. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Ympäristöopin vuosisuunnitelma, 2. luokka",
+   "metaDescription": "Ympäristöopin vuosisuunnitelma 2. luokalle: {units} jaksoa syksyn metsästä turvalliseen kesään, noin {weeks} kouluviikkoa, oppitunnit ja arkit viikoittain.",
+   "units": [
+    "fi2-ymp-metsa",
+    "fi2-ymp-keho",
+    "fi2-ymp-turvallisuus",
+    "fi2-ymp-tunnetaidot",
+    "fi2-ymp-taivas",
+    "fi2-ymp-vesi-ja-ilma",
+    "fi2-ymp-rakentaminen",
+    "fi2-ymp-ruoka",
+    "fi2-ymp-kestava",
+    "fi2-ymp-kevat",
+    "fi2-ymp-kartta",
+    "fi2-ymp-kesa"
+   ]
+  },
+  {
+   "id": "plan-2-social",
+   "slug": "vuosisuunnitelma-katsomusaineet-ja-yhteiskunta-2-luokka",
+   "grade": "2",
+   "subject": "social",
+   "title": "Yhteiskunta ja katsomusaineet, 2. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Katsomusaineet ja yhteiskunta, 2. luokka: vuosi",
+   "metaDescription": "Vuosisuunnitelma 2. luokalle: {units} jaksoa luokan sopimuksesta juhliin, yhteiseen pohdintaan ja kartalle, noin {weeks} kouluviikkoa, oppitunnit ja arkit viikoittain.",
+   "units": [
+    "fi2-yht-paatamme",
+    "fi2-yht-vanha-aika",
+    "fi2-kat-juhlat-ja-paikat",
+    "fi2-kat-pohdimme",
+    "fi2-yht-raha",
+    "fi2-yht-suomi-ja-maailma"
    ]
   }
  ],

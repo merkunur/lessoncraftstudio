@@ -97,3 +97,10 @@ module.exports.typeCap = ((was) => (g, s) => (g === '1' && s === 'science' ? 6 :
 module.exports.capClosing = ((was) => (g, s, e) => (g === '1' && (s === 'science' || s === 'social') ? 5 : was ? was(g, s, e) : 0))(module.exports.capClosing);
 // the opening and the end without a sheet, their sheets are spare ones
 module.exports.oral = ((was) => (...a) => require('./fi-rings-world-1.js')(...a) || (was ? was(...a) : null))(module.exports.oral);
+
+// (fi-units-world-2) ympäristöoppi and yhteiskunta, 2. luokka: 38 weeks each; the count holds the uses in the other subjects too
+module.exports.LESSONS[2] = { ...(module.exports.LESSONS[2] || {}), ...require('./sub-lessons.fi-world-2.js') };
+module.exports.typeCap = ((was) => (g, s) => (g === '2' && s === 'science' ? 6 : g === '2' && s === 'social' ? 8 : was ? was(g, s) : 0))(module.exports.typeCap);
+module.exports.capClosing = ((was) => (g, s, e) => (g === '2' && (s === 'science' || s === 'social') ? 5 : was ? was(g, s, e) : 0))(module.exports.capClosing);
+// the opening and the end without a sheet, their sheets are spare ones
+module.exports.oral = ((was) => (...a) => require('./fi-rings-world-2.js')(...a) || (was ? was(...a) : null))(module.exports.oral);

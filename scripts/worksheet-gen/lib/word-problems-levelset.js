@@ -71,6 +71,7 @@ function nounsFor(theme, loc) {
   const B2 = require('./b2-common.js');
   for (const n of labelSafeNouns(theme)) {
     if (!allow.has(n.noun)) continue;
+    if (n.noun === 'tiara' && loc === 'fi') continue;   // (2026-12-27) the picture is a crown; the other languages follow with their renewal (DEFECT-QUEUE.md)
     // (2026-11-30, BRIEF-4 item 21: the locale's exclusions of every label page — the plum drawn as an apple, pt «clementina»)
     if (B2.excluded(n.vocabKey, loc) || B2.picExcluded(theme, n.noun, loc)) continue;
     const en = labels(n.vocabKey, 'en');

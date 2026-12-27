@@ -413,13 +413,13 @@ const typeOf = (id) => {
 };
 // (sv-units-k, 2026-12-22) a writing part that one language brought to a shared type (native/*.js) returns no task for the others: it makes no writing unit of theirs
 const WRITES = new Map();
-const writes = (id, loc) => {
-  const t = typeOf(id), k = loc + '|' + id;
+const writes = (id, loc, unit = null) => {   // the unit goes along in ctx: a listening part that a subject lane gave a shared sheet can say "not for a language unit" (fi-units-world-2, G2-979)
+  const t = typeOf(id), k = loc + '|' + id + '|' + unit;
   if (!t || typeof t.checkWrite !== 'function') return false;
-  if (!WRITES.has(k)) WRITES.set(k, [1, 2, 3].some((difficulty) => { try { const r = t.checkWrite({ theme: null, difficulty, locale: loc, unit: null }, { check: true }); return !r || !r.tasks || r.tasks.length > 0; } catch (e) { return true; } }));
+  if (!WRITES.has(k)) WRITES.set(k, [1, 2, 3].some((difficulty) => { try { const r = t.checkWrite({ theme: null, difficulty, locale: loc, unit: null }, { check: true, unit }); return !r || !r.tasks || r.tasks.length > 0; } catch (e) { return true; } }));
   return WRITES.get(k);
 };
-const isWritingUnit = (u, loc) => u.subject === 'literacy' && u.lessons.some((l) => (l.paper || []).some((p) => writes(p.type, loc)));
+const isWritingUnit = (u, loc) => u.subject === 'literacy' && u.lessons.some((l) => (l.paper || []).some((p) => writes(p.type, loc, u.id)));
 const LEVELS3 = ['notYet', 'nearly', 'secure'];
 const wordSet = (s) => new Set(String(s || '').toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').split(/\s+/).filter(Boolean));
 /** two "shows" a teacher cannot tell apart: the same words, or nearly (at least 80 % of their words in common) */

@@ -89,4 +89,6 @@ SC.munkkipaisto = () => R(0, 0, 160, 120, '#FBEDE4', 0, 0) + R(0, 108, 160, 12, 
 OBJ.lehtisilmu = () => TH.OBJ.lovknopp();
 /** a handful of snow: a heap with crystals */
 OBJ.lumikasa = () => p('M6,82 Q14,58 32,56 Q40,36 56,42 Q74,40 78,60 Q92,62 95,82 Q50,92 6,82 Z', '#F6FAFD', 2.8) + l('M24,70 q8,-6 16,-2 M52,56 q8,-5 15,1 M62,74 q9,-4 16,1', '#B9D0DE', 2.4) + [[22, 28], [52, 16], [82, 30]].map(([x, y]) => l(`M${x - 8},${y} L${x + 8},${y} M${x - 4},${y - 7} L${x + 4},${y + 7} M${x + 4},${y - 7} L${x - 4},${y + 7}`, '#5F9CC4', 2.2)).join('');
+/** the squirrel without a cone in its paws */
+OBJ.oravatyhja = require('./_fi-world-ks-orava.js');
 module.exports = { SC, OBJ, metsa };

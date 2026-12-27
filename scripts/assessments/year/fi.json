@@ -3134,6 +3134,585 @@
    ]
   },
   {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "kartoitus-ymparistooppi-2-luokka",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Metsän kerrokset maasta latvaan",
+     "type": "G3-712",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:protect-five-senses",
+     "n": 7,
+     "title": "Suojelen aistejani",
+     "type": "G2-884",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lesson": "2:thermometer-celsius",
+     "n": 6,
+     "title": "Lämpömittari: plussaa ja pakkasta",
+     "type": "G2-902",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-vesi-ja-ilma",
+     "lesson": "2:melt-freeze-back",
+     "n": 1,
+     "title": "Sulaa ja jähmettyy: pääseekö takaisin?",
+     "type": "G2-596",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-rakentaminen",
+     "lesson": "2:simple-machines",
+     "n": 5,
+     "title": "Vipu, pyörä ja kalteva taso",
+     "type": "G2-746",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-ruoka",
+     "lesson": "2:plant-parts",
+     "n": 2,
+     "title": "Mitä kasvin osaa syömme?",
+     "type": "G2-363",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kestava",
+     "lesson": "2:materials",
+     "n": 1,
+     "title": "Kierrätys: mikä ei kuulu joukkoon?",
+     "type": "G2-348",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kevat",
+     "lesson": "2:plant-parts#mita-juuri-varsi-ja-lehti-tekevat",
+     "n": 2,
+     "title": "Mitä juuri, varsi, lehti, kukka ja siemen tekevät?",
+     "type": "G2-364",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kartta",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "Ilmansuunnat: pohjoinen, itä, etelä ja länsi",
+     "type": "G2-369",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kesa",
+     "lesson": "2:safe-near-water",
+     "n": 1,
+     "title": "Uimarannalla ja laiturilla",
+     "type": "G2-118",
+     "rank": null,
+     "placed": "The rules at the water must sit before the summer."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lesson": "2:road-signs",
+     "reason": "The emergency call was asked in January; ten parts are enough for 8-year-olds."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lesson": "2:thoughts-feelings-i-message",
+     "reason": "Feelings are not scored in a check of the year."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kartoitus-ymparistooppi-2-luokka",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:animal-signs-in-the-forest",
+     "n": 4,
+     "title": "Kuka täällä on käynyt? Syödyt kävyt ja muut merkit",
+     "type": "G2-017",
+     "rank": null,
+     "ruled": "A second part of a long unit of the autumn."
+    },
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:food-chains",
+     "n": 7,
+     "title": "Kuka syö kenet? Metsän ravintoketju",
+     "type": "G2-698",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:organs-in-my-body",
+     "n": 1,
+     "title": "Aivot, sydän, keuhkot ja vatsa: missä ne ovat?",
+     "type": "G2-018",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:germs-and-vaccines",
+     "n": 5,
+     "title": "Bakteerit, virukset ja rokote",
+     "type": "G2-800",
+     "rank": null,
+     "ruled": "A second part of a long unit of the autumn."
+    },
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lesson": "2:emergency-call",
+     "n": 5,
+     "title": "Hätäpuhelu 112: mitä kerron?",
+     "type": "G2-686",
+     "rank": null,
+     "placed": "The emergency call must sit: asked again in January."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lesson": "2:online-safety-requests",
+     "n": 6,
+     "title": "Netissä: mitä vastaan?",
+     "type": "G2-816",
+     "rank": null,
+     "placed": "A safety rule that must sit: asked again in January."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lesson": "2:day-and-night",
+     "n": 1,
+     "title": "Miksi on päivä ja yö?",
+     "type": "G2-368",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 58.5,
+    "of": 117,
+    "units": [
+     {
+      "unit": "fi2-ymp-metsa",
+      "lastDay": 12
+     },
+     {
+      "unit": "fi2-ymp-keho",
+      "lastDay": 24
+     },
+     {
+      "unit": "fi2-ymp-turvallisuus",
+      "lastDay": 33
+     },
+     {
+      "unit": "fi2-ymp-tunnetaidot",
+      "lastDay": 42
+     },
+     {
+      "unit": "fi2-ymp-taivas",
+      "lastDay": 51
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:forest-berries",
+     "reason": "Asked in the unit check in September; January asks two other lessons of the unit."
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kartoitus-ymparistooppi-2-luokka",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "fi1-ymp-koulutie",
+     "lesson": "1:road-signs",
+     "n": 3,
+     "title": "Liikennemerkkejä koulutiellä",
+     "type": "G1-384",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-syksy",
+     "lesson": "1:tree-leaves-fruits",
+     "n": 4,
+     "title": "Mikä puu? Koivu, pihlaja, vaahtera ja haapa",
+     "type": "G1-764",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-ruoka",
+     "lesson": "1:animal-products",
+     "n": 5,
+     "title": "Mitä saamme eläimiltä?",
+     "type": "G1-751",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-tekniikka",
+     "lesson": "1:sort-by-property",
+     "n": 2,
+     "title": "Lajittelen ominaisuuden mukaan: kova, pehmeä, sileä, karhea",
+     "type": "G1-898",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-elaimet",
+     "lesson": "1:farm-animal-families",
+     "n": 4,
+     "title": "Lehmä, sonni ja vasikka: maatilan eläinperheet",
+     "type": "G1-014",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-kevat",
+     "lesson": "1:sow-and-plant",
+     "n": 3,
+     "title": "Kylvän ja istutan: mitä teen ensin?",
+     "type": "G1-955",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "fi1-ymp-vesi",
+     "lesson": "1:puddle-to-ocean",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ymp-elaimet",
+     "lesson": "1:animal-classes-coverings",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ymp-kevat",
+     "lesson": "1:spring-flowers",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "fi1-ymp-pihakartta",
+     "lesson": "1:where-in-the-classroom",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi1-ymp-keho",
+     "lesson": "1:body-parts",
+     "reason": "A check of the beginning stays short: six parts at most."
+    },
+    {
+     "unit": "fi1-ymp-valo",
+     "lesson": "1:be-seen-in-the-dark",
+     "reason": "A check of the beginning stays short: six parts at most."
+    },
+    {
+     "unit": "fi1-ymp-turvataidot",
+     "lesson": "1:teasing-or-bullying",
+     "reason": "How children treat each other is not scored in a check of the year."
+    },
+    {
+     "unit": "fi1-ymp-talvi",
+     "lesson": "1:weather",
+     "reason": "A check of the beginning stays short: six parts at most."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-2-luokka",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:community-laws",
+     "n": 3,
+     "title": "Lait, jotka koskevat kaikkia",
+     "type": "G2-615",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lesson": "2:religions-symbols-places",
+     "n": 2,
+     "title": "Kirkko, moskeija ja synagoga",
+     "type": "G2-751",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lesson": "2:local-church-long-ago",
+     "n": 8,
+     "title": "Kirkko vanhaan aikaan",
+     "type": "G2-752",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-kat-pohdimme",
+     "lesson": "2:golden-rule",
+     "n": 5,
+     "title": "Kultainen sääntö",
+     "type": "G2-032",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lesson": "2:producers-consumers",
+     "n": 2,
+     "title": "Teen, myyn ja ostan",
+     "type": "G2-835",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lesson": "2:ad-detective",
+     "n": 3,
+     "title": "Mainosetsivät",
+     "type": "G2-677",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lesson": "2:sweden-nordic-map",
+     "n": 1,
+     "title": "Suomen kartta: kotipaikkani ja naapurimaat",
+     "type": "G2-749",
+     "rank": null,
+     "placed": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lesson": "2:nordic-neighbours",
+     "n": 3,
+     "title": "Pohjoismaat: liput ja pääkaupungit",
+     "type": "G2-028",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:past-present-future",
+     "reason": "Four parts in January were about old times; June asks the lessons after it."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-2-luokka",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:majority-decides-vote",
+     "n": 2,
+     "title": "Enemmistö päättää, entä muut?",
+     "type": "G2-747",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:when-a-right-is-broken",
+     "n": 5,
+     "title": "Kun oikeuttani rikotaan: kenelle kerron?",
+     "type": "G2-138",
+     "rank": null,
+     "ruled": "The rights of the child are the core of the autumn term."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:past-present-future",
+     "n": 1,
+     "title": "Ennen, nyt ja tulevaisuudessa",
+     "type": "G2-911",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:family-relationships",
+     "n": 3,
+     "title": "Sukulaisarvoitukset: kuka sukulainen on kyseessä?",
+     "type": "G2-362",
+     "rank": null,
+     "ruled": "A second part: seven weeks of the autumn are about old times."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:home-in-the-1960s",
+     "n": 6,
+     "title": "Koti 1960-luvulla",
+     "type": "G2-139",
+     "rank": null,
+     "ruled": "A third short part of the longest unit of the autumn."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:money-then-now",
+     "n": 9,
+     "title": "Markasta euroon: raha ennen ja nyt",
+     "type": "G2-754",
+     "rank": null,
+     "ruled": "The last lesson before January, still fresh."
+    }
+   ],
+   "taughtBy": {
+    "half": 30,
+    "of": 60,
+    "units": [
+     {
+      "unit": "fi2-yht-paatamme",
+      "lastDay": 9
+     },
+     {
+      "unit": "fi2-yht-vanha-aika",
+      "lastDay": 21
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:class-agreement",
+     "reason": "An own opinion is not scored; the vote is asked."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:make-a-timeline",
+     "reason": "A check of the middle stays short: six parts at most."
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-2-luokka",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "fi1-yht-luokka",
+     "lesson": "1:class-meeting",
+     "n": 4,
+     "title": "Luokkakokous ja oppilaskunta",
+     "type": "G1-773",
+     "rank": null,
+     "placed": "Voting comes back in week 2; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-talven-juhlat",
+     "lesson": "1:festivals-of-the-year",
+     "n": 1,
+     "title": "Vuoden juhlat järjestyksessä",
+     "type": "G1-766",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lesson": "1:media-in-my-day",
+     "n": 1,
+     "title": "Media minun päivässäni",
+     "type": "G1-958",
+     "rank": null,
+     "placed": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lesson": "1:prices-market",
+     "n": 3,
+     "title": "Torilla: mitä se maksaa?",
+     "type": "G1-670",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lesson": "1:goods-services-near-far",
+     "n": 4,
+     "title": "Tavara vai palvelu?",
+     "type": "G1-666",
+     "rank": null,
+     "ruled": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ],
+   "from": "end-of-1",
+   "ruledOut": [
+    {
+     "unit": "fi1-yht-perhe-ja-vanha-aika",
+     "lesson": "1:my-timeline",
+     "reason": "The own life of a child is not asked in a check."
+    },
+    {
+     "unit": "fi1-kat-ihmettely",
+     "lesson": "1:how-the-world-began",
+     "reason": "What people believe is not scored."
+    },
+    {
+     "unit": "fi1-yht-kevaan-juhlat",
+     "lesson": "1:laskiainen-shrovetide",
+     "reason": "A check of the beginning stays short: six parts at most."
+    }
+   ]
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -5143,6 +5722,386 @@
      "unit": "fi1-yht-kevaan-juhlat",
      "lesson": "1:laskiainen-shrovetide",
      "reason": "A second part of a long unit: another lesson of the year that 2. luokka builds on."
+    }
+   ]
+  },
+  "year-2-science-beginning": {
+   "place": [
+    {
+     "unit": "fi1-ymp-koulutie",
+     "lessons": [
+      "1:road-signs"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-syksy",
+     "lessons": [
+      "1:tree-leaves-fruits"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-ruoka",
+     "lessons": [
+      "1:animal-products"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-tekniikka",
+     "lessons": [
+      "1:sort-by-property"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi1-ymp-keho",
+     "lesson": "1:body-parts",
+     "reason": "A check of the beginning stays short: six parts at most."
+    },
+    {
+     "unit": "fi1-ymp-valo",
+     "lesson": "1:be-seen-in-the-dark",
+     "reason": "A check of the beginning stays short: six parts at most."
+    },
+    {
+     "unit": "fi1-ymp-turvataidot",
+     "lesson": "1:teasing-or-bullying",
+     "reason": "How children treat each other is not scored in a check of the year."
+    },
+    {
+     "unit": "fi1-ymp-talvi",
+     "lesson": "1:weather",
+     "reason": "A check of the beginning stays short: six parts at most."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi1-ymp-elaimet",
+     "lesson": "1:farm-animal-families",
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-ymp-kevat",
+     "lesson": "1:sow-and-plant",
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ]
+  },
+  "year-2-science-middle": {
+   "place": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lessons": [
+      "2:food-chains"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lessons": [
+      "2:organs-in-my-body"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lessons": [
+      "2:emergency-call"
+     ],
+     "reason": "The emergency call must sit: asked again in January."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lessons": [
+      "2:online-safety-requests"
+     ],
+     "reason": "A safety rule that must sit: asked again in January."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lessons": [
+      "2:day-and-night"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:forest-berries",
+     "reason": "Asked in the unit check in September; January asks two other lessons of the unit."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:animal-signs-in-the-forest",
+     "reason": "A second part of a long unit of the autumn."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:germs-and-vaccines",
+     "reason": "A second part of a long unit of the autumn."
+    }
+   ]
+  },
+  "year-2-science-end": {
+   "place": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lessons": [
+      "2:habitats-adaptations"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-keho",
+     "lessons": [
+      "2:protect-five-senses"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lessons": [
+      "2:thermometer-celsius"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-vesi-ja-ilma",
+     "lessons": [
+      "2:melt-freeze-back"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-rakentaminen",
+     "lessons": [
+      "2:simple-machines"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-ruoka",
+     "lessons": [
+      "2:plant-parts"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kestava",
+     "lessons": [
+      "2:materials"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kevat",
+     "lessons": [
+      "2:plant-parts#mita-juuri-varsi-ja-lehti-tekevat"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kartta",
+     "lessons": [
+      "2:cardinal-directions"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-ymp-kesa",
+     "lessons": [
+      "2:safe-near-water"
+     ],
+     "reason": "The rules at the water must sit before the summer."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lesson": "2:road-signs",
+     "reason": "The emergency call was asked in January; ten parts are enough for 8-year-olds."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lesson": "2:thoughts-feelings-i-message",
+     "reason": "Feelings are not scored in a check of the year."
+    }
+   ],
+   "add": []
+  },
+  "year-2-social-beginning": {
+   "place": [
+    {
+     "unit": "fi1-yht-luokka",
+     "lessons": [
+      "1:class-meeting"
+     ],
+     "reason": "Voting comes back in week 2; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-talven-juhlat",
+     "lessons": [
+      "1:festivals-of-the-year"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lessons": [
+      "1:media-in-my-day"
+     ],
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi1-yht-perhe-ja-vanha-aika",
+     "lesson": "1:my-timeline",
+     "reason": "The own life of a child is not asked in a check."
+    },
+    {
+     "unit": "fi1-kat-ihmettely",
+     "lesson": "1:how-the-world-began",
+     "reason": "What people believe is not scored."
+    },
+    {
+     "unit": "fi1-yht-kevaan-juhlat",
+     "lesson": "1:laskiainen-shrovetide",
+     "reason": "A check of the beginning stays short: six parts at most."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lesson": "1:prices-market",
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi1-yht-media-ja-raha",
+     "lesson": "1:goods-services-near-far",
+     "reason": "Not asked in January or June of 1. luokka; new questions made for August."
+    }
+   ]
+  },
+  "year-2-social-middle": {
+   "place": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lessons": [
+      "2:majority-decides-vote"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lessons": [
+      "2:past-present-future"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:class-agreement",
+     "reason": "An own opinion is not scored; the vote is asked."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:make-a-timeline",
+     "reason": "A check of the middle stays short: six parts at most."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:when-a-right-is-broken",
+     "reason": "The rights of the child are the core of the autumn term."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:family-relationships",
+     "reason": "A second part: seven weeks of the autumn are about old times."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:home-in-the-1960s",
+     "reason": "A third short part of the longest unit of the autumn."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:money-then-now",
+     "reason": "The last lesson before January, still fresh."
+    }
+   ]
+  },
+  "year-2-social-end": {
+   "place": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lessons": [
+      "2:community-laws"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lessons": [
+      "2:religions-symbols-places"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-kat-pohdimme",
+     "lessons": [
+      "2:golden-rule"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lessons": [
+      "2:producers-consumers"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lessons": [
+      "2:sweden-nordic-map"
+     ],
+     "reason": "What a class of 3. luokka builds on."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:past-present-future",
+     "reason": "Four parts in January were about old times; June asks the lessons after it."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lesson": "2:local-church-long-ago",
+     "reason": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lesson": "2:ad-detective",
+     "reason": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lesson": "2:nordic-neighbours",
+     "reason": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
     }
    ]
   }

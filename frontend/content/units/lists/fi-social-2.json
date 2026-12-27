@@ -93,7 +93,7 @@
       "G2-362"
      ],
      "title": "Kuka sukulainen? Arvoituksia",
-     "line": "YM.1-2.S1 US.1-2.T1"
+     "line": "YM.1-2.S1"
     },
     {
      "point": "2:old-photo-questions",
@@ -233,9 +233,11 @@
    "points": [
     {
      "point": "2:good-question",
-     "needs": "fi-social-6",
      "title": "Hyvä kysymys: miksi, mistä sen tietää?",
-     "line": "US.1-2.T8 ET.1-2.T4 ET.1-2.T1 YM.1-2.T5"
+     "line": "US.1-2.T8 ET.1-2.T4 ET.1-2.T1 YM.1-2.T5",
+     "types": [
+      "G2-124"
+     ]
     },
     {
      "point": "2:body-language-and-views",
@@ -243,13 +245,16 @@
       "G2-979"
      ],
      "title": "Olen eri mieltä, ja kuuntelen silti",
-     "line": "US.1-2.T8 US.1-2.T5 ET.1-2.T1 ET.1-2.T3 YM.1-2.T14"
+     "line": "US.1-2.T8 US.1-2.T5 ET.1-2.T1 ET.1-2.T3 YM.1-2.T14",
+     "id": "olen-eri-mielta-ja-kuuntelen-silti"
     },
     {
      "point": "2:promise-and-trust",
-     "needs": "fi-social-7",
      "title": "Lupaus ja luottamus",
-     "line": "US.1-2.T7 US.1-2.S3 ET.1-2.S3 ET.1-2.T5 ET.1-2.T6"
+     "line": "US.1-2.T7 US.1-2.S3 ET.1-2.S3 ET.1-2.T5 ET.1-2.T6",
+     "types": [
+      "G2-125"
+     ]
     },
     {
      "point": "2:in-your-shoes",
@@ -269,9 +274,11 @@
     },
     {
      "point": "2:feasts-of-life",
-     "needs": "fi-social-8",
      "title": "Kaste, rippijuhla, häät ja hautajaiset",
-     "line": "US.1-2.T4 US.1-2.S3 US.1-2.S1 ET.1-2.S2 ET.1-2.T7"
+     "line": "US.1-2.T4 US.1-2.S3 US.1-2.S1 ET.1-2.S2 ET.1-2.T7",
+     "types": [
+      "G2-126"
+     ]
     },
     {
      "point": "2:freedom-of-conscience",
@@ -363,9 +370,11 @@
     },
     {
      "point": "2:two-national-languages",
-     "needs": "fi-social-9",
      "title": "Suomi ja ruotsi: kaksi kansalliskieltä",
-     "line": "YM.1-2.T13 ET.1-2.S2 YM.1-2.S6"
+     "line": "YM.1-2.T13 ET.1-2.S2 YM.1-2.S6",
+     "types": [
+      "G2-127"
+     ]
     },
     {
      "point": "2:nordic-neighbours",

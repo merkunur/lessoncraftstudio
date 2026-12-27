@@ -30,6 +30,37 @@
    }
   },
   {
+   "id": "ops2014-ymparistooppi",
+   "status": "pilot",
+   "framework": "ops2014-ymparistooppi",
+   "partsTitle": "Ympäristöoppi",
+   "subject": "science",
+   "registry": "fi",
+   "grades": [
+    "1-2",
+    "3-6"
+   ],
+   "gradeLabel": "1.–3. luokka",
+   "slug": "ops-2014-ymparistooppi-1-3-luokka",
+   "title": "Ympäristöopin tavoitteet (OPS 2014) ja oppituntimme 1.–3. luokalle",
+   "metaTitle": "OPS 2014: ympäristöopin tavoitteet ja oppitunnit, 1.–3. lk",
+   "metaDescription": "Opetussuunnitelman perusteiden 2014 ympäristöopin tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit ja tehtäväarkit 1.–3. luokalle.",
+   "notGoals": {
+    "YM.1-2.S1": "a content area (sisältöalue), no goal",
+    "YM.1-2.S2": "a content area (sisältöalue), no goal",
+    "YM.1-2.S3": "a content area (sisältöalue), no goal",
+    "YM.1-2.S4": "a content area (sisältöalue), no goal",
+    "YM.1-2.S5": "a content area (sisältöalue), no goal",
+    "YM.1-2.S6": "a content area (sisältöalue), no goal",
+    "YM.3-6.S1": "a content area (sisältöalue), no goal",
+    "YM.3-6.S2": "a content area (sisältöalue), no goal",
+    "YM.3-6.S3": "a content area (sisältöalue), no goal",
+    "YM.3-6.S4": "a content area (sisältöalue), no goal",
+    "YM.3-6.S5": "a content area (sisältöalue), no goal",
+    "YM.3-6.S6": "a content area (sisältöalue), no goal"
+   }
+  },
+  {
    "id": "vasu2022",
    "status": "live",
    "registry": "fi",

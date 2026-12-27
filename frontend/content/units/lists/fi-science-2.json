@@ -73,15 +73,19 @@
     },
     {
      "point": "2:moose-year",
-     "needs": "fi-science-3",
      "title": "Hirven vuosi",
-     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T1"
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.T1",
+     "types": [
+      "G2-045"
+     ]
     },
     {
      "point": "2:bog-life",
-     "needs": "fi-science-4",
      "title": "Suo: märkä ja hiljainen elinympäristö",
-     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.S6"
+     "line": "YM.1-2.S3 YM.1-2.T7 YM.1-2.S6",
+     "types": [
+      "G2-046"
+     ]
     }
    ]
   },
@@ -514,10 +518,10 @@
   {
    "id": "fi2-ymp-ruoka",
    "slug": "mista-ruoka-tulee-2-luokka",
-   "title": "Mistä ruoka tulee?",
+   "title": "Ruoka pellolta pöytään",
    "grade": "2",
    "subject": "science",
-   "metaTitle": "Ympäristöoppi 2. luokka: Mistä ruoka tulee?",
+   "metaTitle": "Ympäristöoppi 2. luokka: Ruoka pellolta pöytään",
    "metaDescription": "Ympäristöoppi 2. luokka: {L} oppituntia {W} viikoksi. Oppilaat seuraavat ruoan matkaa, tutkivat kasvin syötäviä osia, juustoa ja kalaa ja lukevat keiton ohjeen.",
    "weeks": 3,
    "points": [
@@ -547,9 +551,11 @@
     },
     {
      "point": "2:fish-of-the-lake",
-     "needs": "fi-science-5",
      "title": "Ahven, hauki ja muikku: kala järvestä lautaselle",
-     "line": "YM.1-2.S5 YM.1-2.S3 YM.1-2.T7"
+     "line": "YM.1-2.S5 YM.1-2.S3 YM.1-2.T7",
+     "types": [
+      "G2-047"
+     ]
     },
     {
      "point": "2:nutrients-and-healthier-choices",

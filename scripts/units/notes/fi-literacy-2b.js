@@ -279,7 +279,7 @@ module.exports = {
     'K:read-picture-book#minikirjat-pihan-elaimista-talven-tullen': {
       title: 'Minikirjat eläimistä talven tullen',
       objective: 'Oppilas lukee kirjan siilistä ja kertoo, mitä ihminen voi tehdä siilin hyväksi ja mitä ei.',
-      routine: 'Piirrä taululle kaksi kulhoa: maitoa ja vettä. Kumman veisit siilille? Äänestäkää, mutta älä vielä kerro vastausta. Piikikäs vieras vastaa. Lukemisen jälkeen äänestetään uudestaan ja näytetään kohta, joka muutti mielen. Kerätkää pihan nurkkaan lehtikasa, jos koulun talonmies antaa luvan.',
+      routine: 'Piirrä taululle kaksi kulhoa: maitoa ja vettä. Kumman veisit siilille? Äänestäkää, mutta älä vielä kerro vastausta. Piikikäs vieras vastaa. Lukemisen jälkeen äänestetään uudestaan ja näytetään kohta, joka muutti mielen. Kerätkää pihan nurkkaan lehtikasa, jos koulun kiinteistönhoitaja antaa luvan.',
       note: {
         mistake: 'Lapsi pitää äidin repliikkiä kirjan omana äänenä tai ei huomaa, kuka puhuu.',
         words: 'Kysy lainausmerkkien kohdalla: ”Kuka tämän sanoo? Mistä sen näet?”',

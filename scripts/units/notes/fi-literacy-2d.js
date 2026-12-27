@@ -11,7 +11,7 @@ module.exports = {
       note: {
         mistake: 'Pariksi valitaan sana, joka liittyy asiaan mutta ei tarkoita samaa: lumi – kylmä. Vastakohta kelpaa sekin joillekin.',
         words: 'Koetus on aina sama: ”Voinko vaihtaa sanan niin, että virke kertoo yhä samasta asiasta?”',
-        watch: 'Rengastaa ja ympyröidä ovat jo synonyymeja: arkin ohjeessa ne tarkoittavat samaa. Kahta täsmälleen samanlaista sanaa on harvassa, ja juuri pienistä eroista syntyvät hyvät keskustelut. Pankaa sanaseinä oven viereen.',
+        watch: 'Ympyröidä ja rengastaa ovat jo synonyymeja: arkin ohjeessa lukee ”ympyröi”, mutta sana ”rengasta” tarkoittaisi samaa. Kahta täsmälleen samanlaista sanaa on harvassa, ja juuri pienistä eroista syntyvät hyvät keskustelut. Pankaa sanaseinä oven viereen.',
       },
     },
     'K:read-picture-book#minikirjat-ystavanpaivasta-ja-laskiaisesta': {

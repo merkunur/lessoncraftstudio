@@ -6334,7 +6334,7 @@
      "minutes": 10,
      "point": "K:mazes",
      "type": "K-410",
-     "title": "Vie etana salaatin luo a:sta ö:hön"
+     "title": "Vie kotilo salaatin luo a:sta ö:hön"
     }
    ]
   },
@@ -9840,6 +9840,1769 @@
    ]
   },
   {
+   "id": "ymp2-early",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-syksy",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: syksy",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, syksy",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358",
+     "spare": true,
+     "together": "Tutkijan silmä: Valitse luokasta esine sanomatta sitä. Kuvaile: ”Se on kova, sileä ja pienempi kuin kenkä.” Luokka etsii katseellaan. Mikä sana auttoi eniten? Sen jälkeen oppilas valitsee ja kuvailee."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-middle",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-talvi",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: talvi",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, talvi",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:safe-by-bus",
+     "type": "G2-680",
+     "spare": true,
+     "together": "Joko vai: Sano kaksi vaihtoehtoa: kuuma vai kylmä, nopea vai hidas, kova vai pehmeä. Sano sitten asia, vaikka jääpuikko. Oppilaat osoittavat vasemmalle tai oikealle. Mikä jäi keskelle, eikä sopinut kumpaankaan?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-368"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:moose-year",
+     "type": "G2-045"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Tietäjän tuoli: Pane tuoli taulun eteen. Kolme halukasta istuutuu siihen vuorotellen ja kertoo asian, jonka oppi tänään. Muut kiittävät: ”Hyvä tietää!” Lopuksi tuolille istuu hiljaisuus, eikä kukaan puhu."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-late",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-kevat",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kevät",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kevät",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:melt-freeze-back",
+     "type": "G2-596",
+     "spare": true,
+     "together": "Sanaketju luonnosta: ”Koivu.” Seuraava sana alkaa edellisen viimeisellä kirjaimella: ”Uppotukki.” Kaikki luontoon kuuluva kelpaa. Kun ketju pysähtyy, luokka auttaa. Montako sanaa saatte viidessä minuutissa?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:where-it-comes-from",
+     "type": "G3-718"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:describe-materials",
+     "type": "G2-584"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-1",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 1",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 1",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206",
+     "spare": true,
+     "together": "Metsän kello: Sano kellonaika. Aamulla linnut virittävät äänensä, päivällä muurahaiset kantavat, illalla lepakko liitää, yöllä pöllö kääntää päätään. Luokka esittää jokaisen hetken liikkeellä. Kuka metsässä valvoo eri aikaan kuin me?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:like-parents",
+     "type": "G1-640"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158",
+     "spare": true,
+     "together": "Kolme sanaa: Kirjoita taululle tunnin aihe. Jokainen miettii siitä kolme sanaa. Viisi oppilasta lukee omansa rauhallisella äänellä. Mikä sana kuului useimmin? Se jää taululle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-2",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 2",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 2",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201",
+     "spare": true,
+     "together": "Kolme vihjettä: ”Olen sininen. Kasvan matalassa varvussa. Värjään sormesi.” Vastaus sanotaan vasta kolmannen vihjeen jälkeen. Parit tekevät saman tavan mukaan arvoituksen jostakin metsän kasvista tai eläimestä. Neljä paria esittää omansa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:mushrooms-look-never-taste",
+     "type": "G1-769"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:animal-products",
+     "type": "G1-751"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Kynä nukkuu: Laske kynä pulpetille niin hiljaa, ettei kukaan kuule. Sitten vihko. Sitten kädet. Kuunnelkaa kymmenen sekuntia koulun ääniä. Kuka erotti äänen, joka tuli käytävältä?"
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-3",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 3",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 3",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358",
+     "spare": true,
+     "together": "Ravintoketju tuoleilla: Kolme oppilasta seisoo rivissä. Ensimmäinen sanoo kasvin, toinen eläimen, joka syö sitä, kolmas eläimen, joka syö edellisen. Luokka hyväksyy tai korjaa. Vaihtakaa kolmikkoa neljä kertaa. Kuinka pitkä ketju onnistui?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:pet-care",
+     "type": "G1-761"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321",
+     "spare": true,
+     "together": "Väsynyt oksa: Kädet ovat oksia, joille laskeutuu lintuja. Oksat painuvat hitaasti alas. Linnut lähtevät lentoon, ja oksat nousevat taas. Kolme kertaa riittää. Miltä hartiat tuntuvat, sen jokainen tietää itse."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-4",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 4",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 4",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:moose-year",
+     "type": "G2-045",
+     "spare": true,
+     "together": "Onko totta? Kerro suosta kolme asiaa, joista yksi on keksitty: ”Suolla kasvaa karpaloita. Kurki huutaa suolla. Suolla asuu pingviinejä.” Mikä oli väärin? Oppilaat miettivät pareittain samanlaisen kolmikon metsästä."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sort-by-property",
+     "type": "G1-898"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218",
+     "spare": true,
+     "together": "Yksi asia ihmetyttää: Jokainen saa lapun tai arkin reunan. Kirjoita siihen kysymys luonnosta. Kerää laput ja lue niistä kolme ilman nimiä. Vastauksia ei tarvita tänään. Jätä pino omalle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-5",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 5",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 5",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364",
+     "spare": true,
+     "together": "Sydämen rytmi: Napauta pulpettiin tasaista sykettä, ja luokka liittyy mukaan. Nyt noustaan portaita: tahti kiihtyy. Nyt levätään: tahti hidastuu. Oppilas kertoo seuraavan paikan. Mikä sai sydämen lyömään nopeammin?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:bog-life",
+     "type": "G2-046"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:migrating-birds",
+     "type": "G1-952"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-6",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 6",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 6",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768",
+     "spare": true,
+     "together": "Aamun järjestys: Kirjoita taululle viisi sanaa: herään, peseydyn, pukeudun, syön, lähden. Luokka esittää ne ilman ääntä, ja sinä arvaat. Vaihtakaa sitten kahden paikkaa. Mitä hassua tapahtui, kun kengät tulivat ennen sukkia?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:conifers",
+     "type": "G1-951"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-130",
+     "spare": true,
+     "together": "Hidas maapallo: Pyöritä kättäsi niin hitaasti, että liike tuskin näkyy. Maapallokin pyörii, vaikka emme huomaa sitä. Kun käsi on kiertänyt kokonaisen kierroksen, laske se syliin."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-7",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 7",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 7",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "spare": true,
+     "together": "Sano se toisin: Pane sormi suun eteen. Nyt ei puhuta. Miten kerrot naapurille, että on kylmä, että ikkuna on auki, että haluat lukea? Kokeilkaa kolmea viestiä. Mitä silmät lukivat, kun korvat lepäsivät?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:common-illnesses",
+     "type": "G2-133"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "spare": true,
+     "together": "Kolme sanaa: Kirjoita taululle tunnin aihe. Jokainen miettii siitä kolme sanaa. Viisi oppilasta lukee omansa rauhallisella äänellä. Mikä sana kuului useimmin? Se jää taululle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-8",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 8",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 8",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204",
+     "spare": true,
+     "together": "Pesuohjelma: Pese näkymättömästi kätesi: vesi, saippua, kämmenet, sormien välit, peukalot, huuhtelu, kuivaus. Luokka tekee perässä. Tee toisella kerralla yksi virhe. Kuka huomasi, mikä unohtui? Kauanko pesun pitäisi kestää?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:protect-five-senses",
+     "type": "G2-884"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:farm-animal-families",
+     "type": "G1-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Kynä nukkuu: Laske kynä pulpetille niin hiljaa, ettei kukaan kuule. Sitten vihko. Sitten kädet. Kuunnelkaa kymmenen sekuntia koulun ääniä. Kuka erotti äänen, joka tuli käytävältä?"
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-9",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 9",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 9",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:safe-by-bus",
+     "type": "G2-680",
+     "spare": true,
+     "together": "Merkki puhuu: Piirrä ilmaan sormella kolmio tai ympyrä. Kun se on kolmio, varotaan ja hiivitään. Kun se on ympyrä, pysähdytään. Vaihda nopeasti. Oppilas keksii kolmannen merkin ja kertoo, mitä silloin tehdään."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:joints-and-bones",
+     "type": "G1-065"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Virheestä viisaaksi: Kuka korjasi tänään jotakin arkissaan? Näyttäkää peukkua korjauksille. Yksi halukas kertoo, mitä hän ensin luuli ja mikä sai hänet vaihtamaan. Kiittäkää häntä taputtamalla kahdella sormella."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-10",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 10",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 10",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:day-night-sky",
+     "type": "G1-636",
+     "spare": true,
+     "together": "Väärä neuvo: Sano neuvo, jossa on vika: ”Kun bussi tulee, juokse sitä vastaan.” Luokka nostaa kätensä ristiin ja korjaa neuvon. Jatka: ”Jos haistat savua, mene katsomaan, mistä se tulee.” Oppilaat korjaavat kokonaisella virkkeellä."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:puddle-to-ocean",
+     "type": "G1-899"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "spare": true,
+     "together": "Väsynyt oksa: Kädet ovat oksia, joille laskeutuu lintuja. Oksat painuvat hitaasti alas. Linnut lähtevät lentoon, ja oksat nousevat taas. Kolme kertaa riittää. Miltä hartiat tuntuvat, sen jokainen tietää itse."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-11",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 11",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 11",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684",
+     "spare": true,
+     "together": "Kuka auttaa? Sano pulma, luokka sanoo auttajan: kattila palaa, polvi vuotaa verta, koira on karannut, bussilippu on hukassa. Joskus riittää koulun aikuinen, joskus soitetaan hätänumeroon. Mikä numero se on? Kirjoita se taululle."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:fire-protection-school",
+     "type": "G2-685"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:stop-think-choose",
+     "type": "G2-611"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-296",
+     "spare": true,
+     "together": "Yksi asia ihmetyttää: Jokainen saa lapun tai arkin reunan. Kirjoita siihen kysymys luonnosta. Kerää laput ja lue niistä kolme ilman nimiä. Vastauksia ei tarvita tänään. Jätä pino omalle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-12",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 12",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 12",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206",
+     "spare": true,
+     "together": "Musiikkia ilmassa: Hyräile nopea sävel, sitten hidas, sitten surullinen. Oppilaat piirtävät sormella ilmaan viivan, joka sopii siihen. Millainen viiva kuului mihinkin? Jokainen viiva on oikein. Lopuksi hyräillään yhdessä jotakin rauhallista."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:winter-birds",
+     "type": "G1-957"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "spare": true,
+     "together": "Lämmin kämmen: Hierokaa kämmeniä vastakkain, kunnes ne lämpenevät. Laskekaa ne poskille tai pöydälle. Hengittäkää kaksi kertaa. Nouskaa sitten vuorotellen, rivi kerrallaan, ja järjestäkää paikka valmiiksi."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-13",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 13",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 13",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:like-parents",
+     "type": "G1-640",
+     "spare": true,
+     "together": "Mitä hyvää siinä oli? Kerro pieni kömmähdys: ”Torni kaatui juuri, kun se oli valmis.” Luokka keksii, mitä siitä voi oppia. Seuraava: ”Eksyin kirjastossa.” Kenenkään ei tarvitse kertoa omasta päivästään."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:animal-products",
+     "type": "G1-751"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-14",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 14",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 14",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201",
+     "spare": true,
+     "together": "Rauhallinen kone: Hengitys on hissi. Sisään, ja hissi nousee vatsasta hartioihin. Ulos, ja se laskee alas. Pysähtykää jokaisessa kerroksessa. Neljä matkaa riittää. Miten huone kuulosti alussa, miten nyt?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:stop-think-choose",
+     "type": "G2-611"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-tracks",
+     "type": "G1-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-316",
+     "spare": true,
+     "together": "Hidas maapallo: Pyöritä kättäsi niin hitaasti, että liike tuskin näkyy. Maapallokin pyörii, vaikka emme huomaa sitä. Kun käsi on kiertänyt kokonaisen kierroksen, laske se syliin."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-15",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 15",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 15",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368",
+     "spare": true,
+     "together": "Päivä maapallolla: Puolet luokasta seisoo ikkunan puolella, siellä on päivä. Toisella puolella on yö. Päivällä luetaan, yöllä nukutaan. Kun taputat, maapallo on pyörähtänyt puoli kierrosta, ja puolet vaihtavat paikkaa. Montako vuorokautta ehditte?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:dress-in-layers",
+     "type": "G1-042"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-277",
+     "spare": true,
+     "together": "Sataa ja lakkaa: Sormet ropisevat pulpettiin. Kun laskeudut kyykkyyn, sade heikkenee. Kun nouset, se yltyy. Kyykisty kokonaan, ja on poutaa. Oppilas saa olla sää toisella kerralla."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-16",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 16",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 16",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pet-care",
+     "type": "G1-761",
+     "spare": true,
+     "together": "Kuun matka: Yksi oppilas on Maa ja pysyy paikallaan. Toinen on Kuu, joka kulkee hitaasti hänen ympärillään kasvot koko ajan Maahan päin. Näkeekö Maa koskaan Kuun selän? Kokeilkaa, ja vaihtakaa kulkijaa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:polar-night-midnight-sun",
+     "type": "G3-026"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:moose-year",
+     "type": "G2-045"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-392",
+     "title": "Laske viiden välein joulukuusen luo",
+     "spare": true,
+     "together": "Kolme sanaa: Kirjoita taululle tunnin aihe. Jokainen miettii siitä kolme sanaa. Viisi oppilasta lukee omansa rauhallisella äänellä. Mikä sana kuului useimmin? Se jää taululle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-17",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 17",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 17",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sort-by-property",
+     "type": "G1-898",
+     "spare": true,
+     "together": "Pakkasen puheet: Millaisia ääniä talvessa on? Lumi narskuu, jää paukkuu, räystäs tippuu. Tehkää äänet käsillä ja suulla. Sano lämpötila: kova pakkanen tai suojasää. Luokka valitsee siihen sopivan äänen."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:bog-life",
+     "type": "G2-046"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-279",
+     "spare": true,
+     "together": "Kynä nukkuu: Laske kynä pulpetille niin hiljaa, ettei kukaan kuule. Sitten vihko. Sitten kädet. Kuunnelkaa kymmenen sekuntia koulun ääniä. Kuka erotti äänen, joka tuli käytävältä?"
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-18",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 18",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 18",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:melt-freeze-back",
+     "type": "G2-596",
+     "spare": true,
+     "together": "Kolme olomuotoa: Olemme vettä. Jäässä seisotaan tiiviisti paikallaan. Vetenä kuljetaan verkkaisesti pulpettien välissä. Höyrynä jokainen hajaantuu omaan suuntaansa. Sano lämpötila ja anna luokan päättää, mitä sille tapahtuu."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "spare": true,
+     "together": "Tietäjän tuoli: Pane tuoli taulun eteen. Kolme halukasta istuutuu siihen vuorotellen ja kertoo asian, jonka oppi tänään. Muut kiittävät: ”Hyvä tietää!” Lopuksi tuolille istuu hiljaisuus, eikä kukaan puhu."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-19",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 19",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 19",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768",
+     "spare": true,
+     "together": "Pisaran tarina: ”Olin pilvessä. Sitten putosin.” Jokainen jatkaa yhdellä virkkeellä. Pisara voi päätyä järveen, juureen, putkeen tai lätäkköön. Kun se on taas pilvessä, tarina on valmis. Montako mutkaa matkaan tuli?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:evaporation-diary",
+     "type": "G2-744"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:conifers",
+     "type": "G1-951"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-225",
+     "spare": true,
+     "together": "Virheestä viisaaksi: Kuka korjasi tänään jotakin arkissaan? Näyttäkää peukkua korjauksille. Yksi halukas kertoo, mitä hän ensin luuli ja mikä sai hänet vaihtamaan. Kiittäkää häntä taputtamalla kahdella sormella."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-20",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 20",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 20",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376",
+     "spare": true,
+     "together": "Paperi leijuu: Pudota sileä paperi ja rutattu paperi yhtä aikaa. Kumpi on perillä ensin? Luokka arvaa ennen jokaista koetta. Kokeile sitten taitettua. Mikä paperia jarrutti, vaikka sitä ei näy?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:dissolving",
+     "type": "G2-691"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:common-illnesses",
+     "type": "G2-133"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:time-set-hands",
+     "type": "G1-234",
+     "spare": true,
+     "together": "Väsynyt oksa: Kädet ovat oksia, joille laskeutuu lintuja. Oksat painuvat hitaasti alas. Linnut lähtevät lentoon, ja oksat nousevat taas. Kolme kertaa riittää. Miltä hartiat tuntuvat, sen jokainen tietää itse."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-21",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 21",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 21",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:weather-through-the-seasons",
+     "type": "G1-162",
+     "spare": true,
+     "together": "Tuulensuunta: Kaikki ovat ruohoa. Kun puhallat ovelta, ruoho taipuu poispäin ovesta. Vaihda paikkaa. Oppilas on tuuli, ja muut näyttävät varsillaan, mistä hän puhaltaa. Entä jos tuulee yhtä aikaa kahdesta suunnasta?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:filter-water",
+     "type": "G2-745"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:protect-five-senses",
+     "type": "G2-884"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Yksi asia ihmetyttää: Jokainen saa lapun tai arkin reunan. Kirjoita siihen kysymys luonnosta. Kerää laput ja lue niistä kolme ilman nimiä. Vastauksia ei tarvita tänään. Jätä pino omalle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-22",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 22",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 22",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:describe-materials",
+     "type": "G2-584",
+     "spare": true,
+     "together": "Vahva vai heikko työntö? Työnnä seinää, pulpettia ja kynää. Mikä liikkui, mikä ei? Luokka tekee samat työnnöt ilmassa ja näyttää kasvoillaan, kuinka raskasta se on. Miten raskas laatikko siirtyisi helpommin? Kerätkää neljä keinoa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:drinking-water",
+     "type": "G3-067"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:farm-animal-families",
+     "type": "G1-014"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308",
+     "spare": true,
+     "together": "Lämmin kämmen: Hierokaa kämmeniä vastakkain, kunnes ne lämpenevät. Laskekaa ne poskille tai pöydälle. Hengittäkää kaksi kertaa. Nouskaa sitten vuorotellen, rivi kerrallaan, ja järjestäkää paikka valmiiksi."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-23",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 23",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 23",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:germs-and-vaccines",
+     "type": "G2-800",
+     "spare": true,
+     "together": "Hassut keksinnöt: Lasinen vasara, villainen veneen pohja, paperinen saapas. Mitä niille tapahtuisi? Luokka selittää, miksi materiaali on huono, ja ehdottaa parempaa. Parit keksivät yhden hassun esineen lisää."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:air-takes-space",
+     "type": "G2-682"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-130",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-24",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 24",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 24",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:fire-protection-school",
+     "type": "G2-685",
+     "spare": true,
+     "together": "Silta sormista: Pari rakentaa käsillään sillan, jonka alta kynä mahtuu kulkemaan. Miten sillasta tulee vakaampi? Miten korkeampi? Katsokaa kolmea siltaa ja sanokaa jokaisesta, mikä siinä on kekseliästä."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:wind-is-moving-air",
+     "type": "G2-071"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:pushes-change-shape-motion",
+     "type": "G2-858"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Auta lemuria keräämään kaikki banaanit",
+     "spare": true,
+     "together": "Hidas maapallo: Pyöritä kättäsi niin hitaasti, että liike tuskin näkyy. Maapallokin pyörii, vaikka emme huomaa sitä. Kun käsi on kiertänyt kokonaisen kierroksen, laske se syliin."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-25",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 25",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 25",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:winter-birds",
+     "type": "G1-957",
+     "spare": true,
+     "together": "Puran sen ajatuksissa: Näytä kelloa, saksia tai tuolia. Mitä osia siinä on? Jokainen nimeää yhden osan ja sen työn. Mitä tapahtuisi, jos juuri se osa puuttuisi? Mitään ei irroteta oikeasti."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:best-material",
+     "type": "G2-585"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:like-parents",
+     "type": "G1-640"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Sataa ja lakkaa: Sormet ropisevat pulpettiin. Kun laskeudut kyykkyyn, sade heikkenee. Kun nouset, se yltyy. Kyykisty kokonaan, ja on poutaa. Oppilas saa olla sää toisella kerralla."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-26",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 26",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 26",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:where-it-comes-from",
+     "type": "G3-718",
+     "spare": true,
+     "together": "Mistä se tuli? Sano ruoka, ja luokka kulkee sen matkan takaperin: leipä, jauho, jyvä, pelto. Tehkää sama juustolle ja mehulle. Joka askeleella oppilaat näyttävät yhden työn. Missä kohdassa kone auttoi?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G3-712"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:stop-think-choose",
+     "type": "G2-611"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-229",
+     "spare": true,
+     "together": "Kolme sanaa: Kirjoita taululle tunnin aihe. Jokainen miettii siitä kolme sanaa. Viisi oppilasta lukee omansa rauhallisella äänellä. Mikä sana kuului useimmin? Se jää taululle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-27",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 27",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 27",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:fire-useful-dangerous",
+     "type": "G2-684",
+     "spare": true,
+     "together": "Salainen vihannes: Ajattele vihannesta. Luokka saa kymmenen kysymystä, joihin vastaat kyllä tai ei: ”Kasvaako se maan alla?” Kirjaa kysymykset viivoina taululle. Voittaako luokka vai vihannes? Oppilas ajattelee seuraavan."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:from-milk-to-cheese",
+     "type": "G2-123"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:animal-tracks",
+     "type": "G1-772"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Pilvi kulkee: Katsokaa ikkunasta taivasta. Liikkuvatko pilvet? Mihin suuntaan? Jos taivas on tasainen, kuvitelkaa sinne yksi pilvi ja saattakaa se katseella toiselle puolelle. Sen jälkeen sanotaan heipat."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-28",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 28",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 28",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:food-chains",
+     "type": "G2-698",
+     "spare": true,
+     "together": "Lautasen värit: Sano väri, ja luokka luettelee kasviksia ja marjoja, jotka ovat sen värisiä. Mikä väri saa eniten? Mitä vihreää syntyi viidessätoista sekunnissa? Ruoista ei sanota hyvää eikä pahaa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:take-apart-build",
+     "type": "G2-586"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "spare": true,
+     "together": "Kynä nukkuu: Laske kynä pulpetille niin hiljaa, ettei kukaan kuule. Sitten vihko. Sitten kädet. Kuunnelkaa kymmenen sekuntia koulun ääniä. Kuka erotti äänen, joka tuli käytävältä?"
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-29",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 29",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 29",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:pet-care",
+     "type": "G1-761",
+     "spare": true,
+     "together": "Uusi elämä: Näytä tyhjää kenkälaatikkoa tai kuvittele sellainen. Mikä se voisi olla: linnunpönttö, auto, arkisto? Jokainen keksii yhden käytön ja näyttää sen elein. Kerätkää taululle luokan viisi yllättävintä ideaa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:fish-of-the-lake",
+     "type": "G2-047"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:sow-and-plant",
+     "type": "G1-955"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-296",
+     "spare": true,
+     "together": "Tietäjän tuoli: Pane tuoli taulun eteen. Kolme halukasta istuutuu siihen vuorotellen ja kertoo asian, jonka oppi tänään. Muut kiittävät: ”Hyvä tietää!” Lopuksi tuolille istuu hiljaisuus, eikä kukaan puhu."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-30",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 30",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 30",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:polar-night-midnight-sun",
+     "type": "G3-026",
+     "spare": true,
+     "together": "Kuka sammuttaa? Kuvaile kouluaamu, jossa jokin on unohtunut päälle: hana valuu, valo palaa tyhjässä luokassa, ikkuna on auki pakkasella. Luokka napsauttaa sormia joka kerran, kun jotakin kuluu turhaan. Montako kohtaa löytyi?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:nutrients-and-healthier-choices",
+     "type": "G2-803"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:spring-flowers",
+     "type": "G1-765"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218",
+     "spare": true,
+     "together": "Virheestä viisaaksi: Kuka korjasi tänään jotakin arkissaan? Näyttäkää peukkua korjauksille. Yksi halukas kertoo, mitä hän ensin luuli ja mikä sai hänet vaihtamaan. Kiittäkää häntä taputtamalla kahdella sormella."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-31",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 31",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 31",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:bog-life",
+     "type": "G2-046",
+     "spare": true,
+     "together": "Kevään merkit: Yksi sanoo kevään merkin, seuraava toistaa sen ja lisää omansa: räystäs tippuu, krookus nousee, polkupyörä kulkee. Kuinka pitkäksi lista kasvaa ennen kuin se katkeaa? Aloittakaa toinen lista kevään äänistä."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:thermometer-celsius",
+     "type": "G2-902"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302",
+     "spare": true,
+     "together": "Väsynyt oksa: Kädet ovat oksia, joille laskeutuu lintuja. Oksat painuvat hitaasti alas. Linnut lähtevät lentoon, ja oksat nousevat taas. Kolme kertaa riittää. Miltä hartiat tuntuvat, sen jokainen tietää itse."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-32",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 32",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 32",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sun-earth-moon",
+     "type": "G1-378",
+     "spare": true,
+     "together": "Jalkojen laskentaa: Kävele kuin eläin, jolla on kaksi jalkaa, neljä jalkaa tai kuusi. Kuusijalkaiseen tarvitaan kolme oppilasta peräkkäin. Miten jalat liikkuvat yhtä aikaa? Kuka luonnossa liikkuu ilman yhtään jalkaa?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:avoid-waste",
+     "type": "G2-693"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:melt-freeze-back",
+     "type": "G2-596"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "spare": true,
+     "together": "Yksi asia ihmetyttää: Jokainen saa lapun tai arkin reunan. Kirjoita siihen kysymys luonnosta. Kerää laput ja lue niistä kolme ilman nimiä. Vastauksia ei tarvita tänään. Jätä pino omalle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-33",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 33",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 33",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:evaporation-diary",
+     "type": "G2-744",
+     "spare": true,
+     "together": "Kukan ja kimalaisen keskustelu: Yksi oppilas on kukka, toinen kimalainen. Mitä he pyytävät toisiltaan? Kukka tarjoaa mettä, kimalainen lupaa kuljetuksen. Kolme paria esittää omansa. Kumpi hyötyi enemmän, vai hyötyivätkö molemmat?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:what-rots",
+     "type": "G2-023"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:common-illnesses",
+     "type": "G2-133"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139",
+     "spare": true,
+     "together": "Lämmin kämmen: Hierokaa kämmeniä vastakkain, kunnes ne lämpenevät. Laskekaa ne poskille tai pöydälle. Hengittäkää kaksi kertaa. Nouskaa sitten vuorotellen, rivi kerrallaan, ja järjestäkää paikka valmiiksi."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-34",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 34",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 34",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:dissolving",
+     "type": "G2-691",
+     "spare": true,
+     "together": "Siemenen keinot: Yksi leijuu, toinen tarttuu hihaan, kolmas putoaa kopsahtaen, neljäs kelluu. Näytä keino, ja luokka tekee samoin. Mikä siemen se voisi olla? Oppilaat keksivät siemenen, jota ei ole vielä olemassa."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:plants-light-water",
+     "type": "G2-903"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:protect-five-senses",
+     "type": "G2-884"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-316",
+     "spare": true,
+     "together": "Jälki hiekassa: Piirrä sormella parin pulpettiin eläimen jäljet. Pari katsoo reittiä ja arvaa, oliko kulkija iso vai pieni. Vaihtakaa. Lopuksi jäljet pyyhitään kämmenellä, ja pöytä on taas tyhjä."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-35",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 35",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 35",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:filter-water",
+     "type": "G2-745",
+     "spare": true,
+     "together": "Robotti kartalla: Piirrä taululle ruudukko, viisi kertaa viisi, ja siihen aarre. Luokka ohjaa merkkiä: ”Kaksi ruutua pohjoiseen, yksi itään.” Piirrä yksi este, joka pitää kiertää. Kuka löytää lyhimmän reitin?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:be-a-pollinator",
+     "type": "G2-601"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:describe-materials",
+     "type": "G2-584"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-277",
+     "spare": true,
+     "together": "Hidas maapallo: Pyöritä kättäsi niin hitaasti, että liike tuskin näkyy. Maapallokin pyörii, vaikka emme huomaa sitä. Kun käsi on kiertänyt kokonaisen kierroksen, laske se syliin."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-36",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 36",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 36",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:drinking-water",
+     "type": "G3-067",
+     "spare": true,
+     "together": "Koulun tuttu reitti: Kerro matka luokasta ruokalaan sanomatta, minne olet menossa: ”Käännyn vasemmalle, ohitan naulakon.” Luokka kulkee mukana ajatuksissaan ja arvaa perillä. Jos et tunne koulua, oppilas neuvoo sinua."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:small-animals-in-the-grass",
+     "type": "G2-743"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:road-signs",
+     "type": "G2-361"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308",
+     "spare": true,
+     "together": "Sataa ja lakkaa: Sormet ropisevat pulpettiin. Kun laskeudut kyykkyyn, sade heikkenee. Kun nouset, se yltyy. Kyykisty kokonaan, ja on poutaa. Oppilas saa olla sää toisella kerralla."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-37",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 37",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 37",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:air-takes-space",
+     "type": "G2-682",
+     "spare": true,
+     "together": "Retkireppu: Aurinkoinen päivä vai sadepäivä? Sano sää, ja luokka pakkaa näkymättömän repun: hattu, vesipullo, sadetakki, laastari. Jokainen perustelee tavaransa. Mitä kannattaa ottaa joka säällä?"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:seeds-on-the-move",
+     "type": "G2-600"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:pushes-change-shape-motion",
+     "type": "G2-858"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-130",
+     "spare": true,
+     "together": "Kolme sanaa: Kirjoita taululle tunnin aihe. Jokainen miettii siitä kolme sanaa. Viisi oppilasta lukee omansa rauhallisella äänellä. Mikä sana kuului useimmin? Se jää taululle opettajalle."
+    }
+   ]
+  },
+  {
+   "id": "ymp2-viikko-38",
+   "slug": "sijaistunti-ymparistooppi-2-luokka-viikko-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "science",
+   "title": "Ympäristöopin sijaistunti, 2. luokka: kouluviikko 38",
+   "metaTitle": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 38",
+   "metaDescription": "Ympäristöopin sijaistunti 2. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet vaihe vaiheelta.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:fire-protection-school",
+     "type": "G2-685",
+     "spare": true,
+     "together": "Luonnon kirja: Jokainen on nähnyt tämän vuoden aikana jotakin hienoa luonnossa, vaikka ikkunasta. Anna minuutti aikaa muistella. Halukkaat kertovat yhden virkkeen. Kirjoita taululle vain ensimmäiset sanat. Siitä tulee kirjan sisällysluettelo."
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:wind-is-moving-air",
+     "type": "G2-071"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Auta varsaa keräämään kaikki omenat",
+     "spare": true,
+     "together": "Pilvi kulkee: Katsokaa ikkunasta taivasta. Liikkuvatko pilvet? Mihin suuntaan? Jos taivas on tasainen, kuvitelkaa sinne yksi pilvi ja saattakaa se katseella toiselle puolelle. Sen jälkeen sanotaan heipat."
+    }
+   ]
+  },
+  {
    "id": "yht1-early",
    "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-1-luokka-syksy",
    "status": "live",
@@ -11611,6 +13374,1769 @@
      "type": "K-289",
      "spare": true,
      "together": "Toive luokalle: ”Toivon, että me…” Halukkaat sanovat toiveensa. Kirjoita kaksi niistä lapulle opettajalle ja lue ne ääneen, jotta kaikki kuulevat, mitä siinä lukee."
+    }
+   ]
+  },
+  {
+   "id": "yht2-early",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-syksy",
+   "status": "live",
+   "grade": "2",
+   "position": "early",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: syksy",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, syksy",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, syksy: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373",
+     "spare": true,
+     "together": "Sama ja eri: Kaksi oppilasta tulee taulun eteen. Luokka etsii kolme asiaa, joista he pitävät molemmat, kysymällä vain kyllä- ja ei-kysymyksiä. Ulkonäöstä ei puhuta. Kaksi uutta oppilasta jatkaa."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:caring-for-places",
+     "type": "G1-661"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-529"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308",
+     "spare": true,
+     "together": "Mistä päätimme? Kerratkaa tunti kahdella kysymyksellä: Mitä mietimme yhdessä? Missä oltiin eri mieltä? Kirjoita vastaukset lapulle omalle opettajalle. Eri mieltä oleminen kuuluu asiaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-middle",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-talvi",
+   "status": "live",
+   "grade": "2",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: talvi",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, talvi",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, talvi: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146",
+     "spare": true,
+     "together": "Yhteinen piirros: Vedä taululle viiva. Oppilas lisää siihen yhden viivan, seuraava taas yhden. Kukaan ei kerro, mitä suunnittelee. Kymmenen viivan jälkeen antakaa kuvalle nimi. Kenen kuva se on?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:places-change",
+     "type": "G2-618"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:past-present-future",
+     "type": "G2-911"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389",
+     "spare": true,
+     "together": "Kiitos tavaralle: Mikä esine auttoi sinua tänään? Kynä, tuoli, viivoitin? Pane se huolellisesti paikalleen ja kiitä sitä mielessäsi. Kaksi oppilasta kertoo valintansa ja sen, miksi juuri se."
+    }
+   ]
+  },
+  {
+   "id": "yht2-late",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-kevat",
+   "status": "live",
+   "grade": "2",
+   "position": "late",
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kevät",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kevät",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kevät: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Kiertävä päätös: Teille annetaan ylimääräinen vartti. Mitä luokka tekisi? Kerätkää neljä ideaa, yhdistäkää kaksi ja äänestäkää lopuista. Mitä tapahtuu idealle, joka hävisi? Etsikää sille toinen hetki."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:good-question",
+     "type": "G2-124"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252",
+     "spare": true,
+     "together": "Numerot hiljaa: Näytä sormilla luku, ja luokka näyttää yhtä paljon mutta eri sormilla. Nopeuta ja hidasta. Kun näytät nyrkin, kaikki laskevat kätensä ja istuvat hetken aivan paikallaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-1",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 1",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 1",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 1: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373",
+     "spare": true,
+     "together": "Kaikki yhtä aikaa: Laskekaa yhdestä kahteenkymmeneen niin, että joku sanoo aina seuraavan luvun. Jos kaksi puhuu päällekkäin, aloitetaan alusta. Järjestystä ei sovita. Kuinka pitkälle pääsitte? Mikä auttoi kuuntelemaan?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:where-in-the-classroom",
+     "type": "G1-852"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:rules-in-places",
+     "type": "G1-653"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-308",
+     "spare": true,
+     "together": "Hiljainen viesti: Piirrä sormella ilmaan kirjain. Luokka kirjoittaa samaa ilmaan ja lukee sanan, kun se on valmis: K, I, I, T, O, S. Oppilas kirjoittaa seuraavan lyhyen sanan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-2",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 2",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 2",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 2: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146",
+     "spare": true,
+     "together": "Luokan ennätys: Montako sekuntia kestää, että kaikki seisovat aakkosjärjestyksessä etunimen mukaan? Kukaan ei tönäise, kaikki auttavat. Ottakaa aika ja yrittäkää toisen kerran. Mikä muuttui, kun olitte jo sopineet, miten tehdään?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:map-key",
+     "type": "G1-529"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:good-citizen",
+     "type": "G1-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-130",
+     "spare": true,
+     "together": "Luokka valokuvassa: Asettukaa kuvaan, jossa kaikki ovat rauhassa. Kukaan ei liiku viiteen sekuntiin. Naps! Mitä kuvassa näkyisi, jos joku löytäisi sen sadan vuoden päästä? Kolme vastausta riittää."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-3",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 3",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 3",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 3: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-147",
+     "spare": true,
+     "together": "Outo sääntö: Kolmen minuutin ajan luokassa on voimassa sääntö: ennen kuin puhuu, taputtaa kerran. Jutelkaa sillä tavalla säästä. Oliko sääntö hyvä? Milloin siitä olisi hyötyä? Kumotkaa se yhteisellä päätöksellä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:community-laws",
+     "type": "G2-615"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "spare": true,
+     "together": "Tarkka siivous: Valitse mielessäsi luokasta yksi asia, joka ei ole paikallaan, mutta älä sano sitä. Oppilaat siivoavat kaksi minuuttia. Osuiko joku siihen? Kerro lopuksi, mikä se oli."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-4",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 4",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 4",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 4: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-232",
+     "spare": true,
+     "together": "Äänestys jaloilla: Kumpi on parempi, uiminen vai hiihto? Jokainen kävelee vasemmalle tai oikealle seinälle. Laskekaa molemmat. Kysy yhdeltä kummaltakin puolelta: ”Miksi?” Sen jälkeen saa vaihtaa puolta, jos mieli muuttui."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:goods-services-near-far",
+     "type": "G1-666"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Vie leluauto turvallisesti autotallin luo",
+     "spare": true,
+     "together": "Numerot hiljaa: Näytä sormilla luku, ja luokka näyttää yhtä paljon mutta eri sormilla. Nopeuta ja hidasta. Kun näytät nyrkin, kaikki laskevat kätensä ja istuvat hetken aivan paikallaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-5",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 5",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 5",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 5: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:syllables-split",
+     "type": "G1-325",
+     "spare": true,
+     "together": "Kaupungin ääniä: Jokainen miettii yhden työn, jota kaupungissa tehdään, ja sen äänen: harja lakaisee, bussi pysähtyy, kello kilahtaa. Kun osoitat, ääni alkaa. Rakentakaa kokonainen aamu. Mikä hiljeni ensimmäisenä?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:who-does-what-in-town",
+     "type": "G2-757"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:many-jobs-one-good",
+     "type": "G1-855"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Mistä päätimme? Kerratkaa tunti kahdella kysymyksellä: Mitä mietimme yhdessä? Missä oltiin eri mieltä? Kirjoita vastaukset lapulle omalle opettajalle. Eri mieltä oleminen kuuluu asiaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-6",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 6",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 6",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 6: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-149",
+     "spare": true,
+     "together": "Aika kulkee: Olemme kellon viisareita. Sekuntiviisari kävelee nopeasti, minuuttiviisari hiipii, tuntiviisari tuskin liikkuu. Vaihda viisaria taputtamalla. Mitä ehtii tapahtua minuutissa? Entä tunnissa? Entä sadassa vuodessa?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:past-present-future",
+     "type": "G2-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "spare": true,
+     "together": "Lähettiläs: Yksi oppilas saattaa viestin luokan perältä eteen sanomatta mitään: hän taputtaa kevyesti seuraavan pulpettia. Viimeinen nostaa käden. Onnistuiko se ilman yhtään ääntä? Kokeilkaa toista reittiä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-7",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 7",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 7",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 7: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-140",
+     "spare": true,
+     "together": "Mitä pojalla oli taskussa? Kerro, että vanhassa kuvassa on poika, jonka tasku pullottaa. Mitä siellä voisi olla? Kerätkää kahdeksan arvausta. Mitkä niistä olivat mahdollisia sata vuotta sitten? Yliviivatkaa mahdottomat yhdessä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:make-a-timeline",
+     "type": "G2-912"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:media-in-my-day",
+     "type": "G1-958"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-296",
+     "spare": true,
+     "together": "Hiljainen viesti: Piirrä sormella ilmaan kirjain. Luokka kirjoittaa samaa ilmaan ja lukee sanan, kun se on valmis: K, I, I, T, O, S. Oppilas kirjoittaa seuraavan lyhyen sanan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-8",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 8",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 8",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 8: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-317",
+     "spare": true,
+     "together": "Kolme esinettä jonossa: Piirrä taululle kynttilä, taskulamppu ja kattovalo. Luokka kertoo järjestyksen vanhimmasta uusimpaan. Tehkää sama: kirje, puhelin, viesti. Oppilaat keksivät kolmannen jonon, ja muut järjestävät sen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:family-relationships",
+     "type": "G2-362"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:festivals-of-the-year",
+     "type": "G1-766"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Kiitos tavaralle: Mikä esine auttoi sinua tänään? Kynä, tuoli, viivoitin? Pane se huolellisesti paikalleen ja kiitä sitä mielessäsi. Kaksi oppilasta kertoo valintansa ja sen, miksi juuri se."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-9",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 9",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. luokka, viikko 9",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 9: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311",
+     "spare": true,
+     "together": "Pyykkipäivä: Näytelkää, miten pyykki pestiin ennen konetta: kannetaan vettä, hangataan, huuhdotaan, väännetään, ripustetaan. Montako työvaihetta tuli? Näyttäkää sitten sama nykyään: nappia painetaan kerran. Mihin säästyneen ajan voi käyttää?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:places-change",
+     "type": "G2-618"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-277",
+     "spare": true,
+     "together": "Luokka valokuvassa: Asettukaa kuvaan, jossa kaikki ovat rauhassa. Kukaan ei liiku viiteen sekuntiin. Naps! Mitä kuvassa näkyisi, jos joku löytäisi sen sadan vuoden päästä? Kolme vastausta riittää."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-10",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 10",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 10",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 10: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-283",
+     "spare": true,
+     "together": "Vanhan ajan tunti: Kaikki seisovat pulpetin vieressä. Sano sana, ja luokka toistaa sen yhteen ääneen: kello, taulu, harmoni, kartta. Sitten vastataan yksi kerrallaan nousemalla seisomaan. Mitä tästä tavasta säilyttäisit, mitä et?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:old-photo-questions",
+     "type": "G2-625"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G1-028"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Vanha kello raksuttaa: Heiluttakaa sormea tik ja tak samaan tahtiin. Kello käy yhä hitaammin, kunnes sen jousi on lopussa. Odottakaa hiljaa, kunnes vedät sen näkymättömällä avaimella uudelleen."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-11",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 11",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 11",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 11: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-226",
+     "spare": true,
+     "together": "Vaihtokauppa: Jokainen piirtää lapulle yhden tavaran. Kolmen minuutin ajan saa kysyä: ”Vaihdatko?” Kumpikin saa sanoa ei. Kuka vaihtoi, kuka piti omansa? Miksi raha tekisi kaupasta helpompaa?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:family-generations",
+     "type": "G1-386"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "spare": true,
+     "together": "Tarkka siivous: Valitse mielessäsi luokasta yksi asia, joka ei ole paikallaan, mutta älä sano sitä. Oppilaat siivoavat kaksi minuuttia. Osuiko joku siihen? Kerro lopuksi, mikä se oli."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-12",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 12",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 12",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 12: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:bar-graphs",
+     "type": "G2-237",
+     "spare": true,
+     "together": "Uutinen menneisyydestä: Lue kuin uutistenlukija: ”Tänään kylään saapui ensimmäinen puhelin.” Mitä ihmiset kysyivät? Oppilaat ovat kyläläisiä, sinä olet toimittaja. Tehkää toinen haastattelu ensimmäisestä polkupyörästä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:saving-goal",
+     "type": "G1-668"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "spare": true,
+     "together": "Numerot hiljaa: Näytä sormilla luku, ja luokka näyttää yhtä paljon mutta eri sormilla. Nopeuta ja hidasta. Kun näytät nyrkin, kaikki laskevat kätensä ja istuvat hetken aivan paikallaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-13",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 13",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 13",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 13: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:shades-of-meaning",
+     "type": "G1-396",
+     "spare": true,
+     "together": "Säännöllinen vai yllätys? Sano tapahtuma: ensilumi, lukujärjestyksen matikka, sateenkaari, välitunti. Jos sen tietää etukäteen, luokka nyökkää. Jos ei, kädet lentävät ylös. Mitkä vuoden asioista palaavat joka vuosi?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:technology-then-now",
+     "type": "G2-830"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:independence-day-finland",
+     "type": "G1-044"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:time-set-hands",
+     "type": "G1-234",
+     "spare": true,
+     "together": "Kiertävä hymy: Aloita kierros hymyilemällä jollekulle. Hän antaa hymyn eteenpäin, ja se kulkee luokan läpi. Saa myös nyökätä tai vilkuttaa. Kun se palaa sinulle, tunti on lopussa."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-14",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 14",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 14",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 14: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373",
+     "spare": true,
+     "together": "Kartta ilman kynää: Kuvitelkaa, että Suomen kartta on piirretty selkäänne. Pää on pohjoinen, varpaat etelä, ja itä on oikean käden puolella. Koskekaa Lappia, koskekaa etelärannikkoa. Kummalta puolelta aurinko nousee? (Oikealta, idästä.) Kokeilkaa viittä paikkaa nopeassa tahdissa."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:money-then-now",
+     "type": "G2-754"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G1-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "spare": true,
+     "together": "Mistä päätimme? Kerratkaa tunti kahdella kysymyksellä: Mitä mietimme yhdessä? Missä oltiin eri mieltä? Kirjoita vastaukset lapulle omalle opettajalle. Eri mieltä oleminen kuuluu asiaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-15",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 15",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 15",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 15: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146",
+     "spare": true,
+     "together": "Hyvät uutiset: Kirjoita taululle otsikko Tänään onnistui. Jokainen miettii koulupäivästä jotakin pientä: löysin kynän, jono kulki nopeasti. Viisi halukasta sanoo omansa. Lukekaa lopuksi uutiset yhteen ääneen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:prices-market",
+     "type": "G1-670"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-130",
+     "spare": true,
+     "together": "Lähettiläs: Yksi oppilas saattaa viestin luokan perältä eteen sanomatta mitään: hän taputtaa kevyesti seuraavan pulpettia. Viimeinen nostaa käden. Onnistuiko se ilman yhtään ääntä? Kokeilkaa toista reittiä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-16",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 16",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 16",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 16: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-147",
+     "spare": true,
+     "together": "Rakennan talon: Kerro rakennuksesta osa kerrallaan: pyöreä torni, kaksi pitkää ikkunaa, leveät portaat. Oppilaat piirtävät sormella pulpettiin. Miltä talo näytti? Oppilas kuvailee seuraavan, ja sinä piirrät taululle."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:community-laws",
+     "type": "G2-615"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:everyone-can",
+     "type": "G1-021"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-352",
+     "spare": true,
+     "together": "Ensi kerralla: Mitä samasta aiheesta voisi tutkia lisää? Pari miettii yhden idean. Kuuntele kolme. Kirjoittakaa paras taululle alkuun: ”Entä jos …” Oma opettaja jatkaa siitä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-17",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 17",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 17",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 17: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330",
+     "spare": true,
+     "together": "Kaava jatkuu: Taputa, napsauta, taputa, napsauta. Luokka jatkaa. Lisää kolmas liike. Oppilas keksii uuden kaavan, joka toistuu. Missä luokassa näkyy kuvio, joka toistuu samalla tavalla? Etsikää neljä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:goods-services-near-far",
+     "type": "G1-666"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-302",
+     "spare": true,
+     "together": "Hiljainen viesti: Piirrä sormella ilmaan kirjain. Luokka kirjoittaa samaa ilmaan ja lukee sanan, kun se on valmis: K, I, I, T, O, S. Oppilas kirjoittaa seuraavan lyhyen sanan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-18",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 18",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 18",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 18: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "spare": true,
+     "together": "Tervehdys monella kielellä: Hei, hello, hola, hallo, ciao. Sanokaa jokainen yhdessä ja vilkuttakaa. Kävelkää sitten pulpettien välissä ja tervehtikää ohikulkijoita sillä, joka jäi mieleen. Uusia saa ehdottaa. Ketään ei pyydetä puhumaan omaa kieltään."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:who-does-what-in-town",
+     "type": "G2-757"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Vie muurahainen turvallisesti keksin luo",
+     "spare": true,
+     "together": "Kiitos tavaralle: Mikä esine auttoi sinua tänään? Kynä, tuoli, viivoitin? Pane se huolellisesti paikalleen ja kiitä sitä mielessäsi. Kaksi oppilasta kertoo valintansa ja sen, miksi juuri se."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-19",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 19",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 19",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 19: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-232",
+     "spare": true,
+     "together": "Kello seis: Katsokaa seinäkelloa. Arvioikaa silmät alhaalla, milloin minuutti on kulunut, ja nostakaa silloin peukku. Kuka osui lähimmäksi? Tuntuiko minuutti pitkältä vai lyhyeltä? Kokeilkaa samaa kävellen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:past-present-future",
+     "type": "G2-911"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:media-in-my-day",
+     "type": "G1-958"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Luokka valokuvassa: Asettukaa kuvaan, jossa kaikki ovat rauhassa. Kukaan ei liiku viiteen sekuntiin. Naps! Mitä kuvassa näkyisi, jos joku löytäisi sen sadan vuoden päästä? Kolme vastausta riittää."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-20",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 20",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 20",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 20: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Kysymyksiä kenkälaatikosta: Osoita jotakin tavallista, vaikka ovea. Kahden minuutin aikana siitä saa vain kysyä, ei vastata: Kuka teki sen? Mitä se on nähnyt? Mikä oli paras kysymys, johon kukaan ei tiedä vastausta?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:good-question",
+     "type": "G2-124"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:make-a-timeline",
+     "type": "G2-912"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "spare": true,
+     "together": "Vanha kello raksuttaa: Heiluttakaa sormea tik ja tak samaan tahtiin. Kello käy yhä hitaammin, kunnes sen jousi on lopussa. Odottakaa hiljaa, kunnes vedät sen näkymättömällä avaimella uudelleen."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-21",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 21",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 21",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 21: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378",
+     "spare": true,
+     "together": "Molempia yhtä aikaa: Voiko olla väsynyt ja iloinen? Pieni ja vahva? Hiljainen ja hauska? Luokka nousee, jos se on mahdollista. Keksikää jokaisesta satuhahmo, joka on juuri sellainen. Löytyikö mahdoton pari?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:family-relationships",
+     "type": "G2-362"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:festivals-of-the-year",
+     "type": "G1-766"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-296",
+     "spare": true,
+     "together": "Tarkka siivous: Valitse mielessäsi luokasta yksi asia, joka ei ole paikallaan, mutta älä sano sitä. Oppilaat siivoavat kaksi minuuttia. Osuiko joku siihen? Kerro lopuksi, mikä se oli."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-22",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 22",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 22",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 22: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-149",
+     "spare": true,
+     "together": "Ystävällisyyden jäljet: Kerro lyhyt tarina: joku nosti pudonneen lapasen aidan päälle. Kuka siitä hyötyi? Tiesikö hän, kuka auttoi? Parit keksivät toisen teon, jota kukaan ei huomaa heti. Kolme paria kertoo."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:good-question",
+     "type": "G2-124"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Kaupunki sammuu: Jokainen on ikkuna, jossa palaa valo. Kosketa pulpettia, ja se ikkuna sammuu: pää laskeutuu käsien päälle. Kun kaupunki on pimeä, odottakaa. Aamu tulee yhdestä taputuksesta."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-23",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 23",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 23",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 23: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Kettu ja kurki: Kettu tarjoaa ruoan matalalta lautaselta, kurki korkeasta ruukusta. Kumpikin jää nälkäiseksi. Näytelkää se kahdella vapaaehtoisella. Miten he voisivat syödä yhdessä? Luokka antaa neuvoja, ja loppu näytellään uudestaan."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:laskiainen-shrovetide",
+     "type": "G1-047"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "2:places-change",
+     "type": "G2-618"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-139",
+     "spare": true,
+     "together": "Numerot hiljaa: Näytä sormilla luku, ja luokka näyttää yhtä paljon mutta eri sormilla. Nopeuta ja hidasta. Kun näytät nyrkin, kaikki laskevat kätensä ja istuvat hetken aivan paikallaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-24",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 24",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 24",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 24: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-375",
+     "spare": true,
+     "together": "Eri mieltä kauniisti: ”Olen eri mieltä, koska …” Sanokaa se yhdessä kolmella äänellä: hiljaa, iloisesti, vakavasti. Väitä sitten: ”Kissa on parempi kuin koira.” Kolme oppilasta vastaa sinulle tuolla alulla. Yksi saa sanoa: ”Olen samaa mieltä.”"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:old-photo-questions",
+     "type": "G2-625"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G1-028"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-316",
+     "spare": true,
+     "together": "Kiertävä hymy: Aloita kierros hymyilemällä jollekulle. Hän antaa hymyn eteenpäin, ja se kulkee luokan läpi. Saa myös nyökätä tai vilkuttaa. Kun se palaa sinulle, tunti on lopussa."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-25",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 25",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 25",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 25: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:share-and-group",
+     "type": "G2-216",
+     "spare": true,
+     "together": "Mitä säilyttäisin? Kuvitelkaa aikakapseli, joka avataan viidenkymmenen vuoden päästä. Mitä siihen pannaan, jotta tulevat koululaiset ymmärtäisivät meidän luokkaamme? Kuusi tavaraa mahtuu. Kerätkää ehdotukset ja valitkaa yhdessä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-line-placement",
+     "type": "G1-277",
+     "spare": true,
+     "together": "Mistä päätimme? Kerratkaa tunti kahdella kysymyksellä: Mitä mietimme yhdessä? Missä oltiin eri mieltä? Kirjoita vastaukset lapulle omalle opettajalle. Eri mieltä oleminen kuuluu asiaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-26",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 26",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 26",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 26: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:fraction-of-a-set",
+     "type": "G2-233",
+     "spare": true,
+     "together": "Kuuntelen loppuun: Toinen parista puhuu puoli minuuttia hyvästä kirjasta, leikistä tai säästä. Kaveri kuuntelee eikä keskeytä. Sitten hän kertoo, mitä kuuli. Vaihtakaa osia. Oliko vaikeampaa puhua vai olla hiljaa?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:saving-goal",
+     "type": "G1-668"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:technology-then-now",
+     "type": "G2-830"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:arrays",
+     "type": "G2-211",
+     "spare": true,
+     "together": "Lähettiläs: Yksi oppilas saattaa viestin luokan perältä eteen sanomatta mitään: hän taputtaa kevyesti seuraavan pulpettia. Viimeinen nostaa käden. Onnistuiko se ilman yhtään ääntä? Kokeilkaa toista reittiä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-27",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 27",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 27",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 27: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-283",
+     "spare": true,
+     "together": "Hinta oikein: Nosta luokan tavara: vihko, pallo, liimapuikko. Paljonko se voisi maksaa uutena? Oppilaat näyttävät eurot sormilla. Mistä oikean hinnan saisi selville? Miksi sama tavara voi maksaa eri kaupoissa eri verran?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:money-then-now",
+     "type": "G2-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-229",
+     "spare": true,
+     "together": "Ensi kerralla: Mitä samasta aiheesta voisi tutkia lisää? Pari miettii yhden idean. Kuuntele kolme. Kirjoittakaa paras taululle alkuun: ”Entä jos …” Oma opettaja jatkaa siitä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-28",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 28",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 28",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 28: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249",
+     "spare": true,
+     "together": "Tavara vai palvelu? Sano asia. Jos sen voi panna kassiin, luokka nostaa kuvitteellisen kassin. Jos joku tekee sen, kaikki kumartavat: parturi, omena, bussimatka, kirja. Kuka keksii asian, jossa on kumpaakin?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:producers-consumers",
+     "type": "G2-835"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G1-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342",
+     "spare": true,
+     "together": "Hiljainen viesti: Piirrä sormella ilmaan kirjain. Luokka kirjoittaa samaa ilmaan ja lukee sanan, kun se on valmis: K, I, I, T, O, S. Oppilas kirjoittaa seuraavan lyhyen sanan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-29",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 29",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 29",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 29: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:question-words",
+     "type": "G1-373",
+     "spare": true,
+     "together": "Myyn sinulle kiven: Keksi mainos aivan tavalliselle kivelle: ”Pysyy paikallaan! Ei tarvitse ruokaa!” Mikä siitä on totta, mikä pelkkää kehua? Parit mainostavat pyyhekumia tai varjoa. Luokka äänestää hauskinta."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:ad-detective",
+     "type": "G2-677"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:hundreds-chart",
+     "type": "G1-129",
+     "spare": true,
+     "together": "Kiitos tavaralle: Mikä esine auttoi sinua tänään? Kynä, tuoli, viivoitin? Pane se huolellisesti paikalleen ja kiitä sitä mielessäsi. Kaksi oppilasta kertoo valintansa ja sen, miksi juuri se."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-30",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 30",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 30",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 30: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-146",
+     "spare": true,
+     "together": "Säästöpurkki: Piirrä taululle purkki. Joka taputuksella sinne tulee yksi euro. Montako taputusta tarvitaan, jotta kymmenen euron pallo onnistuu? Välillä joku ostaa jotakin pientä, ja rahaa lähtee. Kauanko tavoite nyt kestää?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:class-flea-market",
+     "type": "G2-906"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:community-laws",
+     "type": "G2-615"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304",
+     "spare": true,
+     "together": "Luokka valokuvassa: Asettukaa kuvaan, jossa kaikki ovat rauhassa. Kukaan ei liiku viiteen sekuntiin. Naps! Mitä kuvassa näkyisi, jos joku löytäisi sen sadan vuoden päästä? Kolme vastausta riittää."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-31",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 31",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 31",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 31: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:bar-graphs",
+     "type": "G1-147",
+     "spare": true,
+     "together": "Kaupan jono: Kolme on asiakkaita, yksi on myyjä, muut ovat jonossa. Miten jonossa seistään, jotta kaikilla on hyvä olla? Näytelkää ensin huono jono, sitten hyvä. Mitkä kolme asiaa muuttuivat?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:my-free-time-week",
+     "type": "G2-413"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:who-does-what-in-town",
+     "type": "G2-757"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:flat-or-solid",
+     "type": "G2-244",
+     "spare": true,
+     "together": "Vanha kello raksuttaa: Heiluttakaa sormea tik ja tak samaan tahtiin. Kello käy yhä hitaammin, kunnes sen jousi on lopussa. Odottakaa hiljaa, kunnes vedät sen näkymättömällä avaimella uudelleen."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-32",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 32",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 32",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 32: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311",
+     "spare": true,
+     "together": "Matkalaukku: Lähdemme naapurimaahan. Jokainen sanoo yhden tavaran ja kertoo, mihin sitä tarvitaan matkalla. Laivalla, junassa vai autossa? Kulkekaa ilman ääntä jokaisella kulkuneuvolla. Mikä niistä vie meren yli?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:ad-detective",
+     "type": "G2-677"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:majority-decides-vote",
+     "type": "G2-747"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Auta gerbiili mustikan luo",
+     "spare": true,
+     "together": "Tarkka siivous: Valitse mielessäsi luokasta yksi asia, joka ei ole paikallaan, mutta älä sano sitä. Oppilaat siivoavat kaksi minuuttia. Osuiko joku siihen? Kerro lopuksi, mikä se oli."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-33",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 33",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 33",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 33: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:coins",
+     "type": "G1-232",
+     "spare": true,
+     "together": "Kahden kielen peli: Sano sana suomeksi, ja luokka arvaa, mikä näistä on sama asia ruotsiksi: hus, bok, sol. Talo, kirja vai aurinko? Mikä oli helppo, mikä yllätti? Sanokaa sanat vielä yhdessä."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:my-free-time-week",
+     "type": "G2-413"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:valborg-to-midsummer",
+     "type": "G1-026"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:count-on-back-hops",
+     "type": "G1-294",
+     "spare": true,
+     "together": "Kaupunki sammuu: Jokainen on ikkuna, jossa palaa valo. Kosketa pulpettia, ja se ikkuna sammuu: pää laskeutuu käsien päälle. Kun kaupunki on pimeä, odottakaa. Aamu tulee yhdestä taputuksesta."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-34",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-34",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 34",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 34",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 34: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-278",
+     "spare": true,
+     "together": "Naapurit kartalla: Neljä oppilasta on Suomi, Ruotsi, Norja ja Viro. Muut neuvovat, kuka seisoo missäkin, kun taulun seinä on pohjoinen. Onko jonkun välissä meri? Tarkistakaa kartasta, jos luokassa on sellainen."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:make-a-timeline",
+     "type": "G2-912"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:flag-and-national-symbols",
+     "type": "G1-028"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123",
+     "spare": true,
+     "together": "Numerot hiljaa: Näytä sormilla luku, ja luokka näyttää yhtä paljon mutta eri sormilla. Nopeuta ja hidasta. Kun näytät nyrkin, kaikki laskevat kätensä ja istuvat hetken aivan paikallaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-35",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-35",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 35",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 35",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 35: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-263",
+     "spare": true,
+     "together": "Mikä kuuluu maisemaan? Kerro maisemasta: järvi, laituri, mökki, kaislikko, silta. Kun jokin on ihmisen tekemä, luokka taputtaa. Kun se on luonnon tekemä, ollaan hiljaa. Oppilas kertoo seuraavan maiseman."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:family-relationships",
+     "type": "G2-362"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:home-in-the-1960s",
+     "type": "G2-139"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-296",
+     "spare": true,
+     "together": "Kiertävä hymy: Aloita kierros hymyilemällä jollekulle. Hän antaa hymyn eteenpäin, ja se kulkee luokan läpi. Saa myös nyökätä tai vilkuttaa. Kun se palaa sinulle, tunti on lopussa."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-36",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-36",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 36",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 36",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 36: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:time-read",
+     "type": "G1-149",
+     "spare": true,
+     "together": "Lipun värit: Piirrä taululle tyhjä suorakulmio. Mikä lippu siitä tulee? Luokka neuvoo: risti, sen paikka, värit. Tehkää ensin Suomen lippu ja sitten naapurimaan. Mitä samaa Pohjoismaiden lipuissa on?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:class-agreement",
+     "type": "G2-614"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:old-photo-questions",
+     "type": "G2-625"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-225",
+     "spare": true,
+     "together": "Mistä päätimme? Kerratkaa tunti kahdella kysymyksellä: Mitä mietimme yhdessä? Missä oltiin eri mieltä? Kirjoita vastaukset lapulle omalle opettajalle. Eri mieltä oleminen kuuluu asiaan."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-37",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-37",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 37",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 37",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 37: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:measure-length-units",
+     "type": "G1-140",
+     "spare": true,
+     "together": "Aamu toisaalla: Kun meillä on aamu, toisella puolella maapalloa on ilta. Puolet luokasta herää, puolet menee nukkumaan. Vaihtakaa, kun taputat. Mitä kaikki maailman lapset luultavasti tekevät päivän aikana? Kerätkää viisi asiaa."
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:school-hundred-years-ago",
+     "type": "G2-033"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:technology-then-now",
+     "type": "G2-830"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:time-set-hands",
+     "type": "G1-234",
+     "spare": true,
+     "together": "Lähettiläs: Yksi oppilas saattaa viestin luokan perältä eteen sanomatta mitään: hän taputtaa kevyesti seuraavan pulpettia. Viimeinen nostaa käden. Onnistuiko se ilman yhtään ääntä? Kokeilkaa toista reittiä."
+    }
+   ]
+  },
+  {
+   "id": "yht2-viikko-38",
+   "slug": "sijaistunti-yhteiskunta-ja-katsomusaineet-2-luokka-viikko-38",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "social",
+   "title": "Yhteiskunnan ja katsomusaineiden sijaistunti, 2. luokka: kouluviikko 38",
+   "metaTitle": "Yhteiskunnan ja katsomuksen sijaistunti, 2. lk, viikko 38",
+   "metaDescription": "Yhteiskunnan ja katsomuksen sijaistunti 2. luokalle, kouluviikko 38: 45 minuuttia, 2 tehtäväarkkia ja 2 lisäarkkia, vain jo opittua, mukana sijaisen ohjeet.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-373",
+     "spare": true,
+     "together": "Viesti tuleville kakkosille: Mitä kakkosluokalle tulevan on hyvä tietää? Jokainen miettii neuvon. Viisi halukasta sanoo omansa, ja sinä kirjoitat ne isolle paperille. Jättäkää paperi omalle opettajalle. Mikä neuvo naurattaa?"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:money-then-now",
+     "type": "G2-754"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:ordinal-numbers",
+     "type": "G1-316",
+     "spare": true,
+     "together": "Ensi kerralla: Mitä samasta aiheesta voisi tutkia lisää? Pari miettii yhden idean. Kuuntele kolme. Kirjoittakaa paras taululle alkuun: ”Entä jos …” Oma opettaja jatkaa siitä."
     }
    ]
   }

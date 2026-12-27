@@ -1892,5 +1892,460 @@
     }
    }
   ]
+ },
+ "fi3-ymp-turvataidot": {
+  "type": "G3-887",
+  "level": 2,
+  "taskA": "nena",
+  "taskB": "palovamma",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Auta kaveria ja kerro samalla, mitä teet.",
+  "childNote": "Kaveri vain näyttelee. Kukaan ei ole oikeasti loukkaantunut.",
+  "teacherNote": "Kaksi oppilasta kerrallaan, noin kolme minuuttia. Versiossa A pari istuu tuolilla ja pitelee nenäänsä. Varaa nenäliinoja. Versiossa B pari pitelee kättään kylmän hanan vieressä. Hanaa ei tarvitse avata. Kysy lopuksi: ”Entä jos tämä ei auta?” Oppilas, joka ei halua koskea tai tulla kosketetuksi, näyttää saman nuken tai oman kätensä avulla.",
+  "ui": {
+   "observeLine": "Osa {part}: pieni ensiapu. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: pieni ensiapu",
+   "tpObsPart": "Pieni ensiapu",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas auttaa paria, joka esittää loukkaantunutta. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "teko",
+    "name": "Tekee oikean avun",
+    "kind": "content",
+    "label": "Apu",
+    "notYet": {
+     "shows": "Teko ei auta, tai siitä on haittaa.",
+     "example": "A: ”Pää taakse!” B: palovammaan ollaan panemassa voita."
+    },
+    "nearly": {
+     "shows": "Teko on oikea, mutta siitä puuttuu tärkeä kohta.",
+     "example": "A: pää on edessä, mutta nenää ei purista kukaan. B: käsi käy veden alla kaksi sekuntia."
+    },
+    "secure": {
+     "shows": "Oppilas tekee kaiken tarvittavan.",
+     "example": "A: ”Istu ja nojaa eteen. Purista tästä viisitoista minuuttia.” B: ”Pidetään viileän veden alla kauan, ainakin kymmenen minuuttia.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Ensiapu: haava, nenäverenvuoto ja palovamma”: tehkää liikkeet yhdessä, yksi vamma kerrallaan.",
+     "nearly": "Oppitunti 1: oppilas ottaa aikaa ja huomaa, kuinka pitkiä viisitoista ja kymmenen minuuttia ovat.",
+     "secure": "Oppilas opettaa saman avun toiselle parille."
+    }
+   },
+   {
+    "id": "aikuinen",
+    "name": "Hakee aikuisen ja tietää, milloin soitetaan 112",
+    "kind": "content",
+    "label": "Aikuinen",
+    "notYet": {
+     "shows": "Oppilas aikoo hoitaa asian yksin.",
+     "example": "”Ei kerrota, se menee ohi.”"
+    },
+    "nearly": {
+     "shows": "Oppilas hakisi aikuisen, kun siitä kysytään.",
+     "example": "”No, voi sen opettajalle sanoa.”"
+    },
+    "secure": {
+     "shows": "Oppilas pyytää aikuisen heti ja osaa sanoa, milloin tarvitaan 112.",
+     "example": "”Joku hakee opettajan. Jos hän ei herää, soitan 112.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1: sovitaan luokassa, kuka hakee aikuisen ja kuka jää viereen.",
+     "nearly": "Oppitunti 2, ”Myrkytys: en koske, kysyn aikuiselta, soitan”: lajitelkaa tilanteita: aikuinen vai 112?",
+     "secure": "Oppilas harjoittelee hätäpuhelun vaiheet leikkipuhelimella."
+    }
+   },
+   {
+    "id": "puhe",
+    "name": "Puhuu rauhallisesti autettavalle",
+    "kind": "conventions",
+    "label": "Puhe",
+    "notYet": {
+     "shows": "Oppilas ei puhu parille lainkaan.",
+     "example": "Hän työntää nenäliinan ja kääntyy pois."
+    },
+    "nearly": {
+     "shows": "Oppilas antaa ohjeen muttei kerro, mitä tapahtuu.",
+     "example": "”Istu.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, mitä tekee, ja rauhoittaa.",
+     "example": "”Minä olen tässä. Panen nyt veden päälle.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1: anna alku ”Minä autan sinua. Nyt …”.",
+     "nearly": "Oppitunti 1: pari kertoo, mikä lause tuntui hyvältä.",
+     "secure": "Oppilas keksii, mitä sanoisi pienelle lapselle."
+    }
+   }
+  ]
+ },
+ "fi3-ymp-voimat": {
+  "type": "G3-219",
+  "level": 2,
+  "taskA": "korkeus",
+  "taskB": "pinta",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Tee koe parin kanssa. Kerro, mitä muutat ja mikä pysyy samana.",
+  "childNote": "Väärä arvaus ei haittaa. Tärkeää on, että koe on reilu.",
+  "teacherNote": "Parille annetaan leluauto, lauta, kirjoja ja mittanauha. Versiossa B varaa myös pyyhe tai matto. Yhdelle parille riittää kymmenen minuuttia, muut tekevät arkkia. Kysy ennen koetta: ”Mitä muutat? Mikä pysyy samana?” Oppilas, joka ei pysty kyykkimään lattialla, tekee kokeen pöydällä.",
+  "ui": {
+   "observeLine": "Osa {part}: oma koe rampilla. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: oma koe rampilla",
+   "tpObsPart": "Oma koe rampilla",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: pari suunnittelee kokeen, tekee sen ja kertoo tuloksen. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "reilu",
+    "name": "Muuttaa vain yhtä asiaa",
+    "kind": "content",
+    "label": "Reilu koe",
+    "notYet": {
+     "shows": "Oppilas muuttaa montaa asiaa yhtä aikaa.",
+     "example": "Toisella kerralla vaihtuvat sekä auto että rampin korkeus."
+    },
+    "nearly": {
+     "shows": "Oppilas muuttaa yhtä asiaa mutta työntää autoa välillä.",
+     "example": "”Tämä vain vähän lähti.”"
+    },
+    "secure": {
+     "shows": "Oppilas muuttaa yhtä asiaa ja sanoo, mikä pysyy samana.",
+     "example": "”Sama auto, sama viiva, ei työnnetä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5, ”Ramppi: mikä rullaa pisimmälle?”: tehkää lista, johon tulee ”muuttuu” ja ”pysyy samana”.",
+     "nearly": "Oppitunti 5: merkitkää lähtöviiva teipillä ja päästäkää auto irti työntämättä.",
+     "secure": "Oppilas keksii kolmannen asian, jonka vaikutusta voi tutkia."
+    }
+   },
+   {
+    "id": "mittaus",
+    "name": "Mittaa ja kirjaa",
+    "kind": "content",
+    "label": "Mittaus",
+    "notYet": {
+     "shows": "Tulosta ei mitata.",
+     "example": "”Se meni tosi pitkälle.”"
+    },
+    "nearly": {
+     "shows": "Oppilas mittaa, mutta mittauskohta vaihtuu tai tulos jää kirjaamatta.",
+     "example": "Ensin mitataan rampin alusta, sitten lopusta."
+    },
+    "secure": {
+     "shows": "Oppilas mittaa joka kerralla samasta kohdasta ja kirjaa tuloksen.",
+     "example": "”120 senttiä. Kirjoita se ylös, mitataan toisen kerran.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5: näytä, mistä kohdasta mittaus alkaa, ja mitatkaa kerran yhdessä.",
+     "nearly": "Oppitunti 5: tehkää taulukko valmiiksi ennen koetta.",
+     "secure": "Oppilas toistaa kokeen kolme kertaa ja vertaa tuloksia."
+    }
+   },
+   {
+    "id": "paatelma",
+    "name": "Kertoo, mitä tulos näyttää",
+    "kind": "conventions",
+    "label": "Päätelmä",
+    "notYet": {
+     "shows": "Päätelmä ei liity mittauksiin.",
+     "example": "”Punainen on nopein, koska se on hieno.”"
+    },
+    "nearly": {
+     "shows": "Oppilas sanoo tuloksen mutta ei sitä, mikä sen aiheutti.",
+     "example": "”Toisella kerralla meni pidemmälle.”"
+    },
+    "secure": {
+     "shows": "Oppilas yhdistää sen, mitä muutti, ja sen, mitä tapahtui.",
+     "example": "”Kun ramppi oli korkeampi, auto rullasi 40 senttiä pidemmälle.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5: lue tulos ääneen ja kysy ”Mikä oli eri tavalla?”",
+     "nearly": "Oppitunti 5: anna alku ”Kun …, niin …”.",
+     "secure": "Oppilas ennustaa, mitä tapahtuu, jos ramppia nostetaan vielä."
+    }
+   }
+  ]
+ },
+ "fi3-ymp-pyora": {
+  "type": "G3-029",
+  "level": 2,
+  "taskA": "rasti1",
+  "taskB": "rasti2",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Suuntaa kartta ja etsi rasti. Kerro, miten tiedät, minne mennä.",
+  "childNote": "Ei ole kiire. Karttaa saa katsoa niin usein kuin haluaa.",
+  "teacherNote": "Ota pihan kartta ja kaksi rastia, versiossa A rasti koulun edessä ja versiossa B koulun takana. Pysy itse niin, että näet oppilaan koko matkan. Kaksi oppilasta kerrallaan, lähdöt kahden minuutin välein. Valitse rasteille paikat, joihin pääsee myös pyörätuolilla ja joiden lähellä ei ajeta autolla.",
+  "ui": {
+   "observeLine": "Osa {part}: suunnistus pihalla. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: suunnistus pihalla",
+   "tpObsPart": "Suunnistus pihalla",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas suuntaa kartan ja löytää sillä rastin. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "suuntaa",
+    "name": "Suuntaa kartan",
+    "kind": "content",
+    "label": "Kartan suunta",
+    "notYet": {
+     "shows": "Oppilas pitää karttaa miten päin tahansa.",
+     "example": "Koulu on kartalla edessä mutta oikeasti selän takana."
+    },
+    "nearly": {
+     "shows": "Oppilas kääntää kartan alussa mutta ei enää, kun hän kääntyy itse.",
+     "example": "Ensimmäisen kulman jälkeen kartta on väärin päin."
+    },
+    "secure": {
+     "shows": "Oppilas pitää kartan samassa asennossa kuin piha koko matkan.",
+     "example": "”Koulu on tuolla, siis käännän kartan näin.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 4, ”Suunnistus koulun pihalla: suuntaan kartan”: seisokaa paikallanne ja etsikää kartalta koulu.",
+     "nearly": "Oppitunti 4: pysähtykää joka kulmassa ja kääntäkää kartta.",
+     "secure": "Oppilas suuntaa kartan kompassilla."
+    }
+   },
+   {
+    "id": "merkit",
+    "name": "Käyttää kartan merkkejä",
+    "kind": "content",
+    "label": "Merkit",
+    "notYet": {
+     "shows": "Oppilas etsii rastia katsomatta karttaa.",
+     "example": "Hän seuraa toista oppilasta."
+    },
+    "nearly": {
+     "shows": "Oppilas tuntee osan merkeistä.",
+     "example": "”Tämä on varmaan jokin puu?”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo, minkä merkin luota rasti löytyy.",
+     "example": "”Rasti on aidan päässä, ison kiven vieressä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 4: käykää katsomassa kolmea merkkiä oikeasti pihalla.",
+     "nearly": "Oppitunti 4: oppilas osoittaa kartalta, missä hän nyt seisoo.",
+     "secure": "Oppilas piirtää karttaan uuden rastin toiselle."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo reittinsä",
+    "kind": "conventions",
+    "label": "Reitti",
+    "notYet": {
+     "shows": "Oppilas ei osaa sanoa, mistä hän kulki.",
+     "example": "”Menin vain.”"
+    },
+    "nearly": {
+     "shows": "Oppilas kertoo osan reitistä.",
+     "example": "”Tuosta talon ohi.”"
+    },
+    "secure": {
+     "shows": "Oppilas kertoo reitin paikkojen ja suuntien avulla.",
+     "example": "”Kuljin aidan vieressä kulmaan ja käännyin vasemmalle.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 4: kulkekaa reitti vierekkäin ja sanokaa paikat ääneen.",
+     "nearly": "Oppitunti 4: harjoitelkaa sanoja oikea, vasen, edessä ja takana.",
+     "secure": "Oppilas selittää toiselle reitin, jota tämä ei ole nähnyt."
+    }
+   }
+  ]
+ },
+ "fi3-kat-pohdimme": {
+  "type": "G3-099",
+  "level": 2,
+  "taskA": "auttaminen",
+  "taskB": "reiluus",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Kerro, mitä ajattelet ja miksi. Kuuntele ja jatka siitä, mitä toinen sanoi.",
+  "childNote": "Yhtä oikeaa vastausta ei ole. Mieltään saa muuttaa.",
+  "teacherNote": "Kuusi oppilasta istuu piirissä kymmenen minuuttia, muut kirjoittavat ajatuksiaan. Lue kysymys ja odota rauhassa. Arvioit perustelemista ja kuuntelemista, et koskaan sitä, mitä mieltä oppilas on tai mihin hän uskoo tai ei usko. Sitä, katsooko oppilas puhujaan, ei arvioida. Hän voi vastata myös kirjoittamalla, kuvakortilla tai toisella kielellä. Jos oppilas ei halua puhua ryhmässä, juttele hänen kanssaan myöhemmin kahden.",
+  "ui": {
+   "observeLine": "Osa {part}: keskustelupiiri. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: keskustelupiiri",
+   "tpObsPart": "Keskustelupiiri",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas kertoo ajatuksensa, perustelee sen ja jatkaa siitä, mitä toinen sanoi. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "ajatus",
+    "name": "Sanoo oman ajatuksensa",
+    "kind": "content",
+    "label": "Ajatus",
+    "notYet": {
+     "shows": "Oppilas toistaa edellisen puhujan tai jättää vuoron väliin.",
+     "example": "”Sama kuin Noalla.”"
+    },
+    "nearly": {
+     "shows": "Oppilas sanoo mielipiteensä.",
+     "example": "”Kyllä pitää auttaa.”"
+    },
+    "secure": {
+     "shows": "Oppilas sanoo mielipiteensä ja antaa esimerkin.",
+     "example": "”Pitää, mutta ei niin, että itse joutuu vaaraan. Heikoille jäille ei mennä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6, ”Humanismi: katsomus ilman jumalaa”: oppilas kirjoittaa ajatuksensa ensin lapulle.",
+     "nearly": "Oppitunti 6: kysy ”Milloin näin on käynyt?”",
+     "secure": "Oppilas keksii tilanteen, jossa vastaus olisi toinen."
+    }
+   },
+   {
+    "id": "perustelee",
+    "name": "Perustelee",
+    "kind": "content",
+    "label": "Perustelu",
+    "notYet": {
+     "shows": "Perustelua ei tule, vaikka kysyt.",
+     "example": "”Se nyt vain on niin.”"
+    },
+    "nearly": {
+     "shows": "Perustelu tulee, kun kysyt ”Miksi?”",
+     "example": "”Ei ole reilua.” Kysymyksen jälkeen: ”Pieni ei jaksa syödä yhtä paljon.”"
+    },
+    "secure": {
+     "shows": "Oppilas perustelee kysymättä.",
+     "example": "”Minusta ei ole, koska joku tarvitsee enemmän kuin toinen.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Väite ja perustelu: mikä vakuuttaa?”: anna alku ”Minusta …, koska …”.",
+     "nearly": "Oppitunti 1: etsikää samalle väitteelle toinen perustelu.",
+     "secure": "Oppilas perustelee myös sen kannan, josta on itse eri mieltä."
+    }
+   },
+   {
+    "id": "jatkaa",
+    "name": "Kuuntelee ja jatkaa toisen ajatusta",
+    "kind": "conventions",
+    "label": "Kuunteleminen",
+    "notYet": {
+     "shows": "Oppilas puhuu toisten päälle.",
+     "example": "Hän aloittaa ennen kuin toinen on lopettanut."
+    },
+    "nearly": {
+     "shows": "Oppilas odottaa vuoroaan mutta ei liitä puhettaan muiden puheeseen.",
+     "example": "”Minun asiani oli se, että …”"
+    },
+    "secure": {
+     "shows": "Oppilas sanoo ensin, mitä kuuli, ja jatkaa siitä.",
+     "example": "”Sinä sanoit, että kaikille saman verran. Minä lisäisin, että …”"
+    },
+    "next": {
+     "notYet": "Oppitunti 6: puhuja pitää kiveä kädessään, muut odottavat.",
+     "nearly": "Oppitunti 6: toistetaan edellisen ajatus ennen omaa.",
+     "secure": "Oppilas kokoaa lopuksi, mistä piiri oli samaa ja mistä eri mieltä."
+    }
+   }
+  ]
+ },
+ "fi3-yht-oikeudet": {
+  "type": "G3-610",
+  "level": 2,
+  "taskA": "keinu",
+  "taskB": "kyna",
+  "lines": 0,
+  "grade": "3",
+  "observe": true,
+  "instruction": "Auta kahta sopimaan. Kuuntele molempia.",
+  "childNote": "Sovittelija ei ole tuomari. Riitelijät keksivät ratkaisun itse.",
+  "teacherNote": "Kolme oppilasta kerrallaan, noin viisi minuuttia. Kaksi esittää riitaa roolikortin mukaan, kolmas sovittelee. Käytä vain leikkiriitoja, ei luokan omia. Versiossa A riidellään keinusta, versiossa B rikki menneestä kynästä. Taulukolla arvioidaan vain sovittelijaa. Pidä sovittelun vaiheet näkyvissä taululla.",
+  "ui": {
+   "observeLine": "Osa {part}: riidan sovittelu. Opettaja katsoo ja kuuntelee ja käyttää opettajan sivujen arviointitaulukkoa ({n} kohtaa, 0–2 pistettä kustakin).",
+   "obsScoreTitle": "Näin arvioit: riidan sovittelu",
+   "tpObsPart": "Riidan sovittelu",
+   "tpObsGridKey": "Näitä katsot ja kuuntelet, 0–2 pistettä kustakin: {list}.",
+   "tpObsLead": "Tässä osassa ei ympyröidä mitään: oppilas auttaa kahta näyttelevää oppilasta sopimaan. Anna 0, 1 tai 2 pistettä jokaisesta kohdasta: valitse taso, joka on lähimpänä sitä, mitä näet ja kuulet. Arvioi versiot A ja B samalla tavalla.",
+   "tpHow3Observe": "Arvioi viimeinen osa sillä aikaa, kun oppilas tekee sitä, näiden sivujen arviointitaulukolla: 0, 1 tai 2 pistettä jokaisesta kohdasta."
+  },
+  "points": [
+   {
+    "id": "molemmat",
+    "name": "Kuuntelee molempia",
+    "kind": "content",
+    "label": "Kuunteleminen",
+    "notYet": {
+     "shows": "Oppilas kuuntelee vain toista tai päättää heti.",
+     "example": "”Sinä aloitit, pyydä anteeksi.”"
+    },
+    "nearly": {
+     "shows": "Oppilas antaa puheenvuoron molemmille, mutta toinen jää lyhyeksi.",
+     "example": "”No niin, ja sitten sinä, nopeasti.”"
+    },
+    "secure": {
+     "shows": "Molemmat saavat kertoa keskeyttämättä, ja sovittelija toistaa, mitä kuuli.",
+     "example": "”Sinä siis odotit vuoroasi, ja sinä et tiennyt siitä.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5, ”Taas sovussa: riidan sovittelu”: puhuja pitää korttia kädessään, toinen odottaa.",
+     "nearly": "Oppitunti 5: harjoitelkaa lausetta ”Kuulin, että …”",
+     "secure": "Oppilas toistaa myös sen, mitä riitelijä toivoo."
+    }
+   },
+   {
+    "id": "ratkaisu",
+    "name": "Kysyy ratkaisua riitelijöiltä",
+    "kind": "content",
+    "label": "Ratkaisu",
+    "notYet": {
+     "shows": "Oppilas määrää ratkaisun.",
+     "example": "”Kumpikaan ei saa keinua.”"
+    },
+    "nearly": {
+     "shows": "Oppilas ehdottaa itse ja kysyy, käykö se.",
+     "example": "”Vuorotellaan. Käykö?”"
+    },
+    "secure": {
+     "shows": "Oppilas kysyy molemmilta ehdotuksia ja varmistaa, että ratkaisu sopii kummallekin.",
+     "example": "”Miten te haluaisitte tämän menevän? Sopiiko se sinullekin?”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5: riitelijät keksivät kolme ratkaisua, sovittelija on hiljaa.",
+     "nearly": "Oppitunti 5: vaihda kysymys ”Käykö?” kysymykseen ”Mitä te ehdotatte?”",
+     "secure": "Oppilas sopii, milloin katsotaan, toimiko ratkaisu."
+    }
+   },
+   {
+    "id": "puhetapa",
+    "name": "Puhuu puolueettomasti",
+    "kind": "conventions",
+    "label": "Puhetapa",
+    "notYet": {
+     "shows": "Oppilas syyttää tai pilkkaa.",
+     "example": "”Sinä olet aina tuollainen.”"
+    },
+    "nearly": {
+     "shows": "Oppilas puhuu asiallisesti mutta asettuu toisen puolelle.",
+     "example": "”Hän on kyllä vähän oikeassa.”"
+    },
+    "secure": {
+     "shows": "Oppilas puhuu molemmille samalla tavalla ja puhuu teosta, ei ihmisestä.",
+     "example": "”Kynä meni rikki. Mitä nyt tehdään?”"
+    },
+    "next": {
+     "notYet": "Oppitunti 5: muuttakaa syyttävä lause minä-lauseeksi.",
+     "nearly": "Oppitunti 5: vaihtakaa rooleja ja kertokaa, miltä puhe kuulosti.",
+     "secure": "Oppilas auttaa pienempiä sopimaan aikuisen kanssa."
+    }
+   }
+  ]
  }
 }

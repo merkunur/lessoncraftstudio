@@ -4386,6 +4386,584 @@
      "reason": "Commands come back only in spring; the clock is needed every day."
     }
    ]
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "kartoitus-ymparistooppi-3-luokka",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fi3-ymp-metsa",
+     "lesson": "3:right-to-roam",
+     "n": 1,
+     "title": "Jokaisenoikeudet: mitä saan ja mitä en saa tehdä?",
+     "type": "G3-083",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-elaimet",
+     "lesson": "3:migration-hibernation-dormancy",
+     "n": 5,
+     "title": "Muuttaa, nukkuu vai valvoo: kolme tapaa selvitä talvesta",
+     "type": "G3-924",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-aineet",
+     "lesson": "3:water-cycle",
+     "n": 3,
+     "title": "Veden kiertokulku",
+     "type": "G3-385",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-energia",
+     "lesson": "3:extinguish",
+     "n": 2,
+     "title": "Miten tuli sammutetaan? Kansi, vesi vai sammutuspeite",
+     "type": "G3-424",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-voimat",
+     "lesson": "3:what-magnets-pull",
+     "n": 1,
+     "title": "Mihin magneetti tarttuu?",
+     "type": "G3-585",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-saa",
+     "lesson": "3:climates-of-the-world",
+     "n": 3,
+     "title": "Lämmin, kylmä, kuiva, sateinen: ilmasto maailmalla",
+     "type": "G3-865",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-suomi",
+     "lesson": "3:dutch-provinces",
+     "n": 3,
+     "title": "Suomen 19 maakuntaa",
+     "type": "G3-071",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-kestava",
+     "lesson": "3:food-waste",
+     "n": 2,
+     "title": "Parasta ennen: haistan, katson, maistan",
+     "type": "G3-868",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-pyora",
+     "lesson": "3:cycling-signs-and-rules",
+     "n": 2,
+     "title": "Pyöräilijän merkit ja säännöt",
+     "type": "G3-214",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-vedet",
+     "lesson": "3:emergency-at-the-water",
+     "n": 8,
+     "title": "Pelasta turvallisesti: ojenna pitkä apu",
+     "type": "G3-031",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi3-ymp-keho",
+     "lesson": "3:skeleton-muscles",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-turvataidot",
+     "lesson": "3:signs-of-poisoning",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-avaruus",
+     "lesson": "3:planets",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-tekniikka",
+     "lesson": "3:how-a-device-works",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kartoitus-ymparistooppi-3-luokka",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fi3-ymp-metsa",
+     "lesson": "3:forest-food-web",
+     "n": 5,
+     "title": "Metsän ravintoverkko",
+     "type": "G3-713",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-elaimet",
+     "lesson": "3:five-large-predators",
+     "n": 1,
+     "title": "Suomen suurpedot: karhu, susi, ilves ja ahma",
+     "type": "G3-021",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-keho",
+     "lesson": "3:skeleton-muscles",
+     "n": 1,
+     "title": "Luuranko ja lihakset",
+     "type": "G3-215",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-turvataidot",
+     "lesson": "3:signs-of-poisoning",
+     "n": 2,
+     "title": "Myrkytys: en koske, kysyn aikuiselta, soitan",
+     "type": "G3-953",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-avaruus",
+     "lesson": "3:models-sun-earth-moon",
+     "n": 2,
+     "title": "Mikä kiertää mitä? Aurinko, Maa ja Kuu mallina",
+     "type": "G3-916",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-aineet",
+     "lesson": "3:changes-of-state",
+     "n": 2,
+     "title": "Vesi vaihtaa olomuotoa",
+     "type": "G3-719",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 68.5,
+    "of": 137,
+    "units": [
+     {
+      "unit": "fi3-ymp-metsa",
+      "lastDay": 11
+     },
+     {
+      "unit": "fi3-ymp-elaimet",
+      "lastDay": 21
+     },
+     {
+      "unit": "fi3-ymp-keho",
+      "lastDay": 32
+     },
+     {
+      "unit": "fi3-ymp-turvataidot",
+      "lastDay": 42
+     },
+     {
+      "unit": "fi3-ymp-avaruus",
+      "lastDay": 50
+     },
+     {
+      "unit": "fi3-ymp-aineet",
+      "lastDay": 60
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kartoitus-ymparistooppi-3-luokka",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lesson": "2:habitats-adaptations#sopiva-kotiinsa-elainten-sopeutuminen",
+     "n": 5,
+     "title": "Sopiva kotiinsa: eläinten sopeutuminen",
+     "type": "G2-380",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lesson": "2:fire-useful-dangerous",
+     "n": 3,
+     "title": "Tuli: hyödyllinen ja vaarallinen",
+     "type": "G2-684",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-vesi-ja-ilma",
+     "lesson": "2:air-takes-space",
+     "n": 6,
+     "title": "Ilma ei ole tyhjää",
+     "type": "G2-682",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-rakentaminen",
+     "lesson": "2:pushes-change-shape-motion",
+     "n": 1,
+     "title": "Työnnän, vedän, törmään: miten liike muuttuu?",
+     "type": "G2-858",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-kevat",
+     "lesson": "2:life-cycles",
+     "n": 3,
+     "title": "Perhonen ja sammakko: miksi eläimeksi se kasvaa?",
+     "type": "G2-365",
+     "rank": null,
+     "ruled": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-kartta",
+     "lesson": "2:landform-model",
+     "n": 3,
+     "title": "Teemme maiseman hiekkalaatikkoon",
+     "type": "G2-588",
+     "rank": null,
+     "ruled": "Not asked in January or May of 2. luokka; new questions made for August."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fi2-ymp-kestava",
+     "lesson": "2:materials",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ymp-kevat",
+     "lesson": "2:plants-light-water",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ymp-kartta",
+     "lesson": "2:cardinal-directions",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ymp-kesa",
+     "lesson": "2:safe-near-water",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:organs-in-my-body",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lesson": "2:thoughts-feelings-i-message",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lesson": "2:day-and-night",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-ruoka",
+     "lesson": "2:where-it-comes-from",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-3-luokka",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:ice-melts-first-people-north",
+     "n": 2,
+     "title": "Jää sulaa ja ensimmäiset ihmiset saapuvat",
+     "type": "G3-231",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:make-an-agreement",
+     "n": 8,
+     "title": "Sopimus: kirjoitamme sen yhdessä",
+     "type": "G3-193",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:who-helps-in-society",
+     "n": 5,
+     "title": "Kuka auttaa missäkin?",
+     "type": "G3-238",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-kat-suomessa",
+     "lesson": "3:three-religions-together",
+     "n": 2,
+     "title": "Juutalaisuus, kristinusko ja islam: mitä yhteistä?",
+     "type": "G3-191",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-kat-suomessa",
+     "lesson": "3:festivals-religions",
+     "n": 5,
+     "title": "Joulu, id ja hanukka",
+     "type": "G3-710",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-oikeudet",
+     "lesson": "3:childrens-rights",
+     "n": 1,
+     "title": "Lapsen oikeuksien sopimus",
+     "type": "G3-708",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-kotiseutu",
+     "lesson": "3:then-and-now",
+     "n": 3,
+     "title": "Elämää sata vuotta sitten ja nyt",
+     "type": "G3-626",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-media-ja-raha",
+     "lesson": "3:check-sources",
+     "n": 2,
+     "title": "Voiko tähän luottaa? Tarkistan lähteen",
+     "type": "G3-468",
+     "rank": null,
+     "placed": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-media-ja-raha",
+     "lesson": "3:budget",
+     "n": 5,
+     "title": "Viikkoraha, säästäminen ja pieni budjetti",
+     "type": "G3-894",
+     "rank": null,
+     "ruled": "A second part of a long unit: another lesson of the year that 4. luokka builds on."
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-3-luokka",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:primary-secondary",
+     "n": 1,
+     "title": "Lähteet: esineitä, jälkiä ja kertomuksia",
+     "type": "G3-735",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:timeline-thousands-of-years",
+     "n": 5,
+     "title": "Aikajana: satoja ja tuhansia vuosia",
+     "type": "G3-232",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:claim-and-reason",
+     "n": 1,
+     "title": "Väite ja perustelu: mikä vakuuttaa?",
+     "type": "G3-192",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:freedom-of-opinion",
+     "n": 7,
+     "title": "Mielipiteen vapaus: kaikkea ei silti saa sanoa",
+     "type": "G3-039",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:finland-becomes-independent",
+     "n": 1,
+     "title": "Suomen tie itsenäiseksi: 1809, 1906 ja 1917",
+     "type": "G3-189",
+     "rank": null,
+     "placed": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:riksdag-government-king",
+     "n": 3,
+     "title": "Eduskunta, hallitus ja tasavallan presidentti",
+     "type": "G3-037",
+     "rank": null,
+     "ruled": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "taughtBy": {
+    "half": 34.5,
+    "of": 69,
+    "units": [
+     {
+      "unit": "fi3-yht-esihistoria",
+      "lastDay": 10
+     },
+     {
+      "unit": "fi3-kat-pohdimme",
+      "lastDay": 21
+     },
+     {
+      "unit": "fi3-yht-suomi",
+      "lastDay": 31
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:ice-melts-first-people-north",
+     "reason": "The second part of this unit is another lesson of it."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:civic-virtues",
+     "reason": "The second part of this unit is another lesson of it."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:mayor-and-council",
+     "reason": "The second part of this unit is another lesson of it."
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kartoitus-yhteiskunta-ja-katsomusaineet-3-luokka",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lesson": "2:who-does-what-in-town",
+     "n": 6,
+     "title": "Kylätalkoot: kuka tekee mitäkin?",
+     "type": "G2-757",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lesson": "2:school-hundred-years-ago",
+     "n": 7,
+     "title": "Kansakoulu sata vuotta sitten",
+     "type": "G2-033",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lesson": "2:winter-traditions",
+     "n": 1,
+     "title": "Valoa pimeään: syksyn ja talven juhlia",
+     "type": "G2-620",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lesson": "2:pocket-money",
+     "n": 1,
+     "title": "Viikkoraha: riittävätkö rahat?",
+     "type": "G2-676",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lesson": "2:continents",
+     "n": 5,
+     "title": "Maanosat: kirjoita nimet",
+     "type": "G2-370",
+     "rank": null,
+     "placed": "Not asked in January or May of 2. luokka; new questions made for August."
+    }
+   ],
+   "from": "end-of-2",
+   "ruledOut": [
+    {
+     "unit": "fi2-kat-pohdimme",
+     "lesson": "2:good-question",
+     "reason": "What a child thinks about big questions is not scored in August."
+    }
+   ]
   }
  ],
  "rulings": {
@@ -6102,6 +6680,389 @@
      "unit": "fi2-yht-suomi-ja-maailma",
      "lesson": "2:nordic-neighbours",
      "reason": "A second part of a long unit: another lesson of the year that 3. luokka builds on."
+    }
+   ]
+  },
+  "year-3-science-beginning": {
+   "place": [
+    {
+     "unit": "fi2-ymp-metsa",
+     "lessons": [
+      "2:habitats-adaptations#sopiva-kotiinsa-elainten-sopeutuminen"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-turvallisuus",
+     "lessons": [
+      "2:fire-useful-dangerous"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-vesi-ja-ilma",
+     "lessons": [
+      "2:air-takes-space"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-rakentaminen",
+     "lessons": [
+      "2:pushes-change-shape-motion"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-ymp-keho",
+     "lesson": "2:organs-in-my-body",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-tunnetaidot",
+     "lesson": "2:thoughts-feelings-i-message",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-taivas",
+     "lesson": "2:day-and-night",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    },
+    {
+     "unit": "fi2-ymp-ruoka",
+     "lesson": "2:where-it-comes-from",
+     "reason": "August stays short: six parts, the units 3. luokka builds on in the autumn and spring."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-ymp-kevat",
+     "lesson": "2:life-cycles",
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-ymp-kartta",
+     "lesson": "2:landform-model",
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    }
+   ]
+  },
+  "year-3-social-beginning": {
+   "place": [
+    {
+     "unit": "fi2-yht-paatamme",
+     "lessons": [
+      "2:who-does-what-in-town"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-vanha-aika",
+     "lessons": [
+      "2:school-hundred-years-ago"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-kat-juhlat-ja-paikat",
+     "lessons": [
+      "2:winter-traditions"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-raha",
+     "lessons": [
+      "2:pocket-money"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    },
+    {
+     "unit": "fi2-yht-suomi-ja-maailma",
+     "lessons": [
+      "2:continents"
+     ],
+     "reason": "Not asked in January or May of 2. luokka; new questions made for August."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi2-kat-pohdimme",
+     "lesson": "2:good-question",
+     "reason": "What a child thinks about big questions is not scored in August."
+    }
+   ],
+   "add": []
+  },
+  "year-3-science-middle": {
+   "place": [
+    {
+     "unit": "fi3-ymp-metsa",
+     "lessons": [
+      "3:forest-food-web"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-elaimet",
+     "lessons": [
+      "3:five-large-predators"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-keho",
+     "lessons": [
+      "3:skeleton-muscles"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-turvataidot",
+     "lessons": [
+      "3:signs-of-poisoning"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-avaruus",
+     "lessons": [
+      "3:models-sun-earth-moon"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-ymp-aineet",
+     "lessons": [
+      "3:changes-of-state"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "drop": [],
+   "add": []
+  },
+  "year-3-science-end": {
+   "place": [
+    {
+     "unit": "fi3-ymp-metsa",
+     "lessons": [
+      "3:right-to-roam"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-elaimet",
+     "lessons": [
+      "3:migration-hibernation-dormancy"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-aineet",
+     "lessons": [
+      "3:water-cycle"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-energia",
+     "lessons": [
+      "3:extinguish"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-voimat",
+     "lessons": [
+      "3:what-magnets-pull"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-saa",
+     "lessons": [
+      "3:climates-of-the-world"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-suomi",
+     "lessons": [
+      "3:dutch-provinces"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-kestava",
+     "lessons": [
+      "3:food-waste"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-pyora",
+     "lessons": [
+      "3:cycling-signs-and-rules"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-ymp-vedet",
+     "lessons": [
+      "3:emergency-at-the-water"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi3-ymp-keho",
+     "lesson": "3:skeleton-muscles",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-turvataidot",
+     "lesson": "3:signs-of-poisoning",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-avaruus",
+     "lesson": "3:planets",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    },
+    {
+     "unit": "fi3-ymp-tekniikka",
+     "lesson": "3:how-a-device-works",
+     "reason": "Asked in January or practised in the unit check; May stays at ten parts."
+    }
+   ],
+   "add": []
+  },
+  "year-3-social-middle": {
+   "place": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lessons": [
+      "3:primary-secondary"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lessons": [
+      "3:claim-and-reason"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lessons": [
+      "3:finland-becomes-independent"
+     ],
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ],
+   "drop": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:ice-melts-first-people-north",
+     "reason": "The second part of this unit is another lesson of it."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:civic-virtues",
+     "reason": "The second part of this unit is another lesson of it."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:mayor-and-council",
+     "reason": "The second part of this unit is another lesson of it."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lesson": "3:timeline-thousands-of-years",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lesson": "3:freedom-of-opinion",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lesson": "3:riksdag-government-king",
+     "reason": "Asked in the unit check; January asks it once more with other questions."
+    }
+   ]
+  },
+  "year-3-social-end": {
+   "place": [
+    {
+     "unit": "fi3-yht-esihistoria",
+     "lessons": [
+      "3:ice-melts-first-people-north"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-kat-pohdimme",
+     "lessons": [
+      "3:make-an-agreement"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-suomi",
+     "lessons": [
+      "3:who-helps-in-society"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-kat-suomessa",
+     "lessons": [
+      "3:three-religions-together"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-oikeudet",
+     "lessons": [
+      "3:childrens-rights"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-kotiseutu",
+     "lessons": [
+      "3:then-and-now"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-media-ja-raha",
+     "lessons": [
+      "3:check-sources"
+     ],
+     "reason": "What a class of 4. luokka builds on."
+    }
+   ],
+   "drop": [],
+   "add": [
+    {
+     "unit": "fi3-kat-suomessa",
+     "lesson": "3:festivals-religions",
+     "reason": "A second part of a long unit: another lesson of the year that 4. luokka builds on."
+    },
+    {
+     "unit": "fi3-yht-media-ja-raha",
+     "lesson": "3:budget",
+     "reason": "A second part of a long unit: another lesson of the year that 4. luokka builds on."
     }
    ]
   }

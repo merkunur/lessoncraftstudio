@@ -14185,6 +14185,1602 @@
     }
    ],
    "weeks": 7
+  },
+  {
+   "id": "fi3-ymp-metsa",
+   "slug": "jokaisenoikeudet-ja-metsa-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Jokaisenoikeudet ja metsä",
+   "metaTitle": "Ympäristöoppi 3. luokka: Metsä ja jokaisenoikeudet",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat oppivat jokaisenoikeudet, tekevät kasvion ja tutkivat metsän ravintoverkkoa ja puun matkaa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:right-to-roam",
+     "types": [
+      "G3-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:tick-check",
+     "types": [
+      "G3-872"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:herbarium",
+     "types": [
+      "G3-048"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:identify-meadow-plants",
+     "types": [
+      "G3-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-harvest",
+     "types": [
+      "G3-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:uses-of-the-forest",
+     "types": [
+      "G3-049"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-elaimet",
+   "slug": "suomen-elaimia-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Suomen eläimiä",
+   "metaTitle": "Ympäristöoppi 3. luokka: Suomen eläimiä | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Suurpedot, saimaannorppa, merikotkan paluu, talvehtiminen ja eläinten hyvinvointi tutkimustehtävinä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:five-large-predators",
+     "types": [
+      "G3-021"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:saimaa-ringed-seal",
+     "types": [
+      "G3-050"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:species-that-came-back",
+     "types": [
+      "G3-022"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:animal-welfare",
+     "types": [
+      "G3-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-keho",
+   "slug": "ihmisen-keho-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Ihmisen keho ja hyvinvointi",
+   "metaTitle": "Ympäristöoppi 3. luokka: Ihmisen keho | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Luut ja lihakset, sydän, keuhkot, ruoan matka, uni, tunteet ja uuden elämän alku tutkimustehtävinä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:skeleton-muscles",
+     "types": [
+      "G3-215"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:lungs-and-breathing",
+     "types": [
+      "G3-023"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:way-of-the-food",
+     "types": [
+      "G3-217"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:parts-of-wellness",
+     "types": [
+      "G3-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:big-feelings",
+     "types": [
+      "G3-609"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-turvataidot",
+   "slug": "turvataidot-ja-ensiapu-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Turvataidot ja ensiapu",
+   "metaTitle": "Ympäristöoppi 3. luokka: Turvataidot ja ensiapu",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Ensiapu, omat rajat, hyvä ja paha salaisuus, kaverin painostus, kiusaaminen ja turvallinen netti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:signs-of-poisoning",
+     "types": [
+      "G3-953"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-avaruus",
+   "slug": "avaruus-ja-vuodenajat-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Avaruus ja vuodenajat",
+   "metaTitle": "Ympäristöoppi 3. luokka: Avaruus ja planeetat",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat järjestävät planeetat, mallintavat Maan ja Kuun liikkeet ja selvittävät, miksi vuodenajat vaihtuvat.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:models-sun-earth-moon",
+     "types": [
+      "G3-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:why-the-seasons-change",
+     "types": [
+      "G3-082"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:people-in-space-timeline",
+     "types": [
+      "G3-220"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compass-and-sun",
+     "types": [
+      "G3-432"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ymp-aineet",
+   "slug": "aineet-ja-veden-kierto-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Aineet, seokset ja veden kierto",
+   "metaTitle": "Ympäristöoppi 3. luokka: Olomuodot ja veden kierto",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Kiinteä, neste ja kaasu, veden kiertokulku, seosten erottelu ja oma tutkimus ohjeineen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:states-of-matter-changes",
+     "types": [
+      "G3-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mixing-substances",
+     "types": [
+      "G3-024"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:separate-a-mixture",
+     "types": [
+      "G3-025"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-energia",
+   "slug": "energia-ja-sahko-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Tuli, sähkö ja energia",
+   "metaTitle": "Ympäristöoppi 3. luokka: Sähkö, energia ja palaminen",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mitä tuli tarvitsee, milloin lamppu syttyy, mistä Suomen sähkö tulee ja miten käytän laitteita turvallisesti.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:fire-triangle",
+     "types": [
+      "G3-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:extinguish",
+     "types": [
+      "G3-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:energy-chains",
+     "types": [
+      "G3-089"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-voimat",
+   "slug": "voima-magneetit-ja-rakenteet-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Voima, magneetit ja rakenteet",
+   "metaTitle": "Ympäristöoppi 3. luokka: Voimat ja magneetit",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat tutkivat magneetteja, kitkaa ja painovoimaa ja rakentavat sillan paperista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:what-magnets-pull",
+     "types": [
+      "G3-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:friction",
+     "types": [
+      "G3-583"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:gravity-falling-balls",
+     "types": [
+      "G3-218"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:fair-test-ramp",
+     "types": [
+      "G3-219"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:balance-devices",
+     "types": [
+      "G3-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:paper-profiles",
+     "types": [
+      "G3-421"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-tekniikka",
+   "slug": "laitteet-ja-ohjelmointi-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Laitteet, jotka toimivat ohjeilla",
+   "metaTitle": "Ympäristöoppi 3. luokka: Teknologia ja ohjelmointi",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mitä ohjelma ohjaa, miten pullonpalautusautomaatti toimii ja miten suunnitellaan parempi koulureppu.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:how-a-device-works",
+     "types": [
+      "G3-428"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:controlled-by-a-program",
+     "types": [
+      "G3-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:input-processing-output",
+     "types": [
+      "G3-209"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:improve-the-school-bag",
+     "types": [
+      "G3-027"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ymp-saa",
+   "slug": "saa-ja-kalliopera-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Sää, ilmasto ja kallioperä",
+   "metaTitle": "Ympäristöoppi 3. luokka: Sää ja kallioperä",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat mittaavat säätä, lukevat ennustetta, vertaavat ilmastoja ja tutkivat kiviä ja maata.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:weather-data",
+     "types": [
+      "G3-864"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:weather-forecast-online",
+     "types": [
+      "G3-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:climates-of-the-world",
+     "types": [
+      "G3-865"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:finnish-rocks",
+     "types": [
+      "G3-164"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ymp-suomi",
+   "slug": "suomen-kartta-ja-maakunnat-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Suomi ja maailma kartalla",
+   "metaTitle": "Ympäristöoppi 3. luokka: Suomen kartta ja maakunnat",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mittakaava, 19 maakuntaa, kaupungit, järvet ja joet, Euroopan maat ja maanosat ja valtameret.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dutch-capitals-and-waters",
+     "types": [
+      "G3-072"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:landscapes-and-animals",
+     "types": [
+      "G2-029"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:where-people-live-sweden",
+     "types": [
+      "G3-240"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:neighbours-and-europe",
+     "types": [
+      "G3-073"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-kestava",
+   "slug": "kestava-arki-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Kestävä arki ja yhteinen projekti",
+   "metaTitle": "Ympäristöoppi 3. luokka: Kestävä kehitys | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat mittaavat ruokahävikkiä, vertaavat ostoksia ja kulkutapoja ja toteuttavat luokan ympäristöprojektin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:food-waste",
+     "types": [
+      "G3-868"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:compare-transport",
+     "types": [
+      "G3-430"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:climate-is-changing",
+     "types": [
+      "G3-166"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ymp-pyora",
+   "slug": "pyoraily-ja-retki-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Pyörällä ja retkellä",
+   "metaTitle": "Ympäristöoppi 3. luokka: Pyöräily ja suunnistus",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Turvallinen pyörä, liikennesäännöt, kuolleet kulmat, suunnistuskartta ja luokan oma retkisuunnitelma.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:cycling-signs-and-rules",
+     "types": [
+      "G3-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:orienteering-schoolyard",
+     "types": [
+      "G3-029"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:plan-an-outing",
+     "types": [
+      "G3-030"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ymp-vedet",
+   "slug": "jarvi-ja-itameri-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "science",
+   "title": "Järvi, Itämeri ja kasvit",
+   "metaTitle": "Ympäristöoppi 3. luokka: Järvi ja Itämeri | Jaksosuunnitelma",
+   "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Elämää järvessä ja Itämeressä, haavintaa rannassa, kukan osat, pavun kasvu ja vesiturvallisuus.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:life-in-a-lake",
+     "types": [
+      "G3-224"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:animals-in-water",
+     "types": [
+      "G3-412"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:life-by-the-sea",
+     "types": [
+      "G3-225"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:baltic-sea-care",
+     "types": [
+      "G3-165"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:pond-dipping-field-sheet",
+     "types": [
+      "G3-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:flower-parts",
+     "types": [
+      "G3-392"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:graph-a-growing-plant",
+     "types": [
+      "G3-127"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:emergency-at-the-water",
+     "types": [
+      "G3-031"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-yht-esihistoria",
+   "slug": "kivikausi-ja-muinaisuus-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Kivikausi lähellä kotia",
+   "metaTitle": "Kivikausi Suomessa 3. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Kivikausi 3. luokalla: {L} oppituntia {W} viikoksi. Jään sulaminen, ensimmäiset asukkaat, kalliomaalaukset, vanhat uskomukset ja museo tutkimustehtävinä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ice-melts-first-people-north",
+     "types": [
+      "G3-231"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:finnish-rock-paintings",
+     "types": [
+      "G3-188"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:timeline-thousands-of-years",
+     "types": [
+      "G3-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:norse-and-greek-gods",
+     "types": [
+      "G3-236"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fi3-kat-pohdimme",
+   "slug": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+   "metaTitle": "Katsomusaineet 3. luokka: pohdimme yhdessä",
+   "metaDescription": "Uskonto ja elämänkatsomustieto 3. luokka: {L} yhteistä oppituntia {W} viikoksi. Oppilaat arvioivat väitteitä, punnitsevat pulmia ja tekevät sopimuksen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:claim-and-reason",
+     "types": [
+      "G3-192"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:civic-virtues",
+     "types": [
+      "G3-612"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dilemma-cards",
+     "types": [
+      "G3-044"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:good-samaritan",
+     "types": [
+      "G3-043"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:humanism",
+     "types": [
+      "G3-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:freedom-of-opinion",
+     "types": [
+      "G3-039"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:make-an-agreement",
+     "types": [
+      "G3-193"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fi3-yht-suomi",
+   "slug": "itsenainen-suomi-ja-kunta-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Itsenäinen Suomi ja yhteiset päätökset",
+   "metaTitle": "Suomen itsenäisyys ja päätöksenteko 3. luokka",
+   "metaDescription": "Kunta, eduskunta ja presidentti 3. luokalla: {L} oppituntia {W} viikoksi. Miten Suomi itsenäistyi, kuka päättää mistäkin ja mitä verorahoilla tehdään.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:finland-becomes-independent",
+     "types": [
+      "G3-189"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:riksdag-government-king",
+     "types": [
+      "G3-037"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:taxes-pay-together",
+     "types": [
+      "G3-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:nonprofits-civic-groups",
+     "types": [
+      "G3-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fi3-kat-suomessa",
+   "slug": "uskonnot-ja-katsomukset-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Uskontojen juuret ja juhlat Suomessa",
+   "metaTitle": "Uskonnot ja katsomukset 3. luokka: Suomi | Jaksosuunnitelma",
+   "metaDescription": "Uskonnot ja katsomukset 3. luokalla: {L} oppituntia {W} viikoksi. Mikael Agricola, juutalaisuus, kristinusko ja islam, juhlia, taidetta ja oma tutkimus.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:mikael-agricola",
+     "types": [
+      "G3-190"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:three-religions-together",
+     "types": [
+      "G3-191"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:muhammad-and-the-quran",
+     "types": [
+      "G2-031"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:words-of-religions",
+     "types": [
+      "G3-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:birth-and-name",
+     "types": [
+      "G3-095"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:siddhartha-four-sights",
+     "types": [
+      "G3-098"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:art-in-religions",
+     "types": [
+      "G3-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
+   "id": "fi3-yht-oikeudet",
+   "slug": "lapsen-oikeudet-ja-yhteiselo-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Lapsen oikeudet ja reilu yhteiselo",
+   "metaTitle": "Lapsen oikeudet ja ihmisoikeudet 3. luokka",
+   "metaDescription": "Lapsen oikeudet 3. luokalla: {L} oppituntia {W} viikoksi. Lapsen oikeuksien sopimus, ihmisoikeudet, ihmisarvo, riidan sovittelu ja se, miksi muutetaan.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:human-rights-why",
+     "types": [
+      "G3-036"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:human-dignity",
+     "types": [
+      "G3-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:being-left-out",
+     "types": [
+      "G3-091"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fi3-yht-kotiseutu",
+   "slug": "kotiseudun-historia-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Kotiseudun tarina",
+   "metaTitle": "Kotiseutu 3. luokka: kotiseudun historia | Jaksosuunnitelma",
+   "metaDescription": "Kotiseudun historia 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan omasta paikkakunnasta ja tutkivat rakennuksia, esineitä ja pyykkipäivää.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "types": [
+      "G3-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fi3-yht-media-ja-raha",
+   "slug": "media-uutiset-ja-raha-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Uutiset, lähteet ja oma budjetti",
+   "metaTitle": "Mediataidot ja raha 3. luokka: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Mediataidot ja raha 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat kirjoittavat uutisen, tarkistavat lähteen, tutkivat muokattuja kuvia ja tekevät budjetin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:news-five-questions",
+     "types": [
+      "G3-241"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:beauty-ideals",
+     "types": [
+      "G3-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:kind-words-online",
+     "id": "3:kind-words-online#ryhmaviesti",
+     "types": [
+      "G3-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g3816-4",
+      "tunnetaidot-g3816-5",
+      "tunnetaidot-g3816-3",
+      "tunnetaidot-helppo-g3816-8",
+      "tunnetaidot-vaikea-g3816-13"
+     ],
+     "avoid": [
+      "tunnetaidot-g3816",
+      "tunnetaidot-g3816-2",
+      "tunnetaidot-helppo-g3816-6",
+      "tunnetaidot-vaikea-g3816-11"
+     ]
+    },
+    {
+     "point": "3:budget",
+     "types": [
+      "G3-894"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
   }
  ],
  "plans": [
@@ -14534,6 +16130,49 @@
     "fi2-kat-pohdimme",
     "fi2-yht-raha",
     "fi2-yht-suomi-ja-maailma"
+   ]
+  },
+  {
+   "id": "plan-3-science",
+   "slug": "vuosisuunnitelma-ymparistooppi-3-luokka",
+   "grade": "3",
+   "subject": "science",
+   "title": "Ympäristöoppi, 3. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Ympäristöopin vuosisuunnitelma, 3. luokka",
+   "metaDescription": "Ympäristöopin vuosisuunnitelma 3. luokalle: {units} jaksoa metsästä Itämereen, kehosta sähköön ja Suomen karttaan, noin {weeks} kouluviikkoa, oppitunnit ja arkit.",
+   "units": [
+    "fi3-ymp-metsa",
+    "fi3-ymp-elaimet",
+    "fi3-ymp-keho",
+    "fi3-ymp-turvataidot",
+    "fi3-ymp-avaruus",
+    "fi3-ymp-aineet",
+    "fi3-ymp-energia",
+    "fi3-ymp-voimat",
+    "fi3-ymp-tekniikka",
+    "fi3-ymp-saa",
+    "fi3-ymp-suomi",
+    "fi3-ymp-kestava",
+    "fi3-ymp-pyora",
+    "fi3-ymp-vedet"
+   ]
+  },
+  {
+   "id": "plan-3-social",
+   "slug": "vuosisuunnitelma-yhteiskunta-ja-katsomusaineet-3-luokka",
+   "grade": "3",
+   "subject": "social",
+   "title": "Yhteiskunta, historia ja katsomusaineet, 3. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Katsomusaineet ja yhteiskunta, 3. luokka: vuosi",
+   "metaDescription": "Vuosisuunnitelma 3. luokalle: {units} jaksoa kivikaudesta itsenäiseen Suomeen, katsomuksista kotiseutuun, mediaan ja rahaan, noin {weeks} kouluviikkoa.",
+   "units": [
+    "fi3-yht-esihistoria",
+    "fi3-kat-pohdimme",
+    "fi3-yht-suomi",
+    "fi3-kat-suomessa",
+    "fi3-yht-oikeudet",
+    "fi3-yht-kotiseutu",
+    "fi3-yht-media-ja-raha"
    ]
   }
  ],

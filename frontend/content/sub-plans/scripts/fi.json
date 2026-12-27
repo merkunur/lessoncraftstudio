@@ -3730,6 +3730,821 @@
      "stuck": "Oppilas lukee paikan nimen ja etsii kartalta vain sen merkin. Vasta sitten hän katsoo, mikä numero on vieressä."
     }
    }
+  },
+  "2:sweden-nordic-map": {
+   "byType": {
+    "G2-749": {
+     "say": "”Suomen muodon tunnistaa kaukaakin. Mitä kaikkea kartalta voi lukea, kun sitä katsoo rauhassa?”",
+     "first": "Piirtäkää Suomen reunaviiva ilmaan sormella: pohjoisessa käsivarsi, alhaalla etelärannikko. Missä päin te nyt olette? Oppilaat näyttävät kohdan ilmakartastaan ja vertaavat sitä sitten arkin karttaan.",
+     "stuck": "Oppilas etsii kartalta ensin pohjoisen. Sen jälkeen ilmansuunnat voi lukea paperin reunoilta."
+    }
+   }
+  },
+  "2:natural-cultural-landscape": {
+   "byType": {
+    "G2-753": {
+     "say": "”Joki on luonnon tekemä, silta ihmisen. Useimmissa paikoissa on kumpaakin.”",
+     "first": "Katsokaa ikkunasta ulos ja sanokaa vuorotellen jotakin, mitä näkyy. Yksi puoli luokkaa kerää luonnon tekemiä asioita, toinen ihmisen tekemiä. Entä nurmikko? Sen voi perustella kummallekin puolelle.",
+     "stuck": "”Olisiko tämä tässä, jos täällä ei olisi koskaan asunut ketään?”"
+    }
+   }
+  },
+  "2:continents": {
+   "byType": {
+    "G2-370": {
+     "say": "”Maapallolla on seitsemän isoa maa-aluetta, joilla on oma nimi. Kuinka monta te muistatte?”",
+     "first": "Laskekaa kuorossa sormilla: Eurooppa, Aasia, Afrikka, Pohjois-Amerikka, Etelä-Amerikka, Australia ja Etelämanner. Sano nimet toisella kerralla ilman yhtä. Kuka huomaa, mikä jäi pois?",
+     "stuck": "Oppilas aloittaa maanosasta, jonka muodon hän tuntee, ja merkitsee sen. Jäljelle jääviä on helpompi verrata."
+    }
+   }
+  },
+  "2:nordic-neighbours": {
+   "byType": {
+    "G2-028": {
+     "say": "”Pohjoismaita on viisi, ja Suomi on yksi niistä. Naapureiden kanssa meillä on paljon yhteistä.”",
+     "first": "Kerro vihje: ”Tässä maassa on tulivuoria ja geysirejä.” Kuka tunnistaa Islannin? Oppilaat keksivät parin kanssa samanlaisen vihjeen toisesta Pohjoismaasta, ja kaksi paria esittää omansa.",
+     "stuck": "Lipuissa on sama kuvio mutta eri värit. Oppilas sanoo värit ääneen, ensin pohjan ja sitten ristin."
+    }
+   }
+  },
+  "3:primary-secondary": {
+   "byType": {
+    "G3-735": {
+     "say": "”Kukaan elossa oleva ei ole nähnyt kivikautta. Silti siitä tiedetään paljon. Mistä?”",
+     "first": "Nosta esiin roskakorin päällimmäinen paperi. Mitä tutkija voisi päätellä teistä sadan vuoden päästä pelkän roskakorin perusteella? Mitä se ei kertoisi? Tällainen jälki on lähde, ja arkilla niitä on muitakin.",
+     "stuck": "Voiko lähteeseen koskea, lukeeko sitä vai kuunteleeko sitä? Vastaus kertoo, mihin ryhmään se kuuluu."
+    }
+   }
+  },
+  "3:ice-melts-first-people-north": {
+   "byType": {
+    "G3-231": {
+     "say": "”Tässä kohdassa, missä nyt istumme, oli kerran jäätä monta kertaa korkeammalle kuin kerrostalo.”",
+     "first": "Nouse seisomaan ja kerro sekaisin: ihminen seuraa hirveä, jää sulaa, hirvi tulee, ruoho kasvaa. Luokka tekee jokaisesta liikkeen. Voisiko ihminen tulla ensin? Miksi ei? Tapahtumien järjestys tarvitaan arkillakin.",
+     "stuck": "Oppilas etsii tapahtuman, jota ilman seuraava ei olisi voinut alkaa."
+    }
+   }
+  },
+  "3:stone-age": {
+   "byType": {
+    "G3-734": {
+     "say": "”Kivikaudella ei ollut kauppoja eikä metallia. Kaikki piti löytää metsästä, rannalta tai omin käsin.”",
+     "first": "Mitä tästä luokasta jäisi, jos otettaisiin pois metalli, muovi ja sähkö? Kävelkää katseella huoneen läpi. Kun lista on lyhyt, kysy, millä kivikauden lapsi olisi leikannut tai kalastanut.",
+     "stuck": "Kuvittele vuodenaika: onko järvi jäässä, onko marjoja? Siitä näkee, mitä silloin kannatti tehdä."
+    }
+   }
+  },
+  "3:finnish-rock-paintings": {
+   "byType": {
+    "G3-188": {
+     "say": "”Joku on maalannut punaisella kallioon tuhansia vuosia sitten. Emme tiedä, mitä hän ajatteli, mutta näemme, mitä hän maalasi.”",
+     "first": "Piirrä taululle tikku-ukko, jonka toinen polvi on koukussa. ”Mitä näette?” Ihmisen. ”Mitä arvelette?” Ehkä hän hyppää, ehkä potkaisee. Kirjoita kaksi saraketta: näen ja arvelen. Sama ero kulkee läpi arkin.",
+     "stuck": "Voivatko kaikki luokassa olla tästä samaa mieltä? Silloin se nähdään. Muuten se arvellaan."
+    }
+   }
+  },
+  "3:timeline-thousands-of-years": {
+   "byType": {
+    "G3-232": {
+     "say": "”Kivikausi kesti Suomessa tuhansia vuosia. Siihen verrattuna sata vuotta on silmänräpäys.”",
+     "first": "Luokan etuseinä on aikajana. Ovella on kivikauden alku, ikkunan luona tämä päivä. Missä kohdassa olisivat linnat? Entä puhelin? Oppilaat osoittavat, ja sinä merkitset kohdat taululle. Tarkat vuodet ovat arkilla.",
+     "stuck": "Ennen ajanlaskun alkua suurempi luku on vanhempi. Kirjoita tämä oppilaan paperin reunaan."
+    }
+   }
+  },
+  "3:museum-and-archive": {
+   "byType": {
+    "G3-417": {
+     "say": "”Museo säilyttää tavaroita, arkisto papereita. Molemmat pitävät huolta siitä, ettei mennyt unohdu.”",
+     "first": "Pidä kädessäsi tavallista kynää ja esittele se niin kuin se olisi 200 vuotta vanha aarre. Mitä sen viereen kirjoitettaisiin? Mikä se on, mihin sitä käytettiin, mistä se löytyi? Luokka täydentää esittelyä.",
+     "stuck": "Onko asia esine vai kirjoitus? Jos se on kirjoitus, onko se jonkun virallinen paperi? Näillä pääsee alkuun."
+    }
+   }
+  },
+  "3:claim-and-reason": {
+   "byType": {
+    "G3-192": {
+     "say": "”Väitteen voi heittää kuka tahansa. Taitavampi osaa kertoa myös, miksi.”",
+     "first": "Väitä vakavalla naamalla: ”Välitunnin pitäisi alkaa jo nyt, koska minä sanon niin.” Onko se hyvä syy? Luokka korjaa perustelun. Tehkää sama toisella aiheella, joka ei koske ketään erikseen, vaikkapa: kumpi on parempi vuodenaika, kesä vai talvi?",
+     "stuck": "Lisää väitteen perään sana ”koska”. Jos lause tuntuu sen jälkeen tyhjältä, perustelu on heikko."
+    }
+   }
+  },
+  "3:civic-virtues": {
+   "byType": {
+    "G3-612": {
+     "say": "”Rehellisyys, rohkeus ja oikeudenmukaisuus ovat hyveitä. Niitä voi harjoitella niin kuin pianonsoittoa.”",
+     "first": "Kerro lyhyesti lapsesta, joka jakoi viimeisen keksin tasan, ja toisesta, joka uskalsi sanoa ”minä rikoin sen”. Mikä sana kuvaa kumpaakin? Kerätkää taululle neljä hyvettä. Kenenkään ei tarvitse kertoa omista teoistaan.",
+     "stuck": "Mitä tekijä olisi voinut tehdä helpommin? Hyve on siinä, mikä oli vaikeaa."
+    }
+   }
+  },
+  "3:see-a-question-differently": {
+   "byType": {
+    "G3-789": {
+     "say": "”Sama tilanne voi näyttää kahdesta ihmisestä aivan erilaiselta, eikä kumpikaan valehtele.”",
+     "first": "Kirjoita paperille iso 6, pane se pöydälle ja pyydä kaksi oppilasta sen vastakkaisille puolille. Toinen näkee yhdeksikön. Kumpi on oikeassa? Kerro sitten kahdesta lapsesta, joista toinen haluaa ikkunan auki ja toinen kiinni. Miksi kumpikin ajattelee niin?",
+     "stuck": "Oppilas sanoo ensin: ”Jos olisin hän, haluaisin…” Vasta sen jälkeen hän kirjoittaa."
+    }
+   }
+  },
+  "3:make-an-agreement": {
+   "byType": {
+    "G3-193": {
+     "say": "”Kun kaksi ihmistä kirjoittaa sopimuksen, kumpikin tietää, mitä on luvattu.”",
+     "first": "Tee luokan kanssa pieni sopimus tästä tunnista. Kuka sopii? Mitä luvataan? Mihin asti se on voimassa? Kirjoita se taululle, ja kaikki allekirjoittavat ilmaan. Samat osat löytyvät arkin sopimuksista.",
+     "stuck": "Oppilas lukee sopimuksen ja kysyy: kuka, mitä, milloin? Se kysymys, johon ei tule vastausta, paljastaa puuttuvan osan."
+    }
+   }
+  },
+  "3:finland-becomes-independent": {
+   "byType": {
+    "G3-189": {
+     "say": "”Suomi ei ole aina ollut oma maansa. Kolme vuosilukua auttaa muistamaan, miten siihen päästiin.”",
+     "first": "Kirjoita taululle 1809, 1906 ja 1917. Kaikki lukevat ne ääneen kuin salaisen koodin. Kerro, että yhtenä vuonna Suomi sai uuden hallitsijan, yhtenä naiset saivat äänioikeuden ja yhtenä syntyi itsenäinen Suomi. Missä järjestyksessä ne tapahtuivat?",
+     "stuck": "Vuosien väli lasketaan pienemmästä suurempaan. Oppilas voi hypätä ensin seuraavaan täyteen kymmeneen."
+    }
+   }
+  },
+  "3:mayor-and-council": {
+   "byType": {
+    "G3-415": {
+     "say": "”Kuka päättää, saako lähipuisto uuden keinun? Ei opettaja eikä presidentti vaan kunta.”",
+     "first": "Leikitään kuntaa: rahaa on yhteen asiaan, joko pyöräparkkiin tai uuteen kiipeilytelineeseen. Kaksi oppilasta puhuu kummankin puolesta, luokka äänestää. Näin päätöksiä valmistellaan oikeastikin. Tutustukaa sen jälkeen arkkiin itse.",
+     "stuck": "Koskeeko asia koko paikkakuntaa vai yhden kodin väkeä? Koko paikkakunnan asiat kuuluvat useimmiten kunnalle."
+    }
+   }
+  },
+  "3:riksdag-government-king": {
+   "byType": {
+    "G3-037": {
+     "say": "”Eduskunta, hallitus ja presidentti: kolmella on eri työ, mutta kaikkia tarvitaan.”",
+     "first": "Jaa luokan etuosaan kolme tuolia ja kolme lappua. Sano tehtävä, esimerkiksi ”päättää valtion rahoista”. Kuka istuu oikealle tuolille? Kun kolme tehtävää on jaettu, tuolit tyhjenevät ja työ jatkuu paikoilla. Puolueista ei tarvitse puhua.",
+     "stuck": "Oppilas muistaa yhden sanan kustakin: eduskunta säätää, hallitus valmistelee, presidentti vahvistaa."
+    }
+   }
+  },
+  "3:ways-to-decide": {
+   "byType": {
+    "G3-709": {
+     "say": "”Äänestyksessä jokaisella on yksi ääni, eikä kenenkään tarvitse kertoa, mitä äänesti.”",
+     "first": "Äänestäkää silmät kiinni: kumpi peli viimeisillä minuuteilla, sana-arvoitus vai piirrosarvaus? Laske kädet ja kirjoita ne tukkimiehen viivoina. Onko voittajalla yli puolet äänistä? Miten sen laskee? Toteuttakaa tulos tunnin lopussa.",
+     "stuck": "Ensin lasketaan kaikki äänet yhteen. Puolet siitä on raja, jonka yli enemmistön pitää päästä."
+    }
+   }
+  },
+  "3:taxes-pay-together": {
+   "byType": {
+    "G3-038": {
+     "say": "”Kukaan ei jaksa ostaa omaa siltaa tai omaa kirjastoa. Siksi ne maksetaan yhdessä.”",
+     "first": "Kymmenen oppilasta antaa kynän yhteiseen kasaan. Kasa on kylän rahaa. Mitä sillä hankitaan: valot tielle, koulun katto vai jäätelökone? Kun kynät loppuvat, joudutaan valitsemaan. Palauttakaa kynät ja siirtykää arkille.",
+     "stuck": "Hyötyykö asiasta moni vai vain yksi? Laskuissa kirjoitetaan tulot ylös ja menot niiden alle."
+    }
+   }
+  },
+  "3:nonprofits-civic-groups": {
+   "byType": {
+    "G3-898": {
+     "say": "”Kun joukko ihmisiä innostuu samasta asiasta, he voivat perustaa yhdistyksen. Suomessa niitä on yli satatuhatta.”",
+     "first": "Mikä yhdistys tästä luokasta syntyisi? Kerätkää ehdotuksia: sammakoiden suojelijat, pulkkamäen ystävät. Valitkaa yksi ja keksikää sille nimi ja ensimmäinen teko. Miten päätetään, kuka johtaa sitä?",
+     "stuck": "Oppilas täydentää suullisesti virkkeen: ”Me haluamme, että…” Siitä tulee yhdistyksen tarkoitus."
+    }
+   }
+  },
+  "3:local-history-timeline": {
+   "byType": {
+    "G3-416": {
+     "say": "”Jokaisella paikkakunnalla on tarina. Joskus siellä rakennettiin koulu, joskus juna tuli ensimmäisen kerran.”",
+     "first": "Piirrä taululle pitkä viiva ja merkitse loppuun tämä vuosi. Minä vuonna te aloititte koulun? Se on jo historiaa! Merkitkää se janalle. Muut tapahtumat ja vuodet löytyvät arkilta.",
+     "stuck": "Vuosien erotus lasketaan niin, että suurempi luku kirjoitetaan ylös."
+    }
+   }
+  },
+  "3:what-our-place-remembers": {
+   "byType": {
+    "G3-201": {
+     "say": "”Patsaat, laatat ja kadunnimet ovat kuin muistilappuja menneiltä ihmisiltä.”",
+     "first": "Keksikää nimi luokan käytävälle niin, että se kertoo jotakin tästä päivästä. Mitä sadan vuoden päästä joku päättelisi siitä? Todelliset nimet ja laatat toimivat samalla tavalla, ja niitä tutkitaan nyt.",
+     "stuck": "Oppilas jakaa kadunnimen osiin. Mitä sana ennen katua, tietä tai kujaa tarkoittaa?"
+    }
+   }
+  },
+  "3:then-and-now": {
+   "byType": {
+    "G3-626": {
+     "say": "”Sata vuotta sitten lapsi heräsi, söi ja meni kouluun niin kuin tekin. Silti lähes kaikki ympärillä oli toisin.”",
+     "first": "Esitä aamua sadan vuoden takaa: herää hämärään huoneeseen, pese kasvot kylmällä vedellä, pue paksut sukat ja solmi huivi. Oppilaat arvaavat liikkeet. Mikä niistä kuuluu yhä meidän aamuihimme?",
+     "stuck": "Tarvitseeko asia sähköä tai nettiä? Silloin se kuuluu melkein aina nykyaikaan."
+    }
+   }
+  },
+  "3:landmarks-nature-and-technique": {
+   "byType": {
+    "G3-205": {
+     "say": "”Linna keskellä virtaa, linnoitus saarilla ja kaupunki täynnä puutaloja. Kolme vanhaa paikkaa kertoo, miten Suomessa on eletty.”",
+     "first": "Kuka on käynyt jossakin linnassa tai lukenut sellaisesta? Miettikää, miksi linnan muurit olivat paksuja ja ikkunat pieniä. Piirtäkää ilmaan torni. Nimet Olavinlinna, Suomenlinna ja Vanha Rauma harjoitellaan lukemaan kuorossa.",
+     "stuck": "Oppilas etsii tekstistä tai taulukosta yhden paikan kerrallaan ja peittää muut paperilla."
+    }
+   }
+  },
+  "3:inventions": {
+   "byType": {
+    "G3-736": {
+     "say": "”Vanha esine on arvoitus: joku keksi sen, koska hänellä oli pulma ratkaistavana.”",
+     "first": "Näytä jokin luokan esine, esimerkiksi rei’itin, ja esitä, ettet tiedä, mikä se on. Oppilaat antavat vihjeitä sanomatta nimeä. Vaihda osia kerran. Vihjeistä syntyy juuri se kieli, jota arkilla tarvitaan.",
+     "stuck": "Onko esineessä kahva, terä vai kansi? Jokainen osa kertoo, mitä sillä on tehty."
+    }
+   }
+  },
+  "3:washboard-to-machine": {
+   "byType": {
+    "G3-426": {
+     "say": "”Ennen pesukonetta pyykkipäivä oli oikeasti koko päivä. Mitä kaikkea siihen kuului?”",
+     "first": "Pestään ilmapyykkiä! Yksi sanoo työn, kaikki tekevät sen: ripustetaan, hangataan, kannetaan vettä, väännetään kuivaksi, huuhdellaan. Kädet väsyvät jo minuutissa! Mitä ihmiset tekivät, kun kone vapautti heiltä päivän viikossa? Muutama arvaus riittää ennen arkkia.",
+     "stuck": "Mitä vaatteelle ei voi tehdä, jos se on vielä kuiva? Tällä tavalla järjestys aukeaa."
+    }
+   }
+  },
+  "3:news-five-questions": {
+   "byType": {
+    "G3-241": {
+     "say": "”Hyvä uutinen vastaa nopeasti viiteen kysymykseen. Osaatteko arvata, mitkä ne ovat?”",
+     "first": "Kerro uutinen tästä luokasta ja jätä siitä jotakin pois: ”Tänään aamulla tapahtui jotakin iloista!” Mitä oppilaat haluavat tietää lisää? Kirjoita kysymyssanat taululle: mitä, missä, milloin, kuka, miksi.",
+     "stuck": "Yksi kysymyssana, yksi väri. Oppilas alleviivaa vastauksen tekstistä samalla värillä."
+    }
+   }
+  },
+  "3:check-sources": {
+   "byType": {
+    "G3-468": {
+     "say": "”Netissä kuka tahansa voi kirjoittaa mitä tahansa. Siksi lukija on tarkastaja.”",
+     "first": "Väitä, että pingviinit elävät Lapissa, ja sano nähneesi sen videolla. Uskooko luokka? Miten asian saisi selville? Oppilaat ehdottavat kahta tapaa. Kirjoita taululle kolme kysymystä: Kuka kertoo? Miksi? Sanooko joku muu samaa?",
+     "stuck": "Haluaako kirjoittaja myydä jotakin? Jos haluaa, tieto pitää tarkistaa muualta."
+    }
+   }
+  },
+  "3:budget": {
+   "byType": {
+    "G3-894": {
+     "say": "”Budjetti on suunnitelma rahalle. Siinä on kaksi puolta: mitä tulee ja mitä menee.”",
+     "first": "Suunnitelkaa kuvitellut luokan juhlat 30 eurolla. Mehu maksaa 8, keksit 7 ja ilmapallot 6 euroa. Riittääkö raha? Paljonko jää? Laskekaa taululla. Kenenkään omista rahoista ei puhuta.",
+     "stuck": "Oppilas kirjoittaa ensin tulot ylimmäksi riviksi ja vähentää menot yksi kerrallaan."
+    }
+   }
+  },
+  "3:right-to-roam": {
+   "byType": {
+    "G3-083": {
+     "say": "”Suomen metsissä saa liikkua vapaasti, vaikka metsä olisi jonkun toisen. Kaikkea siellä ei silti saa tehdä. Tänään selvitetään, missä raja kulkee.”",
+     "first": "Jaa taulu kahtia: ”saa” ja ”kysy ensin luvan”. Anna kolme esimerkkiä, vaikka sammalen kerääminen, eväiden syöminen kannolla ja lintujen katselu. Luokka osoittaa oikeaa puolta. Tilanteet luetaan arkilta kokonaan ennen kuin mitään merkitään.",
+     "stuck": "Kaksi kysymystä riittää: Jääkö metsään jälki? Häiritseekö se jotakuta? Jos kumpaankin vastataan ei, asia on yleensä sallittu."
+    }
+   }
+  },
+  "3:identify-meadow-plants": {
+   "byType": {
+    "G3-213": {
+     "say": "”Kasvin nimen saa selville kuin salapoliisi: yksi tuntomerkki kerrallaan. Arvaamalla se menee helposti väärin.”",
+     "first": "Leikkikää ensin ihmiskaavaa. Ajattele jotakin luokan tavaraa ja vastaa vain kyllä tai ei. Millä kysymyksellä suurin osa tavaroista putoaa pois heti? Samalla tavalla toimii kasvin määrittäminen arkilla.",
+     "stuck": "Oppilas peittää kasvien nimet ja katsoo ensin vain yhtä tuntomerkkiä, väriä tai lehden muotoa. Vasta sitten hän siirtyy seuraavaan."
+    }
+   }
+  },
+  "3:forest-food-web": {
+   "byType": {
+    "G3-713": {
+     "say": "”Metsässä jokainen on jonkun ruokaa tai syö jotakuta. Kun yksi laji vähenee, sen huomaa moni muukin.”",
+     "first": "Kolme vapaaehtoista seisoo rivissä: puolukka, hiiri ja kyy. Jokainen osoittaa kädellään sitä, joka hänet syö. Mitä muille tapahtuu, jos hiiri istuutuu? Muistuttakaa toisianne nuolen suunnasta ennen kuin kynä otetaan esiin.",
+     "stuck": "Lue nuolen kohdalla ääneen: ”menee ruoaksi eläimelle…” Silloin suunta selviää."
+    }
+   }
+  },
+  "3:sustainable-harvest": {
+   "byType": {
+    "G3-084": {
+     "say": "”Metsästä saa ottaa marjoja ja sieniä, mutta viisas kerääjä ajattelee myös ensi syksyä.”",
+     "first": "Kerro kahdesta kerääjästä: toinen vie kaiken ja repii varvut, toinen jättää osan. Miltä metsäpalsta näyttää vuoden päästä? Kun kaksi oppilasta on vastannut, siirtykää arkille: siellä mietitään, riittääkö metsästä muillekin.",
+     "stuck": "Numeroissa auttaa viivoitin rivin alla. Neuvoa kirjoittava voi aloittaa: ”Jätä…”"
+    }
+   }
+  },
+  "3:uses-of-the-forest": {
+   "byType": {
+    "G3-049": {
+     "say": "”Katsokaa ympärillenne: kuinka moni tavara tässä huoneessa on ollut puu?”",
+     "first": "Etsikää minuutin ajan puusta tehtyjä asioita omalta paikalta käsin. Muistaako joku, että paperikin on puuta? Valitse yksi tavara ja kertokaa sen tarina lopusta alkuun, aina kantoon asti. Arkilla kuljetaan sama matka oikein päin.",
+     "stuck": "Mitä ei voi tehdä, ennen kuin puu on kaadettu? Tällainen kysymys auttaa löytämään vaiheiden paikat."
+    }
+   }
+  },
+  "3:camouflage": {
+   "byType": {
+    "G3-598": {
+     "say": "”Moni eläin pysyy hengissä siksi, ettei kukaan huomaa sitä. Miten se onnistuu?”",
+     "first": "Pidä vihreää kynää ensin vihreän kirjan ja sitten valkoisen paperin edessä. Kumpaan silmä tarttuu nopeammin luokan perältä? Oppilaat etsivät arkista saman ajatuksen: eläin ja paikka, jossa se katoaa näkyvistä.",
+     "stuck": "Oppilas siristää silmiään ja katsoo, sulautuuko eläimen väri taustaan. Mitä vähemmän eroa, sitä parempi piilo."
+    }
+   }
+  },
+  "3:five-large-predators": {
+   "byType": {
+    "G3-021": {
+     "say": "”Suomessa elää suuria petoja, jotka väistävät ihmistä. Harva on nähnyt niitä, mutta tutkijat tuntevat ne jäljistä ja tavoista.”",
+     "first": "Kirjoita taululle neljä nimeä: karhu, susi, ilves, ahma. Kerro yksi vihje, esimerkiksi: se ulvoo, se on neljästä painavin tai sillä on lyhyt häntä ja pitkät jalat. Oppilaat näyttävät sormilla, monesko nimi listalla sopii.",
+     "stuck": "Vihjeessä on aina yksi sana, joka ratkaisee. Oppilas alleviivaa sen ja vertaa sitä vain kahteen eläimeen kerrallaan."
+    }
+   }
+  },
+  "3:saimaa-ringed-seal": {
+   "byType": {
+    "G3-050": {
+     "say": "”Saimaannorppaa ei ole missään muualla maailmassa kuin yhdessä Suomen järvessä. Siksi sen määrä lasketaan joka talvi.”",
+     "first": "Kysy, mitä tutkija voisi laskea, jos norppa itse on veden alla. Kuunnelkaa kaksi arvausta. Näytä kaaviosta, missä vuodet ovat ja mistä luku luetaan. Sen jälkeen jokainen lukee tekstin hiljaa.",
+     "stuck": "Aseta paperin reuna pylvään yläpäähän ja vie se sivulle asteikkoon asti."
+    }
+   }
+  },
+  "3:species-that-came-back": {
+   "byType": {
+    "G3-022": {
+     "say": "”Kaksi suurta lintua oli kadota Suomesta. Nyt ne lentävät taas täällä. Mitä ihmiset tekivät toisin?”",
+     "first": "Levittäkää kädet niin leveälle kuin saatte. Merikotkan siivet ovat vielä paljon leveämmät. Arvatkaa, kuinka leveät! Osa löytää vastauksen arkistaan. Lukekaa sitten arkin tarina tai tehtävät puoliääneen parin kanssa, joka toinen virke kummallekin.",
+     "stuck": "Oppilas jakaa asiat kahteen kasaan: mikä teki linnulle pahaa, mikä teki hyvää. Vastaus löytyy jommastakummasta."
+    }
+   }
+  },
+  "3:wolf-and-dog": {
+   "byType": {
+    "G3-928": {
+     "say": "”Koira polveutuu sudesta, mutta tuhannet vuodet ihmisen kanssa ovat muuttaneet sitä. Mikä on yhä samaa?”",
+     "first": "Piirrä kaksi ympyrää, jotka menevät osittain päällekkäin. Toiseen tulee susi, toiseen koira. Luokka ehdottaa jokaiseen kohtaan yhden asian. Jätä kuva taululle, siitä on apua arkissa.",
+     "stuck": "Sano virke kahdesti, ensin ”susi” ja sitten ”koira” alussa. Kumpi kuulostaa todelta, vai käykö molemmat?"
+    }
+   }
+  },
+  "3:migration-hibernation-dormancy": {
+   "byType": {
+    "G3-924": {
+     "say": "”Talvesta selviää monella tavalla: voi lähteä pois, voi nukkua tai voi pärjätä pakkasessa.”",
+     "first": "Sovi luokan kanssa kolme elettä: siivet, posken alle painettu käsi ja reipas marssi. Sano eläimen nimi, ja jokainen valitsee eleen. Älä kerro vielä, kuka oli oikeassa, koska arkki paljastaa sen.",
+     "stuck": "Mistä eläin saisi ruokaa helmikuussa? Se, joka ei saa mistään, joko lähtee tai nukkuu."
+    }
+   }
+  },
+  "3:animal-welfare": {
+   "byType": {
+    "G3-085": {
+     "say": "”Eläin ei osaa sanoa, mitä siltä puuttuu, mutta sen näkee, jos osaa katsoa.”",
+     "first": "Kerro koirasta, joka kaivaa sohvaan kuoppaa. Mitä se ehkä yrittää kertoa? Kerätkää taululle eläimen tarpeita: ruoka, vesi, tila, liike, seura, lepo. Lista jää näkyviin työn ajaksi.",
+     "stuck": "Käy taulun lista läpi oppilaan kanssa. Mikä kohta jää eläimeltä tilanteessa täyttämättä?"
+    }
+   }
+  },
+  "3:life-cycles-compare": {
+   "byType": {
+    "G3-393": {
+     "say": "”Perhonen ja sammakko näyttävät lapsena aivan toisilta kuin aikuisena. Mitä muuta yhteistä niillä on?”",
+     "first": "Puolet luokasta esittää perhosta: käperry munaksi, mato käsillä, hiljaa kotelossa, siivet auki. Toinen puoli keksii samat neljä kuvaa sammakosta. Verratkaa, missä kohdassa liikkeet erosivat.",
+     "stuck": "Oppilas sanoo eläimen vaiheet ääneen järjestyksessä ja laskee ne sormilla. Virkettä verrataan sitten yhteen vaiheeseen."
+    }
+   }
+  },
+  "3:skeleton-muscles": {
+   "byType": {
+    "G3-215": {
+     "say": "”Ilman luita olisimme kasa lattialla, ja ilman lihaksia emme pääsisi liikkeelle.”",
+     "first": "Koukistakaa kättä hitaasti ja asettakaa toinen käsi olkavarren päälle. Mikä siellä liikkuu? Entä kun käsi ojennetaan? Näyttäkää vielä kaksi kohtaa, joista keho ei taivu.",
+     "stuck": "Oppilas tekee arkissa kuvatun liikkeen itse ja kertoo, mikä kohta taipui."
+    }
+   }
+  },
+  "3:way-of-the-food": {
+   "byType": {
+    "G3-217": {
+     "say": "”Omena on perillä vasta monen tunnin päästä. Mistä kaikkialta se kulkee?”",
+     "first": "Kirjoita taululle viisi nimeä sekaisin: ohutsuoli, suu, mahalaukku, paksusuoli, ruokatorvi. Luokka lukee ne ääneen, joka kierroksella hieman nopeammin. Mihin kohtaan omaa kehoa kukin kuuluu? Osoittakaa. Matkan järjestys mietitään arkilla.",
+     "stuck": "Kysy paikasta yksi asia: ”Tuliko ruoka tänne ennen vatsaa vai sen jälkeen?”"
+    }
+   }
+  },
+  "3:planets": {
+   "byType": {
+    "G3-394": {
+     "say": "”Kahdeksan planeettaa kiertää Aurinkoa, kukin omaa rataansa. Kuka tietää, monesko Maa on?”",
+     "first": "Kahdeksan oppilasta asettuu riviin. Ovi on Aurinko. Kuiskaa jokaiselle planeetan nimi, ja luokka auttaa heidät oikeaan järjestykseen. Jos jokin jää epäselväksi, jätä se auki ja katsokaa arkista.",
+     "stuck": "Muistilause auttaa. Oppilas keksii kahdeksan sanaa, jotka alkavat samoilla kirjaimilla kuin planeettojen nimet."
+    },
+    "G3-395": {
+     "say": "”Osa planeetoista on kivipalloja, osa valtavia kaasupalloja. Tänään tutkitaan, missä ne ovat ja millaisia ne ovat.”",
+     "first": "Näytä nyrkkiä ja sano: ”Jos Maa olisi näin iso, Jupiter ei mahtuisi ovesta.” Kysy, miksi avaruuskirjan kuvassa kaikki näyttävät silti lähes yhtä suurilta. Sitten jokainen perehtyy omaan arkkiinsa.",
+     "stuck": "Oppilas laskee kuvasta planeettoja Auringosta poispäin ja pitää sormea paikallaan, kunnes nimi löytyy."
+    }
+   }
+  },
+  "3:models-sun-earth-moon": {
+   "byType": {
+    "G3-916": {
+     "say": "”Maa kieppuu itsensä ympäri ja kiertää samalla Aurinkoa. Kuu kiertää Maata. Eikö ketään pyörrytä?”",
+     "first": "Kolme oppilasta esittää mallin: Aurinko seisoo, Maa kiertää sitä hitaasti pyörien, Kuu yrittää pysyä Maan vierellä. Seis! Kummalla puolella Maata on nyt yö? Muut osoittavat.",
+     "stuck": "Kaksi nyrkkiä pöydällä riittää malliksi. Oppilas liikuttaa niitä ja sanoo, kuinka kauan yksi kierros kestää."
+    }
+   }
+  },
+  "3:why-the-seasons-change": {
+   "byType": {
+    "G3-082": {
+     "say": "”Moni aikuinenkin luulee, että kesällä Maa on lähempänä Aurinkoa. Se ei pidä paikkaansa. Katsotaan, mistä kesä oikeasti tulee.”",
+     "first": "Kallista kynää ja kuljeta sitä pöydällä olevan pallon tai penaalin ympäri niin, että kärki osoittaa koko ajan samaan seinään. Milloin kärki on kohti keskustaa, milloin siitä poispäin? Samoja asentoja etsitään arkin kuvasta.",
+     "stuck": "Mihin suuntaan akselin yläpää kallistuu? Aurinkoon päin tarkoittaa meillä kesää."
+    }
+   }
+  },
+  "3:people-in-space-timeline": {
+   "byType": {
+    "G3-220": {
+     "say": "”Avaruuteen on lennetty alle sata vuotta. Siinä ajassa on ehtinyt tapahtua paljon.”",
+     "first": "Laske luokan kanssa kuorossa: kymmenen, yhdeksän, kahdeksan… Kun raketti on lähtenyt, kirjoita taululle kolme vuosilukua sekaisin. Miten näkee, mikä on vanhin? Vertaa kahta viimeistä numeroa.",
+     "stuck": "Kun lasketaan vuosien väliä, oppilas hyppää ensin seuraavaan täyteen kymmeneen ja jatkaa siitä."
+    }
+   }
+  },
+  "3:compass-and-sun": {
+   "byType": {
+    "G3-432": {
+     "say": "”Ennen puhelimia matkaaja katsoi kompassia ja aurinkoa. Osaisimmeko mekin suunnistaa niin?”",
+     "first": "Nimetkää seinät: tuo on pohjoinen. Missä silloin on etelä? Entä itä? Kun suunnat ovat selvillä, sano ilmansuunta, ja kaikki kääntyvät sinne. Tee kolme nopeaa käännöstä ja istukaa sitten.",
+     "stuck": "Oppilas kirjoittaa paperin yläreunaan P ja alareunaan E. Kaksi muuta suuntaa löytyvät sen jälkeen helpommin."
+    }
+   }
+  },
+  "3:states-of-matter-changes": {
+   "byType": {
+    "G3-919": {
+     "say": "”Kaikki, mihin voit koskea, on ainetta. Aine voi olla kiinteää, nestettä tai kaasua.”",
+     "first": "Luokka on ainetta. Kiinteänä seistään aivan paikallaan lähekkäin, nesteenä huojutaan, kaasuna levitetään kädet ja kierretään ympäri. Sano aineita: tiili, kaakao, lauta. Joku keksii vielä yhden. Jauho on hyvä pulma: mitä yksi jyvä on?",
+     "stuck": "Kysy aineesta: ”Pysyykö sen muoto, jos se siirretään toiseen astiaan?”"
+    }
+   }
+  },
+  "3:changes-of-state": {
+   "byType": {
+    "G3-719": {
+     "say": "”Sama vesi voi olla jäätä, vettä tai höyryä. Sille riittää, että lämpötila muuttuu.”",
+     "first": "Kirjoita taululle neljä verbiä: sulaa, jäätyä, haihtua, tiivistyä. Kerro tapaus, vaikkapa lumi lämpimässä lapasessa tai märkä uimapuku narulla, ja anna oppilaiden valita verbi parin kanssa. Verbit jäävät taululle tueksi.",
+     "stuck": "Lämpeneekö vesi vai jäähtyykö se? Vastaus pudottaa pois kaksi verbiä neljästä."
+    }
+   }
+  },
+  "3:water-cycle": {
+   "byType": {
+    "G3-385": {
+     "say": "”Vesi, jota joit aamulla, on voinut sataa lumena vuorille ja uida valaan vieressä. Se ei lopu, se kiertää.”",
+     "first": "Tehkää sade sormilla: ensin naputus pulpettiin, sitten hiljaa ylös käsillä niin kuin höyry nousee, lopuksi pilvi pään päälle. Missä kohdassa vettä ei näe? Nimetkää vaiheet arkin sanoilla.",
+     "stuck": "Oppilas valitsee yhden pisaran ja kertoo sen matkan: ”Olin meressä. Sitten…” Puuttuva sana löytyy tarinasta."
+    }
+   }
+  },
+  "3:separate-a-mixture": {
+   "byType": {
+    "G3-025": {
+     "say": "”Joskus kaksi ainetta on joutunut sekaisin, ja ne pitäisi saada erilleen. Millä konstilla se onnistuu?”",
+     "first": "Kaada pöydälle värikyniä ja pyyhekumeja sekaisin. Miten ne saa eri kasoihin? Käsin! Entä jos osat olisivat niin pieniä, etteivät sormet saisi niistä otetta? Kuuntele arvauksia, älä kerro vastausta. Tänään mitään ei sekoiteta oikeasti, työ tehdään ajatellen ja kirjoittaen.",
+     "stuck": "Mikä ero aineilla on? Tarttuuko toinen magneettiin, liukeneeko toinen veteen? Ero kertoo keinon."
+    }
+   }
+  },
+  "3:water-pollution": {
+   "byType": {
+    "G3-886": {
+     "say": "”Kun vedät vessan, vesi ei katoa. Se lähtee puhdistamolle ja lopulta takaisin luontoon.”",
+     "first": "Piirrä taululle putki ja sen päähän järvi. Kysy, mitä putkeen kuuluu ja mikä sen tukkii. Kuuntele muutama arvaus ja jätä ne taululle. Lopuksi katsotaan, muuttuiko mieli arkin jälkeen.",
+     "stuck": "Hajoaako se veteen niin kuin vessapaperi? Jos ei hajoa, sen paikka on muualla."
+    }
+   }
+  },
+  "3:electric-circuit": {
+   "byType": {
+    "G3-723": {
+     "say": "”Sähkö on tarkka kulkija: yksikin aukko tiessä, ja lamppu pysyy pimeänä.”",
+     "first": "Luokka asettuu seisomaan piiriksi niin, että jokainen pitää kiinni naapurin hihasta tai samasta kynästä. Lähetä matkaan nyökkäys. Avaa piiri yhdestä kohdasta: pääseekö nyökkäys perille? Nyt samaa etsitään arkin kuvista ja teksteistä.",
+     "stuck": "Oppilas kulkee sormella pariston yhdestä päästä lampulle ja takaisin toiseen päähän. Missä sormi joutuu hyppäämään?"
+    }
+   }
+  },
+  "3:energy-sources": {
+   "byType": {
+    "G3-725": {
+     "say": "”Pistorasiasta tulee sähköä, mutta mistä se tulee pistorasiaan?”",
+     "first": "Tehkää voimaloita käsillä: tuulimylly pyörii, vesi putoaa koskessa, aurinko paistaa paneeliin. Arvatkaa, millä Suomessa tehdään eniten sähköä. Kirjoita arvaus muistiin ja palatkaa siihen lopuksi. Arkilta löytyy tietoa voimaloista.",
+     "stuck": "Voimala tarvitsee aina jotakin, joka panee sen käyntiin. Oppilas etsii sen kuvasta tai virkkeestä ensimmäiseksi."
+    }
+   }
+  },
+  "3:energy-chains": {
+   "byType": {
+    "G3-089": {
+     "say": "”Energia ei synny tyhjästä. Se vain vaihtaa asua matkallaan lamppuun, pyörään tai patteriin.”",
+     "first": "Taputa pöytään ja kysy, mistä käden voima tuli. Ruoasta! Entä ruoka? Pellolta! Entä pelto? Kulkekaa taaksepäin, kunnes joku sanoo auringon. Samanlaisia ketjuja rakennetaan nyt arkilla.",
+     "stuck": "Kuvien tai vaiheiden viereen pannaan ensin vain alku ja loppu. Keskikohta selviää sen jälkeen."
+    }
+   }
+  },
+  "3:magnet-poles": {
+   "byType": {
+    "G3-722": {
+     "say": "”Magneetilla on kaksi päätä, N ja S. Toiset päät haluavat yhteen, toiset eivät siedä toisiaan.”",
+     "first": "Kaksi oppilasta on magneetteja, vasen käsi on N ja oikea S. Mitä tapahtuu, kun samat kirjaimet tulevat vastakkain? Entä eri kirjaimet? Luokka ehdottaa, pari näyttää. Kokeilkaa kolme yhdistelmää ja verratkaa niitä sitten arkkiin.",
+     "stuck": "Kirjoita oppilaan paperin reunaan: sama – hylkii, eri – vetää. Hän katsoo aina vain ne kaksi päätä, jotka ovat vastakkain."
+    }
+   }
+  },
+  "3:friction": {
+   "byType": {
+    "G3-583": {
+     "say": "”Toisella pinnalla liu’umme, toisella emme. Kitka on voima, joka jarruttaa, kun kaksi pintaa hankaa toisiaan.”",
+     "first": "Hierokaa kämmeniä yhteen kevyesti, sitten lujaa. Milloin ne lämpenivät? Luettele pintoja: vesiliukumäki, nurmikko, karhea kallio, vasta vahattu lattia. Peukku ylös, jos kitka on suuri. Tästä päästään arkin tilanteisiin.",
+     "stuck": "Kuvittele kävelyä sillä pinnalla. Pitääkö kengänpohja vai luistaako se?"
+    }
+   }
+  },
+  "3:gravity-falling-balls": {
+   "byType": {
+    "G3-218": {
+     "say": "”Miksi mikään ei putoa ylöspäin? Maa vetää kaikkea luokseen, meitäkin.”",
+     "first": "Ota kaksi samanlaista paperia. Rutista toinen palloksi. Arvatkaa, kumpi ehtii ensin lattiaan, ja päästä molemmat irti samalta korkeudelta. Paino oli sama, mikä sitten erosi? Ilma. Arkissa jatketaan samalla ajatuksella.",
+     "stuck": "Oppilas miettii kahta asiaa erikseen: maa vetää, ilma jarruttaa. Kumpaa jälkimmäinen haittaa enemmän, leveää vai pientä?"
+    }
+   }
+  },
+  "3:fair-test-ramp": {
+   "byType": {
+    "G3-219": {
+     "say": "”Hyvä koe on kuin reilu kilpailu: kaikilla on samat säännöt, ja vain yhtä asiaa muutetaan.”",
+     "first": "Kerro juoksukilpailusta, jossa toinen lähtee edeltä ja alamäkeen. Kuka voitti? Sitä ei voi tietää! Mitä pitäisi muuttaa, jotta kilpailu olisi reilu? Arkin kokeessa autot rullaavat rampilta, eikä autoja tarvita luokkaan.",
+     "stuck": "Oppilas kirjoittaa sivuun, mikä kokeessa vaihtui. Kaikki muu pysyi samana."
+    }
+   }
+  },
+  "3:balance-devices": {
+   "byType": {
+    "G3-422": {
+     "say": "”Keinulaudalla pieni voi nostaa ison, kunhan istuu oikeassa kohdassa.”",
+     "first": "Pane viivoitin sormen päälle ja etsi kohta, jossa se pysyy. Aseta sitten kumi toiseen päähän. Mihin sormi pitää siirtää? Kaksi oppilasta saa kokeilla, muut neuvovat. Arkin laudat toimivat samoin.",
+     "stuck": "Laskekaa ensin palikat kummaltakin puolelta. Jos niitä on yhtä monta, katsokaa, kumpi kasa on kauempana keskeltä."
+    }
+   }
+  },
+  "3:how-a-device-works": {
+   "byType": {
+    "G3-428": {
+     "say": "”Jokaisessa laitteessa osat tekevät yhteistyötä. Kun yksi osa lakkoilee, koko laite hiljenee.”",
+     "first": "Napsauta kuulakärkikynä auki ja kiinni. Mitä osia siinä mahtaa olla, ja mitä jousi tekee? Kolme oppilasta esittää kynän osia. Arkilla avataan pari muuta tuttua laitetta.",
+     "stuck": "Peitä yksi osa sormella ja kysy: ”Mitä tapahtuisi, jos tätä ei olisi?”"
+    }
+   }
+  },
+  "3:controlled-by-a-program": {
+   "byType": {
+    "G3-222": {
+     "say": "”Moni kone tottelee ohjeita, jotka ihminen on kirjoittanut sille etukäteen. Niitä sanotaan ohjelmaksi.”",
+     "first": "Ole robotti. Oppilaat antavat ohjeita, joilla pääset ovelle, ja sinä tottelet kirjaimellisesti. ”Kävele” – törmäät seinään. Miten ohje pitäisi sanoa? Keksikää vielä yksi: ”Jos valo on punainen, niin…”",
+     "stuck": "Huomaako laite itse jotakin, vaikka liikkeen tai lämmön? Silloin ohjelma on melko varmasti mukana."
+    }
+   }
+  },
+  "3:input-processing-output": {
+   "byType": {
+    "G3-209": {
+     "say": "”Kone saa jotakin, tekee sille jotakin ja antaa jotakin takaisin. Näille kolmelle on omat nimet.”",
+     "first": "Luokka on kone, joka lisää kaksi. Sano ”viisi”, ja kaikki vastaavat ”seitsemän”. Mikä oli syöte, mikä tuloste, ja missä käsittely tapahtui? Vaihda sääntöä kerran. Pullonpalautusautomaatti toimii samalla idealla.",
+     "stuck": "Järjestys on aina sama: sisään, mietintä, ulos. Oppilas sanoo jokaisen kohdalla yhden näistä sanoista."
+    }
+   }
+  },
+  "3:weather-forecast-online": {
+   "byType": {
+    "G3-904": {
+     "say": "”Sääennustetta tarvitsee moni: lentäjä, viljelijä, retkeläinen ja se, joka miettii sadetakkia.”",
+     "first": "Kuka lukisi luokan sään? Yksi oppilas on meteorologi ja ennustaa välitunnille säätä. Kirjoita taululle kolme asiaa, jotka hyvässä ennusteessa kerrotaan: lämpötila, tuuli, sade. Samat asiat etsitään arkin ennusteesta.",
+     "stuck": "Oppilas ympyröi ennusteesta jokaisen luvun ja kertoo, mitä se mittaa. Sen jälkeen valinnat on helpompi perustella."
+    }
+   }
+  },
+  "3:climates-of-the-world": {
+   "byType": {
+    "G3-865": {
+     "say": "”Sää vaihtuu päivässä, mutta ilmasto on sitä, millaista jossakin on vuodesta toiseen.”",
+     "first": "Pakkaa kuviteltu laukku. Ensimmäinen matka vie aavikolle, toinen sademetsään ja kolmas napaseudulle. Mitä otetaan mukaan ja mikä jää kotiin? Kysy lopuksi, tarvitaanko aavikolla villapaitaa. Vastausta ei vielä kerrota.",
+     "stuck": "Onko siellä kuuma vai kylmä? Sataako siellä paljon vai vähän? Kahdella vastauksella ilmasto löytyy."
+    }
+   }
+  },
+  "3:finnish-rocks": {
+   "byType": {
+    "G3-164": {
+     "say": "”Graniitti näyttää kaukaa harmaalta tai punaiselta, mutta läheltä siinä on monta väriä. Jokainen väri on oma mineraalinsa.”",
+     "first": "Kuka on nähnyt metsässä jättikiven, joka näyttää kuin joku olisi unohtanut sen sinne? Kuunnelkaa kaksi arvausta siitä, miten se on voinut tulla paikalleen. Ottakaa värikynät esiin ja lukekaa, mitä arkilla niillä tehdään.",
+     "stuck": "Yksi mineraali kerrallaan: oppilas etsii ensin kaikki saman kirjaimen tai merkin kohdat."
+    }
+   }
+  },
+  "3:map-types": {
+   "byType": {
+    "G3-888": {
+     "say": "”Väärä kartta on yhtä hyödytön kuin väärä avain. Tänään valitaan tehtävään sopiva.”",
+     "first": "Heitä ilmaan tilanteita: eksyin kauppakeskuksessa, haluan tietää, missä Brasilia on, lähden melomaan. Millainen kartta auttaisi? Oppilaat kuvailevat sitä omin sanoin. Pituuksia arkilla laskettaessa kirjoitetaan välivaiheet näkyviin.",
+     "stuck": "Reittitehtävässä oppilas piirtää molemmat reitit eri väreillä ja kirjoittaa luvut niiden viereen."
+    }
+   }
+  },
+  "3:map-scale": {
+   "byType": {
+    "G3-729": {
+     "say": "”Lintu näkee koulun katon, ei ovea. Kartta piirretään linnun silmin, ja kaikki on siinä pienempää.”",
+     "first": "Pane pöydälle muki tai teippirulla. Miltä se näyttää suoraan ylhäältä? Yksi piirtää sen taululle, muut arvioivat. Kerro sitten, että arkin kartalla pieni mitta tarkoittaa pitkää matkaa.",
+     "stuck": "Oppilas laskee ruudut tai senttimetrit ääneen ja kirjoittaa jokaisen alle, montako metriä se on oikeasti."
+    }
+   }
+  },
+  "3:dutch-provinces": {
+   "byType": {
+    "G3-071": {
+     "say": "”Suomessa on 19 maakuntaa. Yhdessä niistä me olemme juuri nyt.”",
+     "first": "Jos luokassa on Suomen kartta, etsikää siitä oma maakunta ja sen naapurit. Muuten yksi oppilas piirtää taululle Suomen muodon ja muut sanovat, mihin kohtaan oma paikkakunta merkitään. Arkin numerot luetaan kartalta huolellisesti.",
+     "stuck": "Aloita reunoilta: mikä on aivan pohjoisessa, mikä meren keskellä? Tutut paikat auttavat löytämään naapurit."
+    }
+   }
+  },
+  "3:dutch-capitals-and-waters": {
+   "byType": {
+    "G3-072": {
+     "say": "”Suomessa on suuria kaupunkeja, tuhansia järviä ja pitkiä jokia. Mikä niistä on teille tuttu?”",
+     "first": "Pelatkaa hetki: sano kaupungin, järven tai joen nimi, ja luokka näyttää eleellä, mikä se on: katto, aallot tai kiemurteleva käsi. Oulu, Saimaa, Kemijoki, Turku, Päijänne. Siitä siirrytään kartalle.",
+     "stuck": "Sininen alue on järvi, sininen viiva joki, piste kaupunki. Oppilas etsii ensin oikeanlaisen merkin ja vasta sitten nimen."
+    }
+   }
+  },
+  "3:landscape-types-of-sweden": {
+   "byType": {
+    "G3-042": {
+     "say": "”Suomi ei näytä joka puolella samalta. Jos kulkisit etelästä pohjoiseen, maisema vaihtuisi ikkunan takana monta kertaa.”",
+     "first": "Istutaan junassa! Kerro, mitä ikkunasta näkyy: saaria, peltoja, järviä, vaaroja ja lopulta puuttomia lakia. Oppilaat nostavat käden, kun he arvelevat tietävänsä, missä päin Suomea ollaan. Perille päästyä avataan arkki.",
+     "stuck": "Kuvauksessa on aina jokin maiseman tuntomerkki: vesi, pelto, mäki tai puuttomuus. Oppilas alleviivaa sen."
+    }
+   }
+  },
+  "2:landscapes-and-animals": {
+   "byType": {
+    "G2-029": {
+     "say": "”Jokaisella eläimellä on paikka, jossa se viihtyy parhaiten. Naali ei muuttaisi saaristoon, eikä hylje tunturiin.”",
+     "first": "Neljä nurkkaa: tunturi, metsä, järvi ja saaristo. Sano eläin, ja oppilaat osoittavat nurkkaa istualtaan. Valitse muutama helppo ja yksi, josta voi olla eri mieltä. Perustelu on tärkeämpi kuin nopeus.",
+     "stuck": "Mitä eläin syö, ja mistä se löytää ruokansa? Paikka seuraa vastauksesta."
+    }
+   }
+  },
+  "3:where-people-live-sweden": {
+   "byType": {
+    "G3-240": {
+     "say": "”Suomessa on paljon tilaa, mutta ihmiset asuvat lähellä toisiaan. Miksi?”",
+     "first": "Kokoa kymmenen kynää pöydälle: ne ovat Suomen ihmiset. Montako kynää menisi etelään, montako pohjoiseen? Oppilaat siirtelevät ja perustelevat. Arkilta selviää, miten asia oikeasti on.",
+     "stuck": "Isoissa luvuissa verrataan ensin numeroiden määrää, sitten ensimmäistä numeroa."
+    }
+   }
+  },
+  "3:neighbours-and-europe": {
+   "byType": {
+    "G3-073": {
+     "say": "”Mihin maahan pääset Suomesta kävellen, mihin vain laivalla? Naapureita on ympärillämme monta.”",
+     "first": "Pyydä oppilaita kuvittelemaan, että luokka on Suomi. Mikä maa on oven takana lännessä? Entä idässä, pohjoisessa ja meren toisella puolella etelässä? Kirjoita ehdotukset taululle. Kartta kertoo, menivätkö ne oikein.",
+     "stuck": "Etsitään kartalta aina ensin Suomi. Siitä kuljetaan sormella naapuriin ja sanotaan suunta."
+    }
+   }
+  },
+  "3:continents-oceans": {
+   "byType": {
+    "G3-396": {
+     "say": "”Maapallosta suurin osa on merta. Maata on sen verran, että se jaetaan seitsemään maanosaan.”",
+     "first": "Kopauta pulpettia, kun kuulet maanosan, ja tee aalto, kun kuulet valtameren: Aasia, Atlantti, Afrikka, Tyynimeri, Eurooppa. Luokka tekee samoin. Lukekaa lopuksi arkin sanat läpi yhdessä.",
+     "stuck": "Eurooppa ja Afrikka ovat hyvä lähtöpiste. Mitä niiden vieressä on vasemmalla, mitä oikealla?"
+    }
+   }
+  },
+  "3:food-waste": {
+   "byType": {
+    "G3-868": {
+     "say": "”Kaupan paketeissa on kahdenlaisia päiväyksiä. Tänään selviää, mitä ne neuvovat.”",
+     "first": "Kirjoita taululle: ”parasta ennen” ja ”viimeinen käyttöpäivä”. Missä paketissa olette nähneet kumman? Mitä ne kertovat ostajalle? Anna parien pohtia puoli minuuttia ja jätä kysymys auki. Ruokaa ei maistella tänään.",
+     "stuck": "Oppilas katsoo, kumpi teksti paketissa on, ja vertaa vasta sen jälkeen päivämääriä."
+    }
+   }
+  },
+  "3:regional-food": {
+   "byType": {
+    "G3-431": {
+     "say": "”Osa ruoasta kasvaa omassa maassa, osa tulee laivalla toiselta puolelta maapalloa. Myös vuodenaika vaikuttaa.”",
+     "first": "Sano vuorotellen ruoka ja kuukausi: vadelma elokuussa, vadelma helmikuussa, punajuuri syyskuussa. Oppilaat vastaavat ”läheltä” tai ”kaukaa”. Mistä sen voi päätellä? Lämpö ja valo ovat hyviä syitä.",
+     "stuck": "Kestääkö kasvi pakkasta? Jos se tarvitsee lämpöä koko vuoden, Suomen pelto ei sille sovi."
+    }
+   }
+  },
+  "3:sustainable-shopping": {
+   "byType": {
+    "G3-901": {
+     "say": "”Halvin ei aina ole edullisin. Joskus kallis tavara kestää niin kauan, että se tulee halvaksi.”",
+     "first": "Kerro kahdesta sateenvarjosta: toinen maksaa viisi euroa ja hajoaa syksyssä, toinen maksaa viisitoista ja kestää kymmenen vuotta. Kumman luokka ostaisi, ja miksi? Voisiko varjon myös lainata? Näin punnitaan arkin ostoksia.",
+     "stuck": "Kysy tavarasta kolme asiaa: Kuinka kauan se kestää? Voiko sen korjata? Tarvitaanko sitä oikeasti?"
+    }
+   }
+  },
+  "3:mass-production-and-resources": {
+   "byType": {
+    "G3-202": {
+     "say": "”Tavallinen T-paita on matkustanut enemmän kuin moni meistä. Seurataan sen reittiä.”",
+     "first": "Arvatkaa, mistä paita alkaa. Kaupasta? Tehtaasta? Pellolta? Esittäkää sitten neljä työtä sekaisin: ompelu, langan kehrääminen, kankaan kutominen ja puuvillan poimiminen, yksi liike jokaisesta. Nimet voi jättää taululle. Järjestys mietitään arkilla.",
+     "stuck": "Mitä tarvitaan, ennen kuin voidaan ommella? Oppilas kulkee askel kerrallaan taaksepäin."
+    }
+   }
+  },
+  "3:compare-transport": {
+   "byType": {
+    "G3-430": {
+     "say": "”Samaan paikkaan pääsee monella tavalla. Yksi on nopein, toinen halvin, kolmas ystävällisin luonnolle.”",
+     "first": "Kirjoita taululle neljä matkaa: kirjastoon, toiseen kaupunkiin, ulkomaille, naapuritaloon. Millä sinne kannattaisi mennä? Oppilaat vastaavat liikkeellä: poljetaan, istutaan bussissa, lennetään tai kävellään. Lue sitten ääneen, mitä arkin luvut mittaavat.",
+     "stuck": "Kaaviosta tai taulukosta katsotaan yhtä kulkuneuvoa kerrallaan. Sormi pysyy sen rivillä."
+    }
+   }
+  },
+  "3:climate-is-changing": {
+   "byType": {
+    "G3-166": {
+     "say": "”Sää on tämän päivän asia. Ilmastosta puhutaan, kun säitä on mitattu kymmeniä vuosia.”",
+     "first": "Sano virkkeitä: ”Eilen satoi.” ”Suomessa on kylmät talvet.” Käsi ylös, jos kyse on ilmastosta. Puhu asiasta rauhallisesti: moni aikuinen tekee töitä sen eteen, että muutos hidastuu. Lapsen ei tarvitse ratkaista sitä.",
+     "stuck": "Kertooko virke yhdestä päivästä vai monesta vuodesta? Siinä koko ero."
+    }
+   }
+  },
+  "3:cycling-signs-and-rules": {
+   "byType": {
+    "G3-214": {
+     "say": "”Pyöräilijä on kuljettaja, ja häntä koskevat liikenteen säännöt. Merkit kertovat, mitä missäkin saa tehdä.”",
+     "first": "Piirrä taululle kolmio, joka osoittaa alaspäin, ja kahdeksankulmio. Muistaako joku, mitä ne käskevät? Punainen kehys kieltää tai varoittaa, sininen pohja ohjaa. Lukekaa arkin tilanteet niin, että jokainen kuvittelee istuvansa satulassa.",
+     "stuck": "Oppilas piirtää risteyksen paperin reunaan ja itsensä siihen. Kuka tulee hänen oikealta puoleltaan?"
+    }
+   }
+  },
+  "3:anticipate-traffic-dangers": {
+   "byType": {
+    "G3-732": {
+     "say": "”Kuorma-auton kuljettaja istuu korkealla, mutta aivan auton lähellä on paikkoja, joita hän ei näe. Niitä sanotaan kuolleiksi kulmiksi.”",
+     "first": "Istu tuolille ja katso suoraan eteen. Kaksi oppilasta kulkee hitaasti tuolin ohi takaa eteen. Sano ”nyt”, kun näet heidät. Missä kohdassa he olivat piilossa? Auton ympärillä piilo on paljon isompi.",
+     "stuck": "Jos sinä et näe kuljettajan kasvoja tai peiliä, hän ei näe sinua. Tällä säännöllä moni kohta ratkeaa."
+    }
+   }
+  },
+  "3:life-in-a-lake": {
+   "byType": {
+    "G3-224": {
+     "say": "”Järven pinta on kuin ikkuna. Mitä kaikkea sen alla elää, rannassa, keskellä ja pohjassa?”",
+     "first": "Kolme syvyyttä: kädet ylhäällä on pinta, kädet edessä keskivesi, kädet lattiaa kohti pohja. Sano ruoko, hauki, vesimittari ja simpukka. Oppilaat näyttävät, missä he uskovat sen viihtyvän. Arkin avulla arvaukset voi tarkistaa.",
+     "stuck": "Tarvitseeko eliö valoa, pohjaa vai avointa vettä? Tästä selviää sen paikka järvessä."
+    }
+   }
+  },
+  "3:animals-in-water": {
+   "byType": {
+    "G3-412": {
+     "say": "”Vedessä voi elää monella tavalla: toinen hengittää siellä koko ikänsä, toinen käy pinnalla haukkaamassa ilmaa.”",
+     "first": "Näyttäkää kidukset: kädet poskilla auki ja kiinni. Näyttäkää keuhkot: syvä hengitys sisään ja ulos. Sano lohi, saukko, silakka ja sorsa, ja luokka hengittää sen tavalla. Kerro vasta sitten, että jotkut vaihtavat tapaa kasvaessaan.",
+     "stuck": "Oppilas tarkistaa kaksi asiaa: Mikä eläin? Onko se nuori vai aikuinen?"
+    }
+   }
+  },
+  "3:life-by-the-sea": {
+   "byType": {
+    "G3-225": {
+     "say": "”Itämeri on erikoinen meri. Sen vesi on niin vähän suolaista, että hauki ja turska voivat uida samassa meressä.”",
+     "first": "Vertaa: teelusikallinen suolaa litrassa vettä on melkein Itämerta, kuusi teelusikallista on valtamerta. Kuka uskaltaisi arvata, miksi se on useimmille eläimille hankalaa? Vastausta ei tarvitse löytää vielä, se kypsyy arkkia tehdessä.",
+     "stuck": "Onko eläin oikeastaan kotoisin järvestä vai merestä? Sen jälkeen mietitään, haittaako suola vai suolan puute."
+    }
+   }
+  },
+  "3:baltic-sea-care": {
+   "byType": {
+    "G3-165": {
+     "say": "”Itämeren pulma on liian ravinteikas vesi. Levät ahmivat ravinteita, ja muut jäävät ilman happea. Moni auttaa jo merta.”",
+     "first": "Näytä neljä liikettä sekaisin: pohjalta loppuu happi, levä kasvaa, vesi samenee, ravinteet valuvat mereen. Luokka toistaa jokaisen. Mitä arvelette, mistä kaikki alkaa? Järjestys selviää arkilla.",
+     "stuck": "Oppilas kysyy jokaisesta kohdasta: ”Mistä tämä johtui?” Syy tulee aina ennen seurausta."
+    }
+   }
+  },
+  "3:flower-parts": {
+   "byType": {
+    "G3-392": {
+     "say": "”Kukka ei ole vain kaunis. Jokaisella sen osalla on työ, ja lopputuloksena on siemen.”",
+     "first": "Muodostakaa kukka: yksi seisoo keskellä eminä, neljä heteinä hänen ympärillään ja uloimpina terälehdet kädet levällään. Joku lentää kimalaisena. Mihin siitepöly tarttuu? Arkista löytyvät osien oikeat nimet.",
+     "stuck": "Lähde ulkoreunasta kohti keskustaa. Uloimpana ovat vihreät lehdet, sisimpänä osa, josta tulee hedelmä."
+    }
+   }
   }
  }
 }

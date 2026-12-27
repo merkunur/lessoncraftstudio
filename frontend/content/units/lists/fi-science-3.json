@@ -29,9 +29,11 @@
     },
     {
      "point": "3:herbarium",
-     "needs": "fi-science-6",
      "title": "Kasvio: kerään, prässään ja nimeän",
-     "line": "YM.3-6.S4 YM.3-6.T15 YM.3-6.T5"
+     "line": "YM.3-6.S4 YM.3-6.T15 YM.3-6.T5",
+     "types": [
+      "G3-048"
+     ]
     },
     {
      "point": "3:identify-meadow-plants",
@@ -59,9 +61,11 @@
     },
     {
      "point": "3:uses-of-the-forest",
-     "needs": "fi-science-7",
      "title": "Puun matka: metsästä kirjaksi, taloksi ja lämmöksi",
-     "line": "YM.3-6.S5 YM.3-6.S6 YM.3-6.T7"
+     "line": "YM.3-6.S5 YM.3-6.S6 YM.3-6.T7",
+     "types": [
+      "G3-049"
+     ]
     },
     {
      "point": "3:camouflage",
@@ -93,9 +97,11 @@
     },
     {
      "point": "3:saimaa-ringed-seal",
-     "needs": "fi-science-8",
-     "title": "Saimaannorppa: maailman ainoa kotijärvi",
-     "line": "YM.3-6.S6 YM.3-6.T15 YM.3-6.T3"
+     "title": "Saimaannorppa: koti vain yhdessä järvessä",
+     "line": "YM.3-6.S6 YM.3-6.T15 YM.3-6.T3",
+     "types": [
+      "G3-050"
+     ]
     },
     {
      "point": "3:species-that-came-back",
@@ -312,9 +318,11 @@
     },
     {
      "point": "3:why-the-seasons-change",
-     "needs": "fi-science-9",
      "title": "Miksi vuodenajat vaihtuvat?",
-     "line": "YM.3-6.S5 YM.3-6.T13 YM.3-6.T6"
+     "line": "YM.3-6.S5 YM.3-6.T13 YM.3-6.T6",
+     "types": [
+      "G3-082"
+     ]
     },
     {
      "point": "3:people-in-space-timeline",
@@ -549,14 +557,6 @@
    "weeks": 2,
    "points": [
     {
-     "point": "3:thermometer",
-     "types": [
-      "G3-345"
-     ],
-     "title": "Lämpötilan mittaaminen: luen asteikon",
-     "line": "YM.3-6.S5 YM.3-6.T5"
-    },
-    {
      "point": "3:weather-data",
      "types": [
       "G3-864"
@@ -590,9 +590,11 @@
     },
     {
      "point": "3:finnish-rocks",
-     "needs": "fi-science-10",
      "title": "Graniitti ja muut kivet: kolme väriä yhdessä kivessä",
-     "line": "YM.3-6.S4 YM.3-6.S5 YM.3-6.T18"
+     "line": "YM.3-6.S4 YM.3-6.S5 YM.3-6.T18",
+     "types": [
+      "G3-164"
+     ]
     }
    ]
   },
@@ -604,7 +606,7 @@
    "subject": "science",
    "metaTitle": "Ympäristöoppi 3. luokka: Suomen kartta ja maakunnat",
    "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Mittakaava, 19 maakuntaa, kaupungit, järvet ja joet, Euroopan maat ja maanosat ja valtameret.",
-   "weeks": 4,
+   "weeks": 3,
    "points": [
     {
      "point": "3:map-types",
@@ -716,9 +718,11 @@
     },
     {
      "point": "3:baltic-sea-care",
-     "needs": "fi-science-11",
      "title": "Itämeri voi huonosti: mitä voimme tehdä?",
-     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T6"
+     "line": "YM.3-6.S6 YM.3-6.T3 YM.3-6.T6",
+     "types": [
+      "G3-165"
+     ]
     },
     {
      "point": "3:pond-dipping-field-sheet",
@@ -806,7 +810,7 @@
    "subject": "science",
    "metaTitle": "Ympäristöoppi 3. luokka: Kestävä kehitys | Jaksosuunnitelma",
    "metaDescription": "Ympäristöoppi 3. luokka: {L} oppituntia {W} viikoksi. Oppilaat mittaavat ruokahävikkiä, vertaavat ostoksia ja kulkutapoja ja toteuttavat luokan ympäristöprojektin.",
-   "weeks": 2,
+   "weeks": 3,
    "points": [
     {
      "point": "3:weigh-food-waste",
@@ -858,9 +862,11 @@
     },
     {
      "point": "3:climate-is-changing",
-     "needs": "fi-science-12",
      "title": "Sää vai ilmasto? Mitä Suomessa on jo muuttunut",
-     "line": "YM.3-6.S6 YM.3-6.T6 YM.3-6.T14"
+     "line": "YM.3-6.S6 YM.3-6.T6 YM.3-6.T14",
+     "types": [
+      "G3-166"
+     ]
     },
     {
      "point": "3:class-environment-plan",

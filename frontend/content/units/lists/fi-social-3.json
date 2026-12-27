@@ -9,7 +9,7 @@
    "subject": "social",
    "metaTitle": "Kivikausi Suomessa 3. luokka: tehtäviä | Jaksosuunnitelma",
    "metaDescription": "Kivikausi 3. luokalla: {L} oppituntia {W} viikoksi. Jään sulaminen, ensimmäiset asukkaat, kalliomaalaukset, vanhat uskomukset ja museo tutkimustehtävinä.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "3:primary-secondary",
@@ -72,12 +72,12 @@
   {
    "id": "fi3-yht-suomi",
    "slug": "itsenainen-suomi-ja-kunta-3-luokka",
-   "title": "Suomi 1917 ja kuka päättää?",
+   "title": "Itsenäinen Suomi ja yhteiset päätökset",
    "grade": "3",
    "subject": "social",
    "metaTitle": "Suomen itsenäisyys ja päätöksenteko 3. luokka",
    "metaDescription": "Kunta, eduskunta ja presidentti 3. luokalla: {L} oppituntia {W} viikoksi. Miten Suomi itsenäistyi, kuka päättää mistäkin ja mitä verorahoilla tehdään.",
-   "weeks": 4,
+   "weeks": 6,
    "points": [
     {
      "point": "3:finland-becomes-independent",
@@ -229,7 +229,7 @@
    "subject": "social",
    "metaTitle": "Katsomusaineet 3. luokka: pohdimme yhdessä",
    "metaDescription": "Uskonto ja elämänkatsomustieto 3. luokka: {L} yhteistä oppituntia {W} viikoksi. Oppilaat arvioivat väitteitä, punnitsevat pulmia ja tekevät sopimuksen.",
-   "weeks": 7,
+   "weeks": 6,
    "points": [
     {
      "point": "3:claim-and-reason",
@@ -299,12 +299,12 @@
   },
   {
    "id": "fi3-yht-oikeudet",
-   "slug": "ihmisoikeudet-ja-monta-kansaa-3-luokka",
-   "title": "Oikeudet ja Suomen monta kansaa",
+   "slug": "lapsen-oikeudet-ja-yhteiselo-3-luokka",
+   "title": "Lapsen oikeudet ja reilu yhteiselo",
    "grade": "3",
    "subject": "social",
-   "metaTitle": "Lapsen oikeudet ja Suomen vähemmistöt 3. luokka",
-   "metaDescription": "Lapsen oikeudet 3. luokalla: {L} oppituntia {W} viikoksi. Lapsen oikeuksien sopimus, ihmisarvo, riidan sopiminen, muuttajat ja Suomen kansallisvähemmistöt.",
+   "metaTitle": "Lapsen oikeudet ja ihmisoikeudet 3. luokka",
+   "metaDescription": "Lapsen oikeudet 3. luokalla: {L} oppituntia {W} viikoksi. Lapsen oikeuksien sopimus, ihmisoikeudet, ihmisarvo, riidan sovittelu ja se, miksi muutetaan.",
    "weeks": 5,
    "points": [
     {
@@ -354,7 +354,9 @@
      ],
      "title": "Miksi ihmiset muuttavat?",
      "line": "YM.3-6.S3 YM.3-6.S6 ET.3-6.S2"
-    },
+    }
+   ],
+   "held": [
     {
      "point": "2:five-national-minorities",
      "types": [
@@ -381,7 +383,7 @@
    "subject": "social",
    "metaTitle": "Kotiseutu 3. luokka: kotiseudun historia | Jaksosuunnitelma",
    "metaDescription": "Kotiseudun historia 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat tekevät aikajanan omasta paikkakunnasta ja tutkivat rakennuksia, esineitä ja pyykkipäivää.",
-   "weeks": 4,
+   "weeks": 5,
    "points": [
     {
      "point": "3:local-history-timeline",
@@ -412,7 +414,7 @@
      "types": [
       "G3-205"
      ],
-     "title": "Olavinlinna, Suomenlinna ja puu-Rauma",
+     "title": "Olavinlinna, Suomenlinna ja Vanha Rauma",
      "line": "YM.3-6.S6 YM.3-6.S3 YM.3-6.T7"
     },
     {
@@ -441,7 +443,7 @@
    "subject": "social",
    "metaTitle": "Mediataidot ja raha 3. luokka: tehtäviä | Jaksosuunnitelma",
    "metaDescription": "Mediataidot ja raha 3. luokalla: {L} oppituntia {W} viikoksi. Oppilaat kirjoittavat uutisen, tarkistavat lähteen, tutkivat muokattuja kuvia ja tekevät budjetin.",
-   "weeks": 3,
+   "weeks": 4,
    "points": [
     {
      "point": "3:news-five-questions",
@@ -473,7 +475,8 @@
       "G3-816"
      ],
      "title": "Ryhmäviesti: miten toinen ymmärtää sen?",
-     "line": "YM.3-6.T11 YM.3-6.T10 YM.3-6.S2"
+     "line": "YM.3-6.T11 YM.3-6.T10 YM.3-6.S2",
+     "id": "ryhmaviesti"
     },
     {
      "point": "3:budget",

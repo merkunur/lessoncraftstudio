@@ -1620,6 +1620,9 @@
   "G2-028": {
    "family": "maps"
   },
+  "G2-029": {
+   "family": "maps"
+  },
   "G2-033": {
    "family": "science-sort"
   },
@@ -3039,11 +3042,17 @@
   "G3-004": {
    "family": "sentence-building"
   },
+  "G3-021": {
+   "family": "animal-fact-file"
+  },
   "G3-022": {
    "family": "animal-fact-file"
   },
   "G3-023": {
    "family": "healthy-habits"
+  },
+  "G3-025": {
+   "family": "science-sequence"
   },
   "G3-026": {
    "family": "graphing-data"
@@ -3071,6 +3080,12 @@
   },
   "G3-042": {
    "family": "maps"
+  },
+  "G3-049": {
+   "family": "science-sequence"
+  },
+  "G3-050": {
+   "family": "animal-fact-file"
   },
   "G3-051": {
    "family": "phonological-awareness"
@@ -3153,6 +3168,9 @@
   },
   "G3-081": {
    "family": "maps"
+  },
+  "G3-082": {
+   "family": "seasons"
   },
   "G3-083": {
    "family": "sorting-categories"
@@ -3359,6 +3377,15 @@
   "G3-163": {
    "family": "verb-forms"
   },
+  "G3-164": {
+   "family": "science-sort"
+  },
+  "G3-165": {
+   "family": "science-sequence"
+  },
+  "G3-166": {
+   "family": "graphing-data"
+  },
   "G3-173": {
    "family": "mental-math"
   },
@@ -3373,6 +3400,19 @@
   },
   "G3-184": {
    "family": "multiplication-tables"
+  },
+  "G3-188": {
+   "family": "matching"
+  },
+  "G3-189": {
+   "family": "story-sequencing"
+  },
+  "G3-192": {
+   "family": "sorting-categories"
+  },
+  "G3-193": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-201": {
    "family": "matching"
@@ -3417,6 +3457,9 @@
    "family": "science-sequence"
   },
   "G3-218": {
+   "family": "science-sequence"
+  },
+  "G3-219": {
    "family": "science-sequence"
   },
   "G3-220": {
@@ -3809,6 +3852,9 @@
   "G3-422": {
    "family": "science-match"
   },
+  "G3-426": {
+   "family": "story-sequencing"
+  },
   "G3-427": {
    "family": "story-sequencing"
   },
@@ -3819,8 +3865,15 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-430": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-431": {
    "family": "sorting-categories"
+  },
+  "G3-432": {
+   "family": "maps"
   },
   "G3-436": {
    "family": "spelling-rules"

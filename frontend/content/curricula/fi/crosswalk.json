@@ -27178,7 +27178,7 @@
     },
     {
      "id": "YM.3-6.T2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-6"
     },
     {
@@ -27329,6 +27329,11 @@
      "id": "US.3-6.S2",
      "rel": "teaches",
      "grade": "3-6"
+    },
+    {
+     "id": "ET.3-6.T8",
+     "rel": "teaches",
+     "grade": "3-6"
     }
    ],
    "by": "authored",
@@ -27371,6 +27376,11 @@
      "id": "ET.3-6.S2",
      "rel": "prepares",
      "grade": "3-6"
+    },
+    {
+     "id": "US.3-6.T7",
+     "rel": "teaches",
+     "grade": "3-6"
     }
    ],
    "by": "authored",
@@ -27390,6 +27400,11 @@
     },
     {
      "id": "ET.3-6.T4",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "US.3-6.T3",
      "rel": "teaches",
      "grade": "3-6"
     }
@@ -27477,7 +27492,7 @@
     },
     {
      "id": "ET.3-6.T7",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3-6"
     }
    ],

@@ -25,7 +25,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 162,
+    "lessons": 163,
     "parts": 2,
     "partsTaught": 2
    },
@@ -1064,6 +1064,17 @@
            "title": "Keksi laskusta oma tehtävä"
           }
          ]
+        },
+        {
+         "unit": "jarvi-ja-itameri-3-luokka",
+         "unitTitle": "Järvi, Itämeri ja kasvit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Papu kasvaa: mittaan ja piirrän kuvaajan"
+          }
+         ]
         }
        ]
       }
@@ -1074,7 +1085,7 @@
   {
    "id": "ops2014-ymparistooppi",
    "slug": "ops-2014-ymparistooppi-1-3-luokka",
-   "status": "pilot",
+   "status": "live",
    "mode": "parts",
    "registry": "fi",
    "framework": "ops2014-ymparistooppi",
@@ -1091,10 +1102,10 @@
    "metaDescription": "Opetussuunnitelman perusteiden 2014 ympäristöopin tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit ja tehtäväarkit 1.–3. luokalle.",
    "counts": {
     "objectives": 34,
-    "taught": 16,
+    "taught": 33,
     "near": 0,
     "open": 0,
-    "lessons": 183,
+    "lessons": 293,
     "parts": 2,
     "partsTaught": 2
    },
@@ -2101,7 +2112,7 @@
        "state": "taught",
        "counts": {
         "objectives": 19,
-        "taught": 1
+        "taught": 18
        },
        "units": [
         {
@@ -2112,6 +2123,1226 @@
           {
            "n": 5,
            "title": "Lue lämpömittari"
+          }
+         ]
+        },
+        {
+         "unit": "jokaisenoikeudet-ja-metsa-3-luokka",
+         "unitTitle": "Jokaisenoikeudet ja metsä",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jokaisenoikeudet: mitä saan ja mitä en saa tehdä?"
+          },
+          {
+           "n": 2,
+           "title": "Punkkitarkastus retken jälkeen"
+          },
+          {
+           "n": 3,
+           "title": "Kasvio: kerään, prässään ja nimeän"
+          },
+          {
+           "n": 4,
+           "title": "Mikä kasvi? Määrityskaava"
+          },
+          {
+           "n": 5,
+           "title": "Metsän ravintoverkko"
+          },
+          {
+           "n": 6,
+           "title": "Marjoja ja sieniä metsästä: jätän osan seuraavalle"
+          },
+          {
+           "n": 7,
+           "title": "Puun matka: metsästä kirjaksi, taloksi ja lämmöksi"
+          },
+          {
+           "n": 8,
+           "title": "Suojaväri: kuka katoaa taustaan?"
+          }
+         ]
+        },
+        {
+         "unit": "suomen-elaimia-3-luokka",
+         "unitTitle": "Suomen eläimiä",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Suomen suurpedot: karhu, susi, ilves ja ahma"
+          },
+          {
+           "n": 2,
+           "title": "Saimaannorppa: koti vain yhdessä järvessä"
+          },
+          {
+           "n": 3,
+           "title": "Laulujoutsen ja merikotka palasivat"
+          },
+          {
+           "n": 4,
+           "title": "Susi ja koira: sukua mutta erilaisia"
+          },
+          {
+           "n": 5,
+           "title": "Muuttaa, nukkuu vai valvoo: kolme tapaa selvitä talvesta"
+          },
+          {
+           "n": 6,
+           "title": "Hyvä elämä: kana, lehmä, koira ja poro"
+          },
+          {
+           "n": 7,
+           "title": "Perhonen ja sammakko: mitä samaa, mitä eri?"
+          }
+         ]
+        },
+        {
+         "unit": "ihmisen-keho-3-luokka",
+         "unitTitle": "Ihmisen keho ja hyvinvointi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luuranko ja lihakset"
+          },
+          {
+           "n": 2,
+           "title": "Sydän ja syke: mittaan pulssin"
+          },
+          {
+           "n": 3,
+           "title": "Keuhkot: mitä tapahtuu, kun hengitän?"
+          },
+          {
+           "n": 4,
+           "title": "Ruoan matka suusta suolistoon"
+          },
+          {
+           "n": 5,
+           "title": "Uni, ruutu ja liike: vuorokauteni värein"
+          },
+          {
+           "n": 6,
+           "title": "Mieli ja keho: mikä tekee hyvää?"
+          },
+          {
+           "n": 7,
+           "title": "Suuri tunne: nimeän ja rauhoitan"
+          },
+          {
+           "n": 8,
+           "title": "Uusi elämä: hedelmöityneestä munasolusta vauvaksi"
+          }
+         ]
+        },
+        {
+         "unit": "turvataidot-ja-ensiapu-3-luokka",
+         "unitTitle": "Turvataidot ja ensiapu",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ensiapu: haava, nenäverenvuoto ja palovamma"
+          },
+          {
+           "n": 2,
+           "title": "Myrkytys: en koske, kysyn aikuiselta, soitan"
+          },
+          {
+           "n": 3,
+           "title": "Minun rajani ja sinun rajasi"
+          },
+          {
+           "n": 4,
+           "title": "Hyvä salaisuus, paha salaisuus"
+          },
+          {
+           "n": 5,
+           "title": "Kaveri painostaa: osaan sanoa ei"
+          },
+          {
+           "n": 6,
+           "title": "Kiusaaminen ja nettikiusaaminen: mitä teemme?"
+          },
+          {
+           "n": 7,
+           "title": "Turvallisesti netissä"
+          }
+         ]
+        },
+        {
+         "unit": "avaruus-ja-vuodenajat-3-luokka",
+         "unitTitle": "Avaruus ja vuodenajat",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mikä kiertää mitä? Aurinko, Maa ja Kuu mallina"
+          },
+          {
+           "n": 3,
+           "title": "Miksi vuodenajat vaihtuvat?"
+          },
+          {
+           "n": 5,
+           "title": "Kompassi ja aurinko: missä on pohjoinen?"
+          }
+         ]
+        },
+        {
+         "unit": "aineet-ja-veden-kierto-3-luokka",
+         "unitTitle": "Aineet, seokset ja veden kierto",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kiinteä, neste vai kaasu?"
+          },
+          {
+           "n": 2,
+           "title": "Vesi vaihtaa olomuotoa"
+          },
+          {
+           "n": 4,
+           "title": "Sekoitamme neljä ainetta: mitä tapahtuu?"
+          },
+          {
+           "n": 5,
+           "title": "Erottelen seoksen: magneetti, vesi ja suodatin"
+          },
+          {
+           "n": 6,
+           "title": "Oma tutkimusraportti: kelluu vai uppoaa?"
+          },
+          {
+           "n": 7,
+           "title": "Mitä viemäriin ei saa laittaa?"
+          }
+         ]
+        },
+        {
+         "unit": "energia-ja-sahko-3-luokka",
+         "unitTitle": "Tuli, sähkö ja energia",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mitä tuli tarvitsee? Palamisen kolme ehtoa"
+          },
+          {
+           "n": 2,
+           "title": "Miten tuli sammutetaan? Kansi, vesi vai sammutuspeite"
+          },
+          {
+           "n": 3,
+           "title": "Kodin poistumissuunnitelma"
+          },
+          {
+           "n": 4,
+           "title": "Suljettu virtapiiri: milloin lamppu syttyy?"
+          },
+          {
+           "n": 5,
+           "title": "Sähköturvallisuus kotona"
+          },
+          {
+           "n": 7,
+           "title": "Energiaketju: koskesta lampuksi"
+          }
+         ]
+        },
+        {
+         "unit": "voima-magneetit-ja-rakenteet-3-luokka",
+         "unitTitle": "Voima, magneetit ja rakenteet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mihin magneetti tarttuu?"
+          },
+          {
+           "n": 2,
+           "title": "Magneetin kohtiot: N ja S"
+          },
+          {
+           "n": 3,
+           "title": "Kitka: liukas vai pitävä?"
+          },
+          {
+           "n": 4,
+           "title": "Painovoima vetää kaiken alas"
+          },
+          {
+           "n": 5,
+           "title": "Ramppi: mikä rullaa pisimmälle?"
+          },
+          {
+           "n": 6,
+           "title": "Keinulauta ja tasapaino"
+          },
+          {
+           "n": 7,
+           "title": "Paperista vahva: taitan, rullaan, laskostan"
+          }
+         ]
+        },
+        {
+         "unit": "laitteet-ja-ohjelmointi-3-luokka",
+         "unitTitle": "Laitteet, jotka toimivat ohjeilla",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Soittokello ja taskulamppu: näin ne toimivat"
+          },
+          {
+           "n": 2,
+           "title": "Mitä ohjelma ohjaa? Laitteita arjessa"
+          },
+          {
+           "n": 3,
+           "title": "Syöte, käsittely, tuloste: pullonpalautusautomaatti"
+          },
+          {
+           "n": 4,
+           "title": "Parempi koulureppu"
+          }
+         ]
+        },
+        {
+         "unit": "saa-ja-kalliopera-3-luokka",
+         "unitTitle": "Sää, ilmasto ja kallioperä",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luokan sääasema: taulukko ja pylväät"
+          },
+          {
+           "n": 2,
+           "title": "Sääennuste: kuka sitä tarvitsee?"
+          },
+          {
+           "n": 3,
+           "title": "Lämmin, kylmä, kuiva, sateinen: ilmasto maailmalla"
+          },
+          {
+           "n": 4,
+           "title": "Maaperän tutkijat: hiekka, savi ja multa"
+          }
+         ]
+        },
+        {
+         "unit": "suomen-kartta-ja-maakunnat-3-luokka",
+         "unitTitle": "Suomi ja maailma kartalla",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä kartta auttaa minua?"
+          },
+          {
+           "n": 2,
+           "title": "Mittakaava: mallista kartaksi"
+          },
+          {
+           "n": 3,
+           "title": "Suomen 19 maakuntaa"
+          },
+          {
+           "n": 4,
+           "title": "Suomen kaupunkeja, järviä ja jokia"
+          },
+          {
+           "n": 5,
+           "title": "Tunturit, vaarat, järvet, pellot ja saaristo"
+          },
+          {
+           "n": 6,
+           "title": "Kuka elää missä? Eläimiä Lapista saaristoon"
+          },
+          {
+           "n": 7,
+           "title": "Missä suomalaiset asuvat?"
+          },
+          {
+           "n": 8,
+           "title": "Naapurit ja Euroopan maita"
+          },
+          {
+           "n": 9,
+           "title": "Maanosat ja valtameret"
+          }
+         ]
+        },
+        {
+         "unit": "kestava-arki-3-luokka",
+         "unitTitle": "Kestävä arki ja yhteinen projekti",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ruokahävikki: punnitsemme koulun lautastähteet"
+          },
+          {
+           "n": 2,
+           "title": "Parasta ennen: haistan, katson, maistan"
+          },
+          {
+           "n": 4,
+           "title": "Ostan harkiten: kumpi on ympäristölle parempi?"
+          },
+          {
+           "n": 5,
+           "title": "T-paidan pitkä matka"
+          },
+          {
+           "n": 6,
+           "title": "Pyörä, bussi, juna vai auto?"
+          },
+          {
+           "n": 7,
+           "title": "Sää vai ilmasto? Mitä Suomessa on jo muuttunut"
+          },
+          {
+           "n": 8,
+           "title": "Luokan ympäristöprojekti"
+          }
+         ]
+        },
+        {
+         "unit": "pyoraily-ja-retki-3-luokka",
+         "unitTitle": "Pyörällä ja retkellä",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pyörän katsastus: jarrut, valot ja heijastimet"
+          },
+          {
+           "n": 2,
+           "title": "Pyöräilijän merkit ja säännöt"
+          },
+          {
+           "n": 3,
+           "title": "Kuollut kulma: ennakoin liikenteessä"
+          },
+          {
+           "n": 4,
+           "title": "Suunnistus koulun pihalla: suuntaan kartan"
+          },
+          {
+           "n": 5,
+           "title": "Suunnittelemme luokkaretken"
+          }
+         ]
+        },
+        {
+         "unit": "jarvi-ja-itameri-3-luokka",
+         "unitTitle": "Järvi, Itämeri ja kasvit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Elämää järvessä"
+          },
+          {
+           "n": 2,
+           "title": "Hauki, sammakko ja sudenkorento: kuka hengittää kiduksilla?"
+          },
+          {
+           "n": 3,
+           "title": "Elämää Itämeressä"
+          },
+          {
+           "n": 4,
+           "title": "Itämeri voi huonosti: mitä voimme tehdä?"
+          },
+          {
+           "n": 5,
+           "title": "Haavimme rannassa: kenttätutkimus"
+          },
+          {
+           "n": 6,
+           "title": "Kukan osat ja niiden tehtävät"
+          },
+          {
+           "n": 7,
+           "title": "Papu kasvaa: mittaan ja piirrän kuvaajan"
+          },
+          {
+           "n": 8,
+           "title": "Pelasta turvallisesti: ojenna pitkä apu"
+          }
+         ]
+        },
+        {
+         "unit": "kivikausi-ja-muinaisuus-3-luokka",
+         "unitTitle": "Kivikausi lähellä kotia",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lähteet: esineitä, jälkiä ja kertomuksia"
+          },
+          {
+           "n": 2,
+           "title": "Jää sulaa ja ensimmäiset ihmiset saapuvat"
+          },
+          {
+           "n": 3,
+           "title": "Kivikauden ihmisen vuosi"
+          },
+          {
+           "n": 4,
+           "title": "Kalliomaalaus: hirvi, vene ja ihminen"
+          },
+          {
+           "n": 5,
+           "title": "Aikajana: satoja ja tuhansia vuosia"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+         "unitTitle": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Väite ja perustelu: mikä vakuuttaa?"
+          },
+          {
+           "n": 5,
+           "title": "Kaksi näkökulmaa samaan asiaan"
+          }
+         ]
+        },
+        {
+         "unit": "itsenainen-suomi-ja-kunta-3-luokka",
+         "unitTitle": "Itsenäinen Suomi ja yhteiset päätökset",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Äänestämme ja laskemme äänet"
+          },
+          {
+           "n": 5,
+           "title": "Kuka auttaa missäkin?"
+          }
+         ]
+        },
+        {
+         "unit": "uskonnot-ja-katsomukset-3-luokka",
+         "unitTitle": "Uskontojen juuret ja juhlat Suomessa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Tutkimme juhlaa ja kerromme siitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-ja-yhteiselo-3-luokka",
+         "unitTitle": "Lapsen oikeudet ja reilu yhteiselo",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Ulkona porukasta ja mukaan"
+          },
+          {
+           "n": 5,
+           "title": "Taas sovussa: riidan sovittelu"
+          },
+          {
+           "n": 6,
+           "title": "Miksi ihmiset muuttavat?"
+          }
+         ]
+        },
+        {
+         "unit": "kotiseudun-historia-3-luokka",
+         "unitTitle": "Kotiseudun tarina",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Oman paikkakunnan aikajana"
+          },
+          {
+           "n": 2,
+           "title": "Mitä paikkakuntamme muistaa? Patsaat, laatat ja kadunnimet"
+          },
+          {
+           "n": 3,
+           "title": "Elämää sata vuotta sitten ja nyt"
+          },
+          {
+           "n": 5,
+           "title": "Vanhat esineet kertovat"
+          },
+          {
+           "n": 6,
+           "title": "Pyykkilaudasta pesukoneeseen"
+          }
+         ]
+        },
+        {
+         "unit": "media-uutiset-ja-raha-3-luokka",
+         "unitTitle": "Uutiset, lähteet ja oma budjetti",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Voiko tähän luottaa? Tarkistan lähteen"
+          },
+          {
+           "n": 3,
+           "title": "Muokattu kuva: onko kukaan oikeasti tuollainen?"
+          },
+          {
+           "n": 4,
+           "title": "Ryhmäviesti: miten toinen ymmärtää sen?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ops2014-uskonto",
+   "slug": "ops-2014-uskonto-1-3-luokka",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "ops2014-uskonto",
+   "frameworkShort": "OPS 2014",
+   "frameworkTitle": "Perusopetuksen opetussuunnitelman perusteet 2014: Uskonto",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "grade": "1-2,3-6",
+   "gradeLabel": "1.–3. luokka",
+   "subject": "uskonto",
+   "title": "Uskonnon tavoitteet (OPS 2014) ja oppituntimme 1.–3. luokalle",
+   "metaTitle": "OPS 2014: uskonnon tavoitteet ja oppitunnit, 1.–3. luokka",
+   "metaDescription": "Opetussuunnitelman perusteiden 2014 uskonnon tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit ja tehtäväarkit, koko luokalle yhdessä.",
+   "counts": {
+    "objectives": 20,
+    "taught": 15,
+    "near": 0,
+    "open": 0,
+    "lessons": 35,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Uskonto",
+     "items": [
+      {
+       "code": "",
+       "title": "Uskonto, vuosiluokat 1–2",
+       "key": "part-us-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "itsenaisyyspaiva-ja-joulu-1-luokka",
+         "unitTitle": "Itsenäisyyspäivä, Lucia ja joulu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vuoden juhlat järjestyksessä"
+          },
+          {
+           "n": 4,
+           "title": "Adventti, Lucia ja joulu"
+          },
+          {
+           "n": 6,
+           "title": "Kaksi perhettä, kaksi uuttavuotta"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
+         "unitTitle": "Ihmettelemme yhdessä: minä ja maailma",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka minä olen?"
+          },
+          {
+           "n": 2,
+           "title": "Keskustelupiiri: mikä on ystävä?"
+          },
+          {
+           "n": 3,
+           "title": "Mikä on oikein? Keksin lopun"
+          },
+          {
+           "n": 6,
+           "title": "Tutustun kirkkoon ja hautausmaahan"
+          }
+         ]
+        },
+        {
+         "unit": "kevaan-juhlat-1-luokka",
+         "unitTitle": "Kevään juhlat ja monta tapaa juhlia",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laskiainen: mäkeen ja pullalle"
+          },
+          {
+           "n": 2,
+           "title": "Pääsiäinen: kertomus ja tavat"
+          },
+          {
+           "n": 3,
+           "title": "Ramadan ja id al-fitr"
+          },
+          {
+           "n": 5,
+           "title": "Siddhartha ja joutsen"
+          }
+         ]
+        },
+        {
+         "unit": "paatamme-yhdessa-2-luokka",
+         "unitTitle": "Päätämme yhdessä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kaikki ovat yhtä arvokkaita"
+          }
+         ]
+        },
+        {
+         "unit": "juhlat-ja-pyhat-paikat-2-luokka",
+         "unitTitle": "Juhlat, pyhät paikat ja kertomukset",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Valoa pimeään: syksyn ja talven juhlia"
+          },
+          {
+           "n": 2,
+           "title": "Kirkko, moskeija ja synagoga"
+          },
+          {
+           "n": 3,
+           "title": "Hindutemppeli ja buddhalainen temppeli"
+          },
+          {
+           "n": 4,
+           "title": "Diwali: Rama ja Sita"
+          },
+          {
+           "n": 6,
+           "title": "Mooses ja pesah"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+         "unitTitle": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hyvä kysymys: mistä sen voi tietää?"
+          },
+          {
+           "n": 3,
+           "title": "Lupaus ja luottamus"
+          },
+          {
+           "n": 4,
+           "title": "Toisen asemassa"
+          },
+          {
+           "n": 5,
+           "title": "Kultainen sääntö"
+          },
+          {
+           "n": 6,
+           "title": "Kaste, rippijuhla, häät ja hautajaiset"
+          },
+          {
+           "n": 7,
+           "title": "Saa uskoa ja saa olla uskomatta"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Uskonto, vuosiluokat 3–6",
+       "key": "part-us-3-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 12,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "kivikausi-ja-muinaisuus-3-luokka",
+         "unitTitle": "Kivikausi lähellä kotia",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Ukko, Ahti ja Tapio: vanhoja suomalaisia uskomuksia"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+         "unitTitle": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Rehellinen, rohkea, oikeudenmukainen"
+          },
+          {
+           "n": 3,
+           "title": "Pulmakortit: mitä sinä tekisit?"
+          },
+          {
+           "n": 4,
+           "title": "Laupias samarialainen koulun pihalla"
+          },
+          {
+           "n": 7,
+           "title": "Mielipiteen vapaus: kaikkea ei silti saa sanoa"
+          }
+         ]
+        },
+        {
+         "unit": "uskonnot-ja-katsomukset-3-luokka",
+         "unitTitle": "Uskontojen juuret ja juhlat Suomessa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikael Agricola: suomen kirjakielen isä"
+          },
+          {
+           "n": 2,
+           "title": "Juutalaisuus, kristinusko ja islam: mitä yhteistä?"
+          },
+          {
+           "n": 3,
+           "title": "Muhammad ja Koraani"
+          },
+          {
+           "n": 5,
+           "title": "Joulu, id ja hanukka"
+          },
+          {
+           "n": 9,
+           "title": "Tutkimme juhlaa ja kerromme siitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-ja-yhteiselo-3-luokka",
+         "unitTitle": "Lapsen oikeudet ja reilu yhteiselo",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lapsen oikeuksien sopimus"
+          },
+          {
+           "n": 2,
+           "title": "Miksi ihmisoikeudet kirjoitettiin?"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ops2014-elamankatsomustieto",
+   "slug": "ops-2014-elamankatsomustieto-1-3-luokka",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "ops2014-elamankatsomustieto",
+   "frameworkShort": "OPS 2014",
+   "frameworkTitle": "Perusopetuksen opetussuunnitelman perusteet 2014: Elämänkatsomustieto",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "grade": "1-2,3-6",
+   "gradeLabel": "1.–3. luokka",
+   "subject": "elamankatsomustieto",
+   "title": "Elämänkatsomustiedon tavoitteet (OPS 2014) ja oppituntimme 1.–3. luokalle",
+   "metaTitle": "OPS 2014: elämänkatsomustiedon tavoitteet, 1.–3. luokka",
+   "metaDescription": "Opetussuunnitelman perusteiden 2014 elämänkatsomustiedon tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit, koko luokalle yhdessä.",
+   "counts": {
+    "objectives": 19,
+    "taught": 19,
+    "near": 0,
+    "open": 0,
+    "lessons": 50,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Elämänkatsomustieto",
+     "items": [
+      {
+       "code": "",
+       "title": "Elämänkatsomustieto, vuosiluokat 1–2",
+       "key": "part-et-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "pihakartta-ja-lahiymparisto-1-luokka",
+         "unitTitle": "Pihakartta ja lähiympäristö",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Pidämme huolta lähipaikastamme"
+          }
+         ]
+        },
+        {
+         "unit": "meidan-luokka-1-luokka",
+         "unitTitle": "Meidän luokka",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Säännöt eri paikoissa: miksi ne ovat?"
+          },
+          {
+           "n": 4,
+           "title": "Luokkakokous ja oppilaskunta"
+          },
+          {
+           "n": 5,
+           "title": "Reilu, rehellinen ja auttavainen"
+          }
+         ]
+        },
+        {
+         "unit": "itsenaisyyspaiva-ja-joulu-1-luokka",
+         "unitTitle": "Itsenäisyyspäivä, Lucia ja joulu",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Itsenäisyyspäivä 6.12.: Suomi täyttää vuosia"
+          },
+          {
+           "n": 4,
+           "title": "Adventti, Lucia ja joulu"
+          },
+          {
+           "n": 6,
+           "title": "Kaksi perhettä, kaksi uuttavuotta"
+          }
+         ]
+        },
+        {
+         "unit": "media-ja-raha-1-luokka",
+         "unitTitle": "Media, raha ja omat valinnat",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Totta vai satua?"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
+         "unitTitle": "Ihmettelemme yhdessä: minä ja maailma",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuka minä olen?"
+          },
+          {
+           "n": 2,
+           "title": "Keskustelupiiri: mikä on ystävä?"
+          },
+          {
+           "n": 3,
+           "title": "Mikä on oikein? Keksin lopun"
+          },
+          {
+           "n": 6,
+           "title": "Tutustun kirkkoon ja hautausmaahan"
+          }
+         ]
+        },
+        {
+         "unit": "kevaan-juhlat-1-luokka",
+         "unitTitle": "Kevään juhlat ja monta tapaa juhlia",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laskiainen: mäkeen ja pullalle"
+          },
+          {
+           "n": 2,
+           "title": "Pääsiäinen: kertomus ja tavat"
+          },
+          {
+           "n": 3,
+           "title": "Ramadan ja id al-fitr"
+          },
+          {
+           "n": 6,
+           "title": "Vappu, äitienpäivä, kevätjuhla ja juhannus"
+          }
+         ]
+        },
+        {
+         "unit": "paatamme-yhdessa-2-luokka",
+         "unitTitle": "Päätämme yhdessä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minun mielipiteeni, sinun mielipiteesi: teemme luokkasopimuksen"
+          },
+          {
+           "n": 2,
+           "title": "Enemmistö päättää, entä muut?"
+          },
+          {
+           "n": 3,
+           "title": "Lait, jotka koskevat kaikkia"
+          },
+          {
+           "n": 6,
+           "title": "Kylätalkoot: kuka tekee mitäkin?"
+          }
+         ]
+        },
+        {
+         "unit": "juhlat-ja-pyhat-paikat-2-luokka",
+         "unitTitle": "Juhlat, pyhät paikat ja kertomukset",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Valoa pimeään: syksyn ja talven juhlia"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+         "unitTitle": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Hyvä kysymys: mistä sen voi tietää?"
+          },
+          {
+           "n": 3,
+           "title": "Lupaus ja luottamus"
+          },
+          {
+           "n": 5,
+           "title": "Kultainen sääntö"
+          },
+          {
+           "n": 6,
+           "title": "Kaste, rippijuhla, häät ja hautajaiset"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Elämänkatsomustieto, vuosiluokat 3–6",
+       "key": "part-et-3-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 10
+       },
+       "units": [
+        {
+         "unit": "kestava-arki-3-luokka",
+         "unitTitle": "Kestävä arki ja yhteinen projekti",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Luokan ympäristöprojekti"
+          }
+         ]
+        },
+        {
+         "unit": "kivikausi-ja-muinaisuus-3-luokka",
+         "unitTitle": "Kivikausi lähellä kotia",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kivikauden ihmisen vuosi"
+          },
+          {
+           "n": 4,
+           "title": "Kalliomaalaus: hirvi, vene ja ihminen"
+          },
+          {
+           "n": 6,
+           "title": "Ukko, Ahti ja Tapio: vanhoja suomalaisia uskomuksia"
+          },
+          {
+           "n": 7,
+           "title": "Museo ja arkisto säilyttävät muistoja"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+         "unitTitle": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Väite ja perustelu: mikä vakuuttaa?"
+          },
+          {
+           "n": 2,
+           "title": "Rehellinen, rohkea, oikeudenmukainen"
+          },
+          {
+           "n": 3,
+           "title": "Pulmakortit: mitä sinä tekisit?"
+          },
+          {
+           "n": 4,
+           "title": "Laupias samarialainen koulun pihalla"
+          },
+          {
+           "n": 5,
+           "title": "Kaksi näkökulmaa samaan asiaan"
+          },
+          {
+           "n": 6,
+           "title": "Humanismi: katsomus ilman jumalaa"
+          },
+          {
+           "n": 8,
+           "title": "Sopimus: kirjoitamme sen yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "uskonnot-ja-katsomukset-3-luokka",
+         "unitTitle": "Uskontojen juuret ja juhlat Suomessa",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikael Agricola: suomen kirjakielen isä"
+          },
+          {
+           "n": 2,
+           "title": "Juutalaisuus, kristinusko ja islam: mitä yhteistä?"
+          },
+          {
+           "n": 3,
+           "title": "Muhammad ja Koraani"
+          },
+          {
+           "n": 4,
+           "title": "Mihin uskontoon sana kuuluu?"
+          },
+          {
+           "n": 5,
+           "title": "Joulu, id ja hanukka"
+          },
+          {
+           "n": 6,
+           "title": "Kun lapsi saa nimen"
+          },
+          {
+           "n": 7,
+           "title": "Siddharthasta tulee Buddha"
+          },
+          {
+           "n": 8,
+           "title": "Ikoni, kuviot, mandala ja kirkon maalaukset"
+          },
+          {
+           "n": 9,
+           "title": "Tutkimme juhlaa ja kerromme siitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-ja-yhteiselo-3-luokka",
+         "unitTitle": "Lapsen oikeudet ja reilu yhteiselo",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lapsen oikeuksien sopimus"
+          },
+          {
+           "n": 2,
+           "title": "Miksi ihmisoikeudet kirjoitettiin?"
+          },
+          {
+           "n": 4,
+           "title": "Ulkona porukasta ja mukaan"
+          }
+         ]
+        },
+        {
+         "unit": "kotiseudun-historia-3-luokka",
+         "unitTitle": "Kotiseudun tarina",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Olavinlinna, Suomenlinna ja Vanha Rauma"
           }
          ]
         }

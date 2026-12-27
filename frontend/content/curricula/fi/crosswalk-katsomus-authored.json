@@ -1663,9 +1663,13 @@
     {
      "id": "ET.3-6.S2",
      "rel": "prepares"
+    },
+    {
+     "id": "US.3-6.T7",
+     "rel": "teaches"
     }
    ],
-   "why": "T6: Judaism, Christianity and Islam."
+   "why": "T6: Judaism, Christianity and Islam. US T7: ten minutes in roles, hosts and visitors at the door of a church, a mosque and a synagogue: how a visitor behaves and what it says when something is holy to the other."
   },
   "3:muhammad-and-the-quran": {
    "rows": [
@@ -1765,10 +1769,10 @@
     },
     {
      "id": "ET.3-6.T7",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "T4: finding, judging and using information from two sources; T14 trustworthy information; the group forms its own question. The children plan how to study a festival; judging their own learning is not asked."
+   "why": "T4: finding, judging and using information from two sources; T14 trustworthy information; the group forms its own question. The children plan how to study a festival; judging their own learning is not asked. ET T7: after the presentation the pupil assesses its own research plan: what it learned and what it would do differently next time."
   },
   "3:claim-and-reason": {
    "rows": [
@@ -1822,9 +1826,13 @@
     {
      "id": "ET.3-6.T4",
      "rel": "teaches"
+    },
+    {
+     "id": "US.3-6.T3",
+     "rel": "teaches"
     }
    ],
-   "why": "T8: ethical principles that unite religions; ET T4 responsibility for other people."
+   "why": "T8: ethical principles that unite religions; ET T4 responsibility for other people. US T3: the story is told as a parable (vertaus): the road and the traveller stand for more than themselves; the pupils say what they mean in the school yard. The form of religious language, no doctrine."
   },
   "3:see-a-question-differently": {
    "rows": [
@@ -1852,9 +1860,13 @@
     {
      "id": "US.3-6.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "ET.3-6.T8",
+     "rel": "teaches"
     }
    ],
-   "why": "S2 names different views of life; US S2 having no religion."
+   "why": "S2 names different views of life; US S2 having no religion. ET T8: a talking circle, \"Minusta hyvä elämä on …, koska …\"; the next speaker repeats the thought before it before giving its own."
   },
   "3:freedom-of-opinion": {
    "rows": [

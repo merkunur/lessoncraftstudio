@@ -62,3 +62,5 @@ module.exports = {
  "riimisanat-g2674-5": "Etsi runosta sanat, jotka rimmaavat.",
  "luetun-ymmartaminen-g2768-4": "Etsi riimit ja sanan vahvin tavu."
 };
+// (fi-units-world-3) further copies
+Object.assign(module.exports, require('./sub-hand.fi-world-3.js'));

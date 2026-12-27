@@ -1,0 +1,3144 @@
+{
+ "$comment": "What the readers of the checks ruled for 3. luokka, ympäristöoppi, yhteiskunta and katsomusaineet (batch fi-units-world-3, 2026-12-27). Laid over lists/fi.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "pickCards": {
+  "fi3-ymp-metsa|G3-083": {
+   "A": [
+    "^Olet\\stelttaretkellä\\.\\sMihin\\starvitset\\smaanomistajan\\sluvan\\?.* → nuotion\\stekemiseen$",
+    "^Tavallisia\\skukkia\\ssaa\\spoimia\\smetsästä\\silman\\slupaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Haluat\\ssammalta\\saskarteluun\\.\\sMitä\\steet\\?.* → kysyn\\sluvan\\smaanomistajalta$",
+    "^Hiljaa\\skulkeva\\sretkeläinen\\shäiritsee\\seläimiä\\svähemmän\\skuin\\smeluava\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-metsa|G3-872": {
+   "A": [
+    "^Mistä\\spunkki\\slöytyy\\susein\\?.* → polvitaipeesta$",
+    "^Omalla\\spihalla\\sei\\svoi\\solla\\spunkkeja\\..* → väärin$"
+   ],
+   "B": [
+    "^Huomaat\\spunkin\\snilkassasi\\.\\sMitä\\steet\\?.* → kerron\\sheti\\saikuiselle$",
+    "^Punkki\\sodottaa\\sruohikossa,\\settä\\sjoku\\skulkee\\sohi\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-metsa|G3-213": {
+   "A": [
+    "^Määrityskaava\\skysyy:\\s”Onko\\skukka\\skeltainen\\?”\\sKasvisi\\skukka\\son\\svalkoinen\\.\\sMitä\\steet\\?.* → seuraan\\sei-\\u2060?nuolta$",
+    "^Määrityskaava\\stoimii,\\svaikka\\skasvia\\sei\\skatso\\starkasti\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\smäärityskaavan\\slopussa\\son\\?.* → kasvin\\snimi$",
+    "^Kahdella\\seri\\skasvilla\\svoi\\solla\\ssamanvärinen\\skukka\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-metsa|G3-713": {
+   "A": [
+    "^Jänis\\ssyö\\sruohoa,\\sja\\silves\\ssyö\\sjäniksen\\.\\sRuoho\\skuivuu\\.\\sMitä\\silvekselle\\skäy\\slopulta\\?.* → sen\\sruoka\\svähenee$",
+    "^Sama\\seläin\\svoi\\skuulua\\smoneen\\sravintoketjuun\\..* → oikein$"
+   ],
+   "B": [
+    "^Myyriä\\son\\stänä\\svuonna\\shyvin\\svähän\\.\\sKuka\\skärsii\\ssiitä\\seniten\\?.* → pöllö$",
+    "^Jos\\shyönteiset\\shäviävät,\\smetsän\\slinnuille\\sjää\\senemmän\\sruokaa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-metsa|G3-084": {
+   "A": [
+    "^Taulukossa\\son\\syhden\\sperheen\\spuolukkasaalis\\.\\sMinä\\svuonna\\spuolukkaa\\stuli\\seniten\\?.* → vuonna\\s2023$",
+    "^Tuntematonta\\ssientä\\sei\\ssyödä\\..* → oikein$"
+   ],
+   "B": [
+    "^Löydät\\spaljon\\skantarelleja\\.\\sMitä\\steet\\?.* → jätän\\spienimmät\\skasvamaan$",
+    "^Marjapensaan\\soksia\\ssaa\\skatkoa,\\sjotta\\spoimiminen\\son\\shelpompaa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-metsa|G3-598": {
+   "A": [
+    "^Miksi\\smetsäjänis\\son\\stalvella\\svalkoinen\\?.* → se\\sei\\serotu\\slumesta$",
+    "^Iso\\seläin\\sei\\shyödy\\ssuojaväristä\\..* → väärin$"
+   ],
+   "B": [
+    "^Nurmikolle\\sheitettiin\\s20\\spunaista\\sja\\s20\\svihreää\\snauhaa\\.\\sMinuutissa\\slöytyi\\s17\\syhtä\\sväriä\\sja\\s6\\stoista\\.\\sKumpia\\slöytyi\\s17\\?.* → punaisia$",
+    "^Täplät\\sauttavat\\silvestä\\spiiloutumaan\\smetsässä\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-021": {
+   "A": [
+    "^Mikä\\ssuurpeto\\snukkuu\\stalven\\spesässään\\?.* → karhu$",
+    "^Ilves\\shiipii\\shiljaa\\ssaaliinsa\\slähelle\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\ssuurpeto\\smetsästää\\susein\\slaumassa\\?.* → susi$",
+    "^Susi\\stulee\\smielellään\\sihmisen\\slähelle\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-050": {
+   "A": [
+    "^Mihin\\ssaimaannorppa\\skaivaa\\spesän\\spoikaselleen\\?.* → lumeen\\sjään\\späälle$",
+    "^Saimaannorppia\\selää\\smyös\\sItämeressä\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sSaimaalla\\srajoitetaan\\skeväällä\\sverkkokalastusta\\?.* → kuutti\\svoi\\stakertua\\sverkkoon$",
+    "^Vähäluminen\\stalvi\\son\\snorpan\\spoikaselle\\svaikea\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-022": {
+   "A": [
+    "^Mikä\\soli\\slaulujoutsenelle\\svaarallisinta\\sennen\\skuin\\sse\\srauhoitettiin\\?.* → metsästys$",
+    "^Rauhoitetun\\slinnun\\spesästä\\ssaa\\sottaa\\syhden\\smunan\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\smerikotkille\\svietiin\\sennen\\stalvella\\sruokaa\\?.* → kaloissa\\soli\\sympäristömyrkkyjä$",
+    "^Rauhoitettua\\slintua\\sei\\ssaa\\smetsästää\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-924": {
+   "A": [
+    "^Mikä\\seläin\\svaipuu\\stalveksi\\shorrokseen\\?.* → siili$",
+    "^Talviunessa\\skarhu\\son\\syhtä\\skylmä\\skuin\\slumi\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\seläin\\son\\stalven\\skohmeessa\\?.* → sammakko$",
+    "^Talitiainen\\smuuttaa\\stalveksi\\setelään\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-085": {
+   "A": [
+    "^Koira\\son\\sollut\\syksin\\skoko\\späivän\\sja\\shaukkuu\\.\\sMitä\\ssiltä\\spuuttuu\\?.* → seuraa\\sja\\sliikuntaa$",
+    "^Poro\\skaivaa\\stalvella\\sjäkälää\\slumen\\salta\\..* → oikein$"
+   ],
+   "B": [
+    "^Kanalassa\\son\\skorkealla\\sorsi\\.\\sMihin\\skana\\starvitsee\\ssitä\\?.* → nukkumiseen$",
+    "^Lehmä\\sviihtyy\\sparhaiten\\saivan\\syksin\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-elaimet|G3-393": {
+   "A": [
+    "^Kumpi\\son\\sensin\\stoukka\\sja\\ssitten\\skotelo\\?.* → perhonen$",
+    "^Nuori\\snuijapää\\shengittää\\skiduksilla\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\snuijapäällä\\son,\\smutta\\saikuisella\\ssammakolla\\sei\\?.* → pyrstö$",
+    "^Nuijapää\\smuuttuu\\skotelossa\\ssammakoksi\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-keho|G3-215": {
+   "A": [
+    "^Mikä\\sluu\\ssuojaa\\saivoja\\?.* → kallo$",
+    "^Lihas\\sosaa\\svetää\\smutta\\sei\\styöntää\\..* → oikein$"
+   ],
+   "B": [
+    "^Nostat\\slasin\\ssuulle\\.\\sMikä\\snivel\\staipuu\\ssilloin\\seniten\\?.* → kyynärpää$",
+    "^Murtunut\\sluu\\sei\\svoi\\senää\\sparantua\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-keho|G3-216": {
+   "A": [
+    "^Mistä\\spulssin\\stuntee\\shelposti\\?.* → ranteesta$",
+    "^Sydän\\slyö\\slevossa\\shitaammin\\skuin\\sjuostessa\\..* → oikein$"
+   ],
+   "B": [
+    "^Laskit\\s20\\ssykäystä\\s15\\ssekunnissa\\.\\sMontako\\ssykäystä\\stulee\\sminuutissa\\?.* → 80\\ssykäystä$",
+    "^Jos\\ssyke\\snousee\\sjuostessa,\\son\\ssairas\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-keho|G3-023": {
+   "A": [
+    "^Mitä\\skeho\\sottaa\\skeuhkoissa\\silmasta\\?.* → happea$",
+    "^Juostessa\\skeho\\starvitsee\\shappea\\syhtä\\svähän\\skuin\\snukkuessa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\stietä\\silma\\skulkee\\skeuhkoihin\\?.* → henkitorvea\\spitkin$",
+    "^Keuhkot\\sovat\\skaksi\\styhjää\\silmapalloa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-keho|G3-217": {
+   "A": [
+    "^Missä\\sravinto\\ssiirtyy\\svereen\\?.* → ohutsuolessa$",
+    "^Ruoka\\sputoaa\\smahalaukkuun,\\ssiksi\\spää\\salaspäin\\sei\\svoi\\sniellä\\..* → väärin$"
+   ],
+   "B": [
+    "^Minne\\sruoka\\smenee\\smahalaukusta\\?.* → ohutsuoleen$",
+    "^Ruoansulatus\\salkaa\\sjo\\ssuussa\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-keho|G3-604": {
+   "A": [
+    "^Lapsi\\snukahtaa\\skello\\s21\\sja\\sherää\\skello\\s7\\.\\sMontako\\stuntia\\shän\\snukkuu\\?.* → 10\\stuntia$",
+    "^Väsynyt\\slapsi\\soppii\\syhtä\\shyvin\\skuin\\slevännyt\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\sauttaa\\snukahtamaan\\?.* → puhelin\\spois\\sajoissa$",
+    "^Myös\\skävely\\skouluun\\son\\sliikuntaa\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-keho|G3-087": {
+   "A": [
+    "^Missä\\svauva\\skasvaa\\sennen\\ssyntymää\\?.* → kohdussa$",
+    "^Kohdussa\\svauva\\ssaa\\sravintoa\\snapanuoran\\skautta\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\suusi\\selämä\\salkaa\\?.* → munasolusta\\sja\\ssiittiöstä$",
+    "^Vauva\\skasvaa\\ssamassa\\spaikassa,\\sjohon\\sruoka\\smenee\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-turvataidot|G3-953": {
+   "A": [
+    "^Mitä\\stämä\\smerkki\\skertoo\\?.* → aine\\son\\smyrkyllistä$",
+    "^Pesuainetta\\sniellyt\\slapsi\\spitää\\ssaada\\soksentamaan\\..* → väärin$"
+   ],
+   "B": [
+    "^Pikkulapsi\\smaistoi\\spihan\\smarjoja\\sja\\svoi\\shyvin\\.\\sMihin\\saikuinen\\ssoittaa\\sensin\\?.* → Myrkytystietokeskukseen$",
+    "^Vitamiineja\\svoi\\ssyödä\\sniin\\smonta\\skuin\\shaluaa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-turvataidot|G3-728": {
+   "A": [
+    "^Kumpi\\son\\shyvä\\ssalaisuus\\?.* → yllätysjuhla,\\sjoka\\spaljastuu\\spian$",
+    "^Jos\\sensimmäinen\\saikuinen\\sei\\skuuntele,\\sasiasta\\sei\\skannata\\senää\\spuhua\\..* → väärin$"
+   ],
+   "B": [
+    "^Aikuinen\\ssanoo:\\s”Tästä\\set\\skerro\\skenellekään\\.”\\sAsia\\stuntuu\\spahalta\\.\\sMitä\\steet\\?.* → kerron\\stoiselle\\saikuiselle$",
+    "^Pahasta\\ssalaisuudesta\\ssaa\\skertoa,\\svaikka\\solisi\\sluvannut\\solla\\shiljaa\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-turvataidot|G3-876": {
+   "A": [
+    "^Mikä\\son\\spainostamista\\?.* → ”Et\\sole\\skaverini,\\sjos\\set\\stule\\.”$",
+    "^Pyyntö\\sja\\spainostus\\sovat\\ssama\\sasia\\..* → väärin$"
+   ],
+   "B": [
+    "^Kaveri\\shaluaa\\srakennustyömaalle\\.\\sMiten\\ssanot\\sei\\sja\\sehdotat\\smuuta\\?.* → ”En\\stule\\.\\sMennään\\spuistoon\\.”$",
+    "^Hyvä\\skaveri\\stekee\\ssamoin\\skuin\\smuut,\\svaikka\\sei\\shaluaisi\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-turvataidot|G3-969": {
+   "A": [
+    "^Mikä\\son\\skiusaamista\\?.* → Samaa\\slasta\\shaukutaan\\sjoka\\späivä\\.$",
+    "^Jatkuva\\syksin\\sjättäminen\\son\\skiusaamista\\..* → oikein$"
+   ],
+   "B": [
+    "^Luokan\\sviestiryhmään\\stulee\\silkeä\\skuva\\sluokkakaverista\\.\\sMitä\\steet\\?.* → näytän\\ssen\\saikuiselle$",
+    "^Netissä\\stapahtuva\\skiusaaminen\\sei\\skuulu\\skoululle\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-turvataidot|G3-882": {
+   "A": [
+    "^Mitä\\set\\skerro\\snetissä\\svieraalle\\?.* → missä\\skäyn\\skoulua$",
+    "^Profiilikuvasta\\snäkee,\\skuka\\snetissä\\skirjoittaa\\..* → väärin$"
+   ],
+   "B": [
+    "^Viestissä\\slukee:\\s”Voitit\\spuhelimen!\\sAnna\\ssalasana\\sheti\\.”\\sMikä\\sviesti\\son\\?.* → huijaus$",
+    "^Ennen\\skuin\\sjaan\\skuvan\\skaverista,\\skysyn\\saina\\sluvan\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-avaruus|G3-394": {
+   "A": [
+    "^Mikä\\splaneetta\\son\\sMaan\\sja\\sJupiterin\\svälissä\\?.* → Mars$",
+    "^Kaukana\\sAuringosta\\splaneetan\\svuosi\\son\\slyhyt\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\sjättiläisplaneetta\\?.* → Saturnus$",
+    "^Jupiter\\son\\saurinkokunnan\\ssuurin\\splaneetta\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-avaruus|G3-916": {
+   "A": [
+    "^Kuinka\\skauan\\sMaa\\skiertää\\sAuringon\\sympäri\\?.* → vuoden$",
+    "^Kuu\\skiertää\\sMaan\\snoin\\skuukaudessa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\späivä\\sja\\syö\\stulevat\\?.* → Maa\\spyörii\\sitsensä\\sympäri$",
+    "^Kun\\smeillä\\son\\syö,\\sjossain\\smuualla\\son\\späivä\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-avaruus|G3-082": {
+   "A": [
+    "^Miksi\\sSuomessa\\son\\skesällä\\slämmintä\\?.* → pohjoinen\\spuoli\\skallistuu\\sAurinkoon\\späin$",
+    "^Maan\\sakseli\\son\\svinossa\\..* → oikein$"
+   ],
+   "B": [
+    "^Suomessa\\son\\sjoulukuu\\.\\sMikä\\svuodenaika\\son\\sAustraliassa\\?.* → kesä$",
+    "^Rovaniemen\\spohjoispuolella\\son\\skesällä\\söitä,\\sjolloin\\saurinko\\sei\\slaske\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-avaruus|G3-220": {
+   "A": [
+    "^Laika-\\u2060?koira\\slensi\\savaruuteen\\svuonna\\s1957\\sja\\sensimmäinen\\sihminen\\svuonna\\s1961\\.\\sMontako\\svuotta\\soli\\svälissä\\?.* → 4\\svuotta$",
+    "^Avaruudessa\\svoi\\shengittää\\silman\\savaruuspukua\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\stapahtui\\sensin\\?.* → ensimmäinen\\ssatelliitti\\skiersi\\sMaata$",
+    "^Ihminen\\son\\skäynyt\\sMarsissa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-avaruus|G3-432": {
+   "A": [
+    "^Mihin\\ssuuntaan\\skompassin\\sneulan\\smerkitty\\spää\\sosoittaa\\?.* → pohjoiseen$",
+    "^Magneetti\\skompassin\\svieressä\\sei\\svaikuta\\sneulaan\\..* → väärin$"
+   ],
+   "B": [
+    "^Kello\\son\\s12\\skeskellä\\späivää\\.\\sMissä\\ssuunnassa\\saurinko\\son\\sSuomessa\\?.* → etelässä$",
+    "^Kun\\skatsot\\spohjoiseen,\\sitä\\son\\soikealla\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-919": {
+   "A": [
+    "^Mikä\\snäistä\\son\\shuoneessa\\sneste\\?.* → ruokaöljy$",
+    "^Tyhjässä\\slasissa\\sei\\sole\\syhtään\\smitään\\..* → väärin$"
+   ],
+   "B": [
+    "^Kaadat\\sainetta\\skannusta\\slasiin,\\sja\\sse\\sottaa\\slasin\\smuodon\\.\\sPinta\\sjää\\stasaiseksi\\.\\sMikä\\saine\\son\\?.* → neste$",
+    "^Jauho\\son\\sneste,\\skoska\\sse\\svaluu\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-719": {
+   "A": [
+    "^Lätäkkö\\skatoaa\\saurinkoisena\\späivänä\\.\\sMitä\\svesi\\stekee\\?.* → haihtuu$",
+    "^Kylmän\\slasin\\spisarat\\sovat\\svuotaneet\\slasin\\släpi\\..* → väärin$"
+   ],
+   "B": [
+    "^Kylmän\\slasin\\spintaan\\stulee\\spisaroita\\.\\sMitä\\svesihöyry\\stekee\\?.* → tiivistyy$",
+    "^Jää\\sja\\svesihöyry\\sovat\\ssamaa\\sainetta\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-385": {
+   "A": [
+    "^Mikä\\ssaa\\sveden\\shaihtumaan\\sjärvestä\\?.* → auringon\\slämpö$",
+    "^Juomavesi\\son\\svoinut\\sjoskus\\solla\\smerivettä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\spilvi\\ssyntyy\\?.* → tiivistyneestä\\svesihöyrystä$",
+    "^Osa\\ssadevedestä\\simeytyy\\smaahan\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-024": {
+   "A": [
+    "^Mikä\\snäistä\\sliukenee\\sveteen\\?.* → sokeri$",
+    "^Liuennut\\ssuola\\son\\svedessä,\\svaikka\\ssitä\\sei\\snäe\\..* → oikein$"
+   ],
+   "B": [
+    "^Veteen\\skaadettiin\\sruokaöljyä\\.\\sMitä\\stapahtui\\?.* → öljy\\sjäi\\spinnalle$",
+    "^Sokeri\\sliukenee\\slämpimään\\sveteen\\snopeammin\\skuin\\skylmään\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-025": {
+   "A": [
+    "^Hiekan\\sseassa\\son\\srautanauloja\\.\\sMillä\\serotat\\sne\\shelpoimmin\\?.* → magneetilla$",
+    "^Suodatinpaperi\\spysäyttää\\shiekan\\smutta\\späästää\\sveden\\släpi\\..* → oikein$"
+   ],
+   "B": [
+    "^Suola\\son\\sliuennut\\sveteen\\.\\sMiten\\ssaat\\ssuolan\\stakaisin\\?.* → annan\\sveden\\shaihtua$",
+    "^Magneetti\\serottaa\\shiekasta\\smyös\\salumiinin\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-aineet|G3-886": {
+   "A": [
+    "^Mitä\\svessanpönttöön\\ssaa\\slaittaa\\?.* → vessapaperia$",
+    "^Puhdistamosta\\stuleva\\svesi\\son\\svalmista\\sjuomavettä\\..* → väärin$"
+   ],
+   "B": [
+    "^Minne\\svanhat\\slääkkeet\\sviedään\\?.* → apteekkiin$",
+    "^Pönttöön\\sheitetty\\svanupuikko\\sliukenee\\sveteen\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-energia|G3-423": {
+   "A": [
+    "^Palavan\\skynttilän\\späälle\\spannaan\\slasipurkki,\\sja\\sliekki\\ssammuu\\.\\sMikä\\sloppui\\?.* → happi$",
+    "^Puhaltaminen\\ssammuttaa\\snuotion\\shiilet\\..* → väärin$"
+   ],
+   "B": [
+    "^Metsäpalon\\sedestä\\skaadetaan\\spuita\\.\\sMitä\\stulelta\\sviedään\\?.* → palavaa\\sainetta$",
+    "^Tuli\\ssammuu,\\skun\\syksi\\spalamisen\\sehdoista\\spuuttuu\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-energia|G3-424": {
+   "A": [
+    "^Paistinpannussa\\spalaa\\srasva\\.\\sMiten\\saikuinen\\ssammuttaa\\ssen\\?.* → panee\\skannen\\späälle$",
+    "^Savuisessa\\shuoneessa\\smennään\\smatalana\\..* → oikein$"
+   ],
+   "B": [
+    "^Huoneessa\\spalaa\\.\\sMitä\\slapsi\\stekee\\sensin\\?.* → varoittaa\\smuita\\sja\\smenee\\sulos$",
+    "^Sammutuspeite\\sestää\\shappea\\spääsemästä\\stuleen\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-energia|G3-607": {
+   "A": [
+    "^Rappukäytävässä\\son\\ssavua,\\smutta\\somassa\\skodissa\\sei\\spala\\.\\sMitä\\steet\\?.* → pysyn\\skotona\\sja\\spidän\\soven\\skiinni$",
+    "^Palovaroitin\\skuuluu\\skaikkiin\\skoteihin\\..* → oikein$"
+   ],
+   "B": [
+    "^Montako\\sreittiä\\sulos\\skodista\\ssuunnitellaan\\?.* → ainakin\\skaksi$",
+    "^Tulipalossa\\shissi\\son\\snopein\\sja\\sturvallisin\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-energia|G3-723": {
+   "A": [
+    "^Syttyykö\\slamppu\\?.* → ei,\\svirtapiirissä\\son\\saukko$",
+    "^Virta\\skulkee\\svain\\ssuljetussa\\spiirissä\\..* → oikein$"
+   ],
+   "B": [
+    "^Virtapiirissä\\son\\saukko\\.\\sMitä\\ssiihen\\spannaan,\\settä\\slamppu\\ssyttyy\\?.* → metallinen\\sklemmari$",
+    "^Yksi\\sjohto\\spariston\\sja\\slampun\\svälillä\\sriittää\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-energia|G3-724": {
+   "A": [
+    "^Laitteen\\sjohdon\\skuori\\son\\srikki\\.\\sMitä\\steet\\?.* → en\\skoske\\sja\\skerron\\saikuiselle$",
+    "^Märkä\\skäsi\\sei\\shaittaa,\\skun\\skytkee\\slaitteen\\sseinään\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\shiustenkuivaajaa\\sei\\ssaa\\skäyttää\\?.* → kylpyammeessa$",
+    "^Maahan\\spudonneesta\\ssähkölinjasta\\spysytään\\skaukana\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-energia|G3-725": {
+   "A": [
+    "^Mikä\\svoimala\\stekee\\ssähköä\\spolttamatta\\smitään\\?.* → tuulivoimala$",
+    "^Tuuli\\sei\\slopu,\\svaikka\\ssiitä\\stehdään\\ssähköä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\spyörittää\\svesivoimalan\\skoneita\\?.* → virtaava\\svesi$",
+    "^Suomessa\\ssähköä\\sei\\stehdä\\stuulella\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-voimat|G3-585": {
+   "A": [
+    "^Mikä\\snäistä\\starttuu\\smagneettiin\\?.* → rautanaula$",
+    "^Jääkaapin\\soveen\\starttuu\\smagneetti,\\sjoten\\sovessa\\son\\srautaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\sei\\startu\\smagneettiin\\?.* → kuparilanka$",
+    "^Magneetti\\svetää\\sklemmaria,\\svaikka\\sne\\seivät\\svielä\\skosketa\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-voimat|G3-722": {
+   "A": [
+    "^Mitä\\snämä\\smagneetit\\stekevät\\?.* → hylkivät\\stoisiaan$",
+    "^Kun\\smagneetin\\skatkaisee,\\stoinen\\spala\\son\\spelkkää\\sN-\\u2060?kohtiota\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\smagneetit\\stekevät\\stässä\\sasennossa\\?.* → vetävät\\stoisiaan$",
+    "^Jokaisessa\\smagneetissa\\son\\sN-\\u2060?kohtio\\sja\\sS-\\u2060?kohtio\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-voimat|G3-583": {
+   "A": [
+    "^Liukkaalle\\spihalle\\sripotellaan\\shiekkaa\\.\\sMitä\\skitkalle\\stapahtuu\\?.* → se\\skasvaa$",
+    "^Urat\\skengänpohjassa\\slisäävät\\skitkaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Milloin\\spienestä\\skitkasta\\son\\shyötyä\\?.* → kun\\sluistelen$",
+    "^Ilman\\skitkaa\\skävely\\solisi\\shelpompaa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-voimat|G3-218": {
+   "A": [
+    "^Pudotat\\sison\\sja\\spienen\\skivikuulan\\syhtä\\saikaa\\ssamalta\\skorkeudelta\\.\\sMitä\\stapahtuu\\?.* → ne\\sosuvat\\smaahan\\syhtä\\saikaa$",
+    "^Painovoima\\svetää\\spalloa,\\svaikka\\spallo\\son\\silmassa\\..* → oikein$"
+   ],
+   "B": [
+    "^Paperiarkki\\srutistetaan\\spalloksi\\.\\sMiten\\sse\\sputoaa\\snyt\\?.* → nopeammin\\skuin\\ssileä\\sarkki$",
+    "^Iso\\skivi\\sputoaa\\spaljon\\snopeammin\\skuin\\spieni\\skivi\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-voimat|G3-422": {
+   "A": [
+    "^Keinulaudan\\skummallakin\\spuolella\\son\\s2\\spalikkaa\\syhtä\\skaukana\\skeskeltä\\.\\sMiten\\slauta\\sasettuu\\?.* → suoraan$",
+    "^Kun\\skummallakin\\spuolella\\son\\skaksi\\spalikkaa,\\sniiden\\spaikalla\\slaudalla\\sei\\sole\\sväliä\\..* → väärin$"
+   ],
+   "B": [
+    "^Iso\\sja\\spieni\\slapsi\\skeinuvat\\slaudalla\\.\\sMinne\\siso\\sistuu,\\settä\\slauta\\son\\stasapainossa\\?.* → lähemmäs\\skeskikohtaa$",
+    "^Kun\\spalikkaa\\ssiirtää\\sulommas,\\ssen\\spuoli\\slaskee\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-tekniikka|G3-428": {
+   "A": [
+    "^Taskulampusta\\spuuttuu\\sparisto\\.\\sMitä\\stapahtuu\\?.* → valo\\sei\\ssyty$",
+    "^Pariston\\svoi\\spanna\\staskulamppuun\\smiten\\späin\\stahansa\\..* → väärin$",
+    "^Mitä\\ssoittokellon\\svasara\\stekee\\?.* → lyö\\skelloon$",
+    "^Paristo\\santaa\\slaitteelle\\ssähköä\\..* → oikein$"
+   ],
+   "B": [
+    "^Millä\\sosalla\\staskulampun\\svalo\\ssytytetään\\?.* → katkaisimella$",
+    "^Laite\\stoimii,\\skun\\sosat\\sovat\\ssamassa\\slaatikossa\\..* → väärin$",
+    "^Mikä\\son\\staskulampun\\sheijastimen\\stehtävä\\?.* → suunnata\\svalo\\seteenpäin$",
+    "^Jos\\syksi\\stärkeä\\sosa\\spuuttuu,\\slaite\\sei\\stoimi\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-tekniikka|G3-222": {
+   "A": [
+    "^Pihavalo\\ssyttyy,\\skun\\sjoku\\skävelee\\sohi\\.\\sMikä\\sosa\\shuomaa\\skävelijän\\?.* → liiketunnistin$",
+    "^Liikennevaloja\\sohjaa\\sohjelma\\..* → oikein$",
+    "^Mikä\\snäistä\\stoimii\\silman\\sohjelmaa\\?.* → vasara$",
+    "^Ohjelma\\stekee\\ssen,\\smitä\\ssen\\sohjeissa\\son\\..* → oikein$"
+   ],
+   "B": [
+    "^Kaupan\\sovi\\saukeaa\\sitse\\.\\sMikä\\sohje\\ssiihen\\ssopii\\?.* → Jos\\sjoku\\stulee\\slähelle,\\savaa\\sovi\\.$",
+    "^Ohjelma\\slöytyy\\stietokoneesta\\smutta\\sei\\spesukoneesta\\..* → väärin$",
+    "^Kuka\\son\\stehnyt\\spesukoneen\\sohjelman\\?.* → ihminen$",
+    "^Ohjelmoitu\\slaite\\stoimii\\silman\\sohjeita\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-tekniikka|G3-209": {
+   "A": [
+    "^Panet\\styhjän\\spullon\\spalautusautomaattiin\\.\\sMikä\\spullo\\son\\sautomaatille\\?.* → syöte$",
+    "^Laite\\santaa\\stulosteen\\sennen\\ssyötettä\\..* → väärin$",
+    "^Palautusautomaatista\\stulee\\skuitti\\.\\sMikä\\skuitti\\son\\?.* → tuloste$",
+    "^Valo\\stai\\sääni\\sei\\svoi\\solla\\stuloste\\..* → väärin$"
+   ],
+   "B": [
+    "^Palautat\\s3\\spulloa\\.\\sYhden\\spantti\\son\\s20\\ssenttiä\\.\\sPaljonko\\ssaat\\?.* → 60\\ssenttiä$",
+    "^Kun\\spainat\\snäppäintä,\\stietokone\\ssaa\\ssyötteen\\..* → oikein$",
+    "^Automaatti\\slukee\\spullon\\sviivakoodin\\sja\\slaskee\\spantin\\.\\sMikä\\svaihe\\sse\\son\\?.* → käsittely$",
+    "^Tulostin\\starvitsee\\ssyötteen\\sennen\\skuin\\sse\\stulostaa\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-saa|G3-864": {
+   "A": [
+    "^Taulukossa\\son\\skolmen\\späivän\\slämpötila\\.\\sMilloin\\soli\\slämpimintä\\?.* → tiistaina$",
+    "^Ulkolämpömittari\\sripustetaan\\svarjoon\\..* → oikein$"
+   ],
+   "B": [
+    "^Miksi\\slämpötila\\smitataan\\sjoka\\späivä\\ssamaan\\saikaan\\?.* → tuloksia\\svoi\\sverrata$",
+    "^Pylväskaaviosta\\snäkee\\snopeasti,\\smikä\\späivä\\soli\\ssateisin\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-saa|G3-904": {
+   "A": [
+    "^Ennuste:\\s12\\sastetta,\\skova\\stuuli\\sja\\ssadetta\\skoko\\späivän\\.\\sMitä\\spuet\\?.* → sadetakin$",
+    "^Ennuste\\stehdään\\smittausten\\savulla\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\starvitsee\\stuuliennustetta\\styössään\\seniten\\?.* → kalastaja\\smerellä$",
+    "^Sääennuste\\son\\slupaus\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-saa|G3-865": {
+   "A": [
+    "^Mikä\\slause\\skertoo\\silmastosta\\?.* → Täällä\\son\\skylmät\\stalvet\\.$",
+    "^Kaksi\\spaikkaa\\svoi\\solla\\syhtä\\slämpimiä,\\svaikka\\stoisessa\\ssataa\\spaljon\\senemmän\\..* → oikein$"
+   ],
+   "B": [
+    "^Paikassa\\sei\\ssada\\sjuuri\\skoskaan,\\sja\\späivät\\sovat\\skuumia\\.\\sMikä\\spaikka\\son\\?.* → aavikko$",
+    "^Yksi\\shelleviikko\\skertoo,\\smillainen\\silmasto\\son\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-saa|G1-874": {
+   "A": [
+    "^Märästä\\smaasta\\svoi\\smuotoilla\\stahmean\\spallon\\.\\sMitä\\smaa\\son\\?.* → savea$",
+    "^Savi\\son\\shiekkaa,\\sjoka\\son\\stoisen\\sväristä\\..* → väärin$"
+   ],
+   "B": [
+    "^Minkä\\släpi\\svesi\\svaluu\\snopeimmin\\?.* → hiekan$",
+    "^Mullassa\\son\\smaatuneita\\skasveja\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-saa|G3-164": {
+   "A": [
+    "^Mistä\\stunnistat\\sgraniitin\\?.* → siinä\\son\\serivärisiä\\srakeita$",
+    "^Graniitti\\son\\ssyntynyt\\ssyvällä\\smaan\\ssisällä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skivi\\son\\sSuomen\\skallioissa\\shyvin\\stavallinen\\?.* → graniitti$",
+    "^Kivi\\son\\sniin\\skova,\\settei\\svesi\\svoi\\skuluttaa\\ssitä\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-888": {
+   "A": [
+    "^Etsit\\stietä\\suimahallille\\.\\sMinkä\\skartan\\sotat\\?.* → kaupungin\\skartan$",
+    "^Kartan\\sreunassa\\son\\slista,\\sjosta\\snäet,\\smitä\\smusta\\sneliö\\starkoittaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Reitti\\sA\\son\\s3\\skm\\s\\+\\s4\\skm\\.\\sReitti\\sB\\son\\s2\\skm\\s\\+\\s6\\skm\\.\\sKumpi\\son\\slyhyempi\\?.* → reitti\\sA$",
+    "^Puhelimen\\skartta\\svoi\\snäyttää,\\smissä\\solet\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-729": {
+   "A": [
+    "^Kartan\\syksi\\ssenttimetri\\son\\soikeasti\\s100\\smetriä\\.\\sMatka\\son\\skartalla\\s4\\scm\\.\\sKuinka\\spitkä\\sse\\son\\soikeasti\\?.* → 400\\smetriä$",
+    "^Mittakaava\\skertoo,\\skuinka\\spaljon\\skartta\\son\\spienennetty\\..* → oikein$"
+   ],
+   "B": [
+    "^Kartan\\syksi\\ssenttimetri\\son\\soikeasti\\s2\\skm\\.\\sMatka\\son\\soikeasti\\s10\\skm\\.\\sKuinka\\spitkä\\sse\\son\\skartalla\\?.* → 5\\scm$",
+    "^Kartta\\snäyttää\\spaikat\\sylhäältä\\späin\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-071": {
+   "A": [
+    "^Mikä\\son\\sSuomen\\spohjoisin\\smaakunta\\?.* → Lappi$",
+    "^Maakunta\\son\\ssama\\sasia\\skuin\\skaupunki\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\smaakunnassa\\sHelsinki\\son\\?.* → Uudellamaalla$",
+    "^Jokaisessa\\smaakunnassa\\son\\smerenrantaa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-042": {
+   "A": [
+    "^Missä\\smaisemassa\\son\\spaljaita,\\spuuttomia\\slakia\\?.* → tunturissa$",
+    "^Suomen\\stunturit\\sovat\\setelärannikolla\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\sihmisen\\stekemä\\?.* → pelto$",
+    "^Vaara\\son\\smaisemassa\\spaikka,\\sjossa\\son\\svaarallista\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-073": {
+   "A": [
+    "^Mikä\\smaa\\son\\sSuomen\\snaapuri\\sidässä\\?.* → Venäjä$",
+    "^Islanti\\son\\sSuomen\\srajanaapuri\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\sBaltian\\smaa\\?.* → Latvia$",
+    "^Islanti\\son\\ssaari\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-suomi|G3-396": {
+   "A": [
+    "^Mihin\\smaanosaan\\sSuomi\\skuuluu\\?.* → Eurooppaan$",
+    "^Meri\\speittää\\ssuurimman\\sosan\\smaapallosta\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\smaailman\\ssuurin\\svaltameri\\?.* → Tyynimeri$",
+    "^Afrikka\\son\\smaa\\seikä\\smaanosa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-868": {
+   "A": [
+    "^Jogurtin\\sparasta\\sennen\\s-\\u2060?päivä\\soli\\seilen\\.\\sMitä\\steet\\?.* → tutkin,\\sonko\\sse\\svielä\\shyvää$",
+    "^Viimeinen\\skäyttöpäivä\\smerkitään\\shelposti\\spilaantuviin\\sruokiin\\..* → oikein$"
+   ],
+   "B": [
+    "^Jauhelihan\\sviimeinen\\skäyttöpäivä\\soli\\seilen\\.\\sMitä\\steet\\?.* → en\\senää\\ssyö\\ssitä$",
+    "^Eilisistä\\sperunoista\\svoi\\stehdä\\stänään\\suuden\\sruoan\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-431": {
+   "A": [
+    "^Mikä\\snäistä\\skasvaa\\sSuomessa\\sulkona\\?.* → peruna$",
+    "^Tammikuussa\\sostettu\\stomaatti\\son\\skasvanut\\sSuomessa\\spellolla\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\smustikka\\skypsyy\\sSuomessa\\?.* → heinä–elokuussa$",
+    "^Porkkana\\ssäilyy\\sviileässä\\stalven\\syli\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-901": {
+   "A": [
+    "^Reppu\\sA\\smaksaa\\s20\\seuroa\\sja\\skestää\\syhden\\svuoden\\.\\sReppu\\sB\\smaksaa\\s40\\seuroa\\sja\\skestää\\sneljä\\svuotta\\.\\sKumpi\\son\\shalvempi\\svuotta\\skohti\\?.* → reppu\\sB$",
+    "^Jokaisen\\stavaran\\stekeminen\\skuluttaa\\sluonnonvaroja\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\sluonnolle\\sparas\\svalinta\\?.* → käytetty\\stakki,\\sjoka\\skestää$",
+    "^Halvin\\stavara\\skestää\\syleensä\\spisimpään\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-202": {
+   "A": [
+    "^Mikä\\stapahtuu\\sensin,\\skun\\spuuvillapaita\\svalmistetaan\\?.* → puuvilla\\skasvaa\\spellolla$",
+    "^Paita\\svoi\\smatkustaa\\smonen\\smaan\\skautta\\sennen\\skuin\\sse\\son\\skaupassa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\spuuvillan\\sviljely\\skuluttaa\\serityisen\\spaljon\\?.* → vettä$",
+    "^Kuluneesta\\spaidasta\\sei\\sole\\senää\\smitään\\shyötyä\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-430": {
+   "A": [
+    "^Kirjastoon\\son\\skilometri\\.\\sMikä\\skulkutapa\\sei\\stuota\\späästöjä\\?.* → kävely$",
+    "^Yksin\\sautossa\\smatkustava\\ssaastuttaa\\svähemmän\\skuin\\sbussin\\smatkustaja\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sbussi,\\sjossa\\son\\s40\\sihmistä,\\son\\sparempi\\skuin\\s40\\sautoa\\?.* → päästöt\\sjakautuvat\\smonelle$",
+    "^Sähköjunan\\späästöt\\sovat\\spienet\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-kestava|G3-166": {
+   "A": [
+    "^Mikä\\skertoo,\\settä\\silmasto\\smuuttuu\\?.* → talvet\\sovat\\slämmenneet\\svuosikymmenten\\sajan$",
+    "^Yksi\\skylmä\\stalvi\\stodistaa,\\settei\\silmasto\\slämpene\\..* → väärin$"
+   ],
+   "B": [
+    "^Järvi\\sjäätyy\\snykyään\\smyöhemmin\\skuin\\ssata\\svuotta\\ssitten\\.\\sMistä\\sse\\sjohtuu\\?.* → syksyt\\sovat\\slämmenneet$",
+    "^Suomi\\slämpenee\\snopeammin\\skuin\\smaapallo\\skeskimäärin\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-pyora|G3-731": {
+   "A": [
+    "^Mitä\\sväriä\\spyörän\\setuvalo\\son\\?.* → valkoista$",
+    "^Heijastin\\stekee\\sitse\\svaloa\\..* → väärin$",
+    "^Kokeilet\\sjarrua,\\smutta\\spyörä\\sei\\shidastu\\.\\sMitä\\steet\\?.* → en\\saja\\sennen\\skorjausta$",
+    "^Kovan\\siskun\\själkeen\\skypärä\\svaihdetaan\\suuteen\\..* → oikein$"
+   ],
+   "B": [
+    "^Rengas\\spainuu\\shelposti\\ssormella\\.\\sMitä\\sse\\starvitsee\\?.* → ilmaa$",
+    "^Kypärän\\shihna\\ssaa\\sroikkua\\slöysänä\\..* → väärin$",
+    "^Mitä\\sväriä\\spyörän\\stakavalo\\son\\?.* → punaista$",
+    "^Pimeällä\\spyörässä\\son\\saina\\svalot,\\svaikka\\skatulamput\\spalavat\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-pyora|G3-214": {
+   "A": [
+    "^Mitä\\stämä\\smerkki\\skäskee\\?.* → väistämään\\smuita$",
+    "^Pyörää\\staluttava\\son\\ssuojatiellä\\sjalankulkija\\..* → oikein$"
+   ],
+   "B": [
+    "^Tulet\\spyörällä\\stämän\\smerkin\\sluo\\.\\sMitä\\steet\\?.* → pysähdyn\\saina$",
+    "^Tässä\\spyöräileminen\\son\\ssallittu\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-pyora|G3-732": {
+   "A": [
+    "^Miksi\\skuorma-\\u2060?auton\\sviereen\\sei\\spysähdytä\\sristeyksessä\\?.* → kuljettaja\\sei\\sehkä\\snäe\\sminua$",
+    "^Kuulokkeet\\sauttavat\\shuomaamaan\\sliikenteen\\..* → väärin$",
+    "^Kuorma-\\u2060?auto\\skääntyy\\soikealle\\.\\sMissä\\sodotat\\?.* → kaukana\\sauton\\stakana$",
+    "^Lumikasa\\svoi\\speittää\\slapsen\\skuljettajalta\\..* → oikein$"
+   ],
+   "B": [
+    "^Ajat\\spysäköityjen\\sautojen\\sohi\\.\\sMitä\\svarot\\?.* → ovi\\svoi\\saueta\\seteen$",
+    "^Kuolleen\\skulman\\skuljettaja\\snäkee\\speilistä\\..* → väärin$",
+    "^Auto\\slähestyy\\ssuojatietä\\.\\sMilloin\\slähdet\\syli\\?.* → kun\\sauto\\son\\spysähtynyt$",
+    "^Kun\\spitkä\\sauto\\skääntyy,\\ssen\\stakapyörät\\soikaisevat\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-224": {
+   "A": [
+    "^Missä\\sjärven\\sosassa\\sjärviruoko\\skasvaa\\?.* → matalassa\\srannassa$",
+    "^Järven\\spohjassa\\selää\\seläimiä,\\sjotka\\ssyövät\\skuolleita\\skasveja\\..* → oikein$"
+   ],
+   "B": [
+    "^Vesikirpun\\ssyö\\sahven,\\sja\\sahvenen\\ssyö\\shauki\\.\\sKuka\\son\\sketjun\\shuipulla\\?.* → hauki$",
+    "^Järvessä\\skasvaa\\seniten\\skasveja\\ssyvällä\\spohjassa\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-412": {
+   "A": [
+    "^Kuka\\shengittää\\skiduksilla\\skoko\\selämänsä\\?.* → hauki$",
+    "^Sudenkorennon\\stoukka\\selää\\svedessä\\..* → oikein$"
+   ],
+   "B": [
+    "^Millä\\saikuinen\\ssammakko\\shengittää\\?.* → keuhkoilla\\sja\\siholla$",
+    "^Hauki\\snousee\\spintaan\\shengittämään\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-225": {
+   "A": [
+    "^Millaista\\sItämeren\\svesi\\son\\?.* → vähän\\ssuolaista$",
+    "^Itämeressä\\selää\\syhtä\\smonta\\slajia\\skuin\\svaltameressä\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\ssinisimpukka\\sjää\\sItämeressä\\spieneksi\\?.* → vedessä\\son\\ssille\\sliian\\svähän\\ssuolaa$",
+    "^Järvistä\\stuttu\\skala\\sei\\svoi\\selää\\sItämeressä\\..* → väärin$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-165": {
+   "A": [
+    "^Mistä\\smereen\\stulee\\sliikaa\\sravinteita\\?.* → pelloilta\\sja\\sjätevesistä$",
+    "^Se,\\smitä\\skotona\\stehdään,\\sei\\svaikuta\\sItämereen\\..* → väärin$"
+   ],
+   "B": [
+    "^Rannassa\\son\\svihreää\\slevälauttaa\\.\\sMitä\\steet\\?.* → en\\smene\\suimaan$",
+    "^Kun\\spohjalta\\sloppuu\\shappi,\\seläimet\\seivät\\svoi\\selää\\ssiellä\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-392": {
+   "A": [
+    "^Missä\\skukan\\sosassa\\son\\ssiitepölyä\\?.* → heteessä$",
+    "^Omenapuu\\stekee\\somenoita\\silman\\spölytystä\\..* → väärin$"
+   ],
+   "B": [
+    "^Millä\\sosalla\\skukka\\shoukuttelee\\shyönteisiä\\?.* → terälehdillä$",
+    "^Verholehdet\\ssuojaavat\\snuppua\\..* → oikein$"
+   ]
+  },
+  "fi3-ymp-vedet|G3-031": {
+   "A": [
+    "^Kaveri\\son\\spudonnut\\slaiturilta\\sveteen\\.\\sMitä\\steet\\sensin\\?.* → huudan\\saikuista\\sapuun$",
+    "^Veneessä\\spelastusliivit\\sovat\\saina\\späällä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\svoit\\sojentaa\\svedessä\\solevalle\\?.* → pitkän\\soksan$",
+    "^Hyvä\\suimari\\svoi\\shypätä\\spelastamaan\\skaverin\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-735": {
+   "A": [
+    "^Mikä\\snäistä\\son\\sesinelähde\\?.* → savikupin\\spala$",
+    "^Kaksi\\stutkijaa\\svoi\\späätellä\\ssamasta\\sesineestä\\seri\\sasioita\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\skirjallinen\\slähde\\?.* → päiväkirja$",
+    "^Myös\\snuotion\\själki\\smaassa\\son\\slähde\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-231": {
+   "A": [
+    "^Mikä\\speitti\\sSuomen\\sjääkaudella\\?.* → paksu\\sjää$",
+    "^Dinosaurukset\\selivät\\sSuomessa\\svielä\\sjääkaudella\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sihmiset\\stulivat\\sSuomeen\\sjään\\ssulettua\\?.* → täällä\\soli\\sriistaa\\sja\\skalaa$",
+    "^Jääkauden\\sjää\\ssuli\\syhdessä\\skesässä\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-734": {
+   "A": [
+    "^Mistä\\skivikaudella\\stehtiin\\songenkoukkuja\\?.* → luusta$",
+    "^Kivikaudella\\spuusta\\sja\\sluusta\\sei\\sosattu\\stehdä\\smitään\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\skivikauden\\sihmiset\\smuuttivat\\svuoden\\saikana\\spaikasta\\stoiseen\\?.* → ruoka\\soli\\seri\\saikaan\\seri\\spaikoissa$",
+    "^Kivikaudella\\shylkeitä\\spyydettiin\\srannikolla\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-232": {
+   "A": [
+    "^Mikä\\saika\\soli\\sensimmäisenä\\?.* → kivikausi$",
+    "^Kivikausi\\skesti\\sSuomessa\\spaljon\\spidempään\\skuin\\skeskiaika\\..* → oikein$"
+   ],
+   "B": [
+    "^Montako\\svuotta\\son\\svuosisadassa\\?.* → 100\\svuotta$",
+    "^Pronssikausi\\soli\\sennen\\srautakautta\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-236": {
+   "A": [
+    "^Kuka\\soli\\svanhojen\\skertomusten\\smukaan\\sveden\\shaltija\\?.* → Ahti$",
+    "^Kalevala\\son\\skoottu\\svanhoista\\srunoista\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\sjyrisi\\svanhojen\\suskomusten\\smukaan\\staivaalla\\?.* → Ukko$",
+    "^Tapiolta\\stoivottiin\\sonnea\\smetsästykseen\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-esihistoria|G3-417": {
+   "A": [
+    "^Minne\\svanhat\\skirjeet\\sja\\sasiakirjat\\sviedään\\stalteen\\?.* → arkistoon$",
+    "^Myös\\stavallinen\\slusikka\\svoi\\späästä\\smuseoon\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\smuseo\\skirjoittaa\\sesineen\\skorttiin\\?.* → mikä\\sse\\son\\sja\\smistä\\sse\\son\\ssaatu$",
+    "^Museon\\svanhoja\\sesineitä\\ssaa\\skokeilla,\\sjos\\son\\svarovainen\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-pohdimme|G3-192": {
+   "A": [
+    "^Mikä\\snäistä\\son\\sväite\\?.* → Välituntien\\spitäisi\\solla\\spidempiä\\.$",
+    "^Se,\\sjoka\\spuhuu\\skovimmin,\\son\\soikeassa\\..* → väärin$"
+   ],
+   "B": [
+    "^Väite:\\s”Pyöräillessä\\starvitaan\\skypärä\\.”\\sMikä\\sperustelee\\ssen\\sparhaiten\\?.* → Se\\ssuojaa\\späätä\\skaatuessa\\.$",
+    "^Eri\\spuolilla\\svoi\\solla\\shyviä\\sperusteluja\\ssamasta\\sasiasta\\..* → oikein$"
+   ]
+  },
+  "fi3-kat-pohdimme|G3-612": {
+   "A": [
+    "^Lapsi\\slöytää\\spihalta\\srahaa\\sja\\svie\\ssen\\sopettajalle\\.\\sMikä\\shyve\\snäkyy\\?.* → rehellisyys$",
+    "^Hyveitä\\svoi\\sharjoitella\\..* → oikein$"
+   ],
+   "B": [
+    "^Lapsi\\sjakaa\\somenat\\sniin,\\settä\\sjokainen\\ssaa\\syhtä\\smonta\\.\\sMikä\\shyve\\snäkyy\\?.* → oikeudenmukaisuus$",
+    "^Hyveet\\skuuluvat\\saikuisille,\\seivät\\slapsille\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-pohdimme|G3-043": {
+   "A": [
+    "^Kuka\\sauttoi\\skertomuksessa\\shaavoitettua\\smiestä\\?.* → samarialainen$",
+    "^Ensimmäinen\\sohikulkija\\spysähtyi\\sauttamaan\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sJeesus\\shalusi\\skertomuksellaan\\sopettaa\\?.* → myös\\stuntematonta\\sautetaan$",
+    "^Samarialainen\\sja\\shaavoitettu\\smies\\solivat\\svanhoja\\systäviä\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-pohdimme|G3-039": {
+   "A": [
+    "^Mikä\\snäistä\\son\\smielipide\\?.* → ”Minusta\\skiekko\\son\\stylsää\\.”$",
+    "^Lapsi\\sei\\ssaa\\skertoa\\smielipidettään\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\suhkaus\\?.* → ”Odota\\svain,\\skun\\stulet\\sulos\\.”$",
+    "^Toista\\ssaa\\sloukata,\\skun\\slisää\\sloppuun\\s”vitsi\\svitsi”\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-pohdimme|G3-193": {
+   "A": [
+    "^Kenen\\spitää\\shyväksyä\\ssopimus\\?.* → kaikkien,\\sjotka\\ssopivat$",
+    "^Sopimuksessa\\ssanotaan,\\smitä\\skumpikin\\stekee\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\skirjoitetun\\ssopimuksen\\sloppuun\\stulee\\?.* → allekirjoitukset$",
+    "^Sopimuksen\\svoi\\stehdä\\smyös\\spuhumalla\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-suomi|G3-189": {
+   "A": [
+    "^Minkä\\smaan\\sosa\\sSuomi\\soli\\sennen\\svuotta\\s1809\\?.* → Ruotsin$",
+    "^Suomi\\sitsenäistyi\\syli\\ssata\\svuotta\\ssitten\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\stapahtui\\svuonna\\s1917\\?.* → Suomi\\sitsenäistyi$",
+    "^Suomen\\snaiset\\ssaivat\\säänestää\\sennen\\smonen\\smuun\\smaan\\snaisia\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-suomi|G3-415": {
+   "A": [
+    "^Mistä\\snäistä\\skunta\\späättää\\?.* → uudesta\\sleikkipuistosta$",
+    "^Lapsi\\svoi\\sehdottaa\\sparannusta\\somaan\\skuntaansa\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\svalitsee\\skunnanvaltuuston\\?.* → kunnan\\sasukkaat\\svaaleissa$",
+    "^Kunnanvaltuusto\\ssäätää\\skoko\\sSuomen\\slait\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-suomi|G3-037": {
+   "A": [
+    "^Kuka\\ssäätää\\sSuomen\\slait\\?.* → eduskunta$",
+    "^Suomen\\slaeista\\späättää\\skuningas\\..* → väärin$"
+   ],
+   "B": [
+    "^Montako\\skansanedustajaa\\seduskunnassa\\son\\?.* → 200\\skansanedustajaa$",
+    "^Hallitus\\svalmistelee\\slakeja\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-suomi|G3-709": {
+   "A": [
+    "^Luokassa\\sannettiin\\s20\\sääntä\\.\\sMontako\\sääntä\\son\\syli\\spuolet\\?.* → 11\\sääntä$",
+    "^Suljettuun\\slippuun\\skirjoitetaan\\soma\\snimi\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\säänestyslippu\\staitetaan\\?.* → kukaan\\sei\\snäe,\\smitä\\säänestin$",
+    "^Luokan\\säänestyksessä\\skaikilla\\son\\syksi\\sääni\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-suomi|G3-238": {
+   "A": [
+    "^Joku\\son\\spudonnut\\savantoon\\.\\sMihin\\ssoitat\\?.* → numeroon\\s112$",
+    "^Poliisi\\sei\\svoi\\sauttaa\\seksynyttä\\slasta\\..* → väärin$"
+   ],
+   "B": [
+    "^Lapsi\\shaluaa\\sjutella\\shuolestaan\\sluotettavan\\saikuisen\\skanssa\\spuhelimessa\\.\\sMihin\\shän\\ssoittaa\\?.* → numeroon\\s116\\s111$",
+    "^Numeroon\\s112\\ssoitetaan,\\skun\\slapanen\\son\\skadonnut\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-suomi|G3-038": {
+   "A": [
+    "^Mihin\\sverorahoja\\skäytetään\\?.* → kouluihin\\sja\\steihin$",
+    "^Aikuinen\\smaksaa\\spalkastaan\\sveroa\\..* → oikein$"
+   ],
+   "B": [
+    "^Kylällä\\son\\s100\\seuroa\\.\\sKirjasto\\smaksaa\\s60\\seuroa\\sja\\stie\\s50\\seuroa\\.\\sRiittävätkö\\srahat\\?.* → eivät,\\spuuttuu\\s10\\seuroa$",
+    "^Verorahat\\skuuluvat\\spresidentille\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-suomessa|G3-190": {
+   "A": [
+    "^Miksi\\sMikael\\sAgricola\\steki\\saapisen\\?.* → jotta\\ssuomalaiset\\soppisivat\\slukemaan$",
+    "^Suomea\\salettiin\\spuhua\\svasta\\sAgricolan\\saikana\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\sMikael\\sAgricola\\seli\\?.* → 1500-\\u2060?luvulla$",
+    "^Agricola\\skäänsi\\sUuden\\stestamentin\\ssuomeksi\\..* → oikein$"
+   ]
+  },
+  "fi3-kat-suomessa|G3-191": {
+   "A": [
+    "^Mikä\\son\\sjuutalaisten\\spyhä\\srakennus\\?.* → synagoga$",
+    "^Kristityt\\sovat\\sainoita,\\sjotka\\srukoilevat\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\syhteistä\\son\\sjuutalaisuudella,\\skristinuskolla\\sja\\sislamilla\\?.* → usko\\syhteen\\sJumalaan$",
+    "^Toora\\son\\sjuutalaisten\\spyhä\\skirja\\..* → oikein$"
+   ]
+  },
+  "fi3-kat-suomessa|G2-031": {
+   "A": [
+    "^Missä\\skaupungissa\\sMuhammad\\ssyntyi\\?.* → Mekassa$",
+    "^Koraani\\son\\salun\\sperin\\sarabiaksi\\..* → oikein$"
+   ],
+   "B": [
+    "^Kenen\\smuslimit\\skertovat\\spuhuneen\\sMuhammadille\\svuorella\\?.* → enkelin$",
+    "^Muslimit\\spitävät\\sMuhammadia\\sJumalana\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-suomessa|G3-094": {
+   "A": [
+    "^Mihin\\suskontoon\\ssana\\ssapatti\\skuuluu\\?.* → juutalaisuuteen$",
+    "^Ramadan\\skuuluu\\sislamiin\\..* → oikein$"
+   ],
+   "B": [
+    "^Mihin\\suskontoon\\ssana\\sehtoollinen\\skuuluu\\?.* → kristinuskoon$",
+    "^Minareetti\\son\\skynttilänjalka\\..* → väärin$"
+   ]
+  },
+  "fi3-kat-suomessa|G3-710": {
+   "A": [
+    "^Mitä\\skristityt\\smuistavat\\sjouluna\\?.* → Jeesuksen\\ssyntymää$",
+    "^Suomessa\\son\\sperheitä,\\sjotka\\seivät\\svietä\\sjoulua\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\shanukassa\\stehdään\\smonena\\siltana\\speräkkäin\\?.* → sytytetään\\skynttilöitä$",
+    "^Moni\\sjuhla\\skokoaa\\sihmisiä\\syhteen\\ssyömään\\..* → oikein$"
+   ]
+  },
+  "fi3-kat-suomessa|G3-098": {
+   "A": [
+    "^Kuka\\sSiddhartha\\soli\\sbuddhalaisten\\skertomuksen\\salussa\\?.* → prinssi$",
+    "^Buddhalaiset\\skertovat,\\settä\\sSiddhartha\\slöysi\\srauhan\\srikkaudesta\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\skeskitie\\starkoittaa\\?.* → ei\\sliikaa\\seikä\\sliian\\svähän$",
+    "^Buddhalaiset\\skertovat,\\settä\\sSiddhartha\\slähti\\spalatsistaan\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-oikeudet|G3-708": {
+   "A": [
+    "^Mikä\\snäistä\\son\\slapsen\\soikeus\\?.* → päästä\\skouluun$",
+    "^Oikeutensa\\svoi\\smenettää,\\sjos\\skäyttäytyy\\shuonosti\\..* → väärin$"
+   ],
+   "B": [
+    "^Lapsi\\son\\ssairas\\.\\sMitä\\soikeutta\\shän\\starvitsee\\snyt\\seniten\\?.* → oikeutta\\shoitoon$",
+    "^Lapsen\\soikeudet\\seivät\\skoske\\slapsia,\\sjotka\\sovat\\smuuttaneet\\sSuomeen\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-oikeudet|G3-036": {
+   "A": [
+    "^Mitä\\soli\\stapahtunut\\sjuuri\\sennen\\skuin\\sihmisoikeuksista\\ssovittiin\\svuonna\\s1948\\?.* → suuri\\smaailmansota$",
+    "^Kaikilla\\son\\soikeus\\sajatella\\svapaasti\\..* → oikein$"
+   ],
+   "B": [
+    "^Kenelle\\sihmisoikeudet\\skuuluvat\\?.* → kaikille\\sihmisille$",
+    "^Ihmisoikeudet\\spitää\\sensin\\sansaita\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-oikeudet|G3-100": {
+   "A": [
+    "^Mikä\\snäistä\\sosoittaa\\skunnioitusta\\?.* → kuuntelen,\\svaikka\\solen\\seri\\smieltä$",
+    "^Jos\\sen\\spidä\\sjostakusta,\\sen\\svoi\\skunnioittaa\\shäntä\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sihmisarvo\\starkoittaa\\?.* → jokainen\\son\\syhtä\\sarvokas$",
+    "^Suvaitsevainen\\shyväksyy\\smyös\\skiusaamisen\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-oikeudet|G3-091": {
+   "A": [
+    "^Kolme\\slasta\\slakkaa\\spuhumasta,\\skun\\sneljäs\\stulee\\.\\sMikä\\sauttaa\\sneljättä\\spääsemään\\smukaan\\?.* → ”Tule,\\skerron,\\smistä\\spuhuimme\\.”$",
+    "^Leikkiin\\spyytäminen\\son\\sopettajan\\sasia,\\sei\\slasten\\..* → väärin$"
+   ],
+   "B": [
+    "^Joku\\son\\sollut\\syksin\\smonta\\svälituntia\\.\\sMitä\\steet\\?.* → kysyn,\\shaluaako\\shän\\smukaan$",
+    "^Joskus\\sihminen\\shaluaa\\solla\\shetken\\syksin\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-416": {
+   "A": [
+    "^Kirkko\\svalmistui\\svuonna\\s1850\\sja\\skoulu\\svuonna\\s1890\\.\\sMontako\\svuotta\\soli\\svälissä\\?.* → 40\\svuotta$",
+    "^Aikajanalla\\stapahtumat\\sovat\\saikajärjestyksessä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\ssaat\\stietoa\\skotikunnan\\svanhoista\\sajoista\\?.* → kirjaston\\skotiseutukirjasta$",
+    "^Vanha\\svalokuva\\svoi\\skertoa\\skylän\\shistoriasta\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-201": {
+   "A": [
+    "^Kadun\\snimi\\son\\sSatamakatu\\.\\sMitä\\snimestä\\svoi\\späätellä\\?.* → lähellä\\son\\stai\\soli\\ssatama$",
+    "^Patsas\\stehdään\\skuninkaasta,\\sei\\smuista\\sihmisistä\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\stalon\\sseinään\\skiinnitetään\\smuistolaatta\\?.* → se\\skertoo,\\smitä\\stäällä\\stapahtui$",
+    "^Kadunnimet\\sarvotaan\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-626": {
+   "A": [
+    "^Miten\\shuone\\svalaistiin\\ssata\\svuotta\\ssitten\\smonessa\\smaalaistalossa\\?.* → öljylampulla$",
+    "^Sata\\svuotta\\ssitten\\skoulumatka\\skuljettiin\\syleensä\\sautolla\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\smoni\\slapsi\\steki\\ssata\\svuotta\\ssitten\\skoulun\\själkeen\\?.* → auttoi\\skotitöissä$",
+    "^Sata\\svuotta\\ssitten\\smoni\\slapsi\\shiihti\\stalvella\\skouluun\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-205": {
+   "A": [
+    "^Miksi\\sSuomenlinna\\srakennettiin\\?.* → puolustamaan\\smaata$",
+    "^Vanha\\spaikka\\ssuojellaan,\\sjotta\\ssinne\\sei\\spääse\\svieraita\\..* → väärin$"
+   ],
+   "B": [
+    "^Mistä\\sVanhan\\sRauman\\stalot\\son\\senimmäkseen\\srakennettu\\?.* → puusta$",
+    "^Olavinlinna\\son\\srakennettu\\skivestä\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-736": {
+   "A": [
+    "^Mihin\\stätä\\sesinettä\\skäytettiin\\?.* → kahvin\\sjauhamiseen$",
+    "^Tällä\\sesineellä\\skuljetettiin\\smaitoa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\stekee\\snyt\\ssaman\\styön\\skuin\\stämä\\sesine\\?.* → sähkölamppu$",
+    "^Esineen\\smuoto\\svoi\\skertoa,\\smihin\\ssitä\\skäytettiin\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-kotiseutu|G3-426": {
+   "A": [
+    "^Mikä\\soli\\sraskasta,\\skun\\spyykki\\spestiin\\skäsin\\?.* → vaatteiden\\shankaaminen$",
+    "^Ennen\\spesukonetta\\svesi\\slämmitettiin\\spadassa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\spesukone\\smuutti\\skotona\\?.* → aikaa\\sjäi\\smuuhun$",
+    "^Pyykkilaudalla\\ssilitettiin\\svaatteita\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-media-ja-raha|G3-241": {
+   "A": [
+    "^”Koulun\\spiha\\ssai\\smaanantaina\\suuden\\skiipeilytelineen\\.”\\sMikä\\ssana\\svastaa\\skysymykseen\\smilloin\\?.* → maanantaina$",
+    "^Toimittaja\\starkistaa\\stiedot\\sennen\\skuin\\suutinen\\sjulkaistaan\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skerrotaan\\sheti\\suutisen\\salussa\\?.* → tärkein\\sasia$",
+    "^Mitä\\spidempi\\suutinen\\son,\\ssitä\\svarmemmin\\sse\\son\\stotta\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-media-ja-raha|G3-468": {
+   "A": [
+    "^”Osta\\sheti!\\sMaailman\\sparas\\slimsa!”\\sMikä\\steksti\\son\\?.* → mainos$",
+    "^Tekoälyn\\svastaus\\spitää\\starkistaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skysymys\\sauttaa\\sarvioimaan\\slähdettä\\?.* → Kuka\\son\\stehnyt\\stämän\\?$",
+    "^Paljon\\stykkäyksiä\\ssaanut\\sasia\\son\\stotta\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-media-ja-raha|G3-902": {
+   "A": [
+    "^Videossa\\slukee:\\s”Kaupallinen\\syhteistyö\\.”\\sMitä\\sse\\starkoittaa\\?.* → joku\\smaksaa\\smainoksesta$",
+    "^Kuvasta\\snäkee,\\smillainen\\sihminen\\soikeasti\\son\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\skuvan\\smuokkaaminen\\svoi\\stehdä\\?.* → piilottaa\\snäppylän\\skuvasta$",
+    "^Mainoskuvan\\smalli\\svoi\\snäyttää\\soikeasti\\serilaiselta\\..* → oikein$"
+   ]
+  },
+  "fi3-yht-media-ja-raha|G3-816": {
+   "A": [
+    "^Ryhmään\\stulee\\sviesti:\\s”Kiva,\\settä\\stulit\\.”\\sEt\\stiedä,\\sonko\\sse\\svitsi\\.\\sMitä\\steet\\?.* → kysyn,\\smitä\\skirjoittaja\\starkoittaa$",
+    "^Vihaisena\\skannattaa\\svastata\\smahdollisimman\\snopeasti\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\sviesti\\son\\sselvin\\?.* → ”Tulen\\skello\\s15,\\sodota\\sovella\\.”$",
+    "^Kaikki\\symmärtävät\\shymiön\\ssamalla\\stavalla\\..* → väärin$"
+   ]
+  },
+  "fi3-yht-media-ja-raha|G3-894": {
+   "A": [
+    "^Lapsi\\ssaa\\s5\\seuroa\\sja\\ssäästää\\ssiitä\\s2\\seuroa\\.\\sPaljonko\\shänellä\\son\\skäyttää\\?.* → 3\\seuroa$",
+    "^Jos\\smenot\\sovat\\ssuuremmat\\skuin\\stulot,\\sraha\\sei\\sriitä\\..* → oikein$"
+   ],
+   "B": [
+    "^Peli\\smaksaa\\s24\\seuroa\\.\\sSäästät\\s4\\seuroa\\sviikossa\\.\\sMontako\\sviikkoa\\ssäästät\\?.* → 6\\sviikkoa$",
+    "^Budjettiin\\skirjoitetaan\\stulot\\smutta\\sei\\smenoja\\..* → väärin$"
+   ]
+  },
+  "year-3-science-beginning|G2-380": {
+   "A": [
+    "^Siilillä\\son\\spiikit\\.\\sMihin\\sse\\starvitsee\\sniitä\\?.* → suojautumiseen$",
+    "^Kala\\starvitsee\\seviä\\shengittämiseen\\..* → väärin$"
+   ],
+   "B": [
+    "^Tikalla\\son\\skova\\sja\\sterävä\\snokka\\.\\sMitä\\shyötyä\\ssiitä\\son\\?.* → Se\\ssaa\\shyönteisiä\\spuun\\ssisältä\\.$",
+    "^Pöllö\\slöytää\\shiiren\\spimeässä\\skuulonsa\\savulla\\..* → oikein$"
+   ]
+  },
+  "year-3-science-beginning|G2-684": {
+   "A": [
+    "^Löydät\\spihalta\\stulitikkuja\\.\\sMitä\\steet\\?.* → vien\\sne\\saikuiselle$",
+    "^Nuotiopaikalta\\slähdetään\\svasta,\\skun\\shiillos\\son\\ssammunut\\..* → oikein$"
+   ],
+   "B": [
+    "^Mihin\\stulta\\starvitaan\\sretkellä\\?.* → ruoan\\slämmittämiseen$",
+    "^Lapsi\\ssaa\\ssytyttää\\stakan,\\sjos\\saikuinen\\snukkuu\\..* → väärin$"
+   ]
+  },
+  "year-3-science-beginning|G2-682": {
+   "A": [
+    "^Puhallat\\silmapalloon\\.\\sMitä\\spallon\\ssisällä\\son\\?.* → ilmaa$",
+    "^Ilmaa\\son\\sympärillämme,\\svaikka\\semme\\snäe\\ssitä\\..* → oikein$"
+   ],
+   "B": [
+    "^Lippu\\sliehuu\\stangossa\\.\\sMikä\\ssitä\\sliikuttaa\\?.* → liikkuva\\silma$",
+    "^Täysi\\sja\\styhjä\\silmapallo\\sovat\\syhtä\\sisoja\\..* → väärin$"
+   ]
+  },
+  "year-3-science-beginning|G2-858": {
+   "A": [
+    "^Potkukelkka\\son\\spaikallaan\\.\\sMiten\\ssaat\\ssen\\sliikkeelle\\?.* → työnnän\\ssitä$",
+    "^Kumilenkki\\spysyy\\ssamanlaisena,\\skun\\ssitä\\svedetään\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\steet\\sköydelle\\sköydenvedossa\\?.* → vedän\\ssitä$",
+    "^Liikkuva\\spallo\\smuuttaa\\ssuuntaa,\\skun\\sse\\sosuu\\sseinään\\..* → oikein$"
+   ]
+  },
+  "year-3-science-beginning|G2-365": {
+   "A": [
+    "^Mikä\\son\\soikea\\sjärjestys\\?.* → muna,\\stoukka,\\skotelo,\\sperhonen$",
+    "^Pieni\\sperhonen\\skasvaa\\sisoksi\\sperhoseksi\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\snuijapäältä\\skatoaa,\\skun\\ssiitä\\stulee\\ssammakko\\?.* → pyrstö$",
+    "^Sammakko\\skutee\\skeväällä\\sveteen\\..* → oikein$"
+   ]
+  },
+  "year-3-science-beginning|G2-588": {
+   "A": [
+    "^Maan\\skapea\\skärki\\styöntyy\\sveteen\\.\\sMikä\\spaikka\\sse\\son\\?.* → niemi$",
+    "^Järven\\sympärillä\\son\\svettä\\sjoka\\spuolella\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\son\\ssaaren\\sympärillä\\?.* → vettä$",
+    "^Pienoismalli\\son\\syhtä\\ssuuri\\skuin\\soikea\\smaisema\\..* → väärin$"
+   ]
+  },
+  "year-3-social-beginning|G2-757": {
+   "A": [
+    "^Kuka\\skerää\\skaupungin\\sroskikset\\styhjiksi\\?.* → jäteauton\\skuljettaja$",
+    "^Lumen\\sauraaminen\\skuuluu\\skoululaisille\\..* → väärin$"
+   ],
+   "B": [
+    "^Haluat\\slainata\\skirjan\\.\\sMinne\\smenet\\?.* → kirjastoon$",
+    "^Hammaslääkäri\\skorjaa\\sautoja\\..* → väärin$"
+   ]
+  },
+  "year-3-social-beginning|G2-033": {
+   "A": [
+    "^Millä\\skoulussa\\slaskettiin\\ssata\\svuotta\\ssitten\\?.* → helmitaululla$",
+    "^Sata\\svuotta\\ssitten\\soppilailla\\soli\\spuhelin\\srepussa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\sluokassa\\soli\\sjo\\ssata\\svuotta\\ssitten\\?.* → liitutaulu$",
+    "^Sata\\svuotta\\ssitten\\skoulumatka\\skuljettiin\\susein\\sjalan\\..* → oikein$"
+   ]
+  },
+  "year-3-social-beginning|G2-620": {
+   "A": [
+    "^Mihin\\saikaan\\svuodesta\\sLuciaa\\sjuhlitaan\\?.* → joulukuussa$",
+    "^Pyhäinpäivänä\\smonella\\shaudalla\\spalaa\\skynttilä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\smonissa\\ssyksyn\\sja\\stalven\\sjuhlissa\\ssytytetään\\?.* → kynttilöitä$",
+    "^Syksyllä\\sillat\\spimenevät\\snopeasti\\..* → oikein$"
+   ]
+  },
+  "year-3-social-beginning|G2-676": {
+   "A": [
+    "^Sinulla\\son\\s6\\seuroa\\.\\sLehti\\smaksaa\\s4\\seuroa\\.\\sPaljonko\\sjää\\?.* → 2\\seuroa$",
+    "^Rahan\\svoi\\skäyttää\\svain\\skerran\\..* → oikein$"
+   ],
+   "B": [
+    "^Säästät\\s3\\seuroa\\sviikossa\\.\\sPaljonko\\ssinulla\\son\\sneljän\\sviikon\\späästä\\?.* → 12\\seuroa$",
+    "^Pankkikortilla\\svoi\\smaksaa,\\svaikka\\stilillä\\sei\\sole\\srahaa\\..* → väärin$"
+   ]
+  },
+  "year-3-social-beginning|G2-370": {
+   "A": [
+    "^Mikä\\snäistä\\son\\ssuurin\\?.* → Eurooppa$",
+    "^Ruotsi\\son\\seri\\smaanosassa\\skuin\\sSuomi\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\smaanosassa\\spingviinit\\selävät\\sjäällä\\?.* → Etelämantereella$",
+    "^Maapallo\\son\\spallon\\smuotoinen\\..* → oikein$"
+   ]
+  },
+  "year-3-science-middle|G3-713": {
+   "A": [
+    "^Mistä\\sravintoketju\\salkaa\\?.* → kasvista$",
+    "^Kasvi\\stekee\\sravintonsa\\sitse\\sauringon\\svalossa\\..* → oikein$"
+   ],
+   "B": [
+    "^Ketkä\\stekevät\\skuolleista\\slehdistä\\staas\\smultaa\\?.* → lierot\\sja\\ssienet$",
+    "^Kettu\\sei\\ssyö\\smarjoja\\..* → väärin$"
+   ]
+  },
+  "year-3-science-middle|G3-021": {
+   "A": [
+    "^Mikä\\ssuurpeto\\son\\skissaeläin\\?.* → ilves$",
+    "^Ahma\\snukkuu\\stalviunta\\sniin\\skuin\\skarhu\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\ssuurpeto\\selää\\smeillä\\seniten\\spohjoisessa\\sja\\ssyö\\susein\\sraatoja\\?.* → ahma$",
+    "^Karhu\\son\\spetoeläin,\\sjoten\\sse\\sei\\ssyö\\skasveja\\..* → väärin$"
+   ]
+  },
+  "year-3-science-middle|G3-215": {
+   "A": [
+    "^Mitkä\\sluut\\ssuojaavat\\ssydäntä\\sja\\skeuhkoja\\?.* → kylkiluut$",
+    "^Nivel\\son\\saina\\sluiden\\svälissä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\slihas\\stekee,\\skun\\sse\\svetää\\sluuta\\?.* → se\\slyhenee$",
+    "^Luut\\skasvavat\\slapsen\\smukana\\..* → oikein$"
+   ]
+  },
+  "year-3-science-middle|G3-953": {
+   "A": [
+    "^Ihminen\\son\\sniellyt\\sainetta\\seikä\\sherää\\.\\sMihin\\ssoitat\\?.* → numeroon\\s112$",
+    "^Pesuaine\\spidetään\\saina\\somassa\\spullossaan\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\stämä\\smerkki\\svaroittaa\\?.* → aine\\ssyttyy\\shelposti$",
+    "^Kielon\\smarjat\\sovat\\smyrkyllisiä\\..* → oikein$"
+   ]
+  },
+  "year-3-science-middle|G3-916": {
+   "A": [
+    "^Mikä\\skiertää\\sMaata\\?.* → Kuu$",
+    "^Kuuta\\sei\\svoi\\snähdä\\späivällä\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sKuu\\sloistaa\\?.* → Aurinko\\svalaisee\\ssen$",
+    "^Aurinko\\skiertää\\sMaan\\sjoka\\späivä\\..* → väärin$"
+   ]
+  },
+  "year-3-science-middle|G3-719": {
+   "A": [
+    "^Missä\\slämpötilassa\\svesi\\salkaa\\sjäätyä\\?.* → 0\\sasteessa$",
+    "^Haihtunut\\svesi\\son\\skadonnut\\smaailmasta\\..* → väärin$"
+   ],
+   "B": [
+    "^Jääpala\\sjää\\slämpimälle\\spöydälle\\.\\sMitä\\ssille\\stapahtuu\\sensin\\?.* → se\\ssulaa$",
+    "^Kylmään\\sikkunaan\\svoi\\stiivistyä\\svettä\\..* → oikein$"
+   ]
+  },
+  "year-3-science-end|G3-083": {
+   "A": [
+    "^Kuka\\ssaa\\spoimia\\spuolukoita\\smetsästä,\\sjota\\sei\\sitse\\somista\\?.* → jokainen$",
+    "^Maassa\\smakaavan\\spuun\\ssaa\\sviedä\\skotiin\\silman\\slupaa\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\set\\ssaa\\skulkea\\silman\\slupaa\\?.* → toisen\\sihmisen\\spihalla$",
+    "^Linnunpesän\\ssaa\\ssiirtää\\sparempaan\\spaikkaan\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-924": {
+   "A": [
+    "^Mikä\\seläin\\snukkuu\\stalviunta\\sja\\svoi\\sherätä\\skesken\\stalven\\?.* → karhu$",
+    "^Orava\\ssyö\\stalvella\\ssiemeniä,\\sjoita\\sse\\son\\spiilottanut\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\slintu\\smuuttaa\\stalveksi\\setelään\\?.* → kurki$",
+    "^Kohmeinen\\ssammakko\\son\\skuollut\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-385": {
+   "A": [
+    "^Minne\\spuron\\svesi\\späätyy\\slopulta\\?.* → järveen\\stai\\smereen$",
+    "^Sateessa\\ssyntyy\\svettä,\\sjota\\sei\\sole\\sennen\\sollut\\..* → väärin$"
+   ],
+   "B": [
+    "^Merestä\\shaihtuu\\svettä\\.\\sMitä\\ssuolalle\\stapahtuu\\?.* → se\\sjää\\smereen$",
+    "^Talvella\\sveden\\skiertokulku\\spysähtyy\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-424": {
+   "A": [
+    "^Kotona\\spalaa\\.\\sMistä\\ssoitat\\snumeroon\\s112\\?.* → ulkoa\\sturvasta$",
+    "^Lapsen\\stehtävä\\son\\ssammuttaa\\stulipalo\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\svoit\\ssulkea\\shätäpuhelun\\?.* → kun\\ssaan\\sluvan$",
+    "^Kun\\somassa\\skodissa\\spalaa,\\slähdetään\\sulos,\\svaikka\\stavarat\\sjäävät\\..* → oikein$"
+   ]
+  },
+  "year-3-science-end|G3-585": {
+   "A": [
+    "^Magneetti\\svetää\\snaulaa\\spaperin\\släpi\\.\\sMitä\\sse\\sosoittaa\\?.* → veto\\sulottuu\\spaperin\\släpi$",
+    "^Magneetti\\starttuu\\skaikkiin\\smetalleihin\\..* → väärin$"
+   ],
+   "B": [
+    "^Kokeilit\\skymmentä\\sesinettä\\.\\sMikä\\son\\späätelmä\\?.* → Rautaesineet\\starttuivat\\.$",
+    "^Tarpeeksi\\siso\\smagneetti\\svetää\\smyös\\spuuta\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-865": {
+   "A": [
+    "^Missä\\son\\slämmintä\\sja\\ssataa\\spaljon\\sympäri\\svuoden\\?.* → sademetsässä$",
+    "^Aavikolla\\svoi\\solla\\syöllä\\skylmä\\..* → oikein$"
+   ],
+   "B": [
+    "^Miten\\silmasto\\ssaadaan\\sselville\\?.* → säätä\\smitataan\\smonta\\svuotta$",
+    "^Ilmasto\\sja\\ssää\\starkoittavat\\ssamaa\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-071": {
+   "A": [
+    "^Mikä\\smaakunta\\son\\skokonaan\\ssaaristoa\\?.* → Ahvenanmaa$",
+    "^Lapissa\\sasuu\\seniten\\sihmisiä,\\skoska\\sse\\son\\ssuurin\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\smaakunnassa\\sTampere\\son\\?.* → Pirkanmaalla$",
+    "^Yhdessä\\smaakunnassa\\son\\smonta\\skuntaa\\..* → oikein$"
+   ]
+  },
+  "year-3-science-end|G3-868": {
+   "A": [
+    "^Miten\\skotona\\ssyntyy\\svähemmän\\sruokahävikkiä\\?.* → ostetaan\\sse,\\smitä\\ssyödään$",
+    "^Homeisesta\\sleivästä\\svoi\\ssyödä\\spuhtaan\\skohdan\\..* → väärin$"
+   ],
+   "B": [
+    "^Jääkaapissa\\son\\skaksi\\smaitoa\\.\\sKumpi\\savataan\\sensin\\?.* → se,\\sjoka\\svanhenee\\sensin$",
+    "^Parasta\\sennen\\s-\\u2060?päivän\\själkeen\\sjogurtti\\spitää\\sheittää\\spois\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-214": {
+   "A": [
+    "^Kenelle\\stämä\\sväylä\\son\\starkoitettu\\?.* → pyöräilijöille$",
+    "^Kääntymisestä\\snäytetään\\skäsimerkki\\..* → oikein$"
+   ],
+   "B": [
+    "^Kaksi\\spyöräilijää\\stulee\\sristeykseen,\\sjossa\\sei\\sole\\smerkkejä\\.\\sKumpi\\sväistää\\?.* → se,\\sjonka\\soikealta\\spuolelta\\stoinen\\stulee$",
+    "^Pyöräilijän\\sei\\starvitse\\snoudattaa\\sliikennevaloja\\..* → väärin$"
+   ]
+  },
+  "year-3-science-end|G3-031": {
+   "A": [
+    "^Ojennat\\skeppiä\\slaiturilta\\.\\sMissä\\sasennossa\\solet\\?.* → makaan\\smahallani$",
+    "^Keväällä\\sjää\\skantaa,\\skoska\\sse\\son\\svielä\\spaksua\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sheität,\\sjos\\skeppi\\sei\\syllä\\?.* → pelastusrenkaan$",
+    "^Uimaan\\smennään\\svain\\saikuisen\\skanssa\\..* → oikein$"
+   ]
+  },
+  "year-3-social-middle|G3-735": {
+   "A": [
+    "^Maasta\\slöytyi\\spalaneita\\skalanruotoja\\.\\sMinkä\\stiedät\\svarmasti\\?.* → täällä\\soli\\stulta\\sja\\skalaa$",
+    "^Maasta\\slöytyneen\\skivikauden\\sesineen\\ssaa\\spitää\\sitsellään\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sSuomen\\skivikaudesta\\sei\\sole\\ssäilynyt\\skirjeitä\\?.* → täällä\\sei\\svielä\\skirjoitettu$",
+    "^Muistelu\\son\\slähde,\\svaikka\\ssiinä\\svoi\\solla\\svirheitä\\..* → oikein$"
+   ]
+  },
+  "year-3-social-middle|G3-232": {
+   "A": [
+    "^Mikä\\saika\\salkoi\\sheti\\skivikauden\\själkeen\\?.* → pronssikausi$",
+    "^Kivikaudella\\sosattiin\\sjo\\ssulattaa\\srautaa\\..* → väärin$"
+   ],
+   "B": [
+    "^Montako\\svuosisataa\\son\\s500\\svuotta\\?.* → viisi$",
+    "^Pronssikausi\\salkoi,\\skoska\\skivet\\sloppuivat\\..* → väärin$"
+   ]
+  },
+  "year-3-social-middle|G3-192": {
+   "A": [
+    "^”Koska\\sminä\\ssanon\\sniin\\.”\\sMiksi\\stämä\\son\\sheikko\\sperustelu\\?.* → siinä\\sei\\sole\\ssyytä$",
+    "^Väitteestä\\svoi\\solla\\seri\\smieltä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\ssana\\saloittaa\\susein\\sperustelun\\?.* → koska$",
+    "^Mieltään\\sei\\ssaa\\smuuttaa,\\svaikka\\skuulisi\\shyvän\\sperustelun\\..* → väärin$"
+   ]
+  },
+  "year-3-social-middle|G3-039": {
+   "A": [
+    "^Miten\\ssanot\\sasiallisesti,\\settä\\solet\\seri\\smieltä\\?.* → ”Ajattelen\\stoisin,\\skoska\\s…”$",
+    "^Eri\\smieltä\\svoi\\solla\\systävällisesti\\..* → oikein$"
+   ],
+   "B": [
+    "^Kaveri\\spitää\\selokuvasta,\\sjosta\\ssinä\\set\\spidä\\.\\sMitä\\sse\\starkoittaa\\?.* → meillä\\son\\seri\\smielipiteet$",
+    "^Mielipiteen\\svapaus\\starkoittaa,\\settä\\stoista\\ssaa\\shaukkua\\..* → väärin$"
+   ]
+  },
+  "year-3-social-middle|G3-189": {
+   "A": [
+    "^Naiset\\ssaivat\\säänioikeuden\\svuonna\\s1906\\.\\sMontako\\svuotta\\ssiitä\\soli\\svuoteen\\s1917\\?.* → 11\\svuotta$",
+    "^Suomi\\soli\\sitsenäinen\\sjo\\s1800-\\u2060?luvulla\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\son\\sSuomen\\sitsenäisyyspäivä\\?.* → 6\\.\\sjoulukuuta$",
+    "^Suomi\\skuului\\sVenäjään\\syli\\ssata\\svuotta\\..* → oikein$"
+   ]
+  },
+  "year-3-social-middle|G3-037": {
+   "A": [
+    "^Kuka\\sjohtaa\\shallitusta\\?.* → pääministeri$",
+    "^Presidentti\\späättää\\syksin\\skaikista\\slaeista\\..* → väärin$"
+   ],
+   "B": [
+    "^Kuka\\svalitsee\\sSuomen\\spresidentin\\?.* → kansa\\svaaleissa$",
+    "^Eduskuntavaalit\\spidetään\\stavallisesti\\sneljän\\svuoden\\svälein\\..* → oikein$"
+   ]
+  },
+  "year-3-social-end|G3-231": {
+   "A": [
+    "^Mitä\\stapahtui\\sensin\\?.* → jää\\ssuli$",
+    "^Ensimmäiset\\sihmiset\\ssaivat\\sruokansa\\smetsästä\\sja\\svesistä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\sjää\\sjätti\\själkeensä\\?.* → isoja\\ssiirtolohkareita$",
+    "^Jään\\ssulaminen\\skesti\\shyvin\\skauan\\..* → oikein$"
+   ]
+  },
+  "year-3-social-end|G3-193": {
+   "A": [
+    "^Sopimus\\sei\\stoimikaan\\.\\sMitä\\stehdään\\?.* → sovitaan\\syhdessä\\suudelleen$",
+    "^Lupaus\\son\\skirjoitettava\\spaperille,\\smuuten\\sse\\sei\\sole\\slupaus\\..* → väärin$"
+   ],
+   "B": [
+    "^Kuka\\svoi\\smuuttaa\\ssopimusta\\?.* → kaikki\\ssopijat\\syhdessä$",
+    "^Säännön\\svoi\\santaa\\smyös\\saikuinen\\syksin\\..* → oikein$"
+   ]
+  },
+  "year-3-social-end|G3-238": {
+   "A": [
+    "^Kaadut\\skoulun\\spihalla,\\sja\\spolveen\\stulee\\shaava\\.\\sKuka\\sauttaa\\?.* → terveydenhoitaja\\stai\\sopettaja$",
+    "^Hätäkeskus\\sneuvoo,\\smitä\\ssoittaja\\stekee\\..* → oikein$"
+   ],
+   "B": [
+    "^Kotiavain\\son\\shukassa,\\sja\\skerrostalon\\sovi\\son\\slukossa\\.\\sKuka\\svoi\\savata\\soven\\?.* → huoltoyhtiö$",
+    "^Hätäpuhelun\\ssaa\\slopettaa,\\skun\\sosoite\\son\\ssanottu\\..* → väärin$"
+   ]
+  },
+  "year-3-social-end|G3-191": {
+   "A": [
+    "^Miten\\svieras\\stoimii\\smoskeijassa\\?.* → riisuu\\skengät$",
+    "^Pyhässä\\spaikassa\\svieras\\stoimii\\sniin\\skuin\\ssiellä\\son\\stapana\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skirja\\son\\spyhä\\smuslimeille\\?.* → Koraani$",
+    "^Vieras\\sei\\ssaa\\stulla\\smoskeijaan\\..* → väärin$"
+   ]
+  },
+  "year-3-social-end|G3-710": {
+   "A": [
+    "^Milloin\\svietetään\\sid\\sal-\\u2060?fitriä\\?.* → ramadanin\\späätyttyä$",
+    "^Joulua,\\sidiä\\sja\\shanukkaa\\svietetään\\ssamana\\späivänä\\..* → väärin$"
+   ],
+   "B": [
+    "^Miksi\\sidin\\späivä\\svaihtuu\\sjoka\\svuosi\\?.* → se\\slasketaan\\skuun\\smukaan$",
+    "^Id\\son\\sjuutalainen\\sjuhla\\..* → väärin$"
+   ]
+  },
+  "year-3-social-end|G3-708": {
+   "A": [
+    "^Mikä\\snäistä\\son\\stoive\\seikä\\soikeus\\?.* → oma\\shevonen$",
+    "^Lapsella\\son\\soikeus\\ssanoa\\smielipiteensä\\sitseään\\skoskevasta\\sasiasta\\..* → oikein$"
+   ],
+   "B": [
+    "^Ketä\\slapsen\\soikeudet\\skoskevat\\?.* → kaikkia\\salle\\s18-\\u2060?vuotiaita$",
+    "^Aikuisten\\stehtävä\\son\\shuolehtia,\\settä\\slapsen\\soikeudet\\stoteutuvat\\..* → oikein$"
+   ]
+  },
+  "year-3-social-end|G3-626": {
+   "A": [
+    "^Mikä\\son\\syhä\\ssamoin\\skuin\\ssata\\svuotta\\ssitten\\?.* → lapset\\sleikkivät\\shippaa$",
+    "^Sata\\svuotta\\ssitten\\smoni\\slapsi\\snukkui\\ssamassa\\ssängyssä\\ssisaruksen\\skanssa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\smaalla\\shaettiin\\svettä\\ssata\\svuotta\\ssitten\\?.* → kaivosta$",
+    "^Sata\\svuotta\\ssitten\\smaito\\ssäilytettiin\\sjääkaapissa\\..* → väärin$"
+   ]
+  },
+  "year-3-social-end|G3-468": {
+   "A": [
+    "^Sivulla\\slukee:\\s”Päivitetty\\svuonna\\s2009\\.”\\sMiksi\\sse\\son\\shyvä\\shuomata\\?.* → tieto\\svoi\\solla\\svanhentunut$",
+    "^Myös\\stuttu\\sihminen\\svoi\\smuistaa\\sväärin\\..* → oikein$"
+   ],
+   "B": [
+    "^Luet\\snetistä\\soudon\\sväitteen\\.\\sMiten\\starkistat\\ssen\\?.* → etsin\\sasiaa\\stoisesta\\slähteestä$",
+    "^Jos\\sasiasta\\son\\skuva,\\sse\\son\\stapahtunut\\..* → väärin$"
+   ]
+  },
+  "year-3-social-end|G3-894": {
+   "A": [
+    "^Mikä\\snäistä\\son\\stulo\\?.* → palkka\\slehtien\\sharavoinnista$",
+    "^Suomessa\\slapselle\\spitää\\smaksaa\\sviikkorahaa\\..* → väärin$"
+   ],
+   "B": [
+    "^Sinulla\\son\\s10\\seuroa\\.\\sUimalippu\\smaksaa\\s4\\seuroa\\sja\\svälipala\\s3\\seuroa\\.\\sPaljonko\\sjää\\?.* → 3\\seuroa$",
+    "^Kortilla\\smaksaessa\\srahaa\\sei\\skulu\\..* → väärin$"
+   ]
+  }
+ },
+ "units": {
+  "fi3-ymp-metsa": {
+   "instruction": {
+    "G3-083": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-872": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-213": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-713": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-084": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-598": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-083": 2,
+    "G3-872": 2,
+    "G3-213": 2,
+    "G3-713": 2,
+    "G3-084": 2,
+    "G3-598": 2
+   },
+   "seeds": {
+    "G3-083": 3,
+    "G3-872": 3,
+    "G3-213": 3,
+    "G3-713": 3,
+    "G3-084": 3,
+    "G3-598": 3
+   },
+   "kindOnly": {
+    "G3-083": "fk",
+    "G3-872": "fk",
+    "G3-213": "fk",
+    "G3-713": "fk",
+    "G3-084": "fk",
+    "G3-598": "fk"
+   },
+   "mixKinds": [
+    "G3-083",
+    "G3-872",
+    "G3-213",
+    "G3-713",
+    "G3-084",
+    "G3-598"
+   ],
+   "turnPos": [
+    "G3-083",
+    "G3-872",
+    "G3-213",
+    "G3-713",
+    "G3-084",
+    "G3-598"
+   ],
+   "shapesOk": [
+    "G3-083",
+    "G3-872",
+    "G3-213",
+    "G3-713",
+    "G3-084",
+    "G3-598"
+   ]
+  },
+  "fi3-ymp-elaimet": {
+   "instruction": {
+    "G3-021": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-050": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-022": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-924": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-085": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-393": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-021": 2,
+    "G3-050": 2,
+    "G3-022": 2,
+    "G3-924": 2,
+    "G3-085": 2,
+    "G3-393": 2
+   },
+   "seeds": {
+    "G3-021": 3,
+    "G3-050": 3,
+    "G3-022": 3,
+    "G3-924": 3,
+    "G3-085": 3,
+    "G3-393": 3
+   },
+   "kindOnly": {
+    "G3-021": "fk",
+    "G3-050": "fk",
+    "G3-022": "fk",
+    "G3-924": "fk",
+    "G3-085": "fk",
+    "G3-393": "fk"
+   },
+   "mixKinds": [
+    "G3-021",
+    "G3-050",
+    "G3-022",
+    "G3-924",
+    "G3-085",
+    "G3-393"
+   ],
+   "turnPos": [
+    "G3-021",
+    "G3-050",
+    "G3-022",
+    "G3-924",
+    "G3-085",
+    "G3-393"
+   ],
+   "shapesOk": [
+    "G3-021",
+    "G3-050",
+    "G3-022",
+    "G3-924",
+    "G3-085",
+    "G3-393"
+   ]
+  },
+  "fi3-ymp-keho": {
+   "instruction": {
+    "G3-215": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-216": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-023": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-217": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-604": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-087": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-215": 2,
+    "G3-216": 2,
+    "G3-023": 2,
+    "G3-217": 2,
+    "G3-604": 2,
+    "G3-087": 2
+   },
+   "seeds": {
+    "G3-215": 3,
+    "G3-216": 3,
+    "G3-023": 3,
+    "G3-217": 3,
+    "G3-604": 3,
+    "G3-087": 3
+   },
+   "kindOnly": {
+    "G3-215": "fk",
+    "G3-216": "fk",
+    "G3-023": "fk",
+    "G3-217": "fk",
+    "G3-604": "fk",
+    "G3-087": "fk"
+   },
+   "mixKinds": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-604",
+    "G3-087"
+   ],
+   "turnPos": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-604",
+    "G3-087"
+   ],
+   "shapesOk": [
+    "G3-215",
+    "G3-216",
+    "G3-023",
+    "G3-217",
+    "G3-604",
+    "G3-087"
+   ]
+  },
+  "fi3-ymp-turvataidot": {
+   "instruction": {
+    "G3-953": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-728": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-876": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-969": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-882": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-953": 2,
+    "G3-728": 2,
+    "G3-876": 2,
+    "G3-969": 2,
+    "G3-882": 2
+   },
+   "seeds": {
+    "G3-953": 3,
+    "G3-728": 3,
+    "G3-876": 3,
+    "G3-969": 3,
+    "G3-882": 3
+   },
+   "kindOnly": {
+    "G3-953": "fk",
+    "G3-728": "fk",
+    "G3-876": "fk",
+    "G3-969": "fk",
+    "G3-882": "fk"
+   },
+   "mixKinds": [
+    "G3-953",
+    "G3-728",
+    "G3-876",
+    "G3-969",
+    "G3-882"
+   ],
+   "turnPos": [
+    "G3-953",
+    "G3-728",
+    "G3-876",
+    "G3-969",
+    "G3-882"
+   ],
+   "shapesOk": [
+    "G3-953",
+    "G3-728",
+    "G3-876",
+    "G3-969",
+    "G3-882"
+   ]
+  },
+  "fi3-ymp-avaruus": {
+   "instruction": {
+    "G3-394": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-916": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-082": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-220": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-432": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-394": 2,
+    "G3-916": 2,
+    "G3-082": 2,
+    "G3-220": 2,
+    "G3-432": 2
+   },
+   "seeds": {
+    "G3-394": 3,
+    "G3-916": 3,
+    "G3-082": 3,
+    "G3-220": 3,
+    "G3-432": 3
+   },
+   "kindOnly": {
+    "G3-394": "fk",
+    "G3-916": "fk",
+    "G3-082": "fk",
+    "G3-220": "fk",
+    "G3-432": "fk"
+   },
+   "mixKinds": [
+    "G3-394",
+    "G3-916",
+    "G3-082",
+    "G3-220",
+    "G3-432"
+   ],
+   "turnPos": [
+    "G3-394",
+    "G3-916",
+    "G3-082",
+    "G3-220",
+    "G3-432"
+   ],
+   "shapesOk": [
+    "G3-394",
+    "G3-916",
+    "G3-082",
+    "G3-220",
+    "G3-432"
+   ]
+  },
+  "fi3-ymp-aineet": {
+   "instruction": {
+    "G3-919": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-719": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-385": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-024": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-025": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-886": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-919": 2,
+    "G3-719": 2,
+    "G3-385": 2,
+    "G3-024": 2,
+    "G3-025": 2,
+    "G3-886": 2
+   },
+   "seeds": {
+    "G3-919": 3,
+    "G3-719": 3,
+    "G3-385": 3,
+    "G3-024": 3,
+    "G3-025": 3,
+    "G3-886": 3
+   },
+   "kindOnly": {
+    "G3-919": "fk",
+    "G3-719": "fk",
+    "G3-385": "fk",
+    "G3-024": "fk",
+    "G3-025": "fk",
+    "G3-886": "fk"
+   },
+   "mixKinds": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-024",
+    "G3-025",
+    "G3-886"
+   ],
+   "turnPos": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-024",
+    "G3-025",
+    "G3-886"
+   ],
+   "shapesOk": [
+    "G3-919",
+    "G3-719",
+    "G3-385",
+    "G3-024",
+    "G3-025",
+    "G3-886"
+   ]
+  },
+  "fi3-ymp-energia": {
+   "instruction": {
+    "G3-423": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-424": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-607": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-723": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-724": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-725": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-423": 2,
+    "G3-424": 2,
+    "G3-607": 2,
+    "G3-723": 2,
+    "G3-724": 2,
+    "G3-725": 2
+   },
+   "seeds": {
+    "G3-423": 3,
+    "G3-424": 3,
+    "G3-607": 3,
+    "G3-723": 3,
+    "G3-724": 3,
+    "G3-725": 3
+   },
+   "kindOnly": {
+    "G3-423": "fk",
+    "G3-424": "fk",
+    "G3-607": "fk",
+    "G3-723": "fk",
+    "G3-724": "fk",
+    "G3-725": "fk"
+   },
+   "mixKinds": [
+    "G3-423",
+    "G3-424",
+    "G3-607",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ],
+   "turnPos": [
+    "G3-423",
+    "G3-424",
+    "G3-607",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ],
+   "shapesOk": [
+    "G3-423",
+    "G3-424",
+    "G3-607",
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ]
+  },
+  "fi3-ymp-voimat": {
+   "instruction": {
+    "G3-585": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-722": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-583": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-218": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-422": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-585": 2,
+    "G3-722": 2,
+    "G3-583": 2,
+    "G3-218": 2,
+    "G3-422": 2
+   },
+   "seeds": {
+    "G3-585": 3,
+    "G3-722": 3,
+    "G3-583": 3,
+    "G3-218": 3,
+    "G3-422": 3
+   },
+   "kindOnly": {
+    "G3-585": "fk",
+    "G3-722": "fk",
+    "G3-583": "fk",
+    "G3-218": "fk",
+    "G3-422": "fk"
+   },
+   "mixKinds": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-218",
+    "G3-422"
+   ],
+   "turnPos": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-218",
+    "G3-422"
+   ],
+   "shapesOk": [
+    "G3-585",
+    "G3-722",
+    "G3-583",
+    "G3-218",
+    "G3-422"
+   ]
+  },
+  "fi3-ymp-tekniikka": {
+   "instruction": {
+    "G3-428": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-222": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-209": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-428": 4,
+    "G3-222": 4,
+    "G3-209": 4
+   },
+   "seeds": {
+    "G3-428": 3,
+    "G3-222": 3,
+    "G3-209": 3
+   },
+   "kindOnly": {
+    "G3-428": "fk",
+    "G3-222": "fk",
+    "G3-209": "fk"
+   },
+   "mixKinds": [
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ],
+   "turnPos": [
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ],
+   "shapesOk": [
+    "G3-428",
+    "G3-222",
+    "G3-209"
+   ]
+  },
+  "fi3-ymp-saa": {
+   "instruction": {
+    "G3-864": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-904": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-865": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-874": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-164": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-864": 2,
+    "G3-904": 2,
+    "G3-865": 2,
+    "G1-874": 2,
+    "G3-164": 2
+   },
+   "seeds": {
+    "G3-864": 3,
+    "G3-904": 3,
+    "G3-865": 3,
+    "G1-874": 3,
+    "G3-164": 3
+   },
+   "kindOnly": {
+    "G3-864": "fk",
+    "G3-904": "fk",
+    "G3-865": "fk",
+    "G1-874": "fk",
+    "G3-164": "fk"
+   },
+   "mixKinds": [
+    "G3-864",
+    "G3-904",
+    "G3-865",
+    "G1-874",
+    "G3-164"
+   ],
+   "turnPos": [
+    "G3-864",
+    "G3-904",
+    "G3-865",
+    "G1-874",
+    "G3-164"
+   ],
+   "shapesOk": [
+    "G3-864",
+    "G3-904",
+    "G3-865",
+    "G1-874",
+    "G3-164"
+   ]
+  },
+  "fi3-ymp-suomi": {
+   "instruction": {
+    "G3-888": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-729": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-071": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-042": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-073": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-396": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-888": 2,
+    "G3-729": 2,
+    "G3-071": 2,
+    "G3-042": 2,
+    "G3-073": 2,
+    "G3-396": 2
+   },
+   "seeds": {
+    "G3-888": 3,
+    "G3-729": 3,
+    "G3-071": 3,
+    "G3-042": 3,
+    "G3-073": 3,
+    "G3-396": 3
+   },
+   "kindOnly": {
+    "G3-888": "fk",
+    "G3-729": "fk",
+    "G3-071": "fk",
+    "G3-042": "fk",
+    "G3-073": "fk",
+    "G3-396": "fk"
+   },
+   "mixKinds": [
+    "G3-888",
+    "G3-729",
+    "G3-071",
+    "G3-042",
+    "G3-073",
+    "G3-396"
+   ],
+   "turnPos": [
+    "G3-888",
+    "G3-729",
+    "G3-071",
+    "G3-042",
+    "G3-073",
+    "G3-396"
+   ],
+   "shapesOk": [
+    "G3-888",
+    "G3-729",
+    "G3-071",
+    "G3-042",
+    "G3-073",
+    "G3-396"
+   ]
+  },
+  "fi3-ymp-kestava": {
+   "instruction": {
+    "G3-868": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-431": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-901": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-202": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-430": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-166": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-868": 2,
+    "G3-431": 2,
+    "G3-901": 2,
+    "G3-202": 2,
+    "G3-430": 2,
+    "G3-166": 2
+   },
+   "seeds": {
+    "G3-868": 3,
+    "G3-431": 3,
+    "G3-901": 3,
+    "G3-202": 3,
+    "G3-430": 3,
+    "G3-166": 3
+   },
+   "kindOnly": {
+    "G3-868": "fk",
+    "G3-431": "fk",
+    "G3-901": "fk",
+    "G3-202": "fk",
+    "G3-430": "fk",
+    "G3-166": "fk"
+   },
+   "mixKinds": [
+    "G3-868",
+    "G3-431",
+    "G3-901",
+    "G3-202",
+    "G3-430",
+    "G3-166"
+   ],
+   "turnPos": [
+    "G3-868",
+    "G3-431",
+    "G3-901",
+    "G3-202",
+    "G3-430",
+    "G3-166"
+   ],
+   "shapesOk": [
+    "G3-868",
+    "G3-431",
+    "G3-901",
+    "G3-202",
+    "G3-430",
+    "G3-166"
+   ]
+  },
+  "fi3-ymp-pyora": {
+   "instruction": {
+    "G3-731": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-214": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-732": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-731": 4,
+    "G3-214": 2,
+    "G3-732": 4
+   },
+   "seeds": {
+    "G3-731": 3,
+    "G3-214": 3,
+    "G3-732": 3
+   },
+   "kindOnly": {
+    "G3-731": "fk",
+    "G3-214": "fk",
+    "G3-732": "fk"
+   },
+   "mixKinds": [
+    "G3-731",
+    "G3-214",
+    "G3-732"
+   ],
+   "turnPos": [
+    "G3-731",
+    "G3-214",
+    "G3-732"
+   ],
+   "shapesOk": [
+    "G3-731",
+    "G3-214",
+    "G3-732"
+   ]
+  },
+  "fi3-ymp-vedet": {
+   "instruction": {
+    "G3-224": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-412": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-225": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-165": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-392": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-031": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-224": 2,
+    "G3-412": 2,
+    "G3-225": 2,
+    "G3-165": 2,
+    "G3-392": 2,
+    "G3-031": 2
+   },
+   "seeds": {
+    "G3-224": 3,
+    "G3-412": 3,
+    "G3-225": 3,
+    "G3-165": 3,
+    "G3-392": 3,
+    "G3-031": 3
+   },
+   "kindOnly": {
+    "G3-224": "fk",
+    "G3-412": "fk",
+    "G3-225": "fk",
+    "G3-165": "fk",
+    "G3-392": "fk",
+    "G3-031": "fk"
+   },
+   "mixKinds": [
+    "G3-224",
+    "G3-412",
+    "G3-225",
+    "G3-165",
+    "G3-392",
+    "G3-031"
+   ],
+   "turnPos": [
+    "G3-224",
+    "G3-412",
+    "G3-225",
+    "G3-165",
+    "G3-392",
+    "G3-031"
+   ],
+   "shapesOk": [
+    "G3-224",
+    "G3-412",
+    "G3-225",
+    "G3-165",
+    "G3-392",
+    "G3-031"
+   ]
+  },
+  "fi3-yht-esihistoria": {
+   "instruction": {
+    "G3-735": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-231": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-734": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-232": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-236": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-417": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-735": 2,
+    "G3-231": 2,
+    "G3-734": 2,
+    "G3-232": 2,
+    "G3-236": 2,
+    "G3-417": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G3-231": 3,
+    "G3-734": 3,
+    "G3-232": 3,
+    "G3-236": 3,
+    "G3-417": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G3-231": "fk",
+    "G3-734": "fk",
+    "G3-232": "fk",
+    "G3-236": "fk",
+    "G3-417": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-236",
+    "G3-417"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-236",
+    "G3-417"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G3-231",
+    "G3-734",
+    "G3-232",
+    "G3-236",
+    "G3-417"
+   ]
+  },
+  "fi3-kat-pohdimme": {
+   "instruction": {
+    "G3-192": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-612": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-043": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-039": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-193": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-192": 2,
+    "G3-612": 2,
+    "G3-043": 2,
+    "G3-039": 2,
+    "G3-193": 2
+   },
+   "seeds": {
+    "G3-192": 3,
+    "G3-612": 3,
+    "G3-043": 3,
+    "G3-039": 3,
+    "G3-193": 3
+   },
+   "kindOnly": {
+    "G3-192": "fk",
+    "G3-612": "fk",
+    "G3-043": "fk",
+    "G3-039": "fk",
+    "G3-193": "fk"
+   },
+   "mixKinds": [
+    "G3-192",
+    "G3-612",
+    "G3-043",
+    "G3-039",
+    "G3-193"
+   ],
+   "turnPos": [
+    "G3-192",
+    "G3-612",
+    "G3-043",
+    "G3-039",
+    "G3-193"
+   ],
+   "shapesOk": [
+    "G3-192",
+    "G3-612",
+    "G3-043",
+    "G3-039",
+    "G3-193"
+   ]
+  },
+  "fi3-yht-suomi": {
+   "instruction": {
+    "G3-189": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-415": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-037": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-709": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-238": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-038": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-189": 2,
+    "G3-415": 2,
+    "G3-037": 2,
+    "G3-709": 2,
+    "G3-238": 2,
+    "G3-038": 2
+   },
+   "seeds": {
+    "G3-189": 3,
+    "G3-415": 3,
+    "G3-037": 3,
+    "G3-709": 3,
+    "G3-238": 3,
+    "G3-038": 3
+   },
+   "kindOnly": {
+    "G3-189": "fk",
+    "G3-415": "fk",
+    "G3-037": "fk",
+    "G3-709": "fk",
+    "G3-238": "fk",
+    "G3-038": "fk"
+   },
+   "mixKinds": [
+    "G3-189",
+    "G3-415",
+    "G3-037",
+    "G3-709",
+    "G3-238",
+    "G3-038"
+   ],
+   "turnPos": [
+    "G3-189",
+    "G3-415",
+    "G3-037",
+    "G3-709",
+    "G3-238",
+    "G3-038"
+   ],
+   "shapesOk": [
+    "G3-189",
+    "G3-415",
+    "G3-037",
+    "G3-709",
+    "G3-238",
+    "G3-038"
+   ]
+  },
+  "fi3-kat-suomessa": {
+   "instruction": {
+    "G3-190": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-191": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-031": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-094": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-710": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-098": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-190": 2,
+    "G3-191": 2,
+    "G2-031": 2,
+    "G3-094": 2,
+    "G3-710": 2,
+    "G3-098": 2
+   },
+   "seeds": {
+    "G3-190": 3,
+    "G3-191": 3,
+    "G2-031": 3,
+    "G3-094": 3,
+    "G3-710": 3,
+    "G3-098": 3
+   },
+   "kindOnly": {
+    "G3-190": "fk",
+    "G3-191": "fk",
+    "G2-031": "fk",
+    "G3-094": "fk",
+    "G3-710": "fk",
+    "G3-098": "fk"
+   },
+   "mixKinds": [
+    "G3-190",
+    "G3-191",
+    "G2-031",
+    "G3-094",
+    "G3-710",
+    "G3-098"
+   ],
+   "turnPos": [
+    "G3-190",
+    "G3-191",
+    "G2-031",
+    "G3-094",
+    "G3-710",
+    "G3-098"
+   ],
+   "shapesOk": [
+    "G3-190",
+    "G3-191",
+    "G2-031",
+    "G3-094",
+    "G3-710",
+    "G3-098"
+   ]
+  },
+  "fi3-yht-oikeudet": {
+   "instruction": {
+    "G3-708": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-036": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-100": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-091": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-708": 2,
+    "G3-036": 2,
+    "G3-100": 2,
+    "G3-091": 2
+   },
+   "seeds": {
+    "G3-708": 3,
+    "G3-036": 3,
+    "G3-100": 3,
+    "G3-091": 3
+   },
+   "kindOnly": {
+    "G3-708": "fk",
+    "G3-036": "fk",
+    "G3-100": "fk",
+    "G3-091": "fk"
+   },
+   "mixKinds": [
+    "G3-708",
+    "G3-036",
+    "G3-100",
+    "G3-091"
+   ],
+   "turnPos": [
+    "G3-708",
+    "G3-036",
+    "G3-100",
+    "G3-091"
+   ],
+   "shapesOk": [
+    "G3-708",
+    "G3-036",
+    "G3-100",
+    "G3-091"
+   ]
+  },
+  "fi3-yht-kotiseutu": {
+   "instruction": {
+    "G3-416": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-201": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-626": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-205": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-736": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-426": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-416": 2,
+    "G3-201": 2,
+    "G3-626": 2,
+    "G3-205": 2,
+    "G3-736": 2,
+    "G3-426": 2
+   },
+   "seeds": {
+    "G3-416": 3,
+    "G3-201": 3,
+    "G3-626": 3,
+    "G3-205": 3,
+    "G3-736": 3,
+    "G3-426": 3
+   },
+   "kindOnly": {
+    "G3-416": "fk",
+    "G3-201": "fk",
+    "G3-626": "fk",
+    "G3-205": "fk",
+    "G3-736": "fk",
+    "G3-426": "fk"
+   },
+   "mixKinds": [
+    "G3-416",
+    "G3-201",
+    "G3-626",
+    "G3-205",
+    "G3-736",
+    "G3-426"
+   ],
+   "turnPos": [
+    "G3-416",
+    "G3-201",
+    "G3-626",
+    "G3-205",
+    "G3-736",
+    "G3-426"
+   ],
+   "shapesOk": [
+    "G3-416",
+    "G3-201",
+    "G3-626",
+    "G3-205",
+    "G3-736",
+    "G3-426"
+   ]
+  },
+  "fi3-yht-media-ja-raha": {
+   "instruction": {
+    "G3-241": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-468": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-902": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-816": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-894": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-241": 2,
+    "G3-468": 2,
+    "G3-902": 2,
+    "G3-816": 2,
+    "G3-894": 2
+   },
+   "seeds": {
+    "G3-241": 3,
+    "G3-468": 3,
+    "G3-902": 3,
+    "G3-816": 3,
+    "G3-894": 3
+   },
+   "kindOnly": {
+    "G3-241": "fk",
+    "G3-468": "fk",
+    "G3-902": "fk",
+    "G3-816": "fk",
+    "G3-894": "fk"
+   },
+   "mixKinds": [
+    "G3-241",
+    "G3-468",
+    "G3-902",
+    "G3-816",
+    "G3-894"
+   ],
+   "turnPos": [
+    "G3-241",
+    "G3-468",
+    "G3-902",
+    "G3-816",
+    "G3-894"
+   ],
+   "shapesOk": [
+    "G3-241",
+    "G3-468",
+    "G3-902",
+    "G3-816",
+    "G3-894"
+   ]
+  },
+  "year-3-science-beginning": {
+   "instruction": {
+    "G2-380": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-684": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-682": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-858": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-365": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-588": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G2-380": 2,
+    "G2-684": 2,
+    "G2-682": 2,
+    "G2-858": 2,
+    "G2-365": 2,
+    "G2-588": 2
+   },
+   "seeds": {
+    "G2-380": 3,
+    "G2-684": 3,
+    "G2-682": 3,
+    "G2-858": 3,
+    "G2-365": 3,
+    "G2-588": 3
+   },
+   "kindOnly": {
+    "G2-380": "fk",
+    "G2-684": "fk",
+    "G2-682": "fk",
+    "G2-858": "fk",
+    "G2-365": "fk",
+    "G2-588": "fk"
+   },
+   "mixKinds": [
+    "G2-380",
+    "G2-684",
+    "G2-682",
+    "G2-858",
+    "G2-365",
+    "G2-588"
+   ],
+   "turnPos": [
+    "G2-380",
+    "G2-684",
+    "G2-682",
+    "G2-858",
+    "G2-365",
+    "G2-588"
+   ],
+   "shapesOk": [
+    "G2-380",
+    "G2-684",
+    "G2-682",
+    "G2-858",
+    "G2-365",
+    "G2-588"
+   ]
+  },
+  "year-3-social-beginning": {
+   "instruction": {
+    "G2-757": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-033": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-620": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-676": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-370": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G2-757": 2,
+    "G2-033": 2,
+    "G2-620": 2,
+    "G2-676": 2,
+    "G2-370": 2
+   },
+   "seeds": {
+    "G2-757": 3,
+    "G2-033": 3,
+    "G2-620": 3,
+    "G2-676": 3,
+    "G2-370": 3
+   },
+   "kindOnly": {
+    "G2-757": "fk",
+    "G2-033": "fk",
+    "G2-620": "fk",
+    "G2-676": "fk",
+    "G2-370": "fk"
+   },
+   "mixKinds": [
+    "G2-757",
+    "G2-033",
+    "G2-620",
+    "G2-676",
+    "G2-370"
+   ],
+   "turnPos": [
+    "G2-757",
+    "G2-033",
+    "G2-620",
+    "G2-676",
+    "G2-370"
+   ],
+   "shapesOk": [
+    "G2-757",
+    "G2-033",
+    "G2-620",
+    "G2-676",
+    "G2-370"
+   ]
+  },
+  "year-3-science-middle": {
+   "instruction": {
+    "G3-713": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-021": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-215": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-953": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-916": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-719": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-713": 2,
+    "G3-021": 2,
+    "G3-215": 2,
+    "G3-953": 2,
+    "G3-916": 2,
+    "G3-719": 2
+   },
+   "seeds": {
+    "G3-713": 3,
+    "G3-021": 3,
+    "G3-215": 3,
+    "G3-953": 3,
+    "G3-916": 3,
+    "G3-719": 3
+   },
+   "kindOnly": {
+    "G3-713": "fk",
+    "G3-021": "fk",
+    "G3-215": "fk",
+    "G3-953": "fk",
+    "G3-916": "fk",
+    "G3-719": "fk"
+   },
+   "mixKinds": [
+    "G3-713",
+    "G3-021",
+    "G3-215",
+    "G3-953",
+    "G3-916",
+    "G3-719"
+   ],
+   "turnPos": [
+    "G3-713",
+    "G3-021",
+    "G3-215",
+    "G3-953",
+    "G3-916",
+    "G3-719"
+   ],
+   "shapesOk": [
+    "G3-713",
+    "G3-021",
+    "G3-215",
+    "G3-953",
+    "G3-916",
+    "G3-719"
+   ]
+  },
+  "year-3-science-end": {
+   "instruction": {
+    "G3-083": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-924": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-385": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-424": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-585": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-865": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-071": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-868": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-214": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-031": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-083": 2,
+    "G3-924": 2,
+    "G3-385": 2,
+    "G3-424": 2,
+    "G3-585": 2,
+    "G3-865": 2,
+    "G3-071": 2,
+    "G3-868": 2,
+    "G3-214": 2,
+    "G3-031": 2
+   },
+   "seeds": {
+    "G3-083": 3,
+    "G3-924": 3,
+    "G3-385": 3,
+    "G3-424": 3,
+    "G3-585": 3,
+    "G3-865": 3,
+    "G3-071": 3,
+    "G3-868": 3,
+    "G3-214": 3,
+    "G3-031": 3
+   },
+   "kindOnly": {
+    "G3-083": "fk",
+    "G3-924": "fk",
+    "G3-385": "fk",
+    "G3-424": "fk",
+    "G3-585": "fk",
+    "G3-865": "fk",
+    "G3-071": "fk",
+    "G3-868": "fk",
+    "G3-214": "fk",
+    "G3-031": "fk"
+   },
+   "mixKinds": [
+    "G3-083",
+    "G3-924",
+    "G3-385",
+    "G3-424",
+    "G3-585",
+    "G3-865",
+    "G3-071",
+    "G3-868",
+    "G3-214",
+    "G3-031"
+   ],
+   "turnPos": [
+    "G3-083",
+    "G3-924",
+    "G3-385",
+    "G3-424",
+    "G3-585",
+    "G3-865",
+    "G3-071",
+    "G3-868",
+    "G3-214",
+    "G3-031"
+   ],
+   "shapesOk": [
+    "G3-083",
+    "G3-924",
+    "G3-385",
+    "G3-424",
+    "G3-585",
+    "G3-865",
+    "G3-071",
+    "G3-868",
+    "G3-214",
+    "G3-031"
+   ]
+  },
+  "year-3-social-middle": {
+   "instruction": {
+    "G3-735": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-232": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-192": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-039": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-189": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-037": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-735": 2,
+    "G3-232": 2,
+    "G3-192": 2,
+    "G3-039": 2,
+    "G3-189": 2,
+    "G3-037": 2
+   },
+   "seeds": {
+    "G3-735": 3,
+    "G3-232": 3,
+    "G3-192": 3,
+    "G3-039": 3,
+    "G3-189": 3,
+    "G3-037": 3
+   },
+   "kindOnly": {
+    "G3-735": "fk",
+    "G3-232": "fk",
+    "G3-192": "fk",
+    "G3-039": "fk",
+    "G3-189": "fk",
+    "G3-037": "fk"
+   },
+   "mixKinds": [
+    "G3-735",
+    "G3-232",
+    "G3-192",
+    "G3-039",
+    "G3-189",
+    "G3-037"
+   ],
+   "turnPos": [
+    "G3-735",
+    "G3-232",
+    "G3-192",
+    "G3-039",
+    "G3-189",
+    "G3-037"
+   ],
+   "shapesOk": [
+    "G3-735",
+    "G3-232",
+    "G3-192",
+    "G3-039",
+    "G3-189",
+    "G3-037"
+   ]
+  },
+  "year-3-social-end": {
+   "instruction": {
+    "G3-231": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-193": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-238": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-191": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-710": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-708": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-626": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-468": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G3-894": "Lue ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G3-231": 2,
+    "G3-193": 2,
+    "G3-238": 2,
+    "G3-191": 2,
+    "G3-710": 2,
+    "G3-708": 2,
+    "G3-626": 2,
+    "G3-468": 2,
+    "G3-894": 2
+   },
+   "seeds": {
+    "G3-231": 3,
+    "G3-193": 3,
+    "G3-238": 3,
+    "G3-191": 3,
+    "G3-710": 3,
+    "G3-708": 3,
+    "G3-626": 3,
+    "G3-468": 3,
+    "G3-894": 3
+   },
+   "kindOnly": {
+    "G3-231": "fk",
+    "G3-193": "fk",
+    "G3-238": "fk",
+    "G3-191": "fk",
+    "G3-710": "fk",
+    "G3-708": "fk",
+    "G3-626": "fk",
+    "G3-468": "fk",
+    "G3-894": "fk"
+   },
+   "mixKinds": [
+    "G3-231",
+    "G3-193",
+    "G3-238",
+    "G3-191",
+    "G3-710",
+    "G3-708",
+    "G3-626",
+    "G3-468",
+    "G3-894"
+   ],
+   "turnPos": [
+    "G3-231",
+    "G3-193",
+    "G3-238",
+    "G3-191",
+    "G3-710",
+    "G3-708",
+    "G3-626",
+    "G3-468",
+    "G3-894"
+   ],
+   "shapesOk": [
+    "G3-231",
+    "G3-193",
+    "G3-238",
+    "G3-191",
+    "G3-710",
+    "G3-708",
+    "G3-626",
+    "G3-468",
+    "G3-894"
+   ]
+  }
+ },
+ "drop": {
+  "fi3-ymp-metsa": {
+   "3:herbarium": "[fi-units-world-3] Pressing a plant is hand work of two weeks: the sheet in the herbarium shows it, not a mark on paper.",
+   "3:uses-of-the-forest": "[fi-units-world-3] Length: a check of this unit has six short parts at most; what wood becomes is practised in class."
+  },
+  "fi3-ymp-elaimet": {
+   "3:wolf-and-dog": "[fi-units-world-3] Length: a check of this unit has six short parts at most; the wolf is asked in the part on the large predators."
+  },
+  "fi3-ymp-keho": {
+   "3:parts-of-wellness": "[fi-units-world-3] What does a child good is its own: there is no key.",
+   "3:big-feelings": "[fi-units-world-3] What a child feels and what calms it is its own: no feeling is right or wrong."
+  },
+  "fi3-ymp-turvataidot": {
+   "3:first-aid-small-injuries": "[fi-units-world-3] First aid is shown with a partner: the part the teacher watches at the end of this check.",
+   "3:boundaries": "[fi-units-world-3] A child's boundaries are its own; whom to tell is asked in the part on secrets."
+  },
+  "fi3-ymp-aineet": {
+   "3:investigation": "[fi-units-world-3] The question of the investigation is the child's own: there is no key."
+  },
+  "fi3-ymp-energia": {
+   "3:energy-chains": "[fi-units-world-3] Length: a check of this unit has six short parts at most; how electricity is made is asked in the part before."
+  },
+  "fi3-ymp-voimat": {
+   "3:fair-test-ramp": "[fi-units-world-3] Planning a fair test and measuring is seen while the car rolls: the part the teacher watches at the end of this check.",
+   "3:paper-profiles": "[fi-units-world-3] The bridges of the class carry different loads: the numbers are the class's own."
+  },
+  "fi3-ymp-tekniikka": {
+   "3:improve-the-school-bag": "[fi-units-world-3] The bag is tried out against the pupil's own list in the lesson, not on paper."
+  },
+  "fi3-ymp-suomi": {
+   "3:dutch-capitals-and-waters": "[fi-units-world-3] Length: a check of this unit has six short parts at most; towns and waters are found on the map of the lesson.",
+   "2:landscapes-and-animals": "[fi-units-world-3] Length: a check of this unit has six short parts at most; the landscapes are asked in the part before.",
+   "3:where-people-live-sweden": "[fi-units-world-3] Length: a check of this unit has six short parts at most; reading the table of towns is practised in class."
+  },
+  "fi3-ymp-kestava": {
+   "3:weigh-food-waste": "[fi-units-world-3] What the class weighed is its own number: there is no key.",
+   "3:class-environment-plan": "[fi-units-world-3] The goal is the pupil's own, and the pupil judges it two weeks later: there is no key."
+  },
+  "fi3-ymp-pyora": {
+   "3:orienteering-schoolyard": "[fi-units-world-3] Turning the map and finding the way is seen in the yard: the part the teacher watches at the end of this check.",
+   "3:plan-an-outing": "[fi-units-world-3] The plan of the trip is the group's own and is judged on the day of the trip."
+  },
+  "fi3-ymp-vedet": {
+   "3:pond-dipping-field-sheet": "[fi-units-world-3] What a class finds in the water differs from shore to shore: there is no key.",
+   "3:graph-a-growing-plant": "[fi-units-world-3] The graph shows the pupil's own bean: it is looked at together, not marked."
+  },
+  "fi3-yht-esihistoria": {
+   "3:finnish-rock-paintings": "[fi-units-world-3] Length: a check of this unit has six short parts at most; what one sees and what one guesses is asked in the part on sources."
+  },
+  "fi3-kat-pohdimme": {
+   "3:dilemma-cards": "[fi-units-world-3] A dilemma has more than one good answer: the reasons are heard in talk.",
+   "3:see-a-question-differently": "[fi-units-world-3] Two people see the same thing in two ways: there is no key.",
+   "3:humanism": "[fi-units-world-3] What a pupil thinks of a good life is its own; how it gives reasons and listens is heard in the circle: the part the teacher watches at the end of this check."
+  },
+  "fi3-yht-suomi": {
+   "3:nonprofits-civic-groups": "[fi-units-world-3] Length: a check of this unit has six short parts at most; the association is planned by the group itself."
+  },
+  "fi3-kat-suomessa": {
+   "3:birth-and-name": "[fi-units-world-3] Length: a check of this unit has six short parts at most; naming a child touches the pupil's own family and is only talked about.",
+   "3:art-in-religions": "[fi-units-world-3] Length: a check of this unit has six short parts at most; the four works are looked at together in the lesson.",
+   "3:research-customs-and-food": "[fi-units-world-3] The feast is the pupil's own choice, and the pupil judges its own plan: there is no key."
+  },
+  "fi3-yht-oikeudet": {
+   "3:solve-a-conflict": "[fi-units-world-3] Mediating a quarrel is heard between two children: the part the teacher watches at the end of this check.",
+   "3:why-people-move": "[fi-units-world-3] Some pupils of the class may have had to flee: moving is talked about, not marked."
+  }
+ }
+}

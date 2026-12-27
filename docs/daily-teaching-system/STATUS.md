@@ -127,19 +127,19 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Finnish (fi)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Checklist / curriculum pages · Year coverage**
+**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checklist / curriculum pages · Year coverage**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | math 40, thinking 3, literacy 32, science 12, social 6 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 93 of 203 units, 637 of 1327 lessons; short (lessons, band subject): K literacy 0/96, K math 0/64, K world 0/100, 1-3 world 115/375, P theme 0/204, K thinking 0/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 143 of 385 objectives taught or ruled out in 7 frameworks; no units: vasu2022, esiopetus2014 | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 93 of 93 | ✅ |
-| Checks of the year | math 9, literacy 6, science 3, social 3 | ✅ |
+| Units (live, by subject) | math 40, thinking 3, literacy 32, science 38, social 19, theme 40 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 172 of 203 units, 1145 of 1327 lessons; short (lessons, band subject): K literacy 0/96, K math 0/64, K world 0/100, K thinking 0/6 | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 341 of 385 objectives taught or ruled out in 7 frameworks | ❌ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 111 of 132 | ❌ |
+| Checks of the year | math 9, literacy 6, science 6, social 6 | ✅ |
 | Placement checks | 8 | ✅ |
-| Sub plans (Vertretung etc.) | math 123, literacy 82, science 41, social 41 | ✅ |
-| Checklist / curriculum pages | 1 live; owed by the taught subjects: fi/ops2014-aidinkieli, fi/ops2014-ymparistooppi, fi/ops2014-elamankatsomustieto (too few taught for a page: fi/ops2014-uskonto) | ❌ |
+| Sub plans (Vertretung etc.) | math 123, literacy 82, science 123, social 123 | ✅ |
+| Checklist / curriculum pages | 5 live; owed by the taught subjects: fi/ops2014-aidinkieli | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fi.md) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 

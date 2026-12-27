@@ -37,3 +37,6 @@ module.exports[1] = { ...(module.exports[1] || {}), ...require('./sub-pool.fi-wo
 
 // (fi-units-world-2)
 module.exports[2] = { ...(module.exports[2] || {}), ...require('./sub-pool.fi-world-2.js') };
+
+// (fi-units-world-3)
+module.exports[3] = { ...(module.exports[3] || {}), ...require('./sub-pool.fi-world-3.js') };

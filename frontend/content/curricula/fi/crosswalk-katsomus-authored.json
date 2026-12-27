@@ -934,9 +934,13 @@
     {
      "id": "ET.1-2.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "US.1-2.T1",
+     "rel": "teaches"
     }
    ],
-   "why": "T4: two families' festivals are compared."
+   "why": "T4: two families' festivals are compared. US T1: a home question the day before (which feast or day matters to our family and why); the child tells a partner what it wants to tell."
   },
   "1:fact-or-fiction": {
    "rows": [
@@ -1999,6 +2003,15 @@
     }
    ],
    "why": "S1: one's own thoughts and needs; T14 judging pictures of the media critically."
+  },
+  "1:caring-for-places": {
+   "rows": [
+    {
+     "id": "ET.1-2.T9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "ET T9: the class looks after a place of its own, says why it matters and promises one thing."
   }
  }
 }

@@ -1,0 +1,2623 @@
+{
+ "$comment": "What the readers of the checks ruled for 1. luokka, ympäristöoppi, yhteiskunta and katsomusaineet (batch fi-units-world-1, 2026-12-26). Laid over lists/fi.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "pickCards": {
+  "fi1-ymp-koulutie|G1-767": {
+   "A": [
+    "^Mistä\\sylität\\skadun\\sturvallisimmin\\?.* → suojatieltä$",
+    "^Kadun\\sreunassa\\spysähdytään\\..* → oikein$",
+    "^Olet\\skadun\\sreunassa\\.\\sMitä\\steet\\sensin\\?.* → katson\\smolempiin\\ssuuntiin$",
+    "^Kun\\sminä\\snäen\\sauton,\\skuljettajakin\\son\\snähnyt\\sminut\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sreittiä\\spääset\\sturvallisesti\\stoiselle\\spuolelle\\?.* → siltaa\\spitkin$",
+    "^Kuljettaja\\sei\\snäe\\slasta,\\sjoka\\sseisoo\\sison\\sauton\\stakana\\..* → oikein$",
+    "^Kumpi\\slapsi\\skulkee\\skadulla\\sturvallisesti\\?.* → lapsi,\\sjoka\\sylittää\\svihreällä$",
+    "^Kun\\svalo\\son\\svihreä,\\sautoja\\sei\\starvitse\\skatsoa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-koulutie|G1-384": {
+   "A": [
+    "^Mikä\\smerkki\\snäyttää,\\smissä\\son\\ssuojatie\\?.* → suojatie$",
+    "^Kävelijä\\sei\\starvitse\\sliikennemerkkejä\\..* → väärin$"
+   ],
+   "B": [
+    "^Minkä\\smerkin\\skohdalla\\sauton\\spitää\\spysähtyä\\skokonaan\\?.* → stop$",
+    "^Pyörätien\\smerkissä\\son\\sauton\\skuva\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-koulutie|G1-950": {
+   "A": [
+    "^Mikä\\son\\shätänumero\\sSuomessa\\?.* → 112$",
+    "^Lapsi\\sei\\ssaa\\ssoittaa\\shätänumeroon\\..* → väärin$",
+    "^Talossa\\spalaa\\.\\sMikä\\sauto\\stulee\\ssammuttamaan\\?.* → paloauto$",
+    "^Hätäpuheluun\\svastaa\\sihminen,\\sjoka\\sauttaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Milloin\\ssoitat\\shätänumeroon\\?.* → kun\\stalossa\\spalaa$",
+    "^Sama\\shätänumero\\stoimii\\skoko\\sSuomessa\\..* → oikein$",
+    "^Ihminen\\smakaa\\smaassa\\seikä\\sherää\\.\\sMikä\\sauto\\svie\\shänet\\ssairaalaan\\?.* → ambulanssi$",
+    "^Hätänumeroon\\ssoitetaan,\\skun\\ssormeen\\stulee\\spieni\\snaarmu\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-754": {
+   "A": [
+    "^Mikä\\sosa\\simee\\spuulle\\svettä\\smaasta\\?.* → juuret$",
+    "^Kuori\\ssuojaa\\spuun\\srunkoa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\sosa\\spitää\\spuun\\spystyssä\\sja\\soksat\\sylhäällä\\?.* → runko$",
+    "^Koivu\\spudottaa\\slehtensä\\ssyksyllä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-764": {
+   "A": [
+    "^Mikä\\slehti\\son\\spudonnut\\skoivusta\\?.* → koivun\\slehti$",
+    "^Vaahteran\\ssiemen\\spyörii\\spudotessaan\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\slehti\\son\\spudonnut\\svaahterasta\\?.* → vaahteran\\slehti$",
+    "^Pihlajan\\smarjat\\sovat\\ssinisiä\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-951": {
+   "A": [
+    "^Kumpi\\skäpy\\son\\skuusesta\\?.* → pitkä\\skäpy$",
+    "^Kuusen\\sneulaset\\sovat\\slyhyitä\\..* → oikein$"
+   ],
+   "B": [
+    "^Missä\\skuvassa\\son\\skatajan\\smarjoja\\?.* → kataja$",
+    "^Männyn\\sneulaset\\skasvavat\\skaksi\\syhdessä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-769": {
+   "A": [
+    "^Olet\\skoskenut\\ssieneen\\.\\sMitä\\steet\\sretken\\själkeen\\?.* → pesen\\skädet$",
+    "^Valkoinen\\ssieni\\son\\saina\\sturvallinen\\..* → väärin$"
+   ],
+   "B": [
+    "^Löydät\\ssienen,\\sjota\\set\\stunne\\.\\sMitä\\steet\\?.* → kysyn\\saikuiselta$",
+    "^Kaunis\\ssieni\\svoi\\solla\\smyrkyllinen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-952": {
+   "A": [
+    "^Mikä\\slintu\\slentää\\ssyksyllä\\setelään\\?.* → pääsky$",
+    "^Muuttolinnut\\spalaavat\\sjouluksi\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\slintu\\sjää\\stänne\\stalveksi\\?.* → talitiainen$",
+    "^Kurjet\\slentävät\\susein\\sisona\\sjoukkona\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-syksy|G1-753": {
+   "A": [
+    "^Kuka\\snukkuu\\skoko\\stalven\\?.* → siili$",
+    "^Karhu\\son\\stalven\\spesässään\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\ssyö\\stalvella\\spuiden\\soksia\\?.* → hirvi$",
+    "^Lepakko\\spyydystää\\stalvella\\slumesta\\shyönteisiä\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-keho|G1-356": {
+   "A": [
+    "^Ympyröi\\spolvi\\..* → polvi$",
+    "^Kyynärpää\\son\\sjalassa\\..* → väärin$"
+   ],
+   "B": [
+    "^Ympyröi\\solkapää\\..* → olkapää$",
+    "^Nilkka\\son\\skädessä\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-keho|G1-357": {
+   "A": [
+    "^Millä\\skuulet\\slinnun\\slaulun\\?.* → korvalla$",
+    "^Äänen\\svoi\\skuulla,\\svaikka\\ssoittajaa\\sei\\snäe\\..* → oikein$"
+   ],
+   "B": [
+    "^Millä\\shaistat\\spullan\\stuoksun\\?.* → nenällä$",
+    "^Kun\\ssuljet\\ssilmät,\\set\\svoi\\shaistaa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-keho|G1-065": {
+   "A": [
+    "^Istut\\skyykkyyn\\.\\sMikä\\staipuu\\?.* → polvi$",
+    "^Nivelessä\\skaksi\\sluuta\\skohtaa\\stoisensa\\..* → oikein$"
+   ],
+   "B": [
+    "^Viet\\slusikan\\ssuuhun\\.\\sMikä\\staipuu\\?.* → kyynärpää$",
+    "^Käsivarsi\\staipuu\\smistä\\skohdasta\\stahansa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-keho|G1-404": {
+   "A": [
+    "^Kädet\\sovat\\slikaiset\\.\\sMikä\\sauttaa\\?.* → pesu\\ssaippualla$",
+    "^Riittää,\\settä\\setuhampaat\\sharjataan\\..* → väärin$"
+   ],
+   "B": [
+    "^Sinua\\saivastuttaa\\.\\sMitä\\steet\\?.* → aivastan\\shihaan$",
+    "^Kädet\\spestään\\svessassa\\skäynnin\\själkeen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-keho|G1-067": {
+   "A": [
+    "^Mikä\\ssaa\\ssydämen\\slyömään\\snopeammin\\?.* → juokseminen$",
+    "^Koululainen\\starvitsee\\sunta\\snoin\\skymmenen\\stuntia\\syössä\\..* → oikein$"
+   ],
+   "B": [
+    "^On\\silta,\\sja\\ssilmät\\spainuvat\\skiinni\\.\\sMitä\\skeho\\starvitsee\\?.* → unta$",
+    "^Ulkoleikki\\sei\\sole\\sliikkumista\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-valo|G1-758": {
+   "A": [
+    "^Kumpi\\slapsi\\snäkyy\\spimeässä\\sparemmin\\?.* → lapsi,\\sjolla\\son\\sheijastinliivi$",
+    "^Heijastinta\\starvitaan\\smyös\\sharmaana\\saamuna\\..* → oikein$"
+   ],
+   "B": [
+    "^Kummassa\\skuvassa\\sautoilija\\snäkee\\sheijastimen\\?.* → se\\sroikkuu\\salhaalla\\stakin\\späällä$",
+    "^Aikuinenkin\\starvitsee\\sheijastimen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-valo|G1-629": {
+   "A": [
+    "^Kaappi\\son\\saivan\\spimeä\\.\\sMikä\\sauttaa\\ssinua\\snäkemään\\ssinne\\?.* → taskulamppu$",
+    "^Kun\\sovi\\savataan,\\spimeään\\shuoneeseen\\stulee\\svaloa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\santaa\\svaloa\\?.* → aurinko$",
+    "^Täysin\\spimeässä\\shuoneessa\\snäkee\\svärit\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-valo|G1-630": {
+   "A": [
+    "^Minkä\\släpi\\snäet\\sparhaiten\\?.* → lasin$",
+    "^Seinä\\späästää\\släpi\\syhtä\\spaljon\\svaloa\\skuin\\sikkuna\\..* → väärin$"
+   ],
+   "B": [
+    "^Haluat\\spimentää\\sikkunan\\.\\sMikä\\spysäyttää\\svalon\\?.* → pahvi$",
+    "^Taskulampulla\\son\\shyvä\\sosoittaa\\skaveria\\ssilmiin\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-valo|G2-689": {
+   "A": [
+    "^Katso,\\smissä\\saurinko\\son\\.\\sKummassa\\skuvassa\\svarjo\\son\\soikealla\\spaikalla\\?.* → varjo\\son\\spuun\\stoisella\\spuolella$",
+    "^Ihmisen\\svarjo\\son\\spunainen,\\sjos\\spaita\\son\\spunainen\\..* → väärin$"
+   ],
+   "B": [
+    "^Katso,\\smissä\\saurinko\\son\\.\\sKummassa\\skuvassa\\slapsen\\svarjo\\son\\soikealla\\spaikalla\\?.* → varjo\\son\\slapsen\\stoisella\\spuolella$",
+    "^Kun\\saurinko\\son\\stakanasi,\\svarjosi\\son\\sedessäsi\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-valo|G1-636": {
+   "A": [
+    "^Mikä\\svalaisee\\späivällä\\spihan\\?.* → aurinko$",
+    "^Tähdet\\sovat\\staivaalla\\späivälläkin,\\svaikka\\semme\\snäe\\sniitä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\sjoskus\\spyöreä\\sja\\sjoskus\\skapea\\?.* → kuu$",
+    "^Kuun\\svoi\\sjoskus\\snähdä\\smyös\\späivällä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-valo|G1-637": {
+   "A": [
+    "^Milloin\\späivä\\son\\slyhin\\?.* → talvella$",
+    "^Kesäyö\\son\\sUtsjoella\\spimeä\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\son\\svaloisaa\\svielä\\siltamyöhällä\\?.* → kesällä$",
+    "^Talvella\\späivä\\son\\spidempi\\skuin\\skesällä\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-838": {
+   "A": [
+    "^Minkä\\spitää\\sloppua\\?.* → samaa\\slasta\\stönitään\\sjoka\\späivä$",
+    "^Koulun\\saikuisen\\spitää\\sauttaa,\\skun\\sjotakuta\\skiusataan\\..* → oikein$"
+   ],
+   "B": [
+    "^Joku\\skiusaa\\ssinua\\sjoka\\späivä\\.\\sMitä\\steet\\?.* → kerron\\saikuiselle$",
+    "^Kun\\sjoku\\ssanoo\\s”lopeta”,\\sleikki\\sloppuu\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-953": {
+   "A": [
+    "^Et\\shalua\\shalata\\.\\sMillä\\smuulla\\stavalla\\svoit\\stervehtiä\\?.* → vilkuttamalla$",
+    "^Aikuista\\son\\spakko\\shalata,\\sjos\\shän\\spyytää\\..* → väärin$"
+   ],
+   "B": [
+    "^Joku\\skäskee\\spitää\\spahan\\ssalaisuuden\\.\\sMitä\\steet\\?.* → kerron\\sturvalliselle\\saikuiselle$",
+    "^Minä\\späätän\\somasta\\skehostani\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-651": {
+   "A": [
+    "^Missä\\skuvassa\\slapsi\\ssanoo:\\sseis\\?.* → lapsi\\snostaa\\skäden\\sja\\ssanoo\\sseis$",
+    "^Opettaja\\son\\saikuinen,\\sjolle\\svoi\\skertoa\\..* → oikein$"
+   ],
+   "B": [
+    "^Pääsit\\spois\\spahasta\\stilanteesta\\.\\sMitä\\steet\\ssitten\\?.* → kerron\\saikuiselle$",
+    "^Jos\\set\\spystynyt\\ssanomaan\\sei,\\svika\\son\\ssinun\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-041": {
+   "A": [
+    "^Olet\\späässyt\\ssisään\\sja\\solet\\syksin\\skotona\\.\\sMitä\\steet\\sovelle\\?.* → lukitsen\\ssen$",
+    "^Avainta\\sei\\snäytetä\\svieraille\\..* → oikein$"
+   ],
+   "B": [
+    "^Tulit\\skotiin\\.\\sMiten\\stöissä\\soleva\\saikuisesi\\ssaa\\stietää\\ssen\\?.* → lähetän\\sviestin$",
+    "^Vieraalle\\svoi\\skertoa\\spuhelimessa,\\settä\\solet\\syksin\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-841": {
+   "A": [
+    "^Mihin\\set\\skoske\\silman\\saikuista\\?.* → lääkkeeseen$",
+    "^Lääke\\svoi\\snäyttää\\skarkilta\\..* → oikein$"
+   ],
+   "B": [
+    "^Löydät\\spöydältä\\stabletteja\\.\\sMitä\\steet\\?.* → kerron\\saikuiselle$",
+    "^Kaverin\\syskänlääkettä\\svoi\\smaistaa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-turvataidot|G1-896": {
+   "A": [
+    "^Näytölle\\stulee\\sjotakin\\soutoa\\.\\sMitä\\steet\\sensin\\?.* → käännän\\snäytön\\salas$",
+    "^Kotiosoitteen\\svoi\\skertoa\\svieraalle\\spelissä\\..* → väärin$"
+   ],
+   "B": [
+    "^Käänsit\\snäytön\\salaspäin\\.\\sMitä\\steet\\ssitten\\?.* → menen\\saikuisen\\sluo$",
+    "^Se\\sei\\sole\\slapsen\\svika,\\sjos\\snäytölle\\stulee\\sjotakin\\spahaa\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-771": {
+   "A": [
+    "^Mitä\\slautaselle\\sotetaan\\seniten\\?.* → kasviksia$",
+    "^Lihan\\stilalla\\svoi\\solla\\spapuja\\..* → oikein$"
+   ],
+   "B": [
+    "^Lautasella\\son\\sperunaa\\sja\\ssalaattia\\.\\sMitä\\svielä\\spuuttuu\\?.* → kalaa$",
+    "^Puolet\\slautasesta\\stäytetään\\slihalla\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-973": {
+   "A": [
+    "^Mitä\\steet\\sennen\\skuin\\sotat\\sruokaa\\?.* → pesen\\skädet$",
+    "^Jonossa\\ssaa\\sohittaa\\smuut,\\skun\\son\\snälkä\\..* → väärin$"
+   ],
+   "B": [
+    "^Olet\\ssyönyt\\.\\sMitä\\steet\\ssitten\\?.* → vien\\sastiat$",
+    "^Ruokaa\\sotetaan\\ssen\\sverran\\skuin\\sjaksaa\\ssyödä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-855": {
+   "A": [
+    "^Mistä\\sruisleivän\\smatka\\salkaa\\?.* → pellolta$",
+    "^Mylly\\sjauhaa\\sjyvät\\sjauhoiksi\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\spaistaa\\sleivän\\?.* → leipuri$",
+    "^Moni\\sihminen\\stekee\\styötä\\sleivän\\seteen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-751": {
+   "A": [
+    "^Mitä\\skana\\santaa\\smeille\\?.* → munia$",
+    "^Mehiläinen\\stekee\\shunajaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\ssukat\\sneulotaan\\?.* → villasta$",
+    "^Juusto\\stehdään\\smaidosta\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-954": {
+   "A": [
+    "^Välipalalla\\son\\sleipää\\sja\\sjuustoa\\.\\sMikä\\skasvis\\ssopii\\smukaan\\?.* → kurkku$",
+    "^Vesi\\ssopii\\shyvin\\sjanoon\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\spitää\\snälän\\spoissa\\spisimpään\\?.* → leipä$",
+    "^Kaksi\\somenaa\\son\\skaksi\\seri\\sruokaryhmää\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-ruoka|G1-834": {
+   "A": [
+    "^Lapsi\\son\\sallerginen\\smaidolle\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.* → jogurttia$",
+    "^Allergia\\starttuu\\skaverista\\..* → väärin$"
+   ],
+   "B": [
+    "^Kaveri\\ssyö,\\sja\\shänen\\son\\svaikea\\shengittää\\.\\sMitä\\steet\\?.* → kerron\\sheti\\saikuiselle$",
+    "^Allergiselle\\spienikin\\spala\\svoi\\solla\\svaarallinen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-talvi|G1-362": {
+   "A": [
+    "^Mikä\\smerkki\\starkoittaa\\svesisadetta\\?.* → vesisade$",
+    "^Sää\\spysyy\\ssamanlaisena\\skoko\\stalven\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\smerkki\\starkoittaa\\sukkosta\\?.* → ukkonen$",
+    "^Ennuste\\skertoo,\\smillainen\\ssää\\svoi\\solla\\shuomenna\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-talvi|G1-042": {
+   "A": [
+    "^Mikä\\spuetaan\\sensin\\?.* → alusasu$",
+    "^Palelevaa\\sposkea\\slämmitetään\\slämpimällä\\skädellä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\spuetaan\\spakkasella\\späällimmäiseksi\\?.* → haalari$",
+    "^Palelevaa\\sposkea\\shierotaan\\slumella\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-talvi|G1-019": {
+   "A": [
+    "^Miten\\sjäälle\\smennään\\?.* → aikuisen\\skanssa$",
+    "^Virtaavan\\sveden\\späällä\\sjää\\son\\sheikkoa\\..* → oikein$"
+   ],
+   "B": [
+    "^Missä\\skohdassa\\sjää\\son\\sheikkoa\\?.* → sillan\\salla$",
+    "^Kun\\sjäällä\\son\\själkiä,\\ssinne\\svoi\\smennä\\syksin\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-talvi|G2-595": {
+   "A": [
+    "^Missä\\sjääpala\\sei\\ssula\\?.* → pakastimessa$",
+    "^Jääpala\\ssulaa\\slapasessa\\snopeammin\\skuin\\spatterilla\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\sjääpala\\ssulaa\\snopeimmin\\?.* → patterin\\svieressä\\soleva$",
+    "^Jääpala\\son\\slämpimämpi\\skuin\\skäsi\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-talvi|G1-772": {
+   "A": [
+    "^Kenen\\själki\\stämä\\son\\?.* → hirven$",
+    "^Kaikkien\\slintujen\\själjet\\sovat\\syhtä\\sisoja\\..* → väärin$"
+   ],
+   "B": [
+    "^Kenen\\själki\\stämä\\son\\?.* → harakan$",
+    "^Jäljestä\\svoi\\snähdä,\\smihin\\ssuuntaan\\seläin\\smeni\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-talvi|G1-957": {
+   "A": [
+    "^Mikä\\slintu\\son\\spunatulkku\\?.* → punatulkku$",
+    "^Kun\\sruokinta\\salkaa,\\ssitä\\sjatketaan\\skevääseen\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\shyvää\\sruokaa\\slinnuille\\?.* → auringonkukansiemenet$",
+    "^Talitiainen\\snukkuu\\skoko\\stalven\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-013": {
+   "A": [
+    "^Minkä\\savulla\\sovi\\skääntyy\\sauki\\?.* → saranan$",
+    "^Lukko\\saukeaa\\soikealla\\savaimella\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\ssulkee\\stakin\\sedestä\\?.* → vetoketju$",
+    "^Sarana\\savataan\\savaimella\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-898": {
+   "A": [
+    "^Mikä\\son\\spehmeä\\?.* → pumpuli$",
+    "^Peili\\stuntuu\\skarhealta\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\skarhea\\?.* → hiomapaperi$",
+    "^Sama\\sesine\\svoi\\solla\\skova\\sja\\ssileä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-364": {
+   "A": [
+    "^Mikä\\son\\smetallia\\?.* → avain$",
+    "^Lasi\\sja\\sruoantähteet\\skuuluvat\\ssamaan\\sastiaan\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\slasia\\?.* → purkki$",
+    "^Metalliroska\\svoi\\smuuttua\\suudeksi\\stavaraksi\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-012": {
+   "A": [
+    "^Minkä\\spanttikone\\sottaa\\svastaan\\?.* → tölkin$",
+    "^Merkki\\spullon\\skyljessä\\skertoo\\spantin\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\ssaat,\\skun\\spalautat\\spulloja\\?.* → rahaa$",
+    "^Hillopurkista\\ssaa\\spantin\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-626": {
+   "A": [
+    "^Rummun\\späällä\\son\\sriisiä\\.\\sMitä\\snäet,\\skun\\srumpua\\slyödään\\?.* → riisi\\shyppii$",
+    "^Ääni\\ssyntyy,\\skun\\sjokin\\svärähtelee\\..* → oikein$"
+   ],
+   "B": [
+    "^Hyräilet\\shiljaa\\.\\sMissä\\stunnet\\svärinän\\?.* → kaulassa$",
+    "^Paikallaan\\soleva\\skuminauha\\ssoi\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-tekniikka|G1-628": {
+   "A": [
+    "^Milloin\\spurkkipuhelimella\\skuulee\\sparhaiten\\?.* → kun\\snaru\\son\\skireällä$",
+    "^Toinen\\spuhuu\\sja\\stoinen\\skuuntelee\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\syhdistää\\spurkkipuhelimen\\spurkit\\?.* → naru$",
+    "^Ääni\\skulkee\\spurkista\\stoiseen\\svärinänä\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-vesi|G1-899": {
+   "A": [
+    "^Mikä\\skuva\\snäyttää\\spuron\\?.* → puro$",
+    "^Lätäkkö\\son\\ssyvempi\\skuin\\sjärvi\\..* → väärin$",
+    "^Mikä\\skuva\\snäyttää\\sjärven\\?.* → järvi$",
+    "^Joen\\svesi\\svirtaa\\smereen\\stai\\sjärveen\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skuva\\snäyttää\\smeren\\?.* → meri$",
+    "^Puro\\son\\skapeampi\\skuin\\sjoki\\..* → oikein$",
+    "^Missä\\svesi\\son\\ssuolaista\\?.* → meressä$",
+    "^Järvessä\\svesi\\svirtaa\\sylämäkeen\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-vesi|G1-399": {
+   "A": [
+    "^Mikä\\suppoaa\\sveteen\\?.* → kivi$",
+    "^Pallo\\skelluu,\\skoska\\ssiinä\\son\\silmaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skelluu\\svedessä\\?.* → pallo$",
+    "^Ensin\\sarvataan\\sja\\ssitten\\skokeillaan\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-vesi|G1-408": {
+   "A": [
+    "^Järvessä\\son\\siso\\spuinen\\stukki\\.\\sMitä\\sse\\stekee\\?.* → Se\\skelluu\\.$",
+    "^Kivi\\skelluu,\\sjos\\sse\\son\\spyöreä\\..* → väärin$"
+   ],
+   "B": [
+    "^Pudotat\\spienen\\skolikon\\saltaaseen\\.\\sMitä\\sse\\stekee\\?.* → Se\\suppoaa\\.$",
+    "^Painava\\slaiva\\svoi\\skellua\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-elaimet|G1-201": {
+   "A": [
+    "^Kuka\\son\\slintu\\?.* → pingviini$",
+    "^Koiranpentu\\sjuo\\semon\\smaitoa\\..* → oikein$"
+   ],
+   "B": [
+    "^Kenellä\\son\\ssuomut\\?.* → käärmeellä$",
+    "^Käärme\\son\\snisäkäs\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-elaimet|G1-761": {
+   "A": [
+    "^Mitä\\skani\\starvitsee\\sjoka\\späivä\\?.* → vettä$",
+    "^Lemmikki\\starvitsee\\shoitoa\\smyös\\slomalla\\..* → oikein$"
+   ],
+   "B": [
+    "^Lemmikki\\son\\ssairas\\.\\sKuka\\sauttaa\\?.* → eläinlääkäri$",
+    "^Kissa\\shaluaa\\svälillä\\solla\\srauhassa\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-elaimet|G1-768": {
+   "A": [
+    "^Mikä\\skoira\\shaluaa\\ssinun\\smenevän\\spois\\?.* → murahteleva\\skoira$",
+    "^Syövää\\skoiraa\\son\\shyvä\\ssilittää\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\skissa\\sviihtyy\\ssylissä\\?.* → kehräävä\\skissa$",
+    "^Koiraa\\skutsutaan\\shuutamalla\\sja\\sjuoksemalla\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-elaimet|G1-014": {
+   "A": [
+    "^Kuka\\son\\slehmän\\spoikanen\\?.* → vasikka$",
+    "^Porsas\\skasvaa\\sisoksi\\ssiaksi\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\son\\shevosen\\spoikanen\\?.* → varsa$",
+    "^Sonni\\santaa\\smaitoa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-765": {
+   "A": [
+    "^Mikä\\skukka\\son\\sleskenlehti\\?.* → keltainen$",
+    "^Sinivuokko\\skukkii\\skeväällä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\skevään\\smerkki\\?.* → silmut\\soksassa$",
+    "^Valkovuokko\\son\\smyrkyllinen\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-376": {
+   "A": [
+    "^Mikä\\sosa\\simee\\svettä\\smullasta\\?.* → juuri$",
+    "^Kasvi\\skasvaa\\sparhaiten\\spimeässä\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\spitkin\\svesi\\snousee\\skukkaan\\?.* → varsi$",
+    "^Porkkana\\son\\skasvin\\sjuuri\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-955": {
+   "A": [
+    "^Mitä\\sruukkuun\\spannaan\\sensin\\?.* → multaa$",
+    "^Siemen\\shaudataan\\sruukun\\spohjaan\\..* → väärin$"
+   ],
+   "B": [
+    "^Siemen\\son\\smullassa\\.\\sMitä\\sse\\starvitsee\\?.* → vettä$",
+    "^Kylväjä\\sjoutuu\\sodottamaan\\smonta\\späivää\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-390": {
+   "A": [
+    "^Mikä\\stästä\\slopulta\\stulee\\?.* → perhonen$",
+    "^Toukka\\ssyö\\spaljon\\sja\\skasvaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\sperhosen\\smunasta\\stulee\\sensin\\?.* → toukka$",
+    "^Toukka\\slentää\\skukasta\\skukkaan\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-389": {
+   "A": [
+    "^Missä\\ssammakon\\skutu\\son\\?.* → vedessä$",
+    "^Nuijapäällä\\son\\spyrstö\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\skudusta\\stulee\\sensin\\?.* → nuijapäitä$",
+    "^Sammakko\\ssyöttää\\spoikasille\\smaitoa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-kevat|G1-202": {
+   "A": [
+    "^Kuka\\selää\\smeressä\\?.* → turska$",
+    "^Sammakko\\svoi\\solla\\svedessä\\sja\\smaalla\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\ssyö\\sruohoa\\?.* → lehmä$",
+    "^Eläin\\starvitsee\\sruokaa,\\svettä\\sja\\ssuojaa\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-pihakartta|G1-852": {
+   "A": [
+    "^Mikä\\snuoli\\sosoittaa\\soikealle\\?.* → oikealle$",
+    "^Kartan\\svasen\\spuoli\\son\\spaperin\\soikeassa\\sreunassa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snuoli\\sosoittaa\\svasemmalle\\?.* → vasemmalle$",
+    "^Luokan\\skartalla\\spöytä\\son\\syhtä\\siso\\skuin\\soikea\\spöytä\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-pihakartta|G1-379": {
+   "A": [
+    "^Katso\\sselitystä\\.\\sMikä\\smerkki\\starkoittaa\\spenkkiä\\?.* → penkki$",
+    "^Merkki\\starkoittaa\\ssamaa\\sjoka\\skohdassa\\skarttaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Katso\\sselitystä\\.\\sMikä\\smerkki\\starkoittaa\\ssiltaa\\?.* → silta$",
+    "^Kartasta\\snäkee,\\skuka\\stalossa\\sasuu\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-pihakartta|G1-529": {
+   "A": [
+    "^Aloita\\slipusta\\.\\sKulje\\skaksi\\sruutua\\sylös\\sja\\syksi\\soikealle\\.\\sMikä\\sreitti\\sse\\son\\?.* → kaksi\\sylös,\\syksi\\soikealle$",
+    "^Ohjeessa\\ssanotaan\\ssuunta\\sja\\sruutujen\\smäärä\\..* → oikein$"
+   ],
+   "B": [
+    "^Aloita\\slipusta\\.\\sKulje\\syksi\\sruutu\\sylös\\sja\\skaksi\\svasemmalle\\.\\sMikä\\sreitti\\sse\\son\\?.* → yksi\\sylös,\\skaksi\\svasemmalle$",
+    "^Nuoli\\svoi\\skertoa,\\smihin\\ssuuntaan\\smennään\\..* → oikein$"
+   ]
+  },
+  "fi1-ymp-pihakartta|G2-687": {
+   "A": [
+    "^Kuka\\ssammuttaa\\stulipalon\\?.* → pelastaja$",
+    "^Moni\\sihminen\\son\\styössä\\smyös\\syöllä\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\sauttaa\\slöytämään\\shyvän\\skirjan\\?.* → kirjastonhoitaja$",
+    "^Kirjaston\\skirjat\\spitää\\sostaa\\..* → väärin$"
+   ]
+  },
+  "fi1-ymp-pihakartta|G1-661": {
+   "A": [
+    "^Miten\\spidämme\\spuistosta\\shuolta\\?.* → keräämme\\sroskia$",
+    "^Linnunpesä\\spannaan\\sroskasäkkiin\\..* → väärin$"
+   ],
+   "B": [
+    "^Maassa\\son\\slasinsiruja\\.\\sMitä\\steet\\?.* → Kerron\\saikuiselle\\.$",
+    "^Puistoa\\ssaa\\ssotkea,\\skoska\\sse\\sei\\sole\\soma\\spiha\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-luokka|G1-653": {
+   "A": [
+    "^Missä\\speseydytään\\sennen\\sveteen\\smenoa\\?.* → uimahallissa$",
+    "^Uimahallissa\\son\\sturvallista\\sjuosta\\..* → väärin$"
+   ],
+   "B": [
+    "^Missä\\spuhutaan\\shiljaa\\?.* → kirjastossa$",
+    "^Bussissa\\svoi\\sseistä\\spenkillä\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-luokka|G1-836": {
+   "A": [
+    "^Kaveri\\skaatui\\.\\sMitä\\steet\\?.* → autan\\shänet\\sylös$",
+    "^Vieraalle\\slapselle\\ssaa\\solla\\silkeä\\..* → väärin$"
+   ],
+   "B": [
+    "^Haluat\\smukaan\\sleikkiin\\.\\sMitä\\steet\\?.* → kysyn,\\ssaanko\\stulla$",
+    "^Riidan\\själkeen\\svoi\\staas\\solla\\skavereita\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-luokka|G1-837": {
+   "A": [
+    "^Luokassa\\son\\skova\\smelu\\.\\sMikä\\sauttaa\\?.* → kuulosuojaimet$",
+    "^Toinen\\soppii\\skatsomalla\\sja\\stoinen\\skokeilemalla\\..* → oikein$"
+   ],
+   "B": [
+    "^Kirjaimet\\sovat\\shyvin\\spieniä\\.\\sMikä\\sauttaa\\snäkemään\\sne\\?.* → suurennuslasi$",
+    "^Avun\\spyytäminen\\son\\shyvä\\stapa\\soppia\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-luokka|G1-773": {
+   "A": [
+    "^Yksi\\sviiva\\son\\syksi\\sääni\\.\\sMikä\\svoitti\\?.* → hiihto$",
+    "^Oppilas\\ssaa\\stehdä\\sehdotuksen\\..* → oikein$"
+   ],
+   "B": [
+    "^Yksi\\sviiva\\son\\syksi\\sääni\\.\\sMikä\\ssai\\svähiten\\sääniä\\?.* → luistelu$",
+    "^Opettajan\\sääni\\slasketaan\\sviiteen\\skertaan\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-luokka|G1-654": {
+   "A": [
+    "^Kaveri\\sitkee\\.\\sKumpi\\son\\sauttavaista\\?.* → lohdutan$",
+    "^Reilua\\son,\\settä\\sisoin\\ssaa\\seniten\\..* → väärin$"
+   ],
+   "B": [
+    "^Lapsilla\\son\\syksi\\syhteinen\\skeinu\\.\\sMikä\\son\\sreilua\\?.* → odottaa\\svuoroa$",
+    "^Huijaaminen\\son\\sreilua,\\sjos\\svoittaa\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-luokka|G1-043": {
+   "A": [
+    "^Mihin\\slapsella\\son\\soikeus\\?.* → käydä\\skoulua$",
+    "^Oikeudet\\ssaa\\svasta\\saikuisena\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\stoive\\seikä\\soikeus\\?.* → leija$",
+    "^Lapsen\\smielipidettä\\spitää\\skuunnella\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-perhe-ja-vanha-aika|G1-756": {
+   "A": [
+    "^Mitä\\selämässä\\stapahtuu\\sensin\\?.* → vauva\\ssyntyy$",
+    "^Syntymä\\son\\saikajanan\\slopussa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\svastasyntynyt\\svauva\\sosaa\\?.* → nukkua\\sja\\sjuoda\\smaitoa$",
+    "^Vanhin\\stapahtuma\\son\\saikajanan\\salussa\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-perhe-ja-vanha-aika|G1-385": {
+   "A": [
+    "^Kuka\\son\\svanhin\\?.* → isoäiti$",
+    "^Isovanhemmat\\sovat\\sjoskus\\solleet\\slapsia\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\son\\snuorin\\?.* → poika$",
+    "^Serkku\\starkoittaa\\ssamaa\\skuin\\sisoisä\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-perhe-ja-vanha-aika|G1-658": {
+   "A": [
+    "^Mitä\\skoululainen\\skäytti\\ssata\\svuotta\\ssitten\\?.* → kivitaulua$",
+    "^Osa\\slapsista\\shiihti\\sennen\\skouluun\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\slämmitti\\sluokkaa\\ssata\\svuotta\\ssitten\\?.* → puu-\\u2060?uuni$",
+    "^Kiertokoulu\\smuutti\\skylästä\\stoiseen\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-perhe-ja-vanha-aika|G1-022": {
+   "A": [
+    "^Missä\\spyykki\\spestiin\\ssata\\svuotta\\ssitten\\?.* → soikossa$",
+    "^Sata\\svuotta\\ssitten\\sruoka\\slämmitettiin\\smikrossa\\..* → väärin$"
+   ],
+   "B": [
+    "^Vanhassa\\stuvassa\\sei\\sollut\\ssähköä\\.\\sMikä\\santoi\\svaloa\\?.* → öljylamppu$",
+    "^Vanhassa\\stuvassa\\spuusohvalla\\ssekä\\sistuttiin\\settä\\snukuttiin\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G1-766": {
+   "A": [
+    "^Mikä\\sjuhla\\son\\sjoulukuussa\\?.* → joulu$",
+    "^Tammikuussa\\salkaa\\suusi\\svuosi\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\sjuhla\\son\\skesällä\\?.* → juhannus$",
+    "^Kaikki\\sperheet\\sjuhlivat\\ssamoja\\sjuhlia\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G1-044": {
+   "A": [
+    "^Mitä\\sitsenäisyyspäivän\\siltana\\spannaan\\sikkunalle\\?.* → kaksi\\skynttilää$",
+    "^Suomi\\stäyttää\\stänä\\svuonna\\skymmenen\\svuotta\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\slippu\\snostetaan\\sitsenäisyyspäivänä\\?.* → Suomen\\slippu$",
+    "^Itsenäinen\\smaa\\späättää\\sitse\\sasioistaan\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G1-028": {
+   "A": [
+    "^Mikä\\son\\sSuomen\\skansalliseläin\\?.* → karhu$",
+    "^Suomen\\slipussa\\son\\skaksi\\sväriä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\sSuomen\\skansallislintu\\?.* → laulujoutsen$",
+    "^Lippu\\sjätetään\\ssalkoon\\skoko\\sviikoksi\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G1-775": {
+   "A": [
+    "^Mitkä\\skynttilät\\skertovat,\\settä\\sjoulua\\sodotetaan\\?.* → adventtikynttilät$",
+    "^Joissakin\\sperheissä\\sei\\svietetä\\sjoulua\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\sLucialla\\son\\späässä\\?.* → kynttiläkruunu$",
+    "^Lucian\\späivä\\son\\skesällä\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G1-776": {
+   "A": [
+    "^Ketkä\\svartioivat\\skertomuksessa\\slampaita\\?.* → paimenet$",
+    "^Kertomus\\sloppuu\\sennen\\skuin\\svauva\\ssyntyy\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\stietäjät\\sseurasivat\\skertomuksessa\\?.* → tähteä$",
+    "^Kertomuksessa\\svauva\\ssyntyy\\slinnassa\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-talven-juhlat|G2-910": {
+   "A": [
+    "^Mikä\\skuva\\skuuluu\\snouruziin\\?.* → nouruzpöytä$",
+    "^Kiinalainen\\suusivuosi\\son\\sjuhannuksena\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\skuuluu\\skiinalaiseen\\suuteenvuoteen\\?.* → punainen\\slyhty$",
+    "^Uuttavuotta\\sjuhlitaan\\smaailmalla\\seri\\späivinä\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-media-ja-raha|G1-958": {
+   "A": [
+    "^Mitä\\skuunnellaan\\silman\\skuvaa\\?.* → radiota$",
+    "^Tabletilla\\sei\\svoi\\slukea\\skirjaa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sluetaan\\spaperilta\\?.* → lehteä$",
+    "^Kirkas\\snäyttö\\svoi\\sviivyttää\\snukahtamista\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-media-ja-raha|G1-757": {
+   "A": [
+    "^Mikä\\svoi\\stapahtua\\soikeasti\\?.* → Ilves\\shiipii\\smetsässä\\.$",
+    "^Satu\\son\\skeksitty\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\ssatua\\?.* → Kivi\\skertoo\\svitsin\\.$",
+    "^Tietokirjan\\sasiat\\son\\skeksitty\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-media-ja-raha|G1-670": {
+   "A": [
+    "^Omena\\smaksaa\\s2\\seuroa\\sja\\sleipä\\s5\\seuroa\\.\\sKumpi\\son\\shalvempi\\?.* → omena$",
+    "^Hintalappu\\skertoo,\\spaljonko\\stavara\\smaksaa\\..* → oikein$"
+   ],
+   "B": [
+    "^Kirja\\smaksaa\\s4\\seuroa\\sja\\spallo\\s3\\seuroa\\.\\sKumpi\\son\\skalliimpi\\?.* → kirja$",
+    "^Viiden\\seuron\\sseteli\\son\\senemmän\\skuin\\skaksi\\seuroa\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-media-ja-raha|G1-666": {
+   "A": [
+    "^Mikä\\son\\spalvelu\\?.* → pyörän\\shuolto$",
+    "^Bussimatkan\\svoi\\spanna\\slaatikkoon\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\stavara\\?.* → sateenvarjo$",
+    "^Tavaran\\svoi\\sviedä\\skotiin\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-media-ja-raha|G1-668": {
+   "A": [
+    "^Lapsi\\ssäästää\\s2\\seuroa\\sviikossa\\.\\sPaljonko\\shänellä\\son\\skolmen\\sviikon\\själkeen\\?.* → 6\\seuroa$",
+    "^Säästäjä\\spanee\\srahaa\\stalteen\\..* → oikein$"
+   ],
+   "B": [
+    "^Lapsi\\ssäästää\\s3\\seuroa\\sviikossa\\.\\sPaljonko\\shänellä\\son\\skahden\\sviikon\\själkeen\\?.* → 6\\seuroa$",
+    "^Säästöt\\skasvavat,\\skun\\srahan\\skäyttää\\sheti\\..* → väärin$"
+   ]
+  },
+  "fi1-kat-ihmettely|G1-980": {
+   "A": [
+    "^Mikä\\skuva\\skuuluu\\sKalevalan\\skertomukseen\\?.* → linnun\\smuna$",
+    "^Kalevala\\skirjoitettiin\\sviime\\svuonna\\..* → väärin$",
+    "^Mikä\\skuva\\skuuluu\\ssiihen,\\smitä\\stutkijat\\skertovat\\?.* → alkuräjähdys$",
+    "^Maailman\\ssynnystä\\skerrotaan\\smonta\\skertomusta\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\skuva\\skuuluu\\shindujen\\skertomukseen\\sBrahmasta\\?.* → lootuksenkukka$",
+    "^Kalevalassa\\son\\svanhoja\\srunoja\\..* → oikein$",
+    "^Kuka\\skertoo,\\settä\\sJumala\\sloi\\smaailman\\?.* → kristityt\\sja\\sjuutalaiset$",
+    "^Tutkijat\\solivat\\spaikalla,\\skun\\smaailma\\ssyntyi\\..* → väärin$"
+   ]
+  },
+  "fi1-kat-ihmettely|G1-046": {
+   "A": [
+    "^Mikä\\ssoitin\\son\\smonessa\\skirkossa\\?.* → urut$",
+    "^Kirkko\\son\\sauki\\svain\\sjouluna\\..* → väärin$",
+    "^Mikä\\ssoi\\skorkealla\\stornissa\\?.* → suuri\\skello$",
+    "^Synagoga\\son\\skristittyjen\\skirkko\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\salttari\\?.* → alttari$",
+    "^Kirkossa\\son\\stapana\\shuutaa\\..* → väärin$",
+    "^Mikä\\snäistä\\son\\shautakivi\\?.* → hautakivi$",
+    "^Muslimit\\srukoilevat\\smoskeijassa\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-047": {
+   "A": [
+    "^Mitä\\smoni\\ssyö\\slaskiaisena\\?.* → laskiaispullaa$",
+    "^Hyvä\\spulkkamäki\\sloppuu\\sautotielle\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\slaskiaisena\\stehdään\\sulkona\\?.* → lasketaan\\smäkeä$",
+    "^Alas\\slasketaan,\\skun\\smäki\\son\\styhjä\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-024": {
+   "A": [
+    "^Mitä\\smoni\\ssyö\\spääsiäisenä\\?.* → mämmiä$",
+    "^Rairuoho\\skasvaa\\ssiemenistä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mitä\\svirpojalla\\son\\skädessä\\?.* → koristeltu\\soksa$",
+    "^Pääsiäinen\\son\\ssyksyllä\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-023": {
+   "A": [
+    "^Mitä\\sjuhlaa\\svietetään,\\skun\\sramadan\\späättyy\\?.* → id$",
+    "^Ramadanin\\saika\\ssiirtyy\\svuosittain\\..* → oikein$"
+   ],
+   "B": [
+    "^Milloin\\spaastoava\\saikuinen\\ssyö\\?.* → kun\\son\\silta$",
+    "^Ramadan\\skestää\\syhden\\späivän\\..* → väärin$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-983": {
+   "A": [
+    "^Miksi\\skameli\\sitki\\skertomuksessa\\?.* → Se\\soli\\sväsynyt\\.$",
+    "^Muslimit\\skertovat\\skertomusta\\skamelista\\..* → oikein$"
+   ],
+   "B": [
+    "^Millainen\\skameli\\son\\ssilittämisen\\själkeen\\?.* → rauhallinen$",
+    "^Moni\\smuslimi\\sei\\spiirrä\\sMuhammadia\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-984": {
+   "A": [
+    "^Miten\\sjoutsenen\\skäy\\slopussa\\?.* → se\\slentää$",
+    "^Siddhartha\\sampui\\snuolen\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\sSiddhartha\\stekee\\sjoutsenelle\\?.* → Hän\\shoitaa\\ssitä\\.$",
+    "^Buddhalaiset\\skertovat\\skertomusta\\sjoutsenesta\\..* → oikein$"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat|G1-026": {
+   "A": [
+    "^Mikä\\skuuluu\\sjuhannukseen\\?.* → kokko$",
+    "^Kokko\\spoltetaan\\smetsäpalovaroituksen\\saikana\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\skuuluu\\svappuun\\?.* → ylioppilaslakki$",
+    "^Koulun\\skesäloma\\salkaa\\sennen\\svappua\\..* → väärin$"
+   ]
+  },
+  "year-1-science-beginning|G1-753": {
+   "A": [
+    "^Kuka\\skerää\\ssyksyllä\\sruokaa\\svarastoon\\?.* → orava$",
+    "^Hirvi\\snukkuu\\stalven\\spesässä\\..* → väärin$"
+   ],
+   "B": [
+    "^Kuka\\skulkee\\stalvella\\slumessa\\?.* → kettu$",
+    "^Metsäjänis\\ssaa\\stalveksi\\svalkoisen\\sturkin\\..* → oikein$"
+   ]
+  },
+  "year-1-science-beginning|G1-356": {
+   "A": [
+    "^Ympyröi\\skyynärpää\\..* → kyynärpää$",
+    "^Leuka\\son\\ssuun\\salapuolella\\..* → oikein$"
+   ],
+   "B": [
+    "^Ympyröi\\sjalkaterä\\..* → jalkaterä$",
+    "^Kaula\\son\\spään\\sja\\solkapäiden\\svälissä\\..* → oikein$"
+   ]
+  },
+  "year-1-science-beginning|G1-767": {
+   "A": [
+    "^Pallo\\svierii\\skadulle\\.\\sMitä\\steet\\?.* → Pysähdyn\\.$",
+    "^Kuulokkeet\\skorvilla\\son\\shyvä\\sylittää\\skatu\\..* → väärin$"
+   ],
+   "B": [
+    "^Auto\\shidastaa\\ssuojatien\\sedessä\\.\\sMilloin\\slähdet\\?.* → kun\\sauto\\son\\spysähtynyt$",
+    "^Auto\\spysähtyy\\sheti,\\skun\\skuljettaja\\sjarruttaa\\..* → väärin$"
+   ]
+  },
+  "year-1-science-middle|G1-950": {
+   "A": [
+    "^Hätäkeskus\\skysyy:\\s”Missä\\solet\\?”\\sMitä\\skerrot\\?.* → osoitteen$",
+    "^Hätänumeroon\\svoi\\ssoittaa\\spilan\\svuoksi\\..* → väärin$"
+   ],
+   "B": [
+    "^Milloin\\shätäpuhelun\\ssaa\\slopettaa\\?.* → kun\\ssaan\\sluvan$",
+    "^Lapsi\\ssaa\\ssoittaa\\shätänumeroon,\\skun\\sjoku\\son\\svaarassa\\..* → oikein$"
+   ]
+  },
+  "year-1-science-middle|G1-754": {
+   "A": [
+    "^Mikä\\spuu\\son\\slehtipuu\\?.* → koivu$",
+    "^Juuret\\skasvavat\\spuun\\slatvassa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\spuu\\son\\svihreä\\smyös\\stalvella\\?.* → kuusi$",
+    "^Havupuussa\\son\\sleveät\\sja\\slitteät\\slehdet\\..* → väärin$"
+   ]
+  },
+  "year-1-science-middle|G1-404": {
+   "A": [
+    "^Kummassa\\skuvassa\\spoika\\saloittaa\\shampaiden\\spesun\\?.* → poika\\spanee\\stahnaa\\shammasharjaan$",
+    "^Käsissä\\svoi\\solla\\spöpöjä,\\svaikka\\sniitä\\sei\\snäe\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\sjokaisella\\soma\\?.* → hammasharja$",
+    "^Flunssassa\\son\\shyvä\\sjuoda\\skaverin\\skanssa\\ssamasta\\slasista\\..* → väärin$"
+   ]
+  },
+  "year-1-science-middle|G1-630": {
+   "A": [
+    "^Mikä\\späästää\\svaloa\\släpi,\\svaikka\\sse\\son\\skiinni\\?.* → ikkuna$",
+    "^Voipaperi\\späästää\\svähän\\svaloa\\släpi\\..* → oikein$"
+   ],
+   "B": [
+    "^Valaiset\\sesinettä\\staskulampulla\\.\\sMinkä\\staakse\\stulee\\stumma\\svarjo\\?.* → kirjan$",
+    "^Verho\\stekee\\shuoneesta\\shämärämmän\\..* → oikein$"
+   ]
+  },
+  "year-1-science-middle|G1-651": {
+   "A": [
+    "^Aikuinen\\sei\\sehdi\\skuunnella\\.\\sMitä\\steet\\?.* → Kerron\\stoiselle\\saikuiselle\\.$",
+    "^Tutulle\\saikuiselle\\sei\\ssaa\\ssanoa\\sei\\..* → väärin$"
+   ],
+   "B": [
+    "^Mihin\\snumeroon\\slapsi\\svoi\\ssoittaa,\\skun\\sjokin\\spainaa\\smieltä\\?.* → 116\\s111$",
+    "^Asiasta\\svoi\\skertoa\\svielä\\skauan\\själkeenpäin\\..* → oikein$"
+   ]
+  },
+  "year-1-science-end|G1-952": {
+   "A": [
+    "^Mikä\\slintu\\spalaa\\skeväällä\\?.* → västäräkki$",
+    "^Moni\\smuuttolintu\\ssyö\\shyönteisiä\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\slintu\\slähtee\\spois\\sennen\\stalvea\\?.* → kurki$",
+    "^Harakka\\slentää\\stalveksi\\sAfrikkaan\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-758": {
+   "A": [
+    "^Mitä\\spuet\\späälle,\\skun\\slähdet\\spimeällä\\sulos\\?.* → heijastinliivin$",
+    "^Tummat\\svaatteet\\snäkyvät\\spimeässä\\shyvin\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\ssaa\\sheijastimen\\sloistamaan\\?.* → auton\\svalot$",
+    "^Punainen\\stakki\\sriittää\\spimeällä\\stiellä\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-896": {
+   "A": [
+    "^Joku\\skysyy\\spelissä\\ssalasanaasi\\.\\sMitä\\steet\\?.* → En\\skerro\\ssitä\\.$",
+    "^Vieras\\snetissä\\son\\syhtä\\stuttu\\skuin\\sluokkakaveri\\..* → väärin$"
+   ],
+   "B": [
+    "^Haluat\\sottaa\\skuvan\\skaverista\\.\\sMitä\\steet\\sensin\\?.* → Kysyn\\sluvan\\.$",
+    "^Aikuiselta\\skysytään\\sennen\\spelin\\slataamista\\..* → oikein$"
+   ]
+  },
+  "year-1-science-end|G1-019": {
+   "A": [
+    "^Kuka\\späättää,\\svoiko\\sjäälle\\smennä\\?.* → oma\\saikuinen$",
+    "^Keväällä\\sjää\\shaurastuu\\..* → oikein$"
+   ],
+   "B": [
+    "^Kaveri\\sputosi\\sjäihin\\.\\sMitä\\steet\\?.* → Soitan\\s112\\.$",
+    "^Lumi\\sjään\\späällä\\skertoo,\\settä\\sjää\\skestää\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-364": {
+   "A": [
+    "^Mikä\\skuuluu\\sbiojätteeseen\\?.* → omenankota$",
+    "^Vanhasta\\spaperista\\svoi\\stehdä\\suutta\\spaperia\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\son\\spahvia\\?.* → laatikko$",
+    "^Muovi\\smuuttuu\\smetsässä\\smullaksi\\sviikossa\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-399": {
+   "A": [
+    "^Mikä\\skelluu\\svedessä\\?.* → korkit$",
+    "^Väärä\\sarvaus\\spilaa\\skokeen\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\suppoaa\\sveteen\\?.* → sakset$",
+    "^Naula\\skelluu,\\skoska\\sse\\son\\spieni\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-201": {
+   "A": [
+    "^Kenellä\\son\\shöyhenet\\?.* → ankalla$",
+    "^Perhonen\\son\\slintu\\..* → väärin$"
+   ],
+   "B": [
+    "^Kenellä\\son\\skarvaa\\?.* → oravalla$",
+    "^Kana\\son\\slintu\\..* → oikein$"
+   ]
+  },
+  "year-1-science-end|G1-376": {
+   "A": [
+    "^Mikä\\sosa\\skerää\\svaloa\\?.* → lehti$",
+    "^Juuri\\son\\skasvin\\sylin\\sosa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mitä\\skylvetään\\smultaan\\?.* → siemen$",
+    "^Kimalainen\\shakee\\skukasta\\sruokaa\\..* → oikein$"
+   ]
+  },
+  "year-1-science-end|G1-379": {
+   "A": [
+    "^Kartan\\skulmassa\\son\\slaatikko\\.\\sMitä\\sse\\skertoo\\?.* → mitä\\skuvat\\starkoittavat$",
+    "^Kartta\\son\\spienempi\\skuin\\spaikka,\\sjota\\sse\\sesittää\\..* → oikein$"
+   ],
+   "B": [
+    "^Mistä\\ssuunnasta\\skartta\\snäyttää\\spaikan\\?.* → ylhäältä$",
+    "^Kartalle\\spiirretään\\slinnut\\slentämään\\..* → väärin$"
+   ]
+  },
+  "year-1-social-beginning|G1-653": {
+   "A": [
+    "^Missä\\skiinnitetään\\sturvavyö\\?.* → autossa$",
+    "^Luokan\\ssäännöt\\skoskevat\\smyös\\saikuisia\\..* → oikein$"
+   ],
+   "B": [
+    "^Missä\\skatsotaan\\sensin\\smolempiin\\ssuuntiin\\?.* → suojatien\\sreunassa$",
+    "^Eri\\spaikoissa\\son\\seri\\ssääntöjä\\..* → oikein$"
+   ]
+  },
+  "year-1-social-beginning|G1-836": {
+   "A": [
+    "^Kaksi\\slasta\\shaluaa\\ssaman\\sasian\\.\\sKumpi\\son\\shyvä\\sratkaisu\\?.* → he\\sjakavat$",
+    "^Riidassa\\son\\soikeassa\\sse,\\sjoka\\shuutaa\\skovimmin\\..* → väärin$"
+   ],
+   "B": [
+    "^Yhdellä\\slapsella\\sei\\sole\\sleikkikaveria\\.\\sMitä\\steet\\?.* → pyydän\\smukaan$",
+    "^Riidassa\\skumpikin\\ssaa\\skertoa,\\smitä\\stapahtui\\..* → oikein$"
+   ]
+  },
+  "year-1-social-beginning|G1-837": {
+   "A": [
+    "^Mikä\\slukee\\starinan\\ssinulle\\sääneen\\?.* → äänikirja$",
+    "^Hyvä\\soppija\\sei\\stee\\svirheitä\\..* → väärin$"
+   ],
+   "B": [
+    "^Olet\\sistunut\\skauan,\\sja\\sjalat\\shaluavat\\sliikkua\\.\\sMikä\\sauttaa\\?.* → pieni\\stauko\\sulkona$",
+    "^Äänikirjan\\skuunteleminen\\son\\shuijaamista\\..* → väärin$"
+   ]
+  },
+  "year-1-social-middle|G1-654": {
+   "A": [
+    "^Rikoit\\svahingossa\\skaverin\\skynän\\.\\sMikä\\son\\srehellistä\\?.* → Kerron\\ssen\\shänelle\\.$",
+    "^Joskus\\stoinen\\starvitsee\\senemmän\\sapua\\skuin\\stoinen\\..* → oikein$"
+   ],
+   "B": [
+    "^Kuka\\son\\sauttavainen\\?.* → se,\\sjoka\\skantaa\\stoisen\\slaukkua$",
+    "^Rehellinen\\skertoo,\\smitä\\stapahtui\\..* → oikein$"
+   ]
+  },
+  "year-1-social-middle|G1-756": {
+   "A": [
+    "^Mikä\\snäyttää\\selämän\\stapahtumat\\sjärjestyksessä\\?.* → aikajana$",
+    "^Vauva\\skäy\\skoulua\\sennen\\skuin\\soppii\\skävelemään\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\stapahtuu\\selämässä\\sviimeisenä\\?.* → koulu\\salkaa$",
+    "^Toinen\\slapsi\\soppii\\skävelemään\\saiemmin\\skuin\\stoinen\\..* → oikein$"
+   ]
+  },
+  "year-1-social-middle|G1-658": {
+   "A": [
+    "^Mikä\\son\\skoulussa\\suutta\\?.* → tietokone$",
+    "^Sata\\svuotta\\ssitten\\skoulussa\\skatsottiin\\svideoita\\..* → väärin$"
+   ],
+   "B": [
+    "^Minkä\\slelun\\slapsi\\steki\\sitse\\ssata\\svuotta\\ssitten\\?.* → käpylehmän$",
+    "^Ennen\\svanhaan\\slapset\\seivät\\sleikkineet\\..* → väärin$"
+   ]
+  },
+  "year-1-social-end|G1-773": {
+   "A": [
+    "^Yksi\\sviiva\\son\\syksi\\sääni\\.\\sMikä\\svoitti\\?.* → musiikki$",
+    "^Jokainen\\soppilas\\säänestää\\skerran\\..* → oikein$"
+   ],
+   "B": [
+    "^Yksi\\sviiva\\son\\syksi\\sääni\\.\\sMikä\\ssai\\svähiten\\sääniä\\?.* → kettu$",
+    "^Se,\\sjoka\\shäviää,\\ssaa\\säänestää\\suudelleen\\..* → väärin$"
+   ]
+  },
+  "year-1-social-end|G1-044": {
+   "A": [
+    "^Missä\\skuussa\\son\\sSuomen\\sitsenäisyyspäivä\\?.* → joulukuussa$",
+    "^Suomessa\\son\\skuningas\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\sSuomen\\skansallislaulu\\?.* → Maamme$",
+    "^Suomi\\son\\sollut\\sitsenäinen\\syli\\ssata\\svuotta\\..* → oikein$"
+   ]
+  },
+  "year-1-social-end|G1-757": {
+   "A": [
+    "^Luet\\soudon\\sjutun\\.\\sMistä\\svoit\\starkistaa\\ssen\\?.* → tietokirjasta$",
+    "^Netissä\\soleva\\skuva\\son\\svarmasti\\stotta\\..* → väärin$"
+   ],
+   "B": [
+    "^Mistä\\stunnistaa\\ssadun\\?.* → Siinä\\seläin\\spuhuu\\.$",
+    "^Koneella\\svoi\\stehdä\\skuvan,\\sjoka\\sei\\sole\\stotta\\..* → oikein$"
+   ]
+  },
+  "year-1-social-end|G1-668": {
+   "A": [
+    "^Lapsi\\ssäästää\\s5\\seuroa\\sviikossa\\.\\sPaljonko\\shänellä\\son\\skahden\\sviikon\\själkeen\\?.* → 10\\seuroa$",
+    "^Osa\\stoiveista\\sei\\smaksa\\smitään\\..* → oikein$"
+   ],
+   "B": [
+    "^Lapsi\\ssäästää\\s2\\seuroa\\sviikossa\\.\\sPaljonko\\shänellä\\son\\sneljän\\sviikon\\själkeen\\?.* → 8\\seuroa$",
+    "^Mainoksen\\stavara\\son\\spakko\\sostaa\\..* → väärin$"
+   ]
+  },
+  "year-1-social-end|G1-046": {
+   "A": [
+    "^Mikä\\son\\stsasouna\\?.* → ortodoksien\\srukoushuone$",
+    "^Hautakivestä\\svoi\\slukea\\snimen\\..* → oikein$"
+   ],
+   "B": [
+    "^Miten\\shautausmaalla\\skuljetaan\\?.* → rauhallisesti$",
+    "^Kirkkoon\\svoi\\stulla\\skatselemaan\\..* → oikein$"
+   ]
+  },
+  "year-1-social-end|G1-047": {
+   "A": [
+    "^Millä\\ssuojaat\\spään\\spulkkamäessä\\?.* → kypärällä$",
+    "^Laskiainen\\son\\selokuussa\\..* → väärin$"
+   ],
+   "B": [
+    "^Mistä\\smäki\\skävellään\\sylös\\?.* → mäen\\sreunasta$",
+    "^Laskiainen\\son\\sennen\\spääsiäistä\\..* → oikein$"
+   ]
+  },
+  "year-1-social-end|G1-026": {
+   "A": [
+    "^Mitä\\svietetään,\\skun\\skoulu\\sloppuu\\skesäksi\\?.* → kevätjuhlaa$",
+    "^Suomessa\\sjuhannusyö\\son\\svaloisa\\..* → oikein$"
+   ],
+   "B": [
+    "^Mikä\\sjuhla\\son\\stoukokuun\\sensimmäinen\\späivä\\?.* → vappu$",
+    "^Äitienpäiväkortin\\svoi\\santaa\\smuullekin\\stärkeälle\\saikuiselle\\..* → oikein$"
+   ]
+  },
+  "year-1-science-middle|G1-357": {
+   "A": [
+    "^Millä\\smaistat,\\sonko\\somena\\smakea\\?.* → kielellä$",
+    "^Iho\\stuntee,\\sonko\\svesi\\slämmintä\\..* → oikein$"
+   ],
+   "B": [
+    "^Millä\\stunnet,\\sonko\\sturkki\\spehmeä\\?.* → kädellä$",
+    "^Korva\\skertoo,\\sminkä\\svärinen\\spallo\\son\\..* → väärin$"
+   ]
+  },
+  "year-1-science-end|G1-771": {
+   "A": [
+    "^Mikä\\sjuoma\\ssopii\\slounaalla\\sjanoon\\?.* → vesi$",
+    "^Peruna\\slasketaan\\slautasmallissa\\skasviksiin\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\skuuluu\\ssamaan\\sosaan\\skuin\\sriisi\\sja\\smakaroni\\?.* → peruna$",
+    "^Leipä\\ssopii\\slounaalle\\..* → oikein$"
+   ]
+  },
+  "year-1-social-middle|G1-385": {
+   "A": [
+    "^Kuka\\son\\säidin\\sveli\\?.* → eno$",
+    "^Lapset\\sovat\\ssuvun\\svanhin\\ssukupolvi\\..* → väärin$"
+   ],
+   "B": [
+    "^Kuka\\son\\säidin\\säiti\\?.* → isoäiti$",
+    "^Isän\\sveljeä\\ssanotaan\\ssedäksi\\..* → oikein$"
+   ]
+  },
+  "year-1-social-middle|G1-043": {
+   "A": [
+    "^Kenen\\spitää\\shuolehtia\\slapsen\\soikeuksista\\?.* → aikuisten$",
+    "^Lapsella\\son\\soikeus\\sleikkiä\\..* → oikein$"
+   ],
+   "B": [
+    "^Missä\\skuussa\\son\\slapsen\\soikeuksien\\späivä\\?.* → marraskuussa$",
+    "^Oikeudet\\smenettää,\\sjos\\sunohtaa\\släksyn\\..* → väärin$"
+   ]
+  },
+  "year-1-social-end|G1-028": {
+   "A": [
+    "^Mikä\\son\\sSuomen\\skansalliskukka\\?.* → kielo$",
+    "^Suomen\\slipun\\sristi\\son\\spunainen\\..* → väärin$"
+   ],
+   "B": [
+    "^Mikä\\son\\sSuomen\\slippu\\?.* → Suomen\\slippu$",
+    "^Lippu\\snostetaan\\ssalkoon\\saamulla\\..* → oikein$"
+   ]
+  },
+  "year-1-social-middle|G1-022": {
+   "A": [
+    "^Mistä\\svesi\\shaettiin\\ssata\\svuotta\\ssitten\\?.* → kaivosta$",
+    "^Sata\\svuotta\\ssitten\\svesi\\skannettiin\\stupaan\\sämpärillä\\..* → oikein$"
+   ],
+   "B": [
+    "^Millä\\skylään\\späästiin\\stalvella\\ssata\\svuotta\\ssitten\\?.* → hevosella$",
+    "^Vanhassa\\stuvassa\\skaivo\\soli\\skeskellä\\slattiaa\\..* → väärin$"
+   ]
+  }
+ },
+ "units": {
+  "fi1-ymp-koulutie": {
+   "instruction": {
+    "G1-767": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-384": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-950": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-767": 4,
+    "G1-384": 2,
+    "G1-950": 4
+   },
+   "seeds": {
+    "G1-767": 3,
+    "G1-384": 3,
+    "G1-950": 3
+   },
+   "kindOnly": {
+    "G1-767": "fk",
+    "G1-384": "fk",
+    "G1-950": "fk"
+   },
+   "mixKinds": [
+    "G1-767",
+    "G1-384",
+    "G1-950"
+   ],
+   "turnPos": [
+    "G1-767",
+    "G1-384",
+    "G1-950"
+   ],
+   "shapesOk": [
+    "G1-767",
+    "G1-384",
+    "G1-950"
+   ]
+  },
+  "fi1-ymp-syksy": {
+   "instruction": {
+    "G1-754": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-764": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-951": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-769": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-952": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-753": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-754": 2,
+    "G1-764": 2,
+    "G1-951": 2,
+    "G1-769": 2,
+    "G1-952": 2,
+    "G1-753": 2
+   },
+   "seeds": {
+    "G1-754": 3,
+    "G1-764": 3,
+    "G1-951": 3,
+    "G1-769": 3,
+    "G1-952": 3,
+    "G1-753": 3
+   },
+   "kindOnly": {
+    "G1-754": "fk",
+    "G1-764": "fk",
+    "G1-951": "fk",
+    "G1-769": "fk",
+    "G1-952": "fk",
+    "G1-753": "fk"
+   },
+   "mixKinds": [
+    "G1-754",
+    "G1-764",
+    "G1-951",
+    "G1-769",
+    "G1-952",
+    "G1-753"
+   ],
+   "turnPos": [
+    "G1-754",
+    "G1-764",
+    "G1-951",
+    "G1-769",
+    "G1-952",
+    "G1-753"
+   ],
+   "shapesOk": [
+    "G1-754",
+    "G1-764",
+    "G1-951",
+    "G1-769",
+    "G1-952",
+    "G1-753"
+   ]
+  },
+  "fi1-ymp-keho": {
+   "instruction": {
+    "G1-356": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-357": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-065": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-404": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-067": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-356": 2,
+    "G1-357": 2,
+    "G1-065": 2,
+    "G1-404": 2,
+    "G1-067": 2
+   },
+   "seeds": {
+    "G1-356": 3,
+    "G1-357": 3,
+    "G1-065": 3,
+    "G1-404": 3,
+    "G1-067": 3
+   },
+   "kindOnly": {
+    "G1-356": "fk",
+    "G1-357": "fk",
+    "G1-065": "fk",
+    "G1-404": "fk",
+    "G1-067": "fk"
+   },
+   "mixKinds": [
+    "G1-356",
+    "G1-357",
+    "G1-065",
+    "G1-404",
+    "G1-067"
+   ],
+   "turnPos": [
+    "G1-356",
+    "G1-357",
+    "G1-065",
+    "G1-404",
+    "G1-067"
+   ],
+   "shapesOk": [
+    "G1-356",
+    "G1-357",
+    "G1-065",
+    "G1-404",
+    "G1-067"
+   ]
+  },
+  "fi1-ymp-valo": {
+   "instruction": {
+    "G1-758": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-629": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-630": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-689": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-636": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-637": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-758": 2,
+    "G1-629": 2,
+    "G1-630": 2,
+    "G2-689": 2,
+    "G1-636": 2,
+    "G1-637": 2
+   },
+   "seeds": {
+    "G1-758": 3,
+    "G1-629": 3,
+    "G1-630": 3,
+    "G2-689": 3,
+    "G1-636": 3,
+    "G1-637": 3
+   },
+   "kindOnly": {
+    "G1-758": "fk",
+    "G1-629": "fk",
+    "G1-630": "fk",
+    "G2-689": "fk",
+    "G1-636": "fk",
+    "G1-637": "fk"
+   },
+   "mixKinds": [
+    "G1-758",
+    "G1-629",
+    "G1-630",
+    "G2-689",
+    "G1-636",
+    "G1-637"
+   ],
+   "turnPos": [
+    "G1-758",
+    "G1-629",
+    "G1-630",
+    "G2-689",
+    "G1-636",
+    "G1-637"
+   ],
+   "shapesOk": [
+    "G1-758",
+    "G1-629",
+    "G1-630",
+    "G2-689",
+    "G1-636",
+    "G1-637"
+   ]
+  },
+  "fi1-ymp-turvataidot": {
+   "instruction": {
+    "G1-838": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-953": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-651": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-041": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-841": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-896": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-838": 2,
+    "G1-953": 2,
+    "G1-651": 2,
+    "G1-041": 2,
+    "G1-841": 2,
+    "G1-896": 2
+   },
+   "seeds": {
+    "G1-838": 3,
+    "G1-953": 3,
+    "G1-651": 3,
+    "G1-041": 3,
+    "G1-841": 3,
+    "G1-896": 3
+   },
+   "kindOnly": {
+    "G1-838": "fk",
+    "G1-953": "fk",
+    "G1-651": "fk",
+    "G1-041": "fk",
+    "G1-841": "fk",
+    "G1-896": "fk"
+   },
+   "mixKinds": [
+    "G1-838",
+    "G1-953",
+    "G1-651",
+    "G1-041",
+    "G1-841",
+    "G1-896"
+   ],
+   "turnPos": [
+    "G1-838",
+    "G1-953",
+    "G1-651",
+    "G1-041",
+    "G1-841",
+    "G1-896"
+   ],
+   "shapesOk": [
+    "G1-838",
+    "G1-953",
+    "G1-651",
+    "G1-041",
+    "G1-841",
+    "G1-896"
+   ]
+  },
+  "fi1-ymp-ruoka": {
+   "instruction": {
+    "G1-771": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-973": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-855": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-751": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-954": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-834": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-771": 2,
+    "G1-973": 2,
+    "G1-855": 2,
+    "G1-751": 2,
+    "G1-954": 2,
+    "G1-834": 2
+   },
+   "seeds": {
+    "G1-771": 3,
+    "G1-973": 3,
+    "G1-855": 3,
+    "G1-751": 3,
+    "G1-954": 3,
+    "G1-834": 3
+   },
+   "kindOnly": {
+    "G1-771": "fk",
+    "G1-973": "fk",
+    "G1-855": "fk",
+    "G1-751": "fk",
+    "G1-954": "fk",
+    "G1-834": "fk"
+   },
+   "mixKinds": [
+    "G1-771",
+    "G1-973",
+    "G1-855",
+    "G1-751",
+    "G1-954",
+    "G1-834"
+   ],
+   "turnPos": [
+    "G1-771",
+    "G1-973",
+    "G1-855",
+    "G1-751",
+    "G1-954",
+    "G1-834"
+   ],
+   "shapesOk": [
+    "G1-771",
+    "G1-973",
+    "G1-855",
+    "G1-751",
+    "G1-954",
+    "G1-834"
+   ]
+  },
+  "fi1-ymp-talvi": {
+   "instruction": {
+    "G1-362": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-042": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-019": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-595": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-772": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-957": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-362": 2,
+    "G1-042": 2,
+    "G1-019": 2,
+    "G2-595": 2,
+    "G1-772": 2,
+    "G1-957": 2
+   },
+   "seeds": {
+    "G1-362": 3,
+    "G1-042": 3,
+    "G1-019": 3,
+    "G2-595": 3,
+    "G1-772": 3,
+    "G1-957": 3
+   },
+   "kindOnly": {
+    "G1-362": "fk",
+    "G1-042": "fk",
+    "G1-019": "fk",
+    "G2-595": "fk",
+    "G1-772": "fk",
+    "G1-957": "fk"
+   },
+   "mixKinds": [
+    "G1-362",
+    "G1-042",
+    "G1-019",
+    "G2-595",
+    "G1-772",
+    "G1-957"
+   ],
+   "turnPos": [
+    "G1-362",
+    "G1-042",
+    "G1-019",
+    "G2-595",
+    "G1-772",
+    "G1-957"
+   ],
+   "shapesOk": [
+    "G1-362",
+    "G1-042",
+    "G1-019",
+    "G2-595",
+    "G1-772",
+    "G1-957"
+   ]
+  },
+  "fi1-ymp-tekniikka": {
+   "instruction": {
+    "G1-013": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-898": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-364": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-012": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-626": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-628": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-013": 2,
+    "G1-898": 2,
+    "G1-364": 2,
+    "G1-012": 2,
+    "G1-626": 2,
+    "G1-628": 2
+   },
+   "seeds": {
+    "G1-013": 3,
+    "G1-898": 3,
+    "G1-364": 3,
+    "G1-012": 3,
+    "G1-626": 3,
+    "G1-628": 3
+   },
+   "kindOnly": {
+    "G1-013": "fk",
+    "G1-898": "fk",
+    "G1-364": "fk",
+    "G1-012": "fk",
+    "G1-626": "fk",
+    "G1-628": "fk"
+   },
+   "mixKinds": [
+    "G1-013",
+    "G1-898",
+    "G1-364",
+    "G1-012",
+    "G1-626",
+    "G1-628"
+   ],
+   "turnPos": [
+    "G1-013",
+    "G1-898",
+    "G1-364",
+    "G1-012",
+    "G1-626",
+    "G1-628"
+   ],
+   "shapesOk": [
+    "G1-013",
+    "G1-898",
+    "G1-364",
+    "G1-012",
+    "G1-626",
+    "G1-628"
+   ]
+  },
+  "fi1-ymp-vesi": {
+   "instruction": {
+    "G1-899": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-399": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-408": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-899": 4,
+    "G1-399": 2,
+    "G1-408": 2
+   },
+   "seeds": {
+    "G1-899": 3,
+    "G1-399": 3,
+    "G1-408": 3
+   },
+   "kindOnly": {
+    "G1-899": "fk",
+    "G1-399": "fk",
+    "G1-408": "fk"
+   },
+   "mixKinds": [
+    "G1-899",
+    "G1-399",
+    "G1-408"
+   ],
+   "turnPos": [
+    "G1-899",
+    "G1-399",
+    "G1-408"
+   ],
+   "shapesOk": [
+    "G1-899",
+    "G1-399",
+    "G1-408"
+   ]
+  },
+  "fi1-ymp-elaimet": {
+   "instruction": {
+    "G1-201": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-761": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-768": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-014": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-201": 2,
+    "G1-761": 2,
+    "G1-768": 2,
+    "G1-014": 2
+   },
+   "seeds": {
+    "G1-201": 3,
+    "G1-761": 3,
+    "G1-768": 3,
+    "G1-014": 3
+   },
+   "kindOnly": {
+    "G1-201": "fk",
+    "G1-761": "fk",
+    "G1-768": "fk",
+    "G1-014": "fk"
+   },
+   "mixKinds": [
+    "G1-201",
+    "G1-761",
+    "G1-768",
+    "G1-014"
+   ],
+   "turnPos": [
+    "G1-201",
+    "G1-761",
+    "G1-768",
+    "G1-014"
+   ],
+   "shapesOk": [
+    "G1-201",
+    "G1-761",
+    "G1-768",
+    "G1-014"
+   ]
+  },
+  "fi1-ymp-kevat": {
+   "instruction": {
+    "G1-765": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-376": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-955": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-390": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-389": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-202": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-765": 2,
+    "G1-376": 2,
+    "G1-955": 2,
+    "G1-390": 2,
+    "G1-389": 2,
+    "G1-202": 2
+   },
+   "seeds": {
+    "G1-765": 3,
+    "G1-376": 3,
+    "G1-955": 3,
+    "G1-390": 3,
+    "G1-389": 3,
+    "G1-202": 3
+   },
+   "kindOnly": {
+    "G1-765": "fk",
+    "G1-376": "fk",
+    "G1-955": "fk",
+    "G1-390": "fk",
+    "G1-389": "fk",
+    "G1-202": "fk"
+   },
+   "mixKinds": [
+    "G1-765",
+    "G1-376",
+    "G1-955",
+    "G1-390",
+    "G1-389",
+    "G1-202"
+   ],
+   "turnPos": [
+    "G1-765",
+    "G1-376",
+    "G1-955",
+    "G1-390",
+    "G1-389",
+    "G1-202"
+   ],
+   "shapesOk": [
+    "G1-765",
+    "G1-376",
+    "G1-955",
+    "G1-390",
+    "G1-389",
+    "G1-202"
+   ]
+  },
+  "fi1-ymp-pihakartta": {
+   "instruction": {
+    "G1-852": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-379": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-529": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-687": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-661": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-852": 2,
+    "G1-379": 2,
+    "G1-529": 2,
+    "G2-687": 2,
+    "G1-661": 2
+   },
+   "seeds": {
+    "G1-852": 3,
+    "G1-379": 3,
+    "G1-529": 3,
+    "G2-687": 3,
+    "G1-661": 3
+   },
+   "kindOnly": {
+    "G1-852": "fk",
+    "G1-379": "fk",
+    "G1-529": "fk",
+    "G2-687": "fk",
+    "G1-661": "fk"
+   },
+   "mixKinds": [
+    "G1-852",
+    "G1-379",
+    "G1-529",
+    "G2-687",
+    "G1-661"
+   ],
+   "turnPos": [
+    "G1-852",
+    "G1-379",
+    "G1-529",
+    "G2-687",
+    "G1-661"
+   ],
+   "shapesOk": [
+    "G1-852",
+    "G1-379",
+    "G1-529",
+    "G2-687",
+    "G1-661"
+   ],
+   "dropType": {
+    "G1-528": "The cards of G1-528 belong to the check of matematiikka (fi1-ma-ohjelmointi); this part takes its cards from the second sheet of the lesson, G1-529."
+   }
+  },
+  "fi1-yht-luokka": {
+   "instruction": {
+    "G1-653": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-836": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-837": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-773": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin. Opettaja lukee ensin ääneen, mistä äänestettiin.",
+    "G1-654": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-043": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-653": 2,
+    "G1-836": 2,
+    "G1-837": 2,
+    "G1-773": 2,
+    "G1-654": 2,
+    "G1-043": 2
+   },
+   "seeds": {
+    "G1-653": 3,
+    "G1-836": 3,
+    "G1-837": 3,
+    "G1-773": 3,
+    "G1-654": 3,
+    "G1-043": 3
+   },
+   "kindOnly": {
+    "G1-653": "fk",
+    "G1-836": "fk",
+    "G1-837": "fk",
+    "G1-773": "fk",
+    "G1-654": "fk",
+    "G1-043": "fk"
+   },
+   "mixKinds": [
+    "G1-653",
+    "G1-836",
+    "G1-837",
+    "G1-773",
+    "G1-654",
+    "G1-043"
+   ],
+   "turnPos": [
+    "G1-653",
+    "G1-836",
+    "G1-837",
+    "G1-773",
+    "G1-654",
+    "G1-043"
+   ],
+   "shapesOk": [
+    "G1-653",
+    "G1-836",
+    "G1-837",
+    "G1-773",
+    "G1-654",
+    "G1-043"
+   ]
+  },
+  "fi1-yht-perhe-ja-vanha-aika": {
+   "instruction": {
+    "G1-756": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-385": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-658": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-022": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-756": 2,
+    "G1-385": 2,
+    "G1-658": 2,
+    "G1-022": 2
+   },
+   "seeds": {
+    "G1-756": 3,
+    "G1-385": 3,
+    "G1-658": 3,
+    "G1-022": 3
+   },
+   "kindOnly": {
+    "G1-756": "fk",
+    "G1-385": "fk",
+    "G1-658": "fk",
+    "G1-022": "fk"
+   },
+   "mixKinds": [
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ],
+   "turnPos": [
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ],
+   "shapesOk": [
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ]
+  },
+  "fi1-yht-talven-juhlat": {
+   "instruction": {
+    "G1-766": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-044": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-028": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-775": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-776": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G2-910": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-766": 2,
+    "G1-044": 2,
+    "G1-028": 2,
+    "G1-775": 2,
+    "G1-776": 2,
+    "G2-910": 2
+   },
+   "seeds": {
+    "G1-766": 3,
+    "G1-044": 3,
+    "G1-028": 3,
+    "G1-775": 3,
+    "G1-776": 3,
+    "G2-910": 3
+   },
+   "kindOnly": {
+    "G1-766": "fk",
+    "G1-044": "fk",
+    "G1-028": "fk",
+    "G1-775": "fk",
+    "G1-776": "fk",
+    "G2-910": "fk"
+   },
+   "mixKinds": [
+    "G1-766",
+    "G1-044",
+    "G1-028",
+    "G1-775",
+    "G1-776",
+    "G2-910"
+   ],
+   "turnPos": [
+    "G1-766",
+    "G1-044",
+    "G1-028",
+    "G1-775",
+    "G1-776",
+    "G2-910"
+   ],
+   "shapesOk": [
+    "G1-766",
+    "G1-044",
+    "G1-028",
+    "G1-775",
+    "G1-776",
+    "G2-910"
+   ]
+  },
+  "fi1-yht-media-ja-raha": {
+   "instruction": {
+    "G1-958": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-757": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-670": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-666": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-668": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-958": 2,
+    "G1-757": 2,
+    "G1-670": 2,
+    "G1-666": 2,
+    "G1-668": 2
+   },
+   "seeds": {
+    "G1-958": 3,
+    "G1-757": 3,
+    "G1-670": 3,
+    "G1-666": 3,
+    "G1-668": 3
+   },
+   "kindOnly": {
+    "G1-958": "fk",
+    "G1-757": "fk",
+    "G1-670": "fk",
+    "G1-666": "fk",
+    "G1-668": "fk"
+   },
+   "mixKinds": [
+    "G1-958",
+    "G1-757",
+    "G1-670",
+    "G1-666",
+    "G1-668"
+   ],
+   "turnPos": [
+    "G1-958",
+    "G1-757",
+    "G1-670",
+    "G1-666",
+    "G1-668"
+   ],
+   "shapesOk": [
+    "G1-958",
+    "G1-757",
+    "G1-670",
+    "G1-666",
+    "G1-668"
+   ]
+  },
+  "fi1-kat-ihmettely": {
+   "instruction": {
+    "G1-980": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-046": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-980": 4,
+    "G1-046": 4
+   },
+   "seeds": {
+    "G1-980": 3,
+    "G1-046": 3
+   },
+   "kindOnly": {
+    "G1-980": "fk",
+    "G1-046": "fk"
+   },
+   "mixKinds": [
+    "G1-980",
+    "G1-046"
+   ],
+   "turnPos": [
+    "G1-980",
+    "G1-046"
+   ],
+   "shapesOk": [
+    "G1-980",
+    "G1-046"
+   ]
+  },
+  "fi1-yht-kevaan-juhlat": {
+   "instruction": {
+    "G1-047": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-024": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-023": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-983": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-984": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-026": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-047": 2,
+    "G1-024": 2,
+    "G1-023": 2,
+    "G1-983": 2,
+    "G1-984": 2,
+    "G1-026": 2
+   },
+   "seeds": {
+    "G1-047": 3,
+    "G1-024": 3,
+    "G1-023": 3,
+    "G1-983": 3,
+    "G1-984": 3,
+    "G1-026": 3
+   },
+   "kindOnly": {
+    "G1-047": "fk",
+    "G1-024": "fk",
+    "G1-023": "fk",
+    "G1-983": "fk",
+    "G1-984": "fk",
+    "G1-026": "fk"
+   },
+   "mixKinds": [
+    "G1-047",
+    "G1-024",
+    "G1-023",
+    "G1-983",
+    "G1-984",
+    "G1-026"
+   ],
+   "turnPos": [
+    "G1-047",
+    "G1-024",
+    "G1-023",
+    "G1-983",
+    "G1-984",
+    "G1-026"
+   ],
+   "shapesOk": [
+    "G1-047",
+    "G1-024",
+    "G1-023",
+    "G1-983",
+    "G1-984",
+    "G1-026"
+   ]
+  },
+  "year-1-science-beginning": {
+   "instruction": {
+    "G1-753": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-356": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-767": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-753": 2,
+    "G1-356": 2,
+    "G1-767": 2
+   },
+   "seeds": {
+    "G1-753": 3,
+    "G1-356": 3,
+    "G1-767": 3
+   },
+   "kindOnly": {
+    "G1-753": "fk",
+    "G1-356": "fk",
+    "G1-767": "fk"
+   },
+   "mixKinds": [
+    "G1-753",
+    "G1-356",
+    "G1-767"
+   ],
+   "turnPos": [
+    "G1-753",
+    "G1-356",
+    "G1-767"
+   ],
+   "shapesOk": [
+    "G1-753",
+    "G1-356",
+    "G1-767"
+   ]
+  },
+  "year-1-science-middle": {
+   "instruction": {
+    "G1-950": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-754": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-404": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-357": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-630": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-651": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-950": 2,
+    "G1-754": 2,
+    "G1-404": 2,
+    "G1-357": 2,
+    "G1-630": 2,
+    "G1-651": 2
+   },
+   "seeds": {
+    "G1-950": 3,
+    "G1-754": 3,
+    "G1-404": 3,
+    "G1-357": 3,
+    "G1-630": 3,
+    "G1-651": 3
+   },
+   "kindOnly": {
+    "G1-950": "fk",
+    "G1-754": "fk",
+    "G1-404": "fk",
+    "G1-357": "fk",
+    "G1-630": "fk",
+    "G1-651": "fk"
+   },
+   "mixKinds": [
+    "G1-950",
+    "G1-754",
+    "G1-404",
+    "G1-357",
+    "G1-630",
+    "G1-651"
+   ],
+   "turnPos": [
+    "G1-950",
+    "G1-754",
+    "G1-404",
+    "G1-357",
+    "G1-630",
+    "G1-651"
+   ],
+   "shapesOk": [
+    "G1-950",
+    "G1-754",
+    "G1-404",
+    "G1-357",
+    "G1-630",
+    "G1-651"
+   ]
+  },
+  "year-1-science-end": {
+   "instruction": {
+    "G1-952": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-758": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-896": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-771": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-019": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-364": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-399": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-201": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-376": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-379": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-952": 2,
+    "G1-758": 2,
+    "G1-896": 2,
+    "G1-771": 2,
+    "G1-019": 2,
+    "G1-364": 2,
+    "G1-399": 2,
+    "G1-201": 2,
+    "G1-376": 2,
+    "G1-379": 2
+   },
+   "seeds": {
+    "G1-952": 3,
+    "G1-758": 3,
+    "G1-896": 3,
+    "G1-771": 3,
+    "G1-019": 3,
+    "G1-364": 3,
+    "G1-399": 3,
+    "G1-201": 3,
+    "G1-376": 3,
+    "G1-379": 3
+   },
+   "kindOnly": {
+    "G1-952": "fk",
+    "G1-758": "fk",
+    "G1-896": "fk",
+    "G1-771": "fk",
+    "G1-019": "fk",
+    "G1-364": "fk",
+    "G1-399": "fk",
+    "G1-201": "fk",
+    "G1-376": "fk",
+    "G1-379": "fk"
+   },
+   "mixKinds": [
+    "G1-952",
+    "G1-758",
+    "G1-896",
+    "G1-771",
+    "G1-019",
+    "G1-364",
+    "G1-399",
+    "G1-201",
+    "G1-376",
+    "G1-379"
+   ],
+   "turnPos": [
+    "G1-952",
+    "G1-758",
+    "G1-896",
+    "G1-771",
+    "G1-019",
+    "G1-364",
+    "G1-399",
+    "G1-201",
+    "G1-376",
+    "G1-379"
+   ],
+   "shapesOk": [
+    "G1-952",
+    "G1-758",
+    "G1-896",
+    "G1-771",
+    "G1-019",
+    "G1-364",
+    "G1-399",
+    "G1-201",
+    "G1-376",
+    "G1-379"
+   ]
+  },
+  "year-1-social-beginning": {
+   "instruction": {
+    "G1-653": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-836": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-837": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-653": 2,
+    "G1-836": 2,
+    "G1-837": 2
+   },
+   "seeds": {
+    "G1-653": 3,
+    "G1-836": 3,
+    "G1-837": 3
+   },
+   "kindOnly": {
+    "G1-653": "fk",
+    "G1-836": "fk",
+    "G1-837": "fk"
+   },
+   "mixKinds": [
+    "G1-653",
+    "G1-836",
+    "G1-837"
+   ],
+   "turnPos": [
+    "G1-653",
+    "G1-836",
+    "G1-837"
+   ],
+   "shapesOk": [
+    "G1-653",
+    "G1-836",
+    "G1-837"
+   ]
+  },
+  "year-1-social-middle": {
+   "instruction": {
+    "G1-654": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-043": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-756": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-385": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-658": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-022": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-654": 2,
+    "G1-043": 2,
+    "G1-756": 2,
+    "G1-385": 2,
+    "G1-658": 2,
+    "G1-022": 2
+   },
+   "seeds": {
+    "G1-654": 3,
+    "G1-043": 3,
+    "G1-756": 3,
+    "G1-385": 3,
+    "G1-658": 3,
+    "G1-022": 3
+   },
+   "kindOnly": {
+    "G1-654": "fk",
+    "G1-043": "fk",
+    "G1-756": "fk",
+    "G1-385": "fk",
+    "G1-658": "fk",
+    "G1-022": "fk"
+   },
+   "mixKinds": [
+    "G1-654",
+    "G1-043",
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ],
+   "turnPos": [
+    "G1-654",
+    "G1-043",
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ],
+   "shapesOk": [
+    "G1-654",
+    "G1-043",
+    "G1-756",
+    "G1-385",
+    "G1-658",
+    "G1-022"
+   ]
+  },
+  "year-1-social-end": {
+   "instruction": {
+    "G1-773": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin. Opettaja lukee ensin ääneen, mistä äänestettiin.",
+    "G1-044": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-028": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-757": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-668": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-046": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-047": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin.",
+    "G1-026": "Kuuntele ja ympyröi oikea vastaus. Väkänen tarkoittaa: oikein. Rasti tarkoittaa: väärin."
+   },
+   "take": {
+    "G1-773": 2,
+    "G1-044": 2,
+    "G1-028": 2,
+    "G1-757": 2,
+    "G1-668": 2,
+    "G1-046": 2,
+    "G1-047": 2,
+    "G1-026": 2
+   },
+   "seeds": {
+    "G1-773": 3,
+    "G1-044": 3,
+    "G1-028": 3,
+    "G1-757": 3,
+    "G1-668": 3,
+    "G1-046": 3,
+    "G1-047": 3,
+    "G1-026": 3
+   },
+   "kindOnly": {
+    "G1-773": "fk",
+    "G1-044": "fk",
+    "G1-028": "fk",
+    "G1-757": "fk",
+    "G1-668": "fk",
+    "G1-046": "fk",
+    "G1-047": "fk",
+    "G1-026": "fk"
+   },
+   "mixKinds": [
+    "G1-773",
+    "G1-044",
+    "G1-028",
+    "G1-757",
+    "G1-668",
+    "G1-046",
+    "G1-047",
+    "G1-026"
+   ],
+   "turnPos": [
+    "G1-773",
+    "G1-044",
+    "G1-028",
+    "G1-757",
+    "G1-668",
+    "G1-046",
+    "G1-047",
+    "G1-026"
+   ],
+   "shapesOk": [
+    "G1-773",
+    "G1-044",
+    "G1-028",
+    "G1-757",
+    "G1-668",
+    "G1-046",
+    "G1-047",
+    "G1-026"
+   ]
+  }
+ },
+ "drop": {
+  "fi1-ymp-koulutie": {
+   "1:my-way-to-school-map": "[fi-units-world-1] Finding the way and stopping at the crossing is seen in the yard: the part the teacher watches at the end of this check."
+  },
+  "fi1-ymp-syksy": {
+   "1:pack-for-a-trip": "[fi-units-world-1] Length: a check of 1. luokka has six short parts at most; packing is seen on the morning of the trip.",
+   "1:same-spot-four-seasons": "[fi-units-world-1] What the child saw at its own spot: every true observation is right, and the sheet grows through the year."
+  },
+  "fi1-ymp-keho": {
+   "1:five-senses#aistielimet-ja-mita-ne-kertovat": "[fi-units-world-1] Length: a check of 1. luokka has six short parts at most; the senses are asked in the part before.",
+   "1:five-senses#aistirata-haista-maista-tunnustele-ja-kuuntele": "[fi-units-world-1] What the child smelled, tasted and felt on the course: there is no key.",
+   "1:healthy-habits#hyvien-tapojen-viikko": "[fi-units-world-1] A week of the child's own at home: it is not collected for marking."
+  },
+  "fi1-ymp-turvataidot": {
+   "1:meet-tell-share-feelings#monta-tunnetta-samaan-aikaan": "[fi-units-world-1] Feelings have no key: nobody is scored for what it feels.",
+   "1:big-feelings-and-stress": "[fi-units-world-1] What helps differs from child to child: there is no key."
+  },
+  "fi1-ymp-ruoka": {
+   "1:taste-tests": "[fi-units-world-1] What the tasters liked differs from child to child: there is no key."
+  },
+  "fi1-ymp-talvi": {
+   "1:weather-through-the-seasons": "[fi-units-world-1] The weather sheet of the class: what stands on it differs from place to place."
+  },
+  "fi1-ymp-tekniikka": {
+   "1:my-invention": "[fi-units-world-1] An invention of the child's own has no key."
+  },
+  "fi1-ymp-vesi": {
+   "1:design-a-raft": "[fi-units-world-1] Building is seen while the hands work: the part the teacher watches at the end of this check."
+  },
+  "fi1-ymp-kevat": {
+   "1:life-cycles": "[fi-units-world-1] Length: a check of 1. luokka has six short parts at most; sowing and the parts of a plant are asked.",
+   "1:life-cycles#munasta-tipuksi": "[fi-units-world-1] Length: a check of 1. luokka has six short parts at most; the butterfly and the frog are asked.",
+   "1:like-parents": "[fi-units-world-1] Length: a check of 1. luokka has six short parts at most; this lesson is practised in class."
+  },
+  "fi1-ymp-pihakartta": {
+   "1:map-key#piirran-pihakartan": "[fi-units-world-1] A map the child draws: it is looked at together, not scored.",
+   "1:explore-the-neighbourhood": "[fi-units-world-1] What the class saw on its walk differs from place to place."
+  },
+  "fi1-yht-perhe-ja-vanha-aika": {
+   "1:how-families-meet-needs": "[fi-units-world-1] Families are never tested: there is no key, and nobody has to tell about its home.",
+   "1:family-generations#oma-sukupuuni": "[fi-units-world-1] The child's own people: there is no key, and the sheet is not collected for marking.",
+   "1:ask-someone-older": "[fi-units-world-1] Asking an older person is heard: the part the teacher watches at the end of this check."
+  },
+  "fi1-kat-ihmettely": {
+   "1:who-am-i": "[fi-units-world-1] Who the child is has no key.",
+   "1:philosophical-circle": "[fi-units-world-1] Talking and listening in the circle is heard: the part the teacher watches at the end of this check. No opinion is scored.",
+   "1:what-is-right": "[fi-units-world-1] The class weighs what is right together: there are several good answers.",
+   "1:everyone-can": "[fi-units-world-1] What everybody can do and needs help with is told, not tested."
+  }
+ }
+}

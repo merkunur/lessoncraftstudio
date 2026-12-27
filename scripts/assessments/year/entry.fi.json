@@ -17,6 +17,16 @@
     "1:letter-sound-intro",
     "1:follow-oral-instructions",
     "1:characters-setting-events"
+   ],
+   "science": [
+    "K:seasons",
+    "1:body-parts",
+    "K:road-safety"
+   ],
+   "social": [
+    "1:rules-in-places",
+    "1:make-friends-solve-conflicts",
+    "1:different-ways-to-learn"
    ]
   }
  }

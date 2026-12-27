@@ -10,11 +10,36 @@
   "G1-008": {
    "family": "syllable-split"
   },
+  "G1-012": {
+   "family": "recycling"
+  },
+  "G1-013": {
+   "family": "science-match"
+  },
+  "G1-014": {
+   "family": "science-match"
+  },
   "G1-021": {
    "family": "feelings"
   },
+  "G1-022": {
+   "family": "visual-discrimination"
+  },
+  "G1-026": {
+   "family": "days-and-months"
+  },
   "G1-028": {
    "family": "maps"
+  },
+  "G1-042": {
+   "family": "science-sort"
+  },
+  "G1-044": {
+   "family": "science-sequence"
+  },
+  "G1-047": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G1-052": {
    "family": "syllable-reading"

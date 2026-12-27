@@ -2320,6 +2320,751 @@
      "stuck": "Kysy: ”Mitä haluaisit kertoa hänelle, jos hän istuisi tässä?” Siitä tulee asia. Osoitteessa on kolme riviä: nimi, katu ja numero, postinumero ja paikka."
     }
    }
+  },
+  "1:where-in-the-classroom": {
+   "byType": {
+    "G1-852": {
+     "say": "”Tämä on luokka ylhäältä katsottuna, niin kuin lintu näkisi sen katon rajasta. Etsi kartalta ensin taulu, niin tiedät, miten päin olet.”",
+     "first": "Nostakaa vasen käsi ja sitten oikea. Sinä seisot luokkaan päin, joten näytä omat kätesi selin luokkaan. Kysy, mitä taulun vasemmalla puolella on. Lue arkin ohje ääneen.",
+     "stuck": "Pyydä oppilasta panemaan vasen kämmen paperin vasempaan reunaan. Kummalla puolella tavara on: kämmenen vai kynän puolella?"
+    }
+   }
+  },
+  "1:rules-in-places": {
+   "byType": {
+    "G1-653": {
+     "say": "”Eri paikoissa on erilaisia sääntöjä. Säännön takana on aina jokin syy: joku pysyy turvassa tai saa olla rauhassa.”",
+     "first": "Kysy, mikä on luokan tärkein sääntö ja miksi se on tehty. Jos luokka tekee jonkin asian omalla tavallaan, usko oppilaita. Lue sitten arkin tehtävät ääneen.",
+     "stuck": "Oppilas kuvittelee paikan ja sanoo, mitä siellä voisi mennä pieleen. Siihen sopiva sääntö löytyy helpommin."
+    }
+   }
+  },
+  "1:good-citizen": {
+   "byType": {
+    "G1-654": {
+     "say": "”Reilu antaa muillekin vuoron, rehellinen kertoo totuuden, auttavainen huomaa, kuka tarvitsee apua. Mikä sana sopii tähän tekoon?”",
+     "first": "Pudota kynä ja katso, mitä tapahtuu. Kiitä sitä, joka auttaa: ”Mikä sana kuvaa tekoasi?” Lue arkin tehtävät ääneen. Käytä esimerkkinä vain arkin lapsia, et luokan tapauksia.",
+     "stuck": "Kysy: ”Miltä tästä teosta tuntuu toisesta lapsesta?” Oppilas vastaa siihen ensin ja valitsee vasta sitten."
+    }
+   }
+  },
+  "K:fair-for-everyone": {
+   "byType": {
+    "K-721": {
+     "say": "”Kun jotakin jaetaan, katsotaan, että jokainen saa saman verran. Laske, älä arvaa.”",
+     "first": "Ota kuusi kynää ja anna yhdelle oppilaalle viisi ja toiselle yksi. ”Onko tämä reilua? Mitä teemme?” Luokka korjaa jaon. Lue sitten arkin ohje ja kohdat. Lisää luettavaa on arkin toisella sivulla, Aikuiselle.",
+     "stuck": "Oppilas jakaa yksi kerrallaan: yksi sinulle, yksi hänelle, kunnes kaikki on jaettu. Palat paperia käyvät kekseistä."
+    }
+   }
+  },
+  "1:everyone-can": {
+   "byType": {
+    "G1-021": {
+     "say": "”Leikit, värit ja harrastukset kuuluvat kaikille. Katso, mitä kuvan ihminen tekee, älä sitä, miltä hän näyttää.”",
+     "first": "Kysy, mitä uutta oppilaat haluaisivat oppia. Jokainen toive kelpaa, eikä kenenkään tarvitse perustella. Lue arkin tehtävät ääneen. Älä jaa luokkaa tyttöihin ja poikiin.",
+     "stuck": "Oppilas nimeää tekemisen yhdellä sanalla: tanssii, pelaa, kantaa, ompelee. Sitten hän etsii saman sanan virkkeestä."
+    }
+   }
+  },
+  "K:road-safety": {
+   "byType": {
+    "K-369": {
+     "say": "”Liikennevalossa palaa yksi lamppu kerrallaan. Katso, mikä lamppu palaa ja kenelle valo on tarkoitettu, autoille vai kävelijöille.”",
+     "first": "Leikkikää omilla paikoillanne: ”Vihreä!” Kaikki marssivat. ”Punainen!” Kaikki pysähtyvät. Muistuta, että vihreälläkin katsotaan ensin molempiin suuntiin. Lue arkin ohje.",
+     "stuck": "Oppilas peittää sammuneet lamput. Jäljelle jää yksi, ja hän esittää, mitä silloin tehdään."
+    },
+    "K-373": {
+     "say": "”Yhden lampun ympärillä on säteitä, joten se palaa. Väritä se oikealla värillä.”",
+     "first": "Kysy, mikä väri on liikennevalossa ylimpänä, mikä keskellä ja mikä alimpana. Oppilaat ottavat esiin kynät. Tehkää ensimmäinen valo yhdessä.",
+     "stuck": "Oppilas laskee ylhäältä: ensimmäinen, toinen vai kolmas? Paikka kertoo värin."
+    },
+    "G1-767": {
+     "say": "”Ennen kuin ylität tien, pysähdy, katso molempiin suuntiin ja odota, että auto on pysähtynyt. Tänään etsimme turvallisen paikan ja oikean järjestyksen.”",
+     "first": "Merkitse lattiaan suojatie teipillä tai liidulla, tai sovi, että pulpettien väli on katu. Yksi oppilas näyttää ylityksen ja sanoo ääneen, mitä tekee. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas nousee seisomaan ja tekee liikkeet: pysähdy, katso, kävele. Järjestys jää mieleen kehon avulla."
+    }
+   }
+  },
+  "1:be-seen-in-the-dark": {
+   "byType": {
+    "G1-758": {
+     "say": "”Heijastin on pieni, mutta pimeällä se näkyy kauas. Mieti, mistä suunnasta autoilija tulee ja mistä hän näkee sinut.”",
+     "first": "Kysy, mihin heijastin kannattaa kiinnittää. Sopiva korkeus on polven tienoilla, ja molemmat puolet tarvitsevat omansa. Älä kysy, keneltä heijastin puuttuu. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas kuvittelee olevansa auton ratissa: mitä hän näkee tien reunassa, jos kävelijällä on tummat vaatteet?"
+    }
+   }
+  },
+  "K:birds-eye-view": {
+   "byType": {
+    "K-377": {
+     "say": "”Vasemmalla näet asian sivulta, oikealla saman asian ylhäältä. Mikä kuuluu mihinkin?”",
+     "first": "Pidä mukia ensin silmien korkeudella ja kallista sitä sitten niin, että luokka näkee sen suoraan ylhäältä. ”Minkä muotoinen se nyt on?” Etsikää arkista ensimmäinen pari yhdessä.",
+     "stuck": "Oppilas nousee seisomaan ja katsoo omaa kynäkoteloaan suoraan ylhäältä. Sitten hän palaa kuviin ja vertaa ääriviivoja."
+    }
+   }
+  },
+  "1:map-key": {
+   "byType": {
+    "G1-379": {
+     "say": "”Kartalla ei ole valokuvia vaan merkkejä. Merkkien selitys kertoo, mitä mikin merkki tarkoittaa.”",
+     "first": "Piirrä taululle kolme pientä merkkiä ja sano, mitä ne tarkoittavat. Lukekaa sitten arkin karttamerkit yhteen ääneen. Laskekaa ensimmäinen yhdessä.",
+     "stuck": "Oppilas etsii yhden merkin kerrallaan ja vetää sen yli kartalla sitä mukaa kuin laskee."
+    },
+    "G1-528": {
+     "say": "”Lippu on lähtöpaikka. Kulje ohje kerrallaan, ruutu ruudulta, niin löydät aarteen.”",
+     "first": "Pane yksi oppilas seisomaan lattialle ja ohjaa häntä: ”Kaksi askelta eteenpäin, yksi oikealle.” Lue sitten arkin ensimmäinen ohje. Jos arkilla lukee pohjoinen, itä, etelä ja länsi, katsokaa suunnat kompassiruususta.",
+     "stuck": "Oppilas pitää sormea ruudussa, jossa hän on, ja siirtää sitä vasta, kun on lukenut ohjeen. Lähtöruutua ei lasketa."
+    },
+    "G1-529": {
+     "say": "”Nyt sinä kerrot reitin. Katso, mihin suuntaan viiva menee ja montako ruutua se kulkee.”",
+     "first": "Piirrä taululle ruudukko ja lyhyt reitti, jossa on yksi mutka. Luokka sanoo ensin suunnan, sitten ruudut. Tehkää arkin ensimmäinen osa yhdessä.",
+     "stuck": "Oppilas vie sormen mutkaan ja pysähtyy siihen: yksi osa päättyy, uusi alkaa. Hän laskee ruudut ääneen."
+    }
+   }
+  },
+  "K:town-and-country": {
+   "byType": {
+    "K-777": {
+     "say": "”Jotkin asiat ovat tuttuja kaupungissa, toiset maalla ja monet kummassakin. Kaikki paikat ovat hyviä paikkoja asua.”",
+     "first": "Kysy, mitä koulun ikkunasta näkyy. Näkisikö saman kaupungissa ja maalla? Nimetkää arkin yläreunan kuvat, niin kaikki tietävät, mitä ympyrät tarkoittavat.",
+     "stuck": "Kysy: ”Kumpaa on siellä enemmän, taloja vai peltoja?” Oppilas sijoittaa asian mielessään sinne, missä sille on tilaa."
+    }
+   }
+  },
+  "1:caring-for-places": {
+   "byType": {
+    "G1-661": {
+     "say": "”Yhteisestä paikasta pitävät huolta kaikki. Etsi roskat kuvasta ja mieti, mitä tekisit itse.”",
+     "first": "Katsokaa luokan lattiaa: löytyykö sieltä jotakin, mikä ei kuulu sinne? Muistuta, että lasinsiruista ja muusta terävästä kerrotaan aikuiselle. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas jakaa kuvan mielessään neljään osaan ja tutkii yhden osan kerrallaan. Näin mikään ei jää huomaamatta."
+    }
+   }
+  },
+  "K:transport-flying": {
+   "byType": {
+    "K-210": {
+     "say": "”Yksi kulkee tiellä, toinen vedessä, kolmas ilmassa. Katso, onko kulkuneuvossa pyörät, purjeet vai siivet.”",
+     "first": "Esittäkää ilman ääntä, miten kuljette: ajakaa, soutakaa ja lentäkää. Lukekaa arkin kolme ryhmää. Vetäkää ensimmäinen viiva yhdessä.",
+     "stuck": "Kysy: ”Mitä tapahtuisi, jos se olisi keskellä järveä?” Kelluisiko se, ajaisiko vai lentäisikö yli?"
+    },
+    "K-206": {
+     "say": "”Lentääkö se vai ei? Mieti sekä eläimiä että kulkuneuvoja, äläkä anna nimen hämätä.”",
+     "first": "Leikkikää: sanot asian, ja kaikki nostavat kätensä siiviksi, jos se lentää. Kokeile sanoja lokki, lapio ja kumisaapas. Vetäkää sitten arkin ensimmäinen viiva yhdessä.",
+     "stuck": "Oppilas etsii siipiä tai roottoria. Jos sellaista ei ole, hän miettii, voiko asia nousta ilmaan jollakin muulla tavalla."
+    }
+   }
+  },
+  "K:long-ago-today": {
+   "byType": {
+    "K-716": {
+     "say": "”Kodeissa on aina valaistu, pesty ja laitettu ruokaa, mutta tavarat ovat vaihtuneet. Mikä näistä on vanhalta ajalta?”",
+     "first": "Kysy, miten luokassa nähtäisiin iltapäivällä, jos sähköä ei olisi. Nimetkää arkin kuvat yhdessä ja kertokaa jokaisesta, mihin sitä käytetään.",
+     "stuck": "Kysy: ”Tarvitseeko se sähköä?” Vanhassa kodissa pistorasioita ei ollut, joten vastaus auttaa eteenpäin."
+    }
+   }
+  },
+  "1:home-hundred-years-ago": {
+   "byType": {
+    "G1-022": {
+     "say": "”Tällainen saattoi koti olla sata vuotta sitten. Kaikki tehtiin usein yhdessä huoneessa, tuvassa. Etsi sieltä tavarat ja mieti, mihin niitä käytettiin.”",
+     "first": "Kysy, mistä vesi tulee tänään. Entä jos hanaa ei olisi? Kerro, että monella mökillä on yhä kaivo ja puuhella. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas katsoo ensin, mitä tavaralla tehdään, ja kysyy sitten itseltään, millä sama hoituu nyt."
+    }
+   }
+  },
+  "1:school-play-long-ago": {
+   "byType": {
+    "G1-658": {
+     "say": "”Sata vuotta sitten koulussa oli toisenlaisia tavaroita, mutta silloinkin luettiin, laskettiin ja leikittiin. Mikä on muuttunut?”",
+     "first": "Katsokaa ympärillenne: mitä tässä luokassa ei olisi ollut sata vuotta sitten? Kerätkää taululle kolme asiaa. Lue sitten arkin tehtävät ääneen.",
+     "stuck": "Kysy: ”Toimiiko se sähköllä vai käsin?” Jos oppilas epäröi, hän miettii, onko nähnyt sen omassa luokassaan."
+    }
+   }
+  },
+  "1:family-generations": {
+   "byType": {
+    "G1-385": {
+     "say": "”Sukupolvet ovat kuin portaat: isovanhemmat, vanhemmat, lapset. Joka rivillä on kolme sanaa. Kuka on vanhinta sukupolvea?”",
+     "first": "Piirrä taululle kolme porrasta. Kirjoita ylimmälle vaari, keskimmäiselle täti ja alimmalle serkku. Kerro, että eno ja setä kuuluvat samalle portaalle kuin täti. Lue sitten rivi 1 yhdessä. Kenenkään ei tarvitse kertoa omasta suvustaan.",
+     "stuck": "Oppilas etsii riviltä ensin isovanhemman ja sitten lapsen. Se, joka jää, kuuluu keskelle."
+    },
+    "G1-386": {
+     "say": "”Nyt olet salapoliisi. Lue yksi vihje kerrallaan ja kirjoita nimi oikeaan paikkaan perhepuussa.”",
+     "first": "Lue ensimmäinen vihje ääneen. Etsikää perhepuusta se, jonka nimi on jo valmiina, ja kulkekaa sormella viivaa pitkin. Perhe on keksitty, omasta perheestä ei tarvitse kertoa.",
+     "stuck": "Oppilas tekee ensin sen vihjeen, jossa on tuttu nimi. Kun nimi on kirjoitettu, hän vetää vihjeen yli."
+    }
+   }
+  },
+  "1:festivals-of-the-year": {
+   "byType": {
+    "G1-766": {
+     "say": "”Vuoteen mahtuu monta juhlaa. Katso, mitä kuvassa tehdään, ja mieti, mihin aikaan vuodesta se sopii.”",
+     "first": "Luetelkaa kuukaudet yhdessä. Kysy, mikä juhla luokassa on viimeksi huomattu. Sano, että kaikki eivät vietä samoja juhlia, ja se on aivan tavallista. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas katsoo, onko kuvassa lunta, lehtiä vai kesä. Vuodenaika rajaa vaihtoehdot."
+    }
+   }
+  },
+  "1:independence-day-finland": {
+   "byType": {
+    "G1-044": {
+     "say": "”Itsenäisyyspäivä on Suomen oma juhlapäivä. Tänään mietimme, mitä silloin tapahtuu ja missä järjestyksessä.”",
+     "first": "Kysy, missä oppilaat ovat nähneet Suomen lipun. Lue arkin tehtävät ääneen yksi kerrallaan. Jos joku kysyy sodasta, vastaa lyhyesti ja sano, että oma opettaja jatkaa siitä.",
+     "stuck": "Oppilas miettii päivän kulkua: mikä tapahtuu aamulla, mikä illalla, mikä jo aiemmin? Numerot tulevat siitä."
+    }
+   }
+  },
+  "1:flag-and-national-symbols": {
+   "byType": {
+    "G1-028": {
+     "say": "”Suomella on lippu ja monta muuta tunnusta: kukka, lintu, kala ja puu. Tänään katsotaan, mitkä tunnet.”",
+     "first": "Piirrä taululle lipun ääriviivat ja anna luokan neuvoa, mihin väri tulee. Lue sitten arkin tehtävät ääneen. Se, jolla on monta kotimaata, saa piirtää paperin taakse toisenkin lipun.",
+     "stuck": "Oppilas tekee ensin ne kohdat, jotka hän tietää varmasti. Kun tutut on tehty, loput on helpompi päätellä."
+    }
+   }
+  },
+  "1:laskiainen-shrovetide": {
+   "byType": {
+    "G1-047": {
+     "say": "”Laskiaisena mennään mäkeen, ja sisällä odottaa usein pulla tai hernekeitto. Lue virkkeet ja vertaa pulkkien matkoja.”",
+     "first": "Kysy, mitä pulkkamäessä pitää muistaa, jotta kaikki pysyvät ehjinä. Näytä sitten, miten matkaa mitataan liittimillä: aloita lähtöviivasta ja laske rauhassa. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas koskettaa jokaista liitintä ja sanoo luvun ääneen. Hän kirjoittaa luvun muistiin ennen seuraavaa pulkkaa."
+    }
+   }
+  },
+  "1:valborg-to-midsummer": {
+   "byType": {
+    "G1-026": {
+     "say": "”Keväällä ja kesällä on monta juhlaa peräkkäin. Mikä kuuluu mihinkin?”",
+     "first": "Luetelkaa kuukaudet huhtikuusta kesäkuuhun. Kysy, mistä huomaa, että vappu tulee. Kortin voi antaa kenelle tahansa tärkeälle aikuiselle, joten kenenkään ei tarvitse kertoa perheestään. Lue arkin tehtävät ääneen.",
+     "stuck": "Kysy: ”Onko silloin vielä koulua?” Osa juhlista on ennen kesälomaa, osa sen jälkeen."
+    }
+   }
+  },
+  "1:fact-or-fiction": {
+   "byType": {
+    "G1-757": {
+     "say": "”Saduissa voi tapahtua mitä vain. Tänään erotat, mikä voi tapahtua oikeasti ja mikä vain sadussa.”",
+     "first": "Sano kaksi virkettä: ”Söin aamulla puuroa.” ”Puuro lauloi minulle.” Luokka näyttää peukulla, kumpi voi olla totta. Lue arkin tehtävät ääneen. Jos joku kysyy joulupukista, sano, että siitä voi jutella kotona.",
+     "stuck": "Kysy: ”Oletko nähnyt tällaista ikkunasta?” Jos se puhuu, taikoo tai lentää ilman siipiä, ollaan satumaassa."
+    }
+   }
+  },
+  "1:media-in-my-day": {
+   "byType": {
+    "G1-958": {
+     "say": "”Media on esimerkiksi kirja, radio, lehti tai video. Mieti, mitä korvat, silmät ja kädet tekevät, kun käytät sitä.”",
+     "first": "Näyttäkää liikkeillä: kuuntelen, katson, luen. Kysy, missä koulussa on mediaa. Älä kysy, paljonko kukin käyttää ruutua. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas esittää tilanteen ilman sanoja, ja vierustoveri arvaa sen. Vastaus löytyy eleestä."
+    }
+   }
+  },
+  "1:saving-goal": {
+   "byType": {
+    "G1-668": {
+     "say": "”Arkin lapsi säästää joka viikko saman verran. Montako viikkoa kuluu, ennen kuin rahaa on tarpeeksi?”",
+     "first": "Piirrä taululle purkki ja pane siihen viivoja: kaksi joka viikko. Laskekaa yhdessä: 2, 4, 6. Lue arkin tehtävä ääneen. Kysymys koskee vain arkin lasta, ei oppilaiden omia rahoja.",
+     "stuck": "Oppilas piirtää jokaisen viikon eurot ympyröinä ja laskee ne yhteen, kunnes hinta on täynnä."
+    }
+   }
+  },
+  "1:prices-market": {
+   "byType": {
+    "G1-670": {
+     "say": "”Torilla jokaisella on hintalappu. Etsi rahat, joilla maksat täsmälleen sen verran, et enempää etkä vähempää.”",
+     "first": "Kirjoita taululle 6 €. Luokka ehdottaa, millä kolikoilla ja seteleillä sen voi maksaa. Kerratkaa: euron kolikko, kahden euron kolikko, viiden euron seteli. Lue arkin ohje.",
+     "stuck": "Oppilas laskee rahat yhteen kirjoittamalla jokaisen viereen luvun. Sitten hän vertaa summaa hintalappuun."
+    }
+   }
+  },
+  "1:goods-services-near-far": {
+   "byType": {
+    "G1-666": {
+     "say": "”Tavaran voi kantaa kotiin. Palvelussa joku tekee jotakin puolestasi. Kumpi tämä on?”",
+     "first": "Sano ”sateenvarjo” ja ”taksimatka”. Kumman voi panna kaappiin? Lue sitten arkin tehtävät ääneen yksi kerrallaan.",
+     "stuck": "Kysy: ”Mitä sinulla on kädessäsi, kun olet maksanut?” Jos ei mitään, kyse on luultavasti palvelusta."
+    }
+   }
+  },
+  "1:many-jobs-one-good": {
+   "byType": {
+    "G1-855": {
+     "say": "”Leipä on matkannut pitkän tien, ennen kuin se on pöydässä. Mieti, mistä matka alkaa ja kuka tekee mitäkin.”",
+     "first": "Esittäkää yhdessä: kylväkää, jauhakaa, vaivatkaa ja vetäkää pelti uunista. Kukaan ei maista mitään tänään. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas etsii ensin alun ja lopun. Väliin jäävistä hän kysyy: ”Voiko tämän tehdä, jos jauhoja ei vielä ole?”"
+    }
+   }
+  },
+  "K:wants-needs": {
+   "byType": {
+    "K-212": {
+     "say": "”Osaa asioista tarvitsemme elääksemme, osa on mukavia toiveita. Kumpi tämä on?”",
+     "first": "Kysy: ”Mitä ottaisit mukaan autiolle saarelle, jotta pärjäisit?” Kerää kolme vastausta. Lukekaa arkin ryhmien nimet. Toivekin on hyvä asia, mutta ilman sitä pärjää.",
+     "stuck": "Kysy: ”Mitä tapahtuu viikossa, jos tätä ei ole?” Jos keho voi huonosti, se on tarve."
+    }
+   }
+  },
+  "K:community-helpers": {
+   "byType": {
+    "K-213": {
+     "say": "”Monessa ammatissa on oma työväline. Kuka käyttää mitäkin?”",
+     "first": "Esitä ilman sanoja, että leikkaat hiuksia tai sammutat tulta. Luokka arvaa ammatin. Etsikää arkista ensimmäinen pari yhdessä.",
+     "stuck": "Oppilas kertoo, mitä ihminen tekee työkseen. Mitä hänellä pitää silloin olla kädessään?"
+    },
+    "G2-687": {
+     "say": "”Kotiseudulla tehdään monenlaista työtä, ja jokaista tarvitaan. Lue vihje ja mieti, kenestä on kyse.”",
+     "first": "Kysy, keitä aikuisia koulussa on työssä opettajien lisäksi. Mitä he tekevät? Lue arkin tehtävät ääneen. Älä kysy, mitä kenenkin vanhemmat tekevät.",
+     "stuck": "Oppilas valitsee ensin työvälineen, jonka hän varmasti tuntee, ja etsii sille käyttäjän."
+    }
+   }
+  },
+  "1:tree-parts": {
+   "byType": {
+    "G1-754": {
+     "say": "”Puussa on monta osaa, ja jokaisella on oma tehtävänsä. Lue ensin, mitä kysytään, ja katso sitten puuta.”",
+     "first": "Piirrä taululle puu ja sen alle maanpinta. Osoita kohtia ja anna luokan nimetä ne: runko, oksa, latvus, juuret. Pyyhi sanat pois ja lue arkin ohje ääneen.",
+     "stuck": "Oppilas esittää puuta: jalat ovat juuret, vartalo on runko ja käsivarret ovat oksat. Sitten hän etsii saman kohdan kuvasta."
+    }
+   }
+  },
+  "1:tree-leaves-fruits": {
+   "byType": {
+    "G1-764": {
+     "say": "”Puun tunnistaa monesta asiasta: lehdestä, siemenestä ja rungosta. Lue vihje kokonaan, ennen kuin vastaat.”",
+     "first": "Jos ikkunasta näkyy puu, katsokaa sitä yhdessä. Onko lehti iso vai pieni? Onko reuna sileä vai hampainen? Jos puu on jo paljas, katsokaa sen runkoa: onko kuori valkoinen vai ruskea? Lue sitten arkin tehtävät ääneen yksi kerrallaan. Lehden voi piirtää, jos sitä ei ole liimattavaksi.",
+     "stuck": "Peitä muut rivit paperilla. Oppilas kuvailee yhden lehden omin sanoin ja vertaa sitä vaihtoehtoihin."
+    }
+   }
+  },
+  "1:conifers": {
+   "byType": {
+    "G1-951": {
+     "say": "”Kuusi, mänty ja kataja ovat havupuita. Ne erottaa toisistaan, kun katsoo neulasia ja käpyjä tarkasti.”",
+     "first": "Pyydä luokkaa näyttämään sormilla pitkää ja lyhyttä neulasta. Lue sitten arkin ohje ja ensimmäinen kohta ääneen. Oppilaat perustelevat valintansa: ”Mistä sen näkee?”",
+     "stuck": "Kysy yksi asia kerrallaan. Ovatko neulaset pitkät vai lyhyet? Montako niitä on yhdessä?"
+    }
+   }
+  },
+  "1:mushrooms-look-never-taste": {
+   "byType": {
+    "G1-769": {
+     "say": "”Sieniä saa katsoa, piirtää ja ihailla. Suuhun niitä ei panna. Ruokasienet valitsee ja valmistaa aikuinen.”",
+     "first": "Piirrä taululle sieni ja nimetkää yhdessä lakki ja jalka. Kysy: ”Kenelle näytät sienen, jota et tunne?” Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas nimeää ensin kuvan sienen osat ääneen, vasta sitten hän kirjoittaa. Tekoja miettiessä auttaa kysymys: ”Voisiko tästä tulla jollekin paha olo?”"
+    }
+   }
+  },
+  "1:migrating-birds": {
+   "byType": {
+    "G1-952": {
+     "say": "”Osa linnuista lähtee syksyllä pitkälle matkalle, osa jää tänne talveksi. Mieti jokaisen linnun kohdalla, mitä se syö ja löytyykö sitä talvella.”",
+     "first": "Oikea seinä on etelä, vasen seinä on Suomi. Sano ”varis” ja ”kurki”. Oppilaat osoittavat, minne lintu heidän mielestään kuuluu talvella. Varis on hyvä pulma: osa lähtee ja osa jää. Lue sitten arkin linnut ääneen.",
+     "stuck": "Kysy: ”Syökö lintu hyönteisiä?” Hyönteiset katoavat talveksi, siemeniä löytyy lumenkin aikaan."
+    }
+   }
+  },
+  "K:seasons": {
+   "byType": {
+    "G1-753": {
+     "say": "”Metsän eläimillä on erilaisia keinoja selvitä talvesta. Yksi nukkuu, toinen kerää varastoja, kolmas etsii ruokaa lumen alta.”",
+     "first": "Leikkikää minuutti: kun sanot ”pesä”, kaikki käpertyvät pulpetin ääreen, ja kun sanot ”lumi”, he kahlaavat paikallaan. Lue sitten arkin ohje ja eläinten nimet ääneen.",
+     "stuck": "Oppilas kertoo ensin, missä eläin voisi olla tammikuussa. Vastaus löytyy usein siitä."
+    },
+    "K-207": {
+     "say": "”Vaatekaapissa on kesän ja talven vaatteet sekaisin. Mihin aikaan vuodesta tätä vaatetta tarvitaan?”",
+     "first": "Esitä ilman ääntä, että palelet, ja sitten, että sinulla on kuuma. Luokka sanoo, mitä voisit pukea tai riisua. Vetäkää arkin ensimmäinen viiva yhdessä.",
+     "stuck": "Kysy: ”Pärjäisitkö tällä lumihangessa?” Vastaus kertoo, kumpaan laatikkoon viiva vie."
+    },
+    "K-322": {
+     "say": "”Vuodessa on neljä vuodenaikaa, ja jokaisella on oma laatikkonsa. Katso kuvasta, mitä siinä tapahtuu.”",
+     "first": "Luetelkaa vuodenajat kuorossa niin, että aloitatte tästä päivästä. Pyydä jokaisesta yksi asia, jonka silloin näkee ulkona. Lukekaa laatikoiden nimet arkista.",
+     "stuck": "Oppilas etsii kuvasta vihjeen: lunta, lehtiä, kukkia tai uimareita. Hän sanoo vihjeen ääneen ennen kuin vetää viivan."
+    }
+   }
+  },
+  "K:autumn-finds-sort": {
+   "byType": {
+    "K-745": {
+     "say": "”Arkille on kerätty syksyn löytöjä. Katso jokaista tarkasti: mistä puusta tai varvusta se on voinut tulla?”",
+     "first": "Kysy, mitä oppilaat ovat nähneet maassa koulumatkalla syksyllä. Nimetkää sitten arkin yläreunan kuvat yhdessä. Yksi rivi, yksi vastaus.",
+     "stuck": "Oppilas kuvailee löytöä: onko se ohut, pyöreä vai kova? Hän vertaa sitä yläreunan kuviin."
+    }
+   }
+  },
+  "1:body-parts": {
+   "byType": {
+    "G1-356": {
+     "say": "”Hahmossa on numeroita. Etsi numero, sano kehon osan nimi ja kirjoita se ruutuihin, yksi kirjain ruutuun.”",
+     "first": "Leikkikää hetki: ”Kosketa otsaa. Kosketa varpaita. Kosketa kyynärpäätä.” Näytä sitten taululla, miten sana kirjoitetaan ruutuihin.",
+     "stuck": "Oppilas laskee ensin ruudut. Hän sanoo sanan hitaasti ja kirjoittaa yhden kirjaimen jokaista äännettä kohti."
+    }
+   }
+  },
+  "K:human-body": {
+   "byType": {
+    "K-354": {
+     "say": "”Sanat ovat valmiina sanapankissa. Viiva kertoo, mihin kohtaan kehoa sana kuuluu.”",
+     "first": "Lukekaa sanapankki yhteen ääneen ja näyttäkää jokainen osa omasta kehosta. Vie sitten sormi pitkin ensimmäistä viivaa, jotta kaikki näkevät, mihin se osoittaa.",
+     "stuck": "Oppilas vetää yli ne sanat, jotka hän on jo käyttänyt. Jäljellä olevista on helpompi valita."
+    }
+   }
+  },
+  "1:joints-and-bones": {
+   "byType": {
+    "G1-065": {
+     "say": "”Keho taipuu vain niistä kohdista, joissa on nivel. Kokeile ensin omalla kädelläsi ja jalallasi, sitten katso kuvaa.”",
+     "first": "Kaikki seisovat ja taivuttavat vuorotellen rannetta, kyynärpäätä, polvea ja nilkkaa. Kysy: ”Miltä kävely näyttäisi, jos polvi ei taipuisi?” Lue arkin ohje ääneen.",
+     "stuck": "Oppilas koskettaa omaa niveltään ja sanoo sen nimen. Sitten hän etsii saman kohdan kuvasta."
+    }
+   }
+  },
+  "K:five-senses": {
+   "byType": {
+    "K-355": {
+     "say": "”Me tutkimme maailmaa silmillä, korvilla, nenällä, kielellä ja iholla. Millä niistä saat tästä asiasta eniten selville?”",
+     "first": "Pyydä kaikkia sulkemaan silmät ja kuuntelemaan puoli minuuttia. ”Mitä kuulit?” Katsokaa sitten, mitkä kehon osat arkin toisella puolella on.",
+     "stuck": "Oppilas esittää, mitä asialla tehdään: haistaa, maistaa, kuuntelee, katsoo tai koskee. Liike kertoo vastauksen."
+    }
+   }
+  },
+  "1:five-senses": {
+   "byType": {
+    "G1-357": {
+     "say": "”Jokaisella aistilla on oma laatikko. Usein asiaa voi tutkia monella aistilla, mutta yksi niistä kertoo eniten.”",
+     "first": "Kopauta pulpettia niin, etteivät oppilaat näe kättäsi. ”Millä aistilla sait tämän selville?” Lukekaa sitten laatikoiden sanat yhdessä.",
+     "stuck": "Kysy: ”Jos silmäsi olisivat kiinni, saisitko sen silti selville?” Näin yksi vaihtoehto kerrallaan jää pois."
+    },
+    "G1-358": {
+     "say": "”Jokaisella rivillä on yksi kuva ja kehon osia. Ympyröi se, jolla tutkit asiaa parhaiten.”",
+     "first": "Käykää yhdessä läpi, mitä silmä, korva, nenä, kieli ja käsi tekevät. Tehkää ensimmäinen rivi niin, että luokka näyttää vastauksen koskettamalla omaa kehon osaansa.",
+     "stuck": "Oppilas peittää muut rivit ja miettii, missä hän kohtaa kuvan asian. Mitä hän silloin tekee ensimmäiseksi?"
+    }
+   }
+  },
+  "1:healthy-habits": {
+   "byType": {
+    "G1-404": {
+     "say": "”Pöpöt ovat niin pieniä, ettei niitä näe. Joka rivillä on kuva, jossa ne eivät pääse eteenpäin. Etsi se.”",
+     "first": "Näytä, miten aivastat kyynärtaipeeseen. ”Minne pöpöt jäivät?” Kerratkaa, milloin kädet pestään. Tehkää arkin ensimmäinen rivi yhdessä.",
+     "stuck": "Oppilas kertoo, mitä lapsi kuvassa tekee. Kysy: ”Pääsevätkö pöpöt nyt toisen luo vai jäävätkö ne tähän?”"
+    }
+   }
+  },
+  "1:food-groups": {
+   "byType": {
+    "G1-207": {
+     "say": "”Monen koulun ruokalassa on kuva lautasesta, jolla on monenlaista ruokaa. Tänään ruoat lajitellaan samalla tavalla. Mikään ruoka ei ole väärä.”",
+     "first": "Piirrä taululle iso ympyrä lautaseksi. Kysy, mitä ruokalassa oli viimeksi ja mihin kohtaan lautasta se pantiin. Lukekaa arkin ryhmien nimet.",
+     "stuck": "Kysy: ”Onko tämä peräisin puutarhasta, viljapellolta vai eläimeltä?” Se auttaa useimmissa kuvissa."
+    }
+   }
+  },
+  "K:fruit-vegetable": {
+   "byType": {
+    "K-202": {
+     "say": "”Kaupassa hedelmät ja vihannekset ovat usein omissa laatikoissaan. Mihin laatikkoon tämä kuuluu?”",
+     "first": "Sano ”päärynä” ja ”lanttu” ja kysy, kumpi on hedelmä. Nimetkää arkin kuvat yhdessä, niin kaikki tietävät, mistä on kyse.",
+     "stuck": "Kysy, miten sitä yleensä syödään: jälkiruokana ja välipalana vai salaatissa ja keitossa? Kaupan hylly auttaa enemmän kuin sääntö."
+    }
+   }
+  },
+  "1:animal-products": {
+   "byType": {
+    "G1-751": {
+     "say": "”Moni tuttu asia on peräisin maatilalta. Mieti, miltä eläimeltä se saadaan ja mitä siitä tehdään.”",
+     "first": "Kysy, onko jollakin päällä jotain villaista. Mistä villa tulee? Lue arkin tehtävät ääneen. Jos joku sanoo, että eläimistä saadaan myös lihaa, vastaa rauhallisesti kyllä ja jatka.",
+     "stuck": "Oppilas kertoo ensin, mitä eläin tekee: munii, lypsetään, keritään tai kerää mettä. Siitä löytyy pari."
+    }
+   }
+  },
+  "1:weather": {
+   "byType": {
+    "G1-363": {
+     "say": "”Tässä on viikon sää. Lue kysymys, etsi oikea kuva ja ympyröi päivä.”",
+     "first": "Luetelkaa viikonpäivät ja niiden lyhenteet ma, ti, ke, to ja pe. Lue ensimmäinen kysymys ääneen. Luokka etsii taulukosta kuvan ja kertoo päivän sormella osoittaen.",
+     "stuck": "Oppilas etsii ensin kuvan ja kulkee sormella siitä suoraan päivän nimeen. Vasta sitten hän katsoo vastausrivin."
+    }
+   }
+  },
+  "K:weather-temperature": {
+   "byType": {
+    "K-211": {
+     "say": "”Jotkin asiat ovat kuumia ja jotkin kylmiä. Mieti, miltä tämä tuntuisi, vaikka et saisi koskea siihen.”",
+     "first": "Hierokaa käsiä yhteen, kunnes ne lämpenevät. ”Mikä on kuumempi kuin kätesi? Mikä kylmempi?” Vetäkää arkin ensimmäinen viiva yhdessä.",
+     "stuck": "Oppilas miettii, missä asia yleensä on: uunissa ja auringossa vai jääkaapissa ja lumessa."
+    }
+   }
+  },
+  "1:dress-in-layers": {
+   "byType": {
+    "G1-042": {
+     "say": "”Pakkasella vaatteet puetaan kerroksittain. Lue ensin lämpömittari, sitten päätät, mitä tarvitaan.”",
+     "first": "Katsokaa, paljonko koulun mittari näyttää tänään, tai sano lukema itse. Kysy: ”Mikä vaate puetaan aivan ensimmäiseksi?” Älä kysy, mitä keneltäkin puuttuu. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas pukee mielessään hahmon alkaen ihosta. Joka vaatteen kohdalla hän kysyy: ”Mahtuuko tämän päälle vielä jotain?”"
+    }
+   }
+  },
+  "1:winter-birds": {
+   "byType": {
+    "G1-957": {
+     "say": "”Ruokintapaikalla on vilskettä. Laske rauhassa: jokainen lintu lasketaan yhden kerran.”",
+     "first": "Kysy, mistä väristä tai koosta lintu on helppo tunnistaa. Sovitaan yhdessä, miten lasketaan: kosketa kuvaa ja sano luku. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas panee pienen pisteen jokaisen lasketun linnun viereen. Hän laskee yhden lajin kerrallaan."
+    }
+   }
+  },
+  "1:animal-tracks": {
+   "byType": {
+    "G1-772": {
+     "say": "”Lumeen jää jälki jokaisesta kulkijasta. Katso jäljen kokoa, muotoa ja sitä, missä järjestyksessä jäljet ovat.”",
+     "first": "Piirrä taululle kaksi jälkeä, iso ja pieni. ”Kumman jätti painavampi eläin?” Hypätkää sitten paikoillanne ja miettikää, millaiset jäljet siitä jäisivät lumeen. Lue arkin ohje ääneen.",
+     "stuck": "Kysy kolme asiaa: onko jälki iso vai pieni, onko siinä varpaita vai sorkka, ja onko eläin kävellyt vai hypännyt?"
+    }
+   }
+  },
+  "1:day-night-sky": {
+   "byType": {
+    "G1-636": {
+     "say": "”Taivas on aina yläpuolellamme, mutta se näyttää päivällä erilaiselta kuin yöllä. Mieti, milloin asian näkee parhaiten.”",
+     "first": "Kysy, millainen taivas oli, kun oppilaat tulivat kouluun. Muistuta, ettei aurinkoon katsota suoraan. Lue arkin tehtävät ääneen yksi kerrallaan.",
+     "stuck": "Oppilas sulkee silmät ja kuvittelee pihan ensin päivällä ja sitten myöhään illalla. Kummassa hetkessä asia näkyy?"
+    }
+   }
+  },
+  "K:day-night": {
+   "byType": {
+    "K-208": {
+     "say": "”Osa kuvista kuuluu päivään, osa yöhön. Katso, mitä kuvassa tehdään tai mitä taivaalla näkyy.”",
+     "first": "Leikkikää: kun sanot ”yö”, kaikki nojaavat pulpettiin, ja kun sanot ”päivä”, he suoristautuvat. Vetäkää arkin ensimmäinen viiva yhdessä.",
+     "stuck": "Kysy: ”Tarvitaanko tähän valoa vai pimeää?” Oppilas selittää vastauksensa ennen kuin vetää viivan."
+    }
+   }
+  },
+  "1:daylight-hours": {
+   "byType": {
+    "G1-637": {
+     "say": "”Yksi ruutu on yksi tunti. Lue rivin alusta, montako tuntia aurinko on ylhäällä, ja väritä yhtä monta ruutua. Jos rivit ovat valmiiksi väritetyt, siirry suoraan kysymyksiin.”",
+     "first": "Kysy: ”Oliko aamulla valoisaa, kun tulit kouluun?” Näytä sitten taululla, miten rivi väritetään vasemmasta reunasta alkaen. Tehkää yksi rivi yhdessä.",
+     "stuck": "Oppilas laskee ruudut kynän kärjellä ja merkitsee viimeisen pisteellä. Sitten hän värittää pisteeseen asti."
+    }
+   }
+  },
+  "1:weather-through-the-seasons": {
+   "byType": {
+    "G1-162": {
+     "say": "”Sää muuttuu vuoden mittaan. Mieti, millaista ulkona on kunakin vuodenaikana ja mitä silloin puetaan.”",
+     "first": "Kysy, millainen sää tänään on ja mihin vuodenaikaan se sopii. Lue arkin tehtävät ääneen. Jos arkilla on lämpötiloja, kertaa: miinusmerkki tarkoittaa pakkasta.",
+     "stuck": "Oppilas valitsee ensin helpoimman vuodenajan. Kun yksi pari on löytynyt, vaihtoehtoja on vähemmän."
+    }
+   }
+  },
+  "1:sort-by-property": {
+   "byType": {
+    "G1-898": {
+     "say": "”Esine voi olla kova tai pehmeä, sileä tai karhea. Kuvittele, että pidät sitä kädessäsi.”",
+     "first": "Kosketelkaa pulpetin kantta, hihaa ja pyyhekumia. Millainen kukin on? Etsikää sanoja yhdessä: kova, pehmeä, sileä, karhea. Lue sitten arkin ohje.",
+     "stuck": "Etsi luokasta jotakin samanlaista ja anna oppilaan koskea sitä. Sana löytyy sormista."
+    }
+   }
+  },
+  "K:living-nonliving": {
+   "byType": {
+    "K-201": {
+     "say": "”Elävä kasvaa, tarvitsee ravintoa ja muuttuu. Eloton ei tee mitään näistä. Kumpi tämä on?”",
+     "first": "Vertaa itseäsi ja tuolia: ”Kumpi meistä syö lounasta? Kumpi kasvaa?” Muistuta, että kasvitkin ovat eläviä, vaikka ne pysyvät paikallaan.",
+     "stuck": "Kysy kolme kertaa: kasvaako se, tarvitseeko se vettä tai ruokaa, voiko siitä syntyä uusia? Yksikin kyllä auttaa eteenpäin."
+    }
+   }
+  },
+  "K:natural-made": {
+   "byType": {
+    "K-214": {
+     "say": "”Osa asioista kasvaa tai syntyy luonnossa, osan ihminen on valmistanut. Mistä tämä on tullut?”",
+     "first": "Kysy: ”Kasvaako tuoli puussa?” Puhukaa siitä, että puu on luonnosta mutta tuoli on tehty. Vetäkää ensimmäinen viiva yhdessä.",
+     "stuck": "Oppilas miettii, voisiko asian löytää metsästä sellaisena kuin se on kuvassa."
+    }
+   }
+  },
+  "1:materials-recycling": {
+   "byType": {
+    "G1-364": {
+     "say": "”Jokainen esine on tehty jostakin. Lue sanapankki ja mieti, mitä ainetta kuvan esine on.”",
+     "first": "Kopauttakaa pöytää, ikkunaa ja kynäpurkkia. Kuuleeko eron? Lukekaa sanapankki yhteen ääneen ja sanokaa jokaisesta sanasta yksi esine.",
+     "stuck": "Kysy: ”Meneekö se rikki pudotessaan? Voiko sen repiä? Taipuuko se?” Aine löytyy usein näin."
+    }
+   }
+  },
+  "K:recycling": {
+   "byType": {
+    "K-357": {
+     "say": "”Kaikki kuvien tavarat ovat jätettä, ja pakkaukset ovat tyhjiä. Mieti, mihin astiaan ne viedään, jotta aine saadaan uudelleen käyttöön.”",
+     "first": "Kysy, mitä astioita luokassa tai koulun pihalla on. Lukekaa arkin astioiden nimet ääneen. Vetäkää ensimmäinen viiva yhdessä.",
+     "stuck": "Oppilas sanoo ensin, mistä aineesta tavara on tehty. Aineen nimi ja astian nimi kuuluvat usein yhteen."
+    },
+    "K-366": {
+     "say": "”Joka rivillä on yksi jäte ja viisi astiaa. Ympyröi astia, johon se kuuluu.”",
+     "first": "Lukekaa astioiden nimet rivin yläpuolelta: biojäte, kartonki, lasi, metalli, muovi. Näytä jokin roska luokasta ja kysy, mihin se menisi. Tehkää rivi 1 yhdessä.",
+     "stuck": "Kysy: ”Mätäneekö se? Särkyykö se? Voiko sen rutistaa?” Näin väärät astiat jäävät pois yksi kerrallaan."
+    }
+   }
+  },
+  "1:deposit-return": {
+   "byType": {
+    "G1-012": {
+     "say": "”Tyhjä pullo tai tölkki lähtee kaupasta uudelle matkalle. Lue vaiheet ja mieti, mitä tapahtuu ensin.”",
+     "first": "Kysy, kuka on nähnyt panttikoneen ja mitä siinä tehdään. Näytä sormilla, miten pullo pannaan koneeseen. Lue arkin tehtävät ääneen. Jos arkilla lasketaan, tehkää ensimmäinen lasku yhdessä.",
+     "stuck": "Oppilas etsii ensin sen, mikä tapahtuu aivan alussa, ja sen, mikä tulee viimeisenä. Väliin jäävät löytyvät sitten helpommin."
+    }
+   }
+  },
+  "1:hinge-lock-zipper": {
+   "byType": {
+    "G1-013": {
+     "say": "”Avaamme ja suljemme tavaroita koko päivän. Mieti, mikä pieni osa tekee sen mahdolliseksi.”",
+     "first": "Avaa ja sulje luokan ovi hitaasti. ”Mikä osa kääntyy?” Pyydä sitten oppilaita kokeilemaan jotakin omasta repustaan tai takistaan. Muistuta: sormet pois oven välistä.",
+     "stuck": "Oppilas näyttää käsillään, miten tavara avataan: kiertää, vetää, painaa vai kääntää. Liike vie oikean sanan luo."
+    }
+   }
+  },
+  "1:sink-float": {
+   "byType": {
+    "G1-204": {
+     "say": "”Kuvittele iso vesiastia. Pysyykö esine pinnalla vai painuuko se pohjaan? Saat arvata, kunhan perustelet.”",
+     "first": "Kysy: ”Uppoaako korkki? Entä avain?” Muistuta, että iso ei aina uppoa eikä pieni aina kellu. Vettä ei tarvita, tänään ajatellaan.",
+     "stuck": "Kysy, mistä aineesta esine on ja onko sen sisällä ilmaa. Oppilas kertoo arvauksensa ennen kuin vetää viivan."
+    }
+   }
+  },
+  "1:puddle-to-ocean": {
+   "byType": {
+    "G1-899": {
+     "say": "”Vesiä on monenkokoisia, lätäköstä mereen asti. Katso, seisooko vesi paikallaan vai virtaako se.”",
+     "first": "Näyttäkää käsillä: lätäkkö on pieni ympyrä edessä, meri on niin leveä kuin kädet yltävät. Virtaava vesi on aaltoileva käsi. Lue sitten arkin ohje ääneen.",
+     "stuck": "Oppilas vertaa aina kahta vettä kerrallaan: kumpi on isompi? Näin järjestys rakentuu pala palalta."
+    }
+   }
+  },
+  "K:animal-groups-homes": {
+   "byType": {
+    "K-204": {
+     "say": "”Osa eläimistä asuu ihmisen luona, osa elää luonnossa omillaan. Missä tämä eläin asuu?”",
+     "first": "Kuiskaa eläimen nimi yhdelle oppilaalle, joka esittää sen. Luokka arvaa ja sanoo, voisiko sen kanssa asua kotona. Vetäkää ensimmäinen viiva yhdessä.",
+     "stuck": "Kysy: ”Kuka antaa sille ruokaa?” Lemmikin ruokkii ihminen, villieläin etsii ruokansa itse."
+    },
+    "K-209": {
+     "say": "”Maatilalla ihminen hoitaa eläimiä. Villieläin pitää huolta itsestään. Kumpi tämä on?”",
+     "first": "Äännelkää yhdessä kuin maatilalla: kuka määkii, kuka röhkii? Nimetkää sitten arkin eläimet.",
+     "stuck": "Oppilas miettii, nukkuuko eläin navetassa ja tallissa vai metsässä ja savannilla."
+    }
+   }
+  },
+  "K:animal-babies": {
+   "byType": {
+    "K-205": {
+     "say": "”Jokaisella aikuisella eläimellä on tällä arkilla poikanen. Katso nokkaa, korvia ja jalkoja, niin löydät sen.”",
+     "first": "Kysy, mikä on koiran poikasen nimi. Entä lampaan? Etsikää yhdessä arkin ensimmäinen pari ja vetäkää viiva.",
+     "stuck": "Oppilas valitsee yhden asian, esimerkiksi jalat, ja vertaa sitä kaikkiin poikasiin."
+    }
+   }
+  },
+  "1:like-parents": {
+   "byType": {
+    "G1-640": {
+     "say": "”Poikanen muistuttaa vanhempaansa, mutta ei ole aivan samanlainen. Etsi, mikä on samaa ja mikä erilaista.”",
+     "first": "Kerratkaa tuttuja poikasten nimiä: mikä on koiran poikanen? Entä vuohen? Lue sitten arkin tehtävät ääneen.",
+     "stuck": "Oppilas katsoo ensin jalkoja, sitten päätä ja viimeiseksi väriä. Jokaisesta hän sanoo: samaa vai erilaista?"
+    }
+   }
+  },
+  "1:farm-animal-families": {
+   "byType": {
+    "G1-014": {
+     "say": "”Maatilan eläinperheessä on emo, isä ja poikanen, ja jokaisella on oma nimi. Lue tai kuuntele tarkasti, ketä kysytään.”",
+     "first": "Lue arkin ensimmäinen kohta ääneen. Jos jokin sana on outo, sano se kaksi kertaa ja anna luokan toistaa. Lue arvoitukset niin, että kaikki ehtivät miettiä.",
+     "stuck": "Oppilas etsii ensin perheen, jonka nimet hän tuntee varmasti, ja jättää oudot sanat viimeiseksi."
+    }
+   }
+  },
+  "1:habitats-needs": {
+   "byType": {
+    "G1-202": {
+     "say": "”Jotkut eläimet elävät maalla, toiset vedessä. Katso, millä eläin liikkuu: jaloilla, siivillä vai evillä.”",
+     "first": "Kävelkää paikoillanne ja tehkää sitten käsillä uintiliikkeitä. Kysy, kuka eläimistä tarvitsee eviä. Nimetkää arkin eläimet yhdessä.",
+     "stuck": "Kysy: ”Mistä se löytää ruokansa ja missä se nukkuu?” Vastaus kertoo, kumpaan ryhmään eläin kuuluu."
+    },
+    "G1-206": {
+     "say": "”Yksi eläin syö kasveja, toinen syö muita eläimiä. Katso hampaita, kynsiä ja nokkaa.”",
+     "first": "Näyttäkää käsillä terävät kynnet ja sitten ruohoa jauhavat leuat. ”Kumpi pyydystää, kumpi laiduntaa?” Lukekaa arkin ryhmien nimet.",
+     "stuck": "Oppilas kertoo, miten eläin saa ruokansa. Jos sen pitää ottaa saalis kiinni, se on lihansyöjä."
+    }
+   }
+  },
+  "1:animal-classes-coverings": {
+   "byType": {
+    "G1-201": {
+     "say": "”Nisäkäs, lintu vai matelija? Jokaisella ryhmällä on omat tuntomerkkinsä, ja etsimme niitä tänään.”",
+     "first": "Kerratkaa yhdessä: nisäkäs imettää poikasiaan, linnulla on höyhenet ja nokka, matelijalla on suomuinen iho. Tehkää ensimmäinen eläin yhdessä.",
+     "stuck": "Kysy ensin höyhenistä, sitten karvoista ja lopuksi suomuista. Vastaukseksi jää yksi ryhmä."
+    },
+    "G1-205": {
+     "say": "”Turkki, höyhenet vai suomut? Mieti, miltä eläin tuntuisi, jos sitä saisi silittää.”",
+     "first": "Kysy: ”Mitä hyötyä turkista on talvella? Entä höyhenistä?” Lukekaa ryhmien nimet arkista ja tehkää ensimmäinen eläin yhdessä.",
+     "stuck": "Oppilas katsoo eläimen selkää. Näkyykö siinä karvoja, sulkia vai pieniä levyjä?"
+    }
+   }
+  },
+  "1:pet-care": {
+   "byType": {
+    "G1-761": {
+     "say": "”Lemmikki tarvitsee joka päivä hoitoa, ja aikuinen on siitä vastuussa. Mikä tälle eläimelle on hyväksi?”",
+     "first": "Kysy, mitä eläin tarvitsee ollakseen tyytyväinen. Oppilaan ei tarvitse kertoa omasta kodistaan: eläin voi olla tuttu, naapurin tai kirjasta. Lue arkin tehtävät ääneen.",
+     "stuck": "Oppilas vertaa: mitä itse tarvitsen joka päivä? Ruokaa, juomaa, lepoa ja rauhaa tarvitsee eläinkin."
+    }
+   }
+  },
+  "1:dog-cat-body-language": {
+   "byType": {
+    "G1-768": {
+     "say": "”Koira ja kissa eivät puhu, mutta niiden häntä, korvat ja ääni kertovat paljon. Katso, mitä eläin yrittää sanoa.”",
+     "first": "Esitä koiraa, joka jäykistyy ja murisee. ”Tulisitko lähemmäs?” Sovitaan: vieraan eläimen luo ei mennä, ennen kuin omistaja antaa luvan. Lue arkin kohdat ääneen.",
+     "stuck": "Oppilas käy läpi kolme paikkaa: suu, korvat, häntä. Sitten hän sanoo, haluaako eläin seuraa vai rauhaa."
+    }
+   }
+  },
+  "1:spring-flowers": {
+   "byType": {
+    "G1-765": {
+     "say": "”Kevään tunnistaa monesta merkistä. Katso kuvat rauhassa ja muista: luonnon kukkia ei maisteta.”",
+     "first": "Kysy, mitä kevään merkkejä oppilaat ovat huomanneet matkalla kouluun: ääniä, värejä, tuoksuja. Lue sitten arkin tehtävät ääneen.",
+     "stuck": "Oppilas nimeää ensin ne, jotka hän tuntee varmasti. Muita hän vertaa väriin ja muotoon."
+    }
+   }
+  },
+  "1:plant-parts": {
+   "byType": {
+    "G1-376": {
+     "say": "”Kasvin osat on numeroitu. Seuraa numeroa kasviin ja kirjoita osan nimi viivalle, jolla on sama numero.”",
+     "first": "Piirrä taululle kukka ja numeroi kaksi kohtaa. Kirjoita toisen nimi oikealle viivalle, niin kaikki näkevät tavan. Lukekaa sanapankki yhteen ääneen.",
+     "stuck": "Oppilas pitää toista sormea numerossa ja vie toisen kasvin osaan. Käytetyn sanan hän vetää yli."
+    }
+   }
+  },
+  "1:sow-and-plant": {
+   "byType": {
+    "G1-955": {
+     "say": "”Kun jotakin kylvetään, järjestyksellä on väliä. Lue kaikki vaiheet ennen kuin numeroit.”",
+     "first": "Esittäkää kylväminen ilman tavaroita: tehkää sormella kuoppa, pudottakaa siemen, peittäkää ja kastelkaa. Lue sitten arkin tehtävät ääneen.",
+     "stuck": "Oppilas tekee vaiheet käsillään ja sanoo samalla ensin, sitten ja lopuksi. Numerot tulevat vasta sen jälkeen."
+    }
+   }
+  },
+  "1:life-cycles": {
+   "byType": {
+    "G1-377": {
+     "say": "”Perhonen ei aina ole näyttänyt perhoselta. Katso kuvat ja mieti, mikä tulee minkäkin jälkeen.”",
+     "first": "Käpertykää pieniksi, ryömikää sormilla pöydällä, olkaa hetki aivan paikallanne ja levittäkää lopuksi siivet. ”Montako eri vaihetta esitimme?” Lue arkin ohje ääneen.",
+     "stuck": "Oppilas etsii ensin alun ja lopun. Sitten hän kysyy keskelle jäävistä kuvista: kumpi syö ja kumpi lepää?"
+    }
+   }
   }
  }
 }

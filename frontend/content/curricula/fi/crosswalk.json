@@ -22781,6 +22781,11 @@
      "id": "YM.1-2.T3",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "ET.1-2.T9",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -22947,6 +22952,11 @@
     },
     {
      "id": "ET.1-2.S2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "US.1-2.T1",
      "rel": "teaches",
      "grade": "1-2"
     }

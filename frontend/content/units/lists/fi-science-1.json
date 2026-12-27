@@ -346,8 +346,9 @@
      "types": [
       "G1-969"
      ],
-     "title": "Miltä minusta tuntuu tänään?",
-     "line": "YM.1-2.S1 YM.1-2.T10"
+     "title": "Monta tunnetta samaan aikaan",
+     "line": "YM.1-2.S1 YM.1-2.T10",
+     "id": "monta-tunnetta-samaan-aikaan"
     },
     {
      "point": "1:big-feelings-and-stress",
@@ -383,9 +384,11 @@
     },
     {
      "point": "1:home-after-school",
-     "needs": "fi-science-1",
      "title": "Avain mukana: kun tulen kotiin yksin",
-     "line": "YM.1-2.S2 YM.1-2.T8"
+     "line": "YM.1-2.S2 YM.1-2.T8",
+     "types": [
+      "G1-041"
+     ]
     },
     {
      "point": "1:medicine-safety",
@@ -426,9 +429,11 @@
     },
     {
      "point": "1:dress-in-layers",
-     "needs": "fi-science-2",
      "title": "Pakkaspäivä: puen kerroksia",
-     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8"
+     "line": "YM.1-2.S2 YM.1-2.S5 YM.1-2.T8",
+     "types": [
+      "G1-042"
+     ]
     },
     {
      "point": "1:ice-on-the-lake",
@@ -544,7 +549,7 @@
   {
    "id": "fi1-ymp-vesi",
    "slug": "vesi-kelluu-ja-uppoaa-1-luokka",
-   "title": "Vesi: kelluu vai uppoaa?",
+   "title": "Vesi: kelluminen ja uppoaminen",
    "grade": "1",
    "subject": "science",
    "metaTitle": "Ympäristöoppi 1. luokka: Kelluu vai uppoaa",
@@ -745,7 +750,8 @@
       "G1-379"
      ],
      "title": "Karttamerkit: etsin ja lasken",
-     "line": "YM.1-2.S3 YM.1-2.T13"
+     "line": "YM.1-2.S3 YM.1-2.T13",
+     "id": "karttamerkit-etsin-ja-lasken"
     },
     {
      "point": "1:map-key",

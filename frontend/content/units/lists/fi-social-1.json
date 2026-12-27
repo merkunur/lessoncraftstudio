@@ -53,9 +53,11 @@
     },
     {
      "point": "1:rights-of-the-child-week",
-     "needs": "fi-social-1",
      "title": "Lapsen oikeudet: mikä kuuluu jokaiselle?",
-     "line": "ET.1-2.S3 US.1-2.T7 YM.1-2.S5"
+     "line": "ET.1-2.S3 US.1-2.T7 YM.1-2.S5",
+     "types": [
+      "G1-043"
+     ]
     }
    ]
   },
@@ -149,9 +151,11 @@
     },
     {
      "point": "1:independence-day-finland",
-     "needs": "fi-social-2",
      "title": "Itsenäisyyspäivä 6.12.: Suomi täyttää vuosia",
-     "line": "ET.1-2.S2 US.1-2.S2 YM.1-2.S6"
+     "line": "ET.1-2.S2 US.1-2.S2 YM.1-2.S6",
+     "types": [
+      "G1-044"
+     ]
     },
     {
      "point": "1:flag-and-national-symbols",
@@ -242,7 +246,7 @@
   {
    "id": "fi1-kat-ihmettely",
    "slug": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
-   "title": "Ihmettelemme yhdessä: kuka olen ja mikä on oikein?",
+   "title": "Ihmettelemme yhdessä: minä ja maailma",
    "grade": "1",
    "subject": "social",
    "metaTitle": "Katsomusaineet 1. luokka: ihmettelemme yhdessä",
@@ -251,9 +255,11 @@
    "points": [
     {
      "point": "1:who-am-i",
-     "needs": "fi-social-3",
      "title": "Kuka minä olen?",
-     "line": "US.1-2.T5 US.1-2.T1 ET.1-2.S2 ET.1-2.T2 YM.1-2.S1"
+     "line": "US.1-2.T5 US.1-2.T1 ET.1-2.S2 ET.1-2.T2 YM.1-2.S1",
+     "types": [
+      "G1-045"
+     ]
     },
     {
      "point": "1:philosophical-circle",
@@ -289,9 +295,11 @@
     },
     {
      "point": "1:church-in-our-place",
-     "needs": "fi-social-4",
      "title": "Kirkko, tapuli ja hautausmaa: tutustun paikkaan",
-     "line": "US.1-2.T4 US.1-2.S2 US.1-2.S1 ET.1-2.T7"
+     "line": "US.1-2.T4 US.1-2.S2 US.1-2.S1 ET.1-2.T7",
+     "types": [
+      "G1-046"
+     ]
     }
    ]
   },
@@ -307,9 +315,11 @@
    "points": [
     {
      "point": "1:laskiainen-shrovetide",
-     "needs": "fi-social-5",
      "title": "Laskiainen: mäkeen ja pullalle",
-     "line": "US.1-2.T4 ET.1-2.T7 ET.1-2.S2 YM.1-2.S3"
+     "line": "US.1-2.T4 ET.1-2.T7 ET.1-2.S2 YM.1-2.S3",
+     "types": [
+      "G1-047"
+     ]
     },
     {
      "point": "1:easter-story-and-customs",

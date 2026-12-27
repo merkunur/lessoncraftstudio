@@ -19,7 +19,7 @@ this section defines HOW the remaining languages are built.** Where a line below
 ### 0.0 THE 2x USAGE PERIOD (until 3 January 2027) — while it lasts it overrides the agent limits below, NOT the order
 
 Operator 2026-12-24, verbatim: *"I still have 2x usage gift until 3rd of January. So, the next session should have the same rules as this session."* And, when I planned
-several languages side by side: *"No, we will continue one language at a session."* **One session = one whole language, Finnish next**, then da, it, es-MX,
+several languages side by side: *"No, we will continue one language at a session."* **One session = one whole language, Danish next** (Finnish complete 27 December), then it, es-MX,
 pt-BR. From 4 January 2027 the agent limits below hold again (2 agents).
 
 1. **All agents work on the session's one language**, side by side in lanes: readers (from the first hour until 300 are live), curriculum lines,

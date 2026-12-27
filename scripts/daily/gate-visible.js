@@ -17,6 +17,9 @@
  *   readers      content/readers/hubs.<l>.json               <l> in READER_HUB_LOCALES (lib/readers.ts); readers ui
  *                                                            crumb + navAll (the menu); its homepage room
  *                                                            (READERS_ROOM_TEXT, scripts/readers/gate-homepage-room.js)
+ *   lessons      a language with live units               the homepage's big heading and its title for Google name the
+ *                                                            lessons (operator 2026-12-27: the Finnish board still said
+ *                                                            "Tehtävät ja generaattorit" with 236 units live)
  *   class links  always (all 11)                             <l> in CLASS_LINK_LOCALES; class-links ui doorTitle +
  *                                                            doorText
  * and that app/sitemap.ts lists each product's route family.
@@ -30,10 +33,14 @@ const path = require('path');
 const FE = path.resolve(__dirname, '..', '..', 'frontend');
 const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi'];
 
+/* how a teacher of the language calls lessons, units or plans: one of these words stands in heading and title */
+const LESSON_WORD = { en: /lesson|unit/i, de: /einheit|unterricht|stunden/i, fr: /séquence|leçon|cours/i, es: /clase|secuencia|planeaci|leccion/i, pt: /aula|sequência|plano/i, it: /lezion|unità/i, nl: /les/i, sv: /lektion/i, da: /lektion|forløb|undervisning/i, no: /opplegg|time/i, fi: /tunti|tunni/i };
+
 function loadAll() {
   const files = new Map();
   const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) { if (!/^(defs|lines|lists|points)$/.test(e.name)) walk(p); } else if (/\.(json|ts|tsx)$/.test(e.name)) files.set(path.relative(FE, p).replace(/\\/g, '/'), fs.readFileSync(p, 'utf8')); } };
   for (const d of ['content/units', 'content/sub-plans', 'content/assessments', 'content/curriculum-pages', 'content/readers', 'content/teacher-gate', 'content/class-links', 'content/my-teaching']) walk(path.join(FE, d));
+  for (const l of LOCALES) files.set(`messages/${l}.json`, fs.readFileSync(path.join(FE, 'messages', l + '.json'), 'utf8'));
   for (const f of ['lib/assessments.ts', 'lib/readers.ts', 'lib/class-links.ts', 'app/sitemap.ts', 'app/[locale]/page.tsx']) files.set(f, fs.readFileSync(path.join(FE, f), 'utf8'));
   return files;
 }
@@ -57,6 +64,10 @@ function check(files) {
     const nUnits = liveCount(units, 'units');
     if (nUnits) {
       need(l, `units (${nUnits} live)`, has(uui, ['hubLead', 'hubCrumb', 'planAllUnits']).concat(has(tg, ['link_units', 'pricingTitle']).map((k) => 'teacher-gate ' + k), lookHas(looks, 'unit') ? [] : ['a unit look']));
+    }
+    if (nUnits) {
+      const m = json(`messages/${l}.json`) || {}, h1 = ((m.homepageV6 || {}).hero || {}).h1 || '', title = ((m.homepage || {}).meta || {}).title || '';
+      need(l, 'lessons', [[h1, 'a word for lessons in the homepage heading (homepageV6.hero.h1)'], [title, 'a word for lessons in the homepage title (homepage.meta.title)']].filter(([t]) => !LESSON_WORD[l].test(t)).map(([, w]) => w));
     }
     const nPacks = liveCount(json(`content/sub-plans/packs.${l}.json`), 'packs');
     if (nPacks) need(l, `sub plans (${nPacks} live)`, has(json(`content/sub-plans/ui.${l}.json`), ['hubLead']).concat(has(tg, ['link_subPlans']).map((k) => 'teacher-gate ' + k), lookHas(looks, 'pack') ? [] : ['a pack look'], nUnits ? [] : ['live units (the door needs them)']));
@@ -89,8 +100,10 @@ if (process.argv.includes('--poison')) {
     ['a language dropped from YEAR_LOCALES', (f) => f.set('lib/assessments.ts', f.get('lib/assessments.ts').replace(/(YEAR_LOCALES\s*=\s*\[)'en', /, '$1')), /en year checks: not in YEAR_LOCALES/],
     ['a language dropped from PLACEMENT_LOCALES', (f) => f.set('lib/assessments.ts', f.get('lib/assessments.ts').replace(/(PLACEMENT_LOCALES\s*=\s*\[[^\]]*)'sv'/, '$1')), /sv placement: not in PLACEMENT_LOCALES/],
     ['standards without the menu word', (f) => { const o = JSON.parse(f.get('content/my-teaching/ui.en.json')); delete o.alsoStandards; f.set('content/my-teaching/ui.en.json', JSON.stringify(o)); }, /en standards .*alsoStandards/],
-    ['reader hubs of a language not in READER_HUB_LOCALES', (f) => f.set('content/readers/hubs.fi.json', f.get('content/readers/hubs.en.json')), /fi readers: .*READER_HUB_LOCALES/],
+    ['reader hubs of a language not in READER_HUB_LOCALES', (f) => f.set('content/readers/hubs.da.json', f.get('content/readers/hubs.en.json')), /da readers: .*READER_HUB_LOCALES/],
     ['a reader language without its homepage room', (f) => f.set('app/[locale]/page.tsx', f.get('app/[locale]/page.tsx').replace(/^(\s*)sv:(\s*\{\s*title:)/m, '$1xx:$2')), /sv readers: .*homepage room/],
+    ['a homepage heading without the lessons', (f) => { const o = JSON.parse(f.get('messages/fi.json')); o.homepageV6.hero.h1 = 'Tehtävät ja generaattorit'; f.set('messages/fi.json', JSON.stringify(o)); }, /fi lessons: missing .*heading/],
+    ['a homepage title without the lessons', (f) => { const o = JSON.parse(f.get('messages/sv.json')); o.homepage.meta.title = 'Gratis arbetsblad'; f.set('messages/sv.json', JSON.stringify(o)); }, /sv lessons: missing .*title/],
     ['class links without the door words', (f) => { const o = JSON.parse(f.get('content/class-links/ui.it.json')); delete o.doorTitle; f.set('content/class-links/ui.it.json', JSON.stringify(o)); }, /it class links: missing doorTitle/],
     ['the sitemap without the readers', (f) => f.set('app/sitemap.ts', f.get('app/sitemap.ts').replace(/readerHubPaths|\/readers/g, 'xx')), /sitemap\.ts lists no readers route/],
   ];

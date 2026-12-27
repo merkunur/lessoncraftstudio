@@ -229,10 +229,10 @@ function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: numbe
       <aside className="un-note" aria-label={ui.noteTitle}>
         <p className="un-note-title">{ui.noteTitle}</p>
         <dl>
-          <dt>{ui.noteMistake}</dt><dd>{lesson.note.mistake}</dd>
-          <dt>{ui.noteWords}</dt><dd>{lesson.note.words}</dd>
-          <dt>{ui.noteWatch}</dt><dd>{lesson.note.watch}</dd>
-          {lesson.check && ui.noteCheck ? <><dt>{ui.noteCheck}</dt><dd>{lesson.check}</dd></> : null}
+          <dt>{ui.noteMistake}</dt><dd>{softBreaks(lesson.note.mistake, locale)}</dd>
+          <dt>{ui.noteWords}</dt><dd>{softBreaks(lesson.note.words, locale)}</dd>
+          <dt>{ui.noteWatch}</dt><dd>{softBreaks(lesson.note.watch, locale)}</dd>
+          {lesson.check && ui.noteCheck ? <><dt>{ui.noteCheck}</dt><dd>{softBreaks(lesson.check, locale)}</dd></> : null}
         </dl>
       </aside>
     </section>

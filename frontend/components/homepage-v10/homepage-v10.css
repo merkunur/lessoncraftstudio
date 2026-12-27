@@ -2444,9 +2444,10 @@
 }
 .hv10-set-page {
   position: absolute;
-  top: 15%;
-  left: calc(var(--i) * 15%);
-  width: 70%;
+  top: 50%;
+  translate: 0 -50%;
+  left: calc(var(--i) * 11%);
+  width: 78%;
   aspect-ratio: 3 / 4;
   z-index: 1;
 }

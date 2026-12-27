@@ -99,6 +99,23 @@ const SHOWCASE_TYPES = [
                        // backfilled by the next one)
 ];
 
+/**
+ * The five sheets in the frames of the homepage's first picture, by page code (2026-12-27). They were the newest pages of
+ * the old apps, with English capitals in every language ("Yhdistä Parit!"); these are pages of today's kind, live in all
+ * eleven languages. In the order of the frames; the fourth hangs in the large frame. A code a language lacks is left
+ * out, and the caller fills the frame as before.
+ */
+const HALL_CODES = ['k379', 'g1141', 'k383', 'g1420', 'k046'];
+
+export async function selectHallSheets(locale: string): Promise<ShowcaseDeck[]> {
+  const rows = await prisma.deck.findMany({
+    where: { status: 'published', contentLanguage: null, language: locale, OR: HALL_CODES.map((c) => ({ slug: { endsWith: '-' + c } })) },
+    select: DECK_SELECT,
+  });
+  const decks = (rows as unknown as ShowcaseDeck[]).map(withThumb);
+  return HALL_CODES.map((c) => decks.find((d) => d.slug.endsWith('-' + c))).filter((d): d is ShowcaseDeck => Boolean(d));
+}
+
 const SHOWCASE_COUNT = 9; // 1 featured inline-play tile + 8 thumbnails
 
 /**

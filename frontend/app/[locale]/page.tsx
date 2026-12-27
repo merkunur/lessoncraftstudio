@@ -37,6 +37,7 @@ import { resolveActivityById } from '@/lib/activities';
 import { getAxisName } from '@/lib/taxonomy';
 import { SUBSCRIPTION_PRODUCT } from '@/config/lemonsqueezy-product-config';
 import {
+  selectHallSheets,
   selectShowcaseDecks,
   fallbackShowcase,
   selectWallDecks,
@@ -231,6 +232,15 @@ export default async function HomePage({ params }: { params: { locale: string } 
   } catch {
     hall = fallbackShowcase(HALL_COUNT).thumbs;
   }
+
+  // The five frames of the first picture: chosen sheets of today's kind, filled up from the hall when one is missing.
+  let frames: ShowcaseDeck[] = [];
+  try {
+    frames = await selectHallSheets(locale);
+  } catch {
+    frames = [];
+  }
+  frames = [...frames, ...hall].slice(0, 5);
 
   // The wall: one work of EVERY published type, rotated daily.
   let wallDecks: ShowcaseDeck[] = [];
@@ -456,7 +466,7 @@ export default async function HomePage({ params }: { params: { locale: string } 
       <div className={`hv6 hv10 ${baloo2.variable} ${nunito.variable} font-lcsBody min-h-screen`}>
         <GrandHall
           locale={locale}
-          decks={hall.slice(0, 5)}
+          decks={frames}
           setPages={exhibit ? exhibit.pages.map((p) => p.thumbnailUrl) : undefined}
           strings={hero}
         />

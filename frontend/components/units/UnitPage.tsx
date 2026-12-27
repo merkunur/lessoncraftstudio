@@ -25,6 +25,7 @@ import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 import { getReaderUi, readerHubHrefForPage } from '@/lib/readers';
 import AssignToClass from '@/components/class-results/AssignToClass';
+import { softBreaks } from '@/lib/soft-breaks';
 
 /** the page types of a reader (Part 8): a lesson that hands one out links to the reader hubs */
 const READER_TYPES = ['K-628', 'K-629', 'K-630', 'K-631'];
@@ -141,7 +142,7 @@ function Lesson({ lesson, locale, ui, codeLinks, readers, pair }: { pair?: numbe
       <header className="un-lesson-head">
         <p className="un-lesson-no">{fill(ui.lessonWord, { n: lesson.n })}</p>
         {block ? <p className="un-lesson-strand">{block}</p> : null}
-        <h3 id={`lesson-${lesson.n}-title`} className="un-lesson-title">{lesson.title}</h3>
+        <h3 id={`lesson-${lesson.n}-title`} className="un-lesson-title">{softBreaks(lesson.title, locale)}</h3>
         <p className="un-lesson-objective">{lesson.objective}</p>
         <Standards lesson={lesson} ui={ui} codeLinks={codeLinks} />
         {lesson.week ? <ThemeWeek lesson={lesson} ui={ui} /> : <LessonDays lesson={lesson} ui={ui} pair={pair} locale={locale} />}
@@ -332,7 +333,7 @@ export default async function UnitPage({ locale, unit, ui: texts, plan }: { loca
 
         <header className="un-head">
           <p className="un-eyebrow">{[gradeLabel, ...(unit.subject === 'theme' ? [] : [subjectLabel]), ui.unitWord].join(' · ')}</p>
-          <h1 className="un-title">{unit.title}</h1>
+          <h1 className="un-title">{softBreaks(unit.title, locale)}</h1>
           <p className="un-facts">
             <span>{fill(ui.factLessons, { n: countedLessons(unit) })}</span>
             {ui.factExtra && countedLessons(unit) < count.lessons ? <span>{fill(ui.factExtra, { n: count.lessons - countedLessons(unit) })}</span> : null}

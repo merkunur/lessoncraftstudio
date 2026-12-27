@@ -17,6 +17,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { fill, paperHref, standardName } from '@/lib/units';
 import { CurriculumPageData, CurriculumUi, codeAnchor, CurriculumItem, groupAnchor } from '@/lib/curriculum-pages';
+import { softBreaks } from '@/lib/soft-breaks';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 const anchor = groupAnchor;
@@ -129,7 +130,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
 
         <header className="un-head">
           <p className="un-eyebrow">{fill(ui.eyebrow, { framework: page.frameworkShort, grade })}</p>
-          <h1 className="un-title un-title-wide">{page.title}</h1>
+          <h1 className="un-title un-title-wide">{softBreaks(page.title, locale)}</h1>
           <p className="un-hub-lead">{fill(s('lead'), { framework: page.frameworkShort, subject, grade })}</p>
           <p className="un-facts">
             {isParts ? <span>{fill(c('factParts', page.counts.partsTaught ?? 0), { n: page.counts.partsTaught ?? 0, m: page.counts.parts ?? 0 })}</span> : null}
@@ -164,7 +165,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
 
           {page.groups.map((g) => (
             <section key={g.title} className={single ? 'cu-group cu-group-single' : 'cu-group'} id={anchor(g.title)} aria-labelledby={single ? 'cu-groups-title' : `${anchor(g.title)}-title`}>
-              {single ? null : <h3 id={`${anchor(g.title)}-title`} className="cu-group-title">{g.title}</h3>}
+              {single ? null : <h3 id={`${anchor(g.title)}-title`} className="cu-group-title">{softBreaks(g.title, locale)}</h3>}
               {g.items.length ? (
                 <ul className="cu-items">
                   {g.items.map((it) => {

@@ -14,6 +14,7 @@ import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { fill } from '@/lib/units';
 import { CurriculumPageData, CurriculumUi, curriculumSets } from '@/lib/curriculum-pages';
 import { getSchoolsUi } from '@/lib/schools';
+import { softBreaks } from '@/lib/soft-breaks';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
@@ -74,7 +75,7 @@ export default async function CurriculumHub({ locale, ui, pages, live }: { local
             <ol className="un-hub-units">
               {s.pages.map((p) => (
                 <li key={p.id} className="un-hub-unit">
-                  <h3 className="un-hub-unit-title"><a href={`/${locale}/curriculum/${p.slug}`}>{p.title}</a></h3>
+                  <h3 className="un-hub-unit-title"><a href={`/${locale}/curriculum/${p.slug}`}>{softBreaks(p.title, locale)}</a></h3>
                   <p className="un-hub-unit-facts">{p.gradeLabel || gradeLabel(p.grade)} · {p.mode === 'parts' ? fill(ui.hubPageFactsParts, { taught: p.counts.partsTaught ?? 0, parts: p.counts.parts ?? 0 }) : fill(ui.hubPageFacts, { taught: p.counts.taught, objectives: p.counts.objectives })}</p>
                   <p className="un-hub-unit-lessons">{p.groups.filter((g) => g.items.length).map((g) => g.title).join(' · ')}</p>
                 </li>

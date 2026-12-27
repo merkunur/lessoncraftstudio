@@ -17,6 +17,7 @@ import { classLinksEnabled } from '@/lib/class-links';
 import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages, partTitle } from '@/lib/assessments';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, fill, getUnitUi } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
+import { softBreaks } from '@/lib/soft-breaks';
 
 export default async function AssessmentsHub({ locale, ui, checks, units, plans }: { locale: string; ui: AssessmentUi; checks: UnitCheck[]; units: Unit[]; plans: UnitPlan[] }) {
   const [tLevel, tTier, tBreadcrumb, unitUi] = await Promise.all([
@@ -125,7 +126,7 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
                 <ol className="un-hub-units">
                   {s.rows.map(({ check, unit }) => (
                     <li key={unit.id} className="un-hub-unit">
-                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${unit.slug}#unit-check`}>{checkName(unit)}</a></h4>
+                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${unit.slug}#unit-check`}>{softBreaks(checkName(unit), locale)}</a></h4>
                       <p className="un-hub-unit-facts">
                         {[fill(ui.hubFactParts, { n: check.parts.length }), tasks(tasksOf(check)), fill(ui.hubFactPages, { pages: pages(check.forms.A.pages) })].join(' · ')}
                       </p>

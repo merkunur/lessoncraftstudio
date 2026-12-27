@@ -14,6 +14,7 @@ import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, UnitUi, countedLessons, fill } from '@/lib/units';
 import { getAssessmentUi, listedChecks } from '@/lib/assessments';
 import { fillHub, getReaderHubs, getReaderUi } from '@/lib/readers';
+import { softBreaks } from '@/lib/soft-breaks';
 
 export const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
@@ -106,7 +107,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
                 <ol className="un-hub-units">
                   {s.units.map((u) => (
                     <li key={u.id} className="un-hub-unit">
-                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${u.slug}`}>{u.title}</a></h4>
+                      <h4 className="un-hub-unit-title"><a href={`/${locale}/units/${u.slug}`}>{softBreaks(u.title, locale)}</a></h4>
                       <p className="un-hub-unit-facts">
                         {[fill(ui['factLessons_' + u.grade] || ui.factLessons, { n: countedLessons(u) }), ...(ui.factExtra && countedLessons(u) < u.lessons.length ? [fill(ui.factExtra, { n: u.lessons.length - countedLessons(u) })] : []), u.weeks === 1 ? ui['factWeek_' + u.grade] || ui.factWeek : fill(ui['factWeeks_' + u.grade] || ui.factWeeks, { n: u.weeks })].join(' · ')}
                       </p>

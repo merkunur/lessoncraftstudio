@@ -16,6 +16,7 @@ import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { GRADE_ORDER, fill } from '@/lib/units';
 import { HUB_GROUP_ORDER, SubPack, SubUi, subBinderFile } from '@/lib/sub-plans';
 import { teacherFileHref } from '@/lib/teacher-files';
+import { softBreaks } from '@/lib/soft-breaks';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
@@ -93,7 +94,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
                 <ol className="un-hub-units">
                   {pos.packs.map((p) => (
                     <li key={p.id} className="un-hub-unit">
-                      <h4 className="un-hub-unit-title"><a href={`/${locale}/sub-plans/${p.slug}`}>{p.title}</a></h4>
+                      <h4 className="un-hub-unit-title"><a href={`/${locale}/sub-plans/${p.slug}`}>{softBreaks(p.title, locale)}</a></h4>
                       <p className="un-hub-unit-facts">{fill(p.form === 'preschool' ? ui.pkHubPackFacts : ui.hubPackFacts, { n: p.blocks.length, minutes: p.minutes })}</p>
                       <p className="un-hub-unit-lessons">{fill(ui.hubPackBlocks, { list: p.blocks.map((b) => b.title).join(' · ') })}</p>
                     </li>

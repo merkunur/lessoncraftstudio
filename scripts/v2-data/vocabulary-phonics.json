@@ -61683,8 +61683,8 @@
     },
     "fi": {
       "syl": 3,
-      "pat": "VCVCV",
-      "lc": 5
+      "pat": "CVCVCV",
+      "lc": 6
     }
   },
   "snake": {
@@ -68661,9 +68661,9 @@
       "lc": 5
     },
     "fi": {
-      "syl": 2,
-      "pat": "CVVCV",
-      "lc": 5
+      "syl": 3,
+      "pat": "CVVVCV",
+      "lc": 6
     }
   },
   "ticket": {

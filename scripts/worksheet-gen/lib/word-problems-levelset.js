@@ -143,8 +143,17 @@ const PLATE_THEMES = /^(fruits|bakery|desserts and sweets|food)\b/i;
 const SHELF = { no: [[/tallerkenene/g, 'hyllene'], [/tallerkener/g, 'hyller'], [/tallerken/g, 'hylle']],
   // Finnish: boxes ("Pöydällä on 3 hyllyä" is none); a box is entered, so the case changes with the word
   fi: [[/jokaiselle lautaselle/g, 'jokaiseen laatikkoon'], [/lautaselle/g, 'laatikkoon'], [/lautasille/g, 'laatikoihin'], [/lautasilla/g, 'laatikoissa'], [/lautasta/g, 'laatikkoa']] };
-/** the frame of a NEW page as its theme needs it: plates for things eaten from one, shelves for everything else */
-function plateOrShelf(tpl, theme, loc) { return !SHELF[loc] || PLATE_THEMES.test(theme) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); }
+// (2026-12-27, fi-defects) things no child hands out to friends and no shop sells by the packet ("3 lasta jakaa 12 tiaraa", "Jokainen lapsi saa 6 purkkia",
+// "Jokaisessa paketissa on 3 lompakkoa"): the Finnish story speaks of boxes, with the same two numbers and the same question
+const FI_STORED = new Set(('beanie bow_tie cap crown glove handbag hat headband mitten necklace purse ring scarf sock sun_hat tiara tie umbrella wallet watch ' +
+  'bottle bowl cup fork glass jar ladle mug plate spatula spoon teapot teacup whisk binder backpack lunchbox ruler scissors tape skateboard train truck bucket ' +
+  'rocking_horse guitar drum trumpet xylophone shovel bell present gift gift_box stocking santa_hat pumpkin watermelon pineapple pie cake baguette bread').split(' '));
+const FI_BOX = [[/\{name\} jakaa (\{n1\} \{noun\}) tasan \{n2\} kaverille\. Kuinka monta \{noun\} jokainen kaveri saa\?/, '{name} jakaa $1 tasan {n2} laatikkoon. Kuinka monta {noun} jokaiseen laatikkoon tulee?'],
+  [/\{n2\} lasta jakaa (\{n1\} \{noun\}) tasan\. Kuinka monta \{noun\} jokainen lapsi saa\?/, '$1 jaetaan tasan {n2} laatikkoon. Kuinka monta {noun} jokaiseen laatikkoon tulee?'],
+  [/\{name\} jakaa kaikki (\{n1\} \{noun\})\. Jokainen lapsi saa \{n2\} \{noun\}\. Kuinka monta lasta saa \{n2\} \{noun\}\?/, '{name} pakkaa kaikki $1. Jokaiseen laatikkoon tulee {n2} {noun}. Kuinka monta laatikkoa {name} tarvitsee?'],
+  [/\{name\} ostaa \{n1\} pakettia\. Jokaisessa paketissa on (\{n2\} \{noun\})\. Kuinka monta \{noun\} \{name\} ostaa yhteensä\?/, 'Varastossa on {n1} laatikkoa. Jokaisessa laatikossa on $1. Kuinka monta {noun} laatikoissa on yhteensä?']];
+/** the frame of a NEW page as its theme needs it: plates for things eaten from one, shelves for everything else; fi: as its noun needs it (FI_STORED) */
+function plateOrShelf(tpl, theme, loc, noun) { const t = !SHELF[loc] || PLATE_THEMES.test(theme) ? tpl : SHELF[loc].reduce((s, [a, b]) => s.replace(a, b), tpl); return loc === 'fi' && FI_STORED.has(noun) ? FI_BOX.reduce((s, [a, b]) => s.replace(a, b), t) : t; }
 /** true when a frame suits the noun (a NEW page): no big thing in a bag or a basket */
 function frameFits(tpl, noun, loc) { return !(LARGE.has(noun) && CONTAINER[loc] && CONTAINER[loc].test(tpl)); }
 /** the largest count of a noun on a NEW page: a small thing up to max, anything else up to 20 */

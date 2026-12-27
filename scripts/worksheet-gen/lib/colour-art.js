@@ -309,6 +309,10 @@ const LOC_PICTURES = {
     'forest creatures/toad': { to: 'nl-images/pad', notTypes: ['G2-247', 'G2-248'] }, 'at the supermarket/salt': 'fr-images/sel',
     'breakfast/honey': { to: 'fr-images/pot-de-miel', types: ['K-357', 'K-366', 'K-367', 'G1-364', 'G2-348'] },
     'fruits/watermelon': { to: 'fr-images/pasteque', types: ['G2-247', 'G2-248'] }, 'fruits/blueberry': { to: 'fr-images/myrtille', types: ['G2-247', 'G2-248'] },
+    // (2026-12-27, fi-defects) a taxi with the Finnish roof sign, the yellow and green ambulance (no red cross), the letter box and the wall socket of Finland
+    'vehicles/taxi': 'sachunterricht/taksi', 'vehicles/ambulance': 'sachunterricht/ambulans-norden', 'hospital/ambulance': 'sachunterricht/ambulans-norden',
+    'around the house/mailbox': 'sachunterricht/postilaatikko', 'post office/mailbox': 'sachunterricht/postilaatikko', 'around the house/outlet': 'sachunterricht/pistorasia',
+    '4th of july/flag': { to: 'sachunterricht/suomen-lippu', notTheme: '4th of july' },   // « lippu » is the flag of Finland; the pages of the American holiday keep theirs
   },
 };
 /** { theme, noun, page } of the picture the language of the page building now shows instead of theme/noun, or null */

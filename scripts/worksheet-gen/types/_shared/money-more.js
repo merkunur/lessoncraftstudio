@@ -293,7 +293,7 @@ function makeMoneyMoreType(cfg) {
           if (!done) throw new Error(`${id}: level ${args.difficulty} cannot draw ${d.cards} prices for ${cur.code}`);
           prices.add(done.price);
           items.push(done.price + ':' + done.sol.slice().sort((a, b) => b - a).join('+'));
-          const tag = `<span style="display:inline-flex;align-items:center;justify-content:center;min-width:120px;padding:8px 14px;border:3px solid ${CORAL};border-radius:12px;background:#FFFFFF">${BIG(subAmount(done.price, cur, locale), 32)}</span>`;
+          const tag = `<span style="flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-width:120px;padding:8px 14px;border:3px solid ${CORAL};border-radius:12px;background:#FFFFFF">${BIG(subAmount(done.price, cur, locale), 32)}</span>`;
           let right;
           if (d.draw) {
             right = `<span style="width:400px;height:96px;border:2.5px dashed ${GRID};border-radius:14px;display:inline-block"${key ? ' data-lcs-key-sample="1"' : ''}>` +

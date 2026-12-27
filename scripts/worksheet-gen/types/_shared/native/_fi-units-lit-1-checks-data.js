@@ -43,7 +43,7 @@ add('G1-738', 'ohje', 0, hear('o', [
   ['Ympyröi ruoka, joka on keltainen.', 'banaani porkkana aurinko'], ['Ympyröi eläin, jolla on siivet.', 'lintu kala lentokone'], ['Ympyröi eläin, joka elää vedessä.', 'kala hevonen vene'],
   ['Ympyröi kulkuneuvo, joka kulkee vedessä.', 'vene auto kala'], ['Ympyröi vaate, joka puetaan päähän.', 'pipo housut omena'], ['Ympyröi soitin, jota lyödään.', 'rumpu viulu vasara'],
   ['Ympyröi huonekalu, jolla istutaan.', 'tuoli pöytä hevonen'], ['Ympyröi eläin, jolla on pitkä kaula.', 'kirahvi norsu pullo'], ['Ympyröi kulkuneuvo, joka lentää.', 'lentokone bussi lintu'],
-  ['Ympyröi eläin, jolla on piikkejä.', 'siili kissa haarukka'], ['Ympyröi ruoka, joka kasvaa maan sisällä.', 'porkkana omena mato'], ['Ympyröi eläin, joka asuu kuoressa.', 'etana hiiri muna']]));
+  ['Ympyröi eläin, jolla on piikkejä.', 'siili kissa haarukka'], ['Ympyröi ruoka, joka kasvaa maan sisällä.', 'porkkana omena mato'], ['Ympyröi eläin, joka asuu kuoressa.', 'kotilo hiiri muna']]));
 const T = (ok, ...no) => [ok, ...no].join(' ');
 add('G1-969', 'tunne', 0, hear('t', [
   ['Elsa haukottelee. Hänen silmänsä painuvat kiinni. Miltä Elsasta tuntuu?', T('väsynyt', 'iloinen', 'vihainen')], ['Omarin ystävä muuttaa pois. Omar itkee. Miltä Omarista tuntuu?', T('surullinen', 'iloinen', 'väsynyt')],
@@ -103,7 +103,7 @@ add('G1-344', 'loru', 0, hear('l', [
   ['Orkesterissa soi sello, seinällä tikittää …', 'kello peili lintu'], ['Autossa on pieni vika, ratin takana on …', 'sika karhu koira'], ['Omenasta jäi vain puoli, sen vieressä on …', 'tuoli pöytä reppu'], ['Kaukana kiiltää kultainen kuu, sen alla kasvaa korkea …', 'puu sieni kukka']].map(([s, p]) => [s.replace(/ …$/, ' … Mikä sana puuttuu?'), p])));
 add('G1-003', 'arvoitus', 0, hear('a', [
   ['Olen punainen ja pyöreä. Kasvan puussa, ja minua voi syödä. Mikä olen?', 'omena pallo porkkana'], ['Minulla on neljä jalkaa, mutta en osaa kävellä. Minulla istutaan. Mikä olen?', 'tuoli koira sänky'], ['Näytän aikaa ja sanon tik tak. Mikä olen?', 'kello peili lamppu'],
-  ['Kannan taloani selässäni ja kuljen hitaasti. Mikä olen?', 'etana hiiri talo'], ['Sadepäivänä avaan suuren kattoni. Pidät minusta kiinni kädellä. Mikä olen?', 'sateenvarjo huivi ikkuna'], ['Asun järvessä ja uin evilläni. En osaa puhua. Mikä olen?', 'kala sammakko vene'],
+  ['Kannan taloani selässäni ja kuljen hitaasti. Mikä olen?', 'kotilo hiiri talo'], ['Sadepäivänä avaan suuren kattoni. Pidät minusta kiinni kädellä. Mikä olen?', 'sateenvarjo huivi ikkuna'], ['Asun järvessä ja uin evilläni. En osaa puhua. Mikä olen?', 'kala sammakko vene'],
   ['Annan maitoa ja sanon ammuu. Mikä olen?', 'lehmä sika hevonen'], ['Kudon verkon ja odotan kärpästä. Minulla on kahdeksan jalkaa. Mikä olen?', 'hämähäkki muurahainen kala'], ['Loistan taivaalla päivällä ja lämmitän sinua. Mikä olen?', 'aurinko kuu pilvi'], ['Minulla on hampaat, mutta en pure. Selvitän hiuksesi. Mikä olen?', 'kampa hai sakset']]));
 
 /* ================================================= lyhyt ja pitkä (vaihe 10) */

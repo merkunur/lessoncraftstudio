@@ -74,7 +74,7 @@ const ROWS = {
   'seahorse': ['Seepferdchen', 'Hippocampe', 'Caballito de mar', 'Cavalo-marinho', 'Cavalluccio marino', 'Zeepaardje', 'Sjöhäst', 'Søhest', 'Sjøhest', 'Merihevonen'],
   'sea-turtle': ['Meeresschildkröte', 'Tortue de mer', 'Tortuga marina', 'Tartaruga-marinha', 'Tartaruga marina', 'Zeeschildpad', 'Havssköldpadda', 'Havskildpadde', 'Havskilpadde', 'Merikilpikonna'],
   'hermit-crab': ['Einsiedlerkrebs', 'Bernard-l\'ermite', 'Cangrejo ermitaño', 'Caranguejo-eremita', 'Paguro', 'Heremietkreeft', 'Eremitkräfta', 'Eremitkrebs', 'Eremittkreps', 'Erakkorapu'],
-  'snail': ['Schnecke', 'Escargot', 'Caracol', 'Caracol', 'Lumaca', 'Slak', 'Snigel', 'Snegl', 'Snegle', 'Etana'],
+  'snail': ['Schnecke', 'Escargot', 'Caracol', 'Caracol', 'Lumaca', 'Slak', 'Snigel', 'Snegl', 'Snegle', 'Kotilo'],
   'starfish': ['Seestern', 'Étoile de mer', 'Estrella de mar', 'Estrela-do-mar', 'Stella marina', 'Zeester', 'Sjöstjärna', 'Søstjerne', 'Sjøstjerne', 'Meritähti'],
   'octopus': ['Oktopus', 'Pieuvre', 'Pulpo', 'Polvo', 'Polpo', 'Octopus', 'Bläckfisk', 'Blæksprutte', 'Blekksprut', 'Mustekala'],
   'robot': ['Roboter', 'Robot', 'Robot', 'Robô', 'Robot', 'Robot', 'Robot', 'Robot', 'Robot', 'Robotti'],

@@ -19,7 +19,7 @@ module.exports = {
   "delfiini": { p: "beach/dolphin" },
   "dinosaurus": { p: "toys/dinosaur" },
   "enkeli": { p: "christmas/angel" },
-  "etana": { p: "insects and bugs/snail" },
+  "etana": { p: "art:snigel" },
   "haarukka": { p: "kitchen tools/fork" },
   "haikara": { p: "birds 2/heron" },
   "hame": { p: "clothing/skirt" },

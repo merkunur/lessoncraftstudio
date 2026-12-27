@@ -1216,7 +1216,7 @@ const NAMES = {
     sv: { t: "en snigel", n: "snigel", g: "n", word: "snigel" },
     da: { t: "en snegl", n: "snegl", g: "n", word: "snegl" },
     no: { t: "en snegle", n: "snegle", g: "m", word: "snegle" },
-    fi: { t: "etana", n: "etana", g: null, word: "etana" },
+    fi: { t: "kotilo", n: "kotilo", g: null, word: "kotilo" },
   },
   "snake": {
     en: { t: "a Snake", n: "Snake", g: null, word: "snake" },

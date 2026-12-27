@@ -36,11 +36,11 @@ const VLAUSE = [['Lumi on külm.', 'Lumi on kylmä.'], ['Minu nimi on Mari.', 'M
 const SAANTO = [['üks – yksi, talv – talvi', 'Sanan lopusta puuttuu i.'], ['üks – yksi, külm – kylmä', 'Viron ü äännetään kuin suomen y.'], ['keel – kieli, kool – koulu', 'Pitkä vokaali on suomessa kaksi eri vokaalia.']];
 /** one word in three relatives of Finnish (1) and in three neighbours (0): the sheet shows the words, the child compares */
 const SUKU = [
-  ['kala', [['viro', 'kala', 1], ['karjala', 'kala', 1], ['unkari', 'hal', 1], ['ruotsi', 'fisk', 0], ['venäjä', 'ryba', 0], ['englanti', 'fish', 0]]],
-  ['käsi', [['viro', 'käsi', 1], ['karjala', 'käsi', 1], ['unkari', 'kéz', 1], ['ruotsi', 'hand', 0], ['venäjä', 'ruka', 0], ['englanti', 'hand', 0]]],
-  ['vesi', [['viro', 'vesi', 1], ['karjala', 'vesi', 1], ['unkari', 'víz', 1], ['ruotsi', 'vatten', 0], ['venäjä', 'voda', 0], ['englanti', 'water', 0]]],
-  ['kaksi', [['viro', 'kaks', 1], ['karjala', 'kakši', 1], ['unkari', 'kettő', 1], ['ruotsi', 'två', 0], ['venäjä', 'dva', 0], ['englanti', 'two', 0]]],
-  ['silmä', [['viro', 'silm', 1], ['karjala', 'šilmä', 1], ['unkari', 'szem', 1], ['ruotsi', 'öga', 0], ['venäjä', 'glaz', 0], ['englanti', 'eye', 0]]],
+  ['kala', [['viro', 'kala', 1], ['ersä', 'kal', 1], ['unkari', 'hal', 1], ['ruotsi', 'fisk', 0], ['venäjä', 'ryba', 0], ['englanti', 'fish', 0]]],
+  ['käsi', [['viro', 'käsi', 1], ['ersä', 'ked', 1], ['unkari', 'kéz', 1], ['ruotsi', 'hand', 0], ['venäjä', 'ruka', 0], ['englanti', 'hand', 0]]],
+  ['vesi', [['viro', 'vesi', 1], ['ersä', 'ved', 1], ['unkari', 'víz', 1], ['ruotsi', 'vatten', 0], ['venäjä', 'voda', 0], ['englanti', 'water', 0]]],
+  ['kaksi', [['viro', 'kaks', 1], ['ersä', 'kavto', 1], ['unkari', 'kettő', 1], ['ruotsi', 'två', 0], ['venäjä', 'dva', 0], ['englanti', 'two', 0]]],
+  ['silmä', [['viro', 'silm', 1], ['ersä', 'selme', 1], ['unkari', 'szem', 1], ['ruotsi', 'öga', 0], ['venäjä', 'glaz', 0], ['englanti', 'eye', 0]]],
 ];
 
 /** one word in five languages: en, sv, ru, ar, so; lik = pairs that look alike */

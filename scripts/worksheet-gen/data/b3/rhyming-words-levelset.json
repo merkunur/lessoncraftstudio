@@ -16648,7 +16648,7 @@
        "noun": "tomato"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      },
      {
@@ -16659,7 +16659,7 @@
        "noun": "lettuce"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16728,7 +16728,7 @@
        "noun": "sack"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16798,7 +16798,7 @@
        "noun": "ball"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16868,7 +16868,7 @@
        "noun": "jug"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      },
      {
@@ -16879,7 +16879,7 @@
        "noun": "pan"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16910,7 +16910,7 @@
        "noun": "monkey"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16946,7 +16946,7 @@
        "noun": "tape"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      },
      {
@@ -16957,7 +16957,7 @@
        "noun": "grapefruit"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],
@@ -16978,7 +16978,7 @@
        "noun": "kiwi"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      },
      {
@@ -16989,7 +16989,7 @@
        "noun": "vest"
       },
       "sameSpelling": true,
-      "productive": true,
+      "productive": false,
       "picOpened": true
      }
     ],

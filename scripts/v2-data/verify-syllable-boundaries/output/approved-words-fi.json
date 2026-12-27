@@ -21114,31 +21114,26 @@
     },
     {
       "key": "snail",
-      "word": "etana",
+      "word": "kotilo",
       "split": [
-        "e",
-        "ta",
-        "na"
+        "ko",
+        "ti",
+        "lo"
       ],
       "count": 3,
       "chunks": [
-        "e",
-        "ta",
-        "na"
+        "ko",
+        "ti",
+        "lo"
       ],
       "sources_agreed": [
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "tex"
       ],
-      "total_agreed": 2,
+      "total_agreed": 3,
       "rule_authoritative": true,
-      "notes": {
-        "tex_disagreed_with_rule": true,
-        "tex_split": [
-          "eta",
-          "na"
-        ]
-      }
+      "notes": {}
     },
     {
       "key": "snake",

@@ -369,7 +369,7 @@ const WP_MULDIV = {
       "bus": "bussia",
       "car": "autoa",
       "canoe": "kanoottia",
-      "crane": "kurkea",
+      "crane": "nosturia",
       "excavator": "kaivinkonetta",
       "ferry": "lauttaa",
       "forklift": "trukkia",
@@ -481,7 +481,7 @@ const WP_MULDIV = {
       "seahorse": "merihevosta",
       "seal": "hyljettä",
       "sloth": "laiskiaista",
-      "snail": "etanaa",
+      "snail": "kotiloa",
       "squirrel": "oravaa",
       "unicorn": "yksisarvista",
       "monkey": "apinaa",
@@ -505,10 +505,10 @@ const WP_MULDIV = {
     ],
     "frames": {
       "mul": [
-        "{name} tekee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} ryhmissä on yhteensä?",
-        "{name} piirtää {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} piirtää yhteensä?",
+        "Seinällä on {n1} piirustusta. Jokaisessa piirustuksessa on {n2} {noun}. Kuinka monta {noun} piirustuksissa on yhteensä?",
+        "{name} piirtää {n1} korttia. Jokaiseen korttiin tulee {n2} {noun}. Kuinka monta {noun} {name} piirtää yhteensä?",
         "{name} avaa {n1} laatikkoa. Jokaisessa laatikossa on {n2} {noun}. Kuinka monta {noun} laatikoissa on yhteensä?",
-        "{name} näkee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} näkee yhteensä?"
+        "Tarrakirjassa on {n1} sivua. Jokaisella sivulla on {n2} {noun}. Kuinka monta {noun} sivuilla on yhteensä?"
       ],
       "share": [
         "{name} jakaa {n1} {noun} tasan {n2} kaverille. Kuinka monta {noun} jokainen kaveri saa?",

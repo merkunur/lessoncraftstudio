@@ -44,7 +44,7 @@ const ANIMALS = {
   fi: {
     add: ['{name} näkee {n1} {noun}. Sitten tulee {n2} {noun} lisää. Kuinka monta {noun} {name} näkee nyt?', '{name} laskee ensin {n1} {noun} ja sitten vielä {n2} {noun}. Kuinka monta {noun} on yhteensä?'],
     sub: ['{name} näkee {n1} {noun}. {n2} {noun} menee piiloon. Kuinka monta {noun} {name} näkee vielä?', 'Sadussa on {n1} {noun}. {n2} {noun} nukkuu. Kuinka monta {noun} on hereillä?'],
-    mul: ['{name} näkee {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} näkee?', '{name} piirtää {n1} ryhmää. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta {noun} {name} piirtää?'],
+    mul: ['Kuvakirjassa on {n1} sivua. Jokaisella sivulla on {n2} {noun}. Kuinka monta {noun} sivuilla on yhteensä?', '{name} piirtää {n1} korttia. Jokaiseen korttiin tulee {n2} {noun}. Kuinka monta {noun} {name} piirtää yhteensä?'],
     share: ['{name} piirtää {n1} {noun} {n2} yhtä suureen ryhmään. Kuinka monta {noun} jokaisessa ryhmässä on?', '{n1} {noun} jakautuu {n2} yhtä suureen ryhmään. Kuinka monta {noun} jokaisessa ryhmässä on?'],
     group: ['Sadussa on {n1} {noun}. Jokaisessa ryhmässä on {n2} {noun}. Kuinka monta ryhmää sadussa on?', '{name} piirtää {n1} {noun}. Jokaiseen ryhmään tulee {n2} {noun}. Kuinka monta ryhmää {name} piirtää?'],
   },

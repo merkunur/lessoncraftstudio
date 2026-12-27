@@ -2263,7 +2263,7 @@ const SENTENCES = {
         "seahorse": "merihevosta",
         "seal": "hyljettä",
         "sloth": "laiskiaista",
-        "snail": "etanaa",
+        "snail": "kotiloa",
         "squirrel": "oravaa",
         "unicorn": "yksisarvista",
         "monkey": "apinaa",

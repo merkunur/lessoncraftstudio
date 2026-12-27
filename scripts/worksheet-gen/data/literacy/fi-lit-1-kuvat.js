@@ -15,7 +15,7 @@ module.exports = {
   "lasi": {"p":"kitchen tools/glass","n":2},
   "omena": {"p":"fruits/apple","n":11},
   "lintu": {"p":"spring/bird","n":4},
-  "etana": {"p":"insects and bugs/snail","n":11},
+  "etana": {"p":"art:snigel","n":11},
   "nenä": {"p":"body parts/nose","n":5},
   "muna": {"p":"bakery/egg","n":3},
   "talo": {"p":"miscellaneous/house","n":4},

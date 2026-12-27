@@ -72,7 +72,7 @@ function murre({ level, v }, rng) {
   return h;
 }
 
-/* ================================================================ G2-011 languages around us (sensitive: minority languages) */
+/* ================================================================ G2-011 languages around us (sensitive: home languages) */
 function kielet({ level, v }, rng) {
   let h = '';
   const F = X.nth(B.KIELITEKSTI, v);
@@ -90,7 +90,7 @@ function kielet({ level, v }, rng) {
     h += X.sec('Tee kysely: Mitä kieliä osaat tai kuulet?', () => X.row(['nimi', 'kielet'].map((s, i) => `<div style="width:${i ? W - 170 : 160}px">${X.t(s, 17, { style: vari })}</div>`).join(''), 10) + [1, 2, 3].map(() => X.row(X.lines(1, { w: 160, h: 50 }) + X.lines(1, { w: W - 170, h: 50 }), 10)).join(''), { gap: 1 });
     h += X.sec('Montako eri kieltä löysit? Mikä yllätti?', () => X.lines(1, { h: 52 }));
   }
-  X.note('Suomessa käytetään suomen ja ruotsin lisäksi muun muassa saamen kieliä, karjalaa, romanikieltä ja viittomakieliä sekä monia muita kotikieliä. Kotikielestä kertominen on lapselle vapaaehtoista: älä pyydä ketään edustamaan ryhmäänsä. Tervehdysten ääntämisen kuulee parhaiten kielen puhujalta.');
+  X.note('Suomen kansalliskielet ovat suomi ja ruotsi. Lisäksi käytetään viittomakieliä ja monia muita kotikieliä. Kotikielestä kertominen on lapselle vapaaehtoista: älä pyydä ketään edustamaan ryhmäänsä. Tervehdysten ääntämisen kuulee parhaiten kielen puhujalta.');
   return h;
 }
 

@@ -29,7 +29,7 @@ P.push({ id: 'G2-127', slug: 'two-national-languages-finnish-swedish', type: 're
     title: 'Suomi ja ruotsi: kaksi kansalliskieltä', but: 'Tietää, että Suomella on kaksi kansalliskieltä, ja löytää ne kylteistä.',
     ins: ['Tutki kylttejä. Rastita. Mitkä sanat tarkoittavat samaa? Yhdistä.', 'Kumpaa kieltä sana on? Rastita. Kirjoita sana suomeksi.', 'Lue ja mieti. Rastita. Kirjoita vastaus.'],
     how: 'Tehkää kävelyretki tai etsikää pakkauksia: maitotölkki, mysli, kyltti. Kuka löytää saman asian kahdella kielellä? Sanokaa sanat ääneen ja kuunnelkaa, muistuttavatko ne toisiaan.',
-    know: 'Suomen perustuslain 17 §:n mukaan kansalliskielet ovat suomi ja ruotsi. Ruotsia puhuu äidinkielenään noin viisi ihmistä sadasta, enimmäkseen rannikolla. Ahvenanmaalla puhutaan ruotsia. Kaksikielisen kunnan kyltit ovat molemmilla kielillä. Saman lain mukaan saamelaisilla, romaneilla ja muilla ryhmillä on oikeus ylläpitää omaa kieltään, ja viittomakieltä käyttävien oikeudet turvataan lailla.',
+    know: 'Suomen perustuslain 17 §:n mukaan kansalliskielet ovat suomi ja ruotsi. Ruotsia puhuu äidinkielenään noin viisi ihmistä sadasta, enimmäkseen rannikolla. Ahvenanmaalla puhutaan ruotsia. Kaksikielisen kunnan kyltit ovat molemmilla kielillä. Viittomakieltä käyttävien oikeudet turvataan lailla. Moni oppilas puhuu kotona vielä muuta kieltä.',
     safe: 'Moni lapsi puhuu kotona jotakin muuta kieltä. Jokainen saa opettaa muille yhden sanan, jos haluaa.',
     lv: (lv, c) => {
       const W = [['hei', 'hej'], ['koulu', 'skola'], ['kiitos', 'tack'], ['talo', 'hus'], ['kirja', 'bok'], ['koira', 'hund'], ['kissa', 'katt'], ['maito', 'mjölk'], ['kala', 'fisk'], ['aurinko', 'sol']];

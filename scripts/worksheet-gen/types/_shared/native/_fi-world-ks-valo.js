@@ -61,7 +61,7 @@ p('K-997', 'heijastin', 'Näyn pimeässä: heijastin',
   'Lapsi tutkii taskulampulla, miten heijastin loistaa valossa, ja oppii, missä heijastin roikkuu ja miksi sitä käytetään pimeällä.', 'Tiedän, miten näyn pimeässä ja mihin heijastin kuuluu.',
   {
     weten: 'Heijastimesta ei tule omaa valoa: se lähettää auton valot takaisin. Heijastin roikkuu vapaasti polven korkeudella, mielellään molemmilla puolilla. Ryhmän retkellä jokaisella on heijastinliivi. Heijastin vaihdetaan uuteen, kun se on naarmuuntunut.',
-    letop: 'Tarkistakaa syksyllä jokaisen lapsen takki. Pitäkää eskarissa muutamaa heijastinta varalla, niin kenenkään ei tarvitse olla ilman. Valoa ei osoiteta silmiin.',
+    letop: 'Tarkistakaa syksyllä jokaisen lapsen takki. Pitäkää ryhmässä muutamaa heijastinta varalla, niin kenenkään ei tarvitse olla ilman. Valoa ei osoiteta silmiin.',
     lv: [
       { zo: 'Pimentäkää huone. Osoittakaa taskulampulla ensin tummaa takkia ja sitten heijastinta. Lue rivin kysymys. Lapsi ympyröi joka riviltä yhden kuvan.',
         b: [kies({ n: 3, k: 3, h: 690, picMax: 176, namen: false, free: true, dubbel: 1, bank: NAKYY.map(([r, x, say], i) => ({ say, r, x, g: i < 4 ? 'lapsi' : 'tavara' + i })) })], praat: 'Missä sinun heijastimesi on?' },
@@ -127,7 +127,7 @@ p('K-098', 'kuupaivakirja', 'Kuupäiväkirja: miltä kuu näyttää tänä iltan
   {
     zonder: ['stjarna', 'mane', 'boll'],
     weten: 'Aloittakaa muutama päivä uudenkuun jälkeen: silloin kuu näkyy alkuillasta ja kasvaa joka ilta. Joulu-, tammi- ja helmikuussa on pimeää jo ennen nukkumaanmenoa. Kuu on aina pyöreä, mutta näemme siitä vain sen osan, jonka aurinko valaisee.',
-    letop: 'Kaikki perheet eivät voi mennä iltaisin ulos. Katsokaa silloin kuuta yhdessä eskarista iltapäivällä, kun hämärtää. Myös pilvinen ilta on oikea vastaus: lapsi piirtää pilven.',
+    letop: 'Kaikki perheet eivät voi mennä iltaisin ulos. Katsokaa silloin kuuta yhdessä pihalta iltapäivällä, kun hämärtää. Myös pilvinen ilta on oikea vastaus: lapsi piirtää pilven.',
     lv: [
       { zo: 'Lue kysymys. Lapsi ympyröi oikean kuun. Moniste lähtee sitten kotiin kahdeksi illaksi, joiden välissä on muutama päivä. Aikuinen kirjoittaa päivän viivalle, ja lapsi värittää ympyrästä sen osan, joka loistaa taivaalla.',
         b: [kies({ n: 1, h: 220, picMax: 160, namen: false, bank: kuuBank(3) }), iltakuu({ n: 2, h: 220 }), teken({ h: 220, bij: ['o:lune'] })], key: 'Alhaalle lapsi piirtää, mitä muuta hän näki illalla ulkona.', praat: 'Missä suunnassa kuu oli? Näkyikö se puiden takaa?' },

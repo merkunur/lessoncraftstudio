@@ -1134,8 +1134,8 @@
       "instruction": "Lue jokainen ylhäällä oleva sana ja kirjoita se sen muurin riville, jonka kivessä on sanan kantasana."
     },
     "picture-family": {
-      "title": "Kantasana kuvasta: rengasta oikea sana",
-      "instruction": "Sano, mitä kuva esittää, ja rengasta sen yläpuolelta se ainoa sana, joka on tehty kuvan sanasta."
+      "title": "Kantasana kuvasta: ympyröi oikea sana",
+      "instruction": "Sano, mitä kuva esittää, ja ympyröi sen yläpuolelta se ainoa sana, joka on tehty kuvan sanasta."
     },
     "root-word": {
       "title": "Etsi kantasana",

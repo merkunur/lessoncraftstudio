@@ -872,8 +872,8 @@
   },
   "strings": {
     "base": {
-      "title": "Synonyymit: rengasta sana, joka tarkoittaa samaa",
-      "instruction": "Lue jokaisen kortin iso sana ja rengasta sen alta sana, joka tarkoittaa samaa."
+      "title": "Synonyymit: ympyröi sana, joka tarkoittaa samaa",
+      "instruction": "Lue jokaisen kortin iso sana ja ympyröi sen alta sana, joka tarkoittaa samaa."
     },
     "pictures": {
       "title": "Synonyymit kuvien avulla: kaksi sanaa, yksi kuva",

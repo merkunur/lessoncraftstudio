@@ -116,7 +116,7 @@ module.exports = {
       do { frame = rng.pick(framesOf(bank, op, theme, loc)); g2++; } while (usedFrames.has(frame) && g2 < 20);
       usedFrames.add(frame);
       const name = rng.pick(bank.names);
-      const sentence = W.fillLegacy(frame, { name, n1, n2, noun: nounText }, loc, noun.vocabKey);
+      const sentence = W.fillLegacy(loc === 'fi' ? W.plateOrShelf(frame, 'fruits', loc, noun.noun) : frame, { name, n1, n2, noun: nounText }, loc, noun.vocabKey);
       const picture = equalGroups({ op, a: n1, b: n2, iconSrc: fileUri(theme, noun.noun), iconPx: d.icon, w: 600, slotH: d.slotH });
       const ruling = d.ruling ? rulingBlock({ rows: 1, w: 600, h: d.compact ? 30 : 44, glyphH: d.compact ? 18 : 24 }) : '';
       return `<div class="ws-card-stage" style="flex:0 0 auto;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:${d.compact ? 6 : 12}px;background:#FBF3E4;border:2px solid #F0E4CB;border-radius:14px;padding:${d.compact ? '8px 14px' : '14px 18px'}" ` +
@@ -172,7 +172,7 @@ module.exports = {
       const name = rng.pick(names);
       const name2 = rng.pick(names.filter((n) => n !== name));
       const noun = nouns[i];
-      const sentence = W.fill(W.plateOrShelf(list[fk], theme, loc), { name, name2, n1, n2, n3: '', noun: noun.text, gender: noun.gender }, loc);
+      const sentence = W.fill(W.plateOrShelf(list[fk], theme, loc, noun.noun), { name, name2, n1, n2, n3: '', noun: noun.text, gender: noun.gender }, loc);
       return { op, n1, n2, answer, noun: noun.noun, vocabKey: noun.vocabKey, frame: op + fk, sentence };
     });
     const eq = (p) => (p.op === 'mul' ? `${p.n1} ${mulGlyph(loc)} ${p.n2} = ${p.answer}` : `${p.n1} ${divGlyph(loc)} ${p.n2} = ${p.answer}`);

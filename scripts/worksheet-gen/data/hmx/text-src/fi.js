@@ -6,7 +6,7 @@
 'use strict';
 const NOUNS = {
   'lamb': 'karitsa|karitsan|karitsaa', 'haystack': 'heinäkasa|heinäkasan|heinäkasaa', 'pig': 'possu|possun|possua', 'mud puddle': 'mutalätäkkö|mutalätäkön|mutalätäkköä',
-  'ox': 'härkä|härän|härkää', 'apple basket': 'omenakori|omenakorin|omenakoria', 'snail': 'etana|etanan|etanaa', 'strawberry': 'mansikka|mansikan|mansikkaa',
+  'ox': 'härkä|härän|härkää', 'apple basket': 'omenakori|omenakorin|omenakoria', 'snail': 'kotilo|kotilon|kotiloa', 'strawberry': 'mansikka|mansikan|mansikkaa',
   'boy on the bike': 'pyöräilevä poika|pyöräilevän pojan|pyöräilevää poikaa', 'slide': 'liukumäki|liukumäen|liukumäkeä', 'duck': 'ankka|ankan|ankkaa', 'bread': 'leipä|leivän|leipää',
   'squirrel': 'orava|oravan|oravaa', 'pine cone': 'käpy|kävyn|käpyä', 'mouse': 'hiiri|hiiren|hiirtä', 'pumpkin': 'kurpitsa|kurpitsan|kurpitsaa',
   'sloth': 'laiskiainen|laiskiaisen|laiskiaista', 'tree': 'puu|puun|puuta', 'zebra': 'seepra|seepran|seepraa', 'elephant': 'norsu|norsun|norsua',

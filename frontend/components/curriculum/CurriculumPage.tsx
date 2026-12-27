@@ -25,8 +25,8 @@ const anchor = groupAnchor;
  *  lessons by unit (a framework without public codes; the wording of its objectives is never shown) */
 function PartItem({ it, locale, ui, s, gradeLabel, byGrade }: { byGrade?: boolean; it: CurriculumItem; locale: string; ui: CurriculumUi; s: (key: string) => string; gradeLabel: (g: string) => string }) {
   const links = (u: NonNullable<CurriculumItem['units']>[number]) => (
-    <ul className="cu-links" aria-label={ui.lessonsLabel}>
-      {u.lessons.map((l) => <li key={l.n}><a href={`/${locale}/units/${u.unit}#lesson-${l.n}`}>{fill(ui.lessonLink, { n: l.n, title: l.title })}</a></li>)}
+    <ul className="cu-links" aria-label={s('lessonsLabel')}>
+      {u.lessons.map((l) => <li key={l.n}><a href={`/${locale}/units/${u.unit}#lesson-${l.n}`}>{fill(s('lessonLink'), { n: l.n, title: l.title })}</a></li>)}
     </ul>
   );
   // a page of several school years: a heading per year, and the lessons of a unit open under its own line
@@ -52,7 +52,7 @@ function PartItem({ it, locale, ui, s, gradeLabel, byGrade }: { byGrade?: boolea
         ))}
         {byGrade ? null : (it.units || []).map((u) => (
           <div key={u.unit} className="cu-unit-block">
-            <p className="cu-unit-title"><a href={`/${locale}/units/${u.unit}`}>{fill(ui.unitLine, { unit: u.unitTitle, grade: gradeLabel(u.unitGrade) })}</a></p>
+            <p className="cu-unit-title"><a href={`/${locale}/units/${u.unit}`}>{fill(s('unitLine'), { unit: u.unitTitle, grade: gradeLabel(u.unitGrade) })}</a></p>
             {links(u)}
           </div>
         ))}
@@ -141,7 +141,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
           {/* the coverage document for a principal is this page, printed (curriculum.css, @media print) */}
           <div className="cu-print">
             <PrintButton label={ui.printButton} />
-            <p className="cu-print-note">{ui.printNote}</p>
+            <p className="cu-print-note">{s('printNote')}</p>
           </div>
           <p className="cu-print-only">{fill(ui.printSource, { url: url.replace(/^https?:\/\//, '') })}</p>
         </header>

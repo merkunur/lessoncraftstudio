@@ -23,7 +23,13 @@ let INK = null;
 // (round 10, lib/colour-art.js: a redrawn drawing is placed by the ink box measured on its overlay render, and in Node the
 //  page embeds the overlay render — in a maker the drawing's own overlay path, 2026-12-23: the ink box is the new drawing's)
 const CA = () => require('./colour-art.js');
+// (2026-12-27, fi-defects) street furniture and cars that look different in the country of the page (letter box, ambulance): the picture of LOC_PICTURES
+// stands in the scene too, placed by its own ink box; the scene keeps the library name (stamp, texts, layout). Only the languages with a row for the picture.
+const SCENE_LOCAL = new Set(['around the house/mailbox', 'post office/mailbox', 'vehicles/ambulance']);
+const localOf = (src) => { if (platform.kind !== 'node' || !SCENE_LOCAL.has(src)) return null; const [theme, noun] = src.split('/'); return CA().localPicture(theme, noun); };
 const overlayOf = (src, full) => {
+  const lp = localOf(src);
+  if (lp) return CA().overlayFile(lp.theme, lp.noun, full);
   const [theme, noun] = src.split('/');
   const e = CA().entry(theme, noun);
   if (platform.kind !== 'node') return e && e.kind === 'redraw' ? require('../image-cache/resolve.js').overlayPath(theme, noun, e.file) : null;
@@ -32,7 +38,7 @@ const overlayOf = (src, full) => {
 function ink(src) {
   if (!INK) INK = platform.readJson(path.join(__dirname, '..', 'data', 'hm', 'ink-boxes.json'));
   const [theme, noun] = src.split('/');
-  const d = CA().entry(theme, noun) && CA().entry(theme, noun).kind === 'redraw' ? CA().derived(theme, noun) : null;
+  const d = localOf(src) || (CA().entry(theme, noun) && CA().entry(theme, noun).kind === 'redraw') ? CA().derived(theme, noun) : null;
   const b = (d && d.ink) || INK[src];
   if (!b) throw new Error('hm-scene: no ink box for "' + src + '" (run tools/hm-ink-boxes.js; is it a colour drawing?)');
   return b;

@@ -119,7 +119,7 @@
             "noun": "lighthouse"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -130,7 +130,7 @@
             "noun": "pie"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -155,7 +155,7 @@
             "noun": "fork"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -166,7 +166,7 @@
             "noun": "seashell"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -228,7 +228,7 @@
             "noun": "guitar"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -239,7 +239,7 @@
             "noun": "hammer"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -250,7 +250,7 @@
             "noun": "heron"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -261,7 +261,7 @@
             "noun": "sausage"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -272,7 +272,7 @@
             "noun": "stool"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -296,7 +296,7 @@
             "noun": "potato"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -307,7 +307,7 @@
             "noun": "turkey"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -318,7 +318,7 @@
             "noun": "window"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -413,7 +413,7 @@
             "noun": "carrot"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -424,7 +424,7 @@
             "noun": "slug"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -446,7 +446,7 @@
             "noun": "angel"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -457,7 +457,7 @@
             "noun": "camel"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -468,7 +468,7 @@
             "noun": "pretzel"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -479,7 +479,7 @@
             "noun": "waffle"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -503,7 +503,7 @@
             "noun": "hamster"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -514,7 +514,7 @@
             "noun": "nut"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -525,7 +525,7 @@
             "noun": "paper"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -536,7 +536,7 @@
             "noun": "tiger"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -558,7 +558,7 @@
             "noun": "accordion"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -569,7 +569,7 @@
             "noun": "binoculars"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -580,7 +580,7 @@
             "noun": "hoodie"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -591,7 +591,7 @@
             "noun": "jumpsuit"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -602,7 +602,7 @@
             "noun": "lollipop"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -651,7 +651,7 @@
             "noun": "bacon"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -662,7 +662,7 @@
             "noun": "melon"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -687,7 +687,7 @@
             "noun": "bat"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -698,7 +698,7 @@
             "noun": "frog"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -709,7 +709,7 @@
             "noun": "vase"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -720,7 +720,7 @@
             "noun": "wallet"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -778,7 +778,7 @@
             "noun": "banana"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -789,7 +789,7 @@
             "noun": "toucan"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -800,7 +800,7 @@
             "noun": "tulip"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -822,7 +822,7 @@
             "noun": "beaver"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -833,7 +833,7 @@
             "noun": "rake"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -844,7 +844,7 @@
             "noun": "squirrel"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -866,7 +866,7 @@
             "noun": "candle"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -877,7 +877,7 @@
             "noun": "colander"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -888,7 +888,7 @@
             "noun": "whisk"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -910,7 +910,7 @@
             "noun": "dolphin"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -921,7 +921,7 @@
             "noun": "penguin"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -945,7 +945,7 @@
             "noun": "package"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -956,7 +956,7 @@
             "noun": "rocket"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -967,7 +967,7 @@
             "noun": "trumpet"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -1030,7 +1030,7 @@
             "noun": "dress"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -1041,7 +1041,7 @@
             "noun": "gecko"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -1125,7 +1125,7 @@
             "noun": "sheep"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -1136,7 +1136,7 @@
             "noun": "tooth"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],
@@ -1220,7 +1220,7 @@
             "noun": "butterfly"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         },
         {
@@ -1231,7 +1231,7 @@
             "noun": "horse"
           },
           "sameSpelling": true,
-          "productive": true,
+          "productive": false,
           "picOpened": true
         }
       ],

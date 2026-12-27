@@ -100,7 +100,7 @@
     },
     "top-view": {
       "title": "Ylhäältä katsottuna: sivulta ja ylhäältä",
-      "instruction": "Jokainen asia on piirretty sivulta, joten yhdistä se viivalla samaan asiaan ylhäältä katsottuna."
+      "instruction": "Miltä sama asia näyttää ylhäältä katsottuna? Yhdistä viivalla."
     },
     "compass-rose": {
       "title": "Ilmansuunnat: pohjoinen, itä, etelä ja länsi",

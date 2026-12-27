@@ -55,7 +55,7 @@ function roolit({ level, v }, rng) {
     h += X.sec('Mikä rooli sinulla oli? Miten se sujui?', () => X.row(X.lines(1, { w: H2, h: 52 }) + X.cream(X.row([0, 1, 2].map((m) => face(m, 40)).join(''), 22), H2, 52, 'justify-content:center;'), 10));
   } else if (level === 2) {
     h += X.sec('Lukekaa roolikortit. Jakakaa roolit ryhmässä.', kortit);
-    h += X.sec('Kuka auttaa? Ympyröi rooli.', () => rivit(step(B.TILANNE, v, 4, 2, 't'), 'tilanne'), { gap: 5 });
+    h += X.sec('Kuka auttaa? Ympyröi rooli.', () => rivit(X.rot(nimi, v - 1).map((r, i) => X.nth(X.deal(B.TILANNE.filter((x) => x[1] === r), 99, 1, 't'), v + (i > 1 ? 1 : 0))), 'tilanne'), { gap: 5 });
     h += X.sec(`${X.nth(B.RYHMATYO, v)} Kirjoita, mitä sanoit roolissasi.`, () => X.lines(3, { h: 52 }));
   } else {
     const it = [0, 1, 2, 3].map((i) => [R[i][2][(v + i) % 4], R[i][0]]);

@@ -502,7 +502,7 @@
     },
     {
       "pair": "fast-slow",
-      "text": "Etana ei ole nopea. Se on ___.",
+      "text": "Kotilo ei ole nopea. Se on ___.",
       "answer": "hidas",
       "pic": {
         "theme": "forest creatures",

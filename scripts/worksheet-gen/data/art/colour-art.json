@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 1180,
+ "count": 1183,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -49033,6 +49033,126 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "sachunterricht/postilaatikko": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "postilaatikko@3x.webp",
+   "page": true,
+   "svgSha1": "ba4c897db9f70146642825c8d6f064a7974150f0",
+   "render": {
+    "512": "d03de3b18c55edaf9498f75077d6985a987c00dd",
+    "3x": "26f86c2428edec2805d882f9b3adf35b021725a2"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7428385416666666,
+     0.12825520833333334,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "03ffc00ffff01ffff81ffff81ffff81ffff80ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff000180000180000180000180000180000180000180003ffc001ff80",
+     "i": "3ffffc7ffffeffffffffffffffffffffffff7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe3ffffc003c00003c00003c00003c00003c00003c00003c000ffff01ffff8"
+    },
+    "ink": {
+     "l": 0.128,
+     "t": 0.027,
+     "w": 0.743,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-27"
+  },
+  "sachunterricht/pistorasia": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pistorasia@3x.webp",
+   "page": true,
+   "svgSha1": "45640d87316b7ca69e792179065dd2abc6e8e18c",
+   "render": {
+    "512": "010dee2b4cf019bc11f8657b8aed88e88a989aed",
+    "3x": "61af148ce6fa16103ed7082030bf0ef4756300c5"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "1ffff87ffffefffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fffff7ffffe1ffffc",
+     "i": "7ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.028,
+     "w": 0.951,
+     "h": 0.951,
+     "foot": 0.507
+    }
+   },
+   "review": {},
+   "since": "2026-12-27"
+  },
+  "sachunterricht/taksi": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "taksi@3x.webp",
+   "page": true,
+   "svgSha1": "96ed28f0110dd9897519609a6b76365de1db6984",
+   "render": {
+    "512": "42532cbc7acf794aff287d6a5108db00b289825d",
+    "3x": "ae23558c4fae4552a4d58f2a9af9630551763572"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.646484375,
+     0.18033854166666666
+    ],
+    "masks": {
+     "a": "00000000000000000000000000ff0000ff8000ff8000ff0003ff8007ffc00fffc01fffe07ffffc7ffffeffffffffffffffffff3f00f81ffff87ffffe000000000000000000000000",
+     "i": "01ff8001ff8001ff8001ff8000ff8001fe0003ff8007ffc00fffc00fffe01fffe01ffff07ffffcffffffffffffffffffffffffffffffffffffffffff3f00fc3e00fcffffffffffff"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.18,
+     "w": 0.952,
+     "h": 0.646,
+     "foot": 0.498
+    }
+   },
+   "review": {},
+   "since": "2026-12-27"
   }
  }
 }

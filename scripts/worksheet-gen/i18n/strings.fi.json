@@ -2066,7 +2066,7 @@
   },
   "K-331": {
     "title": "Miltä sinusta tuntuisi? Ympyröi ilme",
-    "instruction": "Katso kuvaa ja mieti, miltä sinusta tuntuisi. Ympyröi ilme, joka sopii siihen."
+    "instruction": "Katso kuvaa. Miltä monesta lapsesta tuntuisi? Ympyröi ilme. Sinusta voi tuntua toiseltakin."
   },
   "K-332": {
     "title": "Piirrä tunneilme",
@@ -2683,8 +2683,8 @@
     "instruction": "Sano jokaisen kuvan nimi. Ympyröi pitkä vokaali, jonka kuulet."
   },
   "G2-358": {
-    "title": "Synonyymit: rengasta sana, joka tarkoittaa samaa",
-    "instruction": "Lue jokaisen kortin iso sana ja rengasta sen alta sana, joka tarkoittaa samaa."
+    "title": "Synonyymit: ympyröi sana, joka tarkoittaa samaa",
+    "instruction": "Lue jokaisen kortin iso sana ja ympyröi sen alta sana, joka tarkoittaa samaa."
   },
   "G2-359": {
     "title": "Kantasana: lajittele sanat kantasanan mukaan",
@@ -2813,7 +2813,8 @@
   },
   "K-377": {
     "title": "Ylhäältä katsottuna: sivulta ja ylhäältä",
-    "instruction": "Jokainen asia on piirretty sivulta, joten yhdistä se viivalla samaan asiaan ylhäältä katsottuna."
+    "printTitle": "Sivulta ja ylhäältä",
+    "instruction": "Miltä sama asia näyttää ylhäältä katsottuna? Yhdistä viivalla."
   },
   "G2-369": {
     "title": "Ilmansuunnat: pohjoinen, itä, etelä ja länsi",
@@ -2872,8 +2873,8 @@
     "instruction": "Lue kymmenen sanaa ja kirjoita jokainen sana joko mennä-kenttään tai katsoa-kenttään sen mukaan, mihin se kuuluu."
   },
   "G1-397": {
-    "title": "Kantasana kuvasta: rengasta oikea sana",
-    "instruction": "Sano, mitä kuva esittää, ja rengasta sen yläpuolelta se ainoa sana, joka on tehty kuvan sanasta."
+    "title": "Kantasana kuvasta: ympyröi oikea sana",
+    "instruction": "Sano, mitä kuva esittää, ja ympyröi sen yläpuolelta se ainoa sana, joka on tehty kuvan sanasta."
   },
   "G2-375": {
     "title": "Etsi kantasana",
@@ -3286,8 +3287,8 @@
     "printTitle": "Ukkonen teltan yllä"
   },
   "K-424": {
-    "title": "Spiraalit ja silmukat: jäljennä etana, tikkari ja rusetti",
-    "instruction": "Jäljennä spiraalit ja silmukat: etana, tikkari, rusetti, rinkeli ja tuulimylly.",
+    "title": "Spiraalit ja silmukat: jäljennä kotilo, tikkari ja rusetti",
+    "instruction": "Jäljennä spiraalit ja silmukat: kotilo, tikkari, rusetti, rinkeli ja tuulimylly.",
     "printTitle": "Spiraaligalleria"
   },
   "K-425": {
@@ -5912,9 +5913,9 @@
     "printTitle": "Pidin tästä kirjasta, koska …"
   },
   "G1-969": {
-    "title": "Miltä minusta tuntuu tänään ja miksi?",
+    "title": "Miltä minusta tuntuu tänään? Tunteille sanat",
     "instruction": "Mikä tunne sopii tilanteeseen?",
-    "printTitle": "Miltä minusta tuntuu tänään ja miksi?"
+    "printTitle": "Miltä minusta tuntuu tänään?"
   },
   "G1-884": {
     "title": "Ennen kuin luen: mitä tarinassa tapahtuu?",

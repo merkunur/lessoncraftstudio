@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 1159,
+ "count": 1162,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -7805,6 +7805,27 @@
    "vocabKey": "snake",
    "row": "#324 drawings-needed-10b.json, #324 new-drawings-10b.json",
    "accepted": "2026-12-06"
+  },
+  "sachunterricht/postilaatikko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
+  "sachunterricht/pistorasia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
+  "sachunterricht/taksi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
   }
  }
 }

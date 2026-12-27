@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 1159,
+ "count": 1162,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -1161,7 +1161,10 @@
   "zoo animals/moose": "31375a09e4d9e0199b72e99f5fd4a67379b42891",
   "zoo animals/otter": "de454597fed5c66dce2d7e4eadd15f9dce4320c7",
   "zoo animals/reindeer": "83425ed05a9c0b9adfbafcab74fdafa61893a7e7",
-  "zoo animals/snake": "bce793d05114f252276eec1cd96319801ac1a9b7"
+  "zoo animals/snake": "bce793d05114f252276eec1cd96319801ac1a9b7",
+  "sachunterricht/postilaatikko": "ba4c897db9f70146642825c8d6f064a7974150f0",
+  "sachunterricht/pistorasia": "45640d87316b7ca69e792179065dd2abc6e8e18c",
+  "sachunterricht/taksi": "96ed28f0110dd9897519609a6b76365de1db6984"
  },
  "meta": {
   "4th of July/balloon": {
@@ -8966,6 +8969,27 @@
    "vocabKey": "snake",
    "row": "#324 drawings-needed-10b.json, #324 new-drawings-10b.json",
    "accepted": "2026-12-06"
+  },
+  "sachunterricht/postilaatikko": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
+  "sachunterricht/pistorasia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
+  },
+  "sachunterricht/taksi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "fi-defects: Finnish letter box, wall socket, taxi",
+   "accepted": "2026-12-27"
   }
  }
 }

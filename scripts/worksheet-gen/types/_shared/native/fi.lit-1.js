@@ -43,7 +43,7 @@ const SKILL = {
   'G1-738': ["Oppilas kuuntelee ohjeen loppuun, painaa mieleensä sen vaiheet ja tekee ne oikeassa järjestyksessä ilman, että ohje toistetaan.", "Kuunnella ohje loppuun ja tehdä vaiheet järjestyksessä."],
   'G1-795': ["Oppilas huomaa, milloin hän ei ymmärtänyt, ja kysyy ystävällisesti juuri sitä asiaa, joka jäi epäselväksi: kuka, mitä, missä tai mikä sana.", "Huomata, mitä en ymmärtänyt, ja kysyä sitä tarkasti."],
   'G2-668': ["Oppilas kertoo, mitä mieltä hän on kirjasta, ja perustelee mielipiteensä kirjan tapahtumalla, henkilöllä tai kuvalla ja koska-sanalla.", "Kertoa mielipide kirjasta ja perustella se koska-sanalla."],
-  'G1-969': ["Oppilas nimeää tunteita, kertoo, miltä hänestä tuntuu ja miksi, ja miettii, mikä auttaa häntä tai kaveria, kun olo on hankala.", "Nimetä oma tunne ja kertoa, mistä se johtuu."],
+  'G1-969': ["Oppilas nimeää tunteita, saa sanoja omille tunteilleen ja miettii, mikä häntä auttaa, kun olo on hankala.", "Tunnistaa tunne tilanteesta ja nimetä oma tunne."],
   'G1-884': ["Oppilas päättelee kannesta, nimestä ja alusta, mitä tarinassa voi tapahtua, ja tarkistaa kuunnellessaan, miten arvaus piti paikkansa.", "Arvata kannen ja alun avulla, mitä tarinassa tapahtuu."],
   'G1-733': ["Oppilas puhuu kirjasta parin kanssa ennen lukemista, sen aikana ja sen jälkeen: arvaa, kysyy, kertoo ja yhdistää omiin kokemuksiinsa.", "Puhua kirjasta ennen lukemista, aikana ja jälkeen."],
   'G1-734': ["Oppilas kuuntelee lyhyen tarinan ja löytää siitä henkilön, paikan ja tärkeimmän tapahtuman ja kertoo, miten hän sen tietää.", "Löytää tarinasta henkilö, paikka ja tärkein tapahtuma."],

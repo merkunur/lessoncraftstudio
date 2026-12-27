@@ -8790,21 +8790,21 @@
       "reviewed": true
     },
     "snail": {
-      "unique": "etana",
-      "all": "kaikki etanat",
-      "allDef": "kaikki etanat",
-      "pl": "etanat",
+      "unique": "kotilo",
+      "all": "kaikki kotilot",
+      "allDef": "kaikki kotilot",
+      "pl": "kotilot",
       "ord": {
-        "2": "toinen etana",
-        "3": "kolmas etana",
-        "4": "neljäs etana",
-        "5": "viides etana"
+        "2": "toinen kotilo",
+        "3": "kolmas kotilo",
+        "4": "neljäs kotilo",
+        "5": "viides kotilo"
       },
       "dat": null,
       "def": null,
       "defPl": null,
-      "part": "etanaa",
-      "gen": "etanan",
+      "part": "kotiloa",
+      "gen": "kotilon",
       "a2": null,
       "reviewed": true
     },
@@ -9474,21 +9474,21 @@
       "reviewed": true
     },
     "tiara": {
-      "unique": "tiara",
-      "all": "kaikki tiarat",
-      "allDef": "kaikki tiarat",
-      "pl": "tiarat",
+      "unique": "tiaara",
+      "all": "kaikki tiaarat",
+      "allDef": "kaikki tiaarat",
+      "pl": "tiaarat",
       "ord": {
-        "2": "toinen tiara",
-        "3": "kolmas tiara",
-        "4": "neljäs tiara",
-        "5": "viides tiara"
+        "2": "toinen tiaara",
+        "3": "kolmas tiaara",
+        "4": "neljäs tiaara",
+        "5": "viides tiaara"
       },
       "dat": null,
       "def": null,
       "defPl": null,
-      "part": "tiaraa",
-      "gen": "tiaran",
+      "part": "tiaaraa",
+      "gen": "tiaaran",
       "a2": null,
       "reviewed": true
     },

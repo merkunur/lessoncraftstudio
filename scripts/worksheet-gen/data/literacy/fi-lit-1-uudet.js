@@ -48,7 +48,7 @@ module.exports = {
     { v: 'kynä', r: 'Kun kirjoitat, se lyhenee. Siinä on terä.', k: 'Mitä enemmän minulla kirjoitat, sitä lyhyemmäksi tulen. Teroitin on minulle tuttu.', w: ['kirja', 'sakset', 'avain'] },
     { v: 'kala', r: 'Sen koti on vesi. Se ui ilman jalkoja.', k: 'Asun järvessä. Minulla on evät mutta ei jalkoja, ja nukun silmät auki.', w: ['ankka', 'sammakko', 'vene'] },
     { v: 'lamppu', r: 'Se tuo valon taloon, kun on yö.', k: 'Kun huone on pimeä, paina nappia. Silloin minä herään ja valaisen.', w: ['kello', 'peili', 'tuoli'] },
-    { v: 'etana', r: 'Se on hidas. Sen koti kulkee mukana.', k: 'Kannan taloani selässä. Olen hidas, ja jälkeni kiiltää.', w: ['siili', 'orava', 'hevonen'] },
+    { v: 'etana', r: 'Se on hidas. Sen jälki on limainen.', k: 'Minulla ei ole yhtään jalkaa. Olen hidas, ja jälkeni kiiltää.', w: ['siili', 'orava', 'hevonen'] },
     { v: 'lentokone', r: 'Siinä on siivet. Se ei ole lintu.', k: 'Minulla on siivet mutta ei höyheniä. Vien sinut kauas pilvien yli.', w: ['lintu', 'laiva', 'auto'] },
     { v: 'sakset', r: 'Kaksi terää! Ota ne ja jaa paperi osiin.', k: 'Minulla on kaksi terää ja kaksi reikää sormille. Paperi on minulle helppo.', w: ['kynä', 'avain', 'lusikka'] },
     { v: 'tuoli', r: 'Siinä on neljä jalkaa. Istu siihen!', k: 'Minulla on neljä jalkaa ja selkä, mutta en kävele. Tule istumaan!', w: ['koira', 'kello', 'silta'] },
@@ -88,7 +88,7 @@ module.exports = {
   /** G1-969: [picture, name of the feeling, what the child says, what the teacher reads: how it looks, what happened] */
   TUNNE: [
     ['emotions/happy', 'iloinen', 'Olen iloinen.', 'Omar hymyilee ja hyppii. Hän huutaa: Jee, tämä on kivaa!', 'Omar sai kortin ystävältä. Nyt hän hyppii ympäri huonetta.'], ['emotions/sad', 'surullinen', 'Olen surullinen.', 'Lumin silmistä valuu kyyneliä. Hän sanoo hiljaa: Minulla on ikävä.', 'Lumin kissa on karannut. Hän istuu hiljaa ja niiskuttaa.'],
-    ['emotions/angry', 'vihainen', 'Olen vihainen.', 'Leo polkee jalkaa ja huutaa: Se ei ollut reilua!', 'Joku kaatoi Leon tornin tahallaan. Leo puristaa kätensä nyrkkiin.'], ['emotions/scared', 'peloissaan', 'Minua pelottaa.', 'Aada vapisee ja menee isän taakse. Hän kuiskaa: Älä päästä sitä tänne.', 'Ulkona jyrisee ukkonen. Aada menee peiton alle ja vapisee.'],
+    ['emotions/angry', 'vihainen', 'Olen vihainen.', 'Leo polkee jalkaa ja huutaa: Se ei ollut reilua!', 'Joku kaatoi Leon tornin tahallaan. Leo puristaa kätensä nyrkkiin.'], ['emotions/scared', 'peloissaan', 'Minua pelottaa.', 'Aada vapisee ja menee aikuisen taakse. Hän kuiskaa: Älä päästä sitä tänne.', 'Ulkona jyrisee ukkonen. Aada menee peiton alle ja vapisee.'],
     ['emotions/tired', 'väsynyt', 'Minua väsyttää.', 'Eetun silmät painuvat kiinni. Hän haukottelee: Haluan sänkyyn.', 'Eetu valvoi eilen myöhään. Nyt pää painuu pöytää vasten.'], ['emotions/surprised', 'yllättynyt', 'Olen yllättynyt.', 'Venlan suu aukeaa ja kulmat nousevat. Hän sanoo: Oho, tuota en arvannut!', 'Venla avaa oven, ja kaikki huutavat: Yllätys! Venla jää seisomaan suu auki.'],
   ],
   TUNNEPARI: [['Minua jännittää.', 'Vatsassa kipristelee, kun pian on oma vuoro.', 'jännittää'], ['Minua harmittaa.', 'Torni kaatui juuri, kun se oli melkein valmis.', 'harmittaa'], ['Olen ylpeä.', 'Osasin sen itse. Katso!', 'ylpeä'], ['Minulla on ikävä.', 'Paras ystävä muutti toiseen kaupunkiin.', 'ikävä'], ['Olen kiitollinen.', 'Kaveri auttoi, kun en osannut.', 'kiitollinen']],

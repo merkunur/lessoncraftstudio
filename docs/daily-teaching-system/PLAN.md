@@ -20,7 +20,7 @@ this section defines HOW the remaining languages are built.** Where a line below
 
 Operator 2026-12-27, after a discussion of how to use the last ten half-price hours: Danish first, then Italian, Spanish and Portuguese side by side. **Timetable, work packages,
 ready list and brakes: `HOLIDAY-RUN.md`. Read it first.** It replaces the operator's word of 24 December (*"No, we will continue one language at a session"*) for this run only.
-Afterwards: one language at a time, at most 2 agents.
+Afterwards: one language at a time, at most 2 agents, **under the same goal, which is reached only when all four are complete.**
 
 1. **Until Sunday 3 January 15:00:** up to 3 Opus agents, Danish complete (300 readers from the first hour), and the ready list of it, es, pt. One rehearsal with about 20.
 2. **Sunday 15:00 to Monday 01:00:** 20 to 24 agents that write and review from ready packages, **at most 6 jobs with a browser** (measured 2026-12-22 and 24).

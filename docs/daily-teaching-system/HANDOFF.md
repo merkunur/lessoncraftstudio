@@ -6,7 +6,7 @@
 
 0. **NEXT: THE HOLIDAY RUN, `HOLIDAY-RUN.md` (read it first).** Until Sunday 3 January 15:00: DANISH complete, its 300 readers first, and Italian, Spanish, Portuguese prepared,
    up to 3 Opus agents, one rehearsal with about 20. Sunday 15:00 to Monday 01:00: it, es, pt written side by side by 20 to 24 agents. Then at most 2 agents; what is not
-   complete is finished one language at a time (it, es-MX, pt-BR). After pt-BR the second and last maker release.
+   complete is finished one language at a time (it, es-MX, pt-BR) **under the same goal: it is reached only when all four are complete in status.js.** After pt-BR the second and last maker release.
    `node scripts/daily/status.js` names every open row, `usage-pace.js` the limit that is left; the measurement wins over any prose.
 1. **Read** PLAN.md §0, the Danish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.
 2. **Quality and completeness before cost.** Finish a milestone (reviewed, deployed, checked live, one LOG entry, this section current), then go
@@ -47,19 +47,19 @@
 ## The prompt for the next session
 
 ```
-/goal HOLIDAY RUN of the "indispensable daily teaching system": complete DANISH, prepare ITALIAN, SPANISH (Mexico) and PORTUGUESE (Brazil), then write these three side by side in the ten half-price hours. Quality first, always.
+/goal Complete the WHOLE "indispensable daily teaching system" transformation for FOUR languages: DANISH, ITALIAN, SPANISH (Mexico) and PORTUGUESE (Brazil), each with its 300 READERS. The goal is reached ONLY when scripts/daily/status.js shows all four as complete, every row done, live and verified. It is NOT reached when Danish is complete, when the ten hours on Sunday are over, when a usage limit is reached, or when open work is listed in HANDOFF: then go on with the next stage. Quality first, always.
 
 1. Start: read docs/daily-teaching-system/HOLIDAY-RUN.md (timetable, work packages, brakes), PLAN.md §0, HANDOFF.md START HERE and the last LOG.md entry. Run status.js and usage-pace.js in scripts/daily. The measurement wins. All times are Swedish; check the clock and the usage often.
-2. Until Sunday 3 January 15:00, up to 3 Opus agents: complete DANISH, every STATUS row done, live and verified, THE 300 DANISH READERS FIRST. Beside it prepare the other three languages until every line of the ready list in HOLIDAY-RUN.md is done, with one small subject each tried all the way to live. Their readers stand first in their packages too.
+2. STAGE 1, until Sunday 3 January 15:00, up to 3 Opus agents: complete DANISH, THE 300 DANISH READERS FIRST. Beside it prepare the other three languages until every line of the ready list in HOLIDAY-RUN.md is done, with one small subject each tried all the way to live. If all this is done before Sunday, start writing Italian, its readers first.
 3. On Wednesday or Thursday: a rehearsal of one to two hours with about 20 agents on real Danish writing. Measure speed, waiting and faults, and set Sunday's number of agents by it.
 4. Use this week's limit completely by Sunday 15:00, but not much before: about 5 % left on Saturday evening. I will tell you when 50 % and 10 % are left.
-5. Sunday 15:00 to Monday 01:00: 20 to 24 agents that write and review Italian, Spanish and Portuguese from ready packages, at most 6 jobs with a browser. No agent without its own package. Aim at about 85 % of the new weekly limit; then start nothing new. If faults rise, repair the brief before adding agents.
-6. From Monday 01:00 at most 2 agents: build, check and publish what was written, with the last 15 %.
+5. STAGE 2, Sunday 15:00 to Monday 01:00: 20 to 24 agents write and review Italian, Spanish and Portuguese side by side from ready packages, readers first, at most 6 jobs with a browser. No agent without its own package. Aim at about 85 % of the new weekly limit; then start nothing new. If faults rise, repair the brief before adding agents.
+6. STAGE 3, from Monday 01:00, at most 2 agents: first build, check and publish everything written on Sunday; then set the rules back as HOLIDAY-RUN.md lists and finish Italian, Spanish and Portuguese one after the other, until all four are complete. If the weekly limit runs out, go on after the next reset.
 7. Every language is written for its own country and the curriculum in force there, never translated. Native-speaker check and pedagogical check before every publish, one right answer, no answer tells, the picture shows what the word says, every gate run, sample pages read by you, text measured inside its box. One review and one fix round per batch.
 8. No waste and no double work: reuse the finished languages, one owner per file, shared files only through shared-put.js, numbers from RESERVED.md.
 9. All rules of CLAUDE.md, MEMORY.md and PLAN §0 apply, Google visibility included; HOLIDAY-RUN.md names the only exceptions. Decide technical things yourself and report in plain words; ask me only what the rules reserve for me, and go on meanwhile.
 10. After every round: LOG, HANDOFF, STATUS, DEFECT-QUEUE and memory updated, committed, pushed, deployed, checked live, leftovers deleted. If usage stops, continue where HANDOFF stands.
-11. The goal is reached when Danish is complete and everything written in the ten hours is reviewed, built and live, or named in HANDOFF with its exact state. Then set the rules back as HOLIDAY-RUN.md lists, tell me plainly what is done and what is left, and write me the prompt for the next language.
+11. After each stage and each finished language tell me plainly what is done and what is left, and go on without waiting. When all four are complete, give me the final report and the prompt for what comes next in the plan.
 ```
 
 ## Not without the owner

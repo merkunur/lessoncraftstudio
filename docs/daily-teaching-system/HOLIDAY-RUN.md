@@ -6,6 +6,9 @@ and another rule about languages or agent numbers differ, this page wins until t
 **Why.** Usage counts half until 4 January 01:00. The weekly limit is renewed on Sunday 3 January at 15:00. Whatever is written in those ten hours costs half.
 What is not used of the new week is not lost (it lasts until 10 January 15:00, at the full rate). **So quality is never traded for usage.**
 
+**The goal is all four languages complete** (operator 2026-12-28: a goal that ends with Danish, or with the ten hours, leaves the rest without a goal). `status.js` decides. Danish
+complete, Monday 01:00, a used-up limit or a list of open work are stages, never the end. Whoever finishes a stage reports it and starts the next one.
+
 ## Timetable
 
 | When | Work | Opus agents | Weekly limit left |
@@ -14,11 +17,12 @@ What is not used of the new week is not lost (it lasts until 10 January 15:00, a
 | 1 to 2 hours on Wed 30 or Thu 31 Dec | rehearsal: about 20 agents on real Danish writing and reviewing | about 20 | inside the line above |
 | Sun 3 Jan until 15:00 | last checks of the packages, Danish; this week's limit is used up, what is left at 15:00 is lost | up to 3 | 5 → 0 |
 | Sun 15:00 to Mon 01:00 | writing and reviewing it, es, pt | 20 to 24, set by the rehearsal | 100 → about 15 |
-| from Mon 01:00 | page pictures, builds, checks, publishing | at most 2 | the last 15 % |
+| from Mon 01:00 | page pictures, builds, checks, publishing of everything written; then it, es, pt finished one after the other until all four are complete | at most 2 | the last 15 %, then the next weeks |
 
 - `node scripts/daily/usage-pace.js` says what is left and whether that fits the timetable. Its best source is Claude Code's own number (status line,
   `scripts/daily/statusline-usage.js`); the operator also says when 50 % and 10 % are left (`--left=50`). Look every two hours, on Sunday evening every half hour.
 - If the limit runs out more than 24 hours before 15:00 on Sunday, the session does NOT go on by itself. That is why the 5 % are kept until Sunday morning.
+- **If Danish and the ready list are done early:** write Italian from its packages, readers first; more packages are cut for Sunday.
 - **If Danish is late:** the ready list goes first; the last parts of Danish move into the ten hours as packages like all others.
 
 ## What was measured (27 December, units of session-cost.js, each answer counted once)
@@ -78,11 +82,11 @@ Set Sunday's number of agents by it. If 20 agents bring more faults per package 
 - **Nothing goes live without its native-speaker check, its pedagogical check, its built page looked at, and every gate.** Unfinished writing stays on the PC and is named in HANDOFF with its state.
 - Every agent writes its progress file: when the limit is reached, running agents simply stop.
 
-## At the end (Monday), set back
+## On Monday, when the ten hours are published, set back (the goal goes on)
 
 1. CLAUDE.md: remove the exception in rule #1 and its mention in "One session = one whole language".
 2. PLAN.md §0.0, HANDOFF START HERE item 0, `stage-p/PRIMER-COMMON.md` (title, number of agents): the normal rules (one language at a time, at most 2 agents).
 3. Memory: the first line of MEMORY.md, `feedback_double_usage_parallel_2026_12.md`, and the notes in `feedback_one_session_one_language.md`, `feedback_daily_system_language_order.md`, `feedback_agent_budget.md`.
 4. This page: a line at the top with what was reached, and "history".
 5. The status line may stay. `usage-pace.js` can go.
-6. The languages that are not complete are then finished one after the other: it, es-MX, pt-BR, the unfinished parts first.
+6. The languages that are not complete are then finished one after the other in the same session and under the same goal: it, es-MX, pt-BR, the unfinished parts first. HANDOFF START HERE says so.

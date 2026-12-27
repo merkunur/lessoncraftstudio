@@ -50,6 +50,7 @@ One line per defect: language · page or picture · what is wrong · the correct
 
 ## 8. For the sessions of fi, da, it, es, pt
 - da · G2-332: "vandpyt" has no picture any more, levels 1 and 2 do not build.
+- en de it pt da no · six live pages about articles and colours (one each: K-288-2, K-307-3, K-288-3, K-349-5, K-307-5, K-307-6) carry a picture of several things and no longer build from today's source: last rows of `lcs-stage-d/stage-p/fi/defects/COUNT-RENEW.tsv`.
 - es · palabras-que-riman-k352: description too short.
 - all five · browser titles that lost the capitals of names; the nest with hens, the moose, the peach, the cone, the cube, the jaguar and the farm animals
   in black and white: add the language to the tables in `lib/colour-art.js` and `FARM_LOCALES` in `image-cache/resolve.js`; the turtle under scales (G1-205,

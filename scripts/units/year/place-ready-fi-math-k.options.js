@@ -1,0 +1,125 @@
+'use strict';
+// Matematiikka ja ajattelutaidot, esiopetus (2026-12-27). What the batch decides: words, days, pages, tools. See place-ready-fi-units.js.
+// A tuokio = a common start and a moment in the small group (planDays 2, the same day or two days); a short daily game has planDays 1.
+const E = (...n) => n.map((x) => 'ESI.4.3.4.' + x);
+const U = {
+  'fik-ma-sijainti-ja-koko': { metaTitle: 'Sijainti ja koko: matematiikkaa esiopetukseen', metaDescription: 'Sijainti ja koko esiopetuksessa: päällä, alla, vieressä, vasen ja oikea, iso ja pieni, pitkä ja lyhyt. {L} tuokiota eskariin: leikit ja tulostettavat tehtävät.' },
+  'fik-ma-lukumaarat-0-10': { metaTitle: 'Lukumäärät 0–10: matematiikkaa esiopetukseen', metaDescription: 'Lukumäärät 0–10 esiopetuksessa: laske, vilkaise, liiku ja ota juuri niin monta. {L} tuokiota eskariin: leikkejä, tavaroita ja tulostettavia tehtäviä.' },
+  'fik-ma-enemman-vahemman': { metaTitle: 'Enemmän, vähemmän, yhtä monta: esiopetus', metaDescription: 'Vertaile lukumääriä parittamalla, etsi yhtä monta, lisää yksi ja arvioi ennen laskemista. {L} tuokiota esiopetukseen: leikit ja tulostettavat tehtävät.' },
+  'fik-ma-muodot-ja-rakentelu': { metaTitle: 'Muodot ja rakentelu: matematiikkaa esiopetukseen', metaDescription: 'Tasokuviot ja kappaleet eskarissa: nimeä muodot, etsi niitä ympäristöstä, rakenna, leimaa ja kokoa tangram. {L} tuokiota ja tulostettavat tehtävät.' },
+  'fik-ma-saannot-ja-reitit': { metaTitle: 'Säännönmukaiset jonot ja nuolireitit: esiopetus', metaDescription: 'Jatka jonoa, keksi oma sääntö luonnon aarteilla ja ohjaa kaveri nuolilla perille. {L} tuokiota eskariin: liikettä, leikkiä ja tulostettavat tehtävät.' },
+  'fik-ma-numerot-ja-lukujono': { metaTitle: 'Numerot ja lukujono: matematiikkaa esiopetukseen', metaDescription: 'Numerot ja lukujono eskarissa: numerot ympärillämme, kirjoitussuunta, puuttuva luku, lähtölaskenta ja järjestysluvut. {L} tuokiota ja tulostettavat tehtävät.' },
+  'fik-ma-piiloleikit': { title: 'Piiloleikkejä luvuilla: hajotelmat', metaTitle: 'Lukujen hajotelmat esiopetuksessa: piiloleikkejä', metaDescription: 'Luvun voi jakaa osiin monella tavalla: heitä nappeja, piilota mukin alle ja etsi kymppiparit. {L} leikillistä tuokiota eskariin ja tulostettavat tehtävät.' },
+  'fik-ma-lisaa-ota-pois-jaa': { metaTitle: 'Lisää, ota pois ja jaa tasan: esiopetus', metaDescription: 'Laskutarinoita leikkien ja piirtäen: lisää, ota pois, jaa tasan ja kerro, miten ratkaisit. {L} tuokiota esiopetukseen ja tulostettavat tehtävät.' },
+  'fik-ma-mittaaminen': { metaTitle: 'Mittaaminen esiopetuksessa: keholla ja välineillä', metaDescription: 'Mittaaminen esiopetuksessa: jalanjäljet, palikat, painava ja kevyt, tasapainovaaka ja mihin mahtuu eniten. {L} tutkivaa tuokiota ja tulostettavat tehtävät.' },
+  'fik-ma-paiva-viikko-tieto': { metaTitle: 'Päivä, viikko ja kerätyt tiedot: esiopetus', metaDescription: 'Vuorokaudenajat, viikonpäivät ja kalenteri sekä tukkimiehen viivat ja ensimmäinen kuvadiagrammi. {L} tuokiota eskariin ja tulostettavat tehtävät.' },
+  'fik-ma-luvut-11-20': { metaTitle: 'Luvut 11–20: matematiikkaa esiopetukseen', metaDescription: 'Kymmenen ja vähän lisää: laske ja näytä luvut 11–20, jatka lukujonoa ja yhdistä pisteet. {L} tuokiota eskariin: leikit ja tulostettavat tehtävät.' },
+  'fik-ma-pelit-ja-kauppa': { metaTitle: 'Lautapelit ja kauppaleikki: matikkaa eskariin', metaDescription: 'Luvut käyttöön peleissä ja leikissä: liiku pelilaudalla, heitä noppaa, etsi parit ja maksa kaupassa tasan. {L} tuokiota ja tulostettavat tehtävät.' },
+  'fik-aj-eskarin-pulmat': { metaTitle: 'Pulmatehtäviä eskariin: katso, vertaa ja päättele', metaDescription: 'Eskarin pulmatehtävät: sama ja erilainen, etsi virheet, varjot, muistileikki, labyrintit ja ruudukkopiirros. {L} tuokiota ja tulostettavat tehtävät.' },
+};
+const ONE = { planDays: 1 }, TWO = { planDays: 2 };
+module.exports = {
+  lists: ['fi-math-k', 'fi-thinking'], grade: 'K', UNITS: U,
+  PLANS: [{
+    id: 'plan-k-math', slug: 'vuosisuunnitelma-matematiikka-esiopetus', grade: 'K', subject: 'math',
+    title: 'Matematiikka esiopetuksessa: vuosisuunnitelma {weeks} toimintaviikolle',
+    metaTitle: 'Esiopetuksen vuosisuunnitelma: matematiikka',
+    metaDescription: 'Esiopetuksen vuosisuunnitelma matematiikkaan: {units} jaksoa syksystä kevääseen, noin {weeks} toimintaviikkoa, leikit, tuokiot ja tulostettavat tehtävät.',
+    units: ['fik-ma-sijainti-ja-koko', 'fik-ma-lukumaarat-0-10', 'fik-ma-enemman-vahemman', 'fik-ma-muodot-ja-rakentelu', 'fik-ma-saannot-ja-reitit', 'fik-ma-numerot-ja-lukujono', 'fik-ma-piiloleikit', 'fik-ma-lisaa-ota-pois-jaa', 'fik-ma-mittaaminen', 'fik-ma-paiva-viikko-tieto', 'fik-ma-luvut-11-20', 'fik-ma-pelit-ja-kauppa'],
+    free: [{ week: 1, what: 'start' }, { week: 20, what: 'middle' }, { week: 37, what: 'end' }, { week: 38, what: 'spare' }],
+  }],
+  OPT: {
+    // 1. sijainti ja koko
+    'K:position-words': { ...TWO, standards: E(16), activity: 'parking-tower.place-by-relation.k-g-a-1' },
+    'vasen-ja-oikea-sisalla-ja-ulkona': { ...TWO, standards: E(16) },
+    'K:compare-size-extremes': { ...TWO, standards: E(9) },
+    'pitka-ja-lyhyt': { ...TWO, standards: E(9), activity: 'choice-board.compare-length.k-md-2' },
+    'K:order-by-size': { ...TWO, standards: E(9) },
+    'K:classify-count-kinds': { ...TWO, standards: E(9, 12), activity: 'choice-board.sort-count.k-md-b-3' },
+    // 2. lukumäärät 0–10
+    'P:how-many-are-we': { ...ONE, standards: E(12) },
+    'K:one-to-one': { ...TWO, standards: E(13) },
+    'K:count-how-many': { ...TWO, standards: E(12), activity: 'ten-frame.how-many.0-10.animals' },
+    'K:move-and-count': { ...ONE, standards: E(14) },
+    'K:subitize': { ...ONE, standards: E(12), tool: 'number-talk-easel', activity: 'choice-board.how-many-group.k-c-c-b-5' },
+    'K:count-out-n': { ...TWO, standards: E(12), tool: 'ten-frame', activity: 'ten-frame.count-to-10.make-n.animals' },
+    'K:conservation': { ...TWO, standards: E(13), tool: 'the-queue' },
+    'K:zero': { ...TWO, standards: E(12) },
+    // 3. enemmän, vähemmän, yhtä monta
+    'K:compare-groups': { ...TWO, standards: E(13) },
+    'enemman-vai-vahemman': { ...TWO, standards: E(13), activity: 'choice-board.which-more.k-c-c-6' },
+    'yhta-monta-kuvia-ja-nimen-kirjaimia': { ...TWO, standards: E(13) },
+    'K:one-more-one-less': { ...TWO, standards: E(13), tool: 'ten-frame' },
+    'K:find-the-change': { ...TWO, standards: E(13) },
+    'K:estimate': { ...TWO, standards: E(7, 12), tool: 'estimation-jar' },
+    // 4. muodot ja rakentelu
+    'K:shape-naming': { ...TWO, standards: E(18), tool: 'shape-stretcher', activity: 'choice-board.shape-id.k-g-a-2' },
+    'K:scene-search': { ...TWO, standards: E(18) },
+    'K:count-sides': { ...ONE, standards: E(16), activity: 'choice-board.count-sides.k-g-b-4' },
+    'K:compose-shapes': { ...TWO, standards: E(17, 15) },
+    'pallo-kuutio-lierio-ja-kartio': { ...TWO, standards: E(18), activity: 'choice-board.flat-solid.k-g-a-3' },
+    'K:faces-of-solids': { ...ONE, standards: E(16) },
+    'P:build-like-the-picture': { ...TWO, standards: E(17) },
+    'K:mirror-image': { ...ONE, standards: E(15), tool: 'folding-sheet' },
+    // 5. säännönmukaiset jonot ja nuolireitit
+    'K:patterns': { ...TWO, standards: E(9), tool: 'pattern-bench' },
+    'mika-jonosta-puuttuu': { ...TWO, standards: E(9) },
+    'jonot-koon-ja-suunnan-mukaan': { ...TWO, standards: E(9) },
+    'kasvavat-jonot-ja-muotojonot': { ...TWO, standards: E(9), tool: 'pattern-bench' },
+    'P:nature-pattern-mat': { ...TWO, standards: E(9) },
+    'K:arrow-code-paths': { ...TWO, standards: E(11, 15) },
+    // 6. numerot ja lukujono
+    'K:numbers-around-us': { ...ONE, standards: E(12) },
+    'K:numeral-formation': { ...TWO, standards: E(12) },
+    'numerot-5-9-kirjoitussuunta': { ...TWO, standards: E(12), prefer: ['k237-10-8', 'k237-32-8', 'k237-54-8'], titles: { 'K-237': 'Numeron 8 kirjoitusharjoitus' } },
+    'lukujono-1-10-mika-puuttuu': { ...TWO, standards: E(14), tool: 'choral-counting', activity: 'choice-board.next-number.k-cc-a-2' },
+    'K:dot-to-dot-sequence': { ...ONE, standards: E(14) },
+    'K:before-after-back': { ...TWO, standards: E(14), tool: 'number-line', core: { 'K-021': 1, 'K-022': 1 }, noHard: ['K-021', 'K-022'] }   /* the numbers stay within 10 in December; 11–20 come in weeks 32–34 */,
+    'lahtolaskenta-kymmenesta': { ...TWO, standards: E(14) },
+    'K:ordinal-position': { ...ONE, standards: E(14), tool: 'the-queue' },
+    // 7. piiloleikkejä luvuilla
+    'kaksi-varia-monta-tapaa': { ...TWO, standards: E(13), tool: 'rekenrek' },
+    'montako-on-piilossa': { ...TWO, standards: E(13), tool: 'part-whole-frame' },
+    'lukutalot': { ...TWO, standards: E(13) },
+    'montako-puuttuu-kymmenesta': { ...TWO, standards: E(13), tool: 'ten-frame', activity: 'numberbond.make-ten.k-oa-a-4' },
+    // 8. lisää, ota pois ja jaa tasan
+    'K:combine-groups': { ...TWO, standards: E(13) },
+    'K:take-away': { ...TWO, standards: E(13), tool: 'ten-frame' },
+    'laskutarinat-kuuntele-piirra-ja-kerro': { ...TWO, standards: E(13, 11) },
+    'yksi-sinulle-yksi-minulle': { ...TWO, standards: E(11, 13) },
+    'K:whole-and-half': { ...TWO, standards: E(11, 16) },
+    'K:explain-how-i-solved': { ...TWO, standards: E(5, 7, 8) },
+    // 9. mittaaminen
+    'K:estimate-with-hands-and-feet': { ...TWO, standards: E(19) },
+    'K:measure-fair': { ...TWO, standards: E(19) },
+    'K:heavy-light': { ...TWO, standards: E(9, 19) },
+    'K:weigh-with-a-balance': { ...TWO, standards: E(19) },
+    'K:compare-capacity': { ...TWO, standards: E(19), tool: 'measurement-bench' },
+    // 10. päivä, viikko ja kerätyt tiedot
+    'K:my-day': { ...TWO, standards: E(20, 21) },
+    'K:days-of-week': { ...TWO, standards: E(20), tool: 'calendar-wall' },
+    'K:simple-calendar': { ...TWO, standards: E(20) },
+    'K:how-long-does-it-take': { ...TWO, standards: E(20, 19) },
+    'K:tally-marks': { ...TWO, standards: E(8) },
+    'K:make-a-picture-graph': { ...TWO, standards: E(4, 8) },
+    // 11. luvut 11–20
+    'laske-11-20': { ...TWO, standards: E(12), tool: 'the-queue' },
+    'K:teen-numbers': { ...TWO, standards: E(12), tool: 'counting-cups' },
+    'lukujono-20-een': { ...TWO, standards: E(14), tool: 'choral-counting' },
+    'yhdista-pisteet-20-een-asti': { ...TWO, standards: E(14) },
+    'K:count-on': { ...TWO, standards: E(14) },
+    // 12. lautapelit ja kauppaleikki
+    'K:moves-on-a-track': { ...TWO, standards: E(14) },
+    'K:odd-even-pairing': { ...TWO, standards: E(9), tool: 'pair-gate' },
+    'K:dice-tally-which-more-often': { ...TWO, standards: E(6, 8) },
+    'K:pay-with-whole-euros': { ...TWO, standards: E(11, 12) },
+    // 13. ajattelutaidot: eskarin pulmat
+    'K:same-different-visual': { ...TWO, standards: E(9) },
+    'K:spot-the-difference': { ...TWO, standards: E(9) },
+    'K:shadow-closure': { ...TWO, standards: E(15) },
+    'K:what-is-missing': { ...TWO, standards: E(10) },
+    'K:mazes': { ...TWO, standards: E(11, 15) },
+    'K:grid-copy': { ...TWO, standards: E(15) },
+    'K:matrix-logic': { ...TWO, standards: E(9) },
+  },
+};

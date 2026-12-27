@@ -80,6 +80,8 @@ function planWeeks(unitsFile) {
   for (const unit of unitsFile.units || []) for (const l of unit.lessons) if (!out.has(l.point)) out.set(l.point, { grade: String(unit.grade) });
   // (nl-units-world-2, 2026-12-23) placed after groep 4 but taught before it: the groep 2 unit nlk-mrt-onze-buurt (batch nl-units-world-k)
   // teaches this point first. Until a unit of its own year holds it, the year its id names counts. The rule falls away by itself then.
+  // (fi-units-lit-k) pencil lines: the Finnish theme year of ages 3 to 5 draws them before the unit of esiopetus does, so they are free in every week of esiopetus
+  if ((unitsFile.units || []).some((u) => u.id === 'fik-kie-kyna')) out.delete('K:pre-writing-strokes');
   if ((unitsFile.units || []).some((u) => u.id === 'nl2-mrt-werk-en-geld')) for (const p of ['K:community-helpers']) if (out.has(p) && !(unitsFile.units || []).some((u) => ORDER_OF(u.grade) <= ORDER_OF(nominal(p)) && u.lessons.some((l) => l.point === p))) out.delete(p);
   return out;
 }

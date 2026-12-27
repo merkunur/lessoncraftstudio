@@ -12812,6 +12812,4092 @@
    ]
   },
   {
+   "id": "fik-ma-sijainti-ja-koko",
+   "slug": "missa-ja-minka-kokoinen-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Missä ja minkä kokoinen?",
+   "metaTitle": "Sijainti ja koko: matematiikkaa esiopetukseen",
+   "metaDescription": "Sijainti ja koko esiopetuksessa: päällä, alla, vieressä, vasen ja oikea, iso ja pieni, pitkä ja lyhyt. {L} tuokiota eskariin: leikit ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "tool": null,
+     "activity": "parking-tower.place-by-relation.k-g-a-1",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.16"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#vasen-ja-oikea-sisalla-ja-ulkona",
+     "types": [
+      "K-065",
+      "K-067"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.16"
+     ]
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "id": "K:compare-size-extremes#pitka-ja-lyhyt",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "tool": null,
+     "activity": "choice-board.compare-length.k-md-2",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "tool": null,
+     "activity": "choice-board.sort-count.k-md-b-3",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9",
+      "ESI.4.3.4.12"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-lukumaarat-0-10",
+   "slug": "lukumaarat-0-10-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Lukumäärät 0–10",
+   "metaTitle": "Lukumäärät 0–10: matematiikkaa esiopetukseen",
+   "metaDescription": "Lukumäärät 0–10 esiopetuksessa: laske, vilkaise, liiku ja ota juuri niin monta. {L} tuokiota eskariin: leikkejä, tavaroita ja tulostettavia tehtäviä.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "tool": null,
+     "activity": "ten-frame.how-many.0-10.animals",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "tool": "number-talk-easel",
+     "activity": "choice-board.how-many-group.k-c-c-b-5",
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011",
+      "K-005"
+     ],
+     "tool": "ten-frame",
+     "activity": "ten-frame.count-to-10.make-n.animals",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-enemman-vahemman",
+   "slug": "enemman-vahemman-yhta-monta-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Enemmän, vähemmän, yhtä monta",
+   "metaTitle": "Enemmän, vähemmän, yhtä monta: esiopetus",
+   "metaDescription": "Vertaile lukumääriä parittamalla, etsi yhtä monta, lisää yksi ja arvioi ennen laskemista. {L} tuokiota esiopetukseen: leikit ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#enemman-vai-vahemman",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "tool": null,
+     "activity": "choice-board.which-more.k-c-c-6",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#yhta-monta-kuvia-ja-nimen-kirjaimia",
+     "types": [
+      "K-010",
+      "K-346"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "tool": "estimation-jar",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.7",
+      "ESI.4.3.4.12"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-muodot-ja-rakentelu",
+   "slug": "muodot-ja-rakentelu-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Muodot ja rakentelu",
+   "metaTitle": "Muodot ja rakentelu: matematiikkaa esiopetukseen",
+   "metaDescription": "Tasokuviot ja kappaleet eskarissa: nimeä muodot, etsi niitä ympäristöstä, rakenna, leimaa ja kokoa tangram. {L} tuokiota ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "tool": "shape-stretcher",
+     "activity": "choice-board.shape-id.k-g-a-2",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.18"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.18"
+     ]
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "tool": null,
+     "activity": "choice-board.count-sides.k-g-b-4",
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.16"
+     ]
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.17",
+      "ESI.4.3.4.15"
+     ]
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "id": "2:solids-in-real-life#pallo-kuutio-lierio-ja-kartio",
+     "types": [
+      "K-644"
+     ],
+     "tool": null,
+     "activity": "choice-board.flat-solid.k-g-a-3",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.18"
+     ]
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.16"
+     ]
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.17"
+     ]
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "tool": "folding-sheet",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.15"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-saannot-ja-reitit",
+   "slug": "saannonmukaiset-jonot-ja-nuolireitit-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Säännönmukaiset jonot ja nuolireitit",
+   "metaTitle": "Säännönmukaiset jonot ja nuolireitit: esiopetus",
+   "metaDescription": "Jatka jonoa, keksi oma sääntö luonnon aarteilla ja ohjaa kaveri nuolilla perille. {L} tuokiota eskariin: liikettä, leikkiä ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#mika-jonosta-puuttuu",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#jonot-koon-ja-suunnan-mukaan",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#kasvavat-jonot-ja-muotojonot",
+     "types": [
+      "K-053",
+      "K-077"
+     ],
+     "tool": "pattern-bench",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.11",
+      "ESI.4.3.4.15"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-numerot-ja-lukujono",
+   "slug": "numerot-ja-lukujono-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Numerot ja lukujono",
+   "metaTitle": "Numerot ja lukujono: matematiikkaa esiopetukseen",
+   "metaDescription": "Numerot ja lukujono eskarissa: numerot ympärillämme, kirjoitussuunta, puuttuva luku, lähtölaskenta ja järjestysluvut. {L} tuokiota ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#numerot-5-9-kirjoitussuunta",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ],
+     "prefer": [
+      "numeroiden-kirjoittaminen-k237-10-8",
+      "numeroiden-kirjoittaminen-helppo-k237-32-8",
+      "numeroiden-kirjoittaminen-vaikea-k237-54-8"
+     ],
+     "titles": {
+      "K-237": "Numeron 8 kirjoitusharjoitus"
+     }
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#lukujono-1-10-mika-puuttuu",
+     "types": [
+      "K-019"
+     ],
+     "tool": "choral-counting",
+     "activity": "choice-board.next-number.k-cc-a-2",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "tool": "number-line",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ],
+     "core": {
+      "K-021": 1,
+      "K-022": 1
+     },
+     "noHard": [
+      "K-021",
+      "K-022"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#lahtolaskenta-kymmenesta",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 1,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-piiloleikit",
+   "slug": "piiloleikkeja-luvuilla-hajotelmat-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Piiloleikkejä luvuilla: hajotelmat",
+   "metaTitle": "Lukujen hajotelmat esiopetuksessa: piiloleikkejä",
+   "metaDescription": "Luvun voi jakaa osiin monella tavalla: heitä nappeja, piilota mukin alle ja etsi kymppiparit. {L} leikillistä tuokiota eskariin ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#kaksi-varia-monta-tapaa",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "tool": "rekenrek",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#montako-on-piilossa",
+     "types": [
+      "K-635"
+     ],
+     "tool": "part-whole-frame",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#lukutalot",
+     "types": [
+      "K-456"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#montako-puuttuu-kymmenesta",
+     "types": [
+      "K-457"
+     ],
+     "tool": "ten-frame",
+     "activity": "numberbond.make-ten.k-oa-a-4",
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-ma-lisaa-ota-pois-jaa",
+   "slug": "lisaa-ota-pois-ja-jaa-tasan-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Lisää, ota pois ja jaa tasan",
+   "metaTitle": "Lisää, ota pois ja jaa tasan: esiopetus",
+   "metaDescription": "Laskutarinoita leikkien ja piirtäen: lisää, ota pois, jaa tasan ja kerro, miten ratkaisit. {L} tuokiota esiopetukseen ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "tool": "ten-frame",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#laskutarinat-kuuntele-piirra-ja-kerro",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.13",
+      "ESI.4.3.4.11"
+     ]
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#yksi-sinulle-yksi-minulle",
+     "types": [
+      "K-639"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.11",
+      "ESI.4.3.4.13"
+     ]
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.11",
+      "ESI.4.3.4.16"
+     ]
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.5",
+      "ESI.4.3.4.7",
+      "ESI.4.3.4.8"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-mittaaminen",
+   "slug": "mittaa-keholla-ja-valineilla-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Mittaa keholla ja välineillä",
+   "metaTitle": "Mittaaminen esiopetuksessa: keholla ja välineillä",
+   "metaDescription": "Mittaaminen esiopetuksessa: jalanjäljet, palikat, painava ja kevyt, tasapainovaaka ja mihin mahtuu eniten. {L} tutkivaa tuokiota ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.19"
+     ]
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.19"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9",
+      "ESI.4.3.4.19"
+     ]
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.19"
+     ]
+    },
+    {
+     "point": "K:compare-capacity",
+     "types": [
+      "K-727"
+     ],
+     "tool": "measurement-bench",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.19"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-paiva-viikko-tieto",
+   "slug": "paiva-viikko-ja-keratyt-tiedot-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Päivä, viikko ja kerätyt tiedot",
+   "metaTitle": "Päivä, viikko ja kerätyt tiedot: esiopetus",
+   "metaDescription": "Vuorokaudenajat, viikonpäivät ja kalenteri sekä tukkimiehen viivat ja ensimmäinen kuvadiagrammi. {L} tuokiota eskariin ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.20",
+      "ESI.4.3.4.21"
+     ]
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "tool": "calendar-wall",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.20"
+     ]
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.20"
+     ]
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.20",
+      "ESI.4.3.4.19"
+     ]
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.8"
+     ]
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.4",
+      "ESI.4.3.4.8"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-luvut-11-20",
+   "slug": "luvut-11-20-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Luvut 11–20",
+   "metaTitle": "Luvut 11–20: matematiikkaa esiopetukseen",
+   "metaDescription": "Kymmenen ja vähän lisää: laske ja näytä luvut 11–20, jatka lukujonoa ja yhdistä pisteet. {L} tuokiota eskariin: leikit ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#laske-11-20",
+     "types": [
+      "K-640"
+     ],
+     "tool": "the-queue",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "tool": "counting-cups",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.12"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#lukujono-20-een",
+     "types": [
+      "K-020"
+     ],
+     "tool": "choral-counting",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "id": "K:dot-to-dot-sequence#yhdista-pisteet-20-een-asti",
+     "types": [
+      "K-285",
+      "K-295"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ma-pelit-ja-kauppa",
+   "slug": "lautapelit-ja-kauppaleikki-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Lautapelit ja kauppaleikki",
+   "metaTitle": "Lautapelit ja kauppaleikki: matikkaa eskariin",
+   "metaDescription": "Luvut käyttöön peleissä ja leikissä: liiku pelilaudalla, heitä noppaa, etsi parit ja maksa kaupassa tasan. {L} tuokiota ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.14"
+     ]
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "tool": "pair-gate",
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.6",
+      "ESI.4.3.4.8"
+     ]
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.11",
+      "ESI.4.3.4.12"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-aj-eskarin-pulmat",
+   "slug": "katso-vertaa-ja-paattele-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Katso, vertaa ja päättele",
+   "metaTitle": "Pulmatehtäviä eskariin: katso, vertaa ja päättele",
+   "metaDescription": "Eskarin pulmatehtävät: sama ja erilainen, etsi virheet, varjot, muistileikki, labyrintit ja ruudukkopiirros. {L} tuokiota ja tulostettavat tehtävät.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.15"
+     ]
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.10"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.11",
+      "ESI.4.3.4.15"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.15"
+     ]
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "standards": [
+      "ESI.4.3.4.9"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-kuuntelu",
+   "slug": "kuunteluleikit-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kuunteluleikkejä aamupiirissä",
+   "metaTitle": "Kuunteluleikit esiopetukseen: 6 valmista tuokiota | Eskari",
+   "metaDescription": "Kuunteluleikkejä eskariin 2 viikoksi: arvataan ääniä, tervehditään ja vuorotellaan. Jokaiselle tuokiolle on ohjeet aikuiselle, tulostettava arkki ja havainnointi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-nimi",
+   "slug": "oma-nimi-ja-kirjaimet-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Minun nimeni",
+   "metaTitle": "Oman nimen kirjoittaminen esiopetuksessa: 6 tuokiota | Eskari",
+   "metaDescription": "Nimitehtäviä eskariin 2 viikoksi: lapsi taputtaa nimensä tavut, kirjoittaa ja näppäilee sen ja kertoo itsestään. Mukana ohjeet tuokioihin ja havainnointilomake.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-625"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#kirjoitan-nimeni",
+     "types": [
+      "K-523"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#tallainen-mina-olen",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "mina-itse-k323",
+      "mina-itse-k323-3",
+      "mina-itse-k342",
+      "mina-itse-k342-2"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-lorut",
+   "slug": "lorut-ja-riimit-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Lorut ja riimit",
+   "metaTitle": "Riimit ja lorut esiopetukseen: 7 tuokiota ja tehtävät | Eskari",
+   "metaDescription": "Riimittelyä ja loruja eskariin 2 viikoksi: taputetaan rytmiä, etsitään riimipareja, pelataan riimimuistipeliä ja kuunnellaan lyhyitä ja pitkiä äänteitä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "riimisanat-k352",
+      "riimisanat-k352-2-ikka",
+      "riimisanat-k352-3-ikka"
+     ]
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#riimimuistipeli",
+     "types": [
+      "K-537"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:rhyme",
+     "id": "K:rhyme#mika-ei-rimmaa",
+     "types": [
+      "K-538"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-kyna",
+   "slug": "kynaote-ja-hienomotoriikka-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kynä ja sakset kädessä",
+   "metaTitle": "Kynäote ja saksien käyttö eskarissa: 8 tuokiota ja tehtävät",
+   "metaDescription": "Silmän ja käden yhteistyötä eskariin 3 viikoksi: suoria viivoja, siksakkia, aaltoja, silmukoita ja leikkaamista. Ohjeissa myös vasenkätiset lapset ja apuvälineet.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-426",
+      "K-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#suorat-viivat-alas-sivulle-ja-vinoon",
+     "types": [
+      "K-385",
+      "K-422"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#siksakkia-vuorten-yli",
+     "types": [
+      "K-244",
+      "K-423"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-423"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#aaltoja-vedessa",
+     "types": [
+      "K-245",
+      "K-431"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#ympyroita-ja-muita-muotoja",
+     "types": [
+      "K-421",
+      "K-386"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#silmukoita-ja-spiraaleja",
+     "types": [
+      "K-246",
+      "K-424"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#leikkaan-viivoja-pitkin",
+     "types": [
+      "K-481"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "K:pre-writing-strokes#taydenna-kuvat",
+     "types": [
+      "K-428",
+      "K-247"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "exitType": "K-247"
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-tavut",
+   "slug": "tavut-ja-sanat-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Tavut ja sanat",
+   "metaTitle": "Tavut ja yhdyssanat esiopetukseen: 6 tuokiota | Eskari",
+   "metaDescription": "Tavuleikkejä eskariin 2 viikoksi: taputetaan ja hypitään tavuja, vertaillaan pitkiä ja lyhyitä sanoja ja yhdistetään kaksi sanaa. Tavukortit voi tulostaa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#tavukortit-taputa-hyppaa-ja-laske",
+     "types": [
+      "K-541"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-sadut",
+   "slug": "sadut-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Satuja: kuuntele, kerro ja esitä",
+   "metaTitle": "Satutuokiot esiopetukseen: Kultakutri ja nukketeatteri | Eskari",
+   "metaDescription": "Satuja eskariin 3 viikoksi: Kultakutri ja kolme karhua, arvaamista, uudelleen kertomista ja nukketeatteria. Mukana satukuvat, ohjeet aikuiselle ja havainnointi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:fairy-tale-fable-rhyme",
+     "types": [
+      "K-939"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#ensin-sitten-ja-lopuksi",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-kirjat",
+   "slug": "kirjahetki-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kirjahetki: luetaan ja jutellaan",
+   "metaTitle": "Kirjahetket ja kirjavinkit eskariin: 8 tuokiota ja tehtävät",
+   "metaDescription": "Kirjahetkiä eskariin 4 viikoksi: tutkitaan kantta, opitaan uusia sanoja, mietitään pulmia ja käydään kirjastossa. Kysymykset sopivat ryhmän omiin kirjoihin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:story-reminds-me-of",
+     "types": [
+      "K-832"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:opinion-favorite-why",
+     "types": [
+      "K-919"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-kie-sanat",
+   "slug": "sanaleikit-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Sanoilla leikitään",
+   "metaTitle": "Sanavarasto kasvaa: sanaleikkejä esiopetukseen | Eskari",
+   "metaDescription": "Sanaleikkejä eskariin 3 viikoksi: lajitellaan, etsitään vastakohtia, harjoitellaan paikan sanoja ja ihmetellään sanoja, joilla on kaksi merkitystä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-042",
+      "K-235"
+     ],
+     "tool": "sorting-hoops",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lajittelu-lelut-k042",
+      "lajittelu-ajoneuvot-k042",
+      "kuvasanasto-k235-4",
+      "kuvasanasto-k235-3"
+     ]
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "tool": "wodb",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "hahmottaminen-lelut-k043",
+      "hahmottaminen-muodot-k043"
+     ]
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351",
+      "K-551"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-551": 1
+     }
+    },
+    {
+     "point": "K:place-words",
+     "id": "K:place-words#paalla-alla-edessa-ja-takana",
+     "types": [
+      "K-199"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-936"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:say-it-right",
+     "types": [
+      "K-875"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-kielet",
+   "slug": "monikielisyys-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Monta kieltä ja monta tapaa puhua",
+   "metaTitle": "Monikielisyys esiopetuksessa: 5 tuokiota ja kuvakortit | Eskari",
+   "metaDescription": "Kielitietoisia tuokioita eskariin 3 viikoksi: sama asia monella kielellä, kaksikieliset kuvakortit, puhetavat minä, mä ja mie sekä ystävälliset sanat.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:bilingual-cards",
+     "id": "K:bilingual-cards#kaksikieliset-kuvakortit",
+     "types": [
+      "K-350"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-350": "Kaksikieliset kuvakortit: suomi ja englanti"
+     },
+     "prefer": [
+      "kuvakortit-elaintarhan-elaimet-k350",
+      "kuvakortit-saa-k350-3-en",
+      "kuvakortit-helppo-vihannekset-k350-5-en",
+      "kuvakortit-helppo-metsan-elaimet-k350-en",
+      "kuvakortit-vaikea-ruumiinosat-k350-3-en"
+     ]
+    },
+    {
+     "point": "K:ways-of-speaking",
+     "types": [
+      "K-856"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:words-affect-others",
+     "id": "K:words-affect-others#sanat-ilahduttavat-ja-satuttavat",
+     "types": [
+      "K-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-929"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-kertominen",
+   "slug": "kertominen-ja-sadutus-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Minä kerron: tarinoita ja sadutusta",
+   "metaTitle": "Sadutus ja kertominen esiopetuksessa: 7 tuokiota | Eskari",
+   "metaDescription": "Sadutusta ja kerrontaa eskariin 2 viikoksi: lapsi kertoo ja aikuinen kirjoittaa, kertova käsi auttaa muistamaan, ja avun pyytämistä harjoitellaan leikissä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:follow-steps-in-order",
+     "types": [
+      "K-934"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-931"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:small-moment-draw-write",
+     "types": [
+      "K-920"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-aanteet",
+   "slug": "aanneleikit-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Äänteet sanassa",
+   "metaTitle": "Alkuäänteet ja äännetietoisuus: 8 tuokiota esiopetukseen",
+   "metaDescription": "Äänneleikkejä eskariin 2 viikoksi: sama alkuäänne, robottipuhe, palikka joka äänteelle ja pitkä vokaali. Kaikki tehdään kuunnellen, eikä lukemista vaadita.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#sama-alkuaanne",
+     "types": [
+      "K-535"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#lajittele-kuvat-alkuaanteen-mukaan",
+     "types": [
+      "K-228"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#montako-aannetta-kuulet",
+     "types": [
+      "K-329"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#missa-tavussa-aani-kuuluu",
+     "types": [
+      "K-326"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-326": "Missä tavussa äänne kuuluu?"
+     },
+     "prefer": [
+      "viikon-kirjain-k326-4-i",
+      "viikon-kirjain-helppo-k326-20-s",
+      "viikon-kirjain-vaikea-k326-27-t",
+      "viikon-kirjain-k326-5-p"
+     ]
+    },
+    {
+     "point": "K:sound-position",
+     "id": "K:sound-position#sanan-viimeinen-aanne",
+     "types": [
+      "K-226"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:digraphs-k",
+     "types": [
+      "K-378"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "pitka-vokaali-k378",
+      "pitka-vokaali-k378-2",
+      "pitka-vokaali-helppo-k378-8",
+      "pitka-vokaali-vaikea-k378-16"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-kirjaimet",
+   "slug": "kirjaimet-ja-merkit-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kirjaimia ja merkkejä ympärillä",
+   "metaTitle": "Kirjaimet esiopetuksessa: kirjainjahti ja muut leikit | Eskari",
+   "metaDescription": "Kirjainleikkejä eskariin 2 viikoksi: kylttejä, kirjainjahtia, aakkosjuna sekä isot ja pienet kirjaimet. Kirjaimet sanotaan niin kuin ne kuulostavat.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#kirjainjahti",
+     "types": [
+      "K-229",
+      "K-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-327": "Etsi kirjain sanoista"
+     },
+     "prefer": [
+      "kirjaintuntemus-k229-2",
+      "kirjaintuntemus-k229-3",
+      "viikon-kirjain-k327-3-a",
+      "viikon-kirjain-helppo-k327-15-i",
+      "viikon-kirjain-vaikea-k327-32-u"
+     ]
+    },
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#viikon-kirjain-kirjainjahti",
+     "types": [
+      "K-317"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-317": "Viikon kirjain S: kirjainjahti"
+     },
+     "noEasy": [
+      "K-317"
+     ],
+     "noHard": [
+      "K-317"
+     ],
+     "prefer": [
+      "viikon-kirjain-k317-15-s",
+      "viikon-kirjain-k317-11-m",
+      "viikon-kirjain-k317-7-i"
+     ]
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "K:letter-formation#jaljennan-isoja-kirjaimia",
+     "types": [
+      "K-238",
+      "K-258"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "K-238",
+      "K-258"
+     ],
+     "prefer": [
+      "kirjainten-kirjoittaminen-k238-2-a",
+      "kirjainten-kirjoittaminen-k238-20-s",
+      "kirjainten-kirjoittaminen-helppo-k238-39-i"
+     ]
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "K:alphabet-order#aakkosjuna",
+     "types": [
+      "K-530"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:spoken-written-words",
+     "id": "K:spoken-written-words#yksi-sana-yksi-ruutu",
+     "types": [
+      "K-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-leikkikirjoitus",
+   "slug": "leikkikirjoitus-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Leikkikirjoitusta",
+   "metaTitle": "Leikkikirjoitus esiopetuksessa: lappuja ja viestejä | Eskari",
+   "metaDescription": "Leikkikirjoitusta eskariin 2 viikoksi: lappuja, listoja, nimilappuja, salainen viesti ja kiitoskortti. Jokainen lapsi kirjoittaa omalla tavallaan.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:secret-code",
+     "id": "1:secret-code#salainen-viesti-kuvista-kirjaimiksi",
+     "types": [
+      "K-857"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#ensimmaisia-sanojani",
+     "types": [
+      "K-289",
+      "K-310"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "noHard": [
+      "K-289",
+      "K-310"
+     ],
+     "prefer": [
+      "sanojen-jaljentaminen-hedelmat-k289",
+      "sanojen-jaljentaminen-saa-k310-177"
+     ]
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "id": "K:ways-to-send-a-message#miten-viesti-kulkee",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-tieto",
+   "slug": "tietokirjat-ja-media-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Tietokirjoja, julisteita ja mediaa",
+   "metaTitle": "Tietokirjat ja mediakasvatus esiopetukseen: 7 tuokiota | Eskari",
+   "metaDescription": "Tietokirjoja ja mediaa eskariin 2 viikoksi: luetaan kuvia, tehdään ohjeen mukaan, mietitään mainoksia ja harjoitellaan kysymään lupa ennen kuvaamista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:fact-text-key-details",
+     "types": [
+      "K-945"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pictures-and-text",
+     "types": [
+      "K-946"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:posters-persuade",
+     "types": [
+      "K-949"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:books-screens-sounds",
+     "types": [
+      "K-948"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:is-it-true-in-media",
+     "types": [
+      "K-171"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-ilmaisu",
+   "slug": "kuva-aani-ja-draama-esiopetuksessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Tarina kuvina, ääninä ja leikkinä",
+   "metaTitle": "Äänisatu, kuvat ja oma elokuva: ilmaisua esiopetukseen",
+   "metaDescription": "Ilmaisun monia muotoja eskariin 2 viikoksi: jutellaan kuvasta, tehdään äänisatu, suunnitellaan oma elokuva ja opetetaan leikki kaverille.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:film-storyboard",
+     "types": [
+      "K-085"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-kie-lukemaan",
+   "slug": "luen-omia-sanoja-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Luetaan yhdessä ja omin päin",
+   "metaTitle": "Eskarilainen lukee jo: sanoja ja kuvia, 5 tuokiota | Eskari",
+   "metaDescription": "Lisää sille eskarilaiselle, joka jo lukee tai haluaa oppia: sanakortteja, äännelaatikoita ja kuvabingo 3 viikoksi. Jakso on vapaaehtoinen pienryhmälle.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kuvakortit-ja-sanakortit",
+     "types": [
+      "K-324",
+      "K-347"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvakortit-elaimet-k324",
+      "kuvakortit-helppo-asusteet-k324-8",
+      "kuvakortit-hedelmat-k347",
+      "kuvakortit-lelut-k347-5"
+     ],
+     "noHard": [
+      "K-324",
+      "K-347"
+     ]
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#aanteet-laatikoihin",
+     "types": [
+      "K-330",
+      "K-318"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kuvamuistipeli-sana-ja-kuva",
+     "types": [
+      "K-542"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-288",
+      "K-306"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#kuvabingo",
+     "types": [
+      "K-569",
+      "K-574"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "core": {
+      "K-574": 1
+     }
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kie-eskarikirja",
+   "slug": "eskarikirja-esiopetuksen-paattyessa",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Minun eskarikirjani",
+   "metaTitle": "Oma eskarikirja kevääseen: 4 tuokiota ja sivupohjat | Eskari",
+   "metaDescription": "Kootaan jokaiselle oma eskarikirja 2 viikossa: minä osaan, oma kuvasanakirja, pikkukirja ja kirjan esittely. Muisto vuodesta kotiin vietäväksi.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:all-about-me-personal",
+     "id": "K:all-about-me-personal#mina-osaan",
+     "types": [
+      "K-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#oma-kuvasanakirjani",
+     "types": [
+      "K-544"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#varitan-ja-luen-oman-pikkukirjan",
+     "types": [
+      "K-630"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-630": "Väritettävä minikirja: Kirja minusta"
+     },
+     "prefer": [
+      "minikirjat-k630-kirjaminusta",
+      "minikirjat-k630-nalleonrakas",
+      "minikirjat-k630-missaolen"
+     ]
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-ymp-syksy",
+   "slug": "syksy-metsassa-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Syksy metsässä",
+   "metaTitle": "Syksy esiopetuksessa: metsäretki ja eläimet",
+   "metaDescription": "Metsäretki esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset keräävät syksyn löytöjä, seuraavat omaa puuta, tutustuvat metsän eläimiin ja oppivat retken säännöt.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:right-of-public-access",
+     "types": [
+      "K-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:lost-in-the-forest",
+     "types": [
+      "K-102"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "bingo-k998",
+      "bingo-k998-5",
+      "bingo-helppo-k998-6",
+      "bingo-vaikea-k998-11"
+     ]
+    },
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:mushroom-show-an-adult",
+     "types": [
+      "K-145"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-383",
+      "K-204"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animals-prepare-for-winter",
+     "types": [
+      "K-963"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fik-ymp-ruoka",
+   "slug": "ruoka-ja-ruokailu-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Ruokaa pellolta lautaselle",
+   "metaTitle": "Terveellinen ruoka esiopetuksessa: tehtäviä",
+   "metaDescription": "Ruoka esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset lajittelevat sadon, kattavat pöydän, leipovat ja pitävät huolta allergisesta kaverista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:shared-meal",
+     "types": [
+      "K-969"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:baking-steps",
+     "types": [
+      "K-987"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "jarjestys-ja-elamankierto-k987-4",
+      "jarjestys-ja-elamankierto-k987-5",
+      "jarjestys-ja-elamankierto-helppo-k987-9",
+      "jarjestys-ja-elamankierto-vaikea-k987-14"
+     ]
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-ymp-valo",
+   "slug": "valo-ja-pimea-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Valo, varjo ja pimeä",
+   "metaTitle": "Valo ja varjo esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Valo ja pimeä esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutkivat varjoja taskulampulla, vertaavat päivää ja yötä ja oppivat, miten heijastin näkyy pimeässä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:light-helps-us-see",
+     "types": [
+      "K-898"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:flashlight-shadows",
+     "types": [
+      "K-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:be-seen",
+     "types": [
+      "K-997"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:see-through-or-not",
+     "types": [
+      "K-054"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:moon-watch",
+     "types": [
+      "K-098"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-ymp-keho",
+   "slug": "kehoni-ja-aistit-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kehoni, uni ja puhtaat kädet",
+   "metaTitle": "Oma keho ja aistit esiopetuksessa: tehtäviä",
+   "metaDescription": "Keho ja terveys esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset nimeävät kehon osia, käyttävät viittä aistia, pesevät kädet ja miettivät unta ja liikkumista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-363",
+      "K-360"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-382",
+      "K-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sleep-and-move-week",
+     "types": [
+      "K-172"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fik-ymp-talvi",
+   "slug": "talvi-saa-ja-jaa-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Talvi, sää ja jää",
+   "metaTitle": "Talvi esiopetuksessa: sää, lumi ja jää | Jaksosuunnitelma",
+   "metaDescription": "Talvi esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset seuraavat säätä, sulattavat lunta, tutkivat jälkiä hangella ja oppivat, ettei jäälle mennä ilman aikuista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#nelja-vuodenaikaa",
+     "types": [
+      "K-322",
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-temperature",
+     "id": "K:weather-temperature#kylma-lammin-vai-kuuma",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "K-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:snow-tracks",
+     "types": [
+      "K-990"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:safe-at-the-water",
+     "types": [
+      "K-159"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:birds-that-leave",
+     "types": [
+      "K-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-ymp-tutkijat",
+   "slug": "pienet-tutkijat-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Pienet tutkijat: työnnä, vedä ja kellu",
+   "metaTitle": "Kokeita esiopetukseen: kelluu ja uppoaa | Jaksosuunnitelma",
+   "metaDescription": "Kokeita esiopetukseen: {L} tuokiota {W} viikoksi. Lapset työntävät ja vetävät, testaavat magneettia, rakentavat veneen ja tornin ja kertovat, mitä he huomasivat.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:scientist-tools",
+     "types": [
+      "K-896"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:push-pull",
+     "types": [
+      "K-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:slippery-or-rough",
+     "types": [
+      "K-099"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ramp-to-target",
+     "types": [
+      "K-697"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sink-float",
+     "types": [
+      "K-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:boat-compare",
+     "types": [
+      "K-974"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:build-towers-bridges",
+     "types": [
+      "K-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-ymp-tekniikka",
+   "slug": "tekniikkaa-ja-kierratysta-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Arjen tekniikkaa ja kierrätystä",
+   "metaTitle": "Kierrätys ja tekniikka esiopetuksessa | Jaksosuunnitelma",
+   "metaDescription": "Kierrätys ja tekniikka esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset lajittelevat jätteitä, korjaavat rikkinäistä, etsivät sähköä ja tutkivat esineitä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:what-things-are-for",
+     "types": [
+      "K-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:electricity-detectives",
+     "types": [
+      "K-975"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:natural-made",
+     "types": [
+      "K-214"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-366",
+      "K-357"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fik-ymp-kevat",
+   "slug": "kevat-pihalla-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kevät pihalla: siemen, toukka ja poikanen",
+   "metaTitle": "Kevät esiopetuksessa: siemen ja pikkueläimet",
+   "metaDescription": "Kevät esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset kylvävät siemenen, hoitavat taimia, tutkivat pikkueläimiä ja yhdistävät poikaset emoihinsa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:caterpillar-to-butterfly",
+     "types": [
+      "K-996"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:observe-rocks",
+     "types": [
+      "K-829"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fik-ymp-turvassa",
+   "slug": "turvassa-ulkona-ja-kotona-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "science",
+   "title": "Turvassa liikenteessä ja kotona",
+   "metaTitle": "Turvataidot esiopetuksessa: liikenne ja 112",
+   "metaDescription": "Turvataidot esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset harjoittelevat kadun ylittämistä, hätänumeroa 112, omaa osoitetta, kypärän käyttöä ja avun hakemista.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#punainen-vihrea-ja-suojatie",
+     "types": [
+      "K-369",
+      "K-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-983"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "P:fire-brigade-kit",
+     "types": [
+      "K-994"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-yht-ryhma",
+   "slug": "kaveritaidot-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Meidän ryhmämme ja kaveritaidot",
+   "metaTitle": "Kaveritaidot esiopetuksessa: säännöt ja leikki",
+   "metaDescription": "Kaveritaidot esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutustuvat, sopivat ryhmän säännöt, harjoittelevat vuorottelua ja keksivät yhteisen leikin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-750",
+      "K-887"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kita-group-rules",
+     "types": [
+      "K-960"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:take-turns-share",
+     "types": [
+      "K-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:invent-a-game",
+     "types": [
+      "K-100"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:put-materials-back",
+     "types": [
+      "K-871"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 5
+  },
+  {
+   "id": "fik-yht-tunteet",
+   "slug": "tunnetaidot-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Tunnetaidot ja oma keho",
+   "metaTitle": "Tunnetaidot esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Tunnetaidot esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset nimeävät tunteita, rauhoittuvat, sopivat riidan, sanovat stop ja pyytävät aikuisen apua.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:feelings",
+     "id": "K:feelings#tanaan-minusta-tuntuu-talta",
+     "types": [
+      "K-335",
+      "K-333"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:words-affect-others",
+     "types": [
+      "K-081"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-k081-3",
+      "tunnetaidot-k081-4",
+      "tunnetaidot-helppo-k081-7",
+      "tunnetaidot-vaikea-k081-12"
+     ]
+    },
+    {
+     "point": "K:solve-a-toy-problem",
+     "types": [
+      "K-873"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-yht-perhe-ja-ennen",
+   "slug": "perhe-ja-vanha-aika-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Perheeni ja vanha aika",
+   "metaTitle": "Perhe ja vanha aika esiopetuksessa | Jaksosuunnitelma",
+   "metaDescription": "Perhe ja vanha aika esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset kertovat perheestään, vertaavat tavaroita ennen ja nyt ja tutkivat kotipaikkaa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:our-place-long-ago",
+     "types": [
+      "K-105"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:baby-in-the-belly",
+     "types": [
+      "K-216"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-yht-oikeudet",
+   "slug": "lapsen-oikeudet-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Lapsen oikeudet ja reilu ryhmä",
+   "metaTitle": "Lapsen oikeudet esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Lapsen oikeudet esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutustuvat oikeuksiinsa, äänestävät, pohtivat reiluutta ja huomaavat, että jokainen on tärkeä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751",
+      "K-142"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:things-for-everyone",
+     "types": [
+      "K-103"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:helping-others",
+     "types": [
+      "K-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fik-kat-juhlat",
+   "slug": "katsomuskasvatus-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+   "metaTitle": "Katsomuskasvatus esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Katsomuskasvatus esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutustuvat ryhmän perheiden juhliin ja tapoihin, pyhiin paikkoihin ja suuriin kysymyksiin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "P:our-flag",
+     "types": [
+      "K-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "avoid": [
+      "mina-itse-k156-2",
+      "mina-itse-helppo-k156-7"
+     ]
+    },
+    {
+     "point": "K:family-traditions",
+     "types": [
+      "K-978"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:special-places-of-faith",
+     "types": [
+      "K-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:big-questions",
+     "types": [
+      "K-785"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:many-answers-to-big-questions",
+     "types": [
+      "K-790"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fik-yht-lahella",
+   "slug": "lahiymparisto-ja-ammatit-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Lähellä meitä: ammatit, kartta ja uutiset",
+   "metaTitle": "Ammatit ja lähiympäristö esiopetuksessa | Jaksosuunnitelma",
+   "metaDescription": "Lähiympäristö ja ammatit esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset tutustuvat ammatteihin, karttaan ja kauppaleikkiin ja kertovat oman viikon uutisen.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:community-helpers",
+     "id": "K:community-helpers#ammatit-ja-tyovalineet",
+     "types": [
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "K-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:visit-nearby",
+     "types": [
+      "K-173"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:news-of-the-week",
+     "types": [
+      "K-174"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-210",
+      "K-206"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:hot-cold-places",
+     "types": [
+      "K-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 6
+  },
+  {
+   "id": "fik-yht-media-ja-kauppa",
+   "slug": "mediakasvatus-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Media, mainokset ja kauppaleikki",
+   "metaTitle": "Mediakasvatus esiopetuksessa: tehtäviä | Jaksosuunnitelma",
+   "metaDescription": "Mediakasvatus esiopetuksessa: {L} tuokiota {W} viikoksi. Lapset pohtivat, mikä on totta ja mikä mainosta, käyttävät tablettia oikein ja leikkivät kauppaa.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:true-tale-or-ad",
+     "types": [
+      "K-175"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:digital-tools-safely",
+     "types": [
+      "K-889"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "lajittelu-k739-4",
+      "lajittelu-k739-5",
+      "lajittelu-helppo-k739-8",
+      "lajittelu-vaikea-k739-13"
+     ]
+    },
+    {
+     "point": "K:pretend-bakery",
+     "types": [
+      "K-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "fik-yht-kohti-koulua",
+   "slug": "koulun-aloitus-esiopetus",
+   "status": "live",
+   "grade": "K",
+   "subject": "social",
+   "title": "Kohti koulua",
+   "metaTitle": "Koulun aloitus: esiopetuksen kevät, tehtäviä",
+   "metaDescription": "Koulun aloitus lähestyy: {L} tuokiota {W} viikoksi. Lapset harjoittelevat koulumatkaa, tutustuvat koulun tiloihin ja aikuisiin ja muistelevat esikouluvuottaan.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-812"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:looking-forward-to-school",
+     "types": [
+      "K-589"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:goodbye-kindergarten",
+     "types": [
+      "K-590"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 7
+  },
+  {
    "id": "fi2-ymp-metsa",
    "slug": "metsa-ja-suo-2-luokka",
    "status": "live",
@@ -15781,6 +19867,1827 @@
     }
    ],
    "weeks": 4
+  },
+  {
+   "id": "fi3-ai-kirjat",
+   "slug": "kirjan-lukeminen-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Luen kokonaisen kirjan",
+   "metaTitle": "Luetun ymmärtäminen 3. luokka: kirja | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: valitse kirja, löydä se hyllystä, lue eläytyen, päättele rivien välistä, etsi teema ja pidä lukupäiväkirjaa.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "tool": "reading-easel",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3737-2",
+      "luetun-ymmartaminen-g3737-5"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-kolme-pulmaa",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-nallevaarassarepussa",
+      "minikirjat-k629-sumussasoitrumpetti",
+      "minikirjat-k629-avainvaillalukkoa",
+      "minikirjat-k631-nallevaarassarepussa"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso H",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3738",
+      "luetun-ymmartaminen-g3738-4",
+      "luetun-ymmartaminen-helppo-g3738-8",
+      "luetun-ymmartaminen-vaikea-g3738-11"
+     ]
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g3739",
+      "tunnetaidot-g3739-2",
+      "tunnetaidot-helppo-g3739-7"
+     ]
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3740",
+      "luetun-ymmartaminen-g3740-2"
+     ]
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3678",
+      "luetun-ymmartaminen-g3678-3",
+      "luetun-ymmartaminen-vaikea-g3678-14"
+     ]
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-strategiat",
+   "slug": "lukustrategiat-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Luen oppiakseni",
+   "metaTitle": "Lukustrategiat 3. luokka: lue ja opi | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: mitä jo tiedän, avainsanat, ydinasia, miellekartta, vieras sana, syy ja seuraus, fakta vai mielipide.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3670",
+      "luetun-ymmartaminen-g3670-2"
+     ]
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3671-2",
+      "luetun-ymmartaminen-g3671-3"
+     ]
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3672",
+      "luetun-ymmartaminen-g3672-3"
+     ]
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3003-3",
+      "luetun-ymmartaminen-g3003-5",
+      "luetun-ymmartaminen-helppo-g3003-8"
+     ]
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "luetun-ymmartaminen-g3973-4",
+      "luetun-ymmartaminen-g3973-2",
+      "luetun-ymmartaminen-helppo-g3973-7"
+     ]
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3501",
+      "luetun-ymmartaminen-g3501-3",
+      "luetun-ymmartaminen-vaikea-g3501-12"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-miten-se-toimii",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-tahtipolvenkorkeudella",
+      "minikirjat-k629-kuvanurinpain",
+      "minikirjat-k629-hissimaansisaan",
+      "minikirjat-k631-tahtipolvenkorkeudella"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso H",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-548"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3548",
+      "luetun-ymmartaminen-g3548-5"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-substantiivi",
+   "slug": "substantiivi-ja-adjektiivi-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Substantiivit ja adjektiivit",
+   "metaTitle": "Substantiivi ja adjektiivi 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: tunnista substantiivi ja adjektiivi, yleisnimi vai erisnimi, yksikkö ja monikko, taivutus ja vertailumuodot.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293",
+      "G1-300"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:common-and-proper-nouns",
+     "types": [
+      "G3-013"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:noun-four-forms",
+     "types": [
+      "G3-151"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:what-the-ending-tells",
+     "types": [
+      "G3-014"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:adjective-suffixes-ig-lich",
+     "types": [
+      "G3-984"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kantasana-ja-johdokset-g3984-2",
+      "kantasana-ja-johdokset-g3984-5"
+     ]
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-486"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#substantiivi-verbi-vai-adjektiivi",
+     "types": [
+      "G2-275",
+      "G2-286"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-sadut",
+   "slug": "sadut-ja-tarinat-maailmalta-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Satuja ja tarinoita maailmalta",
+   "metaTitle": "Sadut 3. luokka: lue ja kirjoita | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kansansadun piirteet, taikasatu, eläinsatu vai paikallistarina, satuja eri maista, kirjailijoita ja oma satu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-tarina-vai-tieto",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-passimuurilla",
+      "minikirjat-k629-vinopikkuastia",
+      "minikirjat-k629-linnajossaasutaan",
+      "minikirjat-k631-passimuurilla"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso H",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3684",
+      "luetun-ymmartaminen-g3684-2",
+      "luetun-ymmartaminen-helppo-g3684-9",
+      "luetun-ymmartaminen-vaikea-g3684-12"
+     ]
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-verbi",
+   "slug": "verbit-3-luokka-persoonamuodot-ja-aikamuodot",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Verbit: persoonat ja aikamuodot",
+   "metaTitle": "Verbit 3. luokka: persoona- ja aikamuodot | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: verbin perusmuoto, minä, sinä ja hän, me, te ja he, nyt ja eilen, kielteinen lause ja teksti toiseen aikamuotoon.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#persoonamuodot-mina-luen-sina-luet-han",
+     "types": [
+      "G2-317",
+      "G2-334"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#verbit-lauseissa-olla-tulla-menna-ja",
+     "types": [
+      "G2-335",
+      "G2-336"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "2:verb-forms#taivuta-verbi-me-te-ja-he",
+     "types": [
+      "G2-485"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:negative-sentences",
+     "types": [
+      "G1-063"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-654"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "verbin-persoonamuodot-g3060",
+      "verbin-persoonamuodot-g3060-5"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-sanaluokat",
+   "slug": "sanaluokat-3-luokka-numeraalit-ja-pronominit",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Numeraalit, pronominit ja kaikki sanaluokat",
+   "metaTitle": "Sanaluokat 3. luokka: harjoituksia | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: numeraalit, persoonapronominit, hän ja he lauseessa, sanojen lajittelu, sanaluokat tekstissä ja hassut sanat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:numerals",
+     "types": [
+      "G3-015"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352",
+      "G1-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-353",
+      "G2-355"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "2:word-classes",
+     "id": "2:word-classes#lajittele-sanat-sanaluokkiin",
+     "types": [
+      "G2-285",
+      "G2-287"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:parts-of-speech",
+     "id": "3:parts-of-speech#hassut-sanat-mihin-sanaluokkaan-ne-kuuluvat",
+     "types": [
+      "G3-454"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-tarina",
+   "slug": "tarinan-kirjoittaminen-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Kirjoitan jännittävän tarinan",
+   "metaTitle": "Tarinan kirjoittaminen 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kiinnostava aloitus, tapahtumapaikan kuvaus, suunnitelma, kappaleet, lopetus, muokkaaminen ja rakentava palaute.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasarjat-g3744",
+      "kuvasarjat-g3744-3"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-miten-tarina-paattyy",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-lainattumaalivahti",
+      "minikirjat-k629-kaksitoistavastaanyksitoista",
+      "minikirjat-k629-tahtijokaliikkuu",
+      "minikirjat-k631-lainattumaalivahti"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso H",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3745",
+      "kuvasta-kirjoittaminen-g3745-5"
+     ]
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "kuvasarjat-g3748",
+      "kuvasarjat-helppo-g3748-7"
+     ]
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "lauseen-rakentaminen-g3746",
+      "lauseen-rakentaminen-g3746-3",
+      "lauseen-rakentaminen-helppo-g3746-8"
+     ]
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3837",
+      "luetun-ymmartaminen-vaikea-g3837-13"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lauseen-rakentaminen-g3749",
+      "lauseen-rakentaminen-helppo-g3749-7"
+     ]
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#kaksi-tahtea-ja-toive-rakentava-palaute",
+     "types": [
+      "G3-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "fi3-ai-oikeinkirjoitus",
+   "slug": "oikeinkirjoitus-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Oikeinkirjoitus: sanoja, joissa pitää miettiä",
+   "metaTitle": "Oikeinkirjoitus 3. luokka: harjoituksia | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: vaikeat tutut sanat, lukija ja lattia, astevaihtelu, yhdyssanat, yhdysmerkki, iso alkukirjain ja virkesanelu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "oikeinkirjoitus-g3770",
+      "oikeinkirjoitus-helppo-g3770-8"
+     ]
+    },
+    {
+     "point": "3:ia-or-ija",
+     "types": [
+      "G3-016"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:double-consonant-before-ending",
+     "types": [
+      "G3-154"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:compound-nouns-and-linking-letters",
+     "types": [
+      "G3-441"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "yhdyssanat-g3441",
+      "yhdyssanat-g3441-5"
+     ]
+    },
+    {
+     "point": "3:hyphen-in-compounds",
+     "types": [
+      "G3-017"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "oikeinkirjoitus-g3017",
+      "oikeinkirjoitus-g3017-3"
+     ]
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "iso-alkukirjain-ja-valimerkit-g3769",
+      "iso-alkukirjain-ja-valimerkit-g3769-4"
+     ]
+    },
+    {
+     "point": "3:sentence-dictation",
+     "types": [
+      "G3-103"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "oikeinkirjoitus-g3668-4",
+      "oikeinkirjoitus-g3668-3",
+      "oikeinkirjoitus-vaikea-g3668-13"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-valimerkit",
+   "slug": "valimerkit-ja-vuorosanat-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Välimerkit ja vuorosanat",
+   "metaTitle": "Vuorosanat ja välimerkit 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: lopetusmerkit omassa tekstissä, pilkku luettelossa ja ennen että-sanaa, vuorosanat lainausmerkein ja sidesanat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:comma-before-men",
+     "types": [
+      "G3-156"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "3:dialogue-and-description#johtolause-alussa-tai-lopussa",
+     "types": [
+      "G3-664"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-puhe",
+   "slug": "suullinen-esitys-ja-keskustelu-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Keskustelen, perustelen ja esitän",
+   "metaTitle": "Esitelmä ja keskustelu 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: perustele mielipide, vie keskustelua eteenpäin, kuuntele ydinasia, neuvo tie ja pidä esitelmä avainsanojen avulla.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-976"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-kielet",
+   "slug": "murteet-ja-kielet-suomessa-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Kieli elää: murteet, sukukielet ja kansalliskielet",
+   "metaTitle": "Murteet ja sukukielet 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikko: puhekieli ja kirjakieli, Suomen murteita, suomi ja viro, sama sana monella kielellä ja ruotsi toisena kansalliskielenä.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-707"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:finnish-and-its-relatives",
+     "types": [
+      "G3-045"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "noHard": [
+      "G3-045"
+     ]
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasanasto-g3986",
+      "kuvasanasto-g3986-2",
+      "kuvasanasto-helppo-g3986-10"
+     ]
+    },
+    {
+     "point": "3:compare-languages",
+     "id": "3:compare-languages#ruotsi-suomen-toinen-kansalliskieli",
+     "types": [
+      "G3-986"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasanasto-g3986-4",
+      "kuvasanasto-g3986-5",
+      "kuvasanasto-helppo-g3986-7",
+      "kuvasanasto-vaikea-g3986-13"
+     ]
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "fi3-ai-kalevala",
+   "slug": "kalevala-loitsut-ja-sananlaskut-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Kalevala, loitsut ja sananlaskut",
+   "metaTitle": "Kalevala alakoulu: 3. luokka, loitsut | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa Kalevalan päivän aikaan: Kalevalan tarinoita, oma loitsu, sananlaskuja, arvoituksia, sanaleikkejä ja kansanlaulu.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:kalevala-tales",
+     "types": [
+      "G3-018"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-aarteita-ja-soittimia",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-yhdeksanlukkoa",
+      "minikirjat-k629-keisarinnanlaiva",
+      "minikirjat-k629-mikasoittimessavarisee",
+      "minikirjat-k631-yhdeksanlukkoa"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso I",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:write-a-spell",
+     "types": [
+      "G3-019"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3019",
+      "kuvasta-kirjoittaminen-g3019-4",
+      "kuvasta-kirjoittaminen-helppo-g3019-7",
+      "kuvasta-kirjoittaminen-vaikea-g3019-15"
+     ]
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "riimisanat-g3755",
+      "riimisanat-g3755-5",
+      "riimisanat-helppo-g3755-9"
+     ]
+    },
+    {
+     "point": "3:song-lyrics",
+     "types": [
+      "G3-158"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:wordplay",
+     "types": [
+      "G3-157"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-runo-naytelma",
+   "slug": "runo-naytelma-ja-sarjakuva-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Runo, näytelmä ja sarjakuva",
+   "metaTitle": "Näytelmä ja sarjakuva 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: oma runo, sarjakuvan keinot, eläinsatu sarjakuvana, pysäytyskuvat, pieni näytelmä, juliste ja esitys yleisölle.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3756-2",
+      "kuvasta-kirjoittaminen-g3756-3",
+      "kuvasta-kirjoittaminen-helppo-g3756-8",
+      "kuvasta-kirjoittaminen-vaikea-g3756-12"
+     ]
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3758",
+      "luetun-ymmartaminen-g3758-5",
+      "luetun-ymmartaminen-vaikea-g3758-15"
+     ]
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "3:comics-and-picture-books#elainsadusta-sarjakuvaksi",
+     "types": [
+      "G3-266"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g3688-2",
+      "tunnetaidot-g3688-5"
+     ]
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "luetun-ymmartaminen-g3689-2",
+      "luetun-ymmartaminen-g3689-5"
+     ]
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3783-2",
+      "kuvasta-kirjoittaminen-g3783-4",
+      "kuvasta-kirjoittaminen-vaikea-g3783-13"
+     ]
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "luetun-ymmartaminen-g3687",
+      "luetun-ymmartaminen-g3687-5",
+      "luetun-ymmartaminen-helppo-g3687-7"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-tieto",
+   "slug": "tiedonhaku-ja-tietoteksti-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Etsin tietoa ja kirjoitan tietotekstin",
+   "metaTitle": "Tiedonhaku ja tietoteksti 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: lue tietoteksti, käytä hakemistoa, hae verkosta, arvioi lähdettä, tee muistiinpanoja ja kirjoita omin sanoin.",
+   "endDays": 1,
+   "lessons": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3760",
+      "luetun-ymmartaminen-g3760-5",
+      "luetun-ymmartaminen-helppo-g3760-7"
+     ]
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3761",
+      "luetun-ymmartaminen-g3761-2",
+      "luetun-ymmartaminen-helppo-g3761-7",
+      "luetun-ymmartaminen-vaikea-g3761-12"
+     ]
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3765",
+      "luetun-ymmartaminen-g3765-3",
+      "luetun-ymmartaminen-vaikea-g3765-14"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-kysy-kuin-tutkija",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-ilmapallojokamittaasaan",
+      "minikirjat-k629-puoliksisuolainen",
+      "minikirjat-k629-laivakiipeaajaalle",
+      "minikirjat-k631-ilmapallojokamittaasaan"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, taso I",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3762",
+      "luetun-ymmartaminen-g3762-2"
+     ]
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3763",
+      "luetun-ymmartaminen-g3763-3",
+      "luetun-ymmartaminen-helppo-g3763-7"
+     ]
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3764",
+      "luetun-ymmartaminen-g3764-3",
+      "luetun-ymmartaminen-vaikea-g3764-12"
+     ]
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3766",
+      "kuvasta-kirjoittaminen-g3766-2",
+      "kuvasta-kirjoittaminen-helppo-g3766-8"
+     ]
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lauseen-rakentaminen-g3683",
+      "lauseen-rakentaminen-g3683-3",
+      "lauseen-rakentaminen-vaikea-g3683-12"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-sanat",
+   "slug": "sanavarasto-ja-johdokset-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sanojen rakenne ja sanakirja",
+   "metaTitle": "Johdokset ja sanakirja 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: mennä ja katsoa eri sanoin, tekijän nimet, johdokset, sanan osat, sanakirjan käyttö ja vanhat ja uudet sanat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kantasana-ja-johdokset-g3399",
+      "kantasana-ja-johdokset-g3399-5"
+     ]
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kantasana-ja-johdokset-g3450",
+      "kantasana-ja-johdokset-g3450-2",
+      "kantasana-ja-johdokset-helppo-g3450-8"
+     ]
+    },
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "synonyymit-g3397",
+      "synonyymit-g3397-5"
+     ]
+    },
+    {
+     "point": "3:abc-order-third-letter",
+     "types": [
+      "G3-972"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "aakkosjarjestys-g3972",
+      "aakkosjarjestys-g3972-5"
+     ]
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "aakkosjarjestys-g3772",
+      "aakkosjarjestys-g3772-2",
+      "aakkosjarjestys-helppo-g3772-6"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-sanat-matkustavat",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-pyorailmanpolkimia",
+      "minikirjat-k629-pullamaailmalta",
+      "minikirjat-k629-savuapellonylla",
+      "minikirjat-k631-pyorailmanpolkimia"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, tasot H ja I",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:old-and-new-words",
+     "types": [
+      "G3-113"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "synonyymit-g3113",
+      "synonyymit-g3113-5"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-teksteja",
+   "slug": "kirje-arvostelu-ja-mielipide-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Kirjoitan jollekulle: kirje, arvostelu ja mielipide",
+   "metaTitle": "Mielipide ja kirja-arvostelu 3. lk | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kirje ja kutsu, kenelle kirjoitan, kirja-arvostelu, mielipide perusteluineen, tarkka kuvaus, ohje ja uutinen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3704",
+      "kuvasta-kirjoittaminen-g3704-5"
+     ]
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3779",
+      "kuvasta-kirjoittaminen-g3779-4",
+      "kuvasta-kirjoittaminen-helppo-g3779-7",
+      "kuvasta-kirjoittaminen-vaikea-g3779-13"
+     ]
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3705",
+      "luetun-ymmartaminen-g3705-3"
+     ]
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasarjat-g3706",
+      "kuvasarjat-g3706-5",
+      "kuvasarjat-helppo-g3706-7"
+     ]
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3703",
+      "kuvasta-kirjoittaminen-g3703-3",
+      "kuvasta-kirjoittaminen-helppo-g3703-7",
+      "kuvasta-kirjoittaminen-vaikea-g3703-12"
+     ]
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3780",
+      "kuvasta-kirjoittaminen-g3780-4"
+     ]
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "id": "3:opinion-and-reasons#mielipidekirjoitus-minun-mielestani",
+     "types": [
+      "G3-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lauseen-rakentaminen-g3694",
+      "lauseen-rakentaminen-g3694-5",
+      "lauseen-rakentaminen-helppo-g3694-10"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "fi3-ai-verkko",
+   "slug": "nappaintaidot-ja-viestit-3-luokka",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Kirjoitan koneella, verkkoon ja puhtaaksi",
+   "metaTitle": "Näppäintaidot ja viestit 3. luokka | Tuntisuunnitelma",
+   "metaDescription": "Äidinkieli, 3. luokka, {L} tuntia, {W} viikkoa: kirjoita ja muokkaa koneella, ajattele lukijaa verkossa, tarkista väite, kysy lupa kuvaan ja kirjoita puhtaaksi.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lauseen-rakentaminen-g3781",
+      "lauseen-rakentaminen-g3781-5"
+     ]
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "3:write-for-a-reader#kuka-viestini-lukee-kirjoitan-verkkoon",
+     "types": [
+      "G3-784"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g3784",
+      "tunnetaidot-g3784-5",
+      "tunnetaidot-helppo-g3784-7"
+     ]
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "tunnetaidot-g3816",
+      "tunnetaidot-g3816-4"
+     ]
+    },
+    {
+     "point": "3:check-a-claim",
+     "types": [
+      "G3-047"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3047",
+      "luetun-ymmartaminen-g3047-3"
+     ]
+    },
+    {
+     "point": "3:ask-permission-and-name-the-maker",
+     "types": [
+      "G3-020"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "luetun-ymmartaminen-g3020",
+      "luetun-ymmartaminen-g3020-4"
+     ]
+    },
+    {
+     "point": "3:check-my-handwriting",
+     "types": [
+      "G3-459"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kaunokirjoitus-g3459",
+      "kaunokirjoitus-g3459-2"
+     ]
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "kuvasta-kirjoittaminen-g3782-4",
+      "kuvasta-kirjoittaminen-g3782"
+     ]
+    },
+    {
+     "point": "K:read-picture-book",
+     "id": "K:read-picture-book#minikirjat-kesan-lukupino",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "minikirjat-k629-kevatkaveleepohjoiseen",
+      "minikirjat-k629-tanssinayttaatien",
+      "minikirjat-k629-suonappaasaappaan",
+      "minikirjat-k631-kevatkaveleepohjoiseen"
+     ],
+     "titles": {
+      "K-629": "Kuvallinen minikirja, tasot H ja I",
+      "K-631": "Lue ja juttele"
+     },
+     "exitType": "K-629"
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
   }
  ],
  "plans": [
@@ -16093,6 +22000,114 @@
    ]
   },
   {
+   "id": "plan-k-math",
+   "slug": "vuosisuunnitelma-matematiikka-esiopetus",
+   "grade": "K",
+   "subject": "math",
+   "title": "Matematiikka esiopetuksessa: vuosisuunnitelma {weeks} toimintaviikolle",
+   "metaTitle": "Esiopetuksen vuosisuunnitelma: matematiikka",
+   "metaDescription": "Esiopetuksen vuosisuunnitelma matematiikkaan: {units} jaksoa syksystä kevääseen, noin {weeks} toimintaviikkoa, leikit, tuokiot ja tulostettavat tehtävät.",
+   "units": [
+    "fik-ma-sijainti-ja-koko",
+    "fik-ma-lukumaarat-0-10",
+    "fik-ma-enemman-vahemman",
+    "fik-ma-muodot-ja-rakentelu",
+    "fik-ma-saannot-ja-reitit",
+    "fik-ma-numerot-ja-lukujono",
+    "fik-ma-piiloleikit",
+    "fik-ma-lisaa-ota-pois-jaa",
+    "fik-ma-mittaaminen",
+    "fik-ma-paiva-viikko-tieto",
+    "fik-ma-luvut-11-20",
+    "fik-ma-pelit-ja-kauppa"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 20,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
+   ]
+  },
+  {
+   "id": "plan-k-literacy",
+   "slug": "vuosisuunnitelma-kieli-esiopetus",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Kieli esiopetuksessa: vuosisuunnitelma {weeks} toimintaviikolle",
+   "metaTitle": "Esiopetuksen kieli: vuosisuunnitelma {units} jaksossa",
+   "metaDescription": "Esiopetuksen vuosisuunnitelma kieleen: {units} jaksoa kuunteluleikeistä, loruista ja saduista omaan eskarikirjaan, {weeks} toimintaviikkoa, tuokiot viikoittain.",
+   "units": [
+    "fik-kie-kuuntelu",
+    "fik-kie-nimi",
+    "fik-kie-lorut",
+    "fik-kie-kyna",
+    "fik-kie-tavut",
+    "fik-kie-sadut",
+    "fik-kie-kirjat",
+    "fik-kie-sanat",
+    "fik-kie-kielet",
+    "fik-kie-kertominen",
+    "fik-kie-aanteet",
+    "fik-kie-kirjaimet",
+    "fik-kie-leikkikirjoitus",
+    "fik-kie-tieto",
+    "fik-kie-ilmaisu",
+    "fik-kie-lukemaan",
+    "fik-kie-eskarikirja"
+   ]
+  },
+  {
+   "id": "plan-k-science",
+   "slug": "vuosisuunnitelma-ymparisto-ja-terveys-esiopetus",
+   "grade": "K",
+   "subject": "science",
+   "title": "Ympäristö, tekniikka ja terveys, esiopetus: vuosisuunnitelma {weeks} viikolle",
+   "metaTitle": "Esiopetuksen vuosisuunnitelma: luonto ja terveys",
+   "metaDescription": "Esiopetuksen vuosisuunnitelma: {units} jaksoa syksyn metsästä pieniin tutkijoihin ja turvataitoihin, noin {weeks} viikkoa, tuokiot ja arkit viikoittain.",
+   "units": [
+    "fik-ymp-syksy",
+    "fik-ymp-ruoka",
+    "fik-ymp-valo",
+    "fik-ymp-keho",
+    "fik-ymp-talvi",
+    "fik-ymp-tutkijat",
+    "fik-ymp-tekniikka",
+    "fik-ymp-kevat",
+    "fik-ymp-turvassa"
+   ]
+  },
+  {
+   "id": "plan-k-social",
+   "slug": "vuosisuunnitelma-mina-ja-meidan-yhteisomme-esiopetus",
+   "grade": "K",
+   "subject": "social",
+   "title": "Minä ja meidän yhteisömme, esiopetus: vuosisuunnitelma {weeks} viikolle",
+   "metaTitle": "Minä ja meidän yhteisömme: vuosisuunnitelma",
+   "metaDescription": "Esiopetuksen vuosisuunnitelma: {units} jaksoa ryhmäytymisestä tunnetaitoihin, juhliin, mediaan ja koulun aloitukseen, noin {weeks} viikkoa, tuokiot viikoittain.",
+   "units": [
+    "fik-yht-ryhma",
+    "fik-yht-tunteet",
+    "fik-yht-perhe-ja-ennen",
+    "fik-yht-oikeudet",
+    "fik-kat-juhlat",
+    "fik-yht-lahella",
+    "fik-yht-media-ja-kauppa",
+    "fik-yht-kohti-koulua"
+   ]
+  },
+  {
    "id": "plan-2-science",
    "slug": "vuosisuunnitelma-ymparistooppi-2-luokka",
    "grade": "2",
@@ -16173,6 +22188,52 @@
     "fi3-yht-oikeudet",
     "fi3-yht-kotiseutu",
     "fi3-yht-media-ja-raha"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "vuosisuunnitelma-aidinkieli-3-luokka",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Äidinkieli ja kirjallisuus, 3. luokka: vuosisuunnitelma {weeks} kouluviikolle",
+   "metaTitle": "Äidinkielen vuosisuunnitelma, 3. luokka",
+   "metaDescription": "Äidinkielen vuosisuunnitelma 3. luokalle: {units} jaksoa kirjan valinnasta mielipidekirjoitukseen, noin {weeks} kouluviikkoa, oppitunnit ja kartoitukset jaksoittain.",
+   "units": [
+    "fi3-ai-kirjat",
+    "fi3-ai-strategiat",
+    "fi3-ai-substantiivi",
+    "fi3-ai-sadut",
+    "fi3-ai-verbi",
+    "fi3-ai-sanaluokat",
+    "fi3-ai-tarina",
+    "fi3-ai-oikeinkirjoitus",
+    "fi3-ai-valimerkit",
+    "fi3-ai-puhe",
+    "fi3-ai-kielet",
+    "fi3-ai-kalevala",
+    "fi3-ai-runo-naytelma",
+    "fi3-ai-tieto",
+    "fi3-ai-sanat",
+    "fi3-ai-teksteja",
+    "fi3-ai-verkko"
+   ],
+   "free": [
+    {
+     "week": 1,
+     "what": "start"
+    },
+    {
+     "week": 19,
+     "what": "middle"
+    },
+    {
+     "week": 37,
+     "what": "end"
+    },
+    {
+     "week": 38,
+     "what": "spare"
+    }
    ]
   }
  ],

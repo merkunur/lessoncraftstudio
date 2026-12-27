@@ -1,0 +1,378 @@
+{
+ "$comment": "Rulings for the observations of esiopetus, language (batch fi-units-lit-k, 2026-12-27); laid over lists/fi.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "drop": {
+  "fik-kie-kuuntelu": {
+   "K:greet-ask-and-tell": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:whole-body-listening": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:talk-rules": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:listen-and-follow-directions": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "fik-kie-nimi": {
+   "K:all-about-me-personal": "[fi-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:letter-formation#kirjoitan-nimeni": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:type-my-name": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:all-about-me-personal#tallainen-mina-olen": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-lorut": {
+   "K:rhyme-and-beat-in-poems": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:rhyme#riimimuistipeli": "[fi-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:finish-the-rhyme": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:rhyme#mika-ei-rimmaa": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:finger-rhymes": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "fik-kie-kyna": {
+   "K:pre-writing-strokes": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pre-writing-strokes#siksakkia-vuorten-yli": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pre-writing-strokes#aaltoja-vedessa": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pre-writing-strokes#silmukoita-ja-spiraaleja": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:pre-writing-strokes#leikkaan-viivoja-pitkin": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:pre-writing-strokes#taydenna-kuvat": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-tavut": {
+   "K:count-syllables#tavukortit-taputa-hyppaa-ja-laske": "[fi-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:syllable-blend-take-away-swap": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:how-many-words": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "fik-kie-sadut": {
+   "K:story-sequencing": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:retell-beginning-middle-end": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:compare-two-stories": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:fairy-tale-fable-rhyme": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:story-sequencing#ensin-sitten-ja-lopuksi": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "fik-kie-kirjat": {
+   "K:book-parts": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:story-who-where": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:story-reminds-me-of": "[fi-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:fact-book-or-story-book": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:opinion-favorite-why": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:choose-a-book-and-read": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-sanat": {
+   "K:category-odd-one-out": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:opposites": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:real-life-word-connections": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:act-out-verbs": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch."
+  },
+  "fik-kie-kielet": {
+   "K:bilingual-cards#kaksikieliset-kuvakortit": "[fi-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms.",
+   "K:words-affect-others#sanat-ilahduttavat-ja-satuttavat": "[fi-units-lit-k] Kind and hurtful words are not asked of a single child: what a word does depends on who says it and how; the group talks about it.",
+   "K:keep-a-conversation-going": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson."
+  },
+  "fik-kie-kertominen": {
+   "K:tell-an-experience": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:make-the-sentence-longer": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:follow-steps-in-order": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:speak-clearly": "[fi-units-lit-k] A feeling and its reason are never judged: every answer is right.",
+   "K:small-moment-draw-write": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-aanteet": {
+   "K:beginning-sounds#lajittele-kuvat-alkuaanteen-mukaan": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:push-the-sounds": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:segment-phonemes#montako-aannetta-kuulet": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:sound-position#sanan-viimeinen-aanne": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:digraphs-k": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "fik-kie-kirjaimet": {
+   "K:left-to-right": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:letter-case": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:beginning-sounds#viikon-kirjain-kirjainjahti": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:letter-formation#jaljennan-isoja-kirjaimia": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:alphabet-order#aakkosjuna": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:spoken-written-words#yksi-sana-yksi-ruutu": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most."
+  },
+  "fik-kie-leikkikirjoitus": {
+   "K:write-for-a-reason": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:label-first-sounds": "[fi-units-lit-k] What this lesson is about is seen or heard while the child is busy: the part in which the adult watches looks at it, or the text of the lesson says what to watch.",
+   "K:word-sentence-tracing#ensimmaisia-sanojani": "[fi-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:class-thank-you-note": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-tieto": {
+   "K:pictures-and-text": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:numbered-steps-how-to": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:posters-persuade": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:is-it-true-in-media": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:what-to-share-online": "[fi-units-lit-k] Asking for leave is practised in play and seen when a picture is taken; a card would only ask for the sentence of the rule."
+  },
+  "fik-kie-ilmaisu": {
+   "K:picture-talk": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:pictures-and-words": "[fi-units-lit-k] Length: an observation has one to four small parts with pictures and one part in which the child does something; this lesson is of the same kind or is not among those that show most.",
+   "K:film-storyboard": "[fi-units-lit-k] Every answer of the child is right here: there is no key."
+  },
+  "fik-kie-lukemaan": {
+   "K:segment-phonemes#aanteet-laatikoihin": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson.",
+   "K:word-picture-match#kuvamuistipeli-sana-ja-kuva": "[fi-units-lit-k] A sheet with cards to cut out or to play with: it does not give two forms."
+  },
+  "fik-kie-eskarikirja": {
+   "K:word-picture-match#oma-kuvasanakirjani": "[fi-units-lit-k] Every answer of the child is right here: there is no key.",
+   "K:read-picture-book#varitan-ja-luen-oman-pikkukirjan": "[fi-units-lit-k] The last part of the observation, in which the adult listens or watches, looks at this lesson."
+  }
+ },
+ "instruction": {
+  "K-903": "Kuuntele ääni. Ympyröi kuva.",
+  "K-930": "Kuuntele, mitä tapahtuu. Ympyröi ääni, joka sopii.",
+  "K-736": "Taputa nimi. Ympyröi yhtä monta täplää.",
+  "K-928": "Kuuntele koko arvoitus. Ympyröi kuva.",
+  "K-232": "Kuuntele, mikä sana rimmaa. Ympyröi kuva.",
+  "K-914": "Kuuntele sanat. Onko sana sama vai eri? Ympyröi.",
+  "K-422": "Katso viivoja. Ympyröi oikea.",
+  "K-421": "Katso viivoja ja muotoja. Ympyröi oikea.",
+  "K-234": "Taputa sana. Ympyröi yhtä monta täplää.",
+  "K-904": "Taputa sanat. Ympyröi kuva.",
+  "K-915": "Yhdistä kaksi sanaa. Ympyröi kuva.",
+  "K-940": "Kuuntele satua. Ympyröi kuva.",
+  "K-944": "Kuka sadussa puhuu? Ympyröi kuva.",
+  "K-926": "Kuuntele uusi sana. Ympyröi kuva.",
+  "K-942": "Kuuntele, mikä on pulma. Ympyröi kuva.",
+  "K-235": "Kuuntele sanat. Mikä kuuluu joukkoon? Ympyröi kuva.",
+  "K-909": "Kuuntele koko lause. Ympyröi kuva.",
+  "K-199": "Kuuntele, missä kissa on. Ympyröi kuva.",
+  "K-875": "Kuuntele: yksi vai monta? Ympyröi kuva.",
+  "K-906": "Kuuntele sana kahdella kielellä. Ympyröi kuva.",
+  "K-856": "Kuuntele lauseen ensimmäinen sana. Ympyröi puhuja.",
+  "K-932": "Kuuntele, mitä on tapahtunut. Ympyröi kuva.",
+  "K-907": "Kuuntele tarkasti. Ympyröi peukalo: kyllä tai ei.",
+  "K-535": "Kuuntele sanan alku. Ympyröi kuva.",
+  "K-908": "Kuuntele robottia. Ympyröi kuva.",
+  "K-326": "Kuuntele tavut. Ympyröi oikea paikka.",
+  "K-905": "Kuuntele ja etsi kyltti. Ympyröi.",
+  "K-229": "Katso laatikon kirjainta. Etsi sama ja ympyröi.",
+  "K-857": "Katso avaimesta. Ympyröi kirjain.",
+  "K-739": "Miten viesti kulkee? Ympyröi kuva.",
+  "K-945": "Kuuntele teksti. Ympyröi kuva.",
+  "K-948": "Kirja, elokuva vai äänikirja? Ympyröi.",
+  "K-084": "Kuuntele tarinan ääniä. Ympyröi kuva.",
+  "K-086": "Kuuntele leikin ohje. Ympyröi kuva.",
+  "K-324": "Kuuntele sanan alku. Ympyröi sana.",
+  "K-306": "Kuuntele sanan loppu. Ympyröi kuva.",
+  "K-569": "Kuuntele bingon vihje. Ympyröi kuva.",
+  "K-881": "Kuuntele, mitä lapsi kertoo sivustaan. Ympyröi kuva.",
+  "K-345": "Kuuntele molemmat lauseet. Ympyröi kuva."
+ },
+ "take": {
+  "K-903": 3,
+  "K-930": 3,
+  "K-736": 3,
+  "K-928": 3,
+  "K-232": 3,
+  "K-914": 3,
+  "K-422": 3,
+  "K-421": 3,
+  "K-234": 3,
+  "K-904": 2,
+  "K-915": 2,
+  "K-940": 3,
+  "K-944": 3,
+  "K-926": 3,
+  "K-942": 3,
+  "K-235": 2,
+  "K-909": 2,
+  "K-199": 2,
+  "K-875": 2,
+  "K-906": 3,
+  "K-856": 3,
+  "K-932": 3,
+  "K-907": 4,
+  "K-535": 3,
+  "K-908": 2,
+  "K-326": 3,
+  "K-905": 3,
+  "K-229": 3,
+  "K-857": 2,
+  "K-739": 3,
+  "K-945": 2,
+  "K-948": 3,
+  "K-084": 2,
+  "K-086": 3,
+  "K-324": 3,
+  "K-306": 2,
+  "K-569": 2,
+  "K-881": 3,
+  "K-345": 2
+ },
+ "takeYear": {
+  "K-903": 2,
+  "K-232": 2,
+  "K-928": 2,
+  "K-234": 3,
+  "K-904": 2,
+  "K-940": 2,
+  "K-926": 2,
+  "K-942": 2,
+  "K-235": 2,
+  "K-909": 2,
+  "K-535": 2,
+  "K-908": 2,
+  "K-905": 2,
+  "K-739": 2,
+  "K-945": 2,
+  "K-948": 3,
+  "K-875": 2
+ },
+ "dropType": {
+  "K-042": "The things of the sorting page are for one child and a table; the card asks for one word that belongs (K-235).",
+  "K-233": "The child would write the number of claps; in esiopetus it circles dots (K-234).",
+  "K-352": "The card asks which word rhymes (K-232).",
+  "K-327": "The card asks for one letter among three (K-229).",
+  "K-347": "The cards to cut out give no two forms; the card asks for one word among three (K-324).",
+  "K-288": "One word of two gives a child a half chance; the card has three pictures (K-306).",
+  "K-574": "The caller cards belong to the game; the card gives a hint for a picture (K-569)."
+ },
+ "kindAttr": {
+  "K-930": "part",
+  "K-736": "part",
+  "K-914": "part",
+  "K-234": "part",
+  "K-904": "part",
+  "K-875": "part",
+  "K-856": "part",
+  "K-907": "part",
+  "K-326": "part",
+  "K-948": "part",
+  "K-084": "part",
+  "K-306": "part"
+ },
+ "mixKinds": [
+  "K-930",
+  "K-736",
+  "K-914",
+  "K-234",
+  "K-904",
+  "K-875",
+  "K-856",
+  "K-907",
+  "K-326",
+  "K-948",
+  "K-084",
+  "K-306"
+ ],
+ "listenMark": "^(fik-kie-|year-k-literacy-)",
+ "shapesOk": [
+  "K-903",
+  "K-930",
+  "K-736",
+  "K-928",
+  "K-232",
+  "K-914",
+  "K-422",
+  "K-421",
+  "K-234",
+  "K-904",
+  "K-915",
+  "K-940",
+  "K-944",
+  "K-926",
+  "K-942",
+  "K-235",
+  "K-909",
+  "K-199",
+  "K-875",
+  "K-906",
+  "K-856",
+  "K-932",
+  "K-907",
+  "K-535",
+  "K-908",
+  "K-326",
+  "K-905",
+  "K-229",
+  "K-857",
+  "K-739",
+  "K-945",
+  "K-948",
+  "K-084",
+  "K-086",
+  "K-324",
+  "K-306",
+  "K-569",
+  "K-881",
+  "K-345"
+ ],
+ "otherKinds": "^(fik-kie-|year-k-literacy-)",
+ "kindOrder": {
+  "fik-kie-tavut|K-234": {
+   "A": [
+    "choose 1 ·kaksi",
+    "choose 1 ·yksi",
+    "choose 1 ·kolme"
+   ],
+   "B": [
+    "choose 1 ·kolme",
+    "choose 1 ·yksi",
+    "choose 1 ·kaksi"
+   ]
+  },
+  "fik-kie-nimi|K-736": {
+   "A": [
+    "choose 1 ·kaksi",
+    "choose 1 ·kolme",
+    "choose 1 ·yksi"
+   ],
+   "B": [
+    "choose 1 ·yksi",
+    "choose 1 ·kolme",
+    "choose 1 ·kaksi"
+   ]
+  },
+  "fik-kie-kielet|K-856": {
+   "A": [
+    "choose 1 ·Leo",
+    "choose 1 ·Aino",
+    "choose 1 ·Venla"
+   ],
+   "B": [
+    "choose 1 ·Venla",
+    "choose 1 ·Aino",
+    "choose 1 ·Leo"
+   ]
+  },
+  "fik-kie-aanteet|K-326": {
+   "A": [
+    "choose 1 ·keskellä",
+    "choose 1 ·alussa",
+    "choose 1 ·lopussa"
+   ],
+   "B": [
+    "choose 1 ·lopussa",
+    "choose 1 ·alussa",
+    "choose 1 ·keskellä"
+   ]
+  },
+  "fik-kie-tieto|K-948": {
+   "A": [
+    "choose 1 ·elokuva",
+    "choose 1 ·kirja",
+    "choose 1 ·äänikirja"
+   ],
+   "B": [
+    "choose 1 ·äänikirja",
+    "choose 1 ·elokuva",
+    "choose 1 ·kirja"
+   ]
+  },
+  "year-k-literacy-end|K-948": {
+   "A": [
+    "choose 1 ·kirja",
+    "choose 1 ·äänikirja",
+    "choose 1 ·elokuva"
+   ],
+   "B": [
+    "choose 1 ·elokuva",
+    "choose 1 ·äänikirja",
+    "choose 1 ·kirja"
+   ]
+  },
+  "year-k-literacy-middle|K-234": {
+   "A": [
+    "choose 1 ·yksi",
+    "choose 1 ·kolme",
+    "choose 1 ·kaksi"
+   ],
+   "B": [
+    "choose 1 ·kolme",
+    "choose 1 ·kaksi",
+    "choose 1 ·yksi"
+   ]
+  }
+ }
+}

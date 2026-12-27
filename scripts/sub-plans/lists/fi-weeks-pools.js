@@ -40,3 +40,15 @@ module.exports[2] = { ...(module.exports[2] || {}), ...require('./sub-pool.fi-wo
 
 // (fi-units-world-3)
 module.exports[3] = { ...(module.exports[3] || {}), ...require('./sub-pool.fi-world-3.js') };
+
+// (fi-units-math-k)
+module.exports.K = { ...(module.exports.K || {}), math: require('./sub-pool.fi-math-k.js') };
+
+// (fi-units-lit-k)
+module.exports.K = { ...(module.exports.K || {}), literacy: require('./sub-pool.fi-lit-k.js').pool(require('path').join(__dirname, '../../..')) };
+
+// (fi-units-world-k)
+module.exports.K = { ...(module.exports.K || {}), ...require('./sub-pool.fi-world-k.js') };
+
+// (fi-units-lit-3)
+module.exports[3] = { ...(module.exports[3] || {}), literacy: require('./sub-pool.fi-lit-3.js') };

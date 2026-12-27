@@ -992,6 +992,9 @@
   "G1-495": {
    "family": "phonological-awareness"
   },
+  "G1-502": {
+   "family": "sentence-building"
+  },
   "G1-504": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -1833,6 +1836,10 @@
   },
   "G2-179": {
    "family": "spelling-rules"
+  },
+  "G2-181": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G2-207": {
    "family": "number-charts"
@@ -3042,6 +3049,29 @@
   "G3-004": {
    "family": "sentence-building"
   },
+  "G3-013": {
+   "family": "word-classes"
+  },
+  "G3-014": {
+   "family": "spelling-rules"
+  },
+  "G3-015": {
+   "family": "word-classes"
+  },
+  "G3-016": {
+   "family": "spelling-rules"
+  },
+  "G3-017": {
+   "family": "spelling-rules"
+  },
+  "G3-018": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-020": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G3-021": {
    "family": "animal-fact-file"
   },
@@ -3080,6 +3110,10 @@
   },
   "G3-042": {
    "family": "maps"
+  },
+  "G3-047": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G3-049": {
    "family": "science-sequence"
@@ -3526,6 +3560,9 @@
   "G3-262": {
    "family": "sorting-categories"
   },
+  "G3-266": {
+   "family": "story-sequencing"
+  },
   "G3-269": {
    "family": "alphabetical-order"
   },
@@ -3907,6 +3944,9 @@
   },
   "G3-454": {
    "family": "word-classes"
+  },
+  "G3-459": {
+   "family": "cursive-writing"
   },
   "G3-465": {
    "family": "reading-comprehension",
@@ -4299,8 +4339,18 @@
   "G3-702": {
    "family": "story-sequencing"
   },
+  "G3-703": {
+   "family": "picture-writing"
+  },
   "G3-704": {
    "family": "picture-writing"
+  },
+  "G3-705": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-706": {
+   "family": "story-sequencing"
   },
   "G3-707": {
    "family": "sentence-building"
@@ -4433,6 +4483,9 @@
    "family": "reading-comprehension",
    "kind": "lesson"
   },
+  "G3-753": {
+   "family": "story-sequencing"
+  },
   "G3-754": {
    "family": "reading-comprehension",
    "kind": "lesson"
@@ -4486,6 +4539,9 @@
   },
   "G3-769": {
    "family": "capitals-punctuation"
+  },
+  "G3-770": {
+   "family": "spelling-rules"
   },
   "G3-771": {
    "family": "spelling-rules"
@@ -4813,6 +4869,9 @@
   "K-053": {
    "family": "patterns"
   },
+  "K-054": {
+   "family": "science-sort"
+  },
   "K-057": {
    "family": "visual-matching"
   },
@@ -4887,6 +4946,9 @@
   },
   "K-086": {
    "family": "read-and-do"
+  },
+  "K-087": {
+   "family": "fractions"
   },
   "K-088": {
    "family": "counting-pictures"
@@ -4969,11 +5031,26 @@
   "K-125": {
    "family": "word-building"
   },
+  "K-129": {
+   "family": "counting-pictures"
+  },
+  "K-135": {
+   "family": "measurement"
+  },
   "K-137": {
    "family": "calendar"
   },
+  "K-138": {
+   "family": "telling-time"
+  },
+  "K-139": {
+   "family": "money"
+  },
   "K-140": {
    "family": "position-words"
+  },
+  "K-141": {
+   "family": "sorting-categories"
   },
   "K-143": {
    "family": "counting-pictures"
@@ -4998,6 +5075,9 @@
   },
   "K-153": {
    "family": "geometry"
+  },
+  "K-154": {
+   "family": "patterns"
   },
   "K-156": {
    "family": "all-about-me"
@@ -5025,6 +5105,9 @@
   },
   "K-167": {
    "family": "number-bonds"
+  },
+  "K-181": {
+   "family": "tally-counting"
   },
   "K-183": {
    "family": "maps"
@@ -5968,13 +6051,22 @@
   "K-812": {
    "family": "maps"
   },
+  "K-821": {
+   "family": "word-problems"
+  },
   "K-822": {
    "family": "geometry"
+  },
+  "K-823": {
+   "family": "graphing-data"
   },
   "K-825": {
    "family": "science-sort"
   },
   "K-827": {
+   "family": "science-sort"
+  },
+  "K-829": {
    "family": "science-sort"
   },
   "K-832": {
@@ -6172,6 +6264,12 @@
   },
   "K-954": {
    "family": "counting-pictures"
+  },
+  "K-955": {
+   "family": "find-objects"
+  },
+  "K-956": {
+   "family": "measurement"
   },
   "K-958": {
    "family": "visual-logic"

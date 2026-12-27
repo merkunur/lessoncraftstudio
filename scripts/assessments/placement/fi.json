@@ -463,7 +463,8 @@
    "slug": "lahtotasokartoitus-tavut-ja-sanat",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -554,6 +555,22 @@
      "title": "Sanahirviö: lue pitkä sana osissa",
      "type": "G2-004",
      "grade": "2"
+    },
+    {
+     "unit": "fi3-ai-kirjat",
+     "lesson": "3:characters-actions",
+     "n": 6,
+     "title": "Miltä päähenkilöstä tuntuu?",
+     "type": "G3-739",
+     "grade": "3"
+    },
+    {
+     "unit": "fi3-ai-strategiat",
+     "lesson": "3:events-cause-effect",
+     "n": 6,
+     "title": "Syy ja seuraus tietotekstissä",
+     "type": "G3-501",
+     "grade": "3"
     }
    ]
   },
@@ -564,7 +581,8 @@
    "slug": "lahtotasokartoitus-oikeinkirjoitus",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -639,6 +657,22 @@
      "title": "Yhteen vai erikseen?",
      "type": "G2-001",
      "grade": "2"
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lesson": "3:double-consonant-before-ending",
+     "n": 3,
+     "title": "Kun sana muuttuu keskeltä: tippa, tipan",
+     "type": "G3-154",
+     "grade": "3"
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lesson": "3:hyphen-in-compounds",
+     "n": 5,
+     "title": "Yhdysmerkki yhdyssanassa",
+     "type": "G3-017",
+     "grade": "3"
     }
    ]
   },
@@ -649,7 +683,8 @@
    "slug": "lahtotasokartoitus-lauseiden-kirjoittaminen",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -716,6 +751,22 @@
      "title": "Virkesanelu: kuuntele, kirjoita ja tarkista",
      "type": "G2-180",
      "grade": "2"
+    },
+    {
+     "unit": "fi3-ai-valimerkit",
+     "lesson": "3:commas-in-lists",
+     "n": 2,
+     "title": "Pilkku luettelossa",
+     "type": "G3-768",
+     "grade": "3"
+    },
+    {
+     "unit": "fi3-ai-valimerkit",
+     "lesson": "3:joining-words",
+     "n": 3,
+     "title": "Yhdistä virkkeet: koska, mutta, joten, vaikka",
+     "type": "G3-971",
+     "grade": "3"
     }
    ]
   }

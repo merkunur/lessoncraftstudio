@@ -196,7 +196,7 @@
      "types": [
       "K-105"
      ],
-     "title": "Meidän kylä, kun mummi oli pieni",
+     "title": "Kotipaikkamme ennen ja nyt",
      "line": "ESI.4.3.3.3 ESI.4.3.3.2"
     },
     {
@@ -349,7 +349,7 @@
      "types": [
       "K-779"
      ],
-     "title": "Millä meillä syödään? Haarukka, puikot ja kädet",
+     "title": "Millä syödään? Lusikka, puikot ja kädet",
      "line": "ESI.4.3.5.13 ESI.2.5.2.6 ESI.4.3.5.12"
     }
    ]
@@ -391,15 +391,19 @@
     },
     {
      "point": "K:visit-nearby",
-     "needs": "fi-social-16",
      "title": "Lähdemme lähelle: kirjasto, tori ja teatteri",
-     "line": "ESI.2.5.2.5 ESI.2.5.2.3 ESI.4.3.3.1"
+     "line": "ESI.2.5.2.5 ESI.2.5.2.3 ESI.4.3.3.1",
+     "types": [
+      "K-173"
+     ]
     },
     {
      "point": "K:news-of-the-week",
-     "needs": "fi-social-17",
      "title": "Viikon uutinen: mitä meidän lähellä tapahtuu?",
-     "line": "ESI.4.3.3.4 ESI.4.3.3.5 ESI.2.5.4.1"
+     "line": "ESI.4.3.3.4 ESI.4.3.3.5 ESI.2.5.4.1",
+     "types": [
+      "K-174"
+     ]
     },
     {
      "point": "K:town-and-country",
@@ -440,9 +444,11 @@
    "points": [
     {
      "point": "K:true-tale-or-ad",
-     "needs": "fi-social-18",
      "title": "Totta, tarua vai mainos?",
-     "line": "ESI.4.3.3.6 ESI.4.3.5.14 ESI.2.5.4.3"
+     "line": "ESI.4.3.3.6 ESI.4.3.5.14 ESI.2.5.4.3",
+     "types": [
+      "K-175"
+     ]
     },
     {
      "point": "K:digital-tools-safely",

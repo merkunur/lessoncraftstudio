@@ -1,0 +1,1168 @@
+{
+ "$comment": "What the observations in maths and thinking of esiopetus take (batch fi-units-math-k, 2026-12-27). Laid over lists/fi.json by build-checks.js. Written by drafts/checks.build.js of the batch.",
+ "checkTitle": {
+  "fik-ma-sijainti-ja-koko": "Sijainti ja koko"
+ },
+ "listenMark": "^(fik-(ma|aj)-|year-k-math-)",
+ "pickCards": {
+  "fik-ma-sijainti-ja-koko|K-064": {
+   "A": [
+    "^Missä\\skuvassa\\spallo\\son\\spöydän\\salla\\?.* → pöydän\\salla$",
+    "^Missä\\skuvassa\\skissa\\son\\stuolin\\späällä\\?.* → tuolin\\späällä$"
+   ],
+   "B": [
+    "^Missä\\skuvassa\\snalle\\son\\spöydän\\svieressä\\?.* → pöydän\\svieressä$",
+    "^Missä\\skuvassa\\skoira\\son\\stuolin\\salla\\?.* → tuolin\\salla$"
+   ]
+  },
+  "fik-ma-sijainti-ja-koko|K-032": {
+   "A": [
+    "^Mikä\\spallo\\son\\ssuurin\\?.* → suurin$",
+    "^Mikä\\skala\\son\\spienin\\?.* → pienin$"
+   ],
+   "B": [
+    "^Mikä\\sauto\\son\\ssuurin\\?.* → suurin$",
+    "^Mikä\\somena\\son\\spienin\\?.* → pienin$"
+   ]
+  },
+  "fik-ma-sijainti-ja-koko|K-037": {
+   "A": [
+    "^Mikä\\skynä\\son\\spisin\\?.* → pisin$",
+    "^Mikä\\shuivi\\son\\slyhyin\\?.* → lyhyin$"
+   ],
+   "B": [
+    "^Mikä\\smato\\son\\spisin\\?.* → pisin$",
+    "^Mikä\\snauha\\son\\slyhyin\\?.* → lyhyin$"
+   ]
+  },
+  "fik-ma-lukumaarat-0-10|K-002": {
+   "A": [
+    "^Montako\\slintua\\skuvassa\\son\\?.* → 6$",
+    "^Montako\\somenaa\\skuvassa\\son\\?.* → 9$"
+   ],
+   "B": [
+    "^Montako\\skalaa\\skuvassa\\son\\?.* → 8$",
+    "^Montako\\skukkaa\\skuvassa\\son\\?.* → 7$"
+   ]
+  },
+  "fik-ma-lukumaarat-0-10|K-018": {
+   "A": [
+    "^Vilkaise\\svain\\.\\sMissä\\son\\sviisi\\spistettä\\?.* → 5$",
+    "^Vilkaise\\svain\\.\\sMissä\\son\\sneljä\\spistettä\\?.* → 4$"
+   ],
+   "B": [
+    "^Vilkaise\\svain\\.\\sMissä\\son\\skuusi\\spistettä\\?.* → 6$",
+    "^Vilkaise\\svain\\.\\sMissä\\son\\skolme\\spistettä\\?.* → 3$"
+   ]
+  },
+  "fik-ma-lukumaarat-0-10|K-129": {
+   "A": [
+    "^Missä\\skorissa\\sei\\sole\\syhtään\\somenaa\\?.* → tyhjä\\skori$",
+    "^Montako\\skeksiä\\slautasella\\son\\?.* → 0$"
+   ],
+   "B": [
+    "^Missä\\slaatikossa\\sei\\sole\\syhtään\\spalloa\\?.* → tyhjä\\slaatikko$",
+    "^Montako\\sleijaa\\slaatikossa\\son\\?.* → 0$"
+   ]
+  },
+  "fik-ma-enemman-vahemman|K-008": {
+   "A": [
+    "^Kummassa\\son\\senemmän\\skukkia\\?.* → 7\\skukkaa$",
+    "^Kummassa\\son\\svähemmän\\somenoita\\?.* → 4\\somenaa$"
+   ],
+   "B": [
+    "^Kummassa\\son\\senemmän\\spalloja\\?.* → 8\\spalloa$",
+    "^Kummassa\\son\\svähemmän\\skaloja\\?.* → 5\\skalaa$"
+   ]
+  },
+  "fik-ma-enemman-vahemman|K-010": {
+   "A": [
+    "^Missä\\son\\slautasia\\syhtä\\smonta\\skuin\\smukeja\\?.* → 5\\slautasta$",
+    "^Missä\\son\\sporkkanoita\\syhtä\\smonta\\skuin\\skaneja\\?.* → 4\\sporkkanaa$"
+   ],
+   "B": [
+    "^Missä\\son\\somenoita\\syhtä\\smonta\\skuin\\shevosia\\?.* → 4\\somenaa$",
+    "^Missä\\son\\spalloja\\syhtä\\smonta\\skuin\\skoiria\\?.* → 5\\spalloa$"
+   ]
+  },
+  "fik-ma-enemman-vahemman|K-443": {
+   "A": [
+    "^Ankkoja\\son\\sviisi\\.\\sYksi\\stulee\\slisää\\.\\sMontako\\sankkaa\\son\\ssitten\\?.* → 6$",
+    "^Keksejä\\son\\skahdeksan\\.\\sYksi\\ssyödään\\.\\sMontako\\skeksiä\\sjää\\?.* → 7$"
+   ],
+   "B": [
+    "^Autoja\\son\\skuusi\\.\\sYksi\\sajaa\\svielä\\spihaan\\.\\sMontako\\sautoa\\son\\ssitten\\?.* → 7$",
+    "^Ilmapalloja\\son\\syhdeksän\\.\\sYksi\\spuhkeaa\\.\\sMontako\\silmapalloa\\sjää\\?.* → 8$"
+   ]
+  },
+  "fik-ma-muodot-ja-rakentelu|K-368": {
+   "A": [
+    "^Mikä\\snäistä\\son\\skolmio\\?.* → kolmio$",
+    "^Mikä\\snäistä\\son\\sneliö\\?.* → neliö$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\sympyrä\\?.* → ympyrä$",
+    "^Mikä\\snäistä\\son\\ssuorakulmio\\?.* → suorakulmio$"
+   ]
+  },
+  "fik-ma-muodot-ja-rakentelu|K-075": {
+   "A": [
+    "^Kulje\\ssormella\\skuvion\\sreunaa\\.\\sMontako\\ssivua\\skuviolla\\son\\?.* → 3$",
+    "^Kulje\\ssormella\\skoko\\skuvion\\sympäri\\.\\sMontako\\ssivua\\ssiinä\\son\\?.* → 5$"
+   ],
+   "B": [
+    "^Kulje\\ssormella\\sreunaa\\spitkin\\.\\sMontako\\ssivua\\skuviolla\\son\\?.* → 4$",
+    "^Kulje\\ssormella\\stämän\\skuvion\\sympäri\\.\\sMontako\\ssivua\\skuviolla\\son\\?.* → 6$"
+   ]
+  },
+  "fik-ma-muodot-ja-rakentelu|K-644": {
+   "A": [
+    "^Mikä\\snäistä\\son\\slieriön\\smuotoinen\\sniin\\skuin\\stämä\\skappale\\?.* → purkki$",
+    "^Mikä\\snäistä\\son\\skuution\\smuotoinen\\sniin\\skuin\\stämä\\skappale\\?.* → noppa$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\skartion\\smuotoinen\\sniin\\skuin\\stämä\\skappale\\?.* → juhlahattu$",
+    "^Mikä\\snäistä\\son\\spallon\\smuotoinen\\sniin\\skuin\\stämä\\skappale\\?.* → appelsiini$"
+   ]
+  },
+  "fik-ma-saannot-ja-reitit|K-046": {
+   "A": [
+    "^Katso\\shedelmäjonoa\\.\\sMikä\\stulee\\sseuraavaksi\\?.* → banaani$",
+    "^Katso\\seläinjonoa\\.\\sKuka\\stulee\\sseuraavaksi\\?.* → kissa$"
+   ],
+   "B": [
+    "^Katso\\sajoneuvojonoa\\.\\sMikä\\stulee\\sseuraavaksi\\?.* → polkupyörä$",
+    "^Katso\\slelujonoa\\.\\sMikä\\stulee\\sseuraavaksi\\?.* → pallo$"
+   ]
+  },
+  "fik-ma-saannot-ja-reitit|K-048": {
+   "A": [
+    "^Katso\\skukkajonoa\\.\\sMikä\\spuuttuu\\styhjästä\\skohdasta\\?.* → auringonkukka$",
+    "^Katso\\seläinjonoa\\.\\sKuka\\spuuttuu\\styhjästä\\skohdasta\\?.* → ankka$"
+   ],
+   "B": [
+    "^Katso\\svihannesjonoa\\.\\sMikä\\spuuttuu\\styhjästä\\skohdasta\\?.* → porkkana$",
+    "^Katso\\svaatejonoa\\.\\sMikä\\spuuttuu\\styhjästä\\skohdasta\\?.* → lapanen$"
+   ]
+  },
+  "fik-ma-saannot-ja-reitit|K-050": {
+   "A": [
+    "^Katso,\\smiten\\spallot\\svaihtelevat\\.\\sMikä\\spallo\\stulee\\sseuraavaksi\\?.* → pieni\\spallo$",
+    "^Katso,\\smihin\\snuolet\\sosoittavat\\.\\sMikä\\snuoli\\stulee\\sseuraavaksi\\?.* → nuoli\\soikealle$"
+   ],
+   "B": [
+    "^Katso,\\smiten\\skalat\\svaihtelevat\\.\\sMikä\\skala\\stulee\\sseuraavaksi\\?.* → iso\\skala$",
+    "^Katso\\snuolijonoa\\.\\sMihin\\sseuraava\\snuoli\\sosoittaa\\?.* → nuoli\\svasemmalle$"
+   ]
+  },
+  "fik-ma-numerot-ja-lukujono|K-019": {
+   "A": [
+    "^Rivi\\salkaa\\sluvusta\\skaksi\\.\\sMikä\\sluku\\spuuttuu\\?.* → 4$",
+    "^Rivi\\salkaa\\sluvusta\\skuusi\\.\\sMikä\\sluku\\spuuttuu\\?.* → 9$"
+   ],
+   "B": [
+    "^Rivi\\salkaa\\sluvusta\\skolme\\.\\sMikä\\sluku\\spuuttuu\\?.* → 6$",
+    "^Rivi\\salkaa\\sluvusta\\sviisi\\.\\sMikä\\sluku\\spuuttuu\\?.* → 7$"
+   ]
+  },
+  "fik-ma-numerot-ja-lukujono|K-021": {
+   "A": [
+    "^Mikä\\sluku\\stulee\\sheti\\sviiden\\själkeen\\?.* → 6$",
+    "^Mikä\\sluku\\son\\sjuuri\\sennen\\skahdeksaa\\?.* → 7$"
+   ],
+   "B": [
+    "^Mikä\\sluku\\stulee\\sheti\\sseitsemän\\själkeen\\?.* → 8$",
+    "^Mikä\\sluku\\son\\sjuuri\\sennen\\skuutta\\?.* → 5$"
+   ]
+  },
+  "fik-ma-numerot-ja-lukujono|K-030": {
+   "A": [
+    "^Jono\\salkaa\\stalon\\sluota\\.\\sKuka\\son\\sjonossa\\skolmas\\?.* → koira$",
+    "^Jono\\salkaa\\stalon\\sluota\\.\\sKuka\\son\\sjonossa\\sneljäs\\?.* → kettu$"
+   ],
+   "B": [
+    "^Jono\\salkaa\\stalon\\sluota\\.\\sKuka\\son\\sjonossa\\stoinen\\?.* → kani$",
+    "^Jono\\salkaa\\stalon\\sluota\\.\\sKuka\\son\\sjonossa\\sviides\\?.* → hevonen$"
+   ]
+  },
+  "fik-ma-piiloleikit|K-454": {
+   "A": [
+    "^Missä\\son\\syhteensä\\skuusi\\spalloa\\?.* → 4\\sja\\s2$",
+    "^Missä\\son\\syhteensä\\sseitsemän\\spalloa\\?.* → 5\\sja\\s2$"
+   ],
+   "B": [
+    "^Missä\\son\\syhteensä\\sviisi\\spalloa\\?.* → 4\\sja\\s1$",
+    "^Missä\\son\\syhteensä\\skahdeksan\\spalloa\\?.* → 5\\sja\\s3$"
+   ]
+  },
+  "fik-ma-piiloleikit|K-635": {
+   "A": [
+    "^Palloja\\son\\syhteensä\\sviisi\\.\\sKaksi\\snäkyy\\.\\sMontako\\son\\slaatikossa\\?.* → 3$",
+    "^Autoja\\son\\syhteensä\\sseitsemän\\.\\sViisi\\snäkyy\\.\\sMontako\\son\\slaatikossa\\?.* → 2$"
+   ],
+   "B": [
+    "^Omenoita\\son\\syhteensä\\skuusi\\.\\sNeljä\\snäkyy\\.\\sMontako\\son\\slaatikossa\\?.* → 2$",
+    "^Nalleja\\son\\syhteensä\\sviisi\\.\\sYksi\\snäkyy\\.\\sMontako\\son\\slaatikossa\\?.* → 4$"
+   ]
+  },
+  "fik-ma-piiloleikit|K-457": {
+   "A": [
+    "^Seitsemän\\sruutua\\son\\stäynnä\\.\\sMontako\\spuuttuu\\skymmenestä\\?.* → 3$",
+    "^Yhdeksän\\sruutua\\son\\stäynnä\\.\\sMontako\\spuuttuu\\skymmenestä\\?.* → 1$"
+   ],
+   "B": [
+    "^Kuusi\\sruutua\\son\\stäynnä\\.\\sMontako\\spuuttuu\\skymmenestä\\?.* → 4$",
+    "^Kahdeksan\\sruutua\\son\\stäynnä\\.\\sMontako\\spuuttuu\\skymmenestä\\?.* → 2$"
+   ]
+  },
+  "fik-ma-lisaa-ota-pois-jaa|K-028": {
+   "A": [
+    "^Montako\\somenaa\\son\\syhteensä\\?.* → 7$",
+    "^Montako\\skirjaa\\son\\syhteensä\\?.* → 8$"
+   ],
+   "B": [
+    "^Montako\\skukkaa\\son\\syhteensä\\?.* → 6$",
+    "^Montako\\sautoa\\son\\syhteensä\\?.* → 9$"
+   ]
+  },
+  "fik-ma-lisaa-ota-pois-jaa|K-451": {
+   "A": [
+    "^Oksalla\\soli\\skuusi\\slintua\\.\\sKaksi\\slensi\\spois\\.\\sMontako\\sjäi\\?.* → 4$",
+    "^Lautasella\\soli\\skahdeksan\\skeksiä\\.\\sKolme\\ssyötiin\\.\\sMontako\\sjäi\\?.* → 5$"
+   ],
+   "B": [
+    "^Pihalla\\soli\\sseitsemän\\spalloa\\.\\sKaksi\\svietiin\\ssisään\\.\\sMontako\\sjäi\\?.* → 5$",
+    "^Korissa\\soli\\syhdeksän\\somenaa\\.\\sKolme\\ssyötiin\\.\\sMontako\\sjäi\\?.* → 6$"
+   ]
+  },
+  "fik-ma-lisaa-ota-pois-jaa|K-087": {
+   "A": [
+    "^Mikä\\spitsa\\son\\sjaettu\\skahteen\\syhtä\\ssuureen\\spalaan\\?.* → kaksi\\spuolikasta$",
+    "^Mikä\\sleipä\\son\\sjaettu\\skahteen\\syhtä\\ssuureen\\spalaan\\?.* → kaksi\\spuolikasta$"
+   ],
+   "B": [
+    "^Mikä\\skakku\\son\\sjaettu\\skahteen\\syhtä\\ssuureen\\spalaan\\?.* → kaksi\\spuolikasta$",
+    "^Mikä\\svoileipä\\son\\sjaettu\\skahteen\\syhtä\\ssuureen\\spalaan\\?.* → kaksi\\spuolikasta$"
+   ]
+  },
+  "fik-ma-mittaaminen|K-956": {
+   "A": [
+    "^Missä\\skynä\\son\\smitattu\\soikein\\spalikoilla\\?.* → palikat\\skynän\\späästä\\späähän$",
+    "^Montako\\spalikkaa\\spitkä\\shuivi\\son\\?.* → 7$"
+   ],
+   "B": [
+    "^Missä\\snauha\\son\\smitattu\\soikein\\spalikoilla\\?.* → palikat\\snauhan\\späästä\\späähän$",
+    "^Montako\\spalikkaa\\spitkä\\skeppi\\son\\?.* → 8$"
+   ]
+  },
+  "fik-ma-mittaaminen|K-135": {
+   "A": [
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\spainavampi,\\somena\\svai\\smuki\\?.* → muki$",
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\skevyempi,\\skirja\\svai\\spallo\\?.* → pallo$"
+   ],
+   "B": [
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\spainavampi,\\skenkä\\svai\\späärynä\\?.* → kenkä$",
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\skevyempi,\\silmapallo\\svai\\speruna\\?.* → ilmapallo$"
+   ]
+  },
+  "fik-ma-mittaaminen|K-727": {
+   "A": [
+    "^Laske\\smukit\\.\\sMihin\\sastiaan\\smahtuu\\seniten\\?.* → ämpäri,\\s7\\smukillista$",
+    "^Laske\\smukit\\.\\sMihin\\sastiaan\\smahtuu\\svähiten\\?.* → maljakko,\\s3\\smukillista$"
+   ],
+   "B": [
+    "^Laske\\smukit\\.\\sMikä\\sastia\\svetää\\seniten\\svettä\\?.* → vati,\\s8\\smukillista$",
+    "^Laske\\smukit\\.\\sMikä\\sastia\\svetää\\svähiten\\svettä\\?.* → maljakko,\\s4\\smukillista$"
+   ]
+  },
+  "fik-ma-paiva-viikko-tieto|K-886": {
+   "A": [
+    "^Aurinko\\snousee\\.\\sAada\\sherää,\\spukee\\sja\\ssyö\\spuuroa\\.\\sOnko\\snyt\\saamu,\\späivä\\svai\\syö\\?.* → aamu$",
+    "^Kuu\\sja\\stähdet\\snäkyvät\\.\\sKaikki\\stalossa\\snukkuvat\\.\\sOnko\\snyt\\saamu,\\späivä\\svai\\syö\\?.* → yö$"
+   ],
+   "B": [
+    "^Aurinko\\son\\skorkealla\\.\\sLapset\\ssyövät\\slounasta\\.\\sOnko\\snyt\\saamu,\\späivä\\svai\\syö\\?.* → päivä$",
+    "^Ulkona\\son\\spimeää\\.\\sPöllö\\slentää,\\sja\\sEino\\snäkee\\sunta\\.\\sOnko\\snyt\\saamu,\\späivä\\svai\\syö\\?.* → yö$"
+   ]
+  },
+  "fik-ma-paiva-viikko-tieto|K-015": {
+   "A": [
+    "^Montako\\slintua\\slaskettiin\\?\\sLue\\sviivat\\..* → 7$",
+    "^Montako\\spolkupyörää\\smeni\\sohi\\?\\sLue\\sviivat\\..* → 9$"
+   ],
+   "B": [
+    "^Montako\\skoiraa\\snäkyi\\spihalla\\?\\sLue\\sviivat\\..* → 6$",
+    "^Montako\\sbussia\\smeni\\sohi\\?\\sLue\\sviivat\\..* → 8$"
+   ]
+  },
+  "fik-ma-paiva-viikko-tieto|K-823": {
+   "A": [
+    "^Mitä\\skävelyllä\\slöytyi\\seniten\\?.* → käpy$",
+    "^Mitä\\skävelyllä\\slöytyi\\svähiten\\?.* → tammenterho$"
+   ],
+   "B": [
+    "^Millä\\slelulla\\sleikittiin\\seniten\\?.* → nukke$",
+    "^Millä\\slelulla\\sleikittiin\\svähiten\\?.* → nalle$"
+   ]
+  },
+  "fik-ma-luvut-11-20|K-640": {
+   "A": [
+    "^Montako\\skukkaa\\skuvassa\\son\\?.* → 13$",
+    "^Montako\\skalaa\\skuvassa\\son\\?.* → 17$"
+   ],
+   "B": [
+    "^Montako\\somenaa\\skuvassa\\son\\?.* → 16$",
+    "^Montako\\sautoa\\skuvassa\\son\\?.* → 14$"
+   ]
+  },
+  "fik-ma-luvut-11-20|K-627": {
+   "A": [
+    "^Missä\\son\\skolmetoista\\spalloa\\?.* → 13$",
+    "^Missä\\son\\syksitoista\\spalloa\\?.* → 11$"
+   ],
+   "B": [
+    "^Missä\\son\\sneljätoista\\spalloa\\?.* → 14$",
+    "^Missä\\son\\skaksitoista\\spalloa\\?.* → 12$"
+   ]
+  },
+  "fik-ma-luvut-11-20|K-444": {
+   "A": [
+    "^Laatikossa\\son\\skuusi\\spalloa\\.\\sMontako\\spalloa\\son\\syhteensä\\?.* → 8$",
+    "^Laatikossa\\son\\syhdeksän\\sautoa\\.\\sMontako\\sautoa\\son\\syhteensä\\?.* → 12$"
+   ],
+   "B": [
+    "^Laatikossa\\son\\sseitsemän\\somenaa\\.\\sMontako\\somenaa\\son\\syhteensä\\?.* → 9$",
+    "^Laatikossa\\son\\skahdeksan\\snallea\\.\\sMontako\\snallea\\son\\syhteensä\\?.* → 11$"
+   ]
+  },
+  "fik-ma-pelit-ja-kauppa|K-016": {
+   "A": [
+    "^Missä\\skuvassa\\sjokaisella\\sankalla\\son\\spari\\?.* → 6\\sankkaa$",
+    "^Missä\\skuvassa\\syksi\\slapanen\\sjää\\silman\\sparia\\?.* → 7\\slapasta$"
+   ],
+   "B": [
+    "^Missä\\skuvassa\\sjokaisella\\skissalla\\son\\spari\\?.* → 8\\skissaa$",
+    "^Missä\\skuvassa\\syksi\\skenkä\\sjää\\silman\\sparia\\?.* → 5\\skenkää$"
+   ]
+  },
+  "fik-ma-pelit-ja-kauppa|K-181": {
+   "A": [
+    "^Noppaa\\sheitettiin\\skymmenen\\skertaa\\.\\sMikä\\snäistä\\sluvuista\\stuli\\suseimmin\\?.* → 4$",
+    "^Noppaa\\sheitettiin\\skaksitoista\\skertaa\\.\\sMikä\\snäistä\\sluvuista\\stuli\\sharvimmin\\?.* → 5$"
+   ],
+   "B": [
+    "^Noppaa\\sheitettiin\\syksitoista\\skertaa\\.\\sMikä\\snäistä\\sluvuista\\stuli\\suseimmin\\?.* → 2$",
+    "^Noppaa\\sheitettiin\\syhdeksän\\skertaa\\.\\sMikä\\snäistä\\sluvuista\\stuli\\sharvimmin\\?.* → 3$"
+   ]
+  },
+  "fik-ma-pelit-ja-kauppa|K-139": {
+   "A": [
+    "^Pallo\\smaksaa\\sneljä\\seuroa\\.\\sMissä\\son\\stasan\\sneljä\\seuroa\\?.* → 2\\s€\\sja\\s2\\s€$",
+    "^Kirja\\smaksaa\\sseitsemän\\seuroa\\.\\sMissä\\son\\stasan\\sseitsemän\\seuroa\\?.* → 5\\s€\\sja\\s2\\s€$"
+   ],
+   "B": [
+    "^Auto\\smaksaa\\sviisi\\seuroa\\.\\sMissä\\son\\stasan\\sviisi\\seuroa\\?.* → 2\\s€,\\s2\\s€\\sja\\s1\\s€$",
+    "^Nukke\\smaksaa\\skahdeksan\\seuroa\\.\\sMissä\\son\\stasan\\skahdeksan\\seuroa\\?.* → 5\\s€,\\s2\\s€\\sja\\s1\\s€$"
+   ]
+  },
+  "fik-aj-eskarin-pulmat|K-039": {
+   "A": [
+    "^Mikä\\skala\\son\\serilainen\\skuin\\smuut\\?.* → toiseen\\ssuuntaan\\suiva\\skala$",
+    "^Mikä\\stalo\\son\\serilainen\\skuin\\smuut\\?.* → talo\\silman\\spiippua$"
+   ],
+   "B": [
+    "^Mikä\\sauto\\son\\serilainen\\skuin\\smuut\\?.* → toiseen\\ssuuntaan\\sajava\\sauto$",
+    "^Mikä\\skukka\\son\\serilainen\\skuin\\smuut\\?.* → kukka,\\sjossa\\son\\svain\\syksi\\slehti$"
+   ]
+  },
+  "fik-aj-eskarin-pulmat|K-057": {
+   "A": [
+    "^Kenen\\svarjo\\stämä\\son\\?.* → kani$",
+    "^Minkä\\ssoittimen\\svarjo\\stämä\\son\\?.* → kitara$"
+   ],
+   "B": [
+    "^Minkä\\slinnun\\svarjo\\stämä\\son\\?.* → ankka$",
+    "^Minkä\\sastian\\svarjo\\stämä\\son\\?.* → teekannu$"
+   ]
+  },
+  "fik-aj-eskarin-pulmat|K-068": {
+   "A": [
+    "^Katso\\shedelmäruudukkoa\\.\\sMikä\\skuva\\spuuttuu\\?.* → banaani$",
+    "^Katso\\sleluruudukkoa\\.\\sMikä\\skuva\\spuuttuu\\?.* → pallo$"
+   ],
+   "B": [
+    "^Katso\\seläinruudukkoa\\.\\sKuka\\spuuttuu\\?.* → kissa$",
+    "^Katso\\svaateruudukkoa\\.\\sMikä\\skuva\\spuuttuu\\?.* → kenkä$"
+   ]
+  },
+  "year-k-math-beginning|K-064": {
+   "A": [
+    "^Missä\\skuvassa\\skoira\\son\\slaatikon\\ssisällä\\?.* → laatikossa$",
+    "^Missä\\skuvassa\\spallo\\son\\spöydän\\späällä\\?.* → pöydän\\späällä$"
+   ],
+   "B": [
+    "^Missä\\skuvassa\\skissa\\son\\slaatikon\\svieressä\\?.* → laatikon\\svieressä$",
+    "^Missä\\skuvassa\\snalle\\son\\stuolin\\salla\\?.* → tuolin\\salla$"
+   ]
+  },
+  "year-k-math-beginning|K-032": {
+   "A": [
+    "^Mikä\\storni\\son\\skorkein\\?.* → korkein$",
+    "^Mikä\\storneista\\son\\smatalin\\?.* → matalin$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\storneista\\son\\skorkein\\?.* → korkein$",
+    "^Mikä\\snäistä\\storneista\\son\\smatalin\\?.* → matalin$"
+   ]
+  },
+  "year-k-math-beginning|K-002": {
+   "A": [
+    "^Missä\\son\\skolme\\somenaa\\?.* → 3\\somenaa$",
+    "^Missä\\son\\sviisi\\spalloa\\?.* → 5\\spalloa$"
+   ],
+   "B": [
+    "^Missä\\son\\sneljä\\skalaa\\?.* → 4\\skalaa$",
+    "^Missä\\son\\sviisi\\skukkaa\\?.* → 5\\skukkaa$"
+   ]
+  },
+  "year-k-math-beginning|K-008": {
+   "A": [
+    "^Kummalla\\slautasella\\son\\senemmän\\skeksejä\\?.* → 4\\skeksiä$",
+    "^Kummassa\\skorissa\\son\\svähemmän\\somenoita\\?.* → 1\\somena$"
+   ],
+   "B": [
+    "^Kummassa\\slaatikossa\\son\\senemmän\\spalloja\\?.* → 4\\spalloa$",
+    "^Kummalla\\slautasella\\son\\svähemmän\\smansikoita\\?.* → 2\\smansikkaa$"
+   ]
+  },
+  "year-k-math-beginning|K-368": {
+   "A": [
+    "^Kumpi\\son\\sympyrä\\?.* → ympyrä$",
+    "^Mikä\\son\\skolmio\\?.* → kolmio$"
+   ],
+   "B": [
+    "^Kumpi\\son\\skolmio\\?.* → kolmio$",
+    "^Mikä\\son\\sneliö\\?.* → neliö$"
+   ]
+  },
+  "year-k-math-middle|K-037": {
+   "A": [
+    "^Mikä\\skeppi\\son\\spisin\\?.* → pisin$",
+    "^Mikä\\skynistä\\son\\slyhyin\\?.* → lyhyin$"
+   ],
+   "B": [
+    "^Mikä\\snauhoista\\son\\spisin\\?.* → pisin$",
+    "^Mikä\\smato\\son\\slyhyin\\?.* → lyhyin$"
+   ]
+  },
+  "year-k-math-middle|K-018": {
+   "A": [
+    "^Vilkaise\\snopeasti\\.\\sMissä\\son\\skuusi\\spistettä\\?.* → 6$",
+    "^Vilkaise\\snopeasti\\.\\sMissä\\son\\sneljä\\spistettä\\?.* → 4$"
+   ],
+   "B": [
+    "^Vilkaise\\snopeasti\\.\\sMissä\\son\\sviisi\\spistettä\\?.* → 5$",
+    "^Vilkaise\\snopeasti\\.\\sMissä\\son\\skolme\\spistettä\\?.* → 3$"
+   ]
+  },
+  "year-k-math-middle|K-443": {
+   "A": [
+    "^Leijoja\\son\\sseitsemän\\.\\sYksi\\stulee\\slisää\\.\\sMontako\\sleijaa\\son\\ssitten\\?.* → 8$",
+    "^Mansikoita\\son\\skuusi\\.\\sYksi\\ssyödään\\.\\sMontako\\smansikkaa\\sjää\\?.* → 5$"
+   ],
+   "B": [
+    "^Lampaita\\son\\skahdeksan\\.\\sYksi\\stulee\\slisää\\.\\sMontako\\slammasta\\son\\ssitten\\?.* → 9$",
+    "^Kirjoja\\son\\sviisi\\.\\sYksi\\slainataan\\spois\\.\\sMontako\\skirjaa\\sjää\\?.* → 4$"
+   ]
+  },
+  "year-k-math-middle|K-368": {
+   "A": [
+    "^Mikä\\snäistä\\son\\sympyrän\\smuotoinen\\?.* → lautanen$",
+    "^Mikä\\snäistä\\son\\ssuorakulmion\\smuotoinen\\?.* → ovi$"
+   ],
+   "B": [
+    "^Mikä\\snäistä\\son\\sympyrän\\smuotoinen\\sniin\\skuin\\skolikko\\?.* → kello$",
+    "^Mikä\\snäistä\\son\\ssuorakulmion\\smuotoinen\\sniin\\skuin\\spaperi\\?.* → tabletti$"
+   ]
+  },
+  "year-k-math-middle|K-046": {
+   "A": [
+    "^Katso\\slintujonoa\\.\\sKuka\\stulee\\sseuraavaksi\\?.* → pöllö$",
+    "^Katso\\ssoitinjonoa\\.\\sMikä\\stulee\\sseuraavaksi\\?.* → rumpu$"
+   ],
+   "B": [
+    "^Katso\\smaatilan\\seläimiä\\.\\sKuka\\stulee\\sseuraavaksi\\?.* → hevonen$",
+    "^Katso\\styökalujonoa\\.\\sMikä\\stulee\\sseuraavaksi\\?.* → vasara$"
+   ]
+  },
+  "year-k-math-middle|K-021": {
+   "A": [
+    "^Mikä\\sluku\\stulee\\sheti\\skahdeksan\\själkeen\\?.* → 9$",
+    "^Mikä\\sluku\\son\\sjuuri\\sennen\\sseitsemää\\?.* → 6$"
+   ],
+   "B": [
+    "^Mikä\\sluku\\stulee\\sheti\\skuuden\\själkeen\\?.* → 7$",
+    "^Mikä\\sluku\\son\\sjuuri\\sennen\\syhdeksää\\?.* → 8$"
+   ]
+  },
+  "year-k-math-end|K-075": {
+   "A": [
+    "^Montako\\ssivua\\ställä\\skuviolla\\son\\?\\sKulje\\sreunaa\\spitkin\\..* → 5$",
+    "^Kuvio\\son\\skallellaan\\.\\sMontako\\ssivua\\ssillä\\son\\?.* → 3$"
+   ],
+   "B": [
+    "^Montako\\ssivua\\snäet\\stämän\\skuvion\\sreunalla\\?.* → 6$",
+    "^Kuvio\\sseisoo\\skulmallaan\\.\\sMontako\\ssivua\\ssillä\\son\\?.* → 4$"
+   ]
+  },
+  "year-k-math-end|K-454": {
+   "A": [
+    "^Missä\\son\\skaikkiaan\\sseitsemän\\spalloa\\?.* → 4\\sja\\s3$",
+    "^Missä\\son\\skaikkiaan\\syhdeksän\\spalloa\\?.* → 6\\sja\\s3$"
+   ],
+   "B": [
+    "^Missä\\son\\skaikkiaan\\skahdeksan\\spalloa\\?.* → 6\\sja\\s2$",
+    "^Missä\\son\\skaikkiaan\\skymmenen\\spalloa\\?.* → 6\\sja\\s4$"
+   ]
+  },
+  "year-k-math-end|K-451": {
+   "A": [
+    "^Lammessa\\sui\\sviisi\\sankkaa\\.\\sKaksi\\snousi\\smaalle\\.\\sMontako\\sjäi\\?.* → 3$",
+    "^Pellolla\\soli\\skahdeksan\\slammasta\\.\\sKaksi\\smeni\\snavettaan\\.\\sMontako\\sjäi\\?.* → 6$"
+   ],
+   "B": [
+    "^Rasiassa\\soli\\skuusi\\smansikkaa\\.\\sYksi\\ssyötiin\\.\\sMontako\\sjäi\\?.* → 5$",
+    "^Hyllyllä\\soli\\syhdeksän\\sautoa\\.\\sKaksi\\sotettiin\\sleikkiin\\.\\sMontako\\sjäi\\?.* → 7$"
+   ]
+  },
+  "year-k-math-end|K-135": {
+   "A": [
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\spainavampi,\\sleikkiauto\\svai\\sbanaani\\?.* → banaani$",
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\skevyempi,\\spaistinpannu\\svai\\spipo\\?.* → pipo$"
+   ],
+   "B": [
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\spainavampi,\\sporkkana\\svai\\ssipuli\\?.* → sipuli$",
+    "^Katso\\svaakaa\\.\\sKumpi\\son\\skevyempi,\\slapanen\\svai\\skirja\\?.* → lapanen$"
+   ]
+  },
+  "year-k-math-end|K-823": {
+   "A": [
+    "^Minkä\\ssoittimen\\sluona\\skäytiin\\seniten\\?.* → rumpu$",
+    "^Mitä\\seläintä\\spihalla\\snähtiin\\svähiten\\?.* → kani$"
+   ],
+   "B": [
+    "^Mitä\\svihannesta\\smaistettiin\\seniten\\?.* → porkkana$",
+    "^Mitä\\shedelmää\\ssyötiin\\svähiten\\?.* → banaani$"
+   ]
+  },
+  "year-k-math-end|K-627": {
+   "A": [
+    "^Kymppiruudukko\\son\\stäynnä,\\sja\\svielä\\son\\slisää\\.\\sMontako\\spalloa\\son\\?.* → 12$",
+    "^Montako\\spalloa\\skahdessa\\sruudukossa\\son\\syhteensä\\?.* → 16$"
+   ],
+   "B": [
+    "^Ylempi\\sruudukko\\son\\stäynnä\\.\\sMontako\\spalloa\\son\\syhteensä\\?.* → 14$",
+    "^Montako\\spalloa\\snäissä\\sruudukoissa\\son\\?.* → 17$"
+   ]
+  },
+  "year-k-math-end|K-139": {
+   "A": [
+    "^Leija\\smaksaa\\skuusi\\seuroa\\.\\sMissä\\son\\stasan\\skuusi\\seuroa\\?.* → 5\\s€\\sja\\s1\\s€$",
+    "^Juna\\smaksaa\\syhdeksän\\seuroa\\.\\sMissä\\son\\stasan\\syhdeksän\\seuroa\\?.* → 5\\s€,\\s2\\s€\\sja\\s2\\s€$"
+   ],
+   "B": [
+    "^Vene\\smaksaa\\skolme\\seuroa\\.\\sMissä\\son\\stasan\\skolme\\seuroa\\?.* → 2\\s€\\sja\\s1\\s€$",
+    "^Robotti\\smaksaa\\sseitsemän\\seuroa\\.\\sMissä\\son\\stasan\\sseitsemän\\seuroa\\?.* → 5\\s€,\\s1\\s€\\sja\\s1\\s€$"
+   ]
+  }
+ },
+ "units": {
+  "fik-ma-sijainti-ja-koko": {
+   "instruction": {
+    "K-064": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-032": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-037": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-064": 2,
+    "K-032": 2,
+    "K-037": 2
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3,
+    "K-037": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk",
+    "K-037": "fk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032",
+    "K-037"
+   ],
+   "dropType": {
+    "K-066": "The part of this lesson takes its cards from its other sheet.",
+    "K-035": "The part of this lesson takes its cards from its other sheet.",
+    "K-040": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-lukumaarat-0-10": {
+   "instruction": {
+    "K-002": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-018": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-129": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-002": 2,
+    "K-018": 2,
+    "K-129": 2
+   },
+   "seeds": {
+    "K-002": 3,
+    "K-018": 3,
+    "K-129": 3
+   },
+   "kindOnly": {
+    "K-002": "fk",
+    "K-018": "fk",
+    "K-129": "fk"
+   },
+   "shapesOk": [
+    "K-002",
+    "K-018",
+    "K-129"
+   ],
+   "dropType": {
+    "K-007": "The part of this lesson takes its cards from its other sheet.",
+    "K-017": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-enemman-vahemman": {
+   "instruction": {
+    "K-008": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-010": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-443": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-008": 2,
+    "K-010": 2,
+    "K-443": 2
+   },
+   "seeds": {
+    "K-008": 3,
+    "K-010": 3,
+    "K-443": 3
+   },
+   "kindOnly": {
+    "K-008": "fk",
+    "K-010": "fk",
+    "K-443": "fk"
+   },
+   "shapesOk": [
+    "K-008",
+    "K-010",
+    "K-443"
+   ],
+   "dropType": {
+    "K-009": "The part of this lesson takes its cards from its other sheet.",
+    "K-346": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-muodot-ja-rakentelu": {
+   "instruction": {
+    "K-368": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-075": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-644": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-368": 2,
+    "K-075": 2,
+    "K-644": 2
+   },
+   "seeds": {
+    "K-368": 3,
+    "K-075": 3,
+    "K-644": 3
+   },
+   "kindOnly": {
+    "K-368": "fk",
+    "K-075": "fk",
+    "K-644": "fk"
+   },
+   "shapesOk": [
+    "K-368",
+    "K-075",
+    "K-644"
+   ],
+   "dropType": {
+    "K-265": "The part of this lesson takes its cards from its other sheet.",
+    "K-076": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-saannot-ja-reitit": {
+   "instruction": {
+    "K-046": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-048": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-050": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-046": 2,
+    "K-048": 2,
+    "K-050": 2
+   },
+   "seeds": {
+    "K-046": 3,
+    "K-048": 3,
+    "K-050": 3
+   },
+   "kindOnly": {
+    "K-046": "fk",
+    "K-048": "fk",
+    "K-050": "fk"
+   },
+   "shapesOk": [
+    "K-046",
+    "K-048",
+    "K-050"
+   ],
+   "dropType": {
+    "K-047": "The part of this lesson takes its cards from its other sheet.",
+    "K-049": "The part of this lesson takes its cards from its other sheet.",
+    "K-052": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-numerot-ja-lukujono": {
+   "instruction": {
+    "K-019": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-021": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-030": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-019": 2,
+    "K-021": 2,
+    "K-030": 2
+   },
+   "seeds": {
+    "K-019": 3,
+    "K-021": 3,
+    "K-030": 3
+   },
+   "kindOnly": {
+    "K-019": "fk",
+    "K-021": "fk",
+    "K-030": "fk"
+   },
+   "shapesOk": [
+    "K-019",
+    "K-021",
+    "K-030"
+   ],
+   "dropType": {
+    "K-022": "The part of this lesson takes its cards from its other sheet.",
+    "K-320": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-piiloleikit": {
+   "instruction": {
+    "K-454": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-635": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-457": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-454": 2,
+    "K-635": 2,
+    "K-457": 2
+   },
+   "seeds": {
+    "K-454": 3,
+    "K-635": 3,
+    "K-457": 3
+   },
+   "kindOnly": {
+    "K-454": "fk",
+    "K-635": "fk",
+    "K-457": "fk"
+   },
+   "shapesOk": [
+    "K-454",
+    "K-635",
+    "K-457"
+   ],
+   "dropType": {
+    "K-636": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-lisaa-ota-pois-jaa": {
+   "instruction": {
+    "K-028": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-451": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-087": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-028": 2,
+    "K-451": 2,
+    "K-087": 2
+   },
+   "seeds": {
+    "K-028": 3,
+    "K-451": 3,
+    "K-087": 3
+   },
+   "kindOnly": {
+    "K-028": "fk",
+    "K-451": "fk",
+    "K-087": "fk"
+   },
+   "shapesOk": [
+    "K-028",
+    "K-451",
+    "K-087"
+   ],
+   "dropType": {}
+  },
+  "fik-ma-mittaaminen": {
+   "instruction": {
+    "K-956": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-135": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-727": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-956": 2,
+    "K-135": 2,
+    "K-727": 2
+   },
+   "seeds": {
+    "K-956": 3,
+    "K-135": 3,
+    "K-727": 3
+   },
+   "kindOnly": {
+    "K-956": "fk",
+    "K-135": "fk",
+    "K-727": "fk"
+   },
+   "shapesOk": [
+    "K-956",
+    "K-135",
+    "K-727"
+   ],
+   "dropType": {}
+  },
+  "fik-ma-paiva-viikko-tieto": {
+   "instruction": {
+    "K-886": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-015": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-823": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-886": 2,
+    "K-015": 2,
+    "K-823": 2
+   },
+   "seeds": {
+    "K-886": 3,
+    "K-015": 3,
+    "K-823": 3
+   },
+   "kindOnly": {
+    "K-886": "fk",
+    "K-015": "fk",
+    "K-823": "fk"
+   },
+   "shapesOk": [
+    "K-886",
+    "K-015",
+    "K-823"
+   ],
+   "dropType": {
+    "K-014": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-luvut-11-20": {
+   "instruction": {
+    "K-640": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-627": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-444": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-640": 2,
+    "K-627": 2,
+    "K-444": 2
+   },
+   "seeds": {
+    "K-640": 3,
+    "K-627": 3,
+    "K-444": 3
+   },
+   "kindOnly": {
+    "K-640": "fk",
+    "K-627": "fk",
+    "K-444": "fk"
+   },
+   "shapesOk": [
+    "K-640",
+    "K-627",
+    "K-444"
+   ],
+   "dropType": {
+    "K-637": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "fik-ma-pelit-ja-kauppa": {
+   "instruction": {
+    "K-016": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-181": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-139": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-016": 2,
+    "K-181": 2,
+    "K-139": 2
+   },
+   "seeds": {
+    "K-016": 3,
+    "K-181": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-016": "fk",
+    "K-181": "fk",
+    "K-139": "fk"
+   },
+   "shapesOk": [
+    "K-016",
+    "K-181",
+    "K-139"
+   ],
+   "dropType": {}
+  },
+  "fik-aj-eskarin-pulmat": {
+   "instruction": {
+    "K-039": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-057": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-068": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-039": 2,
+    "K-057": 2,
+    "K-068": 2
+   },
+   "seeds": {
+    "K-039": 3,
+    "K-057": 3,
+    "K-068": 3
+   },
+   "kindOnly": {
+    "K-039": "fk",
+    "K-057": "fk",
+    "K-068": "fk"
+   },
+   "shapesOk": [
+    "K-039",
+    "K-057",
+    "K-068"
+   ],
+   "dropType": {
+    "K-058": "The part of this lesson takes its cards from its other sheet.",
+    "K-069": "The part of this lesson takes its cards from its other sheet."
+   }
+  },
+  "year-k-math-beginning": {
+   "instruction": {
+    "K-064": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-032": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-002": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-008": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-368": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-064": 2,
+    "K-032": 2,
+    "K-002": 2,
+    "K-008": 2,
+    "K-368": 2
+   },
+   "seeds": {
+    "K-064": 3,
+    "K-032": 3,
+    "K-002": 3,
+    "K-008": 3,
+    "K-368": 3
+   },
+   "kindOnly": {
+    "K-064": "fk",
+    "K-032": "fk",
+    "K-002": "fk",
+    "K-008": "fk",
+    "K-368": "fk"
+   },
+   "shapesOk": [
+    "K-064",
+    "K-032",
+    "K-002",
+    "K-008",
+    "K-368"
+   ]
+  },
+  "year-k-math-middle": {
+   "instruction": {
+    "K-037": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-018": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-443": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-368": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-046": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-021": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-037": 2,
+    "K-018": 2,
+    "K-443": 2,
+    "K-368": 2,
+    "K-046": 2,
+    "K-021": 2
+   },
+   "seeds": {
+    "K-037": 3,
+    "K-018": 3,
+    "K-443": 3,
+    "K-368": 3,
+    "K-046": 3,
+    "K-021": 3
+   },
+   "kindOnly": {
+    "K-037": "fk",
+    "K-018": "fk",
+    "K-443": "fk",
+    "K-368": "fk",
+    "K-046": "fk",
+    "K-021": "fk"
+   },
+   "shapesOk": [
+    "K-037",
+    "K-018",
+    "K-443",
+    "K-368",
+    "K-046",
+    "K-021"
+   ]
+  },
+  "year-k-math-end": {
+   "instruction": {
+    "K-075": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-454": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-451": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-135": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-823": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-627": "Kuuntele ja ympyröi kuva tai luku.",
+    "K-139": "Kuuntele ja ympyröi kuva tai luku."
+   },
+   "take": {
+    "K-075": 2,
+    "K-454": 2,
+    "K-451": 2,
+    "K-135": 2,
+    "K-823": 2,
+    "K-627": 2,
+    "K-139": 2
+   },
+   "seeds": {
+    "K-075": 3,
+    "K-454": 3,
+    "K-451": 3,
+    "K-135": 3,
+    "K-823": 3,
+    "K-627": 3,
+    "K-139": 3
+   },
+   "kindOnly": {
+    "K-075": "fk",
+    "K-454": "fk",
+    "K-451": "fk",
+    "K-135": "fk",
+    "K-823": "fk",
+    "K-627": "fk",
+    "K-139": "fk"
+   },
+   "shapesOk": [
+    "K-075",
+    "K-454",
+    "K-451",
+    "K-135",
+    "K-823",
+    "K-627",
+    "K-139"
+   ]
+  }
+ },
+ "drop": {
+  "fik-ma-sijainti-ja-koko": {
+   "K:position-words#vasen-ja-oikea-sisalla-ja-ulkona": "[fi-units-math-k] Left and right are shown with the whole body in the room; on paper a child who faces the page would answer about the page.",
+   "K:order-by-size": "[fi-units-math-k] Putting things in order by size is seen best with real things: the sorting the adult watches begins it, and the sheet of the lesson shows it.",
+   "K:classify-count-kinds": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation."
+  },
+  "fik-ma-lukumaarat-0-10": {
+   "P:how-many-are-we": "[fi-units-math-k] Counting the group is done every morning; no card can show it.",
+   "K:one-to-one": "[fi-units-math-k] One word for each thing is seen in the part the adult watches (taking exactly so many).",
+   "K:move-and-count": "[fi-units-math-k] Moving and counting is done in the hall, not on paper.",
+   "K:count-out-n": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:conservation": "[fi-units-math-k] Length: three short parts with cards are enough; the adult asks it in the watched part by moving the things."
+  },
+  "fik-ma-enemman-vahemman": {
+   "K:compare-groups": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:find-the-change": "[fi-units-math-k] Length: one more and one less are asked in the card part before.",
+   "K:estimate": "[fi-units-math-k] An estimate has no right answer that could be marked."
+  },
+  "fik-ma-muodot-ja-rakentelu": {
+   "K:scene-search": "[fi-units-math-k] Length: the shapes are asked in the first part; looking for them in the world is asked in the winter observation.",
+   "K:compose-shapes": "[fi-units-math-k] Putting shapes together needs pieces in the hand.",
+   "K:faces-of-solids": "[fi-units-math-k] Printing with a solid needs sand or paint.",
+   "P:build-like-the-picture": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:mirror-image": "[fi-units-math-k] Length: three short parts with cards are enough for this age."
+  },
+  "fik-ma-saannot-ja-reitit": {
+   "K:patterns#kasvavat-jonot-ja-muotojonot": "[fi-units-math-k] A growing row is a first meeting in this unit, not something every child should do already.",
+   "P:nature-pattern-mat": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:arrow-code-paths": "[fi-units-math-k] Giving and testing a route is done on the floor with a friend."
+  },
+  "fik-ma-numerot-ja-lukujono": {
+   "K:numbers-around-us": "[fi-units-math-k] What a number is for is talked about on a walk.",
+   "K:numeral-formation": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:numeral-formation#numerot-5-9-kirjoitussuunta": "[fi-units-math-k] Asked in the part the adult watches together with the other digits.",
+   "K:dot-to-dot-sequence": "[fi-units-math-k] The sheet itself shows whether the child follows the numbers.",
+   "K:before-after-back#lahtolaskenta-kymmenesta": "[fi-units-math-k] Counting back is heard in the part the adult watches."
+  },
+  "fik-ma-piiloleikit": {
+   "K:number-bonds-k#lukutalot": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation."
+  },
+  "fik-ma-lisaa-ota-pois-jaa": {
+   "1:word-problems#laskutarinat-kuuntele-piirra-ja-kerro": "[fi-units-math-k] Drawing and telling a story has many right answers; both card parts already tell a small story.",
+   "2:share-and-group#yksi-sinulle-yksi-minulle": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:explain-how-i-solved": "[fi-units-math-k] Telling how one did it belongs to every watched part."
+  },
+  "fik-ma-mittaaminen": {
+   "K:estimate-with-hands-and-feet": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:heavy-light": "[fi-units-math-k] Heavy and light are asked with the pair of scales; without lifting the child would only guess."
+  },
+  "fik-ma-paiva-viikko-tieto": {
+   "K:days-of-week": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:simple-calendar": "[fi-units-math-k] The nights that are left are counted every day on the calendar of the group.",
+   "K:how-long-does-it-take": "[fi-units-math-k] How long something takes is felt by doing it: clapped and counted in the lesson."
+  },
+  "fik-ma-luvut-11-20": {
+   "K:count-forward-missing#lukujono-20-een": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:dot-to-dot-sequence#yhdista-pisteet-20-een-asti": "[fi-units-math-k] The sheet itself shows whether the child follows the numbers."
+  },
+  "fik-ma-pelit-ja-kauppa": {
+   "K:moves-on-a-track": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation."
+  },
+  "fik-aj-eskarin-pulmat": {
+   "K:spot-the-difference": "[fi-units-math-k] Length: finding the one that differs is asked in the first part.",
+   "K:what-is-missing": "[fi-units-math-k] Seen in the part the adult watches at the end of this observation.",
+   "K:mazes": "[fi-units-math-k] The way through a maze is seen on the sheet of the lesson.",
+   "K:grid-copy": "[fi-units-math-k] Copying takes ten quiet minutes: too long for an observation."
+  }
+ }
+}

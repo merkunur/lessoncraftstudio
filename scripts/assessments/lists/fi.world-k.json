@@ -1,0 +1,1496 @@
+{
+ "$comment": "What the observations of esiopetus, nature and society, take (batch fi-units-world-k, 2026-12-27). Laid over lists/fi.json by build-checks.js. Written by mk-data.js of the batch.",
+ "listenMark": "^(fik-(ymp|yht|kat)-|year-k-(science|social)-)",
+ "otherOrder": "^(fik-(ymp|yht|kat)-|year-k-(science|social)-)",
+ "otherKinds": "^(fik-(ymp|yht|kat)-|year-k-(science|social)-)",
+ "pickCards": {
+  "fik-ymp-syksy|K-745": {
+   "A": [
+    "^(\\d+ )?Orava\\son\\sjo\\ssyönyt\\stästä\\ssiemenet\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ käpy$",
+    "^(\\d+ )?Linnut\\ssyövät\\snäitä\\spihlajasta\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ marja$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\skasvoi\\ssuolla\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ marja$",
+    "^(\\d+ )?Tämä\\sputosi\\stammesta\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ lehti$"
+   ]
+  },
+  "fik-ymp-syksy|K-963": {
+   "A": [
+    "^(\\d+ )?Tämä\\seläin\\snukkuu\\skoko\\stalven\\slehtikasan\\salla\\skerällä\\.\\sMikä\\seläin\\sse\\son\\?.*→ siili$",
+    "^(\\d+ )?Tämä\\slintu\\slentää\\ssuuressa\\saurassa\\setelään\\sja\\shuutaa\\skovaa\\.\\sMikä\\seläin\\sse\\son\\?.*→ kurki$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\seläin\\son\\spiilottanut\\ssiemeniä\\sja\\ssieniä\\.\\sSe\\setsii\\sniitä,\\skun\\ssillä\\son\\snälkä\\.\\sMikä\\seläin\\sse\\son\\?.*→ orava$",
+    "^(\\d+ )?Tämä\\seläin\\snukkuu\\stalven\\spää\\salaspäin\\sviileässä\\skolossa\\.\\sMikä\\seläin\\sse\\son\\?.*→ lepakko$"
+   ]
+  },
+  "fik-ymp-syksy|K-691": {
+   "A": [
+    "^(\\d+ )?Mistä\\skimalainen\\ssaa\\sruokansa\\?.*→ kukka$",
+    "^(\\d+ )?Mitä\\ssammakko\\ssyö\\?.*→ kärpänen$"
+   ],
+   "B": [
+    "^(\\d+ )?Mitä\\ssiili\\ssyö\\?.*→ kastemato$",
+    "^(\\d+ )?Mitä\\slehmä\\ssyö\\?.*→ ruoho$"
+   ]
+  },
+  "fik-ymp-ruoka|K-964": {
+   "A": [
+    "^(\\d+ )?Missä\\speruna\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ maan\\salla$",
+    "^(\\d+ )?Missä\\somena\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ puussa$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\späärynä\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ puussa$",
+    "^(\\d+ )?Missä\\skaali\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ maan\\spinnalla$"
+   ]
+  },
+  "fik-ymp-ruoka|K-802": {
+   "A": [
+    "^(\\d+ )?Eetu\\stulee\\skipeäksi\\smaidosta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ juusto$",
+    "^(\\d+ )?Amina\\stulee\\skipeäksi\\skananmunasta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ munakas$"
+   ],
+   "B": [
+    "^(\\d+ )?Helmi\\stulee\\skipeäksi\\skalasta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ kalapuikot$",
+    "^(\\d+ )?Eetu\\stulee\\skipeäksi\\smaidosta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ jogurtti$"
+   ]
+  },
+  "fik-ymp-ruoka|K-094": {
+   "A": [
+    "^(\\d+ )?Maidolla\\son\\spitkä\\smatka\\slasiin\\.\\sMikä\\skuva\\son\\sensimmäinen\\?.*→ lehmä\\ssyö\\sruohoa$",
+    "^(\\d+ )?Lehmä\\son\\slypsetty\\.\\sMikä\\sauto\\shakee\\smaidon\\?.*→ säiliöauto$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\smaito\\spannaan\\stölkkeihin\\?.*→ meijeri$",
+    "^(\\d+ )?Maidolla\\son\\spitkä\\smatka\\slasiin\\.\\sMikä\\skuva\\son\\sviimeinen\\?.*→ lapsi\\sjuo\\smaitoa$"
+   ]
+  },
+  "fik-ymp-valo|K-898": {
+   "A": [
+    "^(\\d+ )?Missä\\shuoneessa\\set\\snäe\\spalloa\\slainkaan\\?.*→ pimeä\\shuone$",
+    "^(\\d+ )?Missä\\shuoneessa\\snäet\\skirjan\\svain\\sheikosti\\?.*→ hämärä\\shuone$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\shuoneessa\\snäet\\spyörän\\svain\\sheikosti\\?.*→ hämärä\\shuone$",
+    "^(\\d+ )?Missä\\shuoneessa\\snäet\\snallen\\sparhaiten\\?.*→ valoisa\\shuone$"
+   ]
+  },
+  "fik-ymp-valo|K-054": {
+   "A": [
+    "^(\\d+ )?Kissa\\son\\sikkunalasin\\stakana\\.\\sNäkyykö\\sse\\?.*→ kissa\\snäkyy$",
+    "^(\\d+ )?Kukaan\\sei\\ssaa\\svielä\\snähdä\\slahjaa\\.\\sMihin\\spanet\\ssen\\?.*→ pahvilaatikko$"
+   ],
+   "B": [
+    "^(\\d+ )?Kissa\\son\\spaksun\\styynyn\\stakana\\.\\sNäkyykö\\sse\\?.*→ kissa\\sei\\snäy$",
+    "^(\\d+ )?Haluat\\snähdä\\savaamatta,\\smontako\\skeksiä\\son\\själjellä\\.\\sMihin\\spanet\\skeksit\\?.*→ lasipurkki$"
+   ]
+  },
+  "fik-ymp-valo|K-097": {
+   "A": [
+    "^(\\d+ )?Kun\\sminä\\snousen,\\stulee\\saamu\\.\\sKuka\\solen\\?.*→ aurinko$",
+    "^(\\d+ )?Kierrän\\smaapalloa\\.\\sVälillä\\sminusta\\snäkyy\\svain\\spuolikas\\.\\sKuka\\solen\\?.*→ kuu$"
+   ],
+   "B": [
+    "^(\\d+ )?Minussa\\son\\smeriä\\sja\\smetsiä,\\sja\\ssinä\\sasut\\stäällä\\.\\sKuka\\solen\\?.*→ maapallo$",
+    "^(\\d+ )?Meitä\\son\\staivaalla\\shyvin\\spaljon\\.\\sNäytämme\\spieniltä,\\skoska\\solemme\\skaukana\\.\\sKeitä\\solemme\\?.*→ tähdet$"
+   ]
+  },
+  "fik-ymp-keho|K-355": {
+   "A": [
+    "^(\\d+ )?Joku\\ssoittaa\\srumpua\\stoisessa\\shuoneessa\\.\\sMillä\\shuomaat\\ssen\\?.*→ korva$",
+    "^(\\d+ )?Sitruuna\\son\\shapan\\.\\sMillä\\shuomaat\\ssen\\?.*→ kieli$"
+   ],
+   "B": [
+    "^(\\d+ )?Suljet\\ssilmät\\.\\sTyyny\\son\\spehmeä\\.\\sMillä\\shuomaat\\ssen\\?.*→ käsi$",
+    "^(\\d+ )?Uunissa\\son\\sleipää,\\sja\\sse\\stuoksuu\\.\\sMillä\\shuomaat\\ssen\\?.*→ nenä$"
+   ]
+  },
+  "fik-ymp-keho|K-096": {
+   "A": [
+    "^(\\d+ )?Milloin\\ssydän\\slyö\\snopeimmin\\?.*→ lapsi\\sleikkii\\shippaa$",
+    "^(\\d+ )?Milloin\\sjalkojen\\sja\\skäsien\\slihakset\\slepäävät\\?.*→ lapsi\\smakaa\\spatjalla$"
+   ],
+   "B": [
+    "^(\\d+ )?Milloin\\spolvi\\staipuu\\smonta\\skertaa\\?.*→ lapsi\\snousee\\sportaita$",
+    "^(\\d+ )?Milloin\\shengität\\srauhallisimmin\\?.*→ lapsi\\skatselee\\skirjaa$"
+   ]
+  },
+  "fik-ymp-keho|K-901": {
+   "A": [
+    "^(\\d+ )?Lapsi\\saivastaa\\shihaan\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Lapsi\\syskii\\shedelmien\\späälle\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Kaksi\\slasta\\sjuo\\ssamasta\\smukista\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\spanee\\snenäliinan\\sheti\\sroskiin\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "fik-ymp-talvi|K-690": {
+   "A": [
+    "^(\\d+ )?Ulkona\\ssataa\\slunta\\.\\sMikä\\sjää\\skotiin\\?.*→ sandaalit$",
+    "^(\\d+ )?Ulkona\\ssataa\\svettä\\.\\sMikä\\sjää\\skotiin\\?.*→ aurinkohattu$"
+   ],
+   "B": [
+    "^(\\d+ )?Polku\\son\\stäynnä\\slätäköitä\\.\\sMikä\\sjää\\skotiin\\?.*→ tohvelit$",
+    "^(\\d+ )?Ulkona\\son\\skova\\spakkanen\\.\\sMikä\\sjää\\skotiin\\?.*→ uimapuku$"
+   ]
+  },
+  "fik-ymp-talvi|K-158": {
+   "A": [
+    "^(\\d+ )?Tämä\\son\\stalitiainen\\.\\sJääkö\\sse\\stänne\\stalveksi\\svai\\slähteekö\\sse\\setelään\\?.*→ jää\\stänne$",
+    "^(\\d+ )?Tämä\\son\\skurki\\.\\sJääkö\\sse\\stänne\\stalveksi\\svai\\slähteekö\\sse\\setelään\\?.*→ lähtee\\setelään$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\son\\svästäräkki\\.\\sJääkö\\sse\\stänne\\stalveksi\\svai\\slähteekö\\sse\\setelään\\?.*→ lähtee\\setelään$",
+    "^(\\d+ )?Tämä\\son\\sharakka\\.\\sJääkö\\sse\\stänne\\stalveksi\\svai\\slähteekö\\sse\\setelään\\?.*→ jää\\stänne$"
+   ]
+  },
+  "fik-ymp-talvi|K-159": {
+   "A": [
+    "^(\\d+ )?Tämä\\son\\slaituri\\.\\sKuka\\ssaa\\smennä\\ssinne\\?.*→ lapsella\\son\\spelastusliivit,\\sja\\saikuinen\\son\\svieressä$",
+    "^(\\d+ )?Tämä\\son\\sjää\\.\\sKuka\\ssaa\\smennä\\ssinne\\?.*→ lapsi\\spitää\\saikuista\\skädestä$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\son\\svene\\.\\sMissä\\skuvassa\\skaikki\\son\\svalmista\\slähtöön\\?.*→ lapsella\\sja\\saikuisella\\son\\spelastusliivit$",
+    "^(\\d+ )?Lapsi\\shaluaa\\skatsella\\skaloja\\slaiturilta\\.\\sKuka\\ssaa\\smennä\\ssinne\\?.*→ lapsella\\son\\spelastusliivit,\\sja\\saikuinen\\son\\svieressä$"
+   ]
+  },
+  "fik-ymp-tutkijat|K-694": {
+   "A": [
+    "^(\\d+ )?Katso\\slasta\\sja\\sostoskärryjä\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ työntää$",
+    "^(\\d+ )?Katso\\slasta\\sja\\sköyttä\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ vetää$"
+   ],
+   "B": [
+    "^(\\d+ )?Katso\\slasta\\sja\\spulkkaa\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ vetää$",
+    "^(\\d+ )?Katso\\slasta\\sja\\sisoa\\slumipalloa\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ työntää$"
+   ]
+  },
+  "fik-ymp-tutkijat|K-897": {
+   "A": [
+    "^(\\d+ )?Tässä\\son\\srautainen\\smutteri\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ tarttuu$",
+    "^(\\d+ )?Tässä\\son\\spuupalikka\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ ei\\startu$"
+   ],
+   "B": [
+    "^(\\d+ )?Tässä\\son\\smuovinen\\sviivain\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ ei\\startu$",
+    "^(\\d+ )?Tässä\\son\\srautanaula\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ tarttuu$"
+   ]
+  },
+  "fik-ymp-tutkijat|K-384": {
+   "A": [
+    "^(\\d+ )?Panemme\\sveteen\\skuivan\\skävyn\\.\\sKelluuko\\sse\\svai\\suppoaako\\sse\\?.*→ kelluu$",
+    "^(\\d+ )?Panemme\\sveteen\\skiven\\.\\sKelluuko\\sse\\svai\\suppoaako\\sse\\?.*→ uppoaa$"
+   ],
+   "B": [
+    "^(\\d+ )?Panemme\\sveteen\\srautanaulan\\.\\sKelluuko\\sse\\svai\\suppoaako\\sse\\?.*→ uppoaa$",
+    "^(\\d+ )?Panemme\\sveteen\\skorkin\\.\\sKelluuko\\sse\\svai\\suppoaako\\sse\\?.*→ kelluu$"
+   ]
+  },
+  "fik-ymp-tekniikka|K-748": {
+   "A": [
+    "^(\\d+ )?Lukitsemme\\soven\\.\\sMitä\\starvitsemme\\?.*→ avain$",
+    "^(\\d+ )?Lattialla\\son\\spaljon\\smurusia\\.\\sMitä\\starvitsemme\\?.*→ luuta$"
+   ],
+   "B": [
+    "^(\\d+ )?Kasvit\\sovat\\sjanoisia\\.\\sMitä\\starvitsemme\\?.*→ kastelukannu$",
+    "^(\\d+ )?Kiinnitämme\\spaperin\\stoiseen\\spaperiin\\.\\sMitä\\starvitsemme\\?.*→ liima$"
+   ]
+  },
+  "fik-ymp-tekniikka|K-975": {
+   "A": [
+    "^(\\d+ )?Tarvitseeko\\sjääkaappi\\spistorasian\\svai\\spariston,\\svai\\stoimiiko\\sse\\silman\\ssähköä\\?.*→ pistorasia$",
+    "^(\\d+ )?Tarvitseeko\\skaukosäädin\\spistorasian\\svai\\spariston,\\svai\\stoimiiko\\sse\\silman\\ssähköä\\?.*→ paristo$"
+   ],
+   "B": [
+    "^(\\d+ )?Tarvitseeko\\shuilu\\spistorasian\\svai\\spariston,\\svai\\stoimiiko\\sse\\silman\\ssähköä\\?.*→ ei\\ssähköä$",
+    "^(\\d+ )?Tässä\\spölynimurissa\\son\\sjohto\\.\\sTarvitseeko\\sse\\spistorasian\\svai\\spariston,\\svai\\stoimiiko\\sse\\silman\\ssähköä\\?.*→ pistorasia$"
+   ]
+  },
+  "fik-ymp-tekniikka|K-976": {
+   "A": [
+    "^(\\d+ )?Sukassa\\son\\sreikä\\.\\sMitä\\starvitsemme\\?.*→ neula\\sja\\slanka$",
+    "^(\\d+ )?Tuoli\\sheiluu\\.\\sYksi\\sjalka\\son\\slöysällä\\.\\sMitä\\starvitsemme\\?.*→ ruuvimeisseli$"
+   ],
+   "B": [
+    "^(\\d+ )?Pallosta\\son\\späässyt\\silmaa\\.\\sSiinä\\sei\\sole\\sreikää\\.\\sMitä\\starvitsemme\\?.*→ pumppu$",
+    "^(\\d+ )?Kirjan\\ssivu\\son\\srevennyt\\.\\sMitä\\starvitsemme\\?.*→ teippi$"
+   ]
+  },
+  "fik-ymp-kevat|K-702": {
+   "A": [
+    "^(\\d+ )?Papu\\son\\sollut\\spari\\späivää\\smärän\\spumpulin\\späällä\\.\\sMikä\\stulee\\ssiitä\\sesiin\\sensin\\?.*→ pieni\\sjuuri\\stulee\\sesiin$",
+    "^(\\d+ )?Mikä\\skuva\\stulee\\sviimeisenä\\?.*→ kasvi\\son\\siso$"
+   ],
+   "B": [
+    "^(\\d+ )?Mikä\\skuva\\stulee\\sensimmäisenä\\?.*→ papu\\son\\smärän\\spumpulin\\späällä$",
+    "^(\\d+ )?Papu\\son\\snyt\\ställainen\\.\\sMitä\\stapahtuu\\sseuraavaksi\\?.*→ kaksi\\slehteä\\savautuu$"
+   ]
+  },
+  "fik-ymp-kevat|K-973": {
+   "A": [
+    "^(\\d+ )?Montako\\sjalkaa\\smuurahaisella\\son\\?\\sEi\\syhtään,\\skuusi\\svai\\skahdeksan\\stai\\senemmän\\?.*→ kuusi$",
+    "^(\\d+ )?Montako\\sjalkaa\\shämähäkillä\\son\\?\\sEi\\syhtään,\\skuusi\\svai\\skahdeksan\\stai\\senemmän\\?.*→ kahdeksan\\stai\\senemmän$"
+   ],
+   "B": [
+    "^(\\d+ )?Montako\\sjalkaa\\setanalla\\son\\?\\sEi\\syhtään,\\skuusi\\svai\\skahdeksan\\stai\\senemmän\\?.*→ ei\\syhtään$",
+    "^(\\d+ )?Montako\\sjalkaa\\sperhosella\\son\\?\\sEi\\syhtään,\\skuusi\\svai\\skahdeksan\\stai\\senemmän\\?.*→ kuusi$"
+   ]
+  },
+  "fik-ymp-kevat|K-971": {
+   "A": [
+    "^(\\d+ )?Lapsi\\santaa\\skotilolle\\ssalaatinlehden\\.\\sOnko\\sse\\shyvä\\skotilolle\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Lapsi\\sravistaa\\skotilon\\sastiaa\\.\\sOnko\\sse\\shyvä\\skotilolle\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\sjättää\\skotilon\\sastian\\skuumaan\\sauringonpaisteeseen\\.\\sOnko\\sse\\shyvä\\skotilolle\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\ssuihkuttaa\\skotilon\\sastiaan\\svähän\\svettä\\.\\sOnko\\sse\\shyvä\\skotilolle\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "fik-ymp-turvassa|K-803": {
+   "A": [
+    "^(\\d+ )?Lähdemme\\spyöräilemään\\.\\sMitä\\slapsi\\starvitsee\\?.*→ kypärä$",
+    "^(\\d+ )?Lähdemme\\sveneellä\\.\\sMitä\\slapsi\\starvitsee\\?.*→ pelastusliivit$"
+   ],
+   "B": [
+    "^(\\d+ )?Lähdemme\\sautolla\\.\\sMitä\\slapsi\\starvitsee\\?.*→ turvaistuin$",
+    "^(\\d+ )?Kävelemme\\spimeällä\\.\\sMitä\\slapsi\\starvitsee\\?.*→ heijastin$"
+   ]
+  },
+  "fik-ymp-turvassa|K-970": {
+   "A": [
+    "^(\\d+ )?Missä\\skuvassa\\ssoitetaan\\s112\\?.*→ talo\\spalaa$",
+    "^(\\d+ )?Mikä\\snäistä\\son\\shätä\\?.*→ joku\\son\\spudonnut\\sjäihin$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\skuvassa\\starvitaan\\sambulanssia\\?.*→ kaksi\\sautoa\\son\\störmännyt$",
+    "^(\\d+ )?Missä\\skuvassa\\starvitaan\\sapua\\sheti\\?.*→ joku\\smakaa\\smaassa\\seikä\\svastaa$"
+   ]
+  },
+  "fik-ymp-turvassa|K-806": {
+   "A": [
+    "^(\\d+ )?Kylpyhuoneessa\\son\\skolme\\stavaraa\\.\\sMihin\\set\\skoske\\?.*→ pesusuihke$",
+    "^(\\d+ )?Pöydällä\\son\\skolme\\stavaraa\\.\\sMihin\\set\\skoske\\?.*→ lääkkeet$"
+   ],
+   "B": [
+    "^(\\d+ )?Lattialla\\son\\skolme\\stavaraa\\.\\sMihin\\set\\skoske\\?.*→ pyykkikapselit$",
+    "^(\\d+ )?Kaapissa\\son\\skolme\\stavaraa\\.\\sMihin\\set\\skoske\\?.*→ puhdistusaine$"
+   ]
+  },
+  "fik-yht-ryhma|K-960": {
+   "A": [
+    "^(\\d+ )?Sisällä\\skävelemme\\.\\sKatso\\slasta\\.\\sToimiiko\\shän\\sniin\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Aamupiirissä\\spuhumme\\syksi\\skerrallaan\\.\\sKatso\\slapsia\\.\\sToimivatko\\she\\sniin\\?.*→ peukalo\\sylös$"
+   ],
+   "B": [
+    "^(\\d+ )?Leikin\\själkeen\\ssiivoamme\\.\\sKatso\\slasta\\.\\sToimiiko\\shän\\sniin\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Jonossa\\sodotamme\\somaa\\svuoroa\\.\\sKatso\\slapsia\\.\\sToimivatko\\she\\sniin\\?.*→ peukalo\\salas$"
+   ]
+  },
+  "fik-yht-ryhma|K-709": {
+   "A": [
+    "^(\\d+ )?”Haluatko,\\settä\\sautan\\ssinua\\?”\\sOnko\\sse\\systävällisesti\\ssanottu\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Kaksi\\slasta\\.\\sKatso\\skäsiä\\.\\sOvatko\\sne\\systävälliset\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?”Mene\\spois,\\set\\ssinä\\sosaa\\.”\\sOnko\\sse\\systävällisesti\\ssanottu\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Kaksi\\slasta\\.\\sKatso\\skäsiä\\.\\sOvatko\\sne\\systävälliset\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "fik-yht-ryhma|K-871": {
+   "A": [
+    "^(\\d+ )?Leikki\\son\\sloppunut\\.\\sKatso\\spalikoita\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ palikat\\slaatikossa$",
+    "^(\\d+ )?Piirtäminen\\son\\sloppunut\\.\\sKatso\\stussia\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ tussi\\skorkki\\skiinni$"
+   ],
+   "B": [
+    "^(\\d+ )?Tulimme\\sulkoa\\.\\sKatso\\ssaappaita\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ saappaat\\stelineessä$",
+    "^(\\d+ )?Lukeminen\\son\\sloppunut\\.\\sKatso\\skirjoja\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ kirjat\\spystyssä\\shyllyssä$"
+   ]
+  },
+  "fik-yht-tunteet|K-301": {
+   "A": [
+    "^(\\d+ )?Lapsi\\skompastui\\smattoon,\\sja\\storni\\skaatui\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ vahingossa$",
+    "^(\\d+ )?Lapsi\\soli\\svihainen\\.\\sHän\\stähtäsi\\stoista\\spalikalla\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ tahallaan$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\shalusi,\\settä\\storni\\skaatuu\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ tahallaan$",
+    "^(\\d+ )?Lapsi\\shyppäsi\\slätäkköön\\seikä\\shuomannut\\skaveria\\.\\sVettä\\sroiskui\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ vahingossa$"
+   ]
+  },
+  "fik-yht-tunteet|K-808": {
+   "A": [
+    "^(\\d+ )?Yhtä\\slasta\\son\\skiusattu\\.\\sKaksi\\slasta\\smenee\\skertomaan\\saikuiselle\\.\\sAuttaako\\sse\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Yksi\\slapsi\\son\\ssurullinen,\\sja\\stoinen\\snauraa\\shänelle\\.\\sAuttaako\\sse\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Yhdelle\\slapselle\\snauretaan\\.\\sJoku\\sseisoo\\ssivussa\\seikä\\stee\\smitään\\.\\sAuttaako\\sse\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Yksi\\slapsi\\sseisoo\\syksin,\\sja\\stoiset\\spyytävät\\shänet\\smukaan\\.\\sAuttaako\\sse\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "fik-yht-perhe-ja-ennen|K-716": {
+   "A": [
+    "^(\\d+ )?Millä\\slikaiset\\svaatteet\\spestiin\\sennen\\svanhaan\\?.*→ pyykkilauta$",
+    "^(\\d+ )?Mikä\\santaa\\snyt\\svaloa\\shuoneeseen,\\skun\\spainamme\\skatkaisinta\\?.*→ pöytälamppu$"
+   ],
+   "B": [
+    "^(\\d+ )?Millaisessa\\spakkauksessa\\smaito\\snyt\\sostetaan\\skaupasta\\?.*→ maitotölkki$",
+    "^(\\d+ )?Millä\\skirje\\skirjoitettiin\\sennen\\svanhaan\\?.*→ mustekynä\\sja\\smustepullo$"
+   ]
+  },
+  "fik-yht-perhe-ja-ennen|K-471": {
+   "A": [
+    "^(\\d+ )?Kuka\\son\\selänyt\\skauimmin\\?.*→ vanhus$",
+    "^(\\d+ )?Kuka\\sopettelee\\sjuuri\\skävelemään\\?.*→ taapero$"
+   ],
+   "B": [
+    "^(\\d+ )?Kuka\\skäy\\sesiopetuksessa\\?.*→ lapsi$",
+    "^(\\d+ )?Kuka\\son\\ssyntynyt\\svasta\\säsken\\?.*→ vauva$"
+   ]
+  },
+  "fik-yht-oikeudet|K-966": {
+   "A": [
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\stehdään\\sulkona\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ keinu$",
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\ssyödään\\svälipalaksi\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ banaani$"
+   ],
+   "B": [
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\ssyödään\\svälipalaksi\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ päärynä$",
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\stehdään\\sulkona\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ liukumäki$"
+   ]
+  },
+  "fik-yht-oikeudet|K-721": {
+   "A": [
+    "^(\\d+ )?Kaksi\\slasta\\sjakaa\\skeksit\\.\\sMissä\\skuvassa\\skumpikin\\ssaa\\syhtä\\smonta\\?.*→ kolme\\skeksiä\\skummallekin$",
+    "^(\\d+ )?Kaksi\\slasta\\sjakaa\\skeksit\\.\\sMissä\\skuvassa\\skumpikin\\ssaa\\syhtä\\smonta\\?.*→ kaksi\\skeksiä\\skummallekin$"
+   ],
+   "B": [
+    "^(\\d+ )?Kaksi\\slasta\\sjakaa\\skeksit\\.\\sMissä\\skuvassa\\skumpikin\\ssaa\\syhtä\\smonta\\?.*→ yksi\\skeksi\\skummallekin$",
+    "^(\\d+ )?Kaksi\\slasta\\sjakaa\\skeksit\\.\\sMissä\\skuvassa\\skumpikin\\ssaa\\syhtä\\smonta\\?.*→ neljä\\skeksiä\\skummallekin$"
+   ]
+  },
+  "fik-yht-oikeudet|K-786": {
+   "A": [
+    "^(\\d+ )?Lapsen\\shiha\\son\\sjumissa\\.\\sMikä\\sauttaa\\?.*→ takki\\sautetaan\\späälle$",
+    "^(\\d+ )?Kassit\\sovat\\sraskaat\\.\\sMikä\\sauttaa\\?.*→ kannetaan\\syhdessä$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\sseisoo\\syksin\\sja\\skatsoo\\stoisia\\.\\sMikä\\sauttaa\\?.*→ lapsi\\sotetaan\\smukaan$",
+    "^(\\d+ )?Lapsi\\skastuu\\sulkona\\.\\sMikä\\sauttaa\\?.*→ sateenvarjo\\sjaetaan$"
+   ]
+  },
+  "fik-kat-juhlat|K-156": {
+   "A": [
+    "^(\\d+ )?Mitä\\smonissa\\sikkunoissa\\son\\sitsenäisyyspäivän\\siltana\\?.*→ kaksi\\skynttilää$",
+    "^(\\d+ )?Yksi\\snäistä\\skuvista\\son\\sjoulukuulta\\.\\sMikä\\skuva\\son\\sitsenäisyyspäivältä\\?.*→ lippu\\snousee,\\smaassa\\son\\slunta$"
+   ],
+   "B": [
+    "^(\\d+ )?Itsenäisyyspäivä\\son\\sjoulukuussa\\.\\sMikä\\skuva\\son\\sitsenäisyyspäivältä\\?.*→ talvi-\\u2060?ilta\\sja\\slippu\\spihalla$",
+    "^(\\d+ )?Mitä\\smoni\\skatsoo\\syhdessä\\sitsenäisyyspäivän\\siltana\\?.*→ Linnan\\sjuhlat$"
+   ]
+  },
+  "fik-kat-juhlat|K-965": {
+   "A": [
+    "^(\\d+ )?On\\sdivali,\\svalon\\sjuhla\\.\\sKotona\\spalaa\\spieniä\\sliekkejä\\ssavikupeissa\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ öljylamppu$",
+    "^(\\d+ )?On\\sjoulu\\.\\sOksilla\\son\\spalloja\\sja\\svaloja\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ koristeltu\\skuusi$"
+   ],
+   "B": [
+    "^(\\d+ )?On\\sjuhannus\\.\\sTuli\\spalaa\\sjärven\\srannalla,\\seikä\\syöllä\\stule\\spimeää\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ iso\\skokko$",
+    "^(\\d+ )?On\\sid\\sal-\\u2060?fitr\\.\\sPaasto\\son\\sohi,\\sja\\smoni\\ssyö\\ssukulaisten\\skanssa\\sjotakin\\smakeaa\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ leivonnaisia$"
+   ]
+  },
+  "fik-kat-juhlat|K-780": {
+   "A": [
+    "^(\\d+ )?Mikä\\snäistä\\son\\smoskeija\\?\\sSen\\skupolin\\späällä\\son\\skuunsirppi\\..*→ moskeija$",
+    "^(\\d+ )?Mikä\\snäistä\\son\\sortodoksinen\\stsasouna\\?\\sSen\\skupoli\\son\\ssipulin\\smuotoinen\\..*→ ortodoksinen\\stsasouna$"
+   ],
+   "B": [
+    "^(\\d+ )?Mikä\\snäistä\\son\\sluterilainen\\skirkko\\?\\sSen\\skorkeassa\\stornissa\\son\\sristi\\..*→ luterilainen\\skirkko$",
+    "^(\\d+ )?Mikä\\snäistä\\son\\sbuddhalainen\\stemppeli\\?\\sSiinä\\son\\skaksi\\skattoa\\späällekkäin\\..*→ buddhalainen\\stemppeli$"
+   ]
+  },
+  "fik-yht-lahella|K-213": {
+   "A": [
+    "^(\\d+ )?Postinjakaja\\son\\stöissä\\.\\sMitä\\shän\\sjakaa\\?.*→ kirjekuori$",
+    "^(\\d+ )?Maanviljelijä\\son\\stöissä\\.\\sMillä\\shän\\sajaa\\spellolla\\?.*→ traktori$"
+   ],
+   "B": [
+    "^(\\d+ )?Pelastaja\\ssaa\\shälytyksen\\.\\sMillä\\shän\\slähtee\\?.*→ paloauto$",
+    "^(\\d+ )?Rakentaja\\son\\stöissä\\.\\sMillä\\shän\\slyö\\snaulan\\?.*→ vasara$"
+   ]
+  },
+  "fik-yht-lahella|K-777": {
+   "A": [
+    "^(\\d+ )?Missä\\smetro\\skulkee\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ kaupungissa$",
+    "^(\\d+ )?Missä\\spuimuri\\sajaa\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ maalla$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\skoiria\\sasuu\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ molemmissa$",
+    "^(\\d+ )?Missä\\son\\spaljon\\sviljapeltoja\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ maalla$"
+   ]
+  },
+  "fik-yht-lahella|K-210": {
+   "A": [
+    "^(\\d+ )?Mikä\\snäistä\\skulkee\\svedessä\\?.*→ purjevene$",
+    "^(\\d+ )?Mikä\\snäistä\\skulkee\\silmassa\\?.*→ helikopteri$"
+   ],
+   "B": [
+    "^(\\d+ )?Mikä\\snäistä\\skulkee\\sraiteilla\\?.*→ juna$",
+    "^(\\d+ )?Mikä\\snäistä\\skulkee\\smaalla\\?.*→ polkupyörä$"
+   ]
+  },
+  "fik-yht-media-ja-kauppa|K-175": {
+   "A": [
+    "^(\\d+ )?Joku\\sotti\\skuvan\\soikeasta\\sjoutsenesta\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ totta$",
+    "^(\\d+ )?Kaupan\\sikkunassa\\son\\stämä\\skuva\\.\\sKauppa\\shaluaa\\smyydä\\smehua\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ mainos$"
+   ],
+   "B": [
+    "^(\\d+ )?Elokuvassa\\skarhu\\sosaa\\spuhua\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ tarua$",
+    "^(\\d+ )?Joku\\sotti\\skuvan\\soikeasta\\sraitiovaunusta\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ totta$"
+   ]
+  },
+  "fik-yht-media-ja-kauppa|K-889": {
+   "A": [
+    "^(\\d+ )?On\\syö\\.\\sLapsi\\skatsoo\\sruutua\\ssängyssä\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\spitää\\stauon\\sja\\sliikkuu\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\skysyy\\sensin\\saikuiselta\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Ruutu\\son\\saivan\\ssilmien\\sedessä\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$"
+   ]
+  },
+  "fik-yht-kohti-koulua|K-725": {
+   "A": [
+    "^(\\d+ )?Kuka\\snäyttää\\staululla,\\smiten\\skirjain\\skirjoitetaan\\?.*→ luokanopettaja$",
+    "^(\\d+ )?Kuka\\skorjaa\\soven,\\sjoka\\sei\\smene\\skiinni\\?.*→ vahtimestari$"
+   ],
+   "B": [
+    "^(\\d+ )?Kuka\\smittaa,\\smiten\\spitkäksi\\solet\\skasvanut\\?.*→ terveydenhoitaja$",
+    "^(\\d+ )?Kuka\\stekee\\sruoan,\\sjonka\\skaikki\\ssyövät\\?.*→ keittäjä$"
+   ]
+  },
+  "fik-yht-kohti-koulua|K-812": {
+   "A": [
+    "^(\\d+ )?Mihin\\sripustat\\stakin\\?.*→ naulakot$",
+    "^(\\d+ )?Mihin\\smenet,\\skun\\son\\spissahätä\\?.*→ vessa$"
+   ],
+   "B": [
+    "^(\\d+ )?Mistä\\svoit\\slainata\\starinan\\skotiin\\sluettavaksi\\?.*→ koulun\\skirjasto$",
+    "^(\\d+ )?Missä\\skiipeilet\\sja\\shypit\\ssisällä\\?.*→ liikuntasali$"
+   ]
+  },
+  "fik-yht-kohti-koulua|K-977": {
+   "A": [
+    "^(\\d+ )?Valo\\son\\spunainen\\.\\sLapsi\\sja\\saikuinen\\sodottavat\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Lapsi\\saikoo\\sylittää\\skadun\\sautojen\\svälistä\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Joku\\sylittää\\skadun\\sja\\skatsoo\\ssamalla\\spuhelinta\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\sja\\saikuinen\\skävelevät\\sjalkakäytävällä\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "year-k-science-beginning|K-748": {
+   "A": [
+    "^(\\d+ )?Leikkaamme\\spaperista\\skalan\\.\\sMitä\\starvitsemme\\?.*→ sakset$",
+    "^(\\d+ )?Etsimme\\sjotakin\\spimeästä\\.\\sMitä\\starvitsemme\\?.*→ taskulamppu$"
+   ],
+   "B": [
+    "^(\\d+ )?Taivaalta\\stulee\\svettä,\\semmekä\\shalua\\skastella\\shiuksia\\.\\sMitä\\starvitsemme\\?.*→ sateenvarjo$",
+    "^(\\d+ )?Aikuinen\\shakee\\sjotakin\\skorkealta\\.\\sMitä\\starvitsemme\\?.*→ tikkaat$"
+   ]
+  },
+  "year-k-science-beginning|K-355": {
+   "A": [
+    "^(\\d+ )?Kuu\\son\\skorkealla\\staivaalla\\.\\sMillä\\shuomaat\\ssen\\?.*→ silmä$",
+    "^(\\d+ )?Jäätelö\\son\\smakeaa\\.\\sMillä\\shuomaat\\ssen\\?.*→ kieli$"
+   ],
+   "B": [
+    "^(\\d+ )?Etsit\\savainta\\srepusta\\skatsomatta\\ssinne\\.\\sMillä\\slöydät\\ssen\\?.*→ käsi$",
+    "^(\\d+ )?Herätyskello\\ssoi\\spimeässä\\.\\sMillä\\shuomaat\\ssen\\?.*→ korva$"
+   ]
+  },
+  "year-k-science-beginning|K-690": {
+   "A": [
+    "^(\\d+ )?Ulkona\\ssataa\\svettä\\.\\sMitä\\spanet\\sjalkaan\\?.*→ kumisaappaat$",
+    "^(\\d+ )?Ulkona\\son\\shelle\\.\\sMitä\\spanet\\späähän\\?.*→ aurinkohattu$"
+   ],
+   "B": [
+    "^(\\d+ )?Ulkona\\ssataa\\slunta\\.\\sMitä\\spanet\\skäsiin\\?.*→ lapaset$",
+    "^(\\d+ )?Taivaalta\\stulee\\svettä\\.\\sMinkä\\spuet\\späällimmäiseksi\\?.*→ sadetakki$"
+   ]
+  },
+  "year-k-science-beginning|K-691": {
+   "A": [
+    "^(\\d+ )?Mitä\\shirvi\\ssyö\\?.*→ oksat$",
+    "^(\\d+ )?Mitä\\skettu\\ssyö\\?.*→ hiiri$"
+   ],
+   "B": [
+    "^(\\d+ )?Mitä\\smetsäjänis\\ssyö\\?.*→ apila$",
+    "^(\\d+ )?Mitä\\spöllö\\ssyö\\?.*→ hiiri$"
+   ]
+  },
+  "year-k-science-middle|K-745": {
+   "A": [
+    "^(\\d+ )?Tämä\\sputosi\\svaahterasta\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ lehti$",
+    "^(\\d+ )?Tämä\\sputosi\\smännystä\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ käpy$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\sputosi\\skuusesta\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ käpy$",
+    "^(\\d+ )?Näitä\\skasvoi\\smetsässä\\smatalassa\\svarvussa\\.\\sOnko\\sse\\slehti,\\skäpy\\svai\\smarja\\?.*→ marja$"
+   ]
+  },
+  "year-k-science-middle|K-963": {
+   "A": [
+    "^(\\d+ )?Tämä\\siso\\seläin\\ssyö\\soksia,\\skun\\smaassa\\son\\slunta\\.\\sMikä\\seläin\\sse\\son\\?.*→ hirvi$",
+    "^(\\d+ )?Tämä\\seläin\\skuuntelee,\\smissä\\smyyrä\\sliikkuu\\slumen\\salla\\.\\sMikä\\seläin\\sse\\son\\?.*→ kettu$"
+   ],
+   "B": [
+    "^(\\d+ )?Tämä\\slintu\\slentää\\sAfrikkaan,\\sennen\\skuin\\stalvi\\stulee\\.\\sMikä\\seläin\\sse\\son\\?.*→ haarapääsky$",
+    "^(\\d+ )?Tämä\\siso\\seläin\\snukkuu\\stalven\\spesässään\\.\\sMikä\\seläin\\sse\\son\\?.*→ karhu$"
+   ]
+  },
+  "year-k-science-middle|K-964": {
+   "A": [
+    "^(\\d+ )?Missä\\smansikka\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ maan\\spinnalla$",
+    "^(\\d+ )?Missä\\spunajuuri\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ maan\\salla$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\sretiisi\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ maan\\salla$",
+    "^(\\d+ )?Missä\\sluumu\\skasvaa:\\smaan\\salla,\\smaan\\spinnalla\\svai\\spuussa\\?.*→ puussa$"
+   ]
+  },
+  "year-k-science-middle|K-802": {
+   "A": [
+    "^(\\d+ )?Karim\\stulee\\skipeäksi\\smaapähkinöistä\\.\\sMitä\\shän\\sei\\svoi\\spanna\\sleivälle\\?.*→ maapähkinälevite$",
+    "^(\\d+ )?Amina\\stulee\\skipeäksi\\skananmunasta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ letut$"
+   ],
+   "B": [
+    "^(\\d+ )?Eetu\\stulee\\skipeäksi\\smaidosta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ jäätelö$",
+    "^(\\d+ )?Helmi\\stulee\\skipeäksi\\skalasta\\.\\sMitä\\shän\\sei\\svoi\\ssyödä\\?.*→ kalakeitto$"
+   ]
+  },
+  "year-k-science-middle|K-898": {
+   "A": [
+    "^(\\d+ )?Tässä\\son\\speili\\.\\sTuleeko\\ssiitä\\sitsestään\\svaloa\\?.*→ siitä\\sei\\stule\\svaloa$",
+    "^(\\d+ )?Tässä\\son\\snuotio\\.\\sTuleeko\\ssiitä\\sitsestään\\svaloa\\?.*→ siitä\\stulee\\svaloa$"
+   ],
+   "B": [
+    "^(\\d+ )?Tässä\\son\\skatulamppu\\.\\sTuleeko\\ssiitä\\sitsestään\\svaloa\\?.*→ siitä\\stulee\\svaloa$",
+    "^(\\d+ )?Tässä\\son\\sheijastin\\.\\sTuleeko\\ssiitä\\sitsestään\\svaloa\\?.*→ siitä\\sei\\stule\\svaloa$"
+   ]
+  },
+  "year-k-science-middle|K-901": {
+   "A": [
+    "^(\\d+ )?Lapsi\\spyyhkii\\snenän\\skäteen\\sja\\skoskee\\spalikoihin\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\spesee\\skädet\\ssaippualla\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\saivastaa\\snenäliinaan\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Kaksi\\slasta\\ssyö\\ssamalla\\slusikalla\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$"
+   ]
+  },
+  "year-k-science-end|K-159": {
+   "A": [
+    "^(\\d+ )?Souturetki\\salkaa\\.\\sMissä\\skuvassa\\skaikki\\son\\svalmista\\?.*→ molemmilla\\son\\sliivit$",
+    "^(\\d+ )?Lapsi\\shaluaa\\sonkia\\slaiturilla\\.\\sKuka\\ssaa\\smennä\\ssinne\\?.*→ lapsi\\sliiveissä\\sja\\saikuinen\\svieressä$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\shaluaa\\sheittää\\skiviä\\sveteen\\slaiturilta\\.\\sKuka\\ssaa\\smennä\\ssinne\\?.*→ aikuinen\\sja\\slapsi,\\slapsella\\sliivit$",
+    "^(\\d+ )?Veneellä\\smennään\\ssaareen\\.\\sMissä\\skuvassa\\skaikki\\son\\svalmista\\?.*→ kummallakin\\son\\sliivit$"
+   ]
+  },
+  "year-k-science-end|K-694": {
+   "A": [
+    "^(\\d+ )?Katso\\slasta\\sja\\svaunua\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ vetää$",
+    "^(\\d+ )?Katso\\slasta\\sja\\skottikärryjä\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ työntää$"
+   ],
+   "B": [
+    "^(\\d+ )?Katso\\slasta\\sja\\spainavaa\\slaatikkoa\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ työntää$",
+    "^(\\d+ )?Katso\\slasta\\sja\\slaatikostoa\\.\\sTyöntääkö\\svai\\svetääkö\\shän\\?.*→ vetää$"
+   ]
+  },
+  "year-k-science-end|K-897": {
+   "A": [
+    "^(\\d+ )?Tässä\\son\\skuminauhoja\\.\\sTarttuvatko\\sne\\smagneettiin\\?.*→ ei\\startu$",
+    "^(\\d+ )?Tässä\\son\\srautaruuvi\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ tarttuu$"
+   ],
+   "B": [
+    "^(\\d+ )?Tässä\\son\\srautainen\\savain\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ tarttuu$",
+    "^(\\d+ )?Tässä\\son\\spaperia\\.\\sTarttuuko\\sse\\smagneettiin\\?.*→ ei\\startu$"
+   ]
+  },
+  "year-k-science-end|K-976": {
+   "A": [
+    "^(\\d+ )?Robotti\\sei\\sliiku\\.\\sSiitä\\son\\svirta\\sloppu\\.\\sMitä\\starvitsemme\\?.*→ uudet\\sparistot$",
+    "^(\\d+ )?Takista\\son\\sirronnut\\snappi\\.\\sMitä\\starvitsemme\\?.*→ neula\\sja\\slanka$"
+   ],
+   "B": [
+    "^(\\d+ )?Mukista\\son\\sirronnut\\skorva\\.\\sMitä\\starvitsemme\\?.*→ liima$",
+    "^(\\d+ )?Linnunpöntön\\skatto\\son\\sirronnut\\.\\sNaulat\\sovat\\svalmiina\\.\\sMitä\\starvitsemme\\?.*→ vasara$"
+   ]
+  },
+  "year-k-science-end|K-973": {
+   "A": [
+    "^(\\d+ )?Minulla\\son\\skahdeksan\\sjalkaa,\\sja\\skudon\\sverkon\\.\\sKuka\\solen\\?.*→ hämähäkki$",
+    "^(\\d+ )?Minulla\\sei\\sole\\sjalkoja,\\sja\\skannan\\staloani\\sselässä\\.\\sKuka\\solen\\?.*→ kotilo$"
+   ],
+   "B": [
+    "^(\\d+ )?Minulla\\sei\\sole\\sjalkoja,\\sja\\skaivan\\skäytäviä\\smultaan\\.\\sKuka\\solen\\?.*→ kastemato$",
+    "^(\\d+ )?Minulla\\son\\skuusi\\sjalkaa\\sja\\smustia\\spilkkuja\\sselässä\\.\\sKuka\\solen\\?.*→ leppäkerttu$"
+   ]
+  },
+  "year-k-science-end|K-803": {
+   "A": [
+    "^(\\d+ )?Lähdemme\\spulkkamäkeen\\.\\sMitä\\slapsi\\starvitsee\\?.*→ kypärä$",
+    "^(\\d+ )?Lapsi\\smenee\\sveteen\\.\\sKuka\\son\\saivan\\svieressä\\?.*→ aikuinen$"
+   ],
+   "B": [
+    "^(\\d+ )?Lähdemme\\srullaluistelemaan\\.\\sMitä\\slapsi\\starvitsee\\?.*→ kypärä\\sja\\spolvisuojat$",
+    "^(\\d+ )?Lähdemme\\sluistelemaan\\sjäälle\\.\\sMitä\\slapsi\\spanee\\späähän\\?.*→ kypärä$"
+   ]
+  },
+  "year-k-science-end|K-970": {
+   "A": [
+    "^(\\d+ )?Missä\\skuvassa\\starvitaan\\spalokuntaa\\?.*→ metsä\\spalaa$",
+    "^(\\d+ )?Mikä\\snäistä\\son\\shätä\\?.*→ joku\\sei\\sherää$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\skuvassa\\sei\\starvitse\\ssoittaa\\s112\\?.*→ polveen\\stuli\\snaarmu$",
+    "^(\\d+ )?Missä\\skuvassa\\starvitaan\\spelastajia\\?.*→ joku\\son\\sjäissä$"
+   ]
+  },
+  "year-k-social-beginning|K-871": {
+   "A": [
+    "^(\\d+ )?Tulimme\\sulkoa\\.\\sKatso\\stakkia\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ takki\\snaulassa$",
+    "^(\\d+ )?Maalaaminen\\son\\sloppunut\\.\\sKatso\\spensseliä\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ puhdas\\spensseli\\spurkissa$"
+   ],
+   "B": [
+    "^(\\d+ )?Askartelu\\son\\sloppunut\\.\\sKatso\\ssaksia\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ sakset\\spurkissa$",
+    "^(\\d+ )?Pallopeli\\son\\sloppunut\\.\\sKatso\\spalloja\\.\\sKummassa\\skuvassa\\sasiat\\sovat\\shyvin\\?.*→ pallot\\skorissa$"
+   ]
+  },
+  "year-k-social-beginning|K-709": {
+   "A": [
+    "^(\\d+ )?Joku\\son\\skaatunut\\.\\sKatso\\skäsiä\\.\\sOvatko\\sne\\systävälliset\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?”Sinun\\spiirustuksesi\\son\\sruma\\.”\\sOnko\\sse\\systävällisesti\\ssanottu\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Kaksi\\slasta,\\syksi\\slelu\\.\\sKatso\\skäsiä\\.\\sOvatko\\sne\\systävälliset\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?”Lähdetkö\\sminun\\skanssani\\sleikkimään\\?”\\sOnko\\sse\\systävällisesti\\ssanottu\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "year-k-social-beginning|K-960": {
+   "A": [
+    "^(\\d+ )?Tussit\\spannaan\\spaikoilleen\\.\\sKatso\\slasta\\.\\sToimiiko\\shän\\sniin\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Kun\\saikuinen\\slukee,\\skuuntelemme\\.\\sKatso\\slapsia\\.\\sToimivatko\\she\\sniin\\?.*→ peukalo\\sylös$"
+   ],
+   "B": [
+    "^(\\d+ )?Jaamme\\stussit\\.\\sKatso\\slapsia\\.\\sToimivatko\\she\\sniin\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Kaikki\\ssaavat\\skäyttää\\shiekkalaatikon\\sleluja\\.\\sKatso\\slapsia\\.\\sToimivatko\\she\\sniin\\?.*→ peukalo\\salas$"
+   ]
+  },
+  "year-k-social-middle|K-301": {
+   "A": [
+    "^(\\d+ )?Lapsi\\ssuuttui\\sja\\srepi\\spiirustuksen\\skahtia\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ tahallaan$",
+    "^(\\d+ )?Lapsen\\skäsi\\sosui\\smaalipurkkiin,\\skun\\shän\\skurotti\\seteenpäin\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ vahingossa$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\spotkaisi\\spalloa,\\sja\\sse\\slensi\\sväärään\\ssuuntaan\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ vahingossa$",
+    "^(\\d+ )?Lapsi\\shalusi\\shärnätä\\sja\\sotti\\stoisen\\spipon\\.\\sKävikö\\sse\\svahingossa\\svai\\stahallaan\\?.*→ tahallaan$"
+   ]
+  },
+  "year-k-social-middle|K-716": {
+   "A": [
+    "^(\\d+ )?Mikä\\spesee\\slikaiset\\svaatteet\\snyt\\?.*→ pyykinpesukone$",
+    "^(\\d+ )?Millä\\shuone\\svalaistiin\\sennen\\svanhaan\\?.*→ öljylamppu$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\smaito\\svietiin\\smaatilalta\\sennen\\svanhaan\\?.*→ maitotonkka$",
+    "^(\\d+ )?Millä\\snyt\\ssoitetaan,\\skun\\sollaan\\sretkellä\\?.*→ älypuhelin$"
+   ]
+  },
+  "year-k-social-middle|K-471": {
+   "A": [
+    "^(\\d+ )?Kaikissa\\skuvissa\\son\\ssama\\sihminen\\.\\sMikä\\skuva\\son\\sotettu\\sensin\\?.*→ aivan\\spieni\\svauva$",
+    "^(\\d+ )?Kaikissa\\skuvissa\\son\\ssama\\sihminen\\.\\sMikä\\skuva\\son\\sotettu\\sviimeisenä\\?.*→ nuori$"
+   ],
+   "B": [
+    "^(\\d+ )?Kaikissa\\skuvissa\\son\\ssama\\sihminen\\.\\sMikä\\skuva\\son\\sotettu\\sensin\\?.*→ taapero\\sseisoo$",
+    "^(\\d+ )?Kaikissa\\skuvissa\\son\\ssama\\sihminen\\.\\sMikä\\skuva\\son\\sotettu\\sviimeisenä\\?.*→ vanha\\sihminen$"
+   ]
+  },
+  "year-k-social-middle|K-966": {
+   "A": [
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\stehdään\\sulkona\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ hiekkalaatikko$",
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\ssyödään\\svälipalaksi\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ mansikka$"
+   ],
+   "B": [
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\ssyödään\\svälipalaksi\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ omena$",
+    "^(\\d+ )?Näin\\slapset\\säänestivät,\\smitä\\stehdään\\sulkona\\.\\sMikä\\ssai\\seniten\\sääniä\\?.*→ jalkapallo$"
+   ]
+  },
+  "year-k-social-middle|K-721": {
+   "A": [
+    "^(\\d+ )?Lapset\\sovat\\sjakaneet\\skeksit\\sreilusti\\.\\sMikä\\skuva\\sse\\son\\?.*→ viisi\\skeksiä\\skummallekin$",
+    "^(\\d+ )?Lapset\\sovat\\sjakaneet\\skeksit\\sreilusti\\.\\sMikä\\skuva\\sse\\son\\?.*→ kummallakin\\skaksi\\skeksiä$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapset\\sovat\\sjakaneet\\skeksit\\sreilusti\\.\\sMikä\\skuva\\sse\\son\\?.*→ kummallakin\\sneljä\\skeksiä$",
+    "^(\\d+ )?Lapset\\sovat\\sjakaneet\\skeksit\\sreilusti\\.\\sMikä\\skuva\\sse\\son\\?.*→ kummallakin\\skolme\\skeksiä$"
+   ]
+  },
+  "year-k-social-middle|K-786": {
+   "A": [
+    "^(\\d+ )?Lapsella\\son\\sjano\\.\\sMikä\\sauttaa\\?.*→ lasi\\svettä$",
+    "^(\\d+ )?Lasi\\skaatui\\.\\sMikä\\sauttaa\\?.*→ rätti$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\spelkää\\spimeää\\.\\sMikä\\sauttaa\\?.*→ yövalo$",
+    "^(\\d+ )?Lapsella\\son\\skylmä\\.\\sMikä\\sauttaa\\?.*→ toppatakki$"
+   ]
+  },
+  "year-k-social-end|K-965": {
+   "A": [
+    "^(\\d+ )?On\\shanukka\\.\\sJoka\\silta\\ssyttyy\\syksi\\sliekki\\slisää\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ kynttelikkö,\\sjossa\\son\\smonta\\shaaraa$",
+    "^(\\d+ )?On\\spalmusunnuntai\\.\\sMonet\\slapset\\skulkevat\\sovelta\\sovelle\\sja\\svirpovat\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ pajunoksia,\\sjoissa\\son\\shöyheniä$"
+   ],
+   "B": [
+    "^(\\d+ )?On\\snouruz,\\skevään\\suusi\\svuosi\\.\\sMoni\\sperhe\\skattaa\\spöydän\\skauniiksi\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ pöytä,\\sjolla\\son\\sversoja\\sja\\smunia$",
+    "^(\\d+ )?On\\svappu\\.\\sMoni\\sjuo\\ssimaa\\sja\\ssyö\\sjotakin\\ssokerista\\.\\sMikä\\skuva\\skuuluu\\ssiihen\\?.*→ munkki$"
+   ]
+  },
+  "year-k-social-end|K-777": {
+   "A": [
+    "^(\\d+ )?Missä\\sraitiovaunu\\skulkee\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ kaupungissa$",
+    "^(\\d+ )?Missä\\sajetaan\\spolkupyörällä\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ molemmissa$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\skasvaa\\spuita\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ molemmissa$",
+    "^(\\d+ )?Missä\\son\\sheinäpaaleja\\spellolla\\?\\sKaupungissa,\\smaalla\\svai\\smolemmissa\\?.*→ maalla$"
+   ]
+  },
+  "year-k-social-end|K-175": {
+   "A": [
+    "^(\\d+ )?Pysäkillä\\son\\stämä\\skuva\\.\\sJoku\\shaluaa,\\settä\\sostat\\skengät\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ mainos$",
+    "^(\\d+ )?Elokuvassa\\slentää\\slohikäärme\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ tarua$"
+   ],
+   "B": [
+    "^(\\d+ )?Joku\\sotti\\skuvan\\soikeasta\\soravasta\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ totta$",
+    "^(\\d+ )?Ohjelma\\skatkeaa,\\sja\\stämä\\skuva\\stulee\\sruutuun\\.\\sJoku\\shaluaa,\\settä\\spyydät\\slelua\\.\\sOnko\\sse\\stotta,\\starua\\svai\\smainos\\?.*→ mainos$"
+   ]
+  },
+  "year-k-social-end|K-889": {
+   "A": [
+    "^(\\d+ )?Lapsi\\sistuu\\spöydän\\sääressä,\\sja\\sruutu\\son\\skaukana\\ssilmistä\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Kuulokkeista\\skuuluu\\shyvin\\skova\\sääni\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$"
+   ],
+   "B": [
+    "^(\\d+ )?Lapsi\\skatsoo\\sruutua,\\svaikka\\son\\sruoka-\\u2060?aika\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Kuulokkeista\\skuuluu\\shiljainen\\sääni\\.\\sOnko\\sse\\shyvä\\stapa\\?.*→ peukalo\\sylös$"
+   ]
+  },
+  "year-k-social-end|K-725": {
+   "A": [
+    "^(\\d+ )?Kuka\\spesee\\slattian\\?.*→ siivooja$",
+    "^(\\d+ )?Kuka\\sistuu\\slapsen\\svieressä\\sja\\sauttaa\\stehtävässä\\?.*→ koulunkäynninohjaaja$"
+   ],
+   "B": [
+    "^(\\d+ )?Kuka\\sjohtaa\\skoko\\skoulua\\sja\\styöskentelee\\stoimistossa\\?.*→ rehtori$",
+    "^(\\d+ )?Kuka\\skuuntelee,\\skun\\skorvaan\\stai\\smahaan\\ssattuu\\?.*→ kouluterveydenhoitaja$"
+   ]
+  },
+  "year-k-social-end|K-812": {
+   "A": [
+    "^(\\d+ )?Missä\\sopettelet\\skirjaimia\\?.*→ luokka$",
+    "^(\\d+ )?Mihin\\smenet\\sleikkimään,\\skun\\soppitunnit\\sovat\\sohi\\?.*→ iltapäiväkerho$"
+   ],
+   "B": [
+    "^(\\d+ )?Missä\\solet\\svälitunnilla\\?.*→ koulun\\spiha$",
+    "^(\\d+ )?Missä\\ssyöt\\slounaan\\?.*→ ruokala$"
+   ]
+  },
+  "year-k-social-end|K-977": {
+   "A": [
+    "^(\\d+ )?Valo\\son\\spunainen\\.\\sLapsi\\sjuoksee\\skadulle\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\salas$",
+    "^(\\d+ )?Lapsi\\sja\\saikuinen\\spysähtyvät\\skadun\\sreunaan\\sja\\skatsovat\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\sylös$"
+   ],
+   "B": [
+    "^(\\d+ )?Ryhmä\\skävelee\\sjalkakäytävällä,\\sja\\skaikilla\\son\\sheijastinliivit\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\sylös$",
+    "^(\\d+ )?Auto\\sliikkuu,\\smutta\\slapsi\\sseisoo\\stakapenkillä\\silman\\svyötä\\.\\sOnko\\sse\\sturvallista\\?.*→ peukalo\\salas$"
+   ]
+  }
+ },
+ "keyNote": {
+  "K-802": "Älä sano näiden ruokien nimiä ääneen: nimi kertoisi vastauksen. Jos kuva on lapselle outo, kysy: ”Mitä näet? Mistä tämä on tehty?”"
+ },
+ "units": {
+  "fik-ymp-syksy": {
+   "instruction": {
+    "K-745": "Katso syksyn löytöä. Ympyröi oikea kuva.",
+    "K-963": "Kuuntele arvoitus. Ympyröi eläin.",
+    "K-691": "Mieti, mistä eläin saa ruokansa. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-745": 2,
+    "K-963": 2,
+    "K-691": 2
+   },
+   "shapesOk": [
+    "K-745",
+    "K-963",
+    "K-691"
+   ],
+   "keyAttr": {
+    "K-745": "item",
+    "K-963": "item",
+    "K-691": "item"
+   }
+  },
+  "fik-ymp-ruoka": {
+   "instruction": {
+    "K-964": "Katso ruokaa. Ympyröi, missä se kasvaa.",
+    "K-802": "Kuuntele, mistä lapsi tulee kipeäksi. Ympyröi ruoka, jota hän ei voi syödä.",
+    "K-094": "Kuuntele kysymys maidosta. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-964": 2,
+    "K-802": 2,
+    "K-094": 2
+   },
+   "shapesOk": [
+    "K-964",
+    "K-802",
+    "K-094"
+   ],
+   "keyAttr": {
+    "K-964": "item",
+    "K-802": "item",
+    "K-094": "item"
+   }
+  },
+  "fik-ymp-valo": {
+   "instruction": {
+    "K-898": "Kuuntele kysymys. Ympyröi oikea kuva.",
+    "K-054": "Mieti, mistä näkyy läpi. Ympyröi oikea kuva.",
+    "K-097": "Kuuntele arvoitus. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-898": 2,
+    "K-054": 2,
+    "K-097": 2
+   },
+   "shapesOk": [
+    "K-898",
+    "K-054",
+    "K-097"
+   ],
+   "keyAttr": {
+    "K-898": "item",
+    "K-054": "item",
+    "K-097": "item"
+   }
+  },
+  "fik-ymp-keho": {
+   "instruction": {
+    "K-355": "Kuuntele ja mieti. Ympyröi, millä huomaat sen.",
+    "K-096": "Mieti, mitä keho tekee. Ympyröi oikea kuva.",
+    "K-901": "Katso, mitä lapsi tekee. Onko se hyvä tapa? Ympyröi peukalo."
+   },
+   "take": {
+    "K-355": 2,
+    "K-096": 2,
+    "K-901": 2
+   },
+   "shapesOk": [
+    "K-355",
+    "K-096",
+    "K-901"
+   ],
+   "keyAttr": {
+    "K-355": "item",
+    "K-096": "item",
+    "K-901": "item"
+   }
+  },
+  "fik-ymp-talvi": {
+   "instruction": {
+    "K-690": "Katso säätä. Ympyröi oikea kuva.",
+    "K-158": "Katso lintua. Ympyröi, jääkö se vai lähteekö se.",
+    "K-159": "Kuuntele. Ympyröi kuva, jossa toimitaan turvallisesti."
+   },
+   "take": {
+    "K-690": 2,
+    "K-158": 2,
+    "K-159": 2
+   },
+   "shapesOk": [
+    "K-690",
+    "K-158",
+    "K-159"
+   ],
+   "keyAttr": {
+    "K-690": "item",
+    "K-158": "item",
+    "K-159": "item"
+   }
+  },
+  "fik-ymp-tutkijat": {
+   "instruction": {
+    "K-694": "Katso kuvaa. Ympyröi oikea nuoli.",
+    "K-897": "Mieti magneettia. Ympyröi oikea kuva.",
+    "K-384": "Mieti vesiastiaa. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-694": 2,
+    "K-897": 2,
+    "K-384": 2
+   },
+   "shapesOk": [
+    "K-694",
+    "K-897",
+    "K-384"
+   ],
+   "keyAttr": {
+    "K-694": "item",
+    "K-897": "item",
+    "K-384": "item"
+   }
+  },
+  "fik-ymp-tekniikka": {
+   "instruction": {
+    "K-748": "Kuuntele, mitä teemme. Ympyröi oikea väline.",
+    "K-975": "Katso laitetta tai tavaraa. Ympyröi, mitä se tarvitsee.",
+    "K-976": "Katso, mikä on rikki. Ympyröi, mitä korjaamiseen tarvitaan."
+   },
+   "take": {
+    "K-748": 2,
+    "K-975": 2,
+    "K-976": 2
+   },
+   "shapesOk": [
+    "K-748",
+    "K-975",
+    "K-976"
+   ],
+   "keyAttr": {
+    "K-748": "item",
+    "K-975": "item",
+    "K-976": "item"
+   }
+  },
+  "fik-ymp-kevat": {
+   "instruction": {
+    "K-702": "Papu kasvaa. Kuuntele ja ympyröi oikea kuva.",
+    "K-973": "Katso eläintä ja mieti sen jalkoja. Ympyröi oikea kuva.",
+    "K-971": "Katso, miten eläintä hoidetaan. Ympyröi peukalo."
+   },
+   "take": {
+    "K-702": 2,
+    "K-973": 2,
+    "K-971": 2
+   },
+   "shapesOk": [
+    "K-702",
+    "K-973",
+    "K-971"
+   ],
+   "keyAttr": {
+    "K-702": "item",
+    "K-973": "item",
+    "K-971": "item"
+   }
+  },
+  "fik-ymp-turvassa": {
+   "instruction": {
+    "K-803": "Kuuntele, mitä teemme. Ympyröi, mikä suojaa lasta.",
+    "K-970": "Kuuntele ja mieti: onko se hätä vai pieni harmi? Ympyröi oikea kuva.",
+    "K-806": "Katso tavaroita. Ympyröi se, johon et koske."
+   },
+   "take": {
+    "K-803": 2,
+    "K-970": 2,
+    "K-806": 2
+   },
+   "shapesOk": [
+    "K-803",
+    "K-970",
+    "K-806"
+   ],
+   "keyAttr": {
+    "K-803": "item",
+    "K-970": "item",
+    "K-806": "item"
+   }
+  },
+  "fik-yht-ryhma": {
+   "instruction": {
+    "K-960": "Kuuntele sääntö ja katso kuvaa. Ympyröi peukalo.",
+    "K-709": "Kuuntele ja katso. Onko se ystävällistä? Ympyröi peukalo.",
+    "K-871": "Vertaa kahta kuvaa. Ympyröi se, jossa tavarat ovat paikoillaan."
+   },
+   "take": {
+    "K-960": 2,
+    "K-709": 2,
+    "K-871": 2
+   },
+   "shapesOk": [
+    "K-960",
+    "K-709",
+    "K-871"
+   ],
+   "keyAttr": {
+    "K-960": "item",
+    "K-709": "item",
+    "K-871": "item"
+   }
+  },
+  "fik-yht-tunteet": {
+   "instruction": {
+    "K-301": "Kuuntele, mitä tapahtui. Ympyröi oikeat kasvot.",
+    "K-808": "Joku tarvitsee kavereita. Katso, mitä muut tekevät. Ympyröi peukalo."
+   },
+   "take": {
+    "K-301": 2,
+    "K-808": 2
+   },
+   "shapesOk": [
+    "K-301",
+    "K-808"
+   ],
+   "keyAttr": {
+    "K-301": "item",
+    "K-808": "item"
+   }
+  },
+  "fik-yht-perhe-ja-ennen": {
+   "instruction": {
+    "K-716": "Kuuntele tarkasti: ennen vai nyt? Ympyröi oikea kuva.",
+    "K-471": "Ihminen kasvaa. Kuuntele ja ympyröi oikea kuva."
+   },
+   "take": {
+    "K-716": 2,
+    "K-471": 2
+   },
+   "shapesOk": [
+    "K-716",
+    "K-471"
+   ],
+   "keyAttr": {
+    "K-716": "item",
+    "K-471": "item"
+   }
+  },
+  "fik-yht-oikeudet": {
+   "instruction": {
+    "K-966": "Laske merkit. Ympyröi se, joka sai eniten ääniä.",
+    "K-721": "Etsi reilu jako: yhtä monta kummallekin. Ympyröi se.",
+    "K-786": "Katso, mitä on tapahtunut. Ympyröi apu."
+   },
+   "take": {
+    "K-966": 2,
+    "K-721": 2,
+    "K-786": 2
+   },
+   "shapesOk": [
+    "K-966",
+    "K-721",
+    "K-786"
+   ],
+   "keyAttr": {
+    "K-966": "item",
+    "K-721": "item",
+    "K-786": "item"
+   }
+  },
+  "fik-kat-juhlat": {
+   "instruction": {
+    "K-156": "Mieti Suomen itsenäisyyspäivää. Ympyröi oikea kuva.",
+    "K-965": "Kuuntele, mikä juhla on. Ympyröi kuva, joka kuuluu siihen.",
+    "K-780": "Kuuntele, mitä rakennuksesta kerrotaan. Ympyröi rakennus."
+   },
+   "take": {
+    "K-156": 2,
+    "K-965": 2,
+    "K-780": 2
+   },
+   "shapesOk": [
+    "K-156",
+    "K-965",
+    "K-780"
+   ],
+   "keyAttr": {
+    "K-156": "item",
+    "K-965": "item",
+    "K-780": "item"
+   }
+  },
+  "fik-yht-lahella": {
+   "instruction": {
+    "K-213": "Katso, kuka on töissä. Ympyröi oikea kuva.",
+    "K-777": "Katso kuvaa. Ympyröi, missä sellaisen näkee.",
+    "K-210": "Mieti, missä se kulkee. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-213": 2,
+    "K-777": 2,
+    "K-210": 2
+   },
+   "shapesOk": [
+    "K-213",
+    "K-777",
+    "K-210"
+   ],
+   "keyAttr": {
+    "K-213": "item",
+    "K-777": "item",
+    "K-210": "item"
+   }
+  },
+  "fik-yht-media-ja-kauppa": {
+   "instruction": {
+    "K-175": "Katso, mikä kuva se on. Ympyröi oikea merkki.",
+    "K-889": "Katso, miten laitetta käytetään. Ympyröi peukalo."
+   },
+   "take": {
+    "K-175": 2,
+    "K-889": 2
+   },
+   "shapesOk": [
+    "K-175",
+    "K-889"
+   ],
+   "keyAttr": {
+    "K-175": "item",
+    "K-889": "item"
+   }
+  },
+  "fik-yht-kohti-koulua": {
+   "instruction": {
+    "K-725": "Kuuntele kysymys koulun aikuisista. Ympyröi oikea aikuinen.",
+    "K-812": "Kuuntele kysymys koulusta. Ympyröi oikea paikka.",
+    "K-977": "Katso, mitä kadulla tapahtuu. Onko se turvallista? Ympyröi peukalo."
+   },
+   "take": {
+    "K-725": 2,
+    "K-812": 2,
+    "K-977": 2
+   },
+   "shapesOk": [
+    "K-725",
+    "K-812",
+    "K-977"
+   ],
+   "keyAttr": {
+    "K-725": "item",
+    "K-812": "item",
+    "K-977": "item"
+   }
+  },
+  "year-k-science-beginning": {
+   "instruction": {
+    "K-748": "Kuuntele, mitä teemme. Ympyröi oikea väline.",
+    "K-355": "Kuuntele ja mieti. Ympyröi, millä huomaat sen.",
+    "K-690": "Katso säätä. Ympyröi oikea kuva.",
+    "K-691": "Mieti, mistä eläin saa ruokansa. Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-748": 2,
+    "K-355": 2,
+    "K-690": 2,
+    "K-691": 2
+   },
+   "shapesOk": [
+    "K-748",
+    "K-355",
+    "K-690",
+    "K-691"
+   ],
+   "keyAttr": {
+    "K-748": "item",
+    "K-355": "item",
+    "K-690": "item",
+    "K-691": "item"
+   }
+  },
+  "year-k-science-middle": {
+   "instruction": {
+    "K-745": "Katso syksyn löytöä. Ympyröi oikea kuva.",
+    "K-963": "Kuuntele arvoitus. Ympyröi eläin.",
+    "K-964": "Katso ruokaa. Ympyröi, missä se kasvaa.",
+    "K-802": "Kuuntele, mistä lapsi tulee kipeäksi. Ympyröi ruoka, jota hän ei voi syödä.",
+    "K-898": "Kuuntele kysymys. Ympyröi oikea kuva.",
+    "K-901": "Katso, mitä lapsi tekee. Onko se hyvä tapa? Ympyröi peukalo."
+   },
+   "take": {
+    "K-745": 2,
+    "K-963": 2,
+    "K-964": 2,
+    "K-802": 2,
+    "K-898": 2,
+    "K-901": 2
+   },
+   "shapesOk": [
+    "K-745",
+    "K-963",
+    "K-964",
+    "K-802",
+    "K-898",
+    "K-901"
+   ],
+   "keyAttr": {
+    "K-745": "item",
+    "K-963": "item",
+    "K-964": "item",
+    "K-802": "item",
+    "K-898": "item",
+    "K-901": "item"
+   }
+  },
+  "year-k-science-end": {
+   "instruction": {
+    "K-159": "Kuuntele. Ympyröi kuva, jossa toimitaan turvallisesti.",
+    "K-694": "Katso kuvaa. Ympyröi oikea nuoli.",
+    "K-897": "Mieti magneettia. Ympyröi oikea kuva.",
+    "K-976": "Katso, mikä on rikki. Ympyröi, mitä korjaamiseen tarvitaan.",
+    "K-973": "Katso eläintä ja mieti sen jalkoja. Ympyröi oikea kuva.",
+    "K-803": "Kuuntele, mitä teemme. Ympyröi, mikä suojaa lasta.",
+    "K-970": "Kuuntele ja mieti: onko se hätä vai pieni harmi? Ympyröi oikea kuva."
+   },
+   "take": {
+    "K-159": 2,
+    "K-694": 2,
+    "K-897": 2,
+    "K-976": 2,
+    "K-973": 2,
+    "K-803": 2,
+    "K-970": 2
+   },
+   "shapesOk": [
+    "K-159",
+    "K-694",
+    "K-897",
+    "K-976",
+    "K-973",
+    "K-803",
+    "K-970"
+   ],
+   "keyAttr": {
+    "K-159": "item",
+    "K-694": "item",
+    "K-897": "item",
+    "K-976": "item",
+    "K-973": "item",
+    "K-803": "item",
+    "K-970": "item"
+   }
+  },
+  "year-k-social-beginning": {
+   "instruction": {
+    "K-871": "Vertaa kahta kuvaa. Ympyröi se, jossa tavarat ovat paikoillaan.",
+    "K-709": "Kuuntele ja katso. Onko se ystävällistä? Ympyröi peukalo.",
+    "K-960": "Kuuntele sääntö ja katso kuvaa. Ympyröi peukalo."
+   },
+   "take": {
+    "K-871": 2,
+    "K-709": 2,
+    "K-960": 2
+   },
+   "shapesOk": [
+    "K-871",
+    "K-709",
+    "K-960"
+   ],
+   "keyAttr": {
+    "K-871": "item",
+    "K-709": "item",
+    "K-960": "item"
+   }
+  },
+  "year-k-social-middle": {
+   "instruction": {
+    "K-301": "Kuuntele, mitä tapahtui. Ympyröi oikeat kasvot.",
+    "K-716": "Kuuntele tarkasti: ennen vai nyt? Ympyröi oikea kuva.",
+    "K-471": "Ihminen kasvaa. Kuuntele ja ympyröi oikea kuva.",
+    "K-966": "Laske merkit. Ympyröi se, joka sai eniten ääniä.",
+    "K-721": "Etsi reilu jako: yhtä monta kummallekin. Ympyröi se.",
+    "K-786": "Katso, mitä on tapahtunut. Ympyröi apu."
+   },
+   "take": {
+    "K-301": 2,
+    "K-716": 2,
+    "K-471": 2,
+    "K-966": 2,
+    "K-721": 2,
+    "K-786": 2
+   },
+   "shapesOk": [
+    "K-301",
+    "K-716",
+    "K-471",
+    "K-966",
+    "K-721",
+    "K-786"
+   ],
+   "keyAttr": {
+    "K-301": "item",
+    "K-716": "item",
+    "K-471": "item",
+    "K-966": "item",
+    "K-721": "item",
+    "K-786": "item"
+   }
+  },
+  "year-k-social-end": {
+   "instruction": {
+    "K-965": "Kuuntele, mikä juhla on. Ympyröi kuva, joka kuuluu siihen.",
+    "K-777": "Katso kuvaa. Ympyröi, missä sellaisen näkee.",
+    "K-175": "Katso, mikä kuva se on. Ympyröi oikea merkki.",
+    "K-889": "Katso, miten laitetta käytetään. Ympyröi peukalo.",
+    "K-725": "Kuuntele kysymys koulun aikuisista. Ympyröi oikea aikuinen.",
+    "K-812": "Kuuntele kysymys koulusta. Ympyröi oikea paikka.",
+    "K-977": "Katso, mitä kadulla tapahtuu. Onko se turvallista? Ympyröi peukalo."
+   },
+   "take": {
+    "K-965": 2,
+    "K-777": 2,
+    "K-175": 2,
+    "K-889": 2,
+    "K-725": 2,
+    "K-812": 2,
+    "K-977": 2
+   },
+   "shapesOk": [
+    "K-965",
+    "K-777",
+    "K-175",
+    "K-889",
+    "K-725",
+    "K-812",
+    "K-977"
+   ],
+   "keyAttr": {
+    "K-965": "item",
+    "K-777": "item",
+    "K-175": "item",
+    "K-889": "item",
+    "K-725": "item",
+    "K-812": "item",
+    "K-977": "item"
+   }
+  }
+ },
+ "drop": {
+  "fik-ymp-syksy": {
+   "K:right-of-public-access": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The rules of the forest are looked at outdoors, on every trip.",
+   "K:lost-in-the-forest": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:our-tree-through-the-year": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:forest-bingo": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "P:mushroom-show-an-adult": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:animal-groups-homes": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The animals of the forest are asked in two other parts."
+  },
+  "fik-ymp-ruoka": {
+   "K:fruit-vegetable": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Harvest and where food grows are asked in the first part.",
+   "K:healthy-food": "[fi-units-world-k] What a family eats is not a matter for a check; the plate is looked at together at lunch.",
+   "K:shared-meal": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:baking-steps": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:water-and-just-right-portions": "[fi-units-world-k] How hungry or thirsty a child is only the child knows: talked about, never checked."
+  },
+  "fik-ymp-valo": {
+   "K:day-night": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Light, dark and the sky are asked in three other parts.",
+   "K:flashlight-shadows": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:be-seen": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The reflector is asked in the observation of the unit about safety.",
+   "K:moon-watch": "[fi-units-world-k] The moon is watched in the evening with an adult at home; not every child has had the chance."
+  },
+  "fik-ymp-keho": {
+   "K:human-body": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The senses, the work of the body and washing hands stand for this unit.",
+   "K:joints-where-i-bend": "[fi-units-world-k] Bending and turning are seen in the gym, with the whole body.",
+   "K:hygiene-habits": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:tooth-brushing": "[fi-units-world-k] Teeth are brushed at home; the lesson and a word with the families do more than a card.",
+   "K:sleep-play": "[fi-units-world-k] Sleep is the business of the family: talked about, never checked.",
+   "K:sleep-and-move-week": "[fi-units-world-k] A week of one's own: never checked."
+  },
+  "fik-ymp-talvi": {
+   "K:seasons#nelja-vuodenaikaa": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The seasons are talked about every morning at the calendar.",
+   "K:weather-temperature": "[fi-units-world-k] The weather of the week is told every morning at the calendar.",
+   "K:weather-temperature#kylma-lammin-vai-kuuma": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Cold and warm are asked with the clothes for the weather.",
+   "K:snow-ice-melt": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "P:snow-tracks": "[fi-units-world-k] Tracks are read outdoors, when there is snow; not every place has it that week.",
+   "K:move-in-all-weathers": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it."
+  },
+  "fik-ymp-tutkijat": {
+   "K:scientist-tools": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The tools are used in every trial of the unit.",
+   "K:slippery-or-rough": "[fi-units-world-k] Seen with real surfaces and the hands.",
+   "K:ramp-to-target": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Building and trying again are seen in the part the adult watches.",
+   "K:boat-compare": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Floating is asked in another part; the boat is seen while the child builds it.",
+   "K:build-towers-bridges": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:build-instruments": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it."
+  },
+  "fik-ymp-tekniikka": {
+   "K:natural-made": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. What things are for and what they need are asked in other parts.",
+   "K:recycling": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:good-for-tomorrow": "[fi-units-world-k] What a family can do differs: talked about together, never checked."
+  },
+  "fik-ymp-kevat": {
+   "K:plant-needs": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. How the bean grows is asked in the first part.",
+   "K:kita-garden": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:living-nonliving": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The bean, the small animals and the care of animals are asked in other parts.",
+   "P:caterpillar-to-butterfly": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The order of growing is asked with the bean.",
+   "K:animal-babies": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The small animals of the yard are asked in another part.",
+   "K:observe-rocks": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "fik-ymp-turvassa": {
+   "K:road-safety#punainen-vihrea-ja-suojatie": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:safe-places-to-play": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. The places are looked at on the spot; crossing the street is the part the adult watches.",
+   "K:my-home-address": "[fi-units-world-k] The address of a child is private and does not belong in a check: practised with the family, in rest.",
+   "P:fire-brigade-kit": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. When to call 112 is asked in another part.",
+   "K:sharp-and-dangerous-things": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. What a child does not touch is asked with medicines and washing agents.",
+   "K:trusted-adults": "[fi-units-world-k] Whom a child trusts is private: talked about, never checked."
+  },
+  "fik-yht-ryhma": {
+   "K:me-and-a-friend": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:making-a-new-friend": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:take-turns-share": "[fi-units-world-k] Taking turns is seen in play every day.",
+   "K:invent-a-game": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it."
+  },
+  "fik-yht-tunteet": {
+   "K:feelings": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:feelings#tanaan-minusta-tuntuu-talta": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:calm-down": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:words-affect-others": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Kind words are asked in the observation of the unit about the group.",
+   "K:solve-a-toy-problem": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:space-bubble": "[fi-units-world-k] A child's own limits are practised, never checked.",
+   "K:keep-trying": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it."
+  },
+  "fik-yht-perhe-ja-ennen": {
+   "K:family": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:many-kinds-of-families": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:our-place-long-ago": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:baby-in-the-belly": "[fi-units-world-k] Families tell about this at their own time: never checked."
+  },
+  "fik-yht-oikeudet": {
+   "K:rights-of-every-child": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Voting, sharing and helping stand for the rights of the child here.",
+   "K:things-for-everyone": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:everyone-learns-their-way": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it."
+  },
+  "fik-kat-juhlat": {
+   "K:family-traditions": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:big-questions": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:many-answers-to-big-questions": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:songs-from-around-the-world": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:food-from-around-the-world": "[fi-units-world-k] How a family eats is not a matter for a check."
+  },
+  "fik-yht-lahella": {
+   "K:birds-eye-view": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Building the place is the part the adult watches; from there it can be drawn from above.",
+   "K:neighborhood-map": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:visit-nearby": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:news-of-the-week": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:hot-cold-places": "[fi-units-world-k] Length: an observation in esiopetus has two or three small parts with pictures and one part in which the child does something. Three parts about the child's own surroundings stand for this unit."
+  },
+  "fik-yht-media-ja-kauppa": {
+   "K:screen-feels-bad-get-help": "[fi-units-world-k] What frightened a child is private: talked about, never checked. The safe habit is asked with the devices.",
+   "K:ways-to-send-a-message": "[fi-units-world-k] What this lesson is about is seen while the child does it, in the lesson and in the weeks after; a picture question could not show it.",
+   "K:pretend-bakery": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:wants-needs": "[fi-units-world-k] What a family can buy differs: talked about, never checked."
+  },
+  "fik-yht-kohti-koulua": {
+   "K:i-can": "[fi-units-world-k] Seen in the part the adult watches: the child does or tells it, a picture could not show it.",
+   "K:looking-forward-to-school": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked.",
+   "K:goodbye-kindergarten": "[fi-units-world-k] Private or a matter of feeling, opinion or conviction: it is talked about, never checked."
+  }
+ }
+}

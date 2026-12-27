@@ -4,9 +4,1094 @@
  "rules": {
   "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
   "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
-  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Grade 1: an entry check of  at level 1"
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of  at level 1"
  },
  "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "kartoitus-matematiikka-esiopetus",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "fik-ma-muodot-ja-rakentelu",
+     "lesson": "K:count-sides",
+     "n": 3,
+     "title": "Montako sivua kuviolla on?",
+     "type": "K-075",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-piiloleikit",
+     "lesson": "K:number-bonds-k#kaksi-varia-monta-tapaa",
+     "n": 1,
+     "title": "Kaksi väriä: monta tapaa",
+     "type": "K-454",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-lisaa-ota-pois-jaa",
+     "lesson": "K:take-away",
+     "n": 2,
+     "title": "Montako jää, kun otetaan pois?",
+     "type": "K-451",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-mittaaminen",
+     "lesson": "K:weigh-with-a-balance",
+     "n": 4,
+     "title": "Tasapainovaaka",
+     "type": "K-135",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-paiva-viikko-tieto",
+     "lesson": "K:make-a-picture-graph",
+     "n": 6,
+     "title": "Mitä löysimme eniten? Kuvadiagrammi",
+     "type": "K-823",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-luvut-11-20",
+     "lesson": "K:teen-numbers",
+     "n": 2,
+     "title": "Kymmenen ja vähän lisää",
+     "type": "K-627",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-pelit-ja-kauppa",
+     "lesson": "K:pay-with-whole-euros",
+     "n": 4,
+     "title": "Kauppaleikki: maksa tasan",
+     "type": "K-139",
+     "rank": null,
+     "placed": "What 1. luokka builds on."
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lesson": "K:position-words",
+     "reason": "Asked in the observations of autumn and winter; eight short parts are the most a small group can share out over a week."
+    },
+    {
+     "unit": "fik-ma-lukumaarat-0-10",
+     "lesson": "K:count-how-many",
+     "reason": "In spring the child counts on to 20: the part of the unit Luvut 11–20."
+    },
+    {
+     "unit": "fik-ma-enemman-vahemman",
+     "lesson": "K:compare-groups#enemman-vai-vahemman",
+     "reason": "Asked in the observations of autumn and winter."
+    },
+    {
+     "unit": "fik-ma-saannot-ja-reitit",
+     "lesson": "K:patterns",
+     "reason": "Asked in the observation of winter."
+    },
+    {
+     "unit": "fik-ma-numerot-ja-lukujono",
+     "lesson": "K:count-forward-missing#lukujono-1-10-mika-puuttuu",
+     "reason": "Asked in the observation of winter; the row to 20 is watched in the unit Luvut 11–20."
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kartoitus-matematiikka-esiopetus",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lesson": "K:compare-size-extremes#pitka-ja-lyhyt",
+     "n": 4,
+     "title": "Pitkä ja lyhyt",
+     "type": "K-037",
+     "rank": null,
+     "placed": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-lukumaarat-0-10",
+     "lesson": "K:subitize",
+     "n": 5,
+     "title": "Montako? Vilkaise nopeasti",
+     "type": "K-018",
+     "rank": null,
+     "placed": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-enemman-vahemman",
+     "lesson": "K:one-more-one-less",
+     "n": 4,
+     "title": "Yksi lisää, yksi vähemmän",
+     "type": "K-443",
+     "rank": null,
+     "placed": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-muodot-ja-rakentelu",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Ympyrä, neliö, kolmio ja suorakulmio",
+     "type": "K-368",
+     "rank": null,
+     "placed": "In winter the shapes are looked for in things; in autumn the child only names them."
+    },
+    {
+     "unit": "fik-ma-saannot-ja-reitit",
+     "lesson": "K:patterns",
+     "n": 1,
+     "title": "Mikä tulee seuraavaksi?",
+     "type": "K-046",
+     "rank": null,
+     "placed": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-numerot-ja-lukujono",
+     "lesson": "K:before-after-back",
+     "n": 6,
+     "title": "Edellinen ja seuraava luku",
+     "type": "K-021",
+     "rank": null,
+     "placed": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    }
+   ],
+   "taughtBy": {
+    "half": 19,
+    "of": 38,
+    "units": [
+     {
+      "unit": "fik-ma-sijainti-ja-koko",
+      "lastDay": 4
+     },
+     {
+      "unit": "fik-ma-lukumaarat-0-10",
+      "lastDay": 7
+     },
+     {
+      "unit": "fik-ma-enemman-vahemman",
+      "lastDay": 10
+     },
+     {
+      "unit": "fik-ma-muodot-ja-rakentelu",
+      "lastDay": 13
+     },
+     {
+      "unit": "fik-ma-saannot-ja-reitit",
+      "lastDay": 16
+     },
+     {
+      "unit": "fik-ma-numerot-ja-lukujono",
+      "lastDay": 19
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kartoitus-matematiikka-esiopetus",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Päällä, alla, vieressä",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lesson": "K:compare-size-extremes",
+     "n": 3,
+     "title": "Iso ja pieni, korkea ja matala",
+     "type": "K-032",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-ma-lukumaarat-0-10",
+     "lesson": "K:count-how-many",
+     "n": 3,
+     "title": "Laske ja etsi luku",
+     "type": "K-002",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-ma-enemman-vahemman",
+     "lesson": "K:compare-groups#enemman-vai-vahemman",
+     "n": 2,
+     "title": "Enemmän vai vähemmän?",
+     "type": "K-008",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-ma-muodot-ja-rakentelu",
+     "lesson": "K:shape-naming",
+     "n": 1,
+     "title": "Ympyrä, neliö, kolmio ja suorakulmio",
+     "type": "K-368",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartoitus-kieli-esiopetus",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "fik-kie-tavut",
+     "lesson": "K:long-and-short-words",
+     "n": 3,
+     "title": "Pitkä sana, lyhyt sana",
+     "type": "K-904",
+     "rank": null,
+     "placed": "Which word is long: the child listens to the word and not to the thing.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:two-meanings",
+     "n": 5,
+     "title": "Yksi sana, kaksi kuvaa",
+     "type": "K-909",
+     "rank": null,
+     "ruled": "One word, two things: thinking about words themselves.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:say-it-right",
+     "n": 8,
+     "title": "Yksi auto, monta autoa",
+     "type": "K-875",
+     "rank": null,
+     "placed": "One or many, heard in the word itself.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-aanteet",
+     "lesson": "K:beginning-sounds#sama-alkuaanne",
+     "n": 1,
+     "title": "Sama alkuäänne?",
+     "type": "K-535",
+     "rank": null,
+     "placed": "The first sound of a word: what 1. luokka begins with.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-aanteet",
+     "lesson": "K:onset-rime-blend",
+     "n": 3,
+     "title": "Robottipuhe: mikä sana se on?",
+     "type": "K-908",
+     "rank": null,
+     "ruled": "The robot game of the spring; 1. luokka begins with it again.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-kirjaimet",
+     "lesson": "K:print-around-us",
+     "n": 1,
+     "title": "Kylttejä ja merkkejä ympärillämme",
+     "type": "K-905",
+     "rank": null,
+     "placed": "Knowing what a sign tells; no child has to know a number of letters.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-leikkikirjoitus",
+     "lesson": "K:ways-to-send-a-message#miten-viesti-kulkee",
+     "n": 5,
+     "title": "Miten viesti kulkee?",
+     "type": "K-739",
+     "rank": null,
+     "placed": "What writing is used for: the step before writing itself.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-tieto",
+     "lesson": "K:fact-text-key-details",
+     "n": 1,
+     "title": "Mitä opimme tietokirjasta?",
+     "type": "K-945",
+     "rank": null,
+     "placed": "Listening to a fact.",
+     "level": 3
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fik-kie-kuuntelu",
+     "lesson": "K:listening-to-noises",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-lorut",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-kyna",
+     "lesson": "K:pre-writing-strokes#suorat-viivat-alas-sivulle-ja-vinoon",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lesson": "K:new-word-in-a-story",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-sadut",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-kielet",
+     "lesson": "K:bilingual-cards",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-kertominen",
+     "lesson": "K:dictate-a-story",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-ilmaisu",
+     "lesson": "K:teach-a-game",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-kie-lukemaan",
+     "lesson": "K:word-picture-match#kuvakortit-ja-sanakortit",
+     "reason": "Reading is not asked of any child before school; the unit is voluntary."
+    },
+    {
+     "unit": "fik-kie-eskarikirja",
+     "lesson": "K:all-about-me-personal#mina-osaan",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartoitus-kieli-esiopetus",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "fik-kie-lorut",
+     "lesson": "K:same-or-different-words",
+     "n": 5,
+     "title": "Sama sana vai eri sana? Kuuntele tarkasti",
+     "type": "K-914",
+     "rank": null,
+     "placed": "Long and short sound by ear: the ear that Finnish spelling is built on.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-tavut",
+     "lesson": "K:count-syllables",
+     "n": 1,
+     "title": "Taputa ja laske tavut",
+     "type": "K-234",
+     "rank": null,
+     "placed": "Clapping the syllables is the core of the unit.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-tavut",
+     "lesson": "K:two-words-make-one",
+     "n": 4,
+     "title": "Kahdesta sanasta uusi sana",
+     "type": "K-915",
+     "rank": null,
+     "ruled": "Two words become one: the second thing the unit teaches.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-sadut",
+     "lesson": "K:predict-and-find-clues",
+     "n": 2,
+     "title": "Mitä tapahtuu seuraavaksi? Etsi vihje",
+     "type": "K-940",
+     "rank": null,
+     "placed": "Thinking on in a tale that is read aloud.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lesson": "K:new-word-in-a-story",
+     "n": 3,
+     "title": "Uusi sana kirjasta",
+     "type": "K-926",
+     "rank": null,
+     "placed": "A new word that is explained: heard when somebody reads aloud.",
+     "level": 3
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lesson": "K:problem-and-solution",
+     "n": 4,
+     "title": "Mikä on pulma, ja miten se ratkeaa?",
+     "type": "K-942",
+     "rank": null,
+     "ruled": "What goes wrong in a story: a second part of the longest unit of the autumn.",
+     "level": 3
+    }
+   ],
+   "taughtBy": {
+    "half": 136.5,
+    "of": 273,
+    "units": [
+     {
+      "unit": "fik-kie-kuuntelu",
+      "lastDay": 15
+     },
+     {
+      "unit": "fik-kie-nimi",
+      "lastDay": 30
+     },
+     {
+      "unit": "fik-kie-lorut",
+      "lastDay": 47
+     },
+     {
+      "unit": "fik-kie-kyna",
+      "lastDay": 66
+     },
+     {
+      "unit": "fik-kie-tavut",
+      "lastDay": 81
+     },
+     {
+      "unit": "fik-kie-sadut",
+      "lastDay": 98
+     },
+     {
+      "unit": "fik-kie-kirjat",
+      "lastDay": 117
+     },
+     {
+      "unit": "fik-kie-sanat",
+      "lastDay": 136
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fik-kie-kuuntelu",
+     "lesson": "K:listening-to-noises",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:write-my-name",
+     "reason": "The child writes its name every day: the adult sees it there; clapping is the part of the unit about syllables."
+    },
+    {
+     "unit": "fik-kie-kyna",
+     "lesson": "K:pre-writing-strokes#suorat-viivat-alas-sivulle-ja-vinoon",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:category-sort",
+     "reason": "The unit is only starting in the middle of the year; words are looked at in spring."
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartoitus-kieli-esiopetus",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "fik-kie-kuuntelu",
+     "lesson": "K:listening-to-noises",
+     "n": 1,
+     "title": "Mikä pitää tätä ääntä?",
+     "type": "K-903",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:describe-and-say-more",
+     "n": 6,
+     "title": "Näytän ja kerron: arvaa, mikä se on",
+     "type": "K-928",
+     "rank": null,
+     "ruled": "A riddle shows whether the child listens to the end.",
+     "level": 1
+    },
+    {
+     "unit": "fik-kie-lorut",
+     "lesson": "K:rhyme",
+     "n": 2,
+     "title": "Rimmaako vai ei?",
+     "type": "K-232",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Mikä kuuluu yhteen?",
+     "type": "K-235",
+     "rank": null,
+     "ruled": "What belongs together: a child of six knows this from play at home.",
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "kartoitus-ymparisto-ja-luonto-esiopetus",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "fik-ymp-talvi",
+     "lesson": "P:safe-at-the-water",
+     "n": 7,
+     "title": "Jäälle ja laiturille vain aikuisen kanssa",
+     "type": "K-159",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-tutkijat",
+     "lesson": "K:push-pull",
+     "n": 2,
+     "title": "Työnnänkö vai vedänkö?",
+     "type": "K-694",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-tutkijat",
+     "lesson": "K:magnets-push-and-pull",
+     "n": 5,
+     "title": "Magneetti: mitä se vetää?",
+     "type": "K-897",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-tekniikka",
+     "lesson": "K:repair-not-throw-away",
+     "n": 5,
+     "title": "Korjaan, en heitä pois",
+     "type": "K-976",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-kevat",
+     "lesson": "K:garden-minibeasts",
+     "n": 6,
+     "title": "Pihan pikkueläimet",
+     "type": "K-973",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-turvassa",
+     "lesson": "K:safety-gear",
+     "n": 2,
+     "title": "Kypärä päähän ja vyö kiinni",
+     "type": "K-803",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-turvassa",
+     "lesson": "K:emergency-112",
+     "n": 5,
+     "title": "Soitan 112: hätä vai pieni harmi?",
+     "type": "K-970",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:autumn-finds-sort",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:harvest-festival",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-valo",
+     "lesson": "K:light-helps-us-see",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-keho",
+     "lesson": "K:what-my-body-does",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kartoitus-ymparisto-ja-luonto-esiopetus",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:autumn-finds-sort",
+     "n": 5,
+     "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat",
+     "type": "K-745",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:animals-prepare-for-winter",
+     "n": 9,
+     "title": "Miten eläimet valmistautuvat talveen?",
+     "type": "K-963",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:harvest-festival",
+     "n": 1,
+     "title": "Sadonkorjuu: maasta, puusta ja pellolta",
+     "type": "K-964",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:food-allergies-keep-friends-safe",
+     "n": 6,
+     "title": "Ruoka-allergia: pidän kaverista huolta",
+     "type": "K-802",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-valo",
+     "lesson": "K:light-helps-us-see",
+     "n": 2,
+     "title": "Valoisa, hämärä ja pimeä",
+     "type": "K-898",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-keho",
+     "lesson": "K:germs-spread-vaccines-help",
+     "n": 6,
+     "title": "Flunssa: miten se tarttuu?",
+     "type": "K-901",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    }
+   ],
+   "taughtBy": {
+    "half": 51,
+    "of": 102,
+    "units": [
+     {
+      "unit": "fik-ymp-syksy",
+      "lastDay": 12
+     },
+     {
+      "unit": "fik-ymp-ruoka",
+      "lastDay": 23
+     },
+     {
+      "unit": "fik-ymp-valo",
+      "lastDay": 33
+     },
+     {
+      "unit": "fik-ymp-keho",
+      "lastDay": 45
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:animal-food",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:from-the-farm-not-the-factory",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kartoitus-ymparisto-ja-luonto-esiopetus",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "fik-ymp-tekniikka",
+     "lesson": "K:what-things-are-for",
+     "n": 1,
+     "title": "Mihin tätä käytetään?",
+     "type": "K-748",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-keho",
+     "lesson": "K:five-senses",
+     "n": 4,
+     "title": "Viisi aistia",
+     "type": "K-355",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-talvi",
+     "lesson": "K:weather-ready",
+     "n": 4,
+     "title": "Mitä puen tänään?",
+     "type": "K-690",
+     "rank": null,
+     "ruled": "What a child brings from home and from the years before.",
+     "level": 1
+    },
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:animal-food",
+     "n": 7,
+     "title": "Mitä eläimet syövät?",
+     "type": "K-691",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "kartoitus-mina-ja-yhteiso-esiopetus",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "fik-kat-juhlat",
+     "lesson": "K:festivals-of-the-world",
+     "n": 3,
+     "title": "Kenen juhla? Esineitä ja tapoja",
+     "type": "K-965",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-lahella",
+     "lesson": "K:town-and-country",
+     "n": 6,
+     "title": "Kaupungissa ja maalla",
+     "type": "K-777",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-media-ja-kauppa",
+     "lesson": "K:true-tale-or-ad",
+     "n": 1,
+     "title": "Totta, tarua vai mainos?",
+     "type": "K-175",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-media-ja-kauppa",
+     "lesson": "K:digital-tools-safely",
+     "n": 2,
+     "title": "Tabletti, kamera ja kuulokkeet: näin niitä käytetään",
+     "type": "K-889",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lesson": "K:school-helpers",
+     "n": 2,
+     "title": "Koulun aikuiset: kuka auttaa missäkin?",
+     "type": "K-725",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lesson": "K:places-on-the-school-map",
+     "n": 3,
+     "title": "Koulun tilat kartalla",
+     "type": "K-812",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lesson": "K:school-way-practice",
+     "n": 4,
+     "title": "Harjoittelemme koulumatkaa",
+     "type": "K-977",
+     "rank": null,
+     "ruled": "A second goal of a unit of the spring.",
+     "level": 1
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kita-group-rules",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-tunteet",
+     "lesson": "K:by-accident-or-on-purpose",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lesson": "K:long-ago-today",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:children-conference",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kartoitus-mina-ja-yhteiso-esiopetus",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "fik-yht-tunteet",
+     "lesson": "K:by-accident-or-on-purpose",
+     "n": 6,
+     "title": "Vahingossa vai tahallaan? Hyvitän sen",
+     "type": "K-301",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lesson": "K:long-ago-today",
+     "n": 3,
+     "title": "Ennen ja nyt: tavaroita kotona",
+     "type": "K-716",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lesson": "K:human-life-cycle",
+     "n": 5,
+     "title": "Vauvasta vanhukseksi",
+     "type": "K-471",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:children-conference",
+     "n": 2,
+     "title": "Lasten kokous: jokaisella yksi ääni",
+     "type": "K-966",
+     "rank": null,
+     "placed": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:fair-for-everyone",
+     "n": 3,
+     "title": "Reilua vai epäreilua?",
+     "type": "K-721",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:helping-others",
+     "n": 6,
+     "title": "Kuka tarvitsee apua?",
+     "type": "K-786",
+     "rank": null,
+     "ruled": "A second goal of a unit that is finished before January.",
+     "level": 1
+    }
+   ],
+   "taughtBy": {
+    "half": 40,
+    "of": 80,
+    "units": [
+     {
+      "unit": "fik-yht-ryhma",
+      "lastDay": 10
+     },
+     {
+      "unit": "fik-yht-tunteet",
+      "lastDay": 22
+     },
+     {
+      "unit": "fik-yht-perhe-ja-ennen",
+      "lastDay": 31
+     },
+     {
+      "unit": "fik-yht-oikeudet",
+      "lastDay": 40
+     }
+    ]
+   },
+   "ruledOut": [
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kita-group-rules",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kind-words",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-tunteet",
+     "lesson": "K:bullying-say-stop-help-tell",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kartoitus-mina-ja-yhteiso-esiopetus",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:put-materials-back",
+     "n": 7,
+     "title": "Kaikella on paikkansa",
+     "type": "K-871",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kind-words",
+     "n": 5,
+     "title": "Ystävälliset sanat ja kädet",
+     "type": "K-709",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kita-group-rules",
+     "n": 3,
+     "title": "Teemme ryhmän säännöt yhdessä",
+     "type": "K-960",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 13
+  },
   {
    "id": "year-1-math-end",
    "grade": "1",
@@ -4388,6 +5473,634 @@
    ]
   },
   {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kartoitus-aidinkieli-3-luokka",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fi3-ai-kirjat",
+     "lesson": "3:central-message",
+     "n": 7,
+     "title": "Aihe ja teema: mitä tarina haluaa sanoa?",
+     "type": "G3-740",
+     "rank": null,
+     "placed": "The theme of a story: the hardest question of the reading unit.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions",
+       "n": 6,
+       "title": "Miltä päähenkilöstä tuntuu?",
+       "type": "G3-739"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-strategiat",
+     "lesson": "3:context-clues",
+     "n": 5,
+     "title": "Vieras sana: päättele merkitys tekstistä",
+     "type": "G3-973",
+     "rank": null,
+     "placed": "A child who can work out a word reads on alone.",
+     "alts": [
+      {
+       "lesson": "3:opinion-and-reasons",
+       "n": 9,
+       "title": "Fakta vai mielipide?",
+       "type": "G3-548"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-substantiivi",
+     "lesson": "3:comparing-adjectives-adverbs",
+     "n": 7,
+     "title": "Adjektiivin vertailu: pehmeämpi, pehmein",
+     "type": "G3-657",
+     "rank": null,
+     "placed": "Comparing with adjectives.",
+     "alts": [
+      {
+       "lesson": "2:word-classes",
+       "n": 6,
+       "title": "Adjektiivi taipuu substantiivin mukana",
+       "type": "G2-486"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-sadut",
+     "lesson": "3:tales-from-around-the-world",
+     "n": 4,
+     "title": "Satuja eri maista: mitä samaa niissä on?",
+     "type": "G3-752",
+     "rank": null,
+     "placed": "What two tales have in common.",
+     "alts": [
+      {
+       "lesson": "3:folk-tale-features",
+       "n": 1,
+       "title": "Mistä kansansadun tunnistaa?",
+       "type": "G3-751"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-verbi",
+     "lesson": "2:verb-forms#persoonamuodot-mina-luen-sina-luet-han",
+     "n": 2,
+     "title": "Persoonamuodot: verbi kertoo, kuka tekee",
+     "type": "G2-317",
+     "rank": null,
+     "placed": "The verb follows the person: needed in every sentence the child writes.",
+     "alts": [
+      {
+       "lesson": "1:negative-sentences",
+       "n": 5,
+       "title": "En, et, ei: kielteinen lause",
+       "type": "G1-063"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-sanaluokat",
+     "lesson": "3:numerals",
+     "n": 1,
+     "title": "Numeraalit: kolme ja kolmas",
+     "type": "G3-015",
+     "rank": null,
+     "placed": "Numerals as words: kolme and kolmas.",
+     "alts": [
+      {
+       "lesson": "2:pronouns",
+       "n": 3,
+       "title": "Kehen pronomini viittaa?",
+       "type": "G2-353"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-tarina",
+     "lesson": "3:story-endings",
+     "n": 7,
+     "title": "Lopetus, joka vastaa alkuun",
+     "type": "G3-837",
+     "rank": null,
+     "placed": "An ending that solves the problem.",
+     "alts": [
+      {
+       "lesson": "3:time-words-in-stories",
+       "n": 6,
+       "title": "Äkkiä ja lopulta: ajan sanat vievät tarinaa",
+       "type": "G3-746"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lesson": "3:ia-or-ija",
+     "n": 2,
+     "title": "Tarvitaanko j: -ija vai -ia?",
+     "type": "G3-016",
+     "rank": null,
+     "placed": "With j or without: a mistake that is seen for years.",
+     "alts": [
+      {
+       "lesson": "3:hyphen-in-compounds",
+       "n": 5,
+       "title": "Yhdysmerkki yhdyssanassa",
+       "type": "G3-017"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-valimerkit",
+     "lesson": "3:dialogue-and-description",
+     "n": 5,
+     "title": "Vuorosanat: kun henkilöt puhuvat",
+     "type": "G3-747",
+     "rank": null,
+     "placed": "The marks around what somebody says are new in 3. luokka.",
+     "alts": [
+      {
+       "lesson": "3:comma-before-men",
+       "n": 4,
+       "title": "Pilkku ennen sanoja että, koska, jos ja kun",
+       "type": "G3-156"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-puhe",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "n": 5,
+     "title": "Mielipide ja perustelu",
+     "type": "G3-773",
+     "rank": null,
+     "placed": "A reason or only something about the subject.",
+     "alts": [
+      {
+       "lesson": "3:ask-and-summarize",
+       "n": 2,
+       "title": "Kuuntele, toista omin sanoin ja kysy lisää",
+       "type": "G3-774"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-kielet",
+     "lesson": "3:spoken-and-written",
+     "n": 1,
+     "title": "Puhekieli ja kirjakieli: mennään vai menemme?",
+     "type": "G3-707",
+     "rank": null,
+     "placed": "Spoken language written in standard Finnish.",
+     "alts": [
+      {
+       "lesson": "3:dialect-colloquial-standard",
+       "n": 2,
+       "title": "Suomen murteita: keinu vai kiikku?",
+       "type": "G3-262"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-kalevala",
+     "lesson": "3:literal-nonliteral",
+     "n": 6,
+     "title": "Sananlaskut ja sanonnat: mitä ne oikeasti tarkoittavat?",
+     "type": "G3-970",
+     "rank": null,
+     "placed": "Meaning beyond the words themselves.",
+     "alts": [
+      {
+       "lesson": "3:wordplay",
+       "n": 7,
+       "title": "Arvoituksia ja sanaleikkejä",
+       "type": "G3-157"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-runo-naytelma",
+     "lesson": "3:comics-and-picture-books",
+     "n": 2,
+     "title": "Sarjakuvan keinot: ruutu, kupla ja äänitehoste",
+     "type": "G3-758",
+     "rank": null,
+     "placed": "How a comic tells its story.",
+     "alts": [
+      {
+       "lesson": "3:perform-a-play",
+       "n": 5,
+       "title": "Luemme ja esitämme pienen näytelmän",
+       "type": "G3-689"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-tieto",
+     "lesson": "3:text-features-search-tools",
+     "n": 2,
+     "title": "Sisällysluettelo ja hakemisto",
+     "type": "G3-761",
+     "rank": null,
+     "placed": "Using the list of contents and the index.",
+     "alts": [
+      {
+       "lesson": "3:search-words",
+       "n": 5,
+       "title": "Haen verkosta hyvillä hakusanoilla",
+       "type": "G3-762"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-sanat",
+     "lesson": "3:dictionary-glossary",
+     "n": 6,
+     "title": "Etsi sana sanakirjasta",
+     "type": "G3-772",
+     "rank": null,
+     "placed": "Finding the right word and meaning in a dictionary.",
+     "alts": [
+      {
+       "lesson": "3:abc-order-third-letter",
+       "n": 5,
+       "title": "Aakkosjärjestys: kolmas kirjain ratkaisee",
+       "type": "G3-972"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-teksteja",
+     "lesson": "3:write-instructions",
+     "n": 4,
+     "title": "Kirjoitan ohjeen, jota voi noudattaa",
+     "type": "G3-706",
+     "rank": null,
+     "placed": "A step of a direction that can be followed.",
+     "alts": [
+      {
+       "lesson": "3:write-a-letter-or-invitation",
+       "n": 2,
+       "title": "Kirjoitan kirjeen aikuiselle, jota en tunne",
+       "type": "G3-779"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-verkko",
+     "lesson": "3:check-a-claim",
+     "n": 4,
+     "title": "Totta vai ei? Tarkista väite",
+     "type": "G3-047",
+     "rank": null,
+     "placed": "True, not true, or not told: reading on the net."
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kartoitus-aidinkieli-3-luokka",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fi3-ai-kirjat",
+     "lesson": "3:story-evidence",
+     "n": 5,
+     "title": "Vastaus tekstistä tai rivien välistä",
+     "type": "G3-738",
+     "rank": null,
+     "placed": "The answer stands in the text or has to be worked out: all reading of the year rests on it.",
+     "alts": [
+      {
+       "lesson": "3:characters-actions",
+       "n": 6,
+       "title": "Miltä päähenkilöstä tuntuu?",
+       "type": "G3-739"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-strategiat",
+     "lesson": "3:main-idea-key-details",
+     "n": 3,
+     "title": "Lukemisen jälkeen: mikä on kappaleen ydinasia?",
+     "type": "G3-672",
+     "rank": null,
+     "placed": "The main point of a paragraph.",
+     "alts": [
+      {
+       "lesson": "3:context-clues",
+       "n": 5,
+       "title": "Vieras sana: päättele merkitys tekstistä",
+       "type": "G3-973"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-substantiivi",
+     "lesson": "3:what-the-ending-tells",
+     "n": 4,
+     "title": "Talossa, talosta, taloon: mitä pääte kertoo?",
+     "type": "G3-014",
+     "rank": null,
+     "placed": "What the ending of a noun tells: missä, mistä, mihin.",
+     "alts": [
+      {
+       "lesson": "3:common-and-proper-nouns",
+       "n": 2,
+       "title": "Yleisnimi vai erisnimi?",
+       "type": "G3-013"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-sadut",
+     "lesson": "3:chapters-scenes-stanzas",
+     "n": 6,
+     "title": "Kertomus, runo vai näytelmä?",
+     "type": "G3-684",
+     "rank": null,
+     "placed": "A story, a poem or a play: the texts of the autumn side by side.",
+     "alts": [
+      {
+       "lesson": "3:tales-from-around-the-world",
+       "n": 4,
+       "title": "Satuja eri maista: mitä samaa niissä on?",
+       "type": "G3-752"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-verbi",
+     "lesson": "3:past-tense-verbs",
+     "n": 6,
+     "title": "Nyt ja eilen: preesens ja imperfekti",
+     "type": "G3-654",
+     "rank": null,
+     "placed": "Now and yesterday: the new form of the autumn.",
+     "alts": [
+      {
+       "lesson": "1:negative-sentences",
+       "n": 5,
+       "title": "En, et, ei: kielteinen lause",
+       "type": "G1-063"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-sanaluokat",
+     "lesson": "2:word-classes#lajittele-sanat-sanaluokkiin",
+     "n": 4,
+     "title": "Lajittele viisitoista sanaa ilman kuvia",
+     "type": "G2-285",
+     "rank": null,
+     "placed": "Three word classes without any picture.",
+     "alts": [
+      {
+       "lesson": "2:pronouns",
+       "n": 3,
+       "title": "Kehen pronomini viittaa?",
+       "type": "G2-353"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-tarina",
+     "lesson": "3:paragraphs",
+     "n": 4,
+     "title": "Yksi asia, yksi kappale",
+     "type": "G3-004",
+     "rank": null,
+     "placed": "Where a new paragraph begins.",
+     "alts": [
+      {
+       "lesson": "3:story-endings",
+       "n": 7,
+       "title": "Lopetus, joka vastaa alkuun",
+       "type": "G3-837"
+      }
+     ]
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lesson": "3:spell-common-words",
+     "n": 1,
+     "title": "Tutut sanat oikein: tällainen, sen jälkeen",
+     "type": "G3-770",
+     "rank": null,
+     "placed": "The words that are written wrong most often.",
+     "alts": [
+      {
+       "lesson": "3:ia-or-ija",
+       "n": 2,
+       "title": "Tarvitaanko j: -ija vai -ia?",
+       "type": "G3-016"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 18,
+    "of": 36,
+    "units": [
+     {
+      "unit": "fi3-ai-kirjat",
+      "lastDay": 3
+     },
+     {
+      "unit": "fi3-ai-strategiat",
+      "lastDay": 5
+     },
+     {
+      "unit": "fi3-ai-substantiivi",
+      "lastDay": 7
+     },
+     {
+      "unit": "fi3-ai-sadut",
+      "lastDay": 9
+     },
+     {
+      "unit": "fi3-ai-verbi",
+      "lastDay": 11
+     },
+     {
+      "unit": "fi3-ai-sanaluokat",
+      "lastDay": 13
+     },
+     {
+      "unit": "fi3-ai-tarina",
+      "lastDay": 16
+     },
+     {
+      "unit": "fi3-ai-oikeinkirjoitus",
+      "lastDay": 18
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kartoitus-aidinkieli-3-luokka",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lesson": "2:tell-the-most-important",
+     "n": 7,
+     "title": "Kerro tärkein",
+     "type": "G2-715",
+     "rank": null,
+     "placed": "Saying what a short text is about: the first units of 3. luokka build on it."
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lesson": "2:spelling-rules",
+     "n": 4,
+     "title": "K vai kk, t vai tt, p vai pp, l vai ll?",
+     "type": "G2-315",
+     "rank": null,
+     "placed": "One letter or two: the mistake that comes back after the summer."
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lesson": "2:vowel-harmony",
+     "n": 7,
+     "title": "Talossa ja kylässä: -ssa vai -ssä?",
+     "type": "G2-006",
+     "rank": null,
+     "placed": "The ending with a or ä, o or ö.",
+     "alts": [
+      {
+       "lesson": "2:word-monsters",
+       "n": 5,
+       "title": "Sanahirviö: lue pitkä sana osissa",
+       "type": "G2-004"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lesson": "1:unscramble-sentence#onko-tama-virke-yhdista-puolikkaat",
+     "n": 7,
+     "title": "Onko tämä virke? Yhdistä puolikkaat",
+     "type": "G1-501",
+     "rank": null,
+     "placed": "Two halves of a sentence that fit together: reading for meaning. The joining words stay for the ladder of sentences."
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lesson": "2:two-versions-of-a-tale",
+     "n": 6,
+     "title": "Sama satu kahdella tavalla",
+     "type": "G2-889",
+     "rank": null,
+     "placed": "Comparing two texts the child reads alone.",
+     "alts": [
+      {
+       "lesson": "2:library-visit",
+       "n": 7,
+       "title": "Käymme kirjastossa",
+       "type": "G2-663"
+      }
+     ]
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lesson": "2:compound-words#viimeinen-osa-kertoo-mika-se-on",
+     "n": 3,
+     "title": "Viimeinen osa kertoo, mikä se on",
+     "type": "G3-449",
+     "rank": null,
+     "placed": "The last part of a long word tells what the thing is: the texts of 3. luokka are full of such words."
+    },
+    {
+     "unit": "fi2-ai-sanat",
+     "lesson": "2:plural-nouns",
+     "n": 7,
+     "title": "Yksi ja monta: täydennä monikko",
+     "type": "G2-349",
+     "rank": null,
+     "ruled": "More than one of a thing: the forms of nouns go on in September."
+    },
+    {
+     "unit": "fi2-ai-tieto",
+     "lesson": "2:research-questions-and-sources",
+     "n": 6,
+     "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste",
+     "type": "G2-925",
+     "rank": null,
+     "ruled": "Where to look for an answer: the library lessons of August build on it."
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "fi2-ai-tarina",
+     "lesson": "2:story-beginning-ending",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-sanat",
+     "lesson": "2:synonyms",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-tieto",
+     "lesson": "2:draft-facts-closing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-ohje-kirje",
+     "lesson": "2:steps-in-order",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-kasiala",
+     "lesson": "2:copy-correctly",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-kieli",
+     "lesson": "2:spoken-and-written-language",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-media",
+     "lesson": "1:story-writing#teen-sarjakuvan",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
+    {
+     "unit": "fi2-ai-oppiminen",
+     "lesson": "2:read-aloud-with-marks",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "fi2-ai-puhe",
+     "lesson": "2:discussion-roles",
+     "reason": "Talking in a group is seen in the first weeks of school, not on paper."
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lesson": "2:fairy-tale-features",
+     "reason": "The tales come back in October as a whole unit; forms of nouns and looking for facts are needed first."
+    }
+   ]
+  },
+  {
    "id": "year-3-science-end",
    "grade": "3",
    "subject": "science",
@@ -7063,6 +8776,948 @@
      "unit": "fi3-yht-media-ja-raha",
      "lesson": "3:budget",
      "reason": "A second part of a long unit: another lesson of the year that 4. luokka builds on."
+    }
+   ]
+  },
+  "year-k-math-middle": {
+   "place": [
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lessons": [
+      "K:compare-size-extremes#pitka-ja-lyhyt"
+     ],
+     "reason": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-lukumaarat-0-10",
+     "lessons": [
+      "K:subitize"
+     ],
+     "reason": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-enemman-vahemman",
+     "lessons": [
+      "K:one-more-one-less"
+     ],
+     "reason": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-muodot-ja-rakentelu",
+     "lessons": [
+      "K:shape-naming"
+     ],
+     "reason": "In winter the shapes are looked for in things; in autumn the child only names them."
+    },
+    {
+     "unit": "fik-ma-saannot-ja-reitit",
+     "lessons": [
+      "K:patterns"
+     ],
+     "reason": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    },
+    {
+     "unit": "fik-ma-numerot-ja-lukujono",
+     "lessons": [
+      "K:before-after-back"
+     ],
+     "reason": "Asked in the observation of the unit; in January the child meets it once more with other cards."
+    }
+   ]
+  },
+  "year-k-math-end": {
+   "drop": [
+    {
+     "unit": "fik-ma-sijainti-ja-koko",
+     "lesson": "K:position-words",
+     "reason": "Asked in the observations of autumn and winter; eight short parts are the most a small group can share out over a week."
+    },
+    {
+     "unit": "fik-ma-lukumaarat-0-10",
+     "lesson": "K:count-how-many",
+     "reason": "In spring the child counts on to 20: the part of the unit Luvut 11–20."
+    },
+    {
+     "unit": "fik-ma-enemman-vahemman",
+     "lesson": "K:compare-groups#enemman-vai-vahemman",
+     "reason": "Asked in the observations of autumn and winter."
+    },
+    {
+     "unit": "fik-ma-saannot-ja-reitit",
+     "lesson": "K:patterns",
+     "reason": "Asked in the observation of winter."
+    },
+    {
+     "unit": "fik-ma-numerot-ja-lukujono",
+     "lesson": "K:count-forward-missing#lukujono-1-10-mika-puuttuu",
+     "reason": "Asked in the observation of winter; the row to 20 is watched in the unit Luvut 11–20."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-ma-muodot-ja-rakentelu",
+     "lessons": [
+      "K:count-sides"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-piiloleikit",
+     "lessons": [
+      "K:number-bonds-k#kaksi-varia-monta-tapaa"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-lisaa-ota-pois-jaa",
+     "lessons": [
+      "K:take-away"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-mittaaminen",
+     "lessons": [
+      "K:weigh-with-a-balance"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-paiva-viikko-tieto",
+     "lessons": [
+      "K:make-a-picture-graph"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-luvut-11-20",
+     "lessons": [
+      "K:teen-numbers"
+     ],
+     "reason": "What 1. luokka builds on."
+    },
+    {
+     "unit": "fik-ma-pelit-ja-kauppa",
+     "lessons": [
+      "K:pay-with-whole-euros"
+     ],
+     "reason": "What 1. luokka builds on."
+    }
+   ]
+  },
+  "year-k-literacy-beginning": {
+   "add": [
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:describe-and-say-more",
+     "level": 1,
+     "reason": "A riddle shows whether the child listens to the end."
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:category-sort",
+     "level": 1,
+     "reason": "What belongs together: a child of six knows this from play at home."
+    }
+   ]
+  },
+  "year-k-literacy-middle": {
+   "drop": [
+    {
+     "unit": "fik-kie-kuuntelu",
+     "lesson": "K:listening-to-noises",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:write-my-name",
+     "reason": "The child writes its name every day: the adult sees it there; clapping is the part of the unit about syllables."
+    },
+    {
+     "unit": "fik-kie-kyna",
+     "lesson": "K:pre-writing-strokes#suorat-viivat-alas-sivulle-ja-vinoon",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:category-sort",
+     "reason": "The unit is only starting in the middle of the year; words are looked at in spring."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-kie-lorut",
+     "lessons": [
+      "K:same-or-different-words"
+     ],
+     "level": 3,
+     "reason": "Long and short sound by ear: the ear that Finnish spelling is built on."
+    },
+    {
+     "unit": "fik-kie-tavut",
+     "lessons": [
+      "K:count-syllables"
+     ],
+     "level": 3,
+     "reason": "Clapping the syllables is the core of the unit."
+    },
+    {
+     "unit": "fik-kie-sadut",
+     "lessons": [
+      "K:predict-and-find-clues"
+     ],
+     "level": 3,
+     "reason": "Thinking on in a tale that is read aloud."
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lessons": [
+      "K:new-word-in-a-story"
+     ],
+     "level": 3,
+     "reason": "A new word that is explained: heard when somebody reads aloud."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-kie-tavut",
+     "lesson": "K:two-words-make-one",
+     "level": 3,
+     "reason": "Two words become one: the second thing the unit teaches."
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lesson": "K:problem-and-solution",
+     "level": 3,
+     "reason": "What goes wrong in a story: a second part of the longest unit of the autumn."
+    }
+   ]
+  },
+  "year-k-literacy-end": {
+   "drop": [
+    {
+     "unit": "fik-kie-kuuntelu",
+     "lesson": "K:listening-to-noises",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-nimi",
+     "lesson": "K:write-my-name",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-lorut",
+     "lesson": "K:rhyme",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-kyna",
+     "lesson": "K:pre-writing-strokes#suorat-viivat-alas-sivulle-ja-vinoon",
+     "reason": "The hand is seen while the child draws, not on a card."
+    },
+    {
+     "unit": "fik-kie-kirjat",
+     "lesson": "K:new-word-in-a-story",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-sadut",
+     "lesson": "K:predict-and-find-clues",
+     "reason": "Looked at earlier in the year; at most eight very short parts."
+    },
+    {
+     "unit": "fik-kie-kielet",
+     "lesson": "K:bilingual-cards",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-kertominen",
+     "lesson": "K:dictate-a-story",
+     "reason": "Listening and talking are heard in play and in the circle: the adult uses the observation of the unit."
+    },
+    {
+     "unit": "fik-kie-ilmaisu",
+     "lesson": "K:teach-a-game",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-kie-lukemaan",
+     "lesson": "K:word-picture-match#kuvakortit-ja-sanakortit",
+     "reason": "Reading is not asked of any child before school; the unit is voluntary."
+    },
+    {
+     "unit": "fik-kie-eskarikirja",
+     "lesson": "K:all-about-me-personal#mina-osaan",
+     "reason": "At most eight very short parts: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-kie-tavut",
+     "lessons": [
+      "K:long-and-short-words"
+     ],
+     "level": 3,
+     "reason": "Which word is long: the child listens to the word and not to the thing."
+    },
+    {
+     "unit": "fik-kie-sanat",
+     "lessons": [
+      "K:say-it-right"
+     ],
+     "level": 3,
+     "reason": "One or many, heard in the word itself."
+    },
+    {
+     "unit": "fik-kie-aanteet",
+     "lessons": [
+      "K:beginning-sounds#sama-alkuaanne"
+     ],
+     "level": 3,
+     "reason": "The first sound of a word: what 1. luokka begins with."
+    },
+    {
+     "unit": "fik-kie-kirjaimet",
+     "lessons": [
+      "K:print-around-us"
+     ],
+     "level": 3,
+     "reason": "Knowing what a sign tells; no child has to know a number of letters."
+    },
+    {
+     "unit": "fik-kie-leikkikirjoitus",
+     "lessons": [
+      "K:ways-to-send-a-message#miten-viesti-kulkee"
+     ],
+     "level": 3,
+     "reason": "What writing is used for: the step before writing itself."
+    },
+    {
+     "unit": "fik-kie-tieto",
+     "lessons": [
+      "K:fact-text-key-details"
+     ],
+     "level": 3,
+     "reason": "Listening to a fact."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-kie-sanat",
+     "lesson": "K:two-meanings",
+     "level": 3,
+     "reason": "One word, two things: thinking about words themselves."
+    },
+    {
+     "unit": "fik-kie-aanteet",
+     "lesson": "K:onset-rime-blend",
+     "level": 3,
+     "reason": "The robot game of the spring; 1. luokka begins with it again."
+    }
+   ]
+  },
+  "year-k-science-beginning": {
+   "add": [
+    {
+     "unit": "fik-ymp-tekniikka",
+     "lesson": "K:what-things-are-for",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    },
+    {
+     "unit": "fik-ymp-keho",
+     "lesson": "K:five-senses",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    },
+    {
+     "unit": "fik-ymp-talvi",
+     "lesson": "K:weather-ready",
+     "level": 1,
+     "reason": "What a child brings from home and from the years before."
+    }
+   ],
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:what-things-are-for",
+     "K:five-senses",
+     "K:weather-ready",
+     "K:animal-food"
+    ]
+   }
+  },
+  "year-k-science-middle": {
+   "drop": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:animal-food",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:from-the-farm-not-the-factory",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-ymp-keho",
+     "lessons": [
+      "K:germs-spread-vaccines-help"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-syksy",
+     "lessons": [
+      "K:autumn-finds-sort"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lessons": [
+      "K:harvest-festival"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-valo",
+     "lessons": [
+      "K:light-helps-us-see"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:animals-prepare-for-winter",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:food-allergies-keep-friends-safe",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ]
+  },
+  "year-k-science-end": {
+   "drop": [
+    {
+     "unit": "fik-ymp-syksy",
+     "lesson": "K:autumn-finds-sort",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-ruoka",
+     "lesson": "K:harvest-festival",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-valo",
+     "lesson": "K:light-helps-us-see",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-ymp-keho",
+     "lesson": "K:what-my-body-does",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-ymp-talvi",
+     "lessons": [
+      "P:safe-at-the-water"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-tekniikka",
+     "lessons": [
+      "K:repair-not-throw-away"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-kevat",
+     "lessons": [
+      "K:garden-minibeasts"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-tutkijat",
+     "lessons": [
+      "K:push-pull"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-ymp-turvassa",
+     "lessons": [
+      "K:safety-gear"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-ymp-tutkijat",
+     "lesson": "K:magnets-push-and-pull",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "fik-ymp-turvassa",
+     "lesson": "K:emergency-112",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    }
+   ]
+  },
+  "year-k-social-beginning": {
+   "order": {
+    "reason": "From what a child knows best to what is newer.",
+    "lessons": [
+     "K:put-materials-back",
+     "K:kind-words",
+     "K:kita-group-rules"
+    ]
+   }
+  },
+  "year-k-social-middle": {
+   "drop": [
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kita-group-rules",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kind-words",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-tunteet",
+     "lesson": "K:bullying-say-stop-help-tell",
+     "reason": "An observation in esiopetus is short: this is looked at in the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-yht-tunteet",
+     "lessons": [
+      "K:by-accident-or-on-purpose"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lessons": [
+      "K:long-ago-today"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lessons": [
+      "K:children-conference"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lesson": "K:human-life-cycle",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:fair-for-everyone",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:helping-others",
+     "level": 1,
+     "reason": "A second goal of a unit that is finished before January."
+    }
+   ]
+  },
+  "year-k-social-end": {
+   "drop": [
+    {
+     "unit": "fik-yht-ryhma",
+     "lesson": "K:kita-group-rules",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-tunteet",
+     "lesson": "K:by-accident-or-on-purpose",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-perhe-ja-ennen",
+     "lesson": "K:long-ago-today",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    },
+    {
+     "unit": "fik-yht-oikeudet",
+     "lesson": "K:children-conference",
+     "reason": "An observation in esiopetus is short: the end of the year asks what spring has brought; this one keeps the observation of its own unit."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fik-kat-juhlat",
+     "lessons": [
+      "K:festivals-of-the-world"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-yht-lahella",
+     "lessons": [
+      "K:town-and-country"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-yht-media-ja-kauppa",
+     "lessons": [
+      "K:true-tale-or-ad"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lessons": [
+      "K:school-helpers"
+     ],
+     "level": 1,
+     "reason": "The goal of the unit that shows most in a picture question; the other observation of the year asks another lesson."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fik-yht-media-ja-kauppa",
+     "lesson": "K:digital-tools-safely",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lesson": "K:places-on-the-school-map",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    },
+    {
+     "unit": "fik-yht-kohti-koulua",
+     "lesson": "K:school-way-practice",
+     "level": 1,
+     "reason": "A second goal of a unit of the spring."
+    }
+   ]
+  },
+  "year-3-literacy-beginning": {
+   "drop": [
+    {
+     "unit": "fi2-ai-puhe",
+     "lesson": "2:discussion-roles",
+     "reason": "Talking in a group is seen in the first weeks of school, not on paper."
+    },
+    {
+     "unit": "fi2-ai-sadut-runot",
+     "lesson": "2:fairy-tale-features",
+     "reason": "The tales come back in October as a whole unit; forms of nouns and looking for facts are needed first."
+    }
+   ],
+   "place": [
+    {
+     "unit": "fi2-ai-lukeminen",
+     "lessons": [
+      "2:tell-the-most-important"
+     ],
+     "reason": "Saying what a short text is about: the first units of 3. luokka build on it."
+    },
+    {
+     "unit": "fi2-ai-kesto",
+     "lessons": [
+      "2:spelling-rules"
+     ],
+     "reason": "One letter or two: the mistake that comes back after the summer."
+    },
+    {
+     "unit": "fi2-ai-tavutus",
+     "lessons": [
+      "2:vowel-harmony",
+      "2:word-monsters"
+     ],
+     "reason": "The ending with a or ä, o or ö."
+    },
+    {
+     "unit": "fi2-ai-virke",
+     "lessons": [
+      "1:unscramble-sentence#onko-tama-virke-yhdista-puolikkaat"
+     ],
+     "reason": "Two halves of a sentence that fit together: reading for meaning. The joining words stay for the ladder of sentences."
+    },
+    {
+     "unit": "fi2-ai-kirjat",
+     "lessons": [
+      "2:two-versions-of-a-tale",
+      "2:library-visit"
+     ],
+     "reason": "Comparing two texts the child reads alone."
+    },
+    {
+     "unit": "fi2-ai-yhdyssanat",
+     "lessons": [
+      "2:compound-words#viimeinen-osa-kertoo-mika-se-on"
+     ],
+     "reason": "The last part of a long word tells what the thing is: the texts of 3. luokka are full of such words."
+    }
+   ],
+   "add": [
+    {
+     "unit": "fi2-ai-sanat",
+     "lesson": "2:plural-nouns",
+     "reason": "More than one of a thing: the forms of nouns go on in September."
+    },
+    {
+     "unit": "fi2-ai-tieto",
+     "lesson": "2:research-questions-and-sources",
+     "reason": "Where to look for an answer: the library lessons of August build on it."
+    }
+   ]
+  },
+  "year-3-literacy-middle": {
+   "place": [
+    {
+     "unit": "fi3-ai-kirjat",
+     "lessons": [
+      "3:story-evidence",
+      "3:characters-actions"
+     ],
+     "reason": "The answer stands in the text or has to be worked out: all reading of the year rests on it."
+    },
+    {
+     "unit": "fi3-ai-strategiat",
+     "lessons": [
+      "3:main-idea-key-details",
+      "3:context-clues"
+     ],
+     "reason": "The main point of a paragraph."
+    },
+    {
+     "unit": "fi3-ai-substantiivi",
+     "lessons": [
+      "3:what-the-ending-tells",
+      "3:common-and-proper-nouns"
+     ],
+     "reason": "What the ending of a noun tells: missä, mistä, mihin."
+    },
+    {
+     "unit": "fi3-ai-sadut",
+     "lessons": [
+      "3:chapters-scenes-stanzas",
+      "3:tales-from-around-the-world"
+     ],
+     "reason": "A story, a poem or a play: the texts of the autumn side by side."
+    },
+    {
+     "unit": "fi3-ai-verbi",
+     "lessons": [
+      "3:past-tense-verbs",
+      "1:negative-sentences"
+     ],
+     "reason": "Now and yesterday: the new form of the autumn."
+    },
+    {
+     "unit": "fi3-ai-sanaluokat",
+     "lessons": [
+      "2:word-classes#lajittele-sanat-sanaluokkiin",
+      "2:pronouns"
+     ],
+     "reason": "Three word classes without any picture."
+    },
+    {
+     "unit": "fi3-ai-tarina",
+     "lessons": [
+      "3:paragraphs",
+      "3:story-endings"
+     ],
+     "reason": "Where a new paragraph begins."
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lessons": [
+      "3:spell-common-words",
+      "3:ia-or-ija"
+     ],
+     "reason": "The words that are written wrong most often."
+    }
+   ]
+  },
+  "year-3-literacy-end": {
+   "place": [
+    {
+     "unit": "fi3-ai-kirjat",
+     "lessons": [
+      "3:central-message",
+      "3:characters-actions"
+     ],
+     "reason": "The theme of a story: the hardest question of the reading unit."
+    },
+    {
+     "unit": "fi3-ai-strategiat",
+     "lessons": [
+      "3:context-clues",
+      "3:opinion-and-reasons"
+     ],
+     "reason": "A child who can work out a word reads on alone."
+    },
+    {
+     "unit": "fi3-ai-substantiivi",
+     "lessons": [
+      "3:comparing-adjectives-adverbs",
+      "2:word-classes"
+     ],
+     "reason": "Comparing with adjectives."
+    },
+    {
+     "unit": "fi3-ai-sadut",
+     "lessons": [
+      "3:tales-from-around-the-world",
+      "3:folk-tale-features"
+     ],
+     "reason": "What two tales have in common."
+    },
+    {
+     "unit": "fi3-ai-verbi",
+     "lessons": [
+      "2:verb-forms#persoonamuodot-mina-luen-sina-luet-han",
+      "1:negative-sentences"
+     ],
+     "reason": "The verb follows the person: needed in every sentence the child writes."
+    },
+    {
+     "unit": "fi3-ai-sanaluokat",
+     "lessons": [
+      "3:numerals",
+      "2:pronouns"
+     ],
+     "reason": "Numerals as words: kolme and kolmas."
+    },
+    {
+     "unit": "fi3-ai-tarina",
+     "lessons": [
+      "3:story-endings",
+      "3:time-words-in-stories"
+     ],
+     "reason": "An ending that solves the problem."
+    },
+    {
+     "unit": "fi3-ai-oikeinkirjoitus",
+     "lessons": [
+      "3:ia-or-ija",
+      "3:hyphen-in-compounds"
+     ],
+     "reason": "With j or without: a mistake that is seen for years."
+    },
+    {
+     "unit": "fi3-ai-valimerkit",
+     "lessons": [
+      "3:dialogue-and-description",
+      "3:comma-before-men"
+     ],
+     "reason": "The marks around what somebody says are new in 3. luokka."
+    },
+    {
+     "unit": "fi3-ai-puhe",
+     "lessons": [
+      "3:opinion-and-reason-in-talk",
+      "3:ask-and-summarize"
+     ],
+     "reason": "A reason or only something about the subject."
+    },
+    {
+     "unit": "fi3-ai-kielet",
+     "lessons": [
+      "3:spoken-and-written",
+      "3:dialect-colloquial-standard"
+     ],
+     "reason": "Spoken language written in standard Finnish."
+    },
+    {
+     "unit": "fi3-ai-kalevala",
+     "lessons": [
+      "3:literal-nonliteral",
+      "3:wordplay"
+     ],
+     "reason": "Meaning beyond the words themselves."
+    },
+    {
+     "unit": "fi3-ai-runo-naytelma",
+     "lessons": [
+      "3:comics-and-picture-books",
+      "3:perform-a-play"
+     ],
+     "reason": "How a comic tells its story."
+    },
+    {
+     "unit": "fi3-ai-tieto",
+     "lessons": [
+      "3:text-features-search-tools",
+      "3:search-words"
+     ],
+     "reason": "Using the list of contents and the index."
+    },
+    {
+     "unit": "fi3-ai-sanat",
+     "lessons": [
+      "3:dictionary-glossary",
+      "3:abc-order-third-letter"
+     ],
+     "reason": "Finding the right word and meaning in a dictionary."
+    },
+    {
+     "unit": "fi3-ai-teksteja",
+     "lessons": [
+      "3:write-instructions",
+      "3:write-a-letter-or-invitation"
+     ],
+     "reason": "A step of a direction that can be followed."
+    },
+    {
+     "unit": "fi3-ai-verkko",
+     "lessons": [
+      "3:check-a-claim"
+     ],
+     "reason": "True, not true, or not told: reading on the net."
     }
    ]
   }

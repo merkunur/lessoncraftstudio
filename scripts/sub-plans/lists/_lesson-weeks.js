@@ -29,11 +29,12 @@ const POOLS = require('./' + loc + '-weeks-pools.js');
 
 function parsePool(grade, subject) {
   const out = [];
-  for (const [kind, text] of Object.entries(POOLS[grade][subject])) {
+  for (const [kind, text0] of Object.entries(POOLS[grade][subject])) {
+    const last = cfg.lastResort ? cfg.lastResort(grade, subject, kind) : '', text = text0 + (last ? '; ' + last : '');   // (fi-units-math-k) sheets marked last come only when nothing else is left
     for (const raw of text.split(';').map((x) => x.trim()).filter(Boolean)) {
       const [point, type, ...rest] = raw.split(/\s+/);
       const e = { kind, point, type, order: out.length };
-      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (r.startsWith('pg:')) e.pin = r.slice(3); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
+      for (const r of rest) { if (r === 'once') e.once = true; else if (/^to\d+$/.test(r)) e.to = Number(r.slice(2)); else if (/^from\d+$/.test(r)) e.from = Number(r.slice(4)); else if (r === 'last') e.last = true; else if (r.startsWith('pg:')) e.pin = r.slice(3); else throw new Error(grade + ' ' + subject + ' ' + raw + ': unknown "' + r + '"'); }
       out.push(e);
     }
   }
@@ -65,10 +66,12 @@ const { lessonsUpTo, lessonsOf } = require('../assemble.js');
 const free = (used) => (y) => !((FRESH.own || []).includes(loc + ' ' + SCOPE) && lessonsOf(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !((FRESH.never || []).includes(loc + ' ' + SCOPE) && lessonsUpTo(loc, unitsFile.units, SCOPE.split(' ')[0]).has(y.slug)) && !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 // (fr-units-2, 2026-12-22) the planner hands out the copy assemble.js will: no copy of a lesson, where fresh-copies.json says so
 const FRESH = readJson(path.join(__dirname, '..', 'fresh-copies.json')), ALL_LESSON_COPIES = require('../assemble.js').lessonPages(unitsFile.units);
+// (fi-units-lit-k) fi: a sheet of a lesson of esiopetus is another class's sheet for 1. to 3. luokka (assemble.js schoolCopies)
+const SCHOOL_COPIES = loc === 'fi' ? require('../assemble.js').lessonPages(unitsFile.units.filter((u) => !/^[PK]$/.test(u.grade))) : null, lessonCopiesHere = () => (SCHOOL_COPIES && !/^[PK]/.test(SCOPE) ? SCHOOL_COPIES : ALL_LESSON_COPIES);
 const ACROSS = (FRESH.acrossYears || []).includes(loc) ? new Map() : null;
 const freshHere = () => FRESH.locales.includes(loc) || (FRESH.years || []).includes(loc + ' ' + SCOPE);
 // (nl-math-checks review, 2026-12-22) cfg.preferFresh: points off for a type whose next page a lesson of this language hands out already (or another school year does), so another type of the same time of year comes first
-const hasOwnPage = (used, type, pin, g) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some((y) => free(used)(y) && !ALL_LESSON_COPIES.has(y.slug) && !(ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g)); };
+const hasOwnPage = (used, type, pin, g) => { const pg = pages.get(type); return !!pg && pg.core.filter(pinned(pin)).some((y) => free(used)(y) && !lessonCopiesHere().has(y.slug) && !(ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g)); };
 // (fr-units-1, 2026-12-22) pin: the block hands out only pages whose address ends like this (pool: pg:-chou$ = the page of one sound)
 const pinned = (pin) => { const re = pin ? new RegExp(pin) : null; return (y) => !re || re.test(y.slug); };
 // (fr-units-k, 2026-12-22) cfg.oral(grade, subject, week or time of year, key): what the class does together in a moment without a
@@ -77,15 +80,15 @@ const NOT_EXIT = (list, ok, x) => require('../assemble.js').notExit(loc, unitsFi
 function takePages(used, type, level, pin, spare) {
   const pg = pages.get(type);
   const g0 = SCOPE.split(' ')[0], elsewhere = (y) => ACROSS && ACROSS.has(y.slug) && ACROSS.get(y.slug) !== g0;   // (fresh-copies.json acrossYears, as assemble.js)
-  const LESSON_COPIES = (FRESH.never || []).includes(loc + ' ' + SCOPE) ? lessonsUpTo(loc, unitsFile.units, g0) : ALL_LESSON_COPIES;
+  const LESSON_COPIES = (FRESH.never || []).includes(loc + ' ' + SCOPE) ? lessonsUpTo(loc, unitsFile.units, g0) : lessonCopiesHere();
   const pick = (r) => { const all = pg[r].filter(pinned(pin)); let x = (freshHere() && ACROSS && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug) && !elsewhere(y))) || (freshHere() && all.find((y) => free(used)(y) && !LESSON_COPIES.has(y.slug))) || (ACROSS && all.find((y) => free(used)(y) && !elsewhere(y))) || all.find(free(used)); x = NOT_EXIT(all, free(used), x); if (x) { used.add(x.slug); if (ACROSS && !ACROSS.has(x.slug)) ACROSS.set(x.slug, g0); } return x ? x.slug : null; };
   const up = level === 'hard';
-  const core = pick(up ? 'hard' : 'core');
+  const core = pick(up ? 'hard' : level === 'soft' ? 'easy' : 'core');
   if (!core) return null;
   if (spare) return { core, hard: null, easy: null };
   return { core, hard: up ? null : pick('hard'), easy: pick(up ? 'core' : 'easy') };
 }
-const hasPage = (used, type, pin) => { const pg = pages.get(type), ok = free(used); if (!pg) return false; const all = pg.core.filter(pinned(pin)); return !!NOT_EXIT(all, ok, (freshHere() && all.find((y) => ok(y) && !ALL_LESSON_COPIES.has(y.slug))) || all.find(ok)); };
+const hasPage = (used, type, pin) => { const pg = pages.get(type), ok = free(used); if (!pg) return false; const all = pg.core.filter(pinned(pin)); return !!NOT_EXIT(all, ok, (freshHere() && all.find((y) => ok(y) && !lessonCopiesHere().has(y.slug))) || all.find(ok)); };
 
 const out = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
@@ -161,7 +164,7 @@ for (const [what, grade, subject] of ORDER) {
         const taughtIn = (weeksOf.get(e.point) || {}).grade || points.get(e.point).grade;
         const fresh = w - f <= 3 && taughtIn === grade && f > 1;
         // a type that already has its script comes before a new one: fewer scripts, each read from its pages
-        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0) - (perSubject(cfg.preferFresh) && !hasOwnPage(used, e.type, e.pin, grade) ? perSubject(cfg.preferFresh) : 0);
+        const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 - (e.last ? 1e6 : 0) + (keep && keep === e.type ? 10000 : 0) - (perSubject(cfg.preferFresh) && !hasOwnPage(used, e.type, e.pin, grade) ? perSubject(cfg.preferFresh) : 0);
         if (!best || score > best.score) best = { e, score, fresh };
       }
       if (!best) {
@@ -175,13 +178,14 @@ for (const [what, grade, subject] of ORDER) {
       if (shop && !reserve) problems.push(grade + ' ' + subject + ' week ' + w + ': no spare sheet is left for the workshop « ' + shop.title + ' »');
       if (main && best.fresh) R.fresh++;
       const together = shop ? shop.title : cfg.oral ? cfg.oral(grade, subject, w, e.kind) : null, pause = cfg.pause ? cfg.pause(grade, subject, w, e.kind) : null;   // cfg.pause: a movement break after this sheet (groep 2)
-      const pg = takePages(used, e.type, null, e.pin, !!together);
+      const soft = cfg.easyFor ? cfg.easyFor(grade, subject, w, e.type) : null;   // (fi-units-math-k) the easier copy is the sheet for everyone
+      const pg = takePages(used, e.type, soft ? 'soft' : null, soft || e.pin, !!together);
       today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
       kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
       typeUses.set(e.type, (typeUses.get(e.type) || 0) + 1);
       const printed = PAGE_TITLES[pg.core];
       // (nl-units-1, 2026-12-22) cfg.keyOf: the name a block carries on the page where the pool's kind would be wrong (a picture task under "reading")
-      blocks.push({ key: (cfg.keyOf && cfg.keyOf(subject, e)) || e.kind, minutes, point: e.point, type: e.type, ...(e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}), ...(shop ? { workshop: { kit: shop.kit, say: shop.say, first: shop.first, stuck: shop.stuck } } : {}), ...(pause ? { pause } : {}) });
+      blocks.push({ key: (cfg.keyOf && cfg.keyOf(subject, e)) || e.kind, minutes, point: e.point, type: e.type, ...(soft ? { level: 'easy', pin: soft } : e.pin ? { pin: e.pin } : {}), ...(printed ? { title: printed } : {}), ...(together ? { spare: true, together } : {}), ...(shop ? { workshop: { kit: shop.kit, say: shop.say, first: shop.first, stuck: shop.stuck } } : {}), ...(pause ? { pause } : {}) });
       plan.push({ grade, subject, id, week: w, key: e.kind, minutes, point: e.point, type: e.type, ...pg });
       R.points.add(e.point); R.types.add(e.type); TYPES_TAKEN.add(e.type); POINTS_TAKEN.add(e.point);
     }

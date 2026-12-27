@@ -398,14 +398,14 @@
     },
     {
      "id": "ESI.4.3.4.18",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.3",
      "rel": "teaches"
     }
    ],
-   "why": "Finding every picture like the target in a busy scene keeps attention on one thing; it prepares recognising shapes around us. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Suorakulmio ja ympyrä ympärillämme” (Suomen itsenäisyyspäivä)."
+   "why": "Finding every picture like the target in a busy scene keeps attention on one thing; it prepares recognising shapes around us. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Suorakulmio ja ympyrä ympärillämme” (Suomen itsenäisyyspäivä). .18: a hunt for circles and rectangles outdoors and in the building; each find is photographed, named and hung in its group."
   },
   "K:compare-size-extremes": {
    "rows": [
@@ -680,7 +680,7 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.1",
@@ -691,7 +691,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "A pattern laid with real cones, leaves and stones is a rule the child makes with its hands. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Käpy, lehti, käpy, lehti” (Syysmetsässä)."
+   "why": "A pattern laid with real cones, leaves and stones is a rule the child makes with its hands. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Käpy, lehti, käpy, lehti” (Syysmetsässä). .9: a row of cones, sticks and stones with a rule; a friend reads it, goes on and says the rule."
   },
   "P:flower-wreath-pattern": {
    "rows": [
@@ -735,10 +735,10 @@
     },
     {
      "id": "ESI.4.3.4.13",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Giving each one a partner compares two groups without counting; it comes before number words."
+   "why": "Giving each one a partner compares two groups without counting; it comes before number words. .13: one cup for each teddy, fetched in one go: was it enough, was there one over? The same at the lunch table."
   },
   "K:compare-groups": {
    "rows": [
@@ -1098,7 +1098,7 @@
    "rows": [
     {
      "id": "ESI.4.3.4.14",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.8",
@@ -1109,7 +1109,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Joining numbered dots supposes the number sequence and uses it. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Pisteestä pisteeseen: kana” (Eläimet kotona ja maatilalla)."
+   "why": "Joining numbered dots supposes the number sequence and uses it. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Pisteestä pisteeseen: kana” (Eläimet kotona ja maatilalla). .14: a rope goes from number to number on the floor, forwards and back, and the group says the row."
   },
   "K:before-after-back": {
    "rows": [
@@ -1265,10 +1265,10 @@
     },
     {
      "id": "ESI.4.3.4.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The child tells how it found the answer: a mathematical observation put into words. The child shows a solution with pictures and things."
+   "why": "The child tells how it found the answer: a mathematical observation put into words. The child shows a solution with pictures and things. .5: a real problem of the group (what to pack for the outing) is solved in small groups; one way is tried the same day."
   },
   "K:number-bonds-k": {
    "rows": [
@@ -1283,10 +1283,10 @@
    "rows": [
     {
      "id": "ESI.4.3.4.13",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Finding the partner that makes ten goes on from splitting small numbers; it belongs to the first school year."
+   "why": "Finding the partner that makes ten goes on from splitting small numbers; it belongs to the first school year. .13: ten skittles: how many fell, how many stand? The two parts change with every throw, the ten does not."
   },
   "K:fact-fluency-colour-code": {
    "rows": [
@@ -1314,10 +1314,10 @@
    "rows": [
     {
      "id": "ESI.4.3.4.12",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Seeing 13 as ten and three more goes on from joining amounts to number symbols."
+   "why": "Seeing 13 as ten and three more goes on from joining amounts to number symbols. .12: a shop of sticks: eighteen is one bundle of ten and eight; the number is said, shown and read."
   },
   "K:zero": {
    "rows": [
@@ -1375,7 +1375,7 @@
    "rows": [
     {
      "id": "ESI.4.3.4.11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.4.16",
@@ -1386,7 +1386,7 @@
      "rel": "prepares"
     }
    ],
-   "why": "Finding two equal halves prepares; neither plan names halves before school. Comparing a whole and its half; no goal of the preschool criteria names halving."
+   "why": "Finding two equal halves prepares; neither plan names halves before school. Comparing a whole and its half; no goal of the preschool criteria names halving. .11: the child folds, cuts and tries whether the two parts cover each other, and so finds out what a fair half is."
   },
   "K:recipe-for-two": {
    "rows": [
@@ -1401,14 +1401,14 @@
    "rows": [
     {
      "id": "ESI.4.3.4.11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "ESI.4.3.4.12",
      "rel": "prepares"
     }
    ],
-   "why": "Paying a price of whole euros uses number symbols in an everyday problem."
+   "why": "Paying a price of whole euros uses number symbols in an everyday problem. .11: in the shop game the child finds two ways to pay the price exactly."
   },
   "K:shape-naming": {
    "rows": [
@@ -1631,14 +1631,14 @@
     },
     {
      "id": "ESI.4.3.4.15",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.1.6",
      "rel": "teaches"
     }
    ],
-   "why": "Knowing a thing by its shadow or by a part trains seeing form. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Kenen varjo seinällä?” (Satuja ja sadutusta). In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Ötökän varjo” (Ötökät ja perhoset)."
+   "why": "Knowing a thing by its shadow or by a part trains seeing form. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Kenen varjo seinällä?” (Satuja ja sadutusta). In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Ötökän varjo” (Ötökät ja perhoset). .15: things and their shadows on a sheet: turned, the same thing gives another outline."
   },
   "K:birds-eye-view": {
    "rows": [
@@ -1765,7 +1765,7 @@
     },
     {
      "id": "ESI.4.3.4.17",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.11",
@@ -1780,7 +1780,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children build with real blocks after a picture and tell what lies on top and below. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Rakenna kuvan mukaan” (Rakennetaan!). In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Talo palikoista” (Kalevala ja vanhat leikit)."
+   "why": "Children build with real blocks after a picture and tell what lies on top and below. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Rakenna kuvan mukaan” (Rakennetaan!). In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Talo palikoista” (Kalevala ja vanhat leikit). .17: pairs build a house of five bricks, another pair looks for ten seconds and builds the same; a real house is looked at for what carries what."
   },
   "K:build-towers-bridges": {
    "rows": [
@@ -1843,14 +1843,14 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.3",
      "rel": "teaches"
     }
    ],
-   "why": "Comparing two pictures detail by detail needs attention that lasts. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Juhlalahjat: mikä muuttui?” (Joulu ja perheiden juhlat)."
+   "why": "Comparing two pictures detail by detail needs attention that lasts. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Juhlalahjat: mikä muuttui?” (Joulu ja perheiden juhlat). .9: two nearly equal pictures are compared window by window; first the grown-up changes three things about their own look."
   },
   "K:same-different-visual": {
    "rows": [
@@ -1860,7 +1860,7 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.2.7.1.6",
@@ -1871,7 +1871,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Finding the twins and the one that differs is careful comparing. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Mikä on erikokoinen?” (Pääsiäinen ja kevään odotus)."
+   "why": "Finding the twins and the one that differs is careful comparing. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Mikä on erikokoinen?” (Pääsiäinen ja kevään odotus). .9: positions of the body and pairs of pictures are compared one point at a time, and the child tells what gave the pair away."
   },
   "P:boot-pairs": {
    "rows": [
@@ -2011,14 +2011,14 @@
     },
     {
      "id": "ESI.4.3.4.12",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.2",
      "rel": "teaches"
     }
    ],
-   "why": "Counting the children who are here is counting in a daily moment of the group. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Montako meitä on tänään?” (Tervetuloa päiväkotiin)."
+   "why": "Counting the children who are here is counting in a daily moment of the group. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Montako meitä on tänään?” (Tervetuloa päiväkotiin). .12: every morning of the week the group counts itself, one stone for each child who came, and takes the number to the kitchen."
   },
   "P:tree-coming-down": {
    "rows": [
@@ -3974,10 +3974,10 @@
     },
     {
      "id": "ESI.4.3.1.13",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "A film of four frames, planned and filmed with a tablet in the group, is media made in a playful way. A film is planned in pictures; the filming is left to the group."
+   "why": "A film of four frames, planned and filmed with a tablet in the group, is media made in a playful way. A film is planned in pictures; the filming is left to the group. ESI 4.3.1.13: the group plans a film in pictures, moves the toy, photographs it picture by picture and shows the finished film: a media performance made by the children."
   },
   "K:sound-story": {
    "rows": [
@@ -4926,9 +4926,13 @@
     {
      "id": "VASU.4.5.4.19",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.4.26",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling what animals eat is getting to know animals. What animals eat: concepts of nature. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Mitä kukin syö?” (Linnut ruokinnalla)."
+   "why": "Telling what animals eat is getting to know animals. What animals eat: concepts of nature. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Mitä kukin syö?” (Linnut ruokinnalla). ESI 4.3.4.26: the group chooses an animal and looks up in a book or with the adult on a device what it eats."
   },
   "K:animal-home": {
    "rows": [
@@ -5771,7 +5775,7 @@
     },
     {
      "id": "ESI.4.3.4.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "VASU.4.5.4.22",
@@ -5782,7 +5786,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "Children guess where snow melts fastest, look after a while and find the reason. A guess, a trial and a conclusion on where snow melts fastest. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Missä jää sulaa nopeimmin?” (Talvi ja lumi)."
+   "why": "Children guess where snow melts fastest, look after a while and find the reason. A guess, a trial and a conclusion on where snow melts fastest. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Missä jää sulaa nopeimmin?” (Talvi ja lumi). ESI 4.3.4.3: the children's own questions about ice are written up, one is chosen, tried and explained together."
   },
   "K:flashlight-shadows": {
    "rows": [
@@ -6271,9 +6275,17 @@
     {
      "id": "VASU.4.5.2.16",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.8",
+     "rel": "prepares"
     }
    ],
-   "why": "Mending a thing and making something new from something old is repair and reuse, named in the plan. Solutions to a problem of daily life: how a broken thing is mended. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Korjataan, ei heitetä pois” (Luontoa hoitamassa)."
+   "why": "Mending a thing and making something new from something old is repair and reuse, named in the plan. Solutions to a problem of daily life: how a broken thing is mended. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Korjataan, ei heitetä pois” (Luontoa hoitamassa). ESI 4.3.1.7: the children sew, glue and tighten a screw with real tools beside an adult."
   },
   "K:right-of-public-access": {
    "rows": [
@@ -6425,9 +6437,21 @@
     {
      "id": "VASU.4.5.2.15",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.1.9",
+     "rel": "teaches"
     }
    ],
-   "why": "Children build a drum or a shaker from household things and hear what it can do. The child tries out and invents an instrument of its own. The child invents a solution of its own: an instrument that makes the sound it wants. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Oma soitin” (Musiikki ja teatteri)."
+   "why": "Children build a drum or a shaker from household things and hear what it can do. The child tries out and invents an instrument of its own. The child invents a solution of its own: an instrument that makes the sound it wants. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Oma soitin” (Musiikki ja teatteri). ESI 4.3.1: each child draws a plan, builds its instrument with a friend, tells where the idea came from and how it was made; the group invents and plays a piece of its own."
   },
   "K:digital-tools-safely": {
    "rows": [
@@ -6462,9 +6486,17 @@
     {
      "id": "VASU.2.7.5.2",
      "rel": "teaches"
+    },
+    {
+     "id": "ESI.4.3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "ESI.2.5.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Children name digital tools, what they help us do and how one uses a tablet with an adult. Devices are met and used in a safe way. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Tabletti yhdessä ja hetken” (Viestejä ystävälle)."
+   "why": "Children name digital tools, what they help us do and how one uses a tablet with an adult. Devices are met and used in a safe way. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Tabletti yhdessä ja hetken” (Viestejä ystävälle). VASU 2.7.5: the group walks from room to room and says where a device is and what it is for. ESI 4.3.3.5 and 2.5.5.2: pairs take three pictures, put them in order and tell the story to the others."
   },
   "K:what-to-share-online": {
    "rows": [
@@ -6907,10 +6939,10 @@
     },
     {
      "id": "ESI.4.3.5.17",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Children practise the words that make a new friend. The child is encouraged to meet others; how to say hello and ask to join."
+   "why": "Children practise the words that make a new friend. The child is encouraged to meet others; how to say hello and ask to join. ESI 4.3.5.17: closing talk about how it feels to have a friend and to be alone, and who cheers you up."
   },
   "K:staying-friends": {
    "rows": [
@@ -9116,7 +9148,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "A library, museum, market or workplace near the child is visited (2.5.2.5); how one behaves there is practised (2.5.2.3); interest in the near community (4.3.3.1)."
+   "why": "A library, museum, market or workplace near the child is visited (2.5.2.5); how one behaves there is practised (2.5.2.3); interest in the near community (4.3.3.1). ESI 2.5.2.5: on the way the group looks for one thing of another culture or language (a street sign in two languages, a book, a menu), names it and talks about it."
   },
   "K:news-of-the-week": {
    "rows": [
@@ -9145,7 +9177,7 @@
      "rel": "teaches"
     }
    ],
-   "why": "What has happened near the children is talked about (4.3.3.4, VASU 4.5.3.11) and each makes one piece of news. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Viikon uutinen” (Viestejä ystävälle)."
+   "why": "What has happened near the children is talked about (4.3.3.4, VASU 4.5.3.11) and each makes one piece of news. In the theme year of varhaiskasvatus (3 to 5 years) the group works on these lines of Vasu 2022 in play, outdoors and in talk, then with the sheet: ”Viikon uutinen” (Viestejä ystävälle). ESI 4.3.3.4: the group chooses one true piece of news from the near community, looks at the place and tells what happened, where and who took part. ESI 4.3.3.5: it reads its news in a television made of a cardboard box."
   },
   "K:true-tale-or-ad": {
    "rows": [

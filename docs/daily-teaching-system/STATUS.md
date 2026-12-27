@@ -127,20 +127,20 @@ Prepared work in lcs-stage-d/stage-f: none
 
 ## Finnish (fi)
 
-**Not complete. Open: Breadth like English · Curriculum lines · Unit checks · Checklist / curriculum pages · Year coverage**
+**Complete.**
 
 | Content type | Measured | |
 |---|---|---|
 | Readers (Part 8): 300 books | 300 of 300 books online, hubs live | ✅ |
-| Units (live, by subject) | math 40, thinking 3, literacy 32, science 38, social 19, theme 40 | ✅ |
-| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 172 of 203 units, 1145 of 1327 lessons; short (lessons, band subject): K literacy 0/96, K math 0/64, K world 0/100, K thinking 0/6 | ❌ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 341 of 385 objectives taught or ruled out in 7 frameworks | ❌ |
-| Unit checks (live units with a check; preschool themes: observation checklist) | 111 of 132 | ❌ |
-| Checks of the year | math 9, literacy 6, science 6, social 6 | ✅ |
+| Units (live, by subject) | math 52, thinking 4, literacy 66, science 47, social 27, theme 40 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 236 of 203 units, 1595 of 1327 lessons | ✅ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 385 of 385 objectives taught or ruled out in 7 frameworks | ✅ |
+| Unit checks (live units with a check; preschool themes: observation checklist) | 196 of 196 | ✅ |
+| Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 8 | ✅ |
-| Sub plans (Vertretung etc.) | math 123, literacy 82, science 123, social 123 | ✅ |
-| Checklist / curriculum pages | 5 live; owed by the taught subjects: fi/ops2014-aidinkieli | ❌ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fi.md) | ❌ |
+| Sub plans (Vertretung etc.) | math 164, literacy 164, science 164, social 164 | ✅ |
+| Checklist / curriculum pages | 7 live; owed by the taught subjects: none | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -256,7 +256,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Part 9 legal (read only for Part 9):** `DECISION-2026-11-14.md`, `FACTS.md`, `parent-note.en.md`, `privacy-policy-section.en.md`, `school-data-processing-agreement.en.md`
 
-**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
+**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.fi.md`, `COVERAGE.fr.md`, `COVERAGE.nl.md`, `COVERAGE.no.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.kita-themen.md`, `ADAPT-BRIEF.de.literacy-vorschule.md`, `ADAPT-BRIEF.de.sachunterricht.md`, `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 

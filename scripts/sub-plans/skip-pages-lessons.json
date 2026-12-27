@@ -65162,6 +65162,224 @@
     "slug": "luonnontieteen-yhdistaminen-g3719",
     "why": "the copy the class gets in a lesson"
    }
+  ],
+  "K math": [
+   {
+    "slug": "labyrinttitehtavat-k405-14",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "tasokuviot-k371-3",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "hahmottaminen-helppo-kukat-k039",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "lukutaulu-k021-3",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "mittaaminen-ajoneuvot-k038-2",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "lukutaulu-tyokalut-mv-k023-2",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "tasokuviot-k371",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "sijaintisanat-ajoneuvot-k067",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "lukutaulu-merielama-k020-3",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "laske-kuvat-ranta-mv-k445-3",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "lukutaulu-helppo-kukat-k019",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "kuvaparit-ajoneuvot-k057",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "jarjestysluvut-ruokakaupassa-k320-52",
+    "why": "the copy the group gets in a lesson"
+   },
+   {
+    "slug": "laske-kuvat-vaikea-kesa-k445-3",
+    "why": "summer pictures in January"
+   },
+   {
+    "slug": "hahmottaminen-vaikea-kevat-k044",
+    "why": "spring pictures in August"
+   },
+   {
+    "slug": "kuvaparit-helppo-ranta-k057-3",
+    "why": "the beach in autumn"
+   },
+   {
+    "slug": "lukutaulu-helppo-ranta-k023-3",
+    "why": "the beach in February"
+   },
+   {
+    "slug": "laske-kuvat-ajoneuvot-k031",
+    "why": "a taxi of another country"
+   },
+   {
+    "slug": "labyrinttitehtavat-k413-11",
+    "why": "an ambulance of another country"
+   },
+   {
+    "slug": "etsi-viisi-virhetta-k399-14",
+    "why": "an ambulance of another country"
+   },
+   {
+    "slug": "labyrinttitehtavat-k408-3",
+    "why": "snow and a snowman in October"
+   },
+   {
+    "slug": "labyrinttitehtavat-k406-8",
+    "why": "an Easter egg in January"
+   },
+   {
+    "slug": "labyrinttitehtavat-k413-12",
+    "why": "the harvest in spring"
+   },
+   {
+    "slug": "hahmottaminen-vaikea-talvi-k044-3",
+    "why": "snow in October"
+   }
+  ],
+  "K literacy": [
+   {
+    "slug": "etsi-viisi-virhetta-k399-14",
+    "why": "a foreign ambulance"
+   },
+   {
+    "slug": "labyrinttitehtavat-k413-11",
+    "why": "a foreign ambulance"
+   },
+   {
+    "slug": "etsi-viisi-virhetta-k399-12",
+    "why": "Father Christmas, wrong season"
+   },
+   {
+    "slug": "etsi-viisi-virhetta-k397-15",
+    "why": "a snowman and a Christmas tree, wrong season"
+   },
+   {
+    "slug": "looginen-paattely-postitoimisto-k068-6",
+    "why": "a foreign post van"
+   },
+   {
+    "slug": "labyrinttitehtavat-k405-18",
+    "why": "a foreign letter box"
+   },
+   {
+    "slug": "kielellinen-tietoisuus-k232-3",
+    "why": "an Easter egg, wrong season"
+   },
+   {
+    "slug": "piirra-vaihe-vaiheelta-k396-19",
+    "why": "the pelican of two weeks before"
+   }
+  ],
+  "K science": [
+   {
+    "slug": "luonnontieteen-lajittelu-vaikea-k208-7",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "hygienia-ja-terveelliset-tavat-helppo-k380-5",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "luonnontieteen-yhdistaminen-vaikea-k213-7",
+    "why": "the copy the class gets in a lesson"
+   }
+  ],
+  "K social": [
+   {
+    "slug": "luonnontieteen-lajittelu-vaikea-k208-7",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "hygienia-ja-terveelliset-tavat-helppo-k380-5",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "luonnontieteen-yhdistaminen-vaikea-k213-7",
+    "why": "the copy the class gets in a lesson"
+   }
+  ],
+  "3 literacy": [
+   {
+    "slug": "kaunokirjoitus-helppo-g3459-7",
+    "why": "snow: the pack stands in May"
+   },
+   {
+    "slug": "kaunokirjoitus-vaikea-g3459-12",
+    "why": "snow: the pack stands in May"
+   },
+   {
+    "slug": "kuvasarjat-g3706-2",
+    "why": "a snow lantern: the pack stands in May"
+   },
+   {
+    "slug": "kuvasta-kirjoittaminen-g3703-2",
+    "why": "a snowman: the pack stands in May"
+   },
+   {
+    "slug": "iso-alkukirjain-ja-valimerkit-helppo-g3156-8",
+    "why": "skating: the pack stands in May"
+   },
+   {
+    "slug": "kantasana-ja-johdokset-vaikea-g3984-15",
+    "why": "Christmas and spring in one page"
+   },
+   {
+    "slug": "luetun-ymmartaminen-g3738-3",
+    "why": "ski race: kept for the winter lessons"
+   },
+   {
+    "slug": "kaunokirjoitus-vaikea-g3459-13",
+    "why": "snow: the pack stands in May"
+   },
+   {
+    "slug": "kuvasarjat-g3706-3",
+    "why": "a snow angel: the pack stands in May"
+   },
+   {
+    "slug": "sanaluokat-merielama-g2285-3",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "verbin-persoonamuodot-g2317-2",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "mika-ei-kuulu-g3442",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "verbin-persoonamuodot-g3654",
+    "why": "the copy the class gets in a lesson"
+   },
+   {
+    "slug": "luetun-ymmartaminen-g3672",
+    "why": "the copy the class gets in a lesson"
+   }
   ]
  }
 }

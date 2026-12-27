@@ -84,6 +84,91 @@
     "venus"
    ]
   },
+  "aakkosjarjestys-g3269-3": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "kirjaa",
+    "kirjan",
+    "lemmikit",
+    "paperin",
+    "polkupyörä",
+    "pöllö",
+    "sämpylöitä"
+   ]
+  },
+  "aakkosjarjestys-g3269-4": {
+   "pictures": [],
+   "words": [
+    "jalkapallon",
+    "kirja",
+    "kirjaa",
+    "kirjan",
+    "kuusta",
+    "lemmikit",
+    "paperin",
+    "saari"
+   ]
+  },
+  "aakkosjarjestys-g3269-5": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "kirjaa",
+    "kirjan",
+    "kitaraa",
+    "lemmikit",
+    "paperin"
+   ]
+  },
+  "aakkosjarjestys-g3772-3": {
+   "pictures": [],
+   "words": [
+    "kengät",
+    "kenkä",
+    "kettu",
+    "metsässä",
+    "mökin",
+    "mökkejä",
+    "mökki",
+    "portin",
+    "rannalla",
+    "silmä",
+    "silmät",
+    "verkossa"
+   ]
+  },
+  "aakkosjarjestys-g3972-2": {
+   "pictures": [],
+   "words": [
+    "hame",
+    "hanhi",
+    "harava",
+    "hattu",
+    "sieni",
+    "siili",
+    "silta",
+    "sipuli",
+    "tiikeri",
+    "tikka"
+   ]
+  },
+  "aakkosjarjestys-g3972-3": {
+   "pictures": [],
+   "words": [
+    "kukka",
+    "kulho",
+    "kuppi",
+    "kurki",
+    "pyjama",
+    "pyyhe",
+    "ranta",
+    "sieni",
+    "siili",
+    "silta",
+    "sipuli"
+   ]
+  },
   "aakkosjarjestys-hedelmat-g1263-5": {
    "pictures": [
     "apple",
@@ -96,6 +181,24 @@
     "omena",
     "sitruuna",
     "vesimeloni"
+   ]
+  },
+  "aakkosjarjestys-huonekalut-mv-g1264-2": {
+   "pictures": [
+    "bed",
+    "bowl",
+    "cabinet",
+    "couch",
+    "nightstand",
+    "stool"
+   ],
+   "words": [
+    "jakkara",
+    "kaappi",
+    "kulho",
+    "sohva",
+    "sänky",
+    "yöpöytä"
    ]
   },
   "aakkosjarjestys-keittio-mv-g1245-6": {
@@ -2363,6 +2466,98 @@
    ],
    "words": []
   },
+  "arvaa-sana-k928-3": {
+   "pictures": [
+    "backpack",
+    "beanie",
+    "clock",
+    "door",
+    "jacket",
+    "key",
+    "moon",
+    "rug",
+    "shovel",
+    "umbrella"
+   ],
+   "words": [
+    "kello",
+    "kori",
+    "kuu",
+    "lapio",
+    "matto",
+    "oven",
+    "ovi",
+    "pipo",
+    "reppu",
+    "sateenvarjo",
+    "takki",
+    "tyyny"
+   ]
+  },
+  "arvaa-sana-k928-4": {
+   "pictures": [
+    "beanie",
+    "bicycle",
+    "car",
+    "clock",
+    "hammer",
+    "key",
+    "moon",
+    "pencil",
+    "rake",
+    "shovel",
+    "umbrella"
+   ],
+   "words": [
+    "auto",
+    "harava",
+    "kello",
+    "kuu",
+    "kynä",
+    "lapio",
+    "naula",
+    "pipo",
+    "polkupyörä",
+    "sateenvarjo",
+    "vasara",
+    "vasaralla"
+   ]
+  },
+  "arvaa-sana-k928-5": {
+   "pictures": [
+    "beanie",
+    "chair",
+    "comb",
+    "flower",
+    "horse",
+    "mittens",
+    "rug",
+    "scissors",
+    "sock",
+    "table",
+    "toothbrush",
+    "vase"
+   ],
+   "words": [
+    "hammasharja",
+    "hevonen",
+    "jalkaa",
+    "kampa",
+    "kukka",
+    "kukkia",
+    "lapaset",
+    "maljakko",
+    "matto",
+    "peukalolla",
+    "pipo",
+    "pöytä",
+    "sade",
+    "sakset",
+    "sukka",
+    "tuoli",
+    "tyyny"
+   ]
+  },
   "associations-en-sciences-g1077-3": {
    "pictures": [],
    "words": [
@@ -3592,6 +3787,39 @@
     "aurinkoa",
     "aurinkoon",
     "kuu"
+   ]
+  },
+  "aurinkokunta-k097-4": {
+   "pictures": [],
+   "words": [
+    "appelsiini",
+    "auringon",
+    "aurinko",
+    "aurinkoon",
+    "kuu",
+    "kuun",
+    "maapallo",
+    "maapallon",
+    "taivaalla",
+    "taivaan",
+    "taivas",
+    "verholta"
+   ]
+  },
+  "aurinkokunta-k097-5": {
+   "pictures": [],
+   "words": [
+    "appelsiini",
+    "auringon",
+    "aurinko",
+    "aurinkoon",
+    "kuu",
+    "kuun",
+    "maapallo",
+    "maapallon",
+    "taivaalla",
+    "taivaan",
+    "taivas"
    ]
   },
   "avrunding-g2346-2": {
@@ -15172,6 +15400,19 @@
     "siili"
    ]
   },
+  "elainkortit-g2739-4": {
+   "pictures": [
+    "squirrel"
+   ],
+   "words": [
+    "kengät",
+    "korvissa",
+    "kuusen",
+    "orava",
+    "sieniä",
+    "siili"
+   ]
+  },
   "elainkortit-g3021-4": {
    "pictures": [],
    "words": [
@@ -15323,6 +15564,30 @@
     "sutta"
    ]
   },
+  "elainkortit-k945-3": {
+   "pictures": [],
+   "words": [
+    "kirjasta",
+    "oksia",
+    "peukalo"
+   ]
+  },
+  "elainkortit-k945-4": {
+   "pictures": [
+    "squirrel"
+   ],
+   "words": [
+    "kirjasta",
+    "kuusen",
+    "kävyistä",
+    "metsässä",
+    "orava",
+    "pesä",
+    "pesän",
+    "peukalo",
+    "sieniä"
+   ]
+  },
   "elainten-elinymparistot-g3598-3": {
    "pictures": [],
    "words": [
@@ -15465,6 +15730,62 @@
     "pesässä",
     "sammakko",
     "siilillä"
+   ]
+  },
+  "elainten-elinymparistot-k691-3": {
+   "pictures": [
+    "hedgehog",
+    "mouse",
+    "owl"
+   ],
+   "words": [
+    "hiiri",
+    "hirvi",
+    "kastemato",
+    "kukka",
+    "kädestä",
+    "lintujen",
+    "metsän",
+    "oksat",
+    "pöllö",
+    "siili"
+   ]
+  },
+  "elainten-elinymparistot-k691-4": {
+   "pictures": [
+    "mouse",
+    "owl"
+   ],
+   "words": [
+    "hiiri",
+    "hirvi",
+    "kädestä",
+    "käpy",
+    "lintujen",
+    "metsän",
+    "oksat",
+    "orava",
+    "pöllö",
+    "sammakko"
+   ]
+  },
+  "elainten-elinymparistot-k691-5": {
+   "pictures": [
+    "cow",
+    "grass",
+    "hedgehog"
+   ],
+   "words": [
+    "kastemato",
+    "kukka",
+    "kädestä",
+    "käpy",
+    "lehmä",
+    "lintujen",
+    "metsän",
+    "orava",
+    "ruoho",
+    "siili"
    ]
   },
   "en-eller-et-frukter-k306": {
@@ -15698,6 +16019,17 @@
     "frosch",
     "puppe",
     "schmetterling"
+   ]
+  },
+  "etsi-esineet-k955-3": {
+   "pictures": [],
+   "words": [
+    "bussi",
+    "bussissa",
+    "kalenterissa",
+    "kengät",
+    "kynä",
+    "pöydälle"
    ]
   },
   "etsi-viisi-virhetta-g1412": {
@@ -15971,6 +16303,101 @@
     "trukki"
    ]
   },
+  "etsi-viisi-virhetta-k105-3": {
+   "pictures": [
+    "subway"
+   ],
+   "words": [
+    "auto",
+    "hevonen",
+    "mökillä"
+   ]
+  },
+  "etsi-viisi-virhetta-k105-4": {
+   "pictures": [],
+   "words": [
+    "maito",
+    "mökillä",
+    "puhelin",
+    "vessa",
+    "älypuhelin"
+   ]
+  },
+  "etsi-viisi-virhetta-k105-5": {
+   "pictures": [
+    "subway"
+   ],
+   "words": [
+    "mökillä",
+    "vessa"
+   ]
+  },
+  "etsi-viisi-virhetta-k395": {
+   "pictures": [],
+   "words": [
+    "koira",
+    "puutarhassa"
+   ]
+  },
+  "etsi-viisi-virhetta-k395-5": {
+   "pictures": [],
+   "words": [
+    "joutsen"
+   ]
+  },
+  "etsi-viisi-virhetta-k395-6": {
+   "pictures": [],
+   "words": [
+    "saukko"
+   ]
+  },
+  "etsi-viisi-virhetta-k395-7": {
+   "pictures": [],
+   "words": [
+    "pelikaani",
+    "rannalla"
+   ]
+  },
+  "etsi-viisi-virhetta-k395-8": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k397-13": {
+   "pictures": [],
+   "words": [
+    "joen",
+    "karhu",
+    "rannalla"
+   ]
+  },
+  "etsi-viisi-virhetta-k397-14": {
+   "pictures": [],
+   "words": [
+    "järven",
+    "matkailuauto",
+    "rannalla"
+   ]
+  },
+  "etsi-viisi-virhetta-k397-16": {
+   "pictures": [],
+   "words": [
+    "hamsteri"
+   ]
+  },
+  "etsi-viisi-virhetta-k397-17": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k397-18": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k397-19": {
+   "pictures": [],
+   "words": [
+    "tiikeri"
+   ]
+  },
   "etsi-viisi-virhetta-k398": {
    "pictures": [],
    "words": []
@@ -15995,11 +16422,39 @@
    "pictures": [],
    "words": []
   },
+  "etsi-viisi-virhetta-k399-11": {
+   "pictures": [],
+   "words": []
+  },
   "etsi-viisi-virhetta-k399-12": {
    "pictures": [],
    "words": []
   },
+  "etsi-viisi-virhetta-k399-13": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k399-15": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k399-16": {
+   "pictures": [],
+   "words": []
+  },
   "etsi-viisi-virhetta-k399-9": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k400": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k400-5": {
+   "pictures": [],
+   "words": []
+  },
+  "etsi-viisi-virhetta-k400-6": {
    "pictures": [],
    "words": []
   },
@@ -21078,6 +21533,43 @@
    ],
    "words": []
   },
+  "geometria-k075-5": {
+   "pictures": [
+    "parallelogram",
+    "pentagon",
+    "rectangle"
+   ],
+   "words": []
+  },
+  "geometria-k075-6": {
+   "pictures": [
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "geometria-k076-2": {
+   "pictures": [
+    "pentagon",
+    "rectangle",
+    "triangle"
+   ],
+   "words": []
+  },
+  "geometria-k822-3": {
+   "pictures": [
+    "can",
+    "dice"
+   ],
+   "words": [
+    "juhlahattu",
+    "lautaselle",
+    "leimaa",
+    "paperi",
+    "paperilla",
+    "purkki"
+   ]
+  },
   "geometrie-fruchte-g2247": {
    "pictures": [
     "orange"
@@ -23603,6 +24095,20 @@
    ],
    "words": []
   },
+  "hahmottaminen-ajoneuvot-k061": {
+   "pictures": [
+    "bicycle",
+    "excavator",
+    "ferry",
+    "jet",
+    "rocket",
+    "sailboat",
+    "submarine",
+    "tractor",
+    "yacht"
+   ],
+   "words": []
+  },
   "hahmottaminen-avaruus-k069-4": {
    "pictures": [
     "asteroid",
@@ -23613,6 +24119,14 @@
     "rocket",
     "satellite",
     "saturn"
+   ],
+   "words": []
+  },
+  "hahmottaminen-elaimet-k044": {
+   "pictures": [
+    "hippopotamus",
+    "leopard",
+    "turtle"
    ],
    "words": []
   },
@@ -23652,6 +24166,21 @@
     "sänky"
    ]
   },
+  "hahmottaminen-hedelmat-k061": {
+   "pictures": [
+    "apricot",
+    "cranberry",
+    "lemon",
+    "nectarine",
+    "pear",
+    "persimmon",
+    "pineapple",
+    "pomegranate",
+    "raspberry",
+    "watermelon"
+   ],
+   "words": []
+  },
   "hahmottaminen-jalkiruoat-ja-makeiset-k069-5": {
    "pictures": [
     "brownie",
@@ -23663,6 +24192,73 @@
     "waffle"
    ],
    "words": []
+  },
+  "hahmottaminen-k080": {
+   "pictures": [
+    "cylinder",
+    "heart",
+    "pentagon",
+    "rectangle",
+    "trapezoid",
+    "triangle"
+   ],
+   "words": []
+  },
+  "hahmottaminen-k768-3": {
+   "pictures": [
+    "apple",
+    "beanie",
+    "boat",
+    "book",
+    "bucket",
+    "car",
+    "dinosaur",
+    "doll",
+    "robot",
+    "rocket",
+    "train"
+   ],
+   "words": [
+    "auto",
+    "paperi"
+   ]
+  },
+  "hahmottaminen-k768-4": {
+   "pictures": [
+    "apple",
+    "beanie",
+    "boat",
+    "book",
+    "bucket",
+    "car",
+    "dinosaur",
+    "doll",
+    "rocket",
+    "train"
+   ],
+   "words": [
+    "muki",
+    "paperi"
+   ]
+  },
+  "hahmottaminen-k768-5": {
+   "pictures": [
+    "apple",
+    "beanie",
+    "book",
+    "bucket",
+    "car",
+    "dinosaur",
+    "doll",
+    "robot",
+    "rocket",
+    "train"
+   ],
+   "words": [
+    "dinosaurus",
+    "nukke",
+    "paperi"
+   ]
   },
   "hahmottaminen-lelut-k043": {
    "pictures": [
@@ -23677,6 +24273,25 @@
    ],
    "words": []
   },
+  "hahmottaminen-lelut-k062": {
+   "pictures": [
+    "airplane",
+    "boat",
+    "bucket",
+    "chess",
+    "rocket",
+    "skateboard"
+   ],
+   "words": []
+  },
+  "hahmottaminen-merielama-k044-3": {
+   "pictures": [
+    "clownfish",
+    "scallop",
+    "shark"
+   ],
+   "words": []
+  },
   "hahmottaminen-muodot-k043": {
    "pictures": [
     "circle",
@@ -23686,6 +24301,15 @@
     "oval",
     "square",
     "triangle"
+   ],
+   "words": []
+  },
+  "hahmottaminen-muodot-k044": {
+   "pictures": [
+    "cylinder",
+    "moon",
+    "parallelogram",
+    "pentagon"
    ],
    "words": []
   },
@@ -23709,6 +24333,33 @@
     "harp",
     "piano",
     "violin"
+   ],
+   "words": []
+  },
+  "hahmottaminen-ruoka-mv-2-k039-4": {
+   "pictures": [
+    "cheese",
+    "croissant",
+    "donut",
+    "pizza",
+    "soup"
+   ],
+   "words": []
+  },
+  "hahmottaminen-tyokalut-k044-5": {
+   "pictures": [
+    "ladder",
+    "plunger",
+    "screwdriver"
+   ],
+   "words": []
+  },
+  "hahmottaminen-vaatteet-mv-k044-4": {
+   "pictures": [
+    "hat",
+    "shirt",
+    "shorts",
+    "smartwatch"
    ],
    "words": []
   },
@@ -23748,6 +24399,60 @@
    ],
    "words": [
     "balk"
+   ]
+  },
+  "han-vai-he-g2355-2": {
+   "pictures": [
+    "coach",
+    "doctor",
+    "gardener",
+    "judge",
+    "librarian",
+    "nurse",
+    "pharmacist",
+    "teacher"
+   ],
+   "words": [
+    "hampaat",
+    "kukkia",
+    "lumiukon",
+    "paperia"
+   ]
+  },
+  "han-vai-he-g2355-3": {
+   "pictures": [
+    "architect",
+    "baker",
+    "detective",
+    "doctor",
+    "janitor",
+    "judge",
+    "librarian",
+    "musician",
+    "photographer",
+    "singer"
+   ],
+   "words": [
+    "hampaat",
+    "metsässä",
+    "paperia"
+   ]
+  },
+  "han-vai-he-g2355-4": {
+   "pictures": [
+    "athlete",
+    "doctor",
+    "female-singer",
+    "florist",
+    "gardener",
+    "librarian",
+    "nurse",
+    "teacher",
+    "waitress"
+   ],
+   "words": [
+    "koiraa",
+    "lumiukon"
    ]
   },
   "hemmelig-kode-k857-3": {
@@ -29146,6 +29851,271 @@
     "perunaa"
    ]
   },
+  "hygienia-ja-terveelliset-tavat-k145-3": {
+   "pictures": [],
+   "words": [
+    "auringon",
+    "jalka",
+    "metsässä",
+    "metsään",
+    "sateenvarjo",
+    "sienen",
+    "sienet",
+    "sieni",
+    "sieniä",
+    "sientä",
+    "sormia",
+    "suuhun",
+    "sämpylä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k145-4": {
+   "pictures": [],
+   "words": [
+    "jalassa",
+    "jalka",
+    "metsässä",
+    "metsään",
+    "sienellä",
+    "sienen",
+    "sienet",
+    "sieni",
+    "sieniä",
+    "sientä",
+    "sormia",
+    "suuhun"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k145-5": {
+   "pictures": [],
+   "words": [
+    "auringon",
+    "jalka",
+    "metsässä",
+    "metsään",
+    "sateenvarjo",
+    "sienen",
+    "sienet",
+    "sieni",
+    "sieniä",
+    "sientä",
+    "sormia",
+    "suuhun",
+    "sämpylä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k146": {
+   "pictures": [
+    "backpack",
+    "shovel"
+   ],
+   "words": [
+    "köyden",
+    "köysi",
+    "köyttä",
+    "sormella",
+    "tyynyistä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k380-2": {
+   "pictures": [],
+   "words": []
+  },
+  "hygienia-ja-terveelliset-tavat-k380-3": {
+   "pictures": [],
+   "words": []
+  },
+  "hygienia-ja-terveelliset-tavat-k380-4": {
+   "pictures": [],
+   "words": []
+  },
+  "hygienia-ja-terveelliset-tavat-k803-4": {
+   "pictures": [],
+   "words": [
+    "auton",
+    "autossa",
+    "korvaa",
+    "kypärä",
+    "kypärää",
+    "leuan",
+    "otsan",
+    "pelastusliivejä",
+    "pelastusliivit",
+    "peukalo",
+    "peukalon",
+    "päähän",
+    "vyö",
+    "vyötä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k803-5": {
+   "pictures": [],
+   "words": [
+    "auton",
+    "autossa",
+    "korvaa",
+    "kypärä",
+    "kypärää",
+    "leuan",
+    "otsan",
+    "pelastusliivejä",
+    "pelastusliivit",
+    "peukalo",
+    "peukalon",
+    "päähän",
+    "päätä",
+    "vyö",
+    "vyötä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k804-3": {
+   "pictures": [],
+   "words": [
+    "aidan",
+    "autoista",
+    "auton",
+    "hiekkalaatikolla",
+    "kuljettaja",
+    "metsässä",
+    "peukalo",
+    "peukalon",
+    "portti"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k804-4": {
+   "pictures": [],
+   "words": [
+    "autoista",
+    "autoja",
+    "auton",
+    "kuljettaja",
+    "peukalo",
+    "peukalon"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k807-3": {
+   "pictures": [],
+   "words": [
+    "palikat"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k807-4": {
+   "pictures": [],
+   "words": []
+  },
+  "hygienia-ja-terveelliset-tavat-k807-5": {
+   "pictures": [
+    "dice"
+   ],
+   "words": []
+  },
+  "hygienia-ja-terveelliset-tavat-k901-3": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "käsiä",
+    "nenäliina",
+    "nenäliinaan",
+    "pisaroista",
+    "sormien",
+    "vessassa"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k901-4": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "käsiä",
+    "nenäliina",
+    "nenäliinaan",
+    "pisaroista",
+    "sormien",
+    "vessassa"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k901-5": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "käsiä",
+    "nenäliina",
+    "nenäliinaan",
+    "pisaroista",
+    "sormien",
+    "vessassa"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k968-3": {
+   "pictures": [
+    "candy",
+    "flashlight",
+    "mirror",
+    "spoon",
+    "toothbrush",
+    "toothpaste"
+   ],
+   "words": [
+    "hammasharja",
+    "hammastahna",
+    "hampaan",
+    "hampaat",
+    "hampaiden",
+    "hampaille",
+    "karkki",
+    "lusikka",
+    "pensseli",
+    "sakset",
+    "taskulamppu"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k968-4": {
+   "pictures": [
+    "broom",
+    "comb",
+    "glue",
+    "hammer",
+    "mirror",
+    "toothbrush",
+    "toothpaste",
+    "whisk"
+   ],
+   "words": [
+    "hammasharja",
+    "hammastahna",
+    "hampaan",
+    "hampaat",
+    "hampaiden",
+    "hampaille",
+    "kampa",
+    "liima",
+    "luuta",
+    "vasara",
+    "vispilä"
+   ]
+  },
+  "hygienia-ja-terveelliset-tavat-k968-5": {
+   "pictures": [
+    "candy",
+    "comb",
+    "flashlight",
+    "glue",
+    "toothbrush",
+    "toothpaste"
+   ],
+   "words": [
+    "hammasharja",
+    "hammastahna",
+    "hampaan",
+    "hampaat",
+    "hampaiden",
+    "hampaille",
+    "kampa",
+    "karkki",
+    "liima",
+    "pensseli",
+    "taskulamppu"
+   ]
+  },
   "images-sequentielles-g1092-3": {
    "pictures": [],
    "words": [
@@ -29458,6 +30428,103 @@
     "kielet"
    ]
   },
+  "iso-alkukirjain-ja-valimerkit-g3156-3": {
+   "pictures": [],
+   "words": [
+    "haarukka",
+    "lääkäri",
+    "perunat",
+    "polvi"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3156-4": {
+   "pictures": [],
+   "words": [
+    "munat",
+    "pannukakku"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3664-4": {
+   "pictures": [],
+   "words": [
+    "kenkä",
+    "portti"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3767-3": {
+   "pictures": [],
+   "words": [
+    "kello",
+    "oven"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3768-3": {
+   "pictures": [],
+   "words": [
+    "herneitä",
+    "ketun",
+    "luistimia",
+    "metsässä",
+    "mäyrän",
+    "oravan",
+    "paita",
+    "perunoita",
+    "porkkanoita",
+    "pyyhe",
+    "reppuja",
+    "saukon",
+    "sukat",
+    "tikan"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3768-4": {
+   "pictures": [],
+   "words": [
+    "hattu",
+    "ketun",
+    "koivuja",
+    "lumiukolle",
+    "mäyrän",
+    "nenä",
+    "saukon",
+    "silmät",
+    "tammia",
+    "vaahteroita"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3769-2": {
+   "pictures": [],
+   "words": [
+    "karhu",
+    "kielet",
+    "kieli",
+    "kieltä",
+    "metsässä",
+    "munia"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3769-3": {
+   "pictures": [],
+   "words": [
+    "järven",
+    "kielet",
+    "kieli",
+    "kotka",
+    "lintu",
+    "rannalla",
+    "sieniä",
+    "veneet"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-g3769-5": {
+   "pictures": [],
+   "words": [
+    "kielet",
+    "kieli",
+    "kieltä",
+    "lentokone"
+   ]
+  },
   "iso-alkukirjain-ja-valimerkit-hedelmat-g2282": {
    "pictures": [
     "apple",
@@ -29471,6 +30538,22 @@
     "kirsikkaa",
     "omena",
     "päärynää"
+   ]
+  },
+  "iso-alkukirjain-ja-valimerkit-kevat-g2282-5": {
+   "pictures": [
+    "bee",
+    "bicycle",
+    "frog",
+    "kite"
+   ],
+   "words": [
+    "kotiloa",
+    "leija",
+    "mehiläinen",
+    "polkupyörää",
+    "puhelimella",
+    "sammakkoa"
    ]
   },
   "iso-alkukirjain-ja-valimerkit-lentavat-asiat-g2311-3": {
@@ -29606,6 +30689,198 @@
    "pictures": [],
    "words": []
   },
+  "jaljenna-kuvat-k418": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "ovelle",
+    "perhonen",
+    "pilvi",
+    "pupu",
+    "puutarha",
+    "tulppaanit"
+   ]
+  },
+  "jaljenna-kuvat-k418-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k418-8": {
+   "pictures": [],
+   "words": [
+    "veneet"
+   ]
+  },
+  "jaljenna-kuvat-k418-9": {
+   "pictures": [],
+   "words": [
+    "järvelle"
+   ]
+  },
+  "jaljenna-kuvat-k419-10": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k419-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k419-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k420": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k420-10": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k420-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k420-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k420-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k421-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k421-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k422-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k422-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k422-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k424-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k424-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k424-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k425": {
+   "pictures": [],
+   "words": [
+    "piknik"
+   ]
+  },
+  "jaljenna-kuvat-k425-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k425-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k425-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k426-10": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k426-11": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k426-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k426-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k427": {
+   "pictures": [],
+   "words": [
+    "ankat"
+   ]
+  },
+  "jaljenna-kuvat-k427-10": {
+   "pictures": [],
+   "words": [
+    "lepakot"
+   ]
+  },
+  "jaljenna-kuvat-k427-7": {
+   "pictures": [],
+   "words": [
+    "rauskut"
+   ]
+  },
+  "jaljenna-kuvat-k427-8": {
+   "pictures": [],
+   "words": [
+    "leppäkertut"
+   ]
+  },
+  "jaljenna-kuvat-k428-10": {
+   "pictures": [],
+   "words": [
+    "kaappi",
+    "kansi",
+    "kattilan",
+    "kaulimen",
+    "keittiön",
+    "kulho",
+    "purkin",
+    "tehosekoittimen"
+   ]
+  },
+  "jaljenna-kuvat-k428-11": {
+   "pictures": [],
+   "words": [
+    "jalat",
+    "kissan",
+    "korva",
+    "korvat",
+    "linnun"
+   ]
+  },
+  "jaljenna-kuvat-k428-7": {
+   "pictures": [],
+   "words": [
+    "delfiinin",
+    "merihevosen"
+   ]
+  },
+  "jaljenna-kuvat-k428-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k428-9": {
+   "pictures": [],
+   "words": [
+    "maalitelan",
+    "pää",
+    "ruohonleikkurin"
+   ]
+  },
   "jaljenna-kuvat-k430": {
    "pictures": [],
    "words": [
@@ -29614,6 +30889,10 @@
    ]
   },
   "jaljenna-kuvat-k430-10": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k430-11": {
    "pictures": [],
    "words": []
   },
@@ -29626,6 +30905,26 @@
    "words": []
   },
   "jaljenna-kuvat-k430-9": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k431-7": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k431-8": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k432": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k432-10": {
+   "pictures": [],
+   "words": []
+  },
+  "jaljenna-kuvat-k432-8": {
    "pictures": [],
    "words": []
   },
@@ -30370,6 +31669,133 @@
     "älypuhelin"
    ]
   },
+  "jarjestys-ja-elamankierto-k094-3": {
+   "pictures": [
+    "banana",
+    "cow",
+    "rice"
+   ],
+   "words": [
+    "banaani",
+    "jogurtti",
+    "jäätelö",
+    "lasiin",
+    "lehmä",
+    "lehmästä",
+    "maito",
+    "riisi",
+    "säiliöauto",
+    "säiliöauton",
+    "tölkkeihin",
+    "vasikan"
+   ]
+  },
+  "jarjestys-ja-elamankierto-k094-4": {
+   "pictures": [
+    "apple",
+    "bread",
+    "cheese",
+    "egg"
+   ],
+   "words": [
+    "jogurtti",
+    "juusto",
+    "jäätelö",
+    "lasiin",
+    "lasin",
+    "lehmä",
+    "lehmästä",
+    "maito",
+    "muna",
+    "omena",
+    "säiliöauto",
+    "säiliöauton",
+    "tölkkeihin",
+    "vasikan"
+   ]
+  },
+  "jarjestys-ja-elamankierto-k094-5": {
+   "pictures": [
+    "bread",
+    "carrot",
+    "cheese",
+    "cow",
+    "cucumber",
+    "rice"
+   ],
+   "words": [
+    "jogurtti",
+    "juusto",
+    "jäätelö",
+    "kurkku",
+    "lasiin",
+    "lasin",
+    "lehmä",
+    "lehmästä",
+    "maito",
+    "porkkana",
+    "riisi",
+    "säiliöauto",
+    "säiliöauton",
+    "tölkkeihin",
+    "vasikan"
+   ]
+  },
+  "jarjestys-ja-elamankierto-k471-4": {
+   "pictures": [
+    "bicycle"
+   ],
+   "words": []
+  },
+  "jarjestys-ja-elamankierto-k471-5": {
+   "pictures": [
+    "bicycle"
+   ],
+   "words": []
+  },
+  "jarjestys-ja-elamankierto-k972-3": {
+   "pictures": [],
+   "words": [
+    "harava",
+    "herne",
+    "kädet",
+    "retiisi",
+    "retiisin",
+    "retiisit",
+    "salaatti",
+    "satoa",
+    "vihannekset"
+   ]
+  },
+  "jarjestys-ja-elamankierto-k972-4": {
+   "pictures": [],
+   "words": [
+    "harava",
+    "herne",
+    "kädet",
+    "purkissa",
+    "retiisi",
+    "retiisin",
+    "retiisit",
+    "salaatti",
+    "satoa",
+    "vihannekset"
+   ]
+  },
+  "jarjestys-ja-elamankierto-k972-5": {
+   "pictures": [],
+   "words": [
+    "harava",
+    "herne",
+    "kädet",
+    "retiisi",
+    "retiisin",
+    "retiisit",
+    "salaatti",
+    "satoa",
+    "vihannekset"
+   ]
+  },
   "jarjestysluvut-aamiainen-g1316-6": {
    "pictures": [
     "bagel",
@@ -30381,6 +31807,24 @@
     "muffin",
     "pancake",
     "sausage",
+    "strawberry",
+    "toast"
+   ],
+   "words": []
+  },
+  "jarjestysluvut-aamiainen-k320-62": {
+   "pictures": [
+    "apple",
+    "bacon",
+    "bagel",
+    "cereal",
+    "croissant",
+    "grapefruit",
+    "melon",
+    "orange",
+    "pancake",
+    "sausage",
+    "smoothie",
     "strawberry",
     "toast"
    ],
@@ -30547,6 +31991,39 @@
    ],
    "words": []
   },
+  "jarjestysluvut-linnut-2-k320-60": {
+   "pictures": [
+    "chicken",
+    "dove",
+    "flamingo",
+    "macaw",
+    "ostrich",
+    "owl",
+    "parrot",
+    "peacock",
+    "puffin",
+    "robin",
+    "woodpecker"
+   ],
+   "words": []
+  },
+  "jarjestysluvut-linnut-2-k336-2": {
+   "pictures": [
+    "dove",
+    "eagle",
+    "flamingo",
+    "hummingbird",
+    "macaw",
+    "owl",
+    "penguin",
+    "pigeon",
+    "puffin",
+    "quail",
+    "seagull",
+    "woodpecker"
+   ],
+   "words": []
+  },
   "jarjestysluvut-musiikki-g1316-5": {
    "pictures": [
     "accordion",
@@ -30598,6 +32075,23 @@
     "shampoo",
     "strawberry",
     "toothbrush"
+   ],
+   "words": []
+  },
+  "jarjestysluvut-ruumiinosat-k320-61": {
+   "pictures": [
+    "cheeks",
+    "ear",
+    "eye",
+    "eyebrow",
+    "hair",
+    "hand",
+    "heel",
+    "lip",
+    "mouth",
+    "muscles",
+    "tooth",
+    "wrist"
    ],
    "words": []
   },
@@ -32285,6 +33779,31 @@
    ],
    "words": []
   },
+  "kaaviot-k823-3": {
+   "pictures": [
+    "leaf",
+    "raspberry"
+   ],
+   "words": [
+    "käpyjä",
+    "sieni",
+    "sieniä",
+    "vadelma",
+    "vadelmia"
+   ]
+  },
+  "kaaviot-k823-4": {
+   "pictures": [
+    "acorn",
+    "pinecone"
+   ],
+   "words": [
+    "käpy",
+    "käpyjä",
+    "tammenterho",
+    "tammenterhoja"
+   ]
+  },
   "kaaviot-keittiovalineet-g2238-6": {
    "pictures": [
     "blender",
@@ -32903,6 +34422,12 @@
     "kuussa"
    ]
   },
+  "kalenteri-k886-3": {
+   "pictures": [],
+   "words": [
+    "kynä"
+   ]
+  },
   "kallsortering-g1364": {
    "pictures": [
     "bolt",
@@ -33461,6 +34986,44 @@
   "kantasana-ja-johdokset-g2375-5": {
    "pictures": [],
    "words": []
+  },
+  "kantasana-ja-johdokset-g2375-6": {
+   "pictures": [],
+   "words": [
+    "kirja"
+   ]
+  },
+  "kantasana-ja-johdokset-g3399-2": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "autoilla",
+    "norsu"
+   ]
+  },
+  "kantasana-ja-johdokset-g3450-3": {
+   "pictures": [],
+   "words": [
+    "kampaa",
+    "kana",
+    "kirja",
+    "kädessä",
+    "käsi"
+   ]
+  },
+  "kantasana-ja-johdokset-g3984": {
+   "pictures": [],
+   "words": [
+    "joulupukki",
+    "siltaa",
+    "suola"
+   ]
+  },
+  "kantasana-ja-johdokset-g3984-3": {
+   "pictures": [],
+   "words": [
+    "taivas"
+   ]
   },
   "kart-og-himmelretninger-diverse-g1529-4": {
    "pictures": [
@@ -34127,6 +35690,58 @@
   "kartat-ja-ilmansuunnat-k377-6": {
    "pictures": [],
    "words": []
+  },
+  "kartat-ja-ilmansuunnat-k723-4": {
+   "pictures": [
+    "baguette",
+    "croissant"
+   ],
+   "words": [
+    "järvi",
+    "kirkko",
+    "kirkon",
+    "metsä",
+    "sormella",
+    "sormen",
+    "sormi"
+   ]
+  },
+  "kartat-ja-ilmansuunnat-k723-5": {
+   "pictures": [],
+   "words": [
+    "järvi",
+    "kirkko",
+    "metsä",
+    "sormella",
+    "sormen",
+    "sormi"
+   ]
+  },
+  "kartat-ja-ilmansuunnat-k812-3": {
+   "pictures": [],
+   "words": [
+    "haarukka",
+    "kirjat",
+    "lautanen",
+    "takki",
+    "veitsi",
+    "vessa"
+   ]
+  },
+  "kartat-ja-ilmansuunnat-k812-5": {
+   "pictures": [
+    "swing"
+   ],
+   "words": [
+    "haarukka",
+    "keinu",
+    "kirjat",
+    "kynä",
+    "lautanen",
+    "veitsi",
+    "vessa",
+    "vihko"
+   ]
   },
   "kartat-ja-ilmansuunnat-ruokakaupassa-g1529-4": {
    "pictures": [
@@ -34881,6 +36496,21 @@
     "voikukka"
    ]
   },
+  "kasvin-osat-k946-3": {
+   "pictures": [
+    "bicycle"
+   ],
+   "words": [
+    "jalalla",
+    "museoissa"
+   ]
+  },
+  "kaunokirjoitus-g3459-3": {
+   "pictures": [],
+   "words": [
+    "kirjan"
+   ]
+  },
   "keersommen-dingen-die-vliegen-g2211-55": {
    "pictures": [
     "bee",
@@ -35083,6 +36713,85 @@
   "kehon-osat-g1356-6": {
    "pictures": [],
    "words": []
+  },
+  "kehon-osat-k001-3": {
+   "pictures": [],
+   "words": [
+    "kaula",
+    "kynä",
+    "kyynärpää",
+    "kyynärpään",
+    "luuta",
+    "nilkan",
+    "polven",
+    "polvi",
+    "ranne",
+    "sormissa",
+    "varpaissa"
+   ]
+  },
+  "kehon-osat-k001-4": {
+   "pictures": [],
+   "words": [
+    "kynä",
+    "kyynärpää",
+    "kyynärpään",
+    "luuta",
+    "nilkan",
+    "nilkka",
+    "olkapää",
+    "polven",
+    "polvi",
+    "sormissa",
+    "varpaissa"
+   ]
+  },
+  "kehon-osat-k001-5": {
+   "pictures": [],
+   "words": [
+    "kaula",
+    "kynä",
+    "kyynärpään",
+    "luuta",
+    "nilkan",
+    "nilkka",
+    "polven",
+    "polvi",
+    "ranne",
+    "sormissa",
+    "varpaissa"
+   ]
+  },
+  "kehon-osat-k096-3": {
+   "pictures": [],
+   "words": [
+    "kirjaa",
+    "kyynärpää",
+    "käteen",
+    "lihakset"
+   ]
+  },
+  "kehon-osat-k096-4": {
+   "pictures": [],
+   "words": [
+    "jalkaa",
+    "kyynärpää",
+    "käteen",
+    "lihakset",
+    "polvi",
+    "voileipää"
+   ]
+  },
+  "kehon-osat-k096-5": {
+   "pictures": [],
+   "words": [
+    "kyynärpää",
+    "käsi",
+    "käteen",
+    "kättä",
+    "lihakset",
+    "polvi"
+   ]
   },
   "kehon-osat-k354": {
    "pictures": [],
@@ -35307,6 +37016,19 @@
    "pictures": [],
    "words": []
   },
+  "kellonajat-k138-4": {
+   "pictures": [
+    "beanie",
+    "hiking",
+    "toothbrush"
+   ],
+   "words": [
+    "hampaiden",
+    "kynä",
+    "pipon",
+    "päähän"
+   ]
+  },
   "kertolaskun-alkeet-aktiviteetit-g2211-57": {
    "pictures": [
     "piano",
@@ -35345,6 +37067,15 @@
   },
   "kertolaskun-alkeet-g3313-6": {
    "pictures": [],
+   "words": []
+  },
+  "kertolaskun-alkeet-helppo-keittiovalineet-k027-5": {
+   "pictures": [
+    "blender",
+    "grater",
+    "plate",
+    "saucepan"
+   ],
    "words": []
   },
   "kertolaskun-alkeet-keittiovalineet-g3312-2": {
@@ -35393,6 +37124,15 @@
     "pie",
     "toast",
     "waffle"
+   ],
+   "words": []
+  },
+  "kertolaskun-alkeet-lelut-k027": {
+   "pictures": [
+    "car",
+    "rocket",
+    "swing",
+    "train"
    ],
    "words": []
   },
@@ -35753,6 +37493,192 @@
     "tyyny"
    ]
   },
+  "kielellinen-tietoisuus-k232-2": {
+   "pictures": [
+    "fence",
+    "grill",
+    "lock",
+    "rooster",
+    "sheep",
+    "tie",
+    "tooth",
+    "triangle",
+    "whistle"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k232-4": {
+   "pictures": [
+    "chicken",
+    "faucet",
+    "fence",
+    "lock",
+    "rooster",
+    "sheep",
+    "tie",
+    "tooth",
+    "triangle"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k232-5": {
+   "pictures": [
+    "egg",
+    "fence",
+    "lock",
+    "rooster",
+    "sausage",
+    "sheep",
+    "stool",
+    "tooth",
+    "train"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k233-3": {
+   "pictures": [
+    "banana",
+    "donkey",
+    "door",
+    "garage",
+    "globe",
+    "puzzle",
+    "slide",
+    "squirrel"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k233-4": {
+   "pictures": [
+    "apron",
+    "ballerina",
+    "donkey",
+    "door",
+    "saxophone",
+    "waffle"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k233-5": {
+   "pictures": [
+    "avocado",
+    "balloon",
+    "mouse",
+    "pen",
+    "puzzle",
+    "rabbit",
+    "spoon"
+   ],
+   "words": []
+  },
+  "kielellinen-tietoisuus-k908-3": {
+   "pictures": [
+    "chair",
+    "doll",
+    "foot",
+    "hammer",
+    "house"
+   ],
+   "words": [
+    "jalka",
+    "kielellä",
+    "kieli",
+    "nenä",
+    "nukke",
+    "pesä",
+    "robotin",
+    "robotti",
+    "robottia",
+    "tuoli",
+    "vasara",
+    "vene"
+   ]
+  },
+  "kielellinen-tietoisuus-k908-4": {
+   "pictures": [
+    "clock",
+    "fish",
+    "foot",
+    "hammer",
+    "rug"
+   ],
+   "words": [
+    "jalka",
+    "kala",
+    "kana",
+    "kello",
+    "kielellä",
+    "kieli",
+    "matto",
+    "muki",
+    "muna",
+    "pesä",
+    "robotin",
+    "robotti",
+    "robottia",
+    "vasara",
+    "vene"
+   ]
+  },
+  "kielellinen-tietoisuus-k911-3": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "bussi",
+    "hevonen",
+    "lätäkköön",
+    "porkkanan",
+    "sängyssä"
+   ]
+  },
+  "kielellinen-tietoisuus-k911-4": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "leipää",
+    "sillan",
+    "sängyssä"
+   ]
+  },
+  "kielellinen-tietoisuus-k911-5": {
+   "pictures": [],
+   "words": [
+    "koira",
+    "lintu",
+    "lätäkköön",
+    "omenaa"
+   ]
+  },
+  "kielellinen-tietoisuus-k914-3": {
+   "pictures": [],
+   "words": [
+    "kala",
+    "kello",
+    "kukka",
+    "matto",
+    "sukka"
+   ]
+  },
+  "kielellinen-tietoisuus-k914-4": {
+   "pictures": [],
+   "words": [
+    "kala",
+    "kettu",
+    "muna",
+    "sukka"
+   ]
+  },
+  "kielellinen-tietoisuus-k914-5": {
+   "pictures": [],
+   "words": [
+    "kala",
+    "kannu",
+    "kello",
+    "lukko",
+    "matto",
+    "pannu"
+   ]
+  },
   "kierratys-g1012-3": {
    "pictures": [],
    "words": [
@@ -36022,6 +37948,85 @@
    ],
    "words": [
     "lasi"
+   ]
+  },
+  "kierratys-k366-4": {
+   "pictures": [
+    "corn",
+    "sunscreen"
+   ],
+   "words": [
+    "lasi"
+   ]
+  },
+  "kierratys-k366-5": {
+   "pictures": [
+    "pear",
+    "saucepan",
+    "shampoo"
+   ],
+   "words": [
+    "lasi"
+   ]
+  },
+  "kierratys-k366-6": {
+   "pictures": [
+    "corn",
+    "saucepan",
+    "sunscreen"
+   ],
+   "words": [
+    "lasi"
+   ]
+  },
+  "kierratys-k778-3": {
+   "pictures": [],
+   "words": [
+    "hana",
+    "jalan",
+    "kirjaa",
+    "koriin",
+    "kädet",
+    "lamppu",
+    "leipää",
+    "metsästä",
+    "pyyhe"
+   ]
+  },
+  "kierratys-k778-4": {
+   "pictures": [
+    "bicycle",
+    "car"
+   ],
+   "words": [
+    "auto",
+    "hana",
+    "jalan",
+    "kangaskassi",
+    "koriin",
+    "kädet",
+    "metsästä",
+    "polkupyörä",
+    "pullot",
+    "pyyhe",
+    "vesipullo"
+   ]
+  },
+  "kierratys-k778-5": {
+   "pictures": [
+    "bicycle",
+    "car"
+   ],
+   "words": [
+    "auto",
+    "hana",
+    "jalan",
+    "kangaskassi",
+    "koriin",
+    "leipää",
+    "metsästä",
+    "polkupyörä",
+    "vesipullo"
    ]
   },
   "kildesortering-g1364-3": {
@@ -36391,6 +38396,16 @@
    "pictures": [],
    "words": []
   },
+  "kirjaintuntemus-k905-3": {
+   "pictures": [],
+   "words": [
+    "autoa",
+    "autojen",
+    "bussi",
+    "kirja",
+    "kirjan"
+   ]
+  },
   "kirjoita-kuvan-sana-g1741-3": {
    "pictures": [],
    "words": [
@@ -36425,6 +38440,15 @@
     "kirjeessä",
     "kirjekuori",
     "kurkku"
+   ]
+  },
+  "kirjoita-kuvan-sana-g2673-5": {
+   "pictures": [],
+   "words": [
+    "kirje",
+    "kirjeen",
+    "kirjeessä",
+    "kirjekuori"
    ]
   },
   "kirjoita-kuvan-sana-g2919-2": {
@@ -36844,6 +38868,32 @@
    "words": [
     "klok"
    ]
+  },
+  "kokojen-vertailu-ajoneuvot-k036": {
+   "pictures": [
+    "rocket",
+    "sailboat"
+   ],
+   "words": []
+  },
+  "kokojen-vertailu-hedelmat-k035": {
+   "pictures": [
+    "cranberry",
+    "pear",
+    "raspberry"
+   ],
+   "words": []
+  },
+  "kokojen-vertailu-hedelmat-k040": {
+   "pictures": [],
+   "words": []
+  },
+  "kokojen-vertailu-k079": {
+   "pictures": [
+    "hexagon",
+    "triangle"
+   ],
+   "words": []
   },
   "koordinaatit-g2279": {
    "pictures": [],
@@ -37280,6 +39330,34 @@
     "öga"
    ]
   },
+  "kuvalaskut-k161-3": {
+   "pictures": [
+    "book",
+    "car",
+    "crayon",
+    "dice",
+    "train"
+   ],
+   "words": [
+    "autoja",
+    "kirjaa",
+    "kirjoja",
+    "pöydällä"
+   ]
+  },
+  "kuvalaskut-k161-4": {
+   "pictures": [
+    "book",
+    "car"
+   ],
+   "words": [
+    "autoja",
+    "kirjaa",
+    "kirjoja",
+    "mukeja",
+    "pöydällä"
+   ]
+  },
   "kuvalaskut-lelut-mv-2-g1444-3": {
    "pictures": [
     "dog",
@@ -37305,6 +39383,110 @@
     "sailboat"
    ],
    "words": []
+  },
+  "kuvaparit-k078": {
+   "pictures": [
+    "moon",
+    "oval",
+    "parallelogram",
+    "rectangle",
+    "sphere",
+    "triangle"
+   ],
+   "words": []
+  },
+  "kuvaparit-k149": {
+   "pictures": [
+    "beanie",
+    "jacket"
+   ],
+   "words": [
+    "pipo",
+    "saappaat",
+    "takki"
+   ]
+  },
+  "kuvaparit-k149-2": {
+   "pictures": [],
+   "words": [
+    "haalari",
+    "lapaset"
+   ]
+  },
+  "kuvaparit-k149-3": {
+   "pictures": [
+    "backpack"
+   ],
+   "words": [
+    "lapaset",
+    "pipon",
+    "reppu"
+   ]
+  },
+  "kuvaparit-k149-4": {
+   "pictures": [
+    "beanie"
+   ],
+   "words": [
+    "kädessä",
+    "käsi",
+    "pipo",
+    "saappaat"
+   ]
+  },
+  "kuvaparit-k149-5": {
+   "pictures": [
+    "beanie",
+    "raincoat"
+   ],
+   "words": [
+    "pipo",
+    "saappaat",
+    "sadetakki"
+   ]
+  },
+  "kuvaparit-k989": {
+   "pictures": [],
+   "words": [
+    "lapaset",
+    "saappaat",
+    "sukat"
+   ]
+  },
+  "kuvaparit-k989-2": {
+   "pictures": [],
+   "words": [
+    "lapaset",
+    "matolle",
+    "saappaat",
+    "sukat"
+   ]
+  },
+  "kuvaparit-k989-3": {
+   "pictures": [],
+   "words": [
+    "lapaset",
+    "lätäköissä",
+    "saappaat",
+    "sukat"
+   ]
+  },
+  "kuvaparit-k989-4": {
+   "pictures": [],
+   "words": [
+    "lapaset",
+    "saappaat",
+    "sukat",
+    "varpaat"
+   ]
+  },
+  "kuvaparit-k989-5": {
+   "pictures": [],
+   "words": [
+    "lapaset",
+    "saappaat",
+    "sukat"
+   ]
   },
   "kuvaparit-lelut-k057": {
    "pictures": [
@@ -37475,6 +39657,22 @@
     "tuoli"
    ]
   },
+  "kuvasanasto-g2724": {
+   "pictures": [],
+   "words": [
+    "jalka",
+    "järven",
+    "kello",
+    "kieli",
+    "kirjeelle",
+    "kuusta",
+    "leivän",
+    "mökin",
+    "silmä",
+    "tuolia",
+    "vuori"
+   ]
+  },
   "kuvasanasto-g2724-3": {
    "pictures": [],
    "words": [
@@ -37611,6 +39809,93 @@
    ],
    "words": []
   },
+  "kuvasanasto-k909-3": {
+   "pictures": [
+    "bell",
+    "clock",
+    "hat",
+    "horse",
+    "scarf"
+   ],
+   "words": [
+    "kello",
+    "kieli",
+    "kielistä",
+    "kurkku",
+    "lautasia",
+    "sieni"
+   ]
+  },
+  "kuvasanasto-k909-4": {
+   "pictures": [
+    "apple",
+    "beanie",
+    "hat",
+    "leaf"
+   ],
+   "words": [
+    "kieli",
+    "kielistä",
+    "kitaran",
+    "kurkku",
+    "oksalta",
+    "pensselillä",
+    "purkissa"
+   ]
+  },
+  "kuvasanasto-k909-5": {
+   "pictures": [
+    "beanie",
+    "car",
+    "chair",
+    "ear",
+    "mouse",
+    "sock"
+   ],
+   "words": [
+    "hiiri",
+    "kaakaota",
+    "kieli",
+    "kielistä",
+    "korva",
+    "kupin",
+    "kurkku",
+    "suussa",
+    "tietokoneen",
+    "tietokonetta"
+   ]
+  },
+  "kuvasanasto-k926-4": {
+   "pictures": [
+    "kite",
+    "pinecone"
+   ],
+   "words": [
+    "jalkaan",
+    "kirjasta",
+    "kävyn",
+    "leija",
+    "orava",
+    "peukalon",
+    "tyyny"
+   ]
+  },
+  "kuvasanasto-k926-5": {
+   "pictures": [
+    "acorn",
+    "kite"
+   ],
+   "words": [
+    "järvessä",
+    "kirjasta",
+    "leija",
+    "lintu",
+    "pesän",
+    "peukalon",
+    "tammenterho",
+    "veneeseen"
+   ]
+  },
   "kuvasarjat-g1400-4": {
    "pictures": [],
    "words": []
@@ -37708,6 +39993,19 @@
     "museo"
    ]
   },
+  "kuvasarjat-g2735-4": {
+   "pictures": [
+    "birdhouse",
+    "cake",
+    "guitar"
+   ],
+   "words": [
+    "autossa",
+    "kuljettaja",
+    "linnunpönttö",
+    "teltta"
+   ]
+  },
   "kuvasarjat-g3189-4": {
    "pictures": [],
    "words": []
@@ -37715,6 +40013,37 @@
   "kuvasarjat-g3189-5": {
    "pictures": [],
    "words": []
+  },
+  "kuvasarjat-g3266-3": {
+   "pictures": [
+    "donkey"
+   ],
+   "words": [
+    "aasi",
+    "joen",
+    "jokeen",
+    "paperille",
+    "suola",
+    "säkissä",
+    "säkki"
+   ]
+  },
+  "kuvasarjat-g3266-4": {
+   "pictures": [
+    "fox"
+   ],
+   "words": [
+    "höyhenet",
+    "höyheniä",
+    "juusto",
+    "juuston",
+    "kettu",
+    "ketun",
+    "kuusen",
+    "oksalla",
+    "paperille",
+    "suuhun"
+   ]
   },
   "kuvasarjat-g3416-3": {
    "pictures": [],
@@ -37739,6 +40068,43 @@
     "rumpu"
    ]
   },
+  "kuvasarjat-g3706-4": {
+   "pictures": [],
+   "words": [
+    "ruoho"
+   ]
+  },
+  "kuvasarjat-g3744-2": {
+   "pictures": [],
+   "words": [
+    "airo",
+    "kirjaa",
+    "mökillä",
+    "vene"
+   ]
+  },
+  "kuvasarjat-g3744-4": {
+   "pictures": [],
+   "words": [
+    "kirjaa",
+    "metsässä"
+   ]
+  },
+  "kuvasarjat-g3753-3": {
+   "pictures": [],
+   "words": [
+    "kissa",
+    "kissaa"
+   ]
+  },
+  "kuvasarjat-g3753-4": {
+   "pictures": [],
+   "words": [
+    "porsaat",
+    "porsasta",
+    "susi"
+   ]
+  },
   "kuvasarjat-k379-2": {
    "pictures": [],
    "words": []
@@ -37758,6 +40124,113 @@
   "kuvasarjat-k379-6": {
    "pictures": [],
    "words": []
+  },
+  "kuvasarjat-k940-3": {
+   "pictures": [
+    "blocks"
+   ],
+   "words": [
+    "airot",
+    "kalaan",
+    "palikat",
+    "puhelin",
+    "pöytä",
+    "uuni",
+    "uunista",
+    "varpaat",
+    "veneellä"
+   ]
+  },
+  "kuvasarjat-k940-4": {
+   "pictures": [
+    "cloud"
+   ],
+   "words": [
+    "aurinkoa",
+    "koira",
+    "oven",
+    "pilvi",
+    "puhelin",
+    "saappaat",
+    "sadetakista",
+    "sateesta",
+    "taivas",
+    "ukkonen"
+   ]
+  },
+  "kuvasarjat-k940-5": {
+   "pictures": [
+    "butterfly"
+   ],
+   "words": [
+    "airot",
+    "kalaan",
+    "lapaset",
+    "nenälle",
+    "perhonen",
+    "perhoseksi",
+    "sammakko",
+    "veneellä"
+   ]
+  },
+  "kuvasarjat-k941-4": {
+   "pictures": [
+    "bear",
+    "fox"
+   ],
+   "words": [
+    "karhu",
+    "karhulle",
+    "karhusta",
+    "kettu",
+    "ketusta",
+    "leipää",
+    "metsässä",
+    "nauriin",
+    "nauriit"
+   ]
+  },
+  "kuvasarjat-k941-5": {
+   "pictures": [
+    "bear",
+    "fox"
+   ],
+   "words": [
+    "karhu",
+    "karhulle",
+    "karhusta",
+    "kettu",
+    "ketusta",
+    "leipää",
+    "metsässä",
+    "nauriin",
+    "nauriit"
+   ]
+  },
+  "kuvasarjat-k942-3": {
+   "pictures": [],
+   "words": [
+    "kirjan"
+   ]
+  },
+  "kuvasarjat-k942-4": {
+   "pictures": [],
+   "words": [
+    "kirjan",
+    "korville",
+    "kädet",
+    "lampun",
+    "oven"
+   ]
+  },
+  "kuvasarjat-k942-5": {
+   "pictures": [
+    "blocks"
+   ],
+   "words": [
+    "kirjan",
+    "palikat"
+   ]
   },
   "kuvasta-kirjoittaminen-aktiviteetit-g2278-108": {
    "pictures": [
@@ -37851,6 +40324,53 @@
     "sormilla"
    ]
   },
+  "kuvasta-kirjoittaminen-g3703-4": {
+   "pictures": [],
+   "words": [
+    "penkillä",
+    "reput",
+    "varis"
+   ]
+  },
+  "kuvasta-kirjoittaminen-g3745-2": {
+   "pictures": [],
+   "words": [
+    "käden",
+    "paperin",
+    "silmät"
+   ]
+  },
+  "kuvasta-kirjoittaminen-g3745-3": {
+   "pictures": [],
+   "words": [
+    "aaltojen",
+    "kädessä",
+    "köysi",
+    "lokit",
+    "lokkien",
+    "silmät",
+    "veneet",
+    "veneitä"
+   ]
+  },
+  "kuvasta-kirjoittaminen-lelut-mv-g2300-2": {
+   "pictures": [
+    "cactus",
+    "car",
+    "duck",
+    "helicopter",
+    "tractor",
+    "ufo"
+   ],
+   "words": [
+    "ankka",
+    "auto",
+    "helikopteri",
+    "kaktus",
+    "traktori",
+    "ufo"
+   ]
+  },
   "kuvasta-kirjoittaminen-lentavat-asiat-g2278-106": {
    "pictures": [
     "beetle",
@@ -37886,6 +40406,262 @@
     "sitruuna"
    ]
   },
+  "kuvasta-kirjoittaminen-tunteet-g2300-3": {
+   "pictures": [
+    "bored",
+    "capricious",
+    "sad",
+    "shy",
+    "surprised",
+    "tired"
+   ],
+   "words": []
+  },
+  "kuvasta-kirjoittaminen-vaatteet-mv-g2299-4": {
+   "pictures": [
+    "boots",
+    "coat",
+    "necktie",
+    "sock"
+   ],
+   "words": [
+    "saappaat",
+    "solmio",
+    "sukka",
+    "takki"
+   ]
+  },
+  "kuviojonot-hedelmat-k047": {
+   "pictures": [
+    "apple",
+    "apricot",
+    "blackberry",
+    "clementine",
+    "kiwi",
+    "lemon",
+    "persimmon",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "kuviojonot-hedelmat-k052": {
+   "pictures": [
+    "pineapple",
+    "pomegranate",
+    "strawberry"
+   ],
+   "words": []
+  },
+  "kuviojonot-k147": {
+   "pictures": [],
+   "words": [
+    "kukalle",
+    "kukan",
+    "kukat",
+    "kukista",
+    "kukkaa",
+    "kukkia",
+    "kädet",
+    "seppele",
+    "seppeleessä",
+    "suuhun"
+   ]
+  },
+  "kuviojonot-k147-2": {
+   "pictures": [],
+   "words": [
+    "apila",
+    "kukalle",
+    "kukan",
+    "kukat",
+    "kukista",
+    "kukka",
+    "kukkia",
+    "kädet",
+    "seppele",
+    "seppeleeseen",
+    "seppeleessä",
+    "suuhun"
+   ]
+  },
+  "kuviojonot-k147-3": {
+   "pictures": [],
+   "words": [
+    "kukalle",
+    "kukan",
+    "kukat",
+    "kukka",
+    "kukkaa",
+    "kukkia",
+    "kädet",
+    "seppele",
+    "seppeleessä",
+    "suuhun"
+   ]
+  },
+  "kuviojonot-k147-4": {
+   "pictures": [],
+   "words": [
+    "apila",
+    "kukalle",
+    "kukan",
+    "kukat",
+    "kukkaa",
+    "kukkia",
+    "kädet",
+    "seppele",
+    "seppeleeseen",
+    "seppeleessä",
+    "suuhun",
+    "suurennuslasilla"
+   ]
+  },
+  "kuviojonot-k154-3": {
+   "pictures": [
+    "acorn",
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "käpy",
+    "käpyjä",
+    "metsästä",
+    "tammenterho",
+    "tammenterhoja"
+   ]
+  },
+  "kuviojonot-k154-4": {
+   "pictures": [
+    "acorn",
+    "leaf"
+   ],
+   "words": [
+    "käpyjä",
+    "metsästä",
+    "tammenterho",
+    "tammenterhoja"
+   ]
+  },
+  "kuviojonot-k154-5": {
+   "pictures": [
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "käpy",
+    "käpyjä",
+    "metsästä",
+    "tammenterhoja"
+   ]
+  },
+  "kuviojonot-k986": {
+   "pictures": [],
+   "words": [
+    "ikkunalle",
+    "ikkunoissa",
+    "lyhdyt",
+    "lyhtyjen",
+    "lyhtyjä",
+    "ruuvilla"
+   ]
+  },
+  "kuviojonot-k986-2": {
+   "pictures": [],
+   "words": [
+    "lyhdyn",
+    "lyhty",
+    "lyhtyjen",
+    "lyhtyjä",
+    "ruuvilla"
+   ]
+  },
+  "kuviojonot-k986-3": {
+   "pictures": [],
+   "words": [
+    "lyhdyn",
+    "lyhdyt",
+    "lyhtyjen",
+    "lyhtyjä",
+    "ruuvilla"
+   ]
+  },
+  "kuviojonot-k986-4": {
+   "pictures": [],
+   "words": [
+    "lyhdyn",
+    "lyhty",
+    "lyhtyjen",
+    "lyhtyjä",
+    "lyhtyä",
+    "purkeista",
+    "ruuvilla"
+   ]
+  },
+  "kuviojonot-k986-5": {
+   "pictures": [],
+   "words": [
+    "lyhdyistä",
+    "lyhdyt",
+    "lyhtyjen",
+    "lyhtyjä",
+    "ruuvilla"
+   ]
+  },
+  "kuviojonot-k995": {
+   "pictures": [],
+   "words": [
+    "aalto",
+    "muna",
+    "munaan",
+    "munien"
+   ]
+  },
+  "kuviojonot-k995-2": {
+   "pictures": [],
+   "words": [
+    "aalto",
+    "muna",
+    "munaan",
+    "munien"
+   ]
+  },
+  "kuviojonot-k995-3": {
+   "pictures": [],
+   "words": [
+    "muna",
+    "munassa",
+    "munien"
+   ]
+  },
+  "kuviojonot-k995-4": {
+   "pictures": [],
+   "words": [
+    "aalto",
+    "muna",
+    "munasta",
+    "munien",
+    "suuhun"
+   ]
+  },
+  "kuviojonot-muodot-k049": {
+   "pictures": [
+    "circle",
+    "cylinder",
+    "hexagon",
+    "oval",
+    "parallelogram",
+    "pyramid",
+    "rectangle",
+    "sphere",
+    "square",
+    "triangle"
+   ],
+   "words": []
+  },
+  "kymmenkehys-avaruus-mv-k448": {
+   "pictures": [],
+   "words": []
+  },
   "kymmenkehys-elaimet-k018": {
    "pictures": [
     "elephant",
@@ -37908,6 +40684,50 @@
    "pictures": [],
    "words": []
   },
+  "kymmenkehys-k451-3": {
+   "pictures": [],
+   "words": []
+  },
+  "kymmenkehys-k451-4": {
+   "pictures": [],
+   "words": []
+  },
+  "kymmenkehys-vihannekset-k637-2": {
+   "pictures": [],
+   "words": []
+  },
+  "kynaharjoitukset-ajoneuvot-mv-k387-3": {
+   "pictures": [
+    "airplane",
+    "boat",
+    "camper",
+    "car",
+    "excavator",
+    "jeep",
+    "sailboat",
+    "scooter"
+   ],
+   "words": []
+  },
+  "kynaharjoitukset-aktiviteetit-k236-108": {
+   "pictures": [
+    "biking",
+    "dancing"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-asusteet-k236-107": {
+   "pictures": [
+    "apron",
+    "cap",
+    "hat"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
   "kynaharjoitukset-asusteet-k385-4": {
    "pictures": [
     "mask",
@@ -37915,6 +40735,75 @@
     "wand"
    ],
    "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-avaruus-mv-k246-4": {
+   "pictures": [
+    "earth",
+    "planet",
+    "rocket",
+    "ufo"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-elaimet-k236": {
+   "pictures": [
+    "bat",
+    "elephant",
+    "orangutan",
+    "owl",
+    "rabbit"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-elaimet-k248": {
+   "pictures": [
+    "duck",
+    "hippopotamus",
+    "panda"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-elaimet-mv-2-k236-110": {
+   "pictures": [
+    "fox",
+    "giraffe",
+    "monkey",
+    "pony",
+    "raccoon"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-elaimet-mv-k236-109": {
+   "pictures": [
+    "alligator",
+    "donkey",
+    "meerkat",
+    "octopus",
+    "seahorse"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-elaintarhan-elaimet-mv-k245-4": {
+   "pictures": [
+    "elephant",
+    "monkey",
+    "panda",
+    "porcupine"
+   ],
+   "words": [
+    "aallot",
     "kynällä"
    ]
   },
@@ -37942,12 +40831,45 @@
     "kynällä"
    ]
   },
+  "kynaharjoitukset-koulutus-mv-k244-6": {
+   "pictures": [
+    "book",
+    "box",
+    "calculator",
+    "letter"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
   "kynaharjoitukset-lelut-k247": {
    "pictures": [
     "baby",
     "crayons",
     "doll",
     "kite"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-lentavat-asiat-k236-106": {
+   "pictures": [
+    "bee",
+    "butterfly",
+    "frisbee",
+    "hummingbird"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-linnut-k246-3": {
+   "pictures": [
+    "flamingo",
+    "ostrich",
+    "parrot",
+    "vulture"
    ],
    "words": [
     "kynällä"
@@ -37989,6 +40911,54 @@
     "kynällä"
    ]
   },
+  "kynaharjoitukset-merielama-k244-3": {
+   "pictures": [
+    "manatee",
+    "shark",
+    "tuna"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-musiikki-k386-2": {
+   "pictures": [
+    "accordion"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-postitoimisto-k248-3": {
+   "pictures": [],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-ruoka-mv-k248-4": {
+   "pictures": [
+    "cupcake",
+    "donut",
+    "pretzel",
+    "sandwich",
+    "taco"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-ruokakaupassa-k236-101": {
+   "pictures": [
+    "candy",
+    "pasta",
+    "peas",
+    "pie",
+    "raspberry"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
   "kynaharjoitukset-ruumiinosat-k247-5": {
    "pictures": [
     "brain",
@@ -38004,6 +40974,40 @@
     "scarf",
     "snowflake",
     "sunny"
+   ],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-sairaala-k387-4": {
+   "pictures": [
+    "bed",
+    "mask",
+    "medicine",
+    "stethoscope",
+    "wheelchair",
+    "x-ray"
+   ],
+   "words": []
+  },
+  "kynaharjoitukset-tunteet-k245-3": {
+   "pictures": [
+    "bored",
+    "content",
+    "sad",
+    "scared"
+   ],
+   "words": [
+    "aallot",
+    "kynällä"
+   ]
+  },
+  "kynaharjoitukset-vaatteet-mv-k244-4": {
+   "pictures": [
+    "jacket",
+    "mittens",
+    "shorts",
+    "sunglasses"
    ],
    "words": [
     "kynällä"
@@ -38157,6 +41161,19 @@
     "rannalla",
     "tiikeriä"
    ]
+  },
+  "kysymyssanat-g2357-2": {
+   "pictures": [
+    "beach",
+    "tailor"
+   ],
+   "words": []
+  },
+  "kysymyssanat-g2357-3": {
+   "pictures": [
+    "architect"
+   ],
+   "words": []
   },
   "kysymyssanat-g2892-3": {
    "pictures": [],
@@ -39019,6 +42036,34 @@
    "pictures": [
     "robot",
     "sandbox"
+   ],
+   "words": []
+  },
+  "labyrintit-ajoneuvot-k271": {
+   "pictures": [
+    "canoe",
+    "crane"
+   ],
+   "words": []
+  },
+  "labyrintit-elaimet-k242": {
+   "pictures": [
+    "raccoon",
+    "tiger"
+   ],
+   "words": []
+  },
+  "labyrintit-hedelmat-k270": {
+   "pictures": [
+    "apple",
+    "pomegranate"
+   ],
+   "words": []
+  },
+  "labyrintit-lelut-k272": {
+   "pictures": [
+    "airplane",
+    "crayons"
    ],
    "words": []
   },
@@ -40903,6 +43948,111 @@
     "repun"
    ]
   },
+  "labyrinttitehtavat-k405-16": {
+   "pictures": [
+    "camel",
+    "coconut",
+    "gecko"
+   ],
+   "words": [
+    "kameli",
+    "kamelia",
+    "palmun"
+   ]
+  },
+  "labyrinttitehtavat-k405-17": {
+   "pictures": [
+    "ice",
+    "seal",
+    "walrus"
+   ],
+   "words": [
+    "hylje",
+    "hyljettä"
+   ]
+  },
+  "labyrinttitehtavat-k405-18": {
+   "pictures": [
+    "frog",
+    "umbrella"
+   ],
+   "words": [
+    "postilaatikon",
+    "postinkantaja",
+    "postinkantajaa"
+   ]
+  },
+  "labyrinttitehtavat-k405-19": {
+   "pictures": [
+    "lighthouse",
+    "sailboat",
+    "seagull"
+   ],
+   "words": [
+    "kalan",
+    "lokki",
+    "lokkia"
+   ]
+  },
+  "labyrinttitehtavat-k405-20": {
+   "pictures": [
+    "farmer",
+    "rooster",
+    "scarecrow",
+    "tractor"
+   ],
+   "words": [
+    "maanviljelijä",
+    "maanviljelijää",
+    "traktorin"
+   ]
+  },
+  "labyrinttitehtavat-k405-21": {
+   "pictures": [
+    "cupcake",
+    "donut",
+    "lollipop",
+    "robot"
+   ],
+   "words": [
+    "jäätelön",
+    "robotti",
+    "robottia"
+   ]
+  },
+  "labyrinttitehtavat-k406-6": {
+   "pictures": [
+    "dog",
+    "haystack",
+    "milk"
+   ],
+   "words": []
+  },
+  "labyrinttitehtavat-k406-7": {
+   "pictures": [
+    "beanie",
+    "penguin",
+    "snowflake",
+    "snowman"
+   ],
+   "words": [
+    "lumiukon",
+    "pingviini",
+    "pingviiniä"
+   ]
+  },
+  "labyrinttitehtavat-k406-8": {
+   "pictures": [
+    "butterfly",
+    "egg",
+    "tulip"
+   ],
+   "words": [
+    "munan",
+    "tipu",
+    "tipua"
+   ]
+  },
   "labyrinttitehtavat-k409-5": {
    "pictures": [
     "eagle",
@@ -41033,6 +44183,79 @@
    ],
    "words": []
   },
+  "labyrinttitehtavat-k412": {
+   "pictures": [
+    "basket",
+    "candy",
+    "cart",
+    "chameleon",
+    "cow",
+    "giraffe",
+    "kite",
+    "ladybug",
+    "lion",
+    "lizard",
+    "pie",
+    "pinecone",
+    "pufferfish",
+    "rooster",
+    "sloth",
+    "snowflake",
+    "snowman",
+    "sun"
+   ],
+   "words": [
+    "leijona"
+   ]
+  },
+  "labyrinttitehtavat-k412-4": {
+   "pictures": [
+    "avocado",
+    "banana",
+    "can",
+    "car",
+    "cart",
+    "caterpillar",
+    "icicle",
+    "igloo",
+    "jeep",
+    "lollipop",
+    "mosquito",
+    "seal",
+    "skiing",
+    "tiger",
+    "trumpet",
+    "tulip",
+    "water",
+    "woodpecker"
+   ],
+   "words": [
+    "tiikeri"
+   ]
+  },
+  "labyrinttitehtavat-k412-5": {
+   "pictures": [
+    "airplane",
+    "ambulance",
+    "bacon",
+    "broccoli",
+    "corn",
+    "harp",
+    "nest",
+    "pancake",
+    "panda",
+    "pepper",
+    "piano",
+    "raccoon",
+    "sandcastle",
+    "seagull",
+    "spider",
+    "zebra"
+   ],
+   "words": [
+    "panda"
+   ]
+  },
   "labyrinttitehtavat-k413": {
    "pictures": [
     "boat",
@@ -41063,6 +44286,19 @@
     "puutarha"
    ]
   },
+  "labyrinttitehtavat-k413-12": {
+   "pictures": [
+    "duck",
+    "goat",
+    "tractor",
+    "turkey",
+    "vegetables"
+   ],
+   "words": [
+    "sato",
+    "traktorin"
+   ]
+  },
   "labyrinttitehtavat-k413-7": {
    "pictures": [
     "hay",
@@ -41086,6 +44322,17 @@
    "words": [
     "sienen",
     "siilin"
+   ]
+  },
+  "labyrinttitehtavat-k413-9": {
+   "pictures": [
+    "cactus",
+    "camel",
+    "lizard",
+    "pyramid"
+   ],
+   "words": [
+    "kamelin"
    ]
   },
   "lagebeziehungen-fahrzeuge-k066": {
@@ -41427,6 +44674,12 @@
     "pizza"
    ]
   },
+  "lajittelu-g3262-3": {
+   "pictures": [],
+   "words": [
+    "pyyhe"
+   ]
+  },
   "lajittelu-g3415-3": {
    "pictures": [],
    "words": []
@@ -41476,6 +44729,105 @@
     "museoon",
     "papereista",
     "verkossa"
+   ]
+  },
+  "lajittelu-k141": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "lasin",
+    "paperi",
+    "paperin",
+    "pulloissa",
+    "pulloja",
+    "pullolle",
+    "pullot",
+    "sormella",
+    "tölkit",
+    "tölkkejä"
+   ]
+  },
+  "lajittelu-k141-2": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "lasi",
+    "lasin",
+    "paperin",
+    "pulloissa",
+    "pulloja",
+    "pullon",
+    "pullot",
+    "sormella",
+    "tölkit",
+    "tölkkejä"
+   ]
+  },
+  "lajittelu-k141-3": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "lasin",
+    "metsään",
+    "paperi",
+    "paperin",
+    "pulloa",
+    "pulloissa",
+    "pulloja",
+    "pullot",
+    "sormella",
+    "tölkit",
+    "tölkkejä"
+   ]
+  },
+  "lajittelu-k141-4": {
+   "pictures": [],
+   "words": [
+    "kädessä",
+    "kädet",
+    "käsineet",
+    "lasin",
+    "paperin",
+    "pulloissa",
+    "pulloja",
+    "pullot",
+    "sormella",
+    "tölkit",
+    "tölkkejä"
+   ]
+  },
+  "lajittelu-k141-5": {
+   "pictures": [],
+   "words": [
+    "bussilla",
+    "kassiin",
+    "kädet",
+    "lasi",
+    "lasin",
+    "paperi",
+    "paperin",
+    "pulloissa",
+    "pulloja",
+    "pullosta",
+    "pullot",
+    "sormella",
+    "tölkit",
+    "tölkkejä"
+   ]
+  },
+  "lajittelu-k739-3": {
+   "pictures": [
+    "cat",
+    "door"
+   ],
+   "words": [
+    "kello",
+    "kengät",
+    "kirje",
+    "kissa",
+    "metsä",
+    "metsässä",
+    "ovi"
    ]
   },
   "lajittelu-k777": {
@@ -41529,6 +44881,121 @@
     "metrolla",
     "metsä",
     "postilaatikko"
+   ]
+  },
+  "lajittelu-k782": {
+   "pictures": [],
+   "words": [
+    "kielissä",
+    "kirjassa",
+    "paperin",
+    "robotti"
+   ]
+  },
+  "lajittelu-k782-2": {
+   "pictures": [],
+   "words": [
+    "kielissä",
+    "kirjassa",
+    "paperin"
+   ]
+  },
+  "lajittelu-k782-3": {
+   "pictures": [],
+   "words": [
+    "kielissä",
+    "kirjassa",
+    "paperin"
+   ]
+  },
+  "lajittelu-k782-4": {
+   "pictures": [],
+   "words": [
+    "kielissä",
+    "kilpikonna",
+    "kirjassa",
+    "orava",
+    "paperin"
+   ]
+  },
+  "lajittelu-k782-5": {
+   "pictures": [],
+   "words": [
+    "kielissä",
+    "kirjassa",
+    "paperin",
+    "robotille",
+    "robotti"
+   ]
+  },
+  "lajittelu-k939-3": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "kilpikonna",
+    "kilpikonnalle",
+    "pisara",
+    "sateessa",
+    "sieni",
+    "sillalla",
+    "vuohta"
+   ]
+  },
+  "lajittelu-k939-4": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "hiiren",
+    "hiiri",
+    "jalassa",
+    "kettu",
+    "kukka",
+    "leijona",
+    "pilvien",
+    "sukka",
+    "verkon"
+   ]
+  },
+  "lajittelu-k939-5": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "juusto",
+    "kannu",
+    "kettu",
+    "ketulle",
+    "pannu",
+    "sillalla",
+    "variksella",
+    "varis",
+    "vuohta",
+    "vuoren"
+   ]
+  },
+  "lajittelu-k948-3": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "kannen",
+    "kirja",
+    "kirjana",
+    "silmät"
+   ]
+  },
+  "lajittelu-k948-4": {
+   "pictures": [
+    "book"
+   ],
+   "words": [
+    "kaiutin",
+    "kannen",
+    "kirja",
+    "kirjana",
+    "silmät"
    ]
   },
   "las-och-gor-djurparksdjur-g1339-4": {
@@ -42181,6 +45648,317 @@
    ],
    "words": []
   },
+  "laske-kuvat-elaimet-k059": {
+   "pictures": [
+    "camel",
+    "fox"
+   ],
+   "words": []
+  },
+  "laske-kuvat-hedelmat-k060": {
+   "pictures": [
+    "kiwi",
+    "nectarine",
+    "pineapple",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "laske-kuvat-huonekalut-mv-k444-3": {
+   "pictures": [
+    "armchair",
+    "couch",
+    "nightstand",
+    "table"
+   ],
+   "words": []
+  },
+  "laske-kuvat-k129-3": {
+   "pictures": [
+    "apple",
+    "cookie",
+    "pear"
+   ],
+   "words": [
+    "banaania",
+    "kulho",
+    "kynä",
+    "käpy",
+    "kävyt",
+    "lautanen",
+    "lautasella",
+    "mansikkaa",
+    "omenaa",
+    "päärynää"
+   ]
+  },
+  "laske-kuvat-k129-4": {
+   "pictures": [
+    "apple",
+    "carrot",
+    "strawberry"
+   ],
+   "words": [
+    "kulho",
+    "kynä",
+    "käpy",
+    "kävyt",
+    "lautanen",
+    "lautasella",
+    "mansikkaa",
+    "omenaa",
+    "porkkanaa",
+    "päärynää",
+    "tomaattia"
+   ]
+  },
+  "laske-kuvat-k143": {
+   "pictures": [],
+   "words": [
+    "kruunu",
+    "kädessä",
+    "ruuvilla",
+    "sormella",
+    "tonttua"
+   ]
+  },
+  "laske-kuvat-k143-2": {
+   "pictures": [],
+   "words": [
+    "kruunu",
+    "kynttilöiden",
+    "piparkakkua",
+    "ruuvilla",
+    "sormella",
+    "tonttua"
+   ]
+  },
+  "laske-kuvat-k143-3": {
+   "pictures": [],
+   "words": [
+    "kruunu",
+    "nuket",
+    "ruuvilla",
+    "sormella"
+   ]
+  },
+  "laske-kuvat-k144-2": {
+   "pictures": [],
+   "words": [
+    "joulukuusi",
+    "kello",
+    "kuuselle",
+    "kuusen",
+    "kuusessa",
+    "kuusesta",
+    "kuusia",
+    "kuusta",
+    "käpy",
+    "oksasta",
+    "tonttulakki"
+   ]
+  },
+  "laske-kuvat-k144-3": {
+   "pictures": [],
+   "words": [
+    "joulukuusi",
+    "kello",
+    "kuusen",
+    "kuusessa",
+    "kuusesta",
+    "kuusta",
+    "oksasta",
+    "tonttulakki"
+   ]
+  },
+  "laske-kuvat-k157-3": {
+   "pictures": [
+    "cushion"
+   ],
+   "words": [
+    "lautasta",
+    "pöydän",
+    "tyyny"
+   ]
+  },
+  "laske-kuvat-k157-4": {
+   "pictures": [
+    "cushion"
+   ],
+   "words": [
+    "lautasta",
+    "pöydän",
+    "tyyny"
+   ]
+  },
+  "laske-kuvat-k984": {
+   "pictures": [
+    "carrot",
+    "crayon"
+   ],
+   "words": [
+    "korista",
+    "kävyn",
+    "porkkanaa",
+    "punajuurta",
+    "pöytä",
+    "satoa",
+    "vihannekset"
+   ]
+  },
+  "laske-kuvat-k984-2": {
+   "pictures": [
+    "apple",
+    "crayon",
+    "onion"
+   ],
+   "words": [
+    "kävyn",
+    "omenaa",
+    "pöydältä",
+    "pöytä",
+    "satoa",
+    "sipulia",
+    "vihannekset"
+   ]
+  },
+  "laske-kuvat-k984-3": {
+   "pictures": [
+    "crayon",
+    "potato"
+   ],
+   "words": [
+    "kaalia",
+    "kävyn",
+    "perunaa",
+    "perunat",
+    "pöytä",
+    "satoa",
+    "vihannekset"
+   ]
+  },
+  "laske-kuvat-k984-4": {
+   "pictures": [
+    "apple",
+    "crayon"
+   ],
+   "words": [
+    "kävyn",
+    "omena",
+    "omenaa",
+    "porkkana",
+    "pöydällä",
+    "pöytä",
+    "satoa",
+    "silmät",
+    "sipuli",
+    "vihannekset"
+   ]
+  },
+  "laske-kuvat-k984-5": {
+   "pictures": [
+    "crayon",
+    "potato"
+   ],
+   "words": [
+    "koreihin",
+    "kävyn",
+    "perunaa",
+    "punajuurta",
+    "pöytä",
+    "sato",
+    "satoa",
+    "vihannekset"
+   ]
+  },
+  "laske-kuvat-k988": {
+   "pictures": [],
+   "words": [
+    "kynttilä",
+    "kynttilää",
+    "kynttilöihin",
+    "ruuvilla"
+   ]
+  },
+  "laske-kuvat-k988-2": {
+   "pictures": [],
+   "words": [
+    "kynttilä",
+    "kynttilää",
+    "kynttilöihin",
+    "kynttilöitä",
+    "olkapäätä",
+    "ruuvilla"
+   ]
+  },
+  "laske-kuvat-k988-3": {
+   "pictures": [],
+   "words": [
+    "kynttilä",
+    "kynttilää",
+    "kynttilöihin",
+    "ruuvilla"
+   ]
+  },
+  "laske-kuvat-k988-4": {
+   "pictures": [],
+   "words": [
+    "kynttilä",
+    "kynttilää",
+    "kynttilöihin",
+    "ruuvilla"
+   ]
+  },
+  "laske-kuvat-keittio-mv-k443-3": {
+   "pictures": [
+    "blender",
+    "bottle",
+    "fork",
+    "pot"
+   ],
+   "words": []
+  },
+  "laske-kuvat-lelut-k006": {
+   "pictures": [
+    "balloon",
+    "dinosaur",
+    "slide",
+    "train"
+   ],
+   "words": []
+  },
+  "laske-kuvat-lelut-k031": {
+   "pictures": [
+    "airplane",
+    "balloon",
+    "scooter"
+   ],
+   "words": []
+  },
+  "laske-kuvat-linnut-k445-4": {
+   "pictures": [
+    "flamingo",
+    "ostrich",
+    "owl"
+   ],
+   "words": []
+  },
+  "laske-kuvat-muodot-k007": {
+   "pictures": [
+    "pyramid",
+    "sphere",
+    "trapezoid"
+   ],
+   "words": []
+  },
+  "laske-kuvat-muodot-k059": {
+   "pictures": [
+    "cube",
+    "hexagon",
+    "trapezoid"
+   ],
+   "words": []
+  },
   "laske-kuvat-ruoka-mv-2-k443": {
    "pictures": [
     "drumstick",
@@ -42245,6 +46023,26 @@
     "orankia"
    ]
   },
+  "lauseen-rakentaminen-g1502-2": {
+   "pictures": [],
+   "words": [
+    "kengän",
+    "koiran",
+    "lukossa",
+    "ovi",
+    "purjevene"
+   ]
+  },
+  "lauseen-rakentaminen-g1502-3": {
+   "pictures": [],
+   "words": [
+    "kaula",
+    "kukka",
+    "linnun",
+    "taivaalla",
+    "ukkonen"
+   ]
+  },
   "lauseen-rakentaminen-g1594-3": {
    "pictures": [],
    "words": [
@@ -42307,6 +46105,52 @@
     "siilistä"
    ]
   },
+  "lauseen-rakentaminen-g2741-2": {
+   "pictures": [],
+   "words": [
+    "hattu",
+    "kädet",
+    "lumiukko",
+    "lusikalla",
+    "munat",
+    "oksat",
+    "päähän",
+    "päät",
+    "teipillä"
+   ]
+  },
+  "lauseen-rakentaminen-g3707-3": {
+   "pictures": [],
+   "words": [
+    "ovessa"
+   ]
+  },
+  "lauseen-rakentaminen-g3707-4": {
+   "pictures": [],
+   "words": [
+    "kirje",
+    "museossa"
+   ]
+  },
+  "lauseen-rakentaminen-g3746-2": {
+   "pictures": [],
+   "words": [
+    "kissa",
+    "kurpitsan",
+    "pyykkikorista",
+    "valot"
+   ]
+  },
+  "lauseen-rakentaminen-g3746-4": {
+   "pictures": [],
+   "words": [
+    "bussi",
+    "kakun",
+    "kuljettaja",
+    "mehua",
+    "traktori"
+   ]
+  },
   "lauseen-rakentaminen-hedelmat-mv-g1283-2": {
    "pictures": [
     "banana",
@@ -42319,6 +46163,18 @@
     "banaania",
     "kirsikat",
     "päärynää"
+   ]
+  },
+  "lauseen-rakentaminen-k738-3": {
+   "pictures": [
+    "car",
+    "fish",
+    "moon"
+   ],
+   "words": [
+    "auto",
+    "kala",
+    "kuu"
    ]
   },
   "lauseen-rakentaminen-lelut-g1282-3": {
@@ -48265,6 +52121,48 @@
    "pictures": [],
    "words": []
   },
+  "liikenneturvallisuus-k997-4": {
+   "pictures": [
+    "beanie",
+    "book",
+    "flashlight",
+    "ruler"
+   ],
+   "words": [
+    "auton",
+    "housut",
+    "kirja",
+    "pipo",
+    "polven",
+    "silmiin",
+    "takki",
+    "taskulamppu",
+    "taskulampulla",
+    "valot",
+    "viivain",
+    "villapaita"
+   ]
+  },
+  "liikenneturvallisuus-k997-5": {
+   "pictures": [
+    "book",
+    "flashlight",
+    "umbrella"
+   ],
+   "words": [
+    "auton",
+    "kirja",
+    "polkupyörän",
+    "polven",
+    "sateenvarjo",
+    "silmiin",
+    "takki",
+    "taskulamppu",
+    "taskulampulla",
+    "valot",
+    "villapaita"
+   ]
+  },
   "lire-l-heure-g1091-3": {
    "pictures": [],
    "words": [
@@ -51678,6 +55576,24 @@
     "banaanit"
    ]
   },
+  "looginen-paattely-k958-3": {
+   "pictures": [
+    "acorn",
+    "ant",
+    "fox",
+    "hedgehog"
+   ],
+   "words": [
+    "kettu",
+    "kynä",
+    "mustikalle",
+    "muurahainen",
+    "sienelle",
+    "siili",
+    "sormella",
+    "tammenterholle"
+   ]
+  },
   "looginen-paattely-koti-mv-g3348-4": {
    "pictures": [
     "calendar",
@@ -51841,6 +55757,64 @@
     "kynällä",
     "mansikat",
     "mansikkaa"
+   ]
+  },
+  "lue-ja-tee-k086-3": {
+   "pictures": [],
+   "words": [
+    "hyppynaru"
+   ]
+  },
+  "lue-ja-tee-k100-3": {
+   "pictures": [
+    "bucket"
+   ],
+   "words": [
+    "hyppynaru",
+    "kirkkoa",
+    "laiva",
+    "ranta",
+    "silmät"
+   ]
+  },
+  "lue-ja-tee-k100-4": {
+   "pictures": [
+    "pinecone",
+    "scarf"
+   ],
+   "words": [
+    "huivi",
+    "kirkkoa",
+    "käpy",
+    "laiva",
+    "metsä",
+    "silmät"
+   ]
+  },
+  "lue-ja-tee-k100-5": {
+   "pictures": [
+    "bucket",
+    "scarf"
+   ],
+   "words": [
+    "huivi",
+    "kirkkoa",
+    "laiva",
+    "ranta",
+    "silmät",
+    "ämpäri"
+   ]
+  },
+  "lue-ja-tee-k934-3": {
+   "pictures": [],
+   "words": [
+    "polvi"
+   ]
+  },
+  "lue-ja-tee-k934-4": {
+   "pictures": [],
+   "words": [
+    "polvi"
    ]
   },
   "lue-ja-tee-kodin-ymparilla-g1308-5": {
@@ -52079,6 +56053,39 @@
     "muffinia",
     "piirakkaa",
     "tikkaria"
+   ]
+  },
+  "lue-ja-varita-k933-3": {
+   "pictures": [],
+   "words": [
+    "huivi",
+    "kynä",
+    "lapaset",
+    "pipo",
+    "saappaat",
+    "sadetakki"
+   ]
+  },
+  "lue-ja-varita-k933-4": {
+   "pictures": [],
+   "words": [
+    "huivi",
+    "kynä",
+    "lapaset",
+    "pipo",
+    "saappaat",
+    "sadetakki"
+   ]
+  },
+  "lue-ja-varita-k933-5": {
+   "pictures": [],
+   "words": [
+    "huivi",
+    "kynä",
+    "lapaset",
+    "pipo",
+    "saappaat",
+    "sadetakki"
    ]
   },
   "lue-ja-varita-kasvot-mv-g1252-3": {
@@ -52802,6 +56809,17 @@
     "ovi"
    ]
   },
+  "luetun-ymmartaminen-g2181-3": {
+   "pictures": [],
+   "words": []
+  },
+  "luetun-ymmartaminen-g2181-4": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "kirjan"
+   ]
+  },
   "luetun-ymmartaminen-g2666-3": {
    "pictures": [
     "wand"
@@ -52946,6 +56964,22 @@
     "varis"
    ]
   },
+  "luetun-ymmartaminen-g2738-5": {
+   "pictures": [],
+   "words": [
+    "kanat",
+    "karhu",
+    "kirja",
+    "kirjaa",
+    "kirjan",
+    "lehmät",
+    "maito",
+    "muna",
+    "munat",
+    "pesä",
+    "traktori"
+   ]
+  },
   "luetun-ymmartaminen-g2740-3": {
    "pictures": [],
    "words": [
@@ -53022,6 +57056,18 @@
     "metsässä"
    ]
   },
+  "luetun-ymmartaminen-g2889-4": {
+   "pictures": [],
+   "words": [
+    "hiiri",
+    "keittoa",
+    "koira",
+    "nauriin",
+    "nauriista",
+    "nauris",
+    "sammakko"
+   ]
+  },
   "luetun-ymmartaminen-g2925-3": {
    "pictures": [],
    "words": [
@@ -53035,6 +57081,58 @@
     "ovi",
     "pesän",
     "puutarhuri"
+   ]
+  },
+  "luetun-ymmartaminen-g2925-4": {
+   "pictures": [],
+   "words": [
+    "eläinlääkäri",
+    "kirjan",
+    "kirjastonhoitaja",
+    "korvissa",
+    "puutarhuri"
+   ]
+  },
+  "luetun-ymmartaminen-g3018-3": {
+   "pictures": [],
+   "words": [
+    "kieliksi",
+    "kirja",
+    "kirjaa",
+    "kirjan",
+    "koivu",
+    "koivun",
+    "koivusta",
+    "laulaja",
+    "metsän",
+    "metsään",
+    "vuoret"
+   ]
+  },
+  "luetun-ymmartaminen-g3020-2": {
+   "pictures": [],
+   "words": [
+    "päätä",
+    "verkossa"
+   ]
+  },
+  "luetun-ymmartaminen-g3047-2": {
+   "pictures": [],
+   "words": [
+    "hunaja",
+    "kukista",
+    "mehiläinen",
+    "museo",
+    "pesässä"
+   ]
+  },
+  "luetun-ymmartaminen-g3047-4": {
+   "pictures": [],
+   "words": [
+    "karhu",
+    "karhulle",
+    "metsään",
+    "museo"
    ]
   },
   "luetun-ymmartaminen-g3193-3": {
@@ -53083,6 +57181,329 @@
     "vadelma"
    ]
   },
+  "luetun-ymmartaminen-g3501-2": {
+   "pictures": [],
+   "words": [
+    "hiekka",
+    "järven"
+   ]
+  },
+  "luetun-ymmartaminen-g3501-4": {
+   "pictures": [
+    "hedgehog"
+   ],
+   "words": [
+    "kovakuoriaisia",
+    "pesän",
+    "siili",
+    "siilillä",
+    "toukkia"
+   ]
+  },
+  "luetun-ymmartaminen-g3501-5": {
+   "pictures": [
+    "autumn"
+   ],
+   "words": [
+    "auringon",
+    "koivun",
+    "oksan"
+   ]
+  },
+  "luetun-ymmartaminen-g3548-2": {
+   "pictures": [],
+   "words": [
+    "auton",
+    "autossa",
+    "kirjaa",
+    "kirjasta",
+    "kirjat",
+    "piano",
+    "viulu"
+   ]
+  },
+  "luetun-ymmartaminen-g3548-3": {
+   "pictures": [],
+   "words": [
+    "jalkapalloa",
+    "kello",
+    "kirjasta",
+    "koivu",
+    "leijona",
+    "mänty"
+   ]
+  },
+  "luetun-ymmartaminen-g3671": {
+   "pictures": [
+    "ice"
+   ],
+   "words": [
+    "järven",
+    "järvi",
+    "kalat",
+    "kansi",
+    "rannat",
+    "siltojen"
+   ]
+  },
+  "luetun-ymmartaminen-g3671-4": {
+   "pictures": [
+    "bat"
+   ],
+   "words": [
+    "lentäjä",
+    "lepakko",
+    "lepakot",
+    "sormien"
+   ]
+  },
+  "luetun-ymmartaminen-g3672-4": {
+   "pictures": [],
+   "words": [
+    "hiekka",
+    "järven"
+   ]
+  },
+  "luetun-ymmartaminen-g3672-5": {
+   "pictures": [
+    "ice"
+   ],
+   "words": [
+    "järven",
+    "järvi",
+    "kalat",
+    "kansi",
+    "korvat",
+    "rannat",
+    "siltojen"
+   ]
+  },
+  "luetun-ymmartaminen-g3684-3": {
+   "pictures": [],
+   "words": [
+    "kettu",
+    "pilviä",
+    "sade",
+    "sammakko"
+   ]
+  },
+  "luetun-ymmartaminen-g3684-4": {
+   "pictures": [],
+   "words": [
+    "bussi",
+    "kello",
+    "kelloa"
+   ]
+  },
+  "luetun-ymmartaminen-g3705-2": {
+   "pictures": [],
+   "words": [
+    "auton",
+    "peukalon",
+    "pöydältä",
+    "sateessa"
+   ]
+  },
+  "luetun-ymmartaminen-g3738-2": {
+   "pictures": [],
+   "words": [
+    "koira",
+    "koiraa",
+    "koiran",
+    "kurkkua",
+    "portilla",
+    "puhelimen"
+   ]
+  },
+  "luetun-ymmartaminen-g3738-5": {
+   "pictures": [
+    "dinosaur"
+   ],
+   "words": [
+    "dinosauruksen",
+    "dinosaurus",
+    "dinosaurusta",
+    "hintalapussa",
+    "hintalaput",
+    "kirjan",
+    "ovelle",
+    "pöydälle"
+   ]
+  },
+  "luetun-ymmartaminen-g3751-3": {
+   "pictures": [],
+   "words": [
+    "linnun",
+    "lintu",
+    "suuhun",
+    "suusta"
+   ]
+  },
+  "luetun-ymmartaminen-g3751-4": {
+   "pictures": [
+    "sailboat"
+   ],
+   "words": [
+    "laiva",
+    "suolaa",
+    "suuhun",
+    "suusta"
+   ]
+  },
+  "luetun-ymmartaminen-g3752-3": {
+   "pictures": [
+    "turtle"
+   ],
+   "words": [
+    "hiiren",
+    "hiiri",
+    "kilpikonna",
+    "kilpikonnaa",
+    "kissa",
+    "kissan",
+    "koira",
+    "koiran",
+    "nauriin",
+    "nauris"
+   ]
+  },
+  "luetun-ymmartaminen-g3752-4": {
+   "pictures": [
+    "spider"
+   ],
+   "words": [
+    "hiiren",
+    "hiiri",
+    "hämähäkki",
+    "kissa",
+    "kissan",
+    "koira",
+    "koiran",
+    "nauriin",
+    "nauris"
+   ]
+  },
+  "luetun-ymmartaminen-g3760-2": {
+   "pictures": [],
+   "words": [
+    "lautalla",
+    "museo",
+    "saarilla",
+    "saarille",
+    "taskulamppu"
+   ]
+  },
+  "luetun-ymmartaminen-g3765-2": {
+   "pictures": [],
+   "words": []
+  },
+  "luetun-ymmartaminen-g3837-3": {
+   "pictures": [],
+   "words": [
+    "hiiren",
+    "keittiössä",
+    "keksejä",
+    "lamppu",
+    "taskulampun"
+   ]
+  },
+  "luetun-ymmartaminen-g3837-4": {
+   "pictures": [],
+   "words": [
+    "kukan",
+    "kummituksen",
+    "lautanen",
+    "pöydässä"
+   ]
+  },
+  "luetun-ymmartaminen-g3970-3": {
+   "pictures": [],
+   "words": [
+    "ikkunalla",
+    "kielestä",
+    "kissa",
+    "lemmikki",
+    "metsässä",
+    "nosturia",
+    "oksalla",
+    "pöydälle",
+    "pöydän"
+   ]
+  },
+  "luetun-ymmartaminen-g3979-3": {
+   "pictures": [],
+   "words": [
+    "juusto",
+    "järvessä",
+    "kettu",
+    "ketun",
+    "suuhun",
+    "varis",
+    "varista"
+   ]
+  },
+  "luetun-ymmartaminen-g3979-4": {
+   "pictures": [],
+   "words": [
+    "kaloja",
+    "karhu",
+    "karhua",
+    "karhun",
+    "kengät",
+    "kettu",
+    "lohikäärme",
+    "lohikäärmettä",
+    "mänty",
+    "oksalle"
+   ]
+  },
+  "luetun-ymmartaminen-k742-3": {
+   "pictures": [
+    "cake",
+    "cat",
+    "owl",
+    "sock",
+    "star"
+   ],
+   "words": [
+    "ankka",
+    "kakku",
+    "kissa",
+    "lautta",
+    "metsä",
+    "metsässä",
+    "pöllö",
+    "sukka",
+    "taivaalle"
+   ]
+  },
+  "luetun-ymmartaminen-k742-4": {
+   "pictures": [
+    "baker",
+    "fish",
+    "key",
+    "orange"
+   ],
+   "words": [
+    "appelsiini",
+    "kala",
+    "leipuri",
+    "ranta",
+    "vuoren",
+    "vuori"
+   ]
+  },
+  "lukujen-hajotelmat-huonekalut-mv-k635-3": {
+   "pictures": [
+    "bed",
+    "cabinet",
+    "nightstand",
+    "stool"
+   ],
+   "words": [
+    "mukin"
+   ]
+  },
   "lukujen-hajotelmat-k243-2": {
    "pictures": [],
    "words": []
@@ -53096,6 +57517,50 @@
    "words": []
   },
   "lukujen-hajotelmat-k274": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k274-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k274-3": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k274-4": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k274-5": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k276": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-hajotelmat-k276-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-vertailu-helppo-k606-10": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-vertailu-helppo-k606-6": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-vertailu-helppo-k606-7": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-vertailu-helppo-k606-8": {
+   "pictures": [],
+   "words": []
+  },
+  "lukujen-vertailu-helppo-k606-9": {
    "pictures": [],
    "words": []
   },
@@ -53251,6 +57716,12 @@
    "pictures": [],
    "words": []
   },
+  "lukutaulu-ajoneuvot-mv-k023-4": {
+   "pictures": [
+    "suv"
+   ],
+   "words": []
+  },
   "lukutaulu-elaimet-k023": {
    "pictures": [
     "seagull"
@@ -53379,6 +57850,14 @@
    "pictures": [],
    "words": []
   },
+  "lukutaulu-k021-5": {
+   "pictures": [],
+   "words": []
+  },
+  "lukutaulu-k022": {
+   "pictures": [],
+   "words": []
+  },
   "lukutaulu-kasvot-mv-g2207-4": {
    "pictures": [
     "zebra"
@@ -53463,9 +57942,21 @@
    ],
    "words": []
   },
+  "lukutaulu-ruoka-mv-2-k019-4": {
+   "pictures": [
+    "turkey"
+   ],
+   "words": []
+  },
   "lukutaulu-ruoka-mv-g3327-2": {
    "pictures": [
     "pretzel"
+   ],
+   "words": []
+  },
+  "lukutaulu-saa-k019-3": {
+   "pictures": [
+    "umbrella"
    ],
    "words": []
   },
@@ -53478,6 +57969,12 @@
   "lukutaulu-tunteet-k023-3": {
    "pictures": [
     "scared"
+   ],
+   "words": []
+  },
+  "lukutaulu-tyokalut-k020-5": {
+   "pictures": [
+    "nut"
    ],
    "words": []
   },
@@ -54467,6 +58964,73 @@
     "sade"
    ]
   },
+  "luonnontieteen-lajittelu-k054-3": {
+   "pictures": [
+    "backpack",
+    "cat",
+    "door",
+    "glass"
+   ],
+   "words": [
+    "aurinko",
+    "ikkunan",
+    "lampulla",
+    "lasi",
+    "leikkuulauta",
+    "ovi",
+    "reppu",
+    "sadetta",
+    "silmälasit",
+    "verhot"
+   ]
+  },
+  "luonnontieteen-lajittelu-k054-4": {
+   "pictures": [
+    "book",
+    "cat",
+    "saucepan",
+    "water"
+   ],
+   "words": [
+    "kattila",
+    "keksit",
+    "kirja",
+    "lampulla",
+    "lasi",
+    "silmälasit",
+    "suurennuslasi"
+   ]
+  },
+  "luonnontieteen-lajittelu-k158-4": {
+   "pictures": [],
+   "words": [
+    "harakka",
+    "järvet",
+    "kurki",
+    "kädet",
+    "linnuista",
+    "linnut",
+    "lintu",
+    "lintuja",
+    "muurahaisia",
+    "toukkia"
+   ]
+  },
+  "luonnontieteen-lajittelu-k158-5": {
+   "pictures": [],
+   "words": [
+    "harakka",
+    "järvet",
+    "kurki",
+    "kädet",
+    "linnuista",
+    "linnut",
+    "lintu",
+    "lintuja",
+    "silmuja",
+    "toukkia"
+   ]
+  },
   "luonnontieteen-lajittelu-k201": {
    "pictures": [
     "butterfly",
@@ -54519,6 +59083,29 @@
     "vihannekset"
    ]
   },
+  "luonnontieteen-lajittelu-k202-4": {
+   "pictures": [
+    "broccoli",
+    "carrot",
+    "lettuce",
+    "strawberry"
+   ],
+   "words": [
+    "vihannekset"
+   ]
+  },
+  "luonnontieteen-lajittelu-k202-5": {
+   "pictures": [
+    "banana",
+    "lettuce",
+    "onion",
+    "orange",
+    "potato"
+   ],
+   "words": [
+    "vihannekset"
+   ]
+  },
   "luonnontieteen-lajittelu-k204-2": {
    "pictures": [
     "cat",
@@ -54543,6 +59130,63 @@
    "words": [
     "lemmikit"
    ]
+  },
+  "luonnontieteen-lajittelu-k204-4": {
+   "pictures": [
+    "cat",
+    "goldfish",
+    "gorilla",
+    "monkey",
+    "zebra"
+   ],
+   "words": [
+    "lemmikit"
+   ]
+  },
+  "luonnontieteen-lajittelu-k204-5": {
+   "pictures": [
+    "cat",
+    "dog",
+    "elephant",
+    "goldfish",
+    "gorilla",
+    "monkey"
+   ],
+   "words": [
+    "lemmikit"
+   ]
+  },
+  "luonnontieteen-lajittelu-k206-3": {
+   "pictures": [
+    "butterfly",
+    "car",
+    "helicopter",
+    "horse",
+    "turtle"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k206-4": {
+   "pictures": [
+    "bee",
+    "cat",
+    "eagle",
+    "helicopter",
+    "horse",
+    "turtle"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k206-5": {
+   "pictures": [
+    "airplane",
+    "car",
+    "eagle",
+    "helicopter",
+    "horse",
+    "turtle"
+   ],
+   "words": []
   },
   "luonnontieteen-lajittelu-k207": {
    "pictures": [
@@ -54596,6 +59240,88 @@
     "comet",
     "rainbow",
     "star"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k208-3": {
+   "pictures": [
+    "bat",
+    "comet",
+    "kite",
+    "star"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k208-4": {
+   "pictures": [
+    "comet",
+    "kite",
+    "owl",
+    "rainbow",
+    "star"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k208-5": {
+   "pictures": [
+    "bat",
+    "comet",
+    "kite",
+    "owl",
+    "rainbow"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k209": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "giraffe",
+    "goat",
+    "zebra"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k209-2": {
+   "pictures": [
+    "chicken",
+    "giraffe",
+    "horse",
+    "lion",
+    "monkey",
+    "pig"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k209-3": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "giraffe",
+    "goat",
+    "horse",
+    "zebra"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k209-4": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "giraffe",
+    "horse",
+    "pig",
+    "tiger"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k209-5": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "horse",
+    "lion",
+    "tiger"
    ],
    "words": []
   },
@@ -54667,6 +59393,38 @@
    ],
    "words": []
   },
+  "luonnontieteen-lajittelu-k211-3": {
+   "pictures": [
+    "campfire",
+    "fireplace",
+    "icicle",
+    "popsicle",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k211-4": {
+   "pictures": [
+    "barbecue",
+    "campfire",
+    "fireplace",
+    "icicle",
+    "igloo",
+    "snowman"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k211-5": {
+   "pictures": [
+    "campfire",
+    "ice",
+    "igloo",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
   "luonnontieteen-lajittelu-k212-2": {
    "pictures": [
     "apple",
@@ -54722,6 +59480,526 @@
     "house"
    ],
    "words": []
+  },
+  "luonnontieteen-lajittelu-k214-3": {
+   "pictures": [
+    "book",
+    "cup",
+    "flower",
+    "house",
+    "leaf"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k214-4": {
+   "pictures": [
+    "car",
+    "flower",
+    "house",
+    "leaf"
+   ],
+   "words": []
+  },
+  "luonnontieteen-lajittelu-k694-3": {
+   "pictures": [],
+   "words": [
+    "kottikärryt",
+    "köysi",
+    "ostoskärryt",
+    "sormet"
+   ]
+  },
+  "luonnontieteen-lajittelu-k694-4": {
+   "pictures": [],
+   "words": [
+    "keinu",
+    "köysi",
+    "lastenvaunut",
+    "sormet"
+   ]
+  },
+  "luonnontieteen-lajittelu-k724-3": {
+   "pictures": [
+    "camel",
+    "penguin",
+    "sloth",
+    "toucan"
+   ],
+   "words": [
+    "jääkarhu",
+    "jääkarhut",
+    "kameli",
+    "laiskiainen",
+    "maapallolla",
+    "pingviini",
+    "pingviinit",
+    "puhelimia",
+    "tukaani"
+   ]
+  },
+  "luonnontieteen-lajittelu-k724-4": {
+   "pictures": [
+    "camel",
+    "seal"
+   ],
+   "words": [
+    "hylje",
+    "jaguaari",
+    "jääkarhulla",
+    "jääkarhut",
+    "kameli",
+    "maapallolla",
+    "mursu",
+    "pingviinit",
+    "puhelimia"
+   ]
+  },
+  "luonnontieteen-lajittelu-k724-5": {
+   "pictures": [
+    "camel",
+    "orangutan",
+    "penguin",
+    "sloth"
+   ],
+   "words": [
+    "jääkarhut",
+    "kameli",
+    "laiskiainen",
+    "maapallolla",
+    "oranki",
+    "pingviini",
+    "pingviinit",
+    "puhelimia"
+   ]
+  },
+  "luonnontieteen-lajittelu-k745-3": {
+   "pictures": [
+    "pinecone",
+    "raspberry"
+   ],
+   "words": [
+    "koivun",
+    "kuusen",
+    "kädet",
+    "käpy",
+    "kävyt",
+    "metsän",
+    "metsästä",
+    "mustikat",
+    "männyn",
+    "oksia",
+    "oravan",
+    "suuhun"
+   ]
+  },
+  "luonnontieteen-lajittelu-k745-4": {
+   "pictures": [
+    "pinecone",
+    "raspberry"
+   ],
+   "words": [
+    "kuusen",
+    "kädet",
+    "käpy",
+    "kävyt",
+    "metsän",
+    "männyn",
+    "oksia",
+    "suuhun",
+    "tammen",
+    "vaahteran",
+    "vadelmat"
+   ]
+  },
+  "luonnontieteen-lajittelu-k745-5": {
+   "pictures": [
+    "pinecone",
+    "raspberry"
+   ],
+   "words": [
+    "koivun",
+    "kuusen",
+    "kädet",
+    "käpy",
+    "kävyt",
+    "metsän",
+    "metsästä",
+    "mustikat",
+    "oksia",
+    "oravan",
+    "suuhun",
+    "tammen"
+   ]
+  },
+  "luonnontieteen-lajittelu-k746-3": {
+   "pictures": [
+    "pinecone"
+   ],
+   "words": [
+    "käpy",
+    "lintujen",
+    "metsän",
+    "metsässä",
+    "metsään",
+    "männyn",
+    "pesistä",
+    "pesät",
+    "peukalo",
+    "peukalon",
+    "pullo",
+    "teltan",
+    "teltassa",
+    "telttaan"
+   ]
+  },
+  "luonnontieteen-lajittelu-k746-4": {
+   "pictures": [],
+   "words": [
+    "kukan",
+    "kukkia",
+    "linnun",
+    "lintujen",
+    "metsän",
+    "metsässä",
+    "metsään",
+    "pesistä",
+    "pesä",
+    "pesän",
+    "pesät",
+    "peukalo",
+    "peukalon",
+    "teltan",
+    "teltassa"
+   ]
+  },
+  "luonnontieteen-lajittelu-k746-5": {
+   "pictures": [],
+   "words": [
+    "linnun",
+    "lintujen",
+    "metsän",
+    "metsässä",
+    "metsään",
+    "oksia",
+    "pesistä",
+    "pesä",
+    "pesän",
+    "pesät",
+    "peukalo",
+    "peukalon",
+    "pullo",
+    "teltassa"
+   ]
+  },
+  "luonnontieteen-lajittelu-k829-3": {
+   "pictures": [],
+   "words": [
+    "rannan",
+    "sormilla",
+    "suuhun",
+    "suurennuslasilla",
+    "suurennuslasin"
+   ]
+  },
+  "luonnontieteen-lajittelu-k829-4": {
+   "pictures": [],
+   "words": [
+    "rannan",
+    "sormilla",
+    "suuhun",
+    "suurennuslasilla",
+    "suurennuslasin"
+   ]
+  },
+  "luonnontieteen-lajittelu-k829-5": {
+   "pictures": [],
+   "words": [
+    "rannan",
+    "sormilla",
+    "suuhun",
+    "suurennuslasilla",
+    "suurennuslasin"
+   ]
+  },
+  "luonnontieteen-lajittelu-k960-3": {
+   "pictures": [],
+   "words": [
+    "lautasia",
+    "peukalo",
+    "peukalon",
+    "tusseja",
+    "tussit"
+   ]
+  },
+  "luonnontieteen-lajittelu-k960-4": {
+   "pictures": [],
+   "words": [
+    "käsiä",
+    "peukalo",
+    "peukalon",
+    "tusseja",
+    "tussit",
+    "ämpäriä"
+   ]
+  },
+  "luonnontieteen-lajittelu-k960-5": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "käsiä",
+    "palikat",
+    "peukalo",
+    "peukalon",
+    "tusseja",
+    "tussit"
+   ]
+  },
+  "luonnontieteen-lajittelu-k964-3": {
+   "pictures": [
+    "apple",
+    "pear",
+    "potato",
+    "strawberry"
+   ],
+   "words": [
+    "kaali",
+    "mansikka",
+    "omena",
+    "peruna",
+    "päärynä",
+    "sato"
+   ]
+  },
+  "luonnontieteen-lajittelu-k964-4": {
+   "pictures": [
+    "cucumber",
+    "strawberry"
+   ],
+   "words": [
+    "kirsikat",
+    "kurkku",
+    "luumu",
+    "mansikka",
+    "punajuuri",
+    "sato"
+   ]
+  },
+  "luonnontieteen-lajittelu-k964-5": {
+   "pictures": [
+    "apple",
+    "carrot",
+    "pumpkin",
+    "radish"
+   ],
+   "words": [
+    "kaali",
+    "kirsikat",
+    "kurpitsa",
+    "omena",
+    "porkkana",
+    "retiisi",
+    "sato"
+   ]
+  },
+  "luonnontieteen-lajittelu-k971-3": {
+   "pictures": [
+    "bucket",
+    "cheese",
+    "dog",
+    "fish",
+    "goldfish"
+   ],
+   "words": [
+    "heinä",
+    "juusto",
+    "jäätelö",
+    "koira",
+    "koiraan",
+    "koiran",
+    "kultakala",
+    "kuppi",
+    "kädet",
+    "marsu",
+    "ämpäri"
+   ]
+  },
+  "luonnontieteen-lajittelu-k971-4": {
+   "pictures": [
+    "book",
+    "cat",
+    "couch",
+    "dog",
+    "rabbit"
+   ],
+   "words": [
+    "heinä",
+    "hiekkalaatikko",
+    "jäätelö",
+    "kani",
+    "kengät",
+    "kirja",
+    "kissa",
+    "kissalla",
+    "kissan",
+    "koira",
+    "koiraan",
+    "koiran",
+    "kädet",
+    "sohva"
+   ]
+  },
+  "luonnontieteen-lajittelu-k971-5": {
+   "pictures": [
+    "backpack",
+    "bucket",
+    "cat",
+    "cheese",
+    "couch",
+    "fish",
+    "rabbit"
+   ],
+   "words": [
+    "heinä",
+    "juusto",
+    "jäätelö",
+    "kani",
+    "kengät",
+    "kissa",
+    "koira",
+    "koiraan",
+    "koiran",
+    "kädet",
+    "marsu",
+    "reppu",
+    "sohva",
+    "ämpäri"
+   ]
+  },
+  "luonnontieteen-lajittelu-k973-3": {
+   "pictures": [],
+   "words": [
+    "etana",
+    "hämähäkillä",
+    "hämähäkki",
+    "jalat",
+    "jalkaa",
+    "jalkoja",
+    "kastemato",
+    "leppäkerttu",
+    "perhonen",
+    "ravun",
+    "suurennuslasilla"
+   ]
+  },
+  "luonnontieteen-lajittelu-k973-4": {
+   "pictures": [],
+   "words": [
+    "etana",
+    "hämähäkillä",
+    "hämähäkki",
+    "jalat",
+    "jalkaa",
+    "jalkoja",
+    "juoksujalkainen",
+    "kastemato",
+    "ravun",
+    "sudenkorento",
+    "suurennuslasilla"
+   ]
+  },
+  "luonnontieteen-lajittelu-k973-5": {
+   "pictures": [],
+   "words": [
+    "etana",
+    "hämähäkillä",
+    "hämähäkki",
+    "jalat",
+    "jalkaa",
+    "jalkoja",
+    "kotilo",
+    "muurahainen",
+    "perhonen",
+    "ravun",
+    "suurennuslasilla"
+   ]
+  },
+  "luonnontieteen-lajittelu-k975-3": {
+   "pictures": [
+    "fridge",
+    "robot"
+   ],
+   "words": [
+    "herätyskello",
+    "huilu",
+    "jääkaappi",
+    "kelloja",
+    "kynttilä",
+    "pistorasia",
+    "pistorasiaa",
+    "pistorasiaan",
+    "pölynimuri",
+    "taskulampussa"
+   ]
+  },
+  "luonnontieteen-lajittelu-k975-4": {
+   "pictures": [
+    "book",
+    "flashlight"
+   ],
+   "words": [
+    "herätyskello",
+    "kelloja",
+    "kirja",
+    "pesukone",
+    "pistorasia",
+    "pistorasiaa",
+    "pistorasiaan",
+    "sakset",
+    "taskulamppu",
+    "taskulampussa",
+    "televisio"
+   ]
+  },
+  "luonnontieteen-lajittelu-k975-5": {
+   "pictures": [
+    "book",
+    "iron",
+    "spoon",
+    "watch"
+   ],
+   "words": [
+    "kelloja",
+    "kirja",
+    "lusikka",
+    "pistorasia",
+    "pistorasiaa",
+    "pistorasiaan",
+    "pölynimuri",
+    "rannekello",
+    "silitysrauta",
+    "taskulampussa"
+   ]
+  },
+  "luonnontieteen-lajittelu-k994-4": {
+   "pictures": [
+    "ladder"
+   ],
+   "words": [
+    "housut",
+    "ikkunassa",
+    "letkua",
+    "metsästä",
+    "oven",
+    "ovi",
+    "ovia",
+    "paloauto",
+    "palomiehen",
+    "palomies",
+    "roskakorissa",
+    "saappaat",
+    "sammutin",
+    "tikkaat"
+   ]
   },
   "luonnontieteen-yhdistaminen-g1013-3": {
    "pictures": [
@@ -55308,6 +60586,316 @@
    ],
    "words": []
   },
+  "luonnontieteen-yhdistaminen-k213-3": {
+   "pictures": [
+    "carpenter",
+    "doctor",
+    "farmer",
+    "firefighter",
+    "hammer",
+    "ladder",
+    "thermometer",
+    "tractor",
+    "whisk"
+   ],
+   "words": []
+  },
+  "luonnontieteen-yhdistaminen-k213-4": {
+   "pictures": [
+    "book",
+    "carpenter",
+    "doctor",
+    "farmer",
+    "firefighter",
+    "hammer",
+    "ladder",
+    "teacher",
+    "thermometer",
+    "tractor"
+   ],
+   "words": []
+  },
+  "luonnontieteen-yhdistaminen-k213-5": {
+   "pictures": [
+    "book",
+    "carpenter",
+    "doctor",
+    "firefighter",
+    "gardener",
+    "hammer",
+    "ladder",
+    "rake",
+    "teacher",
+    "thermometer"
+   ],
+   "words": []
+  },
+  "luonnontieteen-yhdistaminen-k725-3": {
+   "pictures": [
+    "saucepan"
+   ],
+   "words": [
+    "kattila",
+    "moppi",
+    "ämpäri"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k725-4": {
+   "pictures": [
+    "hammer",
+    "saucepan"
+   ],
+   "words": [
+    "kattila",
+    "vasara"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k725-5": {
+   "pictures": [
+    "hammer",
+    "saucepan"
+   ],
+   "words": [
+    "kattila",
+    "moppi",
+    "tietokone",
+    "vasara",
+    "ämpäri"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k748-3": {
+   "pictures": [
+    "key",
+    "toothbrush",
+    "toothpaste"
+   ],
+   "words": [
+    "hammasharja",
+    "hammastahna",
+    "kastelukannu",
+    "pyyhe",
+    "televisio",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k748-4": {
+   "pictures": [
+    "bicycle",
+    "hammer",
+    "pencil",
+    "saucepan",
+    "stove"
+   ],
+   "words": [
+    "kattila",
+    "liesi",
+    "lyijykynä",
+    "paperi",
+    "polkupyörä",
+    "polveen",
+    "vasara",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k748-5": {
+   "pictures": [
+    "bicycle",
+    "pencil",
+    "toothbrush",
+    "toothpaste"
+   ],
+   "words": [
+    "hammasharja",
+    "hammastahna",
+    "lyijykynä",
+    "paperi",
+    "polkupyörä",
+    "pyyhe",
+    "televisio",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k896-3": {
+   "pictures": [
+    "apple",
+    "bucket",
+    "ruler"
+   ],
+   "words": [
+    "appelsiini",
+    "aurinkoon",
+    "ikkunalle",
+    "jaloissa",
+    "omena",
+    "pöydän",
+    "suurennuslasi",
+    "suurennuslasia",
+    "suurennuslasilla",
+    "viivain",
+    "viivainta",
+    "ämpäriin"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k896-4": {
+   "pictures": [
+    "apple",
+    "ruler"
+   ],
+   "words": [
+    "appelsiini",
+    "aurinkoon",
+    "ikkunalle",
+    "omena",
+    "pöydän",
+    "suurennuslasi",
+    "suurennuslasia",
+    "suurennuslasilla",
+    "viivain",
+    "viivainta"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k963-3": {
+   "pictures": [
+    "fox"
+   ],
+   "words": [
+    "joutsenista",
+    "karhu",
+    "kettu",
+    "kotilo",
+    "kurki",
+    "orava",
+    "pääskynen",
+    "sammakko"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k963-4": {
+   "pictures": [],
+   "words": [
+    "harakka",
+    "joutsenista",
+    "karhu",
+    "kotilo",
+    "orava",
+    "pääskynen"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k963-5": {
+   "pictures": [
+    "bat",
+    "hedgehog"
+   ],
+   "words": [
+    "joutsenista",
+    "karhu",
+    "lepakko",
+    "orava",
+    "pääskynen",
+    "siili"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k967-4": {
+   "pictures": [
+    "rabbit"
+   ],
+   "words": [
+    "ankan",
+    "kanin",
+    "lamppu",
+    "lamppua",
+    "lampun",
+    "lampusta",
+    "peukalo",
+    "pöydälle",
+    "silmiin",
+    "taskulampulla"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k967-5": {
+   "pictures": [
+    "rabbit"
+   ],
+   "words": [
+    "ankan",
+    "kanin",
+    "lamppu",
+    "lamppua",
+    "lampun",
+    "lampusta",
+    "peukalo",
+    "pöydälle",
+    "silmiin",
+    "taskulampulla"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k976-3": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "korva",
+    "muki",
+    "tuoli",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k976-4": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "sukka",
+    "tuoli",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k976-5": {
+   "pictures": [],
+   "words": [
+    "kirja",
+    "korva",
+    "kynä",
+    "muki",
+    "vasaraa"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k990-3": {
+   "pictures": [
+    "fox"
+   ],
+   "words": [
+    "hirvellä",
+    "hirven",
+    "hirvi",
+    "kettu",
+    "ketun",
+    "metsässä",
+    "orava",
+    "oravan",
+    "pesälle",
+    "varis",
+    "varpaita"
+   ]
+  },
+  "luonnontieteen-yhdistaminen-k990-4": {
+   "pictures": [
+    "dog",
+    "fox"
+   ],
+   "words": [
+    "hirvellä",
+    "hirvi",
+    "kettu",
+    "ketun",
+    "koira",
+    "koiran",
+    "metsässä",
+    "orava",
+    "pesälle",
+    "variksen",
+    "varis",
+    "varpaat",
+    "varpaita"
+   ]
+  },
   "lydering-i-supermarkedet-g1312": {
    "pictures": [
     "melon",
@@ -55613,6 +61201,145 @@
     "hval"
    ]
   },
+  "maarien-vertailu-hedelmat-k009": {
+   "pictures": [
+    "cranberry",
+    "lemon",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "maarien-vertailu-hyonteiset-ja-otokat-k641-4": {
+   "pictures": [
+    "ant",
+    "bee",
+    "butterfly",
+    "centipede",
+    "cricket",
+    "dragonfly",
+    "slug",
+    "snail",
+    "spider"
+   ],
+   "words": []
+  },
+  "maarien-vertailu-k150": {
+   "pictures": [],
+   "words": [
+    "ikkunasta",
+    "kädet",
+    "linnuille",
+    "linnun",
+    "linnusta",
+    "linnut",
+    "lintua",
+    "lintuja",
+    "lintuun",
+    "paperille",
+    "sormi"
+   ]
+  },
+  "maarien-vertailu-k150-2": {
+   "pictures": [],
+   "words": [
+    "harakka",
+    "harakkaa",
+    "höyhenissä",
+    "kädet",
+    "linnuille",
+    "linnun",
+    "linnut",
+    "lintua",
+    "lintuja",
+    "lintujen",
+    "lintuun",
+    "oksalle",
+    "sormi"
+   ]
+  },
+  "maarien-vertailu-k150-3": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "linnuille",
+    "linnun",
+    "linnut",
+    "lintu",
+    "lintua",
+    "lintuja",
+    "lintuun",
+    "silmät",
+    "sormi"
+   ]
+  },
+  "maarien-vertailu-k150-4": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "linnuille",
+    "linnun",
+    "linnut",
+    "lintu",
+    "lintua",
+    "lintuja",
+    "lintuun",
+    "sormi"
+   ]
+  },
+  "maarien-vertailu-k150-5": {
+   "pictures": [],
+   "words": [
+    "harakkaa",
+    "huivin",
+    "kädet",
+    "linnuille",
+    "linnun",
+    "linnut",
+    "lintu",
+    "lintua",
+    "lintuja",
+    "lintuun",
+    "sormi"
+   ]
+  },
+  "maarien-vertailu-k966-4": {
+   "pictures": [
+    "apple",
+    "banana",
+    "crayons",
+    "pear",
+    "swing"
+   ],
+   "words": [
+    "banaani",
+    "hiekkalaatikko",
+    "jalkapallo",
+    "keinu",
+    "liukumäki",
+    "metsä",
+    "omena",
+    "päärynä"
+   ]
+  },
+  "maarien-vertailu-k966-5": {
+   "pictures": [
+    "apple",
+    "banana",
+    "crayons",
+    "strawberry",
+    "swing"
+   ],
+   "words": [
+    "banaani",
+    "hiekkalaatikko",
+    "jalkapallo",
+    "keinu",
+    "liukumäki",
+    "mansikka",
+    "metsä",
+    "omena"
+   ]
+  },
   "maarien-vertailu-keittio-mv-k641-3": {
    "pictures": [
     "bottle",
@@ -55640,6 +61367,21 @@
     "tape",
     "teacher",
     "whiteboard"
+   ],
+   "words": []
+  },
+  "maarien-vertailu-tyokalut-mv-k641-5": {
+   "pictures": [
+    "axe",
+    "bolt",
+    "hammer",
+    "handsaw",
+    "ladder",
+    "pickaxe",
+    "screwdriver",
+    "sickle",
+    "wheelbarrow",
+    "wrench"
    ],
    "words": []
   },
@@ -58408,6 +64150,39 @@
    ],
    "words": []
   },
+  "mika-ei-kuulu-g3442-4": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "keinutuoli",
+    "keitto",
+    "kuorma auto",
+    "leipä",
+    "leppäkerttu",
+    "lintu",
+    "nukke",
+    "sadetakki",
+    "sämpylä",
+    "takki",
+    "tuoli"
+   ]
+  },
+  "mika-ei-kuulu-g3442-5": {
+   "pictures": [],
+   "words": [
+    "koira",
+    "kulho",
+    "kuppi",
+    "lasi",
+    "lautanen",
+    "lintu",
+    "majakka",
+    "moottorisaha",
+    "mänty",
+    "nukke",
+    "uinti"
+   ]
+  },
   "milieux-de-vie-des-animaux-g1876-3": {
    "pictures": [
     "grass"
@@ -58788,6 +64563,231 @@
     "repussa"
    ]
   },
+  "mina-itse-k156-4": {
+   "pictures": [],
+   "words": [
+    "ikkunalle",
+    "kynttilät",
+    "kynttilää"
+   ]
+  },
+  "mina-itse-k750-3": {
+   "pictures": [
+    "airplane",
+    "banana",
+    "beanie",
+    "bus",
+    "dress",
+    "hoodie",
+    "rainbow",
+    "smoothie",
+    "snowflake",
+    "strawberry"
+   ],
+   "words": [
+    "banaani",
+    "bussi",
+    "huppari",
+    "lentokone",
+    "mansikka",
+    "mekko",
+    "mustikka",
+    "pipo",
+    "pirtelöön",
+    "sateenkaari",
+    "ukkonen"
+   ]
+  },
+  "mina-itse-k750-4": {
+   "pictures": [
+    "apple",
+    "blocks",
+    "car",
+    "kite",
+    "piano",
+    "smoothie",
+    "strawberry",
+    "trumpet",
+    "violin"
+   ],
+   "words": [
+    "auto",
+    "leija",
+    "mansikka",
+    "mustikka",
+    "omena",
+    "palikat",
+    "piano",
+    "pirtelöön",
+    "trumpetti",
+    "viulu"
+   ]
+  },
+  "mina-itse-k750-5": {
+   "pictures": [
+    "bicycle",
+    "bucket",
+    "bus"
+   ],
+   "words": [
+    "bussi",
+    "jalkapalloa",
+    "keitto",
+    "nukella",
+    "polkupyörä",
+    "puuro",
+    "ranta"
+   ]
+  },
+  "mina-itse-k770": {
+   "pictures": [],
+   "words": [
+    "lautaselle",
+    "paperin",
+    "paperista",
+    "silmät",
+    "suu"
+   ]
+  },
+  "mina-itse-k770-2": {
+   "pictures": [],
+   "words": [
+    "paperin"
+   ]
+  },
+  "mina-itse-k770-3": {
+   "pictures": [],
+   "words": [
+    "ikkuna",
+    "paperin",
+    "tyyny"
+   ]
+  },
+  "mina-itse-k770-4": {
+   "pictures": [],
+   "words": [
+    "jalat",
+    "paperin"
+   ]
+  },
+  "mina-itse-k770-5": {
+   "pictures": [],
+   "words": [
+    "paperin"
+   ]
+  },
+  "mina-itse-k887-2": {
+   "pictures": [
+    "airplane",
+    "apple",
+    "beanie",
+    "bicycle",
+    "bus",
+    "dress",
+    "guitar",
+    "hoodie",
+    "pajamas",
+    "piano",
+    "raspberry",
+    "smoothie",
+    "strawberry",
+    "violin"
+   ],
+   "words": [
+    "bussi",
+    "huppari",
+    "kitara",
+    "lentokone",
+    "mansikka",
+    "mekko",
+    "mustikka",
+    "omena",
+    "piano",
+    "pipo",
+    "pirtelöön",
+    "polkupyörä",
+    "pyjama",
+    "vadelma",
+    "viulu"
+   ]
+  },
+  "mina-itse-k887-3": {
+   "pictures": [
+    "beanie",
+    "blocks",
+    "bucket",
+    "car",
+    "doll",
+    "dress",
+    "hoodie",
+    "pajamas"
+   ],
+   "words": [
+    "auto",
+    "huppari",
+    "mekko",
+    "metsä",
+    "nukke",
+    "palikat",
+    "pipo",
+    "puuro",
+    "pyjama",
+    "ranta",
+    "voileipä"
+   ]
+  },
+  "mina-itse-k887-4": {
+   "pictures": [
+    "airplane",
+    "bed",
+    "bicycle",
+    "bucket",
+    "bus",
+    "rainbow",
+    "rainy",
+    "snowflake"
+   ],
+   "words": [
+    "bussi",
+    "jalkapalloa",
+    "lentokone",
+    "metsä",
+    "polkupyörä",
+    "ranta",
+    "sade",
+    "sateenkaari",
+    "sänky",
+    "ukkonen"
+   ]
+  },
+  "mina-itse-k887-5": {
+   "pictures": [
+    "apple",
+    "banana",
+    "blocks",
+    "car",
+    "drum",
+    "guitar",
+    "kite",
+    "raspberry",
+    "smoothie",
+    "strawberry",
+    "trumpet"
+   ],
+   "words": [
+    "auto",
+    "banaani",
+    "kitara",
+    "leija",
+    "mansikka",
+    "omena",
+    "palikat",
+    "pirtelöön",
+    "rumpu",
+    "trumpetti",
+    "vadelma"
+   ]
+  },
   "mittaaminen-ajoneuvot-g1140": {
    "pictures": [
     "motorcycle",
@@ -58892,6 +64892,30 @@
    ],
    "words": []
   },
+  "mittaaminen-k135-3": {
+   "pictures": [
+    "book",
+    "dice",
+    "leaf",
+    "orange"
+   ],
+   "words": [
+    "appelsiini",
+    "kirja",
+    "muki",
+    "päissä"
+   ]
+  },
+  "mittaaminen-k956-3": {
+   "pictures": [],
+   "words": [
+    "kynä",
+    "lusikka",
+    "nauha",
+    "palikat",
+    "päähän"
+   ]
+  },
   "mittaaminen-leipomo-g2261-5": {
    "pictures": [
     "baguette",
@@ -58907,6 +64931,26 @@
    "pictures": [
     "clock",
     "stapler"
+   ],
+   "words": []
+  },
+  "mittaaminen-merielama-k038-4": {
+   "pictures": [
+    "crab",
+    "manatee",
+    "shrimp",
+    "whale"
+   ],
+   "words": []
+  },
+  "mittaaminen-metsan-elaimet-k038-3": {
+   "pictures": [
+    "beaver",
+    "chipmunk",
+    "fox",
+    "mouse",
+    "rabbit",
+    "wolf"
    ],
    "words": []
   },
@@ -60541,6 +66585,14 @@
   "murtoluvut-g3319-6": {
    "pictures": [],
    "words": []
+  },
+  "murtoluvut-k087-3": {
+   "pictures": [],
+   "words": [
+    "omena",
+    "paperin",
+    "veitsi"
+   ]
   },
   "murtoluvut-kodin-ymparilla-g2233-3": {
    "pictures": [
@@ -64412,6 +70464,14 @@
    "pictures": [],
    "words": []
   },
+  "numeroiden-kirjoittaminen-k237-11-9": {
+   "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-k237-12-10": {
+   "pictures": [],
+   "words": []
+  },
   "numeroiden-kirjoittaminen-k237-2-0": {
    "pictures": [],
    "words": []
@@ -64422,6 +70482,31 @@
   },
   "numeroiden-kirjoittaminen-k237-4-2": {
    "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-k237-6-4": {
+   "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-k237-7-5": {
+   "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-k237-8-6": {
+   "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-k237-9-7": {
+   "pictures": [],
+   "words": []
+  },
+  "numeroiden-kirjoittaminen-sairaala-k467-2": {
+   "pictures": [
+    "doctor",
+    "stethoscope",
+    "stretcher",
+    "wheelchair"
+   ],
    "words": []
   },
   "odd-and-even-g1351": {
@@ -64570,6 +70655,19 @@
     "sänky"
    ]
   },
+  "oikeinkirjoitus-g2006-3": {
+   "pictures": [],
+   "words": [
+    "autolla",
+    "hiiri",
+    "järvellä",
+    "kukka",
+    "kynät",
+    "lintu",
+    "maljakossa",
+    "veneessä"
+   ]
+  },
   "oikeinkirjoitus-g2315-2": {
    "pictures": [
     "caterpillar",
@@ -64629,6 +70727,35 @@
     "vasara"
    ]
   },
+  "oikeinkirjoitus-g2704-4": {
+   "pictures": [
+    "butterfly",
+    "cat",
+    "frog",
+    "giraffe",
+    "mitten",
+    "pencil",
+    "pineapple",
+    "tooth"
+   ],
+   "words": [
+    "ananas",
+    "hammas",
+    "hevonen",
+    "hiiri",
+    "kameli",
+    "kinnas",
+    "kirahvi",
+    "kissa",
+    "kynä",
+    "lammas",
+    "pannu",
+    "perhonen",
+    "sammakko",
+    "susi",
+    "tonnikala"
+   ]
+  },
   "oikeinkirjoitus-g2706-4": {
    "pictures": [],
    "words": [
@@ -64653,6 +70780,171 @@
     "käsi",
     "oksista",
     "uuni"
+   ]
+  },
+  "oikeinkirjoitus-g3014-3": {
+   "pictures": [],
+   "words": [
+    "bussi",
+    "kielen",
+    "kieliä",
+    "laiva",
+    "mansikat",
+    "metsässä",
+    "munat",
+    "pannukakun",
+    "rannasta",
+    "rantaan"
+   ]
+  },
+  "oikeinkirjoitus-g3014-4": {
+   "pictures": [],
+   "words": [
+    "keittiössä",
+    "keittiöstä",
+    "kielen",
+    "kieliä",
+    "kupin",
+    "kuusen",
+    "lautaset",
+    "oksalla",
+    "oksalta",
+    "pöllö",
+    "pöydälle",
+    "pöydällä",
+    "saarelta",
+    "teltassa",
+    "telttaan"
+   ]
+  },
+  "oikeinkirjoitus-g3014-5": {
+   "pictures": [],
+   "words": [
+    "auton",
+    "kello",
+    "kielen",
+    "kieliä",
+    "penkille",
+    "penkillä",
+    "rannasta",
+    "rantaan",
+    "saaresta"
+   ]
+  },
+  "oikeinkirjoitus-g3016-3": {
+   "pictures": [],
+   "words": [
+    "kenguruita",
+    "kirjoja",
+    "koira",
+    "koiria",
+    "kukkia",
+    "leipiä",
+    "leipä",
+    "lilja",
+    "papukaija"
+   ]
+  },
+  "oikeinkirjoitus-g3016-4": {
+   "pictures": [],
+   "words": [
+    "kalasta",
+    "kirjoja",
+    "kukkia",
+    "lilja",
+    "papukaija"
+   ]
+  },
+  "oikeinkirjoitus-g3016-5": {
+   "pictures": [],
+   "words": [
+    "kirjoja",
+    "kukkia",
+    "laiva",
+    "laivoja",
+    "lilja",
+    "papukaija"
+   ]
+  },
+  "oikeinkirjoitus-g3017-2": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "auto",
+    "kala",
+    "koira",
+    "ovi",
+    "päätä",
+    "t paita"
+   ]
+  },
+  "oikeinkirjoitus-g3017-4": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "auto",
+    "koira",
+    "kuorma auto",
+    "paloauto",
+    "päätä",
+    "sade"
+   ]
+  },
+  "oikeinkirjoitus-g3017-5": {
+   "pictures": [],
+   "words": [
+    "aita",
+    "aurinko",
+    "auto",
+    "autotalli",
+    "kala",
+    "keitto",
+    "päätä",
+    "uinti",
+    "wc paperi"
+   ]
+  },
+  "oikeinkirjoitus-g3154-3": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "auton",
+    "hirvi",
+    "kukan",
+    "kukka",
+    "kupin",
+    "kuppi",
+    "penkin",
+    "pöydältä"
+   ]
+  },
+  "oikeinkirjoitus-g3154-4": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "auton",
+    "kissa",
+    "kissalle",
+    "kukan",
+    "kukka",
+    "sukan",
+    "sukka"
+   ]
+  },
+  "oikeinkirjoitus-g3770-4": {
+   "pictures": [],
+   "words": [
+    "köyden",
+    "köydestä",
+    "verkossa"
+   ]
+  },
+  "oikeinkirjoitus-g3770-5": {
+   "pictures": [],
+   "words": [
+    "pipon",
+    "takki",
+    "verkossa"
    ]
   },
   "operations-posees-g2255-3": {
@@ -66310,6 +72602,10 @@
    "words": []
   },
   "paikka-arvo-k627": {
+   "pictures": [],
+   "words": []
+  },
+  "paikka-arvo-k627-3": {
    "pictures": [],
    "words": []
   },
@@ -68818,6 +75114,59 @@
     "vasikalla"
    ]
   },
+  "perhosen-ja-sammakon-kehitysvaiheet-k996-3": {
+   "pictures": [
+    "carrot",
+    "cheese"
+   ],
+   "words": [
+    "juusto",
+    "kastemato",
+    "munasta",
+    "munat",
+    "perhonen",
+    "perhoseksi",
+    "perhosia",
+    "porkkana",
+    "toukaksi",
+    "toukasta",
+    "toukat",
+    "toukka"
+   ]
+  },
+  "perhosen-ja-sammakon-kehitysvaiheet-k996-4": {
+   "pictures": [
+    "apple"
+   ],
+   "words": [
+    "munasta",
+    "munat",
+    "omena",
+    "perhonen",
+    "perhoseksi",
+    "perhosia",
+    "toukaksi",
+    "toukasta",
+    "toukat",
+    "toukka"
+   ]
+  },
+  "perhosen-ja-sammakon-kehitysvaiheet-k996-5": {
+   "pictures": [],
+   "words": [
+    "kastemato",
+    "kukista",
+    "munasta",
+    "munat",
+    "perhonen",
+    "perhoseksi",
+    "perhosia",
+    "toukaksi",
+    "toukasta",
+    "toukat",
+    "toukka"
+   ]
+  },
   "personlige-pronomen-g1352-3": {
    "pictures": [
     "author",
@@ -69747,6 +76096,192 @@
    "pictures": [],
    "words": []
   },
+  "piirra-vaihe-vaiheelta-k396": {
+   "pictures": [],
+   "words": [
+    "kissa"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-14": {
+   "pictures": [],
+   "words": [
+    "kilpikonna"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-15": {
+   "pictures": [],
+   "words": [
+    "pingviini"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-16": {
+   "pictures": [],
+   "words": [
+    "ankka"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-17": {
+   "pictures": [],
+   "words": [
+    "hevonen"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-18": {
+   "pictures": [],
+   "words": [
+    "rumpu"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-20": {
+   "pictures": [],
+   "words": [
+    "hummeri"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-21": {
+   "pictures": [],
+   "words": [
+    "jäätelöannos"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k396-22": {
+   "pictures": [],
+   "words": [
+    "peura"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k401": {
+   "pictures": [],
+   "words": [
+    "koira"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k401-10": {
+   "pictures": [],
+   "words": [
+    "kala"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k401-11": {
+   "pictures": [],
+   "words": [
+    "sieni"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k401-8": {
+   "pictures": [],
+   "words": [
+    "pesukarhu"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k401-9": {
+   "pictures": [],
+   "words": [
+    "koala"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k402": {
+   "pictures": [],
+   "words": [
+    "kani",
+    "kanin",
+    "kynällä"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k402-10": {
+   "pictures": [],
+   "words": [
+    "kynällä"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k402-11": {
+   "pictures": [],
+   "words": [
+    "kynällä",
+    "sieni"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k402-8": {
+   "pictures": [],
+   "words": [
+    "kynällä",
+    "rumpu"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k402-9": {
+   "pictures": [],
+   "words": [
+    "kynällä",
+    "pelikaani"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k403": {
+   "pictures": [],
+   "words": [
+    "hevonen",
+    "hevoseen"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k403-10": {
+   "pictures": [],
+   "words": [
+    "merihevonen"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k403-11": {
+   "pictures": [],
+   "words": []
+  },
+  "piirra-vaihe-vaiheelta-k403-12": {
+   "pictures": [],
+   "words": [
+    "poro"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k403-8": {
+   "pictures": [],
+   "words": [
+    "dinosaurus"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k403-9": {
+   "pictures": [],
+   "words": [
+    "sarvikuono"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k404": {
+   "pictures": [],
+   "words": [
+    "kala"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k404-10": {
+   "pictures": [],
+   "words": []
+  },
+  "piirra-vaihe-vaiheelta-k404-11": {
+   "pictures": [],
+   "words": [
+    "sammakko"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k404-12": {
+   "pictures": [],
+   "words": []
+  },
+  "piirra-vaihe-vaiheelta-k404-8": {
+   "pictures": [],
+   "words": [
+    "vuohi"
+   ]
+  },
+  "piirra-vaihe-vaiheelta-k404-9": {
+   "pictures": [],
+   "words": [
+    "lehmä"
+   ]
+  },
   "pisteesta-pisteeseen-g1285": {
    "pictures": [],
    "words": []
@@ -69827,6 +76362,10 @@
    "pictures": [],
    "words": []
   },
+  "pisteesta-pisteeseen-k285-10": {
+   "pictures": [],
+   "words": []
+  },
   "pisteesta-pisteeseen-k285-2": {
    "pictures": [],
    "words": []
@@ -69840,6 +76379,22 @@
    "words": []
   },
   "pisteesta-pisteeseen-k285-5": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k285-6": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k285-7": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k285-8": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k285-9": {
    "pictures": [],
    "words": []
   },
@@ -69896,6 +76451,18 @@
    "words": []
   },
   "pisteesta-pisteeseen-k296-5": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k308-2": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k308-3": {
+   "pictures": [],
+   "words": []
+  },
+  "pisteesta-pisteeseen-k308-4": {
    "pictures": [],
    "words": []
   },
@@ -72235,6 +78802,46 @@
     "koiran",
     "kukkaroon",
     "pullon"
+   ]
+  },
+  "rahalaskut-k139-3": {
+   "pictures": [
+    "beanie",
+    "book",
+    "car"
+   ],
+   "words": [
+    "hintalappuja",
+    "kirja",
+    "pipo"
+   ]
+  },
+  "rahalaskut-k888-4": {
+   "pictures": [
+    "cake"
+   ],
+   "words": [
+    "esiliinasta",
+    "hintalappua",
+    "korvapuusti",
+    "piirakat",
+    "pöydästä",
+    "suuhun",
+    "sämpylät"
+   ]
+  },
+  "rahalaskut-k888-5": {
+   "pictures": [
+    "cake"
+   ],
+   "words": [
+    "esiliinasta",
+    "hintalappua",
+    "korvapuusti",
+    "piirakat",
+    "pöydästä",
+    "suuhun",
+    "sämpylät"
    ]
   },
   "rakna-bilder-djur-k007": {
@@ -76921,6 +83528,134 @@
     "ranta"
    ]
   },
+  "riimisanat-g3158-3": {
+   "pictures": [],
+   "words": [
+    "aallot",
+    "järven",
+    "järvi",
+    "kala",
+    "laulajan",
+    "rannalla",
+    "sormet"
+   ]
+  },
+  "riimisanat-g3158-4": {
+   "pictures": [],
+   "words": [
+    "härkä",
+    "keittiössä",
+    "kirja",
+    "kirves",
+    "kissa",
+    "kukko",
+    "toukka"
+   ]
+  },
+  "riimisanat-g3755-2": {
+   "pictures": [
+    "cat"
+   ],
+   "words": [
+    "kala",
+    "kieli",
+    "kissa",
+    "kukko",
+    "lamput",
+    "riippumatossa",
+    "silmät"
+   ]
+  },
+  "riimisanat-k187-3": {
+   "pictures": [
+    "banana",
+    "car",
+    "clock",
+    "faucet",
+    "flower",
+    "key",
+    "lock",
+    "spoon",
+    "whale"
+   ],
+   "words": [
+    "auto",
+    "banaani",
+    "hana",
+    "kana",
+    "kannu",
+    "keittiössä",
+    "kello",
+    "kukka",
+    "kukko",
+    "laiva",
+    "lukko",
+    "lusikka",
+    "maton",
+    "metsä",
+    "pannu",
+    "portin",
+    "portissa",
+    "sukan",
+    "sukka",
+    "valas"
+   ]
+  },
+  "riimisanat-k187-4": {
+   "pictures": [
+    "apple",
+    "drum",
+    "fish",
+    "house",
+    "island",
+    "leaf",
+    "spoon"
+   ],
+   "words": [
+    "järvi",
+    "kala",
+    "kannu",
+    "keittiössä",
+    "kuu",
+    "lusikka",
+    "metsä",
+    "metsän",
+    "mökki",
+    "pannu",
+    "rumpu",
+    "saari",
+    "siili",
+    "taivaalla"
+   ]
+  },
+  "riimisanat-k187-5": {
+   "pictures": [
+    "apple",
+    "bear",
+    "car",
+    "cat",
+    "faucet",
+    "house",
+    "shoe",
+    "sun"
+   ],
+   "words": [
+    "aurinko",
+    "auto",
+    "hana",
+    "jalassa",
+    "kana",
+    "karhu",
+    "kenkä",
+    "kettu",
+    "kissa",
+    "muna",
+    "omena",
+    "ovella",
+    "penkillä",
+    "sade"
+   ]
+  },
   "riimisanat-k352": {
    "pictures": [
     "banana",
@@ -77018,6 +83753,51 @@
     "waffle"
    ],
    "words": []
+  },
+  "riimisanat-k910-3": {
+   "pictures": [],
+   "words": [
+    "hiiri",
+    "kielen",
+    "kielillä",
+    "kirkkoon",
+    "leijaa",
+    "penkkiin",
+    "pilvi",
+    "polvelle",
+    "polvelta",
+    "varsalla"
+   ]
+  },
+  "riimisanat-k910-4": {
+   "pictures": [],
+   "words": [
+    "hiiri",
+    "kielen",
+    "kielillä",
+    "kirkkoon",
+    "penkkiin",
+    "polvelle",
+    "polvelta",
+    "pää",
+    "varsalla"
+   ]
+  },
+  "riimisanat-k910-5": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "kielen",
+    "kielillä",
+    "kirkkoon",
+    "kuu",
+    "leijaa",
+    "penkkiin",
+    "pilvi",
+    "polvelle",
+    "polvelta",
+    "varsalla"
+   ]
   },
   "rijmwoorden-g1309": {
    "pictures": [
@@ -78419,6 +85199,86 @@
     "poliisi",
     "rantaan",
     "sade"
+   ]
+  },
+  "saatilat-k690-3": {
+   "pictures": [
+    "mittens",
+    "raincoat",
+    "rainy",
+    "sunny",
+    "sunscreen",
+    "t-shirt",
+    "umbrella"
+   ],
+   "words": [
+    "aurinkohattu",
+    "aurinkovoide",
+    "ikkunasta",
+    "jalat",
+    "kumisaappaat",
+    "lapaset",
+    "pipo",
+    "pyyhe",
+    "sadetakki",
+    "sateenvarjo",
+    "t paita",
+    "tohvelit",
+    "villapaita"
+   ]
+  },
+  "saatilat-k690-4": {
+   "pictures": [
+    "beanie",
+    "hot",
+    "mittens",
+    "raincoat",
+    "rainy",
+    "shorts",
+    "sunscreen",
+    "swimsuit",
+    "t-shirt"
+   ],
+   "words": [
+    "aurinkovoide",
+    "ikkunasta",
+    "jalat",
+    "kumisaappaat",
+    "lapaset",
+    "pipo",
+    "sadetakki",
+    "shortsit",
+    "t paita",
+    "uimapuku",
+    "villapaita"
+   ]
+  },
+  "saatilat-k690-5": {
+   "pictures": [
+    "beanie",
+    "hot",
+    "mittens",
+    "raincoat",
+    "rainy",
+    "sandals",
+    "shorts",
+    "sunscreen",
+    "umbrella"
+   ],
+   "words": [
+    "aurinkohattu",
+    "aurinkovoide",
+    "ikkunasta",
+    "jalat",
+    "kumisaappaat",
+    "lapaset",
+    "pipo",
+    "sadetakki",
+    "sandaalit",
+    "sateenvarjo",
+    "shortsit",
+    "talvitakki",
+    "villapaita"
    ]
   },
   "sachaufgaben-backerei-g2510-2": {
@@ -79927,6 +86787,21 @@
     "steckdose"
    ]
   },
+  "salakirjoitus-k857-3": {
+   "pictures": [
+    "airplane",
+    "car",
+    "carrot",
+    "drum",
+    "key",
+    "umbrella"
+   ],
+   "words": [
+    "kissa",
+    "takki",
+    "tomaatti"
+   ]
+  },
   "samenstellingen-g1602-3": {
    "pictures": [
     "bag",
@@ -81045,6 +87920,18 @@
     "sitruunaa"
    ]
   },
+  "sanalliset-tehtavat-k821-3": {
+   "pictures": [
+    "fish",
+    "pinecone"
+   ],
+   "words": [
+    "kalaa",
+    "kynä",
+    "käpyä",
+    "sormia"
+   ]
+  },
   "sanalliset-tehtavat-keittiovalineet-g2512-4": {
    "pictures": [
     "cup",
@@ -81340,6 +88227,213 @@
     "porkkanaa"
    ]
   },
+  "sanaluokat-g2983-3": {
+   "pictures": [],
+   "words": [
+    "hiiri",
+    "kaakaota",
+    "kynällä",
+    "pöydän",
+    "sänky"
+   ]
+  },
+  "sanaluokat-g2983-4": {
+   "pictures": [],
+   "words": [
+    "kukka",
+    "kuu",
+    "maljakossa",
+    "omenan",
+    "sillalla",
+    "sängyssä",
+    "taivaalla"
+   ]
+  },
+  "sanaluokat-g3013-4": {
+   "pictures": [],
+   "words": [
+    "joki",
+    "kielessä",
+    "kielet",
+    "kieli",
+    "koira",
+    "laiva",
+    "saari"
+   ]
+  },
+  "sanaluokat-g3013-5": {
+   "pictures": [],
+   "words": [
+    "aasia",
+    "joki",
+    "järvi",
+    "kielessä",
+    "kielet",
+    "kieli",
+    "papukaija",
+    "planeetta",
+    "venus"
+   ]
+  },
+  "sanaluokat-g3015-3": {
+   "pictures": [],
+   "words": [
+    "autossa",
+    "ikkuna",
+    "ikkunaa",
+    "jalka",
+    "jalkaa",
+    "kakussa",
+    "kissaa",
+    "kupissa",
+    "kynttilä",
+    "kynttilää",
+    "lusikka",
+    "muna",
+    "munaa",
+    "muurahaisella",
+    "omena",
+    "omenaa",
+    "takki",
+    "takkia",
+    "varis",
+    "varista",
+    "vihko",
+    "vihkoa"
+   ]
+  },
+  "sanaluokat-g3015-4": {
+   "pictures": [],
+   "words": [
+    "hotellissa",
+    "kalenterissa",
+    "kaulakorussa",
+    "kirjekuoressa",
+    "kissaa",
+    "kynä",
+    "kynää",
+    "lumiukolla",
+    "nenä",
+    "omena",
+    "omenaa",
+    "pöydän",
+    "takissa",
+    "tuoli",
+    "tuolia"
+   ]
+  },
+  "sanaluokat-g3015-5": {
+   "pictures": [],
+   "words": [
+    "kakkuun",
+    "kello",
+    "kissaa",
+    "koira",
+    "koiraa",
+    "kukka",
+    "laivassa",
+    "lasi",
+    "lasia",
+    "maljakossa",
+    "mitali",
+    "mitalia",
+    "omena",
+    "omenaa",
+    "rannalla",
+    "sohvalla",
+    "vene",
+    "venettä"
+   ]
+  },
+  "sanaluokat-g3657-3": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "norsu",
+    "traktori",
+    "vuori"
+   ]
+  },
+  "sanaluokat-g3657-4": {
+   "pictures": [],
+   "words": [
+    "tammi",
+    "vene"
+   ]
+  },
+  "sanaluokat-g3657-5": {
+   "pictures": [],
+   "words": [
+    "kirahvi"
+   ]
+  },
+  "sanaluokat-g3743-3": {
+   "pictures": [],
+   "words": [
+    "aidalla",
+    "kettu",
+    "metsän",
+    "varista"
+   ]
+  },
+  "sanaluokat-g3743-4": {
+   "pictures": [],
+   "words": [
+    "keittiössä",
+    "sämpylää"
+   ]
+  },
+  "sanaluokat-g3743-5": {
+   "pictures": [],
+   "words": [
+    "enkeli",
+    "lumiukkoa"
+   ]
+  },
+  "sanaluokat-g3971-3": {
+   "pictures": [],
+   "words": [
+    "kissa",
+    "koira",
+    "sateenvarjon",
+    "taivas",
+    "tuolit"
+   ]
+  },
+  "sanaluokat-kukat-g2285-6": {
+   "pictures": [
+    "carnation",
+    "forsythia",
+    "hydrangea"
+   ],
+   "words": [
+    "hortensia",
+    "neilikka",
+    "onnenpensas"
+   ]
+  },
+  "sanaluokat-leirielama-g2285-4": {
+   "pictures": [
+    "moon",
+    "pinecone"
+   ],
+   "words": [
+    "kuu",
+    "käpy",
+    "vuori"
+   ]
+  },
+  "sanaluokat-tyokalut-g2285-5": {
+   "pictures": [
+    "ladder",
+    "pliers"
+   ],
+   "words": [
+    "naula",
+    "pihdit",
+    "tikkaat"
+   ]
+  },
   "sananrakennus-g2642-3": {
    "pictures": [],
    "words": [
@@ -81352,6 +88446,31 @@
     "oveen",
     "suklaa",
     "takki"
+   ]
+  },
+  "sananrakennus-g2642-4": {
+   "pictures": [],
+   "words": [
+    "kaakao",
+    "kettu",
+    "laiva",
+    "matto",
+    "metsään",
+    "mukissa",
+    "omenaa",
+    "oveen"
+   ]
+  },
+  "sananrakennus-g2642-5": {
+   "pictures": [],
+   "words": [
+    "ikkunassa",
+    "lamppu",
+    "matto",
+    "omena",
+    "omenaa",
+    "oveen",
+    "sateenvarjo"
    ]
   },
   "sananrakennus-k224-2": {
@@ -84202,6 +91321,140 @@
   "sight-words-k239-3": {
    "pictures": [],
    "words": []
+  },
+  "sijaintisanat-hedelmat-k066": {
+   "pictures": [
+    "clementine",
+    "coconut",
+    "watermelon"
+   ],
+   "words": []
+  },
+  "sijaintisanat-k199-3": {
+   "pictures": [
+    "cat"
+   ],
+   "words": [
+    "kissa",
+    "penkin",
+    "tuolin"
+   ]
+  },
+  "sijaintisanat-k199-4": {
+   "pictures": [
+    "cat"
+   ],
+   "words": [
+    "kissa",
+    "penkin",
+    "pöydän",
+    "tuolin"
+   ]
+  },
+  "sijaintisanat-k969-3": {
+   "pictures": [
+    "backpack",
+    "beanie",
+    "comb",
+    "cushion",
+    "fork",
+    "glue",
+    "lunchbox",
+    "plate",
+    "ruler",
+    "saucepan",
+    "spoon"
+   ],
+   "words": [
+    "haarukka",
+    "kampa",
+    "kattila",
+    "keittoa",
+    "kädellä",
+    "kädet",
+    "lasi",
+    "lautanen",
+    "lautasen",
+    "leipiä",
+    "liima",
+    "lusikka",
+    "pipo",
+    "pyyhe",
+    "pöydän",
+    "reppu",
+    "tyyny",
+    "veitsi",
+    "viivain"
+   ]
+  },
+  "sijaintisanat-k969-4": {
+   "pictures": [
+    "beanie",
+    "book",
+    "broom",
+    "bucket",
+    "comb",
+    "fork",
+    "glass",
+    "toast",
+    "toothbrush",
+    "whisk"
+   ],
+   "words": [
+    "haarukka",
+    "hammasharja",
+    "kampa",
+    "kirja",
+    "kädellä",
+    "kädet",
+    "lasi",
+    "lautasen",
+    "leipiä",
+    "luuta",
+    "pensseli",
+    "pipo",
+    "pyyhe",
+    "pöydän",
+    "veitsi",
+    "vispilä",
+    "ämpäri"
+   ]
+  },
+  "sijaintisanat-k969-5": {
+   "pictures": [
+    "backpack",
+    "bowl",
+    "bucket",
+    "fork",
+    "hammer",
+    "ladle",
+    "lunchbox",
+    "plate",
+    "pot",
+    "ruler"
+   ],
+   "words": [
+    "haarukka",
+    "kastelukannu",
+    "kattilasta",
+    "kauha",
+    "keittoa",
+    "kulho",
+    "kädellä",
+    "kädet",
+    "lasi",
+    "lautanen",
+    "lautasen",
+    "leipiä",
+    "leivälle",
+    "pöydän",
+    "reppu",
+    "sakset",
+    "vasara",
+    "veitsi",
+    "viivain",
+    "ämpäri"
+   ]
   },
   "silbenboegen-formen-g1329-4": {
    "pictures": [
@@ -92574,6 +99827,68 @@
     "maske"
    ]
   },
+  "symmetria-k992": {
+   "pictures": [],
+   "words": [
+    "kaulan",
+    "naamio",
+    "naamion",
+    "naamiota",
+    "nauhaa",
+    "paperi",
+    "pään",
+    "silmiin"
+   ]
+  },
+  "symmetria-k992-2": {
+   "pictures": [],
+   "words": [
+    "kaulan",
+    "naamio",
+    "naamion",
+    "naamiota",
+    "nauhaa",
+    "pään",
+    "silmiin"
+   ]
+  },
+  "symmetria-k992-3": {
+   "pictures": [],
+   "words": [
+    "kaulan",
+    "naamio",
+    "naamion",
+    "naamiota",
+    "nauhaa",
+    "pään",
+    "silmiin"
+   ]
+  },
+  "symmetria-k992-4": {
+   "pictures": [],
+   "words": [
+    "kaulan",
+    "kädellä",
+    "naamio",
+    "naamion",
+    "naamiota",
+    "nauhaa",
+    "pään",
+    "silmiin"
+   ]
+  },
+  "symmetria-k992-5": {
+   "pictures": [],
+   "words": [
+    "kaulan",
+    "naamio",
+    "naamion",
+    "naamiota",
+    "nauhaa",
+    "pään",
+    "silmiin"
+   ]
+  },
   "synoniemen-g1396-2": {
    "pictures": [],
    "words": []
@@ -92958,6 +100273,79 @@
   "synonyymit-g2373-6": {
    "pictures": [],
    "words": []
+  },
+  "synonyymit-g3113-2": {
+   "pictures": [],
+   "words": [
+    "autolla",
+    "heinä",
+    "kirkolle",
+    "nauhalla",
+    "savupiippua",
+    "verkossa",
+    "verkosta"
+   ]
+  },
+  "synonyymit-g3113-3": {
+   "pictures": [],
+   "words": [
+    "koivun",
+    "nauha",
+    "nauhalle"
+   ]
+  },
+  "synonyymit-g3397-2": {
+   "pictures": [],
+   "words": []
+  },
+  "synonyymit-g3397-3": {
+   "pictures": [],
+   "words": []
+  },
+  "synonyymit-k935-3": {
+   "pictures": [
+    "backpack",
+    "guitar",
+    "snowman"
+   ],
+   "words": [
+    "jalat",
+    "kitara",
+    "lumiukko",
+    "reppu",
+    "silmät"
+   ]
+  },
+  "synonyymit-k935-4": {
+   "pictures": [
+    "bus",
+    "icicle"
+   ],
+   "words": [
+    "bussi",
+    "jalalla",
+    "jääpuikko",
+    "metsä",
+    "silmät"
+   ]
+  },
+  "synonyymit-k935-5": {
+   "pictures": [
+    "backpack",
+    "guitar",
+    "swimsuit"
+   ],
+   "words": [
+    "kitara",
+    "lenkkarit",
+    "lätäkkö",
+    "lätäkön",
+    "muki",
+    "mukia",
+    "rantaan",
+    "reppu",
+    "uimapuku"
+   ]
   },
   "tableau-des-nombres-accessoires-g3326-3": {
    "pictures": [],
@@ -93973,6 +101361,90 @@
     "lusikka",
     "orava",
     "pää"
+   ]
+  },
+  "tavutus-k904-5": {
+   "pictures": [
+    "apple",
+    "book",
+    "head",
+    "house",
+    "squirrel",
+    "strawberry"
+   ],
+   "words": [
+    "kirja",
+    "mansikka",
+    "orava",
+    "pää"
+   ]
+  },
+  "tavutus-k912-3": {
+   "pictures": [
+    "bicycle",
+    "book",
+    "candle",
+    "chair",
+    "fish",
+    "flashlight",
+    "hat",
+    "lamp",
+    "ring",
+    "scarf",
+    "seagull",
+    "shelf",
+    "sun"
+   ],
+   "words": [
+    "aurinko",
+    "aurinkohattu",
+    "hattu",
+    "huivi",
+    "kala",
+    "kirja",
+    "kirjahylly",
+    "kultakala",
+    "kynttilä",
+    "lamppu",
+    "lokki",
+    "metsä",
+    "polkupyörä",
+    "sormus",
+    "taskulamppu",
+    "tuoli"
+   ]
+  },
+  "tavutus-k912-4": {
+   "pictures": [
+    "bus",
+    "campfire",
+    "candle",
+    "car",
+    "fish",
+    "flashlight",
+    "jacket",
+    "lamp",
+    "ring",
+    "seagull",
+    "snowman"
+   ],
+   "words": [
+    "auto",
+    "bussi",
+    "kala",
+    "kultakala",
+    "kynttilä",
+    "lamppu",
+    "lokki",
+    "lumiukko",
+    "nuotio",
+    "paita",
+    "paloauto",
+    "sade",
+    "sadetakki",
+    "sormus",
+    "takki",
+    "taskulamppu"
    ]
   },
   "tavutus-kevat-g1325-3": {
@@ -98760,6 +106232,16 @@
     "porte"
    ]
   },
+  "tukkimerkit-k025": {
+   "pictures": [],
+   "words": []
+  },
+  "tukkimerkit-k181-3": {
+   "pictures": [],
+   "words": [
+    "kynä"
+   ]
+  },
   "tunnetaidot-g1021-3": {
    "pictures": [],
    "words": [
@@ -98861,6 +106343,148 @@
     "reppua"
    ]
   },
+  "tunnetaidot-g3739-4": {
+   "pictures": [
+    "whiteboard"
+   ],
+   "words": [
+    "hiekka",
+    "kirjailijaan",
+    "paperia",
+    "suu"
+   ]
+  },
+  "tunnetaidot-g3739-5": {
+   "pictures": [],
+   "words": [
+    "järvestä",
+    "kirjailijaan",
+    "korviin",
+    "kädet",
+    "polvet"
+   ]
+  },
+  "tunnetaidot-k103-3": {
+   "pictures": [
+    "blocks",
+    "crown",
+    "dinosaur",
+    "dragon",
+    "dress",
+    "shorts",
+    "wand"
+   ],
+   "words": [
+    "dinosaurus",
+    "jalkapalloa",
+    "kruunu",
+    "lohikäärmeen",
+    "mekko",
+    "palikat",
+    "shortsit",
+    "tonttu"
+   ]
+  },
+  "tunnetaidot-k103-4": {
+   "pictures": [
+    "angel",
+    "backpack",
+    "black",
+    "blue",
+    "doll",
+    "purple",
+    "snowman",
+    "star",
+    "whisk"
+   ],
+   "words": [
+    "enkeli",
+    "keittiössä",
+    "köyden",
+    "lumiukko",
+    "metsään",
+    "nuken",
+    "pöydän",
+    "taskulampun",
+    "tonttu"
+   ]
+  },
+  "tunnetaidot-k103-5": {
+   "pictures": [
+    "backpack",
+    "book",
+    "crown",
+    "dragon",
+    "dress",
+    "hoodie",
+    "wand",
+    "whisk"
+   ],
+   "words": [
+    "farkut",
+    "huppari",
+    "keittiössä",
+    "kirjan",
+    "kruunu",
+    "köyden",
+    "lohikäärmeen",
+    "mekko",
+    "metsään",
+    "pöydän",
+    "taskulampun",
+    "tonttu"
+   ]
+  },
+  "tunnetaidot-k709-3": {
+   "pictures": [],
+   "words": [
+    "kielillä",
+    "kädet",
+    "peukalo",
+    "peukalon"
+   ]
+  },
+  "tunnetaidot-k709-4": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "peukalo",
+    "peukalon"
+   ]
+  },
+  "tunnetaidot-k709-5": {
+   "pictures": [],
+   "words": [
+    "kädet",
+    "peukalo",
+    "peukalon"
+   ]
+  },
+  "tunnetaidot-k713-3": {
+   "pictures": [],
+   "words": [
+    "pöytää",
+    "tussit"
+   ]
+  },
+  "tunnetaidot-k713-4": {
+   "pictures": [],
+   "words": [
+    "autolla",
+    "auton",
+    "autosta",
+    "keinun",
+    "keinusta",
+    "keksejä",
+    "keksit",
+    "ämpärin",
+    "ämpäriä"
+   ]
+  },
+  "tunnetaidot-k713-5": {
+   "pictures": [],
+   "words": []
+  },
   "tunnetaidot-k721": {
    "pictures": [],
    "words": [
@@ -98896,6 +106520,97 @@
     "keksit",
     "lautasille",
     "tuolin"
+   ]
+  },
+  "tunnetaidot-k735-4": {
+   "pictures": [],
+   "words": [
+    "peukalolla",
+    "peukalon"
+   ]
+  },
+  "tunnetaidot-k735-5": {
+   "pictures": [],
+   "words": [
+    "peukalolla",
+    "peukalon"
+   ]
+  },
+  "tunnetaidot-k786-3": {
+   "pictures": [],
+   "words": [
+    "lasi",
+    "pöydällä",
+    "takin",
+    "voileipä"
+   ]
+  },
+  "tunnetaidot-k786-4": {
+   "pictures": [],
+   "words": [
+    "kassit",
+    "lasi",
+    "polveen",
+    "polvessa",
+    "sateenvarjo",
+    "sateessa"
+   ]
+  },
+  "tunnetaidot-k786-5": {
+   "pictures": [],
+   "words": [
+    "lasi",
+    "pöydällä",
+    "sateenvarjo",
+    "sateessa",
+    "takin",
+    "voileipä"
+   ]
+  },
+  "tunnetaidot-k852-3": {
+   "pictures": [],
+   "words": [
+    "korvaan",
+    "peukalo",
+    "pyörätuolia",
+    "suu"
+   ]
+  },
+  "tunnetaidot-k852-4": {
+   "pictures": [],
+   "words": [
+    "peukalo",
+    "pyörätuolin",
+    "silmälasit",
+    "suu",
+    "tuolin"
+   ]
+  },
+  "tunnetaidot-k852-5": {
+   "pictures": [],
+   "words": [
+    "peukalo",
+    "pyörätuolia"
+   ]
+  },
+  "tunnetaidot-k870-3": {
+   "pictures": [],
+   "words": [
+    "koriin"
+   ]
+  },
+  "tunnetaidot-k870-4": {
+   "pictures": [],
+   "words": [
+    "kelkkaa",
+    "koriin",
+    "kädestä"
+   ]
+  },
+  "tunnetaidot-k870-5": {
+   "pictures": [],
+   "words": [
+    "rusetti"
    ]
   },
   "turven-k025": {
@@ -100027,6 +107742,94 @@
    ],
    "words": []
   },
+  "vastakohdat-k930-3": {
+   "pictures": [],
+   "words": [
+    "järvellä",
+    "kello",
+    "metsässä",
+    "teatterissa",
+    "vene"
+   ]
+  },
+  "vastakohdat-k930-4": {
+   "pictures": [],
+   "words": [
+    "järvellä",
+    "lintu",
+    "metsässä",
+    "pöydässä",
+    "teatterissa",
+    "vene"
+   ]
+  },
+  "vastakohdat-k930-5": {
+   "pictures": [],
+   "words": [
+    "kello",
+    "metsässä"
+   ]
+  },
+  "vastakohdat-k936-3": {
+   "pictures": [
+    "alligator",
+    "campfire",
+    "carrot",
+    "cloud",
+    "cookie",
+    "feather",
+    "hammer",
+    "house",
+    "knife",
+    "snowflake",
+    "snowman",
+    "sock",
+    "tomato"
+   ],
+   "words": [
+    "hyppynaru",
+    "höyhen",
+    "krokotiili",
+    "lumihiutale",
+    "lumiukko",
+    "nuotio",
+    "pilvi",
+    "porkkana",
+    "sukka",
+    "tomaatti",
+    "vasara",
+    "veitsi"
+   ]
+  },
+  "vastakohdat-k936-4": {
+   "pictures": [
+    "alligator",
+    "beanie",
+    "cloud",
+    "drum",
+    "feather",
+    "hammer",
+    "ice",
+    "snowman",
+    "sock",
+    "sun",
+    "tomato"
+   ],
+   "words": [
+    "aurinko",
+    "höyhen",
+    "krokotiili",
+    "lumiukko",
+    "pilvi",
+    "pipo",
+    "rumpu",
+    "sade",
+    "sukka",
+    "tomaatti",
+    "tyyny",
+    "vasara"
+   ]
+  },
   "vaxtens-delar-g1376": {
    "pictures": [],
    "words": [
@@ -100853,6 +108656,67 @@
     "fußball",
     "garten",
     "springen"
+   ]
+  },
+  "verbin-persoonamuodot-g2317-3": {
+   "pictures": [
+    "hiking",
+    "singer"
+   ],
+   "words": [
+    "metsässä",
+    "rannalla"
+   ]
+  },
+  "verbin-persoonamuodot-g2317-4": {
+   "pictures": [
+    "artist"
+   ],
+   "words": [
+    "paperille",
+    "rannalla"
+   ]
+  },
+  "verbin-persoonamuodot-g2317-5": {
+   "pictures": [
+    "artist",
+    "hiking"
+   ],
+   "words": []
+  },
+  "verbin-persoonamuodot-g3060-2": {
+   "pictures": [
+    "female-singer"
+   ],
+   "words": [
+    "ruusun"
+   ]
+  },
+  "verbin-persoonamuodot-g3060-3": {
+   "pictures": [
+    "squirrel"
+   ],
+   "words": [
+    "metsään",
+    "oksalle",
+    "oravan",
+    "vesipullon"
+   ]
+  },
+  "verbin-persoonamuodot-g3654-4": {
+   "pictures": [],
+   "words": [
+    "kengän",
+    "kirjeen",
+    "koira",
+    "laiva"
+   ]
+  },
+  "verbin-persoonamuodot-g3654-5": {
+   "pictures": [],
+   "words": [
+    "kaapin",
+    "kissa"
    ]
   },
   "verbonden-schrift-g2387-3": {
@@ -102344,6 +110208,147 @@
     "xylophone"
    ],
    "words": []
+  },
+  "viisi-aistia-k898-3": {
+   "pictures": [
+    "book",
+    "campfire",
+    "chair"
+   ],
+   "words": [
+    "aurinko",
+    "aurinkoon",
+    "kirja",
+    "kuu",
+    "kynttilä",
+    "lampun",
+    "muki",
+    "nuotio",
+    "silmiin",
+    "taskulampulla",
+    "tuoli"
+   ]
+  },
+  "viisi-aistia-k898-4": {
+   "pictures": [
+    "book",
+    "flashlight",
+    "mirror",
+    "umbrella"
+   ],
+   "words": [
+    "aurinkoon",
+    "kirja",
+    "kuu",
+    "kynttilä",
+    "lampun",
+    "nuotio",
+    "polkupyörän",
+    "sateenvarjo",
+    "silmiin",
+    "taskulamppu",
+    "taskulampulla"
+   ]
+  },
+  "viisi-aistia-k898-5": {
+   "pictures": [
+    "lamp",
+    "mirror"
+   ],
+   "words": [
+    "aurinkoon",
+    "kuu",
+    "kynttilä",
+    "lamppu",
+    "lampun",
+    "muki",
+    "nuotio",
+    "silmiin",
+    "taskulampulla"
+   ]
+  },
+  "viisi-aistia-k903-4": {
+   "pictures": [
+    "beanie",
+    "chair",
+    "clock",
+    "drum",
+    "guitar",
+    "moon",
+    "shoe",
+    "sun",
+    "trumpet"
+   ],
+   "words": [
+    "aurinko",
+    "kello",
+    "kenkä",
+    "kitara",
+    "kuu",
+    "matolta",
+    "pipo",
+    "rumpu",
+    "sade",
+    "suulla",
+    "trumpetti",
+    "tuoli",
+    "tyyny"
+   ]
+  },
+  "viisi-aistia-k903-5": {
+   "pictures": [
+    "balloon",
+    "bed",
+    "broom",
+    "door",
+    "fork",
+    "glass",
+    "hammer",
+    "pencil",
+    "rug",
+    "sailboat",
+    "scissors"
+   ],
+   "words": [
+    "haarukka",
+    "ilmapallo",
+    "kynä",
+    "lasi",
+    "luuta",
+    "matto",
+    "naula",
+    "ovi",
+    "paperi",
+    "purjevene",
+    "sakset",
+    "suulla",
+    "sänky",
+    "vasara"
+   ]
+  },
+  "viisi-aistia-k924-3": {
+   "pictures": [],
+   "words": [
+    "jalkaa",
+    "korvat",
+    "silmät"
+   ]
+  },
+  "viisi-aistia-k924-4": {
+   "pictures": [],
+   "words": [
+    "jalkaa",
+    "korvat",
+    "silmät"
+   ]
+  },
+  "viisi-aistia-k924-5": {
+   "pictures": [],
+   "words": [
+    "korvat",
+    "käsiä",
+    "silmät"
+   ]
   },
   "visual-discrimination-animals-k044": {
    "pictures": [
@@ -104610,6 +112615,51 @@
     "lampun",
     "pöydän"
    ]
+  },
+  "vuodenajat-k322-4": {
+   "pictures": [
+    "hedgehog",
+    "pool",
+    "pumpkin",
+    "skating",
+    "surfboard",
+    "tulip"
+   ],
+   "words": []
+  },
+  "vuodenajat-k322-5": {
+   "pictures": [
+    "acorn",
+    "flip-flops",
+    "pool",
+    "snowboarding",
+    "snowman",
+    "tulip"
+   ],
+   "words": []
+  },
+  "vuodenajat-k322-6": {
+   "pictures": [
+    "pumpkin",
+    "sandcastle",
+    "scarecrow",
+    "seashell",
+    "skiing",
+    "tulip"
+   ],
+   "words": []
+  },
+  "vuodenajat-k962-3": {
+   "pictures": [],
+   "words": []
+  },
+  "vuodenajat-k962-4": {
+   "pictures": [],
+   "words": []
+  },
+  "vuodenajat-k962-5": {
+   "pictures": [],
+   "words": []
   },
   "w-fragen-k927": {
    "pictures": [
@@ -107736,6 +115786,141 @@
     "puhelimia"
    ]
   },
+  "yhdistaminen-k779-3": {
+   "pictures": [
+    "cereal"
+   ],
+   "words": [
+    "haarukalla",
+    "jogurtti",
+    "kurkkuun",
+    "kädellä",
+    "kädet",
+    "lusikalla",
+    "lusikka",
+    "maito",
+    "murot"
+   ]
+  },
+  "yhdistaminen-k779-4": {
+   "pictures": [
+    "cereal"
+   ],
+   "words": [
+    "haarukalla",
+    "kurkkuun",
+    "kädellä",
+    "kädet",
+    "lusikalla",
+    "lusikka",
+    "maito",
+    "murot",
+    "taco"
+   ]
+  },
+  "yhdistaminen-k779-5": {
+   "pictures": [
+    "banana",
+    "corn"
+   ],
+   "words": [
+    "banaani",
+    "haarukalla",
+    "kurkkuun",
+    "kädellä",
+    "kädet",
+    "lusikalla",
+    "lusikka",
+    "puuro"
+   ]
+  },
+  "yhdistaminen-k871-3": {
+   "pictures": [
+    "blocks",
+    "book",
+    "bookshelf"
+   ],
+   "words": [
+    "kansi",
+    "kirja",
+    "kirjahylly",
+    "kirjan",
+    "palikat",
+    "paperi",
+    "pensselin",
+    "takki",
+    "tussin"
+   ]
+  },
+  "yhdistaminen-k871-4": {
+   "pictures": [],
+   "words": [
+    "kansi",
+    "kirjan",
+    "pensselin",
+    "saappaat",
+    "sakset",
+    "tussin"
+   ]
+  },
+  "yhdistaminen-k871-5": {
+   "pictures": [],
+   "words": [
+    "kansi",
+    "kirjan",
+    "kynät",
+    "paperi",
+    "pensselin",
+    "takki",
+    "tussin"
+   ]
+  },
+  "yhdistaminen-k932-3": {
+   "pictures": [
+    "backpack",
+    "jacket"
+   ],
+   "words": [
+    "kengät",
+    "korvaa",
+    "metsä",
+    "metsässä",
+    "nenä",
+    "takki"
+   ]
+  },
+  "yhdistaminen-k944-3": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "jalat",
+    "jokeen",
+    "pöytä",
+    "silta"
+   ]
+  },
+  "yhdistaminen-k944-4": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "jokeen",
+    "pöytä",
+    "silta"
+   ]
+  },
+  "yhdistaminen-k944-5": {
+   "pictures": [
+    "goat"
+   ],
+   "words": [
+    "jalat",
+    "jokeen",
+    "pöytä",
+    "silta"
+   ]
+  },
   "yhdyssanat-g2330-2": {
    "pictures": [
     "balloon",
@@ -107803,6 +115988,364 @@
    "words": [
     "autota",
     "pannukakku"
+   ]
+  },
+  "yhdyssanat-g3441-2": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "hevonen",
+    "ilmapallo",
+    "jalka",
+    "kenkä",
+    "kirja",
+    "kirjahylly",
+    "kissa",
+    "kynttilä",
+    "lintu",
+    "lumiukko",
+    "metsä",
+    "ovi"
+   ]
+  },
+  "yhdyssanat-g3441-3": {
+   "pictures": [],
+   "words": [
+    "aurinko",
+    "kala",
+    "keitto",
+    "kirja",
+    "kirjahylly",
+    "koira",
+    "käsi",
+    "käsilaukku",
+    "lasi",
+    "oksa",
+    "portti",
+    "postilaatikko",
+    "ranta"
+   ]
+  },
+  "yhdyssanat-g3449-3": {
+   "pictures": [],
+   "words": [
+    "jalkapallo",
+    "karhu",
+    "koripallo",
+    "mökillä",
+    "mökki",
+    "pesukarhu",
+    "rannalla",
+    "ranta",
+    "rantapallo",
+    "sateenvarjo"
+   ]
+  },
+  "yhdyssanat-g3449-4": {
+   "pictures": [],
+   "words": [
+    "auringonkukka",
+    "herneitä",
+    "jalkapallo",
+    "karhu",
+    "keitto",
+    "kukkakaali",
+    "lasi",
+    "maito",
+    "metsässä",
+    "pesukarhu",
+    "sateenvarjo",
+    "talonmies"
+   ]
+  },
+  "yhdyssanat-g3449-5": {
+   "pictures": [],
+   "words": [
+    "herätyskello",
+    "jalkapallo",
+    "juustokakku",
+    "kakku",
+    "karhu",
+    "kukka",
+    "pesukarhu",
+    "rannekello",
+    "sateenvarjo",
+    "taivas"
+   ]
+  },
+  "yhdyssanat-k915-3": {
+   "pictures": [
+    "apple",
+    "birdhouse",
+    "book",
+    "brush",
+    "door",
+    "fridge",
+    "hat",
+    "house",
+    "lunchbox",
+    "tooth",
+    "toothbrush",
+    "umbrella"
+   ],
+   "words": [
+    "hammas",
+    "hammasharja",
+    "hattu",
+    "jääkaappi",
+    "jäätelö",
+    "kaappi",
+    "kirja",
+    "linnun",
+    "linnunpönttö",
+    "lintu",
+    "lumiukko",
+    "omena",
+    "ovi",
+    "pensseli",
+    "saappaat",
+    "sateen",
+    "sateenvarjo"
+   ]
+  },
+  "yhdyssanat-k915-4": {
+   "pictures": [
+    "bicycle",
+    "birdhouse",
+    "bus",
+    "campfire",
+    "car",
+    "cloud",
+    "hat",
+    "house",
+    "rainbow",
+    "sun",
+    "umbrella"
+   ],
+   "words": [
+    "aurinko",
+    "auto",
+    "bussi",
+    "hattu",
+    "linnun",
+    "linnunpönttö",
+    "lintu",
+    "lumiukko",
+    "metsä",
+    "nuotio",
+    "paloauto",
+    "pilvi",
+    "polkupyörä",
+    "saappaat",
+    "sateen",
+    "sateenkaari",
+    "sateenvarjo"
+   ]
+  },
+  "yhdyssanat-k915-5": {
+   "pictures": [
+    "airplane",
+    "bed",
+    "eye",
+    "fridge",
+    "hat",
+    "slide",
+    "sunglasses"
+   ],
+   "words": [
+    "aurinko",
+    "aurinkolasit",
+    "hattu",
+    "herätyskello",
+    "jääkaappi",
+    "jäätelö",
+    "kaappi",
+    "kelkka",
+    "kello",
+    "laiva",
+    "lasit",
+    "lentokone",
+    "lintu",
+    "liukumäki",
+    "lumiukko",
+    "maito",
+    "puhelin",
+    "silmä",
+    "sänky",
+    "vuori"
+   ]
+  },
+  "yksikko-ja-monikko-g3151-3": {
+   "pictures": [],
+   "words": [
+    "kalan",
+    "kalojen",
+    "kengän",
+    "kenkien",
+    "kissa",
+    "kissaa",
+    "kissan",
+    "kissat",
+    "kissojen",
+    "koiran",
+    "koirien",
+    "kukan",
+    "kukat",
+    "kukka",
+    "kukkien",
+    "käden",
+    "kädet",
+    "käsi",
+    "käsien",
+    "metsästä",
+    "omenien",
+    "omenoiden",
+    "pöllö",
+    "pöllöjen",
+    "pöllön",
+    "pöllöt",
+    "sormen",
+    "sormet",
+    "sormi",
+    "sormien",
+    "suden",
+    "susien"
+   ]
+  },
+  "yksikko-ja-monikko-g3151-4": {
+   "pictures": [],
+   "words": [
+    "karhu",
+    "karhujen",
+    "karhun",
+    "karhut",
+    "kengän",
+    "kenkien",
+    "kissa",
+    "kissaa",
+    "kissan",
+    "kissat",
+    "kissojen",
+    "koiran",
+    "koirien",
+    "kukan",
+    "kukkien",
+    "omenien",
+    "omenoiden",
+    "oven",
+    "ovet",
+    "ovi",
+    "ovien",
+    "pöllöjen",
+    "pöllön",
+    "silmät",
+    "suden",
+    "sudet",
+    "susi",
+    "susien",
+    "tikan",
+    "tikat",
+    "tikka",
+    "tikkojen"
+   ]
+  },
+  "yksikko-ja-monikko-g3151-5": {
+   "pictures": [],
+   "words": [
+    "autojen",
+    "auton",
+    "hattu",
+    "hattujen",
+    "hatun",
+    "hatut",
+    "karhujen",
+    "karhun",
+    "kello",
+    "kengän",
+    "kenkien",
+    "kissa",
+    "kissaa",
+    "kissan",
+    "kissat",
+    "kissojen",
+    "kukko",
+    "kukkojen",
+    "kukon",
+    "kukot",
+    "omenien",
+    "omenoiden",
+    "oravan",
+    "oravien",
+    "takin",
+    "takit",
+    "takki",
+    "takkien",
+    "tikan",
+    "tikkojen",
+    "valot"
+   ]
+  },
+  "yksikko-ja-monikko-k875-3": {
+   "pictures": [
+    "hand",
+    "leaf",
+    "mouse",
+    "shoe",
+    "sock"
+   ],
+   "words": [
+    "auto",
+    "autoa",
+    "hevonen",
+    "hiiret",
+    "hiiri",
+    "hiirtä",
+    "kengät",
+    "kenkiä",
+    "kenkä",
+    "kenkää",
+    "kädet",
+    "käsi",
+    "käsiä",
+    "kättä",
+    "pöydällä",
+    "sukat",
+    "sukka",
+    "sukkaa",
+    "sukkia"
+   ]
+  },
+  "yksikko-ja-monikko-k875-4": {
+   "pictures": [
+    "cat",
+    "clock",
+    "hand",
+    "mouse"
+   ],
+   "words": [
+    "auto",
+    "autoa",
+    "hevonen",
+    "hiiret",
+    "hiiri",
+    "hiirtä",
+    "kello",
+    "kelloa",
+    "kelloja",
+    "kellot",
+    "kissa",
+    "kissaa",
+    "kissat",
+    "kissoja",
+    "kädet",
+    "käsi",
+    "käsiä",
+    "kättä",
+    "linnut",
+    "lintu",
+    "lintua",
+    "lintuja",
+    "pöydällä"
    ]
   },
   "yksikko-ja-monikko-kodin-ymparilla-k314-5": {

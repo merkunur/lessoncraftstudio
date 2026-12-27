@@ -7,8 +7,8 @@
    "title": "Kuunteluleikkejä aamupiirissä",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Kuunteluleikit esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lapset kuuntelevat ääniä, tervehtivät, sopivat keskustelun säännöt ja toimivat ohjeen mukaan.",
+   "metaTitle": "Kuunteluleikit esiopetukseen: 6 valmista tuokiota | Eskari",
+   "metaDescription": "Kuunteluleikkejä eskariin 2 viikoksi: arvataan ääniä, tervehditään ja vuorotellaan. Jokaiselle tuokiolle on ohjeet aikuiselle, tulostettava arkki ja havainnointi.",
    "weeks": 2,
    "points": [
     {
@@ -67,8 +67,8 @@
    "title": "Minun nimeni",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Oma nimi esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lapsi tutkii oman nimensä kirjaimia, värittää, kirjoittaa ja näppäilee nimensä ja kertoo itsestään.",
+   "metaTitle": "Oman nimen kirjoittaminen esiopetuksessa: 6 tuokiota | Eskari",
+   "metaDescription": "Nimitehtäviä eskariin 2 viikoksi: lapsi taputtaa nimensä tavut, kirjoittaa ja näppäilee sen ja kertoo itsestään. Mukana ohjeet tuokioihin ja havainnointilomake.",
    "weeks": 2,
    "points": [
     {
@@ -98,9 +98,11 @@
     },
     {
      "point": "K:type-my-name",
-     "needs": "fi-literacy-31",
      "title": "Nimeni näppäimistöllä",
-     "line": "ESI.4.3.2.14 ESI.4.3.2.10"
+     "line": "ESI.4.3.2.14 ESI.4.3.2.10",
+     "types": [
+      "K-169"
+     ]
     },
     {
      "point": "K:all-about-me-personal",
@@ -128,8 +130,8 @@
    "title": "Lorut ja riimit",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Lorut ja riimit esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lorujen rytmi, riimiparit kuvina, riimimuistipeli, sormiloru ja lorun viimeinen sana lasten keksimänä.",
+   "metaTitle": "Riimit ja lorut esiopetukseen: 7 tuokiota ja tehtävät | Eskari",
+   "metaDescription": "Riimittelyä ja loruja eskariin 2 viikoksi: taputetaan rytmiä, etsitään riimipareja, pelataan riimimuistipeliä ja kuunnellaan lyhyitä ja pitkiä äänteitä.",
    "weeks": 2,
    "points": [
     {
@@ -185,9 +187,11 @@
     },
     {
      "point": "K:finger-rhymes",
-     "needs": "fi-literacy-32",
      "title": "Sormiloru: peukalosta pikkurilliin",
-     "line": "ESI.4.3.2.1 ESI.4.3.2.13 ESI.4.3.1.17"
+     "line": "ESI.4.3.2.1 ESI.4.3.2.13 ESI.4.3.1.17",
+     "types": [
+      "K-170"
+     ]
     }
    ]
   },
@@ -197,8 +201,8 @@
    "title": "Kynä ja sakset kädessä",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Kynäote ja hienomotoriikka esiopetus | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: suoria viivoja, siksakkia, aaltoja, ympyröitä ja silmukoita sekä leikkaamista, jotta kynä pysyy kädessä.",
+   "metaTitle": "Kynäote ja saksien käyttö eskarissa: 8 tuokiota ja tehtävät",
+   "metaDescription": "Silmän ja käden yhteistyötä eskariin 3 viikoksi: suoria viivoja, siksakkia, aaltoja, silmukoita ja leikkaamista. Ohjeissa myös vasenkätiset lapset ja apuvälineet.",
    "weeks": 2,
    "points": [
     {
@@ -287,8 +291,8 @@
    "title": "Tavut ja sanat",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Tavuleikit esiopetuksessa: taputa tavut | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: taputa tavut, etsi pisin sana, yhdistä lumi ja ukko, leiki tavuilla ja laske lauseen sanat.",
+   "metaTitle": "Tavut ja yhdyssanat esiopetukseen: 6 tuokiota | Eskari",
+   "metaDescription": "Tavuleikkejä eskariin 2 viikoksi: taputetaan ja hypitään tavuja, vertaillaan pitkiä ja lyhyitä sanoja ja yhdistetään kaksi sanaa. Tavukortit voi tulostaa.",
    "weeks": 2,
    "points": [
     {
@@ -349,8 +353,8 @@
    "title": "Satuja: kuuntele, kerro ja esitä",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Sadut esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: Pukit ja karhut, Kettu ja karhu, arvaaminen, uudelleen kertominen, kahden sadun vertailu ja nukketeatteri.",
+   "metaTitle": "Satutuokiot esiopetukseen: Kultakutri ja nukketeatteri | Eskari",
+   "metaDescription": "Satuja eskariin 3 viikoksi: Kultakutri ja kolme karhua, arvaamista, uudelleen kertomista ja nukketeatteria. Mukana satukuvat, ohjeet aikuiselle ja havainnointi.",
    "weeks": 2,
    "points": [
     {
@@ -358,7 +362,7 @@
      "types": [
       "K-743"
      ],
-     "title": "Kolme pukkia ja kolme karhua",
+     "title": "Kultakutri ja kolme karhua",
      "line": "ESI.4.3.2.7 ESI.4.3.2.3"
     },
     {
@@ -419,8 +423,8 @@
    "title": "Kirjahetki: luetaan ja jutellaan",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Kirjahetki esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: kirjan kansi, tarinan henkilöt, uusi sana kirjasta, pulma ja ratkaisu, lempikirja ja kirjaston hylly.",
+   "metaTitle": "Kirjahetket ja kirjavinkit eskariin: 8 tuokiota ja tehtävät",
+   "metaDescription": "Kirjahetkiä eskariin 4 viikoksi: tutkitaan kantta, opitaan uusia sanoja, mietitään pulmia ja käydään kirjastossa. Kysymykset sopivat ryhmän omiin kirjoihin.",
    "weeks": 2,
    "points": [
     {
@@ -495,8 +499,8 @@
    "title": "Sanoilla leikitään",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Sanaleikit esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lajittele sanoja, etsi vastakohtia, leiki paikan sanoilla, löydä sanan kaksi merkitystä ja näytä teko.",
+   "metaTitle": "Sanavarasto kasvaa: sanaleikkejä esiopetukseen | Eskari",
+   "metaDescription": "Sanaleikkejä eskariin 3 viikoksi: lajitellaan, etsitään vastakohtia, harjoitellaan paikan sanoja ja ihmetellään sanoja, joilla on kaksi merkitystä.",
    "weeks": 2,
    "points": [
     {
@@ -574,8 +578,8 @@
    "title": "Monta kieltä ja monta tapaa puhua",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Monikielisyys esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa äidinkielen päivän 21.2. aikaan: sama sana monella kielellä, murteita, ystävällisiä sanoja ja kysymyksiä.",
+   "metaTitle": "Monikielisyys esiopetuksessa: 5 tuokiota ja kuvakortit | Eskari",
+   "metaDescription": "Kielitietoisia tuokioita eskariin 3 viikoksi: sama asia monella kielellä, kaksikieliset kuvakortit, puhetavat minä, mä ja mie sekä ystävälliset sanat.",
    "weeks": 2,
    "points": [
     {
@@ -609,7 +613,8 @@
       "K-081"
      ],
      "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat",
-     "line": "ESI.4.3.2.4 ESI.4.3.3.10 ESI.4.3.3.11"
+     "line": "ESI.4.3.2.4 ESI.4.3.3.10 ESI.4.3.3.11",
+     "id": "sanat-ilahduttavat-ja-satuttavat"
     },
     {
      "point": "K:keep-a-conversation-going",
@@ -627,8 +632,8 @@
    "title": "Minä kerron: tarinoita ja sadutusta",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Sadutus ja kertominen esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sadutus, kertova käsi, pitempiä lauseita, kolmen kohdan ohjeita, avun pyytäminen ja oma kokemus.",
+   "metaTitle": "Sadutus ja kertominen esiopetuksessa: 7 tuokiota | Eskari",
+   "metaDescription": "Sadutusta ja kerrontaa eskariin 2 viikoksi: lapsi kertoo ja aikuinen kirjoittaa, kertova käsi auttaa muistamaan, ja avun pyytämistä harjoitellaan leikissä.",
    "weeks": 2,
    "points": [
     {
@@ -695,8 +700,8 @@
    "title": "Äänteet sanassa",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Äänneleikit esiopetuksessa: alkuäänne | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sanan alkuäänne ja loppuäänne, robottipuhe, palikka joka äänteelle ja äänteen paikka sanassa.",
+   "metaTitle": "Alkuäänteet ja äännetietoisuus: 8 tuokiota esiopetukseen",
+   "metaDescription": "Äänneleikkejä eskariin 2 viikoksi: sama alkuäänne, robottipuhe, palikka joka äänteelle ja pitkä vokaali. Kaikki tehdään kuunnellen, eikä lukemista vaadita.",
    "weeks": 2,
    "points": [
     {
@@ -739,7 +744,8 @@
       "K-329"
      ],
      "title": "Montako äännettä kuulet?",
-     "line": "ESI.4.3.2.9"
+     "line": "ESI.4.3.2.9",
+     "id": "montako-aannetta-kuulet"
     },
     {
      "point": "K:sound-position",
@@ -775,8 +781,8 @@
    "title": "Kirjaimia ja merkkejä ympärillä",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Kirjaimet esiopetuksessa: leikit | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: kylttejä ja merkkejä, lukusuunta, kirjainjahti, isot ja pienet kirjaimet, aakkosjuna ja lauseen sanat.",
+   "metaTitle": "Kirjaimet esiopetuksessa: kirjainjahti ja muut leikit | Eskari",
+   "metaDescription": "Kirjainleikkejä eskariin 2 viikoksi: kylttejä, kirjainjahtia, aakkosjuna sekä isot ja pienet kirjaimet. Kirjaimet sanotaan niin kuin ne kuulostavat.",
    "weeks": 2,
    "points": [
     {
@@ -858,8 +864,8 @@
    "title": "Leikkikirjoitusta",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Leikkikirjoitus esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: lappuja ja listoja omalla tavalla, nimilappuja, salainen viesti, ensimmäisiä sanoja ja kiitoskortti.",
+   "metaTitle": "Leikkikirjoitus esiopetuksessa: lappuja ja viestejä | Eskari",
+   "metaDescription": "Leikkikirjoitusta eskariin 2 viikoksi: lappuja, listoja, nimilappuja, salainen viesti ja kiitoskortti. Jokainen lapsi kirjoittaa omalla tavallaan.",
    "weeks": 2,
    "points": [
     {
@@ -884,7 +890,8 @@
       "K-857"
      ],
      "title": "Salainen viesti: kuvista kirjaimiksi",
-     "line": "ESI.4.3.2.11 ESI.4.3.2.9"
+     "line": "ESI.4.3.2.11 ESI.4.3.2.9",
+     "id": "salainen-viesti-kuvista-kirjaimiksi"
     },
     {
      "point": "K:word-sentence-tracing",
@@ -902,7 +909,8 @@
       "K-739"
      ],
      "title": "Miten viesti kulkee?",
-     "line": "ESI.2.5.4.1 ESI.4.3.2.12"
+     "line": "ESI.2.5.4.1 ESI.4.3.2.12",
+     "id": "miten-viesti-kulkee"
     },
     {
      "point": "K:class-thank-you-note",
@@ -920,8 +928,8 @@
    "title": "Tietokirjoja, julisteita ja mediaa",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Mediakasvatus esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: tietoa eläimestä, selittävä kuva, kuvaohje, julisteen viesti, kirja, elokuva ja äänikirja sekä lupa kuvaan.",
+   "metaTitle": "Tietokirjat ja mediakasvatus esiopetukseen: 7 tuokiota | Eskari",
+   "metaDescription": "Tietokirjoja ja mediaa eskariin 2 viikoksi: luetaan kuvia, tehdään ohjeen mukaan, mietitään mainoksia ja harjoitellaan kysymään lupa ennen kuvaamista.",
    "weeks": 2,
    "points": [
     {
@@ -966,9 +974,11 @@
     },
     {
      "point": "K:is-it-true-in-media",
-     "needs": "fi-literacy-34",
      "title": "Onko tämä totta? Kuva, video ja mainos",
-     "line": "ESI.4.3.3.6 ESI.2.5.4.2 ESI.4.3.2.5"
+     "line": "ESI.4.3.3.6 ESI.2.5.4.2 ESI.4.3.2.5",
+     "types": [
+      "K-171"
+     ]
     },
     {
      "point": "K:what-to-share-online",
@@ -986,8 +996,8 @@
    "title": "Tarina kuvina, ääninä ja leikkinä",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Digitarina ja draama esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: juttelua kuvasta, äänisatu, kuvakirjan kuva ja teksti, oma elokuva kuva kuvalta ja leikin opettaminen.",
+   "metaTitle": "Äänisatu, kuvat ja oma elokuva: ilmaisua esiopetukseen",
+   "metaDescription": "Ilmaisun monia muotoja eskariin 2 viikoksi: jutellaan kuvasta, tehdään äänisatu, suunnitellaan oma elokuva ja opetetaan leikki kaverille.",
    "weeks": 2,
    "points": [
     {
@@ -1038,8 +1048,8 @@
    "title": "Luetaan yhdessä ja omin päin",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Lukuleikit esiopetuksessa | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa: sana- ja kuvakortteja, äänteet laatikoihin, yksi vai monta, muistipeli ja kuvabingo kiinnostuneille.",
+   "metaTitle": "Eskarilainen lukee jo: sanoja ja kuvia, 5 tuokiota | Eskari",
+   "metaDescription": "Lisää sille eskarilaiselle, joka jo lukee tai haluaa oppia: sanakortteja, äännelaatikoita ja kuvabingo 3 viikoksi. Jakso on vapaaehtoinen pienryhmälle.",
    "weeks": 2,
    "points": [
     {
@@ -1098,8 +1108,8 @@
    "title": "Minun eskarikirjani",
    "grade": "K",
    "subject": "literacy",
-   "metaTitle": "Eskarikirja esiopetuksen päättyessä | Toimintatuokiot",
-   "metaDescription": "Esiopetuksen kielileikit, {L} tuokiota, {W} viikkoa esiopetuksen lopussa: minä osaan, oma kuvasanakirja, väritettävä pikkukirja ja eskarikirjan esittely.",
+   "metaTitle": "Oma eskarikirja kevääseen: 4 tuokiota ja sivupohjat | Eskari",
+   "metaDescription": "Kootaan jokaiselle oma eskarikirja 2 viikossa: minä osaan, oma kuvasanakirja, pikkukirja ja kirjan esittely. Muisto vuodesta kotiin vietäväksi.",
    "weeks": 2,
    "points": [
     {

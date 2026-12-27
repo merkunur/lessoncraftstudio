@@ -28,6 +28,27 @@
     "1:make-friends-solve-conflicts",
     "1:different-ways-to-learn"
    ]
+  },
+  "K": {
+   "math": [
+    "K:position-words",
+    "K:compare-size-extremes",
+    "K:count-how-many",
+    "K:compare-groups#enemman-vai-vahemman",
+    "K:shape-naming"
+   ],
+   "literacy": [
+    "K:listening-to-noises",
+    "K:rhyme"
+   ],
+   "science": [
+    "K:animal-food"
+   ],
+   "social": [
+    "K:put-materials-back",
+    "K:kind-words",
+    "K:kita-group-rules"
+   ]
   }
  }
 }

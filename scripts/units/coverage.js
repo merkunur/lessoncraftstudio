@@ -42,6 +42,9 @@ const targetWeeks = (subject, grade) => {
 };
 const TIMES = ['beginning', 'middle', 'end'];
 const PATHS = ['counting-number-sense', 'addition-subtraction-facts', 'place-value', 'multiplication-facts', 'letters-sounds', 'blending-decoding', 'sight-words', 'spelling-patterns', 'sentence-writing'];
+// a skill path that the schools of the language do not teach owes no placement check; the report prints the reason
+const PATHS_NOT_TAUGHT = { fi: { 'sight-words': 'not taught in Finnish schools (one letter = one sound: words are read by syllables, never as whole pictures); no check owed' } };
+const NOT_TAUGHT = PATHS_NOT_TAUGHT[loc] || {};
 const PATH_WORDS = { 'counting-number-sense': 'Counting and number sense', 'addition-subtraction-facts': 'Addition and subtraction facts', 'place-value': 'Place value', 'multiplication-facts': 'Multiplication facts', 'letters-sounds': 'Letters and sounds', 'blending-decoding': 'Blending and decoding', 'sight-words': 'Sight words', 'spelling-patterns': 'Spelling patterns', 'sentence-writing': 'Sentence writing' };
 const GRADE_WORDS = { P: 'Preschool', K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
 const readJson = (f, d) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : d);
@@ -91,7 +94,7 @@ function measure(F) {
     missing.forEach((w) => gaps.push('subday:' + g + ':' + w));
     subRows.push({ grade: g, weeks: n, have: n - missing.length, missing });
   }
-  const placeMissing = PATHS.filter((p) => !placement.has(p));
+  const placeMissing = PATHS.filter((p) => !placement.has(p) && !NOT_TAUGHT[p]);
   placeMissing.forEach((p) => gaps.push('placement:' + p));
   return { rows, subRows, placeMissing, gaps: gaps.sort() };
 }
@@ -131,7 +134,7 @@ function report(m) {
   L.push('');
   L.push('## Placement checks (one per skill path, across grades)');
   L.push('');
-  for (const p of PATHS) L.push('- ' + PATH_WORDS[p] + ': ' + (m.placeMissing.includes(p) ? 'missing' : 'live'));
+  for (const p of PATHS) L.push('- ' + PATH_WORDS[p] + ': ' + (m.placeMissing.includes(p) ? 'missing' : NOT_TAUGHT[p] || 'live'));
   L.push('');
   L.push('## In numbers');
   L.push('');

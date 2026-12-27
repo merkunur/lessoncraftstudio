@@ -114,7 +114,7 @@ add('2:two-versions-of-a-tale', 'G2-889',
   'Oppilas lukee yhden rivin sadusta A ja saman rivin sadusta B. Hän alleviivaa sanan, joka on vaihtunut.');
 add('2:describe-a-character', 'G2-734',
   '”Millainen ihminen on, sen näkee siitä, mitä hän tekee. Lue ensin ja mieti sitten, mikä sana hänestä kertoo.”',
-  'Kerro: ”Naapurini kantaa aina toisten kaupparepun ylös.” Kysy, millainen hän on. Kirjoita ehdotukset taululle. Lue arkin ensimmäinen tehtävä ääneen. Keksityn henkilön pitää olla keksitty, ei kukaan luokasta.',
+  'Kerro: ”Naapurini kantaa usein muiden kauppakassit ylös portaita.” Kysy, millainen hän on. Kirjoita ehdotukset taululle. Lue arkin ensimmäinen tehtävä ääneen. Keksityn henkilön pitää olla keksitty, ei kukaan luokasta.',
   'Kysy: ”Mitä hän tekee? Mitä hyvä ystävä sanoisi hänestä?” Vaikean sanan voit selittää yhdellä esimerkillä.');
 add('2:text-features', 'G2-738',
   '”Tietokirjaa ei tarvitse lukea alusta loppuun. Sisällysluettelo ja hakemisto kertovat, mistä oikea sivu löytyy.”',
@@ -231,8 +231,8 @@ add('2:synonyms', 'G2-373',
   'Sano: ”Pallo on suuri.” Mitä muuta voi sanoa kuin suuri? Lukekaa arkin molemmat puolet ääneen ja yhdistäkää yksi pari yhdessä. Vetäkää viiva hyvin kevyesti, jotta sen voi vielä muuttaa.',
   'Oppilas tekee sanasta lyhyen virkkeen ja vaihtaa sanan toiseen. Jos virke tarkoittaa yhä samaa, pari on löytynyt. Varmat parit tehdään ensin.');
 add('2:two-meanings-in-sentences', 'G2-724',
-  '”Joillakin sanoilla on kaksi elämää. Kuusi on luku, mutta metsässä se on puu. Virkkeen muut sanat paljastavat, kumpaa tarkoitetaan.”',
-  'Kirjoita taululle kuusi ja pyydä kaksi virkettä, joissa se tarkoittaa eri asiaa. Lukekaa arkin ensimmäiset virkkeet ja etsikää vihjesana, joka paljastaa merkityksen.',
+  '”Joillakin sanoilla on kaksi merkitystä. Tee on kuuma juoma, mutta kun sanon: Tee läksyt, se on käsky. Virkkeen muut sanat paljastavat, kumpaa tarkoitetaan.”',
+  'Kirjoita taululle tee ja pyydä kaksi virkettä, joissa se tarkoittaa eri asiaa. Lukekaa arkin ensimmäiset virkkeet ja etsikää vihjesana, joka paljastaa merkityksen.',
   'Oppilas piirtää virkkeestä pienen kuvan. Jos kuvan voi piirtää kahdella tavalla, hän lukee virkkeen uudelleen ja etsii vihjeen.');
 add('2:root-words', 'G2-375',
   '”Jokaisessa ryhmässä on kolme sukulaista allekkain. Etsi se osa, joka on niissä kaikissa sama. Siitä löytyy kantasana.”',

@@ -51,7 +51,7 @@
     },
     {
      "id": "ESI.4.3.4.18",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -414,7 +414,7 @@
     },
     {
      "id": "ESI.4.3.4.13",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -878,7 +878,7 @@
     },
     {
      "id": "ESI.4.3.4.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -959,7 +959,7 @@
     },
     {
      "id": "ESI.4.3.4.14",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -1593,7 +1593,7 @@
     },
     {
      "id": "ESI.4.3.4.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -1694,7 +1694,7 @@
    "rows": [
     {
      "id": "ESI.4.3.4.11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -1770,7 +1770,7 @@
     },
     {
      "id": "ESI.4.3.4.12",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -1820,7 +1820,7 @@
     },
     {
      "id": "ESI.4.3.4.12",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -1913,7 +1913,7 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -1944,7 +1944,7 @@
     },
     {
      "id": "ESI.4.3.4.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -2307,7 +2307,7 @@
     },
     {
      "id": "ESI.4.3.4.13",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -8211,6 +8211,31 @@
      "id": "AI.1-2.S2",
      "rel": "teaches",
      "grade": "1-2"
+    },
+    {
+     "id": "AI.3-6.T5",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "AI.3-6.T8",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "AI.3-6.T14",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "AI.3-6.S2",
+     "rel": "teaches",
+     "grade": "3-6"
+    },
+    {
+     "id": "AI.3-6.S4",
+     "rel": "teaches",
+     "grade": "3-6"
     },
     {
      "id": "ESI.4.3.2.12",
@@ -16591,6 +16616,11 @@
      "id": "VASU.4.5.4.19",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ESI.4.3.4.26",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -17142,6 +17172,21 @@
      "id": "VASU.4.5.2.15",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ESI.4.3.1.2",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.1.4",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.1.9",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -17711,7 +17756,7 @@
     },
     {
      "id": "ESI.4.3.4.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -23659,6 +23704,16 @@
      "id": "VASU.4.5.2.16",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ESI.4.3.1.7",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.4.3.1.8",
+     "rel": "prepares",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -28555,7 +28610,7 @@
     },
     {
      "id": "ESI.4.3.5.17",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -28686,6 +28741,16 @@
      "id": "VASU.2.7.5.2",
      "rel": "teaches",
      "grade": "P"
+    },
+    {
+     "id": "ESI.4.3.3.5",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ESI.2.5.5.2",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored",
@@ -30762,7 +30827,7 @@
     },
     {
      "id": "ESI.4.3.1.13",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -31049,7 +31114,7 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -31156,7 +31221,7 @@
     },
     {
      "id": "ESI.4.3.4.15",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {
@@ -31186,7 +31251,7 @@
     },
     {
      "id": "ESI.4.3.4.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K"
     },
     {

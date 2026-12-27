@@ -25,7 +25,7 @@
     "taught": 24,
     "near": 0,
     "open": 0,
-    "lessons": 163,
+    "lessons": 164,
     "parts": 2,
     "partsTaught": 2
    },
@@ -710,6 +710,17 @@
          ]
         },
         {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Salainen viesti: kuvista kirjaimiksi"
+          }
+         ]
+        },
+        {
          "unit": "kaamos-ja-yoton-yo-2-luokka",
          "unitTitle": "Taivas, lämpötila ja kaamos",
          "unitGrade": "2",
@@ -1083,6 +1094,2580 @@
    ]
   },
   {
+   "id": "ops2014-aidinkieli",
+   "slug": "ops-2014-aidinkieli-1-3-luokka",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "ops2014-aidinkieli",
+   "frameworkShort": "OPS 2014",
+   "frameworkTitle": "Perusopetuksen opetussuunnitelman perusteet 2014: Suomen kieli ja kirjallisuus",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/perusopetus/419550/tiedot",
+   "grade": "1-2,3-6",
+   "gradeLabel": "1.–3. luokka",
+   "subject": "ela",
+   "title": "Äidinkielen ja kirjallisuuden tavoitteet (OPS 2014) ja oppituntimme 1.–3. luokalle",
+   "metaTitle": "OPS 2014: äidinkielen tavoitteet ja oppitunnit, 1.–3. lk",
+   "metaDescription": "Opetussuunnitelman perusteiden 2014 suomen kielen ja kirjallisuuden tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit ja tehtäväarkit.",
+   "counts": {
+    "objectives": 29,
+    "taught": 29,
+    "near": 0,
+    "open": 0,
+    "lessons": 422,
+    "parts": 2,
+    "partsTaught": 2
+   },
+   "groups": [
+    {
+     "title": "Suomen kieli ja kirjallisuus",
+     "items": [
+      {
+       "code": "",
+       "title": "Suomen kieli ja kirjallisuus, vuosiluokat 1–2",
+       "key": "part-ai-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 14,
+        "taught": 14
+       },
+       "units": [
+        {
+         "unit": "ensimmaiset-kirjaimet-ja-tavut-1-luokka",
+         "unitTitle": "Ensimmäiset kirjaimet ja tavut",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Näin istun ja näin pidän kynää"
+          },
+          {
+           "n": 2,
+           "title": "Kirjaimet A, I, U ja S"
+          },
+          {
+           "n": 4,
+           "title": "Tekstaus: aloita oikeasta kohdasta ja seuraa viivaa"
+          },
+          {
+           "n": 5,
+           "title": "Äänteestä tavuksi: liu’uta yhteen"
+          },
+          {
+           "n": 6,
+           "title": "Kirjaimet O, L ja E"
+          },
+          {
+           "n": 7,
+           "title": "Luen ensimmäiset sanani"
+          },
+          {
+           "n": 8,
+           "title": "Ensimmäinen minikirja: Iso susi"
+          }
+         ]
+        },
+        {
+         "unit": "puhuminen-ja-kuunteleminen-1-luokka",
+         "unitTitle": "Puhutaan ja kuunnellaan yhdessä",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuuntelen, odotan vuoroani ja jatkan toisen ajatusta"
+          },
+          {
+           "n": 2,
+           "title": "Näytä ja kerro: suunnittelukortti"
+          },
+          {
+           "n": 3,
+           "title": "Tee, mitä pyydän: suulliset ohjeet"
+          },
+          {
+           "n": 4,
+           "title": "Luen minikirjan parille: vaihe 2"
+          },
+          {
+           "n": 5,
+           "title": "En ymmärtänyt: kysy tarkemmin"
+          },
+          {
+           "n": 6,
+           "title": "Pidin tästä kirjasta, koska…"
+          },
+          {
+           "n": 7,
+           "title": "Miltä minusta tuntuu tänään?"
+          }
+         ]
+        },
+        {
+         "unit": "lisaa-kirjaimia-ja-sanoja-1-luokka",
+         "unitTitle": "Lisää kirjaimia, tavuja ja sanoja",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjaimet N ja M"
+          },
+          {
+           "n": 2,
+           "title": "Kirjoitan sanoja: N ja M"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat, vaihe 3: n ja m"
+          },
+          {
+           "n": 5,
+           "title": "Kirjaimet T ja R"
+          },
+          {
+           "n": 6,
+           "title": "Rakenna sana äänteistä: T ja R"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjat, vaihe 4: t ja r"
+          },
+          {
+           "n": 9,
+           "title": "Kirjaimet Ä ja K"
+          },
+          {
+           "n": 10,
+           "title": "Tavusanelu: kirjoita, mitä kuulet"
+          },
+          {
+           "n": 11,
+           "title": "Minikirjat, vaihe 5: ä ja k"
+          }
+         ]
+        },
+        {
+         "unit": "kirjat-ja-kirjasto-1-luokka",
+         "unitTitle": "Kirjoja, kuuntelua ja kirjasto",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ennen kuin luen: mitä tarinassa tapahtuu?"
+          },
+          {
+           "n": 2,
+           "title": "Puhutaan kirjasta: ennen, aikana ja jälkeen"
+          },
+          {
+           "n": 3,
+           "title": "Tarinan henkilöt, paikka ja tapahtumat"
+          },
+          {
+           "n": 4,
+           "title": "Kuuntele ja kerro omin sanoin"
+          },
+          {
+           "n": 5,
+           "title": "Lainaan kirjan kirjastosta"
+          },
+          {
+           "n": 6,
+           "title": "Näytä tarina: piirrä, näyttele, laula tai rakenna"
+          },
+          {
+           "n": 7,
+           "title": "Lukubingo: luen siellä ja täällä"
+          },
+          {
+           "n": 8,
+           "title": "Valitsen itse minikirjan"
+          },
+          {
+           "n": 9,
+           "title": "Tästä tulee mieleeni…"
+          }
+         ]
+        },
+        {
+         "unit": "loput-kirjaimet-ja-aakkoset-1-luokka",
+         "unitTitle": "Loput kirjaimet ja aakkoset",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjaimet P ja V"
+          },
+          {
+           "n": 2,
+           "title": "Minikirjat, vaihe 6: p ja v"
+          },
+          {
+           "n": 3,
+           "title": "Kirjaimet H ja J"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat, vaihe 7: h ja j"
+          },
+          {
+           "n": 5,
+           "title": "Kirjaimet Y, Ö ja D"
+          },
+          {
+           "n": 6,
+           "title": "Minikirjat, vaihe 8: y, ö ja d"
+          },
+          {
+           "n": 7,
+           "title": "A vai ä, o vai ö, u vai y?"
+          },
+          {
+           "n": 8,
+           "title": "Rakenna sana kirjaimista"
+          },
+          {
+           "n": 9,
+           "title": "Äännelaatikot: montako äännettä?"
+          },
+          {
+           "n": 10,
+           "title": "Vokaalit ja konsonantit"
+          }
+         ]
+        },
+        {
+         "unit": "tavutus-1-luokka",
+         "unitTitle": "Tavut ja tavutus",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tavutaulukko: luen tavuja ääneen"
+          },
+          {
+           "n": 2,
+           "title": "Yhdistän tavut sanaksi"
+          },
+          {
+           "n": 3,
+           "title": "Tavutan sanoja: taputa ja merkitse tavut"
+          },
+          {
+           "n": 4,
+           "title": "Jokaisessa tavussa on vokaali"
+          },
+          {
+           "n": 5,
+           "title": "Sama kirja tavuviivoin ja ilman"
+          },
+          {
+           "n": 6,
+           "title": "Puuttuva tavu ja tavusekoitus"
+          },
+          {
+           "n": 7,
+           "title": "Tavu päättyy konsonanttiin"
+          },
+          {
+           "n": 8,
+           "title": "Kaksi vai kolme tavua?"
+          },
+          {
+           "n": 9,
+           "title": "Kuvallinen minikirja, taso A"
+          },
+          {
+           "n": 10,
+           "title": "Vaihda yksi äänne: kala ja kana"
+          }
+         ]
+        },
+        {
+         "unit": "riimit-lorut-ja-arvoitukset-1-luokka",
+         "unitTitle": "Riimit, lorut ja arvoitukset",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Riimisanat: rimmaa ja kirjoita"
+          },
+          {
+           "n": 2,
+           "title": "Riimiketjut ja lorun viimeinen sana"
+          },
+          {
+           "n": 3,
+           "title": "Loruja ja pieniä runoja"
+          },
+          {
+           "n": 4,
+           "title": "Entten tentten: lorut leikissä"
+          },
+          {
+           "n": 5,
+           "title": "Mikä se on? Arvoituksia"
+          },
+          {
+           "n": 6,
+           "title": "Oma loru mallin mukaan"
+          },
+          {
+           "n": 7,
+           "title": "Joulun minikirja"
+          },
+          {
+           "n": 8,
+           "title": "Opettelen runon ulkoa"
+          }
+         ]
+        },
+        {
+         "unit": "lyhyt-ja-pitka-aanne-1-luokka",
+         "unitTitle": "Lyhyt ja pitkä äänne",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pitkä vai lyhyt vokaali?"
+          },
+          {
+           "n": 2,
+           "title": "Mikä pitkä vokaali kuuluu sanassa?"
+          },
+          {
+           "n": 3,
+           "title": "Missä kohdassa pitkä vokaali kuuluu?"
+          },
+          {
+           "n": 4,
+           "title": "Kukka, pallo ja kissa: kaksi samaa konsonanttia"
+          },
+          {
+           "n": 5,
+           "title": "Viikon kaksoiskonsonantti: kk ja tt"
+          },
+          {
+           "n": 6,
+           "title": "Minikirjat, vaihe 9: ll, mm, nn, rr ja ss"
+          },
+          {
+           "n": 7,
+           "title": "Tuli, tuuli ja tulli: kuuntele kestoa"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat, vaihe 10: kk, pp ja tt"
+          },
+          {
+           "n": 9,
+           "title": "Kaksi vokaalia samassa tavussa"
+          },
+          {
+           "n": 10,
+           "title": "Äng-äänne: kenkä ja kengät"
+          }
+         ]
+        },
+        {
+         "unit": "sanojen-lukeminen-ja-kirjoittaminen-1-luokka",
+         "unitTitle": "Luen ja kirjoitan sanoja",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yhdistä sana ja kuva"
+          },
+          {
+           "n": 2,
+           "title": "Kirjoita sana sanapankin ja kirjainruutujen avulla"
+          },
+          {
+           "n": 3,
+           "title": "Kirjoita kuvan sana"
+          },
+          {
+           "n": 4,
+           "title": "Usein toistuvat sanat virkkeissä"
+          },
+          {
+           "n": 5,
+           "title": "Minikirjat, vaihe 11: kolme tavua"
+          },
+          {
+           "n": 6,
+           "title": "Välähdyssanat: lue nopeasti ja etsi uudelleen"
+          },
+          {
+           "n": 7,
+           "title": "Lu-ke-a: tavuraja vokaalien välissä"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat, vaihe 12: lu-ke-a"
+          },
+          {
+           "n": 9,
+           "title": "Katso, peitä, kirjoita ja tarkista"
+          },
+          {
+           "n": 10,
+           "title": "Sanelu: kirjoitan sanoja kuulemani mukaan"
+          }
+         ]
+        },
+        {
+         "unit": "lauseiden-lukeminen-1-luokka",
+         "unitTitle": "Luen lauseita ja toimin ohjeen mukaan",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjain, tavu, sana ja virke"
+          },
+          {
+           "n": 2,
+           "title": "Virke alkaa isolla ja loppuu pisteeseen"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat, vaihe 13: nk ja ng"
+          },
+          {
+           "n": 4,
+           "title": "Lue ja väritä"
+          },
+          {
+           "n": 5,
+           "title": "Totta vai tarua? Lue ja tarkista"
+          },
+          {
+           "n": 6,
+           "title": "Lue ja tee: kaksi ohjetta"
+          },
+          {
+           "n": 7,
+           "title": "Mikä sana puuttuu?"
+          },
+          {
+           "n": 8,
+           "title": "Kuvalliset minikirjat, tasot B ja C"
+          },
+          {
+           "n": 9,
+           "title": "Järjestä sanat virkkeeksi"
+          },
+          {
+           "n": 10,
+           "title": "Kuka, mitä ja missä?"
+          }
+         ]
+        },
+        {
+         "unit": "tekstauskirjaimet-1-luokka",
+         "unitTitle": "Tekstaus: isot ja pienet kirjaimet",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pienet kirjaimet viivastolla"
+          },
+          {
+           "n": 2,
+           "title": "Isot kirjaimet viivastolla"
+          },
+          {
+           "n": 3,
+           "title": "Ääkköset ä ja ö viivastolla"
+          },
+          {
+           "n": 4,
+           "title": "Jäljennä sanoja"
+          },
+          {
+           "n": 5,
+           "title": "Minikirjat, vaihe 14: neljä tavua"
+          },
+          {
+           "n": 6,
+           "title": "Sanaväli: jätä tilaa sanojen väliin"
+          },
+          {
+           "n": 7,
+           "title": "B, F ja G sekä vieraat kirjaimet"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat, vaihe 15: b, f ja g"
+          },
+          {
+           "n": 9,
+           "title": "B, d ja p menevät helposti sekaisin"
+          },
+          {
+           "n": 10,
+           "title": "Jäljennä pitkiä sanoja ja virkkeitä"
+          }
+         ]
+        },
+        {
+         "unit": "tarinoiden-lukeminen-1-luokka",
+         "unitTitle": "Pieniä tarinoita",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mitä tapahtuu seuraavaksi?"
+          },
+          {
+           "n": 2,
+           "title": "Tarinan alku, keskikohta ja loppu"
+          },
+          {
+           "n": 3,
+           "title": "Lue lyhyt tarina ja etsi vastaus"
+          },
+          {
+           "n": 4,
+           "title": "Luen kolme kertaa"
+          },
+          {
+           "n": 5,
+           "title": "Minikirjat, vaihe 16: konsonantteja peräkkäin"
+          },
+          {
+           "n": 6,
+           "title": "Kerro satu uudelleen. Mitä se opettaa?"
+          },
+          {
+           "n": 7,
+           "title": "Tunnesanat tarinassa"
+          },
+          {
+           "n": 8,
+           "title": "Luemme pienen näytelmän"
+          },
+          {
+           "n": 9,
+           "title": "Pieni kirja ja juttelu"
+          }
+         ]
+        },
+        {
+         "unit": "omien-tekstien-kirjoittaminen-1-luokka",
+         "unitTitle": "Kirjoitan omia tekstejä",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoita virke kuvasta"
+          },
+          {
+           "n": 2,
+           "title": "Luen minikirjan ja teen siihen oman sivun"
+          },
+          {
+           "n": 3,
+           "title": "Kirjoitan itsestäni"
+          },
+          {
+           "n": 4,
+           "title": "Kirjoitan listan ja lapun"
+          },
+          {
+           "n": 5,
+           "title": "Kirjoitan tarinan"
+          },
+          {
+           "n": 6,
+           "title": "Kirjoitan postikortin"
+          },
+          {
+           "n": 7,
+           "title": "Luen ääneen ja parannan"
+          },
+          {
+           "n": 8,
+           "title": "Kirjoitan näppäimistöllä"
+          },
+          {
+           "n": 9,
+           "title": "Piirrän, nimeän osat ja kerron"
+          }
+         ]
+        },
+        {
+         "unit": "tietotekstit-1-luokka",
+         "unitTitle": "Tietotekstejä ja tiedonhakua",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tarina vai tietoteksti?"
+          },
+          {
+           "n": 2,
+           "title": "Lue tietoteksti ja etsi vastaukset"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat luonnosta: mitä opin?"
+          },
+          {
+           "n": 4,
+           "title": "Otsikko, kuva ja kuvateksti"
+          },
+          {
+           "n": 5,
+           "title": "Kun lukeminen takkuaa"
+          },
+          {
+           "n": 6,
+           "title": "Etsi vastaus kysymykseen"
+          },
+          {
+           "n": 7,
+           "title": "Kirjoitan tietoa eläimestä"
+          },
+          {
+           "n": 8,
+           "title": "Lue kuvallinen ohje ja tee"
+          },
+          {
+           "n": 9,
+           "title": "Kylttejä ja lappuja"
+          }
+         ]
+        },
+        {
+         "unit": "sanojen-merkitykset-1-luokka",
+         "unitTitle": "Sanoilla on merkitys",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vastakohdat"
+          },
+          {
+           "n": 2,
+           "title": "Kaksi sanaa, sama merkitys"
+          },
+          {
+           "n": 3,
+           "title": "Sanojen voimakkuus"
+          },
+          {
+           "n": 4,
+           "title": "Yhteinen nimi: mitkä kuuluvat yhteen?"
+          },
+          {
+           "n": 5,
+           "title": "Minikirjat, vaihe 17: yhdyssanat"
+          },
+          {
+           "n": 6,
+           "title": "Lue ja piirrä: missä se on?"
+          },
+          {
+           "n": 7,
+           "title": "Yksi ja monta"
+          },
+          {
+           "n": 8,
+           "title": "Sanoista syntyy uusia sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "kevatjuhla-ja-lastenkulttuuri-1-luokka",
+         "unitTitle": "Kielet, kortit ja kevätjuhla",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minun kieleni"
+          },
+          {
+           "n": 2,
+           "title": "Kortti ystävälle ja juhlaan"
+          },
+          {
+           "n": 3,
+           "title": "Minun lukupolkuni"
+          },
+          {
+           "n": 4,
+           "title": "Kesän lukupino"
+          },
+          {
+           "n": 5,
+           "title": "Kevätjuhlan ohjelma"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-ja-turvataidot-1-luokka",
+         "unitTitle": "Tunnetaidot ja turvataidot",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Monta tunnetta samaan aikaan"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-1-luokka-ihmettelemme-yhdessa",
+         "unitTitle": "Ihmettelemme yhdessä: minä ja maailma",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Keskustelupiiri: mikä on ystävä?"
+          }
+         ]
+        },
+        {
+         "unit": "lukemisen-keinot-2-luokka",
+         "unitTitle": "Lukemisen keinot",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lukukaaret: lue sanat ryhminä"
+          },
+          {
+           "n": 2,
+           "title": "Minikirjat syksyn alkuun: vaiheet 15 ja 16"
+          },
+          {
+           "n": 3,
+           "title": "Ennen lukemista: mitä luulen, että tapahtuu?"
+          },
+          {
+           "n": 4,
+           "title": "Kun sana on vaikea"
+          },
+          {
+           "n": 5,
+           "title": "Näen kuvia mielessäni"
+          },
+          {
+           "n": 6,
+           "title": "Vastaus on tekstissä tai rivien välissä"
+          },
+          {
+           "n": 7,
+           "title": "Kerro tärkein"
+          },
+          {
+           "n": 8,
+           "title": "Lukupari: luemme yhdessä"
+          },
+          {
+           "n": 9,
+           "title": "Kuvallinen minikirja lukuparin kanssa"
+          }
+         ]
+        },
+        {
+         "unit": "yksi-vai-kaksi-kirjainta-2-luokka",
+         "unitTitle": "Yksi vai kaksi kirjainta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuuluuko vokaali lyhyenä vai pitkänä?"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat: perunamaa, nuotio ja ukkonen"
+          },
+          {
+           "n": 4,
+           "title": "K vai kk, t vai tt, p vai pp, l vai ll?"
+          },
+          {
+           "n": 5,
+           "title": "M, n, r ja s: yksi vai kaksi?"
+          },
+          {
+           "n": 6,
+           "title": "Kumpi on oikein? Lajittele sanat"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjat koulupäivästä"
+          },
+          {
+           "n": 8,
+           "title": "Kesto muuttaa merkityksen: tili ja tilli"
+          },
+          {
+           "n": 9,
+           "title": "Kukka ja kukat: kaksoiskonsonantti lyhenee"
+          },
+          {
+           "n": 10,
+           "title": "Sanelu: lyhyitä ja pitkiä äänteitä"
+          },
+          {
+           "n": 11,
+           "title": "Valitsen minikirjan ja kerron, miksi"
+          }
+         ]
+        },
+        {
+         "unit": "tavutus-ja-ang-aanne-2-luokka",
+         "unitTitle": "Tavutus, äng-äänne ja pitkät sanat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tavutuksen säännöt: mistä sana jaetaan?"
+          },
+          {
+           "n": 2,
+           "title": "Sana ei mahdu riville: tavuviiva"
+          },
+          {
+           "n": 3,
+           "title": "Tavupalapeli: kokoa sanat"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat, vaihe 17: pitkät sanat"
+          },
+          {
+           "n": 5,
+           "title": "Sanahirviö: lue pitkä sana osissa"
+          },
+          {
+           "n": 6,
+           "title": "Kenkä ja kengät: nk vai ng?"
+          },
+          {
+           "n": 7,
+           "title": "Talossa ja kylässä: -ssa vai -ssä?"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat syysmetsästä"
+          }
+         ]
+        },
+        {
+         "unit": "virke-ja-lopetusmerkit-2-luokka",
+         "unitTitle": "Virke ja lopetusmerkit",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Iso alkukirjain ja piste"
+          },
+          {
+           "n": 2,
+           "title": "Piste, kysymysmerkki vai huutomerkki?"
+          },
+          {
+           "n": 3,
+           "title": "Mikä merkki sopii loppuun?"
+          },
+          {
+           "n": 4,
+           "title": "Tutut erisnimet alkavat isolla"
+          },
+          {
+           "n": 6,
+           "title": "Teen kysymyksiä minikirjasta"
+          },
+          {
+           "n": 7,
+           "title": "Onko tämä virke? Yhdistä puolikkaat"
+          },
+          {
+           "n": 8,
+           "title": "Ja, mutta, koska: yhdistä virkkeet"
+          },
+          {
+           "n": 9,
+           "title": "Laajenna virkettä: missä, milloin, miten?"
+          }
+         ]
+        },
+        {
+         "unit": "keskustelu-ja-kuuntelu-2-luokka",
+         "unitTitle": "Keskustelen, kuuntelen ja kerron",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ryhmäkeskustelu: jatka ja kysy lisää"
+          },
+          {
+           "n": 2,
+           "title": "Ryhmän roolit: puheenjohtaja, kirjuri ja aikavahti"
+          },
+          {
+           "n": 3,
+           "title": "Kerron, mitä tapahtui"
+          },
+          {
+           "n": 4,
+           "title": "Kuuntelutehtävä: kuuntele tarkasti"
+          },
+          {
+           "n": 5,
+           "title": "Piirrä, mitä sanon"
+          },
+          {
+           "n": 6,
+           "title": "Kuuntele ja anna palaute"
+          },
+          {
+           "n": 7,
+           "title": "Luen minikirjan ryhmälle"
+          },
+          {
+           "n": 8,
+           "title": "Miten pyydän? Ystävällisesti ja selvästi"
+          },
+          {
+           "n": 9,
+           "title": "Sama asia, eri sanat: mitä sanat tekevät?"
+          }
+         ]
+        },
+        {
+         "unit": "luetun-ymmartaminen-2-luokka-tarinat",
+         "unitTitle": "Luen tarinoita ja valitsen kirjoja",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lue ja vastaa: Ensilumi"
+          },
+          {
+           "n": 2,
+           "title": "Lue ja vastaa: Kirjastoauto ja Uimahallissa"
+          },
+          {
+           "n": 3,
+           "title": "Lue ja vastaa: Retki maatilalle ja Yö mökillä"
+          },
+          {
+           "n": 4,
+           "title": "Täydennä tarina"
+          },
+          {
+           "n": 5,
+           "title": "Pitempi minikirja: pimeä talo"
+          },
+          {
+           "n": 6,
+           "title": "Sama satu kahdella tavalla"
+          },
+          {
+           "n": 7,
+           "title": "Käymme kirjastossa"
+          },
+          {
+           "n": 8,
+           "title": "Lukupäiväkirjani"
+          },
+          {
+           "n": 9,
+           "title": "Kirjailija ja kuvittaja: kuka teki kirjan?"
+          },
+          {
+           "n": 10,
+           "title": "Minikirjat eläimistä talven tullen"
+          }
+         ]
+        },
+        {
+         "unit": "satuja-ja-runoja-2-luokka",
+         "unitTitle": "Satuja, runoja ja kiusankappaleita",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Olipa kerran: mistä tunnistan sadun?"
+          },
+          {
+           "n": 2,
+           "title": "Kettu, karhu ja tulikettu"
+          },
+          {
+           "n": 3,
+           "title": "Näyttele hahmoa: ääni ja liike"
+          },
+          {
+           "n": 4,
+           "title": "Kuiskaaja: minikirja näytelmästä"
+          },
+          {
+           "n": 5,
+           "title": "Kirjoitan oman sadun"
+          },
+          {
+           "n": 6,
+           "title": "Runo, säe, säkeistö ja riimi"
+          },
+          {
+           "n": 7,
+           "title": "Runo soi: riimi, rytmi ja toisto"
+          },
+          {
+           "n": 8,
+           "title": "Lausun runon"
+          },
+          {
+           "n": 9,
+           "title": "Vesihiisi sihisi hississä: kiusankappaleet"
+          }
+         ]
+        },
+        {
+         "unit": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
+         "unitTitle": "Yhdyssanat ja aakkosjärjestys",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kaksi sanaa, yksi yhdyssana"
+          },
+          {
+           "n": 2,
+           "title": "Yhdyssanaetsivä"
+          },
+          {
+           "n": 3,
+           "title": "Viimeinen osa kertoo, mikä se on"
+          },
+          {
+           "n": 4,
+           "title": "Lumipesä, lumilinna, hiihtopäivä"
+          },
+          {
+           "n": 5,
+           "title": "Yhteen vai erikseen?"
+          },
+          {
+           "n": 6,
+           "title": "Aakkosjärjestykseen"
+          },
+          {
+           "n": 7,
+           "title": "Etsi, järjestä ja kirjoita: aakkoset"
+          },
+          {
+           "n": 8,
+           "title": "Joulunajan minikirjat"
+          }
+         ]
+        },
+        {
+         "unit": "tarinan-kirjoittaminen-2-luokka",
+         "unitTitle": "Kirjoitan tarinan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoita kuvasta"
+          },
+          {
+           "n": 2,
+           "title": "Kirjoita kuvasarjasta tarina"
+          },
+          {
+           "n": 3,
+           "title": "Noppatarina: noppa keksii aiheen"
+          },
+          {
+           "n": 4,
+           "title": "Tarinan alku, tapahtuma ja loppu"
+          },
+          {
+           "n": 5,
+           "title": "Minikirjan alku ja loppu"
+          },
+          {
+           "n": 6,
+           "title": "Kuvaile henkilö"
+          },
+          {
+           "n": 7,
+           "title": "Suunnittele tarina tarinakartalla"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat matkalta ja saunasta"
+          },
+          {
+           "n": 9,
+           "title": "Kirjoita tarina kolmessa osassa"
+          },
+          {
+           "n": 10,
+           "title": "Lue ystävälle ja paranna tekstiä"
+          }
+         ]
+        },
+        {
+         "unit": "sanojen-merkityksia-2-luokka",
+         "unitTitle": "Sanojen merkityksiä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Synonyymit: sama merkitys, eri sana"
+          },
+          {
+           "n": 2,
+           "title": "Minikirjat ystävänpäivästä ja laskiaisesta"
+          },
+          {
+           "n": 3,
+           "title": "Mitä voi sanoa sanan sanoi tilalla?"
+          },
+          {
+           "n": 4,
+           "title": "Yksi sana, kaksi merkitystä"
+          },
+          {
+           "n": 5,
+           "title": "Etsi kantasana"
+          },
+          {
+           "n": 6,
+           "title": "Reilu ja epäreilu"
+          },
+          {
+           "n": 7,
+           "title": "Yksi ja monta: täydennä monikko"
+          },
+          {
+           "n": 8,
+           "title": "Millainen se on? Kuvaile tarkasti"
+          },
+          {
+           "n": 9,
+           "title": "Kirja, kissa ja vanha luu"
+          },
+          {
+           "n": 10,
+           "title": "Sanaristikko"
+          }
+         ]
+        },
+        {
+         "unit": "tietotekstit-2-luokka",
+         "unitTitle": "Luen ja kirjoitan tietotekstejä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eläinkortti: etsi tiedot"
+          },
+          {
+           "n": 3,
+           "title": "Eläinkortista omiksi virkkeiksi"
+          },
+          {
+           "n": 4,
+           "title": "Kaksi eläintä: samaa ja erilaista"
+          },
+          {
+           "n": 5,
+           "title": "Tietoa minikirjasta: merikotka, susi ja lepakko"
+          },
+          {
+           "n": 6,
+           "title": "Mistä löydän tiedon? Kirja, verkkosivu vai juliste"
+          },
+          {
+           "n": 7,
+           "title": "Etsi tietoa tietokirjasta"
+          },
+          {
+           "n": 8,
+           "title": "Luen verkkosivua: linkki, kuva ja video"
+          },
+          {
+           "n": 9,
+           "title": "Tietoa minikirjasta: planeetat, tuuli ja joki"
+          },
+          {
+           "n": 10,
+           "title": "Kirjoitan tietotekstin väliotsikoilla"
+          }
+         ]
+        },
+        {
+         "unit": "ohje-kirje-ja-kutsu-2-luokka",
+         "unitTitle": "Ohje, kirje, kutsu ja viesti",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lue ohje ja tee"
+          },
+          {
+           "n": 2,
+           "title": "Kirjoitan ohjeen: tee näin"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat pääsiäisen ajasta"
+          },
+          {
+           "n": 4,
+           "title": "Kirjoitan kutsun"
+          },
+          {
+           "n": 5,
+           "title": "Kirjoitan kirjeen"
+          },
+          {
+           "n": 6,
+           "title": "Kirje Amerikasta"
+          },
+          {
+           "n": 7,
+           "title": "Viesti: kuka, missä ja milloin?"
+          },
+          {
+           "n": 8,
+           "title": "Teen julisteen: kuva ja teksti"
+          }
+         ]
+        },
+        {
+         "unit": "kasiala-ja-nappaintaidot-2-luokka",
+         "unitTitle": "Käsiala, näppäintaidot ja virkesanelu",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kokeile kyniä ja tarkista käsialasi"
+          },
+          {
+           "n": 2,
+           "title": "Jäljennä virheettä: lue, muista, peitä, kirjoita"
+          },
+          {
+           "n": 3,
+           "title": "Harjoitussanat ja parisanelu"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat: koodi, juoksu ja luuranko"
+          },
+          {
+           "n": 5,
+           "title": "Kymmenen sormea: isot kirjaimet ja merkit"
+          },
+          {
+           "n": 6,
+           "title": "Virkesanelu: kuuntele, kirjoita ja tarkista"
+          },
+          {
+           "n": 7,
+           "title": "Puhtaaksikirjoitus: siisti ja selkeä teksti"
+          }
+         ]
+        },
+        {
+         "unit": "puhuttu-kieli-ja-murteet-2-luokka",
+         "unitTitle": "Puhuttua, kirjoitettua ja monia kieliä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Näin puhumme, näin kirjoitamme"
+          },
+          {
+           "n": 2,
+           "title": "Minä, mä, mie ja mää: Suomen murteita"
+          },
+          {
+           "n": 3,
+           "title": "Mie olen Eero"
+          },
+          {
+           "n": 4,
+           "title": "Kieliä ympärilläni"
+          },
+          {
+           "n": 5,
+           "title": "Ilmeet ja eleet kertovat"
+          },
+          {
+           "n": 6,
+           "title": "Runoja, valaan laulu ja sormilla lukeminen"
+          },
+          {
+           "n": 7,
+           "title": "Miltä ääneni kuulostaa?"
+          }
+         ]
+        },
+        {
+         "unit": "sarjakuva-elokuva-ja-peli-2-luokka",
+         "unitTitle": "Sarjakuva, elokuva, peli ja esitys",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Teen sarjakuvan"
+          },
+          {
+           "n": 2,
+           "title": "Digitarina: kuva, ääni ja teksti"
+          },
+          {
+           "n": 3,
+           "title": "Katsomme elokuvan: ennen ja jälkeen"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat, joista tulisi elokuva"
+          },
+          {
+           "n": 5,
+           "title": "Pelin säännöt: lue ja selitä"
+          },
+          {
+           "n": 6,
+           "title": "Ensimmäinen esitelmäni: lempieläin"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjasta pieneksi esitelmäksi"
+          },
+          {
+           "n": 8,
+           "title": "Julkaisemme tekstimme"
+          }
+         ]
+        },
+        {
+         "unit": "sujuva-lukeminen-2-luokka",
+         "unitTitle": "Luen jo sujuvasti",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lue ääneen: tauot, painot ja sävy"
+          },
+          {
+           "n": 2,
+           "title": "Lue kolme kertaa ja huomaa ero"
+          },
+          {
+           "n": 3,
+           "title": "Lukunäyte: valitsen parhaan sivuni"
+          },
+          {
+           "n": 4,
+           "title": "Mitä tiesin, mitä opin?"
+          },
+          {
+           "n": 5,
+           "title": "Lue ja vastaa: oikein vai väärin?"
+          },
+          {
+           "n": 6,
+           "title": "Ennen, aikana ja jälkeen: kaikki keinot yhdessä"
+          },
+          {
+           "n": 7,
+           "title": "Oma tavoitteeni lukijana ja kirjoittajana"
+          },
+          {
+           "n": 8,
+           "title": "Kesän lukupino"
+          }
+         ]
+        },
+        {
+         "unit": "oma-nimi-ja-kirjaimet-esiopetus",
+         "unitTitle": "Minun nimeni",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kirjoitan nimeni"
+          }
+         ]
+        },
+        {
+         "unit": "sanaleikit-esiopetuksessa",
+         "unitTitle": "Sanoilla leikitään",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Päällä, alla, edessä ja takana"
+          }
+         ]
+        },
+        {
+         "unit": "kirjaimet-ja-merkit-esiopetuksessa",
+         "unitTitle": "Kirjaimia ja merkkejä ympärillä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kirjainjahti"
+          },
+          {
+           "n": 6,
+           "title": "Jäljennän isoja kirjaimia"
+          },
+          {
+           "n": 8,
+           "title": "Yksi sana, yksi ruutu"
+          }
+         ]
+        },
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Ensimmäisiä sanojani"
+          }
+         ]
+        },
+        {
+         "unit": "luen-omia-sanoja-esiopetus",
+         "unitTitle": "Luetaan yhdessä ja omin päin",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuvakortit ja sanakortit"
+          },
+          {
+           "n": 3,
+           "title": "Kuvamuistipeli: sana ja kuva"
+          },
+          {
+           "n": 5,
+           "title": "Kuvabingo"
+          }
+         ]
+        },
+        {
+         "unit": "eskarikirja-esiopetuksen-paattyessa",
+         "unitTitle": "Minun eskarikirjani",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Oma kuvasanakirjani"
+          },
+          {
+           "n": 3,
+           "title": "Väritän ja luen oman pikkukirjan"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-2-luokka-pohdimme-yhdessa",
+         "unitTitle": "Pohdimme yhdessä: lupaus, reiluus ja elämän juhlat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Olen eri mieltä ja kuuntelen silti"
+          }
+         ]
+        },
+        {
+         "unit": "raha-ja-mainokset-2-luokka",
+         "unitTitle": "Raha, työ ja mainokset",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mainosetsivät"
+          }
+         ]
+        },
+        {
+         "unit": "kirjan-lukeminen-3-luokka",
+         "unitTitle": "Luen kokonaisen kirjan",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minikirjat: kolme pulmaa ja kolme ratkaisua"
+          }
+         ]
+        },
+        {
+         "unit": "lukustrategiat-3-luokka",
+         "unitTitle": "Luen oppiakseni",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Minikirjat: miten se toimii?"
+          }
+         ]
+        },
+        {
+         "unit": "sadut-ja-tarinat-maailmalta-3-luokka",
+         "unitTitle": "Satuja ja tarinoita maailmalta",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Minikirjat: mikä on tarinaa, mikä tietoa?"
+          }
+         ]
+        },
+        {
+         "unit": "tarinan-kirjoittaminen-3-luokka",
+         "unitTitle": "Kirjoitan jännittävän tarinan",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Minikirjat: kertomuksia, joiden loppu yllättää"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-loitsut-ja-sananlaskut-3-luokka",
+         "unitTitle": "Kalevala, loitsut ja sananlaskut",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Minikirjat: aarteita ja soittimia"
+          }
+         ]
+        },
+        {
+         "unit": "tiedonhaku-ja-tietoteksti-3-luokka",
+         "unitTitle": "Etsin tietoa ja kirjoitan tietotekstin",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minikirjat: kysy kuin tutkija"
+          }
+         ]
+        },
+        {
+         "unit": "sanavarasto-ja-johdokset-3-luokka",
+         "unitTitle": "Sanojen rakenne ja sanakirja",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Minikirjat: sanat ja tavarat matkustavat"
+          }
+         ]
+        },
+        {
+         "unit": "nappaintaidot-ja-viestit-3-luokka",
+         "unitTitle": "Kirjoitan koneella, verkkoon ja puhtaaksi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Minikirjat: kesän lukupino"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Suomen kieli ja kirjallisuus, vuosiluokat 3–6",
+       "key": "part-ai-3-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 15,
+        "taught": 15
+       },
+       "units": [
+        {
+         "unit": "tavutus-1-luokka",
+         "unitTitle": "Tavut ja tavutus",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Kuvallinen minikirja, taso A"
+          }
+         ]
+        },
+        {
+         "unit": "riimit-lorut-ja-arvoitukset-1-luokka",
+         "unitTitle": "Riimit, lorut ja arvoitukset",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Joulun minikirja"
+          }
+         ]
+        },
+        {
+         "unit": "lauseiden-lukeminen-1-luokka",
+         "unitTitle": "Luen lauseita ja toimin ohjeen mukaan",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Kuvalliset minikirjat, tasot B ja C"
+          }
+         ]
+        },
+        {
+         "unit": "tarinoiden-lukeminen-1-luokka",
+         "unitTitle": "Pieniä tarinoita",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Pieni kirja ja juttelu"
+          }
+         ]
+        },
+        {
+         "unit": "omien-tekstien-kirjoittaminen-1-luokka",
+         "unitTitle": "Kirjoitan omia tekstejä",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Luen minikirjan ja teen siihen oman sivun"
+          }
+         ]
+        },
+        {
+         "unit": "tietotekstit-1-luokka",
+         "unitTitle": "Tietotekstejä ja tiedonhakua",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Minikirjat luonnosta: mitä opin?"
+          }
+         ]
+        },
+        {
+         "unit": "kevatjuhla-ja-lastenkulttuuri-1-luokka",
+         "unitTitle": "Kielet, kortit ja kevätjuhla",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Kesän lukupino"
+          }
+         ]
+        },
+        {
+         "unit": "lukemisen-keinot-2-luokka",
+         "unitTitle": "Lukemisen keinot",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Kuvallinen minikirja lukuparin kanssa"
+          }
+         ]
+        },
+        {
+         "unit": "yksi-vai-kaksi-kirjainta-2-luokka",
+         "unitTitle": "Yksi vai kaksi kirjainta",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Minikirjat: perunamaa, nuotio ja ukkonen"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjat koulupäivästä"
+          },
+          {
+           "n": 11,
+           "title": "Valitsen minikirjan ja kerron, miksi"
+          }
+         ]
+        },
+        {
+         "unit": "tavutus-ja-ang-aanne-2-luokka",
+         "unitTitle": "Tavutus, äng-äänne ja pitkät sanat",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Minikirjat syysmetsästä"
+          }
+         ]
+        },
+        {
+         "unit": "virke-ja-lopetusmerkit-2-luokka",
+         "unitTitle": "Virke ja lopetusmerkit",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Teen kysymyksiä minikirjasta"
+          }
+         ]
+        },
+        {
+         "unit": "keskustelu-ja-kuuntelu-2-luokka",
+         "unitTitle": "Keskustelen, kuuntelen ja kerron",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Luen minikirjan ryhmälle"
+          }
+         ]
+        },
+        {
+         "unit": "luetun-ymmartaminen-2-luokka-tarinat",
+         "unitTitle": "Luen tarinoita ja valitsen kirjoja",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Pitempi minikirja: pimeä talo"
+          },
+          {
+           "n": 10,
+           "title": "Minikirjat eläimistä talven tullen"
+          }
+         ]
+        },
+        {
+         "unit": "satuja-ja-runoja-2-luokka",
+         "unitTitle": "Satuja, runoja ja kiusankappaleita",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kettu, karhu ja tulikettu"
+          },
+          {
+           "n": 4,
+           "title": "Kuiskaaja: minikirja näytelmästä"
+          }
+         ]
+        },
+        {
+         "unit": "yhdyssanat-ja-aakkosjarjestys-2-luokka",
+         "unitTitle": "Yhdyssanat ja aakkosjärjestys",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lumipesä, lumilinna, hiihtopäivä"
+          },
+          {
+           "n": 8,
+           "title": "Joulunajan minikirjat"
+          }
+         ]
+        },
+        {
+         "unit": "tarinan-kirjoittaminen-2-luokka",
+         "unitTitle": "Kirjoitan tarinan",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Minikirjan alku ja loppu"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat matkalta ja saunasta"
+          }
+         ]
+        },
+        {
+         "unit": "sanojen-merkityksia-2-luokka",
+         "unitTitle": "Sanojen merkityksiä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Minikirjat ystävänpäivästä ja laskiaisesta"
+          },
+          {
+           "n": 9,
+           "title": "Kirja, kissa ja vanha luu"
+          }
+         ]
+        },
+        {
+         "unit": "tietotekstit-2-luokka",
+         "unitTitle": "Luen ja kirjoitan tietotekstejä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Tietoa minikirjasta: merikotka, susi ja lepakko"
+          },
+          {
+           "n": 9,
+           "title": "Tietoa minikirjasta: planeetat, tuuli ja joki"
+          }
+         ]
+        },
+        {
+         "unit": "ohje-kirje-ja-kutsu-2-luokka",
+         "unitTitle": "Ohje, kirje, kutsu ja viesti",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Minikirjat pääsiäisen ajasta"
+          },
+          {
+           "n": 6,
+           "title": "Kirje Amerikasta"
+          }
+         ]
+        },
+        {
+         "unit": "kasiala-ja-nappaintaidot-2-luokka",
+         "unitTitle": "Käsiala, näppäintaidot ja virkesanelu",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minikirjat: koodi, juoksu ja luuranko"
+          }
+         ]
+        },
+        {
+         "unit": "puhuttu-kieli-ja-murteet-2-luokka",
+         "unitTitle": "Puhuttua, kirjoitettua ja monia kieliä",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mie olen Eero"
+          },
+          {
+           "n": 6,
+           "title": "Runoja, valaan laulu ja sormilla lukeminen"
+          }
+         ]
+        },
+        {
+         "unit": "sarjakuva-elokuva-ja-peli-2-luokka",
+         "unitTitle": "Sarjakuva, elokuva, peli ja esitys",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Minikirjat, joista tulisi elokuva"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjasta pieneksi esitelmäksi"
+          }
+         ]
+        },
+        {
+         "unit": "sujuva-lukeminen-2-luokka",
+         "unitTitle": "Luen jo sujuvasti",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lukunäyte: valitsen parhaan sivuni"
+          },
+          {
+           "n": 8,
+           "title": "Kesän lukupino"
+          }
+         ]
+        },
+        {
+         "unit": "eskarikirja-esiopetuksen-paattyessa",
+         "unitTitle": "Minun eskarikirjani",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Väritän ja luen oman pikkukirjan"
+          }
+         ]
+        },
+        {
+         "unit": "katsomusaineet-3-luokka-vaite-ja-perustelu",
+         "unitTitle": "Pohdimme yhdessä: väite, perustelu ja vastuu",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Pulmakortit: mitä sinä tekisit?"
+          }
+         ]
+        },
+        {
+         "unit": "media-uutiset-ja-raha-3-luokka",
+         "unitTitle": "Uutiset, lähteet ja oma budjetti",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Uutinen: mitä, missä, milloin, kuka ja miksi?"
+          },
+          {
+           "n": 4,
+           "title": "Ryhmäviesti: miten toinen ymmärtää sen?"
+          }
+         ]
+        },
+        {
+         "unit": "kirjan-lukeminen-3-luokka",
+         "unitTitle": "Luen kokonaisen kirjan",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Valitse sinulle sopiva kirja"
+          },
+          {
+           "n": 2,
+           "title": "Löydä kirja kirjaston hyllystä"
+          },
+          {
+           "n": 3,
+           "title": "Lue sujuvasti ja eläytyen"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat: kolme pulmaa ja kolme ratkaisua"
+          },
+          {
+           "n": 5,
+           "title": "Vastaus tekstistä tai rivien välistä"
+          },
+          {
+           "n": 6,
+           "title": "Miltä päähenkilöstä tuntuu?"
+          },
+          {
+           "n": 7,
+           "title": "Aihe ja teema: mitä tarina haluaa sanoa?"
+          },
+          {
+           "n": 8,
+           "title": "Kirjakeskustelu: mistä pidin, mitä jäin miettimään"
+          },
+          {
+           "n": 9,
+           "title": "Luen kokonaisen kirjan: lukupäiväkirja"
+          }
+         ]
+        },
+        {
+         "unit": "lukustrategiat-3-luokka",
+         "unitTitle": "Luen oppiakseni",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ennen lukemista: mitä jo tiedän?"
+          },
+          {
+           "n": 2,
+           "title": "Lukiessa: alleviivaa avainsanat"
+          },
+          {
+           "n": 3,
+           "title": "Lukemisen jälkeen: mikä on kappaleen ydinasia?"
+          },
+          {
+           "n": 4,
+           "title": "Miellekartta: kokoa, ryhmittele ja muista"
+          },
+          {
+           "n": 5,
+           "title": "Vieras sana: päättele merkitys tekstistä"
+          },
+          {
+           "n": 6,
+           "title": "Syy ja seuraus tietotekstissä"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjat: miten se toimii?"
+          },
+          {
+           "n": 8,
+           "title": "Yläkäsite ja alakäsitteet"
+          },
+          {
+           "n": 9,
+           "title": "Fakta vai mielipide?"
+          }
+         ]
+        },
+        {
+         "unit": "substantiivi-ja-adjektiivi-3-luokka",
+         "unitTitle": "Substantiivit ja adjektiivit",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Substantiivi, verbi vai adjektiivi: muista testit"
+          },
+          {
+           "n": 2,
+           "title": "Yleisnimi vai erisnimi?"
+          },
+          {
+           "n": 3,
+           "title": "Yksikkö ja monikko: kenen, minkä?"
+          },
+          {
+           "n": 4,
+           "title": "Talossa, talosta, taloon: mitä pääte kertoo?"
+          },
+          {
+           "n": 5,
+           "title": "Adjektiiveja johtimilla: sateinen, sateeton"
+          },
+          {
+           "n": 6,
+           "title": "Adjektiivi taipuu substantiivin mukana"
+          },
+          {
+           "n": 7,
+           "title": "Adjektiivin vertailu: pehmeämpi, pehmein"
+          },
+          {
+           "n": 8,
+           "title": "Kolme sanaluokkaa: lajittele ja perustele"
+          }
+         ]
+        },
+        {
+         "unit": "sadut-ja-tarinat-maailmalta-3-luokka",
+         "unitTitle": "Satuja ja tarinoita maailmalta",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mistä kansansadun tunnistaa?"
+          },
+          {
+           "n": 2,
+           "title": "Taikasatu, eläinsatu vai paikallistarina?"
+          },
+          {
+           "n": 3,
+           "title": "Minikirjat: mikä on tarinaa, mikä tietoa?"
+          },
+          {
+           "n": 4,
+           "title": "Satuja eri maista: mitä samaa niissä on?"
+          },
+          {
+           "n": 5,
+           "title": "Kirjailijoita, jotka kirjoittivat lapsille: Topelius ja Tove Jansson"
+          },
+          {
+           "n": 6,
+           "title": "Kertomus, runo vai näytelmä?"
+          },
+          {
+           "n": 7,
+           "title": "Kirjoitan sadun, jossa kaikki on toisin"
+          }
+         ]
+        },
+        {
+         "unit": "verbit-3-luokka-persoonamuodot-ja-aikamuodot",
+         "unitTitle": "Verbit: persoonat ja aikamuodot",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Etsi verbi ja sano se perusmuodossa"
+          },
+          {
+           "n": 2,
+           "title": "Persoonamuodot: verbi kertoo, kuka tekee"
+          },
+          {
+           "n": 3,
+           "title": "Olla, tulla, mennä, tehdä ja nähdä lauseissa"
+          },
+          {
+           "n": 4,
+           "title": "Taivuta verbi itse: me, te ja he"
+          },
+          {
+           "n": 5,
+           "title": "En, et, ei: kielteinen lause"
+          },
+          {
+           "n": 6,
+           "title": "Nyt ja eilen: preesens ja imperfekti"
+          },
+          {
+           "n": 7,
+           "title": "Siirrä tarina eiliseen"
+          }
+         ]
+        },
+        {
+         "unit": "sanaluokat-3-luokka-numeraalit-ja-pronominit",
+         "unitTitle": "Numeraalit, pronominit ja kaikki sanaluokat",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Numeraalit: kolme ja kolmas"
+          },
+          {
+           "n": 2,
+           "title": "Hän vai he? Pronomini nimen paikalla"
+          },
+          {
+           "n": 3,
+           "title": "Kehen pronomini viittaa?"
+          },
+          {
+           "n": 4,
+           "title": "Lajittele viisitoista sanaa ilman kuvia"
+          },
+          {
+           "n": 5,
+           "title": "Viisi sanaluokkaa tekstissä"
+          },
+          {
+           "n": 6,
+           "title": "Hassut sanat: mihin sanaluokkaan ne kuuluvat?"
+          }
+         ]
+        },
+        {
+         "unit": "tarinan-kirjoittaminen-3-luokka",
+         "unitTitle": "Kirjoitan jännittävän tarinan",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Aloitus, joka saa jatkamaan lukemista"
+          },
+          {
+           "n": 2,
+           "title": "Minikirjat: kertomuksia, joiden loppu yllättää"
+          },
+          {
+           "n": 3,
+           "title": "Missä olemme? Kuvaa paikkaa aisteilla"
+          },
+          {
+           "n": 4,
+           "title": "Yksi asia, yksi kappale"
+          },
+          {
+           "n": 5,
+           "title": "Suunnitelmasta tarinaksi"
+          },
+          {
+           "n": 6,
+           "title": "Äkkiä ja lopulta: ajan sanat vievät tarinaa"
+          },
+          {
+           "n": 7,
+           "title": "Lopetus, joka vastaa alkuun"
+          },
+          {
+           "n": 8,
+           "title": "Muokkaa tekstiä: lisää, poista, vaihda"
+          },
+          {
+           "n": 9,
+           "title": "Kaksi tähteä ja toive: palaute, josta on apua"
+          }
+         ]
+        },
+        {
+         "unit": "oikeinkirjoitus-3-luokka",
+         "unitTitle": "Oikeinkirjoitus: sanoja, joissa pitää miettiä",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tutut sanat oikein: tällainen, sen jälkeen"
+          },
+          {
+           "n": 2,
+           "title": "Tarvitaanko j: -ija vai -ia?"
+          },
+          {
+           "n": 3,
+           "title": "Kun sana muuttuu keskeltä: tippa, tipan"
+          },
+          {
+           "n": 4,
+           "title": "Yhdyssanan alkuosa: lumilapio, maantie"
+          },
+          {
+           "n": 5,
+           "title": "Yhdysmerkki yhdyssanassa"
+          },
+          {
+           "n": 6,
+           "title": "Iso vai pieni alkukirjain: Ruotsi vai ruotsi?"
+          },
+          {
+           "n": 7,
+           "title": "Kuuntele virke, kirjoita ja tarkista itse"
+          },
+          {
+           "n": 8,
+           "title": "Virhe-etsivä: tarkistan oman tekstini"
+          }
+         ]
+        },
+        {
+         "unit": "valimerkit-ja-vuorosanat-3-luokka",
+         "unitTitle": "Välimerkit ja vuorosanat",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lopetusmerkit omassa tekstissä"
+          },
+          {
+           "n": 2,
+           "title": "Pilkku luettelossa"
+          },
+          {
+           "n": 3,
+           "title": "Yhdistä virkkeet: koska, mutta, joten, vaikka"
+          },
+          {
+           "n": 4,
+           "title": "Pilkku ennen sanoja että, koska, jos ja kun"
+          },
+          {
+           "n": 5,
+           "title": "Vuorosanat: kun henkilöt puhuvat"
+          },
+          {
+           "n": 6,
+           "title": "Johtolause alussa tai lopussa"
+          }
+         ]
+        },
+        {
+         "unit": "suullinen-esitys-ja-keskustelu-3-luokka",
+         "unitTitle": "Keskustelen, perustelen ja esitän",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sama lause eri tavoin: ääni, ilme ja asento"
+          },
+          {
+           "n": 2,
+           "title": "Kuuntele, toista omin sanoin ja kysy lisää"
+          },
+          {
+           "n": 4,
+           "title": "Ryhmäkeskustelu: kysy, kommentoi ja jatka"
+          },
+          {
+           "n": 5,
+           "title": "Mielipide ja perustelu"
+          },
+          {
+           "n": 6,
+           "title": "Neuvo tie ja seuraa ohjetta"
+          },
+          {
+           "n": 7,
+           "title": "Valmistelen esitelmän: avainsanat ja kuva"
+          },
+          {
+           "n": 8,
+           "title": "Pidän esitelmän ja saan palautetta"
+          }
+         ]
+        },
+        {
+         "unit": "murteet-ja-kielet-suomessa-3-luokka",
+         "unitTitle": "Kieli elää: murteet, sukukielet ja kansalliskielet",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Puhekieli ja kirjakieli: mennään vai menemme?"
+          },
+          {
+           "n": 2,
+           "title": "Suomen murteita: keinu vai kiikku?"
+          },
+          {
+           "n": 3,
+           "title": "Suomi, viro ja unkari: kielet, jotka ovat sukua"
+          },
+          {
+           "n": 4,
+           "title": "Sama sana monella kielellä"
+          },
+          {
+           "n": 5,
+           "title": "Ruotsi, Suomen toinen kansalliskieli"
+          }
+         ]
+        },
+        {
+         "unit": "kalevala-loitsut-ja-sananlaskut-3-luokka",
+         "unitTitle": "Kalevala, loitsut ja sananlaskut",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kalevalan tarinoita: sampo ja kantele"
+          },
+          {
+           "n": 2,
+           "title": "Minikirjat: aarteita ja soittimia"
+          },
+          {
+           "n": 3,
+           "title": "Loitsu: alkusointu, toisto ja poljento"
+          },
+          {
+           "n": 4,
+           "title": "Runon keinot: riimi, toisto ja vertaus"
+          },
+          {
+           "n": 5,
+           "title": "Kansanlaulu on myös runo"
+          },
+          {
+           "n": 6,
+           "title": "Sananlaskut ja sanonnat: mitä ne oikeasti tarkoittavat?"
+          },
+          {
+           "n": 7,
+           "title": "Arvoituksia ja sanaleikkejä"
+          }
+         ]
+        },
+        {
+         "unit": "runo-naytelma-ja-sarjakuva-3-luokka",
+         "unitTitle": "Runo, näytelmä ja sarjakuva",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoitan runon, joka on myös kuva"
+          },
+          {
+           "n": 2,
+           "title": "Sarjakuvan keinot: ruutu, kupla ja äänitehoste"
+          },
+          {
+           "n": 3,
+           "title": "Eläinsadusta sarjakuvaksi"
+          },
+          {
+           "n": 4,
+           "title": "Pysäytyskuvat: näytä kohtaus keholla"
+          },
+          {
+           "n": 5,
+           "title": "Luemme ja esitämme pienen näytelmän"
+          },
+          {
+           "n": 6,
+           "title": "Teen julisteen esityksestä"
+          },
+          {
+           "n": 7,
+           "title": "Luen lempitekstini yleisölle"
+          }
+         ]
+        },
+        {
+         "unit": "tiedonhaku-ja-tietoteksti-3-luokka",
+         "unitTitle": "Etsin tietoa ja kirjoitan tietotekstin",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lue tietoteksti ja vastaa kokonaisella virkkeellä"
+          },
+          {
+           "n": 2,
+           "title": "Sisällysluettelo ja hakemisto"
+          },
+          {
+           "n": 3,
+           "title": "Taulukot ja kaaviot tietotekstissä"
+          },
+          {
+           "n": 4,
+           "title": "Minikirjat: kysy kuin tutkija"
+          },
+          {
+           "n": 5,
+           "title": "Haen verkosta hyvillä hakusanoilla"
+          },
+          {
+           "n": 6,
+           "title": "Kuka tekstin on tehnyt, ja miksi?"
+          },
+          {
+           "n": 7,
+           "title": "Muistiinpanot: kirjoita vain tärkein"
+          },
+          {
+           "n": 8,
+           "title": "Kirjoitan tietotekstin omin sanoin"
+          },
+          {
+           "n": 9,
+           "title": "Haastattelu: avoimia kysymyksiä"
+          }
+         ]
+        },
+        {
+         "unit": "sanavarasto-ja-johdokset-3-luokka",
+         "unitTitle": "Sanojen rakenne ja sanakirja",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Johdokset lauseissa: väri, värikäs, värittää"
+          },
+          {
+           "n": 2,
+           "title": "Kuka tekee? Lainaaja, uimari, laivuri"
+          },
+          {
+           "n": 3,
+           "title": "Sanan osat: vartalo, johdin ja pääte"
+          },
+          {
+           "n": 4,
+           "title": "Mennä ja katsoa: tarkempia verbejä"
+          },
+          {
+           "n": 6,
+           "title": "Etsi sana sanakirjasta"
+          },
+          {
+           "n": 7,
+           "title": "Minikirjat: sanat ja tavarat matkustavat"
+          },
+          {
+           "n": 8,
+           "title": "Vanhoja ja uusia sanoja"
+          }
+         ]
+        },
+        {
+         "unit": "kirje-arvostelu-ja-mielipide-3-luokka",
+         "unitTitle": "Kirjoitan jollekulle: kirje, arvostelu ja mielipide",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Rehtorille vai ystävälle? Sama asia, eri lukija"
+          },
+          {
+           "n": 2,
+           "title": "Kirjoitan kirjeen aikuiselle, jota en tunne"
+          },
+          {
+           "n": 3,
+           "title": "Löytötavarat: kuvaile esine tarkasti"
+          },
+          {
+           "n": 4,
+           "title": "Kirjoitan ohjeen, jota voi noudattaa"
+          },
+          {
+           "n": 5,
+           "title": "Uutinen koulusta: mitä, missä, milloin?"
+          },
+          {
+           "n": 6,
+           "title": "Kirja-arvostelu: suosittele kirjaa"
+          },
+          {
+           "n": 7,
+           "title": "Mielipidekirjoitus: minun mielestäni"
+          }
+         ]
+        },
+        {
+         "unit": "nappaintaidot-ja-viestit-3-luokka",
+         "unitTitle": "Kirjoitan koneella, verkkoon ja puhtaaksi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoitan ja muokkaan tekstiä koneella"
+          },
+          {
+           "n": 2,
+           "title": "Kuka viestini lukee? Kirjoitan verkkoon"
+          },
+          {
+           "n": 3,
+           "title": "Viesti ilman kasvoja: miten se ymmärretään?"
+          },
+          {
+           "n": 4,
+           "title": "Totta vai ei? Tarkista väite"
+          },
+          {
+           "n": 5,
+           "title": "Kenen kuva, kenen teksti? Kysy lupa"
+          },
+          {
+           "n": 6,
+           "title": "Käsialatarkistus: koko, väli ja viiva"
+          },
+          {
+           "n": 7,
+           "title": "Selkeä käsiala: kirjoitan puhtaaksi"
+          },
+          {
+           "n": 8,
+           "title": "Minikirjat: kesän lukupino"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ops2014-ymparistooppi",
    "slug": "ops-2014-ymparistooppi-1-3-luokka",
    "status": "live",
@@ -1105,7 +3690,7 @@
     "taught": 33,
     "near": 0,
     "open": 0,
-    "lessons": 293,
+    "lessons": 296,
     "parts": 2,
     "partsTaught": 2
    },
@@ -1593,6 +4178,28 @@
           {
            "n": 4,
            "title": "Kaksi eläintä: samaa ja erilaista"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-saa-ja-jaa-esiopetus",
+         "unitTitle": "Talvi, sää ja jää",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Neljä vuodenaikaa"
+          }
+         ]
+        },
+        {
+         "unit": "turvassa-ulkona-ja-kotona-esiopetus",
+         "unitTitle": "Turvassa liikenteessä ja kotona",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Punainen, vihreä ja suojatie"
           }
          ]
         },
@@ -2712,6 +5319,17 @@
            "title": "Ryhmäviesti: miten toinen ymmärtää sen?"
           }
          ]
+        },
+        {
+         "unit": "nappaintaidot-ja-viestit-3-luokka",
+         "unitTitle": "Kirjoitan koneella, verkkoon ja puhtaaksi",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Viesti ilman kasvoja: miten se ymmärretään?"
+          }
+         ]
         }
        ]
       }
@@ -2742,7 +5360,7 @@
     "taught": 15,
     "near": 0,
     "open": 0,
-    "lessons": 35,
+    "lessons": 49,
     "parts": 2,
     "partsTaught": 2
    },
@@ -2822,6 +5440,104 @@
           {
            "n": 5,
            "title": "Siddhartha ja joutsen"
+          }
+         ]
+        },
+        {
+         "unit": "kirjahetki-esiopetuksessa",
+         "unitTitle": "Kirjahetki: luetaan ja jutellaan",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lempikirjani, koska…"
+          }
+         ]
+        },
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "tekniikkaa-ja-kierratysta-esiopetus",
+         "unitTitle": "Arjen tekniikkaa ja kierrätystä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Hyvä luonnolle: mitä me voimme tehdä?"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tunteet: ilme ja sana"
+          },
+          {
+           "n": 2,
+           "title": "Tänään minusta tuntuu tältä"
+          },
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          },
+          {
+           "n": 6,
+           "title": "Vahingossa vai tahallaan? Hyvitän sen"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-esiopetus",
+         "unitTitle": "Lapsen oikeudet ja reilu ryhmä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Reilua vai epäreilua?"
+          },
+          {
+           "n": 4,
+           "title": "Lelut, värit ja vaatteet kuuluvat kaikille"
+          },
+          {
+           "n": 5,
+           "title": "Jokainen oppii omalla tavallaan"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Meidän ryhmämme perheet juhlivat"
+          },
+          {
+           "n": 3,
+           "title": "Kenen juhla? Esineitä ja tapoja"
+          },
+          {
+           "n": 5,
+           "title": "Suuria kysymyksiä: minä ihmettelen"
+          },
+          {
+           "n": 6,
+           "title": "Yksi kysymys, monta vastausta"
           }
          ]
         },
@@ -3011,7 +5727,7 @@
     "taught": 19,
     "near": 0,
     "open": 0,
-    "lessons": 50,
+    "lessons": 62,
     "parts": 2,
     "partsTaught": 2
    },
@@ -3132,6 +5848,96 @@
           {
            "n": 6,
            "title": "Vappu, äitienpäivä, kevätjuhla ja juhannus"
+          }
+         ]
+        },
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "syksy-metsassa-esiopetus",
+         "unitTitle": "Syksy metsässä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Saanko tehdä näin metsässä?"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-pihalla-esiopetus",
+         "unitTitle": "Kevät pihalla: siemen, toukka ja poikanen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Hoidan eläintä hellästi"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tunteet: ilme ja sana"
+          },
+          {
+           "n": 2,
+           "title": "Tänään minusta tuntuu tältä"
+          },
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          },
+          {
+           "n": 6,
+           "title": "Vahingossa vai tahallaan? Hyvitän sen"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-esiopetus",
+         "unitTitle": "Lapsen oikeudet ja reilu ryhmä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Lasten kokous: jokaisella yksi ääni"
+          },
+          {
+           "n": 3,
+           "title": "Reilua vai epäreilua?"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Meidän ryhmämme perheet juhlivat"
+          },
+          {
+           "n": 5,
+           "title": "Suuria kysymyksiä: minä ihmettelen"
+          },
+          {
+           "n": 6,
+           "title": "Yksi kysymys, monta vastausta"
           }
          ]
         },
@@ -3343,6 +6149,2575 @@
           {
            "n": 4,
            "title": "Olavinlinna, Suomenlinna ja Vanha Rauma"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esiopetus2014",
+   "slug": "esiopetuksen-opetussuunnitelman-perusteet-2014",
+   "status": "live",
+   "mode": "parts",
+   "registry": "fi",
+   "framework": "esiopetus2014",
+   "frameworkShort": "Esiopetuksen opetussuunnitelman perusteet",
+   "frameworkTitle": "Esiopetuksen opetussuunnitelman perusteet 2014",
+   "publisher": "Opetushallitus",
+   "year": "2014",
+   "officialDocument": "https://eperusteet.opintopolku.fi/#/fi/esiopetus/419551/tiedot",
+   "grade": "K",
+   "gradeLabel": "esiopetus",
+   "subject": "esiopetus",
+   "title": "Esiopetuksen opetussuunnitelman perusteet 2014 ja tuokiomme",
+   "metaTitle": "Esiopetuksen opetussuunnitelma 2014 ja tuokiot",
+   "metaDescription": "Esiopetuksen opetussuunnitelman perusteet 2014 osa osalta: oppimiskokonaisuudet ja laaja-alainen osaaminen sekä niihin sopivat tuokiot ja tehtäväarkit.",
+   "counts": {
+    "objectives": 110,
+    "taught": 110,
+    "near": 0,
+    "open": 0,
+    "lessons": 311,
+    "parts": 12,
+    "partsTaught": 12
+   },
+   "groups": [
+    {
+     "title": "Oppimiskokonaisuus",
+     "items": [
+      {
+       "code": "",
+       "title": "Esiopetuksen tehtävä ja yleiset tavoitteet",
+       "key": "part-esi-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minä ja kaverini"
+          }
+         ]
+        },
+        {
+         "unit": "perhe-ja-vanha-aika-esiopetus",
+         "unitTitle": "Perheeni ja vanha aika",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Monenlaisia perheitä"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-esiopetus",
+         "unitTitle": "Lapsen oikeudet ja reilu ryhmä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Jokainen oppii omalla tavallaan"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Oppimiskäsitys",
+       "key": "part-esi-2-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Keksimme oman leikin"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Ajattelu ja oppiminen",
+       "key": "part-esi-2-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Salainen viesti: kuvista kirjaimiksi"
+          }
+         ]
+        },
+        {
+         "unit": "kuva-aani-ja-draama-esiopetuksessa",
+         "unitTitle": "Tarina kuvina, ääninä ja leikkinä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Äänisatu: tarina ja äänet"
+          }
+         ]
+        },
+        {
+         "unit": "eskarikirja-esiopetuksen-paattyessa",
+         "unitTitle": "Minun eskarikirjani",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Esittelemme eskarikirjamme"
+          }
+         ]
+        },
+        {
+         "unit": "pienet-tutkijat-esiopetus",
+         "unitTitle": "Pienet tutkijat: työnnä, vedä ja kellu",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Auto alas ramppia"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Keksimme oman leikin"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "En osaa vielä: yritän uudelleen"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Suuria kysymyksiä: minä ihmettelen"
+          }
+         ]
+        },
+        {
+         "unit": "koulun-aloitus-esiopetus",
+         "unitTitle": "Kohti koulua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tämän minä osaan"
+          },
+          {
+           "n": 5,
+           "title": "Odotan koulua ja kysyn"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kulttuurinen osaaminen, vuorovaikutus ja ilmaisu",
+       "key": "part-esi-2-5-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "kuunteluleikit-esiopetuksessa",
+         "unitTitle": "Kuunteluleikkejä aamupiirissä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hei, minä olen…: tervehdi, kysy ja kerro"
+          }
+         ]
+        },
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kiitoskortti auttajalle"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-ja-ruokailu-esiopetus",
+         "unitTitle": "Ruokaa pellolta lautaselle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Katan pöydän ja syömme yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Saanko tulla mukaan leikkiin?"
+          },
+          {
+           "n": 5,
+           "title": "Ystävälliset sanat ja kädet"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Meidän ryhmämme perheet juhlivat"
+          },
+          {
+           "n": 7,
+           "title": "Lauluja ja tervehdyksiä ryhmämme kielillä"
+          }
+         ]
+        },
+        {
+         "unit": "lahiymparisto-ja-ammatit-esiopetus",
+         "unitTitle": "Lähellä meitä: ammatit, kartta ja uutiset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lähdemme lähelle: kirjasto, tori ja teatteri"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Leikimme kauppaa: leipomo"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Itsestä huolehtiminen ja arjen taidot",
+       "key": "part-esi-2-5-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "kertominen-ja-sadutus-esiopetuksessa",
+         "unitTitle": "Minä kerron: tarinoita ja sadutusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kuka voi auttaa? Sanon, mitä tarvitsen"
+          }
+         ]
+        },
+        {
+         "unit": "syksy-metsassa-esiopetus",
+         "unitTitle": "Syksy metsässä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Jos eksyn metsään: jään puun luo"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-ja-ruokailu-esiopetus",
+         "unitTitle": "Ruokaa pellolta lautaselle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Joka päivä vai joskus?"
+          },
+          {
+           "n": 8,
+           "title": "Juon vettä ja kuuntelen vatsaani"
+          }
+         ]
+        },
+        {
+         "unit": "valo-ja-pimea-esiopetus",
+         "unitTitle": "Valo, varjo ja pimeä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Näyn pimeässä: heijastin"
+          }
+         ]
+        },
+        {
+         "unit": "kehoni-ja-aistit-esiopetus",
+         "unitTitle": "Kehoni, uni ja puhtaat kädet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Uni ja liike antavat voimia"
+          },
+          {
+           "n": 9,
+           "title": "Uni- ja liikuntaviikkoni: millainen olo on?"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-saa-ja-jaa-esiopetus",
+         "unitTitle": "Talvi, sää ja jää",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mitä puen tänään?"
+          }
+         ]
+        },
+        {
+         "unit": "tekniikkaa-ja-kierratysta-esiopetus",
+         "unitTitle": "Arjen tekniikkaa ja kierrätystä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Mikä tarvitsee sähköä?"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-pihalla-esiopetus",
+         "unitTitle": "Kevät pihalla: siemen, toukka ja poikanen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Kylvämme kasvimaalle"
+          }
+         ]
+        },
+        {
+         "unit": "turvassa-ulkona-ja-kotona-esiopetus",
+         "unitTitle": "Turvassa liikenteessä ja kotona",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Punainen, vihreä ja suojatie"
+          },
+          {
+           "n": 4,
+           "title": "Osaan oman osoitteeni"
+          },
+          {
+           "n": 5,
+           "title": "Soitan 112: hätä vai pieni harmi?"
+          },
+          {
+           "n": 7,
+           "title": "Terävä tai kuuma: milloin jätän sen rauhaan?"
+          },
+          {
+           "n": 9,
+           "title": "Aikuiset, joihin luotan"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Kaikella on paikkansa"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Tabletti, kamera ja kuulokkeet: näin niitä käytetään"
+          }
+         ]
+        },
+        {
+         "unit": "koulun-aloitus-esiopetus",
+         "unitTitle": "Kohti koulua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Harjoittelemme koulumatkaa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Monilukutaito",
+       "key": "part-esi-2-5-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "kirjaimet-ja-merkit-esiopetuksessa",
+         "unitTitle": "Kirjaimia ja merkkejä ympärillä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kylttejä ja merkkejä ympärillämme"
+          }
+         ]
+        },
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoitan omalla tavallani: lappu ja lista"
+          },
+          {
+           "n": 5,
+           "title": "Miten viesti kulkee?"
+          },
+          {
+           "n": 6,
+           "title": "Kiitoskortti auttajalle"
+          }
+         ]
+        },
+        {
+         "unit": "tietokirjat-ja-media-esiopetuksessa",
+         "unitTitle": "Tietokirjoja, julisteita ja mediaa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Kuva, joka selittää"
+          },
+          {
+           "n": 4,
+           "title": "Mitä juliste haluaa meidän tekevän?"
+          },
+          {
+           "n": 5,
+           "title": "Kirja, elokuva vai äänikirja?"
+          },
+          {
+           "n": 6,
+           "title": "Onko tämä totta? Kuva, video ja mainos"
+          }
+         ]
+        },
+        {
+         "unit": "kuva-aani-ja-draama-esiopetuksessa",
+         "unitTitle": "Tarina kuvina, ääninä ja leikkinä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mitä kuva kertoo?"
+          },
+          {
+           "n": 3,
+           "title": "Kuvakirjan kuva, teksti ja ääni"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "lahiymparisto-ja-ammatit-esiopetus",
+         "unitTitle": "Lähellä meitä: ammatit, kartta ja uutiset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Viikon uutinen: mitä meidän lähellä tapahtuu?"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Totta, tarua vai mainos?"
+          },
+          {
+           "n": 4,
+           "title": "Miten viesti kulkee? Lappu, kortti ja puhelu"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Tieto- ja viestintäteknologinen osaaminen",
+       "key": "part-esi-2-5-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "kuva-aani-ja-draama-esiopetuksessa",
+         "unitTitle": "Tarina kuvina, ääninä ja leikkinä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Oma elokuva kuva kuvalta"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Tabletti, kamera ja kuulokkeet: näin niitä käytetään"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Osallistuminen ja vaikuttaminen",
+       "key": "part-esi-2-5-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "kertominen-ja-sadutus-esiopetuksessa",
+         "unitTitle": "Minä kerron: tarinoita ja sadutusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Kuka voi auttaa? Sanon, mitä tarvitsen"
+          }
+         ]
+        },
+        {
+         "unit": "turvassa-ulkona-ja-kotona-esiopetus",
+         "unitTitle": "Turvassa liikenteessä ja kotona",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Aikuiset, joihin luotan"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Teemme ryhmän säännöt yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Stop! Kiusaaminen loppuu, kun kerron"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-esiopetus",
+         "unitTitle": "Lapsen oikeudet ja reilu ryhmä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jokaisen lapsen oikeudet"
+          },
+          {
+           "n": 2,
+           "title": "Lasten kokous: jokaisella yksi ääni"
+          },
+          {
+           "n": 6,
+           "title": "Kuka tarvitsee apua?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kielten rikas maailma",
+       "key": "part-esi-4-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 16,
+        "taught": 16
+       },
+       "units": [
+        {
+         "unit": "kuunteluleikit-esiopetuksessa",
+         "unitTitle": "Kuunteluleikkejä aamupiirissä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä pitää tätä ääntä?"
+          },
+          {
+           "n": 2,
+           "title": "Hei, minä olen…: tervehdi, kysy ja kerro"
+          },
+          {
+           "n": 3,
+           "title": "Silmät, korvat ja keho: näin kuuntelen"
+          },
+          {
+           "n": 4,
+           "title": "Keskustelun säännöt: yksi puhuu, muut kuuntelevat"
+          },
+          {
+           "n": 5,
+           "title": "Sisä-ääni ja ulkoääni"
+          },
+          {
+           "n": 6,
+           "title": "Kuuntele ja väritä: syysvaatteet"
+          }
+         ]
+        },
+        {
+         "unit": "oma-nimi-ja-kirjaimet-esiopetus",
+         "unitTitle": "Minun nimeni",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nimeni kirjaimet ja tavut"
+          },
+          {
+           "n": 2,
+           "title": "Väritän nimeni ja teen nimijulisteen"
+          },
+          {
+           "n": 3,
+           "title": "Kirjoitan nimeni"
+          },
+          {
+           "n": 4,
+           "title": "Nimeni näppäimistöllä"
+          },
+          {
+           "n": 5,
+           "title": "Tällainen minä olen"
+          },
+          {
+           "n": 6,
+           "title": "Näytän ja kerron: arvaa, mikä se on"
+          }
+         ]
+        },
+        {
+         "unit": "lorut-ja-riimit-esiopetuksessa",
+         "unitTitle": "Lorut ja riimit",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Taputa lorun rytmi ja löydä riimi"
+          },
+          {
+           "n": 2,
+           "title": "Rimmaako vai ei?"
+          },
+          {
+           "n": 3,
+           "title": "Riimimuistipeli"
+          },
+          {
+           "n": 4,
+           "title": "Miten loru päättyy?"
+          },
+          {
+           "n": 5,
+           "title": "Sama sana vai eri sana? Kuuntele tarkasti"
+          },
+          {
+           "n": 6,
+           "title": "Mikä ei rimmaa?"
+          },
+          {
+           "n": 7,
+           "title": "Sormiloru: peukalosta pikkurilliin"
+          }
+         ]
+        },
+        {
+         "unit": "kynaote-ja-hienomotoriikka-esiopetus",
+         "unitTitle": "Kynä ja sakset kädessä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mistä aloitan? Pisteestä nuolen suuntaan"
+          },
+          {
+           "n": 2,
+           "title": "Suorat viivat: alas, sivulle ja vinoon"
+          },
+          {
+           "n": 3,
+           "title": "Siksakkia vuorten yli"
+          },
+          {
+           "n": 4,
+           "title": "Aaltoja vedessä"
+          },
+          {
+           "n": 5,
+           "title": "Ympyröitä ja muita muotoja"
+          },
+          {
+           "n": 6,
+           "title": "Silmukoita ja spiraaleja"
+          },
+          {
+           "n": 7,
+           "title": "Leikkaan viivoja pitkin"
+          },
+          {
+           "n": 8,
+           "title": "Täydennä kuvat"
+          }
+         ]
+        },
+        {
+         "unit": "tavut-ja-sanat-esiopetuksessa",
+         "unitTitle": "Tavut ja sanat",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Taputa ja laske tavut"
+          },
+          {
+           "n": 2,
+           "title": "Tavukortit: taputa, hyppää ja laske"
+          },
+          {
+           "n": 3,
+           "title": "Pitkä sana, lyhyt sana"
+          },
+          {
+           "n": 4,
+           "title": "Kahdesta sanasta uusi sana"
+          },
+          {
+           "n": 5,
+           "title": "Tavuleikki: mikä jää jäljelle?"
+          },
+          {
+           "n": 6,
+           "title": "Montako sanaa kuulet?"
+          }
+         ]
+        },
+        {
+         "unit": "sadut-esiopetuksessa",
+         "unitTitle": "Satuja: kuuntele, kerro ja esitä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kultakutri ja kolme karhua"
+          },
+          {
+           "n": 2,
+           "title": "Mitä tapahtuu seuraavaksi? Etsi vihje"
+          },
+          {
+           "n": 3,
+           "title": "Kerron sadun uudelleen"
+          },
+          {
+           "n": 4,
+           "title": "Nukketeatteri: kuka sanoo mitä?"
+          },
+          {
+           "n": 5,
+           "title": "Kaksi satua: mitä samaa, mitä erilaista?"
+          },
+          {
+           "n": 6,
+           "title": "Satu, eläinsatu vai loru?"
+          },
+          {
+           "n": 7,
+           "title": "Ensin, sitten ja lopuksi"
+          }
+         ]
+        },
+        {
+         "unit": "kirjahetki-esiopetuksessa",
+         "unitTitle": "Kirjahetki: luetaan ja jutellaan",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjan kansi: nimi, kirjailija ja kuvittaja"
+          },
+          {
+           "n": 2,
+           "title": "Kuka, missä ja mitä tapahtui?"
+          },
+          {
+           "n": 3,
+           "title": "Uusi sana kirjasta"
+          },
+          {
+           "n": 4,
+           "title": "Mikä on pulma, ja miten se ratkeaa?"
+          },
+          {
+           "n": 5,
+           "title": "Tästä kirjasta tulee mieleeni…"
+          },
+          {
+           "n": 6,
+           "title": "Satukirja vai tietokirja?"
+          },
+          {
+           "n": 7,
+           "title": "Lempikirjani, koska…"
+          },
+          {
+           "n": 8,
+           "title": "Valitsen kirjan kirjastosta"
+          }
+         ]
+        },
+        {
+         "unit": "sanaleikit-esiopetuksessa",
+         "unitTitle": "Sanoilla leikitään",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Vastakohdat"
+          },
+          {
+           "n": 4,
+           "title": "Päällä, alla, edessä ja takana"
+          },
+          {
+           "n": 5,
+           "title": "Yksi sana, kaksi kuvaa"
+          },
+          {
+           "n": 6,
+           "title": "Hiljaiset ja äänekkäät asiat"
+          },
+          {
+           "n": 7,
+           "title": "Hiipiä, hyppiä, taapertaa: näytä keholla"
+          },
+          {
+           "n": 8,
+           "title": "Yksi auto, monta autoa"
+          }
+         ]
+        },
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Yksi asia, monta kieltä"
+          },
+          {
+           "n": 2,
+           "title": "Kaksikieliset kuvakortit"
+          },
+          {
+           "n": 3,
+           "title": "Minä, mä vai mie? Puhumme eri tavoin"
+          },
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          },
+          {
+           "n": 5,
+           "title": "Kysy lisää: mikä kysymys sopii?"
+          }
+         ]
+        },
+        {
+         "unit": "kertominen-ja-sadutus-esiopetuksessa",
+         "unitTitle": "Minä kerron: tarinoita ja sadutusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sadutus: minä kerron, sinä kirjoitat"
+          },
+          {
+           "n": 2,
+           "title": "Kertova käsi"
+          },
+          {
+           "n": 3,
+           "title": "Kerro lisää: lause kasvaa"
+          },
+          {
+           "n": 4,
+           "title": "Kuuntele ja tee: kolme asiaa peräkkäin"
+          },
+          {
+           "n": 5,
+           "title": "Olen iloinen, koska…"
+          },
+          {
+           "n": 6,
+           "title": "Kuka voi auttaa? Sanon, mitä tarvitsen"
+          },
+          {
+           "n": 7,
+           "title": "Piirrän ja kerron, mitä tein"
+          }
+         ]
+        },
+        {
+         "unit": "aanneleikit-esiopetuksessa",
+         "unitTitle": "Äänteet sanassa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sama alkuäänne?"
+          },
+          {
+           "n": 2,
+           "title": "Lajittele kuvat alkuäänteen mukaan"
+          },
+          {
+           "n": 3,
+           "title": "Robottipuhe: mikä sana se on?"
+          },
+          {
+           "n": 4,
+           "title": "Palikka joka äänteelle"
+          },
+          {
+           "n": 5,
+           "title": "Montako äännettä kuulet?"
+          },
+          {
+           "n": 6,
+           "title": "Missä tavussa ääni kuuluu?"
+          },
+          {
+           "n": 7,
+           "title": "Sanan viimeinen äänne"
+          },
+          {
+           "n": 8,
+           "title": "Pitkä vokaali: kuuletko aa vai uu?"
+          }
+         ]
+        },
+        {
+         "unit": "kirjaimet-ja-merkit-esiopetuksessa",
+         "unitTitle": "Kirjaimia ja merkkejä ympärillä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kylttejä ja merkkejä ympärillämme"
+          },
+          {
+           "n": 2,
+           "title": "Mistä lukeminen alkaa?"
+          },
+          {
+           "n": 3,
+           "title": "Kirjainjahti"
+          },
+          {
+           "n": 4,
+           "title": "Iso kirjain ja pieni kirjain"
+          },
+          {
+           "n": 5,
+           "title": "Viikon kirjain: kirjainjahti"
+          },
+          {
+           "n": 6,
+           "title": "Jäljennän isoja kirjaimia"
+          },
+          {
+           "n": 7,
+           "title": "Aakkosjuna"
+          },
+          {
+           "n": 8,
+           "title": "Yksi sana, yksi ruutu"
+          }
+         ]
+        },
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kirjoitan omalla tavallani: lappu ja lista"
+          },
+          {
+           "n": 2,
+           "title": "Nimilappuja: kirjoita alkuäänne"
+          },
+          {
+           "n": 3,
+           "title": "Salainen viesti: kuvista kirjaimiksi"
+          },
+          {
+           "n": 4,
+           "title": "Ensimmäisiä sanojani"
+          },
+          {
+           "n": 6,
+           "title": "Kiitoskortti auttajalle"
+          }
+         ]
+        },
+        {
+         "unit": "tietokirjat-ja-media-esiopetuksessa",
+         "unitTitle": "Tietokirjoja, julisteita ja mediaa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mitä opimme tietokirjasta?"
+          },
+          {
+           "n": 2,
+           "title": "Kuva, joka selittää"
+          },
+          {
+           "n": 3,
+           "title": "Askel askeleelta: kuvaohje"
+          },
+          {
+           "n": 4,
+           "title": "Mitä juliste haluaa meidän tekevän?"
+          },
+          {
+           "n": 6,
+           "title": "Onko tämä totta? Kuva, video ja mainos"
+          }
+         ]
+        },
+        {
+         "unit": "kuva-aani-ja-draama-esiopetuksessa",
+         "unitTitle": "Tarina kuvina, ääninä ja leikkinä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Äänisatu: tarina ja äänet"
+          },
+          {
+           "n": 3,
+           "title": "Kuvakirjan kuva, teksti ja ääni"
+          },
+          {
+           "n": 4,
+           "title": "Oma elokuva kuva kuvalta"
+          },
+          {
+           "n": 5,
+           "title": "Opetan leikin kaverille"
+          }
+         ]
+        },
+        {
+         "unit": "luen-omia-sanoja-esiopetus",
+         "unitTitle": "Luetaan yhdessä ja omin päin",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kuvakortit ja sanakortit"
+          },
+          {
+           "n": 2,
+           "title": "Äänteet laatikoihin"
+          },
+          {
+           "n": 3,
+           "title": "Kuvamuistipeli: sana ja kuva"
+          },
+          {
+           "n": 4,
+           "title": "Yksi vai monta? Lue ja valitse"
+          },
+          {
+           "n": 5,
+           "title": "Kuvabingo"
+          }
+         ]
+        },
+        {
+         "unit": "eskarikirja-esiopetuksen-paattyessa",
+         "unitTitle": "Minun eskarikirjani",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minä osaan!"
+          },
+          {
+           "n": 2,
+           "title": "Oma kuvasanakirjani"
+          },
+          {
+           "n": 3,
+           "title": "Väritän ja luen oman pikkukirjan"
+          },
+          {
+           "n": 4,
+           "title": "Esittelemme eskarikirjamme"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Lauluja ja tervehdyksiä ryhmämme kielillä"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Minä ja meidän yhteisömme",
+       "key": "part-esi-4-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 17,
+        "taught": 17
+       },
+       "units": [
+        {
+         "unit": "kuunteluleikit-esiopetuksessa",
+         "unitTitle": "Kuunteluleikkejä aamupiirissä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Keskustelun säännöt: yksi puhuu, muut kuuntelevat"
+          }
+         ]
+        },
+        {
+         "unit": "monikielisyys-esiopetuksessa",
+         "unitTitle": "Monta kieltä ja monta tapaa puhua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sanat, jotka ilahduttavat, ja sanat, jotka satuttavat"
+          }
+         ]
+        },
+        {
+         "unit": "tietokirjat-ja-media-esiopetuksessa",
+         "unitTitle": "Tietokirjoja, julisteita ja mediaa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mitä juliste haluaa meidän tekevän?"
+          },
+          {
+           "n": 5,
+           "title": "Kirja, elokuva vai äänikirja?"
+          },
+          {
+           "n": 6,
+           "title": "Onko tämä totta? Kuva, video ja mainos"
+          },
+          {
+           "n": 7,
+           "title": "Mitä voimme näyttää? Kysy ensin!"
+          }
+         ]
+        },
+        {
+         "unit": "kuva-aani-ja-draama-esiopetuksessa",
+         "unitTitle": "Tarina kuvina, ääninä ja leikkinä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Oma elokuva kuva kuvalta"
+          }
+         ]
+        },
+        {
+         "unit": "turvassa-ulkona-ja-kotona-esiopetus",
+         "unitTitle": "Turvassa liikenteessä ja kotona",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Palokunnan varusteet"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Minä ja kaverini"
+          },
+          {
+           "n": 2,
+           "title": "Saanko tulla mukaan leikkiin?"
+          },
+          {
+           "n": 3,
+           "title": "Teemme ryhmän säännöt yhdessä"
+          },
+          {
+           "n": 4,
+           "title": "Vuorotellen ja yhdessä"
+          },
+          {
+           "n": 5,
+           "title": "Ystävälliset sanat ja kädet"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tunteet: ilme ja sana"
+          },
+          {
+           "n": 2,
+           "title": "Tänään minusta tuntuu tältä"
+          },
+          {
+           "n": 4,
+           "title": "Sanat, jotka lämmittävät, ja sanat, jotka satuttavat"
+          },
+          {
+           "n": 5,
+           "title": "Kaksi kaveria ja yksi lelu"
+          },
+          {
+           "n": 6,
+           "title": "Vahingossa vai tahallaan? Hyvitän sen"
+          }
+         ]
+        },
+        {
+         "unit": "perhe-ja-vanha-aika-esiopetus",
+         "unitTitle": "Perheeni ja vanha aika",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Ennen ja nyt: tavaroita kotona"
+          },
+          {
+           "n": 4,
+           "title": "Kotipaikkamme ennen ja nyt"
+          },
+          {
+           "n": 6,
+           "title": "Vauva vatsassa"
+          }
+         ]
+        },
+        {
+         "unit": "lapsen-oikeudet-esiopetus",
+         "unitTitle": "Lapsen oikeudet ja reilu ryhmä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Jokaisen lapsen oikeudet"
+          },
+          {
+           "n": 2,
+           "title": "Lasten kokous: jokaisella yksi ääni"
+          },
+          {
+           "n": 3,
+           "title": "Reilua vai epäreilua?"
+          },
+          {
+           "n": 4,
+           "title": "Lelut, värit ja vaatteet kuuluvat kaikille"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Meidän ryhmämme perheet juhlivat"
+          },
+          {
+           "n": 3,
+           "title": "Kenen juhla? Esineitä ja tapoja"
+          },
+          {
+           "n": 4,
+           "title": "Kirkko, moskeija, synagoga ja temppeli"
+          },
+          {
+           "n": 5,
+           "title": "Suuria kysymyksiä: minä ihmettelen"
+          },
+          {
+           "n": 6,
+           "title": "Yksi kysymys, monta vastausta"
+          }
+         ]
+        },
+        {
+         "unit": "lahiymparisto-ja-ammatit-esiopetus",
+         "unitTitle": "Lähellä meitä: ammatit, kartta ja uutiset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ammatit ja työvälineet"
+          },
+          {
+           "n": 4,
+           "title": "Lähdemme lähelle: kirjasto, tori ja teatteri"
+          },
+          {
+           "n": 5,
+           "title": "Viikon uutinen: mitä meidän lähellä tapahtuu?"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Totta, tarua vai mainos?"
+          },
+          {
+           "n": 2,
+           "title": "Tabletti, kamera ja kuulokkeet: näin niitä käytetään"
+          }
+         ]
+        },
+        {
+         "unit": "koulun-aloitus-esiopetus",
+         "unitTitle": "Kohti koulua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Koulun aikuiset: kuka auttaa missäkin?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Tutkin ja toimin ympäristössäni",
+       "key": "part-esi-4-3-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 32,
+        "taught": 32
+       },
+       "units": [
+        {
+         "unit": "missa-ja-minka-kokoinen-esiopetus",
+         "unitTitle": "Missä ja minkä kokoinen?",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Päällä, alla, vieressä"
+          },
+          {
+           "n": 2,
+           "title": "Vasen ja oikea, sisällä ja ulkona"
+          },
+          {
+           "n": 3,
+           "title": "Iso ja pieni, korkea ja matala"
+          },
+          {
+           "n": 4,
+           "title": "Pitkä ja lyhyt"
+          },
+          {
+           "n": 5,
+           "title": "Pienimmästä suurimpaan"
+          },
+          {
+           "n": 6,
+           "title": "Lajittele ja laske"
+          }
+         ]
+        },
+        {
+         "unit": "lukumaarat-0-10-esiopetus",
+         "unitTitle": "Lukumäärät 0–10",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Montako meitä on tänään?"
+          },
+          {
+           "n": 2,
+           "title": "Yksi jokaiselle"
+          },
+          {
+           "n": 3,
+           "title": "Laske ja etsi luku"
+          },
+          {
+           "n": 4,
+           "title": "Liiku ja laske"
+          },
+          {
+           "n": 5,
+           "title": "Montako? Vilkaise nopeasti"
+          },
+          {
+           "n": 6,
+           "title": "Ota juuri niin monta"
+          },
+          {
+           "n": 7,
+           "title": "Yhtä monta, vaikka ne siirretään"
+          },
+          {
+           "n": 8,
+           "title": "Nolla: ei yhtään"
+          }
+         ]
+        },
+        {
+         "unit": "enemman-vahemman-yhta-monta-esiopetus",
+         "unitTitle": "Enemmän, vähemmän, yhtä monta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Muodosta parit: kummassa on enemmän?"
+          },
+          {
+           "n": 2,
+           "title": "Enemmän vai vähemmän?"
+          },
+          {
+           "n": 3,
+           "title": "Yhtä monta: kuvia ja nimen kirjaimia"
+          },
+          {
+           "n": 4,
+           "title": "Yksi lisää, yksi vähemmän"
+          },
+          {
+           "n": 5,
+           "title": "Mikä muuttui? Ennen ja jälkeen"
+          },
+          {
+           "n": 6,
+           "title": "Arvioi ensin, laske sitten"
+          }
+         ]
+        },
+        {
+         "unit": "muodot-ja-rakentelu-esiopetus",
+         "unitTitle": "Muodot ja rakentelu",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ympyrä, neliö, kolmio ja suorakulmio"
+          },
+          {
+           "n": 2,
+           "title": "Muotojahti: muodot ympärillämme"
+          },
+          {
+           "n": 3,
+           "title": "Montako sivua kuviolla on?"
+          },
+          {
+           "n": 4,
+           "title": "Tangram: kokoa kuvio paloista"
+          },
+          {
+           "n": 5,
+           "title": "Pallo, kuutio, lieriö ja kartio"
+          },
+          {
+           "n": 6,
+           "title": "Leimaa kappaleella: mikä muoto tulee?"
+          },
+          {
+           "n": 7,
+           "title": "Talo palikoista: rakenna kuvan mukaan"
+          },
+          {
+           "n": 8,
+           "title": "Peilikuva"
+          }
+         ]
+        },
+        {
+         "unit": "saannonmukaiset-jonot-ja-nuolireitit-esiopetus",
+         "unitTitle": "Säännönmukaiset jonot ja nuolireitit",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä tulee seuraavaksi?"
+          },
+          {
+           "n": 2,
+           "title": "Mikä jonosta puuttuu?"
+          },
+          {
+           "n": 3,
+           "title": "Jonot koon ja suunnan mukaan"
+          },
+          {
+           "n": 4,
+           "title": "Kasvavat jonot ja muotojonot"
+          },
+          {
+           "n": 5,
+           "title": "Käpy, lehti, käpy, lehti: oma jono"
+          },
+          {
+           "n": 6,
+           "title": "Nuolireitti: anna ohje ja testaa se"
+          }
+         ]
+        },
+        {
+         "unit": "numerot-ja-lukujono-esiopetus",
+         "unitTitle": "Numerot ja lukujono",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Missä numeroita on?"
+          },
+          {
+           "n": 2,
+           "title": "Numerot 0–4: kirjoitussuunta"
+          },
+          {
+           "n": 3,
+           "title": "Numerot 5–9: kirjoitussuunta"
+          },
+          {
+           "n": 4,
+           "title": "Lukujono 1–10: mikä puuttuu?"
+          },
+          {
+           "n": 5,
+           "title": "Yhdistä pisteet lukujonon mukaan"
+          },
+          {
+           "n": 6,
+           "title": "Edellinen ja seuraava luku"
+          },
+          {
+           "n": 7,
+           "title": "Lähtölaskenta kymmenestä"
+          },
+          {
+           "n": 8,
+           "title": "Ensimmäinen, toinen, kolmas"
+          }
+         ]
+        },
+        {
+         "unit": "piiloleikkeja-luvuilla-hajotelmat-esiopetus",
+         "unitTitle": "Piiloleikkejä luvuilla: hajotelmat",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kaksi väriä: monta tapaa"
+          },
+          {
+           "n": 2,
+           "title": "Montako on piilossa?"
+          },
+          {
+           "n": 3,
+           "title": "Lukutalot"
+          },
+          {
+           "n": 4,
+           "title": "Montako puuttuu kymmenestä?"
+          }
+         ]
+        },
+        {
+         "unit": "lisaa-ota-pois-ja-jaa-tasan-esiopetus",
+         "unitTitle": "Lisää, ota pois ja jaa tasan",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Montako yhteensä?"
+          },
+          {
+           "n": 2,
+           "title": "Montako jää, kun otetaan pois?"
+          },
+          {
+           "n": 3,
+           "title": "Laskutarinat: kuuntele, piirrä ja kerro"
+          },
+          {
+           "n": 4,
+           "title": "Yksi sinulle, yksi minulle"
+          },
+          {
+           "n": 5,
+           "title": "Kokonainen ja puolikas"
+          },
+          {
+           "n": 6,
+           "title": "Näytä ja kerro, miten ratkaisit"
+          }
+         ]
+        },
+        {
+         "unit": "mittaa-keholla-ja-valineilla-esiopetus",
+         "unitTitle": "Mittaa keholla ja välineillä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Montako jalanjälkeä? Arvioi ja mittaa"
+          },
+          {
+           "n": 2,
+           "title": "Mittaa reilusti palikoilla"
+          },
+          {
+           "n": 3,
+           "title": "Painava vai kevyt?"
+          },
+          {
+           "n": 4,
+           "title": "Tasapainovaaka"
+          },
+          {
+           "n": 5,
+           "title": "Mihin mahtuu eniten?"
+          }
+         ]
+        },
+        {
+         "unit": "paiva-viikko-ja-keratyt-tiedot-esiopetus",
+         "unitTitle": "Päivä, viikko ja kerätyt tiedot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Aamu, päivä, ilta ja yö"
+          },
+          {
+           "n": 2,
+           "title": "Viikonpäivät järjestyksessä"
+          },
+          {
+           "n": 3,
+           "title": "Kalenteri: montako yötä vielä?"
+          },
+          {
+           "n": 4,
+           "title": "Kumpi kestää kauemmin?"
+          },
+          {
+           "n": 5,
+           "title": "Tukkimiehen viivat"
+          },
+          {
+           "n": 6,
+           "title": "Mitä löysimme eniten? Kuvadiagrammi"
+          }
+         ]
+        },
+        {
+         "unit": "luvut-11-20-esiopetus",
+         "unitTitle": "Luvut 11–20",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Laske 11–20"
+          },
+          {
+           "n": 2,
+           "title": "Kymmenen ja vähän lisää"
+          },
+          {
+           "n": 3,
+           "title": "Lukujono 20:een"
+          },
+          {
+           "n": 4,
+           "title": "Yhdistä pisteet 20:een asti"
+          },
+          {
+           "n": 5,
+           "title": "Jatka laskemista"
+          }
+         ]
+        },
+        {
+         "unit": "lautapelit-ja-kauppaleikki-esiopetus",
+         "unitTitle": "Lautapelit ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pelilauta: eteen ja taakse"
+          },
+          {
+           "n": 2,
+           "title": "Parit: jääkö joku yksin?"
+          },
+          {
+           "n": 3,
+           "title": "Noppa ja viivat: mikä luku tuli useimmin?"
+          },
+          {
+           "n": 4,
+           "title": "Kauppaleikki: maksa tasan"
+          }
+         ]
+        },
+        {
+         "unit": "katso-vertaa-ja-paattele-esiopetus",
+         "unitTitle": "Katso, vertaa ja päättele",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sama vai erilainen? Etsi parit"
+          },
+          {
+           "n": 2,
+           "title": "Etsi virheet: mitä kuvasta puuttuu?"
+          },
+          {
+           "n": 3,
+           "title": "Varjot ja piilossa olevat kuvat"
+          },
+          {
+           "n": 4,
+           "title": "Mitä hyllyltä puuttuu? Muistileikki"
+          },
+          {
+           "n": 5,
+           "title": "Löydä tie labyrintin läpi"
+          },
+          {
+           "n": 6,
+           "title": "Piirrä mallin mukaan ruudukkoon"
+          },
+          {
+           "n": 7,
+           "title": "Mikä pala sopii aukkoon?"
+          }
+         ]
+        },
+        {
+         "unit": "sanaleikit-esiopetuksessa",
+         "unitTitle": "Sanoilla leikitään",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mikä kuuluu yhteen?"
+          },
+          {
+           "n": 2,
+           "title": "Mikä ei kuulu joukkoon?"
+          },
+          {
+           "n": 4,
+           "title": "Päällä, alla, edessä ja takana"
+          }
+         ]
+        },
+        {
+         "unit": "leikkikirjoitus-esiopetuksessa",
+         "unitTitle": "Leikkikirjoitusta",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Salainen viesti: kuvista kirjaimiksi"
+          }
+         ]
+        },
+        {
+         "unit": "syksy-metsassa-esiopetus",
+         "unitTitle": "Syksy metsässä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Saanko tehdä näin metsässä?"
+          },
+          {
+           "n": 3,
+           "title": "Oma puumme koko vuoden"
+          },
+          {
+           "n": 4,
+           "title": "Metsäretki: katson, kuuntelen ja etsin"
+          },
+          {
+           "n": 5,
+           "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat"
+          },
+          {
+           "n": 6,
+           "title": "Sieni: katson ja näytän aikuiselle"
+          },
+          {
+           "n": 7,
+           "title": "Mitä eläimet syövät?"
+          },
+          {
+           "n": 8,
+           "title": "Kuka asuu missäkin? Pesät ja kodit"
+          },
+          {
+           "n": 9,
+           "title": "Miten eläimet valmistautuvat talveen?"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-ja-ruokailu-esiopetus",
+         "unitTitle": "Ruokaa pellolta lautaselle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Sadonkorjuu: maasta, puusta ja pellolta"
+          },
+          {
+           "n": 7,
+           "title": "Leivomme sämpylöitä"
+          }
+         ]
+        },
+        {
+         "unit": "valo-ja-pimea-esiopetus",
+         "unitTitle": "Valo, varjo ja pimeä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Päivä ja yö"
+          },
+          {
+           "n": 2,
+           "title": "Valoisa, hämärä ja pimeä"
+          },
+          {
+           "n": 3,
+           "title": "Varjoteatteri taskulampulla"
+          },
+          {
+           "n": 4,
+           "title": "Näyn pimeässä: heijastin"
+          },
+          {
+           "n": 5,
+           "title": "Näkyykö läpi? Lasi, kangas ja pahvi"
+          },
+          {
+           "n": 6,
+           "title": "Aurinko, maapallo, kuu ja tähdet"
+          },
+          {
+           "n": 7,
+           "title": "Kuupäiväkirja: miltä kuu näyttää tänä iltana?"
+          }
+         ]
+        },
+        {
+         "unit": "kehoni-ja-aistit-esiopetus",
+         "unitTitle": "Kehoni, uni ja puhtaat kädet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Viisi aistia"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-saa-ja-jaa-esiopetus",
+         "unitTitle": "Talvi, sää ja jää",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Neljä vuodenaikaa"
+          },
+          {
+           "n": 2,
+           "title": "Säätilat: minun viikkoni"
+          },
+          {
+           "n": 3,
+           "title": "Kylmä, lämmin vai kuuma?"
+          },
+          {
+           "n": 5,
+           "title": "Missä lumi sulaa nopeimmin?"
+          },
+          {
+           "n": 6,
+           "title": "Kuka on kävellyt hangella?"
+          },
+          {
+           "n": 8,
+           "title": "Talitiainen jää, kurki lähtee"
+          }
+         ]
+        },
+        {
+         "unit": "pienet-tutkijat-esiopetus",
+         "unitTitle": "Pienet tutkijat: työnnä, vedä ja kellu",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tutkijan välineet: suurennuslasi, vaaka ja viivain"
+          },
+          {
+           "n": 2,
+           "title": "Työnnänkö vai vedänkö?"
+          },
+          {
+           "n": 3,
+           "title": "Liukas vai karhea?"
+          },
+          {
+           "n": 4,
+           "title": "Auto alas ramppia"
+          },
+          {
+           "n": 5,
+           "title": "Magneetti: mitä se vetää?"
+          },
+          {
+           "n": 6,
+           "title": "Kelluu vai uppoaa?"
+          },
+          {
+           "n": 7,
+           "title": "Kumpi vene kantaa enemmän?"
+          },
+          {
+           "n": 8,
+           "title": "Torni ja silta"
+          },
+          {
+           "n": 9,
+           "title": "Rakennamme soittimia"
+          }
+         ]
+        },
+        {
+         "unit": "tekniikkaa-ja-kierratysta-esiopetus",
+         "unitTitle": "Arjen tekniikkaa ja kierrätystä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mihin tätä käytetään?"
+          },
+          {
+           "n": 2,
+           "title": "Mikä tarvitsee sähköä?"
+          },
+          {
+           "n": 3,
+           "title": "Luonnosta vai ihmisen tekemä?"
+          },
+          {
+           "n": 4,
+           "title": "Mihin astiaan?"
+          },
+          {
+           "n": 5,
+           "title": "Korjaan, en heitä pois"
+          },
+          {
+           "n": 6,
+           "title": "Hyvä luonnolle: mitä me voimme tehdä?"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-pihalla-esiopetus",
+         "unitTitle": "Kevät pihalla: siemen, toukka ja poikanen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mitä kasvi tarvitsee?"
+          },
+          {
+           "n": 2,
+           "title": "Siemenpäiväkirja"
+          },
+          {
+           "n": 3,
+           "title": "Kylvämme kasvimaalle"
+          },
+          {
+           "n": 4,
+           "title": "Elävä vai eloton?"
+          },
+          {
+           "n": 5,
+           "title": "Toukasta perhoseksi"
+          },
+          {
+           "n": 6,
+           "title": "Pihan pikkueläimet"
+          },
+          {
+           "n": 7,
+           "title": "Eläinten poikaset"
+          },
+          {
+           "n": 9,
+           "title": "Kivi suurennuslasin alla"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Kaikella on paikkansa"
+          }
+         ]
+        },
+        {
+         "unit": "perhe-ja-vanha-aika-esiopetus",
+         "unitTitle": "Perheeni ja vanha aika",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Vauvasta vanhukseksi"
+          }
+         ]
+        },
+        {
+         "unit": "lahiymparisto-ja-ammatit-esiopetus",
+         "unitTitle": "Lähellä meitä: ammatit, kartta ja uutiset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ylhäältä katsottuna"
+          },
+          {
+           "n": 3,
+           "title": "Kartta meidän tiestämme"
+          },
+          {
+           "n": 7,
+           "title": "Maalla, vedessä ja ilmassa"
+          }
+         ]
+        },
+        {
+         "unit": "koulun-aloitus-esiopetus",
+         "unitTitle": "Kohti koulua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Koulun tilat kartalla"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Kasvan, liikun ja kehityn",
+       "key": "part-esi-4-3-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 17,
+        "taught": 17
+       },
+       "units": [
+        {
+         "unit": "lorut-ja-riimit-esiopetuksessa",
+         "unitTitle": "Lorut ja riimit",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Sormiloru: peukalosta pikkurilliin"
+          }
+         ]
+        },
+        {
+         "unit": "tietokirjat-ja-media-esiopetuksessa",
+         "unitTitle": "Tietokirjoja, julisteita ja mediaa",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Mitä voimme näyttää? Kysy ensin!"
+          }
+         ]
+        },
+        {
+         "unit": "syksy-metsassa-esiopetus",
+         "unitTitle": "Syksy metsässä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Jos eksyn metsään: jään puun luo"
+          },
+          {
+           "n": 6,
+           "title": "Sieni: katson ja näytän aikuiselle"
+          }
+         ]
+        },
+        {
+         "unit": "ruoka-ja-ruokailu-esiopetus",
+         "unitTitle": "Ruokaa pellolta lautaselle",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Hedelmät ja vihannekset"
+          },
+          {
+           "n": 4,
+           "title": "Joka päivä vai joskus?"
+          },
+          {
+           "n": 5,
+           "title": "Katan pöydän ja syömme yhdessä"
+          },
+          {
+           "n": 6,
+           "title": "Ruoka-allergia: pidän kaverista huolta"
+          },
+          {
+           "n": 8,
+           "title": "Juon vettä ja kuuntelen vatsaani"
+          }
+         ]
+        },
+        {
+         "unit": "valo-ja-pimea-esiopetus",
+         "unitTitle": "Valo, varjo ja pimeä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Näyn pimeässä: heijastin"
+          }
+         ]
+        },
+        {
+         "unit": "kehoni-ja-aistit-esiopetus",
+         "unitTitle": "Kehoni, uni ja puhtaat kädet",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Pesen kädet kunnolla"
+          },
+          {
+           "n": 6,
+           "title": "Flunssa: miten se tarttuu?"
+          },
+          {
+           "n": 7,
+           "title": "Harjaan hampaat aamulla ja illalla"
+          },
+          {
+           "n": 8,
+           "title": "Uni ja liike antavat voimia"
+          },
+          {
+           "n": 9,
+           "title": "Uni- ja liikuntaviikkoni: millainen olo on?"
+          }
+         ]
+        },
+        {
+         "unit": "talvi-saa-ja-jaa-esiopetus",
+         "unitTitle": "Talvi, sää ja jää",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Jäälle ja laiturille vain aikuisen kanssa"
+          }
+         ]
+        },
+        {
+         "unit": "tekniikkaa-ja-kierratysta-esiopetus",
+         "unitTitle": "Arjen tekniikkaa ja kierrätystä",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Korjaan, en heitä pois"
+          }
+         ]
+        },
+        {
+         "unit": "kevat-pihalla-esiopetus",
+         "unitTitle": "Kevät pihalla: siemen, toukka ja poikanen",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Hoidan eläintä hellästi"
+          }
+         ]
+        },
+        {
+         "unit": "turvassa-ulkona-ja-kotona-esiopetus",
+         "unitTitle": "Turvassa liikenteessä ja kotona",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Punainen, vihreä ja suojatie"
+          },
+          {
+           "n": 2,
+           "title": "Kypärä päähän ja vyö kiinni"
+          },
+          {
+           "n": 3,
+           "title": "Hyvä paikka leikkiä"
+          },
+          {
+           "n": 4,
+           "title": "Osaan oman osoitteeni"
+          },
+          {
+           "n": 5,
+           "title": "Soitan 112: hätä vai pieni harmi?"
+          },
+          {
+           "n": 6,
+           "title": "Palokunnan varusteet"
+          },
+          {
+           "n": 7,
+           "title": "Terävä tai kuuma: milloin jätän sen rauhaan?"
+          },
+          {
+           "n": 8,
+           "title": "En koske: lääkkeet ja pesuaineet"
+          },
+          {
+           "n": 9,
+           "title": "Aikuiset, joihin luotan"
+          }
+         ]
+        },
+        {
+         "unit": "kaveritaidot-esiopetus",
+         "unitTitle": "Meidän ryhmämme ja kaveritaidot",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Saanko tulla mukaan leikkiin?"
+          },
+          {
+           "n": 4,
+           "title": "Vuorotellen ja yhdessä"
+          }
+         ]
+        },
+        {
+         "unit": "tunnetaidot-esiopetus",
+         "unitTitle": "Tunnetaidot ja oma keho",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Tunteet: ilme ja sana"
+          },
+          {
+           "n": 2,
+           "title": "Tänään minusta tuntuu tältä"
+          },
+          {
+           "n": 3,
+           "title": "Kun tunne kasvaa suureksi"
+          },
+          {
+           "n": 7,
+           "title": "Minun kehoni on minun"
+          },
+          {
+           "n": 8,
+           "title": "Stop! Kiusaaminen loppuu, kun kerron"
+          }
+         ]
+        },
+        {
+         "unit": "katsomuskasvatus-esiopetus",
+         "unitTitle": "Katsomuskasvatus: juhlat ja suuret kysymykset",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Millä syödään? Lusikka, puikot ja kädet"
+          }
+         ]
+        },
+        {
+         "unit": "mediakasvatus-esiopetus",
+         "unitTitle": "Media, mainokset ja kauppaleikki",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Totta, tarua vai mainos?"
+          },
+          {
+           "n": 3,
+           "title": "Ikävä juttu ruudulla? Näytä aikuiselle"
+          },
+          {
+           "n": 6,
+           "title": "Tarvitsen vai haluaisin?"
+          }
+         ]
+        },
+        {
+         "unit": "koulun-aloitus-esiopetus",
+         "unitTitle": "Kohti koulua",
+         "unitGrade": "K",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Harjoittelemme koulumatkaa"
           }
          ]
         }

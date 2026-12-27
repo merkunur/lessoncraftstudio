@@ -198,6 +198,14 @@
   [
    "fi2-ai-lukeminen",
    "2:questions-on-and-between-lines"
+  ],
+  [
+   "fi3-ai-kirjat",
+   "3:characters-actions"
+  ],
+  [
+   "fi3-ai-strategiat",
+   "3:events-cause-effect"
   ]
  ],
  "spelling-patterns": [
@@ -236,6 +244,14 @@
   [
    "fi2-ai-yhdyssanat",
    "2:compound-or-two-words"
+  ],
+  [
+   "fi3-ai-oikeinkirjoitus",
+   "3:double-consonant-before-ending"
+  ],
+  [
+   "fi3-ai-oikeinkirjoitus",
+   "3:hyphen-in-compounds"
   ]
  ],
  "sentence-writing": [
@@ -270,6 +286,14 @@
   [
    "fi2-ai-kasiala",
    "2:sentence-dictation"
+  ],
+  [
+   "fi3-ai-valimerkit",
+   "3:commas-in-lists"
+  ],
+  [
+   "fi3-ai-valimerkit",
+   "3:joining-words"
   ]
  ]
 }

@@ -2347,5 +2347,4168 @@
     }
    }
   ]
+ },
+ "fik-ma-sijainti-ja-koko": {
+  "type": "K-013",
+  "level": 2,
+  "taskA": "kivet",
+  "taskB": "palikat",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lajittele tavarat ja kerro, missä ne ovat.",
+  "childNote": "Saat itse päättää, mihin panet ne.",
+  "teacherNote": "Varaa kaksi vadillista tavaroita sekaisin: versioon A viisi kiveä ja kuusi käpyä, versioon B viisi palikkaa ja kuusi lusikkaa, sekä kaksi tyhjää astiaa. Yksi tai kaksi lasta kerrallaan. Kysy lopuksi: ”Missä kivet ovat? Mitä on niiden vieressä?”",
+  "ui": {
+   "observeLine": "Osa {part}: lajittelu. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: lajittelu",
+   "tpObsPart": "Lajittelu"
+  },
+  "points": [
+   {
+    "id": "ryhmat",
+    "name": "Lajittelee tavarat kahteen ryhmään",
+    "kind": "content",
+    "label": "Lajittelu",
+    "notYet": {
+     "shows": "Tavarat jäävät sekaisin tai menevät yhteen kasaan.",
+     "example": "Lapsi täyttää yhden astian ja ryhtyy leikkimään."
+    },
+    "nearly": {
+     "shows": "Lapsi lajittelee, kun aloitatte yhdessä.",
+     "example": "Hän kysyy joka kävyn kohdalla: ”Mihin tämä?”"
+    },
+    "secure": {
+     "shows": "Lapsi jakaa kaikki tavarat kahteen ryhmään ja kertoo, miksi.",
+     "example": "”Nämä ovat kovia ja nämä piikikkäitä.”"
+    },
+    "next": {
+     "notYet": "Tuokio 6, ”Lajittele ja laske”: antakaa kummallekin ryhmälle oma vanne lattialla.",
+     "nearly": "Tuokio 6: lapsi näyttää kaverille, mihin seuraava kuuluu.",
+     "secure": "Pyydä lajittelemaan samat tavarat uudelleen toisella tavalla."
+    }
+   },
+   {
+    "id": "sanat",
+    "name": "Kertoo paikan sanoilla",
+    "kind": "conventions",
+    "label": "Sijainti",
+    "notYet": {
+     "shows": "Lapsi osoittaa ja sanoo ”tuossa”.",
+     "example": "Sormi vatia kohti: ”Ne on tuolla.”"
+    },
+    "nearly": {
+     "shows": "Lapsi käyttää yhtä tai kahta sijaintisanaa.",
+     "example": "”Kivet on tässä sisällä.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo paikan niin, että sen löytäisi katsomatta sormea.",
+     "example": "”Kivet ovat vadissa, joka on ikkunan vieressä.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Päällä, alla, vieressä”: leikkikää, että nalle etsii piilopaikkoja.",
+     "nearly": "Tuokio 1: lapsi antaa ohjeen, ja sinä tottelet sitä kirjaimellisesti.",
+     "secure": "Tuokio 2: lapsi ohjaa kaverin huoneen poikki vasemmalle ja oikealle."
+    }
+   }
+  ]
+ },
+ "fik-ma-lukumaarat-0-10": {
+  "type": "K-011",
+  "level": 2,
+  "taskA": "seitseman",
+  "taskB": "kahdeksan",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Ota juuri niin monta kuin pyydän.",
+  "childNote": "Laske niin, että minäkin kuulen.",
+  "teacherNote": "Korissa on ainakin viisitoista käpyä (A) tai palikkaa (B), ja sen vieressä on tyhjä lautanen. Sano luku kerran ja vielä toisen kerran, jos lapsi pyytää. Kysy lopuksi: ”Montako niitä nyt on?” Älä laske mukana. Korteista: lue lukuvaihtoehdot ääneen ja osoita niitä samalla. Lapsi saa myös näyttää määrän sormilla: numeroita opetellaan vasta jaksossa 6.",
+  "ui": {
+   "observeLine": "Osa {part}: tavaroiden ottaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: tavaroiden ottaminen",
+   "tpObsPart": "Tavaroiden ottaminen"
+  },
+  "points": [
+   {
+    "id": "yksi",
+    "name": "Ottaa yhden jokaista lukusanaa kohti",
+    "kind": "content",
+    "label": "Laskeminen",
+    "notYet": {
+     "shows": "Luvut ja kädet kulkevat eri tahtia.",
+     "example": "Lapsi sanoo ”neljä”, kun lautasella on kaksi."
+    },
+    "nearly": {
+     "shows": "Tahti pysyy alussa, mutta loppupuolella yksi jää laskematta.",
+     "example": "Kuudes ja seitsemäs putoavat lautaselle yhtä aikaa."
+    },
+    "secure": {
+     "shows": "Jokainen esine saa yhden luvun, ja lapsi lopettaa oikeaan kohtaan.",
+     "example": "”… kuusi, seitsemän. Valmis!”"
+    },
+    "next": {
+     "notYet": "Tuokio 2, ”Yksi jokaiselle”: kattakaa pöytä nukeille, yksi lautanen kerrallaan.",
+     "nearly": "Tuokio 6, ”Ota juuri niin monta”: käpy siirtyy sanan tahdissa.",
+     "secure": "Lapsi tilaa sinulta määriä ja tarkistaa, palvelitko oikein."
+    }
+   },
+   {
+    "id": "montako",
+    "name": "Tietää laskettuaan, montako niitä on",
+    "kind": "conventions",
+    "label": "Lukumäärä",
+    "notYet": {
+     "shows": "Lapsi aloittaa laskemisen alusta, kun kysyt.",
+     "example": "”Montako?” – ”Yksi, kaksi, kolme …”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo oikean luvun, mutta epäröi.",
+     "example": "”Kai niitä oli seitsemän?”"
+    },
+    "secure": {
+     "shows": "Lapsi vastaa heti viimeisellä luvulla.",
+     "example": "”Seitsemän. Mähän laskin ne jo.”"
+    },
+    "next": {
+     "notYet": "Tuokio 3, ”Laske ja etsi luku”: piirtäkää sormella ympyrä lasketun joukon ympäri ja sanokaa luku.",
+     "nearly": "Tuokio 7, ”Yhtä monta, vaikka ne siirretään”: siirtäkää kävyt ja kysykää uudelleen.",
+     "secure": "Ota kaksi pois niin, että lapsi näkee, ja kysy, montako jäi."
+    }
+   }
+  ]
+ },
+ "fik-ma-enemman-vahemman": {
+  "type": "K-641",
+  "level": 2,
+  "taskA": "nallet",
+  "taskB": "nuket",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Ota selvää, riittääkö jokaiselle.",
+  "childNote": "Saat siirtää tavaroita niin kuin haluat.",
+  "teacherNote": "Versio A: kuusi nallea istuu rivissä ja viisi mukia on kasassa. Versio B: seitsemän nukkea ja kuusi lusikkaa. Älä sano määriä. Kysy lopuksi: ”Montako puuttuu?” Korteista: lue lukuvaihtoehdot ääneen ja osoita niitä samalla. Lapsi saa myös näyttää määrän sormilla: numeroita opetellaan vasta jaksossa 6.",
+  "ui": {
+   "observeLine": "Osa {part}: parien muodostaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: parien muodostaminen",
+   "tpObsPart": "Parien muodostaminen"
+  },
+  "points": [
+   {
+    "id": "parit",
+    "name": "Vertaa muodostamalla pareja tai laskemalla",
+    "kind": "content",
+    "label": "Vertaaminen",
+    "notYet": {
+     "shows": "Lapsi vastaa arvaamalla eikä siirrä mitään.",
+     "example": "”Joo, riittää!”"
+    },
+    "nearly": {
+     "shows": "Lapsi jakaa muutaman ja vastaa ennen kuin kaikki on jaettu.",
+     "example": "Neljä nallea saa mukin, sitten: ”Riittää.”"
+    },
+    "secure": {
+     "shows": "Lapsi antaa jokaiselle yhden tai laskee molemmat ryhmät.",
+     "example": "”Tämä nalle jäi ilman.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Muodosta parit”: vetäkää naru nallesta mukiin.",
+     "nearly": "Tuokio 1: pyydä näyttämään, kenellä kaikilla jo on.",
+     "secure": "Lapsi keksii oman tehtävän ja panee sinut ottamaan selvää."
+    }
+   },
+   {
+    "id": "ero",
+    "name": "Kertoo, kumpia on enemmän",
+    "kind": "conventions",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Lapsi toistaa sanan ”paljon”.",
+     "example": "”Näitä on paljon.”"
+    },
+    "nearly": {
+     "shows": "Lapsi näyttää oikean ryhmän mutta sekoittaa sanat.",
+     "example": "Osoittaa nalleja: ”Näitä on vähemmän.”"
+    },
+    "secure": {
+     "shows": "Lapsi käyttää sanoja enemmän ja vähemmän oikein.",
+     "example": "”Nalleja on enemmän. Yksi muki puuttuu.”"
+    },
+    "next": {
+     "notYet": "Tuokio 2, ”Enemmän vai vähemmän?”: rakentakaa kaksi palikkatornia ja sanokaa, kummassa on enemmän.",
+     "nearly": "Tuokio 2: vaihda ryhmien paikkaa ja kysy samaa uudelleen.",
+     "secure": "Tuokio 4, ”Yksi lisää, yksi vähemmän”: mitä pitäisi tehdä, jotta niitä olisi yhtä monta?"
+    }
+   }
+  ]
+ },
+ "fik-ma-muodot-ja-rakentelu": {
+  "type": "K-153",
+  "level": 2,
+  "taskA": "torni",
+  "taskB": "silta",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Rakenna samanlainen kuin malli.",
+  "childNote": "Saat kiertää mallin ympäri ja kokeilla monta kertaa.",
+  "teacherNote": "Rakenna malli valmiiksi: talo (A) seitsemästä palikasta tai silta (B) seitsemästä palikasta. Kummassakin on ainakin yksi pitkä palikka poikittain. Anna lapselle samat palikat ja kolme ylimääräistä. Malli jää näkyviin. Kysy: ”Mistä palikoista tämä on tehty?” Korteista: lue lukuvaihtoehdot ääneen ja osoita niitä samalla. Lapsi saa myös näyttää määrän sormilla: numeroita opetellaan vasta jaksossa 6.",
+  "ui": {
+   "observeLine": "Osa {part}: rakentaminen mallin mukaan. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: rakentaminen mallin mukaan",
+   "tpObsPart": "Rakentaminen mallin mukaan"
+  },
+  "points": [
+   {
+    "id": "malli",
+    "name": "Rakentaa mallin mukaan",
+    "kind": "content",
+    "label": "Rakenne",
+    "notYet": {
+     "shows": "Syntyy oma rakennelma, joka ei muistuta mallia.",
+     "example": "Lapsi pinoaa kaikki palikat torniksi."
+    },
+    "nearly": {
+     "shows": "Suuri osa on oikein, yksi palikka on väärässä kohdassa.",
+     "example": "Katto on paikallaan, mutta oviaukko puuttuu."
+    },
+    "secure": {
+     "shows": "Rakennelma vastaa mallia, ja lapsi tarkistaa sen itse.",
+     "example": "”Tuossa pitää olla kaksi vierekkäin.”"
+    },
+    "next": {
+     "notYet": "Tuokio 7, ”Talo palikoista”: rakentakaa yhtä aikaa, yksi palikka kerrallaan.",
+     "nearly": "Tuokio 7: verratkaa rakennelmia ylhäältä alas ja etsikää ero.",
+     "secure": "Lapsi rakentaa mallin kuvasta tai kertoo ohjeen kaverille."
+    }
+   },
+   {
+    "id": "nimet",
+    "name": "Nimeää palikoiden muotoja",
+    "kind": "conventions",
+    "label": "Muotojen nimet",
+    "notYet": {
+     "shows": "Lapsi kertoo vain värin tai osoittaa.",
+     "example": "”Punainen.”"
+    },
+    "nearly": {
+     "shows": "Lapsi tuntee yhden tai kaksi muotoa.",
+     "example": "”Tässä on neliö … ja tuossa tuollainen pitkä.”"
+    },
+    "secure": {
+     "shows": "Lapsi nimeää kappaleita tai niiden sivuja.",
+     "example": "”Tää on kuutio, ja sen päällä on lieriö.”"
+    },
+    "next": {
+     "notYet": "Tuokio 5, ”Pallo, kuutio, lieriö ja kartio”: etsikää huoneesta yksi jokaista.",
+     "nearly": "Tuokio 6, ”Leimaa kappaleella”: mikä muoto jää hiekkaan?",
+     "secure": "Kysy, mikä kappaleista vierii ja miksi."
+    }
+   }
+  ]
+ },
+ "fik-ma-saannot-ja-reitit": {
+  "type": "K-154",
+  "level": 2,
+  "taskA": "kapy",
+  "taskB": "lehti",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Tee jono, jossa sama toistuu, ja kerro siitä.",
+  "childNote": "Jonosta saa tulla juuri sellainen kuin haluat.",
+  "teacherNote": "Versio A: korillinen käpyjä ja kiviä. Versio B: palikoita ja lusikoita. Kumpaakin on ainakin kahdeksan. Kysy, kun jono on valmis: ”Mikä tulisi seuraavaksi? Mistä tiedät?” Jos lapsi ei pääse alkuun, laita kaksi ensimmäistä ja merkitse se muistiin.",
+  "ui": {
+   "observeLine": "Osa {part}: oma jono. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: oma jono",
+   "tpObsPart": "Oma jono"
+  },
+  "points": [
+   {
+    "id": "toisto",
+    "name": "Tekee jonon, jossa sama osa toistuu",
+    "kind": "content",
+    "label": "Toisto",
+    "notYet": {
+     "shows": "Tavarat ovat rivissä, mutta mikään ei toistu.",
+     "example": "Käpy, käpy, kivi, kivi, kivi, käpy."
+    },
+    "nearly": {
+     "shows": "Jono toistuu kaksi kertaa ja katkeaa sitten.",
+     "example": "Käpy, kivi, käpy, kivi, kivi."
+    },
+    "secure": {
+     "shows": "Sama osa toistuu ainakin kolme kertaa.",
+     "example": "Käpy, kivi, kivi, käpy, kivi, kivi, käpy, kivi, kivi."
+    },
+    "next": {
+     "notYet": "Tuokio 5, ”Käpy, lehti, käpy, lehti”: laulakaa jono ja jatkakaa sitä yhdessä.",
+     "nearly": "Tuokio 2, ”Mikä jonosta puuttuu?”: etsikää kohta, jossa jono meni rikki.",
+     "secure": "Tuokio 4: lapsi tekee jonon, joka kasvaa yhdellä."
+    }
+   },
+   {
+    "id": "saanto",
+    "name": "Kertoo, miten jono jatkuu",
+    "kind": "conventions",
+    "label": "Sääntö",
+    "notYet": {
+     "shows": "Lapsi luettelee tavarat, joista pitää.",
+     "example": "”Tykkään kävyistä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi osaa jatkaa mutta ei kertoa, miksi.",
+     "example": "Laittaa kiven: ”No kun se vaan tulee.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo, mikä osa toistuu.",
+     "example": "”Aina kaksi kiveä ja sitten käpy.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Mikä tulee seuraavaksi?”: osoittakaa ja nimetkää jono ääneen alusta asti.",
+     "nearly": "Tuokio 1: kysy, mistä kohdasta jono alkaa alusta.",
+     "secure": "Lapsi tekee saman jonon taputtaen ja tömistäen."
+    }
+   }
+  ]
+ },
+ "fik-ma-numerot-ja-lukujono": {
+  "type": "K-249",
+  "level": 2,
+  "taskA": "kaksi-viisi",
+  "taskB": "kolme-seitseman",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Piirrä sormella numero, jonka sanon.",
+  "childNote": "Hiekan voi aina tasoittaa ja aloittaa alusta.",
+  "teacherNote": "Vuoassa on ohut kerros hiekkaa tai mannasuurimoita. Sano numero, odota ja näytä tarvittaessa numerokortti: merkitse silloin, että lapsi tarvitsi kortin. Pyydä sen jälkeen laskemaan ääneen kymmeneen ja takaisin.",
+  "ui": {
+   "observeLine": "Osa {part}: numeroiden piirtäminen hiekkaan. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: numeroiden piirtäminen hiekkaan",
+   "tpObsPart": "Numeroiden piirtäminen hiekkaan"
+  },
+  "points": [
+   {
+    "id": "numero",
+    "name": "Piirtää numeron",
+    "kind": "content",
+    "label": "Numerot",
+    "notYet": {
+     "shows": "Hiekkaan tulee viivoja, joista numeroa ei tunnista.",
+     "example": "Lapsi piirtää ympyrän ja sanoo ”viisi”."
+    },
+    "nearly": {
+     "shows": "Numeron tunnistaa, vaikka se on peilikuva tai lapsi katsoi kortista.",
+     "example": "2 näyttää s-kirjaimelta."
+    },
+    "secure": {
+     "shows": "Lapsi piirtää molemmat numerot ulkomuistista.",
+     "example": "”Eka mutka ja sitten suora.”"
+    },
+    "next": {
+     "notYet": "Tuokio 2 tai 3: piirtäkää numero ensin isona ilmaan, sitten sormella hiekkaan.",
+     "nearly": "Tuokio 2 tai 3: näytä, mistä kohdasta numero alkaa. Peilikuvat ovat tässä iässä tavallisia.",
+     "secure": "Lapsi tekee ryhmälle numerokortteja hyllyihin ja koreihin."
+    }
+   },
+   {
+    "id": "jono",
+    "name": "Laskee kymmeneen ja takaisin",
+    "kind": "conventions",
+    "label": "Lukujono",
+    "notYet": {
+     "shows": "Luvut tulevat hajanaisina.",
+     "example": "”Yksi, kaksi, viisi, kymmenen!”"
+    },
+    "nearly": {
+     "shows": "Eteenpäin sujuu, taaksepäin tarvitaan apua.",
+     "example": "”Kymmenen, yhdeksän … mikä se oli?”"
+    },
+    "secure": {
+     "shows": "Lapsi luettelee luvut kumpaankin suuntaan.",
+     "example": "”… kolme, kaksi, yksi, lento!”"
+    },
+    "next": {
+     "notYet": "Tuokio 4, ”Lukujono 1–10”: kulkekaa lattian numeroita ja sanokaa jokainen ääneen.",
+     "nearly": "Tuokio 7, ”Lähtölaskenta kymmenestä”: laskekaa raketti joka päivä lähtöön.",
+     "secure": "Lapsi jatkaa taaksepäin luvusta, jonka sinä sanot."
+    }
+   }
+  ]
+ },
+ "fik-ma-piiloleikit": {
+  "type": "K-456",
+  "level": 2,
+  "taskA": "kuusi",
+  "taskB": "seitseman",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leiki kanssani piiloleikkiä kivillä.",
+  "childNote": "Välillä sinä tiedät vastauksen, välillä minä.",
+  "teacherNote": "Kuusi (A) tai seitsemän (B) samanlaista kiveä ja läpinäkymätön purkki. Kaksi ensimmäistä kertaa lapsi piilottaa ja sinä arvaat, kerran oikein ja kerran väärin: lapsi tarkistaa. Kaksi seuraavaa kertaa sinä piilotat, ja lapsi kertoo, montako on piilossa. Siitä näet, päätteleekö hän sen näkyvistä. Kysy lopuksi: ”Miten muuten kivet voisi jakaa?”",
+  "ui": {
+   "observeLine": "Osa {part}: piiloleikki. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: piiloleikki",
+   "tpObsPart": "Piiloleikki"
+  },
+  "points": [
+   {
+    "id": "piilo",
+    "name": "Tietää, montako on piilossa",
+    "kind": "content",
+    "label": "Piilossa",
+    "notYet": {
+     "shows": "Lapsi haluaa nostaa purkin ja laskea kaikki.",
+     "example": "”En mä tiedä, katsotaan.”"
+    },
+    "nearly": {
+     "shows": "Lapsi tietää, kun piilossa on yksi tai kaksi.",
+     "example": "”Yksi. Mutta tuota toista en tiedä.”"
+    },
+    "secure": {
+     "shows": "Lapsi päättelee piilossa olevat näkyvistä.",
+     "example": "”Neljä näkyy, siis kaksi on piilossa.”"
+    },
+    "next": {
+     "notYet": "Tuokio 2, ”Montako on piilossa?”: aloittakaa neljällä kivellä.",
+     "nearly": "Tuokio 2: laskekaa näkyvistä eteenpäin sormilla.",
+     "secure": "Tuokio 4, ”Montako puuttuu kymmenestä?”: sama leikki kymmenellä kivellä."
+    }
+   },
+   {
+    "id": "tavat",
+    "name": "Löytää eri tapoja jakaa sama määrä",
+    "kind": "conventions",
+    "label": "Eri tavat",
+    "notYet": {
+     "shows": "Lapsi piilottaa kummallakin kerralla yhtä monta.",
+     "example": "Aina yksi purkin alle."
+    },
+    "nearly": {
+     "shows": "Lapsi piilottaa eri määrän kummallakin kerralla.",
+     "example": "Ensin yksi, sitten kaksi."
+    },
+    "secure": {
+     "shows": "Lapsi keksii vielä kolmannen tavan ja huomaa, että määrä pysyy samana.",
+     "example": "”Aina niitä on kuusi, vaikka mä vaihdan.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Kaksi väriä: monta tapaa”: heittäkää kaksivärisiä nappeja.",
+     "nearly": "Tuokio 3, ”Lukutalot”: täyttäkää yksi talo kerros kerrokselta.",
+     "secure": "Kysy: ”Mistä tiedät, että löysit kaikki tavat?”"
+    }
+   }
+  ]
+ },
+ "fik-ma-lisaa-ota-pois-jaa": {
+  "type": "K-639",
+  "level": 2,
+  "taskA": "kuusi",
+  "taskB": "kahdeksan",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Jaa niin, että molemmat saavat yhtä monta.",
+  "childNote": "Kerro samalla, mitä teet.",
+  "teacherNote": "Kaksi nallea ja kuusi käpyä (A) tai kaksi nukkea ja kahdeksan palikkaa (B). Kysy jakamisen jälkeen: ”Mistä tiedät, että niitä on yhtä monta?” Ota sitten yksi pois toiselta ja kysy, onko jako vielä reilu.",
+  "ui": {
+   "observeLine": "Osa {part}: tasan jakaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: tasan jakaminen",
+   "tpObsPart": "Tasan jakaminen"
+  },
+  "points": [
+   {
+    "id": "jako",
+    "name": "Jakaa kaikki tasan",
+    "kind": "content",
+    "label": "Jakaminen",
+    "notYet": {
+     "shows": "Toinen saa selvästi enemmän.",
+     "example": "Oma lempinalle saa viisi, toinen yhden."
+    },
+    "nearly": {
+     "shows": "Jako menee tasan, kun muistutat vuorosta.",
+     "example": "Lapsi antaa kaksi, kaksi ja miettii loput kaksi."
+    },
+    "secure": {
+     "shows": "Lapsi jakaa kaikki tasan itse.",
+     "example": "”Sulle yksi, sulle yksi …”"
+    },
+    "next": {
+     "notYet": "Tuokio 4, ”Yksi sinulle, yksi minulle”: jakakaa välipalalla mansikoita kahdelle lautaselle.",
+     "nearly": "Tuokio 4: kun jokin jää yli, miettikää yhdessä, mitä sille tehdään.",
+     "secure": "Jakakaa sama määrä kolmelle."
+    }
+   },
+   {
+    "id": "perustelu",
+    "name": "Kertoo, miten sen näkee",
+    "kind": "conventions",
+    "label": "Perustelu",
+    "notYet": {
+     "shows": "Lapsi sanoo, että se vain on niin.",
+     "example": "”Koska se on reilua.”"
+    },
+    "nearly": {
+     "shows": "Lapsi laskee toisen kasan ja olettaa toisen samaksi.",
+     "example": "”Tässä on kolme. Tossa kanssa.”"
+    },
+    "secure": {
+     "shows": "Lapsi laskee molemmat tai asettaa ne vierekkäin pareiksi.",
+     "example": "”Katso, joka kävyllä on kaveri.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Montako yhteensä?”: laskekaa molemmat kasat ääneen.",
+     "nearly": "Tuokio 6, ”Näytä ja kerro, miten ratkaisit”: lapsi piirtää, mitä teki.",
+     "secure": "Kysy, voiko viisi käpyä jakaa tasan kahdelle."
+    }
+   }
+  ]
+ },
+ "fik-ma-mittaaminen": {
+  "type": "K-180",
+  "level": 2,
+  "taskA": "matto",
+  "taskB": "penkki",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Arvioi ensin ja mittaa sitten.",
+  "childNote": "Arvion ei tarvitse osua oikeaan.",
+  "teacherNote": "Versio A: matto ja omat jalat. Versio B: penkki ja omat kädet. Kirjoita arvio lapun kulmaan ennen mittaamista. Lapsi, joka ei voi mitata jaloilla, mittaa käsillä myös versiossa A.",
+  "ui": {
+   "observeLine": "Osa {part}: mittaaminen keholla. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: mittaaminen keholla",
+   "tpObsPart": "Mittaaminen keholla"
+  },
+  "points": [
+   {
+    "id": "mittaus",
+    "name": "Mittaa päästä päähän ilman rakoja",
+    "kind": "content",
+    "label": "Mittaaminen",
+    "notYet": {
+     "shows": "Lapsi kävelee maton yli tavallisin askelin.",
+     "example": "”Kolme!”"
+    },
+    "nearly": {
+     "shows": "Alku on tarkka, lopussa jalat harppovat.",
+     "example": "Viimeiset kaksi jalkaa eivät kosketa toisiaan."
+    },
+    "secure": {
+     "shows": "Kanta tulee joka kerta kiinni varpaisiin, päästä päähän.",
+     "example": "”Vielä yksi, ja sitten loppuu matto.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Montako jalanjälkeä?”: laittakaa paperijalat jonoon lattialle.",
+     "nearly": "Tuokio 2, ”Mittaa reilusti palikoilla”: etsikää raot yhdessä.",
+     "secure": "Lapsi mittaa saman maton aikuisen kengällä ja selittää eron."
+    }
+   },
+   {
+    "id": "tulos",
+    "name": "Vertaa tulosta arvioon",
+    "kind": "conventions",
+    "label": "Arvio ja tulos",
+    "notYet": {
+     "shows": "Lapsi unohtaa arvion tai vaihtaa sen.",
+     "example": "”Mä sanoin kyllä kymmenen.”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo tuloksen, mutta ei vertaa sitä.",
+     "example": "”Se oli yhdeksän.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, tuliko jalkoja enemmän vai vähemmän kuin hän arvioi.",
+     "example": "”Mä luulin kuusi, ja tuli yhdeksän. Se oli pidempi.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1: kirjoittakaa arvio yhdessä, ennen kuin kukaan liikkuu.",
+     "nearly": "Tuokio 5, ”Mihin mahtuu eniten?”: arvioikaa ja mitatkaa vedellä.",
+     "secure": "Lapsi arvioi, montako jalkaa käytävä on, ja kertoo, mihin arvio perustuu."
+    }
+   }
+  ]
+ },
+ "fik-ma-paiva-viikko-tieto": {
+  "type": "K-321",
+  "level": 2,
+  "taskA": "eteenpain",
+  "taskB": "kortit",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kerro viikonpäivistä.",
+  "childNote": "Voit käyttää apuna ryhmän viikkotaulua.",
+  "teacherNote": "Tehkää tämä viikkotaulun äärellä, kun sen päivä on jo vaihdettu. Versio A kysyy tätä päivää, versio B eilistä. Kysy myös, mitä jonakin tiettynä päivänä tapahtuu.",
+  "ui": {
+   "observeLine": "Osa {part}: viikonpäivien luetteleminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: viikonpäivien luetteleminen",
+   "tpObsPart": "Viikonpäivien luetteleminen"
+  },
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Luettelee päivät järjestyksessä",
+    "kind": "content",
+    "label": "Järjestys",
+    "notYet": {
+     "shows": "Lapsi tietää yhden tai kaksi päivää.",
+     "example": "”Maanantai ja … lauantai!”"
+    },
+    "nearly": {
+     "shows": "Järjestys löytyy lorun tai taulun avulla.",
+     "example": "Keskiviikko jää pois, mutta lapsi huomaa sen taulusta."
+    },
+    "secure": {
+     "shows": "Lapsi luettelee seitsemän päivää mistä tahansa päivästä alkaen.",
+     "example": "”Torstai, perjantai, lauantai, sunnuntai ja sitten taas maanantai.”"
+    },
+    "next": {
+     "notYet": "Tuokio 2, ”Viikonpäivät järjestyksessä”: hypätkää viikko vanteissa joka aamu.",
+     "nearly": "Tuokio 2: peitä taulusta yksi päivä, ja lapsi keksii sen.",
+     "secure": "Lapsi vaihtaa päivän tauluun viikon ajan ja kertoo sen muille."
+    }
+   },
+   {
+    "id": "aika",
+    "name": "Käyttää sanoja eilen, tänään ja huomenna",
+    "kind": "conventions",
+    "label": "Ajan sanat",
+    "notYet": {
+     "shows": "Sanat vaihtavat paikkaa.",
+     "example": "”Eilen me mennään mummolle.”"
+    },
+    "nearly": {
+     "shows": "Tänään sujuu, eilen ja huomenna menevät välillä sekaisin.",
+     "example": "”Huomenna oli jumppa. Eiku eilen.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, mitä oli eilen ja mitä on huomenna.",
+     "example": "”Eilen satoi, ja huomenna mennään metsään.”"
+    },
+    "next": {
+     "notYet": "Tuokio 3, ”Montako yötä vielä?”: siirtäkää kalenterin merkkiä yhdessä.",
+     "nearly": "Tuokio 3: kertokaa joka aamu yksi asia eilisestä ja yksi huomisesta.",
+     "secure": "Kysy, mikä päivä on ylihuomenna."
+    }
+   }
+  ]
+ },
+ "fik-ma-luvut-11-20": {
+  "type": "K-020",
+  "level": 2,
+  "taskA": "yksitoista",
+  "taskB": "kaksitoista",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Jatka laskemista ja etsi samalla kortit.",
+  "childNote": "Kortit ovat lattialla sekaisin.",
+  "teacherNote": "Lukukortit 11–20 ovat lattialla hajallaan. Lapsi luettelee lukuja annetusta luvusta eteenpäin ja nostaa jokaisen kortin riviin. Kymmenen korttia on paljon: riittää, että nähdään viisi. Jos kortti ei löydy, lapsi saa silti jatkaa luettelemista.",
+  "ui": {
+   "observeLine": "Osa {part}: laskeminen yli kymmenen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: laskeminen yli kymmenen",
+   "tpObsPart": "Laskeminen yli kymmenen"
+  },
+  "points": [
+   {
+    "id": "jatko",
+    "name": "Jatkaa laskemista annetusta luvusta",
+    "kind": "content",
+    "label": "Lukujono",
+    "notYet": {
+     "shows": "Lapsi palaa ykköseen ja pysähtyy kymmenen jälkeen.",
+     "example": "”… yhdeksän, kymmenen. Loppu.”"
+    },
+    "nearly": {
+     "shows": "Yksi luku jää välistä.",
+     "example": "”Kolmetoista, viisitoista, kuusitoista.”"
+    },
+    "secure": {
+     "shows": "Lapsi luettelee luvut kahteenkymmeneen.",
+     "example": "”… kahdeksantoista, yhdeksäntoista, kaksikymmentä!”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Laske 11–20”: laskekaa portaita tai tikkuja joka päivä vähän pidemmälle.",
+     "nearly": "Tuokio 3, ”Lukujono 20:een”: hypätkää liitukäärmettä ja pysähtykää vaikeaan kohtaan.",
+     "secure": "Lapsi laskee taaksepäin kahdestakymmenestä."
+    }
+   },
+   {
+    "id": "kortit",
+    "name": "Löytää lukua vastaavan kortin",
+    "kind": "conventions",
+    "label": "Kortit",
+    "notYet": {
+     "shows": "Lapsi valitsee minkä tahansa kortin.",
+     "example": "Sanoo ”kaksitoista” ja nostaa kortin 20."
+    },
+    "nearly": {
+     "shows": "Lapsi löytää kortin, kun rivi on näkyvissä.",
+     "example": "Hän etsii pitkään ja vertaa kortteja 13 ja 15."
+    },
+    "secure": {
+     "shows": "Lapsi löytää oikeat kortit.",
+     "example": "”Kuutonen lopussa, siis kuusitoista.”"
+    },
+    "next": {
+     "notYet": "Tuokio 2, ”Kymmenen ja vähän lisää”: laittakaa kortin viereen kymmenen tikun nippu ja irtotikut.",
+     "nearly": "Tuokio 4, ”Yhdistä pisteet 20:een asti”: tehkää helpompi kuva yhdessä.",
+     "secure": "Lapsi vetää kortin ja näyttää luvun tikuilla."
+    }
+   }
+  ]
+ },
+ "fik-ma-pelit-ja-kauppa": {
+  "type": "K-160",
+  "level": 2,
+  "taskA": "rata-a",
+  "taskB": "rata-b",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Pelaa kanssani yksi lyhyt peli.",
+  "childNote": "Pelissä voi käydä miten vain, ja se kuuluu asiaan.",
+  "teacherNote": "Piirrä rata, jossa on 20 ruutua. Punaisia ovat versiossa A ruudut 6 ja 13, versiossa B ruudut 8 ja 15. Punaisesta palataan kaksi ruutua taaksepäin. Pelatkaa kaksi tai kolme kierrosta. Jätä havainnot voittamisesta ja harmituksesta tämän ulkopuolelle.",
+  "ui": {
+   "observeLine": "Osa {part}: lautapeli. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: lautapeli",
+   "tpObsPart": "Lautapeli"
+  },
+  "points": [
+   {
+    "id": "siirto",
+    "name": "Siirtää nappulaa yhden ruudun jokaista lukua kohti",
+    "kind": "content",
+    "label": "Siirtäminen",
+    "notYet": {
+     "shows": "Nappula liukuu mihin sattuu.",
+     "example": "Noppa näyttää kolmea, nappula menee maaliin."
+    },
+    "nearly": {
+     "shows": "Lapsi laskee lähtöruudun mukaan.",
+     "example": "”Yksi” jo ennen kuin nappula liikkuu."
+    },
+    "secure": {
+     "shows": "Jokainen ruutu saa yhden luvun, ja nappula pysähtyy oikein.",
+     "example": "”Yksi, kaksi, kolme, neljä. Tässä.”"
+    },
+    "next": {
+     "notYet": "Tuokio 1, ”Pelilauta”: pelatkaa pihalla niin, että lapsi on itse nappula.",
+     "nearly": "Tuokio 1: hypätkää ensimmäinen askel yhdessä ja sanokaa vasta silloin ”yksi”.",
+     "secure": "Lapsi keksii rataan yhden uuden säännön."
+    }
+   },
+   {
+    "id": "silmaluku",
+    "name": "Lukee nopan",
+    "kind": "conventions",
+    "label": "Noppa",
+    "notYet": {
+     "shows": "Lapsi laskee pisteet ja saa eri tuloksia.",
+     "example": "Neljästä tulee välillä viisi."
+    },
+    "nearly": {
+     "shows": "Lapsi tuntee pienet silmäluvut heti ja laskee suuret.",
+     "example": "”Kaksi! … neljä, viisi, kuusi.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo silmäluvun katsomalla.",
+     "example": "”Vitonen!”"
+    },
+    "next": {
+     "notYet": "Tuokio 3, ”Noppa ja viivat”: heittäkää isoa pehmonoppaa ja huutakaa luku.",
+     "nearly": "Tuokio 3: etsikää nopasta vain viitosta ja kuutosta.",
+     "secure": "Pelatkaa kahdella nopalla."
+    }
+   }
+  ]
+ },
+ "fik-aj-eskarin-pulmat": {
+  "type": "K-768",
+  "level": 2,
+  "taskA": "nelja",
+  "taskB": "toiset",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Katso tarkkaan ja kerro, mikä katosi.",
+  "childNote": "Sulje silmät siksi aikaa, kun otan yhden pois.",
+  "teacherNote": "Neljä tuttua tavaraa liinalla, versioissa A ja B eri tavarat. Nimetkää ne yhdessä. Ota yksi pois ja järjestä loput uudelleen. Toista kolme kertaa. Kysy lopuksi: ”Miten muistit sen?”",
+  "ui": {
+   "observeLine": "Osa {part}: muistileikki. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: muistileikki",
+   "tpObsPart": "Muistileikki"
+  },
+  "points": [
+   {
+    "id": "muisti",
+    "name": "Huomaa, mikä katosi",
+    "kind": "content",
+    "label": "Muistaminen",
+    "notYet": {
+     "shows": "Lapsi arvaa tavaran, joka on yhä liinalla.",
+     "example": "”Avain!”, vaikka avain on edessä."
+    },
+    "nearly": {
+     "shows": "Lapsi muistaa, kun annat vihjeen.",
+     "example": "Vihje: ”Sillä syödään.” – ”Lusikka!”"
+    },
+    "secure": {
+     "shows": "Lapsi muistaa kaksi kertaa kolmesta ilman vihjettä.",
+     "example": "”Se pieni auto ei ole täällä.”"
+    },
+    "next": {
+     "notYet": "Tuokio 4, ”Mitä hyllyltä puuttuu?”: aloittakaa kolmella tavaralla.",
+     "nearly": "Tuokio 4: keksikää tavaroista lyhyt tarina.",
+     "secure": "Lisää viides tavara tai ota pois kaksi."
+    }
+   },
+   {
+    "id": "keino",
+    "name": "Kertoo, miten muisti",
+    "kind": "conventions",
+    "label": "Keino",
+    "notYet": {
+     "shows": "Lapsi ei osaa sanoa, miten muisti.",
+     "example": "Hän kohauttaa olkapäitään."
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo katsoneensa.",
+     "example": "”Mä vaan katsoin hyvin.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo keinon.",
+     "example": "”Sanoin ne mielessäni monta kertaa.”"
+    },
+    "next": {
+     "notYet": "Tuokio 4: kerro, miten sinä itse muistat ostokset kaupassa.",
+     "nearly": "Tuokio 1, ”Sama vai erilainen?”: jutelkaa siitä, mistä kohdasta katsoitte ensin.",
+     "secure": "Lapsi opettaa keinonsa kaverille."
+    }
+   }
+  ]
+ },
+ "fik-kie-kuuntelu": {
+  "type": "K-922",
+  "level": 2,
+  "taskA": "nalle",
+  "taskB": "leikki",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tervehdi ja kerro vähän itsestäsi. Aikuinen on mukana ja kuuntelee.",
+  "childNote": "Näin tervehdit ja kerrot.",
+  "teacherNote": "Yksi lapsi kerrallaan, mukana pehmolelu tai käsinukke. Tervehdi itse ensin, niin lapsi näkee, miten tehdään. Vilkutus, viittoma ja muun kielinen sana ovat kaikki tervehdyksiä.",
+  "ui": {
+   "observeLine": "Osa {part}: tervehtiminen ja kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot ja kuuntelet, kun lapsi tervehtii",
+   "tpObsPart": "Tervehtiminen ja kertominen"
+  },
+  "points": [
+   {
+    "id": "tervehtii",
+    "name": "Tervehtii",
+    "kind": "content",
+    "label": "Tervehdys",
+    "notYet": {
+     "shows": "Lapsi tervehtii yhdessä sinun kanssasi.",
+     "example": "Vilkutatte nallelle yhtä aikaa."
+    },
+    "nearly": {
+     "shows": "Lapsi vastaa, kun sinä aloitat.",
+     "example": "”Hei”, hän sanoo perässäsi."
+    },
+    "secure": {
+     "shows": "Lapsi tervehtii itse omalla tavallaan.",
+     "example": "”Moi! Mä oon Omar. Tuutko leikkimään?”"
+    },
+    "next": {
+     "notYet": "Tervehtikää aamulla nimellä ja leikkikää tuokio 2, ”Hei, minä olen…: tervehdi, kysy ja kerro”, pehmoleluilla.",
+     "nearly": "Lapsi seisoo kanssasi ovella ja ottaa toiset vastaan.",
+     "secure": "Lapsi näyttää uudelle kaverille, missä mikin on."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo vähän itsestään",
+    "kind": "content",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi näyttää tai osoittaa.",
+     "example": "Hän osoittaa palikoita, kun kysyt, mistä hän pitää."
+    },
+    "nearly": {
+     "shows": "Lapsi vastaa kysymykseen.",
+     "example": "”Mitä leikit?” ”Kauppaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo kaksi asiaa tai enemmän.",
+     "example": "”Mä rakennan majoja, ja mulla on uudet kumpparit.”"
+    },
+    "next": {
+     "notYet": "Jutelkaa, kun teette yhdessä jotakin; se on helpompaa kuin vastakkain istuen.",
+     "nearly": "Aloita lause: ”Minä leikin mielelläni …”, ja lapsi jatkaa.",
+     "secure": "Lapsi opettaa nallelle leikin, jonka hän osaa."
+    }
+   },
+   {
+    "id": "kuuntelee",
+    "name": "Kuuntelee ja vastaa",
+    "kind": "conventions",
+    "label": "Kuuntelu",
+    "notYet": {
+     "shows": "Lapsi tarvitsee asian toiseen kertaan.",
+     "example": "”Mitä sä sanoit?”"
+    },
+    "nearly": {
+     "shows": "Lapsi kuuntelee, kun sanot ensin hänen nimensä.",
+     "example": "Hän pysähtyy, kun sanot: ”Aino, nyt nallella on asiaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kuulee, mitä nalle sanoo, ja vastaa siihen.",
+     "example": "”Minua paleltaa”, sanoo nalle. ”Ota tää huivi.”"
+    },
+    "next": {
+     "notYet": "Kokeilkaa, mikä juuri häntä auttaa: tuokio 3, ”Silmät, korvat ja keho: näin kuuntelen”.",
+     "nearly": "Valitse seuraavalla kerralla hiljaisempi paikka ja lyhyempi asia.",
+     "secure": "Lapsi vie asian sinulta kaverille."
+    }
+   }
+  ]
+ },
+ "fik-kie-nimi": {
+  "type": "K-523",
+  "level": 2,
+  "taskA": "kortti",
+  "taskB": "kuva",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Kirjoita nimesi omalla tavallasi ja kerro siitä.",
+  "childNote": "Tähän teet nimesi niin kuin haluat.",
+  "teacherNote": "Yksi tai kaksi lasta kerrallaan. Anna iso paperi ilman viivoja ja muutama erilainen kynä. Nimikortti on esillä. Käytä nimeä, jota lapsi itse käyttää, ja lausu se niin kuin hän opettaa.",
+  "ui": {
+   "observeLine": "Osa {part}: oma nimi. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot, kun lapsi tekee nimensä",
+   "tpObsPart": "Oma nimi"
+  },
+  "points": [
+   {
+    "id": "tunnistaa",
+    "name": "Tunnistaa oman nimensä",
+    "kind": "content",
+    "label": "Tunnistaminen",
+    "notYet": {
+     "shows": "Lapsi löytää kortin kuvasta tai väristä.",
+     "example": "Hän etsii korttia, jossa on auto."
+    },
+    "nearly": {
+     "shows": "Lapsi löytää nimensä ensimmäisen kirjaimen avulla.",
+     "example": "Omar ottaa kortin, jossa lukee Oliver."
+    },
+    "secure": {
+     "shows": "Lapsi löytää nimensä muiden nimien joukosta.",
+     "example": "”Tää on mun, kun lopussa on r.”"
+    },
+    "next": {
+     "notYet": "Etsikää nimeä yhdessä joka aamu ja leikkikää tuokio 1, ”Nimeni kirjaimet ja tavut”.",
+     "nearly": "Pane kaksi samalla kirjaimella alkavaa nimeä vierekkäin ja tutkikaa loppua.",
+     "secure": "Lapsi jakaa muille nimikortit."
+    }
+   },
+   {
+    "id": "merkit",
+    "name": "Tekee nimestään merkkejä",
+    "kind": "content",
+    "label": "Kirjoittaminen",
+    "notYet": {
+     "shows": "Lapsi piirtää tai tekee oman merkin.",
+     "example": "Hän piirtää sydämen ja sanoo: ”Se on mä.”"
+    },
+    "nearly": {
+     "shows": "Paperilla on osa nimen kirjaimista, missä järjestyksessä tahansa.",
+     "example": "A, I ja O, mutta N puuttuu."
+    },
+    "secure": {
+     "shows": "Paperilla ovat nimen kirjaimet. Suunta ja koko saavat vaihdella.",
+     "example": "AINO, ja N on väärin päin."
+    },
+    "next": {
+     "notYet": "Rakentakaa nimi kivistä, langasta tai muovailuvahasta.",
+     "nearly": "Sanokaa nimi hitaasti ja kuunnelkaa, mikä puuttuu: tuokio 3, ”Kirjoitan nimeni”.",
+     "secure": "Lapsi näppäilee nimensä: tuokio 4, ”Nimeni näppäimistöllä”."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo nimestään tai kuvastaan",
+    "kind": "conventions",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi näyttää paperia.",
+     "example": "Hän ojentaa sen sinulle."
+    },
+    "nearly": {
+     "shows": "Lapsi vastaa, kun kysyt.",
+     "example": "”Mikä kirjain tässä on?” ”A.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo itse jotakin.",
+     "example": "”Mun nimi on sama kuin mummon.”"
+    },
+    "next": {
+     "notYet": "Kerro ensin omasta nimestäsi. Sitten tuokio 5, ”Tällainen minä olen”.",
+     "nearly": "Kysy jotakin, mihin on monta vastausta: ”Mitä pidät nimestäsi?”",
+     "secure": "Lapsi kertoo nimestään koko ryhmälle, jos haluaa."
+    }
+   }
+  ]
+ },
+ "fik-kie-lorut": {
+  "type": "K-910",
+  "level": 2,
+  "taskA": "tuttu",
+  "taskB": "uusi",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Sano loru aikuisen kanssa ja taputa.",
+  "childNote": "Tämän lorun sanotte ja taputatte yhdessä.",
+  "teacherNote": "Sanokaa loru yhdessä. Lapsen ei tarvitse esittää sitä yksin. Lapsi, jonka kotona puhutaan muuta kieltä, voi valita lorun tai laulun sieltä.",
+  "ui": {
+   "observeLine": "Osa {part}: loru ja taputus. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun sanotte lorua",
+   "tpObsPart": "Loru ja riimi"
+  },
+  "points": [
+   {
+    "id": "mukana",
+    "name": "On mukana lorussa",
+    "kind": "content",
+    "label": "Loru",
+    "notYet": {
+     "shows": "Lapsi kuuntelee tai tekee liikkeet.",
+     "example": "Hän keinuu tahdissa."
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo joitakin sanoja, usein viimeiset.",
+     "example": "”… tossu!”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo suurimman osan lorusta.",
+     "example": "Hän jatkaa siitä, mihin sinä jäit."
+    },
+    "next": {
+     "notYet": "Sanokaa sama loru joka päivä eteisessä viikon ajan.",
+     "nearly": "Pysähdy ennen säkeen loppua ja odota.",
+     "secure": "Lapsi opettaa lorun kaverille tai kotona."
+    }
+   },
+   {
+    "id": "rytmi",
+    "name": "Taputtaa rytmin",
+    "kind": "conventions",
+    "label": "Rytmi",
+    "notYet": {
+     "shows": "Lapsi taputtaa omaan tahtiinsa.",
+     "example": "Taputus on nopeaa koko ajan."
+    },
+    "nearly": {
+     "shows": "Lapsi löytää rytmin, kun hän näkee tai tuntee sinun taputuksesi.",
+     "example": "Hän pääsee taas mukaan, kun taputat selvemmin."
+    },
+    "secure": {
+     "shows": "Lapsi pitää rytmin itse.",
+     "example": "Joka taputus osuu tavuun."
+    },
+    "next": {
+     "notYet": "Kävelkää loru: tuokio 1, ”Taputa lorun rytmi ja löydä riimi”.",
+     "nearly": "Lyökää rytmi yhdessä rumpuun, hitaasti.",
+     "secure": "Lapsi antaa rytmin muille."
+    }
+   },
+   {
+    "id": "riimi",
+    "name": "Löytää sanan, joka rimmaa",
+    "kind": "content",
+    "label": "Riimi",
+    "notYet": {
+     "shows": "Lapsi sanoo sanan, joka kuuluu samaan asiaan.",
+     "example": "”Talo … ovi.”"
+    },
+    "nearly": {
+     "shows": "Lapsi valitsee oikein kahdesta.",
+     "example": "”Valo vai auto?” ”Valo!”"
+    },
+    "secure": {
+     "shows": "Lapsi keksii sanan itse. Hassu, keksitty sana on myös riimi.",
+     "example": "”Talo, palo, nalo!”"
+    },
+    "next": {
+     "notYet": "Kääntäkää kortteja yhdessä: tuokio 3, ”Riimimuistipeli”.",
+     "nearly": "Lukekaa säkeitä ja jättäkää loppu pois: tuokio 4, ”Miten loru päättyy?”",
+     "secure": "Tehkää hassu loru pehmolelun nimestä."
+    }
+   }
+  ]
+ },
+ "fik-kie-kyna": {
+  "type": "K-387",
+  "level": 2,
+  "taskA": "sade",
+  "taskB": "meri",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Piirrä isolle paperille. Aikuinen katsoo vieressä.",
+  "childNote": "Tämän piirrät isolle paperille.",
+  "teacherNote": "Yksi lapsi kerrallaan, iso paperi ja paksu liitu tai väri. Sano yksi asia kerrallaan äläkä näytä mallia. Katso kättä ja vartaloa, älä sitä, onko kuva hieno. Vasenkätinen lapsi istuu niin, ettei kyynärpää osu kaveriin.",
+  "ui": {
+   "observeLine": "Osa {part}: piirtäminen isolle paperille. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot, kun lapsi piirtää",
+   "tpObsPart": "Piirtäminen"
+  },
+  "points": [
+   {
+    "id": "viivat",
+    "name": "Piirtää viivan, jonka sanot",
+    "kind": "content",
+    "label": "Viivat",
+    "notYet": {
+     "shows": "Lapsi piirtää omia muotojaan tai aina samanlaista viivaa.",
+     "example": "Kaikesta tulee ympyröitä."
+    },
+    "nearly": {
+     "shows": "Suora viiva onnistuu, terävä ja pyöreä muistuttavat vielä toisiaan.",
+     "example": "Kuusten latvat ovat pyöreät."
+    },
+    "secure": {
+     "shows": "Kuvasta näkee, mikä on mikä.",
+     "example": "Kuuset ovat teräviä ja aallot pehmeitä."
+    },
+    "next": {
+     "notYet": "Tehkää viivat ensin koko vartalolla: tuokio 2, ”Suorat viivat: alas, sivulle ja vinoon”.",
+     "nearly": "Tunnustelkaa terävää ja pehmeää: tuokio 3, ”Siksakkia vuorten yli”, ja tuokio 4, ”Aaltoja vedessä”.",
+     "secure": "Lapsi keksii kuvalleen kehyksen, jossa on oma kuvio."
+    }
+   },
+   {
+    "id": "ohjaa",
+    "name": "Pysähtyy ja kääntyy, missä haluaa",
+    "kind": "content",
+    "label": "Ohjaaminen",
+    "notYet": {
+     "shows": "Viiva jatkuu paperin reunan yli.",
+     "example": "Tie menee pöydälle asti."
+    },
+    "nearly": {
+     "shows": "Lapsi pysähtyy melkein siihen, mihin aikoi.",
+     "example": "Sade menee vähän tien läpi."
+    },
+    "secure": {
+     "shows": "Lapsi pysähtyy ja kääntyy siellä, missä haluaa.",
+     "example": "Sade loppuu juuri maahan."
+    },
+    "next": {
+     "notYet": "Maalatkaa vedellä asfalttia tai isolla siveltimellä.",
+     "nearly": "Ajakaa pikkuautolla teippiviivaa pitkin.",
+     "secure": "Lapsi piirtää radan, jota kaveri ajaa."
+    }
+   },
+   {
+    "id": "ote",
+    "name": "Pitää kynää",
+    "kind": "conventions",
+    "label": "Ote",
+    "notYet": {
+     "shows": "Kynä on koko kämmenessä, ja käsivarsi tekee työn.",
+     "example": "Käsi väsyy nopeasti."
+    },
+    "nearly": {
+     "shows": "Lapsi käyttää sormia, mutta ote vaihtuu.",
+     "example": "Hän aloittaa sormilla ja päätyy nyrkkiin."
+    },
+    "secure": {
+     "shows": "Sormet ohjaavat, ja käsi lepää paperilla.",
+     "example": "Lapsi piirtää pitkään väsymättä."
+    },
+    "next": {
+     "notYet": "Vahvistakaa käsiä leikissä: muovailuvahaa, pyykkipoikia, kiipeilyä ja lapiointia.",
+     "nearly": "Anna lyhyitä liituja; niistä saa itsestään hyvän otteen.",
+     "secure": "Lapsi valitsee välineen itse: sivellin, hiili, tussi tai lyijykynä."
+    }
+   }
+  ]
+ },
+ "fik-kie-tavut": {
+  "type": "K-912",
+  "level": 2,
+  "taskA": "talvi",
+  "taskB": "kesa",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Taputa sanat ja leiki niillä. Aikuinen on mukana.",
+  "childNote": "Näitä sanoja taputatte ja sanotte.",
+  "teacherNote": "Kaksi tai kolme lasta kerrallaan, leikkinä lattialla. Sano sana ensin tavallisesti, sitten lapsi taputtaa. Kaksi palikkaa on hyvä apu, kun sanoja yhdistetään.",
+  "ui": {
+   "observeLine": "Osa {part}: taputtaminen ja sanojen yhdistäminen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun leikitte sanoilla",
+   "tpObsPart": "Tavut ja sanat"
+  },
+  "points": [
+   {
+    "id": "taputtaa",
+    "name": "Taputtaa sanan tavut",
+    "kind": "conventions",
+    "label": "Taputtaminen",
+    "notYet": {
+     "shows": "Lapsi taputtaa kerran koko sanalle tai monta kertaa nopeasti.",
+     "example": "”Omena”: yksi iso taputus."
+    },
+    "nearly": {
+     "shows": "Lapsi taputtaa oikein yhdessä sinun kanssasi.",
+     "example": "Viimeinen taputus tulee vähän jäljessä."
+    },
+    "secure": {
+     "shows": "Lapsi taputtaa uudenkin sanan itse.",
+     "example": "”O-me-na, kolme!”"
+    },
+    "next": {
+     "notYet": "Hyppikää sanoja vanteisiin: tuokio 2, ”Tavukortit: taputa, hyppää ja laske”.",
+     "nearly": "Taputtakaa ruokapöydässä päivän ruuat, hitaasti.",
+     "secure": "Lapsi etsii huoneen pisimmän sanan."
+    }
+   },
+   {
+    "id": "yhdistaa",
+    "name": "Yhdistää kaksi sanaa",
+    "kind": "content",
+    "label": "Yhdistäminen",
+    "notYet": {
+     "shows": "Lapsi sanoo toisen sanoista.",
+     "example": "”Pallo!”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo molemmat sanat, ja väliin jää tauko.",
+     "example": "”Lumi … pallo.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo uuden sanan.",
+     "example": "”Lumipallo!”"
+    },
+    "next": {
+     "notYet": "Käyttäkää tavaroita tai kuvia: tuokio 4, ”Kahdesta sanasta uusi sana”.",
+     "nearly": "Työntäkää kaksi palikkaa yhteen samalla, kun sanotte sanan.",
+     "secure": "Lapsi keksii sanan, jota ei ole, ja kertoo, mikä se on."
+    }
+   },
+   {
+    "id": "pois",
+    "name": "Ottaa sanasta osan pois",
+    "kind": "content",
+    "label": "Pois ottaminen",
+    "notYet": {
+     "shows": "Lapsi sanoo koko sanan uudelleen.",
+     "example": "”Lumipallo!”"
+    },
+    "nearly": {
+     "shows": "Lapsi keksii vastauksen, kun siirrät yhden palikan pois.",
+     "example": "”… pallo?”"
+    },
+    "secure": {
+     "shows": "Lapsi kuulee, mitä jää.",
+     "example": "”Pallo!”"
+    },
+    "next": {
+     "notYet": "Jättäkää tämä myöhemmäksi ja leikkikää tuokio 3, ”Pitkä sana, lyhyt sana”.",
+     "nearly": "Piilota toinen palikka käden alle: tuokio 5, ”Tavuleikki: mikä jää jäljelle?”",
+     "secure": "Lapsi tekee sinulle samanlaisen arvoituksen."
+    }
+   }
+  ]
+ },
+ "fik-kie-sadut": {
+  "type": "K-941",
+  "level": 2,
+  "taskA": "pukit",
+  "taskB": "karhut",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Kerro satu. Lelut auttavat sinua.",
+  "childNote": "Tämän sadun kerrot leluilla.",
+  "teacherNote": "Lue satu samana tai edellisenä päivänä. Pane esille lelut: kolme pukkia, peikko ja silta tai kolme karhua, tyttö ja kolme kulhoa. Yksi tai kaksi lasta kerrallaan. Kertoa saa sanoilla, leluilla ja omalla kielellä.",
+  "ui": {
+   "observeLine": "Osa {part}: sadun kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapsi kertoo sadun",
+   "tpObsPart": "Sadun kertominen"
+  },
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Kertoo alun, keskikohdan ja lopun",
+    "kind": "content",
+    "label": "Järjestys",
+    "notYet": {
+     "shows": "Lapsi näyttää tai kertoo yhden kohdan.",
+     "example": "Peikko putoaa jokeen."
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo kaksi kohtaa tai enemmän, kun kysyt, mitä sitten tapahtui.",
+     "example": "”Sitten tuli se iso.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo alun, keskikohdan ja lopun.",
+     "example": "”Ne halusi vuorelle … ja lopuksi ne söi ruohoa.”"
+    },
+    "next": {
+     "notYet": "Kertokaa satu yhdessä: tuokio 3, ”Kerron sadun uudelleen”.",
+     "nearly": "Pankaa sadun kuvat ensin järjestykseen: tuokio 1, ”Kultakutri ja kolme karhua”.",
+     "secure": "Lapsi keksii sadulle uuden lopun."
+    }
+   },
+   {
+    "id": "hahmot",
+    "name": "Muistaa, kuka sadussa on",
+    "kind": "content",
+    "label": "Hahmot",
+    "notYet": {
+     "shows": "Lapsi leikkii yhdellä lelulla.",
+     "example": "Pieni pukki kävelee edestakaisin."
+    },
+    "nearly": {
+     "shows": "Lapsi ottaa mukaan osan hahmoista.",
+     "example": "Keskikokoinen pukki unohtuu."
+    },
+    "secure": {
+     "shows": "Kaikki tärkeät hahmot ovat mukana.",
+     "example": "”Ja sitten se peikko, joka asui sillan alla.”"
+    },
+    "next": {
+     "notYet": "Etsikää hahmot kirjan kuvista ja antakaa niille lelut.",
+     "nearly": "Kysy: ”Kuka vielä kulki siltaa pitkin?”",
+     "secure": "Lapsi lisää satuun oman hahmon."
+    }
+   },
+   {
+    "id": "puhe",
+    "name": "Antaa hahmoille äänen",
+    "kind": "conventions",
+    "label": "Ääni",
+    "notYet": {
+     "shows": "Lapsi liikuttaa leluja hiljaa.",
+     "example": "Pukki hyppää sillalle."
+    },
+    "nearly": {
+     "shows": "Lapsi tekee ääniä tai toistaa sinun repliikkisi.",
+     "example": "”Kop, kop, kop.”"
+    },
+    "secure": {
+     "shows": "Lapsi puhuu hahmon suulla.",
+     "example": "”Kuka siellä?” matalalla äänellä."
+    },
+    "next": {
+     "notYet": "Tee ensin itse yksi ääni ja anna lapsen vastata siihen.",
+     "nearly": "Kokeilkaa, kuka puhuu: tuokio 4, ”Nukketeatteri: kuka sanoo mitä?”",
+     "secure": "Lapset esittävät sadun pienemmille."
+    }
+   }
+  ]
+ },
+ "fik-kie-kirjat": {
+  "type": "K-919",
+  "level": 2,
+  "taskA": "tuttu",
+  "taskB": "uusi",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Etsi kirja ja kerro siitä.",
+  "childNote": "Tästä kirjasta kerrot.",
+  "teacherNote": "Pane esille kymmenkunta kirjaa: tuttuja, uusia ja jokin muun kielinen. Yksi lapsi kerrallaan, lukunurkassa ja kiireettä. Lapsen ei tarvitse lukea. Mielipide on aina oikein.",
+  "ui": {
+   "observeLine": "Osa {part}: kirjasta kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot ja kuuntelet lukunurkassa",
+   "tpObsPart": "Kirjasta kertominen"
+  },
+  "points": [
+   {
+    "id": "kasittelee",
+    "name": "Käsittelee kirjaa",
+    "kind": "conventions",
+    "label": "Kirja kädessä",
+    "notYet": {
+     "shows": "Lapsi avaa kirjan mistä tahansa.",
+     "example": "Kirja on ylösalaisin, ja kuvat kiinnostavat silti."
+    },
+    "nearly": {
+     "shows": "Lapsi pitää kirjaa oikein päin ja hyppii sivuilla.",
+     "example": "Hän etsii kuvan, jossa on koira."
+    },
+    "secure": {
+     "shows": "Lapsi aloittaa kannesta ja kääntää sivut järjestyksessä.",
+     "example": "”Tää on kansi. Tästä se alkaa.”"
+    },
+    "next": {
+     "notYet": "Tutkikaa kirjaa yhdessä: tuokio 1, ”Kirjan kansi: nimi, kirjailija ja kuvittaja”.",
+     "nearly": "Anna lapsen kääntää sivut, kun luet.",
+     "secure": "Lapsi ”lukee” kirjan nallelle."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo, mistä kirja kertoo",
+    "kind": "content",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi nimeää kuvasta yhden asian.",
+     "example": "”Koira.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä yhdessä kuvassa tapahtuu.",
+     "example": "”Se koira juoksee karkuun.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, mistä koko kirja kertoo tai voisi kertoa.",
+     "example": "”Koira on eksynyt, ja ne etsii sitä.”"
+    },
+    "next": {
+     "notYet": "Jutelkaa yhdestä kuvasta pitkään.",
+     "nearly": "Kysy: ”Kuka, missä ja mitä tapahtui?” Leikkikää tuokio 2, ”Kuka, missä ja mitä tapahtui?”",
+     "secure": "Lapsi keksii kirjalle uuden nimen."
+    }
+   },
+   {
+    "id": "syy",
+    "name": "Sanoo, mitä kirjasta ajattelee",
+    "kind": "content",
+    "label": "Oma ajatus",
+    "notYet": {
+     "shows": "Lapsi näyttää kirjaa tai kasvojaan.",
+     "example": "Hän halaa kirjaa."
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo, pitääkö hän kirjasta.",
+     "example": "”Tää on kiva.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo myös syyn.",
+     "example": "”Se on kiva, koska se koira löytyy.”"
+    },
+    "next": {
+     "notYet": "Kerro ensin, mistä kirjasta sinä pidät ja miksi.",
+     "nearly": "Aloita lause: ”Pidän siitä, koska …”, kuten tuokiossa ”Lempikirjani, koska…”",
+     "secure": "Lapsi suosittelee kirjaa kaverille."
+    }
+   }
+  ]
+ },
+ "fik-kie-sanat": {
+  "type": "K-042",
+  "level": 2,
+  "taskA": "sisalla",
+  "taskB": "ulkona",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Pane yhteen ne, jotka sinusta kuuluvat yhteen. Kerro, miksi.",
+  "childNote": "Näitä tavaroita lajittelet.",
+  "teacherNote": "Versioon A kymmenen tavaraa leikkikodista, versioon B kymmenen löytöä pihalta. Yksi tai kaksi lasta kerrallaan, matolla. Monta tapaa on oikein: väri, koko, käyttö, tuntuma. Kysy aina syytä. Pienet esineet pysyvät poissa, jos joku panee niitä suuhunsa.",
+  "ui": {
+   "observeLine": "Osa {part}: tavaroiden lajittelu. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapsi lajittelee",
+   "tpObsPart": "Lajittelu ja sanat"
+  },
+  "points": [
+   {
+    "id": "ryhmittaa",
+    "name": "Panee yhteen",
+    "kind": "content",
+    "label": "Ryhmät",
+    "notYet": {
+     "shows": "Lapsi leikkii tavaroilla tai panee ne riviin.",
+     "example": "Lusikka ja kuppi lähtevät leikkiin."
+    },
+    "nearly": {
+     "shows": "Lapsi tekee pareja.",
+     "example": "Kuppi ja lautanen."
+    },
+    "secure": {
+     "shows": "Lapsi tekee ryhmän, jossa on kolme tai enemmän.",
+     "example": "Kaikki puiset samaan kasaan."
+    },
+    "next": {
+     "notYet": "Siivotkaa leikit yhdessä laatikoihin ja puhukaa samalla.",
+     "nearly": "Aloita ryhmä ja kysy, mikä vielä sopii: tuokio 1, ”Mikä kuuluu yhteen?”",
+     "secure": "Lapsi lajittelee samat tavarat aivan toisella tavalla."
+    }
+   },
+   {
+    "id": "syy",
+    "name": "Kertoo, miksi ne kuuluvat yhteen",
+    "kind": "content",
+    "label": "Syy",
+    "notYet": {
+     "shows": "Lapsi näyttää ryhmää.",
+     "example": "”Nämä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo tavaroiden nimet.",
+     "example": "”Kuppi, lautanen, lusikka.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo, mikä niissä on samaa.",
+     "example": "”Näillä syödään.”"
+    },
+    "next": {
+     "notYet": "Arvaa itse syy ja kysy, menikö se oikein.",
+     "nearly": "Kysy, mikä ei sovi joukkoon ja miksi: tuokio 2, ”Mikä ei kuulu joukkoon?”",
+     "secure": "Lapsi tekee ryhmän, ja kaveri arvaa syyn."
+    }
+   },
+   {
+    "id": "sanat",
+    "name": "Käyttää sanoja",
+    "kind": "conventions",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Lapsi osoittaa ja sanoo ”tuo”.",
+     "example": "”Tuo tuonne.”"
+    },
+    "nearly": {
+     "shows": "Lapsi käyttää tavallisia sanoja.",
+     "example": "”Iso”, ”pieni”, ”keppi”."
+    },
+    "secure": {
+     "shows": "Lapsi käyttää tarkkoja sanoja.",
+     "example": "”Tää on karhea, ja tää on sileä.”"
+    },
+    "next": {
+     "notYet": "Sano sanat samalla, kun lapsi tekee, äläkä pyydä toistamaan.",
+     "nearly": "Tunnustelkaa ja keksikää lisää sanoja: tuokio 3, ”Vastakohdat”.",
+     "secure": "Lapsi antaa sinulle arvoituksen yhdestä tavarasta."
+    }
+   }
+  ]
+ },
+ "fik-kie-kielet": {
+  "type": "K-929",
+  "level": 2,
+  "taskA": "piha",
+  "taskB": "elain",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Jutelkaa kahdestaan. Aikuinen kuuntelee vieressä.",
+  "childNote": "Tästä juttelette kaverin kanssa.",
+  "teacherNote": "Kaksi lasta, jotka viihtyvät yhdessä, ja rauhallinen paikka. Pysy itse taustalla. Lapset saavat puhua sillä kielellä, joka heille sopii, vaikka kahdella yhtä aikaa. Se, mihin lapsi katsoo, ei kerro, kuunteleeko hän.",
+  "ui": {
+   "observeLine": "Osa {part}: juttelu kaverin kanssa. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapset juttelevat",
+   "tpObsPart": "Juttelu"
+  },
+  "points": [
+   {
+    "id": "kertoo",
+    "name": "Kertoo omastaan",
+    "kind": "content",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi näyttää, nyökkää tai on hiljaa mukana.",
+     "example": "Hän osoittaa ikkunasta keinua."
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo sanan tai kaksi.",
+     "example": "”Keinu.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo niin, että kaveri saa siitä kiinni.",
+     "example": "”Me tehtiin maja, ja se romahti.”"
+    },
+    "next": {
+     "notYet": "Leikkikää kolmestaan, ja sinä kerrot ensin.",
+     "nearly": "Pane keskelle kuva tai esine, josta on helppo puhua.",
+     "secure": "Lapsi kertoo saman asian lapselle, joka ei ollut mukana."
+    }
+   },
+   {
+    "id": "kysyy",
+    "name": "Kysyy lisää",
+    "kind": "content",
+    "label": "Kysyminen",
+    "notYet": {
+     "shows": "Lapsi kertoo omasta asiastaan, kun toinen lopettaa.",
+     "example": "”Mulla on kissa.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kysyy, kun annat kysymyksen alun.",
+     "example": "”Missä …?” ”Missä se on?”"
+    },
+    "secure": {
+     "shows": "Lapsi kysyy itse siitä, mitä kuuli.",
+     "example": "”Puriko se?”"
+    },
+    "next": {
+     "notYet": "Anna pehmolelun kysyä ensin.",
+     "nearly": "Harjoitelkaa kysymyksiä: tuokio 5, ”Kysy lisää: mikä kysymys sopii?”",
+     "secure": "Lapsi haastattelee keittäjää tai huoltajaa."
+    }
+   },
+   {
+    "id": "vuorot",
+    "name": "Antaa toisellekin vuoron",
+    "kind": "conventions",
+    "label": "Vuorot",
+    "notYet": {
+     "shows": "Molemmat puhuvat yhtä aikaa, tai toinen puhuu koko ajan.",
+     "example": "Kaverin asia jää kesken."
+    },
+    "nearly": {
+     "shows": "Vuoro vaihtuu, kun muistutat.",
+     "example": "Pallo kulkee kädestä käteen."
+    },
+    "secure": {
+     "shows": "Vuoro vaihtuu itsestään.",
+     "example": "”Entä sä?”"
+    },
+    "next": {
+     "notYet": "Käyttäkää palloa: puhuja pitää sitä.",
+     "nearly": "Sano ääneen, mitä kuulet: ”Omar ei ollut vielä valmis.”",
+     "secure": "Lapset ottavat kolmannen mukaan."
+    }
+   }
+  ]
+ },
+ "fik-kie-kertominen": {
+  "type": "K-737",
+  "level": 2,
+  "taskA": "eskari",
+  "taskB": "retki",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Kerro, mitä tapahtui. Kertova käsi auttaa.",
+  "childNote": "Tästä kerrot.",
+  "teacherNote": "Valitse tapahtuma, jossa sinäkin olit, niin osaat auttaa. Kotiasioista ei kysytä. Yksi lapsi kerrallaan. Piirros, valokuva tai mukana ollut tavara auttaa muistamaan.",
+  "ui": {
+   "observeLine": "Osa {part}: tapahtumasta kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapsi kertoo",
+   "tpObsPart": "Tapahtumasta kertominen"
+  },
+  "points": [
+   {
+    "id": "mita",
+    "name": "Kertoo, mitä tapahtui",
+    "kind": "content",
+    "label": "Mitä",
+    "notYet": {
+     "shows": "Lapsi sanoo yhden sanan tai näyttää.",
+     "example": "”Kaaduin.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo yhden tapahtuman.",
+     "example": "”Me löydettiin sammakko.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo useamman asian järjestyksessä.",
+     "example": "”Se hyppäsi, ja sitten se meni kiven alle.”"
+    },
+    "next": {
+     "notYet": "Muistelkaa yhdessä valokuvan äärellä.",
+     "nearly": "Kysy ”Mitä sitten?” ja odota. Leikkikää tuokio 2, ”Kertova käsi”.",
+     "secure": "Lapsi sanelee asian ryhmän päiväkirjaan."
+    }
+   },
+   {
+    "id": "kuka-missa",
+    "name": "Kertoo, kuka ja missä",
+    "kind": "content",
+    "label": "Kuka ja missä",
+    "notYet": {
+     "shows": "Sinun täytyy itse tietää, kenestä on kyse.",
+     "example": "”Se tuli.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, kun kysyt.",
+     "example": "”Kuka?” ”Leo.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo sen kysymättä.",
+     "example": "”Leo oli lammen rannalla.”"
+    },
+    "next": {
+     "notYet": "Leikkikää, ettet ollut mukana: ”Kuka se oli?”",
+     "nearly": "Osoita kertovan käden sormea ja odota.",
+     "secure": "Lapsi kertoo asian jollekulle, joka oli poissa."
+    }
+   },
+   {
+    "id": "tunne",
+    "name": "Kertoo, millaista se oli",
+    "kind": "conventions",
+    "label": "Millaista",
+    "notYet": {
+     "shows": "Lapsi kertoo, mitä tapahtui, ei sitä, millaista se oli.",
+     "example": "”Satoi.”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo yhden sanan, kun kysyt.",
+     "example": "”Kivaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo tarkemmin.",
+     "example": "”Se oli jännää, kun me ei nähty mitään.”"
+    },
+    "next": {
+     "notYet": "Kerro itse, millaista sinusta oli, ja anna lapsen olla samaa tai eri mieltä.",
+     "nearly": "Etsikää syitä koska-sanalla: tuokio 5, ”Olen iloinen, koska…”",
+     "secure": "Lapsi piirtää hetken ja sanelee sen alle lauseen."
+    }
+   }
+  ]
+ },
+ "fik-kie-aanteet": {
+  "type": "K-916",
+  "level": 2,
+  "taskA": "talo",
+  "taskB": "vene",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Arvaa, mitä robotti sanoo, ja ole itse robotti.",
+  "childNote": "Näillä sanoilla leikitte robottia.",
+  "teacherNote": "Kaksi tai kolme lasta kerrallaan. Sano äänteet, älä kirjainten nimiä: s, ei äs. K, p ja t sanotaan lyhyesti. Lopeta, kun on vielä hauskaa. Äänteiden erottelu on tässä iässä monelle uutta, ja se saa olla.",
+  "ui": {
+   "observeLine": "Osa {part}: robottipuhe. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun leikitte robottia",
+   "tpObsPart": "Robottipuhe"
+  },
+  "points": [
+   {
+    "id": "yhdistaa",
+    "name": "Kuulee sanan, kun sinä sanot sen äänteinä",
+    "kind": "content",
+    "label": "Yhdistäminen",
+    "notYet": {
+     "shows": "Lapsi toistaa äänteitä tai arvaa sanan huoneesta.",
+     "example": "”L … u … ikkuna!”"
+    },
+    "nearly": {
+     "shows": "Lapsi keksii sanan, kun sanot sen nopeammin.",
+     "example": "”Lumi!”"
+    },
+    "secure": {
+     "shows": "Lapsi keksii sanan heti.",
+     "example": "”Kivi!”"
+    },
+    "next": {
+     "notYet": "Leikkikää samaa tavuilla: tuokio 3, ”Robottipuhe: mikä sana se on?”",
+     "nearly": "Pane kaksi kuvaa esille ja sano toinen robottina.",
+     "secure": "Lapsi keksii, mitä robotti pyytää seuraavaksi."
+    }
+   },
+   {
+    "id": "erottelee",
+    "name": "Sanoo itse sanan paloina",
+    "kind": "content",
+    "label": "Erottelu",
+    "notYet": {
+     "shows": "Lapsi sanoo koko sanan robotin äänellä.",
+     "example": "”KALA.”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo sanan tavuina tai erottaa ensimmäisen äänteen.",
+     "example": "”Ka – la” tai ”k … ala”."
+    },
+    "secure": {
+     "shows": "Lapsi sanoo jokaisen äänteen.",
+     "example": "”K … a … l … a.”"
+    },
+    "next": {
+     "notYet": "Taputtakaa tavuja; siitä se alkaa.",
+     "nearly": "Siirtäkää palikka jokaisella äänteellä: tuokio 4, ”Palikka joka äänteelle”.",
+     "secure": "Lapsi sanoo paloina oman nimensä."
+    }
+   },
+   {
+    "id": "alku",
+    "name": "Kuulee, millä äänteellä sana alkaa",
+    "kind": "conventions",
+    "label": "Alkuäänne",
+    "notYet": {
+     "shows": "Lapsi sanoo koko sanan tai sen loppuosan.",
+     "example": "”Muki alkaa … muki.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kuulee alun, kun venytät sitä.",
+     "example": "”Mmmuki.” ”Mmm!”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo alkuäänteen itse.",
+     "example": "”Kala alkaa k.”"
+    },
+    "next": {
+     "notYet": "Leikkikää nimillä: ”Kenen nimi alkaa sss?”",
+     "nearly": "Vertailkaa kahta kuvaa: tuokio 1, ”Sama alkuäänne?”",
+     "secure": "Lapsi etsii huoneesta kolme tavaraa, jotka alkavat samalla äänteellä."
+    }
+   }
+  ]
+ },
+ "fik-kie-kirjaimet": {
+  "type": "K-917",
+  "level": 2,
+  "taskA": "kirja",
+  "taskB": "nimi",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Näytä, mistä luetaan, ja etsi jokin nimesi kirjain.",
+  "childNote": "Tätä katsotte yhdessä kirjasta ja nimikortista.",
+  "teacherNote": "Yksi lapsi kerrallaan, kuvakirja, jossa on isoa tekstiä, ja lapsen nimikortti. Kysymys koskee nimen kirjaimia, ei kaikkia. Lapsi, joka on tottunut kirjoihin, joita luetaan oikealta vasemmalle, saa näyttää senkin.",
+  "ui": {
+   "observeLine": "Osa {part}: lukusuunta ja nimen kirjaimet. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot, kun lapsi näyttää kirjasta",
+   "tpObsPart": "Kirja ja kirjaimet"
+  },
+  "points": [
+   {
+    "id": "suunta",
+    "name": "Näyttää, mistä luetaan",
+    "kind": "content",
+    "label": "Suunta",
+    "notYet": {
+     "shows": "Lapsi osoittaa kuvaa.",
+     "example": "”Tästä, koska tässä on kissa.”"
+    },
+    "nearly": {
+     "shows": "Lapsi osoittaa tekstiä, mutta ei alkua.",
+     "example": "Sormi menee keskelle sivua."
+    },
+    "secure": {
+     "shows": "Lapsi näyttää alun ja suunnan.",
+     "example": "Sormi kulkee rivin loppuun ja palaa seuraavan alkuun."
+    },
+    "next": {
+     "notYet": "Kuljeta sormea rivin alla joka kerta, kun luet.",
+     "nearly": "Hyppikää rivejä lattialla: tuokio 2, ”Mistä lukeminen alkaa?”",
+     "secure": "Lapsi kuljettaa sormea, kun sinä luet."
+    }
+   },
+   {
+    "id": "kirjain",
+    "name": "Löytää nimensä kirjaimen",
+    "kind": "content",
+    "label": "Kirjain",
+    "notYet": {
+     "shows": "Lapsi näyttää kirjaimen nimikortista.",
+     "example": "”Tuo on mun.”"
+    },
+    "nearly": {
+     "shows": "Lapsi löytää kirjaimen, kun näytät rivin.",
+     "example": "Hän vertaa sitä korttiin."
+    },
+    "secure": {
+     "shows": "Lapsi löytää kirjaimen sivulta itse.",
+     "example": "”Tuolla! Ja tuolla!”"
+    },
+    "next": {
+     "notYet": "Rakentakaa nimi irtokirjaimista.",
+     "nearly": "Lähtekää etsimään: tuokio 3, ”Kirjainjahti”.",
+     "secure": "Lapsi etsii kaverin nimen kirjaimia."
+    }
+   },
+   {
+    "id": "aanne",
+    "name": "Kertoo kirjaimesta jotakin",
+    "kind": "conventions",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi sanoo, kenen kirjain se on.",
+     "example": "”Isän kirjain.”"
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo kirjaimen nimen tai muodon.",
+     "example": "”Äs” tai ”käärme”."
+    },
+    "secure": {
+     "shows": "Lapsi sanoo, miltä kirjain kuulostaa.",
+     "example": "”Se sanoo sss, niin kuin Sofia.”"
+    },
+    "next": {
+     "notYet": "Sano äänne itse, kun kirjain löytyy.",
+     "nearly": "Kysy: ”Mitä tämä sanoo sinun nimessäsi?”",
+     "secure": "Lapsi keksii sanan, joka alkaa samalla äänteellä."
+    }
+   }
+  ]
+ },
+ "fik-kie-leikkikirjoitus": {
+  "type": "K-879",
+  "level": 2,
+  "taskA": "retki",
+  "taskB": "lappu",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Kirjoita omalla tavallasi. Lue se sitten aikuiselle.",
+  "childNote": "Tähän kirjoitat niin kuin haluat.",
+  "teacherNote": "Tee tämä silloin, kun listaa tai lappua oikeasti tarvitaan. Kaksi tai kolme lasta kerrallaan. Sano: ”Kirjoita niin kuin sinä kirjoitat.” Älä korjaa äläkä kirjoita mallia, ellei lapsi pyydä. Piirros ja koukerot ovat tässä kirjoittamista.",
+  "ui": {
+   "observeLine": "Osa {part}: lista tai lappu. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot, kun lapsi kirjoittaa",
+   "tpObsPart": "Leikkikirjoitus"
+  },
+  "points": [
+   {
+    "id": "tarkoitus",
+    "name": "Tietää, mitä varten kirjoitetaan",
+    "kind": "content",
+    "label": "Tarkoitus",
+    "notYet": {
+     "shows": "Lapsi piirtää jotakin muuta.",
+     "example": "Paperille tulee sateenkaari."
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä paperissa pitäisi olla.",
+     "example": "”Eväät.”"
+    },
+    "secure": {
+     "shows": "Lapsi käyttää paperia siihen, mihin se tehtiin.",
+     "example": "Hän tarkistaa listasta repun."
+    },
+    "next": {
+     "notYet": "Näytä omat listasi ja kerro, mihin tarvitset niitä.",
+     "nearly": "Kirjoittakaa jotakin, mitä käytetään heti: tuokio 1, ”Kirjoitan omalla tavallani: lappu ja lista”.",
+     "secure": "Lapsi vie lapun itse perille."
+    }
+   },
+   {
+    "id": "merkit",
+    "name": "Tekee paperille merkkejä",
+    "kind": "content",
+    "label": "Merkit",
+    "notYet": {
+     "shows": "Lapsi piirtää kuvia.",
+     "example": "Listassa on banaani."
+    },
+    "nearly": {
+     "shows": "Paperilla on koukeroita tai muutama kirjain, usein omasta nimestä.",
+     "example": "O M A ja aaltoviiva."
+    },
+    "secure": {
+     "shows": "Joka asialla on oma merkkinsä, ja jokin sopii sanan äänteeseen.",
+     "example": "M niin kuin mehu."
+    },
+    "next": {
+     "notYet": "Piirros riittää listaan. Pane kuoret ja lehtiöt leikkinurkkaan.",
+     "nearly": "Kuunnelkaa yhdessä sanan alkua: tuokio 2, ”Nimilappuja: kirjoita alkuäänne”.",
+     "secure": "Kirjoittakaa samaan listaan vuorotellen."
+    }
+   },
+   {
+    "id": "lukee",
+    "name": "Lukee tekstinsä sinulle",
+    "kind": "conventions",
+    "label": "Lukeminen",
+    "notYet": {
+     "shows": "Lapsi sanoo, että sinä voit lukea sen.",
+     "example": "”Lue sä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä siinä suunnilleen on.",
+     "example": "”Siinä on niitä eväitä.”"
+    },
+    "secure": {
+     "shows": "Lapsi osoittaa ja kertoo jokaisen asian.",
+     "example": "”Tässä on mehu, ja tässä leipä.”"
+    },
+    "next": {
+     "notYet": "Kysy: ”Mitä tähän ensimmäiseksi tuli?”",
+     "nearly": "Lukekaa lista yhdessä, kun reppua pakataan.",
+     "secure": "Lapsi lukee listan toisille ennen retkeä."
+    }
+   }
+  ]
+ },
+ "fik-kie-tieto": {
+  "type": "K-946",
+  "level": 2,
+  "taskA": "elain",
+  "taskB": "kone",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Etsi tietokirjasta jotakin. Kerro, mitä tiedät.",
+  "childNote": "Tästä kerrot tietokirjan avulla.",
+  "teacherNote": "Pane esille neljä tai viisi tietokirjaa, joissa on selviä kuvia. Yksi tai kaksi lasta kerrallaan. Se, minkä lapsi tietää jo ennestään, on yhtä arvokasta kuin se, mitä kirjassa lukee.",
+  "ui": {
+   "observeLine": "Osa {part}: tietokirjasta kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapsi käyttää tietokirjaa",
+   "tpObsPart": "Tietokirjasta kertominen"
+  },
+  "points": [
+   {
+    "id": "tieto",
+    "name": "Kertoo siitä jotakin totta",
+    "kind": "content",
+    "label": "Tieto",
+    "notYet": {
+     "shows": "Lapsi sanoo, mikä se on.",
+     "example": "”Kotilo.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo yhden asian.",
+     "example": "”Se on hidas.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo monta asiaa.",
+     "example": "”Sillä on kuori, ja silmät on noiden sarvien päässä.”"
+    },
+    "next": {
+     "notYet": "Tutkikaa ensin jotakin oikeaa ja katsokaa sitten kirjasta.",
+     "nearly": "Lukekaa lyhyt teksti yhdessä: tuokio 1, ”Mitä opimme tietokirjasta?”",
+     "secure": "Lapsi kertoo asian koko ryhmälle."
+    }
+   },
+   {
+    "id": "kuva",
+    "name": "Käyttää kuvaa",
+    "kind": "content",
+    "label": "Kuva",
+    "notYet": {
+     "shows": "Lapsi vilkaisee kuvaa ja kääntää sivua.",
+     "example": "Sivut vilisevät."
+    },
+    "nearly": {
+     "shows": "Lapsi osoittaa koko kuvaa.",
+     "example": "”Tuo.”"
+    },
+    "secure": {
+     "shows": "Lapsi näyttää kohdan, josta kertoo.",
+     "example": "”Tässä on sen kuori.”"
+    },
+    "next": {
+     "notYet": "Katsokaa yhtä kuvaa pitkään.",
+     "nearly": "Seuratkaa kuvan viivoja: tuokio 2, ”Kuva, joka selittää”.",
+     "secure": "Lapsi piirtää oman selittävän kuvan."
+    }
+   },
+   {
+    "id": "ihmettelee",
+    "name": "Ihmettelee",
+    "kind": "conventions",
+    "label": "Ihmettely",
+    "notYet": {
+     "shows": "Lapsi sanoo, mitä näkee.",
+     "example": "”Muurahaisia!”"
+    },
+    "nearly": {
+     "shows": "Lapsi kysyy, kun sinä ihmettelet ensin.",
+     "example": "”Mitähän se syö?” ”Niin, mitä?”"
+    },
+    "secure": {
+     "shows": "Lapsi kysyy itse.",
+     "example": "”Mihin se menee talvella?”"
+    },
+    "next": {
+     "notYet": "Ihmettele ääneen äläkä kerro vastausta.",
+     "nearly": "Kirjoita kysymys ylös, ja etsikää vastausta yhdessä.",
+     "secure": "Lapsi lähtee mukaan kirjastoon etsimään kirjaa aiheesta."
+    }
+   }
+  ]
+ },
+ "fik-kie-ilmaisu": {
+  "type": "K-083",
+  "level": 2,
+  "taskA": "ennen",
+  "taskB": "jalkeen",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Katso kuvaa rauhassa. Kerro, mitä näet ja mitä ajattelet.",
+  "childNote": "Tästä kuvasta juttelette.",
+  "teacherNote": "Valitse iso kuva kirjasta, kalenterista tai museon sivuilta: kuva, jossa tapahtuu jotakin. Versioon A ja versioon B tarvitaan eri kuva. Kaksi tai kolme lasta kerrallaan. Kuvan merkitykseen ei ole oikeaa vastausta.",
+  "ui": {
+   "observeLine": "Osa {part}: juttelu kuvasta. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun katsotte kuvaa",
+   "tpObsPart": "Juttelu kuvasta"
+  },
+  "points": [
+   {
+    "id": "nakee",
+    "name": "Huomaa asioita",
+    "kind": "content",
+    "label": "Huomaaminen",
+    "notYet": {
+     "shows": "Lapsi katsoo ja sanoo vähän.",
+     "example": "”Lunta.”"
+    },
+    "nearly": {
+     "shows": "Lapsi nimeää monta asiaa.",
+     "example": "”Talo, hevonen, reki.”"
+    },
+    "secure": {
+     "shows": "Lapsi huomaa pieniä asioita ja kertoo niistä.",
+     "example": "”Hevosen hengitys näkyy.”"
+    },
+    "next": {
+     "notYet": "Katsokaa paperiputken läpi pientä kohtaa kerrallaan.",
+     "nearly": "Kääntäkää kuva pois ja muistelkaa: tuokio 1, ”Mitä kuva kertoo?”",
+     "secure": "Lapsi keksii kuvasta kysymyksiä."
+    }
+   },
+   {
+    "id": "ajattelee",
+    "name": "Miettii, mitä kuvassa tapahtuu",
+    "kind": "content",
+    "label": "Miettiminen",
+    "notYet": {
+     "shows": "Lapsi sanoo, mitä kuvassa on.",
+     "example": "”Mies.”"
+    },
+    "nearly": {
+     "shows": "Lapsi ehdottaa jotakin, kun kysyt.",
+     "example": "”Sillä on kylmä.”"
+    },
+    "secure": {
+     "shows": "Lapsi miettii, mitä tapahtui ennen tai mitä tapahtuu kohta, ja sanoo syyn.",
+     "example": "”Se on tullut kaukaa, kun reessä on lunta.”"
+    },
+    "next": {
+     "notYet": "Asettukaa samaan asentoon kuin kuvan ihmiset. Miltä se tuntuu?",
+     "nearly": "Kysy: ”Mikä kuvassa sai sinut ajattelemaan niin?”",
+     "secure": "Keksikää kuvalle äänet: tuokio 2, ”Äänisatu: tarina ja äänet”."
+    }
+   },
+   {
+    "id": "yhdessa",
+    "name": "Ottaa toisen ajatuksen mukaan",
+    "kind": "conventions",
+    "label": "Yhdessä",
+    "notYet": {
+     "shows": "Lapsi sanoo oman ajatuksensa.",
+     "example": "”Se pelkää.”"
+    },
+    "nearly": {
+     "shows": "Lapsi vastaa, kun toistat kaverin ajatuksen.",
+     "example": "”Joo, mäkin näen sen.”"
+    },
+    "secure": {
+     "shows": "Lapsi jatkaa siitä, mitä toinen sanoi.",
+     "example": "”Joo, ja ehkä se hevonen on sen oma!”"
+    },
+    "next": {
+     "notYet": "Jutelkaa kuvasta ensin kahdestaan.",
+     "nearly": "Sano: ”Venla ajatteli, että … Mitä sinä ajattelet?”",
+     "secure": "Lapset keksivät kuvalle yhteisen tarinan."
+    }
+   }
+  ]
+ },
+ "fik-kie-lukemaan": {
+  "type": "K-330",
+  "level": 2,
+  "taskA": "muki",
+  "taskB": "kala",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Tee sana kirjaimista tai napeista. Valitse sitten oma sana.",
+  "childNote": "Tämän sanan rakennat.",
+  "teacherNote": "Vain lapsille, jotka ovat olleet mukana tässä vapaaehtoisessa jaksossa. Kaksi lasta kerrallaan. Irtokirjaimia on esillä kymmenkunta, ja isoja nappeja saa käyttää kirjainten sijasta. Lukemista ei esiopetuksessa vaadita keneltäkään.",
+  "ui": {
+   "observeLine": "Osa {part}: sanan rakentaminen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä katsot, kun lapsi rakentaa sanaa",
+   "tpObsPart": "Sanan rakentaminen"
+  },
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Panee äänteet järjestykseen",
+    "kind": "content",
+    "label": "Järjestys",
+    "notYet": {
+     "shows": "Lapsi löytää sanan ensimmäisen äänteen.",
+     "example": "M, ja sitten mitä vain."
+    },
+    "nearly": {
+     "shows": "Paikallaan on osa äänteistä.",
+     "example": "M K I."
+    },
+    "secure": {
+     "shows": "Kaikki äänteet ovat järjestyksessä.",
+     "example": "M U K I."
+    },
+    "next": {
+     "notYet": "Leikkikää samaa tavuilla ja palikoilla.",
+     "nearly": "Sanokaa sana hitaasti ja osoittakaa ruutuja: tuokio 2, ”Äänteet laatikoihin”.",
+     "secure": "Lapsi vaihtaa yhden kirjaimen: mikä sana nyt tuli?"
+    }
+   },
+   {
+    "id": "lukee",
+    "name": "Tarkistaa, mitä rakensi",
+    "kind": "content",
+    "label": "Tarkistaminen",
+    "notYet": {
+     "shows": "Lapsi kysyy sinulta, mitä siinä lukee.",
+     "example": "”Onks tää oikein?”"
+    },
+    "nearly": {
+     "shows": "Lapsi tarkistaa, kun kuljetat sormea.",
+     "example": "”Mmm … uuu … ai, tää on muki.”"
+    },
+    "secure": {
+     "shows": "Lapsi lukee sanan itse ja korjaa sen.",
+     "example": "”Tästä puuttuu u!”"
+    },
+    "next": {
+     "notYet": "Lue sana ääneen juuri niin kuin se on, ja naurakaa sille yhdessä.",
+     "nearly": "Anna lapsen kuljettaa sormea, ja sinä sanot äänteet.",
+     "secure": "Lapsi lukee sanansa kaverille."
+    }
+   },
+   {
+    "id": "oma",
+    "name": "Valitsee oman sanan",
+    "kind": "conventions",
+    "label": "Oma sana",
+    "notYet": {
+     "shows": "Lapsi haluaa saman sanan uudelleen.",
+     "example": "”Taas muki.”"
+    },
+    "nearly": {
+     "shows": "Lapsi valitsee, kun ehdotat kahta.",
+     "example": "”Kissa vai ovi?” ”Ovi.”"
+    },
+    "secure": {
+     "shows": "Lapsi keksii sanan, jota hän tarvitsee.",
+     "example": "”Mä teen ISI.”"
+    },
+    "next": {
+     "notYet": "Käyttäkää sanoja, joista on kuva seinällä.",
+     "nearly": "Kysy, mitä sanaa hän tarvitsee leikissä.",
+     "secure": "Lapsi tekee sanasta lapun ja vie sen paikalleen."
+    }
+   }
+  ]
+ },
+ "fik-kie-eskarikirja": {
+  "type": "K-630",
+  "level": 2,
+  "taskA": "kirja",
+  "taskB": "taito",
+  "lines": 0,
+  "grade": "K",
+  "observe": true,
+  "instruction": "Valitse sivu ja kerro siitä.",
+  "childNote": "Tästä sivusta kerrot.",
+  "teacherNote": "Yksi lapsi kerrallaan, hänen oma kirjansa ja rauhallinen hetki. Tämä on yhteinen muistelu, ei loppuarviointi. Kysy lapselta, saako siitä kertoa kotona. Kouluun tietoja annetaan vain niin kuin huoltajien kanssa on sovittu.",
+  "ui": {
+   "observeLine": "Osa {part}: oman kirjan sivusta kertominen. Aikuinen katsoo ja kuuntelee ja merkitsee omille sivuilleen ({n} kohtaa).",
+   "obsScoreTitle": "Näitä kuuntelet, kun lapsi esittelee sivuaan",
+   "tpObsPart": "Eskarikirjan esittely"
+  },
+  "points": [
+   {
+    "id": "valitsee",
+    "name": "Valitsee sivun",
+    "kind": "conventions",
+    "label": "Valinta",
+    "notYet": {
+     "shows": "Lapsi näyttää sen sivun, joka aukeaa.",
+     "example": "”Tää.”"
+    },
+    "nearly": {
+     "shows": "Lapsi valitsee, kun näytät kaksi.",
+     "example": "”Tuo, jossa on nalle.”"
+    },
+    "secure": {
+     "shows": "Lapsi tietää, minkä sivun haluaa.",
+     "example": "”Mä etsin sen, jossa mä hyppään.”"
+    },
+    "next": {
+     "notYet": "Selatkaa kirjaa yhdessä kiireettä.",
+     "nearly": "Kysy: ”Kumman näyttäisit nallelle?”",
+     "secure": "Lapsi tekee sivulle kirjanmerkin."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo sivusta",
+    "kind": "content",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi osoittaa ja sanoo sanan.",
+     "example": "”Maja.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä sivulla on.",
+     "example": "”Tässä mä rakennan majaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo myös, mitä silloin tapahtui.",
+     "example": "”Se kaatui kaksi kertaa, ja sitten me saatiin se pysymään.”"
+    },
+    "next": {
+     "notYet": "Kerro, mitä sinä muistat siitä päivästä.",
+     "nearly": "Kysy ”Mitä sitten?” ja odota. Leikkikää tuokio 4, ”Esittelemme eskarikirjamme”.",
+     "secure": "Lapsi esittelee sivun vieraalle."
+    }
+   },
+   {
+    "id": "oppinut",
+    "name": "Huomaa, mitä on oppinut",
+    "kind": "content",
+    "label": "Oppiminen",
+    "notYet": {
+     "shows": "Lapsi kertoo, mistä hän pitää.",
+     "example": "”Mä tykkään leikkiä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi huomaa sen, kun vertaatte syksyn sivuun.",
+     "example": "”Ai, tää mun nimi oli tämmönen!”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo sen itse.",
+     "example": "”Mä osaan nyt solmia ite.”"
+    },
+    "next": {
+     "notYet": "Katsokaa syksyn piirroksia rinnakkain: tuokio 1, ”Minä osaan!”",
+     "nearly": "Kerro, mitä sinä olet huomannut hänen oppineen.",
+     "secure": "Lapsi sanelee, mitä hän haluaa oppia seuraavaksi."
+    }
+   }
+  ]
+ },
+ "fik-ymp-syksy": {
+  "type": "K-962",
+  "level": 2,
+  "taskA": "runko",
+  "taskB": "lehti",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Tutki puutamme. Aikuinen kuuntelee.",
+  "childNote": "Tähän tarvitset silmiä, käsiä ja nenää.",
+  "teacherNote": "Lähde puun luo yhden tai kahden lapsen kanssa. Ota mukaan suurennuslasi. Puusta ei revitä oksia eikä maisteta mitään. Anna aikaa: lapsi, joka vain katsoo pitkään, on jo alkanut.",
+  "ui": {
+   "observeLine": "Osa {part}: oman puun tutkiminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: oman puun tutkiminen",
+   "tpObsPart": "Oman puun tutkiminen"
+  },
+  "points": [
+   {
+    "id": "aistit",
+    "name": "Tutkii usealla aistilla",
+    "kind": "content",
+    "label": "Aistit",
+    "notYet": {
+     "shows": "Lapsi tutkii, kun teette sen yhdessä.",
+     "example": "Silitätte runkoa vuorotellen."
+    },
+    "nearly": {
+     "shows": "Lapsi käyttää yhtä aistia, useimmiten silmiä.",
+     "example": "Hän kääntelee lehteä ja katsoo sen alapuolta."
+    },
+    "secure": {
+     "shows": "Lapsi keksii itse useita tapoja tutkia.",
+     "example": "Hän raaputtaa kaarnaa, haistaa sormiaan ja painaa korvan runkoon."
+    },
+    "next": {
+     "notYet": "Ottakaa yksi aisti kerrallaan: tänään vain kosketaan, huomenna haistetaan.",
+     "nearly": "Kysy tuokiossa 4, ”Metsäretki: katson, kuuntelen ja etsin”: ”Miltä lehdet kuulostavat, kun kävelet?”",
+     "secure": "Käykää saman puun luona koko vuoden ajan, tuokio 3, ”Oma puumme koko vuoden”."
+    }
+   },
+   {
+    "id": "sanat",
+    "name": "Kertoo, mitä huomaa",
+    "kind": "conventions",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Lapsi osoittaa tai toistaa sinun sanasi.",
+     "example": "”Kato, tuolla!”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo värin tai koon.",
+     "example": "”Se on keltainen.”"
+    },
+    "secure": {
+     "shows": "Lapsi löytää sanoja, jotka sopivat juuri tähän puuhun.",
+     "example": "”Tää on karhea, ja tossa raossa on ötökkä.”"
+    },
+    "next": {
+     "notYet": "Pane vierekkäin sammalta ja kaarnaa. Sanokaa yhdessä: pehmeä, karhea.",
+     "nearly": "Leikkikää tunnustelupussia syksyn löydöillä.",
+     "secure": "Lapsi kuvailee löydön tuokiosta 5, ja toiset arvaavat, mikä se on."
+    }
+   }
+  ]
+ },
+ "fik-ymp-ruoka": {
+  "type": "K-969",
+  "level": 2,
+  "taskA": "kaksi",
+  "taskB": "nelja",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kata pöytä. Aikuinen katsoo.",
+  "childNote": "Hae itse kaikki, mitä tarvitset.",
+  "teacherNote": "Istu pöydän ääreen yhden lapsen kanssa. Lautaset, mukit ja lusikat ovat lapsen ulottuvilla. Kodeissa katetaan eri tavoin, joten katso vain, saako jokainen vieras sen, mitä hän tarvitsee.",
+  "ui": {
+   "observeLine": "Osa {part}: pöydän kattaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: pöydän kattaminen",
+   "tpObsPart": "Pöydän kattaminen"
+  },
+  "points": [
+   {
+    "id": "jokaiselle",
+    "name": "Antaa jokaiselle yhden",
+    "kind": "content",
+    "label": "Määrä",
+    "notYet": {
+     "shows": "Lapsi kattaa, kun autat joka kohdassa.",
+     "example": "”Nallelle lautanen.” Lapsi panee sen paikalleen."
+    },
+    "nearly": {
+     "shows": "Lapsi kattaa itse ja huomaa puuttuvan, kun kysyt.",
+     "example": "”Onko kaikilla muki?” – ”Ai, tolta puuttuu!”"
+    },
+    "secure": {
+     "shows": "Lapsi katsoo itse, että jokaisella on kaikkea yksi.",
+     "example": "”Yks sulle, yks mulle. Hyvä.”"
+    },
+    "next": {
+     "notYet": "Jakakaa leikissä nukeille yksi omena kullekin.",
+     "nearly": "Lapsi kattaa ryhmän pöydän, kuten tuokiossa 5, ”Katan pöydän ja syömme yhdessä”.",
+     "secure": "Lapsi miettii etukäteen, montako lusikkaa koko pöytä tarvitsee."
+    }
+   },
+   {
+    "id": "kertoo",
+    "name": "Kertoo, mitä tekee",
+    "kind": "conventions",
+    "label": "Kertominen",
+    "notYet": {
+     "shows": "Lapsi kattaa hiljaa, ja sinä sanot sanat.",
+     "example": "”Nyt panit mukin lautasen viereen.”"
+    },
+    "nearly": {
+     "shows": "Lapsi vastaa, kun kysyt.",
+     "example": "”Mikä tämä on?” – ”Haarukka.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo samalla, kun kattaa.",
+     "example": "”Muki tänne ylös, ettei se kaadu.”"
+    },
+    "next": {
+     "notYet": "Nimetkää astioita, kun katatte lounaalle.",
+     "nearly": "Aloita lause: ”Lautasen viereen panen …”",
+     "secure": "Lapsi neuvoo nallea, miten teillä katetaan."
+    }
+   }
+  ]
+ },
+ "fik-ymp-keho": {
+  "type": "K-380",
+  "level": 2,
+  "taskA": "itse",
+  "taskB": "nukke",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Pese kädet. Aikuinen katsoo.",
+  "childNote": "Tee kaikki samassa järjestyksessä kuin aina.",
+  "teacherNote": "Katso pesua silloin, kun kädet pestään muutenkin: ennen lounasta tai ulkoilun jälkeen. Yksi lapsi kerrallaan. Laulakaa vaikka pesulaulu, mutta älä sano, mitä seuraavaksi tehdään. Iho-oireiden takia joku käyttää toista saippuaa: sekin kelpaa.",
+  "ui": {
+   "observeLine": "Osa {part}: käsien pesu. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: käsien pesu",
+   "tpObsPart": "Käsien pesu"
+  },
+  "points": [
+   {
+    "id": "jarjestys",
+    "name": "Muistaa vaiheet järjestyksessä",
+    "kind": "content",
+    "label": "Vaiheet",
+    "notYet": {
+     "shows": "Lapsi pesee, kun sanot jokaisen vaiheen.",
+     "example": "Hän katsoo sinua ja odottaa: ”Entä nyt?”"
+    },
+    "nearly": {
+     "shows": "Useimmat vaiheet sujuvat, mutta yksi jää pois.",
+     "example": "Kädet menevät pyyhkeeseen, vaikka niissä on vielä vaahtoa."
+    },
+    "secure": {
+     "shows": "Vesi, saippua, hankaus, huuhtelu ja kuivaus tulevat ilman muistuttamista.",
+     "example": "”Sit vielä kuivataan.”"
+    },
+    "next": {
+     "notYet": "Katsokaa kuvasarjaa altaan yllä ja sanokaa vaiheet ääneen.",
+     "nearly": "Peitä yksi kuva. Lapsi kertoo, mikä puuttuu.",
+     "secure": "Lapsi opettaa pesun nuoremmalle, kuten tuokiossa 5, ”Pesen kädet kunnolla”."
+    }
+   },
+   {
+    "id": "kaikkialta",
+    "name": "Pesee kädet joka puolelta",
+    "kind": "conventions",
+    "label": "Hankaus",
+    "notYet": {
+     "shows": "Kämmenet kastuvat, ja se riittää lapsesta.",
+     "example": "Pesu kestää pari sekuntia."
+    },
+    "nearly": {
+     "shows": "Lapsi hankaa kämmeniä kunnolla, mutta sormien välit jäävät.",
+     "example": "Peukalo pysyy kuivana."
+    },
+    "secure": {
+     "shows": "Lapsi hankaa myös kädenselät, sormien välit ja peukalot.",
+     "example": "”Peukaloki pitää pestä!”"
+    },
+    "next": {
+     "notYet": "Levittäkää käsiin vähän vesiväriä: lapsi näkee, mihin pesu ei yltänyt.",
+     "nearly": "Laulakaa laulu hankauksen ajan loppuun asti.",
+     "secure": "Lapsi keksii ryhmälle oman pesulaulun."
+    }
+   }
+  ]
+ },
+ "fik-ymp-valo": {
+  "type": "K-967",
+  "level": 2,
+  "taskA": "nalle",
+  "taskB": "palikka",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leiki varjon kanssa. Aikuinen katsoo.",
+  "childNote": "Saat siirtää lamppua niin kuin haluat.",
+  "teacherNote": "Valitse hämärä nurkka vaalean seinän vierestä. Ovi jää raolleen. Yksi tai kaksi lasta kerrallaan. Sovitaan, että valo ei osu kenenkään silmiin. Kysy ensin: ”Mitä luulet, että käy, jos …?” Luulla saa mitä vain.",
+  "ui": {
+   "observeLine": "Osa {part}: leikki valolla ja varjolla. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: leikki valolla ja varjolla",
+   "tpObsPart": "Leikki valolla ja varjolla"
+  },
+  "points": [
+   {
+    "id": "varjo",
+    "name": "Muuttaa varjoa tahallaan",
+    "kind": "content",
+    "label": "Varjo",
+    "notYet": {
+     "shows": "Lapsi liikuttaa lamppua sinun kanssasi.",
+     "example": "Katsotte yhdessä, mitä seinällä tapahtuu."
+    },
+    "nearly": {
+     "shows": "Lapsi saa varjon muuttumaan kokeilemalla.",
+     "example": "Hän kävelee edestakaisin, kunnes varjo onkin iso."
+    },
+    "secure": {
+     "shows": "Lapsi tietää etukäteen, mihin lamppu kuuluu.",
+     "example": "”Mä meen lähelle, niin siitä tulee jätti.”"
+    },
+    "next": {
+     "notYet": "Pidä nallea paikallaan, ja lapsi siirtää lamppua.",
+     "nearly": "Palatkaa tuokioon 3, ”Varjoteatteri taskulampulla”: iso karhu, pieni karhu.",
+     "secure": "Etsikää varjoja ulkoa aamulla ja iltapäivällä."
+    }
+   },
+   {
+    "id": "miksi",
+    "name": "Kertoo, mistä varjo tulee",
+    "kind": "conventions",
+    "label": "Selitys",
+    "notYet": {
+     "shows": "Lapsi iloitsee varjosta ja osoittaa sitä.",
+     "example": "”Musta nalle!”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä näkee.",
+     "example": "”Se liikkuu, kun mä liikutan.”"
+    },
+    "secure": {
+     "shows": "Lapsi yhdistää valon, esineen ja varjon.",
+     "example": "”Valo ei pääse nallen läpi.”"
+    },
+    "next": {
+     "notYet": "Sammuta lamppu. Kysy: ”Minne varjo meni?”",
+     "nearly": "Kokeilkaa lasia ja pahvia, kuten tuokiossa 5, ”Näkyykö läpi?”.",
+     "secure": "Lapsi miettii, mistä huovasta tai paperista tulee paras varjo."
+    }
+   }
+  ]
+ },
+ "fik-ymp-talvi": {
+  "type": "K-747",
+  "level": 2,
+  "taskA": "lumi",
+  "taskB": "jaa",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Tutki lunta tai jäätä. Aikuinen kuuntelee.",
+  "childNote": "Arvaa ensin ja katso sitten.",
+  "teacherNote": "Hae lunta kahteen samanlaiseen kuppiin tai ota kaksi samankokoista jääpalaa. Jos lunta ei ole, molemmat versiot tehdään jäällä. Käykää katsomassa kuppeja muutaman minuutin välein. Väärä arvaus on tutkimuksessa yhtä arvokas kuin oikea.",
+  "ui": {
+   "observeLine": "Osa {part}: lumen ja jään sulattaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: lumen ja jään sulattaminen",
+   "tpObsPart": "Lumen ja jään sulattaminen"
+  },
+  "points": [
+   {
+    "id": "arvaus",
+    "name": "Arvaa ensin ja vertaa sitten",
+    "kind": "content",
+    "label": "Arvaus",
+    "notYet": {
+     "shows": "Lapsi katsoo sulamista sinun kanssasi.",
+     "example": "”Tuolla on vettä!”"
+    },
+    "nearly": {
+     "shows": "Lapsi arvaa, kun kysyt.",
+     "example": "”Tää sulaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi arvaa, katsoo ja vertaa niitä.",
+     "example": "”Mä luulin, että tää voittaa, mutta ikkunalla se suli ensin.”"
+    },
+    "next": {
+     "notYet": "Arvaa itse ääneen ja näytä, että väärässä saa olla.",
+     "nearly": "Pankaa kiven alle lappu, johon lapsi piirtää arvauksensa.",
+     "secure": "Kokeilkaa uutta paikkaa, kuten tuokiossa 5, ”Missä lumi sulaa nopeimmin?”."
+    }
+   },
+   {
+    "id": "syy",
+    "name": "Miettii, miksi se sulaa",
+    "kind": "conventions",
+    "label": "Syy",
+    "notYet": {
+     "shows": "Lapsi kertoo, että se on kylmä tai märkä.",
+     "example": "”Hyi, kylmää!”"
+    },
+    "nearly": {
+     "shows": "Lapsi huomaa, missä sulaa nopeasti.",
+     "example": "”Kädessä se sulaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi sanoo, että lämpö sulattaa.",
+     "example": "”Mun käsi on lämmin, siks se sulaa.”"
+    },
+    "next": {
+     "notYet": "Pidelkää jäätä ja kiveä. Kumpi muuttuu?",
+     "nearly": "Kysy: ”Missä meidän talossa on lämpimin paikka?”",
+     "secure": "Lapsi keksii, miten jääpala pysyisi mahdollisimman pitkään."
+    }
+   }
+  ]
+ },
+ "fik-ymp-tutkijat": {
+  "type": "K-749",
+  "level": 2,
+  "taskA": "silta",
+  "taskB": "talo",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Rakenna jotakin, mikä toimii. Aikuinen katsoo.",
+  "childNote": "Se saa kaatua. Sitten kokeillaan uudelleen.",
+  "teacherNote": "Lapsi rakentaa lattialla, ja kuorma-auto tai nalle odottaa vieressä. Et rakenna mukana, mutta voit ojentaa palikan. Kun jokin kaatuu, odota hetki: usein lapsella on jo uusi ajatus.",
+  "ui": {
+   "observeLine": "Osa {part}: rakentaminen ja kokeilu. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: rakentaminen ja kokeilu",
+   "tpObsPart": "Rakentaminen ja kokeilu"
+  },
+  "points": [
+   {
+    "id": "toimii",
+    "name": "Rakentaa niin, että se toimii",
+    "kind": "content",
+    "label": "Rakennus",
+    "notYet": {
+     "shows": "Lapsi rakentaa sinun kanssasi.",
+     "example": "Sinä pidät kiinni, ja hän panee palikan päälle."
+    },
+    "nearly": {
+     "shows": "Rakennus pysyy pystyssä, mutta auto tai nalle ei vielä mahdu.",
+     "example": "Silta on valmis, mutta kuorma-auto jää jumiin."
+    },
+    "secure": {
+     "shows": "Lapsi kokeilee itse, ja se toimii.",
+     "example": "Auto ajaa alta. ”Mahtuu!”"
+    },
+    "next": {
+     "notYet": "Rakentakaa vierekkäin samanlaiset sillat, kuten tuokiossa 8, ”Torni ja silta”.",
+     "nearly": "Lapsi pitää auton aukon vieressä ja katsoo, mikä on liian matala.",
+     "secure": "Pyydä rakentamaan samoista palikoista korkeampi."
+    }
+   },
+   {
+    "id": "muuttaa",
+    "name": "Muuttaa jotakin, kun se ei toimi",
+    "kind": "conventions",
+    "label": "Yrittäminen",
+    "notYet": {
+     "shows": "Lapsi haluaa lopettaa, kun rakennus kaatuu, ja jatkaa sinun kanssasi.",
+     "example": "”En jaksa.” Sitten: ”No okei, yhdessä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi rakentaa saman uudelleen.",
+     "example": "Sama torni, ja se kaatuu samaan suuntaan."
+    },
+    "secure": {
+     "shows": "Lapsi muuttaa yhtä asiaa ja kokeilee.",
+     "example": "”Pannaan isoin alas.”"
+    },
+    "next": {
+     "notYet": "Kerro, mitä sinä teet, kun jokin ei onnistu.",
+     "nearly": "Kysy: ”Mistä kohdasta se lähti kaatumaan?”",
+     "secure": "Lapsi piirtää tai valokuvaa sen, minkä haluaa rakentaa toiste."
+    }
+   }
+  ]
+ },
+ "fik-ymp-tekniikka": {
+  "type": "K-366",
+  "level": 2,
+  "taskA": "kartonki",
+  "taskB": "muovi",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Vie jätteet oikeaan astiaan. Aikuinen kuuntelee.",
+  "childNote": "Katso kuvaa astian kyljessä.",
+  "teacherNote": "Varaa puhtaita, tyhjiä pakkauksia ja välipalan jätteitä, esimerkiksi maitotölkki, jogurttipurkki, banaaninkuori ja paperi. Ei lasinsiruja eikä teräviä kansia. Lajittelu on eri kunnissa vähän erilaista: käytä niitä astioita, jotka teillä on.",
+  "ui": {
+   "observeLine": "Osa {part}: jätteiden lajittelu. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: jätteiden lajittelu",
+   "tpObsPart": "Jätteiden lajittelu"
+  },
+  "points": [
+   {
+    "id": "astia",
+    "name": "Vie jätteen oikeaan astiaan",
+    "kind": "content",
+    "label": "Lajittelu",
+    "notYet": {
+     "shows": "Lapsi vie jätteen astiaan, kun näytät, mihin.",
+     "example": "Hän katsoo sinua jokaisen kohdalla."
+    },
+    "nearly": {
+     "shows": "Tutut jätteet menevät oikein, uusi arveluttaa.",
+     "example": "Banaaninkuori löytää paikkansa, mutta purkki jää käteen."
+    },
+    "secure": {
+     "shows": "Kaikki kolme päätyvät oikeaan astiaan.",
+     "example": "”Tölkki on kartonkia, se menee tonne.”"
+    },
+    "next": {
+     "notYet": "Lajitelkaa välipalan jälkeen yksi laji viikossa.",
+     "nearly": "Katsokaa kuvia astioiden kyljissä, kuten tuokiossa 4, ”Mihin astiaan?”.",
+     "secure": "Lapsi on viikon ajan ryhmän lajittelumestari."
+    }
+   },
+   {
+    "id": "miksi",
+    "name": "Kertoo, mistä sen tietää",
+    "kind": "conventions",
+    "label": "Perustelu",
+    "notYet": {
+     "shows": "Lapsi sanoo jätteen nimen.",
+     "example": "”Se on purkki.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mihin se kuuluu.",
+     "example": "”Tää kuuluu muoviin.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, mistä aineesta se on tai mitä siitä tehdään.",
+     "example": "”Se on muovia. Siitä voi tehdä uuden.”"
+    },
+    "next": {
+     "notYet": "Tunnustelkaa paperia, kartonkia ja muovia silmät kiinni.",
+     "nearly": "Kysy: ”Miltä se tuntuu? Mistä se on tehty?”",
+     "secure": "Miettikää tuokion 5, ”Korjaan, en heitä pois”, jälkeen, mitä vielä voisi käyttää."
+    }
+   }
+  ]
+ },
+ "fik-ymp-kevat": {
+  "type": "K-829",
+  "level": 2,
+  "taskA": "aikuinen",
+  "taskB": "nalle",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Kerro kivestäsi. Aikuinen arvaa.",
+  "childNote": "Älä näytä kiveä. Kerro vain.",
+  "teacherNote": "Levitä liinalle viisi kiveä, jotka ovat niin isoja, että ne eivät mahdu suuhun. Suurennuslasi ja vesikuppi ovat lähellä. Lapsi valitsee yhden mielessään. Arvaa kerran tahallasi väärin, niin lapsi joutuu kertomaan lisää.",
+  "ui": {
+   "observeLine": "Osa {part}: kiven kuvaileminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: kiven kuvaileminen",
+   "tpObsPart": "Kiven kuvaileminen"
+  },
+  "points": [
+   {
+    "id": "piirteet",
+    "name": "Huomaa kivestä useita asioita",
+    "kind": "content",
+    "label": "Tarkka katse",
+    "notYet": {
+     "shows": "Lapsi katselee kiveä sinun kanssasi.",
+     "example": "”Kato, tässä on viiva.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo yhden asian.",
+     "example": "”Se on harmaa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo kaksi asiaa tai enemmän.",
+     "example": "”Se on sileä ja harmaa, ja siinä menee valkoinen raita.”"
+    },
+    "next": {
+     "notYet": "Etsikää yhdestä kivestä kolme asiaa kumpikin.",
+     "nearly": "Kastakaa kivi, kuten tuokiossa 9, ”Kivi suurennuslasin alla”: mikä muuttui?",
+     "secure": "Leikkikää samaa kävyillä, jotka ovat vielä enemmän toistensa näköisiä."
+    }
+   },
+   {
+    "id": "kuulija",
+    "name": "Kertoo niin, että toinen löytää kiven",
+    "kind": "conventions",
+    "label": "Kuulija",
+    "notYet": {
+     "shows": "Lapsi näyttää kiven tai sanoo ”tuo”.",
+     "example": "”Se on tuo tossa!”"
+    },
+    "nearly": {
+     "shows": "Lapsen vihje sopii moneen kiveen.",
+     "example": "”Se on pieni.”"
+    },
+    "secure": {
+     "shows": "Lapsi antaa uuden vihjeen, kun arvaat väärin.",
+     "example": "”Ei se. Siinä on kuoppa.”"
+    },
+    "next": {
+     "notYet": "Vaihtakaa osia: sinä kerrot, ja lapsi etsii.",
+     "nearly": "Kysy: ”Miten minä erotan sen noista muista?”",
+     "secure": "Lapsi leikkii samaa kaverin kanssa ilman aikuista."
+    }
+   }
+  ]
+ },
+ "fik-ymp-turvassa": {
+  "type": "K-374",
+  "level": 2,
+  "taskA": "itse",
+  "taskB": "nukke",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Ylitä katu. Aikuinen katsoo.",
+  "childNote": "Katu on lattialla, mutta säännöt ovat oikeat.",
+  "teacherNote": "Teippaa lattialle katu ja suojatie. Leikkiauto ajaa hitaasti ohi, pysähtyy ja jatkaa. Yksi lapsi kerrallaan. Ulkona lapsi ylittää kadun aikuisen kanssa myös silloin, kun leikki sujuu: osaaminen lattialla ei vielä riitä oikeaan liikenteeseen.",
+  "ui": {
+   "observeLine": "Osa {part}: kadun ylittäminen leikissä. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: kadun ylittäminen leikissä",
+   "tpObsPart": "Kadun ylittäminen leikissä"
+  },
+  "points": [
+   {
+    "id": "pysahtyy",
+    "name": "Pysähtyy, katsoo ja kuuntelee",
+    "kind": "content",
+    "label": "Reunalla",
+    "notYet": {
+     "shows": "Lapsi pysähtyy, kun teette sen yhdessä.",
+     "example": "Sanotte yhteen ääneen: ”Seis!”"
+    },
+    "nearly": {
+     "shows": "Lapsi pysähtyy itse ja katsoo, kun kysyt, mitä seuraavaksi.",
+     "example": "Hän katsoo vain siihen suuntaan, josta auto tuli viimeksi."
+    },
+    "secure": {
+     "shows": "Lapsi pysähtyy reunaan, katsoo molempiin suuntiin ja kuuntelee.",
+     "example": "”Ei tule mitään tuolta eikä tuolta.”"
+    },
+    "next": {
+     "notYet": "Sanokaa säännöt joka kerta ääneen, kun ylitätte oikean kadun.",
+     "nearly": "Lapsi on aikuinen ja vie nallen kadun yli.",
+     "secure": "Tuokio 1, ”Punainen, vihreä ja suojatie”: lapsi kertoo säännöt perheelleen piirtämällä."
+    }
+   },
+   {
+    "id": "auto",
+    "name": "Odottaa, että auto on pysähtynyt",
+    "kind": "conventions",
+    "label": "Auto",
+    "notYet": {
+     "shows": "Lapsi lähtee, vaikka auto liikkuu.",
+     "example": "Hän juoksee, jotta ehtii."
+    },
+    "nearly": {
+     "shows": "Lapsi odottaa mutta lähtee, kun auto hidastaa.",
+     "example": "”Se jarruttaa jo.”"
+    },
+    "secure": {
+     "shows": "Lapsi odottaa, kunnes auto seisoo, ja kävelee sitten yli.",
+     "example": "”Nyt se on ihan paikallaan.”"
+    },
+    "next": {
+     "notYet": "Leikkikää ensin ilman teippiä: auto ajaa, auto seisoo.",
+     "nearly": "Katsokaa ikkunasta oikeita autoja. Kumpi niistä seisoo?",
+     "secure": "Harjoitelkaa ulkona aikuisen kanssa paikassa, jossa on vähän autoja."
+    }
+   }
+  ]
+ },
+ "fik-yht-ryhma": {
+  "type": "K-807",
+  "level": 2,
+  "taskA": "nalle",
+  "taskB": "koira",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leiki, että joku haluaa mukaan. Aikuinen katsoo.",
+  "childNote": "Sinä saat puhua lelujen puolesta.",
+  "teacherNote": "Leiki yhden tai kahden lapsen kanssa. Leikissä nalle tai koira on yksin, ei lapsi. Älä kysy, kuka ryhmässä jää yksin. Jos lapsi kertoo jotakin ikävää, kuuntele heti, vähän sivummalla. Jos kyse on kiusaamisesta, selvitä asia samana päivänä. Vakavassa huolessa älä kuulustele, vaan tee lastensuojeluilmoitus viipymättä, ja väkivallasta ilmoita myös poliisille.",
+  "ui": {
+   "observeLine": "Osa {part}: leikkiin mukaan pääseminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: leikkiin mukaan pääseminen",
+   "tpObsPart": "Leikkiin mukaan pääseminen"
+  },
+  "points": [
+   {
+    "id": "tapa",
+    "name": "Keksii tavan päästä mukaan",
+    "kind": "content",
+    "label": "Mukaan",
+    "notYet": {
+     "shows": "Lapsi leikkii, kun ehdotat.",
+     "example": "”Voisiko nalle kysyä?” Lapsi liikuttaa nallea."
+    },
+    "nearly": {
+     "shows": "Lapsi keksii yhden tavan.",
+     "example": "Nalle sanoo: ”Moi.”"
+    },
+    "secure": {
+     "shows": "Lapsi keksii toisen tavan, jos ensimmäinen ei auta.",
+     "example": "”No sitten se hakee lisää palikoita ja auttaa.”"
+    },
+    "next": {
+     "notYet": "Katsokaa kuvia tuokiosta 2, ”Saanko tulla mukaan leikkiin?”, ja kokeilkaa niistä yhtä.",
+     "nearly": "Kysy: ”Entä jos toiset eivät kuulleet?”",
+     "secure": "Lapsi näyttää tapansa pienelle ryhmälle nukketeatterina."
+    }
+   },
+   {
+    "id": "toiset",
+    "name": "Huomaa, mitä toinen haluaa",
+    "kind": "conventions",
+    "label": "Toinen",
+    "notYet": {
+     "shows": "Lapsi leikkii omalla lelullaan ja kuuntelee sinua.",
+     "example": "”Mun nalle rakentaa.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, kun kysyt.",
+     "example": "”Se haluaa kanssa.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, miltä toisesta tuntuu ja mitä muut voivat tehdä.",
+     "example": "”Koira on ihan yksin. Voitaisiin pyytää sitä.”"
+    },
+    "next": {
+     "notYet": "Sano ääneen, mitä nalle katsoo ja miettii.",
+     "nearly": "Kysy: ”Mistä huomaat, että koira haluaa mukaan?”",
+     "secure": "Keksikää tuokiossa 6 leikki, jossa kaikilla on tehtävä."
+    }
+   }
+  ]
+ },
+ "fik-yht-tunteet": {
+  "type": "K-873",
+  "level": 2,
+  "taskA": "pyora",
+  "taskB": "lapio",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leiki, miten nuket sopivat. Aikuinen katsoo.",
+  "childNote": "Nuket riitelevät. Sinä autat niitä.",
+  "teacherNote": "Leiki kahden lapsen kanssa, tai puhu itse toisen nuken puolesta. Riitelijät ovat nukkeja: älä valitse riitaa, joka lapsilla juuri oli. Monta ratkaisua on hyviä, kunhan ne sopivat kummallekin.",
+  "ui": {
+   "observeLine": "Osa {part}: riidan ratkaiseminen nukeilla. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: riidan ratkaiseminen nukeilla",
+   "tpObsPart": "Riidan ratkaiseminen nukeilla"
+  },
+  "points": [
+   {
+    "id": "molemmat",
+    "name": "Kuulee, mitä kumpikin haluaa",
+    "kind": "conventions",
+    "label": "Kumpikin",
+    "notYet": {
+     "shows": "Lapsi kuuntelee nukkeja sinun kanssasi.",
+     "example": "”Mitä tuo sanoo?” – ”Sekin haluaa.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä toinen nukeista haluaa.",
+     "example": "”Tää haluaa pyörän.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo kummankin toiveen.",
+     "example": "”Tää haluaa ajaa nyt, ja toi on odottanut tosi kauan.”"
+    },
+    "next": {
+     "notYet": "Kumpikin nukke puhuu vuorollaan loppuun asti.",
+     "nearly": "Kysy: ”Entä mitä toinen haluaa?”",
+     "secure": "Tuokio 5, ”Kaksi kaveria ja yksi lelu”, ilman kuvia."
+    }
+   },
+   {
+    "id": "ratkaisu",
+    "name": "Ehdottaa ratkaisua",
+    "kind": "content",
+    "label": "Ratkaisu",
+    "notYet": {
+     "shows": "Lapsi valitsee, kun annat kaksi vaihtoehtoa.",
+     "example": "”Vuorotellen vai yhdessä?” – ”Yhdessä.”"
+    },
+    "nearly": {
+     "shows": "Lapsen ratkaisu sopii toiselle nukelle.",
+     "example": "”Tää saa sen, koska se on isompi.”"
+    },
+    "secure": {
+     "shows": "Lapsen ratkaisu sopii kummallekin.",
+     "example": "”Eka tää yhden kierroksen, sit toi yhden.”"
+    },
+    "next": {
+     "notYet": "Muistelkaa, miten te jaatte lelut ryhmässä.",
+     "nearly": "Kysy toiselta nukelta: ”Sopiiko tämä sinulle?”",
+     "secure": "Lapsi keksii vielä toisen ratkaisun samaan riitaan."
+    }
+   }
+  ]
+ },
+ "fik-yht-perhe-ja-ennen": {
+  "type": "K-105",
+  "level": 2,
+  "taskA": "kuva",
+  "taskB": "esine",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Katso tarkasti ja kerro. Aikuinen kuuntelee.",
+  "childNote": "Kaikki, mitä huomaat, on kiinnostavaa.",
+  "teacherNote": "Etsi vanha kuva omalta seudultanne: kirjastossa, museossa ja kotiseutuyhdistyksellä on niitä usein. Ota lisäksi turvallinen vanha esine. Kuva kertoo paikasta, ei lapsen suvusta: osa perheistä on asunut täällä kauan, osa on juuri muuttanut.",
+  "ui": {
+   "observeLine": "Osa {part}: vanhan kuvan tai esineen tutkiminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: vanhan kuvan tai esineen tutkiminen",
+   "tpObsPart": "Vanhan kuvan tai esineen tutkiminen"
+  },
+  "points": [
+   {
+    "id": "jaljet",
+    "name": "Löytää merkkejä entisajasta",
+    "kind": "content",
+    "label": "Merkit",
+    "notYet": {
+     "shows": "Lapsi katselee ja osoittaa sinun kanssasi.",
+     "example": "Löydätte kuvasta yhdessä hevosen."
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, mitä hän näkee.",
+     "example": "”Tuolla on hevonen.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, mikä on nyt toisin.",
+     "example": "”Siinä ajoi hevonen. Nyt siinä menee autoja.”"
+    },
+    "next": {
+     "notYet": "Pane viereen uusi kuva samasta paikasta. Etsikää jotakin, mikä on ennallaan.",
+     "nearly": "Vertailkaa kahta esinettä, kuten tuokiossa 3, ”Ennen ja nyt: tavaroita kotona”.",
+     "secure": "Lapsi ottaa samasta paikasta uuden kuvan."
+    }
+   },
+   {
+    "id": "ihmettelee",
+    "name": "Miettii, miten se toimi",
+    "kind": "conventions",
+    "label": "Ihmettely",
+    "notYet": {
+     "shows": "Lapsi kokeilee esinettä tai koskee siihen.",
+     "example": "Hän pyörittää numerolevyä uudelleen ja uudelleen."
+    },
+    "nearly": {
+     "shows": "Lapsi kysyy tai arvaa.",
+     "example": "”Onko tää puhelin?”"
+    },
+    "secure": {
+     "shows": "Lapsi miettii, miten esinettä käytettiin tai miltä silloin tuntui.",
+     "example": "”Missä sen ruutu on? Ai, sillä vaan puhuttiin.”"
+    },
+    "next": {
+     "notYet": "Mieti itse ääneen: ”Mihinkähän tätä tarvittiin?”",
+     "nearly": "Kysy: ”Mitä me käytämme nyt sen sijasta?”",
+     "secure": "Kutsukaa joku vanhempi ihminen kertomaan, kuten tuokiossa 4, ”Kotipaikkamme ennen ja nyt”."
+    }
+   }
+  ]
+ },
+ "fik-yht-oikeudet": {
+  "type": "K-852",
+  "level": 2,
+  "taskA": "kuulo",
+  "taskB": "nako",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Ota nalle tai nukke mukaan. Aikuinen katsoo.",
+  "childNote": "Kokeile, mikä tapa toimii.",
+  "teacherNote": "Leiki yhden tai kahden lapsen kanssa. Nalle kuulee huonosti, nukke näkee huonosti. Jos ryhmässä on lapsi, joka kuulee tai näkee huonosti, valitse toinen versio, äläkä pyydä häntä kertomaan muille itsestään. Kukaan ei leiki sokeaa tai kuuroa: lapsi miettii, mikä auttaa.",
+  "ui": {
+   "observeLine": "Osa {part}: kaverin ottaminen mukaan. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: kaverin ottaminen mukaan",
+   "tpObsPart": "Kaverin ottaminen mukaan"
+  },
+  "points": [
+   {
+    "id": "keino",
+    "name": "Keksii keinon, joka auttaa",
+    "kind": "content",
+    "label": "Keino",
+    "notYet": {
+     "shows": "Lapsi kokeilee keinoa, jota ehdotat.",
+     "example": "”Voisitko näyttää käsillä?” Lapsi viittoo: tule."
+    },
+    "nearly": {
+     "shows": "Lapsi keksii yhden keinon.",
+     "example": "Hän huutaa nallelle kovempaa."
+    },
+    "secure": {
+     "shows": "Lapsi vaihtaa keinoa, jos nalle tai nukke ei vielä ymmärrä.",
+     "example": "”No mä näytän sille kuvan.”"
+    },
+    "next": {
+     "notYet": "Katsokaa, millaisia keinoja oli tuokiossa 5, ”Jokainen oppii omalla tavallaan”.",
+     "nearly": "Kysy: ”Entä jos nalle ei katso tännepäin?”",
+     "secure": "Lapsi keksii leikin, johon nalle ja nukke pääsevät yhtä aikaa."
+    }
+   },
+   {
+    "id": "kysyy",
+    "name": "Kysyy, ennen kuin auttaa",
+    "kind": "conventions",
+    "label": "Kysyminen",
+    "notYet": {
+     "shows": "Lapsi siirtää lelua ja puhuu sinulle.",
+     "example": "Nukke kulkee kainalossa leikkiin."
+    },
+    "nearly": {
+     "shows": "Lapsi sanoo lelulle, mitä tekee.",
+     "example": "”Nyt mennään ovesta.”"
+    },
+    "secure": {
+     "shows": "Lapsi kysyy lelulta ja odottaa vastausta.",
+     "example": "”Saanko ottaa kädestä kiinni?”"
+    },
+    "next": {
+     "notYet": "Vastaa nuken äänellä: ”Mihin me menemme?”",
+     "nearly": "Kysy: ”Mistä tiedät, haluaako nukke apua?”",
+     "secure": "Tuokio 6, ”Kuka tarvitsee apua?”: lapsi kysyy samalla tavalla kaverilta."
+    }
+   }
+  ]
+ },
+ "fik-kat-juhlat": {
+  "type": "K-791",
+  "level": 2,
+  "taskA": "laulu",
+  "taskB": "nalle",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Laula kanssamme. Aikuinen laulaa mukana.",
+  "childNote": "Saat laulaa, tanssia tai soittaa.",
+  "teacherNote": "Laula kolmen tai neljän lapsen kanssa laulu, jota olette laulaneet monta kertaa. Ketään ei pyydetä laulamaan jollakin kielellä sen takia, että perhe puhuu sitä. Jos lapsi haluaa itse opettaa laulun, ilahdumme. Liikkuminen ilman laulua on sekin mukana olemista.",
+  "ui": {
+   "observeLine": "Osa {part}: yhteinen laulu. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: yhteinen laulu",
+   "tpObsPart": "Yhteinen laulu"
+  },
+  "points": [
+   {
+    "id": "mukana",
+    "name": "On mukana laulussa",
+    "kind": "content",
+    "label": "Laulu",
+    "notYet": {
+     "shows": "Lapsi seuraa liikkeitä tai rytmiä sinun kanssasi.",
+     "example": "Hän taputtaa, kun sinä taputat."
+    },
+    "nearly": {
+     "shows": "Lapsi laulaa muutaman sanan tai kertosäkeen.",
+     "example": "Viimeinen sana tulee kovaa."
+    },
+    "secure": {
+     "shows": "Lapsi laulaa suurimman osan ja tietää, mitä seuraavaksi tulee.",
+     "example": "Hän aloittaa toisen säkeistön ennen sinua."
+    },
+    "next": {
+     "notYet": "Laulakaa samaa laulua joka päivä viikon ajan samoin liikkein.",
+     "nearly": "Laulakaa kertosäe hitaasti ja jättäkää viimeinen sana lapselle.",
+     "secure": "Lapsi valitsee seuraavan laulun tuokiosta 7, ”Lauluja ja tervehdyksiä ryhmämme kielillä”."
+    }
+   },
+   {
+    "id": "keksii",
+    "name": "Keksii liikkeen tai näyttää sen",
+    "kind": "conventions",
+    "label": "Liike",
+    "notYet": {
+     "shows": "Lapsi tekee samaa kuin vieruskaveri.",
+     "example": "Hän katsoo ja heiluttaa käsiä vähän jäljessä."
+    },
+    "nearly": {
+     "shows": "Lapsi keksii liikkeen, kun kysyt.",
+     "example": "”Miten karhu kävelee?” Hän tömistää."
+    },
+    "secure": {
+     "shows": "Lapsi näyttää liikkeen, joka sopii sanoihin, ja muut tekevät perässä.",
+     "example": "”Tässä kohdassa kaikki alas!”"
+    },
+    "next": {
+     "notYet": "Tehkää kaksin yksi liike, joka toistuu.",
+     "nearly": "Anna kaksi vaihtoehtoa: hiipiikö kissa vai hyppiikö se?",
+     "secure": "Lapsi johtaa laulua yhden säkeistön ajan."
+    }
+   }
+  ]
+ },
+ "fik-yht-lahella": {
+  "type": "K-723",
+  "level": 2,
+  "taskA": "rakenna",
+  "taskB": "aja",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Rakenna meidän seutuamme ja kerro. Aikuinen kuuntelee.",
+  "childNote": "Sen ei tarvitse näyttää ihan oikealta.",
+  "teacherNote": "Rakentakaa lattialle tai hiekkalaatikkoon kahden lapsen kanssa. Ota esiin kuvia läheltä: kauppa, esiopetuspaikka, tie, ranta. Versiossa B bussi ajaa edellisen rakennelman läpi. Kysy: ”Mikä tämä on? Kuka siellä on?” Lapsen omaa kotia ei tarvitse näyttää.",
+  "ui": {
+   "observeLine": "Osa {part}: oman seudun rakentaminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: oman seudun rakentaminen",
+   "tpObsPart": "Oman seudun rakentaminen"
+  },
+  "points": [
+   {
+    "id": "paikat",
+    "name": "Tietää, mitä lähellä on ja mitä siellä tehdään",
+    "kind": "content",
+    "label": "Paikat",
+    "notYet": {
+     "shows": "Lapsi rakentaa sinun kanssasi.",
+     "example": "”Rakennetaanko kauppa?” – ”Joo.”"
+    },
+    "nearly": {
+     "shows": "Lapsi nimeää yhden tai kaksi paikkaa.",
+     "example": "”Tää on kirjasto.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo monesta paikasta ja siitä, mitä ihmiset siellä tekevät.",
+     "example": "”Täältä lainataan kirjoja, ja tuolla se setä korjaa pyöriä.”"
+    },
+    "next": {
+     "notYet": "Ottakaa retkellä kuva ja rakentakaa se, mitä näitte.",
+     "nearly": "Katsokaa kuvia tuokiosta 1, ”Ammatit ja työvälineet”: kuka on täällä töissä?",
+     "secure": "Lapsi rakentaa paikan, joka hänen mielestään puuttuu."
+    }
+   },
+   {
+    "id": "missa",
+    "name": "Kertoo, missä paikat ovat",
+    "kind": "conventions",
+    "label": "Sijainti",
+    "notYet": {
+     "shows": "Lapsi osoittaa.",
+     "example": "”Tossa.”"
+    },
+    "nearly": {
+     "shows": "Lapsi käyttää yhtä sijaintisanaa.",
+     "example": "”Se on vieressä.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo reitin.",
+     "example": "”Ensin sillan yli, sitten kaupan ohi, ja siinä on uimaranta.”"
+    },
+    "next": {
+     "notYet": "Ajakaa bussia ja sanokaa yhdessä: ali, yli, ohi.",
+     "nearly": "Kysy: ”Mitä sen vieressä on?”",
+     "secure": "Piirtäkää rakennelmasta kartta, kuten tuokiossa 3, ”Kartta meidän tiestämme”."
+    }
+   }
+  ]
+ },
+ "fik-yht-media-ja-kauppa": {
+  "type": "K-888",
+  "level": 2,
+  "taskA": "sampyla",
+  "taskB": "piirakka",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Leiki myyjää. Aikuinen on asiakas.",
+  "childNote": "Leipomo on sinun. Asiakas odottaa jo.",
+  "teacherNote": "Leikkikää leipomoa yhden tai kahden lapsen kanssa. Leivät voivat olla muovailuvahaa tai kiviä. Olet asiakas ja pyydät neljää tai viittä. Leikkirahat riittävät: lapsen ei tarvitse osata laskea, paljonko saat takaisin. Älä kysy, mitä perhe ostaa.",
+  "ui": {
+   "observeLine": "Osa {part}: kauppaleikki. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: kauppaleikki",
+   "tpObsPart": "Kauppaleikki"
+  },
+  "points": [
+   {
+    "id": "palvelee",
+    "name": "Palvelee asiakasta",
+    "kind": "conventions",
+    "label": "Myyjä",
+    "notYet": {
+     "shows": "Lapsi leikkii, kun sinä kerrot, mitä myyjä sanoo.",
+     "example": "”Myyjä sanoo: hei!” – ”Hei.”"
+    },
+    "nearly": {
+     "shows": "Lapsi antaa leivät ja vastaa, kun kysyt.",
+     "example": "”Paljonko se maksaa?” – ”Yks.”"
+    },
+    "secure": {
+     "shows": "Lapsi tervehtii, kysyy, antaa ja ottaa maksun.",
+     "example": "”Hei! Mitä saisi olla? Se tekee kaksi euroa.”"
+    },
+    "next": {
+     "notYet": "Vaihtakaa osia: lapsi on ensin asiakas.",
+     "nearly": "Kysy: ”Mitä myyjä sanoo, kun joku tulee ovesta?”",
+     "secure": "Lapsi tekee leipomoon kuvat, joista asiakas näkee, mitä on myytävänä."
+    }
+   },
+   {
+    "id": "maara",
+    "name": "Antaa oikean määrän",
+    "kind": "content",
+    "label": "Määrä",
+    "notYet": {
+     "shows": "Lapsi antaa kourallisen.",
+     "example": "Kaikki leivät menevät yhteen pussiin."
+    },
+    "nearly": {
+     "shows": "Lapsi laskee mutta sekoaa kerran.",
+     "example": "”Yks, kaks, neljä …”"
+    },
+    "secure": {
+     "shows": "Lapsi laskee pyydetyn määrän ja tarkistaa.",
+     "example": "”Neljä. Kato: yks, kaks, kolme, neljä.”"
+    },
+    "next": {
+     "notYet": "Laskekaa leivät ääneen yhdessä.",
+     "nearly": "Pane jokainen leipä omaan ruutuunsa pellille.",
+     "secure": "Asiakas pyytää kahta lajia, kuten tuokiossa 5, ”Leikimme kauppaa: leipomo”."
+    }
+   }
+  ]
+ },
+ "fik-yht-kohti-koulua": {
+  "type": "K-705",
+  "level": 2,
+  "taskA": "osaan",
+  "taskB": "opettelen",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Näytä, mitä osaat tai harjoittelet. Aikuinen katsoo.",
+  "childNote": "Sinä saat valita.",
+  "teacherNote": "Yksi lapsi kerrallaan. Kaikki kelpaa: kannolla seisominen, kaverin lohduttaminen, laskeminen arabiaksi, vetoketju. Lapsia ei verrata toisiinsa, eikä tämä kerro, onko lapsi valmis kouluun. Se, mitä lapsi harjoittelee, jää hänen omaan kansioonsa.",
+  "ui": {
+   "observeLine": "Osa {part}: oman taidon näyttäminen. Lapsi tekee ja kertoo. Sinä katsot, kuuntelet ja merkitset opettajan sivuille ({n} asiaa).",
+   "obsScoreTitle": "Mitä havainnoit: oman taidon näyttäminen",
+   "tpObsPart": "Oman taidon näyttäminen"
+  },
+  "points": [
+   {
+    "id": "nayttaa",
+    "name": "Näyttää tai kertoo jotakin, minkä on oppinut",
+    "kind": "content",
+    "label": "Näyttäminen",
+    "notYet": {
+     "shows": "Lapsi valitsee sinun ehdotuksistasi.",
+     "example": "”Näytetäänkö, miten vetoketju menee?”"
+    },
+    "nearly": {
+     "shows": "Lapsi keksii itse, mitä näyttää.",
+     "example": "”Mä osaan hyppiä yhellä jalalla.”"
+    },
+    "secure": {
+     "shows": "Lapsi näyttää taidon ja muistaa ajan ennen sitä.",
+     "example": "”Syksyllä mä kaaduin aina. Nyt pääsen aidalle asti.”"
+    },
+    "next": {
+     "notYet": "Katselkaa syksyn kuvia: ”Muistatko tämän?”",
+     "nearly": "Lapsi piirtää yhden sivun lisää tuokion 1, ”Tämän minä osaan”, kirjaan.",
+     "secure": "Lapsi opettaa taidon kaverille."
+    }
+   },
+   {
+    "id": "harjoitus",
+    "name": "Kertoo, miten sen oppii",
+    "kind": "conventions",
+    "label": "Harjoittelu",
+    "notYet": {
+     "shows": "Lapsi kuuntelee, kun sinä kerrot.",
+     "example": "”Sinä harjoittelit pihalla joka päivä.”"
+    },
+    "nearly": {
+     "shows": "Lapsi kertoo, että harjoitteli.",
+     "example": "”Mä vaan harjoittelin.”"
+    },
+    "secure": {
+     "shows": "Lapsi kertoo, mikä auttoi.",
+     "example": "”Mummo piti satulasta kiinni, ja sitten se päästi irti.”"
+    },
+    "next": {
+     "notYet": "Kerro jotakin, mitä sinä harjoittelet.",
+     "nearly": "Kysy: ”Mikä oli vaikein kohta? Mitä teit silloin?”",
+     "secure": "Lapsi valitsee, mitä haluaa oppia ennen koulun alkua."
+    }
+   }
+  ]
+ },
+ "fi3-ai-kirjat": {
+  "type": "G3-737",
+  "level": 3,
+  "taskA": "luen:majakka",
+  "taskB": "luen:juna",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lue teksti ensin hiljaa. Lue se sitten ääneen opettajalle.",
+  "childNote": "Teksti on laatikossa. Mieti ennen aloitusta, kuka puhuu ja miltä hänestä tuntuu.",
+  "teacherNote": "Kuuntele kolme tai neljä oppilasta päivässä, kun muut lukevat omaa kirjaansa. Oppilas saa lukea tekstin itsekseen niin monta kertaa kuin haluaa. Kysy lopuksi: ”Miten repliikki pitää sanoa, ja mistä sen näkee?” Kirjoita muistiin yksi virke, jonka oppilas luki hyvin, ja kerro se hänelle.",
+  "points": [
+   {
+    "id": "elaytyy",
+    "name": "Ääni kertoo, mitä tapahtuu",
+    "kind": "content",
+    "label": "Eläytyminen",
+    "notYet": {
+     "shows": "Kaikki virkkeet kuulostavat samalta, myös puhe.",
+     "example": "”Odottakaa huusi joku.” Huuto luetaan kuin tavallinen virke."
+    },
+    "nearly": {
+     "shows": "Puhe erottuu kerronnasta, mutta henkilöt kuulostavat samalta.",
+     "example": "”Näkeekö kukaan noin pientä valoa?” luetaan kysyen, mutta vartijan vastaus samalla äänellä."
+    },
+    "secure": {
+     "shows": "Äänensävy vaihtuu puhujan ja tunnelman mukaan.",
+     "example": "Tytär kysyy epäillen, ja vartija vastaa rauhallisesti ja helpottuneena."
+    },
+    "next": {
+     "notYet": "Lukekaa vain vuorosanat, kumpikin yhtä henkilöä. Kerronta jätetään ensin pois.",
+     "nearly": "Oppitunti 6, ”Miltä päähenkilöstä tuntuu?”: oppilas nimeää tunteen ennen kuin lukee repliikin.",
+     "secure": "Oppilas harjoittelee sivun omasta kirjastaan ja lukee sen nuoremmalle."
+    }
+   },
+   {
+    "id": "tauot",
+    "name": "Tauko tulee oikeaan kohtaan",
+    "kind": "conventions",
+    "label": "Rytmi",
+    "notYet": {
+     "shows": "Tauot tulevat rivin lopussa tai kesken sanaparin.",
+     "example": "”Majakanvartija nosti / lyhdyn ikkunaan ja / odotti.”"
+    },
+    "nearly": {
+     "shows": "Pisteen kohdalla on tauko, mutta pitkä virke hajoaa keskeltä.",
+     "example": "”Silloin mereltä kuului kolme / lyhyttä törähdystä.”"
+    },
+    "secure": {
+     "shows": "Oppilas hengittää virkkeiden välissä ja lukee yhteen kuuluvat sanat yhdessä.",
+     "example": "”Silloin mereltä kuului / kolme lyhyttä törähdystä.”"
+    },
+    "next": {
+     "notYet": "Merkitkää yhdessä kynällä kohdat, joissa hengitetään, ja lukekaa vuorotellen virke kerrallaan.",
+     "nearly": "Oppitunti 3, ”Lue sujuvasti ja eläytyen”: lue virke edeltä, oppilas toistaa sen samalla rytmillä.",
+     "secure": "Oppilas kokeilee, miten tauko ennen viimeistä virkettä lisää jännitystä."
+    }
+   },
+   {
+    "id": "korjaa",
+    "name": "Huomaa itse, kun sana ei sovi",
+    "kind": "conventions",
+    "label": "Tarkkuus",
+    "notYet": {
+     "shows": "Sana vaihtuu toiseksi, ja lukeminen jatkuu.",
+     "example": "”Myrsky oli katkaissut sähkön, majakanvartija nousi lyhdyn ikkunaan.”"
+    },
+    "nearly": {
+     "shows": "Oppilas pysähtyy väärän sanan jälkeen ja odottaa apua.",
+     "example": "”… nousi lyhdyn … nousi?”"
+    },
+    "secure": {
+     "shows": "Oppilas palaa itse sanan alkuun ja korjaa sen.",
+     "example": "”… nousi, ei kun nosti lyhdyn ikkunaan.”"
+    },
+    "next": {
+     "notYet": "Valitkaa helpompi kirja. Hyvä teksti on sellainen, josta sivulla jää vain muutama sana vaikeaksi.",
+     "nearly": "Sovi merkki: kun pysähdyt, lue virke alusta ennen kuin kysyt.",
+     "secure": "Oppitunti 5: kysy, mistä sanasta oppilas päätteli, miten henkilö puhuu."
+    }
+   }
+  ]
+ },
+ "fi3-ai-sadut": {
+  "type": "G3-753",
+  "level": 3,
+  "taskA": "satu:ovi",
+  "taskB": "satu:kivi",
+  "lines": 9,
+  "instruction": "Kirjoita satu, jossa on taikaa ja luku kolme.",
+  "teacherNote": "Lue tehtävä ääneen. Oppilas suunnittelee viisi minuuttia ja kirjoittaa sitten enintään kaksi tuntia. Älä korjaa kesken. Oppilas, joka kirjoittaa tavallisesti laitteella, tekee niin nytkin.",
+  "points": [
+   {
+    "id": "sadun-piirteet",
+    "name": "Teksti on satu",
+    "kind": "content",
+    "label": "Sadun piirteet",
+    "notYet": {
+     "shows": "Tapahtumat voisivat sattua oikeasti, tai taikaa ei ole.",
+     "example": "”Poika löysi oven. Hän meni kotiin.”"
+    },
+    "nearly": {
+     "shows": "Sadussa on taikaa, mutta luku kolme jää pois tai vain mainitaan.",
+     "example": "”Ovessa oli kolme lukkoa. Hän meni siitä sisään.”"
+    },
+    "secure": {
+     "shows": "Taika ja luku kolme vievät tarinaa eteenpäin.",
+     "example": "”Ensimmäisellä koputuksella kuu kalpeni, toisella tuuli vaikeni, ja kolmannella ovi aukesi.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Mistä kansansadun tunnistaa?”: etsitään tutusta sadusta kohta, jota ei voisi tapahtua.",
+     "nearly": "Kysy: ”Mitä tapahtuu ensimmäisellä kerralla? Entä toisella? Miksi kolmas on erilainen?”",
+     "secure": "Oppitunti 7: oppilas kääntää yhden sadun säännön päinvastaiseksi."
+    }
+   },
+   {
+    "id": "kulku",
+    "name": "Tapahtumat seuraavat toisiaan",
+    "kind": "content",
+    "label": "Kulku",
+    "notYet": {
+     "shows": "Lukija ei tiedä, miten yhdestä asiasta päästään toiseen.",
+     "example": "”Kivi puhui. Sitten oli lohikäärme. Loppu.”"
+    },
+    "nearly": {
+     "shows": "Tapahtumat ovat järjestyksessä, mutta loppu tulee yhtäkkiä.",
+     "example": "”Hän kysyi kiveltä neuvoa ja lähti matkaan. Sen pituinen se.”"
+    },
+    "secure": {
+     "shows": "Jokaisella tapahtumalla on syy, ja lopussa jokin on muuttunut.",
+     "example": "”Kivi vastasi vain, kun kysyi jotakin toisen puolesta. Siksi ahne kauppias jäi ilman vastausta.”"
+    },
+    "next": {
+     "notYet": "Oppilas piirtää sadusta neljä ruutua ja kertoo sen parille ennen kirjoittamista.",
+     "nearly": "Kysy lopusta: ”Mitä päähenkilö oppi tai sai?” Oppilas kirjoittaa siitä yhden virkkeen.",
+     "secure": "Oppitunti 4, ”Satuja eri maista”: oppilas etsii sadun, jossa on sama aihe kuin hänen omassaan."
+    }
+   },
+   {
+    "id": "oikein",
+    "name": "Virkkeet ja sanat",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Lukija joutuu arvaamaan useita sanoja tai virkkeen rajoja.",
+     "example": "”oli kuutama ja sitte ovi ilmesty seinän hän meni”"
+    },
+    "nearly": {
+     "shows": "Virkkeet erottuvat, mutta pitkissä sanoissa on virheitä.",
+     "example": "”Kuutamolla seinään ilmestyi ovi. Hän koputi siihen.”"
+    },
+    "secure": {
+     "shows": "Virkkeet ja useimmat sanat ovat oikein.",
+     "example": "”Kuutamolla seinään ilmestyi ovi. Hän koputti siihen kolme kertaa.”"
+    },
+    "next": {
+     "notYet": "Oppilas lukee tekstinsä sinulle ääneen. Merkitkää piste sinne, missä ääni laskee.",
+     "nearly": "Oppilas valitsee kolme pitkää sanaa ja tarkistaa ne tavu kerrallaan.",
+     "secure": "Oppilas auttaa paria löytämään yhden virkkeen, joka on liian pitkä."
+    }
+   }
+  ]
+ },
+ "fi3-ai-tarina": {
+  "type": "G3-748",
+  "level": 3,
+  "taskA": "tarina:avain",
+  "taskB": "tarina:kirje",
+  "lines": 10,
+  "instruction": "Suunnittele ja kirjoita tarina, jossa on pulma ja ratkaisu.",
+  "teacherNote": "Lue tehtävä ääneen. Oppilas suunnittelee kymmenen minuuttia ja kirjoittaa kahdella oppitunnilla. Kolmannella tunnilla hän muokkaa tekstiä jakson tarkistuslistalla. Älä korjaa kesken. Laitteella kirjoittava tekee niin nytkin. Pyydä häntä säästämään myös ensimmäinen versio.",
+  "points": [
+   {
+    "id": "pulma",
+    "name": "Pulma syntyy ja ratkeaa",
+    "kind": "content",
+    "label": "Rakenne",
+    "notYet": {
+     "shows": "Tekstissä tapahtuu asioita, mutta pulmaa ei ole.",
+     "example": "”Löysin avaimen. Se oli ruosteinen. Menin kouluun.”"
+    },
+    "nearly": {
+     "shows": "Pulma on selvä, mutta ratkaisu tulee tyhjästä.",
+     "example": "”Avain ei sopinut mihinkään. Sitten heräsin.”"
+    },
+    "secure": {
+     "shows": "Alussa kerrottu asia auttaa ratkaisemaan pulman.",
+     "example": "”Avain ei sopinut yhteenkään oveen. Silloin muistin mummon soittorasian.”"
+    },
+    "next": {
+     "notYet": "Oppilas vastaa suunnitelmaan kolmeen kysymykseen: Kuka? Mikä menee vikaan? Mikä auttaa?",
+     "nearly": "Oppitunti 7, ”Lopetus, joka vastaa alkuun”: etsitään alusta esine, joka voisi palata lopussa.",
+     "secure": "Oppilas kirjoittaa toisen lopun ja kysyy parilta, kumpi yllättää enemmän."
+    }
+   },
+   {
+    "id": "kappaleet",
+    "name": "Uusi asia, uusi kappale",
+    "kind": "content",
+    "label": "Kappaleet",
+    "notYet": {
+     "shows": "Teksti on yhtä pötköä, tai jokainen virke on omalla rivillään.",
+     "example": "Kymmenen virkettä peräkkäin ilman yhtään jakoa."
+    },
+    "nearly": {
+     "shows": "Kappaleita on, mutta raja tulee keskelle samaa asiaa.",
+     "example": "Kirjeen avaaminen on jaettu kahteen kappaleeseen."
+    },
+    "secure": {
+     "shows": "Uusi kappale alkaa, kun paikka, aika tai asia vaihtuu.",
+     "example": "Alku pihalla, tapahtuma postissa ja loppu mummon keittiössä ovat omia kappaleitaan."
+    },
+    "next": {
+     "notYet": "Oppitunti 4, ”Yksi asia, yksi kappale”: leikatkaa kopio virkkeiksi ja kootkaa kasat.",
+     "nearly": "Oppilas kirjoittaa kunkin kappaleen viereen kaksi sanaa: mistä se kertoo? Samat sanat kuuluvat yhteen.",
+     "secure": "Oppitunti 6: oppilas aloittaa yhden kappaleen ajan sanalla."
+    }
+   },
+   {
+    "id": "nakee",
+    "name": "Lukija näkee paikan mielessään",
+    "kind": "content",
+    "label": "Kuvailu",
+    "notYet": {
+     "shows": "Kerrotaan vain, mitä tapahtui.",
+     "example": "”Menin ullakolle. Siellä oli arkku.”"
+    },
+    "nearly": {
+     "shows": "Yhdessä kohdassa kerrotaan, miltä jokin näytti.",
+     "example": "”Ullakolla oli vanha, vihreä arkku.”"
+    },
+    "secure": {
+     "shows": "Mukana on usean aistin havaintoja.",
+     "example": "”Ullakolla haisi pöly, ja lankut narisivat joka askeleella.”"
+    },
+    "next": {
+     "notYet": "Kysy yhdestä virkkeestä: ”Mitä siellä kuului?” Oppilas lisää vastauksen.",
+     "nearly": "Oppitunti 3, ”Missä olemme?”: oppilas valitsee toisen aistin kuin näön.",
+     "secure": "Oppitunti 8: oppilas poistaa yhden turhan sanan ja vaihtaa yhden tarkempaan."
+    }
+   },
+   {
+    "id": "oikein",
+    "name": "Sanat ja lopetusmerkit",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Virkkeiden rajat puuttuvat tai sanoja on vaikea lukea.",
+     "example": "”kirje tuli postiluukusta se oli kelta nen äiti luki”"
+    },
+    "nearly": {
+     "shows": "Tekstin lukee helposti, mutta samoja virheitä toistuu.",
+     "example": "”Kirje tuli postiluukusta. Sentakia äiti huusi. Sentakia minäkin tulin.”"
+    },
+    "secure": {
+     "shows": "Useimmat sanat ja lopetusmerkit ovat oikein.",
+     "example": "”Kirje tuli postiluukusta. Sen takia äiti huusi minua.”"
+    },
+    "next": {
+     "notYet": "Oppilas tarkistaa ensin vain pisteet ja isot kirjaimet, seuraavana päivänä sanat.",
+     "nearly": "Kirjoittakaa oppilaan oma muistilista: kolme sanaa, jotka hän haluaa oppia.",
+     "secure": "Seuraava jakso tuo uusia sanoja: oppilas etsii tekstistään yhden, jota ei ole varma."
+    }
+   }
+  ]
+ },
+ "fi3-ai-puhe": {
+  "type": "G3-777",
+  "level": 3,
+  "taskA": "esitelma:taito",
+  "taskB": "esitelma:elain",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Valmistele lyhyt esitelmä ja pidä se.",
+  "childNote": "Tee avainsanakortti. Valitse, pidätkö esitelmän luokalle, pienelle ryhmälle vai opettajalle.",
+  "teacherNote": "Oppilas valmistelee esitelmän yhdellä oppitunnilla ja harjoittelee sen kerran parille. Hän valitsee yleisön itse, ja myös nauhoitettu esitelmä käy. Kuuntele neljä tai viisi esitelmää päivässä. Katsetta, liikkeitä ja puheen sujuvuutta ei arvioida: jokainen puhuu omalla tavallaan.",
+  "points": [
+   {
+    "id": "asiat",
+    "name": "Kolme asiaa järjestyksessä",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Esitelmässä on yksi asia, tai asiat menevät sekaisin.",
+     "example": "”Osaan neuloa. Se on kivaa. Joo.”"
+    },
+    "nearly": {
+     "shows": "Kolme asiaa on mukana, mutta ne luetellaan ilman tarkempaa tietoa.",
+     "example": "”Tarvitaan puikot, lanka ja aikaa.”"
+    },
+    "secure": {
+     "shows": "Jokaisesta asiasta kerrotaan jotakin tarkkaa, ja kuulija tietää, milloin asia vaihtuu.",
+     "example": "”Ensin kerron puikoista. Paksuilla puikoilla kaulaliina valmistuu viikossa.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 7: oppilas kirjoittaa korttiin kolme avainsanaa ja kertoo jokaisesta sinulle yhden virkkeen.",
+     "nearly": "Kysy jokaisesta asiasta: ”Voitko antaa esimerkin?” Vastaus lisätään korttiin yhdellä sanalla.",
+     "secure": "Oppilas miettii, minkä kysymyksen kuulija todennäköisesti esittää, ja valmistautuu siihen."
+    }
+   },
+   {
+    "id": "puhuu",
+    "name": "Puhuu avainsanoista",
+    "kind": "content",
+    "label": "Puhuminen",
+    "notYet": {
+     "shows": "Esitelmä luetaan sanasta sanaan paperista.",
+     "example": "Oppilas lukee kokonaista tekstiä, eikä kuulija ehdi mukaan."
+    },
+    "nearly": {
+     "shows": "Osa puhutaan, osa luetaan.",
+     "example": "Alku tulee omin sanoin, mutta eläimen ruokavalio luetaan."
+    },
+    "secure": {
+     "shows": "Avainsana auttaa muistamaan, ja virke syntyy puhuessa.",
+     "example": "Kortissa lukee ”pesä”. Oppilas sanoo: ”Pesä on puun kolossa, kolmen metrin korkeudessa.”"
+    },
+    "next": {
+     "notYet": "Taittakaa teksti piiloon ja jättäkää näkyviin yksi sana riviltä. Oppilas kertoo siitä parille.",
+     "nearly": "Oppilas harjoittelee vain sen kohdan, jonka hän luki.",
+     "secure": "Oppilas kokeilee pitää esitelmän pelkän kuvan avulla."
+    }
+   },
+   {
+    "id": "kuva",
+    "name": "Kuva tai esine auttaa kuulijaa",
+    "kind": "conventions",
+    "label": "Havainnollistaminen",
+    "notYet": {
+     "shows": "Kuvaa ei ole, tai siitä ei puhuta.",
+     "example": "Kuva on pöydällä koko esitelmän ajan."
+    },
+    "nearly": {
+     "shows": "Kuva näytetään, mutta sen yhteys asiaan jää auki.",
+     "example": "”Tässä on kuva.”"
+    },
+    "secure": {
+     "shows": "Oppilas osoittaa kuvasta kohdan, josta puhuu.",
+     "example": "”Tästä näkee, että sillä on räpylät vain takajaloissa.”"
+    },
+    "next": {
+     "notYet": "Etsikää yhdessä kuva yhteen avainsanaan.",
+     "nearly": "Oppilas jatkaa virkettä: ”Tästä kuvasta näkee, että …”",
+     "secure": "Oppitunti 8: oppilas antaa parille palautetta siitä, mikä kuvassa auttoi."
+    }
+   }
+  ]
+ },
+ "fi3-ai-kalevala": {
+  "type": "G3-019",
+  "level": 3,
+  "taskA": "loitsu:hukka",
+  "taskB": "loitsu:tuuli",
+  "lines": 6,
+  "instruction": "Kirjoita loitsu, jota voi lausua ääneen.",
+  "teacherNote": "Lue ensin yksi jakson loitsuista ääneen, jotta poljento on korvissa. Oppilas kirjoittaa vähintään neljä säettä ja lausuu loitsun itselleen. Oikeita vastauksia on yhtä monta kuin kirjoittajia. Taputus riittää rytmiksi, eikä tavuja tarvitse laskea.",
+  "points": [
+   {
+    "id": "alkusointu",
+    "name": "Sanat alkavat samalla äänteellä",
+    "kind": "content",
+    "label": "Alkusointu",
+    "notYet": {
+     "shows": "Säkeissä ei ole alkusointua.",
+     "example": "”Tule takki / kotiin nyt.”"
+    },
+    "nearly": {
+     "shows": "Alkusointu on yhdessä säkeessä.",
+     "example": "”Kovin kaukana kintaani / missä sinä oikein olet.”"
+    },
+    "secure": {
+     "shows": "Alkusointu kuuluu useassa säkeessä.",
+     "example": "”Tule takki tuolin alta / kävele kotiin, kiltti kinnas.”"
+    },
+    "next": {
+     "notYet": "Kerätkää yhdessä kymmenen sanaa, jotka alkavat samalla äänteellä kuin kadonnut esine tai tuuli.",
+     "nearly": "Oppilas valitsee säkeen ilman alkusointua ja vaihtaa siitä yhden sanan.",
+     "secure": "Oppitunti 5, ”Kansanlaulu on myös runo”: oppilas etsii alkusoinnun vanhasta laulusta."
+    }
+   },
+   {
+    "id": "toisto",
+    "name": "Toisto antaa voimaa",
+    "kind": "conventions",
+    "label": "Toisto",
+    "notYet": {
+     "shows": "Mikään ei toistu.",
+     "example": "”Tuuli loppuu nyt. Kiitos.”"
+    },
+    "nearly": {
+     "shows": "Sama sana toistuu samassa säkeessä.",
+     "example": "”Tyynny, tyynny, tuuli.”"
+    },
+    "secure": {
+     "shows": "Säkeen osa palaa ja saa uuden lopun.",
+     "example": "”Tyynny tuuli, tyynny taivas, / tyynny ennen aamun tuloa.”"
+    },
+    "next": {
+     "notYet": "Oppilas alleviivaa tärkeimmän käskyn ja kirjoittaa sen myös loppuun.",
+     "nearly": "Oppitunti 4, ”Runon keinot”: verrataan sanan ja kokonaisen säkeen toistoa.",
+     "secure": "Oppilas kokeilee, missä kohdassa toisto toimii parhaiten, ja lausuu molemmat."
+    }
+   },
+   {
+    "id": "kaskee",
+    "name": "Loitsu käskee tai pyytää",
+    "kind": "content",
+    "label": "Loitsun tehtävä",
+    "notYet": {
+     "shows": "Teksti kertoo tapahtumasta.",
+     "example": "”Olipa kerran tuuli, joka puhalsi.”"
+    },
+    "nearly": {
+     "shows": "Käsky on mukana, mutta ei käy ilmi, kenelle.",
+     "example": "”Lopeta heti!”"
+    },
+    "secure": {
+     "shows": "Loitsija puhuu suoraan jollekin, ja lukija ymmärtää, mitä pitäisi tapahtua.",
+     "example": "”Pohjatuuli, vanha veikko, / laske siipesi lepäämään.”"
+    },
+    "next": {
+     "notYet": "Kysy: ”Kenelle puhut? Mitä hänen pitää tehdä?” Vastaus on loitsun ensimmäinen säe.",
+     "nearly": "Oppilas lisää alkuun nimen, jolla loitsija kutsuu esinettä tai tuulta.",
+     "secure": "Oppitunti 3: oppilas harjoittelee lausumaan loitsun niin, että ääni voimistuu."
+    }
+   }
+  ]
+ },
+ "fi3-ai-runo-naytelma": {
+  "type": "G3-756",
+  "level": 3,
+  "taskA": "runo:hiljaisuus",
+  "taskB": "runo:kiire",
+  "lines": 7,
+  "instruction": "Kirjoita runo ja lue se itsellesi ääneen.",
+  "teacherNote": "Anna viisi minuuttia sanojen keräämiseen ja kaksikymmentä minuuttia kirjoittamiseen. Runon pituutta ei arvioida, eikä riimiä vaadita. Älä kysy, mistä runo oikeasti kertoo: oppilas saa pitää sen itsellään.",
+  "points": [
+   {
+    "id": "vertaus",
+    "name": "Asiaa verrataan johonkin",
+    "kind": "content",
+    "label": "Vertaus",
+    "notYet": {
+     "shows": "Vertausta ei ole.",
+     "example": "”Kiire on tyhmää.”"
+    },
+    "nearly": {
+     "shows": "Vertaus on tavallinen ja jää yhteen sanaan.",
+     "example": "”Kiire on nopea kuin auto.”"
+    },
+    "secure": {
+     "shows": "Vertaus yllättää ja näyttää asian uudella tavalla.",
+     "example": "”Hiljaisuus on kuin lumi, / jolle kukaan ei ole vielä astunut.”"
+    },
+    "next": {
+     "notYet": "Oppilas täydentää viisi alkua: ”Hiljaisuus on kuin …” ja valitsee niistä yhden.",
+     "nearly": "Kysy vertauksesta: ”Millainen auto? Missä se ajaa?” Tarkennus menee runoon.",
+     "secure": "Oppilas jatkaa samaa vertausta vielä kahden säkeen verran."
+    }
+   },
+   {
+    "id": "sakeet",
+    "name": "Säkeet on valittu",
+    "kind": "conventions",
+    "label": "Säkeet",
+    "notYet": {
+     "shows": "Runo on kirjoitettu kuin tavallinen kertomus.",
+     "example": "”Aamulla oli kiire ja sitten juoksin bussiin ja myöhästyin.”"
+    },
+    "nearly": {
+     "shows": "Säkeitä on, mutta ne katkeavat siinä, missä paperi loppuu.",
+     "example": "”Aamulla kello juoksee edellä ja / minä”"
+    },
+    "secure": {
+     "shows": "Säkeen loppu on kohta, jossa lukija pysähtyy.",
+     "example": "”Kello juoksee edellä. / Minä / juoksen perässä.”"
+    },
+    "next": {
+     "notYet": "Oppilas kirjoittaa tekstin sanat lapuille ja kokeilee, montako lappua mahtuu säkeeseen.",
+     "nearly": "Oppilas lukee runon ääneen ja merkitsee kohdat, joissa hän hengittää.",
+     "secure": "Oppitunti 1: oppilas asettelee runon niin, että myös sen muoto kertoo aiheesta."
+    }
+   },
+   {
+    "id": "sanat",
+    "name": "Sanat ovat tarkkoja",
+    "kind": "content",
+    "label": "Sanat",
+    "notYet": {
+     "shows": "Sanat ovat yleisiä.",
+     "example": "”Hiljaisuus on kiva ja hyvä.”"
+    },
+    "nearly": {
+     "shows": "Yksi kohta on tarkka.",
+     "example": "”Hiljaisuudessa kuulen jääkaapin.”"
+    },
+    "secure": {
+     "shows": "Pienet, tarkat asiat tuovat aiheen lähelle.",
+     "example": "”Lattialauta narahtaa. / Lusikka lepää kupissa.”"
+    },
+    "next": {
+     "notYet": "Istukaa minuutti hiljaa. Oppilas kirjoittaa kolme asiaa, jotka hän kuuli.",
+     "nearly": "Oppilas vaihtaa yhden yleisen sanan sellaiseen, jonka voi nähdä tai kuulla.",
+     "secure": "Oppitunti 7, ”Luen lempitekstini yleisölle”: oppilas saa halutessaan lukea oman runonsa."
+    }
+   }
+  ]
+ },
+ "fi3-ai-tieto": {
+  "type": "G3-766",
+  "level": 3,
+  "taskA": "tieto:siili",
+  "taskB": "tieto:maja",
+  "lines": 9,
+  "instruction": "Kirjoita muistiinpanoista tietoteksti omin sanoin.",
+  "teacherNote": "Lue muistiinpanot ääneen ja varmista, että sanat ovat tuttuja. Oppilas ryhmittelee ne ensin: miltä eläin näyttää, missä se asuu ja mitä se tekee. Kirjoittamiseen riittää yksi oppitunti. Kaikkia muistiinpanoja ei tarvitse käyttää.",
+  "points": [
+   {
+    "id": "tieto",
+    "name": "Tieto on oikein ja omin sanoin",
+    "kind": "content",
+    "label": "Sisältö",
+    "notYet": {
+     "shows": "Muistiinpanot kopioidaan luetteloksi, tai tieto muuttuu vääräksi.",
+     "example": "”Piikkejä 6 000. Syö matoja. Yöllä.”"
+    },
+    "nearly": {
+     "shows": "Tiedot ovat oikein, mutta virkkeet ovat kaikki samanlaisia.",
+     "example": "”Siili syö matoja. Siili liikkuu yöllä. Siili nukkuu talven.”"
+    },
+    "secure": {
+     "shows": "Tiedoista syntyy virkkeitä, joissa asiat liittyvät toisiinsa.",
+     "example": "”Siili lähtee liikkeelle yöllä ja etsii matoja ja hyönteisiä.”"
+    },
+    "next": {
+     "notYet": "Oppilas kertoo yhden muistiinpanon ääneen kokonaisena virkkeenä. Kirjoita alku hänelle.",
+     "nearly": "Oppilas yhdistää kaksi muistiinpanoa sanalla ja, koska tai siksi.",
+     "secure": "Oppitunti 1: oppilas keksii tekstiinsä kysymyksen, johon lukija löytää vastauksen."
+    }
+   },
+   {
+    "id": "jarjestys",
+    "name": "Samat asiat ovat yhdessä",
+    "kind": "content",
+    "label": "Rakenne",
+    "notYet": {
+     "shows": "Asiat ovat sattumanvaraisessa järjestyksessä.",
+     "example": "Ruoka mainitaan alussa ja uudelleen lopussa."
+    },
+    "nearly": {
+     "shows": "Ryhmät erottuvat, mutta aloitus puuttuu.",
+     "example": "”Se rakentaa padon.” Lukija ei tiedä, mistä eläimestä kerrotaan."
+    },
+    "secure": {
+     "shows": "Aloitus kertoo aiheen, ja jokaisessa kappaleessa on yksi asia.",
+     "example": "”Majava on Suomen suurin jyrsijä.” Sitten kerrotaan padosta ja viimeiseksi ruoasta."
+    },
+    "next": {
+     "notYet": "Oppitunti 7, ”Muistiinpanot”: väritetään samaan asiaan kuuluvat muistiinpanot samalla värillä.",
+     "nearly": "Oppilas kirjoittaa alkuun virkkeen, joka vastaa kysymykseen: mikä eläin tämä on?",
+     "secure": "Oppilas keksii kappaleille väliotsikot."
+    }
+   },
+   {
+    "id": "oikein",
+    "name": "Virkkeet ja termit",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Virkkeistä puuttuu verbi tai rajat.",
+     "example": "”Majava pesä veden alla ovi”"
+    },
+    "nearly": {
+     "shows": "Virkkeet ovat kokonaisia, mutta muistiinpanojen sanoja on kopioitu väärin.",
+     "example": "”Siili syö matoja ja hyöteisiä.”"
+    },
+    "secure": {
+     "shows": "Virkkeet ovat kokonaisia ja muistiinpanojen sanat oikein.",
+     "example": "”Pesän ovi on veden alla.”"
+    },
+    "next": {
+     "notYet": "Etsikää jokaisesta virkkeestä verbi. Virkkeeseen, jossa sitä ei ole, lisätään se.",
+     "nearly": "Oppilas vertaa vaikeat sanat kirjain kirjaimelta muistiinpanoihin.",
+     "secure": "Oppilas lisää loppuun, mistä tieto on: tehtäväpaperin muistiinpanot."
+    }
+   }
+  ]
+ },
+ "fi3-ai-teksteja": {
+  "type": "G3-694",
+  "level": 3,
+  "taskA": "mielipide:lelupaiva",
+  "taskB": "mielipide:ulkotunti",
+  "lines": 9,
+  "instruction": "Kirjoita mielipidekirjoitus koulun lehteen.",
+  "teacherNote": "Lue kysymys ääneen. Kerro, että kumpikin kanta on yhtä hyvä: arvioit vain sitä, miten mielipide on perusteltu. Oppilas saa miettiä perusteluja parin kanssa viisi minuuttia, mutta kirjoittaa yksin.",
+  "points": [
+   {
+    "id": "mielipide",
+    "name": "Mielipide on selvä",
+    "kind": "content",
+    "label": "Mielipide",
+    "notYet": {
+     "shows": "Lukija ei tiedä, mitä kirjoittaja ajattelee.",
+     "example": "”Lelupäivä on päivä, jona on leluja.”"
+    },
+    "nearly": {
+     "shows": "Mielipide löytyy vasta lopusta tai vaihtuu kesken.",
+     "example": "”Lelupäivä on kiva. Mutta ehkä ei sittenkään.”"
+    },
+    "secure": {
+     "shows": "Ensimmäinen virke kertoo mielipiteen.",
+     "example": "”Minun mielestäni yksi tunti päivässä pitäisi pitää ulkona.”"
+    },
+    "next": {
+     "notYet": "Kysy: ”Kyllä vai ei?” Oppilas kirjoittaa vastauksensa kokonaisena virkkeenä.",
+     "nearly": "Oppilas siirtää mielipiteen alkuun ja toistaa sen lopussa toisin sanoin.",
+     "secure": "Oppilas lisää otsikon, josta mielipide näkyy."
+    }
+   },
+   {
+    "id": "perustelut",
+    "name": "Kaksi perustelua",
+    "kind": "content",
+    "label": "Perustelut",
+    "notYet": {
+     "shows": "Perustelu puuttuu, tai se toistaa mielipiteen.",
+     "example": "”Haluan lelupäivän, koska haluan sen.”"
+    },
+    "nearly": {
+     "shows": "Yksi perustelu toimii, toinen on lyhyt tai sama asia.",
+     "example": "”Ulkona on raikasta. Ulkona on hyvä ilma.”"
+    },
+    "secure": {
+     "shows": "Kaksi eri perustelua, ja ainakin toiseen on esimerkki.",
+     "example": "”Ulkona jaksaa keskittyä. Kun laskimme kävyillä, kaikki tekivät tehtävän loppuun.”"
+    },
+    "next": {
+     "notYet": "Oppilas jatkaa virkettä: ”Siitä olisi hyötyä, koska …”",
+     "nearly": "Kysy: ”Kenelle muulle siitä olisi hyötyä?” Vastaus on usein toinen perustelu.",
+     "secure": "Oppilas miettii, mitä eri mieltä oleva sanoisi, ja vastaa hänelle yhdellä virkkeellä."
+    }
+   },
+   {
+    "id": "lukija",
+    "name": "Sävy sopii koulun lehteen",
+    "kind": "conventions",
+    "label": "Lukija",
+    "notYet": {
+     "shows": "Teksti moittii ihmisiä tai on kuin viesti kaverille.",
+     "example": "”Joku sanoo ei, mut se on ihan tyhmä.”"
+    },
+    "nearly": {
+     "shows": "Sävy on asiallinen, mutta mukana on puhekieltä.",
+     "example": "”Mun mielestä meidän pitäis mennä ulos.”"
+    },
+    "secure": {
+     "shows": "Teksti on kohtelias ja kirjakieltä.",
+     "example": "”Minun mielestäni meidän pitäisi mennä ulos useammin.”"
+    },
+    "next": {
+     "notYet": "Oppitunti 1, ”Rehtorille vai ystävälle?”: etsitään virke, joka voisi loukata, ja kirjoitetaan se uudelleen.",
+     "nearly": "Oppilas alleviivaa kaksi puhekielen sanaa ja vaihtaa ne.",
+     "secure": "Oppitunti 6, ”Kirja-arvostelu”: oppilas perustelee mielipiteen kirjasta samalla tavalla."
+    }
+   }
+  ]
+ },
+ "fi3-ai-verkko": {
+  "type": "G3-782",
+  "level": 3,
+  "taskA": "puhtaaksi:kerho",
+  "taskB": "puhtaaksi:tori",
+  "lines": 6,
+  "instruction": "Etsi virheet, korjaa ne ja kirjoita teksti puhtaaksi.",
+  "teacherNote": "Teksti on ilmoitus, jonka toiset lukevat. Oppilas merkitsee virheet ensin tehtävään ja kirjoittaa sitten puhtaaksi. Oppilas, jolle kynä on hidas, kirjoittaa laitteella: silloin selkeyden sijasta katsotaan välit ja rivit. Käsialan kauneutta ei arvioida.",
+  "points": [
+   {
+    "id": "korjaukset",
+    "name": "Virheet on korjattu",
+    "kind": "conventions",
+    "label": "Oikeinkirjoitus",
+    "notYet": {
+     "shows": "Virheet kopioidaan puhtaaksikirjoitukseen.",
+     "example": "”peli kerho alkaa ensi tiistaina. ennenkuin tulet”"
+    },
+    "nearly": {
+     "shows": "Isot kirjaimet ja pisteet on korjattu, mutta sanoissa tai luettelossa on vielä virhe.",
+     "example": "”Pelikerho alkaa ensi tiistaina. Ennenkuin tulet, pyydä kotoa lupa.”"
+    },
+    "secure": {
+     "shows": "Myös yhdyssana, sanaväli ja luettelon pilkku on korjattu.",
+     "example": "”Ennen kuin tulet, pyydä kotoa lupa. Kerhossa pelataan shakkia, lautapelejä ja korttia.”"
+    },
+    "next": {
+     "notYet": "Oppilas lukee tekstin kolme kertaa: ensin hän etsii pisteet, sitten isot kirjaimet ja lopuksi sanat.",
+     "nearly": "Palatkaa jaksoon ”Oikeinkirjoitus” ja tarkistakaa sanat ennen kuin ja sen takia.",
+     "secure": "Oppilas tekee luokalle uuden virheilmoituksen ja sen ratkaisun."
+    }
+   },
+   {
+    "id": "selkea",
+    "name": "Toinen saa siitä selvän",
+    "kind": "conventions",
+    "label": "Selkeys",
+    "notYet": {
+     "shows": "Kirjaimia tai sanoja on vaikea erottaa toisistaan.",
+     "example": "Sanavälit puuttuvat, tai kirjaimet nousevat ja laskevat rivillä."
+    },
+    "nearly": {
+     "shows": "Tekstin voi lukea, mutta yksi asia vaihtelee.",
+     "example": "Kirjaimet ovat rivillä, mutta sanavälit ovat eri kokoisia."
+    },
+    "secure": {
+     "shows": "Kirjaimet ovat tasaisia, ja sanojen välissä on selvä väli.",
+     "example": "Kaveri lukee ilmoituksen kerralla ääneen."
+    },
+    "next": {
+     "notYet": "Oppitunti 6, ”Käsialatarkistus”: valitaan vain yksi asia, esimerkiksi sanaväli.",
+     "nearly": "Oppilas valitsee tekstistään parhaan rivin ja kirjoittaa seuraavan samalla tavalla.",
+     "secure": "Oppilas päättää, mikä tieto ilmoituksessa kannattaa kirjoittaa isommalla."
+    }
+   },
+   {
+    "id": "kokonaan",
+    "name": "Mitään ei jää pois",
+    "kind": "content",
+    "label": "Tarkkuus",
+    "notYet": {
+     "shows": "Sanoja tai kokonainen virke puuttuu.",
+     "example": "”Kirpputori on lauantaina. Varaa pöytä.”"
+    },
+    "nearly": {
+     "shows": "Yksi sana puuttuu tai on vaihtunut toiseksi.",
+     "example": "”Kirpputori on lauantaina pihalla.”"
+    },
+    "secure": {
+     "shows": "Kaikki tiedot ovat mukana.",
+     "example": "”Kirpputori on lauantaina koulun pihalla.”"
+    },
+    "next": {
+     "notYet": "Oppilas laittaa viivaimen luettavan rivin alle ja kopioi pari sanaa kerrallaan.",
+     "nearly": "Oppilas lukee alkuperäisen ja puhtaan tekstin vuorotellen virke kerrallaan.",
+     "secure": "Oppilas tarkistaa parin puhtaaksikirjoituksen samalla tavalla."
+    }
+   }
+  ]
  }
 }

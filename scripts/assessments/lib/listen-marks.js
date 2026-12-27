@@ -32,6 +32,9 @@ const CLASH = { star: /stjärn|stjern|étoile/i, heart: /hjärt|hjert|cœur/i, l
 // (nl-math-checks, 2026-12-22) the Dutch words of the same things
 const CLASH_NL = { star: /\bster(?:ren)?\b/i, heart: /\bhart(?:en|je|jes)?\b/i, leaf: /\bblad/i, boat: /\bboot|\bboten|zeil/i, crown: /kroon|koning/i, key: /sleutel/i };
 for (const k of Object.keys(CLASH_NL)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_NL[k].source, 'i');
+// (fi-units-math-k, 2026-12-27) the Finnish words of the same things
+const CLASH_FI = { star: /tähti|tähde|tähtiä|tähtien/i, heart: /sydä/i, leaf: /\blehti|\blehde|\blehtiä/i, boat: /\bvene|\blaiva|purje/i, crown: /kruunu|kuninga/i, key: /avai[mn]/i };
+for (const k of Object.keys(CLASH_FI)) CLASH[k] = new RegExp(CLASH[k].source + '|' + CLASH_FI[k].source, 'i');
 const plain = (h) => h.replace(/<style[^]*?<\/style>/g, ' ').replace(/<(svg|img)[^>]*(?:aria-label|alt)="([^"]*)"[^>]*>/g, ' $2 ').replace(/data-lcs-choice="([^"]*)"/g, '>$1<').replace(/<[^>]+>/g, ' ');
 const unesc = (s) => s.replace(/&nbsp;/g, '\u00a0').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const listens = (c, readsOf) => SLOT.test(c.html) || !!readsOf(c);

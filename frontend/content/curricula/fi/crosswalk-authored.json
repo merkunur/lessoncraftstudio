@@ -4280,9 +4280,29 @@
     {
      "id": "AI.1-2.S2",
      "rel": "teaches"
+    },
+    {
+     "id": "AI.3-6.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.3-6.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.3-6.T14",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.3-6.S2",
+     "rel": "teaches"
+    },
+    {
+     "id": "AI.3-6.S4",
+     "rel": "teaches"
     }
    ],
-   "why": "A first small book is read and talked about.",
+   "why": "A first small book is read and talked about. In 3. luokka the class reads three small books of level H or I in one hour and tells each other about them: fluent reading and watching one's own reading (T5), a good reading experience that is shared (T8), a wider choice of texts (T14), fiction and non-fiction read together (S2, S4).",
    "review": "fi-crosswalk, read against the goal texts 2026-12-25"
   },
   "K:read-decodable-text": {

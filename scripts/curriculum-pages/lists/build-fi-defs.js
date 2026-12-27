@@ -54,33 +54,13 @@ const PAGES = [
     metaTitle: 'OPS 2014: elämänkatsomustiedon tavoitteet, 1.–3. luokka',
     metaDescription: 'Opetussuunnitelman perusteiden 2014 elämänkatsomustiedon tavoitteet vuosiluokille 1–2 ja 3–6 sekä niihin sopivat oppitunnit, koko luokalle yhdessä.',
   },
+  // (fi-units-world-k, 2026-12-27) one page for the whole document: four pages by area would answer the same search
   {
-    id: 'esiopetus2014-kielet', ...ESI, areas: ['ESI.4.3.2'], subject: 'literacy',
-    slug: 'esiopetuksen-opetussuunnitelma-kielten-rikas-maailma',
-    title: 'Kielten rikas maailma: esiopetuksen perusteet 2014 ja tuokiomme',
-    metaTitle: 'Kielten rikas maailma: esiopetuksen tavoitteet ja tuokiot',
-    metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014, Kielten rikas maailma: mihin kohtiin meillä on tuokioita. Riimejä, tavuja, äänteitä, kirjaimia ja tarinoita.',
-  },
-  {
-    id: 'esiopetus2014-ymparisto', ...ESI, areas: ['ESI.4.3.4'], subject: 'science',
-    slug: 'esiopetuksen-opetussuunnitelma-tutkin-ja-toimin-ymparistossani',
-    title: 'Tutkin ja toimin ympäristössäni: esiopetuksen perusteet 2014 ja tuokiomme',
-    metaTitle: 'Tutkin ja toimin ympäristössäni: esiopetuksen tuokiot',
-    metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014, Tutkin ja toimin ympäristössäni: tuokiomme matematiikkaan, luontoon ja tekniikkaan, kohta kohdalta.',
-  },
-  {
-    id: 'esiopetus2014-yhteiso', ...ESI, areas: ['ESI.4.3.3'], subject: 'social',
-    slug: 'esiopetuksen-opetussuunnitelma-mina-ja-meidan-yhteisomme',
-    title: 'Minä ja meidän yhteisömme: esiopetuksen perusteet 2014 ja tuokiomme',
-    metaTitle: 'Minä ja meidän yhteisömme: esiopetuksen tuokiot',
-    metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014, Minä ja meidän yhteisömme: tuokiomme kavereista, perheistä, juhlista, katsomuksista ja lähiympäristöstä.',
-  },
-  {
-    id: 'esiopetus2014-kasvu', ...ESI, areas: ['ESI.4.3.5'], subject: 'kasvu',
-    slug: 'esiopetuksen-opetussuunnitelma-kasvan-liikun-ja-kehityn',
-    title: 'Kasvan, liikun ja kehityn: esiopetuksen perusteet 2014 ja tuokiomme',
-    metaTitle: 'Kasvan, liikun ja kehityn: esiopetuksen tuokiot',
-    metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014, Kasvan, liikun ja kehityn: tuokiomme ruoasta, unesta, terveydestä, tunteista, turvallisuudesta ja liikkeestä.',
+    id: 'esiopetus2014', ...ESI, subject: 'esiopetus',
+    slug: 'esiopetuksen-opetussuunnitelman-perusteet-2014',
+    title: 'Esiopetuksen opetussuunnitelman perusteet 2014 ja tuokiomme',
+    metaTitle: 'Esiopetuksen opetussuunnitelma 2014 ja tuokiot',
+    metaDescription: 'Esiopetuksen opetussuunnitelman perusteet 2014 osa osalta: oppimiskokonaisuudet ja laaja-alainen osaaminen sekä niihin sopivat tuokiot ja tehtäväarkit.',
   },
   // (fi-units-themes-a, 2026-12-27) the Vasu 2022 on ONE page: laaja-alainen osaaminen (2.7) and the five oppimisen alueet (4.5), with the
   // lessons of the theme year only (`themes`); its arts and movement parts carry framework keys of their own in the registry

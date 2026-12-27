@@ -12,36 +12,12 @@
    "weeks": 5,
    "points": [
     {
-     "point": "K:autumn-finds-sort",
-     "types": [
-      "K-745"
-     ],
-     "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat",
-     "line": "ESI.4.3.4.22 ESI.4.3.4.24 ESI.4.3.4.4 ESI.4.3.4.9"
-    },
-    {
-     "point": "K:our-tree-through-the-year",
-     "types": [
-      "K-962"
-     ],
-     "title": "Oma puumme koko vuoden",
-     "line": "ESI.4.3.4.1 ESI.4.3.4.22 ESI.4.3.4.6"
-    },
-    {
      "point": "K:right-of-public-access",
      "types": [
       "K-746"
      ],
      "title": "Saanko tehdä näin metsässä?",
      "line": "ESI.4.3.4.27 ESI.4.3.4.28 ESI.4.3.5.23"
-    },
-    {
-     "point": "P:mushroom-show-an-adult",
-     "types": [
-      "K-145"
-     ],
-     "title": "Sieni: katson ja näytän aikuiselle",
-     "line": "ESI.4.3.5.22 ESI.4.3.5.23 ESI.4.3.4.22"
     },
     {
      "point": "K:lost-in-the-forest",
@@ -52,11 +28,43 @@
      "line": "ESI.4.3.5.23 ESI.2.5.3.5"
     },
     {
-     "point": "K:animals-prepare-for-winter",
+     "point": "K:our-tree-through-the-year",
      "types": [
-      "K-963"
+      "K-962"
      ],
-     "title": "Miten eläimet valmistautuvat talveen?",
+     "title": "Oma puumme koko vuoden",
+     "line": "ESI.4.3.4.1 ESI.4.3.4.22 ESI.4.3.4.6"
+    },
+    {
+     "point": "P:forest-bingo",
+     "types": [
+      "K-998"
+     ],
+     "title": "Metsäretki: katson, kuuntelen ja etsin",
+     "line": "ESI.4.3.4.23 ESI.4.3.4.1 ESI.4.3.4.3"
+    },
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Syksyn löydöt: lajittelen lehdet, kävyt ja marjat",
+     "line": "ESI.4.3.4.22 ESI.4.3.4.24 ESI.4.3.4.4 ESI.4.3.4.9"
+    },
+    {
+     "point": "P:mushroom-show-an-adult",
+     "types": [
+      "K-145"
+     ],
+     "title": "Sieni: katson ja näytän aikuiselle",
+     "line": "ESI.4.3.5.22 ESI.4.3.5.23 ESI.4.3.4.22"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "Mitä eläimet syövät?",
      "line": "ESI.4.3.4.22 ESI.4.3.4.25"
     },
     {
@@ -69,20 +77,12 @@
      "line": "ESI.4.3.4.22 ESI.4.3.4.24"
     },
     {
-     "point": "K:animal-food",
+     "point": "K:animals-prepare-for-winter",
      "types": [
-      "K-691"
+      "K-963"
      ],
-     "title": "Mitä eläimet syövät?",
+     "title": "Miten eläimet valmistautuvat talveen?",
      "line": "ESI.4.3.4.22 ESI.4.3.4.25"
-    },
-    {
-     "point": "P:forest-bingo",
-     "types": [
-      "K-998"
-     ],
-     "title": "Metsäretki: katson, kuuntelen ja etsin",
-     "line": "ESI.4.3.4.23 ESI.4.3.4.1 ESI.4.3.4.3"
     }
    ]
   },
@@ -240,9 +240,11 @@
     },
     {
      "point": "K:sleep-and-move-week",
-     "needs": "fi-science-13",
      "title": "Uni- ja liikuntaviikkoni: millainen olo on?",
-     "line": "ESI.4.3.5.19 ESI.2.5.3.3 ESI.4.3.5.15"
+     "line": "ESI.4.3.5.19 ESI.2.5.3.3 ESI.4.3.5.15",
+     "types": [
+      "K-172"
+     ]
     }
    ]
   },

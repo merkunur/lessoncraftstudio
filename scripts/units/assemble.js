@@ -212,7 +212,7 @@ function assemble(loc, opt = {}) {
     if (L.standards) for (const id of L.standards) if (!(e.rows || []).some((r) => r.id === id)) bad(lw + ': ' + id + ' is not an objective of this teaching point in the registry');
     // (2026-12-14) a preschool objective (grade P: Head Start ELOF, BNCC educação infantil) is shown only in a preschool
     // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
-    const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
+    const preschoolOnly = (r) => { if (r.theme && unitYear !== 0) return false; const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0 && !(loc === 'es' && unitYear === 1)); };   // Mexico: the three years of preescolar are one fase, the third may look back
     const rows = (e.rows || []).filter((r) => !nodeById.has(r.id) || holds(reg, nodeById.get(r.id).f, d.grade)).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
     return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: (L.headings && L.headings[r.id]) || s.titles[s.titles.length - 1] || null, ...(L.goal ? { goal: L.goal } : {}) }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once

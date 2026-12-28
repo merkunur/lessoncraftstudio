@@ -1,12 +1,19 @@
 #!/usr/bin/env node
 /**
  * The Mexican registry (Daily Teaching System, Part 2; Spanish on this site is Mexican Spanish): the Plan de Estudio
- * 2022 of the Secretaría de Educación Pública — the Programas Sintéticos of Fase 3 (1° and 2° de primaria) and Fase 4
- * (3° and 4°): for each Campo formativo its Contenidos and, grade by grade, the Procesos de desarrollo de aprendizaje.
+ * 2022 of the Secretaría de Educación Pública — the Programas Sintéticos of Fase 2 (preescolar), Fase 3 (1° and 2° de
+ * primaria) and Fase 4 (3° and 4°): for each Campo formativo its Contenidos and, grade by grade, the Procesos de
+ * desarrollo de aprendizaje. In force in the school year 2026-2027 (IN_FORCE below; the evidence: no acuerdo in the
+ * Diario Oficial changed them up to 23 December 2026). The wording is read from the SEP's edition of June 2024 and
+ * compared, line by line, with its newest edition ("Primera edición, 2025"): the same words.
  *
  *   node scripts/curricula/build-es.js            → frontend/content/curricula/es/framework.json (+ crosswalk.json when
  *                                                   crosswalk-authored.json exists)
  *   node scripts/curricula/build-es.js --check | --list
+ *
+ * The crosswalk = crosswalk-authored.json (the first reviewers, against primaria) + crosswalk-2026-authored.json
+ * (28 December 2026: every point that was not yet read, and the goals no point had been laid beside; rows are only
+ * added, a reviewed row is never changed).
  *
  * Nothing is written from memory: the wording is read from the SEP's own PDFs (fetched into out/curricula/es/). Each
  * Campo formativo has a table of three columns:
@@ -31,7 +38,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { REPO, sha256, crosswalkFromAuthored, writeRegistry, fetchRaw } = require('./lib.js');
+const { REPO, ROOT, sha256, crosswalkFromAuthored, writeRegistry, fetchRaw } = require('./lib.js');
 const REG = 'es';
 const ACCESSED = '2026-11-11';
 const DIR = path.join(REPO, 'out', 'curricula', REG);
@@ -40,6 +47,18 @@ const FASES = [
   { no: 3, grades: ['1', '2'], file: 'fase3.pdf', url: 'https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase_3.pdf' },
   { no: 4, grades: ['3', '4'], file: 'fase4.pdf', url: 'https://educacionbasica.sep.gob.mx/wp-content/uploads/2024/06/Programa_Sintetico_Fase_4.pdf' },
 ];
+/** the acuerdos that hold in 2026-2027 and the newest edition of the three programmes, read as a second witness */
+const CHECKED = '2026-12-28';
+const EDITION = {
+  2: { file: 'fase2-2025.pdf', url: 'https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf' },
+  3: { file: 'fase3-2025.pdf', url: 'https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%203-2025.pdf' },
+  4: { file: 'fase4-2025.pdf', url: 'https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%204-2025.pdf' },
+};
+const IN_FORCE = {
+  years: '2026/27', checked: CHECKED,
+  acuerdos: 'Plan de Estudio: Acuerdo 14/08/22 (DOF 19-08-2022), modified by Acuerdo 06/08/23 (DOF 15-08-2023); Programas Sintéticos, Fases 2 a 6: Acuerdo 08/08/23 (DOF 15-08-2023)',
+  note: 'no acuerdo in the Diario Oficial de la Federación from 16-08-2023 to 23-12-2026 changes the plan or the programmes of preescolar and primaria',
+};
 const CAMPOS = [
   { code: 'LEN', name: 'Lenguajes', key: 'nem-lenguajes', subject: 'ela' },
   { code: 'SPC', name: 'Saberes y Pensamiento Científico', key: 'nem-saberes-y-pensamiento-cientifico', subject: 'math-science' },
@@ -99,7 +118,10 @@ const join = (lines) => lines.map((s) => s.trim()).join('\n')
   // a word broken over a page WITHOUT its hyphen ("desa" / "rrollo"): the second piece is no word of the document
   // and the two together are one
   .replace(new RegExp('([' + LETTERS + ']+)\\n([a-záéíóúñü]+)', 'g'), (m, a, b) => (!VOCAB.has(b) && VOCAB.has((a + b).toLowerCase()) ? a + b : m))
-  .replace(/\n/g, ' ').replace(/\s+/g, ' ').trim();
+  .replace(/\n/g, ' ').replace(/\s+/g, ' ')
+  // a real hyphen at a line end whose second half is a number or a short word ("COVID-" / "19", "causa-" / "efecto"):
+  // the text's own hyphen, no space after it
+  .replace(/\b(COVID)- (?=\d)/g, '$1-').replace(/\b(causa)- (?=efecto)/g, '$1-').trim();
 
 function parse(fase, pages) {
   const nodes = [], problems = [];
@@ -185,6 +207,55 @@ function parse(fase, pages) {
   return { nodes, problems };
 }
 
+/**
+ * The newest edition says the same: every line of it, letters and figures only, is a line of the registry, and the
+ * other way round. (Its layout runs two processes of Fase 3 together, F3.HC.20: a line may be the join of several.)
+ */
+function sameWords(fase, mine, theirs, problems) {
+  const bare = (s) => s.toLowerCase().replace(/[^a-záéíóúñü0-9]/g, '');
+  const cells = (list) => { const m = new Map(); for (const n of list) { const k = n.kind === 'content' ? n.id : n.parent + '.G' + n.grade; m.set(k, (m.get(k) || '') + bare(n.text)); } return m; };
+  const a = cells(mine), b = cells(theirs);
+  for (const [k, v] of a) if (b.get(k) !== v) problems.push('fase ' + fase.no + ' ' + k + ': the edition of 2025 reads otherwise');
+  for (const k of b.keys()) if (!a.has(k)) problems.push('fase ' + fase.no + ' ' + k + ': only in the edition of 2025');
+  return a.size;
+}
+
+/**
+ * The rows of crosswalk-2026-authored.json on top of the first crosswalk: { points: { id: { rows: [{ id, rel }], why } },
+ * none: { id: reason } }. A row names one single goal (a process); a reviewed row stays as it is; a point the first
+ * reviewers found no line for (they read primaria only) gets its rows here.
+ */
+const UNREAD = 'not yet read against this curriculum';
+function addRows(file, rows, nodes, problems) {
+  const count = { points: 0, teaches: 0, prepares: 0 };
+  const f = path.join(ROOT, REG, file);
+  if (!rows || !fs.existsSync(f)) return count;
+  const goals = new Map(nodes.filter((n) => n.kind === 'standard').map((n) => [n.id, n]));
+  const authored = JSON.parse(fs.readFileSync(f, 'utf8'));
+  for (const [pid, a] of Object.entries(authored.points || {})) {
+    const W = file + ': ' + pid, e = rows[pid], add = [];
+    if (!e) { problems.push(W + ' is not a teaching point'); continue; }
+    if (typeof a.why !== 'string' || a.why.trim().length < 18) problems.push(W + ' has no one-line `why`');
+    if (!(a.rows || []).length) { problems.push(W + ' has no row'); continue; }
+    for (const r of a.rows) {
+      const n = goals.get(r.id);
+      if (!n) { problems.push(W + ' names ' + r.id + ', which is not a single goal'); continue; }
+      if (!['teaches', 'prepares'].includes(r.rel)) problems.push(W + ' → ' + r.id + ' has the relation "' + r.rel + '"');
+      if (add.concat(e.rows || []).some((x) => x.id === r.id)) problems.push(W + ' names ' + r.id + ' twice');
+      add.push({ id: r.id, rel: r.rel, grade: n.grade }); count[r.rel]++;
+    }
+    if (e.none) rows[pid] = { rows: add, by: e.by }; else e.rows = e.rows.concat(add);
+    count.points++;
+  }
+  // the reason of a point that no goal asks for takes the place of "not yet read" only
+  for (const [pid, why] of Object.entries(authored.none || {})) {
+    if (!rows[pid]) problems.push(file + ': none: ' + pid + ' is not a teaching point');
+    else if (rows[pid].none === UNREAD) rows[pid] = { ...rows[pid], none: why };
+  }
+  for (const [pid, e] of Object.entries(rows)) if (e.none === UNREAD) problems.push(pid + ' is not yet read against this curriculum');
+  return count;
+}
+
 /** how many contenidos the programme's own overview prints for each campo (its table "Panorama de los Contenidos") */
 function panorama(pages) {
   const out = {};
@@ -225,26 +296,40 @@ function panorama(pages) {
       if (n.text.length < 8) problems.push(n.id + ': wording too short: "' + n.text + '"');
     }
   }
+  // the newest edition is read after the three of 2024, so that its words change nothing in how those were put together
+  const editionHash = [];
+  let cellsSame = 0;
+  for (const fase of FASES) {
+    const e = EDITION[fase.no];
+    editionHash.push(sha256(await fetchRaw(REG, e.file, e.url)));
+    const again = parse(fase, wordsOf(e.file));
+    problems.push(...again.problems.map((m) => 'edition 2025: ' + m));
+    cellsSame += sameWords(fase, nodes.filter((n) => n.kind !== 'area' && n.id.startsWith('F' + fase.no + '.')), again.nodes, problems);
+  }
   for (const c of CAMPOS) {
     const pc = perCampo.get(c.key);
     frameworks.push({ key: c.key, short: 'Plan de Estudio 2022', subject: c.subject, title: 'Programa Sintético, Campo formativo ' + c.name + ' (Fases 2, 3 y 4)', publisher: 'Secretaría de Educación Pública (México)', year: '2024', officialDocument: pc.urls.join(' '), readFrom: pc.urls.join(' '), accessed: ACCESSED, sha256: pc.hashes.join(' '),
       version: 'Plan de Estudio para la educación preescolar, primaria y secundaria 2022; Programas Sintéticos as published by the SEP in June 2024', band: 'Fase 2 = preescolar (P1, P2, P3), Fase 3 = 1° and 2° de primaria, Fase 4 = 3° and 4°; a contenido belongs to the fase, a process to one grade', ids: 'this registry\'s own (the programme numbers nothing): fase, campo, contenido, grade, process',
-      citation: 'Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).', checkedAgainstPdf: pc.contents + ' contenidos and ' + pc.processes + ' procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence' });
+      citation: 'Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).', checkedAgainstPdf: pc.contents + ' contenidos and ' + pc.processes + ' procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence',
+      inForce: IN_FORCE, newestEdition: { name: 'Programa Sintético, Primera edición, 2025', urls: FASES.map((f) => EDITION[f.no].url).join(' '), sha256: editionHash.join(' '), compared: 'the same words in every contenido and every grade\'s cell (' + CHECKED + ')' } });
   }
   const seen = new Set();
   for (const n of nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
   if (process.argv.includes('--list')) for (const n of nodes) console.log((n.kind === 'area' ? '' : n.kind === 'content' ? '  ' : '      ') + n.id + ' [' + n.grade + ']  ' + n.text);
   const cw = crosswalkFromAuthored(REG, nodes);
   problems.push(...cw.problems);
+  const added = addRows('crosswalk-2026-authored.json', cw.rows, nodes, problems);
   for (const m of problems.slice(0, 60)) console.log('FAIL  ' + m);
   const framework = { $comment: 'GENERATED by scripts/curricula/build-es.js from the SEP\'s Programas Sintéticos named under `frameworks`. The wording of every node is the programme\'s own; it is stored for reference and is never shown to a visitor as a quotation. The ids are this registry\'s. Do not edit by hand.', locale: 'es', country: 'MX', frameworks, nodes };
-  const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-es.js from crosswalk-authored.json (written from the official text by reviewers who teach primaria in Mexico): every teaching point → the contenidos and processes it teaches, prepares or extends, with the grade of each.', locale: 'es', points: cw.rows } : null;
+  const crosswalk = cw.rows ? { $comment: 'GENERATED by scripts/curricula/build-es.js from crosswalk-authored.json (written from the official text by reviewers who teach primaria in Mexico) and crosswalk-2026-authored.json (every point and goal that had not been read, December 2026): every teaching point → the contenidos and processes it teaches, prepares or extends, with the grade of each.', locale: 'es', points: cw.rows } : null;
   let diff = 0;
   if (!problems.length) diff = writeRegistry(REG, framework, crosswalk, process.argv.includes('--check'));
   const by = {};
   for (const n of nodes) by[n.f + ' ' + n.kind] = (by[n.f + ' ' + n.kind] || 0) + 1;
   console.log('es framework: ' + nodes.length + ' nodes (' + Object.entries(by).map(([k, v]) => k + ' ' + v).join(', ') + ')');
-  console.log(cw.rows ? 'es crosswalk: ' + cw.authored + ' points mapped, ' + cw.none + ' with no counterpart' : 'es: no crosswalk yet');
+  console.log('edition 2025: ' + cellsSame + ' contenidos and cells compared');
+  const mapped = cw.rows ? Object.values(cw.rows).filter((e) => !e.none).length : 0;
+  console.log(cw.rows ? 'es crosswalk: ' + mapped + ' points mapped, ' + (Object.keys(cw.rows).length - mapped) + ' with no counterpart (rows added in December 2026: ' + added.teaches + ' teaches, ' + added.prepares + ' prepares, on ' + added.points + ' points)' : 'es: no crosswalk yet');
   if (problems.length || diff) { console.log((problems.length + diff) + ' problem(s) (' + problems.length + ' found)'); process.exit(1); }
 })().catch((e) => { console.error(e.stack || e.message); process.exit(1); });
 void panorama;

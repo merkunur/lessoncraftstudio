@@ -18,7 +18,19 @@
    "band": "Fase 2 = preescolar (P1, P2, P3), Fase 3 = 1° and 2° de primaria, Fase 4 = 3° and 4°; a contenido belongs to the fase, a process to one grade",
    "ids": "this registry's own (the programme numbers nothing): fase, campo, contenido, grade, process",
    "citation": "Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).",
-   "checkedAgainstPdf": "60 contenidos and 435 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence"
+   "checkedAgainstPdf": "60 contenidos and 435 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence",
+   "inForce": {
+    "years": "2026/27",
+    "checked": "2026-12-28",
+    "acuerdos": "Plan de Estudio: Acuerdo 14/08/22 (DOF 19-08-2022), modified by Acuerdo 06/08/23 (DOF 15-08-2023); Programas Sintéticos, Fases 2 a 6: Acuerdo 08/08/23 (DOF 15-08-2023)",
+    "note": "no acuerdo in the Diario Oficial de la Federación from 16-08-2023 to 23-12-2026 changes the plan or the programmes of preescolar and primaria"
+   },
+   "newestEdition": {
+    "name": "Programa Sintético, Primera edición, 2025",
+    "urls": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%203-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%204-2025.pdf",
+    "sha256": "c2246d06b3afd75d1bb949352a7cbfe830607faf34265849ee5551c2349d0ba4 18e69257090e2222b4b199ed9558e6c77ee17f082aba5e5b1d264fe235a925b9 84eacf026114b47a3d4cffb6e926068fe6f8cb1c5abae8fd5c063eb9b41e1e26",
+    "compared": "the same words in every contenido and every grade's cell (2026-12-28)"
+   }
   },
   {
    "key": "nem-saberes-y-pensamiento-cientifico",
@@ -35,7 +47,19 @@
    "band": "Fase 2 = preescolar (P1, P2, P3), Fase 3 = 1° and 2° de primaria, Fase 4 = 3° and 4°; a contenido belongs to the fase, a process to one grade",
    "ids": "this registry's own (the programme numbers nothing): fase, campo, contenido, grade, process",
    "citation": "Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).",
-   "checkedAgainstPdf": "44 contenidos and 304 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence"
+   "checkedAgainstPdf": "44 contenidos and 304 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence",
+   "inForce": {
+    "years": "2026/27",
+    "checked": "2026-12-28",
+    "acuerdos": "Plan de Estudio: Acuerdo 14/08/22 (DOF 19-08-2022), modified by Acuerdo 06/08/23 (DOF 15-08-2023); Programas Sintéticos, Fases 2 a 6: Acuerdo 08/08/23 (DOF 15-08-2023)",
+    "note": "no acuerdo in the Diario Oficial de la Federación from 16-08-2023 to 23-12-2026 changes the plan or the programmes of preescolar and primaria"
+   },
+   "newestEdition": {
+    "name": "Programa Sintético, Primera edición, 2025",
+    "urls": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%203-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%204-2025.pdf",
+    "sha256": "c2246d06b3afd75d1bb949352a7cbfe830607faf34265849ee5551c2349d0ba4 18e69257090e2222b4b199ed9558e6c77ee17f082aba5e5b1d264fe235a925b9 84eacf026114b47a3d4cffb6e926068fe6f8cb1c5abae8fd5c063eb9b41e1e26",
+    "compared": "the same words in every contenido and every grade's cell (2026-12-28)"
+   }
   },
   {
    "key": "nem-etica-naturaleza-y-sociedades",
@@ -52,7 +76,19 @@
    "band": "Fase 2 = preescolar (P1, P2, P3), Fase 3 = 1° and 2° de primaria, Fase 4 = 3° and 4°; a contenido belongs to the fase, a process to one grade",
    "ids": "this registry's own (the programme numbers nothing): fase, campo, contenido, grade, process",
    "citation": "Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).",
-   "checkedAgainstPdf": "44 contenidos and 228 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence"
+   "checkedAgainstPdf": "44 contenidos and 228 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence",
+   "inForce": {
+    "years": "2026/27",
+    "checked": "2026-12-28",
+    "acuerdos": "Plan de Estudio: Acuerdo 14/08/22 (DOF 19-08-2022), modified by Acuerdo 06/08/23 (DOF 15-08-2023); Programas Sintéticos, Fases 2 a 6: Acuerdo 08/08/23 (DOF 15-08-2023)",
+    "note": "no acuerdo in the Diario Oficial de la Federación from 16-08-2023 to 23-12-2026 changes the plan or the programmes of preescolar and primaria"
+   },
+   "newestEdition": {
+    "name": "Programa Sintético, Primera edición, 2025",
+    "urls": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%203-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%204-2025.pdf",
+    "sha256": "c2246d06b3afd75d1bb949352a7cbfe830607faf34265849ee5551c2349d0ba4 18e69257090e2222b4b199ed9558e6c77ee17f082aba5e5b1d264fe235a925b9 84eacf026114b47a3d4cffb6e926068fe6f8cb1c5abae8fd5c063eb9b41e1e26",
+    "compared": "the same words in every contenido and every grade's cell (2026-12-28)"
+   }
   },
   {
    "key": "nem-de-lo-humano-y-lo-comunitario",
@@ -69,7 +105,19 @@
    "band": "Fase 2 = preescolar (P1, P2, P3), Fase 3 = 1° and 2° de primaria, Fase 4 = 3° and 4°; a contenido belongs to the fase, a process to one grade",
    "ids": "this registry's own (the programme numbers nothing): fase, campo, contenido, grade, process",
    "citation": "Secretaría de Educación Pública (2024). Programa Sintético de la Fase 2 (preescolar), de la Fase 3 y de la Fase 4 (primaria).",
-   "checkedAgainstPdf": "48 contenidos and 208 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence"
+   "checkedAgainstPdf": "48 contenidos and 208 procesos de desarrollo de aprendizaje read; every contenido holds a process; every process is a full sentence",
+   "inForce": {
+    "years": "2026/27",
+    "checked": "2026-12-28",
+    "acuerdos": "Plan de Estudio: Acuerdo 14/08/22 (DOF 19-08-2022), modified by Acuerdo 06/08/23 (DOF 15-08-2023); Programas Sintéticos, Fases 2 a 6: Acuerdo 08/08/23 (DOF 15-08-2023)",
+    "note": "no acuerdo in the Diario Oficial de la Federación from 16-08-2023 to 23-12-2026 changes the plan or the programmes of preescolar and primaria"
+   },
+   "newestEdition": {
+    "name": "Programa Sintético, Primera edición, 2025",
+    "urls": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%202-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%203-2025.pdf https://educacionbasica.sep.gob.mx/wp-content/uploads/2025/Plan_y_programas_de_estudio_2025/WEB%20FASE%204-2025.pdf",
+    "sha256": "c2246d06b3afd75d1bb949352a7cbfe830607faf34265849ee5551c2349d0ba4 18e69257090e2222b4b199ed9558e6c77ee17f082aba5e5b1d264fe235a925b9 84eacf026114b47a3d4cffb6e926068fe6f8cb1c5abae8fd5c063eb9b41e1e26",
+    "compared": "the same words in every contenido and every grade's cell (2026-12-28)"
+   }
   }
  ],
  "nodes": [
@@ -6223,7 +6271,7 @@
    "kind": "content",
    "grade": "1-2",
    "parent": "F3.HC",
-   "text": "Efectos de la pandemia de COVID- 19 en las familias, la escuela y la comunidad."
+   "text": "Efectos de la pandemia de COVID-19 en las familias, la escuela y la comunidad."
   },
   {
    "id": "F3.HC.3.G1.1",
@@ -8893,7 +8941,7 @@
    "kind": "standard",
    "grade": "3",
    "parent": "F4.SPC.6",
-   "text": "Indaga y describe el impacto de las actividades humanas del entorno natural del lugar donde vive, y establece relaciones causa- efecto en la naturaleza y en la salud de las personas."
+   "text": "Indaga y describe el impacto de las actividades humanas del entorno natural del lugar donde vive, y establece relaciones causa-efecto en la naturaleza y en la salud de las personas."
   },
   {
    "id": "F4.SPC.6.G4.1",

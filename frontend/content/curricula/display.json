@@ -265,19 +265,43 @@
    "frameworks": {
     "nem-lenguajes": {
      "short": "Plan de Estudio 2022",
-     "show": "area"
+     "show": "area",
+     "titleKinds": [
+      "area",
+      "subarea",
+      "content"
+     ],
+     "titleMax": 110
     },
     "nem-saberes-y-pensamiento-cientifico": {
      "short": "Plan de Estudio 2022",
-     "show": "area"
+     "show": "area",
+     "titleKinds": [
+      "area",
+      "subarea",
+      "content"
+     ],
+     "titleMax": 110
     },
     "nem-etica-naturaleza-y-sociedades": {
      "short": "Plan de Estudio 2022",
-     "show": "area"
+     "show": "area",
+     "titleKinds": [
+      "area",
+      "subarea",
+      "content"
+     ],
+     "titleMax": 110
     },
     "nem-de-lo-humano-y-lo-comunitario": {
      "short": "Plan de Estudio 2022",
-     "show": "area"
+     "show": "area",
+     "titleKinds": [
+      "area",
+      "subarea",
+      "content"
+     ],
+     "titleMax": 110
     }
    }
   },

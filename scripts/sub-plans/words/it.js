@@ -34,7 +34,7 @@ module.exports = {
     'euro', 'perla', 'perle', 'bordo', 'marzo', 'segno', 'leggere', 'scrivere', 'disegnare', 'colorare', 'camminare', 'saltare', 'correre', 'sedersi',
     'mangiare', 'giocare', 'cantare', 'contare', 'dormire', 'bere', 'rosso', 'blu', 'verde', 'giallo', 'nero', 'bianco', 'rosa', 'viola', 'marrone',
     'grigio']),
-  homographs: new Set(['sale', 'pesca', 'riga', 'sette', 'ora', 'ore', 'tappo', 'mora', 'sega', 'punta', 'torta', 'fine', 'sera', 'spesa', 'rete', 'lira', 'tasto', ...lanes.homographs]),
+  homographs: new Set(['sale', 'soli', 'pesca', 'riga', 'sette', 'ora', 'ore', 'tappo', 'mora', 'sega', 'punta', 'torta', 'fine', 'sera', 'spesa', 'rete', 'lira', 'tasto', ...lanes.homographs]),
   examples: lanes.examples,
   drawn: lanes.drawn,
 };

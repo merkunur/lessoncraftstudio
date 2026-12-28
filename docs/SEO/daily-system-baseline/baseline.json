@@ -1,11 +1,11 @@
 {
- "captured": "2026-12-24T16:52:21.264Z",
+ "captured": "2026-12-28T12:30:43.641Z",
  "via": "origin 127.0.0.1",
  "shards": {
   "/sitemap/0.xml": 4930,
   "/sitemap/1.xml": 4862,
   "/sitemap/2.xml": 952,
-  "/sitemap/3.xml": 6392,
+  "/sitemap/3.xml": 6848,
   "/sitemap/4.xml": 4607,
   "/sitemap/5.xml": 4382,
   "/sitemap/6.xml": 4460,
@@ -1552,13 +1552,13 @@
   "https://www.lessoncraftstudio.com/da": {
    "status": 200,
    "location": null,
-   "title": "Gratis arbejdsark og generator, børnehave til 3. klasse · LessonCraftStudio",
+   "title": "Gratis arbejdsark, generator og forløb til 0.-3. klasse · LessonCraftStudio",
    "description": "Gratis arbejdsark til print og interaktive opgaver for børnehave og 1.-3. klasse — matematik, læsning, ordforråd. Tilpasset Fælles Mål.",
    "canonical": "https://www.lessoncraftstudio.com/da",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Arbejdsark og generatorer",
+   "h1": "Arbejdsark, generatorer og forløb",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da",
     "de https://www.lessoncraftstudio.com/de",
@@ -6356,13 +6356,13 @@
   "https://www.lessoncraftstudio.com/fi": {
    "status": 200,
    "location": null,
-   "title": "Ilmaisia tulostettavia tehtäviä ja tehtävägeneraattori · LessonCraftStudio",
-   "description": "Tulostettavia tehtäviä ja interaktiivisia harjoituksia esiopetuksesta 3. luokkaan. OPS 2014 -yhteensopiva. Ilmaiseksi, 11 kielellä.",
+   "title": "Ilmaisia tulostettavia tehtäviä ja tuntisuunnitelmia, eskari–3. lk · LessonCraftStudio",
+   "description": "Tulostettavia tehtäviä, tuntisuunnitelmia ja interaktiivisia harjoituksia esiopetuksesta 3. luokkaan OPS 2014:n mukaan. Tehtävät ilmaiseksi.",
    "canonical": "https://www.lessoncraftstudio.com/fi",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,
    "h1Count": 1,
-   "h1": "Tehtävät ja generaattorit",
+   "h1": "Tehtävät, oppitunnit ja generaattorit",
    "hreflang": [
     "da https://www.lessoncraftstudio.com/da",
     "de https://www.lessoncraftstudio.com/de",

@@ -1,0 +1,500 @@
+{
+ "$comment": "Último ano da educação infantil, Ciências, corpo e saúde: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "ptk-cie-corpo",
+   "slug": "corpo-e-cinco-sentidos-educacao-infantil",
+   "title": "Meu corpo e meus cinco sentidos",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Corpo humano na educação infantil: atividades",
+   "metaDescription": "Corpo humano e cinco sentidos na pré-escola: {L} aulas em {W} semanas com partes do corpo, rosto, articulações e o que sentimos depois de correr.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-354",
+      "K-360",
+      "K-361",
+      "K-362"
+     ],
+     "title": "As partes do meu corpo",
+     "line": "EI03EO05 EI03ET01"
+    },
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-344",
+      "K-363"
+     ],
+     "title": "Meu rosto e as partes que vêm aos pares",
+     "line": "EI03EO05 EI03ET01"
+    },
+    {
+     "point": "K:five-senses",
+     "types": [
+      "K-355"
+     ],
+     "title": "Os cinco sentidos",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:joints-where-i-bend",
+     "types": [
+      "K-001"
+     ],
+     "title": "Onde o meu corpo dobra?",
+     "line": "EI03CG02 EI03ET01"
+    },
+    {
+     "point": "K:what-my-body-does",
+     "types": [
+      "K-096"
+     ],
+     "title": "Depois de correr: o que eu sinto?",
+     "line": "EI03ET01 EI03CG04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-cuidar",
+   "slug": "cuidados-com-o-corpo-educacao-infantil",
+   "title": "Eu cuido de mim",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Higiene e saúde na educação infantil: atividades",
+   "metaDescription": "Higiene e saúde na pré-escola: {L} aulas em {W} semanas para lavar as mãos, escovar os dentes, comer bem, beber água, dormir e entender a vacina.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:hygiene-habits",
+     "types": [
+      "K-380",
+      "K-382"
+     ],
+     "title": "Lavar as mãos, tomar banho, pentear o cabelo",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:tooth-brushing",
+     "types": [
+      "K-968"
+     ],
+     "title": "Escovo todos os dentes",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:germ-busters",
+     "types": [
+      "K-711"
+     ],
+     "title": "Espirro no cotovelo e lavo as mãos",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:germs-spread-vaccines-help",
+     "types": [
+      "K-901"
+     ],
+     "title": "A vacina protege o meu corpo",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "title": "O que me ajuda a crescer?",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
+     ],
+     "title": "Água quando tenho sede",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "title": "Dormir e brincar fazem bem",
+     "line": "EI03CG04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-bichos",
+   "slug": "animais-educacao-infantil",
+   "title": "Bichos de perto e de longe",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Animais na educação infantil: atividades",
+   "metaDescription": "Animais na pré-escola: {L} aulas em {W} semanas sobre filhotes, moradias, comida, bichinhos do jardim e o jeito certo de cuidar de um animal.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "title": "Os filhotes dos animais",
+     "line": "EI03ET05 EI03ET03"
+    },
+    {
+     "point": "K:animal-groups-homes",
+     "types": [
+      "K-204",
+      "K-209",
+      "K-383"
+     ],
+     "title": "Em casa, na fazenda e na natureza",
+     "line": "EI03ET05 EI03ET03"
+    },
+    {
+     "point": "K:living-nonliving",
+     "types": [
+      "K-201"
+     ],
+     "title": "Ser vivo ou não?",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:garden-minibeasts",
+     "types": [
+      "K-973"
+     ],
+     "title": "Quantas patas tem este bichinho?",
+     "line": "EI03ET04 EI03ET01"
+    },
+    {
+     "point": "K:animal-food",
+     "types": [
+      "K-691"
+     ],
+     "title": "O que os animais comem?",
+     "line": "EI03ET03"
+    },
+    {
+     "point": "K:caring-for-animals",
+     "types": [
+      "K-971"
+     ],
+     "title": "Eu cuido e respeito",
+     "line": "EI03ET03 EI03EO01"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-experimentos",
+   "slug": "experimentos-educacao-infantil",
+   "title": "Pequenos cientistas: testo e descubro",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Experimentos na educação infantil: atividades",
+   "metaDescription": "Experimentos na pré-escola: {L} aulas em {W} semanas com água, gelo, ímã, ar e misturas: a criança pensa, testa, olha e conta o que descobriu.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:keeps-water-out",
+     "types": [
+      "K-055"
+     ],
+     "title": "A água passa ou fica em cima?",
+     "line": "EI03ET01 EI03ET02"
+    },
+    {
+     "point": "K:what-dissolves",
+     "types": [
+      "K-045"
+     ],
+     "title": "Some na água? Vamos misturar",
+     "line": "EI03ET02 EI03ET04"
+    },
+    {
+     "point": "K:snow-ice-melt",
+     "types": [
+      "K-747"
+     ],
+     "title": "O gelo derrete: onde primeiro?",
+     "line": "EI03ET02 EI03ET04"
+    },
+    {
+     "point": "K:magnets-push-and-pull",
+     "types": [
+      "K-897"
+     ],
+     "title": "O ímã puxa ou não puxa?",
+     "line": "EI03ET02 EI03ET05"
+    },
+    {
+     "point": "K:air-is-there",
+     "types": [
+      "K-051"
+     ],
+     "title": "O ar está aqui, mesmo sem aparecer",
+     "line": "EI03ET02"
+    },
+    {
+     "point": "K:we-found-out",
+     "types": [
+      "K-890"
+     ],
+     "title": "Como a gente descobriu?",
+     "line": "EI03ET03"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-tempo",
+   "slug": "tempo-ceu-e-dia-e-noite-educacao-infantil",
+   "title": "O tempo, o céu, o dia e a noite",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Tempo, céu, dia e noite na educação infantil",
+   "metaDescription": "O tempo, o céu, o dia e a noite na pré-escola: {L} aulas em {W} semanas com quadro do tempo, quente e frio, calor do Sol, sombra e o que há no céu.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-356",
+      "K-364"
+     ],
+     "title": "Como está o tempo hoje?",
+     "line": "EI03ET04 EI03ET01"
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-211",
+      "K-365"
+     ],
+     "title": "Quente, morno ou frio?",
+     "line": "EI03ET01 EI03ET04"
+    },
+    {
+     "point": "K:day-night",
+     "types": [
+      "K-208"
+     ],
+     "title": "De dia e de noite",
+     "line": "EI03ET01"
+    },
+    {
+     "point": "K:sun-warms",
+     "types": [
+      "K-703"
+     ],
+     "title": "No sol ou na sombra: onde está mais quente?",
+     "line": "EI03ET02 EI03ET01"
+    },
+    {
+     "point": "K:sky-objects",
+     "types": [
+      "K-097"
+     ],
+     "title": "O que tem no céu?",
+     "line": "EI03ET01 EI03ET04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-plantas",
+   "slug": "plantas-e-horta-educacao-infantil",
+   "title": "Plantas, horta e o que vem da terra",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Plantas e horta na educação infantil: atividades",
+   "metaDescription": "Plantas e horta na pré-escola: {L} aulas em {W} semanas para plantar milho, cuidar da horta, separar folhas e sementes e saber de onde vem a comida.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "K-376"
+     ],
+     "title": "O que a planta precisa para crescer",
+     "line": "EI03ET03"
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "title": "O diário do meu pé de milho",
+     "line": "EI03ET04 EI03ET02"
+    },
+    {
+     "point": "K:kita-garden",
+     "types": [
+      "K-972"
+     ],
+     "title": "Nossa horta no caixote",
+     "line": "EI03ET03 EI03EO03"
+    },
+    {
+     "point": "K:autumn-finds-sort",
+     "types": [
+      "K-745"
+     ],
+     "title": "Folha, semente ou fruto?",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "K-202"
+     ],
+     "title": "Frutas, legumes e verduras",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:harvest-festival",
+     "types": [
+      "K-964"
+     ],
+     "title": "Onde nasce? Na terra, na planta baixa, na árvore",
+     "line": "EI03ET05 EI03ET03"
+    },
+    {
+     "point": "K:from-the-farm-not-the-factory",
+     "types": [
+      "K-094"
+     ],
+     "title": "De onde vem? Farinha, queijo e camiseta",
+     "line": "EI03ET03 EI03ET06"
+    },
+    {
+     "point": "K:our-tree-through-the-year",
+     "types": [
+      "K-962"
+     ],
+     "title": "O ipê fica amarelo na seca",
+     "line": "EI03ET04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-planeta",
+   "slug": "cuidar-do-planeta-educacao-infantil",
+   "title": "Cuidar da água, da terra e das coisas",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Cuidar do planeta na educação infantil: atividades",
+   "metaDescription": "Cuidar do planeta na pré-escola: {L} aulas em {W} semanas sobre coleta seletiva, água, luz, conserto de objetos e a casca que vira terra na composteira.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366",
+      "K-367"
+     ],
+     "title": "Cada lixo na sua lixeira",
+     "line": "EI03ET05"
+    },
+    {
+     "point": "K:good-for-tomorrow",
+     "types": [
+      "K-778"
+     ],
+     "title": "Fecho a torneira, apago a luz",
+     "line": "EI03ET03 EI03ET02"
+    },
+    {
+     "point": "K:repair-not-throw-away",
+     "types": [
+      "K-976"
+     ],
+     "title": "Quebrou? Vamos consertar!",
+     "line": "EI03ET02 EI03TS02"
+    },
+    {
+     "point": "P:peel-to-soil",
+     "types": [
+      "K-151"
+     ],
+     "title": "A casca vira terra",
+     "line": "EI03ET02 EI03ET04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-cie-som-cor",
+   "slug": "som-cor-e-movimento-educacao-infantil",
+   "title": "Som, cor e movimento",
+   "grade": "K",
+   "subject": "science",
+   "metaTitle": "Som, cor e movimento na educação infantil",
+   "metaDescription": "Som, cor e movimento na pré-escola: {L} aulas em {W} semanas para construir um instrumento, fazer chuva com as mãos, criar figuras e brincar no calor.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:build-instruments",
+     "types": [
+      "K-784"
+     ],
+     "title": "Meu chocalho tem som",
+     "line": "EI03TS01 EI03TS03"
+    },
+    {
+     "point": "K:sound-story",
+     "types": [
+      "K-084"
+     ],
+     "title": "Fazemos chuva com as mãos",
+     "line": "EI03TS03 EI03TS01"
+    },
+    {
+     "point": "K:turn-a-shape-into-a-picture",
+     "types": [
+      "K-770"
+     ],
+     "title": "Um círculo que vira…",
+     "line": "EI03TS02"
+    },
+    {
+     "point": "K:body-in-motion",
+     "types": [
+      "K-003"
+     ],
+     "title": "Meu boneco corre, pula e senta",
+     "line": "EI03CG03 EI03TS02"
+    },
+    {
+     "point": "K:move-in-all-weathers",
+     "types": [
+      "K-101"
+     ],
+     "title": "Brincar no calor: sombra, água e pausa",
+     "line": "EI03CG02 EI03CG04"
+    },
+    {
+     "point": "K:follow-a-build-sheet",
+     "types": [
+      "K-026"
+     ],
+     "title": "Monto olhando o desenho",
+     "line": "EI03CG05 EI03TS02"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "ptk-cie-corpo",
+   "ptk-cie-cuidar",
+   "ptk-cie-bichos",
+   "ptk-cie-experimentos",
+   "ptk-cie-tempo",
+   "ptk-cie-plantas",
+   "ptk-cie-planeta",
+   "ptk-cie-som-cor"
+  ]
+ }
+}

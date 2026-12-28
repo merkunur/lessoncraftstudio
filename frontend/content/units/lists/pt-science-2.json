@@ -1,0 +1,416 @@
+{
+ "$comment": "2º ano, Ciências, corpo e saúde: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "pt2-cie-materiais",
+   "slug": "materiais-e-objetos-2-ano",
+   "title": "De que são feitos os objetos?",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Materiais e objetos, 2º ano: atividades",
+   "metaDescription": "Materiais no 2º ano: {L} aulas em {W} semanas para descrever, testar e escolher materiais, conhecer as partes dos objetos e como eles eram feitos no passado.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:materials",
+     "types": [
+      "G2-348"
+     ],
+     "title": "Coleta seletiva: qual é diferente pelo material?",
+     "line": "EF02CI01"
+    },
+    {
+     "point": "2:natural-or-human-made",
+     "types": [
+      "G2-852"
+     ],
+     "title": "Da natureza ou feito por gente?",
+     "line": "EF02CI01"
+    },
+    {
+     "point": "2:describe-materials",
+     "types": [
+      "G2-584"
+     ],
+     "title": "Liso, duro, flexível: descrevo os materiais",
+     "line": "EF02CI02"
+    },
+    {
+     "point": "2:best-material",
+     "types": [
+      "G2-585"
+     ],
+     "title": "O melhor material para cada objeto",
+     "line": "EF02CI02"
+    },
+    {
+     "point": "2:parts-of-an-object",
+     "types": [
+      "G2-077"
+     ],
+     "title": "A panela: cada parte tem sua tarefa",
+     "line": "EF02CI01 EF02CI02"
+    },
+    {
+     "point": "2:take-apart-build",
+     "types": [
+      "G2-586"
+     ],
+     "title": "Desmontar e montar de novo",
+     "line": "EF02CI02"
+    },
+    {
+     "point": "1:hinge-lock-zipper",
+     "types": [
+      "G1-013"
+     ],
+     "title": "Abrir e fechar: zíper, tranca, botão",
+     "line": "EF02CI01"
+    },
+    {
+     "point": "2:materials-solve-problems",
+     "types": [
+      "G2-851"
+     ],
+     "title": "Um problema, um material",
+     "line": "EF02CI02"
+    }
+   ]
+  },
+  {
+   "id": "pt2-cie-casa-segura",
+   "slug": "casa-segura-e-saude-2-ano",
+   "title": "Casa segura e cuidado com a saúde",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Prevenção de acidentes em casa, 2º ano",
+   "metaDescription": "Prevenção de acidentes e saúde no 2º ano: {L} aulas em {W} semanas com fogo, tomada, remédios, produtos de limpeza, animais, vacina e pedido de ajuda.",
+   "weeks": 8,
+   "points": [
+    {
+     "point": "2:remove-accident-sources",
+     "types": [
+      "G2-416"
+     ],
+     "title": "Perigos em casa: o que eu mudo?",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "title": "O fogo ajuda e o fogo queima",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "title": "Choque elétrico: em casa e na rua",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:medicines-and-saying-no",
+     "types": [
+      "G2-806"
+     ],
+     "title": "Remédio, bebida e cigarro: não é para criança",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:poisoning-what-to-do",
+     "types": [
+      "G2-883"
+     ],
+     "title": "Veneno em casa: o que fazer, para quem ligar",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "title": "O que este cachorro está dizendo?",
+     "line": "EF02CI03 EF02CI04"
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ],
+     "title": "Germes e vacinas",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:doctor-or-dentist",
+     "types": [
+      "G2-904"
+     ],
+     "title": "Com quem eu falo quando não estou bem?",
+     "line": "EF02HI10 EF02CI03"
+    }
+   ]
+  },
+  {
+   "id": "pt2-cie-plantas",
+   "slug": "plantas-partes-agua-e-luz-2-ano",
+   "title": "Plantas: partes, água, luz e visitas",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Plantas: partes, água e luz, 2º ano: atividades",
+   "metaDescription": "Plantas no 2º ano: {L} aulas em {W} semanas sobre partes e funções, um experimento com água e luz, sementes que viajam e os bichos que visitam a flor.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "title": "Partes da planta",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G2-363",
+      "G2-364"
+     ],
+     "title": "Partes que comemos e o que cada parte faz",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "2:plants-light-water",
+     "types": [
+      "G2-903"
+     ],
+     "title": "Quatro vasos, um experimento: água e luz",
+     "line": "EF02CI05"
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "title": "Sementes que viajam",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "2:be-a-pollinator",
+     "types": [
+      "G2-601"
+     ],
+     "title": "Quem ajuda a flor?",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "title": "Cada árvore com sua folha e seu fruto",
+     "line": "EF02CI06 EF02CI04"
+    }
+   ]
+  },
+  {
+   "id": "pt2-cie-animais",
+   "slug": "animais-e-lugares-2-ano",
+   "title": "Animais, plantas e o lugar onde vivem",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Animais e seus ambientes, 2º ano: atividades",
+   "metaDescription": "Animais e plantas no 2º ano: {L} aulas em {W} semanas para descrever tamanho, forma e fase da vida e relacionar cada ser vivo ao ambiente em que vive.",
+   "weeks": 8,
+   "points": [
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G1-202",
+      "G1-206",
+      "G1-398",
+      "G1-406",
+      "G1-407"
+     ],
+     "title": "Onde vivem e o que comem os animais",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G2-380",
+      "G2-381"
+     ],
+     "title": "Adaptação: cada animal combina com seu lugar",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "1:life-cycles",
+     "types": [
+      "G1-203",
+      "G1-377",
+      "G1-388",
+      "G1-389",
+      "G1-390"
+     ],
+     "title": "Fases da vida: galinha, borboleta, sapo, planta",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:life-cycles",
+     "types": [
+      "G2-365",
+      "G2-366"
+     ],
+     "title": "Metamorfose: quem vira o quê?",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:compare-habitats",
+     "types": [
+      "G2-603"
+     ],
+     "title": "Floresta, Caatinga e mar: quem vive ali?",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:schoolyard-survey",
+     "types": [
+      "G2-602"
+     ],
+     "title": "Contagem no pátio: quantas espécies?",
+     "line": "EF02CI04"
+    },
+    {
+     "point": "2:plants-for-habitats",
+     "types": [
+      "G2-604"
+     ],
+     "title": "Cada planta no seu lugar",
+     "line": "EF02CI04 EF02CI05"
+    },
+    {
+     "point": "2:small-animals-in-the-grass",
+     "types": [
+      "G2-743"
+     ],
+     "title": "Quantas patas? Bichinhos do capim",
+     "line": "EF02CI04"
+    }
+   ]
+  },
+  {
+   "id": "pt2-cie-sol",
+   "slug": "sol-sombra-e-calor-2-ano",
+   "title": "O Sol, a sombra e o calor",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Sol, sombra e calor, 2º ano: atividades",
+   "metaDescription": "Sol e sombra no 2º ano: {L} aulas em {W} semanas para medir a sombra durante o dia, comparar superfícies ao Sol, ler o termômetro e se proteger do calor.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "title": "Como nasce uma sombra?",
+     "line": "EF02CI07"
+    },
+    {
+     "point": "1:shadow-through-day",
+     "types": [
+      "G1-634"
+     ],
+     "title": "Minha sombra durante o dia",
+     "line": "EF02CI07"
+    },
+    {
+     "point": "2:surfaces-in-the-sun",
+     "needs": "pt-science-n3",
+     "title": "O que esquenta mais ao Sol?",
+     "line": "EF02CI08"
+    },
+    {
+     "point": "2:thermometer-celsius",
+     "types": [
+      "G2-902"
+     ],
+     "title": "Leio o termômetro",
+     "line": "EF02CI08"
+    },
+    {
+     "point": "2:sun-heat-cold",
+     "types": [
+      "G2-612"
+     ],
+     "title": "Calor, Sol e frio: eu me preparo",
+     "line": "EF02CI08 EF02CI03"
+    },
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-368"
+     ],
+     "title": "Por que existem o dia e a noite?",
+     "line": "EF02CI07"
+    }
+   ]
+  },
+  {
+   "id": "pt2-cie-alimentos",
+   "slug": "alimentos-e-agua-2-ano",
+   "title": "Alimentos, água e energia de todo dia",
+   "grade": "2",
+   "subject": "science",
+   "metaTitle": "Alimentação, água e sono, 2º ano: atividades",
+   "metaDescription": "Alimentação e água no 2º ano: {L} aulas em {W} semanas sobre o que cada alimento dá, hábitos saudáveis, economia de água e luz e a poça que some.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ],
+     "title": "O que cada alimento me dá?",
+     "line": "EF02CI06"
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G2-379"
+     ],
+     "title": "Hábitos saudáveis: por que são importantes?",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "title": "Menos água, menos luz",
+     "line": "EF02GE11"
+    },
+    {
+     "point": "2:evaporation-diary",
+     "types": [
+      "G2-744"
+     ],
+     "title": "Para onde foi a água da poça?",
+     "line": "EF02CI08"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "pt2-cie-materiais",
+   "pt2-cie-casa-segura",
+   "pt2-cie-plantas",
+   "pt2-cie-animais",
+   "pt2-cie-sol",
+   "pt2-cie-alimentos"
+  ]
+ }
+}

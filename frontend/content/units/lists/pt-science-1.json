@@ -1,0 +1,320 @@
+{
+ "$comment": "1º ano, Ciências, corpo e saúde: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "pt1-cie-corpo",
+   "slug": "corpo-humano-e-sentidos-1-ano",
+   "title": "Meu corpo por fora e por dentro",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Corpo humano e sentidos, 1º ano: atividades",
+   "metaDescription": "Corpo humano no 1º ano: {L} aulas em {W} semanas sobre partes do corpo, cinco sentidos, articulações e ossos, com atividades para ler, ligar e escrever.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "title": "As partes do corpo",
+     "line": "EF01CI02"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358",
+      "G1-359",
+      "G1-360",
+      "G1-361"
+     ],
+     "title": "Os cinco sentidos e seus órgãos",
+     "line": "EF01CI02"
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-770"
+     ],
+     "title": "Cheirar, tocar, escutar: três testes",
+     "line": "EF01CI02"
+    },
+    {
+     "point": "1:joints-and-bones",
+     "types": [
+      "G1-065"
+     ],
+     "title": "Articulações e alguns ossos",
+     "line": "EF01CI02"
+    },
+    {
+     "point": "1:bend-or-turn",
+     "types": [
+      "G1-066"
+     ],
+     "title": "Dobra ou gira? Meu corpo se move",
+     "line": "EF01CI02"
+    }
+   ]
+  },
+  {
+   "id": "pt1-cie-saude",
+   "slug": "higiene-alimentacao-e-dengue-1-ano",
+   "title": "Higiene, comida e saúde todos os dias",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Higiene, alimentação e dengue, 1º ano: atividades",
+   "metaDescription": "Higiene e saúde no 1º ano: {L} aulas em {W} semanas com hábitos de higiene, grupos de alimentos, açúcar escondido, lanche e combate ao mosquito da dengue.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-403",
+      "G1-404",
+      "G1-405"
+     ],
+     "title": "Hábitos de higiene e por que eles protegem",
+     "line": "EF01CI03"
+    },
+    {
+     "point": "1:habit-to-grow",
+     "types": [
+      "G1-647"
+     ],
+     "title": "Mexer o corpo, beber água, descansar",
+     "line": "EF01CI03 EF01CI05"
+    },
+    {
+     "point": "1:where-biting-bugs-are",
+     "types": [
+      "G1-830"
+     ],
+     "title": "Sem água parada não tem mosquito",
+     "line": "EF01CI03"
+    },
+    {
+     "point": "1:food-groups",
+     "types": [
+      "G1-207"
+     ],
+     "title": "Os grupos de alimentos",
+     "line": "EF01CI03"
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "types": [
+      "G1-833"
+     ],
+     "title": "Onde tem açúcar escondido?",
+     "line": "EF01CI03"
+    },
+    {
+     "point": "1:healthy-lunchbox",
+     "types": [
+      "G1-954"
+     ],
+     "title": "Meu lanche muda a cada dia",
+     "line": "EF01CI03 EF01GE11"
+    }
+   ]
+  },
+  {
+   "id": "pt1-cie-dia-noite",
+   "slug": "dia-noite-e-passagem-do-tempo-1-ano",
+   "title": "O dia, a noite e o tempo que passa",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Dia, noite e passagem do tempo, 1º ano",
+   "metaDescription": "Dia, noite e calendário no 1º ano: {L} aulas em {W} semanas sobre a rotina das crianças, os bichos do dia e da noite, a semana e o ano.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:time-comes-back-time-goes-on",
+     "types": [
+      "G1-090"
+     ],
+     "title": "O tempo que volta e o tempo que segue",
+     "line": "EF01CI05"
+    },
+    {
+     "point": "1:daily-rhythm",
+     "types": [
+      "G1-067"
+     ],
+     "title": "Meu dia: aprender, brincar, comer, descansar",
+     "line": "EF01CI06 EF01CI05"
+    },
+    {
+     "point": "1:day-night-sky",
+     "types": [
+      "G1-636"
+     ],
+     "title": "O céu de dia e o céu de noite",
+     "line": "EF01CI05 EF01CI06"
+    },
+    {
+     "point": "1:day-animals-night-animals",
+     "needs": "pt-science-n1",
+     "title": "Quem acorda quando a gente dorme?",
+     "line": "EF01CI06"
+    },
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "title": "Cuido de um animal todos os dias",
+     "line": "EF01CI06 EF01HI03"
+    },
+    {
+     "point": "1:sow-and-plant",
+     "types": [
+      "G1-955"
+     ],
+     "title": "A horta da escola, semana por semana",
+     "line": "EF01CI05"
+    }
+   ]
+  },
+  {
+   "id": "pt1-cie-tempo",
+   "slug": "chuva-vento-calor-e-roupas-1-ano",
+   "title": "Chuva, vento, calor e frio",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Tempo, chuva, vento e calor, 1º ano: atividades",
+   "metaDescription": "O tempo no 1º ano: {L} aulas em {W} semanas para registrar chuva, vento e calor, comparar lugares do Brasil e escolher roupas e comidas para cada época.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:weather",
+     "types": [
+      "G1-362",
+      "G1-363"
+     ],
+     "title": "Como está o tempo?",
+     "line": "EF01GE05 EF01GE10"
+    },
+    {
+     "point": "1:temperature-log",
+     "types": [
+      "G1-073"
+     ],
+     "title": "A semana no termômetro: ontem, hoje, amanhã",
+     "line": "EF01GE05"
+    },
+    {
+     "point": "1:weather-through-the-seasons",
+     "types": [
+      "G1-162"
+     ],
+     "title": "Tempo de chuva e tempo de seca",
+     "line": "EF01GE05 EF01GE11"
+    },
+    {
+     "point": "1:seasons-where-i-live",
+     "types": [
+      "G1-089"
+     ],
+     "title": "Julho no Sul e julho no Norte",
+     "line": "EF01GE05 EF01GE11"
+    },
+    {
+     "point": "1:rain-wind-and-heat-in-my-district",
+     "needs": "pt-science-n2",
+     "title": "Chuva, vento e calor no meu bairro",
+     "line": "EF01GE10 EF01GE05"
+    },
+    {
+     "point": "1:feel-nature",
+     "types": [
+      "G1-070"
+     ],
+     "title": "Sinto o vento, a sombra, a terra",
+     "line": "EF01GE10 EF01CI02"
+    },
+    {
+     "point": "1:same-spot-four-seasons",
+     "types": [
+      "G1-011"
+     ],
+     "title": "O mesmo cantinho, quatro vezes no ano",
+     "line": "EF01GE05 EF01GE10"
+    }
+   ]
+  },
+  {
+   "id": "pt1-cie-materiais",
+   "slug": "materiais-e-reciclagem-1-ano",
+   "title": "Do que as coisas são feitas?",
+   "grade": "1",
+   "subject": "science",
+   "metaTitle": "Materiais e reciclagem, 1º ano: atividades",
+   "metaDescription": "Materiais e reciclagem no 1º ano: {L} aulas em {W} semanas sobre origem dos materiais, testes simples, coleta seletiva e o caminho da latinha com os catadores.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:raw-material-to-object",
+     "types": [
+      "G1-077"
+     ],
+     "title": "Do barro ao pote, do algodão à camiseta",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "1:evidence-about-materials",
+     "types": [
+      "G1-869"
+     ],
+     "title": "Dobra, estica ou quebra? Eu testo",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "1:living-nonliving-or-made-by-living",
+     "types": [
+      "G1-072"
+     ],
+     "title": "Vivo, não vivo ou feito por um ser vivo?",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364",
+      "G1-365"
+     ],
+     "title": "Coleta seletiva: de que material é?",
+     "line": "EF01CI01"
+    },
+    {
+     "point": "1:deposit-return",
+     "types": [
+      "G1-012"
+     ],
+     "title": "O caminho da latinha",
+     "line": "EF01CI01 EF01GE07"
+    },
+    {
+     "point": "1:sink-float",
+     "types": [
+      "G1-204",
+      "G1-399",
+      "G1-408"
+     ],
+     "title": "Afunda ou flutua? Pense, teste, compare",
+     "line": "EF01CI01"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "pt1-cie-corpo",
+   "pt1-cie-saude",
+   "pt1-cie-dia-noite",
+   "pt1-cie-tempo",
+   "pt1-cie-materiais"
+  ]
+ }
+}

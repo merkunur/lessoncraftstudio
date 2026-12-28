@@ -1,0 +1,452 @@
+{
+ "$comment": "3º ano, Ciências, corpo e saúde: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.science.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "pt3-cie-som",
+   "slug": "som-vibracao-3-ano",
+   "title": "Som: tudo que vibra faz barulho",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Som e vibração, 3º ano: atividades de Ciências",
+   "metaDescription": "Som no 3º ano: {L} aulas em {W} semanas para produzir sons, ver a vibração, comparar forte e fraco, grave e agudo, construir um telefone de copos e cuidar do ruído.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:vibrations-make-sound",
+     "types": [
+      "G1-626"
+     ],
+     "title": "Como nasce um som?",
+     "line": "EF03CI01"
+    },
+    {
+     "point": "1:sound-moves-things",
+     "types": [
+      "G1-627"
+     ],
+     "title": "O arroz que dança: vejo a vibração",
+     "line": "EF03CI01"
+    },
+    {
+     "point": "1:sounds-from-moving-air",
+     "types": [
+      "G1-161"
+     ],
+     "title": "Forte ou fraco, grave ou agudo",
+     "line": "EF03CI01"
+    },
+    {
+     "point": "1:cup-telephone",
+     "types": [
+      "G1-628"
+     ],
+     "title": "Telefone de copos",
+     "line": "EF03CI01"
+    },
+    {
+     "point": "2:quiet-loud-sounds",
+     "types": [
+      "G2-859"
+     ],
+     "title": "Quantos decibéis? O barulho da escola",
+     "line": "EF03CI03"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-luz",
+   "slug": "luz-visao-e-audicao-3-ano",
+   "title": "Luz, olhos e ouvidos",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Luz, visão e audição, 3º ano: atividades",
+   "metaDescription": "Luz no 3º ano: {L} aulas em {W} semanas sobre fontes de luz, materiais transparentes e opacos, espelhos, água que engana os olhos e o cuidado com visão e audição.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:see-with-light",
+     "types": [
+      "G1-629"
+     ],
+     "title": "Sem luz não vejo: a caixa escura",
+     "line": "EF03CI02"
+    },
+    {
+     "point": "1:light-inventions",
+     "types": [
+      "G1-870"
+     ],
+     "title": "Luz do Sol, luz da lâmpada",
+     "line": "EF03CI02 EF03CI03"
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "title": "A luz passa ou não passa?",
+     "line": "EF03CI02"
+    },
+    {
+     "point": "1:mirrors-bounce-light",
+     "types": [
+      "G1-631"
+     ],
+     "title": "Espelho, água e lente: a luz muda de caminho",
+     "line": "EF03CI02"
+    },
+    {
+     "point": "3:the-eye",
+     "types": [
+      "G3-726"
+     ],
+     "title": "O olho por fora e por dentro",
+     "line": "EF03CI03"
+    },
+    {
+     "point": "2:protect-five-senses",
+     "types": [
+      "G2-884"
+     ],
+     "title": "Cuido dos olhos e dos ouvidos",
+     "line": "EF03CI03"
+    },
+    {
+     "point": "3:sleep-screens-play",
+     "types": [
+      "G3-604"
+     ],
+     "title": "Meu dia em meias horas: dormir, tela, movimento",
+     "line": "EF03CI03"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-animais-grupos",
+   "slug": "animais-grupos-e-modos-de-vida-3-ano",
+   "title": "Animais: grupos e modos de vida",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Grupos de animais, 3º ano: atividades",
+   "metaDescription": "Animais no 3º ano: {L} aulas em {W} semanas para agrupar por penas, pelos, escamas e patas, fazer fichas de animais, estudar movimento, camuflagem e vida em grupo.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:animal-classes-coverings",
+     "types": [
+      "G1-201",
+      "G1-205"
+     ],
+     "title": "Penas, pelos, escamas: animais em grupos",
+     "line": "EF03CI06"
+    },
+    {
+     "point": "3:sort-by-what-they-have",
+     "types": [
+      "G3-120"
+     ],
+     "title": "Com coluna ou sem coluna?",
+     "line": "EF03CI06"
+    },
+    {
+     "point": "3:living-thing-id-card",
+     "types": [
+      "G3-119"
+     ],
+     "title": "Ficha do sapo-cururu",
+     "line": "EF03CI04 EF03CI06"
+    },
+    {
+     "point": "3:organs-that-move-animals",
+     "types": [
+      "G3-122"
+     ],
+     "title": "Pata, asa, nadadeira: como ele se move?",
+     "line": "EF03CI04 EF03CI06"
+    },
+    {
+     "point": "3:camouflage",
+     "types": [
+      "G3-598"
+     ],
+     "title": "Onde está o bicho? A camuflagem",
+     "line": "EF03CI04"
+    },
+    {
+     "point": "3:animals-in-groups",
+     "types": [
+      "G3-597"
+     ],
+     "title": "Viver em grupo: para quê?",
+     "line": "EF03CI04"
+    },
+    {
+     "point": "3:wolf-and-dog",
+     "types": [
+      "G3-928"
+     ],
+     "title": "Cachorro e lobo-guará: parentes diferentes",
+     "line": "EF03CI04 EF03CI06"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-nascer",
+   "slug": "nascer-e-crescer-animais-3-ano",
+   "title": "Nascer e crescer: na terra e na água",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Ciclo de vida dos animais, 3º ano",
+   "metaDescription": "Ciclo de vida no 3º ano: {L} aulas em {W} semanas sobre ovos, filhotes, girinos, cuidado dos pais, animais que viajam ou esperam e o crescimento humano.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "title": "Borboleta e sapo: duas transformações",
+     "line": "EF03CI05"
+    },
+    {
+     "point": "1:life-cycles-bird-mammal-fish",
+     "types": [
+      "G1-900"
+     ],
+     "title": "Peixe e galinha: do ovo ao adulto",
+     "line": "EF03CI05"
+    },
+    {
+     "point": "1:animal-parents",
+     "types": [
+      "G1-638"
+     ],
+     "title": "Quem cuida dos filhotes?",
+     "line": "EF03CI05"
+    },
+    {
+     "point": "3:animals-in-water",
+     "types": [
+      "G3-412"
+     ],
+     "title": "Peixe, rã e libélula: respirar e ter filhotes",
+     "line": "EF03CI04 EF03CI05"
+    },
+    {
+     "point": "3:migration-hibernation-dormancy",
+     "types": [
+      "G3-924"
+     ],
+     "title": "Viajar ou esperar: dois jeitos de passar o ano",
+     "line": "EF03CI04"
+    },
+    {
+     "point": "3:new-life",
+     "types": [
+      "G3-087"
+     ],
+     "title": "Como um bebê cresce antes de nascer",
+     "line": "EF03CI05"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-terra-ceu",
+   "slug": "planeta-terra-e-ceu-3-ano",
+   "title": "Planeta Terra e o céu",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Planeta Terra e céu, 3º ano: atividades",
+   "metaDescription": "Terra e céu no 3º ano: {L} aulas em {W} semanas com globo, mapa-múndi, água salgada e doce, Sol, Lua, planetas e o que se vê no céu de dia e de noite.",
+   "weeks": 8,
+   "points": [
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-396"
+     ],
+     "title": "Continentes e oceanos",
+     "line": "EF03CI07"
+    },
+    {
+     "point": "2:globe-toss",
+     "types": [
+      "G2-590"
+     ],
+     "title": "Globo no ar: mais água ou mais terra?",
+     "line": "EF03CI07"
+    },
+    {
+     "point": "1:from-globe-to-planisphere",
+     "types": [
+      "G1-098"
+     ],
+     "title": "Do globo para o mapa",
+     "line": "EF03CI07 EF03GE06"
+    },
+    {
+     "point": "2:water-on-earth",
+     "types": [
+      "G2-589"
+     ],
+     "title": "Água na Terra: doce, salgada, gelada",
+     "line": "EF03CI07 EF03GE09"
+    },
+    {
+     "point": "1:sun-earth-moon",
+     "types": [
+      "G1-378"
+     ],
+     "title": "Sol, Terra ou Lua: de quem é a frase?",
+     "line": "EF03CI08"
+    },
+    {
+     "point": "3:day-sky-and-night-sky",
+     "needs": "pt-science-n4",
+     "title": "Céu de dia, céu de noite: o que eu vejo?",
+     "line": "EF03CI08"
+    },
+    {
+     "point": "2:sun-moon-telescopes",
+     "types": [
+      "G2-860"
+     ],
+     "title": "A Lua durante um mês",
+     "line": "EF03CI08"
+    },
+    {
+     "point": "3:planets",
+     "types": [
+      "G3-394",
+      "G3-395"
+     ],
+     "title": "Planetas em ordem: rochosos e gigantes",
+     "line": "EF03CI08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-solo",
+   "slug": "solo-e-ciclo-da-agua-3-ano",
+   "title": "O solo e a água debaixo dos nossos pés",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Solo: tipos, vida e usos, 3º ano",
+   "metaDescription": "Solo no 3º ano: {L} aulas em {W} semanas para comparar amostras, testar a permeabilidade, achar vida na terra, conhecer usos do solo e registrar uma experiência.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "1:soil-detectives",
+     "types": [
+      "G1-874"
+     ],
+     "title": "Três solos, três funis: por onde a água passa?",
+     "line": "EF03CI09"
+    },
+    {
+     "point": "3:life-in-the-soil",
+     "types": [
+      "G3-121"
+     ],
+     "title": "O solo está vivo",
+     "line": "EF03CI09 EF03CI06"
+    },
+    {
+     "point": "3:use-save-resources",
+     "types": [
+      "G3-923"
+     ],
+     "title": "Para que usamos o solo?",
+     "line": "EF03CI10 EF03GE05"
+    },
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-385"
+     ],
+     "title": "O ciclo da água",
+     "line": "EF03CI10 EF03GE09"
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "title": "Relatório da experiência: flutua ou afunda?",
+     "line": "EF03CI01"
+    }
+   ]
+  },
+  {
+   "id": "pt3-cie-saude",
+   "slug": "saude-alimentacao-e-primeiros-cuidados-3-ano",
+   "title": "Meu corpo em ação: comer, mover, prevenir",
+   "grade": "3",
+   "subject": "science",
+   "metaTitle": "Alimentação e saúde, 3º ano: atividades",
+   "metaDescription": "Saúde no 3º ano: {L} aulas em {W} semanas sobre comida de verdade, a lupa dos rótulos, o caminho dos germes, primeiros cuidados e o coração em movimento.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:myplate-day",
+     "types": [
+      "G3-603"
+     ],
+     "title": "Comida de verdade: um dia inteiro",
+     "line": "EF03GE05 EF03CI10"
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-419"
+     ],
+     "title": "A lupa no rótulo",
+     "line": "EF03GE08"
+    },
+    {
+     "point": "3:how-germs-spread",
+     "types": [
+      "G3-602"
+     ],
+     "title": "A viagem de um germe",
+     "line": "EF03GE09"
+    },
+    {
+     "point": "3:first-aid-small-injuries",
+     "types": [
+      "G3-887"
+     ],
+     "title": "Tombo, corte, queimadura: o primeiro cuidado",
+     "line": "EF03GE11 EF03CI03"
+    },
+    {
+     "point": "3:measure-pulse",
+     "types": [
+      "G3-216"
+     ],
+     "title": "Meu coração em repouso e depois de pular",
+     "line": "EF03CI04 EF03CI05"
+    },
+    {
+     "point": "3:surroundings-and-health",
+     "types": [
+      "G3-805"
+     ],
+     "title": "O ar, a água e o barulho do meu lugar",
+     "line": "EF03CI03 EF03GE09"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "pt3-cie-som",
+   "pt3-cie-luz",
+   "pt3-cie-animais-grupos",
+   "pt3-cie-nascer",
+   "pt3-cie-terra-ceu",
+   "pt3-cie-solo",
+   "pt3-cie-saude"
+  ]
+ }
+}

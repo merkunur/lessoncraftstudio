@@ -1,0 +1,418 @@
+{
+ "$comment": "Último ano da educação infantil, História, Geografia, Ensino Religioso (many traditions, no confession), convivência e proteção: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "ptk-soc-turma",
+   "slug": "eu-e-minha-turma-educacao-infantil",
+   "title": "Eu e minha turma",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Eu e minha turma na educação infantil: atividades",
+   "metaDescription": "Eu e minha turma na pré-escola: {L} aulas em {W} semanas para mostrar o que já sei, receber um colega novo, conhecer a escola e fazer combinados.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:i-can",
+     "types": [
+      "K-705"
+     ],
+     "title": "Já sei fazer isto e isto estou aprendendo",
+     "line": "EI03EO02"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "types": [
+      "K-887",
+      "K-750"
+     ],
+     "title": "Eu e você: igual e diferente",
+     "line": "EI03EO05 EI03EO06"
+    },
+    {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ],
+     "title": "Chegou alguém novo na turma",
+     "line": "EI03EO03 EI03EO06"
+    },
+    {
+     "point": "K:school-helpers",
+     "types": [
+      "K-961"
+     ],
+     "title": "Quem trabalha na nossa escola?",
+     "line": "EI03EO03 EI03ET06"
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "title": "Os combinados da turma",
+     "line": "EI03EO03 EI03EO07"
+    },
+    {
+     "point": "K:places-on-the-school-map",
+     "types": [
+      "K-981"
+     ],
+     "title": "Os lugares da escola",
+     "line": "EI03EO03"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-emocoes",
+   "slug": "emocoes-e-convivencia-educacao-infantil",
+   "title": "O que eu sinto e como a gente se entende",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Emoções na educação infantil: atividades",
+   "metaDescription": "Emoções e convivência na pré-escola: {L} aulas em {W} semanas para dar nome ao que sinto, me acalmar, fazer as pazes, tentar de novo e incluir todos.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331",
+      "K-332",
+      "K-333",
+      "K-334",
+      "K-335"
+     ],
+     "title": "Como eu me sinto?",
+     "line": "EI03EO04 EI03EO01"
+    },
+    {
+     "point": "K:calm-down",
+     "types": [
+      "K-708"
+     ],
+     "title": "Cheiro a flor, sopro a vela",
+     "line": "EI03EO04"
+    },
+    {
+     "point": "K:kind-words",
+     "types": [
+      "K-709"
+     ],
+     "title": "Palavras de sol e palavras de nuvem",
+     "line": "EI03EO01 EI03EO04"
+    },
+    {
+     "point": "K:solve-it-in-six-steps",
+     "types": [
+      "K-900"
+     ],
+     "title": "Duas crianças, uma bola: fazendo as pazes",
+     "line": "EI03EO07 EI03EO04"
+    },
+    {
+     "point": "K:by-accident-or-on-purpose",
+     "types": [
+      "K-301"
+     ],
+     "title": "Foi sem querer ou de propósito?",
+     "line": "EI03EO07 EI03EO01"
+    },
+    {
+     "point": "K:keep-trying",
+     "types": [
+      "K-870"
+     ],
+     "title": "Errei, tento de novo",
+     "line": "EI03EO02"
+    },
+    {
+     "point": "K:everyone-learns-their-way",
+     "types": [
+      "K-852"
+     ],
+     "title": "Cada pessoa tem o seu jeito",
+     "line": "EI03EO01 EI03EO05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-meu-corpo",
+   "slug": "meu-corpo-e-meu-educacao-infantil",
+   "title": "Meu corpo é meu e tenho quem me ajuda",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Proteção na educação infantil: meu corpo é meu",
+   "metaDescription": "Proteção na pré-escola: {L} aulas em {W} semanas, em palavras calmas, sobre carinho com permissão, pessoas de confiança, dizer não e pedir ajuda.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:space-bubble",
+     "types": [
+      "K-710"
+     ],
+     "title": "Meu corpo é meu: pergunto antes",
+     "line": "EI03EO07 EI03EO04"
+    },
+    {
+     "point": "K:trusted-adults",
+     "types": [
+      "K-707"
+     ],
+     "title": "Pessoas em quem eu confio",
+     "line": "EI03EO04"
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ],
+     "title": "Digo para, ajudo e conto",
+     "line": "EI03EO07 EI03EO01"
+    },
+    {
+     "point": "K:screen-feels-bad-get-help",
+     "types": [
+      "K-854"
+     ],
+     "title": "Apareceu uma coisa ruim na tela",
+     "line": "EI03EO04"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-familia",
+   "slug": "familia-e-minha-historia-educacao-infantil",
+   "title": "Família, minha história e nosso jeito de ser",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Família na educação infantil: atividades",
+   "metaDescription": "Família e história na pré-escola: {L} aulas em {W} semanas sobre famílias de muitos jeitos, cabelos, crescer, objetos de antes e crianças indígenas de hoje.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:family",
+     "types": [
+      "K-370",
+      "K-375"
+     ],
+     "title": "Quem é quem na família?",
+     "line": "EI03ET06"
+    },
+    {
+     "point": "K:many-kinds-of-families",
+     "types": [
+      "K-714"
+     ],
+     "title": "Muitas famílias, todas valem",
+     "line": "EI03ET06 EI03EO06"
+    },
+    {
+     "point": "K:me-and-a-friend",
+     "needs": "pt-social-n1",
+     "title": "Meu cabelo é bonito do jeito que é",
+     "line": "EI03EO05 EI03EO06"
+    },
+    {
+     "point": "K:human-life-cycle",
+     "types": [
+      "K-471"
+     ],
+     "title": "De bebê a avó: como a gente cresce",
+     "line": "EI03ET06"
+    },
+    {
+     "point": "K:long-ago-today",
+     "types": [
+      "K-716"
+     ],
+     "title": "Antes era assim, hoje é assim",
+     "line": "EI03ET06"
+    },
+    {
+     "point": "K:indigenous-children-today",
+     "needs": "pt-social-n2",
+     "title": "HELD: Crianças indígenas de hoje brincam assim",
+     "line": "EI03EO06"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-rua",
+   "slug": "seguranca-na-rua-e-em-casa-educacao-infantil",
+   "title": "Seguro na rua, em casa e na água",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Trânsito e segurança na educação infantil",
+   "metaDescription": "Trânsito e segurança na pré-escola: {L} aulas em {W} semanas sobre semáforo, faixa, cadeirinha, capacete, perigos da casa, água e números de emergência.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373",
+      "K-374"
+     ],
+     "title": "Semáforo e faixa: posso ir?",
+     "line": "EI03EO03 EI03CG02"
+    },
+    {
+     "point": "K:school-way-practice",
+     "types": [
+      "K-977"
+     ],
+     "title": "Meu caminho com uma pessoa adulta",
+     "line": "EI03CG02 EI03EO03"
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ],
+     "title": "Capacete, cinto e assento",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "K:emergency-112",
+     "types": [
+      "K-970"
+     ],
+     "title": "Preciso de ajuda: 192 e 193",
+     "line": "EI03EO04"
+    },
+    {
+     "point": "K:sharp-and-dangerous-things",
+     "types": [
+      "K-902"
+     ],
+     "title": "Isto machuca: não toco e aviso",
+     "line": "EI03CG04"
+    },
+    {
+     "point": "P:safe-at-the-water",
+     "types": [
+      "K-159"
+     ],
+     "title": "Na água, sempre com uma pessoa adulta",
+     "line": "EI03CG02"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-lugares",
+   "slug": "bairro-cidade-e-campo-educacao-infantil",
+   "title": "Meu bairro, a cidade e o campo",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Bairro, cidade e campo na educação infantil",
+   "metaDescription": "Bairro, cidade e campo na pré-escola: {L} aulas em {W} semanas sobre profissões, transportes, o que há em uma rua e quem ajuda quem no lugar onde moro.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "K-213"
+     ],
+     "title": "Quem faz o quê no bairro?",
+     "line": "EI03EO03 EI03ET03"
+    },
+    {
+     "point": "K:town-and-country",
+     "types": [
+      "K-777"
+     ],
+     "title": "O que vejo na cidade? E no campo?",
+     "line": "EI03ET01 EI03ET05"
+    },
+    {
+     "point": "K:neighborhood-map",
+     "types": [
+      "K-723"
+     ],
+     "title": "O que tem na minha rua? O que falta?",
+     "line": "EI03EO04 EI03ET04"
+    },
+    {
+     "point": "K:transport-flying",
+     "types": [
+      "K-206",
+      "K-210"
+     ],
+     "title": "Na terra, na água e no ar",
+     "line": "EI03ET05"
+    }
+   ]
+  },
+  {
+   "id": "ptk-soc-festas",
+   "slug": "festas-culturas-e-direitos-educacao-infantil",
+   "title": "Festas, comidas e direitos de todas as crianças",
+   "grade": "K",
+   "subject": "social",
+   "metaTitle": "Festas e culturas na educação infantil: atividades",
+   "metaDescription": "Festas, comidas, danças e direitos na pré-escola: {L} aulas em {W} semanas em que quem comemora conta, a turma vota e todas as crianças têm lugar.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "K:food-from-around-the-world",
+     "types": [
+      "K-779"
+     ],
+     "title": "A comida da nossa terra",
+     "line": "EI03EO06"
+    },
+    {
+     "point": "K:songs-from-around-the-world",
+     "types": [
+      "K-791"
+     ],
+     "title": "Danças de vários lugares do Brasil",
+     "line": "EI03EO06 EI03TS01"
+    },
+    {
+     "point": "K:festivals-of-the-world",
+     "types": [
+      "K-965"
+     ],
+     "title": "Quem comemora conta",
+     "line": "EI03EO06"
+    },
+    {
+     "point": "K:rights-of-every-child",
+     "types": [
+      "K-751"
+     ],
+     "title": "Toda criança tem direitos",
+     "line": "EI03EO07 EI03EO01"
+    },
+    {
+     "point": "K:children-conference",
+     "types": [
+      "K-966"
+     ],
+     "title": "A turma vota: qual brincadeira?",
+     "line": "EI03EO03 EI03ET04"
+    },
+    {
+     "point": "K:fair-for-everyone",
+     "types": [
+      "K-721"
+     ],
+     "title": "É justo para todo mundo?",
+     "line": "EI03EO07 EI03EO01"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "ptk-soc-turma",
+   "ptk-soc-emocoes",
+   "ptk-soc-meu-corpo",
+   "ptk-soc-familia",
+   "ptk-soc-rua",
+   "ptk-soc-lugares",
+   "ptk-soc-festas"
+  ]
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "$comment": "2º ano, História, Geografia, Ensino Religioso (many traditions, no confession), convivência e proteção: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "pt2-soc-mapas",
+   "slug": "mapas-maquete-e-localizacao-2-ano",
+   "title": "Mapas, maquete e onde fica cada coisa",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Mapas e localização, 2º ano: atividades",
+   "metaDescription": "Mapas no 2º ano: {L} aulas em {W} semanas com visão de cima e de lado, mapa mental, legenda, rota, maquete do relevo e pontos cardeais.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "G2-678"
+     ],
+     "title": "A sala vista de cima",
+     "line": "EF02GE09 EF02GE10"
+    },
+    {
+     "point": "2:my-mental-map",
+     "types": [
+      "G2-034"
+     ],
+     "title": "O mapa que eu tenho na cabeça",
+     "line": "EF02GE08 EF02GE10"
+    },
+    {
+     "point": "2:map-key-route",
+     "types": [
+      "G2-833"
+     ],
+     "title": "Boa Sombra: legenda e rota",
+     "line": "EF02GE08 EF02GE10"
+    },
+    {
+     "point": "2:landform-model",
+     "types": [
+      "G2-588"
+     ],
+     "title": "Maquete: morro, rio e praia",
+     "line": "EF02GE08"
+    },
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "title": "Pontos cardeais e rosa dos ventos",
+     "line": "EF02GE10"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-transito",
+   "slug": "transportes-comunicacao-e-transito-2-ano",
+   "title": "Transportes, comunicação e trânsito",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Meios de transporte e comunicação, 2º ano",
+   "metaDescription": "Meios de transporte e comunicação no 2º ano: {L} aulas em {W} semanas para comparar ontem e hoje, viajar com segurança e cuidar do ar que respiramos.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:technology-then-now",
+     "types": [
+      "G2-830"
+     ],
+     "title": "Mensagens e viagens: antes e hoje",
+     "line": "EF02GE03 EF02HI04"
+    },
+    {
+     "point": "2:how-things-move",
+     "types": [
+      "G2-778"
+     ],
+     "title": "O que viaja? Pessoas, coisas e ideias",
+     "line": "EF02GE03"
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "title": "De ônibus e a pé: chego bem",
+     "line": "EF02GE03"
+    },
+    {
+     "point": "2:cycling-first-rules",
+     "types": [
+      "G2-117"
+     ],
+     "title": "Bicicleta e patinete: pronto para sair",
+     "line": "EF02GE03"
+    },
+    {
+     "point": "2:clean-air",
+     "types": [
+      "G2-900"
+     ],
+     "title": "O que suja o ar?",
+     "line": "EF02GE03 EF02GE11"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-lugares",
+   "slug": "lugares-costumes-e-migracoes-2-ano",
+   "title": "Lugares, costumes e gente que chegou",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Migração e costumes, 2º ano: atividades",
+   "metaDescription": "Migração e costumes no 2º ano: {L} aulas em {W} semanas sobre quem veio morar no bairro, modos de viver em lugares do Brasil e um lugar que mudou.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:who-came-to-live-here",
+     "needs": "pt-social-n8",
+     "title": "Quem veio morar no nosso bairro?",
+     "line": "EF02GE01 EF02GE02"
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
+     ],
+     "title": "Quatro lugares do Brasil e sua gente",
+     "line": "EF02GE04"
+    },
+    {
+     "point": "1:family-celebrations-traditions",
+     "types": [
+      "G2-910"
+     ],
+     "title": "Ano-Novo: como cada um faz",
+     "line": "EF02GE02 EF02ER02"
+    },
+    {
+     "point": "2:places-change",
+     "types": [
+      "G2-618"
+     ],
+     "title": "O mesmo lugar, antes e hoje",
+     "line": "EF02GE05"
+    },
+    {
+     "point": "2:quilombola-communities-today",
+     "needs": "pt-social-n9",
+     "title": "HELD: Comunidades quilombolas hoje",
+     "line": "EF02GE04 EF02GE02"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-terra-agua",
+   "slug": "trabalho-na-natureza-solo-e-agua-2-ano",
+   "title": "O trabalho, a terra e a água",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Trabalho, solo e água, 2º ano: atividades",
+   "metaDescription": "Trabalho e natureza no 2º ano: {L} aulas em {W} semanas sobre extração, plantio, pesca e indústria, usos do solo e da água e trabalhos do dia e da noite.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "1:work-fits-land",
+     "types": [
+      "G1-660"
+     ],
+     "title": "Um trabalho para cada paisagem",
+     "line": "EF02GE07 EF02HI10"
+    },
+    {
+     "point": "2:resource-to-product",
+     "types": [
+      "G2-837"
+     ],
+     "title": "Da natureza para a minha casa",
+     "line": "EF02GE07 EF02CI01"
+    },
+    {
+     "point": "1:rocks-soil-water-uses",
+     "types": [
+      "G1-875"
+     ],
+     "title": "Pedra, solo e água no meu dia",
+     "line": "EF02GE11"
+    },
+    {
+     "point": "2:people-change-the-land",
+     "types": [
+      "G2-886"
+     ],
+     "title": "Mudamos a terra: o que ganhamos, o que perdemos?",
+     "line": "EF02HI11 EF02GE07 EF02GE11"
+    },
+    {
+     "point": "2:traces-of-people",
+     "types": [
+      "G2-141"
+     ],
+     "title": "Marcas do trabalho na paisagem",
+     "line": "EF02HI11 EF02GE05"
+    },
+    {
+     "point": "2:by-day-and-by-night",
+     "needs": "pt-social-n10",
+     "title": "De dia e de noite: quem faz o quê?",
+     "line": "EF02GE06"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-memoria",
+   "slug": "memoria-documentos-e-convivencia-2-ano",
+   "title": "Memórias, documentos e lugares de encontro",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Memória e documentos, 2º ano: atividades",
+   "metaDescription": "Memória e história no 2º ano: {L} aulas em {W} semanas com livro de memórias, fotos antigas, documentos, lugares de encontro e trabalhos da comunidade.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:my-school-memory-book",
+     "types": [
+      "G2-417"
+     ],
+     "title": "Meu livro de memórias",
+     "line": "EF02HI03 EF02HI09 EF02ER03"
+    },
+    {
+     "point": "1:old-postcard-clues",
+     "types": [
+      "G1-656"
+     ],
+     "title": "Detetives de um documento antigo",
+     "line": "EF02HI04 EF02HI05"
+    },
+    {
+     "point": "2:old-photo-questions",
+     "types": [
+      "G2-625"
+     ],
+     "title": "Perguntas para uma foto antiga",
+     "line": "EF02HI08 EF02GE05"
+    },
+    {
+     "point": "2:family-relationships",
+     "types": [
+      "G2-362"
+     ],
+     "title": "Graus de parentesco: adivinhas",
+     "line": "EF02HI01"
+    },
+    {
+     "point": "2:where-we-meet",
+     "needs": "pt-social-n11",
+     "title": "Onde a gente se encontra",
+     "line": "EF02HI01 EF02ER01"
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ],
+     "title": "Depois da tempestade: a rua se ajuda",
+     "line": "EF02HI02 EF02HI10"
+    },
+    {
+     "point": "2:tools-and-skills",
+     "types": [
+      "G2-627"
+     ],
+     "title": "Ferramenta e saber: o que cada trabalho pede",
+     "line": "EF02HI10"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-tempo",
+   "slug": "antes-durante-depois-e-relogios-2-ano",
+   "title": "Antes, durante e depois",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Tempo: antes, durante e depois, 2º ano",
+   "metaDescription": "Tempo histórico no 2º ano: {L} aulas em {W} semanas para ordenar fatos, montar linha do tempo de gerações, usar relógio e calendário e ler sinais da natureza.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "2:past-present-future",
+     "types": [
+      "G2-911"
+     ],
+     "title": "Antes, agora e depois",
+     "line": "EF02HI06"
+    },
+    {
+     "point": "1:before-after-same-time",
+     "types": [
+      "G1-092"
+     ],
+     "title": "Ao mesmo tempo, antes ou depois?",
+     "line": "EF02HI06"
+    },
+    {
+     "point": "2:make-a-timeline",
+     "types": [
+      "G2-912"
+     ],
+     "title": "Linha do tempo de três gerações",
+     "line": "EF02HI06 EF02HI07 EF02HI08"
+    },
+    {
+     "point": "1:tools-that-measure-time",
+     "types": [
+      "G1-091"
+     ],
+     "title": "Dura muito ou dura pouco?",
+     "line": "EF02HI07"
+    },
+    {
+     "point": "2:primstav",
+     "types": [
+      "G2-135"
+     ],
+     "title": "Sinais da natureza ao longo do ano",
+     "line": "EF02HI07 EF02GE05"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-simbolos",
+   "slug": "simbolos-alimentos-e-patria-2-ano",
+   "title": "Símbolos, alimentos e o Hino",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Símbolos, alimentos e Hino Nacional, 2º ano",
+   "metaDescription": "Símbolos no 2º ano: {L} aulas em {W} semanas sobre placas e sinais, símbolos religiosos, alimentos com significado, símbolos nacionais e palavras do Hino.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "2:symbols-everywhere",
+     "needs": "pt-social-n12",
+     "title": "Símbolos por toda parte",
+     "line": "EF02ER04"
+    },
+    {
+     "point": "2:religions-symbols-places",
+     "types": [
+      "G2-751"
+     ],
+     "title": "Símbolos de quatro religiões",
+     "line": "EF02ER05 EF02ER04"
+    },
+    {
+     "point": "2:foods-with-a-meaning",
+     "needs": "pt-social-n13",
+     "title": "Alimentos que têm significado",
+     "line": "EF02ER06 EF02ER07"
+    },
+    {
+     "point": "1:flag-and-national-symbols",
+     "types": [
+      "G2-083"
+     ],
+     "title": "Os símbolos do Brasil",
+     "line": "EF02HI05 EF02ER04"
+    },
+    {
+     "point": "1:la-marseillaise",
+     "types": [
+      "G2-085"
+     ],
+     "title": "O Hino Nacional: seis palavras difíceis",
+     "line": "EF02HI05"
+    },
+    {
+     "point": "2:winter-traditions",
+     "types": [
+      "G2-620"
+     ],
+     "title": "Dezembro: quem comemora conta",
+     "line": "EF02ER02 EF02GE02"
+    }
+   ]
+  },
+  {
+   "id": "pt2-soc-protecao",
+   "slug": "conviver-pedir-ajuda-e-protecao-2-ano",
+   "title": "Conviver bem e pedir ajuda",
+   "grade": "2",
+   "subject": "social",
+   "metaTitle": "Convivência, proteção e emergência, 2º ano",
+   "metaDescription": "Convivência e proteção no 2º ano: {L} aulas em {W} semanas contra injustiça e bullying, sobre dizer não, enchente, saída de emergência e ligação para 192 ou 193.",
+   "weeks": 6,
+   "points": [
+    {
+     "point": "2:equal-worth",
+     "types": [
+      "G2-748"
+     ],
+     "title": "Isso não é justo: o que eu faço?",
+     "line": "EF02HI01 EF02ER01"
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ],
+     "title": "Pedir ajuda não é dedurar",
+     "line": "EF02HI01"
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ],
+     "title": "Duas amigas e um segredo contado",
+     "line": "EF02HI01"
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ],
+     "title": "Digo não e procuro ajuda",
+     "line": "EF02HI01 EF02CI03"
+    },
+    {
+     "point": "2:disaster-ready",
+     "types": [
+      "G2-619"
+     ],
+     "title": "A água está subindo: nosso plano",
+     "line": "EF02GE11 EF02CI03"
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "title": "Exercício de saída: calmo e em fila",
+     "line": "EF02CI03"
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "title": "Ligo 192 ou 193: o que eu digo?",
+     "line": "EF02CI03"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "pt2-soc-mapas",
+   "pt2-soc-transito",
+   "pt2-soc-lugares",
+   "pt2-soc-terra-agua",
+   "pt2-soc-memoria",
+   "pt2-soc-tempo",
+   "pt2-soc-simbolos",
+   "pt2-soc-protecao"
+  ]
+ }
+}

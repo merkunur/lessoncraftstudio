@@ -1,0 +1,646 @@
+{
+ "$comment": "3º ano, História, Geografia, Ensino Religioso (many traditions, no confession), convivência e proteção: the Brazilian year authored 2026-12-28 on the BNCC (2017). See docs/daily-teaching-system/year/YEAR-ADAPT.pt.social.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Brazilian page yet waits for the sibling (the exact words, facts and answers of each level stand in the source lines pt/adapt-world/src-*.txt of the workshop). A title that begins with HELD waits until members of the peoples it speaks of have read it.",
+ "units": [
+  {
+   "id": "pt3-soc-mapas-brasil",
+   "slug": "mapas-escala-estados-e-biomas-3-ano",
+   "title": "Mapas, estados e biomas do Brasil",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Mapas, estados e biomas, 3º ano: atividades",
+   "metaDescription": "Mapas no 3º ano: {L} aulas em {W} semanas com maquete, planta, legenda, escala, quadrícula, estados e regiões do Brasil e os seis biomas.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:map-types",
+     "types": [
+      "G3-888"
+     ],
+     "title": "Que mapa eu preciso?",
+     "line": "EF03GE06 EF03GE07"
+    },
+    {
+     "point": "3:model-and-reality",
+     "types": [
+      "G3-208"
+     ],
+     "title": "Nossa sala em maquete",
+     "line": "EF03GE06"
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "title": "Legenda e escala: do papel para a rua",
+     "line": "EF03GE07"
+    },
+    {
+     "point": "3:grid-map",
+     "types": [
+      "G3-616"
+     ],
+     "title": "Em C3 fica a praça: a quadrícula",
+     "line": "EF03GE07 EF03HI09"
+    },
+    {
+     "point": "3:dutch-provinces",
+     "types": [
+      "G3-071"
+     ],
+     "title": "Estados, capitais e regiões",
+     "line": "EF03GE06 EF03GE07"
+    },
+    {
+     "point": "3:landscape-types-of-sweden",
+     "types": [
+      "G3-042"
+     ],
+     "title": "Os seis biomas do Brasil",
+     "line": "EF03GE06 EF03GE04"
+    },
+    {
+     "point": "3:our-district",
+     "types": [
+      "G3-413"
+     ],
+     "title": "Meu município dentro do estado",
+     "line": "EF03GE06 EF03GE07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-campo-cidade",
+   "slug": "campo-cidade-e-modos-de-vida-3-ano",
+   "title": "Campo, cidade e jeitos de viver",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Campo e cidade, 3º ano: atividades",
+   "metaDescription": "Campo e cidade no 3º ano: {L} aulas em {W} semanas para comparar modos de vida de hoje e de cem anos atrás, paisagens e o jeito de morar com chuva, seca e frio.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G2-679"
+     ],
+     "title": "Dois primos: um no campo, outro na cidade",
+     "line": "EF03GE01 EF03HI08"
+    },
+    {
+     "point": "3:then-and-now",
+     "types": [
+      "G3-626"
+     ],
+     "title": "A vida há cem anos e hoje",
+     "line": "EF03HI08 EF03HI12"
+    },
+    {
+     "point": "2:natural-cultural-landscape",
+     "types": [
+      "G2-753"
+     ],
+     "title": "Natureza ou gente: quem fez a paisagem?",
+     "line": "EF03GE04"
+    },
+    {
+     "point": "3:living-with-the-land",
+     "types": [
+      "G3-795"
+     ],
+     "title": "Viver com a chuva, com a seca, com o frio",
+     "line": "EF03GE04"
+    },
+    {
+     "point": "3:compare-habitats",
+     "types": [
+      "G3-714"
+     ],
+     "title": "Mesma hora, três paisagens",
+     "line": "EF03GE04 EF03CI04"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-natureza-trabalho",
+   "slug": "alimentos-pesca-e-floresta-3-ano",
+   "title": "O que vem da terra, do rio e da mata",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Alimentos, pesca e floresta, 3º ano",
+   "metaDescription": "Produtos da natureza no 3º ano: {L} aulas em {W} semanas sobre alimentos de perto e de longe, a farinha de mandioca e a vida de quem pesca e colhe na mata.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:regional-food",
+     "types": [
+      "G3-431"
+     ],
+     "title": "Daqui ou de muito longe?",
+     "line": "EF03GE05"
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "title": "Da mandioca à farinha: trabalhos que se seguem",
+     "line": "EF03GE05 EF03HI11"
+    },
+    {
+     "point": "3:uses-of-the-forest",
+     "types": [
+      "G3-049"
+     ],
+     "title": "Da árvore ao livro: o caminho da madeira",
+     "line": "EF03GE05 EF03GE11"
+    },
+    {
+     "point": "3:living-from-fishing-and-forest",
+     "needs": "pt-social-n14",
+     "title": "Quem vive da pesca e da floresta em pé",
+     "line": "EF03GE03 EF03GE05"
+    },
+    {
+     "point": "3:traditional-peoples-and-communities",
+     "needs": "pt-social-n15",
+     "title": "HELD: Povos e comunidades tradicionais",
+     "line": "EF03GE03 EF03HI07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-historia-municipio",
+   "slug": "historia-do-municipio-3-ano",
+   "title": "A história do nosso município",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "História do município, 3º ano: atividades",
+   "metaDescription": "História do município no 3º ano: {L} aulas em {W} semanas sobre quem formou o lugar, linha do tempo, pistas do passado, três fontes e duas opiniões.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:why-communities-formed",
+     "types": [
+      "G3-966"
+     ],
+     "title": "Por que nasceu um povoado aqui?",
+     "line": "EF03HI01"
+    },
+    {
+     "point": "3:why-people-move",
+     "types": [
+      "G3-239"
+     ],
+     "title": "Por que as pessoas mudam de lugar?",
+     "line": "EF03HI01 EF03HI07"
+    },
+    {
+     "point": "3:local-history-timeline",
+     "types": [
+      "G3-416"
+     ],
+     "title": "Linha do tempo de Serra Clara",
+     "line": "EF03HI02 EF03HI05"
+    },
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "title": "Que pistas o passado deixou?",
+     "line": "EF03HI02"
+    },
+    {
+     "point": "3:three-sources-ask-answer",
+     "types": [
+      "G3-800"
+     ],
+     "title": "Três fontes sobre uma enchente",
+     "line": "EF03HI02 EF03HI03"
+    },
+    {
+     "point": "3:two-sources-one-event",
+     "types": [
+      "G3-798"
+     ],
+     "title": "O trem vai acabar: duas opiniões",
+     "line": "EF03HI03"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-memoria-patrimonio",
+   "slug": "memoria-ruas-e-patrimonio-3-ano",
+   "title": "Nomes de ruas, museu e costumes",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Memória e patrimônio, 3º ano: atividades",
+   "metaDescription": "Memória e patrimônio no 3º ano: {L} aulas em {W} semanas sobre nomes de ruas, museu e arquivo, ficha de visita e um costume investigado na comunidade.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:what-our-place-remembers",
+     "types": [
+      "G3-201"
+     ],
+     "title": "Quem dá nome à rua?",
+     "line": "EF03HI06 EF03HI05"
+    },
+    {
+     "point": "3:museum-and-archive",
+     "types": [
+      "G3-417"
+     ],
+     "title": "Museu, arquivo, biblioteca: quem guarda o quê?",
+     "line": "EF03HI04 EF03HI02"
+    },
+    {
+     "point": "3:landmarks-nature-and-technique",
+     "types": [
+      "G3-205"
+     ],
+     "title": "Tesouros do Brasil: natureza ou gente?",
+     "line": "EF03HI04"
+    },
+    {
+     "point": "3:site-visit-sheet",
+     "types": [
+      "G3-143"
+     ],
+     "title": "Ficha de visita: um lugar com memória",
+     "line": "EF03HI05 EF03HI04"
+    },
+    {
+     "point": "3:research-customs-and-food",
+     "types": [
+      "G3-207"
+     ],
+     "title": "Investigo um costume da comunidade",
+     "line": "EF03GE02 EF03GE01"
+    },
+    {
+     "point": "3:people-who-made-history",
+     "needs": "pt-social-n16",
+     "title": "HELD: Gente que fez história",
+     "line": "EF03HI06 EF03HI03"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-espacos-publicos",
+   "slug": "espacos-publicos-e-prefeitura-3-ano",
+   "title": "Espaços públicos e quem cuida deles",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Espaços públicos e prefeitura, 3º ano",
+   "metaDescription": "Espaços públicos no 3º ano: {L} aulas em {W} semanas sobre prefeitura e Câmara, casa, praça e parque natural, direitos e dois bairros vizinhos.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:mayor-and-council",
+     "types": [
+      "G3-415"
+     ],
+     "title": "Prefeita, prefeito, vereadoras, vereadores",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "2:government-services",
+     "types": [
+      "G2-617"
+     ],
+     "title": "Que lugar cuida deste direito?",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "3:who-helps-in-society",
+     "types": [
+      "G3-238"
+     ],
+     "title": "A quem eu peço? Quem resolve?",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "3:home-public-place-protected-area",
+     "needs": "pt-social-n17",
+     "title": "Minha casa, a praça e o parque natural",
+     "line": "EF03HI10"
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ],
+     "title": "A mesma praça, ideias diferentes",
+     "line": "EF03HI03 EF03HI09"
+    },
+    {
+     "point": "3:compare-two-neighbourhoods",
+     "types": [
+      "G3-145"
+     ],
+     "title": "Dois bairros vizinhos",
+     "line": "EF03HI07 EF03GE01"
+    },
+    {
+     "point": "3:community-problem",
+     "types": [
+      "G3-623"
+     ],
+     "title": "Escuro no caminho: propomos uma solução",
+     "line": "EF03HI09 EF03GE07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-trabalho",
+   "slug": "trabalho-ontem-e-hoje-3-ano",
+   "title": "Trabalho no campo e na cidade, ontem e hoje",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Trabalho no campo e na cidade, 3º ano",
+   "metaDescription": "Trabalho no 3º ano: {L} aulas em {W} semanas sobre tecnologia, do artesão à fábrica, tarefas de casa, leis contra o trabalho infantil e profissões.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:work-landscapes",
+     "types": [
+      "G3-150"
+     ],
+     "title": "Quem trabalha onde, com que tecnologia?",
+     "line": "EF03HI11"
+    },
+    {
+     "point": "3:craft-to-factory",
+     "types": [
+      "G3-427"
+     ],
+     "title": "Do artesão à fábrica: um par de sapatos",
+     "line": "EF03HI12 EF03HI11"
+    },
+    {
+     "point": "3:washboard-to-machine",
+     "types": [
+      "G3-426"
+     ],
+     "title": "Lavar roupa: ontem, hoje e quem faz",
+     "line": "EF03HI12"
+    },
+    {
+     "point": "3:child-labour-law",
+     "types": [
+      "G3-079"
+     ],
+     "title": "Criança não trabalha: as leis de ontem e de hoje",
+     "line": "EF03HI12"
+    },
+    {
+     "point": "3:jobs-for-everyone",
+     "types": [
+      "G3-429"
+     ],
+     "title": "Profissão não tem menino nem menina",
+     "line": "EF03HI12 EF03HI07"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-consumo",
+   "slug": "consumo-e-lixo-3-ano",
+   "title": "Consumo e lixo: menos é mais",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Lixo e consumo consciente, 3º ano",
+   "metaDescription": "Consumo e lixo no 3º ano: {L} aulas em {W} semanas sobre recreio sem lixo, reduzir e reciclar, desperdício de comida, compras com calma e um plano da turma.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "title": "Um recreio sem lixo",
+     "line": "EF03GE08"
+    },
+    {
+     "point": "2:reduce-reuse-recycle-replant",
+     "types": [
+      "G2-885"
+     ],
+     "title": "Reduzir, reutilizar, reciclar",
+     "line": "EF03GE08"
+    },
+    {
+     "point": "3:weigh-food-waste",
+     "types": [
+      "G3-227"
+     ],
+     "title": "Quanta comida vai para o lixo?",
+     "line": "EF03GE08"
+    },
+    {
+     "point": "3:sustainable-shopping",
+     "types": [
+      "G3-901"
+     ],
+     "title": "Preciso, conserto, troco ou compro?",
+     "line": "EF03GE08"
+    },
+    {
+     "point": "3:class-environment-plan",
+     "types": [
+      "G3-228"
+     ],
+     "title": "Nosso plano para um lugar mais limpo",
+     "line": "EF03GE08"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-agua",
+   "slug": "agua-producao-e-energia-3-ano",
+   "title": "A água que usamos sem ver",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Usos da água, 3º ano: atividades",
+   "metaDescription": "Usos da água no 3º ano: {L} aulas em {W} semanas com a viagem de uma camiseta, contas em litros, descarte de óleo e pilhas e água para plantar e gerar luz.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mass-production-and-resources",
+     "types": [
+      "G3-202"
+     ],
+     "title": "A viagem de uma camiseta",
+     "line": "EF03GE11 EF03GE08"
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "title": "A água em litros",
+     "line": "EF03GE09"
+    },
+    {
+     "point": "3:water-pollution",
+     "types": [
+      "G3-886"
+     ],
+     "title": "Para o ralo, não! Onde eu jogo?",
+     "line": "EF03GE09"
+    },
+    {
+     "point": "3:water-for-farming-and-energy",
+     "needs": "pt-social-n18",
+     "title": "Água que rega, água que acende a luz",
+     "line": "EF03GE10 EF03GE09"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-religioes",
+   "slug": "lugares-e-roupas-das-religioes-3-ano",
+   "title": "Lugares, festas e roupas das religiões",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Ensino Religioso, 3º ano: atividades",
+   "metaDescription": "Ensino Religioso no 3º ano: {L} aulas em {W} semanas, sem doutrina: lugares sagrados, celebrações, roupas com significado e respeito à crença de cada pessoa.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "3:sacred-places",
+     "needs": "pt-social-n19",
+     "title": "Lugares sagrados perto e longe",
+     "line": "EF03ER01 EF03ER02"
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "title": "Celebrar: quem comemora conta",
+     "line": "EF03ER03 EF03ER04"
+    },
+    {
+     "point": "3:clothes-with-a-meaning",
+     "needs": "pt-social-n20",
+     "title": "Roupas e objetos que têm significado",
+     "line": "EF03ER05 EF03ER06"
+    },
+    {
+     "point": "3:religions-of-african-and-indigenous-origin",
+     "needs": "pt-social-n21",
+     "title": "HELD: Religiões de origem africana e indígena",
+     "line": "EF03ER01 EF03ER03 EF03ER05"
+    },
+    {
+     "point": "3:being-left-out",
+     "types": [
+      "G3-091"
+     ],
+     "title": "Isso é discriminar: o que muda a história?",
+     "line": "EF03HI07 EF03ER06"
+    },
+    {
+     "point": "3:palmares-and-the-fight-for-freedom",
+     "needs": "pt-social-n22",
+     "title": "HELD: Palmares e a luta pela liberdade",
+     "line": "EF03HI05 EF03HI04"
+    }
+   ]
+  },
+  {
+   "id": "pt3-soc-direitos-protecao",
+   "slug": "direitos-protecao-e-transito-3-ano",
+   "title": "Direitos, proteção e trânsito",
+   "grade": "3",
+   "subject": "social",
+   "metaTitle": "Direitos da criança e proteção, 3º ano",
+   "metaDescription": "Direitos e proteção no 3º ano: {L} aulas em {W} semanas sobre direitos, conflitos, bullying, segredos, amizade, plano de emergência e bicicleta segura.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "title": "Direito, necessidade ou desejo?",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "3:solve-a-conflict",
+     "types": [
+      "G3-610"
+     ],
+     "title": "Conflito na quadra: quatro passos",
+     "line": "EF03HI07"
+    },
+    {
+     "point": "3:respond-to-bullying",
+     "types": [
+      "G3-969"
+     ],
+     "title": "Bullying: o que ajuda e o que não ajuda",
+     "line": "EF03HI07"
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "title": "Segredos bons e segredos que eu conto",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ],
+     "title": "Amigo que ajuda, pressão que machuca",
+     "line": "EF03HI07"
+    },
+    {
+     "point": "3:fire-escape-plan",
+     "types": [
+      "G3-607"
+     ],
+     "title": "Plano da família: saídas e mochila",
+     "line": "EF03GE07 EF03HI09"
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "title": "Bicicleta pronta para sair",
+     "line": "EF03HI09"
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "title": "Eu antecipo: o ponto cego e a porta do carro",
+     "line": "EF03HI09"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "pt3-soc-mapas-brasil",
+   "pt3-soc-campo-cidade",
+   "pt3-soc-natureza-trabalho",
+   "pt3-soc-historia-municipio",
+   "pt3-soc-memoria-patrimonio",
+   "pt3-soc-espacos-publicos",
+   "pt3-soc-trabalho",
+   "pt3-soc-consumo",
+   "pt3-soc-agua",
+   "pt3-soc-religioes",
+   "pt3-soc-direitos-protecao"
+  ]
+ }
+}

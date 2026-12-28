@@ -30,8 +30,13 @@ const tekstNr = (list, level, v, skift = [0, 5, 2]) => list[(v - 1 + skift[level
  * of an earlier exercise, or when it and an entry already taken give each other away. o.fritt = the answers are small words that stand everywhere.
  */
 function velg(list, level, v, n, salt = 's', o = {}) {
-  const L = X.deal(list, 99, 1, salt), key = o.key || ((x) => x[1]), skridt = Math.max(1, Math.round(L.length / 5)), ord = X.rot(L, ((v - 1) % 5) * skridt + Math.floor((v - 1) / 5) + (level - 1) * Math.round(L.length / 3)), ut = [];
-  if (o.fritt) { if (L.length < n) throw new Error(`bank ${salt}: ${L.length} of ${n}`); return ord.slice(0, n); }
+  const L = X.deal(list, 99, 1, salt), key = o.key || ((x) => x[1]), skridt = Math.max(1, Math.round(L.length / 5)), fra = (c) => X.rot(L, ((c - 1) % 5) * skridt + Math.floor((c - 1) / 5) + (level - 1) * Math.round(L.length / 3)), ord = fra(v), ut = [];
+  if (o.fritt) {
+    if (L.length < n) throw new Error(`bank ${salt}: ${L.length} of ${n}`);
+    /* a small bank: when two of the five copies would share more than two thirds of their tasks, every copy takes what the others used least */
+    const fem = [1, 2, 3, 4, 5].map((c) => fra(Math.floor((v - 1) / 5) * 5 + c).slice(0, n)), ens = fem.some((a, i) => fem.some((b, j) => j < i && a.filter((x) => b.includes(x)).length > Math.max(1, n * 0.6)));
+    return ens ? X.vuoro(L, n, v, `${salt}${level}`) : ord.slice(0, n);
+  }
   const trykt = X.page().printed.join(' | '), svar = X.page().keys.map((k) => norm(k[1])).filter((k) => k.length > 2 && k.length < 40), tekst = (x) => JSON.stringify(o.vis ? o.vis(x) : x);
   for (const x of ord) {
     if (ut.length === n) break; const s = [].concat(key(x)).filter((q) => String(q).length > 1);
@@ -97,7 +102,7 @@ const stemmer = (rng, items, o = {}) => gruppe(rng, items.map((x) => [x[0], x[1]
 function koble(rng, pairs, o = {}) {
   const R = pairs.map((p) => p[1]).concat(o.ekstra || []); let ord; for (let k = 0; k < 80; k++) { ord = rng.shuffle(R.slice()); if (!pairs.some((p, i) => ord[i] === p[1]) || pairs.length < 3) break; }
   const lw = o.lw || H2, rw = W - lw - 10, fs = o.fs || 17, h = o.h || 42;
-  const left = pairs.map((p, i) => K(X.row(X.num(i) + (o.bilde ? pc(o.bilde(p), o.sz || 44) : '') + X.p(p[0], lw - 24 - 30 - 54 - (o.bilde ? (o.sz || 44) + 10 : 0), fs, { lh: fs + 5 }) + X.ans('ABCDEFGHIJ'[ord.indexOf(p[1])], { w: 40, h: 34, calc: `koble:${p[0]}=>${p[1]}` }), 9, 'width:100%;justify-content:space-between'), lw, h, 'padding:3px 11px;'));
+  const left = pairs.map((p, i) => K(X.row(X.num(i) + (o.bilde ? pc(o.bilde(p), o.sz || 44) : '') + X.p(o.html ? p[0].replace(/\*/g, '') : p[0], lw - 24 - 30 - 54 - (o.bilde ? (o.sz || 44) + 10 : 0), fs, { lh: fs + 5, ...(o.html ? { html: o.html(p[0]) } : {}) }) + X.ans('ABCDEFGHIJ'[ord.indexOf(p[1])], { w: 40, h: 34, calc: `koble:${p[0]}=>${p[1]}` }), 9, 'width:100%;justify-content:space-between'), lw, h, 'padding:3px 11px;'));
   const right = ord.map((r, i) => C(X.row(`<span class="no-t" data-dk-box data-no-lab="${'ABCDEFGHIJ'[i]}" data-no-txt="${esc(r)}" style="font-size:18px;line-height:23px;color:${T.teal};width:18px">${'ABCDEFGHIJ'[i]}</span>` + X.p(r, rw - 24 - 30, o.rfs || fs, { lh: (o.rfs || fs) + 5 }), 9), rw, h, 'padding:3px 11px;'));
   return X.row(X.col(left.join(''), 6) + X.col(right.join(''), 6), 10, 'align-items:flex-start');
 }
@@ -142,6 +147,8 @@ const builder = (PAGES) => (id, args, ctx) => {
   const s = (args.skift || SKIFT[id] || [0, 0, 0])[args.difficulty - 1] || 0, fn = (a, rng) => M.fn(s ? { ...a, v: Math.floor((a.v - 1) / 5) * 5 + ((a.v - 1 + s) % 5) + 1 } : a, rng);
   let r; try { r = X.buildPage(M.mode, { sign: M.sign === undefined ? false : M.sign, hj: 4, stage: 17, ...M, fn, root: { minH: 690, gap: Math.max(5, 10 - Z.t), ...(M.root || {}) } }, args, ctx, {}); } finally { Z.t = 0; }
   r.bodyHtml = r.bodyHtml.replace('<style>', '<style>\n/* the question stands beside its number, the answers at the right edge */\n.l2-card>div[style*="space-between"]>.no-t:first-child+*:not(:last-child){margin-right:auto}\n.l2-head{text-wrap:balance}');
+  /* a time and the name of a class stay on one line */
+  const fast = (h) => h.replace(/\bkl\. (?=\d)/g, 'kl.\u00a0').replace(/(\d\.) (?=klasse)/g, '$1\u00a0'); r.bodyHtml = fast(r.bodyHtml); for (const p of r.extraPages || []) p.bodyHtml = fast(p.bodyHtml);
   /* between two answers that end with their own mark stands a point */
   for (const p of r.extraPages || []) p.bodyHtml = p.bodyHtml.replace(/([.!?…»]), (?=\S)/g, (m, a, i, s) => (a === '»' && (!/[.!?…]»$/.test(s.slice(Math.max(0, i - 1), i + 1)) || /«…»$/.test(s.slice(Math.max(0, i - 2), i + 1))) ? m : `${a} · `));
   /* the same free answer several times in a row is written once */

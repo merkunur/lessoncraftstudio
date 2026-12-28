@@ -40,17 +40,17 @@ function bibliotek({ level, v }, rng) {
   const raekke = (navne) => { const M = D.bland(rng, navne), w = (W - 16) / 3; return X.grid(M.map((n, i) => D.K(X.row(X.col(`<span class="no-t" data-dk-box data-no-read="1" style="font-size:17px;line-height:21px;color:${T.teal}">${esc(n)}</span>` + X.p(T3[i], w - 84, 15, { lh: 19 }), 1) + X.ans(navne.indexOf(n) + 1, { w: 40, h: 34, calc: `alfabet:${n}` }), 8, 'width:100%;justify-content:space-between'), w, 54, 'padding:4px 10px;')), 3, 7); };
   const fag = X.rot(X.deal(DK5, 99, 1, 'dk' + level), (v - 1) * 3), tavle = D.ordrad(DK5.map((x) => `${x[0]} ${x[1]}`), { fs: 15 });
   if (level === 1) {
-    h += X.sec('Skønlitteratur står efter forfatterens efternavn. Skriv 1 til 6.', () => D.regel('Navne med *Æ*, *Ø* og *Å* står sidst. *Aa* i et navn tæller som *Å*.') + raekke(forfattere('f1', v, 6, v % 2 ? [hale[0], hale[1]] : [hale[1], hale[2]])));
+    h += X.sec('Skønlitteratur står efter forfatterens efternavn. Skriv 1 til 6.', () => D.regel('Navne, der begynder med *Æ*, *Ø* eller *Å*, står sidst. *Aa* i et navn tæller som *Å*.') + raekke(forfattere('f1', v, 6, v % 2 ? [hale[0], hale[1]] : [hale[1], hale[2]])));
     h += X.sec('Fagbøger står efter nummer. Hvilket nummer skal bogen stå ved?', () => tavle + D.rad(rng, fag.slice(0, 4).map((x, i) => [x[2][v % 2], x[0], [fag[(i + 3) % 8][0], fag[(i + 5) % 8][0]]]), { calc: 'dk5', html: (s) => esc(s) }));
     h += X.sec('Hvilken bog leder du selv efter? Skriv emnet og nummeret.', () => D.apen(EGNE, D.linje('Emne og nummer:', { lw: 160 })));
   } else if (level === 2) {
-    h += X.sec('Er det skønlitteratur eller en fagbog?', () => D.gruppe(rng, X.unpat(rng, [...fag.slice(0, 3).map((x) => [`»${x[2][0]}«: ${x[3]}`, 1]), ...T3.slice(6, 9).map((t) => [`»${t}«: ${BLURB[t]}`, 0])], (x) => x[1]), ['skønlitteratur', 'fagbog'], { calc: 'fag', fast: true }));
+    h += X.sec('Er det skønlitteratur eller en fagbog?', () => D.gruppe(rng, X.unpat(rng, [...fag.slice(0, 2).map((x) => [`»${x[2][0]}«: ${x[3]}`, 1]), ...T3.slice(6, 8).map((t) => [`»${t}«: ${BLURB[t]}`, 0])], (x) => x[1]), ['skønlitteratur', 'fagbog'], { calc: 'fag', fast: true }));
     h += X.sec('Sæt forfatterne i rækkefølge. Skriv 1 til 6.', () => raekke(forfattere('f2', v, 6, hale)));
     h += X.sec('Hvilket nummer skal du lede ved? Skriv det.', () => tavle + D.skrivrad(fag.slice(3, 6).map((x) => [`Du vil vide noget om ${{ 46: 'Fyn', 52: 'månen', 57: 'mælkebøtter', 58: 'pingviner', 64.1: 'at bage boller', 78: 'violiner', 79: 'reglerne i bordtennis', 96: 'vikinger i Danmark' }[x[0]]}.`, x[0]]), { lw: 110, calc: 'dk5' }));
   } else {
     h += X.sec('Hvem står mellem de to? Skriv navnet på linjen.', () => { const F = [...FORF, ...FORF_AE, ...FORF_OE, ...FORF_AA].sort(abc), n = F.length, at = [(v * 3) % 15 + 1, n - 5, n - 2].map((i) => Math.min(i, n - 2)); return D.ordrad(D.bland(rng, at.map((i) => F[i])), { fs: 18 }) + at.map((i, k) => D.K(X.row(X.num(k) + `<div style="width:150px">${X.t(F[i - 1], 18)}</div>` + X.open(F[i], X.lines(1, { w: 250, h: 46, write: F[i] }), `mellem:${F[i - 1]}|${F[i + 1]}`) + X.t(F[i + 1], 18), 12), W, 52, 'padding:2px 12px;')).join(''); });
-    h += X.sec('Hvor står bogen? Skriv efternavnet eller nummeret.', () => tavle + D.skrivrad([[`»${T3[1]}«, en roman af Lise ${FORF[(v * 5 + 3) % 18]}`, FORF[(v * 5 + 3) % 18]], [`»${fag[0][2][1]}«, en fagbog`, fag[0][0]], [`»${T3[2]}«, en roman af Per ${FORF[(v * 5 + 9) % 18]}`, FORF[(v * 5 + 9) % 18]], [`»${fag[2][2][1]}«, en fagbog`, fag[2][0]]], { lw: 150, calc: 'plads' }));
-    h += X.sec('Find tre bøger på biblioteket. Skriv, hvor de står.', () => D.tabell(['Titel', 'Navn eller nummer'], [1, 2, 3].map(() => [{ k: 'Eleven samler egne ord.' }, { k: 'Eleven samler egne ord.' }]), [3, 2], { h: 42 }));
+    h += X.sec('Hvor står bogen? Skriv efternavnet eller nummeret.', () => tavle + D.skrivrad([[`»${T3[1]}«, en roman af Lise ${FORF[(v * 5 + 3) % 18]}`, FORF[(v * 5 + 3) % 18]], [`»${fag[0][2][1]}«, en fagbog`, fag[0][0]], [`»${T3[2]}«, en roman af Per ${FORF[(v * 5 + 9) % 18]}`, FORF[(v * 5 + 9) % 18]]], { lw: 150, calc: 'plads' }));
+    h += X.sec('Find tre bøger på biblioteket. Skriv, hvor de står.', () => D.tabell(['Titel', 'Navn eller nummer'], [1, 2, 3].map(() => [{ k: 'Eleven finder selv tre bøger.' }, { k: 'Eleven finder selv tre bøger.' }]), [3, 2], { h: 42 }));
   }
   X.note('Numrene følger bibliotekernes system, DK5. Biblioteket kan have egne skilte: Find numrene på hylderne sammen.');
   return h;
@@ -79,7 +79,7 @@ function laesHoejt({ level, v }, rng) {
 const FARV = 'color:#1F5C8B;font-weight:800';
 function linjer({ level, v }, rng) {
   const h0 = hist(level, v, [2, 7, 5]), x2 = v % 2; let h = '';
-  h += X.sec('Læs historien.', () => tekst(h0));
+  h += X.sec('Læs historien.', () => tekst(h0, level === 3 ? {} : { fs: level === 1 ? 15 : 16, sz: level === 1 ? 54 : 72 }));
   const lin = [h0.lin[(v + level) % 3], h0.lin[(v + level + 1) % 3]], mel = h0.mel;
   if (level === 1) {
     h += X.sec('Svarene står på linjen. Sæt ring om dem.', () => D.spm(rng, lin.map((q) => q.slice(0, 3)), { calc: 'tekst' }));
@@ -87,7 +87,7 @@ function linjer({ level, v }, rng) {
     D.fasit('stregerne: ' + lin.map((q) => `»${q[3]}«`).join(' · '));
     h += X.sec('Her skal du læse mellem linjerne.', () => D.spm(rng, [mel[x2].slice(0, 3)], { calc: 'tekst' }));
   } else if (level === 2) {
-    h += X.sec('Hvor er svaret? Sæt ring om det rigtige.', () => D.gruppe(rng, [...h0.lin.map((q) => [q[0], 0]), ...mel.map((q) => [q[0], 1])], ['på linjen', 'mellem linjerne'], { calc: 'hvor' }));
+    h += X.sec('Hvor er svaret? Sæt ring om det rigtige.', () => D.gruppe(rng, [...h0.lin.slice(0, 2).map((q) => [q[0], 0]), ...mel.map((q) => [q[0], 1])], ['på linjen', 'mellem linjerne'], { calc: 'hvor' }));
     h += X.sec('Svar på de to spørgsmål, der er mellem linjerne.', () => D.svar(mel.map((q) => [q[0], q[1]]), 1, { calc: 'mellem' }));
   } else {
     h += X.sec('Læs mellem linjerne. Skriv svaret og de ord, der hjalp dig.', () => mel.map((q, i) => X.col(X.row(X.num(i) + X.p(q[0], W - 30, 17, { lh: 22 }), 8) + X.open(`${q[1]} (»${q[3]}«)`, D.linje('Svar:', { lw: 110 }) + D.linje('Ord i teksten:', { lw: 110 }), `mellem:${q[0]}`), 2)).join(''));
@@ -100,7 +100,7 @@ const sigt = (f) => { const n = f[3][0].toUpperCase() + f[3].slice(1); return f[
 function foler({ level, v }, rng) {
   let h = ''; const h0 = hist(level, v, [3, 4, 8]);
   if (level === 1) {
-    h += X.sec('Hvad føler personen? Se på, hvad personen gør.', () => D.rad(rng, D.velg(FOLES, 1, v, 5, 'fo', { fritt: true }), { calc: 'foler', fs: 16, qs: 17 }));
+    h += X.sec('Hvad føler personen? Se på, hvad personen gør.', () => D.rad(rng, D.velg(FOLES, 1, v, 4, 'fo', { fritt: true }), { calc: 'foler', fs: 16, qs: 17 }));
     h += X.sec('Læs historien.', () => tekst(h0, { fs: 16, sz: 72 }));
     h += X.sec('Hvordan har personen det?', () => D.rad(rng, h0.fol.map((f) => [sigt(f), f[1], f[2]]), { calc: 'foler', fs: 16, qs: 16, id: (q) => q[0] }));
   } else if (level === 2) {
@@ -123,14 +123,14 @@ function tema({ level, v }, rng) {
     h += X.sec('Fortæl historien. Skriv 1 til 4.', () => D.orden(rng, h0.fire));
   } else if (level === 2) {
     const M = D.velg(m.filter((x) => x[2] !== h0.tema), 2, v, 3, 'mi', { fritt: true });
-    h += X.sec('Læs de tre små historier. Hvilket tema passer?', () => D.koble(rng, M.map((x) => [x[0], x[1]]), { lw: 385, fs: 16, rfs: 16, h: 60 }));
+    h += X.sec('Læs de tre små historier. Hvilket tema passer?', () => D.koble(rng, M.map((x) => [x[0], x[1]]), { lw: 385, fs: 15, rfs: 15, h: 52 }));
     h += X.sec('Læs den lange historie.', () => tekst(h0, { fs: 16, sz: 72 }));
     h += X.sec('Hvad er temaet? Skriv det med en hel sætning.', () => D.apen('for eksempel: ' + TEMA[h0.tema], D.start('Temaet er, at', 1), 'tema'));
   } else {
     const M = D.velg(m.filter((x) => x[2] !== h0.tema), 3, v, 2, 'mi', { fritt: true });
     h += X.sec('Læs historien. Skriv temaet, og find den sætning, der viser det bedst.', () => tekst(h0, { fs: 16, sz: 72 }) + D.apen('for eksempel: ' + TEMA[h0.tema], D.linje('Tema:', { lw: 90 }), 'tema') + D.apen('Eleven finder en sætning i teksten.', D.linje('Sætning:', { lw: 90 })));
     h += X.sec('Skriv temaet i de to små historier.', () => D.svar(M.map((x) => [x[0], 'for eksempel: ' + x[1]]), 1, { calc: 'tema' }));
-    h += X.sec('Skriv din egen lille historie om et af temaerne.', () => D.apen(EGNE, X.lines(2)));
+    h += X.sec('Skriv din egen lille historie om et af temaerne.', () => D.apen(EGNE, X.lines(2, { h: 42 })));
   }
   X.note('Et tema kan siges på flere måder. Godtag alle, der passer til hele historien og ikke kun til en enkelt sætning.');
   return h;
@@ -183,19 +183,19 @@ function kapitel({ level, v }, rng) {
 function foerJeg({ level, v }, rng) {
   const f = fakta(level, v, [0, 5, 3]); let h = '';
   if (level === 1) {
-    h += X.sec('Før du læser: Hvad tror du? Farv ringen ved ja eller nej.', () => f.pst.map((q, i) => D.K(X.row(X.num(i) + X.p(q[0], W - 220, 17, { lh: 22 }) + X.row(X.t('ja', 17) + D.ring(26) + X.t('nej', 17) + D.ring(26), 8), 10, 'width:100%;justify-content:space-between'), W, 38, 'padding:3px 12px;')).join(''));
+    h += X.sec('Før du læser: Hvad tror du? Farv ringen ved ja eller nej.', () => f.pst.slice(0, 3).map((q, i) => D.K(X.row(X.num(i) + X.p(q[0], W - 220, 17, { lh: 22 }) + X.row(X.t('ja', 17) + D.ring(26) + X.t('nej', 17) + D.ring(26), 8), 10, 'width:100%;justify-content:space-between'), W, 38, 'padding:3px 12px;')).join(''));
     h += X.sec('Læs teksten.', () => tekst(f, { o: true, fs: 16, sz: 76 }));
-    h += X.sec('Hvad siger teksten? Sæt ring om ja eller nej.', () => D.stemmer(rng, f.pst.map((q) => [q[0], q[1]]), { fast: true, qs: 16, h: 38 }));
+    h += X.sec('Hvad siger teksten? Sæt ring om ja eller nej.', () => D.stemmer(rng, X.unpat(rng, f.pst.slice(0, 3).map((q) => [q[0], q[1]]), (q) => q[1]), { fast: true, qs: 16, h: 38 }));
   } else if (level === 2) {
     h += X.sec(`Du skal læse om ${f.navn}. Skriv, hvad du ved og vil vide.`, () => D.par([D.plan('Det ved jeg', 2, H2, { k: EGNE }), D.plan('Det vil jeg vide', 2, H2, { k: 'for eksempel: ' + f.videre })]));
     h += X.sec('Læs teksten.', () => tekst(f, { fs: 16, sz: 76 }));
     h += X.sec('Skriv to ting, du har lært.', () => D.apen(`for eksempel: ${f.a[1].hoved}`, X.lines(2)));
   } else {
-    const Q = [...f.spm.map((q) => [q[0], 0]), [f.videre, 1]];
-    h += X.sec(`Skriv et spørgsmål om ${f.navn}, før du læser.`, () => D.apen('for eksempel: ' + f.videre, X.lines(1)));
+    const Q = X.unpat(rng, [...f.spm.filter((q, i) => i !== v % 3).map((q) => [q[0], 0]), [f.videre, 1], [f.videre2, 1]], (x) => !!x[1]);
+    h += X.sec(`Skriv et spørgsmål om ${f.navn}, før du læser.`, () => D.apen('for eksempel: ' + f.videre, X.lines(1, { h: 41 })));
     h += X.sec('Læs teksten.', () => tekst(f, { o: false, fs: 16, sz: 76 }));
-    h += X.sec('Kan du finde svaret i teksten?', () => D.gruppe(rng, Q, ['ja', 'nej'], { calc: 'findes', qs: 16, h: 38 }));
-    h += X.sec('Fik du svar på dit eget spørgsmål? Skriv, hvad du har lært, eller hvor du vil lede.', () => D.apen('for eksempel: Jeg vil lede i en bog om dyr.', X.lines(2)));
+    h += X.sec('Kan du finde svaret i teksten?', () => D.gruppe(rng, Q, ['ja', 'nej'], { calc: 'findes', fast: true, qs: 16, h: 38 }));
+    h += X.sec('Fik du svar på dit eget spørgsmål? Skriv, hvad du har lært, eller hvor du vil lede.', () => D.apen('for eksempel: Jeg vil lede i en bog om dyr.', X.lines(2, { h: 41 })));
   }
   X.note('Det gør ikke noget at gætte forkert før læsningen. Pointen er at opdage, hvad teksten lærte eleven.');
   return h;
@@ -245,7 +245,7 @@ function tankekort({ level, v }, rng) {
   if (level === 1) {
     h += X.sec('Læs teksten.', () => tekst(f, { fs: 16, sz: 76 }));
     h += X.sec('Skriv nøgleordene ved den rigtige gren.', () => { const O = f.a.flatMap((a, i) => a.stik.slice(0, 2).map((s) => [s, i])); return D.ordrad(D.bland(rng, O).map((x) => x[0]), { fs: 16, tett: true }) + kort(navn(f.navn), f.a.map((a) => a.o), (i, w) => X.open(f.a[i].stik.join(' · '), X.lines(2, { w, h: 42 }), `gren:${f.id}|${i}`)); });
-    h += X.sec('Dæk teksten. Fortæl efter kortet.', () => D.sjekk(['Første gren', 'Anden gren', 'Tredje gren'], 42));
+    h += X.sec('Dæk teksten. Fortæl efter kortet.', () => D.sjekk(['Første gren', 'Anden gren', 'Tredje gren'], 36));
   } else if (level === 2) {
     h += X.sec('Læs teksten, og find to ting til hver gren.', () => tekst(f, { o: false, fs: 16, sz: 76 }) + kort(navn(f.navn), f.a.map((a) => a.o), (i, w) => X.open('for eksempel: ' + f.a[i].stik.join(' · '), X.lines(3, { w, h: 42 }), 'gren2')));
     h += X.sec('Skriv to sætninger ud fra en af grenene.', () => D.apen('for eksempel: ' + f.a[0].hoved, X.lines(2)));
@@ -260,7 +260,7 @@ function ukendt({ level, v }, rng) {
   let h = ''; const vis = (x) => (s) => esc(s).replace(new RegExp(`(${x[1]})`, 'i'), `<span style="${D.RM}">$1</span>`);
   const C = D.velg(CTX, level, v, level === 1 ? 4 : 3, 'ct', { fritt: true });
   if (level === 1) {
-    h += X.sec('Læs, og find ud af, hvad det røde ord betyder.', () => { const pos = X.positions(rng, 4, 3); return C.map((x, i) => D.C(X.row(X.num(i) + X.col(X.p(x[0], W - 60, 17, { lh: 23, html: vis(x)(x[0]) }) + D.wpick(rng, x[2], x[3], pos[i], { fs: 16, h: 32, pad: 10, gap: 4, vertical: true, cls: 'no-pos', calc: `betyder:${x[1]}` }), 5), 8, 'align-items:flex-start'), W, 80, 'padding:7px 12px;')).join(''); });
+    h += X.sec('Læs, og find ud af, hvad det røde ord betyder.', () => { const pos = X.positions(rng, 4, 3); return C.map((x, i) => D.C(X.row(X.num(i) + X.col(X.p(x[0], W - 60, 17, { lh: 23, html: vis(x)(x[0]) }) + D.wpick(rng, x[2], x[3], pos[i], { fs: 16, h: 32, pad: 10, gap: 4, vertical: true, cls: 'no-pos', calc: `betyder:${x[1]}` }), 4), 8, 'align-items:flex-start'), W, 78, 'padding:4px 12px;')).join(''); });
   } else {
     h += X.sec(level === 2 ? 'Hvad betyder det røde ord? Hvilke ord i teksten hjalp dig?' : 'Forklar det røde ord med dine egne ord.', () => { const pos = X.positions(rng, 3, 3); return C.map((x, i) => D.C(X.row(X.num(i) + X.col(X.p(x[0], W - 60, 17, { lh: 23, html: vis(x)(x[0]) }) + (level === 2 ? D.wpick(rng, x[2], x[3], pos[i], { fs: 16, h: 32, pad: 10, gap: 4, vertical: true, cls: 'no-pos', calc: `betyder:${x[1]}` }) + X.open(x[4], D.linje('Sporet:', { lw: 70, w: W - 60 }), 'spor') : X.open('for eksempel: ' + x[2], X.lines(1, { w: W - 60 }), 'forklar')), 5), 8, 'align-items:flex-start'), W, 80, 'padding:7px 12px;')).join(''); });
     if (level === 3) h += X.sec('Skriv en sætning, så andre kan regne ud, hvad ordet betyder.', () => D.ordrad(C.map((x) => x[1]), { fs: 18 }) + D.apen(EGNE, X.lines(2))) + X.sec('Find et svært ord i din egen bog. Skriv, hvad du tror, og tjek i ordbogen.', () => D.tabell(['Ordet', 'Jeg tror', 'Ordbogen siger'], [[{ k: 'Eleven samler egne ord.' }, { k: 'Eleven samler egne ord.' }, { k: 'Eleven samler egne ord.' }]], [1, 1, 1]));
@@ -272,14 +272,14 @@ function aarsag({ level, v }, rng) {
   const a = D.tekstNr(ARSAG, level, v, [0, 2, 4]); let h = ''; const lille = (s, stor) => (stor ? s[0] : s[0].toLowerCase()) + s.slice(1).replace(/\.$/, '');
   h += X.sec('Læs teksten.', () => D.avsnitt(a.a, { t: a.t, p: pic(a.p), sz: 84 }));
   if (level === 1) {
-    h += X.sec('Hvad fører hver årsag til? Skriv bogstavet.', () => D.regel('*Årsagen* er det, der får noget til at ske. *Virkningen* er det, der sker.') + X.row(`<div style="width:${H2}px">${X.small('Årsag', H2, `font-weight:800;color:${T.teal}`)}</div>${X.small('Virkning', H2, `font-weight:800;color:${T.teal}`)}`, 10) + D.koble(rng, a.par, { fs: 16 }));
+    h += X.sec('Hvad fører hver årsag til? Skriv bogstavet.', () => D.regel('*Årsagen* er det, der får noget til at ske. *Virkningen* er det, der sker.') + X.row(`<div style="width:${H2}px">${X.small('Årsag', H2, `font-weight:800;color:${T.teal}`)}</div>${X.small('Virkning', H2, `font-weight:800;color:${T.teal}`)}`, 10) + D.koble(rng, a.par.map((p) => [p[0], p[4] || p[1]]), { fs: 16 }));
     h += X.sec('Skriv sætningen færdig.', () => D.apen('for eksempel: ' + a.par[1][0], D.start(`${a.par[1][1].replace(/\.$/, '')}, fordi`, 1), 'fordi'));
   } else if (level === 2) {
-    h += X.sec('Skal der stå »fordi« eller »derfor«?', () => D.rad(rng, X.unpat(rng, a.par.map((p, i) => ((i + v) % 2 ? [`${lille(p[0], 1)}, og ____ ${p[2]}.`, 'derfor', ['fordi']] : [`${lille(p[1], 1)}, ____ ${lille(p[0])}.`, 'fordi', ['derfor']])), (x) => x[1]), { calc: 'binde', fs: 17, qs: 17 }));
+    h += X.sec('Skal der stå »fordi« eller »derfor«?', () => D.rad(rng, X.unpat(rng, a.par.map((p, i) => ((i + v) % 2 ? [`${lille(p[0], 1)}, og ____ ${p[2]}.`, 'derfor', ['fordi']] : [`${lille(p[1], 1)}, ____ ${p[3] || lille(p[0])}.`, 'fordi', ['derfor']])), (x) => x[1]), { calc: 'binde', fs: 17, qs: 17 }));
     h += X.sec('Hvad er årsagen? Skriv den.', () => D.svar(a.par.slice(v % 2 ? 0 : 2, v % 2 ? 2 : 4).map((p) => [`Virkning: ${p[1]}`, p[0]]), 1, { calc: 'aarsag' }));
   } else {
     h += X.sec('Skriv virkningen. Brug teksten.', () => D.svar(a.par.slice(0, 2).map((p) => [`Årsag: ${p[0]}`, p[1]]), 1, { calc: 'virkning' }));
-    h += X.sec('Skriv en sætning med »fordi« og en sætning med »derfor«.', () => D.apen(`for eksempel: ${a.par[2][1].replace(/\.$/, '')}, fordi ${lille(a.par[2][0])}.`, D.linje('fordi:', { lw: 70 })) + D.apen(`for eksempel: ${a.par[3][0]} Derfor …`, D.linje('derfor:', { lw: 70 })));
+    h += X.sec('Skriv en sætning med »fordi« og en sætning med »derfor«.', () => D.apen(`for eksempel: ${a.par[2][1].replace(/\.$/, '')}, fordi ${a.par[2][3] || lille(a.par[2][0])}.`, D.linje('fordi:', { lw: 70 })) + D.apen(`for eksempel: ${a.par[3][0]} Derfor ${a.par[3][2]}.`, D.linje('derfor:', { lw: 70 })));
     h += X.sec('Find en årsag og en virkning fra din egen dag.', () => D.apen(EGNE, D.linje('Årsag:', { lw: 90 }) + D.linje('Virkning:', { lw: 90 })));
   }
   X.note('Prøv med spørgsmålet »hvorfor?«: Svaret er årsagen. Spørg »hvad skete der så?«: Svaret er virkningen.');
@@ -295,13 +295,13 @@ function mening({ level, v }, rng) {
   } else if (level === 2) {
     const A = D.velg(F1, 2, v, 3, 'f1', { fritt: true }), M = D.velg(F0, 2, v, 4, 'f0', { fritt: true });
     h += X.sec('Hvordan kan man tjekke det? Skriv bogstavet.', () => D.koble(rng, A.map((x) => [x[0], x[2]]), { fs: 17, lw: 400 }));
-    h += X.sec('Hvilket ord viser, at det er en mening? Skriv ordet.', () => D.skrivrad(M.slice(0, 3).map((x) => [x[0], (/(værste|hyggeligste|bedst|flotteste|sjovere|dejlig|ulækre|smukkeste|alt for kort|kedeligt|bør|søde)/.exec(x[0]) || ['', ''])[1]]), { lw: 160, calc: 'meningsord' }));
+    h += X.sec('Hvilket ord viser, at det er en mening? Skriv ordet.', () => D.skrivrad(M.slice(0, 3).map((x) => [x[0], (/(værste|hyggeligste|bedst|flotteste|sjovere|dejlig|ulækre|smukkeste|skøn|kedeligt|bør|søde)/.exec(x[0]) || ['', ''])[1]]), { lw: 160, calc: 'meningsord' }));
     h += X.sec('Lav fakta om til en mening. Skriv om den samme ting.', () => D.svar([[A[0][0], 'for eksempel: en sætning med god, sjov eller bedst']], 1, { calc: 'omskriv' }));
     h += X.sec('Skriv en mening, som din makker er uenig i.', () => D.apen(EGNE, X.lines(1)));
   } else {
     const t = FMT[(v - 1) % 5];
     h += X.sec('Læs teksten. Sæt streg under meningerne.', () => D.avsnitt([t.s.map((x) => x[0]).join(' ')], { t: t.t })); D.fasit('streg under: ' + t.s.filter((x) => !x[1]).map((x) => x[0]).join(' · '));
-    h += X.sec('Skriv to sætninger fra teksten, som man kan tjekke. Hvordan?', () => D.tabell(['Fakta', 'Sådan kan man tjekke det'], [0, 1].map((i) => [{ k: t.s.filter((x) => x[1])[i][0], c: 'fakta3' }, { k: 'for eksempel: se efter, mål, tæl eller spørg', c: 'tjek' }]), [3, 2]));
+    h += X.sec('Skriv to sætninger fra teksten, som man kan tjekke. Hvordan?', () => D.tabell(['Fakta', 'Sådan kan man tjekke det'], [0, 1].map((i) => [{ k: `for eksempel: ${t.s.filter((x) => x[1])[i][0]}${i ? ` (også rigtigt: ${t.s.filter((x) => x[1])[2][0]})` : ''}`, c: 'fakta3' }, { k: 'for eksempel: se efter, mål, tæl eller spørg', c: 'tjek' }]), [3, 2]));
     h += X.sec('Skriv om et sted, du kender: to fakta og en mening.', () => D.apen(EGNE, D.linje('Fakta 1:', { lw: 90 }) + D.linje('Fakta 2:', { lw: 90 }) + D.linje('Mening:', { lw: 90 })));
     h += X.sec('Byt med en makker. Er I enige om, hvad der er fakta?', () => D.sjekk(['Vi kan tjekke begge fakta.', 'Man kan være uenig i meningen.'], 44));
   }

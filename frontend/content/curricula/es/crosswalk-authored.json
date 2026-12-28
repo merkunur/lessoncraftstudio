@@ -2077,6 +2077,10 @@
     {
      "id": "F2.LEN.7.GP3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.9.GP3.1",
+     "rel": "teaches"
     }
    ],
    "why": "Fase 2 has no grafomotricidad process; controlled strokes are the step before 'Usa grafías para representar su nombre y otras palabras conocidas' (3° de preescolar).",
@@ -2100,7 +2104,7 @@
    "rows": [
     {
      "id": "F2.LEN.3.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.LEN.23.G1.2",
@@ -2152,11 +2156,11 @@
    "rows": [
     {
      "id": "F2.LEN.7.GP3.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.LEN.6.G1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Tracing A-Z is a step before 'Usa grafías para representar su nombre y otras palabras conocidas', and before 1°'s 'cada letra tiene varias posibilidades de escritura: mayúsculas, minúsculas'. Preescolar itself prescribes no letter-by-letter tracing.",
@@ -2167,6 +2171,10 @@
     {
      "id": "F3.LEN.4.G1.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The programme never names the syllable in Fases 2-3; cutting a spoken word into syllables is readiness for 1°'s 'Establece correspondencias entre la oralidad y la escritura'.",
@@ -2176,6 +2184,10 @@
    "rows": [
     {
      "id": "F3.LEN.6.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
      "rel": "teaches"
     }
    ],
@@ -2191,6 +2203,10 @@
     {
      "id": "F3.LEN.1.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting pictures by first sound under a letter (m or n) is 'Asocia ... los sonidos consonánticos más significativos ... con sus letras', which the programme places in 1°; it also readies 'nombres que empiezan o terminan con la misma letra que el propio'.",
@@ -2226,6 +2242,10 @@
     {
      "id": "F4.LEN.5.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "The only process on the alphabet sequence is 3°'s 'Reflexiona sobre el orden alfabético en diccionarios e índices'; knowing the order of the letters is its first step. Nothing in preescolar or 1°-2° asks for it, so this is a distant 'prepares'.",
@@ -2235,7 +2255,7 @@
    "rows": [
     {
      "id": "F2.LEN.2.GP3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.LEN.3.G1.2",
@@ -2263,7 +2283,11 @@
    "rows": [
     {
      "id": "F3.LEN.6.G1.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F2.LEN.7.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "The 1° process separates 'sonidos vocálicos' from 'sonidos consonánticos' when linking them to letters; sorting letters into vowels and consonants is the idea before that link.",
@@ -2278,6 +2302,10 @@
     {
      "id": "F2.LEN.7.GP3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.4.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "Picture cards with the word in two languages serve 'Identifica y utiliza algunas palabras, frases o señas de la diversidad lingüística' (the identifying half; use in speech is the teacher's part), and a word wall is one of the 'diversos textos para copiar palabras'.",
@@ -2287,11 +2315,11 @@
    "rows": [
     {
      "id": "F3.LEN.4.G1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F3.LEN.4.G1.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "One sound per box (ch, ll, rr, qu sharing a box in Spanish) is the analysis a child needs to 'descubre el valor sonoro convencional de las letras' and to set 'correspondencias entre la oralidad y la escritura', both placed in 1°.",
@@ -2305,7 +2333,7 @@
     },
     {
      "id": "F3.LEN.4.G1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Building short known words (sol, pan, mar) from letters is 'Usa grafías para representar ... otras palabras conocidas'; doing it by the sound of each letter prepares 1°'s 'valor sonoro convencional de las letras ... como criterio para organizar su escritura'.",
@@ -2319,7 +2347,7 @@
     },
     {
      "id": "F3.LEN.2.G1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "Preescolar only asks to identify 'su nombre escrito y otras palabras' on personal objects (1° de preescolar); matching any written word to its picture goes beyond that and readies 1°'s 'correspondencias entre oralidad y escritura'.",
@@ -2381,6 +2409,10 @@
     },
     {
      "id": "F3.LEN.23.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.22.G1.3",
      "rel": "teaches"
     }
    ],
@@ -2468,6 +2500,10 @@
     {
      "id": "F4.LEN.5.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.6.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Ordering words by first and second letter is the technique behind 'Reflexiona sobre el orden alfabético en diccionarios e índices ... y lo emplea para localizar información', which the programme places in 3°.",
@@ -2478,6 +2514,10 @@
     {
      "id": "F4.LEN.9.G4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The only place the programme names opposites is 4°: 'Reflexionar sobre el uso de sinónimos y antónimos' when preparing an exposition. A distant 'prepares'; nothing in Fase 3 fits.",
@@ -2488,6 +2528,10 @@
     {
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.4.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Sorting nouns under el / la (un / una) is the idea of gender agreement, which the programme words only in 4°: 'Revisa y corrige errores de concordancia de género y número'. A distant 'prepares'.",
@@ -2502,6 +2546,10 @@
     {
      "id": "F3.LEN.9.G2.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.9.G1.2",
+     "rel": "teaches"
     }
    ],
    "why": "'Sigue instrucciones, orales o escritas, para ... participar en un juego o alguna otra actividad' is met by reading a sentence and doing what it says; 2° asks the same from whole instructivos.",
@@ -2516,6 +2564,14 @@
     {
      "id": "F3.LEN.2.G2.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.4.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.2.G1.3",
+     "rel": "teaches"
     }
    ],
    "why": "Reading one sentence for meaning is a step before reading whole short texts ('letreros, carteles, recados, mensajes' in 1°; 'para otros y para sí, diversos textos' in 2°). No process asks for sentence completion as such.",
@@ -2530,6 +2586,10 @@
     {
      "id": "F4.LEN.9.G4.1",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "Knowing two words for one thing readies 2°'s 'identifica palabras que se repiten y da sugerencias para sustituirlas' and, much later, 4°'s 'Reflexionar sobre el uso de sinónimos y antónimos'.",
@@ -2548,6 +2608,10 @@
     {
      "id": "F4.LEN.2.G3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.6.G1.2",
+     "rel": "teaches"
     }
    ],
    "why": "Closing the sentence with its mark is 'Identifica de manera inicial otros signos que acompañan las letras'; using punctuation in one's own writing is 2° ('comienza a hacer uso de signos de puntuación') and the capital at the start of a sentence is first worded in 3° ('Usa mayúsculas al inicio de las oraciones').",
@@ -2562,6 +2626,10 @@
     {
      "id": "F4.LEN.12.G3.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.2.G1.4",
+     "rel": "teaches"
     }
    ],
    "why": "Choosing quién / qué / dónde is the tool for 'Formula preguntas acordes al tema' (oral, with an invited person) and for 3°'s 'Identifica qué, quién, cómo, cuándo, dónde y por qué en una nota informativa'.",
@@ -2590,6 +2658,10 @@
     {
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.5.G1.1",
+     "rel": "teaches"
     }
    ],
    "why": "The programme never names the sustantivo; adjectives first appear in 3° ('adjetivos, adverbios y frases adverbiales' to describe) and verbs in 3° ('verbos en infinitivo o en imperativo' in instructivos). A 1° sort is two years early.",
@@ -2705,7 +2777,7 @@
    "rows": [
     {
      "id": "F3.LEN.15.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.LEN.12.G3.2",
@@ -2742,6 +2814,10 @@
     {
      "id": "F3.LEN.5.G2.1",
      "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.5.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "'Describe de forma oral y escrita, en su lengua materna, objetos, lugares y seres vivos de su entorno natural y social': the written half, with support.",
@@ -2756,6 +2832,10 @@
     {
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "Word classes enter in 3°, and only by use: 'adjetivos, adverbios y frases adverbiales' to describe, 'verbos en infinitivo o en imperativo' in instructivos. The sustantivo is never named.",
@@ -2766,6 +2846,10 @@
     {
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.6.G2.4",
+     "rel": "teaches"
     }
    ],
    "why": "Forming plurals (-s, -es, z to -ces) is the knowledge behind 4°'s 'Revisa y corrige errores de concordancia de género y número'; no earlier process names number.",
@@ -2789,7 +2873,7 @@
    "rows": [
     {
      "id": "F3.LEN.4.G2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.LEN.9.G4.1",
@@ -2822,6 +2906,14 @@
     {
      "id": "F4.LEN.8.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.3.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.3.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "Verb tenses are a 4° reflection ('los tiempos presente, pretérito y copretérito, para narrar sucesos') and finding the verb is first asked in 3° ('verbos en infinitivo o en imperativo'). Spanish irregulars are ser, estar, tener, hacer, ir.",
@@ -2831,7 +2923,7 @@
    "rows": [
     {
      "id": "F3.LEN.4.G2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F4.LEN.9.G3.2",
@@ -2853,18 +2945,36 @@
   },
   "2:compound-words": {
    "none": "The programme holds no word-formation content; palabras compuestas are not named in Fases 2-4.",
-   "why": "No wording in PART 2 names compound words.",
-   "review": "author-lit"
+   "why": "In «Palabras compuestas» (2.º de primaria) the child works at this goal: «Reconoce letras que pueden relacionarse con sonidos diferentes, así como sonidos equivalentes que pueden …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:root-words": {
    "none": "Familias de palabras are not named anywhere in Fases 2-4.",
-   "why": "No wording in PART 2 names word families or roots.",
-   "review": "author-lit"
+   "why": "In «Familias de palabras: pan, panadero, panadería» (2.º de primaria) the child works at this goal: «Reconoce letras que pueden relacionarse con sonidos diferentes, así como sonidos equivalentes que pueden …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:prefixes": {
    "none": "Prefijos (des-, in-, re-) are not named anywhere in Fases 2-4.",
-   "why": "No wording in PART 2 names prefixes or how a word changes meaning by its parts.",
-   "review": "author-lit"
+   "why": "In «Prefijos: des-, in-, re-» (2.º de primaria) the child works at this goal: «Describe de forma oral y escrita, en su lengua materna, objetos, lugares y seres vivos de su entorno natural …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:retell-with-starters": {
    "rows": [
@@ -3893,8 +4003,26 @@
   },
   "1:info-text-key-details": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 1 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "why": "In «Noticias de mi escuela» (1.º de primaria) the child works at this goal: «Identifica las características de una nota informativa y sus funciones». In «Noticias de mi escuela» (1.º de primaria) the child works at this goal: «Reflexiona sobre la importancia de la veracidad en las notas informativas». In «Noticias de mi escuela» (1.º de primaria) the child works at this goal: «Colabora en la escritura colectiva de notas informativas breves, respetando sus principales características y …». In «Noticias de mi escuela» (1.º de primaria) the child works at this goal: «Escribe, aunque no de manera ",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.11.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.11.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.11.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.4.G1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:main-topic-key-details": {
    "none": "not yet read against this curriculum",
@@ -3943,8 +4071,14 @@
   },
   "2:steps-in-order": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "why": "In «Leo y hago: un rehilete» (2.º de primaria) the child works at this goal: «Realiza actividades a partir de la lectura de instructivos».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.9.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:two-texts-one-topic": {
    "none": "not yet read against this curriculum",
@@ -3973,8 +4107,18 @@
   },
   "3:story-evidence": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "why": "In «Está escrito o lo deduzco» (3.º de primaria) the child works at this goal: «Reconoce relaciones causa-efecto entre las partes de los cuentos». In «Está escrito o lo deduzco» (3.º de primaria) the child works at this goal: «Reconoce semejanzas y diferencias entre los cuentos y los eventos de la vida cotidiana, para darles un …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.25.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:central-message": {
    "none": "not yet read against this curriculum",
@@ -3983,8 +4127,14 @@
   },
   "3:characters-actions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "why": "In «Qué siente el personaje y cómo cambia» (3.º de primaria) the child works at this goal: «Reconoce semejanzas y diferencias entre los cuentos y los eventos de la vida cotidiana, para darles un …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.25.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:story-discussion": {
    "none": "not yet read against this curriculum",
@@ -4028,8 +4178,14 @@
   },
   "K:story-who-where": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "why": "In «¿Quién? ¿Dónde? ¿Qué pasó?» (3.º de preescolar) the child works at this goal: «Describe detalles de personajes y lugares, los comparte con sus pares para evocarlos y enriquecerlos, e …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:retell-beginning-middle-end": {
    "none": "not yet read against this curriculum",
@@ -4173,8 +4329,14 @@
   },
   "1:capitals-names-days-months": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 1 (Part 12.3: capitals for names, days and months; the joining words and, but, so, because; verb tense with -ed and will); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "why": "In «Mi nombre y los demás» (1.º de primaria) the child works at this goal: «Identifica nombres más largos o cortos que el suyo, nombres que empiezan o terminan con la misma letra que el …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.1.G1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:joining-words": {
    "none": "not yet read against this curriculum",
@@ -4288,13 +4450,25 @@
   },
   "3:past-tense-verbs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «Ayer, hoy, mañana: ¿cuándo pasa?» (3.º de primaria) the child works at this goal: «Planea, escribe, revisa y corrige textos en los que describe hechos en orden cronológico».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:subject-verb-agreement": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «El verbo va con quien lo hace» (3.º de primaria) the child works at this goal: «Usa mayúsculas al inicio de las oraciones y de los nombres propios».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:words-in-real-life": {
    "none": "not yet read against this curriculum",
@@ -4313,8 +4487,14 @@
   },
   "K:left-to-right": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «De izquierda a derecha: así va la lectura» (3.º de preescolar) the child works at this goal: «Recurre a diversos textos para copiar palabras, combinar letras del nombre propio, el de sus pares o dicta a …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F2.LEN.7.GP3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:spoken-written-words": {
    "none": "not yet read against this curriculum",
@@ -4328,8 +4508,14 @@
   },
   "3:opinion-and-reasons": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing of Grade 3 (Part 12.3: opinion and reasons, linking words, a concluding statement, revising and editing with a checklist and a partner); the linking words and the comma rules are those of English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «Noticia y opinión en nuestro periódico mural» (3.º de primaria) the child works at this goal: «Discute y comparte noticias y opiniones sobre éstas a través de medios a su alcance, como periódico mural o …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.12.G3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:linking-words": {
    "none": "not yet read against this curriculum",
@@ -4358,8 +4544,14 @@
   },
   "3:time-words-in-stories": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «Palabras que hacen avanzar la historia» (3.º de primaria) the child works at this goal: «Reconoce y usa las estructuras narrativas: lineal, circular, in media res y otras, de acuerdo con su propia …». In «Palabras que hacen avanzar la historia» (3.º de primaria) the child works at this goal: «Planea, escribe, revisa y corrige textos en los que describe hechos en orden cronológico».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.1.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:words-for-effect": {
    "none": "not yet read against this curriculum",
@@ -4398,13 +4590,25 @@
   },
   "2:friendly-letter": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing and letters of Grade 2 (Part 12.3: planning and drafting an opinion piece, a friendly letter with its commas, capitals for holidays, places and product names); the linking words, the letter commas and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «En mi casa se escribe» (2.º de primaria) the child works at this goal: «Realiza actividades de escritura con su familia y registra con quién escribe, qué escribe, para qué escribe …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.13.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:capitals-special-names": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing and letters of Grade 2 (Part 12.3: planning and drafting an opinion piece, a friendly letter with its commas, capitals for holidays, places and product names); the linking words, the letter commas and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «Nombre y apellidos, siempre con mayúscula» (2.º de primaria) the child works at this goal: «Escribe su nombre y apellidos y de sus de familiares, profesoras y profesores, pares y otras personas de su …». In «Nombre y apellidos, siempre con mayúscula» (2.º de primaria) the child works at this goal: «Escribe nombres propios iniciando con una mayúscula, empleando espacios entre palabras y comienza a hacer uso …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.1.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:chapters-scenes-stanzas": {
    "none": "not yet read against this curriculum",
@@ -4513,8 +4717,14 @@
   },
   "K:authors-chair-add-detail": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the drawing and writing of Kindergarten (Part 12.3: an opinion with a reason, facts and labels, a small moment in order, a detail added in the author chair); the sentence frames and the word banks are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "why": "In «Todas las voces cuentan» (3.º de preescolar) the child works at this goal: «Reconoce que las demás personas tienen el mismo derecho para expresarse».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F2.LEN.6.GP3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:onset-rime-blend": {
    "none": "not yet read against this curriculum",
@@ -4913,8 +5123,14 @@
   },
   "2:ad-detective": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «¿Lo necesito? El anuncio y la etiqueta» (3.º de primaria) the child works at this goal: «Analiza y comenta mensajes publicitarios para identificar beneficios y perjuicios derivados del consumo de …». In «¿Lo necesito? El anuncio y la etiqueta» (3.º de primaria) the child works at this goal: «Reflexiona acerca de las ventajas del consumo responsable y de la toma de decisiones con base en la …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.11.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:health-goal": {
    "none": "not yet read against this curriculum",
@@ -5203,8 +5419,22 @@
   },
   "1:ask-someone-older": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «Así hablaban mis abuelos» (1.º de primaria) the child works at this goal: «Reflexiona sobre las diferencias al emplear la lengua materna en función de la edad y el lugar de procedencia …». In «Así hablaban mis abuelos» (1.º de primaria) the child works at this goal: «Comprende y aprecia la diversidad lingüística y cultural de su comunidad por medio del reconocimiento de …». In «Antes de que yo naciera» (2.º de primaria) the child works at this goal: «Expresa ideas y emociones del pasado familiar y comunitario a través de fotografías, eventos, objetos …». In «Antes de que yo naciera» (2.º d",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.16.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.16.G1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.17.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:school-play-long-ago": {
    "none": "not yet read against this curriculum",
@@ -5373,8 +5603,14 @@
   },
   "3:grid-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Hago el croquis de un camino» (3.º de primaria) the child works at this goal: «Describe trayectos a partir de la información contenida en croquis».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.16.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:where-people-live": {
    "none": "not yet read against this curriculum",
@@ -5523,8 +5759,14 @@
   },
   "1:talk-rules": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Nuestros acuerdos para hablar y escuchar» (1.º de primaria) the child works at this goal: «Relata historias relacionadas con actividades y eventos que tienen lugar en su entorno inmediato, cuidando el …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.3.G1.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:language-portrait": {
    "none": "not yet read against this curriculum",
@@ -5533,13 +5775,25 @@
   },
   "1:letter-sound-intro": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Sílabas que se cierran: el, un, sol» (1.º de primaria) the child works at this goal: «Establece correspondencias entre la oralidad y la escritura».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.4.G1.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:recite-poem": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Aprendo un poema de memoria: Semilla» (2.º de primaria) the child works at this goal: «Identifica rimas, onomatopeyas, calambures y otros elementos sonoros en diferentes composiciones literarias».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.23.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:similar-sounds": {
    "none": "not yet read against this curriculum",
@@ -5558,8 +5812,14 @@
   },
   "K:talk-rules": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Pido la palabra y escucho a los demás» (3.º de preescolar) the child works at this goal: «Conversa y opina sobre diferentes temas y con varias personas interlocutoras».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F2.LEN.1.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:tell-an-experience": {
    "none": "not yet read against this curriculum",
@@ -5608,8 +5868,22 @@
   },
   "1:list-and-note": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Pedimos ayuda: una carta con dibujos» (1.º de primaria) the child works at this goal: «Identifica necesidades de la escuela y de la localidad a partir de preguntas y observaciones que involucran a …». In «Pedimos ayuda: una carta con dibujos» (1.º de primaria) the child works at this goal: «Identifica a personas de la comunidad que pueden contribuir a la solución de necesidades previstas». In «Pedimos ayuda: una carta con dibujos» (1.º de primaria) the child works at this goal: «Elabora, en colectivo, dibujos y textos que expliquen las necesidades identificadas y mediante los cuales …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.12.G1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.12.G1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.12.G1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:keyboard-writing": {
    "none": "not yet read against this curriculum",
@@ -5703,8 +5977,14 @@
   },
   "2:present-with-cue-cards": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «Digo lo que investigué, con tarjetas» (2.º de primaria) the child works at this goal: «Expone con congruencia, de manera oral o, en su caso, lengua de señas, su registro del tema».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.8.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:library-visit": {
    "none": "not yet read against this curriculum",
@@ -5713,8 +5993,14 @@
   },
   "2:book-profile": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «Ficha de un libro y pistas en el título» (2.º de primaria) the child works at this goal: «Emplea palabras cuya escritura conoce como pistas para la lectura de títulos y nombres de personajes y …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:reading-journal": {
    "none": "not yet read against this curriculum",
@@ -5723,8 +6009,14 @@
   },
   "2:fairy-tale-features": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «¿Es un cuento de hadas? Lo reconozco» (2.º de primaria) the child works at this goal: «Identifica las historias y personajes principales de los cuentos escuchados y/o leídos, y representa algunos …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.22.G2.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:poem-parts": {
    "none": "not yet read against this curriculum",
@@ -5848,8 +6140,14 @@
   },
   "3:write-for-a-reader": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «Escribimos entre todos: ¿para quién y para qué?» (2.º de primaria) the child works at this goal: «Produce diferentes textos de manera colectiva, mediante el dictado, tomando en cuenta el propósito …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.4.G2.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:describe-an-object": {
    "none": "not yet read against this curriculum",
@@ -5903,8 +6201,14 @@
   },
   "3:poem-rhyme-simile-repetition": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «Rima e imágenes: dos poemas de mar» (3.º de primaria) the child works at this goal: «Lee y escucha poemas, canciones y juegos de palabras, de acuerdo con sus gustos e intereses, para propiciar …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:prepare-reading-aloud": {
    "none": "not yet read against this curriculum",
@@ -5928,8 +6232,14 @@
   },
   "3:reflect-on-learning": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "why": "In «Lo que aprendí en Lenguajes este año» (3.º de primaria) the child works at this goal: «Expone sobre diversos temas considerando: Como presentador o presentadora -Planear su exposición, lo cual …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.9.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:be-seen-in-the-dark": {
    "none": "not yet read against this curriculum",
@@ -6338,8 +6648,14 @@
   },
   "3:write-a-poem": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-3a); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Mi poema de cinco versos» (3.º de primaria) the child works at this goal: «Explora y combina sonidos y palabras para jugar con su acomodo y entonación, y modifica las palabras o la …». In «Mi poema de cinco versos» (3.º de primaria) the child works at this goal: «Reconoce el contenido de distintos poemas y canciones y lo relaciona con experiencias personales o …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:know-an-author": {
    "none": "not yet read against this curriculum",
@@ -6348,8 +6664,18 @@
   },
   "3:comics-and-picture-books": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-3a); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Leo y hago una historieta» (2.º de primaria) the child works at this goal: «Lee algunas historietas de contenido sencillo y comenta sus impresiones». In «Leo y hago una historieta» (2.º de primaria) the child works at this goal: «Reconoce recursos gráficos de los cómics (viñetas, globos, planos) e identifica la función de las …». In «Leo y hago una historieta» (2.º de primaria) the child works at this goal: «Comprende la función comunicativa de las onomatopeyas en la lectura y escritura de cómics que publica en el …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.25.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.25.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:och-or-att": {
    "none": "not yet read against this curriculum",
@@ -6358,8 +6684,18 @@
   },
   "3:spell-common-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «La sílaba fuerte: agudas, graves y esdrújulas» (3.º de primaria) the child works at this goal: «Reflexiona sobre el orden alfabético en diccionarios e índices de otras obras de consulta y lo emplea para …». In «La sílaba fuerte: agudas, graves y esdrújulas» (3.º de primaria) the child works at this goal: «Usa mayúsculas al inicio de las oraciones y de los nombres propios».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:words-that-sound-alike": {
    "none": "not yet read against this curriculum",
@@ -6408,18 +6744,60 @@
   },
   "3:write-a-letter-or-invitation": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Escribimos a la directora: una solicitud» (2.º de primaria) the child works at this goal: «Indaga sobre necesidades, intereses y actividades de la escuela, así como sobre las formas en que personas de …». In «Escribimos a la directora: una solicitud» (2.º de primaria) the child works at this goal: «Redacta textos, de manera individual o colectiva, dirigidos a alguna persona o institución de la comunidad, a …». In «Escribimos a la directora: una solicitud» (2.º de primaria) the child works at this goal: «Da seguimiento a la solicitud realizada, con apoyo de la o el docente y familiares». In",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.12.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.12.G2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.10.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.13.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.13.G3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.13.G3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.13.G3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:book-review": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Recomiendo un libro: mi reseña» (3.º de primaria) the child works at this goal: «Escucha y lee cuentos de distintos orígenes y autores». In «Recomiendo un libro: mi reseña» (3.º de primaria) the child works at this goal: «Expone sobre diversos temas considerando: Como presentador o presentadora -Planear su exposición, lo cual …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.9.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:make-a-poster": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "In «Hago un cartel: pocas palabras, letra grande» (2.º de primaria) the child works at this goal: «Elabora en forma individual y colectiva avisos publicitarios, escribe textos breves con formato de letreros …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.10.G2.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:write-on-a-computer": {
    "none": "not yet read against this curriculum",
@@ -6783,7 +7161,14 @@
   },
   "K:describe-and-say-more": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "In «Adivina qué es: describo con pistas» (3.º de preescolar) the child works at this goal: «Experimenta con los recursos de los lenguajes para crear, en lo individual y lo colectivo, juegos del …».",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-lit"
   },
   "K:speak-clearly": {
    "none": "not yet read against this curriculum",
@@ -7739,7 +8124,14 @@
   },
   "K:how-many-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «¿Cuántas palabras digo?» (3.º de preescolar) the child works at this goal: «Combina e inventa nuevas palabras y las integra a su expresión».",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-lit"
   },
   "K:syllable-blend-take-away-swap": {
    "none": "not yet read against this curriculum",
@@ -7759,7 +8151,14 @@
   },
   "K:predict-and-find-clues": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «¿Qué va a pasar? Busco pistas» (3.º de preescolar) the child works at this goal: «Narra historias que inventa considerando los momentos de inicio, desarrollo y final, de manera individual o …».",
+   "rows": [
+    {
+     "id": "F2.LEN.2.GP3.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-lit"
   },
   "K:fix-up-tools": {
    "none": "not yet read against this curriculum",
@@ -7919,7 +8318,14 @@
   },
   "3:homophones": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «Hay, ahí, ¡ay!: suenan parecido» (3.º de primaria) the child works at this goal: «Reflexiona sobre el orden alfabético en diccionarios e índices de otras obras de consulta y lo emplea para …».",
+   "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-lit"
   },
   "3:capitals-titles-holidays-places": {
    "none": "not yet read against this curriculum",
@@ -8227,7 +8633,14 @@
   },
   "3:write-poems-with-craft": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In «Escribo una calaverita literaria» (3.º de primaria) the child works at this goal: «Explora y combina sonidos y palabras para jugar con su acomodo y entonación, y modifica las palabras o la …». In «Escribo una calaverita literaria» (3.º de primaria) the child works at this goal: «Reconoce el contenido de distintos poemas y canciones y lo relaciona con experiencias personales o …».",
+   "rows": [
+    {
+     "id": "F4.LEN.19.G3.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "es-adapt-lit"
   },
   "3:pronoun-cases": {
    "none": "not yet read against this curriculum",
@@ -8408,8 +8821,14 @@
   },
   "3:timetables": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Agenda, tabla o cartel: ¿qué formato sirve?» (3.º de primaria) the child works at this goal: «Identifica características y funciones de los textos discontinuos, en particular de esquemas de partes de …». In «Agenda, tabla o cartel: ¿qué formato sirve?» (3.º de primaria) the child works at this goal: «Reflexiona sobre la utilidad de los formatos para organizar actividades e información».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.6.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:enlarge-reduce-grid": {
    "none": "not yet read against this curriculum",
@@ -8443,8 +8862,14 @@
   },
   "K:long-and-short-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Palabras largas y palabras cortas» (3.º de preescolar) the child works at this goal: «Combina e inventa nuevas palabras y las integra a su expresión».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:dictate-a-story": {
    "none": "not yet read against this curriculum",
@@ -8573,13 +8998,25 @@
   },
   "3:story-report-opinion": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Hecho u opinión: dos textos sobre lo mismo» (3.º de primaria) the child works at this goal: «Identifica qué, quién, cómo, cuándo, dónde y por qué en una nota informativa o reporte de noticia».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.12.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:check-sources": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «¿Noticia, anuncio o rumor?» (3.º de primaria) the child works at this goal: «Interactúa con medios de comunicación y comenta hechos noticiosos o noticias de su interés». In «¿Noticia, anuncio o rumor?» (3.º de primaria) the child works at this goal: «Distingue entre notas informativas sobre noticias y opiniones acerca de las mismas».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.12.G3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:endings-that-agree": {
    "none": "not yet read against this curriculum",
@@ -9403,8 +9840,14 @@
   },
   "3:write-building-instructions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Los dibujos también dan instrucciones» (3.º de primaria) the child works at this goal: «Comprende la utilidad de los recursos gráficos empleados en textos instructivos: diagramas de procesos …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.8.G3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:landmarks-nature-and-technique": {
    "none": "not yet read against this curriculum",
@@ -9578,8 +10021,14 @@
   },
   "3:news-five-questions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Escribo una nota informativa» (2.º de primaria) the child works at this goal: «Comenta en forma cotidiana notas informativas leídas o escuchadas». In «Escribo una nota informativa» (2.º de primaria) the child works at this goal: «Indaga sobre hechos relevantes para su comunidad y elabora notas informativas escritas sobre estos, con o sin …». In «Escribo una nota informativa» (2.º de primaria) the child works at this goal: «Difunde notas informativas en portadores de texto impresos o electrónicos, como periódico mural, boletín …».",
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.11.G2.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:move-and-count": {
    "rows": [
@@ -9667,7 +10116,11 @@
    "rows": [
     {
      "id": "F3.LEN.6.G1.2",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.4.G1.5",
+     "rel": "teaches"
     }
    ],
    "why": "The child copies words and short sentences in joined handwriting without a mistake and compares them with the model.",
@@ -10526,6 +10979,10 @@
     {
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child prepares a short text, writes it from dictation and checks capitals, full stops, agreements and learned words with a list.",
@@ -10533,11 +10990,37 @@
   },
   "3:dictation": {
    "none": "no goal of this curriculum for these grades names it closely enough to claim",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.5.G3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.2.G3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Dictado: escucho la sílaba fuerte» (3.º de primaria) the child works at this goal: «Reflexiona sobre el orden alfabético en diccionarios e índices de otras obras de consulta y lo emplea para …». In «Dictado: escucho la sílaba fuerte» (3.º de primaria) the child works at this goal: «Usa mayúsculas al inicio de las oraciones y de los nombres propios»."
   },
   "2:one-sound-several-spellings": {
    "none": "a point of French spelling: one sound that is written in several ways",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.1.G2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.4.G2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Un sonido, tres letras: c, s, z» (2.º de primaria) the child works at this goal: «Reconoce letras que pueden relacionarse con sonidos diferentes, así como sonidos equivalentes que pueden …». In «Un sonido, tres letras: c, s, z» (2.º de primaria) the child works at this goal: «Compara características de c, s, z, b, v, h, g, j, i, y, ll, k, q, r, rr, w, x, etcétera». In «gue, gui y los dos puntos de güe, güi» (2.º de primaria) the child works at this goal: «Identifica otros signos que acompañan a las letras en la escritura (interrogación, exclamación, puntos …»."
   },
   "2:negative-exclamative": {
    "none": "a point of French grammar: the negative and the exclamative form of the sentence",
@@ -10549,13 +11032,28 @@
   },
   "2:verb-tenses": {
    "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.1.G3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Cantó o cantaba: pasó una vez o pasaba siempre» (3.º de primaria) the child works at this goal: «Identifica y comprende la función y las características principales de la narración». In «Cantó o cantaba: pasó una vez o pasaba siempre» (3.º de primaria) the child works at this goal: «Planea, escribe, revisa y corrige textos en los que describe hechos en orden cronológico»."
   },
   "2:change-the-tense": {
    "rows": [
     {
      "id": "F4.LEN.1.G4.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child rewrites a sentence or a short text in another tense that fits the time word.",
@@ -10566,6 +11064,14 @@
     {
      "id": "F4.LEN.7.G4.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.4.G2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.5.G2.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child makes determiner, noun and adjective agree in gender and number.",
@@ -10593,13 +11099,20 @@
   },
   "3:third-group-verbs": {
    "none": "a point of French grammar: the stem, the endings and the tenses of the French verb",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "es-adapt-lit",
+   "rows": [
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Hice, fui, tuve: pasados que cambian» (3.º de primaria) the child works at this goal: «Planea, escribe, revisa y corrige textos en los que describe hechos en orden cronológico»."
   },
   "3:adverbs": {
    "rows": [
     {
      "id": "F4.LEN.2.G3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child finds adverbs that say how, when or where, knows that they never change and forms adverbs from adjectives.",
@@ -10618,6 +11131,10 @@
     {
      "id": "F4.LEN.1.G4.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.LEN.2.G3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child rewrites a short text in another tense or person and changes every word that depends on it.",
@@ -10692,6 +11209,10 @@
     {
      "id": "F3.LEN.4.G1.5",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.3.GP3.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child hears that two words share their first or their last syllable.",
@@ -11474,6 +11995,10 @@
     {
      "id": "F3.LEN.6.G2.4",
      "rel": "prepares"
+    },
+    {
+     "id": "F3.LEN.6.G2.3",
+     "rel": "teaches"
     }
    ],
    "why": "The child hears a sentence, writes it whole, corrects it with the key and picks words to practise. A goal marked as prepared comes later or asks for more than this page.",
@@ -12413,7 +12938,7 @@
    "rows": [
     {
      "id": "F2.LEN.2.GP3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "F2.HC.4.GP3.1",
@@ -12530,6 +13055,10 @@
     {
      "id": "F3.LEN.16.G1.2",
      "rel": "prepares"
+    },
+    {
+     "id": "F2.LEN.4.GP3.4",
+     "rel": "teaches"
     }
    ],
    "why": "The child hears how people say \"I\" in different ways, says who is speaking and finds out how it is said at home. A goal marked as prepared comes later or asks for more than this page.",
@@ -13146,6 +13675,10 @@
     {
      "id": "F4.LEN.19.G3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "F4.LEN.19.G3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child says tongue twisters, solves riddles, explains a pun, writes words with the same first sound and makes a riddle and a tongue twister of its own. A goal marked as prepared comes later or asks for more than this page.",
@@ -14455,7 +14988,7 @@
    "rows": [
     {
      "id": "F3.LEN.14.G2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "A short, polite message is written that tells who, where and when. A goal marked as prepared comes later or asks for more than this page.",
@@ -14474,6 +15007,14 @@
     {
      "id": "F3.HC.18.G1.1",
      "rel": "extends"
+    },
+    {
+     "id": "F3.LEN.6.G2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "F3.LEN.16.G2.2",
+     "rel": "teaches"
     }
    ],
    "why": "The languages of the neighbourhood are noticed, greetings are said in some of them and a small survey is made. A goal marked as extended is already passed: the page goes further.",
@@ -14919,6 +15460,22 @@
   },
   "2:present-tense-r": {
    "none": "a point of Danish spelling: the r of the present tense that is not heard after -re (hun kører, at køre)",
+   "review": "lead, 2026-12-28"
+  },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
    "review": "lead, 2026-12-28"
   }
  }

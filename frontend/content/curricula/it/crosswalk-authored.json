@@ -2274,6 +2274,10 @@
     {
      "id": "ITA.3.7",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
     }
    ],
    "why": "Reading a word and linking it to its picture is the first 'lettura strumentale'.",
@@ -3060,6 +3064,10 @@
     {
      "id": "SCI.3.10",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
     }
    ],
    "why": "Naming the parts of the body comes before 'prestare attenzione al funzionamento del proprio corpo'.",
@@ -3154,6 +3162,10 @@
     {
      "id": "SCI.3.4",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
     }
    ],
    "why": "'la variabilità dei fenomeni atmosferici (venti, nuvole, pioggia, ecc.)'; hot and cold things touch the everyday phenomena 'legati ... al calore'.",
@@ -3174,6 +3186,10 @@
     {
      "id": "SCI.3.10",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
     }
    ],
    "why": "The senses are the first look at 'il funzionamento del proprio corpo'.",
@@ -3280,6 +3296,10 @@
     {
      "id": "SCI.3.10",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI25.C1",
+     "rel": "teaches"
     }
    ],
    "why": "Which sense and which organ for each experience is paying attention 'al funzionamento del proprio corpo (... freddo e caldo, ecc.)'.",
@@ -3350,6 +3370,10 @@
     {
      "id": "TEC.5.4",
      "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
     }
    ],
    "why": "'Seriare e classificare oggetti in base alle loro proprietà'; materials are also a tecnologia topic (TEC.5.4).",
@@ -3359,11 +3383,11 @@
    "rows": [
     {
      "id": "SCI.3.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.3.11",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "As in classe prima: the wording of the classe-terza objectives does not name plant parts; this is the knowledge that observing plants and their needs builds on.",
@@ -3397,11 +3421,15 @@
    "rows": [
     {
      "id": "SCI.3.8",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "SCI.5.8",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI25.2",
+     "rel": "teaches"
     }
    ],
    "why": "SCI.3.8 asks only familiarity with 'dì/notte'; explaining it by the Earth's rotation goes beyond, toward 'Ricostruire e interpretare il movimento dei diversi oggetti celesti'.",
@@ -3411,6 +3439,10 @@
    "rows": [
     {
      "id": "SCI.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T5",
      "rel": "teaches"
     }
    ],
@@ -3426,6 +3458,10 @@
     {
      "id": "SCI.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI25.7.2",
+     "rel": "teaches"
     }
    ],
    "why": "A phenomenon 'legato ai liquidi ... alle forze'; shape and floating lead toward 'peso specifico ... pressione' of SCI.5.1.",
@@ -3444,6 +3480,10 @@
     {
      "id": "SCI.5.7",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
     }
    ],
    "why": "'trasformazioni ambientali naturali (ad opera del sole, di agenti atmosferici, dell'acqua ...)'; the changes of state and 'il ruolo [dell'acqua] nell'ambiente' are classe quinta.",
@@ -3453,11 +3493,15 @@
    "rows": [
     {
      "id": "SCI.3.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.5.12",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names the parts of the flower; they serve the 'momenti significativi nella vita di piante' (flowering, seed) and later plant classification.",
@@ -3467,6 +3511,10 @@
    "rows": [
     {
      "id": "SCI.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T5",
      "rel": "teaches"
     }
    ],
@@ -3478,6 +3526,10 @@
     {
      "id": "SCI.5.8",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
     }
    ],
    "why": "The solar system is classe-quinta matter ('i diversi oggetti celesti'); SCI.3.8 covers only day, sun paths and seasons.",
@@ -3492,6 +3544,18 @@
     {
      "id": "TEC.5.6",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T8",
+     "rel": "teaches"
     }
    ],
    "why": "The phenomenon described is one 'legato ai liquidi' (SCI.3.4); recording the test prepares 'Rappresentare i dati dell'osservazione attraverso tabelle ... testi'. The method itself (ipotesi, prova, conclusione) is in the traguardi, not in the objectives.",
@@ -3545,6 +3609,10 @@
     {
      "id": "SCI.3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.F5",
+     "rel": "teaches"
     }
    ],
    "why": "Only the tools part fits: matching a tool to its job is 'riconoscerne funzioni e modi d'uso'. The jobs themselves (i mestieri) have no objective here; they are educazione civica.",
@@ -3595,6 +3663,10 @@
     {
      "id": "GEO.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.1",
+     "rel": "teaches"
     }
    ],
    "why": "'Orientarsi utilizzando la bussola e i punti cardinali' is a classe-quinta objective and asks real orientation; on paper it is prepared. Italian classes meet the punti cardinali in classe terza.",
@@ -3637,6 +3709,14 @@
     {
      "id": "GEO.5.2",
      "rel": "prepares"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
     }
    ],
    "why": "Locating continents and oceans on the planisfero is the first step of GEO.5.5 (classe quinta), which asks their physical regions and main features too.",
@@ -3690,6 +3770,10 @@
     {
      "id": "SCI.5.10",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI25.14",
+     "rel": "teaches"
     }
    ],
    "why": "Daily hygiene habits prepare 'Avere cura della propria salute' (classe quinta).",
@@ -3979,8 +4063,14 @@
   },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "why": "In the weeks with a libretto (for example «A ricreazione: vuoi una mela?») the adult reads the little book, the child listens, joins in and tells it again with the pictures: ascoltare e narrare racconti.",
+   "review": "it-adapt-p",
+   "rows": [
+    {
+     "id": "INF25.4.C2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:read-decodable-text": {
    "none": "not yet read against this curriculum",
@@ -4870,8 +4960,14 @@
   },
   "K:body-needs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Sto bene o sto male? Lo dico a un grande» (infanzia, 5 anni) the child works at this goal: «riconoscere i segnali del proprio stato di salute». In «Sto bene o sto male? Lo dico a un grande» (infanzia, 5 anni) the child works at this goal: «Ha un positivo rapporto con la propria corporeità, è consapevole dell’importanza di un’alimentazione sana e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIVI.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
@@ -4890,8 +4986,14 @@
   },
   "K:animal-food": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Che cosa mangiano gli animali?» (infanzia, 5 anni) the child works at this goal: «Osservare con attenzione il proprio corpo, gli organismi viventi, il loro ciclo di vita e il loro habitat, i …». In «Che cosa mangiano gli animali?» (infanzia, 5 anni) the child works at this goal: «Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animal-home": {
    "none": "not yet read against this curriculum",
@@ -4905,8 +5007,14 @@
   },
   "K:push-pull": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Spingo o tiro?» (infanzia, 5 anni) the child works at this goal: «Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e …». In «Spingo o tiro?» (infanzia, 5 anni) the child works at this goal: «Osservare con attenzione il proprio corpo, gli organismi viventi, il loro ciclo di vita e il loro habitat, i …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:push-strength": {
    "none": "not yet read against this curriculum",
@@ -4935,8 +5043,18 @@
   },
   "K:boat-test": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «La barchetta tiene l’orso?» the child counts how many cubes the boat carries and compares with the next boat. In «La barchetta tiene l’orso?» the child guesses, tries and says what floats and what goes down.",
+   "review": "it-adapt-p",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:boat-compare": {
    "none": "not yet read against this curriculum",
@@ -4945,8 +5063,14 @@
   },
   "K:seed-journal": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Il diario del mio fagiolo» (infanzia, 5 anni) the child works at this goal: «Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:sun-warms": {
    "none": "not yet read against this curriculum",
@@ -4955,13 +5079,29 @@
   },
   "K:make-shade": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Un po’ d’ombra» the child watches the ice in the sun and in the shade and says where it melts more slowly. In «Un po’ d’ombra» the child looks for the shade itself when it is hot.",
+   "review": "it-adapt-p",
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIVI.1",
+     "rel": "prepares"
+    }
+   ]
   },
   "K:i-can": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «So fare, e prima non lo sapevo» (infanzia, 5 anni) the child works at this goal: «possedere consapevolezza della propria corporeità, nelle sue molteplici potenzialità».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F9",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:sleep-play": {
    "none": "not yet read against this curriculum",
@@ -4980,8 +5120,14 @@
   },
   "K:kind-words": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten health pages of the English year (Stage D-5 batch K2); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Parole che fanno bene, parole che fanno male» (infanzia, 5 anni) the child works at this goal: «Avvalersi della lingua italiana per produrre e comprendere semplici enunciati a partire dalle occasioni …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:space-bubble": {
    "none": "not yet read against this curriculum",
@@ -5035,8 +5181,14 @@
   },
   "1:shadow-through-day": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «La mia ombra durante la giornata» (classe 1) the child works at this goal: «Osservare il susseguirsi delle stagioni realizzando registrazioni periodiche dei cambiamenti nelle piante …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI25.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:moon-journal": {
    "none": "not yet read against this curriculum",
@@ -5075,8 +5227,14 @@
   },
   "1:design-a-raft": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 1 science and health pages of the English year (Stage D-5 batch 1); no unit teaches it yet. Read it against the wording when the Grade 1 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Progetto una zattera» (classe 1) the child works at this goal: «Effettuare prove e esperienze sulle proprietà dei materiali più comuni».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC25.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:test-two-rafts": {
    "none": "not yet read against this curriculum",
@@ -5130,13 +5288,25 @@
   },
   "2:describe-materials": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Liscio, ruvido, flessibile: descrivo i materiali» (classe 2) the child works at this goal: «Seriare e classificare oggetti in base alle loro proprietà».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:best-material": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Il materiale giusto per ogni oggetto» (classe 2) the child works at this goal: «Seriare e classificare oggetti in base alle loro proprietà». In «Il materiale giusto per ogni oggetto» (classe 2) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:take-apart-build": {
    "none": "not yet read against this curriculum",
@@ -5185,8 +5355,14 @@
   },
   "2:ice-melt-fastest": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Dove si scioglie prima il ghiaccio?» (classe 2) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:melt-freeze-back": {
    "none": "not yet read against this curriculum",
@@ -5205,13 +5381,25 @@
   },
   "2:plants-light-water": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Quattro vasi, un esperimento: luce e acqua» (classe 2) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …». In «Quattro vasi, un esperimento: luce e acqua» (classe 2) the child works at this goal: «Riconoscere le principali caratteristiche dei viventi e le loro diverse modalità di vita».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:seeds-on-the-move": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Il viaggio dei semi» (classe 2) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:be-a-pollinator": {
    "none": "not yet read against this curriculum",
@@ -5245,8 +5433,18 @@
   },
   "2:ad-detective": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Il detective della pubblicità» (classe 2) the child works at this goal: «Conoscere e spiegare il valore, la funzione e le semplici regole di uso del denaro nella vita quotidiana». In «Il detective della pubblicità» (classe 2) the child works at this goal: «Sa ricavare informazioni utili su proprietà e caratteristiche di beni o servizi leggendo etichette, volantini …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:health-goal": {
    "none": "not yet read against this curriculum",
@@ -5270,8 +5468,14 @@
   },
   "2:sun-heat-cold": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Sole forte, caldo e freddo: mi proteggo» (classe 2) the child works at this goal: «Osservare e prestare attenzione al funzionamento del proprio corpo (fame, sete, dolore, movimento, freddo e …». In «Sole forte, caldo e freddo: mi proteggo» (classe 2) the child works at this goal: «Descrivere le sensazioni corporee fondamentali (fame, sete, dolore, movimento, caldo, freddo) per riconoscere …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:health-poster": {
    "none": "not yet read against this curriculum",
@@ -5290,8 +5494,14 @@
   },
   "3:friction": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «L’attrito frena» (classe 3) the child works at this goal: «Esplora i fenomeni con un approccio scientifico: con l’aiuto dell’insegnante, dei compagni, in modo autonomo …». In «L’attrito frena» (classe 3) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:static-electricity": {
    "none": "not yet read against this curriculum",
@@ -5300,8 +5510,14 @@
   },
   "3:what-magnets-pull": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Che cosa attira la calamita?» (classe 3) the child works at this goal: «Seriare e classificare oggetti in base alle loro proprietà». In «Che cosa attira la calamita?» (classe 3) the child works at this goal: «Esplora i fenomeni con un approccio scientifico: con l’aiuto dell’insegnante, dei compagni, in modo autonomo …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:magnet-distance": {
    "none": "not yet read against this curriculum",
@@ -5365,8 +5581,18 @@
   },
   "3:camouflage": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «Nascondersi per vivere: il mimetismo» (classe 3) the child works at this goal: «Riconoscere in altri organismi viventi, in relazione con i loro ambienti, bisogni analoghi ai propri». In «Nascondersi per vivere: il mimetismo» (classe 3) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali». In «Nascondersi per vivere: il mimetismo» (classe 3) the child works at this goal: «Esplora i fenomeni con un approccio scientifico: con l’aiuto dell’insegnante, dei compagni, in modo autonomo …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:survive-well-or-not": {
    "none": "not yet read against this curriculum",
@@ -5375,8 +5601,14 @@
   },
   "3:fossils": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 3 science and health pages of the English year (Stage D-5 batch 3); no unit teaches it yet. Read it against the wording when the Grade 3 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "In «I fossili: tracce di vita antichissima» (classe 3) the child works at this goal: «Osservare e interpretare le trasformazioni ambientali naturali (ad opera del sole, di agenti atmosferici …». In «I fossili: tracce di vita antichissima» (classe 3) the child works at this goal: «Trova da varie fonti (libri, internet, discorsi degli adulti, ecc.) informazioni e spiegazioni sui problemi …». In «I fossili: tracce di vita antichissima» (classe 3) the child works at this goal: «La comparsa dell’uomo sulla terra».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:habitat-change": {
    "none": "not yet read against this curriculum",
@@ -5455,8 +5687,14 @@
   },
   "K:long-ago-today": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In «Una volta e oggi» (infanzia, 5 anni) the child works at this goal: «Saper osservare e scoprire le connessioni esistenti in fenomeni come il ciclo di vita, le stagioni, i …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:choosing-one-thing": {
    "none": "not yet read against this curriculum",
@@ -5490,8 +5728,14 @@
   },
   "K:neighborhood-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Kindergarten social studies pages of the English year (Stage D-5 batch SK); no unit teaches it yet. Read it against the wording when the Kindergarten social studies units are placed and this language gets its pages.",
-   "review": "batch-sk 2026-11-24"
+   "why": "In «La mappa del quartiere» (infanzia, 5 anni) the child works at this goal: «Sapersi muovere e collocare nello spazio in autonomia».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:hot-cold-places": {
    "none": "not yet read against this curriculum",
@@ -5510,18 +5754,36 @@
   },
   "1:rules-in-places": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «Aula, cortile, mensa: ogni luogo ha la sua regola» (classe 1) the child works at this goal: «Conoscere le funzioni e le regole d’uso degli spazi scolastici al fine di orientarsi con sicurezza e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO25.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:class-meeting": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «L’assemblea di classe» (classe 1) the child works at this goal: «Condividere regole comunemente accettate».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:good-citizen": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «Un incarico per la classe» (classe 1) the child works at this goal: «Curare gli ambienti, rispettare i beni pubblici e privati così come le forme di vita (piante, animali) che …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.7",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:leaders-jobs": {
    "none": "not yet read against this curriculum",
@@ -5545,8 +5807,14 @@
   },
   "1:city-suburb-town": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «Città o paese? Confronto due luoghi» (classe 1) the child works at this goal: «Conoscere e comprendere in modo intuitivo i concetti di paesaggio e territorio».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO25.8",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:work-fits-land": {
    "none": "not yet read against this curriculum",
@@ -5555,8 +5823,14 @@
   },
   "1:caring-for-places": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "In «Il nostro cortile: lo uso e lo curo» (classe 1) the child works at this goal: «Riconoscere il ruolo degli spazi nella vita sociale: comprendere come gli spazi influiscano sulla convivenza …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO25.12",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:us-symbols": {
    "none": "not yet read against this curriculum",
@@ -5600,8 +5874,14 @@
   },
   "2:class-agreement": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In «Il patto della nostra classe» (classe 2) the child works at this goal: «Individuare i diritti e i doveri che interessano la vita quotidiana di tutti i cittadini, anche dei più …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:community-laws": {
    "none": "not yet read against this curriculum",
@@ -5615,13 +5895,29 @@
   },
   "2:government-services": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In «Che cosa fa il Comune per noi» (classe 2) the child works at this goal: «Individuare, con riferimento alla propria esperienza, ruoli, funzioni e aspetti essenziali che riguardano il …». In «Che cosa fa il Comune per noi» (classe 2) the child works at this goal: «Chi governa il tuo comune e che cosa decide».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:places-change": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In «Come è cambiato un luogo» (classe 2) the child works at this goal: «Comprendere che il territorio è uno spazio organizzato e modificato dalle attività umane». In «Come è cambiato un luogo» (classe 2) the child works at this goal: «Riconoscere, a partire dagli ecosistemi del proprio territorio, le trasformazioni ambientali ed urbane dovute …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:disaster-ready": {
    "none": "not yet read against this curriculum",
@@ -5650,8 +5946,14 @@
   },
   "2:two-accounts": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "In «Due racconti dello stesso giorno» (classe 2) the child works at this goal: «Riferire in modo semplice e coerente le conoscenze acquisite». In «Due racconti dello stesso giorno» (classe 2) the child works at this goal: «Comprende avvenimenti, fatti e fenomeni delle società e civiltà che hanno caratterizzato la storia …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:old-photo-questions": {
    "none": "not yet read against this curriculum",
@@ -5700,18 +6002,44 @@
   },
   "3:map-scale": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Dal modello alla carta: la scala» (classe 3) the child works at this goal: «Rappresentare in prospettiva verticale oggetti e ambienti noti (pianta dell’aula, ecc.) e tracciare percorsi …». In «Dal modello alla carta: la scala» (classe 3) the child works at this goal: «Individuare strumenti e unità di misura appropriati alle situazioni problematiche in esame, fare misure e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:grid-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Il reticolo: B3, che cosa c’è?» (classe 3) the child works at this goal: «Leggere e interpretare la pianta dello spazio vicino».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:where-people-live": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Dove vive la gente in Italia, e perché?» (classe 3) the child works at this goal: «Comprendere che il territorio è uno spazio organizzato e modificato dalle attività umane». In «Dove vive la gente in Italia, e perché?» (classe 3) the child works at this goal: «Utilizza il linguaggio della geo-graficità per interpretare carte geografiche e globo terrestre, realizzare …». In «Dove vive la gente in Italia, e perché?» (classe 3) the child works at this goal: «Osservare in un territorio le relazioni tra comunità umane e ambiente (es. rapporto con animali, boschi …». In «Dove vive la gente in It",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:towns-near-resources": {
    "none": "not yet read against this curriculum",
@@ -5730,8 +6058,14 @@
   },
   "3:taxes-services": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Le tasse: paghiamo insieme» (classe 3) the child works at this goal: «Conoscere l’ubicazione della sede comunale, gli organi e i servizi principali del Comune, le principali …». In «Le tasse: paghiamo insieme» (classe 3) the child works at this goal: «Conoscere il valore della legalità».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.9.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:ways-to-decide": {
    "none": "not yet read against this curriculum",
@@ -5745,8 +6079,14 @@
   },
   "3:primary-secondary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "In «Fonti materiali, scritte, visive, orali» (classe 3) the child works at this goal: «Individuare le tracce e usarle come fonti per produrre conoscenze sul proprio passato, della generazione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:double-timeline": {
    "none": "not yet read against this curriculum",
@@ -6549,8 +6889,14 @@
   },
   "2:fire-useful-dangerous": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Il fuoco: utile e pericoloso» (classe 2) the child works at this goal: «Conoscere e attuare le principali regole per la cura della salute, della sicurezza e del benessere proprio e …». In «Il fuoco: utile e pericoloso» (classe 2) the child works at this goal: «L’alunno riconosce e identifica nell’ambiente che lo circonda elementi e fenomeni di tipo artificiale».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:fire-protection-school": {
    "none": "not yet read against this curriculum",
@@ -6564,23 +6910,51 @@
   },
   "2:water-is-liquid": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Solido o liquido?» (classe 2) the child works at this goal: «Seriare e classificare oggetti in base alle loro proprietà».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:dissolving": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Che cosa si scioglie nell’acqua?» (classe 2) the child works at this goal: «Espone in forma chiara ciò che ha sperimentato, utilizzando un linguaggio appropriato». In «Che cosa si scioglie nell’acqua?» (classe 2) the child works at this goal: «Sperimentare la conservazione della quantità di materia per deformazione e per cambiamenti di stato (es. …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T8",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:avoid-waste": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Una merenda senza rifiuti» (classe 2) the child works at this goal: «Ha atteggiamenti di cura verso l’ambiente scolastico che condivide con gli altri; rispetta e apprezza il …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T7",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:save-water-energy": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Acqua e luce: non spreco» (classe 2) the child works at this goal: «È a conoscenza di alcuni processi di trasformazione di risorse e di consumo di energia, e del relativo …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:meadow-plants": {
    "none": "not yet read against this curriculum",
@@ -6594,8 +6968,14 @@
   },
   "2:tool-safety": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Uso bene gli attrezzi» (classe 2) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …». In «Uso bene gli attrezzi» (classe 2) the child works at this goal: «Individuare, attraverso l’interazione diretta, la struttura di oggetti semplici, analizzarne qualità e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:stable-tower": {
    "none": "not yet read against this curriculum",
@@ -6604,8 +6984,18 @@
   },
   "2:rolling-vehicles": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Un veicolo che rotola lontano» (classe 2) the child works at this goal: «Individuare strumenti e unità di misura appropriati alle situazioni problematiche in esame, fare misure e …». In «Un veicolo che rotola lontano» (classe 2) the child works at this goal: «Descrivere semplici fenomeni della vita quotidiana legati ai liquidi, al cibo, alle forze e al movimento, al …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:build-to-plan": {
    "none": "not yet read against this curriculum",
@@ -6614,8 +7004,14 @@
   },
   "3:childrens-rights": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «La Convenzione sui diritti dell’infanzia» (classe 3) the child works at this goal: «Individuare i diritti e i doveri che interessano la vita quotidiana di tutti i cittadini, anche dei più …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:festivals-religions": {
    "none": "not yet read against this curriculum",
@@ -6629,8 +7025,14 @@
   },
   "3:forest-food-web": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «La rete del bosco: catene che si incrociano» (classe 3) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:compare-habitats": {
    "none": "not yet read against this curriculum",
@@ -6644,8 +7046,14 @@
   },
   "3:grain-to-bread": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Dal grano alla pasta: mestieri in fila» (classe 3) the child works at this goal: «Riconoscere relazioni di successione e di contemporaneità, durate, periodi, cicli temporali, mutamenti, in …». In «Dal grano alla pasta: mestieri in fila» (classe 3) the child works at this goal: «Individuare, con riferimento alla propria esperienza, ruoli, funzioni e aspetti essenziali che riguardano il …». In «Dal grano alla pasta: mestieri in fila» (classe 3) the child works at this goal: «l’uso delle sequenze temporali (prima, dopo, infine, adesso…)».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:changes-of-state": {
    "none": "not yet read against this curriculum",
@@ -6654,18 +7062,44 @@
   },
   "3:save-water": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «L’acqua è preziosa: conto i litri» (classe 3) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:magnet-poles": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «I poli della calamita e la bussola» (classe 3) the child works at this goal: «L’alunno si orienta nello spazio circostante e sulle carte geografiche, utilizzando riferimenti topologici e …». In «I poli della calamita e la bussola» (classe 3) the child works at this goal: «Descrivere semplici fenomeni della vita quotidiana legati ai liquidi, al cibo, alle forze e al movimento, al …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:electric-circuit": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Si accende o no? Il circuito» (classe 3) the child works at this goal: «Esplora i fenomeni con un approccio scientifico: con l’aiuto dell’insegnante, dei compagni, in modo autonomo …». In «Si accende o no? Il circuito» (classe 3) the child works at this goal: «Individuare, attraverso l’interazione diretta, la struttura di oggetti semplici, analizzarne qualità e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:electricity-safety": {
    "none": "not yet read against this curriculum",
@@ -6689,8 +7123,14 @@
   },
   "3:safe-bicycle": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Una bici in regola» (classe 3) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:anticipate-traffic-dangers": {
    "none": "not yet read against this curriculum",
@@ -6704,13 +7144,29 @@
   },
   "3:stone-age": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Paleolitico o Neolitico? Confronto» (classe 3) the child works at this goal: «Rappresentare conoscenze e concetti appresi mediante grafismi, disegni, testi scritti e con risorse digitali». In «Paleolitico o Neolitico? Confronto» (classe 3) the child works at this goal: «Organizzare le conoscenze acquisite in semplici schemi temporali».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:inventions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "In «Ruota, scrittura, stampa, treno: invenzioni in ordine» (classe 3) the child works at this goal: «Riconoscere relazioni di successione e di contemporaneità, durate, periodi, cicli temporali, mutamenti, in …». In «Ruota, scrittura, stampa, treno: invenzioni in ordine» (classe 3) the child works at this goal: «Comprendere e spiegare il funzionamento di dispositivi tecnologici semplici e alcuni processi di …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:vowel-length-word-pairs": {
    "none": "not yet read against this curriculum",
@@ -7068,13 +7524,33 @@
   },
   "K:snow-ice-melt": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Dove si scioglie prima il ghiaccio?» (infanzia, 5 anni) the child works at this goal: «Saper osservare e scoprire le connessioni esistenti in fenomeni come il ciclo di vita, le stagioni, i …». In «Dove si scioglie prima il ghiaccio?» (infanzia, 5 anni) the child works at this goal: «Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:what-things-are-for": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «A che cosa serve?» (infanzia, 5 anni) the child works at this goal: «Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e …». In «A che cosa serve?» (infanzia, 5 anni) the child works at this goal: «mostrare autonomia nella gestione dei compiti affidati e curiosità nei confronti di proposte nuove e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
@@ -7089,13 +7565,25 @@
   },
   "K:me-and-a-friend": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Io e te: uguali e diversi» (infanzia, 5 anni) the child works at this goal: «giocare in modo costruttivo e creativo e sapersi relazionare in modo positivo con i pari e con gli adulti».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F6",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Ho dei diritti, come tutti i bambini» (infanzia, 5 anni) the child works at this goal: «Sviluppare il processo di costruzione dell’identità personale, dell’autostima e del senso morale».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:mushrooms-look-never-taste": {
    "none": "not yet read against this curriculum",
@@ -7114,8 +7602,14 @@
   },
   "1:advent-lucia-christmas": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Dicembre: Santa Lucia, il presepe, l’albero» (classe 1) the child works at this goal: «la rappresentazione del tempo ciclico (giorno, settimana, mese, stagione, anno...),». In «Dicembre: Santa Lucia, il presepe, l’albero» (classe 1) the child works at this goal: «La mia famiglia». In «Dicembre: Santa Lucia, il presepe, l’albero» (classe 1) the child works at this goal: «Identificare nel proprio ambiente di vita gli elementi che costituiscono il patrimonio artistico e culturale …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO25.A1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:christmas-story": {
    "none": "not yet read against this curriculum",
@@ -7129,23 +7623,55 @@
   },
   "1:explore-the-neighbourhood": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Passeggiata nel quartiere: annoto quello che vedo» (classe 1) the child works at this goal: «Conoscere e utilizzare i concetti per descrivere i principali caratteri fisici e antropici del proprio …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO25.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:forest-species-hunt": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Caccia alle specie nel bosco o nel parco» (classe 2) the child works at this goal: «Ha atteggiamenti di cura verso l’ambiente scolastico che condivide con gli altri; rispetta e apprezza il …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T7",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:small-animals-in-the-grass": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Quante zampe? I piccoli animali del prato» (classe 2) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali». In «Quante zampe? I piccoli animali del prato» (classe 2) the child works at this goal: «Riconoscere le principali caratteristiche dei viventi e le loro diverse modalità di vita». In «Quante zampe? I piccoli animali del prato» (classe 2) the child works at this goal: «Comprendere la struttura e il funzionamento degli ecosistemi, riconoscendo le interazioni tra elementi …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.C2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:evaporation-diary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Dove va l’acqua della pozzanghera?» (classe 2) the child works at this goal: «Avere familiarità con la variabilità dei fenomeni atmosferici (venti, nuvole, pioggia, ecc.) e con la …». In «Dove va l’acqua della pozzanghera?» (classe 2) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …». In «Dove va l’acqua della pozzanghera?» (classe 2) the child works at this goal: «Individua aspetti quantitativi e qualitativi nei fenomeni, produce rappresentazioni grafiche e schemi di …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:filter-water": {
    "none": "not yet read against this curriculum",
@@ -7154,8 +7680,22 @@
   },
   "2:simple-machines": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Leva, ruota e piano inclinato» (classe 2) the child works at this goal: «Descrivere semplici fenomeni della vita quotidiana legati ai liquidi, al cibo, alle forze e al movimento, al …». In «Leva, ruota e piano inclinato» (classe 2) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …». In «Leva, ruota e piano inclinato» (classe 2) the child works at this goal: «Osservare e classificare elementi artificiali presenti nell’ambiente scolastico e urbano».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC25.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:majority-decides-vote": {
    "none": "not yet read against this curriculum",
@@ -7283,7 +7823,18 @@
   },
   "3:who-made-a-source": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "In «Chi ha fatto questa fonte, e perché?» (classe 3) the child works at this goal: «Riferire in modo semplice e coerente le conoscenze acquisite». In «Chi ha fatto questa fonte, e perché?» (classe 3) the child works at this goal: «Comprende avvenimenti, fatti e fenomeni delle società e civiltà che hanno caratterizzato la storia …».",
+   "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:three-sources-ask-answer": {
    "none": "not yet read against this curriculum",
@@ -7343,7 +7894,14 @@
   },
   "3:kind-words-online": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "In «Parole gentili, dette e scritte» (classe 3) the child works at this goal: «Interagire con strumenti di comunicazione digitale, quali tablet e computer».",
+   "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:quick-or-careful-decision": {
    "none": "not yet read against this curriculum",
@@ -7383,7 +7941,14 @@
   },
   "K:real-life-word-connections": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "In «Piano e forte, morbido e duro» the child tells sounds and surfaces apart with ear and hand and says the word.",
+   "rows": [
+    {
+     "id": "INF25.3.O1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-p"
   },
   "K:new-word-in-a-story": {
    "none": "not yet read against this curriculum",
@@ -7796,7 +8361,14 @@
   },
   "2:germs-and-vaccines": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Microbi, mani pulite e vaccini» (classe 2) the child works at this goal: «Ha consapevolezza della struttura e dello sviluppo del proprio corpo, nei suoi diversi organi e apparati, ne …». In «Microbi, mani pulite e vaccini» (classe 2) the child works at this goal: «Descrivere le sensazioni corporee fondamentali (fame, sete, dolore, movimento, caldo, freddo) per riconoscere …».",
+   "rows": [
+    {
+     "id": "SCI25.12",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:asthma-diabetes-epilepsy": {
    "none": "not yet read against this curriculum",
@@ -7832,11 +8404,25 @@
   },
   "2:reading-feelings-clues": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Leggo le emozioni degli altri» (classe 2) the child works at this goal: «Aiutare, singolarmente e in gruppo, coloro che presentino qualche difficoltà per favorire la collaborazione …». In «Leggo le emozioni degli altri» (classe 2) the child works at this goal: «Rispettare ogni persona, secondo il principio di uguaglianza e di non discriminazione di cui all’articolo 3 …».",
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:good-friends-fix-a-friendship": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Che cosa fa un buon amico?» (classe 2) the child works at this goal: «Rispettare ogni persona, secondo il principio di uguaglianza e di non discriminazione di cui all’articolo 3 …». In «Che cosa fa un buon amico?» (classe 2) the child works at this goal: «Riconoscere, evitare e contrastare forme di violenza e bullismo presenti nella comunità scolastica».",
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:respectful-words-kindness": {
    "none": "not yet read against this curriculum",
@@ -7848,7 +8434,14 @@
   },
   "2:strangers-and-unsafe-situations": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Una situazione strana: che cosa faccio?» (classe 2) the child works at this goal: «Conoscere i rischi connessi con l’utilizzo degli strumenti digitali in termini di sicurezza personale».",
+   "rows": [
+    {
+     "id": "CIV.12.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:weapons-dont-touch-leave-tell": {
    "none": "not yet read against this curriculum",
@@ -7856,11 +8449,25 @@
   },
   "2:my-two-trusted-adults": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «I miei adulti di fiducia» (classe 2) the child works at this goal: «Conoscere i rischi connessi con l’utilizzo degli strumenti digitali in termini di sicurezza personale». In «I miei adulti di fiducia» (classe 2) the child works at this goal: «Conoscere e attuare le principali regole per la cura della salute, della sicurezza e del benessere proprio e …».",
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:online-safety-requests": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «Quello che tengo per me in rete» (classe 2) the child works at this goal: «Conoscere e applicare semplici regole per l’utilizzo corretto di strumenti di comunicazione digitale, quali …».",
+   "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:reporting-or-tattling": {
    "none": "not yet read against this curriculum",
@@ -7900,7 +8507,14 @@
   },
   "3:support-and-acceptance": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas health batch TX1); read it against this curriculum when its language gets the page."
+   "why": "In «C’è posto per tutti: cambio la regola del gioco» (classe 3) the child works at this goal: «Rispettare ogni persona, secondo il principio di uguaglianza e di non discriminazione di cui all’articolo 3 …».",
+   "rows": [
+    {
+     "id": "CIV.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:safe-places-walk-away-tell": {
    "none": "not yet read against this curriculum",
@@ -7940,7 +8554,22 @@
   },
   "K:places-on-the-school-map": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «I luoghi della scuola: che cosa ci faccio?» (infanzia, 5 anni) the child works at this goal: «Sapersi muovere e collocare nello spazio in autonomia». In «I luoghi della scuola: che cosa ci faccio?» (infanzia, 5 anni) the child works at this goal: «sapersi orientare e coordinare nello spazio e produrre condotte motorie e coreutiche (individuali o in …». In «I luoghi della scuola sulla pianta» (classe 1) the child works at this goal: «Conoscere le funzioni e le regole d’uso degli spazi scolastici al fine di orientarsi con sicurezza e …». In «I luoghi della scuola sulla pianta» (classe 1) the",
+   "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F8",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "K:how-needs-and-wants-are-met": {
    "none": "not yet read against this curriculum",
@@ -7948,7 +8577,14 @@
   },
   "1:family-celebrations-traditions": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Capodanno: come lo festeggiamo?» (classe 1) the child works at this goal: «la rappresentazione del tempo ciclico (giorno, settimana, mese, stagione, anno...),». In «Capodanno: come lo festeggiamo?» (classe 1) the child works at this goal: «Identificare nel proprio ambiente di vita gli elementi che costituiscono il patrimonio artistico e culturale …».",
+   "rows": [
+    {
+     "id": "STO25.S3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "1:how-families-meet-needs": {
    "none": "not yet read against this curriculum",
@@ -7956,7 +8592,18 @@
   },
   "1:inventions-changed-family-life": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Invenzioni italiane che hanno cambiato la vita» (classe 1) the child works at this goal: «Comprendere e spiegare il funzionamento di dispositivi tecnologici semplici e alcuni processi di …». In «Invenzioni italiane che hanno cambiato la vita» (classe 1) the child works at this goal: «l’uso delle sequenze temporali (prima, dopo, infine, adesso…)». In «Invenzioni italiane che hanno cambiato la vita» (classe 1) the child works at this goal: «Conoscere, attraverso semplici ricerche, alcuni elementi dello sviluppo economico in Italia ed in Europa».",
+   "rows": [
+    {
+     "id": "STO25.S6",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "1:the-two-pledges": {
    "none": "not yet read against this curriculum",
@@ -7984,7 +8631,14 @@
   },
   "1:landforms-water-weather": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Montagna, collina, pianura, mare» (classe 1) the child works at this goal: «L’Italia: il mare, la montagna, la campagna, nell’esperienza degli alunni».",
+   "rows": [
+    {
+     "id": "STO25.A5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "1:many-jobs-one-good": {
    "none": "not yet read against this curriculum",
@@ -7996,7 +8650,14 @@
   },
   "2:mayor-governor-president": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Comune, Regione, Stato: chi decide che cosa?» (classe 2) the child works at this goal: «Conoscere l’ubicazione della sede comunale, gli organi e i servizi principali del Comune, le principali …». In «Comune, Regione, Stato: chi decide che cosa?» (classe 2) the child works at this goal: «Conoscere gli Organi principali dello Stato (Presidente della Repubblica, Camera dei deputati e Senato della …». In «Comune, Regione, Stato: chi decide che cosa?» (classe 2) the child works at this goal: «essere informati circa alcune regole base del governo nazionale e locale». In «Comune, Regione, Stato: ",
+   "rows": [
+    {
+     "id": "CIV.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:service-to-community": {
    "none": "not yet read against this curriculum",
@@ -8032,7 +8693,14 @@
   },
   "2:technology-then-now": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Telefoni, treni e giochi: ieri e oggi» (classe 2) the child works at this goal: «Riconoscere relazioni di successione e di contemporaneità, durate, periodi, cicli temporali, mutamenti, in …».",
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:marshall-rangel-roosevelt": {
    "none": "not yet read against this curriculum",
@@ -8044,7 +8712,14 @@
   },
   "2:map-key-route": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Una mappa con legenda e percorso» (classe 2) the child works at this goal: «Leggere e interpretare la pianta dello spazio vicino». In «Una mappa con legenda e percorso» (classe 2) the child works at this goal: «Utilizza il linguaggio della geo-graficità per interpretare carte geografiche e globo terrestre, realizzare …».",
+   "rows": [
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:capitals-and-neighbors": {
    "none": "not yet read against this curriculum",
@@ -8052,7 +8727,22 @@
   },
   "2:producers-consumers": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas social studies batch TX2); read it against this curriculum when its language gets the page."
+   "why": "In «Chi produce, chi compra?» (classe 2) the child works at this goal: «Individuare, con riferimento alla propria esperienza, ruoli, funzioni e aspetti essenziali che riguardano il …». In «Chi produce, chi compra?» (classe 2) the child works at this goal: «Conoscere e spiegare il valore, la funzione e le semplici regole di uso del denaro nella vita quotidiana». In «Chi produce, chi compra?» (classe 2) the child works at this goal: «Conoscere, attraverso semplici ricerche, alcuni elementi dello sviluppo economico in Italia ed in Europa». In «Chi produce, chi compra?» (classe 2) the child works ",
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:resource-to-product": {
    "none": "not yet read against this curriculum",
@@ -8276,7 +8966,14 @@
   },
   "2:body-parts-food-water-air": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Becchi, denti e proboscidi: come mangiano» (classe 2) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali».",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "2:pushes-change-shape-motion": {
    "none": "not yet read against this curriculum",
@@ -8332,7 +9029,14 @@
   },
   "3:models-sun-earth-moon": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Un modello di Sole, Terra e Luna» (classe 3) the child works at this goal: «Avere familiarità con la variabilità dei fenomeni atmosferici (venti, nuvole, pioggia, ecc.) e con la …». In «Un modello di Sole, Terra e Luna» (classe 3) the child works at this goal: «Individua aspetti quantitativi e qualitativi nei fenomeni, produce rappresentazioni grafiche e schemi di …». In «Un modello di Sole, Terra e Luna» (classe 3) the child works at this goal: «Osservare il movimento apparente del sole lungo l’arco della giornata attraverso l’ombra prodotta da un …».",
+   "rows": [
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:discoveries-changed-world": {
    "none": "not yet read against this curriculum",
@@ -8356,7 +9060,14 @@
   },
   "3:slow-fast-earth-changes": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «La Terra cambia: piano o all’improvviso» (classe 3) the child works at this goal: «Conoscere ed attuare i comportamenti adeguati a varie condizioni di rischio (sismico, vulcanico …». In «La Terra cambia: piano o all’improvviso» (classe 3) the child works at this goal: «Individua i caratteri che connotano i paesaggi (di montagna, collina, pianura, vulcanici, ecc.) con …».",
+   "rows": [
+    {
+     "id": "GEO.T4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:use-save-resources": {
    "none": "not yet read against this curriculum",
@@ -8364,7 +9075,14 @@
   },
   "3:migration-hibernation-dormancy": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas math and science batch TX3); read it against this curriculum when its language gets the page."
+   "why": "In «Come passano l’inverno?» (classe 3) the child works at this goal: «Riconoscere in altri organismi viventi, in relazione con i loro ambienti, bisogni analoghi ai propri». In «Come passano l’inverno?» (classe 3) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali». In «Come passano l’inverno?» (classe 3) the child works at this goal: «Osservare il susseguirsi delle stagioni realizzando registrazioni periodiche dei cambiamenti nelle piante …».",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:energy-in-food-chains": {
    "none": "not yet read against this curriculum",
@@ -8412,7 +9130,14 @@
   },
   "K:picture-dictionary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «Il mio libretto degli insetti» the child collects names of small animals with their pictures and says them.",
+   "rows": [
+    {
+     "id": "INF25.4.O2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-p"
   },
   "K:characters-in-a-play": {
    "none": "not yet read against this curriculum",
@@ -8432,7 +9157,14 @@
   },
   "K:posters-persuade": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (Texas reading, writing, speaking and listening batch TX4); read it against this curriculum when its language gets the page."
+   "why": "In «Un cartello per il giardino» the child makes a sign with a picture and a word that asks people for something.",
+   "rows": [
+    {
+     "id": "INF25.4.C5",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-p"
   },
   "K:class-research-plan": {
    "none": "not yet read against this curriculum",
@@ -8695,7 +9427,14 @@
   },
   "K:everyone-learns-their-way": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "In «Ognuno a modo suo» the child sees that things may be done in many ways and shows its own: identità, autostima.",
+   "rows": [
+    {
+     "id": "INF25.1.C1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-p"
   },
   "K:foods-that-help-me-grow": {
    "none": "not yet read against this curriculum",
@@ -8703,7 +9442,14 @@
   },
   "K:screen-feels-bad-get-help": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "In «Uno schermo mi fa paura? Spengo e lo dico» (infanzia, 5 anni) the child works at this goal: «Riconosce ed esprime emozioni, sentimenti e pensieri; è consapevole che anche gli altri provano emozioni …».",
+   "rows": [
+    {
+     "id": "CIVI.3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "1:health-messages-in-media": {
    "none": "not yet read against this curriculum",
@@ -8711,7 +9457,14 @@
   },
   "1:online-feels-wrong-get-help": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only page (Texas batch TX5); read it against this curriculum when its language gets the page."
+   "why": "In «Le regole del tablet, e se qualcosa non va» (classe 1) the child works at this goal: «Conoscere e applicare semplici regole per l’utilizzo corretto di strumenti di comunicazione digitale, quali …».",
+   "rows": [
+    {
+     "id": "CIV.11.2",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "1:poisoning-look-get-help": {
    "none": "not yet read against this curriculum",
@@ -8763,7 +9516,14 @@
   },
   "K:solve-a-toy-problem": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In «Un gioco per due: troviamo l’accordo» (infanzia, 5 anni) the child works at this goal: «Avere cura e rispetto di sé, degli altri e dell’ambiente, affrontando positivamente i conflitti e imparando a …».",
+   "rows": [
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "K:voice-that-fits": {
    "none": "not yet read against this curriculum",
@@ -8822,7 +9582,14 @@
   },
   "K:pretend-bakery": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only pre-K page (Texas batch TX6); read it against this curriculum when its language gets the page."
+   "why": "In «Giochiamo al mercato» (infanzia, 5 anni) the child works at this goal: «Giocare in modo costruttivo e creativo con gli altri». In «Ti do, mi dai: il baratto» (infanzia, 5 anni) the child works at this goal: «giocare in modo costruttivo e creativo e sapersi relazionare in modo positivo con i pari e con gli adulti».",
+   "rows": [
+    {
+     "id": "INF25.1.O3",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "K:digital-tools-safely": {
    "none": "not yet read against this curriculum",
@@ -8873,7 +9640,14 @@
   },
   "K:what-is-this-place-like": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In «Mare, montagna, pianura, città» (infanzia, 5 anni) the child works at this goal: «Saper osservare e scoprire le connessioni esistenti in fenomeni come il ciclo di vita, le stagioni, i …». In «Mare, montagna, pianura, città» (infanzia, 5 anni) the child works at this goal: «È capace di cogliere i principali segni che contraddistinguono la cultura della comunità di appartenenza e i …».",
+   "rows": [
+    {
+     "id": "INF25.5.C1",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "K:solve-it-in-six-steps": {
    "none": "not yet read against this curriculum",
@@ -8921,7 +9695,14 @@
   },
   "2:people-change-the-land": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In «Siepe, strada, lampione: effetti buoni e cattivi» (classe 2) the child works at this goal: «Riconoscere, nel proprio ambiente di vita, le funzioni dei vari spazi e le loro connessioni, gli interventi …». In «Siepe, strada, lampione: effetti buoni e cattivi» (classe 2) the child works at this goal: «Riconoscere, a partire dagli ecosistemi del proprio territorio, le trasformazioni ambientali ed urbane dovute …».",
+   "rows": [
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "3:word-partners-in-a-text": {
    "none": "not yet read against this curriculum",
@@ -8977,7 +9758,14 @@
   },
   "3:respond-to-bullying": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-16 for a new English-only lesson (Texas batch TX7); read it against this curriculum when its language gets the page."
+   "why": "In «Vittima, bullo, chi guarda: fermare il bullismo» (classe 3) the child works at this goal: «Aiutare, singolarmente e in gruppo, coloro che presentino qualche difficoltà per favorire la collaborazione …».",
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-world"
   },
   "K:arrow-code-paths": {
    "none": "not yet read against this curriculum",
@@ -9405,23 +10193,51 @@
   },
   "K:flashlight-shadows": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Giochi d’ombra con la torcia» (infanzia, 5 anni) the child works at this goal: «aver maturato competenze in ambito logico e procedurale».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:harvest-festival": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Dove cresce? Sotto terra, sulla pianta, sull’albero» (infanzia, 5 anni) the child works at this goal: «Raggruppare, contare, ordinare, misurare e quantificare oggetti di vario genere, confrontandoli e …». In «Dove cresce? Sotto terra, sulla pianta, sull’albero» (infanzia, 5 anni) the child works at this goal: «Saper osservare e scoprire le connessioni esistenti in fenomeni come il ciclo di vita, le stagioni, i …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:our-tree-through-the-year": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «L’albero del nostro cortile, una stagione dopo l’altra» (infanzia, 5 anni) the child works at this goal: «Riconoscere il susseguirsi dei giorni della settimana e delle stagioni dell’anno». In «L’albero del nostro cortile, una stagione dopo l’altra» (infanzia, 5 anni) the child works at this goal: «Saper collocare le proprie azioni nel tempo della giornata, della settimana e dell’anno».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.O2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:kita-garden": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Semino, annaffio, raccolgo» (infanzia, 5 anni) the child works at this goal: «aver cura e rispetto di sé, degli altri e dell’ambiente».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:animals-prepare-for-winter": {
    "none": "not yet read against this curriculum",
@@ -9490,8 +10306,14 @@
   },
   "1:sow-and-plant": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Semino nell’orto della scuola» (classe 1) the child works at this goal: «Riconoscere le principali caratteristiche dei viventi e le loro diverse modalità di vita». In «Semino nell’orto della scuola» (classe 1) the child works at this goal: «Ideare e costruire semplici modelli, descrivendo le fasi di realizzazione».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC25.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:conifers": {
    "none": "not yet read against this curriculum",
@@ -9510,13 +10332,25 @@
   },
   "2:thermometer-celsius": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Leggo il termometro» (classe 2) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:clean-air": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «L’aria che respiro» (classe 2) the child works at this goal: «Conoscere e attuare le principali regole per la cura della salute, della sicurezza e del benessere proprio e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.4.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:water-plants": {
    "none": "not yet read against this curriculum",
@@ -9535,8 +10369,18 @@
   },
   "3:weather-forecast-online": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Leggo le previsioni e scelgo» (classe 3) the child works at this goal: «Avere familiarità con la variabilità dei fenomeni atmosferici (venti, nuvole, pioggia, ecc.) e con la …». In «Leggo le previsioni e scelgo» (classe 3) the child works at this goal: «Si orienta tra i diversi mezzi di comunicazione ed è in grado di farne un uso adeguato a seconda delle …». In «Leggo le previsioni e scelgo» (classe 3) the child works at this goal: «Trova da varie fonti (libri, internet, discorsi degli adulti, ecc.) informazioni e spiegazioni sui problemi …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:bridge-types": {
    "none": "not yet read against this curriculum",
@@ -9555,8 +10399,18 @@
   },
   "3:wolf-and-dog": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Il lupo e il cane: parenti diversi» (classe 3) the child works at this goal: «Osservare i momenti significativi nella vita di piante e animali, realizzando allevamenti in classe di …». In «Il lupo e il cane: parenti diversi» (classe 3) the child works at this goal: «Riconosce le principali caratteristiche e i modi di vivere di organismi animali e vegetali». In «Il lupo e il cane: parenti diversi» (classe 3) the child works at this goal: «Individuare nel proprio territorio le strutture che tutelano i beni artistici, culturali e ambientali e …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.5.8",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:balance-devices": {
    "none": "not yet read against this curriculum",
@@ -9565,13 +10419,25 @@
   },
   "3:water-pollution": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Nel lavandino o all’isola ecologica?» (classe 3) the child works at this goal: «Osservare e interpretare le trasformazioni ambientali naturali (ad opera del sole, di agenti atmosferici …». In «Nel lavandino o all’isola ecologica?» (classe 3) the child works at this goal: «mettere in atto comportamenti alla propria portata che riducano l’impatto negativo delle attività quotidiane …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:how-a-device-works": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Come funziona? Torcia e campanello» (classe 3) the child works at this goal: «Individuare, attraverso l’interazione diretta, la struttura di oggetti semplici, analizzarne qualità e …». In «Come funziona? Torcia e campanello» (classe 3) the child works at this goal: «Produce semplici modelli o rappresentazioni grafiche del proprio operato utilizzando elementi del disegno …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:fire-triangle": {
    "none": "not yet read against this curriculum",
@@ -9590,8 +10456,22 @@
   },
   "K:festivals-of-the-world": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Feste da noi e in altre famiglie» (infanzia, 5 anni) the child works at this goal: «possedere una prima consapevolezza dell’esistenza di lingue e culture diverse e aver familiarizzato con una …». In «La Befana: un racconto dell’Epifania» (infanzia, 5 anni) the child works at this goal: «È capace di cogliere i principali segni che contraddistinguono la cultura della comunità di appartenenza e i …». In «La Befana: un racconto dell’Epifania» (infanzia, 5 anni) the child works at this goal: «Saper collocare le proprie azioni nel tempo della giornata, della settimana e dell’anno». In «La Befana",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F15",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C2",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:food-from-around-the-world": {
    "none": "not yet read against this curriculum",
@@ -9600,8 +10480,14 @@
   },
   "K:children-conference": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Decidiamo insieme: si vota» (infanzia, 5 anni) the child works at this goal: «Riflettere, confrontarsi e discutere di vari temi con i pari e con gli adulti, in reciprocità».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:big-questions": {
    "none": "not yet read against this curriculum",
@@ -9610,8 +10496,14 @@
   },
   "K:helping-others": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Chi ha bisogno di una mano?» (infanzia, 5 anni) the child works at this goal: «Avere cura e rispetto di sé, degli altri e dell’ambiente, affrontando positivamente i conflitti e imparando a …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:repair-not-throw-away": {
    "none": "not yet read against this curriculum",
@@ -9620,8 +10512,14 @@
   },
   "1:our-town-places": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Comune, posta, biblioteca, piazza: a che cosa servono?» (classe 1) the child works at this goal: «Conoscere, comprendere e rispettare le funzioni e le norme d’uso di luoghi pubblici e scolastici per una …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO25.13",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:media-in-my-day": {
    "none": "not yet read against this curriculum",
@@ -9640,8 +10538,14 @@
   },
   "2:famous-buildings": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Castello, mura, mulino: a che cosa servivano?» (classe 2) the child works at this goal: «Ricavare da fonti di tipo diverso informazioni e conoscenze su aspetti del passato». In «Castello, mura, mulino: a che cosa servivano?» (classe 2) the child works at this goal: «Riconosce e esplora in modo via via più approfondito le tracce storiche presenti nel territorio e comprende …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:class-flea-market": {
    "none": "not yet read against this curriculum",
@@ -9660,18 +10564,44 @@
   },
   "3:regional-traffic-routes": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «I grandi fiumi e i laghi» (classe 3) the child works at this goal: «Riconosce e denomina i principali “oggetti” geografici fisici (fiumi, monti, pianure, coste, colline, laghi …». In «I grandi fiumi e i laghi» (classe 3) the child works at this goal: «Individuare e descrivere gli elementi fisici e antropici che caratterizzano i paesaggi dell’ambiente di vita …». In «I grandi fiumi e i laghi» (classe 3) the child works at this goal: «Conoscere i principali elementi della geografia fisica italiana (fiumi, mari, monti, laghi,…) e saperli …». In «I grandi fiumi e i laghi» (classe 3) the child ",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.7",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:compare-transport": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «A piedi, in bici, in autobus, in auto» (classe 3) the child works at this goal: «Analizzare, attraverso l’esplorazione e la ricerca all’interno del proprio comune, la qualità degli spazi …». In «A piedi, in bici, in autobus, in auto» (classe 3) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:map-types": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Quale carta mi serve?» (classe 3) the child works at this goal: «Utilizza il linguaggio della geo-graficità per interpretare carte geografiche e globo terrestre, realizzare …». In «Quale carta mi serve?» (classe 3) the child works at this goal: «Leggere e interpretare la pianta dello spazio vicino».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:museum-and-archive": {
    "none": "not yet read against this curriculum",
@@ -9680,8 +10610,18 @@
   },
   "3:history-in-media": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «La preistoria nei film: vero o inventato?» (classe 3) the child works at this goal: «Ricavare da fonti di tipo diverso informazioni e conoscenze su aspetti del passato». In «La preistoria nei film: vero o inventato?» (classe 3) the child works at this goal: «Riferire in modo semplice e coerente le conoscenze acquisite». In «La preistoria nei film: vero o inventato?» (classe 3) the child works at this goal: «Ricercare in rete semplici informazioni, distinguendo dati veri e falsi». In «La preistoria nei film: vero o inventato?» (classe 3) the child works at this goal: «Comprende avvenimenti,",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:local-history-timeline": {
    "none": "not yet read against this curriculum",
@@ -9690,8 +10630,14 @@
   },
   "3:craft-to-factory": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Dall’artigiano alla fabbrica» (classe 3) the child works at this goal: «Conoscere, attraverso semplici ricerche, alcuni elementi dello sviluppo economico in Italia ed in Europa». In «Dall’artigiano alla fabbrica» (classe 3) the child works at this goal: «Individuare analogie e differenze attraverso il confronto tra quadri storico-sociali diversi, lontani nello …». In «Dall’artigiano alla fabbrica» (classe 3) the child works at this goal: «Riconoscere relazioni di successione e di contemporaneità, durate, periodi, cicli temporali, mutamenti, in …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:jobs-for-everyone": {
    "none": "not yet read against this curriculum",
@@ -9700,8 +10646,14 @@
   },
   "3:mayor-and-council": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Il sindaco, la Giunta, il Consiglio comunale» (classe 3) the child works at this goal: «Conoscere l’ubicazione della sede comunale, gli organi e i servizi principali del Comune, le principali …». In «Il sindaco, la Giunta, il Consiglio comunale» (classe 3) the child works at this goal: «Individuare, con riferimento alla propria esperienza, ruoli, funzioni e aspetti essenziali che riguardano il …». In «Il sindaco, la Giunta, il Consiglio comunale» (classe 3) the child works at this goal: «essere informati circa alcune regole base del governo nazionale e locale».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.5.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:media-functions": {
    "none": "not yet read against this curriculum",
@@ -9720,8 +10672,14 @@
   },
   "K:school-way-practice": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «La strada per andare a scuola» (infanzia, 5 anni) the child works at this goal: «Sapersi muovere e collocare nello spazio in autonomia».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:tooth-brushing": {
    "none": "not yet read against this curriculum",
@@ -9735,8 +10693,14 @@
   },
   "K:shared-meal": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Apparecchiamo: ce n’è per tutti?» the child gives one thing to each and says whether there is enough or how much is missing: quantificazione, confronto.",
+   "review": "it-adapt-p",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:my-body-belongs-to-me": {
    "none": "not yet read against this curriculum",
@@ -9780,8 +10744,14 @@
   },
   "3:first-aid-small-injuries": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Piccole ferite: che cosa faccio» (classe 3) the child works at this goal: «Conoscere e attuare le principali regole per la cura della salute, della sicurezza e del benessere proprio e …». In «Piccole ferite: che cosa faccio» (classe 3) the child works at this goal: «Aiutare, singolarmente e in gruppo, coloro che presentino qualche difficoltà per favorire la collaborazione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.8",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:beauty-ideals": {
    "none": "not yet read against this curriculum",
@@ -9795,8 +10765,14 @@
   },
   "K:kita-group-rules": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Le regole della nostra sezione» (infanzia, 5 anni) the child works at this goal: «Riflettere, confrontarsi e discutere di vari temi con i pari e con gli adulti, in reciprocità».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.1.C3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:estimate-with-hands-and-feet": {
    "none": "not yet read against this curriculum",
@@ -10249,8 +11225,18 @@
   },
   "2:my-school-memory-book": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Il mio libro dei ricordi di scuola» (classe 2) the child works at this goal: «Rappresentare conoscenze e concetti appresi mediante grafismi, disegni, testi scritti e con risorse digitali». In «Il mio libro dei ricordi di scuola» (classe 2) the child works at this goal: «Individuare le tracce e usarle come fonti per produrre conoscenze sul proprio passato, della generazione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:remove-accident-sources": {
    "none": "not yet read against this curriculum",
@@ -10279,8 +11265,18 @@
   },
   "3:levers-spin-and-gears": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Leve e ingranaggi» (classe 3) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …». In «Leve e ingranaggi» (classe 3) the child works at this goal: «Individuare, attraverso l’interazione diretta, la struttura di oggetti semplici, analizzarne qualità e …». In «Leve e ingranaggi» (classe 3) the child works at this goal: «Osservare e classificare elementi artificiali presenti nell’ambiente scolastico e urbano».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC25.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:input-processing-output": {
    "none": "not yet read against this curriculum",
@@ -10294,8 +11290,18 @@
   },
   "3:landmarks-nature-and-technique": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Tesori d’Italia: siti UNESCO» (classe 3) the child works at this goal: «Riconosce e esplora in modo via via più approfondito le tracce storiche presenti nel territorio e comprende …». In «Tesori d’Italia: siti UNESCO» (classe 3) the child works at this goal: «Identificare nel proprio ambiente di vita gli elementi che costituiscono il patrimonio artistico e culturale …». In «Tesori d’Italia: siti UNESCO» (classe 3) the child works at this goal: «Individua i caratteri che connotano i paesaggi (di montagna, collina, pianura, vulcanici, ecc.) con …». In «Tesori d’Italia: siti UNESCO» (classe 3",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "GEO.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.15",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:code-or-encryption": {
    "none": "not yet read against this curriculum",
@@ -10304,8 +11310,14 @@
   },
   "3:research-customs-and-food": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Una festa, una ricetta: ricerca in famiglia» (classe 3) the child works at this goal: «Identificare nel proprio ambiente di vita gli elementi che costituiscono il patrimonio artistico e culturale …». In «Una festa, una ricetta: ricerca in famiglia» (classe 3) the child works at this goal: «Riconosce e esplora in modo via via più approfondito le tracce storiche presenti nel territorio e comprende …». In «Una festa, una ricetta: ricerca in famiglia» (classe 3) the child works at this goal: «Conoscere il principio di uguaglianza nella consapevolezza che le differenze possono rappresentare un ",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:model-and-reality": {
    "none": "not yet read against this curriculum",
@@ -10329,8 +11341,18 @@
   },
   "3:identify-meadow-plants": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for a line of a German curriculum (batch G6); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-g6 2026-12-21"
+   "why": "In «Una chiave per trovare il nome della pianta» (classe 3) the child works at this goal: «Seriare e classificare oggetti in base alle loro proprietà». In «Una chiave per trovare il nome della pianta» (classe 3) the child works at this goal: «Trova da varie fonti (libri, internet, discorsi degli adulti, ecc.) informazioni e spiegazioni sui problemi …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
+    }
+   ]
   },
   "P:real-and-made-up-bodies": {
    "none": "not yet read against this curriculum",
@@ -10344,8 +11366,18 @@
   },
   "3:measure-pulse": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Il mio battito: a riposo e dopo la corsa» (classe 3) the child works at this goal: «Individuare strumenti e unità di misura appropriati alle situazioni problematiche in esame, fare misure e …». In «Il mio battito: a riposo e dopo la corsa» (classe 3) the child works at this goal: «Individua nei fenomeni somiglianze e differenze, fa misurazioni, registra dati significativi, identifica …». In «Il mio battito: a riposo e dopo la corsa» (classe 3) the child works at this goal: «Individua aspetti quantitativi e qualitativi nei fenomeni, produce rappresentazioni grafiche e schemi di …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:way-of-the-food": {
    "none": "not yet read against this curriculum",
@@ -10364,8 +11396,18 @@
   },
   "3:people-in-space-timeline": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Gli italiani nello spazio: linea del tempo» (classe 3) the child works at this goal: «Organizzare le conoscenze acquisite in semplici schemi temporali». In «Gli italiani nello spazio: linea del tempo» (classe 3) the child works at this goal: «Trova da varie fonti (libri, internet, discorsi degli adulti, ecc.) informazioni e spiegazioni sui problemi …». In «Gli italiani nello spazio: linea del tempo» (classe 3) the child works at this goal: «Inizia a riconoscere in modo critico le caratteristiche, le funzioni e i limiti della tecnologia attuale». In «Gli italiani nello spazio: linea del tem",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T7",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:computer-in-out-store": {
    "none": "not yet read against this curriculum",
@@ -10374,8 +11416,14 @@
   },
   "3:controlled-by-a-program": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Se… allora…: comandato da un programma» (classe 3) the child works at this goal: «Inizia a riconoscere in modo critico le caratteristiche, le funzioni e i limiti della tecnologia attuale». In «Se… allora…: comandato da un programma» (classe 3) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:program-a-traffic-light": {
    "none": "not yet read against this curriculum",
@@ -10404,28 +11452,74 @@
   },
   "3:class-environment-plan": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Il nostro progetto per l’ambiente» (classe 3) the child works at this goal: «Riconoscere, nel proprio ambiente di vita, le funzioni dei vari spazi e le loro connessioni, gli interventi …». In «Il nostro progetto per l’ambiente» (classe 3) the child works at this goal: «Riconoscere, a partire dagli ecosistemi del proprio territorio, le trasformazioni ambientali ed urbane dovute …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.5.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:first-humans": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «I primi uomini: il fuoco e la pietra» (classe 3) the child works at this goal: «Comprende avvenimenti, fatti e fenomeni delle società e civiltà che hanno caratterizzato la storia …». In «I primi uomini: il fuoco e la pietra» (classe 3) the child works at this goal: «Individuare analogie e differenze attraverso il confronto tra quadri storico-sociali diversi, lontani nello …». In «I primi uomini: il fuoco e la pietra» (classe 3) the child works at this goal: «Seguire e comprendere vicende storiche attraverso l’ascolto o lettura di testi dell’antichità, di storie …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:ice-melts-first-people-north": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Cacciatori, raccoglitori, nomadi» (classe 3) the child works at this goal: «Individuare analogie e differenze attraverso il confronto tra quadri storico-sociali diversi, lontani nello …». In «Cacciatori, raccoglitori, nomadi» (classe 3) the child works at this goal: «Comprende avvenimenti, fatti e fenomeni delle società e civiltà che hanno caratterizzato la storia …». In «Cacciatori, raccoglitori, nomadi» (classe 3) the child works at this goal: «Conoscere l’inizio della vita dell’uomo sulla terra e le prime forme della cultura umana». In «Cacciatori, raccoglitori, nomadi» (classe 3) the c",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.B2",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:timeline-thousands-of-years": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Avanti Cristo, dopo Cristo: leggo le date» (classe 3) the child works at this goal: «Comprendere la funzione e l’uso degli strumenti convenzionali per la misurazione e la rappresentazione del …».",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.5",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:bronze-age-rock-carvings": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-21 for the Swedish NO/SO year design (batch NOSO-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO åk 3, 2026-12-21: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Le grotte dipinte: leggo un’immagine» (classe 3) the child works at this goal: «Ricavare da fonti di tipo diverso informazioni e conoscenze su aspetti del passato». In «Le grotte dipinte: leggo un’immagine» (classe 3) the child works at this goal: «Rappresentare conoscenze e concetti appresi mediante grafismi, disegni, testi scritti e con risorse digitali». In «Le grotte dipinte: leggo un’immagine» (classe 3) the child works at this goal: «Riconosce e esplora in modo via via più approfondito le tracce storiche presenti nel territorio e comprende …». In «Le grotte dipinte: leggo un’immagine",
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:runes-younger-futhark": {
    "none": "not yet read against this curriculum",
@@ -10709,6 +11803,10 @@
     {
      "id": "SCI.3.8",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
     }
    ],
    "why": "The child names the sun, the earth, the moon and the stars and draws the sky by day and by night.",
@@ -10738,6 +11836,10 @@
    "rows": [
     {
      "id": "SCI.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.7",
      "rel": "teaches"
     }
    ],
@@ -10810,7 +11912,18 @@
   },
   "1:ramadan-and-eid": {
    "none": "religion is a subject of its own and is not among the documents registered here",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "STO25.A1",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.S3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Ramadan ed Eid: Amir racconta» (classe 1) the child works at this goal: «La mia famiglia». In «Ramadan ed Eid: Amir racconta» (classe 1) the child works at this goal: «Conoscere il principio di uguaglianza nella consapevolezza che le differenze possono rappresentare un valore …». In «Ramadan ed Eid: Amir racconta» (classe 1) the child works at this goal: «la rappresentazione del tempo ciclico (giorno, settimana, mese, stagione, anno...),»."
   },
   "1:valborg-to-midsummer": {
    "none": "Swedish customs of the calendar: no goal of this curriculum names them",
@@ -10818,7 +11931,22 @@
   },
   "1:flag-and-national-symbols": {
    "none": "the symbols of the Swedish state: no goal of this curriculum names them",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.A10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Verde, bianco, rosso: la nostra bandiera» (classe 1) the child works at this goal: «Conoscere la storia della comunità locale, nazionale ed europea a partire dagli stemmi, dalle bandiere e …». In «Verde, bianco, rosso: la nostra bandiera» (classe 1) the child works at this goal: «Conoscere il valore e il significato dell’appartenenza alla comunità nazionale». In «Verde, bianco, rosso: la nostra bandiera» (classe 1) the child works at this goal: «Essere cittadini: nozioni basilari sul significato di Costituzione, diritti, elezioni e tasse»."
   },
   "1:everyone-can": {
    "none": "no goal of this curriculum for these grades names equality or the roles of girls and boys",
@@ -10887,7 +12015,14 @@
   },
   "K:art-materials-and-tools": {
    "none": "art, music and film are not among the subjects registered for this curriculum",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-p",
+   "rows": [
+    {
+     "id": "INF25.5.O1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "In «Giallo e blu fanno verde» the child sees a change happen between its own hands and says before and after."
   },
   "K:picture-talk": {
    "none": "art, music and film are not among the subjects registered for this curriculum",
@@ -10908,11 +12043,15 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.5.9",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the brain, the heart, the lungs, the stomach and the intestines on a picture of the body, writes their names and says what each one does.",
@@ -10932,7 +12071,7 @@
    "rows": [
     {
      "id": "SCI.3.9",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child reads gnawed and hacked cones, droppings and a gnawed tree, says which animal has been there, and looks for such signs outdoors and draws one.",
@@ -10970,11 +12109,15 @@
    "rows": [
     {
      "id": "SCI.3.7",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.5.7",
      "rel": "prepares"
+    },
+    {
+     "id": "CIV.5.7",
+     "rel": "teaches"
     }
    ],
    "why": "The child predicts what will rot, buries leaves, an apple core, paper and plastic, digs them up after six weeks, records it and draws how a leaf becomes soil and a new plant.",
@@ -11021,6 +12164,10 @@
     {
      "id": "SCI.5.9",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T6",
+     "rel": "teaches"
     }
    ],
    "why": "The child names the way of the air to the lungs, counts breaths at rest and after running, writes the numbers down and explains the difference.",
@@ -11069,6 +12216,10 @@
     {
      "id": "SCI.5.4",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
     }
    ],
    "why": "The child predicts what happens when salt, oil and sand are mixed with water and baking soda with vinegar, mixes them, writes down the result and explains it.",
@@ -11079,6 +12230,14 @@
     {
      "id": "SCI.5.4",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child separates paper clips, sand and salt with a magnet, water, a filter and evaporation and says which property each step uses.",
@@ -11088,6 +12247,14 @@
    "rows": [
     {
      "id": "GEO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T1",
      "rel": "teaches"
     }
    ],
@@ -11116,6 +12283,14 @@
    "rows": [
     {
      "id": "STO.3.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.2.8",
      "rel": "teaches"
     }
    ],
@@ -11146,7 +12321,19 @@
     },
     {
      "id": "GEO.3.5",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.16",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds mountain, forest, plain, archipelago, lake and river on a map of the country and tells how people use each kind of nature and why the fields lie on the plain.",
@@ -11154,7 +12341,22 @@
   },
   "3:riksdag-government-king": {
    "none": "no goal of the documents registered here for these grades names parliament, government or elections",
-   "review": "new-2, read against the goal texts and the pages 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO25.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Chi governa l’Italia?» (classe 3) the child works at this goal: «Conoscere gli Organi principali dello Stato (Presidente della Repubblica, Camera dei deputati e Senato della …». In «Chi governa l’Italia?» (classe 3) the child works at this goal: «Individuare i diritti e i doveri che interessano la vita quotidiana di tutti i cittadini, anche dei più …». In «Chi governa l’Italia?» (classe 3) the child works at this goal: «essere informati circa alcune regole base del governo nazionale e locale»."
   },
   "3:taxes-pay-together": {
    "none": "no goal of this curriculum for these grades names taxes or who pays for common services",
@@ -11272,7 +12474,15 @@
     },
     {
      "id": "SCI.3.10",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.12.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI25.14",
+     "rel": "teaches"
     }
    ],
    "why": "The child colours the hours it has slept every night for a week, compares the nights and learns what the body and the brain do while we sleep.",
@@ -11307,6 +12517,10 @@
     {
      "id": "GEO.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "GEO.T1",
+     "rel": "teaches"
     }
    ],
    "why": "The child learns the signs of an orienteering map, turns the map to fit the ground, finds the controls outdoors and counts the steps between them.",
@@ -11704,7 +12918,14 @@
   },
   "P:birds-that-leave": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.5.O2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Le rondini tornano» (infanzia, 5 anni) the child works at this goal: «Riconoscere il susseguirsi dei giorni della settimana e delle stagioni dell’anno»."
   },
   "P:reindeer-year": {
    "none": "the year of the reindeer: no goal of this curriculum for these grades asks for the animals of another country",
@@ -11712,7 +12933,14 @@
   },
   "P:peel-to-soil": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.F19",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Dove vanno le bucce?» (infanzia, 5 anni) the child works at this goal: «riconoscere i principali cambiamenti negli organismi animali e vegetali, del ciclo della vita e delle …». In «Dove vanno le bucce?» (infanzia, 5 anni) the child works at this goal: «Assume comportamenti rispettosi e di cura verso gli animali, l’ambiente naturale, il patrimonio artistico e …»."
   },
   "P:my-coat-hook": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
@@ -12617,6 +13845,10 @@
     {
      "id": "STO.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI25.14",
+     "rel": "teaches"
     }
    ],
    "why": "The child colours a strip of the day by sleep, movement, thinking, eating and rest, reads it and counts the hours of sleep.",
@@ -12673,6 +13905,10 @@
     {
      "id": "SCI.3.11",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI25.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child sorts things into three boxes: living, not living, made by a living thing (feather, honey, shell). A goal marked as prepared comes later or asks for more than this page.",
@@ -12708,7 +13944,14 @@
   },
   "1:rights-and-duties-at-school": {
    "none": "no goal of the Italian Indicazioni registered here asks for the rights and duties of children at school",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «I miei diritti e i miei doveri a scuola» (classe 1) the child works at this goal: «Individuare alcuni dei diritti previsti nell’ambito della propria esperienza concreta»."
   },
   "1:compare-two-classroom-plans": {
    "rows": [
@@ -12835,6 +14078,10 @@
     {
      "id": "SCI.3.10",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.C2",
+     "rel": "teaches"
     }
    ],
    "why": "The child builds a jointed paper puppet, gives it the poses of the own body and draws poses. A goal marked as prepared comes later or asks for more than this page.",
@@ -12961,6 +14208,10 @@
     {
      "id": "STO.3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O2",
+     "rel": "teaches"
     }
    ],
    "why": "The child hears the date, finds the day, the number and the month, and says the date of tomorrow and of yesterday. A goal marked as prepared comes later or asks for more than this page.",
@@ -13013,6 +14264,10 @@
     {
      "id": "STO.3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
     }
    ],
    "why": "The child tells the year of the class, puts its big moments in order and finds a picture that is out of place. A goal marked as prepared comes later or asks for more than this page.",
@@ -13227,6 +14482,10 @@
     {
      "id": "SCI.3.10",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
     }
    ],
    "why": "The child measures hand, foot and height, finds how much it has grown and reads a growth curve. A goal marked as prepared comes later or asks for more than this page.",
@@ -13236,7 +14495,7 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child counts milk teeth and permanent teeth, names the kinds and matches each to its job. A goal marked as prepared comes later or asks for more than this page.",
@@ -13261,6 +14520,10 @@
     {
      "id": "SCI.3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
     }
    ],
    "why": "The child predicts and counts on which side woodlice stay, concludes and tells which one thing was changed. A goal marked as prepared comes later or asks for more than this page.",
@@ -13270,7 +14533,7 @@
    "rows": [
     {
      "id": "SCI.3.11",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.3.5",
@@ -13333,6 +14596,14 @@
     {
      "id": "SCI.3.1",
      "rel": "prepares"
+    },
+    {
+     "id": "TEC.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T3",
+     "rel": "teaches"
     }
    ],
    "why": "The child matches two objects for the same need, one electric and one not, and says what still works without current. A goal marked as prepared comes later or asks for more than this page.",
@@ -13340,7 +14611,14 @@
   },
   "2:battery-or-socket": {
    "none": "no goal of the Italian Indicazioni registered here asks for where devices get their electricity from",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Pila o presa?» (classe 2) the child works at this goal: «Conoscere i principali fattori di rischio dell’ambiente scolastico, adottare comportamenti idonei a …». In «Pila o presa?» (classe 2) the child works at this goal: «Conosce e utilizza semplici oggetti e strumenti di uso quotidiano ed è in grado di descriverne la funzione …». In «Pila o presa?» (classe 2) the child works at this goal: «Comprendere e spiegare il funzionamento di dispositivi tecnologici semplici e alcuni processi di …»."
   },
   "2:conductor-or-insulator": {
    "rows": [
@@ -13398,7 +14676,14 @@
   },
   "2:in-your-shoes": {
    "none": "no goal of the Italian Indicazioni registered here asks for taking the point of view of another child",
-   "review": "crosswalk-new-5, 2026-12-22"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Al tuo posto mi sentirei…» (classe 2) the child works at this goal: «Aiutare, singolarmente e in gruppo, coloro che presentino qualche difficoltà per favorire la collaborazione …». In «Al tuo posto mi sentirei…» (classe 2) the child works at this goal: «Riconoscere, evitare e contrastare forme di violenza e bullismo presenti nella comunità scolastica»."
   },
   "2:liberty-equality-fraternity": {
    "none": "no goal of the Italian Indicazioni registered here asks for the motto of the French Republic; where this curriculum names such things, it names those of its own country",
@@ -13431,6 +14716,14 @@
     {
      "id": "STO.3.6",
      "rel": "teaches"
+    },
+    {
+     "id": "STO.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads or hears two short portraits, says what the people did and places them in their period.",
@@ -13454,7 +14747,7 @@
    "rows": [
     {
      "id": "STO.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "STO.3.2",
@@ -13506,11 +14799,15 @@
    "rows": [
     {
      "id": "GEO.3.5",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.3.6",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T3",
+     "rel": "teaches"
     }
    ],
    "why": "The child follows the water from the spring to the sea, labels the stages and decides: a river that reaches the sea or one that joins another. A goal marked as prepared comes later or asks for more than this page.",
@@ -13556,7 +14853,15 @@
     },
     {
      "id": "SCI.3.5",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
     }
    ],
    "why": "The child takes facts from a text and completes the identity card of a living thing. A goal marked as prepared comes later or asks for more than this page.",
@@ -13585,6 +14890,14 @@
     {
      "id": "SCI.5.12",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches"
     }
    ],
    "why": "The child sorts the small animals of the soil with a key and explains what earthworms do for the soil. A goal marked as prepared comes later or asks for more than this page.",
@@ -13627,6 +14940,10 @@
     {
      "id": "SCI.3.4",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
     }
    ],
    "why": "The child compares water poured into other glasses, reads graduated glasses and orders containers in liters and centiliters.",
@@ -13651,6 +14968,10 @@
     {
      "id": "SCI.3.5",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.T5",
+     "rel": "teaches"
     }
    ],
    "why": "The child orders and names the stages of a flowering plant from the seed to the new seed.",
@@ -13665,6 +14986,18 @@
     {
      "id": "TEC.5.6",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T4",
+     "rel": "teaches"
     }
    ],
    "why": "The child measures a bean plant, plots its growth and compares two plants. A goal marked as prepared comes later or asks for more than this page.",
@@ -13699,6 +15032,14 @@
     {
      "id": "ITA.5.24",
      "rel": "prepares"
+    },
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T5",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the keys and what they do, corrects a text, types it, saves it and lays out a poster. A goal marked as prepared comes later or asks for more than this page.",
@@ -13751,6 +15092,14 @@
     {
      "id": "STO.5.1",
      "rel": "prepares"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.6",
+     "rel": "teaches"
     }
    ],
    "why": "The child draws clues from the things found with the ice man and separates proof from imagination. A goal marked as prepared comes later or asks for more than this page.",
@@ -13781,6 +15130,18 @@
     {
      "id": "GEO.5.3",
      "rel": "prepares"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.14",
+     "rel": "teaches"
     }
    ],
    "why": "The child places the five biggest urban areas on the map, orders them by population and measures distances with the scale. A goal marked as prepared comes later or asks for more than this page.",
@@ -13995,6 +15356,10 @@
     {
      "id": "GEO.3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "GEO.3.7",
+     "rel": "teaches"
     }
    ],
    "why": "The child names the activities, jobs and transport in a picture of a place of work and draws a sketch with a legend. A goal marked as prepared comes later or asks for more than this page.",
@@ -14176,11 +15541,25 @@
   },
   "2:cycling-first-rules": {
    "none": "no goal of the Italian Indicazioni registered here asks for the first rules for riding a bicycle in traffic",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «In bici e sul monopattino dei piccoli» (classe 2) the child works at this goal: «Conoscere e applicare le principali norme di circolazione stradale». In «In bici e sul monopattino dei piccoli» (classe 2) the child works at this goal: «Conoscere i principali fattori di rischio dell’ambiente scolastico, adottare comportamenti idonei a …»."
   },
   "2:safe-near-water": {
    "none": "no goal of the Italian Indicazioni registered here asks for safety near water",
-   "review": "crosswalk-new-6, 2026-12-23"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "CIV.6.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «In acqua con prudenza» (classe 2) the child works at this goal: «Conoscere ed attuare i comportamenti adeguati a varie condizioni di rischio (sismico, vulcanico …»."
   },
   "2:living-around-1900": {
    "rows": [
@@ -14220,7 +15599,11 @@
    "rows": [
     {
      "id": "SCI.3.4",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "TEC.T2",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the way from milk to cheese in order, uses the words for whey, rennet and curd, reads how long a cheese ripens and explains the steps. A goal marked as prepared comes later or asks for more than this page.",
@@ -14337,6 +15720,14 @@
     {
      "id": "SCI.3.8",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T3",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads what an old weather sign says, counts how often it was right and keeps a weather table with temperature for five days.",
@@ -14364,7 +15755,7 @@
     },
     {
      "id": "STO.3.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the things of a living room of 1965, pairs then with now, reads about a girl of that time and writes what was so before and is so now. A goal marked as prepared comes later or asks for more than this page.",
@@ -14613,6 +16004,14 @@
     {
      "id": "GEO.5.2",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.1.O6",
+     "rel": "teaches"
     }
    ],
    "why": "The child colours the Netherlands on a map, finds its shape and its place in Europe and puts bed, house, country and earth in order from small to large. A goal marked as prepared comes later or asks for more than this page.",
@@ -14655,6 +16054,18 @@
     {
      "id": "GEO.3.7",
      "rel": "prepares"
+    },
+    {
+     "id": "TEC.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.6",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the way of water from the rain to the tap in order, reckons litres, tells the water company from the water board and explains why paint in the ditch is bad. A goal marked as prepared comes later or asks for more than this page.",
@@ -14685,6 +16096,18 @@
     {
      "id": "GEO.5.2",
      "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO.T2",
+     "rel": "teaches"
+    },
+    {
+     "id": "GEO25.17",
+     "rel": "teaches"
     }
    ],
    "why": "The child finds the neighbours of the Netherlands and other countries of Europe with their capitals on the map and says where people pay with the euro. A goal marked as prepared comes later or asks for more than this page.",
@@ -14735,6 +16158,10 @@
     {
      "id": "STO.3.8",
      "rel": "teaches"
+    },
+    {
+     "id": "STO.3.2",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads about a girl in a factory in 1870, tells then from now, reckons her hours, puts the laws of 1874 and 1901 in order and writes to the minister.",
@@ -14754,6 +16181,14 @@
    "rows": [
     {
      "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.7.1",
      "rel": "teaches"
     }
    ],
@@ -14844,7 +16279,14 @@
   },
   "K:looking-forward-to-school": {
    "none": "no goal of the Italian Indicazioni registered here asks for expectations of school before the first day",
-   "review": "crosswalk-new-8, 2026-12-23"
+   "review": "it-adapt-world",
+   "rows": [
+    {
+     "id": "INF25.1.O5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Che cosa mi aspetto dalla prima?» (infanzia, 5 anni) the child works at this goal: «Orientarsi nelle prime generalizzazioni delle categorie di passato, presente e futuro»."
   },
   "K:goodbye-kindergarten": {
    "rows": [
@@ -14884,7 +16326,7 @@
    "rows": [
     {
      "id": "SCI.3.10",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The child matches skin, mucus, eyelashes, tears and stomach acid to their jobs, labels them, explains a case and names what we do ourselves to keep germs out. A goal marked as prepared comes later or asks for more than this page.",
@@ -15424,6 +16866,10 @@
     {
      "id": "GEO.3.6",
      "rel": "teaches"
+    },
+    {
+     "id": "TEC.T2",
+     "rel": "teaches"
     }
    ],
    "why": "Wood is followed from the forest to paper, house and heat, and the child sees that the forest has many users.",
@@ -15461,7 +16907,7 @@
     },
     {
      "id": "SCI.3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The three minerals of granite are named and a rock is described by its look and feel. A goal marked as prepared comes later or asks for more than this page.",
@@ -15481,11 +16927,19 @@
    "rows": [
     {
      "id": "SCI.3.7",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "SCI.5.13",
      "rel": "prepares"
+    },
+    {
+     "id": "CIV.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.T9",
+     "rel": "teaches"
     }
    ],
    "why": "Weather is told from climate, a graph of mean temperatures is read and the child chooses what each of us can do. A goal marked as prepared comes later or asks for more than this page.",
@@ -15527,6 +16981,18 @@
    "rows": [
     {
      "id": "STO.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "STO.T1",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.7.1",
      "rel": "teaches"
     }
    ],
@@ -15623,6 +17089,22 @@
   },
   "2:present-tense-r": {
    "none": "a point of Danish spelling: the r of the present tense that is not heard after -re (hun kører, at køre)",
+   "review": "lead, 2026-12-28"
+  },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
    "review": "lead, 2026-12-28"
   }
  }

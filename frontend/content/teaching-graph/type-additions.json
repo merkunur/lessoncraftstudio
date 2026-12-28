@@ -2573,6 +2573,10 @@
   "K-175": "K:true-tale-or-ad",
   "G1-184": "1:vowel-letter-two-sounds",
   "G1-183": "1:soft-d",
-  "G2-202": "2:present-tense-r"
+  "G2-202": "2:present-tense-r",
+  "G3-246": "3:infinitive-or-present",
+  "G3-247": "3:nogen-or-nogle",
+  "G3-248": "3:ligge-or-laegge",
+  "G3-249": "3:ending-ende-or-ene"
  }
 }

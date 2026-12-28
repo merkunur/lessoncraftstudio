@@ -6100,5 +6100,529 @@
     "title": "Nutids-r: med eller uden r?",
     "instruction": "Vælg den form, der passer efter nu og at.",
     "printTitle": "Med eller uden r? Udsagnsord i nutid"
+  },
+  "G3-676": {
+    "title": "Vælg en bog, der passer til dig",
+    "instruction": "Læs fire bagsider, og find ud af, hvad det er for bøger.",
+    "printTitle": "Vælg en bog, der passer til dig"
+  },
+  "G3-269": {
+    "title": "Find bogen på biblioteket",
+    "instruction": "Sæt bøgerne i den orden, de står på hylden."
+  },
+  "G3-737": {
+    "title": "Læs med flyd og indlevelse",
+    "instruction": "Læs teksten flere gange, og hør, hvem der taler."
+  },
+  "G3-738": {
+    "title": "Svaret står i teksten eller mellem linjerne",
+    "instruction": "Find svaret på linjen, og læs også mellem linjerne.",
+    "printTitle": "Svaret står i teksten eller mellem linjerne"
+  },
+  "G3-739": {
+    "title": "Hvad føler hovedpersonen?",
+    "instruction": "Se på, hvad personen gør, og find følelsen."
+  },
+  "G3-740": {
+    "title": "Hvad vil historien fortælle os?",
+    "instruction": "Læs historien, og find ud af, hvad den vil vise os.",
+    "printTitle": "Hvad vil historien fortælle os?"
+  },
+  "G3-678": {
+    "title": "Bogsnak: det kunne jeg lide, og det undrer jeg mig over",
+    "instruction": "Læs historien, og skriv stikord til samtalen.",
+    "printTitle": "Bogsnak: det kunne jeg lide, og det undrer jeg mig over"
+  },
+  "G3-741": {
+    "title": "Kapitelbog og læselog",
+    "instruction": "Læs begyndelsen, og skriv den første linje i loggen."
+  },
+  "G3-670": {
+    "title": "Før jeg læser: hvad ved jeg i forvejen?",
+    "instruction": "Gæt, før du læser, og se, om teksten siger det samme.",
+    "printTitle": "Før jeg læser: hvad ved jeg i forvejen?"
+  },
+  "G3-671": {
+    "title": "Mens jeg læser: find nøgleordene",
+    "instruction": "Find de fire vigtigste ord i hvert afsnit.",
+    "printTitle": "Mens jeg læser: find nøgleordene"
+  },
+  "G3-672": {
+    "title": "Hvad handler afsnittet om?",
+    "instruction": "Find det, hvert afsnit mest handler om."
+  },
+  "G3-003": {
+    "title": "Tankekort: saml, sortér og husk",
+    "instruction": "Sæt nøgleordene på den gren, de hører til.",
+    "printTitle": "Tankekort: saml, sortér og husk"
+  },
+  "G3-973": {
+    "title": "Ukendte ord: led efter spor i teksten",
+    "instruction": "Læs sætningerne, og vælg, hvad det røde ord betyder.",
+    "printTitle": "Ukendte ord: led efter spor i teksten"
+  },
+  "G3-501": {
+    "title": "Årsag og virkning i en fagtekst",
+    "instruction": "Find det, der sker, og hvorfor det sker.",
+    "printTitle": "Find årsag og virkning"
+  },
+  "G3-548": {
+    "title": "Fakta eller mening?",
+    "instruction": "Kan det tjekkes, eller er det noget, nogen synes?"
+  },
+  "G3-151": {
+    "title": "En bil, bilen, biler, bilerne: fire former",
+    "instruction": "Vælg og skriv den form af ordet, der passer.",
+    "printTitle": "Navneordets fire former"
+  },
+  "G3-533": {
+    "title": "Bog og bøger, mand og mænd: vokalen skifter",
+    "instruction": "Vælg flertalsformen, og find den vokal, der er ny.",
+    "printTitle": "Når vokalen skifter"
+  },
+  "G3-532": {
+    "title": "Mange får og tre mus: navneord i flertal",
+    "instruction": "Find ud af, hvordan ordet bliver til flere.",
+    "printTitle": "Tre slags flertal"
+  },
+  "G3-452": {
+    "title": "Rød bil, rødt hus, røde biler",
+    "instruction": "Vælg den form af tillægsordet, der passer.",
+    "printTitle": "Bøj tillægsordet"
+  },
+  "G3-657": {
+    "title": "Mere spændende, mest spændende",
+    "instruction": "Skriv og vælg de ord, vi sammenligner med.",
+    "printTitle": "Mere og mest"
+  },
+  "G3-984": {
+    "title": "Farlig og venlig: tillægsord på -ig og -lig",
+    "instruction": "Vælg -ig eller -lig, og skriv det hele ord.",
+    "printTitle": "Tillægsord på ‑ig og ‑lig"
+  },
+  "G3-743": {
+    "title": "Jagt på ordklasser i en tekst",
+    "instruction": "Læs teksten, og find ud af, hvad ordene er for nogle."
+  },
+  "G3-152": {
+    "title": "Tre slags datid: -ede, -te og en ny form",
+    "instruction": "Se på datidsformen, og find ud af, hvilken slags det er.",
+    "printTitle": "Tre slags datid"
+  },
+  "G3-656": {
+    "title": "Førnutid: skal der stå har eller er?",
+    "instruction": "Vælg det ord, der passer foran udsagnsordet.",
+    "printTitle": "Førnutid: skal der stå har eller er?"
+  },
+  "G3-742": {
+    "title": "Skal og vil: det, der ikke er sket endnu",
+    "instruction": "Find ud af, hvornår det sker, og hvilke ord der viser det.",
+    "printTitle": "Skal og vil: det, der ikke er sket endnu"
+  },
+  "G3-060": {
+    "title": "Flyt historien til i går",
+    "instruction": "Find ordene i datid, og flyt to sætninger."
+  },
+  "G3-744": {
+    "title": "En indledning, der fanger",
+    "instruction": "Find ud af, hvordan historierne begynder."
+  },
+  "G3-745": {
+    "title": "Hvor er vi? Beskriv med sanserne",
+    "instruction": "Læs om stedet, og find ud af, hvilken sans vi bruger.",
+    "printTitle": "Hvor er vi? Beskriv med sanserne"
+  },
+  "G3-748": {
+    "title": "Fra plan til historie",
+    "instruction": "Læs planen, og skriv begyndelsen på historien."
+  },
+  "G3-746": {
+    "title": "Forbindere, der driver historien frem",
+    "instruction": "Vælg det ord for tiden, der passer.",
+    "printTitle": "Forbindere, der driver historien frem"
+  },
+  "G3-004": {
+    "title": "Del teksten i afsnit",
+    "instruction": "Se, hvad hvert afsnit handler om."
+  },
+  "G3-837": {
+    "title": "En slutning, der binder historien sammen",
+    "instruction": "Vælg den slutning, der svarer på historiens spørgsmål.",
+    "printTitle": "En slutning, der binder det sammen"
+  },
+  "G3-749": {
+    "title": "Gør teksten bedre: skriv til, slet, og byt ud",
+    "instruction": "Byt ord ud, så man kan se det for sig.",
+    "printTitle": "Gør teksten bedre: skriv til, slet, og byt ud"
+  },
+  "G3-750": {
+    "title": "To stjerner og et ønske: respons",
+    "instruction": "Læs teksten, og find ros og ønsker.",
+    "printTitle": "To stjerner og et ønske: respons"
+  },
+  "G3-759": {
+    "title": "Og eller at?",
+    "instruction": "Vælg det lille ord, der passer."
+  },
+  "G3-771": {
+    "title": "Samme lyd, to ord: hvilket er det?",
+    "instruction": "Find ud af, hvilket ord der passer i sætningen.",
+    "printTitle": "Samme lyd, to ord: hvilket er det?"
+  },
+  "G3-153": {
+    "title": "E eller æ? Spørg ordets familie",
+    "instruction": "Find et ord i familien, og vælg e eller æ.",
+    "printTitle": "E eller æ? Spørg ordets familie"
+  },
+  "G3-154": {
+    "title": "Gammel og gamle: når den dobbelte forsvinder",
+    "instruction": "Vælg den rigtige stavemåde, og skriv ordet.",
+    "printTitle": "Når den dobbelte konsonant forsvinder"
+  },
+  "G3-770": {
+    "title": "Ord, mange staver forkert",
+    "instruction": "Læs, dæk til, skriv, og tjek."
+  },
+  "G3-772": {
+    "title": "Slå op i ordbogen",
+    "instruction": "Sæt ordene i alfabetisk orden, og slå ét af dem op."
+  },
+  "G3-103": {
+    "title": "Sætningsdiktat: lyt, skriv, og ret",
+    "instruction": "Lyt til fire sætninger, og skriv dem.",
+    "printTitle": "Sætningsdiktat: lyt, skriv, og ret"
+  },
+  "G3-668": {
+    "title": "Fejldetektiven: jeg retter min tekst",
+    "instruction": "Find fejlen i hver sætning, og sig, hvad der er galt.",
+    "printTitle": "Fejldetektiven: jeg retter min tekst"
+  },
+  "G3-751": {
+    "title": "Folkeeventyrets kendetegn",
+    "instruction": "Læs eventyret, og find kendetegnene."
+  },
+  "G3-979": {
+    "title": "Eventyr, fabel eller sagn?",
+    "instruction": "Læs forklaringerne, og find ud af, hvad teksterne er."
+  },
+  "G3-752": {
+    "title": "Eventyr fra forskellige lande",
+    "instruction": "Læs eventyret, og find svarene."
+  },
+  "G3-754": {
+    "title": "Nordiske guder: Thor, Odin og Loke",
+    "instruction": "Læs myten, og svar på spørgsmålene.",
+    "printTitle": "Nordiske guder"
+  },
+  "G3-757": {
+    "title": "Forfattere: H.C. Andersen og Ole Lund Kirkegaard",
+    "instruction": "Læs om forfatteren, og svar på spørgsmålene.",
+    "printTitle": "Forfattere: H.C. Andersen og Ole Lund Kirkegaard"
+  },
+  "G3-753": {
+    "title": "Skriv dit eget eventyr",
+    "instruction": "Vælg, hvem og hvad der er med, og skriv begyndelsen."
+  },
+  "G3-001": {
+    "title": "Sin, hans eller hendes?",
+    "instruction": "Hvis er det? Vælg det ord, der passer."
+  },
+  "G3-002": {
+    "title": "De eller dem?",
+    "instruction": "Prøv med vi og os, og vælg det rigtige ord."
+  },
+  "G3-155": {
+    "title": "Da eller når?",
+    "instruction": "Skete det én gang, eller sker det hver gang?"
+  },
+  "G3-760": {
+    "title": "Læs og forstå en fagtekst",
+    "instruction": "Find ud af, hvor på siden svaret står."
+  },
+  "G3-761": {
+    "title": "Indholdsfortegnelse og stikordsregister",
+    "instruction": "Find den side, du skal slå op på."
+  },
+  "G3-762": {
+    "title": "Søg på nettet med gode søgeord",
+    "instruction": "Læs rådene, og vælg de bedste søgeord."
+  },
+  "G3-763": {
+    "title": "Hvem har skrevet teksten, og hvorfor?",
+    "instruction": "Find ud af, hvorfor teksten er skrevet.",
+    "printTitle": "Hvem har skrevet teksten, og hvorfor?"
+  },
+  "G3-764": {
+    "title": "Stikord: notér det vigtigste",
+    "instruction": "Vælg de bedste stikord til hvert afsnit."
+  },
+  "G3-765": {
+    "title": "Tabeller og diagrammer i fagtekster",
+    "instruction": "Læs tabellen, og svar på spørgsmålene."
+  },
+  "G3-683": {
+    "title": "Interview: gode spørgsmål",
+    "instruction": "Find ud af, om spørgsmålet er åbent eller lukket."
+  },
+  "G3-766": {
+    "title": "Skriv en fagtekst med dine egne ord",
+    "instruction": "Find overskrifterne, og skriv slutningen.",
+    "printTitle": "Skriv en fagtekst med dine egne ord"
+  },
+  "G3-767": {
+    "title": "Sæt tegn: punktum, spørgsmålstegn og udråbstegn",
+    "instruction": "Vælg det tegn, der mangler i sætningen.",
+    "printTitle": "Hvilket tegn mangler?"
+  },
+  "G3-769": {
+    "title": "Stort eller lille begyndelsesbogstav?",
+    "instruction": "Vælg stort eller lille bogstav."
+  },
+  "G3-768": {
+    "title": "Komma, når vi remser op",
+    "instruction": "Find ud af, hvor der mangler komma."
+  },
+  "G3-660": {
+    "title": "Bolle: find udsagnsleddet",
+    "instruction": "Sæt bolle om det, nogen gør."
+  },
+  "G3-661": {
+    "title": "Kryds: find grundleddet",
+    "instruction": "Spørg med hvem eller hvad, og find grundleddet."
+  },
+  "G3-156": {
+    "title": "Komma foran men, for og så",
+    "instruction": "Vælg bindeordet, og find kommaet."
+  },
+  "G3-747": {
+    "title": "Replikker: når personerne taler",
+    "instruction": "Find den sætning, hvor anførselstegnene står rigtigt.",
+    "printTitle": "Replikker: når personerne taler"
+  },
+  "G3-971": {
+    "title": "Fordi, men, derfor: bind sætningerne sammen",
+    "instruction": "Vælg det bindeord, der passer til meningen.",
+    "printTitle": "Fordi, men, derfor: bind sætningerne sammen"
+  },
+  "G3-755": {
+    "title": "Digte: rim, rytme og sproglige billeder",
+    "instruction": "Læs digtet, og find rim og sammenligninger."
+  },
+  "G3-756": {
+    "title": "Skriv et digt",
+    "instruction": "Skriv et digt med dine sanser."
+  },
+  "G3-158": {
+    "title": "En sangtekst er også et digt",
+    "instruction": "Læs verset, find rimene, og kend de gamle ord."
+  },
+  "G3-157": {
+    "title": "Får får får? Bogstavrim, vittigheder og gåder",
+    "instruction": "Find bogstavrim, og gæt gåderne.",
+    "printTitle": "Får får får? Bogstavrim, vittigheder og gåder"
+  },
+  "G3-684": {
+    "title": "Historie, digt eller skuespil?",
+    "instruction": "Læs tre tekster, og find ud af, hvad de er."
+  },
+  "G3-773": {
+    "title": "Mening og begrundelse",
+    "instruction": "Find den begrundelse, der passer til meningen."
+  },
+  "G3-005": {
+    "title": "Samtale i gruppe: spørg, kommentér, og byg videre",
+    "instruction": "Find ud af, hvad hver af dem gør i samtalen.",
+    "printTitle": "Samtale i gruppe: spørg, kommentér, og byg videre"
+  },
+  "G3-774": {
+    "title": "Lyt aktivt, og genfortæl",
+    "instruction": "Vælg det svar, der viser, at man har lyttet."
+  },
+  "G3-976": {
+    "title": "Lyt, og hør det vigtigste",
+    "instruction": "Lyt til teksten, og find det, der er vigtigst."
+  },
+  "G3-775": {
+    "title": "Vejbeskrivelse: giv, og følg den",
+    "instruction": "Følg vejen på kortet, og se, hvor du ender.",
+    "printTitle": "Vejbeskrivelse: giv, og følg den"
+  },
+  "G3-776": {
+    "title": "Forbered en fremlæggelse med stikord og billede",
+    "instruction": "Find de tre dele, og skriv den første og sidste sætning.",
+    "printTitle": "Forbered en fremlæggelse med stikord og billede"
+  },
+  "G3-777": {
+    "title": "Hold fremlæggelsen: stemme, øjne og krop",
+    "instruction": "Find de gode råd, og vælg et, du vil øve.",
+    "printTitle": "Hold fremlæggelsen: stemme, øjne og krop"
+  },
+  "G3-778": {
+    "title": "Samme sætning på forskellige måder",
+    "instruction": "Hør, hvordan sætningen lyder, når stemmen skifter."
+  },
+  "G3-441": {
+    "title": "Et ord af to ord: med e, s eller ingenting",
+    "instruction": "Sæt to ord sammen, og se, hvad der kommer imellem.",
+    "printTitle": "Et ord af to ord: med e, s eller ingenting"
+  },
+  "G3-442": {
+    "title": "Overbegreb og underbegreb",
+    "instruction": "Find det ord, der ikke hører til, og giv gruppen et navn."
+  },
+  "G3-970": {
+    "title": "Talemåder: hvad betyder de egentlig?",
+    "instruction": "Læs sætningen, og find ud af, hvad talemåden betyder.",
+    "printTitle": "Talemåder: hvad betyder de egentlig?"
+  },
+  "G3-268": {
+    "title": "Makkerlæsning: kor, ekko og på skift",
+    "instruction": "Læs på skift og i kor med en makker.",
+    "printTitle": "Makkerlæsning: kor, ekko og på skift"
+  },
+  "G3-064": {
+    "title": "Ord, jeg kender med det samme",
+    "instruction": "Læs ordene hurtigt, og find dem igen i rækken.",
+    "printTitle": "Ord, jeg kender med det samme"
+  },
+  "G3-267": {
+    "title": "Min egen læsehastighed",
+    "instruction": "Læs i et minut tre dage, og svar på et spørgsmål."
+  },
+  "G3-053": {
+    "title": "Hvem er hvem? Følg personen gennem teksten",
+    "instruction": "Find ud af, hvem de små ord handler om.",
+    "printTitle": "Hvem er hvem? Følg personen i teksten"
+  },
+  "G3-758": {
+    "title": "Tegneserier og billedbøger: ord og billede sammen",
+    "instruction": "Læs tegneserien, og se på boblerne.",
+    "printTitle": "Tegneserier og billedbøger: ord og billede sammen"
+  },
+  "G3-266": {
+    "title": "Lav en tegneserie af en fabel",
+    "instruction": "Læs fablen, sæt ruderne i orden, og tegn."
+  },
+  "G3-783": {
+    "title": "Lav en plakat med ord og billede",
+    "instruction": "Vælg det, der skal stå på plakaten, og lav den."
+  },
+  "G3-688": {
+    "title": "Frosne billeder: vis scenen med kroppen",
+    "instruction": "Læs scenen, og planlæg tre frosne billeder.",
+    "printTitle": "Frosne billeder: vis scenen med kroppen"
+  },
+  "G3-689": {
+    "title": "Vi læser og spiller et lille skuespil",
+    "instruction": "Læs stykket sammen, og find rollerne."
+  },
+  "G3-687": {
+    "title": "Læs dit yndlingsstykke højt",
+    "instruction": "Øv et kort stykke med pauser, og vælg dit eget."
+  },
+  "G3-779": {
+    "title": "Skriv et brev til en, du ikke kender",
+    "instruction": "Læs brevet, og find ud af, hvad delene hedder.",
+    "printTitle": "Skriv et brev til en, du ikke kender"
+  },
+  "G3-704": {
+    "title": "Til skolelederen eller til en ven?",
+    "instruction": "Find ud af, hvem der skal læse beskeden."
+  },
+  "G3-780": {
+    "title": "Anmeld en bog",
+    "instruction": "Læs om bogen, og find ud af, hvad der er en mening."
+  },
+  "G3-703": {
+    "title": "En nyhed fra skolen: hvad, hvem, hvornår?",
+    "instruction": "Vælg den bedste rubrik, og find svarene.",
+    "printTitle": "En nyhed fra skolen: hvad, hvem, hvornår?"
+  },
+  "G3-694": {
+    "title": "Jeg mener, at …: skriv, og begrund",
+    "instruction": "Find det eksempel, der hører til begrundelsen.",
+    "printTitle": "Jeg mener, at …: skriv, og begrund"
+  },
+  "G3-705": {
+    "title": "Glemmekassen: beskriv en ting nøjagtigt",
+    "instruction": "Læs beskrivelsen, og find den ting, der passer.",
+    "printTitle": "Glemmekassen: beskriv en ting nøjagtigt"
+  },
+  "G3-047": {
+    "title": "Passer det? Tjek en påstand",
+    "instruction": "Vælg de bedste kilder, og se, om påstanden passer."
+  },
+  "G3-020": {
+    "title": "Hvis billede, hvis tekst? Spørg først",
+    "instruction": "Find ud af, hvornår du skal spørge om lov.",
+    "printTitle": "Hvis billede, hvis tekst? Spørg først"
+  },
+  "G3-781": {
+    "title": "Skriv og ret på computer",
+    "instruction": "Find ud af, hvad værktøjerne gør."
+  },
+  "G3-784": {
+    "title": "Tænk på modtageren, når du skriver på nettet",
+    "instruction": "Find ud af, hvad alle på nettet må se.",
+    "printTitle": "Tænk på modtageren, når du skriver på nettet"
+  },
+  "G3-816": {
+    "title": "Beskeder uden ansigt: hvordan bliver de læst?",
+    "instruction": "Vælg den besked, som ingen kan misforstå.",
+    "printTitle": "Beskeder uden ansigt: hvordan bliver de læst?"
+  },
+  "G3-782": {
+    "title": "En håndskrift, andre kan læse",
+    "instruction": "Skriv af, se på din skrift, og gør den pænere."
+  },
+  "G3-162": {
+    "title": "Dansk, norsk og svensk: forstår vi hinanden?",
+    "instruction": "Find ud af, hvad ordene betyder på dansk.",
+    "printTitle": "Dansk, norsk og svensk: forstår vi hinanden?"
+  },
+  "G3-159": {
+    "title": "Ordtvillinger på dansk og svensk",
+    "instruction": "Find det svenske ord, og se, hvad der er skiftet ud."
+  },
+  "G3-161": {
+    "title": "Læs en tekst på norsk",
+    "instruction": "Læs en kort norsk tekst, og vælg de rigtige svar."
+  },
+  "G3-262": {
+    "title": "Dialekter i Danmark og hos os",
+    "instruction": "Find ud af, hvad dialektordet betyder.",
+    "printTitle": "Dialekter i Danmark og hos os"
+  },
+  "G3-986": {
+    "title": "Ét ord på mange sprog",
+    "instruction": "Sammenlign det samme ord på flere sprog."
+  },
+  "G3-113": {
+    "title": "Gamle ord og nye ord",
+    "instruction": "Find ud af, hvad de gamle ord betyder."
+  },
+  "G3-707": {
+    "title": "Tale og skrift: hvad er forskellen?",
+    "instruction": "Find ud af, om det ligner tale eller skrift.",
+    "printTitle": "Tale og skrift: hvad er forskellen?"
+  },
+  "G3-246": {
+    "title": "Køre eller kører? R eller ikke r",
+    "instruction": "Brug prøven, og vælg ordet med eller uden r.",
+    "printTitle": "Køre eller kører? R eller ikke r"
+  },
+  "G3-247": {
+    "title": "Nogen eller nogle?",
+    "instruction": "Se efter »ikke«, og vælg det rigtige ord."
+  },
+  "G3-248": {
+    "title": "Ligge eller lægge, sidde eller sætte?",
+    "instruction": "Ligger den der, eller er der nogen, der flytter den?",
+    "printTitle": "Ligge eller lægge, sidde eller sætte?"
+  },
+  "G3-249": {
+    "title": "Ender ordet på -ende eller -ene?",
+    "instruction": "Er det noget, man gør, eller er det flere ting?",
+    "printTitle": "Ender ordet på ‑ende eller ‑ene?"
   }
 }

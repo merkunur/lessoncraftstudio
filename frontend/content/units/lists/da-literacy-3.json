@@ -238,8 +238,10 @@
     },
     {
      "point": "3:infinitive-or-present",
-     "needs": "da-literacy-4",
-     "title": "At køre eller hun kører? Navnemåde eller nutid",
+     "types": [
+      "G3-246"
+     ],
+     "title": "Køre eller kører? R eller ikke r",
      "line": "DAN.4.K2 DAN.4.K4"
     },
     {
@@ -247,7 +249,7 @@
      "types": [
       "G3-152"
      ],
-     "title": "Hoppede, læste, sprang: tre slags datid",
+     "title": "Tre slags datid: -ede, -te og en ny form",
      "line": "DAN.4.K2 DAN.4.K4"
     },
     {
@@ -264,7 +266,7 @@
      "types": [
       "G3-656"
      ],
-     "title": "Har læst eller er løbet? Førnutid",
+     "title": "Førnutid: skal der stå har eller er?",
      "line": "DAN.4.K4"
     },
     {
@@ -385,7 +387,7 @@
      "types": [
       "G3-771"
      ],
-     "title": "Hjul eller jul? Ord, der lyder ens",
+     "title": "Samme lyd, to ord: hvilket er det?",
      "line": "DAN.4.K2 DAN.4.K1"
     },
     {
@@ -393,7 +395,7 @@
      "types": [
       "G3-153"
      ],
-     "title": "Hest og gæst: e eller æ?",
+     "title": "E eller æ? Spørg ordets familie",
      "line": "DAN.4.K2"
     },
     {
@@ -485,7 +487,7 @@
      "types": [
       "G3-757"
      ],
-     "title": "Forfatterskab: H.C. Andersen og Ole Lund Kirkegaard",
+     "title": "Forfattere: H.C. Andersen og Ole Lund Kirkegaard",
      "line": "DAN.4.K3 DAN.4.K1"
     },
     {
@@ -536,20 +538,26 @@
     },
     {
      "point": "3:nogen-or-nogle",
-     "needs": "da-literacy-5",
+     "types": [
+      "G3-247"
+     ],
      "title": "Nogen eller nogle?",
      "line": "DAN.4.K2 DAN.4.K4"
     },
     {
      "point": "3:ligge-or-laegge",
-     "needs": "da-literacy-6",
+     "types": [
+      "G3-248"
+     ],
      "title": "Ligge eller lægge, sidde eller sætte?",
      "line": "DAN.4.K2 DAN.4.K1"
     },
     {
      "point": "3:ending-ende-or-ene",
-     "needs": "da-literacy-7",
-     "title": "Løbende og løbene: -ende eller -ene?",
+     "types": [
+      "G3-249"
+     ],
+     "title": "Ender ordet på -ende eller -ene?",
      "line": "DAN.4.K2 DAN.4.K4"
     },
     {
@@ -653,7 +661,7 @@
      "types": [
       "G3-767"
      ],
-     "title": "Punktum, spørgsmålstegn og udråbstegn i egne tekster",
+     "title": "Sæt tegn: punktum, spørgsmålstegn og udråbstegn",
      "line": "DAN.4.K2"
     },
     {
@@ -899,7 +907,7 @@
      "types": [
       "G3-441"
      ],
-     "title": "Hestesko og årstid: sammensatte ord med e og s",
+     "title": "Et ord af to ord: med e, s eller ingenting",
      "line": "DAN.4.K1 DAN.4.O1 DAN.4.K2"
     },
     {

@@ -20663,6 +20663,62 @@
    ],
    "why": "The pupil hears, reads and spells the soft d after a vowel (mad, gade) and tells it from the hard d.",
    "review": "lead, da-lit-1, 2026-12-28"
+  },
+  "3:infinitive-or-present": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »At køre eller hun kører? Navnemåde eller nutid« (3. klasse) the pupil spells, sets marks and corrects (guiding area Korrektur). In »At køre eller hun kører? Navnemåde eller nutid« (3. klasse) the pupil notices forms and kinds of words and plays with language (guiding area Sproglig bevidsthed).",
+   "review": "da-lit-3-points"
+  },
+  "3:nogen-or-nogle": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Nogen eller nogle?« (3. klasse) the pupil spells, sets marks and corrects (guiding area Korrektur). In »Nogen eller nogle?« (3. klasse) the pupil notices forms and kinds of words and plays with language (guiding area Sproglig bevidsthed).",
+   "review": "da-lit-3-points"
+  },
+  "3:ligge-or-laegge": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.4.K1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Ligge eller lægge, sidde eller sætte?« (3. klasse) the pupil spells, sets marks and corrects (guiding area Korrektur). In »Ligge eller lægge, sidde eller sætte?« (3. klasse) the pupil works out and widens the meaning of words (guiding area Sprogforståelse).",
+   "review": "da-lit-3-points"
+  },
+  "3:ending-ende-or-ene": {
+   "rows": [
+    {
+     "id": "DAN.4.K2",
+     "rel": "teaches"
+    },
+    {
+     "id": "DAN.4.K4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In »Løbende og løbene: -ende eller -ene?« (3. klasse) the pupil spells, sets marks and corrects (guiding area Korrektur). In »Løbende og løbene: -ende eller -ene?« (3. klasse) the pupil notices forms and kinds of words and plays with language (guiding area Sproglig bevidsthed).",
+   "review": "da-lit-3-points"
   }
  }
 }

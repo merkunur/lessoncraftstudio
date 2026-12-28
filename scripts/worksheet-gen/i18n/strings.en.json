@@ -14361,5 +14361,21 @@
   "G2-202": {
     "title": "With or without r? Danish verbs in the present tense",
     "instruction": "Choose the right form of the verb."
+  },
+  "G3-246": {
+    "title": "Køre or kører? Danish verbs with or without r",
+    "instruction": "Use the test and choose the word with or without r."
+  },
+  "G3-247": {
+    "title": "Nogen or nogle? Two Danish words that sound alike",
+    "instruction": "Use the test and choose the right word."
+  },
+  "G3-248": {
+    "title": "Ligge or lægge, sidde or sætte? Danish verbs",
+    "instruction": "Choose the right verb."
+  },
+  "G3-249": {
+    "title": "-ende or -ene? Danish word endings",
+    "instruction": "Write the word with the right ending."
   }
 }

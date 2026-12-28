@@ -13157,6 +13157,34 @@
    "strand": "Language",
    "code": "READINESS:present-tense-r",
    "skill": "Write the r of the Danish present tense, also after -re, and leave it out after at, kan, skal and vil (hun kører, hun kan køre)"
+  },
+  {
+   "tp": "3:infinitive-or-present",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:infinitive-or-present",
+   "skill": "Write Danish verbs in -re with or without r: the infinitive after at, kan, skal and vil, the present after a subject (hun kører, hun kan køre)"
+  },
+  {
+   "tp": "3:nogen-or-nogle",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:nogen-or-nogle",
+   "skill": "Choose between Danish nogen and nogle: nogle means more than one, nogen stands with ikke and aldrig and in questions"
+  },
+  {
+   "tp": "3:ligge-or-laegge",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:ligge-or-laegge",
+   "skill": "Choose between Danish ligge and lægge, sidde and sætte, in the present and in the past (lå, lagde, sad, satte)"
+  },
+  {
+   "tp": "3:ending-ende-or-ene",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:ending-ende-or-ene",
+   "skill": "Write Danish words in -ende (what somebody does) and in -ene (several known things) with the right ending"
   }
  ]
 }

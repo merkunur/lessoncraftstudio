@@ -274,7 +274,7 @@ function teacher(titleText, aim, hint = '') {
   for (const [L, k, r] of PG.keys) { const q = L.replace(/[a-z]+\d*$/, ''), l = (byPart[q] = byPart[q] || []), z = l[l.length - 1]; if (r && z && z.r === r) z.k.push(k); else l.push({ r, k: [k] }); }
   const EX = /^for eksempel:? /, joinK = (k) => k.join(k.length > 1 && k.some((s) => /[.!?…]$/.test(s)) ? ' · ' : ', ');
   for (const l of Object.values(byPart)) { const all = l.flatMap((x) => x.k); if (all.filter((s) => EX.test(s)).length > 1) { let seen = false; for (const x of l) x.k = x.k.map((s) => { if (!EX.test(s)) return s; const r = s.replace(EX, ''); if (seen) return r; seen = true; return 'for eksempel: ' + r; }); } }
-  const keyText = Object.entries(byPart).map(([q, l]) => `Opgave ${q}: ${l.map((x) => `${x.r && l.length > 1 ? x.r + (PG.sign ? ': ' : ') ') : ''}${joinK(x.k)}`).join(' · ')}`).join('\n');
+  const keyText = Object.entries(byPart).map(([q, l]) => `Opgave ${q}: ${l.filter((x, i) => !i || !/^(Eleven|for eksempel)/.test(x.k) || String(x.k) !== String(l[i - 1].k)).map((x) => `${x.r && l.length > 1 ? x.r + (PG.sign ? ': ' : ') ') : ''}${joinK(x.k)}`).join(' · ')}`).join('\n');
   const parts = [{ label: 'Hvad lærer eleven?', text: aim }];
   if (PG.sign && PG.signs > 1) parts.push({ label: 'Find rækken', text: `Hver række har et tegn: ${SIGN.slice(PG.sf, PG.signs).join(', ')}. Sig for eksempel: »Se på rækken med ${PG.sf ? 'stjernen' : 'cirklen'}.«`, small: true });
   if (PG.names.length) parts.push({ label: 'Billederne', text: 'Sæt først ord på billederne sammen.\n' + PG.names.map(([q, l]) => `Opgave ${q}: ${[...new Set(l)].join(', ')}`).join('\n'), pre: true, small: true });
@@ -325,7 +325,7 @@ function buildPage(mode, M, { difficulty }, ctx, extra) {
   const inner = M.fn({ level: difficulty, v, ...(extra || {}) }, ctx.rng);
   const keys = PG.keys.map((k) => k.slice()), read = PG.read.map((r) => r.text), words = [...new Set(PG.printed)];
   const hint = Array.isArray(M.hint) ? M.hint[difficulty - 1] : M.hint;
-  const extraPages = teacher(M.short, typeof M.aim === 'function' ? M.aim(difficulty) : M.aim, hint);
+  const extraPages = teacher(M.short.replace(/^\p{Lu}(?=[\p{Ll}, ])/u, (c) => c.toLowerCase()), typeof M.aim === 'function' ? M.aim(difficulty) : M.aim, hint);
   return { bodyHtml: root(mode, inner, { known: M.known, ...(M.root || {}) }), extraPages, meta: { mode: 'da-' + mode, level: difficulty, variant: v, keys, read, words } };
 }
 const levelSetWords = (m) => m.keys.map((k) => k[1]).concat(m.read, m.words);

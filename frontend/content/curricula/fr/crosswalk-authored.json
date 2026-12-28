@@ -19288,6 +19288,22 @@
   "2:present-tense-r": {
    "none": "a point of Danish spelling: the r of the present tense that is not heard after -re (hun kører, at køre)",
    "review": "lead, 2026-12-28"
+  },
+  "3:infinitive-or-present": {
+   "none": "Danish spelling only: the r of the present tense is silent in Danish, so køre and kører sound alike; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:nogen-or-nogle": {
+   "none": "Danish spelling only: two written words with one pronunciation; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ligge-or-laegge": {
+   "none": "A pair of Danish verbs that Danish speakers mix; this curriculum names no such pair.",
+   "review": "lead, 2026-12-28"
+  },
+  "3:ending-ende-or-ene": {
+   "none": "Danish spelling only: two endings with one pronunciation; no counterpart in this language.",
+   "review": "lead, 2026-12-28"
   }
  }
 }

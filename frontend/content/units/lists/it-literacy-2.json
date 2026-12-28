@@ -1,0 +1,1316 @@
+{
+ "$comment": "Classe seconda, italiano: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012, italiano. See docs/daily-teaching-system/year/YEAR-ADAPT.it.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"gn\"): the builder turns it into \"prefer\" slugs. \"books\" names the libretti of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "it2-ita-ripartiamo",
+   "slug": "ripasso-sillabe-classe-seconda",
+   "title": "Ripartiamo: sillabe e parole lunghe",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ripasso classe seconda italiano: sillabe e parole",
+   "metaDescription": "Ripasso di italiano in classe seconda: {L} lezioni in {W} settimane per dividere in sillabe, andare a capo, leggere parole lunghe e raccontare l’estate.",
+   "weeks": 2,
+   "books": "tappa 17: L’ippopotamo · L’elicottero · Il fotografo · Le meraviglie · L’ascensore · Un’avventura",
+   "points": [
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "title": "Racconto un giorno d’estate",
+     "line": "ITA.3.5 ITA.3.6"
+    },
+    {
+     "point": "2:syllable-rules",
+     "types": [
+      "G2-003"
+     ],
+     "title": "Le regole per dividere in sillabe",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "sillabe-in-disordine-parole-di-due",
+     "types": [
+      "G1-327",
+      "G1-328"
+     ],
+     "title": "Sillabe in disordine, parole di due o tre",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "3:hyphenate-at-line-end",
+     "types": [
+      "G3-445"
+     ],
+     "title": "La parola non ci sta: vado a capo",
+     "line": "ITA.3.16 ITA.3.23"
+    },
+    {
+     "point": "2:word-monsters",
+     "types": [
+      "G2-004"
+     ],
+     "title": "Parole mostro: le leggo a pezzi",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-17",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-17"
+     },
+     "title": "I miei libretti: tappa 17",
+     "line": "ITA.3.7 ITA.3.11"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-leggere-meglio",
+   "slug": "leggere-ad-alta-voce-classe-seconda",
+   "title": "Leggo meglio, leggo con la voce giusta",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Leggere ad alta voce in classe seconda: schede UDA",
+   "metaDescription": "Lettura ad alta voce in classe seconda: {L} lezioni in {W} settimane per leggere a gruppi di parole, in coppia, tre volte, con le pause e la voce giusta.",
+   "weeks": 2,
+   "books": "livello F: La gazza · Il teatrino · Lo scoiattolo distratto · Le stelle cadenti · Il fruttivendolo · Il vestito da re",
+   "points": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-653"
+     ],
+     "title": "Leggo a gruppi di parole, anche a capo",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "1:read-with-punctuation",
+     "types": [
+      "G1-055"
+     ],
+     "title": "La voce segue i segni: . , ? !",
+     "line": "ITA.3.7 ITA.3.16"
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "title": "Leggo in coppia: uno legge, uno ascolta",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ],
+     "title": "Tre letture dello stesso testo",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "2:read-aloud-with-marks",
+     "types": [
+      "G2-930"
+     ],
+     "title": "Preparo una lettura espressiva",
+     "line": "ITA.3.7"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-c-g",
+   "slug": "c-g-gn-gli-sc-classe-seconda",
+   "title": "C, G, GN, GLI, SC: ripasso di ortografia",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ortografia classe seconda: schede CHI GHE GN GLI SC",
+   "metaDescription": "Ortografia in classe seconda: {L} lezioni in {W} settimane per ripassare ci e chi, gi e ghi, gn e gli, sc e sch, i plurali in -chi e -ghi e un dettato di frasi.",
+   "weeks": 2,
+   "books": "livello F: La nebbia · Il cucciolo · I calzini della squadra · La nonna in video",
+   "points": [
+    {
+     "point": "2:spelling-rules",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "units": {
+      "G2-315": "c-ch",
+      "G2-326": "c-ch"
+     },
+     "title": "C o CH? Scrivi e metti in ordine",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "g-o-gh-il-detective-dell",
+     "types": [
+      "G2-325",
+      "G2-326"
+     ],
+     "units": {
+      "G2-325": "g-gh",
+      "G2-326": "g-gh"
+     },
+     "title": "G o GH? Il detective dell’ortografia",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "gn-o-gli-scegli-le-lettere",
+     "types": [
+      "G2-324",
+      "G2-325"
+     ],
+     "units": {
+      "G2-324": "gn-gli",
+      "G2-325": "gn-gli"
+     },
+     "title": "GN o GLI? Scegli le lettere giuste",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "sc-o-sch-scivolo-e-maschera",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "units": {
+      "G2-315": "sc-sch",
+      "G2-326": "sc-sch"
+     },
+     "title": "SC o SCH? Scivolo e maschera",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "gli-li-gn-ni"
+     },
+     "title": "Due suoni quasi uguali: GLI e LI, GN e NI",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "il-plurale-con-l-h-lago",
+     "types": [
+      "G2-328"
+     ],
+     "units": {
+      "G2-328": "chi-ghi"
+     },
+     "title": "Il plurale con l’H: lago, laghi",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:sentence-dictation",
+     "types": [
+      "G2-180"
+     ],
+     "title": "Dettato di frasi: ascolto, scrivo, controllo",
+     "line": "ITA.3.14 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-mp-qu-doppie",
+   "slug": "doppie-mp-mb-cqu-classe-seconda",
+   "title": "Doppie, MP e MB, QU e CQU",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Doppie, MP MB, CQU: ortografia classe seconda",
+   "metaDescription": "Doppie, mp, mb e cqu in classe seconda: {L} lezioni in {W} settimane con regole, giochi, parole da allenare durante la settimana e un dettato preparato.",
+   "weeks": 2,
+   "books": "livello F: Il castoro lavora · Due merende uguali · Il serpente di sassi · Il trasloco",
+   "points": [
+    {
+     "point": "2:spelling-rules",
+     "id": "le-doppie-scrivi-la-parola-intera",
+     "types": [
+      "G2-315",
+      "G2-327"
+     ],
+     "units": {
+      "G2-315": "doppie",
+      "G2-327": "doppie"
+     },
+     "title": "Le doppie: scrivi la parola intera",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "m-prima-di-p-e-b",
+     "types": [
+      "G2-315",
+      "G2-326"
+     ],
+     "units": {
+      "G2-315": "mp-mb",
+      "G2-326": "mp-mb"
+     },
+     "title": "M prima di P e B: lampo, bimbo",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "qu-cu-o-cqu-quercia-cuoco",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "qu-cu-cqu"
+     },
+     "title": "QU, CU o CQU? Quercia, cuoco, acqua",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:practise-learning-words",
+     "types": [
+      "G2-920"
+     ],
+     "title": "Le parole della settimana: cinque modi",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:dictation",
+     "types": [
+      "G2-053"
+     ],
+     "units": {
+      "G2-053": "doppie-mp-cqu"
+     },
+     "title": "Dettato preparato: prima studio, poi scrivo",
+     "line": "ITA.3.14 ITA.3.23"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-h-apostrofo",
+   "slug": "h-apostrofo-accento-classe-seconda",
+   "title": "H, apostrofo e accento",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ha o a, l’apostrofo, c’è: ortografia classe seconda",
+   "metaDescription": "Hai o ai, hanno o anno, un’amica o un amico, c’è o ci sono: {L} lezioni di ortografia in una settimana per la classe seconda, con frasi chiare.",
+   "weeks": 1,
+   "books": "livello F: La foca curiosa · Il cielo di carta · Il pastore e la neve",
+   "points": [
+    {
+     "point": "3:homophones",
+     "id": "hai-o-ai-hanno-o-anno",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "hai-ai-hanno-anno"
+     },
+     "title": "Hai o ai? Hanno o anno?",
+     "line": "ITA.3.16 ITA.3.23"
+    },
+    {
+     "point": "3:homophones",
+     "id": "c-e-ci-sono-c-era",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "c-e-c-era"
+     },
+     "title": "C’è, ci sono, c’era, c’erano",
+     "line": "ITA.3.16 ITA.3.22"
+    },
+    {
+     "point": "3:homophones",
+     "id": "una-parola-piccola-con-o-senza",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "monosillabi"
+     },
+     "title": "Una parola piccola, con o senza accento",
+     "line": "ITA.3.16 ITA.3.23"
+    },
+    {
+     "point": "2:elision-apostrophe",
+     "needs": "it-literacy-2",
+     "title": "Un amico, un’amica: quando metto l’apostrofo",
+     "line": "ITA.3.16 ITA.3.23"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-parlare",
+   "slug": "ascoltare-parlare-classe-seconda",
+   "title": "Ascoltare, chiedere, discutere",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ascolto e parlato in classe seconda: UDA e schede",
+   "metaDescription": "Ascolto e parlato in classe seconda: {L} lezioni in {W} settimane per discutere in gruppo, chiedere con gentilezza, ascoltare e dare istruzioni chiare.",
+   "weeks": 2,
+   "books": "si legge ad alta voce dal livello F: L’orto della scuola · Il cantiere · La macchina del tempo",
+   "points": [
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-657"
+     ],
+     "title": "I ruoli nel gruppo: chi fa che cosa?",
+     "line": "ITA.3.1"
+    },
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "title": "Parliamo in gruppo: continuo e chiedo di più",
+     "line": "ITA.3.1"
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "title": "Chiedo con gentilezza: tu o Lei?",
+     "line": "CIV.1.5 ITA.3.1"
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "title": "Ascolto con uno scopo: che cosa devo scoprire?",
+     "line": "ITA.3.3 ITA.3.2"
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "title": "Disegna quello che dico",
+     "line": "ITA.3.4"
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "title": "Ascolto un compagno e dico la mia",
+     "line": "ITA.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-racconti",
+   "slug": "leggere-racconti-classe-seconda",
+   "title": "Leggo racconti: capisco e collego",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Comprensione del testo narrativo classe seconda",
+   "metaDescription": "Comprensione del testo narrativo in classe seconda: {L} lezioni in {W} settimane con prove di lettura, previsioni, parole nuove e un diario di lettura.",
+   "weeks": 2,
+   "books": "livello F: Il passero in classe · Il vestito della luna · L’orco gentile · La vendemmia · Il ruscello",
+   "points": [
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "title": "Indovino, leggo, controllo",
+     "line": "ITA.3.8"
+    },
+    {
+     "point": "2:read-and-answer",
+     "types": [
+      "G2-269",
+      "G2-270"
+     ],
+     "title": "Leggi e rispondi: il riccio, l’orto",
+     "line": "ITA.3.9 ITA.3.11"
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "title": "Il detective delle parole difficili",
+     "line": "ITA.3.8 ITA.3.17"
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "title": "La risposta è nel testo o tra le righe?",
+     "line": "ITA.3.9"
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "title": "Vedo il racconto nella mia mente",
+     "line": "ITA.3.9"
+    },
+    {
+     "point": "2:read-and-answer",
+     "id": "leggi-e-rispondi-neve-mercato-montagna",
+     "types": [
+      "G2-271",
+      "G2-272",
+      "G2-273"
+     ],
+     "title": "Leggi e rispondi: neve, mercato, montagna",
+     "line": "ITA.3.9 ITA.3.11"
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "title": "Il mio diario di lettura",
+     "line": "ITA.T2"
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "title": "Chi ha fatto il libro? Autore e illustratrice",
+     "line": "ITA.T2"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-frase",
+   "slug": "frase-punteggiatura-classe-seconda",
+   "title": "La frase e la punteggiatura",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Punteggiatura e frase in classe seconda: schede",
+   "metaDescription": "Frase e punteggiatura in classe seconda: {L} lezioni in {W} settimane su maiuscola, punto, virgola, domanda ed esclamazione, frase negativa e frase lunga.",
+   "weeks": 2,
+   "books": "livello G: La volpe e l’uva · Il leone e il topo · Il grillo e le formiche · Il nome del delfino",
+   "points": [
+    {
+     "point": "2:sentence-boundaries",
+     "types": [
+      "G2-274",
+      "G2-281",
+      "G2-307"
+     ],
+     "title": "Maiuscola, punto: dove finisce la frase?",
+     "line": "ITA.3.16"
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "title": "Punto, punto interrogativo o esclamativo?",
+     "line": "ITA.3.16 ITA.3.22"
+    },
+    {
+     "point": "2:question-words",
+     "types": [
+      "G2-356",
+      "G2-357"
+     ],
+     "title": "Scrivi la domanda: chi, quando, perché",
+     "line": "ITA.3.9 ITA.3.16"
+    },
+    {
+     "point": "1:commas-dates-lists",
+     "types": [
+      "G1-783"
+     ],
+     "title": "La virgola negli elenchi",
+     "line": "ITA.3.16 ITA.3.23"
+    },
+    {
+     "point": "2:expansion-test",
+     "types": [
+      "G2-892"
+     ],
+     "title": "Allungo la frase: dove, quando, come",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "1:negative-sentences",
+     "types": [
+      "G1-063"
+     ],
+     "title": "Sì o no: la frase negativa",
+     "line": "ITA.3.22"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-nomi",
+   "slug": "nomi-classe-seconda",
+   "title": "I nomi: comuni, propri, uno e tanti",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Nomi comuni e propri in classe seconda: schede UDA",
+   "metaDescription": "I nomi in classe seconda: {L} lezioni in {W} settimane su nomi comuni e propri, maschile e femminile, singolare e plurale, articoli e gruppo del nome.",
+   "weeks": 2,
+   "books": "livello G: La casa sull’albero · La notte al rifugio · Il fiore in ritardo · Il gesso",
+   "points": [
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "title": "Nomi comuni e propri: Fido, Napoli, gatto",
+     "line": "ITA.3.23 ITA.T5"
+    },
+    {
+     "point": "2:plural-nouns",
+     "types": [
+      "G2-349"
+     ],
+     "title": "Completa le frasi al plurale",
+     "line": "ITA.T5 ITA.3.23"
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "un-gatto-due-gatti-il-plurale",
+     "types": [
+      "G2-328"
+     ],
+     "units": {
+      "G2-328": "base"
+     },
+     "title": "Un gatto, due gatti: il plurale dei nomi",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-639"
+     ],
+     "title": "Il, lo, un, una: l’articolo giusto",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "2:noun-group-agreement",
+     "types": [
+      "G2-057"
+     ],
+     "units": {
+      "G2-057": "articolo-nome-aggettivo"
+     },
+     "title": "Il gruppo del nome: si cambia insieme",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "2:collective-nouns",
+     "types": [
+      "G2-760"
+     ],
+     "title": "Un gregge, uno stormo: nomi per un gruppo",
+     "line": "ITA.3.18 ITA.T5"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-corsivo",
+   "slug": "corsivo-maiuscolo-classe-seconda",
+   "title": "Il corsivo: maiuscole e scrittura ordinata",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Corsivo maiuscolo in classe seconda: schede e UDA",
+   "metaDescription": "Il corsivo in classe seconda: {L} lezioni in una settimana per le maiuscole, le parole da unire e leggere, la copia senza errori e un testo in bella copia.",
+   "weeks": 1,
+   "books": "livello G: Le api di Gino · La bottiglia · Il bidello arriva prima",
+   "points": [
+    {
+     "point": "2:cursive-writing",
+     "types": [
+      "G2-377",
+      "G2-385"
+     ],
+     "title": "Ripasso le lettere corsive e i legamenti",
+     "line": "ITA.3.13 ITA.3.16"
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "maiuscole-in-corsivo-e-parole-con",
+     "types": [
+      "G2-384",
+      "G2-386"
+     ],
+     "title": "Maiuscole in corsivo e parole con le figure",
+     "line": "ITA.3.13 ITA.3.16"
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387",
+      "G2-482"
+     ],
+     "title": "Leggo il corsivo",
+     "line": "ITA.3.7 ITA.3.13"
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "title": "Copio un testo: leggo, ricordo, copro, scrivo",
+     "line": "ITA.3.13 ITA.3.23"
+    },
+    {
+     "point": "2:fair-copy",
+     "types": [
+      "G2-919"
+     ],
+     "title": "In bella copia: un testo ordinato",
+     "line": "ITA.3.13 ITA.T3"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-verbi",
+   "slug": "verbi-classe-seconda",
+   "title": "I verbi: persone, presente, ieri e domani",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Verbi in classe seconda: essere, avere, presente",
+   "metaDescription": "I verbi in classe seconda: {L} lezioni in {W} settimane per trovare il verbo, coniugare il presente, usare essere e avere, dire ieri, oggi e domani.",
+   "weeks": 2,
+   "books": "livello G: La giraffa ha mal di gola · Papà pinguino · Buongiorno, mondo! · Una nuvola di nome Ugo",
+   "points": [
+    {
+     "point": "2:verb-forms",
+     "types": [
+      "G2-338",
+      "G2-337"
+     ],
+     "title": "Trovo il verbo e scelgo la forma giusta",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "il-presente-io-tu-lui-noi",
+     "types": [
+      "G2-317",
+      "G2-334",
+      "G2-335"
+     ],
+     "title": "Il presente: io, tu, lui, noi, voi, loro",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "essere-e-avere-al-presente",
+     "types": [
+      "G2-336"
+     ],
+     "title": "Essere e avere al presente",
+     "line": "ITA.T5 ITA.3.23"
+    },
+    {
+     "point": "2:verb-forms",
+     "id": "coniugo-i-verbi-in-are-ere",
+     "types": [
+      "G2-485"
+     ],
+     "title": "Coniugo i verbi in -are, -ere, -ire",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:verb-tenses",
+     "types": [
+      "G2-059"
+     ],
+     "units": {
+      "G2-059": "passato-prossimo"
+     },
+     "title": "Ieri: ho mangiato, sono andato",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:change-the-tense",
+     "types": [
+      "G2-060"
+     ],
+     "units": {
+      "G2-060": "ieri-oggi-domani"
+     },
+     "title": "Ieri, oggi, domani: cambio il tempo",
+     "line": "ITA.T5 ITA.3.22"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-aggettivi",
+   "slug": "aggettivi-descrizioni-classe-seconda",
+   "title": "Aggettivi e descrizioni: com’è?",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Aggettivi e testo descrittivo in classe seconda UDA",
+   "metaDescription": "Aggettivi e testo descrittivo in classe seconda: {L} lezioni in {W} settimane per dire com’è una cosa, un animale, una persona, con i cinque sensi e parole esatte.",
+   "weeks": 2,
+   "books": "livello G: Il treno di notte · Le rondini · Il torneo di scacchi · La tromba di Ettore",
+   "points": [
+    {
+     "point": "2:describe-precisely-with-adjectives",
+     "types": [
+      "G2-983"
+     ],
+     "title": "Un gatto grigio e morbido: l’aggettivo dice com’è",
+     "line": "ITA.3.19 ITA.3.18"
+    },
+    {
+     "point": "2:word-classes",
+     "types": [
+      "G2-275",
+      "G2-285"
+     ],
+     "title": "Nome, verbo o aggettivo?",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "2:word-classes",
+     "id": "l-aggettivo-va-d-accordo-con",
+     "types": [
+      "G2-486"
+     ],
+     "title": "L’aggettivo va d’accordo con il nome",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "title": "Più alto, meno alto, alto come",
+     "line": "ITA.T5 ITA.3.18"
+    },
+    {
+     "point": "2:describe-a-picture",
+     "types": [
+      "G2-278",
+      "G2-299",
+      "G2-300"
+     ],
+     "title": "Guardo una figura e la descrivo",
+     "line": "ITA.3.15 ITA.3.16"
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-412"
+     ],
+     "title": "Descrivo un oggetto con i cinque sensi",
+     "line": "ITA.3.15 ITA.3.19"
+    },
+    {
+     "point": "2:describe-a-character",
+     "id": "descrivo-una-persona-aspetto-e-carattere",
+     "types": [
+      "G2-734"
+     ],
+     "title": "Descrivo una persona: aspetto e carattere",
+     "line": "ITA.3.15 ITA.3.18"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-fiabe",
+   "slug": "fiabe-classe-seconda",
+   "title": "C’era una volta: le fiabe",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Fiabe in classe seconda: schede, analisi e scrittura",
+   "metaDescription": "Le fiabe in classe seconda: {L} lezioni in {W} settimane su eroe, aiutante e oggetto magico, due versioni di Cappuccetto Rosso e una fiaba da scrivere.",
+   "weeks": 2,
+   "books": "livello G: Il cane di nessuno · Il faro · Il museo si sveglia · La minestra di sasso",
+   "points": [
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "title": "Come riconosco una fiaba?",
+     "line": "ITA.3.11"
+    },
+    {
+     "point": "2:two-versions-of-a-tale",
+     "types": [
+      "G2-889"
+     ],
+     "title": "Cappuccetto Rosso: Perrault e Grimm",
+     "line": "ITA.3.11 ITA.3.9"
+    },
+    {
+     "point": "2:retell-with-starters",
+     "types": [
+      "G2-378"
+     ],
+     "title": "Racconto con le immagini in sequenza",
+     "line": "ITA.3.5 ITA.3.15"
+    },
+    {
+     "point": "2:play-a-character",
+     "types": [
+      "G2-982"
+     ],
+     "title": "Recito un personaggio: voce e gesti",
+     "line": "ITA.3.7 ITA.3.1"
+    },
+    {
+     "point": "2:write-short-fairy-tale",
+     "types": [
+      "G2-007"
+     ],
+     "title": "Scrivo la mia fiaba",
+     "line": "ITA.3.15 ITA.T3"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-poesie",
+   "slug": "poesie-scioglilingua-classe-seconda",
+   "title": "Poesie, rime e scioglilingua",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Poesie e scioglilingua in classe seconda: schede",
+   "metaDescription": "Poesie e scioglilingua in classe seconda: {L} lezioni in una settimana su versi, strofe e rime, il ritmo da battere e una poesia di marzo da imparare.",
+   "weeks": 1,
+   "books": "livello G: Il corso di pasta · Le rane attraversano",
+   "points": [
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "title": "Versi, strofe e rime: com’è fatta una poesia?",
+     "line": "ITA.3.11"
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ],
+     "title": "La pioggia suona: ritmo, rime e ripetizioni",
+     "line": "ITA.3.11"
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "imparo-la-poesia-di-marzo-a",
+     "types": [
+      "G2-675"
+     ],
+     "title": "Imparo la poesia di marzo a memoria",
+     "line": "ITA.3.7 ITA.T2"
+    },
+    {
+     "point": "2:tongue-twisters",
+     "types": [
+      "G2-008"
+     ],
+     "title": "Scioglilingua: prova a dirlo in fretta",
+     "line": "ITA.3.7 ITA.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-parole",
+   "slug": "lessico-classe-seconda",
+   "title": "Parole che cambiano: alterati, prefissi, famiglie",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lessico classe seconda: sinonimi, alterati, prefissi",
+   "metaDescription": "Il lessico in classe seconda: {L} lezioni in {W} settimane con sinonimi, famiglie di parole, nomi alterati, prefissi, parole composte e doppi significati.",
+   "weeks": 2,
+   "books": "livello G: Il mercato del giovedì · La mia ombra · Il gol di Bianca · Il piccolo capriolo",
+   "points": [
+    {
+     "point": "2:synonyms",
+     "types": [
+      "G2-358",
+      "G2-373"
+     ],
+     "title": "I sinonimi: parole che dicono quasi lo stesso",
+     "line": "ITA.3.18 ITA.3.19"
+    },
+    {
+     "point": "2:synonyms~doing-stage",
+     "types": [
+      "G2-374"
+     ],
+     "title": "Non solo «dire»: i verbi per parlare",
+     "line": "ITA.3.18 ITA.3.19"
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "title": "Una parola, due significati",
+     "line": "ITA.3.17 ITA.3.18"
+    },
+    {
+     "point": "2:root-words",
+     "types": [
+      "G2-359"
+     ],
+     "title": "Famiglie di parole: ogni parola al suo posto",
+     "line": "ITA.3.17 ITA.3.18"
+    },
+    {
+     "point": "2:compound-words",
+     "types": [
+      "G2-316",
+      "G2-330"
+     ],
+     "title": "Gattino, gattone: i nomi alterati",
+     "line": "ITA.3.18 ITA.T5"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "grande-piccolo-o-falso-il-bottone",
+     "types": [
+      "G2-333",
+      "G2-332"
+     ],
+     "title": "Grande, piccolo o falso? Il bottone e la botte",
+     "line": "ITA.3.18 ITA.T5"
+    },
+    {
+     "point": "2:compound-words",
+     "id": "le-parole-composte-capogiro-segnalibro",
+     "types": [
+      "G2-487"
+     ],
+     "title": "Le parole composte: capogiro, segnalibro",
+     "line": "ITA.3.18"
+    },
+    {
+     "point": "2:prefixes",
+     "types": [
+      "G2-320",
+      "G2-376"
+     ],
+     "title": "I prefissi: felice e infelice, fare e rifare",
+     "line": "ITA.3.18 ITA.3.17"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-animali",
+   "slug": "testo-informativo-classe-seconda",
+   "title": "Animali d’Italia: leggo e scrivo per informare",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Testo informativo classe seconda: animali e schede",
+   "metaDescription": "Il testo informativo in classe seconda: {L} lezioni in {W} settimane sugli animali, dalla carta d’identità all’indice, al paragrafo e alla presentazione.",
+   "weeks": 2,
+   "books": "livello H: Il lupo è tornato · L’orsa e i suoi piccoli · Dal bruco alla farfalla; livello G: La biblioteca su ruote",
+   "points": [
+    {
+     "point": "2:animal-fact-file",
+     "types": [
+      "G2-339",
+      "G2-340"
+     ],
+     "units": {
+      "G2-339": "foresta",
+      "G2-340": "foresta"
+     },
+     "title": "La carta d’identità di un animale del bosco",
+     "line": "ITA.3.12 ITA.3.15"
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "title": "Due animali a confronto",
+     "line": "ITA.3.12 ITA.3.9"
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "title": "Titoli, figure e didascalie mi aiutano",
+     "line": "ITA.3.12 ITA.3.8"
+    },
+    {
+     "point": "2:text-features",
+     "id": "indice-e-sommario-trovo-la-pagina",
+     "types": [
+      "G2-738"
+     ],
+     "title": "Indice e sommario: trovo la pagina giusta",
+     "line": "ITA.3.12 ITA.T1"
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "title": "Scrivo un testo informativo a paragrafi",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "title": "Presento il mio animale con le parole chiave",
+     "line": "ITA.3.5 ITA.T1"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-istruzioni",
+   "slug": "istruzioni-lettera-invito-classe-seconda",
+   "title": "Scrivo per qualcuno: istruzioni, inviti, lettere",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Istruzioni, invito e lettera in classe seconda: UDA",
+   "metaDescription": "Testi per uno scopo in classe seconda: {L} lezioni in {W} settimane per seguire e scrivere istruzioni, un messaggio, un invito, una lettera e un cartellone.",
+   "weeks": 2,
+   "books": "livello H: Il vulcano · Come nasce un libro; livello D si presta per leggere ai più piccoli",
+   "points": [
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "title": "Leggo le istruzioni e le seguo",
+     "line": "ITA.3.9 ITA.3.10"
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "title": "Scrivo una ricetta: ingredienti e preparazione",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:short-message",
+     "types": [
+      "G2-009"
+     ],
+     "title": "Un messaggio chiaro: chi, dove, quando",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "title": "Scrivo un invito",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "title": "Scrivo una lettera: le cinque parti",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "title": "Preparo un cartellone sull’animale",
+     "line": "ITA.3.15 ITA.T1"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-storie",
+   "slug": "scrivere-racconti-classe-seconda",
+   "title": "Scrivo racconti: inizio, sorpresa, fine",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Scrivere un racconto in classe seconda: schede UDA",
+   "metaDescription": "Scrivere un racconto in classe seconda: {L} lezioni in {W} settimane, dalla mappa della storia alle tre parti, alla revisione e alla pubblicazione.",
+   "weeks": 2,
+   "books": "livello H: Il mistero della chiave · Il gioco dell’oca · Chi lavora di notte",
+   "points": [
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "title": "Le tre parti di un racconto",
+     "line": "ITA.3.9"
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "title": "La mappa: personaggio, luogo, problema, soluzione",
+     "line": "ITA.T3 ITA.3.15"
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "title": "Scrivo il racconto con la mia mappa",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "title": "Leggo a un amico e miglioro il testo",
+     "line": "ITA.3.23 ITA.3.16"
+    },
+    {
+     "point": "2:publish-and-share",
+     "types": [
+      "G2-879"
+     ],
+     "title": "Pubblico il mio libretto",
+     "line": "ITA.T3"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-dizionario",
+   "slug": "ordine-alfabetico-dizionario-seconda",
+   "title": "Dall’alfabeto al dizionario",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Ordine alfabetico e dizionario in classe seconda",
+   "metaDescription": "Ordine alfabetico, dizionario e tastiera in classe seconda: {L} lezioni in una settimana per cercare parole, trovare notizie e scrivere al computer.",
+   "weeks": 1,
+   "books": "livello H: I cinque sensi · Le Olimpiadi",
+   "points": [
+    {
+     "point": "1:alphabetical-order",
+     "id": "ordine-alfabetico-anche-con-la-stessa",
+     "types": [
+      "G1-263",
+      "G1-264"
+     ],
+     "title": "Ordine alfabetico: anche con la stessa iniziale",
+     "line": "ITA.3.20 ITA.T1"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "title": "Cerco una parola nel dizionario",
+     "line": "ITA.3.20 ITA.T1"
+    },
+    {
+     "point": "2:research-questions-and-sources",
+     "types": [
+      "G2-925"
+     ],
+     "title": "Dove trovo la notizia? Quattro fonti",
+     "line": "ITA.T1 CIV.11.1"
+    },
+    {
+     "point": "2:typing-fluency",
+     "types": [
+      "G2-010"
+     ],
+     "title": "Scrivo al computer: maiuscole, accenti, punti",
+     "line": "CIV.11.1 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it2-ita-lingue",
+   "slug": "lingue-dialetti-film-classe-seconda",
+   "title": "Lingue intorno a me, storie sullo schermo",
+   "grade": "2",
+   "subject": "literacy",
+   "metaTitle": "Lingue e dialetti in classe seconda: attività UDA",
+   "metaDescription": "Lingue, dialetti e film in classe seconda: {L} lezioni in una settimana per scoprire le parole di casa, parlare e scrivere in modo diverso e raccontare un film.",
+   "weeks": 1,
+   "books": "livello H: Le stagioni del melo · Il nido della cicogna · Senza schermi",
+   "points": [
+    {
+     "point": "2:languages-around-us",
+     "types": [
+      "G2-011"
+     ],
+     "title": "Le lingue intorno a me",
+     "line": "ITA.T4 CIV.1.3"
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "title": "Come parlo, come scrivo",
+     "line": "ITA.T4 ITA.3.21"
+    },
+    {
+     "point": "2:dialects-ikke",
+     "types": [
+      "G2-182"
+     ],
+     "title": "La stessa cosa in dialetti diversi",
+     "line": "ITA.T4"
+    },
+    {
+     "point": "2:talk-about-a-film",
+     "types": [
+      "G2-013"
+     ],
+     "title": "Un film: prima e dopo la visione",
+     "line": "ITA.T2 CIV.11.1"
+    },
+    {
+     "point": "2:my-practice-plan",
+     "types": [
+      "G2-917"
+     ],
+     "title": "Che cosa ho imparato, che cosa voglio imparare",
+     "line": "ITA.T1 ITA.T2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "it2-ita-ripartiamo",
+   "it2-ita-leggere-meglio",
+   "it2-ita-c-g",
+   "it2-ita-mp-qu-doppie",
+   "it2-ita-h-apostrofo",
+   "it2-ita-parlare",
+   "it2-ita-racconti",
+   "it2-ita-frase",
+   "it2-ita-nomi",
+   "it2-ita-corsivo",
+   "it2-ita-verbi",
+   "it2-ita-aggettivi",
+   "it2-ita-fiabe",
+   "it2-ita-poesie",
+   "it2-ita-parole",
+   "it2-ita-animali",
+   "it2-ita-istruzioni",
+   "it2-ita-storie",
+   "it2-ita-dizionario",
+   "it2-ita-lingue"
+  ]
+ }
+}

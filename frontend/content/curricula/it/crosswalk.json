@@ -7804,6 +7804,11 @@
      "grade": "4-5"
     },
     {
+     "id": "INF25.F14",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.4.O3",
      "rel": "teaches",
      "grade": "P"
@@ -8058,6 +8063,11 @@
   },
   "K:spaces-between-words": {
    "rows": [
+    {
+     "id": "ITA25.C9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "INF25.4.O6",
      "rel": "teaches",
@@ -8632,6 +8642,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "INF25.F20",
      "rel": "teaches",
      "grade": "K"
@@ -8872,6 +8887,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.4.O3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.1.O1",
      "rel": "teaches",
      "grade": "P"
@@ -9062,6 +9082,11 @@
   "K:story-questions": {
    "rows": [
     {
+     "id": "ITA25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "INF25.4.O1",
      "rel": "teaches",
      "grade": "P"
@@ -9232,6 +9257,11 @@
   "K:choose-a-book-and-read": {
    "rows": [
     {
+     "id": "INF25.4.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O6",
      "rel": "prepares",
      "grade": "P"
@@ -9316,6 +9346,11 @@
   },
   "K:talk-rules": {
    "rows": [
+    {
+     "id": "INF25.4.C1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "CIVI.5",
      "rel": "teaches",
@@ -9689,6 +9724,11 @@
   "K:dictate-a-story": {
    "rows": [
     {
+     "id": "INF25.4.C5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.C2",
      "rel": "teaches",
      "grade": "P"
@@ -10055,6 +10095,16 @@
   "K:capital-letter": {
    "rows": [
     {
+     "id": "ITA25.4.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.7.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "INF25.F16",
      "rel": "prepares",
      "grade": "K"
@@ -10089,6 +10139,11 @@
   },
   "K:make-the-sentence-longer": {
    "rows": [
+    {
+     "id": "INF25.4.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
     {
      "id": "INF25.4.C1",
      "rel": "teaches",
@@ -10138,6 +10193,11 @@
      "id": "ITA.3.7",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "ITA25.C3",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "INF25.F20",
@@ -10224,6 +10284,11 @@
      "id": "ITA.3.23",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "ITA25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "INF25.F20",
@@ -10513,6 +10578,16 @@
   },
   "K:read-decodable-text": {
    "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.1",
      "rel": "teaches",
@@ -11026,6 +11101,11 @@
   "K:share-and-celebrate": {
    "rows": [
     {
+     "id": "INF25.F14",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.1.C3",
      "rel": "teaches",
      "grade": "P"
@@ -11211,6 +11291,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA25.7.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.9.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -11285,6 +11370,31 @@
   },
   "1:letter-sound-intro": {
    "rows": [
+    {
+     "id": "ITA25.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.7.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.4.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.2.1",
      "rel": "teaches",
@@ -11470,6 +11580,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA25.2.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.3.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -11484,6 +11599,11 @@
   },
   "1:similar-sounds": {
    "rows": [
+    {
+     "id": "ITA25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.3.1",
      "rel": "teaches",
@@ -11550,6 +11670,11 @@
   "1:blends-start": {
    "rows": [
     {
+     "id": "ITA25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.7.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -11576,6 +11701,11 @@
     {
      "id": "ITA.3.14",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.2.1",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -11671,7 +11801,13 @@
    "by": "authored"
   },
   "1:tricky-words-said-was-of-could": {
-   "none": "English words with irregular spelling",
+   "rows": [
+    {
+     "id": "ITA25.7.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:flash-words": {
@@ -11738,6 +11874,11 @@
    "rows": [
     {
      "id": "ITA.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.2.1",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -11861,6 +12002,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -11879,6 +12025,16 @@
      "id": "ITA.5.31",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.20",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "ITA25.1",
@@ -12016,6 +12172,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA25.C9",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -12146,6 +12307,11 @@
   "1:characters-setting-events": {
    "rows": [
     {
+     "id": "ITA25.C8",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -12165,6 +12331,16 @@
   },
   "1:characters-and-setting-in-a-play": {
    "rows": [
+    {
+     "id": "ITA25.7.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.6.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -12216,6 +12392,11 @@
   "1:show-a-story-your-way": {
    "rows": [
     {
+     "id": "ITA25.6.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C6",
      "rel": "prepares",
      "grade": "1-5"
@@ -12231,8 +12412,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names it closely enough to claim"
+   "by": "authored"
   },
   "1:feeling-and-sense-words": {
    "rows": [
@@ -12347,6 +12527,11 @@
   "1:borrow-a-library-book": {
    "rows": [
     {
+     "id": "ITA25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -12362,8 +12547,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names the library"
+   "by": "authored"
   },
   "1:reading-bingo": {
    "rows": [
@@ -12388,6 +12572,11 @@
   "1:my-reading-story": {
    "rows": [
     {
+     "id": "ITA25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C4",
      "rel": "teaches",
      "grade": "1-5"
@@ -12407,6 +12596,11 @@
   },
   "1:connections-and-comments": {
    "rows": [
+    {
+     "id": "ITA25.7.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.C4",
      "rel": "teaches",
@@ -12609,6 +12803,16 @@
   "1:language-portrait": {
    "rows": [
     {
+     "id": "CIV.1.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA25.C4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C3",
      "rel": "prepares",
      "grade": "1-5"
@@ -12632,6 +12836,16 @@
   },
   "1:recite-poem": {
    "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.9.1",
      "rel": "teaches",
@@ -12695,13 +12909,17 @@
   "1:tuli-tuuli-tulli": {
    "rows": [
     {
+     "id": "ITA25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.3.1",
      "rel": "prepares",
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for single and double letters where the length of the sound alone makes another word, as in Finnish tuli, tuuli, tulli"
+   "by": "authored"
   },
   "1:long-a-ai-ay": {
    "none": "English spellings of one vowel",
@@ -12783,6 +13001,11 @@
   },
   "1:commas-dates-lists": {
    "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.4.1",
      "rel": "teaches",
@@ -12904,6 +13127,11 @@
   "1:to-be-and-to-have": {
    "rows": [
     {
+     "id": "ITA25.C7",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -12919,8 +13147,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of French grammar: the present forms of être and avoir"
+   "by": "authored"
   },
   "1:time-words": {
    "rows": [
@@ -12991,6 +13218,11 @@
   "1:negative-sentences": {
    "rows": [
     {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -13001,8 +13233,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of French grammar: the negative sentence with ne … pas"
+   "by": "authored"
   },
   "1:prepositions": {
    "rows": [
@@ -13227,6 +13458,11 @@
   "1:words-by-category": {
    "rows": [
     {
+     "id": "ITA25.C3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -13294,6 +13530,16 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA25.9.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA25.6.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.8.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -13333,6 +13579,11 @@
   },
   "1:write-about-myself": {
    "rows": [
+    {
+     "id": "ITA25.8.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.8.2",
      "rel": "teaches",
@@ -13392,6 +13643,11 @@
      "id": "ITA.3.15",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "ITA25.C4",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "ITA25.8.1",
@@ -13503,6 +13759,11 @@
   },
   "1:story-or-fact-text": {
    "rows": [
+    {
+     "id": "ITA25.8.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -13717,7 +13978,13 @@
    "by": "authored"
   },
   "2:one-sound-several-spellings": {
-   "none": "a point of French spelling: one sound that is written in several ways",
+   "rows": [
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:short-or-long-vowel": {
@@ -13968,6 +14235,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.2.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -14008,6 +14280,11 @@
   "2:copy-correctly": {
    "rows": [
     {
+     "id": "ITA.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -14027,6 +14304,16 @@
   },
   "2:fair-copy": {
    "rows": [
+    {
+     "id": "ITA.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C9",
      "rel": "teaches",
@@ -14084,7 +14371,12 @@
     },
     {
      "id": "ITA.3.9",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -14393,6 +14685,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -14449,6 +14746,11 @@
   "2:articles-definite-indefinite": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -14474,6 +14776,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -14488,6 +14795,11 @@
   },
   "2:noun-group-agreement": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C7",
      "rel": "teaches",
@@ -14504,11 +14816,15 @@
      "grade": "4-5"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of French grammar: determiner, noun and adjective that agree in gender and number"
+   "by": "authored"
   },
   "2:collective-nouns": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C1",
      "rel": "teaches",
@@ -14647,7 +14963,13 @@
    "none2012": "no goal of the Italian Indicazioni registered here asks for the three rules by which Finnish words are divided into syllables"
   },
   "2:word-monsters": {
-   "none": "no goal of the Italian Indicazioni registered here asks for very long Finnish compound words read and built part by part",
+   "rows": [
+    {
+     "id": "ITA.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:nk-to-ng": {
@@ -14714,6 +15036,16 @@
      "grade": "4-5"
     },
     {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "TEC25.8",
      "rel": "teaches",
      "grade": "1-3"
@@ -14730,6 +15062,11 @@
    "rows": [
     {
      "id": "ITA.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.23",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -14764,6 +15101,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -14794,6 +15136,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -14803,6 +15150,11 @@
   },
   "2:two-meanings-in-sentences": {
    "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.C2",
      "rel": "teaches",
@@ -14832,6 +15184,11 @@
      "id": "ITA.5.34",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.C2",
@@ -14889,6 +15246,16 @@
   "2:compare-with-adjectives": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -14908,6 +15275,11 @@
   },
   "2:describe-precisely-with-adjectives": {
    "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.C1",
      "rel": "teaches",
@@ -14955,7 +15327,17 @@
     },
     {
      "id": "ITA.3.22",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.23",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -14999,6 +15381,21 @@
   "2:verb-tenses": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -15009,11 +15406,20 @@
      "grade": "4-5"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of French grammar: the stem, the endings and the tenses of the French verb"
+   "by": "authored"
   },
   "2:change-the-tense": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.5",
      "rel": "teaches",
@@ -15030,8 +15436,7 @@
      "grade": "4-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names the tenses of the verb"
+   "by": "authored"
   },
   "2:expansion-test": {
    "rows": [
@@ -15059,6 +15464,11 @@
      "id": "ITA.5.36",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "ITA25.C7",
@@ -15146,6 +15556,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -15191,6 +15606,16 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -15234,6 +15659,11 @@
      "id": "ITA.5.33",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.C1",
@@ -15304,6 +15734,11 @@
      "id": "ITA.5.33",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.C1",
@@ -15417,7 +15852,7 @@
     },
     {
      "id": "ITA.3.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -15487,6 +15922,11 @@
   "2:revise-edit-story": {
    "rows": [
     {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -15531,6 +15971,11 @@
   },
   "2:publish-and-share": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C9",
      "rel": "teaches",
@@ -15652,6 +16097,16 @@
   "2:text-features": {
    "rows": [
     {
+     "id": "ITA.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -15767,6 +16222,11 @@
   "2:steps-in-order": {
    "rows": [
     {
+     "id": "ITA.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -15835,6 +16295,11 @@
      "id": "ITA.5.11",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.7.2",
@@ -15912,6 +16377,11 @@
   "2:animal-poster": {
    "rows": [
     {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -15963,6 +16433,16 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C4",
      "rel": "teaches",
      "grade": "1-5"
@@ -16007,6 +16487,11 @@
   },
   "2:present-with-cue-cards": {
    "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C6",
      "rel": "teaches",
@@ -16113,6 +16598,11 @@
   "2:languages-around-us": {
    "rows": [
     {
+     "id": "CIV.1.3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C3",
      "rel": "prepares",
      "grade": "1-5"
@@ -16128,8 +16618,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of the Italian Indicazioni registered here asks for the other languages spoken in the neighbourhood"
+   "by": "authored"
   },
   "2:everyday-and-school-language": {
    "rows": [
@@ -16255,6 +16744,11 @@
   "2:research-questions-and-sources": {
    "rows": [
     {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -16305,6 +16799,16 @@
   "2:describe-a-character": {
    "rows": [
     {
+     "id": "ITA.3.19",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.8.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -16324,6 +16828,11 @@
   },
   "2:plan-story-map": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.1",
      "rel": "teaches",
@@ -16390,6 +16899,11 @@
   "2:play-a-character": {
    "rows": [
     {
+     "id": "ITA.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -16420,6 +16934,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -16429,6 +16948,16 @@
   },
   "2:two-versions-of-a-tale": {
    "rows": [
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -16591,7 +17120,12 @@
    "rows": [
     {
      "id": "ITA.3.7",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -16644,6 +17178,11 @@
   },
   "2:tell-an-event-orally": {
    "rows": [
+    {
+     "id": "ITA.3.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.6.3",
      "rel": "teaches",
@@ -16835,6 +17374,16 @@
   "2:my-practice-plan": {
    "rows": [
     {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -16980,6 +17529,11 @@
   "2:capitals-special-names": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -17045,6 +17599,11 @@
   },
   "3:hyphenate-at-line-end": {
    "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.3.2",
      "rel": "teaches",
@@ -17217,6 +17776,11 @@
   "3:practise-with-a-word-card-file": {
    "rows": [
     {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -17238,6 +17802,11 @@
    "rows": [
     {
      "id": "ITA.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.23",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -17268,6 +17837,11 @@
     },
     {
      "id": "ITA.3.23",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.16",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -17330,6 +17904,11 @@
   },
   "3:words-that-sound-alike": {
    "rows": [
+    {
+     "id": "ITA.3.17",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.3.1",
      "rel": "teaches",
@@ -17410,6 +17989,16 @@
      "id": "ITA.5.34",
      "rel": "teaches",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.19",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.C1",
@@ -17517,6 +18106,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -17542,6 +18136,11 @@
      "grade": "4-5"
     },
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -17556,6 +18155,11 @@
   },
   "3:prefix-stem-suffix": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C1",
      "rel": "teaches",
@@ -17576,6 +18180,11 @@
   },
   "3:superordinate-words": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C1",
      "rel": "teaches",
@@ -17681,6 +18290,11 @@
   },
   "3:dictionary-glossary": {
    "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.1",
      "rel": "teaches",
@@ -17887,6 +18501,11 @@
   "3:central-message": {
    "rows": [
     {
+     "id": "ITA.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -17977,6 +18596,11 @@
   "3:tales-from-around-the-world": {
    "rows": [
     {
+     "id": "ITA.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -18016,6 +18640,11 @@
   },
   "3:characters-actions": {
    "rows": [
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -18102,6 +18731,16 @@
   },
   "3:find-a-book-in-the-library": {
    "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.7.1",
      "rel": "prepares",
@@ -18241,6 +18880,11 @@
      "id": "ITA.5.5",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "ITA.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "ITA25.C5",
@@ -18531,6 +19175,16 @@
   "3:feedback-on-a-talk": {
    "rows": [
     {
+     "id": "ITA.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.C5",
      "rel": "teaches",
      "grade": "1-5"
@@ -18635,6 +19289,16 @@
   },
   "3:interview": {
    "rows": [
+    {
+     "id": "ITA.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.6.2",
      "rel": "teaches",
@@ -18886,6 +19550,11 @@
   "3:maps-diagrams-photos": {
    "rows": [
     {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -18916,6 +19585,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.9.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -18935,6 +19609,11 @@
   },
   "3:events-cause-effect": {
    "rows": [
+    {
+     "id": "ITA.3.12",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -19151,6 +19830,11 @@
   "3:check-sources": {
    "rows": [
     {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "CIV.10.1",
      "rel": "teaches",
      "grade": "1-5"
@@ -19317,6 +20001,16 @@
   "3:abstract-nouns": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C7",
      "rel": "teaches",
      "grade": "1-5"
@@ -19336,6 +20030,11 @@
   },
   "3:plural-nouns": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C7",
      "rel": "teaches",
@@ -19414,6 +20113,16 @@
   "3:past-tense-verbs": {
    "rows": [
     {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -19445,6 +20154,16 @@
   },
   "3:perfect-tense": {
    "rows": [
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.5",
      "rel": "teaches",
@@ -19481,6 +20200,16 @@
   "3:third-group-verbs": {
    "rows": [
     {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.5",
      "rel": "teaches",
      "grade": "1-3"
@@ -19496,11 +20225,15 @@
      "grade": "4-5"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of French grammar: the stem, the endings and the tenses of the French verb"
+   "by": "authored"
   },
   "3:transform-a-text": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.5",
      "rel": "teaches",
@@ -19522,8 +20255,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names the tenses of the verb"
+   "by": "authored"
   },
   "3:sentence-parts": {
    "rows": [
@@ -19638,6 +20370,11 @@
   },
   "3:endings-that-agree": {
    "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.C7",
      "rel": "teaches",
@@ -19873,6 +20610,11 @@
   "3:sentence-types-and-effect": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.4.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -19938,6 +20680,16 @@
   },
   "3:comparing-adjectives-adverbs": {
    "rows": [
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.C7",
      "rel": "teaches",
@@ -20019,6 +20771,16 @@
   },
   "3:homophones": {
    "rows": [
+    {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.3.22",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.3.1",
      "rel": "teaches",
@@ -20177,6 +20939,11 @@
   "3:paragraphs": {
    "rows": [
     {
+     "id": "ITA.3.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -20197,11 +20964,20 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names it closely enough to claim"
+   "by": "authored"
   },
   "3:collect-ideas-before-writing": {
    "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.1",
      "rel": "teaches",
@@ -20227,6 +21003,11 @@
   },
   "3:story-opening": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.2",
      "rel": "teaches",
@@ -20268,6 +21049,11 @@
   "3:dialogue-and-description": {
    "rows": [
     {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.4.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -20287,6 +21073,16 @@
   },
   "3:time-words-in-stories": {
    "rows": [
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T5",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.6.3",
      "rel": "teaches",
@@ -20317,6 +21113,11 @@
   },
   "3:write-story-from-plan": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.2",
      "rel": "teaches",
@@ -20377,6 +21178,11 @@
   },
   "3:write-a-fairy-tale": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.2",
      "rel": "teaches",
@@ -20443,6 +21249,11 @@
   "3:revise-a-story": {
    "rows": [
     {
+     "id": "ITA.3.16",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C9",
      "rel": "teaches",
      "grade": "1-5"
@@ -20463,6 +21274,11 @@
   "3:final-copy": {
    "rows": [
     {
+     "id": "ITA.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.2.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -20482,6 +21298,11 @@
   },
   "3:write-on-a-computer": {
    "rows": [
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "TEC25.8",
      "rel": "teaches",
@@ -20508,6 +21329,11 @@
   "3:write-a-report": {
    "rows": [
     {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -20532,6 +21358,26 @@
   },
   "3:write-for-a-reader": {
    "rows": [
+    {
+     "id": "ITA.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "CIV.11.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "CIV.10.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.8.2",
      "rel": "prepares",
@@ -20741,6 +21587,11 @@
   "3:old-and-new-words": {
    "rows": [
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C3",
      "rel": "prepares",
      "grade": "1-5"
@@ -20756,11 +21607,15 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "about words of the Dutch language that went out of use or are new; no other language is met"
+   "by": "authored"
   },
   "3:chapters-scenes-stanzas": {
    "rows": [
+    {
+     "id": "ITA.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -20897,6 +21752,16 @@
   "3:write-a-poem": {
    "rows": [
     {
+     "id": "ITA.3.15",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "ITA25.8.2",
      "rel": "prepares",
      "grade": "1-3"
@@ -21013,6 +21878,16 @@
   "3:freeze-frames": {
    "rows": [
     {
+     "id": "ITA.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MOT25.5",
      "rel": "prepares",
      "grade": "1-3"
@@ -21113,6 +21988,11 @@
   "3:literal-nonliteral": {
    "rows": [
     {
+     "id": "ITA.3.18",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.C1",
      "rel": "teaches",
      "grade": "1-5"
@@ -21178,6 +22058,11 @@
   "3:two-books-one-author": {
    "rows": [
     {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -21217,6 +22102,16 @@
   },
   "3:comics-and-picture-books": {
    "rows": [
+    {
+     "id": "ITA.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "ITA25.7.2",
      "rel": "teaches",
@@ -21287,6 +22182,16 @@
   },
   "3:reflect-on-learning": {
    "rows": [
+    {
+     "id": "ITA.T1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "ITA.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "ITA25.C4",
      "rel": "prepares",
@@ -36156,6 +37061,11 @@
      "grade": "1-3"
     },
     {
+     "id": "ITA.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "ITA25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -40716,6 +41626,11 @@
   "K:picture-talk": {
    "rows": [
     {
+     "id": "INF25.4.O1",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.C1",
      "rel": "teaches",
      "grade": "P"
@@ -40736,8 +41651,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "art, music and film are not among the subjects registered for this curriculum"
+   "by": "authored"
   },
   "K:turn-a-shape-into-a-picture": {
    "rows": [

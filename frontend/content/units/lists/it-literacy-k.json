@@ -1,0 +1,777 @@
+{
+ "$comment": "Scuola dell’infanzia, ultimo anno, italiano: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 (scuola dell’infanzia) and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"gn\"): the builder turns it into \"prefer\" slugs. \"books\" names the libretti of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "itk-ita-accoglienza",
+   "slug": "accoglienza-ultimo-anno-infanzia",
+   "title": "Bentornati: ci salutiamo e parliamo",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Accoglienza scuola dell’infanzia, 5 anni: attività",
+   "metaDescription": "Attività di accoglienza per i 5 anni: {L} proposte in {W} settimane per salutare, dire il proprio nome, aspettare il turno, chiedere aiuto e spiegare un gioco.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:greet-ask-and-tell",
+     "types": [
+      "K-922"
+     ],
+     "title": "Ciao, mi chiamo…: saluto, chiedo, ringrazio",
+     "line": "INF25.4.C1 INF25.F14"
+    },
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-923"
+     ],
+     "title": "Alzo la mano, ascolto, aspetto il mio turno",
+     "line": "CIVI.5 INF25.1.C3 INF25.4.C1"
+    },
+    {
+     "point": "K:voice-that-fits",
+     "types": [
+      "K-930"
+     ],
+     "title": "Voce piano, voce forte: quale serve qui?",
+     "line": "INF25.4.O1"
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-932"
+     ],
+     "title": "Chi mi può aiutare? Dico che cosa mi serve",
+     "line": "INF25.F14"
+    },
+    {
+     "point": "K:teach-a-game",
+     "types": [
+      "K-086"
+     ],
+     "title": "Ti spiego un gioco: un, due, tre, stella!",
+     "line": "INF25.F14"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-orecchie",
+   "slug": "ascolto-e-suoni-infanzia-5-anni",
+   "title": "Orecchie curiose: ascoltare suoni e parole",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Giochi di ascolto, scuola dell’infanzia: 5 anni",
+   "metaDescription": "Giochi di ascolto per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con rumori, parole uguali e diverse, consegne da colorare e una storia di suoni.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:whole-body-listening",
+     "types": [
+      "K-924"
+     ],
+     "title": "Occhi, orecchie, corpo: ecco come ascolto",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:listening-to-noises",
+     "types": [
+      "K-903"
+     ],
+     "title": "Che rumore è? Ascolto con gli occhi chiusi",
+     "line": "INF25.3.O1 INF25.F20"
+    },
+    {
+     "point": "K:same-or-different-words",
+     "types": [
+      "K-914"
+     ],
+     "title": "Uguali o diverse? Ascolto due parole",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:listen-and-follow-directions",
+     "types": [
+      "K-933"
+     ],
+     "title": "Ascolta e colora: i vestiti d’autunno",
+     "line": "INF25.4.O1"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-filastrocche",
+   "slug": "filastrocche-e-rime-infanzia-5-anni",
+   "title": "Filastrocche, conte e rime",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Filastrocche e rime, infanzia 5 anni: schede",
+   "metaDescription": "Filastrocche e rime per i 5 anni: {L} attività in {W} settimane, dalle conte alle dita, per battere il ritmo e trovare parole che suonano uguali.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:rhyme-and-beat-in-poems",
+     "types": [
+      "K-910"
+     ],
+     "title": "Batti il ritmo: giro giro tondo",
+     "line": "INF25.4.C3 INF25.F20"
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "title": "Fanno rima o no? Coppie in rima",
+     "line": "INF25.4.C3 INF25.F20"
+    },
+    {
+     "point": "K:finish-the-rhyme",
+     "types": [
+      "K-187"
+     ],
+     "title": "Finisci la rima: quale parola va bene?",
+     "line": "INF25.4.C3 INF25.F20"
+    },
+    {
+     "point": "K:finger-rhymes",
+     "types": [
+      "K-170"
+     ],
+     "title": "Filastrocca delle dita: pollice, indice, medio…",
+     "line": "INF25.4.C3"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "memory-delle-rime-gioco-a-coppie",
+     "types": [
+      "K-537"
+     ],
+     "title": "Memory delle rime: gioco a coppie",
+     "line": "INF25.4.C3 INF25.F20"
+    },
+    {
+     "point": "K:rhyme",
+     "id": "quale-non-fa-rima-trova-l",
+     "types": [
+      "K-538"
+     ],
+     "title": "Quale non fa rima? Trova l’intruso",
+     "line": "INF25.4.C3 INF25.F20"
+    },
+    {
+     "point": "K:make-the-sounds",
+     "types": [
+      "K-186"
+     ],
+     "title": "Che cosa fa la bocca quando dico M, S, R?",
+     "line": "INF25.F20"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-storie",
+   "slug": "ascoltare-e-raccontare-storie-infanzia",
+   "title": "Ascolto e racconto storie",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Storie per bambini di 5 anni: ascolto e racconto",
+   "metaDescription": "Ascoltare e raccontare storie a 5 anni: {L} attività in {W} settimane su chi, dove e che cosa succede, storie in sequenza, tre porcellini e indizi per indovinare.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "title": "Chi? Dove? Che cosa succede?",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "title": "Prima, dopo, infine: storie in sequenza",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:retell-beginning-middle-end",
+     "types": [
+      "K-941"
+     ],
+     "title": "I tre porcellini: racconto con le figure",
+     "line": "INF25.4.C2 INF25.F14"
+    },
+    {
+     "point": "K:predict-and-find-clues",
+     "types": [
+      "K-940"
+     ],
+     "title": "Che cosa succederà? Cerco gli indizi",
+     "line": "INF25.4.C2 INF25.4.O1"
+    },
+    {
+     "point": "K:problem-and-solution",
+     "types": [
+      "K-942"
+     ],
+     "title": "Qual è il problema? Come si risolve?",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-926"
+     ],
+     "title": "Che cosa vorrà dire? Parole mai sentite",
+     "line": "INF25.4.O4 INF25.4.O2"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-sillabe",
+   "slug": "sillabe-e-parole-infanzia-5-anni",
+   "title": "Parole lunghe, parole corte: le sillabe",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Sillabe nella scuola dell’infanzia: battere le mani",
+   "metaDescription": "Giochi con le sillabe per i 5 anni: {L} attività in {W} settimane per battere le mani, contare le parole, unire e togliere sillabe e trovare quella che si ripete.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:long-and-short-words",
+     "types": [
+      "K-904"
+     ],
+     "title": "Parole lunghe e parole corte",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "title": "Conta le sillabe e ordina le parole",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:count-syllables",
+     "id": "batti-le-mani-quante-volte",
+     "types": [
+      "K-541"
+     ],
+     "title": "Batti le mani: quante volte?",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:how-many-words",
+     "types": [
+      "K-911"
+     ],
+     "title": "Quante parole? Un gettone per ogni parola",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:syllable-blend-take-away-swap",
+     "types": [
+      "K-912"
+     ],
+     "title": "Unisco e cambio una sillaba",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:same-syllable",
+     "types": [
+      "K-111"
+     ],
+     "title": "La stessa sillaba: MA di mano, MA di mare",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:two-words-make-one",
+     "types": [
+      "K-915"
+     ],
+     "title": "Due parole ne fanno una: portaombrelli",
+     "line": "INF25.4.C3"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-pregrafismo",
+   "slug": "pregrafismo-scuola-infanzia-5-anni",
+   "title": "Pregrafismo: linee, onde e cerchi",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Pregrafismo 5 anni: schede da stampare e percorsi",
+   "metaDescription": "Pregrafismo per l’ultimo anno dell’infanzia: {L} attività in {W} settimane con percorsi, linee, onde, spirali e disegni da completare, per una mano sicura.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:left-to-right",
+     "types": [
+      "K-917"
+     ],
+     "title": "Da sinistra a destra: la strada della scrittura",
+     "line": "INF25.4.O6"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-236",
+      "K-244"
+     ],
+     "title": "Percorsi e linee dritte",
+     "line": "INF25.4.C6 INF25.F16"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "croci-cerchi-quadrati-e-triangoli",
+     "types": [
+      "K-385",
+      "K-386"
+     ],
+     "title": "Croci, cerchi, quadrati e triangoli",
+     "line": "INF25.4.C6 INF25.F16"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "onde-occhielli-e-spirali",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "title": "Onde, occhielli e spirali",
+     "line": "INF25.4.C6 INF25.F16"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "montagne-a-zigzag-e-onde-del",
+     "types": [
+      "K-423",
+      "K-431"
+     ],
+     "title": "Montagne a zigzag e onde del mare",
+     "line": "INF25.4.C6 INF25.F16"
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "id": "completa-e-collega-i-disegni",
+     "types": [
+      "K-387",
+      "K-428"
+     ],
+     "title": "Completa e collega i disegni",
+     "line": "INF25.4.C6 INF25.F16"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-nome",
+   "slug": "scrivere-il-mio-nome-infanzia",
+   "title": "Il mio nome e i nomi degli altri",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Scrivo il mio nome: attività infanzia 5 anni",
+   "metaDescription": "Il nome proprio nella scuola dell’infanzia: {L} attività in {W} settimane per riconoscere le lettere del proprio nome, scriverlo in stampato maiuscolo e batterlo.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "title": "Il mio nome: quante lettere, quante sillabe",
+     "line": "INF25.F16 INF25.4.C5"
+    },
+    {
+     "point": "K:letter-formation",
+     "id": "scrivo-il-mio-nome",
+     "types": [
+      "K-523"
+     ],
+     "title": "Scrivo il mio nome",
+     "line": "INF25.F16"
+    },
+    {
+     "point": "K:write-my-name",
+     "id": "le-lettere-che-sono-mie",
+     "types": [
+      "K-921"
+     ],
+     "title": "Le lettere che sono mie",
+     "line": "INF25.F16 INF25.4.C5"
+    },
+    {
+     "point": "K:type-my-name",
+     "types": [
+      "K-169"
+     ],
+     "title": "Il mio nome sulla tastiera",
+     "line": "INF25.F16 INF25.4.O6"
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-342"
+     ],
+     "title": "Mi presento: le mie cose preferite",
+     "line": "INF25.4.O3 INF25.F14"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-parole",
+   "slug": "parole-nuove-infanzia-5-anni",
+   "title": "Parole, contrari e famiglie di cose",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lessico scuola dell’infanzia, 5 anni: schede",
+   "metaDescription": "Arricchire il lessico a 5 anni: {L} attività in {W} settimane con categorie, contrari, parole con due significati, verbi da mimare e parole dei libri.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:category-sort",
+     "types": [
+      "K-235",
+      "K-042"
+     ],
+     "title": "Metti in ordine: animali, frutta, vestiti",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:category-odd-one-out",
+     "types": [
+      "K-043"
+     ],
+     "title": "Quale è diverso? Trova l’intruso",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:opposites",
+     "types": [
+      "K-351"
+     ],
+     "title": "I contrari con i disegni",
+     "line": "INF25.4.O2"
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "K-909"
+     ],
+     "title": "Una parola, due figure",
+     "line": "INF25.4.O2"
+    },
+    {
+     "point": "K:act-out-verbs",
+     "types": [
+      "K-935"
+     ],
+     "title": "Striscio, saltello, trotto: mimo i verbi",
+     "line": "INF25.4.O2"
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-928"
+     ],
+     "title": "Indovina che cos’è: io descrivo",
+     "line": "INF25.4.C1"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-teatro",
+   "slug": "teatro-dei-burattini-infanzia",
+   "title": "Il teatro dei burattini: chi parla?",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Teatro e fiabe nella scuola dell’infanzia, 5 anni",
+   "metaDescription": "Teatro e fiabe per i 5 anni: {L} attività in {W} settimane con i burattini, i personaggi delle fiabe, le emozioni e due storie con un lupo da confrontare.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:tale-characters",
+     "types": [
+      "K-121"
+     ],
+     "title": "Chi sono? I personaggi delle fiabe",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:characters-in-a-play",
+     "types": [
+      "K-944"
+     ],
+     "title": "Chi parla? Recito Cappuccetto Rosso",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:character-feelings",
+     "types": [
+      "K-113"
+     ],
+     "title": "Come si sente? Che cosa vuole?",
+     "line": "INF25.1.O1 INF25.4.O3"
+    },
+    {
+     "point": "K:compare-two-stories",
+     "types": [
+      "K-943"
+     ],
+     "title": "Due storie con un lupo: uguale o diverso?",
+     "line": "INF25.4.C2"
+    },
+    {
+     "point": "K:picture-talk",
+     "types": [
+      "K-083"
+     ],
+     "title": "Che cosa racconta la figura?",
+     "line": "INF25.4.O1 INF25.4.C1"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-suoni",
+   "slug": "primi-suoni-infanzia-5-anni",
+   "title": "Il suono che comincia la parola",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Suoni iniziali: giochi fonologici, infanzia 5 anni",
+   "metaDescription": "Consapevolezza fonologica a 5 anni: {L} attività in {W} settimane per sentire il primo suono, trovare parole che cominciano uguale e giocare con il robot.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "con-quale-suono-comincia",
+     "types": [
+      "K-221",
+      "K-228"
+     ],
+     "title": "Con quale suono comincia?",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "lo-stesso-suono-all-inizio",
+     "types": [
+      "K-535"
+     ],
+     "title": "Lo stesso suono all’inizio?",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "a-o-o-ascolto-la-prima",
+     "types": [
+      "K-328"
+     ],
+     "title": "A o O? Ascolto la prima vocale",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-908"
+     ],
+     "title": "La lingua del robot: che parola è?",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:push-the-sounds",
+     "types": [
+      "K-916"
+     ],
+     "title": "Un gettone per ogni suono",
+     "line": "INF25.F20"
+    },
+    {
+     "point": "K:label-first-sounds",
+     "types": [
+      "K-883"
+     ],
+     "title": "Cartellini: scrivo il suono che sento",
+     "line": "INF25.F20 INF25.F16"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-libri",
+   "slug": "libri-e-scritte-intorno-a-me-infanzia",
+   "title": "Libri e scritte intorno a me",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Libri e scritte: verso la lettura, infanzia 5 anni",
+   "metaDescription": "Un primo incontro con libri e scritte a 5 anni: {L} attività in {W} settimane su insegne, copertine, parole nella frase, libri di storie e libri che spiegano.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:print-around-us",
+     "types": [
+      "K-905"
+     ],
+     "title": "Le scritte intorno a me: insegne e cartelli",
+     "line": "INF25.4.O6 INF25.F16"
+    },
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-925"
+     ],
+     "title": "Il libro: copertina, titolo, autore",
+     "line": "INF25.4.O6 INF25.F16"
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-918"
+     ],
+     "title": "Una parola detta, una parola scritta",
+     "line": "INF25.4.O6 INF25.F16"
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "title": "Libro di storie o libro che spiega?",
+     "line": "INF25.4.O6"
+    },
+    {
+     "point": "K:choose-a-book-and-read",
+     "types": [
+      "K-951"
+     ],
+     "title": "Il mio libro preferito e perché",
+     "line": "INF25.4.O6 INF25.F4 INF25.4.C1"
+    },
+    {
+     "point": "K:numbered-steps-how-to",
+     "types": [
+      "K-947"
+     ],
+     "title": "Leggo una ricetta con le figure",
+     "line": "INF25.4.O6"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-racconto",
+   "slug": "racconto-e-scrivo-a-modo-mio-infanzia",
+   "title": "Racconto e scrivo a modo mio",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Racconto e scrittura spontanea, infanzia 5 anni",
+   "metaDescription": "Raccontare e scrivere a modo proprio a 5 anni: {L} attività in {W} settimane, dalla mano che racconta al testo dettato alla maestra, al biglietto e alla lista.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-927"
+     ],
+     "title": "La mano che racconta: chi, dove, quando",
+     "line": "INF25.F14"
+    },
+    {
+     "point": "K:say-what-i-did",
+     "types": [
+      "K-118"
+     ],
+     "title": "Sto per fare, faccio, ho fatto",
+     "line": "INF25.4.C1"
+    },
+    {
+     "point": "K:dictate-a-story",
+     "types": [
+      "K-907"
+     ],
+     "title": "Io detto, tu scrivi: il mio primo testo",
+     "line": "INF25.4.C2 INF25.F14 INF25.4.C5"
+    },
+    {
+     "point": "K:write-for-a-reason",
+     "types": [
+      "K-879"
+     ],
+     "title": "Scrivo a modo mio: la lista e il biglietto",
+     "line": "INF25.4.C5 INF25.F16"
+    },
+    {
+     "point": "K:make-the-sentence-longer",
+     "types": [
+      "K-937"
+     ],
+     "title": "Dico di più: perché, per, quando",
+     "line": "INF25.4.C1 INF25.4.O1"
+    }
+   ]
+  },
+  {
+   "id": "itk-ita-lingue",
+   "slug": "tante-lingue-e-verso-la-prima-infanzia",
+   "title": "Tante lingue, un anno insieme",
+   "grade": "K",
+   "subject": "literacy",
+   "metaTitle": "Lingue del mondo e saluti: infanzia 5 anni, giugno",
+   "metaDescription": "Fine anno nella scuola dell’infanzia: {L} attività in {W} settimane con le parole delle lingue di casa, una canzone in figure e il libro da portare in classe prima.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-906"
+     ],
+     "title": "Una cosa, tante lingue",
+     "line": "INF25.4.O5 INF25.4.C4 INF25.F15"
+    },
+    {
+     "point": "K:same-tale-two-languages",
+     "types": [
+      "K-122"
+     ],
+     "title": "La stessa filastrocca in due lingue",
+     "line": "INF25.4.C4 INF25.4.O5 INF25.F15"
+    },
+    {
+     "point": "K:share-and-celebrate",
+     "types": [
+      "K-881"
+     ],
+     "title": "Mostro il mio lavoro: la festa dei grandi",
+     "line": "INF25.1.C3 INF25.F14"
+    },
+    {
+     "point": "K:class-thank-you-note",
+     "types": [
+      "K-880"
+     ],
+     "title": "Un grazie a chi ci ha aiutato",
+     "line": "INF25.4.C5 INF25.F16"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "itk-ita-accoglienza",
+   "itk-ita-orecchie",
+   "itk-ita-filastrocche",
+   "itk-ita-storie",
+   "itk-ita-sillabe",
+   "itk-ita-pregrafismo",
+   "itk-ita-nome",
+   "itk-ita-parole",
+   "itk-ita-teatro",
+   "itk-ita-suoni",
+   "itk-ita-libri",
+   "itk-ita-racconto",
+   "itk-ita-lingue"
+  ]
+ }
+}

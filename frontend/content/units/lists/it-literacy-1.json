@@ -1,0 +1,1620 @@
+{
+ "$comment": "Classe prima, italiano: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025, italiano. See docs/daily-teaching-system/year/YEAR-ADAPT.it.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"gn\"): the builder turns it into \"prefer\" slugs. \"books\" names the libretti of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "it1-ita-vocali",
+   "slug": "vocali-classe-prima",
+   "title": "Benvenuti in prima: le vocali",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Le vocali in classe prima: schede e UDA di italiano",
+   "metaDescription": "Le vocali in classe prima: {L} lezioni in {W} settimane per impugnare bene la matita, ascoltare il suono iniziale e scrivere A, E, I, O, U in stampato maiuscolo.",
+   "weeks": 2,
+   "books": "Ancora nessun libretto: l’insegnante legge ad alta voce.",
+   "points": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "title": "Le nostre regole per parlare e ascoltare",
+     "line": "ITA25.C5 CIV.3.1"
+    },
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "title": "Seduto bene, con la matita in mano",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "title": "Le vocali A, E, O",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "le-vocali-i-e-u",
+     "types": [
+      "G1-711"
+     ],
+     "title": "Le vocali I e U",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-571"
+     ],
+     "title": "Tombola dei suoni iniziali",
+     "line": "ITA25.C1"
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-257"
+     ],
+     "title": "Ripasso le vocali A E I O U",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-533"
+     ],
+     "title": "Coloro le vocali",
+     "line": "ITA25.C3"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-parlare",
+   "slug": "ascoltare-e-parlare-classe-prima",
+   "title": "Ci ascoltiamo e ci raccontiamo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Ascolto e parlato in classe prima: UDA di italiano",
+   "metaDescription": "Ascolto e parlato in classe prima: {L} lezioni in una settimana per raccontare con un oggetto, seguire consegne a voce, fare domande e ascoltare una storia.",
+   "weeks": 1,
+   "books": "Ancora nessun libretto: l’insegnante legge ad alta voce.",
+   "points": [
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "title": "Mostro e racconto: il mio oggetto",
+     "line": "ITA25.C6 ITA25.6.2"
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "title": "Fai quello che dico: consegne a voce",
+     "line": "ITA25.6.1"
+    },
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "title": "Le mie lingue: il ritratto delle lingue",
+     "line": "CIV.1.3 ITA25.C4"
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ],
+     "title": "Non ho capito: come lo chiedo?",
+     "line": "ITA25.6.2"
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "title": "Parliamo del libro: prima, durante, dopo",
+     "line": "ITA25.C4 ITA25.C5"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-m-l-s-n",
+   "slug": "sillabe-m-l-s-n-classe-prima",
+   "title": "Le lettere M, L, S, N e le prime sillabe",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sillabe MA, LA, SA, NA in classe prima: schede",
+   "metaDescription": "Le prime sillabe in classe prima: {L} lezioni in {W} settimane con M, L, S, N in stampato maiuscolo, i suoni da unire e i primi libretti da leggere da soli.",
+   "weeks": 2,
+   "books": "tappa 2: La mela · Lia mima · È mia! · Io e il mulo · Il miele · Il melo; tappa 3: Nina · Il leone suona · Sole, sole! · Le mani · Siamo sei · Il naso",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "m-e-l-mela-luna",
+     "types": [
+      "G1-714"
+     ],
+     "title": "M e L: mela, luna",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-683"
+     ],
+     "title": "Dai suoni alla sillaba: MMM…A, MA",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "s-e-n-sole-nave",
+     "types": [
+      "G1-716"
+     ],
+     "title": "S e N: sole, nave",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-318"
+     ],
+     "title": "Una casella per ogni suono",
+     "line": "ITA25.C1"
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "types": [
+      "G1-712"
+     ],
+     "title": "Parole da riconoscere: È, IL, UN, NON",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "G1-713"
+     ],
+     "title": "Leggo le mie prime parole",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-2-3"
+     },
+     "title": "I miei primi libretti: tappe 2 e 3",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-rime",
+   "slug": "rime-e-filastrocche-classe-prima",
+   "title": "Rime, conte e indovinelli",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Filastrocche e rime in classe prima: schede",
+   "metaDescription": "Filastrocche e rime in classe prima: {L} lezioni in una settimana con parole in rima, conte per giocare, indovinelli, sillabe da battere e una poesia a memoria.",
+   "weeks": 1,
+   "books": "si rileggono i libretti delle tappe 2 e 3",
+   "points": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "title": "Parole in rima: trova la rima",
+     "line": "ITA25.9.1 ITA25.3.1"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "completa-la-filastrocca",
+     "types": [
+      "G1-344"
+     ],
+     "title": "Completa la filastrocca",
+     "line": "ITA25.9.1 ITA25.3.1"
+    },
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "title": "Facciamo la conta: ambarabà ciccì coccò",
+     "line": "ITA25.9.1"
+    },
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "title": "Indovina indovinello: che cos’è?",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-313"
+     ],
+     "title": "Batti le mani: sillabe e suoni",
+     "line": "ITA25.3.2"
+    },
+    {
+     "point": "1:rhyming",
+     "id": "piove-piove-leggo-e-recito-una",
+     "types": [
+      "G1-736"
+     ],
+     "title": "Piove, piove: leggo e recito una filastrocca",
+     "line": "ITA25.9.1 ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-r-v-p-t",
+   "slug": "sillabe-r-v-p-t-classe-prima",
+   "title": "Le lettere R, V, P, T",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sillabe con R, V, P e T: schede classe prima",
+   "metaDescription": "Leggere e scrivere in classe prima: {L} lezioni in {W} settimane con R, V, P, T, le sillabe da unire, il primo dettato di sillabe e nuovi libretti da leggere.",
+   "weeks": 2,
+   "books": "tappa 4: Un rumore · La nave va · La neve · La vela · Il vaso · Vieni!; tappa 5: Il lupo e il topo · Piove! · In mare · Il pirata · La moto · Una pera",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "r-e-v-rana-vaso",
+     "types": [
+      "G1-719"
+     ],
+     "title": "R e V: rana, vaso",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "p-e-t-pane-topo",
+     "types": [
+      "G1-720"
+     ],
+     "title": "P e T: pane, topo",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "unisci-le-sillabe-e-scrivi-la",
+     "types": [
+      "G1-331"
+     ],
+     "title": "Unisci le sillabe e scrivi la parola",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231",
+      "K-224"
+     ],
+     "title": "Costruisci la parola, trova il suono che manca",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:sound-dictation",
+     "types": [
+      "G1-163"
+     ],
+     "title": "Dettato di sillabe: scrivo quello che sento",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "parole-da-riconoscere-in-si-con",
+     "types": [
+      "G1-717"
+     ],
+     "title": "Parole da riconoscere: IN, SÌ, CON, PAPÀ",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappe-4-e",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-4-5"
+     },
+     "title": "I miei libretti: tappe 4 e 5",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-f-d-b-z",
+   "slug": "sillabe-f-d-b-z-classe-prima",
+   "title": "Le lettere F, D, B, Z",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Sillabe con F, D, B e Z: schede classe prima",
+   "metaDescription": "Le ultime consonanti in stampato maiuscolo: {L} lezioni in {W} settimane con F, D, B, Z, i suoni che si somigliano, il dettato di parole e le prime frasi lette.",
+   "weeks": 2,
+   "books": "tappa 6: Il dono · Fido, dove sono? · Il nido · La foto · La fata · Il fiume; tappa 7: È buio · Lo zaino · Un abete · La banana · Zii e zie · La biro",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "f-e-d-foglia-dado",
+     "types": [
+      "G1-724"
+     ],
+     "title": "F e D: foglia, dado",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "b-e-z-barca-zaino",
+     "types": [
+      "G1-725"
+     ],
+     "title": "B e Z: barca, zaino",
+     "line": "ITA25.2.1 ITA25.2.2"
+    },
+    {
+     "point": "1:similar-sounds",
+     "types": [
+      "G1-699"
+     ],
+     "title": "V o F? P o B? T o D? M o N?",
+     "line": "ITA25.C1"
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-723"
+     ],
+     "title": "Dettato di parole: ascolto e scrivo",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "cerchia-la-sillaba-leggi-la-tabella",
+     "types": [
+      "G1-330",
+      "G1-332"
+     ],
+     "title": "Cerchia la sillaba, leggi la tabella",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "leggi-a-pezzi-e-trova-il",
+     "types": [
+      "G1-334"
+     ],
+     "title": "Leggi a pezzi e trova il disegno",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappe-6-e",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-6-7"
+     },
+     "title": "I miei libretti: tappe 6 e 7",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-storie-inverno",
+   "slug": "storie-d-inverno-classe-prima",
+   "title": "Storie d’inverno: ascolto, racconto, recito",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Storie e poesie d’inverno in classe prima: UDA",
+   "metaDescription": "Storie d’inverno in classe prima: {L} lezioni in {W} settimane per ascoltare, riordinare le vignette, imparare una poesia e scrivere un biglietto d’auguri.",
+   "weeks": 2,
+   "books": "livello A: Dove sei? · In fattoria · La mia bici · La spesa · Fa freddo · Al parco · La mia famiglia; livello B: Il presepe · È sera; si legge con aiuto",
+   "points": [
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "title": "Ascolto una storia e tengo a mente",
+     "line": "ITA25.C5 ITA25.7.2"
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-400",
+      "G1-401"
+     ],
+     "title": "Prima, poi, alla fine: metto in ordine",
+     "line": "ITA25.6.3"
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "title": "La cicala e la formica: che cosa insegna?",
+     "line": "ITA25.7.2 ITA25.C6"
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "title": "Imparo una poesia a memoria: Stella stellina",
+     "line": "ITA25.9.1"
+    },
+    {
+     "point": "1:greeting-card",
+     "types": [
+      "G1-006"
+     ],
+     "title": "Scrivo un biglietto d’auguri",
+     "line": "ITA25.8.2"
+    },
+    {
+     "point": "1:show-a-story-your-way",
+     "types": [
+      "G1-804"
+     ],
+     "title": "Racconto la storia a modo mio",
+     "line": "ITA25.C6 ITA25.6.3"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-minuscolo",
+   "slug": "stampato-minuscolo-classe-prima",
+   "title": "Lo stampato minuscolo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Stampato minuscolo in classe prima: schede e UDA",
+   "metaDescription": "Dallo stampato maiuscolo al minuscolo in classe prima: {L} lezioni in una settimana per abbinare le lettere, distinguere b, d e p, leggere al, in, per.",
+   "weeks": 1,
+   "books": "tappa 8: Un orso? · Il dente · Il vento · La talpa · Sul ponte · Il verme",
+   "points": [
+    {
+     "point": "K:letter-case",
+     "types": [
+      "K-222"
+     ],
+     "title": "Maiuscolo e minuscolo: abbina le lettere",
+     "line": "ITA25.2.2"
+    },
+    {
+     "point": "K:letter-case",
+     "id": "una-parola-tre-vestiti-mela-mela",
+     "types": [
+      "K-115"
+     ],
+     "title": "Una parola, tre vestiti: MELA, mela, mela",
+     "line": "ITA25.2.2"
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "G1-726"
+     ],
+     "title": "b, d, p: non le confondo più",
+     "line": "ITA25.2.2"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "sillabe-che-si-chiudono-al-on",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "sillabe-chiuse"
+     },
+     "title": "Sillabe che si chiudono: al, on, or, vol",
+     "line": "ITA25.2.2 ITA25.3.2"
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "abbina-parola-e-immagine",
+     "types": [
+      "K-225"
+     ],
+     "title": "Abbina parola e immagine",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-8-in",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-8"
+     },
+     "title": "I miei libretti: tappa 8, in minuscolo",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-c-g",
+   "slug": "suoni-c-e-g-classe-prima",
+   "title": "C e G: suoni duri e suoni dolci",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "CA CO CU, CI CE e GHI GHE: schede classe prima",
+   "metaDescription": "I suoni di C e G in classe prima: {L} lezioni in {W} settimane su ca, co, cu, chi, che, ci, ce, ga, go, gu, ghi, ghe, gi, ge, con schede dei suoni e un dettato.",
+   "weeks": 2,
+   "books": "tappa 9: La lumaca · La chiave · Il gufo · Al lago · Il camion · Il mago; tappa 10: Il gelato · Il pulcino · Una magia · La valigia · Il girino · Il bacio",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ca-co-cu-chi-che-casa",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ca-co-cu-chi-che"
+     },
+     "title": "CA, CO, CU, CHI, CHE: casa, chiave",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ga-go-gu-ghi-ghe-gatto",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ga-go-gu-ghi-ghe"
+     },
+     "title": "GA, GO, GU, GHI, GHE: gatto, ghiro",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "ci-ce-cia-cio-ciu-cesto",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "ci-ce-cia-cio-ciu"
+     },
+     "title": "CI, CE, CIA, CIO, CIU: cesto, ciabatta",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "gi-ge-gia-gio-giu-gelato",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "gi-ge-gia-gio-giu"
+     },
+     "title": "GI, GE, GIA, GIO, GIU: gelato, giostra",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letters-that-change-sound",
+     "types": [
+      "G1-056"
+     ],
+     "title": "La lettera accanto cambia il suono: C e G",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:dictation",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "c-g"
+     },
+     "title": "Dettato: parole con C e G",
+     "line": "ITA25.3.1 ITA25.2.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappe-9-e",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-9-10"
+     },
+     "title": "I miei libretti: tappe 9 e 10",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-corsivo",
+   "slug": "corsivo-classe-prima",
+   "title": "Scrivo in corsivo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Corsivo in classe prima: schede delle lettere e UDA",
+   "metaDescription": "Il corsivo in classe prima: {L} lezioni in {W} settimane per partire dal punto giusto, scrivere le lettere per gesti, unirle e copiare senza errori.",
+   "weeks": 2,
+   "books": "si rileggono i libretti delle tappe 8, 9 e 10; livello C a turno con l’insegnante",
+   "points": [
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "title": "Parto dal punto giusto e seguo la riga",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:cursive-letters",
+     "types": [
+      "K-116"
+     ],
+     "units": {
+      "K-116": "i-u-t-r-s"
+     },
+     "title": "Lettere corsive che salgono: i, u, t, r, s",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "lettere-corsive-rotonde-c-a-o",
+     "types": [
+      "K-116"
+     ],
+     "units": {
+      "K-116": "c-a-o-d-g-q"
+     },
+     "title": "Lettere corsive rotonde: c, a, o, d, g, q",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "lettere-corsive-con-l-occhiello-e",
+     "types": [
+      "K-116"
+     ],
+     "units": {
+      "K-116": "e-l-b-h-f"
+     },
+     "title": "Lettere corsive con l’occhiello: e, l, b, h, f",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:cursive-letters",
+     "id": "lettere-corsive-a-ponti-m-n",
+     "types": [
+      "K-116"
+     ],
+     "units": {
+      "K-116": "m-n-v-z-p"
+     },
+     "title": "Lettere corsive a ponti: m, n, v, z, p",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "K:cursive-joins",
+     "types": [
+      "K-117"
+     ],
+     "units": {
+      "K-117": "o-b-v-r"
+     },
+     "title": "Unisco le lettere corsive: le parole intere",
+     "line": "ITA25.2.1"
+    },
+    {
+     "point": "1:copy-words-and-sentences",
+     "types": [
+      "G1-054"
+     ],
+     "units": {
+      "G1-054": "corsivo"
+     },
+     "title": "Copio senza errori: leggo, copro, scrivo",
+     "line": "ITA25.2.1 ITA25.C9"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-frasi",
+   "slug": "la-frase-classe-prima",
+   "title": "La frase: leggo, capisco, scrivo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "La frase in classe prima: schede e UDA di italiano",
+   "metaDescription": "La frase in classe prima: {L} lezioni in {W} settimane per lasciare gli spazi, riordinare una frase, leggere ed eseguire, scrivere la frase di una figura.",
+   "weeks": 2,
+   "books": "livello C: Che cosa punge? · Una lettera · Cric, cric! · A ricreazione · Il temporale · Il gatto parla · È Carnevale!",
+   "points": [
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "title": "Uno spazio tra una parola e l’altra",
+     "line": "ITA25.C9"
+    },
+    {
+     "point": "K:capital-letter",
+     "types": [
+      "G1-718"
+     ],
+     "title": "Leggo la frase: maiuscola e punto",
+     "line": "ITA25.4.1 ITA25.7.1"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-501"
+     ],
+     "title": "È una frase? Sì o no",
+     "line": "ITA25.4.1 ITA25.C9"
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "id": "riordina-la-frase",
+     "types": [
+      "G1-249",
+      "G1-302"
+     ],
+     "title": "Riordina la frase",
+     "line": "ITA25.C7"
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-242",
+      "G1-341"
+     ],
+     "title": "Leggo e coloro, leggo e controllo",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "title": "Scrivo una frase per la figura",
+     "line": "ITA25.C9 ITA25.8.2"
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-366"
+     ],
+     "title": "Completa la frase con la parola giusta",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-375"
+     ],
+     "title": "Chi? Che cosa? Dove? Le domande della frase",
+     "line": "ITA25.6.2 ITA25.7.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-gn-gli-sc",
+   "slug": "gn-gli-sc-classe-prima",
+   "title": "GN, GLI, SC: suoni difficili",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "GN, GLI, SC in classe prima: schede dei suoni e UDA",
+   "metaDescription": "GN, GLI e SC in classe prima: {L} lezioni in una settimana con le schede dei suoni, le parole da leggere, il dettato e i libretti Il ragno, Il pesce, La sciarpa.",
+   "weeks": 1,
+   "books": "tappa 11: Il ragno · Il pesce · Il sogno · La sciarpa · In montagna · Lo gnomo",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "gn-gnomo-ragno-cigno",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "gn"
+     },
+     "title": "GN: gnomo, ragno, cigno",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "gli-foglia-coniglio-maglia",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "gli"
+     },
+     "title": "GLI: foglia, coniglio, maglia",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "sci-sce-o-schi-sche-pesce",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "sc"
+     },
+     "title": "SCI, SCE o SCHI, SCHE? Pesce, maschera",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "title": "Suoni difficili: gn, gli, sc",
+     "line": "ITA25.3.1 ITA25.7.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leggo-con-gn-gli-e-sc",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "gn-gli-sc"
+     },
+     "title": "Leggo con GN, GLI e SC",
+     "line": "ITA25.7.1 ITA25.7.2"
+    },
+    {
+     "point": "1:dictation",
+     "id": "dettato-parole-con-gn-gli-sc",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "gn-gli-sc"
+     },
+     "title": "Dettato: parole con GN, GLI, SC",
+     "line": "ITA25.3.1 ITA25.2.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-11",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-11"
+     },
+     "title": "I miei libretti: tappa 11",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-qu-cu",
+   "slug": "qu-cu-cqu-classe-prima",
+   "title": "QU, CU, CQU: quadro, cuore, acqua",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "QU, CU e CQU in classe prima: schede e regole",
+   "metaDescription": "QU, CU e CQU in classe prima: {L} lezioni in una settimana con la scheda dei suoni, la famiglia di acqua, i numeri cinque e quindici, un testo e un dettato.",
+   "weeks": 1,
+   "books": "tappa 12: Un aquilone · Il cuoco · Un acquario · La quercia · Quando piove · Acqua!",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "qu-quadro-aquila-cinque",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "qu"
+     },
+     "title": "QU: quadro, aquila, cinque",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "cuore-con-la-c-acqua-con",
+     "types": [
+      "G1-051"
+     ],
+     "units": {
+      "G1-051": "cu-cqu"
+     },
+     "title": "CUORE con la C, ACQUA con CQU",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leggo-una-storia-il-cuoco-e",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "qu-cu-cqu"
+     },
+     "title": "Leggo una storia: Il cuoco e i cinque pesci",
+     "line": "ITA25.7.1 ITA25.7.2"
+    },
+    {
+     "point": "1:dictation",
+     "id": "dettato-parole-con-qu-cu-cqu",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "qu-cu-cqu"
+     },
+     "title": "Dettato: parole con QU, CU, CQU",
+     "line": "ITA25.3.1 ITA25.2.1"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-12",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-12"
+     },
+     "title": "I miei libretti: tappa 12",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-doppie",
+   "slug": "doppie-classe-prima",
+   "title": "Le doppie: palla, gatto, pizza",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Le doppie in classe prima: schede e giochi di ascolto",
+   "metaDescription": "Le doppie in classe prima: {L} lezioni in una settimana per sentire la doppia, distinguere pala e palla, dividere in sillabe, leggere e scrivere.",
+   "weeks": 1,
+   "books": "tappa 13: Sul tetto · La pizza · Il cappello · Il bottone · La coccinella · Il gattino",
+   "points": [
+    {
+     "point": "1:first-double-consonants",
+     "types": [
+      "G1-806"
+     ],
+     "title": "Sento la doppia: gatto, palla, pizza",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:tuli-tuuli-tulli",
+     "types": [
+      "G1-005"
+     ],
+     "title": "Pala o palla? Una lettera cambia tutto",
+     "line": "ITA25.3.1 ITA25.C1"
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "divido-in-sillabe-gat-to-pal",
+     "types": [
+      "G1-305",
+      "G1-325"
+     ],
+     "title": "Divido in sillabe: gat-to, pal-la",
+     "line": "ITA25.3.2"
+    },
+    {
+     "point": "1:dictation",
+     "id": "dettato-parole-con-le-doppie",
+     "types": [
+      "G1-053"
+     ],
+     "units": {
+      "G1-053": "doppie"
+     },
+     "title": "Dettato: parole con le doppie",
+     "line": "ITA25.3.1 ITA25.2.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leggo-una-storia-pippo-e-il",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "doppie"
+     },
+     "title": "Leggo una storia: Pippo e il cappello",
+     "line": "ITA25.7.1 ITA25.7.2"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-13",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-13"
+     },
+     "title": "I miei libretti: tappa 13",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-gruppi",
+   "slug": "gruppi-consonantici-classe-prima",
+   "title": "Due e tre consonanti insieme: treno, strega",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Gruppi consonantici TR, BR, ST, STR: classe prima",
+   "metaDescription": "I gruppi consonantici in classe prima: {L} lezioni in una settimana con tr, br, dr, gr, st, sp, str, le sillabe da leggere, un testo breve e i libretti.",
+   "weeks": 1,
+   "books": "tappa 14: Un mostro · Il treno parte · A scuola presto · Il drago · La festa · Le stelle",
+   "points": [
+    {
+     "point": "1:blends-start",
+     "types": [
+      "G1-715"
+     ],
+     "title": "TR, BR, ST, STR: sento tutte le consonanti",
+     "line": "ITA25.C1 ITA25.7.1"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "sillabe-complesse-leggo-a-voce-alta",
+     "types": [
+      "G1-333"
+     ],
+     "title": "Sillabe complesse: leggo a voce alta",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "leggo-una-storia-la-festa-del",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "gruppi"
+     },
+     "title": "Leggo una storia: La festa del drago",
+     "line": "ITA25.7.1 ITA25.7.2"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappa-14",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-14"
+     },
+     "title": "I miei libretti: tappa 14",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-nomi",
+   "slug": "nomi-e-articoli-classe-prima",
+   "title": "Nomi e articoli: il, lo, la, uno, tanti",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Nomi e articoli in classe prima: schede e UDA",
+   "metaDescription": "Nomi e articoli in classe prima: {L} lezioni in {W} settimane per trovare nomi e verbi, scegliere il, lo, la, i, gli, le e passare da uno a tanti con le figure.",
+   "weeks": 2,
+   "books": "livello D: La gita al fiume · L’uccellino · Il bagno della bambola · La lanterna · Un posto a tavola · Il vicino",
+   "points": [
+    {
+     "point": "1:word-classes",
+     "types": [
+      "G1-293"
+     ],
+     "title": "Nomi e verbi: chi è e che cosa fa",
+     "line": "ITA25.C7"
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-306",
+      "K-307"
+     ],
+     "title": "Quale articolo? Il, lo, la",
+     "line": "ITA25.C7"
+    },
+    {
+     "point": "1:articles",
+     "types": [
+      "G1-292"
+     ],
+     "title": "Ordina le parole per articolo",
+     "line": "ITA25.C7 ITA25.C3"
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-287",
+      "K-302"
+     ],
+     "title": "Uno e tanti: gatto, gatti",
+     "line": "ITA25.C7"
+    },
+    {
+     "point": "1:agreement-chain",
+     "types": [
+      "G1-057"
+     ],
+     "title": "La catena: un gatto nero, due gatti neri",
+     "line": "ITA25.C7 ITA25.C9"
+    },
+    {
+     "point": "1:who-does-the-action",
+     "types": [
+      "G1-061"
+     ],
+     "units": {
+      "G1-061": "presente"
+     },
+     "title": "Io salto, tu salti, lei salta",
+     "line": "ITA25.C7 ITA25.5"
+    },
+    {
+     "point": "1:pronouns",
+     "types": [
+      "G1-352"
+     ],
+     "title": "Io, tu, lui, lei, noi, voi, loro",
+     "line": "ITA25.C7"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-h-accento-apostrofo",
+   "slug": "h-accento-apostrofo-classe-prima",
+   "title": "H, accento, apostrofo",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Ho o o, è o e, l’apostrofo in classe prima: schede",
+   "metaDescription": "H, accento e apostrofo in classe prima: {L} lezioni in {W} settimane per scrivere è ed e, ho e o, c’è e ci sono, leggere l’ape e un po’ e fare un piccolo dettato.",
+   "weeks": 2,
+   "books": "tappa 15: L’ombrello · Un po’ di sale · Dov’è l’altra? · Perché? · Ho un segreto · L’eco; tappa 16: Il taxi · Il koala · Il robot in cucina · Un kiwi per Walter · Karim fa karate · Un film in salotto",
+   "points": [
+    {
+     "point": "1:accents",
+     "types": [
+      "G1-059"
+     ],
+     "title": "È con l’accento, e senza accento",
+     "line": "ITA25.3.1 ITA25.4.2"
+    },
+    {
+     "point": "1:to-be-and-to-have",
+     "types": [
+      "G1-062"
+     ],
+     "units": {
+      "G1-062": "avere"
+     },
+     "title": "Io ho, tu hai, lui ha: il verbo avere",
+     "line": "ITA25.3.1 ITA25.C7"
+    },
+    {
+     "point": "3:homophones",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "ho-o"
+     },
+     "title": "Ho o o? Ha o a? Hanno o anno?",
+     "line": "ITA25.3.1"
+    },
+    {
+     "point": "1:there-is-there-are",
+     "needs": "it-literacy-1",
+     "title": "C’è o ci sono? Guardo la stanza",
+     "line": "ITA25.3.1 ITA25.C9"
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "l-apostrofo-leggo-l-ape-l",
+     "types": [
+      "G1-052"
+     ],
+     "units": {
+      "G1-052": "apostrofo"
+     },
+     "title": "L’apostrofo: leggo l’ape, l’uva, l’orso",
+     "line": "ITA25.3.1 ITA25.7.1 ITA25.4.2"
+    },
+    {
+     "point": "K:read-decodable-text",
+     "id": "i-miei-libretti-tappe-15-e",
+     "types": [
+      "K-628"
+     ],
+     "units": {
+      "K-628": "tappa-15-16"
+     },
+     "title": "I miei libretti: tappe 15 e 16",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-leggere-storie",
+   "slug": "leggere-storie-classe-prima",
+   "title": "Leggo storie: chi, dove, che cosa",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Leggere e capire una storia in classe prima: schede",
+   "metaDescription": "Leggere e capire storie in classe prima: {L} lezioni in {W} settimane su personaggi, luoghi e fatti, parole difficili, letture ripetute e un piccolo teatro.",
+   "weeks": 2,
+   "books": "livello D: Il mercatino · I pompieri a scuola · La semina · Il primo volo · Il formicaio · La maestra è malata · Il castello di sabbia · La festa dell’albero",
+   "points": [
+    {
+     "point": "1:purpose-and-prediction",
+     "types": [
+      "G1-884"
+     ],
+     "title": "Prima di leggere: che cosa succederà?",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "title": "Leggo dieci righe e trovo la risposta",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "title": "Chi, dove, che cosa succede",
+     "line": "ITA25.7.2 ITA25.C8"
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "title": "Non capisco una parola: che cosa faccio?",
+     "line": "ITA25.7.1 ITA25.7.2"
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "title": "Leggo tre volte, sempre meglio",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "title": "Questa storia mi ricorda…",
+     "line": "ITA25.C4 ITA25.7.2"
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "title": "Un piccolo teatro: La rapa gigante",
+     "line": "ITA25.7.1 ITA25.6.3"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-informazioni",
+   "slug": "testi-informativi-classe-prima",
+   "title": "Leggo per sapere: gli animali",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Testo informativo in classe prima: schede animali",
+   "metaDescription": "Primi testi informativi in classe prima: {L} lezioni in una settimana su storia o informazione, riccio e rondine, titolo, didascalia e tre fatti da scrivere.",
+   "weeks": 1,
+   "books": "livello C: Il pesce rosso; livello D: Il formicaio · L’altalena · Le tre pecore",
+   "points": [
+    {
+     "point": "1:story-or-fact-text",
+     "types": [
+      "G1-744"
+     ],
+     "title": "Storia o informazione? Due testi sul riccio",
+     "line": "ITA25.7.2 ITA25.8.2"
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-745"
+     ],
+     "title": "Leggo un testo sulla rondine",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:text-features",
+     "types": [
+      "G1-746"
+     ],
+     "title": "Titolo, figura e didascalia",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "title": "Scrivo tre fatti su un animale",
+     "line": "ITA25.8.1 ITA25.8.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-parole",
+   "slug": "lessico-classe-prima",
+   "title": "Parole che si somigliano, parole contrarie",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Contrari, sinonimi e lessico in classe prima: schede",
+   "metaDescription": "Il lessico in classe prima: {L} lezioni in una settimana con contrari, sinonimi, categorie, parole per le emozioni e famiglie di parole, con le figure.",
+   "weeks": 1,
+   "books": "livello E: La lana · La mongolfiera · Il pesciolino e il polpo · Il giornalino",
+   "points": [
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-337"
+     ],
+     "title": "I contrari: alto e basso, aperto e chiuso",
+     "line": "ITA25.C2"
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "title": "I sinonimi: due parole per la stessa figura",
+     "line": "ITA25.C2"
+    },
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "title": "Metto insieme le parole e spiego perché",
+     "line": "ITA25.C1 ITA25.C3"
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "title": "Parole per dire come sto",
+     "line": "ITA25.C1 ITA25.7.2"
+    },
+    {
+     "point": "1:root-words",
+     "types": [
+      "G1-397"
+     ],
+     "title": "Famiglie di parole: fiore, fioraio, fioriera",
+     "line": "ITA25.C1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-alfabeto",
+   "slug": "alfabeto-italiano-classe-prima",
+   "title": "L’alfabeto: 21 lettere e cinque amiche",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Alfabeto italiano e straniero in classe prima: schede",
+   "metaDescription": "L’alfabeto in classe prima: {L} lezioni in una settimana con le 21 lettere italiane, J, K, W, X, Y, il treno dell’alfabeto e l’ordine alfabetico.",
+   "weeks": 1,
+   "books": "tappa 16: Il taxi · Il koala · Un kiwi per Walter",
+   "points": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "j-k-w-x-y-le",
+     "types": [
+      "G1-727"
+     ],
+     "title": "J, K, W, X, Y: le lettere venute da lontano",
+     "line": "ITA25.1"
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-530",
+      "K-309"
+     ],
+     "title": "Il treno dell’alfabeto",
+     "line": "ITA25.1"
+    },
+    {
+     "point": "1:alphabetical-order",
+     "types": [
+      "G1-245",
+      "G1-262"
+     ],
+     "title": "Metti in ordine alfabetico",
+     "line": "ITA25.1"
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "title": "Parole lampo: le leggo in un colpo d’occhio",
+     "line": "ITA25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-scrivo",
+   "slug": "scrivere-testi-classe-prima",
+   "title": "Scrivo di me e invento storie",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Primi testi in classe prima: scrivere di sé, storie",
+   "metaDescription": "Scrivere i primi testi in classe prima: {L} lezioni in {W} settimane, da mi chiamo e mi piace alla lista, al messaggio e alla storia in tre vignette.",
+   "weeks": 2,
+   "books": "livello E: La radio del nonno · La volpe di notte · Il pallone nuovo · Il merlo",
+   "points": [
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "title": "Scrivo di me: mi chiamo, mi piace, so",
+     "line": "ITA25.8.1 ITA25.8.2"
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "title": "Una lista e un messaggio",
+     "line": "ITA25.8.1"
+    },
+    {
+     "point": "1:joining-words",
+     "types": [
+      "G1-594"
+     ],
+     "title": "E, ma, perché: unisco due frasi",
+     "line": "ITA25.C7"
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-506"
+     ],
+     "title": "La mappa della storia: prima penso, poi scrivo",
+     "line": "ITA25.9.2 ITA25.8.2"
+    },
+    {
+     "point": "1:story-writing",
+     "id": "la-mia-storia-in-tre-vignette",
+     "types": [
+      "G1-750"
+     ],
+     "title": "La mia storia in tre vignette",
+     "line": "ITA25.8.2 ITA25.6.3"
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "title": "Rileggo e correggo il mio testo",
+     "line": "ITA25.C9 ITA25.4.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-ita-fine-anno",
+   "slug": "biblioteca-e-fine-anno-classe-prima",
+   "title": "La biblioteca e la festa di fine anno",
+   "grade": "1",
+   "subject": "literacy",
+   "metaTitle": "Fine anno in classe prima: libri, lettura e festa",
+   "metaDescription": "Fine anno in classe prima: {L} lezioni in una settimana per prendere un libro in prestito, ricordare le letture e preparare il programma della festa.",
+   "weeks": 1,
+   "books": "livello E: La piscina · Il postino e il cane · Le tartarughe marine · Gli occhiali · Il pupazzo in viaggio · Il temperino",
+   "points": [
+    {
+     "point": "1:borrow-a-library-book",
+     "types": [
+      "G1-803"
+     ],
+     "title": "Prendo un libro in prestito",
+     "line": "ITA25.7.2"
+    },
+    {
+     "point": "1:reading-bingo",
+     "types": [
+      "G1-004"
+     ],
+     "title": "Bingo della lettura: leggo ovunque",
+     "line": "ITA25.7.1"
+    },
+    {
+     "point": "1:my-reading-story",
+     "types": [
+      "G1-966"
+     ],
+     "title": "Il mio cammino di lettura",
+     "line": "ITA25.C4 ITA25.7.2"
+    },
+    {
+     "point": "1:talk-rules",
+     "id": "ascolto-e-aggiungo-la-mia-idea",
+     "types": [
+      "G1-732"
+     ],
+     "title": "Ascolto e aggiungo la mia idea",
+     "line": "ITA25.C5 CIV.3.1"
+    },
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "title": "Il programma della festa di fine anno",
+     "line": "ITA25.8.1 ITA25.C4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "it1-ita-vocali",
+   "it1-ita-parlare",
+   "it1-ita-m-l-s-n",
+   "it1-ita-rime",
+   "it1-ita-r-v-p-t",
+   "it1-ita-f-d-b-z",
+   "it1-ita-storie-inverno",
+   "it1-ita-minuscolo",
+   "it1-ita-c-g",
+   "it1-ita-corsivo",
+   "it1-ita-frasi",
+   "it1-ita-gn-gli-sc",
+   "it1-ita-qu-cu",
+   "it1-ita-doppie",
+   "it1-ita-gruppi",
+   "it1-ita-nomi",
+   "it1-ita-h-accento-apostrofo",
+   "it1-ita-leggere-storie",
+   "it1-ita-informazioni",
+   "it1-ita-parole",
+   "it1-ita-alfabeto",
+   "it1-ita-scrivo",
+   "it1-ita-fine-anno"
+  ]
+ }
+}

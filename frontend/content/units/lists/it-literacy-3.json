@@ -1,0 +1,1114 @@
+{
+ "$comment": "Classe terza, italiano: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012, italiano. See docs/daily-teaching-system/year/YEAR-ADAPT.it.literacy.md. \"units\" names the unit of a type that has one page set per unit (type G1-051, unit \"gn\"): the builder turns it into \"prefer\" slugs. \"books\" names the libretti of the unit. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there).",
+ "units": [
+  {
+   "id": "it3-ita-libri",
+   "slug": "scegliere-leggere-libri-classe-terza",
+   "title": "Scelgo, leggo e consiglio un libro",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Educazione alla lettura in classe terza: schede UDA",
+   "metaDescription": "Educazione alla lettura in classe terza: {L} lezioni in {W} settimane per scegliere un libro, trovarlo sullo scaffale, leggerlo tutto e parlarne in gruppo.",
+   "weeks": 2,
+   "books": "livello H: L’acqua viaggia · Il vulcano · I fossili",
+   "points": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "title": "Scelgo un libro che fa per me",
+     "line": "ITA.T2"
+    },
+    {
+     "point": "3:find-a-book-in-the-library",
+     "types": [
+      "G3-269"
+     ],
+     "title": "Trovo un libro sullo scaffale",
+     "line": "ITA.T1 ITA.T2"
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "title": "Leggo un libro intero: il diario di bordo",
+     "line": "ITA.T2"
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "title": "Leggo in modo scorrevole ed espressivo",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "title": "Parliamo del libro: che cosa ne penso",
+     "line": "ITA.3.1"
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "title": "Leggo ai più piccoli il mio pezzo preferito",
+     "line": "ITA.3.7 ITA.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-racconto",
+   "slug": "testo-narrativo-comprensione-classe-terza",
+   "title": "Capire un racconto: detto, non detto, messaggio",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Comprensione del testo narrativo classe terza: UDA",
+   "metaDescription": "Comprensione del testo narrativo in classe terza: {L} lezioni in {W} settimane su informazioni, inferenze, stati d’animo, parole nuove e messaggio.",
+   "weeks": 2,
+   "books": "livello H: Al lupo! Al lupo! · Il mistero della chiave · Il tesoro dell’isola",
+   "points": [
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "title": "È scritto o lo capisco da solo?",
+     "line": "ITA.3.9"
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "title": "Che cosa prova il protagonista?",
+     "line": "ITA.3.9 ITA.3.18"
+    },
+    {
+     "point": "3:context-clues",
+     "types": [
+      "G3-973"
+     ],
+     "title": "Una parola sconosciuta: indago nel testo",
+     "line": "ITA.3.17 ITA.3.8"
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "title": "Argomento e messaggio: che cosa vuole dirci?",
+     "line": "ITA.3.11 ITA.3.3 ITA.3.9"
+    },
+    {
+     "point": "3:events-cause-effect",
+     "types": [
+      "G3-501"
+     ],
+     "title": "Perché succede? Causa ed effetto",
+     "line": "ITA.3.9 ITA.3.12"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-ortografia",
+   "slug": "ortografia-classe-terza",
+   "title": "Ortografia: i dubbi di terza",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Ortografia classe terza: schede, regole e dettati",
+   "metaDescription": "Ortografia in classe terza: {L} lezioni in {W} settimane su cie e gie, zione e gione, i plurali in -cia e -gia, ce n’è e l’ha, il quaderno delle parole e i dettati.",
+   "weeks": 2,
+   "books": "livello H: Il lupo è tornato · Le stagioni del melo",
+   "points": [
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "title": "Parole frequenti che ingannano",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "2:one-sound-several-spellings",
+     "id": "zione-e-gione-cie-e-gie",
+     "types": [
+      "G2-051"
+     ],
+     "units": {
+      "G2-051": "zione-gione-cie-gie"
+     },
+     "title": "ZIONE e GIONE, CIE e GIE",
+     "line": "ITA.3.23"
+    },
+    {
+     "point": "3:plural-nouns",
+     "types": [
+      "G3-057"
+     ],
+     "units": {
+      "G3-057": "cia-gia"
+     },
+     "title": "Camicie o arance? I plurali in -cia e -gia",
+     "line": "ITA.3.23 ITA.T5"
+    },
+    {
+     "point": "3:homophones",
+     "id": "ce-n-e-l-ha-gliel",
+     "types": [
+      "G3-062"
+     ],
+     "units": {
+      "G3-062": "c-e-ne-ha"
+     },
+     "title": "Ce n’è, l’ha, gliel’ho: piccole parole difficili",
+     "line": "ITA.3.16 ITA.3.23"
+    },
+    {
+     "point": "3:practise-with-a-word-card-file",
+     "types": [
+      "G3-444"
+     ],
+     "title": "Il mio quaderno delle parole difficili",
+     "line": "ITA.3.23 ITA.T1"
+    },
+    {
+     "point": "3:dictation",
+     "types": [
+      "G3-055"
+     ],
+     "units": {
+      "G3-055": "ortografia"
+     },
+     "title": "Dettato preparato: ascolto le trappole",
+     "line": "ITA.3.14 ITA.3.23"
+    },
+    {
+     "point": "3:sentence-dictation",
+     "types": [
+      "G3-103"
+     ],
+     "title": "Dettato di frasi: mi controllo da solo",
+     "line": "ITA.3.14 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-nomi",
+   "slug": "nome-articolo-aggettivo-classe-terza",
+   "title": "Nomi, articoli e aggettivi: analisi grammaticale",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Analisi grammaticale classe terza: nome e aggettivo",
+   "metaDescription": "Analisi grammaticale in classe terza: {L} lezioni in {W} settimane su nomi concreti e astratti, plurali difficili, preposizioni articolate e aggettivi.",
+   "weeks": 2,
+   "books": "livello H: I cinque sensi · La barriera corallina · Il grano",
+   "points": [
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "title": "A caccia di parole: nomi, verbi, aggettivi, articoli",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "3:abstract-nouns",
+     "types": [
+      "G3-658"
+     ],
+     "title": "Nomi concreti e nomi astratti",
+     "line": "ITA.T5 ITA.3.18"
+    },
+    {
+     "point": "3:plural-nouns",
+     "id": "medici-fuochi-uova-plurali-difficili",
+     "types": [
+      "G3-057"
+     ],
+     "units": {
+      "G3-057": "co-go-difficili"
+     },
+     "title": "Medici, fuochi, uova: plurali difficili",
+     "line": "ITA.3.23 ITA.T5"
+    },
+    {
+     "point": "3:endings-that-agree",
+     "types": [
+      "G3-452"
+     ],
+     "title": "Tutto il gruppo si accorda: belle case bianche",
+     "line": "ITA.T5 ITA.3.16"
+    },
+    {
+     "point": "2:pronouns",
+     "types": [
+      "G2-354"
+     ],
+     "title": "Suo, sua o loro? I possessivi",
+     "line": "ITA.T5"
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "title": "Alto, più alto, altissimo: i gradi",
+     "line": "ITA.T5 ITA.3.18"
+    },
+    {
+     "point": "3:joined-prepositions",
+     "needs": "it-literacy-3",
+     "title": "Del, allo, nella: le preposizioni articolate",
+     "line": "ITA.T5 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-verbi",
+   "slug": "tempi-verbali-classe-terza",
+   "title": "I tempi del verbo: passato, presente, futuro",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Tempi verbali dell’indicativo classe terza: schede",
+   "metaDescription": "I tempi del verbo in classe terza: {L} lezioni in {W} settimane su passato prossimo, imperfetto, futuro e passato remoto, con frasi e un testo da cambiare.",
+   "weeks": 3,
+   "books": "livello H: I dinosauri · Le Olimpiadi · Il castello",
+   "points": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-261"
+     ],
+     "title": "Passato, presente o futuro? Quando succede?",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "3:third-group-verbs",
+     "types": [
+      "G3-054"
+     ],
+     "units": {
+      "G3-054": "presente-irregolare"
+     },
+     "title": "Vado, faccio, dico: presenti irregolari",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "3:perfect-tense",
+     "types": [
+      "G3-656"
+     ],
+     "title": "Il passato prossimo: con essere o con avere?",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "l-imperfetto-com-era-che-cosa",
+     "types": [
+      "G2-059"
+     ],
+     "units": {
+      "G2-059": "imperfetto"
+     },
+     "title": "L’imperfetto: com’era, che cosa faceva",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "il-futuro-domani-faro",
+     "types": [
+      "G2-059"
+     ],
+     "units": {
+      "G2-059": "futuro"
+     },
+     "title": "Il futuro: domani farò",
+     "line": "ITA.T5 ITA.3.22"
+    },
+    {
+     "point": "2:verb-tenses",
+     "id": "c-era-una-volta-il-passato",
+     "types": [
+      "G2-059"
+     ],
+     "units": {
+      "G2-059": "passato-remoto"
+     },
+     "title": "C’era una volta: il passato remoto",
+     "line": "ITA.T5 ITA.3.11"
+    },
+    {
+     "point": "3:transform-a-text",
+     "types": [
+      "G3-060"
+     ],
+     "title": "Cambio il tempo di un racconto",
+     "line": "ITA.T3 ITA.T5"
+    },
+    {
+     "point": "3:subject-verb-agreement",
+     "types": [
+      "G3-061"
+     ],
+     "units": {
+      "G3-061": "base"
+     },
+     "title": "Chi lo fa? Il verbo segue il soggetto",
+     "line": "ITA.T5"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-frase",
+   "slug": "soggetto-predicato-classe-terza",
+   "title": "La frase: soggetto, predicato, espansioni",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Soggetto e predicato in classe terza: schede e UDA",
+   "metaDescription": "Soggetto, predicato ed espansioni in classe terza: {L} lezioni in {W} settimane per trovare chi fa che cosa, spostare i pezzi della frase e unire due frasi.",
+   "weeks": 2,
+   "books": "livello H: Il grande fiume · La regata · Lo scheletro",
+   "points": [
+    {
+     "point": "3:predicate",
+     "types": [
+      "G3-660"
+     ],
+     "title": "Il predicato: che cosa si dice di lui?",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "title": "Il soggetto: chi o che cosa?",
+     "line": "ITA.3.22"
+    },
+    {
+     "point": "3:sentence-parts",
+     "types": [
+      "G3-659"
+     ],
+     "title": "Taglio e sposto i pezzi della frase",
+     "line": "ITA.3.22 ITA.T5"
+    },
+    {
+     "point": "3:joining-words",
+     "types": [
+      "G3-971"
+     ],
+     "title": "Unisco due frasi: perché, quindi, ma, quando",
+     "line": "ITA.3.16 ITA.T5"
+    },
+    {
+     "point": "3:sentence-types-and-effect",
+     "types": [
+      "G3-443"
+     ],
+     "title": "Quattro frasi, quattro intenzioni",
+     "line": "ITA.3.16 ITA.T5"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-punteggiatura",
+   "slug": "discorso-diretto-punteggiatura-terza",
+   "title": "Punteggiatura e discorso diretto",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Discorso diretto e punteggiatura in classe terza",
+   "metaDescription": "Discorso diretto e punteggiatura in classe terza: {L} lezioni in {W} settimane su virgola, due punti, punto e virgola, virgolette e discorso indiretto.",
+   "weeks": 2,
+   "books": "livello H: L’orchestra · Senza schermi; livello I: Giufà e la porta",
+   "points": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "title": "I segni di fine frase nel mio testo",
+     "line": "ITA.3.16"
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "title": "La virgola: elenchi, pause, nomi chiamati",
+     "line": "ITA.3.16"
+    },
+    {
+     "point": "3:colon-and-semicolon",
+     "needs": "it-literacy-4",
+     "title": "Due punti e punto e virgola",
+     "line": "ITA.3.16"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-663"
+     ],
+     "title": "Le virgolette: chi parla?",
+     "line": "ITA.3.16"
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "dal-discorso-diretto-all-indiretto",
+     "types": [
+      "G3-747"
+     ],
+     "title": "Dal discorso diretto all’indiretto",
+     "line": "ITA.T5 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-scrivere-racconto",
+   "slug": "scrivere-racconto-classe-terza",
+   "title": "Scrivo un racconto",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Scrivere un testo narrativo in classe terza: schede",
+   "metaDescription": "Scrivere un testo narrativo in classe terza: {L} lezioni in {W} settimane, dalle idee al piano, all’inizio che incuriosisce, al luogo e alla revisione.",
+   "weeks": 3,
+   "books": "livello I: Il cane da soccorso · L’ora che non c’era · Il nonno a scuola",
+   "points": [
+    {
+     "point": "3:collect-ideas-before-writing",
+     "types": [
+      "G3-458"
+     ],
+     "title": "Raccolgo idee e parole prima di scrivere",
+     "line": "ITA.3.15 ITA.T1"
+    },
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "title": "Il piano del racconto",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "title": "Un inizio che fa venire voglia di leggere",
+     "line": "ITA.3.15 ITA.T3"
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "title": "Dove siamo? Descrivo il luogo con i sensi",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "title": "Parole che portano avanti la storia",
+     "line": "ITA.3.15 ITA.T5"
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "title": "Dal piano al racconto",
+     "line": "ITA.3.15 ITA.T3"
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749",
+      "G3-750"
+     ],
+     "title": "Rivedo il testo: aggiungo, tolgo, cambio",
+     "line": "ITA.3.23 ITA.3.16"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-tradizione",
+   "slug": "fiaba-favola-mito-leggenda-terza",
+   "title": "Fiaba, favola, leggenda e mito",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Favola, fiaba, mito e leggenda classe terza: UDA",
+   "metaDescription": "Favola, fiaba, leggenda e mito in classe terza: {L} lezioni in {W} settimane con Esopo, i giorni della merla, Colapesce, il mito di Icaro e una fiaba da riscrivere.",
+   "weeks": 3,
+   "books": "livello H: La lepre e la tartaruga · Il corvo e il vaso · Il topo di campagna; livello I: La principessa e la polvere · Giufà e la porta",
+   "points": [
+    {
+     "point": "3:kinds-of-traditional-tales",
+     "types": [
+      "G3-979"
+     ],
+     "title": "Fiaba, favola, leggenda o mito?",
+     "line": "ITA.3.11 ITA.3.21"
+    },
+    {
+     "point": "3:central-message",
+     "id": "la-morale-della-favola-esopo",
+     "types": [
+      "G3-978"
+     ],
+     "title": "La morale della favola: Esopo",
+     "line": "ITA.3.11 ITA.3.9"
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "title": "Due leggende: la merla e Colapesce",
+     "line": "ITA.3.11 ITA.3.9"
+    },
+    {
+     "point": "3:greek-myth-icarus",
+     "types": [
+      "G3-035"
+     ],
+     "title": "Un mito greco: Dedalo e Icaro",
+     "line": "ITA.3.11 ITA.3.9"
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "title": "Riscrivo una fiaba: tutto al contrario",
+     "line": "ITA.3.15 ITA.T3"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-266"
+     ],
+     "title": "Dalla favola al fumetto",
+     "line": "ITA.T3 ITA.3.11"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-lessico",
+   "slug": "lessico-dizionario-classe-terza",
+   "title": "Parole, dizionario e modi di dire",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lessico in classe terza: dizionario e modi di dire",
+   "metaDescription": "Il lessico in classe terza: {L} lezioni in {W} settimane con campi di parole, nomi di mestieri, radice, prefisso e suffisso, dizionario, omonimi e modi di dire.",
+   "weeks": 2,
+   "books": "livello I: Marconi e la radio · La ruota · La bicicletta",
+   "points": [
+    {
+     "point": "3:word-fields",
+     "types": [
+      "G3-397"
+     ],
+     "title": "Il campo di parole: andare e guardare",
+     "line": "ITA.3.18 ITA.3.19"
+    },
+    {
+     "point": "3:person-words",
+     "types": [
+      "G3-398"
+     ],
+     "title": "Dalla parola al nome del mestiere",
+     "line": "ITA.3.18 ITA.3.17"
+    },
+    {
+     "point": "3:root-words-in-context",
+     "types": [
+      "G3-399"
+     ],
+     "title": "Famiglie di parole nelle frasi",
+     "line": "ITA.3.17 ITA.3.18"
+    },
+    {
+     "point": "3:prefix-stem-suffix",
+     "types": [
+      "G3-450"
+     ],
+     "title": "Smonto la parola: prefisso, radice, suffisso",
+     "line": "ITA.3.17 ITA.T5"
+    },
+    {
+     "point": "3:superordinate-words",
+     "types": [
+      "G3-442"
+     ],
+     "title": "Dal generale al particolare: fiore, rosa",
+     "line": "ITA.3.18 ITA.T5"
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "id": "cerco-nel-dizionario-quale-significato",
+     "types": [
+      "G3-772"
+     ],
+     "title": "Cerco nel dizionario: quale significato?",
+     "line": "ITA.3.20"
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "title": "Stesso suono, altro significato",
+     "line": "ITA.3.17 ITA.3.23"
+    },
+    {
+     "point": "3:literal-nonliteral",
+     "types": [
+      "G3-970"
+     ],
+     "title": "Avere le mani bucate: i modi di dire",
+     "line": "ITA.3.17 ITA.3.18"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-poesia-teatro",
+   "slug": "poesia-teatro-fumetto-classe-terza",
+   "title": "Poesia, teatro e fumetto",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Poesia, teatro e fumetto in classe terza: schede",
+   "metaDescription": "Poesia, teatro e fumetto in classe terza: {L} lezioni in {W} settimane su versi, rime, similitudini, onomatopee, un copione da recitare e i segreti del fumetto.",
+   "weeks": 2,
+   "books": "livello I: Le costellazioni · Il pipistrello",
+   "points": [
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "title": "Racconto, poesia o copione?",
+     "line": "ITA.3.11 ITA.3.21 ITA.3.10"
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "title": "La lingua della poesia: rime e similitudini",
+     "line": "ITA.3.11"
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "title": "Scrivo una poesia con un verso che torna",
+     "line": "ITA.3.15 ITA.T3"
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "title": "Recitiamo una scena: Pinocchio e la Fata",
+     "line": "ITA.3.7"
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "id": "i-segreti-del-fumetto",
+     "types": [
+      "G3-758"
+     ],
+     "title": "I segreti del fumetto",
+     "line": "ITA.T3 ITA.3.10"
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "title": "Fermi così! Quadri viventi",
+     "line": "ITA.3.7 ITA.T1"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-autori",
+   "slug": "autori-pinocchio-classe-terza",
+   "title": "Autori: Collodi, Rodari e gli altri",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Pinocchio e gli autori per ragazzi: classe terza UDA",
+   "metaDescription": "Autori per ragazzi in classe terza: {L} lezioni in una settimana su Collodi e Pinocchio, un’intervista impossibile, due libri a confronto e la recensione.",
+   "weeks": 1,
+   "books": "livello I: Leonardo e il volo · Maria Montessori",
+   "points": [
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "title": "Carlo Collodi, il papà di Pinocchio",
+     "line": "ITA.T2 ITA.3.12"
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "title": "Intervista impossibile a un autore",
+     "line": "ITA.3.2 ITA.3.1"
+    },
+    {
+     "point": "3:two-books-one-author",
+     "types": [
+      "G3-981"
+     ],
+     "title": "Due storie dello stesso autore",
+     "line": "ITA.T2 ITA.3.11"
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "title": "La mia recensione: lo consiglio perché…",
+     "line": "ITA.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-studiare",
+   "slug": "testo-informativo-studiare-classe-terza",
+   "title": "Leggo per studiare: mappe e riassunto",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Riassunto e mappe in classe terza: metodo di studio",
+   "metaDescription": "Riassunto, mappe e metodo di studio in classe terza: {L} lezioni in {W} settimane, dalle parole chiave alla mappa, al riassunto e al controllo delle fonti.",
+   "weeks": 3,
+   "books": "livello I: La stazione spaziale · Le balene · La foresta pluviale · Il deserto · La savana · Ai due poli",
+   "points": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "title": "Prima di leggere: che cosa so già?",
+     "line": "ITA.T1 ITA.3.12"
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "title": "Sottolineo le parole chiave",
+     "line": "ITA.T1"
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "title": "L’idea principale di ogni paragrafo",
+     "line": "ITA.3.9"
+    },
+    {
+     "point": "3:mind-map",
+     "types": [
+      "G3-003"
+     ],
+     "title": "La mappa concettuale: metto in ordine",
+     "line": "ITA.3.9 ITA.T1"
+    },
+    {
+     "point": "3:write-a-summary",
+     "needs": "it-literacy-5",
+     "title": "Il riassunto: dico in poco le cose importanti",
+     "line": "ITA.T1 ITA.T3"
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-974"
+     ],
+     "title": "Prendo appunti e li metto in ordine",
+     "line": "ITA.T1"
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "title": "Tabelle e grafici accanto al testo",
+     "line": "ITA.3.10 ITA.T1"
+    },
+    {
+     "point": "3:check-sources",
+     "types": [
+      "G3-468"
+     ],
+     "title": "Posso fidarmi? Controllo la fonte",
+     "line": "CIV.10.1 CIV.11.1"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-informare",
+   "slug": "scrivere-testo-informativo-classe-terza",
+   "title": "Scrivo per informare e per descrivere",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Testo informativo e descrittivo classe terza: UDA",
+   "metaDescription": "Testo informativo e descrittivo in classe terza: {L} lezioni in {W} settimane per descrivere un oggetto, fare i paragrafi, scrivere istruzioni e una cronaca.",
+   "weeks": 2,
+   "books": "livello I: I diritti dei bambini · Rifiuti? No, tesori! · La prova di evacuazione",
+   "points": [
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "title": "Oggetti smarriti: descrivo con precisione",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:paragraphs",
+     "types": [
+      "G3-004"
+     ],
+     "title": "Vado a capo: ogni idea ha il suo paragrafo",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "title": "Scrivo una pagina documentario",
+     "line": "ITA.3.15 ITA.T1"
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "title": "Scrivo istruzioni che un altro può seguire",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "title": "La cronaca: che cosa è successo?",
+     "line": "ITA.3.15 ITA.T3"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-corrispondenza",
+   "slug": "lettera-diario-messaggi-classe-terza",
+   "title": "Diario, lettera, messaggi in rete",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Diario, lettera ed e-mail in classe terza: schede",
+   "metaDescription": "Diario, lettera e messaggi in classe terza: {L} lezioni in {W} settimane per scrivere di sé, chiedere con gentilezza, pensare a chi legge e scrivere in rete.",
+   "weeks": 2,
+   "books": "livello I: L’energia · Il treno di ieri e di oggi · Il consiglio dei ragazzi",
+   "points": [
+    {
+     "point": "3:diary-page",
+     "needs": "it-literacy-6",
+     "title": "Una pagina di diario",
+     "line": "ITA.3.15 ITA.T3"
+    },
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "title": "Una lettera a un adulto che non conosco",
+     "line": "ITA.3.15"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "title": "A chi scrivo? Cambio il tono",
+     "line": "ITA.T4 ITA.3.15"
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "title": "Scrivo e correggo un testo al computer",
+     "line": "CIV.10.2 CIV.11.1"
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "id": "chi-legge-il-mio-messaggio-scrivo",
+     "types": [
+      "G3-784"
+     ],
+     "title": "Chi legge il mio messaggio? Scrivo in rete",
+     "line": "CIV.11.1 CIV.10.1"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-esporre",
+   "slug": "parlare-esporre-classe-terza",
+   "title": "Discuto, ascolto, presento",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Esposizione orale in classe terza: UDA e schede",
+   "metaDescription": "Ascolto ed esposizione orale in classe terza: {L} lezioni in {W} settimane per discutere in gruppo, dire perché, riassumere e presentare un argomento.",
+   "weeks": 2,
+   "books": "livello I: Nel Medioevo · Marco Polo · Galileo e la Luna",
+   "points": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "title": "La mia opinione e il perché",
+     "line": "ITA.3.1"
+    },
+    {
+     "point": "3:group-discussion",
+     "types": [
+      "G3-005"
+     ],
+     "title": "Discussione in gruppo: chiedo, commento, continuo",
+     "line": "ITA.3.1 ITA.3.2"
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "title": "Ascolto attivo: lo ripeto con parole mie",
+     "line": "ITA.3.3"
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "title": "Come arrivo in biblioteca? Do indicazioni",
+     "line": "ITA.3.4"
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "title": "Preparo un’esposizione: parole chiave e figura",
+     "line": "ITA.3.5 ITA.T1"
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "title": "Presento: voce, sguardo, postura",
+     "line": "ITA.3.5 ITA.T1"
+    }
+   ]
+  },
+  {
+   "id": "it3-ita-lingue-corsivo",
+   "slug": "dialetti-lingue-classe-terza",
+   "title": "Lingue, dialetti e il mio percorso",
+   "grade": "3",
+   "subject": "literacy",
+   "metaTitle": "Lingue e dialetti in classe terza: attività e schede",
+   "metaDescription": "Lingue, dialetti e fine anno in classe terza: {L} lezioni in una settimana su dialetti, lingue sorelle, parole di ieri e di oggi e ciò che ho imparato.",
+   "weeks": 1,
+   "books": "livello I: Parlare con le mani · Leggere con le dita · Nel bosco dei funghi · L’invenzione sbagliata",
+   "points": [
+    {
+     "point": "3:dialect-colloquial-standard",
+     "types": [
+      "G3-262"
+     ],
+     "title": "Dialetto e italiano: due modi di parlare",
+     "line": "ITA.T4"
+    },
+    {
+     "point": "3:compare-languages",
+     "types": [
+      "G3-986"
+     ],
+     "title": "La stessa parola in molte lingue",
+     "line": "ITA.T4"
+    },
+    {
+     "point": "3:old-and-new-words",
+     "types": [
+      "G3-113"
+     ],
+     "title": "Parole di ieri e di oggi",
+     "line": "ITA.T4 ITA.3.18"
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401",
+      "G2-480"
+     ],
+     "title": "Frasi in corsivo da ricopiare",
+     "line": "ITA.3.13"
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "title": "Scrittura chiara: preparo la bella copia",
+     "line": "ITA.3.23 ITA.3.13"
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "title": "La mia mappa: che cosa so fare dopo la terza",
+     "line": "ITA.T1 ITA.T2"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "it3-ita-libri",
+   "it3-ita-racconto",
+   "it3-ita-ortografia",
+   "it3-ita-nomi",
+   "it3-ita-verbi",
+   "it3-ita-frase",
+   "it3-ita-punteggiatura",
+   "it3-ita-scrivere-racconto",
+   "it3-ita-tradizione",
+   "it3-ita-lessico",
+   "it3-ita-poesia-teatro",
+   "it3-ita-autori",
+   "it3-ita-studiare",
+   "it3-ita-informare",
+   "it3-ita-corrispondenza",
+   "it3-ita-esporre",
+   "it3-ita-lingue-corsivo"
+  ]
+ }
+}

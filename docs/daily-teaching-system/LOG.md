@@ -2996,7 +2996,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Danish 0. klasse, dansk: 89 page types, 1,376 copies (dacc83a36); one review (14 must, 49 should), all fixed. Minibog "Postbuddet kommer" had one d too few: corrected live, and a rule in the page gate.
 - Costs measured: a curriculum 254,000 to 340,000 tokens and 27 to 37 minutes; a page batch 80 minutes, its review 14, its fix round with all ZIPs 35.
 - Danish 1. klasse, dansk, LIVE (24d6dbd23, released 9822fcd4d, 07:55): 70 page types, 1,050 copies, two new teaching points (soft d, vowels with two sounds). Two releases stopped at a gate before the switch, both for shared entries: the script now leaves a running batch's points out, and TRAPS.md names the whole path of a new point.
-- Italian readers: order of sounds (17 tappe, capitals first), gate, plan of 300 and books 1 to 60 written (80 min) and reviewed (18 must, 42 should; plan 17 and 28); fix round running.
+- Italian readers: order of sounds (17 tappe, capitals first), gate, plan of 300 and books 1 to 60 written (80 min) and reviewed (35 must, 70 should with the plan); fix round 38 min.
+- **Italian Reading Room OPEN** (49eb946c4, released f02b96398, 08:47): 60 libretti (122 pages), 13 tappe, 3 livelli, homepage, menu, hub pages indexable; 18 pages measured at four widths, no text leaves its card. Every language needs its `scripts/readers/hub-text/<loc>.js` in the shape of its scope (Italian names its chips itself). With the next release: the overview names only the grades of its books and says "two sheets" only when level G is there (put the sentence back then, gate H9 asks for it).
 
 ## 2026-12-28 (3): all 300 Danish readers live; first Danish page batch written
 

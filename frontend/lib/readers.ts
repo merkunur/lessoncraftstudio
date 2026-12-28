@@ -154,15 +154,18 @@ export const gradeLabel = ([a, b]: number[], ui: ReaderUi) => {
   const name = (g: number) => ui[`gradeName${g}`] ?? g;
   return a === 0 ? (b === 1 ? ui.gradesK1 : fillReader(ui.gradesKTo, { b: name(b) })) : a === b ? fillReader(ui.gradeOne, { a: name(a) }) : fillReader(ui.gradesTwo, { a: name(a), b: name(b) });
 };
+const GRADES_FROM_BOOKS = new Set(['it', 'es', 'pt']);
 /** fills the hub-wide words from the levels and grades that are live: {levels} "A to C", {levelList} "A, B, and C",
  *  {grades} "Kindergarten and Grade 1" (the top grade of any set or level; the pilot's books stop at grade 1) */
 export function fillHub(s: string, hubs: ReaderHubs, ui: ReaderUi) {
   const letters = hubs.levels.map((l) => l.level);
   const top = Math.max(1, ...[...hubs.sets, ...hubs.levels].map((g) => (g.grades ? g.grades[1] : 1)));
+  // (2026-12-28) where school teaches reading from grade 1 on, the lowest grade of the books themselves, never the year before school
+  const low = GRADES_FROM_BOOKS.has(hubs.locale) ? Math.min(...[...hubs.sets, ...hubs.levels].map((g) => (g.grades ? g.grades[0] : 0))) : 0;
   return fillReader(s, {
     levels: letters.length ? fillReader(ui.levelRange, { first: letters[0], last: letters[letters.length - 1] }) : '',
     levelList: new Intl.ListFormat(hubs.locale, { style: 'long', type: 'conjunction' }).format(letters),
-    grades: gradeLabel([0, top], ui),
+    grades: gradeLabel([low, top], ui),
   });
 }
 export const fillReader = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? `{${k}}`));

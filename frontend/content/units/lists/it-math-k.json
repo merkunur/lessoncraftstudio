@@ -1,0 +1,761 @@
+{
+ "$comment": "Scuola dell’infanzia, ultimo anno, matematica: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 (scuola dell’infanzia) and Linee guida educazione civica 2024. See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines it/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "itk-mat-dove-sono",
+   "slug": "dove-sono-grandezze-scuola-infanzia",
+   "title": "Dove sono? Quanto sono grande?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Concetti topologici e grandezze: UDA scuola dell’infanzia",
+   "metaDescription": "Concetti topologici alla scuola dell’infanzia: {L} lezioni in {W} settimane su sopra e sotto, dentro e fuori, destra e sinistra, grande e piccolo, alto e basso.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-066"
+     ],
+     "title": "Sopra, sotto, accanto, in mezzo",
+     "line": "INF25.5.O3"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-067",
+      "K-065"
+     ],
+     "title": "Dentro e fuori, destra e sinistra",
+     "line": "INF25.5.O3"
+    },
+    {
+     "point": "K:gym-course-on-paper",
+     "types": [
+      "K-090"
+     ],
+     "title": "Il nostro percorso: lo faccio e lo racconto",
+     "line": "INF25.5.C3 INF25.5.O3"
+    },
+    {
+     "point": "P:build-like-the-picture",
+     "types": [
+      "K-153"
+     ],
+     "title": "Costruisco come nella figura",
+     "line": "INF25.5.O3 INF25.F18"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035"
+     ],
+     "title": "Grande e piccolo, alto e basso",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-037",
+      "K-040"
+     ],
+     "title": "Lungo e corto: trovo tutti i grandi",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034"
+     ],
+     "title": "Dal più piccolo al più grande",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ],
+     "title": "Metto insieme e conto ogni tipo",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-quanti-sono",
+   "slug": "contare-da-0-a-10-scuola-infanzia",
+   "title": "Quanti sono? Conto da 0 a 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Contare fino a 10: UDA per la scuola dell’infanzia, 5 anni",
+   "metaDescription": "Contare fino a 10 alla scuola dell’infanzia: {L} lezioni in {W} settimane per contare amici, salti e oggetti, vedere le quantità al volo e scoprire lo zero.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "P:how-many-are-we",
+     "types": [
+      "K-157"
+     ],
+     "title": "Quanti siamo oggi?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ],
+     "title": "Uno per ciascuno: basta per tutti?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ],
+     "title": "Conto e trovo il numero",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:move-and-count",
+     "types": [
+      "K-088"
+     ],
+     "title": "Salto, batto le mani e conto",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ],
+     "title": "Vedo al volo quanti sono",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-005",
+      "K-011"
+     ],
+     "title": "Prendo proprio il numero giusto",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ],
+     "title": "Sono ancora tanti uguali?",
+     "line": "INF25.5.C4 INF25.5.O5"
+    },
+    {
+     "point": "K:zero",
+     "types": [
+      "K-129"
+     ],
+     "title": "Lo zero: non c’è niente",
+     "line": "INF25.5.C4"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-piu-meno",
+   "slug": "di-piu-di-meno-uguale-scuola-infanzia",
+   "title": "Di più, di meno o tanti uguali",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Di più, di meno, uguale: schede scuola dell’infanzia",
+   "metaDescription": "Confrontare le quantità alla scuola dell’infanzia: {L} lezioni in {W} settimane per formare coppie, dire di più, di meno o uguale e scoprire che cosa cambia.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ],
+     "title": "Formo le coppie: sono tanti uguali?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "title": "Dove sono di più? Dove sono di meno?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ],
+     "title": "Uno in più, uno in meno",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:find-the-change",
+     "types": [
+      "K-161"
+     ],
+     "title": "Prima e dopo: che cosa è cambiato?",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ],
+     "title": "Prima indovino, poi conto",
+     "line": "INF25.5.C4"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-forme",
+   "slug": "forme-e-costruzioni-scuola-infanzia",
+   "title": "Forme e costruzioni",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Forme geometriche alla scuola dell’infanzia: UDA e schede",
+   "metaDescription": "Forme geometriche alla scuola dell’infanzia: {L} lezioni in {W} settimane con cerchio, quadrato, triangolo e rettangolo, tangram, timbri con i solidi e specchio.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ],
+     "title": "Cerchio, quadrato, triangolo, rettangolo",
+     "line": "INF25.5.C5 INF25.5.O4"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371",
+      "K-070"
+     ],
+     "title": "A caccia di forme",
+     "line": "INF25.5.C5"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ],
+     "title": "Quanti lati ha la forma?",
+     "line": "INF25.5.C5 INF25.5.O4 INF25.5.O5"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ],
+     "title": "Tangram: con le forme costruisco",
+     "line": "INF25.5.O4 INF25.F18"
+    },
+    {
+     "point": "K:faces-of-solids",
+     "types": [
+      "K-822"
+     ],
+     "title": "Il timbro dei solidi: che forma lascia?",
+     "line": "INF25.5.C5 INF25.5.O4"
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ],
+     "title": "Specchio, specchio: l’altra metà",
+     "line": "INF25.5.C5"
+    },
+    {
+     "point": "K:draw-shapes",
+     "types": [
+      "K-372"
+     ],
+     "title": "Disegno le figure sui puntini",
+     "line": "INF25.5.O4"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-ritmi",
+   "slug": "ritmi-e-percorsi-scuola-infanzia",
+   "title": "Ritmi, sequenze e percorsi",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Ritmi e sequenze: UDA e schede scuola dell’infanzia",
+   "metaDescription": "Ritmi e sequenze alla scuola dell’infanzia: {L} lezioni in {W} settimane per continuare e inventare ritmi con foglie e colori e guidare un’ape con le frecce.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ],
+     "title": "Che cosa viene dopo?",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "title": "Completo la sequenza",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "title": "Grande e piccolo, su e giù: altri ritmi",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "P:nature-pattern-mat",
+     "types": [
+      "K-154"
+     ],
+     "title": "Pigna, foglia, pigna: il ritmo del bosco",
+     "line": "INF25.F18 INF25.5.C4"
+    },
+    {
+     "point": "K:patterns-around-us",
+     "types": [
+      "K-182"
+     ],
+     "title": "Righe, piastrelle, collane: i ritmi intorno a me",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "K:arrow-code-paths",
+     "types": [
+      "K-958"
+     ],
+     "title": "Le frecce guidano l’ape",
+     "line": "INF25.F18"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-numeri",
+   "slug": "numeri-da-0-a-10-scuola-infanzia",
+   "title": "I numeri intorno a me, da 0 a 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Numeri da 0 a 10: schede e UDA scuola dell’infanzia",
+   "metaDescription": "Numeri da 0 a 10 alla scuola dell’infanzia: {L} lezioni in {W} settimane per trovare i numeri in casa e per strada, tracciarli e metterli in fila.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:numbers-around-us",
+     "types": [
+      "K-955"
+     ],
+     "title": "Dove sono i numeri?",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-249",
+      "K-467"
+     ],
+     "title": "Traccio i numeri da 0 a 4",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-250",
+      "K-237"
+     ],
+     "title": "Traccio i numeri da 5 a 9",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ],
+     "title": "Quale numero manca? La fila fino a 10",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ],
+     "title": "Prima, dopo e in mezzo",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-023",
+      "K-308"
+     ],
+     "title": "Conto all’indietro: dieci, nove, otto",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ],
+     "title": "Primo, secondo, terzo in fila",
+     "line": "INF25.5.C4"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-numeri-nascosti",
+   "slug": "scomporre-i-numeri-scuola-infanzia",
+   "title": "Numeri nascosti: quanti sono sotto?",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Scomporre i numeri fino a 10: scuola dell’infanzia",
+   "metaDescription": "Scomporre i numeri alla scuola dell’infanzia: {L} lezioni in {W} settimane con bottoni nascosti nella mano, casette dei numeri e dieci dita da dividere in due.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-454",
+      "K-636"
+     ],
+     "title": "Tanti modi per fare lo stesso numero",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-635"
+     ],
+     "title": "Quanti sono nascosti nella mano?",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-456"
+     ],
+     "title": "Le casette dei numeri",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "K-457"
+     ],
+     "title": "Dieci dita: quante sono piegate?",
+     "line": "INF25.5.C4"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-aggiungo-tolgo",
+   "slug": "aggiungere-togliere-dividere-scuola-infanzia",
+   "title": "Aggiungo, tolgo, divido",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Aggiungere e togliere: UDA e schede scuola infanzia",
+   "metaDescription": "Aggiungere e togliere alla scuola dell’infanzia: {L} lezioni in {W} settimane con storie da giocare e disegnare e la metà di una focaccia.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ],
+     "title": "Metto insieme due gruppi",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ],
+     "title": "Tolgo: quanti ne restano?",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "K-643",
+      "K-642"
+     ],
+     "title": "Piccole storie con i numeri",
+     "line": "INF25.5.O5 INF25.F18"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "K-639"
+     ],
+     "title": "Uno a te, uno a me: parti uguali",
+     "line": "INF25.5.C4 INF25.5.O5"
+    },
+    {
+     "point": "K:whole-and-half",
+     "types": [
+      "K-087"
+     ],
+     "title": "Intero e metà",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:explain-how-i-solved",
+     "types": [
+      "K-821"
+     ],
+     "title": "Ti spiego come ho fatto",
+     "line": "INF25.F18"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-misuro",
+   "slug": "misurare-e-pesare-scuola-infanzia",
+   "title": "Misuro con mani, piedi e bilancia",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Misurare e pesare: UDA e schede scuola dell’infanzia",
+   "metaDescription": "Misurare e pesare alla scuola dell’infanzia: {L} lezioni in {W} settimane per misurare con mani, piedi e mattoncini, usare la bilancia e travasare.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:estimate-with-hands-and-feet",
+     "types": [
+      "K-180"
+     ],
+     "title": "Quanti piedi è lungo il tappeto?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:measure-fair",
+     "types": [
+      "K-956"
+     ],
+     "title": "Misuro bene: senza buchi, da cima a fondo",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ],
+     "title": "Pesante o leggero?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:weigh-with-a-balance",
+     "types": [
+      "K-135"
+     ],
+     "title": "La bilancia a due piatti",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:which-holds-more",
+     "types": [
+      "K-885"
+     ],
+     "title": "Dove ci sta più acqua?",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-tempo-dati",
+   "slug": "giorni-settimana-calendario-scuola-infanzia",
+   "title": "Il giorno, la settimana e le nostre raccolte",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Giorni della settimana e routine: UDA infanzia",
+   "metaDescription": "Il tempo alla scuola dell’infanzia: {L} lezioni in {W} settimane con mattina e sera, i giorni della settimana, le stanghette e il primo grafico.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:my-day",
+     "types": [
+      "K-886"
+     ],
+     "title": "Mattina, pomeriggio, sera e notte",
+     "line": "INF25.5.C2"
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ],
+     "title": "I sette giorni della settimana",
+     "line": "INF25.5.O2 INF25.5.C2"
+    },
+    {
+     "point": "K:simple-calendar",
+     "types": [
+      "K-137"
+     ],
+     "title": "Quante volte dormo prima della festa?",
+     "line": "INF25.5.C2 INF25.5.O2"
+    },
+    {
+     "point": "K:how-long-does-it-take",
+     "types": [
+      "K-138"
+     ],
+     "title": "Che cosa dura di più?",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ],
+     "title": "Le stanghette: a cinque a cinque",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:make-a-picture-graph",
+     "types": [
+      "K-823"
+     ],
+     "title": "Che cosa abbiamo raccolto di più?",
+     "line": "INF25.5.O5 INF25.F17"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-oltre-dieci",
+   "slug": "numeri-fino-a-20-scuola-infanzia",
+   "title": "Oltre il dieci: i numeri fino a 20",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Numeri fino a 20: schede scuola dell’infanzia, 5 anni",
+   "metaDescription": "I numeri fino a 20 alla scuola dell’infanzia: {L} lezioni in {W} settimane per contare oltre il dieci, vedere dieci e ancora un po’ e riempire la fila dei numeri.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-640"
+     ],
+     "title": "Undici, dodici, tredici: conto fino a 20",
+     "line": "INF25.5.C4 INF25.5.O5 INF25.F17"
+    },
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-637"
+     ],
+     "title": "Dieci e ancora un po’",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-253"
+     ],
+     "title": "Traccio i numeri da 11 a 20",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-020"
+     ],
+     "title": "Quale numero manca? La fila fino a 20",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ],
+     "title": "Conto in avanti partendo da 7",
+     "line": "INF25.5.O5"
+    }
+   ]
+  },
+  {
+   "id": "itk-mat-giochi-bottega",
+   "slug": "giochi-da-tavolo-e-bottega-scuola-infanzia",
+   "title": "Giochi da tavolo e bottega",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Giochi matematici e bottega: UDA scuola dell’infanzia",
+   "metaDescription": "Giochi con i numeri alla scuola dell’infanzia: {L} lezioni in {W} settimane con il gioco dell’oca, i dadi e una bottega dove si paga in euro.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:moves-on-a-track",
+     "types": [
+      "K-160"
+     ],
+     "title": "Il gioco dell’oca: avanti e indietro",
+     "line": "INF25.F18"
+    },
+    {
+     "point": "K:odd-even-pairing",
+     "types": [
+      "K-016"
+     ],
+     "title": "Hanno tutti un compagno? Pari e dispari",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:dice-tally-which-more-often",
+     "types": [
+      "K-181"
+     ],
+     "title": "Il dado e le stanghette: quale esce di più?",
+     "line": "INF25.5.O5"
+    },
+    {
+     "point": "K:pay-with-whole-euros",
+     "types": [
+      "K-139"
+     ],
+     "title": "La bottega: pago con gli euro",
+     "line": "CIVI.9 INF25.F17"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "itk-mat-dove-sono",
+   "itk-mat-quanti-sono",
+   "itk-mat-piu-meno",
+   "itk-mat-forme",
+   "itk-mat-ritmi",
+   "itk-mat-numeri",
+   "itk-mat-numeri-nascosti",
+   "itk-mat-aggiungo-tolgo",
+   "itk-mat-misuro",
+   "itk-mat-tempo-dati",
+   "itk-mat-oltre-dieci",
+   "itk-mat-giochi-bottega"
+  ]
+ }
+}

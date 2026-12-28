@@ -641,6 +641,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.1.O3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F18",
      "rel": "teaches",
      "grade": "K"
@@ -874,6 +879,11 @@
      "id": "ITA.3.13",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.4.C6",
@@ -1986,6 +1996,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.5.O4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F18",
      "rel": "teaches",
      "grade": "K"
@@ -2394,6 +2409,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.3.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -2549,6 +2569,11 @@
      "grade": "1-3"
     },
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "MAT25.3.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -2614,6 +2639,11 @@
   "1:position-words-in-pictures": {
    "rows": [
     {
+     "id": "MAT25.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.2.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -2640,6 +2670,11 @@
     },
     {
      "id": "GEO.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT25.5.1",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -2759,6 +2794,21 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.C1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -2839,6 +2889,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.10.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C3",
      "rel": "teaches",
      "grade": "1-5"
@@ -2907,6 +2962,11 @@
      "id": "MAT.3.3",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT25.C2",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "MAT25.3.1",
@@ -3134,6 +3194,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "STO25.S3",
      "rel": "teaches",
      "grade": "1-2"
@@ -3250,6 +3315,11 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT25.3.2",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -3579,6 +3649,11 @@
   "1:change-money": {
    "rows": [
     {
+     "id": "MAT25.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.4.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -3640,6 +3715,11 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT25.3.2",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -3813,6 +3893,16 @@
   },
   "2:lines-parallel-perpendicular": {
    "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.6",
      "rel": "prepares",
@@ -4014,6 +4104,11 @@
   "2:guess-and-check": {
    "rows": [
     {
+     "id": "MAT.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -4029,8 +4124,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names it closely enough to claim"
+   "by": "authored"
   },
   "2:ask-and-write-story-problems": {
    "rows": [
@@ -4486,6 +4580,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.3.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -4508,6 +4607,11 @@
     {
      "id": "MAT.3.4",
      "rel": "prepares",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -4570,6 +4674,11 @@
   },
   "2:explain-strategies": {
    "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "MAT25.3.2",
      "rel": "teaches",
@@ -4636,6 +4745,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -4664,6 +4778,11 @@
      "id": "MAT.3.5",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "MAT25.1.3",
@@ -4779,6 +4898,11 @@
      "id": "MAT.5.4",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "MAT25.2",
@@ -4982,7 +5106,7 @@
     },
     {
      "id": "MAT.3.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -5141,6 +5265,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C4",
      "rel": "teaches",
      "grade": "1-5"
@@ -5192,8 +5321,18 @@
    "rows": [
     {
      "id": "MAT.3.3",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "MAT25.3.1",
@@ -5276,6 +5415,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.6",
      "rel": "teaches",
      "grade": "1-3"
@@ -5296,6 +5440,16 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.7.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -5314,6 +5468,21 @@
      "id": "MAT.5.12",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "MAT.3.7",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "MAT25.10.1",
@@ -5541,6 +5710,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.2",
      "rel": "prepares",
      "grade": "1-3"
@@ -5666,6 +5840,16 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.3.2",
      "rel": "prepares",
      "grade": "1-3"
@@ -5710,6 +5894,11 @@
   },
   "3:check-results": {
    "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.3.1",
      "rel": "teaches",
@@ -5866,6 +6055,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.3.1",
      "rel": "teaches",
      "grade": "1-3"
@@ -5887,7 +6081,7 @@
     },
     {
      "id": "MAT.3.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -5980,6 +6174,11 @@
   },
   "3:multiply-multiples-of-10": {
    "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.3.1",
      "rel": "teaches",
@@ -6211,6 +6410,11 @@
   "3:weight-word-problems": {
    "rows": [
     {
+     "id": "MAT.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -6290,6 +6494,11 @@
   },
   "3:comma-notation-money-length": {
    "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "MAT25.1.3",
      "rel": "teaches",
@@ -6691,6 +6900,11 @@
   "3:word-problems-with-sketch": {
    "rows": [
     {
+     "id": "MAT.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -6716,6 +6930,11 @@
   "3:choose-a-strategy": {
    "rows": [
     {
+     "id": "MAT.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.C2",
      "rel": "teaches",
      "grade": "1-5"
@@ -6731,11 +6950,15 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names it closely enough to claim"
+   "by": "authored"
   },
   "3:always-sometimes-never": {
    "rows": [
+    {
+     "id": "MAT.3.12",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.C5",
      "rel": "prepares",
@@ -6757,11 +6980,15 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades asks for a general statement to be tested and justified"
+   "by": "authored"
   },
   "3:four-representations": {
    "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.C5",
      "rel": "teaches",
@@ -6773,8 +7000,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "no goal of this curriculum for these grades names it closely enough to claim"
+   "by": "authored"
   },
   "3:invent-word-problems": {
    "rows": [
@@ -6870,7 +7096,7 @@
    "rows": [
     {
      "id": "MAT.3.14",
-     "rel": "extends",
+     "rel": "teaches",
      "grade": "1-3"
     },
     {
@@ -7079,6 +7305,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.7.2",
      "rel": "teaches",
      "grade": "1-3"
@@ -7097,6 +7328,11 @@
      "id": "MAT.5.19",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "MAT25.7.2",
@@ -7139,6 +7375,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.3.1",
      "rel": "prepares",
      "grade": "1-3"
@@ -7159,6 +7400,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.6",
      "rel": "teaches",
      "grade": "1-3"
@@ -7168,6 +7414,11 @@
   },
   "3:geodreieck-parallel-perpendicular": {
    "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.7.1",
      "rel": "teaches",
@@ -7288,6 +7539,16 @@
   },
   "3:cube-nets-and-tipping": {
    "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
     {
      "id": "MAT25.7.1",
      "rel": "teaches",
@@ -7489,6 +7750,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C6",
      "rel": "teaches",
      "grade": "1-5"
@@ -7529,6 +7795,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C6",
      "rel": "teaches",
      "grade": "1-5"
@@ -7559,6 +7830,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C6",
      "rel": "teaches",
      "grade": "1-5"
@@ -7577,6 +7853,11 @@
      "id": "MAT.5.5",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "MAT25.C6",
@@ -7599,6 +7880,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C6",
      "rel": "teaches",
      "grade": "1-5"
@@ -7614,6 +7900,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C6",
      "rel": "teaches",
      "grade": "1-5"
@@ -7627,6 +7918,11 @@
      "id": "MAT.5.5",
      "rel": "prepares",
      "grade": "4-5"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
     },
     {
      "id": "MAT25.C6",
@@ -7709,6 +8005,11 @@
      "grade": "4-5"
     },
     {
+     "id": "MAT.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "MAT25.C4",
      "rel": "teaches",
      "grade": "1-5"
@@ -7718,6 +8019,11 @@
   },
   "3:chance-experiments": {
    "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
     {
      "id": "MAT25.C4",
      "rel": "teaches",
@@ -7777,6 +8083,11 @@
      "id": "ITA.3.13",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.2.O3",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.4.C6",
@@ -8777,6 +9088,11 @@
   "K:act-out-verbs": {
    "rows": [
     {
+     "id": "INF25.2.C2",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.4.O2",
      "rel": "teaches",
      "grade": "P"
@@ -9540,6 +9856,11 @@
      "id": "ITA.3.4",
      "rel": "prepares",
      "grade": "1-3"
+    },
+    {
+     "id": "INF25.2.C2",
+     "rel": "teaches",
+     "grade": "P"
     },
     {
      "id": "INF25.F14",
@@ -23936,6 +24257,11 @@
   "K:build-towers-bridges": {
    "rows": [
     {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F18",
      "rel": "teaches",
      "grade": "K"
@@ -32121,6 +32447,21 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT25.5.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT25.5.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
      "id": "GEO25.6",
      "rel": "teaches",
      "grade": "1-3"
@@ -38008,6 +38349,11 @@
   "P:movement-course": {
    "rows": [
     {
+     "id": "INF25.5.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.2.C2",
      "rel": "teaches",
      "grade": "P"
@@ -38023,8 +38369,7 @@
      "grade": "P"
     }
    ],
-   "by": "authored",
-   "none2012": "a point of the year before school: no goal of the documents registered here asks for it"
+   "by": "authored"
   },
   "K:trusted-adults": {
    "rows": [
@@ -38327,6 +38672,11 @@
   "K:invent-a-game": {
    "rows": [
     {
+     "id": "INF25.1.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.1.O3",
      "rel": "teaches",
      "grade": "P"
@@ -38347,8 +38697,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "physical education is not among the subjects registered for this curriculum"
+   "by": "authored"
   },
   "K:making-a-new-friend": {
    "rows": [
@@ -41878,6 +42227,11 @@
   "K:same-different-visual": {
    "rows": [
     {
+     "id": "INF25.F18",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
      "id": "INF25.5.C4",
      "rel": "teaches",
      "grade": "P"
@@ -41893,8 +42247,7 @@
      "grade": "K"
     }
    ],
-   "by": "authored",
-   "none2012": "Visual discrimination puzzle; no objective of PART 2 asks it."
+   "by": "authored"
   },
   "P:my-coat-hook": {
    "rows": [
@@ -41925,6 +42278,16 @@
   "K:mazes": {
    "rows": [
     {
+     "id": "INF25.F18",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
      "id": "INF25.F20",
      "rel": "prepares",
      "grade": "K"
@@ -41940,8 +42303,7 @@
      "grade": "1-3"
     }
    ],
-   "by": "authored",
-   "none2012": "Mazes: no objective fits (MAT.3.8 is about walking and describing a real route)."
+   "by": "authored"
   },
   "K:shadow-closure": {
    "rows": [
@@ -41977,6 +42339,16 @@
   },
   "K:what-is-missing": {
    "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches",
+     "grade": "P"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "teaches",
+     "grade": "K"
+    },
     {
      "id": "INF25.F20",
      "rel": "teaches",
@@ -42208,6 +42580,16 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT.3.11",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.T3",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.8",
      "rel": "prepares",
      "grade": "1-3"
@@ -42226,6 +42608,11 @@
      "id": "MAT.3.13",
      "rel": "teaches",
      "grade": "1-3"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "teaches",
+     "grade": "1-5"
     },
     {
      "id": "MAT25.C5",
@@ -42254,6 +42641,11 @@
     },
     {
      "id": "MAT.3.13",
+     "rel": "teaches",
+     "grade": "1-3"
+    },
+    {
+     "id": "MAT.3.12",
      "rel": "teaches",
      "grade": "1-3"
     },
@@ -42303,6 +42695,11 @@
      "grade": "1-3"
     },
     {
+     "id": "MAT.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.C5",
      "rel": "teaches",
      "grade": "1-5"
@@ -42343,6 +42740,11 @@
   "3:latin-square-sudoku": {
    "rows": [
     {
+     "id": "MAT.T2",
+     "rel": "teaches",
+     "grade": "1-5"
+    },
+    {
      "id": "MAT25.8",
      "rel": "prepares",
      "grade": "1-3"
@@ -42358,8 +42760,7 @@
      "grade": "1-5"
     }
    ],
-   "by": "authored",
-   "none2012": "Sudoku: no objective of PART 2 asks it."
+   "by": "authored"
   },
   "3:program-a-sequence": {
    "rows": [

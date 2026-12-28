@@ -1,0 +1,698 @@
+{
+ "$comment": "Scuola dell’infanzia, 3 and 4 years: five maths themes of one week (quanti siamo, forme, ritmi, grandezze, bottega e giochi), authored 2026-12-28 on the Indicazioni nazionali 2025 (INF25). `copies` = [copy, age] of a type that has no Italian page yet; `pages` = published Italian pages; `goal` = what the adult does; `lines` = goals of the Indicazioni. See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md.",
+ "units": [
+  {
+   "id": "itp-mat-quanti-siamo",
+   "slug": "quanti-siamo-scuola-infanzia-3-anni",
+   "title": "Quanti siamo oggi?",
+   "grade": "P",
+   "subject": "theme",
+   "month": "October",
+   "metaTitle": "Contare giocando a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Contare giocando a 3 e 4 anni: {L} attività per contarci all’appello, saltare, battere le mani, apparecchiare e dire filastrocche con i numeri.",
+   "weeks": 1,
+   "why": "I bambini arrivano con un’idea dei numeri: due mani, tre candeline. Le diamo tante occasioni ogni giorno, senza correggere e senza interrogare.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:finish-the-rhyme",
+     "id": "tema-quanti-siamo",
+     "title": "Come finisce la filastrocca?",
+     "goal": "Diciamo la filastrocca piano e ci fermiamo prima dell’ultima parola, così la dicono i bambini.",
+     "activity": "«Uno, due, tre, tocca a …»: chi dice l’ultima parola, piano piano o a voce alta?",
+     "types": [
+      "K-187"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:how-many-are-we",
+     "id": "tema-quanti-siamo",
+     "title": "Quanti siamo all’appello?",
+     "goal": "Contiamo ad alta voce con i bambini nel cerchio e lasciamo che indichino gli amici.",
+     "activity": "Una pietra nel cestino per ogni bambino che c’è. Chi manca oggi?",
+     "types": [
+      "K-157"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:move-and-count",
+     "id": "tema-quanti-siamo",
+     "title": "Salto, batto le mani, conto",
+     "goal": "Contiamo ad alta voce mentre ci muoviamo e seguiamo il ritmo dei bambini.",
+     "activity": "Tiriamo il dado grande in cortile: tanti salti quanti sono i puntini!",
+     "types": [
+      "K-088"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:one-to-one",
+     "id": "tema-quanti-siamo",
+     "title": "Uno per ciascuno: bastano?",
+     "goal": "Lasciamo che i bambini apparecchino da soli e scoprano se ce n’è per tutti, senza contare al posto loro.",
+     "activity": "Un bicchiere per ogni orsetto. Ne manca uno?",
+     "types": [
+      "K-012"
+     ],
+     "pages": [
+      "contare-immagini-animali-k012"
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:take-turns-share",
+     "id": "tema-quanti-siamo",
+     "title": "Tocca a te, tocca a me",
+     "goal": "Giochiamo con loro a giochi in cui si aspetta e diciamo ad alta voce di chi è il turno.",
+     "activity": "La palla rotola nel cerchio: ora tocca a Emma, ora tocca a Omar.",
+     "types": [
+      "K-713"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.C4",
+      "INF25.1.O3"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:teach-a-game",
+     "id": "tema-quanti-siamo",
+     "title": "Un, due, tre, stella! Insegno il mio gioco",
+     "goal": "Aiutiamo il bambino a mostrare le regole con il corpo quando le parole non bastano.",
+     "activity": "In cortile: chi spiega un altro gioco? Anche la campana, un salto in ogni casella.",
+     "types": [
+      "K-086"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O3",
+      "INF25.2.C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-forme",
+   "slug": "forme-e-costruzioni-scuola-infanzia-3-anni",
+   "title": "Forme e costruzioni",
+   "grade": "P",
+   "subject": "theme",
+   "month": "November",
+   "metaTitle": "Forme e costruzioni a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Forme e costruzioni a 3 e 4 anni: {L} attività per cercare cose rotonde e quadrate, costruire torri e ponti, fare timbri con le scatole e inventare un percorso.",
+   "weeks": 1,
+   "why": "Lo spazio si impara con le mani e con tutto il corpo. Mettiamo a disposizione blocchi, scatole e tubi e costruiamo insieme, senza dire come deve venire.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "tema-forme",
+     "title": "Ascolto e coloro: una cosa alla volta",
+     "goal": "Diciamo una cosa alla volta e lasciamo tempo per ascoltare e scegliere il colore.",
+     "activity": "Il gioco «Il re comanda»: sopra la sedia, sotto il tavolo, accanto a un amico!",
+     "types": [
+      "K-933"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.O1"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:scene-search",
+     "id": "tema-forme",
+     "title": "Rotondo o quadrato?",
+     "goal": "Giriamo per la sezione con i bambini e ci meravigliamo delle forme che trovano.",
+     "activity": "Due tappeti: su uno le cose rotonde, sull’altro le cose quadrate.",
+     "types": [
+      "K-371"
+     ],
+     "pages": [
+      "figure-geometriche-piane-facile-k371-4"
+     ],
+     "lines": [
+      "INF25.5.C5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:build-like-the-picture",
+     "id": "tema-forme",
+     "title": "Costruisco come nella figura",
+     "goal": "Costruiamo accanto al bambino e raccontiamo dove mettiamo i blocchi.",
+     "activity": "Uno costruisce dietro un paravento e racconta, l’altro costruisce uguale.",
+     "types": [
+      "K-153"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.O3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:faces-of-solids",
+     "id": "tema-forme",
+     "title": "Timbri con le scatole: che forma esce?",
+     "goal": "Prepariamo tempera e scatole e lasciamo indovinare prima di stampare.",
+     "activity": "Un tubo di cartone, un cubo di legno, un cartone del latte: che forma lasciano?",
+     "types": [
+      "K-822"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C5",
+      "INF25.5.O4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:build-towers-bridges",
+     "id": "tema-forme",
+     "title": "Una torre e un ponte",
+     "goal": "Diciamo bravo a chi prova e, quando la torre cade, chiediamo: che cosa proviamo adesso?",
+     "activity": "Il ponte regge una macchinina? E due?",
+     "types": [
+      "K-749"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "P:movement-course",
+     "id": "tema-forme",
+     "title": "Il percorso: sopra, sotto, attraverso",
+     "goal": "Costruiamo il percorso con i bambini, così ognuno trova la sua strada.",
+     "activity": "Sulla panca, sotto il tavolo, dentro il cerchio, intorno al birillo.",
+     "types": [
+      "K-152"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.2.C2",
+      "INF25.5.C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-ritmi",
+   "slug": "ritmi-e-sequenze-scuola-infanzia-3-anni",
+   "title": "Ritmi: ancora e ancora",
+   "grade": "P",
+   "subject": "theme",
+   "month": "February",
+   "metaTitle": "Ritmi e sequenze a 3 e 4 anni: scuola dell’infanzia",
+   "metaDescription": "Ritmi e sequenze a 3 e 4 anni: {L} attività con foglie e pigne, festoni e lanterne, righe sulle calze, battiti di mani e linee, da toccare e da ballare.",
+   "weeks": 1,
+   "why": "Un ritmo è qualcosa che ritorna. I bambini lo trovano nella musica, nei vestiti e nella natura molto prima di avere le parole per dirlo.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:rhyme-and-beat-in-poems",
+     "id": "tema-ritmi",
+     "title": "Il ritmo della filastrocca: battiamo le mani",
+     "goal": "Battiamo le mani e camminiamo a tempo e lasciamo che i bambini inventino i gesti.",
+     "activity": "Batti, batti, pesta: chi inventa il prossimo ritmo?",
+     "types": [
+      "K-910"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.C3"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:nature-pattern-mat",
+     "id": "tema-ritmi",
+     "title": "Pigna, foglia, pigna, foglia",
+     "goal": "Cominciamo una fila e aspettiamo che siano i bambini a mettere il pezzo dopo.",
+     "activity": "Una fila lunghissima in cortile: ci camminiamo accanto.",
+     "types": [
+      "K-154"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "P:lantern-patterns",
+     "id": "tema-ritmi",
+     "title": "Il festone di carnevale",
+     "goal": "Appendiamo il festone con i bambini e chiediamo: che colore viene adesso?",
+     "activity": "Rosso, giallo, rosso, giallo: infiliamo i dischi di carta sul filo.",
+     "types": [
+      "K-986"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:patterns-around-us",
+     "id": "tema-ritmi",
+     "title": "Righe e pallini intorno a noi",
+     "goal": "Cerchiamo i motivi insieme ai bambini e disegniamo quelli che ci mostrano.",
+     "activity": "Chi ha le righe sulle calze oggi?",
+     "types": [
+      "K-182"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:natural-made",
+     "id": "tema-ritmi",
+     "title": "Dalla natura o fatto dalle persone?",
+     "goal": "Raccogliamo tesori in cortile e lasciamo che i bambini scelgano come metterli insieme.",
+     "activity": "Due cestini: in uno le cose della natura, nell’altro quelle fatte dalle persone.",
+     "types": [
+      "K-214"
+     ],
+     "pages": [
+      "classifichiamo-le-scienze-facile-k214-2"
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:pre-writing-strokes",
+     "id": "tema-ritmi",
+     "title": "Linee nell’aria e sulla carta",
+     "goal": "Disegniamo grandi linee nell’aria e nella sabbia prima di dare una matita.",
+     "activity": "Balliamo con un nastro: come cade una stella filante?",
+     "types": [
+      "K-423"
+     ],
+     "pages": [
+      "disegni-tratteggiati-facile-k423-2"
+     ],
+     "lines": [
+      "INF25.4.C6",
+      "INF25.2.O3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-pesante-leggero",
+   "slug": "grande-piccolo-pesante-leggero-3-anni",
+   "title": "Grande e piccolo, pesante e leggero",
+   "grade": "P",
+   "subject": "theme",
+   "month": "March",
+   "metaTitle": "Grande e piccolo, pesante e leggero: 3 e 4 anni",
+   "metaDescription": "Grande e piccolo, pesante e leggero a 3 e 4 anni: {L} attività per sollevare, pesare, travasare, provare che cosa galleggia e camminare come elefanti e topolini.",
+   "weeks": 1,
+   "why": "Queste parole si imparano con le braccia: prima si solleva, poi si parla. Lasciamo tempo per provare e riprovare.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:opposites",
+     "id": "tema-pesante-leggero",
+     "title": "Grande e piccolo, caldo e freddo",
+     "goal": "Usiamo le coppie di parole in tutto quello che facciamo e le diciamo tutte e due.",
+     "activity": "La minestra è calda o fredda? Lo stivale è grande o piccolo?",
+     "types": [
+      "K-351"
+     ],
+     "pages": [
+      "i-contrari-facile-k351-2"
+     ],
+     "lines": [
+      "INF25.4.O2"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:heavy-light",
+     "id": "tema-pesante-leggero",
+     "title": "Che cosa è più pesante?",
+     "goal": "Lasciamo sentire il peso con le braccia prima di dire noi che cosa pesa di più.",
+     "activity": "Due sacchetti: uno di piume, uno di sassi. Li solleviamo tutti e due.",
+     "types": [
+      "K-038"
+     ],
+     "pages": [
+      "misurazione-facile-animali-k038"
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:weigh-with-a-balance",
+     "id": "tema-pesante-leggero",
+     "title": "La bilancia della gruccia",
+     "goal": "Pesiamo con una gruccia e due sacchetti e ci stupiamo insieme di quello che succede.",
+     "activity": "Un sacchetto a ogni lato della gruccia. Quale scende?",
+     "types": [
+      "K-135"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:which-holds-more",
+     "id": "tema-pesante-leggero",
+     "title": "Dove ci sta più acqua?",
+     "goal": "Diamo brocche, bicchieri e tempo per giocare con l’acqua e asciughiamo dopo.",
+     "activity": "Quanti bicchieri d’acqua ci stanno nel secchiello?",
+     "types": [
+      "K-885"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-size-extremes",
+     "id": "tema-pesante-leggero",
+     "title": "Il più grande e il più piccolo",
+     "goal": "Chiediamo da che cosa vede che è il più grande e ascoltiamo la risposta.",
+     "activity": "Mettiamo in fila gli orsetti dal più piccolo al più grande.",
+     "types": [
+      "K-032"
+     ],
+     "pages": [
+      "confronto-grandezze-giocattoli-k032"
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:sink-float",
+     "id": "tema-pesante-leggero",
+     "title": "Galleggia o affonda?",
+     "goal": "Chiediamo che cosa pensa e lo lasciamo provare, ancora e ancora.",
+     "activity": "Un tappo, un sasso, un mandarino con la buccia e uno senza.",
+     "types": [
+      "K-384"
+     ],
+     "pages": [
+      "esperimento-galleggia-o-affonda-k384"
+     ],
+     "lines": [
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:act-out-verbs",
+     "id": "tema-pesante-leggero",
+     "title": "Striscio come un serpente, cammino in punta di piedi",
+     "goal": "Ci muoviamo anche noi e mostriamo che il corpo può essere pesante e leggero.",
+     "activity": "Passi pesanti da elefante con il tamburo, passi leggeri da topolino con il campanellino.",
+     "types": [
+      "K-935"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.2.C2",
+      "INF25.4.O2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "itp-mat-bottega",
+   "slug": "la-bottega-e-i-giochi-scuola-infanzia-3-anni",
+   "title": "La bottega e i giochi",
+   "grade": "P",
+   "subject": "theme",
+   "month": "May",
+   "metaTitle": "La bottega e i giochi a 3 e 4 anni: numeri nel gioco",
+   "metaDescription": "I numeri nel gioco a 3 e 4 anni: {L} attività per aprire una bottega, apparecchiare per la festa, tirare il dado, muovere le pedine e inventare un gioco nuovo.",
+   "weeks": 1,
+   "why": "Nella bottega e sul percorso i numeri servono davvero. Giochiamo con loro e lasciamo che siano i bambini a decidere i prezzi e le regole.",
+   "points": [
+    {
+     "strand": "literacy",
+     "point": "K:print-around-us",
+     "id": "tema-bottega",
+     "title": "Che cosa dice il cartello?",
+     "goal": "Prepariamo i cartelli con i bambini e li leggiamo ad alta voce quando arriva un cliente.",
+     "activity": "Un cartello con «aperto» e «chiuso» per la nostra bottega.",
+     "types": [
+      "K-905"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.4.O6"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:plan-count-measure",
+     "id": "tema-bottega",
+     "title": "Apparecchiamo per la festa: bastano?",
+     "goal": "Prepariamo la festa ad alta voce e lasciamo che i bambini prendano quello che manca.",
+     "activity": "Sei orsetti, quattro bicchieri. Quanti ne andiamo a prendere?",
+     "types": [
+      "K-781"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:compare-groups",
+     "id": "tema-bottega",
+     "title": "Chi ne ha di più? A due a due",
+     "goal": "Mettiamo le cose una di fronte all’altra con il bambino, così la risposta si vede.",
+     "activity": "Due scaffali della bottega: c’è la stessa quantità?",
+     "types": [
+      "K-641"
+     ],
+     "pages": [
+      "confronto-quantita-facile-animali-dello-zoo-k641"
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:moves-on-a-track",
+     "id": "tema-bottega",
+     "title": "Tiro il dado e avanzo: il percorso grande",
+     "goal": "Giochiamo anche noi, aspettiamo il turno e perdiamo senza farne un dramma.",
+     "activity": "Disegniamo il percorso con il gesso: la pedina sei tu.",
+     "types": [
+      "K-160"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.5.O5",
+      "INF25.1.O3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "P:kitchen-lab",
+     "id": "tema-bottega",
+     "title": "La ricetta con i disegni",
+     "goal": "Lasciamo misurare, mescolare e assaggiare e seguiamo i disegni con il loro ritmo.",
+     "activity": "Tre bicchieri di farina, uno di acqua, un pizzico di sale: che cosa succede all’impasto?",
+     "types": [
+      "K-796"
+     ],
+     "copies": [
+      [
+       6,
+       "3 anni"
+      ],
+      [
+       1,
+       "4 anni"
+      ]
+     ],
+     "lines": [
+      "INF25.5.C4",
+      "INF25.5.O5"
+     ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:invent-a-game",
+     "id": "tema-bottega",
+     "title": "Inventiamo un gioco",
+     "goal": "Scriviamo le regole dei bambini e giochiamo proprio come dicono loro.",
+     "activity": "Che cosa si può fare, e quando finisce il gioco?",
+     "types": [
+      "K-100"
+     ],
+     "copies": [
+      [
+       7
+      ]
+     ],
+     "lines": [
+      "INF25.1.O3",
+      "INF25.1.C4"
+     ]
+    }
+   ]
+  }
+ ]
+}

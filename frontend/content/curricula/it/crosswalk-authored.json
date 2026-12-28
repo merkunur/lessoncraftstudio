@@ -146,6 +146,10 @@
     {
      "id": "ITA.3.13",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
     }
    ],
    "why": "Writing the digits prepares 'Leggere e scrivere i numeri naturali in notazione decimale'; the tracing is the 'capacità manuali ... necessarie per l'apprendimento della scrittura'.",
@@ -378,6 +382,10 @@
     {
      "id": "MAT.3.9",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.5.O4",
+     "rel": "teaches"
     }
    ],
    "why": "Tangram figures prepare 'costruire modelli materiali' and recognising figures inside a figure.",
@@ -442,6 +450,10 @@
     {
      "id": "MAT.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT25.3.2",
+     "rel": "teaches"
     }
    ],
    "why": "Addition within 10-12 is among the 'semplici operazioni con i numeri naturali'; the models are counted ('Contare oggetti'). The wording gives no number range; judged by classe prima.",
@@ -491,6 +503,10 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
      "rel": "teaches"
     }
    ],
@@ -546,6 +562,18 @@
     {
      "id": "MAT.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT25.C1",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
     }
    ],
    "why": "The classe-terza objectives hold no line on problems (problem solving is in the traguardi, not in this registry); the operation done is a 'semplice operazione' within 20.",
@@ -559,6 +587,10 @@
     },
     {
      "id": "MAT.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.10.1",
      "rel": "teaches"
     }
    ],
@@ -599,6 +631,10 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.C2",
      "rel": "teaches"
     }
    ],
@@ -690,6 +726,10 @@
     {
      "id": "SCI.3.8",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT25.9",
+     "rel": "teaches"
     }
    ],
    "why": "As the parent point; the season wheel also meets 'la periodicità dei fenomeni celesti (dì/notte, percorsi del sole, stagioni)'.",
@@ -723,6 +763,10 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.3.2",
      "rel": "teaches"
     }
    ],
@@ -879,6 +923,10 @@
    "rows": [
     {
      "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.3.2",
      "rel": "teaches"
     }
    ],
@@ -1132,6 +1180,10 @@
     {
      "id": "MAT.3.4",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
     }
    ],
    "why": "Adding with base-ten blocks works on place value and is the step before 'gli algoritmi scritti usuali'.",
@@ -1146,6 +1198,10 @@
     {
      "id": "MAT.3.4",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
     }
    ],
    "why": "As for addition: the block model precedes the written algorithm of MAT.3.4.",
@@ -1170,6 +1226,10 @@
     {
      "id": "MAT.3.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT25.3.1",
+     "rel": "teaches"
     }
    ],
    "why": "The skill line gives no prices; in classe seconda they are whole euros or cents, so the sums are MAT.3.3 and they prepare 'semplici addizioni e sottrazioni, anche con riferimento alle monete' with decimals. With prices such as 2,50 € it would teach MAT.3.5.",
@@ -1204,6 +1264,10 @@
     {
      "id": "MAT.5.4",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names rounding. On the number line the child compares a number with the two tens ('confrontarli ... anche rappresentandoli sulla retta'); rounding serves 'Stimare il risultato di una operazione' (classe quinta).",
@@ -1291,7 +1355,7 @@
     },
     {
      "id": "MAT.3.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "'per salti di due, tre, ...' and the numerazioni that become the tabelline.",
@@ -1311,7 +1375,15 @@
    "rows": [
     {
      "id": "MAT.3.3",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.O5",
+     "rel": "teaches"
     }
    ],
    "why": "Sharing and grouping without the division sign is the idea before division as a 'semplice operazione'.",
@@ -1342,6 +1414,10 @@
     {
      "id": "MAT.5.10",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
     }
    ],
    "why": "Symmetry is named only in MAT.5.10 ('identificando elementi significativi e simmetrie'); deciding whether a line is a mirror line is its first step.",
@@ -1356,6 +1432,14 @@
     {
      "id": "MAT.5.10",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
     }
    ],
    "why": "Drawing the reflected half prepares 'Riconoscere figure ... riflesse' and the 'simmetrie' of MAT.5.10; both classe quinta.",
@@ -1366,6 +1450,18 @@
     {
      "id": "MAT.5.12",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches"
     }
    ],
    "why": "Letter-number squares (as in battaglia navale) come before 'Utilizzare il piano cartesiano per localizzare punti'.",
@@ -1400,6 +1496,10 @@
     {
      "id": "MAT.5.4",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
     }
    ],
    "why": "No objective names rounding: the number-line work is MAT.3.2 ('rappresentandoli sulla retta'), the purpose is 'Stimare il risultato di una operazione' (classe quinta).",
@@ -1419,6 +1519,14 @@
    "rows": [
     {
      "id": "MAT.5.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.5",
      "rel": "teaches"
     }
    ],
@@ -1496,6 +1604,10 @@
     {
      "id": "MAT.5.3",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
     }
    ],
    "why": "Equal jumps from 0 are counting 'per salti di due, tre, ...'; the numbers reached are the multiples of 'individuare multipli e divisori di un numero'.",
@@ -1509,7 +1621,7 @@
     },
     {
      "id": "MAT.3.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
    "why": "The commutative property is used and stated in mental calculation ('verbalizzare le procedure di calcolo') and halves the tables to learn.",
@@ -1629,7 +1741,7 @@
    "rows": [
     {
      "id": "MAT.3.14",
-     "rel": "extends"
+     "rel": "teaches"
     },
     {
      "id": "MAT.5.24",
@@ -1700,6 +1812,10 @@
     {
      "id": "MAT.5.18",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
     }
    ],
    "why": "'Determinare il perimetro di una figura utilizzando le più comuni formule o altri procedimenti': adding the sides is one of the 'altri procedimenti'. Placed at the end of classe quinta.",
@@ -1714,6 +1830,10 @@
     {
      "id": "MAT.5.19",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
     }
    ],
    "why": "Perimeter is found (MAT.5.18) and set against area counted in squares (before MAT.5.19): isoperimetria ed equiestensione.",
@@ -1728,6 +1848,10 @@
     {
      "id": "MAT.5.3",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
     }
    ],
    "why": "'Eseguire la divisione con resto fra numeri naturali' is a classe-quinta objective; within the tables it is a simple operation of classe terza.",
@@ -1742,6 +1866,10 @@
     {
      "id": "MAT.5.16",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
     }
    ],
    "why": "Angles appear only in classe quinta ('Confrontare e misurare angoli'; 'perpendicolarità'); comparing with a square corner is the first step.",
@@ -1780,6 +1908,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "Unit fractions of a shape: fractions are named only in the classe-quinta objectives ('Operare con le frazioni').",
@@ -1790,6 +1922,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "a/b as a copies of 1/b is the concept before 'Operare con le frazioni'.",
@@ -1800,6 +1936,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "From the unit fraction to the whole: fraction concept before MAT.5.5.",
@@ -1814,6 +1954,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "'Rappresentare i numeri conosciuti sulla retta' (classe quinta), here fractions between 0 and 1.",
@@ -1824,6 +1968,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "Comparing fractions with pictures is a first way of working with fractions (MAT.5.5).",
@@ -1834,6 +1982,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "'riconoscere frazioni equivalenti' is in MAT.5.5; with picture models in classe terza it is its first step.",
@@ -1844,6 +1996,10 @@
     {
      "id": "MAT.5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.5",
+     "rel": "teaches"
     }
    ],
    "why": "The fraction as operator on a quantity (1/3 of 12) belongs to 'Operare con le frazioni'.",
@@ -1886,6 +2042,10 @@
     {
      "id": "ITA.3.13",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.O3",
+     "rel": "teaches"
     }
    ],
    "why": "Pregrafismo: 'Acquisire le capacità manuali, percettive e cognitive necessarie per l'apprendimento della scrittura'.",
@@ -3395,6 +3555,18 @@
     {
      "id": "GEO.3.3",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT25.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT25.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.8",
+     "rel": "teaches"
     }
    ],
    "why": "'Leggere e interpretare la pianta dello spazio vicino': the key (legenda) and its symbols.",
@@ -3591,13 +3763,29 @@
   },
   "K:same-different-visual": {
    "none": "Visual discrimination puzzle; no objective of PART 2 asks it.",
-   "why": "It is perceptual training; the only objective on perception (ITA.3.13) is about writing, and the sheet works on pictures, not letters.",
-   "review": "author-all"
+   "why": "In «Uguale o diverso?» (infanzia, 5 anni) the child works at this goal: «aver maturato competenze in ambito logico e procedurale».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:mazes": {
    "none": "Mazes: no objective fits (MAT.3.8 is about walking and describing a real route).",
-   "why": "'Eseguire un semplice percorso partendo dalla descrizione verbale o dal disegno' is a movement in physical space, not finding the way through a maze.",
-   "review": "author-all"
+   "why": "In «I labirinti: trovo la strada» (infanzia, 5 anni) the child works at this goal: «aver maturato competenze in ambito logico e procedurale». In «I labirinti: trovo la strada» (infanzia, 5 anni) the child works at this goal: «Sapersi muovere e collocare nello spazio in autonomia».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:shadow-closure": {
    "none": "Visual perception puzzle; no objective of PART 2 asks it.",
@@ -3679,6 +3867,14 @@
     {
      "id": "ITA.3.16",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
     }
    ],
    "why": "Only the writing part fits: one complete sentence per difference ('Comunicare con frasi semplici e compiute'). The search itself has no objective.",
@@ -3688,6 +3884,10 @@
    "rows": [
     {
      "id": "MAT.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
      "rel": "teaches"
     }
    ],
@@ -3702,6 +3902,10 @@
     },
     {
      "id": "MAT.3.13",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.12",
      "rel": "teaches"
     }
    ],
@@ -3727,6 +3931,10 @@
     {
      "id": "MAT.3.13",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
     }
    ],
    "why": "Relations represented and read in a table.",
@@ -3734,8 +3942,14 @@
   },
   "3:latin-square-sudoku": {
    "none": "Sudoku: no objective of PART 2 asks it.",
-   "why": "A logic puzzle with no counterpart in the wording.",
-   "review": "author-all"
+   "why": "In «Il grande sudoku di figure» (classe 3) the child works at this goal: «Riesce a risolvere facili problemi in tutti gli ambiti di contenuto, mantenendo il controllo sia sul processo …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.T2",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:feelings": {
    "none": "Emotional education is not in the disciplines of this registry (infanzia: campo di esperienza 'Il sé e l'altro'; primaria: educazione civica).",
@@ -3754,8 +3968,14 @@
   },
   "2:explain-strategies": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for a lesson of the US school year that the teacher leads without a page; no unit of this language teaches it. Read it against the wording before a lesson of this language stands on it.",
-   "review": "year-design 2026-11-13"
+   "why": "In «La mia strategia e la tua: 47 + 28» (classe 2) the child works at this goal: «Descrive il procedimento seguito e riconosce strategie di soluzione diverse dalla propria».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:read-picture-book": {
    "none": "not yet read against this curriculum",
@@ -3782,6 +4002,10 @@
     {
      "id": "MAT.5.26",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
     }
    ],
    "why": "The objective of classes 4 and 5 is «di una coppia di eventi intuire … qual è il più probabile»; calling a draw certain, possible or impossible prepares it.",
@@ -3792,6 +4016,10 @@
     {
      "id": "MAT.5.26",
      "rel": "prepares"
+    },
+    {
+     "id": "MAT.3.13",
+     "rel": "teaches"
     }
    ],
    "why": "Two bags, one piece: which is more likely, or are they «ugualmente probabili»? The objective stands in classes 4 and 5.",
@@ -5547,8 +5775,14 @@
   },
   "K:act-out-verbs": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for an English lesson that waited for its page (acting out action words with close meanings; the rules of a book talk); read it against the wording when this language's units are designed.",
-   "review": "year-design 2026-11-25"
+   "why": "In «Striscio come un serpente, cammino in punta di piedi» (infanzia, 3 e 4 anni) the child works at this goal: «Produrre gesti, condotte, sequenze motorie, psico-motorie e coreutiche, sotto forma di movimenti controllati …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.2.C2",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
@@ -5572,8 +5806,14 @@
   },
   "3:multiply-multiples-of-10": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In «Moltiplico per 10, per 100 e per le decine» (classe 3) the child works at this goal: «Conoscere con sicurezza le tabelline della moltiplicazione dei numeri fino a 10. Eseguire le operazioni con i …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:multiply-in-steps": {
    "none": "not yet read against this curriculum",
@@ -5597,8 +5837,14 @@
   },
   "3:comma-notation-money-length": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-26 for the German year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
-   "review": "year-design 2026-11-26"
+   "why": "In «La virgola nei prezzi e nelle lunghezze» (classe 3) the child works at this goal: «Conoscere e spiegare il valore, la funzione e le semplici regole di uso del denaro nella vita quotidiana».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "CIV.8.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:old-body-measures": {
    "none": "not yet read against this curriculum",
@@ -6832,8 +7078,14 @@
   },
   "K:build-towers-bridges": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish NO/SO year design (batch NOSO-1); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+   "why": "In «Una torre e un ponte» (infanzia, 3 e 4 anni) the child works at this goal: «Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:me-and-a-friend": {
    "none": "not yet read against this curriculum",
@@ -7401,7 +7653,18 @@
   },
   "K:what-is-missing": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T4); read it against this curriculum when its language gets the page."
+   "why": "In «Che cosa manca? Il gioco del panno» (infanzia, 5 anni) the child works at this goal: «Operare semplici attività di raggruppamento, ordine, misurazione, quantificazione, confronto». In «Che cosa manca? Il gioco del panno» (infanzia, 5 anni) the child works at this goal: «aver maturato competenze in ambito logico e procedurale».",
+   "rows": [
+    {
+     "id": "INF25.5.C4",
+     "rel": "teaches"
+    },
+    {
+     "id": "INF25.F18",
+     "rel": "teaches"
+    }
+   ],
+   "review": "it-adapt-math"
   },
   "K:plan-do-review": {
    "none": "not yet read against this curriculum",
@@ -8768,8 +9031,18 @@
   },
   "2:lines-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Punto, retta, segmento» (classe 2) the child works at this goal: «Riconoscere, denominare e descrivere figure geometriche». In «Punto, retta, segmento» (classe 2) the child works at this goal: «Disegnare figure geometriche e costruire modelli materiali anche nello spazio».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:draw-shapes-on-grid": {
    "none": "not yet read against this curriculum",
@@ -8858,8 +9131,14 @@
   },
   "3:word-problems-with-sketch": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Problemi con numeri grandi e schema a barre» (classe 3) the child works at this goal: «Conoscere con sicurezza le tabelline della moltiplicazione dei numeri fino a 10. Eseguire le operazioni con i …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.4",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:timetables": {
    "none": "not yet read against this curriculum",
@@ -8873,8 +9152,18 @@
   },
   "3:cube-nets-and-tipping": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for the German curricula (Länder lines of Klasse 1-3 and Vorschule); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "g5-de 2026-12-17"
+   "why": "In «Lo sviluppo del cubo» (classe 3) the child works at this goal: «Riconoscere, denominare e descrivere figure geometriche». In «Lo sviluppo del cubo» (classe 3) the child works at this goal: «Disegnare figure geometriche e costruire modelli materiali anche nello spazio».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "MAT.3.10",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:frieze-patterns-tilings": {
    "none": "not yet read against this curriculum",
@@ -9546,13 +9835,25 @@
   },
   "1:position-words-in-pictures": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Davanti, dietro, a destra, a sinistra» (classe 1) the child works at this goal: «Eseguire e descrivere un semplice percorso partendo dalla descrizione verbale o dal disegno».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT25.5.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "1:change-money": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Monete e banconote: pago in modi diversi» (classe 1) the child works at this goal: «Eseguire semplici addizioni, sottrazioni e moltiplicazioni con i numeri naturali,».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT25.3.1",
+     "rel": "teaches"
+    }
+   ]
   },
   "2:body-measures-and-centimetres": {
    "none": "not yet read against this curriculum",
@@ -9606,8 +9907,14 @@
   },
   "3:check-results": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «La prova: controllo con l’operazione inversa» (classe 3) the child works at this goal: «Eseguire mentalmente semplici operazioni con i numeri naturali e verbalizzare le procedure di calcolo».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:operation-words": {
    "none": "not yet read against this curriculum",
@@ -9626,8 +9933,14 @@
   },
   "3:weight-word-problems": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Problemi con i pesi» (classe 3) the child works at this goal: «Misurare grandezze (lunghezze, tempo, ecc.) utilizzando sia unità arbitrarie sia unità e strumenti …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.14",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:quantity-and-price": {
    "none": "not yet read against this curriculum",
@@ -9651,8 +9964,14 @@
   },
   "3:geodreieck-parallel-perpendicular": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Rette parallele e perpendicolari» (classe 3) the child works at this goal: «Riconoscere, denominare e descrivere figure geometriche». In «Rette parallele e perpendicolari» (classe 3) the child works at this goal: «Disegnare figure geometriche e costruire modelli materiali anche nello spazio».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.9",
+     "rel": "teaches"
+    }
+   ]
   },
   "3:sort-solids-and-models": {
    "none": "not yet read against this curriculum",
@@ -9686,8 +10005,14 @@
   },
   "3:chance-experiments": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-17 for a line of a German curriculum (batch C4); no unit of this language teaches it yet. Read it against the wording before a lesson of this language stands on it.",
-   "review": "de-c4 2026-12-17"
+   "why": "In «Prevedo, estraggo, confronto» (classe 3) the child works at this goal: «Leggere e rappresentare relazioni e dati con diagrammi, schemi e tabelle». In «Prevedo, estraggo, confronto» (classe 3) the child works at this goal: «Costruisce ragionamenti formulando ipotesi, sostenendo le proprie idee e confrontandosi con il punto di vista …».",
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.T4",
+     "rel": "teaches"
+    }
+   ]
   },
   "K:my-favourite-media": {
    "none": "not yet read against this curriculum",
@@ -10158,25 +10483,57 @@
   },
   "2:guess-and-check": {
    "none": "no goal of this curriculum for these grades names it closely enough to claim",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Provo, controllo e correggo» (classe 2) the child works at this goal: «Descrive il procedimento seguito e riconosce strategie di soluzione diverse dalla propria»."
   },
   "3:choose-a-strategy": {
    "none": "no goal of this curriculum for these grades names it closely enough to claim",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.T3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Disegno, provo, faccio una tabella, parto dalla fine» (classe 3) the child works at this goal: «Descrive il procedimento seguito e riconosce strategie di soluzione diverse dalla propria»."
   },
   "3:always-sometimes-never": {
    "none": "no goal of this curriculum for these grades asks for a general statement to be tested and justified",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.12",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Sempre, a volte o mai?» (classe 3) the child works at this goal: «Argomentare sui criteri che sono stati usati per realizzare classificazioni e ordinamenti assegnati»."
   },
   "3:four-representations": {
    "none": "no goal of this curriculum for these grades names it closely enough to claim",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "MAT.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «La stessa moltiplicazione in quattro modi» (classe 3) the child works at this goal: «Eseguire mentalmente semplici operazioni con i numeri naturali e verbalizzare le procedure di calcolo»."
   },
   "K:teach-a-game": {
    "rows": [
     {
      "id": "ITA.3.4",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.2.C2",
+     "rel": "teaches"
     }
    ],
    "why": "The child puts the steps of a game in order, explains the game and its rules to others and plays it with them.",
@@ -10491,7 +10848,14 @@
   },
   "K:invent-a-game": {
    "none": "physical education is not among the subjects registered for this curriculum",
-   "review": "new-1, read against the goal texts 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.1.C4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Inventiamo un gioco» (infanzia, 3 e 4 anni) the child works at this goal: «Avere cura e rispetto di sé, degli altri e dell’ambiente, affrontando positivamente i conflitti e imparando a …»."
   },
   "1:ice-on-the-lake": {
    "none": "no goal of the documents registered here names safety on ice, in the gym or outdoors",
@@ -11368,7 +11732,14 @@
   },
   "P:movement-course": {
    "none": "a point of the year before school: no goal of the documents registered here asks for it",
-   "review": "new-3, read against the goal texts and the pages 2026-12-22"
+   "review": "it-adapt-math",
+   "rows": [
+    {
+     "id": "INF25.5.C3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In «Il percorso: sopra, sotto, attraverso» (infanzia, 3 e 4 anni) the child works at this goal: «Sapersi muovere e collocare nello spazio in autonomia»."
   },
   "P:song-in-pictures": {
    "rows": [
@@ -11469,6 +11840,10 @@
     {
      "id": "MAT.3.3",
      "rel": "prepares"
+    },
+    {
+     "id": "INF25.1.O3",
+     "rel": "teaches"
     }
    ],
    "why": "The child moves a pawn forward and back on a numbered track to 10 and finds the landing square, the move or the starting square. A goal marked as prepared comes later or asks for more than this page.",
@@ -11597,6 +11972,10 @@
     {
      "id": "GEO.3.2",
      "rel": "teaches"
+    },
+    {
+     "id": "MAT25.5.1",
+     "rel": "teaches"
     }
    ],
    "why": "The child reads a plan of the classroom seen from above, says who sits in front, behind, left and right, and draws a plan of its own class.",
@@ -11686,6 +12065,10 @@
    "rows": [
     {
      "id": "MAT.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "CIV.8.1",
      "rel": "teaches"
     }
    ],

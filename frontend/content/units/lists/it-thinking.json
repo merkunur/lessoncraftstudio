@@ -1,0 +1,281 @@
+{
+ "$comment": "Ragionare, infanzia to classe terza: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025 (infanzia, classe 1) and 2012 (classi 2 and 3). See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines it/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "itk-rag-guarda-pensa",
+   "slug": "guarda-confronta-ragiona-scuola-infanzia",
+   "title": "Guardo, confronto, ragiono",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Logica nella scuola dell’infanzia: schede e giochi",
+   "metaDescription": "Logica per i 5 anni: {L} lezioni in {W} settimane con uguale e diverso, differenze, ombre, labirinti, disegni sui quadretti e il gioco del Che cosa manca.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ],
+     "title": "Uguale o diverso?",
+     "line": "INF25.5.C4 INF25.F18"
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ],
+     "title": "Trova le differenze",
+     "line": "INF25.5.C4"
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ],
+     "title": "Di chi è l’ombra?",
+     "line": "INF25.5.C5"
+    },
+    {
+     "point": "K:what-is-missing",
+     "types": [
+      "K-768"
+     ],
+     "title": "Che cosa manca? Il gioco del panno",
+     "line": "INF25.5.C4 INF25.F18"
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ],
+     "title": "I labirinti: trovo la strada",
+     "line": "INF25.F18 INF25.5.C3"
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ],
+     "title": "Copio il disegno sui quadretti",
+     "line": "INF25.F18 INF25.5.O3"
+    },
+    {
+     "point": "K:matrix-logic",
+     "types": [
+      "K-068"
+     ],
+     "title": "Che cosa va nel posto vuoto?",
+     "line": "INF25.F18"
+    }
+   ]
+  },
+  {
+   "id": "it1-rag-indizi",
+   "slug": "giochi-di-logica-classe-prima",
+   "title": "Indizi, labirinti e codici",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Giochi di logica in classe prima: schede e UDA",
+   "metaDescription": "Giochi di logica in classe prima: {L} lezioni in {W} settimane con differenze da contare, labirinti, sudoku di figure, indizi e un codice.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-415"
+     ],
+     "title": "Quante differenze ci sono?",
+     "line": "MAT25.8"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422",
+      "G1-423"
+     ],
+     "title": "La strada più breve",
+     "line": "MAT25.5.1"
+    },
+    {
+     "point": "1:picture-sudoku",
+     "types": [
+      "G1-158",
+      "G1-471"
+     ],
+     "title": "Sudoku di figure",
+     "line": "MAT25.8 MAT25.C2"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "title": "Leggo gli indizi: chi è?",
+     "line": "MAT25.C2"
+    },
+    {
+     "point": "1:secret-code",
+     "types": [
+      "G1-540",
+      "G1-542"
+     ],
+     "title": "Codice segreto: i numeri diventano lettere",
+     "line": "MAT25.10.1"
+    }
+   ]
+  },
+  {
+   "id": "it2-rag-prova",
+   "slug": "problemi-di-logica-classe-seconda",
+   "title": "Provo, controllo, spiego",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Problemi di logica in classe seconda: schede e UDA",
+   "metaDescription": "Problemi di logica in classe seconda: {L} lezioni in una settimana per trovare differenze, leggere indizi, cercare tutte le possibilità e procedere per tentativi.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ],
+     "title": "Dieci differenze da trovare e scrivere",
+     "line": "MAT.3.11 MAT.T3"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319"
+     ],
+     "title": "Tre indizi, una risposta",
+     "line": "MAT.3.13 MAT.T2"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344",
+      "G2-345"
+     ],
+     "title": "Sì, no, oppure: indizi più difficili",
+     "line": "MAT.3.13 MAT.T2 MAT.T4"
+    },
+    {
+     "point": "2:find-all-combinations",
+     "types": [
+      "G2-943"
+     ],
+     "title": "Berretti e guanti: trovo tutti i modi",
+     "line": "MAT.T2"
+    },
+    {
+     "point": "2:guess-and-check",
+     "types": [
+      "G2-002"
+     ],
+     "title": "Provo, controllo e correggo",
+     "line": "MAT.T2 MAT.T3"
+    }
+   ]
+  },
+  {
+   "id": "it3-rag-strategie",
+   "slug": "problem-solving-classe-terza",
+   "title": "Problemi difficili: scelgo una strategia",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Problem solving in classe terza: logica e strategie, UDA",
+   "metaDescription": "Problem solving in classe terza: {L} lezioni in {W} settimane con strategie da scegliere, cerchi da riempire, indizi, sudoku, quadrati magici e frasi da dimostrare.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ],
+     "title": "Classifico in due cerchi",
+     "line": "MAT.3.11 MAT.3.12"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378",
+      "G3-379"
+     ],
+     "title": "Molti indizi, una soluzione",
+     "line": "MAT.3.13 MAT.T2"
+    },
+    {
+     "point": "3:latin-square-sudoku",
+     "types": [
+      "G3-348",
+      "G3-471"
+     ],
+     "title": "Il grande sudoku di figure",
+     "line": "MAT.T2"
+    },
+    {
+     "point": "3:magic-squares",
+     "types": [
+      "G3-349",
+      "G3-472"
+     ],
+     "title": "Quadrati magici e gabbie di numeri",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "3:choose-a-strategy",
+     "types": [
+      "G3-006"
+     ],
+     "title": "Disegno, provo, faccio una tabella, parto dalla fine",
+     "line": "MAT.T2 MAT.T3"
+    },
+    {
+     "point": "3:always-sometimes-never",
+     "types": [
+      "G3-007"
+     ],
+     "title": "Sempre, a volte o mai?",
+     "line": "MAT.T4 MAT.3.12"
+    },
+    {
+     "point": "3:invent-word-problems",
+     "types": [
+      "G3-290"
+     ],
+     "title": "Invento un problema per 24 : 4",
+     "line": "MAT.T1 MAT.T2"
+    },
+    {
+     "point": "3:four-representations",
+     "types": [
+      "G3-008"
+     ],
+     "title": "La stessa moltiplicazione in quattro modi",
+     "line": "MAT.T5 MAT.3.3"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "it1-rag-indizi"
+  ],
+  "2": [
+   "it2-rag-prova"
+  ],
+  "3": [
+   "it3-rag-strategie"
+  ],
+  "K": [
+   "itk-rag-guarda-pensa"
+  ]
+ }
+}

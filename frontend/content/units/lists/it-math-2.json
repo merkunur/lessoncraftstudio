@@ -1,0 +1,948 @@
+{
+ "$comment": "Classe seconda, matematica: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012, matematica. See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines it/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it2-mat-ripartiamo",
+   "slug": "numeri-fino-a-100-classe-seconda",
+   "title": "Ripartiamo: i numeri fino a 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "I numeri fino a 100 in classe seconda: UDA e schede",
+   "metaDescription": "I numeri fino a 100 in classe seconda: {L} lezioni in {W} settimane per ripassare decine e unità, calcolo entro il 20, tavola del cento, pari e dispari.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-208"
+     ],
+     "title": "Me lo ricordo ancora? Calcolo fino a 20",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ],
+     "title": "Il doppio e la metà fino a 20",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G1-560"
+     ],
+     "title": "Raggruppo per dieci: decine e unità",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-210",
+      "G1-225"
+     ],
+     "title": "Numeri in parole: ventotto, trentatré",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-257"
+     ],
+     "title": "Il numero del giorno fino a 99",
+     "line": "MAT.3.2 MAT.T5"
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ],
+     "title": "Salti sulla tavola del cento",
+     "line": "MAT.3.2 MAT.3.3"
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-310"
+     ],
+     "title": "Linee dei numeri che non partono da zero",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-352",
+      "G2-218"
+     ],
+     "title": "Pari e dispari fino a 100",
+     "line": "MAT.3.11"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-calcolo-mentale",
+   "slug": "calcolo-mentale-entro-il-100-classe-seconda",
+   "title": "Calcolo a mente entro il 100",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Calcolo a mente entro il 100: classe seconda, schede",
+   "metaDescription": "Calcolo a mente entro il 100 in classe seconda: {L} lezioni in {W} settimane con gli amici del 100, i salti sulla linea vuota e le strategie da raccontare.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:addition-tables-both-ways",
+     "types": [
+      "G2-168"
+     ],
+     "title": "La tabella dell’addizione avanti e indietro",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:bonds-to-100",
+     "types": [
+      "G1-440"
+     ],
+     "title": "Gli amici del 100",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-557"
+     ],
+     "title": "Passo la decina: 38 + 5",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-500"
+     ],
+     "title": "Addizioni a salti sulla linea vuota",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G2-501"
+     ],
+     "title": "Sottrazioni a salti sulla linea vuota",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G2-504"
+     ],
+     "title": "Decine con decine, unità con unità",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:explain-strategies",
+     "types": [
+      "G2-635"
+     ],
+     "title": "La mia strategia e la tua: 47 + 28",
+     "line": "MAT.3.3 MAT.T3"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-446"
+     ],
+     "title": "Mi alleno: calcolo a mente fino a 100",
+     "line": "MAT.3.3"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-colonna",
+   "slug": "operazioni-in-colonna-classe-seconda",
+   "title": "Addizioni e sottrazioni in colonna",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Addizioni e sottrazioni in colonna: classe seconda",
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe seconda: {L} lezioni in {W} settimane prima senza cambio, poi con riporto e prestito, dai blocchi al quaderno.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-251"
+     ],
+     "title": "In colonna senza cambio",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G1-573",
+      "G2-203"
+     ],
+     "title": "Addizioni con i blocchi: cambio 10 unità",
+     "line": "MAT.3.2 MAT.3.3"
+    },
+    {
+     "point": "1:column-addition-with-a-carry",
+     "types": [
+      "G1-923"
+     ],
+     "title": "Il riporto: dove scrivo la decina in più?",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255"
+     ],
+     "title": "Addizioni in colonna con il riporto",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ],
+     "title": "Sottrazioni con i blocchi: apro una decina",
+     "line": "MAT.3.2 MAT.3.3"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-256"
+     ],
+     "title": "Sottrazioni in colonna con il prestito",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-514"
+     ],
+     "title": "Tre e quattro addendi in colonna",
+     "line": "MAT.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-problemi",
+   "slug": "problemi-classe-seconda-dati-domanda-operazione",
+   "title": "Problemi: dati, domanda, operazione, risposta",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Problemi classe seconda: dati, operazione, risposta",
+   "metaDescription": "Problemi in classe seconda: {L} lezioni in {W} settimane per trovare i dati e la domanda, disegnare uno schema a barre, usare due operazioni e inventare problemi.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-506"
+     ],
+     "title": "Domanda, operazione, risposta",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509"
+     ],
+     "title": "Disegno il problema con le barre",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-510"
+     ],
+     "title": "Quanti erano all’inizio?",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-512"
+     ],
+     "title": "Quanti in più, quanti in meno?",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-511",
+      "G2-489"
+     ],
+     "title": "Problemi con due operazioni",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "2:ask-and-write-story-problems",
+     "types": [
+      "G2-961"
+     ],
+     "title": "Che cosa posso calcolare? Invento la domanda",
+     "line": "MAT.T1 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-figure",
+   "slug": "linee-figure-e-simmetria-classe-seconda",
+   "title": "Linee, figure, solidi e simmetria",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Figure geometriche in classe seconda: UDA e schede",
+   "metaDescription": "Figure geometriche in classe seconda: {L} lezioni in {W} settimane con rette e segmenti, lati e vertici, facce e spigoli, costruzioni e simmetria.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:lines-parallel-perpendicular",
+     "types": [
+      "G2-963"
+     ],
+     "title": "Punto, retta, segmento",
+     "line": "MAT.3.9 MAT.3.10"
+    },
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ],
+     "title": "Classifico le figure: lati e vertici",
+     "line": "MAT.3.11 MAT.3.9"
+    },
+    {
+     "point": "2:draw-shapes-on-grid",
+     "types": [
+      "G2-964"
+     ],
+     "title": "Disegno figure sul quaderno a quadretti",
+     "line": "MAT.3.10"
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "G2-243"
+     ],
+     "title": "I solidi intorno a noi",
+     "line": "MAT.3.9"
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-245",
+      "G2-246"
+     ],
+     "title": "Facce, spigoli e vertici",
+     "line": "MAT.3.9"
+    },
+    {
+     "point": "2:cube-buildings-plans",
+     "types": [
+      "G2-967"
+     ],
+     "title": "La costruzione vista dall’alto",
+     "line": "MAT.3.10"
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-247",
+      "G2-248"
+     ],
+     "title": "L’asse di simmetria",
+     "line": "MAT.3.9"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G2-253",
+      "G2-264"
+     ],
+     "title": "Completo la figura simmetrica sui quadretti",
+     "line": "MAT.3.9 MAT.3.10"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-dati",
+   "slug": "dati-classificazioni-e-probabilita-classe-seconda",
+   "title": "Dati, classificazioni e probabilità",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Dati, grafici e probabilità: classe seconda, schede",
+   "metaDescription": "Dati e probabilità in classe seconda: {L} lezioni in {W} settimane con tabelle a doppia entrata, grafici a colonne, ideogrammi, regole da scoprire e un sacchetto.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ],
+     "title": "Dalle stanghette al grafico a colonne",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "2:chart-words-and-own-questions",
+     "types": [
+      "G2-940"
+     ],
+     "title": "La tabella: riga, colonna e la mia domanda",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ],
+     "title": "L’ideogramma: un disegno vale due",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "2:what-the-graph-tells",
+     "types": [
+      "G2-971"
+     ],
+     "title": "La nostra indagine: che cosa dice il grafico?",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "2:find-the-sorting-rule",
+     "needs": "it-math-3",
+     "title": "Con quale regola? Scopro il criterio",
+     "line": "MAT.3.12 MAT.3.11"
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-508"
+     ],
+     "title": "Esperimento: estraggo e conto",
+     "line": "MAT.3.13"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-moltiplicazione",
+   "slug": "la-moltiplicazione-classe-seconda",
+   "title": "La moltiplicazione: tante volte lo stesso numero",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "La moltiplicazione in classe seconda: UDA e schede",
+   "metaDescription": "La moltiplicazione in classe seconda: {L} lezioni in {W} settimane dall’addizione ripetuta agli schieramenti, con il segno × e i nomi dei numeri dell’operazione.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-213"
+     ],
+     "title": "Gruppi uguali: aggiungo sempre lo stesso",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-210"
+     ],
+     "title": "Dall’addizione alla moltiplicazione: il segno ×",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ],
+     "title": "Schieramenti: righe e colonne",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-515"
+     ],
+     "title": "Quanti quadrati? Uso la moltiplicazione",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314"
+     ],
+     "title": "Giro lo schieramento: 3 × 5 e 5 × 3",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:math-vocabulary",
+     "types": [
+      "G2-973"
+     ],
+     "title": "Addendi, somma, differenza, fattori, prodotto",
+     "line": "MAT.3.3"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-tabelline",
+   "slug": "tabelline-del-2-3-4-5-10-classe-seconda",
+   "title": "Le tabelline del 2, 3, 4, 5 e 10",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Tabelline del 2, 3, 4, 5 e 10: classe seconda, schede",
+   "metaDescription": "Le tabelline del 2, 3, 4, 5 e 10 in classe seconda: {L} lezioni in {W} settimane con salti, schieramenti e trucchi per ricordarle a memoria con sicurezza.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ],
+     "title": "La tabellina è una fila di salti",
+     "line": "MAT.3.1 MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ],
+     "title": "La tabellina del 2",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-366",
+      "G3-365"
+     ],
+     "title": "La tabellina del 10 e quella del 5",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ],
+     "title": "Conto per 3 e per 4",
+     "line": "MAT.3.1 MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-367"
+     ],
+     "title": "La tabellina del 3",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-368"
+     ],
+     "title": "La tabellina del 4",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "2:tables-1-to-5-and-10-mixed",
+     "types": [
+      "G2-145"
+     ],
+     "title": "Tabelline mescolate: 2, 3, 4, 5 e 10",
+     "line": "MAT.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-divisione",
+   "slug": "la-divisione-classe-seconda",
+   "title": "La divisione: distribuire e raggruppare",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "La divisione in classe seconda: schede e UDA",
+   "metaDescription": "La divisione in classe seconda: {L} lezioni in {W} settimane per distribuire in parti uguali, formare gruppi, usare il segno : e scegliere l’operazione.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-216"
+     ],
+     "title": "Distribuisco in parti uguali",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "G2-217"
+     ],
+     "title": "Raggruppo: quanti gruppi vengono?",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ],
+     "title": "Il segno : divido tutto",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-311"
+     ],
+     "title": "Moltiplicazione e divisione sono legate",
+     "line": "MAT.3.3 MAT.3.4"
+    },
+    {
+     "point": "2:choose-the-operation",
+     "types": [
+      "G2-146"
+     ],
+     "title": "Quale operazione? + − × :",
+     "line": "MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-misure",
+   "slug": "misure-lunghezza-peso-capacita-classe-seconda",
+   "title": "Misure: lunghezza, peso, capacità",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Le misure in classe seconda: lunghezza, peso, capacità",
+   "metaDescription": "Le misure in classe seconda: {L} lezioni in {W} settimane per stimare con il corpo e poi misurare in metri, centimetri, chilogrammi, grammi, litri e decilitri.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:estimate-with-my-body",
+     "needs": "it-math-4",
+     "title": "Passi, braccia, spanne: stimo da qui",
+     "line": "MAT.3.6 MAT.3.14"
+    },
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ],
+     "title": "Misuro con il righello",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:estimate-lengths",
+     "types": [
+      "G2-637"
+     ],
+     "title": "Metro e centimetro: stimo, poi misuro",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236",
+      "G2-518"
+     ],
+     "title": "Quanto è più lungo?",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-632"
+     ],
+     "title": "Il chilogrammo: peso e confronto",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-261"
+     ],
+     "title": "Il peso in grammi",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-503"
+     ],
+     "title": "La caraffa graduata: decilitri",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:choose-units",
+     "types": [
+      "G2-477",
+      "G2-160"
+     ],
+     "title": "Quale unità di misura scelgo?",
+     "line": "MAT.3.14"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-tempo",
+   "slug": "orologio-e-calendario-classe-seconda",
+   "title": "L’orologio e il calendario",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "L’orologio in classe seconda: quarti d’ora, schede",
+   "metaDescription": "L’orologio in classe seconda: {L} lezioni in {W} settimane con le tre e un quarto, i minuti di 5 in 5, il calendario e la durata delle attività di ogni giorno.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-235"
+     ],
+     "title": "Disegno le lancette: i quarti d’ora",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250"
+     ],
+     "title": "Le tre e un quarto, le tre meno un quarto",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-236"
+     ],
+     "title": "Di cinque in cinque minuti",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-249"
+     ],
+     "title": "Che ora è?",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-277",
+      "G2-298"
+     ],
+     "title": "Leggo il calendario",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-312",
+      "G2-296"
+     ],
+     "title": "Trovo la data e conto i giorni",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G2-633"
+     ],
+     "title": "Quanto dura? Dall’inizio alla fine",
+     "line": "MAT.3.14"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-euro",
+   "slug": "euro-e-centesimi-classe-seconda",
+   "title": "Euro e centesimi: spesa e resto",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Euro e centesimi in classe seconda: schede e UDA",
+   "metaDescription": "Euro e centesimi in classe seconda: {L} lezioni in {W} settimane per contare monete e banconote, leggere un prezzo con la virgola, pagare e controllare il resto.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-472",
+      "G2-291"
+     ],
+     "title": "Pago il prezzo esatto",
+     "line": "CIV.8.1 MAT.T2"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-162"
+     ],
+     "title": "Il borsellino: euro e centesimi",
+     "line": "MAT.3.3 CIV.8.1"
+    },
+    {
+     "point": "2:price-with-a-comma",
+     "types": [
+      "G2-163"
+     ],
+     "title": "Il prezzo con la virgola: 2,05 €",
+     "line": "MAT.3.5 CIV.8.1"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-293",
+      "G2-294"
+     ],
+     "title": "Quanto resto? Bastano i soldi?",
+     "line": "CIV.8.1 MAT.T2"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-631"
+     ],
+     "title": "Pago con le banconote e controllo il resto",
+     "line": "MAT.3.3 CIV.8.1"
+    },
+    {
+     "point": "2:convert-money-time-units",
+     "types": [
+      "G2-970"
+     ],
+     "title": "100 centesimi e 60 minuti: due cambi diversi",
+     "line": "MAT.3.14 CIV.8.1"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-oltre-100",
+   "slug": "numeri-oltre-il-100-classe-seconda",
+   "title": "Oltre il 100: centinaia, decine, unità",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Le centinaia in classe seconda: abaco, schede e UDA",
+   "metaDescription": "I numeri oltre il 100 in classe seconda: {L} lezioni in {W} settimane con l’abaco a tre aste, il valore delle cifre, il confronto e 100 in più o in meno.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:abacus-hundreds",
+     "needs": "it-math-5",
+     "title": "L’abaco con tre aste: h, da, u",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-227"
+     ],
+     "title": "Leggo i blocchi: h, da, u",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-401"
+     ],
+     "title": "Scompongo: 347 = 300 + 40 + 7",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-225"
+     ],
+     "title": "Quanto vale questa cifra?",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ],
+     "title": "Confronto e metto in ordine",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ],
+     "title": "100 in più, 100 in meno",
+     "line": "MAT.3.3 MAT.3.2"
+    }
+   ]
+  },
+  {
+   "id": "it2-mat-percorsi",
+   "slug": "percorsi-mappe-e-coordinate-classe-seconda",
+   "title": "Percorsi, mappe e coordinate",
+   "grade": "2",
+   "subject": "math",
+   "metaTitle": "Percorsi e coordinate in classe seconda: coding, UDA",
+   "metaDescription": "Percorsi e coordinate in classe seconda: {L} lezioni in una settimana per leggere una mappa, dare istruzioni, scrivere e correggere un programma, trovare caselle.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:routes-on-a-plan",
+     "types": [
+      "G2-962"
+     ],
+     "title": "Il percorso sulla mappa: lo faccio e lo racconto",
+     "line": "MAT.3.8"
+    },
+    {
+     "point": "2:program-a-path",
+     "types": [
+      "G2-167"
+     ],
+     "title": "Scrivo un programma per il robot",
+     "line": "MAT.3.8"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G2-505"
+     ],
+     "title": "Correggo il programma di frecce",
+     "line": "MAT.3.8"
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-302"
+     ],
+     "title": "Le coordinate sulla griglia",
+     "line": "MAT.3.7 MAT.3.13"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "2": [
+   "it2-mat-ripartiamo",
+   "it2-mat-calcolo-mentale",
+   "it2-mat-colonna",
+   "it2-mat-problemi",
+   "it2-mat-figure",
+   "it2-mat-dati",
+   "it2-mat-moltiplicazione",
+   "it2-mat-tabelline",
+   "it2-mat-divisione",
+   "it2-mat-misure",
+   "it2-mat-tempo",
+   "it2-mat-euro",
+   "it2-mat-oltre-100",
+   "it2-mat-percorsi"
+  ]
+ }
+}

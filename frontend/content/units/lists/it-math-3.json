@@ -1,0 +1,1001 @@
+{
+ "$comment": "Classe terza, matematica: the Italian year authored 2026-12-28 on Indicazioni nazionali 2012, matematica. See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines it/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it3-mat-numeri-1000",
+   "slug": "numeri-fino-a-1000-classe-terza",
+   "title": "I numeri fino a 1.000",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "I numeri fino a 1000 in classe terza: UDA e schede",
+   "metaDescription": "I numeri fino a 1000 in classe terza: {L} lezioni in {W} settimane con centinaia, decine e unità, numeri in cifre e in parole, calcolo a mente e arrotondamento.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-282"
+     ],
+     "title": "Mille: 10 centinaia, 100 decine, 1.000 unità",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "3:represent-numbers-to-1000",
+     "types": [
+      "G3-283"
+     ],
+     "title": "Leggo e scrivo i numeri fino a 1.000",
+     "line": "MAT.3.2 MAT.T5"
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-398",
+      "G2-399"
+     ],
+     "title": "Quale cifra decide? Confronto i numeri",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-633"
+     ],
+     "title": "Calcolo a mente con centinaia e decine",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-221",
+      "G2-346"
+     ],
+     "title": "Arrotondo alla decina",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-388",
+      "G3-323"
+     ],
+     "title": "Arrotondo al centinaio",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-326",
+      "G3-329"
+     ],
+     "title": "Scopro la regola della successione",
+     "line": "MAT.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-colonna-1000",
+   "slug": "addizioni-sottrazioni-in-colonna-classe-terza",
+   "title": "Addizioni e sottrazioni in colonna fino a 1.000",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Addizioni e sottrazioni in colonna: classe terza",
+   "metaDescription": "Addizioni e sottrazioni in colonna in classe terza: {L} lezioni in {W} settimane con riporto e prestito, la prova, la stima e problemi con due operazioni.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359",
+      "G3-361"
+     ],
+     "title": "Addizioni in colonna con il riporto",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:explain-written-addition",
+     "types": [
+      "G3-291"
+     ],
+     "title": "Spiego ogni passo e trovo l’errore",
+     "line": "MAT.3.4 MAT.T3"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-360"
+     ],
+     "title": "Sottrazioni in colonna con il prestito",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-362"
+     ],
+     "title": "Sottrazioni con lo zero: 500 − 236",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:check-results",
+     "types": [
+      "G3-292"
+     ],
+     "title": "La prova: controllo con l’operazione inversa",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ],
+     "title": "Stimo la somma prima di calcolare",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ],
+     "title": "Problemi con due operazioni fino a 1.000",
+     "line": "MAT.3.4 MAT.T2"
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-357",
+      "G3-363"
+     ],
+     "title": "Mi alleno: riporto e prestito insieme",
+     "line": "MAT.3.4"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-tabelline",
+   "slug": "tabelline-del-6-7-8-9-classe-terza",
+   "title": "Le tabelline del 6, 7, 8 e 9",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Tabelline del 6, 7, 8 e 9 in classe terza: schede",
+   "metaDescription": "Le tabelline del 6, 7, 8 e 9 in classe terza: {L} lezioni in {W} settimane con trucchi, scomposizioni, tavola pitagorica e i primi problemi con i gruppi uguali.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-358"
+     ],
+     "title": "Ripasso le tabelline che so già",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-402",
+      "G3-482"
+     ],
+     "title": "La tabellina del 6 e quella del 7 con i trucchi",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-403"
+     ],
+     "title": "Mi alleno con la tabellina del 7",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-404"
+     ],
+     "title": "La tabellina dell’8",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-405"
+     ],
+     "title": "La tabellina del 9",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-410"
+     ],
+     "title": "Trucchi per le tabelline: il doppio e il 10",
+     "line": "MAT.3.3 MAT.3.4"
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-483",
+      "G3-407"
+     ],
+     "title": "Scompongo 7 × 8 e completo la tavola pitagorica",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-375"
+     ],
+     "title": "Problemi con la moltiplicazione",
+     "line": "MAT.3.4 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-divisione",
+   "slug": "divisione-e-resto-classe-terza",
+   "title": "La divisione e il resto",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Divisioni con il resto in classe terza: schede e UDA",
+   "metaDescription": "Divisioni con il resto in classe terza: {L} lezioni in {W} settimane con salti indietro, gruppi, fattore mancante, resto e problemi da distinguere.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ],
+     "title": "Quante volte posso togliere?",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-312",
+      "G3-369"
+     ],
+     "title": "Il fattore mancante e la famiglia di × e :",
+     "line": "MAT.3.3 MAT.3.4"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-372",
+      "G3-373"
+     ],
+     "title": "Distribuisco o raggruppo? Due tipi di problema",
+     "line": "MAT.3.4 MAT.T2"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-380",
+      "G3-377"
+     ],
+     "title": "Che cosa avanza? Il resto",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-384",
+      "G3-381"
+     ],
+     "title": "Divisioni con il resto in riga",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-382",
+      "G3-383"
+     ],
+     "title": "Il resto è sempre minore del divisore",
+     "line": "MAT.3.3 MAT.T3"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-moltiplicazione-colonna",
+   "slug": "moltiplicazioni-in-colonna-classe-terza",
+   "title": "Moltiplicazioni più grandi: a mente e in colonna",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Moltiplicazioni in colonna: classe terza, schede",
+   "metaDescription": "Moltiplicazioni in colonna in classe terza: {L} lezioni in {W} settimane, da × 10 e × 100 alla scomposizione di 4 × 37, fino al calcolo in colonna con il riporto.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:multiply-multiples-of-10",
+     "types": [
+      "G3-635"
+     ],
+     "title": "Moltiplico per 10, per 100 e per le decine",
+     "line": "MAT.3.3 MAT.3.4"
+    },
+    {
+     "point": "3:multiply-in-steps",
+     "types": [
+      "G3-636"
+     ],
+     "title": "Scompongo: 4 × 37 = 4 × 30 + 4 × 7",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:written-multiplication",
+     "types": [
+      "G3-989"
+     ],
+     "title": "La moltiplicazione in colonna",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:times-as-many",
+     "types": [
+      "G3-910"
+     ],
+     "title": "Il doppio, il triplo, il quadruplo",
+     "line": "MAT.3.3 MAT.T5"
+    },
+    {
+     "point": "3:choose-method-exact-or-estimate",
+     "types": [
+      "G3-990"
+     ],
+     "title": "A mente, in colonna o basta una stima?",
+     "line": "MAT.3.3 MAT.T2"
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-486"
+     ],
+     "title": "Due operazioni: moltiplico e divido",
+     "line": "MAT.3.4 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-divisione-colonna",
+   "slug": "divisioni-in-colonna-classe-terza",
+   "title": "Divisioni in colonna",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Divisioni in colonna in classe terza: spiegazione e schede",
+   "metaDescription": "Divisioni in colonna in classe terza: {L} lezioni in {W} settimane per scomporre il dividendo, imparare i passi uno alla volta, fare la prova e risolvere problemi.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:divide-in-steps",
+     "types": [
+      "G3-637"
+     ],
+     "title": "Divido un pezzo alla volta: 84 : 4",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:written-division",
+     "needs": "it-math-6",
+     "title": "La divisione in colonna: i passi",
+     "line": "MAT.3.4"
+    },
+    {
+     "point": "3:operation-words",
+     "types": [
+      "G3-297"
+     ],
+     "title": "Dividendo, divisore, quoziente e resto",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-374",
+      "G3-370"
+     ],
+     "title": "Problemi: moltiplico o divido?",
+     "line": "MAT.3.4 MAT.T2"
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-376"
+     ],
+     "title": "Tre problemi misti in un foglio",
+     "line": "MAT.3.4 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-migliaia",
+   "slug": "le-migliaia-classe-terza",
+   "title": "Oltre il mille: le migliaia",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Le migliaia in classe terza: schede e UDA",
+   "metaDescription": "Le migliaia in classe terza: {L} lezioni in {W} settimane per leggere, comporre e confrontare i numeri fino a 9.999, calcolare a mente e risolvere problemi.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:thousand-bundled",
+     "types": [
+      "G3-170"
+     ],
+     "title": "Migliaia, centinaia, decine, unità",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ],
+     "title": "Confronto numeri di quattro cifre",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "3:compare-order-to-10000",
+     "types": [
+      "G3-172"
+     ],
+     "title": "Compreso tra, precedente, successivo",
+     "line": "MAT.3.2"
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-390",
+      "G3-391"
+     ],
+     "title": "Arrotondo alla decina e al centinaio",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:mental-math-hundreds-tens",
+     "types": [
+      "G3-173"
+     ],
+     "title": "Aggiungo 38, tolgo 29: passo dalla decina",
+     "line": "MAT.3.3"
+    },
+    {
+     "point": "3:word-problems-with-sketch",
+     "types": [
+      "G3-175"
+     ],
+     "title": "Problemi con numeri grandi e schema a barre",
+     "line": "MAT.3.4 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-geometria",
+   "slug": "rette-angoli-e-figure-classe-terza",
+   "title": "Rette, angoli e figure",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Rette, angoli e figure in classe terza: UDA e schede",
+   "metaDescription": "Geometria in classe terza: {L} lezioni in {W} settimane con rette parallele e perpendicolari, angoli, quadrilateri, assi di simmetria, riga, squadra e compasso.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:geometry-words",
+     "types": [
+      "G2-165"
+     ],
+     "title": "Segmento, punto medio, angolo",
+     "line": "MAT.3.9"
+    },
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ],
+     "title": "A caccia di angoli retti",
+     "line": "MAT.3.9"
+    },
+    {
+     "point": "3:geodreieck-parallel-perpendicular",
+     "types": [
+      "G3-299"
+     ],
+     "title": "Rette parallele e perpendicolari",
+     "line": "MAT.3.9 MAT.3.10"
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ],
+     "title": "I quadrilateri: quando è un rettangolo?",
+     "line": "MAT.3.9 MAT.3.11"
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ],
+     "title": "Quanti assi di simmetria?",
+     "line": "MAT.5.10"
+    },
+    {
+     "point": "2:draw-with-instruments",
+     "types": [
+      "G2-166"
+     ],
+     "title": "Disegno con riga, squadra e compasso",
+     "line": "MAT.3.10"
+    },
+    {
+     "point": "3:cube-nets-and-tipping",
+     "types": [
+      "G3-994"
+     ],
+     "title": "Lo sviluppo del cubo",
+     "line": "MAT.3.9 MAT.3.10"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-perimetro-area",
+   "slug": "perimetro-e-area-classe-terza",
+   "title": "Perimetro e area",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Perimetro e area in classe terza: schede e UDA",
+   "metaDescription": "Perimetro e area in classe terza: {L} lezioni in {W} settimane per camminare sul contorno, misurare i lati, contare i quadretti e confrontare figure diverse.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ],
+     "title": "Il perimetro: cammino sul contorno",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-179",
+      "G3-490"
+     ],
+     "title": "Misuro i lati e calcolo il perimetro",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:same-perimeter",
+     "types": [
+      "G3-339"
+     ],
+     "title": "Stesso perimetro, forma diversa",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ],
+     "title": "L’area: conto i quadretti",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-488"
+     ],
+     "title": "L’area del rettangolo: moltiplico i lati",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ],
+     "title": "Stessa area, forma diversa",
+     "line": "MAT.3.14"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-misure",
+   "slug": "misure-di-lunghezza-peso-capacita-classe-terza",
+   "title": "Misure di lunghezza, peso e capacità",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Le misure in classe terza: metro, chilo e litro, schede",
+   "metaDescription": "Le misure in classe terza: {L} lezioni in {W} settimane dal millimetro al chilometro, dal grammo al chilo, dal centilitro al litro, con equivalenze facili.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G3-638"
+     ],
+     "title": "I millimetri: misuro con precisione",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:convert-and-order-quantities",
+     "types": [
+      "G3-176"
+     ],
+     "title": "Metro, decimetro, centimetro, millimetro",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:kilometres-and-metres",
+     "types": [
+      "G3-639"
+     ],
+     "title": "Il chilometro: 1 km = 1.000 m",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:weights-benchmarks-weighing",
+     "types": [
+      "G3-294"
+     ],
+     "title": "Grammo, etto, chilogrammo",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:weight-word-problems",
+     "types": [
+      "G3-295"
+     ],
+     "title": "Problemi con i pesi",
+     "line": "MAT.3.14 MAT.T2"
+    },
+    {
+     "point": "3:litre-decilitre-centilitre",
+     "types": [
+      "G3-180"
+     ],
+     "title": "Litro, decilitro, centilitro",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:volume-cubes",
+     "types": [
+      "G3-346"
+     ],
+     "title": "Torri di cubetti: quanto spazio occupano?",
+     "line": "MAT.3.14"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-tempo-temperatura",
+   "slug": "orologio-orari-e-temperatura-classe-terza",
+   "title": "Orologio, orari e temperatura",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "L’orologio in classe terza: minuti e 24 ore, schede",
+   "metaDescription": "Tempo e temperatura in classe terza: {L} lezioni in {W} settimane con i minuti, le 24 ore, la durata, l’orario dell’autobus, il termometro e i gradi sotto zero.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ],
+     "title": "L’ora al minuto",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ],
+     "title": "Le sette e mezza di sera sono le 19:30",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G3-344",
+      "G3-475"
+     ],
+     "title": "Quanto tempo è passato?",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ],
+     "title": "Aggiungo e tolgo ore e minuti",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:timetables",
+     "types": [
+      "G3-850"
+     ],
+     "title": "Leggo l’orario dell’autobus",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ],
+     "title": "Leggo il termometro",
+     "line": "MAT.3.14"
+    },
+    {
+     "point": "3:temperatures-below-zero",
+     "types": [
+      "G3-196"
+     ],
+     "title": "Sotto zero: più freddo di 0 °C",
+     "line": "MAT.3.14"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-decimali-euro",
+   "slug": "numeri-decimali-ed-euro-classe-terza",
+   "title": "Numeri decimali ed euro",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Numeri decimali ed euro in classe terza: schede",
+   "metaDescription": "Numeri decimali ed euro in classe terza: {L} lezioni in {W} settimane con decimi e centesimi, prezzi in colonna, stime della spesa e un piano di risparmio.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:tenths-and-decimals",
+     "types": [
+      "G3-195"
+     ],
+     "title": "I decimi: 3/10 e 0,3",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:comma-notation-money-length",
+     "types": [
+      "G3-640"
+     ],
+     "title": "La virgola nei prezzi e nelle lunghezze",
+     "line": "MAT.3.5 CIV.8.1"
+    },
+    {
+     "point": "3:add-subtract-prices",
+     "types": [
+      "G3-181"
+     ],
+     "title": "Prezzi in colonna: virgola sotto virgola",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-641"
+     ],
+     "title": "Bastano i soldi? Arrotondo agli euro",
+     "line": "MAT.3.5 MAT.T2"
+    },
+    {
+     "point": "3:quantity-and-price",
+     "types": [
+      "G3-280"
+     ],
+     "title": "Costo di uno, costo di tanti",
+     "line": "MAT.3.13 MAT.T2"
+    },
+    {
+     "point": "3:savings-plans-decisions",
+     "types": [
+      "G3-908"
+     ],
+     "title": "Spesa, guadagno, risparmio: il mio piano",
+     "line": "CIV.8.2 CIV.8.3"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-dati-probabilita",
+   "slug": "dati-e-probabilita-classe-terza",
+   "title": "Dati e probabilità",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Dati e probabilità in classe terza: schede e UDA",
+   "metaDescription": "Dati e probabilità in classe terza: {L} lezioni in {W} settimane con grafici, tabelle a doppia entrata, un’indagine tua, combinazioni e il gioco dei sacchetti.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-334"
+     ],
+     "title": "Il grafico a colonne con la scala",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-333"
+     ],
+     "title": "Un disegno vale cinque",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:two-way-table",
+     "types": [
+      "G3-183"
+     ],
+     "title": "La tabella a doppia entrata",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-632"
+     ],
+     "title": "La mia indagine: dalla domanda al grafico",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:chance-more-likely",
+     "types": [
+      "G3-484"
+     ],
+     "title": "È più probabile da quale sacchetto?",
+     "line": "MAT.3.13"
+    },
+    {
+     "point": "3:chance-experiments",
+     "types": [
+      "G3-288"
+     ],
+     "title": "Prevedo, estraggo, confronto",
+     "line": "MAT.3.13 MAT.T4"
+    },
+    {
+     "point": "3:count-all-possibilities",
+     "types": [
+      "G3-646"
+     ],
+     "title": "Quante combinazioni? Tabella e diagramma ad albero",
+     "line": "MAT.3.13 MAT.T2"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-frazioni",
+   "slug": "frazioni-classe-terza",
+   "title": "Le prime frazioni",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Le frazioni in classe terza: schede e UDA",
+   "metaDescription": "Le frazioni in classe terza: {L} lezioni in {W} settimane per dividere in parti uguali, leggere, confrontare e trovare la frazione di un gruppo.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ],
+     "title": "Parti uguali o no?",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ],
+     "title": "Do un nome alla frazione: numeratore e denominatore",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:whole-from-unit",
+     "types": [
+      "G3-321"
+     ],
+     "title": "Trovo l’intero",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ],
+     "title": "La frazione di un gruppo",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:fraction-number-line",
+     "types": [
+      "G3-481",
+      "G3-317"
+     ],
+     "title": "Le frazioni sulla linea da 0 a 1",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ],
+     "title": "Quale frazione è più grande?",
+     "line": "MAT.3.5"
+    },
+    {
+     "point": "3:equivalent-fractions",
+     "types": [
+      "G3-318",
+      "G3-322"
+     ],
+     "title": "Frazioni gemelle: stessa parte, nome diverso",
+     "line": "MAT.3.5"
+    }
+   ]
+  },
+  {
+   "id": "it3-mat-coordinate-coding",
+   "slug": "coordinate-e-coding-classe-terza",
+   "title": "Coordinate, punti di vista e coding",
+   "grade": "3",
+   "subject": "math",
+   "metaTitle": "Coordinate e coding in classe terza: UDA e schede",
+   "metaDescription": "Coordinate e coding in classe terza: {L} lezioni in una settimana per trovare punti, descrivere posizioni, scrivere programmi, correggerli e usare la ripetizione.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-303",
+      "G2-308"
+     ],
+     "title": "Scrivo le coordinate da solo",
+     "line": "MAT.3.8 MAT.3.13"
+    },
+    {
+     "point": "3:plans-and-perspectives",
+     "types": [
+      "G3-998"
+     ],
+     "title": "Da dove guardi? La stessa piazza vista da altri",
+     "line": "MAT.3.7 MAT.3.8"
+    },
+    {
+     "point": "3:program-a-sequence",
+     "types": [
+      "G3-210"
+     ],
+     "title": "Programmo il robot e correggo gli errori",
+     "line": "MAT.3.8"
+    },
+    {
+     "point": "3:block-program-repeat",
+     "types": [
+      "G3-197"
+     ],
+     "title": "Ripeti 4 volte: il ciclo",
+     "line": "MAT.3.8"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "3": [
+   "it3-mat-numeri-1000",
+   "it3-mat-colonna-1000",
+   "it3-mat-tabelline",
+   "it3-mat-divisione",
+   "it3-mat-moltiplicazione-colonna",
+   "it3-mat-divisione-colonna",
+   "it3-mat-migliaia",
+   "it3-mat-geometria",
+   "it3-mat-perimetro-area",
+   "it3-mat-misure",
+   "it3-mat-tempo-temperatura",
+   "it3-mat-decimali-euro",
+   "it3-mat-dati-probabilita",
+   "it3-mat-frazioni",
+   "it3-mat-coordinate-coding"
+  ]
+ }
+}

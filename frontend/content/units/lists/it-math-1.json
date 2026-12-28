@@ -1,0 +1,1073 @@
+{
+ "$comment": "Classe prima, matematica: the Italian year authored 2026-12-28 on Indicazioni nazionali 2025, matematica. See docs/daily-teaching-system/year/YEAR-ADAPT.it.math.md. A lesson with \"needs\" waits for the page described in the NEEDS table there; a lesson whose types have no Italian page yet waits for the sibling (sibling list there; the exact numbers and words stand in the source lines it/adapt-math/src-*.txt of the workshop).",
+ "units": [
+  {
+   "id": "it1-mat-numeri-0-10",
+   "slug": "numeri-da-0-a-10-classe-prima",
+   "title": "I numeri da 0 a 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "I numeri da 0 a 10 in classe prima: UDA e schede",
+   "metaDescription": "I numeri da 0 a 10 in classe prima: {L} lezioni in {W} settimane per scrivere bene le cifre, contare a colpo d’occhio, confrontare con < e > e usare la linea.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:write-digits-clearly",
+     "types": [
+      "G1-988"
+     ],
+     "title": "Scrivo le cifre da 0 a 9 nei quadretti",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:numbers-in-play-nature-music",
+     "types": [
+      "K-168"
+     ],
+     "title": "Numeri che si vedono e numeri che si sentono",
+     "line": "MAT25.1.1"
+    },
+    {
+     "point": "1:quick-look-say-how",
+     "types": [
+      "G1-987"
+     ],
+     "title": "A colpo d’occhio: come hai visto 8?",
+     "line": "MAT25.3.2"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-274",
+      "G1-138"
+     ],
+     "title": "La linea dei numeri da 0 a 10",
+     "line": "MAT25.2"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ],
+     "title": "Maggiore, minore, uguale: i segni > < =",
+     "line": "MAT25.2"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ],
+     "title": "Conto in avanti e conto all’indietro",
+     "line": "MAT25.1.1 MAT25.3.1 MAT25.2"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-318"
+     ],
+     "title": "Primo, secondo, terzo: i numeri ordinali",
+     "line": "MAT25.1.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-amici-del-10",
+   "slug": "amici-del-10-classe-prima",
+   "title": "Amici del 10 e altre coppie",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Gli amici del 10 in classe prima: schede e UDA",
+   "metaDescription": "Gli amici del 10 in classe prima: {L} lezioni in {W} settimane per scomporre i numeri da 5 a 9, trovare le coppie che fanno 10 e costruire le piramidi di numeri.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-414"
+     ],
+     "title": "Scompongo il 5 e il 6",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-415",
+      "K-416"
+     ],
+     "title": "Scompongo il 7 e l’8",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-417",
+      "K-638"
+     ],
+     "title": "Il 9: trovo tutti i modi",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ],
+     "title": "Gli amici del 10",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266"
+     ],
+     "title": "Piramidi di numeri fino a 10",
+     "line": "MAT25.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-piu-meno-10",
+   "slug": "addizioni-e-sottrazioni-entro-il-10-classe-prima",
+   "title": "Addizioni e sottrazioni entro il 10",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Addizioni e sottrazioni entro il 10: classe prima",
+   "metaDescription": "Addizioni e sottrazioni entro il 10 in classe prima: {L} lezioni in {W} settimane con disegni, dita, domino e linea dei numeri, fino al calcolo a mente.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ],
+     "title": "Aggiungo e metto insieme: il segno +",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ],
+     "title": "Dal disegno all’operazione",
+     "line": "MAT25.3.1 MAT25.C5"
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ],
+     "title": "Tolgo e conto quanti restano: il segno −",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-118",
+      "G1-119"
+     ],
+     "title": "Salti avanti e salti indietro sulla linea",
+     "line": "MAT25.1.1 MAT25.3.1 MAT25.2"
+    },
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-673"
+     ],
+     "title": "Lo zero nelle operazioni",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-113"
+     ],
+     "title": "Quattro operazioni, una famiglia",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ],
+     "title": "Quale numero manca?",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-214"
+     ],
+     "title": "Calcolo a mente entro il 10",
+     "line": "MAT25.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-problemi-10",
+   "slug": "primi-problemi-classe-prima",
+   "title": "I primi problemi e i primi grafici",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Problemi classe prima: addizione e sottrazione, schede",
+   "metaDescription": "I primi problemi in classe prima: {L} lezioni in {W} settimane per ascoltare, disegnare e risolvere piccole storie, raccogliere dati e leggere un grafico.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:stories-for-number-sentences",
+     "types": [
+      "G1-960"
+     ],
+     "title": "Quale domanda posso risolvere?",
+     "line": "MAT25.C1 MAT25.C5"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-213",
+      "G1-240"
+     ],
+     "title": "Guardo, conto e risolvo",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-238",
+      "G1-239"
+     ],
+     "title": "Aggiungo o tolgo? Decido io",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ],
+     "title": "Classifico in tre gruppi",
+     "line": "MAT25.8"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-141"
+     ],
+     "title": "Classifico, conto e leggo l’ideogramma",
+     "line": "MAT25.C3 MAT25.8"
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ],
+     "title": "Il grafico a colonne",
+     "line": "MAT25.C3"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-spazio-linee",
+   "slug": "spazio-linee-e-percorsi-classe-prima",
+   "title": "Spazio, linee e percorsi",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Spazio, linee e percorsi in classe prima: UDA",
+   "metaDescription": "Lo spazio in classe prima: {L} lezioni in {W} settimane con destra e sinistra, linee aperte e chiuse, confini, pianta dell’aula, percorsi e primi programmi.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:position-words-in-pictures",
+     "types": [
+      "G1-989"
+     ],
+     "title": "Davanti, dietro, a destra, a sinistra",
+     "line": "MAT25.5.1"
+    },
+    {
+     "point": "1:open-closed-lines",
+     "needs": "it-math-1",
+     "title": "Linee aperte, linee chiuse, dentro e fuori",
+     "line": "MAT25.6 MAT25.7.1"
+    },
+    {
+     "point": "1:plan-of-the-classroom",
+     "types": [
+      "G1-919"
+     ],
+     "title": "La pianta della nostra aula",
+     "line": "MAT25.5.1"
+    },
+    {
+     "point": "1:map-key",
+     "types": [
+      "G1-528",
+      "G1-529"
+     ],
+     "title": "Caccia al tesoro: seguo e racconto il percorso",
+     "line": "MAT25.5.1 MAT25.5.2"
+    },
+    {
+     "point": "1:code-a-path",
+     "types": [
+      "G1-920"
+     ],
+     "title": "Il robot: avanti, gira a destra, gira a sinistra",
+     "line": "MAT25.5.1 MAT25.5.2 MAT25.10.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-decina-20",
+   "slug": "la-decina-e-i-numeri-fino-a-20-classe-prima",
+   "title": "La decina e i numeri fino a 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "La decina in classe prima: abaco, schede e UDA",
+   "metaDescription": "La decina in classe prima: {L} lezioni in {W} settimane per raggruppare, usare l’abaco, leggere e scrivere i numeri fino a 20 e scoprire pari e dispari.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G2-206"
+     ],
+     "title": "Dieci unità fanno una decina",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:abacus-tens-ones",
+     "needs": "it-math-2",
+     "title": "L’abaco: unità e decine",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ],
+     "title": "Da 11 a 19: una decina e unità",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223",
+      "G1-227"
+     ],
+     "title": "I numeri in parole fino a 20",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:number-line-placement",
+     "types": [
+      "G1-275"
+     ],
+     "title": "La linea dei numeri fino a 20",
+     "line": "MAT25.2"
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-255"
+     ],
+     "title": "Il numero del giorno: da 11 a 19",
+     "line": "MAT25.1.2 MAT25.C5"
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ],
+     "title": "Pari o dispari? Formo le coppie",
+     "line": "MAT25.8"
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-905"
+     ],
+     "title": "In fila: quanti sono davanti a me?",
+     "line": "MAT25.1.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-figure",
+   "slug": "figure-piane-e-solide-classe-prima",
+   "title": "Figure piane e figure solide",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Figure geometriche in classe prima: UDA e schede",
+   "metaDescription": "Figure geometriche in classe prima: {L} lezioni in {W} settimane con lati e vertici, tangram, figure sul quaderno, cubo, sfera e cilindro e metà allo specchio.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-383"
+     ],
+     "title": "Riconosco le figure da lati e vertici",
+     "line": "MAT25.6"
+    },
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-382"
+     ],
+     "title": "Scrivo i nomi: triangolo, quadrato, rettangolo",
+     "line": "MAT25.6"
+    },
+    {
+     "point": "1:shapes-on-dot-paper",
+     "types": [
+      "G1-918"
+     ],
+     "title": "Disegno figure con il righello sui quadretti",
+     "line": "MAT25.7.1"
+    },
+    {
+     "point": "1:tangram-compose",
+     "types": [
+      "G1-354",
+      "G1-355"
+     ],
+     "title": "Tangram: quale pezzo manca?",
+     "line": "MAT25.7.1"
+    },
+    {
+     "point": "1:solids-and-their-faces",
+     "types": [
+      "G1-914"
+     ],
+     "title": "Cubo, parallelepipedo, sfera, cilindro, cono",
+     "line": "MAT25.6"
+    },
+    {
+     "point": "1:build-from-a-model",
+     "types": [
+      "G1-916"
+     ],
+     "title": "Costruisco con i cubetti guardando il modello",
+     "line": "MAT25.7.1"
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G1-432"
+     ],
+     "title": "L’altra metà: disegno la figura simmetrica",
+     "line": "MAT25.6 MAT25.7.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-addizioni-20",
+   "slug": "addizioni-entro-il-20-classe-prima",
+   "title": "Addizioni entro il 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Addizioni entro il 20 in classe prima: schede e UDA",
+   "metaDescription": "Addizioni entro il 20 in classe prima: {L} lezioni in {W} settimane con il doppio, il quasi doppio, il passaggio dalla decina e strategie da confrontare.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-287",
+      "G1-296"
+     ],
+     "title": "Il doppio: 6 + 6, 7 + 7, 8 + 8",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ],
+     "title": "Quasi doppi: 6 + 7 parte da 6 + 6",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-439"
+     ],
+     "title": "Prima arrivo a 10, poi vado avanti",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-674"
+     ],
+     "title": "Come calcoli 7 + 8? Confronto le strategie",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-562"
+     ],
+     "title": "Scambio gli addendi: 3 + 9 e 9 + 3",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-445",
+      "G1-112"
+     ],
+     "title": "Tre numeri: cerco prima gli amici del 10",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-216",
+      "G1-561"
+     ],
+     "title": "Mi alleno: addizioni entro il 20",
+     "line": "MAT25.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-sottrazioni-20",
+   "slug": "sottrazioni-entro-il-20-classe-prima",
+   "title": "Sottrazioni entro il 20",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Sottrazioni entro il 20 in classe prima: schede e UDA",
+   "metaDescription": "Sottrazioni entro il 20 in classe prima: {L} lezioni in {W} settimane per togliere passando dal 10, contare la differenza e capire il segno di uguale.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-556"
+     ],
+     "title": "Tolgo passando dal 10",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-566"
+     ],
+     "title": "Penso all’addizione per sottrarre",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-677"
+     ],
+     "title": "La differenza: conto in avanti da 8 a 12",
+     "line": "MAT25.3.1 MAT25.2"
+    },
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-288",
+      "G1-297"
+     ],
+     "title": "La metà: 12 diviso in due",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-220",
+      "G1-222"
+     ],
+     "title": "Famiglie di operazioni fino a 20",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-453"
+     ],
+     "title": "Il segno = vuol dire «tanto quanto»",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-215"
+     ],
+     "title": "Trovo il numero che manca fino a 20",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-217",
+      "G1-428"
+     ],
+     "title": "Mi alleno: sottrazioni entro il 20",
+     "line": "MAT25.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-problemi-20",
+   "slug": "problemi-entro-il-20-classe-prima",
+   "title": "Problemi: dati, operazione, risposta",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Problemi entro il 20: classe prima, UDA e schede",
+   "metaDescription": "Problemi entro il 20 in classe prima: {L} lezioni in {W} settimane per trovare i dati, disegnare, scegliere l’operazione, scrivere la risposta e inventare domande.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-567"
+     ],
+     "title": "Quale parte manca?",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-568",
+      "G1-569"
+     ],
+     "title": "Che cosa è successo? Quanti erano prima?",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-511"
+     ],
+     "title": "Quanti in più? Problemi di confronto",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "title": "Il problema diventa una barra",
+     "line": "MAT25.3.1 MAT25.C5"
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ],
+     "title": "Scrivo la domanda, disegno e rispondo",
+     "line": "MAT25.C1 MAT25.C2"
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-570"
+     ],
+     "title": "Problemi con tre numeri",
+     "line": "MAT25.3.1 MAT25.C2"
+    },
+    {
+     "point": "1:two-step-word-problems",
+     "types": [
+      "G1-908"
+     ],
+     "title": "Due domande, due operazioni",
+     "line": "MAT25.C2 MAT25.3.1"
+    },
+    {
+     "point": "1:equal-group-stories",
+     "types": [
+      "G1-922"
+     ],
+     "title": "Tanti gruppi uguali: quanti in tutto?",
+     "line": "MAT25.C2 MAT25.3.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-misure",
+   "slug": "misurare-lunghezze-e-pesi-classe-prima",
+   "title": "Misuro lunghezze e confronto pesi",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Misure in classe prima: lunghezza e peso, UDA e schede",
+   "metaDescription": "Le misure in classe prima: {L} lezioni in {W} settimane per stimare e misurare con passi, spanne, righello e metro e per confrontare i pesi con la bilancia.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-675"
+     ],
+     "title": "Spanne, piedi e passi: prima stimo, poi misuro",
+     "line": "MAT25.7.2 MAT25.9"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139",
+      "G1-574"
+     ],
+     "title": "Misuro senza spazi e senza sovrapposizioni",
+     "line": "MAT25.9 MAT25.7.2"
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-910"
+     ],
+     "title": "Il righello: centimetri",
+     "line": "MAT25.7.2 MAT25.9"
+    },
+    {
+     "point": "1:metre-and-centimetre",
+     "types": [
+      "G1-909"
+     ],
+     "title": "Metro o centimetro?",
+     "line": "MAT25.9 MAT25.7.2"
+    },
+    {
+     "point": "1:compare-weights",
+     "types": [
+      "G1-911"
+     ],
+     "title": "Più pesante, più leggero, uguale",
+     "line": "MAT25.9"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-tempo",
+   "slug": "orologio-giorni-e-mesi-classe-prima",
+   "title": "Giorni, mesi e orologio",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "L’orologio in classe prima: ore e mezze, schede e UDA",
+   "metaDescription": "Giorni, mesi e orologio in classe prima: {L} lezioni in {W} settimane con ieri e domani, i dodici mesi, le ore in punto, le mezze ore e i momenti del giorno.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319",
+      "G1-322"
+     ],
+     "title": "Ieri, oggi e domani",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ],
+     "title": "I dodici mesi dell’anno",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:days-months-seasons~season-wheel",
+     "types": [
+      "G1-323"
+     ],
+     "title": "I mesi e le stagioni",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148"
+     ],
+     "title": "Le ore in punto",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-149",
+      "G1-150"
+     ],
+     "title": "E mezza: la lancetta corta sta a metà strada",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ],
+     "title": "Disegno le lancette",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-477"
+     ],
+     "title": "L’ora in parole",
+     "line": "MAT25.9"
+    },
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-913"
+     ],
+     "title": "Che ora è quando…?",
+     "line": "MAT25.9"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-euro",
+   "slug": "euro-monete-e-banconote-classe-prima",
+   "title": "Gli euro: conto, pago e ricevo il resto",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Gli euro in classe prima: monete, schede e UDA",
+   "metaDescription": "Gli euro in classe prima: {L} lezioni in una settimana per riconoscere monete e banconote, comporre lo stesso prezzo in più modi, pagare e calcolare il resto.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-228",
+      "G1-232"
+     ],
+     "title": "Riconosco le monete e le conto",
+     "line": "CIV.8.1 MAT25.3.1"
+    },
+    {
+     "point": "1:change-money",
+     "types": [
+      "G1-912"
+     ],
+     "title": "Monete e banconote: pago in modi diversi",
+     "line": "CIV.8.1 MAT25.3.1"
+    },
+    {
+     "point": "1:coins",
+     "types": [
+      "G1-921"
+     ],
+     "title": "Quale portafoglio vale di più?",
+     "line": "CIV.8.1 MAT25.3.1"
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G1-671"
+     ],
+     "title": "Al mercatino: compro e calcolo il resto",
+     "line": "MAT25.C2 MAT25.3.1 CIV.8.1"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-numeri-100",
+   "slug": "numeri-fino-a-100-classe-prima",
+   "title": "I numeri fino a 100",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "I numeri fino a 100 in classe prima: schede e UDA",
+   "metaDescription": "I numeri fino a 100 in classe prima: {L} lezioni in {W} settimane con decine e unità, tavola del cento, conteggi a salti, confronti e numeri in parole.",
+   "weeks": 2,
+   "points": [
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "K-633",
+      "G1-129"
+     ],
+     "title": "La tavola del cento",
+     "line": "MAT25.1.1 MAT25.1.2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-563",
+      "G1-904"
+     ],
+     "title": "Conto per decine: 10, 20, 30",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ],
+     "title": "Decine e unità",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-224",
+      "G1-226"
+     ],
+     "title": "Venti, trenta, quaranta: i numeri in parole",
+     "line": "MAT25.1.2"
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131",
+      "G1-132"
+     ],
+     "title": "1 in più, 10 in più",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-125",
+      "G1-124"
+     ],
+     "title": "Conto a salti di 2 e di 5",
+     "line": "MAT25.1.1"
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ],
+     "title": "Qual è il numero maggiore?",
+     "line": "MAT25.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-calcolo-100",
+   "slug": "primi-calcoli-entro-il-100-classe-prima",
+   "title": "Primi calcoli con le decine",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Calcoli con le decine in classe prima: schede e UDA",
+   "metaDescription": "Calcoli con le decine in classe prima: {L} lezioni in una settimana per aggiungere e togliere decine e unità, saltare sulla linea vuota e calcolare + 9 in fretta.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558",
+      "G1-565"
+     ],
+     "title": "Aggiungo e tolgo decine",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-559"
+     ],
+     "title": "Aggiungo e tolgo unità",
+     "line": "MAT25.3.1"
+    },
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G1-438"
+     ],
+     "title": "Salti sulla linea dei numeri vuota",
+     "line": "MAT25.3.1 MAT25.2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-906"
+     ],
+     "title": "Aggiungo 9: più 10, meno 1",
+     "line": "MAT25.3.1 MAT25.3.2"
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-907"
+     ],
+     "title": "Tolgo da una decina intera: 50 − 6",
+     "line": "MAT25.3.1 MAT25.3.2"
+    }
+   ]
+  },
+  {
+   "id": "it1-mat-dati-caso",
+   "slug": "dati-e-probabilita-classe-prima",
+   "title": "Raccolgo dati, gioco con il caso",
+   "grade": "1",
+   "subject": "math",
+   "metaTitle": "Dati e probabilità in classe prima: schede e UDA",
+   "metaDescription": "Dati e probabilità in classe prima: {L} lezioni in una settimana per intervistare i compagni, disegnare un grafico e decidere se è certo, possibile o impossibile.",
+   "weeks": 1,
+   "points": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G1-481"
+     ],
+     "title": "Il grafico della nostra classe",
+     "line": "MAT25.C3"
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-142",
+      "G1-482"
+     ],
+     "title": "Conto, disegno il grafico, confronto",
+     "line": "MAT25.C3 MAT25.8 MAT25.10.1"
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ],
+     "title": "Ne mancano due: trovo la regola",
+     "line": "MAT25.8"
+    },
+    {
+     "point": "2:chance-certain-possible",
+     "types": [
+      "G2-507"
+     ],
+     "title": "Certo, possibile, impossibile",
+     "line": "MAT25.C4"
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "1": [
+   "it1-mat-numeri-0-10",
+   "it1-mat-amici-del-10",
+   "it1-mat-piu-meno-10",
+   "it1-mat-problemi-10",
+   "it1-mat-spazio-linee",
+   "it1-mat-decina-20",
+   "it1-mat-figure",
+   "it1-mat-addizioni-20",
+   "it1-mat-sottrazioni-20",
+   "it1-mat-problemi-20",
+   "it1-mat-misure",
+   "it1-mat-tempo",
+   "it1-mat-euro",
+   "it1-mat-numeri-100",
+   "it1-mat-calcolo-100",
+   "it1-mat-dati-caso"
+  ]
+ }
+}

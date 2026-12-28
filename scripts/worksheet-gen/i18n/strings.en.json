@@ -14349,5 +14349,17 @@
   "K-175": {
     "title": "True, a Tale, or an Ad? (Finnish)",
     "instruction": "True, a tale, or an ad? Color the right circle."
+  },
+  "G1-184": {
+    "title": "Is and fisk: one letter, two sounds",
+    "instruction": "Say the word. Does the vowel letter say its name or another sound?"
+  },
+  "G1-183": {
+    "title": "Mad, rød and gade: the soft d",
+    "instruction": "Is the d hard as in dør or soft as in mad?"
+  },
+  "G2-202": {
+    "title": "With or without r? Danish verbs in the present tense",
+    "instruction": "Choose the right form of the verb."
   }
 }

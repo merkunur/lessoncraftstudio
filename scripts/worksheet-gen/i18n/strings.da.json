@@ -5495,9 +5495,9 @@
     "instruction": "Læs ordet, og find billedet."
   },
   "G1-715": {
-    "title": "To konsonanter først: sko, bro og ble",
+    "title": "To konsonanter først: sko, bro og flag",
     "instruction": "Hvilke to bogstaver begynder ordet med?",
-    "printTitle": "To konsonanter først: sko, bro og ble"
+    "printTitle": "To konsonanter først: sko, bro og flag"
   },
   "G1-882": {
     "title": "Skift én lyd: sol, sal og sæl",
@@ -5581,7 +5581,7 @@
   "G1-733": {
     "title": "Bogsnak: før, under og efter",
     "instruction": "Se på forsiden, gæt, og tal om bogen.",
-    "printTitle": "Bogsnak: før, under og efter læsningen"
+    "printTitle": "Bogsnak: før, under og efter"
   },
   "G1-734": {
     "title": "Personerne i historien",
@@ -5710,7 +5710,8 @@
   },
   "G1-004": {
     "title": "Læsebingo: læs på nye måder",
-    "instruction": "Farv en ring, når du har læst eller lyttet."
+    "instruction": "Farv en ring, når du har læst eller lyttet.",
+    "printTitle": "Læsebingo: læs på nye måder"
   },
   "G1-692": {
     "title": "Lær et lille digt udenad",
@@ -5723,5 +5724,380 @@
   "G1-007": {
     "title": "Program til klassens sommerfest",
     "instruction": "Læs programmet, og vælg en opgave."
+  },
+  "G2-710": {
+    "title": "Læsebuer: læs med flyd",
+    "instruction": "Følg buerne, og læs teksten flere gange."
+  },
+  "G2-711": {
+    "title": "Før jeg læser: hvad tror jeg, der sker?",
+    "instruction": "Læs begyndelsen, og gæt, før du læser videre.",
+    "printTitle": "Før jeg læser: hvad tror jeg, der sker?"
+  },
+  "G2-712": {
+    "title": "Når et ord er svært",
+    "instruction": "Find ud af, hvad de svære ord betyder."
+  },
+  "G2-713": {
+    "title": "Billeder i hovedet",
+    "instruction": "Læs, og tegn det billede, du ser i hovedet."
+  },
+  "G2-714": {
+    "title": "Svaret på linjen og mellem linjerne",
+    "instruction": "Find svaret på linjen og mellem linjerne.",
+    "printTitle": "Svaret på linjen og mellem linjerne"
+  },
+  "G2-715": {
+    "title": "Fortæl det vigtigste",
+    "instruction": "Find de vigtigste sætninger, og fortæl historien."
+  },
+  "G2-654": {
+    "title": "Læsemakkere: vi læser sammen",
+    "instruction": "Læs på skift med en makker."
+  },
+  "G2-703": {
+    "title": "Lang eller kort vokal? Lyt, og sæt mærke",
+    "instruction": "Sig ordet, og hør, om vokalen er lang eller kort.",
+    "printTitle": "Lang eller kort vokal? Lyt, og sæt mærke"
+  },
+  "G2-704": {
+    "title": "Kort vokal foran to ens konsonanter",
+    "instruction": "Læs reglen, og vælg den rigtige stavemåde.",
+    "printTitle": "Kort vokal foran to ens konsonanter"
+  },
+  "G2-705": {
+    "title": "Kort vokal foran to forskellige konsonanter",
+    "instruction": "Vælg den rigtige stavemåde, og farv konsonanterne.",
+    "printTitle": "Kort vokal foran to forskellige konsonanter"
+  },
+  "G2-706": {
+    "title": "Ordpar: lang vokal eller kort?",
+    "instruction": "Hør forskellen, og vælg det ord, der passer.",
+    "printTitle": "Ordpar: lang vokal eller kort?"
+  },
+  "G2-708": {
+    "title": "Når det korte ord bliver længere",
+    "instruction": "Se, hvornår ét bogstav bliver til to.",
+    "printTitle": "Når det korte ord bliver længere"
+  },
+  "G2-709": {
+    "title": "Diktat: lang og kort vokal",
+    "instruction": "Lyt, og skriv det, der mangler i ordene."
+  },
+  "G2-725": {
+    "title": "Punktum, spørgsmålstegn eller udråbstegn?",
+    "instruction": "Vælg det tegn, der passer til sætningen.",
+    "printTitle": "Punktum, spørgsmålstegn eller udråbstegn?"
+  },
+  "G2-726": {
+    "title": "Stort bogstav i navne",
+    "instruction": "Find navnene, og skriv dem med stort bogstav."
+  },
+  "G1-594": {
+    "title": "Bind sætningerne sammen: og, men, for, så",
+    "instruction": "Vælg det bindeord, der passer.",
+    "printTitle": "Bind sætningerne sammen: og, men, for, så"
+  },
+  "G2-892": {
+    "title": "Byg sætningen ud: hvor, hvornår og hvordan?",
+    "instruction": "Se, hvordan sætningen vokser, og byg selv videre.",
+    "printTitle": "Byg sætningen ud: hvor, hvornår og hvordan?"
+  },
+  "G2-176": {
+    "title": "Ord med hv: det stumme h",
+    "instruction": "Vælg den rigtige stavemåde, og find hv."
+  },
+  "G2-722": {
+    "title": "J eller hj? Samme lyd, to måder",
+    "instruction": "Vælg den rigtige stavemåde, og skriv ordene.",
+    "printTitle": "J eller hj? Samme lyd, to måder"
+  },
+  "G2-872": {
+    "title": "Det stumme d: vi skriver det, men hører det ikke",
+    "instruction": "Lyt efter d, og find det stumme d.",
+    "printTitle": "Det stumme d: vi skriver det, men hører det ikke"
+  },
+  "G2-177": {
+    "title": "Stumt g og t: bogstaver, vi ikke hører",
+    "instruction": "Find det g, man ikke hører.",
+    "printTitle": "Stumt g og t: bogstaver, vi ikke hører"
+  },
+  "G2-180": {
+    "title": "Sætningsdiktat: hør, skriv og ret",
+    "instruction": "Hør sætningen, og skriv det ord, der mangler.",
+    "printTitle": "Sætningsdiktat: hør, skriv og ret"
+  },
+  "G2-178": {
+    "title": "Lyden i nej: ej, eg eller ig?",
+    "instruction": "Find ej, eg og ig, og sortér ordene.",
+    "printTitle": "Lyden i nej: ej, eg eller ig?"
+  },
+  "G1-702": {
+    "title": "Øj, øg, av, ov og og: ord at huske",
+    "instruction": "Vælg det, der mangler i ordet.",
+    "printTitle": "Øj, øg, av, ov og og: ord at huske"
+  },
+  "G2-179": {
+    "title": "O eller å? Vi hører det samme",
+    "instruction": "Vælg den rigtige stavemåde med o eller å.",
+    "printTitle": "O eller å? Vi hører det samme"
+  },
+  "G2-051": {
+    "title": "Den korte vokal driller: i, y eller u?",
+    "instruction": "Vælg den rigtige stavemåde.",
+    "printTitle": "Den korte vokal driller: i, y eller u?"
+  },
+  "G2-720": {
+    "title": "Sj-lyden: sj eller ch?",
+    "instruction": "Vælg sj eller ch, og skriv ordene."
+  },
+  "G2-921": {
+    "title": "De hyppige ord: skriv dem rigtigt",
+    "instruction": "Se godt på ordet, og vælg det, der passer.",
+    "printTitle": "De hyppige ord: skriv dem rigtigt"
+  },
+  "G2-920": {
+    "title": "Øv dine øveord: skriv og makkerdiktat",
+    "instruction": "Se på ordet, dæk det til, og skriv det.",
+    "printTitle": "Øv dine øveord: skriv og makkerdiktat"
+  },
+  "G2-663": {
+    "title": "Vi besøger biblioteket",
+    "instruction": "Læs skiltene, og find den rigtige hylde."
+  },
+  "G2-665": {
+    "title": "Min læselog: bøger, jeg har læst",
+    "instruction": "Læs en læselog, og skriv i din egen.",
+    "printTitle": "Min læselog: bøger, jeg har læst"
+  },
+  "G2-666": {
+    "title": "Hvordan kender jeg et eventyr?",
+    "instruction": "Læs eventyret, og find det, der hører til.",
+    "printTitle": "Hvordan kender jeg et eventyr?"
+  },
+  "G2-889": {
+    "title": "To udgaver af samme eventyr",
+    "instruction": "Læs begge udgaver. Hvem fortæller hvad?",
+    "printTitle": "To udgaver af samme eventyr"
+  },
+  "G2-982": {
+    "title": "Spil en figur: stemme og bevægelse",
+    "instruction": "Hvem siger det? Prøv stemmen og kroppen.",
+    "printTitle": "Spil en figur: stemme og bevægelse"
+  },
+  "G2-007": {
+    "title": "Skriv dit eget lille eventyr",
+    "instruction": "Vælg billeder, og lav et lille eventyr."
+  },
+  "G2-733": {
+    "title": "Begyndelse, midte og slutning",
+    "instruction": "Hvilken del af fortællingen er det?",
+    "printTitle": "Begyndelse, midte og slutning"
+  },
+  "G2-734": {
+    "title": "Beskriv en person",
+    "instruction": "Hvordan ser personen ud, og hvordan er den?"
+  },
+  "G2-735": {
+    "title": "Planlæg med et historiekort",
+    "instruction": "Læs fortællingen, og find delene i planen.",
+    "printTitle": "Planlæg med et historiekort"
+  },
+  "G2-736": {
+    "title": "Skriv historien",
+    "instruction": "Vælg ordene, og skriv, hvad der sker."
+  },
+  "G2-737": {
+    "title": "Læs for en ven, og gør teksten bedre",
+    "instruction": "Find det, der mangler, og skriv det rigtigt.",
+    "printTitle": "Læs for en ven, og gør teksten bedre"
+  },
+  "G2-727": {
+    "title": "Samtale i gruppe: byg videre, og spørg",
+    "instruction": "Vælg det svar, der bygger videre.",
+    "printTitle": "Samtale i gruppe: byg videre, og spørg"
+  },
+  "G2-728": {
+    "title": "Fortæl om noget, der er sket",
+    "instruction": "Læs nyheden, og svar på fem spørgsmål.",
+    "printTitle": "Fortæl om noget, der er sket"
+  },
+  "G2-730": {
+    "title": "Min første fremlæggelse: mit yndlingsdyr",
+    "instruction": "Læs om dyret, og find det rigtige kort.",
+    "printTitle": "Min første fremlæggelse: mit yndlingsdyr"
+  },
+  "G2-731": {
+    "title": "Lyt, og giv en kommentar",
+    "instruction": "Vælg den kommentar, der hjælper mest."
+  },
+  "G2-732": {
+    "title": "Tegn det, jeg siger",
+    "instruction": "Lyt til læreren, og tegn det, du hører."
+  },
+  "G2-659": {
+    "title": "Hvordan spørger jeg? Venligt og tydeligt",
+    "instruction": "Find den sætning, der er venlig og tydelig.",
+    "printTitle": "Hvordan spørger jeg? Venligt og tydeligt"
+  },
+  "G2-181": {
+    "title": "Samme besked, andre ord",
+    "instruction": "Hvordan virker ordene på andre?"
+  },
+  "G2-717": {
+    "title": "En eller et? Ubestemt og bestemt",
+    "instruction": "Vælg en eller et og den rigtige endelse.",
+    "printTitle": "En eller et? Ubestemt og bestemt"
+  },
+  "G2-349": {
+    "title": "Flere end én: -er, -e eller det samme ord",
+    "instruction": "Vælg den rigtige form i flertal.",
+    "printTitle": "Flere end én: -er, -e eller det samme ord"
+  },
+  "G2-718": {
+    "title": "Vi sammenligner: stor, større, størst",
+    "instruction": "Sammenlign tingene, og vælg det rigtige ord.",
+    "printTitle": "Vi sammenligner: stor, større, størst"
+  },
+  "G2-001": {
+    "title": "Ét ord eller to? Pas på mellemrummet",
+    "instruction": "Hvad betyder ordet, når det skrives i ét?",
+    "printTitle": "Ét ord eller to? Pas på mellemrummet"
+  },
+  "G2-724": {
+    "title": "Ét ord, to betydninger",
+    "instruction": "Hvad betyder ordet i sætningen?"
+  },
+  "G2-768": {
+    "title": "Digtet klinger: rim, rytme og gentagelse",
+    "instruction": "Klap takten, og find ordet, der rimer.",
+    "printTitle": "Digtet klinger: rim, rytme og gentagelse"
+  },
+  "G2-674": {
+    "title": "Vers, linje og rim",
+    "instruction": "Tæl linjer og vers, og find rimet."
+  },
+  "G2-675": {
+    "title": "Lær et digt udenad",
+    "instruction": "Læs digtet tre gange, og tegn det."
+  },
+  "G2-008": {
+    "title": "Tungebrækkere: hvor hurtigt kan du?",
+    "instruction": "Læs tungebrækkeren, og find bogstavet.",
+    "printTitle": "Tungebrækkere: hvor hurtigt kan du?"
+  },
+  "G2-729": {
+    "title": "Sådan siger vi det, sådan skriver vi det",
+    "instruction": "Hvordan skriver vi de ord, vi siger?",
+    "printTitle": "Sådan siger vi det, sådan skriver vi det"
+  },
+  "G2-182": {
+    "title": "Dialekter i Danmark: mange måder at tale på",
+    "instruction": "Hvad betyder ordet på rigsdansk?",
+    "printTitle": "Dialekter i Danmark: mange måder at tale på"
+  },
+  "G1-805": {
+    "title": "Hør en historie på norsk",
+    "instruction": "Lyt, og find billederne til historien."
+  },
+  "G2-183": {
+    "title": "Svenske ord, vi næsten kender",
+    "instruction": "Læs på svensk, og find billedet.",
+    "printTitle": "Svenske ord, vi næsten kender"
+  },
+  "G2-763": {
+    "title": "Læs tre gange, og mærk forskellen",
+    "instruction": "Læs teksten tre gange, og svar.",
+    "printTitle": "Læs tre gange, og mærk forskellen"
+  },
+  "G2-930": {
+    "title": "Læs højt: pauser, tryk og stemning",
+    "instruction": "Læs teksten højt, som tegnene viser.",
+    "printTitle": "Læs højt: pauser, tryk og stemning"
+  },
+  "G2-642": {
+    "title": "Skriv af uden fejl",
+    "instruction": "Læs ordet, dæk det til, og skriv det."
+  },
+  "G2-929": {
+    "title": "Prøv penne, og tjek din håndskrift",
+    "instruction": "Find den tydelige skrift, og prøv tre penne.",
+    "printTitle": "Prøv penne, og tjek din håndskrift"
+  },
+  "G2-919": {
+    "title": "Renskrift: en tydelig og pæn tekst",
+    "instruction": "Læs den rettede kladde, og skriv den pænt.",
+    "printTitle": "Renskrift: en tydelig og pæn tekst"
+  },
+  "G2-010": {
+    "title": "Skriv hurtigere på tastatur",
+    "instruction": "Find bogstaverne på tastaturet."
+  },
+  "G2-738": {
+    "title": "Find fakta i en fagbog",
+    "instruction": "Brug indholdet, og find delene på siden."
+  },
+  "G1-890": {
+    "title": "Læs en hjemmeside: links, billeder og film",
+    "instruction": "Find delene på hjemmesiden.",
+    "printTitle": "Læs en hjemmeside: links, billeder og film"
+  },
+  "G2-739": {
+    "title": "Skriv en fagtekst med overskrifter",
+    "instruction": "Find den overskrift, der passer til teksten.",
+    "printTitle": "Skriv en fagtekst med overskrifter"
+  },
+  "G2-740": {
+    "title": "Læs, og følg en opskrift",
+    "instruction": "Læs trinnene, og find billederne til dem."
+  },
+  "G2-741": {
+    "title": "Skriv en opskrift: sådan gør du",
+    "instruction": "Find de ord, der siger, hvad man skal gøre.",
+    "printTitle": "Skriv en opskrift: sådan gør du"
+  },
+  "G2-672": {
+    "title": "Skriv en invitation",
+    "instruction": "Læs invitationen, og skriv et svar."
+  },
+  "G2-673": {
+    "title": "Skriv et brev",
+    "instruction": "Læs brevet, og find adressens plads."
+  },
+  "G2-009": {
+    "title": "Kort besked: hvad skal med?",
+    "instruction": "Læs beskeden, og skriv et kort svar."
+  },
+  "G2-661": {
+    "title": "Lav en plakat med tekst og billede",
+    "instruction": "Se på plakaten, og find delene.",
+    "printTitle": "Lav en plakat med tekst og billede"
+  },
+  "G2-716": {
+    "title": "Forfatter og illustrator: hvem har lavet bogen?",
+    "instruction": "Se på forsiden, og find ud af, hvem der gør hvad.",
+    "printTitle": "Forfatter og illustrator: hvem har lavet bogen?"
+  },
+  "G2-013": {
+    "title": "Vi taler om en film",
+    "instruction": "Hvad ser du, og hvad hører du i en film?"
+  },
+  "G2-012": {
+    "title": "En historie med billeder og lyd",
+    "instruction": "Find lyden, og læs historien højt.",
+    "printTitle": "En historie med billeder og lyd"
+  },
+  "G2-014": {
+    "title": "Skriv regler til et spil",
+    "instruction": "Læs reglerne, og svar på spørgsmålene."
+  },
+  "G2-917": {
+    "title": "Mit mål som læser og skriver",
+    "instruction": "Vælg et mål og en måde at øve på."
+  },
+  "G2-202": {
+    "title": "Med eller uden r? Udsagnsord i nutid",
+    "instruction": "Vælg den form, der passer efter nu og at.",
+    "printTitle": "Med eller uden r? Udsagnsord i nutid"
   }
 }

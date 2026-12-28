@@ -718,6 +718,8 @@
   "3:logic-grids": [
    "2:logic-grid"
   ],
+  "1:vowel-letter-two-sounds": ["1:long-or-short-vowel"],
+  "1:soft-d": ["1:letter-sound-intro"],
   "3:latin-square-sudoku": [
    "1:picture-sudoku"
   ]

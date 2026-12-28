@@ -13136,6 +13136,20 @@
    "strand": "Speaking and Listening",
    "code": "READINESS:true-tale-or-ad",
    "skill": "Tell a true picture, a made-up one and an advertisement apart, find what in an advertisement makes one want the thing, and ask an adult when unsure"
+  },
+  {
+   "tp": "1:vowel-letter-two-sounds",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:vowel-letter-two-sounds",
+   "skill": "Hear that a vowel letter can have two sounds and try the other sound when a word sounds wrong (Danish is and fisk)"
+  },
+  {
+   "tp": "1:soft-d",
+   "grade": "1",
+   "strand": "Foundational Skills",
+   "code": "READINESS:soft-d",
+   "skill": "Hear, read and write the soft d after a vowel and tell it from the hard d (Danish mad and dør)"
   }
  ]
 }

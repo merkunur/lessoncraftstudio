@@ -1953,6 +1953,1951 @@
      "together": "Sommerens lyde: Læg jer på gulvet med lukkede øjne. Fortæl langsomt: »Vi ligger på en badebro. En måge skriger. Vandet skvulper.« Hold pauser. Så lægger de, der har lyst, en sommerlyd til. Rejs jer langsomt."
     }
    ]
+  },
+  {
+   "id": "dadan1-early",
+   "slug": "vikartime-dansk-1-klasse-efterar",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: efterår",
+   "metaTitle": "Vikartime i dansk til 1. klasse, efterår",
+   "metaDescription": "Vikartime i dansk til 1. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Hvem mangler? Alle lukker øjnene. Rør let ved en elevs skulder; den elev går stille hen bag en reol eller en tavle. »Hvem er væk?« Fortæl ikke, hvordan eleven ser ud, før nogen har spurgt. Tag det fire gange."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Læs en billedbog med dyr. Hver gang et dyr dukker op, siger alle dets lyd, men kun så højt som en hvisken. Find på en lyd til de dyr, der ikke siger noget. Slut med den stilleste lyd."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-middle",
+   "slug": "vikartime-dansk-1-klasse-vinter",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: vinter",
+   "metaTitle": "Vikartime i dansk til 1. klasse, vinter",
+   "metaDescription": "Vikartime i dansk til 1. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "spare": true,
+     "together": "Tyve ord om sne: Tegn en stor sky på tavlen. »Hvilke ord tænker I på, når I hører ordet vinter?« Skriv alt det op, eleverne siger, uden at rette. Læs ordene sammen, og sæt ring om de tre, der er bedst at høre på."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-343",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-311"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "spare": true,
+     "together": "Lyset slukkes: Sluk lyset, hvis det er i orden for alle, og læs eller fortæl et kort eventyr med rolig stemme. Tænd igen, og lad eleverne fortælle det tilbage: Hvad skete der først, og hvad skete der til sidst?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-late",
+   "slug": "vikartime-dansk-1-klasse-forar",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: forår",
+   "metaTitle": "Vikartime i dansk til 1. klasse, forår",
+   "metaDescription": "Vikartime i dansk til 1. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Reporteren på gulvet: En elev går langsomt hen over gulvet og gør noget: løfter en stol, vinker, sætter sig. En anden fortæller, hvad der sker, som i en fodboldkamp: »Nu løfter han en stol!« Byt roller."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-338",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "spare": true,
+     "together": "Læs udenfor eller ved vinduet: Tag en bog med derhen, og læs højt. Stop tre gange, og lad alle lytte: Hvad kan I høre lige nu? Læs resten, og lad eleverne vælge en side, de vil høre igen."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-1",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Navnet får en bevægelse: Stå i rundkreds. Sig dit navn, og lav en bevægelse til: »Jeg hedder Anna«, og så et hop. Alle siger navnet og hopper. Tag kredsen rundt. Den, der hellere vil, siger navnet uden bevægelse."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp kaninen med at finde kålen",
+     "spare": true,
+     "together": "Læs en billedbog fra klassens hylde. Vis forsiden først: »Hvad tror I, den handler om?« Læs roligt, og stop ét sted: »Hvad sker der nu?« Når bogen er slut, siger eleverne, om de gættede rigtigt."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-2",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": "g1417",
+     "title": "Tegn en frø ved dammen",
+     "spare": true,
+     "together": "Hvad er der i tasken? Vis en lukket taske eller kasse. Giv tre spor til en ting i den: »Den er lang. Den er af træ. Man skriver med den.« Eleverne gætter. Bagefter lægger en elev en ny ting i, mens de andre lukker øjnene."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Stemmeleg: Sig »godmorgen«, så det lyder træt, glad og hemmeligt. Eleverne siger det efter. Så vælger de selv en måde. Slut med at sige »farvel og tak« så stille, at kun kredsen kan høre det."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-3",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Kun ét ord: Fortæl, hvad du ser gennem vinduet, i én sætning. Så siger eleverne ét ord hver om det samme: »sky«, »cykel«, »træt«. Saml ti ord. Kan nogen bruge to af dem i en ny sætning?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg ørkenen",
+     "spare": true,
+     "together": "Syng en sang, klassen kan. Syng den igen, men lad ét ord være væk hver gang, og klap i stedet. Lad eleverne vælge ordet. Tredje gang er der to ord væk. Hvor mange kan I klare?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-4",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397",
+     "title": "Find tre fejl: Tiger i junglen",
+     "spare": true,
+     "together": "Følg min finger: Skriv et stort S på tavlen, og sig lyden længe: sss. Alle tegner S i luften, på låret og i håndfladen. Gør det samme med O, L og I. Til sidst tegner du et af dem i luften uden lyd, og eleverne siger, hvilket det er."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-710",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Tegn, hvad jeg siger: Alle har et stykke papir. »Tegn et hus. Tegn et træ ved siden af. Sæt en fugl på taget.« Se på tegningerne sammen. De er alle sammen forskellige, og alle er rigtige, når de tre ting er med."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-5",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en fisk ud fra enkle former",
+     "spare": true,
+     "together": "Løgn eller sandt? Sig noget om lokalet: »Der er en giraf under bordet.« »Der hænger en jakke ved døren.« Eleverne rejser sig, når det er sandt, og bliver siddende, når det ikke er. Efter seks sætninger finder eleverne selv på."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "spare": true,
+     "together": "Bogen på hovedet: Hold en bog forkert, og begynd at »læse« bagfra. Eleverne retter dig: Hvor er forsiden? Hvor begynder man? Hvilken vej går linjerne? Læs så bogen rigtigt, og lad en elev bladre."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-6",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Ord på tavlen: Skriv »sol«, »ris« og »lam« på tavlen. Læs dem sammen lyd for lyd. En elev peger på et af ordene uden at sige noget, og de andre læser det. Skriv så »mos« ved siden af, og lad eleverne finde ud af, hvad der står."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:word-picture-match",
+     "type": "G1-713",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret."
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "En ting jeg lærte: Kast en blød bold rundt i kredsen. Den, der griber, siger et ord eller et bogstav, som klassen har arbejdet med i dag. Den, der ikke har lyst, kaster bare videre. Sig til sidst alle bogstaverne i kor."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-7",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": "g1418",
+     "title": "Sæt trinnene i rækkefølge: tegn en ugle",
+     "spare": true,
+     "together": "Hviskestemmen: Hvisk et ord til den, der sidder ved siden af dig: »regnorm«. Ordet hviskes videre rundt i kredsen. Den sidste siger det højt. Hvad blev det til? Tag to ord mere, og lad en elev vælge det sidste."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-711",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp musen hen til græskarret",
+     "spare": true,
+     "together": "Stille som en mus: Læg en nøglering midt på gulvet. En elev sidder med lukkede øjne ved siden af. Peg på en, der henter den uden en lyd. Den, der sidder, peger derhen, hvor lyden kom fra. Tag fem ture."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-8",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Robotten taler: Du er en robot og siger et ord lyd for lyd: »l-i-m«. Eleverne trækker lydene sammen: lim. Tag »s-o-l«, »m-e-l«, »r-i-s« og »i-s«. Så er en elev robot og vælger selv et kort ord."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-732",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Læs en bog med gentagelser, for eksempel et eventyr, hvor det samme bliver sagt igen og igen. Når gentagelsen kommer, siger alle den med. Aftal et tegn, så alle er med samtidig. Læs den bedste side to gange."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-9",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Det mærkelige billede: Find et billede i en bog, hvor der sker meget. Vis det i ti sekunder, og luk bogen. »Hvem kan huske noget?« Slå op igen, og lad eleverne finde tre ting, som ingen så første gang."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-714",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "spare": true,
+     "together": "Fire hjørner: Giv hvert hjørne i lokalet et dyr: kat, ko, and og løve. Sig noget: »Det siger muh.« Eleverne går hen i hjørnet. Sig så tre spor ad gangen. Til sidst går alle tilbage på plads som deres eget dyr."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-10",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oven på, og tegn selv: en svamp",
+     "spare": true,
+     "together": "Rimer det? Sig to ord: »hat – kat«. Rimer de, klapper alle to gange. Rimer de ikke, er der helt stille. Tag også »sko – bold«, »sol – stol«, »bil – mus«, »hane – svane«, »næse – pose«, »lam – kam« og »and – tand«. Find så rim på »hus« sammen. Ord, der ikke findes, tæller også med."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-343",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Sangen i bidder: Vælg en sang, alle kender. Du synger den første linje, eleverne den næste, og sådan bytter I. Del så klassen i to grupper, der synger hver sin linje. Slut med hele sangen sammen."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-11",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "Find lyden: Sig en lyd, for eksempel fff. Eleverne ser sig om i lokalet efter noget, der begynder med den: »farver«. Tag b, m og t på samme måde. Er der ikke noget at se, så find på: Hvad kunne ligge i en skuffe?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fairy-tale-fable-rhyme",
+     "type": "K-939"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-716",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp killingen hen til mælken",
+     "spare": true,
+     "together": "Læs en bog, og lad personerne tale: Læs med en dyb stemme, når den store taler, og en lys, når den lille taler. Læs en side igen, og lad eleverne sige det, personerne siger. Hvilken stemme passede bedst?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-12",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": "g1419",
+     "title": "Trin for trin: tegn en fugl",
+     "spare": true,
+     "together": "Stavelserne går en tur: Sig »tavle«, og tag et skridt for hver stavelse: tav-le. Alle går med. Prøv »papirkurv«, »stol« og »viskelæder«. Hvem kan finde et ord med fire skridt? Hold afstand, så ingen støder sammen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-326",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Trommeorkester: Alle trommer på lårene. Du begynder stille, eleverne følger dig, højere og højere, og så er det pludselig helt stille. Lad en elev styre. Den sidste gang ender I som regn, der holder op."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-13",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Skriv i luften, læs i luften: Skriv ordet »har« med store bogstaver i luften, ét bogstav ad gangen. Eleverne siger ordet. Tag »på«, »med« og »til«. Så går eleverne sammen to og to, og den ene skriver, mens den anden læser."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-717",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "spare": true,
+     "together": "Hvem er jeg? Sig: »Jeg er rund og hopper.« Eleverne gætter: en bold. »Jeg har sider, men jeg er ikke et hus.« En bog! Sig fem gåder om ting i lokalet, og lad så eleverne finde på. Alle må hviske svaret først."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-14",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397",
+     "title": "Find tre fejl: Spand og skovl",
+     "spare": true,
+     "together": "Kufferten: »Jeg pakker min kuffert, og jeg lægger en sok i.« Den næste gentager sokken og lægger en ting mere i. Alle må hjælpe med at huske. Stop ved ti ting, og sig dem alle sammen i kor."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:cvc-build",
+     "type": "K-224"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-719",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Læs en bog, og stop ved et ord, som eleverne måske ikke kender. »Hvad tror I, det betyder?« Se på billedet, og læs sætningen igen. Lad alle sige ordet og bruge det i en sætning. Læs så resten af bogen."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-15",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "k403",
+     "title": "Tegn tegningen af en søhest færdig",
+     "spare": true,
+     "together": "Ja, og så …: Begynd en historie: »En ko stod midt på vejen.« Eleven ved siden af siger: »Ja, og så …« og lægger én sætning til. Tag kredsen rundt. Den, der ikke har noget, siger bare »og så« og giver ordet videre."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllable-vowel",
+     "type": "G1-329",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "spare": true,
+     "together": "Papiret flyver: Hver elev folder et stykke papir på sin egen måde. Hvad ligner det? »En båd«, »et tag«, »et næb«. Tag kredsen rundt, hvor hver siger én ting. Saml papirerne i en bunke, og prøv at huske, hvem der sagde hvad."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-16",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "spare": true,
+     "together": "Alfabetet rundt: Sig alfabetet i kredsen, ét bogstav hver. Går det i stå, så kig på alfabetet i klassen. Sig det så igen, og lad alle rejse sig ved det bogstav, deres fornavn begynder med. Gør det hurtigere tredje gang."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Lyt efter forskellen: Læs en kort side af en bog. Læs den igen, men skift ét ord ud. »Katten sad på en banan.« Eleverne rækker op, når de hører fejlen, og siger det rigtige ord. Lav fem fejl i alt."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-17",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": "g1416",
+     "title": "Tegn en dinosaur med gitter",
+     "spare": true,
+     "together": "Spørg mig: Tænk på et dyr. Eleverne må spørge, og du svarer kun ja eller nej: »Har det pels?« »Kan det svømme?« Efter ti spørgsmål gætter klassen. Så tænker en elev på et dyr, og du hjælper med svarene."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-721"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-720",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "spare": true,
+     "together": "Fra blad til blad: Læs en fagbog om et dyr eller en maskine. Spørg først: »Hvad ved I?« og bagefter: »Hvad er nyt?« Lad eleverne vælge to sider, de vil se igen. Er der noget, I stadig ikke ved?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-18",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Rimkæden: Sig »and«. Eleven ved siden af siger et ord, der rimer, og den næste et til: »tand«, »vand«, »strand«. Når kæden går i stå, begynder I på et nyt ord: »hus« eller »ko«. Vrøvleord må gerne være med."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-345",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Stopdans med ord: Syng eller klap en rytme, mens eleverne danser. Når du stopper, siger du et ord, og alle står som det: »et træ«, »en robot«, »en sovende kat«. Lad eleverne finde på de sidste tre."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-19",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Pantomimen: Lad, som om du børster tænder, uden at sige noget. »Hvad gjorde jeg?« Eleverne svarer i en hel sætning: »Du børstede tænder.« Så er det en elev, der viser noget, alle kender fra skolen."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-725",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "spare": true,
+     "together": "Læs en bog uden ord, eller dæk teksten til med et stykke papir. Eleverne fortæller historien ud fra billederne, én side ad gangen. Fjern så papiret, og læs det, der står. Hvad var det samme?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-20",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": "k404",
+     "title": "Tegn en fisk, og skriv ordet",
+     "spare": true,
+     "together": "Mærkelige sætninger: Skriv på tavlen: »En ko har en hat på.« Læs den sammen. Skift ét ord ud: »En ko har en sko på.« Eleverne foreslår nye ord, og du skriver dem. Hvilken sætning er den mærkeligste?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-325"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Tavlen er fuld: Skriv ti ord, eleverne foreslår, på tavlen. Læs dem sammen. Visk ét ud, mens alle lukker øjnene. »Hvilket er væk?« Bliv ved, til der kun er ét ord tilbage. Det siger I i kor."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-21",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "spare": true,
+     "together": "Skift en lyd: Skriv »sol« på tavlen. Skift o ud med a, og læs: »sal«. Skift s ud med k: »kal« er ikke et ord, men det kan læses. Skriv så »mus«. Eleverne foreslår, hvilket bogstav der skal skiftes, og alle læser det, der står."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:spell-picture-words",
+     "type": "G1-301"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:add-change-take-away-a-sound",
+     "type": "G1-882",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp skildpadden med at finde vandmelonen",
+     "spare": true,
+     "together": "Spejlet: Eleverne står to og to over for hinanden. Den ene bevæger sig langsomt, og den anden er spejlet. Byt efter lidt tid. Til sidst er du den, der bevæger sig, og hele klassen er dit spejl. Slut med at sætte jer."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-22",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "pin": "g1417",
+     "title": "Tegn en surikat i billedet",
+     "spare": true,
+     "together": "Ordet på ryggen: Gå sammen to og to. Den ene skriver et kort ord på den andens ryg med fingeren, hvis det er i orden: »bi«, »ko« eller »is«. Den anden læser. Den, der ikke har lyst til det, skriver i håndfladen."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-311"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-331",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Læs et eventyr, og lad tre elever vise det, mens du læser. De andre er skov, vind eller hus. Læs langsomt, så alle når at være med. Tag en scene om, hvis der er tid, med tre nye elever."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-23",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Hvad mangler? Skriv »_ag«, »_ol« og »_us« på tavlen. »Hvilke bogstaver kan stå her?« Saml alle forslag: tag, dag, sag. Nogle ord er rigtige, og nogle er noget vrøvl. Lad eleverne læse dem alle højt og sige, hvilke de kender."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:blends-start",
+     "type": "G1-715",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-258"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg haven",
+     "spare": true,
+     "together": "Sig det baglæns: Sig »is«, og bed eleverne sige lydene bagfra: s-i, »si«. Tag »lam«, »sol« og »ris«. Det er svært og sjovt. Skriv ordet på tavlen, når det driller, og læs det fra højre mod venstre."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-24",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397",
+     "title": "Find tre fejl: Kalkun på gården",
+     "spare": true,
+     "together": "Vokalernes kor: Del klassen i tre grupper. Den ene synger aaa, den næste iii og den tredje ooo. Peg på en gruppe, så synger den, til du peger på en ny. Så er en elev dirigent. Skift lyd: ææ, øø og åå."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:vowels-consonants",
+     "type": "K-230"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Tre ønsker: Sig: »Hvis jeg var en fugl, ville jeg …« og gør sætningen færdig. Eleverne siger det samme med deres egen slutning. Skift til »Hvis jeg var en båd …« og »Hvis jeg var en myre …«."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-25",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "pin": "k401",
+     "title": "Tegn en svamp ud fra enkle former",
+     "spare": true,
+     "together": "Læs mine læber: Sig et ord uden stemme: »pose«. Eleverne ser på din mund og gætter. Sig det igen, langsomt og stadig uden lyd. Tag »abe«, »løve« og »rose«. To og to prøver bagefter med ord, de kan se i lokalet."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:two-syllable-words-soft-e",
+     "type": "G1-170",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-290"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hjælp regnormen hen til bladet",
+     "spare": true,
+     "together": "Læs en bog, og find ét ord, der står mange gange. Skriv det på tavlen. Læs to sider igen, mens alle tæller med fingrene. Sig så ordet på tre måder: som en robot, som en løve og helt almindeligt."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-26",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Kort eller langt? Sig »hus« med lang vokal, og stræk armene ud. Sig »bus« med kort vokal, og knyt hænderne. Tag »ko«, »hat«, »sæl«, »kop« og »næse«. Eleverne viser med armene, hvad de hører. De må gerne være uenige; sig så ordet igen."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Klappekoden: Lav en kode sammen: Ét klap betyder »rejs dig«, to klap betyder »sæt dig«, og tre betyder »drej rundt«. Prøv det. Så klapper en elev beskeden. Slut med to klap, så alle sidder ned."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-27",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "pin": "g1418",
+     "title": "Sæt trinnene i rækkefølge: tegn en gris",
+     "spare": true,
+     "together": "Det lille ord: Vælg ordet »og«. Læs en side højt af en bog. Hver gang eleverne hører »og«, rører de ved næsen. Læs siden igen, og tæl. Tag så ordet »på«. Kom der flere eller færre?"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:first-double-consonants",
+     "type": "G1-806"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-728",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp kamelen hen til palmen",
+     "spare": true,
+     "together": "Hvad er historien på forsiden? Vælg en bog, klassen ikke kender. Vis kun forsiden, og lad eleverne fortælle i to minutter to og to, hvad bogen kan handle om. Hør tre forslag. Læs bogen, og se efter."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-28",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Gør, som der står: Skriv »Hop to gange.« på tavlen. Sig ikke noget, og vent, til nogen læser og gør det. Skriv så: »Rør ved en stol.« og »Klap, og sæt dig.« Til sidst siger en elev noget, og du skriver det op."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-338"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:soft-d",
+     "type": "G1-183",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Gør sætningen færdig: Læs en bog, men stop midt i en sætning, og lad eleverne gøre den færdig. »Så åbnede hun døren, og der stod …« Læs det rigtige bagefter. Var jeres forslag bedre? Så læs det med jeres ord."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-29",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Sætningen vokser: Skriv »Katten sover.« Spørg: »Hvor sover den?« Skriv sætningen igen med svaret: »Katten sover i en støvle.« Spørg: »Hvornår?« Bliv ved, til sætningen fylder hele tavlen. Læs den i ét åndedrag."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowel-letter-two-sounds",
+     "type": "G1-184",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Den korteste vej hen til drengen",
+     "spare": true,
+     "together": "Tungen på prøve: Sig en sætning, der er svær at sige: »Seks små snegle sneg sig sidelæns.« Sig den langsomt sammen, så hurtigere. Prøv også: »Bo bager brune boller.« Hvem kan lave en ny med samme lyd?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-30",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "pin": "k402",
+     "title": "Tegn oven på, og tegn selv: et isbæger",
+     "spare": true,
+     "together": "Journalisten: Tag en blyant som mikrofon. »Hvad er det bedste ved at være en bi?« Den, der bliver spurgt, svarer som en bi. Lad så eleverne spørge. De begynder med hvem, hvad eller hvor. Interview en sten og en bus."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-353",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:capital-letter",
+     "type": "G1-718"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Læs en bog, og lad eleverne spørge. Når den er slut, må de stille spørgsmål til bogen: Hvem var det? Hvad skete der? Hvor boede de? De andre svarer. Find svaret på en side, når I er uenige."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-31",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "spare": true,
+     "together": "En historie i fem ord: Skriv »hund«, »hul«, »regn«, »støvle« og »hurra« på tavlen. Fortæl en kort historie sammen, hvor alle fem ord er med. Sæt en streg under hvert ord, når det er brugt. Kan I gøre det igen med en ny historie?"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp kyllingen hen til ægget",
+     "spare": true,
+     "together": "Stemmen bag døren: En elev står med ryggen til. Peg på en anden, der siger: »Nu regner det.« med en forstillet stemme. Hvem var det? Eleven får tre gæt. Tag fem ture, og lad dem, der vil, komme til."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-32",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "pin": "g1419",
+     "title": "Trin for trin: tegn en flodhest",
+     "spare": true,
+     "together": "Orden i sætningen: Sig ordene i en forkert orden: »træ op Bo klatrer et i«. Eleverne finder sætningen: »Bo klatrer op i et træ.« Lad seks elever få et ord hver og stille sig i rækkefølge. De andre læser og retter."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-341",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-249"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Syng med fagter: Vælg en sang med bevægelser, eller find på bevægelser til en, alle kan. Syng den i tre hastigheder. Sidste gang laver I kun bevægelserne uden lyd og ser, om alle slutter samtidig."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-33",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "spare": true,
+     "together": "Tre ting i en historie: Find en blyant, en nøgle og et stykke papir. Læg dem i en række: Den første ting er begyndelsen, den næste midten og den sidste slutningen. Digt historien. Byt om på tingene, og fortæl den på ny."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:spaces-between-words",
+     "type": "G1-730"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-401",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp bien med at samle alle solsikker",
+     "spare": true,
+     "together": "Læs en bog, og skift slutningen. Læs til næstsidste side, og luk bogen. Eleverne finder to og to på en slutning. Hør fire af dem. Læs så den rigtige. En bog har kun én slutning, men en fortæller kan have mange."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-34",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "pin": "k397",
+     "title": "Find tre fejl: Tennis i parken",
+     "spare": true,
+     "together": "Læs med stemme: Skriv »Hvem er det?« på tavlen. Læs det glad, vredt, bange og hviskende. Eleverne gætter, hvordan du har det i historien. Så læser de selv. Skriv »Nu kommer den!«, og gør det samme."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:list-and-note",
+     "type": "G1-741"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:read-decodable-text",
+     "type": "G1-722",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "spare": true,
+     "together": "Tegn et ord: Hver elev tegner en ting på et stykke papir på et minut. Saml dem. Vis en tegning ad gangen, og lad alle sige ordet og klappe stavelserne. Hvilken tegning kan have to navne?"
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-35",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "pin": "k403",
+     "title": "Tegn tegningen af en krabbe færdig",
+     "spare": true,
+     "together": "Ét ord ad gangen: Lav en sætning sammen. Første elev siger ét ord, den næste ét ord til: »Der – sad – en – frø …« Når sætningen er færdig, siger den, det passer med, »punktum«. Lav fem sætninger, og husk den sjoveste."
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:revise-and-edit-checklist",
+     "type": "G1-742",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe."
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-402"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Fra a til å med sneglen hen til salaten",
+     "spare": true,
+     "together": "Ordet i øret: Læs en side op i en bog, og bed eleverne om at huske ét ord, de kan lide. Tag kredsen rundt, og hør ordene. Læs siden igen. Løft hånden, når dit ord kommer. Læs videre i bogen, så længe der er tid."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-36",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "spare": true,
+     "together": "Vidste I det? Sig noget om et dyr, som er sandt: »En edderkop har otte ben.« »En flagermus sover med hovedet nedad.« Eleverne fortæller noget, de ved om et dyr. Er I i tvivl, så skriv spørgsmålet på tavlen til klassens lærer."
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:info-text-key-details",
+     "type": "G1-745",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen."
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "spare": true,
+     "together": "Fagbogsjagt: Tag en fagbog, og læs tre overskrifter op. Eleverne vælger den, de vil høre mest om. Læs siden, og se på billederne og det, der står under dem. Hvad lærte I? Lad tre elever svare med en hel sætning."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-37",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "pin": "g1416",
+     "title": "Tegn en påfugl med gitter",
+     "spare": true,
+     "together": "Det modsatte: Sig »stor«, og ræk op. Eleverne siger »lille« og går ned i knæ. Tag »høj«, »hurtig«, »stille« og »våd«. Hver gang finder I en bevægelse til begge ord. Findes der ord, som ikke har et modsat ord? Prøv »stol«."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-307"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få fisken sikkert hen til koralen",
+     "spare": true,
+     "together": "Hvad laver du? Lad, som om du maler en væg. En elev spørger: »Hvad laver du?« Svar noget helt andet: »Jeg klipper en løve.« Så skal eleven klippe en løve, og den næste spørger. Legen må gerne blive helt skør."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-38",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "spare": true,
+     "together": "Fællesordet: Sig »æble, pære, banan«. »Hvad kan vi kalde dem alle sammen?« Tag også »hammer, sav« og »bus, tog, cykel«. Så siger du fællesordet »tøj«, og eleverne finder ti ting, der hører med."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:singular-plural",
+     "type": "K-302"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "spare": true,
+     "together": "Læs et digt eller en remse fra en af klassens bøger. Læs det igen, og stop før rimordet, så eleverne siger det. Del klassen i to, og lad grupperne læse eller sige hver sin linje. Slut med hele digtet i kor."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-39",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "spare": true,
+     "together": "Det samme på en anden måde: Sig »Jeg er glad.« Hvem kan sige det med et andet ord? Saml ord på tavlen: »munter«, »fornøjet«. Gå rundt på gulvet, som ordet siger. Tag så »hurtig« og »træt«."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:words-by-category",
+     "type": "G2-651"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:writing-tells-something",
+     "type": "G1-970",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Fra A til Å med helikopteren hen til bjerget",
+     "spare": true,
+     "together": "Tre ord fra dig: Vælg en ting i lokalet, og sig tre ord om den: »høj, hvid, kold«. Hvad er det? Eleverne gætter og finder selv på. Den, der gætter, behøver ikke at være den næste; spørg, hvem der har lyst."
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-40",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "pin": "k404",
+     "title": "Tegn en ged, og skriv ordet",
+     "spare": true,
+     "together": "Årets ord: Hver elev vælger et ord, der er rart at sige. Det kan være »sommerfugl« eller »mudder«. Tag kredsen rundt, og sig ordene langsomt. Skriv dem alle på tavlen, og læs dem til sidst som et digt."
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:articles",
+     "type": "K-306"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:riddles",
+     "type": "G1-003",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem."
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "spare": true,
+     "together": "Den bedste bog: Læg fem billedbøger på gulvet. Eleverne går rundt og ser på dem. Så stiller de sig ved den, de helst vil høre. Læs den, flest står ved. Er der tid, læser du begyndelsen af en til."
+    }
+   ]
   }
  ]
 }

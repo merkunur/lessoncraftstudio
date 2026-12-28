@@ -8,25 +8,9 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Bogstaver og lyde i 1. klasse | Undervisningsforløb dansk",
-   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med de første otte bogstaver, blyantsgreb, at trække lyde sammen, de første lydrette ord og og, er, en, jeg.",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med otte bogstaver, blyantsgreb, at trække lyde sammen, lydrette ord og de hyppige ord og, er, en og jeg.",
    "weeks": 3,
    "points": [
-    {
-     "point": "1:letter-sound-intro",
-     "types": [
-      "G1-710"
-     ],
-     "title": "S, O, L og I",
-     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2"
-    },
-    {
-     "point": "K:beginning-sounds",
-     "types": [
-      "K-328"
-     ],
-     "title": "S eller F? Hvilken lyd begynder ordet med?",
-     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K4"
-    },
     {
      "point": "1:sit-and-hold-the-pencil",
      "types": [
@@ -36,11 +20,19 @@
      "line": "DAN.2.K2"
     },
     {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "title": "S, O, L og I",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2"
+    },
+    {
      "point": "1:handwriting-start-and-line",
      "types": [
       "G1-731"
      ],
-     "title": "Grundskrift: begynd rigtigt, og følg linjen",
+     "title": "Skriv på linjen: begynd rigtigt, og følg pilen",
      "line": "DAN.2.K2"
     },
     {
@@ -51,6 +43,14 @@
      ],
      "title": "M, R, E og A",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2"
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-328"
+     ],
+     "title": "S eller F? Hvilken lyd begynder ordet med?",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K4"
     },
     {
      "point": "K:segment-phonemes",
@@ -145,7 +145,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Lydrette ord i 1. klasse: Bogstaver | Undervisningsforløb",
-   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med otte bogstaver mere: eleverne bygger ord med tre lyde, læser lydrette ord og skriver én lyd i hver rude.",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med otte bogstaver mere. Eleverne bygger ord med tre lyde, læser sætninger og øver seks hyppige ord.",
    "weeks": 2,
    "points": [
     {
@@ -158,15 +158,6 @@
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2"
     },
     {
-     "point": "K:cvc-build",
-     "types": [
-      "K-231",
-      "K-224"
-     ],
-     "title": "Byg ord med tre lyde",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
      "point": "1:letter-sound-intro",
      "id": "v-u-f-og-h",
      "types": [
@@ -176,6 +167,14 @@
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2"
     },
     {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231"
+     ],
+     "title": "Byg ord med tre lyde",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
      "point": "1:tricky-words-said-was-of-could",
      "id": "de-hyppige-ord-det-paa-ikke",
      "types": [
@@ -183,25 +182,6 @@
      ],
      "title": "De hyppige ord: det, på, ikke, har, med og til",
      "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
-     "point": "K:segment-phonemes",
-     "id": "en-lyd-i-hver-rude",
-     "types": [
-      "K-318",
-      "K-330"
-     ],
-     "title": "Én lyd i hver rude",
-     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "types": [
-      "G1-330",
-      "G1-306"
-     ],
-     "title": "Lydrette ord: læs og skriv",
-     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     }
    ]
   },
@@ -354,6 +334,25 @@
      "line": "DAN.2.K1 DAN.2.O1"
     },
     {
+     "point": "K:segment-phonemes",
+     "id": "en-lyd-i-hver-rude",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "title": "Én lyd i hver rude",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ],
+     "title": "Lydrette ord: læs og skriv",
+     "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
+    },
+    {
      "point": "1:letter-sound-intro",
      "id": "c-q-w-x-og-z",
      "types": [
@@ -365,8 +364,7 @@
     {
      "point": "K:alphabet-order",
      "types": [
-      "K-223",
-      "G1-492"
+      "K-223"
      ],
      "title": "Hvilket bogstav kommer før og efter?",
      "line": "DAN.2.K1 DAN.2.O1"
@@ -452,6 +450,51 @@
    "weeks": 3,
    "points": [
     {
+     "point": "1:add-change-take-away-a-sound",
+     "types": [
+      "G1-882"
+     ],
+     "title": "Skift én lyd: sol, sal og sæl",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "1:blends-start",
+     "types": [
+      "G1-715"
+     ],
+     "title": "To konsonanter først: sko, bro og flag",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "laesetaeppet-konsonanter-der-hoerer-sammen",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "title": "Læsetæppet: konsonanter, der hører sammen",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "laes-ord-i-bidder",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "title": "Læs ord i bidder",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-389",
+      "K-390"
+     ],
+     "title": "De hyppige ord i sætninger",
+     "line": "DAN.2.K1 DAN.2.O1"
+    },
+    {
      "point": "1:spell-picture-words",
      "types": [
       "G1-301",
@@ -471,55 +514,9 @@
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
     },
     {
-     "point": "1:blends-start",
-     "types": [
-      "G1-715"
-     ],
-     "title": "To konsonanter først: sko, bro og flag",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
-     "point": "1:add-change-take-away-a-sound",
-     "types": [
-      "G1-882"
-     ],
-     "title": "Skift én lyd: sol, sal og sæl",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
-     "point": "K:sight-words-reading",
-     "types": [
-      "K-389",
-      "K-390"
-     ],
-     "title": "De hyppige ord i sætninger",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "id": "laes-ord-i-bidder",
-     "types": [
-      "G1-331",
-      "G1-334"
-     ],
-     "title": "Læs ord i bidder",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
-     "point": "1:word-families-syllable-reading",
-     "id": "laesetaeppet-konsonanter-der-hoerer-sammen",
-     "types": [
-      "G1-333",
-      "G1-332"
-     ],
-     "title": "Læsetæppet: konsonanter, der hører sammen",
-     "line": "DAN.2.K1 DAN.2.O1"
-    },
-    {
      "point": "1:spell-picture-words",
      "id": "se-daek-til-skriv-og-tjek",
      "types": [
-      "G1-519",
       "G1-244"
      ],
      "title": "Se, dæk til, skriv, og tjek",
@@ -534,26 +531,25 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Håndskrift i 1. klasse: Grundskrift | Undervisningsforløb",
-   "metaDescription": "Håndskrift i 1. klasse: {L} lektioner med store og små bogstaver side om side, bogstavkort med pile og afskrift af ord og hele sætninger på linjen.",
+   "metaDescription": "Håndskrift i 1. klasse: {L} lektioner med store og små bogstaver side om side, en tegning efter forbillede og afskrift af ord og hele sætninger på linjen.",
    "weeks": 1,
    "points": [
     {
      "point": "K:letter-formation",
      "types": [
-      "K-525",
-      "K-526"
+      "K-238"
      ],
-     "title": "Store og små bogstaver: begynd ved prikken",
+     "title": "Bogstaver, der driller hånden: store og små",
      "line": "DAN.2.K2"
     },
     {
-     "point": "K:letter-formation",
-     "id": "bogstaver-og-billeder",
+     "point": "K:word-sentence-tracing",
+     "id": "tegn-efter-og-skriv-ordet",
      "types": [
-      "K-524"
+      "G1-430"
      ],
-     "title": "Bogstaver og billeder",
-     "line": "DAN.2.K2 DAN.2.K1 DAN.2.O1"
+     "title": "Tegn efter, og skriv ordet",
+     "line": "DAN.2.K2"
     },
     {
      "point": "K:word-sentence-tracing",
@@ -627,15 +623,6 @@
      ],
      "title": "Is og fisk: ét bogstav, to lyde",
      "line": "DAN.2.K1 DAN.2.O1 DAN.2.K2 DAN.2.O3"
-    },
-    {
-     "point": "1:spell-picture-words",
-     "id": "vokaler-der-mangler",
-     "types": [
-      "G1-520"
-     ],
-     "title": "Vokaler, der mangler",
-     "line": "DAN.2.K2 DAN.2.O3 DAN.2.K1 DAN.2.O1"
     },
     {
      "point": "1:first-double-consonants",
@@ -717,7 +704,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Læseforståelse i 1. klasse: Sætninger | Undervisningsforløb",
-   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser sætninger og farvelægger, svarer, tegner, ordner ord og finder svar på hvem, hvad og hvor.",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser og farvelægger, ordner ord, svarer på hvem, hvad og hvor og læser en opskrift med billeder.",
    "weeks": 2,
    "points": [
     {
@@ -738,13 +725,11 @@
      "line": "DAN.2.K1"
     },
     {
-     "point": "1:read-and-follow",
-     "id": "passer-det-laes-og-svar",
+     "point": "K:place-words",
      "types": [
-      "G1-341",
-      "G1-308"
+      "K-546"
      ],
-     "title": "Passer det? Læs og svar",
+     "title": "På, under, ved siden af: læs og tegn",
      "line": "DAN.2.K1"
     },
     {
@@ -755,6 +740,25 @@
       "G1-340"
      ],
      "title": "Læs og gør: to ting",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "passer-det-laes-og-svar",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "title": "Passer det? Læs og svar",
+     "line": "DAN.2.K1"
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "title": "Hvem, hvad og hvor?",
      "line": "DAN.2.K1"
     },
     {
@@ -776,20 +780,11 @@
      "line": "DAN.2.K2 DAN.2.K1"
     },
     {
-     "point": "1:question-words",
+     "point": "1:read-picture-instructions",
      "types": [
-      "G1-353",
-      "G1-373"
+      "G1-749"
      ],
-     "title": "Hvem, hvad og hvor?",
-     "line": "DAN.2.K1"
-    },
-    {
-     "point": "K:place-words",
-     "types": [
-      "K-546"
-     ],
-     "title": "På, under, ved siden af: læs og tegn",
+     "title": "Læs en opskrift med billeder",
      "line": "DAN.2.K1"
     }
    ]
@@ -881,7 +876,7 @@
    "grade": "1",
    "subject": "literacy",
    "metaTitle": "Skrive tekster i 1. klasse | Undervisningsforløb dansk",
-   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne laver mellemrum, skriver sætninger, sedler, postkort og en historie i tre billeder.",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skriver sætninger, lister, sedler og en historie i billeder, retter og skriver på tastatur.",
    "weeks": 3,
    "points": [
     {
@@ -922,15 +917,6 @@
       "G1-750"
      ],
      "title": "Min historie i tre billeder",
-     "line": "DAN.2.K2 DAN.2.O2"
-    },
-    {
-     "point": "1:story-writing",
-     "id": "skriv-et-postkort",
-     "types": [
-      "G1-510"
-     ],
-     "title": "Skriv et postkort",
      "line": "DAN.2.K2 DAN.2.O2"
     },
     {
@@ -1000,14 +986,6 @@
      ],
      "title": "Skriv fakta om et dyr",
      "line": "DAN.2.K2 DAN.2.O2"
-    },
-    {
-     "point": "1:read-picture-instructions",
-     "types": [
-      "G1-749"
-     ],
-     "title": "Læs en opskrift med billeder",
-     "line": "DAN.2.K1"
     },
     {
      "point": "1:writing-tells-something",

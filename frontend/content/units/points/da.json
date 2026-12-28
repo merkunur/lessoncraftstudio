@@ -1211,6 +1211,1096 @@
     "watch": "Ingen skal stå foran hele klassen. Kommer der gæster hjemmefra, så sørg for, at hvert barn har en voksen at vise sin bog til, også når ens egne ikke kan komme. Sidder nogen alene, er du den næste gæst."
    },
    "routine": "Hold bogcafé med duge og blomster i syltetøjsglas. Halvdelen sidder ved bordene med deres bog om sig selv, den anden halvdel går rundt som gæster. Efter ti minutter bytter I. Øv i forvejen to ting: at bladre, så gæsten kan se, og at sige én bestemt ting, man kunne lide. Et par af børnene skriver menukort over dagens bøger. Forberedelsen klares med arket dagen før, så ingen skal finde på det hele midt i det."
+  },
+  "1:sit-and-hold-the-pencil": {
+   "title": "Sådan sidder jeg, og sådan holder jeg blyanten",
+   "objective": "Eleven finder en god måde at sidde på, holder let på blyanten med tre fingre og bruger den anden hånd til at holde papiret.",
+   "note": {
+    "mistake": "Blyanten bliver knuget, så neglene er hvide, og efter fem minutter gør hånden ondt.",
+    "words": "»Nap blyanten op, vip den bagud, og lad den hvile.« Om lidt: »Kan jeg trække den ud af din hånd? Så er grebet let nok.«",
+    "watch": "Sæt venstrehåndede elever, så de ikke støder albue med naboen. Et greb, der har siddet fast i flere år, laver du ikke om på en uge. Er hånden afslappet, og kan bogstaverne læses, så lad det være."
+   },
+   "routine": "Skru på stole og borde før alt andet: Fødderne skal nå gulvet, ellers får de en kasse at stå på. Prøv så at skrive på et løst stykke papir uden at holde på det. Papiret stikker af! Nu med den anden hånd fladt ovenpå. Grebet øver I med korte stumper af farveblyanter, for de er for små til en hel næve. Tegn lange, rolige streger til et stykke musik, og drej papiret, til armen glider let. De venstrehåndede drejer toppen mod højre, de højrehåndede mod venstre."
+  },
+  "1:letter-sound-intro": {
+   "title": "S, O, L og I",
+   "objective": "Eleven siger lydene s, o, l og i, hører dem først og sidst i ord og skriver de fire bogstaver, store og små.",
+   "note": {
+    "mistake": "Bogstavets navn sniger sig ind i ordet, og »æs-i-æl« bliver aldrig til »sil«.",
+    "words": "Hold navn og lyd adskilt: »Bogstavet hedder æs, men i ordet siger det sss.« Løft hånden som en dirigent, og lad klassen holde lyden, til du lukker den.",
+    "watch": "Skriv dag for dag op, hvem der kan lyden, og hvem der kun kan navnet. Elever, som kendte bogstaverne i forvejen, tager det svære ark og skriver ord fra første dag. De skal ikke vente på resten."
+   },
+   "routine": "Ét bogstav om dagen, og det begynder i munden. Se i små spejle, hvad læber og tunge laver, og find lyden i klassens navne og i skoletaskerne. Skriv bogstavet stort i luften, på en kammerats ryg og på tavlen med en våd svamp, før blyanten kommer frem. Det lette ark ligger på bordet hele vejen: Tag kun rækken med dagens bogstav. På den fjerde dag kommer det sidste bogstav, og så rejser alle sig. Du siger et ord. Er s først, som i »salat«, hopper I frem; er det sidst, som i »ananas«, hopper I tilbage."
+  },
+  "1:handwriting-start-and-line": {
+   "title": "Skriv på linjen: begynd rigtigt, og følg pilen",
+   "objective": "Eleven begynder bogstaverne s, o, l og i det rigtige sted, følger skriveretningen og sætter dem på linjen.",
+   "note": {
+    "mistake": "Et o begynder nedefra og kører den forkerte vej rundt. På det færdige bogstav kan det ikke ses, så man skal kigge, mens hånden skriver.",
+    "words": "»Sæt blyanten, hvor den skal begynde, og vent, til du ved, hvilken vej den kører.«",
+    "watch": "Gå rundt bag stolene, og se på hånden og ikke på papiret. Sæt en lille stjerne ved det bogstav på hver linje, der er lykkedes bedst; så ved eleven, hvordan de næste skal se ud."
+   },
+   "routine": "I Bogstavværkstedet på tavlen bor bogstaverne i et hus med kælder, stue og loft. Hvem skal helt op på loftet? Kun l. De andre bliver i stuen, og i får sin prik til sidst. En elev fører fingeren på tavlen, mens klassen skriver med i luften og siger, hvor turen begynder. Lav så med vilje et o, der flyver, og et s, der er sunket ned i kælderen, og lad eleverne sætte dem på plads. Skriv et kvarter i dag og et kvarter i morgen; det giver mere end en hel lektion i træk."
+  },
+  "1:letter-sound-intro#m-r-e-og-a": {
+   "title": "M, R, E og A",
+   "objective": "Eleven siger lydene m, r, e og a, hører dem i ord og bruger dem sammen med s, o, l og i til at læse og skrive små ord.",
+   "note": {
+    "mistake": "R bliver til »rø«, og ordet får en lyd for meget, når det skal trækkes sammen.",
+    "words": "Hvisk lyden, hvis den får en hale: »Rrr, kort og uden rø.« Om e: »I Eva siger det sit eget navn. Senere finder vi ord, hvor det lyder anderledes.«",
+    "watch": "Store E får let fire eller fem arme. Hold jer i disse dage til det e, man hører i »Eva«; i mange korte ord lyder e som æ, og det venter til senere på året."
+   },
+   "routine": "Nyn med lukket mund. Det er m. Gab hos tandlægen: Det er a. Hvilke af ugens lyde kan synges, og hvilke kan brummes? Læg en pose på bordet med ting fra køkken og værksted, intet skarpt eller spidst. En elev stikker hånden ned, mærker efter og siger, hvad det er, og klassen afgør, om dagens lyd er med. Skriv derpå bogstavet i sand og på linjer. Med Magnetbogstaver på tavlen bygger I hver dag et par ord af de bogstaver, der er kommet til. Når det sidste er på plads, ligger alle otte på gulvet som store kort, og to elever hopper et ord, som resten læser."
+  },
+  "K:beginning-sounds": {
+   "title": "S eller F? Hvilken lyd begynder ordet med?",
+   "objective": "Eleven hører den første lyd i et ord og skelner mellem to lyde, der ligner hinanden.",
+   "note": {
+    "mistake": "Bogstavet f er kun på besøg. Skriv det på tavlen med en fisk ved siden af; det bliver lært rigtigt i skoleuge 7. Billedet får et andet navn: På slutarket bliver lænestolen til en stol, og så passer hverken r eller l.",
+    "words": "Bliv stående på den første lyd: »Fff-fff-fisker. Hvad holdt jeg fast i?« Lad eleven sige det efter med en finger på læben.",
+    "watch": "Bliver s og f ved med at bytte plads, også når eleven kan se din mund, så tal med hjemmet om at få hørelsen undersøgt. Sæt eleven tæt på dig så længe."
+   },
+   "routine": "Alle vender ryggen til. Du siger to lyde, sss og fff, og klassen viser med en eller to fingre, om de er ens. Uden øjne er det svært. Vend jer om, og se forskellen: Ved f bider tænderne let i læben. Nu er den ene ende af lokalet s, den anden f, og alle løber derhen, hvor ordet hører til: suppe, finger, sandal, fløjte, seler, fisker. Bagefter finder hver ende tre ord, som de andre skal placere. Sæt navn på billederne på arket i fællesskab, for en flamingo er ikke bare en fugl."
+  },
+  "K:segment-phonemes": {
+   "title": "Træk lydene sammen: sol, mel og ris",
+   "objective": "Eleven holder på hver lyd, glider over i den næste og hører, hvilket ord det bliver.",
+   "note": {
+    "mistake": "Lydene er rigtige én for én, men der er et hul imellem dem, og så gætter eleven på et ord, der begynder ligesådan.",
+    "words": "»Slip ikke den første lyd, før den næste er kommet.« Så: »En gang til, hurtigere. Hvad hed det?«",
+    "watch": "To lyde er nok, hvis tre falder fra hinanden. Vælg ord med en lang lyd forrest; k og t kan ikke holdes og må vente."
+   },
+   "routine": "Læg et reb på gulvet med tre bogstavkort langs med. En elev går hen ad rebet og holder lyden, til foden når næste kort. Går man langsomt, er lyden lang; løber man, bliver det til et ord. Ryk kortene tættere på hinanden for hver omgang. Derefter taler du robotsprog, s … i … l, og klassen viser med hænderne, hvad man bruger tingen til. Lydbokse på tavlen går den modsatte vej: Dér hører I ordet først og lægger en brik for hver lyd."
+  },
+  "K:word-picture-match": {
+   "title": "Læs de første ord",
+   "objective": "Eleven læser korte, lydrette ord uden hjælp fra billedet og viser, at ordet er forstået.",
+   "note": {
+    "mistake": "Eleven læser det første bogstav, kigger op på billedet og siger det, der passer. Det går godt, lige til to ord begynder ens.",
+    "words": "Læg hånden over billedet: »Først ordet, så billedet.« Når det er rigtigt: »Det var bogstaverne, der fortalte dig det.«",
+    "watch": "På arket skal alle tre ord læses, før der sættes ring om et. Lad eleven læse lavt for sig selv og derefter højt for dig; det er syntesen, du lytter efter, ikke farten."
+   },
+   "routine": "Før timen har du gemt ordkort i lokalet: ros, sil, rosa, mil. De er skrevet med de otte bogstaver og ikke flere. Finder man et kort, bliver man stående og læser det lyd for lyd, til en kammerat også har hørt ordet, og så bytter man plads. Saml jer om ordene. Hvad er en sil? Hvornår får man ros? Tegn til sidst ét af dem på tavlen uden at sige noget, og lad klassen hente det rigtige kort."
+  },
+  "1:tricky-words-said-was-of-could": {
+   "title": "De hyppige ord: og, er, en og jeg",
+   "objective": "Eleven genkender ordene og, er, en og jeg med det samme og bruger dem, når der læses og skrives små sætninger.",
+   "note": {
+    "mistake": "»En« og »er« bliver byttet om, for de er lige lange og begynder ens. Når »jeg« bliver skrevet »jaj«, er der hørt godt efter, og det må du gerne sige.",
+    "words": "»Hvilken del af ordet kan du høre? Den anden del bor i hjertet.«",
+    "watch": "Tape trædestenene fast, så ingen glider. Med ordene her og de otte bogstaver kan klassen læse minibogen »Mia og Leo« på trin 2; ordet »på« læser du for dem. Elever, der er foran, tager en bog mere fra samme trin."
+   },
+   "routine": "Hvor mange gange siger man »og« på et minut? Fortæl om din vej til skole, mens klassen tæller på fingrene. Skriv ordet, og sig det igen: Man hører å, men sådan står der ikke. Tegn et hjerte under det, der må læres udenad. I Hjerteord på tavlen finder I ud af, hvor hjertet hører hjemme i »jeg« og »er«. Næste dag ligger ordene på gulvet som trædesten over en å. Man træder kun på det ord, der bliver råbt, og på den anden bred siger man en sætning med det."
+  },
+  "1:talk-rules": {
+   "title": "Lyt, vent på tur, og byg videre",
+   "objective": "Eleven lytter til det, en anden siger, venter på sin tur og siger noget, der hører til.",
+   "note": {
+    "mistake": "Imens den anden taler, øver man sig på sin egen historie, og så kommer der en hund og en fødselsdag ind i en samtale om fodbold.",
+    "words": "»Hvad sagde Yusuf lige? Læg noget oven på det.« En, der mangler ord, kan nikke, pege på et tårn eller låne din sætning.",
+    "watch": "Du læser replikkerne på arket højt; eleverne skal høre, hvilket svar der hører til. Øjenkontakt er ikke rart for alle. Se i stedet efter, om svaret passer til det, der blev sagt."
+   },
+   "routine": "Stil en kasse klodser i midten af kredsen. Du siger noget om skolegården og lægger en klods. Den næste må kun lægge sin ovenpå, hvis sætningen bygger videre på din; handler den om noget helt andet, begynder der et nyt tårn. Hvor højt kan I komme? Skriv de sætninger op, som klodserne sad godt fast på: »Det synes jeg også, for …« og »Hvordan gjorde du det?« I grupper på tre taler den ene, den anden bygger videre, og den tredje flytter klodsen."
+  },
+  "1:show-and-tell": {
+   "title": "Vis og fortæl",
+   "objective": "Eleven planlægger og fortæller klassen, hvad en ting er, hvor den er fra, og hvorfor den blev valgt.",
+   "note": {
+    "mistake": "Fortællingen stopper efter navnet på tingen, og resten bliver til »og den er god«.",
+    "words": "Giv en begyndelse, der trækker resten med: »Jeg tog den, fordi …« Til tilhørerne: »Spørg om noget, du ikke kan se på den.«",
+    "watch": "Det er planen med de tre tegninger, der hjælper, ikke at lære noget udenad. Vil en elev ikke stå op foran klassen, kan eleven fortælle fra sin plads eller til dig og en ven. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Gå ud i skolegården, og find hver en ting, der kan ligge i en hånd: en sten, et blad, en kapsel. Så har alle noget at vise, og ingen har glemt det hjemme. Vis selv først, og gør det dårligt: »Det er en sten. Færdig.« Klassen siger, hvad de mangler at få at vide. Tegn de tre spørgsmål op, hvad, hvorfra og hvorfor, og øv jer to og to. Tre eller fire fortæller for hele klassen om dagen; så er der ro nok til et spørgsmål fra dem, der lytter."
+  },
+  "1:follow-oral-instructions": {
+   "title": "Gør, som jeg siger: mundtlige beskeder",
+   "objective": "Eleven hører en hel besked med to ting, husker den og udfører den i den rigtige rækkefølge.",
+   "note": {
+    "mistake": "Hånden går i gang ved det første ord, og den sidste halvdel af beskeden bliver aldrig hørt. Siger du »før«, bliver det gjort i den rækkefølge, ordene blev sagt.",
+    "words": "»Vent. Gem den i hovedet. Nu!« Kan den ene halvdel ikke findes igen: »Hvad var det sidste, jeg sagde?«",
+    "watch": "Sig hver besked på arket én gang og i ét stykke. Gentager du den, øver klassen sig i at vente på anden udgave. En elev, der er ny i dansk, må gerne se en kammerat gøre den første række."
+   },
+   "routine": "Leg »kaptajnen siger« med to ordrer i træk: »Rør ved gulvet, og drej så en gang rundt.« Ingen må gå i gang, før du har klappet. Det klap er hele øvelsen. Når det går let, vender du sætningen om: »Før du sætter dig, skal du hoppe.« Hvad kommer først? Lad to elever være uenige foran klassen, og prøv begge dele. Bagefter er eleverne kaptajner for hinanden to og to med ting, der ligger på bordet."
+  },
+  "1:language-portrait": {
+   "title": "Mine sprog: sprogportrættet",
+   "objective": "Eleven lægger mærke til de sprog og dialekter, den møder i sin hverdag, og viser dem med farver i en figur.",
+   "note": {
+    "mistake": "Et par ord fra en sang bliver ikke regnet med, for »jeg kan jo kun dansk«.",
+    "words": "Spørg om steder og ikke om hjem: »Hvor har du hørt et andet sprog i denne uge?« Så har alle noget at svare.",
+    "watch": "Bed aldrig en elev om at oversætte eller optræde på sit sprog; tilbyd det, og tag et nej for et nej. Læs hilsenerne på arket med hjælp fra lærersiden, så de bliver udtalt med omhu. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Hils på klassen på fem forskellige sprog, når den kommer ind. Hvilke kunne de genkende, og hvor havde de hørt dem? Saml ord fra sange, spil, butikker og skilte, også dansk, som det lyder i en anden del af landet. Et sprog er med, selv om man kun kan sige tak på det. Lad hver elev vælge en farve til hvert sprog og tænke over, hvor i kroppen det hører til: i munden, i ørerne, i fødderne, der danser. Vis din egen figur først."
+  },
+  "1:ask-to-clear-it-up": {
+   "title": "Hvad mener du? Spørg, når noget er uklart",
+   "objective": "Eleven opdager, når noget er uklart, og stiller et spørgsmål, der hjælper.",
+   "note": {
+    "mistake": "Man nikker for en sikkerheds skyld og spørger naboen, når læreren har vendt ryggen til. Det tager længere tid og giver tit et forkert svar.",
+    "words": "Tak højt for spørgsmålet: »Godt, du spurgte. Så kan jeg sige det bedre.« Selv kan du sige: »Det ord kender jeg heller ikke. Hvem kan jeg spørge?«",
+    "watch": "Vælger en elev »en gang til« til alting, er det måske ord, der mangler, og ikke lyden. Spørg om det enkelte ord. Brug gerne et ord fra klassens højtlæsning næste dag, så vanen ikke kun hører til i denne lektion."
+   },
+   "routine": "Giv en umulig ordre med alvorlig stemme: »Hent den derovre, og stil den ved siden af den anden.« Kig rundt, til en spørger. Netop! Skriv de tre spørgsmål på hver sin plakat: »Kan du sige det en gang til?«, »Hvad betyder det?« og »Hvem mener du?« Nu mumler du, bruger et mærkeligt ord som »gelænder« eller siger »hun derovre«, og klassen går hen til den plakat, der hjælper. Lad plakaterne blive hængende, og peg på dem, når der bliver brug for dem i en rigtig time."
+  },
+  "1:opinion-and-reason": {
+   "title": "Hvad syntes du om bogen? Jeg synes …, fordi …",
+   "objective": "Eleven siger sin mening om en bog, giver en grund med »fordi« og hører, at en anden kan mene noget andet.",
+   "note": {
+    "mistake": "Grunden bliver til en oplysning om bogen: »Den var god, og den har en rød forside.« Den fortæller ikke, hvad der var godt.",
+    "words": "Skub bare til sætningen: »… fordi?« Tøver eleven, kan du give et sted at lede: »Var det en person, et billede eller slutningen?«",
+    "watch": "Du skal ikke bytte meninger ud, kun få grunden frem. Skriv et par af grundene op på en seddel i bogen, så den næste, der låner den, kan se, hvad 1. klasse syntes."
+   },
+   "routine": "Læs en billedbog højt, helst en, du ved deler klassen. Stil jer så på en linje gennem lokalet: ved vinduet dem, der godt kunne lide den, ved døren dem, der ikke kunne. I midten er der også plads. Spørg hen ad linjen: »Fordi?« Den, der har en god grund, kan få andre til at flytte sig, og man må gerne skifte plads undervejs. Slut af med at finde to elever, som står langt fra hinanden og alligevel kunne lide det samme billede."
+  },
+  "1:letter-sound-intro#n-t-aa-og-b": {
+   "title": "N, T, Å og B",
+   "objective": "Eleven siger lydene n, t, å og b, hører dem i ord og læser og skriver ord med de bogstaver, klassen har arbejdet med.",
+   "note": {
+    "mistake": "T får et e på slæb og bliver til »te«. Så læser eleven »te-å« og kan ikke høre, at der står »tå«.",
+    "words": "»T er kort som et prik med en finger. Prik, og gå videre til vokalen.«",
+    "watch": "B vendt om er almindeligt endnu. Vis, at stregen kommer før maven, og ret kun dagens bogstav. Vent med at sammenligne b og d; det får sin egen lektion, når begge er lært. Læsebøgerne til ugen er minibøger på trin 3."
+   },
+   "routine": "Hold fast i næsen, og sig n. Lyden forsvinder! Med den opdagelse går dag ét i gang, og hver af de næste dage får sit eget lille forsøg: en papirstrimmel foran munden, der flagrer ved t og hænger næsten stille ved b, og et å, der kan synges, til luften slipper op. Skriv bogstavet i luften og på linjer, og læs et par nye ord på tavlen, »nål«, »låne«, »tone«. Tag én række på det lette ark om dagen. Til sidst blandes de fire: Lyt efter, om n sidder forrest eller bagerst i »nu« og »løn«, og skriv ord efter hinandens stemme."
+  },
+  "1:letter-sound-intro#v-u-f-og-h": {
+   "title": "V, U, F og H",
+   "objective": "Eleven siger lydene v, u, f og h, hører dem først i ord og læser og skriver ord med alle seksten bogstaver.",
+   "note": {
+    "mistake": "F og v bliver hørt ens, især af elever, hvis andet sprog ikke skelner. H bliver glemt, for det kan næsten ikke høres.",
+    "words": "Lad hånden afgøre det: »Brummer det i halsen? Så er det v.« Når h mangler i det skrevne: »Pust ordet i gang. Hvad kom først?«",
+    "watch": "Efter en vokal lyder v ofte som u, tænk på »hav« og »sjov«. Hold jer derfor til ord, hvor det står forrest. Minibøgerne på trin 4 bruger netop disse bogstaver."
+   },
+   "routine": "Læg en hånd på halsen, og sig fff og vvv på skift. Den ene brummer, den anden gør ikke. H er kun et pust: Hold hånden op foran munden, og mærk det varme. Til u bliver munden til en lille tragt. Giv lydene hver sin bevægelse, og stil jer i en lang række, hvor bevægelsen bliver sendt videre som en hemmelighed. Hvilken lyd kom ud i den anden ende? Et bogstav om dagen, først i sand, så på linjer. Når alle fire er på plads, skriver hold på tre så mange ord, de kan, på en papirrulle."
+  },
+  "K:cvc-build": {
+   "title": "Byg ord med tre lyde",
+   "objective": "Eleven deler et kort ord i tre lyde og lægger bogstaverne i den rækkefølge, de bliver sagt.",
+   "note": {
+    "mistake": "Første og sidste bogstav er på plads, og vokalen bliver skubbet ind, hvor der er en rude tilbage. Nogle gange bliver bogstaverne bare skrevet af fra venstre.",
+    "words": "»Sig ordet, og sæt en finger på en rude for hver lyd.« Bagefter: »Læs, hvad du har bygget. Er det det, du ville?«",
+    "watch": "Billederne af skyen og anden tager I sammen: Det ene ord har to bogstaver, I først når til senere, og i det andet kan d ikke høres. På slutarket gælder det første også for »ged«, »kål« og »kat«. Læg løse bogstavkort frem til de elever, der må flytte på noget for at tænke."
+   },
+   "routine": "Tre elever får et bogstav på maven og stiller sig op i vilkårlig orden: b, å, l. Klassen siger ordet »bål« og flytter rundt på dem, til det passer. Sig det igen, og lad hver af dem træde et skridt frem på sin lyd. Byt så én ud, og se, hvad der sker med »nål« og »mål«. Med Magnetbogstaver bygger I flere sammen. På egen hånd bygger eleverne derefter ord til billeder, hvor bogstaverne ligger i rod."
+  },
+  "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke": {
+   "title": "De hyppige ord: det, på, ikke, har, med og til",
+   "objective": "Eleven læser ordene det, på, ikke, har, med og til uden at stoppe og vælger det, der mangler i en kort sætning.",
+   "note": {
+    "mistake": "»Med« og »det« har næsten de samme bogstaver. Ser eleven kun på længden, går det galt.",
+    "words": "Lav en vane ud af tre skridt: »Se på det. Luk øjnene, og se det for dig. Skriv det.« Tjek så med kortet.",
+    "watch": "Hvor mange af de ti ord siger eleven, inden du når at tælle til to? Skriv datoen ved siden af. Dem, der mangler, bliver til tre kort i en konvolut i penalhuset, ikke til en lang liste."
+   },
+   "routine": "Klip en sætning i stykker, og hæng ordene på en snor: »Vi har ikke is med til Bo.« Tag ét ord ned. Kan man stadig forstå den? Prøv med et andet. De små ord bærer hele sætningen, viser det sig. Slå op i Hjerteord, hvad der ikke lyder, som det skrives: i »det« er t helt væk, og »med« slutter blødt. Derefter er der ordstafet. Kortene ligger i den fjerne ende af gangen; man løber hen, læser et ord og tager det med hjem, hvis en holdkammerat siger ja."
+  },
+  "1:rhyming": {
+   "title": "Rimord",
+   "objective": "Eleven hører, hvilke ord der rimer, og ser, at ord, som rimer, ofte ender med de samme bogstaver.",
+   "note": {
+    "mistake": "Nogle vælger et ord, der hører til i samme verden: spand til skovl. Andre vælger ord med samme begyndelse.",
+    "words": "Stræk slutningen: »Nat … aat. Hat … aat. Kan du høre halen?«",
+    "watch": "Rim kan snyde på skrift, for »hånd« og »mand« slutter ens på papiret og rimer alligevel ikke. Lad derfor øret bestemme, og sig altid billedernes navne højt først. En elev, der er ny i dansk, kan rime på vrøvleord længe før på rigtige."
+   },
+   "routine": "Kast en bold rundt i kredsen, og sig »hat«. Hver gang bolden lander, kommer et nyt rim: nat, fat, vat. Går det i stå, starter kasteren et nyt ord. Skriv et par af rækkerne på tavlen under hinanden, og sæt streg under det, der er fælles. Hvor meget skal være ens, før det rimer? Prøv med »bus« og »bil«. De begynder ens, og det er noget andet. Vaskeægte vrøvleord er tilladt i leg, men ikke på linjerne."
+  },
+  "1:rhyming#rimkaeder": {
+   "title": "Rimkæder",
+   "objective": "Eleven gør et lille vers færdigt med et ord, der både rimer og giver mening, og samler ord, der rimer, i kæder.",
+   "note": {
+    "mistake": "Verset bliver gættet ud fra billedet alene. Eleven skriver »kop«, hvor der skulle stå »krus«.",
+    "words": "»Læs begge linjer en gang til med dit ord i. Hvad siger øret, og hvad siger hovedet?«",
+    "watch": "Læs selv versene op for dem, der endnu bruger al kraft på at afkode. Det er rimet, der bliver øvet, og ikke læsningen af lange linjer. Ord i kassen må gerne blive til overs på flere af arkene. Sig det, før I går i gang, ellers leder nogen længe."
+   },
+   "routine": "Læs et vers højt, og bliv tavs lige før det sidste ord: »En frø faldt ned på en kantet sten, og nu har den ondt i det ene …« Klassen råber svaret. »Ben! Gren!« Begge dele rimer, men kun det ene kan gøre ondt. Lad tre bud konkurrere, og læs verset med dem alle. Så stiller fire elever sig op som kæde. Hver får et ord, og de andre skal finde den, der ikke hører til og må ud af kæden."
+  },
+  "1:rhyming#skriv-dine-egne-rimord": {
+   "title": "Skriv dine egne rimord",
+   "objective": "Eleven finder selv på ord, der rimer, og skriver dem, så de kan læses.",
+   "note": {
+    "mistake": "Der bliver rimet på lyden og stavet efter øret: »brun« og »tun« går fint, men til »hund« kommer der »mun«.",
+    "words": "Ros øret først: »Ja, det rimer.« Vis så halen på det trykte ord: »Se, hvad vores ord slutter med. Kan du bruge det?« Gem de sjoveste på en rimliste ved døren.",
+    "watch": "Hvem kan finde på, men ikke skrive? Lad dem sige rimet til dig, og skriv den første lyd selv."
+   },
+   "routine": "Byg en rimmaskine: et stort »-il« på tavlen og et bundt løse bogstavkort. Skub et kort hen foran, og læs, hvad maskinen siger. »Bil«, »mil«, »fil« … og »ril«. Om det er et rigtigt ord, dømmer klassen med tommelfingeren. Skift hale til »-is«. Når eleverne har prøvet maskinen, finder de selv på to rim til hvert billede og bytter ark med en makker, der læser dem op."
+  },
+  "1:syllables-split": {
+   "title": "Del ord i stavelser",
+   "objective": "Eleven hører, hvor mange stavelser et ord har, og skriver det med en lille streg mellem stavelserne.",
+   "note": {
+    "mistake": "Eleven klapper for hver lyd og får fire klap ud af »sofa«, som kun har to.",
+    "words": "»Sig det, som når du råber på nogen langt væk: so-faaa.«",
+    "watch": "Hvor stregen skal stå, kan man blive uenig om. Godtag en deling, hvis hvert stykke har en vokal og kan siges. Et langt ord med én stavelse, »strand« eller »hjelm«, er en god prøve på, om der bliver lyttet eller bare set på længden."
+   },
+   "routine": "Stil jer op i en lang kø, og gå gennem lokalet som en edderkop: et skridt for hver stavelse i »e-le-fant«. Hvem får flest skridt ud af sit fornavn? Hop kæmpeord til sidst, for eksempel »fød-sels-dags-ka-ge«. Sæt en hånd fladt under hagen, og tæl, hvor mange gange den går ned; det er hurtigere end at klappe, når der er støj. I Klap stavelserne på tavlen gætter klassen først antallet og ser så, hvor ordet bliver delt. Bagefter tegner man buer og skriver ord med streg imellem."
+  },
+  "1:syllable-vowel": {
+   "title": "Vokalen er konge i stavelsen",
+   "objective": "Eleven finder vokalen i hver stavelse og bruger den som støtte, når et længere ord skal læses.",
+   "note": {
+    "mistake": "Prikken havner på det første bogstav i buen, eller y, æ, ø og å bliver sprunget over, fordi eleven kun husker de vokaler, der er på et navneskilt.",
+    "words": "»Hvilket bogstav kan du synge på?« Har klassen lært remsen a, e, i, o, u, y, æ, ø, å, så lad den hænge fremme.",
+    "watch": "Et ord som »cykel« kan lyde, som om det sidste e er væk. Sig det langsomt og tydeligt én gang, så kongen kan høres. Alle ni vokaler er med på arkene, også dem, som klassen først arbejder med om nogle uger."
+   },
+   "routine": "Klip en krone af gult papir. Skriv »salami« på tavlen med store bogstaver, og lad seks elever stille sig på rad under. Kun tre af dem må få krone på. Hvem? Syng ordet med vokalerne alene: a-a-i. Gæt så, hvilket dyr du synger: i-a. En giraf! Regn så efter for »salami«: tre kroner, tre stavelser. Kan I finde en stavelse uden konge? Den, der finder én, skal have lov at bestemme, hvad I leger i frikvarteret."
+  },
+  "1:syllables-split#stavelsen-der-mangler": {
+   "title": "Stavelsen, der mangler",
+   "objective": "Eleven hører, hvilken stavelse der mangler i et ord, skriver den og sætter blandede stavelser i den rigtige rækkefølge.",
+   "note": {
+    "mistake": "Hele ordet bliver skrevet i den lille kasse. Eller der mangler et bogstav lige på samlingen, som når »bille« deles i »bi« og »le«.",
+    "words": "»Sig ordet, og hold hånden for det stykke, der allerede står.« Hvad er der så tilbage? »Skriv kun det.«",
+    "watch": "Blomsterne på det svære ark kender ikke alle. Sig navnene, og lad eleverne sige efter, før de går i gang."
+   },
+   "routine": "Du er en radio med dårlig forbindelse: »Goddag, her er to-…-ten!« Hvad faldt ud? Lad eleverne være radio for hinanden med ting, de kan se i lokalet. Skriv så »ro-si-ner-ne« på fire store stykker pap, giv dem til fire elever, og send dem ud på gulvet i forkert orden. Klassen læser det, der står, og dirigerer. Vrøvlet er halvdelen af fornøjelsen, så læs hver forkert udgave højt, før I retter den."
+  },
+  "1:phoneme-boxes": {
+   "title": "Lydstrimlen: hvor mange lyde har ordet?",
+   "objective": "Eleven deler et ord op i lyde, skriver en lyd i hver kasse og læser ord ved at trække lydene sammen.",
+   "note": {
+    "mistake": "Eleven fylder felterne op, fordi de er der, eller slår to konsonanter sammen til én lyd forrest i ordet.",
+    "words": "Vis tomheden som noget rigtigt: »Du blev færdig, før strimlen gjorde. Fint.« Mangler der noget midt i: »Sæt fingeren på første bønne, og sig det igen langsomt.«",
+    "watch": "Ikke alle bogstaver er gennemgået endnu, så en prik i kassen er nok, hvor eleven kan høre lyden, men ikke kender bogstavet. Tæller en elev altid én for lidt, så gå tilbage til ord med tre lyde. Sæt navn på billederne sammen, før I deler ud. Bønner og små dele skal samles op igen."
+   },
+   "routine": "Klip strimler med seks felter, og giv hver elev seks bønner. Du siger »slim«. En bønne op for hver lyd, uden ét ord. Løft strimlen, så alle kan se. Er der uenighed, siger I ordet sammen, mens du skubber bønnerne op for næsen af klassen i Lydbokse. Tag »is« og »ost« bagefter: Må der være tomme felter? Ja, det skal der næsten altid. Vend så arbejdet om, og læs den vej, bogstaverne står."
+  },
+  "1:rhyming#remser-og-smaa-digte": {
+   "title": "Remser og små digte",
+   "objective": "Eleven siger en remse sammen med andre, holder takten og finder de ord, der rimer.",
+   "note": {
+    "mistake": "Tempoet stiger, og til sidst er det kun de hurtigste, der er med.",
+    "words": "»Vi går i takt. Ingen må løbe fra remsen.« Er de første ord svære at huske, så nøjes med rimordene; dem kan alle råbe med på.",
+    "watch": "Bed en elev, der kan en remse fra et andet land eller en anden landsdel, om at lære klassen den, hvis lysten er der. Rimene kan høres, også når man ikke forstår ordene. Sig den rolige udgave igen, når klassen skal stille op i døren."
+   },
+   "routine": "Begynd uden forklaring: Sig remsen om bussen, der står på lærersiden, og lav en bevægelse til hver linje. Anden gang er alle med på bevægelserne, tredje gang også på ordene. Hvisk den så, råb den, sig den som en træt chauffør, og sig den helt tavs, så kun bevægelserne er tilbage. Hvordan kan man vide, hvor man er kommet til? Fordi takten går videre inde i kroppen. Lad til sidst halvdelen klappe, mens den anden halvdel taler."
+  },
+  "1:letter-sound-intro#k-og-d": {
+   "title": "K og D",
+   "objective": "Eleven hører k og d først i ord, skriver bogstaverne og læser ord, hvor de er med.",
+   "note": {
+    "mistake": "Ordet slutter på d, og eleven hører noget helt andet. Det er rigtigt hørt: I »mad« og »rød« lyder d blødt, og i »hund« slet ikke.",
+    "words": "»I dag leder vi kun efter d forrest. Der siger det altid d.« Om lille d: »Først rundt om maven, så op og ned ad stregen.«",
+    "watch": "Skriv ord op på en plakat, når nogen finder et d, der opfører sig mærkeligt. Den får I brug for efter vinterferien. Minibøgerne på trin 5 passer til denne uge og den næste."
+   },
+   "routine": "Et k bliver til bagest i munden, et d helt fremme bag tænderne. Gæt i spejlet, hvilken af dem du er ved at sige, når der ingen lyd kommer. Send klassen på lydjagt i skolens køkken eller i billedet af et: komfur, dejskål, kniv, dørslag. K har første dag og d den anden, med skrivning i luften, på ryggen og på linjer. På tredjedagen er det sætningerne, der tæller. Du skriver »Dina har en kat« på tavlen, og klassen bytter ét ord ud ad gangen, til der står noget helt andet."
+  },
+  "1:letter-sound-intro#g-og-p": {
+   "title": "G og P",
+   "objective": "Eleven hører g og p først i ord, skriver bogstaverne og hører forskel på p og b.",
+   "note": {
+    "mistake": "P svæver oven på linjen, og så ligner det et stort bogstav midt i ordet.",
+    "words": "Brug skrivehuset: »P har støvlerne nede i kælderen.« Til øret: »Puster det? Så er det p.«",
+    "watch": "Midt i ord og til sidst er g ofte tavst eller lyder som noget andet, som i »kage« og »tog«. Saml ikke på de ord nu. Peger en elev på et, så sig, at det er set rigtigt, og at I vender tilbage til det."
+   },
+   "routine": "Kan et bogstav puste et lys ud? Prøv med strimler af silkepapir i stedet for ild: »pære« får papiret til at hoppe, »bære« gør næsten ikke. Lad halvdelen af klassen sige ord med p eller b bag en bog, mens den anden halvdel kun kigger på papiret og siger, hvilken lyd det var. G hører til i halsen; sig »ga-ga-ga« som en baby. Efter to dage med ét bogstav hver er tredje dag til at læse og skrive, og så er de sidste streger på g og p, der går ned under linjen, også på plads."
+  },
+  "K:letter-identification": {
+   "title": "B, d og p: lette at forveksle",
+   "objective": "Eleven ser og hører forskel på b, d og p og har en måde at finde ud af, hvilket af dem der står.",
+   "note": {
+    "mistake": "Eleven ved godt, at der er noget med maven, men ikke hvilken side den vender til.",
+    "words": "»Lav dine hænder. Hvilken af dem ligner?« Skriver I: »B går ned ad stregen først. D begynder med maven.« Den forskel mærker hånden, selv når øjet er i tvivl.",
+    "watch": "At bytte om på b og d hører med til at lære at skrive og er ikke i sig selv et tegn på ordblindhed. Bliver det ved langt op i 2. klasse, og halter læsningen også, så tag det op med skolens læsevejleder."
+   },
+   "routine": "Klip et b ud af pap, og drej det i luften. Nu er det et d, nu et p! En stol er en stol, selv om den ligger på siden, men et bogstav er ikke. Lav huskehænder: Knyt begge hænder med tommelfingrene opad og knoerne mod hinanden. Venstre hånd bliver et b, højre et d. Gå på jagt i en gammel avis med to farver, og hør efter, mens en makker læser fundene op. En lærer, der tager fejl med vilje på tavlen, bliver altid rettet med stor glæde."
+  },
+  "1:letter-sound-intro#j-og-oe": {
+   "title": "J og Ø",
+   "objective": "Eleven siger lydene j og ø, skriver bogstaverne og hører forskel på ø og o.",
+   "note": {
+    "mistake": "Stregen gennem ø bliver glemt, og et stort træ, en »bøg«, bliver til en »bog«.",
+    "words": "»Læs det, du skrev. Vokser det i skoven, eller står det på hylden?« Lad eleven selv finde fejlen.",
+    "watch": "J har en krog under linjen og en prik over. Lyden ø findes ikke i alle sprog, så giv de elever, der er nye i dansk, ekstra tid ved spejlet. Trin 6 blandt minibøgerne har både j, ø, y og æ."
+   },
+   "routine": "Sig e, og hold tungen helt stille, mens du runder læberne. Ud kom der et ø! Den lille tryllekunst prøver alle i spejlet, og bagefter den anden vej. I dag lytter I efter j forrest: Leg »Ja, jo eller nej«, hvor man rejser sig, når ordet begynder med lyden j, og bliver siddende ellers. »Jamen«, »hjerte«, »gris«. Ved »hjerte« bliver der diskussion, og den er god, for h kan ikke høres. Skriv et bogstav om dagen, og saml dem på tredjedagen i små sætninger om en ø, som klassen tegner et kort over."
+  },
+  "1:letter-sound-intro#y-og-ae": {
+   "title": "Y og Æ",
+   "objective": "Eleven siger lydene y og æ, skriver bogstaverne og hører forskel på y og i og på æ og a.",
+   "note": {
+    "mistake": "E eller æ? »Hest« og »sæk« har samme lyd midt i. Eleven, der skriver »hæst«, har lyttet rigtigt.",
+    "words": "»Du har hørt det helt rigtigt. Dette ord bruger bare e til den lyd.« Og så skriver du det ved siden af.",
+    "watch": "Ret ikke hvert e og æ i elevernes egne tekster nu. Vælg ét ord, som klassen bruger tit, og hæng det op. I små bogstaver kan æ være svært at skrive: Lad eleven begynde med a og gå lige videre i e uden at løfte blyanten."
+   },
+   "routine": "Sig i, og sæt læberne, som om du skal fløjte. Så er det y. Skiftes til at være statue: Den ene former munden, den anden siger, hvilken vokal statuen er ved at sige. Et får på marken siger æ hele dagen, så lad flokken bræge, først glad og så gnavent. Skriv æ stort på tavlen i to farver, for det er et a og et e, der er gået sammen i én krop. Øv med blyant, et bogstav om dagen. Den tredje dag er der vokaljagt i skolegården med en liste, man selv har tegnet."
+  },
+  "1:tricky-words-said-was-of-could#de-hyppige-ord-de-den-her": {
+   "title": "De hyppige ord: de, den, her, hvad, hvor og siger",
+   "objective": "Eleven læser ordene de, den, her, hvad, hvor og siger med det samme og bruger spørgeordene i små spørgsmål.",
+   "note": {
+    "mistake": "Der bliver skrevet »vor« og »vad«, og »de« bliver læst, som det ser ud, og ikke som di.",
+    "words": "»Hv er spørgeordenes hat. Tag hatten på, før du skriver resten.« Om »siger«: »Hvilket bogstav sover her?«",
+    "watch": "Det er let at genkende seks ord på en liste og svært at finde dem i en bog. Bed hver elev om at finde to af dem i dagens minibog og pege. Du behøver ikke at rette »si'r« i talen; sådan siger alle."
+   },
+   "routine": "Gem en bamse, og sæt et kort med »Hvor?« på døren. Klassen må kun spørge med ord fra kortene: »Hvor er den?« »Er den her?« Du svarer med en talende pil. Bagefter ser I nærmere på »hvad« og »hvor«. Hvorfor står der h? Det siger ingenting, men alle spørgeordene har det, og derfor kender man dem på det. Skriv et spørgsmål på en seddel, giv den til en kammerat, og få svaret på skrift. »Siger« får sin egen runde: Læs en tegneserie højt med »Mis siger« foran hver taleboble."
+  },
+  "K:segment-phonemes#en-lyd-i-hver-rude": {
+   "title": "Én lyd i hver rude",
+   "objective": "Eleven siger et ord langsomt, hører hver lyd og skriver den i sin egen rude.",
+   "note": {
+    "mistake": "To lyde kommer i samme rude, især når ordet begynder med to konsonanter. Eller den brede rude får kun ét bogstav.",
+    "words": "Læs ruderne tilbage: »Peg, og sig, hvad du har skrevet. Hvor blev lyden væk?« Hjælp med antallet og aldrig med bogstavet: »Der er en rude mere, end du har brugt.«",
+    "watch": "Er første lyd hver gang rigtig og resten gæt, så vælg arket, hvor den første lyd står i forvejen. Kan eleven høre lydene, men ikke huske formen på bogstaverne, må alfabetlisten ligge på bordet."
+   },
+   "routine": "Mal seks store ruder på gangen med kridt. Én elev er et ord. Klassen siger »frost« langsomt, og eleven hopper en rude frem for hver lyd og bliver stående, når ordet er slut. Hvilket ord kan bringe jer længst? Så skriver I i ruderne. Der er en særlig: Den brede rude med en bue under er til to bogstaver, der er fælles om én lyd, som pp i »hoppe«. Vis den på tavlen, før nogen møder den alene. På den sidste dag laver hver elev en gåde: tomme ruder og en tegning, som en makker skal løse."
+  },
+  "1:word-families-syllable-reading": {
+   "title": "Lydrette ord: læs og skriv",
+   "objective": "Eleven læser korte, lydrette ord højt ét efter ét og skriver det ord, der passer til billedet.",
+   "note": {
+    "mistake": "Ordene bliver lært udenad som en remse. Så går det strygende, lige til du peger på et ord midt på tæppet.",
+    "words": "»Læs dem bagfra. Læs hver anden. Læs dem, jeg peger på.« Sidder et ord fast: »Hold den første lyd, og skub den over i den næste.«",
+    "watch": "Læg mærke til de elever, der lyder hvert ord igennem hver gang. De har brug for de samme få ord mange dage i træk, også i minibøgerne, og ikke for nye. En anden gruppe læser alt med det samme og kan gå videre til den svære side med tre rækker."
+   },
+   "routine": "Rul et tæppe ud, og læg tolv ordkort på det. Den, der går over tæppet, læser hvert ord, foden rammer, og må kun træde videre, når det er sagt. Gå først på tå, så med lange skridt. Næste dag gør klassen det samme med fingeren på det trykte læsetæppe: først i kor, så to og to, så alene for en kammerat. Hvor langt når man uden at stå stille? Skriv ikke tid på. Det er nok at mærke, at det går lettere anden gang."
+  },
+  "1:letter-sound-intro#c-q-w-x-og-z": {
+   "title": "C, Q, W, X og Z: de sjældne bogstaver",
+   "objective": "Eleven genkender og skriver c, q, w, x og z, siger bogstavernes navne og finder dem i navne og i ord, vi har lånt.",
+   "note": {
+    "mistake": "Eleven leder efter én fast lyd til c, men den skifter: s i »cirkel«, k i »computer«.",
+    "words": "»De her bogstaver kender vi på navnet. Lyden finder vi ud af for hvert ord.«",
+    "watch": "Har nogen et af bogstaverne i sit navn, er det en gave, og den elev må være ekspert. Navne på resten af klassens familier skal ingen spørges om. Ordene læser I i fællesskab; de er ikke tænkt som noget, man skal kunne lyde sig igennem."
+   },
+   "routine": "Læg fem tomme æsker frem. Ordene i dem skal klassen selv finde: på reklamer, på bøger i reolen, på elevernes mapper, i navnet på en pizza. Æsken med q bliver nok den letteste at bære! Hvorfor er der så få? Ordene er kommet hertil fra andre sprog, og de har taget bogstaverne med sig. Øv navnene som en rap: »se, ku, dobbelt-v, eks, zæt«. Skriv dem på linjer til sidst, z i tre streger uden at løfte blyanten."
+  },
+  "K:alphabet-order": {
+   "title": "Hvilket bogstav kommer før og efter?",
+   "objective": "Eleven siger alfabetet i rækkefølge og finder det bogstav, der mangler, ved at se på dem ved siden af.",
+   "note": {
+    "mistake": "For at finde det, der kommer før n, må eleven begynde forfra med a hver gang.",
+    "words": "»Tag et tilløb på tre bogstaver, ikke på hele alfabetet.« Æ, ø og å har deres egen plads: »De tre sidste er æ, ø og å, og de står altid i den orden.«",
+    "watch": "I sangen løber l, m, n og o let sammen til ét. Syng det stykke langsomt, og peg. Et alfabet, der ligger på bordet, er ikke snyd, og på biblioteket bruger de voksne det også."
+   },
+   "routine": "Del bogstavkort ud, ét til hver, og resten til dig selv. Uden at tale stiller klassen sig i alfabetisk orden ned ad gangen. Syng sangen, mens I går rækken igennem, og ret til. Hvem har naboer? Du siger: »Jeg står lige efter k.« Hvem er jeg? Bagefter vender tre af dem ryggen til, og de andre finder ud af, hvem der mangler. Brug alfabetet til noget med det samme: Stil klassens bøger på plads efter det første bogstav i titlen."
+  },
+  "1:book-talk": {
+   "title": "Bogsnak: før, under og efter læsningen",
+   "objective": "Eleven gætter på en bogs handling ud fra forsiden, undrer sig undervejs og siger bagefter, om det gik som ventet.",
+   "note": {
+    "mistake": "Gættet skal helst være rigtigt, synes mange, og så ændrer de det bagefter; lad derfor tegningen fra før læsningen blive liggende.",
+    "words": "»Hvad på billedet fik dig til at tro det?« Er svaret »ikke noget«, så peg et sted på billedet: »Hvad med det her?«",
+    "watch": "Stop ikke for tit. To pauser er nok i en billedbog; ellers mister klassen historien. Sæt en flersproget elev tæt på billederne, og tag tre af bogens svære ord på forhånd med en ting eller en tegning."
+   },
+   "routine": "Pak en ny billedbog ind i avispapir, og klip et hul, så kun et hjørne af forsiden kan ses. Klip det større, når der er kommet tre gæt. Alle gæt bliver skrevet op uden kommentar. Læs så, og stop to steder: ét, hvor noget er ved at ske, og ét, hvor nogen har ondt i maven af spænding. Her tegner alle deres »jeg undrer mig« i ruden. Når bogen er lukket, går I tilbage til listen og sætter en lille bog ved de gæt, der passede. De forkerte gæt var ikke spildt, for det var dem, der fik jer til at lytte."
+  },
+  "1:characters-setting-events": {
+   "title": "Personerne i historien",
+   "objective": "Eleven siger, hvem der er med i en historie, hvad de gør, og hvordan de er.",
+   "note": {
+    "mistake": "Spørger du, hvordan en person er, får du at vide, hvordan den ser ud. »Brun« og »stor« er rigtigt, men det fortæller ikke, om den er en god ven.",
+    "words": "»Hvad gjorde den, og hvad siger det om den?« Ordene forpustet, kræsen og genert viser I med ansigtet, før de bliver brugt.",
+    "watch": "Bed om at få vist stedet i historien, når to er uenige. Du læser alt højt i denne lektion; det er lytning og ikke læsning, der bliver øvet. Næste gang I læser en bog, kan I lave de samme tre figurer til den."
+   },
+   "routine": "Læs historien om den tunge sæk to gange fra lærersiden. Anden gang får tre elever hver sin rolle og viser med kroppen, hvad der sker, mens du læser. Resten er instruktører: »Bjørnen er genert, så den skal kigge ned.« Hæng derefter tre tomme figurer på tavlen, og fyld dem med ord for, hvordan de er. Hvert ord skal have et bevis fra historien. En kræsen person siger noget om mad, der viser det."
+  },
+  "1:story-sequencing": {
+   "title": "Lyt, og fortæl igen",
+   "objective": "Eleven lytter til et eventyr, lægger billederne i rækkefølge og fortæller det igen med egne ord.",
+   "note": {
+    "mistake": "Genfortællingen bliver til »og så … og så … og så« uden begyndelse. Andre springer lige til det sjoveste sted.",
+    "words": "Giv tre pinde at gå på: »Til at begynde med …«, »Midt i det hele …« og »Det endte med …«.",
+    "watch": "Lyt efter, om grunden er med: Hvorfor slog bølgerne, da konen ville bestemme over solen? Fortæller en elev bedre på sit andet sprog, så lad det ske til en, der forstår det, og få et par sætninger på dansk bagefter. Det er eventyret, der skal hænge sammen, og ikke hvert ord."
+   },
+   "routine": "Fortæl »Konen i muddergrøften« med lyset dæmpet, og lad klassen være havet, der bruser lidt vildere, hver gang konen ønsker sig mere. Det er lærersidens korte udgave, og den tager fem minutter. Bagefter stiller fem elever sig op som eventyrets fem billeder i en frossen stilling, og de andre rykker rundt på dem, til rækken passer. På Historiesnoren kan I gøre det samme med en ny historie. Til sidst går eleverne sammen to og to og fortæller hinanden hele eventyret med arkets tegninger som huskeseddel."
+  },
+  "1:borrow-a-library-book": {
+   "title": "Jeg låner en bog på biblioteket",
+   "objective": "Eleven vælger en bog, låner den, passer på den og ved, hvornår den skal afleveres.",
+   "note": {
+    "mistake": "Bogen bliver valgt efter tykkelsen, for den skal se ud, som om man kan læse meget.",
+    "words": "»Læs lidt af den for mig. Har du lyst til at læse videre?« Mangler en bog: »Hvem kan jeg spørge, og hvad skal jeg sige, jeg leder efter?«",
+    "watch": "Det koster ikke noget at låne, hverken her eller på folkebiblioteket, og det må gerne siges højt. Bliver en bog væk, så tag det med de voksne derhjemme og aldrig foran klassen."
+   },
+   "routine": "Aftal en tid med skolebiblioteket, PLC. Send klassen rundt på jagt i små hold: Find en bog om et dyr, en, der er tyndere end en finger, og en, hvis forfatter har samme første bogstav som dig. Så viser bibliotekaren, hvordan man låner. For at vælge læser man én side: Er der fem ord eller flere, man ikke kan klare, er den til højtlæsning. Tilbage i klassen får hver bog en seddel med datoen, den skal afleveres, og en fast plads i en kasse ved døren."
+  },
+  "1:show-a-story-your-way": {
+   "title": "Vis bogen: tegn, leg, syng eller byg",
+   "objective": "Eleven vælger et sted i en historie og viser det, så andre kan genkende det.",
+   "note": {
+    "mistake": "Holdet vil vise hele historien på én gang, og så kan ingen se, hvad der sker. Eller to tager styringen, og den tredje bliver til et træ.",
+    "words": "»Vælg det øjeblik, hvor man holder vejret.«",
+    "watch": "Tid til at rydde op hører med; sæt fem minutter af."
+   },
+   "routine": "Tag en historie, alle kan, for eksempel »Den kæmpestore roe«. Spil selv ét øjeblik uden ord: Du hiver, glider og sætter dig på halen. Hvor i historien var det? Vis så de fem veje: tegne, spille teater, synge, bygge, danse. Hold på tre vælger et sted og en måde, laver en plan og øver i ti minutter. Når holdene viser det, gætter resten først stedet og siger derefter, hvad der hjalp dem. Klodser, en pose stof og to gryder er nok rekvisitter til hele klassen."
+  },
+  "1:my-reading-story": {
+   "title": "Min læsehistorie: billedbog, lydbog og film",
+   "objective": "Eleven fortæller om historier, den har mødt i bøger, lydbøger, tegneserier og film, og siger, hvad den bedst kan lide.",
+   "note": {
+    "mistake": "Kun bøger tæller, tror nogle, og siger, at de ikke kender nogen historier.",
+    "words": "»Fortæl om en, du kan huske. Hvor så eller hørte du den?« Husk også dem, der bliver fortalt: »En historie, nogen har sagt til dig, er lige så meget en historie.«",
+    "watch": "Ikke alle har haft bøger omkring sig, da de var små. Ruden med »da jeg var lille« kan derfor lige så godt handle om en sang, et tv-program eller vuggestuen. Skal ruderne deles med klassen, vælger eleven selv, hvad der skal vises. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Byg fire hjørner: en billedbog, en højttaler, et tegneserieblad og en tegnet filmskærm. Spil et minut af en lydbog, og læg mærke til, hvad ørerne laver, når øjnene har fri. Eleverne går hen, hvor de helst vil møde en ny historie, og finder ud af, hvorfor de andre i hjørnet valgte det samme. Tæl op, og lav et søjlediagram af stole eller bøger. I kan godt være uenige om, hvor det er bedst at være, men alle fire er rigtige måder at møde en historie på."
+  },
+  "1:connections-and-comments": {
+   "title": "Det minder mig om noget, jeg har oplevet",
+   "objective": "Eleven finder et sted i en historie, der ligner noget, den selv har oplevet, og fortæller, hvad der er ens.",
+   "note": {
+    "mistake": "Et enkelt ord sætter gang i en helt anden fortælling: Der var en støvle i historien, og nu handler det om ridning.",
+    "words": "»Hvor i historien kom du til at tænke på det?« Mangler sætningen, så begynd den: »Det minder mig om dengang, jeg …«",
+    "watch": "Det må være en lille ting fra i går i skolegården, og eleven må også finde på en for en person i en bog. Ingen skal vise sin tegning frem. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Læs »Vandpytten« fra lærersiden. Fortæl så selv en lille ting, historien fik dig til at tænke på, helst noget pinligt og ufarligt, for eksempel dengang du gik til møde i to forskellige sko. Hold en tråd garn mellem to elever, der står for »historien« og »mig«, og sæt en klemme på for hver ting, der er ens: våd, sur, griner. Falder der ingen klemme på plads, handlede minden måske om noget andet. Alle får to minutters stilhed til at finde deres egen, før de tegner og hvisker den til en makker."
+  },
+  "1:add-change-take-away-a-sound": {
+   "title": "Skift én lyd: sol, sal og sæl",
+   "objective": "Eleven skifter, tilføjer eller fjerner én lyd i et ord og læser og skriver det nye ord.",
+   "note": {
+    "mistake": "Hele ordet bliver skiftet ud, fordi eleven tænker på, hvad det betyder, og ikke på, hvordan det lyder.",
+    "words": "»Hvilken lyd skal væk? Peg på den. Sæt den nye ind, og læs fra begyndelsen.«",
+    "watch": "Bogstaver, der kan flyttes med fingrene, gør dette meget lettere end papir. Er det midten af ordet, der driller, så hold første og sidste kort fast med hver sin hånd, og lad eleven skifte det i midten."
+   },
+   "routine": "Læg »mur« med store bogstavkort på gulvet. En elev må flytte ét kort og kun ét: »tur«. Den næste laver »tør«, og så er I i gang. Hvor lang kan kæden blive, før den knækker? Gem en lyd bag ryggen den anden dag: Skriv »smule«, dæk s til, og læs igen. Eleverne bygger kæder med bogstavkort på bordet og skriver hvert led ned. Til sidst læser naboen kæden højt fra enden til begyndelsen."
+  },
+  "1:blends-start": {
+   "title": "To konsonanter først: sko, bro og flag",
+   "objective": "Eleven hører begge konsonanter, når et ord begynder med to, og læser og skriver ordet.",
+   "note": {
+    "mistake": "Den ene af de to forsvinder: »plaster« bliver til »paster« eller »laster«. Nogle sætter en vokal ind og skriver »pelaster«.",
+    "words": "Lad eleven sige det i slowmotion: »Hvad laver munden først? Og lige bagefter?«",
+    "watch": "Forrest i ord lyder p, t og k blødere, når der står s foran. Skriver en elev »sgov«, har eleven lyttet rigtigt; vis, at sk, sp og st altid skrives sådan. Tag minibøgerne på trin 7 frem nu."
+   },
+   "routine": "To elever er s og n. De siger hver sin lyd fra hver sin ende af lokalet og går mod hinanden, mens de bliver ved. Når de mødes, står der en tredje med »-ak« på maven: snak! Prøv med f og l, k og r. Snak, fløj, krans: Læg en hånd på bordet for første lyd og den anden hånd oveni for den næste, så begge kan mærkes. Bagefter skriver klassen ordene med en rude til hver lyd. Slut med en leg, hvor du siger »kat«, og de skal lave det om til noget, der begynder med to."
+  },
+  "1:word-families-syllable-reading#laesetaeppet-konsonanter-der-hoerer-sammen": {
+   "title": "Læsetæppet: konsonanter, der hører sammen",
+   "objective": "Eleven læser korte ord med to konsonanter ved siden af hinanden uden at skille dem ad.",
+   "note": {
+    "mistake": "Der bliver sat en vokal ind mellem de to: »se-lange«. Det sker især, når eleven er vant til et sprog, hvor man ikke har to konsonanter i træk.",
+    "words": "»Læs de to første, som var de limet sammen.« Sig derefter hele ordet i ét stræk.",
+    "watch": "Slutningen er lige så svær som begyndelsen; hør efter i ord som »hest« og »kalk«, om den sidste lyd også er med. Tæppet må gerne gå med hjem i lektiemappen, hvis klassen har sådan en. En elev, som læser det hele uden at tøve, skal i stedet læse i en bog."
+   },
+   "routine": "Lav en elevator af papir: Et ord kommer frem i vinduet, lyd for lyd, fra venstre. »s … sp … spi … spil.« Klassen læser med, hver gang der kommer et bogstav til. Derefter får alle læsetæppet foran sig. Læs det til en tromme, række for række, og læs det så to og to, hvor den ene peger, og den anden læser. Pegeren må også hoppe. Næste dag er det kun de ord, der drillede i går."
+  },
+  "1:word-families-syllable-reading#laes-ord-i-bidder": {
+   "title": "Læs ord i bidder",
+   "objective": "Eleven deler et længere ord i bidder, læser dem hver for sig og sætter ordet sammen igen.",
+   "note": {
+    "mistake": "Begyndelsen bliver læst, og resten bliver et gæt: »som…merferie«.",
+    "words": "»Dæk slutningen med fingeren. Læs det, du kan se. Flyt fingeren.« Når ordet er samlet: »Kender du det? Passer det med resten?«",
+    "watch": "Find første bid ved at lede efter den første vokal og tage et bogstav eller to mere med. Hvor delingen ligger, er ligegyldigt, så længe ordet bliver læst rigtigt."
+   },
+   "routine": "Klip et ord ud af pap, så langt som en arm: »sommerfugl«. Klassen gisper. Klip det så i tre med en saks: som-mer-fugl. Nu er det bare tre små. Læs bidderne, skub dem sammen, og læs det hele. Gør det samme med »regnjakke« og »pandekage«. Eleverne får blyant og tegner selv små buer under ordene i en bog, de er ved at læse, på en kopi. Klap stavelserne på tavlen viser andre ord, delt i to eller tre, som klassen kan læse sammen."
+  },
+  "K:sight-words-reading": {
+   "title": "De hyppige ord i sætninger",
+   "objective": "Eleven læser ordene vi, du, kan og skal i sætninger og skriver dem på deres plads.",
+   "note": {
+    "mistake": "Ordet sidder, når det står alene, men i en sætning bliver det læst langsomt lyd for lyd igen.",
+    "words": "»Læs hele sætningen i ét pust, og lad det lille ord glide med.« Står det først: »Hvordan ser det ud, når det begynder en sætning?«",
+    "watch": "»Kan« og »skal« er næsten lydrette, »du« og »vi« helt. Regn dem med blandt de ord, eleven allerede kan, og lad sejren mærkes. Det er på tide at tælle kortene i konvolutten igen og smide dem ud, der ikke længere er brug for."
+   },
+   "routine": "Hvert bord får sit eget ord for dagen: vi, du eller kan. Kortet står midt på bordet. Du fortæller en historie om en klasse, der skal på tur, og hver gang et bord hører sit ord, rejser de sig. Fortæl gradvist hurtigere. Så skifter kortene bord. Efter tre runder skriver I en fælles sætning på tavlen med alle tre: »Kan du se, hvad vi ser?« Læs den, visk et ord ud, og læs den igen. Eleverne arbejder videre med deres bords ord, og den næste dag med naboens."
+  },
+  "1:spell-picture-words": {
+   "title": "Skriv ordet med ordbank og bogstavfelter",
+   "objective": "Eleven finder det ord i en ordbank, der passer til billedet, og skriver det med ét bogstav i hvert felt.",
+   "note": {
+    "mistake": "Der bliver kun kigget på det første bogstav, og så skrives »bus« ved billedet af en båd. Felterne passer endda.",
+    "words": "»Første lyd stemmer. Tjek den sidste også.«",
+    "watch": "At skrive af er også et arbejde: Se et stykke, gem det i hovedet, skriv det. Kopierer eleven bogstav for bogstav med blikket i banken hver gang, så dæk ordet, og bed om to bogstaver ad gangen."
+   },
+   "routine": "Tegn seks felter på tavlen, og skriv fire ord ved siden af: »kompas«, »tærte«, »paraply«, »bi«. Hvilke kan slet ikke passe? Først tæller man, så læser man. Klassen er detektiver, og hvert spor skal siges højt: Ordet har seks felter, og det begynder med k. På egen hånd arbejder eleverne først med hele ordbanken og den anden dag på siden, hvor kun første bogstav er givet. Et ord, der er brugt, får en lille streg i banken."
+  },
+  "1:spell-picture-words#skriv-ordet-til-billedet": {
+   "title": "Skriv ordet til billedet",
+   "objective": "Eleven siger, hvad billedet viser, og skriver ordet selv, først med og så uden ordbank.",
+   "note": {
+    "mistake": "Eleven skriver kun den første og den sidste lyd, eller går i stå, fordi ordet skal være rigtigt fra begyndelsen.",
+    "words": "»Skriv det, du kan høre. Vi kigger på resten sammen.« Bagefter: »Hvor mange bogstaver var rigtige? Så er det kun ét, du skal lære.«",
+    "watch": "Sæt navn på billederne først, så ingen skal gætte, om det er en løve eller en leopard. Lad elevens egen udgave stå, og skriv den rigtige nedenunder; så kan I begge se fremgangen."
+   },
+   "routine": "Saml ting fra lokalet på et bord: saks, lim, bog, kridt. Læg blanke sedler ved siden af. Alle går forbi og skriver en seddel til en ting, uden at nogen siger, hvordan det staves. Læs sedlerne op. »Saks« er måske skrevet »sags«, og det kan man sagtens læse! Vis derefter, hvordan ordet ser ud i en bog. I dag må man skrive efter lyden først og rette bagefter. Diktatbordet kan give et par ord mere til dem, der er færdige."
+  },
+  "1:spell-picture-words#se-daek-til-skriv-og-tjek": {
+   "title": "Se, dæk til, skriv, og tjek",
+   "objective": "Eleven lærer et ord udenad ved at se på det, dække det til, skrive det og tjekke bogstav for bogstav.",
+   "note": {
+    "mistake": "Der bliver set og skrevet samtidig, så ordet aldrig når ind i hovedet. Eller tjekket er et hurtigt blik og »ja, det er rigtigt«.",
+    "words": "»Læg blyanten, mens du ser.« »Dæk til.« »Skriv.« »Sæt en prik under hvert bogstav, der passer.«",
+    "watch": "Fem ord er nok på en dag. Lange ord som navnet på en eksotisk frugt behøver ingen kunne udenad; tag det let med dem, og gem kræfterne til ord, klassen bruger. Skriv samme ord igen to dage senere, ellers er de væk."
+   },
+   "routine": "Skriv navnene på arkets frugter på tavlen, og hæng et lagen hen over. Løft lagenet for ét ord ad gangen. Alle ser på det, siger det, lukker øjnene og ser det for sig. Lagen ned! Nu skriver de. Lagen op, og så tjekker hver elev sit eget med en grøn farve. Vælg i anden runde et ord som »chokolade«, hvor lyden snyder, og tal om, hvad der skal gemmes. Resten af timen går det på skift i par med små sedler, der vendes om."
+  },
+  "K:letter-formation": {
+   "title": "Bogstaver, der driller hånden: store og små",
+   "objective": "Eleven skriver de bogstaver, som endnu driller, med rigtig startprik, retning og størrelse.",
+   "note": {
+    "mistake": "Det store og det lille bliver lige høje, især ved k. Ved r går buen helt ned, så det ligner et n.",
+    "words": "»Hvilken af dine synes du selv er bedst? Sæt en prik ved den. Lav to mere, der ligner.«",
+    "watch": "Ti gode er bedre end fyrre hurtige. Stop, mens det går godt, og tag resten i morgen. Elever, der skriver alle bogstaver rigtigt, kan skrive en hilsen til en anden klasse i stedet."
+   },
+   "routine": "Tag et opslag fra elevernes egne hæfter med ned ad gangen i hovedet, og find de tre bogstaver, som flest skriver bagvendt eller for stort. Tit er det k, g og r. I Bogstavværkstedet ser I, hvor hvert af dem bor i huset. Skriv dem kæmpestort på tavlen med vand og pensel, og se, om du når at gøre det efter, før det tørrer. Så arbejder hver elev med sit eget bogstav og ikke alle med det samme. Halvvejs rejser I jer, ryster hænderne og prøver bogstavet med lukkede øjne."
+  },
+  "K:word-sentence-tracing#tegn-efter-og-skriv-ordet": {
+   "title": "Tegn efter, og skriv ordet",
+   "objective": "Eleven følger en stiplet linje roligt med blyanten og skriver ordet, så bogstaverne står på linjen.",
+   "note": {
+    "mistake": "Tegningen får al opmærksomheden, og ordet bliver klaret på fem sekunder.",
+    "words": "»Læg farverne væk, til ordet er skrevet.« Når linjen ryster: »Kør langsommere i svinget.«",
+    "watch": "Slapper eleven af i skulderen, og kan den føre blyanten uden at løfte den hele tiden? Så er hånden klar til at skrive mere. Bliver den hurtigt træt, er et kort stykke hver dag bedre end en hel side."
+   },
+   "routine": "Tænd en lommelygte, og lad lyspletten køre langsomt rundt på væggen. Alle følger den med en finger i luften uden at tabe den. Sådan skal blyanten også køre: øjet lidt foran, hånden efter. Prøv på arket, og farv først bagefter. Ordet under tegningen siger man højt, mens man skriver det, ét bogstav for hver lyd, hvor det kan lade sig gøre. De færdige sider kan klippes ud og blive til et billedlotteri i klassen."
+  },
+  "K:word-sentence-tracing": {
+   "title": "Dagens ord: læs, og skriv",
+   "objective": "Eleven læser et hyppigt ord, skriver det flere gange i rigtig størrelse og bruger det i en sætning.",
+   "note": {
+    "mistake": "Ordet er pænt i første omgang og bliver skævere for hver gang, for blikket er på det, man selv lige har skrevet, og ikke på forbilledet.",
+    "words": "»Kig helt tilbage til det første ord, hver gang du begynder forfra.« Om »var«: »Hører du r? Nej, men hånden skal huske det.«",
+    "watch": "To gode linjer om dagen er nok. Bliver hånden træt eller grebet stramt, så stop ved den linje, der lykkedes bedst."
+   },
+   "routine": "Når klassen kommer ind, ligger dagens ord på hver stol: han, hun eller var. Find de andre, der har det samme, uden at sige noget. Hvert hold laver ordet med kroppen på gulvet, og resten læser det. Skriv det så på arket, først oven på det grå og siden alene. Sætningen til sidst må gerne være fjollet. »Hun spiste sin sko« er god skrivetræning. Saml tre af dem, og læs dem op som dagens nyheder."
+  },
+  "K:word-sentence-tracing#skriv-ord-af": {
+   "title": "Skriv ord af",
+   "objective": "Eleven skriver ord af uden stiplede bogstaver og holder størrelse og mellemrum mellem bogstaverne.",
+   "note": {
+    "mistake": "Bogstaverne bliver klemt sammen mod slutningen, fordi der er brugt for meget plads i begyndelsen.",
+    "words": "»Tæl bogstaverne, og sæt en lille prik, hvor ordet skal slutte.«",
+    "watch": "Mangler der et bogstav, så bed eleven læse sit eget ord højt frem for at pege på fejlen. Ordet for et dyr eller en ting er sjældent det svære; det er længden. Har eleven det svært, tager I det halve i dag. Mange med dansk som andetsprog får nye ord foræret her, så vis tingen, og sig navnet."
+   },
+   "routine": "Leg telefonmand: Et ord hænger ude på gangen. Man går ud, læser det, går tilbage uden at tale og skriver det ned. Går man ud igen efter resten? Selvfølgelig, så tit man vil. Hvem kan nøjes med to ture? På den måde lærer hovedet at bære et stykke af ordet ad gangen. På arket er det samme øvelse, blot i mindre målestok, og man kan dele ordet, hvor det giver mening: flager-mus, vaske-bjørn."
+  },
+  "K:word-sentence-tracing#lange-ord-og-hele-saetninger": {
+   "title": "Lange ord og hele sætninger",
+   "objective": "Eleven skriver lange ord og en hel sætning med mellemrum mellem ordene og bogstaver, der står på linjen.",
+   "note": {
+    "mistake": "Mellemrummet havner midt i et langt ord, mens to korte ord vokser sammen.",
+    "words": "»Læs det, og klap i hænderne for hvert ord. Er der et hul for hvert klap?«",
+    "watch": "Se på siddestillingen igen nu, hvor der bliver skrevet mere. Papiret ligger skråt, og den anden hånd holder. Får en elev ondt eller knuger om blyanten, selv om I har øvet det siden august, så spørg ergoterapeuten, hvis skolen har en, om et greb eller en skråplade."
+   },
+   "routine": "Byg først sætningen: Fire elever holder hvert sit ord, »Jeg«, »vil«, »have«, »is«, og stiller sig så tæt, at ingen kan læse det. Hvad mangler der? En femte går ind som mellemrum med strakte arme. Sådan skriver I også: en lillefinger mellem to ord. De lange ord tager I en anden dag med strækøvelser, for hånden skal have en pause midt i. Vælg den bedste linje på bordet, og fortæl ejeren hvorfor."
+  },
+  "K:vowels-consonants": {
+   "title": "Vokaler og konsonanter",
+   "objective": "Eleven kender de ni vokaler på dansk og kan sige om et bogstav, om det er en vokal eller en konsonant.",
+   "note": {
+    "mistake": "Y og w driller: Det ene er en vokal på dansk, det andet er ikke. Elever, som kender engelsk, tæller måske kun fem vokaler.",
+    "words": "»Kan man synge på det, uden at munden lukker?« Er svaret ja: »Så hører det til i koret.«",
+    "watch": "Konsonanternes navne har også en vokal i sig, for man siger »ef« og »ha«. Bed derfor om lyden og ikke om navnet, når der sorteres. Remsen skal kunne siges i søvne, før I går videre, for resten af forløbet hviler på den."
+   },
+   "routine": "Halvdelen af klassen er et kor, den anden halvdel er et værksted. Når du holder et vokalkort op, synger koret lyden; er det en konsonant, hamrer, hvæser eller nynner værkstedet. Byt roller. Lær så remsen a, e, i, o, u, y, æ, ø, å på en melodi, I kender i forvejen, og slå på en triangel for hver. Fordel til sidst alle 29 bogstavkort i to hulahopringe på gulvet, og lad de tvivlsomme ligge i midten, til koret har prøvet dem."
+  },
+  "1:two-syllable-words-soft-e": {
+   "title": "Ord på to stavelser: kane, næse og pose",
+   "objective": "Eleven klapper og læser ord på to stavelser, der ender på et svagt e, og samler to stavelser til et ord.",
+   "note": {
+    "mistake": "Det svage e bliver glemt til sidst, og »kile« bliver til »kil«. Andre læser det for tydeligt, så ordet lyder som en robot.",
+    "words": "»Der er to klap, så der skal være to vokaler. Tæl dem.« Når ordet er læst: »Sig det, som du siger det til daglig.«",
+    "watch": "I ord på -re smelter de to sidste lyde sammen, så man næsten kun hører én. Det er svært, og fejl her er ikke sjusk. Læg ordene side om side, klap, og lad øjnene gøre resten. Minibøgerne på trin 8 har mange af de ord."
+   },
+   "routine": "Hver elev får en halv kartoffel, et halvt hjerte eller et halvt hus af karton med en stavelse på: »ki«, »le«, »mi«, »ne«. Find din anden halvdel, og læs ordet for klassen. Bland, og prøv igen. Lyt derefter til det sidste e. Det er så svagt, at det næsten er et suk, men det skal med på papiret. Lad klassen sige »kile« tre gange: råbt, almindeligt og hvisket. Nu skriver I ordene, stavelse for stavelse."
+  },
+  "1:long-or-short-vowel": {
+   "title": "Lang eller kort vokal?",
+   "objective": "Eleven hører, om vokalen i et ord er lang eller kort, og viser det med en streg eller en prik.",
+   "note": {
+    "mistake": "Et langt ord bliver til en lang vokal i elevens hoved. Længden af ordet og længden af lyden er to forskellige ting.",
+    "words": "»Kan du holde på den uden at lave ordet om? Så er den lang.«",
+    "watch": "Mange sprog bruger ikke forskellen til noget, så den skal læres som noget nyt af nogle elever. Giv dem par, hvor man kan se begge ting. På dansk kan stødet gøre det sværere at høre; vælg derfor arkets ord og ikke dine egne på stående fod. En usikker måned eller to er helt almindeligt."
+   },
+   "routine": "Find to elastikker frem, en tyk og en til at trække i. Sig »hæle«, og træk den lange ud, så længe lyden varer. Sig »hælde«, og giv et kort svirp. Klassen gør det samme med hænderne: ud til siden eller et klap. Læg så to par på gulvet og en streg af tape imellem. Eleverne springer til den ene side for lang og den anden for kort, mens du siger ordene uden at se på nogen. Bagefter sætter de streg og prik på papiret."
+  },
+  "1:vowel-letter-two-sounds": {
+   "title": "Is og fisk: ét bogstav, to lyde",
+   "objective": "Eleven hører, at en vokal kan lyde på to måder, og prøver den anden lyd, når et ord ikke giver mening.",
+   "note": {
+    "mistake": "Eleven bruger altid bogstavets navn og læser »fisk« med langt i. Når det ikke ligner noget, den kender, læser den bare videre.",
+    "words": "»Giver det mening? Nej? Så prøv vokalens anden lyd.«",
+    "watch": "Sætningen om at prøve den anden lyd er det vigtigste, klassen lærer denne måned. Brug den, hver gang der bliver læst højt, også i andre fag. Minibøgerne på trin 9 og 11 har ord af netop den slags. Læs en af dem i makkerpar i denne uge."
+   },
+   "routine": "Bogstavet i har to frakker, og den ene er lånt af e. Hæng et i på en knage, og sig »fine«: Det har sin egen frakke på. Sig »finde«: Nu har det taget den lånte. Klæd også o og e ud: »skole« og »skotte«, »mel« og »melde«. Hver elev får en overraskelsespose med fem ord, tager ét op, prøver begge lyde højt og siger, hvilken der bliver til et rigtigt ord. Læg ordene i to huse. Et ord, som begge lyde passer til, er et fund og bliver hængt op."
+  },
+  "1:first-double-consonants": {
+   "title": "Hoppe, sokker og kasse: to ens bogstaver",
+   "objective": "Eleven ser to ens konsonanter i et ord, læser vokalen foran kort og skriver begge bogstaver.",
+   "note": {
+    "mistake": "Kun det ene bogstav bliver skrevet, fordi man kun hører én lyd. Lidt senere vender det: Så får alle ord to.",
+    "words": "»Er vokalen kort? Og kommer der en vokal bagefter? Så mangler der måske en tvilling.«",
+    "watch": "I »hop« og »kat« står der kun ét, selv om vokalen er kort, for der kommer ikke flere vokaler. Forklar det kun, hvis nogen spørger. Reglen hører til i de næste klasser; i 1. klasse er det nok at se tvillingerne og læse dem rigtigt. »Hvor er Ella?« er en minibog om dem, trin 10."
+   },
+   "routine": "Skriv »læse« og »læsse« på tavlen, og læs dem. Hvad gør det ekstra s? Det skubber til vokalen, så den bliver kort. To elever i samme trøje er nu tvillinger, og hver gang de stiller sig ind i et ord på gulvet, må klassen læse det igen med kort vokal. Leg videre med »hyle« og »hylde«: Der er ingen tvillinger, og alligevel er lyden kort, så tvillinger er ikke det eneste, der virker. Skriv nogle af ordene, og farv tvillingerne ens. Gå på jagt i en bog i fem minutter, og skriv de tre bedste op."
+  },
+  "1:soft-d": {
+   "title": "Mad, rød og gade: det bløde d",
+   "objective": "Eleven hører forskel på hårdt og blødt d og husker at skrive d, hvor lyden er blød.",
+   "note": {
+    "mistake": "Der bliver skrevet »mal« eller »maj« for »mad«, for det bløde d ligner både l og j i øret. Det gælder især elever, hvis familie taler et sprog uden den lyd.",
+    "words": "»Tungen ned bag tænderne, og lad den ligge.« Når eleven staver: »Det lyder som l, men rører tungespidsen ganen? Hvis ikke, er det d.«",
+    "watch": "Ret aldrig udtalen foran klassen; vis den, og gå videre. I »hund«, »kold« og »bord« siger d slet ingenting, og det er en tredje slags. Læg de ord i deres egen bunke uden at gøre et stort nummer af dem. På det svære ark er lyden skrevet med t, som i »huset«. Trin 12 er lavet til ugen her."
+   },
+   "routine": "Sig »dag«, og mærk tungen slå mod ganen. Sig så »bide« langsomt. Tungespidsen bliver liggende bag de nederste tænder, og lyden løber ud over den. Prøv i spejlet to og to, hvor den ene siger ordet uden stemme, og den anden siger »hårdt« eller »blødt«. Fyld to dåser på tavlen: en med sten og en med vat. Hent plakaten fra i efteråret frem, hvor I samlede d'er, der opførte sig mærkeligt. Nu ved klassen, hvad de hedder. Skriv ordene på linjer, og sig dem, mens blyanten går."
+  },
+  "1:letter-sound-intro#ng-og-nk-seng-ring-og": {
+   "title": "Ng og nk: seng, ring og bænk",
+   "objective": "Eleven hører forskel på ng og nk, læser ordene og skriver begge bogstaver.",
+   "note": {
+    "mistake": "Eleven skriver »stag« for »stang« eller sætter et k på, hvor der ikke skal være et.",
+    "words": "»Slutter det med et klik? Så er det nk.« Læs højt sammen: »n og g holder i hånd og siger én lyd.«",
+    "watch": "Man kan ikke sige lyden alene uden at øve sig, og nogle siger »en-gø«. Sig hele ordet, og hold på slutningen. Minibogen »Onkels kuffert« på trin 13 giver øret mange chancer. For de hurtige er der en udfordring i lange ord som »ringeklokke« og »slangekrøller«."
+   },
+   "routine": "Hold jer for næsen, og sig »stang«. Lyden går i stå! Den bor i næsen, og der er kun én lyd, selv om der står to bogstaver. »Stank« har den også, men slutter med et lille klik. Klassen er et klokkespil: Halvdelen siger »ding, ding« og svinger, den anden halvdel siger »plink« og stopper med et ryk. Skift, når du løfter hånden. Så er det tid til at skrive. Den brede rude på arket er til begge bogstaver på én gang."
+  },
+  "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig": {
+   "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+   "objective": "Eleven læser og skriver ordene også, mig, dig, sig, hvem, af og at og ved, hvilken del der skal huskes.",
+   "note": {
+    "mistake": "»Maj«, »daj« og »osse« er skrevet efter øret. »At« og »og« bliver byttet om, også af voksne, for begge kan lyde som å.",
+    "words": "»Ig bliver til aj i de her tre. Kan du ét af dem, kan du dem alle.«",
+    "watch": "Syv ord er mange på en gang. Tag familien den første dag og resten den næste."
+   },
+   "routine": "Tre ord ligner hinanden så meget, at de næsten er en familie: mig, dig, sig. Skriv dem under hinanden. Hvad er ens, og hvordan lyder den del? »Aj«! Find på en sætning, hvor alle tre er med, og læs den som et trylleord. Slå også op i Hjerteord. Leg hemmeligt ord bagefter: En elev former et af ordene med fingrene på bordet uden for synet af de andre og giver tre spor, for eksempel antal bogstaver. Slut med at skrive en besked til en i klassen, hvor mindst to af ordene bliver brugt."
+  },
+  "1:flash-words": {
+   "title": "Blinkord: læs hurtigt, og find igen",
+   "objective": "Eleven læser almindelige småord ved første blik og finder dem igen i sætninger.",
+   "note": {
+    "mistake": "»Som« og »om«, »var« og »har« bliver blandet sammen i farten. Så er tempoet for højt.",
+    "words": "»Læs det uden at sige lydene først. Går det ikke, så kig en gang til.«",
+    "watch": "Stil ikke eleverne op mod hinanden eller mod uret; hver enkelt slår kun sit eget resultat fra sidst. Dem, der stadig må lyde sig igennem de korteste ord nu i foråret, skal have en aftale med læsevejlederen og ti ekstra minutter om dagen, ikke flere kort."
+   },
+   "routine": "Klip et kighul i et stykke pap, og lad et ord glide forbi, så det kun ses et øjeblik. Hvem så det? Gør det to gange til, lidt langsommere, så alle får det med. Hver elev får et kort med otte småord og en makker, der blinker med øjnene: Når makkeren blinker, skal det næste ord være sagt. Der bliver altid grinet, og det er meningen. Efter fem minutter leder I efter de samme ord i en rigtig tekst og tæller, hvor mange der er på én side."
+  },
+  "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer": {
+   "title": "Diktat: skriv de ord, du hører",
+   "objective": "Eleven deler et ord i lyde, skriver det og læser sit eget ord igen for at finde fejl.",
+   "note": {
+    "mistake": "Eleven venter på, at du siger ordet igen, og mister det imens. Eller der bliver ikke læst igennem, for »jeg er jo færdig«.",
+    "words": "»Gem ordet i munden, til hånden har skrevet det.« »Læs det, du skrev, ikke det, du mente.«",
+    "watch": "Alle ord i listen er lydrette, så det er lydene, du ser på. Læg arket til side med dato på, og tag det frem igen i juni. Der er ingen karakterer og ingen offentlig optælling. En elev, som går i stå ved det tredje ord, skriver de første to og er færdig."
+   },
+   "routine": "Kald det en ordmodtagelse. Du er radioen, og alle har en blyant bag øret. Sig ordet, vent, sig det i en sætning, og sig det en gang til. Eleverne siger det selv lavt, tæller lydene på fingrene og skriver. Ordlisten står på lærersiden, og på Diktatbordet kan I tage et par prøveord først. Når det sidste ord er skrevet, bliver radioen slukket, og nu læser hver elev sine egne ord højt for sig selv med en finger på hvert bogstav. Til sidst viser du ordene ét for ét, og fejl bliver rettet, ikke talt."
+  },
+  "K:read-decodable-text": {
+   "title": "Læs en lille tekst med flyd",
+   "objective": "Eleven læser den samme korte tekst tre gange og holder pause ved punktum.",
+   "note": {
+    "mistake": "Der bliver ikke trukket vejret, og to sætninger bliver til én. Så ved man heller ikke, hvad man har læst.",
+    "words": "»Punktum er et stopskilt. Fod på bremsen, træk vejret, kør.«",
+    "watch": "Notér to ting: hvor mange ord eleven måtte have hjælp til, og om eleven kunne fortælle dig, hvad der skete. Får en elev hjælp til mere end hvert tiende ord, er teksten for svær; giv en minibog i stedet, også to trin tilbage."
+   },
+   "routine": "Læs først en sætning selv som en, der er ved at falde i søvn, så som en, der løber efter bussen, og spørg, hvilken der var værd at høre på. Skriv de ord, der skal læses i fællesskab, på tavlen. Så er teksten elevernes. Første gang peger de, anden gang læser de linje for linje, tredje gang for en makker, der kun skal gøre én ting: løfte en finger, hver gang der er et punktum. Mellem gangene rejser alle sig og læser en linje gående. Snak om hullet i vejen, og hvad man gør med våde bøger."
+  },
+  "K:capital-letter": {
+   "title": "Sætninger med stort bogstav og punktum",
+   "objective": "Eleven begynder en sætning med stort bogstav og slutter den med punktum.",
+   "note": {
+    "mistake": "Der kommer et punktum efter hver linje, om sætningen er slut eller ej. Andre sætter stort bogstav ved hvert ord, de synes er vigtigt.",
+    "words": "»Læs den højt. Hvor stopper stemmen?«",
+    "watch": "Navne har også stort bogstav, uanset hvor de står, og det må gerne nævnes, når det dukker op. Lad det være ved det. To hele sætninger, eleven selv har fundet på, siger mere end ti, der er skrevet af."
+   },
+   "routine": "Læs tre sætninger op uden at trække vejret, til du er rød i hovedet. Klassen må redde dig: Hvor skulle der have været et punktum? Skriv sætningerne i én lang pølse på tavlen, og lad en elev gå på jagt med en rund magnet. Efter hver magnet vokser det næste bogstav. Så stiller klassen sig op som en levende sætning, hvor den første står på tæer, og den sidste sætter sig ned på hug som en lille prik. Læs, hvad I er blevet til, og skriv den af."
+  },
+  "1:read-and-follow": {
+   "title": "Læs og farvelæg",
+   "objective": "Eleven læser en kort besked på egen hånd og gør præcis det, der står.",
+   "note": {
+    "mistake": "Alt i ruden bliver farvet, fordi der kun er læst det sidste ord: farven.",
+    "words": "»Hvor mange? Hvad? Hvilken farve?« Tre fingre op, og én ned for hver, der er fundet.",
+    "watch": "Farvernes navne står med en lille plet ved siden af, så den hjælp må alle bruge. En elev, der ikke kan skelne rød og grøn, skriver begyndelsesbogstavet på blyanterne. Dyrenavne som surikat er sværere end resten: Sæt navn på billederne i fællesskab først."
+   },
+   "routine": "Alle er tavse. Du siger heller ikke noget, men holder skilte op: »Rejs jer.« »Rør ved væggen.« »Hop tre gange.« De, der læser, gør det, og de andre når at se det og læse med. Giv skiltene videre til tre elever. På arkene er beskeden den samme slags, blot med billeder: Læs, tæl, og find farven i rækken øverst. Der er flere billeder i ruden, end der skal bruges. Lad to elever med samme ark sammenligne, når de er færdige, og læse beskeden igen, hvis de har gjort forskelligt."
+  },
+  "1:read-and-follow#laes-og-goer-to-ting": {
+   "title": "Læs og gør: to ting",
+   "objective": "Eleven læser en sætning med to beskeder til ende og udfører begge dele i den rigtige rækkefølge.",
+   "note": {
+    "mistake": "Anden halvdel af sætningen bliver glemt. »Højre for« bliver til venstre, eller der bliver talt fra den forkerte ende.",
+    "words": "»Læs helt til punktum, før du tager blyanten.« »Hvor er flaget? Der begynder vi.«",
+    "watch": "At strege noget ud, sætte ring, streg og kryds er fire forskellige ting. Vis dem på tavlen, og lad dem blive stående."
+   },
+   "routine": "Gem en skat i klassen, og skriv vejen på fire sedler med to ting på hver: »Kig under stolen, og gå hen til døren.« Hold følger sedlerne, og den, der læser, må ikke selv gå. Tal bagefter om, hvor det gik galt. Ofte læste man det første og løb! Brug derefter en række ting på gulvet med et flag i den ene ende, for sætningerne taler også om det første, det tredje og det sidste. Læg en ring af garn eller et kryds af pinde ved den rigtige. Så er arket kendt stof."
+  },
+  "1:read-and-follow#passer-det-laes-og-svar": {
+   "title": "Passer det? Læs og svar",
+   "objective": "Eleven læser en sætning, sammenligner den med et billede og afgør, om den er rigtig eller forkert.",
+   "note": {
+    "mistake": "Eleven svarer på, hvad der plejer at være rigtigt, og ikke på, hvad der er på billedet. Ordene »færre end« og »præcis« bliver sprunget over.",
+    "words": "»Vis mig det på billedet.« Om de svære små ord: »Færre end tre. Hvor mange kan det så være?«",
+    "watch": "Er der flere fejl i træk, så hør eleven læse sætningen højt. Tit er det ikke forståelsen, men et enkelt ord, det kniber med. Nogle bliver usikre, når noget er forkert med vilje. Fortæl, at det er sætningen, der tager fejl, og ikke dem."
+   },
+   "routine": "Stil fem ting på række på et bord, og læg et klæde over. Skriv en påstand på tavlen: »Der er to bolde.« Alle stemmer med fødderne til hver sin væg. Klædet af! Byt om på tingene, og lad eleverne skrive de næste påstande, også nogle, der er løgn. Vis, hvordan man lægger en finger på sætningen og en på billedet på samme tid. På den måde bliver det ikke et gæt, men et bevis, og det er beviset, du spørger efter."
+  },
+  "1:cloze": {
+   "title": "Hvilket ord mangler?",
+   "objective": "Eleven læser en sætning med et hul og vælger det ord, der giver mening.",
+   "note": {
+    "mistake": "Læsningen stopper ved hullet. Så kommer det vigtigste af sætningen aldrig med, for det står tit bagefter.",
+    "words": "»Sig hmm ved hullet, og læs videre til punktum.«",
+    "watch": "To ord i kassen kan begynde ens. Lad eleven læse sit svar højt i sætningen som sidste skridt hver gang. På det svære ark er der flere ord, end der er huller, og det skal siges på forhånd."
+   },
+   "routine": "Sæt en klat ler på et ord i en sætning på tavlen: »Min bror cykler på sin grønne …« Hvad kan der stå under leret? Saml fire bud, og læs sætningen med dem alle. Fjern så leret. Dernæst laver hver elev et hul i en sætning fra en bog med en lille gul lap og giver den til sidemanden. Hvad hjælper mest, det foran hullet eller det bagved? På arket hjælper billedet også, og et ord, man har brugt, får en streg i kassen."
+  },
+  "1:unscramble-sentence": {
+   "title": "Sæt ordene i rækkefølge",
+   "objective": "Eleven lægger blandede ord, så de bliver til en sætning, og skriver den med stort bogstav og tegn til sidst.",
+   "note": {
+    "mistake": "Ordene bliver skrevet af i den rækkefølge, de står. Eller sætningen er rigtig for elevens andet sprog, hvor ordene står anderledes.",
+    "words": "»Find det med stort. Find det med prik.« Når der er ét til overs: »Hvor vil det gerne ind?«",
+    "watch": "Kan ordene blive til to rigtige sætninger, er begge rigtige. Læs dem op, og hør forskellen. På ark uden stort bogstav må eleven selv finde begyndelsen; giv det først, når sedlerne på bordet er lette."
+   },
+   "routine": "Klip en linje fra klassens yndlingssang i ord, og del dem ud. Seks elever stiller sig op i forkert rækkefølge og læser ét ord hver. Resten flytter rundt på dem, til man kan synge den. Tag så en ny: »Kan du se månen?« Den kan også blive til »Du kan se månen«. Hvad afgør det? Tegnet til sidst. Med ord på løse sedler øver eleverne sig på bordet, og først når det lyder rigtigt, skriver de."
+  },
+  "1:question-words": {
+   "title": "Hvem, hvad og hvor?",
+   "objective": "Eleven ved, at hvem spørger til en person, hvad til en ting og hvor til et sted, og finder svaret, der passer.",
+   "note": {
+    "mistake": "»Hvem« og »hvad« ligner hinanden på papir og bliver byttet om. Nogle læser kun hv- og gætter resten.",
+    "words": "»Er svaret en person, en ting eller et sted?« Lad eleven svare på det, før den ser på ordene.",
+    "watch": "I sætninger om dyr kan man komme i tvivl: Spørger man »hvem« eller »hvad« om en kanin? Sig, at I her bruger hvem om mennesker, så er der ro om det. Hør efter, om eleven også selv spørger med ordene i løbet af dagen."
+   },
+   "routine": "Hæng tre skilte op: et ansigt, en kasse og et kort. Læs en sætning som »Viggo spiser suppe i køkkenet«, og kast en ærtepose til en elev, der går hen til det skilt, du spørger om. »Hvor?« Køkkenet. »Hvem?« Viggo. Lav så klassens avis med tre linjer om noget, der skete i frikvarteret, og tjek, om alle tre spørgsmål bliver besvaret. Mangler der ét, er journalisten ikke færdig. »Hvornår« og »hvor mange« får hver sit skilt en anden dag."
+  },
+  "K:place-words": {
+   "title": "På, under, ved siden af: læs og tegn",
+   "objective": "Eleven læser, hvor noget er, og tegner det på det rigtige sted.",
+   "note": {
+    "mistake": "»Over« og »oven på« bliver brugt i flæng, og tingen svæver, hvor den skulle røre.",
+    "words": "»Rører de ved hinanden? Så er det oven på.«",
+    "watch": "De små ord er tit de sidste, man lærer på et nyt sprog, og de kan være delt anderledes op end på dansk. Giv bevægelsen med hver gang. Tegningen må være så enkel, det skal være; det er stedet, der tæller."
+   },
+   "routine": "Alle har et viskelæder og en kop eller et penalhus. Vis kort uden at sige noget: »under«, »bag«, »oven på«, »mellem«. Eleverne læser og lægger viskelæderet. Så tegner klassen et monsterværelse på tavlen efter skriftlige ordrer fra dig: en lampe over sengen, en sok under tæppet, noget grønt mellem to puder. Prøv til sidst med en makker, der skriver ordren og ikke må pege. Først da tager I arket, hvor formen er tegnet, og tingen mangler."
+  },
+  "1:read-picture-instructions": {
+   "title": "Læs en opskrift med billeder",
+   "objective": "Eleven læser en kort opskrift med billeder og gør trinene i den rækkefølge, de står.",
+   "note": {
+    "mistake": "Holdet begynder at klippe, før nogen har læst. Eller trin tre bliver lavet før trin to, og frøene drysser ud på gulvet.",
+    "words": "»Hvad står der, at vi skal nu? Peg på billedet og på ordene.«",
+    "watch": "Karton er sejt: Prik selv hul først, og lad eleverne klippe videre derfra. Vælg fuglefrø uden nødder, når nogen i klassen har allergi, og vask hænder bagefter. Skyl kartonen aftenen før. Er det blevet varmt, så gem opskriften, og hæng maden op til november."
+   },
+   "routine": "Lad klassen være kok for dig: De siger, hvordan man smører en rundtenom, og du gør nøjagtig, hvad de siger. »Kom smør på.« Så lægger du hele pakken på brødet. Nu ved alle, hvorfor en opskrift skal være præcis og stå i orden. Læs så opskriften på mad til fuglene, find tingene frem, og lav den i hold: en læser, en klipper, en holder. Tjek hvert trin, før I går til det næste. Hæng den, så den kan ses fra vinduet, og hold øje med, hvem der kommer på besøg."
+  },
+  "1:story-sequencing#hvad-sker-der-bagefter": {
+   "title": "Hvad sker der bagefter?",
+   "objective": "Eleven ser på en billedserie eller læser korte sætninger, finder rækkefølgen og siger, hvad der må komme bagefter.",
+   "note": {
+    "mistake": "Det billede, der ser sjovest ud, bliver valgt, også når det hører til en anden historie.",
+    "words": "»Hvad er anderledes fra det første til det andet billede? Hvad er det næste, der kan ske med den ting?«",
+    "watch": "Bed eleven om at begrunde, for der ligger tit en god tanke bag et skævt svar. Er sætningerne for lange, læser du dem, og eleven finder rækkefølgen. Historiesnoren kan bruges, hvis nogen har brug for at flytte billederne med hænderne en gang mere."
+   },
+   "routine": "Puds næse i slowmotion, og frys midt i det hele. Hvad kommer nu? Lad eleverne lave deres egne frosne øjeblikke: en, der er ved at tabe et glas, en, der er ved at sætte sig. Tegn derefter fire billeder af, hvordan man planter et frø, og hæng dem forkert op på en snor. To elever flytter rundt, og klassen siger »så«, hver gang der kommer et nyt. Den anden dag læser I sætninger til og sætter dem ved det rigtige billede."
+  },
+  "1:story-sequencing#begyndelse-midte-og-slutning": {
+   "title": "Begyndelse, midte og slutning",
+   "objective": "Eleven finder ud af, hvad der må være sket mellem begyndelsen og slutningen, og tegner det.",
+   "note": {
+    "mistake": "Midten bliver en gentagelse af begyndelsen, eller også er den så vild, at slutningen ikke kan passe.",
+    "words": "»Hvordan kom vi hertil?« Eller peg på de to billeder: »Hvad er der sket imellem dem?«",
+    "watch": "Kig ikke efter flotte tegninger. En pil og en tændstikmand er fint, når eleven kan forklare den."
+   },
+   "routine": "Fortæl historien om dig selv og en is i to dele: »Jeg købte en is med tre kugler. Nu har jeg en tom vaffel og en glad hund.« Resten er klassens! Saml fem forskellige midter, og vælg den sjoveste, den kedeligste og den mest sandsynlige. Alle kan være rigtige, bare de passer i begge ender. Hold på tre spiller så en historie, hvor de to viser begyndelsen og slutningen, og den tredje springer ind og viser midten. Tegn til sidst, og fortæl den til en, der ikke har set tegningen."
+  },
+  "1:story-key-details": {
+   "title": "Læs en kort historie, og find svaret",
+   "objective": "Eleven læser en kort historie selv og finder svaret på hvem, hvad og hvor i teksten.",
+   "note": {
+    "mistake": "Svaret bliver hentet fra hovedet i stedet for fra teksten, eller eleven tager det første ord, den genkender.",
+    "words": "»Hvor står det?« Når fingeren er på plads: »Læs den sætning for mig.«",
+    "watch": "Læser en elev langsomt, men svarer rigtigt, så er det en læser på vej, som har brug for tid. Læser eleven hurtigt og kan ikke svare, så læs sammen, og stop efter hver sætning. Brug samme lille historie igen to dage efter; det er da, stemmen kommer på."
+   },
+   "routine": "Din nøgle er væk. Led efter den foran klassen, mærk i lommen, kig i skoen, og sig højt, hvad du tænker. Nu er historien om Ali halvt fortalt. Læs de tre ord øverst sammen, og lad så eleverne læse selv. Inden der bliver svaret på noget, lærer du dem fingertricket: Læs spørgsmålet, gå tilbage til teksten, og sæt fingeren på det sted, hvor det står. Først når fingeren har fundet svaret, må munden sige det."
+  },
+  "1:repeated-reading": {
+   "title": "Læs tre gange: med flyd og indlevelse",
+   "objective": "Eleven læser en tekst flere gange og bruger stemmen, så man kan høre, hvem der taler, og hvordan de har det.",
+   "note": {
+    "mistake": "Eleven læser også »siger mor« med mors stemme, eller læser alting ens for ikke at lave fejl.",
+    "words": "»Læs det, som hun ville sige det.« Bagefter: »Hvad gjorde du med stemmen, så jeg kunne høre det?«",
+    "watch": "Det er tredje læsning, der tæller. Hør en elev på hvert bord den gang, og sig, hvad der er blevet bedre siden første."
+   },
+   "routine": "Skriv »Nej« på tavlen. Sig det som en, der er sur, en, der bliver kildet, og en, der ikke tror sine egne ører. Hvor mange nej kan klassen finde? Læs så historien om den forsvundne kage højt, én gang, med hele kroppen. Herefter er det elevernes tur i grupper på fire: en fortæller, mor, Adam og far. De læser tre gange og bytter roller for hver gang. Udråbstegn og spørgsmålstegn er som noder: De fortæller stemmen, hvor den skal hen."
+  },
+  "1:retell-and-lesson": {
+   "title": "En fabel: hvad lærer vi af den?",
+   "objective": "Eleven genfortæller en kort fabel i rækkefølge og siger, hvad man kan lære af den.",
+   "note": {
+    "mistake": "Beskeden bliver til et referat: »Musen bed i nettet.« Eller den bliver meget stor: »Man skal altid være god.«",
+    "words": "»Hvad ved løven til sidst, som den ikke vidste i begyndelsen?«",
+    "watch": "Vis, at en fabel er fundet på for at lære os noget, og at dyrene derfor taler. Brug den igen, næste gang en lille hjælper en stor i klassen."
+   },
+   "routine": "Læg en elefant og en myre af karton på bordet: Hvem af dem kan hjælpe hvem? Saml bud. Læs så fablen om løven og musen højt fra arket, mens klassen lytter uden papir. Spil den i en rundkreds, hvor et tørklæde er nettet, og alle skiftes til at være den lille. Fablen har en besked gemt til sidst. Hold skriver den med deres egne ord på en strimmel, og strimlerne bliver lagt i en hat. Er der to, der ligner hinanden? Dem hænger I op ved siden af hinanden."
+  },
+  "1:feeling-and-sense-words": {
+   "title": "Ord for følelser i historien",
+   "objective": "Eleven finder ud fra det, en person gør og siger, hvordan personen har det, og bruger flere ord end glad og ked af det.",
+   "note": {
+    "mistake": "Alt bliver til »glad« eller »sur«. Det er ikke forkert, men det er ikke nok.",
+    "words": "»Hvad gjorde hun, som fik dig til at tænke det?« Bed derefter om ét ord mere.",
+    "watch": "Når ordene skal bruges til en tegning, må den handle om en person i en bog. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Læs historien om Freja og klatrevæggen højt. Klassen gør som hende: ryster i benene, tager fat, råber fra toppen. Stop tre steder, og lad to elever foreslå hver sit ord. Er hun bange eller spændt? Måske begge dele. Stil så ordene op på en trappe fra lidt til meget. Hver elev trækker et kort med et ord og viser det uden stemme, og resten gætter ud fra skuldre, hænder og ansigt. Historiens personer er dem, I taler om; ingen skal fortælle om sig selv."
+  },
+  "1:characters-and-setting-in-a-play": {
+   "title": "Vi læser et lille skuespil",
+   "objective": "Eleven læser sin egen rolle, venter på sin tur og fortæller, hvem der er med, og hvor det foregår.",
+   "note": {
+    "mistake": "Eleven læser navnet med: »Bjørn, mm, hvad er det«. Eller eleven er så optaget af at lytte, at den næste replik bliver glemt.",
+    "words": "»Hvem siger noget lige før dig? Når det er sagt, er det dig.« Sæt en farve ved elevens egne linjer.",
+    "watch": "Fordel rollerne efter, hvor meget der skal læses. Musen har færrest replikker, men den sidste er lang; Bjørns er de korteste. En, der ikke vil spille, kan være den, der rører i gryden og siger »Plop!«. Kan holdet sige, hvor de er, uden at det står på en kulisse?"
+   },
+   "routine": "Fold fire bordkort med navne: Ræv, Hare, Bjørn, Mus. Vis, at navnet foran kolon er en besked til den, der læser, og ikke noget, man siger højt. Læs skuespillet om suppen som kor først, hvor halve klassen er to af dyrene. Derefter går I i firemandshold. En gryde, en træske og en gulerod er nok til at vide, hvem der er i gang. Lad hvert hold øve på gangen eller i et hjørne og spille det for ét andet hold. En hel klasse som publikum kan vente til sommer."
+  },
+  "K:read-picture-book": {
+   "title": "Læs en lille bog, og tal om den",
+   "objective": "Eleven folder og læser en lille bog selv og taler om det, der sker i den.",
+   "note": {
+    "mistake": "Eleven kigger på billedet og siger noget, der ligner, men ikke det, der står.",
+    "words": "»Det passer til billedet. Passer det også til det her ord?«",
+    "watch": "Sæt navn på bogen, og lad den komme med hjem. Skriv til hjemmet, at eleven læser op, og at de voksne lytter uden at rette alt. De, der allerede læser romaner, læser for en, der er på vej, eller laver talebobler til bogen. Når der er læst fem små bøger, bliver de til en stak med elastik om."
+   },
+   "routine": "Fold bogen sammen med klassen, en ny fold, hver gang du nikker. Se på forsiden: Hvem kender lyden, når det ringer? Sæt navn på billederne, og læs de nye ord på tavlen. Læs så to og to, hver sin side, og byt. Næste time kommer arket med spørgsmål frem, og makkerne svarer på dem uden at kigge og bagefter med bogen i hånden. Bogen »I frikvarteret« er på niveau C. Læg også minibøger frem fra trin 9 til 15 og fra niveau A, B og D, så hver elev får en, den kan læse næsten uden hjælp."
+  },
+  "K:spaces-between-words": {
+   "title": "Mellemrum mellem ordene",
+   "objective": "Eleven skriver en sætning med mellemrum mellem ordene og ved, at nogle lange ord er ét ord.",
+   "note": {
+    "mistake": "Mellemrummet kommer efter hvert ord undtagen de helt små: »Jeger i skole«.",
+    "words": "»Læg ispinden der, hvor du begynder på et nyt ord.« Om de sammensatte: »Er det en ting eller to? Én ting, ét ord.« Og til sidst: »Læs det for en, der ikke har set det før.«",
+    "watch": "»En rød bil« er tre ord, og »en brandbil« er to. Den forskel er god at have på plads tidligt, for den driller langt op i skolen."
+   },
+   "routine": "Send en hemmelig besked rundt: »duskalkiggeunderdinstol«. Når koden er knækket, ligger der en lille seddel under hver stol med et enkelt ord på. Alle finder sammen i sætninger, og ispinde bliver til mellemrum. Så går I i detaljen med sammensatte ord: En elev er »hånd«, en anden er »klæde«, og de må tage hinanden i hånden, for nu er de blevet til én ting. Prøv også »regn« og »frakke«. Skriv derefter to sætninger, hvor en finger holder pladsen."
+  },
+  "1:write-a-sentence": {
+   "title": "Skriv en sætning til billedet",
+   "objective": "Eleven siger, hvem der er på billedet, og hvad der sker, og skriver det som en hel sætning.",
+   "note": {
+    "mistake": "Der kommer en liste over det, man kan se: »hund, bold, træ«. Andre glemmer slutningen af sætningen undervejs. Nogle skriver den samme begyndelse hver eneste gang.",
+    "words": "»Sig den. Sig den igen med fingrene. Skriv den nu.«",
+    "watch": "Børnestavning er fin her; ret kun, hvis eleven selv spørger, eller hvis ordet hænger på væggen. To elever kan skrive hver sin sætning til samme billede og begge have ret. Er ordkassen brugt op, må eleven finde på flere. Læs sætningerne højt til sidst, og lad klassen pege på billedet."
+   },
+   "routine": "Vis et billede fra en billedbog, og skriv kun »pige« under det. Klassen protesterer: Hvad laver hun? Skriv det til, ét ord ad gangen, mens de dikterer. Alle vælger nu en genstand i lokalet, der kunne være med i et billede, og siger en sætning om den til to forskellige, før de rører en blyant. Den mundtlige sætning er næsten hele arbejdet; resten er at huske den længe nok. Tæl ordene på fingrene, og skriv én finger ad gangen. Tre spørgsmål bliver hængende på tavlen: hvem, hvad gør, hvor."
+  },
+  "1:write-about-myself": {
+   "title": "Skriv om dig selv",
+   "objective": "Eleven skriver nogle sætninger om, hvad den kan lide, og hvad den er god til, og bestemmer selv, hvem der må læse dem.",
+   "note": {
+    "mistake": "»Jeg er ikke god til noget«, siger en, og en anden skriver det samme som naboen.",
+    "words": "»Hvad gør du, når ingen har bestemt det?« Eller fortæl, hvad du har set: »Jeg har set dig hjælpe med at binde snørebånd. Kan du skrive det?«",
+    "watch": "Familie, bopæl og ferier er ikke emnet, medmindre eleven selv vælger det. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Tre påstande om dig, og den ene er løgn: »Jeg kan ride. Jeg elsker lakrids. Jeg har sunget på et tag.« Klassen gætter. Eleverne laver to om sig selv til en makker, men begge skal være sande og må gerne være små. Skriv begyndelser op, som man kan gribe: »Jeg kan lide at …«, »Jeg er god til at …«, »Jeg vil gerne lære at …«. Så er der ro i tyve minutter. Bagefter folder alle arket, og den, der vil, lægger det i kassen til oplæsning."
+  },
+  "1:list-and-note": {
+   "title": "Skriv en liste og en seddel",
+   "objective": "Eleven skriver en liste med én ting på hver linje og en seddel med hilsen, besked og navn.",
+   "note": {
+    "mistake": "Sedlen fortæller alt undtagen det vigtige, og modtageren må spørge alligevel.",
+    "words": "»Hvem skal læse den? Hvad skal personen vide eller gøre?« Til listen: »Ét ord er nok. Ny linje til næste ting.«",
+    "watch": "Sørg for, at alle får en seddel; læs dem igennem, før de bliver delt ud. Den, der ikke kan stave et ord, må tegne det på listen."
+   },
+   "routine": "Hæng en seddel på døren, før klassen kommer: »Hej 1. klasse! Jeg er i skolegården. Tag en jakke på. Hilsen« … og så mangler navnet. Hvem har skrevet den? Tal ude i solen om, hvad der skal med på en seddel. Inde igen pakker I en rygsæk til en tur med klassen, men kun det, der står på listen, må komme i. Skriv den hurtigt og uden sætninger. Næste dag er postdag: Alle skriver en seddel til en i klassen, trukket ved lodtrækning, og lægger den på stolen."
+  },
+  "1:story-writing": {
+   "title": "Min historie i tre billeder",
+   "objective": "Eleven skriver en lille historie til tre billeder med en begyndelse, en midte og en slutning.",
+   "note": {
+    "mistake": "Hvert billede får sin egen lille verden: »En pige. Vand. Støvler.« Der mangler en, der går igennem dem alle sammen. Læs den op, så hører eleven det ofte selv.",
+    "words": "»Hvad vil personen gerne, og hvad går galt?«",
+    "watch": "Tre sætninger er en historie. Skriver en elev kun ét ord til hvert billede, så skriv sætningen sammen, og lad eleven stå for hvert andet ord. Har nogen brug for at fortælle den på et andet sprog først, så er det en god genvej. Gem den i elevens mappe med dato på."
+   },
+   "routine": "Tag tre billeder med skolens tablet af en bamse, der får problemer: på vej op ad en reol, hængende i et øre, i armene på en kollega. Vis dem på tavlen, og fortæl historien i kor med »først«, »så« og »til sidst«. Hver gang nogen siger »pludselig«, dunker I i bordet. Se nu på arkets billeder to og to, og fortæl dem for hinanden to gange, før der bliver skrevet. Den, der bliver tidligt færdig, giver sin historie en titel. Dagen efter læser I dem op i en halvcirkel med læselampe og stole til publikum."
+  },
+  "1:revise-and-edit-checklist": {
+   "title": "Læs højt, og skriv mere",
+   "objective": "Eleven læser sin tekst højt, finder ud af, hvad der mangler, og skriver mindst én sætning mere.",
+   "note": {
+    "mistake": "Eleven tror, at rettelser betyder, at det var dårligt, og visker det hele ud.",
+    "words": "»Det her vil jeg gerne høre mere om.« »Hvor vil du sætte det ind?« »Læs den igen med det nye i.«",
+    "watch": "Viskelæderet kan blive i penalhuset; en streg over ordet viser, at der er blevet tænkt. Vælg én ting at rette pr. tekst til de elever, hvor der er mange fejl. Skriv aldrig selv i elevens tekst uden at spørge. Nu kan I tage fat på en dagbog eller klassens egen bog, hvis lysten er der. Fortæller et barn om vold eller andre overgreb, så lyt roligt, spørg ikke ud, og lov ikke at holde det hemmeligt. Skriv barnets egne ord ned, og underret straks kommunen. Pligten er din egen, også når du har talt med din leder. Peger mistanken på en forælder, er det kommunen, der taler med hjemmet, ikke dig. Er barnet i fare nu, så ring 112."
+   },
+   "routine": "Læs en meget kort tekst om en kage: »Jeg bagte en kage. Den var god.« Sæt dig ned. Har nogen spørgsmål? De har de sikkert! Skriv to af dem op, og svar ved at skrive videre midt i teksten med en pil. Så er det elevernes tur med en tekst fra i sidste uge. Makkeren lytter og må kun stille ét spørgsmål, som begynder med »Hvordan« eller »Hvorfor«. Først når der er kommet en sætning til, går jagten ind på store bogstaver, mellemrum og punktum, én slags ad gangen med hver sin farve."
+  },
+  "1:keyboard-writing": {
+   "title": "Skriv på tastatur",
+   "objective": "Eleven finder bogstaverne på et tastatur, også æ, ø og å, og skriver en sætning med stort bogstav og mellemrum.",
+   "note": {
+    "mistake": "Fingeren bliver hængende, og der står »sssssol«. Mellemrum bliver enten glemt eller sat mellem hvert bogstav. Et stort bogstav bliver til en hel linje med store, når caps lock er tændt.",
+    "words": "»Let som en regndråbe.« »Shift er en, man holder i hånden, ikke en, man slår på.«",
+    "watch": "På en tablet ligner tastaturet ikke altid arket; vis forskellen. For elever, som blyanten er en kamp for, er det her en vej til at vise, hvad de har i hovedet, og de skal have den ofte."
+   },
+   "routine": "Tegn et kæmpetastatur på asfalten med kridt. Man staver sit navn ved at hoppe fra tast til tast, og mellem to navne skal man helt ned og lande på den lange. Hvorfor står bogstaverne mon ikke i alfabetisk orden? Gæt, og lad det stå åbent. Indenfor finder alle æ, ø og å til højre på deres eget tastatur og skriver så ord, de kender fra ugen. Vis, hvordan man holder shift nede med den ene hånd, mens den anden trykker. Del maskinerne, så en læser højt, og en skriver."
+  },
+  "1:story-or-fact-text": {
+   "title": "Historie eller fagtekst?",
+   "objective": "Eleven siger, om en tekst er en historie eller en fagtekst, og fortæller, hvordan man kan se det.",
+   "note": {
+    "mistake": "En tekst om et dyr må være en fagtekst, siger nogle. Andre går efter billederne alene. Og er noget i en historie rigtigt, bliver hele historien regnet for sand.",
+    "words": "»Kunne det ske i virkeligheden?«",
+    "watch": "Nogle bøger er begge dele, for eksempel en historie, hvor man lærer noget undervejs. Det er en god opdagelse, og de får deres egen plads mellem stakkene."
+   },
+   "routine": "Hent ti bøger fra skolebiblioteket, og læg dem i en bunke på gulvet. I skal ikke læse dem, bare bladre: Taler dyrene? Er der fotos? Står der noget, man kan slå op? Læg dem i to stakke, og lad to elever forsvare de bøger, der er tvivl om. Så læser I to korte tekster om det samme dyr. Den ene er til at grine af, den anden kan man blive klogere af, og de har hver sin opgave. Prøv at få en tekst til at skifte stak ved at skrive én sætning om."
+  },
+  "1:info-text-key-details": {
+   "title": "Læs en fagtekst om et dyr",
+   "objective": "Eleven læser en kort fagtekst, finder svaret på spørgsmål i den og viser det nye, den har lært.",
+   "note": {
+    "mistake": "Det, man vidste i forvejen, vinder over det, der står. »Ræven spiser høns« kan være rigtigt, men det er ikke svaret i denne tekst.",
+    "words": "»Sæt fingeren på det i teksten.« Hvis det ikke står der: »Godt spørgsmål. Hvor kan vi finde ud af det?«",
+    "watch": "Kender nogen dyret fra byen eller skoven, så hør på det, når teksten er læst, ellers bliver den overdøvet."
+   },
+   "routine": "Skriv »Det tror vi« og »Det ved vi nu« på hver sin side af tavlen. Hvad tror klassen om ræven? Alt kommer op til venstre. Læs teksten to gange, og ryk så sætningerne: Hvilke passede, hvilke må streges ud, og hvad står der slet ikke noget om? Det sidste kan I slå op bagefter. Lad eleverne finde stederne, maden og navnene med en streg i margenen, og tegn til sidst ræven, hvor alt det nye kan ses med små pile og ord til."
+  },
+  "1:text-features": {
+   "title": "Overskrift, billede og billedtekst",
+   "objective": "Eleven finder overskrift, billede og billedtekst på en side og bruger dem på sin egen side.",
+   "note": {
+    "mistake": "Billedteksten bliver til ét ord, eller den gentager bare overskriften.",
+    "words": "»Overskriften siger, hvad hele siden handler om.« »Billedteksten siger, hvad jeg ser lige her.« Og ved elevens egen side: »Hvad skal jeg vide, før jeg læser?«",
+    "watch": "Læs altid overskriften først, også i matematik og på plakater på gangen; så bliver det en vane. Skriver eleven en god overskrift, der ikke er den på lærersiden, er den også rigtig, når den dækker teksten."
+   },
+   "routine": "Vis en side fra en fagbog, hvor du har sat gule lapper over overskriften og billedteksten. Hvad handler den om? Tag en lap af ad gangen, og mærk, hvor meget lettere det bliver. Bagefter løber klassen på jagt i en stak gamle blade med hver sin opgave: overskrifthold, billedhold og teksthold. Klip, og byg én ny side sammen på et stort stykke pap. Den må gerne blive forkert; en overskrift om fodbold over en ko får alle til at opdage, hvad en overskrift er til for."
+  },
+  "1:fix-up-strategies": {
+   "title": "Læsetricks: lyd for lyd, prøv en anden vokallyd, læs igen",
+   "objective": "Eleven opdager, når et ord ikke passer, og bruger et læsetrick for at finde det rigtige.",
+   "note": {
+    "mistake": "Ordet bliver sprunget over, eller eleven kigger på billedet og finder på et, der kunne passe. »Spørg nogen« bliver nemt det første og eneste trick.",
+    "words": "»Lød det rigtigt? Hvad er det første, du kan prøve?« Tæl til fem, før du hjælper. »Du fandt det selv. Hvilket trick var det?«",
+    "watch": "At rette sig selv er et tegn på god læsning og skal bemærkes højere end det at læse uden fejl. Sker det aldrig, læser eleven måske uden at forstå. Bed den så fortælle hver side, før den vender den."
+   },
+   "routine": "Læs højt, og læs forkert med vilje: »Pigen tog sin rygsæk på og cyklede i skolde.« Læs videre, som om intet er sket. Der går ikke længe. Hvad skulle jeg gøre, da det lød mærkeligt? Skriv de fire tricks på fire dørmåtter af pap: lyd for lyd, en anden vokallyd, læs igen, spørg nogen. Tag dem i den rækkefølge. Læs endnu et par fejl, og lad en elev stille sig på den måtte, der hjælper. Så læser alle i deres egen bog i ti minutter og farver en ring, hver gang et trick har virket."
+  },
+  "1:all-about-a-topic": {
+   "title": "Skriv fakta om et dyr",
+   "objective": "Eleven skriver sande sætninger om, hvordan et dyr ser ud, hvor det bor, hvad det spiser, og hvad det kan.",
+   "note": {
+    "mistake": "»Ræven er sød« sniger sig ind mellem de sande sætninger, men det er en mening og ikke noget, man kan slå op.",
+    "words": "»Hvor ved du det fra?« Når der kun står ét ord: »Begynd med dyrets navn.« Er det en mening: »Kan alle se, at det er sandt?«",
+    "watch": "Ordene på siden er hjælp til stavning og ikke en facitliste, der skal skrives af i rækkefølge. En elev kan skrive om et helt andet dyr, når den kan finde det i en bog."
+   },
+   "routine": "Lav et identitetskort for skolens egen solsort: Udseende, bolig, mad, evner. Gå ud, og se på den, hvis den er der. Kortets fire felter er de samme, som eleverne nu udfylder om et andet dyr. Arbejd to og to om dyret, men skriv hver for sig. Et par bøger fra biblioteket ligger åbne på et bord, for man må ikke finde på noget i dag, og det er mærkelig svært. Hæng kortene op i hovedhøjde, og hold dyrenes dag, hvor en anden klasse kommer og læser."
+  },
+  "1:writing-tells-something": {
+   "title": "Skilte og sedler: skrift, der siger noget",
+   "objective": "Eleven læser korte skilte, fortæller, hvad de betyder for den, der ser dem, og skriver et selv.",
+   "note": {
+    "mistake": "Eleven læser ordet rigtigt, men ved ikke, hvad man skal gøre. »Lukket« bliver til »der er lukket«, uden at døren får lov at være i fred.",
+    "words": "»Hvad gør du, når du ser det her skilt?«",
+    "watch": "Vis også skoleområdets sikkerhedsskilte, for eksempel det grønne ved flugtvejen, og sig, hvad I gør, når alarmen lyder. Børn, der er nye i Danmark, har særlig glæde af skiltene fra bus, butik og svømmehal, så tag et par med, næste gang du er ude."
+   },
+   "routine": "Gå en tur gennem skolen, og læs alt, hvad der hænger: på døre, i kantinen, ved brandslukkeren. Skriv, eller fotografér med skolens tablet. Tilbage i klassen sorterer I dem: Hvem taler skiltet til, og hvad vil det have dig til? Et skilt med to ord kan betyde en hel sætning; prøv at sige den højt. Så mangler skolen helt sikkert noget. Hvert hold finder et sted, der har brug for et skilt, og skriver det så kort, at man kan nå at læse det i løb."
+  },
+  "1:opposites": {
+   "title": "Modsætninger",
+   "objective": "Eleven finder det ord, der betyder det modsatte, og skelner det fra et ord, der betyder det samme.",
+   "note": {
+    "mistake": "Et ord, der betyder det samme, føles rigtigt, for det hører jo sammen med det første.",
+    "words": "»Sig: Hvis den ikke er …, så er den …« »Er de to uenige eller venner?«",
+    "watch": "Tag et par ord med, der har to modsætninger: Det modsatte af »gammel« kan være »ny« eller »ung«. Sætningen afgør det. Til flersprogede elever er tegninger af begge ord det halve arbejde."
+   },
+   "routine": "I dag gør klassen det modsatte af, hvad du siger: Gå ind! Sæt jer! Vær stille! Kaos i tre minutter, og så er alle klar. Hvilke ord har slet ikke en modsætning? »Bord« har ikke. Lav så en modsætningsgang: Eleverne står i to rækker over for hinanden med hver sit ord på ryggen, og de skal finde deres partner alene ved at spørge ja og nej. Skriv parrene på tavlen, og tegn en pil med to spidser mellem dem."
+  },
+  "1:synonyms": {
+   "title": "To ord for det samme",
+   "objective": "Eleven finder to ord, der betyder det samme eller næsten det samme.",
+   "note": {
+    "mistake": "Der bliver sat ring om det første ord, der passer til billedet, og så om et tilfældigt mere. Ordene »paf« og »enorm« er ukendte for mange.",
+    "words": "»Kan jeg sige begge to om det samme billede?« Vis »paf« med ansigtet, og lad klassen gøre det efter.",
+    "watch": "Læs alle fire ord op for dem, der bruger al deres kraft på at læse dem."
+   },
+   "routine": "Sæt et forbud i kraft: I dag må ingen sige »pæn« eller »god«. Hver gang det sker, siger klassen »ding«, og så må man finde et andet ord. Skriv dem op, efterhånden som de kommer: flot, dejlig, smuk, skøn. Kan man bytte dem uden videre? En dejlig dag og en dejlig suppe, ja, men en smuk suppe? Eleverne arbejder med ordkort to og to og bygger par, og kan de forklare et par, får de lov til at beholde det. Ophæv forbuddet med et brag, når I er færdige."
+  },
+  "1:shades-of-meaning": {
+   "title": "Fra lidt til meget",
+   "objective": "Eleven ordner ord efter styrke, fra det svageste til det stærkeste.",
+   "note": {
+    "mistake": "Rækken begynder i den forkerte ende. Så er tanken i orden, og det er kun tallene, der skal vendes.",
+    "words": "»Hvilket er mindst? Det får et ettal.« »Og hvilket kan man næsten ikke komme højere op end?« »Hvad er der så tilbage?«",
+    "watch": "De forreste dele af ordene er små forstærkere: hunde-, kæmpe-, skrald-, gennem-. Når nogen opdager det, kan klassen lave sine egne. Lad det blive ved legen; det er ikke en regel, der skal læres. Brug et af ordene i dagens skrivning."
+   },
+   "routine": "Lad tre elever gå hen over gulvet: en lister, en går, en tramper. Hvem gjorde mest? Stil dem op i orden, og lav nu det samme med stemmen, først en mumlen og til sidst et brøl. Ordene får plads på en trappe af tre stole. Prøv dem i sætninger, for der mærker man forskellen: »Det er en god idé« og »Det er en fantastisk idé«. Når det bliver svært at blive enige, afgør I det med hop: Så højt hopper vi for det ord."
+  },
+  "1:words-by-category": {
+   "title": "Fællesord: hvad hører sammen?",
+   "objective": "Eleven samler ord i grupper, sætter et fællesord på og finder det, der ikke hører til.",
+   "note": {
+    "mistake": "Gruppen bliver lavet efter farve eller efter, hvad man selv har. Fællesordet bliver til »ting«.",
+    "words": "»Hvad er de alle sammen? Og hvem er kun på besøg?«",
+    "watch": "Ordene værktøj og møbler er nye for en del, og de er værd at hænge op med billeder. Har en elev lagt en anden gruppe og kan forklare den, så skriv også dens navn på tavlen. På arket er der ét svar, der passer til fællesordet. Øv det igen, når der skal ryddes op i boldrummet."
+   },
+   "routine": "Tøm en rodekasse ud på gulvet, og giv hvert hold en papkasse uden navn. De fylder den med det, de synes hører sammen, og de andre gætter navnet. Skriv det på siden. En gøgeunge er en, der ligger i den forkerte rede, så byt en ting om i smug, og lad naboholdet finde den. Kan en saks ligge i to kasser? Ja, både »til at klippe med« og »ting af metal«. Fællesordene er de store kasser i sproget, og man kan sætte en lille kasse ned i en stor."
+  },
+  "K:singular-plural": {
+   "title": "Én og flere",
+   "objective": "Eleven siger og skriver, hvad det hedder, når der er én, og når der er flere.",
+   "note": {
+    "mistake": "Eleven siger »gåser« eller »bøgere«, fordi eleven har opdaget en regel og bruger den på alt. Det er et godt tegn. Reglen er på plads, den har bare huller.",
+    "words": "»Én … to …« Vent, og lad eleven sige resten. »Den har sin egen måde. Vi sætter den på museet.«",
+    "watch": "Elever med et andet sprog skal høre formen, før de kan gætte den, så sig begge former hver gang."
+   },
+   "routine": "Kast en stor terning. Vend et billedkort, og sig det rigtige: én stol, fire stole; én bog, tre bøger; ét får, fem får. Hør, hvordan ordet laver sig om! Saml dem i tre stakke på tavlen: dem, der får -e, dem, der får -er, og dem, der er noget for sig selv. Den sidste stak bliver klassens museum, og her hører mus og gæs og fødder til. Skriv de ord, der står på arket, og læs dem op med tallet foran."
+  },
+  "K:articles": {
+   "title": "En eller et?",
+   "objective": "Eleven sætter en eller et foran navnet på en ting og bruger det i en sætning.",
+   "note": {
+    "mistake": "»En bord« hos elever, der er nye i dansk. De har ikke glemt en regel, for der findes ingen, der altid virker.",
+    "words": "Sig det rigtige i en sætning, og gå videre: »Jeg sidder ved et bord.«",
+    "watch": "Børn, der altid har talt dansk, hører svaret i øret og kan være lytteposter for de andre. Et ord bliver lært sammen med sit en eller et, så skriv altid begge dele på plakater og ordkort. I dialekter kan det være anderledes, og så må klassen gerne høre begge udgaver. Et par ord i skriftsproget kan også have begge."
+   },
+   "routine": "Del lokalet med et reb: en-land og et-land. Hver ting fra kassen skal have en borger, der siger dens fulde navn, »en ske«, »et vindue«, og går over i det rigtige land med den. Er I i tvivl, så hør på slutningen: skeen, vinduet. Så ved I det. Hjælper det ikke, er ordbogen dommer. Lav en sang af de sværeste. Hvem bor flest i? Tæl op: En-landet er langt det største."
+  },
+  "1:counting-out-rhymes": {
+   "title": "Okker gokker: tælleremser i skolegården",
+   "objective": "Eleven siger en tælleremse i jævn takt og tæller rundt i en kreds, så hvert klap rammer én.",
+   "note": {
+    "mistake": "Fingeren peger for hver stavelse i stedet for hvert slag, eller den er bagud og springer en over til sidst.",
+    "words": "»Klap den først. Sæt så fingeren på klappet.« »Hvem står ved stjernen? Dér begynder vi.« »En gang til, langsomt.«",
+    "watch": "Er der en, der altid bliver talt ud først, så lad den stå for tællingen. Gamle remser kan indeholde ord, I ikke bruger i dag; hør dem igennem, før de kommer på plakaten."
+   },
+   "routine": "Tag klassen med ud, og stil jer i kredse på seks. Sig »Okker gokker«, mens du peger rundt med en finger for hvert tungt slag. Den, remsen slutter på, er fanger i den næste leg. Leg den, og kom tilbage. Er det tilfældigt, hvem der bliver ude? Prøv med samme kreds tre gange, og begynd ved den samme hver gang. Det er det ikke! Tag jeres egne remser med fra andre lande og fra storesøskende på skolen, og skriv dem på en plakat ved døren til gården."
+  },
+  "1:riddles": {
+   "title": "Gåder: læs, gæt, og skriv din egen",
+   "objective": "Eleven bruger alle spor i en gåde til at finde svaret og skriver selv en gåde med mindst to spor.",
+   "note": {
+    "mistake": "Der bliver gættet efter det første spor, og resten bliver læst som pynt. I elevens egen gåde står svaret i første sætning.",
+    "words": "»Passer dit svar også med det sidste spor?« Til den, der skriver: »Læs kun første linje op. Kan jeg gætte den allerede?«",
+    "watch": "Hold gådeshow i ti minutter hver dag resten af ugen. Skriver en elev kun et enkelt spor, så spørg, hvad tingen gør, og hvor den er. Vittigheder tæller også, når de er skrevet, så andre kan læse dem."
+   },
+   "routine": "Stil en gåde med ét spor: »Den har fire ben.« Tyve bud flyver gennem luften. Giv nummer to: »Man kan sidde på den.« Nu er der færre. Nummer tre: »Den gynger ikke, og den har et ryglæn.« Sådan virker det: Hvert spor lukker nogle døre. Læs og løs arkets gåder i makkerpar, og læg mærke til, hvilket spor der afgjorde det. Når eleverne skriver selv, er kravet, at svaret er hemmeligt, og at ingen kan gætte det på første linje."
+  },
+  "1:reading-bingo": {
+   "title": "Læsebingo: læs på nye måder",
+   "objective": "Eleven læser eller lytter til bøger på mange måder og steder og husker titlen på nogle af dem.",
+   "note": {
+    "mistake": "Det bliver et kapløb om at få farvet hele pladen, og bogen bliver lukket efter en side.",
+    "words": "»Fortæl mig én ting fra den bog, du lige lukkede.«",
+    "watch": "Ikke alle hjem har mange bøger, en bil eller nogen, der har tid til at læse op. Alle ringene skal kunne farves i skolen, i SFO’en eller på biblioteket, og en lydbog tæller helt lige. Fortæl om bibliotekets sommertilbud, hvis I har et. Send et par bøger med hjem i tasken til dem, der gerne vil."
+   },
+   "routine": "Byg tre mærkelige læsepladser: under et bord med et tæppe over, bag gardinet og ude under et træ. Læs i syv minutter hvert sted, og flyt. Hvor var der bedst at læse? Vis derefter bingopladen, og læs ruderne op. I skolen kan I farve de første ringe allerede i dag, for eksempel den med at hviske eller den med remsen. Resten følger eleverne med hjem over sommeren. Skriv titler af fra bøger, I har elsket i år, og stil dem frem til den næste 1. klasse."
+  },
+  "1:recite-poem": {
+   "title": "Lær et lille digt udenad",
+   "objective": "Eleven lærer et kort digt udenad med bevægelser og siger det højt for andre.",
+   "note": {
+    "mistake": "Første og sidste linje sidder fast, men midten forsvinder, når nogen kigger på en.",
+    "words": "»Lav bevægelsen, så kommer ordene.« Begynder eleven ikke af sig selv: »En lille …« og så stopper du.",
+    "watch": "Sig det sammen med eleven, hvis den hellere vil det. Det tæller lige så meget som at stå alene."
+   },
+   "routine": "Skriv digtet om skyen på tavlen, og læs det sammen to gange med fagter. Visk ét ord ud i hver linje, og sig det igen. Visk et par til. Til sidst står der kun prikker tilbage, og klassen siger alligevel hele digtet. Magi! Tag det med ud på gangen i små grupper, hvor man siger en linje hver. Giv det så forskellige stemmer: som en kæmpe, som et regnvejr, som noget, man siger til en, der sover. Den stemme, man vælger, er også ens eget bidrag."
+  },
+  "1:greeting-card": {
+   "title": "Skriv et kort til en, du holder af",
+   "objective": "Eleven vælger en hilsen, der passer til anledningen, og skriver et kort med hilsen, en sætning og sit navn.",
+   "note": {
+    "mistake": "Kortet bliver flot udenpå og tomt indeni. Eller der står kun »Tillykke«, og modtageren ved ikke, hvem det er fra.",
+    "words": "»Hvad vil personen blive glad for at læse?« »Skriv én ting, som kun gælder for den.«",
+    "watch": "Sig ikke »skriv til mor« eller »til bedsteforældre«; valget er elevens. På det svære ark skal der stå en adresse på kuverten. Brug skolens, hvis en elev ikke kender sin egen eller ikke vil skrive den."
+   },
+   "routine": "Tag en stak gamle kort med, og læs dem op uden at vise forsiden. Hvad er anledningen? Den, der gætter, må se billedet. Find derefter på anledninger, der ikke findes kort til: »Tillykke med din løse tand«, »Tak, fordi du ventede på mig«. Hver elev vælger selv en modtager. Det kan være pedellen, en kammerat, en gammel nabo eller et kæledyr. Fold karton, tegn på forsiden, skriv indeni, og aflever det, hvis det kan lade sig gøre samme dag."
+  },
+  "1:spring-party-programme": {
+   "title": "Program til klassens sommerfest",
+   "objective": "Eleven læser et program, finder klokkeslæt og rækkefølge i det og skriver en del af klassens eget.",
+   "note": {
+    "mistake": "Klokken 17.20 bliver læst som sytten tyve uden at sige eleven noget. Rækkefølgen er det, der skal forstås.",
+    "words": "»Hvad kommer lige efter? Hvad er vi i gang med nu?« Til værten: »Sig, hvad der kommer, og sæt dig. Ikke mere.«",
+    "watch": "Ikke alle familier kan komme på samme tidspunkt, og nogle kommer slet ikke. Sørg for, at hver elev har en voksen fra skolen, der har set den. Invitationen skal være så enkel, at eleven selv kan læse den op derhjemme."
+   },
+   "routine": "Hold et møde med dagsorden på tavlen. Hvad vil I vise i år: digtet, en remse, skuespillet om suppen, gåder? Skriv forslagene på sedler, og flyt rundt på dem, til rækkefølgen er god. Programmet på arket er en model, hvor man øver sig i at finde ud af, hvad der sker hvornår. Fordel opgaverne, så ingen kun ser på. Skriv plakaten og invitationen i to hold, læs korrektur for hinanden, og tag en generalprøve foran 0. klasse, før den rigtige fest."
   }
  }
 }

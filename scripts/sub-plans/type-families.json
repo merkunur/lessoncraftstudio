@@ -4,6 +4,10 @@
   "G1-001": {
    "family": "phonological-awareness"
   },
+  "G1-003": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
   "G1-005": {
    "family": "phonological-awareness"
   },
@@ -321,6 +325,12 @@
   },
   "G1-175": {
    "family": "word-building"
+  },
+  "G1-183": {
+   "family": "phonological-awareness"
+  },
+  "G1-184": {
+   "family": "phonological-awareness"
   },
   "G1-201": {
    "family": "science-sort"
@@ -1262,6 +1272,9 @@
   "G1-711": {
    "family": "letter-of-the-week"
   },
+  "G1-713": {
+   "family": "syllable-reading"
+  },
   "G1-714": {
    "family": "letter-of-the-week"
   },
@@ -1285,6 +1298,10 @@
   },
   "G1-721": {
    "family": "sight-words"
+  },
+  "G1-722": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
   },
   "G1-724": {
    "family": "letter-of-the-week"

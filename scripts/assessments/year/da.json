@@ -362,6 +362,419 @@
    ],
    "from": "entry",
    "firstWeeks": 14
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "evaluering-dansk-1-klasse",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 8,
+     "title": "Lydrette ord: læs og skriv",
+     "type": "G1-330",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:add-change-take-away-a-sound",
+     "n": 1,
+     "title": "Skift én lyd: sol, sal og sæl",
+     "type": "G1-882",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:blends-start",
+       "n": 2,
+       "title": "To konsonanter først: sko, bro og flag",
+       "type": "G1-715"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#laes-ord-i-bidder",
+       "n": 4,
+       "title": "Læs ord i bidder",
+       "type": "G1-331"
+      },
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 6,
+       "title": "Skriv ordet med ordbank og bogstavfelter",
+       "type": "G1-301"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-vokaler",
+     "lesson": "1:two-syllable-words-soft-e",
+     "n": 2,
+     "title": "Ord på to stavelser: kane, næse og pose",
+     "type": "G1-170",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 3,
+       "title": "Lang eller kort vokal?",
+       "type": "G1-729"
+      },
+      {
+       "lesson": "1:vowel-letter-two-sounds",
+       "n": 4,
+       "title": "Is og fisk: ét bogstav, to lyde",
+       "type": "G1-184"
+      },
+      {
+       "lesson": "1:first-double-consonants",
+       "n": 5,
+       "title": "Hoppe, sokker og kasse: to ens bogstaver",
+       "type": "G1-806"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lesson": "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer",
+     "n": 5,
+     "title": "Diktat: skriv de ord, du hører",
+     "type": "G1-723",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-saetninger",
+     "lesson": "1:question-words",
+     "n": 6,
+     "title": "Hvem, hvad og hvor?",
+     "type": "G1-353",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:capital-letter",
+       "n": 1,
+       "title": "Sætninger med stort bogstav og punktum",
+       "type": "G1-718"
+      },
+      {
+       "lesson": "1:read-and-follow#passer-det-laes-og-svar",
+       "n": 5,
+       "title": "Passer det? Læs og svar",
+       "type": "G1-341"
+      },
+      {
+       "lesson": "1:cloze",
+       "n": 7,
+       "title": "Hvilket ord mangler?",
+       "type": "G1-350"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lesson": "1:story-key-details",
+     "n": 3,
+     "title": "Læs en kort historie, og find svaret",
+     "type": "G1-739",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-skrive",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 6,
+     "title": "Læs højt, og skriv mere",
+     "type": "G1-742",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-fakta",
+     "lesson": "1:info-text-key-details",
+     "n": 2,
+     "title": "Læs en fagtekst om et dyr",
+     "type": "G1-745",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-ordene",
+     "lesson": "1:opposites",
+     "n": 1,
+     "title": "Modsætninger",
+     "type": "G1-307",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:singular-plural",
+       "n": 5,
+       "title": "Én og flere",
+       "type": "K-302"
+      },
+      {
+       "lesson": "1:words-by-category",
+       "n": 4,
+       "title": "Fællesord: hvad hører sammen?",
+       "type": "G2-651"
+      },
+      {
+       "lesson": "K:articles",
+       "n": 6,
+       "title": "En eller et?",
+       "type": "K-288"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-tale-lytte",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Listening is asked in the middle of the year; at the end the child reads itself."
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#n-t-aa-og-b",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lesson": "1:book-talk",
+     "reason": "Listening is asked in the middle of the year; at the end the child reads the stories itself."
+    },
+    {
+     "unit": "da1-dan-haandskrift",
+     "lesson": "K:letter-formation",
+     "reason": "The hand is seen in the two parts the child writes."
+    },
+    {
+     "unit": "da1-dan-leg",
+     "lesson": "1:riddles",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "evaluering-dansk-1-klasse",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds",
+     "n": 5,
+     "title": "S eller F? Hvilken lyd begynder ordet med?",
+     "type": "K-328",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro",
+       "n": 2,
+       "title": "S, O, L og I",
+       "type": "G1-710"
+      },
+      {
+       "lesson": "K:segment-phonemes",
+       "n": 6,
+       "title": "Træk lydene sammen: sol, mel og ris",
+       "type": "K-732"
+      },
+      {
+       "lesson": "K:word-picture-match",
+       "n": 7,
+       "title": "Læs de første ord",
+       "type": "G1-713"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-tale-lytte",
+     "lesson": "1:follow-oral-instructions",
+     "n": 3,
+     "title": "Gør, som jeg siger: mundtlige beskeder",
+     "type": "G1-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:talk-rules",
+       "n": 1,
+       "title": "Lyt, vent på tur, og byg videre",
+       "type": "G1-732"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke",
+     "n": 4,
+     "title": "De hyppige ord: det, på, ikke, har, med og til",
+     "type": "G1-717",
+     "rank": null,
+     "placed": "In January the child reads the small words at sight; the first sounds were asked in the autumn.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "n": 4,
+     "title": "Del ord i stavelser",
+     "type": "G1-305",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 7,
+       "title": "Lydstrimlen: hvor mange lyde har ordet?",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:rhyming",
+       "n": 1,
+       "title": "Rimord",
+       "type": "G1-309"
+      },
+      {
+       "lesson": "1:syllables-split#stavelsen-der-mangler",
+       "n": 6,
+       "title": "Stavelsen, der mangler",
+       "type": "G1-326"
+      }
+     ]
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 8,
+     "title": "Lydrette ord: læs og skriv",
+     "type": "G1-330",
+     "rank": null,
+     "placed": "The child reads whole words; the letter names were asked in the unit.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lesson": "1:characters-setting-events",
+     "n": 2,
+     "title": "Personerne i historien",
+     "type": "G1-734",
+     "rank": null,
+     "placed": "Listening to a whole little story, not only to a title.",
+     "level": 2
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lesson": "1:blends-start",
+     "n": 2,
+     "title": "To konsonanter først: sko, bro og flag",
+     "type": "G1-715",
+     "rank": null,
+     "placed": "The later half of the year asks the step in which the child reads or writes itself.",
+     "level": 2
+    }
+   ],
+   "taughtBy": {
+    "half": 142.5,
+    "of": 285,
+    "units": [
+     {
+      "unit": "da1-dan-bogstaver-1",
+      "lastDay": 22
+     },
+     {
+      "unit": "da1-dan-tale-lytte",
+      "lastDay": 37
+     },
+     {
+      "unit": "da1-dan-bogstaver-2",
+      "lastDay": 52
+     },
+     {
+      "unit": "da1-dan-rim-stavelser",
+      "lastDay": 68
+     },
+     {
+      "unit": "da1-dan-bogstaver-3",
+      "lastDay": 96
+     },
+     {
+      "unit": "da1-dan-hoejtlaesning",
+      "lastDay": 116
+     },
+     {
+      "unit": "da1-dan-ord",
+      "lastDay": 141
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "evaluering-dansk-1-klasse",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:rhyming",
+     "n": 1,
+     "title": "Rimord",
+     "type": "G1-309",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "n": 4,
+     "title": "Del ord i stavelser",
+     "type": "G1-305",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "1:letter-sound-intro",
+     "n": 2,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:phoneme-boxes",
+     "n": 7,
+     "title": "Lydstrimlen: hvor mange lyde har ordet?",
+     "type": "G1-312",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 14
   }
  ],
  "rulings": {
@@ -594,6 +1007,134 @@
      "lesson": "K:ways-to-send-a-message",
      "level": 3,
      "reason": "What writing is used for: the step before writing itself."
+    }
+   ]
+  },
+  "year-1-literacy-beginning": {
+   "order": {
+    "reason": "What a child has met in børnehaveklassen: rhyme, syllables, then the first sound as listening, then two or three sounds.",
+    "lessons": [
+     "1:rhyming",
+     "1:syllables-split",
+     "1:letter-sound-intro",
+     "1:phoneme-boxes"
+    ]
+   }
+  },
+  "year-1-literacy-middle": {
+   "place": [
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lessons": [
+      "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke"
+     ],
+     "level": 2,
+     "reason": "In January the child reads the small words at sight; the first sounds were asked in the autumn."
+    },
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lessons": [
+      "1:word-families-syllable-reading"
+     ],
+     "level": 2,
+     "reason": "The child reads whole words; the letter names were asked in the unit."
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lessons": [
+      "1:characters-setting-events"
+     ],
+     "level": 2,
+     "reason": "Listening to a whole little story, not only to a title."
+    },
+    {
+     "unit": "da1-dan-ord",
+     "lessons": [
+      "1:blends-start"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "da1-dan-bogstaver-1",
+     "lesson": "K:beginning-sounds",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-tale-lytte",
+     "lesson": "1:follow-oral-instructions",
+     "reason": "Listening is asked in the middle of the year; at the end the child reads itself."
+    },
+    {
+     "unit": "da1-dan-bogstaver-2",
+     "lesson": "1:letter-sound-intro#n-t-aa-og-b",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-rim-stavelser",
+     "lesson": "1:syllables-split",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    },
+    {
+     "unit": "da1-dan-hoejtlaesning",
+     "lesson": "1:book-talk",
+     "reason": "Listening is asked in the middle of the year; at the end the child reads the stories itself."
+    },
+    {
+     "unit": "da1-dan-haandskrift",
+     "lesson": "K:letter-formation",
+     "reason": "The hand is seen in the two parts the child writes."
+    },
+    {
+     "unit": "da1-dan-leg",
+     "lesson": "1:riddles",
+     "reason": "An evaluering of 1. klasse stays at nine short parts."
+    }
+   ],
+   "place": [
+    {
+     "unit": "da1-dan-bogstaver-3",
+     "lessons": [
+      "1:word-families-syllable-reading"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "da1-dan-blodt-d",
+     "lessons": [
+      "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "da1-dan-historier",
+     "lessons": [
+      "1:story-key-details"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "da1-dan-skrive",
+     "lessons": [
+      "1:revise-and-edit-checklist"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
+    },
+    {
+     "unit": "da1-dan-fakta",
+     "lessons": [
+      "1:info-text-key-details"
+     ],
+     "level": 2,
+     "reason": "The later half of the year asks the step in which the child reads or writes itself."
     }
    ]
   }

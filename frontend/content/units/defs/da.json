@@ -1497,6 +1497,1325 @@
     }
    ],
    "weeks": 1
+  },
+  {
+   "id": "da1-dan-bogstaver-1",
+   "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bogstaverne s, o, l, i, m, r, e og a",
+   "metaTitle": "Bogstaver og lyde i 1. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med otte bogstaver, blyantsgreb, at trække lyde sammen, lydrette ord og de hyppige ord og, er, en og jeg.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:sit-and-hold-the-pencil",
+     "types": [
+      "G1-964"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "types": [
+      "G1-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#m-r-e-og-a",
+     "types": [
+      "G1-711"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-328"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:segment-phonemes",
+     "types": [
+      "K-732"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "G1-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "types": [
+      "G1-712"
+     ],
+     "tool": "heart-words",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-dan-tale-lytte",
+   "slug": "samtale-og-lytning-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Vi taler sammen og lytter",
+   "metaTitle": "Mundtlig dansk i 1. klasse: Samtale | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne venter på tur, fortæller med et kort, følger mundtlige beskeder og siger, hvad de synes og hvorfor.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:opinion-and-reason",
+     "types": [
+      "G2-668"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-bogstaver-2",
+   "slug": "bogstaver-og-lydrette-ord-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bogstaverne n, t, å, b, v, u, f og h",
+   "metaTitle": "Lydrette ord i 1. klasse: Bogstaver | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med otte bogstaver mere. Eleverne bygger ord med tre lyde, læser sætninger og øver seks hyppige ord.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#n-t-aa-og-b",
+     "types": [
+      "G1-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#v-u-f-og-h",
+     "types": [
+      "G1-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "K-231"
+     ],
+     "tool": "letter-tiles",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#de-hyppige-ord-det-paa-ikke",
+     "types": [
+      "G1-717"
+     ],
+     "tool": "heart-words",
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-rim-stavelser",
+   "slug": "rim-og-stavelser-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Rim, stavelser og lydstrimler",
+   "metaTitle": "Rim og stavelser i 1. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med rimord, rimkæder, stavelser, vokalen som konge i stavelsen, lydstrimler og remser med rytme.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:rhyming",
+     "types": [
+      "G1-309",
+      "G1-343"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#rimkaeder",
+     "types": [
+      "G1-344",
+      "G1-345"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#skriv-dine-egne-rimord",
+     "types": [
+      "G1-346"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:syllables-split",
+     "types": [
+      "G1-305",
+      "G1-325"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:syllables-split",
+     "id": "1:syllables-split#stavelsen-der-mangler",
+     "types": [
+      "G1-326",
+      "G1-327"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:phoneme-boxes",
+     "types": [
+      "G1-312",
+      "G1-314"
+     ],
+     "tool": "sound-boxes",
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "lydkasser-skovdyr-g1312-2",
+      "lydkasser-i-supermarkedet-g1312"
+     ]
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#remser-og-smaa-digte",
+     "types": [
+      "G1-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-bogstaver-3",
+   "slug": "hele-alfabetet-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bogstaverne k, d, g, p, j, ø, y, æ og hele alfabetet",
+   "metaTitle": "Alfabetet i 1. klasse: k til æ | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med de sidste bogstaver: eleverne holder b, d og p ude fra hinanden, møder c, q, w, x og z og kan alfabetet til Å.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#k-og-d",
+     "types": [
+      "G1-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#g-og-p",
+     "types": [
+      "G1-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:letter-identification",
+     "types": [
+      "G1-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#j-og-oe",
+     "types": [
+      "G1-720"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#y-og-ae",
+     "types": [
+      "G1-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#de-hyppige-ord-de-den-her",
+     "types": [
+      "G1-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#en-lyd-i-hver-rude",
+     "types": [
+      "K-318",
+      "K-330"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "types": [
+      "G1-330",
+      "G1-306"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#c-q-w-x-og-z",
+     "types": [
+      "G1-727"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-223"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-dan-hoejtlaesning",
+   "slug": "hoejtlaesning-og-boegsnak-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Højtlæsning, bogsnak og bibliotek",
+   "metaTitle": "Højtlæsning i 1. klasse: Bogsnak | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med højtlæsning, snak om personerne, et besøg på biblioteket og egne måder at vise bogen på.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-sequencing",
+     "types": [
+      "G1-735"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:borrow-a-library-book",
+     "types": [
+      "G1-803"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:show-a-story-your-way",
+     "types": [
+      "G1-804"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:my-reading-story",
+     "types": [
+      "G1-966"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:connections-and-comments",
+     "types": [
+      "G1-886"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-dan-ord",
+   "slug": "laese-og-stave-ord-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Læse og stave ord",
+   "metaTitle": "Læse og stave ord i 1. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skriver ord med og uden hjælp, øver de hyppige ord, skifter én lyd og læser ord i bidder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:add-change-take-away-a-sound",
+     "types": [
+      "G1-882"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:blends-start",
+     "types": [
+      "G1-715"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#laesetaeppet-konsonanter-der-hoerer-sammen",
+     "types": [
+      "G1-333",
+      "G1-332"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#laes-ord-i-bidder",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-389",
+      "K-390"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "titles": {
+      "K-390": "En sætning med et hyppigt ord"
+     },
+     "prefer": [
+      "hyppige-ord-k389-120-vi",
+      "hyppige-ord-let-k389-21-du",
+      "hyppige-ord-svaer-k389-222-kan",
+      "hyppige-ord-k389-123-skal",
+      "hyppige-ord-k390-120-vi",
+      "hyppige-ord-let-k390-21-du",
+      "hyppige-ord-svaer-k390-222-kan"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "types": [
+      "G1-301",
+      "G1-303"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#skriv-ordet-til-billedet",
+     "types": [
+      "G1-258",
+      "G1-260"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 3,
+     "prefer": [
+      "skriv-ordet-dyr-g1258",
+      "skriv-ordet-let-rundt-i-huset-g1258",
+      "skriv-ordet-svaer-musik-g1258",
+      "skriv-ordet-insekter-og-kryb-g1258-3",
+      "skriv-ordet-tilbehor-g1260-3",
+      "skriv-ordet-let-zoodyr-g1260-5",
+      "skriv-ordet-svaer-skovdyr-g1260-3"
+     ]
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#se-daek-til-skriv-og-tjek",
+     "types": [
+      "G1-244"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "da1-dan-haandskrift",
+   "slug": "haandskrift-grundskrift-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Håndskrift: bogstaver, ord og sætninger",
+   "metaTitle": "Håndskrift i 1. klasse: Grundskrift | Undervisningsforløb",
+   "metaDescription": "Håndskrift i 1. klasse: {L} lektioner med store og små bogstaver side om side, en tegning efter forbillede og afskrift af ord og hele sætninger på linjen.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-238"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "bogstavtraening-k238-12-k",
+      "bogstavtraening-let-k238-48-r",
+      "bogstavtraening-svaer-k238-86-ae",
+      "bogstavtraening-k238-8-g"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#tegn-efter-og-skriv-ordet",
+     "types": [
+      "G1-430"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "types": [
+      "K-239",
+      "K-388"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1,
+     "prefer": [
+      "hyppige-ord-k388-109-han",
+      "hyppige-ord-let-k388-10-hun",
+      "hyppige-ord-svaer-k388-211-var"
+     ]
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#skriv-ord-af",
+     "types": [
+      "K-311",
+      "K-290"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:word-sentence-tracing",
+     "id": "K:word-sentence-tracing#lange-ord-og-hele-saetninger",
+     "types": [
+      "K-391",
+      "K-291"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "hyppige-ord-k391-173-vil",
+      "hyppige-ord-let-k391-74-ma",
+      "hyppige-ord-svaer-k391-223-skal",
+      "hyppige-ord-k391-176-blev"
+     ]
+    }
+   ],
+   "weeks": 1
+  },
+  {
+   "id": "da1-dan-vokaler",
+   "slug": "vokallyde-og-dobbeltkonsonant-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Vokaler med flere lyde",
+   "metaTitle": "Vokaler i 1. klasse: Lang og kort lyd | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger om lang og kort vokal, det svage e i pige og kane, vokaler med to lyde som i is og fisk og dobbeltkonsonant i hoppe.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-230"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:two-syllable-words-soft-e",
+     "types": [
+      "G1-170"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:vowel-letter-two-sounds",
+     "types": [
+      "G1-184"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:first-double-consonants",
+     "types": [
+      "G1-806"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-dan-blodt-d",
+   "slug": "bloedt-d-ng-og-hyppige-ord-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Blødt d, ng og de små svære ord",
+   "metaTitle": "Blødt d i 1. klasse: Svære lyde | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger om blødt d i mad og gade, ng i seng og ring, hyppige ord med stumme bogstaver, blinkord og en lydret diktat.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:soft-d",
+     "types": [
+      "G1-183"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ng-og-nk-seng-ring-og",
+     "types": [
+      "G1-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#de-hyppige-ord-ogsaa-mig-dig",
+     "types": [
+      "G1-728"
+     ],
+     "tool": "heart-words",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:flash-words",
+     "types": [
+      "G1-967"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#diktat-skriv-de-ord-du-hoerer",
+     "types": [
+      "G1-723"
+     ],
+     "tool": "dictation-desk",
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "G1-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-saetninger",
+   "slug": "laese-saetninger-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Læse sætninger og gøre det, der står",
+   "metaTitle": "Læseforståelse i 1. klasse: Sætninger | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser og farvelægger, ordner ord, svarer på hvem, hvad og hvor og læser en opskrift med billeder.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:capital-letter",
+     "types": [
+      "G1-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:read-and-follow",
+     "types": [
+      "G1-251",
+      "G1-338"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "K:place-words",
+     "types": [
+      "K-546"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#laes-og-goer-to-ting",
+     "types": [
+      "G1-339",
+      "G1-340"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#passer-det-laes-og-svar",
+     "types": [
+      "G1-341",
+      "G1-308"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:question-words",
+     "types": [
+      "G1-353",
+      "G1-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:cloze",
+     "types": [
+      "G1-350",
+      "G1-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:unscramble-sentence",
+     "types": [
+      "G1-282",
+      "G1-249"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "types": [
+      "G1-749"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-historier",
+   "slug": "laese-smaa-historier-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Læse små historier",
+   "metaTitle": "Læse historier i 1. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne læser små historier flere gange, finder følelsesord, genfortæller en fabel og læser et lille skuespil.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#hvad-sker-der-bagefter",
+     "types": [
+      "G1-400",
+      "G1-402"
+     ],
+     "tool": "story-line",
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#begyndelse-midte-og-slutning",
+     "types": [
+      "G1-401"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:retell-and-lesson",
+     "types": [
+      "G1-581"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:feeling-and-sense-words",
+     "types": [
+      "G1-582"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:characters-and-setting-in-a-play",
+     "types": [
+      "G1-888"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "K:read-picture-book",
+     "types": [
+      "K-629",
+      "K-631"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3,
+     "titles": {
+      "K-629": "Minibog: I frikvarteret",
+      "K-631": "I frikvarteret: læs og snak"
+     },
+     "prefer": [
+      "miniboeger-k629-ifrikvarteret",
+      "miniboeger-k631-ifrikvarteret",
+      "miniboeger-k629-pabiblioteket",
+      "miniboeger-k629-pastranden"
+     ]
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-dan-skrive",
+   "slug": "skrive-tekster-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Skrive egne tekster",
+   "metaTitle": "Skrive tekster i 1. klasse | Undervisningsforløb dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skriver sætninger, lister, sedler og en historie i billeder, retter og skriver på tastatur.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-750"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:keyboard-writing",
+     "types": [
+      "G1-743"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    }
+   ],
+   "weeks": 3
+  },
+  {
+   "id": "da1-dan-fakta",
+   "slug": "laese-og-skrive-fakta-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Læse og skrive fakta",
+   "metaTitle": "Fagtekster i 1. klasse: Læs og skriv fakta | Forløb i dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger, hvor eleverne skelner historie og fagtekst, læser om et dyr, bruger overskrift og billedtekst og skriver egne fakta.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:story-or-fact-text",
+     "types": [
+      "G1-744"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-745"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:text-features",
+     "types": [
+      "G1-746"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 3
+    },
+    {
+     "point": "1:writing-tells-something",
+     "types": [
+      "G1-970"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-ordene",
+   "slug": "modsaetninger-synonymer-og-flertal-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Ordene betyder noget",
+   "metaTitle": "Modsætninger og flertal i 1. klasse | Undervisningsforløb",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger om modsætninger, ord, der betyder det samme, fra lidt til meget, fællesord, én og flere og de små ord en og et.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:opposites",
+     "types": [
+      "G1-307",
+      "G1-337"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:synonyms",
+     "types": [
+      "G1-395"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:shades-of-meaning",
+     "types": [
+      "G1-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:singular-plural",
+     "types": [
+      "K-302",
+      "K-287"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "K:articles",
+     "types": [
+      "K-288",
+      "K-306"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2,
+     "prefer": [
+      "en-eller-et-tilbehor-k288-5",
+      "en-eller-et-let-mobler-k288-3",
+      "en-eller-et-uddannelse-sh-k288-4",
+      "en-eller-et-mobler-sh-k306-6",
+      "en-eller-et-let-frugter-k306-5"
+     ]
+    }
+   ],
+   "weeks": 2
+  },
+  {
+   "id": "da1-dan-leg",
+   "slug": "leg-med-sproget-1-klasse",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Leg med sproget: remser, gåder og sommerfest",
+   "metaTitle": "Leg med sproget i 1. klasse | Undervisningsforløb i dansk",
+   "metaDescription": "Dansk i 1. klasse: {L} lektioner over {W} uger med tælleremser, gåder, læsebingo, et digt udenad, et kort til en, man holder af, og et program til sommerfesten.",
+   "endDays": 2,
+   "lessons": [
+    {
+     "point": "1:counting-out-rhymes",
+     "types": [
+      "G1-002"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:riddles",
+     "types": [
+      "G1-003"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:reading-bingo",
+     "types": [
+      "G1-004"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 1
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:greeting-card",
+     "types": [
+      "G1-006"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 2
+    },
+    {
+     "point": "1:spring-party-programme",
+     "types": [
+      "G1-007"
+     ],
+     "tool": null,
+     "activity": null,
+     "planDays": 4
+    }
+   ],
+   "weeks": 2
   }
  ],
  "plans": [
@@ -1528,6 +2847,33 @@
     "dak-dan-fakta",
     "dak-dan-skabe",
     "dak-dan-bogen"
+   ]
+  },
+  {
+   "id": "plan-1-literacy",
+   "slug": "aarsplan-dansk-1-klasse",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Dansk i 1. klasse: årsplan for {weeks} skoleuger",
+   "metaTitle": "Årsplan for dansk i 1. klasse: {units} forløb uge for uge",
+   "metaDescription": "Årsplan for dansk i 1. klasse: {units} forløb fra bogstaver, lyde og de første ord til små historier og egne tekster, med lektionerne for {weeks} skoleuger.",
+   "units": [
+    "da1-dan-bogstaver-1",
+    "da1-dan-tale-lytte",
+    "da1-dan-bogstaver-2",
+    "da1-dan-rim-stavelser",
+    "da1-dan-bogstaver-3",
+    "da1-dan-hoejtlaesning",
+    "da1-dan-ord",
+    "da1-dan-haandskrift",
+    "da1-dan-vokaler",
+    "da1-dan-blodt-d",
+    "da1-dan-saetninger",
+    "da1-dan-historier",
+    "da1-dan-skrive",
+    "da1-dan-fakta",
+    "da1-dan-ordene",
+    "da1-dan-leg"
    ]
   }
  ],

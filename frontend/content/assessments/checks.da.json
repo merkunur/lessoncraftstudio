@@ -3101,6 +3101,3018 @@
      "observeLine": "Del {part}: fortælle om en side. Den voksne ser og lytter og noterer på sine egne sider ({n} ting at se efter)."
     }
    }
+  },
+  {
+   "unit": "da1-dan-bogstaver-1",
+   "slug": "bogstaver-og-lyde-1-klasse-s-o-l-i-m-r-e-a",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "S, O, L og I",
+     "type": "G1-710",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "S eller F? Hvilken lyd begynder ordet med?",
+     "type": "K-328",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Træk lydene sammen: sol, mel og ris",
+     "type": "K-732",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Læs de første ord",
+     "type": "G1-713",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6076410cb22894a5",
+       "4d3beea64630ff55"
+      ],
+      [
+       "add54f45995ebca1",
+       "0e96a2a8c038557d",
+       "71d2855eb0857273"
+      ],
+      [
+       "e7f6d57da468f884",
+       "f81d0bcfffaec442"
+      ],
+      [
+       "4a9cc74a2ff224b9",
+       "3ee02f47008d48a0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·l"
+      ],
+      [
+       "·i",
+       "·a",
+       "·r"
+      ],
+      [
+       "·billede",
+       "·ord"
+      ],
+      [
+       "·en",
+       "·to"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "20736edeecb77c35",
+       "db9af01286896ab3"
+      ],
+      [
+       "7b1ea0c2ccf8ad6c",
+       "9396ad586083020d",
+       "60fc097dfec9732a"
+      ],
+      [
+       "f9467ed16219b0e3",
+       "edf112b72736d4e2"
+      ],
+      [
+       "48614fd39b756a0d",
+       "5d1540f09037d590"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·l",
+       "·s"
+      ],
+      [
+       "·a",
+       "·i",
+       "·r"
+      ],
+      [
+       "·ord",
+       "·billede"
+      ],
+      [
+       "·to",
+       "·en"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-tale-lytte",
+   "slug": "samtale-og-lytning-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Lyt, vent på tur, og byg videre",
+     "type": "G1-732",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Gør, som jeg siger: mundtlige beskeder",
+     "type": "G1-738",
+     "tasks": 4
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "52c5e6569f84952f",
+       "677bec10f00021f2"
+      ],
+      [
+       "8f8f7fc87bb666bd",
+       "d0f29960c7652fca",
+       "71d71bcce7acded8",
+       "7b57e3c5ba1bf4f3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·foerste a",
+       "·anden b"
+      ],
+      [
+       "·ikke",
+       "·raekke a",
+       "·to ting",
+       "·raekke b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "76beed0f151d7070",
+       "9200cd73bbd38446"
+      ],
+      [
+       "7d56912be55d29be",
+       "e9a7ab6609c43309",
+       "a15d7c05aec639ea",
+       "f297e8d16f0f5bfe"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·anden b",
+       "·foerste a"
+      ],
+      [
+       "·raekke a",
+       "·to ting",
+       "·ikke",
+       "·raekke b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-737",
+    "level": 2,
+    "taskA": "vis:ting",
+    "taskB": "vis:fund",
+    "points": [
+     {
+      "id": "fortæller",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sætninger",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "lyttere",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "da1-dan-bogstaver-2",
+   "slug": "bogstaver-og-lydrette-ord-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "N, T, Å og B",
+     "type": "G1-714",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "V, U, F og H",
+     "type": "G1-716",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Byg ord med tre lyde",
+     "type": "K-231",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "De hyppige ord: det, på, ikke, har, med og til",
+     "type": "G1-717",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "8e917e22138aedcd",
+       "dc5310c7a2b715e2",
+       "bd821522714d8c0f"
+      ],
+      [
+       "e629037fd66841a8",
+       "ed2868f7716b20bf"
+      ],
+      [
+       "d27cda43d6134a90",
+       "afd30a8856d35000"
+      ],
+      [
+       "a4cfc4b411975786",
+       "b35812e3e03011f5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·b",
+       "·t",
+       "·n"
+      ],
+      [
+       "·z",
+       "·z"
+      ],
+      [
+       "·fire",
+       "·tre"
+      ],
+      [
+       "·b",
+       "·a"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "4ffea9a765510f1d",
+       "641b37ff71229fb5",
+       "24680952cb76754a"
+      ],
+      [
+       "5a701e72a21d79e1",
+       "a6949aad4cc08097"
+      ],
+      [
+       "94386e50139d205d",
+       "e4dacdce87db77d7"
+      ],
+      [
+       "349823dcb41eb4e9",
+       "29491b621971404d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·t",
+       "·b",
+       "·n"
+      ],
+      [
+       "·z",
+       "·z"
+      ],
+      [
+       "·tre",
+       "·fire"
+      ],
+      [
+       "·a",
+       "·b"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-rim-stavelser",
+   "slug": "rim-og-stavelser-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Rimord",
+     "type": "G1-309",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Del ord i stavelser",
+     "type": "G1-305",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Stavelsen, der mangler",
+     "type": "G1-326",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Lydstrimlen: hvor mange lyde har ordet?",
+     "type": "G1-312",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b9ae07679cc28b81",
+       "16459a53bd812889"
+      ],
+      [
+       "d1b19780a96ca94a",
+       "e936c96ae858b162",
+       "ee2ba02f26fccd0a"
+      ],
+      [
+       "28a53b38813f413d",
+       "eee7cfa71b8857e5"
+      ],
+      [
+       "0a04ea410f6708d3",
+       "e45a1d7fdcdf61b3",
+       "a0754778924200e3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·k2",
+       "·k3",
+       "·k1"
+      ],
+      [
+       "·først",
+       "·sidst"
+      ],
+      [
+       "·k3",
+       "·k4",
+       "·k2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5c6391ba55b3f48e",
+       "f4e152489411a6c2"
+      ],
+      [
+       "3370baa8c15a83a6",
+       "e1c18549f08d8835",
+       "77b9791415d2ccfc"
+      ],
+      [
+       "f539b2368d0e9471",
+       "ef2f388b8571ba37"
+      ],
+      [
+       "b7c0cfb8fc08745a",
+       "0a317c177e0a409c",
+       "6309bb71d7193339"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·r",
+       "·r"
+      ],
+      [
+       "·k3",
+       "·k1",
+       "·k2"
+      ],
+      [
+       "·sidst",
+       "·først"
+      ],
+      [
+       "·k4",
+       "·k2",
+       "·k3"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-bogstaver-3",
+   "slug": "hele-alfabetet-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "K og D",
+     "type": "G1-719",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "B, d og p: lette at forveksle",
+     "type": "G1-726",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 8,
+     "title": "Lydrette ord: læs og skriv",
+     "type": "G1-330",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 10,
+     "title": "Hvilket bogstav kommer før og efter?",
+     "type": "K-223",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "9890a5e55b5bbab7",
+       "8e40d8b09b073c60"
+      ],
+      [
+       "5d0919a2718dbf5a",
+       "894abb2541e806a0",
+       "3e138522c57663f5"
+      ],
+      [
+       "75e21e30c321a9e0",
+       "d089841f246bd0d3",
+       "98f0151e0ee90f17"
+      ],
+      [
+       "656e9a0871b247d8",
+       "03b5f7336cd49a0b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·z",
+       "·z"
+      ],
+      [
+       "·d",
+       "·p",
+       "·b"
+      ],
+      [
+       "·en",
+       "·en",
+       "·en"
+      ],
+      [
+       "·slut",
+       "·start"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "ed5587bdc3884d2d",
+       "7b4cc433a68f0bc6"
+      ],
+      [
+       "9368b8cc8306a8c8",
+       "80773dd3fba8f7f0",
+       "a6a4f866f94b1ea5"
+      ],
+      [
+       "a159dce55961d88e",
+       "c541a0d957a064d8",
+       "95280d77701aaf53"
+      ],
+      [
+       "8c1ea79e1b9641ee",
+       "e51b8aa4fa48e293"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·z",
+       "·z"
+      ],
+      [
+       "·p",
+       "·d",
+       "·b"
+      ],
+      [
+       "·en",
+       "·en",
+       "·en"
+      ],
+      [
+       "·start",
+       "·slut"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-hoejtlaesning",
+   "slug": "hoejtlaesning-og-boegsnak-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Bogsnak: før, under og efter læsningen",
+     "type": "G1-733",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Personerne i historien",
+     "type": "G1-734",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lyt, og fortæl igen",
+     "type": "G1-735",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "77c7d4c456ebf0ca",
+       "b48202bb3a8876cb"
+      ],
+      [
+       "4f6ff9699f3057b6",
+       "813f9d659931adab"
+      ],
+      [
+       "9b76e3773f181d49",
+       "7c699bb0f1393f26"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·titel",
+       "·titel"
+      ],
+      [
+       "·hvem",
+       "·hvem"
+      ],
+      [
+       "·sidst",
+       "·først"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "34d116a032b909df",
+       "f1c8c86694d4677e"
+      ],
+      [
+       "ec21cf2ddc9ce3b4",
+       "3271a8b0eb96bce2"
+      ],
+      [
+       "a7c318da096b5a2d",
+       "af2f5a58526cf3e6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·titel",
+       "·titel"
+      ],
+      [
+       "·hvem",
+       "·hvem"
+      ],
+      [
+       "·først",
+       "·sidst"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-ord",
+   "slug": "laese-og-stave-ord-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Skift én lyd: sol, sal og sæl",
+     "type": "G1-882",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "To konsonanter først: sko, bro og flag",
+     "type": "G1-715",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Læs ord i bidder",
+     "type": "G1-331",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Skriv ordet med ordbank og bogstavfelter",
+     "type": "G1-301",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "4e230a53abe27c5a",
+       "6ccc8e8dc2f74dcb"
+      ],
+      [
+       "2d665eeee948188d",
+       "7d4d25d864080a9c"
+      ],
+      [
+       "765fb55dbd6df3ac",
+       "622f6bfe7f1346c1"
+      ],
+      [
+       "ddf34d42451393ac",
+       "13916e863f4fe692"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·midt",
+       "·først"
+      ],
+      [
+       "·andet",
+       "·lr"
+      ],
+      [
+       "·tre",
+       "·to"
+      ],
+      [
+       "·fire",
+       "·tre"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "b2984bbf924520d1",
+       "b64a17b5264c1670"
+      ],
+      [
+       "8b11e78af385a9d3",
+       "c5aaee33f3e11b29"
+      ],
+      [
+       "ffcefbc2f4f09742",
+       "51776cb8cee859ad"
+      ],
+      [
+       "cb26ed96b0972c19",
+       "4a32704e8a026cc7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·først",
+       "·midt"
+      ],
+      [
+       "·lr",
+       "·andet"
+      ],
+      [
+       "·to",
+       "·tre"
+      ],
+      [
+       "·tre",
+       "·fire"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-haandskrift",
+   "slug": "haandskrift-grundskrift-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Bogstaver, der driller hånden: store og små",
+     "type": "K-238",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Skriv ord af",
+     "type": "K-311",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4f742e73c3b10849",
+       "ec92ad254900d221",
+       "51d2110b1c1c94c1"
+      ],
+      [
+       "11cb71f857cfc125",
+       "6b54aa47f9698753"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·opad",
+       "·stue",
+       "·nedad"
+      ],
+      [
+       "·mangler",
+       "·byttet"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d880cca85b97b74c",
+       "c6f4133c49227c86",
+       "e9183041328a1fea"
+      ],
+      [
+       "0b0217e417cebc27",
+       "f6aed762c7d0c777"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·opad",
+       "·nedad",
+       "·stue"
+      ],
+      [
+       "·byttet",
+       "·mangler"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "K-239",
+    "level": 2,
+    "taskA": "af:cykel",
+    "taskB": "af:kylling",
+    "points": [
+     {
+      "id": "form",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "linje",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "mellemrum",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da1-dan-vokaler",
+   "slug": "vokallyde-og-dobbeltkonsonant-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Ord på to stavelser: kane, næse og pose",
+     "type": "G1-170",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Lang eller kort vokal?",
+     "type": "G1-729",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Is og fisk: ét bogstav, to lyde",
+     "type": "G1-184",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Hoppe, sokker og kasse: to ens bogstaver",
+     "type": "G1-806",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "699d47877a77a7f8",
+       "7fab1e0aabd4e223",
+       "981f359cf4f46ee5"
+      ],
+      [
+       "f4ce92cf7ec71e4e",
+       "52f2455bf1acbc5f"
+      ],
+      [
+       "ff5eef6adffc1ed2",
+       "903b4595ddd1ef48"
+      ],
+      [
+       "40940e548a54b1e7",
+       "5e84b0c2f4779a5a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·to",
+       "·to",
+       "·to"
+      ],
+      [
+       "·lang",
+       "·lang"
+      ],
+      [
+       "·anden",
+       "·navn"
+      ],
+      [
+       "·to ens",
+       "·en"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ac76df258c49adfc",
+       "bb612353a06bc301",
+       "3db65a8b9e23c4ad"
+      ],
+      [
+       "37f10219e07dcb19",
+       "2b86f125fda90c18"
+      ],
+      [
+       "b5a5775e1a064bce",
+       "ec4be5e48ba88d03"
+      ],
+      [
+       "c6a2bd6e59bd0cd2",
+       "29ccdc649fbdcea0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·to",
+       "·to",
+       "·to"
+      ],
+      [
+       "·lang",
+       "·lang"
+      ],
+      [
+       "·navn",
+       "·anden"
+      ],
+      [
+       "·en",
+       "·to ens"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-blodt-d",
+   "slug": "bloedt-d-ng-og-hyppige-ord-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mad, rød og gade: det bløde d",
+     "type": "G1-183",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ng og nk: seng, ring og bænk",
+     "type": "G1-706",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+     "type": "G1-728",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Diktat: skriv de ord, du hører",
+     "type": "G1-723",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "52030ef879e694f4",
+       "536e9b6ebfb61a35"
+      ],
+      [
+       "bc22ecd1819da7cc",
+       "2ee1dca93e6228e8",
+       "8b784ca7798c3fbf"
+      ],
+      [
+       "59b378c59163a671",
+       "d57c682952ccb159"
+      ],
+      [
+       "9ef1aa520a353ccd",
+       "b66d4dbfe81abe43"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·hårdt",
+       "·blødt"
+      ],
+      [
+       "·ng",
+       "·n",
+       "·nk"
+      ],
+      [
+       "·g",
+       "·a"
+      ],
+      [
+       "·to",
+       "·en"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "710cd5c5d258e6ca",
+       "65addbedd1648bc8"
+      ],
+      [
+       "51a16cb336ff07cd",
+       "21628336bb9ab22c",
+       "acd996c47119d9f9"
+      ],
+      [
+       "a6ce8c7de28206f1",
+       "7051c354c2749f4c"
+      ],
+      [
+       "53be1f42955225d0",
+       "34b6ee0e9a633458"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·blødt",
+       "·hårdt"
+      ],
+      [
+       "·n",
+       "·ng",
+       "·nk"
+      ],
+      [
+       "·a",
+       "·g"
+      ],
+      [
+       "·en",
+       "·to"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-saetninger",
+   "slug": "laese-saetninger-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sætninger med stort bogstav og punktum",
+     "type": "G1-718",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Passer det? Læs og svar",
+     "type": "G1-341",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Hvem, hvad og hvor?",
+     "type": "G1-353",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Hvilket ord mangler?",
+     "type": "G1-350",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    8,
+    9
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "4e127f9d52d5cd72",
+       "756a118d08d46fe4"
+      ],
+      [
+       "f6d4a54d197067c7",
+       "bf9174faa0a786d7"
+      ],
+      [
+       "9335163ba9d85b82",
+       "fd864fddbc3ddf67",
+       "ca351a63ad09235f"
+      ],
+      [
+       "fb3e52f5a2810650",
+       "6f8a22dee44a6db6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·forkert",
+       "·rigtigt"
+      ],
+      [
+       "·Hvem",
+       "·Hvor",
+       "·Hvad"
+      ],
+      [
+       "·w",
+       "·w"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9b3e2a2326a8d2fe",
+       "539886730fa96712"
+      ],
+      [
+       "8ff87cc725920fa2",
+       "2b1a9ee23078dabc"
+      ],
+      [
+       "2e6b2657ad7a7d75",
+       "9c6a17f41f22f428",
+       "a29b0fdbfcc15727"
+      ],
+      [
+       "a880db2ab534892f",
+       "0c3516b7b33d2091"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·s",
+       "·s"
+      ],
+      [
+       "·rigtigt",
+       "·forkert"
+      ],
+      [
+       "·Hvor",
+       "·Hvem",
+       "·Hvad"
+      ],
+      [
+       "·w",
+       "·w"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-historier",
+   "slug": "laese-smaa-historier-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Hvad sker der bagefter?",
+     "type": "G1-400",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Begyndelse, midte og slutning",
+     "type": "G1-401",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Læs en kort historie, og find svaret",
+     "type": "G1-739",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Ord for følelser i historien",
+     "type": "G1-582",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    7,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c1393f4103ed935d",
+       "10e56e2728db39fd"
+      ],
+      [
+       "344bc98aadc1de03",
+       "2e0512ae1266a24a"
+      ],
+      [
+       "de4ec695bbf3c200",
+       "0806aa663c36492a"
+      ],
+      [
+       "170e60ec36c5ce14",
+       "a725f00af8483d56"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·t",
+       "·t"
+      ],
+      [
+       "·sidst",
+       "·først"
+      ],
+      [
+       "·hvad",
+       "·hvor eller hvem"
+      ],
+      [
+       "·f",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e6f7b62b091e985c",
+       "0f73669ec3b113cb"
+      ],
+      [
+       "22dffad98d5b1455",
+       "b46483ae42bafa06"
+      ],
+      [
+       "e18a0159e806f602",
+       "31d96b02410dfdc4"
+      ],
+      [
+       "0ada977d3b7efd10",
+       "d5e1c1818f47a5e0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·t",
+       "·t"
+      ],
+      [
+       "·først",
+       "·sidst"
+      ],
+      [
+       "·hvor eller hvem",
+       "·hvad"
+      ],
+      [
+       "·f",
+       "·f"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-skrive",
+   "slug": "skrive-tekster-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mellemrum mellem ordene",
+     "type": "G1-730",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Skriv en liste og en seddel",
+     "type": "G1-741",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Læs højt, og skriv mere",
+     "type": "G1-742",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "42801c8fa96af7d5",
+       "594f8eb5ba17687b"
+      ],
+      [
+       "6c8a25ecfd2111b5",
+       "fe87c68656afe6b8"
+      ],
+      [
+       "7e412a6fd2578d21",
+       "57d4cc54488faf9a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·til",
+       "·fra"
+      ],
+      [
+       "·stort",
+       "·punktum"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "cc32aaec2c465205",
+       "b464038809aaf6c0"
+      ],
+      [
+       "1ba572f7252fb7a4",
+       "d44602378fa4d0f7"
+      ],
+      [
+       "ae392483201ff30a",
+       "6c27b3742d1a25fc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "·m",
+       "·m"
+      ],
+      [
+       "·fra",
+       "·til"
+      ],
+      [
+       "·punktum",
+       "·stort"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-708",
+    "level": 2,
+    "taskA": "videre:egern",
+    "taskB": "videre:and",
+    "points": [
+     {
+      "id": "historie",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "læses",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "tegn",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "da1-dan-fakta",
+   "slug": "laese-og-skrive-fakta-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Historie eller fagtekst?",
+     "type": "G1-744",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Læs en fagtekst om et dyr",
+     "type": "G1-745",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Overskrift, billede og billedtekst",
+     "type": "G1-746",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Skilte og sedler: skrift, der siger noget",
+     "type": "G1-970",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c216a8082b2e1097",
+       "8d2f6b8ab1158c85"
+      ],
+      [
+       "1d88da2b0a59db38",
+       "c2c269322e0ea858"
+      ],
+      [
+       "7c378845b70149a9",
+       "c6af3dfa5721070f"
+      ],
+      [
+       "43d9e804423e32d2",
+       "5c99f1f5d1261e41"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·fagtekst",
+       "·historie"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·s",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "5232816b330174a2",
+       "8eda2daf3d4c4bb6"
+      ],
+      [
+       "387d2b11e58a5842",
+       "99d9196a66cc3730"
+      ],
+      [
+       "bcaf380e95c67be0",
+       "11b99f4d45ed5e3d"
+      ],
+      [
+       "8b4fa587a238f862",
+       "12f5188ce21fd475"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "·historie",
+       "·fagtekst"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·o",
+       "·o"
+      ],
+      [
+       "·s",
+       "·s"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-ordene",
+   "slug": "modsaetninger-synonymer-og-flertal-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Modsætninger",
+     "type": "G1-307",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Fællesord: hvad hører sammen?",
+     "type": "G2-651",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Én og flere",
+     "type": "K-302",
+     "tasks": 3
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "En eller et?",
+     "type": "K-288",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "da2ec60ae93c0d2f",
+       "82c8ceea04b552d9",
+       "46555fc258ac859f"
+      ],
+      [
+       "4d057105f1fa3618",
+       "0d8c8a113349c0ec"
+      ],
+      [
+       "5acd79d64219367d",
+       "90e7d4819f9d71bb",
+       "9f212838ac68095e"
+      ],
+      [
+       "b25b574a1237e3a2",
+       "e7dd552dd18189d9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·m",
+       "·m",
+       "·m"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·flere a",
+       "·flere b",
+       "·en"
+      ],
+      [
+       "·et",
+       "·en"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "ccc87096c3493c41",
+       "02049799f234ec89",
+       "c821582171a144cc"
+      ],
+      [
+       "c5435fa7616ae9f2",
+       "c13def28999cf979"
+      ],
+      [
+       "44a682e2ab5e48d7",
+       "e81e888b81e59227",
+       "9498bceeb2231edb"
+      ],
+      [
+       "bf13c1abe58f3b65",
+       "2ae0b0e801b378ef"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "·m",
+       "·m",
+       "·m"
+      ],
+      [
+       "·f",
+       "·f"
+      ],
+      [
+       "·flere a",
+       "·en",
+       "·flere b"
+      ],
+      [
+       "·en",
+       "·et"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "da1-dan-leg",
+   "slug": "leg-med-sproget-1-klasse",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Gåder: læs, gæt, og skriv din egen",
+     "type": "G1-003",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Skriv et kort til en, du holder af",
+     "type": "G1-006",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Program til klassens sommerfest",
+     "type": "G1-007",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f9a66732bb18ad95",
+       "796d1a4d00ed18f1"
+      ],
+      [
+       "11c700fcd8452d4b",
+       "5fd737a4ae2798da"
+      ],
+      [
+       "4cd61726b207857f",
+       "4ee1d3a19b49852d"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·g",
+       "·g"
+      ],
+      [
+       "·h",
+       "·h"
+      ],
+      [
+       "·bagefter",
+       "·hvad"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "7b022aefb929ef4f",
+       "f2989af94748ceb4"
+      ],
+      [
+       "8a75159e3899ee42",
+       "4aad11a74819c2a9"
+      ],
+      [
+       "3863ef2ae5f26cde",
+       "276e57e7eb0d25b9"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "·g",
+       "·g"
+      ],
+      [
+       "·h",
+       "·h"
+      ],
+      [
+       "·hvad",
+       "·bagefter"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G1-692",
+    "level": 2,
+    "taskA": "sig:sky",
+    "taskB": "sig:remse",
+    "points": [
+     {
+      "id": "husker",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stemme",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "krop",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
   }
  ]
 }

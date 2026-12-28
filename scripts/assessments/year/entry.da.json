@@ -2,6 +2,14 @@
  "$comment": "The lessons the Danish entry checks ask (what a child brings from the year before): points.<subject> = lesson keys \"K:position-words\" or \"K:position-words#lesson-id\"; byGrade.<grade>.<subject> overrides them for one grade. The drafter stops at a subject without a list.",
  "points": {},
  "byGrade": {
+  "1": {
+   "literacy": [
+    "1:rhyming",
+    "1:syllables-split",
+    "1:phoneme-boxes",
+    "1:letter-sound-intro"
+   ]
+  },
   "K": {
    "literacy": [
     "K:listening-to-noises",

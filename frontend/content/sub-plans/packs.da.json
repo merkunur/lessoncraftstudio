@@ -3461,6 +3461,3466 @@
      }
     }
    ]
+  },
+  {
+   "id": "dadan1-early",
+   "slug": "vikartime-dansk-1-klasse-efterar",
+   "status": "live",
+   "grade": "1",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: efterår",
+   "metaTitle": "Vikartime i dansk til 1. klasse, efterår",
+   "metaDescription": "Vikartime i dansk til 1. klasse, efterår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Tegn efter i kvadratnet",
+     "instruction": "Se godt på billedet til venstre. Farvelæg de samme felter i det tomme kvadratnet, så billedet bliver magen til det til venstre.",
+     "core": "tegn-efter-i-kvadratnet-k286-3",
+     "spare": true,
+     "together": "Hvem mangler? Alle lukker øjnene. Rør let ved en elevs skulder; den elev går stille hen bag en reol eller en tavle. »Hvem er væk?« Fortæl ikke, hvordan eleven ser ud, før nogen har spurgt. Tag det fire gange.",
+     "script": {
+      "say": "»Lav en kopi af billedet. Tæl felterne, og farv de samme.«",
+      "first": "Begynd i øverste række. Hvor mange felter er tomme, før det første farvede kommer? Farv det samme sted i det andet net.",
+      "stuck": "Læg en lineal eller en strimmel papir under den række, eleven arbejder med."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Rimord eller ej? Rimer de to ord?",
+     "instruction": "Sig navnene på begge billeder højt. Rimer de to ord, så sæt ring om fluebenet. Rimer de ikke, så sæt ring om krydset.",
+     "core": "rimord-k352",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge.",
+     "hard": "rimord-svaer-k352-13-us",
+     "easy": "rimord-let-k352-10-us",
+     "script": {
+      "say": "»Hus og mus rimer. De lyder ens til sidst. I dag er I dommere: Rimer de to ord, eller rimer de ikke?«",
+      "first": "Sig fire par højt, før arkene deles ud: »hue – due«, »bil – bog«. Eleverne viser med armene, om det rimer. Tag så det første felt sammen: Sig begge ord, og lyt efter slutningen.",
+      "stuck": "Sig de to ord langsomt lige efter hinanden, og hold på den sidste del. Lyder den ens? Kender eleven ikke et billede, siger du ordet."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Sortér i grupper",
+     "instruction": "Tegn en streg fra hvert billede til den gruppe, det hører til.",
+     "core": "ordforraad-k235-3",
+     "script": {
+      "say": "»Alle tingene hører til i en gruppe. Hvad har de til fælles?«",
+      "first": "Læs navnene på grupperne op, og lad eleverne nævne en ting til hver. Sæt ord på billederne på arket, og træk den første streg sammen.",
+      "stuck": "Lad eleven sige: »Det er en slags …« Det sidste ord er gruppen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-dyr-k044",
+     "spare": true,
+     "together": "Læs en billedbog med dyr. Hver gang et dyr dukker op, siger alle dets lyd, men kun så højt som en hvisken. Find på en lyd til de dyr, der ikke siger noget. Slut med den stilleste lyd.",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-middle",
+   "slug": "vikartime-dansk-1-klasse-vinter",
+   "status": "live",
+   "grade": "1",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: vinter",
+   "metaTitle": "Vikartime i dansk til 1. klasse, vinter",
+   "metaDescription": "Vikartime i dansk til 1. klasse, vinter: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl ved dammen",
+     "instruction": "Sæt en ring om de 7 fejl, 4 i det venstre billedpar og 3 i det højre, og sæt kryds i en boks under parret for hver fejl.",
+     "core": "find-fem-fejl-g1412",
+     "spare": true,
+     "together": "Tyve ord om sne: Tegn en stor sky på tavlen. »Hvilke ord tænker I på, når I hører ordet vinter?« Skriv alt det op, eleverne siger, uden at rette. Læs ordene sammen, og sæt ring om de tre, der er bedst at høre på.",
+     "script": {
+      "say": "»To billeder ligner hinanden, men ikke helt. Hvor mange fejl skal I finde? Læs det i opgaven.«",
+      "first": "Læs opgaven sammen, og find den første fejl i fællesskab. Vis, hvordan man leder: øverst til venstre og så hen ad.",
+      "stuck": "Dæk halvdelen af begge billeder til. Så er der mindre at se på ad gangen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-343",
+     "title": "Sortér rimordene",
+     "instruction": "Sig, hvad hvert billede i banken hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det.",
+     "core": "rimord-g1343-2-us",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe.",
+     "hard": "rimord-svaer-g1343-14-us",
+     "easy": "rimord-let-g1343-11-us",
+     "script": {
+      "say": "»De store billeder leder efter rim. Sig ordene i banken, og find ud af, hvor de hører til.«",
+      "first": "Sæt ord på alle billederne højt, de store først. Find ét rim sammen, og skriv ordet på linjen under det store billede. På nogle ark er der billeder, som ikke rimer på noget; så står det i opgaven.",
+      "stuck": "Lad eleven sige det store ord og så ét ord fra banken ad gangen. Skriver eleven ordet, som det lyder, er det fint."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-311",
+     "title": "Skriv ordet af to gange",
+     "instruction": "Ingen stiplede bogstaver: Se ordet på kortet, og skriv det af to gange.",
+     "core": "skriv-ordene-efter-diverse-k311-153",
+     "hard": "skriv-ordene-efter-svaer-uddannelse-sh-k311-214",
+     "easy": "skriv-ordene-efter-let-toj-k311-33",
+     "script": {
+      "say": "»I dag er I kopimaskiner. Se på ordet, sig det, og skriv det af, så det ligner.«",
+      "first": "Vis det med ét ord på tavlen: se på hele ordet, sig det højt, skriv det, og tjek bogstav for bogstav. Eleverne skriver hvert ord to gange. Den pæneste får en lille prik.",
+      "stuck": "Lad eleven skrive to bogstaver ad gangen og sige dem imens. Ét ord, der er skrevet med omhu, er bedre end fire hurtige."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp orangutangen med at finde banantræet",
+     "instruction": "Se først på hele labyrinten. Tegn derefter orangutangens vej hen til banantræet.",
+     "core": "labyrintopgaver-g1420",
+     "spare": true,
+     "together": "Lyset slukkes: Sluk lyset, hvis det er i orden for alle, og læs eller fortæl et kort eventyr med rolig stemme. Tænd igen, og lad eleverne fortælle det tilbage: Hvad skete der først, og hvad skete der til sidst?",
+     "script": {
+      "say": "»Se på hele labyrinten, før I tegner. Hvor ender vejene blindt?«",
+      "first": "Følg vejen med fingeren først. Når den når frem, kommer blyanten på.",
+      "stuck": "Begynd ved målet, og find vejen tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-late",
+   "slug": "vikartime-dansk-1-klasse-forar",
+   "status": "live",
+   "grade": "1",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: forår",
+   "metaTitle": "Vikartime i dansk til 1. klasse, forår",
+   "metaDescription": "Vikartime i dansk til 1. klasse, forår: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Hvor mange fejl kan du finde?",
+     "instruction": "Sæt en ring om hver fejl i det nederste billede (noget kan også være væk), og skriv i boksen, hvor mange fejl du fandt.",
+     "core": "find-fem-fejl-g1413",
+     "spare": true,
+     "together": "Reporteren på gulvet: En elev går langsomt hen over gulvet og gør noget: løfter en stol, vinker, sætter sig. En anden fortæller, hvad der sker, som i en fodboldkamp: »Nu løfter han en stol!« Byt roller.",
+     "script": {
+      "say": "»Denne gang siger arket ikke, hvor mange fejl der er. I må selv lede, til I er sikre.«",
+      "first": "Find én fejl sammen, og husk, at noget også kan være væk. Eleverne leder to og to og skriver til sidst, hvor mange de fandt.",
+      "stuck": "Tag én ting på billedet ad gangen: »Er den også her? Ser den ens ud?«"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-338",
+     "title": "Læs og sæt ring",
+     "instruction": "Læs hver sætning. Find det eller de billeder, den nævner, i rækken, og tegn en ring om dem. Sæt så kryds i den lille kasse.",
+     "core": "laes-og-goer-legetoj-g1338-3",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden.",
+     "hard": "laes-og-goer-svaer-bondegardsdyr-g1338-2",
+     "easy": "laes-og-goer-let-legetoj-g1338-2",
+     "script": {
+      "say": "»Læs hele sætningen, og gør så præcis, hvad der står. Er det én eller alle?«",
+      "first": "Læs den første sætning i kor. Hvad skal der ring om? Find det i rækken, sæt ring, og sæt kryds i den lille kasse, når det er gjort. Se efter, om sætningen nævner én ting eller flere.",
+      "stuck": "Lad eleven læse sætningen, dække den til og sige, hvad der skulle gøres. Er et ord for langt, så del det i stavelser sammen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282",
+     "title": "Sæt ordene i rækkefølge: med hjælp",
+     "instruction": "Brug det store bogstav og tegnet til sidst til at sætte ordene i rækkefølge. Skriv sætningen på linjen.",
+     "core": "byg-saetninger-toj-sh-g1282-4",
+     "hard": "byg-saetninger-svaer-toj-sh-g1282-2",
+     "easy": "byg-saetninger-let-havliv-sh-g1282-2",
+     "script": {
+      "say": "»Ordene er blandet, men der er hjælp: Det første ord har stort bogstav, og det sidste har et punktum.«",
+      "first": "Skriv »sover. Katten« på tavlen. Hvilket ord kommer først, og hvordan kan man se det? Tag den første sætning på arket sammen: Find begyndelsen, find slutningen, og prøv resten højt.",
+      "stuck": "Lad eleven sige ordene i to forskellige rækkefølger. Den, der lyder som rigtigt dansk, er den rigtige."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg stranden",
+     "instruction": "Tegn krabbens vej hen til sandslottet, og farvelæg hele vejen. Farvelæg så strandbilledet.",
+     "core": "labyrintopgaver-k413",
+     "spare": true,
+     "together": "Læs udenfor eller ved vinduet: Tag en bog med derhen, og læs højt. Stop tre gange, og lad alle lytte: Hvad kan I høre lige nu? Læs resten, og lad eleverne vælge en side, de vil høre igen.",
+     "script": {
+      "say": "»Find vejen, og farv den. Bagefter må I farve resten af billedet.«",
+      "first": "Følg vejen med fingeren sammen. Farv den hele vejen, før nogen begynder på billedet.",
+      "stuck": "Dæk en del af labyrinten til, og tag den bid for bid."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-1",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 1",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 1",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 1: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "instruction": "Sæt en ring om de 7 fejl, 4 i det venstre billedpar og 3 i det højre, og sæt kryds i en boks under parret for hver fejl.",
+     "core": "find-fem-fejl-g1412-10",
+     "spare": true,
+     "together": "Navnet får en bevægelse: Stå i rundkreds. Sig dit navn, og lav en bevægelse til: »Jeg hedder Anna«, og så et hop. Alle siger navnet og hopper. Tag kredsen rundt. Den, der hellere vil, siger navnet uden bevægelse.",
+     "script": {
+      "say": "»To billeder ligner hinanden, men ikke helt. Hvor mange fejl skal I finde? Læs det i opgaven.«",
+      "first": "Læs opgaven sammen, og find den første fejl i fællesskab. Vis, hvordan man leder: øverst til venstre og så hen ad.",
+      "stuck": "Dæk halvdelen af begge billeder til. Så er der mindre at se på ad gangen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Rimord eller ej? Rimer de to ord?",
+     "instruction": "Sig navnene på begge billeder højt. Rimer de to ord, så sæt ring om fluebenet. Rimer de ikke, så sæt ring om krydset.",
+     "core": "rimord-k352-2-us",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden.",
+     "hard": "rimord-svaer-k352-14-us",
+     "easy": "rimord-let-k352-11-us",
+     "script": {
+      "say": "»Hus og mus rimer. De lyder ens til sidst. I dag er I dommere: Rimer de to ord, eller rimer de ikke?«",
+      "first": "Sig fire par højt, før arkene deles ud: »hue – due«, »bil – bog«. Eleverne viser med armene, om det rimer. Tag så det første felt sammen: Sig begge ord, og lyt efter slutningen.",
+      "stuck": "Sig de to ord langsomt lige efter hinanden, og hold på den sidste del. Lyder den ens? Kender eleven ikke et billede, siger du ordet."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Billedserie: nummerér billederne",
+     "instruction": "Se, hvad der ændrer sig i hver historie, og skriv tallene i felterne, så billederne kommer i den rigtige rækkefølge.",
+     "core": "billedserier-k379",
+     "hard": "billedserier-svaer-k379-12",
+     "easy": "billedserier-let-k379-7",
+     "script": {
+      "say": "»Billederne er blandet. Hvad skete først? Læg historien i orden med tal.«",
+      "first": "Se på den første historie sammen. Lad to elever fortælle, hvad der har ændret sig fra billede til billede. Find begyndelsen, og skriv 1. Så kommer resten.",
+      "stuck": "Peg på to billeder: »Hvilket af dem kom først? Hvordan kan du se det?« Fortæl hele historien højt til sidst."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp kaninen med at finde kålen",
+     "instruction": "Se først på hele labyrinten. Tegn derefter kaninens vej hen til kålen.",
+     "core": "labyrintopgaver-g1420-6",
+     "spare": true,
+     "together": "Læs en billedbog fra klassens hylde. Vis forsiden først: »Hvad tror I, den handler om?« Læs roligt, og stop ét sted: »Hvad sker der nu?« Når bogen er slut, siger eleverne, om de gættede rigtigt.",
+     "script": {
+      "say": "»Se på hele labyrinten, før I tegner. Hvor ender vejene blindt?«",
+      "first": "Følg vejen med fingeren først. Når den når frem, kommer blyanten på.",
+      "stuck": "Begynd ved målet, og find vejen tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-2",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 2",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 2",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 2: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "title": "Tegn en frø ved dammen",
+     "instruction": "Følg trinnene, og tegn så frøen i den tomme dam i billedet.",
+     "core": "tegn-trin-for-trin-g1417",
+     "spare": true,
+     "together": "Hvad er der i tasken? Vis en lukket taske eller kasse. Giv tre spor til en ting i den: »Den er lang. Den er af træ. Man skriver med den.« Eleverne gætter. Bagefter lægger en elev en ny ting i, mens de andre lukker øjnene.",
+     "script": {
+      "say": "»Der mangler noget på billedet. Lær at tegne det, og sæt det så ind.«",
+      "first": "Tag det første trin sammen med lette streger. Når eleverne har øvet sig, vælger de en tom plads på billedet og tegner dér.",
+      "stuck": "Lad eleven tegne trinnene på et løst stykke papir først."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:count-syllables",
+     "type": "K-233",
+     "title": "Tæl stavelserne",
+     "instruction": "Skriv, hvor mange stavelser du hører i hvert ord.",
+     "core": "sproglig-opmaerksomhed-k233",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden.",
+     "script": {
+      "say": "»Alle ord har stavelser. Klap dem: ka-nin. To klap, to stavelser.«",
+      "first": "Klap fem ting i lokalet sammen: stol, tav-le, vin-due, gar-din, vi-ske-læ-der. Sig så ordet til det første billede, klap det, og skriv tallet. Det er lydene i munden, der tæller, ikke bogstaverne.",
+      "stuck": "Læg en flad hånd under elevens hage, hvis det er i orden, eller lad eleven gøre det selv. Hagen falder én gang for hver stavelse."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-418",
+     "title": "Stien op til døren",
+     "instruction": "Tegn efter alle de stiplede streger, så haven bliver færdig, fra solen og skyen ned til stien og kaninen.",
+     "core": "tegn-efter-stregerne-k418",
+     "hard": "tegn-efter-stregerne-svaer-k418-12",
+     "easy": "tegn-efter-stregerne-let-k418-2",
+     "script": {
+      "say": "»Billedet er kun halvt færdigt. Følg stregerne roligt, og se, hvad der kommer frem.«",
+      "first": "Følg den første streg med fingeren i luften sammen. Hvor begynder den, og hvor ender den? Sid godt, og hold løst på blyanten. Bagefter må billedet farvelægges.",
+      "stuck": "Lad eleven tage én streg ad gangen og holde en pause imellem. Det gør ikke noget, at stregen ryster."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-former-k044",
+     "spare": true,
+     "together": "Stemmeleg: Sig »godmorgen«, så det lyder træt, glad og hemmeligt. Eleverne siger det efter. Så vælger de selv en måde. Slut med at sige »farvel og tak« så stille, at kun kredsen kan høre det.",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-3",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 3",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 3",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 3: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun kendt stof fra 0. klasse. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Tegn efter i kvadratnet",
+     "instruction": "Se godt på billedet til venstre. Farvelæg de samme felter i det tomme kvadratnet, så billedet bliver magen til det til venstre.",
+     "core": "tegn-efter-i-kvadratnet-k286-6",
+     "spare": true,
+     "together": "Kun ét ord: Fortæl, hvad du ser gennem vinduet, i én sætning. Så siger eleverne ét ord hver om det samme: »sky«, »cykel«, »træt«. Saml ti ord. Kan nogen bruge to af dem i en ny sætning?",
+     "script": {
+      "say": "»Lav en kopi af billedet. Tæl felterne, og farv de samme.«",
+      "first": "Begynd i øverste række. Hvor mange felter er tomme, før det første farvede kommer? Farv det samme sted i det andet net.",
+      "stuck": "Læg en lineal eller en strimmel papir under den række, eleven arbejder med."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235",
+     "title": "Sortér i grupper",
+     "instruction": "Tegn en streg fra hvert billede til den gruppe, det hører til.",
+     "core": "ordforraad-k235-4",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop.",
+     "script": {
+      "say": "»Alle tingene hører til i en gruppe. Hvad har de til fælles?«",
+      "first": "Læs navnene på grupperne op, og lad eleverne nævne en ting til hver. Sæt ord på billederne på arket, og træk den første streg sammen.",
+      "stuck": "Lad eleven sige: »Det er en slags …« Det sidste ord er gruppen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-232",
+     "title": "Rim-par",
+     "instruction": "Tegn en streg fra hvert billede til det billede, der rimer på det.",
+     "core": "sproglig-opmaerksomhed-k232",
+     "script": {
+      "say": "»Hvert billede har en makker, som rimer. Sig ordene højt, og find dem, der hører sammen.«",
+      "first": "Sæt ord på alle billederne sammen, for ét forkert navn ødelægger rimet. Find det første par i fællesskab, og træk stregen. Så arbejder eleverne to og to med resten.",
+      "stuck": "Lad eleven sige det første ord og så prøve det med hvert af de andre billeder: »Rimer de to?« Det ord, der klinger ens til sidst, er makkeren."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg ørkenen",
+     "instruction": "Tegn kamelens vej hen til pyramiden, og farvelæg hele vejen. Farvelæg så ørkenbilledet.",
+     "core": "labyrintopgaver-k413-9",
+     "spare": true,
+     "together": "Syng en sang, klassen kan. Syng den igen, men lad ét ord være væk hver gang, og klap i stedet. Lad eleverne vælge ordet. Tredje gang er der to ord væk. Hvor mange kan I klare?",
+     "script": {
+      "say": "»Find vejen, og farv den. Bagefter må I farve resten af billedet.«",
+      "first": "Følg vejen med fingeren sammen. Farv den hele vejen, før nogen begynder på billedet.",
+      "stuck": "Dæk en del af labyrinten til, og tag den bid for bid."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-4",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 4",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 4",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 4: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Find tre fejl: Tiger i junglen",
+     "instruction": "Find de 3 store fejl i det nederste billede, sæt en ring om dem, og sæt kryds i de 3 bokse.",
+     "core": "find-fem-fejl-k397-19",
+     "spare": true,
+     "together": "Følg min finger: Skriv et stort S på tavlen, og sig lyden længe: sss. Alle tegner S i luften, på låret og i håndfladen. Gør det samme med O, L og I. Til sidst tegner du et af dem i luften uden lyd, og eleverne siger, hvilket det er.",
+     "script": {
+      "say": "»Der er lavet fejl i det nederste billede. De er store. Kan I finde dem?«",
+      "first": "Fortæl, hvad I ser på det øverste billede. Se så på det nederste, og find den første fejl sammen. Sæt kryds i en boks for hver.",
+      "stuck": "Dæk den nederste halvdel af begge billeder til, og sammenlign resten."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:retell-beginning-middle-end",
+     "type": "K-941",
+     "title": "Fortæl eventyret igen: Pandekagen",
+     "instruction": "Lyt til eventyret. Hvad sker der først? Skriv tal ved billederne.",
+     "core": "billedserier-k941",
+     "hard": "billedserier-svaer-k941-11",
+     "easy": "billedserier-let-k941-6",
+     "script": {
+      "say": "»Jeg fortæller et eventyr. Bagefter skal I huske, hvad der skete først, og hvad der skete til sidst.«",
+      "first": "Læs eller fortæl eventyret roligt; det står på siden »Til den voksne«. Fortæl det igen sammen, hvor eleverne siger, hvad der kommer nu. Så skriver de tallene ved billederne.",
+      "stuck": "Find det første og det sidste billede først. Så er der kun midten tilbage."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-710",
+     "title": "S, O, L og I: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene.",
+     "core": "ugens-bogstav-g1710-3",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem.",
+     "hard": "ugens-bogstav-svaer-g1710-12",
+     "easy": "ugens-bogstav-let-g1710-7",
+     "script": {
+      "say": "»Kender I bogstaverne s, o, l og i? I dag lytter I efter dem, skriver dem og læser ord med dem.«",
+      "first": "Skriv de fire bogstaver på tavlen, og sig lydene sammen: sss, ooo, lll, iii. Tag den første opgave i fællesskab. Skal klassen lytte efter ord, står de på siden »Til læreren«; sig dem roligt to gange.",
+      "stuck": "Sig lyden længe, og lad eleven se på din mund. Sig så ordet igen: Kommer lyden først, sidst eller et sted midt i?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Hvad er det?",
+     "instruction": "Kun en del af billedet ses. Sæt ring om hele billedet, som delen hører til.",
+     "core": "find-forskellen-tilbehor-k069-3",
+     "spare": true,
+     "together": "Tegn, hvad jeg siger: Alle har et stykke papir. »Tegn et hus. Tegn et træ ved siden af. Sæt en fugl på taget.« Se på tegningerne sammen. De er alle sammen forskellige, og alle er rigtige, når de tre ting er med.",
+     "script": {
+      "say": "»Vi ser kun en lille del. Hvad er det en del af?«",
+      "first": "Dæk en ting i lokalet, så kun hjørnet kan ses, og lad eleverne gætte. Se så på den første del på arket: farve, form, kant.",
+      "stuck": "Lad eleven sige, hvad den ser: »Den er rund og har striber.« Find så det hele billede, der har det samme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-5",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 5",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 5",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 5: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Tegn en fisk ud fra enkle former",
+     "instruction": "Tegn oven på de stiplede former i boksen, og tegn så billedet færdigt med de nye streger fra hvert trin.",
+     "core": "tegn-trin-for-trin-k401-10",
+     "spare": true,
+     "together": "Løgn eller sandt? Sig noget om lokalet: »Der er en giraf under bordet.« »Der hænger en jakke ved døren.« Eleverne rejser sig, når det er sandt, og bliver siddende, når det ikke er. Efter seks sætninger finder eleverne selv på.",
+     "script": {
+      "say": "»Mange ting er lavet af cirkler og firkanter. Se, hvordan de bliver til et billede.«",
+      "first": "Tegn oven på de stiplede former først. Se så på det næste trin: Hvilke streger er nye?",
+      "stuck": "Lad eleven sige, hvilken form der kommer nu: rund, lang eller spids."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:problem-and-solution",
+     "type": "K-942",
+     "title": "Hvad er problemet, og hvordan løser de det?",
+     "instruction": "Hvilken løsning er god? Sæt ring om tallet.",
+     "core": "billedserier-k942",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen.",
+     "hard": "billedserier-svaer-k942-11",
+     "easy": "billedserier-let-k942-6",
+     "script": {
+      "say": "»I hver historie er der noget, der driller. Hvad kan man gøre ved det?«",
+      "first": "Læs den første historie fra siden »Til den voksne«. Spørg: »Hvad er problemet?« Lad eleverne komme med løsninger, før de ser på svarene på arket.",
+      "stuck": "Tag ét svar ad gangen: »Ville det hjælpe?« Lad eleven sige hvorfor."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-422",
+     "title": "Ned, hen og på skrå",
+     "instruction": "Se på pilen over hver kolonne. Tegn efter billederne: først ned, så hen og til sidst på skrå.",
+     "core": "tegn-efter-stregerne-k422",
+     "hard": "tegn-efter-stregerne-svaer-k422-12",
+     "easy": "tegn-efter-stregerne-let-k422-2",
+     "script": {
+      "say": "»Tre slags streger: ned, hen og på skrå. Pilen viser, hvilken vej blyanten kører.«",
+      "first": "Tegn de tre streger i luften med hele armen. Se så på pilen over den første kolonne, og tag den sammen. Følg hele kolonnen, før I går til den næste.",
+      "stuck": "Sig retningen højt, mens stregen bliver tegnet: »neeed«. Lad papiret ligge stille med den anden hånd."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hjælp myren hen til hindbærret",
+     "instruction": "Hjælp myren ned og op gennem gangene hen til hindbærret. Tegn en streg langs vejen.",
+     "core": "labyrintopgaver-g1421",
+     "spare": true,
+     "together": "Bogen på hovedet: Hold en bog forkert, og begynd at »læse« bagfra. Eleverne retter dig: Hvor er forsiden? Hvor begynder man? Hvilken vej går linjerne? Læs så bogen rigtigt, og lad en elev bladre.",
+     "script": {
+      "say": "»Op og ned gennem gangene. Find vejen helt hen til målet.«",
+      "first": "Find start og mål sammen. Følg gangene med fingeren, før der bliver tegnet.",
+      "stuck": "Sæt en lille prik, hver gang vejen deler sig. Så er det let at gå tilbage dertil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-6",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 6",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 6",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 6: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Hvor mange fejl kan du finde?",
+     "instruction": "Sæt en ring om hver fejl i det nederste billede (noget kan også være væk), og skriv i boksen, hvor mange fejl du fandt.",
+     "core": "find-fem-fejl-g1413-10",
+     "spare": true,
+     "together": "Ord på tavlen: Skriv »sol«, »ris« og »lam« på tavlen. Læs dem sammen lyd for lyd. En elev peger på et af ordene uden at sige noget, og de andre læser det. Skriv så »mos« ved siden af, og lad eleverne finde ud af, hvad der står.",
+     "script": {
+      "say": "»Denne gang siger arket ikke, hvor mange fejl der er. I må selv lede, til I er sikre.«",
+      "first": "Find én fejl sammen, og husk, at noget også kan være væk. Eleverne leder to og to og skriver til sidst, hvor mange de fandt.",
+      "stuck": "Tag én ting på billedet ad gangen: »Er den også her? Ser den ens ud?«"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:word-picture-match",
+     "type": "G1-713",
+     "title": "Læs de første ord",
+     "instruction": "Læs ordene, og vælg det, der passer til billedet.",
+     "core": "lydrette-ord-g1713-3",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret.",
+     "hard": "lydrette-ord-svaer-g1713-12",
+     "easy": "lydrette-ord-let-g1713-7",
+     "script": {
+      "say": "»I kan læse rigtige ord nu. Tag én lyd ad gangen, og træk dem sammen.«",
+      "first": "Skriv »is« og »sol« på tavlen, og læs dem sammen med fingeren under. Læs så det første ord på arket i kor, før I ser på billederne. Er der ord til at skrive efter dig, står de på siden »Til læreren«.",
+      "stuck": "Dæk de sidste bogstaver til, og lad eleven begynde med to lyde. Tag så resten med. Gætter eleven ud fra billedet, så peg på det første bogstav."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:count-syllables",
+     "type": "K-234",
+     "title": "Sortér efter stavelser",
+     "instruction": "Tegn en streg fra hvert billede til antallet af stavelser.",
+     "core": "sproglig-opmaerksomhed-k234",
+     "script": {
+      "say": "»Nu skal billederne i kasse efter stavelser. Klap ordet først. Hvor mange blev det?«",
+      "first": "Klap tre ord med én, to og tre stavelser: »is«, »kage«, »fødselsdag«. Tag så det første billede på arket sammen, og træk stregen til tallet.",
+      "stuck": "Lad eleven gå ordet hen over gulvet, et skridt for hver stavelse, og tælle skridtene."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Ens og forskellig",
+     "instruction": "Se på hver række. Sæt ring om billedet, der er anderledes.",
+     "core": "find-forskellen-dyr-k039",
+     "spare": true,
+     "together": "En ting jeg lærte: Kast en blød bold rundt i kredsen. Den, der griber, siger et ord eller et bogstav, som klassen har arbejdet med i dag. Den, der ikke har lyst, kaster bare videre. Sig til sidst alle bogstaverne i kor.",
+     "script": {
+      "say": "»I hver række er der ét billede, der ikke er som de andre. Hvad er anderledes?«",
+      "first": "Tag den første række sammen. Den, der har fundet det, siger, hvad forskellen er, og ikke kun hvilket billede.",
+      "stuck": "Lad eleven pege på det første billede og så spørge ved hvert af de andre: »Er du ens?«"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-7",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 7",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 7",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 7: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "title": "Sæt trinnene i rækkefølge: tegn en ugle",
+     "instruction": "Trinnene er blandet: Skriv 1 til 5 i boksene ved siden af dem, så de kommer i den rigtige rækkefølge, og tegn så uglen.",
+     "core": "tegn-trin-for-trin-g1418",
+     "spare": true,
+     "together": "Hviskestemmen: Hvisk et ord til den, der sidder ved siden af dig: »regnorm«. Ordet hviskes videre rundt i kredsen. Den sidste siger det højt. Hvad blev det til? Tag to ord mere, og lad en elev vælge det sidste.",
+     "script": {
+      "say": "»Trinnene er kommet i uorden. Hvad skal man tegne først?«",
+      "first": "Find det trin, der har færrest streger. Det er begyndelsen. Skriv 1 dér. Når alle tallene er på plads, tegner eleverne.",
+      "stuck": "Sammenlign to trin: Hvilket af dem har én streg mere? Det kommer bagefter."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:new-word-in-a-story",
+     "type": "K-926",
+     "title": "Et nyt ord fra bogen",
+     "instruction": "Er det rigtigt? Farv ringen under ja eller nej.",
+     "core": "ordforraad-k926",
+     "hard": "ordforraad-svaer-k926-11",
+     "easy": "ordforraad-let-k926-6",
+     "script": {
+      "say": "»Hvem elsker nye ord? Vi smager på et ord, finder ud af, hvad det betyder, og bruger det.«",
+      "first": "Læs den første række fra siden »Til den voksne«. Lad alle sige det nye ord højt, hviskende og langsomt. Vis med hænderne, hvad det betyder, og find så svaret på arket.",
+      "stuck": "Sig ordet i en sætning mere om noget i lokalet. Passer det dér, passer det nok også på arket."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-711",
+     "title": "M, R, E og A: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene.",
+     "core": "ugens-bogstav-g1711-3",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen.",
+     "hard": "ugens-bogstav-svaer-g1711-12",
+     "easy": "ugens-bogstav-let-g1711-7",
+     "script": {
+      "say": "»M, r, e og a: Hvem kan sige lyden til hvert af dem? Dem skal vi bruge nu.«",
+      "first": "Peg på bogstaverne i klassens alfabet, og lad eleverne sige lyden. Sæt ord på billederne på arket, og løs den første opgave sammen. De ord, du skal læse op, står på siden »Til læreren«.",
+      "stuck": "Lad eleven sige ordet, mens du holder på den lyd, I leder efter: »mmmus«. Skrivningen må gerne blive skæv; det er lyden, der tæller i dag."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp musen hen til græskarret",
+     "instruction": "Hjælp musen hen til græskarret. Tegn en streg langs vejen.",
+     "core": "labyrintopgaver-k405-15",
+     "spare": true,
+     "together": "Stille som en mus: Læg en nøglering midt på gulvet. En elev sidder med lukkede øjne ved siden af. Peg på en, der henter den uden en lyd. Den, der sidder, peger derhen, hvor lyden kom fra. Tag fem ture.",
+     "script": {
+      "say": "»Hvem skal hvorhen? Læs det, og tegn vejen.«",
+      "first": "Læs overskriften i kor. Find begyndelsen og målet, og følg vejen med fingeren.",
+      "stuck": "Kommer eleven til en blind vej, så gå tilbage til det sidste kryds, og prøv den anden side."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-8",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 8",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 8",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 8: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "title": "Prik til prik",
+     "instruction": "Start ved den orange prik. Tegn streger fra prik til prik i den rigtige rækkefølge, til billedet kommer frem.",
+     "core": "prik-til-prik-k285",
+     "spare": true,
+     "together": "Robotten taler: Du er en robot og siger et ord lyd for lyd: »l-i-m«. Eleverne trækker lydene sammen: lim. Tag »s-o-l«, »m-e-l«, »r-i-s« og »i-s«. Så er en elev robot og vælger selv et kort ord.",
+     "script": {
+      "say": "»Der gemmer sig et billede bag prikkerne. Tallene viser, hvilken vej blyanten skal.«",
+      "first": "Find den orange prik. Sig tallene højt sammen, og træk de første tre streger i fællesskab. Så arbejder eleverne videre i deres eget tempo.",
+      "stuck": "Lad eleven sige tallet, finde det med fingeren og først så tegne stregen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:segment-phonemes",
+     "type": "K-732",
+     "title": "Træk lydene sammen: sol, mel og ris",
+     "instruction": "Træk lydene sammen, og læs ordet.",
+     "core": "lydkasser-k732-3",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt.",
+     "hard": "lydkasser-svaer-k732-12",
+     "easy": "lydkasser-let-k732-7",
+     "script": {
+      "say": "»Sig lydene, og slip dem ikke. Træk dem sammen, til de bliver et ord.«",
+      "first": "Skriv »s o l« med luft imellem på tavlen. Kør fingeren under, mens alle siger sssooolll. Tag så det første ord på arket sammen, og lad eleverne fortsætte to og to, så den ene siger lydene og den anden ordet.",
+      "stuck": "Begynd med de to første lyde: »so«. Når de hænger sammen, kommer den sidste på. Sig lyden og ikke bogstavets navn."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-421",
+     "title": "Rundt og rundt",
+     "instruction": "Start ved hver prik, og tegn rundt og rundt ligesom bogstavet o.",
+     "core": "tegn-efter-stregerne-k421",
+     "hard": "tegn-efter-stregerne-svaer-k421-12",
+     "easy": "tegn-efter-stregerne-let-k421-3",
+     "script": {
+      "say": "»Rundt, rundt, rundt. Den samme bevægelse skal vi bruge, når vi skriver o og a.«",
+      "first": "Tegn store cirkler i luften, den vej o bliver skrevet: øverst, til venstre og rundt. Find prikken på arket, og begynd dér.",
+      "stuck": "Er cirklen svær at lukke, så tegn langsommere, og se hen mod prikken, hvor den begyndte."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Find skyggen",
+     "instruction": "Tegn en streg fra hvert billede til dets skygge.",
+     "core": "find-par-postkontor-k057-2",
+     "spare": true,
+     "together": "Læs en bog med gentagelser, for eksempel et eventyr, hvor det samme bliver sagt igen og igen. Når gentagelsen kommer, siger alle den med. Aftal et tegn, så alle er med samtidig. Læs den bedste side to gange.",
+     "script": {
+      "say": "»En skygge har ingen farver og intet ansigt. Man kan kun se kanten. Hvem hører den til?«",
+      "first": "Hold hånden op foran lyset eller tavlen, og se på skyggen. Tag så det første billede på arket: Hvad er særligt ved kanten? Find skyggen, og træk stregen.",
+      "stuck": "Kør fingeren rundt langs kanten af billedet, og find den samme bule eller spids på skyggen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-9",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 9",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 9",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 9: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Hvad mangler i billedet?",
+     "instruction": "Sæt en ring om de 3 tomme steder i det nederste billede, hvor noget fra det øverste billede mangler, og sæt kryds i en boks for hver.",
+     "core": "find-fem-fejl-k399-12",
+     "spare": true,
+     "together": "Det mærkelige billede: Find et billede i en bog, hvor der sker meget. Vis det i ti sekunder, og luk bogen. »Hvem kan huske noget?« Slå op igen, og lad eleverne finde tre ting, som ingen så første gang.",
+     "script": {
+      "say": "»Noget er blevet væk! Se på det øverste billede, og find de tomme steder i det nederste.«",
+      "first": "Nævn fem ting på det øverste billede sammen. Er de der alle sammen nedenunder? Sæt ring om det første tomme sted.",
+      "stuck": "Lad eleven pege på en ting øverst og så flytte fingeren lige ned til det samme sted."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:describe-and-say-more",
+     "type": "K-928",
+     "title": "Vis og fortæl: gæt, hvad det er",
+     "instruction": "Lyt til de tre spor. Hvilken ting er det? Sæt ring om den.",
+     "core": "gaet-ordet-k928",
+     "hard": "gaet-ordet-svaer-k928-11",
+     "easy": "gaet-ordet-let-k928-6",
+     "script": {
+      "say": "»Hør alle sporene, før I gætter. Det sidste spor kan ændre det hele.«",
+      "first": "Sæt ord på billederne i den første række. Læs så gåden fra siden »Til den voksne«, ét spor ad gangen, med en lille pause. Eleverne sætter først ring, når de har hørt det hele.",
+      "stuck": "Læs sporet igen, og lad eleven dække de billeder, der ikke kan være det."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-714",
+     "title": "N, T, Å og B: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene.",
+     "core": "ugens-bogstav-g1714-3",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge.",
+     "hard": "ugens-bogstav-svaer-g1714-12",
+     "easy": "ugens-bogstav-let-g1714-7",
+     "script": {
+      "say": "»Fire bogstaver venter på jer: n, t, å og b. Hør dem, skriv dem, og læs dem i ord.«",
+      "first": "Skriv »nål«, »tå« og »bi« på tavlen, og lad eleverne finde de fire bogstaver. Tag den første opgave på arket sammen. Er der ord, som skal læses op, finder du dem på siden »Til læreren«.",
+      "stuck": "T og b er korte lyde og kan ikke trækkes ud. Sig ordet flere gange i træk i stedet, og lad eleven sige det sammen med dig."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Den korteste vej hen til den grønne bil",
+     "instruction": "Mange gader fører hen til den grønne bil. Tegn den korteste vej for kranbilen, og skriv, hvor mange gadestykker den kører.",
+     "core": "labyrintopgaver-g1422",
+     "spare": true,
+     "together": "Fire hjørner: Giv hvert hjørne i lokalet et dyr: kat, ko, and og løve. Sig noget: »Det siger muh.« Eleverne går hen i hjørnet. Sig så tre spor ad gangen. Til sidst går alle tilbage på plads som deres eget dyr.",
+     "script": {
+      "say": "»Der er mange veje, men én er kortest. Hvordan finder man ud af det?«",
+      "first": "Læs opgaven sammen. Prøv to veje med fingeren, og tæl stykkerne. Tegn først, når den korteste er fundet.",
+      "stuck": "Lad eleven tegne et lille mærke for hvert stykke og tælle bagefter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-10",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 10",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 10",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 10: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Tegn oven på, og tegn selv: en svamp",
+     "instruction": "Tegn oven på det grå billede med blyanten, og tegn det så selv i den tomme boks ved siden af.",
+     "core": "tegn-trin-for-trin-k402-11",
+     "spare": true,
+     "together": "Rimer det? Sig to ord: »hat – kat«. Rimer de, klapper alle to gange. Rimer de ikke, er der helt stille. Tag også »sko – bold«, »sol – stol«, »bil – mus«, »hane – svane«, »næse – pose«, »lam – kam« og »and – tand«. Find så rim på »hus« sammen. Ord, der ikke findes, tæller også med.",
+     "script": {
+      "say": "»Første gang hjælper det grå omrids. Anden gang tegner I selv.«",
+      "first": "Tegn oven på omridset sammen, og følg trinnene indeni. Så tegner eleverne billedet i den tomme boks.",
+      "stuck": "Lad eleven bruge fingeren på omridset, før blyanten kommer på."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-343",
+     "title": "Sortér rimordene",
+     "instruction": "Sig, hvad hvert billede i banken hedder. Find det store billede, det rimer på, og skriv ordet på en linje under det.",
+     "core": "rimord-g1343-3-us",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe.",
+     "hard": "rimord-svaer-g1343-15-us",
+     "easy": "rimord-let-g1343-8-us",
+     "script": {
+      "say": "»De store billeder leder efter rim. Sig ordene i banken, og find ud af, hvor de hører til.«",
+      "first": "Sæt ord på alle billederne højt, de store først. Find ét rim sammen, og skriv ordet på linjen under det store billede. På nogle ark er der billeder, som ikke rimer på noget; så står det i opgaven.",
+      "stuck": "Lad eleven sige det store ord og så ét ord fra banken ad gangen. Skriver eleven ordet, som det lyder, er det fint."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231",
+     "title": "Byg ordet",
+     "instruction": "Brug bogstaverne til at bygge ordet til hvert billede.",
+     "core": "ordbygning-k231-3",
+     "script": {
+      "say": "»Bogstaverne er væltet rundt. Kan I sætte dem, så de bliver til ordet på billedet?«",
+      "first": "Skriv »l o s« på tavlen, og tegn en sol. Hvilken lyd kommer først? Skriv ordet rigtigt sammen. Tag så det første ord på arket.",
+      "stuck": "Lad eleven sige ordet og finde den første lyd blandt bogstaverne. Streg bogstavet ud, når det er brugt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-grontsager-sh-2-k044-2",
+     "spare": true,
+     "together": "Sangen i bidder: Vælg en sang, alle kender. Du synger den første linje, eleverne den næste, og sådan bytter I. Del så klassen i to grupper, der synger hver sin linje. Slut med hele sangen sammen.",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-11",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 11",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 11",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 11: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Spejlvendt billede: find fejlene",
+     "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, og fold langs linjen og tjek.",
+     "core": "find-fem-fejl-g1415",
+     "spare": true,
+     "together": "Find lyden: Sig en lyd, for eksempel fff. Eleverne ser sig om i lokalet efter noget, der begynder med den: »farver«. Tag b, m og t på samme måde. Er der ikke noget at se, så find på: Hvad kunne ligge i en skuffe?",
+     "script": {
+      "say": "»Det ene billede er vendt om som i et spejl. Noget er alligevel forkert. Hvad?«",
+      "first": "Vis med en bog, hvordan noget ser ud i et spejl: Det, der var til højre, er nu til venstre. Find den første fejl sammen.",
+      "stuck": "Fold arket langs linjen, og hold det op mod lyset. Så ligger de to billeder oven på hinanden."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:fairy-tale-fable-rhyme",
+     "type": "K-939",
+     "title": "Eventyr, fabel eller remse?",
+     "instruction": "Eventyr, remse eller fabel? Farv ringen.",
+     "core": "sorter-i-grupper-k939",
+     "hard": "sorter-i-grupper-svaer-k939-11",
+     "easy": "sorter-i-grupper-let-k939-6",
+     "script": {
+      "say": "»Er det et eventyr med trylleri, eller er det en remse med rytme og rim? Lyt, og bestem.«",
+      "first": "Læs den første tekst fra siden »Til den voksne«, og spørg, hvad eleverne lagde mærke til. På nogle ark er der også fabler: Dér taler dyrene, og man lærer noget til sidst.",
+      "stuck": "Læs teksten igen. Rimer den, og kan man klappe til den? Så er det en remse. Sker der noget, der ikke kan ske i virkeligheden? Så er det et eventyr."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-716",
+     "title": "V, U, F og H: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene.",
+     "core": "ugens-bogstav-g1716-3",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe.",
+     "hard": "ugens-bogstav-svaer-g1716-12",
+     "easy": "ugens-bogstav-let-g1716-7",
+     "script": {
+      "say": "»V og f ligner hinanden i munden. Læg hånden på halsen: Hvilken af dem brummer?«",
+      "first": "Prøv v og f sammen, og mærk forskellen. Sig så u og h. Gå i gang med den første opgave i fællesskab, og brug siden »Til læreren«, hvis der er ord, eleverne skal lytte efter.",
+      "stuck": "Lad eleven sige ordet med hånden på halsen. Brummer det, er det v. Bliver der kun pustet, er det f eller h."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp killingen hen til mælken",
+     "instruction": "Hjælp killingen hen til mælken. Tegn en streg på den brede vej, og hold dig inden for kanterne.",
+     "core": "labyrintopgaver-k406-6",
+     "spare": true,
+     "together": "Læs en bog, og lad personerne tale: Læs med en dyb stemme, når den store taler, og en lys, når den lille taler. Læs en side igen, og lad eleverne sige det, personerne siger. Hvilken stemme passede bedst?",
+     "script": {
+      "say": "»Hold jer på vejen, og rør ikke kanterne.«",
+      "first": "Kør langsomt med fingeren på den brede vej. Blyanten følger bagefter i samme tempo.",
+      "stuck": "Stop ved hvert sving, flyt hånden, og kør videre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-12",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 12",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 12",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 12: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "title": "Trin for trin: tegn en fugl",
+     "instruction": "Tegn hvert trin i boksen under det, med de nye streger hver gang, og tegn så hele fuglen større på papiret nedenunder.",
+     "core": "tegn-trin-for-trin-g1419",
+     "spare": true,
+     "together": "Stavelserne går en tur: Sig »tavle«, og tag et skridt for hver stavelse: tav-le. Alle går med. Prøv »papirkurv«, »stol« og »viskelæder«. Hvem kan finde et ord med fire skridt? Hold afstand, så ingen støder sammen.",
+     "script": {
+      "say": "»Et trin ad gangen. Se, hvad der er nyt, og tegn kun det.«",
+      "first": "Se på det første trin, og tegn det i boksen under det. Hvad er kommet til i det næste? Til sidst tegner eleverne hele billedet større.",
+      "stuck": "Peg på den nye streg i hvert trin. Resten står der allerede."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-326",
+     "title": "Den manglende stavelse",
+     "instruction": "Sig ordet til billedet. Én stavelse mangler. Skriv den manglende stavelse i kassen.",
+     "core": "stavelser-tilbehor-g1326-4",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen.",
+     "hard": "stavelser-svaer-tilbehor-g1326-2",
+     "easy": "stavelser-let-tilbehor-g1326-3",
+     "script": {
+      "say": "»Der er blevet en stavelse væk. Sig ordet, klap det, og hør, hvilken del der mangler.«",
+      "first": "Skriv »ka__« på tavlen, og tegn en kanin ved siden af. Klap: ka-nin. Hvad skal der stå? Tag så det første ord på arket på samme måde: Sig hele ordet, læs den del, der står, og skriv resten.",
+      "stuck": "Sig ordet, og sæt en finger på den stavelse, der står der. »Hvad sagde du bagefter?« eller »Hvad sagde du før?« Skriv én lyd ad gangen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-424",
+     "title": "Spiralgalleriet",
+     "instruction": "Tegn efter spiralerne og løkkerne: sneglen, slikkepinden, sløjfen, kringlen og vindmøllen.",
+     "core": "tegn-efter-stregerne-k424",
+     "hard": "tegn-efter-stregerne-svaer-k424-12",
+     "easy": "tegn-efter-stregerne-let-k424-2",
+     "script": {
+      "say": "»Blyanten skal ud at danse i løkker og spiraler. Den må gerne køre langsomt.«",
+      "first": "Tegn én løkke og én spiral på tavlen, og lad eleverne tegne med i luften. Følg så den første linje på arket med fingeren, før blyanten kommer på.",
+      "stuck": "Lad eleven holde løsere og hvile hele underarmen på bordet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Hvad er det?",
+     "instruction": "Kun en del af billedet ses. Sæt ring om hele billedet, som delen hører til.",
+     "core": "find-forskellen-erhverv-k069-4",
+     "spare": true,
+     "together": "Trommeorkester: Alle trommer på lårene. Du begynder stille, eleverne følger dig, højere og højere, og så er det pludselig helt stille. Lad en elev styre. Den sidste gang ender I som regn, der holder op.",
+     "script": {
+      "say": "»Vi ser kun en lille del. Hvad er det en del af?«",
+      "first": "Dæk en ting i lokalet, så kun hjørnet kan ses, og lad eleverne gætte. Se så på den første del på arket: farve, form, kant.",
+      "stuck": "Lad eleven sige, hvad den ser: »Den er rund og har striber.« Find så det hele billede, der har det samme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-13",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 13",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 13",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 13: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Tegn efter i kvadratnet",
+     "instruction": "Se godt på billedet til venstre. Farvelæg de samme felter i det tomme kvadratnet, så billedet bliver magen til det til venstre.",
+     "core": "tegn-efter-i-kvadratnet-k286",
+     "spare": true,
+     "together": "Skriv i luften, læs i luften: Skriv ordet »har« med store bogstaver i luften, ét bogstav ad gangen. Eleverne siger ordet. Tag »på«, »med« og »til«. Så går eleverne sammen to og to, og den ene skriver, mens den anden læser.",
+     "script": {
+      "say": "»Lav en kopi af billedet. Tæl felterne, og farv de samme.«",
+      "first": "Begynd i øverste række. Hvor mange felter er tomme, før det første farvede kommer? Farv det samme sted i det andet net.",
+      "stuck": "Læg en lineal eller en strimmel papir under den række, eleven arbejder med."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312",
+     "title": "Lydstrimmel: hvor mange lyde?",
+     "instruction": "Sig ordet langsomt. Skriv én lyd i hver kasse fra venstre. Lad de kasser stå tomme, som du ikke skal bruge.",
+     "core": "lydkasser-tilbehor-g1312-3",
+     "easy": "lydkasser-let-kokkenredskaber-g1312-2",
+     "script": {
+      "say": "»Sig ordet helt langsomt. Hver lyd får sin egen kasse. Hvor mange lyde er der?«",
+      "first": "Tag »sol« på tavlen med fire tomme kasser: s, o, l, og én kasse bliver tom. Gør det samme med det første ord på arket. Kasser, der ikke skal bruges, står bare tomme.",
+      "stuck": "Sig ordet sammen, og skub en lille ting frem for hver lyd: et viskelæder, en klods, en blyant. Skriv så lydene i samme rækkefølge."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-717",
+     "title": "De hyppige ord: det, på, ikke, har, med og til",
+     "instruction": "Lyt, vælg det ord, der mangler, og skriv.",
+     "core": "hyppige-ord-g1717-3",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden.",
+     "hard": "hyppige-ord-svaer-g1717-12",
+     "easy": "hyppige-ord-let-g1717-7",
+     "script": {
+      "say": "»Der er ord, som står på næsten hver side i en bog: det, på, ikke, har, med og til. I dag øver I dem.«",
+      "first": "Skriv de seks ord på tavlen, og læs dem i kor to gange. Brug hvert af dem i en lille sætning. Tag så den første opgave på arket sammen. Skal du sige ord, står de på siden »Til læreren«.",
+      "stuck": "Læs ordet for eleven, og lad det blive sagt i en sætning: »Den er på bordet.« Det er ikke meningen, at ordet skal lydes ud."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp kaninen med at samle alle gulerødder",
+     "instruction": "Hjælp kaninen hen til spanden, og saml hver gulerod uden at gå den samme vej to gange. Sæt kryds i en cirkel for hver gulerod.",
+     "core": "labyrintopgaver-g1424",
+     "spare": true,
+     "together": "Hvem er jeg? Sig: »Jeg er rund og hopper.« Eleverne gætter: en bold. »Jeg har sider, men jeg er ikke et hus.« En bog! Sig fem gåder om ting i lokalet, og lad så eleverne finde på. Alle må hviske svaret først.",
+     "script": {
+      "say": "»Alt skal samles op på vejen, og ingen vej må bruges to gange.«",
+      "first": "Find de ting, der skal samles. Følg en vej med fingeren, og se, om alle kom med. Sæt et kryds for hver.",
+      "stuck": "Mangler der én, så gå tilbage til det sidste sted, hvor vejen delte sig."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-14",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 14",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 14",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 14: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Find tre fejl: Spand og skovl",
+     "instruction": "Find de 3 store fejl i det nederste billede, sæt en ring om dem, og sæt kryds i de 3 bokse.",
+     "core": "find-fem-fejl-k397",
+     "spare": true,
+     "together": "Kufferten: »Jeg pakker min kuffert, og jeg lægger en sok i.« Den næste gentager sokken og lægger en ting mere i. Alle må hjælpe med at huske. Stop ved ti ting, og sig dem alle sammen i kor.",
+     "script": {
+      "say": "»Der er lavet fejl i det nederste billede. De er store. Kan I finde dem?«",
+      "first": "Fortæl, hvad I ser på det øverste billede. Se så på det nederste, og find den første fejl sammen. Sæt kryds i en boks for hver.",
+      "stuck": "Dæk den nederste halvdel af begge billeder til, og sammenlign resten."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:cvc-build",
+     "type": "K-224",
+     "title": "Den manglende lyd",
+     "instruction": "Skriv det bogstav, der mangler, så hvert ord bliver færdigt.",
+     "core": "ordbygning-k224",
+     "script": {
+      "say": "»Der mangler ét bogstav i hvert ord. Sig ordet langsomt, og hør, hvad der er blevet væk.«",
+      "first": "Skriv »s_l« på tavlen, og tegn en sol ved siden af. Sig ordet, og kør fingeren under. Hvad hører I, når fingeren er ved hullet? Tag så det første ord på arket.",
+      "stuck": "Er hullet i midten, så syng ordet, til vokalen er let at høre."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-719",
+     "title": "K og D: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene. Kk Dd 1 Hvilket bogstav begynder ordet med? Sæt ring om det.",
+     "core": "ugens-bogstav-g1719-3",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden.",
+     "hard": "ugens-bogstav-svaer-g1719-12",
+     "easy": "ugens-bogstav-let-g1719-7",
+     "script": {
+      "say": "»Sig ko. Sig dør. Den første lyd er kort, som et lille smæld. I dag handler det om k og d.«",
+      "first": "Lad eleverne nævne ting, der begynder med k eller d, og skriv fire af ordene på tavlen. Tag den første opgave på arket sammen. Ord, der skal læses op, står på siden »Til læreren«.",
+      "stuck": "Sig de to første lyde i ordet sammen: »ko«, »dø«. Lad eleven pege på det bogstav, det begyndte med, i klassens alfabet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Ens og forskellig",
+     "instruction": "Se på hver række. Sæt ring om billedet, der er anderledes.",
+     "core": "find-forskellen-frugter-k039",
+     "spare": true,
+     "together": "Læs en bog, og stop ved et ord, som eleverne måske ikke kender. »Hvad tror I, det betyder?« Se på billedet, og læs sætningen igen. Lad alle sige ordet og bruge det i en sætning. Læs så resten af bogen.",
+     "script": {
+      "say": "»I hver række er der ét billede, der ikke er som de andre. Hvad er anderledes?«",
+      "first": "Tag den første række sammen. Den, der har fundet det, siger, hvad forskellen er, og ikke kun hvilket billede.",
+      "stuck": "Lad eleven pege på det første billede og så spørge ved hvert af de andre: »Er du ens?«"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-15",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 15",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 15",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 15: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Tegn tegningen af en søhest færdig",
+     "instruction": "Kig på hele billedet, tegn de streger, der mangler på det andet billede, og tegn så dit eget billede nedenunder.",
+     "core": "tegn-trin-for-trin-k403-10",
+     "spare": true,
+     "together": "Ja, og så …: Begynd en historie: »En ko stod midt på vejen.« Eleven ved siden af siger: »Ja, og så …« og lægger én sætning til. Tag kredsen rundt. Den, der ikke har noget, siger bare »og så« og giver ordet videre.",
+     "script": {
+      "say": "»Omridset er her, men alt indeni mangler. Hvad skal der til?«",
+      "first": "Se på det hele billede, og nævn tre ting, der mangler i det andet. Tegn dem, og tegn så et helt billede nedenunder.",
+      "stuck": "Tag én del ad gangen, og peg på den på det færdige billede."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:predict-and-find-clues",
+     "type": "K-940",
+     "title": "Hvad sker der nu? Gæt, og find spor",
+     "instruction": "Lyt til begyndelsen. Hvad passer bedst bagefter? Sæt ring om tallet.",
+     "core": "billedserier-k940",
+     "hard": "billedserier-svaer-k940-11",
+     "easy": "billedserier-let-k940-6",
+     "script": {
+      "say": "»Nu er I detektiver. Hvad sker der bagefter? Og hvad fik jer til at tro det?«",
+      "first": "Læs det første fra siden »Til den voksne«. Lad eleverne gætte frit, før de ser på mulighederne. Den, der gætter, siger også, hvilket spor der hjalp.",
+      "stuck": "Læs begyndelsen igen, og stop ved det ord, der er et spor. »Hvad plejer der at ske så?«"
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllable-vowel",
+     "type": "G1-329",
+     "title": "Vokalen i hver stavelse",
+     "instruction": "Hver stavelse har én vokal. Se på eksemplet, og sæt en prik på vokalen inde i hver stavelsesbue.",
+     "core": "stavelser-camping-g1329-4",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop.",
+     "hard": "stavelser-svaer-camping-g1329-2",
+     "easy": "stavelser-let-ting-der-flyver-g1329-2",
+     "script": {
+      "say": "»Der er en konge i hver stavelse: vokalen. Find den, og sæt en prik på den.«",
+      "first": "Skriv vokalerne på tavlen: a, e, i, o, u, y, æ, ø, å. Se på eksemplet øverst på arket. Klap ordet, og find vokalen i hvert klap. Tag det første ord sammen.",
+      "stuck": "Lad eleven synge stavelsen og holde på den lyd, der kan synges længe. Den lyd er vokalen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Svøm hjem fra a til å",
+     "instruction": "Hjælp klovnfisken med at svømme hen til koralen. Gå hen til boblen med det næste lille bogstav, hver gang vejen deler sig.",
+     "core": "labyrintopgaver-k410",
+     "spare": true,
+     "together": "Papiret flyver: Hver elev folder et stykke papir på sin egen måde. Hvad ligner det? »En båd«, »et tag«, »et næb«. Tag kredsen rundt, hvor hver siger én ting. Saml papirerne i en bunke, og prøv at huske, hvem der sagde hvad.",
+     "script": {
+      "say": "»De små bogstaver viser vej fra a til å.«",
+      "first": "Find a sammen, og sig, hvad der kommer bagefter. Gå til den næste sten, og fortsæt på samme måde.",
+      "stuck": "Sig de sidste tre bogstaver, I har været ved. Så kommer det næste af sig selv."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-16",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 16",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 16",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 16: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Find syv fejl: På bondegården",
+     "instruction": "Sæt en ring om de 7 fejl, 4 i det venstre billedpar og 3 i det højre, og sæt kryds i en boks under parret for hver fejl.",
+     "core": "find-fem-fejl-g1412-11",
+     "spare": true,
+     "together": "Alfabetet rundt: Sig alfabetet i kredsen, ét bogstav hver. Går det i stå, så kig på alfabetet i klassen. Sig det så igen, og lad alle rejse sig ved det bogstav, deres fornavn begynder med. Gør det hurtigere tredje gang.",
+     "script": {
+      "say": "»To billeder ligner hinanden, men ikke helt. Hvor mange fejl skal I finde? Læs det i opgaven.«",
+      "first": "Læs opgaven sammen, og find den første fejl i fællesskab. Vis, hvordan man leder: øverst til venstre og så hen ad.",
+      "stuck": "Dæk halvdelen af begge billeder til. Så er der mindre at se på ad gangen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-330",
+     "title": "Lydrette ord: læs og sæt ring",
+     "instruction": "Læs ordene på tæppet højt. Sig ordet til hvert billede, og sæt en ring om det ene ord under billedet, der passer.",
+     "core": "lydrette-ord-g1330-4",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem.",
+     "hard": "lydrette-ord-svaer-g1330-15-r2",
+     "easy": "lydrette-ord-let-g1330-8",
+     "script": {
+      "say": "»Først læser vi hele tæppet af ord. Bagefter finder I det ord, der hører til hvert billede.«",
+      "first": "Læs ordene på tæppet i kor, række for række. Lad så eleverne læse dem for hinanden to og to. Sig ordet til det første billede, og sammenlign med ordene under det.",
+      "stuck": "Lad eleven sige billedets ord langsomt og se på det første bogstav i hvert af ordene under det. Det sidste bogstav afgør resten."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:alphabet-order",
+     "type": "K-223",
+     "title": "Manglende bogstaver",
+     "instruction": "Skriv de bogstaver, der mangler, så alfabetet bliver færdigt.",
+     "core": "bogstavkendskab-k223-3",
+     "script": {
+      "say": "»Alfabetet har huller i dag. Sig det for jer selv, og fyld hullerne ud.«",
+      "first": "Sig alfabetet sammen, mens en elev peger på bogstaverne i klassen. Se så på arket: Hvilket bogstav står før det første hul, og hvad kommer efter det?",
+      "stuck": "Lad eleven begynde nogle bogstaver før hullet og sige dem højt. Vis æ, ø og å til sidst i alfabetet, hvis de driller."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Find skyggen",
+     "instruction": "Tegn en streg fra hvert billede til dets skygge.",
+     "core": "find-par-vinter-k057-4",
+     "spare": true,
+     "together": "Lyt efter forskellen: Læs en kort side af en bog. Læs den igen, men skift ét ord ud. »Katten sad på en banan.« Eleverne rækker op, når de hører fejlen, og siger det rigtige ord. Lav fem fejl i alt.",
+     "script": {
+      "say": "»En skygge har ingen farver og intet ansigt. Man kan kun se kanten. Hvem hører den til?«",
+      "first": "Hold hånden op foran lyset eller tavlen, og se på skyggen. Tag så det første billede på arket: Hvad er særligt ved kanten? Find skyggen, og træk stregen.",
+      "stuck": "Kør fingeren rundt langs kanten af billedet, og find den samme bule eller spids på skyggen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-17",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 17",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 17",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 17: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "title": "Tegn en dinosaur med gitter",
+     "instruction": "Kig på dinosauren i gitteret, tegn den felt for felt i det tomme gitter, og tegn den så en gang til uden gitter.",
+     "core": "tegn-trin-for-trin-g1416",
+     "spare": true,
+     "together": "Spørg mig: Tænk på et dyr. Eleverne må spørge, og du svarer kun ja eller nej: »Har det pels?« »Kan det svømme?« Efter ti spørgsmål gætter klassen. Så tænker en elev på et dyr, og du hjælper med svarene.",
+     "script": {
+      "say": "»Felt for felt kan man tegne næsten hvad som helst. Se kun på ét felt ad gangen.«",
+      "first": "Peg på det øverste felt til venstre, og tegn det, der er i det, på den samme plads i det tomme gitter. Gå videre til feltet ved siden af.",
+      "stuck": "Dæk de andre felter til med to stykker papir, så eleven kun ser det ene."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-721",
+     "title": "De hyppige ord: de, den, her, hvad, hvor og siger",
+     "instruction": "Lyt, vælg det ord, der mangler, og skriv.",
+     "core": "hyppige-ord-g1721-3",
+     "hard": "hyppige-ord-svaer-g1721-12",
+     "easy": "hyppige-ord-let-g1721-7",
+     "script": {
+      "say": "»De, den, her, hvad, hvor og siger: Kan I genkende dem med det samme?«",
+      "first": "Skriv ordene på tavlen. Peg på et af dem, og lad eleverne læse det uden at lyde det. Peg i en ny rækkefølge. Løs så den første opgave sammen; det, du skal læse op, finder du på siden »Til læreren«.",
+      "stuck": "Hvad og hvor begynder ens. Lad eleven se på det sidste bogstav: d eller r? H høres slet ikke."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-720",
+     "title": "J og Ø: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene. Jj Øø 1 Hvilket bogstav begynder ordet med? Sæt ring om det.",
+     "core": "ugens-bogstav-g1720-3",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen.",
+     "hard": "ugens-bogstav-svaer-g1720-12",
+     "easy": "ugens-bogstav-let-g1720-7",
+     "script": {
+      "say": "»Hvad siger man, når man tænker sig om? Øøøh! Og hvad begynder jakke med?«",
+      "first": "Skriv j og ø på tavlen, stort og småt, og tegn dem i luften. Sig så lydene. Løs den første opgave sammen, og find ordene til at læse op på siden »Til læreren«.",
+      "stuck": "Forveksler eleven ø og o, så lad den se på din mund: Læberne er runde begge gange, men ø siges længere fremme. Sig »sø« og »so«."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få isbjørnen sikkert hjem",
+     "instruction": "Hjælp isbjørnen hen til igloen. Tag ingen vej, hvor der ligger en hvalros eller et hul i isen.",
+     "core": "labyrintopgaver-g1425",
+     "spare": true,
+     "together": "Fra blad til blad: Læs en fagbog om et dyr eller en maskine. Spørg først: »Hvad ved I?« og bagefter: »Hvad er nyt?« Lad eleverne vælge to sider, de vil se igen. Er der noget, I stadig ikke ved?",
+     "script": {
+      "say": "»Nogle veje er farlige. Læs, hvad I skal holde jer fra.«",
+      "first": "Læs opgaven sammen, og find de steder, der ikke må røres. Følg så en sikker vej med fingeren.",
+      "stuck": "Lad eleven sætte et kryds over de veje, der er spærret. Så er der færre tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-18",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 18",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 18",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 18: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "title": "Prik til prik",
+     "instruction": "Start ved den orange prik. Tegn streger fra prik til prik i den rigtige rækkefølge, til billedet kommer frem.",
+     "core": "prik-til-prik-k285-2",
+     "spare": true,
+     "together": "Rimkæden: Sig »and«. Eleven ved siden af siger et ord, der rimer, og den næste et til: »tand«, »vand«, »strand«. Når kæden går i stå, begynder I på et nyt ord: »hus« eller »ko«. Vrøvleord må gerne være med.",
+     "script": {
+      "say": "»Der gemmer sig et billede bag prikkerne. Tallene viser, hvilken vej blyanten skal.«",
+      "first": "Find den orange prik. Sig tallene højt sammen, og træk de første tre streger i fællesskab. Så arbejder eleverne videre i deres eget tempo.",
+      "stuck": "Lad eleven sige tallet, finde det med fingeren og først så tegne stregen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-345",
+     "title": "Rimord i kæder",
+     "instruction": "Sig, hvad hvert billede hedder. Find de to ord i banken, der rimer på det, og skriv dem på linjerne. Nogle ord passer ingen steder.",
+     "core": "rimord-g1345-2-us",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret.",
+     "hard": "rimord-svaer-g1345-14-aal",
+     "easy": "rimord-let-g1345-11-and",
+     "script": {
+      "say": "»Hvert billede skal have to rimord. De står i banken. Læs dem højt, og lyt.«",
+      "first": "Læs ordene i banken i kor. Tag det første billede sammen: Sig ordet, og find de to, der rimer. Streg et ord ud, når det er brugt. På nogle ark er der ord, som ikke skal bruges.",
+      "stuck": "Læs to af ordene i banken op sammen med billedets ord. Hvilket af dem lyder ens til sidst? Eleven behøver ikke at læse alle ordene alene."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-306",
+     "title": "Lydrette ord: læs og skriv",
+     "instruction": "Læs alle ordene på tæppet højt. Sig ordet til hvert billede, find det på tæppet, og skriv det på linjen.",
+     "core": "lydrette-ord-g1306-2",
+     "hard": "lydrette-ord-svaer-g1306-13",
+     "easy": "lydrette-ord-let-g1306-8",
+     "script": {
+      "say": "»Ordene til billederne står allerede på tæppet. Læs, find, og skriv dem af.«",
+      "first": "Læs tæppet højt sammen, først forfra og så bagfra. Find ordet til det første billede i fællesskab, og vis, hvordan man skriver det af: se hele ordet, sig det, og skriv det.",
+      "stuck": "Peg på den række, ordet står i, og lad eleven læse de ord, der er der. Skriv ét bogstav ad gangen, og sig lyden imens."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-hospital-k044-3",
+     "spare": true,
+     "together": "Stopdans med ord: Syng eller klap en rytme, mens eleverne danser. Når du stopper, siger du et ord, og alle står som det: »et træ«, »en robot«, »en sovende kat«. Lad eleverne finde på de sidste tre.",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-19",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 19",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 19",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 19: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Hvad mangler i billedet?",
+     "instruction": "Sæt en ring om de 3 tomme steder i det nederste billede, hvor noget fra det øverste billede mangler, og sæt kryds i en boks for hver.",
+     "core": "find-fem-fejl-k399-14",
+     "spare": true,
+     "together": "Pantomimen: Lad, som om du børster tænder, uden at sige noget. »Hvad gjorde jeg?« Eleverne svarer i en hel sætning: »Du børstede tænder.« Så er det en elev, der viser noget, alle kender fra skolen.",
+     "script": {
+      "say": "»Noget er blevet væk! Se på det øverste billede, og find de tomme steder i det nederste.«",
+      "first": "Nævn fem ting på det øverste billede sammen. Er de der alle sammen nedenunder? Sæt ring om det første tomme sted.",
+      "stuck": "Lad eleven pege på en ting øverst og så flytte fingeren lige ned til det samme sted."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:story-sequencing",
+     "type": "K-379",
+     "title": "Billedserie: nummerér billederne",
+     "instruction": "Se, hvad der ændrer sig i hver historie, og skriv tallene i felterne, så billederne kommer i den rigtige rækkefølge.",
+     "core": "billedserier-k379-2",
+     "hard": "billedserier-svaer-k379-13",
+     "easy": "billedserier-let-k379-8",
+     "script": {
+      "say": "»Billederne er blandet. Hvad skete først? Læg historien i orden med tal.«",
+      "first": "Se på den første historie sammen. Lad to elever fortælle, hvad der har ændret sig fra billede til billede. Find begyndelsen, og skriv 1. Så kommer resten.",
+      "stuck": "Peg på to billeder: »Hvilket af dem kom først? Hvordan kan du se det?« Fortæl hele historien højt til sidst."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:letter-sound-intro",
+     "type": "G1-725",
+     "title": "Y og Æ: bogstav og lyd",
+     "instruction": "Lyt efter lyden, og læs og skriv ordene. Yy Ææ 1 Hvilken vokal hører du? Sæt ring om den.",
+     "core": "ugens-bogstav-g1725-3",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen.",
+     "hard": "ugens-bogstav-svaer-g1725-12",
+     "easy": "ugens-bogstav-let-g1725-7",
+     "script": {
+      "say": "»Y og æ er to vokaler. Sig by. Sig sæl. Hvilken lyd kunne I holde længst?«",
+      "first": "Syng y og æ sammen, og skriv dem på tavlen. Sæt ord på billederne på arket, og tag den første opgave i fællesskab. Skal der læses op, står ordene på siden »Til læreren«.",
+      "stuck": "Y og i lyder næsten ens. Lad eleven sige iii og så lave runde læber uden at flytte tungen: Nu er det y."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Flyv til månen fra A til Å",
+     "instruction": "Hjælp raketten med at flyve til månen. Gå hen til stenen med det næste bogstav i alfabetet, hver gang vejen deler sig.",
+     "core": "labyrintopgaver-k409",
+     "spare": true,
+     "together": "Læs en bog uden ord, eller dæk teksten til med et stykke papir. Eleverne fortæller historien ud fra billederne, én side ad gangen. Fjern så papiret, og læs det, der står. Hvad var det samme?",
+     "script": {
+      "say": "»Alfabetet viser vej. Hvilket bogstav kommer nu?«",
+      "first": "Sig alfabetet sammen, og find A. Hver gang vejen deler sig, vælger eleverne det bogstav, der kommer bagefter.",
+      "stuck": "Lad eleven se på klassens alfabet og sige bogstaverne højt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-20",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 20",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 20",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 20: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "title": "Tegn en fisk, og skriv ordet",
+     "instruction": "Følg trinnene, tegn fisken i boksen, skriv så oven på det stiplede ord, og skriv ordet selv på den tomme linje.",
+     "core": "tegn-trin-for-trin-k404",
+     "spare": true,
+     "together": "Mærkelige sætninger: Skriv på tavlen: »En ko har en hat på.« Læs den sammen. Skift ét ord ud: »En ko har en sko på.« Eleverne foreslår nye ord, og du skriver dem. Hvilken sætning er den mærkeligste?",
+     "script": {
+      "say": "»Først tegner I det, og så skriver I, hvad det er.«",
+      "first": "Følg trinnene et ad gangen. Når billedet er færdigt, siger alle ordet langsomt sammen, og eleverne skriver det.",
+      "stuck": "Er ordet svært at skrive, så sig det lyd for lyd sammen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllables-split",
+     "type": "G1-325",
+     "title": "Skriv ordet i stavelser",
+     "instruction": "Læs ordet ved hvert billede. Skriv det på linjen med en lille streg mellem stavelserne.",
+     "core": "stavelser-tilbehor-g1325-2",
+     "hard": "stavelser-svaer-camping-g1325-2",
+     "easy": "stavelser-let-ting-der-flyver-g1325-2",
+     "script": {
+      "say": "»Læs ordet, klap det, og skriv det med en lille streg mellem stavelserne.«",
+      "first": "Skriv »ka-nin« og »vin-due« på tavlen, og lad eleverne klappe, mens de ser på stregen. Tag det første ord på arket sammen: klap, og skriv den ene stavelse, stregen og så den næste.",
+      "stuck": "Lad eleven klappe først og skrive bagefter. Er det svært at vide, hvor stregen skal stå, så lyt efter, hvad der kommer i det andet klap."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-332",
+     "title": "Læsetæppet: læs og farvelæg",
+     "instruction": "Læs alle ordene på tæppet højt. Find ordet til hvert billede på tæppet, og farvelæg det i billedets farve.",
+     "core": "lydrette-ord-g1332-2",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt.",
+     "hard": "lydrette-ord-svaer-g1332-13",
+     "easy": "lydrette-ord-let-g1332-8",
+     "script": {
+      "say": "»Et læsetæppe i farver: Læs ordene, find dem, der har et billede, og giv dem billedets farve.«",
+      "first": "Læs tæppet i kor. Se så på det første billede: Hvad er det, og hvilken farve har det? Find ordet på tæppet, og farv det. Tag farverne frem, før eleverne arbejder videre.",
+      "stuck": "Lad eleven sige ordet og finde de ord på tæppet, der begynder med den lyd. Læs dem ét for ét."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Hvad er det?",
+     "instruction": "Kun en del af billedet ses. Sæt ring om hele billedet, som delen hører til.",
+     "core": "find-forskellen-morgenmad-k069-5",
+     "spare": true,
+     "together": "Tavlen er fuld: Skriv ti ord, eleverne foreslår, på tavlen. Læs dem sammen. Visk ét ud, mens alle lukker øjnene. »Hvilket er væk?« Bliv ved, til der kun er ét ord tilbage. Det siger I i kor.",
+     "script": {
+      "say": "»Vi ser kun en lille del. Hvad er det en del af?«",
+      "first": "Dæk en ting i lokalet, så kun hjørnet kan ses, og lad eleverne gætte. Se så på den første del på arket: farve, form, kant.",
+      "stuck": "Lad eleven sige, hvad den ser: »Den er rund og har striber.« Find så det hele billede, der har det samme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-21",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 21",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 21",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 21: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413",
+     "title": "Hvor mange fejl kan du finde?",
+     "instruction": "Sæt en ring om hver fejl i det nederste billede (noget kan også være væk), og skriv i boksen, hvor mange fejl du fandt.",
+     "core": "find-fem-fejl-g1413-11",
+     "spare": true,
+     "together": "Skift en lyd: Skriv »sol« på tavlen. Skift o ud med a, og læs: »sal«. Skift s ud med k: »kal« er ikke et ord, men det kan læses. Skriv så »mus«. Eleverne foreslår, hvilket bogstav der skal skiftes, og alle læser det, der står.",
+     "script": {
+      "say": "»Denne gang siger arket ikke, hvor mange fejl der er. I må selv lede, til I er sikre.«",
+      "first": "Find én fejl sammen, og husk, at noget også kan være væk. Eleverne leder to og to og skriver til sidst, hvor mange de fandt.",
+      "stuck": "Tag én ting på billedet ad gangen: »Er den også her? Ser den ens ud?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:spell-picture-words",
+     "type": "G1-301",
+     "title": "Skriv ordet: ordbank og bogstavfelter",
+     "instruction": "Find ordet i ordbanken, og skriv ét bogstav i hvert felt.",
+     "core": "skriv-ordet-rummet-g1301-5",
+     "hard": "skriv-ordet-svaer-fugle-s-h-g1301-2",
+     "easy": "skriv-ordet-let-havliv-sh-2-g1301-2",
+     "script": {
+      "say": "»Hvert bogstav har sin egen kasse. Tæl kasserne, så ved I, hvor langt ordet er.«",
+      "first": "Læs ordene i ordbanken i kor. Se på det første billede: Hvilket ord er det, og passer det med antallet af kasser? Skriv ét bogstav i hver kasse, og streg ordet ud i banken.",
+      "stuck": "Tæl bogstaverne i to af ordene i banken. Så er det let at se, hvilket der ikke passer."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:add-change-take-away-a-sound",
+     "type": "G1-882",
+     "title": "Skift én lyd: sol, sal og sæl",
+     "instruction": "Skift én lyd, og skriv det nye ord.",
+     "core": "sproglig-opmaerksomhed-g1882-3",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge.",
+     "hard": "sproglig-opmaerksomhed-svaer-g1882-12",
+     "easy": "sproglig-opmaerksomhed-let-g1882-7",
+     "script": {
+      "say": "»Ét bogstav bliver skiftet ud, og så er det et helt nyt ord. Hvad bliver det til?«",
+      "first": "Skriv »hat« på tavlen, visk h ud, og sæt k ind. Læs det nye ord sammen. Tag så den første opgave på arket: Læs ordet, find den lyd, der skal ud, og sig det nye ord, før nogen skriver.",
+      "stuck": "Skriv ordet på et stykke papir, og dæk den lyd, der skal væk, med en finger. Skriv den nye lyd ovenover, og læs igen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hjælp skildpadden med at finde vandmelonen",
+     "instruction": "Se først på hele labyrinten. Tegn derefter skildpaddens vej hen til vandmelonen.",
+     "core": "labyrintopgaver-g1420-8",
+     "spare": true,
+     "together": "Spejlet: Eleverne står to og to over for hinanden. Den ene bevæger sig langsomt, og den anden er spejlet. Byt efter lidt tid. Til sidst er du den, der bevæger sig, og hele klassen er dit spejl. Slut med at sætte jer.",
+     "script": {
+      "say": "»Se på hele labyrinten, før I tegner. Hvor ender vejene blindt?«",
+      "first": "Følg vejen med fingeren først. Når den når frem, kommer blyanten på.",
+      "stuck": "Begynd ved målet, og find vejen tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-22",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 22",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 22",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 22: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-417",
+     "title": "Tegn en surikat i billedet",
+     "instruction": "Følg trinnene, og tegn så det, der mangler i billedet, på en tom plads.",
+     "core": "tegn-trin-for-trin-g1417-8",
+     "spare": true,
+     "together": "Ordet på ryggen: Gå sammen to og to. Den ene skriver et kort ord på den andens ryg med fingeren, hvis det er i orden: »bi«, »ko« eller »is«. Den anden læser. Den, der ikke har lyst til det, skriver i håndfladen.",
+     "script": {
+      "say": "»Der mangler noget på billedet. Lær at tegne det, og sæt det så ind.«",
+      "first": "Tag det første trin sammen med lette streger. Når eleverne har øvet sig, vælger de en tom plads på billedet og tegner dér.",
+      "stuck": "Lad eleven tegne trinnene på et løst stykke papir først."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-311",
+     "title": "Skriv ordet af to gange",
+     "instruction": "Ingen stiplede bogstaver: Se ordet på kortet, og skriv det af to gange.",
+     "core": "skriv-ordene-efter-former-k311-164",
+     "hard": "skriv-ordene-efter-svaer-kokken-sh-k311-227",
+     "easy": "skriv-ordene-efter-let-skovdyr-k311-46",
+     "script": {
+      "say": "»I dag er I kopimaskiner. Se på ordet, sig det, og skriv det af, så det ligner.«",
+      "first": "Vis det med ét ord på tavlen: se på hele ordet, sig det højt, skriv det, og tjek bogstav for bogstav. Eleverne skriver hvert ord to gange. Den pæneste får en lille prik.",
+      "stuck": "Lad eleven skrive to bogstaver ad gangen og sige dem imens. Ét ord, der er skrevet med omhu, er bedre end fire hurtige."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-331",
+     "title": "Sæt stavelserne sammen, og skriv ordet",
+     "instruction": "Læs de to stavelser på hvert kort i rækkefølge. Sig dem sammen, og skriv hele ordet på linjen.",
+     "core": "lydrette-ord-g1331-4",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe.",
+     "hard": "lydrette-ord-svaer-g1331-13",
+     "easy": "lydrette-ord-let-g1331-8",
+     "script": {
+      "say": "»Lange ord bliver lette, når man tager dem i bidder. Læs den første bid, så den anden, og sæt dem sammen.«",
+      "first": "Skriv »so« og »fa« på tavlen, og læs dem hver for sig og så sammen: »sofa«. Gør det samme med det første kort på arket, og skriv hele ordet uden mellemrum.",
+      "stuck": "Dæk den anden stavelse til. Når den første er læst, flytter eleven fingeren. Sig så begge dele hurtigt efter hinanden, til de bliver et ord, I kender."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Ens og forskellig",
+     "instruction": "Se på hver række. Sæt ring om billedet, der er anderledes.",
+     "core": "find-forskellen-toj-sh-k039-2",
+     "spare": true,
+     "together": "Læs et eventyr, og lad tre elever vise det, mens du læser. De andre er skov, vind eller hus. Læs langsomt, så alle når at være med. Tag en scene om, hvis der er tid, med tre nye elever.",
+     "script": {
+      "say": "»I hver række er der ét billede, der ikke er som de andre. Hvad er anderledes?«",
+      "first": "Tag den første række sammen. Den, der har fundet det, siger, hvad forskellen er, og ikke kun hvilket billede.",
+      "stuck": "Lad eleven pege på det første billede og så spørge ved hvert af de andre: »Er du ens?«"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-23",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 23",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 23",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 23: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Tegn efter i kvadratnet",
+     "instruction": "Se godt på billedet til venstre. Farvelæg de samme felter i det tomme kvadratnet, så billedet bliver magen til det til venstre.",
+     "core": "tegn-efter-i-kvadratnet-k286-2",
+     "spare": true,
+     "together": "Hvad mangler? Skriv »_ag«, »_ol« og »_us« på tavlen. »Hvilke bogstaver kan stå her?« Saml alle forslag: tag, dag, sag. Nogle ord er rigtige, og nogle er noget vrøvl. Lad eleverne læse dem alle højt og sige, hvilke de kender.",
+     "script": {
+      "say": "»Lav en kopi af billedet. Tæl felterne, og farv de samme.«",
+      "first": "Begynd i øverste række. Hvor mange felter er tomme, før det første farvede kommer? Farv det samme sted i det andet net.",
+      "stuck": "Læg en lineal eller en strimmel papir under den række, eleven arbejder med."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:blends-start",
+     "type": "G1-715",
+     "title": "To konsonanter først: sko, bro og flag",
+     "instruction": "Lyt efter de to første lyde, og skriv dem.",
+     "core": "sproglig-opmaerksomhed-g1715-3",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe.",
+     "hard": "sproglig-opmaerksomhed-svaer-g1715-12",
+     "easy": "sproglig-opmaerksomhed-let-g1715-7",
+     "script": {
+      "say": "»Nogle ord begynder med to konsonanter. Lyt: sss-mmm-ed. Hvilke to er det?«",
+      "first": "Sig »sko«, »tre« og »blå« langsomt, og lad eleverne løfte en finger for hver af de to første lyde. Sæt så ord på billederne på arket, og tag det første sammen. Skal klassen lytte efter ord, står de på siden »Til læreren«.",
+      "stuck": "Hører eleven kun den første lyd, så sig ordet uden den: »ko« i stedet for »sko«. »Hvad var der foran?«"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-258",
+     "title": "Skriv ordet med ordbank og første bogstav",
+     "instruction": "Brug ordbanken. Skriv resten af ordet efter det første bogstav.",
+     "core": "skriv-ordet-grontsager-sh-2-g1258-2",
+     "hard": "skriv-ordet-svaer-toj-sh-g1258-2",
+     "easy": "skriv-ordet-let-objekter-sh-g1258-2",
+     "script": {
+      "say": "»Det første bogstav står der allerede. Resten finder I i ordbanken.«",
+      "first": "Læs ordene i ordbanken sammen. Sig så ordet til det første billede: Begynder det med det bogstav, der står på linjen? Find det i banken, og skriv resten.",
+      "stuck": "Lad eleven lægge en finger på ordet i banken og flytte den bogstav for bogstav, mens der bliver skrevet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Løs labyrinten, og farvelæg haven",
+     "instruction": "Tegn biens vej hen til blomsten, og farvelæg hele vejen. Farvelæg så havebilledet.",
+     "core": "labyrintopgaver-k413-10",
+     "spare": true,
+     "together": "Sig det baglæns: Sig »is«, og bed eleverne sige lydene bagfra: s-i, »si«. Tag »lam«, »sol« og »ris«. Det er svært og sjovt. Skriv ordet på tavlen, når det driller, og læs det fra højre mod venstre.",
+     "script": {
+      "say": "»Find vejen, og farv den. Bagefter må I farve resten af billedet.«",
+      "first": "Følg vejen med fingeren sammen. Farv den hele vejen, før nogen begynder på billedet.",
+      "stuck": "Dæk en del af labyrinten til, og tag den bid for bid."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-24",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 24",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 24",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 24: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Find tre fejl: Kalkun på gården",
+     "instruction": "Find de 3 store fejl i det nederste billede, sæt en ring om dem, og sæt kryds i de 3 bokse.",
+     "core": "find-fem-fejl-k397-11",
+     "spare": true,
+     "together": "Vokalernes kor: Del klassen i tre grupper. Den ene synger aaa, den næste iii og den tredje ooo. Peg på en gruppe, så synger den, til du peger på en ny. Så er en elev dirigent. Skift lyd: ææ, øø og åå.",
+     "script": {
+      "say": "»Der er lavet fejl i det nederste billede. De er store. Kan I finde dem?«",
+      "first": "Fortæl, hvad I ser på det øverste billede. Se så på det nederste, og find den første fejl sammen. Sæt kryds i en boks for hver.",
+      "stuck": "Dæk den nederste halvdel af begge billeder til, og sammenlign resten."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:vowels-consonants",
+     "type": "K-230",
+     "title": "Vokaler og konsonanter",
+     "instruction": "Sortér hvert bogstav som vokal eller konsonant.",
+     "core": "bogstavkendskab-k230-3",
+     "script": {
+      "say": "»Nogle bogstaver kan synges. Det er vokalerne. Resten er konsonanter.«",
+      "first": "Syng vokalerne sammen, og prøv så at synge t. Det går ikke. Tag det første bogstav på arket: Kan det synges? Skriv det på den rigtige side.",
+      "stuck": "Der er kun ni vokaler: a, e, i, o, u, y, æ, ø og å. Skriv dem på tavlen, og lad eleven sammenligne."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:word-families-syllable-reading",
+     "type": "G1-334",
+     "title": "Læs stavelserne, og find billedet",
+     "instruction": "Læs hvert ord stavelse for stavelse. Find billedet i banken øverst, og skriv billedets nummer i kassen.",
+     "core": "lydrette-ord-g1334-2",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen.",
+     "hard": "lydrette-ord-svaer-g1334-13",
+     "easy": "lydrette-ord-let-g1334-8",
+     "script": {
+      "say": "»De små streger viser, hvor stavelserne deler sig. Læs ordet bid for bid, og find så billedet.«",
+      "first": "Sæt ord på billederne i banken øverst. Læs så det første ord stavelse for stavelse i kor. Hvilket billede er det? Skriv dets nummer. Der kan være billeder, som ikke skal bruges.",
+      "stuck": "Lad eleven klappe, mens den læser. Er ordet læst, men ukendt, så sig det i en kort sætning."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Find skyggen",
+     "instruction": "Tegn en streg fra hvert billede til dets skygge.",
+     "core": "find-par-skovdyr-k057-5",
+     "spare": true,
+     "together": "Tre ønsker: Sig: »Hvis jeg var en fugl, ville jeg …« og gør sætningen færdig. Eleverne siger det samme med deres egen slutning. Skift til »Hvis jeg var en båd …« og »Hvis jeg var en myre …«.",
+     "script": {
+      "say": "»En skygge har ingen farver og intet ansigt. Man kan kun se kanten. Hvem hører den til?«",
+      "first": "Hold hånden op foran lyset eller tavlen, og se på skyggen. Tag så det første billede på arket: Hvad er særligt ved kanten? Find skyggen, og træk stregen.",
+      "stuck": "Kør fingeren rundt langs kanten af billedet, og find den samme bule eller spids på skyggen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-25",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 25",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 25",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 25: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-401",
+     "title": "Tegn en svamp ud fra enkle former",
+     "instruction": "Tegn oven på de stiplede former i boksen, og tegn så billedet færdigt med de nye streger fra hvert trin.",
+     "core": "tegn-trin-for-trin-k401-11",
+     "spare": true,
+     "together": "Læs mine læber: Sig et ord uden stemme: »pose«. Eleverne ser på din mund og gætter. Sig det igen, langsomt og stadig uden lyd. Tag »abe«, »løve« og »rose«. To og to prøver bagefter med ord, de kan se i lokalet.",
+     "script": {
+      "say": "»Mange ting er lavet af cirkler og firkanter. Se, hvordan de bliver til et billede.«",
+      "first": "Tegn oven på de stiplede former først. Se så på det næste trin: Hvilke streger er nye?",
+      "stuck": "Lad eleven sige, hvilken form der kommer nu: rund, lang eller spids."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:two-syllable-words-soft-e",
+     "type": "G1-170",
+     "title": "Ord på to stavelser: kane, næse og pose",
+     "instruction": "Find den stavelse, der mangler, og læs ordet.",
+     "core": "lydrette-ord-g1170-3",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden.",
+     "hard": "lydrette-ord-svaer-g1170-12",
+     "easy": "lydrette-ord-let-g1170-7",
+     "script": {
+      "say": "»Sig pi-ge og ko-ne. Hør, hvor lille e er til sidst. Det kan næsten ikke høres, men det skal skrives.«",
+      "first": "Klap »rose« og »hane« sammen, og skriv dem på tavlen med en bue under hver stavelse. Tag den første opgave på arket sammen. Skal eleverne lytte efter ord, står de på siden »Til læreren«.",
+      "stuck": "Læs den første stavelse sammen, og hold på vokalen. Så kommer resten næsten af sig selv."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-290",
+     "title": "Skriv ordet efter, og skriv det to gange",
+     "instruction": "Skriv ordet efter, og skriv det derefter to gange.",
+     "core": "skriv-ordene-efter-klassevaerelse-k290-124",
+     "hard": "skriv-ordene-efter-svaer-frugter-k290-219",
+     "easy": "skriv-ordene-efter-let-kropsdele-k290-26",
+     "script": {
+      "say": "»Første gang hjælper stregerne jer. Så skriver I selv to gange.«",
+      "first": "Læs det første ord sammen. Skriv det oven på de stiplede bogstaver, og sig lydene imens. Så skriver eleverne det to gange på linjen. Se på klassens alfabet, hvis nogen er i tvivl om en retning.",
+      "stuck": "Lad eleven følge bogstaverne med fingeren først. Skrivningen skal stå på linjen, men den behøver ikke at være perfekt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hjælp regnormen hen til bladet",
+     "instruction": "Hjælp regnormen ned og op gennem gangene hen til bladet. Tegn en streg langs vejen.",
+     "core": "labyrintopgaver-g1421-5",
+     "spare": true,
+     "together": "Læs en bog, og find ét ord, der står mange gange. Skriv det på tavlen. Læs to sider igen, mens alle tæller med fingrene. Sig så ordet på tre måder: som en robot, som en løve og helt almindeligt.",
+     "script": {
+      "say": "»Op og ned gennem gangene. Find vejen helt hen til målet.«",
+      "first": "Find start og mål sammen. Følg gangene med fingeren, før der bliver tegnet.",
+      "stuck": "Sæt en lille prik, hver gang vejen deler sig. Så er det let at gå tilbage dertil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-26",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 26",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 26",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 26: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Hvad er ændret? Sæt kryds ved ordene",
+     "instruction": "Sæt en ring om de 3 fejl i det nederste billede, og sæt så kryds ved ordene for de ting, der er ændret.",
+     "core": "find-fem-fejl-g1414",
+     "spare": true,
+     "together": "Kort eller langt? Sig »hus« med lang vokal, og stræk armene ud. Sig »bus« med kort vokal, og knyt hænderne. Tag »ko«, »hat«, »sæl«, »kop« og »næse«. Eleverne viser med armene, hvad de hører. De må gerne være uenige; sig så ordet igen.",
+     "script": {
+      "say": "»Find det, der er ændret, og find så ordene til det.«",
+      "first": "Se på billedet, og find den første forskel sammen. Hvad hedder tingen? Læs ordene, og sæt kryds ved det rigtige.",
+      "stuck": "Læs ordlisten op for eleven, og lad den pege på hver ting på billedet."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729",
+     "title": "Lang eller kort vokal?",
+     "instruction": "Lyt. Er vokalen lang eller kort?",
+     "core": "sproglig-opmaerksomhed-g1729-3",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden.",
+     "hard": "sproglig-opmaerksomhed-svaer-g1729-12",
+     "easy": "sproglig-opmaerksomhed-let-g1729-7",
+     "script": {
+      "say": "»Kan I strække lyden i midten, eller er den kort? Lyt til huuus og bus.«",
+      "first": "Sig »hus – bus« og »næse – nisse«, og lad eleverne strække armene ud, når vokalen er lang. Er der ord, som skal læses op, står de på siden »Til læreren«. Sig dem to gange i dit eget tempo.",
+      "stuck": "Sig ordet på begge måder, først med lang og så med kort vokal. Hvilken måde er rigtig? Ordene kan lyde lidt forskelligt, alt efter hvor man kommer fra."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-304",
+     "title": "Skriv ordet med hjælp hele vejen",
+     "instruction": "Brug ordbanken, bogstavfelterne og det første bogstav, og skriv ordet.",
+     "core": "skriv-ordet-dyr-g1304",
+     "hard": "skriv-ordet-svaer-kropsdele-g1304",
+     "easy": "skriv-ordet-let-erhverv-g1304",
+     "script": {
+      "say": "»Her er der hjælp hele vejen: et billede, en ordbank, kasser og det første bogstav. Brug det, I har brug for.«",
+      "first": "Læs ordbanken i kor. Tag det første billede sammen, og skriv ét bogstav i hver kasse. Den, der gerne vil prøve uden hjælp, folder banken væk og tjekker bagefter.",
+      "stuck": "Sig ordet lyd for lyd sammen. Er en lyd svær at høre, så slå op i banken."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-krybdyr-og-padder-k044-5",
+     "spare": true,
+     "together": "Klappekoden: Lav en kode sammen: Ét klap betyder »rejs dig«, to klap betyder »sæt dig«, og tre betyder »drej rundt«. Prøv det. Så klapper en elev beskeden. Slut med to klap, så alle sidder ned.",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-27",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 27",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 27",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 27: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-418",
+     "title": "Sæt trinnene i rækkefølge: tegn en gris",
+     "instruction": "Trinnene er blandet: skriv 1 til 5 i boksene ved siden af dem, så de kommer i den rigtige rækkefølge, og tegn så billedet i den store boks.",
+     "core": "tegn-trin-for-trin-g1418-8",
+     "spare": true,
+     "together": "Det lille ord: Vælg ordet »og«. Læs en side højt af en bog. Hver gang eleverne hører »og«, rører de ved næsen. Læs siden igen, og tæl. Tag så ordet »på«. Kom der flere eller færre?",
+     "script": {
+      "say": "»Trinnene er kommet i uorden. Hvad skal man tegne først?«",
+      "first": "Find det trin, der har færrest streger. Det er begyndelsen. Skriv 1 dér. Når alle tallene er på plads, tegner eleverne.",
+      "stuck": "Sammenlign to trin: Hvilket af dem har én streg mere? Det kommer bagefter."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:first-double-consonants",
+     "type": "G1-806",
+     "title": "Hoppe, sokker og kasse: to ens bogstaver",
+     "instruction": "Læs ordene, og find dem med to ens bogstaver.",
+     "core": "staveregler-g1806-3",
+     "hard": "staveregler-svaer-g1806-12",
+     "easy": "staveregler-let-g1806-7",
+     "script": {
+      "say": "»I dag leder I efter to ens bogstaver ved siden af hinanden, som i kat-ten og ham-mer.«",
+      "first": "Skriv »kasse« og »hammer« på tavlen, og sæt streg under ss og mm. Læs dem sammen. Tag så den første opgave på arket i fællesskab, og læs ordet højt.",
+      "stuck": "Læs ordet for eleven, og lad fingeren følge med. Når du når de to ens bogstaver, siger I: »Der er to.«"
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:tricky-words-said-was-of-could",
+     "type": "G1-728",
+     "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+     "instruction": "Lyt, vælg det ord, der mangler, og skriv.",
+     "core": "hyppige-ord-g1728-3",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop.",
+     "hard": "hyppige-ord-svaer-g1728-12",
+     "easy": "hyppige-ord-let-g1728-7",
+     "script": {
+      "say": "»Også, mig, dig, sig, hvem, af og at. De små ord er drilske, for man siger dem ikke, som de staves.«",
+      "first": "Skriv »mig« på tavlen. Hvordan siger I det? Find de ord på arket, der ligner det. Læs alle ordene i kor, og tag den første opgave sammen. Ord til at læse op står på siden »Til læreren«.",
+      "stuck": "Lad eleven sige ordet, som det staves, og bagefter, som vi siger det. Så husker øret og øjet det sammen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hjælp kamelen hen til palmen",
+     "instruction": "Hjælp kamelen hen til palmen. Tegn en streg langs vejen.",
+     "core": "labyrintopgaver-k405-16",
+     "spare": true,
+     "together": "Hvad er historien på forsiden? Vælg en bog, klassen ikke kender. Vis kun forsiden, og lad eleverne fortælle i to minutter to og to, hvad bogen kan handle om. Hør tre forslag. Læs bogen, og se efter.",
+     "script": {
+      "say": "»Hvem skal hvorhen? Læs det, og tegn vejen.«",
+      "first": "Læs overskriften i kor. Find begyndelsen og målet, og følg vejen med fingeren.",
+      "stuck": "Kommer eleven til en blind vej, så gå tilbage til det sidste kryds, og prøv den anden side."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-28",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 28",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 28",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 28: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "title": "Prik til prik",
+     "instruction": "Start ved den orange prik. Tegn streger fra prik til prik i den rigtige rækkefølge, til billedet kommer frem.",
+     "core": "prik-til-prik-k285-3",
+     "spare": true,
+     "together": "Gør, som der står: Skriv »Hop to gange.« på tavlen. Sig ikke noget, og vent, til nogen læser og gør det. Skriv så: »Rør ved en stol.« og »Klap, og sæt dig.« Til sidst siger en elev noget, og du skriver det op.",
+     "script": {
+      "say": "»Der gemmer sig et billede bag prikkerne. Tallene viser, hvilken vej blyanten skal.«",
+      "first": "Find den orange prik. Sig tallene højt sammen, og træk de første tre streger i fællesskab. Så arbejder eleverne videre i deres eget tempo.",
+      "stuck": "Lad eleven sige tallet, finde det med fingeren og først så tegne stregen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-338",
+     "title": "Læs og sæt ring",
+     "instruction": "Læs hver sætning. Find det eller de billeder, den nævner, i rækken, og tegn en ring om dem. Sæt så kryds i den lille kasse.",
+     "core": "laes-og-goer-strand-g1338-4",
+     "hard": "laes-og-goer-svaer-ting-der-flyver-g1338-3",
+     "easy": "laes-og-goer-let-bondegardsdyr-g1338-3",
+     "script": {
+      "say": "»Læs hele sætningen, og gør så præcis, hvad der står. Er det én eller alle?«",
+      "first": "Læs den første sætning i kor. Hvad skal der ring om? Find det i rækken, sæt ring, og sæt kryds i den lille kasse, når det er gjort. Se efter, om sætningen nævner én ting eller flere.",
+      "stuck": "Lad eleven læse sætningen, dække den til og sige, hvad der skulle gøres. Er et ord for langt, så del det i stavelser sammen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:soft-d",
+     "type": "G1-183",
+     "title": "Mad, rød og gade: det bløde d",
+     "instruction": "Hør det bløde d, og skriv d på den rigtige plads.",
+     "core": "sproglig-opmaerksomhed-g1183-3",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem.",
+     "hard": "sproglig-opmaerksomhed-svaer-g1183-12",
+     "easy": "sproglig-opmaerksomhed-let-g1183-7",
+     "script": {
+      "say": "»D har to lyde. Sig dør. Sig mad. Kan I mærke, hvor tungen er?«",
+      "first": "Sig »dag«, »due«, »rød« og »gade«, og lad eleverne holde en knyttet hånd op, når d er hårdt, og en åben hånd, når det er blødt. Tag så det første ord på arket sammen. Ord, der skal læses op, står på siden »Til læreren«.",
+      "stuck": "Lad eleven sige ordet langsomt og mærke efter: Rører tungen lige bag tænderne og slipper, er d hårdt. Bliver tungen liggende blødt, er d blødt."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Hvad er det?",
+     "instruction": "Kun en del af billedet ses. Sæt ring om hele billedet, som delen hører til.",
+     "core": "find-forskellen-dyr-k069",
+     "spare": true,
+     "together": "Gør sætningen færdig: Læs en bog, men stop midt i en sætning, og lad eleverne gøre den færdig. »Så åbnede hun døren, og der stod …« Læs det rigtige bagefter. Var jeres forslag bedre? Så læs det med jeres ord.",
+     "script": {
+      "say": "»Vi ser kun en lille del. Hvad er det en del af?«",
+      "first": "Dæk en ting i lokalet, så kun hjørnet kan ses, og lad eleverne gætte. Se så på den første del på arket: farve, form, kant.",
+      "stuck": "Lad eleven sige, hvad den ser: »Den er rund og har striber.« Find så det hele billede, der har det samme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-29",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 29",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 29",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 29: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Hvad mangler i billedet?",
+     "instruction": "Sæt en ring om de 3 tomme steder i det nederste billede, hvor noget fra det øverste billede mangler, og sæt kryds i en boks for hver.",
+     "core": "find-fem-fejl-k399",
+     "spare": true,
+     "together": "Sætningen vokser: Skriv »Katten sover.« Spørg: »Hvor sover den?« Skriv sætningen igen med svaret: »Katten sover i en støvle.« Spørg: »Hvornår?« Bliv ved, til sætningen fylder hele tavlen. Læs den i ét åndedrag.",
+     "script": {
+      "say": "»Noget er blevet væk! Se på det øverste billede, og find de tomme steder i det nederste.«",
+      "first": "Nævn fem ting på det øverste billede sammen. Er de der alle sammen nedenunder? Sæt ring om det første tomme sted.",
+      "stuck": "Lad eleven pege på en ting øverst og så flytte fingeren lige ned til det samme sted."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:unscramble-sentence",
+     "type": "G1-282",
+     "title": "Sæt ordene i rækkefølge: med hjælp",
+     "instruction": "Brug det store bogstav og tegnet til sidst til at sætte ordene i rækkefølge. Skriv sætningen på linjen.",
+     "core": "byg-saetninger-krybdyr-og-padder-g1282-5",
+     "hard": "byg-saetninger-svaer-vaerktoj-g1282-3",
+     "easy": "byg-saetninger-let-klassevaerelse-g1282-3",
+     "script": {
+      "say": "»Ordene er blandet, men der er hjælp: Det første ord har stort bogstav, og det sidste har et punktum.«",
+      "first": "Skriv »sover. Katten« på tavlen. Hvilket ord kommer først, og hvordan kan man se det? Tag den første sætning på arket sammen: Find begyndelsen, find slutningen, og prøv resten højt.",
+      "stuck": "Lad eleven sige ordene i to forskellige rækkefølger. Den, der lyder som rigtigt dansk, er den rigtige."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:vowel-letter-two-sounds",
+     "type": "G1-184",
+     "title": "Is og fisk: ét bogstav, to lyde",
+     "instruction": "Sig ordet. Siger vokalen sit navn? Bogstavet siger sit navn Bogstavet siger en anden lyd 1 Sig ordet. Hvordan lyder bogstavet med streg under? Sæt ring om huset.",
+     "core": "sproglig-opmaerksomhed-g1184-3",
+     "pause": "Stå på ét ben, mens vi tæller til ti. Skift ben, og tæl til ti igen.",
+     "hard": "sproglig-opmaerksomhed-svaer-g1184-12",
+     "easy": "sproglig-opmaerksomhed-let-g1184-7",
+     "script": {
+      "say": "»Hvad hedder bogstavet? I. Hvad siger det i is? Og hvad siger det i fisk?«",
+      "first": "Skriv »is« og »fisk« på tavlen, og sæt streg under i. Sig bogstavets navn og så ordene. I det ene ord siger det sit navn, i det andet noget andet. Tag det første ord på arket sammen.",
+      "stuck": "Lad eleven sige bogstavets navn lige før ordet: »o – sol«, »o – kop«. Er det den samme lyd?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Den korteste vej hen til drengen",
+     "instruction": "Mange gader fører hen til drengen. Tegn den korteste vej for bussen, og skriv, hvor mange gadestykker det er.",
+     "core": "labyrintopgaver-g1422-5",
+     "spare": true,
+     "together": "Tungen på prøve: Sig en sætning, der er svær at sige: »Seks små snegle sneg sig sidelæns.« Sig den langsomt sammen, så hurtigere. Prøv også: »Bo bager brune boller.« Hvem kan lave en ny med samme lyd?",
+     "script": {
+      "say": "»Der er mange veje, men én er kortest. Hvordan finder man ud af det?«",
+      "first": "Læs opgaven sammen. Prøv to veje med fingeren, og tæl stykkerne. Tegn først, når den korteste er fundet.",
+      "stuck": "Lad eleven tegne et lille mærke for hvert stykke og tælle bagefter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-30",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 30",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 30",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 30: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-402",
+     "title": "Tegn oven på, og tegn selv: et isbæger",
+     "instruction": "Tegn oven på det grå billede med blyanten, og tegn det så selv i den tomme boks ved siden af.",
+     "core": "tegn-trin-for-trin-k402-12",
+     "spare": true,
+     "together": "Journalisten: Tag en blyant som mikrofon. »Hvad er det bedste ved at være en bi?« Den, der bliver spurgt, svarer som en bi. Lad så eleverne spørge. De begynder med hvem, hvad eller hvor. Interview en sten og en bus.",
+     "script": {
+      "say": "»Første gang hjælper det grå omrids. Anden gang tegner I selv.«",
+      "first": "Tegn oven på omridset sammen, og følg trinnene indeni. Så tegner eleverne billedet i den tomme boks.",
+      "stuck": "Lad eleven bruge fingeren på omridset, før blyanten kommer på."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-353",
+     "title": "Hv-ord: hvem, hvad, hvor",
+     "instruction": "Læs sætningen. Se på de markerede ord. Sæt ring om det hv-ord, der spørger efter dem.",
+     "core": "hv-ord-g1353-4",
+     "pause": "Hop ti små hop uden lyd. Læg så en hånd på maven, og mærk, hvordan du trækker vejret.",
+     "hard": "hv-ord-svaer-g1353-13",
+     "easy": "hv-ord-let-g1353-8",
+     "script": {
+      "say": "»Hvem er en person. Hvad er en ting. Hvor er et sted. Hvilket ord spørger efter det, der er markeret?«",
+      "first": "Skriv »Bo leger i haven.« på tavlen. Sæt streg under »i haven«. Hvordan spørger man om det? »Hvor leger Bo?« Tag så den første sætning på arket på samme måde.",
+      "stuck": "Lad eleven stille spørgsmålet højt med hvert af hv-ordene. Hvilket spørgsmål får det fremhævede som svar?"
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:capital-letter",
+     "type": "G1-718",
+     "title": "Sætninger med stort bogstav og punktum",
+     "instruction": "Hvilken sætning er skrevet rigtigt?",
+     "core": "stort-bogstav-og-punktum-g1718-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g1718-12",
+     "easy": "stort-bogstav-og-punktum-let-g1718-7",
+     "script": {
+      "say": "»En sætning begynder stort og slutter med en prik. Kan I finde begge dele?«",
+      "first": "Skriv »bo har en hue« på tavlen uden stort bogstav og punktum. Hvad mangler der? Ret det sammen, og tag så den første opgave på arket.",
+      "stuck": "Peg på begyndelsen: »Er det stort?« Peg på slutningen: »Er der en prik?« Det er de eneste to spørgsmål."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Ens og forskellig",
+     "instruction": "Se på hver række. Sæt ring om billedet, der er anderledes.",
+     "core": "find-forskellen-forar-k039-3",
+     "spare": true,
+     "together": "Læs en bog, og lad eleverne spørge. Når den er slut, må de stille spørgsmål til bogen: Hvem var det? Hvad skete der? Hvor boede de? De andre svarer. Find svaret på en side, når I er uenige.",
+     "script": {
+      "say": "»I hver række er der ét billede, der ikke er som de andre. Hvad er anderledes?«",
+      "first": "Tag den første række sammen. Den, der har fundet det, siger, hvad forskellen er, og ikke kun hvilket billede.",
+      "stuck": "Lad eleven pege på det første billede og så spørge ved hvert af de andre: »Er du ens?«"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-31",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 31",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 31",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 31: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415",
+     "title": "Spejlvendt billede: find fejlene",
+     "instruction": "Billede 2 er spejlvendt: Sæt en ring om de 4 ting, der stadig er anderledes (noget kan mangle), sæt kryds for hver, og fold langs linjen og tjek.",
+     "core": "find-fem-fejl-g1415-11",
+     "spare": true,
+     "together": "En historie i fem ord: Skriv »hund«, »hul«, »regn«, »støvle« og »hurra« på tavlen. Fortæl en kort historie sammen, hvor alle fem ord er med. Sæt en streg under hvert ord, når det er brugt. Kan I gøre det igen med en ny historie?",
+     "script": {
+      "say": "»Det ene billede er vendt om som i et spejl. Noget er alligevel forkert. Hvad?«",
+      "first": "Vis med en bog, hvordan noget ser ud i et spejl: Det, der var til højre, er nu til venstre. Find den første fejl sammen.",
+      "stuck": "Fold arket langs linjen, og hold det op mod lyset. Så ligger de to billeder oven på hinanden."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:story-key-details",
+     "type": "G1-739",
+     "title": "Læs en kort historie, og find svaret",
+     "instruction": "Læs historien, og find svarene i teksten.",
+     "core": "laeseforstaaelse-g1739-3",
+     "pause": "Skru en lang skrue ned i gulvet: Drej hele kroppen ned og langsomt op igen.",
+     "hard": "laeseforstaaelse-svaer-g1739-12",
+     "easy": "laeseforstaaelse-let-g1739-7",
+     "script": {
+      "say": "»Svaret står i historien. Man skal ikke gætte, man skal finde stedet.«",
+      "first": "Læs de svære ord øverst sammen. Læs så historien højt én gang, mens eleverne følger med, og lad dem læse den igen to og to. Tag det første spørgsmål, og sæt fingeren på det sted, hvor svaret står.",
+      "stuck": "Læs spørgsmålet højt, og find den sætning, der handler om det. Lad eleven læse netop den sætning igen."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366",
+     "title": "Indsæt det rigtige ord i bogstavfelter",
+     "instruction": "Se på billedet. Skriv det ord, der mangler, i felterne: et bogstav i hvert felt.",
+     "core": "indsaet-det-rigtige-ord-g1366",
+     "hard": "indsaet-det-rigtige-ord-svaer-g1366-12",
+     "easy": "indsaet-det-rigtige-ord-let-g1366-6",
+     "script": {
+      "say": "»Læs sætningen, og se på billedet. Hvilket ord mangler? Der er en kasse til hvert bogstav.«",
+      "first": "Læs den første sætning i kor, og sig »hm« dér, hvor ordet mangler. Hvad er det? Sig det lyd for lyd, og skriv ét bogstav i hver kasse. Læs så hele sætningen igen.",
+      "stuck": "Læs sætningen højt for eleven. Når ordet er sagt, tæller I kasserne sammen, før det bliver skrevet."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hjælp kyllingen hen til ægget",
+     "instruction": "Hjælp kyllingen hen til ægget. Tegn en streg på den brede vej, og hold dig inden for kanterne.",
+     "core": "labyrintopgaver-k406-8",
+     "spare": true,
+     "together": "Stemmen bag døren: En elev står med ryggen til. Peg på en anden, der siger: »Nu regner det.« med en forstillet stemme. Hvem var det? Eleven får tre gæt. Tag fem ture, og lad dem, der vil, komme til.",
+     "script": {
+      "say": "»Hold jer på vejen, og rør ikke kanterne.«",
+      "first": "Kør langsomt med fingeren på den brede vej. Blyanten følger bagefter i samme tempo.",
+      "stuck": "Stop ved hvert sving, flyt hånden, og kør videre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-32",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 32",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 32",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 32: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:how-to-draw",
+     "type": "G1-419",
+     "title": "Trin for trin: tegn en flodhest",
+     "instruction": "Tegn hvert trin i boksen under det, med de nye streger hver gang, og tegn så hele billedet større i boksen nederst.",
+     "core": "tegn-trin-for-trin-g1419-8",
+     "spare": true,
+     "together": "Orden i sætningen: Sig ordene i en forkert orden: »træ op Bo klatrer et i«. Eleverne finder sætningen: »Bo klatrer op i et træ.« Lad seks elever få et ord hver og stille sig i rækkefølge. De andre læser og retter.",
+     "script": {
+      "say": "»Et trin ad gangen. Se, hvad der er nyt, og tegn kun det.«",
+      "first": "Se på det første trin, og tegn det i boksen under det. Hvad er kommet til i det næste? Til sidst tegner eleverne hele billedet større.",
+      "stuck": "Peg på den nye streg i hvert trin. Resten står der allerede."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-341",
+     "title": "Læs og tjek: rigtigt eller forkert",
+     "instruction": "Læs hver sætning, og se på billedrækken. Er sætningen rigtig eller forkert? Sæt ring om det ord, der passer.",
+     "core": "laes-og-goer-skovdyr-g1341-4",
+     "pause": "Ræk den ene hånd over mod det modsatte knæ. Skift side. Otte gange i alt.",
+     "hard": "laes-og-goer-svaer-skovdyr-g1341-2",
+     "easy": "laes-og-goer-let-zoodyr-g1341-2",
+     "script": {
+      "say": "»Passer det, eller passer det ikke? Læs sætningen, og se så efter på billederne.«",
+      "first": "Sig to sætninger om lokalet, en rigtig og en forkert, og lad eleverne svare. Læs den første sætning på arket sammen, og find svaret på billederne, før nogen sætter ring.",
+      "stuck": "Del det i to: Hvad siger sætningen? Hvad viser billedet? Ordene »flere end« og »færre end« kan du forklare med blyanter."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:unscramble-sentence",
+     "type": "G1-249",
+     "title": "Sæt ordene i rækkefølge",
+     "instruction": "Ordene er blandet sammen. Sæt dem i den rigtige rækkefølge, og skriv sætningen på linjen med stort bogstav og punktum eller spørgsmålstegn.",
+     "core": "byg-saetninger-klassevaerelse-s-h-g1249-2",
+     "hard": "byg-saetninger-svaer-mad-sh-g1249-2",
+     "easy": "byg-saetninger-let-toj-sh-g1249-2",
+     "script": {
+      "say": "»Sæt ordene, så de bliver til en sætning. Husk stort bogstav og tegnet til sidst.«",
+      "first": "Skriv fire ord i uorden på tavlen: »en jeg har hue«. Lad fire elever være hver sit ord og stille sig rigtigt. Skriv sætningen. Er det et spørgsmål, slutter den med spørgsmålstegn.",
+      "stuck": "Spørg: »Hvem gør noget? Hvad gør de?« De to ord er næsten altid de første."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Find skyggen",
+     "instruction": "Tegn en streg fra hvert billede til dets skygge.",
+     "core": "find-par-aktiviteter-k057-6",
+     "spare": true,
+     "together": "Syng med fagter: Vælg en sang med bevægelser, eller find på bevægelser til en, alle kan. Syng den i tre hastigheder. Sidste gang laver I kun bevægelserne uden lyd og ser, om alle slutter samtidig.",
+     "script": {
+      "say": "»En skygge har ingen farver og intet ansigt. Man kan kun se kanten. Hvem hører den til?«",
+      "first": "Hold hånden op foran lyset eller tavlen, og se på skyggen. Tag så det første billede på arket: Hvad er særligt ved kanten? Find skyggen, og træk stregen.",
+      "stuck": "Kør fingeren rundt langs kanten af billedet, og find den samme bule eller spids på skyggen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-33",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-33",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 33",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 33",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 33: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286",
+     "title": "Tegn efter i kvadratnet",
+     "instruction": "Se godt på billedet til venstre. Farvelæg de samme felter i det tomme kvadratnet, så billedet bliver magen til det til venstre.",
+     "core": "tegn-efter-i-kvadratnet-k286-4",
+     "spare": true,
+     "together": "Tre ting i en historie: Find en blyant, en nøgle og et stykke papir. Læg dem i en række: Den første ting er begyndelsen, den næste midten og den sidste slutningen. Digt historien. Byt om på tingene, og fortæl den på ny.",
+     "script": {
+      "say": "»Lav en kopi af billedet. Tæl felterne, og farv de samme.«",
+      "first": "Begynd i øverste række. Hvor mange felter er tomme, før det første farvede kommer? Farv det samme sted i det andet net.",
+      "stuck": "Læg en lineal eller en strimmel papir under den række, eleven arbejder med."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:spaces-between-words",
+     "type": "G1-730",
+     "title": "Mellemrum mellem ordene",
+     "instruction": "Skriv sætningen med mellemrum.",
+     "core": "stort-bogstav-og-punktum-g1730-3",
+     "hard": "stort-bogstav-og-punktum-svaer-g1730-12",
+     "easy": "stort-bogstav-og-punktum-let-g1730-7",
+     "script": {
+      "say": "»Prøv at læse en sætning uden mellemrum. Det er næsten umuligt! Ordene skal have luft.«",
+      "first": "Skriv »Boharenbil.« på tavlen. Læs den langsomt, og sæt en streg, hver gang der kommer et nyt ord. Tag så den første opgave på arket på samme måde.",
+      "stuck": "Lad eleven sige sætningen og løfte en finger for hvert ord. Når der skrives, lægger den en finger mellem ordene."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-401",
+     "title": "Billedfortælling: begyndelse, midte og slutning",
+     "instruction": "Se på begyndelsen og slutningen af hver historie, og tegn, hvad der sker, i den tomme ramme i midten.",
+     "core": "billedserier-g1401-4",
+     "pause": "Vask vinduer i luften: store cirkler med den ene arm, så med den anden og så med begge.",
+     "hard": "billedserier-svaer-g1401-13",
+     "easy": "billedserier-let-g1401-8",
+     "script": {
+      "say": "»Vi kender begyndelsen og slutningen. Midten er væk. Hvad kan der være sket?«",
+      "first": "Fortæl den første begyndelse og slutning sammen. Saml tre forslag til midten. Så tegner eleverne hver sin midte i den tomme ramme. Alle forslag, der får historien til at hænge sammen, er rigtige.",
+      "stuck": "Spørg: »Hvad er anderledes på det sidste billede?« Noget må have fået det til at ske. Det er det, der skal tegnes."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hjælp bien med at samle alle solsikker",
+     "instruction": "Hjælp bien hen til honningen, og saml hver solsikke uden at gå den samme vej to gange. Sæt kryds i en cirkel for hver solsikke.",
+     "core": "labyrintopgaver-g1424-6",
+     "spare": true,
+     "together": "Læs en bog, og skift slutningen. Læs til næstsidste side, og luk bogen. Eleverne finder to og to på en slutning. Hør fire af dem. Læs så den rigtige. En bog har kun én slutning, men en fortæller kan have mange.",
+     "script": {
+      "say": "»Alt skal samles op på vejen, og ingen vej må bruges to gange.«",
+      "first": "Find de ting, der skal samles. Følg en vej med fingeren, og se, om alle kom med. Sæt et kryds for hver.",
+      "stuck": "Mangler der én, så gå tilbage til det sidste sted, hvor vejen delte sig."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-34",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-34",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 34,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 34",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 34",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 34: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-397",
+     "title": "Find tre fejl: Tennis i parken",
+     "instruction": "Find de 3 store fejl i det nederste billede, sæt en ring om dem, og sæt kryds i de 3 bokse.",
+     "core": "find-fem-fejl-k397-12",
+     "spare": true,
+     "together": "Læs med stemme: Skriv »Hvem er det?« på tavlen. Læs det glad, vredt, bange og hviskende. Eleverne gætter, hvordan du har det i historien. Så læser de selv. Skriv »Nu kommer den!«, og gør det samme.",
+     "script": {
+      "say": "»Der er lavet fejl i det nederste billede. De er store. Kan I finde dem?«",
+      "first": "Fortæl, hvad I ser på det øverste billede. Se så på det nederste, og find den første fejl sammen. Sæt kryds i en boks for hver.",
+      "stuck": "Dæk den nederste halvdel af begge billeder til, og sammenlign resten."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:list-and-note",
+     "type": "G1-741",
+     "title": "Skriv en liste og en seddel",
+     "instruction": "Læs sedlen, og skriv en pakkeliste.",
+     "core": "skriv-ordet-g1741-3",
+     "hard": "skriv-ordet-svaer-g1741-12",
+     "easy": "skriv-ordet-let-g1741-7",
+     "script": {
+      "say": "»En liste hjælper os med at huske, og en seddel siger noget til en, der ikke er her. Hvornår er det godt at have dem?«",
+      "first": "Lav en liste med tre ting på tavlen: »papir, saks, lim«, én ting på hver linje. Kig så på arket, og læs det, der står, sammen. Hvad skal der skrives?",
+      "stuck": "Lad eleven sige det højt først. Skriv så ét ord ad gangen; en liste behøver ikke hele sætninger."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:read-decodable-text",
+     "type": "G1-722",
+     "title": "Læs en lille tekst med flyd",
+     "instruction": "Læs teksten tre gange, og find svarene.",
+     "core": "laeseforstaaelse-g1722-3",
+     "pause": "Bliv helt lille på gulvet som et frø. Voks langsomt, og stræk alle fingre, når du er helt oppe.",
+     "hard": "laeseforstaaelse-svaer-g1722-12",
+     "easy": "laeseforstaaelse-let-g1722-7",
+     "script": {
+      "say": "»I dag læser I den samme lille tekst tre gange. Hør, hvor meget lettere det går den tredje gang.«",
+      "first": "Læs ordene øverst sammen, og læs så hele teksten højt for klassen. Eleverne læser den bagefter to og to, skiftevis en sætning hver. Først så ser I på spørgsmålene.",
+      "stuck": "Læs en sætning, og lad eleven læse den samme lige efter. Så er den tredje gennemlæsning sjov og ikke tung."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-044",
+     "title": "Find den anden størrelse",
+     "instruction": "Se på hver række. Sæt ring om den, der har en anden størrelse.",
+     "core": "find-forskellen-strand-sh-2-k044-6",
+     "spare": true,
+     "together": "Tegn et ord: Hver elev tegner en ting på et stykke papir på et minut. Saml dem. Vis en tegning ad gangen, og lad alle sige ordet og klappe stavelserne. Hvilken tegning kan have to navne?",
+     "script": {
+      "say": "»De ligner hinanden, men én har en anden størrelse. Hvilken?«",
+      "first": "Hold to blyanter op, en lang og en kort. Se så på den første række, og find den, der skiller sig ud.",
+      "stuck": "Sammenlign to ad gangen med fingrene: Er de lige store?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-35",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-35",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 35,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 35",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 35",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 35: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-403",
+     "title": "Tegn tegningen af en krabbe færdig",
+     "instruction": "Kig på hele billedet, tegn de streger, der mangler på det andet billede, og tegn så dit eget billede nedenunder.",
+     "core": "tegn-trin-for-trin-k403-11",
+     "spare": true,
+     "together": "Ét ord ad gangen: Lav en sætning sammen. Første elev siger ét ord, den næste ét ord til: »Der – sad – en – frø …« Når sætningen er færdig, siger den, det passer med, »punktum«. Lav fem sætninger, og husk den sjoveste.",
+     "script": {
+      "say": "»Omridset er her, men alt indeni mangler. Hvad skal der til?«",
+      "first": "Se på det hele billede, og nævn tre ting, der mangler i det andet. Tegn dem, og tegn så et helt billede nedenunder.",
+      "stuck": "Tag én del ad gangen, og peg på den på det færdige billede."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "1:revise-and-edit-checklist",
+     "type": "G1-742",
+     "title": "Læs højt, og skriv mere",
+     "instruction": "Ret teksten, og skriv to sætninger mere.",
+     "core": "stort-bogstav-og-punktum-g1742-3",
+     "pause": "Læg øret mod skulderen. Skift side. Pust langsomt ud, som om du puster på en varm suppe.",
+     "hard": "stort-bogstav-og-punktum-svaer-g1742-12",
+     "easy": "stort-bogstav-og-punktum-let-g1742-7",
+     "script": {
+      "say": "»Selv forfattere læser det, de har skrevet, igen og gør det bedre. Det øver I nu.«",
+      "first": "Læs eller skriv det første sammen, og læs det højt. Er der stort bogstav, mellemrum og punktum? Find så på en sætning mere: »Hvad ville du gerne vide?«",
+      "stuck": "Skriver eleven slet ikke, så lad den sige sætningen, og skriv det første ord sammen. Se kun efter én ting ad gangen, når der skal rettes."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:story-sequencing",
+     "type": "G1-402",
+     "title": "Billedserie: sæt sætningerne i rækkefølge, og find billederne",
+     "instruction": "Skriv tal i felterne, så hver histories sætninger kommer i rækkefølge, og tegn så en streg fra hver sætning til dens billede.",
+     "core": "billedserier-g1402-2",
+     "hard": "billedserier-svaer-g1402-13",
+     "easy": "billedserier-let-g1402-8",
+     "script": {
+      "say": "»Sætningerne er kommet i uorden, og billederne venter. Læs, sæt tal, og find billedet.«",
+      "first": "Læs sætningerne til den første historie i kor. Hvad må komme først? Skriv 1. Når rækkefølgen er fundet, trækker eleverne en streg fra hver sætning til dens billede.",
+      "stuck": "Begynd med billederne: Læg dem i rækkefølge med fingeren. Find så den sætning, der fortæller om det første."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Fra a til å med sneglen hen til salaten",
+     "instruction": "Hjælp sneglen hen til salaten. Gå hen til stenen med det næste lille bogstav, hver gang vejen deler sig.",
+     "core": "labyrintopgaver-k410-5",
+     "spare": true,
+     "together": "Ordet i øret: Læs en side op i en bog, og bed eleverne om at huske ét ord, de kan lide. Tag kredsen rundt, og hør ordene. Læs siden igen. Løft hånden, når dit ord kommer. Læs videre i bogen, så længe der er tid.",
+     "script": {
+      "say": "»De små bogstaver viser vej fra a til å.«",
+      "first": "Find a sammen, og sig, hvad der kommer bagefter. Gå til den næste sten, og fortsæt på samme måde.",
+      "stuck": "Sig de sidste tre bogstaver, I har været ved. Så kommer det næste af sig selv."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-36",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-36",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 36,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 36",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 36",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 36: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414",
+     "title": "Hvad er ændret? Sæt kryds ved ordene",
+     "instruction": "Sæt en ring om de 3 fejl i det nederste billede, og sæt så kryds ved ordene for de ting, der er ændret.",
+     "core": "find-fem-fejl-g1414-9",
+     "spare": true,
+     "together": "Vidste I det? Sig noget om et dyr, som er sandt: »En edderkop har otte ben.« »En flagermus sover med hovedet nedad.« Eleverne fortæller noget, de ved om et dyr. Er I i tvivl, så skriv spørgsmålet på tavlen til klassens lærer.",
+     "script": {
+      "say": "»Find det, der er ændret, og find så ordene til det.«",
+      "first": "Se på billedet, og find den første forskel sammen. Hvad hedder tingen? Læs ordene, og sæt kryds ved det rigtige.",
+      "stuck": "Læs ordlisten op for eleven, og lad den pege på hver ting på billedet."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:info-text-key-details",
+     "type": "G1-745",
+     "title": "Læs en fagtekst om et dyr",
+     "instruction": "Læs teksten, og find alle svarene. Læs disse sammen først: sæler skoven trøje 1 Læs teksten. Sælen Sælen bor i havet. Den spiser fisk. Sælen kan dykke langt ned. Den kan også ligge på land og hvile sig. Sælen har et lag af fedt, der varmer. Vi har mange sæler i Danmark.",
+     "core": "laeseforstaaelse-g1745-3",
+     "pause": "Rejs jer. Ræk op som et højt træ, og bøj jer som et træ i vinden. Tre gange, og så sidder vi igen.",
+     "hard": "laeseforstaaelse-svaer-g1745-12",
+     "easy": "laeseforstaaelse-let-g1745-7",
+     "script": {
+      "say": "»Det her er en fagtekst. Alt, hvad der står, er sandt. Hvad kan vi lære om dyret?«",
+      "first": "Spørg først: »Hvad ved I i forvejen?« Læs ordene øverst, og læs så teksten højt. Eleverne læser den bagefter to og to. Find svaret på det første spørgsmål i teksten sammen.",
+      "stuck": "Læs spørgsmålet, og peg på den linje, svaret står i. Lad eleven læse den linje alene."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:write-a-sentence",
+     "type": "G1-708",
+     "title": "Skriv en sætning til billedet",
+     "instruction": "Skriv en sætning til hvert billede.",
+     "core": "skriv-til-billedet-g1708-3",
+     "hard": "skriv-til-billedet-svaer-g1708-12",
+     "easy": "skriv-til-billedet-let-g1708-7",
+     "script": {
+      "say": "»Hvem er det, og hvad sker der? Sig det i en sætning, før I skriver den.«",
+      "first": "Se på det første billede, og saml tre sætninger mundtligt. Skriv den ene på tavlen med stort bogstav, mellemrum og punktum. Læs opgaven på arket sammen, og lad eleverne gå i gang.",
+      "stuck": "Lad eleven sige sætningen og tælle ordene på fingrene. Et ord, der er stavet, som det lyder, kan læses og er fint."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "Hvad er det?",
+     "instruction": "Kun en del af billedet ses. Sæt ring om hele billedet, som delen hører til.",
+     "core": "find-forskellen-former-k069",
+     "spare": true,
+     "together": "Fagbogsjagt: Tag en fagbog, og læs tre overskrifter op. Eleverne vælger den, de vil høre mest om. Læs siden, og se på billederne og det, der står under dem. Hvad lærte I? Lad tre elever svare med en hel sætning.",
+     "script": {
+      "say": "»Vi ser kun en lille del. Hvad er det en del af?«",
+      "first": "Dæk en ting i lokalet, så kun hjørnet kan ses, og lad eleverne gætte. Se så på den første del på arket: farve, form, kant.",
+      "stuck": "Lad eleven sige, hvad den ser: »Den er rund og har striber.« Find så det hele billede, der har det samme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-37",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-37",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 37,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 37",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 37",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 37: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:grid-copy",
+     "type": "G1-416",
+     "title": "Tegn en påfugl med gitter",
+     "instruction": "Kig på billedet i gitteret, tegn det felt for felt i det tomme gitter, og tegn det så en gang til uden gitter.",
+     "core": "tegn-trin-for-trin-g1416-8",
+     "spare": true,
+     "together": "Det modsatte: Sig »stor«, og ræk op. Eleverne siger »lille« og går ned i knæ. Tag »høj«, »hurtig«, »stille« og »våd«. Hver gang finder I en bevægelse til begge ord. Findes der ord, som ikke har et modsat ord? Prøv »stol«.",
+     "script": {
+      "say": "»Felt for felt kan man tegne næsten hvad som helst. Se kun på ét felt ad gangen.«",
+      "first": "Peg på det øverste felt til venstre, og tegn det, der er i det, på den samme plads i det tomme gitter. Gå videre til feltet ved siden af.",
+      "stuck": "Dæk de andre felter til med to stykker papir, så eleven kun ser det ene."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-307",
+     "title": "Modsætninger: skriv det modsatte ord",
+     "instruction": "Læs ordet på hvert kort. Find det modsatte ord i ordbanken, og skriv det på linjen.",
+     "core": "modsaetninger-g1307-4",
+     "hard": "modsaetninger-svaer-g1307-13",
+     "easy": "modsaetninger-let-g1307-8",
+     "script": {
+      "say": "»Stor og lille, tør og våd. Hvilket ord betyder det modsatte?«",
+      "first": "Sig fem ord, og lad eleverne sige det modsatte i kor. Læs så ordene i ordbanken, hvis der er en på arket, og find makkeren til det første ord.",
+      "stuck": "Sæt ordet ind i en sætning: »Gulvet er ikke …, det er …« Så dukker det modsatte tit op af sig selv."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:repeated-reading",
+     "type": "G1-786",
+     "title": "Læs tre gange: med flyd og indlevelse",
+     "instruction": "Læs teksten tre gange, og find svarene.",
+     "core": "laeseforstaaelse-g1786-3",
+     "pause": "Skriv et stort S i luften med albuen, så med næsen og til sidst med foden.",
+     "hard": "laeseforstaaelse-svaer-g1786-12",
+     "easy": "laeseforstaaelse-let-g1786-7",
+     "script": {
+      "say": "»Hvordan lyder det, når nogen råber? Når nogen er glad? Det kan man høre, når man læser godt.«",
+      "first": "Læs teksten højt med stemme, så personerne lyder forskelligt. Læs den så i kor. Tredje gang læser eleverne to og to. Udråbstegn og spørgsmålstegn viser, hvad stemmen skal.",
+      "stuck": "Tag kun replikkerne, og lad eleven sige dem efter dig med den samme stemme. Opgaven nedenunder kan løses sammen."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Få fisken sikkert hen til koralen",
+     "instruction": "Hjælp fisken hen til koralen. Tag ingen vej, hvor der er en haj eller en vandmand.",
+     "core": "labyrintopgaver-g1425-6",
+     "spare": true,
+     "together": "Hvad laver du? Lad, som om du maler en væg. En elev spørger: »Hvad laver du?« Svar noget helt andet: »Jeg klipper en løve.« Så skal eleven klippe en løve, og den næste spørger. Legen må gerne blive helt skør.",
+     "script": {
+      "say": "»Nogle veje er farlige. Læs, hvad I skal holde jer fra.«",
+      "first": "Læs opgaven sammen, og find de steder, der ikke må røres. Følg så en sikker vej med fingeren.",
+      "stuck": "Lad eleven sætte et kryds over de veje, der er spærret. Så er der færre tilbage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-38",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-38",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 38,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 38",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 38",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 38: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285",
+     "title": "Prik til prik",
+     "instruction": "Start ved den orange prik. Tegn streger fra prik til prik i den rigtige rækkefølge, til billedet kommer frem.",
+     "core": "prik-til-prik-k285-4",
+     "spare": true,
+     "together": "Fællesordet: Sig »æble, pære, banan«. »Hvad kan vi kalde dem alle sammen?« Tag også »hammer, sav« og »bus, tog, cykel«. Så siger du fællesordet »tøj«, og eleverne finder ti ting, der hører med.",
+     "script": {
+      "say": "»Der gemmer sig et billede bag prikkerne. Tallene viser, hvilken vej blyanten skal.«",
+      "first": "Find den orange prik. Sig tallene højt sammen, og træk de første tre streger i fællesskab. Så arbejder eleverne videre i deres eget tempo.",
+      "stuck": "Lad eleven sige tallet, finde det med fingeren og først så tegne stregen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:singular-plural",
+     "type": "K-302",
+     "title": "Ental og flertal: de første ord",
+     "instruction": "Én eller flere? Skriv oven i det ord, der betyder flere.",
+     "core": "ental-og-flertal-krybdyr-og-padder-k302-5",
+     "hard": "ental-og-flertal-svaer-toj-sh-k302-2",
+     "easy": "ental-og-flertal-let-objekter-sh-k302-2",
+     "script": {
+      "say": "»En kat, to katte. Ordet får en hale på, når der er flere. Lyt, og se efter.«",
+      "first": "Sig »en stol – to …« og »en bog – to …«, og lad eleverne sige resten. Se på arket: Hvor er der én, og hvor er der flere? Skriv oven i det første ord sammen.",
+      "stuck": "Lad eleven tælle tingene på billedet og sige tallet sammen med ordet."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:text-features",
+     "type": "G1-746",
+     "title": "Overskrift, billede og billedtekst",
+     "instruction": "Vælg overskriften, og skriv en ny billedtekst. Læs disse sammen først: sove skov højt trøje 1 Læs teksten. Hvilken overskrift passer? Sæt ring om den. Et telt er som et lille hus af stof. Vi sætter det op med stænger. I et telt kan du sove på tur. Et telt, der er sat op Telte Huse Skov 2 Skriv overskriften i ruden over teksten, og skriv en ny billedtekst her.",
+     "core": "laeseforstaaelse-g1746-3",
+     "pause": "Gå på stedet, først som en myre, så som en elefant. Stop, når jeg løfter hånden.",
+     "hard": "laeseforstaaelse-svaer-g1746-12",
+     "easy": "laeseforstaaelse-let-g1746-7",
+     "script": {
+      "say": "»En side i en fagbog har en overskrift, et billede og en lille tekst til billedet. Hvad skal de hver især?«",
+      "first": "Tag en fagbog fra klassen, og find de tre ting på en side. Se så på arket: Hvor står overskriften, og hvor skal billedteksten være? Tag den første opgave sammen.",
+      "stuck": "Læs teksten sammen, og spørg: »Hvad handler det hele om?« Svaret er overskriften. »Hvad kan man se her?« Det er billedteksten."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039",
+     "title": "Ens og forskellig",
+     "instruction": "Se på hver række. Sæt ring om billedet, der er anderledes.",
+     "core": "find-forskellen-dessert-s-h-k039-4",
+     "spare": true,
+     "together": "Læs et digt eller en remse fra en af klassens bøger. Læs det igen, og stop før rimordet, så eleverne siger det. Del klassen i to, og lad grupperne læse eller sige hver sin linje. Slut med hele digtet i kor.",
+     "script": {
+      "say": "»I hver række er der ét billede, der ikke er som de andre. Hvad er anderledes?«",
+      "first": "Tag den første række sammen. Den, der har fundet det, siger, hvad forskellen er, og ikke kun hvilket billede.",
+      "stuck": "Lad eleven pege på det første billede og så spørge ved hvert af de andre: »Er du ens?«"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-39",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-39",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 39,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 39",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 39",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 39: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399",
+     "title": "Hvad mangler i billedet?",
+     "instruction": "Sæt en ring om de 3 tomme steder i det nederste billede, hvor noget fra det øverste billede mangler, og sæt kryds i en boks for hver.",
+     "core": "find-fem-fejl-k399-9",
+     "spare": true,
+     "together": "Det samme på en anden måde: Sig »Jeg er glad.« Hvem kan sige det med et andet ord? Saml ord på tavlen: »munter«, »fornøjet«. Gå rundt på gulvet, som ordet siger. Tag så »hurtig« og »træt«.",
+     "script": {
+      "say": "»Noget er blevet væk! Se på det øverste billede, og find de tomme steder i det nederste.«",
+      "first": "Nævn fem ting på det øverste billede sammen. Er de der alle sammen nedenunder? Sæt ring om det første tomme sted.",
+      "stuck": "Lad eleven pege på en ting øverst og så flytte fingeren lige ned til det samme sted."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:words-by-category",
+     "type": "G2-651",
+     "title": "Fællesord: hvad hører sammen?",
+     "instruction": "Find gøgeungen, og skriv ordene i grupper.",
+     "core": "ordforraad-g2651-3",
+     "hard": "ordforraad-svaer-g2651-12",
+     "easy": "ordforraad-let-g2651-7",
+     "script": {
+      "say": "»Æble, pære og banan. Hvad kan vi kalde dem alle sammen med ét ord? Det hedder et fællesord.«",
+      "first": "Sig tre ting fra lokalet, og lad eleverne finde fællesordet: »stol, bord, reol – det er møbler«. Læs ordene øverst på arket sammen, og tag så den første række.",
+      "stuck": "Lad eleven sige: »En … er en slags …« Passer det på alle ordene i rækken, er fællesordet fundet. Den, der ikke passer, er gøgeungen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:writing-tells-something",
+     "type": "G1-970",
+     "title": "Skilte og sedler: skrift, der siger noget",
+     "instruction": "Læs skiltene. Hvad vil de fortælle os?",
+     "core": "laes-og-goer-g1970-3",
+     "pause": "Klap på knæene, i hænderne og på knæene igen. Hurtigere og hurtigere, og så stop.",
+     "hard": "laes-og-goer-svaer-g1970-12",
+     "easy": "laes-og-goer-let-g1970-7",
+     "script": {
+      "say": "»Skilte taler til os uden stemme. Hvad siger de?«",
+      "first": "Find et skilt eller en seddel i klassen, og læs den. Hvem har skrevet den, og hvem skal læse den? Læs så det første skilt på arket sammen, og find ud af, hvad det betyder.",
+      "stuck": "Spørg: »Hvor ville du se det skilt?« Når eleven kan se stedet for sig, er betydningen lettere at finde."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Fra A til Å med helikopteren hen til bjerget",
+     "instruction": "Hjælp helikopteren hen til bjerget. Gå hen til stenen med det næste bogstav i alfabetet, hver gang vejen deler sig.",
+     "core": "labyrintopgaver-k409-5",
+     "spare": true,
+     "together": "Tre ord fra dig: Vælg en ting i lokalet, og sig tre ord om den: »høj, hvid, kold«. Hvad er det? Eleverne gætter og finder selv på. Den, der gætter, behøver ikke at være den næste; spørg, hvem der har lyst.",
+     "script": {
+      "say": "»Alfabetet viser vej. Hvilket bogstav kommer nu?«",
+      "first": "Sig alfabetet sammen, og find A. Hver gang vejen deler sig, vælger eleverne det bogstav, der kommer bagefter.",
+      "stuck": "Lad eleven se på klassens alfabet og sige bogstaverne højt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "dadan1-skoleuge-40",
+   "slug": "vikartime-dansk-1-klasse-skoleuge-40",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 40,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikartime i dansk, 1. klasse: skoleuge 40",
+   "metaTitle": "Vikartime i dansk til 1. klasse, skoleuge 40",
+   "metaDescription": "Vikartime i dansk til 1. klasse, skoleuge 40: 45 minutter, 2 arbejdsark og 2 ekstra ark, kun repetition af kendt stof. Vejledning til vikaren trin for trin.",
+   "minutes": 45,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:how-to-draw",
+     "type": "K-404",
+     "title": "Tegn en ged, og skriv ordet",
+     "instruction": "Følg trinnene, og tegn billedet i boksen, skriv så oven på det stiplede ord, og skriv ordet selv på den tomme linje.",
+     "core": "tegn-trin-for-trin-k404-8",
+     "spare": true,
+     "together": "Årets ord: Hver elev vælger et ord, der er rart at sige. Det kan være »sommerfugl« eller »mudder«. Tag kredsen rundt, og sig ordene langsomt. Skriv dem alle på tavlen, og læs dem til sidst som et digt.",
+     "script": {
+      "say": "»Først tegner I det, og så skriver I, hvad det er.«",
+      "first": "Følg trinnene et ad gangen. Når billedet er færdigt, siger alle ordet langsomt sammen, og eleverne skriver det.",
+      "stuck": "Er ordet svært at skrive, så sig det lyd for lyd sammen."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:articles",
+     "type": "K-306",
+     "title": "En eller et: fire billeder",
+     "instruction": "Sig ordet til hvert billede, og sæt ring om en eller et.",
+     "core": "en-eller-et-frugter-k306",
+     "easy": "en-eller-et-let-kropsdele-k306",
+     "script": {
+      "say": "»Hedder det en hus eller et hus? Øret ved det. Sig begge dele højt.«",
+      "first": "Tag fem ting i lokalet: en stol, et bord. Sig dem med det forkerte ord først, så alle kan høre, at det lyder skørt. Tag så det første billede på arket.",
+      "stuck": "Der er ingen regel, man kan regne ud. Sig ordet med en og med et, og lad eleven gentage det rigtige. Lærer eleven dansk som et nyt sprog, siger I alle ordene sammen."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:riddles",
+     "type": "G1-003",
+     "title": "Gåder: læs, gæt, og skriv din egen",
+     "instruction": "Læs gåden, og find det billede, der passer.",
+     "core": "laeseforstaaelse-g1003-3",
+     "pause": "Drej skuldrene fem gange bagud. Ryst hænderne, til blyanten er faldet helt ud af dem.",
+     "hard": "laeseforstaaelse-svaer-g1003-12",
+     "easy": "laeseforstaaelse-let-g1003-7",
+     "script": {
+      "say": "»En gåde siger ikke, hvad det er. Den giver spor. Hvor mange spor skal I bruge?«",
+      "first": "Sig en gåde om noget i lokalet: »Den har fire ben og kan ikke gå.« Eleverne gætter. Tag så den første gåde på arket sammen. Er der gåder, som skal læses op, står de på siden »Til læreren«.",
+      "stuck": "Tag ét spor ad gangen. Hvilke svar passer på det første? Hvilke af dem passer også på det næste?"
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057",
+     "title": "Find skyggen",
+     "instruction": "Tegn en streg fra hvert billede til dets skygge.",
+     "core": "find-par-koretojer-k057",
+     "spare": true,
+     "together": "Den bedste bog: Læg fem billedbøger på gulvet. Eleverne går rundt og ser på dem. Så stiller de sig ved den, de helst vil høre. Læs den, flest står ved. Er der tid, læser du begyndelsen af en til.",
+     "script": {
+      "say": "»En skygge har ingen farver og intet ansigt. Man kan kun se kanten. Hvem hører den til?«",
+      "first": "Hold hånden op foran lyset eller tavlen, og se på skyggen. Tag så det første billede på arket: Hvad er særligt ved kanten? Find skyggen, og træk stregen.",
+      "stuck": "Kør fingeren rundt langs kanten af billedet, og find den samme bule eller spids på skyggen."
+     }
+    }
+   ]
   }
  ]
 }

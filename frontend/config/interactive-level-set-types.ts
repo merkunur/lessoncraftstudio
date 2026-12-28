@@ -186,7 +186,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   'color-by-number': ['k104'],   // sv förskoleklass world pages (yfy)
   'days-and-months': ['g1023', 'g1024', 'g1026', 'k091'],   // sv-world-1 and sv-world-3 (Swedish NO/SO/idrott åk 1 and 3, 2026-12-22): printed pages
   'ordinal-numbers': ['g1905', 'g2153'],   // French maths batch yie
-  'number-words': ['g3171'],   // French maths batch yie
+  'number-words': ['g3171', 'da:g1181', 'da:g1182'],   // French maths batch yie
 };
 
 /**

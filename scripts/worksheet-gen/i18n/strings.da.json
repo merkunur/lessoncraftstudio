@@ -4134,7 +4134,7 @@
   },
   "K-537": {
     "title": "Rimevendespil",
-    "instruction": "Klip kortene ud, og læg dem med bagsiden opad. Vend to kort. Hvis billederne rimer, må du beholde dem!"
+    "instruction": "Klip kortene ud, og læg dem med bagsiden opad. Vend to kort. Hvis ordene rimer, må du beholde dem!"
   },
   "K-538": {
     "title": "Hvilken rimer ikke?",
@@ -5048,5 +5048,680 @@
   "K-631": {
     "title": "{U}: Læs og snak",
     "instruction": "Læs bogen en gang til. Snak så om den med en voksen."
+  },
+  "K-903": {
+    "title": "Hvad er det, der larmer? Lyt, og find billedet",
+    "instruction": "Lyt til lyden. Hvad laver den? Sæt ring om billedet.",
+    "printTitle": "Hvad er det, der larmer? Lyt, og find billedet"
+  },
+  "K-922": {
+    "title": "Hej, jeg hedder …: hils, spørg og fortæl",
+    "instruction": "Hvad kan man sige her? Sæt ring om det rigtige tal.",
+    "printTitle": "Hej, jeg hedder …: hils, spørg og fortæl"
+  },
+  "K-924": {
+    "title": "Øjne, ører og krop: sådan lytter vi",
+    "instruction": "Lyt, og gør det med kroppen. Find så billedet, og sæt ring om det.",
+    "printTitle": "Øjne, ører og krop: sådan lytter vi"
+  },
+  "K-735": {
+    "title": "Vores regler for samtale: én taler ad gangen",
+    "instruction": "Er det en god regel for samtale? Farv ringen under ja eller nej.",
+    "printTitle": "Vores regler for samtale: én taler ad gangen"
+  },
+  "K-930": {
+    "title": "Indestemme og udestemme: hvad passer her?",
+    "instruction": "Hviske, tale eller råbe? Farv ringen under den stemme, der passer.",
+    "printTitle": "Indestemme og udestemme: hvad passer her?"
+  },
+  "K-933": {
+    "title": "Lyt, og farvelæg: tøj til efteråret",
+    "instruction": "Lyt til to ting på én gang. Farv begge dele.",
+    "printTitle": "Lyt, og farvelæg: tøj til efteråret"
+  },
+  "K-736": {
+    "title": "Mit navn: bogstaver og prikker",
+    "instruction": "Klap navnet. Hvor mange klap? Farv ringen.",
+    "printTitle": "Mit navn: bogstaver og prikker"
+  },
+  "K-187": {
+    "title": "Gør rimet færdigt: hvilket ord passer?",
+    "instruction": "Lyt godt efter. Hvilket ord rimer og passer? Sæt ring om det.",
+    "printTitle": "Gør rimet færdigt: hvilket ord passer?"
+  },
+  "K-910": {
+    "title": "Remser: klap rytmen, og find rimet",
+    "instruction": "Klap rytmen. Farv en ring for hvert klap.",
+    "printTitle": "Remser: klap rytmen, og find rimet"
+  },
+  "K-914": {
+    "title": "Ens eller forskellige? Lyt godt efter",
+    "instruction": "Lyt til den første lyd. Er ordene ens eller forskellige? Farv ringen.",
+    "printTitle": "Ens eller forskellige? Lyt godt efter"
+  },
+  "K-904": {
+    "title": "Lange ord og korte ord: klap, og lyt",
+    "instruction": "Klap ordet. Hvor mange klap hører du? Farv ringen.",
+    "printTitle": "Lange ord og korte ord: klap, og lyt"
+  },
+  "K-915": {
+    "title": "To ord bliver til ét nyt: sne og mand",
+    "instruction": "Lyt til to ord. Hvilket nyt ord bliver det? Sæt ring om det.",
+    "printTitle": "To ord bliver til ét nyt: sne og mand"
+  },
+  "K-912": {
+    "title": "Stavelsesleg: hvad er der tilbage?",
+    "instruction": "Lyt godt efter, og tag en del af ordet væk. Sæt ring om det, der er tilbage.",
+    "printTitle": "Stavelsesleg: hvad er der tilbage?"
+  },
+  "K-911": {
+    "title": "Hvor mange ord hører du? Tæl, og farv",
+    "instruction": "Lyt til sætningen. Hvor mange ord er der? Farv ringen.",
+    "printTitle": "Hvor mange ord hører du? Tæl, og farv"
+  },
+  "K-908": {
+    "title": "Robotsprog: hvilket ord er det?",
+    "instruction": "Lyt til robotten. Nu siger den én lyd ad gangen. Sæt ring om billedet.",
+    "printTitle": "Robotsprog: hvilket ord er det?"
+  },
+  "K-916": {
+    "title": "En brik for hver lyd: stræk ordet",
+    "instruction": "Stræk ordet. Hvor mange lyde hører du? Farv felterne.",
+    "printTitle": "En brik for hver lyd: stræk ordet"
+  },
+  "K-905": {
+    "title": "Skilte og symboler omkring os",
+    "instruction": "Lyt. Hvilket af de tre skilte passer? Sæt ring om det.",
+    "printTitle": "Skilte og symboler omkring os"
+  },
+  "K-917": {
+    "title": "Hvor begynder vi at læse? Bogen og linjerne",
+    "instruction": "Fra hvilken side begynder vi at læse? Farv ringen under billedet.",
+    "printTitle": "Hvor begynder vi at læse? Bogen og linjerne"
+  },
+  "K-738": {
+    "title": "Ét ord, én rude: også de små ord tæller",
+    "instruction": "Sig selv sætningen. Farv en rude for hvert ord.",
+    "printTitle": "Ét ord, én rude: også de små ord tæller"
+  },
+  "K-743": {
+    "title": "Guldlok og de tre bjørne: mindst, mellemst og størst",
+    "instruction": "Lyt til eventyret. Hvad sker der først? Skriv tal ved billederne.",
+    "printTitle": "Guldlok og de tre bjørne: mindst, mellemst og størst"
+  },
+  "K-940": {
+    "title": "Hvad sker der nu? Gæt, og find spor",
+    "instruction": "Lyt til begyndelsen. Hvad passer bedst bagefter? Sæt ring om tallet.",
+    "printTitle": "Hvad sker der nu? Gæt, og find spor"
+  },
+  "K-941": {
+    "title": "Fortæl eventyret igen: Pandekagen",
+    "instruction": "Lyt til eventyret. Hvad sker der først? Skriv tal ved billederne.",
+    "printTitle": "Fortæl eventyret igen: Pandekagen"
+  },
+  "K-944": {
+    "title": "Dukketeater: hvem siger hvad?",
+    "instruction": "Hvem siger det her? Farv ringen under den rigtige.",
+    "printTitle": "Dukketeater: hvem siger hvad?"
+  },
+  "K-943": {
+    "title": "To eventyr: hvad er ens, og hvad er forskelligt?",
+    "instruction": "Pandekagen, De tre bukke Bruse eller begge to? Farv ringen.",
+    "printTitle": "To eventyr: hvad er ens, og hvad er forskelligt?"
+  },
+  "K-939": {
+    "title": "Eventyr, fabel eller remse?",
+    "instruction": "Eventyr, remse eller fabel? Farv ringen."
+  },
+  "K-741": {
+    "title": "Forsiden: titel, forfatter og illustrator",
+    "instruction": "Hvem gør det, forfatteren eller illustratoren? Farv ringen.",
+    "printTitle": "Forsiden: titel, forfatter og illustrator"
+  },
+  "K-742": {
+    "title": "Hvem er med, hvor er de, og hvad sker der?",
+    "instruction": "Lyt til historien. Find svaret blandt tre billeder. Sæt ring om det.",
+    "printTitle": "Hvem er med, hvor er de, og hvad sker der?"
+  },
+  "K-926": {
+    "title": "Et nyt ord fra bogen",
+    "instruction": "Er det rigtigt? Farv ringen under ja eller nej.",
+    "printTitle": "Et nyt ord fra bogen"
+  },
+  "K-942": {
+    "title": "Hvad er problemet, og hvordan løser de det?",
+    "instruction": "Hvilken løsning er god? Sæt ring om tallet.",
+    "printTitle": "Hvad er problemet, og hvordan løser de det?"
+  },
+  "K-832": {
+    "title": "Det minder mig om …",
+    "instruction": "Hvis minde passer til bogen? Sæt ring om tallet.",
+    "printTitle": "Det minder mig om …"
+  },
+  "K-744": {
+    "title": "Historie eller fagbog? Hvad er fundet på?",
+    "instruction": "Lyt godt efter. Er det fundet på, eller er det fakta? Farv ringen.",
+    "printTitle": "Historie eller fagbog? Hvad er fundet på?"
+  },
+  "K-919": {
+    "title": "Min yndlingsbog, fordi …",
+    "instruction": "Hvem fortæller, hvorfor bogen er god? Sæt ring om tallet.",
+    "printTitle": "Min yndlingsbog, fordi …"
+  },
+  "K-951": {
+    "title": "Jeg vælger en bog på biblioteket",
+    "instruction": "Er det en god idé på biblioteket? Farv ringen under ja eller nej.",
+    "printTitle": "Jeg vælger en bog på biblioteket"
+  },
+  "K-909": {
+    "title": "Ét ord, to billeder: krone, blad og mus",
+    "instruction": "Lyt til sætningen. Hvilket billede passer? Sæt ring om det.",
+    "printTitle": "Ét ord, to billeder: krone, blad og mus"
+  },
+  "K-936": {
+    "title": "Stille eller larmende? Sortér, og sammenlign",
+    "instruction": "Lyt til de to ord. Hvilket billede passer til dem begge? Sæt ring om det.",
+    "printTitle": "Stille eller larmende? Sortér, og sammenlign"
+  },
+  "K-935": {
+    "title": "Liste, hoppe, vralte: vis ordet med kroppen",
+    "instruction": "Hvordan ville du bevæge dig? Sæt ring om tallet.",
+    "printTitle": "Liste, hoppe, vralte: vis ordet med kroppen"
+  },
+  "K-875": {
+    "title": "Én bil, mange biler: sådan siger vi",
+    "instruction": "Se på billedet. Hvad lyder rigtigt? Sæt ring om tallet.",
+    "printTitle": "Én bil, mange biler: sådan siger vi"
+  },
+  "K-906": {
+    "title": "Én ting, mange sprog: hør, hvad der ligner",
+    "instruction": "Lyt til ordene fra andre sprog. Hvilket billede er det? Sæt ring om det.",
+    "printTitle": "Én ting, mange sprog: hør, hvad der ligner"
+  },
+  "K-856": {
+    "title": "Jeg, a eller æ? Vi taler forskelligt",
+    "instruction": "Lyt: jeg, a eller æ? Hvem taler? Farv ringen.",
+    "printTitle": "Jeg, a eller æ? Vi taler forskelligt"
+  },
+  "K-081": {
+    "title": "Ord, der gør glad, og ord, der gør ondt",
+    "instruction": "Hvad kan du sige, så den anden får det bedre? Sæt ring om tallet.",
+    "printTitle": "Ord, der gør glad, og ord, der gør ondt"
+  },
+  "K-929": {
+    "title": "Spørg videre: hvilket spørgsmål passer?",
+    "instruction": "Hvad kan du spørge om nu? Sæt ring om tallet.",
+    "printTitle": "Spørg videre: hvilket spørgsmål passer?"
+  },
+  "K-737": {
+    "title": "Fortællehånden: fem fingre, fem spørgsmål",
+    "instruction": "Lyt til historien. Fem spørgsmål! Sæt ring om svarene.",
+    "printTitle": "Fortællehånden: fem fingre, fem spørgsmål"
+  },
+  "K-928": {
+    "title": "Vis og fortæl: gæt, hvad det er",
+    "instruction": "Lyt til de tre spor. Hvilken ting er det? Sæt ring om den.",
+    "printTitle": "Vis og fortæl: gæt, hvad det er"
+  },
+  "K-937": {
+    "title": "Fortæl mere: sætningen vokser",
+    "instruction": "Lyt til sætningen. Hvilket billede passer til sidst? Sæt ring om det.",
+    "printTitle": "Fortæl mere: sætningen vokser"
+  },
+  "K-934": {
+    "title": "Lyt og gør: tre ting efter hinanden",
+    "instruction": "Lyt til tre ting. Gør dem. Skriv 1, 2 og 3.",
+    "printTitle": "Lyt og gør: tre ting efter hinanden"
+  },
+  "K-931": {
+    "title": "Jeg er glad, fordi …: følelser og grunde",
+    "instruction": "Hvorfor har barnet det sådan? Sæt ring om tallet.",
+    "printTitle": "Jeg er glad, fordi …: følelser og grunde"
+  },
+  "K-932": {
+    "title": "Hvem kan hjælpe? Jeg siger, hvad jeg har brug for",
+    "instruction": "Hvordan beder du om hjælp? Sæt ring om tallet.",
+    "printTitle": "Hvem kan hjælpe? Jeg siger, hvad jeg har brug for"
+  },
+  "K-920": {
+    "title": "Jeg tegner og fortæller, hvad jeg har lavet",
+    "instruction": "Lyt til historien. Skriv tallene 1 til 4 i den rigtige rækkefølge.",
+    "printTitle": "Jeg tegner og fortæller, hvad jeg har lavet"
+  },
+  "K-879": {
+    "title": "Jeg skriver på min egen måde: en seddel og en liste",
+    "instruction": "Lyt til, hvad vi skal bruge. Lav en liste på din egen måde.",
+    "printTitle": "Jeg skriver på min egen måde: en seddel og en liste"
+  },
+  "K-883": {
+    "title": "Navnesedler: skriv den første lyd",
+    "instruction": "Sig ordet. Hvilken lyd hører du først? Skriv den på sedlen.",
+    "printTitle": "Navnesedler: skriv den første lyd"
+  },
+  "K-739": {
+    "title": "Hvordan sender vi en besked?",
+    "instruction": "Hvilken besked kan den anden forstå? Sæt ring om tallet.",
+    "printTitle": "Hvordan sender vi en besked?"
+  },
+  "K-880": {
+    "title": "Takkekort til en, der har hjulpet os",
+    "instruction": "Hvad mangler der på kortet? Sæt ring om tallet.",
+    "printTitle": "Takkekort til en, der har hjulpet os"
+  },
+  "K-945": {
+    "title": "Hvad lærer vi af fagbogen?",
+    "instruction": "Lyt til teksten. Passer det, du hører? Farv ringen ved ja eller nej.",
+    "printTitle": "Hvad lærer vi af fagbogen?"
+  },
+  "K-946": {
+    "title": "Billeder, der forklarer: følg linjen",
+    "instruction": "Lyt til spørgsmålet. Hvilken del er det? Sæt ring om tallet.",
+    "printTitle": "Billeder, der forklarer: følg linjen"
+  },
+  "K-947": {
+    "title": "Trin for trin: en opskrift i billeder",
+    "instruction": "Lyt til opskriften. Skriv 1, 2, 3 og 4 i den rigtige rækkefølge.",
+    "printTitle": "Trin for trin: en opskrift i billeder"
+  },
+  "K-948": {
+    "title": "Bog, film eller lydbog?",
+    "instruction": "Bog, film eller lydbog? Farv ringen."
+  },
+  "K-949": {
+    "title": "Hvad vil plakaten have os til?",
+    "instruction": "Se på plakaten. Hvad vil den have os til? Sæt ring om tallet.",
+    "printTitle": "Hvad vil plakaten have os til?"
+  },
+  "K-740": {
+    "title": "Hvad må vi vise frem? Spørg først!",
+    "instruction": "Hvad er godt at sige? Sæt ring om tallet.",
+    "printTitle": "Hvad må vi vise frem? Spørg først!"
+  },
+  "K-083": {
+    "title": "Billedsamtale: hvad fortæller billedet?",
+    "instruction": "Se på billedet. Passer sætningen? Farv ringen ved ja eller nej.",
+    "printTitle": "Billedsamtale: hvad fortæller billedet?"
+  },
+  "K-084": {
+    "title": "Vi spiller en lydfortælling",
+    "instruction": "Hvornår kommer lydene? Skriv 1, 2, 3 og 4 i den rigtige rækkefølge.",
+    "printTitle": "Vi spiller en lydfortælling"
+  },
+  "G1-696": {
+    "title": "Billedbogsbiograf: billede, tekst og lyd",
+    "instruction": "Hvilken lyd passer til billedet? Sæt ring om tallet.",
+    "printTitle": "Billedbogsbiograf: billede, tekst og lyd"
+  },
+  "K-085": {
+    "title": "Vores egen film, billede for billede",
+    "instruction": "Seks billeder! Skriv tallene fra 1 til 6 i den rigtige rækkefølge.",
+    "printTitle": "Vores egen film, billede for billede"
+  },
+  "K-086": {
+    "title": "Lær os en leg",
+    "instruction": "Hvilken regel passer til legen? Sæt ring om tallet.",
+    "printTitle": "Lær os en leg"
+  },
+  "K-907": {
+    "title": "Jeg fortæller, du skriver",
+    "instruction": "Hvad sagde barnet, ord for ord? Sæt ring om tallet.",
+    "printTitle": "Jeg fortæller, du skriver"
+  },
+  "K-881": {
+    "title": "Vi viser vores bog frem",
+    "instruction": "Hvad gør vi, når vi viser en bog frem? Sæt ring om tallet.",
+    "printTitle": "Vi viser vores bog frem"
+  },
+  "K-190": {
+    "title": "Min egen besked til en, jeg kender",
+    "instruction": "Skriv en besked, som du selv kan. Læs den højt.",
+    "printTitle": "Min egen besked til en, jeg kender"
+  },
+  "K-193": {
+    "title": "Hvordan har figuren det? Lev dig ind i en historie",
+    "instruction": "Lyt til historien. Hvilket af de tre ansigter passer? Sæt ring om det.",
+    "printTitle": "Hvordan har figuren det? Lev dig ind i en historie"
+  },
+  "K-734": {
+    "title": "Byg ord med bogstavbrikker",
+    "instruction": "Byg ordet til hvert billede med brikkerne. Skriv det.",
+    "printTitle": "Byg ord med bogstavbrikker"
+  },
+  "K-913": {
+    "title": "Find billedet i billedordbogen",
+    "instruction": "Lyt til den første lyd. Hvilken af de tre sider er det? Farv ringen.",
+    "printTitle": "Find billedet i billedordbogen"
+  },
+  "G1-672": {
+    "title": "Hvor er katten? Foran, bag eller mellem",
+    "instruction": "Lyt godt efter. Hvilket af de tre billeder er det? Sæt ring om det.",
+    "printTitle": "Hvor er katten? Foran, bag eller mellem"
+  },
+  "K-169": {
+    "title": "Mit navn på tastaturet",
+    "instruction": "Skriv dit navn på tasterne. Farv de samme bogstaver på tastaturet.",
+    "printTitle": "Mit navn på tastaturet"
+  },
+  "K-170": {
+    "title": "Fingerremse: fra Tommeltot til Lille Peter Spillemand",
+    "instruction": "Lyt. Hvilken finger kommer først? Skriv 1–5 i ruderne.",
+    "printTitle": "Fingerremse: fra Tommeltot til Lille Peter Spillemand"
+  },
+  "K-171": {
+    "title": "Passer det? Billede, video og reklame",
+    "instruction": "Passer det, er det fundet på, eller er det reklame? Farv ringen.",
+    "printTitle": "Passer det? Billede, video og reklame"
+  },
+  "K-186": {
+    "title": "Hvad gør munden, når du siger s, m og f?",
+    "instruction": "Se på munden, og sig lyden. Hvilket af de tre ord har lyden?",
+    "printTitle": "Hvad gør munden, når du siger s, m og f?"
+  },
+  "G1-710": {
+    "title": "S, O, L og I: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-711": {
+    "title": "M, R, E og A: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-714": {
+    "title": "N, T, Å og B: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-716": {
+    "title": "V, U, F og H: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-719": {
+    "title": "K og D: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-724": {
+    "title": "G og P: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-720": {
+    "title": "J og Ø: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-725": {
+    "title": "Y og Æ: bogstav og lyd",
+    "instruction": "Hør lyden, skriv bogstaverne, og læs ordene."
+  },
+  "G1-727": {
+    "title": "C, Q, W, X og Z: de sjældne bogstaver",
+    "instruction": "Find og skriv de bogstaver, vi sjældent bruger.",
+    "printTitle": "C, Q, W, X og Z: de sjældne bogstaver"
+  },
+  "G1-706": {
+    "title": "Ng og nk: seng, ring og bænk",
+    "instruction": "Hør godt efter. Find og skriv ng og nk."
+  },
+  "G1-712": {
+    "title": "De hyppige ord: og, er, en og jeg",
+    "instruction": "Find ordene, skriv dem, og læs sætningerne.",
+    "printTitle": "De hyppige ord: og, er, en og jeg"
+  },
+  "G1-717": {
+    "title": "De hyppige ord: det, på, ikke, har, med og til",
+    "instruction": "Find ordene, skriv dem, og læs sætningerne."
+  },
+  "G1-721": {
+    "title": "De hyppige ord: de, den, her, hvad, hvor og siger",
+    "instruction": "Find ordene, skriv dem, og læs sætningerne."
+  },
+  "G1-728": {
+    "title": "De hyppige ord: også, mig, dig, sig, hvem, af og at",
+    "instruction": "Find ordene, skriv dem, og læs sætningerne."
+  },
+  "G1-964": {
+    "title": "Sådan sidder jeg, og sådan holder jeg blyanten",
+    "instruction": "Se på billederne. Sid godt, og hold let på blyanten.",
+    "printTitle": "Sådan sidder jeg, og sådan holder jeg blyanten"
+  },
+  "G1-731": {
+    "title": "Skriv på linjen: begynd rigtigt, og følg pilen",
+    "instruction": "Se, hvor bogstavet begynder, og skriv på linjen.",
+    "printTitle": "Skriv på linjen: begynd rigtigt, og følg pilen"
+  },
+  "K-732": {
+    "title": "Træk lydene sammen: sol, mel og ris",
+    "instruction": "Sig lydene, træk dem sammen, og find billedet.",
+    "printTitle": "Træk lydene sammen: sol, mel og ris"
+  },
+  "G1-713": {
+    "title": "Læs de første ord",
+    "instruction": "Læs ordet, og find billedet."
+  },
+  "G1-715": {
+    "title": "To konsonanter først: sko, bro og ble",
+    "instruction": "Hvilke to bogstaver begynder ordet med?",
+    "printTitle": "To konsonanter først: sko, bro og ble"
+  },
+  "G1-882": {
+    "title": "Skift én lyd: sol, sal og sæl",
+    "instruction": "Skift én lyd. Hvilket ord bliver det?",
+    "printTitle": "Skift én lyd: sol, sal og sæl"
+  },
+  "G1-170": {
+    "title": "Ord på to stavelser: kane, næse og pose",
+    "instruction": "Klap ordet, læs det, og skriv det.",
+    "printTitle": "Ord på to stavelser: kane, næse og pose"
+  },
+  "G1-729": {
+    "title": "Lang eller kort vokal?",
+    "instruction": "Sig ordet, og vælg tegnet for lang eller kort."
+  },
+  "G1-184": {
+    "title": "Is og fisk: ét bogstav, to lyde",
+    "instruction": "Sig ordet, og find det rigtige hus til vokalen.",
+    "printTitle": "Is og fisk: ét bogstav, to lyde"
+  },
+  "G1-806": {
+    "title": "Hoppe, sokker og kasse: to ens bogstaver",
+    "instruction": "Find de to ens bogstaver, og læs ordene.",
+    "printTitle": "Hoppe, sokker og kasse: to ens bogstaver"
+  },
+  "G1-183": {
+    "title": "Mad, rød og gade: det bløde d",
+    "instruction": "Er d hårdt som i dør eller blødt som i mad?",
+    "printTitle": "Mad, rød og gade: det bløde d"
+  },
+  "G1-726": {
+    "title": "B, d og p: lette at forveksle",
+    "instruction": "Find b, d og p, og skriv dem.",
+    "printTitle": "B, d og p: lette at forveksle"
+  },
+  "G1-967": {
+    "title": "Blinkord: læs hurtigt, og find igen",
+    "instruction": "Læs ordene, find dem, og skriv dem.",
+    "printTitle": "Blinkord: læs hurtigt, og find igen"
+  },
+  "G1-723": {
+    "title": "Diktat: skriv de ord, du hører",
+    "instruction": "Sig ordet lyd for lyd, og skriv det.",
+    "printTitle": "Diktat: skriv de ord, du hører"
+  },
+  "G1-722": {
+    "title": "Læs en lille tekst med flyd",
+    "instruction": "Læs teksten tre gange, og svar på det, der står."
+  },
+  "G1-732": {
+    "title": "Lyt, vent på tur, og byg videre",
+    "instruction": "Lyt. Hvilket svar bygger videre?"
+  },
+  "G1-737": {
+    "title": "Vis og fortæl",
+    "instruction": "Tegn det, du vil vise, og fortæl om det."
+  },
+  "G1-738": {
+    "title": "Gør, som jeg siger: mundtlige beskeder",
+    "instruction": "Lyt til beskeden, og gør det.",
+    "printTitle": "Gør, som jeg siger: mundtlige beskeder"
+  },
+  "G1-680": {
+    "title": "Mine sprog: sprogportrættet",
+    "instruction": "Farv figuren med dine sprog."
+  },
+  "G1-795": {
+    "title": "Hvad mener du? Spørg, når noget er uklart",
+    "instruction": "Lyt. Hvad kan du spørge om?",
+    "printTitle": "Hvad mener du? Spørg, når noget er uklart"
+  },
+  "G2-668": {
+    "title": "Hvad syntes du om bogen? Jeg synes …, fordi …",
+    "instruction": "Vis, hvad du synes om bogen, og sig hvorfor.",
+    "printTitle": "Hvad syntes du om bogen? Jeg synes …, fordi …"
+  },
+  "G1-736": {
+    "title": "Remser og små digte",
+    "instruction": "Sig remsen, og find det, der rimer."
+  },
+  "G1-733": {
+    "title": "Bogsnak: før, under og efter",
+    "instruction": "Se på forsiden, gæt, og tal om bogen.",
+    "printTitle": "Bogsnak: før, under og efter læsningen"
+  },
+  "G1-734": {
+    "title": "Personerne i historien",
+    "instruction": "Lyt til historien, og find personen."
+  },
+  "G1-735": {
+    "title": "Lyt, og fortæl igen",
+    "instruction": "Lyt til eventyret. Hvad sker først, så og til sidst?"
+  },
+  "G1-803": {
+    "title": "Jeg låner en bog på biblioteket",
+    "instruction": "Hvad gør vi først, så og til sidst?"
+  },
+  "G1-804": {
+    "title": "Vis bogen: tegn, leg, syng eller byg",
+    "instruction": "Vælg, hvordan du vil vise historien.",
+    "printTitle": "Vis bogen: tegn, leg, syng eller byg"
+  },
+  "G1-966": {
+    "title": "Min læsehistorie: billedbog, lydbog og film",
+    "instruction": "Hvordan kan du bedst lide at møde en historie?",
+    "printTitle": "Min læsehistorie: billedbog, lydbog og film"
+  },
+  "G1-886": {
+    "title": "Det minder mig om noget, jeg har oplevet",
+    "instruction": "Lyt, og tegn noget, du selv har oplevet."
+  },
+  "G1-718": {
+    "title": "Sætninger med stort bogstav og punktum",
+    "instruction": "Læs sætningen, og farv stort bogstav og punktum."
+  },
+  "G1-739": {
+    "title": "Læs en kort historie, og find svaret",
+    "instruction": "Læs historien, og sæt ring om svaret."
+  },
+  "G1-786": {
+    "title": "Læs tre gange: med flyd og indlevelse",
+    "instruction": "Læs teksten tre gange, og find tegnene.",
+    "printTitle": "Læs tre gange: med flyd og indlevelse"
+  },
+  "G1-581": {
+    "title": "En fabel: hvad lærer vi af den?",
+    "instruction": "Lyt til fablen, og find det, den lærer os.",
+    "printTitle": "En fabel: hvad lærer vi af den?"
+  },
+  "G1-582": {
+    "title": "Ord for følelser i historien",
+    "instruction": "Læs historien. Hvordan har personen det?"
+  },
+  "G1-888": {
+    "title": "Vi læser et lille skuespil",
+    "instruction": "Vælg en rolle, og læs skuespillet sammen."
+  },
+  "G1-730": {
+    "title": "Mellemrum mellem ordene",
+    "instruction": "Sæt streger mellem ordene, og tæl dem."
+  },
+  "G1-708": {
+    "title": "Skriv en sætning til billedet",
+    "instruction": "Find den sætning, der passer, og skriv den af."
+  },
+  "G1-740": {
+    "title": "Skriv om dig selv",
+    "instruction": "Tegn dig selv, og skriv sætningerne færdige."
+  },
+  "G1-741": {
+    "title": "Skriv en liste og en seddel",
+    "instruction": "Vælg fire ting, og skriv en pakkeliste."
+  },
+  "G1-750": {
+    "title": "Min historie i tre billeder",
+    "instruction": "Fortæl historien, og skriv sætningerne færdige."
+  },
+  "G1-742": {
+    "title": "Læs højt, og skriv mere",
+    "instruction": "Læs teksten højt, og skriv én sætning mere."
+  },
+  "G1-743": {
+    "title": "Skriv på tastatur",
+    "instruction": "Find bogstaverne, og farv tasterne."
+  },
+  "G1-744": {
+    "title": "Historie eller fagtekst?",
+    "instruction": "Læs teksterne. Hvilken tekst er en historie?"
+  },
+  "G1-745": {
+    "title": "Læs en fagtekst om et dyr",
+    "instruction": "Læs teksten, og find svaret."
+  },
+  "G1-746": {
+    "title": "Overskrift, billede og billedtekst",
+    "instruction": "Find overskrift, billede og billedtekst."
+  },
+  "G1-747": {
+    "title": "Fire læsetricks, når et ord driller",
+    "instruction": "Find det ord, der er læst forkert.",
+    "printTitle": "Fire læsetricks, når et ord driller"
+  },
+  "G1-748": {
+    "title": "Skriv fakta om et dyr",
+    "instruction": "Find det rigtige, og skriv sætningerne færdige."
+  },
+  "G1-749": {
+    "title": "Læs en opskrift med billeder",
+    "instruction": "Læs opskriften, og lav det sammen."
+  },
+  "G1-970": {
+    "title": "Skilte og sedler: skrift, der siger noget",
+    "instruction": "Læs skiltet, og find ud af, hvad det betyder.",
+    "printTitle": "Skilte og sedler: skrift, der siger noget"
+  },
+  "G2-651": {
+    "title": "Fællesord: hvad hører sammen?",
+    "instruction": "Find gøgeungen, og vælg fællesordet.",
+    "printTitle": "Fællesord: hvad hører sammen?"
+  },
+  "G1-002": {
+    "title": "Okker gokker: tælleremser i skolegården",
+    "instruction": "Sig remsen, klap, og tæl klappene.",
+    "printTitle": "Okker gokker: tælleremser i skolegården"
+  },
+  "G1-003": {
+    "title": "Gåder: læs, gæt, og skriv din egen",
+    "instruction": "Lyt til gåden, og find svaret.",
+    "printTitle": "Gåder: læs, gæt, og skriv din egen"
+  },
+  "G1-004": {
+    "title": "Læsebingo: læs på nye måder",
+    "instruction": "Farv en ring, når du har læst eller lyttet."
+  },
+  "G1-692": {
+    "title": "Lær et lille digt udenad",
+    "instruction": "Lyt til digtet, øv det, og sig det højt."
+  },
+  "G1-006": {
+    "title": "Skriv et kort til en, du holder af",
+    "instruction": "Vælg den hilsen, der passer, og lav et kort."
+  },
+  "G1-007": {
+    "title": "Program til klassens sommerfest",
+    "instruction": "Læs programmet, og vælg en opgave."
   }
 }

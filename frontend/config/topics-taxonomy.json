@@ -4923,7 +4923,8 @@
           "fr": "code-secret",
           "nl": "geheimschrift",
           "no": "hemmelig-kode",
-          "fi": "salakirjoitus"
+          "fi": "salakirjoitus",
+          "da": "hemmelig-kode"
         },
         "name": {
           "en": "Secret Code",
@@ -4931,7 +4932,8 @@
           "fr": "Code secret",
           "nl": "Geheimschrift",
           "no": "Hemmelig kode",
-          "fi": "Salakirjoitus"
+          "fi": "Salakirjoitus",
+          "da": "Hemmelig kode"
         }
       }
     },

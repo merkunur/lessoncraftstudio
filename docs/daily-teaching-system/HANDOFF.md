@@ -8,9 +8,8 @@
    up to 3 Opus agents, one rehearsal with about 20. Sunday 15:00 to Monday 01:00: it, es, pt written side by side by 20 to 24 agents. Then at most 2 agents; what is not
    complete is finished one language at a time (it, es-MX, pt-BR) **under the same goal: it is reached only when all four are complete in status.js.** After pt-BR the second and last maker release.
    `node scripts/daily/status.js` names every open row, `usage-pace.js` the limit that is left; the measurement wins over any prose.
-   **State on 28 December, 04:15 (`stage-p/publish/AGENTS-DA.md` is the running log, newest at the end):** all Danish lists stand, preschool to 3. klasse, crosswalk entered. Readers 1-180 live; 2b (181-240) under review, 2c
-   (241-300) being written; a set goes live with `RDR_SKIP_PARTS=<unfinished> LC=da bash m/readers-live.sh <name> <READY-ids>`, then `release.sh da "<title>"`. About 700 worksheet types to make native, cut into 13 packages in
-   `stage-p/packages/da/` (da-lit-k in work; da-p-pages new). Then units (`B/UNITS.md`), checks, substitutes, defects (`B/DEFECTS.md`, `da/defects/KNOWN.md`), strings review (`platform/STRINGS.da.md`).
+   **State on 28 December, 05:10 (`stage-p/publish/AGENTS-DA.md` is the running log, newest at the end):** all Danish lists stand, preschool to 3. klasse, crosswalk entered. ALL 300 READERS LIVE. A set of another language goes live with `RDR_SKIP_PARTS=<unfinished> LC=da bash m/readers-live.sh <name> <READY-ids>`, then `release.sh da "<title>"`. About 700 worksheet types to make native, cut into 13 packages in
+   `stage-p/packages/da/` (da-lit-k written, under review; da-lit-1 in work; it-c1 in work). Then units (`B/UNITS.md`), checks, substitutes, defects (`B/DEFECTS.md`, `da/defects/KNOWN.md`), strings review (`platform/STRINGS.da.md`).
    Programs open for da, it, es, pt (`stage-p/platform/HOWTO.md`). Briefs of this run: `B/PAGES.md`, `B/UNITS.md`, `B/DEFECTS.md`, `B/{DA,IT,ES,PT}-COMMON.md`, `B/RDR-FOUNDATION-4.md`; curriculum packages of the others:
    `packages/{it,es,pt}/*-c1.md`. General scripts for every language: `P/m/*.sh` with `LC=<loc>`, `P/inventory.js`, `P/crosswalk-in.js`, `scripts/units/year/place-ready-units.js --loc=`.
 1. **Read** PLAN.md §0, the Danish rows of STATUS.md, the last LOG entry, TRAPS.md. Of LOG.md never more than the last entry.

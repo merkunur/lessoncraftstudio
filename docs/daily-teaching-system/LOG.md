@@ -2987,6 +2987,12 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - Traps: in-place republish never with `--noindex` for pages Google shows; READY-ids: the first copy has no "-v1"; a page republished twice needs a later `--at` for `restore-update-identity.js`.
 - Next: HANDOFF item 0.
 
+## 2026-12-28 (3): all 300 Danish readers live; first Danish page batch written
+
+- 96 decodable books (trin 2-17), 204 with pictures (niveau A-I), 636 pages, 25 overview pages, room on the homepage. Started 27 Dec late evening, complete 28 Dec 05:00. 5 native reviews (90 must, 210 should, all fixed), 184 poisons, 2,043 words with pronunciation from the NST lexicon.
+- da-lit-k: 89 types, 1,376 copies for dansk in 0. klasse written in 80 minutes, under review. In work: dansk 1. klasse; the Italian curriculum in force in 2026/27.
+- For it, es, pt: one word list and one plan of 300 titles before the first book; five sets of 60; the next set starts while the last one is reviewed. A set that borrows words of the next one is released with it.
+
 ## 2026-12-28 (2): Danish readers 1-180 live; the Danish year is planned from age 3 to class 3
 
 - Live: 180 of 300 minibøger (96 decodable in trin 2-17, 84 with pictures in niveau A-E), Læs og snak pages, 21 overview pages, the room on the homepage. Each set: one native reviewer, one fix round, samples read by the lead. Set 4 is under review, set 5 is being written.
